@@ -22,7 +22,7 @@ on:
         description: 'Optional: one exact model name, e.g. openai/gpt-oss-120b on groq. Empty lets the tool choose.'
         required: false
       what:
-        description: 'claims (default), story to check the story wording against its claims, or questions to check a folder''s questions'
+        description: 'claims (default), story to check the story wording against its claims, questions to check a folder''s questions, or cards to check its cards'
         required: false
         default: claims
 permissions:
@@ -56,6 +56,7 @@ jobs:
           case "$BATCH" in ""|*[!0-9]*) B=12;; *) B=$BATCH;; esac
           case "$MODEL" in "") M="";; *[!A-Za-z0-9./_-]*) echo "model name has characters that are not allowed"; exit 1;; *) M="$MODEL";; esac
           if [ "$WHAT" = "questions" ]; then if [ -n "$M" ]; then node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --questions --model "$M"; else node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --questions; fi; exit 0; fi
+          if [ "$WHAT" = "cards" ]; then if [ -n "$M" ]; then node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --cards --model "$M"; else node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --cards; fi; exit 0; fi
           if [ "$WHAT" = "story" ]; then if [ -n "$M" ]; then node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --story --model "$M"; else node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --story; fi; exit 0; fi
           if [ -n "$ROWS" ]; then node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --rows "$ROWS"; else node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B"; fi
           node tools/check-factcheck.mjs "$CONDITION"/factcheck.*.csv
@@ -69,6 +70,7 @@ jobs:
           git add "$CONDITION"/factcheck.*.csv "$CONDITION/consensus.csv" 2>/dev/null || true
           git add "$CONDITION"/storycheck.*.csv 2>/dev/null || true
           git add "$CONDITION"/qcheck.*.csv 2>/dev/null || true
+          git add "$CONDITION"/ccheck.*.csv 2>/dev/null || true
           git commit -q -m "AI fact check: $CONDITION" || echo "nothing changed"
           git pull -q --rebase
           git push -q
