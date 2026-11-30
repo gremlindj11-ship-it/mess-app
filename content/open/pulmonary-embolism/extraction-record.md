@@ -27,3 +27,6 @@ All five were already saved and in the register. Sources were read only with `no
 Nothing found: V/Q scanning, recurrence, how PE differs from a heart attack, pneumonia or pneumothorax, looking for cancer after an unprovoked clot, older people and inpatients, why D-dimer is sensitive but not specific, and PE where scanning is scarce.
 Thin: the saved reviews are about risk and treatment, so diagnosis (Wells score, D-dimer, CTPA as the diagnostic test, ECG, chest X-ray, blood gases), DOAC versus warfarin, length of treatment beyond "at least 3 months", and pregnancy have at most a partial statement. These should link to the guideline.
 Next source to find: a CC BY review of PE diagnosis on Europe PMC. `find-open.mjs search` got "503 Service Unavailable" from Europe PMC on 25 Nov, so none was searched for or saved.
+
+## Reworded on 30 Nov 2026 (writer: Claude, BUILD chat)
+Rows 3, 7–11, 13–22, 27, 30, 36, 37, 40, 45, 48, 49 and 53 were disputed by Gemini and/or Qwen and are reworded from their own quotes: the quote widened (same source) to the heading or sentence that names the condition, the source's own terms kept (PE, VTE, FVL), and dropped conditions put back. Claude did not check them; Gemini and Qwen reread them.
