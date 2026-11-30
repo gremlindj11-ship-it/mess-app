@@ -1,0 +1,23 @@
+# Peripheral arterial disease: statements written from open sources only. Writer: GPT (30 Nov 2026).
+# One line each: covers | step | how sure | level | source | where in the source | subject | relation | object
+# "covers" lists the numbers in coverage.csv this statement answers; a trailing p means only partly.
+# "where" is an address in the saved copy of the source (content/open-sources/<source>.json). The quote is copied
+# from there by tools/check-open.mjs --fill, never typed. Sources: N nhs-peripheral-arterial-disease-pad, R2 pmc9320565, R3 pmc8645843, R4 pmc10284269.
+1 | pathophysiology | always | core | N | b1.s1 | Peripheral arterial disease (PAD) | is | a long-term condition that affects the blood supply to the legs and causes leg pain.
+6 | pathophysiology | always | core | N | b43 | Atherosclerosis, the build-up of fatty deposits, | narrows or blocks | arteries and restricts blood flow to the legs.
+7,8,29,31 | mechanism | may | core | R3 | b4.s2 | Peripheral arterial disease | can be | asymptomatic or present as intermittent claudication, in which insufficient oxygen supply to the leg muscles causes pain during exertion that improves with rest.
+8 | clinical features | usually | core | N | b2.s1-s2 | The main symptom of peripheral arterial disease | is | leg pain on walking that goes away after stopping and resting for a few minutes. This is sometimes called intermittent claudication.
+9 | clinical features | may | core | N | b7 | If peripheral arterial disease worsens, leg pain | can become | constant, occur at rest and be worse at night.
+10p | clinical features | may | core | N | b12 | Sores, wounds or ulcers on the legs and feet that do not heal | are | possible symptoms of peripheral arterial disease.
+2,12p | investigations | may | core | N | b21+b22+b23 | In suspected peripheral arterial disease a GP | may arrange | tests such as blood tests or an ankle-brachial pressure index (ABPI), a test of blood pressure and blood flow in the arms and ankles.
+3,4,5p | risk factors | always | core | R2 | b14.s9 | The study identified smoking, diabetes, hypertension and hypercholesterolaemia | as | major risk factors for peripheral arterial disease.
+21 | clinical features | always | core | R4 | b9.s2 | Peripheral arterial disease has traditionally been classified | as | asymptomatic, intermittent claudication or critical limb ischaemia, using systems such as the Fontaine or Rutherford scores. Critical limb ischaemia, referring to patients with rest pain, ulceration or necrosis, has recently been replaced by the term chronic limb-threatening ischaemia.
+15 | prevention | do not | core | N | b32 | The NHS advises people with peripheral arterial disease | to avoid smoking | because it can worsen their symptoms.
+16 | management | may | core | N | b27 | An exercise programme for peripheral arterial disease | may be done | with the help of a healthcare professional or, if you are able, on your own.
+22p | management | may | core | N | b29 | Treatment for peripheral arterial disease may include surgery | to widen or unblock | arteries and improve blood flow to the legs.
+26 | management | may | core | N | b30 | If pain from peripheral arterial disease is severe and other treatments have failed, the affected leg | may need | amputation.
+10p,26 | complications | may | core | N | b39 | Peripheral arterial disease can cause ulceration and gangrene in the affected leg, which | may mean | the leg needs amputation.
+25 | prognosis | always | core | N | b41 | People with peripheral arterial disease | are at higher risk of | vascular dementia, heart attack and stroke.
+25,29 | prognosis | always | core | R3 | b5.s1 | People with peripheral arterial disease, including asymptomatic patients, | have | increased risk of local ischaemic events from atherothrombotic complications in the leg vessels, as well as systemic complications (myocardial infarction and stroke) and increased mortality.
+23p,26 | prognosis | always | core | R2 | b31.s2 | In the UK, patients with diabetes were found to have | five times the risk of amputation, | worse peripheral arterial disease outcomes and higher mortality rates than patients without diabetes with a similar history of smoking, ischaemic heart disease and hypercholesterolaemia.
+33p | clinical features | some | extension | R2 | b14.s7 | A study estimated that in 2015, among people aged 25 and above, | peripheral arterial disease affected | 5.56% globally, with a higher estimated prevalence in high-income countries than in low-income and middle-income countries (7.37% versus 5.09%). That amounted to 236.62 million people worldwide, 72.91% of whom lived in low-income and middle-income countries. | @global
