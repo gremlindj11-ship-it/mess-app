@@ -18,7 +18,8 @@ const sha = (s) => createHash('sha256').update(s).digest('hex'), cq = (s) => '"'
 
 const file = JSON.parse(readFileSync(join(dir, 'questions.json'), 'utf8')), QS = file.questions || [], WRITER = String(file.writer || '').toLowerCase();
 // Claims come from this folder, or from the folder named in "claims" (calculations borrow a condition's claims).
-const cdir = file.claims || dir, claims = existsSync(join(cdir, 'claims.csv')) ? objs(join(cdir, 'claims.csv')) : [];
+// An open-source topic (content/open/<topic>/) keeps its claims in statements.csv, with the same columns.
+const cdir = file.claims || dir, CF = ['claims.csv', 'statements.csv'].find(f => existsSync(join(cdir, f))) || 'claims.csv', claims = existsSync(join(cdir, CF)) ? objs(join(cdir, CF)) : [];
 const cons = existsSync(join(cdir, 'consensus.csv')) ? Object.fromEntries(objs(join(cdir, 'consensus.csv')).map(r => [r.row, r.status])) : {};
 const claim = (n) => claims[n - 2], sentence = (c) => `${c.subject} ${c.relation} ${c.object}`.replace(/\s+/g, ' ').trim();
 const nums = (s) => (String(s).replace(/(\d),(\d{3})/g, '$1$2').match(/\d+(\.\d+)?/g) || []);
@@ -34,7 +35,7 @@ const ROLES = ['key', 'elsewhere', 'do not', 'misconception'], KINDS = ['next st
 const fail = [], warn = [], seen = new Set();
 const rowsOk = (q, rows, what) => { const F = (m) => fail.push(`${q.id}: ${m}`);
   if (!Array.isArray(rows) || !rows.length) return F(`${what} points to no claim`);
-  for (const n of rows) { if (!claim(n)) F(`${what} points to row ${n}, which isn't in ${cdir}/claims.csv`); else if (cons[n] !== 'agreed') F(`${what} rests on row ${n}, which is not agreed`); } };
+  for (const n of rows) { if (!claim(n)) F(`${what} points to row ${n}, which isn't in ${cdir}/${CF}`); else if (cons[n] !== 'agreed') F(`${what} rests on row ${n}, which is not agreed`); } };
 for (const q of QS) {
   const F = (m) => fail.push(`${q.id || '(no id)'}: ${m}`), W = (m) => warn.push(`${q.id}: ${m}`);
   if (!/^[a-z0-9-]{3,60}$/.test(q.id || '') || seen.has(q.id)) F('needs its own id (lowercase letters, numbers, dashes)'); seen.add(q.id);
