@@ -26,3 +26,4 @@ See `coverage.md`. Acute drug treatment, referral and repair are uncovered becau
 
 ## Changes after checking
 Quote verification passed. Independent checker verdicts are pending.
+- 30 Nov 2026: Reworded rows 3, 4, 8, 9, 13, 15 and 18 to make the classification and clinical context explicit, define TAD from the source, preserve the imaging alternatives, and include the frequency and mortality details in the widened quote.

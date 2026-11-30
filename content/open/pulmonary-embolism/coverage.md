@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 61. Checked by at least one checker: 61. **Agreed by two: 60.**
+- Statements written: 61. Checked by at least one checker: 61. **Agreed by two: 61.**
 - Checklist items: 39. **With an agreed statement: 18.** Partly: 13. Written but not agreed: 0. Nothing found in the sources: 8.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-pulmonary-embolism | 12 | 12 |
 | pmc9104204 | 12 | 12 |
-| pmc9504600 | 16 | 15 |
+| pmc9504600 | 16 | 16 |
 | pmc9964264 | 12 | 12 |
 | pmc6375098 | 9 | 9 |
 

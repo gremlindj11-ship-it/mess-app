@@ -26,3 +26,4 @@ See `coverage.md`. Surveillance intervals by diameter, the differential with ren
 
 ## Changes after checking
 Quote verification passed. Independent checker verdicts are pending.
+- 30 Nov 2026: Reworded rows 14 and 17 and added the treatment headings to identify the aneurysm in the medicine and emergency surgery statements.

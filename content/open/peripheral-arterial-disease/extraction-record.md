@@ -27,3 +27,4 @@ See `coverage.md`. Toe pressures, duplex ultrasound, potentially misleading ankl
 
 ## Changes after checking
 Quote verification passed. Independent checker verdicts are pending.
+- 30 Nov 2026: Reworded rows 4, 6, 7, 8, 11, 12, 13, 14 and 15 to identify PAD and the relevant pain, GP assessment, treatment or complication context while keeping the source's conditions and strength.
