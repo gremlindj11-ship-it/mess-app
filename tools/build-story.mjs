@@ -18,6 +18,8 @@
 //       "more": [ { "row": 7, "kind": "aid", "text": "Memory aid ..." }, { "row": 9 } ],
 //       "table": { "cap": "", "head": ["", ""], "rows": [["", ""]], "claims": [16, 17] },
 //       "flow":  { "cap": "", "claims": [55, 56], "steps": [ { "t": "A box" }, { "ask": "A question?", "paths": [ { "if": "Yes", "then": "What happens" }, { "if": "No" } ] } ] } } ],
+//   steps may carry "section": one of Pathophysiology, Presentation, Investigations, Management, Complications (optional).
+//   Built steps carry "rows": every claim row the step uses, so the app joins steps to cards and questions on shared rows.
 //   "remember": ["", "", ""], "writer": "claude", "tag": "BTS pleural 2023", "tags": { "20": "C2" },
 //   "gaps": [ { "t": "What no open source covers yet", "url": "https://... where to read it (link only)" } ] }
 //
@@ -40,6 +42,7 @@ const csv = (t) => { const rows = []; let row = [], f = '', q = false; t = t.rep
 const objs = (p) => { const [h, ...rs] = csv(readFileSync(p, 'utf8')); return rs.map(r => Object.fromEntries(h.map((k, i) => [k.trim().toLowerCase(), (r[i] || '').trim()]))); };
 const SHAPES = ['mechanism', 'presentation', 'comparison', 'emergency', 'drug'];
 const LONG = 190;        // a point longer than this needs a short version (Sofia, 17 Nov 2026: short points, detail one tap away)
+const SECTIONS = ['Pathophysiology', 'Presentation', 'Investigations', 'Management', 'Complications'];
 const MAX_PTS = 6;       // points showing in a step before "Go deeper" (short steps: Mayer's segmenting)
 const MAX_AIDS = 2;      // memory aids in a story
 const sentence = (o) => [o.subject, o.relation, o.object].join(' ').replace(/\s+;/g, ';').replace(/\s+/g, ' ').trim().replace(/[.;]\s*$/, '');
@@ -107,6 +110,10 @@ function build(dir) {
     if (s.table) { visuals++; const t = s.table; if (!t.cap || !Array.isArray(t.head) || t.head.length < 2 || t.head.length > 4 || !Array.isArray(t.rows) || !t.rows.length || t.rows.some(r => !Array.isArray(r) || r.length !== t.head.length) || !Array.isArray(t.claims) || !t.claims.length) E(`${where}: the table needs "cap", 2 to 4 "head" columns, "rows" of the same width, and "claims"`); else { cellCheck(t.rows.flat(), t.claims, where + ' table'); o.table = { cap: t.cap, head: t.head, rows: t.rows, src: srcOf(t.claims) }; item('table', `${t.cap}. Columns: ${t.head.join(' | ')}. ` + t.rows.map(r => r.join(' | ')).join('. '), t.claims); } }
     if (s.flow) { visuals++; const f = s.flow; if (!f.cap || !Array.isArray(f.steps) || f.steps.length < 2 || f.steps.length > 8 || !Array.isArray(f.claims) || !f.claims.length || f.steps.some(x => !(x.t || (x.ask && Array.isArray(x.paths) && x.paths.length >= 1 && x.paths.length <= 4 && x.paths.every(p => p.if))))) E(`${where}: the diagram needs "cap", "claims", and 2 to 8 "steps", each a box { "t" } or a question { "ask", "paths": [{ "if", "then" }] }`); else { cellCheck(f.steps.flatMap(x => x.t ? [x.t] : [x.ask, ...x.paths.flatMap(p => [p.if, p.then || ''])]), f.claims, where + ' diagram'); o.flow = { cap: f.cap, steps: f.steps.map(x => x.t ? { t: x.t } : { ask: x.ask, paths: x.paths.map(p => ({ if: p.if, ...(p.then ? { then: p.then } : {}) })) }), src: srcOf(f.claims) }; item('diagram, read top to bottom', `${f.cap}. ` + f.steps.map(x => x.t ? `Box: ${x.t}` : `Question: ${x.ask} ` + x.paths.map(p => `If ${p.if}: ${p.then || 'carry on to the next step'}`).join('; ')).join('. '), f.claims); } }
     if (s.bridge) item('linking line between two steps', s.bridge, s.pts.map(p => p.row).filter(r => claims[r - 2]));
+    // The rows a step rests on, so the app can join a step to the cards and questions that rest on the same rows.
+    o.rows = [...new Set([...(s.pts || []), ...(s.more || [])].map(p => p && p.row).concat((s.table || {}).claims || [], (s.flow || {}).claims || []))].filter(r => Number.isInteger(r) && claims[r - 2]).sort((x, y) => x - y);
+    // An optional tag with the heading students expect, so steps can be found and filtered by it. The story's own heading stays.
+    if (s.section !== undefined) { if (!SECTIONS.includes(s.section)) E(`${where}: "section" must be one of ${SECTIONS.join(', ')}, or left out`); else o.section = s.section; }
     return o; });
   if (aids > MAX_AIDS) E(`${aids} memory aids. At most ${MAX_AIDS} a story: keep them for lists with no logic to them`);
   if (!visuals) L('no table or diagram. If the plan (question 7) names one, build it');
@@ -117,9 +124,9 @@ function build(dir) {
   // answer, why line and checklist are Mess's own wording, so they are read like any other summary.
   if (st.predict) { const p = st.predict, ok = p.q && Array.isArray(p.opts) && p.opts.length >= 2 && p.opts.length <= 4 && Number.isInteger(p.a) && p.opts[p.a] && Number.isInteger(p.step) && steps[p.step] && Array.isArray(p.rows) && p.rows.length;
     if (!ok) E('"predict" needs "q", 2 to 4 "opts", "a" (the right option\'s index), "step" (where the story answers it) and "rows"');
-    else { cellCheck([p.opts[p.a], p.why || ''], p.rows, 'the guess-first answer'); item('the guess-first question and its right answer', `${p.q} Answer: ${p.opts[p.a]}. ${p.why || ''}`.trim(), p.rows); story_extra.predict = { q: p.q, opts: p.opts, a: p.a, step: p.step, ...(p.why ? { why: p.why } : {}) }; } }
+    else { cellCheck([p.opts[p.a], p.why || ''], p.rows, 'the guess-first answer'); item('the guess-first question and its right answer', `${p.q} Answer: ${p.opts[p.a]}. ${p.why || ''}`.trim(), p.rows); story_extra.predict = { q: p.q, opts: p.opts, a: p.a, step: p.step, ...(p.why ? { why: p.why } : {}), rows: p.rows }; } }
   if (st.explain) { const e = st.explain; if (!e.q || !Array.isArray(e.check) || e.check.length < 2 || e.check.length > 4 || !Array.isArray(e.rows) || !e.rows.length) E('"explain" needs "q", 2 to 4 "check" lines and "rows"');
-    else { cellCheck(e.check, e.rows, 'the explain checklist'); item('the explain-later question and the points a good answer covers', `${e.q} A good answer covers: ${e.check.join('; ')}.`, e.rows); story_extra.explain = { q: e.q, check: e.check }; } }
+    else { cellCheck(e.check, e.rows, 'the explain checklist'); item('the explain-later question and the points a good answer covers', `${e.q} A good answer covers: ${e.check.join('; ')}.`, e.rows); story_extra.explain = { q: e.q, check: e.check, rows: e.rows }; } }
   const mainRows = st.steps.flatMap(s => (s.pts || []).map(p => p.row)).filter(r => claims[r - 2]);
   if (st.idea) item('the big idea of the whole story', st.idea, st.idea_rows || []);
   (st.remember || []).forEach((r, i) => item('one of the closing lines to remember', r, (st.remember_rows || [])[i] || mainRows));
@@ -151,10 +158,10 @@ const pt = (p) => typeof p === 'string' ? q(p) : `{ t: ${q(p.t)}${p.full ? `, fu
 const tb = (t) => `{ cap: ${q(t.cap)}, head: [${t.head.map(q).join(', ')}], rows: [\n          ${t.rows.map(r => '[' + r.map(q).join(', ') + ']').join(',\n          ')}], src: ${q(t.src)} }`;
 const fl = (f) => `{ cap: ${q(f.cap)}, steps: [\n          ${f.steps.map(x => x.t ? `{ t: ${q(x.t)} }` : `{ ask: ${q(x.ask)}, paths: [${x.paths.map(p => `{ if: ${q(p.if)}${p.then ? `, then: ${q(p.then)}` : ''} }`).join(', ')}] }`).join(',\n          ')}], src: ${q(f.src)} }`;
 export const entry = (topic, s) => `  // built:${topic}:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)\n  ${q(topic)}: {\n    shape: ${q(s.shape)},\n    status: ${q(s.status)},\n    idea: ${q(s.idea)},\n    steps: [\n` +
-  s.steps.map(st => `      { h: ${q(st.h)},${st.bridge ? ` bridge: ${q(st.bridge)},` : ''} pts: [\n        ${st.pts.map(pt).join(',\n        ')}]${st.more ? `,\n        more: [\n        ${st.more.map(pt).join(',\n        ')}]` : ''}${st.table ? `,\n        table: ${tb(st.table)}` : ''}${st.flow ? `,\n        flow: ${fl(st.flow)}` : ''} }`).join(',\n') +
+  s.steps.map(st => `      { h: ${q(st.h)},${st.section ? ` section: ${q(st.section)},` : ''}${st.rows && st.rows.length ? ` rows: [${st.rows.join(', ')}],` : ''}${st.bridge ? ` bridge: ${q(st.bridge)},` : ''} pts: [\n        ${st.pts.map(pt).join(',\n        ')}]${st.more ? `,\n        more: [\n        ${st.more.map(pt).join(',\n        ')}]` : ''}${st.table ? `,\n        table: ${tb(st.table)}` : ''}${st.flow ? `,\n        flow: ${fl(st.flow)}` : ''} }`).join(',\n') +
   `\n    ],\n    remember: [\n      ${s.remember.map(q).join(',\n      ')}\n    ]` +
-  (s.predict ? `,\n    predict: { q: ${q(s.predict.q)}, opts: [${s.predict.opts.map(q).join(', ')}], a: ${s.predict.a}, step: ${s.predict.step}${s.predict.why ? `, why: ${q(s.predict.why)}` : ''} }` : '') +
-  (s.explain ? `,\n    explain: { q: ${q(s.explain.q)}, check: [${s.explain.check.map(q).join(', ')}] }` : '') +
+  (s.predict ? `,\n    predict: { q: ${q(s.predict.q)}, opts: [${s.predict.opts.map(q).join(', ')}], a: ${s.predict.a}, step: ${s.predict.step}${s.predict.why ? `, why: ${q(s.predict.why)}` : ''}${s.predict.rows ? `, rows: [${s.predict.rows.join(', ')}]` : ''} }` : '') +
+  (s.explain ? `,\n    explain: { q: ${q(s.explain.q)}, check: [${s.explain.check.map(q).join(', ')}]${s.explain.rows ? `, rows: [${s.explain.rows.join(', ')}]` : ''} }` : '') +
   (s.sources ? `,\n    sources: [\n      ${s.sources.map(x => `{ t: ${q(x.t)}, url: ${q(x.url)} }`).join(',\n      ')}\n    ]` : '') +
   (s.gaps ? `,\n    gaps: [\n      ${s.gaps.map(x => `{ t: ${q(x.t)}${x.url ? `, url: ${q(x.url)}` : ''} }`).join(',\n      ')}\n    ]` : '') +
   `\n  },\n  // built:${topic}:end\n`;

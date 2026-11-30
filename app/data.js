@@ -135,24 +135,13 @@ const RX_OPTS = {
   freq: ['Once daily (OD)','Twice daily (BD)','Three times daily (TDS)','Four times daily (QDS)','Every morning (mane)','At night (nocte)','Every 4 hours','Every 6 hours','Every 8 hours','Every 12 hours','When required (PRN)','Immediately, once (stat)','Once weekly']
 };
 const LINKS = [
-  { name: 'BNF', cat: 'Prescribing', url: 'https://bnf.nice.org.uk/', why: 'Doses and interactions' },
-  { name: 'BNF for Children', cat: 'Prescribing', url: 'https://bnfc.nice.org.uk/', why: 'Paediatric prescribing' },
-  { name: 'iatroX exams', cat: 'Prescribing', url: 'https://www.iatrox.com/exams', why: 'PSA bank listed as free' },
-  { name: 'NICE CKS', cat: 'Guidelines', url: 'https://cks.nice.org.uk/', why: 'Over 330 primary care topics' },
   { name: 'MDCalc', cat: 'Guidelines', url: 'https://www.mdcalc.com/', why: 'Clinical calculators' },
-  { name: 'Geeky Medics patients', cat: 'OSCE', url: 'https://geekymedics.com/virtual-patient-simulator/', why: 'Make your own for free. The 700+ ready-made ones are paid' },
-  { name: 'Geeky Medics questions', cat: 'Questions', url: 'https://geekymedics.com/free-medical-question-bank/', why: 'Free AI question bank, needs a free account' },
-  { name: 'iatroX samples', cat: 'Questions', url: 'https://www.iatrox.com/free-questions', why: 'Up to 10 a day, no account' },
   { name: 'Radiopaedia', cat: 'Imaging and ECGs', url: 'https://radiopaedia.org/', why: 'X-ray and scan cases and articles' },
   { name: 'LITFL ECG library', cat: 'Imaging and ECGs', url: 'https://litfl.com/ecg-library/', why: 'ECGs explained' },
   { name: 'Radiology Masterclass', cat: 'Imaging and ECGs', url: 'https://www.radiologymasterclass.co.uk/', why: 'Free imaging tutorials and galleries' },
   { name: 'PSA official site', cat: 'Prescribing', url: 'https://prescribingsafetyassessment.ac.uk/', why: 'Three practice papers for registered candidates' },
   { name: 'Resuscitation Council UK', cat: 'Guidelines', url: 'https://www.resus.org.uk/library/2021-resuscitation-guidelines', why: 'UK resuscitation guidelines' },
-  { name: 'NICE guidance', cat: 'Guidelines', url: 'https://www.nice.org.uk/guidance', why: 'Find UK guidelines' },
   { name: 'GMC MLA', cat: 'Exam info', url: 'https://www.gmc-uk.org/education/medical-licensing-assessment', why: 'Official MLA information' },
-  { name: 'Zero to Finals', cat: 'Notes', url: 'https://zerotofinals.com/', why: 'UK revision notes and OSCE tools' },
-  { name: 'TeachMeSurgery', cat: 'Notes', url: 'https://teachmesurgery.com/', why: 'Surgery articles. Question bank is paid' },
-  { name: 'TeachMeAnatomy', cat: 'Notes', url: 'https://teachmeanatomy.info/', why: 'Anatomy guides. Question bank is paid' },
   { name: 'Patient.info', cat: 'Notes', url: 'https://patient.info/', why: 'Find patient-friendly explanations' },
   { name: 'Anki', cat: 'Notes', url: 'https://apps.ankiweb.net/', why: 'Free flashcards on computer' }
 ];
