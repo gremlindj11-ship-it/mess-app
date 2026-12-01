@@ -4,7 +4,8 @@
 //   node tools/link-check.mjs --packet <f> [--slice 1-40]                    L3: a packet for one checker, planted faults and controls mixed in
 //   node tools/link-check.mjs --packet <f> --answers <a> --name gemini       marks it and saves content/open/linkcheck.<name>.csv
 // L1 is by rule, not by a model, so the checkers (Gemini, Qwen) never check their own work. Per candidate:
-//   kind (causes, complication, look-alike), direction (a → b), scope (how sure, and any population, setting or place in the
+//   kind (causes, risk, complication, look-alike; the quote's own words decide), names as the quote words them with the
+//   Mess topic in brackets,, direction (a → b), scope (how sure, and any population, setting or place in the
 //   row), the relationship words in the quote, the reverse wording for the other topic's page, and whether a path may use it.
 //   "mentions" and "treated together" candidates, and any with no relationship words in the quote, are rejected, not softened.
 // L2: the row is still agreed (in app/assets/evidence.js) and its quote is the one the log holds; a "not", "rarely" or similar
@@ -44,6 +45,11 @@ const NEG = /\b(not|never|rarely|unlikely|no evidence|uncommon|cannot)\b/i;
 const POP = /\b(?:in|among|for) (?:people|patients|women|men|children|adults|older|younger|those|pregnan\w*|endemic|low[- ]income|developing|young)[^,.;:]*/i;
 const hedge = (s) => { const h = String(s.how_often_or_sure || '').toLowerCase(); return h === 'rarely' ? 'can rarely' : h === 'often' ? 'can often' : h === 'usually' ? 'will usually' : 'can'; };
 const sentence = (s) => [s.subject, s.relation, s.object].join(' ').replace(/\s+/g, ' ').trim();
+const RAW = {}; vm.runInNewContext(readFileSync(join(ROOT, 'app/assets/topics.js'), 'utf8') + ';this.T=TOPIC_RAW', RAW);
+const ALIASES = Object.fromEntries(RAW.T.split('\n').filter(l => l.includes('|')).map(l => l.split('|')).map(([n, al]) => [n.trim(), [n.trim(), ...(al || '').split(',').map(x => x.trim()).filter(x => x.length > 2)]]));
+const say = (topic, quote, matched) => { const q = quote.toLowerCase(), cands = [matched, ...(ALIASES[topic] || [topic])].filter(Boolean);
+  const hit = cands.find(c => q.includes(String(c).toLowerCase())); return !hit || hit.toLowerCase() === topic.toLowerCase() ? topic : `${hit} (${topic})`; };
+const RISK_ONLY = /\b(risk\w*|more likely|increas\w*|predispos\w*|associated)\b/i, CAUSE_ONLY = /\b(caus\w*|due to|lead\w* to|led to|result\w*|secondary to|trigger\w*|damag\w*|contribut\w*)\b/i;
 const links = [];
 const base = (l, status, reason, extra = {}) => ({ id: 'link-' + sha([l.folder, l.row, l.from_topic, l.to_topic, l.kind].join('\u001f')).slice(0, 12), status, reason, kind: '', a: '', b: '', scope: '', words: '', forward: '', reverse: '', path_ok: 'no', from_topic: l.from_topic, to_topic: l.to_topic, to_status: l.to_status, folder: l.folder, row: l.row, log_kind: l.kind, quote: l.quote, source: l.source, ...extra });
 for (const l of LOG) {
@@ -53,9 +59,10 @@ for (const l of LOG) {
   if (l.kind === 'mentions' || l.kind === 'treated together') { links.push(base(l, 'rejected L1', `"${l.kind}": the row names both but says nothing about how they relate`, { statement: sentence(s) })); continue; }
   const look = l.kind === 'looks like', words = [...new Set((l.quote.match(look ? LOOK_WORDS : CAUSE_WORDS) || []).map(w => w.toLowerCase()))];
   if (!words.length) { links.push(base(l, 'rejected L1', 'no relationship words in the quote', { statement: sentence(s) })); continue; }
-  const kind = look ? 'look-alike' : /complications|consequences|prognosis/i.test(l.step) ? 'complication' : 'causes';
-  const [a, b] = l.kind === 'comes from' ? [l.to_topic, l.from_topic] : [l.from_topic, l.to_topic];
-  const pop0 = (sentence(s).match(POP) || [''])[0].trim(), pop = pop0 && !pop0.toLowerCase().includes(l.from_topic.toLowerCase()) ? pop0 : '', place = s.jurisdiction && !/^(uk|england|gb)$/i.test(s.jurisdiction) ? s.jurisdiction : '';
+  const kind = look ? 'look-alike' : /complicat/i.test(l.quote) || (/complications|consequences/i.test(l.step) && !RISK_ONLY.test(l.quote)) ? 'complication' : CAUSE_ONLY.test(l.quote) ? 'causes' : RISK_ONLY.test(l.quote) ? 'risk' : 'causes';
+  const sayTo = say(l.to_topic, l.quote, l.matched), sayFrom = say(l.from_topic, l.quote, '');
+  const [a, b] = l.kind === 'comes from' ? [sayTo, sayFrom] : [sayFrom, sayTo];
+  const pop0 = (String(s.subject).match(new RegExp('^' + POP.source, 'i')) || [''])[0].trim(), pop = pop0 && !pop0.toLowerCase().includes(l.from_topic.toLowerCase()) ? pop0 : '', place = s.jurisdiction && !/^(uk|england|gb)$/i.test(s.jurisdiction) ? s.jurisdiction : '';
   const scope = [hedge(s), pop, place].filter(Boolean).join('; ');
   const k = base(l, 'typed', NEG.test(l.quote) ? 'the quote has a "not", "rarely" or similar: checkers told' : '', { kind, a, b, scope, words: words.join('; '), statement: sentence(s),
     path_ok: kind !== 'look-alike' && l.to_status === 'written' ? 'yes' : 'no' });
@@ -63,10 +70,13 @@ for (const l of LOG) {
   k.stamp = sha([k.kind, k.a, k.b, k.forward, k.reverse, k.quote].join('\u001f')).slice(0, 12);
   if (!links.some(x => x.id === k.id)) links.push(k);
 }
-function wordings(k, over = {}) { const { kind, a, b, scope } = { ...k, ...over }, h = (scope.split('; ')[0] || 'can'), pop = scope.split('; ').slice(1).join(', '), tail = pop ? ` (${pop})` : '';
+function cap(t) { return t.charAt(0).toUpperCase() + t.slice(1); }
+function wordings(k, over = {}) { const w = wordings0(k, over); return { forward: cap(w.forward), reverse: cap(w.reverse) }; }
+function wordings0(k, over = {}) { const { kind, a, b, scope } = { ...k, ...over }, h = (scope.split('; ')[0] || 'can'), pop = scope.split('; ').slice(1).join(', '), tail = pop ? ` (${pop})` : '';
   if (kind === 'look-alike') return { forward: `${a} ${h} be mistaken for ${b}, or look like it${tail}.`, reverse: `${b} ${h} be mistaken for ${a}, or look like it${tail}.` };
   if (kind === 'complication') return { forward: `${a} ${h} lead to ${b} as a complication${tail}.`, reverse: `${b} ${h} come as a complication of ${a}${tail}.` };
-  return { forward: `${a} ${h} cause ${b} or raise the risk of it${tail}.`, reverse: `${b} ${h} be caused by ${a}, or its risk raised by it${tail}.` }; }
+  if (kind === 'risk') return { forward: `${a} ${h} raise the risk of ${b}${tail}.`, reverse: `The risk of ${b} ${h} be raised by ${a}${tail}.` };
+  return { forward: `${a} ${h} cause ${b}${tail}.`, reverse: `${b} ${h} be caused by ${a}${tail}.` }; }
 const typed = links.filter(k => k.status === 'typed');
 
 // ---- L3 ----
@@ -91,7 +101,7 @@ const plantOf = (k, n, pool) => { const r = parseInt(sha('plant|' + k.id).slice(
     if (kind === 'wrong kind' && k.kind !== 'look-alike' && !LOOK_WORDS.test(k.quote)) { LOOK_WORDS.lastIndex = 0; return [wordings(k, { kind: 'look-alike' }).forward, kind]; }
     LOOK_WORDS.lastIndex = 0;
     if (kind === 'swapped topic') { const o = names.filter(x => ![k.a, k.b].includes(x) && !k.quote.toLowerCase().includes(x.toLowerCase())); return [wordings(k, { b: o[r % o.length] }).forward, kind]; }
-    if (kind === 'co-occurrence read as cause') { const m = pool[r % (pool.length || 1)]; if (m) return [{ text: `${m.x} can cause ${m.y} or raise the risk of it.`, quote: m.quote, source: m.source }, kind]; }
+    if (kind === 'co-occurrence read as cause') { const m = pool[r % (pool.length || 1)]; if (m) return [{ text: `${m.x} can cause ${m.y}.`, quote: m.quote, source: m.source }, kind]; }
     if (kind === 'lost qualifier') return [wordings(k, { scope: 'will always' }).forward, kind];
     if (kind === 'wrong population' && !/children|adults over 80/i.test(k.quote)) return [wordings(k, { scope: [k.scope.split('; ')[0], /child/i.test(k.quote) ? 'in adults over 80' : 'in children under 5'].join('; ') }).forward, kind];
     if (kind === 'lost "not" or "rarely"' && NEG.test(k.quote)) return [wordings(k, { scope: ['will always', ...k.scope.split('; ').slice(1)].join('; ') }).forward, kind];
@@ -141,4 +151,4 @@ for (const k of typed) { const v = verdicts(k), good = v.filter(x => x.f.verdict
 const COLS = ['id', 'status', 'reason', 'kind', 'a', 'b', 'scope', 'words', 'forward', 'reverse', 'path_ok', 'from_topic', 'to_topic', 'to_status', 'folder', 'row', 'log_kind', 'checked_by', 'stamp', 'statement', 'quote', 'source'];
 write('links.csv', COLS, links);
 const count = (s) => links.filter(k => k.status === s).length;
-console.log(`✓ content/open/links.csv: ${links.length} links: ${typed.length} typed (${['causes', 'complication', 'look-alike'].map(t => `${typed.filter(k => k.kind === t).length} ${t}`).join(', ')}); ${count('agreed')} agreed, ${count('one checker so far')} one checker, ${count('waiting for checkers')} waiting, ${count('rejected L3')} rejected at L3; ${count('rejected L1')} rejected at L1, ${count('rejected L2')} at L2`);
+console.log(`✓ content/open/links.csv: ${links.length} links: ${typed.length} typed (${['causes', 'risk', 'complication', 'look-alike'].map(t => `${typed.filter(k => k.kind === t).length} ${t}`).join(', ')}); ${count('agreed')} agreed, ${count('one checker so far')} one checker, ${count('waiting for checkers')} waiting, ${count('rejected L3')} rejected at L3; ${count('rejected L1')} rejected at L1, ${count('rejected L2')} at L2`);
