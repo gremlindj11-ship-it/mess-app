@@ -20,11 +20,14 @@ const studyNav = () => { const ps = studyPages(); if (STUDY.includes(ui.page)) u
 // While a question set or an OSCE station is under way, a slim bar on every other page leads back to it.
 function sessBar() {
   if (ui.page === 'Practice' || ui.page === 'intro' || ui.page === 'setup') return '';
-  const q = ui.q || {}; let what = '', mode = '';
-  if (q.stage === 'session' && typeof pool === 'function') { const n = pool().length; if (n && q.i < n) { what = `Questions · ${q.i + 1} of ${n}`; mode = 'Questions'; } }
-  if (!what && ui.o && ui.o.stage === 'live' && ui.o.st) { what = 'OSCE station under way'; mode = 'OSCE'; }
-  if (!what) return '';
-  return `<div class="sessbar" role="region" aria-label="Unfinished practice"><span>${esc(what)}</span><span class="row" style="gap:6px"><button class="btn sm" data-a="sessend" data-v="${mode}" aria-label="End this ${mode === 'OSCE' ? 'station' : 'question set'}">End</button><button class="btn sm pri" data-a="sessgo" data-v="${mode}">Resume</button></span></div>`;
+  const q = ui.q || {}; let kind = '', at = '', mode = '', frac = -1;
+  if (q.stage === 'session' && typeof pool === 'function') { const n = pool().length; if (n && q.i < n) { kind = 'Questions'; at = `${q.i + 1} of ${n}`; mode = 'Questions'; frac = q.i / n; } }
+  if (!kind && ui.o && ui.o.stage === 'live' && ui.o.st) { kind = 'OSCE station'; at = ''; mode = 'OSCE'; }
+  if (!kind) return '';
+  // The ring never closes while a question is left (capped short of the full circle, since round ends add length).
+  // A small ring shows how far through the set you are (r = 8, so the full circle is about 50.3 long); a station has no count, so it gets a dot.
+  const mark = frac < 0 ? '<span class="sessdot" aria-hidden="true"></span>' : `<svg class="sessring" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><circle class="on" cx="10" cy="10" r="8" stroke-dasharray="${Math.min(46.5, Math.max(.04, frac) * 50.27).toFixed(1)} 50.27" transform="rotate(-90 10 10)"/></svg>`;
+  return `<div class="sessbar" role="region" aria-label="Unfinished practice"><div class="sesspill">${mark}<span class="sesswhat"><b${frac < 0 ? '' : ' class="sesskind"'}>${kind}</b>${at ? `<span>${at}</span>` : ''}</span><button class="sessend" data-a="sessend" data-v="${mode}" aria-label="End this ${mode === 'OSCE' ? 'station' : 'question set'}">End</button><button class="sessgo" data-a="sessgo" data-v="${mode}">Resume<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button></div></div>`;
 }
 Object.assign(act, {
   study: () => { const ps = studyPages(); go(ps.includes(ui.studyLast) ? ui.studyLast : ps[0]); },

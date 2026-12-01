@@ -17,6 +17,8 @@ for (const t of readdirSync(base).sort()) {
   const dir = join(base, t), hasQ = existsSync(join(dir, 'questions.json')), hasC = existsSync(join(dir, 'cards.json'));
   if (!hasQ && !hasC || !existsSync(join(dir, 'story.json'))) continue;
   const story = JSON.parse(readFileSync(join(dir, 'story.json'), 'utf8')), steps = new Set((story.steps || []).map(s => s.h)), name = story.topic;
+  if (!name) { console.log(`✗ ${dir}/story.json has no topic`); process.exit(1); }
+  if (ITEMS[name]) { console.log(`✗ two folders give the topic "${name}"`); process.exit(1); }
   const keep = (x) => { if (steps.has(x.story_step)) return true; notes.push(`${t}: ${x.id} left out, its story_step "${x.story_step}" is not a step title`); return false; };
   const questions = hasQ ? run('tools/check-questions.mjs', dir).filter(keep) : [], cards = hasC ? run('tools/check-cards.mjs', dir).filter(keep) : [];
   if (questions.length || cards.length) ITEMS[name] = { order: 'students', questions, cards };

@@ -14,6 +14,9 @@ try {
   const ctx = {}; vm.runInNewContext(actual + '\nthis.out = ITEMS;', ctx);
   let n = 0;
   for (const [topic, t] of Object.entries(ctx.out)) {
+    const folder = require('node:fs').readdirSync(join(root, 'content', 'open')).find(f => { try { return JSON.parse(readFileSync(join(root, 'content', 'open', f, 'story.json'), 'utf8')).topic === topic; } catch { return false; } });
+    const steps = new Set(JSON.parse(readFileSync(join(root, 'content', 'open', folder, 'story.json'), 'utf8')).steps.map(s => s.h));
+    for (const x of [...t.questions, ...t.cards]) if (!steps.has(x.story_step)) throw new Error(`${topic}: ${x.id} story_step is not a step title`);
     if (t.order !== 'students') throw new Error(`${topic}: order must be "students"`);
     for (const q of t.questions) { n++;
       if (q.kind === 'calculation') throw new Error(`${topic}: calculation question ${q.id} is not shown yet`);

@@ -430,5 +430,16 @@ details:not([open])>.ddmenu{display:none}
 .itwhere{align-items:center;gap:6px 10px;margin:12px 0 0}
 .stepbox{width:min(720px,100%);max-height:calc(100dvh - 32px);overflow:auto}.stepbox .ihead h2{font-size:20px;margin:0}.stepfoot{gap:8px;margin:14px 0 -22px;position:sticky;bottom:-22px;background:var(--surface);padding:10px 0 22px;border-top:1px solid var(--line)}.stesthead h3:focus,.stepbox h2:focus{outline:none}
 /* Study row and the session bar (flow.js) */
-.studynav{padding:12px clamp(18px,4vw,72px) 0}.studynav .row{gap:6px}.sessbar{display:flex;align-items:center;justify-content:space-between;gap:8px 12px;flex-wrap:wrap;margin:0;padding:8px clamp(18px,4vw,72px);background:var(--bg);border-bottom:1px solid var(--line);font-size:14px;font-weight:500}
+.studynav{padding:12px clamp(18px,4vw,72px) 0}.studynav .row{gap:6px}.sessbar{padding:12px clamp(18px,4vw,72px) 0}
+.sesspill{display:inline-flex;align-items:center;gap:10px;max-width:100%;padding:4px 4px 4px 12px;background:var(--surface);border:1px solid var(--line);border-radius:999px;font-size:14px;line-height:1.2}
+.sessring{flex:none}.sessring circle{fill:none;stroke:var(--line);stroke-width:2.5}.sessring circle.on{stroke:var(--acc);stroke-linecap:round}
+.sessdot{flex:none;width:8px;height:8px;margin:0 6px;border-radius:50%;background:var(--acc)}
+.sesswhat{display:flex;align-items:baseline;gap:7px;min-width:0;overflow:hidden;white-space:nowrap}.sesswhat>*{overflow:hidden;text-overflow:ellipsis}.sesswhat b{font-weight:600}.sesswhat span{color:var(--muted);font-variant-numeric:tabular-nums}
+.sessend,.sessgo{font:inherit;cursor:pointer;border:0;min-height:36px;border-radius:999px}
+.sessend{margin-left:14px;padding:0 10px;background:none;color:var(--muted);font-weight:500}.sessend:hover{color:var(--text);background:var(--bg)}
+.sessgo{display:inline-flex;align-items:center;gap:6px;padding:0 14px 0 16px;background:var(--acc);color:var(--on);font-weight:600}.sessgo svg{transition:transform .15s}.sessgo:hover svg{transform:translateX(2px)}
+@media (max-width:759px){.sessbar{padding-top:10px}.sesspill{display:flex}.sesswhat{flex:1 1 auto}.sessend{margin-left:auto;flex:none}.sessgo{flex:none}}
+@media (max-width:374px){.sesskind{display:none}}
+@media (max-width:340px){.sessgo svg{display:none}.sessgo{padding:0 14px}}
+@media (prefers-reduced-motion:reduce){.sessgo svg{transition:none}}
 

@@ -79,21 +79,21 @@ async function ask(model, items, prompt) {
 }
 // Question mode: the packet and the marking both come from check-questions.mjs, so the planted wrong questions, the writer refusal and the stamp rules are the same as a by-hand check.
 // Card mode is the same, with tools/check-cards.mjs and the folder's cards.json.
-if (args.includes('--questions') || args.includes('--cards')) {
-  const CARDS = args.includes('--cards');
+if (args.includes('--questions') || args.includes('--cards') || args.includes('--links')) {
+  const CARDS = args.includes('--cards'), LINKS = args.includes('--links'), SLICE = LINKS && opt('--slice') ? ['--slice', opt('--slice')] : [];
   if (STORY || (CARDS && args.includes('--questions'))) { console.log('✗ --questions, --cards and --story cannot be combined'); process.exit(1); }
-  const cq = fileURLToPath(new URL(CARDS ? './check-cards.mjs' : './check-questions.mjs', import.meta.url)), pkF = join(tmpdir(), `mess-q-packet-${process.pid}.json`), anF = join(tmpdir(), `mess-q-answers-${process.pid}.json`);
-  try { console.log(execFileSync(process.execPath, [cq, dir, '--packet', pkF], { encoding: 'utf8' }).trim()); }
+  const cq = fileURLToPath(new URL(LINKS ? './link-check.mjs' : CARDS ? './check-cards.mjs' : './check-questions.mjs', import.meta.url)), pkF = join(tmpdir(), `mess-q-packet-${process.pid}.json`), anF = join(tmpdir(), `mess-q-answers-${process.pid}.json`);
+  try { console.log(execFileSync(process.execPath, [cq, dir, '--packet', pkF, ...SLICE], { encoding: 'utf8' }).trim()); }
   catch (e) { console.log((e.stdout || e.message).trim()); process.exit(1); }
   const pk = JSON.parse(readFileSync(pkF, 'utf8')), qPrompt = pk.instructions + '\n\n' + pk.answer_format + '\nAnswer for every item, using its exact "id".';
   const list = await models(); let model = list.shift();
-  const all = [], B = GROQ ? 2 : Math.min(8, Math.max(2, Number(opt('--batch')) || 4));
+  const all = [], B = GROQ ? (LINKS ? 4 : 2) : Math.min(8, Math.max(2, Number(opt('--batch')) || 4));
   for (let i = 0; i < pk.items.length; i += B) {
     if (GROQ && i > 0) await new Promise(s => setTimeout(s, 61000));
     const part = pk.items.slice(i, i + B); let ans;
     const askSplit = async (items) => { try { return await ask(model, items, qPrompt); } catch (e) { if (e.nextModel || items.length < 2) throw e; const h = Math.ceil(items.length / 2); console.log(`no usable answer for ${items.length} items, splitting`); return [...await askSplit(items.slice(0, h)), ...await askSplit(items.slice(h))]; } };
     for (;;) { try { ans = await askSplit(part); break; } catch (e) { if (!e.nextModel || !list.length) throw e; console.log(`${model} refused (${e.message.slice(0, 60)}…), trying ${list[0]}`); model = list.shift(); } }
-    if (i === 0) console.log(`Checking ${pk.items.length} ${CARDS ? 'card' : 'question'} items of ${dir} with ${model}`);
+    if (i === 0) console.log(`Checking ${pk.items.length} ${LINKS ? 'link' : CARDS ? 'card' : 'question'} items of ${dir} with ${model}`);
     for (const a of ans) if (a && a.id && part.some(x => x.id === a.id) && !all.some(x => x.id === a.id)) all.push(a);
     const miss = part.filter(x => !all.some(a => a.id === x.id)); if (miss.length) throw new Error('no answer for items ' + miss.map(m => m.id).join(', '));
     await new Promise(s => setTimeout(s, 4000));
