@@ -25,3 +25,4 @@ Writer: GPT (through Codex, 27 Nov 2026). GPT therefore cannot be a checker here
 ## Not covered by anything found
 
 See `coverage.md` and the `p` markers in `statements.src.txt`. There were gaps in murmur characteristics, other examination findings, ECG and chest X-ray findings, exertional worsening and the mechanism of acute pulmonary oedema. The NHS copy did not cover mitral regurgitation-specific drug choices, referral or intervention criteria, edge-to-edge repair or options for people at high surgical risk. The low-resource evidence addresses finding undiagnosed rheumatic disease, with gaps in access to mitral valve care.
+2026-11-30 — Reworded row 17 after reading both checkers: included the primary-MR naming sentence and TTE definition/context, retained their source content, and restored exercise TTE’s role in clinical/haemodynamic tolerance rather than helping quantify severity; no independent checker was rerun.

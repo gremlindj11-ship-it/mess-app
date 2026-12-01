@@ -1,25 +1,24 @@
 # COPD: statements written from open sources only. Writer: GPT (30 Nov 2026).
-# 1 Dec 2026: rows 4, 6, 7, 13, 15, 16 and 17 reworded by Claude after Gemini disputed them for not naming COPD.
 # One line each: covers | step | how sure | level | source | where in the source | subject | relation | object
 # "covers" lists the numbers in coverage.csv this statement answers; a trailing p means only partly.
 # "where" is an address in the saved copy of the source (content/open-sources/<source>.json). The quote is copied
 # from there by tools/check-open.mjs --fill, never typed. Sources: N1 nhs-copd, R pmc8539950.
 1,7p | pathophysiology | always | core | N1 | b13+b14 | Chronic obstructive pulmonary disease (COPD) | is caused by | damage to the airways and lungs, which can include inflammation of the main breathing tubes (chronic bronchitis) or damage to the tiny air sacs in the lungs (emphysema).
 1,29p | pathophysiology | always | core | R | b11.s2 | COPD is characterised by | progressive airflow limitation | that is not fully reversible, associated with an abnormal inflammatory response of the lungs to noxious particles or gases.
-7p | pathophysiology | may | core | R | b6.s3 | Lungs with COPD | can show | two characteristics: emphysema, which destroys alveoli and reduces lung function, and bronchitis, which increases mucus production, narrowing the airways and reducing airflow.
+7p | pathophysiology | may | core | R | b5.s1 | In COPD, inflammation | can alter | the bronchi, bronchioles and pulmonary parenchyma, progressively restricting airflow and resulting in emphysema and chronic bronchitis.
 7p,8p,35 | mechanism | always | core | R | b11.s3 | Destruction of alveolar walls in emphysema | leads to | reduced gas exchange, permanent airspace enlargement, loss of elastic recoil, hyperinflation and expiratory flow limitation.
-8p,36p | mechanism | always | core | R | b45.s4-s5 | In COPD, airflow limitation is the hallmark but | the main symptom is | breathlessness; disease progression and dynamic lung hyperinflation progressively increase residual volume after expiration, making inspiration more difficult.
-8p,36p | mechanism | always | core | R | b12.h+b12.s1 | Dynamic hyperinflation in COPD | puts the diaphragm at | a mechanical disadvantage, leading to diaphragm dysfunction.
+8p,36p | mechanism | always | core | R | b45.s5 | Disease progression and dynamic lung hyperinflation in COPD | progressively increase | residual volume after expiration, making inspiration more difficult.
+8p,36p | mechanism | always | core | R | b12.s1 | Dynamic hyperinflation in COPD | puts the diaphragm at | a mechanical disadvantage, leading to diaphragm dysfunction.
 4,5 | risk factors | may | core | N1 | b15+b16+b17+b18 | COPD may be more likely | in people who | smoke or used to smoke, have a job where they might breathe in dust, fumes, chemicals or other pollution, had a lung condition such as asthma as a child, or regularly breathed in other people's cigarette smoke.
 9,10,11p | clinical features | may | core | N1 | b2+b3+b4+b5 | Symptoms of COPD include | shortness of breath | during or after activities that used to be easy, such as walking uphill, a persistent cough with mucus (phlegm), and frequent chest infections.
 9,29p | clinical features | usually | core | N1 | b6.s1-s2 | COPD symptoms usually | start gradually | and get worse over time. For example, in advanced COPD you may be short of breath all the time.
 12,24 | clinical features | may | core | N1 | b7.s1-s2+b8+b9+b10+b11+b12 | COPD flare-ups | are periods when | symptoms may worsen. Triggers can include chest infections, breathing in smoke or a strong smell such as cleaning products, hairspray or perfume, very hot, cold or windy weather, high pollen or high humidity.
 13p | investigations | always | core | N1 | b35 | When a GP suspects COPD, they | will ask about | smoking and what sort of job you have.
-2p,14p | investigations | may | core | N1 | b36.h+b36+b37+b38+b39+b40 | Tests for COPD | may include | spirometry to check how much air you breathe out, a chest X-ray and blood tests. These assess how well the lungs work and check for problems.
+2p,14p | investigations | may | core | N1 | b36+b37+b38+b39+b40 | Tests for possible COPD | may include | spirometry to check how much air you breathe out, a chest X-ray and blood tests. These assess how well the lungs work and check for problems.
 34p | clinical features | often | core | R | b9.s5-s6 | COPD prevalence is generally higher | than estimated by health authorities, | making COPD underdiagnosed. Reasons include a lack of robust diagnostic standards, variation in lung function tests, inconsistent COPD terminology and limited government funding.
-20 | management | may | core | N1 | b42+b43+b45 | Medicines offered for COPD symptoms | may include | inhalers containing medicines that help widen the airways (bronchodilators).
-25p | management | may | core | N1 | b42+b48.s1-s2 | People with COPD | may be given | a rescue pack of antibiotics and steroids to keep at home for use if they have a chest infection.
-23p | management | may | core | N1 | b41+b51+b52 | In COPD, home oxygen therapy | may be offered | if other treatments do not help. It involves breathing air with more oxygen than usual through a mask or tube connected to a device at home.
+20 | management | may | core | N1 | b45 | COPD treatment may include | bronchodilator inhalers, | which contain medicines that help widen the airways.
+25p | management | may | core | N1 | b48.s1-s2 | A doctor may provide | a rescue pack | of antibiotics and steroids to keep at home for use if you have a chest infection.
+23p | management | may | core | N1 | b51+b52 | Home oxygen therapy | may be offered | if other treatments do not help. It involves breathing air with more oxygen than usual through a mask or tube connected to a device at home.
 18 | management | may | core | N1 | b59.s1-s2 | A doctor may offer | a referral for pulmonary rehabilitation, | usually a 6- to 8-week course that explains how COPD affects the body and how exercises can help with symptoms.
 24p | management | should | core | N1 | b23.h+b23 | If you have COPD and are more short of breath than usual, | ask for | an urgent GP appointment or get help from NHS 111.
 28p,37p | risk factors | may | extension | R | b9.s3 | In developing countries, biomass exposure | can be | a risk factor for COPD unrelated to smoking, affecting prevention and treatment strategies. | @LMIC

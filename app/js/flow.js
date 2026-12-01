@@ -6,8 +6,33 @@ const $ = (sel) => document.querySelector(sel);
 function toast(t) { ui.note = t; const u = $('#ftoast'); if (u && u.classList.contains('undo')) { u.classList.remove('show', 'undo'); u.textContent = ''; } ui.undoFn = null; const el = $('#note'); if (el && el.offsetParent) { el.textContent = t; return; } let f = $('#ftoast'); if (!f) { f = document.createElement('div'); f.id = 'ftoast'; f.setAttribute('role', 'status'); document.body.appendChild(f); } f.textContent = t; f.classList.remove('undo'); ui.undoFn = null; f.classList.add('show'); clearTimeout(ui.ftT); ui.ftT = setTimeout(() => f.classList.remove('show'), 6000); }
 function theme() { const c = db.theme === 'custom' && db.customColour ? genTheme(db.customColour, db.customHi) : (THEMES[db.theme] || THEMES.clean).c; VARS.forEach((v, i) => document.documentElement.style.setProperty(v, c[i])); const sf = getComputedStyle(document.documentElement).getPropertyValue('--surface').trim(), m = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})/i.exec(sf), dark = m && (parseInt(m[1], 16) * .3 + parseInt(m[2], 16) * .59 + parseInt(m[3], 16) * .11) < 100; document.documentElement.style.colorScheme = dark ? 'dark' : 'light'; }
 const tabs = () => ['Today', 'Practice', 'Gaps', 'Topics', 'Placement', 'Links', 'Profile'].filter(t => db.pages[t] !== false);
+// Four tabs (claude/fable-review-4.md, verdict 1; Sofia 1 Dec): Home, Study, Placement, Me. Study holds Topics, Practice,
+// Stats and Links, switched by a row at the top of each; pages keep their own names and addresses underneath.
+const STUDY = ['Topics', 'Practice', 'Gaps', 'Links'];
+const studyPages = () => STUDY.filter(t => db.pages[t] !== false);
+const navTabs = () => [['Today', 'Home'], ['Study', 'Study'], ['Placement', 'Placement'], ['Profile', 'Me']].filter(([t]) => t === 'Study' ? studyPages().length : db.pages[t] !== false);
+const navOn = (t) => t === 'Study' ? STUDY.includes(ui.page) : ui.page === t;
+const navLab = (t, l) => t === 'Profile' && (db.profile.name || '').trim() ? esc(db.profile.name.trim()) : l;
+// The phone bar shows More as on while Tools or More is open; the rail keeps the page's tab on (Tools opens above the page).
+const navBtn = (t, l, cls) => `<button class="${cls}${navOn(t) && (cls || (!ui.bmore && !ui.toolsOpen)) ? ' on' : ''}" data-a="${t === 'Study' ? 'study' : 'go'}" ${t === 'Study' ? '' : `data-v="${t}"`} ${navOn(t) ? `aria-current="${t === 'Study' ? 'true' : 'page'}"` : ''}>${icon(t)}<span>${navLab(t, l)}</span></button>`;
+const STUDY_LAB = { Topics: 'Topics', Practice: 'Practice', Gaps: 'Stats', Links: 'Links' };
+const studyNav = () => { const ps = studyPages(); if (STUDY.includes(ui.page)) ui.studyLast = ui.page; /* also after Back or an address, not only go() */ if (!STUDY.includes(ui.page) || ps.length < 2) return ''; return `<nav class="studynav" aria-label="Study"><div class="row">${ps.map(t => `<button class="seg${ui.page === t ? ' on' : ''}" data-a="go" data-v="${t}" ${ui.page === t ? 'aria-current="page"' : ''}>${STUDY_LAB[t]}</button>`).join('')}</div></nav>`; };
+// While a question set or an OSCE station is under way, a slim bar on every other page leads back to it.
+function sessBar() {
+  if (ui.page === 'Practice' || ui.page === 'intro' || ui.page === 'setup') return '';
+  const q = ui.q || {}; let what = '', mode = '';
+  if (q.stage === 'session' && typeof pool === 'function') { const n = pool().length; if (n && q.i < n) { what = `Questions · ${q.i + 1} of ${n}`; mode = 'Questions'; } }
+  if (!what && ui.o && ui.o.stage === 'live' && ui.o.st) { what = 'OSCE station under way'; mode = 'OSCE'; }
+  if (!what) return '';
+  return `<div class="sessbar" role="region" aria-label="Unfinished practice"><span>${esc(what)}</span><span class="row" style="gap:6px"><button class="btn sm" data-a="sessend" data-v="${mode}" aria-label="End this ${mode === 'OSCE' ? 'station' : 'question set'}">End</button><button class="btn sm pri" data-a="sessgo" data-v="${mode}">Resume</button></span></div>`;
+}
+Object.assign(act, {
+  study: () => { const ps = studyPages(); go(ps.includes(ui.studyLast) ? ui.studyLast : ps[0]); },
+  sessgo: (v) => { ui.mode = v === 'OSCE' ? 'OSCE' : 'Questions'; go('Practice'); },
+  sessend: (v) => { if (v !== 'OSCE' && ui.q && ui.q.stage === 'session') ui.q.stage = 'start'; else if (v === 'OSCE' && ui.o && ui.o.stage === 'live') { if (window.speechSynthesis) speechSynthesis.cancel(); ui.o.stage = 'mode'; } render(); }
+});
 // Sidebar icons from Lucide (ISC licence): https://lucide.dev
-const ICON = { Today: '<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/>', Practice: '<path d="M11 2v2"/><path d="M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/>', Gaps: '<path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/>', Topics: '<rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/>', Placement: '<path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/>', Links: '<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>', Profile: '<path d="M18 20a6 6 0 0 0-12 0"/><circle cx="12" cy="10" r="4"/><circle cx="12" cy="12" r="10"/>', Search: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>', Tools: '<rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/>' };
+const ICON = { Today: '<path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>', Practice: '<path d="M11 2v2"/><path d="M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/>', Gaps: '<path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/>', Topics: '<rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/>', Study: '<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>', Placement: '<path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/>', Links: '<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>', Profile: '<path d="M18 20a6 6 0 0 0-12 0"/><circle cx="12" cy="10" r="4"/><circle cx="12" cy="12" r="10"/>', Search: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>', Tools: '<rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/>' };
 const icon = (n) => `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[n]}</svg>`;
 const isWide = () => innerWidth >= 1100, isPhone = () => innerWidth < 760;
 const paneOpen = () => ui.p1 === undefined ? isWide() : ui.p1;
@@ -16,19 +41,17 @@ const hideP1 = () => isWide() ? '<button class="hidep1" data-a="p1toggle" aria-l
 // Shown on every page, always (not a popup), like a phase banner: Mess is unfinished and says so plainly.
 // help.html carries the same words; tests/wip-line.test.js keeps them the same.
 const WIP_LINE = 'Mess is being built. Content is being rewritten from open sources and checked; some topics are empty for now.';
-const wipLine = () => `<p class="wipline" role="note"><span class="wiptag">Being built</span> ${esc(WIP_LINE)}</p>`;
+// With no signal, the same line says so: what still works is in Profile and help.html (offline.js).
+const wipLine = () => `<p class="wipline" role="note"><span class="wiptag">Being built</span> ${esc(WIP_LINE)}${navigator.onLine === false ? ' <span class="wiptag wipoff">Offline</span> Your work is saved here; online AI and other sites need a signal.' : ''}</p>`;
 function shell(body) {
-  return `<div class="frame"><nav class="rail" aria-label="Main"><button class="mark" data-a="go" data-v="Today" aria-label="Mess, go to Today"><span class="full">Mess</span><span class="short">M</span></button><div class="railmain">${tabs().map(t => `<button class="railb ${ui.page === t ? 'on' : ''}" data-a="go" data-v="${t}" ${ui.page === t ? 'aria-current="page"' : ''}>${icon(t)}<span>${t === 'Profile' && (db.profile.name || '').trim() ? esc(db.profile.name.trim()) : t === 'Gaps' ? 'Stats' : t}</span></button>`).join('')}</div><div class="railend">${db.pages.Tools !== false ? `<button class="railtool ${ui.toolsOpen ? 'open' : ''}" data-a="tools" aria-expanded="${ui.toolsOpen}" title="Ranges, calculators and pinned links">${icon('Tools')}<span>Tools <i>▾</i></span></button>` : ''}</div></nav><div class="work">${wipLine()}${ui.toolsOpen ? tools() : ''}${winsHTML()}<main class="sheet ${['Placement', 'Practice', 'Links'].includes(ui.page) ? 'split' : ''}">${body}</main></div></div>${askUI()}${isPhone() ? bbarHTML() : ''}`;
+  return `<div class="frame"><nav class="rail" aria-label="Main"><button class="mark" data-a="go" data-v="Today" aria-label="Mess, go to Home"><span class="full">Mess</span><span class="short">M</span></button><div class="railmain">${navTabs().map(([t, l]) => navBtn(t, l, 'railb')).join('')}</div><div class="railend">${installRail()}${db.pages.Tools !== false ? `<button class="railtool ${ui.toolsOpen ? 'open' : ''}" data-a="tools" aria-expanded="${ui.toolsOpen}" title="Calculators and pinned links">${icon('Tools')}<span>Tools <i>▾</i></span></button>` : ''}</div></nav><div class="work">${wipLine()}${sessBar()}${ui.toolsOpen ? tools() : ''}${winsHTML()}${studyNav()}<main class="sheet ${['Placement', 'Practice', 'Links'].includes(ui.page) ? 'split' : ''}">${body}</main></div></div>${askUI()}${isPhone() ? bbarHTML() : ''}`;
 }
-// On a phone the side rail becomes a bottom bar: the four pages used most, and More for the rest.
-const BBAR_MAIN = ['Today', 'Topics', 'Practice', 'Gaps'];
+// On a phone the side rail becomes a bottom bar: the four tabs, and More for Tools and installing.
 function bbarHTML() {
-  const all = tabs(), main = all.filter(t => BBAR_MAIN.includes(t)).slice(0, 4), rest = all.filter(t => !main.includes(t)), tools = db.pages.Tools !== false, moreOn = ui.bmore || (rest.includes(ui.page) && !main.includes(ui.page)) || ui.toolsOpen;
-  const lab = (t) => t === 'Profile' && (db.profile.name || '').trim() ? esc(db.profile.name.trim()) : t === 'Gaps' ? 'Stats' : t;
-  const b = (t) => `<button class="${ui.page === t && !ui.bmore && !ui.toolsOpen ? 'on' : ''}" data-a="go" data-v="${t}" ${ui.page === t ? 'aria-current="page"' : ''}>${icon(t)}<span>${lab(t)}</span></button>`;
-  const more = rest.length || tools ? `<button class="${moreOn ? 'on' : ''}" data-a="bmore" aria-expanded="${!!ui.bmore}"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/></svg><span>More</span></button>` : '';
-  const sheet = ui.bmore ? `<div class="bsheet" role="menu">${rest.map(t => `<button role="menuitem" class="${ui.page === t ? 'on' : ''}" data-a="go" data-v="${t}">${icon(t)}<span>${lab(t)}</span></button>`).join('')}${tools ? `<button role="menuitem" data-a="tools">${icon('Tools')}<span>Tools</span></button>` : ''}</div>` : '';
-  return `${ui.bmore ? '<button class="bscrim" data-a="bmore" aria-label="Close"></button>' : ''}${sheet}<nav class="bbar" aria-label="Main">${main.map(b).join('')}${more}</nav>`;
+  const tools = db.pages.Tools !== false, moreOn = ui.bmore || ui.toolsOpen;
+  const more = tools || installWay() ? `<button class="${moreOn ? 'on' : ''}" data-a="bmore" aria-expanded="${!!ui.bmore}"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/></svg><span>More</span></button>` : '';
+  const sheet = ui.bmore ? `<div class="bsheet" role="menu">${tools ? `<button role="menuitem" data-a="tools">${icon('Tools')}<span>Tools</span></button>` : ''}${installMore()}</div>` : '';
+  return `${ui.bmore ? '<button class="bscrim" data-a="bmore" aria-label="Close"></button>' : ''}${sheet}<nav class="bbar" aria-label="Main">${navTabs().map(([t, l]) => navBtn(t, l, '')).join('')}${more}</nav>`;
 }
 Object.assign(act, { bmore: () => { ui.bmore = !ui.bmore; ui.toolsOpen = false; render(); } });
 function msg(m, who) { return `<div class="msg ${m.me ? 'me' : 'them'}"><span class="who">${m.me ? 'You' : who}</span>${esc(m.text)}${m.sent ? sentFold(m.sent) : ''}${m.prompt ? ownBox(m) + '<button class="gobtn" data-a="askback">Save the answer to Mess</button>' : ''}${(m.go || []).map(g => g.url ? `<a class="gobtn" href="${g.url}" target="_blank" rel="noopener">${esc(g.label)} ↗</a>` : g.a ? `<button class="gobtn" data-a="${g.a}" data-v="${esc(g.v || '')}">${esc(g.label)}</button>` : `<button class="gobtn" data-a="goto" data-v="${esc(g.to)}">${esc(g.label)} →</button>`).join('')}</div>`; }
@@ -75,7 +98,7 @@ const go = (page) => { ui.bmore = false; ui.searchOpen = false; ui.page = page; 
 function tick() { const e = $('#clock'); if (e) { const left = Math.max(0, 480 - Math.floor((Date.now() - ui.o.started) / 1000)); e.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0'); } }
 const val = (id) => { const e = $('#' + id); const v = e ? e.value.trim() : ''; if (e) e.value = ''; return v; };
 const ROUTES = [
-  [/calculat/, 'Tools/Calculators', 'Calculators'], [/reference|range|normal value/, 'Tools/Ranges', 'Reference ranges'],
+  [/calculat/, 'Tools/Calculators', 'Calculators'],
   [/x-?ray|radiolog|\bct\b|imaging|\becgs?\b.*(more|practi|library)|free resource|\blinks?\b|guideline/, 'Links', 'Links'],
   [/osce|station|history taking|patient simulator/, 'Practice/OSCE', 'OSCE practice'], [/prescri|\bpsa\b|drug chart/, 'Practice/Prescribing', 'Prescribing'], [/consultant|talk.*through/, 'Practice/Consultant', 'Your consultant'], [/question|quiz|\bsba\b|\babg\b|mock/, 'Practice/Questions', 'Questions'],
   [/score|result|gap|weak|stats|passmed|quesmed/, 'Gaps', 'Your stats'], [/case|portfolio|folder|block|placement|reflection|clerk/, 'Placement', 'Your cases'],
@@ -83,7 +106,7 @@ const ROUTES = [
 ];
 const routeFor = (t) => { const l = t.toLowerCase(), r = ROUTES.find(([re]) => re.test(l)); if (!r) return null; return r[1].startsWith('url:') ? { url: r[1].slice(4), label: r[2] } : { to: r[1], label: 'Go to ' + r[2] }; };
 const isNav = (t) => /where|how (do|can) i|find|go to|take me|open|add|change|upload|show me|get to|need/i.test(t);
-function goTo(v) { const [p, sub] = v.split('/'); if (p === 'Tools') { ui.askOpen = false; if (sub === 'Ranges') openWin('ranges'); else { ui.toolsOpen = true; render(); } return; } if (p === 'Practice' && sub) ui.mode = sub; go(p); }
+function goTo(v) { const [p, sub] = v.split('/'); if (p === 'Tools') { ui.askOpen = false; ui.toolsOpen = true; render(); return; } if (p === 'Practice' && sub) ui.mode = sub; go(p); }
 // No signal, or the AI couldn't be reached for that reason: say so, and give the question as a prompt to keep (job 4).
 const OFFLINE_MSG = "You're offline, so your AI can't answer right now. Here's your question as a prompt: copy it, or send it once you have a signal.";
 const NONET_MSG = (e) => e.message + " Here's your question as a prompt: copy it into your AI, or send it again later.";
@@ -131,9 +154,7 @@ Object.assign(act, {
 Object.assign(act, {
   p1toggle: () => { ui.p1 = !paneOpen(); render(); }
 });
-Object.assign(act, {
-  install: async () => { const e = ui.installEvt; if (!e) return; e.prompt(); await e.userChoice; ui.installEvt = null; render(); }
-});
+// install: see install.js
 Object.assign(act, {
   askundo: () => { if (!ui.undo) return; db = JSON.parse(ui.undo); ui.undo = null; syncMyTopics(db.myTopics); save(); ui.askLog.push({ me: false, text: 'Undone.' }); render(); },
   askdo: async (v) => { const [d, t] = v.split('|'), it = { do: d, topic: t, fromLast: d === 'note', useLast: d === 'cards' }; const last = lastAnswer(); ui.askLog.push({ me: false, text: '...' }); render(); const m = ui.askLog[ui.askLog.length - 1]; const keep = ui.askLog.pop(); ui.askLog.push(keep); try { if (d === 'note') it.text = last; Object.assign(m, await runIntent(it, '')); } catch (e) { m.text = aiMsg(e); } render(); }

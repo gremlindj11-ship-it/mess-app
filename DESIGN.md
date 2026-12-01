@@ -30,7 +30,7 @@ Every screen should feel like the same calm, careful app. `tests/ui-audit.test.j
 ## Map and names (30 Nov 2026; Mess moves to this in stages)
 - **The condition is the unit.** Everything about a condition hangs off its topic: Story, Notes, Cards, Questions, Cases, Sources. Systems (Cardiovascular, Respiratory, …, My topics) group topics. "Folder" means a topic or a system, nothing else.
 - **Topics is where things live; Practice is how you study them.** Anything a student makes is filed in a topic (or Unsorted, with a suggestion). Any session can start from Home, Practice or a topic.
-- **Five sections:** Home, Topics, Practice, Placement, Me, plus one search at the top. An exam (AKT, CPSA) is a filter, never a place.
+- **Four tabs (1 Dec 2026):** Home, Study, Placement, Me. Study holds Topics, Practice, Stats and Links, switched by a row of `seg` buttons at the top (`studyNav()` in flow.js); the Study tab goes back to the last of them used. A question set or OSCE station under way shows a slim bar on every other page (`sessBar()`): Resume or End. Names may change after the card sort. An exam (AKT, CPSA) is a filter, never a place.
 - **Same names everywhere:** Cards (not Flashcards), Questions, Story, Notes, Cases, Sources, Related, Unsorted.
 - **Nothing pops up by itself.** No pop-up, sheet or nudge opens on load; nudges sit in the page and can be dismissed.
 
@@ -60,7 +60,7 @@ Every screen should feel like the same calm, careful app. `tests/ui-audit.test.j
 - **Capital letters** at the start of labels; no full stops on button labels.
 
 ## Phones (under 760 px)
-- **Navigation:** a bottom bar (Today, Practice, Stats, Topics, More); no side rail.
+- **Navigation:** a bottom bar (Home, Study, Placement, Me, and More for Tools and installing); no side rail.
 - **Tap targets** are at least 34 px. ✓ (anything under 32 px is flagged)
 - **No sideways scrolling,** neither of the page nor of boxes inside it. ✓ Use a dropdown or a vertical layout instead (e.g. the day timeline goes vertical on phones).
 - **No small scroll boxes inside the page** unless they're meant to scroll (chat, menus). ✓ (flagged to look at)

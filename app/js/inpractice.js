@@ -44,7 +44,7 @@ function practicePage(p) {
   const source = safe ? `<p class="s m" style="margin:0 0 2px">Official source</p><p style="margin:0"><a class="rlink" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src || p.url)} ↗</a></p>` : `<p class="s m" style="margin:0">No source is pinned for this one yet.</p>`;
   return `<section class="tpage ppage"><button class="tlink s" data-a="practiceback">← ${esc(PRACTICE_NAME)}</button><h1 style="margin:8px 0 2px;font-size:clamp(28px,4vw,44px)">${esc(n)}</h1><div class="s m" style="margin-bottom:12px">${esc(PRACTICE_NAME)} · ${esc(p.area)}${p.al.length ? ' · also ' + esc(p.al.slice(0, 3).join(', ')) : ''}</div>${where}
   <div class="card" style="max-width:640px"><p style="margin:0 0 6px"><b>Not written yet</b>${flag ? '' : tinyQ(askTeach)}</p><p class="s m" style="margin:0 0 14px">Mess hasn't written this one. ${safe ? 'Until it has, read it at the source.' : 'It is listed so you know it comes up.'}</p>${source}</div>
-  ${p.rel.length ? `<h3 class="pgh">Comes up with</h3><div class="row" style="gap:6px">${p.rel.filter(x => TOPICS.has(x)).map(pTopicChip).join('')}</div>` : ''}${p.drugs.length ? `<h3 class="pgh">Drugs</h3><div class="row" style="gap:6px">${p.drugs.filter(x => TOPICS.has(x)).map(pTopicChip).join('')}</div>` : ''}</section>`;
+  ${p.rel.length ? `<h3 class="pgh">Comes up with ${NOT_CHECKED}</h3><div class="row" style="gap:6px">${p.rel.filter(x => TOPICS.has(x)).map(pTopicChip).join('')}</div>` : ''}${p.drugs.length ? `<h3 class="pgh">Drugs ${NOT_CHECKED}</h3><div class="row" style="gap:6px">${p.drugs.filter(x => TOPICS.has(x)).map(pTopicChip).join('')}</div>` : ''}</section>`;
 }
 
 Object.assign(act, {

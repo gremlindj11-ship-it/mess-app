@@ -14,6 +14,8 @@ const args = process.argv.slice(2), dir = args[0], opt = (k) => { const i = args
 if (!dir || !existsSync(join(dir, 'questions.json'))) { console.log('✗ give a folder that has a questions.json'); process.exit(1); }
 const csv = (t) => { const rows = []; let row = [], f = '', q = false; t = t.replace(/^﻿/, ''); for (let i = 0; i < t.length; i++) { const c = t[i]; if (q) { if (c === '"' && t[i + 1] === '"') { f += '"'; i++; } else if (c === '"') q = false; else f += c; } else if (c === '"') q = true; else if (c === ',') { row.push(f); f = ''; } else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; row.push(f); rows.push(row); row = []; f = ''; } else f += c; } if (f || row.length) { row.push(f); rows.push(row); } return rows.filter(r => r.some(x => x.trim())); };
 const objs = (p) => { const [h, ...rs] = csv(readFileSync(p, 'utf8')); return rs.map(r => Object.fromEntries(h.map((k, i) => [k.trim().toLowerCase(), (r[i] || '').trim()]))); };
+// A model family checks nothing it wrote, whatever name it runs under (gpt, gptoss, codex, openai are one family).
+const fam = (n) => /codex|gpt|openai/.test(n) ? 'gpt' : /claude|anthropic/.test(n) ? 'claude' : /gemini|google/.test(n) ? 'gemini' : n;
 const sha = (s) => createHash('sha256').update(s).digest('hex'), cq = (s) => '"' + String(s ?? '').replace(/"/g, '""') + '"';
 
 const file = JSON.parse(readFileSync(join(dir, 'questions.json'), 'utf8')), QS = file.questions || [], WRITER = String(file.writer || '').toLowerCase();
@@ -27,7 +29,11 @@ const isCalc = (q) => q.kind === 'calculation';
 // The wording a checker's verdict belongs to. Change any of it and the verdict no longer counts.
 const stamp = (q) => sha(JSON.stringify([q.stem, q.task, isCalc(q) ? [q.given, q.expr, q.answer, q.unit] : q.options.map(o => [o.t, o.role, o.rows, o.why || '']), q.idea, q.nugget ? [q.nugget.t, q.nugget.rows] : ''])).slice(0, 12);
 // The order students see: fixed by the question's own text, so no model chooses where the right answer sits.
-const order = (q) => q.options.map((o, i) => [sha(q.id + '|' + o.t), i]).sort((a, b) => a[0] < b[0] ? -1 : 1).map(x => x[1]);
+// The key's place is spread across the topic: questions are ranked by a hash of their id, and the k-th one has its key
+// at place k (wrapping round its own option count), so a topic's keys don't bunch on one letter by chance.
+const KEYRANK = new Map((QS || []).filter(q => q && q.kind !== 'calculation').map(q => [q.id, sha('rank|' + q.id)]).sort((a, b) => a[1] < b[1] ? -1 : 1).map(([id], k) => [id, k]));
+const order = (q) => { const rest = q.options.map((o, i) => [sha(q.id + '|' + o.t), i]).filter(x => x[1] !== 0).sort((a, b) => a[0] < b[0] ? -1 : 1).map(x => x[1]);
+  const at = (KEYRANK.get(q.id) ?? 0) % q.options.length; return [...rest.slice(0, at), 0, ...rest.slice(at)]; };
 const calc = (q) => { if (!/^[\w\s+\-*/().]+$/.test(q.expr || '')) return NaN; const k = Object.keys(q.given || {}); try { return Function(...k, `"use strict"; return (${q.expr});`)(...k.map(x => q.given[x])); } catch { return NaN; } };
 
 // ---- The flaw check ----
@@ -80,7 +86,7 @@ for (const q of QS) {
 if (!/^[a-z0-9-]+$/.test(WRITER)) fail.push('questions.json must say who wrote it: "writer": "claude"');
 
 // ---- What the checkers have said ----
-const reads = readdirSync(dir).filter(f => /^qcheck\.[a-z0-9-]+\.csv$/.test(f)).map(f => ({ who: f.split('.')[1], rows: objs(join(dir, f)) })).filter(r => r.who !== WRITER);
+const reads = readdirSync(dir).filter(f => /^qcheck\.[a-z0-9-]+\.csv$/.test(f)).map(f => ({ who: f.split('.')[1], rows: objs(join(dir, f)) })).filter(r => fam(r.who) !== fam(WRITER));
 const CHECKS = ['blind_answer', 'key_right', 'wrong_options_wrong', 'one_best_answer', 'no_flaws', 'right_level', 'feedback_right'];
 const passed = (q) => reads.filter(r => r.rows.some(x => x.id === q.id && x.stamp === stamp(q) && x.verdict === 'agreed' && CHECKS.every(c => /^(yes|n\.a\.)/.test(x[c] || '')))).map(r => r.who);
 const agreed = (q) => passed(q).length >= 2;
@@ -114,7 +120,7 @@ if (PACKET) {
     console.log(`✓ ${PACKET}: ${items.length} items to check (${reals.length} questions and ${plants.length} planted wrong ones, not marked)`); process.exit(0);
   }
   if (!/^[a-z0-9-]+$/.test(NAME)) { console.log('✗ say who is checking: --name gpt'); process.exit(1); }
-  if (NAME === WRITER) { console.log(`✗ ${NAME} wrote these questions, so it can't check them`); process.exit(1); }
+  if (fam(NAME) === fam(WRITER)) { console.log(`✗ ${NAME} wrote these questions, so it can't check them`); process.exit(1); }
   const was = JSON.parse(readFileSync(PACKET, 'utf8')).items.map(i => i.id).sort().join(), now = items.map(i => i.id).sort().join();
   if (was !== now) { console.log('✗ the questions have changed since this packet was made. Make a new packet and check that.'); process.exit(1); }
   const ans = JSON.parse(readFileSync(ANSWERS, 'utf8')), by = Object.fromEntries(ans.map(a => [a.id, a]));
@@ -143,4 +149,4 @@ if (fail.length) { fail.forEach(f => console.log('✗ ' + f)); console.log(`\n${
 const at = QS.filter(q => !isCalc(q)).map(q => 'ABCDE'[order(q).indexOf(0)]).join(' ');
 console.log(`✓ ${dir}: ${QS.length} question(s) pass the flaw check${at ? ` (the right answers sit at: ${at})` : ''}`);
 QS.forEach(q => { const p = passed(q); console.log(`  ${agreed(q) ? 'agreed' : 'not yet agreed'}: ${q.id} (${p.length ? 'passed by ' + p.join(', ') : 'no checker has passed this wording'})`); });
-if (has('--ship') && !QS.every(agreed)) { console.log('✗ not every question is agreed by two checkers'); process.exit(1); }
+if (has('--ship') && (!QS.length || !QS.every(agreed))) { console.log('✗ not every question is agreed by two checkers'); process.exit(1); }

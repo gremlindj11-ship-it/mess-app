@@ -21,6 +21,8 @@ let db = FRESH();
 try { db = { ...db, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch (e) {}
 // Sample data saved before 28 Nov carried built-in clinical flashcards with no checked source; drop them.
 if (SAMPLE && Array.isArray(db.cards)) db.cards = db.cards.filter(c => !(c && /^(ks\d+|ka[12]|ke1)$/.test(c.id)));
+// The reference ranges box was removed on 30 Nov (it came from a revision site); forget it if it was left open.
+if (Array.isArray(db.wins)) db.wins = db.wins.filter(w => !(w && w.id === 'ranges'));
 syncMyTopics(db.myTopics);
 const ui = { page: db.setupDone ? 'Today' : 'intro', step: 0, mode: 'OSCE', toolsOpen: false, calc: 'Basic', basic: { disp: '0', acc: null, op: null, fresh: true },
   askOpen: false, askLog: [], report: false, curId: null, open: {}, folderOpen: {}, search: '', filter: 'All',
@@ -84,4 +86,4 @@ function sampleDB() {
   return d;
 }
 function sampleOn() { try { localStorage.setItem('mso.sample', '1'); } catch (e) {} SAMPLE = true; KEY = SAMPLE_KEY; db = sampleDB(); syncMyTopics(db.myTopics); save(); theme(); ui.page = 'Today'; window.scrollTo(0, 0); render(); }
-function sampleOff() { try { localStorage.removeItem('mso.sample'); localStorage.removeItem(SAMPLE_KEY); } catch (e) {} SAMPLE = false; KEY = REAL_KEY; db = FRESH(); try { db = { ...db, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch (e) {} syncMyTopics(db.myTopics); theme(); ui.page = db.setupDone ? 'Today' : 'intro'; window.scrollTo(0, 0); render(); }
+function sampleOff() { try { localStorage.removeItem('mso.sample'); localStorage.removeItem(SAMPLE_KEY); } catch (e) {} SAMPLE = false; KEY = REAL_KEY; db = FRESH(); try { db = { ...db, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch (e) {} if (Array.isArray(db.wins)) db.wins = db.wins.filter(w => !(w && w.id === 'ranges')); syncMyTopics(db.myTopics); theme(); ui.page = db.setupDone ? 'Today' : 'intro'; window.scrollTo(0, 0); render(); }

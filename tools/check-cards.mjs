@@ -1,0 +1,122 @@
+// Mess-made flashcards: the flaw check by script, the by-hand check and the consensus. Same rules as questions
+// (tools/check-questions.mjs): every card rests on agreed statement rows, two checkers that didn't write it must pass
+// the wording as it stands, and a packet has planted wrong cards in it so a checker that passes anything is thrown out.
+//   node tools/check-cards.mjs <folder>                                   flaw check, then says which cards are agreed
+//   node tools/check-cards.mjs <folder> --read                            the cards as a student sees them
+//   node tools/check-cards.mjs <folder> --packet <file>                   a packet for a checker (planted wrong cards mixed in, not marked)
+//   node tools/check-cards.mjs <folder> --packet <file> --answers <file> --name qwen    marks it and writes ccheck.<name>.csv
+//   add --ship to fail unless every card is agreed
+//
+// cards.json: { "topic": "Hypertension", "writer": "gpt", "written": "2026-12-01",
+//   "cards": [ { "id": "hbp-confirm", "kind": "recall|why|trap", "front": "A question ending in ?", "back": "The short answer",
+//                "rows": [10, 11], "story_step": "What counts as high" } ] }
+// Card rules, from SuperMemo's minimum information principle and Matuschak's prompt rules: one idea a card, a precise
+// question with one right answer, a short answer, makes sense on its own, worth knowing.
+import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
+import { allowSend } from './rights.mjs';
+import { join } from 'node:path';
+import { createHash } from 'node:crypto';
+
+const args = process.argv.slice(2), dir = args[0], opt = (k) => { const i = args.indexOf(k); return i > 0 ? args[i + 1] : ''; }, has = (k) => args.includes(k);
+if (!dir || !existsSync(join(dir, 'cards.json'))) { console.log('✗ give a folder that has a cards.json'); process.exit(1); }
+const csv = (t) => { const rows = []; let row = [], f = '', q = false; t = t.replace(/^﻿/, ''); for (let i = 0; i < t.length; i++) { const c = t[i]; if (q) { if (c === '"' && t[i + 1] === '"') { f += '"'; i++; } else if (c === '"') q = false; else f += c; } else if (c === '"') q = true; else if (c === ',') { row.push(f); f = ''; } else if (c === '\n') { row.push(f); rows.push(row); row = []; f = ''; } else if (c !== '\r') f += c; } if (f || row.length) { row.push(f); rows.push(row); } return rows; };
+const objs = (p) => { const [h, ...rs] = csv(readFileSync(p, 'utf8')); return rs.map(r => Object.fromEntries(h.map((k, i) => [k.trim().toLowerCase(), (r[i] || '').trim()]))); };
+const sha = (s) => createHash('sha256').update(s).digest('hex'), cq = (s) => '"' + String(s ?? '').replace(/"/g, '""') + '"';
+
+let file; try { file = JSON.parse(readFileSync(join(dir, 'cards.json'), 'utf8')); } catch (e) { console.log(`✗ ${dir}/cards.json is not valid JSON: ${e.message}`); process.exit(1); }
+if (!file || !Array.isArray(file.cards) || file.cards.some(c => !c || typeof c !== 'object' || typeof c.front !== 'string' || typeof c.back !== 'string')) { console.log('✗ cards.json needs "cards": a list of cards, each with a text "front" and "back"'); process.exit(1); }
+const CS = file.cards, WRITER = String(file.writer || '').toLowerCase();
+// A model family checks nothing it wrote, whatever name it runs under (gpt, gptoss, codex, openai are one family).
+const fam = (n) => /codex|gpt|openai/.test(n) ? 'gpt' : /claude|anthropic/.test(n) ? 'claude' : /gemini|google/.test(n) ? 'gemini' : n;
+const CF = ['claims.csv', 'statements.csv'].find(f => existsSync(join(dir, f))) || 'statements.csv', claims = existsSync(join(dir, CF)) ? objs(join(dir, CF)) : [];
+const cons = existsSync(join(dir, 'consensus.csv')) ? Object.fromEntries(objs(join(dir, 'consensus.csv')).map(r => [r.row, r.status])) : {};
+const claim = (n) => claims[n - 2], sentence = (c) => `${c.subject} ${c.relation} ${c.object}`.replace(/\s+/g, ' ').trim();
+const nums = (s) => (String(s).replace(/(\d),(\d{3})/g, '$1$2').match(/\d+(\.\d+)?/g) || []);
+const wc = (s) => String(s || '').trim().split(/\s+/).filter(Boolean).length;
+const steps = existsSync(join(dir, 'story.json')) ? (JSON.parse(readFileSync(join(dir, 'story.json'), 'utf8')).steps || []).map(s => s.h) : null;
+// The wording a checker's verdict belongs to. Change any of it and the verdict no longer counts.
+const stamp = (c) => sha(JSON.stringify([c.front, c.back, c.rows, c.kind])).slice(0, 12);
+
+// ---- The flaw check ----
+const KINDS = ['recall', 'why', 'trap'], fail = [], warn = [], seen = new Set(), fronts = new Set();
+for (const c of CS) {
+  const F = (m) => fail.push(`${c.id || '(no id)'}: ${m}`), W = (m) => warn.push(`${c.id}: ${m}`);
+  if (!/^[a-z0-9-]{3,60}$/.test(c.id || '') || seen.has(c.id)) F('needs its own id (lowercase letters, numbers, dashes)'); seen.add(c.id);
+  if (!KINDS.includes(c.kind)) F(`kind must be one of: ${KINDS.join(', ')}`);
+  if (!c.front || !c.back) { F('needs a front and a back'); continue; }
+  if (!/\?$/.test(c.front.trim())) F('the front must be one question ending in "?"');
+  if ((c.front.match(/\?/g) || []).length > 1) F('the front asks more than one question: one idea a card');
+  if (wc(c.front) > 35) F('the front is over 35 words: cut what does not change the answer');
+  if (wc(c.back) > 30) F('the back is over 30 words: one idea a card, so split it');
+  if (/^(yes|no)\b/i.test(c.back.trim())) F('a yes/no answer: ask for the thing itself, so the card can\'t be guessed');
+  if (fronts.has(c.front.trim().toLowerCase())) F('the same front as another card'); fronts.add(c.front.trim().toLowerCase());
+  if (/\b(NICE|BTS|SIGN|GOLD|BNF|CKS)\b/.test(c.front + ' ' + c.back)) F('names a body whose guidance Mess may not use');
+  if (c.back.length > 20 && c.front.toLowerCase().includes(c.back.toLowerCase().replace(/\.$/, ''))) F('the front gives the answer away');
+  if ((c.back.match(/,/g) || []).length >= 4) W('a list of 5 or more: lists are hard to remember as one card; split it or leave it to the story table');
+  if (/\b(always|never)\b/i.test(c.front)) W('an absolute in the front: check the rows say it as strongly');
+  if (steps && c.story_step && !steps.includes(c.story_step)) F(`story_step "${c.story_step}" is not a step heading in story.json`);
+  if (!Array.isArray(c.rows) || !c.rows.length) { F('points to no statement row'); continue; }
+  for (const n of c.rows) { if (!claim(n)) F(`points to row ${n}, which isn't in ${CF}`); else if (cons[n] !== 'agreed') F(`rests on row ${n}, which is not agreed`); }
+  const pool = c.rows.map(claim).filter(Boolean).map(x => sentence(x) + ' ' + x.numbers + ' ' + x.source_quote).join(' '), have = new Set(nums(pool));
+  for (const x of nums(c.front + ' ' + c.back)) if (!have.has(x)) F(`the number ${x} is in none of its rows`);
+}
+if (!/^[a-z0-9-]+$/.test(WRITER)) fail.push('cards.json must say who wrote it: "writer": "gpt"');
+
+// ---- What the checkers have said ----
+const reads = readdirSync(dir).filter(f => /^ccheck\.[a-z0-9-]+\.csv$/.test(f)).map(f => ({ who: f.split('.')[1], rows: objs(join(dir, f)) })).filter(r => fam(r.who) !== fam(WRITER));
+const CHECKS = ['blind_answer', 'answer_right', 'one_answer', 'stands_alone', 'one_idea', 'worth_knowing'];
+const passed = (c) => reads.filter(r => r.rows.some(x => x.id === c.id && x.stamp === stamp(c) && x.verdict === 'agreed' && CHECKS.every(k => /^yes/.test(x[k] || '')))).map(r => r.who);
+const agreed = (c) => passed(c).length >= 2;
+
+// ---- The by-hand check ----
+const PACKET = opt('--packet'), ANSWERS = opt('--answers'), NAME = opt('--name').toLowerCase();
+const PROMPT = `You are checking flashcards for Mess, a free study site for medical students. You did not write them. Try to break each one. Work only from the card and the quotes given here, never from memory.
+For every item, in this order:
+1. blind_answer: read only "front". Write the answer you would give in "your_blind_answer". Then read "back". "yes" if your answer means the same as the back; otherwise "no".
+2. answer_right: do the quotes say what the back says, for this question? "no" if the back says more than, less than or something different from the quotes (a changed number, strength, population or condition).
+3. one_answer: is the front precise enough that only one answer is right? "no" if another answer would also be right from the quotes.
+4. stands_alone: does the front make sense on its own, months later, without the story beside it? (It names the condition or the situation.)
+5. one_idea: does the card ask for one idea, not a list or several facts at once?
+6. worth_knowing: is this something a final-year medical student should know, not trivia?
+Verdict "agreed" only if all six are "yes"; otherwise "failed". Some items have been made wrong on purpose and are not marked.`;
+const item = (c, back = c.back) => ({ id: sha(stamp(c) + back).slice(0, 12), front: c.front, back, quotes: c.rows.map(n => `${claim(n).source}: ${claim(n).source_quote}`) });
+// A planted wrong card is a real front with another card's back (one that says something different).
+const packet = () => { const n = Math.max(2, Math.ceil(CS.length / 4)), pick = [...CS].sort((a, b) => sha('p' + a.id) < sha('p' + b.id) ? -1 : 1).slice(0, n);
+  const plants = pick.map(c => { const other = CS.filter(o => o.id !== c.id && o.back.trim().toLowerCase() !== c.back.trim().toLowerCase()).sort((a, b) => sha('b' + c.id + a.id) < sha('b' + c.id + b.id) ? -1 : 1)[0]; return other ? item(c, other.back) : null; }).filter(Boolean);
+  return { reals: CS.map(c => item(c)), plants }; };
+if (PACKET) {
+  allowSend(claims, 'make or mark a card packet for a model: it carries the quotes these cards rest on');
+  if (fail.length) { fail.forEach(f => console.log('✗ ' + f)); console.log('Fix the flaw check first.'); process.exit(1); }
+  const { reals, plants } = packet(); if (plants.length < 2) { console.log('✗ fewer than 3 cards with different answers, so a by-hand check can\'t be marked'); process.exit(1); }
+  const items = [...reals, ...plants].sort((a, b) => sha('o' + a.id) < sha('o' + b.id) ? -1 : 1);
+  if (!ANSWERS) {
+    writeFileSync(PACKET, JSON.stringify({ instructions: PROMPT, answer_format: `A JSON array, one object per item: {"id": "...", "your_blind_answer": "what you answered from the front alone", ${CHECKS.map(k => `"${k}": "yes|no"`).join(', ')}, "verdict": "agreed" or "failed", "notes": "one sentence, specific to this item, saying why"}`, items }, null, 1));
+    console.log(`✓ ${PACKET}: ${items.length} items to check (${reals.length} cards and ${plants.length} planted wrong ones, not marked)`); process.exit(0);
+  }
+  if (!/^[a-z0-9-]+$/.test(NAME)) { console.log('✗ say who is checking: --name qwen'); process.exit(1); }
+  if (fam(NAME) === fam(WRITER)) { console.log(`✗ ${NAME} wrote these cards, so it can't check them`); process.exit(1); }
+  const was = JSON.parse(readFileSync(PACKET, 'utf8')).items.map(i => i.id).sort().join(), now = items.map(i => i.id).sort().join();
+  if (was !== now) { console.log('✗ the cards have changed since this packet was made. Make a new packet and check that.'); process.exit(1); }
+  const ans = JSON.parse(readFileSync(ANSWERS, 'utf8')), by = Object.fromEntries(ans.map(a => [a.id, a]));
+  const missing = items.filter(i => !by[i.id]); if (missing.length) { console.log(`✗ ${missing.length} items have no answer. Nothing was saved.`); process.exit(1); }
+  const fooled = plants.filter(p => String(by[p.id].verdict).toLowerCase().trim() === 'agreed');
+  if (fooled.length) { console.log(`✗ ${NAME} agreed ${fooled.length} of ${plants.length} planted wrong cards, so this check can't be trusted. Nothing was saved.`); process.exit(1); }
+  const out = join(dir, `ccheck.${NAME}.csv`), lines = [['id', 'stamp', 'verdict', ...CHECKS, 'blind', 'notes'].join(',')];
+  CS.forEach(c => { const a = by[item(c).id]; lines.push([c.id, stamp(c), String(a.verdict).toLowerCase().trim(), ...CHECKS.map(k => String(a[k] || '').toLowerCase().trim()), cq(a.your_blind_answer), cq(a.notes)].join(',')); });
+  writeFileSync(out, lines.join('\n') + '\n');
+  const bad = CS.filter(c => String(by[item(c).id].verdict).toLowerCase().trim() !== 'agreed');
+  console.log(`✓ ${out}: ${CS.length - bad.length} agreed, ${bad.length} failed (checked by hand by ${NAME}; caught ${plants.length} of ${plants.length} planted wrong cards)`);
+  bad.forEach(c => console.log(`  failed ${c.id}: ${String(by[item(c).id].notes).slice(0, 240)}`)); process.exit(0);
+}
+
+if (has('--read')) {
+  const out = [`# ${file.topic}: cards to read`, '', 'Written by an AI model from the agreed statements. ' + (CS.length && CS.every(agreed) ? 'Checked by two other AI models.' : 'Not yet checked by two other AI models.') + ' Not reviewed by a doctor.', ''];
+  CS.forEach((c, n) => out.push(`## ${n + 1}. ${c.front}`, '', c.back, '', `*${c.kind} · rows ${c.rows.join(', ')}${c.story_step ? ' · ' + c.story_step : ''}*`, ''));
+  console.log(out.join('\n')); process.exit(fail.length ? 1 : 0);
+}
+
+warn.forEach(w => console.log('Check: ' + w));
+if (fail.length) { fail.forEach(f => console.log('✗ ' + f)); console.log(`\n${dir}: ${fail.length} problem(s) in the flaw check.`); process.exit(1); }
+console.log(`✓ ${dir}: ${CS.length} card(s) pass the flaw check`);
+CS.forEach(c => { const p = passed(c); console.log(`  ${agreed(c) ? 'agreed' : 'not yet agreed'}: ${c.id} (${p.length ? 'passed by ' + p.join(', ') : 'no checker has passed this wording'})`); });
+if (has('--ship') && (!CS.length || !CS.every(agreed))) { console.log(CS.length ? '✗ not every card is agreed by two checkers' : '✗ no cards'); process.exit(1); }

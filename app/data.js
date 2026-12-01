@@ -82,7 +82,7 @@ function sortMemory(text, typed) {
   return typed ? 'What it remembers' : 'Other files';
 }
 const DEFAULT_LIBRARY = [];
-const USED_IN = { 'Past questions': 'Used when Claude writes your questions', 'OSCEs from older years': 'Used when you practise OSCEs', 'Lecture slides': 'Used by Ask Claude and Consultant', 'Mnemonics and teaching points': 'Shows on Today as a reminder', 'What it remembers': 'Used everywhere Claude helps', 'Anki': 'Adds cards to Today and Gaps', 'Other files': 'Available to Claude everywhere' };
+const USED_IN = { 'Past questions': 'Used when Claude writes your questions', 'OSCEs from older years': 'Used when you practise OSCEs', 'Lecture slides': 'Used by Ask Claude and Consultant', 'Mnemonics and teaching points': 'Shows on Home as a reminder', 'What it remembers': 'Used everywhere Claude helps', 'Anki': 'Adds cards to Home and Stats', 'Other files': 'Available to Claude everywhere' };
 const INTRO = ['Introduces self and role', /my name|i am|i'm a|medical student/];
 const ICE = ['Ideas, concerns, expectations', /worr|concern|think (it|this)|what do you think|expect|hoping/];
 const STATIONS = [

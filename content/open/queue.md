@@ -59,6 +59,23 @@ Stroke's and type 2 diabetes's NHS pages are split over several pages; use them 
 
 No saved Elsewhere source yet for diabetic-ketoacidosis, acute-kidney-injury, urinary-tract-infection or hypothyroidism: leave those items uncovered.
 
+## Epilepsy, statistics and receptors (sources saved 30 Nov, from Sofia's revision list)
+Sofia's revision doc lists what to cover. Its tables are from memory and from guidance Mess may not use: **never read it as content or give it to a model.** Write only from the sources below.
+| Folder | Topic name in Mess | Saved sources |
+|---|---|---|
+| epilepsy | Epilepsy (adults and children, including the drugs) | nhs-epilepsy, nhs-sodium-valproate, nhs-lamotrigine, nhs-levetiracetam, nhs-carbamazepine, mhra-valproate-reproductive-risks, pmc12174947, pmc6352402, pmc11070715 |
+| febrile-seizure | Febrile seizure | nhs-febrile-seizures, pmc6352402 |
+| statistical-tests | Statistical tests (not yet a Mess topic: In practice) | pmc13677108, pmc11333961, pmc11506617 |
+| receptor-agonists-and-antagonists | Receptor agonists and antagonists (not yet a Mess topic: In practice) | pmc10941088, pmc6935684, pmc7564766 |
+
+- Drug management for epilepsy comes only from the NHS and MHRA pages (valproate: MHRA). No drug choice, dose or first-line order from a review.
+- No open source found for: ethosuximide (no NHS page), a UK first-line choice by seizure type, and a finals-level receptor primer (the three receptor reviews are research-level, so expect most items uncovered). Statistics has no NHS page; the three reviews are general.
+
+### Elsewhere in the world: epilepsy
+| Saved source | What it covers | Topics it serves |
+|---|---|---|
+| pmc13588522 | Taenia solium (pork tapeworm) and neurocysticercosis: how often it causes seizures and how it presents, where it is endemic. Its file has no single region: end each line with `\| @global` or `\| @LMIC` as the sentence says | epilepsy |
+
 ## Respiratory (re-traced from the old stories: NICE's reply, 26 Nov)
 | Folder | Topic name in Mess | Saved sources |
 |---|---|---|
@@ -68,6 +85,7 @@ No saved Elsewhere source yet for diabetic-ketoacidosis, acute-kidney-injury, ur
 | respiratory-failure | Respiratory failure | pmc6658637, pmc11486880 |
 
 No NHS or GOV.UK page exists for pleural effusion or respiratory failure (27 Nov: both 404), so those two can't pass stage 1 until one is found.
+Sofia, 27 Nov: no waiver. Both now have understanding statements from the CC BY reviews (28 Nov); management stays uncovered until a UK source turns up (each extraction-record.md says so).
 
 ### Elsewhere in the world: respiratory
 Saved sources for the fourth required group. Use them for any topic they bear on.
