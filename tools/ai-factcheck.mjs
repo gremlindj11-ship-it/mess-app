@@ -95,7 +95,9 @@ if (args.includes('--questions') || args.includes('--cards') || args.includes('-
     for (;;) { try { ans = await askSplit(part); break; } catch (e) { if (!e.nextModel || !list.length) throw e; console.log(`${model} refused (${e.message.slice(0, 60)}…), trying ${list[0]}`); model = list.shift(); } }
     if (i === 0) console.log(`Checking ${pk.items.length} ${LINKS ? 'link' : CARDS ? 'card' : 'question'} items of ${dir} with ${model}`);
     for (const a of ans) if (a && a.id && part.some(x => x.id === a.id) && !all.some(x => x.id === a.id)) all.push(a);
-    const miss = part.filter(x => !all.some(a => a.id === x.id)); if (miss.length) throw new Error('no answer for items ' + miss.map(m => m.id).join(', '));
+    let miss = part.filter(x => !all.some(a => a.id === x.id));
+    for (let t = 0; miss.length && t < 2; t++) { console.log(`no answer for ${miss.length} item(s), asking again`); const more = await askSplit(miss); for (const a of more) if (a && a.id && miss.some(x => x.id === a.id) && !all.some(x => x.id === a.id)) all.push(a); miss = part.filter(x => !all.some(a => a.id === x.id)); }
+    if (miss.length) throw new Error('no answer for items ' + miss.map(m => m.id).join(', '));
     await new Promise(s => setTimeout(s, 4000));
   }
   const name = CLAUDE ? 'claude' : GROQ ? (/llama/i.test(model) ? 'llama' : /qwen/i.test(model) ? 'qwen' : /kimi|moonshot/i.test(model) ? 'kimi' : /deepseek/i.test(model) ? 'deepseek' : /gpt-oss/i.test(model) ? 'gptoss' : 'groq') : 'gemini';
