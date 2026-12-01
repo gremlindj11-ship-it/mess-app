@@ -92,6 +92,8 @@ const passed = (q) => reads.filter(r => r.rows.some(x => x.id === q.id && x.stam
 const agreed = (q) => passed(q).length >= 2;
 
 // ---- The by-hand check ----
+// --agreed-json: the agreed questions (not calculations) with their options in the order students see, for tools/build-items.mjs. None if the flaw check fails.
+if (process.argv.includes('--agreed-json')) { process.stdout.write(JSON.stringify(fail.length ? [] : QS.filter(q => !isCalc(q) && agreed(q)).map(q => ({ ...q, options: order(q).map(i => q.options[i]) })))); process.exit(0); }
 const PACKET = opt('--packet'), ANSWERS = opt('--answers'), NAME = opt('--name').toLowerCase();
 const PROMPT = `You are checking exam-style questions for Mess, a free study site for medical students. You did not write them. Try to break each one. Work only from the scenario and the guideline quotes given here, never from memory.
 For every item, in this order:

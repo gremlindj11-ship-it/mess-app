@@ -69,6 +69,8 @@ const passed = (c) => reads.filter(r => r.rows.some(x => x.id === c.id && x.stam
 const agreed = (c) => passed(c).length >= 2;
 
 // ---- The by-hand check ----
+// --agreed-json: the agreed cards, for tools/build-items.mjs. None if the flaw check fails.
+if (process.argv.includes('--agreed-json')) { process.stdout.write(JSON.stringify(fail.length ? [] : CS.filter(agreed))); process.exit(0); }
 const PACKET = opt('--packet'), ANSWERS = opt('--answers'), NAME = opt('--name').toLowerCase();
 const PROMPT = `You are checking flashcards for Mess, a free study site for medical students. You did not write them. Try to break each one. Work only from the card and the quotes given here, never from memory.
 For every item, in this order:
