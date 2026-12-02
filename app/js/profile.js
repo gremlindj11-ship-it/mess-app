@@ -42,7 +42,7 @@ Object.assign(act, {
   pname: () => { const t = val('pname'); if (!t) return; db.profile.name = t.split(/\s+/)[0]; save(); render(); },
   pfedit: (k) => { ui.pEdit = k; render(); const n = $('#pf-' + k); if (n) n.focus(); },
   pfset: (v) => { const i = v.indexOf('|'); db.profile[v.slice(0, i)] = v.slice(i + 1); ui.pEdit = null; save(); render(); },
-  pfsave: (k) => { k = k || (document.activeElement && document.activeElement.dataset.pfk); if (!k) return; const v = val('pf-' + k); if (!v) return; db.profile[k] = k === 'name' ? v.split(/\s+/)[0] : v; ui.pEdit = null; save(); render(); },
+  pfsave: (k) => { k = k || (document.activeElement && document.activeElement.dataset.pfk); if (!k) return; const v = val('pf-' + k); if (!v && !db.profile[k]) { needText('pf-' + k, 'Type it in first, then Save'); return; } /* an empty box clears what was saved */ db.profile[k] = k === 'name' ? v.split(/\s+/)[0] : v; ui.pEdit = null; save(); render(); },
   pabout: () => { const t = val('pabout'); if (!t) return; db.profile = readProfile(t, db.profile); const u = t.match(/\b(?:at|from)\s+([A-Z][\w'-]*(?:\s+[A-Z][\w'-]*)*)/); if (u) db.profile.uni = u[1]; save(); render(); },
   plook: (v) => { const t = v || val('plook'); if (!t) return; const named = /^(ward chart|bright green|sunset red|sunset|sunrise|ocean blue|midnight|mud green|black and white|dusk|forest)$/i.test(t.trim()), c0 = named ? null : colourFrom(t), th = c0 ? null : pickTheme(t); if (th) { db.theme = th; ui.note = ''; } else { const c = c0 || colourFrom(t); if (c) { db.theme = 'custom'; db.customColour = c; db.customHi = ''; ui.note = ''; } else ui.note = "I don't know that one. Try another word, or use Custom to pick it."; } theme(); save(); render(); },
   scrap: (k) => { ui.scrap = k; render(); const e = $('#scraptext'); if (e) e.focus(); },
@@ -53,7 +53,7 @@ Object.assign(act, {
   playout: (v) => { const t = v || val('playout'); if (!t) return; const l = t.toLowerCase(), add = t.match(/^add\s+(.+)/i), rem = t.match(/^(?:remove|delete|drop)\s+(.+)/i); if (/presentation/.test(l)) db.layout = LAYOUTS.presentation.sections; else if (/clerk/.test(l)) db.layout = LAYOUTS.clerking.sections; else if (add) { const n = add[1].trim(); db.layout = [...db.layout, ['x_' + n.toLowerCase().replace(/\W+/g, '_'), n[0].toUpperCase() + n.slice(1), '']]; } else if (rem) db.layout = db.layout.filter(([, x]) => !x.toLowerCase().includes(rem[1].trim().toLowerCase())); else ui.note = 'Try "add ethics" or "remove concerns".'; save(); render(); }
 });
 Object.assign(act, {
-  memadd: () => { const t = val('memin'); if (t) addMemory(t); },
+  memadd: () => { const t = val('memin'); if (t) addMemory(t); else needText('memin', 'Type something about your course first'); },
   memrm: (v) => { db.memory.splice(+v, 1); save(); render(); },
   backup: backup,
   reports: () => { saveFile('mess-reports.json', JSON.stringify(db.reports, null, 2)); },

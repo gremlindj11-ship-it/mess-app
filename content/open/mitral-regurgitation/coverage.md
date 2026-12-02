@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 25. Checked by at least one checker: 25. **Agreed by two: 24.**
-- Checklist items: 43. **With an agreed statement: 13.** Partly: 17. Written but not agreed: 1. Nothing found in the sources: 12.
+- Statements written: 25. Checked by at least one checker: 25. **Agreed by two: 25.**
+- Checklist items: 43. **With an agreed statement: 13.** Partly: 18. Written but not agreed: 0. Nothing found in the sources: 12.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc10036770 | 14 | 13 |
+| pmc10036770 | 14 | 14 |
 | pmc11396481 | 4 | 4 |
 | nhs-mitral-valve-problems | 6 | 6 |
 | pmc8878614 | 1 | 1 |
@@ -32,7 +32,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 16 | Assessment | Echocardiographic measures of severity | agreed | 15 |
 | 17 | Assessment | What the ECG and chest X-ray may show | nothing found |  |
 | 18 | Assessment | Role of transoesophageal echocardiography | agreed | 16 |
-| 19 | Assessment | Role of stress echocardiography when symptoms and resting findings differ | written, not agreed | 17 |
+| 19 | Assessment | Role of stress echocardiography when symptoms and resting findings differ | partly | 17 |
 | 20 | Lifestyle | Physical activity advice | partly | 18 |
 | 21 | Lifestyle | Smoking and weight advice | nothing found |  |
 | 22 | Drug treatment | What medicines can achieve in mitral regurgitation | partly | 19 |

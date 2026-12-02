@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 21. Checked by at least one checker: 21. **Agreed by two: 17.**
-- Checklist items: 43. **With an agreed statement: 14.** Partly: 9. Written but not agreed: 3. Nothing found in the sources: 17.
+- Statements written: 21. Checked by at least one checker: 21. **Agreed by two: 21.**
+- Checklist items: 43. **With an agreed statement: 16.** Partly: 10. Written but not agreed: 0. Nothing found in the sources: 17.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-pericarditis | 8 | 7 |
-| pmc12263481 | 11 | 9 |
-| pmc9683083 | 2 | 1 |
+| nhs-pericarditis | 8 | 8 |
+| pmc12263481 | 11 | 11 |
+| pmc9683083 | 2 | 2 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Presentation | Clinical features of tamponade | nothing found |  |
 | 14 | Presentation | Clinical clues to associated myocardial involvement | nothing found |  |
 | 15 | Assessment | Typical ECG changes | agreed | 7, 9 |
-| 16 | Assessment | Inflammatory markers | written, not agreed | 10 |
+| 16 | Assessment | Inflammatory markers | agreed | 10 |
 | 17 | Assessment | Troponin and myocardial involvement | nothing found |  |
 | 18 | Assessment | Echocardiography for effusion and tamponade | partly | 11 |
 | 19 | Assessment | When cardiac magnetic resonance imaging adds information | agreed | 12 |
@@ -46,10 +46,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 31 | Special groups | Pericarditis associated with kidney failure | nothing found |  |
 | 32 | Outcomes | Recurrence and its impact | agreed | 18 |
 | 33 | Outcomes | Pericardial effusion and tamponade as complications | partly | 3, 19 |
-| 34 | Outcomes | Constrictive pericarditis | partly | 3, 20 |
+| 34 | Outcomes | Constrictive pericarditis | agreed | 3, 20 |
 | 35 | Telling it apart | Pericarditis and myopericarditis | partly | 21 |
-| 36 | Confused with | Acute myocardial infarction | written, not agreed | 16, 22 |
-| 37 | Confused with | Benign early repolarisation on ECG | written, not agreed | 22 |
+| 36 | Confused with | Acute myocardial infarction | partly | 16, 22 |
+| 37 | Confused with | Benign early repolarisation on ECG | partly | 22 |
 | 38 | Often missed | Pericarditis without the usual ECG pattern | agreed | 9 |
 | 39 | Often missed | Pericarditis when echocardiography shows no effusion | nothing found |  |
 | 40 | Why | Why a pericardial friction rub is heard | nothing found |  |
