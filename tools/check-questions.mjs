@@ -38,10 +38,10 @@ const calc = (q) => { if (!/^[\w\s+\-*/().]+$/.test(q.expr || '')) return NaN; c
 
 // ---- The flaw check ----
 const ROLES = ['key', 'elsewhere', 'do not', 'misconception'], KINDS = ['next step', 'threshold', 'safety', 'tell apart', 'why', 'calculation'];
-const fail = [], warn = [], seen = new Set();
+const fail = [], warn = [], seen = new Set(), heldItems = new Set(); // heldItems: rest on a row the numbers check holds; left out, not a fault
 const rowsOk = (q, rows, what) => { const F = (m) => fail.push(`${q.id}: ${m}`);
   if (!Array.isArray(rows) || !rows.length) return F(`${what} points to no claim`);
-  for (const n of rows) { if (!claim(n)) F(`${what} points to row ${n}, which isn't in ${cdir}/${CF}`); else if (cons[n] !== 'agreed') F(`${what} rests on row ${n}, which is not agreed`); } };
+  for (const n of rows) { if (!claim(n)) F(`${what} points to row ${n}, which isn't in ${cdir}/${CF}`); else if (cons[n] === 'held') heldItems.add(q.id); else if (cons[n] !== 'agreed') F(`${what} rests on row ${n}, which is not agreed`); } };
 for (const q of QS) {
   const F = (m) => fail.push(`${q.id || '(no id)'}: ${m}`), W = (m) => warn.push(`${q.id}: ${m}`);
   if (!/^[a-z0-9-]{3,60}$/.test(q.id || '') || seen.has(q.id)) F('needs its own id (lowercase letters, numbers, dashes)'); seen.add(q.id);
@@ -93,7 +93,7 @@ const agreed = (q) => passed(q).length >= 2;
 
 // ---- The by-hand check ----
 // --agreed-json: the agreed questions (not calculations) with their options in the order students see, for tools/build-items.mjs. None if the flaw check fails.
-if (process.argv.includes('--agreed-json')) { process.stdout.write(JSON.stringify(fail.length ? [] : QS.filter(q => !isCalc(q) && agreed(q)).map(q => ({ ...q, options: order(q).map(i => q.options[i]) })))); process.exit(0); }
+if (process.argv.includes('--agreed-json')) { process.stdout.write(JSON.stringify(fail.length ? [] : QS.filter(q => !isCalc(q) && !heldItems.has(q.id) && agreed(q)).map(q => ({ ...q, options: order(q).map(i => q.options[i]) })))); process.exit(0); }
 const PACKET = opt('--packet'), ANSWERS = opt('--answers'), NAME = opt('--name').toLowerCase();
 const PROMPT = `You are checking exam-style questions for Mess, a free study site for medical students. You did not write them. Try to break each one. Work only from the scenario and the guideline quotes given here, never from memory.
 For every item, in this order:
