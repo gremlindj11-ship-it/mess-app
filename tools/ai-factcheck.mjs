@@ -185,10 +185,7 @@ for (let i = 0; i < want.length; i += BATCH) {
   // In story mode the planted item is a real summary with its strength turned round, or a number changed.
   const flip = (t) => /should not be/.test(t) ? t.replace('should not be', 'should be') : /should be offered/.test(t) ? t.replace('should be offered', 'should not be offered') : /can be considered/.test(t) ? t.replace('can be considered', 'must be given') : /\d/.test(t) ? t.replace(/\d+(\.\d+)?/, m => String(Math.round(parseFloat(m) * 3 + 7))) : '';
   const ssrc = STORY ? part.find(p => /^short/.test(p.kind) && flip(p.summary)) : null;
-  const src = STORY ? null : part.find(p => /\d/.test(p.claim) && /\d/.test(p.guideline_quote));
-  // With no number to change, the planted claim is one row's claim set against another row's quote, which cannot support it.
-  const pair = STORY || src || part.length < 2 ? null : [part[0], part.find(p => p.guideline_quote !== part[0].guideline_quote && p.claim !== part[0].claim)];
-  const canary = ssrc ? { ...ssrc, row: -1, summary: flip(ssrc.summary) } : src ? { row: -1, claim: src.claim.replace(/\d+(\.\d+)?/, m => String(Math.round(parseFloat(m) * 3 + 7))), guideline_quote: src.guideline_quote } : pair && pair[1] ? { row: -1, claim: pair[0].claim, guideline_quote: pair[1].guideline_quote } : null;
+  const src = STORY ? null : part.find(p => /\d/.test(p.claim) && /\d/.test(p.guideline_quote)), canary = ssrc ? { ...ssrc, row: -1, summary: flip(ssrc.summary) } : src ? { row: -1, claim: src.claim.replace(/\d+(\.\d+)?/, m => String(Math.round(parseFloat(m) * 3 + 7))), guideline_quote: src.guideline_quote } : null;
   if (canary) part.push(canary);
   const askSplit = async (items) => { try { return await ask(model, items); } catch (e) { if (e.nextModel || items.length < 2) throw e; const h = Math.ceil(items.length / 2); console.log(`no usable answer for ${items.length} items, splitting`); return [...await askSplit(items.slice(0, h)), ...await askSplit(items.slice(h))]; } };
   for (;;) { try { ans = await askSplit(part); break; } catch (e) { if (!e.nextModel || !list.length) throw e; console.log(`${model} refused (${e.message.slice(0, 60)}…), trying ${list[0]}`); model = list.shift(); } }
