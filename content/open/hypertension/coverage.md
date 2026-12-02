@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 95. Checked by at least one checker: 95. **Agreed by two: 95.**
-- Checklist items: 49. **With an agreed statement: 42.** Partly: 4. Written but not agreed: 0. Nothing found in the sources: 3.
+- Statements written: 95. Checked by at least one checker: 95. **Agreed by two: 76.**
+- Checklist items: 49. **With an agreed statement: 42.** Partly: 3. Written but not agreed: 1. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-high-blood-pressure | 7 | 7 |
-| bihs-2025-resistant | 37 | 37 |
-| bihs-2024-young-onset | 21 | 21 |
-| bihs-2025-thresholds-targets | 6 | 6 |
+| bihs-2025-resistant | 37 | 29 |
+| bihs-2024-young-onset | 21 | 16 |
+| bihs-2025-thresholds-targets | 6 | 4 |
 | bihs-2024-referral-management | 7 | 7 |
-| clinmed-2026-secondary-hypertension | 7 | 7 |
-| bihs-2023-hypertensive-crisis | 10 | 10 |
+| clinmed-2026-secondary-hypertension | 7 | 6 |
+| bihs-2023-hypertensive-crisis | 10 | 7 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -50,7 +50,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 31 | Drug treatment | Treatment targets | agreed | 71, 72 |
 | 32 | Drug treatment | Do not combine an ACE inhibitor with an ARB | nothing found |  |
 | 33 | Drug treatment | Side effects and cautions of the main classes | agreed | 68, 69, 70 |
-| 34 | Drug treatment | Blood tests after starting or changing drugs | partly | 67 |
+| 34 | Drug treatment | Blood tests after starting or changing drugs | written, not agreed | 67 |
 | 35 | Drug treatment | Adherence and review | agreed | 64, 73 |
 | 36 | Resistant hypertension | What resistant hypertension is | agreed | 74, 75 |
 | 37 | Resistant hypertension | Pseudo-resistance | agreed | 73, 76 |

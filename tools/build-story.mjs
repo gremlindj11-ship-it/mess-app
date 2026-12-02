@@ -66,6 +66,20 @@ function build(dir) {
   const srcs = new Map(), srcFile = (id) => { if (!srcs.has(id)) { const f = new URL(`../content/open-sources/${id}.json`, import.meta.url); srcs.set(id, existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : null); } return srcs.get(id); };
   const shortOf = (c) => { const j = srcFile(c.source_id); if (!j) { E(`row ${claims.indexOf(c) + 2}: its source ${c.source_id || '(none)'} is not saved in content/open-sources`); return c.source_id || '?'; } return j.kind === 'article' ? `${(j.authors || '').split(/\s+/)[0]} ${j.year}` : j.kind === 'nhs' ? 'NHS' : 'GOV.UK'; };
 
+  // Rows held by the numbers check (a dose, threshold or time window with no second source; consensus.csv says "held") come
+  // out of the story by themselves: their points go, and so does any table, flow, guess-first or explain item resting on one,
+  // and any step left with no points. The big idea and the closing lines cannot lose a row quietly: they must be rewritten.
+  const isHeld = (r) => cons.get(r) === 'held', heldUsed = [];
+  { const keep = (p) => { if (p && isHeld(p.row)) { heldUsed.push(p.row); return false; } return true; }; const map = [];
+    st.steps = (st.steps || []).map((x, k) => { const y = { ...x, pts: (x.pts || []).filter(keep), more: (x.more || []).filter(keep) };
+      for (const v of ['table', 'flow']) if (y[v] && (y[v].claims || []).some(isHeld)) { heldUsed.push(...y[v].claims.filter(isHeld)); delete y[v]; }
+      if (!y.more.length) delete y.more; map[k] = y.pts.length ? true : false; return y; });
+    const idx = []; let n = 0; st.steps.forEach((y, k) => { idx[k] = map[k] ? n++ : -1; }); st.steps = st.steps.filter((y, k) => map[k]);
+    if (st.steps[0]) delete st.steps[0].bridge;
+    for (const v of ['predict', 'explain']) if (st[v] && ((st[v].rows || []).some(isHeld) || (v === 'predict' && idx[st[v].step] < 0))) { heldUsed.push(...(st[v].rows || []).filter(isHeld)); delete st[v]; }
+    if (st.predict) st.predict = { ...st.predict, step: idx[st.predict.step] };
+    if ((st.idea_rows || []).some(isHeld)) E(`the big idea rests on held row(s) ${(st.idea_rows || []).filter(isHeld).join(', ')}: rewrite it on rows that are not held`);
+    if (heldUsed.length) L(`${[...new Set(heldUsed)].length} held row(s) left out of the story (numbers check): ${[...new Set(heldUsed)].sort((a, b) => a - b).join(', ')}`); }
   // Stories written from a frozen source (NICE, BTS, SIGN, GOLD) live in app/assets/frozen.js as they stood at the stop. They are never rebuilt.
   if (claims.some(c => (sourceFor({ label: c.source, url: c.source_url }) || {}).use === 'frozen')) return { dir, frozen: true, errs, looks };
   // The thinking comes first: a story plan that answers all eight questions.

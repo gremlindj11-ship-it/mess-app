@@ -3,25 +3,25 @@
 Built by `node tools/link-gaps.mjs` from links.csv, coverage.csv "Confused with" items, the topic web and paths-wanted.json. Do not edit by hand.
 Ranked by need: a path needs it, then a look-alike pair, then related in the topic web; count only breaks ties. Nothing here is a claim: a wanted link is something to look for in a source (content pipeline stage 1), never to write from memory.
 
-## Wanted links (43)
+## Wanted links (45)
 
 | Pair | Need | Why | In the log now |
 |---|---|---|---|
 | Acute coronary syndrome ↔ Heart failure | a path needs it | Heart path; related in the topic web | waiting for checkers, rejected L1 |
 | Aortic stenosis ↔ Heart failure | a path needs it | Heart path; related in the topic web | waiting for checkers, waiting for checkers, waiting for checkers |
 | Atrial fibrillation ↔ Heart failure | a path needs it | Heart path; related in the topic web | waiting for checkers, waiting for checkers, rejected L1 |
+| Atrial fibrillation ↔ Stroke | a path needs it | Heart path; related in the topic web | waiting for checkers, waiting for checkers, waiting for checkers, waiting for checkers, waiting for checkers |
+| Chronic kidney disease ↔ Hypertension | a path needs it | Heart path; related in the topic web | waiting for checkers, rejected L1, waiting for checkers |
 | Heart failure ↔ Hypertension | a path needs it | Heart path; related in the topic web | waiting for checkers, waiting for checkers, waiting for checkers |
-| Atrial fibrillation ↔ Stroke | a path needs it | Heart path | waiting for checkers, waiting for checkers, waiting for checkers |
-| Chronic kidney disease ↔ Hypertension | a path needs it | Heart path | waiting for checkers |
-| Hypertension ↔ Stroke | a path needs it | Heart path | rejected L1 |
-| Acute coronary syndrome ↔ Angina | look-alike pair | look-alike in acute-coronary-syndrome checklist: "Acute coronary syndrome compared with stable angina"; look-alike in angina checklist: "Stable angina compared with an acute coronary syndrome"; related in the topic web | rejected L1, waiting for checkers, waiting for checkers, waiting for checkers, waiting for checkers |
+| Hypertension ↔ Stroke | a path needs it | Heart path; related in the topic web | rejected L1, waiting for checkers, rejected L1 |
+| Acute coronary syndrome ↔ Angina | look-alike pair | look-alike in acute-coronary-syndrome checklist: "Acute coronary syndrome compared with stable angina"; look-alike in angina checklist: "Stable angina compared with an acute coronary syndrome"; related in the topic web | waiting for checkers, waiting for checkers, waiting for checkers |
 | Asthma ↔ COPD | look-alike pair | look-alike in asthma checklist: "COPD"; look-alike in copd checklist: "Asthma"; related in the topic web | waiting for checkers |
 | Atrial fibrillation ↔ Atrial flutter | look-alike pair | look-alike in atrial-fibrillation checklist: "Distinguishing atrial fibrillation from atrial flutter"; look-alike in atrial-flutter checklist: "Flutter compared with atrial fibrillation"; related in the topic web | rejected L1, rejected L1, waiting for checkers |
 | Acute coronary syndrome ↔ Aortic dissection | look-alike pair | look-alike in aortic-dissection checklist: "Acute coronary syndrome"; related in the topic web | rejected L1 |
-| Acute coronary syndrome ↔ Pericarditis | look-alike pair | look-alike in pericarditis checklist: "Acute myocardial infarction"; related in the topic web | rejected L1, waiting for checkers |
+| Acute coronary syndrome ↔ Pericarditis | look-alike pair | look-alike in pericarditis checklist: "Acute myocardial infarction"; related in the topic web | waiting for checkers |
 | Abdominal aortic aneurysm ↔ Back pain | look-alike pair | look-alike in abdominal-aortic-aneurysm checklist: "Musculoskeletal back pain" | rejected L1, rejected L1 |
 | Abdominal aortic aneurysm ↔ Kidney stones | look-alike pair | look-alike in abdominal-aortic-aneurysm checklist: "Renal colic" | no candidate |
-| Acute coronary syndrome ↔ Pulmonary embolism | look-alike pair | look-alike in pulmonary-embolism checklist: "Heart attack and other causes of chest pain: what tells them apart" | waiting for checkers, waiting for checkers |
+| Acute coronary syndrome ↔ Pulmonary embolism | look-alike pair | look-alike in pulmonary-embolism checklist: "Heart attack and other causes of chest pain: what tells them apart" | waiting for checkers |
 | Acute kidney injury ↔ Chronic kidney disease | look-alike pair | look-alike in chronic-kidney-disease checklist: "Chronic kidney disease compared with acute kidney injury" | no candidate |
 | Aortic dissection ↔ Pulmonary embolism | look-alike pair | look-alike in aortic-dissection checklist: "Pulmonary embolism" | rejected L1 |
 | Aortic stenosis ↔ Mitral regurgitation | look-alike pair | look-alike in mitral-regurgitation checklist: "Aortic stenosis heard at the apex" | no candidate |
@@ -38,16 +38,18 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Sarcoidosis ↔ Systemic lupus erythematosus | look-alike pair | look-alike in sarcoidosis checklist: "Lupus pernio is a sign of sarcoidosis, not of lupus" | no candidate |
 | Sarcoidosis ↔ Tuberculosis | look-alike pair | look-alike in sarcoidosis checklist: "Tuberculosis: both cause granulomas and enlarged hilar nodes; what tells them apart" | no candidate |
 | Abdominal aortic aneurysm ↔ Hypertension | related in the topic web | related in the topic web | waiting for checkers |
-| Acute coronary syndrome ↔ Hyperlipidaemia | related in the topic web | related in the topic web | waiting for checkers, waiting for checkers, waiting for checkers, waiting for checkers, waiting for checkers |
-| Angina ↔ Hyperlipidaemia | related in the topic web | related in the topic web | waiting for checkers |
+| Acute coronary syndrome ↔ Hyperlipidaemia | related in the topic web | related in the topic web | waiting for checkers, waiting for checkers, waiting for checkers, waiting for checkers |
+| Angina ↔ Hyperlipidaemia | related in the topic web | related in the topic web | no candidate |
 | Aortic dissection ↔ Hypertension | related in the topic web | related in the topic web | rejected L1, waiting for checkers, rejected L1 |
 | Asthma ↔ Respiratory failure | related in the topic web | related in the topic web | no candidate |
 | COPD ↔ Respiratory failure | related in the topic web | related in the topic web | no candidate |
-| Deep vein thrombosis ↔ Pulmonary embolism | related in the topic web | related in the topic web | waiting for checkers, rejected L1, waiting for checkers, waiting for checkers, rejected L1, rejected L1 |
+| Deep vein thrombosis ↔ Pulmonary embolism | related in the topic web | related in the topic web | waiting for checkers, rejected L1, waiting for checkers, waiting for checkers, rejected L1 |
 | Heart failure ↔ Mitral regurgitation | related in the topic web | related in the topic web | no candidate |
 | Heart failure ↔ Pleural effusion | related in the topic web | related in the topic web | no candidate |
 | Hyperlipidaemia ↔ Peripheral arterial disease | related in the topic web | related in the topic web | waiting for checkers |
+| Hyperlipidaemia ↔ Stroke | related in the topic web | related in the topic web | rejected L1, waiting for checkers, waiting for checkers, waiting for checkers, waiting for checkers, waiting for checkers, waiting for checkers, waiting for checkers |
 | Infective endocarditis ↔ Mitral regurgitation | related in the topic web | related in the topic web | no candidate |
+| Infective endocarditis ↔ Stroke | related in the topic web | related in the topic web | waiting for checkers |
 | Pericarditis ↔ Pulmonary embolism | related in the topic web | related in the topic web | no candidate |
 | Pulmonary embolism ↔ Respiratory failure | related in the topic web | related in the topic web | waiting for checkers |
 
@@ -87,75 +89,74 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 - Systemic lupus erythematosus: Drug-induced lupus: what tells it apart
 - Systemic lupus erythematosus: Infection versus a flare
 
-## Wanted topics (60)
+## Wanted topics (59)
 
 | Topic | Need | Linked from | Links (still in play) |
 |---|---|---|---|
-| Stroke | a path needs it | Angina, Aortic stenosis, Atrial fibrillation, Atrial flutter, Hyperlipidaemia, Hypertension, Infective endocarditis, Mitral regurgitation, Peripheral arterial disease, Pulmonary embolism | 29 (23) |
-| Chronic kidney disease | a path needs it | Acute coronary syndrome, Aortic stenosis, Atrial fibrillation, Heart failure, Hyperlipidaemia, Hypertension | 10 (8) |
+| Anaemia | related in the topic web | Acute coronary syndrome, Chronic kidney disease, Heart failure, Respiratory failure, Systemic lupus erythematosus | 7 (3) |
 | Pneumonia | related in the topic web | COPD, Pulmonary embolism, Respiratory failure | 3 (2) |
 | Diabetes type 2 | related in the topic web | Hyperlipidaemia, Hypertension | 3 (2) |
+| Pre-eclampsia | related in the topic web | Hypertension, Stroke | 3 (2) |
 | Sleep apnoea | related in the topic web | Atrial fibrillation, Hypertension | 4 (2) |
 | Hyperthyroidism | related in the topic web | Atrial fibrillation | 1 (1) |
 | Lung cancer | related in the topic web | Pleural effusion | 1 (0) |
 | Nephrotic syndrome | related in the topic web | Hyperlipidaemia | 1 (0) |
-| Pre-eclampsia | related in the topic web | Hypertension | 2 (1) |
 | Sepsis | related in the topic web | Pulmonary embolism | 1 (0) |
-| Obesity | linked only | Acute coronary syndrome, Angina, Atrial fibrillation, Heart failure, Hyperlipidaemia, Hypertension, Pulmonary embolism | 10 (7) |
+| Transient ischaemic attack | related in the topic web | Stroke | 2 (1) |
 | Cardiomyopathy | linked only | Aortic stenosis, Atrial fibrillation, Atrial flutter, Heart failure, Infective endocarditis | 9 (5) |
-| Anaemia | linked only | Acute coronary syndrome, Heart failure, Respiratory failure, Systemic lupus erythematosus | 6 (3) |
-| Syncope | linked only | Aortic dissection, Aortic stenosis, Atrial flutter, Heart failure | 4 (2) |
+| Depression | linked only | Drug classes, Hyperlipidaemia, Stroke, Systemic lupus erythematosus | 4 (1) |
+| Obesity | linked only | Acute coronary syndrome, Heart failure, Hyperlipidaemia, Hypertension | 6 (3) |
 | Back pain | linked only | Abdominal aortic aneurysm, Aortic dissection, Infective endocarditis | 4 (0) |
-| Depression | linked only | Hyperlipidaemia, Pericarditis, Systemic lupus erythematosus | 3 (1) |
 | Inflammatory bowel disease | linked only | Hyperlipidaemia, Pericarditis, Pulmonary embolism | 3 (2) |
 | Pulmonary hypertension | linked only | Aortic stenosis, Mitral regurgitation, Pulmonary embolism | 5 (3) |
+| Syncope | linked only | Aortic stenosis, Atrial flutter, Heart failure | 3 (1) |
+| Urinary tract infection | linked only | Drug classes, Hypertension, Pulmonary embolism | 3 (1) |
+| Anxiety | linked only | Stroke, Systemic lupus erythematosus | 2 (0) |
 | Congenital heart disease | linked only | Atrial flutter, Infective endocarditis | 2 (2) |
 | Dementia | linked only | Hypertension, Peripheral arterial disease | 3 (3) |
-| Falls | linked only | Hypertension, Pulmonary embolism | 3 (1) |
+| Falls | linked only | Hypertension, Pulmonary embolism | 2 (0) |
 | HIV | linked only | Pleural effusion, Pulmonary embolism | 2 (2) |
+| Kidney stones | linked only | Chronic kidney disease, Sarcoidosis | 3 (2) |
 | Marfan syndrome | linked only | Abdominal aortic aneurysm, Aortic dissection | 3 (3) |
-| Menopause | linked only | Hyperlipidaemia, Systemic lupus erythematosus | 2 (2) |
 | Rheumatoid arthritis | linked only | Pericarditis, Pulmonary embolism | 2 (2) |
-| Urinary tract infection | linked only | Hypertension, Pulmonary embolism | 2 (1) |
 | Acute pancreatitis | linked only | Hyperlipidaemia | 1 (0) |
-| Acute respiratory distress syndrome | linked only | Respiratory failure | 1 (0) |
-| Anxiety | linked only | Systemic lupus erythematosus | 1 (0) |
-| Autonomic neuropathy | linked only | Hypertension | 1 (1) |
+| B12 deficiency | linked only | Drug classes | 1 (0) |
 | Bronchiolitis | linked only | Asthma | 1 (1) |
 | Cellulitis | linked only | Deep vein thrombosis | 1 (1) |
 | Constipation | linked only | Hyperlipidaemia | 1 (0) |
 | Croup | linked only | Asthma | 1 (1) |
-| Cushing's syndrome | linked only | Hypertension | 2 (0) |
+| Cushing's syndrome | linked only | Hypertension | 1 (0) |
 | Eczema | linked only | Asthma | 1 (1) |
 | Empyema | linked only | Pleural effusion | 1 (1) |
 | Gangrene | linked only | Peripheral arterial disease | 1 (1) |
+| Glomerulonephritis | linked only | Chronic kidney disease | 1 (1) |
 | GORD | linked only | Pulmonary embolism | 1 (0) |
 | Haemochromatosis | linked only | Heart failure | 1 (1) |
-| Hyperkalaemia | linked only | Hypertension | 1 (0) |
 | Hypertensive retinopathy | linked only | Hypertension | 1 (0) |
 | Hypoglycaemia | linked only | Hypertension | 1 (0) |
 | Incidental finding | linked only | Pulmonary embolism | 1 (0) |
-| Kidney stones | linked only | Sarcoidosis | 2 (1) |
 | Melanoma | linked only | Hypertension | 1 (1) |
+| Menopause | linked only | Systemic lupus erythematosus | 1 (1) |
 | Metabolic syndrome | linked only | Hyperlipidaemia | 1 (1) |
 | Myocarditis | linked only | Pericarditis | 1 (0) |
 | Osteoporosis | linked only | Sarcoidosis | 2 (2) |
 | Papilloedema | linked only | Hypertension | 1 (0) |
 | Parkinson's disease | linked only | Hypertension | 1 (0) |
-| Phaeochromocytoma | linked only | Hypertension | 5 (1) |
-| Postnatal care | linked only | Pulmonary embolism | 1 (1) |
-| Primary aldosteronism | linked only | Hypertension | 2 (1) |
+| Phaeochromocytoma | linked only | Hypertension | 3 (1) |
+| Polycystic kidney disease | linked only | Chronic kidney disease | 1 (1) |
+| Primary aldosteronism | linked only | Hypertension | 1 (0) |
 | Prostate cancer | linked only | Pulmonary embolism | 1 (1) |
 | Psoriasis | linked only | Hyperlipidaemia | 1 (1) |
 | Rhabdomyolysis | linked only | Hyperlipidaemia | 1 (0) |
 | Shock | linked only | Pulmonary embolism | 3 (1) |
+| Sickle cell disease | linked only | Stroke | 1 (1) |
 | Spinal cord injury | linked only | Pulmonary embolism | 1 (1) |
-| Tuberculosis | linked only | Pleural effusion | 9 (5) |
+| Tuberculosis | linked only | Pleural effusion | 8 (5) |
 
-## Held links (88): rejected, kept so they are not suggested again
+## Held links (86): rejected, kept so they are not suggested again
 
 | Why | Links |
 |---|---|
-| rejected L1: the row names both but says nothing about how they relate | 69 |
-| rejected L1: no relationship words in the quote | 19 |
+| rejected L1: the row names both but says nothing about how they relate | 70 |
+| rejected L1: no relationship words in the quote | 16 |
 Each one, with its row and full reason, is in links.csv.
