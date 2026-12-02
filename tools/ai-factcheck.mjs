@@ -78,22 +78,26 @@ async function ask(model, items, prompt) {
   throw new Error('no usable answer after 5 tries');
 }
 // Question mode: the packet and the marking both come from check-questions.mjs, so the planted wrong questions, the writer refusal and the stamp rules are the same as a by-hand check.
-if (args.includes('--questions')) {
-  if (STORY) { console.log('✗ --questions cannot be combined with --story'); process.exit(1); }
-  const cq = fileURLToPath(new URL('./check-questions.mjs', import.meta.url)), pkF = join(tmpdir(), `mess-q-packet-${process.pid}.json`), anF = join(tmpdir(), `mess-q-answers-${process.pid}.json`);
-  try { console.log(execFileSync(process.execPath, [cq, dir, '--packet', pkF], { encoding: 'utf8' }).trim()); }
+// Card mode is the same, with tools/check-cards.mjs and the folder's cards.json.
+if (args.includes('--questions') || args.includes('--cards') || args.includes('--links')) {
+  const CARDS = args.includes('--cards'), LINKS = args.includes('--links'), SLICE = LINKS && opt('--slice') ? ['--slice', opt('--slice')] : [];
+  if (STORY || (CARDS && args.includes('--questions'))) { console.log('✗ --questions, --cards and --story cannot be combined'); process.exit(1); }
+  const cq = fileURLToPath(new URL(LINKS ? './link-check.mjs' : CARDS ? './check-cards.mjs' : './check-questions.mjs', import.meta.url)), pkF = join(tmpdir(), `mess-q-packet-${process.pid}.json`), anF = join(tmpdir(), `mess-q-answers-${process.pid}.json`);
+  try { console.log(execFileSync(process.execPath, [cq, dir, '--packet', pkF, ...SLICE], { encoding: 'utf8' }).trim()); }
   catch (e) { console.log((e.stdout || e.message).trim()); process.exit(1); }
   const pk = JSON.parse(readFileSync(pkF, 'utf8')), qPrompt = pk.instructions + '\n\n' + pk.answer_format + '\nAnswer for every item, using its exact "id".';
   const list = await models(); let model = list.shift();
-  const all = [], B = GROQ ? 2 : Math.min(8, Math.max(2, Number(opt('--batch')) || 4));
+  const all = [], B = GROQ ? (LINKS ? 4 : 2) : Math.min(8, Math.max(2, Number(opt('--batch')) || 4));
   for (let i = 0; i < pk.items.length; i += B) {
     if (GROQ && i > 0) await new Promise(s => setTimeout(s, 61000));
     const part = pk.items.slice(i, i + B); let ans;
     const askSplit = async (items) => { try { return await ask(model, items, qPrompt); } catch (e) { if (e.nextModel || items.length < 2) throw e; const h = Math.ceil(items.length / 2); console.log(`no usable answer for ${items.length} items, splitting`); return [...await askSplit(items.slice(0, h)), ...await askSplit(items.slice(h))]; } };
     for (;;) { try { ans = await askSplit(part); break; } catch (e) { if (!e.nextModel || !list.length) throw e; console.log(`${model} refused (${e.message.slice(0, 60)}…), trying ${list[0]}`); model = list.shift(); } }
-    if (i === 0) console.log(`Checking ${pk.items.length} question items of ${dir} with ${model}`);
+    if (i === 0) console.log(`Checking ${pk.items.length} ${LINKS ? 'link' : CARDS ? 'card' : 'question'} items of ${dir} with ${model}`);
     for (const a of ans) if (a && a.id && part.some(x => x.id === a.id) && !all.some(x => x.id === a.id)) all.push(a);
-    const miss = part.filter(x => !all.some(a => a.id === x.id)); if (miss.length) throw new Error('no answer for items ' + miss.map(m => m.id).join(', '));
+    let miss = part.filter(x => !all.some(a => a.id === x.id));
+    for (let t = 0; miss.length && t < 2; t++) { console.log(`no answer for ${miss.length} item(s), asking again`); const more = await askSplit(miss); for (const a of more) if (a && a.id && miss.some(x => x.id === a.id) && !all.some(x => x.id === a.id)) all.push(a); miss = part.filter(x => !all.some(a => a.id === x.id)); }
+    if (miss.length) throw new Error('no answer for items ' + miss.map(m => m.id).join(', '));
     await new Promise(s => setTimeout(s, 4000));
   }
   const name = CLAUDE ? 'claude' : GROQ ? (/llama/i.test(model) ? 'llama' : /qwen/i.test(model) ? 'qwen' : /kimi|moonshot/i.test(model) ? 'kimi' : /deepseek/i.test(model) ? 'deepseek' : /gpt-oss/i.test(model) ? 'gptoss' : 'groq') : 'gemini';
@@ -181,7 +185,10 @@ for (let i = 0; i < want.length; i += BATCH) {
   // In story mode the planted item is a real summary with its strength turned round, or a number changed.
   const flip = (t) => /should not be/.test(t) ? t.replace('should not be', 'should be') : /should be offered/.test(t) ? t.replace('should be offered', 'should not be offered') : /can be considered/.test(t) ? t.replace('can be considered', 'must be given') : /\d/.test(t) ? t.replace(/\d+(\.\d+)?/, m => String(Math.round(parseFloat(m) * 3 + 7))) : '';
   const ssrc = STORY ? part.find(p => /^short/.test(p.kind) && flip(p.summary)) : null;
-  const src = STORY ? null : part.find(p => /\d/.test(p.claim) && /\d/.test(p.guideline_quote)), canary = ssrc ? { ...ssrc, row: -1, summary: flip(ssrc.summary) } : src ? { row: -1, claim: src.claim.replace(/\d+(\.\d+)?/, m => String(Math.round(parseFloat(m) * 3 + 7))), guideline_quote: src.guideline_quote } : null;
+  const src = STORY ? null : part.find(p => /\d/.test(p.claim) && /\d/.test(p.guideline_quote));
+  // With no number to change, the planted claim is one row's claim set against another row's quote, which cannot support it.
+  const pair = STORY || src || part.length < 2 ? null : [part[0], part.find(p => p.guideline_quote !== part[0].guideline_quote && p.claim !== part[0].claim)];
+  const canary = ssrc ? { ...ssrc, row: -1, summary: flip(ssrc.summary) } : src ? { row: -1, claim: src.claim.replace(/\d+(\.\d+)?/, m => String(Math.round(parseFloat(m) * 3 + 7))), guideline_quote: src.guideline_quote } : pair && pair[1] ? { row: -1, claim: pair[0].claim, guideline_quote: pair[1].guideline_quote } : null;
   if (canary) part.push(canary);
   const askSplit = async (items) => { try { return await ask(model, items); } catch (e) { if (e.nextModel || items.length < 2) throw e; const h = Math.ceil(items.length / 2); console.log(`no usable answer for ${items.length} items, splitting`); return [...await askSplit(items.slice(0, h)), ...await askSplit(items.slice(h))]; } };
   for (;;) { try { ans = await askSplit(part); break; } catch (e) { if (!e.nextModel || !list.length) throw e; console.log(`${model} refused (${e.message.slice(0, 60)}…), trying ${list[0]}`); model = list.shift(); } }

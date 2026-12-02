@@ -47,7 +47,8 @@ const ptFull = (p) => p && typeof p === 'object' && typeof p.full === 'string' ?
 function storyTable(tb, n, seen) {
   if (!tb || !Array.isArray(tb.head) || !Array.isArray(tb.rows) || tb.head.length < 2 || tb.head.length > 4) return '';
   const rows = tb.rows.filter(r => Array.isArray(r) && r.length === tb.head.length).slice(0, 12); if (!rows.length) return '';
-  return `<div class="stable"><table>${tb.cap ? `<caption>${esc(String(tb.cap))}</caption>` : ''}<thead><tr>${tb.head.map(h => `<th scope="col">${esc(String(h))}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, i) => i ? `<td>${storyText(String(c), n, seen)}</td>` : `<th scope="row">${storyText(String(c), n, seen)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  // On phones each row becomes a card (styles.css), so every cell carries its column name; the roles keep it a table for screen readers.
+  return `<div class="stable"><table role="table">${tb.cap ? `<caption>${esc(String(tb.cap))}</caption>` : ''}<thead role="rowgroup"><tr role="row">${tb.head.map(h => `<th scope="col" role="columnheader">${esc(String(h))}</th>`).join('')}</tr></thead><tbody role="rowgroup">${rows.map(r => `<tr role="row">${r.map((c, i) => i ? `<td role="cell" data-label="${esc(String(tb.head[i]))}">${storyText(String(c), n, seen)}</td>` : `<th scope="row" role="rowheader" data-label="${esc(String(tb.head[0]))}">${storyText(String(c), n, seen)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 // A step can carry one diagram: { cap, steps: [{ t } | { ask, paths: [{ if, then }] }], src }. It reads top to bottom:
 // a box, an arrow, the next box. A question lists its answers under it, each with what follows. Plain text, escaped.
@@ -63,8 +64,8 @@ const ptHTML = (p, n, seen) => `<li>${storyText(ptT(p), n, seen)}${ptFull(p) ? `
 const httpsOk = (u) => typeof u === 'string' && /^https:\/\/[^\s"'<>]+$/.test(u);
 function storyGaps(n, s) {
   if (!STORY[n] || !Array.isArray(s.gaps) || !s.gaps.length) return '';
-  const gs = s.gaps.filter(g => g && g.t), urls = [...new Set(gs.map(g => httpsOk(g.url) ? g.url : ''))], one = urls.length === 1 && urls[0];
-  return `<div class="sgaps"><h3>Not covered by an open source yet</h3><p class="s m" style="margin:0 0 6px">Mess only writes from sources that allow it. Read these in the guidance your course uses${one ? `: <a class="rlink" href="${esc(one)}" target="_blank" rel="noopener">where to read them ↗</a>` : ''}.</p><ul>${gs.map(g => `<li>${esc(String(g.t))}${!one && httpsOk(g.url) ? ` <a class="rlink" href="${esc(g.url)}" target="_blank" rel="noopener">Where to read it ↗</a>` : ''}</li>`).join('')}</ul></div>`;
+  const gs = s.gaps.filter(g => g && g.t), linkOk = (u) => httpsOk(u) && !outSite(u), urls = [...new Set(gs.map(g => linkOk(g.url) ? g.url : ''))], one = urls.length === 1 && urls[0];
+  return `<div class="sgaps"><h3>Not covered by an open source yet</h3><p class="s m" style="margin:0 0 6px">Mess only writes from sources that allow it. Read these in the guidance your course uses${one ? `: <a class="rlink" href="${esc(one)}" target="_blank" rel="noopener">where to read them ↗</a>` : ''}.</p><ul>${gs.map(g => `<li>${esc(String(g.t))}${!one && linkOk(g.url) ? ` <a class="rlink" href="${esc(g.url)}" target="_blank" rel="noopener">Where to read it ↗</a>` : ''}</li>`).join('')}</ul></div>`;
 }
 function storySources(n, s) {
   const own = !!STORY[n]; // a pack's story lists its labels too, but can't add credit lines or links here
@@ -81,7 +82,7 @@ function storySources(n, s) {
   if (!credits.length && !names.length) return '';
   let last = null;
   return `<details class="dd ddinline ssources"><summary class="tlink s">Sources (${credits.length || names.length}) ▾</summary>
-    <ul class="s">${credits.map(x => `<li>${esc(String(x.t))}${httpsOk(x.url) ? ` <a class="rlink" href="${esc(x.url)}" target="_blank" rel="noopener">Open ↗</a>` : ''}</li>`).join('')}${names.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+    <ul class="s">${credits.map(x => `<li>${esc(String(x.t))}${httpsOk(x.url) && !outSite(x.url) ? ` <a class="rlink" href="${esc(x.url)}" target="_blank" rel="noopener">Open ↗</a>` : ''}</li>`).join('')}${names.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
     ${rows.length ? `<details class="dd ddinline strace"><summary class="tlink s">Which source each point comes from (${rows.length}) ▾</summary><dl class="s">${rows.map(r => `${r[0] !== last ? `<dt>${esc(last = r[0])}</dt>` : ''}<dd>${esc(r[1])} <span class="ssrc">${esc(r[2])}</span></dd>`).join('')}</dl></details>` : ''}
   </details>`;
 }
@@ -90,7 +91,7 @@ function storyHTML(t) {
   const testAt = (t.kind === 'd' ? TEACH_D : TEACH_C).findIndex(x => x[0] === 'Test me');
   return `<div class="story" data-n="${esc(n)}">
     ${predTop(n, s)}<p class="sidea">${storyText(s.idea || '', n, seen)}</p>${steps.some(st => [...st.pts, ...(st.more || [])].some(ptWhy)) ? `<p class="s" style="margin:-6px 0 14px"><button class="tlink" data-a="whytoggle" aria-pressed="${whyOn()}">${whyOn() ? 'Hide why each point matters' : 'Show why each point matters'}</button></p>` : ''}
-    <ol class="ssteps">${steps.map((st, k) => `${k && st.bridge ? `<li class="sbridge" aria-hidden="true"><span>↓</span> ${esc(st.bridge)}</li>` : k ? '<li class="sbridge" aria-hidden="true"><span>↓</span></li>' : ''}<li class="sstep${fixHere(n, k) ? ' sfix' : ''}" id="sstep${k}">${fixHere(n, k) ? fixNoteHTML(n, k) : fixPast(n, k)}<h2><span class="snum">${k + 1}</span>${esc(st.h)}</h2><ul class="nlist">${st.pts.map(p => ptHTML(p, n, seen)).join('')}</ul>${storyFlow(st.flow, n, seen)}${storyTable(st.table, n, seen)}${predReveal(n, s, k)}${(st.more || []).length ? `<details class="dd ddinline smore"><summary class="tlink s">Go deeper ▾</summary><ul class="nlist">${st.more.map(p => ptHTML(p, n, seen)).join('')}</ul></details>` : ''}</li>`).join('')}</ol>
+    <ol class="ssteps">${steps.map((st, k) => `${k && st.bridge ? `<li class="sbridge" aria-hidden="true"><span>↓</span> ${esc(st.bridge)}</li>` : k ? '<li class="sbridge" aria-hidden="true"><span>↓</span></li>' : ''}<li class="sstep${fixHere(n, k) ? ' sfix' : ''}" id="sstep${k}">${fixHere(n, k) ? fixNoteHTML(n, k) : fixPast(n, k)}<h2><span class="snum">${k + 1}</span>${esc(st.h)}</h2><ul class="nlist">${st.pts.map(p => ptHTML(p, n, seen)).join('')}</ul>${storyFlow(st.flow, n, seen)}${storyTable(st.table, n, seen)}${predReveal(n, s, k)}${(st.more || []).length ? `<details class="dd ddinline smore"><summary class="tlink s">Go deeper ▾</summary><ul class="nlist">${st.more.map(p => ptHTML(p, n, seen)).join('')}</ul></details>` : ''}${typeof stepItemsHTML === 'function' ? stepItemsHTML(n, k) : ''}</li>`).join('')}</ol>
     ${(s.remember || []).length ? `<div class="sremember"><h3>If you remember nothing else</h3><ol>${s.remember.map(r => `<li>${storyText(r, n, seen)}</li>`).join('')}</ol></div>` : ''}
     ${storyGaps(n, s)}
     <div class="row" style="margin-top:18px">${testAt >= 0 ? `<button class="btn pri" data-a="tteach" data-v="${testAt}">✦ Test me${aiReady() ? '' : ' ↗'}</button>` : ''}<button class="btn" data-a="tview">Reference headings</button></div>
