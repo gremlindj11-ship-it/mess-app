@@ -1,0 +1,112 @@
+// Content pipeline stage 5 (claude/content-pipeline.md): every statement with a figure (a number, dose, time, age, rate or
+// proportion) must have the same figure in a SECOND saved source the register allows Mess to write from. Otherwise the
+// row is held: it stays out of evidence.js, items, links and stories (build-evidence.mjs and pipeline.mjs read numbers.csv).
+//   node tools/check-numbers.mjs <topic folder>           writes <folder>/numbers.csv and says what it found
+//   node tools/check-numbers.mjs <topic folder> --check   fails if numbers.csv is missing or out of date (the pipeline gate)
+//   node tools/check-numbers.mjs --all [--dry]            every content/open topic with a statements.csv (--dry: say, write nothing)
+// A second source is any saved source of the same topic (its statements' sources and its queue.md row) other than the
+// row's own, allowed for writing by content/rights.json. A figure counts as found when a sentence there has the same figure
+// (with the same unit; a bare number only matches a bare number) and shares at least two content words with the statement
+// besides units and the topic's name, so a "24 hours" about something else does not count. The sentence's address is written down so a reader can check it.
+// This is a script check, not a judgement: a "found" figure still goes to the two checkers with the rest of the row.
+import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
+import { join, basename } from 'node:path';
+import { pathToFileURL, fileURLToPath } from 'node:url';
+import { byId, mayWrite, objs } from './rights.mjs';
+
+const ROOT = fileURLToPath(new URL('..', import.meta.url)), OPEN = join(ROOT, 'content', 'open'), SRC = join(ROOT, 'content', 'open-sources');
+const args = process.argv.slice(2), has = (k) => args.includes(k);
+const WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, fifteen: 15, twenty: 20, thirty: 30, forty: 40, fifty: 50, hundred: 100, thousand: 1000, half: 0.5, twice: 2, third: 3, quarter: 4 };
+const UNIT = { '%': '%', 'per cent': '%', percent: '%', mg: 'mg', g: 'g', mcg: 'mcg', microgram: 'mcg', ml: 'ml', l: 'l', litre: 'l', mmol: 'mmol', mmhg: 'mmhg', kg: 'kg', h: 'hour', hr: 'hour', hour: 'hour', min: 'minute', minute: 'minute', second: 'second', day: 'day', week: 'week', month: 'month', year: 'year', time: 'time', fold: 'time', beat: 'beat', breath: 'breath', unit: 'unit', pregnancy: 'pregnancy', pregnancie: 'pregnancy', adult: 'adult', people: 'people', patient: 'patient', case: 'case' };
+const unitOf = (w) => { if (!w) return ''; const x = w.toLowerCase().replace(/^-/, '').trim(); return UNIT[x] || UNIT[x.replace(/s$/, '')] || ''; };
+const STOP = new Set('about above after again against also among because before being below between both could does doing during each from further have having into itself more most other over same should some such than that their them then there these they this those through under until very were what when where which while with would your people person patients patient often usually can may might will been the and for are not but has had its within least less around'.split(' '));
+const UNITWORDS = new Set(Object.keys(UNIT).flatMap(k => [k, k + 's']));
+
+// ---- figures in a statement ----
+const norm = (n) => String(n).replace(/[·]/g, '.').replace(/,(?=\d{3}\b)/g, '').replace(/\.0+$/, '');
+const NUM = String.raw`\d+(?:[.,·]\d+)?`, WORD = Object.keys(WORDS).join('|');
+export function figures(text) {
+  const t = ' ' + String(text).replace(/[–—]/g, '-') + ' ', out = [], seen = new Set();
+  const push = (value, unit, raw) => { const k = value + '|' + unit; if (!seen.has(k)) { seen.add(k); out.push({ value, unit, raw: raw.trim() }); } };
+  // digits: 24, 4.2, 4·5, 70-80, 70 to 80, 1:100, 2 in 100, 140/90, 300mg, 24h, 6 months; not part of a name (SGLT2, B12, COVID-19, type 2)
+  const re = new RegExp(String.raw`(?<![A-Za-z0-9-])(${NUM})(?:\s?(-|to|\/|:|in every|in|out of)\s?(${NUM}))?(?:\s?(%|per cent)|(?:\s?|-)([A-Za-z]+))?`, 'g');
+  for (const m of t.matchAll(re)) {
+    const before = t.slice(Math.max(0, m.index - 6), m.index).toLowerCase();
+    if (/(type|stage|grade|class|nyha)\s$/.test(before) && !m[3]) continue;
+    if (/^(999|111|112|911)$/.test(m[1]) && !m[3]) continue; // phone numbers, not figures
+    if (m[5] && /^[a-z]/i.test(m[5]) && !unitOf(m[5]) && /^[A-Z0-9]/.test(m[5]) && t[m.index + m[1].length] !== ' ') continue; // a name like 4C
+    const sep = m[2] ? (/^(-|to)$/.test(m[2]) ? '-' : '/') : '', v = m[3] ? norm(m[1]) + sep + norm(m[3]) : norm(m[1]);
+    const unit = m[4] ? '%' : unitOf(m[5]);
+    push(v, unit, m[0].slice(0, unit || !m[5] ? m[0].length : m[0].length - m[5].length));
+  }
+  // number words: "four hours", "two to three days", "one in five", "five-fold", "twice", "a third"
+  const wre = new RegExp(String.raw`\b(${WORD})(?:\s+(to|in(?:\s+every)?|out of)\s+(${WORD}|${NUM}))?(?:(-fold)|\s+([A-Za-z]+))?\b`, 'gi');
+  for (const m of t.matchAll(wre)) {
+    const a = WORDS[m[1].toLowerCase()], b = m[3] ? (WORDS[m[3].toLowerCase()] ?? Number(norm(m[3]))) : null;
+    const unit = m[4] ? 'time' : unitOf(m[5]);
+    if (/^(twice)$/i.test(m[1])) { push('2', 'time', m[0]); continue; }
+    if (/^(third|quarter|half)$/i.test(m[1]) && !/\b(a|one)\s+$/i.test(t.slice(Math.max(0, m.index - 4), m.index))) continue;
+    if (!b && !unit && !/^(third|quarter|half)$/i.test(m[1])) continue; // a bare "one" or "two" is ordinary English
+    push(b != null ? `${a}${/^to$/i.test(m[2]) ? '-' : '/'}${b}` : /^(third|quarter|half)$/i.test(m[1]) ? `1/${a === 0.5 ? 2 : a}` : String(a), unit, m[0]);
+  }
+  return out;
+}
+// content words for the "same subject" test: not units, not numbers, not stop words, not the topic's own name
+const tokens = (s, skip = new Set()) => new Set((String(s).toLowerCase().match(/[a-z]{5,}/g) || []).filter(w => !STOP.has(w) && !UNITWORDS.has(w) && !skip.has(w)));
+function inSentence(fig, sentence) {
+  // same value; and the same unit when either side gives one (a bare 24 is not "24 hours"; "24/7" is not "24")
+  return figures(sentence).some(f => f.value === fig.value && (f.unit === fig.unit || (!fig.unit && !f.unit)));
+}
+
+// ---- sources of a topic ----
+function queueSources(folder) {
+  const q = join(OPEN, 'queue.md'); if (!existsSync(q)) return [];
+  const line = readFileSync(q, 'utf8').split('\n').find(l => new RegExp(`^\\|\\s*${folder}\\s*\\|`).test(l));
+  return line ? (line.split('|')[3] || '').split(/[\s,]+/).map(x => x.replace(/`/g, '').trim()).filter(x => /^[a-z0-9-]+$/.test(x)) : [];
+}
+const docs = {};
+const doc = (id) => { if (!(id in docs)) { const f = join(SRC, id + '.json'); docs[id] = existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : null; } return docs[id]; };
+const allowed = (d) => !!d && mayWrite(byId(d.register));
+
+export function checkTopic(dir) {
+  const folder = basename(dir), rows = objs(readFileSync(join(dir, 'statements.csv'), 'utf8'));
+  const pool = [...new Set([...rows.map(r => r.source_id), ...queueSources(folder)])].filter(id => allowed(doc(id)));
+  const out = [];
+  rows.forEach((r, i) => {
+    const text = [r.subject, r.relation, r.object].join(' '), figs = figures(text);
+    if (!figs.length) return;
+    const skip = new Set(String(rows[0]?.topic || '').toLowerCase().match(/[a-z]{5,}/g) || []), words = tokens(text, skip), found = [], missing = [];
+    for (const f of figs) {
+      let where = '';
+      for (const id of pool.filter(id => id !== r.source_id)) {
+        for (const b of doc(id).blocks || []) { (b.s || []).forEach((s, k) => { if (!where && inSentence(f, s) && [...tokens(s, skip)].filter(w => words.has(w)).length >= 2) where = `${id} ${b.at}.s${k + 1}`; }); if (where) break; }
+        if (where) break;
+      }
+      (where ? found : missing).push(where ? `${f.raw} (${where})` : f.raw);
+    }
+    out.push({ row: i + 2, figures: figs.map(f => f.raw).join('; '), result: missing.length ? 'held' : 'found', found: found.join('; '), missing: missing.join('; '), statement: text.replace(/\s+/g, ' ').trim() });
+  });
+  return { folder, pool, out };
+}
+const COLS = ['row', 'figures', 'result', 'found', 'missing', 'statement'];
+const q = (s) => /[",\n]/.test(String(s)) ? '"' + String(s).replace(/"/g, '""') + '"' : String(s);
+const render = (out) => [COLS.join(','), ...out.map(o => COLS.map(c => q(o[c] ?? '')).join(','))].join('\n') + '\n';
+
+if (import.meta.url === pathToFileURL(process.argv[1] || '').href) main();
+function main() {
+const dirs = has('--all') ? readdirSync(OPEN, { withFileTypes: true }).filter(e => e.isDirectory() && existsSync(join(OPEN, e.name, 'statements.csv'))).map(e => join(OPEN, e.name)) : args.filter(a => !a.startsWith('--'));
+if (!dirs.length) { console.log('usage: node tools/check-numbers.mjs <topic folder> [--check] | --all'); process.exit(1); }
+let bad = 0;
+for (const dir of dirs) {
+  const { folder, pool, out } = checkTopic(dir), f = join(dir, 'numbers.csv'), text = render(out), held = out.filter(o => o.result === 'held');
+  if (has('--check')) {
+    if (!existsSync(f) || readFileSync(f, 'utf8') !== text) { console.log(`✗ ${folder}/numbers.csv is missing or out of date: run node tools/check-numbers.mjs ${dir}`); bad++; }
+    else console.log(`✓ ${folder}: ${out.length} rows with figures, ${held.length} held`);
+    continue;
+  }
+  if (!has('--dry')) writeFileSync(f, text);
+  console.log(`✓ ${folder}/numbers.csv: ${out.length} rows with figures, ${out.length - held.length} found in a second source, ${held.length} held (sources of this topic searched: ${pool.length})`);
+  held.forEach(o => console.log(`  held row ${o.row}: no second source for ${o.missing}`));
+}
+process.exit(bad ? 1 : 0);
+}

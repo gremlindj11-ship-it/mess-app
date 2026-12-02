@@ -443,3 +443,5 @@ details:not([open])>.ddmenu{display:none}
 @media (max-width:340px){.sessgo svg{display:none}.sessgo{padding:0 14px}}
 @media (prefers-reduced-motion:reduce){.sessgo svg{transition:none}}
 
+/* Dead ends (1 Dec): answered options read as off; a menu at the very bottom of a phone page clears the bottom bar */
+.opt[aria-disabled="true"]{cursor:default}.opt[aria-disabled="true"]:not(.ok):not(.no){color:var(--muted);border-style:dashed}.opt[aria-disabled="true"]:hover:not(.ok):not(.no){background:var(--surface);color:var(--muted)}

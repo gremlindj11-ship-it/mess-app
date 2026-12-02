@@ -112,3 +112,19 @@ function undoToast(said, undo) {
   clearTimeout(ui.ftT); ui.ftT = setTimeout(() => { f.classList.remove('show', 'undo'); f.textContent = ''; ui.undoFn = null; }, ui.undoMs || 8000);
 }
 act.undo = () => { const fn = ui.undoFn; ui.undoFn = null; clearTimeout(ui.ftT); const f = document.getElementById('ftoast'); if (f) { f.classList.remove('show', 'undo'); f.textContent = ''; } if (typeof fn === 'function') { fn(); save(); render(); toast('Undone'); } };
+
+// Menus that don't fit. A menu opened at the very bottom of a phone page would sit behind the bottom bar (Me › More › Delete everything did).
+// When a dd menu opens there, make room under the page and bring the whole menu above the bar.
+document.addEventListener('toggle', (e) => {
+  const d = e.target; if (!d || !d.classList || !d.classList.contains('dd')) return;
+  if (!d.open) { const s = d.closest('.sheet'); if (s && d.dataset.grew) { s.style.paddingBottom = ''; delete d.dataset.grew; } return; }
+  const m = d.querySelector('.ddmenu'); if (!m) return;
+  // A menu that starts part-way across a phone screen ran off the right edge and made the whole page wider than the screen
+  // (the phone then zooms the page out). Slide it back inside.
+  m.style.transform = ''; const vw = window.visualViewport ? visualViewport.width * visualViewport.scale : document.documentElement.clientWidth, mr = m.getBoundingClientRect();
+  if (mr.right > vw - 8) m.style.transform = `translateX(${Math.round(vw - 8 - mr.right)}px)`; else if (mr.left < 8) m.style.transform = `translateX(${Math.round(8 - mr.left)}px)`;
+  const bar = document.querySelector('.bbar'), sheet = d.closest('.sheet'); if (!bar || !sheet || !bar.offsetHeight) return;
+  const gap = bar.offsetHeight + 12, short = m.getBoundingClientRect().bottom + gap - sheet.getBoundingClientRect().bottom; // the menu hangs out of the page, so the page itself has to grow
+  if (short > 0) d.dataset.grew = '1'; if (short > 0) sheet.style.paddingBottom = (parseFloat(getComputedStyle(sheet).paddingBottom) + short) + 'px';
+  const over = m.getBoundingClientRect().bottom - (innerHeight - gap); if (over > 0) window.scrollBy(0, over);
+}, true);

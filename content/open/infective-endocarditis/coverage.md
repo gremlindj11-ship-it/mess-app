@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 25. Checked by at least one checker: 25. **Agreed by two: 21.**
-- Checklist items: 43. **With an agreed statement: 20.** Partly: 12. Written but not agreed: 4. Nothing found in the sources: 7.
+- Statements written: 25. Checked by at least one checker: 25. **Agreed by two: 25.**
+- Checklist items: 43. **With an agreed statement: 23.** Partly: 13. Written but not agreed: 0. Nothing found in the sources: 7.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc7937698 | 8 | 6 |
-| nhs-endocarditis | 13 | 11 |
+| pmc7937698 | 8 | 8 |
+| nhs-endocarditis | 13 | 13 |
 | pmc9329978 | 4 | 4 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition and measurement | What infective endocarditis is | written, not agreed | 2 |
+| 1 | Definition and measurement | What infective endocarditis is | agreed | 2 |
 | 2 | Definition and measurement | Native valve and prosthetic valve infection | partly | 15 |
 | 3 | Definition and measurement | How the Duke criteria combine clinical and test findings | agreed | 3 |
 | 4 | Causes and risk factors | Underlying valve disease and other cardiac risk factors | agreed | 4 |
@@ -32,10 +32,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 17 | Assessment | When transoesophageal imaging helps | agreed | 15 |
 | 18 | Assessment | Investigating culture-negative endocarditis | partly | 16 |
 | 19 | Assessment | Imaging for extracardiac complications | partly | 13, 17 |
-| 20 | Lifestyle | Oral hygiene and prevention | written, not agreed | 18 |
+| 20 | Lifestyle | Oral hygiene and prevention | agreed | 18 |
 | 21 | Lifestyle | Reducing injection-related risk | nothing found |  |
-| 22 | Drug treatment | Principles of antimicrobial treatment | written, not agreed | 19 |
-| 23 | Drug treatment | Antibiotic choice and duration | written, not agreed | 19 |
+| 22 | Drug treatment | Principles of antimicrobial treatment | agreed | 19 |
+| 23 | Drug treatment | Antibiotic choice and duration | partly | 19 |
 | 24 | Drug treatment | Monitoring response to antimicrobial treatment | agreed | 20 |
 | 25 | Valve surgery | Reasons for valve surgery | partly | 21 |
 | 26 | Valve surgery | Timing of surgery | nothing found |  |

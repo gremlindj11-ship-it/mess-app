@@ -3,6 +3,15 @@
 // All files share one global scope (plain scripts, no build step).
 
 const $ = (sel) => document.querySelector(sel);
+// A button pressed with its box empty: say so, and put the cursor in the box.
+// Always the floating message, never a page's own #note line: that can be off the screen, and it would stay after the next redraw.
+function needText(id, said) {
+  let f = $('#ftoast'); if (!f) { f = document.createElement('div'); f.id = 'ftoast'; f.setAttribute('role', 'status'); document.body.appendChild(f); }
+  f.classList.remove('undo'); ui.undoFn = null; f.textContent = said; f.classList.add('show'); clearTimeout(ui.ftT); ui.ftT = setTimeout(() => f.classList.remove('show'), 6000);
+  const el = document.getElementById(id); if (el) try { el.focus({ preventScroll: true }); } catch (e) { }
+}
+// What's in a box, without emptying it (val() empties it).
+const peek = (id) => { const e = $('#' + id); return e ? e.value.trim() : ''; };
 function toast(t) { ui.note = t; const u = $('#ftoast'); if (u && u.classList.contains('undo')) { u.classList.remove('show', 'undo'); u.textContent = ''; } ui.undoFn = null; const el = $('#note'); if (el && el.offsetParent) { el.textContent = t; return; } let f = $('#ftoast'); if (!f) { f = document.createElement('div'); f.id = 'ftoast'; f.setAttribute('role', 'status'); document.body.appendChild(f); } f.textContent = t; f.classList.remove('undo'); ui.undoFn = null; f.classList.add('show'); clearTimeout(ui.ftT); ui.ftT = setTimeout(() => f.classList.remove('show'), 6000); }
 function theme() { const c = db.theme === 'custom' && db.customColour ? genTheme(db.customColour, db.customHi) : (THEMES[db.theme] || THEMES.clean).c; VARS.forEach((v, i) => document.documentElement.style.setProperty(v, c[i])); const sf = getComputedStyle(document.documentElement).getPropertyValue('--surface').trim(), m = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})/i.exec(sf), dark = m && (parseInt(m[1], 16) * .3 + parseInt(m[2], 16) * .59 + parseInt(m[3], 16) * .11) < 100; document.documentElement.style.colorScheme = dark ? 'dark' : 'light'; }
 const tabs = () => ['Today', 'Practice', 'Gaps', 'Topics', 'Placement', 'Links', 'Profile'].filter(t => db.pages[t] !== false);
@@ -30,7 +39,8 @@ function sessBar() {
   return `<div class="sessbar" role="region" aria-label="Unfinished practice"><div class="sesspill">${mark}<span class="sesswhat"><b${frac < 0 ? '' : ' class="sesskind"'}>${kind}</b>${at ? `<span>${at}</span>` : ''}</span><button class="sessend" data-a="sessend" data-v="${mode}" aria-label="End this ${mode === 'OSCE' ? 'station' : 'question set'}">End</button><button class="sessgo" data-a="sessgo" data-v="${mode}">Resume<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button></div></div>`;
 }
 Object.assign(act, {
-  study: () => { const ps = studyPages(); go(ps.includes(ui.studyLast) ? ui.studyLast : ps[0]); },
+  // Pressing the tab you're already inside goes to its top (Sofia, 1 Dec): from a topic, Study goes back to the Topics list.
+  study: () => { const ps = studyPages(); if (STUDY.includes(ui.page)) { act.go(ui.page); return; } go(ps.includes(ui.studyLast) ? ui.studyLast : ps[0]); },
   sessgo: (v) => { ui.mode = v === 'OSCE' ? 'OSCE' : 'Questions'; go('Practice'); },
   sessend: (v) => { if (v !== 'OSCE' && ui.q && ui.q.stage === 'session') ui.q.stage = 'start'; else if (v === 'OSCE' && ui.o && ui.o.stage === 'live') { if (window.speechSynthesis) speechSynthesis.cancel(); ui.o.stage = 'mode'; } render(); }
 });

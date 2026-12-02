@@ -19,7 +19,13 @@ const STEPS = ['risk factors', 'pathophysiology', 'clinical features', 'conseque
 const SURE = ['always', 'most', 'usually', 'often', 'some', 'sometimes', 'rarely', 'never', 'must', 'should', 'may', 'consider', 'do not'];
 const q = (s) => '"' + String(s ?? '').replace(/"/g, '""') + '"', errs = [];
 const docs = new Map(), doc = (id) => { if (!docs.has(id)) { const p = new URL(`content/open-sources/${id}.json`, ROOT); docs.set(id, existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : null); } return docs.get(id); };
-const label = (d) => d.kind === 'nhs' ? 'NHS website: ' + d.title : d.kind === 'govuk' ? 'GOV.UK: ' + d.title : `Article: ${d.authors}. ${d.title}. ${d.journal} ${d.year}`;
+// NHS website terms (checked 1 Dec 2026): the quote is unchanged but not refreshed every 7 days, so it is "Information from the
+// NHS website, as at DDMMYY"; Mess's own wording is adapted, so it carries the OGL line and is never credited to the NHS.
+const asAt = (d) => { const [y, m, dd] = String(d || '').split('-'); return dd ? dd + m + y.slice(2) : ''; };
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const readable = (d) => { const [y, m, dd] = String(d || '').split('-'); return dd ? `${Number(dd)} ${MONTHS[Number(m) - 1]} ${y}` : ''; };
+// The credit keeps the terms' exact "as at DDMMYY"; the readable date comes after it, outside the credit's wording.
+const label = (d) => d.kind === 'nhs' ? `Information from the NHS website, as at ${asAt(d.fetched)} (${readable(d.fetched)}): ${d.title}. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.` : d.kind === 'govuk' ? 'GOV.UK: ' + d.title : `Article: ${d.authors}. ${d.title}. ${d.journal} ${d.year}`;
 const srcFile = join(dir, 'statements.src.txt'), csvFile = join(dir, 'statements.csv');
 // Jurisdiction. A statement is the UK's unless it covers an "Elsewhere in the world" checklist item: then it takes the
 // geography of what its source says there, never "UK" by default. That is the line's own 10th part ("| @LMIC"), read
