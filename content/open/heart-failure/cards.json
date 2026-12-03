@@ -44,16 +44,6 @@
    "story_step": "What heart failure means"
   },
   {
-   "id": "hf-pef-causes",
-   "kind": "recall",
-   "front": "Which comorbidities often lead to preserved ejection fraction heart failure?",
-   "back": "Obesity, chronic kidney disease or chronic obstructive pulmonary disease.",
-   "rows": [
-    19
-   ],
-   "story_step": "What heart failure means"
-  },
-  {
    "id": "hf-ref-neuro",
    "kind": "why",
    "front": "In reduced ejection fraction heart failure, what is not adequately opposed by natriuretic peptides?",
@@ -66,8 +56,18 @@
   {
    "id": "hf-type-stage",
    "kind": "recall",
-   "front": "In heart failure, what does the type describe, and what does the stage describe?",
-   "back": "Type: why the heart pumps less well. Stage: how severe the symptoms are.",
+   "front": "In heart failure, what does the stage describe?",
+   "back": "How severe the symptoms are.",
+   "rows": [
+    9
+   ],
+   "story_step": "What heart failure means"
+  },
+  {
+   "id": "hf-type",
+   "kind": "recall",
+   "front": "In heart failure, what does the type describe?",
+   "back": "Why the heart pumps less well.",
    "rows": [
     9
    ],
@@ -84,10 +84,10 @@
    "story_step": "Why it happens"
   },
   {
-   "id": "hf-other-causes",
+   "id": "hf-iron",
    "kind": "recall",
-   "front": "Besides heart attack and high blood pressure, which conditions can cause heart failure?",
-   "back": "Valve disease, cardiomyopathy, rhythm problems, kidney disease, anaemia or thyroid problems.",
+   "front": "Which condition causing too much iron in the blood is a possible cause of heart failure?",
+   "back": "Haemochromatosis.",
    "rows": [
     5
    ],
@@ -106,8 +106,8 @@
   {
    "id": "hf-from-kidneys",
    "kind": "why",
-   "front": "How can kidney dysfunction worsen heart failure?",
-   "back": "Mainly through sodium and fluid retention, plus inflammation, anaemia and uraemic toxins.",
+   "front": "Through what kind of retention can kidney dysfunction worsen heart failure?",
+   "back": "Sodium and fluid retention.",
    "rows": [
     25
    ],
@@ -126,32 +126,12 @@
   {
    "id": "hf-older-trap",
    "kind": "trap",
-   "front": "Besides heart failure, what can explain reduced exercise tolerance in an older adult?",
-   "back": "Normal ageing or a non-cardiac cause; comorbidities can also mimic heart failure signs.",
+   "front": "In older adults, what can comorbidities do that makes heart failure harder to diagnose?",
+   "back": "Mimic the signs of heart failure.",
    "rows": [
     23
    ],
    "story_step": "How it shows"
-  },
-  {
-   "id": "hf-overlaps",
-   "kind": "recall",
-   "front": "Which conditions overlap with the breathlessness and exercise intolerance of heart failure?",
-   "back": "Chronic obstructive pulmonary disease, chronic kidney disease, anaemia and diabetes.",
-   "rows": [
-    26
-   ],
-   "story_step": "How it shows"
-  },
-  {
-   "id": "hf-tests",
-   "kind": "recall",
-   "front": "Which tests may be done when heart failure is suspected?",
-   "back": "Blood and urine tests, an ECG, scans such as an echocardiogram, and lung tests such as spirometry.",
-   "rows": [
-    8
-   ],
-   "story_step": "Tests"
   },
   {
    "id": "hf-bnp-trigger",
@@ -170,6 +150,16 @@
    "back": "Up to one-third.",
    "rows": [
     24
+   ],
+   "story_step": "Tests"
+  },
+  {
+   "id": "hf-lung-tests",
+   "kind": "recall",
+   "front": "Which lung tests may be done when heart failure is suspected?",
+   "back": "Peak flow and spirometry.",
+   "rows": [
+    8
    ],
    "story_step": "Tests"
   },
@@ -226,7 +216,7 @@
   {
    "id": "hf-rehab",
    "kind": "recall",
-   "front": "Who with heart failure should be offered cardiac rehabilitation?",
+   "front": "On the NHS website, who with heart failure should be offered cardiac rehabilitation?",
    "back": "Everyone diagnosed with heart failure.",
    "rows": [
     14
@@ -246,8 +236,8 @@
   {
    "id": "hf-urgent",
    "kind": "recall",
-   "front": "Which heart failure changes need an urgent GP appointment or NHS 111?",
-   "back": "Breathlessness lying down or on everyday activity, coughing frothy pink phlegm, or sudden weight gain.",
+   "front": "In heart failure, what kind of coughed-up phlegm needs an urgent GP appointment or NHS 111?",
+   "back": "Frothy pink phlegm.",
    "rows": [
     15
    ],
@@ -262,16 +252,6 @@
     16
    ],
    "story_step": "When to get help"
-  },
-  {
-   "id": "hf-rhd",
-   "kind": "recall",
-   "front": "In the THESUS-HF registry, what was the second major cause of acute heart failure admissions?",
-   "back": "Rheumatic heart disease.",
-   "rows": [
-    27
-   ],
-   "story_step": "Elsewhere in the world"
   },
   {
    "id": "hf-chagas",
