@@ -4,6 +4,722 @@
    Written by tools/build-items.mjs, never by hand: an item is here only when two checkers who didn't write it agreed its current wording
    (tools/check-questions.mjs, tools/check-cards.mjs). Calculation questions are left out. Read by app/js/steps.js. */
 const ITEMS = {
+ "Atrial fibrillation": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "af-call-999",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "When to call 999",
+    "stem": "A woman with atrial fibrillation has a fast, irregular heartbeat right now. Her face has drooped on one side and her speech is slurred.",
+    "task": "What should happen now?",
+    "options": [
+     {
+      "t": "Drive herself to A&E straight away",
+      "role": "do not",
+      "rows": [
+       15
+      ],
+      "why": "The NHS advice is to call 999 and not to drive yourself to A&E."
+     },
+     {
+      "t": "Call 999 for an ambulance",
+      "role": "key",
+      "rows": [
+       15
+      ]
+     },
+     {
+      "t": "Rest and wait for her next specialist appointment",
+      "role": "do not",
+      "rows": [
+       15
+      ],
+      "why": "A fast or irregular heartbeat with one-sided weakness or difficulty speaking needs a 999 call now."
+     }
+    ],
+    "idea": "A fast or irregular heartbeat with chest pain, breathlessness, fainting, one-sided weakness, sight loss, confusion or difficulty speaking needs a 999 call; do not drive yourself to A&E."
+   },
+   {
+    "id": "af-why-anticoagulant",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Why it matters",
+    "stem": "A man with paroxysmal atrial fibrillation asks why he is being offered an anticoagulant when his episodes come and go.",
+    "task": "Which explanation is most accurate?",
+    "options": [
+     {
+      "t": "AF raises the risk of clots and stroke, whatever its pattern",
+      "role": "key",
+      "rows": [
+       20,
+       8
+      ]
+     },
+     {
+      "t": "Anticoagulants are given to slow and steady the heart rate",
+      "role": "elsewhere",
+      "rows": [
+       8
+      ],
+      "why": "Medicines such as beta blockers control rate and rhythm; anticoagulants lower the risk of blood clots or stroke."
+     },
+     {
+      "t": "Stroke risk rises only once AF becomes permanent",
+      "role": "do not",
+      "rows": [
+       20
+      ],
+      "why": "AF increases thromboembolic risk, including ischaemic stroke, regardless of its temporal pattern."
+     }
+    ],
+    "idea": "AF significantly increases the risk of clots and ischaemic stroke whatever its pattern: untreated, stroke risk is five-fold, and one in five strokes is linked to AF."
+   },
+   {
+    "id": "af-which-pattern",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How it shows",
+    "stem": "A woman has episodes of a racing, fluttering heartbeat that start and stop on their own without any treatment.",
+    "task": "Which pattern of atrial fibrillation does this describe?",
+    "options": [
+     {
+      "t": "Persistent atrial fibrillation",
+      "role": "elsewhere",
+      "rows": [
+       5
+      ],
+      "why": "In persistent AF, symptoms stop after treatment."
+     },
+     {
+      "t": "Permanent atrial fibrillation",
+      "role": "elsewhere",
+      "rows": [
+       5
+      ],
+      "why": "In permanent AF, symptoms may be present all the time."
+     },
+     {
+      "t": "Paroxysmal atrial fibrillation",
+      "role": "key",
+      "rows": [
+       5
+      ]
+     }
+    ],
+    "idea": "Paroxysmal AF starts and stops on its own; persistent AF stops after treatment; permanent AF may give symptoms all the time."
+   },
+   {
+    "id": "af-no-symptoms",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How it shows",
+    "stem": "At a routine check-up, a man is found to have an irregular pulse. He feels completely well and has noticed no palpitations.",
+    "task": "How should his lack of symptoms be read?",
+    "options": [
+     {
+      "t": "Having no symptoms makes AF unlikely here",
+      "role": "do not",
+      "rows": [
+       4
+      ],
+      "why": "AF sometimes causes no symptoms and is found at a routine check-up or tests for something else."
+     },
+     {
+      "t": "AF can cause no symptoms, so AF is still possible",
+      "role": "key",
+      "rows": [
+       4
+      ]
+     },
+     {
+      "t": "Symptoms track the rhythm closely, so it is harmless",
+      "role": "do not",
+      "rows": [
+       21
+      ],
+      "why": "In intermittent AF, symptoms and heart rhythm correlate poorly."
+     }
+    ],
+    "idea": "AF sometimes causes no symptoms and is found at a routine check or during tests for something else; symptoms and rhythm correlate poorly."
+   },
+   {
+    "id": "af-gp-next",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "Tests",
+    "stem": "A GP feels an irregular pulse in a woman with palpitations and thinks she could have atrial fibrillation.",
+    "task": "What should the GP do?",
+    "options": [
+     {
+      "t": "Arrange electrical cardioversion today",
+      "role": "elsewhere",
+      "rows": [
+       9
+      ],
+      "why": "Cardioversion resets the rhythm and is a treatment option, not the first step when AF is suspected."
+     },
+     {
+      "t": "Book her for ablation straight away",
+      "role": "elsewhere",
+      "rows": [
+       9
+      ],
+      "why": "Ablation is one treatment option for AF, not the first step when AF is only suspected."
+     },
+     {
+      "t": "Refer her to a heart specialist",
+      "role": "key",
+      "rows": [
+       6
+      ]
+     }
+    ],
+    "idea": "If a GP thinks a person could have AF, they refer them to a heart specialist, who asks about symptoms, checks the heart rate and arranges tests such as an ECG."
+   },
+   {
+    "id": "af-treat-the-cause",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "Why it happens",
+    "stem": "A woman develops atrial fibrillation, and tests show an overactive thyroid that is driving it.",
+    "task": "What can improve her AF symptoms?",
+    "options": [
+     {
+      "t": "Treating the condition behind it",
+      "role": "key",
+      "rows": [
+       10,
+       13
+      ]
+     },
+     {
+      "t": "Ablation as the first treatment",
+      "role": "elsewhere",
+      "rows": [
+       9,
+       10
+      ],
+      "why": "Ablation is a treatment option for AF, but when another condition causes AF, treating that condition can improve symptoms."
+     },
+     {
+      "t": "Stopping all physical activity",
+      "role": "do not",
+      "rows": [
+       11
+      ],
+      "why": "People with AF should be able to continue most usual activities, including exercise."
+     }
+    ],
+    "idea": "AF can be caused by another condition, such as an overactive thyroid, or a medicine; treating the condition or stopping the medicine can improve symptoms."
+   },
+   {
+    "id": "af-exercise-advice",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "Treatment",
+    "stem": "A keen amateur runner with atrial fibrillation asks whether he can keep exercising.",
+    "task": "What is the best advice?",
+    "options": [
+     {
+      "t": "Keep up most activity, avoid intense exercise and rest during symptoms",
+      "role": "key",
+      "rows": [
+       11
+      ]
+     },
+     {
+      "t": "Give up all exercise, as any activity can bring on AF",
+      "role": "do not",
+      "rows": [
+       11
+      ],
+      "why": "People with AF should be able to continue most usual activities, including exercise."
+     },
+     {
+      "t": "Keep training hard, and push on through any palpitations",
+      "role": "do not",
+      "rows": [
+       11
+      ],
+      "why": "Intense exercise should be avoided, and people should try not to exercise while having AF symptoms."
+     }
+    ],
+    "idea": "People with AF can usually continue most activities, including exercise, but should avoid intense exercise and not exercise while having symptoms; check with their doctor if unsure."
+   },
+   {
+    "id": "af-which-treatment-rate",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "Treatment",
+    "stem": "A man with atrial fibrillation has a fast heart rate that needs bringing under control with a daily medicine.",
+    "task": "Which treatment is used for this?",
+    "options": [
+     {
+      "t": "Electrical cardioversion",
+      "role": "elsewhere",
+      "rows": [
+       9
+      ],
+      "why": "Cardioversion resets the heart rhythm electrically; it is not a daily medicine."
+     },
+     {
+      "t": "A beta blocker",
+      "role": "key",
+      "rows": [
+       8
+      ]
+     },
+     {
+      "t": "An anticoagulant",
+      "role": "elsewhere",
+      "rows": [
+       8
+      ],
+      "why": "Anticoagulants lower the risk of blood clots or stroke; they do not control the heart rate."
+     }
+    ],
+    "idea": "In AF, medicines such as beta blockers control the rate and rhythm, and anticoagulants lower the risk of clots and stroke."
+   }
+  ],
+  "cards": []
+ },
+ "Heart failure": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "hf-call-999",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "When to get help",
+    "stem": "A man with heart failure is at home. He is gasping for breath, cannot speak in sentences and his lips look blue-grey.",
+    "task": "What should happen now?",
+    "options": [
+     {
+      "t": "Drive himself to A&E straight away",
+      "role": "do not",
+      "rows": [
+       16
+      ],
+      "why": "The NHS emergency advice is to call 999 and not to drive yourself to A&E."
+     },
+     {
+      "t": "Ask for an urgent GP appointment or contact NHS 111",
+      "role": "elsewhere",
+      "rows": [
+       15
+      ],
+      "why": "NHS 111 or an urgent GP appointment is for breathlessness lying down or on everyday activity, pink frothy phlegm or sudden weight gain, not severe breathing difficulty with blue or grey lips."
+     },
+     {
+      "t": "Call 999 for an ambulance",
+      "role": "key",
+      "rows": [
+       16
+      ]
+     }
+    ],
+    "idea": "Severe breathing difficulty, blue, grey or pale lips or skin, or passing out are emergencies in heart failure: call 999, and do not drive yourself to A&E."
+   },
+   {
+    "id": "hf-urgent-111",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "When to get help",
+    "stem": "A woman with heart failure has become breathless when lying flat and her weight has gone up suddenly over a few days. She is talking normally and her lips are a normal colour.",
+    "task": "What does the NHS advise she do?",
+    "options": [
+     {
+      "t": "Ask for an urgent GP appointment or contact NHS 111",
+      "role": "key",
+      "rows": [
+       15
+      ]
+     },
+     {
+      "t": "Wait and raise it at a cardiac rehabilitation class",
+      "role": "elsewhere",
+      "rows": [
+       14
+      ],
+      "why": "Cardiac rehabilitation is offered to everyone with heart failure, but new breathlessness lying down and sudden weight gain need urgent advice."
+     },
+     {
+      "t": "Call 999 for an ambulance",
+      "role": "elsewhere",
+      "rows": [
+       16
+      ],
+      "why": "999 is for severe breathing difficulty with gasping or being unable to speak, blue or grey lips or skin, or passing out."
+     }
+    ],
+    "idea": "Breathlessness lying down or on everyday activity, frothy pink phlegm or sudden weight gain in heart failure need an urgent GP appointment or NHS 111."
+   },
+   {
+    "id": "hf-reduced-or-preserved",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What heart failure means",
+    "stem": "A man develops heart failure after an acute coronary syndrome. His heart failure is mainly due to systolic dysfunction.",
+    "task": "Which type of heart failure does this describe?",
+    "options": [
+     {
+      "t": "Heart failure with preserved ejection fraction",
+      "role": "elsewhere",
+      "rows": [
+       19
+      ],
+      "why": "Preserved ejection fraction heart failure is mainly diastolic dysfunction, often from comorbidities such as obesity or chronic kidney disease."
+     },
+     {
+      "t": "Heart failure with reduced ejection fraction",
+      "role": "key",
+      "rows": [
+       20
+      ]
+     },
+     {
+      "t": "A heart that has stopped pumping altogether",
+      "role": "do not",
+      "rows": [
+       2
+      ],
+      "why": "Heart failure means the heart cannot pump blood properly, not that it has stopped."
+     }
+    ],
+    "idea": "Reduced ejection fraction heart failure is mainly systolic dysfunction from direct cardiac damage such as an acute coronary syndrome, cardiomyopathy or valve disease."
+   },
+   {
+    "id": "hf-low-bnp-preserved",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Tests",
+    "stem": "An older woman has breathlessness and swollen ankles. Heart failure with preserved ejection fraction is suspected, but her BNP comes back below the usual diagnostic threshold.",
+    "task": "How should this BNP result be read?",
+    "options": [
+     {
+      "t": "It excludes heart failure, so stop looking for it",
+      "role": "do not",
+      "rows": [
+       24
+      ],
+      "why": "Up to one-third of outpatients with preserved ejection fraction heart failure have BNP below typical diagnostic thresholds."
+     },
+     {
+      "t": "It shows her ventricles are under volume overload",
+      "role": "do not",
+      "rows": [
+       22
+      ],
+      "why": "BNP is released in response to volume or pressure overload and rises in heart failure, so a low level does not show overload."
+     },
+     {
+      "t": "It does not rule out this kind of heart failure",
+      "role": "key",
+      "rows": [
+       24
+      ]
+     }
+    ],
+    "idea": "BNP rises with ventricular volume or pressure overload, but up to one-third of outpatients with preserved ejection fraction heart failure have BNP below typical thresholds."
+   },
+   {
+    "id": "hf-first-step-gp",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "Tests",
+    "stem": "A GP sees a man with breathlessness on everyday activity and ankle swelling, and suspects heart failure.",
+    "task": "What should the GP arrange?",
+    "options": [
+     {
+      "t": "Heart and lung tests, and a cardiologist referral",
+      "role": "key",
+      "rows": [
+       7,
+       8
+      ]
+     },
+     {
+      "t": "A pacemaker or defibrillator fitted straight away",
+      "role": "elsewhere",
+      "rows": [
+       12
+      ],
+      "why": "A pacemaker or defibrillator may be fitted later to control heart rate or correct an irregular beat, not as the first step."
+     },
+     {
+      "t": "A referral for heart transplant assessment",
+      "role": "elsewhere",
+      "rows": [
+       13
+      ],
+      "why": "A transplant may be offered in severe heart failure when treatments are not helping."
+     }
+    ],
+    "idea": "When heart failure is suspected, the doctor arranges tests of how well the heart and lungs work, such as bloods, ECG, echocardiogram and spirometry, and refers to a cardiologist."
+   },
+   {
+    "id": "hf-which-medicine-fluid",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "Treatment",
+    "stem": "A woman with heart failure has fluid build-up with swollen ankles and tummy.",
+    "task": "Which medicine is given mainly to increase urination and reduce fluid build-up?",
+    "options": [
+     {
+      "t": "A beta blocker",
+      "role": "elsewhere",
+      "rows": [
+       11
+      ],
+      "why": "Beta blockers slow the heart so it needs less oxygen."
+     },
+     {
+      "t": "Furosemide",
+      "role": "key",
+      "rows": [
+       11
+      ]
+     },
+     {
+      "t": "Candesartan",
+      "role": "elsewhere",
+      "rows": [
+       11
+      ],
+      "why": "Candesartan widens blood vessels so the heart does less work pumping."
+     }
+    ],
+    "idea": "In heart failure, a diuretic such as furosemide increases urination and reduces fluid build-up; candesartan or enalapril widen vessels; beta blockers slow the heart."
+   },
+   {
+    "id": "hf-what-to-tell-patient",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Treatment",
+    "stem": "A man newly diagnosed with heart failure asks whether it means his heart is about to stop, and whether it can be cured.",
+    "task": "Which answer is most accurate?",
+    "options": [
+     {
+      "t": "His heart is not pumping properly; there is no cure, but treatment can keep it stable for years",
+      "role": "key",
+      "rows": [
+       2,
+       17
+      ]
+     },
+     {
+      "t": "Heart failure is cured in most people if treatment starts early, so long-term follow-up is rarely needed",
+      "role": "do not",
+      "rows": [
+       10
+      ],
+      "why": "Heart failure currently has no cure; treatment eases symptoms and helps prevent it getting worse."
+     },
+     {
+      "t": "His heart has stopped working properly and is likely to stop soon, so treatment is mainly for comfort",
+      "role": "do not",
+      "rows": [
+       2
+      ],
+      "why": "Heart failure means the heart cannot pump properly, not that it has stopped or is about to stop."
+     }
+    ],
+    "idea": "Heart failure means the heart cannot pump blood properly, not that it has stopped. There is no cure, but treatment and lifestyle changes can keep it stable for many years."
+   },
+   {
+    "id": "hf-offer-to-everyone",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "Living with it",
+    "stem": "A woman has just been diagnosed with heart failure. She is stable on medicines and asks what support she should expect.",
+    "task": "What should everyone diagnosed with heart failure be offered?",
+    "options": [
+     {
+      "t": "A left ventricular assist device",
+      "role": "elsewhere",
+      "rows": [
+       13
+      ],
+      "why": "A left ventricular assist device may be offered in severe heart failure."
+     },
+     {
+      "t": "Cardiac rehabilitation",
+      "role": "key",
+      "rows": [
+       14
+      ]
+     },
+     {
+      "t": "Surgery to replace a heart valve",
+      "role": "elsewhere",
+      "rows": [
+       12
+      ],
+      "why": "Valve surgery may be needed only when valves are damaged."
+     }
+    ],
+    "idea": "Everyone diagnosed with heart failure should be offered cardiac rehabilitation: exercise assessment and advice, lifestyle support and support groups."
+   },
+   {
+    "id": "hf-kidneys-two-way",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Why it happens",
+    "stem": "A man with heart failure also has chronic kidney disease, and each seems to make the other worse.",
+    "task": "Which explanation fits best?",
+    "options": [
+     {
+      "t": "Raised BNP injures the kidneys, and kidney disease lowers BNP release",
+      "role": "do not",
+      "rows": [
+       22
+      ],
+      "why": "BNP rises in heart failure as a mechanism to restore normal haemodynamics; it is not the stated link with the kidneys."
+     },
+     {
+      "t": "The two only coincide through shared risk factors, with no direct link",
+      "role": "do not",
+      "rows": [
+       25
+      ],
+      "why": "Heart failure can cause kidney disease through venous congestion and hypoperfusion, and kidney dysfunction can worsen heart failure through sodium and fluid retention."
+     },
+     {
+      "t": "Congestion and low output starve the kidneys; failing kidneys retain salt and fluid",
+      "role": "key",
+      "rows": [
+       25
+      ]
+     }
+    ],
+    "idea": "Heart failure can harm the kidneys through raised venous pressure and low output; kidney dysfunction worsens heart failure through sodium and fluid retention, inflammation, anaemia and neurohormones."
+   }
+  ],
+  "cards": [
+   {
+    "id": "hf-ref-dysfunction",
+    "kind": "recall",
+    "front": "Heart failure with reduced ejection fraction: mainly which kind of dysfunction?",
+    "back": "Systolic dysfunction.",
+    "rows": [
+     20
+    ],
+    "story_step": "What heart failure means"
+   },
+   {
+    "id": "hf-pef-dysfunction",
+    "kind": "recall",
+    "front": "Heart failure with preserved ejection fraction: mainly which kind of dysfunction?",
+    "back": "Diastolic dysfunction.",
+    "rows": [
+     19
+    ],
+    "story_step": "What heart failure means"
+   },
+   {
+    "id": "hf-ref-neuro",
+    "kind": "why",
+    "front": "In reduced ejection fraction heart failure, what is not adequately opposed by natriuretic peptides?",
+    "back": "Sympathetic and renin–angiotensin–aldosterone activation.",
+    "rows": [
+     21
+    ],
+    "story_step": "What heart failure means"
+   },
+   {
+    "id": "hf-to-kidneys",
+    "kind": "why",
+    "front": "How can heart failure cause chronic kidney disease?",
+    "back": "Raised venous pressure and low cardiac output reduce kidney perfusion, with inflammation and sympathetic activation.",
+    "rows": [
+     25
+    ],
+    "story_step": "Why it happens"
+   },
+   {
+    "id": "hf-bnp-trigger",
+    "kind": "why",
+    "front": "What makes ventricular cardiomyocytes release BNP?",
+    "back": "Volume or pressure overload.",
+    "rows": [
+     22
+    ],
+    "story_step": "Tests"
+   },
+   {
+    "id": "hf-bnp-trap",
+    "kind": "trap",
+    "front": "What share of outpatients with preserved ejection fraction heart failure may have BNP below typical thresholds?",
+    "back": "Up to one-third.",
+    "rows": [
+     24
+    ],
+    "story_step": "Tests"
+   },
+   {
+    "id": "hf-furosemide",
+    "kind": "recall",
+    "front": "What does a diuretic such as furosemide do in heart failure?",
+    "back": "Increases urination and reduces fluid build-up.",
+    "rows": [
+     11
+    ],
+    "story_step": "Treatment"
+   },
+   {
+    "id": "hf-candesartan",
+    "kind": "why",
+    "front": "Why are candesartan or enalapril given in heart failure?",
+    "back": "They widen blood vessels so the heart does less work pumping.",
+    "rows": [
+     11
+    ],
+    "story_step": "Treatment"
+   },
+   {
+    "id": "hf-beta-blocker",
+    "kind": "why",
+    "front": "Why are beta blockers given in heart failure?",
+    "back": "They slow the heart so it needs less oxygen.",
+    "rows": [
+     11
+    ],
+    "story_step": "Treatment"
+   },
+   {
+    "id": "hf-devices",
+    "kind": "recall",
+    "front": "Which devices may be fitted in heart failure to control the rate or correct an irregular beat?",
+    "back": "A pacemaker or an implantable cardioverter defibrillator.",
+    "rows": [
+     12
+    ],
+    "story_step": "Treatment"
+   },
+   {
+    "id": "hf-chagas",
+    "kind": "recall",
+    "front": "Which disease, endemic to all continental Latin American countries, can cause a cardiomyopathy with heart failure?",
+    "back": "Chagas disease.",
+    "rows": [
+     28
+    ],
+    "story_step": "Elsewhere in the world"
+   },
+   {
+    "id": "hf-peripartum",
+    "kind": "recall",
+    "front": "What is peripartum cardiomyopathy?",
+    "back": "Idiopathic systolic heart failure at the end of pregnancy or early after birth, with no identifiable cause.",
+    "rows": [
+     29
+    ],
+    "story_step": "Elsewhere in the world"
+   }
+  ]
+ },
  "Hypertension": {
   "order": "students",
   "questions": [
