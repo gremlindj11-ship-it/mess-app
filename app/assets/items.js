@@ -599,6 +599,16 @@ const ITEMS = {
   ],
   "cards": [
    {
+    "id": "hf-not-stopped",
+    "kind": "recall",
+    "front": "In plain words, what does heart failure mean?",
+    "back": "The heart cannot pump blood properly.",
+    "rows": [
+     2
+    ],
+    "story_step": "What heart failure means"
+   },
+   {
     "id": "hf-ref-dysfunction",
     "kind": "recall",
     "front": "Heart failure with reduced ejection fraction: mainly which kind of dysfunction?",
@@ -649,16 +659,6 @@ const ITEMS = {
     "story_step": "Why it happens"
    },
    {
-    "id": "hf-to-kidneys",
-    "kind": "why",
-    "front": "How can heart failure cause chronic kidney disease?",
-    "back": "Raised venous pressure and low cardiac output reduce kidney perfusion, with inflammation and sympathetic activation.",
-    "rows": [
-     25
-    ],
-    "story_step": "Why it happens"
-   },
-   {
     "id": "hf-older-trap",
     "kind": "trap",
     "front": "In older adults, what can comorbidities do that makes heart failure harder to diagnose?",
@@ -685,16 +685,6 @@ const ITEMS = {
     "back": "Up to one-third.",
     "rows": [
      24
-    ],
-    "story_step": "Tests"
-   },
-   {
-    "id": "hf-lung-tests",
-    "kind": "recall",
-    "front": "Which lung tests may be done when heart failure is suspected?",
-    "back": "Peak flow and spirometry.",
-    "rows": [
-     8
     ],
     "story_step": "Tests"
    },
@@ -729,6 +719,16 @@ const ITEMS = {
     "story_step": "Treatment"
    },
    {
+    "id": "hf-severe",
+    "kind": "recall",
+    "front": "In severe heart failure, which device may be offered to help the heart pump properly?",
+    "back": "A left ventricular assist device.",
+    "rows": [
+     13
+    ],
+    "story_step": "Treatment"
+   },
+   {
     "id": "hf-rehab",
     "kind": "recall",
     "front": "On the NHS website, who with heart failure should be offered cardiac rehabilitation?",
@@ -739,12 +739,32 @@ const ITEMS = {
     "story_step": "Living with it"
    },
    {
+    "id": "hf-palliative",
+    "kind": "recall",
+    "front": "What does palliative care focus on for anyone with a lifelong incurable illness such as heart failure?",
+    "back": "Quality of life.",
+    "rows": [
+     18
+    ],
+    "story_step": "Living with it"
+   },
+   {
     "id": "hf-urgent",
     "kind": "recall",
     "front": "In heart failure, what kind of coughed-up phlegm needs an urgent GP appointment or NHS 111?",
     "back": "Frothy pink phlegm.",
     "rows": [
      15
+    ],
+    "story_step": "When to get help"
+   },
+   {
+    "id": "hf-emergency",
+    "kind": "recall",
+    "front": "Someone with heart failure is gasping and cannot speak. Which number should be called?",
+    "back": "999.",
+    "rows": [
+     16
     ],
     "story_step": "When to get help"
    },
