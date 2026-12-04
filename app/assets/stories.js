@@ -160,7 +160,7 @@ const STORIES = {
         table: { cap: 'When a reading counts as high', head: ['Where it is taken', 'Counts as high'], rows: [
           ['By a healthcare professional', '140/90 or higher'],
           ['At home', '135/85 or higher']], src: 'NHS' } },
-      { h: 'Measuring it properly', section: 'Investigations', rows: [4, 5, 6, 8, 9], bridge: 'Because one number decides so much, it has to be measured well', pts: [
+      { h: 'Measuring it properly', section: 'Investigations', rows: [4, 5, 6, 8, 9], bridge: 'Readings need to be taken properly, and more than once', pts: [
         'Blood pressure should be measured at least 3 times at 1-minute intervals, and the average of the last 2 measurements recorded [Faconti 2024]',
         { t: 'The cuff should be made for the monitor and sized for the person: bladder length 75 to 100% and width 35 to 50% of the arm circumference [Faconti 2024]', full: 'A blood pressure cuff should be one made for the monitor and sized for the person: the bladder length should be 75 to 100% of the arm circumference and its width 35 to 50% of the arm circumference' },
         { t: 'In atrial fibrillation and other abnormal rhythms, semi-automatic devices are unreliable, so blood pressure should be measured manually by auscultation [Faconti 2024]', full: 'Semi-automatic blood pressure devices are unreliable in people with abnormal heart rhythms, including bradycardia, frequent extrasystoles and atrial fibrillation; in these people blood pressure should be measured manually by auscultation' }],
