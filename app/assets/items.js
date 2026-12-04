@@ -629,6 +629,26 @@ const ITEMS = {
     "story_step": "What heart failure means"
    },
    {
+    "id": "hf-type",
+    "kind": "recall",
+    "front": "In heart failure, what does the type describe?",
+    "back": "Why the heart pumps less well.",
+    "rows": [
+     9
+    ],
+    "story_step": "What heart failure means"
+   },
+   {
+    "id": "hf-iron",
+    "kind": "recall",
+    "front": "Which condition causing too much iron in the blood is a possible cause of heart failure?",
+    "back": "Haemochromatosis.",
+    "rows": [
+     5
+    ],
+    "story_step": "Why it happens"
+   },
+   {
     "id": "hf-to-kidneys",
     "kind": "why",
     "front": "How can heart failure cause chronic kidney disease?",
@@ -637,6 +657,16 @@ const ITEMS = {
      25
     ],
     "story_step": "Why it happens"
+   },
+   {
+    "id": "hf-older-trap",
+    "kind": "trap",
+    "front": "In older adults, what can comorbidities do that makes heart failure harder to diagnose?",
+    "back": "Mimic the signs of heart failure.",
+    "rows": [
+     23
+    ],
+    "story_step": "How it shows"
    },
    {
     "id": "hf-bnp-trigger",
@@ -655,6 +685,16 @@ const ITEMS = {
     "back": "Up to one-third.",
     "rows": [
      24
+    ],
+    "story_step": "Tests"
+   },
+   {
+    "id": "hf-lung-tests",
+    "kind": "recall",
+    "front": "Which lung tests may be done when heart failure is suspected?",
+    "back": "Peak flow and spirometry.",
+    "rows": [
+     8
     ],
     "story_step": "Tests"
    },
@@ -679,16 +719,6 @@ const ITEMS = {
     "story_step": "Treatment"
    },
    {
-    "id": "hf-beta-blocker",
-    "kind": "why",
-    "front": "Why are beta blockers given in heart failure?",
-    "back": "They slow the heart so it needs less oxygen.",
-    "rows": [
-     11
-    ],
-    "story_step": "Treatment"
-   },
-   {
     "id": "hf-devices",
     "kind": "recall",
     "front": "Which devices may be fitted in heart failure to control the rate or correct an irregular beat?",
@@ -697,6 +727,26 @@ const ITEMS = {
      12
     ],
     "story_step": "Treatment"
+   },
+   {
+    "id": "hf-rehab",
+    "kind": "recall",
+    "front": "On the NHS website, who with heart failure should be offered cardiac rehabilitation?",
+    "back": "Everyone diagnosed with heart failure.",
+    "rows": [
+     14
+    ],
+    "story_step": "Living with it"
+   },
+   {
+    "id": "hf-urgent",
+    "kind": "recall",
+    "front": "In heart failure, what kind of coughed-up phlegm needs an urgent GP appointment or NHS 111?",
+    "back": "Frothy pink phlegm.",
+    "rows": [
+     15
+    ],
+    "story_step": "When to get help"
    },
    {
     "id": "hf-chagas",
