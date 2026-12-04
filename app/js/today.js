@@ -52,28 +52,66 @@ const iosDevice = () => /iPad/.test(navigator.userAgent) || navigator.platform =
 // The Home Screen card is now the install card (install.js).
 // Pick up where you left off (open-and-install.md): the last topic and story step you had open, and cards due if the
 // Flashcards section isn't already on Today. Only what's real; nothing when there's nothing. Kept on this device (db.resume), never in a web address.
-function pickUp() {
-  if (ui.todayEdit || SAMPLE || db.todayOn.pickup === false) return '';
+// "Carry on": the one filled button on Home, and where it goes. In order: a question set or OSCE station left part-way,
+// the story step you last read, cards that are due. The first is the button; the others are quiet links under it.
+// Nothing to carry on (a new student): the button is "Pick a topic". A section you can remove with ×, like the others.
+function carryList() {
+  const out = [], q = ui.q || {};
+  if (q.stage === 'session' && typeof pool === 'function') { const n = pool().length; if (n && q.i < n) out.push({ a: 'sessgo', v: 'Questions', t: 'Questions', sub: `${q.i + 1} of ${n}`, frac: q.i / n }); }
+  if (ui.o && ui.o.stage === 'live' && ui.o.st) out.push({ a: 'sessgo', v: 'OSCE', t: 'OSCE station', sub: 'Under way', frac: -1 });
   const r = db.resume, t = r && r.n && TOPICS.has(r.n) ? r.n : '', st = t && typeof storyGet === 'function' ? storyGet(t) : null;
-  const steps = st && (typeof storyOn !== 'function' || storyOn(t)) ? storySteps(st).length : 0, due = db.todayOn.cards ? 0 : (db.cards || []).filter(c => (c.due || 0) <= Date.now()).length;
-  const items = [];
-  if (t) items.push(`<button class="pick" data-a="pickup" aria-label="Continue ${esc(t)}${steps ? `, story step ${Math.min((r.step || 0) + 1, steps)} of ${steps}` : ''}"><small>Continue</small><b>${esc(t)}</b>${steps ? `<small>Story, step ${Math.min((r.step || 0) + 1, steps)} of ${steps}</small>` : ''}</button>`);
-  if (due) items.push(`<button class="pick" data-a="goto" data-v="Practice/Flashcards" aria-label="${due} cards due, review them"><small>Cards</small><b>${due} due</b><small>Review them</small></button>`);
-  return items.length ? `<section class="pickwrap"><button class="xsec" data-a="secoff" data-v="pickup" aria-label="Remove this section">×</button><div class="pickup" role="group" aria-label="Pick up">${items.join('')}</div></section>` : '';
+  const steps = st && (typeof storyOn !== 'function' || storyOn(t)) ? storySteps(st).length : 0, at = Math.min((r && r.step || 0) + 1, steps);
+  if (t) out.push({ a: 'pickup', v: '', t, sub: steps ? `Story, step ${at} of ${steps}` : '', frac: steps ? (at - 1) / steps : -1 });
+  const due = db.todayOn.cards ? 0 : (db.cards || []).filter(c => (c.due || 0) <= Date.now()).length;
+  if (due) out.push({ a: 'goto', v: 'Practice/Flashcards', t: `${due} ${due === 1 ? 'card' : 'cards'} due`, sub: 'Review them', frac: -1 });
+  return out;
+}
+const carryShown = () => !(ui.todayEdit || SAMPLE || db.todayOn.pickup === false);
+// A ring that fills to how far through you are (r = 15, so the full circle is about 94.25 long). No count, no ring.
+const carryRing = (frac, key) => { if (frac < 0) return ''; const fresh = ui.ringKey !== key; ui.ringKey = key; return `<svg class="cring" viewBox="0 0 36 36" width="40" height="40" aria-hidden="true"><circle cx="18" cy="18" r="15"/><circle class="on${fresh ? ' fill' : ''}" cx="18" cy="18" r="15" stroke-dasharray="${Math.min(88, Math.max(.03, frac) * 94.25).toFixed(1)} 94.25" transform="rotate(-90 18 18)"/></svg>`; };
+function pickUp() {
+  if (!carryShown()) return '';
+  const list = carryList(), x = list[0], rest = list.slice(1, 3), X = '<button class="xsec" data-a="secoff" data-v="pickup" aria-label="Remove this section">×</button>';
+  if (!x) return `<section class="pickwrap">${X}<div class="pickup carry" role="group" aria-label="Start"><div class="carrytxt"><small>Start</small><b>Your first topic</b><small>A story to read, then cards and questions on it</small></div><button class="btn pri" data-a="go" data-v="Topics">Pick a topic</button></div></section>`;
+  return `<section class="pickwrap">${X}<div class="pickup carry" role="group" aria-label="Carry on">${carryRing(x.frac, x.t + '|' + x.sub)}<div class="carrytxt"><small>Carry on</small><b>${esc(x.t)}</b>${x.sub ? `<small>${esc(x.sub)}</small>` : ''}</div><button class="btn pri" data-a="${x.a}" data-v="${x.v}" aria-label="Carry on: ${esc(x.t)}${x.sub ? ', ' + esc(x.sub) : ''}">Carry on</button></div>${rest.length ? `<p class="carryalso s m">Or ${rest.map(y => `<button class="tlink" data-a="${y.a}" data-v="${y.v}">${esc(y.t)}${y.sub ? ' · ' + esc(y.sub.charAt(0).toLowerCase() + y.sub.slice(1)) : ''}</button>`).join(' ')}</p>` : ''}</section>`;
+}
+// Find a topic from Home: type, then tap a result. Results are drawn in place so the box keeps its focus.
+function homeFind() {
+  if (ui.todayEdit || SAMPLE) return '';
+  return `<div class="homefind"><label class="s m" for="hfind">Find a topic</label><input class="f" id="hfind" data-hfind type="search" autocomplete="off" placeholder="A condition or drug, like AF or apixaban" data-enter="hfindfirst" value="${esc(ui.hfindQ || '')}"><div id="hfindout" class="hfindout" aria-live="polite">${hfindOut(ui.hfindQ)}</div></div>`;
+}
+function homeFindHits(q) {
+  q = String(q || '').trim().toLowerCase(); if (q.length < 2) return [];
+  const all = [...TOPICS.values()], starts = (t) => t.name.toLowerCase().startsWith(q) || t.al.some(a => a.toLowerCase() === q);
+  return all.filter(t => t.name.toLowerCase().includes(q) || t.al.some(a => a.toLowerCase().includes(q))).sort((a, b) => starts(b) - starts(a) || a.name.localeCompare(b.name)).slice(0, 5);
+}
+document.addEventListener('input', (e) => {
+  const t = e.target; if (!t.dataset || !('hfind' in t.dataset)) return; const out = document.getElementById('hfindout'); if (!out) return;
+  ui.hfindQ = t.value; out.innerHTML = hfindOut(t.value);
+});
+function hfindOut(v) {
+  v = String(v || ''); const hits = homeFindHits(v);
+  return hits.length ? hits.map(h => `<button class="hfindhit" data-a="hfindgo" data-v="${esc(h.name)}"><b>${esc(h.name)}</b><span class="s m">${esc(h.kind === 'd' ? 'Drug' : h.area)}</span></button>`).join('') : v.trim().length >= 2 ? '<p class="s m" style="margin:8px 0 0">No topic by that name. <button class="tlink" data-a="go" data-v="Topics">See all topics</button></p>' : '';
 }
 // Notes the topic you're on (called after each draw) and, as you read a story, the step you've reached.
+// The topic you open is noted, unless you're partway through a story: then only reading another story (scrolling it) moves
+// the place, so a quick look at another topic, or opening the same one again at the top, keeps "Carry on" where you were.
 function resumeNote() {
   if (SAMPLE || ui.page !== 'Topics' || !ui.topic || !TOPICS.has(ui.topic)) return;
-  if (!db.resume || db.resume.n !== ui.topic) { db.resume = { n: ui.topic, step: 0 }; save(); }
+  const r = db.resume, reading = r && TOPICS.has(r.n) && r.step > 0; // a story read partway stays the place
+  if (!reading && (!r || r.n !== ui.topic)) { db.resume = { n: ui.topic, step: 0 }; save(); }
 }
 // The step is worked out as you scroll (cheap: a handful of steps) and kept in memory straight away, so leaving Topics at once
 // doesn't lose it; only the save waits. Back above the first step counts as step 1; at the very bottom, the last step.
+// Each story keeps its own place too (db.storyAt), for the "Carry on from step N" link at the top of the story.
 document.addEventListener('scroll', () => {
-  if (ui.page !== 'Topics' || SAMPLE || !db.resume || db.resume.n !== ui.topic) return;
+  if (ui.page !== 'Topics' || SAMPLE || !ui.topic || !TOPICS.has(ui.topic)) return;
+  if (ui.resumeHold) { if (scrollY < 5) return; ui.resumeHold = false; } // the jump to the top when a topic opens isn't reading
   const all = [...document.querySelectorAll('[id^="sstep"]')].map(el => [+el.id.slice(5), el]).filter(([n]) => !isNaN(n)); if (!all.length) return;
   let k = 0; all.forEach(([n, el]) => { if (el.getBoundingClientRect().top < innerHeight * 0.4) k = Math.max(k, n); });
   if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) k = Math.max(...all.map(([n]) => n));
-  if (k !== db.resume.step) { db.resume.step = k; clearTimeout(ui.resT); ui.resT = setTimeout(save, 400); }
+  if (!db.storyAt || typeof db.storyAt !== 'object' || Array.isArray(db.storyAt)) db.storyAt = {}; const at = db.storyAt;
+  if (!db.resume || db.resume.n !== ui.topic || k !== db.resume.step || at[ui.topic] !== k) { db.resume = { n: ui.topic, step: k }; at[ui.topic] = k; clearTimeout(ui.resT); ui.resT = setTimeout(save, 400); }
 }, { passive: true, capture: true });
 function backupNudge() {
   if (SAMPLE || ui.todayEdit) return ''; const ios = iosAtRisk();
@@ -81,7 +119,7 @@ function backupNudge() {
   if (amount < (ios ? 5 : 15)) return ''; if (!db.firstWork) { db.firstWork = new Date().toISOString().slice(0, 10); save(); return ''; }
   const every = ios ? 7 : 30;
   if (Math.min(daysSince(db.lastBackup), daysSince(db.firstWork)) < every || daysSince(db.backupLater) < (ios ? 7 : 14)) return '';
-  return `<div class="nudge" role="note"><span>${ios ? 'Safari can clear your work if Mess isn’t opened for a week. Save a copy somewhere safe.' : db.lastBackup ? 'It’s been a month since you saved a copy of your work.' : 'Your work only lives in this browser. Save a copy somewhere safe.'}</span><button class="btn sm pri" data-a="backup">Download a backup</button><button class="tlink s" data-a="backuplater">Later</button></div>`;
+  return `<div class="nudge" role="note"><span>${ios ? 'Safari can clear your work if Mess isn’t opened for a week. Save a copy somewhere safe.' : db.lastBackup ? 'It’s been a month since you saved a copy of your work.' : 'Your work only lives in this browser. Save a copy somewhere safe.'}</span><button class="btn sm" data-a="backup">Download a backup</button><button class="tlink s" data-a="backuplater">Later</button></div>`;
 }
 // One reminder at a time. On an iPhone the install card comes first, since it fixes the cause; elsewhere the backup reminder does.
 const keepNudge = () => isIOS() ? installCard() || backupNudge() : backupNudge() || installCard();
@@ -89,8 +127,10 @@ function startHere() {
   if (db.startDone || ui.todayEdit) return '';
   const did = { topic: !!((db.cards || []).length || Object.keys(db.myNotes || {}).length || db.openedTopic), bring: !!((db.lectures || []).length || (db.cards || []).some(c => c.src && c.src !== c.topic) || (db.myQs || []).some(q => q.src)), exam: !!db.examDate, q: !!(db.history || []).length };
   const items = [['topic', 'Open a condition', 'Notes, questions and cards, all on one page', 'go', 'Topics'], ['q', 'Try a few questions', 'They count towards your stats', 'starttry', ''], ['bring', 'Bring in what you already have', 'Cards, notes or questions from NotebookLM, Quizlet, Anki or any AI', 'lecopen', ''], ['exam', 'Add your exam date', 'So Home counts down and plans around it', 'startexam', '']];
-  if (items.every(([k]) => did[k])) return '';
-  return `<section class="tsec starthere" aria-label="Start here"><button class="xsec" data-a="startdone" aria-label="Hide this">×</button><h2>Start here</h2>${items.map(([k, t, d, a, v]) => `<div class="task ${did[k] ? 'done' : ''}" style="opacity:1"><span class="dot"></span><span class="grow"><span style="display:block">${t}</span><small class="m">${d}</small></span>${did[k] ? '' : `<button class="btn sm" data-a="${a}" data-v="${v}">Go →</button>`}</div>`).join('')}</section>`;
+  // The Carry on card already says "Pick a topic" when there's nothing to carry on: don't ask twice.
+  const shown = carryShown() && !carryList().length ? items.filter(([k]) => k !== 'topic') : items;
+  if (shown.every(([k]) => did[k])) return '';
+  return `<section class="tsec starthere" aria-label="Start here"><button class="xsec" data-a="startdone" aria-label="Hide this">×</button><h2>Start here</h2>${shown.map(([k, t, d, a, v]) => `<div class="task ${did[k] ? 'done' : ''}" style="opacity:1"><span class="dot"></span><span class="grow"><span style="display:block">${t}</span><small class="m">${d}</small></span>${did[k] ? '' : `<button class="btn sm" data-a="${a}" data-v="${v}">Go →</button>`}</div>`).join('')}</section>`;
 }
 function today() {
   if (db.todayOn.fix === undefined) db.todayOn.fix = true;
@@ -104,8 +144,8 @@ function today() {
   const rem = reminders(), r = rem.length ? rem[new Date().getDate() % rem.length] : null;
   const close = (k) => `<button class="xsec" data-a="secoff" data-v="${k}" aria-label="Remove this section">×</button>`;
   const custom = ui.todayEdit ? `<section class="custom" aria-label="Customise Home"><div class="chead"><h2>Customise Home</h2><div class="row" style="gap:6px">${ui.mcp ? '<button class="btn sm" data-a="appsopen">Connect apps</button>' : ''}<button class="btn sm pri" data-a="todayedit">Done</button></div></div><div class="ctiles">${SKETCHES.map(([k, t, d]) => { const o = !!on[k]; return `<div class="ctile ${o ? 'on' : ''}"><button class="ctog" data-a="${o ? 'secoff' : 'secon'}" data-v="${k}" role="switch" aria-checked="${o}"><svg class="cic" viewBox="0 0 24 24" aria-hidden="true">${DOODLE[k] || ''}</svg><span class="ctxt"><b>${esc(t)}</b><small>${esc(d)}</small></span><span class="csw" aria-hidden="true"></span></button>${k === 'day' && o ? `<div class="cview" role="group" aria-label="Show your day as"><span>Show as</span>${[['bar', 'Bar'], ['tl', 'Timeline']].map(([v, l]) => `<button class="${(db.dayView || (isPhone() ? 'tl' : 'bar')) === v ? 'on' : ''}" aria-pressed="${(db.dayView || (isPhone() ? 'tl' : 'bar')) === v}" data-a="dayview" data-v="${v}">${l}</button>`).join('')}</div>` : ''}</div>`; }).join('')}</div><p class="s m" style="margin:10px 0 0">To change the order, use Up and Down on the cards below. Colours and pages are in <button class="tlink" data-a="go" data-v="Profile">Me</button>.</p></section>` : '';
+  const fix = on.fix ? fixBox() : '';
   const main = [
-    on.fix ? fixBox() : '',
     on.day ? `<section aria-label="Your day" class="tsec">${close('day')}<h2>Your day</h2>${dayBar()}${dayBox()}<details class="dd ddinline" style="margin-top:8px" ${db.dayUsed ? '' : 'open'}><summary class="tlink s">+ Add to your day</summary><div class="row" style="flex-wrap:nowrap;margin-top:8px;max-width:520px"><input class="f grow" id="dayin" aria-label="Add to your day" placeholder="${db.dayUsed ? 'Like 3pm teaching for 2 hours' : 'Try: 3pm teaching for 2 hours'}" data-enter="dayadd"><button class="btn" data-a="dayadd">Add</button></div></details><p class="s" id="daynote" style="color:var(--onwarm);margin:6px 0 0"></p></section>` : '',
   ].join('');
   const plan = on.plan ? `<section aria-label="Plan" class="tsec">${close('plan')}<h2>Plan</h2>${db.tasks.map((t, i) => [t, i]).sort((a, b) => a[0].done - b[0].done).map(([t, i]) => { const r = taskRoute(t); return `<div class="task ${t.done ? 'done' : ''}" data-id="${i}"><button class="taskb" data-a="tasktoggle" data-v="${i}" aria-pressed="${t.done}"><span class="dot"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 7 12l5.5-7"/></svg></span><span><span class="tt">${esc(t.t)}</span>${t.sub ? `<br><small class="m">${esc(t.sub)}</small>` : ''}</span></button>${r && !t.done ? `<button class="taskgo" data-a="taskgo" data-v="${r}" title="Open ${esc(r.replace('/', ': '))}">Go →</button>` : ''}</div>`; }).join('')}${db.tasks.some(t => t.done) ? `<div class="s m taskfoot">${db.tasks.every(t => t.done) ? "That's everything." : db.tasks.filter(t => t.done).length + ' done'} <button class="lockbtn" style="display:inline;margin:0 0 0 6px;font-weight:500" data-a="taskclear">Clear</button></div>` : ''}${low && db.lowSkip !== todayKey() + low[0] && !db.tasks.some(t => t.t.includes(low[0])) ? `<div class="task"><button class="taskb" data-a="lowstrike"><span class="dot"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 7 12l5.5-7"/></svg></span><span><span class="tt">Practise ${esc(low[0])}</span><br><small class="m">Your lowest score: ${low[1]}%</small></span></button><button class="taskgo" data-a="taskgo" data-v="Practice/Questions">Go →</button></div>` : ''}<div class="taskaddrow"><span class="dot addot" aria-hidden="true"></span><input id="taskin" aria-label="Add a task" placeholder="Add a task" autocomplete="off" data-enter="taskadd"></div></section>` : '';
@@ -120,7 +160,7 @@ function today() {
     on.missed ? `<div class="card tsec">${close('missed')}<div class="mono s m">LAST WRONG ANSWER</div><p style="margin:6px 0 10px">${db.missed[0] ? esc(db.missed[0]) : 'Nothing yet. Questions you get wrong show up here.'}</p><button class="btn" style="min-height:36px" data-a="goto" data-v="Practice/Questions">Questions</button></div>` : '',
     on.reminders ? `<div class="card tsec" style="background:var(--bg)">${close('reminders')}<div class="mono s m">REMEMBER</div>${r ? `<div style="font-size:18px;font-weight:500;margin-top:6px">${esc(r.text)}</div>` : `<p style="margin:6px 0 10px">Add mnemonics or teaching points and they show up here.</p>`}${r && !ui.remAdd ? `<button class="btn" style="min-height:34px;margin-top:9px" data-a="remopen">+ Add</button>` : `<div class="row" style="flex-wrap:nowrap;margin-top:9px"><input class="f grow" id="remin" aria-label="Add a mnemonic or teaching point" placeholder="e.g. DRS ABCDE" data-enter="remadd"><button class="btn" data-a="remadd">Add</button></div>`}</div>` : ''
   ].filter(Boolean).map((h) => [(h.match(/data-a="secoff" data-v="(\w+)"/) || [])[1], h]).sort((a, b) => sideRank(a[0]) - sideRank(b[0])).map((x, k, all) => ui.todayEdit && x[0] ? `<div class="mvwrap"><div class="mvbar"><span>Move</span><button data-a="secmove" data-v="${x[0]}|-1" ${k === 0 ? 'disabled' : ''}>↑ Up</button><button data-a="secmove" data-v="${x[0]}|1" ${k === all.length - 1 ? 'disabled' : ''}>↓ Down</button></div>${x[1]}</div>` : x[1]).reduce((acc, h, k, all) => ui.todayEdit || all.length <= 4 ? acc + h : k < 3 ? acc + h : k === 3 ? acc + `<details class="dd ddinline sidemore"><summary class="tlink s">Show ${all.length - 3} more ▾</summary><div style="display:flex;flex-direction:column;gap:14px;margin-top:10px">` + h + (k === all.length - 1 ? '</div></details>' : '') : acc + h + (k === all.length - 1 ? '</div></details>' : ''), '');
-  return `<div class="row" style="justify-content:space-between;align-items:flex-start"><div class="mono s m">${when}</div><button class="btn" style="min-height:40px" data-a="todayedit">${ui.todayEdit ? 'Done' : 'Customise'}</button></div><h1 style="font-size:clamp(40px,6vw,72px);margin:12px 0 26px"><span class="hl" id="hhead">${hello || head}</span></h1>${custom}${pickUp()}${keepNudge()}${startHere()}${main}<div class="cols" style="margin-top:30px">${plan ? `<div class="c3">${plan}</div>` : ''}${side ? `<aside class="c2" style="display:flex;flex-direction:column;gap:14px">${side}</aside>` : ''}</div>${!on.day && !on.plan && !side ? '<div class="empty">A clean page. Add sections any time.</div>' : ''}`;
+  return `<div class="row" style="justify-content:space-between;align-items:flex-start"><div class="mono s m">${when}</div><button class="btn" style="min-height:40px" data-a="todayedit">${ui.todayEdit ? 'Done' : 'Customise'}</button></div><h1 style="font-size:clamp(40px,6vw,72px);margin:12px 0 26px"><span class="hl" id="hhead">${hello || head}</span></h1>${custom}${pickUp()}${homeFind()}${keepNudge()}${startHere()}${fix}${main}<div class="cols" style="margin-top:30px">${plan ? `<div class="c3">${plan}</div>` : ''}${side ? `<aside class="c2" style="display:flex;flex-direction:column;gap:14px">${side}</aside>` : ''}</div>${!on.fix && !on.day && !on.plan && !side ? '<div class="empty">A clean page. Add sections any time.</div>' : ''}`;
 }
 const SIDE_KEYS = () => { const o = db.sideOrder || []; return [...o, ...SKETCHES.map(x => x[0]).filter(k => !['day', 'plan', 'pickup'].includes(k) && !o.includes(k))]; };
 const sideRank = (k) => { const i = SIDE_KEYS().indexOf(k); return i < 0 ? 99 : i; };
@@ -131,6 +171,8 @@ function customPanel() {
   return `<div class="custompanel">${k === 'look' ? `<div class="row" style="gap:18px;margin-bottom:12px"><label class="swatch">Main colour<input type="color" id="scrapcolour" value="${/^#/.test(db.customColour) ? db.customColour : '#12264F'}"></label><label class="swatch">Highlight<input type="color" id="scraphi" value="${/^#/.test(db.customHi) ? db.customHi : '#FFF27A'}"></label></div>` : ''}<label class="l" for="scraptext">${cfg[0]}</label><textarea id="scraptext" class="f" rows="4" placeholder="${esc(cfg[1])}">${esc(seed)}</textarea><div class="row" style="margin-top:10px"><button class="btn pri" style="min-height:40px" data-a="scrapsave">Save</button><button class="btn" style="min-height:40px" data-a="scrapclose">Cancel</button></div></div>`;
 }
 Object.assign(act, {
+  hfindgo: (v) => { if (!TOPICS.has(v)) return; ui.hfindQ = ''; go('Topics'); act.topicopen(v); },
+  hfindfirst: () => { const el = document.getElementById('hfind'), h = el ? homeFindHits(el.value)[0] : null; if (h) act.hfindgo(h.name); },
   pickup: () => { const r = db.resume; if (!r || !TOPICS.has(r.n)) return; const k = r.step || 0; act.topicopen(r.n); if (k > 0) setTimeout(() => { const el = document.getElementById('sstep' + k); if (el) el.scrollIntoView({ block: 'start' }); }, 80); },
   dayadd: () => { const raw = val('dayin'); if (!raw) return; const p = parseDay(raw); if (!p) { const n = $('#daynote'); if (n) n.textContent = 'Add a time and what it is, like 2pm teaching.'; return; } if (p.label) p.label = p.label.charAt(0).toUpperCase() + p.label.slice(1); db.day.push({ ...p, date: todayKey() }); db.dayUsed = true; ui.dayOpen = null; save(); render(); },
   secon: (k) => { db.todayOn[k] = true; save(); render(); },

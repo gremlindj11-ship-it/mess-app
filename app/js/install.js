@@ -30,7 +30,7 @@ function installCard() {
   if (SAMPLE || ui.todayEdit || !db.setupDone) return ''; const w = installWay(); if (!w) return '';
   if ((db.visitDays || 0) < 2 || daysSince(db.installLater) < 30) return '';
   const why = w === 'ios' ? `Opens like an app, works offline, and your ${iosDevice()} keeps your work (Safari can clear it after a week away).` : INSTALL_WHY;
-  return `<div class="nudge" role="note"><span><b>Install Mess.</b> ${why}</span><button class="btn sm pri" data-a="install">Install</button><button class="tlink s" data-a="installlater">Not now</button></div>`;
+  return `<div class="nudge" role="note"><span><b>Install Mess.</b> ${why}</span><button class="btn sm" data-a="install">Install</button><button class="tlink s" data-a="installlater">Not now</button></div>`;
 }
 
 // The menu item (rail on a computer, More on a phone).

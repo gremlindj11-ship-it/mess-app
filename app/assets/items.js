@@ -639,6 +639,16 @@ const ITEMS = {
     "story_step": "What heart failure means"
    },
    {
+    "id": "hf-type-stage",
+    "kind": "recall",
+    "front": "On the NHS website, what does the stage of heart failure describe?",
+    "back": "How severe the symptoms are.",
+    "rows": [
+     9
+    ],
+    "story_step": "What heart failure means"
+   },
+   {
     "id": "hf-type",
     "kind": "recall",
     "front": "In heart failure, what does the type describe?",
@@ -657,6 +667,16 @@ const ITEMS = {
      5
     ],
     "story_step": "Why it happens"
+   },
+   {
+    "id": "hf-symptoms",
+    "kind": "recall",
+    "front": "When does coughing tend to come on in heart failure?",
+    "back": "At night.",
+    "rows": [
+     3
+    ],
+    "story_step": "How it shows"
    },
    {
     "id": "hf-older-trap",
@@ -703,6 +723,16 @@ const ITEMS = {
     "kind": "why",
     "front": "Why are candesartan or enalapril given in heart failure?",
     "back": "They widen blood vessels so the heart does less work pumping.",
+    "rows": [
+     11
+    ],
+    "story_step": "Treatment"
+   },
+   {
+    "id": "hf-beta-blocker",
+    "kind": "why",
+    "front": "On the NHS website, beta blockers in heart failure slow the heart so that it needs less of what?",
+    "back": "Oxygen.",
     "rows": [
      11
     ],

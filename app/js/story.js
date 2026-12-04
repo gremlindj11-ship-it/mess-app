@@ -91,13 +91,19 @@ function storyHTML(t) {
   const testAt = (t.kind === 'd' ? TEACH_D : TEACH_C).findIndex(x => x[0] === 'Test me');
   return `<div class="story" data-n="${esc(n)}">
     ${predTop(n, s)}<p class="sidea">${storyText(s.idea || '', n, seen)}</p>${steps.some(st => [...st.pts, ...(st.more || [])].some(ptWhy)) ? `<p class="s" style="margin:-6px 0 14px"><button class="tlink" data-a="whytoggle" aria-pressed="${whyOn()}">${whyOn() ? 'Hide why each point matters' : 'Show why each point matters'}</button></p>` : ''}
-    <ol class="ssteps">${steps.map((st, k) => `${k && st.bridge ? `<li class="sbridge" aria-hidden="true"><span>↓</span> ${esc(st.bridge)}</li>` : k ? '<li class="sbridge" aria-hidden="true"><span>↓</span></li>' : ''}<li class="sstep${fixHere(n, k) ? ' sfix' : ''}" id="sstep${k}">${fixHere(n, k) ? fixNoteHTML(n, k) : fixPast(n, k)}<h2><span class="snum">${k + 1}</span>${esc(st.h)}</h2><ul class="nlist">${st.pts.map(p => ptHTML(p, n, seen)).join('')}</ul>${storyFlow(st.flow, n, seen)}${storyTable(st.table, n, seen)}${predReveal(n, s, k)}${(st.more || []).length ? `<details class="dd ddinline smore"><summary class="tlink s">Go deeper ▾</summary><ul class="nlist">${st.more.map(p => ptHTML(p, n, seen)).join('')}</ul></details>` : ''}${typeof stepItemsHTML === 'function' ? stepItemsHTML(n, k) : ''}</li>`).join('')}</ol>
+    ${storyBack(n, steps)}<ol class="ssteps">${steps.map((st, k) => `${k && st.bridge ? `<li class="sbridge" aria-hidden="true"><span>↓</span> ${esc(st.bridge)}</li>` : k ? '<li class="sbridge" aria-hidden="true"><span>↓</span></li>' : ''}<li class="sstep${fixHere(n, k) ? ' sfix' : ''}" id="sstep${k}">${fixHere(n, k) ? fixNoteHTML(n, k) : fixPast(n, k)}<h2><span class="snum">${k + 1}</span>${esc(st.h)}</h2><ul class="nlist">${st.pts.map(p => ptHTML(p, n, seen)).join('')}</ul>${storyFlow(st.flow, n, seen)}${storyTable(st.table, n, seen)}${predReveal(n, s, k)}${(st.more || []).length ? `<details class="dd ddinline smore"><summary class="tlink s">Go deeper ▾</summary><ul class="nlist">${st.more.map(p => ptHTML(p, n, seen)).join('')}</ul></details>` : ''}${typeof stepItemsHTML === 'function' ? stepItemsHTML(n, k) : ''}</li>`).join('')}</ol>
     ${(s.remember || []).length ? `<div class="sremember"><h3>If you remember nothing else</h3><ol>${s.remember.map(r => `<li>${storyText(r, n, seen)}</li>`).join('')}</ol></div>` : ''}
     ${storyGaps(n, s)}
-    <div class="row" style="margin-top:18px">${testAt >= 0 ? `<button class="btn pri" data-a="tteach" data-v="${testAt}">✦ Test me${aiReady() ? '' : ' ↗'}</button>` : ''}<button class="btn" data-a="tview">Reference headings</button></div>
+    <div class="row" style="margin-top:18px">${testAt >= 0 ? `<button class="btn" data-a="tteach" data-v="${testAt}">✦ Test me${aiReady() ? '' : ' ↗'}</button>` : ''}<button class="btn" data-a="tview">Reference headings</button></div>
     <p class="s m" style="margin:14px 0 0">${esc(s.status || '')}</p>${storySources(n, s)}${topicChat(n)}
   </div>`;
 }
+// Opened again partway through: one link to where you were (each story keeps its own place, db.storyAt).
+function storyBack(n, steps) {
+  const at = db.storyAt && typeof db.storyAt === 'object' ? db.storyAt[n] : 0, k = Number.isInteger(at) ? at : 0; if (k < 1 || k >= steps.length) return '';
+  return `<p class="storyback"><button class="tlink" data-a="storyjump" data-v="${k}">Carry on from step ${k + 1}: ${esc(steps[k].h)} ↓</button></p>`;
+}
+act.storyjump = (v) => { const el = document.getElementById('sstep' + (+v)); if (el) { el.scrollIntoView({ block: 'start' }); try { el.querySelector('h2').setAttribute('tabindex', '-1'); el.querySelector('h2').focus({ preventScroll: true }); } catch (e) { } } };
 // Swap the topic page's reading area for the story; the side column (drugs, links, cards, questions) stays.
 { const base = topicPage; topicPage = function (t) {
   const html = base(t); if (!t || ui.tfedit === t.name || !storyHas(t.name)) return html;
@@ -273,7 +279,7 @@ function fixBox() {
   const from = ui.fixFrom || 'q';
   return `<section aria-label="Got something wrong?" class="tsec fixbox"><button class="xsec" data-a="secoff" data-v="fix" aria-label="Remove this section">×</button><h2>Got something wrong today?</h2><p class="s m" style="margin:-4px 0 10px">Mess opens the step that explains it and makes you a flashcard for tomorrow.</p>
   <div class="ssrange fixfrom" role="group" aria-label="Where was it?">${FIX_FROM.map(([v, l]) => `<button class="seg ${from === v ? 'on' : ''}" aria-pressed="${from === v}" data-a="fixfrom" data-v="${v}">${l}</button>`).join('')}</div>
-  <div class="fixin"><input class="f" id="fixin" maxlength="3000" aria-label="${from === 'q' ? 'What tripped you up? You can paste the question' : 'What did you get wrong or see?'}" placeholder="${from === 'q' ? 'What tripped you up? Or paste the question' : from === 'ward' ? 'e.g. gave high-flow oxygen to a COPD patient' : 'e.g. didn’t know why spirometry ratio matters'}" data-enter="fixgo">${from === 'q' ? '<input class="f" id="fixright" maxlength="400" aria-label="What was the right answer? (optional)" placeholder="The right answer (optional)" data-enter="fixgo">' : ''}<button class="btn pri" data-a="fixgo">Explain it</button></div></section>`;
+  <div class="fixin"><input class="f" id="fixin" maxlength="3000" aria-label="${from === 'q' ? 'What tripped you up? You can paste the question' : 'What did you get wrong or see?'}" placeholder="${from === 'q' ? 'What tripped you up? Or paste the question' : from === 'ward' ? 'e.g. gave high-flow oxygen to a COPD patient' : 'e.g. didn’t know why spirometry ratio matters'}" data-enter="fixgo">${from === 'q' ? '<input class="f" id="fixright" maxlength="400" aria-label="What was the right answer? (optional)" placeholder="The right answer (optional)" data-enter="fixgo">' : ''}<button class="btn" data-a="fixgo">Explain it</button></div></section>`;
 }
 const fixStep = (e) => { const s = storyGet(e.n); return s && e.k >= 0 ? storySteps(s)[e.k] : null; };
 function fixCardText(e) {

@@ -25,10 +25,11 @@ const navLab = (t, l) => t === 'Profile' && (db.profile.name || '').trim() ? esc
 // The phone bar shows More as on while Tools or More is open; the rail keeps the page's tab on (Tools opens above the page).
 const navBtn = (t, l, cls) => `<button class="${cls}${navOn(t) && (cls || (!ui.bmore && !ui.toolsOpen)) ? ' on' : ''}" data-a="${t === 'Study' ? 'study' : 'go'}" ${t === 'Study' ? '' : `data-v="${t}"`} ${navOn(t) ? `aria-current="${t === 'Study' ? 'true' : 'page'}"` : ''}>${icon(t)}<span>${navLab(t, l)}</span></button>`;
 const STUDY_LAB = { Topics: 'Topics', Practice: 'Practice', Gaps: 'Stats', Links: 'Links' };
-const studyNav = () => { const ps = studyPages(); if (STUDY.includes(ui.page)) ui.studyLast = ui.page; /* also after Back or an address, not only go() */ if (!STUDY.includes(ui.page) || ps.length < 2) return ''; return `<nav class="studynav" aria-label="Study"><div class="row">${ps.map(t => `<button class="seg${ui.page === t ? ' on' : ''}" data-a="go" data-v="${t}" ${ui.page === t ? 'aria-current="page"' : ''}>${STUDY_LAB[t]}</button>`).join('')}</div></nav>`; };
+const studyNav = () => { const ps = studyPages(); if (STUDY.includes(ui.page)) ui.studyLast = ui.page; /* also after Back or an address, not only go() */ if (!STUDY.includes(ui.page) || ps.length < 2) return ''; return `<nav class="studynav" aria-label="Study"><div class="studytabs">${ps.map(t => `<button class="studytab${ui.page === t ? ' on' : ''}" data-a="go" data-v="${t}" ${ui.page === t ? 'aria-current="page"' : ''}>${STUDY_LAB[t]}</button>`).join('')}</div></nav>`; };
 // While a question set or an OSCE station is under way, a slim bar on every other page leads back to it.
 function sessBar() {
   if (ui.page === 'Practice' || ui.page === 'intro' || ui.page === 'setup') return '';
+  if (ui.page === 'Today' && typeof carryShown === 'function' && carryShown()) return ''; // Home's Carry on already leads back to it
   const q = ui.q || {}; let kind = '', at = '', mode = '', frac = -1;
   if (q.stage === 'session' && typeof pool === 'function') { const n = pool().length; if (n && q.i < n) { kind = 'Questions'; at = `${q.i + 1} of ${n}`; mode = 'Questions'; frac = q.i / n; } }
   if (!kind && ui.o && ui.o.stage === 'live' && ui.o.st) { kind = 'OSCE station'; at = ''; mode = 'OSCE'; }

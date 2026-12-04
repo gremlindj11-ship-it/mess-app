@@ -83,7 +83,11 @@ document.addEventListener('pointerdown', (e) => {
 });
 addEventListener('resize', () => { clearTimeout(ui.rzT); ui.rzT = setTimeout(fitWins, 120); });
 document.addEventListener('selectionchange', showHlBar);
-document.addEventListener('pointerdown', (e) => { const xp = e.target.closest('[data-xp]'); if (xp) { e.preventDefault(); const t = getSelection().toString().trim(); if (t) explainPhrase(t); else if (xp.classList.contains('ask') && ui.xpText) explainPhrase(ui.xpText, ui.xpBundle); return; } const h = e.target.closest('[data-hl]'); if (h) { e.preventDefault(); applyHl(h.dataset.hl); return; } if (!e.target.closest('#linkpop') && !e.target.closest('mark')) hideLinkPop(); });
+document.addEventListener('pointerdown', (e) => { const xp = e.target.closest('[data-xp]'); if (xp) { e.preventDefault(); ui.eatClick = Date.now(); /* this tap's click only */ const t = getSelection().toString().trim(); if (t) explainPhrase(t); else if (xp.classList.contains('ask') && ui.xpText) explainPhrase(ui.xpText, ui.xpBundle); return; } const h = e.target.closest('[data-hl]'); if (h) { e.preventDefault(); applyHl(h.dataset.hl); return; } if (!e.target.closest('#linkpop') && !e.target.closest('mark')) hideLinkPop(); });
+// The press above already did its work and redrew the page; the click that follows the same tap would land on whatever
+// is now under the finger (a button that moved there), so it is dropped.
+document.addEventListener('pointerdown', () => { ui.eatClick = 0; }, true); // a new tap: nothing to drop yet
+document.addEventListener('click', (e) => { if (ui.eatClick && Date.now() - ui.eatClick < 1000) { ui.eatClick = 0; ui.xpSwallow = false; e.preventDefault(); e.stopPropagation(); } }, true);
 document.addEventListener('click', (e) => { const m = e.target.closest('.noteed mark'); if (m && getSelection().isCollapsed) showLinkPop(m); });
 document.addEventListener('paste', (e) => { if (!e.target.closest || !e.target.closest('.noteed')) return; e.preventDefault(); document.execCommand('insertText', false, e.clipboardData.getData('text/plain')); });
 
@@ -105,7 +109,7 @@ let wipRO = null, wipEl = null;
 const wipSet = () => document.documentElement.style.setProperty('--wiph', ((wipEl && wipEl.isConnected ? wipEl.offsetHeight : 0) + [...document.querySelectorAll('.work > .studynav, .work > .sessbar')].reduce((h, e) => h + e.offsetHeight, 0)) + 'px');
 // Follows the line's real height (fonts loading, wrapping), not only redraws.
 const wipFit = () => { const w = document.querySelector('.work > .wipline'); if (w !== wipEl) { wipEl = w; if (wipRO) wipRO.disconnect(); if (w && typeof ResizeObserver === 'function') { wipRO = new ResizeObserver(wipSet); wipRO.observe(w); } } wipSet(); };
-{ const draw = render; render = function () { const r = draw.apply(this, arguments); try { wipFit(); } catch (e) { } try { resumeNote(); } catch (e) { } return r; }; }
+{ const draw = render; render = function () { const r = draw.apply(this, arguments); try { wipFit(); } catch (e) { } try { resumeNote(); } catch (e) { } try { onePrimary(); } catch (e) { } return r; }; }
 try { resumeNote(); } catch (e) { } // the first draw ran before this was in place (e.g. a shared link opening a topic)
 addEventListener('resize', () => { try { wipFit(); } catch (e) { } });
 try { wipFit(); } catch (e) { } // the first draw ran before this was in place (e.g. a shared link opening on a split page)

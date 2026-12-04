@@ -1,5 +1,5 @@
 // Runs an independent fact check of a claims file with an AI model, and writes factcheck.<model>.csv (Brief 2 columns).
-// Providers: gemini (Google, GEMINI_API_KEY), groq (open models such as Qwen, GROQ_API_KEY) and claude (Anthropic, ANTHROPIC_API_KEY). Add --provider groq or --provider claude.
+// Providers: gemini (Google, GEMINI_API_KEY), groq (open models such as Qwen, GROQ_API_KEY), mistral (Mistral AI, MISTRAL_API_KEY; the stand-in when a counting checker's quota runs out) and claude (Anthropic, ANTHROPIC_API_KEY). Add --provider groq, mistral or claude.
 // The model sees only each claim sentence and its script-verified quote. It never sees another checker's file.
 // Run: GEMINI_API_KEY=... node tools/ai-factcheck.mjs content/<area>/<condition> [--rows 67-107] [--model name]
 // Add --story to check a story's own wording instead (short versions, tables, diagrams, linking lines) against the claims each rests on: writes storycheck.<model>.csv.
@@ -10,12 +10,12 @@ import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { tmpdir } from 'node:os';
-const args = process.argv.slice(2), opt = (k) => args.includes(k) ? args[args.indexOf(k) + 1] : '', dir = args[0], PROV = opt('--provider') || 'gemini', GROQ = PROV === 'groq', CLAUDE = PROV === 'claude', KEY = GROQ ? process.env.GROQ_API_KEY : CLAUDE ? process.env.ANTHROPIC_API_KEY : process.env.GEMINI_API_KEY;
+const args = process.argv.slice(2), opt = (k) => args.includes(k) ? args[args.indexOf(k) + 1] : '', dir = args[0], PROV = opt('--provider') || 'gemini', GROQ = PROV === 'groq', MISTRAL = PROV === 'mistral', OAI = GROQ || MISTRAL, CLAUDE = PROV === 'claude', KEY = GROQ ? process.env.GROQ_API_KEY : MISTRAL ? process.env.MISTRAL_API_KEY : CLAUDE ? process.env.ANTHROPIC_API_KEY : process.env.GEMINI_API_KEY;
 // Add --changed to a by-hand story read to cover only the summaries that reader has not already confirmed as they stand.
 // By-hand story read, for a model with no key here (ChatGPT or Codex on a subscription): --story --packet <file> writes the items to read, with planted faults mixed in; --story --answers <file> --packet <file> --name gpt marks the answers.
 const PACKET = opt('--packet'), ANSWERS = opt('--answers'), HAND = !!PACKET;
-if (!dir || (!KEY && !HAND)) { console.log('Usage: GEMINI_API_KEY=... node tools/ai-factcheck.mjs content/<area>/<condition> [--rows 2-66] [--provider groq, with GROQ_API_KEY | --provider claude, with ANTHROPIC_API_KEY] [--batch 12]'); process.exit(2); }
-const API = GROQ ? 'https://api.groq.com/openai/v1' : CLAUDE ? 'https://api.anthropic.com/v1' : 'https://generativelanguage.googleapis.com/v1beta', H = GROQ ? { authorization: 'Bearer ' + KEY, 'content-type': 'application/json' } : CLAUDE ? { 'x-api-key': KEY, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' } : { 'x-goog-api-key': KEY, 'content-type': 'application/json' };
+if (!dir || (!KEY && !HAND)) { console.log('Usage: GEMINI_API_KEY=... node tools/ai-factcheck.mjs content/<area>/<condition> [--rows 2-66] [--provider groq, with GROQ_API_KEY | --provider mistral, with MISTRAL_API_KEY | --provider claude, with ANTHROPIC_API_KEY] [--batch 12]'); process.exit(2); }
+const API = GROQ ? 'https://api.groq.com/openai/v1' : MISTRAL ? 'https://api.mistral.ai/v1' : CLAUDE ? 'https://api.anthropic.com/v1' : 'https://generativelanguage.googleapis.com/v1beta', H = OAI ? { authorization: 'Bearer ' + KEY, 'content-type': 'application/json' } : CLAUDE ? { 'x-api-key': KEY, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' } : { 'x-goog-api-key': KEY, 'content-type': 'application/json' };
 const STORY = args.includes('--story');
 const COLS = STORY ? ['row', 'verdict', 'strength', 'numbers', 'nothing_added', 'not_misleading', 'notes'] : ['row', 'verdict', 'population', 'trigger', 'action', 'strength', 'numbers', 'alternatives', 'exceptions', 'safety', 'notes'], CHECKS = COLS.slice(2, -1);
 const csv = (t) => { const rows = []; let row = [], f = '', q = false; t = t.replace(/^﻿/, ''); for (let i = 0; i < t.length; i++) { const c = t[i]; if (q) { if (c === '"' && t[i + 1] === '"') { f += '"'; i++; } else if (c === '"') q = false; else f += c; } else if (c === '"') q = true; else if (c === ',') { row.push(f); f = ''; } else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; row.push(f); rows.push(row); row = []; f = ''; } else f += c; } if (f || row.length) { row.push(f); rows.push(row); } return rows.filter(r => r.some(x => x.trim())); };
@@ -52,7 +52,8 @@ Return only a JSON array, one object per item, with keys: row, verdict, strength
 // Candidate models, newest first. Google retires models, so ask() moves on to the next when one is refused.
 async function models() {
   if (CLAUDE) return [opt('--model') || process.env.CLAUDE_MODEL || 'claude-sonnet-5-5'];
-  if (opt('--model') || (!GROQ && process.env.GEMINI_MODEL)) return [opt('--model') || process.env.GEMINI_MODEL];
+  if (opt('--model') || (!OAI && process.env.GEMINI_MODEL)) return [opt('--model') || process.env.GEMINI_MODEL];
+  if (MISTRAL) return ['mistral-medium-latest', 'mistral-large-latest', 'mistral-small-latest']; // free tier: 1 request a second, tokens by the month
   if (GROQ) { const r = await fetch(API + '/models', { headers: H }); if (!r.ok) throw new Error('could not list models: HTTP ' + r.status); const ids = ((await r.json()).data || []).map(m => m.id);
     // Prefer big open models from makers other than OpenAI and Google, so this check is independent of GPT and Gemini.
     const pref = [/llama.*(70b|90b|405b)/i, /qwen/i, /kimi|moonshot/i, /deepseek/i, /llama/i]; const out = []; for (const re of pref) for (const id of ids.filter(i => re.test(i) && !/guard|whisper|tts|vision-preview/i.test(i)).sort().reverse()) if (!out.includes(id)) out.push(id);
@@ -63,16 +64,16 @@ async function models() {
   if (!names.length) throw new Error('no Gemini model found. Set the GEMINI_MODEL variable.'); return names.sort((a, b) => rank(b) - rank(a));
 }
 async function ask(model, items, prompt) {
-  const text = (prompt || (STORY ? STORY_PROMPT : PROMPT)) + (GROQ ? '\nWrap the array in an object: {"items": [...]}.' : '') + '\n\nItems:\n' + JSON.stringify(items);
-  const url = GROQ ? API + '/chat/completions' : CLAUDE ? API + '/messages' : `${API}/models/${model}:generateContent`;
-  const body = GROQ ? { model, temperature: 0, max_tokens: 950, response_format: { type: 'json_object' }, messages: [{ role: 'user', content: text }] } : CLAUDE ? { model, max_tokens: 16000, messages: [{ role: 'user', content: text }] } : { contents: [{ role: 'user', parts: [{ text }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0 } };
+  const text = (prompt || (STORY ? STORY_PROMPT : PROMPT)) + (OAI ? '\nWrap the array in an object: {"items": [...]}.' : '') + '\n\nItems:\n' + JSON.stringify(items);
+  const url = OAI ? API + '/chat/completions' : CLAUDE ? API + '/messages' : `${API}/models/${model}:generateContent`;
+  const body = OAI ? { model, temperature: 0, max_tokens: MISTRAL ? 16000 : 950, response_format: { type: 'json_object' }, messages: [{ role: 'user', content: text }] } : CLAUDE ? { model, max_tokens: 16000, messages: [{ role: 'user', content: text }] } : { contents: [{ role: 'user', parts: [{ text }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0 } };
   let limited = 0;
   for (let t = 0; t < 3; t++) {
     const r = await fetch(url, { method: 'POST', headers: H, body: JSON.stringify(body) });
     if (r.status === 429 || r.status >= 500) { limited++; const why = (await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 300); if (t === 2 && limited === 3) { const e = new Error(PROV + ' rate limit or quota reached for ' + model + ' (HTTP ' + r.status + '): ' + why); e.nextModel = true; throw e; } await new Promise(s => setTimeout(s, 25000 * (t + 1))); continue; }
     if (r.status === 404 || r.status === 403 || r.status === 400) { const e = new Error(PROV + ' said HTTP ' + r.status + ': ' + (await r.text()).slice(0, 200)); e.nextModel = true; throw e; }
     if (!r.ok) throw new Error(PROV + ' said HTTP ' + r.status + ': ' + (await r.text()).slice(0, 200));
-    const j = await r.json(), txt = GROQ ? (j.choices?.[0]?.message?.content || '') : CLAUDE ? (j.content || []).filter(p => p.type === 'text').map(p => p.text || '').join('').trim() : (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
+    const j = await r.json(), txt = OAI ? ((c => Array.isArray(c) ? c.filter(p => p.type === 'text').map(p => p.text || '').join('') : (c || ''))(j.choices?.[0]?.message?.content)) : CLAUDE ? (j.content || []).filter(p => p.type === 'text').map(p => p.text || '').join('').trim() : (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
     try { const a = JSON.parse(txt.replace(/^```json\s*|\s*```$/g, '')); const arr = Array.isArray(a) ? a : a.items; if (Array.isArray(arr)) return arr; } catch (e) { /* try again */ }
   }
   throw new Error('no usable answer after 5 tries');
@@ -90,6 +91,7 @@ if (args.includes('--questions') || args.includes('--cards') || args.includes('-
   const all = [], B = GROQ ? (LINKS ? 4 : 2) : Math.min(8, Math.max(2, Number(opt('--batch')) || 4));
   for (let i = 0; i < pk.items.length; i += B) {
     if (GROQ && i > 0) await new Promise(s => setTimeout(s, 61000));
+    if (MISTRAL && i > 0) await new Promise(s => setTimeout(s, 1500));
     const part = pk.items.slice(i, i + B); let ans;
     const askSplit = async (items) => { try { return await ask(model, items, qPrompt); } catch (e) { if (e.nextModel || items.length < 2) throw e; const h = Math.ceil(items.length / 2); console.log(`no usable answer for ${items.length} items, splitting`); return [...await askSplit(items.slice(0, h)), ...await askSplit(items.slice(h))]; } };
     for (;;) { try { ans = await askSplit(part); break; } catch (e) { if (!e.nextModel || !list.length) throw e; console.log(`${model} refused (${e.message.slice(0, 60)}…), trying ${list[0]}`); model = list.shift(); } }
@@ -100,7 +102,7 @@ if (args.includes('--questions') || args.includes('--cards') || args.includes('-
     if (miss.length) throw new Error('no answer for items ' + miss.map(m => m.id).join(', '));
     await new Promise(s => setTimeout(s, 4000));
   }
-  const name = CLAUDE ? 'claude' : GROQ ? (/llama/i.test(model) ? 'llama' : /qwen/i.test(model) ? 'qwen' : /kimi|moonshot/i.test(model) ? 'kimi' : /deepseek/i.test(model) ? 'deepseek' : /gpt-oss/i.test(model) ? 'gptoss' : 'groq') : 'gemini';
+  const name = CLAUDE ? 'claude' : MISTRAL ? 'mistral' : GROQ ? (/llama/i.test(model) ? 'llama' : /qwen/i.test(model) ? 'qwen' : /kimi|moonshot/i.test(model) ? 'kimi' : /deepseek/i.test(model) ? 'deepseek' : /gpt-oss/i.test(model) ? 'gptoss' : 'groq') : 'gemini';
   writeFileSync(anF, JSON.stringify(all));
   try { console.log(execFileSync(process.execPath, [cq, dir, '--packet', pkF, '--answers', anF, '--name', name], { encoding: 'utf8' }).trim() + ` (model ${model})`); process.exit(0); }
   catch (e) { console.log((e.stdout || e.message).trim()); process.exit(1); }
@@ -180,6 +182,7 @@ if (CLAUDE && !STORY) { const rec = existsSync(join(dir, 'extraction-record.md')
 const list = await models(), got = new Map(); let model = list.shift(); let canaries = 0;
 for (let i = 0; i < want.length; i += BATCH) {
   if (GROQ && i > 0) await new Promise(s => setTimeout(s, 61000));
+  if (MISTRAL && i > 0) await new Promise(s => setTimeout(s, 1500));
   const part = want.slice(i, i + BATCH); let ans;
   // Canary: one planted wrong claim per batch (a number changed). A checker that confirms it is rubber-stamping, so the run stops.
   // In story mode the planted item is a real summary with its strength turned round, or a number changed.
@@ -198,7 +201,7 @@ for (let i = 0; i < want.length; i += BATCH) {
   const miss = part.filter(p => !got.has(p.row)); if (miss.length) throw new Error('no answer for rows ' + miss.map(m => m.row).join(', '));
   await new Promise(s => setTimeout(s, 4000));
 }
-const name = CLAUDE ? 'claude' : GROQ ? (/llama/i.test(model) ? 'llama' : /qwen/i.test(model) ? 'qwen' : /kimi|moonshot/i.test(model) ? 'kimi' : /deepseek/i.test(model) ? 'deepseek' : /gpt-oss/i.test(model) ? 'gptoss' : 'groq') : 'gemini', out = join(dir, `${STORY ? 'storycheck' : 'factcheck'}.${name}.csv`);
+const name = CLAUDE ? 'claude' : MISTRAL ? 'mistral' : GROQ ? (/llama/i.test(model) ? 'llama' : /qwen/i.test(model) ? 'qwen' : /kimi|moonshot/i.test(model) ? 'kimi' : /deepseek/i.test(model) ? 'deepseek' : /gpt-oss/i.test(model) ? 'gptoss' : 'groq') : 'gemini', out = join(dir, `${STORY ? 'storycheck' : 'factcheck'}.${name}.csv`);
 if (STORY) { if (name === storyWriter) { console.log(`✗ ${dir}: ${name} wrote this story, so it can't check it`); process.exit(1); }
   // One line per summary, with the wording that was judged, so a later change to the story shows up as unread.
   const rs = want.map(w => ({ ...got.get(w.row), text: w.summary })); writeFileSync(out, [...COLS, 'text'].join(',') + '\n' + rs.map(r => [...COLS, 'text'].map(c => c === 'row' ? r.row : q(r[c])).join(',')).join('\n') + '\n');
