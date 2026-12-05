@@ -23,6 +23,8 @@ const file = JSON.parse(readFileSync(join(dir, 'questions.json'), 'utf8')), QS =
 // An open-source topic (content/open/<topic>/) keeps its claims in statements.csv, with the same columns.
 const cdir = file.claims || dir, CF = ['claims.csv', 'statements.csv'].find(f => existsSync(join(cdir, f))) || 'claims.csv', claims = existsSync(join(cdir, CF)) ? objs(join(cdir, CF)) : [];
 const cons = existsSync(join(cdir, 'consensus.csv')) ? Object.fromEntries(objs(join(cdir, 'consensus.csv')).map(r => [r.row, r.status])) : {};
+// numbers.csv decides holds too, so a stale consensus.csv can't let a held row through
+if (existsSync(join(cdir, 'numbers.csv'))) for (const n of objs(join(cdir, 'numbers.csv'))) if (n.result === 'held') cons[n.row] = 'held';
 const claim = (n) => claims[n - 2], sentence = (c) => `${c.subject} ${c.relation} ${c.object}`.replace(/\s+/g, ' ').trim();
 const nums = (s) => (String(s).replace(/(\d),(\d{3})/g, '$1$2').match(/\d+(\.\d+)?/g) || []);
 const isCalc = (q) => q.kind === 'calculation';

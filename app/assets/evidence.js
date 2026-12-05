@@ -565,19 +565,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-69d66758ee5c1fe3",
-      "topic": "Angina",
-      "step": "management",
-      "text": "People already diagnosed with angina who develop chest pain should follow their treatment instructions: stop and rest, use the prescribed medicine, usually glyceryl trinitrate, and take a second dose after 5 minutes if the first does not help; if symptoms persist 5 minutes after the second dose, call 999 for an ambulance.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/angina/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-73c7b3fbea0e9bc0",
       "topic": "Angina",
       "step": "management",
@@ -1232,19 +1219,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-08b3d5728b5566bb",
-      "topic": "Aortic stenosis",
-      "step": "management",
-      "text": "In the PARTNER 1 trial of 699 high-risk patients with severe aortic stenosis, TAVR compared with SAVR had similar 1-year mortality (24.2% vs 26.8%), but significantly more vascular complications at 1 month (11% vs 3.2%) and more than twice the rate of major strokes at 1 year (5.1% vs 2.4%), while major bleeding was more frequent after SAVR (19.5% vs 9.3%).",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC8486019",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-0c0d29b6b4663780",
       "topic": "Aortic stenosis",
       "step": "management",
@@ -1665,19 +1639,6 @@ const EVIDENCE = {
       "topic": "Aortic stenosis",
       "step": "prognosis",
       "text": "In severe aortic stenosis managed conservatively increasing peak velocity was associated with an incrementally higher risk of aortic valve-related death or heart failure hospitalisation.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10417789",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-c26265412a5d47bb",
-      "topic": "Aortic stenosis",
-      "step": "prognosis",
-      "text": "In aortic stenosis, the stage of cardiac damage is one of the strongest predictors of death at 1 year, with 1-year mortality risk rising by about 45% for each stage.",
       "population": "",
       "numbers": "",
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
@@ -3010,19 +2971,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-5330f3444a33e7ec",
-      "topic": "COPD",
-      "step": "management",
-      "text": "A doctor may offer a referral for pulmonary rehabilitation, usually a 6- to 8-week course that explains how COPD affects the body and how exercises can help with symptoms.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 271126 (27 November 2026): Chronic obstructive pulmonary disease (COPD). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-b71515f908ce2c35",
       "topic": "COPD",
       "step": "management",
@@ -3285,19 +3233,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-d9c5ba77c455d9d4",
-      "topic": "Deep vein thrombosis",
-      "step": "management",
-      "text": "If you develop DVT while pregnant, you usually need blood-thinning injections for the rest of pregnancy and until your baby is six weeks old.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): DVT (deep vein thrombosis). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-4ce8ca6095049293",
       "topic": "Deep vein thrombosis",
       "step": "pathophysiology",
@@ -3341,19 +3276,6 @@ const EVIDENCE = {
       "topic": "Deep vein thrombosis",
       "step": "risk factors",
       "text": "DVT is more likely if you have had DVT before, take HRT, take the combined contraceptive pill or use contraception that contains oestrogen such as the patch or vaginal ring, or have cancer or heart failure.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): DVT (deep vein thrombosis). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-d2fa9080e12558f9",
-      "topic": "Deep vein thrombosis",
-      "step": "risk factors",
-      "text": "You have a higher chance of getting DVT if you are pregnant, have had a baby in the previous 6 weeks, or are pregnant and have had DVT before.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): DVT (deep vein thrombosis). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -4314,19 +4236,6 @@ const EVIDENCE = {
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-9febe80399894a6b",
-      "topic": "Heart failure",
-      "step": "risk factors",
-      "text": "In the hospital-based sub-Saharan Africa Survey of Heart Failure (THESUS-HF) registry study, rheumatic heart disease was the second major cause of acute heart failure hospitalisations, with in-patient mortality of 4.2% and 180-day mortality of 17.8%.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Rwebembera J, Nascimento BR, Minja NW et al. Recent Advances in the Rheumatic Fever and Rheumatic Heart Disease Continuum. Pathogens 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC8878614",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "sub-Saharan Africa",
-      "status": "checked against its source by two AI models that did not write it"
     }
   ],
   "Hyperlipidaemia": [
@@ -4790,19 +4699,6 @@ const EVIDENCE = {
       "topic": "Hyperlipidaemia",
       "step": "management",
       "text": "ApoC-III is a target for a new class of drugs meant to lower triglycerides, and indirectly to prevent cardiovascular events and pancreatitis in people with hypertriglyceridaemia.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9324773",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-fb2c9ecd8d55d2dc",
-      "topic": "Hyperlipidaemia",
-      "step": "management",
-      "text": "Ezetimibe monotherapy is acceptable especially in patients who do not tolerate statins and need a modest LDL reduction, with an 18% decrease compared to placebo.",
       "population": "",
       "numbers": "",
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
@@ -5581,19 +5477,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-67cff97ba729f782",
-      "topic": "Hypertension",
-      "step": "investigations",
-      "text": "Renal artery stenosis can be associated with resistant hypertension and/or hypertension starting at a young age, especially in women under 50; dedicated imaging (Doppler, CT or MRI) should be considered in these patients, especially with renal dysfunction (particularly on ACE inhibitor or ARB treatment), small kidney size or a history of fibromuscular dysplasia.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Clark CE, George A. Secondary hypertension for the generalist: When do you refer to hypertension specialist clinics, and how do you screen for secondary hypertension?. Clinical Medicine 2026",
-      "source_url": "https://europepmc.org/article/PMC/PMC13319879",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-6e4b026af8940eb0",
       "topic": "Hypertension",
       "step": "investigations",
@@ -5676,32 +5559,6 @@ const EVIDENCE = {
       "topic": "Hypertension",
       "step": "investigations",
       "text": "Aortic coarctation, as a cause of secondary hypertension, is usually asymptomatic; signs may include radio-femoral delay and lower blood pressure in the lower limbs, and the recommended investigation is MR angiography or CT of the aorta.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11717708",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-e5049f5de6258c26",
-      "topic": "Hypertension",
-      "step": "investigations",
-      "text": "High blood pressure is usually considered to be present when a reading is 140/90 or higher taken by a healthcare professional, or 135/85 or higher taken at home.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 211126 (21 November 2026): High blood pressure. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/high-blood-pressure/",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-ed30cb8602cb8a0b",
-      "topic": "Hypertension",
-      "step": "investigations",
-      "text": "Blood pressure should be measured at least 3 times at 1-minute intervals, and the average of the last 2 measurements recorded.",
       "population": "",
       "numbers": "",
       "source": "Article: Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
@@ -5828,19 +5685,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-24ce9009553d99dc",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "While patients with hypertension await specialist review, for newly diagnosed patients in whom secondary causes are suspected, or aged under 40 at diagnosis, or post-partum, a drug that does not interfere with the renin-angiotensin-aldosterone system, such as amlodipine or an equivalent, is preferred as a temporary treatment, because this makes screening tests for secondary causes of hypertension easier to interpret.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Lewis P, George J, Kapil V et al. Adult hypertension referral pathway and therapeutic management: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC10803252",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-31406f3843e64fb9",
       "topic": "Hypertension",
       "step": "management",
@@ -5862,32 +5706,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Kulkarni S, Glover M, Kapil V et al. Management of hypertensive crisis: British and Irish Hypertension Society Position document. Journal of Human Hypertension 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC10539169",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-5b52a64ee63f7bef",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "The British and Irish Hypertension Society (BIHS) recommends that blood pressure targets stay the same whether blood pressure is measured in the office, by a 7-day average of home readings or by a daytime average of ambulatory readings.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Faconti L, Tantirige N, Poulter NR et al. Call to action: British and Irish hypertension society position statement on blood pressure treatment thresholds and targets. Journal of Human Hypertension 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12353784",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-6b14a2bddf108cb7",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "Postural hypotension should be checked for in people with frailty, aged over 80, with multi-morbidity, type 2 diabetes or Parkinson's disease, or with symptoms; in people with postural hypotension, blood pressure should be treated to a standing target.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Lewis P, George J, Kapil V et al. Adult hypertension referral pathway and therapeutic management: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC10803252",
       "checked_on": "2026-11-21",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -6066,19 +5884,6 @@ const EVIDENCE = {
       "topic": "Hypertension",
       "step": "management",
       "text": "National and international hypertension guidelines recommend that adults with young-onset hypertension (aged under 40 at diagnosis) are reviewed by a hypertension specialist to exclude secondary causes of hypertension and optimise treatment.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Kulkarni S, Faconti L, Partridge S et al. Investigation and management of young-onset hypertension: British and Irish hypertension society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11239491",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-f2ace98a474b4955",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "In the investigation and treatment of young-onset hypertension, for people at low risk with blood pressure below 160/100 mmHg, the decision should be guided by assessment of end-organ damage: with evidence of end-organ damage, drug treatment should be started promptly; without it, lifestyle measures should be optimised, focusing on weight and reducing dietary salt and alcohol, for an interim period of 3 to 6 months.",
       "population": "",
       "numbers": "",
       "source": "Article: Kulkarni S, Faconti L, Partridge S et al. Investigation and management of young-onset hypertension: British and Irish hypertension society position statement. Journal of Human Hypertension 2024",
@@ -7162,19 +6967,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-cb7abddb3e9cd4d4",
-      "topic": "Peripheral arterial disease",
-      "step": "clinical features",
-      "text": "A study estimated that in 2015, among people aged 25 and above, peripheral arterial disease affected 5.56% globally, with a higher estimated prevalence in high-income countries than in low-income and middle-income countries (7.37% versus 5.09%). That amounted to 236.62 million people worldwide, 72.91% of whom lived in low-income and middle-income countries.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Horváth L, Németh N, Fehér G et al. Epidemiology of Peripheral Artery Disease: Narrative Review. Life 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9320565",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "global",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-fbbd3957b2be2850",
       "topic": "Peripheral arterial disease",
       "step": "clinical features",
@@ -7502,32 +7294,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-7b4587668823b2f2",
-      "topic": "Pleural effusion",
-      "step": "investigations",
-      "text": "In tuberculous pleural disease, local anaesthetic thoracoscopy has up to 100% diagnostic sensitivity but is very resource intensive, which precludes its use in many countries; in areas where tuberculosis is highly prevalent, a combination of pleural fluid adenosine deaminase, differential cell count and closed pleural biopsy is just as effective.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Li D, Jackson K, Panchal R et al. Local Anaesthetic Thoracoscopy for Pleural Effusion—A Narrative Review. Healthcare 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9601808",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "global",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-95e40c8623e2fad5",
-      "topic": "Pleural effusion",
-      "step": "investigations",
-      "text": "Tuberculous pleural effusion is typically characterised by a high neutrophil count in the very early stages of disease or in later stages consistent with empyema; lymphocytes become predominant after the initial immune response, usually about two weeks after the hypersensitivity reaction begins.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC13000056",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-b6860001949c35a1",
       "topic": "Pleural effusion",
       "step": "investigations",
@@ -7697,32 +7463,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-895acb9fef54d07b",
-      "topic": "Pleural effusion",
-      "step": "prognosis",
-      "text": "In the LENT prognostic score for malignant pleural effusions, the risk categories are low risk (total score 0 to 1, median survival 319 days), moderate risk (score 2 to 4, median survival 130 days) and high risk (score 5 to 7, median survival 44 days).",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Ferreiro L, Suárez-Antelo J, Álvarez-Dobaño JM et al. Malignant Pleural Effusion: Diagnosis and Management. Canadian Respiratory Journal 2020",
-      "source_url": "https://europepmc.org/article/PMC/PMC7695997",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-c8bad273894a929a",
-      "topic": "Pleural effusion",
-      "step": "prognosis",
-      "text": "In malignant pleural effusion, survival was 5.5 months for lung cancer patients in a recent study, whereas overall survival for all types of cancer ranged from 3 to 12 months, depending on the type of tumour and the patient's comorbidities.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Ferreiro L, Suárez-Antelo J, Álvarez-Dobaño JM et al. Malignant Pleural Effusion: Diagnosis and Management. Canadian Respiratory Journal 2020",
-      "source_url": "https://europepmc.org/article/PMC/PMC7695997",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-d1c6fbb50a2f1e2e",
       "topic": "Pleural effusion",
       "step": "prognosis",
@@ -7799,19 +7539,6 @@ const EVIDENCE = {
       "checked_on": "2026-11-27",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-f1a21d0a36fd304e",
-      "topic": "Pleural effusion",
-      "step": "risk factors",
-      "text": "Tuberculous pleural effusion may result from a primary infection acquired in the preceding 6 to 12 weeks or, more commonly, from reactivation of latent tuberculosis triggered by diseases (such as solid or haematological malignancies) or systemic treatments (prolonged steroids, antiblastic and biologic therapies) that depress cell-mediated immunity.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC13000056",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
     }
   ],
   "Pulmonary embolism": [
@@ -7850,19 +7577,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Pulmonary embolism. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-b628eb5e4bbc782c",
-      "topic": "Pulmonary embolism",
-      "step": "clinical features",
-      "text": "Massive pulmonary embolism (PE) occurs in about 5% of patients with PE, carries a mortality rate of 18 to 65%, and is defined as PE with sustained hypotension (systolic blood pressure below 90 mmHg for at least 15 minutes), the need for inotropic support, or persistent bradycardia (heart rate below 40 bpm with signs or symptoms of shock).",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Bryce YC, Perez-Johnston R, Bryce EB et al. Pathophysiology of right ventricular failure in acute pulmonary embolism and chronic thromboembolic pulmonary hypertension: a pictorial essay for the interventional radiologist. Insights into Imaging 2019",
-      "source_url": "https://europepmc.org/article/PMC/PMC6375098",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -7963,32 +7677,6 @@ const EVIDENCE = {
       "topic": "Pulmonary embolism",
       "step": "investigations",
       "text": "CTPA signs of right ventricular dysfunction (RVD) include an elevated right ventricle to left ventricle end-diastolic diameter ratio (cut-off of 0.9 or 1.0), bowing of the interventricular septum, pulmonary artery enlargement, and retrograde reflux of contrast into the vena cava.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Leidi A, Bex S, Righini M et al. Risk Stratification in Patients with Acute Pulmonary Embolism: Current Evidence and Perspectives. Journal of Clinical Medicine 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9104204",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-5c7f69a796d544d5",
-      "topic": "Pulmonary embolism",
-      "step": "investigations",
-      "text": "Pulmonary embolism (PE) can be classified as low-risk, intermediate-risk (or submassive) or high-risk, based on hemodynamic stability and right ventricular strain: hemodynamically unstable (systolic blood pressure below 90 mmHg, a drop of 40 mmHg or more from baseline, or hypotension requiring inotropes or vasopressors) is high-risk; among stable patients, no right heart strain is low-risk and right heart strain is intermediate-risk.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9504600",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-64daa6b78eb49ead",
-      "topic": "Pulmonary embolism",
-      "step": "investigations",
-      "text": "In risk stratification of acute PE, patients with patent hemodynamic instability are considered high-risk according to the ESC criteria, with hemodynamic instability defined as systolic blood pressure below 90 mmHg for more than 15 minutes in the absence of hypovolaemia, sepsis or arrhythmia, and/or the need for vasopressors together with end-organ hypoperfusion.",
       "population": "",
       "numbers": "",
       "source": "Article: Leidi A, Bex S, Righini M et al. Risk Stratification in Patients with Acute Pulmonary Embolism: Current Evidence and Perspectives. Journal of Clinical Medicine 2022",
@@ -8362,19 +8050,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-00161f440cb201a7",
-      "topic": "Pulmonary embolism",
-      "step": "risk factors",
-      "text": "Strong risk factors for venous thromboembolism include fracture of the lower limb, hip or knee replacement, spinal cord injury; hospitalization for heart failure, atrial fibrillation or flutter, or myocardial infarction (within the previous 3 months); major trauma; previous VTE; antiphospholipid syndrome; and thrombophilia (homozygous Factor V of Leiden or prothrombin 20210, antithrombin deficiency and combination thrombophilia).",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC9964264",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-16a982cab0e7d217",
       "topic": "Pulmonary embolism",
       "step": "risk factors",
@@ -8405,19 +8080,6 @@ const EVIDENCE = {
       "topic": "Pulmonary embolism",
       "step": "risk factors",
       "text": "Combined oral contraceptives and hormonal replacement therapy are established risk factors for thrombosis, both arterial and venous, with a higher incidence for venous thrombosis.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC9964264",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-51c960e0d40ae144",
-      "topic": "Pulmonary embolism",
-      "step": "risk factors",
-      "text": "Factors that give a risk for VTE were broadly classified, based on large observational studies, by the 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism, developed in collaboration with the European Respiratory Society (ERS), into weak (odds ratio below 2), moderate (odds ratio 2 to 9) and strong (odds ratio above 9); not all identified factors give the same risk.",
       "population": "",
       "numbers": "",
       "source": "Article: Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences 2023",
@@ -8658,19 +8320,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Morales-Quinteros L, Camprubí-Rimblas M, Bringué J et al. The role of hypercapnia in acute respiratory failure. Intensive Care Medicine Experimental 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6658637",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-6469b90fa04ef8c4",
-      "topic": "Respiratory failure",
-      "step": "prognosis",
-      "text": "In a large retrospective cohort of 152,680 patients admitted to 150 ICUs, hypoxaemia in the first 24 hours after admission was associated with an increased risk of death.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11486880",
       "checked_on": "2026-11-27",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -9096,19 +8745,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-f80eec69373f6ebb",
-      "topic": "Stroke",
-      "step": "cautions",
-      "text": "A transient ischaemic attack (TIA or mini stroke) involves stroke symptoms lasting less than 24 hours and should be treated as urgent, because without immediate medical attention a person could be at risk of a full stroke.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 301126 (30 November 2026): Diagnosing a stroke. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/stroke/diagnosis/",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-4fdf849b012b2369",
       "topic": "Stroke",
       "step": "clinical features",
@@ -9187,32 +8823,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-361e59a9640775c7",
-      "topic": "Stroke",
-      "step": "management",
-      "text": "People should call 999 now if they think they are having or have had a stroke, or have had stroke signs within the last 24 hours even if these have now stopped; they should not drive themselves to A&E, and the 999 operator will advise what to do.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 301126 (30 November 2026): Symptoms of a stroke. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/stroke/symptoms/",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-7fd2c728a4b5ce0d",
-      "topic": "Stroke",
-      "step": "management",
-      "text": "Stroke treatment depends on its type and, in the first 24 hours, may include medicine to remove brain blood clots, called thrombolysis; surgery to remove a clot, called thrombectomy, or drain fluid from the brain; and a procedure to prevent pressure building inside the skull or brain.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 301126 (30 November 2026): Treatment for a stroke. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/stroke/treatment/",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-ce729d3f26070a4b",
       "topic": "Stroke",
       "step": "mechanism",
@@ -9221,19 +8831,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Widimsky P, Snyder K, Sulzenko J et al. Acute ischaemic stroke: recent advances in reperfusion treatment. European Heart Journal 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC10079392",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-174919231962db35",
-      "topic": "Stroke",
-      "step": "monitoring",
-      "text": "In recovery after a stroke, people can choose in-person rehabilitation or, if easier, online telerehabilitation; the team will ensure the right home equipment and should offer needed training or technical support. A progress review should occur after about 6 months, and people should speak to their team if it does not happen.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 301126 (30 November 2026): Recovering from a stroke. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/stroke/recovery/",
       "checked_on": "2026-11-30",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"

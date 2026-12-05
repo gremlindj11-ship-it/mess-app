@@ -61,6 +61,8 @@ function build(dir) {
   const rf = rowsFile(dir), open = rf === 'statements.csv';
   for (const f of [rf, 'consensus.csv']) if (!existsSync(join(dir, f))) return { dir, errs: [`${f} is missing, so no row can be shown to be agreed`], looks };
   const claims = objs(join(dir, rf)), cons = new Map(objs(join(dir, 'consensus.csv')).map(c => [Number(c.row), c.status]));
+  // numbers.csv decides holds too, so a consensus.csv written before the latest numbers check can't let a held row through
+  if (existsSync(join(dir, 'numbers.csv'))) for (const n of objs(join(dir, 'numbers.csv'))) if (n.result === 'held') cons.set(Number(n.row), 'held');
   const claim = (row, where) => { const c = claims[row - 2]; if (!Number.isInteger(row) || !c) { E(`${where}: there is no claim row ${row}`); return null; } if (!c.source_quote) { E(`${where}: row ${row} has no quote`); return null; } if (cons.get(row) !== 'agreed') E(`${where}: row ${row} is not agreed by two checkers (${cons.get(row) || 'not checked'}), so it can't be in a story`); return c; };
   // Open sources: each statement names its saved source (content/open-sources/<id>.json), which carries the credit line.
   const srcs = new Map(), srcFile = (id) => { if (!srcs.has(id)) { const f = new URL(`../content/open-sources/${id}.json`, import.meta.url); srcs.set(id, existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : null); } return srcs.get(id); };
@@ -73,11 +75,12 @@ function build(dir) {
   { const keep = (p) => { if (p && isHeld(p.row)) { heldUsed.push(p.row); return false; } return true; }; const map = [];
     st.steps = (st.steps || []).map((x, k) => { const y = { ...x, pts: (x.pts || []).filter(keep), more: (x.more || []).filter(keep) };
       for (const v of ['table', 'flow']) if (y[v] && (y[v].claims || []).some(isHeld)) { heldUsed.push(...y[v].claims.filter(isHeld)); delete y[v]; }
-      if (!y.more.length) delete y.more; map[k] = y.pts.length ? true : false; return y; });
+      if (!y.more.length) delete y.more; map[k] = y.pts.length > 0 || !(x.pts || []).length; return y; }); // a step that had no points to begin with stays, so the usual check reports it
     const idx = []; let n = 0; st.steps.forEach((y, k) => { idx[k] = map[k] ? n++ : -1; }); st.steps = st.steps.filter((y, k) => map[k]);
     if (st.steps[0]) delete st.steps[0].bridge;
     for (const v of ['predict', 'explain']) if (st[v] && ((st[v].rows || []).some(isHeld) || (v === 'predict' && idx[st[v].step] < 0))) { heldUsed.push(...(st[v].rows || []).filter(isHeld)); delete st[v]; }
     if (st.predict) st.predict = { ...st.predict, step: idx[st.predict.step] };
+    (st.remember_rows || []).forEach((rs, i) => { if ((rs || []).some(isHeld)) E(`closing line ${i + 1} rests on held row(s) ${rs.filter(isHeld).join(', ')}: rewrite it on rows that are not held`); });
     if ((st.idea_rows || []).some(isHeld)) E(`the big idea rests on held row(s) ${(st.idea_rows || []).filter(isHeld).join(', ')}: rewrite it on rows that are not held`);
     if (heldUsed.length) L(`${[...new Set(heldUsed)].length} held row(s) left out of the story (numbers check): ${[...new Set(heldUsed)].sort((a, b) => a - b).join(', ')}`); }
   // Stories written from a frozen source (NICE, BTS, SIGN, GOLD) live in app/assets/frozen.js as they stood at the stop. They are never rebuilt.
@@ -133,6 +136,8 @@ function build(dir) {
   if (!visuals) L('no table or diagram. If the plan (question 7) names one, build it');
   const ideaPool = (st.idea_rows || []).map(r => claim(r, 'the big idea')).filter(Boolean), allN = nums([...used].map(r => sentence(claims[r - 2]) + ' ' + claims[r - 2].source_quote).join(' '));
   if (ideaPool.length) { const n = nums(ideaPool.map(c => sentence(c) + ' ' + c.source_quote).join(' ')); for (const x of nums(st.idea || '')) if (!n.has(x)) E(`the big idea has the number ${x}, which is in none of its idea_rows`); }
+  // a step's lead-in can't carry a figure either unless a row the story still uses has it (a held row's figure would slip in)
+  for (const [k, y] of (st.steps || []).entries()) for (const x of nums(y.bridge || '')) if (!allN.has(x)) E(`step ${k + 1}'s lead-in has the number ${x}, which is in no claim the story uses`);
   for (const [i, r] of (st.remember || []).entries()) for (const x of nums(r)) if (!allN.has(x)) E(`"remember" line ${i + 1} has the number ${x}, which is in no claim the story uses`);
   // Guess first, explain later (story.js): one question before reading and one to explain a week later. Their
   // answer, why line and checklist are Mess's own wording, so they are read like any other summary.

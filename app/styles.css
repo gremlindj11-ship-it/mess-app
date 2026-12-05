@@ -26,7 +26,7 @@ label.l{display:block;font-size:13px;color:var(--muted);margin-bottom:5px}
 .msgs{display:flex;flex-direction:column;gap:9px}.msg{white-space:pre-wrap;padding:2px 0 10px;border-bottom:1px solid var(--line)}.who{display:block;font:500 11px 'Geist Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}.me .who{color:var(--text)}.me{font-weight:500}.gobtn{display:block;width:max-content;max-width:100%;margin-top:8px;padding:8px 12px;background:var(--soft);color:#0E1B33;border:0;border-radius:4px;font-weight:600;font-size:14px;text-decoration:none;white-space:normal}
 .opt{display:block;width:100%;min-height:52px;padding:10px 15px;margin-bottom:8px;text-align:left;border-radius:4px;border:1px solid var(--line);background:var(--surface)}.ok{background:var(--acc);color:var(--on);border-color:var(--acc)}.no{background:var(--warm);color:var(--onwarm);border-color:var(--warm)}
 .ta{position:relative}.tal{position:absolute;z-index:15;left:0;right:0;min-width:190px;max-height:220px;overflow:auto;background:var(--surface);border:1px solid var(--muted);border-radius:4px;box-shadow:0 8px 24px #0003}.tal button{display:block;width:100%;min-height:40px;padding:8px 12px;background:none;border:0;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
-.ask{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:20;min-height:52px;padding:0 22px;border:0;border-radius:4px;background:var(--acc);color:var(--on);font-weight:600;box-shadow:0 8px 28px #14182b59}
+.ask{transition:transform .18s ease-out;position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:20;min-height:52px;padding:0 22px;border:0;border-radius:4px;background:var(--acc);color:var(--on);font-weight:600;box-shadow:0 8px 28px #14182b59}
 .panel{position:fixed;right:16px;bottom:78px;z-index:19;width:min(390px,calc(100% - 32px));max-height:min(540px,calc(100dvh - 100px));display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:4px;box-shadow:0 16px 48px #0005;overflow:hidden}.panel .msgs{flex:1;min-height:110px;overflow:auto;padding:14px}
 .tools{background:var(--surface);border-bottom:1px solid var(--line);padding:18px clamp(16px,4vw,48px)}.tools>div{max-width:1120px;margin:auto}
 .bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
@@ -443,5 +443,27 @@ details:not([open])>.ddmenu{display:none}
 @media (max-width:340px){.sessgo svg{display:none}.sessgo{padding:0 14px}}
 @media (prefers-reduced-motion:reduce){.sessgo svg{transition:none}}
 
+/* Polish pass 1 (1 Dec): Study row as tabs, Carry on, Find a topic, small touches */
+.studynav{padding:10px clamp(18px,4vw,72px) 0}
+.studytabs{display:flex;gap:4px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}.studytabs::-webkit-scrollbar{display:none}
+.studytab{font:inherit;font-size:15px;font-weight:500;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;min-height:42px;padding:0 12px;cursor:pointer;white-space:nowrap}
+.studytab:hover{color:var(--text)}.studytab.on{color:var(--text);font-weight:600;border-bottom-color:var(--acc)}
+.carry{display:flex;flex-wrap:nowrap;align-items:center;gap:14px;padding:16px 18px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.carrytxt{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 auto}.carrytxt b{font-weight:600;font-size:19px;line-height:1.25;overflow-wrap:anywhere}.carrytxt small{color:var(--muted);font-size:13px}
+.carry .btn{flex:none}
+.cring{flex:none}.cring circle{fill:none;stroke:var(--line);stroke-width:3}.cring circle.on{stroke:var(--acc);stroke-linecap:round}.cring circle.on.fill{animation:ringfill .7s ease-out both}
+@keyframes ringfill{from{stroke-dasharray:0 94.25}}
+.carryalso{margin:8px 0 0}.carryalso .tlink{min-height:34px;margin-left:4px}
+.homefind{margin:0 0 26px;max-width:560px}.homefind label{display:block;margin:0 0 6px}.homefind .f{width:100%}
+.hfindout{display:flex;flex-direction:column;margin-top:6px}.hfindhit{font:inherit;display:flex;justify-content:space-between;align-items:baseline;gap:12px;min-height:44px;padding:8px 12px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);cursor:pointer;color:var(--text)}.hfindhit:hover{background:var(--surface)}.hfindhit b{font-weight:500}
+.storyback{margin:0 0 14px}.storyback .tlink{min-height:36px;text-align:left}
+.tdoqs{flex:none;display:inline-flex;align-items:center;gap:8px}.tdoqsn{font-variant-numeric:tabular-nums;opacity:.75;font-weight:500}
+.opt.ok{position:relative;padding-right:44px}.opt.ok::after{content:'';position:absolute;right:16px;top:50%;width:7px;height:13px;margin-top:-9px;border:solid currentColor;border-width:0 2.5px 2.5px 0;transform:rotate(45deg);animation:tickin .28s cubic-bezier(.2,.9,.3,1.4) both}
+@keyframes tickin{from{opacity:0;transform:rotate(45deg) scale(.3)}}
+@media (max-width:759px){.carry{flex-wrap:wrap}.carry .btn{flex:1 1 100%}.thead .tdoqs{order:2}}
+@media (prefers-reduced-motion:reduce){.cring circle.on.fill,.opt.ok::after{animation:none}}
+
 /* Dead ends (1 Dec): answered options read as off; a menu at the very bottom of a phone page clears the bottom bar */
 .opt[aria-disabled="true"]{cursor:default}.opt[aria-disabled="true"]:not(.ok):not(.no){color:var(--muted);border-style:dashed}.opt[aria-disabled="true"]:hover:not(.ok):not(.no){background:var(--surface);color:var(--muted)}
+
+@media (prefers-reduced-motion:reduce){.ask{transition:none}}

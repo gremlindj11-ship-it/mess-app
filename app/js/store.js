@@ -24,7 +24,7 @@ if (SAMPLE && Array.isArray(db.cards)) db.cards = db.cards.filter(c => !(c && /^
 // The reference ranges box was removed on 30 Nov (it came from a revision site); forget it if it was left open.
 if (Array.isArray(db.wins)) db.wins = db.wins.filter(w => !(w && w.id === 'ranges'));
 syncMyTopics(db.myTopics);
-const ui = { page: db.setupDone ? 'Today' : 'intro', step: 0, mode: 'OSCE', toolsOpen: false, calc: 'Basic', basic: { disp: '0', acc: null, op: null, fresh: true },
+const ui = { page: db.setupDone ? 'Today' : 'intro', step: 0, mode: 'Questions', toolsOpen: false, calc: 'Basic', basic: { disp: '0', acc: null, op: null, fresh: true },
   askOpen: false, askLog: [], report: false, curId: null, open: {}, folderOpen: {}, search: '', filter: 'All',
   o: { stage: 'mode', who: 'solo', st: null, log: [], talk: false }, q: { stage: 'start', topic: 'All', kind: 'All', i: 0, pick: null, score: 0, extra: [] },
   rx: { kind: 'Prescribe', drug: '', dose: '', route: '', freq: '', checked: false, calc: '', calcMsg: '', pick: null }, chat: [], tchat: [], tchatBusy: false, note: '', teach: {} };

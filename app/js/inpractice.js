@@ -63,7 +63,7 @@ Object.assign(act, {
 // highlighted, and opens the fold it sits in. From Fitness to drive to Stroke, Stroke's "Also for this condition"
 // row is open with Fitness to drive picked out. It lasts until you go somewhere else.
 const linkPageNow = () => ui.page !== 'Topics' ? null : ui.topic && TOPICS.has(ui.topic) ? ui.topic : practiceOpen() ? ui.ptopic : null;
-['topicopen', 'practiceopen'].forEach(k => { const f = act[k]; act[k] = (v) => { const from = linkPageNow(); ui.from = from && from !== v ? from : null; return f(v); }; });
+['topicopen', 'practiceopen'].forEach(k => { const f = act[k]; act[k] = (v) => { const from = ui.cameIn ? null : linkPageNow(); ui.from = from && from !== v ? from : null; return f(v); }; });
 ['go', 'topicback', 'practiceback', 'curopen', 'tnew'].forEach(k => { const f = act[k]; if (typeof f === 'function') act[k] = (v) => { ui.from = null; return f(v); }; });
 function markFrom() {
   const here = linkPageNow(); if (!ui.from || !here || here === ui.from) return;

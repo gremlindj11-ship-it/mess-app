@@ -16,7 +16,7 @@ Start here instead of searching the repo. One line per folder or file: what it i
 - `app/styles.css`: all styles. Search for the class you need.
 - `app/data.js` (50 KB): themes, glossary, OSCE stations, the Links page rows. Search for the constant (`STATIONS`, `GLOSSARY`...).
 - `app/js/*.js`: one file per area. Each starts with a one-line comment saying what it does. The ones most jobs touch:
-  - `mailpanel.js` email links that work with no mail app: any `mailto:` link opens a panel with the address, Copy address, then Open my email app (also loaded by the website's `index.html` and `help.html`);
+  - `mailpanel.js` "Message Sofia": any `mailto:` link opens a form (message, optional reply address, Send) that posts to `/api/contact`; if it can't send, it keeps the message and offers copy and the email app (also loaded by the website's `index.html` and `help.html`);
   - `flow.js` the shell, page switching and shared helpers (the four tabs Home, Study, Placement, Me; Study's row over Topics, Practice, Stats and Links; the session bar); `store.js` holds `act` (the map every button's `data-a` action is added to); `boot.js` start-up and global listeners (runs last); `route.js` web addresses. `install.js` installing Mess (rail item, iPhone steps, the Today card); `offline.js` the one list of what works offline (also loaded by help.html); `parts.js` the shared parts (list rows, toolbar, empty state, breadcrumbs, ⋯ menu, Related sheet, undo toast; rules in DESIGN.md "Parts").
   - `topics.js` topic pages; `story.js` stories, guess-first questions, gaps and source credits; `steps.js` each story step's own cards and questions ("Test me on this", "Needs review", "Open in topic" from a question; answers in `db.itemLog`); `inpractice.js` In practice pages; `curricula.js` the curriculum views.
   - `practice.js` questions, OSCE, prescribing; `today.js`; `stats.js`; `placement.js`; `profile.js`.
@@ -36,6 +36,7 @@ Start here instead of searching the repo. One line per folder or file: what it i
 ## The website (repo root)
 - `index.html` the home page, `help.html` Help, `site.css`, `site.js`, `site-visits.js` (visit counting, website only). Fonts for the site and the app are self-hosted in `app/fonts/`. The home page's try-it box and hub demo were removed on 27 Nov 2026 (they told the old COPD story); bring a demo back only from agreed open statements.
 - `_headers`, `wrangler.jsonc`: Cloudflare settings.
+- `worker/index.js`: the site's only server code. `POST /api/contact` emails a message from the form to Sofia (the `CONTACT` email sender in `wrangler.jsonc`; the destination is the `CONTACT_TO` Secret in the Cloudflare dashboard). Every other request goes to the files. Kept off the public site by `.assetsignore`. Test: `tests/contact-form.test.js`.
 
 ## Content (`content/`)
 - **`content/README.md` is the one place for how statements are written, checked and built into stories.** Open it for any content job.

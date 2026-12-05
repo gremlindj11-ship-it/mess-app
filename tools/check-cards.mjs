@@ -30,6 +30,8 @@ const CS = file.cards, WRITER = String(file.writer || '').toLowerCase();
 const fam = (n) => /codex|gpt|openai/.test(n) ? 'gpt' : /claude|anthropic/.test(n) ? 'claude' : /gemini|google/.test(n) ? 'gemini' : n;
 const CF = ['claims.csv', 'statements.csv'].find(f => existsSync(join(dir, f))) || 'statements.csv', claims = existsSync(join(dir, CF)) ? objs(join(dir, CF)) : [];
 const cons = existsSync(join(dir, 'consensus.csv')) ? Object.fromEntries(objs(join(dir, 'consensus.csv')).map(r => [r.row, r.status])) : {};
+// numbers.csv decides holds too, so a stale consensus.csv can't let a held row through
+if (existsSync(join(dir, 'numbers.csv'))) for (const n of objs(join(dir, 'numbers.csv'))) if (n.result === 'held') cons[n.row] = 'held';
 const claim = (n) => claims[n - 2], sentence = (c) => `${c.subject} ${c.relation} ${c.object}`.replace(/\s+/g, ' ').trim();
 const nums = (s) => (String(s).replace(/(\d),(\d{3})/g, '$1$2').match(/\d+(\.\d+)?/g) || []);
 const wc = (s) => String(s || '').trim().split(/\s+/).filter(Boolean).length;
