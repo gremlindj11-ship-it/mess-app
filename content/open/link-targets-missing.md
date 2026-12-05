@@ -19,20 +19,17 @@ Kinds are set by rule from the row's step and wording: read the row before build
 | Urinary tract infection | listed, no agreed statements | Drug classes, Hypertension, Pulmonary embolism | drug-classes 34 (mentions); hypertension 46 (mentions); pulmonary-embolism 16 (comes from) |
 | Sleep apnoea | listed, no agreed statements | Atrial fibrillation, Hypertension | atrial-fibrillation 13 (comes from); hypertension 32 (mentions); hypertension 33 (comes from); hypertension 48 (mentions) |
 | Dementia | listed, no agreed statements | Hypertension, Peripheral arterial disease | hypertension 94 (leads to); hypertension 95 (leads to); peripheral-arterial-disease 16 (leads to) |
-| Diabetes type 2 | listed, no agreed statements | Hyperlipidaemia, Hypertension | hyperlipidaemia 61 (leads to); hyperlipidaemia 79 (leads to); hypertension 18 (treated together) |
 | Kidney stones | listed, no agreed statements | Chronic kidney disease, Sarcoidosis | chronic-kidney-disease 12 (comes from); sarcoidosis 15 (mentions); sarcoidosis 31 (leads to) |
 | Marfan syndrome | not in Mess | Abdominal aortic aneurysm, Aortic dissection | abdominal-aortic-aneurysm 11 (comes from); aortic-dissection 6 (comes from); aortic-dissection 7 (comes from) |
 | Pre-eclampsia | listed, no agreed statements | Hypertension, Stroke | hypertension 79 (treated together); hypertension 85 (leads to); stroke 9 (comes from) |
 | Anxiety | listed, no agreed statements | Stroke, Systemic lupus erythematosus | stroke 21 (treated together); systemic-lupus-erythematosus 8 (mentions) |
 | Congenital heart disease | not in Mess | Atrial flutter, Infective endocarditis | atrial-flutter 9 (comes from); infective-endocarditis 4 (comes from) |
-| Falls | listed, no agreed statements | Hypertension, Pulmonary embolism | hypertension 18 (treated together); pulmonary-embolism 25 (mentions) |
 | HIV | listed, no agreed statements | Pleural effusion, Pulmonary embolism | pleural-effusion 26 (comes from); pulmonary-embolism 16 (comes from) |
 | Rheumatoid arthritis | listed, no agreed statements | Pericarditis, Pulmonary embolism | pericarditis 19 (leads to); pulmonary-embolism 16 (comes from) |
-| Tuberculosis | listed, no agreed statements | Pleural effusion | pleural-effusion 25 (looks like); pleural-effusion 26 (comes from); pleural-effusion 27 (comes from); pleural-effusion 35 (mentions); pleural-effusion 40 (mentions); pleural-effusion 42 (looks like); pleural-effusion 43 (mentions); pleural-effusion 44 (comes from) |
+| Tuberculosis | listed, no agreed statements | Pleural effusion | pleural-effusion 26 (comes from); pleural-effusion 35 (mentions); pleural-effusion 40 (mentions); pleural-effusion 42 (looks like); pleural-effusion 43 (mentions); pleural-effusion 44 (comes from) |
 | Phaeochromocytoma | not in Mess | Hypertension | hypertension 30 (mentions); hypertension 36 (treated together); hypertension 85 (leads to) |
-| Shock | listed, no agreed statements | Pulmonary embolism | pulmonary-embolism 30 (mentions); pulmonary-embolism 31 (mentions); pulmonary-embolism 48 (leads to) |
+| Diabetes type 2 | listed, no agreed statements | Hyperlipidaemia | hyperlipidaemia 61 (leads to); hyperlipidaemia 79 (leads to) |
 | Osteoporosis | listed, no agreed statements | Sarcoidosis | sarcoidosis 28 (leads to); sarcoidosis 30 (leads to) |
-| Transient ischaemic attack | listed, no agreed statements | Stroke | stroke 17 (comes from); stroke 20 (mentions) |
 | Acute pancreatitis | listed, no agreed statements | Hyperlipidaemia | hyperlipidaemia 77 (treated together) |
 | B12 deficiency | listed, no agreed statements | Drug classes | drug-classes 22 (mentions) |
 | Bronchiolitis | listed, no agreed statements | Asthma | asthma 10 (comes from) |
@@ -41,7 +38,7 @@ Kinds are set by rule from the row's step and wording: read the row before build
 | Croup | listed, no agreed statements | Asthma | asthma 10 (comes from) |
 | Cushing's syndrome | listed, no agreed statements | Hypertension | hypertension 31 (mentions) |
 | Eczema | listed, no agreed statements | Asthma | asthma 10 (comes from) |
-| Empyema | not in Mess | Pleural effusion | pleural-effusion 32 (leads to) |
+| Falls | listed, no agreed statements | Pulmonary embolism | pulmonary-embolism 25 (mentions) |
 | Gangrene | not in Mess | Peripheral arterial disease | peripheral-arterial-disease 15 (leads to) |
 | Glomerulonephritis | not in Mess | Chronic kidney disease | chronic-kidney-disease 10 (comes from) |
 | GORD | listed, no agreed statements | Pulmonary embolism | pulmonary-embolism 37 (mentions) |
@@ -50,19 +47,17 @@ Kinds are set by rule from the row's step and wording: read the row before build
 | Hyperthyroidism | listed, no agreed statements | Atrial fibrillation | atrial-fibrillation 13 (comes from) |
 | Hypoglycaemia | listed, no agreed statements | Hypertension | hypertension 30 (mentions) |
 | Incidental finding | not in Mess | Pulmonary embolism | pulmonary-embolism 9 (mentions) |
-| Lung cancer | listed, no agreed statements | Pleural effusion | pleural-effusion 4 (leads to) |
 | Melanoma | listed, no agreed statements | Hypertension | hypertension 70 (leads to) |
 | Menopause | listed, no agreed statements | Systemic lupus erythematosus | systemic-lupus-erythematosus 5 (comes from) |
 | Metabolic syndrome | not in Mess | Hyperlipidaemia | hyperlipidaemia 61 (leads to) |
 | Myocarditis | not in Mess | Pericarditis | pericarditis 21 (looks like) |
 | Nephrotic syndrome | listed, no agreed statements | Hyperlipidaemia | hyperlipidaemia 20 (mentions) |
 | Papilloedema | not in Mess | Hypertension | hypertension 86 (mentions) |
-| Parkinson's disease | listed, no agreed statements | Hypertension | hypertension 18 (treated together) |
 | Polycystic kidney disease | not in Mess | Chronic kidney disease | chronic-kidney-disease 11 (comes from) |
 | Primary aldosteronism | not in Mess | Hypertension | hypertension 29 (mentions) |
 | Prostate cancer | listed, no agreed statements | Pulmonary embolism | pulmonary-embolism 23 (comes from) |
 | Psoriasis | listed, no agreed statements | Hyperlipidaemia | hyperlipidaemia 21 (comes from) |
 | Rhabdomyolysis | not in Mess | Hyperlipidaemia | hyperlipidaemia 60 (mentions) |
-| Sepsis | listed, no agreed statements | Pulmonary embolism | pulmonary-embolism 30 (mentions) |
+| Shock | listed, no agreed statements | Pulmonary embolism | pulmonary-embolism 48 (leads to) |
 | Sickle cell disease | listed, no agreed statements | Stroke | stroke 7 (comes from) |
-| Spinal cord injury | not in Mess | Pulmonary embolism | pulmonary-embolism 15 (comes from) |
+| Transient ischaemic attack | listed, no agreed statements | Stroke | stroke 20 (mentions) |

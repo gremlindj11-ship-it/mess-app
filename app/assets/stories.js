@@ -154,7 +154,7 @@ const STORIES = {
         more: [
         'Rarely, high blood pressure can cause symptoms such as headaches, blurred vision and chest pain [NHS]',
         'For home blood pressure monitoring, people should be asked to record their blood pressure for 7 consecutive days, in both the morning and the evening, after appropriate training, taking 3 readings 1 minute apart each time and recording the mean of the second two [Faconti 2024]'] },
-      { h: 'Measuring it properly', section: 'Investigations', rows: [5, 6, 8, 9], bridge: 'Readings need to be taken properly, and more than once', pts: [
+      { h: 'Measuring it properly', section: 'Investigations', rows: [5, 6, 8, 9], bridge: 'Taking a reading needs the right cuff, and a manual check if the pulse is irregular', pts: [
         { t: 'The cuff should be made for the monitor and sized for the person: bladder length 75 to 100% and width 35 to 50% of the arm circumference [Faconti 2024]', full: 'A blood pressure cuff should be one made for the monitor and sized for the person: the bladder length should be 75 to 100% of the arm circumference and its width 35 to 50% of the arm circumference' },
         { t: 'In atrial fibrillation and other abnormal rhythms, semi-automatic devices are unreliable, so blood pressure should be measured manually by auscultation [Faconti 2024]', full: 'Semi-automatic blood pressure devices are unreliable in people with abnormal heart rhythms, including bradycardia, frequent extrasystoles and atrial fibrillation; in these people blood pressure should be measured manually by auscultation' }],
         more: [
