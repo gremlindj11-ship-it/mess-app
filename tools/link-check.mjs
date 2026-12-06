@@ -111,12 +111,17 @@ const plantOf = (k, n, pool) => { const r = parseInt(sha('plant|' + k.id).slice(
   return [wordings(k, { scope: 'will always' }).forward, 'lost qualifier']; };
 const PACKET = opt('--packet'), ANSWERS = opt('--answers'), NAME = opt('--name').toLowerCase();
 // --open-only (orders BUILD 8b, 8d): only links still open, i.e. no checker has failed either wording and fewer than two have
-// agreed both; links already settled aren't sent again. The slice then counts over the open links.
-const settled = (k) => { const v = readdirSync(DIR).filter(f => /^linkcheck\.[a-z0-9-]+\.csv$/.test(f)).map(f => { const rows = objs(join(DIR, f)), g = (side) => rows.find(r => r.id === k.id && r.side === side && r.stamp === k.stamp); return [g('forward'), g('reverse')]; }).filter(([f, r]) => f && r);
+// agreed both; links already settled aren't sent again. The slice then counts over the open links, so once a slice is checked
+// its links are settled and the next run starts again at 1 (run "1-24" again, not "25-48").
+const settled = (k) => { const v = readdirSync(DIR).filter(f => /^linkcheck\.[a-z0-9-]+\.csv$/.test(f) && f !== 'linkcheck.testrun.csv').map(f => { const rows = objs(join(DIR, f)), g = (side) => rows.find(r => r.id === k.id && r.side === side && r.stamp === k.stamp); return [g('forward'), g('reverse')]; }).filter(([f, r]) => f && r);
   return v.some(([f, r]) => f.verdict !== 'agreed' || r.verdict !== 'agreed') || v.filter(([f, r]) => f.verdict === 'agreed' && r.verdict === 'agreed').length >= 2; };
 const openPool = has('--open-only') ? typed.filter(k => !settled(k)) : typed;
 if (PACKET && !ANSWERS) {
+  // --open-only: nothing open is a finished job, not a failure; one open link travels with one settled link, since a packet
+  // needs two (re-reading a settled link changes nothing: it is already failed or agreed by two)
+  if (has('--open-only') && !openPool.length) { console.log('nothing to send: every link is settled'); process.exit(0); }
   const [lo, hi] = (opt('--slice') || `1-${openPool.length}`).split('-').map(Number), part = openPool.slice(lo - 1, hi || lo);
+  if (has('--open-only') && part.length === 1 && openPool.length === 1) { const other = typed.find(k => k !== part[0]); if (other) part.push(other); }
   if (part.length < 2) { console.log('✗ fewer than 2 links in that slice'); process.exit(1); }
   // co-occurrence: two other conditions named side by side in one row (a list of risk factors or causes of a third), one said to cause the other
   const byRow = {}; for (const l of LOG) (byRow[l.folder + '|' + l.row] ||= []).push(l);

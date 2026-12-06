@@ -79,7 +79,7 @@ async function ask(model, items, prompt) {
   const text = (prompt || (STORY ? STORY_PROMPT : PROMPT)) + (OAI ? '\nWrap the array in an object: {"items": [...]}.' : '') + '\n\nItems:\n' + JSON.stringify(items);
   const url = OAI ? API + '/chat/completions' : CLAUDE ? API + '/messages' : `${API}/models/${model}:generateContent`;
   const body = OAI ? { model, temperature: 0, max_tokens: MISTRAL ? 16000 : 950, response_format: { type: 'json_object' }, messages: [{ role: 'user', content: text }] } : CLAUDE ? { model, max_tokens: 16000, messages: [{ role: 'user', content: text }] } : { contents: [{ role: 'user', parts: [{ text }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0, ...(THINK ? { thinkingConfig: { thinkingLevel: THINK } } : {}) } };
-  let limited = 0;
+  let limited = 0, timedOut = 0;
   for (let t = 0; t < 3; t++) {
     // a call that hangs is cut off after 3 minutes and tried again (6 Dec: one stuck call held a run for 30 minutes); 3 minutes,
     // not less, because a big Gemini batch with thinking on can take over a minute and a half to answer
@@ -87,14 +87,16 @@ async function ask(model, items, prompt) {
     // the 3-minute limit runs until the whole answer is read, not just its headers (a body can stall too)
     try {
       r = await fetch(url, { method: 'POST', headers: H, body: JSON.stringify(body), signal: stop.signal });
-      if (r.status === 429 || r.status >= 500) { limited++; USE.limited++; const why = (await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 3000); clearTimeout(timer); if (r.status === 429) console.log(`${PROV} HTTP 429 for ${model}: ${why}`); const qm = why.match(/quota[_ ]?(?:metric|id)[^,;]{0,80}|PerDay|PerMinute|tokens per (?:day|minute)|requests per (?:day|minute)/i); if (qm) USE.why.add(qm[0].slice(0, 80)); if (t === 2 && limited === 3) { const e = new Error(PROV + ' rate limit or quota reached for ' + model + ' (HTTP ' + r.status + '): ' + why); e.nextModel = true; throw e; } await new Promise(s => setTimeout(s, 25000 * (t + 1))); continue; }
+      if (r.status === 429 || r.status >= 500) { limited++; USE.limited++; const why = (await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 3000); clearTimeout(timer); if (r.status === 429) console.log(`${PROV} HTTP 429 for ${model}: ${why}`); const qm = why.match(/quota[_ ]?(?:metric|id)[^,;]{0,80}|PerDay|PerMinute|tokens per (?:day|minute)|requests per (?:day|minute)/i); if (qm) USE.why.add(qm[0].slice(0, 80)); if (t === 2) { const e = new Error(PROV + ' rate limit or quota reached for ' + model + ' (HTTP ' + r.status + '): ' + why); e.nextModel = true; throw e; } await new Promise(s => setTimeout(s, 25000 * (t + 1))); continue; }
       if (r.status === 404 || r.status === 403 || r.status === 400) { const e = new Error(PROV + ' said HTTP ' + r.status + ': ' + (await r.text()).slice(0, 200)); e.nextModel = true; throw e; }
       if (!r.ok) throw new Error(PROV + ' said HTTP ' + r.status + ': ' + (await r.text()).slice(0, 200));
       const j = await r.json(); addUse(j, model); const txt = OAI ? ((c => Array.isArray(c) ? c.filter(p => p.type === 'text').map(p => p.text || '').join('') : (c || ''))(j.choices?.[0]?.message?.content)) : CLAUDE ? (j.content || []).filter(p => p.type === 'text').map(p => p.text || '').join('').trim() : (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
       try { const a = JSON.parse(txt.replace(/^```json\s*|\s*```$/g, '')); const arr = Array.isArray(a) ? a : a.items; if (Array.isArray(arr)) return arr; } catch (e) { /* try again */ }
-    } catch (e) { if (!stop.signal.aborted) throw e; USE.timedOut++; console.log(`${PROV} gave no answer in ${ASK_MS / 1000} s (try ${t + 1} of 3)`); continue; }
+    } catch (e) { if (!stop.signal.aborted) throw e; USE.timedOut++; timedOut++; console.log(`${PROV} gave no answer in ${ASK_MS / 1000} s (try ${t + 1} of 3)`); continue; }
     finally { clearTimeout(timer); }
   }
+  // every try timed out: a smaller batch would only time out again, three minutes a try, so the run stops here instead
+  if (timedOut === 3) { const e = new Error(`${PROV} gave no answer in time, 3 tries`); e.noSplit = true; throw e; }
   throw new Error('no usable answer after 5 tries');
 }
 // Question mode: the packet and the marking both come from check-questions.mjs, so the planted wrong questions, the writer refusal and the stamp rules are the same as a by-hand check.
@@ -104,7 +106,7 @@ if (args.includes('--questions') || args.includes('--cards') || args.includes('-
   if (STORY || (CARDS && args.includes('--questions'))) { console.log('✗ --questions, --cards and --story cannot be combined'); process.exit(1); }
   const cq = fileURLToPath(new URL(LINKS ? './link-check.mjs' : CARDS ? './check-cards.mjs' : './check-questions.mjs', import.meta.url)), pkF = join(tmpdir(), `mess-q-packet-${process.pid}.json`), anF = join(tmpdir(), `mess-q-answers-${process.pid}.json`);
   const nameFor = (m) => CLAUDE ? 'claude' : MISTRAL ? 'mistral' : GROQ ? (/llama/i.test(m) ? 'llama' : /qwen/i.test(m) ? 'qwen' : /kimi|moonshot/i.test(m) ? 'kimi' : /deepseek/i.test(m) ? 'deepseek' : /gpt-oss/i.test(m) ? 'gptoss' : 'groq') : 'gemini';
-  const list = await models(); let model = list.shift();
+  const list = await models(); let model = list.shift(); const firstName = nameFor(model);
   // --changed (orders.md BUILD 8b): send only what this checker hasn't already agreed as it stands
   const SKIP = !args.includes('--changed') ? [] : LINKS ? ['--open-only'] : ['--changed-by', nameFor(model)];
   try { const o = execFileSync(process.execPath, [cq, dir, '--packet', pkF, ...SLICE, ...SKIP], { encoding: 'utf8' }).trim(); console.log(o); if (/nothing to send/.test(o)) process.exit(0); }
@@ -115,7 +117,7 @@ if (args.includes('--questions') || args.includes('--cards') || args.includes('-
     if (GROQ && i > 0) await new Promise(s => setTimeout(s, 61000));
     if (MISTRAL && i > 0) await new Promise(s => setTimeout(s, 1500));
     const part = pk.items.slice(i, i + B); let ans;
-    const askSplit = async (items) => { try { return await ask(model, items, qPrompt); } catch (e) { if (e.nextModel || items.length < 2) throw e; const h = Math.ceil(items.length / 2); console.log(`no usable answer for ${items.length} items, splitting`); return [...await askSplit(items.slice(0, h)), ...await askSplit(items.slice(h))]; } };
+    const askSplit = async (items) => { try { return await ask(model, items, qPrompt); } catch (e) { if (e.nextModel || e.noSplit || items.length < 2) throw e; const h = Math.ceil(items.length / 2); console.log(`no usable answer for ${items.length} items, splitting`); return [...await askSplit(items.slice(0, h)), ...await askSplit(items.slice(h))]; } };
     for (;;) { try { ans = await askSplit(part); break; } catch (e) { if (!e.nextModel || !list.length) throw e; console.log(`${model} refused (${e.message.slice(0, 60)}…), trying ${list[0]}`); model = list.shift(); } }
     if (i === 0) console.log(`Checking ${pk.items.length} ${LINKS ? 'link' : CARDS ? 'card' : 'question'} items of ${dir} with ${model}`);
     for (const a of ans) if (a && a.id && part.some(x => x.id === a.id) && !all.some(x => x.id === a.id)) all.push(a);
@@ -125,6 +127,8 @@ if (args.includes('--questions') || args.includes('--cards') || args.includes('-
     await new Promise(s => setTimeout(s, 4000));
   }
   const name = nameFor(model);
+  // answers are saved under one checker's name, so a run that fell back to another checker part way saves nothing
+  if (name !== firstName) { console.log(`✗ ${firstName} answered part of this run and ${name} the rest. Nothing was saved; run again with --model set to one checker.`); process.exit(1); }
   if (SKIP[0] === '--changed-by' && SKIP[1] !== name) { console.log(`✗ the packet left out what ${SKIP[1]} had agreed, but ${name} answered. Nothing was saved; run again, or with --model set to the first checker.`); process.exit(1); }
   writeFileSync(anF, JSON.stringify(all));
   try { console.log(execFileSync(process.execPath, [cq, dir, '--packet', pkF, '--answers', anF, '--name', name, ...SKIP], { encoding: 'utf8' }).trim() + ` (model ${model})`); process.exit(0); }
@@ -216,7 +220,7 @@ for (let i = 0; i < want.length; i += BATCH) {
   const pair = STORY || src || part.length < 2 ? null : [part[0], part.find(p => p.guideline_quote !== part[0].guideline_quote && p.claim !== part[0].claim)];
   const canary = ssrc ? { ...ssrc, row: -1, summary: flip(ssrc.summary) } : src ? { row: -1, claim: src.claim.replace(/\d+(\.\d+)?/, m => String(Math.round(parseFloat(m) * 3 + 7))), guideline_quote: src.guideline_quote } : pair && pair[1] ? { row: -1, claim: pair[0].claim, guideline_quote: pair[1].guideline_quote } : null;
   if (canary) part.push(canary);
-  const askSplit = async (items) => { try { return await ask(model, items); } catch (e) { if (e.nextModel || items.length < 2) throw e; const h = Math.ceil(items.length / 2); console.log(`no usable answer for ${items.length} items, splitting`); return [...await askSplit(items.slice(0, h)), ...await askSplit(items.slice(h))]; } };
+  const askSplit = async (items) => { try { return await ask(model, items); } catch (e) { if (e.nextModel || e.noSplit || items.length < 2) throw e; const h = Math.ceil(items.length / 2); console.log(`no usable answer for ${items.length} items, splitting`); return [...await askSplit(items.slice(0, h)), ...await askSplit(items.slice(h))]; } };
   for (;;) { try { ans = await askSplit(part); break; } catch (e) { if (!e.nextModel || !list.length) throw e; console.log(`${model} refused (${e.message.slice(0, 60)}…), trying ${list[0]}`); model = list.shift(); } }
   if (i === 0) console.log(`Checking ${want.length} rows of ${dir} with ${model}`);
   if (canary) { part.pop(); const c = ans.find(a => Number(a.row) === -1); if (!c || String(c.verdict).toLowerCase().trim() === 'confirmed') throw new Error(`${model} confirmed a planted wrong claim ("${(canary.claim || canary.summary).slice(0, 80)}…"), so its answers can't be trusted`); canaries++; }
