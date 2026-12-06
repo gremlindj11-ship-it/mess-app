@@ -1023,20 +1023,20 @@ const ITEMS = {
     "task": "What is the next step to establish the diagnosis?",
     "options": [
      {
-      "t": "Start antihypertensive drug treatment",
-      "role": "elsewhere",
-      "rows": [
-       58
-      ],
-      "why": "The BIHS recommends starting drug treatment after hypertension is confirmed by sustained raised out-of-office readings despite diet and lifestyle advice."
-     },
-     {
       "t": "Arrange ambulatory or home blood pressure monitoring",
       "role": "key",
       "rows": [
        10,
        11
       ]
+     },
+     {
+      "t": "Start antihypertensive drug treatment",
+      "role": "elsewhere",
+      "rows": [
+       58
+      ],
+      "why": "The BIHS recommends starting drug treatment after hypertension is confirmed by sustained raised out-of-office readings despite diet and lifestyle advice."
      },
      {
       "t": "Diagnose hypertension from this clinic pressure",
@@ -1058,6 +1058,13 @@ const ITEMS = {
     "task": "Which blood pressure pattern fits best?",
     "options": [
      {
+      "t": "Masked hypertension",
+      "role": "key",
+      "rows": [
+       14
+      ]
+     },
+     {
       "t": "Resistant hypertension",
       "role": "elsewhere",
       "rows": [
@@ -1072,13 +1079,6 @@ const ITEMS = {
        13
       ],
       "why": "White coat hypertension has the reverse pattern: high clinic readings and normal home or ambulatory readings."
-     },
-     {
-      "t": "Masked hypertension",
-      "role": "key",
-      "rows": [
-       14
-      ]
      }
     ],
     "idea": "The direction of the discrepancy matters: raised blood pressure outside the clinic with normal clinic readings is masked hypertension."
@@ -1101,13 +1101,6 @@ const ITEMS = {
       "why": "Metanephrine testing investigates suspected phaeochromocytoma or paraganglioma, while the arm and leg findings point to coarctation."
      },
      {
-      "t": "MR angiography or CT of the aorta",
-      "role": "key",
-      "rows": [
-       34
-      ]
-     },
-     {
       "t": "Plasma aldosterone-renin ratio",
       "role": "elsewhere",
       "rows": [
@@ -1115,6 +1108,13 @@ const ITEMS = {
        34
       ],
       "why": "The aldosterone-renin ratio screens for primary aldosteronism, while radio-femoral delay and lower leg pressures suggest coarctation."
+     },
+     {
+      "t": "MR angiography or CT of the aorta",
+      "role": "key",
+      "rows": [
+       34
+      ]
      }
     ],
     "idea": "Radio-femoral delay and lower leg blood pressure suggest aortic coarctation, for which MR angiography or CT of the aorta is recommended."
@@ -1128,14 +1128,6 @@ const ITEMS = {
     "task": "What is the appropriate referral or follow-up action?",
     "options": [
      {
-      "t": "Arrange emergency or same-day referral",
-      "role": "key",
-      "rows": [
-       78,
-       85
-      ]
-     },
-     {
       "t": "Confirm hypertension with home or ambulatory monitoring before referral",
       "role": "elsewhere",
       "rows": [
@@ -1143,6 +1135,14 @@ const ITEMS = {
        78
       ],
       "why": "Out-of-office confirmation is required before routine referral, while this presentation calls for emergency or same-day referral."
+     },
+     {
+      "t": "Arrange emergency or same-day referral",
+      "role": "key",
+      "rows": [
+       78,
+       85
+      ]
      },
      {
       "t": "Arrange a routine hypertension specialist referral",
