@@ -472,3 +472,41 @@ details:not([open])>.ddmenu{display:none}
 .tside .ymine{outline:2px solid var(--acc);outline-offset:6px;border-radius:6px}
 .beyond{margin-top:18px}.beyond>summary{min-height:40px;font-weight:600;display:inline-flex;align-items:center;gap:6px}.beyond>summary .m,.bgroup>summary .m{font-weight:400}.bgroup{border-top:1px solid var(--line)}.bgroup>summary{min-height:42px;display:flex;align-items:center;gap:6px;width:100%}.bgroup .tlist{padding:0 0 10px}
 .tlist button.punw{color:var(--muted)}.tlist button.punw .s{white-space:nowrap}
+/* Colours (6 Dec): the sidebar and the phone's tab bar wear the main colour unless Me > Colours > Sidebar is Plain */
+html[data-rail=colour] .rail{background:var(--acc);color:var(--on);border-right:0}
+html[data-rail=colour] .mark{color:var(--on)}
+html[data-rail=colour] .railb{color:var(--on);opacity:.86}
+html[data-rail=colour] .railb:hover{background:color-mix(in srgb,var(--on) 14%,transparent);color:var(--on);opacity:1}
+html[data-rail=colour] .railb.on{background:var(--soft);color:var(--text);opacity:1}
+html[data-rail=colour] .railend{border-top-color:color-mix(in srgb,var(--on) 22%,transparent)}
+html[data-rail=colour] .railtool{border-color:color-mix(in srgb,var(--on) 40%,transparent);color:var(--on)}
+html[data-rail=colour] .railtool:hover,html[data-rail=colour] .railtool.open{background:color-mix(in srgb,var(--on) 14%,transparent);border-color:var(--on);color:var(--on)}
+html[data-rail=colour] .bbar{background:var(--acc);border-top:0;-webkit-backdrop-filter:none;backdrop-filter:none}
+html[data-rail=colour] .bbar button{color:var(--on);opacity:.8}
+html[data-rail=colour] .bbar button.on{color:var(--on);opacity:1}
+html[data-rail=colour] .bbar button.on svg{color:var(--soft)}
+html[data-rail=colour] .bbar button.on::before{background:var(--soft)}
+/* Me > Colours: a tile per look, each a tiny picture of the app */
+.look{padding:20px 0;border-top:1px solid var(--line)}
+.ltiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px;margin-bottom:16px}
+.ltile{display:flex;flex-direction:column;align-items:stretch;gap:8px;padding:8px 8px 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);font:600 14px Geist,system-ui,sans-serif;cursor:pointer;text-align:left}
+.ltile:hover{border-color:var(--muted)}
+.ltile.on{border-color:var(--text);box-shadow:0 0 0 2px var(--text)}
+.lmini{display:flex;height:64px;border-radius:6px;overflow:hidden}
+.lmini i{flex:none;width:22%;display:flex;justify-content:center;padding-top:10px}.lmini i b{width:60%;height:10px;border-radius:3px}
+.lmini em{flex:1;display:flex;flex-direction:column;gap:5px;padding:9px 8px}
+.lmini u{display:block;height:9px;width:70%;border-radius:2px}.lmini s{display:block;height:5px;width:90%;border-radius:2px}.lmini small{display:block;margin-top:auto;height:10px;width:40%;border-radius:3px}
+.seg2{display:inline-flex;gap:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}.seg2 .seg{border:0;border-radius:0;min-height:38px;padding:0 14px;background:var(--surface);color:var(--text);font:500 14px Geist,system-ui,sans-serif;cursor:pointer}.seg2 .seg.on{background:var(--acc);color:var(--on);font-weight:600}
+.lmix{margin-top:6px}.lmix summary{margin-bottom:12px}
+@media (max-width:520px){.ltiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.lmini{height:52px}.ltile{font-size:13px;padding:6px 6px 8px}}
+/* Colour around the app (#260): pastels with dark ink, and deeper marks. Same in every look, so areas keep their colour. */
+:root{--pop1:#FFD3E5;--pop2:#C9F0E1;--pop3:#D3E6FF;--pop4:#FFE0C2;--pop5:#E6DAFF;--pop6:#E5F7B0;--popd1:#D6336C;--popd2:#13855F;--popd3:#2563EB;--popd4:#C2570C;--popd5:#7C3AED;--popd6:#4D7C0F;--popink:#0E1B33}
+.trail button{display:flex;align-items:center;gap:9px}.trail button::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--pd,var(--acc));flex:none}
+.trail button.on{background:var(--pc,var(--soft));color:var(--popink);box-shadow:inset 3px 0 0 var(--pd,var(--acc))}
+.tcontent{border-top:4px solid var(--pd,transparent)}.tah{display:flex;align-items:center;gap:10px}.tah::before{content:"";width:14px;height:14px;border-radius:4px;background:var(--pc);box-shadow:inset 0 0 0 3px var(--pd);flex:none}
+.tcontent>.tlist>button::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--pd,var(--acc));flex:none;opacity:.85}
+.tag.big.pop{background:var(--pc);color:var(--popink);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--pd) 35%,transparent)}.tag.big.pop .m{color:var(--popink);opacity:1}
+.tsec>h2{display:flex;align-items:center;gap:9px}.tsec>h2::before{content:"";width:12px;height:12px;border-radius:4px;background:var(--pd,var(--acc));flex:none}
+.tsec:has(>.xsec[data-v=fix]){--pd:var(--popd3);--pc:var(--pop3)}.tsec:has(>.xsec[data-v=day]){--pd:var(--popd1);--pc:var(--pop1)}.tsec:has(>.xsec[data-v=plan]){--pd:var(--popd2);--pc:var(--pop2)}.tsec:has(>.xsec[data-v=calendar]){--pd:var(--popd5);--pc:var(--pop5)}.tsec:has(>.xsec[data-v=pickup]){--pd:var(--popd4);--pc:var(--pop4)}.tsec:has(>.xsec[data-v=cards]){--pd:var(--popd6);--pc:var(--pop6)}.tsec:has(>.xsec[data-v=email]){--pd:var(--popd3);--pc:var(--pop3)}.tsec:has(>.xsec[data-v=exam]){--pd:var(--popd1);--pc:var(--pop1)}.tsec:has(>.xsec[data-v=lowest]){--pd:var(--popd2);--pc:var(--pop2)}.tsec:has(>.xsec[data-v=station]){--pd:var(--popd5);--pc:var(--pop5)}.tsec:has(>.xsec[data-v=missed]){--pd:var(--popd4);--pc:var(--pop4)}.tsec:has(>.xsec[data-v=lastcase]){--pd:var(--popd6);--pc:var(--pop6)}.tsec:has(>.xsec[data-v=reminders]){--pd:var(--popd3);--pc:var(--pop3)}
+.card.tsec{border-top:4px solid var(--pd,var(--line))}
+@media (max-width:759px){.trail button.on{box-shadow:inset 0 -3px 0 var(--pd,var(--acc))}}

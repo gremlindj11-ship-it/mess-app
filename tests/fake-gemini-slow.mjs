@@ -4,6 +4,8 @@ let n = 0;
 globalThis.fetch = async (url, opt = {}) => {
   if (/\/models\?/.test(String(url))) return new Response(JSON.stringify({ models: [] }), { status: 200 });
   n++;
+  // FAKE_STALL_STATUS: every request sends that error status, then its text stalls (until the signal aborts it)
+  if (process.env.FAKE_STALL_STATUS) return new Response(new ReadableStream({ start(c) { opt.signal?.addEventListener('abort', () => c.error(opt.signal.reason)); } }), { status: Number(process.env.FAKE_STALL_STATUS) });
   if (n === 1 || process.env.FAKE_ALWAYS_HANG) return new Promise((_, no) => opt.signal?.addEventListener('abort', () => no(opt.signal.reason)));
   if (n === 2) return new Response(JSON.stringify({ error: { code: 429, message: 'x'.repeat(400) + ' quotaMetric: generativelanguage.googleapis.com/generate_content_free_tier_requests, quotaId: GenerateRequestsPerDayPerProjectPerModel-FreeTier' } }), { status: 429 });
   // the third sends its headers, then its body stalls (until the signal aborts it)

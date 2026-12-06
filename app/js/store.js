@@ -15,7 +15,7 @@ const FRESH = () => ({
   tasks: [], day: [], scores: [], other: [], history: [], missed: [],
   folders: [], cases: [], layout: LAYOUTS.clerking.sections, memory: [], reports: [],
   pins: {}, opens: {}, cStyle: 'Kind', instructions: '', ai: 'none',
-  todayOn: { plan: true, day: true }, sketchOff: false, customColour: '', customHi: '', pages: { Practice: true, Gaps: true, Placement: true, Links: true, Tools: true }, sections: { OSCE: true, Questions: true, Prescribing: true, Consultant: true }
+  todayOn: { plan: true, day: true }, sketchOff: false, customColour: '', customHi: '', railPlain: false, pages: { Practice: true, Gaps: true, Placement: true, Links: true, Tools: true }, sections: { OSCE: true, Questions: true, Prescribing: true, Consultant: true }
 });
 let db = FRESH();
 try { db = { ...db, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch (e) {}

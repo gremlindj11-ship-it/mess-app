@@ -55,6 +55,7 @@ Every screen should feel like the same calm, careful app. `tests/ui-audit.test.j
 
 ## Look
 - **Colours** only from the theme variables: `--bg`, `--surface`, `--line`, `--text`, `--muted`, `--acc`, `--on`, `--soft`. No hard-coded blues, and no browser-default link colours. ✓
+- **Looks** (Me > Colours, 6 Dec): a tile per look, picked straight away. The sidebar and the phone's tab bar wear `--acc` unless the student picks Plain. A new look goes in `THEMES` (bolder ones are added in `profile.js`) and must pass `tests/colours.test.js`.
 - **Icons:** Lucide (ISC), stroke 1.75, 22–24 px.
 - **Type:** Bricolage Grotesque for headings, Geist for text, Geist Mono for times and numbers.
 - **Corners:** 4–8 px on cards and buttons, 10–14 px on sheets.

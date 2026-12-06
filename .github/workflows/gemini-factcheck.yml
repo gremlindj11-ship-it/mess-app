@@ -1,6 +1,6 @@
 # Independent fact check of a claims file by an AI model. Started by hand (Actions tab, or by Claude).
 # Writes factcheck.<model>.csv and consensus.csv to the chosen branch. It never edits claims and never merges.
-# Needs a repository secret: GEMINI_API_KEY for gemini, GROQ_API_KEY for groq, MISTRAL_KEY for mistral, ANTHROPIC_API_KEY for claude (Settings → Secrets and variables → Actions).
+# Needs a repository secret: GEMINI_API_KEY for gemini, GROQ_API_KEY for groq, MISTRAL_KEY for mistral, CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID for cloudflare, ANTHROPIC_API_KEY for claude (Settings → Secrets and variables → Actions).
 name: Gemini fact check
 on:
   workflow_dispatch:
@@ -12,7 +12,7 @@ on:
         description: 'Rows to check, e.g. 67-107. Empty means all.'
         required: false
       provider:
-        description: 'gemini, groq, mistral (stand-in) or claude (claude never checks rows Claude wrote)'
+        description: 'gemini, groq, mistral or cloudflare (stand-ins) or claude (claude never checks rows Claude wrote)'
         required: false
         default: gemini
       batch:
@@ -47,6 +47,8 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           BATCH: ${{ inputs.batch }}
           PROVIDER: ${{ inputs.provider }}
@@ -57,7 +59,7 @@ jobs:
           MODEL: ${{ inputs.model }}
         run: |
           case "$CONDITION" in content/*) ;; *) echo "condition must start with content/"; exit 1;; esac
-          case "$PROVIDER" in groq) P=groq;; mistral) P=mistral;; claude) P=claude;; *) P=gemini;; esac
+          case "$PROVIDER" in groq) P=groq;; mistral) P=mistral;; cloudflare) P=cloudflare;; claude) P=claude;; *) P=gemini;; esac
           case "$BATCH" in ""|*[!0-9]*) B=12;; *) B=$BATCH;; esac
           case "$MODEL" in "") M="";; *[!A-Za-z0-9./_-]*) echo "model name has characters that are not allowed"; exit 1;; *) M="$MODEL";; esac
           # --changed: questions and cards: only what this checker has not already agreed as it stands, quotes included; links: only links still open (none failed, fewer than two agreed). Planted faults and controls always go (orders BUILD 8b, 8d)
