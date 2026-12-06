@@ -15,11 +15,19 @@ const files = readdirSync(dir).filter(f => /^factcheck\.[a-z0-9-]+\.csv$/i.test(
 const claims = objs(join(dir, rowsFile(dir))), by = files.map(f => Object.fromEntries(objs(join(dir, f)).map(r => [r.row, r])));
 const out = [['row', 'status', 'checked_by', 'confirmed_by', 'disagreement'].join(',')], unresolved = [];
 const stale = [];
+// A checker never counts for rows it wrote (the same rule ai-factcheck applies before a check): the main writer named in
+// extraction-record.md ("Writer: ...") for every row, and a "Rows rewritten by <model>: 24-43" line for those rows. Codex and GPT are one writer.
+const fam = (n) => /codex|gpt|openai/i.test(n) ? 'gpt' : String(n).toLowerCase(), rec = existsSync(join(dir, 'extraction-record.md')) ? readFileSync(join(dir, 'extraction-record.md'), 'utf8') : '';
+const mainWriter = fam((rec.match(/writer[^\n]{0,20}?(claude|codex|gpt|gemini|copilot)/i) || [])[1] || ''), rewrote = [];
+for (const m of rec.matchAll(/rows rewritten by (claude|codex|gpt|gemini)[^\n]*\n?[^\n#]*/gi)) for (const r of m[0].replace(/rows rewritten by \w+/i, '').matchAll(/(\d+)(?:\s*(?:-|–|to)\s*(\d+))?/g)) rewrote.push([fam(m[1]), +r[1], +(r[2] || r[1])]);
+const wroteIt = (model, row) => { const f = fam(model); return (mainWriter && f === mainWriter) || rewrote.some(([w, lo, hi]) => w === f && row >= lo && row <= hi); };
+const own = [];
 const held = new Set(existsSync(join(dir, 'numbers.csv')) ? objs(join(dir, 'numbers.csv')).filter(r => r.result === 'held').map(r => r.row) : []);
 claims.forEach((c, i) => {
   const n = String(i + 2), seen = [], yes = [], why = [];
   by.forEach((m, k) => { const r = m[n]; if (!r || !r.verdict) return;
     // A verdict with a stamp counts only for the wording it judged. One without (written before stamps) counts as before.
+    if (wroteIt(models[k], i + 2)) { own.push(`row ${n}: ${models[k]} wrote it, so its verdict does not count`); return; }
     if (r.stamp && r.stamp !== stamp(c)) { stale.push(`row ${n}: ${models[k]} read an earlier wording`); return; } seen.push(models[k]);
     const ok = r.verdict === 'confirmed' && CHECKS.every(x => /^(yes|n\.a\.)/i.test(r[x] || ''));
     if (ok) yes.push(models[k]); else why.push(`${models[k]}: ${r.verdict}${r.verdict === 'confirmed' ? ' but ' + CHECKS.filter(x => !/^(yes|n\.a\.)/i.test(r[x] || '')).join('/') + ' not yes' : ''}${r.notes ? ' — ' + r.notes : r.disagreement_reason ? ' — ' + r.disagreement_reason : ''}`); });
@@ -33,3 +41,4 @@ const nHeld = out.filter(l => /^\d+,held,/.test(l)).length;
 console.log(`${dir}: ${claims.length} claims, ${claims.length - unresolved.length - nHeld} agreed${nHeld ? ` (${nHeld} more held by the numbers check)` : ''} by ${MIN}+ models (${models.join(', ') || 'no checks found'}), ${unresolved.length} unresolved`);
 unresolved.slice(0, 60).forEach(u => console.log('  unresolved: ' + u));
 stale.forEach(u => console.log('  set aside: ' + u));
+own.forEach(u => console.log('  set aside: ' + u));

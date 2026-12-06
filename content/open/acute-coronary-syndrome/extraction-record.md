@@ -35,6 +35,8 @@ Claude wrote rows 24 to 43, so Claude cannot check them; Gemini and Qwen check t
 | P | NHS website: Pericarditis | OGL-UK-3.0 |
 | B | Acute Coronary Syndrome, Antiplatelet Therapy, and Bleeding: A Clinical Perspective | CC-BY-4.0 |
 
+After review on #257 (same day): row 38 no longer uses E's pericarditis ECG sentence, which calls PR-segment depression rare while E elsewhere calls it the most widely presented feature; row 38 now comes from P instead. Rows 27 and 34 now carry the 999 advice from the same NHS page next to the 111 advice, so the 111 advice never reads as the answer for emergency symptoms.
+
 What was left out on purpose: E has several garbled sentences (the reperfusion timing sentence, the Q wave and T wave tables) and a simple convex-versus-concave rule for telling MI from pericarditis; none of these were used. No drug regimen, dose or treatment timing was taken from E or B; from B only its opening sentences (dual antiplatelet therapy is the cornerstone, and it raises bleeding risk). The NHS angina 111 advice is kept as NHS urgent advice and is not relabelled as unstable angina, because no saved source defines unstable angina.
 
 Still uncovered: the meaning and spectrum of acute coronary syndrome, a definition of unstable angina, electrical and mechanical effects of injured myocardium, formal risk assessment, and recognition and access to care where resources are short (item 38). These need new open sources, which this container cannot search (Europe PMC is blocked).

@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 42. Checked by at least one checker: 22. **Agreed by two: 20.**
+- Statements written: 42. Checked by at least one checker: 42. **Agreed by two: 20.**
 - Checklist items: 38. **With an agreed statement: 15.** Partly: 12. Written but not agreed: 6. Nothing found in the sources: 5.
 
 | Source | Statements | Agreed |
@@ -11,8 +11,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc6855329 | 11 | 9 |
 | nhs-angina | 6 | 0 |
 | nhs-coronary-heart-disease | 1 | 0 |
-| pmc9683083 | 6 | 0 |
-| nhs-pericarditis | 1 | 0 |
+| pmc9683083 | 5 | 0 |
+| nhs-pericarditis | 2 | 0 |
 | pmc7408729 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
