@@ -155,7 +155,8 @@ if (PACKET && ANSWERS) {
 }
 
 // ---- L4: the log, every link with its status ----
-const reads = readdirSync(DIR).filter(f => /^linkcheck\.[a-z0-9-]+\.csv$/.test(f)).map(f => ({ who: f.split('.')[1], rows: Object.fromEntries(objs(join(DIR, f)).map(r => [r.id + '|' + r.side, r])) }));
+// the test suite's own linkcheck.testrun.csv is never a checker here either
+const reads = readdirSync(DIR).filter(f => /^linkcheck\.[a-z0-9-]+\.csv$/.test(f) && f !== 'linkcheck.testrun.csv').map(f => ({ who: f.split('.')[1], rows: Object.fromEntries(objs(join(DIR, f)).map(r => [r.id + '|' + r.side, r])) }));
 const verdicts = (k) => reads.map(r => ({ who: r.who, f: r.rows[k.id + '|forward'], r: r.rows[k.id + '|reverse'] })).filter(v => v.f && v.r && v.f.stamp === k.stamp && v.r.stamp === k.stamp);
 for (const k of typed) { const v = verdicts(k), good = v.filter(x => x.f.verdict === 'agreed' && x.r.verdict === 'agreed').map(x => x.who), badv = v.filter(x => x.f.verdict !== 'agreed' || x.r.verdict !== 'agreed');
   k.checked_by = v.map(x => x.who).join(' ');
