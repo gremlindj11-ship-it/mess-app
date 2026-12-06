@@ -84,13 +84,16 @@ async function ask(model, items, prompt) {
     // a call that hangs is cut off after 3 minutes and tried again (6 Dec: one stuck call held a run for 30 minutes); 3 minutes,
     // not less, because a big Gemini batch with thinking on can take over a minute and a half to answer
     USE.req++; let r; const stop = new AbortController(), timer = setTimeout(() => stop.abort(), ASK_MS);
-    try { r = await fetch(url, { method: 'POST', headers: H, body: JSON.stringify(body), signal: stop.signal }); clearTimeout(timer); }
-    catch (e) { clearTimeout(timer); if (!stop.signal.aborted) throw e; USE.timedOut++; console.log(`${PROV} gave no answer in ${ASK_MS / 1000} s (try ${t + 1} of 3)`); continue; }
-    if (r.status === 429 || r.status >= 500) { limited++; USE.limited++; const why = (await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 3000); console.log(`${PROV} HTTP ${r.status} for ${model}: ${why}`); const qm = why.match(/quota[_ ]?(?:metric|id)[^,;]{0,80}|PerDay|PerMinute|tokens per (?:day|minute)|requests per (?:day|minute)/i); if (qm) USE.why.add(qm[0].slice(0, 80)); if (t === 2 && limited === 3) { const e = new Error(PROV + ' rate limit or quota reached for ' + model + ' (HTTP ' + r.status + '): ' + why); e.nextModel = true; throw e; } await new Promise(s => setTimeout(s, 25000 * (t + 1))); continue; }
-    if (r.status === 404 || r.status === 403 || r.status === 400) { const e = new Error(PROV + ' said HTTP ' + r.status + ': ' + (await r.text()).slice(0, 200)); e.nextModel = true; throw e; }
-    if (!r.ok) throw new Error(PROV + ' said HTTP ' + r.status + ': ' + (await r.text()).slice(0, 200));
-    const j = await r.json(); addUse(j, model); const txt = OAI ? ((c => Array.isArray(c) ? c.filter(p => p.type === 'text').map(p => p.text || '').join('') : (c || ''))(j.choices?.[0]?.message?.content)) : CLAUDE ? (j.content || []).filter(p => p.type === 'text').map(p => p.text || '').join('').trim() : (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
-    try { const a = JSON.parse(txt.replace(/^```json\s*|\s*```$/g, '')); const arr = Array.isArray(a) ? a : a.items; if (Array.isArray(arr)) return arr; } catch (e) { /* try again */ }
+    // the 3-minute limit runs until the whole answer is read, not just its headers (a body can stall too)
+    try {
+      r = await fetch(url, { method: 'POST', headers: H, body: JSON.stringify(body), signal: stop.signal });
+      if (r.status === 429 || r.status >= 500) { limited++; USE.limited++; const why = (await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 3000); clearTimeout(timer); if (r.status === 429) console.log(`${PROV} HTTP 429 for ${model}: ${why}`); const qm = why.match(/quota[_ ]?(?:metric|id)[^,;]{0,80}|PerDay|PerMinute|tokens per (?:day|minute)|requests per (?:day|minute)/i); if (qm) USE.why.add(qm[0].slice(0, 80)); if (t === 2 && limited === 3) { const e = new Error(PROV + ' rate limit or quota reached for ' + model + ' (HTTP ' + r.status + '): ' + why); e.nextModel = true; throw e; } await new Promise(s => setTimeout(s, 25000 * (t + 1))); continue; }
+      if (r.status === 404 || r.status === 403 || r.status === 400) { const e = new Error(PROV + ' said HTTP ' + r.status + ': ' + (await r.text()).slice(0, 200)); e.nextModel = true; throw e; }
+      if (!r.ok) throw new Error(PROV + ' said HTTP ' + r.status + ': ' + (await r.text()).slice(0, 200));
+      const j = await r.json(); addUse(j, model); const txt = OAI ? ((c => Array.isArray(c) ? c.filter(p => p.type === 'text').map(p => p.text || '').join('') : (c || ''))(j.choices?.[0]?.message?.content)) : CLAUDE ? (j.content || []).filter(p => p.type === 'text').map(p => p.text || '').join('').trim() : (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
+      try { const a = JSON.parse(txt.replace(/^```json\s*|\s*```$/g, '')); const arr = Array.isArray(a) ? a : a.items; if (Array.isArray(arr)) return arr; } catch (e) { /* try again */ }
+    } catch (e) { if (!stop.signal.aborted) throw e; USE.timedOut++; console.log(`${PROV} gave no answer in ${ASK_MS / 1000} s (try ${t + 1} of 3)`); continue; }
+    finally { clearTimeout(timer); }
   }
   throw new Error('no usable answer after 5 tries');
 }
