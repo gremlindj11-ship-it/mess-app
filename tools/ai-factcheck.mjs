@@ -92,7 +92,7 @@ async function ask(model, items, prompt) {
       if (!r.ok) throw new Error(PROV + ' said HTTP ' + r.status + ': ' + (await r.text()).slice(0, 200));
       const j = await r.json(); addUse(j, model); const txt = OAI ? ((c => Array.isArray(c) ? c.filter(p => p.type === 'text').map(p => p.text || '').join('') : (c || ''))(j.choices?.[0]?.message?.content)) : CLAUDE ? (j.content || []).filter(p => p.type === 'text').map(p => p.text || '').join('').trim() : (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
       try { const a = JSON.parse(txt.replace(/^```json\s*|\s*```$/g, '')); const arr = Array.isArray(a) ? a : a.items; if (Array.isArray(arr)) return arr; } catch (e) { /* try again */ }
-    } catch (e) { if (!stop.signal.aborted) throw e; USE.timedOut++; timedOut++; console.log(`${PROV} gave no answer in ${ASK_MS / 1000} s (try ${t + 1} of 3)`); continue; }
+    } catch (e) { if (e.nextModel || e.noSplit || !stop.signal.aborted) throw e; USE.timedOut++; timedOut++; console.log(`${PROV} gave no answer in ${ASK_MS / 1000} s (try ${t + 1} of 3)`); continue; }
     finally { clearTimeout(timer); }
   }
   // every try timed out: a smaller batch would only time out again, three minutes a try, so the run stops here instead
@@ -106,7 +106,7 @@ if (args.includes('--questions') || args.includes('--cards') || args.includes('-
   if (STORY || (CARDS && args.includes('--questions'))) { console.log('✗ --questions, --cards and --story cannot be combined'); process.exit(1); }
   const cq = fileURLToPath(new URL(LINKS ? './link-check.mjs' : CARDS ? './check-cards.mjs' : './check-questions.mjs', import.meta.url)), pkF = join(tmpdir(), `mess-q-packet-${process.pid}.json`), anF = join(tmpdir(), `mess-q-answers-${process.pid}.json`);
   const nameFor = (m) => CLAUDE ? 'claude' : MISTRAL ? 'mistral' : GROQ ? (/llama/i.test(m) ? 'llama' : /qwen/i.test(m) ? 'qwen' : /kimi|moonshot/i.test(m) ? 'kimi' : /deepseek/i.test(m) ? 'deepseek' : /gpt-oss/i.test(m) ? 'gptoss' : 'groq') : 'gemini';
-  const list = await models(); let model = list.shift(); const firstName = nameFor(model);
+  const list = await models(); let model = list.shift(); const answered = new Set();
   // --changed (orders.md BUILD 8b): send only what this checker hasn't already agreed as it stands
   const SKIP = !args.includes('--changed') ? [] : LINKS ? ['--open-only'] : ['--changed-by', nameFor(model)];
   try { const o = execFileSync(process.execPath, [cq, dir, '--packet', pkF, ...SLICE, ...SKIP], { encoding: 'utf8' }).trim(); console.log(o); if (/nothing to send/.test(o)) process.exit(0); }
@@ -120,15 +120,17 @@ if (args.includes('--questions') || args.includes('--cards') || args.includes('-
     const askSplit = async (items) => { try { return await ask(model, items, qPrompt); } catch (e) { if (e.nextModel || e.noSplit || items.length < 2) throw e; const h = Math.ceil(items.length / 2); console.log(`no usable answer for ${items.length} items, splitting`); return [...await askSplit(items.slice(0, h)), ...await askSplit(items.slice(h))]; } };
     for (;;) { try { ans = await askSplit(part); break; } catch (e) { if (!e.nextModel || !list.length) throw e; console.log(`${model} refused (${e.message.slice(0, 60)}…), trying ${list[0]}`); model = list.shift(); } }
     if (i === 0) console.log(`Checking ${pk.items.length} ${LINKS ? 'link' : CARDS ? 'card' : 'question'} items of ${dir} with ${model}`);
-    for (const a of ans) if (a && a.id && part.some(x => x.id === a.id) && !all.some(x => x.id === a.id)) all.push(a);
+    // every checker whose answers are kept is noted, so a run that mixed checkers can't save them under one name
+    for (const a of ans) if (a && a.id && part.some(x => x.id === a.id) && !all.some(x => x.id === a.id)) { all.push(a); answered.add(nameFor(model)); }
     let miss = part.filter(x => !all.some(a => a.id === x.id));
-    for (let t = 0; miss.length && t < 2; t++) { console.log(`no answer for ${miss.length} item(s), asking again`); const more = await askSplit(miss); for (const a of more) if (a && a.id && miss.some(x => x.id === a.id) && !all.some(x => x.id === a.id)) all.push(a); miss = part.filter(x => !all.some(a => a.id === x.id)); }
+    for (let t = 0; miss.length && t < 2; t++) { console.log(`no answer for ${miss.length} item(s), asking again`); const more = await askSplit(miss); for (const a of more) if (a && a.id && miss.some(x => x.id === a.id) && !all.some(x => x.id === a.id)) { all.push(a); answered.add(nameFor(model)); } miss = part.filter(x => !all.some(a => a.id === x.id)); }
     if (miss.length) throw new Error('no answer for items ' + miss.map(m => m.id).join(', '));
     await new Promise(s => setTimeout(s, 4000));
   }
   const name = nameFor(model);
-  // answers are saved under one checker's name, so a run that fell back to another checker part way saves nothing
-  if (name !== firstName) { console.log(`✗ ${firstName} answered part of this run and ${name} the rest. Nothing was saved; run again with --model set to one checker.`); process.exit(1); }
+  // answers are saved under one checker's name, so a run where more than one checker's answers were kept saves nothing
+  // (a model that failed before giving any answer doesn't count)
+  if (answered.size > 1 || (answered.size && !answered.has(name))) { console.log(`✗ ${[...answered].join(' and ')} answered parts of this run. Nothing was saved; run again with --model set to one checker.`); process.exit(1); }
   if (SKIP[0] === '--changed-by' && SKIP[1] !== name) { console.log(`✗ the packet left out what ${SKIP[1]} had agreed, but ${name} answered. Nothing was saved; run again, or with --model set to the first checker.`); process.exit(1); }
   writeFileSync(anF, JSON.stringify(all));
   try { console.log(execFileSync(process.execPath, [cq, dir, '--packet', pkF, '--answers', anF, '--name', name, ...SKIP], { encoding: 'utf8' }).trim() + ` (model ${model})`); process.exit(0); }

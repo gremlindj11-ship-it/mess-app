@@ -121,7 +121,8 @@ if (PACKET && !ANSWERS) {
   // needs two (re-reading a settled link changes nothing: it is already failed or agreed by two)
   if (has('--open-only') && !openPool.length) { console.log('nothing to send: every link is settled'); process.exit(0); }
   const [lo, hi] = (opt('--slice') || `1-${openPool.length}`).split('-').map(Number), part = openPool.slice(lo - 1, hi || lo);
-  if (has('--open-only') && part.length === 1 && openPool.length === 1) { const other = typed.find(k => k !== part[0]); if (other) part.push(other); }
+  // the extra link is only there to make the packet: its answers are never saved (packet.padding), so its verdicts stay as they are
+  const padding = []; if (has('--open-only') && part.length === 1 && openPool.length === 1) { const other = typed.find(k => k !== part[0]); if (other) { part.push(other); padding.push(other.id); } }
   if (part.length < 2) { console.log('✗ fewer than 2 links in that slice'); process.exit(1); }
   // co-occurrence: two other conditions named side by side in one row (a list of risk factors or causes of a third), one said to cause the other
   const byRow = {}; for (const l of LOG) (byRow[l.folder + '|' + l.row] ||= []).push(l);
@@ -133,7 +134,7 @@ if (PACKET && !ANSWERS) {
   const plants = pick.map((k, i) => { const [t, fault] = plantOf(k, i, pool); const x = typeof t === 'string' ? it(t, k.quote, k.source, 'p' + fault) : it(t.text, t.quote, t.source, 'p' + fault); x.fault = fault; return x; });
   const controls = pick.slice(0, Math.max(2, Math.ceil(n / 2))).map(k => it(k.statement, k.quote, k.source, 'c'));
   const items = [...reals, ...plants.map(({ fault, ...x }) => x), ...controls].sort((x, y) => sha('o' + x.id) < sha('o' + y.id) ? -1 : 1);
-  writeFileSync(PACKET, JSON.stringify({ instructions: PROMPT, answer_format: `A JSON array, one object per item: {"id": "...", ${CHECKS.map(c => `"${c}": "yes|no"`).join(', ')}, "verdict": "agreed" or "failed", "notes": "one sentence, specific to this item, saying why"}`, slice: `${lo}-${hi || lo}`, real: map, planted: plants.map(p => [p.id, p.fault]), controls: controls.map(c => c.id), items }, null, 1));
+  writeFileSync(PACKET, JSON.stringify({ padding, instructions: PROMPT, answer_format: `A JSON array, one object per item: {"id": "...", ${CHECKS.map(c => `"${c}": "yes|no"`).join(', ')}, "verdict": "agreed" or "failed", "notes": "one sentence, specific to this item, saying why"}`, slice: `${lo}-${hi || lo}`, real: map, planted: plants.map(p => [p.id, p.fault]), controls: controls.map(c => c.id), items }, null, 1));
   console.log(`✓ ${PACKET}: ${items.length} items to check (${part.length} links as ${reals.length} wordings, ${plants.length} planted faults, ${controls.length} controls, not marked)`); process.exit(0);
 }
 if (PACKET && ANSWERS) {
@@ -145,11 +146,12 @@ if (PACKET && ANSWERS) {
   const failedC = pk.controls.filter(id => !ok(by[id])); if (failedC.length) { console.log(`✗ ${NAME} failed ${failedC.length} of ${pk.controls.length} controls (correct statements), so this check can't be trusted. Nothing was saved.`); failedC.forEach(id => console.log('  control: ' + String(by[id].notes).slice(0, 200))); process.exit(1); }
   const byId = Object.fromEntries(typed.map(k => [k.id, k])), out = `linkcheck.${NAME}.csv`, f = join(DIR, out), keep = new Map(existsSync(f) ? objs(f).map(r => [r.id + '|' + r.side, r]) : []);
   const bad = [];
-  for (const [itemId, [linkId, side]] of Object.entries(pk.real)) { const k = byId[linkId]; if (!k) { console.log('✗ the links have changed since this packet was made. Nothing was saved.'); process.exit(1); }
+  const pad = new Set(pk.padding || []), saving = Object.entries(pk.real).filter(([, [linkId]]) => !pad.has(linkId));
+  for (const [itemId, [linkId, side]] of saving) { const k = byId[linkId]; if (!k) { console.log('✗ the links have changed since this packet was made. Nothing was saved.'); process.exit(1); }
     const a = by[itemId]; keep.set(k.id + '|' + side, { id: k.id, side, stamp: k.stamp, verdict: ok(a) ? 'agreed' : 'failed', ...Object.fromEntries(CHECKS.map(c => [c, String(a[c] || '').toLowerCase().trim()])), notes: String(a.notes || '').replace(/\s+/g, ' ').trim() });
     if (!ok(a)) bad.push(`${k.id} ${side}: ${String(a.notes || '').slice(0, 200)}`); }
   write(out, ['id', 'side', 'stamp', 'verdict', ...CHECKS, 'notes'], [...keep.values()].sort((x, y) => (x.id + x.side).localeCompare(y.id + y.side)));
-  console.log(`✓ content/open/${out}: ${Object.keys(pk.real).length - bad.length} wordings agreed, ${bad.length} failed (checked by ${NAME}; caught ${pk.planted.length} of ${pk.planted.length} planted faults, passed ${pk.controls.length} of ${pk.controls.length} controls; slice ${pk.slice})`); bad.forEach(b => console.log('  failed ' + b)); process.exit(0);
+  console.log(`✓ content/open/${out}: ${saving.length - bad.length} wordings agreed, ${bad.length} failed (checked by ${NAME}; caught ${pk.planted.length} of ${pk.planted.length} planted faults, passed ${pk.controls.length} of ${pk.controls.length} controls; slice ${pk.slice})`); bad.forEach(b => console.log('  failed ' + b)); process.exit(0);
 }
 
 // ---- L4: the log, every link with its status ----
