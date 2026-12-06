@@ -23,9 +23,9 @@ Every alternative diagnostic criterion and emergency branch remains in its state
 
 ## New rows written by Claude (BUILD chat, 6 Dec 2026)
 
-Rows rewritten by Claude (new rows, see below): 24-43
+Rows rewritten by Claude (new rows, see below): 24-49
 
-Claude wrote rows 24 to 43, so Claude cannot check them; Gemini and Qwen check them through the "Gemini fact check" Action. Earlier rows are unchanged. Sources were read only through `find-open.mjs show` on saved copies:
+Claude wrote rows 24 to 49, so Claude cannot check them; Gemini and Qwen check them through the "Gemini fact check" Action. Earlier rows are unchanged. Sources were read only through `find-open.mjs show` on saved copies:
 
 | Short name | Source | Licence |
 |---|---|---|
@@ -34,9 +34,16 @@ Claude wrote rows 24 to 43, so Claude cannot check them; Gemini and Qwen check t
 | E | Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article | CC-BY-3.0 |
 | P | NHS website: Pericarditis | OGL-UK-3.0 |
 | B | Acute Coronary Syndrome, Antiplatelet Therapy, and Bleeding: A Clinical Perspective | CC-BY-4.0 |
+| Y | Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention (Yuan et al. 2025, pmc12787086) | CC-BY-4.0 |
+| G | Cardiac biomarkers of acute coronary syndrome: from history to high-sensitivity cardiac troponin (Garg et al. 2017, pmc5329082) | CC-BY-4.0 |
+| O | Acute Coronary Syndrome in the Older Patient (García-Blas et al. 2021, pmc8467899) | CC-BY-4.0 |
 
 After review on #257 (same day): row 38 no longer uses E's pericarditis ECG sentence, which calls PR-segment depression rare while E elsewhere calls it the most widely presented feature; row 38 now comes from P instead. Rows 27 and 34 now carry the 999 advice from the same NHS page next to the 111 advice, so the 111 advice never reads as the answer for emergency symptoms.
 
 What was left out on purpose: E has several garbled sentences (the reperfusion timing sentence, the Q wave and T wave tables) and a simple convex-versus-concave rule for telling MI from pericarditis; none of these were used. No drug regimen, dose or treatment timing was taken from E or B; from B only its opening sentences (dual antiplatelet therapy is the cornerstone, and it raises bleeding risk). The NHS angina 111 advice is kept as NHS urgent advice and is not relabelled as unstable angina, because no saved source defines unstable angina.
 
-Still uncovered: the meaning and spectrum of acute coronary syndrome, a definition of unstable angina, electrical and mechanical effects of injured myocardium, formal risk assessment, and recognition and access to care where resources are short (item 38). These need new open sources, which this container cannot search (Europe PMC is blocked).
+Rows 44 to 49 (6 Dec, after Y, G and O were saved by the save-sources Action; licences read from each article): the spectrum from unstable angina to STEMI (Y), risk stratification and the GRACE score (Y), free-wall rupture, AV block and arrhythmias after inferior MI with PR depression (E), why troponin rises in shock, myocarditis, pulmonary embolus and Tako-tsubo as well as MI (G), rapid rule-in and rule-out (G), and not denying an invasive strategy to older patients with NSTEMI (O). Left out on purpose: Y's 2025 trial results, timing windows and LDL targets (specialist detail, and the numbers would be held), its cardiogenic-shock device sentences, and its inequity sentence (b64), which is about race and income in high-income systems, not care where resources are short.
+
+Still uncovered after rows 44 to 49: a definition of unstable angina (Y only names it as part of the spectrum), the electrical and mechanical effects of injured myocardium in general, and recognition and access to care where resources are limited.
+
+Earlier note. Still uncovered: the meaning and spectrum of acute coronary syndrome, a definition of unstable angina, electrical and mechanical effects of injured myocardium, formal risk assessment, and recognition and access to care where resources are short (item 38). These need new open sources, which this container cannot search (Europe PMC is blocked).

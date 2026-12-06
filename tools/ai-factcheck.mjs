@@ -168,7 +168,7 @@ if (HAND) {
   if (CHANGED) { for (const w of allWant) if ((prev.get(w.summary) || {}).verdict === 'confirmed') want.splice(want.indexOf(w), 1); if (!want.length) { console.log(`✓ ${dir}: ${NAME} has confirmed every summary as it stands`); process.exit(0); }
     // A few short versions it has already confirmed go back in as controls, so there is always something to plant a fault in.
     want.push(...allWant.filter(w => !want.includes(w) && /^short/.test(w.kind) && /\d/.test(w.summary)).slice(0, 8)); }
-  if (!STORY) { const own = new Set(); for (const m of rec.matchAll(/rows rewritten by (claude|codex|gpt|gemini)[^\n]*\n?[^\n#]*/gi)) if (fam(m[1].toLowerCase()) === fam(NAME)) for (const r of m[0].replace(/rows rewritten by \w+/i, '').matchAll(/(\d+)(?:\s*(?:-|–|to)\s*(\d+))?/g)) for (let n = +r[1]; n <= +(r[2] || r[1]); n++) own.add(n);
+  if (!STORY) { const own = new Set(); for (const m of rec.matchAll(/rows rewritten by (claude|codex|gpt|gemini)[^\n]*(?:\n(?!\s*rows rewritten by)[^\n#]*)?/gi)) if (fam(m[1].toLowerCase()) === fam(NAME)) for (const r of m[0].replace(/rows rewritten by \w+/i, '').matchAll(/(\d+)(?:\s*(?:-|–|to)\s*(\d+))?/g)) for (let n = +r[1]; n <= +(r[2] || r[1]); n++) own.add(n);
     for (const x of want.filter(x => own.has(x.row))) want.splice(want.indexOf(x), 1); }
   const real = new Map(want.map(w => [w[K], w])), body = (w) => STORY ? { kind: w.kind, summary: w.summary, claims: w.claims } : { claim: w.claim, guideline_quote: w.guideline_quote };
   if (!ANSWERS) {

@@ -19,7 +19,7 @@ const stale = [];
 // extraction-record.md ("Writer: ...") for every row, and a "Rows rewritten by <model>: 24-43" line for those rows. Codex and GPT are one writer.
 const fam = (n) => /codex|gpt|openai/i.test(n) ? 'gpt' : String(n).toLowerCase(), rec = existsSync(join(dir, 'extraction-record.md')) ? readFileSync(join(dir, 'extraction-record.md'), 'utf8') : '';
 const mainWriter = fam((rec.match(/writer[^\n]{0,20}?(claude|codex|gpt|gemini|copilot)/i) || [])[1] || ''), rewrote = [];
-for (const m of rec.matchAll(/rows rewritten by (claude|codex|gpt|gemini)[^\n]*\n?[^\n#]*/gi)) for (const r of m[0].replace(/rows rewritten by \w+/i, '').matchAll(/(\d+)(?:\s*(?:-|–|to)\s*(\d+))?/g)) rewrote.push([fam(m[1]), +r[1], +(r[2] || r[1])]);
+for (const m of rec.matchAll(/rows rewritten by (claude|codex|gpt|gemini)[^\n]*(?:\n(?!\s*rows rewritten by)[^\n#]*)?/gi)) for (const r of m[0].replace(/rows rewritten by \w+/i, '').matchAll(/(\d+)(?:\s*(?:-|–|to)\s*(\d+))?/g)) rewrote.push([fam(m[1]), +r[1], +(r[2] || r[1])]);
 const wroteIt = (model, row) => { const f = fam(model); return (mainWriter && f === mainWriter) || rewrote.some(([w, lo, hi]) => w === f && row >= lo && row <= hi); };
 const own = [];
 const held = new Set(existsSync(join(dir, 'numbers.csv')) ? objs(join(dir, 'numbers.csv')).filter(r => r.result === 'held').map(r => r.row) : []);
