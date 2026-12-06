@@ -1,0 +1,282 @@
+{
+ "topic": "Atrial fibrillation",
+ "writer": "claude",
+ "written": "2026-12-02",
+ "questions": [
+  {
+   "id": "af-call-999",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to call 999",
+   "stem": "A woman with atrial fibrillation has a fast, irregular heartbeat right now. Her face has drooped on one side and her speech is slurred.",
+   "task": "What should happen now?",
+   "options": [
+    {
+     "t": "Call 999 for an ambulance",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Drive herself to A&E straight away",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "The NHS advice is to call 999 and not to drive yourself to A&E."
+    },
+    {
+     "t": "Rest and wait for her next specialist appointment",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "A fast or irregular heartbeat with one-sided weakness or difficulty speaking needs a 999 call now."
+    }
+   ],
+   "idea": "A fast or irregular heartbeat with chest pain, breathlessness, fainting, one-sided weakness, sight loss, confusion or difficulty speaking needs a 999 call; do not drive yourself to A&E."
+  },
+  {
+   "id": "af-why-anticoagulant",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why it matters",
+   "stem": "A man with paroxysmal atrial fibrillation asks why he is being offered an anticoagulant when his episodes come and go.",
+   "task": "Which explanation is most accurate?",
+   "options": [
+    {
+     "t": "AF raises the risk of clots and stroke, whatever its pattern",
+     "role": "key",
+     "rows": [
+      20,
+      8
+     ]
+    },
+    {
+     "t": "Anticoagulants are given to slow and steady the heart rate",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Medicines such as beta blockers control rate and rhythm; anticoagulants lower the risk of blood clots or stroke."
+    },
+    {
+     "t": "Stroke risk rises only once AF becomes permanent",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "AF increases thromboembolic risk, including ischaemic stroke, regardless of its temporal pattern."
+    }
+   ],
+   "idea": "AF significantly increases the risk of clots and ischaemic stroke whatever its pattern: untreated, stroke risk is five-fold, and one in five strokes is linked to AF."
+  },
+  {
+   "id": "af-which-pattern",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows",
+   "stem": "A woman has episodes of a racing, fluttering heartbeat that start and stop on their own without any treatment.",
+   "task": "Which pattern of atrial fibrillation does this describe?",
+   "options": [
+    {
+     "t": "Paroxysmal atrial fibrillation",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Persistent atrial fibrillation",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "In persistent AF, symptoms stop after treatment."
+    },
+    {
+     "t": "Permanent atrial fibrillation",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "In permanent AF, symptoms may be present all the time."
+    }
+   ],
+   "idea": "Paroxysmal AF starts and stops on its own; persistent AF stops after treatment; permanent AF may give symptoms all the time."
+  },
+  {
+   "id": "af-no-symptoms",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows",
+   "stem": "At a routine check-up, a man is found to have an irregular pulse. He feels completely well and has noticed no palpitations.",
+   "task": "How should his lack of symptoms be read?",
+   "options": [
+    {
+     "t": "AF can cause no symptoms, so AF is still possible",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Having no symptoms makes AF unlikely here",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "AF sometimes causes no symptoms and is found at a routine check-up or tests for something else."
+    },
+    {
+     "t": "Symptoms track the rhythm closely, so it is harmless",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "In intermittent AF, symptoms and heart rhythm correlate poorly."
+    }
+   ],
+   "idea": "AF sometimes causes no symptoms and is found at a routine check or during tests for something else; symptoms and rhythm correlate poorly."
+  },
+  {
+   "id": "af-gp-next",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A GP feels an irregular pulse in a woman with palpitations and thinks she could have atrial fibrillation.",
+   "task": "What should the GP do?",
+   "options": [
+    {
+     "t": "Refer her to a heart specialist",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Book her for ablation straight away",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Ablation is one treatment option for AF, not the first step when AF is only suspected."
+    },
+    {
+     "t": "Arrange electrical cardioversion today",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Cardioversion resets the rhythm and is a treatment option, not the first step when AF is suspected."
+    }
+   ],
+   "idea": "If a GP thinks a person could have AF, they refer them to a heart specialist, who asks about symptoms, checks the heart rate and arranges tests such as an ECG."
+  },
+  {
+   "id": "af-treat-the-cause",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Why it happens",
+   "stem": "A woman develops atrial fibrillation, and tests show an overactive thyroid that is driving it.",
+   "task": "What can improve her AF symptoms?",
+   "options": [
+    {
+     "t": "Treating the condition behind it",
+     "role": "key",
+     "rows": [
+      10,
+      13
+     ]
+    },
+    {
+     "t": "Ablation as the first treatment",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "Ablation is a treatment option for AF, but when another condition causes AF, treating that condition can improve symptoms."
+    },
+    {
+     "t": "Stopping all physical activity",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "People with AF should be able to continue most usual activities, including exercise."
+    }
+   ],
+   "idea": "AF can be caused by another condition, such as an overactive thyroid, or a medicine; treating the condition or stopping the medicine can improve symptoms."
+  },
+  {
+   "id": "af-exercise-advice",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A keen amateur runner with atrial fibrillation asks whether he can keep exercising.",
+   "task": "What is the best advice?",
+   "options": [
+    {
+     "t": "Keep up most activity, avoid intense exercise and rest during symptoms",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Give up all exercise, as any activity can bring on AF",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "People with AF should be able to continue most usual activities, including exercise."
+    },
+    {
+     "t": "Keep training hard, and push on through any palpitations",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Intense exercise should be avoided, and people should try not to exercise while having AF symptoms."
+    }
+   ],
+   "idea": "People with AF can usually continue most activities, including exercise, but should avoid intense exercise and not exercise while having symptoms; check with their doctor if unsure."
+  },
+  {
+   "id": "af-which-treatment-rate",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A man with atrial fibrillation has a fast heart rate that needs bringing under control with a daily medicine.",
+   "task": "Which treatment is used for this?",
+   "options": [
+    {
+     "t": "A beta blocker",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "An anticoagulant",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Anticoagulants lower the risk of blood clots or stroke; they do not control the heart rate."
+    },
+    {
+     "t": "Electrical cardioversion",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Cardioversion resets the heart rhythm electrically; it is not a daily medicine."
+    }
+   ],
+   "idea": "In AF, medicines such as beta blockers control the rate and rhythm, and anticoagulants lower the risk of clots and stroke."
+  }
+ ]
+}

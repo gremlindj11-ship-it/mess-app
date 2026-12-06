@@ -43,7 +43,14 @@ try {
     if (!/\[NHS\]$/.test(S.steps[0].pts[0])) errs.push('a point is not tagged with its source\'s short name: ' + S.steps[0].pts[0]);
     if (!S.sources || S.sources.length !== 1 || !/Open Government Licence/.test(S.sources[0].t) || S.sources[0].url !== SRC[1]) errs.push('the source and its credit line are missing: ' + JSON.stringify(S.sources));
     if (!/not been checked against a clinical guideline/.test(S.status) || /against the guideline text/.test(S.status)) errs.push('the status line does not say what it was checked against: ' + S.status);
-    if (!S.gaps || S.gaps[0].t !== 'Stages' || !S.predict || S.predict.a !== 1) errs.push('gaps or the guess-first question did not reach the story'); }
+    if (!S.gaps || S.gaps[0].t !== 'Stages' || !S.predict || S.predict.a !== 1) errs.push('gaps or the guess-first question did not reach the story');
+    // Each step carries the rows it rests on (so the app joins it to cards and questions), and the guess-first question its rows.
+    if (JSON.stringify(S.steps.map(x => x.rows)) !== '[[2],[3],[4]]' || !Array.isArray(S.predict.rows) || !S.predict.rows.length) errs.push('steps or the guess-first question lost their rows: ' + JSON.stringify(S.steps.map(x => x.rows)) + ' ' + JSON.stringify(S.predict.rows)); }
+  // A step may carry a section tag from a fixed list; anything else is refused.
+  r = run({ ...good(), steps: [{ ...good().steps[0], section: 'Presentation' }, ...good().steps.slice(1)] }, ['--draft']);
+  if (r.status !== 0 || !/section: 'Presentation'/.test(readFileSync(out, 'utf8'))) errs.push('a section tag did not reach the story: ' + r.stdout);
+  r = run({ ...good(), steps: [{ ...good().steps[0], section: 'Treatment' }, ...good().steps.slice(1)] }, ['--check']);
+  if (!/"section" must be one of/.test(r.stdout)) errs.push('a section tag outside the list was accepted');
   r = run({ ...good(), steps: [{ h: 'What counts', pts: [{ row: 5 }] }, ...good().steps.slice(1)] }, ['--check']);
   if (!/row 5 is not agreed/.test(r.stdout)) errs.push('a statement reworded after its check was allowed in: ' + r.stdout);
   r = run((({ gaps, ...s }) => s)(good()), ['--check']); if (!/"gaps" must list/.test(r.stdout)) errs.push('an open story without "gaps" was accepted');
