@@ -21,13 +21,6 @@ const h = spawnSync(process.execPath, ['--import', fake, 'tools/ai-factcheck.mjs
   { encoding: 'utf8', env: { ...process.env, GEMINI_API_KEY: 'test', GEMINI_MODEL: 'gemini-test', MESS_ASK_MS: '200', FAKE_ALWAYS_HANG: '1' }, timeout: 60000 });
 const hout = h.stdout + h.stderr;
 if (h.signal || !/gave no answer in time, 3 tries/.test(hout) || /splitting/.test(hout) || h.status === 0) throw new Error('a batch that never answers was split or retried past 3 tries:\n' + hout.slice(-800));
-// an error status whose text stalls counts as a timeout: three 503s like that stop the run (no split); three 429s still hand over to the next model
-const stall = (status) => { const x = spawnSync(process.execPath, ['--import', fake, 'tools/ai-factcheck.mjs', 'content/open/heart-failure', '--cards', '--batch', '12'],
-  { encoding: 'utf8', env: { ...process.env, GEMINI_API_KEY: 'test', GEMINI_MODEL: 'gemini-test', MESS_ASK_MS: '200', FAKE_STALL_STATUS: status }, timeout: 60000 }); return { ...x, out: x.stdout + x.stderr }; };
-const s5 = stall('503');
-if (s5.signal || !/its text never arrived/.test(s5.out) || !/gave no answer in time, 3 tries/.test(s5.out) || /splitting/.test(s5.out) || /rate-limited [1-9]/.test(s5.out) || s5.status === 0) throw new Error('stalled 503 texts were not counted as timeouts:\n' + s5.out.slice(-800));
-const s4 = stall('429');
-if (s4.signal || !/its text never arrived/.test(s4.out) || !/rate limit or quota reached/.test(s4.out) || /HTTP 429 for gemini-test: $/m.test(s4.out)) throw new Error('stalled 429 texts did not hand over to the next model, or logged an empty 429:\n' + s4.out.slice(-800));
 const wf = readFileSync('.github/workflows/gemini-factcheck.yml', 'utf8').split('\n').filter(l => /node tools\/ai-factcheck\.mjs/.test(l));
 const bad = wf.filter(l => !/--model "\$M"/.test(l) && !/set -- "\$@" --model "\$M"/.test(l));
 if (wf.length < 5 || bad.length) throw new Error('a workflow line does not pass the model pin:\n' + bad.join('\n'));

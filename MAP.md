@@ -34,7 +34,7 @@ Start here instead of searching the repo. One line per folder or file: what it i
   - ⚠ Vendor files, never open: `mermaid.min.js`, `sql-asm.js`, `pdf*.js`, `jszip.min.js`, `fzstd.js`, `rough.js`, `ts-fsrs.js`.
 
 ## The website (repo root)
-- `index.html` the home page, `help.html` Help, `site.css`, `site.js`, `site-visits.js` (visit counting, website only). Fonts for the site and the app are self-hosted in `app/fonts/`. The home page's try-it box and hub demo were removed on 27 Nov 2026 (they told the old COPD story); bring a demo back only from agreed open statements.
+- `index.html` the home page (direction B, 6 Dec 2026: no clinical content, no screenshots; `tests/front-page.test.js` holds its rules), `help.html` Help, `site.css`, `site-visits.js` (visit counting, website only). Fonts for the site and the app are self-hosted in `app/fonts/`. The home page's try-it box and hub demo were removed on 27 Nov 2026 (they told the old COPD story); bring a demo back only from agreed open statements.
 - `_headers`, `wrangler.jsonc`: Cloudflare settings.
 - `worker/index.js`: the site's only server code. `POST /api/contact` emails a message from the form to Sofia (the `CONTACT` email sender in `wrangler.jsonc`; the destination is the `CONTACT_TO` Secret in the Cloudflare dashboard). Every other request goes to the files. Kept off the public site by `.assetsignore`. Test: `tests/contact-form.test.js`.
 

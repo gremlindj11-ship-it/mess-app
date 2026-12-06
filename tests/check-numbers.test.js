@@ -27,5 +27,15 @@ const root = process.cwd(), tool = join(root, 'tools', 'check-numbers.mjs');
   // a stale file fails --check
   if (dirs.length) { const f = join(root, 'content', 'open', dirs[0], 'numbers.csv'), keep = readFileSync(f, 'utf8');
     try { writeFileSync(f, keep + 'x\n'); if (spawnSync(process.execPath, [tool, join('content', 'open', dirs[0]), '--check']).status === 0) throw new Error('--check passed a stale numbers.csv'); } finally { writeFileSync(f, keep); } }
+  // a sentence a reader names and accepts counts even when the script ranked none (BIHS says "BP", the row "blood pressure");
+  // a named sentence without the figure, or in the row's own source, never does
+  { const { checkTopic } = await import('file://' + tool), os = require('node:os'), fs = require('node:fs');
+    const tmp = join(fs.mkdtempSync(join(os.tmpdir(), 'nums-')), 'hypertension'), src = join(root, 'content', 'open', 'hypertension');
+    fs.mkdirSync(tmp); fs.copyFileSync(join(src, 'statements.csv'), join(tmp, 'statements.csv'));
+    const row2 = (review) => { writeFileSync(join(tmp, 'numbers-review.csv'), 'row,figure,where,verdict,why\n' + review); return checkTopic(tmp).out.find(o => o.row === 2); };
+    if (!/135\/85 \(bihs-2025-resistant b5\.s1\)/.test(row2('2,135/85,bihs-2025-resistant b5.s1,accepted,same\n').found)) throw new Error('an accepted, named sentence with the figure did not count');
+    if (/135\/85 \(/.test(row2('2,135/85,bihs-2025-resistant b5.s2,accepted,wrong sentence\n').found)) throw new Error('a named sentence without the figure counted');
+    if (/135\/85 \(bihs-2025-resistant b5\.s1\)/.test(row2('2,135/85,bihs-2025-resistant b5.s1,accepted,same\n2,135/85,bihs-2025-resistant b5.s1,rejected,no\n').found)) throw new Error('a sentence both accepted and rejected counted: a rejection must win');
+    if (/135\/85 \(/.test(row2('2,135/85,nhs-high-blood-pressure b43.s1,accepted,own source\n').found)) throw new Error("the row's own source counted as a second source"); }
   console.log(`Numbers check works: ${want.length} figure cases, ${dirs.length} numbers.csv files current`);
 })().catch(e => { console.error(e.message); process.exit(1); });

@@ -63,9 +63,10 @@ const ptHTML = (p, n, seen) => `<li>${storyText(ptT(p), n, seen)}${ptFull(p) ? `
 // and list every source with the credit its licence asks for. Mess's own stories only: a pack can't add links here.
 const httpsOk = (u) => typeof u === 'string' && /^https:\/\/[^\s"'<>]+$/.test(u);
 function storyGaps(n, s) {
-  if (!STORY[n] || !Array.isArray(s.gaps) || !s.gaps.length) return '';
+  if (!STORY[n] || !Array.isArray(s.gaps) || !s.gaps.length) return null;
   const gs = s.gaps.filter(g => g && g.t), linkOk = (u) => httpsOk(u) && !outSite(u), urls = [...new Set(gs.map(g => linkOk(g.url) ? g.url : ''))], one = urls.length === 1 && urls[0];
-  return `<div class="sgaps"><h3>Not covered by an open source yet</h3><p class="s m" style="margin:0 0 6px">Mess only writes from sources that allow it. Read these in the guidance your course uses${one ? `: <a class="rlink" href="${esc(one)}" target="_blank" rel="noopener">where to read them ↗</a>` : ''}.</p><ul>${gs.map(g => `<li>${esc(String(g.t))}${!one && linkOk(g.url) ? ` <a class="rlink" href="${esc(g.url)}" target="_blank" rel="noopener">Where to read it ↗</a>` : ''}</li>`).join('')}</ul></div>`;
+  if (!gs.length) return null;
+  return { n: gs.length, html: `<p class="s m" style="margin:0 0 6px">Mess only writes from sources that allow it. Read these in the guidance your course uses${one ? `: <a class="rlink" href="${esc(one)}" target="_blank" rel="noopener">where to read them ↗</a>` : ''}.</p><ul>${gs.map(g => `<li>${esc(String(g.t))}${!one && linkOk(g.url) ? ` <a class="rlink" href="${esc(g.url)}" target="_blank" rel="noopener">Where to read it ↗</a>` : ''}</li>`).join('')}</ul>` };
 }
 function storySources(n, s) {
   const own = !!STORY[n]; // a pack's story lists its labels too, but can't add credit lines or links here
@@ -79,13 +80,29 @@ function storySources(n, s) {
   const credits = own && Array.isArray(s.sources) ? s.sources.filter(x => x && x.t) : [];
   // A story without credit lines (written before open sources) lists each source once, by its label without the paragraph number.
   const names = credits.length ? [] : [...new Set(rows.map(r => r[2].split(/;\s*/)).flat().map(l => l.replace(/\s+\d+(\.\d+)+.*$/, '').trim()).filter(Boolean))];
-  if (!credits.length && !names.length) return '';
+  if (!credits.length && !names.length) return null;
   let last = null;
-  return `<details class="dd ddinline ssources"><summary class="tlink s">Sources (${credits.length || names.length}) ▾</summary>
-    <ul class="s">${credits.map(x => `<li>${esc(String(x.t))}${httpsOk(x.url) && !outSite(x.url) ? ` <a class="rlink" href="${esc(x.url)}" target="_blank" rel="noopener">Open ↗</a>` : ''}</li>`).join('')}${names.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-    ${rows.length ? `<details class="dd ddinline strace"><summary class="tlink s">Which source each point comes from (${rows.length}) ▾</summary><dl class="s">${rows.map(r => `${r[0] !== last ? `<dt>${esc(last = r[0])}</dt>` : ''}<dd>${esc(r[1])} <span class="ssrc">${esc(r[2])}</span></dd>`).join('')}</dl></details>` : ''}
-  </details>`;
+  return { n: credits.length || names.length, own: own && credits.length > 0, html: `<ul class="s">${credits.map(x => `<li>${esc(String(x.t))}${httpsOk(x.url) && !outSite(x.url) ? ` <a class="rlink" href="${esc(x.url)}" target="_blank" rel="noopener">Open ↗</a>` : ''}</li>`).join('')}${names.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+    ${rows.length ? `<details class="dd ddinline strace"><summary class="tlink s">Which source each point comes from (${rows.length}) ▾</summary><dl class="s">${rows.map(r => `${r[0] !== last ? `<dt>${esc(last = r[0])}</dt>` : ''}<dd>${esc(r[1])} <span class="ssrc">${esc(r[2])}</span></dd>`).join('')}</dl></details>` : ''}` };
 }
+// The end of a story: one quiet line of small links, each opening its own panel under the line (Sofia, 6 Dec: "things to
+// click on at the end… why a huge box"). Sources, how it was checked (Mess's open stories only) and what no open source
+// covered. One panel open at a time; it stays open when the page redraws (ui.sfoot).
+const STORY_CHECKED = 'Every point is checked against its source by two AI models. No doctor has checked it.';
+function storyFoot(n, s) {
+  const src = storySources(n, s), gaps = storyGaps(n, s), parts = [];
+  if (src) parts.push(['src', `Sources (${src.n})`, 'ssources', src.html]);
+  if (src && src.own) parts.push(['chk', 'How this was checked', 'schecked', `<p class="s" style="margin:0">${STORY_CHECKED}</p>`]);
+  if (gaps) parts.push(['gaps', `Not covered here (${gaps.n})`, 'sgaps', gaps.html]);
+  if (!parts.length) return '';
+  const on = ui.sfoot && ui.sfoot.n === n ? ui.sfoot.v : '';
+  return `<div class="sfoot"><p class="sfootrow">${parts.map(([v, t]) => `<button class="tlink s" data-a="sfoot" data-v="${v}" aria-expanded="${on === v}" aria-controls="sfp-${v}">${esc(t)} ▾</button>`).join('<span class="sfootdot" aria-hidden="true">·</span>')}</p>${parts.map(([v, t, c, h]) => `<div class="sfootp ${c}" id="sfp-${v}" role="region" aria-label="${esc(t)}"${on === v ? '' : ' hidden'}>${h}</div>`).join('')}</div>`;
+}
+act.sfoot = (v) => {
+  const n = ui.topic, open = !(ui.sfoot && ui.sfoot.n === n && ui.sfoot.v === v); ui.sfoot = open ? { n, v } : null;
+  document.querySelectorAll('.sfootrow [data-a="sfoot"]').forEach(b => b.setAttribute('aria-expanded', String(open && b.dataset.v === v)));
+  document.querySelectorAll('.sfootp').forEach(p => { p.hidden = !(open && p.id === 'sfp-' + v); });
+};
 function storyHTML(t) {
   const n = t.name, s = storyGet(n), seen = new Set(), steps = (s.steps || []).filter(x => x && x.h && Array.isArray(x.pts)).map(x => ({ ...x, pts: x.pts.filter(ptT), more: (x.more || []).filter(ptT) }));
   const testAt = (t.kind === 'd' ? TEACH_D : TEACH_C).findIndex(x => x[0] === 'Test me');
@@ -93,9 +110,8 @@ function storyHTML(t) {
     ${predTop(n, s)}<p class="sidea">${storyText(s.idea || '', n, seen)}</p>${steps.some(st => [...st.pts, ...(st.more || [])].some(ptWhy)) ? `<p class="s" style="margin:-6px 0 14px"><button class="tlink" data-a="whytoggle" aria-pressed="${whyOn()}">${whyOn() ? 'Hide why each point matters' : 'Show why each point matters'}</button></p>` : ''}
     ${storyBack(n, steps)}<ol class="ssteps">${steps.map((st, k) => `${k && st.bridge ? `<li class="sbridge" aria-hidden="true"><span>↓</span> ${esc(st.bridge)}</li>` : k ? '<li class="sbridge" aria-hidden="true"><span>↓</span></li>' : ''}<li class="sstep${fixHere(n, k) ? ' sfix' : ''}" id="sstep${k}">${fixHere(n, k) ? fixNoteHTML(n, k) : fixPast(n, k)}<h2><span class="snum">${k + 1}</span>${esc(st.h)}</h2><ul class="nlist">${st.pts.map(p => ptHTML(p, n, seen)).join('')}</ul>${storyFlow(st.flow, n, seen)}${storyTable(st.table, n, seen)}${predReveal(n, s, k)}${(st.more || []).length ? `<details class="dd ddinline smore"><summary class="tlink s">Go deeper ▾</summary><ul class="nlist">${st.more.map(p => ptHTML(p, n, seen)).join('')}</ul></details>` : ''}${typeof stepItemsHTML === 'function' ? stepItemsHTML(n, k) : ''}</li>`).join('')}</ol>
     ${(s.remember || []).length ? `<div class="sremember"><h3>If you remember nothing else</h3><ol>${s.remember.map(r => `<li>${storyText(r, n, seen)}</li>`).join('')}</ol></div>` : ''}
-    ${storyGaps(n, s)}
     <div class="row" style="margin-top:18px">${testAt >= 0 ? `<button class="btn" data-a="tteach" data-v="${testAt}">✦ Test me${aiReady() ? '' : ' ↗'}</button>` : ''}<button class="btn" data-a="tview">Reference headings</button></div>
-    <p class="s m" style="margin:14px 0 0">${esc(s.status || '')}</p>${storySources(n, s)}${topicChat(n)}
+    ${s.status ? `<p class="s m" style="margin:14px 0 0">${esc(s.status)}</p>` : ''}${storyFoot(n, s)}${topicChat(n)}
   </div>`;
 }
 // Opened again partway through: one link to where you were (each story keeps its own place, db.storyAt).
@@ -103,7 +119,7 @@ function storyBack(n, steps) {
   const at = db.storyAt && typeof db.storyAt === 'object' ? db.storyAt[n] : 0, k = Number.isInteger(at) ? at : 0; if (k < 1 || k >= steps.length) return '';
   return `<p class="storyback"><button class="tlink" data-a="storyjump" data-v="${k}">Carry on from step ${k + 1}: ${esc(steps[k].h)} ↓</button></p>`;
 }
-act.storyjump = (v) => { const el = document.getElementById('sstep' + (+v)); if (el) { el.scrollIntoView({ block: 'start' }); try { el.querySelector('h2').setAttribute('tabindex', '-1'); el.querySelector('h2').focus({ preventScroll: true }); } catch (e) { } } };
+act.storyjump = (v) => { ui.noPlace = null; const el = document.getElementById('sstep' + (+v)); if (el) { el.scrollIntoView({ block: 'start' }); try { el.querySelector('h2').setAttribute('tabindex', '-1'); el.querySelector('h2').focus({ preventScroll: true }); } catch (e) { } } };
 // Swap the topic page's reading area for the story; the side column (drugs, links, cards, questions) stays.
 { const base = topicPage; topicPage = function (t) {
   const html = base(t); if (!t || ui.tfedit === t.name || !storyHas(t.name)) return html;

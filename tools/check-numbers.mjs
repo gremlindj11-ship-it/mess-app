@@ -108,7 +108,14 @@ export function checkTopic(dir) {
     for (const f of figs) {
       // the best sentence: most content words shared with the statement (at least two), unless a reader rejected it
       let where = '', best = 1;
-      for (const id of pool.filter(id => id !== r.source_id)) for (const b of doc(id).blocks || []) (b.s || []).forEach((s, k) => {
+      // a sentence a reader found and accepted counts even when the script ranked another higher (or none: a source may say
+      // "BP" where the statement says "blood pressure"), as long as it is in the pool, not the row's own source, has the figure and
+      // no reader rejected that same sentence (a rejection always wins)
+      const named = review.find(v => v.verdict === 'accepted' && v.row === String(i + 2) && v.figure === f.raw && !rejected.has(`${v.row}|${v.figure}|${v.where}`) && (() => {
+        const [id, at] = String(v.where).split(' '), m = /^(b\d+)\.s(\d+)$/.exec(at || ''), d = id !== r.source_id && pool.includes(id) && doc(id);
+        const b = m && d && (d.blocks || []).find(x => x.at === m[1]); return !!(b && inSentence(f, (b.s || [])[Number(m[2]) - 1] || '')); })());
+      if (named) { where = named.where; best = Infinity; }
+      if (!named) for (const id of pool.filter(id => id !== r.source_id)) for (const b of doc(id).blocks || []) (b.s || []).forEach((s, k) => {
         if (!inSentence(f, s)) return; const at = `${id} ${b.at}.s${k + 1}`; if (rejected.has(`${i + 2}|${f.raw}|${at}`)) return;
         // shared content words come from the sentence itself (a section heading would let unrelated sentences under it count)
         const n = [...tokens(s, skip)].filter(w => words.has(w)).length; if (n > best) { best = n; where = at; } });

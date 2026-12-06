@@ -20,3 +20,21 @@ The saved material selected here covers the heart-attack component and the disti
 Every alternative diagnostic criterion and emergency branch remains in its statement. The waiting-for-help advice retains the aspirin-allergy restriction, the chair alternative, the angina/available-spray condition and the combined unresponsive-and-not-breathing CPR trigger. Quote text is copied by script; this technical validation is not clinical fact checking.
 
 2026-11-27 — Added Elsewhere in the world items 37–38 before source reading. The queue table lists no source for this topic, so no source was read and no statement was added; both new items remain wholly uncovered. Existing statements and row numbers are unchanged.
+
+## New rows written by Claude (BUILD chat, 6 Dec 2026)
+
+Rows rewritten by Claude (new rows, see below): 24-43
+
+Claude wrote rows 24 to 43, so Claude cannot check them; Gemini and Qwen check them through the "Gemini fact check" Action. Earlier rows are unchanged. Sources were read only through `find-open.mjs show` on saved copies:
+
+| Short name | Source | Licence |
+|---|---|---|
+| A | NHS website: Angina | OGL-UK-3.0 |
+| C | NHS website: Overview - Coronary heart disease | OGL-UK-3.0 |
+| E | Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article | CC-BY-3.0 |
+| P | NHS website: Pericarditis | OGL-UK-3.0 |
+| B | Acute Coronary Syndrome, Antiplatelet Therapy, and Bleeding: A Clinical Perspective | CC-BY-4.0 |
+
+What was left out on purpose: E has several garbled sentences (the reperfusion timing sentence, the Q wave and T wave tables) and a simple convex-versus-concave rule for telling MI from pericarditis; none of these were used. No drug regimen, dose or treatment timing was taken from E or B; from B only its opening sentences (dual antiplatelet therapy is the cornerstone, and it raises bleeding risk). The NHS angina 111 advice is kept as NHS urgent advice and is not relabelled as unstable angina, because no saved source defines unstable angina.
+
+Still uncovered: the meaning and spectrum of acute coronary syndrome, a definition of unstable angina, electrical and mechanical effects of injured myocardium, formal risk assessment, and recognition and access to care where resources are short (item 38). These need new open sources, which this container cannot search (Europe PMC is blocked).

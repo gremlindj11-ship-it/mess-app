@@ -21,6 +21,10 @@ try {
     if (r.status !== want) throw new Error(`marking with plant agreed=${ap}, control failed=${fc} exited ${r.status}: ${r.stdout}`);
   }
   if (!existsSync(saved) || readFileSync(saved, 'utf8').trim().split('\n').length !== 1 + Object.keys(pk.real).length) throw new Error('a good check did not save every wording');
+  // --open-only never lets the test run's own saved verdicts settle a link: the open packet is the same with or without them
+  const openReal = () => { const f = join(temp, 'o.json'), r = run('--packet', f, '--open-only'); if (/nothing to send/.test(r.stdout)) return 0; if (r.status !== 0) return -1; return Object.keys(JSON.parse(readFileSync(f, 'utf8')).real).length; };
+  const withTest = openReal(); rmSync(saved, { force: true }); const without = openReal();
+  if (withTest < 0 || withTest !== without) throw new Error(`the test run's verdicts changed which links are open (${withTest} with them, ${without} without)`);
   if (!/at least 3 planted|planted/.test(JSON.stringify(pk)) || pk.planted.length < 3 || pk.controls.length < 2) throw new Error('a packet needs at least 3 planted faults and 2 controls');
   console.log(`Link check works: ${pk.items.length} items, ${pk.planted.length} planted faults, ${pk.controls.length} controls`);
 } finally { rmSync(temp, { recursive: true, force: true }); rmSync(saved, { force: true }); }

@@ -106,6 +106,10 @@ function resumeNote() {
 // Each story keeps its own place too (db.storyAt), for the "Carry on from step N" link at the top of the story.
 document.addEventListener('scroll', () => {
   if (ui.page !== 'Topics' || SAMPLE || !ui.topic || !TOPICS.has(ui.topic)) return;
+  // Your topics → your own things is a jump the app made, not reading. On a phone that block sits under the whole story,
+  // so the place stays put until the student scrolls back up into the story (over half a screen); on a computer, until
+  // they scroll that far either way.
+  if (ui.noPlace) { const j = ui.noPlace, d = scrollY - j.y; if (j.n === ui.topic && (j.phone ? d > -innerHeight * 0.5 : Math.abs(d) < innerHeight * 0.5)) return; ui.noPlace = null; }
   if (ui.resumeHold) { if (scrollY < 5) return; ui.resumeHold = false; } // the jump to the top when a topic opens isn't reading
   const all = [...document.querySelectorAll('[id^="sstep"]')].map(el => [+el.id.slice(5), el]).filter(([n]) => !isNaN(n)); if (!all.length) return;
   let k = 0; all.forEach(([n, el]) => { if (el.getBoundingClientRect().top < innerHeight * 0.4) k = Math.max(k, n); });
@@ -217,3 +221,4 @@ function sampleCal(x) { const k = todayKey(), cal = (db.day || []).filter(d => d
   return `<div class="card tsec">${x}<h2>Your calendar</h2><p class="s m" style="margin:0 0 8px">Example: Google Calendar connected.</p><ul class="calist">${cal.map(d => `<li><span class="k cal"></span><b>${hhmm(d.start)}</b> ${esc(d.label)} <span class="m s">· Google Calendar</span></li>`).join('')}${mine.map(d => `<li><span class="k"></span><b>${hhmm(d.start)}</b> ${esc(d.label)} <span class="m s">· added by Alex</span></li>`).join('')}</ul><p class="s m" style="margin:8px 0 0">All day: Respiratory block, week 3.</p></div>`; }
 function sampleMail(x) { const m = [['Placement office', 'Teaching moved to 3pm today (chest X-rays)'], ['Dr Okafor', 'Your AF case write-up: two small comments'], ['Med school', 'Portfolio sign-off closes Friday']];
   return `<div class="card tsec">${x}<h2>Email <span class="mcount">3 unread</span></h2><p class="s m" style="margin:0 0 8px">Example: Gmail connected. Mess only reads, and nothing is kept.</p><ul class="calist">${m.map(([f, t]) => `<li><b>${esc(f)}</b><br><span class="m">${esc(t)}</span></li>`).join('')}</ul></div>`; }
+

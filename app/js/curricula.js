@@ -20,11 +20,11 @@ function curItemPage(cur, it) {
 }
 function curTopics(cur) {
   const q = (ui.tq || '').toLowerCase(), items = curItems(cur), areaNames = Object.keys(cur.areas), st = curStats(cur);
-  const area = ui.carea && (areaNames.includes(ui.carea) || ui.carea === 'Drugs' || ui.carea === PRACTICE_NAME) ? ui.carea : areaNames[0];
+  const area = ui.carea && (areaNames.includes(ui.carea) || ui.carea === 'Drugs') ? ui.carea : areaNames[0], picked = area === ui.carea;
   const btn = (it) => { const t = curTopicFor(it); return t ? `<button class="cbtn" data-a="topicopen" data-v="${esc(t)}">${esc(it.label)}${it.part && it.tops.length ? ' <span class="m s">· partly</span>' : it.tops.length > 1 ? ` <span class="m s">· ${it.tops.length} topics</span>` : ''}</button>` : `<button class="cbtn cunwritten" data-a="curopen" data-v="${esc(it.area + '\u0001' + it.label)}">${esc(it.label)} <span class="m s">· not written yet</span></button>`; };
   const list = area === 'Drugs' ? [...TOPICS.values()].filter(t => t.kind === 'd').sort((a, b) => a.name.localeCompare(b.name)).map(t => `<button data-a="topicopen" data-v="${esc(t.name)}">${esc(t.name)}</button>`).join('') : (cur.areas[area] || []).map(([label]) => items.find(x => x.area === area && x.label === label)).map(btn).join('');
   const found = q ? items.filter(it => it.label.toLowerCase().includes(q) && !curTopicFor(it)) : [];
-  return { area, areaNames, st, list, found };
+  return { area, areaNames, st, list, found, picked };
 }
 // Wrap the Topics page: same header, search and "Yours so far", but the areas and lists come from the curriculum.
 { const base = topics; topics = function () {
@@ -33,8 +33,11 @@ function curTopics(cur) {
   const html = base(), v = curTopics(cur), q = (ui.tq || '').trim();
   const cov = `<p class="s m ccov">${esc(cur.short)}: Mess covers <b>${v.st.done}</b> of ${v.st.all} conditions${v.st.part ? ' and partly covers ' + v.st.part : ''}. The rest are listed so you can learn them now and bring your own notes. <a href="${cur.source}" target="_blank" rel="noopener">Source ↗</a></p>`;
   if (q) { if (!v.found.length) return html; const extra = `<div class="row" style="gap:6px;margin-top:10px"><span class="s m">On the ${esc(cur.short)}, not written yet:</span>${v.found.slice(0, 12).map(it => `<button class="tag big cunwritten" data-a="curopen" data-v="${esc(it.area + '\u0001' + it.label)}">${esc(it.label)}</button>`).join('')}</div>`; const i = html.lastIndexOf('</div>'); return i > 0 ? html.slice(0, i) + extra + html.slice(i) : html + extra; }
-  const a = html.indexOf('<div class="tlearn">'); if (a < 0) return html;
-  return html.slice(0, a) + cov + (isPhone() ? `<label class="s m" for="careapick">Area</label><select class="f" id="careapick" data-careapick style="margin:4px 0 14px">${[...v.areaNames, 'Drugs', PRACTICE_NAME].map(x => `<option ${x === v.area ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select>` : '') + `<div class="tlearn">${isPhone() ? '' : `<nav class="trail" aria-label="Areas">${[...v.areaNames, 'Drugs', PRACTICE_NAME].map(x => `<button class="${x === v.area ? 'on' : ''}" data-a="careaset" data-v="${esc(x)}">${esc(x)}</button>`).join('')}</nav>`}<div class="tcontent"><h2 style="margin:0 0 10px">${esc(v.area)}</h2>${v.area === PRACTICE_NAME ? practiceList() : `<div class="tlist">${v.list}</div><p class="s m" style="margin:16px 0 0">${esc(cur.licence)}</p>`}</div></div>`;
+  // The base page's own area picker, list and Beyond conditions fold are swapped for the curriculum's. On a phone
+  // nothing is listed until an area is picked, so the page fits one screen.
+  const marks = ['<label class="s m" for="tareapick">', '<div class="tlearn">', '<details class="dd ddinline beyond"'].map(x => html.indexOf(x)).filter(x => x >= 0), a = Math.min(...marks); if (!marks.length) return html;
+  const phone = isPhone(), none = phone && !v.picked, names = [...v.areaNames, 'Drugs'];
+  return html.slice(0, a) + cov + (phone ? `<label class="s m" for="careapick">Area</label><select class="f" id="careapick" data-careapick style="margin:4px 0 14px">${none ? '<option value="" selected>Pick an area</option>' : ''}${names.map(x => `<option ${!none && x === v.area ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select>` : '') + (none ? '' : `<div class="tlearn">${phone ? '' : `<nav class="trail" aria-label="Areas">${names.map(x => `<button class="${x === v.area ? 'on' : ''}" data-a="careaset" data-v="${esc(x)}">${esc(x)}</button>`).join('')}</nav>`}<div class="tcontent"><h2 style="margin:0 0 10px">${esc(v.area)}</h2><div class="tlist">${v.list}</div><p class="s m" style="margin:16px 0 0">${esc(cur.licence)}</p></div></div>`) + beyondFold();
 }; }
 Object.assign(act, {
   careaset: (v) => { ui.carea = v; ui.citem = null; render(); },
@@ -44,7 +47,7 @@ Object.assign(act, {
   curmake: () => { const cur = curNow(), [a, l] = (ui.citem || '').split('\u0001'); if (!cur || !l) return; db.myTopics = db.myTopics || []; if (!TOPICS.has(l)) { db.myTopics.push({ name: l, kind: 'c', area: a, al: [], rel: [], drugs: [] }); syncMyTopics(db.myTopics); } save(); ui.citem = null; act.topicopen(l); toast('Added to your topics. Anything you write about ' + l + ' links here now.'); }
 });
 { const g = act.go; act.go = (v) => { ui.citem = null; return g(v); }; }
-document.addEventListener('change', (e) => { if (e.target && e.target.dataset && 'careapick' in e.target.dataset) act.careaset(e.target.value); });
+document.addEventListener('change', (e) => { const d = e.target && e.target.dataset; if (!d || !e.target.value) return; const id = e.target.id; if ('careapick' in d) act.careaset(e.target.value); else if ('tareapick' in d) act.tareaset(e.target.value); else return; const s = document.getElementById(id); if (s) s.focus({ preventScroll: true }); }); // the redraw made a new picker: keep the keyboard on it
 // Guidance follows the curriculum: Mess's AI prompts are written for UK students (NICE, BNF; the copy-and-paste
 // prompts and the in-app ones say "where UK guidance matters, name the guideline"). For a student on
 // another country's curriculum, they're rewritten on the way out to name that country and its own guidance.
