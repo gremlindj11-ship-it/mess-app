@@ -1,6 +1,6 @@
 # Independent fact check of a claims file by an AI model. Started by hand (Actions tab, or by Claude).
 # Writes factcheck.<model>.csv and consensus.csv to the chosen branch. It never edits claims and never merges.
-# Needs a repository secret: GEMINI_API_KEY for gemini, GROQ_API_KEY for groq, ANTHROPIC_API_KEY for claude (Settings → Secrets and variables → Actions).
+# Needs a repository secret: GEMINI_API_KEY for gemini, GROQ_API_KEY for groq, MISTRAL_KEY for mistral, ANTHROPIC_API_KEY for claude (Settings → Secrets and variables → Actions).
 name: Gemini fact check
 on:
   workflow_dispatch:
@@ -12,7 +12,7 @@ on:
         description: 'Rows to check, e.g. 67-107. Empty means all.'
         required: false
       provider:
-        description: 'gemini, groq or claude (claude never checks rows Claude wrote)'
+        description: 'gemini, groq, mistral (stand-in) or claude (claude never checks rows Claude wrote)'
         required: false
         default: gemini
       batch:
@@ -21,8 +21,11 @@ on:
       model:
         description: 'Optional: one exact model name, e.g. openai/gpt-oss-120b on groq. Empty lets the tool choose.'
         required: false
+      thinking:
+        description: 'Optional, Gemini only: thinking level (minimal, low, medium, high) for a test run. Empty keeps the model default.'
+        required: false
       what:
-        description: 'claims (default), story to check the story wording against its claims, or questions to check a folder''s questions'
+        description: 'claims (default), story to check the story wording against its claims, questions to check a folder''s questions, or cards to check its cards, or links to check content/open/links.csv (rows = a slice such as 1-24)'
         required: false
         default: claims
 permissions:
@@ -42,20 +45,25 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           BATCH: ${{ inputs.batch }}
           PROVIDER: ${{ inputs.provider }}
+          GEMINI_THINKING: ${{ inputs.thinking }}
           CONDITION: ${{ inputs.condition }}
           ROWS: ${{ inputs.rows }}
           WHAT: ${{ inputs.what }}
           MODEL: ${{ inputs.model }}
         run: |
           case "$CONDITION" in content/*) ;; *) echo "condition must start with content/"; exit 1;; esac
-          case "$PROVIDER" in groq) P=groq;; claude) P=claude;; *) P=gemini;; esac
+          case "$PROVIDER" in groq) P=groq;; mistral) P=mistral;; claude) P=claude;; *) P=gemini;; esac
           case "$BATCH" in ""|*[!0-9]*) B=12;; *) B=$BATCH;; esac
           case "$MODEL" in "") M="";; *[!A-Za-z0-9./_-]*) echo "model name has characters that are not allowed"; exit 1;; *) M="$MODEL";; esac
-          if [ "$WHAT" = "questions" ]; then if [ -n "$M" ]; then node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --questions --model "$M"; else node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --questions; fi; exit 0; fi
+          # --changed (questions, cards): only what this checker has not already agreed as it stands, quotes included (orders BUILD 8b); planted faults always go, as many as a full run
+          if [ "$WHAT" = "questions" ]; then if [ -n "$M" ]; then node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --questions --changed --model "$M"; else node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --questions --changed; fi; exit 0; fi
+          if [ "$WHAT" = "cards" ]; then if [ -n "$M" ]; then node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --cards --changed --model "$M"; else node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --cards --changed; fi; exit 0; fi
+          if [ "$WHAT" = "links" ]; then if [ -n "$ROWS" ]; then node tools/ai-factcheck.mjs content/open --provider "$P" --batch "$B" --links --slice "$ROWS"; else node tools/ai-factcheck.mjs content/open --provider "$P" --batch "$B" --links; fi; exit 0; fi
           if [ "$WHAT" = "story" ]; then if [ -n "$M" ]; then node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --story --model "$M"; else node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --story; fi; exit 0; fi
           if [ -n "$ROWS" ]; then node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --rows "$ROWS"; else node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B"; fi
           node tools/check-factcheck.mjs "$CONDITION"/factcheck.*.csv
@@ -69,6 +77,8 @@ jobs:
           git add "$CONDITION"/factcheck.*.csv "$CONDITION/consensus.csv" 2>/dev/null || true
           git add "$CONDITION"/storycheck.*.csv 2>/dev/null || true
           git add "$CONDITION"/qcheck.*.csv 2>/dev/null || true
+          git add "$CONDITION"/ccheck.*.csv 2>/dev/null || true
+          git add content/open/linkcheck.*.csv 2>/dev/null || true
           git commit -q -m "AI fact check: $CONDITION" || echo "nothing changed"
           git pull -q --rebase
           git push -q

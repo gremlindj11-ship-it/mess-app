@@ -15,6 +15,7 @@ const files = readdirSync(dir).filter(f => /^factcheck\.[a-z0-9-]+\.csv$/i.test(
 const claims = objs(join(dir, rowsFile(dir))), by = files.map(f => Object.fromEntries(objs(join(dir, f)).map(r => [r.row, r])));
 const out = [['row', 'status', 'checked_by', 'confirmed_by', 'disagreement'].join(',')], unresolved = [];
 const stale = [];
+const held = new Set(existsSync(join(dir, 'numbers.csv')) ? objs(join(dir, 'numbers.csv')).filter(r => r.result === 'held').map(r => r.row) : []);
 claims.forEach((c, i) => {
   const n = String(i + 2), seen = [], yes = [], why = [];
   by.forEach((m, k) => { const r = m[n]; if (!r || !r.verdict) return;
@@ -22,11 +23,13 @@ claims.forEach((c, i) => {
     if (r.stamp && r.stamp !== stamp(c)) { stale.push(`row ${n}: ${models[k]} read an earlier wording`); return; } seen.push(models[k]);
     const ok = r.verdict === 'confirmed' && CHECKS.every(x => /^(yes|n\.a\.)/i.test(r[x] || ''));
     if (ok) yes.push(models[k]); else why.push(`${models[k]}: ${r.verdict}${r.verdict === 'confirmed' ? ' but ' + CHECKS.filter(x => !/^(yes|n\.a\.)/i.test(r[x] || '')).join('/') + ' not yes' : ''}${r.notes ? ' — ' + r.notes : r.disagreement_reason ? ' — ' + r.disagreement_reason : ''}`); });
-  const status = seen.length >= MIN && yes.length === seen.length ? 'agreed' : 'unresolved';
+  // A row held by the numbers check (a dose, threshold or time window with no second source) is not agreed, whatever the checkers said
+  const status = seen.length >= MIN && yes.length === seen.length ? (held.has(n) ? 'held' : 'agreed') : 'unresolved';
   if (status === 'unresolved') unresolved.push(`row ${n}: ${seen.length < MIN ? `only ${seen.length} of ${MIN} checkers` : why.join(' | ')}`);
   out.push([n, status, q(seen.join(' ')), q(yes.join(' ')), q(why.join(' | '))].join(','));
 });
 writeFileSync(join(dir, 'consensus.csv'), out.join('\n') + '\n');
-console.log(`${dir}: ${claims.length} claims, ${claims.length - unresolved.length} agreed by ${MIN}+ models (${models.join(', ') || 'no checks found'}), ${unresolved.length} unresolved`);
+const nHeld = out.filter(l => /^\d+,held,/.test(l)).length;
+console.log(`${dir}: ${claims.length} claims, ${claims.length - unresolved.length - nHeld} agreed${nHeld ? ` (${nHeld} more held by the numbers check)` : ''} by ${MIN}+ models (${models.join(', ') || 'no checks found'}), ${unresolved.length} unresolved`);
 unresolved.slice(0, 60).forEach(u => console.log('  unresolved: ' + u));
 stale.forEach(u => console.log('  set aside: ' + u));
