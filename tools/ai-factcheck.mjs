@@ -1,5 +1,5 @@
 // Runs an independent fact check of a claims file with an AI model, and writes factcheck.<model>.csv (Brief 2 columns).
-// Providers: gemini (Google, GEMINI_API_KEY), groq (open models such as Qwen, GROQ_API_KEY), mistral (Mistral AI, MISTRAL_API_KEY; the stand-in when a counting checker's quota runs out) and claude (Anthropic, ANTHROPIC_API_KEY). Add --provider groq, mistral or claude.
+// Providers: gemini (Google, GEMINI_API_KEY), groq (open models such as Qwen, GROQ_API_KEY), mistral (Mistral AI, MISTRAL_API_KEY; the stand-in for questions, cards, stories and links when a counting checker's quota runs out — claims still need gemini and qwen, see pipeline.mjs COUNTING) and claude (Anthropic, ANTHROPIC_API_KEY). Add --provider groq, mistral or claude.
 // The model sees only each claim sentence and its script-verified quote. It never sees another checker's file.
 // Run: GEMINI_API_KEY=... node tools/ai-factcheck.mjs content/<area>/<condition> [--rows 67-107] [--model name]
 // Add --story to check a story's own wording instead (short versions, tables, diagrams, linking lines) against the claims each rests on: writes storycheck.<model>.csv.
@@ -63,17 +63,26 @@ async function models() {
   const ver = n => parseFloat(n.split('-')[1]) || 0, rank = n => ver(n) * 10 + (/-pro/.test(n) ? 1 : 0) - (/preview/.test(n) ? .5 : 0);
   if (!names.length) throw new Error('no Gemini model found. Set the GEMINI_MODEL variable.'); return names.sort((a, b) => rank(b) - rank(a));
 }
+// Token log (orders.md BUILD 8a): every request is counted, with what the provider reports it used, and printed as one line when the run ends.
+const USE = { req: 0, limited: 0, in: 0, out: 0, think: 0, models: new Set(), why: new Set() };
+process.on('exit', () => { if (USE.req) console.log(`tokens: ${PROV} requests ${USE.req} (rate-limited ${USE.limited}), input ${USE.in}, output ${USE.out}, thinking ${USE.think}; models ${[...USE.models].join(',')}${USE.why.size ? '; limits hit: ' + [...USE.why].join(' | ') : ''}`); });
+function addUse(j, model) {
+  USE.models.add(model);
+  const g = j.usageMetadata, o = j.usage;
+  if (g) { USE.in += g.promptTokenCount || 0; USE.out += g.candidatesTokenCount || 0; USE.think += g.thoughtsTokenCount || 0; }
+  else if (o) { USE.in += o.prompt_tokens || o.input_tokens || 0; const th = o.completion_tokens_details?.reasoning_tokens || 0; USE.out += Math.max(0, (o.completion_tokens || o.output_tokens || 0) - th); USE.think += th; }
+}
 async function ask(model, items, prompt) {
   const text = (prompt || (STORY ? STORY_PROMPT : PROMPT)) + (OAI ? '\nWrap the array in an object: {"items": [...]}.' : '') + '\n\nItems:\n' + JSON.stringify(items);
   const url = OAI ? API + '/chat/completions' : CLAUDE ? API + '/messages' : `${API}/models/${model}:generateContent`;
   const body = OAI ? { model, temperature: 0, max_tokens: MISTRAL ? 16000 : 950, response_format: { type: 'json_object' }, messages: [{ role: 'user', content: text }] } : CLAUDE ? { model, max_tokens: 16000, messages: [{ role: 'user', content: text }] } : { contents: [{ role: 'user', parts: [{ text }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0 } };
   let limited = 0;
   for (let t = 0; t < 3; t++) {
-    const r = await fetch(url, { method: 'POST', headers: H, body: JSON.stringify(body) });
-    if (r.status === 429 || r.status >= 500) { limited++; const why = (await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 300); if (t === 2 && limited === 3) { const e = new Error(PROV + ' rate limit or quota reached for ' + model + ' (HTTP ' + r.status + '): ' + why); e.nextModel = true; throw e; } await new Promise(s => setTimeout(s, 25000 * (t + 1))); continue; }
+    USE.req++; const r = await fetch(url, { method: 'POST', headers: H, body: JSON.stringify(body) });
+    if (r.status === 429 || r.status >= 500) { limited++; USE.limited++; const why = (await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 300); const qm = why.match(/quota[_ ]?(?:metric|id)[^,;]{0,80}|PerDay|PerMinute|tokens per (?:day|minute)|requests per (?:day|minute)/i); if (qm) USE.why.add(qm[0].slice(0, 80)); if (t === 2 && limited === 3) { const e = new Error(PROV + ' rate limit or quota reached for ' + model + ' (HTTP ' + r.status + '): ' + why); e.nextModel = true; throw e; } await new Promise(s => setTimeout(s, 25000 * (t + 1))); continue; }
     if (r.status === 404 || r.status === 403 || r.status === 400) { const e = new Error(PROV + ' said HTTP ' + r.status + ': ' + (await r.text()).slice(0, 200)); e.nextModel = true; throw e; }
     if (!r.ok) throw new Error(PROV + ' said HTTP ' + r.status + ': ' + (await r.text()).slice(0, 200));
-    const j = await r.json(), txt = OAI ? ((c => Array.isArray(c) ? c.filter(p => p.type === 'text').map(p => p.text || '').join('') : (c || ''))(j.choices?.[0]?.message?.content)) : CLAUDE ? (j.content || []).filter(p => p.type === 'text').map(p => p.text || '').join('').trim() : (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
+    const j = await r.json(); addUse(j, model); const txt = OAI ? ((c => Array.isArray(c) ? c.filter(p => p.type === 'text').map(p => p.text || '').join('') : (c || ''))(j.choices?.[0]?.message?.content)) : CLAUDE ? (j.content || []).filter(p => p.type === 'text').map(p => p.text || '').join('').trim() : (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
     try { const a = JSON.parse(txt.replace(/^```json\s*|\s*```$/g, '')); const arr = Array.isArray(a) ? a : a.items; if (Array.isArray(arr)) return arr; } catch (e) { /* try again */ }
   }
   throw new Error('no usable answer after 5 tries');

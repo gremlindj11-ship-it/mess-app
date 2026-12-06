@@ -1,6 +1,7 @@
 // Content pipeline stage 5 (claude/content-pipeline.md): every statement with a figure (a number, dose, time, age, rate or
 // proportion) must have the same figure in a SECOND saved source the register allows Mess to write from. Otherwise the
-// row is held: it stays out of evidence.js, items, links and stories (build-evidence.mjs and pipeline.mjs read numbers.csv).
+// row is held when the missing figure is a dose, a threshold or a time window (Sofia, 2 Dec): it stays out of evidence.js,
+// items, links and stories. Any other missing figure is listed to find a second source for by 9 Dec.
 //   node tools/check-numbers.mjs <topic folder>           writes <folder>/numbers.csv and says what it found
 //   node tools/check-numbers.mjs <topic folder> --check   fails if numbers.csv is missing or out of date (the pipeline gate)
 //   node tools/check-numbers.mjs --all [--dry]            every content/open topic with a statements.csv (--dry: say, write nothing)
@@ -17,7 +18,7 @@ import { byId, mayWrite, objs } from './rights.mjs';
 const ROOT = fileURLToPath(new URL('..', import.meta.url)), OPEN = join(ROOT, 'content', 'open'), SRC = join(ROOT, 'content', 'open-sources');
 const args = process.argv.slice(2), has = (k) => args.includes(k);
 const WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, fifteen: 15, twenty: 20, thirty: 30, forty: 40, fifty: 50, hundred: 100, thousand: 1000, half: 0.5, twice: 2, third: 3, quarter: 4 };
-const UNIT = { '%': '%', 'per cent': '%', percent: '%', mg: 'mg', g: 'g', mcg: 'mcg', microgram: 'mcg', ml: 'ml', l: 'l', litre: 'l', mmol: 'mmol', mmhg: 'mmhg', kg: 'kg', h: 'hour', hr: 'hour', hour: 'hour', min: 'minute', minute: 'minute', second: 'second', day: 'day', week: 'week', month: 'month', year: 'year', time: 'time', fold: 'time', beat: 'beat', breath: 'breath', unit: 'unit', pregnancy: 'pregnancy', pregnancie: 'pregnancy', adult: 'adult', people: 'people', patient: 'patient', case: 'case' };
+const UNIT = { '%': '%', 'per cent': '%', percent: '%', mg: 'mg', g: 'g', mcg: 'mcg', microgram: 'mcg', ml: 'ml', l: 'l', litre: 'l', mmol: 'mmol', mmhg: 'mmhg', kg: 'kg', cm: 'cm', mm: 'mm', h: 'hour', hr: 'hour', hour: 'hour', min: 'minute', minute: 'minute', second: 'second', day: 'day', week: 'week', month: 'month', year: 'year', time: 'time', fold: 'time', beat: 'beat', breath: 'breath', unit: 'unit', pregnancy: 'pregnancy', pregnancie: 'pregnancy', adult: 'adult', people: 'people', patient: 'patient', case: 'case' };
 const unitOf = (w) => { if (!w) return ''; const x = w.toLowerCase().replace(/^-/, '').trim(); return UNIT[x] || UNIT[x.replace(/s$/, '')] || ''; };
 const STOP = new Set('about above after again against also among because before being below between both could does doing during each from further have having into itself more most other over same should some such than that their them then there these they this those through under until very were what when where which while with would your people person patients patient often usually can may might will been the and for are not but has had its within least less around'.split(' '));
 const UNITWORDS = new Set(Object.keys(UNIT).flatMap(k => [k, k + 's']));
@@ -33,6 +34,7 @@ export function figures(text) {
   for (const m of t.matchAll(re)) {
     const before = t.slice(Math.max(0, m.index - 6), m.index).toLowerCase();
     if (/(type|stage|grade|class|nyha)\s$/.test(before) && !m[3]) continue;
+    if (/\b(fig\.?|figure|table|box|ref\.?|step|phase)\s$/i.test(t.slice(Math.max(0, m.index - 8), m.index))) continue; // a label such as Figure 7, not a figure
     if (/^(999|111|112|911)$/.test(m[1]) && !m[3]) continue; // phone numbers, not figures
     if (m[5] && /^[a-z]/i.test(m[5]) && !unitOf(m[5]) && /^[A-Z0-9]/.test(m[5]) && t[m.index + m[1].length] !== ' ') continue; // a name like 4C
     const sep = m[2] ? (/^(-|to)$/.test(m[2]) ? '-' : '/') : '', v = m[3] ? norm(m[1]) + sep + norm(m[3]) : norm(m[1]);
@@ -53,9 +55,29 @@ export function figures(text) {
 }
 // content words for the "same subject" test: not units, not numbers, not stop words, not the topic's own name
 const tokens = (s, skip = new Set()) => new Set((String(s).toLowerCase().match(/[a-z]{5,}/g) || []).filter(w => !STOP.has(w) && !UNITWORDS.has(w) && !skip.has(w)));
+// What kind of figure: someone might act on a dose, a threshold or a time window, so those are held at once when no second
+// source has them; any other figure (how common, how often) is listed to find a second source for (Sofia, 2 Dec: by 9 Dec).
+const THRESH = /(turn|turns|above|below|over|under|at least|more than|less than|greater than|higher than|lower than|up to|or more|or higher|or above|or over|or lower|or less|target|threshold|aged|age|>|<|≥|≤)\s*$/i;
+const AFTER_THRESH = /^\s*(or (more|higher|above|over|lower|less|below)|and (over|above))/i;
+const WINDOW = /(within|first|after|before|for|up to|less than|more than|every|by|until|lasting|in the|at least|over|under|next)\s*$/i;
+const esc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+export function kindOf(fig, text) {
+  // where the figure stands: the first place its number appears on its own (not inside a bigger number such as a year)
+  const t = String(text).replace(/[–—]/g, '-'), lead = fig.raw.split(/\s/)[0], m = new RegExp('(?<![\\d.])' + esc(lead) + '(?![\\d])').exec(t), i = m ? m.index : Math.max(0, t.indexOf(lead)), before = t.slice(Math.max(0, i - 30), i), after = t.slice(i + fig.raw.length, i + fig.raw.length + 20);
+  if (['mg', 'g', 'mcg', 'ml', 'l', 'unit'].includes(fig.unit) || /\b(dose|doses|daily|tablets?)\b|\btimes? (a|per) (day|week)\b/i.test(before + after)) return 'dose';
+  if (['mmhg', 'mmol', 'cm', 'mm'].includes(fig.unit) || /\b(turn|turns|turned|aged|age|over|under)\s*$/i.test(before) || (/\//.test(fig.value) && fig.value.split('/').every(x => Number(x) >= 40)) || THRESH.test(before) || AFTER_THRESH.test(after) || (fig.unit === '%' && /\b(risk|qrisk|score|target|reduction|fall|drop)\b[^.]{0,25}$/i.test(before))) return 'threshold';
+  // any span of hours, days, weeks or months may be a window someone acts on ("in 4 weeks", "within the last 24 hours",
+  // "7 days apart", "a 6-week course"), so all of them count; years only with a window word on either side
+  if (['hour', 'minute', 'second', 'day', 'week', 'month'].includes(fig.unit)) return 'time window';
+  if (fig.unit === 'year' && (WINDOW.test(before) || /^\s*(later|after|apart|course|of (treatment|follow))/i.test(after))) return 'time window';
+  return 'other';
+}
+const ACT = new Set(['dose', 'threshold', 'time window']);
 function inSentence(fig, sentence) {
   // same value; and the same unit when either side gives one (a bare 24 is not "24 hours"; "24/7" is not "24")
-  return figures(sentence).some(f => f.value === fig.value && (f.unit === fig.unit || (!fig.unit && !f.unit)));
+  // same value and the same unit; the one exception is a blood pressure pair (140/90), which a source may give with or
+  // without mmHg. A statement's bare "80" never matches a source's "80 mg".
+  return figures(sentence).some(f => f.value === fig.value && (f.unit === fig.unit || (/\//.test(f.value) && [f.unit, fig.unit].every(u => !u || u === 'mmhg'))));
 }
 
 // ---- sources of a topic ----
@@ -70,6 +92,13 @@ const allowed = (d) => !!d && mayWrite(byId(d.register));
 
 export function checkTopic(dir) {
   const folder = basename(dir), rows = objs(readFileSync(join(dir, 'statements.csv'), 'utf8'));
+  // numbers-review.csv: a reader's verdict on a match the script found (row, figure, where, verdict=rejected, why). A rejected
+  // match never counts; the script then looks for the next best sentence.
+  const review = existsSync(join(dir, 'numbers-review.csv')) ? objs(readFileSync(join(dir, 'numbers-review.csv'), 'utf8')) : [];
+  const rejected = new Set(review.filter(r => r.verdict === 'rejected').map(r => `${r.row}|${r.figure}|${r.where}`));
+  // a dose, threshold or time window is only found when a reader has accepted the match (verdict=accepted): a script match
+  // on shared words alone is too loose to release a figure someone might act on (review, 5 Dec)
+  const accepted = new Set(review.filter(r => r.verdict === 'accepted').map(r => `${r.row}|${r.figure}|${r.where}`));
   const pool = [...new Set([...rows.map(r => r.source_id), ...queueSources(folder)])].filter(id => allowed(doc(id)));
   const out = [];
   rows.forEach((r, i) => {
@@ -77,18 +106,21 @@ export function checkTopic(dir) {
     if (!figs.length) return;
     const skip = new Set(String(rows[0]?.topic || '').toLowerCase().match(/[a-z]{5,}/g) || []), words = tokens(text, skip), found = [], missing = [];
     for (const f of figs) {
-      let where = '';
-      for (const id of pool.filter(id => id !== r.source_id)) {
-        for (const b of doc(id).blocks || []) { (b.s || []).forEach((s, k) => { if (!where && inSentence(f, s) && [...tokens(s, skip)].filter(w => words.has(w)).length >= 2) where = `${id} ${b.at}.s${k + 1}`; }); if (where) break; }
-        if (where) break;
-      }
-      (where ? found : missing).push(where ? `${f.raw} (${where})` : f.raw);
+      // the best sentence: most content words shared with the statement (at least two), unless a reader rejected it
+      let where = '', best = 1;
+      for (const id of pool.filter(id => id !== r.source_id)) for (const b of doc(id).blocks || []) (b.s || []).forEach((s, k) => {
+        if (!inSentence(f, s)) return; const at = `${id} ${b.at}.s${k + 1}`; if (rejected.has(`${i + 2}|${f.raw}|${at}`)) return;
+        // shared content words come from the sentence itself (a section heading would let unrelated sentences under it count)
+        const n = [...tokens(s, skip)].filter(w => words.has(w)).length; if (n > best) { best = n; where = at; } });
+      f.kind = kindOf(f, text);
+      if (where && ACT.has(f.kind) && !accepted.has(`${i + 2}|${f.raw}|${where}`)) { f.unreviewed = where; where = ''; }
+      (where ? found : missing).push(where ? `${f.raw} (${where})` : `${f.raw} [${f.kind}]${f.unreviewed ? ` (match to review: ${f.unreviewed})` : ''}`); if (!where) f.missing = true;
     }
-    out.push({ row: i + 2, figures: figs.map(f => f.raw).join('; '), result: missing.length ? 'held' : 'found', found: found.join('; '), missing: missing.join('; '), statement: text.replace(/\s+/g, ' ').trim() });
+    out.push({ row: i + 2, figures: figs.map(f => f.raw).join('; '), result: !missing.length ? 'found' : figs.some(f => f.missing && ACT.has(f.kind)) ? 'held' : 'to find by 9 Dec', kinds: figs.map(f => f.kind).join('; '), found: found.join('; '), missing: missing.join('; '), statement: text.replace(/\s+/g, ' ').trim() });
   });
   return { folder, pool, out };
 }
-const COLS = ['row', 'figures', 'result', 'found', 'missing', 'statement'];
+const COLS = ['row', 'figures', 'kinds', 'result', 'found', 'missing', 'statement'];
 const q = (s) => /[",\n]/.test(String(s)) ? '"' + String(s).replace(/"/g, '""') + '"' : String(s);
 const render = (out) => [COLS.join(','), ...out.map(o => COLS.map(c => q(o[c] ?? '')).join(','))].join('\n') + '\n';
 
@@ -98,14 +130,14 @@ const dirs = has('--all') ? readdirSync(OPEN, { withFileTypes: true }).filter(e 
 if (!dirs.length) { console.log('usage: node tools/check-numbers.mjs <topic folder> [--check] | --all'); process.exit(1); }
 let bad = 0;
 for (const dir of dirs) {
-  const { folder, pool, out } = checkTopic(dir), f = join(dir, 'numbers.csv'), text = render(out), held = out.filter(o => o.result === 'held');
+  const { folder, pool, out } = checkTopic(dir), f = join(dir, 'numbers.csv'), text = render(out), held = out.filter(o => o.result === 'held'), tofind = out.filter(o => o.result.startsWith('to find'));
   if (has('--check')) {
     if (!existsSync(f) || readFileSync(f, 'utf8') !== text) { console.log(`✗ ${folder}/numbers.csv is missing or out of date: run node tools/check-numbers.mjs ${dir}`); bad++; }
     else console.log(`✓ ${folder}: ${out.length} rows with figures, ${held.length} held`);
     continue;
   }
   if (!has('--dry')) writeFileSync(f, text);
-  console.log(`✓ ${folder}/numbers.csv: ${out.length} rows with figures, ${out.length - held.length} found in a second source, ${held.length} held (sources of this topic searched: ${pool.length})`);
+  console.log(`✓ ${folder}/numbers.csv: ${out.length} rows with figures, ${out.length - held.length - tofind.length} found in a second source, ${held.length} held now (a dose, threshold or time window), ${tofind.length} to find by 9 Dec (sources of this topic searched: ${pool.length})`);
   held.forEach(o => console.log(`  held row ${o.row}: no second source for ${o.missing}`));
 }
 process.exit(bad ? 1 : 0);

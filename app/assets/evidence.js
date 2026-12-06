@@ -28,32 +28,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-8ba22b714fb7a9d7",
-      "topic": "Abdominal aortic aneurysm",
-      "step": "clinical features",
-      "text": "An abdominal aortic aneurysm, defined as an abdominal aorta more than 50% above the normal vessel diameter, affects approximately 4% of the UK male population.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Bakewell R, Krokidis M, Winterbottom A. Endovascular Abdominal Aortic Aneurysm Repair: Overview of Current Guidance, Strategies, and New Technologies, Perspectives from the United Kingdom. Journal of Clinical Medicine 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9506302",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-3caba606909876e3",
-      "topic": "Abdominal aortic aneurysm",
-      "step": "investigations",
-      "text": "All men are offered an ultrasound test when they turn 65 because they are most at risk of getting an abdominal aortic aneurysm.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Abdominal aortic aneurysm. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-616376a37bc77053",
       "topic": "Abdominal aortic aneurysm",
       "step": "investigations",
@@ -67,36 +41,10 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-a3c228fb5c685ff7",
-      "topic": "Abdominal aortic aneurysm",
-      "step": "investigations",
-      "text": "The reported size of an abdominal aortic aneurysm is classified as small (3 to 4.4 cm or smaller), medium (4.5 to 5.4 cm), or large (5.5 cm or bigger).",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Abdominal aortic aneurysm. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-2997bc68e22ee285",
       "topic": "Abdominal aortic aneurysm",
       "step": "management",
       "text": "Medicines to lower blood pressure and cholesterol may sometimes be needed in treating an abdominal aortic aneurysm and may help stop it getting bigger.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Abdominal aortic aneurysm. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-99c5e40befcfdd6e",
-      "topic": "Abdominal aortic aneurysm",
-      "step": "management",
-      "text": "Surgery to reduce the risk of an abdominal aortic aneurysm bursting may be done if it is large (5.5 cm or bigger), is growing quickly, or is painful.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Abdominal aortic aneurysm. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -229,19 +177,6 @@ const EVIDENCE = {
       "topic": "Acute coronary syndrome",
       "step": "clinical features",
       "text": "Symptoms associated with myocardial ischaemia include, in various combinations, chest, upper-limb, mandibular or epigastric discomfort and dyspnoea or fatigue during exertion or at rest; regardless of duration these symptoms are not specific for myocardial ischaemia, and myocardial infarction may have atypical symptoms or no symptoms at all.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: DeFilippis AP, Chapman AR, Mills NL et al. Assessment and Treatment of Patients With Type 2 Myocardial Infarction and Acute Nonischemic Myocardial Injury. Circulation 2019",
-      "source_url": "https://europepmc.org/article/PMC/PMC6855329",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-a26f55f79b0ea301",
-      "topic": "Acute coronary syndrome",
-      "step": "clinical features",
-      "text": "Symptoms atypical for myocardial ischaemia are more common in people with diabetes, older people and women, who together account for the majority ultimately diagnosed with acute myocardial infarction; surveillance studies found up to 45% of all myocardial infarctions to be silent or unrecognised, with mortality similar to recognised infarctions.",
       "population": "",
       "numbers": "",
       "source": "Article: DeFilippis AP, Chapman AR, Mills NL et al. Assessment and Treatment of Patients With Type 2 Myocardial Infarction and Acute Nonischemic Myocardial Injury. Circulation 2019",
@@ -394,19 +329,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-d9e0f6fe5c78b9ed",
-      "topic": "Acute coronary syndrome",
-      "step": "management",
-      "text": "If you think you or someone else is having a heart attack, while waiting for help, sit and rest comfortably on the floor with knees bent and back supported, or on a chair if that is not possible; take aspirin (300mg) if available but do not give it to someone allergic to aspirin; if you have angina, take your GTN spray if you have it; keep checking the person is responding and breathing, and start CPR if they stop responding and stop breathing.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart attack. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/heart-attack/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-f9e5bf25636a249b",
       "topic": "Acute coronary syndrome",
       "step": "management",
@@ -539,19 +461,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-51317f00b32fcb12",
-      "topic": "Angina",
-      "step": "clinical features",
-      "text": "Angina attacks usually last less than 10 minutes and should stop after a few minutes of rest or taking angina medicine.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/angina/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-58e452afebb54a14",
       "topic": "Angina",
       "step": "clinical features",
@@ -647,19 +556,6 @@ const EVIDENCE = {
       "topic": "Angina",
       "step": "investigations",
       "text": "If a GP thinks someone may have angina, they will be referred to a heart specialist, a cardiologist.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/angina/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-69d66758ee5c1fe3",
-      "topic": "Angina",
-      "step": "management",
-      "text": "People already diagnosed with angina who develop chest pain should follow their treatment instructions: stop and rest, use the prescribed medicine, usually glyceryl trinitrate, and take a second dose after 5 minutes if the first does not help; if symptoms persist 5 minutes after the second dose, call 999 for an ambulance.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -810,19 +706,6 @@ const EVIDENCE = {
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-c53f946cefe1d186",
-      "topic": "Angina",
-      "step": "risk factors",
-      "text": "Angina is more likely in men aged 45 or over, women aged 55 or over, smokers, people drinking more than 14 alcohol units weekly, people with obesity or overweight, high blood pressure or high cholesterol, previous heart problems such as heart attack or arrhythmia, close relatives with heart problems, or another condition such as diabetes, arthritis or kidney disease.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/angina/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
     }
   ],
   "Aortic dissection": [
@@ -857,19 +740,6 @@ const EVIDENCE = {
       "topic": "Aortic dissection",
       "step": "clinical features",
       "text": "The presentation of aortic dissection can vary with age, comorbidities and complexities. The classic presentation is severe, tearing pain in the chest or back with an acute onset.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-e2c904927cafe5e0",
-      "topic": "Aortic dissection",
-      "step": "clinical features",
-      "text": "Pulse deficits are highly indicative of aortic dissection, with a positive likelihood ratio of 5.7, and were reported in up to 30% of patients in the International Registry of Aortic Dissection.",
       "population": "",
       "numbers": "",
       "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
@@ -974,19 +844,6 @@ const EVIDENCE = {
       "topic": "Aortic dissection",
       "step": "pathophysiology",
       "text": "Aortic dissection is a lethal condition in which an intimal tear is followed by bleeding within the aortic wall and separation of its layers into a full dissection.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9605578",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-aa19ad14de4d6b2b",
-      "topic": "Aortic dissection",
-      "step": "prognosis",
-      "text": "Hypotension and syncope are among the most worrying symptoms in patients with aortic dissection. Hypotension was reported in up to 30% in the International Registry of Aortic Dissection, and syncope occurs in 15% of dissection patients, especially in type A. Presentation with syncope and/or hypotension usually indicates poor outcomes (increased in-hospital mortality) due to underlying conditions such as cardiac tamponade and aortic rupture, which require immediate intervention.",
       "population": "",
       "numbers": "",
       "source": "Article: Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life 2022",
@@ -1141,19 +998,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-a0792a070ff5f969",
-      "topic": "Aortic stenosis",
-      "step": "complications",
-      "text": "Coronary obstruction is a rare consequence of TAVR that occurs during the procedure in under 1% of patients, but it is life-threatening as it restricts blood flow in the coronary arteries.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC8486019",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-d12a5331d6e4ce38",
       "topic": "Aortic stenosis",
       "step": "complications",
@@ -1219,19 +1063,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-18cf951a16e06425",
-      "topic": "Aortic stenosis",
-      "step": "investigations",
-      "text": "Ignoring non-apical windows when measuring aortic stenosis results in misclassifying the aortic stenosis in up to 23% of patients.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10417789",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-264f18810257d53d",
       "topic": "Aortic stenosis",
       "step": "investigations",
@@ -1253,58 +1084,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart valve disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/heart-valve-disease/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-569de1dd889faa56",
-      "topic": "Aortic stenosis",
-      "step": "investigations",
-      "text": "Classical low-flow low-gradient aortic stenosis is characterised by a mean gradient below 40 mmHg, stroke volume index of 35 mL/m² or less and ejection fraction below 50%, and is found in 5 to 10% of aortic stenosis cases.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10417789",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-57b0512dba0e3e34",
-      "topic": "Aortic stenosis",
-      "step": "investigations",
-      "text": "Moderate aortic stenosis is defined by a valve area between 1.5 and 1 cm², a peak velocity between 3 and 4 m/s, or a mean gradient between 20 and 40 mmHg.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10417789",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-5ac5193745d94e75",
-      "topic": "Aortic stenosis",
-      "step": "investigations",
-      "text": "Mild aortic stenosis is defined by a valve area over 1.5 cm², a peak velocity between 2.6 and 2.9 m/s and a mean gradient below 20 mmHg.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10417789",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-5af63a3cd907d341",
-      "topic": "Aortic stenosis",
-      "step": "investigations",
-      "text": "Paradoxical low-flow low-gradient aortic stenosis is characterised by a mean gradient below 40 mmHg, a stroke volume index of 35 mL/m² or less and an ejection fraction of 50% or more; in the vast majority it affects women with small, concentrically remodelled ventricles, which are responsible for the low-flow state.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -1401,62 +1180,10 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-dadea2eae0e6a7f1",
-      "topic": "Aortic stenosis",
-      "step": "investigations",
-      "text": "Severe aortic stenosis is identified by a peak velocity of 4 m/s or more, a mean gradient of 40 mmHg or more and a valve area of 1 cm² or less, or an indexed valve area of 0.6 cm²/m² or less.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10417789",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-e0b5fbfd1e94a95a",
-      "topic": "Aortic stenosis",
-      "step": "investigations",
-      "text": "In aortic stenosis with discordant echo measurements, ECG-gated CT can measure aortic valve calcification by the Agatston method; a score above 1300 AU in women or 2000 AU in men should be considered severe.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10417789",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-e2f7ce3b2c97b0a6",
-      "topic": "Aortic stenosis",
-      "step": "investigations",
-      "text": "In low-flow low-gradient severe aortic stenosis, dobutamine stress echocardiography distinguishes true severe aortic stenosis from pseudo-severe aortic stenosis: an effective orifice area of 1 cm² or less with an ejection fraction below 50% may come either from a truly stenotic valve or from left ventricular dysfunction, as when a prior myocardial infarction leaves the left ventricle unable to open the cusps of a merely mildly or moderately stenotic valve completely.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10417789",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-f591e98fb3fe5a3b",
       "topic": "Aortic stenosis",
       "step": "investigations",
       "text": "In the echocardiographic assessment of aortic stenosis severity, multiple acoustic windows should always be used to determine the highest velocity.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10417789",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-fd1fc3c1f26ebc46",
-      "topic": "Aortic stenosis",
-      "step": "investigations",
-      "text": "Almost 30 to 40% of patients with an aortic valve area of 1 cm² or less have a mean gradient below 40 mmHg; when other causes are excluded, an accurate evaluation of indexed stroke volume and left ventricular ejection fraction is mandatory to tell apart three forms of low-gradient severe aortic stenosis.",
       "population": "",
       "numbers": "",
       "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
@@ -1492,19 +1219,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-08b3d5728b5566bb",
-      "topic": "Aortic stenosis",
-      "step": "management",
-      "text": "In the PARTNER 1 trial of 699 high-risk patients with severe aortic stenosis, TAVR compared with SAVR had similar 1-year mortality (24.2% vs 26.8%), but significantly more vascular complications at 1 month (11% vs 3.2%) and more than twice the rate of major strokes at 1 year (5.1% vs 2.4%), while major bleeding was more frequent after SAVR (19.5% vs 9.3%).",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC8486019",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-0c0d29b6b4663780",
       "topic": "Aortic stenosis",
       "step": "management",
@@ -1528,19 +1242,6 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC8878614",
       "checked_on": "2026-11-25",
       "jurisdiction": "LMIC",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-2846ba815c124b9e",
-      "topic": "Aortic stenosis",
-      "step": "management",
-      "text": "Mechanical heart valves are highly durable compared with other artificial heart valves, lasting up to 25 years in patients without major complications, but have a high risk of thrombosis; their durability and lower risk of reoperation make them more suitable for patients younger than 50.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC8486019",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -1908,32 +1609,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-c9d916d201bf8a86",
-      "topic": "Aortic stenosis",
-      "step": "pathophysiology",
-      "text": "Statistical modelling of severe aortic stenosis has estimated an incidence of 4% to 7% per year among people aged 65 or over.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10417789",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-ccbcc3c776b91078",
-      "topic": "Aortic stenosis",
-      "step": "pathophysiology",
-      "text": "Calcific aortic stenosis is a progressive disease that advances with age, affecting about 0.2% of people aged 50 to 59 and increasing to 9.8% of those aged 80 to 89.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC8486019",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-f6d47ba124f36be4",
       "topic": "Aortic stenosis",
       "step": "pathophysiology",
@@ -1973,19 +1648,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-c26265412a5d47bb",
-      "topic": "Aortic stenosis",
-      "step": "prognosis",
-      "text": "In aortic stenosis, the stage of cardiac damage is one of the strongest predictors of death at 1 year, with 1-year mortality risk rising by about 45% for each stage.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10417789",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-07107bf6a462e474",
       "topic": "Aortic stenosis",
       "step": "risk factors",
@@ -2007,19 +1669,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8486019",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-6e9824d5c2518f78",
-      "topic": "Aortic stenosis",
-      "step": "risk factors",
-      "text": "Calcific degeneration is by far the most common cause of aortic valve stenosis, with an estimated prevalence of 0.4% in the general population and 1.7% in people over 65 in developed countries.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10417789",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -2174,19 +1823,6 @@ const EVIDENCE = {
       "topic": "Asthma",
       "step": "management",
       "text": "The asthma care team explains when and how to use medicines, how to monitor asthma, ways to avoid triggers and reduce symptoms, and what to do if symptoms worsen. These go in an action plan, provided in print, digitally or both, to take to every asthma appointment.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 271126 (27 November 2026): Asthma. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/asthma/",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-2e706bd035e82b63",
-      "topic": "Asthma",
-      "step": "management",
-      "text": "During an asthma attack, sit upright to help breathing and try to stay calm. Use your reliever if you have one: for a blue inhaler, take one puff every 30 to 60 seconds until you feel better, up to 10 puffs, shaking it between puffs and using a spacer if available. For an AIR or MART inhaler, used to prevent and treat symptoms, take one puff every 1 to 3 minutes until you feel better, up to 6 puffs. Follow your personal asthma action plan if it gives a different maximum for an attack.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 271126 (27 November 2026): Asthma. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -2666,19 +2302,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-ad18600f7f10e383",
-      "topic": "Atrial fibrillation",
-      "step": "risk factors",
-      "text": "Anyone can develop atrial fibrillation, but it may be more likely in people aged 55 or older, men, people living with obesity or overweight, smokers, people taking certain medicines such as levothyroxine, lithium or asthma medicines such as salbutamol, and people doing endurance sports such as long-distance running, cycling or skiing.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Atrial fibrillation. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/atrial-fibrillation/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-ec4fabefff4cc940",
       "topic": "Atrial fibrillation",
       "step": "risk factors",
@@ -3060,6 +2683,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-76b63de6f792399b",
+      "topic": "Chronic kidney disease",
+      "step": "consequences",
+      "text": "Left ventricular hypertrophy, a major risk factor for heart failure, occurs early in CKD and reaches a prevalence of 70–80% among people with kidney failure.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Zoccali C, Mallamaci F, Adamczak M et al. Cardiovascular complications in chronic kidney disease: a review from the European Renal and Cardiovascular Medicine Working Group of the European Renal Association. Cardiovascular Research 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10478756",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-acacfec65a79c06d",
       "topic": "Chronic kidney disease",
       "step": "consequences",
@@ -3116,6 +2752,19 @@ const EVIDENCE = {
       "topic": "Chronic kidney disease",
       "step": "pathophysiology",
       "text": "Chronic kidney disease (CKD) is a long-term condition in which the kidneys do not work as well as they should.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 301126 (30 November 2026): Overview - Chronic kidney disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/kidney-disease/",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-7aa5156b6513f0a8",
+      "topic": "Chronic kidney disease",
+      "step": "prognosis",
+      "text": "Most people with CKD can control their condition with medicine and regular check-ups, and only around 2 in 100 progress to kidney failure.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Overview - Chronic kidney disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -3313,19 +2962,6 @@ const EVIDENCE = {
       "topic": "COPD",
       "step": "management",
       "text": "In COPD, home oxygen therapy may be offered if other treatments do not help. It involves breathing air with more oxygen than usual through a mask or tube connected to a device at home.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 271126 (27 November 2026): Chronic obstructive pulmonary disease (COPD). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-5330f3444a33e7ec",
-      "topic": "COPD",
-      "step": "management",
-      "text": "A doctor may offer a referral for pulmonary rehabilitation, usually a 6- to 8-week course that explains how COPD affects the body and how exercises can help with symptoms.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 271126 (27 November 2026): Chronic obstructive pulmonary disease (COPD). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -3558,19 +3194,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-b14cf8d39e3b6bde",
-      "topic": "Deep vein thrombosis",
-      "step": "investigations",
-      "text": "If a doctor suspects DVT, you should be referred to hospital within 24 hours for an ultrasound scan to show whether blood is flowing normally through the vein.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): DVT (deep vein thrombosis). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-df2df3cb0f57a5f4",
       "topic": "Deep vein thrombosis",
       "step": "investigations",
@@ -3579,19 +3202,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Akram F, Fan BE, Tan CW et al. The clinical application of venous ultrasound in diagnosis and follow-up of lower extremity deep vein thrombosis (DVT): a case-based discussion. Thrombosis Journal 2023",
       "source_url": "https://europepmc.org/article/PMC/PMC10601227",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-535aee56cea2a4a8",
-      "topic": "Deep vein thrombosis",
-      "step": "management",
-      "text": "For DVT, you will usually need blood-thinning medicines such as rivaroxaban for at least 3 months to reduce the risk of another blood clot. These medicines are usually taken as tablets.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): DVT (deep vein thrombosis). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -3614,32 +3224,6 @@ const EVIDENCE = {
       "topic": "Deep vein thrombosis",
       "step": "management",
       "text": "Anyone who thinks they have DVT should ask for an urgent GP appointment or get help from NHS 111.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): DVT (deep vein thrombosis). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-c0e54ee7a4cc13fc",
-      "topic": "Deep vein thrombosis",
-      "step": "management",
-      "text": "To help recover from DVT after leaving hospital, you will be encouraged to stay active by walking regularly if you can, keep the affected leg raised when sitting, and delay any flights or long journeys until at least 2 weeks after starting blood-thinning medicine.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): DVT (deep vein thrombosis). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-d9c5ba77c455d9d4",
-      "topic": "Deep vein thrombosis",
-      "step": "management",
-      "text": "If you develop DVT while pregnant, you usually need blood-thinning injections for the rest of pregnancy and until your baby is six weeks old.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): DVT (deep vein thrombosis). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -3688,49 +3272,10 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-ae68637dbc22d382",
-      "topic": "Deep vein thrombosis",
-      "step": "prevention",
-      "text": "For journeys of four hours or more by plane, train or car, you can reduce your chance of getting DVT by wearing loose clothing, drinking plenty of water, avoiding alcohol and walking around when possible.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): DVT (deep vein thrombosis). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-8f80e34b97f317d4",
-      "topic": "Deep vein thrombosis",
-      "step": "risk factors",
-      "text": "You have a higher chance of getting DVT when you are staying in or have recently left hospital, especially if you cannot move around much, are having or have had surgery, have an implanted medical device such as a pacemaker, or are confined to bed for 3 days or more.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): DVT (deep vein thrombosis). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-94d4aad8bc15a4a0",
       "topic": "Deep vein thrombosis",
       "step": "risk factors",
       "text": "DVT is more likely if you have had DVT before, take HRT, take the combined contraceptive pill or use contraception that contains oestrogen such as the patch or vaginal ring, or have cancer or heart failure.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): DVT (deep vein thrombosis). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-d2fa9080e12558f9",
-      "topic": "Deep vein thrombosis",
-      "step": "risk factors",
-      "text": "You have a higher chance of getting DVT if you are pregnant, have had a baby in the previous 6 weeks, or are pregnant and have had DVT before.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): DVT (deep vein thrombosis). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -4654,19 +4199,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-0472be31ae0bedf8",
-      "topic": "Heart failure",
-      "step": "risk factors",
-      "text": "Anyone can develop heart failure, but risk may be greater in people aged 65 or older, people with overweight or obesity, pregnant people, smokers, people drinking a lot of alcohol and people using cocaine.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart failure. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/heart-failure/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-4c7d75852d587ed1",
       "topic": "Heart failure",
       "step": "risk factors",
@@ -4703,19 +4235,6 @@ const EVIDENCE = {
       "source_url": "https://www.nhs.uk/conditions/heart-failure/",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-9febe80399894a6b",
-      "topic": "Heart failure",
-      "step": "risk factors",
-      "text": "In the hospital-based sub-Saharan Africa Survey of Heart Failure (THESUS-HF) registry study, rheumatic heart disease was the second major cause of acute heart failure hospitalisations, with in-patient mortality of 4.2% and 180-day mortality of 17.8%.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Rwebembera J, Nascimento BR, Minja NW et al. Recent Advances in the Rheumatic Fever and Rheumatic Heart Disease Continuum. Pathogens 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC8878614",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "sub-Saharan Africa",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],
@@ -4851,19 +4370,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-d00da78e3ed08642",
-      "topic": "Hyperlipidaemia",
-      "step": "indications",
-      "text": "A person may be considered at higher risk of cardiovascular disease if QRISK shows an increased 10-year risk (usually based on age, sex, ethnicity and cholesterol), you have a condition such as diabetes, chronic kidney disease or familial hypercholesterolaemia, or you are 85 or over.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 261126 (26 November 2026): Statins. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/medicines/statins/",
-      "checked_on": "2026-11-26",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-249aa94f100a05f0",
       "topic": "Hyperlipidaemia",
       "step": "interactions",
@@ -4942,45 +4448,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-4eef38dedd0fae9b",
-      "topic": "Hyperlipidaemia",
-      "step": "investigations",
-      "text": "If you are over 40, you may have a cholesterol test during your NHS Health Check; you can also get this check at a pharmacy.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 261126 (26 November 2026): Getting tested - High cholesterol. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/high-cholesterol/getting-tested/",
-      "checked_on": "2026-11-26",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-514e65db2c7fa30b",
-      "topic": "Hyperlipidaemia",
-      "step": "investigations",
-      "text": "A QRISK score estimates how likely you are to have a heart or circulation problem over the next 10 years.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 261126 (26 November 2026): Cholesterol levels - High cholesterol. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/high-cholesterol/cholesterol-levels/",
-      "checked_on": "2026-11-26",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-88a7329a5af359e7",
-      "topic": "Hyperlipidaemia",
-      "step": "investigations",
-      "text": "Ask your GP surgery for a cholesterol test if you have not had a test before and you are over 40, overweight, or high cholesterol or heart problems run in your family.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 261126 (26 November 2026): Getting tested - High cholesterol. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/high-cholesterol/getting-tested/",
-      "checked_on": "2026-11-26",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-8bdb014bc0839176",
       "topic": "Hyperlipidaemia",
       "step": "investigations",
@@ -4989,19 +4456,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 261126 (26 November 2026): Getting tested - High cholesterol. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/high-cholesterol/getting-tested/",
-      "checked_on": "2026-11-26",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-ab1229185a402aa7",
-      "topic": "Hyperlipidaemia",
-      "step": "investigations",
-      "text": "Healthy cholesterol levels for healthy adults, as a guide, are total cholesterol below 5 mmol/L, HDL above 1.0 mmol/L for men or above 1.2 mmol/L for women, and non-HDL below 4 mmol/L.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 261126 (26 November 2026): Cholesterol levels - High cholesterol. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/high-cholesterol/cholesterol-levels/",
       "checked_on": "2026-11-26",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -5028,19 +4482,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 261126 (26 November 2026): Cholesterol levels - High cholesterol. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/high-cholesterol/cholesterol-levels/",
-      "checked_on": "2026-11-26",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-f8a55198203d1887",
-      "topic": "Hyperlipidaemia",
-      "step": "investigations",
-      "text": "Before a cholesterol test, you might be asked not to eat anything (to fast) for up to 12 hours, but most people do not need to fast.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 261126 (26 November 2026): Getting tested - High cholesterol. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/high-cholesterol/getting-tested/",
       "checked_on": "2026-11-26",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -5080,19 +4521,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 261126 (26 November 2026): Medicines for high cholesterol - High cholesterol. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/high-cholesterol/treatment/",
-      "checked_on": "2026-11-26",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-1cc97ab5d98989f8",
-      "topic": "Hyperlipidaemia",
-      "step": "management",
-      "text": "To cut down on alcohol, try to avoid regularly drinking more than 14 units of alcohol a week, spread drinking over 3 or more days if you regularly drink as much as 14 units a week, and have several drink-free days each week.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 261126 (26 November 2026): How to lower your cholesterol - High cholesterol. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/high-cholesterol/how-to-lower-your-cholesterol/",
       "checked_on": "2026-11-26",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -5189,19 +4617,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-95eecd3c7bfd7af9",
-      "topic": "Hyperlipidaemia",
-      "step": "management",
-      "text": "To exercise more, aim to do at least 150 minutes (2.5 hours) of moderate intensity exercise or 75 minutes of vigorous intensity activity a week.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 261126 (26 November 2026): How to lower your cholesterol - High cholesterol. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/high-cholesterol/how-to-lower-your-cholesterol/",
-      "checked_on": "2026-11-26",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-9b1204ce01aba37c",
       "topic": "Hyperlipidaemia",
       "step": "management",
@@ -5219,19 +4634,6 @@ const EVIDENCE = {
       "topic": "Hyperlipidaemia",
       "step": "management",
       "text": "Ezetimibe lowers LDL cholesterol by 10 to 15% when used with statins, its effect mostly seen as co-therapy and varying with the statin.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9324773",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-c8f486d51d428832",
-      "topic": "Hyperlipidaemia",
-      "step": "management",
-      "text": "Lipid-lowering therapy, primarily statins (HMG-CoA reductase inhibitors), reduce vascular events including stroke and myocardial infarction, and reduce all-cause mortality by 10% for every 1.0 mmol/L reduction in LDL cholesterol.",
       "population": "",
       "numbers": "",
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
@@ -5280,19 +4682,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-d4583bd38ed44cc1",
-      "topic": "Hyperlipidaemia",
-      "step": "management",
-      "text": "Inclisiran is given under the skin on day 1, day 90, day 180, and then once every six months.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9324773",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-f256a564a762d7cb",
       "topic": "Hyperlipidaemia",
       "step": "management",
@@ -5310,19 +4699,6 @@ const EVIDENCE = {
       "topic": "Hyperlipidaemia",
       "step": "management",
       "text": "ApoC-III is a target for a new class of drugs meant to lower triglycerides, and indirectly to prevent cardiovascular events and pancreatitis in people with hypertriglyceridaemia.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9324773",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-fb2c9ecd8d55d2dc",
-      "topic": "Hyperlipidaemia",
-      "step": "management",
-      "text": "Ezetimibe monotherapy is acceptable especially in patients who do not tolerate statins and need a modest LDL reduction, with an 18% decrease compared to placebo.",
       "population": "",
       "numbers": "",
       "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
@@ -5696,19 +5072,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-3168cad2550820ef",
-      "topic": "Hyperlipidaemia",
-      "step": "risk factors",
-      "text": "High cholesterol is more likely if you are over 50, a man, have been through the menopause, or are of South Asian or sub-Saharan African origin.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): What is high cholesterol? - High cholesterol. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/high-cholesterol/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-3699d4c9aaa55367",
       "topic": "Hyperlipidaemia",
       "step": "risk factors",
@@ -5756,19 +5119,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): What is high cholesterol? - High cholesterol. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/high-cholesterol/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-c7eb84f9fa6c8a4c",
-      "topic": "Hyperlipidaemia",
-      "step": "risk factors",
-      "text": "Familial forms of dyslipidaemia account for less than 2% of all dyslipidaemias.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9324773",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -6049,19 +5399,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-4943f0d696209151",
-      "topic": "Hypertension",
-      "step": "investigations",
-      "text": "In people with postural symptoms or risk factors for autonomic neuropathy, such as diabetes, blood pressure should also be recorded lying down and standing (after at least 1 minute); postural hypotension can be considered if systolic blood pressure falls by 20 mmHg or more and/or diastolic blood pressure falls by 10 mmHg or more.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Kulkarni S, Faconti L, Partridge S et al. Investigation and management of young-onset hypertension: British and Irish hypertension society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11239491",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-524c58931d282808",
       "topic": "Hypertension",
       "step": "investigations",
@@ -6140,19 +5477,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-67cff97ba729f782",
-      "topic": "Hypertension",
-      "step": "investigations",
-      "text": "Renal artery stenosis can be associated with resistant hypertension and/or hypertension starting at a young age, especially in women under 50; dedicated imaging (Doppler, CT or MRI) should be considered in these patients, especially with renal dysfunction (particularly on ACE inhibitor or ARB treatment), small kidney size or a history of fibromuscular dysplasia.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Clark CE, George A. Secondary hypertension for the generalist: When do you refer to hypertension specialist clinics, and how do you screen for secondary hypertension?. Clinical Medicine 2026",
-      "source_url": "https://europepmc.org/article/PMC/PMC13319879",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-6e4b026af8940eb0",
       "topic": "Hypertension",
       "step": "investigations",
@@ -6161,19 +5485,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Kulkarni S, Faconti L, Partridge S et al. Investigation and management of young-onset hypertension: British and Irish hypertension society position statement. Journal of Human Hypertension 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11239491",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-775dc7e9edcffabb",
-      "topic": "Hypertension",
-      "step": "investigations",
-      "text": "Clinic blood pressure should be measured after 3 to 5 minutes of rest, with the person seated silently, legs unfolded, back supported and the arm resting at heart height.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11717708",
       "checked_on": "2026-11-21",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -6248,32 +5559,6 @@ const EVIDENCE = {
       "topic": "Hypertension",
       "step": "investigations",
       "text": "Aortic coarctation, as a cause of secondary hypertension, is usually asymptomatic; signs may include radio-femoral delay and lower blood pressure in the lower limbs, and the recommended investigation is MR angiography or CT of the aorta.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11717708",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-e5049f5de6258c26",
-      "topic": "Hypertension",
-      "step": "investigations",
-      "text": "High blood pressure is usually considered to be present when a reading is 140/90 or higher taken by a healthcare professional, or 135/85 or higher taken at home.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 211126 (21 November 2026): High blood pressure. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/high-blood-pressure/",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-ed30cb8602cb8a0b",
-      "topic": "Hypertension",
-      "step": "investigations",
-      "text": "Blood pressure should be measured at least 3 times at 1-minute intervals, and the average of the last 2 measurements recorded.",
       "population": "",
       "numbers": "",
       "source": "Article: Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
@@ -6387,19 +5672,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-1bcfa58d59fde188",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "A recent meta-analysis in people on antihypertensive therapy showed that reducing salt by 3 grams a day lowered blood pressure by about 3.5/2 mmHg.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11717708",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-24aa3d4cde8b178e",
       "topic": "Hypertension",
       "step": "management",
@@ -6408,32 +5680,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Kulkarni S, Faconti L, Partridge S et al. Investigation and management of young-onset hypertension: British and Irish hypertension society position statement. Journal of Human Hypertension 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11239491",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-24ce9009553d99dc",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "While patients with hypertension await specialist review, for newly diagnosed patients in whom secondary causes are suspected, or aged under 40 at diagnosis, or post-partum, a drug that does not interfere with the renin-angiotensin-aldosterone system, such as amlodipine or an equivalent, is preferred as a temporary treatment, because this makes screening tests for secondary causes of hypertension easier to interpret.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Lewis P, George J, Kapil V et al. Adult hypertension referral pathway and therapeutic management: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC10803252",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-282a5391acfad46c",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "Patients with hypertensive emergencies need immediate attention, with management in most cases beginning in parallel with assessment; all international guidelines agree that the aim in the first 6 to 24 hours is a controlled but only partial reduction in mean arterial pressure, of no more than 20 to 25% and usually a fall in diastolic blood pressure of 10 to 15% or to about 110 mmHg, while aiming to keep diastolic blood pressure above 100 mmHg except in acute aortic syndromes.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Kulkarni S, Glover M, Kapil V et al. Management of hypertensive crisis: British and Irish Hypertension Society Position document. Journal of Human Hypertension 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC10539169",
       "checked_on": "2026-11-21",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -6452,32 +5698,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-3956d9b82031e2fb",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "In the investigation and treatment of young-onset hypertension, for people with blood pressure between 160 and 180 mmHg systolic and 100 to 120 mmHg diastolic, drug treatment alongside lifestyle measures should be started promptly.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Kulkarni S, Faconti L, Partridge S et al. Investigation and management of young-onset hypertension: British and Irish hypertension society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11239491",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-3a72a4885ea27ed9",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "For patients presenting with malignant hypertension there is no definite evidence on the medication of choice; calcium channel blockers such as amlodipine 5 mg or long-acting (12 to 24 hour) nifedipine 10 to 30 mg, or a low-dose beta blocker such as atenolol 25 mg, may be reasonable first choices if suspicion of an underlying phaeochromocytoma is low, and it is crucial not to use short-acting nifedipine.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Kulkarni S, Glover M, Kapil V et al. Management of hypertensive crisis: British and Irish Hypertension Society Position document. Journal of Human Hypertension 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC10539169",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-43cb427f3796f0c7",
       "topic": "Hypertension",
       "step": "management",
@@ -6491,45 +5711,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-59494a022b886f11",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "Spironolactone is the only mineralocorticoid receptor antagonist licensed in the UK for resistant hypertension and should be used as the fourth-line drug of choice; it should be started at 12.5 to 25 mg once daily (if eGFR is above 30 mL/min/1.73 m² and potassium is below 4.5 mmol/L) and can be increased to 50 mg depending on clinical response.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11717708",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-5b52a64ee63f7bef",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "The British and Irish Hypertension Society (BIHS) recommends that blood pressure targets stay the same whether blood pressure is measured in the office, by a 7-day average of home readings or by a daytime average of ambulatory readings.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Faconti L, Tantirige N, Poulter NR et al. Call to action: British and Irish hypertension society position statement on blood pressure treatment thresholds and targets. Journal of Human Hypertension 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12353784",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-6b14a2bddf108cb7",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "Postural hypotension should be checked for in people with frailty, aged over 80, with multi-morbidity, type 2 diabetes or Parkinson's disease, or with symptoms; in people with postural hypotension, blood pressure should be treated to a standing target.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Lewis P, George J, Kapil V et al. Adult hypertension referral pathway and therapeutic management: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC10803252",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-809e0e93b5f94dce",
       "topic": "Hypertension",
       "step": "management",
@@ -6538,32 +5719,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Lewis P, George J, Kapil V et al. Adult hypertension referral pathway and therapeutic management: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10803252",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-87098abef3ffca2f",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "Reducing dietary salt intake to less than 5 to 6 g a day should be encouraged in all people with hypertension.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11717708",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-89e6daf1145ac7b8",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "The BIHS position on managing malignant (accelerated) hypertension is that in uncomplicated malignant hypertension (eye changes alone) blood pressure is to be lowered within days, aiming for a gradual reduction to reach target blood pressure within weeks: for example, below 200/120 mmHg within 24 hours, below 160/100 mmHg within a week, then below 140/90 mmHg within 6 to 12 weeks.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Kulkarni S, Glover M, Kapil V et al. Management of hypertensive crisis: British and Irish Hypertension Society Position document. Journal of Human Hypertension 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC10539169",
       "checked_on": "2026-11-21",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -6590,19 +5745,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Lewis P, George J, Kapil V et al. Adult hypertension referral pathway and therapeutic management: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10803252",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-94054b1b971dd8de",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "A 6 to 8% reduction in body weight is associated with a 5/4 mmHg reduction in systolic/diastolic blood pressure, but is difficult to maintain long term.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11717708",
       "checked_on": "2026-11-21",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -6660,19 +5802,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-b3c616c3732f998a",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "The DASH (Dietary Approaches to Stop Hypertension) diet, which emphasises lean proteins, whole grains, vegetables and fruits, and low-fat dairy products, reduces blood pressure in people with hypertension (systolic reduction of 11.6 mmHg) and also in people with normal blood pressure (systolic reduction of 5.3 mmHg); it is the most notable of the individual dietary strategies.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11717708",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-b57746997a6fd623",
       "topic": "Hypertension",
       "step": "management",
@@ -6694,19 +5823,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Lewis P, George J, Kapil V et al. Adult hypertension referral pathway and therapeutic management: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC10803252",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-bcb55224ea3aea0b",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "The British and Irish Hypertension Society (BIHS) recommends an on-treatment blood pressure target below 130/80 mmHg, or as low as reasonably achievable without causing unacceptable side effects, within 6 months of starting treatment, for all adults; possible subgroups to whom this may not apply are people who are frail and/or have limited life expectancy, where higher targets may be appropriate based on clinical judgement and the individual's tolerance of treatment.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Faconti L, Tantirige N, Poulter NR et al. Call to action: British and Irish hypertension society position statement on blood pressure treatment thresholds and targets. Journal of Human Hypertension 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12353784",
       "checked_on": "2026-11-21",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -6751,19 +5867,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-dc4ccb07e32b0042",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "Drug treatment for hypertension is also recommended in individuals with blood pressure below 160/100 mmHg who are at moderate to high risk (established cardiovascular disease, diabetes, renal disease, or a QRISK3 score above 10%).",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Kulkarni S, Faconti L, Partridge S et al. Investigation and management of young-onset hypertension: British and Irish hypertension society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11239491",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-dded4dd5d0db8c01",
       "topic": "Hypertension",
       "step": "management",
@@ -6781,19 +5884,6 @@ const EVIDENCE = {
       "topic": "Hypertension",
       "step": "management",
       "text": "National and international hypertension guidelines recommend that adults with young-onset hypertension (aged under 40 at diagnosis) are reviewed by a hypertension specialist to exclude secondary causes of hypertension and optimise treatment.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Kulkarni S, Faconti L, Partridge S et al. Investigation and management of young-onset hypertension: British and Irish hypertension society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11239491",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-f2ace98a474b4955",
-      "topic": "Hypertension",
-      "step": "management",
-      "text": "In the investigation and treatment of young-onset hypertension, for people at low risk with blood pressure below 160/100 mmHg, the decision should be guided by assessment of end-organ damage: with evidence of end-organ damage, drug treatment should be started promptly; without it, lifestyle measures should be optimised, focusing on weight and reducing dietary salt and alcohol, for an interim period of 3 to 6 months.",
       "population": "",
       "numbers": "",
       "source": "Article: Kulkarni S, Faconti L, Partridge S et al. Investigation and management of young-onset hypertension: British and Irish hypertension society position statement. Journal of Human Hypertension 2024",
@@ -6881,19 +5971,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-d0a4acec8d4052df",
-      "topic": "Hypertension",
-      "step": "prognosis",
-      "text": "The Blood Pressure Lowering Treatment Trialists' Collaboration reported that the reduction in major adverse cardiovascular events was proportional to the size of the fall in systolic blood pressure, down to at least 120 mmHg in people aged under 75, with and without previous cardiovascular disease; overall, events were reduced by 10% for each 5 mmHg reduction in systolic blood pressure, with a greater effect in younger people (aged under 55: hazard ratio 0.82, 95% confidence interval 0.76 to 0.88) than in older people (aged 65 to 74: hazard ratio 0.91, 95% confidence interval 0.87 to 0.96).",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Faconti L, Tantirige N, Poulter NR et al. Call to action: British and Irish hypertension society position statement on blood pressure treatment thresholds and targets. Journal of Human Hypertension 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12353784",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-fc0a14b6911070bc",
       "topic": "Hypertension",
       "step": "prognosis",
@@ -6928,19 +6005,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11717708",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-447d8080586ada68",
-      "topic": "Hypertension",
-      "step": "risk factors",
-      "text": "In England in 2021, 9% of young adults aged 16 to 44 were reported as having hypertension, defined as a blood pressure of 140/90 mmHg or higher or taking antihypertensive medication.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Kulkarni S, Faconti L, Partridge S et al. Investigation and management of young-onset hypertension: British and Irish hypertension society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11239491",
       "checked_on": "2026-11-21",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -6985,19 +6049,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-b0ad731d3ee15989",
-      "topic": "Hypertension",
-      "step": "risk factors",
-      "text": "Corticosteroids, whether given orally, systemically or topically, may increase blood pressure; prednisolone below 7.5 mg daily is less likely to increase blood pressure.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11717708",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-c7c59b163f6badca",
       "topic": "Hypertension",
       "step": "risk factors",
@@ -7024,32 +6075,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-da0615c7e31729df",
-      "topic": "Hypertension",
-      "step": "risk factors",
-      "text": "Among people with young-onset hypertension, coarctation of the aorta, phaeochromocytoma, Cushing's syndrome and thyroid disease are rare, with a prevalence of 1% or less, whereas up to 10% may have primary hyperaldosteronism, renal artery stenosis (more commonly fibromuscular dysplasia, Takayasu arteritis or neurofibromatosis than atherosclerosis) or renal parenchymal disease.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Kulkarni S, Faconti L, Partridge S et al. Investigation and management of young-onset hypertension: British and Irish hypertension society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11239491",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-dd62b7734dc1b4ff",
-      "topic": "Hypertension",
-      "step": "risk factors",
-      "text": "Primary aldosteronism is the most common endocrine cause of secondary hypertension, with a prevalence of 2 to 6% among people with hypertension; screening should be considered in adults under 40, and where there is spontaneous or thiazide-induced hypokalaemia (serum potassium below 3.5 mmol/L), resistant hypertension, a family history or an adrenal incidentaloma found on imaging.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Clark CE, George A. Secondary hypertension for the generalist: When do you refer to hypertension specialist clinics, and how do you screen for secondary hypertension?. Clinical Medicine 2026",
-      "source_url": "https://europepmc.org/article/PMC/PMC13319879",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-f7766e580b43fd67",
       "topic": "Hypertension",
       "step": "risk factors",
@@ -7067,19 +6092,6 @@ const EVIDENCE = {
       "topic": "Hypertension",
       "step": "risk factors",
       "text": "Among treated adults with hypertension, the prevalence of resistant hypertension is reported as between 5% and 30%, but using the BIHS definition the estimated prevalence is more likely to be nearer 5 to 10%.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11717708",
-      "checked_on": "2026-11-21",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-72a67224433bf0a4",
-      "topic": "Hypertension",
-      "step": "side effects",
-      "text": "The use of spironolactone may be limited by poor tolerability in a small number of people, such as significant hyperkalaemia, gynaecomastia or erectile dysfunction in men, and menstrual irregularities and breast tenderness in women; in such situations amiloride (5 to 20 mg) can be used as an alternative.",
       "population": "",
       "numbers": "",
       "source": "Article: Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension 2024",
@@ -7117,19 +6129,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-2ccb6724d1940af5",
-      "topic": "Infective endocarditis",
-      "step": "clinical features",
-      "text": "Fever is a main sign of infective endocarditis, reported in up to 80% of patients. Large case series reported a new heart murmur in 48% of cases and worsening of a known murmur in 20%.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Nappi F, Martuscelli G, Bellomo F et al. Infective Endocarditis in High-Income Countries. Metabolites 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9329978",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-655cc08622e01cd4",
       "topic": "Infective endocarditis",
       "step": "clinical features",
@@ -7138,19 +6137,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Endocarditis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/endocarditis/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-78a804c20930d6f0",
-      "topic": "Infective endocarditis",
-      "step": "clinical features",
-      "text": "Gram-positive cocci of the staphylococcal, streptococcal and enterococcal groups cause 80–90% of infective endocarditis. In high-income countries, Staphylococcus aureus is the organism most often isolated and causes up to 30% of cases.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Nappi F, Martuscelli G, Bellomo F et al. Infective Endocarditis in High-Income Countries. Metabolites 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9329978",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -7234,19 +6220,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-460f0157c6f2d28e",
-      "topic": "Infective endocarditis",
-      "step": "investigations",
-      "text": "Recommendations for neuroimaging in infective endocarditis remain unclear; brain CT is often used when neurological symptoms are present, although brain MRI has better sensitivity for defining lesions. Clinically silent central nervous system complications such as embolisms may occur in up to 60% of patients.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC7937698",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-57d78c310ca58a8f",
       "topic": "Infective endocarditis",
       "step": "investigations",
@@ -7260,36 +6233,10 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-9ca83c82144e8d73",
-      "topic": "Infective endocarditis",
-      "step": "investigations",
-      "text": "A variable proportion of endocarditis cases, up to 10–20%, are classed as culture-negative endocarditis when no cause is documented. This is most often due to previous antibiotics or infection with fastidious slow-growing microorganisms or truly non-cultivable intracellular bacteria, such as Coxiella burnetii, Chlamydophila species, Bartonella species or Tropheryma whippelii.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC7937698",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-149026056467581b",
       "topic": "Infective endocarditis",
       "step": "management",
       "text": "If you have symptoms of endocarditis, get help from NHS 111 online or by calling 111.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Endocarditis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/endocarditis/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-396bbe5a288534d7",
-      "topic": "Infective endocarditis",
-      "step": "management",
-      "text": "People with endocarditis will receive antibiotic or antifungal medicine for 4 to 6 weeks to treat the infection, usually starting in hospital through an IV drip or injections into a vein.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Endocarditis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -7359,19 +6306,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Endocarditis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/endocarditis/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-e6477bd06b69f616",
-      "topic": "Infective endocarditis",
-      "step": "pathophysiology",
-      "text": "After initial endothelial injury or inflammation, sterile fibrin and platelet aggregates form at the injured sites. These lesions, known as non-bacterial thrombotic endocarditis, have been described in up to 2.4% of autopsies of patients with certain underlying diseases and provide an ideal site for bacteria from the bloodstream to attach.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC7937698",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -7771,19 +6705,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-57116b4d99605565",
-      "topic": "Pericarditis",
-      "step": "clinical features",
-      "text": "In a study of 471 patients with pericarditis, 7% of whom had autoimmune disease, people under 75 more often presented with chest pain, pericardial rubs and widespread ST elevation. In patients over 75, breathlessness and pericardial and pleural effusions were more common.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12263481",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-e9a7be987fbae7be",
       "topic": "Pericarditis",
       "step": "clinical features",
@@ -7831,19 +6752,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Muacevic A, Adler JR. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9683083",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-062be89a0ee55ade",
-      "topic": "Pericarditis",
-      "step": "investigations",
-      "text": "The classic ECG findings of ST elevation and PR depression occur in 60% of patients with acute pericarditis. Up to 40% present with atypical and non-diagnostic ECG findings.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12263481",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -7905,19 +6813,6 @@ const EVIDENCE = {
       "topic": "Pericarditis",
       "step": "management",
       "text": "People with pericarditis may need additional treatment. A GP may prescribe colchicine if anti-inflammatory painkillers are ineffective or pericarditis keeps recurring, steroids if colchicine is ineffective, or antibiotics if a bacterial infection is the cause.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Pericarditis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/pericarditis/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-bfa24ace7a511ee5",
-      "topic": "Pericarditis",
-      "step": "management",
-      "text": "If sudden chest pain lasts more than 15 minutes, call 999 immediately. You could be having a heart attack and need immediate treatment in hospital. Do not drive yourself to A&E. The person you speak to at 999 will give you advice about what to do.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Pericarditis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -8069,19 +6964,6 @@ const EVIDENCE = {
       "source_url": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-cb7abddb3e9cd4d4",
-      "topic": "Peripheral arterial disease",
-      "step": "clinical features",
-      "text": "A study estimated that in 2015, among people aged 25 and above, peripheral arterial disease affected 5.56% globally, with a higher estimated prevalence in high-income countries than in low-income and middle-income countries (7.37% versus 5.09%). That amounted to 236.62 million people worldwide, 72.91% of whom lived in low-income and middle-income countries.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Horváth L, Németh N, Fehér G et al. Epidemiology of Peripheral Artery Disease: Narrative Review. Life 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9320565",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "global",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -8373,19 +7255,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-26882e086d9cbdfa",
-      "topic": "Pleural effusion",
-      "step": "investigations",
-      "text": "Raised adenosine deaminase (ADA) may also be seen in non-tuberculous empyemas, which can give false positives; then a pleural fluid lymphocyte-to-neutrophil ratio above 0.75 is more strongly suggestive of tuberculous pleural effusion and can greatly improve specificity.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC13000056",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-381d6901f9eee850",
       "topic": "Pleural effusion",
       "step": "investigations",
@@ -8425,32 +7294,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-7b4587668823b2f2",
-      "topic": "Pleural effusion",
-      "step": "investigations",
-      "text": "In tuberculous pleural disease, local anaesthetic thoracoscopy has up to 100% diagnostic sensitivity but is very resource intensive, which precludes its use in many countries; in areas where tuberculosis is highly prevalent, a combination of pleural fluid adenosine deaminase, differential cell count and closed pleural biopsy is just as effective.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Li D, Jackson K, Panchal R et al. Local Anaesthetic Thoracoscopy for Pleural Effusion—A Narrative Review. Healthcare 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9601808",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "global",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-95e40c8623e2fad5",
-      "topic": "Pleural effusion",
-      "step": "investigations",
-      "text": "Tuberculous pleural effusion is typically characterised by a high neutrophil count in the very early stages of disease or in later stages consistent with empyema; lymphocytes become predominant after the initial immune response, usually about two weeks after the hypersensitivity reaction begins.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC13000056",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-b6860001949c35a1",
       "topic": "Pleural effusion",
       "step": "investigations",
@@ -8464,32 +7307,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-c270923eade29928",
-      "topic": "Pleural effusion",
-      "step": "investigations",
-      "text": "Thoracic ultrasound can suggest a malignant pleural effusion when it finds pleural thickening over 1 cm, diaphragmatic nodules or diaphragmatic thickening over 7 mm, visceral pleural thickening, or pleural irregularity or nodularity.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Ferreiro L, Suárez-Antelo J, Álvarez-Dobaño JM et al. Malignant Pleural Effusion: Diagnosis and Management. Canadian Respiratory Journal 2020",
-      "source_url": "https://europepmc.org/article/PMC/PMC7695997",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-c89584bc7aad8f9d",
-      "topic": "Pleural effusion",
-      "step": "investigations",
-      "text": "Tuberculous pleural effusions typically appear pale yellow and are exudates, and cytology characteristically shows lymphocytosis, with lymphocytes making up more than 50% of total nucleated cells and in most cases more than 75%.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC13000056",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-c9a40f3825c9d187",
       "topic": "Pleural effusion",
       "step": "investigations",
@@ -8498,19 +7315,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Li D, Jackson K, Panchal R et al. Local Anaesthetic Thoracoscopy for Pleural Effusion—A Narrative Review. Healthcare 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9601808",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-cb3a52feeb20f136",
-      "topic": "Pleural effusion",
-      "step": "investigations",
-      "text": "Uncomplicated tuberculous pleural fluid usually has a pH above 7.3 and, consistent with an exudate, raised lactate dehydrogenase (LDH) compared with serum and a protein concentration that may exceed 5 g/dL.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC13000056",
       "checked_on": "2026-11-27",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -8659,45 +7463,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-826cc0ade2bec308",
-      "topic": "Pleural effusion",
-      "step": "prognosis",
-      "text": "Patients with tuberculous pleural effusion are generally younger than those with pulmonary tuberculosis, although in industrialised countries tuberculous pleuritis more often reflects reactivation and patients tend to be older; even when symptoms are mild, up to 65% of these cases may progress to active pulmonary tuberculosis within two years, which makes early diagnosis and prompt treatment important.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC13000056",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-895acb9fef54d07b",
-      "topic": "Pleural effusion",
-      "step": "prognosis",
-      "text": "In the LENT prognostic score for malignant pleural effusions, the risk categories are low risk (total score 0 to 1, median survival 319 days), moderate risk (score 2 to 4, median survival 130 days) and high risk (score 5 to 7, median survival 44 days).",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Ferreiro L, Suárez-Antelo J, Álvarez-Dobaño JM et al. Malignant Pleural Effusion: Diagnosis and Management. Canadian Respiratory Journal 2020",
-      "source_url": "https://europepmc.org/article/PMC/PMC7695997",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-c8bad273894a929a",
-      "topic": "Pleural effusion",
-      "step": "prognosis",
-      "text": "In malignant pleural effusion, survival was 5.5 months for lung cancer patients in a recent study, whereas overall survival for all types of cancer ranged from 3 to 12 months, depending on the type of tumour and the patient's comorbidities.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Ferreiro L, Suárez-Antelo J, Álvarez-Dobaño JM et al. Malignant Pleural Effusion: Diagnosis and Management. Canadian Respiratory Journal 2020",
-      "source_url": "https://europepmc.org/article/PMC/PMC7695997",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-d1c6fbb50a2f1e2e",
       "topic": "Pleural effusion",
       "step": "prognosis",
@@ -8774,19 +7539,6 @@ const EVIDENCE = {
       "checked_on": "2026-11-27",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-f1a21d0a36fd304e",
-      "topic": "Pleural effusion",
-      "step": "risk factors",
-      "text": "Tuberculous pleural effusion may result from a primary infection acquired in the preceding 6 to 12 weeks or, more commonly, from reactivation of latent tuberculosis triggered by diseases (such as solid or haematological malignancies) or systemic treatments (prolonged steroids, antiblastic and biologic therapies) that depress cell-mediated immunity.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC13000056",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
     }
   ],
   "Pulmonary embolism": [
@@ -8825,19 +7577,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Pulmonary embolism. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-b628eb5e4bbc782c",
-      "topic": "Pulmonary embolism",
-      "step": "clinical features",
-      "text": "Massive pulmonary embolism (PE) occurs in about 5% of patients with PE, carries a mortality rate of 18 to 65%, and is defined as PE with sustained hypotension (systolic blood pressure below 90 mmHg for at least 15 minutes), the need for inotropic support, or persistent bradycardia (heart rate below 40 bpm with signs or symptoms of shock).",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Bryce YC, Perez-Johnston R, Bryce EB et al. Pathophysiology of right ventricular failure in acute pulmonary embolism and chronic thromboembolic pulmonary hypertension: a pictorial essay for the interventional radiologist. Insights into Imaging 2019",
-      "source_url": "https://europepmc.org/article/PMC/PMC6375098",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -8947,45 +7686,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-5c7f69a796d544d5",
-      "topic": "Pulmonary embolism",
-      "step": "investigations",
-      "text": "Pulmonary embolism (PE) can be classified as low-risk, intermediate-risk (or submassive) or high-risk, based on hemodynamic stability and right ventricular strain: hemodynamically unstable (systolic blood pressure below 90 mmHg, a drop of 40 mmHg or more from baseline, or hypotension requiring inotropes or vasopressors) is high-risk; among stable patients, no right heart strain is low-risk and right heart strain is intermediate-risk.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9504600",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-64daa6b78eb49ead",
-      "topic": "Pulmonary embolism",
-      "step": "investigations",
-      "text": "In risk stratification of acute PE, patients with patent hemodynamic instability are considered high-risk according to the ESC criteria, with hemodynamic instability defined as systolic blood pressure below 90 mmHg for more than 15 minutes in the absence of hypovolaemia, sepsis or arrhythmia, and/or the need for vasopressors together with end-organ hypoperfusion.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Leidi A, Bex S, Righini M et al. Risk Stratification in Patients with Acute Pulmonary Embolism: Current Evidence and Perspectives. Journal of Clinical Medicine 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9104204",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-679c142a8ec99820",
-      "topic": "Pulmonary embolism",
-      "step": "investigations",
-      "text": "Patients with elevated cardiac biomarker concentrations (especially a positive cardiac troponin test) and imaging evidence of right ventricular dysfunction should be classed as intermediate-high risk and must be closely monitored for the first two to three days to detect hemodynamic decompensation and the need for rescue reperfusion therapy.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9504600",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-abb4d0fb261d977b",
       "topic": "Pulmonary embolism",
       "step": "investigations",
@@ -9038,19 +7738,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-15914ab739d5125b",
-      "topic": "Pulmonary embolism",
-      "step": "management",
-      "text": "Anticoagulant treatment for a pulmonary embolism is needed for at least 3 months.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Pulmonary embolism. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-2ea1ceff028f098e",
       "topic": "Pulmonary embolism",
       "step": "management",
@@ -9085,19 +7772,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: Leidi A, Bex S, Righini M et al. Risk Stratification in Patients with Acute Pulmonary Embolism: Current Evidence and Perspectives. Journal of Clinical Medicine 2022",
       "source_url": "https://europepmc.org/article/PMC/PMC9104204",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-3401b17c8aee2991",
-      "topic": "Pulmonary embolism",
-      "step": "management",
-      "text": "In intermediate-risk pulmonary embolism (PE), systemic thrombolysis has debatable mortality benefit, and most studies showed a significant association with increased bleeding, including intracranial haemorrhage, especially with increasing age; thrombolysis does have a short-term benefit and can be considered in patients under 75 years of age.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9504600",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -9259,19 +7933,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-994aad226a91f8d7",
-      "topic": "Pulmonary embolism",
-      "step": "pathophysiology",
-      "text": "With pulmonary emboli, in patients without pre-existing cardiopulmonary disease, 25 to 30% of the pulmonary vasculature must be occluded before the pulmonary artery pressure rises and increases right ventricular afterload; the right ventricle compensates until more than 50 to 75% of the pulmonary vasculature is obstructed by emboli, with a pulmonary artery pressure increase above 40 mmHg.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Bryce YC, Perez-Johnston R, Bryce EB et al. Pathophysiology of right ventricular failure in acute pulmonary embolism and chronic thromboembolic pulmonary hypertension: a pictorial essay for the interventional radiologist. Insights into Imaging 2019",
-      "source_url": "https://europepmc.org/article/PMC/PMC6375098",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-a1ac483164ae7910",
       "topic": "Pulmonary embolism",
       "step": "pathophysiology",
@@ -9350,19 +8011,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-0ecfa4c218f05598",
-      "topic": "Pulmonary embolism",
-      "step": "prognosis",
-      "text": "Of all pulmonary embolism (PE), massive PE makes up about 5% with a mortality of 18 to 65%, submassive PE about 40% with a mortality of 5 to 25%, and simple PE about 55% with a mortality of up to 1%.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Bryce YC, Perez-Johnston R, Bryce EB et al. Pathophysiology of right ventricular failure in acute pulmonary embolism and chronic thromboembolic pulmonary hypertension: a pictorial essay for the interventional radiologist. Insights into Imaging 2019",
-      "source_url": "https://europepmc.org/article/PMC/PMC6375098",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-2a261a9a209f4466",
       "topic": "Pulmonary embolism",
       "step": "prognosis",
@@ -9389,32 +8037,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-5c54e590d0ee60a9",
-      "topic": "Pulmonary embolism",
-      "step": "prognosis",
-      "text": "Pulmonary embolism (PE) is the third most common cause of cardiovascular death (after myocardial infarction and stroke), and more than 600,000 cases are believed to occur in the USA each year.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Bryce YC, Perez-Johnston R, Bryce EB et al. Pathophysiology of right ventricular failure in acute pulmonary embolism and chronic thromboembolic pulmonary hypertension: a pictorial essay for the interventional radiologist. Insights into Imaging 2019",
-      "source_url": "https://europepmc.org/article/PMC/PMC6375098",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-8f3afa863b4de516",
-      "topic": "Pulmonary embolism",
-      "step": "prognosis",
-      "text": "About 45% of patients with pulmonary embolism (PE) have right ventricular compromise, which carries a mortality of up to 25% when the patient is normotensive and up to 65% with hypotension.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Bryce YC, Perez-Johnston R, Bryce EB et al. Pathophysiology of right ventricular failure in acute pulmonary embolism and chronic thromboembolic pulmonary hypertension: a pictorial essay for the interventional radiologist. Insights into Imaging 2019",
-      "source_url": "https://europepmc.org/article/PMC/PMC6375098",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-e9c3a15aa2fa7c95",
       "topic": "Pulmonary embolism",
       "step": "prognosis",
@@ -9423,19 +8045,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Pulmonary embolism. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-00161f440cb201a7",
-      "topic": "Pulmonary embolism",
-      "step": "risk factors",
-      "text": "Strong risk factors for venous thromboembolism include fracture of the lower limb, hip or knee replacement, spinal cord injury; hospitalization for heart failure, atrial fibrillation or flutter, or myocardial infarction (within the previous 3 months); major trauma; previous VTE; antiphospholipid syndrome; and thrombophilia (homozygous Factor V of Leiden or prothrombin 20210, antithrombin deficiency and combination thrombophilia).",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC9964264",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -9480,45 +8089,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-51c960e0d40ae144",
-      "topic": "Pulmonary embolism",
-      "step": "risk factors",
-      "text": "Factors that give a risk for VTE were broadly classified, based on large observational studies, by the 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism, developed in collaboration with the European Respiratory Society (ERS), into weak (odds ratio below 2), moderate (odds ratio 2 to 9) and strong (odds ratio above 9); not all identified factors give the same risk.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC9964264",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-7902e43de4a40081",
-      "topic": "Pulmonary embolism",
-      "step": "risk factors",
-      "text": "Deep vein thrombosis (DVT) can sometimes happen on long journeys when sitting in the same position for a long time, and the risk is higher when travelling for 4 hours or more by plane, train or car.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Pulmonary embolism. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-7c21e95a8cacbfa8",
-      "topic": "Pulmonary embolism",
-      "step": "risk factors",
-      "text": "In cancer, the risk of VTE is highest in the first 3 months after cancer diagnosis (odds ratio 53.5, 95% CI 8 to 334.4), probably related to cancer treatments (surgery, chemotherapy or radiotherapy).",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC9964264",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-9d2277d7f1f65363",
       "topic": "Pulmonary embolism",
       "step": "risk factors",
@@ -9536,19 +8106,6 @@ const EVIDENCE = {
       "topic": "Pulmonary embolism",
       "step": "risk factors",
       "text": "Moderate risk factors for venous thromboembolism include arthroscopic knee surgery; autoimmune diseases (Sjogren's syndrome, rheumatoid arthritis, systemic lupus erythematosus, vasculitis and systemic sclerosis); blood transfusion or erythropoiesis-stimulating agents; central venous lines, intravenous catheters and leads; chronic congestive heart failure or respiratory failure; hormone replacement therapy, in vitro fertilization or oral contraceptive therapy; infection (specifically pneumonia, urinary tract infection and HIV); inflammatory bowel disease; cancer (highest risk in metastatic disease) or chemotherapy; paralytic stroke; superficial vein thrombosis; and thrombophilia.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC9964264",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-ad4ff7a26c2f636b",
-      "topic": "Pulmonary embolism",
-      "step": "risk factors",
-      "text": "Weak risk factors for venous thromboembolism include bed rest for more than 3 days or prolonged travel; cardiovascular risk factors (diabetes mellitus, arterial hypertension, obesity); being elderly; minor surgery; pregnancy or the puerperium; and varicose veins.",
       "population": "",
       "numbers": "",
       "source": "Article: Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences 2023",
@@ -9586,75 +8143,10 @@ const EVIDENCE = {
   ],
   "Respiratory failure": [
     {
-      "id": "open-7f0b92380f3e4832",
-      "topic": "Respiratory failure",
-      "step": "clinical features",
-      "text": "Clinical signs of acute hypoxaemic respiratory failure include a respiratory rate above 25 breaths per minute, use of the accessory respiratory muscles, paradoxical abdominal breathing, cyanosis, dyspnoea and breathlessness.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11486880",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-6f8a072494c27dcc",
-      "topic": "Respiratory failure",
-      "step": "complications",
-      "text": "In a large retrospective cohort of 19,593 patients admitted to five ICUs in the United Kingdom, exposure to hyperoxia (PaO2 of 100 mm Hg or more), increased the risk of death, whatever its duration, compared with patients not exposed to hyperoxia.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11486880",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-8495d8b3c88ce44c",
       "topic": "Respiratory failure",
       "step": "complications",
       "text": "Animal studies have consistently shown that exposure to a high FiO2 can cause respiratory failure and early death; but whereas ventilator-induced lung injury is well established, specific lung lesions caused by oxygen toxicity remain hypothetical.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11486880",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-84cde6c72d15f56a",
-      "topic": "Respiratory failure",
-      "step": "complications",
-      "text": "Among patients with acute hypoxaemic respiratory failure, a vast majority have bilateral pulmonary infiltrates on chest radiograph and could be considered to meet ARDS criteria; however, because the Berlin definition requires the PaO2/FiO2 ratio to be measured with positive airway pressure of at least 5 cmH2O, patients treated with conventional oxygen or high-flow nasal oxygen still cannot be considered to have ARDS.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11486880",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-11c09cc10abcbcd0",
-      "topic": "Respiratory failure",
-      "step": "investigations",
-      "text": "According to the expert panel for these oxygen therapy guidelines, acute hypoxaemic respiratory failure can be defined as a PaO2 below 60 mm Hg or an SpO2 below 90% on room air, or a PaO2/FiO2 ratio of 300 mm Hg or less in patients receiving oxygen therapy.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11486880",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-2f7a1356080a229f",
-      "topic": "Respiratory failure",
-      "step": "investigations",
-      "text": "Whatever the oxygenation strategy, hypoxaemia can be considered severe at a PaO2/FiO2 ratio of 100 mm Hg or below, moderate at 101 to 200 mm Hg and mild at 201 to 300 mm Hg, as in patients with acute respiratory distress syndrome (ARDS).",
       "population": "",
       "numbers": "",
       "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
@@ -9824,45 +8316,6 @@ const EVIDENCE = {
       "topic": "Respiratory failure",
       "step": "pathophysiology",
       "text": "Patients with acute respiratory failure almost always develop gas exchange derangements that may result in hypercapnia.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Morales-Quinteros L, Camprubí-Rimblas M, Bringué J et al. The role of hypercapnia in acute respiratory failure. Intensive Care Medicine Experimental 2019",
-      "source_url": "https://europepmc.org/article/PMC/PMC6658637",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-f35f562a84df1665",
-      "topic": "Respiratory failure",
-      "step": "pathophysiology",
-      "text": "Acute hypercapnic respiratory failure, also called type 2, is a ventilation failure defined by an arterial carbon dioxide pressure (PaCO2) above 45 mm Hg and a pH below 7.35, indicating respiratory acidosis, and is not included in acute hypoxaemic respiratory failure.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11486880",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-6469b90fa04ef8c4",
-      "topic": "Respiratory failure",
-      "step": "prognosis",
-      "text": "In a large retrospective cohort of 152,680 patients admitted to 150 ICUs, hypoxaemia in the first 24 hours after admission was associated with an increased risk of death.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11486880",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-ee769bde4e63ef1c",
-      "topic": "Respiratory failure",
-      "step": "prognosis",
-      "text": "In a post hoc analysis of three prospective non-interventional international studies in ARDS patients, severe hypercapnia (PaCO2 above 50 mm Hg) was associated with higher mortality and more organ failures than normocapnia, and acidosis, or hypercapnia combined with acidosis, independently increased the risk of death in the intensive care unit.",
       "population": "",
       "numbers": "",
       "source": "Article: Morales-Quinteros L, Camprubí-Rimblas M, Bringué J et al. The role of hypercapnia in acute respiratory failure. Intensive Care Medicine Experimental 2019",
@@ -10361,19 +8814,6 @@ const EVIDENCE = {
       "topic": "Stroke",
       "step": "management",
       "text": "Medicines for a stroke, often given long term, include anticoagulants to stop blood clots forming, medicines to lower blood pressure and statins to lower cholesterol.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 301126 (30 November 2026): Treatment for a stroke. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/stroke/treatment/",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-7fd2c728a4b5ce0d",
-      "topic": "Stroke",
-      "step": "management",
-      "text": "Stroke treatment depends on its type and, in the first 24 hours, may include medicine to remove brain blood clots, called thrombolysis; surgery to remove a clot, called thrombectomy, or drain fluid from the brain; and a procedure to prevent pressure building inside the skull or brain.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Treatment for a stroke. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",

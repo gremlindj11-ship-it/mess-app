@@ -283,7 +283,198 @@ const ITEMS = {
     "idea": "In AF, medicines such as beta blockers control the rate and rhythm, and anticoagulants lower the risk of clots and stroke."
    }
   ],
-  "cards": []
+  "cards": [
+   {
+    "id": "af-what",
+    "kind": "recall",
+    "front": "What is atrial fibrillation?",
+    "back": "A heart rhythm problem in which the heartbeat is not steady.",
+    "rows": [
+     2
+    ],
+    "story_step": "What it is"
+   },
+   {
+    "id": "af-system",
+    "kind": "recall",
+    "front": "In which of the heart's systems does the problem behind atrial fibrillation lie?",
+    "back": "The electrical system that makes the heart beat.",
+    "rows": [
+     12
+    ],
+    "story_step": "What it is"
+   },
+   {
+    "id": "af-fibrosis-how",
+    "kind": "why",
+    "front": "How is fibrosis thought to keep atrial fibrillation going?",
+    "back": "Extra fibroblasts and matrix break up muscle bundles and gap junctions, slowing conduction and causing blocks.",
+    "rows": [
+     18
+    ],
+    "story_step": "What it is"
+   },
+   {
+    "id": "af-inflammation",
+    "kind": "why",
+    "front": "What does inflammation contribute to in atrial fibrillation?",
+    "back": "Structural and electrophysiological atrial remodelling.",
+    "rows": [
+     19
+    ],
+    "story_step": "What it is"
+   },
+   {
+    "id": "af-cause-fix",
+    "kind": "recall",
+    "front": "If another condition or a medicine is causing atrial fibrillation, what can improve symptoms?",
+    "back": "Treating that condition or stopping that medicine.",
+    "rows": [
+     10
+    ],
+    "story_step": "Why it happens"
+   },
+   {
+    "id": "af-rate-symptom",
+    "kind": "recall",
+    "front": "Above what heart rate does a fast heartbeat count as a symptom of atrial fibrillation?",
+    "back": "100 beats per minute.",
+    "rows": [
+     3
+    ],
+    "story_step": "How it shows"
+   },
+   {
+    "id": "af-silent",
+    "kind": "trap",
+    "front": "How is atrial fibrillation sometimes found when it causes no symptoms?",
+    "back": "At a routine check-up or during tests for something else.",
+    "rows": [
+     4
+    ],
+    "story_step": "How it shows"
+   },
+   {
+    "id": "af-paroxysmal",
+    "kind": "recall",
+    "front": "Paroxysmal atrial fibrillation: how do the symptoms behave?",
+    "back": "They start and stop on their own.",
+    "rows": [
+     5
+    ],
+    "story_step": "How it shows"
+   },
+   {
+    "id": "af-persistent",
+    "kind": "recall",
+    "front": "In which pattern of atrial fibrillation do symptoms stop after treatment?",
+    "back": "Persistent atrial fibrillation.",
+    "rows": [
+     5
+    ],
+    "story_step": "How it shows"
+   },
+   {
+    "id": "af-permanent",
+    "kind": "recall",
+    "front": "Permanent atrial fibrillation: how do the symptoms behave?",
+    "back": "They may be present all the time.",
+    "rows": [
+     5
+    ],
+    "story_step": "How it shows"
+   },
+   {
+    "id": "af-symptom-trap",
+    "kind": "trap",
+    "front": "In intermittent atrial fibrillation, how well do symptoms match the heart rhythm?",
+    "back": "Poorly: symptoms are non-specific and may come from other conditions.",
+    "rows": [
+     21
+    ],
+    "story_step": "How it shows"
+   },
+   {
+    "id": "af-refer",
+    "kind": "recall",
+    "front": "A GP thinks a person may have atrial fibrillation. Who do they refer them to?",
+    "back": "A heart specialist.",
+    "rows": [
+     6
+    ],
+    "story_step": "Tests"
+   },
+   {
+    "id": "af-stroke-fold",
+    "kind": "recall",
+    "front": "Without treatment, by how much does atrial fibrillation raise the risk of ischaemic stroke?",
+    "back": "Five-fold.",
+    "rows": [
+     20
+    ],
+    "story_step": "Why it matters"
+   },
+   {
+    "id": "af-stroke-share",
+    "kind": "recall",
+    "front": "What share of strokes is linked to atrial fibrillation?",
+    "back": "One in every five.",
+    "rows": [
+     20
+    ],
+    "story_step": "Why it matters"
+   },
+   {
+    "id": "af-anticoag",
+    "kind": "recall",
+    "front": "What are anticoagulants given for in atrial fibrillation?",
+    "back": "To lower the risk of blood clots or stroke.",
+    "rows": [
+     8
+    ],
+    "story_step": "Treatment"
+   },
+   {
+    "id": "af-ablation",
+    "kind": "recall",
+    "front": "What does ablation do in atrial fibrillation?",
+    "back": "Destroys a section of the heart using burning, freezing or high-energy electrical pulses.",
+    "rows": [
+     9
+    ],
+    "story_step": "Treatment"
+   },
+   {
+    "id": "af-cardioversion",
+    "kind": "recall",
+    "front": "What does electrical cardioversion do?",
+    "back": "Resets the heart rhythm.",
+    "rows": [
+     9
+    ],
+    "story_step": "Treatment"
+   },
+   {
+    "id": "af-999",
+    "kind": "recall",
+    "front": "With a fast or irregular heartbeat now, which one-sided symptom means calling 999?",
+    "back": "Weakness or numbness on one side of the face or body.",
+    "rows": [
+     15
+    ],
+    "story_step": "When to call 999"
+   },
+   {
+    "id": "af-chagas",
+    "kind": "why",
+    "front": "Which infection causes a hypercoagulable state in chronic Chagas cardiomyopathy?",
+    "back": "T. cruzi infection.",
+    "rows": [
+     24
+    ],
+    "story_step": "Elsewhere in the world"
+   }
+  ]
  },
  "Heart failure": {
   "order": "students",
@@ -893,78 +1084,6 @@ const ITEMS = {
     "idea": "The direction of the discrepancy matters: raised blood pressure outside the clinic with normal clinic readings is masked hypertension."
    },
    {
-    "id": "hbp-standing-pressure",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Groups that change the plan",
-    "stem": "An adult with diabetes feels dizzy on getting out of a chair and has a seated clinic blood pressure recorded.",
-    "task": "Which additional blood pressure measurements address the symptom?",
-    "options": [
-     {
-      "t": "Repeat seated measurements at 1-minute intervals",
-      "role": "elsewhere",
-      "rows": [
-       4,
-       17
-      ],
-      "why": "The routine repeat-measurement protocol uses readings at 1-minute intervals, while this presentation calls for comparing lying and standing pressures."
-     },
-     {
-      "t": "Measure lying and after standing for at least 1 minute",
-      "role": "key",
-      "rows": [
-       17
-      ]
-     },
-     {
-      "t": "Record morning and evening readings at home",
-      "role": "elsewhere",
-      "rows": [
-       12,
-       17
-      ],
-      "why": "Morning and evening measurements are part of the home monitoring protocol, while postural symptoms specifically call for lying and standing readings."
-     }
-    ],
-    "idea": "Postural symptoms or a risk factor for autonomic neuropathy such as diabetes call for lying and standing measurements, with the standing reading taken after at least 1 minute."
-   },
-   {
-    "id": "hbp-aldosteronism-clue",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "Looking for a cause",
-    "stem": "An adult with hypertension develops hypokalaemia on a thiazide.",
-    "task": "Which secondary cause should be considered for screening?",
-    "options": [
-     {
-      "t": "Phaeochromocytoma or paraganglioma",
-      "role": "elsewhere",
-      "rows": [
-       30,
-       28
-      ],
-      "why": "Headache, palpitations and excessive sweating with paroxysmal or sustained hypertension can suggest these tumours, while thiazide-induced hypokalaemia supports considering screening for primary aldosteronism."
-     },
-     {
-      "t": "Obstructive sleep apnoea",
-      "role": "elsewhere",
-      "rows": [
-       32,
-       28
-      ],
-      "why": "Snoring, daytime sleepiness, raised body mass index or neck circumference and non-dipping ambulatory blood pressure are clues to sleep apnoea, while thiazide-induced hypokalaemia points to considering screening for primary aldosteronism."
-     },
-     {
-      "t": "Primary aldosteronism",
-      "role": "key",
-      "rows": [
-       28
-      ]
-     }
-    ],
-    "idea": "Both spontaneous and thiazide-induced hypokalaemia are reasons to consider screening for primary aldosteronism."
-   },
-   {
     "id": "hbp-radiofemoral-delay",
     "kind": "next step",
     "answer_first": true,
@@ -1001,40 +1120,6 @@ const ITEMS = {
     "idea": "Radio-femoral delay and lower leg blood pressure suggest aortic coarctation, for which MR angiography or CT of the aorta is recommended."
    },
    {
-    "id": "hbp-treatment-threshold",
-    "kind": "threshold",
-    "answer_first": true,
-    "story_step": "Starting a drug, and the target",
-    "stem": "An adult follows diet and lifestyle advice and records sustained raised home blood pressure.",
-    "task": "What is the BIHS minimum sustained home blood pressure threshold for starting antihypertensive drugs, whatever the cardiovascular risk?",
-    "options": [
-     {
-      "t": "135/85 mmHg",
-      "role": "key",
-      "rows": [
-       58
-      ]
-     },
-     {
-      "t": "140/90 mmHg",
-      "role": "elsewhere",
-      "rows": [
-       2
-      ],
-      "why": "140/90 mmHg is the usual threshold for identifying high blood pressure in a reading taken by a healthcare professional, while the question asks about home readings."
-     },
-     {
-      "t": "Above 180/120 mmHg",
-      "role": "elsewhere",
-      "rows": [
-       83
-      ],
-      "why": "Above 180/120 mmHg calls for urgent assessment, a different decision from starting drug treatment for confirmed hypertension."
-     }
-    ],
-    "idea": "The BIHS uses a sustained out-of-office pressure of 135/85 mmHg or higher despite diet and lifestyle advice to confirm hypertension for this recommendation."
-   },
-   {
     "id": "hbp-acute-organ-damage",
     "kind": "next step",
     "answer_first": true,
@@ -1069,64 +1154,9 @@ const ITEMS = {
      }
     ],
     "idea": "Acute pulmonary oedema with raised blood pressure is a hypertensive emergency. Life-threatening target-organ damage changes the referral to emergency or same-day."
-   },
-   {
-    "id": "hbp-severe-without-damage",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Severe and emergency",
-    "stem": "Urgent assessment finds severe hypertension without life-threatening end-organ damage.",
-    "task": "Which approach to lowering blood pressure is appropriate?",
-    "options": [
-     {
-      "t": "Use oral therapy and lower the pressure over days to weeks",
-      "role": "key",
-      "rows": [
-       84
-      ]
-     },
-     {
-      "t": "Use intravenous therapy to lower pressure to normal over hours",
-      "role": "do not",
-      "rows": [
-       84,
-       88
-      ],
-      "why": "Severe hypertension without life-threatening end-organ damage calls for oral treatment and reduction over days to weeks."
-     },
-     {
-      "t": "Aim for a partial reduction in mean arterial pressure within 6 to 24 hours",
-      "role": "elsewhere",
-      "rows": [
-       87
-      ],
-      "why": "A controlled partial fall in mean arterial pressure over the first 6 to 24 hours is the aim in hypertensive emergencies, while this case has no life-threatening end-organ damage."
-     }
-    ],
-    "idea": "In severe hypertension without life-threatening end-organ damage, lower blood pressure over days to weeks using oral therapy."
    }
   ],
   "cards": [
-   {
-    "id": "hbp-clinic-threshold",
-    "kind": "trap",
-    "front": "From what blood pressure is a reading taken by a healthcare professional usually considered high?",
-    "back": "140/90 mmHg or higher.",
-    "rows": [
-     2
-    ],
-    "story_step": "What counts as high"
-   },
-   {
-    "id": "hbp-home-threshold",
-    "kind": "trap",
-    "front": "From what blood pressure is a home reading usually considered high?",
-    "back": "135/85 mmHg or higher.",
-    "rows": [
-     2
-    ],
-    "story_step": "What counts as high"
-   },
    {
     "id": "hbp-confirm",
     "kind": "recall",
@@ -1258,16 +1288,6 @@ const ITEMS = {
     "story_step": "What it damages, and looking for it"
    },
    {
-    "id": "hbp-salt",
-    "kind": "recall",
-    "front": "To below what daily amount of salt, given as a range in grams (x to y g), should people with hypertension be encouraged to cut their intake?",
-    "back": "Less than 5 to 6 g per day.",
-    "rows": [
-     51
-    ],
-    "story_step": "Lifestyle, for everyone"
-   },
-   {
     "id": "hbp-lifestyle",
     "kind": "recall",
     "front": "Which people with hypertension should be offered advice on lifestyle changes?",
@@ -1284,16 +1304,6 @@ const ITEMS = {
     "back": "135/85 mmHg or higher, despite diet and lifestyle advice.",
     "rows": [
      58
-    ],
-    "story_step": "Starting a drug, and the target"
-   },
-   {
-    "id": "hbp-target-setting",
-    "kind": "trap",
-    "front": "How do British and Irish Hypertension Society treatment targets compare between clinic readings, a 7-day home average and a daytime ambulatory average?",
-    "back": "The society recommends the same target for each of these measurement settings.",
-    "rows": [
-     72
     ],
     "story_step": "Starting a drug, and the target"
    },
@@ -1354,16 +1364,6 @@ const ITEMS = {
     "back": "A hypertension specialist should review them to exclude secondary causes and optimise treatment.",
     "rows": [
      81
-    ],
-    "story_step": "Groups that change the plan"
-   },
-   {
-    "id": "hbp-postural-target",
-    "kind": "trap",
-    "front": "Which blood pressure target should guide treatment in someone with postural hypotension?",
-    "back": "A standing blood pressure target.",
-    "rows": [
-     18
     ],
     "story_step": "Groups that change the plan"
    }

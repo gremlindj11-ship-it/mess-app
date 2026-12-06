@@ -30,6 +30,8 @@ const CS = file.cards, WRITER = String(file.writer || '').toLowerCase();
 const fam = (n) => /codex|gpt|openai/.test(n) ? 'gpt' : /claude|anthropic/.test(n) ? 'claude' : /gemini|google/.test(n) ? 'gemini' : n;
 const CF = ['claims.csv', 'statements.csv'].find(f => existsSync(join(dir, f))) || 'statements.csv', claims = existsSync(join(dir, CF)) ? objs(join(dir, CF)) : [];
 const cons = existsSync(join(dir, 'consensus.csv')) ? Object.fromEntries(objs(join(dir, 'consensus.csv')).map(r => [r.row, r.status])) : {};
+// numbers.csv decides holds too, so a stale consensus.csv can't let a held row through
+if (existsSync(join(dir, 'numbers.csv'))) for (const n of objs(join(dir, 'numbers.csv'))) if (n.result === 'held') cons[n.row] = 'held';
 const claim = (n) => claims[n - 2], sentence = (c) => `${c.subject} ${c.relation} ${c.object}`.replace(/\s+/g, ' ').trim();
 const nums = (s) => (String(s).replace(/(\d),(\d{3})/g, '$1$2').match(/\d+(\.\d+)?/g) || []);
 const wc = (s) => String(s || '').trim().split(/\s+/).filter(Boolean).length;
@@ -38,7 +40,7 @@ const steps = existsSync(join(dir, 'story.json')) ? (JSON.parse(readFileSync(joi
 const stamp = (c) => sha(JSON.stringify([c.front, c.back, c.rows, c.kind])).slice(0, 12);
 
 // ---- The flaw check ----
-const KINDS = ['recall', 'why', 'trap'], fail = [], warn = [], seen = new Set(), fronts = new Set();
+const KINDS = ['recall', 'why', 'trap'], fail = [], warn = [], seen = new Set(), fronts = new Set(), heldItems = new Set(); // heldItems: rest on a row the numbers check holds; left out, not a fault
 for (const c of CS) {
   const F = (m) => fail.push(`${c.id || '(no id)'}: ${m}`), W = (m) => warn.push(`${c.id}: ${m}`);
   if (!/^[a-z0-9-]{3,60}$/.test(c.id || '') || seen.has(c.id)) F('needs its own id (lowercase letters, numbers, dashes)'); seen.add(c.id);
@@ -56,7 +58,7 @@ for (const c of CS) {
   if (/\b(always|never)\b/i.test(c.front)) W('an absolute in the front: check the rows say it as strongly');
   if (steps && c.story_step && !steps.includes(c.story_step)) F(`story_step "${c.story_step}" is not a step heading in story.json`);
   if (!Array.isArray(c.rows) || !c.rows.length) { F('points to no statement row'); continue; }
-  for (const n of c.rows) { if (!claim(n)) F(`points to row ${n}, which isn't in ${CF}`); else if (cons[n] !== 'agreed') F(`rests on row ${n}, which is not agreed`); }
+  for (const n of c.rows) { if (!claim(n)) F(`points to row ${n}, which isn't in ${CF}`); else if (cons[n] === 'held') heldItems.add(c.id); else if (cons[n] !== 'agreed') F(`rests on row ${n}, which is not agreed`); }
   const pool = c.rows.map(claim).filter(Boolean).map(x => sentence(x) + ' ' + x.numbers + ' ' + x.source_quote).join(' '), have = new Set(nums(pool));
   for (const x of nums(c.front + ' ' + c.back)) if (!have.has(x)) F(`the number ${x} is in none of its rows`);
 }
@@ -70,7 +72,7 @@ const agreed = (c) => passed(c).length >= 2;
 
 // ---- The by-hand check ----
 // --agreed-json: the agreed cards, for tools/build-items.mjs. None if the flaw check fails.
-if (process.argv.includes('--agreed-json')) { process.stdout.write(JSON.stringify(fail.length ? [] : CS.filter(agreed))); process.exit(0); }
+if (process.argv.includes('--agreed-json')) { process.stdout.write(JSON.stringify(fail.length ? [] : CS.filter(c => !heldItems.has(c.id) && agreed(c)))); process.exit(0); }
 const PACKET = opt('--packet'), ANSWERS = opt('--answers'), NAME = opt('--name').toLowerCase();
 const PROMPT = `You are checking flashcards for Mess, a free study site for medical students. You did not write them. Try to break each one. Work only from the card and the quotes given here, never from memory.
 For every item, in this order:
