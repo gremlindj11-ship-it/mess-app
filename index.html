@@ -9,6 +9,7 @@
 
 <script src="app/js/mailpanel.js" defer></script>
 <script src="site-visits.js" defer></script>
+<script src="home.js" defer></script>
 </head>
 <body class="home">
 <a class="skip" href="#main">Skip to content</a>
@@ -37,26 +38,71 @@
   <p class="howsay">Every part of a story is there for a reason. <a class="more" href="app/topic-hypertension">See a real one →</a></p>
 </section>
 
-<section class="why" aria-labelledby="why-h">
-  <h2 id="why-h">And the rest of Mess</h2>
-  <ul class="whys">
-    <li><b>Cards come back when they’re due.</b> Right when you’re likely to be forgetting. It’s maths, not magic.</li>
-    <li><b>Answers come with a reason.</b> Not just a red cross and a sad feeling.</li>
-  </ul>
+<section class="knows" aria-labelledby="more-h">
+  <div class="moregrid">
+    <div class="moresay">
+      <h2 id="more-h">Mess knows <span class="roll"><span class="rl">what today looks like.</span></span></h2>
+      <div class="moredescs">
+        <p>Ward round, questions at lunch, twelve cards due, and whatever your email just moved. Open Mess inside Claude and your day lands in one place.</p>
+        <p>Your scores read like an obs chart: whatever’s slipping gets flagged first. Tap it and practise exactly that.</p>
+        <p>Drop in slides, Anki decks or whatever ChatGPT made you. Mess files them by topic and skips the repeats.</p>
+        <p>Exam questions, prescribing, flashcards, OSCE stations, and a consultant who keeps asking why.</p>
+      </div>
+      <div class="picks" role="tablist" aria-label="More of what Mess does">
+        <button type="button" role="tab" id="m1" aria-controls="v1" aria-selected="true" data-say="what today looks like.">Today</button>
+        <button type="button" role="tab" id="m2" aria-controls="v2" aria-selected="false" data-say="where you’re weakest.">Stats</button>
+        <button type="button" role="tab" id="m3" aria-controls="v3" aria-selected="false" data-say="where your slides belong.">Your notes</button>
+        <button type="button" role="tab" id="m4" aria-controls="v4" aria-selected="false" data-say="what to ask you next.">Practice</button>
+      </div>
+    </div>
+    <div class="views">
+      <div class="v" id="v1" role="tabpanel" aria-labelledby="m1">
+        <p class="vlabel">Tuesday</p>
+        <ol class="dayb">
+          <li><time>08:30</time><span>Ward round</span></li>
+          <li><time>10:00</time><span>OSCE slot, moved <small>Email from the Year 5 office, 07:40</small></span></li>
+          <li class="own"><time>12:15</time><span>Ten questions</span></li>
+          <li class="own"><time>17:15</time><span>12 flashcards due</span></li>
+        </ol>
+      </div>
+      <div class="v" id="v2" role="tabpanel" aria-labelledby="m2" hidden>
+        <p class="vlabel">Stats, by area <small>example</small></p>
+        <ul class="bars">
+          <li><span>Respiratory</span><u style="--v:62%"></u><em>62%</em></li>
+          <li><span>Cardiology</span><u style="--v:74%"></u><em>74%</em></li>
+          <li class="low"><span>Neurology <b>Start here</b></span><u style="--v:54%"></u><em>54%</em></li>
+          <li><span>Renal</span><u style="--v:81%"></u><em>81%</em></li>
+          <li><span>Endocrine</span><u style="--v:77%"></u><em>77%</em></li>
+        </ul>
+      </div>
+      <div class="v" id="v3" role="tabpanel" aria-labelledby="m3" hidden>
+        <p class="vlabel">lecture-3.pdf, filed</p>
+        <ul class="filed">
+          <li><b>Atrial fibrillation</b><span>4 points, 5 cards, 2 questions</span></li>
+          <li><b>Pneumonia</b><span>3 points, 4 cards, 1 question</span></li>
+          <li><b>Gout</b><span>2 points, 3 cards</span></li>
+        </ul>
+      </div>
+      <div class="v" id="v4" role="tabpanel" aria-labelledby="m4" hidden>
+        <p class="vlabel">Practice</p>
+        <ul class="filed">
+          <li><b>Questions</b><span>Every answer comes with a reason</span></li>
+          <li><b>Flashcards</b><span>Back when they’re due</span></li>
+          <li><b>Prescribing</b><span>Write it, calculate it, read the data</span></li>
+          <li><b>OSCE</b><span>With your AI, or a friend</span></li>
+          <li><b>Consultant</b><span>Asks why. Then asks why again</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section class="facts" aria-label="Three facts">
   <ul>
-    <li><b>Free, for good.</b></li>
-    <li><b>Yours, on your device.</b></li>
-    <li><b>Works with no signal.</b>After you've opened it once.</li>
+    <li><b>Free, for good.</b>For students who feel the cost most.</li>
+    <li><b>Yours, on your device.</b>No account needed.</li>
+    <li><b>Works with no signal.</b>After you’ve opened it once.</li>
   </ul>
-</section>
-
-<section class="name" aria-labelledby="name-h">
-  <h2 id="name-h">Why “Mess”?</h2>
-  <p>The doctors' mess is where you eat, swap notes and teach each other between shifts. This is that, for revision.</p>
-  <p>Also, revision's a mess.</p>
 </section>
 
 <footer>
