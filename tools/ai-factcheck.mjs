@@ -64,22 +64,29 @@ async function models() {
   if (!names.length) throw new Error('no Gemini model found. Set the GEMINI_MODEL variable.'); return names.sort((a, b) => rank(b) - rank(a));
 }
 // Token log (orders.md BUILD 8a): every request is counted, with what the provider reports it used, and printed as one line when the run ends.
-const USE = { req: 0, limited: 0, in: 0, out: 0, think: 0, models: new Set(), why: new Set() };
-process.on('exit', () => { if (USE.req) console.log(`tokens: ${PROV} requests ${USE.req} (rate-limited ${USE.limited}), input ${USE.in}, output ${USE.out}, thinking ${USE.think}; models ${[...USE.models].join(',')}${USE.why.size ? '; limits hit: ' + [...USE.why].join(' | ') : ''}`); });
+const ASK_MS = Number(process.env.MESS_ASK_MS) || 180000;
+const USE = { req: 0, timedOut: 0, limited: 0, in: 0, out: 0, think: 0, models: new Set(), why: new Set() };
+process.on('exit', () => { if (USE.req) console.log(`tokens: ${PROV} requests ${USE.req} (rate-limited ${USE.limited}), input ${USE.in}, output ${USE.out}, thinking ${USE.think}; models ${[...USE.models].join(',')}${USE.timedOut ? '; no answer in time ' + USE.timedOut : ''}${USE.why.size ? '; limits hit: ' + [...USE.why].join(' | ') : ''}`); });
 function addUse(j, model) {
   USE.models.add(model);
   const g = j.usageMetadata, o = j.usage;
   if (g) { USE.in += g.promptTokenCount || 0; USE.out += g.candidatesTokenCount || 0; USE.think += g.thoughtsTokenCount || 0; }
   else if (o) { USE.in += o.prompt_tokens || o.input_tokens || 0; const th = o.completion_tokens_details?.reasoning_tokens || 0; USE.out += Math.max(0, (o.completion_tokens || o.output_tokens || 0) - th); USE.think += th; }
 }
+// GEMINI_THINKING=low|high (orders BUILD 8f): a test setting only; it is kept only if every planted fault is still caught
+const THINK = /^(minimal|low|medium|high)$/.test(process.env.GEMINI_THINKING || '') ? process.env.GEMINI_THINKING : '';
 async function ask(model, items, prompt) {
   const text = (prompt || (STORY ? STORY_PROMPT : PROMPT)) + (OAI ? '\nWrap the array in an object: {"items": [...]}.' : '') + '\n\nItems:\n' + JSON.stringify(items);
   const url = OAI ? API + '/chat/completions' : CLAUDE ? API + '/messages' : `${API}/models/${model}:generateContent`;
-  const body = OAI ? { model, temperature: 0, max_tokens: MISTRAL ? 16000 : 950, response_format: { type: 'json_object' }, messages: [{ role: 'user', content: text }] } : CLAUDE ? { model, max_tokens: 16000, messages: [{ role: 'user', content: text }] } : { contents: [{ role: 'user', parts: [{ text }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0 } };
+  const body = OAI ? { model, temperature: 0, max_tokens: MISTRAL ? 16000 : 950, response_format: { type: 'json_object' }, messages: [{ role: 'user', content: text }] } : CLAUDE ? { model, max_tokens: 16000, messages: [{ role: 'user', content: text }] } : { contents: [{ role: 'user', parts: [{ text }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0, ...(THINK ? { thinkingConfig: { thinkingLevel: THINK } } : {}) } };
   let limited = 0;
   for (let t = 0; t < 3; t++) {
-    USE.req++; const r = await fetch(url, { method: 'POST', headers: H, body: JSON.stringify(body) });
-    if (r.status === 429 || r.status >= 500) { limited++; USE.limited++; const why = (await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 300); const qm = why.match(/quota[_ ]?(?:metric|id)[^,;]{0,80}|PerDay|PerMinute|tokens per (?:day|minute)|requests per (?:day|minute)/i); if (qm) USE.why.add(qm[0].slice(0, 80)); if (t === 2 && limited === 3) { const e = new Error(PROV + ' rate limit or quota reached for ' + model + ' (HTTP ' + r.status + '): ' + why); e.nextModel = true; throw e; } await new Promise(s => setTimeout(s, 25000 * (t + 1))); continue; }
+    // a call that hangs is cut off after 3 minutes and tried again (6 Dec: one stuck call held a run for 30 minutes); 3 minutes,
+    // not less, because a big Gemini batch with thinking on can take over a minute and a half to answer
+    USE.req++; let r; const stop = new AbortController(), timer = setTimeout(() => stop.abort(), ASK_MS);
+    try { r = await fetch(url, { method: 'POST', headers: H, body: JSON.stringify(body), signal: stop.signal }); clearTimeout(timer); }
+    catch (e) { clearTimeout(timer); if (!stop.signal.aborted) throw e; USE.timedOut++; console.log(`${PROV} gave no answer in ${ASK_MS / 1000} s (try ${t + 1} of 3)`); continue; }
+    if (r.status === 429 || r.status >= 500) { limited++; USE.limited++; const why = (await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 3000); console.log(`${PROV} HTTP ${r.status} for ${model}: ${why}`); const qm = why.match(/quota[_ ]?(?:metric|id)[^,;]{0,80}|PerDay|PerMinute|tokens per (?:day|minute)|requests per (?:day|minute)/i); if (qm) USE.why.add(qm[0].slice(0, 80)); if (t === 2 && limited === 3) { const e = new Error(PROV + ' rate limit or quota reached for ' + model + ' (HTTP ' + r.status + '): ' + why); e.nextModel = true; throw e; } await new Promise(s => setTimeout(s, 25000 * (t + 1))); continue; }
     if (r.status === 404 || r.status === 403 || r.status === 400) { const e = new Error(PROV + ' said HTTP ' + r.status + ': ' + (await r.text()).slice(0, 200)); e.nextModel = true; throw e; }
     if (!r.ok) throw new Error(PROV + ' said HTTP ' + r.status + ': ' + (await r.text()).slice(0, 200));
     const j = await r.json(); addUse(j, model); const txt = OAI ? ((c => Array.isArray(c) ? c.filter(p => p.type === 'text').map(p => p.text || '').join('') : (c || ''))(j.choices?.[0]?.message?.content)) : CLAUDE ? (j.content || []).filter(p => p.type === 'text').map(p => p.text || '').join('').trim() : (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
