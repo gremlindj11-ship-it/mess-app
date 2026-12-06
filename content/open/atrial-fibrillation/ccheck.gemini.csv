@@ -1,25 +1,25 @@
-id,stamp,verdict,blind_answer,answer_right,one_answer,stands_alone,one_idea,worth_knowing,blind,notes
-af-what,c0cfdbf34f45,agreed,yes,yes,yes,yes,yes,yes,"An irregularly irregular heart rhythm.","The answer matches the lay-language definition provided in the NHS quote."
-af-system,7f471c050caf,agreed,yes,yes,yes,yes,yes,yes,"The electrical system","The card accurately identifies the electrical system as the source of the problem."
-af-fibrosis-how,bdff5245b8ec,agreed,yes,yes,yes,yes,yes,yes,"By disrupting myocardial bundles and gap junctions, leading to conduction abnormalities and blocks.","The card accurately summarizes the complex mechanism described in the source article."
-af-inflammation,585c277c0825,agreed,yes,yes,yes,yes,yes,yes,"Structural and electrophysiological atrial remodelling.","The card correctly identifies the specific contributions of inflammation mentioned in the article."
-af-fibrosis-links,b6cea7c8f47e,agreed,yes,yes,yes,yes,yes,yes,"Medication","The card accurately reflects the quote regarding atrial fibrosis and medication resistance."
-af-causes,d616ac4e9c5b,agreed,yes,yes,yes,yes,yes,yes,"Sleep apnoea","The card correctly identifies the only sleep disorder listed in the provided quotes as a cause of atrial fibrillation."
-af-cause-fix,ec4c5e5c0788,agreed,yes,yes,yes,yes,yes,yes,"Treating the underlying condition or stopping the medicine.","The card accurately reflects the NHS guidance provided in the quotes."
-af-symptoms,fa91561dc8d5,agreed,yes,yes,yes,yes,yes,yes,"Irregular and not steady.","The card correctly identifies the pulse characteristics described in the NHS quote."
-af-rate-symptom,3a2b4c90c26e,agreed,yes,yes,yes,yes,yes,yes,"100 beats per minute","The card correctly identifies the threshold of 100 bpm mentioned in the NHS source."
-af-silent,f5472bba23d6,agreed,yes,yes,yes,yes,yes,yes,"During a routine check-up or tests for other conditions.","The card correctly identifies the incidental ways AF is detected as described in the NHS quote."
-af-paroxysmal,87dcbd26f375,agreed,yes,yes,yes,yes,yes,yes,"They start and stop on their own.","The card correctly identifies the symptom pattern for paroxysmal AF."
-af-persistent,b9e15db509a9,agreed,yes,yes,yes,yes,yes,yes,"Persistent atrial fibrillation.","The card correctly identifies the pattern where symptoms stop after treatment."
-af-permanent,f807cd1529ae,agreed,yes,yes,yes,yes,yes,yes,"They may be present all the time","The card correctly describes the symptom behavior in permanent AF according to the quote."
-af-symptom-trap,2e47e2d5dbbd,agreed,yes,yes,yes,yes,yes,yes,"Poorly","The card correctly identifies the poor correlation between symptoms and rhythm in intermittent AF."
-af-refer,5923980ad669,agreed,yes,yes,yes,yes,yes,yes,"A heart specialist (cardiologist).","The card correctly identifies the specialist for referral."
-af-stroke-fold,ea49cfac1f5d,agreed,yes,yes,yes,yes,yes,yes,"Five-fold.","The card correctly states the five-fold increase in stroke risk."
-af-stroke-share,dd2d14bd4a14,agreed,yes,yes,yes,yes,yes,yes,"One in five (20%)","The back accurately reflects the specific statistic provided in the ESC/EACTS management guidelines quote."
-af-pattern-trap,769dbefd1f50,agreed,yes,yes,yes,yes,yes,yes,"It does not change the risk","The card correctly states that thromboembolic risk is independent of the AF pattern."
-af-anticoag,eecd8ed6e1bf,agreed,yes,yes,yes,yes,yes,yes,"To lower the risk of blood clots or stroke","The card correctly states the purpose of anticoagulants in AF management."
-af-ablation,e97754f35012,agreed,yes,yes,yes,yes,yes,yes,"Destroys heart tissue using heat, cold, or electricity to stop abnormal signals.","The back accurately summarizes the description of ablation provided in the source text."
-af-cardioversion,278e06c9d6cb,agreed,yes,yes,yes,yes,yes,yes,"Resets the heart rhythm using electricity.","The back correctly identifies the function of electrical cardioversion as described in the quote."
-af-exercise,198e7970623d,failed,yes,no,no,yes,yes,yes,"Intense exercise.","The back omits the recommendation to avoid exercise when symptomatic, and the front allows for multiple correct answers from the source text."
-af-999,4b91036827df,agreed,yes,yes,yes,yes,yes,yes,"Weakness or numbness on one side of the face or body.","The front is specific enough to narrow down the list of emergency symptoms to the one-sided neurological deficit."
-af-chagas,56c6a9e66c86,agreed,yes,yes,yes,yes,yes,yes,"T. cruzi (Trypanosoma cruzi)","The card correctly identifies the specific pathogen mentioned in the quote as the cause of the hypercoagulable state."
+id,stamp,verdict,blind_answer,answer_right,one_answer,stands_alone,one_idea,worth_knowing,blind,notes,quotes
+af-what,c0cfdbf34f45,failed,yes,yes,no,yes,yes,yes,"An irregular and often rapid heart rhythm that can lead to blood clots in the heart.","The front is too broad; many heart rhythm problems could be described this way, making the specific back answer not the only possible correct one.",fa5e176d31d7
+af-system,7f471c050caf,agreed,yes,yes,yes,yes,yes,yes,"electrical system","This is a clear, foundational concept for medical students based on the provided NHS source.",dc542d1d412f
+af-fibrosis-how,bdff5245b8ec,failed,yes,yes,yes,yes,no,yes,"By creating structural barriers that cause conduction slowing and reentry.","The back contains a complex multi-step mechanism (fibroblasts, matrix, muscle bundles, gap junctions, conduction slowing, blocks) rather than one idea.",61d61c62fa47
+af-inflammation,585c277c0825,agreed,yes,yes,yes,yes,yes,yes,"Atrial remodeling.","The card accurately captures the specific contribution of inflammation to AF pathogenesis mentioned in the text.",eff2dc3f742a
+af-fibrosis-links,b6cea7c8f47e,failed,yes,yes,no,yes,yes,yes,"cardioversion or antiarrhythmic drugs","The front is not precise enough as the quote also mentions AF recurrences and complications as being linked to fibrosis.",319a074a0736
+af-causes,d616ac4e9c5b,agreed,yes,yes,yes,yes,yes,yes,"Obstructive sleep apnoea","Sleep apnoea is the specific sleep disorder mentioned in the quotes as a cause of atrial fibrillation.",cfe3d8190d90
+af-cause-fix,ec4c5e5c0788,agreed,yes,yes,yes,yes,yes,yes,"Treating the underlying cause or stopping the offending medication.","The card correctly reflects the management of secondary atrial fibrillation as described in the quotes.",f106bf9918b4
+af-symptoms,fa91561dc8d5,agreed,yes,yes,yes,yes,yes,yes,"Irregularly irregular.","The card accurately reflects the description of the pulse in AF provided in the NHS source.",6d812cc8f608
+af-rate-symptom,3a2b4c90c26e,agreed,yes,yes,yes,yes,yes,yes,"100 bpm","The card correctly extracts the specific threshold for tachycardia symptoms mentioned in the source.",6d812cc8f608
+af-silent,f5472bba23d6,agreed,yes,yes,yes,yes,yes,yes,"During a routine check-up or tests for other conditions","The card correctly identifies the incidental discovery of asymptomatic AF as described in the source.",db1e05c25ed8
+af-paroxysmal,87dcbd26f375,agreed,yes,yes,yes,yes,yes,yes,"They start and stop on their own","The card accurately defines the behavior of paroxysmal AF symptoms based on the NHS quote.",c35ac3ab7a30
+af-persistent,b9e15db509a9,agreed,yes,yes,yes,yes,yes,yes,"Persistent atrial fibrillation","The card correctly identifies the pattern where symptoms stop after treatment according to the NHS definitions.",c35ac3ab7a30
+af-permanent,f807cd1529ae,agreed,yes,yes,yes,yes,yes,yes,"they are constant","The card correctly describes the symptomatic behavior of permanent AF as per the NHS source.",c35ac3ab7a30
+af-symptom-trap,2e47e2d5dbbd,agreed,yes,yes,yes,yes,yes,yes,"poorly","The card accurately reflects the poor correlation between symptoms and rhythm described in the 2024 guidelines.",7ae3668ca07b
+af-refer,5923980ad669,agreed,yes,yes,yes,yes,yes,yes,"A cardiologist","The answer matches the NHS quote and the front provides sufficient context.",8f7d6a814b40
+af-stroke-fold,ea49cfac1f5d,agreed,yes,yes,yes,yes,yes,yes,"Five-fold","The card accurately reflects the specific statistic provided in the Europace 2024 article.",ba94e0c3d971
+af-stroke-share,dd2d14bd4a14,agreed,yes,yes,yes,yes,yes,yes,"20% (one in five)","The card accurately reflects the epidemiological statistic provided in the 2024 ESC/EACTS guidelines quote.",ba94e0c3d971
+af-pattern-trap,769dbefd1f50,agreed,yes,yes,yes,yes,yes,yes,"it doesn't","The card correctly identifies that thromboembolic risk is independent of the temporal pattern of AF.",ba94e0c3d971
+af-anticoag,eecd8ed6e1bf,agreed,yes,yes,yes,yes,yes,yes,"stroke prevention","The card accurately states the purpose of anticoagulation in the context of AF.",f98f9d9aacdf
+af-ablation,e97754f35012,agreed,yes,yes,yes,yes,yes,yes,"Destroys heart tissue to block abnormal electrical signals","The answer accurately reflects the description of ablation provided in the source text.",d1b11a4a4c44
+af-cardioversion,278e06c9d6cb,agreed,yes,yes,yes,yes,yes,yes,"Resets the heart's rhythm using electricity","The answer correctly identifies the function of electrical cardioversion as described in the quotes.",d1b11a4a4c44
+af-exercise,198e7970623d,failed,yes,yes,no,yes,yes,yes,"Intense exercise","The front is not precise enough because the quotes also state people should avoid exercise when they are having symptoms.",8a9f5b0b1a91
+af-999,4b91036827df,agreed,yes,yes,yes,yes,yes,yes,"Weakness or numbness on one side of the face or body.","The card correctly identifies the specific red-flag neurological symptom from the NHS list provided.",5f3d1b103493
+af-chagas,56c6a9e66c86,agreed,yes,yes,yes,yes,yes,yes,"Trypanosoma cruzi","The card correctly identifies the specific pathogen responsible for the hypercoagulable state in the context of Chagas disease.",574185dbdb82
