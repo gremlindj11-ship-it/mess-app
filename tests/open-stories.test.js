@@ -30,11 +30,11 @@ try {
   if (!/^5,unresolved/m.test(cons) || !/row 5: alpha read an earlier wording/.test(r.stdout)) errs.push('a verdict on an earlier wording still counted: ' + cons + r.stdout);
 
   // 2. The story.
-  writeFileSync(join(dir, 'story-plan.md'), [1, 2, 3, 4, 5, 6, 7, 8].map(i => `${i}. **Question ${i}.** An answer.`).join('\n') + '\n');
+  writeFileSync(join(dir, 'story-plan.md'), [1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => `${i}. **Question ${i}.** An answer.`).join('\n') + '\n');
   const good = () => ({ writer: 'claude', topic: 'Open test', shape: 'presentation', from: 'the NHS website', covers: 'It covers diagnosis.', not_covered: 'It does not cover stages.', idea: 'One reading is not a diagnosis.', idea_rows: [2, 4],
     steps: [{ h: 'What counts', pts: [{ row: 2 }] }, { h: 'Silent', bridge: 'Next', pts: [{ row: 3 }] }, { h: 'Confirm', bridge: 'So', pts: [{ row: 4 }] }],
     remember: ['140/90 in clinic.', 'Confirm it at home.'], gaps: [{ t: 'Stages', url: 'https://example.org/guideline' }],
-    predict: { q: 'A reading is raised. What next?', opts: ['Start a drug', 'Confirm it at home'], a: 1, step: 2, why: 'A diagnosis should be confirmed with home readings.', rows: [4] } });
+    predict: { q: 'A reading is raised. What next?', opts: ['Start a drug', 'Confirm it at home'], a: 1, step: 2, why: 'A diagnosis should be confirmed with home readings.', rows: [4] }, moves: [{ move: 'illness script', step: 1 }] });
   const run = (s, extra = []) => { writeFileSync(join(dir, 'story.json'), JSON.stringify(s)); return node(['tools/build-story.mjs', dir, '--out', out, ...extra]); };
   r = run(good()); if (r.status !== 0 || existsSync(out) && readFileSync(out, 'utf8').includes('Open test')) errs.push('an unread story went into the app: ' + r.stdout);
   if (!/stays out of the app/.test(r.stdout)) errs.push('the builder did not say why the story stayed out: ' + r.stdout);
@@ -43,7 +43,14 @@ try {
     if (!/\[NHS\]$/.test(S.steps[0].pts[0])) errs.push('a point is not tagged with its source\'s short name: ' + S.steps[0].pts[0]);
     if (!S.sources || S.sources.length !== 1 || !/Open Government Licence/.test(S.sources[0].t) || S.sources[0].url !== SRC[1]) errs.push('the source and its credit line are missing: ' + JSON.stringify(S.sources));
     if (!/not been checked against a clinical guideline/.test(S.status) || /against the guideline text/.test(S.status)) errs.push('the status line does not say what it was checked against: ' + S.status);
-    if (!S.gaps || S.gaps[0].t !== 'Stages' || !S.predict || S.predict.a !== 1) errs.push('gaps or the guess-first question did not reach the story'); }
+    if (!S.gaps || S.gaps[0].t !== 'Stages' || !S.predict || S.predict.a !== 1) errs.push('gaps or the guess-first question did not reach the story');
+    // Each step carries the rows it rests on (so the app joins it to cards and questions), and the guess-first question its rows.
+    if (JSON.stringify(S.steps.map(x => x.rows)) !== '[[2],[3],[4]]' || !Array.isArray(S.predict.rows) || !S.predict.rows.length) errs.push('steps or the guess-first question lost their rows: ' + JSON.stringify(S.steps.map(x => x.rows)) + ' ' + JSON.stringify(S.predict.rows)); }
+  // A step may carry a section tag from a fixed list; anything else is refused.
+  r = run({ ...good(), steps: [{ ...good().steps[0], section: 'Presentation' }, ...good().steps.slice(1)] }, ['--draft']);
+  if (r.status !== 0 || !/section: 'Presentation'/.test(readFileSync(out, 'utf8'))) errs.push('a section tag did not reach the story: ' + r.stdout);
+  r = run({ ...good(), steps: [{ ...good().steps[0], section: 'Treatment' }, ...good().steps.slice(1)] }, ['--check']);
+  if (!/"section" must be one of/.test(r.stdout)) errs.push('a section tag outside the list was accepted');
   r = run({ ...good(), steps: [{ h: 'What counts', pts: [{ row: 5 }] }, ...good().steps.slice(1)] }, ['--check']);
   if (!/row 5 is not agreed/.test(r.stdout)) errs.push('a statement reworded after its check was allowed in: ' + r.stdout);
   r = run((({ gaps, ...s }) => s)(good()), ['--check']); if (!/"gaps" must list/.test(r.stdout)) errs.push('an open story without "gaps" was accepted');

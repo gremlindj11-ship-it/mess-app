@@ -2,6 +2,9 @@
 // Loaded in this order by index.html: store.js, safety.js, intake.js, links.js, ai.js, flow.js, tools.js, intro.js, today.js, practice.js, stats.js, topics.js, story.js, curricula.js, route.js, diagrams.js, placement.js, profile.js, import.js, packs.js, apps.js, boot.js.
 // All files share one global scope (plain scripts, no build step).
 
+// Sites Mess never links to (Sofia, 30 Nov): guideline bodies whose text can't be used (NICE incl. CKS and BNF, BTS, SIGN, GOLD) and revision sites.
+const OUT_HOST = /(^|\.)(nice\.org\.uk|brit-thoracic\.org\.uk|sign\.ac\.uk|goldcopd\.org|geekymedics\.com|passmedicine\.com|quesmed\.(com|co\.uk)|pastest\.(com|co\.uk)|medicinescomplete\.com|iatrox\.com|zerotofinals\.com|teachme[a-z]*\.(com|info)|amboss\.com|osmosis\.org|medicstudyguide\.com|onexamination\.com|pulsenotes\.com|uworld\.com)$/i;
+const outSite = (u) => { try { return OUT_HOST.test(new URL(String(u)).hostname.replace(/\.+$/, '')); } catch (e) { return false; } };
 const esc = (t) => String(t ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const SAFE_RE = (re) => { re = String(re || ''); if (re.length > 300 || /\([^)]*[+*][^)]*\)[+*{]/.test(re)) return /$^/; try { return new RegExp(re, 'i'); } catch (e) { return /$^/; } };
 const cleanField = (h) => { const x = new DOMParser().parseFromString(String(h).replace(/<br\s*\/?>|<\/div>|<\/li>/gi, ' '), 'text/html'); return (x.body.textContent || '').replace(/\[sound:[^\]]*\]/g, '').replace(/\s+/g, ' ').trim(); };
