@@ -1,0 +1,328 @@
+{
+ "topic": "Sarcoidosis",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "sarcoid-family-cluster",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What sarcoidosis is",
+   "stem": "Two people in the same family have sarcoidosis.",
+   "task": "What does this tell them about how sarcoidosis occurs in families?",
+   "options": [
+    {
+     "t": "Sarcoidosis can occur in relatives without evidence of inheritance",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Sarcoidosis in two relatives confirms an inherited condition",
+     "role": "do not",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "Genetics is a possible cause, but there is no evidence that the condition is inherited, even though it can occur in more than one family member."
+    },
+    {
+     "t": "Sarcoidosis in two relatives shows it passes from person to person",
+     "role": "do not",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "Sarcoidosis is not infectious and cannot be passed from person to person."
+    }
+   ],
+   "idea": "Sarcoidosis can occasionally affect more than one family member. There is no evidence that the condition is inherited."
+  },
+  {
+   "id": "sarcoid-dry-cough",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How organ involvement shows",
+   "stem": "A woman with sarcoidosis has a persistent dry cough and shortness of breath.",
+   "task": "Which site of involvement best accounts for these symptoms?",
+   "options": [
+    {
+     "t": "The lungs",
+     "role": "key",
+     "rows": [
+      12,
+      13
+     ]
+    },
+    {
+     "t": "The skin",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Skin involvement can cause tender bumps or patches. Breathlessness and a persistent dry cough are the main symptoms of pulmonary sarcoidosis."
+    },
+    {
+     "t": "The eyes",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      15
+     ],
+     "why": "Eye involvement can cause red or sore eyes. Breathlessness and a persistent dry cough are the main symptoms of pulmonary sarcoidosis."
+    }
+   ],
+   "idea": "Persistent dry cough and breathlessness are the main symptoms of pulmonary sarcoidosis."
+  },
+  {
+   "id": "sarcoid-lung-biopsy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How doctors investigate",
+   "stem": "A clinician investigates suspected pulmonary sarcoidosis and wants to examine a small sample of lung tissue under a microscope.",
+   "task": "Which investigation can provide the sample?",
+   "options": [
+    {
+     "t": "Endoscopic examination of the lungs",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Computed tomography of the lungs",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "CT can look for signs of pulmonary sarcoidosis. Tissue can be removed for biopsy during endoscopic examination."
+    },
+    {
+     "t": "Plain radiography of the chest",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "A chest X-ray can look for signs of pulmonary sarcoidosis. Tissue can be removed for biopsy during endoscopic examination."
+    }
+   ],
+   "idea": "An endoscope may be passed down the throat to examine the lungs. A small tissue sample can also be removed for biopsy."
+  },
+  {
+   "id": "sarcoid-gradual-course",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the course can differ",
+   "stem": "A man has sarcoidosis. His symptoms develop gradually and worsen over time.",
+   "task": "Which course does this describe?",
+   "options": [
+    {
+     "t": "Chronic sarcoidosis with progressive symptoms",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Acute sarcoidosis with sudden symptoms",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "In acute sarcoidosis, symptoms start suddenly and usually clear within a few months or years."
+    },
+    {
+     "t": "Incidental sarcoidosis without any symptoms",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      17
+     ],
+     "why": "Sarcoidosis can be found after an X-ray for another reason when the person has no symptoms. This person has progressively worse symptoms."
+    }
+   ],
+   "idea": "A few people have gradually worsening symptoms of chronic sarcoidosis. Many granulomas can form in an organ and impair its function."
+  },
+  {
+   "id": "sarcoid-monitoring-without-treatment",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When treatment is needed",
+   "stem": "A patient with sarcoidosis is improving without treatment. The team wants to see whether that improvement continues.",
+   "task": "Which approach can be used for follow-up?",
+   "options": [
+    {
+     "t": "Regular X-rays, breathing tests and blood tests",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Endoscopic examination with lung tissue sampling",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      26
+     ],
+     "why": "Endoscopy and possible biopsy can be used to investigate suspected pulmonary sarcoidosis. Improvement or worsening off treatment can be followed with regular X-rays, breathing tests and blood tests."
+    },
+    {
+     "t": "Scans and examinations of the skin, heart or eyes",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      26
+     ],
+     "why": "These areas are usually investigated when involvement is suspected. Regular X-rays, breathing tests and blood tests can track the course without treatment."
+    }
+   ],
+   "idea": "People who do not need treatment are still monitored for improvement or worsening. Regular X-rays, breathing tests and blood tests can be used."
+  },
+  {
+   "id": "sarcoid-usual-medicine",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When treatment is needed",
+   "stem": "A doctor recommends treatment for sarcoidosis to relieve symptoms and help prevent organ damage.",
+   "task": "Which medicine is usually used?",
+   "options": [
+    {
+     "t": "Steroid tablets",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Paracetamol tablets",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "Paracetamol is an example of a painkiller that can help with flare-up pain when sarcoidosis is resolving on its own and does not need treatment."
+    },
+    {
+     "t": "An alternative immunosuppressant",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      32
+     ],
+     "why": "Another immunosuppressant may be used if steroids are insufficient or there are concerns about steroid side effects."
+    }
+   ],
+   "idea": "When treatment is recommended, steroid tablets are usually used to reduce inflammation, prevent scarring and help protect affected organs."
+  },
+  {
+   "id": "sarcoid-steroid-dose-pattern",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What to watch during treatment",
+   "stem": "A patient with sarcoidosis starts treatment with steroid tablets.",
+   "task": "Which dose pattern might be used?",
+   "options": [
+    {
+     "t": "A short high-dose period followed by a longer low-dose period",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "A short low-dose period followed by a longer high-dose period",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "The pattern described is an initial high dose for a short period, followed by a low dose."
+    },
+    {
+     "t": "A high dose that continues unchanged for months or years",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "If an initial high dose is used, the described pattern switches to a low dose for the following months or years."
+    }
+   ],
+   "idea": "An initial high dose may be used briefly, followed by a low dose for months or years. The condition is monitored to see how well treatment is working."
+  },
+  {
+   "id": "sarcoid-bone-supplements",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What to watch during treatment",
+   "stem": "A man taking long-term steroid tablets for sarcoidosis asks about calcium and vitamin D to help protect his bones.",
+   "task": "How should he approach these supplements?",
+   "options": [
+    {
+     "t": "Take them only if a doctor advises it",
+     "role": "key",
+     "rows": [
+      30
+     ]
+    },
+    {
+     "t": "Start them now without asking the doctor",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "Supplements may help reduce osteoporosis risk in some cases, but they should be taken only if a doctor advises them."
+    },
+    {
+     "t": "Avoid them regardless of a doctor's advice",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "A doctor may advise them in some cases to help reduce osteoporosis risk from long-term steroids."
+    }
+   ],
+   "idea": "Calcium or vitamin D may reduce osteoporosis risk in some people taking long-term steroids for sarcoidosis. Take supplements only if advised by a doctor."
+  },
+  {
+   "id": "sarcoid-other-medicine",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What to watch during treatment",
+   "stem": "A woman with sarcoidosis has persistent symptoms despite steroid treatment. She also has concerns about steroid side effects.",
+   "task": "Which other medicine might now be recommended to improve symptoms?",
+   "options": [
+    {
+     "t": "An immunosuppressive drug",
+     "role": "key",
+     "rows": [
+      32
+     ]
+    },
+    {
+     "t": "An over-the-counter painkiller alone",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      32
+     ],
+     "why": "Painkillers can help with the pain of flare-ups when sarcoidosis is resolving by itself. Another immunosuppressant can be considered if steroids are insufficient."
+    },
+    {
+     "t": "A calcium or vitamin D supplement",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      32
+     ],
+     "why": "Calcium or vitamin D can reduce osteoporosis risk from long-term steroids in some cases, if advised by a doctor."
+    }
+   ],
+   "idea": "Another immunosuppressant may be recommended if steroids are insufficient or side effects are a concern. It may help by reducing immune system activity."
+  }
+ ]
+}

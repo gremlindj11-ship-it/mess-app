@@ -25,7 +25,9 @@ function routeNow() {
 // Read an address back into Mess's state. Unknown addresses just open Today.
 function routeRead(seg) {
   const s = slug(seg); if (!s || s === 'index-html' || !(db.setupDone || ui.guest)) return false;
-  const page = Object.keys(ROUTE_PAGES).find(k => ROUTE_PAGES[k] === s);
+  // Any address except the topic already open drops the step questions' answers (steps.js), so Back and Forward give fresh ones.
+  if (typeof sqLeave === 'function' && !(ui.page === 'Topics' && ui.topic && s === 'topic-' + slug(ui.topic))) sqLeave();
+  const page = Object.keys(ROUTE_PAGES).find(k => ROUTE_PAGES[k] === s) || { home: 'Today', me: 'Profile', study: (typeof studyPages === 'function' && studyPages()[0]) || 'Topics' }[s]; // home, me and study: the tab names (1 Dec)
   if (page) { ui.page = page; ui.topic = null; ui.ptopic = null; ui.citem = null; return true; }
   if (s.startsWith('practice-')) { const m = ['OSCE', 'Questions', 'Prescribing', 'Flashcards', 'Consultant'].find(x => slug(x) === s.slice(9)); ui.page = 'Practice'; if (m) ui.mode = m; return true; }
   if (s.startsWith('topic-')) { const t = [...TOPICS.values()].find(x => !x.mine && slug(x.name) === s.slice(6)); ui.page = 'Topics'; ui.topic = t ? t.name : null; ui.ptopic = null; ui.citem = null; return true; }

@@ -2,7 +2,7 @@
   "version": 1,
   "about": "The rights register. Every source Mess writes from, links to or has decided not to use, with its licence, whether a model may read it, the credit it needs and when its terms were last read. tools/check-rights.mjs is the gate: it fails if any statement cites a source this file does not allow. Claude is not a lawyer; an entry records what the source's own terms say.",
   "fields": {
-    "use": "write = a model may read it and statements may cite it. link = Mess may link to it and nothing more. frozen = statements were made from it before 20 Nov 2026; nothing may be added or reworded until its owner says yes in writing (see claude/permission-emails.md).",
+    "use": "write = a model may read it and statements may cite it. second = a fixed version may be saved and read, but only as the second source for a figure (tools/check-numbers.mjs, and only once a reader accepts the match); no statement may cite it. link = Mess may link to it and nothing more. frozen = statements were made from it before 20 Nov 2026; nothing may be added or reworded until its owner says yes in writing (see claude/permission-emails.md).",
     "ai_input": "yes, no, ask (the owner says to ask first) or per-item (the licence is on each article and is recorded with each saved copy). This is about a model reading the text to write or check a statement, not about training.",
     "licence": "An SPDX identifier where there is one.",
     "credit": "The credit line a page built from this source must carry.",
@@ -26,7 +26,8 @@
         "www.nhs.uk"
       ],
       "labels": [
-        "^NHS website\\b"
+        "^NHS website\\b",
+        "^Information from the NHS website\\b"
       ],
       "licence": "OGL-UK-3.0",
       "licence_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
@@ -166,11 +167,11 @@
       "licence": "CC-BY-SA-4.0",
       "licence_url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
       "ai_input": "yes",
-      "use": "link",
+      "use": "second",
       "credit": "Text from Wikipedia, licensed CC BY-SA 4.0, with a link to the article and its history.",
       "checked": "2026-11-20",
       "checked_how": "From claude/content-process-v2.md. Not re-read for this file.",
-      "notes": "Agreed in v2 as a second source only, never the only one. Kept at link until its terms are re-read and a statement needs it."
+      "notes": "Sofia, 7 Dec 2026: a second source only, never the only one. The saver takes one fixed version of an article with its history link, and refuses if the site's API states any licence but CC BY-SA 4.0. No statement may cite it; a figure found in it counts only once a reader accepts the match. Mess's own content is CC BY-SA 4.0, which share-alike needs."
     },
     {
       "id": "the-4at",
