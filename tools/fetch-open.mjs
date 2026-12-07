@@ -3,6 +3,10 @@
 //   https://www.nhs.uk/conditions/...          an NHS website page (Open Government Licence)
 //   https://www.gov.uk/guidance/...            a GOV.UK page, read through https://www.gov.uk/api/content/<path>
 //   PMC12353784                                an open-access article, full text from Europe PMC
+//   https://mhraproducts4853.blob.core.windows.net/docs/<id> --id mhra-par-<drug>
+//                                              an MHRA Public Assessment Report (a PDF, read with pdftotext): its lay summary only
+//   https://en.wikipedia.org/wiki/Pericarditis a Wikipedia article: one fixed version, through the site's API. A second source only
+//                                              (the register marks it "second"): tools/check-numbers.mjs may find a figure in it, no statement may quote it
 // Writes content/open-sources/<id>.json: address, title, date fetched, date the source was last updated, licence,
 // the words that prove the licence, the credit line, and the text as numbered sentences (b3.s2 = block 3, sentence 2).
 //
@@ -13,13 +17,21 @@
 // - A sentence that names a body whose guidance a model may not read (NICE, SIGN, BTS, GOLD, the BNF, CKS) is set
 //   aside: it is replaced by a marker, so neither the writer nor a checker ever sees another site's summary of it.
 // - A table or figure credited to someone else is set aside whole: an article's licence does not cover it.
+// - An MHRA Public Assessment Report: only the lay summary (MHRA's own words) is kept. The scientific discussion and the annexed
+//   product information, leaflet and label (the company's wording) are never saved. A PDF with no lay summary is refused.
+// - Wikipedia: the saved copy names the exact version (it never changes), its history page (the authors) and the licence the
+//   site's API states that day; anything but CC BY-SA 4.0 is refused. A sentence its editors marked as needing a source is set aside.
 // legislation.gov.uk is not handled yet.
-import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
+import { writeFileSync, mkdirSync, readFileSync, mkdtempSync, rmSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { allowFetch, OPEN, ROOT } from './rights.mjs';
 
 const UA = 'mess-fetch-open (https://messmed.co.uk; hello@messmed.co.uk)';
-export const SET_ASIDE = '[set aside: names guidance a model may not read]', SET_ASIDE_ART = '[set aside: a table or figure credited to someone else]';
+export const SET_ASIDE = '[set aside: names guidance a model may not read]', SET_ASIDE_ART = '[set aside: a table or figure credited to someone else]', SET_ASIDE_UNSOURCED = '[set aside: marked on Wikipedia as needing a source]';
+const FLAG = '\u27e6needs-source\u27e7';
 // Bodies marked frozen or link-only in the register whose guidance must not reach a model through someone else's summary.
 export const RESTRICTED = /\bNICE\b|National Institute for Health and Care Excellence|\b(?:NG|CG|TA|QS)\s?\d{1,4}\b|\bSIGN\b(?!\s+(?:of|in|for|that|up)\b)|Scottish Intercollegiate|\bBTS\b|British Thoracic Society|\bGOLD\s+(?:20\d\d|report|guideline|strategy|group|stage|criteria)|Global Initiative for Chronic Obstructive|\bBNFC?\b|British National Formulary|\bCKS\b|Clinical Knowledge Summar/;
 const CREDITED = /reproduced|reprinted|adapted from|adapted with|with permission|by permission|courtesy of|copyright|©/i;
@@ -39,7 +51,7 @@ export function sentences(t) {
 // Blocks of text become numbered sentences; a sentence naming restricted guidance becomes a marker.
 export function number(blocks) {
   let aside = 0, kept = 0;
-  const out = blocks.filter(b => b.text).map((b, i) => ({ at: 'b' + (i + 1), path: b.path || '', kind: b.kind || 'p', s: (b.kind === 'aside' ? [SET_ASIDE_ART] : b.kind === 'caption' || b.kind === 'note' ? b.text.replace(/([.!?])\s+[a-z]\s+(?=[A-Z])/g, '$1\n').split('\n').flatMap(sentences) : sentences(b.text)).map(s => { if (s === SET_ASIDE_ART) { aside++; return s; } if (RESTRICTED.test(s)) { aside++; return SET_ASIDE; } kept++; return s; }) }));
+  const out = blocks.filter(b => b.text).map((b, i) => ({ at: 'b' + (i + 1), path: b.path || '', kind: b.kind || 'p', s: (b.kind === 'aside' ? [SET_ASIDE_ART] : b.kind === 'caption' || b.kind === 'note' ? b.text.replace(/([.!?])\s+[a-z]\s+(?=[A-Z])/g, '$1\n').split('\n').flatMap(sentences) : sentences(b.text)).map(s => { if (s === SET_ASIDE_ART) { aside++; return s; } if (s.includes(FLAG)) { aside++; return SET_ASIDE_UNSOURCED; } if (RESTRICTED.test(s)) { aside++; return SET_ASIDE; } kept++; return s; }) }));
   return { blocks: out, set_aside: aside, kept };
 }
 
@@ -52,6 +64,64 @@ export function htmlBlocks(html) {
     blocks.push({ path: path.filter(Boolean).join(' > '), kind: tag, text });
   }
   return blocks;
+}
+// A Wikipedia article, from the HTML its API gives: the paragraphs and lists of the article itself. Footnote marks go; a mark such as
+// [citation needed] becomes a flag, so number() sets that sentence aside; tables (infoboxes, navigation) and the sections after the
+// article (references, see also, external links) are left out. So are quoted passages: a quotation is someone else's text, used on
+// Wikipedia as fair use, and the article's licence does not cover it.
+const WIKI_END = /^(contents|references|notes|footnotes|citations|sources|bibliography|see also|external links|further reading|works cited|explanatory notes|notes and references)$/i;
+export function wikiBlocks(html, title) {
+  const h = String(html).replace(/<!--[\s\S]*?-->/g, ' ').replace(/<sup\b[^>]*class="[^"]*\breference\b[^"]*"[^>]*>[\s\S]*?<\/sup>/g, '')
+    .replace(/<sup\b[^>]*class="[^"]*\b(?:noprint|Inline-Template)\b[^"]*"[^>]*>[\s\S]*?<\/sup>/g, ' ' + FLAG + ' ')
+    .replace(/<blockquote\b[\s\S]*?<\/blockquote>/g, ' ').replace(/<ol\b[^>]*class="[^"]*\breferences\b[^"]*"[^>]*>[\s\S]*?<\/ol>/g, ' ').replace(/<span\b[^>]*class="[^"]*\bmw-editsection\b[^"]*"[^>]*>[\s\S]*?<\/span>\s*<\/span>/g, ' ');
+  // the mark follows the full stop of the sentence it is about: put it inside that sentence, so only that one is set aside
+  return htmlBlocks(`<h1>${title}</h1>` + h).map(b => ({ ...b, text: b.text.replace(new RegExp('([.!?])\\s*' + FLAG, 'g'), ' ' + FLAG + '$1') })).filter(b => b.kind !== 'tr' && !b.path.split(' > ').some(x => WIKI_END.test(x.trim())) && !(b.kind === 'li' && b.path === title));
+}
+// The saved copy of one version of a Wikipedia article. parse and query are what the site's API returned (action=parse, and
+// action=query with the site's licence and the version's date).
+export function wikiDoc({ parse, query, register, id, api }) {
+  const ri = (query && query.rightsinfo) || {}, page = ((query && query.pages) || [])[0] || {}, rev = ((page.revisions || [])[0]) || {};
+  if (!/creativecommons\.org\/licenses\/by-sa\/4\.0/.test(ri.url || '')) throw new Error(`not saved: Wikipedia states its licence as "${ri.text || ri.url || 'none found'}", not CC BY-SA 4.0. Read its terms and update the rights register.`);
+  if (!parse || !parse.revid || !parse.text || rev.revid !== parse.revid || !rev.timestamp) throw new Error('not saved: Wikipedia did not send the article with its version number and date');
+  const title = parse.title, enc = encodeURIComponent(title.replace(/ /g, '_')), url = `https://en.wikipedia.org/w/index.php?title=${enc}&oldid=${parse.revid}`, history = `https://en.wikipedia.org/w/index.php?title=${enc}&action=history`, date = rev.timestamp.slice(0, 10);
+  return { id: id || 'wikipedia-' + title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), register: register.id, kind: 'wikipedia', url, history, fetched_from: api, title, revision: parse.revid, updated: date, licence: 'CC-BY-SA-4.0',
+    licence_evidence: `${ri.text} (${ri.url}): the licence en.wikipedia.org's own API stated when this copy was saved.`,
+    credit: `"${title}", Wikipedia, the version of ${date}: ${url}. Written by Wikipedia's editors (${history}). Licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Used by Mess only to check a figure against a second source.`,
+    ...number(wikiBlocks(parse.text, title)) };
+}
+// An MHRA Public Assessment Report, from the text pdftotext gives. Only the lay summary is kept: it starts at the line "Lay Summary"
+// and ends at the table of contents or the scientific discussion, whichever comes first. A line that ends with a question mark is a
+// heading ("How do Gliclazide Tablets work?"); page headers, footers and page numbers (lines that repeat down the document) go.
+export function parDoc(text) {
+  const all = String(text).replace(/\f/g, '\n\n').split('\n').map(l => l.replace(/\s+/g, ' ').trim());
+  if (!/public assessment report/i.test(all.slice(0, 80).join(' '))) throw new Error('not saved: this is not an MHRA Public Assessment Report (the product information, leaflet and label are the company\'s wording, not MHRA\'s)');
+  const count = new Map(); for (const l of all) if (l) count.set(l, (count.get(l) || 0) + 1);
+  const junk = (l) => /^(page )?\d+( of \d+)?$/i.test(l) || (count.get(l) >= 3 && !/\?$/.test(l));
+  const starts = all.map((l, i) => /^lay summary$/i.test(l) ? i : -1).filter(i => i >= 0), END = /^(table of contents?|scientific discussion|i\.? introduction|module \d.*)$/i;
+  // the contents page may list "Lay summary" too: the real one is the first that is followed by a question heading before any end line
+  const from = starts.find(i => { for (let k = i + 1; k < all.length; k++) { if (END.test(all[k])) return false; if (/\?$/.test(all[k])) return true; } return false; });
+  if (from === undefined) throw new Error('not saved: no lay summary found in this report (older reports have none). Nothing else in a report is saved.');
+  let to = all.findIndex((l, i) => i > from && END.test(l)); if (to < 0) to = all.length;
+  const lines = all.slice(from + 1, to).filter(l => !junk(l)), blocks = []; let head = '', cur = '', kind = 'p';
+  const flush = () => { if (cur) blocks.push({ path: ['Lay summary', head].filter(Boolean).join(' > '), kind, text: cur }); cur = ''; kind = 'p'; };
+  for (let i = 0; i < lines.length; i++) { const l = lines[i];
+    if (!l) { if (/[.:!?)]$/.test(cur) || kind === 'li') flush(); continue; }
+    // a heading may wrap over two lines: join lines until the question mark, as long as the first starts like a question
+    if (/^(what|how|why|when|who|where|other information)\b/i.test(l) && !cur) { let h = l, k = i; while (!/\?$/.test(h) && k + 1 < lines.length && lines[k + 1] && k - i < 2) h += ' ' + lines[++k]; if (/\?$/.test(h) || /^other information/i.test(l)) { flush(); head = /\?$/.test(h) ? h : l; i = /\?$/.test(h) ? k : i; continue; } }
+    if (/^[•\u2022\u00b7o-]\s+/.test(l)) { flush(); kind = 'li'; cur = l.replace(/^[•\u2022\u00b7o-]\s+/, ''); continue; }
+    cur = cur ? cur + ' ' + l : l; }
+  flush();
+  const lay = lines.join(' '), product = ((lines.find(l => /^what (is|are) .+ and what (is it|are they) used for\?$/i.test(l)) || '').match(/^what (?:is|are) (.+?) and what/i) || [])[1] || '';
+  const pl = (all.join(' ').match(/\bPL(?:GB)?\s?\d{5}\/\d{4}(?:\s?-\s?\d{4})?/) || [''])[0].replace(/\s+/g, ' '), upd = lay.match(/last updated in (\w+) (\d{4})/i), month = upd ? 'january february march april may june july august september october november december'.split(' ').indexOf(upd[1].toLowerCase()) + 1 : 0;
+  return { title: `MHRA Public Assessment Report, lay summary${product ? ': ' + product : ''}${pl ? ' (' + pl + ')' : ''}`, product, pl, updated: upd && month ? `${upd[2]}-${String(month).padStart(2, '0')}` : '', blocks };
+}
+// The text of a PDF, by pdftotext (poppler-utils; the Save open sources Action installs it).
+function pdfText(buf) {
+  if (buf.subarray(0, 5).toString('latin1') !== '%PDF-') throw new Error('not saved: the address did not send a PDF');
+  const dir = mkdtempSync(join(tmpdir(), 'mess-pdf-')), f = join(dir, 'in.pdf');
+  try { writeFileSync(f, buf); return execFileSync('pdftotext', ['-enc', 'UTF-8', f, '-'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }); }
+  catch (e) { throw new Error(e.code === 'ENOENT' ? 'not saved: pdftotext is not installed (poppler-utils)' : 'not saved: pdftotext could not read the PDF: ' + String(e.message).slice(0, 120)); }
+  finally { rmSync(dir, { recursive: true, force: true }); }
 }
 // A journal article in JATS XML (Europe PMC): abstract and body, without references, declarations or citation marks.
 const BACK = /^(acknowledge?ments?|author contributions?|funding|data availability( statement)?|ethic(al|s) approval|competing interests?|conflicts? of interest|footnotes?|references|associated data|supplementary (information|material)|publisher.s note|abbreviations|consent.*)$/i;
@@ -104,6 +174,20 @@ export async function fetchOpen(target, { id, from } = {}) {
     const authors = [...((xml.match(/<contrib-group\b[\s\S]*?<\/contrib-group>/) || [''])[0]).matchAll(/<surname>([^<]+)<\/surname>(?:\s*<given-names[^>]*>([^<]+)<\/given-names>)?/g)].map(a => a[1] + (a[2] ? ' ' + a[2].split(/\s+/).map(w => w[0]).join('') : '')), who = authors.length > 3 ? authors.slice(0, 3).join(', ') + ' et al' : authors.join(', ');
     doc = { id: id || pmc.toLowerCase(), register: s.id, kind: 'article', url: `https://europepmc.org/article/PMC/${pmc}`, fetched_from: api, doi, title, authors: who, journal, year, updated: ymd, licence: lic.id, licence_evidence: lic.evidence,
       credit: `${who}. ${title}. ${journal}. ${year}. https://doi.org/${doi}. Licensed under ${lic.id.replace(/^CC-BY-/, 'CC BY ').replace('CC0-1.0', 'CC0')}. Reworded by Mess.`, ...number(jatsBlocks(xml)) };
+  } else if (/^https:\/\/mhraproducts4853\.blob\.core\.windows\.net\/docs\/[0-9a-f]{20,}$/.test(target)) {
+    if (!/^mhra-par-[a-z0-9-]+$/.test(id || '')) throw new Error('not saved: give a report a name, --id mhra-par-<drug>');
+    const s = allowFetch(target), r = from ? null : await fetch(target, { headers: { 'user-agent': UA, accept: 'application/pdf' } }); if (r && !r.ok) throw new Error(`${new URL(target).hostname} said ${r.status} for ${target}`);
+    const par = parDoc(pdfText(from ? readFileSync(from) : Buffer.from(await r.arrayBuffer())));
+    doc = { id, register: s.id, kind: 'mhra-par', url: target, fetched_from: target, title: par.title, product: par.product, licence_number: par.pl, updated: par.updated, licence: s.licence, licence_evidence: `${s.licence_url} (${s.checked_how})`, credit: s.credit, ...number(par.blocks) };
+    if (!doc.kept) throw new Error('not saved: the lay summary of this report has no text');
+  } else if (/^https:\/\/en\.wikipedia\.org\//.test(target)) {
+    // One fixed version: the one named by ?oldid=, or the current one of /wiki/<Title> (its number is then written into the saved address).
+    const u = new URL(target), old = u.searchParams.get('oldid'), name = u.searchParams.get('title') || decodeURIComponent(u.pathname.replace(/^\/wiki\//, ''));
+    if (old ? !/^\d+$/.test(old) : (!/^\/wiki\/./.test(u.pathname) || !name)) throw new Error(`not saved: ${target} is not a Wikipedia article address (https://en.wikipedia.org/wiki/<Title>, or one with ?oldid=<version>)`);
+    const base = 'https://en.wikipedia.org/w/api.php?format=json&formatversion=2&', api = base + 'action=parse&prop=text%7Crevid&disableeditsection=1&' + (old ? 'oldid=' + old : 'redirects=1&page=' + encodeURIComponent(name));
+    const { s, text } = await get(api, 'application/json'), j = JSON.parse(text); if (j.error || !j.parse) throw new Error(`not saved: Wikipedia said "${(j.error && j.error.info) || 'no article'}" for ${target}`);
+    const q = JSON.parse((await get(base + 'action=query&meta=siteinfo&siprop=rightsinfo&prop=revisions&rvprop=ids%7Ctimestamp&revids=' + j.parse.revid, 'application/json')).text);
+    doc = wikiDoc({ parse: j.parse, query: q.query, register: s, id, api });
   } else if (/^https:\/\/www\.gov\.uk\//.test(target)) {
     const u = new URL(target), api = 'https://www.gov.uk/api/content' + u.pathname, { s, text } = await get(api, 'application/json'), j = JSON.parse(text), d = j.details || {};
     const html = typeof d.body === 'string' ? d.body : Array.isArray(d.parts) ? d.parts.map(p => `<h2>${p.title}</h2>${p.body}`).join('') : Array.isArray(d.body) ? d.body.map(b => b.content || '').join('') : '';
@@ -111,10 +195,11 @@ export async function fetchOpen(target, { id, from } = {}) {
     doc = { id: id || u.pathname.split('/').filter(Boolean).pop(), register: s.id, kind: 'govuk', url: 'https://www.gov.uk' + (j.base_path || u.pathname), fetched_from: api, title: j.title, updated: (j.public_updated_at || '').slice(0, 10), licence: s.licence, licence_evidence: `${s.licence_url} (${s.checked_how})`, credit: s.credit, applies_to: Object.entries(d.national_applicability || {}).filter(([, v]) => v.applicable).map(([k]) => k), ...number(htmlBlocks(`<h1>${j.title}</h1>` + html)) };
   } else if (/^https:\/\/www\.nhs\.uk\//.test(target)) {
     const { s, text } = await get(target, 'text/html'), main = (text.match(/<main\b[\s\S]*?<\/main>/i) || [text])[0], title = plain((main.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i) || ['', ''])[1]);
+    if (/no longer available|page not found/i.test(title)) throw new Error(`not saved: ${target} says "${title}"`);
     const rev = plain(main).match(/Page last reviewed:\s*(\d{1,2} \w+ \d{4})/), upd = rev ? new Date(rev[1] + ' UTC').toISOString().slice(0, 10) : '';
     const blocks = htmlBlocks(main).filter(b => !/^(Page last reviewed|Next review due|Help us improve|Support links|More in )/i.test(b.text) && !/^(Help us improve|Support links)/i.test(b.path.split(' > ').pop() || ''));
     doc = { id: id || 'nhs-' + new URL(target).pathname.split('/').filter(Boolean).slice(1).join('-'), register: s.id, kind: 'nhs', url: target, fetched_from: target, title, updated: upd, licence: s.licence, licence_evidence: `${s.licence_url} (${s.checked_how})`, credit: s.credit, ...number(blocks) };
-  } else throw new Error(`don't know how to save ${target} yet (NHS website pages, GOV.UK pages and PMC articles only)`);
+  } else throw new Error(`don't know how to save ${target} yet (NHS website pages, GOV.UK pages, PMC articles, MHRA Public Assessment Reports and Wikipedia articles only)`);
   doc.fetched = today; doc.sha256 = createHash('sha256').update(doc.blocks.map(b => b.s.join('\n')).join('\n\n')).digest('hex');
   const { blocks, set_aside, kept, ...head } = doc;
   return { ...head, sentences: kept, set_aside, blocks };
@@ -132,7 +217,7 @@ export function quoteAt(doc, at) {
 
 if (process.argv[1] && process.argv[1].endsWith('fetch-open.mjs')) {
   const args = process.argv.slice(2), opt = (k) => args.includes(k) ? args[args.indexOf(k) + 1] : '', target = args.find(a => !a.startsWith('--') && a !== opt('--id') && a !== opt('--from'));
-  if (!target) { console.log('Usage: node tools/fetch-open.mjs <NHS or GOV.UK address, or PMCID> [--id name]'); process.exit(2); }
+  if (!target) { console.log('Usage: node tools/fetch-open.mjs <NHS, GOV.UK or Wikipedia address, or PMCID> [--id name]'); process.exit(2); }
   try { const doc = await fetchOpen(target, { id: opt('--id'), from: opt('--from') }), dir = new URL('content/open-sources/', ROOT); mkdirSync(dir, { recursive: true });
     writeFileSync(new URL(doc.id + '.json', dir), JSON.stringify(doc, null, 1) + '\n');
     console.log(`✓ content/open-sources/${doc.id}.json: "${doc.title.slice(0, 70)}", ${doc.licence}, updated ${doc.updated || 'not stated'}, ${doc.sentences} sentences in ${doc.blocks.length} blocks, ${doc.set_aside} set aside`); }
