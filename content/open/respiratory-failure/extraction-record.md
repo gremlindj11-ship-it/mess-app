@@ -24,3 +24,5 @@ No waiver. These statements cover understanding only: definitions, types, signs,
 Type 2 causes (COPD, neuromuscular disease, opioids, obesity), signs of hypercapnia, the arterial blood gas itself, finding the cause, carbon dioxide rising with too much oxygen, and respiratory failure where oxygen and ventilators are scarce (no saved source covers it). See `coverage.md`.
 
 Next source to find: a CC BY review of hypercapnic (type 2) respiratory failure, one on oxygen in low-resource settings, and a UK source for management.
+
+- 7 Dec 2026 — GPT (Codex) wrote the story plan, story, questions and cards from the agreed rows, so GPT cannot check them.

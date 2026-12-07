@@ -1,0 +1,368 @@
+{
+ "topic": "COPD",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "copd-bronchitis-emphysema",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the airways and lungs change",
+   "stem": "In one person with COPD, mucus production narrows the airways. In another, the walls of the tiny air sacs are destroyed.",
+   "task": "Which pair of changes does this describe?",
+   "options": [
+    {
+     "t": "Bronchitis in the first person and emphysema in the second",
+     "role": "key",
+     "rows": [
+      2,
+      4,
+      5
+     ]
+    },
+    {
+     "t": "Emphysema in the first person and bronchitis in the second",
+     "role": "do not",
+     "rows": [
+      2,
+      4,
+      5
+     ],
+     "why": "Bronchitis involves mucus production that narrows the airways. Emphysema involves destruction of the alveoli."
+    },
+    {
+     "t": "The changes in both people are forms of emphysema",
+     "role": "do not",
+     "rows": [
+      2,
+      4,
+      5
+     ],
+     "why": "The air sac destruction describes emphysema. The mucus-related airway narrowing describes bronchitis."
+    }
+   ],
+   "idea": "Bronchitis can narrow the airways by increasing mucus production. Emphysema damages the air sacs and reduces lung function."
+  },
+  {
+   "id": "copd-hyperinflation-diaphragm",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why breathing takes more effort",
+   "stem": "A patient with COPD has dynamic hyperinflation and increasing difficulty breathing in.",
+   "task": "Which effect of hyperinflation on the diaphragm can contribute?",
+   "options": [
+    {
+     "t": "It puts the diaphragm at a mechanical disadvantage",
+     "role": "key",
+     "rows": [
+      6,
+      7
+     ]
+    },
+    {
+     "t": "It improves the mechanical advantage of the diaphragm",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Dynamic hyperinflation puts the diaphragm at a mechanical disadvantage and can lead to dysfunction."
+    },
+    {
+     "t": "It leaves the diaphragm's function unchanged",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Diaphragm dysfunction results from the mechanical disadvantage created by dynamic hyperinflation."
+    }
+   ],
+   "idea": "Dynamic hyperinflation makes inspiration harder and puts the diaphragm at a mechanical disadvantage."
+  },
+  {
+   "id": "copd-biomass-exposure",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the airways and lungs change",
+   "stem": "A clinician sees a person with COPD in a developing country. The person has no smoking history but has been exposed to biomass.",
+   "task": "How should that exposure be interpreted?",
+   "options": [
+    {
+     "t": "It can raise the risk in someone who does not smoke",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "It can be a COPD risk factor only in people who smoke",
+     "role": "do not",
+     "rows": [
+      8,
+      20
+     ],
+     "why": "Smoking can increase COPD risk, but biomass exposure can be a risk factor unrelated to smoking in developing countries."
+    },
+    {
+     "t": "It has no role as a COPD risk factor in this setting",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Biomass exposure can be a risk factor for COPD in developing countries."
+    }
+   ],
+   "idea": "Biomass exposure can be a risk factor for COPD unrelated to smoking in developing countries."
+  },
+  {
+   "id": "copd-symptom-course",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How symptoms and flare-ups show",
+   "stem": "A person with persistent phlegmy cough and breathlessness on hills is being assessed for COPD.",
+   "task": "Which usual course would fit this condition?",
+   "options": [
+    {
+     "t": "Symptoms develop gradually and worsen over time",
+     "role": "key",
+     "rows": [
+      9,
+      10
+     ]
+    },
+    {
+     "t": "Symptoms begin abruptly and then improve over time",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "COPD symptoms usually develop gradually and get worse over time."
+    },
+    {
+     "t": "Symptoms begin gradually but then usually resolve",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "Symptoms usually worsen over time. In advanced COPD, breathlessness can become constant."
+    }
+   ],
+   "idea": "COPD can cause breathlessness with activities that used to be easy and a persistent phlegmy cough. Symptoms usually start gradually and worsen."
+  },
+  {
+   "id": "copd-infection-flare",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How symptoms and flare-ups show",
+   "stem": "A man with COPD develops a chest infection. During the infection his breathing symptoms become worse than usual.",
+   "task": "How does this change fit COPD?",
+   "options": [
+    {
+     "t": "The infection can trigger a flare-up",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "This must be the gradual progression that happens over time",
+     "role": "do not",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "COPD symptoms usually worsen gradually over time. A chest infection can trigger a period of worsening symptoms."
+    },
+    {
+     "t": "A chest infection excludes a COPD flare-up as the explanation",
+     "role": "do not",
+     "rows": [
+      9,
+      11
+     ],
+     "why": "Chest infections can occur in COPD and can trigger flare-ups."
+    }
+   ],
+   "idea": "A COPD flare-up is a period when symptoms may worsen. Chest infection is one possible trigger."
+  },
+  {
+   "id": "copd-spirometry-purpose",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How COPD is assessed",
+   "stem": "A GP suspects COPD and wants to check how much air a person breathes out.",
+   "task": "Which test can measure this?",
+   "options": [
+    {
+     "t": "Spirometry",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "A chest X-ray",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "A chest X-ray is one possible test when assessing COPD. Spirometry checks how much air the person breathes out."
+    },
+    {
+     "t": "A set of blood tests",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Blood tests may be part of the assessment. Spirometry measures the air the person breathes out."
+    }
+   ],
+   "idea": "Spirometry may be used to check how much air a person breathes out when COPD is suspected."
+  },
+  {
+   "id": "copd-exposure-history",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How COPD is assessed",
+   "stem": "A GP suspects COPD in a person with increasing breathlessness and a persistent cough.",
+   "task": "Which background exposures should the GP ask about?",
+   "options": [
+    {
+     "t": "Smoking history and type of work",
+     "role": "key",
+     "rows": [
+      8,
+      12
+     ]
+    },
+    {
+     "t": "Recent chest infections and weather during flare-ups",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      11,
+      12
+     ],
+     "why": "Chest infections and certain weather can trigger flares. The GP asks about smoking and work when assessing possible COPD."
+    },
+    {
+     "t": "Use of rescue medicine and home oxygen therapy",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      16,
+      17
+     ],
+     "why": "These are treatments used in some people with COPD. Smoking and type of work are part of the history when COPD is suspected."
+    }
+   ],
+   "idea": "The GP asks about smoking and type of work. Smoking and workplace exposure to dust, fumes or chemicals can increase the likelihood of COPD."
+  },
+  {
+   "id": "copd-bronchodilator-purpose",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What treatment and urgent help can involve",
+   "stem": "A patient with COPD is offered an inhaler that contains a bronchodilator.",
+   "task": "What is the intended effect of this medicine?",
+   "options": [
+    {
+     "t": "Help widen the airways",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Deliver air with extra oxygen",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      17
+     ],
+     "why": "Home oxygen therapy delivers air with more oxygen through a mask or tube. Bronchodilators help widen the airways."
+    },
+    {
+     "t": "Treat a chest infection with antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "Antibiotics can be included in a rescue pack for a chest infection. An inhaled bronchodilator helps widen the airways."
+    }
+   ],
+   "idea": "A bronchodilator helps widen the airways. A bronchodilator inhaler is one option that may be offered for COPD symptoms."
+  },
+  {
+   "id": "copd-rescue-pack",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What treatment and urgent help can involve",
+   "stem": "A person with COPD may be given a medicine pack to keep at home for use if they develop a chest infection.",
+   "task": "Which combination is used in this rescue pack?",
+   "options": [
+    {
+     "t": "Antibiotics and steroids",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Antibiotics and a bronchodilator",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "A bronchodilator inhaler can be offered for COPD symptoms. A home rescue pack for chest infection can contain antibiotics and steroids."
+    },
+    {
+     "t": "Steroids and a bronchodilator",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "An inhaled bronchodilator can help widen the airways. Steroids may be provided with antibiotics in a rescue pack for chest infection."
+    }
+   ],
+   "idea": "Antibiotics and steroids may be provided in a rescue pack to keep at home for use if a chest infection occurs."
+  },
+  {
+   "id": "copd-more-breathless-help",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What treatment and urgent help can involve",
+   "stem": "A woman with COPD becomes more short of breath than usual and asks what to do.",
+   "task": "Which action is advised?",
+   "options": [
+    {
+     "t": "Ask for an urgent GP appointment or get help from NHS 111",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Wait to discuss it at the next routine GP appointment",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Being more short of breath than usual with COPD is a reason for an urgent GP appointment or NHS 111 help."
+    },
+    {
+     "t": "Use a chest-infection rescue pack without seeking help",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      19
+     ],
+     "why": "A rescue pack may be provided for a chest infection. Worsened breathlessness is a reason to seek urgent help."
+    }
+   ],
+   "idea": "A person with COPD who is more short of breath than usual should ask for an urgent GP appointment or get help from NHS 111."
+  }
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "topic": "Atrial flutter",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "flutter-isthmus-circuit",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the circuits differ",
+   "stem": "A patient has atrial flutter. Electrophysiology mapping shows that the circuit depends on conduction through the cavotricuspid isthmus.",
+   "task": "Which diagnosis fits the circuit?",
+   "options": [
+    {
+     "t": "Typical atrial flutter",
+     "role": "key",
+     "rows": [
+      6,
+      8
+     ]
+    },
+    {
+     "t": "Atypical right atrial flutter",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "An atypical circuit can be in the right atrium. It does not depend on the cavotricuspid isthmus."
+    },
+    {
+     "t": "Atypical left atrial flutter",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "An atypical circuit can be in the left atrium. Dependence on the cavotricuspid isthmus characterises typical flutter."
+    }
+   ],
+   "idea": "Typical flutter depends on the cavotricuspid isthmus. Atypical flutter is independent of that structure and can occur in either atrium."
+  },
+  {
+   "id": "flutter-reverse-direction",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the circuits differ",
+   "stem": "Mapping shows clockwise typical atrial flutter in a patient.",
+   "task": "How does the wavefront move along the right atrial walls?",
+   "options": [
+    {
+     "t": "It descends the septal wall and ascends the anterolateral wall",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "It ascends the septal wall and descends the anterolateral wall",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Ascent along the septal wall and descent along the anterolateral wall describe counterclockwise typical flutter."
+    },
+    {
+     "t": "It ascends both the septal and the anterolateral walls",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "The wavefront travels in opposite directions on these two walls. Clockwise flutter reverses the counterclockwise pattern."
+    }
+   ],
+   "idea": "Clockwise typical flutter is the less common direction. Its wavefront travels in the reverse direction to counterclockwise flutter."
+  },
+  {
+   "id": "flutter-slow-conduction",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What keeps the rhythm going",
+   "stem": "Mapping during atrial flutter identifies a slow-conduction zone that is particularly vulnerable to interval-dependent block.",
+   "task": "Which structure has this role?",
+   "options": [
+    {
+     "t": "The cavotricuspid isthmus",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "The crista terminalis",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "The crista terminalis and its continuation with the Eustachian valve form a posterior barrier. The cavotricuspid isthmus is the slow-conduction zone."
+    },
+    {
+     "t": "The tricuspid annulus",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "The tricuspid annulus forms an anterior barrier. The cavotricuspid isthmus is the slow-conduction zone."
+    }
+   ],
+   "idea": "The cavotricuspid isthmus is the slow-conduction zone in the atrial flutter circuit, making it vulnerable to interval-dependent conduction block."
+  },
+  {
+   "id": "flutter-excitable-gap",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What keeps the rhythm going",
+   "stem": "In a reentrant flutter circuit, a wavefront travels through slow-conducting tissue. The atrial tissue it first activates regains excitability.",
+   "task": "What is the part that can be depolarised again called?",
+   "options": [
+    {
+     "t": "The excitable gap",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "The slow-conduction zone",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Slow conduction gives the first-activated atrial tissue time to recover. The recovered tissue is the excitable gap."
+    },
+    {
+     "t": "The posterior barrier",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      14
+     ],
+     "why": "The crista terminalis and its continuation with the Eustachian valve make up the posterior barrier. The excitable gap is tissue that has recovered."
+    }
+   ],
+   "idea": "Slow conduction gives the initially activated tissue time to regain excitability. Its reactivation allows the impulse to keep propagating."
+  },
+  {
+   "id": "flutter-without-structural-disease",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who develops atrial flutter",
+   "stem": "A patient has atrial flutter with no apparent structural heart disease.",
+   "task": "How should the absence of structural disease be interpreted?",
+   "options": [
+    {
+     "t": "This is possible even though structural disease usually accompanies flutter",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "This excludes atrial flutter because structural disease is required",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "A minority of cases occur without apparent structural heart disease."
+    },
+    {
+     "t": "This is usual because flutter mostly occurs without structural disease",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Atrial flutter usually arises with some structural heart disease."
+    }
+   ],
+   "idea": "Atrial flutter usually arises with some structural heart disease, but it can occur without apparent structural disease."
+  },
+  {
+   "id": "flutter-after-surgery",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who develops atrial flutter",
+   "stem": "A patient is preparing for cardiac surgery and asks about the possibility of atrial flutter.",
+   "task": "What should the clinician say about when it can appear?",
+   "options": [
+    {
+     "t": "Around the time of surgery or as a late complication",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Around the time of surgery, with the risk confined to that period",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Atrial flutter can also appear as a late complication."
+    },
+    {
+     "t": "As a late complication, with the risk confined to that period",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Atrial flutter can also appear during the perioperative period."
+    }
+   ],
+   "idea": "Atrial flutter can appear during the perioperative period of cardiac surgery or as a late complication."
+  },
+  {
+   "id": "flutter-symptom-mechanism",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it shows and how the ECG helps",
+   "stem": "A person with atrial flutter reports palpitations, breathlessness and weakness.",
+   "task": "What typically accounts for these symptoms?",
+   "options": [
+    {
+     "t": "An increased ventricular response",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Prolongation of the ECG P wave",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      19
+     ],
+     "why": "A long P wave is among the findings thought to reflect atrial remodelling. These symptoms typically result from the increased ventricular response."
+    },
+    {
+     "t": "Formation of a surgical scar",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      19
+     ],
+     "why": "An atypical circuit can activate around a surgical scar. The increased ventricular response typically explains the symptoms."
+    }
+   ],
+   "idea": "Palpitations, breathlessness and weakness are the main symptoms associated with atrial flutter and typically result from an increased ventricular response."
+  },
+  {
+   "id": "flutter-atrial-ecg-activity",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows and how the ECG helps",
+   "stem": "An ECG shows an irregular ventricular response in a patient. The team suspects flutter.",
+   "task": "Which feature should be used to identify the rhythm?",
+   "options": [
+    {
+     "t": "The pattern of atrial activity",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "The average ventricular rate",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Different degrees of atrioventricular block can affect the ventricular rate. Diagnosis should be based on atrial activity."
+    },
+    {
+     "t": "The regularity of the ventricular rhythm",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Different degrees of atrioventricular block can give an irregular ventricular rate. Diagnosis should be based on atrial activity."
+    }
+   ],
+   "idea": "Use atrial ECG activity to identify atrial flutter. Different degrees of atrioventricular block can make the ventricular rate irregular."
+  },
+  {
+   "id": "flutter-atypical-delay",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows and how the ECG helps",
+   "stem": "An ECG is reviewed in a patient with atypical atrial flutter and significantly delayed conduction.",
+   "task": "Which pattern of atrial activity may occur with this delay?",
+   "options": [
+    {
+     "t": "Uniform flutter waves with an isoelectric line",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Uniform flutter waves preceded by normal P waves",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "The ECG in atypical atrial flutter has uniform flutter waves and absent P waves."
+    },
+    {
+     "t": "Normal P waves without any flutter waves",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Atypical atrial flutter shows flutter waves and absent P waves. An isoelectric line may appear if conduction is significantly delayed."
+    }
+   ],
+   "idea": "An isoelectric line can appear in atypical atrial flutter if conduction is significantly delayed. Flutter waves are uniform and P waves are absent."
+  },
+  {
+   "id": "flutter-adverse-event-rate",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can follow atrial flutter",
+   "stem": "A person with atrial flutter asks how adverse-event rates in studies compare with atrial fibrillation and with healthy people without an arrhythmia.",
+   "task": "What did previous studies find?",
+   "options": [
+    {
+     "t": "Lower rates than in atrial fibrillation but higher than in healthy people",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Lower rates than in both atrial fibrillation and healthy people",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Reported rates were lower than with atrial fibrillation but higher than in healthy people without a cardiac arrhythmia."
+    },
+    {
+     "t": "Higher rates than in both atrial fibrillation and healthy people",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Reported rates were higher than in healthy people without a cardiac arrhythmia but lower than with atrial fibrillation."
+    }
+   ],
+   "idea": "In previous studies, adverse-event rates in atrial flutter were lower than in atrial fibrillation but higher than in healthy people without cardiac arrhythmias."
+  }
+ ]
+}

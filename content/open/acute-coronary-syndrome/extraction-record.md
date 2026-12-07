@@ -47,3 +47,5 @@ Rows 44 to 49 (6 Dec, after Y, G and O were saved by the save-sources Action; li
 Still uncovered after rows 44 to 49: a definition of unstable angina (Y only names it as part of the spectrum), the electrical and mechanical effects of injured myocardium in general, and recognition and access to care where resources are limited.
 
 Earlier note. Still uncovered: the meaning and spectrum of acute coronary syndrome, a definition of unstable angina, electrical and mechanical effects of injured myocardium, formal risk assessment, and recognition and access to care where resources are short (item 38). These need new open sources, which this container cannot search (Europe PMC is blocked).
+
+- 7 Dec 2026 — GPT (Codex) wrote the story plan, story, questions and cards from the agreed rows, so GPT cannot check them.

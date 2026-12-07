@@ -30,3 +30,5 @@ Next source to find: a CC BY review of PE diagnosis on Europe PMC. `find-open.mj
 
 ## Reworded on 30 Nov 2026 (writer: Claude, BUILD chat)
 Rows 3, 7–11, 13–22, 27, 30, 36, 37, 40, 45, 48, 49 and 53 were disputed by Gemini and/or Qwen and are reworded from their own quotes: the quote widened (same source) to the heading or sentence that names the condition, the source's own terms kept (PE, VTE, FVL), and dropped conditions put back. Claude did not check them; Gemini and Qwen reread them.
+
+- 7 Dec 2026 — GPT (Codex) wrote the story plan, story, questions and cards from the agreed rows, so GPT cannot check them.

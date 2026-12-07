@@ -16,12 +16,17 @@
 //       "pts":  [ { "row": 16, "short": "Shorter wording", "why": "Why it matters" },   full wording = the claim itself
 //                 { "row": 21, "kind": "wrong" } ],                                    "Often thought ... In fact ..."
 //       "more": [ { "row": 7, "kind": "aid", "text": "Memory aid ..." }, { "row": 9 } ],
-//       "table": { "cap": "", "head": ["", ""], "rows": [["", ""]], "claims": [16, 17] },
+//       "table": { "cap": "", "head": ["", ""], "rows": [["", ""]], "claims": [16, 17], "rule": "The one feature that tells them apart" },
+//       "read_more": [ { "t": "NHS: High blood pressure", "url": "https://www.nhs.uk/..." } ],   optional, sources in content/rights.json only
 //       "flow":  { "cap": "", "claims": [55, 56], "steps": [ { "t": "A box" }, { "ask": "A question?", "paths": [ { "if": "Yes", "then": "What happens" }, { "if": "No" } ] } ] } } ],
 //   steps may carry "section": one of Pathophysiology, Presentation, Investigations, Management, Complications (optional).
 //   Built steps carry "rows": every claim row the step uses, so the app joins steps to cards and questions on shared rows.
 //   "remember": ["", "", ""], "writer": "claude", "tag": "BTS pleural 2023", "tags": { "20": "C2" },
-//   "gaps": [ { "t": "What no open source covers yet", "url": "https://... where to read it (link only)" } ] }
+//   "gaps": [ { "t": "What no open source covers yet", "url": "https://... where to read it (link only)" } ],
+//   "moves": [ { "move": "tell apart", "step": 3 } ] }   the teaching moves story-plan.md question 9 names, each with the step (from 1) that uses it
+// Teaching moves (claude/story-by-topic-type.md, Sofia 6 Dec): a move that needs a shape is checked for it. "tell apart" needs
+// a table with a closing "rule" (the principle after the comparison: Alfieri 2013); "schema" needs a flow with a question in it;
+// "threshold ladder" needs a table; "sequence" needs a flow or at least 3 points in order.
 //
 // Open sources: a folder with statements.csv (content/open/<topic>/) builds the same way. Each point is tagged with its
 // source's short name, the story lists every source it used with the credit line its licence asks for, and "gaps"
@@ -42,6 +47,11 @@ const csv = (t) => { const rows = []; let row = [], f = '', q = false; t = t.rep
 const objs = (p) => { const [h, ...rs] = csv(readFileSync(p, 'utf8')); return rs.map(r => Object.fromEntries(h.map((k, i) => [k.trim().toLowerCase(), (r[i] || '').trim()]))); };
 const SHAPES = ['mechanism', 'presentation', 'comparison', 'emergency', 'drug'];
 const LONG = 190;        // a point longer than this needs a short version (Sofia, 17 Nov 2026: short points, detail one tap away)
+// visuals the numbers check removed, kept by the builder (never read from story.json): a move that needed one is only a look
+const HELD_VIS = new WeakMap();
+const Q9_LEGACY = ['Atrial fibrillation', 'Heart failure', 'Hypertension'];
+const SHORT = 160;       // a short version should be under this (Sofia, 6 Dec 2026: no huge paragraphs; one idea a chunk, Rey 2019)
+const MOVES = ['cause first', 'illness script', 'schema', 'tell apart', 'sequence', 'mechanism first', 'natural frequencies', 'threshold ladder', 'spaced cards', 'word parts'];
 const SECTIONS = ['Pathophysiology', 'Presentation', 'Investigations', 'Management', 'Complications'];
 const MAX_PTS = 6;       // points showing in a step before "Go deeper" (short steps: Mayer's segmenting)
 const MAX_AIDS = 2;      // memory aids in a story
@@ -74,25 +84,34 @@ function build(dir) {
   const isHeld = (r) => cons.get(r) === 'held', heldUsed = [];
   { const keep = (p) => { if (p && isHeld(p.row)) { heldUsed.push(p.row); return false; } return true; }; const map = [];
     st.steps = (st.steps || []).map((x, k) => { const y = { ...x, pts: (x.pts || []).filter(keep), more: (x.more || []).filter(keep) };
-      for (const v of ['table', 'flow']) if (y[v] && (y[v].claims || []).some(isHeld)) { heldUsed.push(...y[v].claims.filter(isHeld)); delete y[v]; }
+      for (const v of ['table', 'flow']) if (y[v] && (y[v].claims || []).some(isHeld)) { heldUsed.push(...y[v].claims.filter(isHeld)); delete y[v]; (HELD_VIS.get(y) || HELD_VIS.set(y, new Set()).get(y)).add(v); }
       if (!y.more.length) delete y.more; map[k] = y.pts.length > 0 || !(x.pts || []).length; return y; }); // a step that had no points to begin with stays, so the usual check reports it
     const idx = []; let n = 0; st.steps.forEach((y, k) => { idx[k] = map[k] ? n++ : -1; }); st.steps = st.steps.filter((y, k) => map[k]);
     if (st.steps[0]) delete st.steps[0].bridge;
     for (const v of ['predict', 'explain']) if (st[v] && ((st[v].rows || []).some(isHeld) || (v === 'predict' && idx[st[v].step] < 0))) { heldUsed.push(...(st[v].rows || []).filter(isHeld)); delete st[v]; }
     if (st.predict) st.predict = { ...st.predict, step: idx[st.predict.step] };
+    // teaching moves follow their step through the renumbering; a move whose step was dropped goes with it (#265 review)
+    if (Array.isArray(st.moves)) st.moves = st.moves.filter(m => !(m && Number.isInteger(m.step) && idx[m.step - 1] < 0)).map(m => m && Number.isInteger(m.step) && idx[m.step - 1] >= 0 ? { ...m, step: idx[m.step - 1] + 1 } : m);
     (st.remember_rows || []).forEach((rs, i) => { if ((rs || []).some(isHeld)) E(`closing line ${i + 1} rests on held row(s) ${rs.filter(isHeld).join(', ')}: rewrite it on rows that are not held`); });
     if ((st.idea_rows || []).some(isHeld)) E(`the big idea rests on held row(s) ${(st.idea_rows || []).filter(isHeld).join(', ')}: rewrite it on rows that are not held`);
     if (heldUsed.length) L(`${[...new Set(heldUsed)].length} held row(s) left out of the story (numbers check): ${[...new Set(heldUsed)].sort((a, b) => a - b).join(', ')}`); }
   // Stories written from a frozen source (NICE, BTS, SIGN, GOLD) live in app/assets/frozen.js as they stood at the stop. They are never rebuilt.
   if (claims.some(c => (sourceFor({ label: c.source, url: c.source_url }) || {}).use === 'frozen')) return { dir, frozen: true, errs, looks };
-  // The thinking comes first: a story plan that answers all eight questions.
+  // The thinking comes first: a story plan that answers all nine questions (content/agents.md).
   const plan = existsSync(join(dir, 'story-plan.md')) ? readFileSync(join(dir, 'story-plan.md'), 'utf8') : '';
   if (!plan) E('story-plan.md is missing: write the plan before the story'); else for (let i = 1; i <= 8; i++) if (!new RegExp(`^${i}\\.\\s+\\*\\*[^*]+\\*\\*\\s*\\S`, 'm').test(plan)) E(`story-plan.md has no answer to question ${i}`);
+  // Question 9, which teaching moves and why (Sofia, 6 Dec 2026). A story built before then is only reminded; a new one needs it.
+  // The three stories in the app before then are let off until their next rewrite: take a topic off this list when it is rewritten.
+  const builtBefore = Q9_LEGACY.includes(st.topic);
+  const q9 = /^9\.\s+\*\*[^*]+\*\*\s*\S/m.test(plan);
+  if (plan && !q9) (builtBefore ? L : E)(`story-plan.md has no answer to question 9 (which teaching moves, and why)${builtBefore ? ': add it at the next rewrite' : ''}`);
+  if (q9 && (!Array.isArray(st.moves) || !st.moves.length)) E('story-plan.md answers question 9, so story.json needs "moves": each move it names, with the step that uses it');
 
   if (!/^[a-z0-9-]+$/.test(st.writer || '')) E('no "writer" (the model that wrote this story, for example "claude"), so nobody can tell which model must not check it');
   if (!st.topic) E('no "topic"'); if (!SHAPES.includes(st.shape)) E(`"shape" must be one of ${SHAPES.join(', ')}`);
   if (!st.from) E(`no "from" (${open ? 'the open sources' : 'the guideline'} the story is written from)`); if (!st.covers || !st.not_covered) E('"covers" and "not_covered" are both needed, so the status line is honest about gaps');
   if (!st.idea) E('no "idea"'); else if (words(st.idea) > 75) L(`the big idea is ${words(st.idea)} words; aim for under 75`);
+  if (st.idea && (st.idea.match(/[.!?](\s|$)/g) || []).length > 2) L(`the big idea is ${(st.idea.match(/[.!?](\s|$)/g) || []).length} sentences; make it one or two, cause first, and move the rest into the steps`);
   if (!Array.isArray(st.idea_rows) || !st.idea_rows.length) E('"idea_rows" must list the claim rows the big idea rests on');
   if (!Array.isArray(st.remember) || st.remember.length < 2 || st.remember.length > 3) E('"remember" needs 2 or 3 lines');
   if (!Array.isArray(st.steps) || st.steps.length < 3) { E('a story needs at least 3 steps'); return { dir, errs, looks }; }
@@ -110,7 +129,7 @@ function build(dir) {
       return `Often thought: ${lcfirst(c.misconception.replace(/\.\s*$/, ''))}. In fact, ${lcfirst(full)}${tag}`; }
     if (p.kind === 'aid') { aids++; if (main) E(`${where}, row ${p.row}: a memory aid goes under "more" (Go deeper), after the explanation`); if (!p.text || !/^Memory aid/.test(p.text)) { E(`${where}, row ${p.row}: a memory aid needs "text" starting "Memory aid"`); return null; } summary(p.text, 'memory aid'); item('memory aid', p.text, [p.row]); return p.text + tag; }
     if (p.why && p.why !== c.why_it_matters && p.why !== c.mechanism_why) L(`${where}, row ${p.row}: the "why" line is not the claim's own why_it_matters or mechanism_why text, so read it against the quote`);
-    if (p.short) { summary(p.short, 'short version'); item('short version of one claim', p.short, [p.row]); if (p.short.length >= full.length) L(`${where}, row ${p.row}: the short version is no shorter than the claim`); if (p.short.length > LONG) L(`${where}, row ${p.row}: the short version is ${p.short.length} characters; aim for under ${LONG}`);
+    if (p.short) { summary(p.short, 'short version'); item('short version of one claim', p.short, [p.row]); if (p.short.length >= full.length) L(`${where}, row ${p.row}: the short version is no shorter than the claim`); if (p.short.length > SHORT) L(`${where}, row ${p.row}: the short version is ${p.short.length} characters; aim for under ${SHORT}`);
       return { t: p.short + tag, full, ...(p.why ? { why: p.why } : {}) }; }
     if (main && full.length > LONG) E(`${where}, row ${p.row}: the claim is ${full.length} characters, so it needs a "short" version (the whole claim stays one tap away)`);
     return p.why ? { t: full + tag, why: p.why } : full + tag;
@@ -124,16 +143,28 @@ function build(dir) {
     if (!Array.isArray(s.pts) || !s.pts.length) { E(`${where}: no points`); return o; }
     if (s.pts.length > MAX_PTS) E(`${where}: ${s.pts.length} points showing. At most ${MAX_PTS}: move the rest under "more" or split the step`);
     o.pts = s.pts.map(p => point(p, where, true)).filter(Boolean); if (Array.isArray(s.more) && s.more.length) o.more = s.more.map(p => point(p, where + ' (more)', false)).filter(Boolean);
-    if (s.table) { visuals++; const t = s.table; if (!t.cap || !Array.isArray(t.head) || t.head.length < 2 || t.head.length > 4 || !Array.isArray(t.rows) || !t.rows.length || t.rows.some(r => !Array.isArray(r) || r.length !== t.head.length) || !Array.isArray(t.claims) || !t.claims.length) E(`${where}: the table needs "cap", 2 to 4 "head" columns, "rows" of the same width, and "claims"`); else { cellCheck(t.rows.flat(), t.claims, where + ' table'); o.table = { cap: t.cap, head: t.head, rows: t.rows, src: srcOf(t.claims) }; item('table', `${t.cap}. Columns: ${t.head.join(' | ')}. ` + t.rows.map(r => r.join(' | ')).join('. '), t.claims); } }
+    if (s.table) { visuals++; const t = s.table; if (!t.cap || !Array.isArray(t.head) || t.head.length < 2 || t.head.length > 4 || !Array.isArray(t.rows) || !t.rows.length || t.rows.some(r => !Array.isArray(r) || r.length !== t.head.length) || !Array.isArray(t.claims) || !t.claims.length) E(`${where}: the table needs "cap", 2 to 4 "head" columns, "rows" of the same width, and "claims"`); else { cellCheck(t.rows.flat(), t.claims, where + ' table'); o.table = { cap: t.cap, head: t.head, rows: t.rows, src: srcOf(t.claims) }; item('table', `${t.cap}. Columns: ${t.head.join(' | ')}. ` + t.rows.map(r => r.join(' | ')).join('. '), t.claims);
+      if (t.rule !== undefined) { if (!t.rule || typeof t.rule !== 'string') E(`${where}: the table's "rule" is empty`); else if (/[\r\n\u2028\u2029]/.test(t.rule)) E(`${where}: the table's "rule" must be one line`); else { cellCheck([t.rule], t.claims, where + ' table rule'); o.table.rule = t.rule; item('the rule that tells the table\'s columns apart', t.rule, t.claims); } } } }
     if (s.flow) { visuals++; const f = s.flow; if (!f.cap || !Array.isArray(f.steps) || f.steps.length < 2 || f.steps.length > 8 || !Array.isArray(f.claims) || !f.claims.length || f.steps.some(x => !(x.t || (x.ask && Array.isArray(x.paths) && x.paths.length >= 1 && x.paths.length <= 4 && x.paths.every(p => p.if))))) E(`${where}: the diagram needs "cap", "claims", and 2 to 8 "steps", each a box { "t" } or a question { "ask", "paths": [{ "if", "then" }] }`); else { cellCheck(f.steps.flatMap(x => x.t ? [x.t] : [x.ask, ...x.paths.flatMap(p => [p.if, p.then || ''])]), f.claims, where + ' diagram'); o.flow = { cap: f.cap, steps: f.steps.map(x => x.t ? { t: x.t } : { ask: x.ask, paths: x.paths.map(p => ({ if: p.if, ...(p.then ? { then: p.then } : {}) })) }), src: srcOf(f.claims) }; item('diagram, read top to bottom', `${f.cap}. ` + f.steps.map(x => x.t ? `Box: ${x.t}` : `Question: ${x.ask} ` + x.paths.map(p => `If ${p.if}: ${p.then || 'carry on to the next step'}`).join('; ')).join('. '), f.claims); } }
     if (s.bridge) item('linking line between two steps', s.bridge, s.pts.map(p => p.row).filter(r => claims[r - 2]));
     // The rows a step rests on, so the app can join a step to the cards and questions that rest on the same rows.
     o.rows = [...new Set([...(s.pts || []), ...(s.more || [])].map(p => p && p.row).concat((s.table || {}).claims || [], (s.flow || {}).claims || []))].filter(r => Number.isInteger(r) && claims[r - 2]).sort((x, y) => x - y);
     // An optional tag with the heading students expect, so steps can be found and filtered by it. The story's own heading stays.
     if (s.section !== undefined) { if (!SECTIONS.includes(s.section)) E(`${where}: "section" must be one of ${SECTIONS.join(', ')}, or left out`); else o.section = s.section; }
+    // Optional "Read more" links: only to a source in content/rights.json (any use, link-only included), never a revision site
+    if (s.read_more !== undefined) { const rm = Array.isArray(s.read_more) ? s.read_more : [];
+      if (!rm.length || rm.length > 3 || rm.some(x => !x || !x.t || !/^https:\/\//.test(x.url || ''))) E(`${where}: "read_more" needs 1 to 3 links, each with "t" and an https "url"`);
+      else { const bad = rm.filter(x => !sourceFor({ url: x.url })); if (bad.length) E(`${where}: read more link ${bad[0].url} is not a source in content/rights.json`); else o.read_more = rm.map(x => ({ t: x.t, url: x.url })); } }
     return o; });
   if (aids > MAX_AIDS) E(`${aids} memory aids. At most ${MAX_AIDS} a story: keep them for lists with no logic to them`);
   if (!visuals) L('no table or diagram. If the plan (question 7) names one, build it');
+  if (Array.isArray(st.moves)) for (const m of st.moves) { const k = (m && m.step) - 1, y = st.steps[k], what = `move "${m && m.move}"`, M = y && HELD_VIS.get(y)?.has(['tell apart', 'threshold ladder'].includes(m && m.move) ? 'table' : 'flow') ? L : E;
+    if (!m || !MOVES.includes(m.move)) { E(`${what} is not on the menu: ${MOVES.join(', ')}`); continue; }
+    if (!Number.isInteger(m.step) || !y) { E(`${what}: "step" must be the number of a step in this story (from 1)`); continue; }
+    if (m.move === 'tell apart' && !(y.table && y.table.rule)) M(`${what} (step ${m.step}): a tell-apart step needs a table that ends with a "rule", the one feature that separates them`);
+    if (m.move === 'threshold ladder' && !y.table) M(`${what} (step ${m.step}): a threshold ladder needs a table`);
+    if (m.move === 'schema' && !(y.flow && (y.flow.steps || []).some(x => x.ask && !x.t))) M(`${what} (step ${m.step}): a schema needs a flow with at least one question that splits the causes`);
+    if (m.move === 'sequence' && !y.flow && (y.pts || []).length < 3) M(`${what} (step ${m.step}): a sequence needs a flow or at least 3 points in order`); }
   const ideaPool = (st.idea_rows || []).map(r => claim(r, 'the big idea')).filter(Boolean), allN = nums([...used].map(r => sentence(claims[r - 2]) + ' ' + claims[r - 2].source_quote).join(' '));
   if (ideaPool.length) { const n = nums(ideaPool.map(c => sentence(c) + ' ' + c.source_quote).join(' ')); for (const x of nums(st.idea || '')) if (!n.has(x)) E(`the big idea has the number ${x}, which is in none of its idea_rows`); }
   // a step's lead-in can't carry a figure either unless a row the story still uses has it (a held row's figure would slip in)
@@ -172,12 +203,12 @@ function build(dir) {
 }
 
 // One entry in stories.js, in the house style: a point a line, single quotes.
-const q = (s) => "'" + String(s).replace(/\\/g, '\\\\').replace(/'/g, "\\'") + "'";
+const q = (s) => "'" + String(s).replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/\r/g, '\\r').replace(/\n/g, '\\n').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029') + "'";
 const pt = (p) => typeof p === 'string' ? q(p) : `{ t: ${q(p.t)}${p.full ? `, full: ${q(p.full)}` : ''}${p.why ? `, why: ${q(p.why)}` : ''} }`;
-const tb = (t) => `{ cap: ${q(t.cap)}, head: [${t.head.map(q).join(', ')}], rows: [\n          ${t.rows.map(r => '[' + r.map(q).join(', ') + ']').join(',\n          ')}], src: ${q(t.src)} }`;
+const tb = (t) => `{ cap: ${q(t.cap)}, head: [${t.head.map(q).join(', ')}], rows: [\n          ${t.rows.map(r => '[' + r.map(q).join(', ') + ']').join(',\n          ')}], src: ${q(t.src)}${t.rule ? `, rule: ${q(t.rule)}` : ''} }`;
 const fl = (f) => `{ cap: ${q(f.cap)}, steps: [\n          ${f.steps.map(x => x.t ? `{ t: ${q(x.t)} }` : `{ ask: ${q(x.ask)}, paths: [${x.paths.map(p => `{ if: ${q(p.if)}${p.then ? `, then: ${q(p.then)}` : ''} }`).join(', ')}] }`).join(',\n          ')}], src: ${q(f.src)} }`;
 export const entry = (topic, s) => `  // built:${topic}:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)\n  ${q(topic)}: {\n    shape: ${q(s.shape)},\n    status: ${q(s.status)},\n    idea: ${q(s.idea)},\n    steps: [\n` +
-  s.steps.map(st => `      { h: ${q(st.h)},${st.section ? ` section: ${q(st.section)},` : ''}${st.rows && st.rows.length ? ` rows: [${st.rows.join(', ')}],` : ''}${st.bridge ? ` bridge: ${q(st.bridge)},` : ''} pts: [\n        ${st.pts.map(pt).join(',\n        ')}]${st.more ? `,\n        more: [\n        ${st.more.map(pt).join(',\n        ')}]` : ''}${st.table ? `,\n        table: ${tb(st.table)}` : ''}${st.flow ? `,\n        flow: ${fl(st.flow)}` : ''} }`).join(',\n') +
+  s.steps.map(st => `      { h: ${q(st.h)},${st.section ? ` section: ${q(st.section)},` : ''}${st.rows && st.rows.length ? ` rows: [${st.rows.join(', ')}],` : ''}${st.bridge ? ` bridge: ${q(st.bridge)},` : ''} pts: [\n        ${st.pts.map(pt).join(',\n        ')}]${st.more ? `,\n        more: [\n        ${st.more.map(pt).join(',\n        ')}]` : ''}${st.table ? `,\n        table: ${tb(st.table)}` : ''}${st.flow ? `,\n        flow: ${fl(st.flow)}` : ''}${st.read_more ? `,\n        read_more: [${st.read_more.map(x => `{ t: ${q(x.t)}, url: ${q(x.url)} }`).join(', ')}]` : ''} }`).join(',\n') +
   `\n    ],\n    remember: [\n      ${s.remember.map(q).join(',\n      ')}\n    ]` +
   (s.predict ? `,\n    predict: { q: ${q(s.predict.q)}, opts: [${s.predict.opts.map(q).join(', ')}], a: ${s.predict.a}, step: ${s.predict.step}${s.predict.why ? `, why: ${q(s.predict.why)}` : ''}${s.predict.rows ? `, rows: [${s.predict.rows.join(', ')}]` : ''} }` : '') +
   (s.explain ? `,\n    explain: { q: ${q(s.explain.q)}, check: [${s.explain.check.map(q).join(', ')}]${s.explain.rows ? `, rows: [${s.explain.rows.join(', ')}]` : ''} }` : '') +

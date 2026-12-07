@@ -30,3 +30,5 @@ Next source to find: a CC BY review of the clinical assessment of aortic stenosi
 
 ## Reworded on 28 Nov 2026 (writer: Claude, BUILD chat)
 Rows 2,10,12,14,16-21,25,26,29,33,35-37,41,43-45,48-52,54,56-62,64,65,67-70,72,74,75,77,79,80 were disputed by Gemini and/or Qwen and are reworded from their own quotes: a dropped condition, number or exception put back, an added cause or population taken out, or the quote widened (same source) to the heading or sentence that names the condition. Claude did not check them; Gemini and Qwen reread them.
+
+- 7 Dec 2026 — GPT (Codex) wrote the story plan, story, questions and cards from the agreed rows, so GPT cannot check them.

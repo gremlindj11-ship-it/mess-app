@@ -36,3 +36,5 @@ Next sources to find: a CC BY review of familial hypercholesterolaemia (diagnosi
 
 ## Reworded on 28 Nov 2026 (writer: Claude, BUILD chat)
 Rows 3-11,15,16,20,22,33,34,36,37,45,46,49-52,54,56,57,59,64-66,72,73,87-89 were disputed by Gemini and/or Qwen and are reworded from their own quotes: a dropped condition, number or exception put back, an added cause or population taken out, or the quote widened (same source) to the heading or sentence that names the condition. Claude did not check them; Gemini and Qwen reread them.
+
+- 7 Dec 2026 — GPT (Codex) wrote the story plan, story, questions and cards from the agreed rows, so GPT cannot check them.

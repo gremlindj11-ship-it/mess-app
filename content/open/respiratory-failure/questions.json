@@ -1,0 +1,353 @@
+{
+ "topic": "Respiratory failure",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "respiratory-failure-01",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What gas exchange fails to do",
+   "stem": "A patient develops de novo acute hypoxaemic respiratory failure.",
+   "task": "Which underlying condition is its main cause?",
+   "options": [
+    {
+     "t": "Pneumonia",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "Cardiogenic pulmonary oedema",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Hypoxaemia due to cardiogenic pulmonary oedema is excluded from this definition."
+    },
+    {
+     "t": "Exacerbation of chronic lung disease",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Hypoxaemia due to chronic lung disease exacerbation is excluded."
+    }
+   ],
+   "idea": "Pneumonia is the main cause within this definition, which excludes cardiogenic pulmonary oedema and exacerbations of chronic lung disease."
+  },
+  {
+   "id": "respiratory-failure-02",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What gas exchange fails to do",
+   "stem": "A clinician describes a patient’s acute respiratory failure as type 1.",
+   "task": "Which function specifically fails in this type?",
+   "options": [
+    {
+     "t": "Oxygenation during gas exchange",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "Carbon dioxide removal specifically",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      2
+     ],
+     "why": "Carbon dioxide removal is part of gas exchange, but type 1 specifically denotes oxygenation failure."
+    },
+    {
+     "t": "Gas exchange remains intact",
+     "role": "do not",
+     "rows": [
+      2,
+      3
+     ],
+     "why": "Type 1 is a gas exchange failure that specifically affects oxygenation."
+    }
+   ],
+   "idea": "Acute hypoxaemic respiratory failure specifically denotes oxygenation failure."
+  },
+  {
+   "id": "respiratory-failure-03",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How oxygen measurements can vary",
+   "stem": "A patient on conventional oxygen through a face mask has no measured inspired oxygen fraction.",
+   "task": "Which information can be used to estimate it?",
+   "options": [
+    {
+     "t": "The oxygen flow rate",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "The pulse oximeter reading",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      6
+     ],
+     "why": "The oximeter estimates saturation. The formula for inspired oxygen fraction uses oxygen flow."
+    },
+    {
+     "t": "The arterial oxygen saturation",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      6
+     ],
+     "why": "Arterial saturation is compared with the oximeter reading, while the estimate uses oxygen flow."
+    }
+   ],
+   "idea": "When the inspired oxygen fraction is unmeasured with conventional oxygen, it can be estimated from the oxygen flow rate."
+  },
+  {
+   "id": "respiratory-failure-04",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How oxygen measurements can vary",
+   "stem": "In a patient with low peripheral blood flow, pulse oximetry and an arterial sample give different results.",
+   "task": "Which explanation is supported?",
+   "options": [
+    {
+     "t": "The low peripheral flow can bias saturation estimates",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "The low peripheral flow makes readings more accurate",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Low peripheral flow can compromise accuracy."
+    },
+    {
+     "t": "The device is unaffected by peripheral flow",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Low peripheral flow is a recognised source of bias."
+    }
+   ],
+   "idea": "Low peripheral blood flow can significantly compromise pulse oximetry accuracy."
+  },
+  {
+   "id": "respiratory-failure-05",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What oxygen is used for",
+   "stem": "A breathless patient is assessed and has no hypoxaemia.",
+   "task": "What effect does supplemental oxygen have on the breathlessness?",
+   "options": [
+    {
+     "t": "It does not improve breathlessness",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "It improves breathlessness directly",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Supplemental oxygen does not improve breathlessness in someone without hypoxaemia."
+    },
+    {
+     "t": "It improves breathlessness by treating hypoxaemia",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "The patient has no hypoxaemia to treat."
+    }
+   ],
+   "idea": "Supplemental oxygen treats hypoxaemia and does not improve breathlessness in people without it."
+  },
+  {
+   "id": "respiratory-failure-06",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What oxygen is used for",
+   "stem": "A student reads animal studies of exposure to high inspired oxygen.",
+   "task": "Which claim retains the uncertainty described in those studies?",
+   "options": [
+    {
+     "t": "Specific lesions from oxygen toxicity remain hypothetical",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Specific lesions from oxygen toxicity are established",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "The specific lesions remain hypothetical."
+    },
+    {
+     "t": "Ventilator-induced lung injury remains hypothetical",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Ventilator-induced lung injury is established."
+    }
+   ],
+   "idea": "Respiratory failure and early death have been shown in animals. Specific oxygen-toxic lung lesions remain hypothetical."
+  },
+  {
+   "id": "respiratory-failure-07",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What effort can do during support",
+   "stem": "A patient generates large tidal volumes through strong inspiratory efforts during non-invasive ventilation.",
+   "task": "How can this worsen lung injury?",
+   "options": [
+    {
+     "t": "By increasing transpulmonary pressure",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "By decreasing transpulmonary pressure",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "The described mechanism is a rise in transpulmonary pressure."
+    },
+    {
+     "t": "By keeping transpulmonary pressure unchanged",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "Large tidal volumes can increase this pressure."
+    }
+   ],
+   "idea": "Large tidal volumes generated during strong efforts can raise transpulmonary pressure and may worsen injury."
+  },
+  {
+   "id": "respiratory-failure-08",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What effort can do during support",
+   "stem": "A patient switches from conventional oxygen to high-flow nasal oxygen and still makes strong inspiratory efforts.",
+   "task": "How should the risk of lung injury be interpreted?",
+   "options": [
+    {
+     "t": "Injury remains possible despite the switch",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Injury becomes impossible after the switch",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Strong efforts can still injure the lungs under non-invasive support."
+    },
+    {
+     "t": "Injury requires tidal volumes to rise after switching",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Tidal volumes do not rise on switching, yet injury remains possible with strong effort."
+    }
+   ],
+   "idea": "Tidal volumes do not increase on switching, but strong inspiratory efforts could cause injury under any non-invasive support."
+  },
+  {
+   "id": "respiratory-failure-09",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What raised carbon dioxide can change",
+   "stem": "A spontaneously breathing patient develops hypercapnic acidosis.",
+   "task": "Which muscle is impaired?",
+   "options": [
+    {
+     "t": "The diaphragm",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Small bronchial smooth muscle",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      22
+     ],
+     "why": "Alveolar hypercapnia is described as relaxing small-bronchial smooth muscle. The stated effect of hypercapnic acidosis here is on the diaphragm."
+    },
+    {
+     "t": "The heart muscle",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      22
+     ],
+     "why": "Hypercapnia can increase contractility through sympathoadrenal mechanisms. Hypercapnic acidosis impairs diaphragm function in the scenario."
+    }
+   ],
+   "idea": "Hypercapnic acidosis impairs diaphragm function through effects on vagal afferent transmission."
+  },
+  {
+   "id": "respiratory-failure-10",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What raised carbon dioxide can change",
+   "stem": "A clinician reviews how an increase in carbon dioxide affects alveolar oxygen tension.",
+   "task": "What change is expected from the carbon dioxide rise?",
+   "options": [
+    {
+     "t": "Alveolar oxygen tension decreases",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Alveolar oxygen tension increases",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "The effect described is a decrease."
+    },
+    {
+     "t": "Alveolar oxygen tension stays the same",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Hypercapnia lowers alveolar oxygen tension."
+    }
+   ],
+   "idea": "Hypercapnia lowers alveolar oxygen tension."
+  }
+ ]
+}

@@ -28,3 +28,5 @@ Next source to find: a CC BY general review of pleural effusion (definition, Lig
 
 ## Not agreed
 Rows 8, 9 and 10 (chest X-ray volumes, a massive loculated effusion, ultrasound before thoracentesis): Gemini confirmed them; Qwen read the source's abbreviation "PE" as pulmonary embolism. The MP source never spells out "PE", so no rewording fixes it. They stay out until another source says the same.
+
+- 7 Dec 2026 — GPT (Codex) wrote the story plan, story, questions and cards from the agreed rows, so GPT cannot check them.

@@ -1,0 +1,135 @@
+{
+ "topic": "Pulmonary embolism",
+ "shape": "emergency",
+ "writer": "gpt",
+ "from": "public sector information under the Open Government Licence v3.0 and open-access reviews",
+ "covers": "It covers the clot and its origins, presentation, right ventricular strain, diagnostic sequence, risk and treatment, recovery and prevention.",
+ "not_covered": "The gaps list specific diagnostic choices, treatment details and other decisions outside the agreed statements.",
+ "idea": "Pulmonary embolism is obstruction of a pulmonary artery, mostly by clot material dislodged from the lower limbs. The obstruction can strain the right ventricle, and right ventricular dysfunction is used to assess risk.",
+ "idea_rows": [5, 25, 35],
+ "steps": [
+  {
+   "h": "What blocks the artery",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 },
+    { "row": 5 },
+    { "row": 3 },
+    { "row": 12, "short": "Most VTE events share one or more identifiable factors that may cause or facilitate VTE. Some occur without an apparent major reason (unprovoked)." },
+    { "row": 18, "short": "Virchow's classic triad still sums up VTE: stasis, hypercoagulability, endothelial dysfunction/injury. Most commonly identified risks involve at least one." },
+    { "row": 19 }
+   ],
+   "more": [ { "row": 4 }, { "row": 20 }, { "row": 21 } ]
+  },
+  {
+   "h": "When to suspect pulmonary embolism",
+   "section": "Presentation",
+   "bridge": "A pulmonary embolism can produce effects ranging from no symptoms to a life-threatening emergency.",
+   "pts": [
+    { "row": 6 },
+    { "row": 7, "short": "People with PE may have DVT pain and swelling in leg (usually calf) or arm. Skin may look red, blue or darker (harder to see on black or brown skin)." },
+    { "row": 8, "short": "Urgent help for PE symptoms. Call 999 or go to A&E for sudden dyspnoea, chest/upper back pain, very fast heartbeat or passing out (PE or other serious illness)." },
+    { "row": 10 }
+   ]
+  },
+  {
+   "h": "How the right ventricle comes under strain",
+   "section": "Pathophysiology",
+   "bridge": "The right ventricle normally works against low resistance. Acute massive or submassive pulmonary embolism or chronic thromboembolic pulmonary hypertension can raise its afterload.",
+   "pts": [
+    { "row": 24, "short": "RV suits low-resistance afterload. Acute massive/submassive PE or CTEPH raises it and may markedly impair RV function, risking haemodynamic collapse and death." },
+    { "row": 25, "short": "PE abruptly raises PA pressure then RV afterload/tension. RV dilates, LV underfills and coronary flow falls, causing RV hypoperfusion and ischaemic dysfunction." },
+    { "row": 27, "short": "In acute PE, embolic hypoxia triggers local vasoconstriction via vasoactive mediators (e.g. serotonin, thromboxane, histamine), worsening RV afterload." }
+   ]
+  },
+  {
+   "h": "How diagnosis and risk assessment fit together",
+   "section": "Investigations",
+   "bridge": "Diagnosis often starts with pre-test probability. In pulmonary embolism, evidence of right ventricular dysfunction also helps assess risk.",
+   "pts": [
+    { "row": 11 },
+    { "row": 35, "short": "In PE, RV dysfunction seen on CT angiography or echo is linked to adverse outcomes, so both are used to stratify risk by whether RV dysfunction is present." },
+    { "row": 36, "short": "For risk stratification by RV dysfunction in PE, CT angiography and echo are used. CT angiography is more widely accessible and often the first imaging test." },
+    { "row": 39, "short": "BNP and NT-proBNP mark ventricular dysfunction and pressure overload. Many studies link high levels to clinical worsening in acute PE." },
+    { "row": 41, "short": "PESI uses 11 clinical variables to give five severity classes. Simplified PESI has six clinical variables, each scoring one point." }
+   ],
+   "flow": {
+    "cap": "The diagnostic sequence often used in suspected pulmonary embolism",
+    "claims": [11],
+    "steps": [
+     { "t": "Assess pre-test probability" },
+     { "t": "Measure D-dimer when indicated" },
+     { "t": "Thoracic imaging" }
+    ]
+   }
+  },
+  {
+   "h": "How risk changes treatment",
+   "section": "Management",
+   "bridge": "Management ranges from prompt reperfusion for high-risk acute pulmonary embolism to possible outpatient treatment in selected low-risk cases.",
+   "pts": [
+    { "row": 44, "short": "GP sends suspected PE to hospital. Anticoagulant injection may precede results. If confirmed, suitable tablets/injections stop clot growth and prevent new clots" },
+    { "row": 42 },
+    { "row": 43 },
+    { "row": 50 },
+    { "row": 55 }
+   ],
+   "table": {
+    "cap": "Management by pulmonary embolism risk",
+    "head": ["Risk", "Management"],
+    "rows": [
+     ["High-risk acute PE", "Organ support and prompt reperfusion with thrombolysis or percutaneous or surgical thrombectomy"],
+     ["Intermediate-risk PE", "Mainly systemic anticoagulation. Other options include catheter-based therapy, systemic thrombolysis and surgical embolectomy. Routine systemic thrombolysis is not recommended."],
+     ["Low-risk PE", "Outpatient treatment appears safe when PESI, sPESI or Hestia criteria identify low risk and there is no right ventricular dysfunction"]
+    ],
+    "claims": [42, 43, 50, 55],
+    "rule": "High-risk acute PE calls for prompt reperfusion. Intermediate-risk PE is managed mainly with systemic anticoagulation. Outpatient care appears safe in PE identified as low risk by PESI, sPESI or Hestia if there is no right ventricular dysfunction."
+   }
+  },
+  {
+   "h": "Recovery and prevention",
+   "section": "Complications",
+   "bridge": "Someone whose pulmonary embolism is spotted and treated early should make a full recovery. A possible complication after acute pulmonary embolism is chronic thromboembolic pulmonary hypertension (CTEPH).",
+   "pts": [
+    { "row": 46 },
+    { "row": 56, "short": "CTEPH is a chronic progressive pulmonary vascular complication that severely and progressively harms the RV in 1.5 to 3.8% after one or more acute PEs." },
+    { "row": 60, "short": "PE risk can be lowered. If someone is in hospital being treated for another condition, their team should help lower their risk of DVT." },
+    { "row": 62 }
+   ],
+   "more": [ { "row": 59 } ]
+  }
+ ],
+ "remember": [
+  "A pulmonary embolism obstructs a pulmonary artery and mostly comes from clot material dislodged from the lower limbs.",
+  "Diagnosis often combines pre-test probability assessment, D-dimer when indicated and thoracic imaging.",
+  "High-risk acute pulmonary embolism relies on organ support and prompt reperfusion with thrombolytic therapy or percutaneous or surgical thrombectomy."
+ ],
+ "remember_rows": [[5], [11], [42]],
+ "predict": {
+  "q": "What most often blocks a pulmonary artery in pulmonary embolism?",
+  "opts": ["Clot material dislodged from the lower limbs", "Local vasoconstriction after hypoxia", "A rise in pulmonary arterial pressure"],
+  "a": 0,
+  "step": 0,
+  "why": "Most pulmonary emboli result from clot material dislodged from the lower limbs.",
+  "rows": [5, 25, 27]
+ },
+ "explain": {
+  "q": "How can the sudden pressure rise in pulmonary embolism impair right ventricular perfusion?",
+  "check": ["Pulmonary arterial pressure rises abruptly, raising right ventricular afterload and tension", "The right ventricle dilates and the left ventricle underfills", "Coronary blood flow falls, lowering right ventricular perfusion and causing ischaemic dysfunction"],
+  "rows": [25]
+ },
+ "gaps": [
+  { "t": "Details of clinical probability scoring, D-dimer indications and thresholds, and D-dimer sensitivity and specificity" },
+  { "t": "Choosing diagnostic thoracic imaging, including ventilation/perfusion scans, pregnancy and scarce access to scanning" },
+  { "t": "Specific ECG, chest X-ray and blood gas findings" },
+  { "t": "Differentiating pulmonary embolism from heart attack, pneumonia and pneumothorax" },
+  { "t": "Anticoagulant selection across groups and how long treatment lasts" },
+  { "t": "Recurrence, investigation for underlying cancer after an unprovoked clot, and presentation in older adults and hospital inpatients" }
+ ],
+ "moves": [
+  { "move": "cause first", "step": 1 },
+  { "move": "mechanism first", "step": 3 },
+  { "move": "sequence", "step": 4 },
+  { "move": "tell apart", "step": 5 }
+ ]
+}

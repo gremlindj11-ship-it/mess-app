@@ -510,3 +510,49 @@ html[data-rail=colour] .bbar button.on::before{background:var(--soft)}
 .tsec:has(>.xsec[data-v=fix]){--pd:var(--popd3);--pc:var(--pop3)}.tsec:has(>.xsec[data-v=day]){--pd:var(--popd1);--pc:var(--pop1)}.tsec:has(>.xsec[data-v=plan]){--pd:var(--popd2);--pc:var(--pop2)}.tsec:has(>.xsec[data-v=calendar]){--pd:var(--popd5);--pc:var(--pop5)}.tsec:has(>.xsec[data-v=pickup]){--pd:var(--popd4);--pc:var(--pop4)}.tsec:has(>.xsec[data-v=cards]){--pd:var(--popd6);--pc:var(--pop6)}.tsec:has(>.xsec[data-v=email]){--pd:var(--popd3);--pc:var(--pop3)}.tsec:has(>.xsec[data-v=exam]){--pd:var(--popd1);--pc:var(--pop1)}.tsec:has(>.xsec[data-v=lowest]){--pd:var(--popd2);--pc:var(--pop2)}.tsec:has(>.xsec[data-v=station]){--pd:var(--popd5);--pc:var(--pop5)}.tsec:has(>.xsec[data-v=missed]){--pd:var(--popd4);--pc:var(--pop4)}.tsec:has(>.xsec[data-v=lastcase]){--pd:var(--popd6);--pc:var(--pop6)}.tsec:has(>.xsec[data-v=reminders]){--pd:var(--popd3);--pc:var(--pop3)}
 .card.tsec{border-top:4px solid var(--pd,var(--line))}
 @media (max-width:759px){.trail button.on{box-shadow:inset 0 -3px 0 var(--pd,var(--acc))}}
+/* Story steps in smaller pieces (Sofia, 6 Dec): the rule under a tell-apart table, Read more links, one optional question */
+.srule{margin:8px 0 0;padding:9px 12px;border-radius:8px;background:var(--pop3);color:var(--popink);box-shadow:inset 4px 0 0 var(--popd3);font-size:15px;line-height:1.45}.srule b{font-weight:700}.srule a{color:var(--popink)}
+.sreadmore{margin:10px 0 0;display:flex;flex-wrap:wrap;gap:4px 6px;align-items:baseline}.sreadmore a{color:var(--text);text-underline-offset:2px}
+.squick{margin:10px 0 0}.squick>summary{min-height:36px;display:inline-flex;align-items:center}.squickin{margin-top:6px;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);box-shadow:inset 4px 0 0 var(--popd5)}.squickin .stfront{margin:0 0 10px}.squickin .opt{display:block;width:100%;text-align:left;margin:0 0 6px}.sqres{margin-top:8px}
+/* ---------- study buddy (pets.js) and the tour (tour.js): pixel art scales by whole numbers only */
+img.pet{display:block;image-rendering:pixelated;image-rendering:crisp-edges;user-select:none;-webkit-user-drag:none}
+.ask.askpet{background:var(--surface,#fff);border:2px solid var(--popink,#0E1B33);display:flex;align-items:center;justify-content:center;overflow:hidden;transition:transform .18s ease-out,height .3s ease-out}
+.ask.askpet img.pet{width:42px;height:47px;margin-top:6px}
+.ask.askpet[aria-expanded="true"]{background:var(--acc);border-color:var(--acc)}
+.ask.askpet.tucked{transform:translateY(22px)}
+.ask.askpet.tucked img.pet{margin-top:-10px}
+img.pet.dim{opacity:.55}
+@keyframes pethop{0%,100%{transform:translateY(0)}30%{transform:translateY(-4px)}55%{transform:translateY(0)}70%{transform:translateY(-2px)}}
+@keyframes petbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-1px)}}
+img.pet.hop{animation:pethop .6s steps(4) 1}
+.ask.askpet:not(.tucked) img.pet:not(.still){animation:petbob 2.4s steps(2) infinite}
+@media (prefers-reduced-motion:reduce){img.pet,.ask.askpet img.pet{animation:none!important}.ask.askpet{transition:none}}
+img.pet.still{animation:none!important}
+.bhead{display:flex;align-items:center;gap:8px}.bhead img.pet{width:42px;height:47px;margin:-8px 0 -6px}
+.bchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.bchips .gobtn{margin:0}
+/* setup */
+.sbh{font-size:clamp(30px,6vw,52px);margin:0 0 8px}.sbsub{font-size:17px;margin:0 0 16px}
+.sbstage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0 12px;max-width:560px}
+@media (min-width:760px){.sbstage{grid-template-columns:repeat(6,minmax(0,1fr));max-width:none}}
+.sbpet{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px 6px;border:2px solid transparent;border-radius:14px;background:var(--surface,#fff);min-height:44px;cursor:pointer;font:inherit;color:inherit}
+.sbpet b{font-weight:600;font-size:14px}.sbpet[aria-pressed="true"]{border-color:var(--popink,#0E1B33);background:var(--pop3,#D3E6FF)}
+.sbpet img.pet{width:84px;height:94px}.sbpet.sm img.pet{width:42px;height:47px}.sbpet.sm{padding:4px 6px}
+.sbblurb{min-height:48px;font-size:16px;margin:0 0 18px;max-width:560px}
+.sbsay{display:flex;align-items:flex-end;gap:12px;margin:0 0 6px}.sbsay img.pet{width:84px;height:94px;flex:none}
+.sbsay p{background:var(--surface,#fff);border:2px solid var(--popink,#0E1B33);border-radius:16px 16px 16px 4px;padding:12px 14px;margin:0 0 18px;font-size:17px;font-weight:500;max-width:460px}
+.sbq{font-size:17px;margin:18px 0 8px}.sbchips{gap:6px}
+.sbpets{gap:6px}
+.dayone{margin:18px 0 0}
+/* the tour */
+.tour{position:fixed;inset:0;z-index:60}
+.tour.tourmid{background:#0e1b338c}
+.tourspot{position:fixed;border-radius:12px;box-shadow:0 0 0 9999px #0e1b338c,0 0 0 3px var(--pop6,#E5F7B0);pointer-events:none;transition:all .2s ease-out}
+.tourbub{position:fixed;background:var(--surface,#fff);color:var(--text);border:2px solid var(--popink,#0E1B33);border-radius:16px;padding:12px 14px 14px;box-shadow:0 10px 30px #0e1b3366;max-height:calc(100dvh - 24px);overflow:auto}
+.tourcount{margin:0 0 6px}.tourrow{display:flex;gap:10px;align-items:flex-start}.tourrow img.pet{width:84px;height:94px;flex:none;margin:-6px 0 -4px -4px}
+.tourrow p{margin:0;font-size:16px;font-weight:500;line-height:1.4}
+.tourjoke,.tournote{display:block;font-weight:400;font-size:14px;color:var(--muted);margin-top:6px}
+.tourbtns{margin-top:12px;gap:8px}
+.tourmap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:12px 0 4px;width:100%}
+.tourmap button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:2px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font:inherit;color:inherit;min-height:44px;cursor:pointer}
+.tourmap button b{font-weight:600}.tourmap button span{font-size:13px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.tourspot{transition:none}}

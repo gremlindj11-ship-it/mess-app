@@ -1,5 +1,5 @@
 // Runs an independent fact check of a claims file with an AI model, and writes factcheck.<model>.csv (Brief 2 columns).
-// Providers: gemini (Google, GEMINI_API_KEY), groq (open models such as Qwen, GROQ_API_KEY), mistral (Mistral AI, MISTRAL_API_KEY; the stand-in for questions, cards, stories and links when a counting checker's quota runs out — claims still need gemini and qwen, see pipeline.mjs COUNTING) cloudflare (Workers AI, Llama 3.3 70B, CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID; a free stand-in when Gemini or Qwen is out of quota, kept only while it catches every planted fault; saved as llama) and claude (Anthropic, ANTHROPIC_API_KEY). Add --provider groq, mistral, cloudflare or claude.
+// Providers: gemini (Google, GEMINI_API_KEY), groq (open models such as Qwen, GROQ_API_KEY), mistral (Mistral AI, MISTRAL_API_KEY; the stand-in for questions, cards, stories and links when a counting checker's quota runs out — claims still need gemini and qwen, see pipeline.mjs COUNTING) cloudflare (Workers AI, Llama 3.3 70B, CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID; saved as llama; for now an extra reader only: pipeline.mjs does not count it, so claims still need gemini and qwen. It may later stand in for one of them on a day its quota is out, never as a third checker, and only once it catches every planted fault) and claude (Anthropic, ANTHROPIC_API_KEY). Add --provider groq, mistral, cloudflare or claude.
 // The model sees only each claim sentence and its script-verified quote. It never sees another checker's file.
 // Run: GEMINI_API_KEY=... node tools/ai-factcheck.mjs content/<area>/<condition> [--rows 67-107] [--model name]
 // Add --story to check a story's own wording instead (short versions, tables, diagrams, linking lines) against the claims each rests on: writes storycheck.<model>.csv.
@@ -52,8 +52,9 @@ Return only a JSON array, one object per item, with keys: row, verdict, strength
 // Candidate models, newest first. Google retires models, so ask() moves on to the next when one is refused.
 async function models() {
   if (CLAUDE) return [opt('--model') || process.env.CLAUDE_MODEL || 'claude-sonnet-5-5'];
+  // Cloudflare runs one model only: its neuron prices below are for this model, so any other --model is refused (#264 review)
+  if (CF) { const m = '@cf/meta/llama-3.3-70b-instruct-fp8-fast'; if (opt('--model') && opt('--model') !== m) throw new Error(`cloudflare: only ${m} is allowed (its price sets the spending cap)`); return [m]; }
   if (opt('--model') || (!OAI && process.env.GEMINI_MODEL)) return [opt('--model') || process.env.GEMINI_MODEL];
-  if (CF) return ['@cf/meta/llama-3.3-70b-instruct-fp8-fast'];
   if (MISTRAL) return ['mistral-medium-latest', 'mistral-large-latest', 'mistral-small-latest']; // free tier: 1 request a second, tokens by the month
   if (GROQ) { const r = await fetch(API + '/models', { headers: H }); if (!r.ok) throw new Error('could not list models: HTTP ' + r.status); const ids = ((await r.json()).data || []).map(m => m.id);
     // Prefer big open models from makers other than OpenAI and Google, so this check is independent of GPT and Gemini.
@@ -72,9 +73,15 @@ process.on('exit', () => { if (USE.req) console.log(`tokens: ${PROV} requests ${
 // So a run stops itself at CF_NEURON_CAP (default 4,000, about two runs a day), counted from the tokens Cloudflare reports
 // at the Llama 3.3 70B fp8-fast rates: 26,668 neurons per million input tokens, 204,805 per million output (pricing page, 6 Dec 2026).
 const CF_CAP = Number(process.env.CF_NEURON_CAP) || 4000; let cfNeurons = 0;
-function addUse(j, model) {
+// each request reserves its worst case before it is sent (input at one token per UTF-8 byte, which no tokenizer exceeds, plus 64 for
+// the chat framing, plus every output token allowed), so the
+// cap is never passed by the request that crosses it; a request that fails keeps its reservation, in case Cloudflare billed it
+const cfReserve = (text) => { const est = (Buffer.byteLength(text, 'utf8') + 64) * 0.026668 + 2000 * 0.204805;
+  if (cfNeurons + est > CF_CAP) { const e = new Error(`cloudflare: the next request could take this run to about ${Math.round(cfNeurons + est)} neurons, over its cap of ${CF_CAP} (free allowance 10,000 a day); stopping so nothing is billed`); e.noSplit = true; throw e; }
+  cfNeurons += est; return est; };
+function addUse(j, model, reserved = 0) {
   USE.models.add(model);
-  if (CF) { const o = j.usage || {}; cfNeurons += (o.prompt_tokens || 0) * 0.026668 + (o.completion_tokens || 0) * 0.204805;
+  if (CF) { const o = j.usage || {}; cfNeurons -= reserved; cfNeurons += (o.prompt_tokens || 0) * 0.026668 + (o.completion_tokens || 0) * 0.204805;
     if (cfNeurons > CF_CAP) { const e = new Error(`cloudflare: this run used about ${Math.round(cfNeurons)} neurons, over its cap of ${CF_CAP} (free allowance 10,000 a day); stopping so nothing is billed`); e.noSplit = true; throw e; } }
   const g = j.usageMetadata, o = j.usage;
   if (g) { USE.in += g.promptTokenCount || 0; USE.out += g.candidatesTokenCount || 0; USE.think += g.thoughtsTokenCount || 0; }
@@ -90,6 +97,7 @@ async function ask(model, items, prompt) {
   for (let t = 0; t < 3; t++) {
     // a call that hangs is cut off after 3 minutes and tried again (6 Dec: one stuck call held a run for 30 minutes); 3 minutes,
     // not less, because a big Gemini batch with thinking on can take over a minute and a half to answer
+    const reserved = CF ? cfReserve(text) : 0;
     USE.req++; let r; const stop = new AbortController(), timer = setTimeout(() => stop.abort(), ASK_MS);
     // the 3-minute limit runs until the whole answer is read, not just its headers (a body can stall too)
     try {
@@ -99,7 +107,7 @@ async function ask(model, items, prompt) {
         if (stalled) { USE.timedOut++; timedOut++; console.log(`${PROV} gave no answer in ${ASK_MS / 1000} s (try ${t + 1} of 3; HTTP ${r.status}, its text never arrived)`); } else { limited++; USE.limited++; if (r.status === 429) console.log(`${PROV} HTTP 429 for ${model}: ${why}`); } const qm = why.match(/quota[_ ]?(?:metric|id)[^,;]{0,80}|PerDay|PerMinute|tokens per (?:day|minute)|requests per (?:day|minute)/i); if (qm) USE.why.add(qm[0].slice(0, 80)); if (t === 2 && (limited === 3 || r.status === 429)) { const e = new Error(PROV + ' rate limit or quota reached for ' + model + ' (HTTP ' + r.status + '): ' + why); e.nextModel = true; throw e; } await new Promise(s => setTimeout(s, 25000 * (t + 1))); continue; }
       if (r.status === 404 || r.status === 403 || r.status === 400) { const e = new Error(PROV + ' said HTTP ' + r.status + ': ' + (await r.text()).slice(0, 200)); e.nextModel = true; throw e; }
       if (!r.ok) throw new Error(PROV + ' said HTTP ' + r.status + ': ' + (await r.text()).slice(0, 200));
-      const j = await r.json(); addUse(j, model); const txt = OAI ? ((c => Array.isArray(c) ? c.filter(p => p.type === 'text').map(p => p.text || '').join('') : (c || ''))(j.choices?.[0]?.message?.content)) : CLAUDE ? (j.content || []).filter(p => p.type === 'text').map(p => p.text || '').join('').trim() : (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
+      const j = await r.json(); addUse(j, model, reserved); const txt = OAI ? ((c => Array.isArray(c) ? c.filter(p => p.type === 'text').map(p => p.text || '').join('') : (c || ''))(j.choices?.[0]?.message?.content)) : CLAUDE ? (j.content || []).filter(p => p.type === 'text').map(p => p.text || '').join('').trim() : (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
       try { const a = JSON.parse(txt.replace(/^```json\s*|\s*```$/g, '')); const arr = Array.isArray(a) ? a : a.items; if (Array.isArray(arr)) return arr; } catch (e) { /* try again */ }
     } catch (e) { if (e.nextModel || e.noSplit || !stop.signal.aborted) throw e; USE.timedOut++; timedOut++; console.log(`${PROV} gave no answer in ${ASK_MS / 1000} s (try ${t + 1} of 3)`); continue; }
     finally { clearTimeout(timer); }

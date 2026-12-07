@@ -1,0 +1,356 @@
+{
+ "topic": "Aortic dissection",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "aortic-dissection-01",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Where the tear leads",
+   "stem": "A patient has an acute aortic dissection with an intimal flap.",
+   "task": "Which change produces the flap?",
+   "options": [
+    {
+     "t": "Blood enters the aortic media through a tear",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Blood stays within the original aortic lumen",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "The tear allows blood to enter the media."
+    },
+    {
+     "t": "Blood collects entirely outside the aortic wall",
+     "role": "do not",
+     "rows": [
+      2,
+      19
+     ],
+     "why": "The bleeding described in a dissection is within the wall."
+    }
+   ],
+   "idea": "Blood enters the media through an intimal tear, dividing the vessel into true and false lumens."
+  },
+  {
+   "id": "aortic-dissection-02",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Where the tear leads",
+   "stem": "An intimal tear allows blood to enter the media of the aorta.",
+   "task": "Which anatomical finding follows?",
+   "options": [
+    {
+     "t": "A flap separates two channels",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "The original channel stays undivided",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "The intimal flap divides the vessel."
+    },
+    {
+     "t": "The flap unites two channels",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "The flap divides the original vessel."
+    }
+   ],
+   "idea": "The intimal flap separates true and false lumens."
+  },
+  {
+   "id": "aortic-dissection-03",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the types differ",
+   "stem": "A clinician classifies an aortic dissection as Stanford type A.",
+   "task": "Which feature determines the classification?",
+   "options": [
+    {
+     "t": "Involvement of the ascending aorta",
+     "role": "key",
+     "rows": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "Involvement of the descending aorta alone",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "The descending distribution is type B."
+    },
+    {
+     "t": "The site where the intimal tear originates",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Tear origin is the basis of DeBakey classification."
+    }
+   ],
+   "idea": "Ascending aortic involvement defines type A."
+  },
+  {
+   "id": "aortic-dissection-04",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the types differ",
+   "stem": "Imaging shows a dissection that involves the descending thoracic and abdominal aorta. The report calls it Stanford type B.",
+   "task": "Which DeBakey type corresponds to this classification?",
+   "options": [
+    {
+     "t": "Type IIIb",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Type II",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "DeBakey type II corresponds to Stanford type A."
+    },
+    {
+     "t": "Type I",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "DeBakey type I corresponds to Stanford type A."
+    }
+   ],
+   "idea": "DeBakey IIIa and IIIb correspond to Stanford type B."
+  },
+  {
+   "id": "aortic-dissection-05",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who is at higher risk",
+   "stem": "A pregnant patient is assessed for her risk of acute aortic dissection.",
+   "task": "Which history most strongly increases risk in this setting?",
+   "options": [
+    {
+     "t": "Marfan syndrome",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Arterial hypertension",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "Hypertension is common in dissection overall. The statement on pregnancy identifies syndromic heritable disease as most significant."
+    },
+    {
+     "t": "A bicuspid aortic valve",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "Bicuspid aortic valve is an identifiable risk factor in pregnancy, while syndromic heritable disease is the most significant."
+    }
+   ],
+   "idea": "Syndromic heritable thoracic aortic disease is the most significant risk factor for pregnancy-associated acute dissection."
+  },
+  {
+   "id": "aortic-dissection-06",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it can present",
+   "stem": "A patient develops abrupt severe tearing pain in the chest.",
+   "task": "Which condition has this classic presentation?",
+   "options": [
+    {
+     "t": "Aortic dissection",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Acute pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      9
+     ],
+     "why": "The agreed comparison includes pulmonary embolism in the context of D-dimer. The classic tearing pattern is described for dissection."
+    },
+    {
+     "t": "Acute coronary syndrome",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      9
+     ],
+     "why": "The agreed comparison includes acute coronary syndrome as another cause of prominent chest pain. The tearing pattern is described for dissection."
+    }
+   ],
+   "idea": "Aortic dissection classically presents with acute severe tearing pain in the chest or back."
+  },
+  {
+   "id": "aortic-dissection-07",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it can present",
+   "stem": "A patient with aortic dissection has localised back pain that migrates to the abdomen.",
+   "task": "Which distribution does this pattern suggest?",
+   "options": [
+    {
+     "t": "Stanford B with distal extension",
+     "role": "key",
+     "rows": [
+      4,
+      10
+     ]
+    },
+    {
+     "t": "Stanford A with ascending involvement",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      10
+     ],
+     "why": "Most type A cases have sudden sharp or stabbing chest pain."
+    },
+    {
+     "t": "Extension towards the ascending aorta",
+     "role": "do not",
+     "rows": [
+      4,
+      10
+     ],
+     "why": "Migration towards the abdomen suggests distal extension."
+    }
+   ],
+   "idea": "Pain that migrates from the back to the abdomen can suggest distal extension in type B dissection."
+  },
+  {
+   "id": "aortic-dissection-08",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it can present",
+   "stem": "A patient with an aortic dissection has no pain.",
+   "task": "Which presenting feature was most frequent in a reported group of painless cases?",
+   "options": [
+    {
+     "t": "Left-sided neurological deficits",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Bilateral lower-limb neurological deficits",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "These were less frequent than left-sided deficits in that group."
+    },
+    {
+     "t": "Shortness of breath",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Dyspnoea was less frequent than left-sided neurological deficits."
+    }
+   ],
+   "idea": "Left-sided neurological deficits were the most frequent presenting symptom in the reported painless group."
+  },
+  {
+   "id": "aortic-dissection-09",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What tests can miss",
+   "stem": "A patient with suspected aortic dissection has a normal chest X-ray.",
+   "task": "What is the significance of this result?",
+   "options": [
+    {
+     "t": "Dissection remains possible",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Dissection is ruled out",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "An X-ray can be normal despite dissection."
+    },
+    {
+     "t": "The image confirms dissection",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "A normal image does not demonstrate the dissection."
+    }
+   ],
+   "idea": "A normal chest X-ray is compatible with dissection because chest X-ray has low diagnostic accuracy."
+  },
+  {
+   "id": "aortic-dissection-10",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What tests can miss",
+   "stem": "A clinician reviews how well D-dimer distinguishes patients with and without aortic dissection.",
+   "task": "Which finding helps explain its limited diagnostic role?",
+   "options": [
+    {
+     "t": "Specificity varies widely",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Specificity stays high across studies",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Reported specificity ranged from 40% to 100%."
+    },
+    {
+     "t": "Specificity stays low across studies",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Reported specificity reached 100% at the top of its range."
+    }
+   ],
+   "idea": "Despite high pooled sensitivity, reported specificity ranged from 40% to 100%."
+  }
+ ]
+}

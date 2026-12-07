@@ -19,3 +19,5 @@ The NHS pages describe their own arrhythmias and do not establish that their man
 One addressed block describes both clockwise and counterclockwise ECG patterns and the conditions that can alter them; the statement retains the whole comparison and caution. Numerical ranges and hypotheses are kept as recorded in the saved review. Exact quote matching is performed by script and is not independent clinical checking.
 
 2026-11-27 — Added Elsewhere in the world items 37–38 before source reading. The queue table lists no source for this topic, so no source was read and no statement was added; both new items remain wholly uncovered. Existing statements and row numbers are unchanged.
+
+- 7 Dec 2026 — GPT (Codex) wrote the story plan, story, questions and cards from the agreed rows, so GPT cannot check them.

@@ -28,3 +28,5 @@ See `coverage.md`. Clinical probability, D-dimer, when to repeat ultrasound and 
 ## Changes after checking
 Quote verification passed. Independent checker verdicts are pending.
 - 30 Nov 2026: Reworded rows 3, 6, 8, 10, 11, 12, 18 and 20 to match the vein and symptom wording, state the DVT population and recovery context, and preserve the separate risk scenarios and their timing.
+
+- 7 Dec 2026 — GPT (Codex) wrote the story plan, story, questions and cards from the agreed rows, so GPT cannot check them.

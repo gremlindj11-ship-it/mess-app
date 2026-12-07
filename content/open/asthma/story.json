@@ -1,0 +1,134 @@
+{
+ "topic": "Asthma",
+ "shape": "mechanism",
+ "writer": "gpt",
+ "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+ "covers": "It covers airway changes, symptom variability, assessment, action plans, inhaler arrangements and emergency help.",
+ "not_covered": "The gaps list specific diagnostic, prescribing and attack management details outside the agreed statements.",
+ "idea": "Inflammation and narrowing in asthma can limit airflow, with several airway changes contributing to its variability. Symptoms usually come and go and may be worse at night or early in the morning.",
+ "idea_rows": [2, 3, 8],
+ "steps": [
+  {
+   "h": "Why the airways narrow",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 },
+    { "row": 5 },
+    { "row": 3 },
+    { "row": 4, "short": "Asthma airflow is variably limited by bronchoconstriction, oedema, mucus, hyper-responsiveness and remodelling. Limitation may persist or become fixed in some." }
+   ],
+   "more": [ { "row": 6 } ]
+  },
+  {
+   "h": "How symptoms vary",
+   "section": "Presentation",
+   "bridge": "Breathing symptoms usually come and go and may be worse at night or early in the morning.",
+   "pts": [
+    { "row": 7 },
+    { "row": 8 },
+    { "row": 9 },
+    { "row": 11 }
+   ],
+   "more": [ { "row": 23 }, { "row": 25 } ],
+   "table": {
+    "cap": "Triggers, likelihood factors and workplace causes",
+    "head": ["Relationship to asthma", "Examples"],
+    "rows": [
+     ["Can trigger symptoms in people with asthma", "Allergies, exercise, smoke, cold air or infections"],
+     ["Asthma may be more likely with", "Eczema, hay fever or food allergies, or relatives with asthma, hay fever, eczema or allergies"],
+     ["Asthma may be more likely with", "Prematurity or low birth weight, childhood exposure to high air pollution or cigarette smoke, or childhood illnesses affecting breathing such as bronchiolitis or croup"],
+     ["Asthma may be more likely with", "Overweight"],
+     ["Can cause asthma", "Workplace exposures such as breathing in certain chemicals"]
+    ],
+    "claims": [9, 10, 11]
+   }
+  },
+  {
+   "h": "How asthma is assessed",
+   "section": "Investigations",
+   "bridge": "Symptoms often vary over time and breathing problems have different possible causes, so diagnosis can take time.",
+   "pts": [
+    { "row": 14 },
+    { "row": 12 },
+    { "row": 13, "short": "Asthma checks may need a simple breathing test and sometimes a blood test. A handheld peak flow meter may be used at home for a few weeks to check lungs." }
+   ]
+  },
+  {
+   "h": "How daily care is planned",
+   "section": "Management",
+   "bridge": "At least yearly check-ups help assess how treatment is working, including inhaler use and whether the action plan is up to date.",
+   "pts": [
+    { "row": 15 },
+    { "row": 16, "short": "Asthma team covers when/how to use meds, monitoring, trigger avoidance, symptom relief and action if worse. Take print and/or digital plan to each asthma visit." },
+    { "row": 18 },
+    { "row": 24 }
+   ],
+   "table": {
+    "cap": "Inhaler options that may be offered depending on symptom severity",
+    "head": ["Option", "When it is used"],
+    "rows": [
+     ["Anti-inflammatory reliever (AIR)", "For symptoms only"],
+     ["Maintenance and reliever therapy (MART)", "One inhaler for daily prevention and symptom relief"],
+     ["Two separate inhalers", "A daily preventer and a blue reliever for symptoms"]
+    ],
+    "claims": [17],
+    "rule": "AIR is for symptoms only, MART serves both daily prevention and symptom relief, and a blue reliever should not be given on its own."
+   }
+  },
+  {
+   "h": "When an attack needs emergency help",
+   "section": "Management",
+   "bridge": "A severe attack with breathing difficulty can be life-threatening.",
+   "pts": [
+    { "row": 19 },
+    { "row": 21 },
+    { "row": 22 }
+   ],
+   "flow": {
+    "cap": "When to call 999 during an asthma attack",
+    "claims": [19, 21, 22],
+    "steps": [
+     { "t": "An asthma attack involves severe symptoms and difficulty breathing." },
+     { "ask": "Does any of this apply during the attack?", "paths": [
+      { "if": "The person starts to feel worse at any time", "then": "Call 999" },
+      { "if": "The person does not feel better after the maximum reliever dose", "then": "Call 999" },
+      { "if": "The person has no asthma inhaler", "then": "Call 999" }
+     ] },
+     { "t": "A severe attack that does not get better may need hospital treatment." }
+    ]
+   }
+  }
+ ],
+ "remember": [
+  "Asthma symptoms usually come and go and may be worse at night or early in the morning.",
+  "A blue reliever should not be given on its own.",
+  "Call 999 during an asthma attack if the person gets worse at any time, does not improve after the maximum reliever dose or has no asthma inhaler."
+ ],
+ "remember_rows": [[8], [17], [21]],
+ "predict": {
+  "q": "Which feature contributes to variable airflow limitation in asthma?",
+  "opts": ["Swelling of the airways", "Feeling chest tightness"],
+  "a": 0,
+  "step": 0,
+  "why": "Airway swelling is one of several changes that contributes to variable airflow limitation in asthma.",
+  "rows": [3, 5, 7]
+ },
+ "explain": {
+  "q": "Explain how AIR and MART differ in when they are used.",
+  "check": ["AIR is an anti-inflammatory reliever used for symptoms only", "MART has a daily prevention role and also gives symptom relief"],
+  "rows": [17]
+ },
+ "gaps": [
+  { "t": "Diagnostic thresholds, spirometry reversibility, peak-flow variability and interpretation of FeNO, blood eosinophils and bronchial challenge" },
+  { "t": "Distinguishing asthma from COPD and inducible laryngeal obstruction and how to interpret normal tests between episodes" },
+  { "t": "A full age-specific prescribing, treatment adjustment and referral pathway" },
+  { "t": "Inhaler doses and immediate treatment instructions during an asthma attack" },
+  { "t": "Diagnosis and follow-up of occupational asthma" }
+ ],
+ "moves": [
+  { "move": "mechanism first", "step": 1 },
+  { "move": "illness script", "step": 2 },
+  { "move": "tell apart", "step": 4 },
+  { "move": "sequence", "step": 5 }
+ ]
+}

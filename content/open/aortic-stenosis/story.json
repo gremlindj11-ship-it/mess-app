@@ -1,0 +1,165 @@
+{
+ "topic": "Aortic stenosis",
+ "shape": "mechanism",
+ "writer": "gpt",
+ "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+ "covers": "It covers valve narrowing, pressure overload, symptoms, echocardiography, treatment, complications and access to surgery for rheumatic heart disease.",
+ "not_covered": "The gaps list clinical signs, differentials, numerical criteria and management details outside the agreed statements.",
+ "idea": "In aortic stenosis, calcification restricts leaflet movement, narrows the valve opening and obstructs flow. Untreated left ventricular pressure overload can lead to hypertrophy, and long-term overload can eventually lead to systolic failure and congestive heart failure.",
+ "idea_rows": [17, 19],
+ "steps": [
+  {
+   "h": "What narrows the valve",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 },
+    { "row": 17 },
+    { "row": 4 },
+    { "row": 9 },
+    { "row": 11 }
+   ],
+   "more": [ { "row": 3 }, { "row": 5 }, { "row": 13 }, { "row": 14 }, { "row": 15 } ]
+  },
+  {
+   "h": "What pressure overload does",
+   "section": "Pathophysiology",
+   "bridge": "When the left ventricle is under pressure overload, its muscle can thicken if the aortic stenosis is left untreated.",
+   "pts": [
+    { "row": 19, "short": "In untreated aortic stenosis, LV pressure overload can cause hypertrophy. Long-term overload can eventually cause systolic failure and congestive heart failure." },
+    { "row": 20, "short": "Severe AS: chronic pressure overload raises LV wall stress and causes hypertrophy, helpful early but raising O₂ demand without matching coronary capillaries." },
+    { "row": 22 },
+    { "row": 74 }
+   ],
+   "more": [ { "row": 76 } ]
+  },
+  {
+   "h": "How it shows",
+   "section": "Presentation",
+   "bridge": "Severe aortic stenosis can come to attention through symptoms or a murmur, and daily activity can be limited enough to hide symptoms.",
+   "pts": [
+    { "row": 24 },
+    { "row": 26 },
+    { "row": 27 },
+    { "row": 45, "short": "In severe AS, limiting activity to avoid symptoms like dyspnoea can mask them. Exercise stress echo is recommended to reveal symptoms or abnormal BP responses." }
+   ],
+   "more": [
+    { "row": 25, "short": "Valve disease can cause dyspnoea, tiredness or weakness, dizziness, palpitations (sudden irregular or faster beats), ankle/foot swelling, chest pain/discomfort." }
+   ]
+  },
+  {
+   "h": "What the echo measures",
+   "section": "Investigations",
+   "bridge": "Echocardiography is the most important diagnostic tool when assessing aortic stenosis.",
+   "pts": [
+    { "row": 28 },
+    { "row": 30, "short": "Start the AS echo with parasternal long- and short-axis views of the valve to see cusp count, motion, thickness and calcification and find the cause." },
+    { "row": 32 },
+    { "row": 33 },
+    { "row": 31 },
+    { "row": 36, "short": "AS valve area should always be calculated, esp. at very low/high flow. More stable across haemodynamic states than cardiac output-dependent velocity/gradients." }
+   ],
+   "more": [
+    { "row": 29, "short": "Heart valve disease tests may include heart ultrasound (echocardiogram), chest X-ray and ECG, with sensors on the chest to check the heart." },
+    { "row": 35, "short": "In AS the mean valve gradient should always be measured over all of systole. It has shown better correlation with the peak-to-peak gradient at catheterisation." }
+   ]
+  },
+  {
+   "h": "When the measurements disagree",
+   "section": "Investigations",
+   "bridge": "The criteria used to grade aortic stenosis do not always agree. Doppler and anatomy also help show where the obstruction is.",
+   "pts": [
+    { "row": 40 },
+    { "row": 46, "short": "CT can also assess calcific AS, showing calcification at high resolution and accurately measuring leaflet anatomy and annulus geometry." },
+    { "row": 48 },
+    { "row": 49, "short": "In AS, colour and pulsed-wave Doppler plus LV outflow tract and ascending aorta anatomy distinguish valvular, supravalvular and subvalvular obstruction." },
+    { "row": 50, "short": "Dynamic subvalvular obstruction often linked to HCM varies in severity during the cardiac cycle and prevails mid-to-late systole with a late velocity peak." }
+   ]
+  },
+  {
+   "h": "When treatment changes",
+   "section": "Management",
+   "bridge": "For symptomatic severe aortic stenosis, when symptoms develop matters to the timing of intervention.",
+   "pts": [
+    { "row": 54 },
+    { "row": 51 },
+    { "row": 52 },
+    { "row": 53 },
+    { "row": 61, "short": "ACC and AHA guidelines advocate valve replacement for symptomatic severe AS. Once the valve is graded severe, intervention timing depends on symptoms developing" }
+   ]
+  },
+  {
+   "h": "How the procedures differ",
+   "section": "Management",
+   "bridge": "Aortic valve replacement can be surgical (SAVR) or transcatheter (TAVR).",
+   "pts": [
+    { "row": 55, "short": "SAVR is the most common treatment for severe calcific AS. Open-heart surgery removes calcified leaflets and fits a mechanical or bioprosthetic valve." },
+    { "row": 57, "short": "TAVR is less invasive. A catheter delivers a stented valve, which expands in place to replace the calcified native aortic valve and its leaflets." },
+    { "row": 66, "short": "In adults with AS, balloon valvuloplasty gives no lasting improvement as renarrowing can occur. It temporarily bridges high-risk urgent cases to SAVR or TAVR." },
+    { "row": 63, "short": "Mechanical valves need lifelong anticoagulants against thrombosis/thromboembolism. Drugs raise bleeding, stroke, systemic embolism, tamponade and death risk." },
+    { "row": 64, "short": "Porcine/bovine pericardial valves clot less, need only short-term post-op anticoagulation and often redo for deterioration/calcification (mean life ~15 years)." }
+   ],
+   "more": [
+    { "row": 65, "short": "Balloon aortic valvuloplasty dilates the narrowed native opening by passing a balloon up the femoral artery and inflating it at the stenosed valve." },
+    { "row": 67 },
+    { "row": 78, "short": "SAVR remains first choice in rheumatic aortic valve disease, with less calcification in most cases, younger patients and limited evidence for TAVR." }
+   ],
+   "table": {
+    "cap": "Anticoagulation after valve replacement",
+    "head": ["Valve", "Anticoagulation"],
+    "rows": [
+     ["Mechanical", "Lifelong"],
+     ["Bioprosthetic", "Only short-term after surgery"]
+    ],
+    "claims": [63, 64],
+    "rule": "Mechanical heart valves need lifelong anticoagulation. Bioprosthetic heart valves need only short-term anticoagulation after surgery."
+   }
+  },
+  {
+   "h": "Complications and access",
+   "section": "Complications",
+   "bridge": "Complications can follow valve disease or the procedure used to treat it.",
+   "pts": [
+    { "row": 69 },
+    { "row": 73, "short": "AS can cause gut, skin and mucosal bleeding, partly via acquired von Willebrand syndrome (Heyde’s) from turbulent flow, often relieved after valve replacement." },
+    { "row": 71, "short": "In AS, tissue damage on TAVR deployment can cause conduction problems. Balloon-expandable valves generally need pacemakers less than self-expanding valves." },
+    { "row": 79 }
+   ],
+   "more": [ { "row": 77 } ]
+  }
+ ],
+ "remember": [
+  "In aortic stenosis, calcification restricts leaflet movement, reduces valve area and obstructs flow.",
+  "People with severe aortic stenosis often cut back on daily activity to avoid symptoms such as breathlessness and can appear symptom-free.",
+  "In calcific aortic stenosis, medicines have not been shown to slow progression or reverse calcification."
+ ],
+ "remember_rows": [[17], [27], [51]],
+ "predict": {
+  "q": "Calcification restricts the aortic valve leaflets. Which change occurs at the valve?",
+  "opts": ["A smaller valve opening", "An unchanged valve opening", "A larger valve opening"],
+  "a": 0,
+  "step": 0,
+  "why": "In aortic stenosis, calcification restricts leaflet movement, reduces valve area and obstructs flow.",
+  "rows": [17]
+ },
+ "explain": {
+  "q": "What can left ventricular pressure overload in aortic stenosis lead to?",
+  "check": ["Hypertrophy if left untreated", "Systolic failure and congestive heart failure can eventually follow long-term overload"],
+  "rows": [19]
+ },
+ "gaps": [
+  { "t": "Murmur timing and radiation, pulse findings and the second heart sound, including why it softens" },
+  { "t": "Duration of the symptom-free period" },
+  { "t": "Differentiation from aortic sclerosis and other causes of chest pain or fainting" },
+  { "t": "Mechanism of exertional fainting" },
+  { "t": "Specific ECG and chest X-ray findings" },
+  { "t": "Numerical severity grades and low-gradient definitions and testing criteria" },
+  { "t": "CT calcium cut-offs for severity" },
+  { "t": "UK follow-up intervals and choosing between surgical and transcatheter replacement in UK practice" }
+ ],
+ "moves": [
+  { "move": "cause first", "step": 1 },
+  { "move": "mechanism first", "step": 2 },
+  { "move": "sequence", "step": 4 },
+  { "move": "tell apart", "step": 7 }
+ ]
+}

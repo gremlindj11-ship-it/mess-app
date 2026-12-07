@@ -1,0 +1,150 @@
+{
+ "topic": "Abdominal aortic aneurysm",
+ "shape": "presentation",
+ "writer": "gpt",
+ "from": "the agreed open-source statements",
+ "covers": "It covers aortic weakness and swelling, risk, how aneurysms are found, monitoring and rupture.",
+ "not_covered": "The gaps list topics outside the agreed statements.",
+ "idea": "An abdominal aortic aneurysm develops when the aorta weakens. It often causes no symptoms and is usually found during screening or tests for something else.",
+ "idea_rows": [
+  2,
+  4,
+  5
+ ],
+ "steps": [
+  {
+   "h": "How the artery changes",
+   "section": "Pathophysiology",
+   "pts": [
+    {
+     "row": 2
+    },
+    {
+     "row": 4
+    }
+   ]
+  },
+  {
+   "h": "Who is more likely to have it",
+   "section": "Pathophysiology",
+   "bridge": "Infrarenal aneurysms are more prevalent in men, and smoking history may widen that difference.",
+   "pts": [
+    {
+     "row": 12
+    },
+    {
+     "row": 11,
+     "short": "Higher AAA risk: men 65+, current/former smokers, high BP/cholesterol, affected close relative, coronary/PAD (atherosclerosis), COPD or disorders e.g. Marfan."
+    }
+   ]
+  },
+  {
+   "h": "How it is found",
+   "section": "Investigations",
+   "bridge": "An aneurysm often causes no symptoms and is usually found during screening or another investigation.",
+   "pts": [
+    {
+     "row": 5
+    },
+    {
+     "row": 6
+    },
+    {
+     "row": 8
+    }
+   ]
+  },
+  {
+   "h": "What happens during monitoring",
+   "section": "Management",
+   "bridge": "Regular scans are usually needed to see if the aneurysm is growing.",
+   "pts": [
+    {
+     "row": 16
+    },
+    {
+     "row": 13
+    },
+    {
+     "row": 14
+    },
+    {
+     "row": 18,
+     "short": "Other biological factors affect AAA morbidity, but diameter is the single most important rupture-risk predictor used in perioperative assessment."
+    }
+   ]
+  },
+  {
+   "h": "When rupture is suspected",
+   "section": "Management",
+   "bridge": "Sudden severe abdominal or back pain can be a sign of rupture.",
+   "pts": [
+    {
+     "row": 17
+    }
+   ],
+   "flow": {
+    "cap": "When to call 999",
+    "claims": [
+     7,
+     17
+    ],
+    "steps": [
+     {
+      "ask": "Sudden severe abdominal or back pain, struggling to breathe or stopped breathing, pale/grey skin, or loss of consciousness?",
+      "paths": [
+       {
+        "if": "Any of these signs",
+        "then": "Call 999. Possible rupture is life-threatening and needs hospital treatment as soon as possible."
+       }
+      ]
+     },
+     {
+      "t": "Pale or grey skin may be easier to see on the palms or soles on brown or black skin."
+     },
+     {
+      "t": "Confirmed rupture requires emergency surgery."
+     }
+    ]
+   }
+  }
+ ],
+ "remember": [
+  "Ultrasound is the main test for finding out whether an abdominal aortic aneurysm is present.",
+  "Possible rupture is an emergency needing hospital treatment as soon as possible."
+ ],
+ "remember_rows": [
+  [
+   8
+  ],
+  [
+   7,
+   17
+  ]
+ ],
+ "gaps": [
+  {
+   "t": "Diagnostic diameter, size bands and surveillance intervals"
+  },
+  {
+   "t": "Screening eligibility and referral pathways"
+  },
+  {
+   "t": "Elective repair thresholds and choice of repair technique"
+  }
+ ],
+ "moves": [
+  {
+   "move": "cause first",
+   "step": 1
+  },
+  {
+   "move": "illness script",
+   "step": 3
+  },
+  {
+   "move": "sequence",
+   "step": 5
+  }
+ ]
+}

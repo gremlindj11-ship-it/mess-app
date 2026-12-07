@@ -30,11 +30,11 @@ try {
   if (!/^5,unresolved/m.test(cons) || !/row 5: alpha read an earlier wording/.test(r.stdout)) errs.push('a verdict on an earlier wording still counted: ' + cons + r.stdout);
 
   // 2. The story.
-  writeFileSync(join(dir, 'story-plan.md'), [1, 2, 3, 4, 5, 6, 7, 8].map(i => `${i}. **Question ${i}.** An answer.`).join('\n') + '\n');
+  writeFileSync(join(dir, 'story-plan.md'), [1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => `${i}. **Question ${i}.** An answer.`).join('\n') + '\n');
   const good = () => ({ writer: 'claude', topic: 'Open test', shape: 'presentation', from: 'the NHS website', covers: 'It covers diagnosis.', not_covered: 'It does not cover stages.', idea: 'One reading is not a diagnosis.', idea_rows: [2, 4],
     steps: [{ h: 'What counts', pts: [{ row: 2 }] }, { h: 'Silent', bridge: 'Next', pts: [{ row: 3 }] }, { h: 'Confirm', bridge: 'So', pts: [{ row: 4 }] }],
     remember: ['140/90 in clinic.', 'Confirm it at home.'], gaps: [{ t: 'Stages', url: 'https://example.org/guideline' }],
-    predict: { q: 'A reading is raised. What next?', opts: ['Start a drug', 'Confirm it at home'], a: 1, step: 2, why: 'A diagnosis should be confirmed with home readings.', rows: [4] } });
+    predict: { q: 'A reading is raised. What next?', opts: ['Start a drug', 'Confirm it at home'], a: 1, step: 2, why: 'A diagnosis should be confirmed with home readings.', rows: [4] }, moves: [{ move: 'illness script', step: 1 }] });
   const run = (s, extra = []) => { writeFileSync(join(dir, 'story.json'), JSON.stringify(s)); return node(['tools/build-story.mjs', dir, '--out', out, ...extra]); };
   r = run(good()); if (r.status !== 0 || existsSync(out) && readFileSync(out, 'utf8').includes('Open test')) errs.push('an unread story went into the app: ' + r.stdout);
   if (!/stays out of the app/.test(r.stdout)) errs.push('the builder did not say why the story stayed out: ' + r.stdout);

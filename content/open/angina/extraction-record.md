@@ -20,3 +20,5 @@ No source-supported symptom-severity grading, complete stable-versus-unstable cl
 The attack-treatment statement retains diagnosed angina, both five-minute timings and the ambulance escalation. General emergency advice retains every symptom branch and not driving. The urgent-review statement retains intermittent symptoms and all four deterioration patterns. Vasospastic disease can coexist with atherosclerosis, and symptom absence was not rewritten as reassurance. Quotes are copied from their addressed saved sentences by script, not typed.
 
 2026-11-27 — Added Elsewhere in the world items 37–38 before source reading. The queue table lists no source for this topic, so no source was read and no statement was added; both new items remain wholly uncovered. Existing statements and row numbers are unchanged.
+
+- 7 Dec 2026 — GPT (Codex) wrote the story plan, story, questions and cards from the agreed rows, so GPT cannot check them.

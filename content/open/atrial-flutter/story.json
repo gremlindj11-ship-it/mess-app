@@ -1,0 +1,130 @@
+{
+ "topic": "Atrial flutter",
+ "shape": "mechanism",
+ "writer": "gpt",
+ "from": "an open-access review paper",
+ "covers": "It covers the reentrant circuit, typical and atypical forms, associated conditions, ECG recognition and complications.",
+ "not_covered": "The gaps list diagnostic and management decisions outside the agreed statements.",
+ "idea": "Slow conduction in the atrial flutter circuit gives previously activated atrial tissue time to recover and be activated again. ECG diagnosis should focus on atrial activity because different degrees of atrioventricular block can make ventricular rates irregular.",
+ "idea_rows": [14, 22],
+ "steps": [
+  {
+   "h": "What keeps the rhythm going",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 13, "short": "The cavotricuspid isthmus is crucial to impulse propagation in flutter. Slow conduction there makes it highly vulnerable to interval-dependent conduction block." },
+    { "row": 12, "short": "Posterior is the crista terminalis continuing with Eustachian valve. Anterior is the tricuspid annulus. Both favour flutter circuit initiation and maintenance." }
+   ],
+   "flow": {
+    "cap": "How the next wave of activation can happen",
+    "claims": [14],
+    "steps": [
+     { "t": "An initial area of the right atrium is activated." },
+     { "t": "The wavefront travels through slow-conducting tissue, giving the initial area time to regain excitability." },
+     { "t": "This recovered part of the circuit is the excitable gap. It can be activated again, allowing the impulse to propagate." },
+     { "t": "Rapid atrial pacing can transiently entrain or terminate this rhythm." }
+    ]
+   }
+  },
+  {
+   "h": "How the circuits differ",
+   "section": "Pathophysiology",
+   "bridge": "The circuit sustaining the rhythm and the ECG characteristics help classify atrial flutter.",
+   "pts": [
+    { "row": 2 },
+    { "row": 6 },
+    { "row": 8 },
+    { "row": 11 }
+   ],
+   "more": [
+    { "row": 7, "short": "In typical counterclockwise flutter, the wavefront crosses CTI, ascends the septum and descends the anterolateral RA wall. Reverse (clockwise) is less common." }
+   ],
+   "table": {
+    "cap": "Typical and atypical atrial flutter",
+    "head": ["Type", "Reentrant circuit"],
+    "rows": [
+     ["Typical", "Cavotricuspid isthmus circuit"],
+     ["Atypical", "A circuit independent of the cavotricuspid isthmus in either the right or left atrium"]
+    ],
+    "claims": [6, 8],
+    "rule": "Classify the mechanism by whether the flutter circuit depends on the cavotricuspid isthmus."
+   }
+  },
+  {
+   "h": "Who develops atrial flutter",
+   "section": "Presentation",
+   "bridge": "Atrial flutter usually occurs with some structural heart disease. It can also appear around the time of cardiac surgery or later.",
+   "pts": [
+    { "row": 18 },
+    { "row": 17, "short": "Risk factors for atrial flutter include advanced age, alcohol use, arterial hypertension, diabetes, COPD and participation in high-intensity sports." },
+    { "row": 24 },
+    { "row": 9, "short": "Atypical flutter often arises by a scar, post-ablation or spontaneously. Usual: prior cardiac surgery/ablation, congenital disease, atrial fibrosis or myopathy." }
+   ]
+  },
+  {
+   "h": "How it shows and how the ECG helps",
+   "section": "Investigations",
+   "bridge": "Symptoms often reflect the ventricular response, and atrial activity is the basis of the ECG diagnosis.",
+   "pts": [
+    { "row": 19, "short": "Flutter mainly features palpitations, dyspnoea and weakness, less often chest pain, syncope and hypotension, typically from increased ventricular response." },
+    { "row": 22 },
+    { "row": 10, "short": "Prior surgery or ablation, class IC antiarrhythmics or structural heart disease can give atypical ECG findings. Some left atrial flutters mimic typical ECGs." },
+    { "row": 21, "short": "Atypical flutter shows no P waves and uniform F waves. Marked conduction delay may give an isoelectric line. Some have matching inferior/V1 F-wave polarity." }
+   ],
+   "table": {
+    "cap": "Typical flutter can show a sawtooth pattern, especially in the inferior leads. Surgery, ablation or antiarrhythmic treatment may alter the pattern.",
+    "head": ["Direction", "Inferior leads", "Lead V1"],
+    "rows": [
+     ["Counterclockwise", "Negative waves with slow downward and rapid upward slopes and no isoelectric line", "Positive waves"],
+     ["Clockwise", "Positive waves", "Negative waves"]
+    ],
+    "claims": [20]
+   }
+  },
+  {
+   "h": "What can follow atrial flutter",
+   "section": "Complications",
+   "bridge": "Atrial flutter is associated with higher risks of heart failure, stroke and all-cause mortality.",
+   "pts": [
+    { "row": 4 },
+    { "row": 23 },
+    { "row": 5, "short": "Earlier studies found lower adverse-event rates in atrial flutter than in atrial fibrillation, and higher rates than in healthy people without arrhythmias." }
+   ],
+   "more": [ { "row": 3 } ]
+  }
+ ],
+ "remember": [
+  "Typical flutter has a cavotricuspid isthmus circuit. Atypical flutter has a circuit independent of that isthmus.",
+  "ECG diagnosis should focus on atrial activity because varying atrioventricular block can produce irregular ventricular rates.",
+  "People with atrial flutter have an increased risk of heart failure, stroke and all-cause mortality."
+ ],
+ "remember_rows": [[6, 8], [22], [4]],
+ "predict": {
+  "q": "Which ECG activity should be the basis for identifying atrial flutter?",
+  "opts": ["Atrial activity", "Ventricular activity"],
+  "a": 0,
+  "step": 3,
+  "why": "Different degrees of atrioventricular block can produce irregular ventricular rates, so atrial activity is the diagnostic focus.",
+  "rows": [22]
+ },
+ "explain": {
+  "q": "Explain how slow conduction helps maintain the reentrant circuit.",
+  "check": ["Slow conduction gives the initial right atrial tissue time to regain excitability", "The recovered segment, the excitable gap, can be activated again and the impulse can propagate"],
+  "rows": [14]
+ },
+ "gaps": [
+  { "t": "Recognition of asymptomatic or intermittent atrial flutter and the role of rhythm monitoring" },
+  { "t": "Specific atrioventricular conduction ratios and recognition when flutter waves are hidden" },
+  { "t": "Distinguishing atrial fibrillation, sinus or focal atrial tachycardia and other supraventricular tachycardias" },
+  { "t": "Echocardiography, blood tests and assessment of reversible contributors" },
+  { "t": "Stroke-risk assessment and prevention, urgent referral and recognition of instability" },
+  { "t": "Rate control, rhythm conversion, ablation, recurrence and follow-up pathways" },
+  { "t": "Regional burden and presentation or care where resources are limited" }
+ ],
+ "moves": [
+  { "move": "mechanism first", "step": 1 },
+  { "move": "sequence", "step": 1 },
+  { "move": "tell apart", "step": 2 },
+  { "move": "illness script", "step": 4 }
+ ]
+}

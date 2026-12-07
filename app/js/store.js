@@ -11,7 +11,7 @@ let SAMPLE = false;
  try { SAMPLE = localStorage.getItem('mso.sample') === '1'; } catch (e) {}
 let KEY = SAMPLE ? SAMPLE_KEY : REAL_KEY;
 const FRESH = () => ({
-  setupDone: false, theme: 'clean', profile: { year: '', uni: '', curriculum: '' }, examDate: '',
+  setupDone: false, pet: { on: false, kind: null }, toured: false, theme: 'clean', profile: { year: '', uni: '', curriculum: '' }, examDate: '',
   tasks: [], day: [], scores: [], other: [], history: [], missed: [],
   folders: [], cases: [], layout: LAYOUTS.clerking.sections, memory: [], reports: [],
   pins: {}, opens: {}, cStyle: 'Kind', instructions: '', ai: 'none',

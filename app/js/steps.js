@@ -17,14 +17,42 @@ function itemsOf(n) {
     if (!q || !itId(q.id) || !itStr(q.stem) || !itStr(q.idea) || !Array.isArray(q.options)) return null;
     const opts = q.options.filter(o => o && itStr(o.t, 300)).slice(0, 5); if (opts.length < 2 || opts.length !== q.options.length) return null;
     const a = opts.findIndex(o => o.role === 'key'); if (a < 0 || opts.filter(o => o.role === 'key').length !== 1) return null;
-    return { type: 'q', n, id: q.id, step: itStr(q.story_step, 200), stem: itStr(q.stem), task: itStr(q.task, 300), first: q.answer_first === true, opts: opts.map(o => itStr(o.t, 300)), why: opts.map(o => itStr(o.why, 400)), a, idea: itStr(q.idea) };
+    const rows = [...new Set((q.options[q.options.findIndex(o => o && o.role === 'key')] || {}).rows || [])].filter(Number.isInteger);
+    return { type: 'q', n, id: q.id, rows, step: itStr(q.story_step, 200), stem: itStr(q.stem), task: itStr(q.task, 300), first: q.answer_first === true, opts: opts.map(o => itStr(o.t, 300)), why: opts.map(o => itStr(o.why, 400)), a, idea: itStr(q.idea) };
   }).filter(Boolean);
   const cards = (Array.isArray(raw.cards) ? raw.cards : []).map(c => c && itId(c.id) && itStr(c.front) && itStr(c.back) ? { type: 'c', n, id: c.id, step: itStr(c.story_step, 200), front: itStr(c.front), back: itStr(c.back) } : null).filter(Boolean);
   return { qs, cards };
 }
 // Mess's own story only, never a pack's.
 const stepOf = (n, title) => { const s = typeof STORY === 'object' && STORY[n]; return s && title ? storySteps(s).findIndex(st => st.h === title) : -1; };
-function stepItems(n, k) { const { qs, cards } = itemsOf(n); const on = (x) => stepOf(n, x.step) === k; return { qs: qs.filter(on), cards: cards.filter(on) }; }
+// A question belongs to a step when it names the step, or when its key rests on a row the step uses (built steps carry "rows").
+// The same rule serves "Test me on this", "Needs review" and the step's one optional question. Cards go by the step's name.
+function stepRows(n, k) { const s = typeof STORY === 'object' && STORY[n], st = s && storySteps(s)[k]; return new Set(st && Array.isArray(st.rows) ? st.rows : []); }
+function stepItems(n, k) { const { qs, cards } = itemsOf(n), rows = stepRows(n, k), on = (x) => stepOf(n, x.step) === k; return { qs: qs.filter(x => on(x) || (x.rows || []).some(r => rows.has(r))), cards: cards.filter(on) }; }
+
+// The step's one optional question (Sofia, 6 Dec: break steps up, one idea then a check). It comes from the questions whose key rests
+// on a row the step uses (built steps carry "rows"), or that name the step. One not yet got right comes first. Once answered,
+// the same question stays until the page is left, so the answer doesn't swap under you.
+function stepQuick(n, k) {
+  const qs = stepItems(n, k).qs; if (!qs.length) return null;
+  const t = sqAt(n, k), held = t && qs.find(x => x.id === t.id), last = (x) => itemLast(n, x.id);
+  return held || qs.find(x => !last(x)) || qs.find(x => !last(x).ok) || qs[0];
+}
+// Each step keeps its own question and answer while you're on the topic (ui.sqs, by topic and step), so answering one step's
+// question never clears another's.
+const sqAt = (n, k) => { const m = ui.sqs && ui.sqs[n + '|' + k]; return m && typeof m === 'object' ? m : null; };
+const sqSet = (n, k, v) => { ui.sqs = ui.sqs || {}; ui.sqs[n + '|' + k] = v; };
+// Leaving the topic (another topic, another page, or the address changing) drops each step's question and answer, so the next
+// visit offers an unanswered one. Whether each fold was open stays.
+const sqLeave = () => { const m = ui.sqs || {}; Object.keys(m).forEach(key => { m[key] = m[key] && m[key].open !== undefined ? { open: m[key].open } : null; if (!m[key]) delete m[key]; }); };
+{ const g = act.topicopen; act.topicopen = (v) => { if (v !== ui.topic) sqLeave(); return g(v); }; }
+{ const g = act.go; act.go = (v) => { if (v !== ui.page) sqLeave(); return g(v); }; }
+function stepQuickHTML(n, k) {
+  const x = stepQuick(n, k); if (!x) return '';
+  const t0 = sqAt(n, k), t = t0 && t0.id === x.id ? t0 : null, ans = !!t && t.pick !== null && t.pick !== undefined, hide = x.first && !(t && t.shown) && !ans;
+  const body = `<p class="stfront">${esc(x.stem)}${x.task ? ' <b>' + esc(x.task) + '</b>' : ''}</p>${hide ? `<p class="s m" style="margin:0 0 8px">Answer it in your head first.</p><button class="btn sm" data-a="sqshow" data-v="${k}">Show the options</button>` : x.opts.map((o, i) => `<button class="opt ${ans && i === x.a ? 'ok' : ''} ${ans && i === t.pick && i !== x.a ? 'no' : ''}" data-a="sqpick" data-v="${k}:${i}"${ans ? ' aria-disabled="true"' : ''}>${'ABCDE'[i]}. ${esc(o)}</button>`).join('')}${ans ? `<div class="card sqres" role="status"><b>${t.pick === x.a ? 'Right.' : 'Not quite: it’s ' + 'ABCDE'[x.a] + '.'}</b> ${esc(x.idea)}${t.pick !== x.a && x.why[t.pick] ? `<p class="s" style="margin:8px 0 0"><b>Why not ${'ABCDE'[t.pick]}:</b> ${esc(x.why[t.pick])}</p>` : ''}</div><p class="s m stchk">${STEP_CHECKED}</p>` : ''}`;
+  return `<details class="dd ddinline squick" id="squick${k}" data-k="${k}"${t0 && t0.open !== false ? ' open' : ''}><summary class="tlink s">Check yourself: one question ▾</summary><div class="squickin">${body}</div></details>`;
+}
 
 // ---------- answers, kept on this device
 const itemKey = (n, id) => n + '|' + id;
@@ -53,6 +81,15 @@ function stepTestHTML(t) {
 }
 const stFocus = () => { const h = document.getElementById('sttop') || (ui.sit && document.querySelector(`#sitems${ui.sit.k} [data-a="sittest"]`)); if (h) try { h.focus({ preventScroll: true }); } catch (e) { } };
 const stStep = (t) => Object.assign(t, { pick: null, shown: false, flip: false, marked: null });
+// Opening or closing the fold is remembered for that step too, so a redraw (answering another step) leaves it as it was.
+document.addEventListener('toggle', (e) => { const d = e.target; if (!d || !d.classList || !d.classList.contains('squick')) return; const n = ui.topic, k = +d.dataset.k, t = sqAt(n, k), x = stepQuick(n, k); if (!x) return;
+  if (d.open) sqSet(n, k, { ...(t || { id: x.id, shown: false, pick: null }), open: true }); else if (t) sqSet(n, k, { ...t, open: false }); }, true);
+const sqFocus = (k) => { const b = document.querySelector(`#squick${k} .sqres, #squick${k} .opt`); if (b) { b.tabIndex = -1; try { b.focus({ preventScroll: true }); } catch (e) { } } };
+Object.assign(act, {
+  sqshow: (v) => { const n = ui.topic, k = +v, x = stepQuick(n, k); if (!x) return; sqSet(n, k, { id: x.id, shown: true, pick: null }); render(); sqFocus(k); },
+  sqpick: (v) => { const [k, i] = String(v).split(':').map(Number), n = ui.topic, x = stepQuick(n, k); if (!x || !(i >= 0 && i < x.opts.length)) return; const t = sqAt(n, k); if (t && t.id === x.id && t.pick !== null && t.pick !== undefined) return;
+    sqSet(n, k, { id: x.id, shown: true, pick: i }); itemLogged(n, x.id, i === x.a); render(); sqFocus(k); }
+});
 Object.assign(act, {
   sittest: (v) => { const n = ui.topic, k = +v, { qs, cards } = stepItems(n, k); if (!qs.length && !cards.length) return; ui.sit = stStep({ n, k, list: [...cards, ...qs], i: 0, ok: 0, done: false }); render(); stFocus(); },
   sitclose: () => { const k = ui.sit && ui.sit.k; ui.sit = null; render(); const b = document.querySelector(`#sitems${k} [data-a="sittest"]`); if (b) try { b.focus({ preventScroll: true }); } catch (e) { } },
@@ -74,7 +111,7 @@ function itemWhere(Q) {
 }
 function stepBodyHTML(n, k) {
   const s = storyGet(n), st = s && storySteps(s)[k]; if (!st) return ''; const seen = new Set(), pts = st.pts.filter(ptT), more = (st.more || []).filter(ptT);
-  return `<ul class="nlist">${pts.map(p => ptHTML(p, n, seen)).join('')}</ul>${storyFlow(st.flow, n, seen)}${storyTable(st.table, n, seen)}${more.length ? `<details class="dd ddinline smore"><summary class="tlink s">Go deeper ▾</summary><ul class="nlist">${more.map(p => ptHTML(p, n, seen)).join('')}</ul></details>` : ''}${storySources(n, s)}`;
+  return `<ul class="nlist">${pts.map(p => ptHTML(p, n, seen)).join('')}</ul>${storyFlow(st.flow, n, seen)}${storyTable(st.table, n, seen)}${more.length ? `<details class="dd ddinline smore"><summary class="tlink s">Go deeper ▾</summary><ul class="nlist">${more.map(p => ptHTML(p, n, seen)).join('')}</ul></details>` : ''}${readMoreHTML(st)}${storySources(n, s)}`;
 }
 function stepPaint() {
   let m = document.getElementById('stepbox'); const at = ui.stepAt;

@@ -9,6 +9,15 @@ const run = (...a) => spawnSync(process.execPath, ['tools/link-check.mjs', ...a]
 try {
   execFileSync(process.execPath, ['tools/link-check.mjs', '--out', temp], { cwd: root, stdio: 'ignore' });
   if (readFileSync(join(root, 'content', 'open', 'links.csv'), 'utf8') !== readFileSync(join(temp, 'links.csv'), 'utf8')) throw new Error('content/open/links.csv is out of date; run node tools/link-check.mjs');
+  // L1 wording stays inside the quote (6 Dec, Qwen's failures): never "often", "usually" or "rarely" (the quote may mean something else); a
+  // describing word in front of a name and a "while taking ..." condition are kept
+  const rows = []; { let row = [], f = '', q = false; for (const c of readFileSync(join(temp, 'links.csv'), 'utf8')) {
+    if (q) { if (c === '"') q = false; else f += c; } else if (c === '"') { if (f) f += '"'; q = true; } else if (c === ',') { row.push(f); f = ''; } else if (c === '\n') { row.push(f); rows.push(row); row = []; f = ''; } else f += c; } }
+  const head = rows.shift(), col = (r, k) => r[head.indexOf(k)] || '', L = rows.map(r => col(r, 'forward') + ' ' + col(r, 'reverse'));
+  const wider = rows.filter(r => ['forward', 'reverse'].some(k => /\b(often|usually|rarely)\b/i.test(col(r, k))));
+  if (wider.length) throw new Error(`a link says how often when its quote doesn't: ${col(wider[0], 'forward')}`);
+  for (const want of ['Paralytic stroke (Stroke) can raise the risk of Pulmonary embolism', 'Some types of congenital heart disease (Congenital heart disease)', 'Kidney stones as a complication (while taking steroid medicine)'])
+    if (!L.some(l => l.includes(want))) throw new Error(`L1 lost a qualifier the quote has: expected "${want}"`);
   const pkF = join(temp, 'p.json'), anF = join(temp, 'a.json');
   if (run('--packet', pkF, '--slice', '1-12').status !== 0) throw new Error('no packet');
   const pk = JSON.parse(readFileSync(pkF, 'utf8')), plants = new Set(pk.planted.map(p => p[0]));

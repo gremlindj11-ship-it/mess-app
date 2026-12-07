@@ -74,7 +74,10 @@ function msg(m, who) { return `<div class="msg ${m.me ? 'me' : 'them'}"><span cl
 function askPos(panel) { const [dx, dy] = ui.askD || [0, 0]; if (!dx && !dy) return ''; return ` style="transform:translate(-${dx}px, -${dy}px)${panel ? `;max-height:calc(min(540px, 100dvh - 140px) - ${dy}px)` : ''}"`; }
 function askUI() {
   if (ui.page === 'Practice' && ui.mode === 'Consultant') return '';
-  const xt = ui.xpThis && !getSelection().isCollapsed; return `<button class="ask${xt ? ' askthis' : ''}"${askPos()} data-a="ask"${xt ? ' data-xp="1"' : ''} aria-expanded="${ui.askOpen}" aria-label="${xt ? 'Ask about this (the selected text)' : ui.askOpen ? 'Close' : 'Ask a question'}" title="${xt ? 'Ask about this (the selected text)' : ui.askOpen ? 'Close' : 'Ask a question'}">${xt ? 'Ask about this' : ui.askOpen ? '×' : '?'}</button>${ui.askOpen ? `<aside class="panel" role="dialog" aria-label="Ask a question" tabindex="-1"${askPos(true)}><div style="padding:13px 15px;border-bottom:1px solid var(--line)"><b style="font-weight:600">Ask or search</b><div class="s m" id="askon">You're on: ${esc(ui.page === 'Topics' && ui.topic ? ui.topic : ui.page === 'Topics' && practiceOpen() ? ui.ptopic : ui.page === 'Gaps' ? 'Stats' : ui.page)}<span id="askwhere"></span></div><div class="msgs" id="asklog">${ui.askLog.map(m => msg(m, 'Answer')).join('')}</div><div id="gresults"></div><div class="row" style="padding:9px 12px 0"><button class="btn s" style="min-height:36px" data-a="askcheck">Double check this</button><button class="btn s" style="min-height:36px" data-a="askreport">Report a problem</button></div><div class="row" style="padding:11px 12px;flex-wrap:nowrap"><input class="f grow" id="askin" aria-label="Your question" placeholder="${ui.report ? "What's wrong?" : 'Ask or search anything'}" autocomplete="off" data-gsearch data-enter="asksend"><button class="btn pri" data-a="asksend">Ask</button></div></aside>` : ''}`;
+  const xt = ui.xpThis && !getSelection().isCollapsed, pet = !xt && typeof petOn === 'function' && petOn(), tuck = pet && (ui.petTucked || ui.petAway);
+  // With a buddy picked, the buddy sits where the ? is and does the same things (Sofia, 6 Dec 23:03); with no buddy the ? stays.
+  const lab = xt ? 'Ask about this (the selected text)' : ui.askOpen ? 'Close' : pet ? petName() + ', your buddy: find things, show you round, or help with this page' : 'Ask a question';
+  return `<button class="ask${xt ? ' askthis' : ''}${pet ? ' askpet' : ''}${tuck ? ' tucked' : ''}"${askPos()} data-a="ask"${xt ? ' data-xp="1"' : ''} aria-expanded="${ui.askOpen}" aria-label="${lab}" title="${lab}">${xt ? 'Ask about this' : ui.askOpen ? '×' : pet ? petImg(db.pet.kind, tuck ? 'sleep' : 'idle', 1, ui.tour ? 'dim' : '') : '?'}</button>${ui.askOpen ? `<aside class="panel" role="dialog" aria-label="Ask a question" tabindex="-1"${askPos(true)}><div style="padding:13px 15px;border-bottom:1px solid var(--line)">${typeof buddyHead === 'function' ? buddyHead() : '<b style="font-weight:600">Ask or search</b>'}<div class="s m" id="askon">You're on: ${esc(ui.page === 'Topics' && ui.topic ? ui.topic : ui.page === 'Topics' && practiceOpen() ? ui.ptopic : ui.page === 'Gaps' ? 'Stats' : ui.page)}<span id="askwhere"></span></div><div class="msgs" id="asklog">${ui.askLog.map(m => msg(m, 'Answer')).join('')}</div><div id="gresults"></div><div class="row" style="padding:9px 12px 0"><button class="btn s" style="min-height:36px" data-a="askcheck">Double check this</button><button class="btn s" style="min-height:36px" data-a="askreport">Report a problem</button></div><div class="row" style="padding:11px 12px;flex-wrap:nowrap"><input class="f grow" id="askin" aria-label="Your question" placeholder="${ui.report ? "What's wrong?" : 'Ask or search anything'}" autocomplete="off" data-gsearch data-enter="asksend"><button class="btn pri" data-a="asksend">Ask</button></div></aside>` : ''}`;
 }
 function context(quiet) {
   if (ui.page === 'Practice') {
@@ -110,6 +113,7 @@ function render() {
   ['#asklog', '#olog', '#clog'].forEach(s => { const e = $(s); if (e) e.scrollTop = e.scrollHeight; });
   if (ui.o.stage === 'live') tick();
   if (ui.askOpen && typeof askWhere === 'function') askWhere();
+  if (typeof tourPaint === 'function') tourPaint();
 }
 const go = (page) => { if (ui.page !== page) { ui.cameIn = true; setTimeout(() => { ui.cameIn = false; }, 0); } /* a topic opened in the same step comes from this page change, not from the topic left open before */ ui.bmore = false; ui.searchOpen = false; ui.page = page; ui.fresh = true; ui.askOpen = false; ui.askLog = []; ui.report = false; ui.toolsOpen = false; ui.note = ''; window.scrollTo(0, 0); render(); };
 function tick() { const e = $('#clock'); if (e) { const left = Math.max(0, 480 - Math.floor((Date.now() - ui.o.started) / 1000)); e.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0'); } }
@@ -119,9 +123,10 @@ const ROUTES = [
   [/x-?ray|radiolog|\bct\b|imaging|\becgs?\b.*(more|practi|library)|free resource|\blinks?\b|guideline/, 'Links', 'Links'],
   [/osce|station|history taking|patient simulator/, 'Practice/OSCE', 'OSCE practice'], [/prescri|\bpsa\b|drug chart/, 'Practice/Prescribing', 'Prescribing'], [/consultant|talk.*through/, 'Practice/Consultant', 'Your consultant'], [/question|quiz|\bsba\b|\babg\b|mock/, 'Practice/Questions', 'Questions'],
   [/score|result|gap|weak|stats|passmed|quesmed/, 'Gaps', 'Your stats'], [/case|portfolio|folder|block|placement|reflection|clerk/, 'Placement', 'Your cases'],
+  [/lecture|slides?\b|powerpoint|pptx|\bpdf\b|notebooklm|quizlet|anki deck|bring (it |them |stuff )?in|\bimports?\b/, 'act:lecopen', '+ Add notes or cards'], [/install|offline|no signal|home screen/, 'Tools', 'Tools and Install'],
   [/plan|task|my day|timetable|today|exam date/, 'Today', 'Today'], [/colou?r|theme|look|\bkey\b|\bai\b|groq|claude|backup|restore|memory|mnemonic|lecture|slides|past paper|profile|instruction|layout|turn off|hide (a )?page/, 'Profile', 'Profile']
 ];
-const routeFor = (t) => { const l = t.toLowerCase(), r = ROUTES.find(([re]) => re.test(l)); if (!r) return null; return r[1].startsWith('url:') ? { url: r[1].slice(4), label: r[2] } : { to: r[1], label: 'Go to ' + r[2] }; };
+const routeFor = (t) => { const l = t.toLowerCase(), r = ROUTES.find(([re]) => re.test(l)); if (!r) return null; if (r[1].startsWith('act:')) return { a: r[1].slice(4), label: r[2] }; return r[1].startsWith('url:') ? { url: r[1].slice(4), label: r[2] } : { to: r[1], label: 'Go to ' + r[2] }; };
 const isNav = (t) => /where|how (do|can) i|find|go to|take me|open|add|change|upload|show me|get to|need/i.test(t);
 function goTo(v) { const [p, sub] = v.split('/'); if (p === 'Tools') { ui.askOpen = false; ui.toolsOpen = true; render(); return; } if (p === 'Practice' && sub) ui.mode = sub; go(p); }
 // No signal, or the AI couldn't be reached for that reason: say so, and give the question as a prompt to keep (job 4).
@@ -132,6 +137,7 @@ const AI_AGAIN = ['cards', 'test', 'diagram'];
 async function ask(text) {
   if (!text) return;
   if (ui.report) { const pg = context(true); db.reports.push({ page: pg, text, at: new Date().toISOString() }); save(); ui.report = false; ui.askLog.push({ me: true, text }, { me: false, text: 'Saved on this device. Send it to the creator too?', go: [{ url: 'mailto:hello@messmed.co.uk?subject=' + encodeURIComponent('Mess: problem report') + '&body=' + encodeURIComponent('Page: ' + ui.page + '\n\n' + aiOut(text, false)), label: 'Send it to Sofia' }] }); render(); return; }
+  if (ui.whereMode) { ui.whereMode = false; return whereAnswer(text); } // "Where is…?" from the buddy chat: matched on this device, no AI
   const it = parseIntent(text); if (it) return intentReply(text, it);
   const dest = routeFor(text), nav = dest && isNav(text);
   if (!aiReady()) { const known = explainLocal(text), hasDef = !/Claude isn't reachable/.test(known); ui.askLog.push({ me: true, text }, nav || (dest && !hasDef) ? { me: false, text: "That's here:", go: [dest] } : hasDef ? { me: false, text: known } : { me: false, text: "Here's a prompt with your context. Change anything, then send it to your AI.", prompt: buildPrompt(text, { page: true }), pid: 'op' + Date.now(), go: [{ to: 'Profile', label: 'AI settings' }] }); render(); return; }
@@ -158,6 +164,7 @@ Object.assign(act, {
   ask: () => {
     if (ui.xpSwallow) { ui.xpSwallow = false; return; } // the follow-on click of the "Ask about this" tap: it already opened the answer
     const b = $('.ask'); if (b && 'xp' in b.dataset) { const t = getSelection().toString().trim(); if (t) return explainPhrase(t); if (ui.xpText) return explainPhrase(ui.xpText, ui.xpBundle); } // Enter or Space on "Ask about this"
+    if (ui.petAway || ui.petTucked) { ui.petAway = false; ui.petTucked = false; } // a tap brings a tucked buddy back, and opens its chat
     ui.askOpen = !ui.askOpen; ui.askFocus = ui.askOpen ? 'open' : 'closed'; render();
   },
   asksend: () => ask(val('askin')),

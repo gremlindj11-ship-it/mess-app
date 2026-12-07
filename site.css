@@ -157,7 +157,7 @@ footer a{color:var(--muted)}footer a:hover{color:var(--text)}
 
 
 @media (max-width:900px){
-  .helpgrid{grid-template-columns:minmax(0,1fr)}.toc{position:static;flex-direction:row;flex-wrap:wrap;max-height:none}.toc a{background:var(--surface);border:1px solid var(--line)}
+  .helpgrid{grid-template-columns:minmax(0,1fr)}.toc{display:none}
 }
 @media (max-width:520px){.top nav a.hide-s{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.logo .stop{animation:none!important}}
@@ -169,3 +169,13 @@ button,.btn,summary{touch-action:manipulation;-webkit-tap-highlight-color:transp
 #visits:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .doc pre{white-space:pre-wrap;overflow-wrap:anywhere}
 @media (max-width:520px){.picks{flex-wrap:nowrap;gap:6px}.picks button{flex:1 1 auto;padding:0 10px;font-size:var(--t1)}.views{min-height:400px}}
+/* Help (rewrite, 6 Dec): Start here and install first, the rest folded */
+.doc .hstart ol{padding-left:0;list-style:none;counter-reset:hs;display:grid;gap:8px}.doc .hstart li{counter-increment:hs;position:relative;padding-left:38px;margin:0;min-height:28px;line-height:1.55}.doc .hstart li::before{content:counter(hs);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:var(--navy,#12264F);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.doc .isteps li{margin:0 0 10px;line-height:1.55}
+.hkey{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border:1px solid var(--line);border-radius:7px;background:#fff;vertical-align:middle;margin:0 2px;color:#0E1B33}.hkey svg{width:19px;height:19px;fill:currentColor}.hkey svg[fill=none]{fill:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.devs .dev+.dev{margin-top:6px}.devnow{margin:0 0 4px;font-size:13px;font-weight:600;color:var(--muted)}
+.otherdev{margin-top:10px;border-top:1px solid var(--line);padding-top:6px}.otherdev>summary,.hsub>summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.hbox{padding:11px 14px;border-radius:8px;background:#FFE0C2;color:#0E1B33;box-shadow:inset 4px 0 0 #C2570C}
+.doc details.hsec{border-top:1px solid var(--line)}.doc details.hsec>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:6px 0}.doc details.hsec>summary::-webkit-details-marker{display:none}.doc details.hsec>summary h2{margin:0;font-size:var(--d5,22px)}.doc details.hsec>summary::after{content:"";width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-right:6px;flex:none}.doc details.hsec[open]>summary::after{transform:rotate(225deg)}.doc details.hsec[open]{padding-bottom:14px}
+.doc details.hsec>summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}

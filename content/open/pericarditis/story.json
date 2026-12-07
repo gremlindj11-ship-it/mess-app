@@ -1,0 +1,138 @@
+{
+ "topic": "Pericarditis",
+ "shape": "presentation",
+ "writer": "gpt",
+ "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
+ "covers": "It covers pericardial inflammation, causes, symptoms, urgent advice, diagnostic tests, treatment and recurrence or complications.",
+ "not_covered": "The gaps list detailed diagnosis or management outside the agreed statements.",
+ "idea": "Pericarditis is inflammation of the protective sac around the heart and can cause chest pain. Symptoms guide diagnosis, and imaging can assess fluid in the sac and look for constrictive physiology or changes in the pericardium.",
+ "idea_rows": [2, 6, 10, 11, 12],
+ "steps": [
+  {
+   "h": "What becomes inflamed",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 },
+    { "row": 4 },
+    { "row": 5, "short": "Acute pericarditis is a heterogeneous inflammation of the pericardium, typically mediated by innate immunity, with major roles for neutrophils and macrophages." }
+   ],
+   "more": [ { "row": 17 } ],
+   "table": {
+    "cap": "Pericardial involvement in systemic or organ-specific disease",
+    "head": ["Area", "Examples or features"],
+    "rows": [
+     ["Autoimmune or organ-specific disorders", "Can occur in systemic lupus erythematosus (SLE), Sjögren's syndrome, systemic sclerosis, vasculitis or inflammatory bowel disease."],
+     ["Forms in autoimmune disease", "Acute, recurrent, incessant, chronic or constrictive pericarditis, asymptomatic pericardial effusion or, rarely, cardiac tamponade."],
+     ["Timing", "Pericardial symptoms sometimes come before other systemic features."]
+    ],
+    "claims": [3]
+   }
+  },
+  {
+   "h": "How chest pain and other symptoms show",
+   "section": "Presentation",
+   "bridge": "Chest pain is the main symptom, and position can change how it feels.",
+   "pts": [
+    { "row": 6, "short": "Main symptom is chest pain, usually sharp/stabbing to shoulders/arms/tummy. Worse on deep breaths, swallowing, cough or lying (esp. left). Eases leaning forward" },
+    { "row": 8 },
+    { "row": 15, "short": "For sharp/stabbing chest pain or pain worse on deep breaths, swallowing, coughing or lying down, seek an urgent GP appointment or NHS 111 (phone/online)." }
+   ]
+  },
+  {
+   "h": "How tests help",
+   "section": "Investigations",
+   "bridge": "Symptoms guide the diagnosis, and raised inflammatory markers can support the assessment.",
+   "pts": [
+    { "row": 10, "short": "Diagnosis relies largely on symptoms. Raised CRP and ESR are diagnostic laboratory hallmarks and may be associated with autoimmune disease activity." },
+    { "row": 11, "short": "Transthoracic echo is first-line for pericardial disease because it is widely available and low cost. It is key for effusion size and signs of constriction." },
+    { "row": 22 },
+    { "row": 21 }
+   ],
+   "table": {
+    "cap": "Roles of echo and cardiac MRI",
+    "head": ["Imaging", "Role or finding"],
+    "rows": [
+     ["Transthoracic echocardiography", "Widely available and low-cost first-line imaging. Key for assessing effusion size and signs of constrictive physiology."],
+     ["Cardiac MRI", "A comprehensive second-line test of increasing value in diagnosis and management."],
+     ["Cardiac MRI in the acute phase", "T2-STIR signal and late gadolinium enhancement are typically increased."],
+     ["Cardiac MRI in the chronic phase", "Increased T2-STIR signal disappears. Late gadolinium enhancement correlates with severity and outcomes."]
+    ],
+    "claims": [11, 12],
+    "rule": "Transthoracic echo is first-line for pericardial disease. Cardiac MRI is a comprehensive second-line test with findings that can vary between acute and chronic phases."
+   }
+  },
+  {
+   "h": "How treatment changes with the cause and response",
+   "section": "Management",
+   "bridge": "Treatment depends on the cause. Anti-inflammatory painkillers may ease symptoms such as pain.",
+   "pts": [
+    { "row": 13 },
+    { "row": 14, "short": "A GP may give colchicine for recurrence or if anti-inflammatory painkillers fail, steroids if colchicine fails, or antibiotics if the cause is bacterial." }
+   ],
+   "flow": {
+    "cap": "When additional treatment may be needed",
+    "claims": [13, 14],
+    "steps": [
+     { "t": "Anti-inflammatory painkillers such as ibuprofen may ease symptoms." },
+     { "ask": "What guides additional treatment?", "paths": [
+      { "if": "Anti-inflammatory painkillers are ineffective or pericarditis keeps recurring", "then": "A GP may prescribe colchicine." },
+      { "if": "Colchicine is ineffective", "then": "A GP may prescribe steroids." },
+      { "if": "A bacterial infection is the cause", "then": "A GP may prescribe antibiotics." }
+     ] }
+    ]
+   }
+  },
+  {
+   "h": "What can recur or complicate the illness",
+   "section": "Complications",
+   "bridge": "Recurrent pericarditis is associated with substantial morbidity. Data on recurrence in autoimmune disease are limited.",
+   "pts": [
+    { "row": 18, "short": "Recurrence has substantial morbidity. Autoimmune data are limited. One centre’s recent letter reported 50% higher autoimmune than idiopathic recurrence." }
+   ],
+   "more": [
+    { "row": 19, "short": "In 20,000 Japanese pericarditis inpatients nationwide, SLE most often accompanied tamponade in autoimmune cases, followed by RA and systemic sclerosis." }
+   ],
+   "table": {
+    "cap": "Two echocardiographic features of constrictive physiology",
+    "head": ["Feature", "What happens"],
+    "rows": [
+     ["Pressure dissociation", "Intrathoracic and intracardiac pressures dissociate with respiration."],
+     ["Interventricular dependence", "Diastolic filling pressure is increased in both right- and left-sided chambers."]
+    ],
+    "claims": [20]
+   }
+  }
+ ],
+ "remember": [
+  "The pericardium is the protective sac around the heart. Pericarditis is inflammation of that sac.",
+  "Pericarditis pain is usually sharp or stabbing, can worsen with deep breaths or lying down and improves on leaning forward.",
+  "Transthoracic echocardiography is the first-line imaging test for pericardial disease and helps assess effusion size and constrictive physiology."
+ ],
+ "remember_rows": [[2], [6], [11]],
+ "predict": {
+  "q": "Which position improves the chest pain of pericarditis?",
+  "opts": ["Leaning forward", "Lying down on the left side"],
+  "a": 0,
+  "step": 1,
+  "why": "Pericarditis pain improves on leaning forward and is usually worse when lying down, especially on the left side.",
+  "rows": [6]
+ },
+ "explain": {
+  "q": "How do the cardiac MRI findings in acute and chronic pericardial disease differ?",
+  "check": ["T2-STIR signal and late gadolinium enhancement are typically increased in the acute phase", "The increased T2-STIR signal disappears in the chronic phase, while late gadolinium enhancement correlates with severity and outcomes"],
+  "rows": [12]
+ },
+ "gaps": [
+  { "t": "Complete diagnostic criteria, examination findings, specific ECG patterns and troponin interpretation" },
+  { "t": "Reliable ECG and clinical distinctions from acute myocardial infarction, early repolarisation and myocardial involvement" },
+  { "t": "Causes following myocardial injury or procedures, tuberculosis and pericarditis in kidney failure or pregnancy" },
+  { "t": "Recognition and emergency management of tamponade and the physiology of how an effusion impairs filling" },
+  { "t": "Drug doses and duration, activity and return to exercise, and criteria for admission, drainage or surgery" }
+ ],
+ "moves": [
+  { "move": "cause first", "step": 1 },
+  { "move": "illness script", "step": 2 },
+  { "move": "tell apart", "step": 3 },
+  { "move": "sequence", "step": 4 }
+ ]
+}

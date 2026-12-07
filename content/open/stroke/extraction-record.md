@@ -48,3 +48,5 @@ Items left uncovered:
 - 36. Why: Why stroke symptoms depend on the brain region.
 - 37. Why: Why a stroke may affect swallowing or communication.
 - 38. Elsewhere in the world: Stroke burden and presentation in different world regions.
+
+- 7 Dec 2026 — GPT (Codex) wrote the story plan, story, questions and cards from the agreed rows, so GPT cannot check them.

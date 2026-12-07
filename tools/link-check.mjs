@@ -43,12 +43,25 @@ const CAUSE_WORDS = /\b(caus\w*|due to|lead\w* to|led to|result\w*|risk\w*|incre
 const LOOK_WORDS = /\b(mistaken|mimic\w*|confused|similar|differential|look\w* like|resembl\w*|distinguish\w*)\b/gi;
 const NEG = /\b(not|never|rarely|unlikely|no evidence|uncommon|cannot)\b/i;
 const POP = /\b(?:in|among|for) (?:people|patients|women|men|children|adults|older|younger|those|pregnan\w*|endemic|low[- ]income|developing|young)[^,.;:]*/i;
-const hedge = (s) => { const h = String(s.how_often_or_sure || '').toLowerCase(); return h === 'rarely' ? 'can rarely' : h === 'often' ? 'can often' : h === 'usually' ? 'will usually' : 'can'; };
+// The row's "how often" is about the row's own claim, not this pair: it goes into the link only when the quote itself says it
+// (6 Dec: all 17 links worded "often", "usually" or "rarely" failed at Qwen, mostly for a frequency the quote never gave).
+// A link never says how often (#263/#268 reviews): a frequency word in the quote may describe something else in the sentence,
+// such as a different side effect, so the link only says it "can" happen; the quote one tap away gives the frequency.
+const hedge = () => 'can';
 const sentence = (s) => [s.subject, s.relation, s.object].join(' ').replace(/\s+/g, ' ').trim();
 const RAW = {}; vm.runInNewContext(readFileSync(join(ROOT, 'app/assets/topics.js'), 'utf8') + ';this.T=TOPIC_RAW', RAW);
 const ALIASES = Object.fromEntries(RAW.T.split('\n').filter(l => l.includes('|')).map(l => l.split('|')).map(([n, al]) => [n.trim(), [n.trim(), ...(al || '').split(',').map(x => x.trim()).filter(x => x.length > 2)]]));
+// A describing word the quote puts in front of the name stays with it ("paralytic stroke", "hypertrophic cardiomyopathy",
+// "some types of congenital heart disease"): dropping it made 6 Dec's links wider than their quotes.
+const QUAL = /(?:^|[\s(“"'])((?:some types of|chronic congestive|autosomal dominant|untreated|recurrent|uncontrolled|severe|chronic|acute|[a-z]+(?:ic|al|ous|ive|ary))\s+)$/i;
+const NOT_QUAL = /^(several|general|usual|normal|potential|total|additional|individual|typical|clinical|medical|mental|physical|special|natural|primary|various|previous|serious|obvious|positive|negative|relative|effective|alternative|extensive|active|massive|literary|necessary|ordinary|literal|actual|real|vital|local|social|focal|basic|specific|economic|public|classic|historic|epidemic|pandemic|systemic|logical|biological|chemical|surgical)\s*$/i;
+const qualOf = (quote, at) => { const m = quote.slice(Math.max(0, at - 40), at).match(QUAL); return m && !NOT_QUAL.test(m[1]) ? m[1] : ''; };
 const say = (topic, quote, matched) => { const q = quote.toLowerCase(), cands = [matched, ...(ALIASES[topic] || [topic])].filter(Boolean);
-  const hit = cands.find(c => q.includes(String(c).toLowerCase())); return !hit || hit.toLowerCase() === topic.toLowerCase() ? topic : `${hit} (${topic})`; };
+  const hit = cands.find(c => q.includes(String(c).toLowerCase())); if (!hit) return topic;
+  const at = q.indexOf(String(hit).toLowerCase()), qual = qualOf(quote, at), word = qual ? quote.slice(at - qual.length, at + hit.length) : hit;
+  return !qual && word.toLowerCase() === topic.toLowerCase() ? topic : `${word} (${topic})`; };
+// "while taking steroid medicine": the condition the quote puts on the link goes with it
+const WHILE = /\b(?:while|when) (?:taking|on|using|having) [^,.;:]+/i;
 const RISK_ONLY = /\b(risk\w*|more likely|increas\w*|predispos\w*|associated)\b/i, CAUSE_ONLY = /\b(caus\w*|due to|lead\w* to|led to|result\w*|secondary to|trigger\w*|damag\w*|contribut\w*)\b/i;
 const links = [];
 const base = (l, status, reason, extra = {}) => ({ id: 'link-' + sha([l.folder, l.row, l.from_topic, l.to_topic, l.kind].join('\u001f')).slice(0, 12), status, reason, kind: '', a: '', b: '', scope: '', words: '', forward: '', reverse: '', path_ok: 'no', from_topic: l.from_topic, to_topic: l.to_topic, to_status: l.to_status, folder: l.folder, row: l.row, log_kind: l.kind, quote: l.quote, source: l.source, ...extra });
@@ -63,7 +76,7 @@ for (const l of LOG) {
   const sayTo = say(l.to_topic, l.quote, l.matched), sayFrom = say(l.from_topic, l.quote, '');
   const [a, b] = l.kind === 'comes from' ? [sayTo, sayFrom] : [sayFrom, sayTo];
   const pop0 = (String(s.subject).match(new RegExp('^' + POP.source, 'i')) || [''])[0].trim(), pop = pop0 && !pop0.toLowerCase().includes(l.from_topic.toLowerCase()) ? pop0 : '', place = s.jurisdiction && !/^(uk|england|gb)$/i.test(s.jurisdiction) ? s.jurisdiction : '';
-  const scope = [hedge(s), pop, place].filter(Boolean).join('; ');
+  const cond = (l.quote.match(WHILE) || [''])[0].trim(), scope = [hedge(s, l.quote), pop, cond, place].filter(Boolean).join('; ');
   const k = base(l, 'typed', NEG.test(l.quote) ? 'the quote has a "not", "rarely" or similar: checkers told' : '', { kind, a, b, scope, words: words.join('; '), statement: sentence(s),
     path_ok: kind !== 'look-alike' && l.to_status === 'written' ? 'yes' : 'no' });
   Object.assign(k, wordings(k));

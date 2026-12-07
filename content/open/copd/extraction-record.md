@@ -25,3 +25,5 @@ See `coverage.md`. The spirometry threshold and grading, alpha-1 antitrypsin def
 
 ## Changes after checking
 Quote verification passed. Independent review is pending.
+
+- 7 Dec 2026 — GPT (Codex) wrote the story plan, story, questions and cards from the agreed rows, so GPT cannot check them.

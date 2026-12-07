@@ -52,3 +52,5 @@ Items left uncovered:
 - 31. Confused with: Different underlying causes of chronic kidney disease.
 - 35. Why: Why kidney damage may go unnoticed.
 - 37. Why: Why progression and risk differ between people.
+
+- 7 Dec 2026 — GPT (Codex) wrote the story plan, story, questions and cards from the agreed rows, so GPT cannot check them.

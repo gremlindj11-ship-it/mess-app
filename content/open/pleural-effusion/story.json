@@ -1,0 +1,166 @@
+{
+ "topic": "Pleural effusion",
+ "shape": "comparison",
+ "writer": "gpt",
+ "from": "open-access papers",
+ "covers": "It covers malignant and tuberculous pleural effusions, reasons fluid tests can miss their causes, thoracoscopy, and some treatment considerations.",
+ "not_covered": "The gaps list general effusion assessment and treatment outside the agreed statements.",
+ "idea": "Malignant and tuberculous pleural effusions can cause breathlessness and chest pain. Pleural fluid tests can miss the cause when a tumour sheds few cells or the mycobacterial load is low.",
+ "idea_rows": [6, 7, 14, 30, 37, 39],
+ "steps": [
+  {
+   "h": "How malignant effusion shows",
+   "section": "Presentation",
+   "pts": [
+    { "row": 2 },
+    { "row": 6, "short": "Most malignant pleural effusions cause symptoms, often dyspnoea linked to effusion size, how fast fluid collects and underlying cardiorespiratory comorbidities." },
+    { "row": 7 },
+    { "row": 3 }
+   ]
+  },
+  {
+   "h": "How tuberculous effusion differs",
+   "section": "Pathophysiology",
+   "bridge": "Tuberculous pleural effusion is more often seen in endemic areas, especially in people who also have HIV.",
+   "pts": [
+    { "row": 26, "short": "TPE is the commonest extrapulmonary TB, seen more in endemic areas, especially with HIV, consistent with higher TB risk in immunocompromised patients." },
+    { "row": 28 }
+   ],
+   "table": {
+    "cap": "Presentation of tuberculous pleural effusion",
+    "head": ["Feature", "Pattern"],
+    "rows": [
+     ["Timing", "May be acute, particularly in younger immunocompetent people, or more subacute."],
+     ["Common symptoms", "Pleuritic chest pain, non-productive cough, fever, night sweats, breathlessness and weight loss."],
+     ["Effusion", "Typically unilateral and can vary widely in size."]
+    ],
+    "claims": [37]
+   },
+   "flow": {
+    "cap": "How fluid accumulates in tuberculous pleural effusion",
+    "claims": [29],
+    "steps": [
+     { "t": "Mycobacterial antigens enter the pleural space, often after a subpleural caseating granuloma ruptures." },
+     { "t": "A T-cell-mediated hypersensitivity reaction leads to inflammation, increased capillary permeability and osmotic movement of proteins and fluid into the pleural cavity." },
+     { "t": "Inflammation, initially dominated by neutrophils and later by T lymphocytes, obstructs pleural lymphatic channels and slows fluid reabsorption." }
+    ]
+   }
+  },
+  {
+   "h": "How malignant effusion is investigated",
+   "section": "Investigations",
+   "bridge": "Cytology is the initial test for malignant pleural effusion, and performance varies with tumour type.",
+   "pts": [
+    { "row": 13, "short": "Cytology is the initial test for malignant effusion. Performance is near 60%, with very low sensitivity in mesothelioma (6%) and high in adenocarcinomas (79%)." },
+    { "row": 14, "short": "Tumour at the mesothelial surface sheds cells into pleural fluid. Tumour may lie below the serosa so few malignant cells reach the fluid, limiting cytology." },
+    { "row": 15, "short": "IHC with different antibody panels can help distinguish reactive mesothelial cells, malignant mesothelioma and adenocarcinoma metastases by specific antigens." }
+   ],
+   "table": {
+    "cap": "How tests contribute to diagnosing malignant pleural effusion",
+    "head": ["Test", "What it can show"],
+    "rows": [
+     ["CT", "High specificity and low sensitivity for separating benign from malignant effusions or mesothelioma from pleural metastasis. In one study, positive and negative predictive values for malignant effusion were 80% (95% CI 75 to 86%) and 65% (95% CI 58 to 72%). Around one in three suspected cases had a malignant effusion despite negative CT."],
+     ["Pleural fluid cytology", "Initial diagnostic test. A positive result is most likely in breast and ovarian cancer. Mesothelioma usually has low yield (6 to 32%) and often needs parietal pleural tissue for full characterisation."],
+     ["Pleural biopsy", "Gold standard diagnostic procedure. Patchy malignant infiltrates of the parietal pleura can give percutaneous biopsy a sensitivity of 46%, lower than cytology. Sensitivity can reach 87 to 94% under ultrasound or CT guidance."]
+    ],
+    "claims": [12, 13, 16, 22],
+    "rule": "CT has limited sensitivity, cytology is the initial test and depends on whether tumour cells reach the fluid, and pleural biopsy is the gold standard for diagnosis."
+   }
+  },
+  {
+   "h": "How tuberculous effusion is investigated",
+   "section": "Investigations",
+   "bridge": "A local immune response helps explain why mycobacterial cultures from pleural fluid have low yield.",
+   "pts": [
+    { "row": 30, "short": "Strong Th1-cell infiltration in tuberculous effusion localises immunity, explaining low bacterial load and low mycobacterial culture yield from fluid." }
+   ],
+   "table": {
+    "cap": "Findings and tests in tuberculous pleural effusion",
+    "head": ["Finding or test", "What it contributes"],
+    "rows": [
+     ["Pleural fluid adenosine deaminase (ADA)", "Made and released by activated T lymphocytes. A low-cost, widely available, useful marker considered highly sensitive and specific for tuberculous effusion, particularly above 40 U/L."],
+     ["Lymphocyte predominance and raised ADA", "A lymphocyte-predominant exudate with raised ADA is highly suggestive of tuberculosis in a high-prevalence setting. Where prevalence is low, when neither feature is present tuberculosis is unlikely, and pleural biopsy should be considered to confirm the diagnosis."],
+     ["Pleural fluid microscopy and culture", "The delayed hypersensitivity response means bacterial load is typically low. Fluid tests are often negative (5 to 10% yield for AFB smear and 30 to 50% for culture)."],
+     ["Pleural biopsy", "The most reliable tool for a definitive diagnosis. Diagnosis rests on finding Mycobacterium tuberculosis in pleural fluid or biopsy specimens, or on epithelioid cell granulomas and/or caseating granulomas on histology."]
+    ],
+    "claims": [34, 35, 39, 40]
+   }
+  },
+  {
+   "h": "What thoracoscopy can add",
+   "section": "Investigations",
+   "bridge": "Local anaesthetic thoracoscopy is used mainly to establish whether a malignant process is present in the pleural space.",
+   "pts": [
+    { "row": 21, "short": "Local anaesthetic thoracoscopy mainly investigates pleural malignancy. Case series suggest 92.6% diagnostic sensitivity in malignant pleural disease." },
+    { "row": 24, "short": "Before LAT, select patients carefully. A detailed disease history is important, including prior occupational exposure (e.g. asbestos) and cancer." }
+   ],
+   "table": {
+    "cap": "Thoracoscopy findings, performance and access",
+    "head": ["Context", "What to consider"],
+    "rows": [
+     ["Medical and surgical thoracoscopy", "Medical thoracoscopy is safe, with high diagnostic performance and low complication and mortality rates. Performance is similar for medical and surgical thoracoscopy, with low mortality (0 to 0.34%) and major complication rates (1.2 to 1.8%)."],
+     ["Suspected tuberculous effusion", "Common findings include diffuse pale micronodules on a hyperaemic background (a strawberry-like surface) and sago-like nodules considered highly specific for tuberculous involvement."],
+     ["Atypical appearances", "High immigration rates into low-prevalence countries have brought more atypical appearances of tuberculous pleurisy. They can closely mimic malignant pleural involvement and make diagnosis difficult."],
+     ["Low-resource settings", "Medical thoracoscopy gives the highest diagnostic yield for malignancy and tuberculosis and is considered the gold standard. Where it is hard to access, repeating ultrasound-guided thoracentesis may be a reasonable alternative before pleural biopsy."]
+    ],
+    "claims": [17, 41, 42, 43]
+   }
+  },
+  {
+   "h": "What affects treatment and outcomes",
+   "section": "Management",
+   "bridge": "If a lung stays trapped, the two pleural layers cannot come together enough for pleurodesis to work reliably.",
+   "pts": [
+    { "row": 18, "short": "A trapped lung fails to re-expand normally and has raised pleural elastance. It is linked to failed pleurodesis because the pleural layers cannot meet enough." }
+   ],
+   "table": {
+    "cap": "Estimating prognosis in malignant pleural effusion to help choose treatment",
+    "head": ["Tool", "What it uses and why"],
+    "rows": [
+     ["LENT score", "Pleural fluid lactate dehydrogenase, ECOG performance score, neutrophil-to-lymphocyte ratio and tumour type. It has been developed and validated to estimate mortality risk from the score."]
+    ],
+    "claims": [19]
+   },
+   "flow": {
+    "cap": "Stages of pleural infection and where local anaesthetic thoracoscopy is feasible",
+    "claims": [23],
+    "steps": [
+     { "t": "Stage 1 is a simple exudate." },
+     { "t": "Stage 2 is fibrinopurulent." },
+     { "t": "The final stage is organising, with pleural peel formation." },
+     { "t": "Local anaesthetic thoracoscopy is feasible only in stages 1 and 2, with division of adhesions, fluid drainage and chest tube placement." }
+    ]
+   }
+  }
+ ],
+ "remember": [
+  "In malignant effusion, breathlessness is linked to the size of the effusion, speed of fluid accumulation and underlying cardiorespiratory conditions.",
+  "A negative CT can occur in malignant pleural effusion. Cytology yield also varies by tumour type.",
+  "In tuberculous pleural effusion, low bacterial load helps explain why fluid microscopy and culture are often negative."
+ ],
+ "remember_rows": [[6], [12, 13, 22], [30, 39]],
+ "predict": {
+  "q": "Why can pleural fluid cytology miss a malignant effusion?",
+  "opts": ["Few malignant cells may reach the fluid from a tumour below the pleural surface", "The pleural layers cannot come together enough for pleurodesis"],
+  "a": 0,
+  "step": 2,
+  "why": "A tumour can involve tissue below the serosal layer, so only a few malignant cells reach the pleural fluid.",
+  "rows": [14, 18]
+ },
+ "explain": {
+  "q": "Why can pleural fluid smear and culture be negative in tuberculous effusion?",
+  "check": ["A delayed hypersensitivity reaction to mycobacterial antigens contributes to the effusion", "The bacterial load is typically low, so microscopy and culture often fail to detect organisms"],
+  "rows": [39, 40]
+ },
+ "gaps": [
+  { "t": "General definition, cause spectrum and physical signs of pleural effusion" },
+  { "t": "Chest X-ray and general thoracic ultrasound interpretation, Light's criteria and routine pleural fluid chemistry" },
+  { "t": "A complete diagnostic pathway across malignant, tuberculous, parapneumonic and other effusions" },
+  { "t": "Initial symptom relief, therapeutic aspiration, drainage, pleurodesis or indwelling catheter selection, and treatment of underlying causes" }
+ ],
+ "moves": [
+  { "move": "mechanism first", "step": 2 },
+  { "move": "sequence", "step": 2 },
+  { "move": "tell apart", "step": 3 }
+ ]
+}
