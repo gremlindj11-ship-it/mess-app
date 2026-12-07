@@ -109,7 +109,7 @@ You are the claims writer for Mess. Work **per guideline**: open it once and ext
 
 A story never holds a fact of its own. Every point names the claim row it comes from, and `tools/build-story.mjs` refuses a row that two checkers have not agreed. Two files sit in the condition's folder.
 
-**1. `story-plan.md`, written by the claims writer while the guideline is open.** Eight numbered answers, each starting `N. **Question.**`:
+**1. `story-plan.md`, written by the claims writer while the guideline is open.** Nine numbered answers, each starting `N. **Question.**`:
 1. What kind of thing is this? (long-term condition, emergency, a presentation with many causes, a drug, a test, a look-alike pair)
 2. The one idea everything hangs off.
 3. Which shape, and why not the others.
@@ -118,6 +118,7 @@ A story never holds a fact of its own. Every point names the claim row it comes 
 6. Any list with no logic to it (the only place a memory aid is allowed).
 7. What needs a table or a diagram: a threshold ladder, a fork, a sequence, a side-by-side.
 8. What the claims don't cover.
+9. Which teaching moves, and why (Sofia, 6 Dec 2026). Pick from the menu: cause first, illness script, schema (a decision tree split by the feature that tells causes apart), tell apart (side by side, then the one rule that separates them), sequence (actions in order, then recall them), mechanism first, natural frequencies, threshold ladder, spaced cards, word parts. Name each move, the part of the topic it serves and the statements it rests on; evidence for each is in the project doc `claude/story-by-topic-type.md` section 2. `story.json` lists them under `"moves"`, each with its step, and the builder checks the shape: tell apart needs a table with a `"rule"`, schema a flow with a question, threshold ladder a table, sequence a flow or 3 points in order. A story built before 6 Dec gets a reminder, not an error, until its next rewrite.
 
 **2. `story.json`**, in the format at the top of `tools/build-story.mjs`. Rules the tool enforces:
 - A point is `{ "row": N }`. Its full wording is the claim itself, never retyped.
@@ -126,7 +127,9 @@ A story never holds a fact of its own. Every point names the claim row it comes 
 - Every step after the first has a `"bridge"`: how it follows from the one before.
 - `{ "row": N, "kind": "wrong" }` builds "Often thought ... In fact ..." from the claim's `misconception` column. No column, no line.
 - `{ "row": N, "kind": "aid", "text": "Memory aid ..." }` under `"more"` only, at most 2 a story, Mess's own wording.
-- A step can carry one `"table"` and one `"flow"` (a top-to-bottom diagram of boxes and questions). Each lists the `"claims"` its cells come from.
+- A step can carry one `"table"` and one `"flow"` (a top-to-bottom diagram of boxes and questions). Each lists the `"claims"` its cells come from. A tell-apart table ends with `"rule"`: one line naming the feature that separates the columns (the principle after the comparison, Alfieri 2013). It rests on the table's claims and is read like any summary.
+- No huge paragraphs (Sofia, 6 Dec 2026): the big idea is one or two sentences, cause first, and a short version aims for under 160 characters; lists become tables. The builder flags longer ones.
+- A step may carry `"read_more"`: 1 to 3 links (`"t"`, `"url"`) to sources in `content/rights.json` only. Never a revision site.
 - `"covers"` and `"not_covered"` are both required, so the status line is honest.
 
 **Use a table or diagram wherever it replaces a paragraph.** A reader should be able to get the decision from the picture alone. If a point is a list of thresholds or an if-this-then-that, it is a table or a diagram, and the point keeps only the short version.
