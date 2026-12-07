@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       condition:
-        description: 'Folder with claims.csv, e.g. content/respiratory/asthma'
+        description: 'Folder with claims.csv, e.g. content/respiratory/asthma. Several folders separated by spaces run one after another (saved after each), so a per-minute limit is never hit by parallel runs.'
         required: true
       rows:
         description: 'Rows to check, e.g. 67-107. Empty means all.'
@@ -25,7 +25,7 @@ on:
         description: 'Optional, Gemini only: thinking level (minimal, low, medium, high) for a test run. Empty keeps the model default.'
         required: false
       what:
-        description: 'claims (default), story to check the story wording against its claims, questions to check a folder''s questions, or cards to check its cards, or links to check content/open/links.csv (rows = a slice such as 1-24)'
+        description: 'Several kinds separated by spaces run in turn for each folder. claims (default), story to check the story wording against its claims, questions to check a folder''s questions, or cards to check its cards, or links to check content/open/links.csv (rows = a slice such as 1-24)'
         required: false
         default: claims
 permissions:
@@ -34,7 +34,7 @@ concurrency: gemini-factcheck-${{ github.ref }}
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -58,30 +58,40 @@ jobs:
           WHAT: ${{ inputs.what }}
           MODEL: ${{ inputs.model }}
         run: |
-          case "$CONDITION" in content/*) ;; *) echo "condition must start with content/"; exit 1;; esac
-          case "$PROVIDER" in groq) P=groq;; mistral) P=mistral;; cloudflare) P=cloudflare;; claude) P=claude;; *) P=gemini;; esac
-          case "$BATCH" in ""|*[!0-9]*) B=12;; *) B=$BATCH;; esac
-          case "$MODEL" in "") M="";; *[!A-Za-z0-9./_-]*) echo "model name has characters that are not allowed"; exit 1;; *) M="$MODEL";; esac
-          # --changed: questions and cards: only what this checker has not already agreed as it stands, quotes included; links: only links still open (none failed, fewer than two agreed). Planted faults and controls always go (orders BUILD 8b, 8d)
-          if [ "$WHAT" = "questions" ]; then if [ -n "$M" ]; then node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --questions --changed --model "$M"; else node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --questions --changed; fi; exit 0; fi
-          if [ "$WHAT" = "cards" ]; then if [ -n "$M" ]; then node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --cards --changed --model "$M"; else node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --cards --changed; fi; exit 0; fi
-          # links: the model pin goes through like every other kind (without it, 6 Dec's run fell to gemini-3.8-flash and hung)
-          if [ "$WHAT" = "links" ]; then set -- content/open --provider "$P" --batch "$B" --links --changed; if [ -n "$ROWS" ]; then set -- "$@" --slice "$ROWS"; fi; if [ -n "$M" ]; then set -- "$@" --model "$M"; fi; node tools/ai-factcheck.mjs "$@"; exit 0; fi
-          if [ "$WHAT" = "story" ]; then if [ -n "$M" ]; then node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --story --model "$M"; else node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --story; fi; exit 0; fi
-          set -- "$CONDITION" --provider "$P" --batch "$B"; if [ -n "$ROWS" ]; then set -- "$@" --rows "$ROWS"; fi; if [ -n "$M" ]; then set -- "$@" --model "$M"; fi; node tools/ai-factcheck.mjs "$@"
-          node tools/check-factcheck.mjs "$CONDITION"/factcheck.*.csv
-          node tools/consensus.mjs "$CONDITION"
-      - name: Save the result on this branch
-        env:
-          CONDITION: ${{ inputs.condition }}
-        run: |
           git config user.name "Mess fact check"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "$CONDITION"/factcheck.*.csv "$CONDITION/consensus.csv" 2>/dev/null || true
-          git add "$CONDITION"/storycheck.*.csv 2>/dev/null || true
-          git add "$CONDITION"/qcheck.*.csv 2>/dev/null || true
-          git add "$CONDITION"/ccheck.*.csv 2>/dev/null || true
-          git add content/open/linkcheck.*.csv 2>/dev/null || true
-          git commit -q -m "AI fact check: $CONDITION" || echo "nothing changed"
-          git pull -q --rebase
-          git push -q
+          ALL="$CONDITION"; KINDS="${WHAT:-claims}"; failed=""; n=0
+          for CONDITION in $ALL; do
+           for WHAT in $KINDS; do
+            n=$((n+1)); if [ $n -gt 1 ]; then sleep 30; fi
+            echo "::group::$CONDITION $WHAT"
+            set +e
+            (
+              set -e
+              case "$CONDITION" in content/*) ;; *) echo "condition must start with content/"; exit 1;; esac
+              case "$PROVIDER" in groq) P=groq;; mistral) P=mistral;; cloudflare) P=cloudflare;; claude) P=claude;; *) P=gemini;; esac
+              case "$BATCH" in ""|*[!0-9]*) B=12;; *) B=$BATCH;; esac
+              case "$MODEL" in "") M="";; *[!A-Za-z0-9./_-]*) echo "model name has characters that are not allowed"; exit 1;; *) M="$MODEL";; esac
+              # --changed: questions and cards: only what this checker has not already agreed as it stands, quotes included; links: only links still open (none failed, fewer than two agreed). Planted faults and controls always go (orders BUILD 8b, 8d)
+              if [ "$WHAT" = "questions" ]; then if [ -n "$M" ]; then node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --questions --changed --model "$M"; else node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --questions --changed; fi; exit 0; fi
+              if [ "$WHAT" = "cards" ]; then if [ -n "$M" ]; then node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --cards --changed --model "$M"; else node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --cards --changed; fi; exit 0; fi
+              # links: the model pin goes through like every other kind (without it, 6 Dec's run fell to gemini-3.8-flash and hung)
+              if [ "$WHAT" = "links" ]; then set -- content/open --provider "$P" --batch "$B" --links --changed; if [ -n "$ROWS" ]; then set -- "$@" --slice "$ROWS"; fi; if [ -n "$M" ]; then set -- "$@" --model "$M"; fi; node tools/ai-factcheck.mjs "$@"; exit 0; fi
+              if [ "$WHAT" = "story" ]; then if [ -n "$M" ]; then node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --story --model "$M"; else node tools/ai-factcheck.mjs "$CONDITION" --provider "$P" --batch "$B" --story; fi; exit 0; fi
+              set -- "$CONDITION" --provider "$P" --batch "$B"; if [ -n "$ROWS" ]; then set -- "$@" --rows "$ROWS"; fi; if [ -n "$M" ]; then set -- "$@" --model "$M"; fi; node tools/ai-factcheck.mjs "$@"
+              node tools/check-factcheck.mjs "$CONDITION"/factcheck.*.csv
+              node tools/consensus.mjs "$CONDITION"
+            )
+            rc=$?; set -e
+            if [ $rc -ne 0 ]; then failed="$failed $CONDITION:$WHAT"; fi
+            echo "::endgroup::"
+            case "$CONDITION" in content/*) ;; *) continue;; esac
+            git add "$CONDITION"/factcheck.*.csv "$CONDITION/consensus.csv" 2>/dev/null || true
+            git add "$CONDITION"/storycheck.*.csv 2>/dev/null || true
+            git add "$CONDITION"/qcheck.*.csv 2>/dev/null || true
+            git add "$CONDITION"/ccheck.*.csv 2>/dev/null || true
+            git add content/open/linkcheck.*.csv 2>/dev/null || true
+            if git commit -q -m "AI fact check: $CONDITION $WHAT"; then git pull -q --rebase && git push -q || echo "push failed for $CONDITION"; fi
+           done
+          done
+          if [ -n "$failed" ]; then echo "Failed:$failed"; exit 1; fi
