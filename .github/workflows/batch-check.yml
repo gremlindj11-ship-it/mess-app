@@ -1,0 +1,69 @@
+# Runs the same checks as gemini-factcheck.yml, one folder after another in a single job, so a provider with a
+# per-minute token limit (Groq: 1,000 output tokens a minute) is never hit by parallel runs. Saves after each check.
+# A failed check is logged and the batch moves on; the summary at the end lists what failed. It never edits claims.
+name: Batch fact check
+on:
+  workflow_dispatch:
+    inputs:
+      folders:
+        description: 'Folders separated by spaces, each under content/open/, e.g. content/open/asthma content/open/copd'
+        required: true
+      provider:
+        description: 'gemini, groq or cloudflare'
+        required: false
+        default: groq
+      what:
+        description: 'One or more of story, questions, cards, claims, separated by spaces'
+        required: false
+        default: story
+      model:
+        description: 'Optional: one exact model name, e.g. qwen/qwen3.8-27b on groq'
+        required: false
+permissions:
+  contents: write
+concurrency: batch-check-${{ github.ref }}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check each folder in turn
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ inputs.provider == 'cloudflare' && secrets.CLOUDFLARE_API_TOKEN || '' }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID || vars.CLOUDFLARE_ACCOUNT_ID }}
+          FOLDERS: ${{ inputs.folders }}
+          PROVIDER: ${{ inputs.provider }}
+          WHAT: ${{ inputs.what }}
+          MODEL: ${{ inputs.model }}
+        run: |
+          case "$PROVIDER" in groq) P=groq;; cloudflare) P=cloudflare;; *) P=gemini;; esac
+          case "$MODEL" in "") ;; *[!A-Za-z0-9./_-]*) echo "model name has characters that are not allowed"; exit 1;; esac
+          git config user.name "Mess fact check"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          failed=""
+          for F in $FOLDERS; do
+            case "$F" in content/open/*) ;; *) echo "skipped $F: folders must be under content/open/"; failed="$failed $F"; continue;; esac
+            case "$F" in *..*|*[!A-Za-z0-9/_-]*) echo "skipped $F: name has characters that are not allowed"; failed="$failed $F"; continue;; esac
+            [ -d "$F" ] || { echo "skipped $F: no such folder"; failed="$failed $F"; continue; }
+            for W in $WHAT; do
+              case "$W" in story) FLAG="--story";; questions) FLAG="--questions --changed";; cards) FLAG="--cards --changed";; claims) FLAG="";; *) echo "skipped $W: unknown check"; continue;; esac
+              echo "::group::$F $W ($P)"
+              set -- "$F" --provider "$P" --batch 12 $FLAG; if [ -n "$MODEL" ]; then set -- "$@" --model "$MODEL"; fi
+              if node tools/ai-factcheck.mjs "$@"; then
+                if [ "$W" = "claims" ]; then node tools/check-factcheck.mjs "$F"/factcheck.*.csv; node tools/consensus.mjs "$F"; fi
+              else failed="$failed $F:$W"; fi
+              echo "::endgroup::"
+              git add "$F"/factcheck.*.csv "$F/consensus.csv" "$F"/storycheck.*.csv "$F"/qcheck.*.csv "$F"/ccheck.*.csv 2>/dev/null || true
+              if git commit -q -m "AI fact check: $F $W ($P)"; then git pull -q --rebase && git push -q || echo "push failed for $F $W"; fi
+              sleep 30
+            done
+          done
+          if [ -n "$failed" ]; then echo "Failed or skipped:$failed"; exit 1; fi
+          echo "All checks ran."

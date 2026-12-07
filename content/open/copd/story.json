@@ -5,7 +5,7 @@
  "from": "public sector information under the Open Government Licence v3.0 and an open-access review paper",
  "covers": "It covers airway and lung damage, breathlessness, symptoms and flare-ups, assessment, and treatments and urgent help.",
  "not_covered": "The gaps list diagnostic thresholds, rehabilitation and management details outside the agreed statements.",
- "idea": "Chronic obstructive pulmonary disease (COPD) involves airway and lung damage and progressive airflow limitation that is not fully reversible. As the disease progresses, dynamic hyperinflation and increasing residual volume can make breathing in harder.",
+ "idea": "Chronic obstructive pulmonary disease (COPD) involves airway and lung damage and progressive airflow limitation that is not fully reversible. As the disease progresses, dynamic hyperinflation leaves more air in the lungs after each breath out, which can make breathing in harder.",
  "idea_rows": [2, 3, 6],
  "steps": [
   {
@@ -39,8 +39,8 @@
     "claims": [6],
     "steps": [
      { "t": "Airflow limitation is the hallmark of COPD. Breathlessness is the main symptom and relates to increased resistive work." },
-     { "t": "Disease progression and dynamic lung hyperinflation progressively increase the residual volume after expiration." },
-     { "t": "The higher residual volume makes inspiration harder." }
+     { "t": "Disease progression and dynamic lung hyperinflation progressively increase the air left in the lungs after breathing out." },
+     { "t": "The extra trapped air makes inspiration harder." }
     ]
    }
   },
@@ -103,11 +103,11 @@
  ],
  "remember_rows": [[3], [9], [19]],
  "predict": {
-  "q": "What happens to residual volume as COPD progresses and dynamic hyperinflation increases?",
+  "q": "What happens to the air left in the lungs after breathing out as COPD progresses and dynamic hyperinflation increases?",
   "opts": ["More air remains after breathing out", "Less air remains after breathing out", "The same amount remains after breathing out"],
   "a": 0,
   "step": 1,
-  "why": "Progression and dynamic hyperinflation increase residual volume after expiration, which makes inspiration harder.",
+  "why": "Progression and dynamic hyperinflation increase the air left in the lungs after breathing out, which makes inspiration harder.",
   "rows": [6]
  },
  "explain": {
