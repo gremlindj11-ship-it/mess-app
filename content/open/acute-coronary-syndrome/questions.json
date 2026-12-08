@@ -1,0 +1,351 @@
+{
+ "topic": "Acute coronary syndrome",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "acute-coronary-syndrome-01",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How infarction happens",
+   "stem": "A patient has an infarction from an atherothrombotic plaque rupture in a coronary artery.",
+   "task": "Which mechanism is present?",
+   "options": [
+    {
+     "t": "Type 1 myocardial infarction",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Type 2 myocardial infarction",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Type 2 results from an acute supply–demand imbalance without atherothrombosis."
+    },
+    {
+     "t": "Chronic myocardial injury",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Chronic injury has stable or minimally changing troponin on serial testing, rather than being defined by acute plaque rupture."
+    }
+   ],
+   "idea": "Type 1 infarction results from a primary coronary event caused by atherothrombotic plaque rupture or erosion."
+  },
+  {
+   "id": "acute-coronary-syndrome-02",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How infarction happens",
+   "stem": "A patient develops infarction during an acute oxygen supply–demand imbalance without atherothrombosis.",
+   "task": "Which factor can contribute by increasing myocardial oxygen demand?",
+   "options": [
+    {
+     "t": "Tachyarrhythmia",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Severe anaemia",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Anaemia may reduce oxygen supply, rather than increasing demand in the agreed account."
+    },
+    {
+     "t": "Coronary spasm",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Spasm may reduce perfusion, rather than increasing oxygen demand."
+    }
+   ],
+   "idea": "Tachyarrhythmia or severe hypertension can raise oxygen demand in a type 2 infarction."
+  },
+  {
+   "id": "acute-coronary-syndrome-03",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it can present",
+   "stem": "A breathless patient with possible heart attack describes chest discomfort.",
+   "task": "Which quality of chest pain is listed among possible heart attack symptoms?",
+   "options": [
+    {
+     "t": "A crushing or squeezing pain",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "A momentary pinprick of pain",
+     "role": "do not",
+     "rows": [
+      3,
+      10
+     ],
+     "why": "Crushing or squeezing pain is the pattern described. Infarction can have atypical symptoms."
+    },
+    {
+     "t": "A pain felt only when pressing the chest",
+     "role": "do not",
+     "rows": [
+      3,
+      10
+     ],
+     "why": "Crushing or squeezing pain is the pattern described. Infarction can have atypical symptoms."
+    }
+   ],
+   "idea": "Heart attack symptoms may include crushing or squeezing chest pain."
+  },
+  {
+   "id": "acute-coronary-syndrome-04",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it can present",
+   "stem": "A patient with confirmed myocardial infarction recalls no symptoms during the event.",
+   "task": "Which interpretation is supported?",
+   "options": [
+    {
+     "t": "Infarction can occur without symptoms",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Infarction requires typical chest pain",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "It can cause atypical symptoms or no symptoms at all."
+    },
+    {
+     "t": "Infarction without symptoms is excluded",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "The agreed statement specifically includes asymptomatic infarction."
+    }
+   ],
+   "idea": "Myocardial infarction can present atypically or without symptoms."
+  },
+  {
+   "id": "acute-coronary-syndrome-05",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to get emergency help",
+   "stem": "A person develops tight chest pain spreading to the jaw.",
+   "task": "What action does the emergency advice recommend?",
+   "options": [
+    {
+     "t": "Call 999 and follow the instructions given",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Drive to A&E without calling first",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "The advice is to call 999 and not drive to A&E."
+    },
+    {
+     "t": "Wait to see whether the pain resolves",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "The symptoms are listed as reasons to call 999."
+    }
+   ],
+   "idea": "Tight chest pain or pain spreading to the arm, neck or jaw warrants calling 999, and the call handler will advise what to do."
+  },
+  {
+   "id": "acute-coronary-syndrome-06",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How tests distinguish injury",
+   "stem": "A patient undergoes serial troponin measurement for myocardial injury.",
+   "task": "What pattern supports acute injury rather than chronic injury?",
+   "options": [
+    {
+     "t": "Dynamic changes between measurements",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Persistently raised concentrations with little change",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      23
+     ],
+     "why": "This is the pattern described for chronic injury."
+    },
+    {
+     "t": "A single high peak concentration",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Baseline or peak levels overlap between causes. Serial change is the pattern described for acute injury."
+    }
+   ],
+   "idea": "Dynamic troponin changes on serial testing indicate acute injury. Chronic injury has stable or minimally changing concentrations."
+  },
+  {
+   "id": "acute-coronary-syndrome-07",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How tests distinguish injury",
+   "stem": "A patient has acute myocardial injury on serial testing.",
+   "task": "Which additional finding supports an acute myocardial infarction diagnosis?",
+   "options": [
+    {
+     "t": "Ischaemic ST-segment changes on the ECG",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Known chronic kidney disease",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Chronic kidney disease can contribute to chronic myocardial injury. It does not supply the additional ischaemic evidence."
+    },
+    {
+     "t": "A close relative with prior infarction",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Family history increases risk but is not one of the listed indicators of myocardial ischaemia."
+    }
+   ],
+   "idea": "Acute injury plus evidence of ischaemia, such as ischaemic ECG signs, supports acute myocardial infarction."
+  },
+  {
+   "id": "acute-coronary-syndrome-08",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How tests distinguish injury",
+   "stem": "A clinician sees dynamic ST-segment changes in a patient with myocardial infarction.",
+   "task": "What can these changes establish about the mechanism?",
+   "options": [
+    {
+     "t": "Either mechanism remains possible",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "The changes reliably establish a type 1 mechanism",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "Dynamic changes cannot reliably separate the types."
+    },
+    {
+     "t": "The changes reliably establish a type 2 mechanism",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "The changes can occur without distinguishing these two mechanisms."
+    }
+   ],
+   "idea": "Dynamic ST-segment changes cannot reliably distinguish type 1 from type 2 infarction."
+  },
+  {
+   "id": "acute-coronary-syndrome-09",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What hospital care and recovery can involve",
+   "stem": "Initial tests show a heart attack. The team plans to find the exact site of blocked blood flow.",
+   "task": "Which test can identify that site?",
+   "options": [
+    {
+     "t": "Coronary angiography",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Echocardiography",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Echo may be used to assess heart damage. Coronary angiography locates the blockage."
+    },
+    {
+     "t": "Electrocardiography",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "An ECG is one of the initial tests. Coronary angiography is the test described for finding the exact blockage site."
+    }
+   ],
+   "idea": "A coronary angiogram can locate the blockage, which may be treated at the same time."
+  },
+  {
+   "id": "acute-coronary-syndrome-10",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What hospital care and recovery can involve",
+   "stem": "A patient receives long-term medicines after a heart attack. The clinician wants to lower cholesterol.",
+   "task": "Which medicine group serves that purpose?",
+   "options": [
+    {
+     "t": "Statins",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Antiplatelets",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Antiplatelets may help stop arterial blockage. The statin is used to lower cholesterol."
+    },
+    {
+     "t": "ACE inhibitors",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "These are listed as blood-pressure medicines rather than cholesterol-lowering medicines."
+    }
+   ],
+   "idea": "Statins may be included after a heart attack to lower cholesterol."
+  }
+ ]
+}

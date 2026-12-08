@@ -1,0 +1,226 @@
+{
+ "topic": "Acute coronary syndrome",
+ "shape": "emergency",
+ "writer": "gpt",
+ "from": "the agreed open-source statements",
+ "covers": "It covers heart attack mechanisms and warning signs, myocardial injury and infarction, tests, hospital treatment and recovery.",
+ "not_covered": "The gaps list topics outside the agreed statements.",
+ "idea": "A heart attack occurs when blood flow to the heart is blocked. Myocardial infarction is death of myocardial cells after prolonged ischaemia.",
+ "idea_rows": [
+  2,
+  5
+ ],
+ "steps": [
+  {
+   "h": "How infarction happens",
+   "section": "Pathophysiology",
+   "pts": [
+    {
+     "row": 2
+    },
+    {
+     "row": 4
+    },
+    {
+     "row": 5
+    },
+    {
+     "row": 6
+    }
+   ],
+   "table": {
+    "cap": "Mechanisms of myocardial infarction",
+    "head": [
+     "Type",
+     "Cause"
+    ],
+    "rows": [
+     [
+      "Type 1",
+      "A primary coronary arterial event caused by atherothrombotic plaque rupture or erosion."
+     ],
+     [
+      "Type 2",
+      "Acute myocardial oxygen supply–demand imbalance without atherothrombosis. Reduced perfusion or increased demand can contribute."
+     ]
+    ],
+    "claims": [
+     6,
+     7
+    ],
+    "rule": "Atherothrombotic plaque rupture or erosion identifies the type 1 mechanism; type 2 is an acute imbalance without atherothrombosis."
+   }
+  },
+  {
+   "h": "How it can present",
+   "section": "Presentation",
+   "bridge": "A heart attack is life-threatening and can be fatal.",
+   "pts": [
+    {
+     "row": 22
+    }
+   ],
+   "table": {
+    "cap": "Possible heart attack symptoms",
+    "head": [
+     "Feature",
+     "Examples"
+    ],
+    "rows": [
+     [
+      "Chest and spreading pain",
+      "Crushing or squeezing chest pain that may spread to the arm, neck or jaw."
+     ],
+     [
+      "Breathing and digestion",
+      "Breathlessness, nausea or vomiting, indigestion with chest burning or feeling full or bloated."
+     ],
+     [
+      "Other changes",
+      "Sweating and pale, blue or grey skin, which may be easier to see on the palms in black or brown skin."
+     ]
+    ],
+    "claims": [
+     3
+    ]
+   },
+   "more": [
+    {
+     "row": 21,
+     "short": "Heart attack risk is higher with smoking, high blood pressure or cholesterol, a close relative with prior heart attack, diabetes, overweight or obesity."
+    }
+   ]
+  },
+  {
+   "h": "When to get emergency help",
+   "section": "Management",
+   "bridge": "A heart attack can be life-threatening and needs emergency hospital treatment.",
+   "pts": [
+    {
+     "row": 2
+    }
+   ],
+   "flow": {
+    "cap": "Possible heart attack",
+    "claims": [
+     16
+    ],
+    "steps": [
+     {
+      "ask": "Tight or squeezing chest pain, pain spreading to arms, neck or jaw, severe breathing difficulty, pale/blue/grey lips or skin, or someone who has passed out and is not responding normally?",
+      "paths": [
+       {
+        "if": "Any of these signs",
+        "then": "Call 999. Do not drive yourself to A&E. The call handler will advise you."
+       }
+      ]
+     },
+     {
+      "t": "Severe breathing difficulty includes gasping, choking or being unable to speak. Pale, blue or grey changes may be easier to see on the palms in brown or black skin."
+     }
+    ]
+   }
+  },
+  {
+   "h": "How tests distinguish injury",
+   "section": "Investigations",
+   "bridge": "Tests for suspected heart attack include an ECG and blood tests.",
+   "pts": [
+    {
+     "row": 14
+    },
+    {
+     "row": 8,
+     "short": "On serial cardiac troponin measurement, acute myocardial injury shows dynamic changes; chronic injury shows stable or minimally changing concentrations."
+    },
+    {
+     "row": 9,
+     "short": "With acute myocardial injury, ischaemic symptoms or ischaemic ECG signs (e.g. ST changes or pathological Q waves) point to MI."
+    },
+    { "row": 12, "kind": "wrong" },
+    {
+     "row": 13,
+     "short": "Baseline or peak cardiac troponin cannot accurately distinguish causes of injury: ranges overlap despite differing distributions in several studies."
+    }
+   ]
+  },
+  {
+   "h": "What hospital care and recovery can involve",
+   "section": "Management",
+   "bridge": "After a heart attack, people usually need rest and referral to cardiac rehabilitation.",
+   "pts": [
+    {
+     "row": 20,
+     "short": "After a heart attack, people usually need rest (including time off work) and cardiac rehab referral. Rehab may be in person or remote via video calls/apps."
+    }
+   ],
+   "table": {
+    "cap": "Tests, treatment and medicines",
+    "head": [
+     "When",
+     "What may be involved"
+    ],
+    "rows": [
+     [
+      "After initial tests show heart attack",
+      "Echo may check damage. Coronary angiography can locate the blockage and it may be treated at the same time. A doctor discusses what the results may mean."
+     ],
+     [
+      "In hospital, depending on severity",
+      "Medicines may treat blockage and improve flow. Angioplasty can open arteries with a stent; bypass surgery uses arteries from elsewhere to route blood around a blockage."
+     ],
+     [
+      "Long term after a heart attack",
+      "Medicines are given to treat causes and reduce recurrence risk and may include antiplatelets to help stop blockage, statins to lower cholesterol, and blood-pressure drugs such as ACE inhibitors and beta-blockers."
+     ]
+    ],
+    "claims": [
+     15,
+     18,
+     19
+    ]
+   }
+  }
+ ],
+ "remember": [
+  "In myocardial injury, troponin that changes on serial measurements marks acute injury; stable levels mark chronic injury. Evidence of ischaemia helps identify acute myocardial infarction.",
+  "A possible heart attack with emergency warning signs calls for 999. Do not drive yourself to A&E."
+ ],
+ "remember_rows": [
+  [
+   8,
+   9
+  ],
+  [
+   16
+  ]
+ ],
+ "gaps": [
+  {
+   "t": "Full classification and management of acute coronary syndrome subtypes"
+  },
+  {
+   "t": "Serial troponin cut-offs and timing, detailed ECG criteria and risk scoring"
+  },
+  {
+   "t": "Drug doses, reperfusion timing and the choice of emergency treatment"
+  },
+  {
+   "t": "Long-term follow-up and individualised rehabilitation pathways"
+  }
+ ],
+ "moves": [
+  {
+   "move": "tell apart",
+   "step": 1
+  },
+  {
+   "move": "illness script",
+   "step": 2
+  },
+  {
+   "move": "sequence",
+   "step": 3
+  }
+ ]
+}

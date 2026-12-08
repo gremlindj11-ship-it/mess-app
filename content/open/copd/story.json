@@ -1,0 +1,131 @@
+{
+ "topic": "COPD",
+ "shape": "mechanism",
+ "writer": "gpt",
+ "from": "public sector information under the Open Government Licence v3.0 and an open-access review paper",
+ "covers": "It covers airway and lung damage, breathlessness, symptoms and flare-ups, assessment, and treatments and urgent help.",
+ "not_covered": "The gaps list diagnostic thresholds, rehabilitation and management details outside the agreed statements.",
+ "idea": "Chronic obstructive pulmonary disease (COPD) involves airway and lung damage and progressive airflow limitation that is not fully reversible. As the disease progresses, dynamic hyperinflation leaves more air in the lungs after each breath out, which can make breathing in harder.",
+ "idea_rows": [2, 3, 6],
+ "steps": [
+  {
+   "h": "How the airways and lungs change",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2, "short": "COPD is caused by airway and lung damage, which can include inflamed main breathing tubes (chronic bronchitis) or damage to tiny lung air sacs (emphysema)." },
+    { "row": 3, "kind": "wrong" }
+   ],
+   "table": {
+    "cap": "Two changes that lungs with COPD can show",
+    "head": ["Change", "Effect"],
+    "rows": [
+     ["Emphysema", "Alveoli are destroyed and lung function is reduced."],
+     ["Bronchitis", "Mucus production increases, narrowing the airways and reducing airflow."]
+    ],
+    "claims": [4],
+    "rule": "Emphysema reduces lung function through alveolar destruction. Bronchitis reduces airflow through mucus-related airway narrowing."
+   }
+  },
+  {
+   "h": "Why breathing takes more effort",
+   "section": "Pathophysiology",
+   "bridge": "Damage to alveolar walls reduces gas exchange and can limit airflow when breathing out.",
+   "pts": [
+    { "row": 5 },
+    { "row": 7 }
+   ],
+   "flow": {
+    "cap": "Why inspiration becomes harder",
+    "claims": [6],
+    "steps": [
+     { "t": "Airflow limitation is the hallmark of COPD. Breathlessness is the main symptom and relates to increased resistive work." },
+     { "t": "Disease progression and dynamic lung hyperinflation progressively increase the air left in the lungs after breathing out." },
+     { "t": "The extra trapped air makes inspiration harder." }
+    ]
+   }
+  },
+  {
+   "h": "How symptoms and flare-ups show",
+   "section": "Presentation",
+   "bridge": "Symptoms usually develop gradually and get worse over time.",
+   "pts": [
+    { "row": 9 },
+    { "row": 10 }
+   ],
+   "table": {
+    "cap": "What can trigger flare-ups, when COPD symptoms may worsen",
+    "head": ["Source", "Examples"],
+    "rows": [
+     ["Infection", "Chest infections"],
+     ["Things breathed in", "Smoke or strong smells such as cleaning products, hairspray or perfume"],
+     ["Weather and airborne triggers", "Very hot, cold or windy weather, high pollen or high humidity"]
+    ],
+    "claims": [11]
+   }
+  },
+  {
+   "h": "How COPD is assessed",
+   "section": "Investigations",
+   "bridge": "When a GP thinks someone may have COPD, they will ask about smoking and what sort of job the person has.",
+   "pts": [
+    { "row": 12 },
+    { "row": 13 },
+    { "row": 14, "short": "COPD is underdiagnosed. Official estimates are often low. Weak diagnostic standards, variable lung tests, inconsistent terms and limited government funding contribute." }
+   ],
+   "more": [ { "row": 20 } ],
+   "table": {
+    "cap": "COPD may be more likely in people with these exposures or histories",
+    "head": ["Area", "Examples"],
+    "rows": [
+     ["Smoking", "Current or past smoking, or regularly breathing other people's cigarette smoke"],
+     ["Work", "A job where someone might breathe dust, fumes, chemicals or other pollution"],
+     ["Childhood lung conditions", "A condition such as asthma as a child"]
+    ],
+    "claims": [8]
+   }
+  },
+  {
+   "h": "What treatment and urgent help can involve",
+   "section": "Management",
+   "bridge": "Treatment can help widen the airways. More breathlessness than usual is a reason to seek urgent help.",
+   "pts": [
+    { "row": 15 },
+    { "row": 16 },
+    { "row": 17 },
+    { "row": 19 }
+   ]
+  }
+ ],
+ "remember": [
+  "COPD is characterised by progressive airflow limitation that is not fully reversible.",
+  "Symptoms include breathlessness during or after previously easy activities, a persistent cough with mucus and frequent chest infections.",
+  "People with COPD who are more short of breath than usual should ask for an urgent GP appointment or get help from NHS 111."
+ ],
+ "remember_rows": [[3], [9], [19]],
+ "predict": {
+  "q": "What happens to the air left in the lungs after breathing out as COPD progresses and dynamic hyperinflation increases?",
+  "opts": ["More air remains after breathing out", "Less air remains after breathing out", "The same amount remains after breathing out"],
+  "a": 0,
+  "step": 1,
+  "why": "Progression and dynamic hyperinflation increase the air left in the lungs after breathing out, which makes inspiration harder.",
+  "rows": [6]
+ },
+ "explain": {
+  "q": "How do emphysema and bronchitis affect the lungs in COPD?",
+  "check": ["Emphysema destroys alveoli and reduces lung function", "Bronchitis increases mucus production, narrows the airways and reduces airflow"],
+  "rows": [4]
+ },
+ "gaps": [
+  { "t": "Post-bronchodilator spirometry thresholds, grading airflow obstruction and assessing function or gas exchange" },
+  { "t": "Distinguishing COPD from asthma and heart failure, and testing for causes such as alpha-1 antitrypsin deficiency" },
+  { "t": "Smoking cessation support, vaccination and pulmonary rehabilitation pathways" },
+  { "t": "Selecting, using and stepping up inhalers or assessing eligibility for long-term oxygen" },
+  { "t": "Hospital exacerbation management, including controlled oxygen and non-invasive ventilation, and recognition of respiratory failure" }
+ ],
+ "moves": [
+  { "move": "tell apart", "step": 1 },
+  { "move": "mechanism first", "step": 2 },
+  { "move": "sequence", "step": 2 },
+  { "move": "illness script", "step": 3 }
+ ]
+}

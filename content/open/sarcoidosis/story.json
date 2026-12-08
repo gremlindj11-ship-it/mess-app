@@ -1,0 +1,129 @@
+{
+ "topic": "Sarcoidosis",
+ "shape": "presentation",
+ "writer": "gpt",
+ "from": "public sector information under the Open Government Licence v3.0",
+ "covers": "It covers granulomas, common sites and symptoms, investigations, acute and chronic courses, monitoring and treatment.",
+ "not_covered": "The gaps list details of diagnosis, treatment and follow-up outside the agreed statements.",
+ "idea": "Sarcoidosis is a rare condition in which small patches of swollen tissue called granulomas develop in organs. Symptoms disappear within a few years for most people, but in some it slowly worsens and can cause organ damage.",
+ "idea_rows": [2, 18, 19],
+ "steps": [
+  {
+   "h": "What sarcoidosis is",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 },
+    { "row": 3 },
+    { "row": 7, "kind": "wrong" },
+    { "row": 8 },
+    { "row": 9 }
+   ],
+   "more": [
+    { "row": 4, "short": "Possible causes include environmental exposures (listed in full wording), viral or bacterial infections and autoimmunity (attacking one's own tissues/organs)." },
+    { "row": 5 },
+    { "row": 6, "kind": "wrong" }
+   ]
+  },
+  {
+   "h": "How organ involvement shows",
+   "section": "Presentation",
+   "bridge": "Sarcoidosis most often affects the lungs, skin and lymph nodes.",
+   "pts": [
+    { "row": 11 },
+    { "row": 12 },
+    { "row": 13 },
+    { "row": 14, "short": "Many have skin involvement, which can cause tender bumps/patches (esp. lower legs/arms) and upper-body bumps, red-brown/purple by skin colour and disease type." },
+    { "row": 15, "short": "If other organs are affected, symptoms may include swollen tender glands, joint pain, sore/red eyes or arrhythmia (sites and other symptoms in full wording)." }
+   ]
+  },
+  {
+   "h": "How doctors investigate",
+   "section": "Investigations",
+   "bridge": "A chest image can help investigate suspected pulmonary sarcoidosis, and an X-ray for another reason can sometimes lead to a diagnosis.",
+   "pts": [
+    { "row": 10 },
+    { "row": 20 },
+    { "row": 21, "short": "In some suspected lung cases, doctors may use a flexible camera and light down the throat to view the lungs and may take a small tissue sample for microscopy." },
+    { "row": 22 }
+   ]
+  },
+  {
+   "h": "How the course can differ",
+   "section": "Complications",
+   "bridge": "Symptoms resolve within a few years in most people. For some people, sarcoidosis slowly worsens and causes organ damage.",
+   "pts": [
+    { "row": 16 },
+    { "row": 17, "short": "A few with chronic sarcoidosis have gradual symptoms that worsen until severe. Many granulomas can form in an organ and stop it working properly." },
+    { "row": 18 },
+    { "row": 19, "short": "Sarcoidosis slowly worsens in some people and can cause organ damage. For example, the lungs may stop working properly, with increasing breathlessness." }
+   ],
+   "table": {
+    "cap": "How symptoms change over time",
+    "head": ["Course", "Onset", "What follows"],
+    "rows": [
+     ["Acute", "Sudden in most people", "Symptoms usually clear within a few months or years. The condition does not come back."],
+     ["Chronic", "Gradual in a few people", "Symptoms get worse over time and can be severe. Many granulomas may form in an organ and stop it working properly."]
+    ],
+    "claims": [16, 17],
+    "rule": "Symptoms begin suddenly and usually clear in acute sarcoidosis. In chronic sarcoidosis they develop gradually and get worse."
+   }
+  },
+  {
+   "h": "When treatment is needed",
+   "section": "Management",
+   "bridge": "Many people need no treatment as their sarcoidosis often goes away on its own. When treatment is recommended, steroid tablets are usually used.",
+   "pts": [
+    { "row": 23 },
+    { "row": 24, "kind": "wrong" },
+    { "row": 26, "short": "Many do not need treatment as it often clears, usually in a few months/years. Doctors monitor for change, e.g. regular X-rays, breathing and blood tests." },
+    { "row": 27, "short": "If treatment is recommended, steroid tablets are usual. They relieve symptoms and protect affected organs by reducing inflammation and preventing scarring." },
+    { "row": 32, "short": "If steroids fall short or side effects worry, other drugs may be used. An immunosuppressant may be advised and may help symptoms by dampening immune activity." }
+   ],
+   "more": [
+    { "row": 25, "short": "If sarcoidosis is resolving without treatment, lifestyle changes and OTC painkillers (e.g. paracetamol/ibuprofen) are often enough to control flare-up pain." }
+   ]
+  },
+  {
+   "h": "What to watch during treatment",
+   "section": "Management",
+   "bridge": "When steroid tablets are used, doctors monitor how well treatment works. Side effects can depend on the dose and how long the medicine is used.",
+   "pts": [
+    { "row": 28, "short": "High-dose steroid tablets can cause weight gain or mood swings and long-term use can weaken bones (osteoporosis). In sarcoidosis, use them only when necessary." },
+    { "row": 29, "short": "When steroid tablets are advised in sarcoidosis, a brief high dose may precede low dose for months/years. Monitor how well treatment works during this time." },
+    { "row": 30, "short": "In some cases, calcium or vitamin D can help cut osteoporosis risk with long-term steroids for sarcoidosis. Take supplements only if a doctor advises them." },
+    { "row": 31 }
+   ]
+  }
+ ],
+ "remember": [
+  "Sarcoidosis causes small patches of swollen tissue called granulomas in organs.",
+  "The lungs, skin and lymph nodes are the organs most often affected.",
+  "Many people need no treatment as the condition often goes away on its own, usually within a few months or years."
+ ],
+ "remember_rows": [[2], [11], [24]],
+ "predict": {
+  "q": "What develops in the organs in sarcoidosis?",
+  "opts": ["Small patches of swollen tissue called granulomas", "Weakened bone from long-term steroid use", "Stones in the kidney"],
+  "a": 0,
+  "step": 0,
+  "why": "Granulomas are small patches of swollen tissue that develop in the organs in sarcoidosis.",
+  "rows": [2, 28, 31]
+ },
+ "explain": {
+  "q": "How do steroid tablets help when treatment is recommended for sarcoidosis?",
+  "check": ["Reduce inflammation and prevent scarring", "Relieve symptoms and help prevent damage to affected organs"],
+  "rows": [27]
+ },
+ "gaps": [
+  { "t": "Granuloma histology and how to exclude other causes of granulomas" },
+  { "t": "Specific named skin, eye, cardiac, musculoskeletal and neurological manifestations and syndromes" },
+  { "t": "Characteristic chest imaging findings and stages, lung function patterns, and interpretation of calcium and serum ACE" },
+  { "t": "Distinguishing sarcoidosis from tuberculosis, lymphoma and other multisystem diseases" },
+  { "t": "When to start treatment, detailed steroid or immunosuppressant regimens, and long-term complication surveillance" }
+ ],
+ "moves": [
+  { "move": "illness script", "step": 2 },
+  { "move": "tell apart", "step": 4 },
+  { "move": "mechanism first", "step": 5 }
+ ]
+}
