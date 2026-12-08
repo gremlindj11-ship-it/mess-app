@@ -1,0 +1,40 @@
+# Step 1 of claude/actions-local-model-brief.md: how fast can an open (Apache 2.0) model run on a free public runner?
+# Measures prompt and output tokens a second (llama-bench) and peak RAM. No keys, no secrets, nothing saved but the log.
+name: model-speed
+on:
+  push:
+    branches: [model/speed]
+permissions:
+  contents: read
+jobs:
+  speed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        model:
+          - ggml-org/gemma-4-e4b-it-GGUF
+          - Qwen/Qwen3-8B-GGUF
+          - ggml-org/Qwen3-8B-GGUF
+    steps:
+      - name: Machine
+        run: nproc; free -g; df -h / | tail -1
+      - name: llama.cpp (official release build)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download -R ggml-org/llama.cpp --pattern '*bin-ubuntu-x64.*' -D lc
+          ls lc; cd lc; for f in *; do case "$f" in *.zip) unzip -q "$f";; *.tar.gz) tar xzf "$f";; esac; done
+          find . -name llama-bench -type f | head -1 > ../bench.path; cat ../bench.path
+      - name: Model file (Q4_K_M from the official page)
+        run: |
+          F=$(curl -sfL "https://huggingface.co/api/models/${{ matrix.model }}" | python3 -c "import json,sys; s=[x['rfilename'] for x in json.load(sys.stdin)['siblings'] if x['rfilename'].endswith('.gguf')]; q=[x for x in s if 'Q4_K_M' in x] or [x for x in s if 'Q4' in x]; print(q[0] if q else '')")
+          echo "file: $F"; [ -n "$F" ] || exit 1
+          curl -sfL -o model.gguf "https://huggingface.co/${{ matrix.model }}/resolve/main/$F"
+          ls -lh model.gguf; sha256sum model.gguf
+      - name: Speed (prompt 1500 tokens, answer 64 tokens)
+        run: |
+          B=$(cat bench.path); chmod +x "$B"; export LD_LIBRARY_PATH="$(dirname "$B"):$LD_LIBRARY_PATH"
+          /usr/bin/time -v "$B" -m model.gguf -p 1500 -n 64 -t $(nproc) -r 2 -o md 2>time.txt
+          grep -E "Maximum resident|Elapsed" time.txt
