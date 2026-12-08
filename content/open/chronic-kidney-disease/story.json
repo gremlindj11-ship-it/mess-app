@@ -1,0 +1,124 @@
+{
+ "topic": "Chronic kidney disease",
+ "shape": "presentation",
+ "writer": "gpt",
+ "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
+ "covers": "It covers causes, detection, effects beyond the kidneys, treatment and monitoring.",
+ "not_covered": "The gaps list specific diagnostic criteria, treatment selection and referral decisions outside the agreed statements.",
+ "idea": "Chronic kidney disease is a long-term condition in which the kidneys do not work as well as they should, and early disease usually causes no symptoms. Blood and urine tests can help diagnose it, and treatment is guided by severity.",
+ "idea_rows": [2, 3, 5, 17],
+ "steps": [
+  {
+   "h": "What chronic kidney disease means",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 }
+   ],
+   "table": {
+    "cap": "Chronic kidney disease of unknown cause (CKDu)",
+    "head": ["Aspect", "What the source describes"],
+    "rows": [
+     ["Cause", "The precise causes are still debated."],
+     ["Course", "Associated with progressive loss of kidney function without initial symptoms until end-stage kidney failure, and ultimately death."],
+     ["Public health", "A worldwide hidden threat. Silent progression to end-stage kidney disease is often fatal where few patients can afford kidney replacement therapy."]
+    ],
+    "claims": [19]
+   }
+  },
+  {
+   "h": "What can damage the kidneys",
+   "section": "Pathophysiology",
+   "bridge": "Conditions such as high blood pressure and diabetes can damage the kidneys through different mechanisms.",
+   "pts": [
+    { "row": 6 },
+    { "row": 7 },
+    { "row": 8 },
+    { "row": 11 },
+    { "row": 12 },
+    { "row": 13 }
+   ],
+   "more": [ { "row": 9 }, { "row": 10 } ]
+  },
+  {
+   "h": "How it is found",
+   "section": "Investigations",
+   "bridge": "A blood or urine test for another reason can reveal a possible kidney problem before symptoms appear.",
+   "pts": [
+    { "row": 3 },
+    { "row": 4, "short": "More advanced CKD can cause fatigue, ankle/foot/hand swelling, dyspnoea, nausea or haematuria. See a GP for persistent/worrying symptoms thought kidney-related." },
+    { "row": 5 }
+   ]
+  },
+  {
+   "h": "What else kidney disease affects",
+   "section": "Complications",
+   "bridge": "Chronic kidney disease carries a high risk of heart problems and can contribute to anaemia.",
+   "pts": [
+    { "row": 14 },
+    { "row": 15 },
+    { "row": 21, "short": "In CKD, inappropriately low erythropoietin synthesis by failing kidneys, uraemic toxin build-up, iron deficiency and inflammation all contribute to anaemia." }
+   ],
+   "table": {
+    "cap": "CKD-mineral bone disorder is a systemic disorder caused by CKD. It can involve one or a combination of these abnormalities.",
+    "head": ["Area", "Possible changes"],
+    "rows": [
+     ["Mineral metabolism", "Abnormalities of calcium, phosphate, parathyroid hormone or vitamin D metabolism"],
+     ["Bone", "Abnormalities of turnover, mineralisation, volume, linear growth or strength"],
+     ["Blood vessels and other soft tissues", "Calcification"]
+    ],
+    "claims": [16]
+   }
+  },
+  {
+   "h": "How care changes with severity",
+   "section": "Management",
+   "bridge": "Most people can control chronic kidney disease with medicine and regular check-ups.",
+   "pts": [
+    { "row": 18 }
+   ],
+   "table": {
+    "cap": "Chronic kidney disease has no cure, and treatment depends on severity.",
+    "head": ["Part of care", "What it can involve"],
+    "rows": [
+     ["Treatment aims", "Relieve symptoms and prevent worsening"],
+     ["Staying healthy", "Lifestyle changes"],
+     ["Medicines", "Medicines for associated problems such as high blood pressure and high cholesterol, and medicines that prolong kidney function"],
+     ["Advanced disease", "Dialysis or a kidney transplant may be needed. Dialysis replicates some kidney functions."],
+     ["Monitoring", "Regular check-ups to monitor the condition"]
+    ],
+    "claims": [17]
+   }
+  }
+ ],
+ "remember": [
+  "Early kidney disease usually causes no symptoms. It may be diagnosed after blood or urine tests for another reason.",
+  "Chronic kidney disease brings a high risk of coronary artery disease, heart failure, arrhythmias and sudden cardiac death.",
+  "Most people can control chronic kidney disease with medicines and regular check-ups."
+ ],
+ "remember_rows": [[3], [14], [18]],
+ "predict": {
+  "q": "Which pattern is usual in early kidney disease?",
+  "opts": ["No symptoms", "Shortness of breath and swollen ankles"],
+  "a": 0,
+  "step": 2,
+  "why": "Early kidney disease usually has no symptoms. Breathlessness and swollen ankles can occur in more advanced disease.",
+  "rows": [3, 4]
+ },
+ "explain": {
+  "q": "How can high blood pressure and diabetes contribute to chronic kidney disease?",
+  "check": ["High blood pressure strains small kidney blood vessels over time", "Too much glucose in the blood can damage the kidneys' tiny filters"],
+  "rows": [6, 7]
+ },
+ "gaps": [
+  { "t": "Duration criteria, specific blood and urine tests, severity staging and how to assess progression" },
+  { "t": "Imaging, examination findings and how to distinguish chronic kidney disease from acute kidney injury or other causes of swelling and fatigue" },
+  { "t": "Screening and referral criteria and how to recognise or prevent acute deterioration" },
+  { "t": "Choice, timing and monitoring of specific therapies, kidney replacement and supportive care" },
+  { "t": "Management in pregnancy, childhood and other groups who need individual assessment" }
+ ],
+ "moves": [
+  { "move": "cause first", "step": 2 },
+  { "move": "illness script", "step": 3 },
+  { "move": "mechanism first", "step": 4 }
+ ]
+}
