@@ -24,7 +24,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download -R ggml-org/llama.cpp --pattern '*bin-ubuntu-x64.*' -D lc
+          gh release view -R ggml-org/llama.cpp --json assets -q '.assets[].name' | grep -i ubuntu
+          A=$(gh release view -R ggml-org/llama.cpp --json assets -q '.assets[].name' | grep -i ubuntu | grep -i -E 'x64|x86_64|amd64' | grep -v -i -E 'vulkan|rocm|cuda|sycl|openvino|kleidi|s390|arm' | head -1)
+          echo "asset: $A"; gh release download -R ggml-org/llama.cpp --pattern "$A" -D lc
           ls lc; cd lc; for f in *; do case "$f" in *.zip) unzip -q "$f";; *.tar.gz) tar xzf "$f";; esac; done
           find . -name llama-bench -type f | head -1 > ../bench.path; cat ../bench.path
       - name: Model file (Q4_K_M from the official page)
