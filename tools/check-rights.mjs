@@ -4,6 +4,7 @@
 //              an owner's answer (for example, their statements have been taken down). Never to let new ones in.
 // What it checks:
 //  1. The register itself is complete: every entry has a licence, a use, an answer on AI, a date and its proof.
+//     An entry under licence written-permission needs a permission field: who said yes, when, and the terms.
 //  2. Old-process claims (content/**/claims.csv) and the app's statements (app/assets/evidence.js): every one maps
 //     to a register entry. From a frozen source, it must be one that existed at the freeze, word for word.
 //     Taking frozen statements down is allowed; adding or rewording is not.
@@ -13,7 +14,7 @@
 import { readFileSync, readdirSync, statSync, existsSync, writeFileSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
 import vm from 'node:vm';
-import { REGISTER, OPEN, sourceFor, byId, mayWrite, claimId, objs } from './rights.mjs';
+import { REGISTER, OPEN, sourceFor, byId, mayWrite, maySecond, maySave, claimId, objs } from './rights.mjs';
 
 const args = process.argv.slice(2), root = resolve(args.find(a => !a.startsWith('--')) || new URL('../', import.meta.url).pathname), FREEZE = args.includes('--freeze');
 const errs = [], warns = [], rel = (p) => relative(root, p);
@@ -24,17 +25,18 @@ const ids = new Set();
 for (const s of REGISTER.sources) {
   if (!s.id || ids.has(s.id)) errs.push(`register: id "${s.id}" is missing or used twice`); ids.add(s.id);
   for (const k of ['name', 'licence', 'licence_url', 'ai_input', 'use', 'checked', 'checked_how']) if (!s[k]) errs.push(`register: ${s.id} has no ${k}`);
-  if (!['write', 'link', 'frozen'].includes(s.use)) errs.push(`register: ${s.id} has use "${s.use}" (write, link or frozen)`);
+  if (!['write', 'second', 'link', 'frozen'].includes(s.use)) errs.push(`register: ${s.id} has use "${s.use}" (write, second, link or frozen)`);
   if (!['yes', 'no', 'ask', 'per-item'].includes(s.ai_input)) errs.push(`register: ${s.id} has ai_input "${s.ai_input}"`);
-  if (s.use === 'write') {
-    if (!mayWrite(s)) errs.push(`register: ${s.id} is marked write but a model may not read it (${s.ai_input})`);
-    if (s.licence !== 'per-item' && !OPEN.has(s.licence)) errs.push(`register: ${s.id} is marked write under "${s.licence}", which is not an open licence`);
-    if (!s.credit) errs.push(`register: ${s.id} is marked write but has no credit line`);
+  if (s.use === 'write' || s.use === 'second') {
+    if (!maySave(s)) errs.push(`register: ${s.id} is marked ${s.use} but a model may not read it (${s.ai_input})`);
+    if (s.licence === 'written-permission') { const p = s.permission || {}; if (!p.from || !/^\d{4}-\d{2}-\d{2}$/.test(p.date || '') || !p.terms) errs.push(`register: ${s.id} is marked ${s.use} on written permission but its permission field lacks who (from), when (date) or the terms`); }
+    else if (s.licence !== 'per-item' && !OPEN.has(s.licence)) errs.push(`register: ${s.id} is marked ${s.use} under "${s.licence}", which is not an open licence`);
+    if (!s.credit) errs.push(`register: ${s.id} is marked ${s.use} but has no credit line`);
     if (!/^https:\/\//.test(s.licence_url)) errs.push(`register: ${s.id} needs the page that proves its licence`);
   }
   const age = (Date.now() - Date.parse(s.checked)) / 864e5;
   if (!(age >= 0)) errs.push(`register: ${s.id} has a checked date that is not a date, or is in the future`);
-  else if (age > 92 && s.use === 'write') warns.push(`${s.id}: terms last read ${s.checked}. Read them again.`);
+  else if (age > 92 && (s.use === 'write' || s.use === 'second')) warns.push(`${s.id}: terms last read ${s.checked}. Read them again.`);
 }
 
 // 2. Old-process claims and the app's statements.
@@ -55,6 +57,7 @@ const judge = (c, id, at) => {
   if (!s) return errs.push(`${at}: source "${c.source || c.source_url}" is not in the rights register`);
   if (s.use === 'frozen') { if (!isFrozen(s, id)) errs.push(`${at}: a new or reworded statement from ${s.name}, which is frozen. Nothing is added or reworded until its owner says yes in writing.`); return; }
   if (s.use === 'link') return errs.push(`${at}: cites ${s.name}, which is link only`);
+  if (s.use === 'second') return errs.push(`${at}: cites ${s.name}, which is a second source only. A statement needs its own source that is marked write`);
   errs.push(`${at}: cites ${s.name} through the old process. Statements from open sources go in content/open/<topic>/statements.csv, with a saved source.`);
 };
 for (const c of claims) judge(c, claimId(c), c.at);
@@ -80,7 +83,7 @@ const srcDir = join(root, 'content', 'open-sources'), saved = new Map();
 for (const f of walk(srcDir, n => n.endsWith('.json'))) { let j; try { j = JSON.parse(readFileSync(f, 'utf8')); } catch (e) { errs.push(`${rel(f)}: not readable`); continue; }
   const s = byId(j.register), at = rel(f);
   if (!s) errs.push(`${at}: register entry "${j.register}" does not exist`);
-  else { if (!mayWrite(s)) errs.push(`${at}: saved from ${s.name}, which a model may not read`);
+  else { if (!maySave(s)) errs.push(`${at}: saved from ${s.name}, which a model may not read`);
     if (sourceFor({ url: j.url }) !== s) errs.push(`${at}: its address ${j.url} does not belong to ${s.name}`); }
   if (!OPEN.has(j.licence)) errs.push(`${at}: licence "${j.licence}" is not an open licence`);
   for (const k of ['id', 'url', 'title', 'fetched', 'licence_evidence', 'credit', 'sha256']) if (!j[k]) errs.push(`${at}: no ${k}`);
@@ -89,7 +92,7 @@ let open = 0;
 for (const f of walk(join(root, 'content', 'open'), n => /^statements\.csv$/i.test(n)).sort()) objs(readFileSync(f, 'utf8')).forEach((c, i) => { open++; const at = `${rel(f)} row ${i + 2}`, j = saved.get(c.source_id);
   if (!c.source_id) return errs.push(`${at}: no source_id`);
   if (!j) return errs.push(`${at}: source_id "${c.source_id}" has no saved copy in content/open-sources/`);
-  const s = byId(j.register); if (!mayWrite(s)) errs.push(`${at}: cites ${s ? s.name : j.register}, which the register does not allow`); });
+  const s = byId(j.register); if (maySecond(s)) errs.push(`${at}: cites ${s.name}, which is a second source only. A statement needs its own source that is marked write`); else if (!mayWrite(s)) errs.push(`${at}: cites ${s ? s.name : j.register}, which the register does not allow`); });
 
 // 4. In practice source links.
 const tp = join(root, 'app', 'assets', 'topics.js'); let links = 0;
@@ -97,7 +100,7 @@ if (existsSync(tp)) { const P = new Function(readFileSync(tp, 'utf8') + '; retur
   for (const p of P.values()) if (p.url) { links++; if (!sourceFor({ url: p.url })) errs.push(`app/assets/topics.js: In practice item "${p.name}" links to a site that is not in the rights register: ${p.url}`); } }
 
 const n = (u) => REGISTER.sources.filter(s => s.use === u).length;
-console.log(`Rights register: ${REGISTER.sources.length} sources (${n('write')} a model may read, ${n('link')} link only, ${n('frozen')} frozen). ${claims.length} old-process claims in ${claimFiles.length} files, ${open} open-source statements, ${saved.size} saved sources, ${links} In practice links.`);
+console.log(`Rights register: ${REGISTER.sources.length} sources (${n('write')} a model may read, ${n('second')} second source only, ${n('link')} link only, ${n('frozen')} frozen). ${claims.length} old-process claims in ${claimFiles.length} files, ${open} open-source statements, ${saved.size} saved sources, ${links} In practice links.`);
 warns.forEach(w => console.log('  to look at: ' + w));
 if (errs.length) { console.log(`✗ ${errs.length} problem${errs.length === 1 ? '' : 's'}:`); errs.slice(0, 40).forEach(e => console.log('  ' + e)); if (errs.length > 40) console.log(`  … and ${errs.length - 40} more`); process.exit(1); }
 console.log('✓ Every statement cites a source the register allows.');
