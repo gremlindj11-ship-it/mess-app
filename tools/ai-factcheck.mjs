@@ -73,7 +73,7 @@ async function models() {
   // when Groq is out or slow. Biggest Qwen instruct models first; coder and vision models are left out.
   if (NV) { const r = await fetch(API + '/models', { headers: H, signal: AbortSignal.timeout(30000) }); if (!r.ok) throw new Error('could not list models: HTTP ' + r.status); const every = ((await r.json()).data || []).map(m => m.id), ids = every.filter(i => /^qwen\//i.test(i) && !/coder|vl|vision|embed|guard|reward/i.test(i));
     const size = (i) => Number((i.match(/(\d+)b/i) || [])[1]) || 0; const out = ids.sort((a, b) => size(b) - size(a));
-    if (!out.length) throw new Error('no Qwen model found on NVIDIA among ' + every.length + ' models (' + every.filter(i => /qwen/i.test(i)).join(', ') + '). Use --model with its exact id.'); return out; }
+    if (!out.length) throw new Error('no Qwen model found on NVIDIA among ' + every.length + ' models (' + every.join(', ') + '). Use --model with its exact id.'); return out; }
   if (AZ) return ['deepseek']; // the deployment name Sofia gives it
   if (MISTRAL) return ['mistral-medium-latest', 'mistral-large-latest', 'mistral-small-latest']; // free tier: 1 request a second, tokens by the month
   if (GROQ) { const r = await fetch(API + '/models', { headers: H }); if (!r.ok) throw new Error('could not list models: HTTP ' + r.status); const ids = ((await r.json()).data || []).map(m => m.id);
