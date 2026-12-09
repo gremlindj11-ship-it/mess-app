@@ -1,0 +1,175 @@
+{
+  "topic": "Sepsis",
+  "writer": "gpt",
+  "written": "2026-12-09",
+  "questions": [
+    {
+      "id": "sepsis-meaning",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "What sepsis means",
+      "stem": "A patient is being taught what sepsis means.",
+      "task": "Which description is stated?",
+      "options": [
+        {"t": "Life-threatening organ dysfunction from a dysregulated host response to infection", "role": "key", "rows": [3]},
+        {"t": "An immune system overreaction to infection thought to damage organs", "role": "elsewhere", "rows": [16], "why": "The statement describes what the immune system is thought to do; it does not give the definition."},
+        {"t": "A condition that may progress without treatment to septic shock within hours", "role": "elsewhere", "rows": [5], "why": "The statement gives this as the time course and possible progression, not the meaning of sepsis."}
+      ],
+      "idea": "Sepsis means life-threatening organ dysfunction resulting from a dysregulated host response to infection."
+    },
+    {
+      "id": "sepsis-hospital-monitoring",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "Hospital care",
+      "stem": "A person with sepsis is receiving hospital care.",
+      "task": "What may sometimes be needed?",
+      "options": [
+        {"t": "Close monitoring in a specialist unit", "role": "key", "rows": [12]},
+        {"t": "Physiotherapy and counselling for post-sepsis syndrome", "role": "elsewhere", "rows": [15], "why": "Those may be included in post-sepsis syndrome treatment; row 12 says specialist-unit monitoring is sometimes needed during hospital treatment."},
+        {"t": "Recovery lasting weeks or months", "role": "elsewhere", "rows": [13], "why": "Weeks or months describes possible recovery from sepsis, not hospital monitoring."}
+      ],
+      "idea": "Close monitoring in a specialist unit is sometimes needed during hospital treatment for sepsis."
+    },
+    {
+      "id": "sepsis-time-course",
+      "kind": "threshold",
+      "answer_first": true,
+      "story_step": "What sepsis means",
+      "stem": "A student compares the onset of sepsis with recovery from it.",
+      "task": "Which time course describes typical development?",
+      "options": [
+        {"t": "Within a few hours", "role": "key", "rows": [5]},
+        {"t": "Over several weeks", "role": "elsewhere", "rows": [13], "why": "Weeks or months is a possible recovery time, not the typical time for sepsis to develop."},
+        {"t": "Over several months", "role": "do not", "rows": [5], "why": "The statement says sepsis typically develops within a few hours."}
+      ],
+      "idea": "Sepsis typically develops within a few hours and, without treatment, can progress to potentially fatal septic shock."
+    },
+    {
+      "id": "sepsis-missing-signs",
+      "kind": "safety",
+      "answer_first": true,
+      "story_step": "When signs are missing",
+      "stem": "A child is unwell and a caregiver suspects something seriously wrong, although not every listed feature is present.",
+      "task": "What action does the statement advise?",
+      "options": [
+        {"t": "Get immediate medical help", "role": "key", "rows": [8]},
+        {"t": "Wait until every listed symptom appears", "role": "do not", "rows": [8], "why": "The statement says some listed symptoms may be absent and advises immediate help when seriously concerned."},
+        {"t": "Wait until recovery takes weeks or months", "role": "do not", "rows": [13], "why": "Weeks or months describes possible recovery; it is not advice for someone who is currently unwell."}
+      ],
+      "idea": "A child or adult may lack some listed symptoms; seek immediate medical help if unwell and something seems seriously wrong."
+    },
+    {
+      "id": "sepsis-recognition",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Who may be harder to recognise",
+      "stem": "A person with difficulty communicating is being assessed for possible sepsis.",
+      "task": "What does the statement say about recognising signs?",
+      "options": [
+        {"t": "Signs can be harder to recognise", "role": "key", "rows": [9]},
+        {"t": "Signs are easier to recognise in this group", "role": "do not", "rows": [9], "why": "The statement says signs can be harder to recognise in people with difficulty communicating."},
+        {"t": "Only recovery from sepsis can be difficult to recognise", "role": "do not", "rows": [9], "why": "Row 9 concerns recognising signs of sepsis, not recognising recovery."}
+      ],
+      "idea": "Signs can be harder to recognise in babies, young children and people with dementia, learning disabilities or difficulty communicating."
+    },
+    {
+      "id": "sepsis-immediate-help",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "Get help",
+      "stem": "An adult suspects they may have sepsis.",
+      "task": "What does the statement say they need?",
+      "options": [
+        {"t": "Medical help straight away", "role": "key", "rows": [10]},
+        {"t": "Routine medical help at a later date", "role": "do not", "rows": [10], "why": "The statement says anyone suspecting sepsis needs medical help straight away."},
+        {"t": "Specialist-unit monitoring before seeking help", "role": "elsewhere", "rows": [12], "why": "Specialist-unit monitoring is sometimes part of hospital care; the suspected-sepsis statement says to get help straight away."}
+      ],
+      "idea": "Anyone suspecting sepsis in themselves or their child needs medical help straight away."
+    },
+    {
+      "id": "sepsis-transport",
+      "kind": "safety",
+      "answer_first": true,
+      "story_step": "Get help",
+      "stem": "A person with suspected sepsis is going to A&E.",
+      "task": "Which transport advice is stated?",
+      "options": [
+        {"t": "Someone else drives, or call 999; bring medicines", "role": "key", "rows": [11]},
+        {"t": "Ask a specialist unit to arrange transport", "role": "elsewhere", "rows": [12], "why": "Specialist-unit monitoring is sometimes needed; the transport statement advises asking someone to drive or calling 999."},
+        {"t": "Drive yourself and leave medicines at home", "role": "do not", "rows": [11], "why": "The statement advises against driving yourself and says to bring medicines."}
+      ],
+      "idea": "The NHS emergency advice says not to drive to A&E; ask someone to drive or call 999, and bring medicines."
+    },
+    {
+      "id": "sepsis-antibiotics",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "Hospital care",
+      "stem": "Hospital care begins before the cause is known.",
+      "task": "How may the antibiotic treatment change?",
+      "options": [
+        {"t": "It may start general, then be narrowed after the cause is confirmed", "role": "key", "rows": [12]},
+        {"t": "It starts specific, then becomes general after confirmation", "role": "do not", "rows": [12], "why": "The statement describes the reverse sequence: antibiotics may initially be general and later narrowed."},
+        {"t": "It is listed only as treatment for post-sepsis syndrome", "role": "do not", "rows": [12, 15], "why": "Antibiotics are listed as hospital sepsis treatment; post-sepsis syndrome treatment may include physiotherapy and counselling."}
+      ],
+      "idea": "Hospital treatment may begin with general antibiotics and later narrow them once the cause is confirmed."
+    },
+    {
+      "id": "sepsis-post-syndrome-care",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "Recovery and wider impact",
+      "stem": "A person has post-sepsis syndrome.",
+      "task": "What does treatment address?",
+      "options": [
+        {"t": "Treatment addresses the symptoms", "role": "key", "rows": [15]},
+        {"t": "Treatment confirms the infection cause", "role": "elsewhere", "rows": [12], "why": "Row 12 describes confirming the infection cause to narrow antibiotics; row 15 says post-sepsis treatment addresses symptoms."},
+        {"t": "Treatment sets the recovery duration", "role": "elsewhere", "rows": [13], "why": "Row 13 describes possible recovery time; row 15 says treatment addresses post-sepsis syndrome symptoms."}
+      ],
+      "idea": "Post-sepsis syndrome treatment addresses symptoms and may include physiotherapy, counselling and other support."
+    },
+    {
+      "id": "sepsis-source-control",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "Hospital care",
+      "stem": "Sepsis results from an intra-abdominal or soft-tissue infection.",
+      "task": "Which statement about source control applies?",
+      "options": [
+        {"t": "It is essential and may include debridement or drainage", "role": "key", "rows": [20]},
+        {"t": "It means intravenous fluids for rehydration", "role": "elsewhere", "rows": [12], "why": "Row 12 lists fluids as hospital treatment; row 20 gives debridement or abscess drainage as source-control measures."},
+        {"t": "It is not relevant to these infection sources", "role": "do not", "rows": [20], "why": "The statement says source control is essential for sepsis from certain infections, including these."}
+      ],
+      "idea": "For sepsis from certain infections, including intra-abdominal or soft-tissue infections, source control is essential."
+    },
+    {
+      "id": "sepsis-recovery",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Recovery and wider impact",
+      "stem": "A person is recovering from sepsis.",
+      "task": "How long can recovery take?",
+      "options": [
+        {"t": "Weeks or months", "role": "key", "rows": [13]},
+        {"t": "Within a few hours", "role": "elsewhere", "rows": [5], "why": "A few hours describes typical sepsis development, not recovery."},
+        {"t": "Only the time needed to confirm the infection", "role": "do not", "rows": [13], "why": "The statement says recovery can take weeks or months because sepsis is a serious illness."}
+      ],
+      "idea": "Recovery from sepsis can take weeks or months because sepsis is a serious illness."
+    },
+    {
+      "id": "sepsis-global-estimate",
+      "kind": "threshold",
+      "answer_first": true,
+      "story_step": "Recovery and wider impact",
+      "stem": "A 2017 global analysis estimated the worldwide burden of sepsis.",
+      "task": "How many cases did it estimate?",
+      "options": [
+        {"t": "48.9 million cases", "role": "key", "rows": [21]},
+        {"t": "11.0 million cases", "role": "elsewhere", "rows": [21], "why": "The statement gives 11.0 million as sepsis-related deaths, not cases."},
+        {"t": "48.9 million deaths", "role": "elsewhere", "rows": [21], "why": "The statement gives 48.9 million as cases and 11.0 million as sepsis-related deaths."}
+      ],
+      "idea": "The analysis estimated 48.9 million sepsis cases and 11.0 million sepsis-related deaths worldwide in 2017."
+    }
+  ]
+}

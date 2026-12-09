@@ -16,3 +16,5 @@ GPT wrote these statements and therefore cannot be a checker for them. They awai
 ## Coverage gaps
 
 Diagnostic thresholds are uncovered. Acute complications are only represented by insulin-related hypoglycaemia. Weight management, medication options and adverse effects, and regional data are partially covered.
+
+2026-12-09: GPT (Copilot) wrote the story plan, story, questions and cards from the statement rows; GPT cannot check them.

@@ -1,0 +1,86 @@
+{
+  "topic": "Diabetic ketoacidosis",
+  "shape": "mechanism",
+  "writer": "gpt",
+  "written": "2026-12-09",
+  "from": "the topic's statements.csv",
+  "covers": "What diabetic ketoacidosis is, how it develops, who may develop it, checking, urgent treatment, recovery and prevention.",
+  "not_covered": "Insulin dose adjustment and illness management beyond continuing insulin are not covered. The symptom and timing row, numeric ketone bands and emergency thresholds, and hyperosmolar hyperglycaemic state criteria are held in the number check.",
+  "idea": "Diabetic ketoacidosis occurs when insulin deficiency causes harmful ketones to accumulate in the blood of someone with diabetes; it can be life-threatening and needs urgent hospital treatment.",
+  "idea_rows": [2],
+  "steps": [
+    {
+      "h": "What diabetic ketoacidosis is and how it develops",
+      "section": "Pathophysiology",
+      "pts": [
+        {"row": 2, "short": "Insulin deficiency causes harmful blood ketones; diabetic ketoacidosis can be life-threatening and needs urgent hospital treatment."},
+        {"row": 16, "short": "Insulin deficiency with raised counter-regulatory hormones drives glucose production, reduced glucose use and ketone production."},
+        {"row": 17},
+        {"row": 18}
+      ]
+    },
+    {
+      "h": "Who may develop it and possible triggers",
+      "section": "Presentation",
+      "bridge": "The metabolic changes can occur in the stated diabetes contexts; the rows also list possible triggers.",
+      "pts": [
+        {"row": 4, "short": "Usually type 1, but can also occur in insulin-requiring type 2 diabetes or at undiagnosed type 1 presentation, especially in children."},
+        {"row": 13},
+        {"row": 21}
+      ]
+    },
+    {
+      "h": "Checking glucose and ketones",
+      "section": "Investigations",
+      "bridge": "The next statement gives a checking sequence, with a guide to interpreting ketone bands.",
+      "pts": [
+        {"row": 5},
+        {"row": 7}
+      ],
+      "flow": {
+        "cap": "Checking for ketones",
+        "claims": [5],
+        "steps": [
+          {"t": "Check glucose."},
+          {"t": "If it is high, test for ketones if possible."}
+        ]
+      }
+    },
+    {
+      "h": "Urgent help and hospital treatment",
+      "section": "Management",
+      "bridge": "The checking guidance is followed by transport and urgent hospital care statements.",
+      "pts": [
+        {"row": 9},
+        {"row": 11, "short": "Needs urgent admission, IV insulin, fluids and nutrients, and complication monitoring because it can sometimes affect brain, heart or lungs."},
+        {"row": 20}
+      ]
+    },
+    {
+      "h": "Recovery after hospital treatment",
+      "section": "Management",
+      "bridge": "After hospital treatment, the statement describes when people can go home.",
+      "pts": [
+        {"row": 12}
+      ]
+    }
+  ],
+  "remember": [
+    "Diabetic ketoacidosis needs urgent hospital treatment.",
+    "A person with diabetes and symptoms of ketoacidosis should check glucose and, if it is high, test for ketones if possible.",
+    "People with diabetic ketoacidosis can go home when ketones are at a safe level and they can eat and drink normally."
+  ],
+  "gaps": [
+    {"t": "How to adjust insulin doses or manage illness beyond continuing insulin"},
+    {"t": "The possible symptoms and usual timing of diabetic ketoacidosis (row 3 is held in the number check)"},
+    {"t": "Numeric ketone bands and emergency thresholds (rows 6, 8 and 10 are held in the number check)"},
+    {"t": "The biochemical criteria for hyperosmolar hyperglycaemic state (row 19 is held in the number check)"},
+    {"t": "The childhood biochemical triad (row 15 is not agreed by two checkers)"},
+    {"t": "Insulin-use advice when not eating (row 14 is not agreed by two checkers)"},
+    {"t": "How the listed triggers contribute to diabetic ketoacidosis"}
+  ],
+  "moves": [
+    {"move": "cause first", "step": 1},
+    {"move": "sequence", "step": 3}
+  ]
+}

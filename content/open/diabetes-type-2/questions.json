@@ -1,0 +1,273 @@
+{
+  "topic": "Type 2 diabetes",
+  "writer": "gpt",
+  "written": "2026-12-09",
+  "questions": [
+    {
+      "id": "t2d-glucose",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "How insulin relates to blood glucose",
+      "stem": "A person asks why blood glucose rises too high in type 2 diabetes.",
+      "task": "Which explanation matches the statement?",
+      "options": [
+        {"t": "Insulin does not work properly or there is too little of it", "role": "key", "rows": [2]},
+        {"t": "Insulin causes blood glucose to fall too low", "role": "elsewhere", "rows": [22], "why": "Row 22 describes hypoglycaemia from too much insulin; row 2 explains why glucose rises too high in type 2 diabetes."},
+        {"t": "Glucose rises only because the pancreas stops making insulin", "role": "do not", "rows": [2, 4], "why": "The statements describe insulin not working properly or there being too little of it, and both impaired secretion and an inadequate response."}
+      ],
+      "idea": "In type 2 diabetes, blood glucose rises too high because insulin does not work properly or there is too little of it."
+    },
+    {
+      "id": "t2d-population",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Risk, diagnosis and prediabetes",
+      "stem": "A learner reviews who may have type 2 diabetes.",
+      "task": "Which statement matches the row?",
+      "options": [
+        {"t": "It occurs in adults and sometimes in children", "role": "key", "rows": [3]},
+        {"t": "It occurs in adults but cannot occur in children", "role": "do not", "rows": [3], "why": "The statement says it occurs in adults and sometimes in children."},
+        {"t": "It occurs in children but does not occur in adults", "role": "do not", "rows": [3], "why": "The statement says it occurs in adults and sometimes in children."}
+      ],
+      "idea": "Type 2 diabetes occurs in adults and sometimes in children."
+    },
+    {
+      "id": "t2d-mechanism",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "How insulin relates to blood glucose",
+      "stem": "A learner reviews the mechanisms listed for type 2 diabetes.",
+      "task": "Which two problems does the statement say it results from?",
+      "options": [
+        {"t": "Both impaired insulin secretion by pancreatic beta cells and an inadequate response to insulin by insulin-sensitive tissues", "role": "key", "rows": [4]},
+        {"t": "Impaired insulin secretion by pancreatic beta cells, with an adequate response by insulin-sensitive tissues", "role": "do not", "rows": [4], "why": "The row names both impaired secretion and an inadequate response to insulin."},
+        {"t": "An adequate insulin secretion by pancreatic beta cells, with an inadequate response by insulin-sensitive tissues", "role": "do not", "rows": [4], "why": "The row names both impaired secretion and an inadequate response to insulin."}
+      ],
+      "idea": "Type 2 diabetes results from both impaired insulin secretion by pancreatic beta cells and an inadequate response to insulin by insulin-sensitive tissues."
+    },
+    {
+      "id": "t2d-pathogenesis",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "How insulin relates to blood glucose",
+      "stem": "A person asks how well the pathogenesis of type 2 diabetes is understood.",
+      "task": "Which statement matches the row?",
+      "options": [
+        {"t": "It remains incompletely understood; insulin resistance and beta-cell dysfunction play central roles", "role": "key", "rows": [5]},
+        {"t": "The pathogenesis is fully understood, and insulin resistance and beta-cell dysfunction do not play central roles", "role": "do not", "rows": [5], "why": "The statement says it remains incompletely understood and names both insulin resistance and beta-cell dysfunction as central."},
+        {"t": "It remains incompletely understood, but insulin resistance and beta-cell dysfunction do not play central roles", "role": "do not", "rows": [5], "why": "The statement names insulin resistance and beta-cell dysfunction as playing central roles."}
+      ],
+      "idea": "The pathogenesis of type 2 diabetes remains incompletely understood; insulin resistance and beta-cell dysfunction play central roles."
+    },
+    {
+      "id": "t2d-common-symptoms",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Possible symptoms and their pattern",
+      "stem": "A person asks which symptoms are most common in adults and children with type 2 diabetes.",
+      "task": "Which list does the statement give?",
+      "options": [
+        {"t": "Marked tiredness, increased urination, persistent thirst and unintentional weight loss", "role": "key", "rows": [6]},
+        {"t": "Blurred vision, slow-healing wounds, genital itching or recurring thrush", "role": "elsewhere", "rows": [6], "why": "Those are other possible symptoms; the question asks for the most common symptoms listed."},
+        {"t": "Symptoms may develop gradually, and some people do not develop symptoms", "role": "elsewhere", "rows": [7], "why": "That is the stated symptom pattern; the question asks which symptoms are most common."}
+      ],
+      "idea": "The most common possible symptoms are marked tiredness, increased urination, persistent thirst and unintentional weight loss."
+    },
+    {
+      "id": "t2d-symptom-onset",
+      "kind": "threshold",
+      "answer_first": true,
+      "story_step": "Possible symptoms and their pattern",
+      "stem": "A person asks how type 2 diabetes symptoms may develop.",
+      "task": "Which pattern does the statement describe?",
+      "options": [
+        {"t": "Symptoms may develop gradually, and some people do not develop symptoms", "role": "key", "rows": [7]},
+        {"t": "Symptoms develop rapidly rather than gradually", "role": "do not", "rows": [7], "why": "The statement says symptoms may develop gradually and some people do not develop symptoms."},
+        {"t": "Marked tiredness, increased urination, persistent thirst and unintentional weight loss are most common", "role": "elsewhere", "rows": [6], "why": "That row describes symptoms; this question asks how they may develop."}
+      ],
+      "idea": "People with type 2 diabetes may develop symptoms gradually, and some do not develop symptoms."
+    },
+    {
+      "id": "t2d-children",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Risk, diagnosis and prediabetes",
+      "stem": "A learner asks how common type 2 diabetes is in children compared with adults.",
+      "task": "Which statement matches the row?",
+      "options": [
+        {"t": "It is less common in children", "role": "key", "rows": [10]},
+        {"t": "It is more common in children", "role": "do not", "rows": [10], "why": "The statement says type 2 diabetes is less common in children."},
+        {"t": "It is equally common in children and adults", "role": "do not", "rows": [10], "why": "The statement says it is less common in children."}
+      ],
+      "idea": "Type 2 diabetes is less common in children, but ethnic background, weight, physical activity and family history can also raise their risk."
+    },
+    {
+      "id": "t2d-child-risk",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Risk, diagnosis and prediabetes",
+      "stem": "A learner reviews risk factors for type 2 diabetes in children.",
+      "task": "Which factors does the statement name?",
+      "options": [
+        {"t": "Ethnic background, weight, physical activity and family history", "role": "key", "rows": [10]},
+        {"t": "Only blood glucose results and the number of symptoms", "role": "elsewhere", "rows": [10, 11], "why": "Row 10 names ethnic background, weight, physical activity and family history; row 11 says a blood test is used for diagnosis."},
+        {"t": "Only whether the child has an affected parent", "role": "elsewhere", "rows": [10], "why": "The row also names ethnic background, weight and physical activity."}
+      ],
+      "idea": "In children, ethnic background, weight, physical activity and family history can raise type 2 diabetes risk."
+    },
+    {
+      "id": "t2d-diagnosis",
+      "kind": "threshold",
+      "answer_first": true,
+      "story_step": "Risk, diagnosis and prediabetes",
+      "stem": "A person is being assessed for type 2 diabetes.",
+      "task": "Which test does the statement say is used to diagnose it?",
+      "options": [
+        {"t": "A blood test measuring glucose", "role": "key", "rows": [11]},
+        {"t": "Reviewing whether symptoms may develop gradually or not occur", "role": "elsewhere", "rows": [7], "why": "That row describes symptom patterns; row 11 says a blood test measuring glucose is used to diagnose type 2 diabetes."},
+        {"t": "A blood glucose level above normal but below the diagnosis level", "role": "elsewhere", "rows": [12], "why": "That describes prediabetes; row 11 says a blood test measuring glucose is used to diagnose type 2 diabetes."}
+      ],
+      "idea": "A blood test measuring glucose is used to diagnose type 2 diabetes."
+    },
+    {
+      "id": "t2d-prediabetes",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Risk, diagnosis and prediabetes",
+      "stem": "A person asks what prediabetes means.",
+      "task": "Which description matches the statement?",
+      "options": [
+        {"t": "Above-normal blood glucose below the diabetes diagnosis level, with greater future diabetes risk", "role": "key", "rows": [12]},
+        {"t": "Blood glucose is at the diabetes diagnosis level and future risk is unchanged", "role": "do not", "rows": [12], "why": "The statement says prediabetes is below the level needed for diagnosis and indicates greater future risk."},
+        {"t": "Below-normal blood glucose that indicates greater future diabetes risk", "role": "do not", "rows": [12], "why": "The statement says prediabetes describes glucose above normal but below the diabetes diagnosis level."}
+      ],
+      "idea": "Prediabetes describes blood glucose above normal but below the level needed for a diabetes diagnosis, and indicates greater future risk of diabetes."
+    },
+    {
+      "id": "t2d-prevention",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "Lifestyle changes and caution",
+      "stem": "A person with prediabetes wants to discuss preventing type 2 diabetes.",
+      "task": "What does the statement say they can discuss with their care team?",
+      "options": [
+        {"t": "Healthier eating, exercise and other lifestyle changes", "role": "key", "rows": [13]},
+        {"t": "Stopping all medicines without discussing it", "role": "do not", "rows": [13, 16], "why": "The statement says to discuss lifestyle changes with the care team; it does not advise stopping medicines."},
+        {"t": "A very strict low-calorie diet without professional advice", "role": "elsewhere", "rows": [16], "why": "Row 16 says to consult a health professional before moving to a very strict low-calorie diet."}
+      ],
+      "idea": "People with prediabetes can discuss healthier eating, exercise and other lifestyle changes with their care team to help prevent type 2 diabetes."
+    },
+    {
+      "id": "t2d-lifestyle-management",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "Lifestyle changes and caution",
+      "stem": "A person with type 2 diabetes asks what lifestyle changes can do.",
+      "task": "Which effect does the statement describe?",
+      "options": [
+        {"t": "They can lower blood glucose, help manage diabetes and may avoid the need for medicines", "role": "key", "rows": [14]},
+        {"t": "They may lower glucose but cannot help manage diabetes or affect the need for medicines", "role": "do not", "rows": [14], "why": "The statement says lifestyle changes can help manage diabetes and may avoid the need for medicines."},
+        {"t": "They can raise blood glucose, cannot help manage diabetes, and may not avoid the need for medicines", "role": "do not", "rows": [14], "why": "The statement says lifestyle changes can lower glucose and help manage diabetes."}
+      ],
+      "idea": "Lifestyle changes can lower blood glucose, help manage diabetes and may avoid the need for medicines."
+    },
+    {
+      "id": "t2d-diet-caution",
+      "kind": "safety",
+      "answer_first": true,
+      "story_step": "Lifestyle changes and caution",
+      "stem": "A person with type 2 diabetes is considering a very strict low-calorie diet.",
+      "task": "What does the statement advise?",
+      "options": [
+        {"t": "Consult a health professional first; it may be unsuitable for those using insulin or other diabetes medicines", "role": "key", "rows": [16]},
+        {"t": "The diet is unsuitable for everyone with type 2 diabetes, regardless of medicines or other circumstances", "role": "do not", "rows": [16], "why": "The statement says it may be unsuitable for those using insulin or other diabetes medicines, not everyone."},
+        {"t": "Start the diet without advice even when using insulin or other diabetes medicines", "role": "do not", "rows": [16], "why": "The statement says to consult a health professional before moving to this diet."}
+      ],
+      "idea": "People with type 2 diabetes should consult a health professional before moving to a very strict low-calorie diet, which may be unsuitable for those using insulin or other diabetes medicines."
+    },
+    {
+      "id": "t2d-initial-medicines",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "Medicines and hypoglycaemia",
+      "stem": "A person needs medicine for type 2 diabetes and has no other serious health conditions.",
+      "task": "What are they usually offered in the statement?",
+      "options": [
+        {"t": "Metformin together with an SGLT2 inhibitor", "role": "key", "rows": [18]},
+        {"t": "A GLP1 agonist only if other treatments can lower their glucose", "role": "elsewhere", "rows": [20], "why": "Row 20 describes a GLP1 agonist being offered if other treatments cannot lower glucose; row 18 describes the usual offer for the stated group."},
+        {"t": "Insulin as the only medicine option", "role": "elsewhere", "rows": [21], "why": "Row 21 says some people may need insulin if diabetes does not improve with medicines; row 18 describes what is usually offered for the stated group."}
+      ],
+      "idea": "People needing medicine for type 2 diabetes who have no other serious health conditions are usually offered metformin together with an SGLT2 inhibitor."
+    },
+    {
+      "id": "t2d-medication-actions",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "Medicines and hypoglycaemia",
+      "stem": "A person with type 2 diabetes asks how two medicines in the statement work.",
+      "task": "Which explanation matches the row?",
+      "options": [
+        {"t": "Metformin improves how the body handles insulin; SGLT2 inhibitors let excess glucose pass into urine", "role": "key", "rows": [18]},
+        {"t": "Metformin makes excess glucose pass into urine; SGLT2 inhibitors improve insulin handling", "role": "do not", "rows": [18], "why": "The statement gives the opposite mechanism for each medicine."},
+        {"t": "Both medicines lower glucose only by increasing insulin secretion", "role": "do not", "rows": [18], "why": "The statement describes improved insulin handling for metformin and glucose passing into urine for SGLT2 inhibitors."}
+      ],
+      "idea": "Metformin lowers glucose by improving how the body handles insulin; SGLT2 inhibitors let excess glucose pass into urine."
+    },
+    {
+      "id": "t2d-metformin-side-effects",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "Medicines and hypoglycaemia",
+      "stem": "A person with type 2 diabetes has side effects from metformin.",
+      "task": "What may they be advised to take?",
+      "options": [
+        {"t": "An SGLT2 inhibitor alone", "role": "key", "rows": [19]},
+        {"t": "Metformin together with an SGLT2 inhibitor", "role": "elsewhere", "rows": [18], "why": "Row 18 describes a usual offer for a group without other serious health conditions; row 19 says people with metformin side effects may be advised to take an SGLT2 inhibitor alone."},
+        {"t": "A GLP1 agonist if other treatments can lower blood glucose", "role": "elsewhere", "rows": [20], "why": "Row 20 says a GLP1 agonist may be offered if other treatments cannot lower blood glucose; row 19 describes advice for metformin side effects."}
+      ],
+      "idea": "People who have side effects from metformin may be advised to take an SGLT2 inhibitor alone."
+    },
+    {
+      "id": "t2d-glp1",
+      "kind": "threshold",
+      "answer_first": true,
+      "story_step": "Medicines and hypoglycaemia",
+      "stem": "A person with type 2 diabetes has obesity, and other treatments cannot lower their blood glucose.",
+      "task": "What medicine may also be offered according to the statement?",
+      "options": [
+        {"t": "A GLP1 agonist may also be offered if other treatments cannot lower blood glucose", "role": "key", "rows": [20]},
+        {"t": "A GLP1 agonist may also be offered if other treatments can lower blood glucose", "role": "do not", "rows": [20], "why": "Row 20 says a GLP1 agonist may also be offered if other treatments cannot lower blood glucose."},
+        {"t": "A GLP1 agonist is not offered if other treatments cannot lower blood glucose", "role": "do not", "rows": [20], "why": "Row 20 says a GLP1 agonist may also be offered in that situation."}
+      ],
+      "idea": "People with type 2 diabetes and obesity may also be offered a GLP1 agonist if other treatments cannot lower their blood glucose."
+    },
+    {
+      "id": "t2d-insulin",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "Medicines and hypoglycaemia",
+      "stem": "A person's type 2 diabetes does not improve with metformin or other diabetes medicines.",
+      "task": "What may they need?",
+      "options": [
+        {"t": "Insulin", "role": "key", "rows": [21]},
+        {"t": "A GLP1 agonist in every case", "role": "do not", "rows": [20, 21], "why": "The statement says they may need insulin; row 20 gives a separate condition for a GLP1 agonist."},
+        {"t": "No further medicine", "role": "do not", "rows": [21], "why": "The statement says people whose diabetes does not improve may need insulin."}
+      ],
+      "idea": "People whose type 2 diabetes does not improve with metformin or other diabetes medicines may need insulin."
+    },
+    {
+      "id": "t2d-hypoglycaemia",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "Medicines and hypoglycaemia",
+      "stem": "A person takes too much insulin.",
+      "task": "What can happen to their blood glucose?",
+      "options": [
+        {"t": "It can fall too low, causing hypoglycaemia or a hypo", "role": "key", "rows": [22]},
+        {"t": "It must rise above the normal level", "role": "do not", "rows": [22], "why": "The statement says too much insulin can cause blood glucose to fall too low."},
+        {"t": "It stays unchanged because insulin has no effect on glucose", "role": "do not", "rows": [22], "why": "The statement says too much insulin can cause blood glucose to fall too low."}
+      ],
+      "idea": "Too much insulin can cause hypoglycaemia, also called a hypo, in which blood glucose falls too low."
+    }
+  ]
+}

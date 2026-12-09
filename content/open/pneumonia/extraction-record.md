@@ -14,3 +14,5 @@ GPT wrote these statements and therefore cannot be a checker for them. They awai
 ## Uncovered items
 
 The saved passages used do not cover criteria distinguishing community-acquired from hospital-acquired pneumonia, differentiating pneumonia from heart failure or pulmonary embolism, or the mechanisms of breathlessness and consolidation. The draft gives partial coverage of topics including microbiological workup, examination, admission criteria, and antibiotic choice and duration.
+
+2026-12-09: GPT (Copilot) wrote the story plan, story, questions and cards from the unchecked statement rows; GPT cannot check them.

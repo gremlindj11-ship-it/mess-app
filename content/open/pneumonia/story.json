@@ -1,0 +1,105 @@
+{
+  "topic": "Pneumonia",
+  "shape": "presentation",
+  "writer": "gpt",
+  "written": "2026-12-09",
+  "from": "NHS pneumonia information and three open-access articles",
+  "covers": "What pneumonia is, listed causes, possible features, emergency advice, tests and treatment, prevention and wider context.",
+  "not_covered": "The statements do not cover community-acquired versus hospital-acquired criteria, differentiating pneumonia from heart failure or pulmonary embolism, or mechanisms of breathlessness and consolidation; microbiological workup, examination, admission criteria and antibiotic choice and duration have partial coverage.",
+  "idea": "Pneumonia is inflammation of the lungs, usually due to infection. In children with community-acquired pneumonia, clinical, laboratory and radiological criteria cannot reliably distinguish bacterial from viral causes.",
+  "idea_rows": [2, 24],
+  "steps": [
+    {
+      "h": "What pneumonia is and what can cause it",
+      "section": "Pathophysiology",
+      "pts": [
+        {"row": 2},
+        {"row": 3},
+        {"row": 4, "short": "Fungal infection can cause pneumonia, but is rare in healthy people in the UK."},
+        {"row": 5},
+        {"row": 21},
+        {"row": 22}
+      ],
+      "table": {
+        "cap": "Causes described in the statements",
+        "head": ["Cause", "What the statement says"],
+        "rows": [
+          ["Bacterial or viral infection", "Pneumonia usually results from either"],
+          ["Fungal infection", "Can cause pneumonia; rare in healthy people in the UK"],
+          ["Aspiration", "May follow something such as food or water entering the lungs"]
+        ],
+        "claims": [3, 4, 5],
+        "rule": "The statements distinguish infection from aspiration; fungal pneumonia is rare in healthy people in the UK."
+      }
+    },
+    {
+      "h": "How it can present",
+      "section": "Presentation",
+      "bridge": "The row lists possible symptoms and notes a feature common in older people.",
+      "pts": [
+        {"row": 6, "short": "Some need antibiotics; babies, older people and people with heart/lung conditions risk serious illness and may need hospital care."},
+        {"row": 7, "short": "Possible: cough, breathlessness, fever, chest pain, body aches, marked tiredness, appetite loss, wheezing (babies may grunt), confusion common in older people."}
+      ]
+    },
+    {
+      "h": "Emergency help",
+      "section": "Management",
+      "bridge": "The statement connects specified emergency features with urgent action.",
+      "pts": [
+        {"row": 10, "short": "Call 999 or go to A&E for the listed breathing, skin, blood-in-cough or sudden-confusion signs, or an unrousable/floppy baby; see full wording."}
+      ],
+      "flow": {
+        "cap": "Emergency advice",
+        "claims": [10],
+        "steps": [
+          {"t": "Check for a listed emergency feature."},
+          {"t": "If one is present, call 999 or go to A&E."}
+        ]
+      }
+    },
+    {
+      "h": "Treatment",
+      "section": "Management",
+      "bridge": "After emergency advice, statements describe treatment in hospital and for bacterial pneumonia.",
+      "pts": [
+        {"row": 13},
+        {"row": 15}
+      ]
+    },
+    {
+      "h": "Home care and prevention",
+      "section": "Management",
+      "bridge": "The statements also describe what to do with a home antibiotic course and two prevention measures.",
+      "pts": [
+        {"row": 16},
+        {"row": 20}
+      ]
+    },
+    {
+      "h": "Wider context and what cannot be distinguished",
+      "section": "Complications",
+      "bridge": "The remaining statements add childhood findings, study limits and global context.",
+      "pts": [
+        {"row": 23,         "short": "Over the past three decades in childhood CAP, conjugate vaccines reduced the burden of former main causes: S. pneumoniae and H. influenzae type b."},
+        {"row": 24},
+        {"row": 25},
+        {"row": 28}
+      ]
+    }
+  ],
+  "remember": [
+    "Pneumonia is inflammation of the lungs, usually due to infection.",
+    "In children with community-acquired pneumonia, clinical, laboratory and radiological criteria cannot reliably distinguish bacterial from viral causes.",
+    "People prescribed antibiotics at home should finish the entire course even if they start to feel better."
+  ],
+  "gaps": [
+    {"t": "Criteria distinguishing community-acquired from hospital-acquired pneumonia"},
+    {"t": "Differentiating pneumonia from heart failure or pulmonary embolism"},
+    {"t": "Mechanisms of breathlessness and consolidation"},
+    {"t": "Microbiological workup, examination, admission criteria, and antibiotic choice and duration have partial coverage"}
+  ],
+  "moves": [
+    {"move": "tell apart", "step": 1},
+    {"move": "sequence", "step": 3}
+  ]
+}

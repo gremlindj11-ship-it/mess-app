@@ -1,0 +1,203 @@
+{
+  "topic": "Pneumonia",
+  "writer": "gpt",
+  "written": "2026-12-09",
+  "questions": [
+    {
+      "id": "pneumonia-definition",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "What pneumonia is and what can cause it",
+      "stem": "A patient asks what pneumonia is.",
+      "task": "Which description matches the statement?",
+      "options": [
+        {"t": "Inflammation of the lungs, usually due to an infection", "role": "key", "rows": [2]},
+        {"t": "A fungal infection that is rare in healthy people in the UK", "role": "elsewhere", "rows": [4], "why": "The statement says fungal infection can cause pneumonia, not that pneumonia is a fungal infection."},
+        {"t": "Food or water entering the lungs", "role": "elsewhere", "rows": [5], "why": "The statement gives this as a possible cause of aspiration pneumonia, not the definition."}
+      ],
+      "idea": "Pneumonia is inflammation of the lungs, usually due to infection."
+    },
+    {
+      "id": "pneumonia-common-cause",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "What pneumonia is and what can cause it",
+      "stem": "A learner reviews the usual causes described for pneumonia.",
+      "task": "Which infection types are stated as usual causes?",
+      "options": [
+        {"t": "Bacterial or viral infection", "role": "key", "rows": [3]},
+        {"t": "Fungal infection, which is rare in healthy people in the UK", "role": "elsewhere", "rows": [4], "why": "Fungal infection can cause pneumonia but is described as rare in healthy people in the UK."},
+        {"t": "Food or water entering the lungs", "role": "elsewhere", "rows": [5], "why": "That is aspiration, another possible cause; row 3 names bacterial or viral infection as the usual cause."}
+      ],
+      "idea": "Pneumonia usually results from infection with a bacterium or virus."
+    },
+    {
+      "id": "pneumonia-fungal",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "What pneumonia is and what can cause it",
+      "stem": "A learner reviews the UK statement about a less common cause of pneumonia.",
+      "task": "Which statement matches the row?",
+      "options": [
+        {"t": "Fungal infection can cause pneumonia, but is rare in healthy UK people", "role": "key", "rows": [4]},
+        {"t": "Bacterial or viral infection usually causes pneumonia", "role": "elsewhere", "rows": [3], "why": "That is the usual cause in row 3; row 4 says fungal infection can also cause pneumonia, though rarely in healthy people in the UK."},
+        {"t": "Food or water can enter the lungs in aspiration pneumonia", "role": "elsewhere", "rows": [5], "why": "That describes aspiration as another possible cause; row 4 says fungal infection can cause pneumonia."}
+      ],
+      "idea": "Fungal infection can cause pneumonia, although this is rare in healthy people in the UK."
+    },
+    {
+      "id": "pneumonia-aspiration",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "What pneumonia is and what can cause it",
+      "stem": "Food or water enters a person's lungs.",
+      "task": "Which pneumonia cause does the statement describe?",
+      "options": [
+        {"t": "Aspiration pneumonia", "role": "key", "rows": [5]},
+        {"t": "Fungal pneumonia", "role": "elsewhere", "rows": [4], "why": "The fungal statement describes an infection; row 5 describes food or water entering the lungs."},
+        {"t": "Community-acquired pneumonia caused by a virus", "role": "elsewhere", "rows": [22], "why": "Row 22 describes viruses as frequently detected pathogens in children with community-acquired pneumonia, not aspiration."}
+      ],
+      "idea": "Aspiration pneumonia may result from something such as food or water entering the lungs."
+    },
+    {
+      "id": "pneumonia-confusion",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "How it can present",
+      "stem": "A learner reviews the symptom list for pneumonia.",
+      "task": "Which feature's frequency is singled out for a population in the statement?",
+      "options": [
+        {"t": "Confusion is common in older people", "role": "key", "rows": [7]},
+        {"t": "Wheezing noises while breathing", "role": "elsewhere", "rows": [7], "why": "Wheezing is another possible symptom; row 7 says confusion is common in older people."},
+        {"t": "Cough with marked tiredness", "role": "elsewhere", "rows": [7], "why": "Cough and marked tiredness are possible symptoms; row 7 singles out confusion as common in older people."}
+      ],
+      "idea": "Confusion is among possible pneumonia symptoms and is common in older people."
+    },
+    {
+      "id": "pneumonia-emergency",
+      "kind": "safety",
+      "answer_first": true,
+      "story_step": "Emergency help",
+      "stem": "A person with possible pneumonia has a listed emergency feature.",
+      "task": "What action is stated?",
+      "options": [
+        {"t": "Call 999 or go to A&E if struggling to breathe with choking, gasping and inability to speak", "role": "key", "rows": [10]},
+        {"t": "Finish the entire home antibiotic course, even if you start feeling better", "role": "elsewhere", "rows": [16], "why": "That advice applies to antibiotics prescribed at home; the stem describes an emergency feature."},
+        {"t": "Stop smoking to reduce the chance of getting pneumonia", "role": "elsewhere", "rows": [20], "why": "That is a prevention measure; the stem describes an emergency feature."}
+      ],
+      "idea": "The pneumonia emergency advice says to call 999 or go to A&E for struggling to breathe with gasping and inability to speak."
+    },
+    {
+      "id": "pneumonia-conjugate-vaccines",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "Wider context and what cannot be distinguished",
+      "stem": "A learner reviews the statement about childhood community-acquired pneumonia.",
+      "task": "Which organisms does it name as former main causes?",
+      "options": [
+        {"t": "Streptococcus pneumoniae and Haemophilus influenzae type b", "role": "key", "rows": [23]},
+        {"t": "Viruses, by far the most frequently detected pathogens in children with community-acquired pneumonia", "role": "elsewhere", "rows": [22], "why": "Row 22 names frequently detected pathogens; row 23 names the former main causes whose burden conjugate vaccines reduced."},
+        {"t": "Streptococcus pneumoniae remains the most common cause of adult community-acquired pneumonia, although its incidence has declined more in the United States than elsewhere", "role": "elsewhere", "rows": [21], "why": "Row 21 describes adult community-acquired pneumonia; row 23 names the former main causes in childhood community-acquired pneumonia."}
+      ],
+      "idea": "Over the past three decades in childhood community-acquired pneumonia, conjugate vaccines have reduced the burden of Streptococcus pneumoniae and Haemophilus influenzae type b."
+    },
+    {
+      "id": "pneumonia-hospital-treatment",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "Treatment",
+      "stem": "A person with pneumonia is treated in hospital.",
+      "task": "Which treatment does the statement say they usually receive?",
+      "options": [
+        {"t": "Antibiotics, sometimes steroids, and possibly oxygen", "role": "key", "rows": [13]},
+        {"t": "Viruses are by far the most frequently detected pathogens in children with community-acquired pneumonia", "role": "elsewhere", "rows": [22], "why": "That row describes pathogens detected in children; row 13 describes usual hospital treatment."},
+        {"t": "Stopping smoking reduces the chance of getting pneumonia", "role": "elsewhere", "rows": [20], "why": "That is a prevention measure; row 13 describes usual hospital treatment."}
+      ],
+      "idea": "People treated in hospital for pneumonia usually receive antibiotics, sometimes steroids, and may also receive oxygen."
+    },
+    {
+      "id": "pneumonia-antibiotic-course",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "Home care and prevention",
+      "stem": "A person prescribed antibiotics at home for pneumonia starts to feel better.",
+      "task": "What should they do?",
+      "options": [
+        {"t": "Finish the entire course", "role": "key", "rows": [16]},
+        {"t": "Stop as soon as they feel better", "role": "do not", "rows": [16], "why": "The statement says to finish the entire course even if they start to feel better."},
+        {"t": "Receive hospital antibiotics and sometimes steroids", "role": "elsewhere", "rows": [13], "why": "That row describes usual hospital treatment; row 16 says to finish the entire course prescribed at home."}
+      ],
+      "idea": "People prescribed antibiotics at home should finish the entire course even if they start to feel better."
+    },
+    {
+      "id": "pneumonia-common-cap-cause",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "What pneumonia is and what can cause it",
+      "stem": "A learner reviews a statement about adult community-acquired pneumonia.",
+      "task": "Which organism remains its most common cause in that statement?",
+      "options": [
+        {"t": "Streptococcus pneumoniae", "role": "key", "rows": [21]},
+        {"t": "Viruses", "role": "elsewhere", "rows": [22], "why": "Row 22 concerns the most frequently detected pathogens in children with community-acquired pneumonia; row 21 names the most common cause of adult community-acquired pneumonia."},
+        {"t": "Bacterial or viral infection", "role": "elsewhere", "rows": [3], "why": "That is the usual infection type for pneumonia; row 21 names a specific most common cause of community-acquired pneumonia."}
+      ],
+      "idea": "Streptococcus pneumoniae remains the most common cause of community-acquired pneumonia, although its incidence has declined more in the United States than elsewhere."
+    },
+    {
+      "id": "pneumonia-adult-viral-pcr",
+      "kind": "threshold",
+      "answer_first": true,
+      "story_step": "Wider context and what cannot be distinguished",
+      "stem": "An adult community-acquired pneumonia study uses viral PCR consistently.",
+      "task": "What proportion of patients had a respiratory virus identified?",
+      "options": [
+        {"t": "30–40% with a respiratory virus identified", "role": "key", "rows": [28]},
+        {"t": "25–35% with bacterial and viral coinfection", "role": "elsewhere", "rows": [28], "why": "That proportion is for coinfection among those cases, not the share with a respiratory virus identified."},
+        {"t": "25–35% with a respiratory virus identified", "role": "elsewhere", "rows": [28], "why": "The statement gives 30–40% for virus identification and 25–35% for coinfection among those cases."}
+      ],
+      "idea": "In adult CAP studies using viral PCR most consistently, a respiratory virus was identified in 30–40% of patients, with coinfection in 25–35% of those cases."
+    },
+    {
+      "id": "pneumonia-child-distinction",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Wider context and what cannot be distinguished",
+      "stem": "A clinician reviews multiple studies of children with community-acquired pneumonia.",
+      "task": "What did the studies find about distinguishing bacterial from viral causes?",
+      "options": [
+        {"t": "Clinical, laboratory and radiological criteria cannot reliably distinguish them", "role": "key", "rows": [24]},
+        {"t": "Viral PCR most consistently identifies a respiratory virus in adults", "role": "elsewhere", "rows": [28], "why": "Row 28 describes adult studies using viral PCR; row 24 says the criteria cannot reliably distinguish bacterial from viral causes in children."},
+        {"t": "Viruses are by far the most frequently detected pathogens in children", "role": "elsewhere", "rows": [22], "why": "That statement describes detected pathogens, not whether the criteria reliably distinguish bacterial from viral causes."}
+      ],
+      "idea": "Multiple studies found that clinical, laboratory and radiological criteria cannot reliably distinguish bacterial from viral causes in children with community-acquired pneumonia."
+    },
+    {
+      "id": "pneumonia-smoking",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "Home care and prevention",
+      "stem": "A person asks whether stopping smoking affects pneumonia risk.",
+      "task": "Which effect is stated?",
+      "options": [
+        {"t": "It reduces the chance of getting pneumonia", "role": "key", "rows": [20]},
+        {"t": "It increases the chance of getting pneumonia", "role": "do not", "rows": [20], "why": "The statement says stopping smoking reduces the chance of getting pneumonia."},
+        {"t": "It means finishing the entire home antibiotic course", "role": "elsewhere", "rows": [16], "why": "That row describes antibiotic use; row 20 says stopping smoking reduces the chance of pneumonia."}
+      ],
+      "idea": "Stopping smoking reduces the chance of getting pneumonia."
+    },
+    {
+      "id": "pneumonia-viruses-child",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "What pneumonia is and what can cause it",
+      "stem": "A child has community-acquired pneumonia.",
+      "task": "Which pathogen type is described as by far the most frequently detected?",
+      "options": [
+        {"t": "Viruses", "role": "key", "rows": [22]},
+        {"t": "Fungi", "role": "elsewhere", "rows": [4], "why": "Fungal infection can cause pneumonia but is rare in healthy people in the UK; row 22 describes viruses as frequently detected in children with community-acquired pneumonia."},
+        {"t": "Bacteria only", "role": "elsewhere", "rows": [3], "why": "Pneumonia usually results from bacterial or viral infection; row 22 specifically describes viruses in children with community-acquired pneumonia."}
+      ],
+      "idea": "In children with community-acquired pneumonia, viruses are by far the most frequently detected pathogens."
+    }
+  ]
+}
