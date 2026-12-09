@@ -20,11 +20,13 @@ function curItemPage(cur, it) {
 }
 function curTopics(cur) {
   const q = (ui.tq || '').toLowerCase(), items = curItems(cur), areaNames = Object.keys(cur.areas), st = curStats(cur);
-  const area = ui.carea && (areaNames.includes(ui.carea) || ui.carea === 'Drugs' || ui.carea === PRACTICE_NAME) ? ui.carea : areaNames[0];
+  const area = ui.carea && (areaNames.includes(ui.carea) || ui.carea === 'Drugs') ? ui.carea : areaNames[0], picked = area === ui.carea;
   const btn = (it) => { const t = curTopicFor(it); return t ? `<button class="cbtn" data-a="topicopen" data-v="${esc(t)}">${esc(it.label)}${it.part && it.tops.length ? ' <span class="m s">· partly</span>' : it.tops.length > 1 ? ` <span class="m s">· ${it.tops.length} topics</span>` : ''}</button>` : `<button class="cbtn cunwritten" data-a="curopen" data-v="${esc(it.area + '\u0001' + it.label)}">${esc(it.label)} <span class="m s">· not written yet</span></button>`; };
   const list = area === 'Drugs' ? [...TOPICS.values()].filter(t => t.kind === 'd').sort((a, b) => a.name.localeCompare(b.name)).map(t => `<button data-a="topicopen" data-v="${esc(t.name)}">${esc(t.name)}</button>`).join('') : (cur.areas[area] || []).map(([label]) => items.find(x => x.area === area && x.label === label)).map(btn).join('');
   const found = q ? items.filter(it => it.label.toLowerCase().includes(q) && !curTopicFor(it)) : [];
-  return { area, areaNames, st, list, found };
+  // Written ones only, unless the student asks for the whole map (UKMLA lists over 400; most aren't written yet).
+  const listFor = (a) => (cur.areas[a] || []).map(([label]) => items.find(x => x.area === a && x.label === label)).filter(it => it && (ui.curAll || curTopicFor(it))).map(btn);
+  return { area, areaNames, st, list, found, picked, listFor };
 }
 // Wrap the Topics page: same header, search and "Yours so far", but the areas and lists come from the curriculum.
 { const base = topics; topics = function () {
@@ -33,10 +35,15 @@ function curTopics(cur) {
   const html = base(), v = curTopics(cur), q = (ui.tq || '').trim();
   const cov = `<p class="s m ccov">${esc(cur.short)}: Mess covers <b>${v.st.done}</b> of ${v.st.all} conditions${v.st.part ? ' and partly covers ' + v.st.part : ''}. The rest are listed so you can learn them now and bring your own notes. <a href="${cur.source}" target="_blank" rel="noopener">Source ↗</a></p>`;
   if (q) { if (!v.found.length) return html; const extra = `<div class="row" style="gap:6px;margin-top:10px"><span class="s m">On the ${esc(cur.short)}, not written yet:</span>${v.found.slice(0, 12).map(it => `<button class="tag big cunwritten" data-a="curopen" data-v="${esc(it.area + '\u0001' + it.label)}">${esc(it.label)}</button>`).join('')}</div>`; const i = html.lastIndexOf('</div>'); return i > 0 ? html.slice(0, i) + extra + html.slice(i) : html + extra; }
-  const a = html.indexOf('<div class="tlearn">'); if (a < 0) return html;
-  return html.slice(0, a) + cov + (isPhone() ? `<label class="s m" for="careapick">Area</label><select class="f" id="careapick" data-careapick style="margin:4px 0 14px">${[...v.areaNames, 'Drugs', PRACTICE_NAME].map(x => `<option ${x === v.area ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select>` : '') + `<div class="tlearn">${isPhone() ? '' : `<nav class="trail" aria-label="Areas">${[...v.areaNames, 'Drugs', PRACTICE_NAME].map(x => `<button class="${x === v.area ? 'on' : ''}" data-a="careaset" data-v="${esc(x)}">${esc(x)}</button>`).join('')}</nav>`}<div class="tcontent"><h2 style="margin:0 0 10px">${esc(v.area)}</h2>${v.area === PRACTICE_NAME ? practiceList() : `<div class="tlist">${v.list}</div><p class="s m" style="margin:16px 0 0">${esc(cur.licence)}</p>`}</div></div>`;
+  // Conditions show the curriculum's own areas, all at once like the base page (topicIndex); Drugs and Beyond conditions are the base page's.
+  const at = html.indexOf('<div class="tall'); if (at < 0) return html;
+  if (topicView() !== 'c') return html.slice(0, at) + cov + html.slice(at);
+  const phone = isPhone(), groups = v.areaNames.map((a, i) => { const l = v.listFor(a); return l.length ? topicGroup('cur-' + a, a, l.join(''), l.length, i, phone) : ''; }).join('');
+  const left = v.st.all - v.st.done - (v.st.part || 0), more = left > 0 ? `<button class="tlink s curall" data-a="curall" aria-pressed="${!!ui.curAll}">${ui.curAll ? 'Show only what Mess has written' : `Also show the ${left} on the ${esc(cur.short)} not written yet`}</button>` : '';
+  return html.slice(0, at) + cov + more + `<div class="tall${phone ? ' tphone' : ''}" id="tpanel" role="tabpanel" aria-labelledby="tv-c">${groups}</div><p class="s m" style="margin:8px 0 0">${esc(cur.licence)}</p>`;
 }; }
 Object.assign(act, {
+  curall: () => { ui.curAll = !ui.curAll; render(); const b = document.querySelector('[data-a=curall]'); if (b) b.focus({ preventScroll: true }); },
   careaset: (v) => { ui.carea = v; ui.citem = null; render(); },
   curopen: (v) => { ui.citem = v; ui.topic = null; window.scrollTo(0, 0); render(); },
   curback: () => { ui.citem = null; render(); },
@@ -44,7 +51,7 @@ Object.assign(act, {
   curmake: () => { const cur = curNow(), [a, l] = (ui.citem || '').split('\u0001'); if (!cur || !l) return; db.myTopics = db.myTopics || []; if (!TOPICS.has(l)) { db.myTopics.push({ name: l, kind: 'c', area: a, al: [], rel: [], drugs: [] }); syncMyTopics(db.myTopics); } save(); ui.citem = null; act.topicopen(l); toast('Added to your topics. Anything you write about ' + l + ' links here now.'); }
 });
 { const g = act.go; act.go = (v) => { ui.citem = null; return g(v); }; }
-document.addEventListener('change', (e) => { if (e.target && e.target.dataset && 'careapick' in e.target.dataset) act.careaset(e.target.value); });
+document.addEventListener('change', (e) => { const d = e.target && e.target.dataset; if (!d || !e.target.value) return; const id = e.target.id; if ('careapick' in d) act.careaset(e.target.value); else if ('tareapick' in d) act.tareaset(e.target.value); else return; const s = document.getElementById(id); if (s) s.focus({ preventScroll: true }); }); // the redraw made a new picker: keep the keyboard on it
 // Guidance follows the curriculum: Mess's AI prompts are written for UK students (NICE, BNF; the copy-and-paste
 // prompts and the in-app ones say "where UK guidance matters, name the guideline"). For a student on
 // another country's curriculum, they're rewritten on the way out to name that country and its own guidance.

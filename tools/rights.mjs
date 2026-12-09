@@ -17,13 +17,28 @@ export function sourceFor({ label = '', url = '' } = {}) {
 }
 export const byId = (id) => REGISTER.sources.find(s => s.id === id) || null;
 export const mayWrite = (s) => !!s && s.use === 'write' && (s.ai_input === 'yes' || s.ai_input === 'per-item');
+// "second": a copy may be saved and read, but only as the second source for a figure (tools/check-numbers.mjs).
+// It is never a statement's own source: a statement always quotes a source marked write.
+export const maySecond = (s) => !!s && s.use === 'second' && s.ai_input === 'yes';
+export const maySave = (s) => mayWrite(s) || maySecond(s);
+
+// Written permission: the owner said yes in writing. The entry's permission field must say who (from), when (date, a
+// real calendar date) and on what terms. Returns what is missing, or '' when the record is complete.
+export function permissionGap(s) {
+  const p = (s && s.permission) || {}, filled = (v) => typeof v === 'string' && v.trim() !== '', d = String(p.date || '');
+  const realDate = /^\d{4}-\d{2}-\d{2}$/.test(d) && !isNaN(Date.parse(d + 'T00:00:00Z')) && new Date(d + 'T00:00:00Z').toISOString().slice(0, 10) === d;
+  return [!filled(p.from) && 'who (from)', !realDate && 'when (date, YYYY-MM-DD)', !filled(p.terms) && 'the terms'].filter(Boolean).join(', ');
+}
+// A saved copy's licence is fine when it is an open licence, or when it says written-permission and its register entry
+// is a written-permission entry with a complete permission record.
+export const licenceOk = (s, licence) => OPEN.has(licence) || (licence === 'written-permission' && !!s && s.licence === 'written-permission' && !permissionGap(s));
 
 // Call before any script fetches a page whose text will be saved or shown to a model. Throws with the reason.
 export function allowFetch(url) {
   const h = host(url), s = sourceFor({ url });
   if (!h || !/^https:/.test(url)) throw new Error(`not fetched: ${url} is not an https address`);
   if (!s) throw new Error(`not fetched: ${h} is not in the rights register (content/rights.json). Read its terms, add it, then try again.`);
-  if (!mayWrite(s)) throw new Error(`not fetched: ${s.name} is marked "${s.use}" in the rights register (a model may read it: ${s.ai_input}). ${s.use === 'frozen' ? 'Nothing more is made from it until its owner says yes in writing.' : 'It is link only.'}`);
+  if (!maySave(s)) throw new Error(`not fetched: ${s.name} is marked "${s.use}" in the rights register (a model may read it: ${s.ai_input}). ${s.use === 'frozen' ? 'Nothing more is made from it until its owner says yes in writing.' : 'It is link only.'}`);
   return s;
 }
 // Saved copies of frozen sources (content/sources/) are not to be read into anything new.

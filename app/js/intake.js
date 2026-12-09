@@ -139,7 +139,7 @@ function mmdClean(src) { return intakeText(src, 20000).replace(/%%\{[\s\S]*?\}%%
 // 8. Undo for anything brought in: keep a copy of everything from just before (for 7 days).
 function intakeSnap(label) { try { localStorage.setItem(KEY + '.beforeIntake', JSON.stringify({ d: new Date().toISOString(), label: String(label || 'that').slice(0, 120), db })); return true; } catch (e) { return false; } }
 function intakeLast() { try { const o = JSON.parse(localStorage.getItem(KEY + '.beforeIntake') || 'null'); return o && o.db && Date.now() - new Date(o.d) < 7 * 864e5 ? o : null; } catch (e) { return null; } }
-function intakeUndo() { const o = intakeLast(); if (!o) return false; db = cleanBackup(o.db); syncMyTopics(db.myTopics); save(); try { localStorage.removeItem(KEY + '.beforeIntake'); } catch (e) { } return o.label; }
+function intakeUndo() { const o = intakeLast(); if (!o) return false; db = cleanBackup(o.db); ui.oc = null; syncMyTopics(db.myTopics); save(); try { localStorage.removeItem(KEY + '.beforeIntake'); } catch (e) { } return o.label; }
 Object.assign(act, {
   intakeundo: () => { const l = intakeUndo(); if (!l) return; ui.lec = null; try { lecPaint(); } catch (e) { } ui.note = 'Took out ' + l + ' again.'; toast('Undone. Took out ' + l + '.'); render(); }
 });
