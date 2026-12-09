@@ -1,0 +1,371 @@
+{
+ "topic": "Aortic stenosis",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "as-rheumatic-valve",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What narrows the valve",
+   "stem": "A woman has aortic stenosis. Calcification along the cusp edges fuses the commissures, leaving a triangular opening in systole.",
+   "task": "Which cause does this pattern suggest?",
+   "options": [
+    {
+     "t": "Rheumatic heart disease",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Congenital aortic stenosis",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      13
+     ],
+     "why": "Congenital stenosis is usually discovered at a young age. The combination of cusp-edge calcification, commissural fusion and a triangular systolic opening suggests a rheumatic cause."
+    },
+    {
+     "t": "Dynamic subvalvular obstruction",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      50
+     ],
+     "why": "Dynamic subvalvular obstruction varies through the cardiac cycle and predominates in mid-to-late systole. The finding here is the shape of the fused valve opening."
+    }
+   ],
+   "idea": "Cusp-edge calcification with commissural fusion and a triangular systolic opening suggests a rheumatic cause of aortic stenosis."
+  },
+  {
+   "id": "as-early-compensation",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What pressure overload does",
+   "stem": "A man has severe aortic stenosis. Chronic pressure overload increases the wall stress of his left ventricle.",
+   "task": "Which change helps compensate early on?",
+   "options": [
+    {
+     "t": "Left ventricular muscle hypertrophy",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Decline in left ventricular contractility",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "Contractile function declines when wall stress exceeds the compensating mechanism. Hypertrophy is the change that helps early on."
+    },
+    {
+     "t": "Remodelling of the right heart",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      23
+     ],
+     "why": "Right heart remodelling follows the transmission of raised left atrial pressure through the lungs. The early compensation to left ventricular wall stress is muscle hypertrophy."
+    }
+   ],
+   "idea": "Hypertrophy of left ventricular muscle cells compensates early in severe aortic stenosis. It raises the muscle's oxygen demand without a matching increase in the coronary capillary network."
+  },
+  {
+   "id": "as-hidden-symptoms",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How it shows",
+   "stem": "A patient with severe aortic stenosis reports no symptoms in daily life. She has cut back her activities to avoid breathlessness.",
+   "task": "Which test is recommended to uncover symptoms or abnormal blood pressure responses?",
+   "options": [
+    {
+     "t": "Exercise stress echocardiography",
+     "role": "key",
+     "rows": [
+      27,
+      45
+     ]
+    },
+    {
+     "t": "Computed tomography of the valve",
+     "role": "elsewhere",
+     "rows": [
+      45,
+      46
+     ],
+     "why": "Computed tomography can assess calcification and valve anatomy. Exercise stress echocardiography is recommended when activity restriction may hide symptoms or an abnormal blood pressure response."
+    },
+    {
+     "t": "Cardiac catheterisation to measure pressure",
+     "role": "elsewhere",
+     "rows": [
+      45,
+      48
+     ],
+     "why": "Catheterisation measures pressure directly in rare cases with discordant Doppler echocardiography. The test recommended for apparent absence of symptoms after cutting activity is exercise stress echocardiography."
+    }
+   ],
+   "idea": "People with severe aortic stenosis can seem symptom-free when they limit daily activities. Exercise stress echocardiography is recommended in this situation to expose symptoms or abnormal blood pressure responses."
+  },
+  {
+   "id": "as-diagnostic-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What the echo measures",
+   "stem": "A woman with a heart murmur is assessed for suspected aortic stenosis.",
+   "task": "Which test is most important for assessment?",
+   "options": [
+    {
+     "t": "Heart ultrasound",
+     "role": "key",
+     "rows": [
+      28,
+      30
+     ]
+    },
+    {
+     "t": "Chest X-ray",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "A chest X-ray may be part of a heart valve disease assessment. Echocardiography is the most important test for assessing aortic stenosis."
+    },
+    {
+     "t": "Electrocardiogram",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "An electrocardiogram may be part of a heart valve disease assessment. Echocardiography is the most important test for assessing aortic stenosis."
+    }
+   ],
+   "idea": "Echocardiography is the most important diagnostic tool in the assessment of aortic stenosis."
+  },
+  {
+   "id": "as-first-echo-measurement",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What the echo measures",
+   "stem": "A patient with suspected aortic stenosis has an echocardiogram. The operator starts taking measurements after looking at the valve.",
+   "task": "Which measurement comes first?",
+   "options": [
+    {
+     "t": "Aortic jet velocity",
+     "role": "key",
+     "rows": [
+      30,
+      32
+     ]
+    },
+    {
+     "t": "Mean valve gradient",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      35
+     ],
+     "why": "The mean gradient should always be measured. The first measurement when looking for aortic stenosis is aortic jet velocity."
+    },
+    {
+     "t": "Aortic valve area",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      36
+     ],
+     "why": "Valve area should always be calculated, particularly at very low or very high flow. The first measurement is aortic jet velocity."
+    }
+   ],
+   "idea": "The first measurement when looking for aortic stenosis is aortic jet velocity, obtained with continuous-wave Doppler."
+  },
+  {
+   "id": "as-site-of-obstruction",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When the measurements disagree",
+   "stem": "A patient with hypertrophic cardiomyopathy has outflow obstruction that varies through the cardiac cycle. It predominates in mid-to-late systole, with a late velocity peak.",
+   "task": "Which pattern does this describe?",
+   "options": [
+    {
+     "t": "Dynamic subvalvular obstruction",
+     "role": "key",
+     "rows": [
+      49,
+      50
+     ]
+    },
+    {
+     "t": "Obstruction at the aortic valve",
+     "role": "elsewhere",
+     "rows": [
+      49,
+      50
+     ],
+     "why": "Valvular obstruction is assessed with Doppler and anatomy. The varying, late-peaking pattern in this case is described for dynamic subvalvular obstruction."
+    },
+    {
+     "t": "Obstruction above the aortic valve",
+     "role": "elsewhere",
+     "rows": [
+      49,
+      50
+     ],
+     "why": "Supravalvular obstruction is another anatomical alternative. Variation through the cardiac cycle with a late peak in this setting points to dynamic subvalvular obstruction."
+    }
+   ],
+   "idea": "Dynamic subvalvular obstruction is often linked to hypertrophic cardiomyopathy. It varies through the cardiac cycle and prevails in mid-to-late systole, with a late velocity peak."
+  },
+  {
+   "id": "as-mild-follow-up",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When treatment changes",
+   "stem": "A patient has mild heart valve disease and reports no symptoms.",
+   "task": "What is the usual management approach?",
+   "options": [
+    {
+     "t": "Regular check-ups to look for progression",
+     "role": "key",
+     "rows": [
+      54
+     ]
+    },
+    {
+     "t": "Open surgery to replace the affected valve",
+     "role": "elsewhere",
+     "rows": [
+      54,
+      55
+     ],
+     "why": "Surgical aortic valve replacement is the most common treatment for severe calcific aortic stenosis. Mild heart valve disease without symptoms usually calls for regular check-ups."
+    },
+    {
+     "t": "Balloon dilation as a bridge to replacement",
+     "role": "elsewhere",
+     "rows": [
+      54,
+      66
+     ],
+     "why": "In adults with aortic stenosis, balloon valvuloplasty is a temporary bridge for high-risk patients needing urgent intervention. Mild valve disease without symptoms usually calls for regular check-ups."
+    }
+   ],
+   "idea": "People with mild heart valve disease and no symptoms may not need treatment. They usually have regular check-ups to see if the condition worsens."
+  },
+  {
+   "id": "as-replacement-procedure",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the procedures differ",
+   "stem": "A patient with calcific aortic stenosis has a stented valve delivered by catheter and expanded within the native valve.",
+   "task": "Which procedure does this describe?",
+   "options": [
+    {
+     "t": "Transcatheter aortic valve replacement",
+     "role": "key",
+     "rows": [
+      57
+     ]
+    },
+    {
+     "t": "Surgical aortic valve replacement",
+     "role": "elsewhere",
+     "rows": [
+      55,
+      57
+     ],
+     "why": "Surgical replacement uses open-heart surgery. The calcified leaflets are removed before the valve is replaced."
+    },
+    {
+     "t": "Balloon aortic valvuloplasty",
+     "role": "elsewhere",
+     "rows": [
+      57,
+      65
+     ],
+     "why": "Balloon valvuloplasty inflates a balloon to dilate the native valve opening. The expanded stented valve in this case replaces the native valve."
+    }
+   ],
+   "idea": "Transcatheter aortic valve replacement delivers a stented valve through a catheter and expands it to replace the calcified native valve and its leaflets."
+  },
+  {
+   "id": "as-bleeding-mechanism",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Complications and access",
+   "stem": "A person with aortic stenosis develops gastrointestinal and skin bleeding.",
+   "task": "Which mechanism can contribute to this bleeding pattern?",
+   "options": [
+    {
+     "t": "Acquired von Willebrand syndrome",
+     "role": "key",
+     "rows": [
+      73
+     ]
+    },
+    {
+     "t": "Chronic left ventricular pressure overload",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      73
+     ],
+     "why": "Untreated left ventricular pressure overload can lead to hypertrophy and long-term overload can eventually lead to heart failure. The bleeding described here can arise partly from acquired von Willebrand syndrome."
+    },
+    {
+     "t": "Tissue damage during valve deployment",
+     "role": "elsewhere",
+     "rows": [
+      71,
+      73
+     ],
+     "why": "Tissue damage during transcatheter valve deployment can cause conduction abnormalities. The bleeding described here can arise partly from acquired von Willebrand syndrome."
+    }
+   ],
+   "idea": "Aortic stenosis can cause gastrointestinal, skin and mucosal bleeding partly through acquired von Willebrand syndrome, which stems from turbulent flow and is often relieved after valve replacement."
+  },
+  {
+   "id": "as-conduction-mechanism",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Complications and access",
+   "stem": "A patient develops a conduction abnormality after transcatheter aortic valve replacement for aortic stenosis.",
+   "task": "Which mechanism can account for this complication?",
+   "options": [
+    {
+     "t": "Tissue damage during valve deployment",
+     "role": "key",
+     "rows": [
+      71
+     ]
+    },
+    {
+     "t": "Thrombosis of a mechanical heart valve",
+     "role": "elsewhere",
+     "rows": [
+      56,
+      71
+     ],
+     "why": "Mechanical valve thrombosis after surgical replacement can cause stroke or heart attack. Tissue damage during transcatheter valve deployment can cause the conduction abnormality described here."
+    },
+    {
+     "t": "Turbulent flow through the narrowed valve",
+     "role": "elsewhere",
+     "rows": [
+      71,
+      73
+     ],
+     "why": "Turbulent flow can lead to acquired von Willebrand syndrome. In this case, the new conduction abnormality follows deployment of a transcatheter valve."
+    }
+   ],
+   "idea": "Tissue damage during deployment can cause a conduction abnormality after transcatheter replacement for aortic stenosis."
+  }
+ ]
+}
