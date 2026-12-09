@@ -1,0 +1,203 @@
+{
+  "topic": "Cataracts",
+  "writer": "gpt",
+  "written": "2026-12-09",
+  "questions": [
+    {
+      "id": "cat-lens-clouding",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "What cataracts do",
+      "stem": "A patient asks what a cataract is.",
+      "task": "Which description matches the statement?",
+      "options": [
+        { "t": "Clouding of the eye's lens causing blurred vision and sight loss", "role": "key", "rows": [2] },
+        { "t": "Clouding of the retina causing blurred vision and sight loss", "role": "elsewhere", "rows": [2], "why": "The statement defines cataract as clouding of the eye's lens, not the retina." },
+        { "t": "A clear eye lens causing blurred vision and sight loss", "role": "elsewhere", "rows": [2], "why": "The statement describes clouding of the eye's lens." }
+      ],
+      "idea": "Cataract is clouding of the eye's lens that causes blurred vision and sight loss."
+    },
+    {
+      "id": "cat-different-eyes",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "How cataract symptoms change vision",
+      "stem": "A patient with cataracts asks how symptoms may affect their eyes.",
+      "task": "Which pattern matches the statement?",
+      "options": [
+        { "t": "Often both eyes, with symptoms possibly different", "role": "key", "rows": [3] },
+        { "t": "Symptoms affect one eye, not both of them", "role": "elsewhere", "rows": [3], "why": "The statement says cataracts often affect both eyes." },
+        { "t": "Symptoms affect both eyes with matching signs", "role": "elsewhere", "rows": [3], "why": "The statement says symptoms may be different in each eye." }
+      ],
+      "idea": "Cataract symptoms usually develop slowly and often affect both eyes, possibly differently."
+    },
+    {
+      "id": "cat-halos",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "How cataract symptoms change vision",
+      "stem": "A patient with cataracts sees glowing rings around lights.",
+      "task": "What term does the statement use for these rings?",
+      "options": [
+        { "t": "Halos", "role": "key", "rows": [3] },
+        { "t": "Double vision", "role": "elsewhere", "rows": [3], "why": "The statement uses double vision for seeing two images of one object; glowing rings around lights are halos." },
+        { "t": "Faded colours", "role": "elsewhere", "rows": [3], "why": "The statement describes faded colours, especially blue, separately from glowing rings around lights." }
+      ],
+      "idea": "Cataract symptoms can include halos around lights, double vision and faded colours, especially blue."
+    },
+    {
+      "id": "cat-optician-first",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "From symptoms to surgery",
+      "stem": "A patient notices symptoms of cataracts.",
+      "task": "What should they do according to the statement?",
+      "options": [
+        { "t": "See an optician for assessment", "role": "key", "rows": [4] },
+        { "t": "Wait until surgery is being considered before seeing an optician", "role": "elsewhere", "rows": [4], "why": "The statement advises people with cataract symptoms to see an optician, who can refer suspected cases for more tests or treatment." },
+        { "t": "Arrange surgery without eye-specialist assessment", "role": "elsewhere", "rows": [4], "why": "The statement says the optician refers suspected cases to an eye specialist for further testing or treatment." }
+      ],
+      "idea": "People with cataract symptoms should see an optician, who refers suspected cases to an eye specialist for further testing or treatment."
+    },
+    {
+      "id": "cat-surgery-choice",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "From symptoms to surgery",
+      "stem": "An adult with cataracts wants to discuss improving their vision.",
+      "task": "What does the statement say about the surgery decision?",
+      "options": [
+        { "t": "Treatment is usually not needed straight away", "role": "key", "rows": [6] },
+        { "t": "Treatment is usually needed straight away", "role": "elsewhere", "rows": [6], "why": "Cataracts usually need no immediate treatment." },
+        { "t": "Treatment is usually needed before improved vision is wanted", "role": "elsewhere", "rows": [6], "why": "The statement says surgery is needed if the patient wants improved vision, and cataracts usually need no immediate treatment." }
+      ],
+      "idea": "Cataracts usually need no immediate treatment; surgery may be chosen if the patient wants improved vision, and the choice may depend on daily life and whether one or both eyes are affected."
+    },
+    {
+      "id": "cat-child-timing",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "From symptoms to surgery",
+      "stem": "A child has cataracts.",
+      "task": "What timing does the statement describe for surgery?",
+      "options": [
+        { "t": "Usually as soon as possible", "role": "key", "rows": [10] },
+        { "t": "Once daily life is affected", "role": "elsewhere", "rows": [10], "why": "The statement says children usually have surgery as soon as possible to support visual development; the daily-life condition is described for adults." },
+        { "t": "After cataracts worsen over time", "role": "elsewhere", "rows": [6, 10], "why": "The statement says children usually have surgery as soon as possible to support visual development; it describes cataracts worsening over time in the general treatment discussion." }
+      ],
+      "idea": "Children with cataracts usually have surgery as soon as possible to support visual development."
+    },
+    {
+      "id": "cat-only-removal",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "From symptoms to surgery",
+      "stem": "A patient with cataracts asks which treatment removes the cataracts.",
+      "task": "Which option is supported by the statement?",
+      "options": [
+        { "t": "Surgery", "role": "key", "rows": [10] },
+        { "t": "Stronger glasses", "role": "elsewhere", "rows": [8, 10], "why": "Stronger glasses may help for a while, but the statement says surgery is the only way to get rid of cataracts." },
+        { "t": "Brighter reading light", "role": "elsewhere", "rows": [8, 10], "why": "Brighter reading light may help for a while, but the statement says surgery is the only way to get rid of cataracts." }
+      ],
+      "idea": "Only surgery removes cataracts; stronger spectacles and brighter reading light may help temporarily."
+    },
+    {
+      "id": "cat-local-anaesthesia",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "From symptoms to surgery",
+      "stem": "A patient asks what local anaesthesia means during cataract surgery.",
+      "task": "Which description matches the statement?",
+      "options": [
+        { "t": "They are awake but will not feel pain", "role": "key", "rows": [7] },
+        { "t": "They are asleep during the operation", "role": "elsewhere", "rows": [7], "why": "The statement says cataract surgery uses local anaesthesia, so the patient is awake and does not feel pain." },
+        { "t": "They feel pain while the cloudy lens is replaced", "role": "elsewhere", "rows": [7], "why": "The statement says the patient is awake but will not feel pain under local anaesthesia." }
+      ],
+      "idea": "Cataract surgery uses local anaesthesia so the patient is awake and feels no pain."
+    },
+    {
+      "id": "cat-artificial-lens",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "From symptoms to surgery",
+      "stem": "During cataract surgery, the cloudy lens is removed.",
+      "task": "What replaces it?",
+      "options": [
+        { "t": "An artificial lens", "role": "key", "rows": [7] },
+        { "t": "A gas bubble", "role": "elsewhere", "rows": [7], "why": "The statement says an artificial lens replaces the cloudy lens in cataract surgery." },
+        { "t": "A small band around the eye", "role": "elsewhere", "rows": [7], "why": "The statement says an artificial lens replaces the cloudy lens; it does not describe a band as its replacement." }
+      ],
+      "idea": "In cataract surgery, an artificial lens replaces the cloudy lens."
+    },
+    {
+      "id": "cat-preop-exam",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "Before and after surgery",
+      "stem": "A patient is preparing for cataract surgery.",
+      "task": "What does the specialist do before the operation?",
+      "options": [
+        { "t": "Examine and measure the eye", "role": "key", "rows": [11] },
+        { "t": "Examine the eye but not measure it", "role": "elsewhere", "rows": [11], "why": "The statement says a specialist examines and measures the eye before cataract surgery." },
+        { "t": "Measure the eye only after surgery", "role": "elsewhere", "rows": [11], "why": "The statement says the eye is examined and measured before cataract surgery." }
+      ],
+      "idea": "Before cataract surgery, a specialist examines and measures the eye; contact lens wearers may need to leave their lenses out for a few days beforehand."
+    },
+    {
+      "id": "cat-driving-dvla",
+      "kind": "safety",
+      "answer_first": true,
+      "story_step": "How cataract symptoms change vision",
+      "stem": "A person with cataracts is deciding whether to continue driving and is unsure what the rules say.",
+      "task": "Which advice matches the statement?",
+      "options": [
+        { "t": "May drive if vision is good enough; tell DVLA if eyesight fails the minimum standards", "role": "key", "rows": [9] },
+        { "t": "Stop driving because cataracts are present, whether or not vision meets the standard", "role": "elsewhere", "rows": [9], "why": "The statement says people may still drive if their vision is good enough." },
+        { "t": "Tell DVLA only after a surgery recommendation, not if eyesight is below standard", "role": "elsewhere", "rows": [9], "why": "The statement links telling the DVLA to eyesight not meeting the minimum driving standards, not to a surgery recommendation." }
+      ],
+      "idea": "People with cataracts may still drive if vision is good enough, but must tell the DVLA if it fails the minimum driving standards and should ask an optician if uncertain."
+    },
+    {
+      "id": "cat-postop-blur",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "Before and after surgery",
+      "stem": "A patient has blurred vision for a few hours after cataract surgery.",
+      "task": "What explanation does the statement give?",
+      "options": [
+        { "t": "The drops used to widen the pupils", "role": "key", "rows": [14] },
+        { "t": "Posterior capsule opacification months or years later", "role": "elsewhere", "rows": [16], "why": "The statement links a few hours of blurred vision to drops that widen the pupils; possible posterior capsule opacification can cloud vision months or years later." },
+        { "t": "The artificial lens replacing the cloudy lens", "role": "elsewhere", "rows": [7, 14], "why": "The statement attributes a few hours of blurred vision to pupil-dilating drops, not to the artificial lens." }
+      ],
+      "idea": "Blurred vision for a few hours after cataract surgery may be caused by the drops used to widen the pupils."
+    },
+    {
+      "id": "cat-complications",
+      "kind": "safety",
+      "answer_first": true,
+      "story_step": "Complications and their timing",
+      "stem": "A patient asks what they should be told before cataract surgery about complications.",
+      "task": "Which answer matches the statement?",
+      "options": [
+        { "t": "Usually successful; serious complications are rare, but some need further surgery", "role": "key", "rows": [15] },
+        { "t": "Serious complications are common, and the surgeon does not discuss them before surgery", "role": "elsewhere", "rows": [15], "why": "The statement says serious complications are rare and the surgeon discusses possible complications beforehand." },
+        { "t": "Complications can happen during or after surgery but cannot need more surgery", "role": "elsewhere", "rows": [15], "why": "The statement says some complications may need further surgery." }
+      ],
+      "idea": "Cataract surgery is usually successful and serious complications are rare, but complications can occur during or after surgery and some need further surgery; the surgeon discusses them beforehand."
+    },
+    {
+      "id": "cat-late-clouding",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "Complications and their timing",
+      "stem": "A patient develops cloudy vision months after cataract surgery.",
+      "task": "What cause does the statement link to clouding months or years later?",
+      "options": [
+        { "t": "Possible posterior capsule opacification", "role": "key", "rows": [16] },
+        { "t": "Retinal detachment as a surgery complication", "role": "elsewhere", "rows": [15, 16], "why": "Retinal detachment is a listed complication, but row 16 links later clouding to possible posterior capsule opacification." },
+        { "t": "Pupil-dilating drops causing a few hours of blur", "role": "elsewhere", "rows": [14, 16], "why": "The drops may cause blurred vision for a few hours; row 16 describes clouding months or years later." }
+      ],
+      "idea": "Most cataract surgery complications are likely immediately after surgery, but vision sometimes clouds months or years later due to possible posterior capsule opacification."
+    }
+  ]
+}

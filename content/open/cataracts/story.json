@@ -1,0 +1,70 @@
+{
+  "topic": "Cataracts",
+  "shape": "presentation",
+  "writer": "gpt",
+  "from": "the open NHS statements in statements.csv",
+  "covers": "It covers what cataracts are, symptoms, assessment, when surgery may be chosen, the operation, recovery and complications.",
+  "not_covered": "Lens selection, explicit risk reduction, other eye disease limiting postoperative improvement, regional burden and access are not covered; grading, aftercare and alternative diagnoses have partial coverage.",
+  "idea": "Cataracts cloud the lens and can cause blurred vision and sight loss. Symptoms usually develop slowly; surgery is the only way to remove cataracts.",
+  "idea_rows": [2, 3, 10],
+  "steps": [
+    {
+      "h": "What cataracts do",
+      "section": "Pathophysiology",
+      "pts": [
+        { "row": 2 },
+        { "row": 8, "short": "Untreated cataracts eventually cause sight loss; aids may help temporarily; surgery improves vision in most; recovery quick, serious complications rare." }
+      ]
+    },
+    {
+      "h": "How cataract symptoms change vision",
+      "section": "Presentation",
+      "bridge": "The clouding can show up in several ways, and symptoms usually develop slowly.",
+      "pts": [
+        { "row": 3, "short": "Usually develop slowly; often affect both eyes differently; symptoms and possible more-frequent spectacle prescription changes are listed in full." },
+        { "row": 9 }
+      ]
+    },
+    {
+      "h": "From symptoms to surgery",
+      "section": "Management",
+      "bridge": "When symptoms are present, assessment comes before a decision about surgery.",
+      "pts": [
+        { "row": 4 },
+        { "row": 6, "short": "Usually no immediate treatment; worsen over time. If improved vision wanted, GP/specialist discusses choice; this may depend on daily life and one/both eyes." },
+        { "row": 10, "short": "Only surgery removes cataracts. Children usually need it as soon as possible; adults may not need it immediately; it may be advised if daily life is affected." },
+        { "row": 7 }
+      ]
+    },
+    {
+      "h": "Before and after surgery",
+      "section": "Management",
+      "bridge": "If surgery is chosen, a specialist assesses the eye first; recovery can include temporary effects.",
+      "pts": [
+        { "row": 11 },
+        { "row": 14, "short": "After surgery, patients may have listed effects; vision may take several days to improve, tiredness may settle after a few days, glasses may still be needed." }
+      ]
+    },
+    {
+      "h": "Complications and their timing",
+      "section": "Complications",
+      "bridge": "Most complications are likely soon after surgery, although some clouding can happen later.",
+      "pts": [
+        { "row": 15, "short": "Usually successful; serious complications rare. Complications can occur during/after; some need further surgery; surgeon discusses them beforehand (full list)." },
+        { "row": 16, "short": "Most complications are likely immediately after surgery; vision sometimes clouds months or years later due to possible posterior capsule opacification." }
+      ]
+    }
+  ],
+  "moves": [
+    { "move": "sequence", "step": 3 }
+  ],
+  "remember": [
+    "Cataracts cloud the lens; symptoms usually develop slowly and often affect both eyes, possibly differently.",
+    "Cataracts usually need no immediate treatment; surgery may be chosen if the patient wants improved vision, and the choice may depend on daily life and whether one or both eyes are affected."
+  ],
+  "remember_rows": [[2, 3], [6]],
+  "gaps": [
+    { "t": "Lens selection, explicit risk reduction, other eye disease limiting postoperative improvement, regional burden and access." },
+    { "t": "Grading, aftercare and distinguishing alternative diagnoses have only partial coverage; postoperative warning signs in row 17 are unresolved by checkers." }
+  ]
+}
