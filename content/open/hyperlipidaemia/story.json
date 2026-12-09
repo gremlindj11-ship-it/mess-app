@@ -1,0 +1,156 @@
+{
+ "topic": "Hyperlipidaemia",
+ "shape": "mechanism",
+ "writer": "gpt",
+ "from": "public sector information under the Open Government Licence v3.0 and two open-access reviews",
+ "covers": "It covers lipid measurements, atherosclerotic risk, causes and clues, blood tests, statins and other treatments.",
+ "not_covered": "The gaps list clinical decisions outside the agreed statements.",
+ "idea": "How high LDL cholesterol is and how long someone is exposed to it both have a causal link to atherosclerotic cardiovascular risk. Cholesterol levels are used alongside other factors when estimating cardiovascular risk.",
+ "idea_rows": [11, 38],
+ "steps": [
+  {
+   "h": "What the lipid result means",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 },
+    { "row": 3, "short": "Dyslipidaemia, a key modifiable coronary artery disease predictor, is raised plasma total/LDL cholesterol or triglycerides, low HDL cholesterol, or combinations" },
+    { "row": 4, "short": "Tests can measure total blood cholesterol, HDL (which may make heart problems or stroke less likely) and non-HDL cholesterol (total minus HDL)." },
+    { "row": 5 },
+    { "row": 6 }
+   ],
+   "more": [ { "row": 15 } ]
+  },
+  {
+   "h": "Why LDL exposure matters",
+   "section": "Pathophysiology",
+   "bridge": "LDL cholesterol level and duration of exposure are both causally linked to atherosclerotic cardiovascular risk.",
+   "pts": [
+    { "row": 8 },
+    { "row": 9, "short": "When LDL enters the artery lining, monocytes enter the subendothelium. Macrophages take up modified LDL and become foam cells named for high cholesterol load." },
+    { "row": 10 },
+    { "row": 11 },
+    { "row": 7 },
+    { "row": 78 }
+   ],
+   "more": [ { "row": 13 }, { "row": 28 } ]
+  },
+  {
+   "h": "Causes and clues",
+   "section": "Presentation",
+   "bridge": "High cholesterol usually gives no symptoms. It can run in families.",
+   "pts": [
+    { "row": 19, "short": "Dyslipidaemia can be primary (familial) or secondary to conditions such as diabetes, thyroid disease, obesity or unhealthy lifestyle. Secondary is more common." },
+    { "row": 24 },
+    { "row": 16 },
+    { "row": 22 },
+    { "row": 27 },
+    { "row": 29 }
+   ],
+   "more": [
+    { "row": 30, "short": "For primary dyslipidaemia, family history is very important alongside exam, which can often find xanthomas (lipid deposits in skin and sometimes under it)." },
+    { "row": 81 }
+   ],
+   "table": {
+    "cap": "Primary and secondary dyslipidaemia",
+    "head": ["Type", "Cause"],
+    "rows": [
+     ["Primary (familial)", "A defect in one or more genes"],
+     ["Secondary (more common)", "Another condition, such as diabetes, thyroid disease or obesity, or an unhealthy lifestyle"]
+    ],
+    "claims": [19, 24],
+    "rule": "Distinguish a genetic cause in primary dyslipidaemia from a cause such as another condition or an unhealthy lifestyle in secondary dyslipidaemia."
+   }
+  },
+  {
+   "h": "How to assess risk",
+   "section": "Investigations",
+   "bridge": "Blood cholesterol levels are one part of the estimate of cardiovascular risk.",
+   "pts": [
+    { "row": 35 },
+    { "row": 31 },
+    { "row": 32 },
+    { "row": 34 },
+    { "row": 38 },
+    { "row": 40 }
+   ],
+   "more": [ { "row": 42 } ]
+  },
+  {
+   "h": "When treatment changes",
+   "section": "Management",
+   "bridge": "The estimated risk of a heart attack or stroke and the response to lifestyle changes help determine whether medicine might be needed.",
+   "pts": [
+    { "row": 43 },
+    { "row": 44 },
+    { "row": 47 },
+    { "row": 48 },
+    { "row": 55, "short": "Statins may be offered in CVD, or at higher CVD risk if healthy lifestyle changes did not help or are unlikely to help alone, to cut heart attack/stroke risk." },
+    { "row": 52 }
+   ],
+   "more": [
+    { "row": 50, "short": "EMA-approved statins (listed in full wording) inhibit HMG-CoA reductase, blocking endogenous cholesterol synthesis and lowering serum LDL cholesterol." },
+    { "row": 53 },
+    { "row": 84 },
+    { "row": 89 }
+   ]
+  },
+  {
+   "h": "Using statins safely",
+   "section": "Management",
+   "bridge": "Most people can take statins, and a doctor can assess symptoms that might be side effects.",
+   "pts": [
+    { "row": 57, "short": "Most can take statins. They should not be taken in severe liver disease, pregnancy, when trying to conceive or at childbearing age without contraception." },
+    { "row": 58 },
+    { "row": 59 },
+    { "row": 60 },
+    { "row": 85 }
+   ],
+   "more": [ { "row": 63 } ]
+  },
+  {
+   "h": "How other medicines work",
+   "section": "Management",
+   "bridge": "Other medicines may be used if statins do not work or cannot be taken.",
+   "pts": [
+    { "row": 66, "short": "If statins fail or cannot be taken, ezetimibe tablets (sometimes with bempedoic acid) or injections (e.g. alirocumab, evolocumab, inclisiran) may be used." },
+    { "row": 67, "short": "Ezetimibe blocks NPC1L1 in the small intestine, inhibiting cholesterol absorption. Less cholesterol reaches the liver and clearance from blood rises." },
+    { "row": 70 },
+    { "row": 74 },
+    { "row": 76, "short": "Ezetimibe is second-line with a statin. PCSK9 inhibitors come next if the combination is insufficient or the risk of major cardiovascular events is high." },
+    { "row": 72 }
+   ],
+   "more": [ { "row": 68 }, { "row": 73 } ]
+  }
+ ],
+ "remember": [
+  "Both the level of LDL cholesterol and how long someone is exposed to it have a causal link to atherosclerotic cardiovascular risk.",
+  "High cholesterol does not usually cause symptoms. A blood test is how to find out if you have it.",
+  "Statins are the most common medicine for high cholesterol and reduce how much cholesterol the body makes."
+ ],
+ "remember_rows": [[11], [27], [48]],
+ "predict": {
+  "q": "Which pair describes LDL exposure linked causally to atherosclerotic cardiovascular risk?",
+  "opts": ["LDL level and duration of exposure", "LDL level and HDL transport", "Duration of exposure and HDL transport"],
+  "a": 0,
+  "step": 1,
+  "why": "The link to atherosclerotic cardiovascular risk depends on both how high LDL cholesterol is and how long a person is exposed to it.",
+  "rows": [6, 11]
+ },
+ "explain": {
+  "q": "Explain how ezetimibe changes cholesterol handling.",
+  "check": ["Blocks the NPC1L1 sterol transporter in the small intestine and inhibits cholesterol absorption", "Less cholesterol reaches the liver and more cholesterol is cleared from the blood"],
+  "rows": [67]
+ },
+ "gaps": [
+  { "t": "UK numerical cardiovascular-risk cut-offs, treatment targets and follow-up blood tests after starting treatment" },
+  { "t": "Referral criteria and cascade testing for familial hypercholesterolaemia, including management in children" },
+  { "t": "A structured assessment of possible statin-related muscle symptoms" },
+  { "t": "A treatment pathway for very high triglycerides and pancreatitis prevention" }
+ ],
+ "moves": [
+  { "move": "cause first", "step": 2 },
+  { "move": "sequence", "step": 2 },
+  { "move": "tell apart", "step": 3 },
+  { "move": "mechanism first", "step": 7 }
+ ]
+}

@@ -1,0 +1,371 @@
+{
+ "topic": "Hyperlipidaemia",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "lipids-total-cholesterol",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What the lipid result means",
+   "stem": "A patient reads the lipid results on her blood test.",
+   "task": "Which result gives the overall amount of cholesterol in the blood?",
+   "options": [
+    {
+     "t": "Total cholesterol",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Non-HDL",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Non-HDL cholesterol is the difference between total cholesterol and HDL cholesterol."
+    },
+    {
+     "t": "HDL cholesterol",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "HDL cholesterol is one of the measurements on the test. Total cholesterol gives the overall amount."
+    }
+   ],
+   "idea": "Total cholesterol gives the overall amount in the blood. Non-HDL cholesterol is the difference between that total and HDL cholesterol."
+  },
+  {
+   "id": "lipids-foam-cell",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why LDL exposure matters",
+   "stem": "LDL enters the artery lining and monocytes enter the space beneath it.",
+   "task": "Which process produces foam cells?",
+   "options": [
+    {
+     "t": "Macrophages take up modified LDL particles",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "LDL passes through dysfunctional endothelium",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "Passing through dysfunctional endothelium can cause inflammation. Foam cells form when macrophages take up modified LDL."
+    },
+    {
+     "t": "An atherosclerotic plaque ruptures",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "Plaque rupture can cause an ischaemic or thrombotic event. Foam cells form when macrophages take up modified LDL."
+    }
+   ],
+   "idea": "Macrophages that take up modified LDL become foam cells, named for their high cholesterol load."
+  },
+  {
+   "id": "lipids-primary-classification",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Causes and clues",
+   "stem": "A patient has a lipid disorder caused by a defect in a single gene.",
+   "task": "How is this disorder classified?",
+   "options": [
+    {
+     "t": "Primary dyslipidaemia",
+     "role": "key",
+     "rows": [
+      19,
+      24
+     ]
+    },
+    {
+     "t": "Secondary dyslipidaemia related to diabetes",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      24
+     ],
+     "why": "Diabetes can cause secondary dyslipidaemia. The cause identified here is a genetic defect."
+    },
+    {
+     "t": "Secondary dyslipidaemia related to thyroid disease",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      24
+     ],
+     "why": "Thyroid disease can cause secondary dyslipidaemia. The cause identified here is a genetic defect."
+    }
+   ],
+   "idea": "A genetic defect causing dyslipidaemia makes it primary. Primary dyslipidaemia can result from one gene or several."
+  },
+  {
+   "id": "lipids-how-to-estimate-risk",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How to assess risk",
+   "stem": "A GP reviews a patient's lipid results. The patient also has high blood pressure.",
+   "task": "How does the GP estimate cardiovascular disease risk?",
+   "options": [
+    {
+     "t": "Use cholesterol levels alongside clinical risk factors",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Use the cholesterol results in isolation",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "The GP combines cholesterol levels with other factors, including blood pressure."
+    },
+    {
+     "t": "Use the blood pressure reading in isolation",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "Blood pressure contributes to the estimate alongside cholesterol levels and other factors."
+    }
+   ],
+   "idea": "Cholesterol levels contribute to the estimate alongside age, blood pressure and other health conditions."
+  },
+  {
+   "id": "lipids-dietary-fat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When treatment changes",
+   "stem": "A patient with high cholesterol asks about changing the types of fat she eats.",
+   "task": "Which change is advised to reduce cholesterol?",
+   "options": [
+    {
+     "t": "Reduce saturated fat and keep foods with unsaturated fat",
+     "role": "key",
+     "rows": [
+      44
+     ]
+    },
+    {
+     "t": "Reduce unsaturated fat and keep foods with saturated fat",
+     "role": "do not",
+     "rows": [
+      44
+     ],
+     "why": "The advice is to cut down on fatty food, especially food with saturated fat. Foods with unsaturated fat can still be eaten."
+    },
+    {
+     "t": "Cut out both saturated and unsaturated fat",
+     "role": "do not",
+     "rows": [
+      44
+     ],
+     "why": "Foods with unsaturated fat can still be eaten when reducing cholesterol."
+    }
+   ],
+   "idea": "The advice is to cut down on fatty food, especially food with saturated fat. Foods with unsaturated fat can still be eaten."
+  },
+  {
+   "id": "lipids-established-cvd",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When treatment changes",
+   "stem": "A patient with established cardiovascular disease asks about starting a medicine to lower cholesterol and reduce the risk of a heart attack or stroke.",
+   "task": "Which medicine may be offered as her initial treatment?",
+   "options": [
+    {
+     "t": "Atorvastatin",
+     "role": "key",
+     "rows": [
+      54,
+      55
+     ]
+    },
+    {
+     "t": "Ezetimibe",
+     "role": "elsewhere",
+     "rows": [
+      54,
+      55,
+      66,
+      76
+     ],
+     "why": "Ezetimibe can be used if statins do not work or cannot be taken, or added to a statin as second-line treatment."
+    },
+    {
+     "t": "Evolocumab",
+     "role": "elsewhere",
+     "rows": [
+      54,
+      55,
+      66,
+      71,
+      76
+     ],
+     "why": "Evolocumab is a PCSK9 inhibitor. These follow statin plus ezetimibe if that combination is insufficient or major cardiovascular event risk is high."
+    }
+   ],
+   "idea": "A statin may be offered to someone who already has cardiovascular disease to reduce the risk of a heart attack or stroke."
+  },
+  {
+   "id": "lipids-muscle-pain-review",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Using statins safely",
+   "stem": "A woman taking a statin develops muscle pain and thinks it may be a side effect.",
+   "task": "What should she do?",
+   "options": [
+    {
+     "t": "Speak to a doctor about the symptoms",
+     "role": "key",
+     "rows": [
+      58,
+      59
+     ]
+    },
+    {
+     "t": "Stop taking the statin before seeking advice",
+     "role": "do not",
+     "rows": [
+      59,
+      85
+     ],
+     "why": "Stopping may affect cholesterol levels. The advice is to speak to a doctor or pharmacist first."
+    },
+    {
+     "t": "Keep taking it without discussing the symptoms",
+     "role": "do not",
+     "rows": [
+      59
+     ],
+     "why": "Someone who suspects a side effect should talk to a doctor. The doctor can investigate and may change the dose or prescribe another statin."
+    }
+   ],
+   "idea": "Suspected side effects should prompt a discussion with a doctor, who can check the cause and may change the dose or the statin."
+  },
+  {
+   "id": "lipids-atorvastatin-grapefruit",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Using statins safely",
+   "stem": "A patient who takes atorvastatin asks about changing their diet.",
+   "task": "Which change can increase the chance of the medicine's side effects?",
+   "options": [
+    {
+     "t": "Drinking a lot of grapefruit juice",
+     "role": "key",
+     "rows": [
+      90
+     ]
+    },
+    {
+     "t": "Eating food with unsaturated fat",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      90
+     ],
+     "why": "Foods with unsaturated fat can still be eaten when trying to reduce cholesterol. Too much grapefruit juice is the interaction identified here."
+    },
+    {
+     "t": "Eating less food with saturated fat",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      90
+     ],
+     "why": "Eating less saturated fat is advised to reduce cholesterol. Too much grapefruit juice can increase the chance of atorvastatin's side effects."
+    }
+   ],
+   "idea": "People taking atorvastatin should avoid having too much grapefruit juice, as it can increase the chance of side effects."
+  },
+  {
+   "id": "lipids-ezetimibe-absorption",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How other medicines work",
+   "stem": "A patient starts ezetimibe for high cholesterol.",
+   "task": "Which mechanism lowers cholesterol with this medicine?",
+   "options": [
+    {
+     "t": "Blocking cholesterol absorption in the small intestine",
+     "role": "key",
+     "rows": [
+      67
+     ]
+    },
+    {
+     "t": "Blocking cholesterol synthesis through HMG-CoA reductase",
+     "role": "elsewhere",
+     "rows": [
+      50,
+      67
+     ],
+     "why": "Statins inhibit HMG-CoA reductase and block the body's cholesterol synthesis pathway."
+    },
+    {
+     "t": "Blocking cholesterol synthesis through ATP citrate lyase",
+     "role": "elsewhere",
+     "rows": [
+      67,
+      70
+     ],
+     "why": "Bempedoic acid inhibits ATP citrate lyase, upstream of HMG-CoA reductase."
+    }
+   ],
+   "idea": "Ezetimibe blocks the intestinal NPC1L1 transporter. Less cholesterol reaches the liver and clearance from the blood increases."
+  },
+  {
+   "id": "lipids-inclisiran-target",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How other medicines work",
+   "stem": "A patient starts an injectable lipid-lowering medicine that reduces PCSK9 production by cutting its messenger RNA.",
+   "task": "Which medicine has this mechanism?",
+   "options": [
+    {
+     "t": "Inclisiran injection",
+     "role": "key",
+     "rows": [
+      66,
+      74
+     ]
+    },
+    {
+     "t": "Evolocumab injection",
+     "role": "elsewhere",
+     "rows": [
+      66,
+      71,
+      74
+     ],
+     "why": "Evolocumab is an antibody that blocks PCSK9 binding to liver LDL receptors."
+    },
+    {
+     "t": "Alirocumab injection",
+     "role": "elsewhere",
+     "rows": [
+      66,
+      71,
+      74
+     ],
+     "why": "Alirocumab is an antibody that blocks PCSK9 binding to liver LDL receptors."
+    }
+   ],
+   "idea": "Inclisiran cuts PCSK9 messenger RNA. This reduces PCSK9 production, increases LDL receptors and lowers circulating LDL cholesterol."
+  }
+ ]
+}
