@@ -1,0 +1,146 @@
+{
+ "topic": "Coeliac disease",
+ "writer": "gpt",
+ "questions": [
+  {
+   "id": "coeliac-positive-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Testing and confirmation",
+   "stem": "A person being tested for coeliac disease has a positive blood test.",
+   "task": "What should happen before gluten-free eating starts?",
+   "options": [
+    { "t": "Wait for specialist confirmation", "role": "key", "rows": [7] },
+    { "t": "Start gluten-free eating before specialist confirmation", "role": "do not", "rows": [7], "why": "Row 7 says to wait for specialist confirmation before starting gluten-free eating, even if blood tests are positive." },
+    { "t": "Stop eating gluten while testing continues", "role": "do not", "rows": [7], "why": "Row 7 says to eat gluten during testing and wait for specialist confirmation before changing to gluten-free eating." }
+   ],
+   "idea": "A positive blood test leads to referral, but gluten-free eating should wait until specialist confirmation."
+  },
+  {
+   "id": "coeliac-negative-result",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Testing and confirmation",
+   "stem": "A person with persistent symptoms has a negative coeliac blood test.",
+   "task": "What does the statement say about this result?",
+   "options": [
+    { "t": "It does not exclude coeliac disease", "role": "key", "rows": [7] },
+    { "t": "It rules out coeliac disease", "role": "do not", "rows": [7], "why": "Row 7 says a negative result does not exclude coeliac disease." },
+    { "t": "It confirms coeliac disease", "role": "elsewhere", "rows": [7], "why": "Row 7 says a negative result does not exclude the condition; it does not say the result confirms it." }
+   ],
+   "idea": "A negative result does not exclude coeliac disease, and persistent symptoms may still prompt referral."
+  },
+  {
+   "id": "coeliac-gluten-during-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Testing and confirmation",
+   "stem": "A person is preparing for coeliac testing.",
+   "task": "Which dietary action is advised during testing?",
+   "options": [
+    { "t": "Continue eating gluten", "role": "key", "rows": [7] },
+    { "t": "Stop eating gluten", "role": "do not", "rows": [7], "why": "Row 7 says to eat gluten during testing for accuracy." },
+    { "t": "Start a gluten-free diet before confirmation", "role": "do not", "rows": [7], "why": "Row 7 says to wait for specialist confirmation before starting gluten-free eating." }
+   ],
+   "idea": "The statement says to eat gluten during testing for accuracy."
+  },
+  {
+   "id": "coeliac-blood-test",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Testing and confirmation",
+   "stem": "A person is having an initial coeliac assessment.",
+   "task": "What does the blood test check?",
+   "options": [
+    { "t": "Antibodies", "role": "key", "rows": [7] },
+    { "t": "Small-bowel lining samples", "role": "elsewhere", "rows": [8], "why": "Row 8 describes lining samples taken during a biopsy; row 7 says the blood test checks antibodies." },
+    { "t": "Height, weight, symptoms and diet", "role": "elsewhere", "rows": [10], "why": "Row 10 lists these in an annual GP review, while row 7 says the blood test checks antibodies." }
+   ],
+   "idea": "Coeliac assessment includes a blood test for antibodies."
+  },
+  {
+   "id": "coeliac-biopsy-confirmation",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Testing and confirmation",
+   "stem": "A person is referred for further coeliac assessment.",
+   "task": "Which procedure may confirm the diagnosis?",
+   "options": [
+    { "t": "A small-bowel biopsy", "role": "key", "rows": [8] },
+    { "t": "An annual GP review", "role": "elsewhere", "rows": [10], "why": "Row 10 describes ongoing care; row 8 says a small-bowel biopsy may confirm coeliac disease." },
+    { "t": "A dietitian referral", "role": "elsewhere", "rows": [10], "why": "Row 10 describes dietitian support at diagnosis; row 8 identifies biopsy as a procedure that may confirm the diagnosis." }
+   ],
+   "idea": "A small-bowel biopsy may confirm coeliac disease."
+  },
+  {
+   "id": "coeliac-biopsy-setting",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Testing and confirmation",
+   "stem": "A person with coeliac disease is having a small-bowel biopsy.",
+   "task": "Where is the procedure usually performed?",
+   "options": [
+    { "t": "In hospital with a gastroenterologist", "role": "key", "rows": [8] },
+    { "t": "At an annual GP review appointment", "role": "elsewhere", "rows": [10], "why": "Row 10 describes an annual GP review; row 8 says biopsy is usually performed in hospital by a gastroenterologist." },
+    { "t": "At a dietitian referral appointment", "role": "elsewhere", "rows": [10], "why": "Row 10 describes dietitian support at diagnosis; row 8 gives the biopsy setting and clinician." }
+   ],
+   "idea": "A small-bowel biopsy is usually performed in hospital by a gastroenterologist."
+  },
+  {
+   "id": "coeliac-biopsy-sample",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Testing and confirmation",
+   "stem": "During a coeliac biopsy, an instrument is passed through an endoscope.",
+   "task": "What does the instrument take?",
+   "options": [
+    { "t": "Samples of the small-bowel lining for microscopy", "role": "key", "rows": [8] },
+    { "t": "A blood sample for antibody testing", "role": "elsewhere", "rows": [7], "why": "Row 7 describes a blood test; row 8 says the biopsy instrument takes lining samples for microscopy." },
+    { "t": "Measurements for the annual GP review", "role": "elsewhere", "rows": [10], "why": "Row 10 lists review measurements; row 8 describes the tissue samples taken during biopsy." }
+   ],
+   "idea": "The biopsy instrument takes small-bowel lining samples for microscopy."
+  },
+  {
+   "id": "coeliac-annual-review",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Gluten-free eating and review",
+   "stem": "A person with coeliac disease is attending their annual GP review.",
+   "task": "Which set of items is included in the review?",
+   "options": [
+    { "t": "Height, weight, symptoms and diet", "role": "key", "rows": [10] },
+    { "t": "Endoscope route and biopsy samples", "role": "elsewhere", "rows": [8], "why": "Row 8 describes the biopsy procedure; row 10 lists height, weight, symptoms and diet for annual review." },
+    { "t": "Antibody result and specialist confirmation", "role": "elsewhere", "rows": [7], "why": "Row 7 describes testing and confirmation; row 10 lists the annual review items." }
+   ],
+   "idea": "The annual GP review includes height, weight, symptoms and diet."
+  },
+  {
+   "id": "coeliac-dietitian-timing",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Gluten-free eating and review",
+   "stem": "A person has just been told they have coeliac disease.",
+   "task": "When does the statement say dietitian referral occurs?",
+   "options": [
+    { "t": "At diagnosis", "role": "key", "rows": [10] },
+    { "t": "At every annual GP review", "role": "elsewhere", "rows": [10], "why": "Row 10 places dietitian referral at diagnosis and describes the annual GP review separately." },
+    { "t": "Only after a negative blood test", "role": "elsewhere", "rows": [7, 10], "why": "Rows 7 and 10 describe referral after some test results and dietitian referral at diagnosis; the dietitian timing is not restricted to a negative result." }
+   ],
+   "idea": "Dietitian referral is recommended at diagnosis to help adjust to a balanced gluten-free diet with adequate nutrients."
+  },
+  {
+   "id": "coeliac-dietitian-purpose",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Gluten-free eating and review",
+   "stem": "A dietitian sees a person at coeliac diagnosis.",
+   "task": "What is the stated purpose of the referral?",
+   "options": [
+    { "t": "Help adjust to a balanced gluten-free diet with adequate nutrients", "role": "key", "rows": [10] },
+    { "t": "Confirm diagnosis by taking a small-bowel lining sample", "role": "elsewhere", "rows": [8], "why": "Row 8 says a biopsy may confirm the diagnosis; row 10 says the dietitian helps with a balanced gluten-free diet and adequate nutrients." },
+    { "t": "Review height, weight, symptoms and diet", "role": "elsewhere", "rows": [10], "why": "Row 10 lists these as annual GP review items; it gives dietary adjustment as the dietitian's purpose." }
+   ],
+   "idea": "The dietitian helps adjust the diet to be balanced, gluten-free and adequate in nutrients."
+  }
+ ]
+}

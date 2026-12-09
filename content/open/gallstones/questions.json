@@ -1,0 +1,146 @@
+{
+ "topic": "Gallstones",
+ "writer": "gpt",
+ "questions": [
+  {
+   "id": "gallstones-incidental-finding",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A scan for another problem shows stones in a person without symptoms.",
+   "task": "How does the statement describe this finding?",
+   "options": [
+    { "t": "Gallstones may be found incidentally on a scan or X-ray", "role": "key", "rows": [5] },
+    { "t": "Ultrasound and blood testing may be used for symptomatic stones", "role": "elsewhere", "rows": [5], "why": "Row 5 describes ultrasound and blood testing for people with symptoms; this person has no symptoms and the finding was incidental." },
+    { "t": "They are not found incidentally on scans or X-rays", "role": "do not", "rows": [5], "why": "Row 5 says stones without symptoms may be found incidentally on a scan or X-ray for another problem." }
+   ],
+   "idea": "Gallstones without symptoms may be found incidentally on a scan or X-ray for another problem."
+  },
+  {
+   "id": "gallstones-symptom-tests",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A person with gallstones has symptoms.",
+   "task": "Which tests may be used?",
+   "options": [
+    { "t": "Ultrasound and blood testing", "role": "key", "rows": [5] },
+    { "t": "An incidental scan or X-ray without symptoms", "role": "elsewhere", "rows": [5], "why": "Row 5 describes incidental scan or X-ray findings for stones without symptoms; people with symptoms may have ultrasound and blood testing." },
+    { "t": "No blood test is used for symptomatic stones", "role": "elsewhere", "rows": [5], "why": "Row 5 says people with symptoms may have ultrasound and blood testing." }
+   ],
+   "idea": "People with gallstone symptoms may have an ultrasound and blood testing."
+  },
+  {
+   "id": "gallstones-asymptomatic-treatment",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A person has gallstones but no symptoms or complications.",
+   "task": "What does the statement say?",
+   "options": [
+    { "t": "No treatment may be needed", "role": "key", "rows": [6] },
+    { "t": "Gallbladder removal is mainly needed", "role": "elsewhere", "rows": [6], "why": "Row 6 says asymptomatic gallstones may need no treatment; gallbladder removal mainly treats symptoms, complications or common bile duct stones." },
+    { "t": "ERCP to clear a common bile duct stone", "role": "elsewhere", "rows": [7], "why": "Row 7 describes ERCP for common bile duct stones; this person has no symptoms or complications." }
+   ],
+   "idea": "Asymptomatic gallstones may need no treatment."
+  },
+  {
+   "id": "gallstones-symptomatic-treatment",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A person with gallstones develops symptoms.",
+   "task": "Which treatment may be needed?",
+   "options": [
+    { "t": "Mainly surgical gallbladder removal", "role": "key", "rows": [6] },
+    { "t": "No treatment because symptoms are present", "role": "do not", "rows": [6], "why": "Row 6 says symptoms may need treatment, mainly surgical gallbladder removal." },
+    { "t": "Pain relief while awaiting surgery", "role": "elsewhere", "rows": [8], "why": "Row 8 describes pain relief while awaiting surgery; row 6 says treatment is mainly surgical gallbladder removal." }
+   ],
+   "idea": "Symptoms, complications or common bile duct stones may need treatment, mainly surgical gallbladder removal."
+  },
+  {
+   "id": "gallstones-ercp",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Common bile duct stones",
+   "stem": "A person has a common bile duct stone.",
+   "task": "Which procedure may clear it?",
+   "options": [
+    { "t": "ERCP may clear such stones", "role": "key", "rows": [7] },
+    { "t": "Gallbladder removal is the main treatment", "role": "elsewhere", "rows": [6], "why": "Row 6 says gallbladder removal is the main treatment; row 7 says common bile duct stones may be cleared by ERCP." },
+    { "t": "A low-fat diet while awaiting surgery", "role": "elsewhere", "rows": [7, 8], "why": "Row 8 advises a low-fat diet while awaiting surgery; row 7 says ERCP may clear common bile duct stones." }
+   ],
+   "idea": "Common bile duct stones may be cleared by ERCP."
+  },
+  {
+   "id": "gallstones-ercp-duct-opening",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Common bile duct stones",
+   "stem": "A person with a common bile duct stone has ERCP.",
+   "task": "What happens to the duct opening?",
+   "options": [
+    { "t": "The opening is widened to let stones pass", "role": "key", "rows": [7] },
+    { "t": "The opening is left unchanged while the gallbladder is removed", "role": "elsewhere", "rows": [6, 7], "why": "Row 7 says the duct opening is widened to let stones pass; row 6 describes gallbladder removal as a separate treatment." },
+    { "t": "The opening is used to check blood results", "role": "elsewhere", "rows": [5, 7], "why": "Row 5 describes blood testing; row 7 says ERCP widens the duct opening to let stones pass." }
+   ],
+   "idea": "During ERCP, the duct opening is widened to let stones pass."
+  },
+  {
+   "id": "gallstones-diet-advice",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Awaiting surgery and complications",
+   "stem": "A person with gallstones is awaiting surgery and asks about food.",
+   "task": "Which advice may be given?",
+   "options": [
+    { "t": "Avoid foods that trigger symptoms or eat a low-fat diet", "role": "key", "rows": [8] },
+    { "t": "Eat a high-fat diet to bring on symptoms", "role": "do not", "rows": [8], "why": "Row 8 says people may avoid symptom-triggering foods or be advised to eat a low-fat diet." },
+    { "t": "Choose a high-fat diet while awaiting surgery", "role": "do not", "rows": [8], "why": "Row 8 says people may be advised to eat a low-fat diet." }
+   ],
+   "idea": "People awaiting gallstone surgery may avoid symptom-triggering foods or be advised to eat a low-fat diet."
+  },
+  {
+   "id": "gallstones-rare-complications",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Awaiting surgery and complications",
+   "stem": "A person asks how often gallstone complications occur.",
+   "task": "How does the statement describe their frequency?",
+   "options": [
+    { "t": "They are rare", "role": "key", "rows": [9] },
+    { "t": "They are common", "role": "elsewhere", "rows": [9], "why": "Row 9 describes gallstone complications as rare." },
+    { "t": "Most silent stones cause complications", "role": "elsewhere", "rows": [2, 9], "why": "Row 2 says most people have no symptoms; row 9 describes complications as rare." }
+   ],
+   "idea": "Gallstone complications are rare."
+  },
+  {
+   "id": "gallstones-jaundice-visibility",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Awaiting surgery and complications",
+   "stem": "A person with gallstone complications develops jaundice.",
+   "task": "Which feature may be harder to see on brown or black skin?",
+   "options": [
+    { "t": "Yellowing of the skin", "role": "key", "rows": [9] },
+    { "t": "Itching", "role": "elsewhere", "rows": [9], "why": "Row 9 says yellow skin can be harder to see on brown or black skin; it lists itching as another jaundice feature." },
+    { "t": "Dark urine", "role": "elsewhere", "rows": [9], "why": "Row 9 says yellow skin can be harder to see on brown or black skin; dark urine is another listed feature." }
+   ],
+   "idea": "Yellow skin can be harder to see in brown or black skin."
+  },
+  {
+   "id": "gallstones-blockage-complication",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Awaiting surgery and complications",
+   "stem": "A blockage from gallstones causes a serious complication.",
+   "task": "Which serious complication of blockage is listed?",
+   "options": [
+    { "t": "Cholecystitis linked to blockage", "role": "key", "rows": [9] },
+    { "t": "Itching with dark urine from the blockage", "role": "elsewhere", "rows": [9], "why": "Row 9 identifies cholecystitis as a complication; itching and dark urine are described as features of jaundice." },
+    { "t": "Yellow eyes with pale stool from blockage", "role": "elsewhere", "rows": [9], "why": "Row 9 identifies cholecystitis as a complication; yellow eyes and pale stool are described as features of jaundice." }
+   ],
+   "idea": "A blockage can lead to serious cholecystitis, pancreatitis or jaundice."
+  }
+ ]
+}

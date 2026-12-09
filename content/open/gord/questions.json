@@ -1,0 +1,146 @@
+{
+ "topic": "GORD",
+ "writer": "gpt",
+ "questions": [
+  {
+   "id": "gord-heartburn-cause",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What reflux means",
+   "stem": "A person describes burning in the chest called heartburn.",
+   "task": "What causes this symptom?",
+   "options": [
+    { "t": "Stomach acid moving towards the throat", "role": "key", "rows": [2] },
+    { "t": "Repeated reflux being termed gastro-oesophageal reflux disease", "role": "elsewhere", "rows": [2], "why": "Row 2 says acid moving towards the throat causes heartburn; repeated reflux may be termed gastro-oesophageal reflux disease." },
+    { "t": "An unpleasant sour taste from stomach acid", "role": "elsewhere", "rows": [3], "why": "Row 3 describes sour taste as another symptom; row 2 identifies acid moving towards the throat as the cause of heartburn." }
+   ],
+   "idea": "Stomach acid moving towards the throat causes heartburn."
+  },
+  {
+   "id": "gord-repeated-reflux",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What reflux means",
+   "stem": "A person has repeated stomach acid moving towards the throat.",
+   "task": "What term may describe this repeated movement?",
+   "options": [
+    { "t": "Gastro-oesophageal reflux disease", "role": "key", "rows": [2] },
+    { "t": "Gastric acid moving towards the throat", "role": "elsewhere", "rows": [2], "why": "Row 2 describes that movement as the cause of heartburn, while repeated reflux may be termed gastro-oesophageal reflux disease." },
+    { "t": "Chest burning called heartburn", "role": "elsewhere", "rows": [2], "why": "Row 2 calls the burning sensation heartburn and says repeated reflux may be termed gastro-oesophageal reflux disease." }
+   ],
+   "idea": "Repeated reflux may be termed gastro-oesophageal reflux disease."
+  },
+  {
+   "id": "gord-burning-location",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Symptoms",
+   "stem": "A person with acid reflux reports a burning sensation.",
+   "task": "Where is this burning chiefly felt?",
+   "options": [
+    { "t": "In the middle of the chest", "role": "key", "rows": [3] },
+    { "t": "As an unpleasant sour taste", "role": "elsewhere", "rows": [3], "why": "Row 3 distinguishes burning in the middle of the chest from the unpleasant sour taste." },
+    { "t": "As bloating and nausea", "role": "elsewhere", "rows": [3], "why": "Row 3 lists bloating and nausea as other symptoms; it describes the chief burning as being in the middle of the chest." }
+   ],
+   "idea": "Acid reflux chiefly causes burning in the middle of the chest."
+  },
+  {
+   "id": "gord-sour-taste",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Symptoms",
+   "stem": "A person with acid reflux notices an unpleasant taste.",
+   "task": "What taste is described?",
+   "options": [
+    { "t": "A sour taste from stomach acid", "role": "key", "rows": [3] },
+    { "t": "Burning in the middle of the chest", "role": "elsewhere", "rows": [3], "why": "Row 3 describes chest burning as another symptom; the unpleasant taste it names is sour." },
+    { "t": "Recurrent cough or hiccups", "role": "elsewhere", "rows": [3], "why": "Row 3 lists cough or hiccups as other symptoms; the taste it describes is sour." }
+   ],
+   "idea": "An unpleasant sour taste from stomach acid can occur with acid reflux."
+  },
+  {
+   "id": "gord-occasional-heartburn",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Possible triggers",
+   "stem": "A person asks how the statement describes occasional heartburn.",
+   "task": "Which description is given?",
+   "options": [
+    { "t": "Common and often unexplained", "role": "key", "rows": [4] },
+    { "t": "Uncommon and usually explained", "role": "elsewhere", "rows": [4], "why": "Row 4 says occasional heartburn is common and often unexplained." },
+    { "t": "Rare and usually unexplained", "role": "elsewhere", "rows": [4], "why": "Row 4 describes occasional heartburn as common, not rare." }
+   ],
+   "idea": "Occasional heartburn is common and often unexplained."
+  },
+  {
+   "id": "gord-medicine-trigger",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Possible triggers",
+   "stem": "A person with occasional heartburn asks which medicine may worsen it.",
+   "task": "Which medicine is listed as a possible factor?",
+   "options": [
+    { "t": "Ibuprofen", "role": "key", "rows": [4] },
+    { "t": "Antacids", "role": "elsewhere", "rows": [6], "why": "Row 6 says antacids briefly relieve heartburn symptoms; row 4 lists ibuprofen as a possible cause or worsening factor." },
+    { "t": "Alginates", "role": "elsewhere", "rows": [6], "why": "Row 6 says alginates briefly relieve heartburn symptoms; row 4 lists ibuprofen as a possible cause or worsening factor." }
+   ],
+   "idea": "Ibuprofen is among the medicines that may cause or worsen occasional heartburn."
+  },
+  {
+   "id": "gord-pharmacy-relief",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Pharmacy relief",
+   "stem": "A person has recurrent heartburn and asks a pharmacist about symptom relief.",
+   "task": "Which medicines may the pharmacist discuss?",
+   "options": [
+    { "t": "Antacids or alginates", "role": "key", "rows": [6] },
+    { "t": "Gastroscopy or bacteria testing", "role": "elsewhere", "rows": [9], "why": "Row 9 describes specialist referral options for severe or medicine-resistant symptoms; row 6 says a pharmacist can advise about antacids or alginates." },
+    { "t": "Gastric or oesophageal surgery", "role": "elsewhere", "rows": [9], "why": "Row 9 describes surgery as a possible specialist option; row 6 identifies antacids or alginates for pharmacy advice." }
+   ],
+   "idea": "People with recurrent heartburn can ask a pharmacist about antacids or alginates."
+  },
+  {
+   "id": "gord-meal-timing",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Pharmacy relief",
+   "stem": "A person with recurrent heartburn chooses an antacid or alginate.",
+   "task": "When may it work for longer?",
+   "options": [
+    { "t": "With or soon after meals", "role": "key", "rows": [6] },
+    { "t": "Only before meals", "role": "elsewhere", "rows": [6], "why": "Row 6 says these medicines are preferably taken with or soon after meals, when heartburn is most likely." },
+    { "t": "After regular long-term use", "role": "do not", "rows": [6], "why": "Row 6 says they should not be used regularly for long periods." }
+   ],
+   "idea": "Antacids or alginates may work for longer when taken with or soon after meals."
+  },
+  {
+   "id": "gord-gp-assessment",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "GP and specialist care",
+   "stem": "A person with heartburn says food is sticking.",
+   "task": "What should they do?",
+   "options": [
+    { "t": "Contact the GP for an assessment", "role": "key", "rows": [7] },
+    { "t": "Ask a pharmacist about antacids", "role": "elsewhere", "rows": [6, 7], "why": "Row 7 lists food sticking as a reason for GP assessment; row 6 describes pharmacy advice for recurrent heartburn." },
+    { "t": "Seek specialist treatment for reflux", "role": "elsewhere", "rows": [9], "why": "Row 9 describes specialist options for severe or medicine-resistant symptoms; row 7 advises GP assessment for food sticking." }
+   ],
+   "idea": "Food sticking is one of the symptoms for which the NHS advises GP assessment."
+  },
+  {
+   "id": "gord-gastroscopy",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "GP and specialist care",
+   "stem": "A person has severe or medicine-resistant reflux symptoms and is referred to a specialist.",
+   "task": "Which specialist test is listed for these symptoms?",
+   "options": [
+    { "t": "Gastroscopy with a small camera", "role": "key", "rows": [9] },
+    { "t": "Bacteria tests with antibiotics and a PPI", "role": "elsewhere", "rows": [9], "why": "Row 9 lists bacteria testing as a separate specialist option; gastroscopy is the test using a small camera." },
+    { "t": "Gastric or oesophageal surgery to stop reflux", "role": "elsewhere", "rows": [9], "why": "Row 9 lists surgery as an option to stop reflux; it is not the camera test described as gastroscopy." }
+   ],
+   "idea": "Gastroscopy uses a small camera passed down the throat into the stomach."
+  }
+ ]
+}
