@@ -1,0 +1,42 @@
+name: Tests
+# Kept small because the private repo's Actions minutes run out (21 Nov and 30 Nov 2026). A run takes about 3 minutes
+# (median 192 s over 40 runs, 19–21 Nov), billed as about 4.
+# - Pull requests only, once per PR: a new push cancels the run still going for that PR.
+#   Main is not tested again after a merge; the PR's run was the check. Run it by hand from the Actions tab if needed.
+# - Skipped when a PR only changes docs (Markdown outside content/, the claude/ notes, text files).
+#   content/**/*.md still runs: the export scan reads those files.
+# - Locally, always: NODE_PATH=$(npm root -g) node tests/run.mjs
+on:
+  pull_request:
+    paths:
+      - '**'
+      - '!**/*.md'
+      - '!*.md'
+      - '!claude/**'
+      - '!**/*.txt'
+      - 'content/**'
+  workflow_dispatch:
+concurrency:
+  group: tests-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20 # the full suite takes about 13 minutes on a runner now (7 Dec 2026); 12 cut most runs off
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # tests/cache-version.test.js compares app/ with origin/main, which a depth-1 checkout does not have
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      # The browser download is the slowest step: keep it between runs.
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
+      - run: node tools/check-claims.mjs content
