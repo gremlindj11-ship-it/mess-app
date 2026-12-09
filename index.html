@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'self' mailto:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Mess</title>
+<meta name="description" content="The free study hub for med students. Conditions taught as short stories you tap through, testing you as you go. No sign-up.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#12264F"><link rel="icon" href="app/assets/mess-icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="app/assets/mess-icon-apple.png"><link href="app/fonts/fonts.css" rel="stylesheet"><link rel="stylesheet" href="site.css">
+
+<script src="app/js/mailpanel.js" defer></script>
+<script src="site-visits.js" defer></script>
+<script src="home.js" defer></script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<div class="navy">
+<header class="top"><div class="topin"><a class="logo" href="index.html">Mess<span class="stop" aria-hidden="true"></span></a><nav aria-label="Site"><a href="help.html">Help</a></nav></div></header>
+<main id="main">
+<section class="hero">
+  <h1>Revision's a mess<span class="stop" aria-hidden="true"></span><span class="vh">.</span></h1>
+  <p class="lede">Conditions as short stories you tap through, tests built in.</p>
+  <p><a class="btn go" href="app/">Open Mess</a></p>
+  <p class="promise">Free. No sign-up. Stays on your device.</p>
+</section>
+</main>
+</div>
+<div class="page">
+
+<section class="how" aria-labelledby="how-h">
+  <h2 id="how-h" class="vh">How a story works</h2>
+  <ol class="outline" aria-label="The parts of a story, and why each is there">
+    <li class="ob"><span class="olab">The big idea</span><p class="owhat">The whole condition in one breath.</p><p class="owhy">Who gets it, what goes wrong, what happens next. Everything after hangs off it.</p></li>
+    <li class="ob"><span class="olab">Steps</span><p class="owhat">Bite-sized. One idea each.</p><p class="owhy">Each step leads to the next, so it reads like a plot, not a list.</p></li>
+    <li class="ob"><span class="olab">Test me on this</span><p class="owhat">A quick quiz while it’s still fresh.</p><p class="owhy">Dragging it out of your head beats reading it twice. Miss one and the step remembers.</p></li>
+    <li class="ob"><span class="olab">Links</span><p class="owhat">Conditions that mention each other link to each other.</p><p class="owhy">Tap one and you’re there. Medicine’s one big web, so revise it like one.</p></li>
+    <li class="ob"><span class="olab">If you remember nothing else</span><p class="owhat">Three lines to cling to.</p><p class="owhy">For the night before, when the rest has gone.</p></li>
+  </ol>
+  <p class="howsay">Every part of a story is there for a reason. <a class="more" href="app/topic-hypertension">See a real one →</a></p>
+</section>
+
+<section class="knows" aria-labelledby="more-h">
+  <div class="moregrid">
+    <div class="moresay">
+      <h2 id="more-h">Mess knows <span class="roll"><span class="rl">what today looks like.</span></span></h2>
+      <div class="moredescs">
+        <p>Ward round, questions at lunch, twelve cards due, and whatever your email just moved. Open Mess inside Claude and your day lands in one place.</p>
+        <p>Your scores read like an obs chart: whatever’s slipping gets flagged first. Tap it and practise exactly that.</p>
+        <p>Drop in slides, Anki decks or whatever ChatGPT made you. Mess files them by topic and skips the repeats.</p>
+        <p>Exam questions, prescribing, flashcards, OSCE stations, and a consultant who keeps asking why.</p>
+      </div>
+      <div class="picks" role="tablist" aria-label="More of what Mess does">
+        <button type="button" role="tab" id="m1" aria-controls="v1" aria-selected="true" data-say="what today looks like.">Today</button>
+        <button type="button" role="tab" id="m2" aria-controls="v2" aria-selected="false" data-say="where you’re weakest.">Stats</button>
+        <button type="button" role="tab" id="m3" aria-controls="v3" aria-selected="false" data-say="where your slides belong.">Your notes</button>
+        <button type="button" role="tab" id="m4" aria-controls="v4" aria-selected="false" data-say="what to ask you next.">Practice</button>
+      </div>
+    </div>
+    <div class="views">
+      <div class="v" id="v1" role="tabpanel" aria-labelledby="m1">
+        <p class="vlabel">Tuesday</p>
+        <ol class="dayb">
+          <li><time>08:30</time><span>Ward round</span></li>
+          <li><time>10:00</time><span>OSCE slot, moved <small>Email from the Year 5 office, 07:40</small></span></li>
+          <li class="own"><time>12:15</time><span>Ten questions</span></li>
+          <li class="own"><time>17:15</time><span>12 flashcards due</span></li>
+        </ol>
+      </div>
+      <div class="v" id="v2" role="tabpanel" aria-labelledby="m2" hidden>
+        <p class="vlabel">Stats, by area <small>example</small></p>
+        <ul class="bars">
+          <li><span>Respiratory</span><u style="--v:62%"></u><em>62%</em></li>
+          <li><span>Cardiology</span><u style="--v:74%"></u><em>74%</em></li>
+          <li class="low"><span>Neurology <b>Start here</b></span><u style="--v:54%"></u><em>54%</em></li>
+          <li><span>Renal</span><u style="--v:81%"></u><em>81%</em></li>
+          <li><span>Endocrine</span><u style="--v:77%"></u><em>77%</em></li>
+        </ul>
+      </div>
+      <div class="v" id="v3" role="tabpanel" aria-labelledby="m3" hidden>
+        <p class="vlabel">lecture-3.pdf, filed</p>
+        <ul class="filed">
+          <li><b>Atrial fibrillation</b><span>4 points, 5 cards, 2 questions</span></li>
+          <li><b>Pneumonia</b><span>3 points, 4 cards, 1 question</span></li>
+          <li><b>Gout</b><span>2 points, 3 cards</span></li>
+        </ul>
+      </div>
+      <div class="v" id="v4" role="tabpanel" aria-labelledby="m4" hidden>
+        <p class="vlabel">Practice</p>
+        <ul class="filed">
+          <li><b>Questions</b><span>Every answer comes with a reason</span></li>
+          <li><b>Flashcards</b><span>Back when they’re due</span></li>
+          <li><b>Prescribing</b><span>Write it, calculate it, read the data</span></li>
+          <li><b>OSCE</b><span>With your AI, or a friend</span></li>
+          <li><b>Consultant</b><span>Asks why. Then asks why again</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="facts" aria-label="Three facts">
+  <ul>
+    <li><b>Free, for good.</b>For students who feel the cost most.</li>
+    <li><b>Yours, on your device.</b>No account needed.</li>
+    <li><b>Works with no signal.</b>After you’ve opened it once.</li>
+  </ul>
+</section>
+
+<footer>
+  <p class="links"><a href="help.html">Help</a><a href="help.html#sources">Where the content comes from</a><a href="help.html#free">Why it's free</a><a href="help.html#ai">Using your own AI</a><a href="mailto:hello@messmed.co.uk?subject=A%20message%20about%20Mess">Message Sofia</a></p>
+  <p class="privacy">This website counts visits, with no cookies and nothing that identifies you. Your work is stored only on this device. It leaves only through the things listed in <a href="help.html#leaves">Your data</a>, like your own AI. <a href="help.html#privacy">What is counted, and how to turn it off</a></p>
+</footer>
+</div>
+</body></html>

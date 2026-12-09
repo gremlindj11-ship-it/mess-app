@@ -1,0 +1,356 @@
+{
+ "topic": "Infective endocarditis",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "ie-bloodstream-entry",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How the infection reaches the heart",
+   "stem": "A patient with endocarditis asks how an organism can reach the heart after dental treatment.",
+   "task": "Which route is described in endocarditis?",
+   "options": [
+    {
+     "t": "It enters the bloodstream through the mouth and travels to the heart",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "It spreads from mouth to heart without entering the bloodstream",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Organisms can enter the blood through the mouth during a dental procedure and subsequently reach the heart."
+    },
+    {
+     "t": "It begins in the heart and spreads to the mouth before entering blood",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Entry can occur through the mouth. The organism then travels in the blood to the heart."
+    }
+   ],
+   "idea": "Endocarditis usually develops when bacteria or fungi enter the bloodstream through the mouth or skin and travel to the heart."
+  },
+  {
+   "id": "ie-artificial-valve-risk",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who is at higher risk",
+   "stem": "A person with an artificial heart valve asks what it means for their endocarditis risk.",
+   "task": "Which explanation is accurate?",
+   "options": [
+    {
+     "t": "The risk is higher in people with an artificial valve",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "The risk is lower in people with an artificial valve",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "People with an artificial heart valve are at higher risk of endocarditis."
+    },
+    {
+     "t": "The risk is the same with or without an artificial valve",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "An artificial heart valve is among the listed factors associated with a higher risk."
+    }
+   ],
+   "idea": "Endocarditis risk is higher in people with conditions such as heart valve disease and in those with an artificial valve."
+  },
+  {
+   "id": "ie-symptom-time-course",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the infection shows",
+   "stem": "A clinician assesses someone with possible endocarditis. The person asks how quickly the symptoms can start.",
+   "task": "Which description fits the condition?",
+   "options": [
+    {
+     "t": "Symptoms often build over weeks or months but can start over a few days",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Symptoms generally start over a few days and cannot take weeks to appear",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Symptoms often develop slowly over weeks or months."
+    },
+    {
+     "t": "Symptoms take weeks or months to appear and cannot start over a few days",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Although symptoms often develop slowly, they sometimes appear quickly over a few days."
+    }
+   ],
+   "idea": "Endocarditis symptoms often develop over weeks or months. Sometimes they appear quickly over a few days."
+  },
+  {
+   "id": "ie-contact-for-symptoms",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How the infection shows",
+   "stem": "A woman who previously had endocarditis develops a fever and heavy night sweats. She asks how to get help for a possible recurrence.",
+   "task": "Which service should she contact?",
+   "options": [
+    {
+     "t": "NHS 111 by telephone or online",
+     "role": "key",
+     "rows": [
+      10,
+      22,
+      25
+     ]
+    },
+    {
+     "t": "999 for an ambulance now",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "Possible stroke symptoms need an immediate 999 call. For symptoms suggesting endocarditis itself, the advice is to get help from NHS 111."
+    },
+    {
+     "t": "The routine recovery clinic at her next check-up",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      22,
+      25
+     ],
+     "why": "Regular recovery check-ups are needed. Possible symptoms of recurrence need prompt help through NHS 111."
+    }
+   ],
+   "idea": "People who have had endocarditis are more likely to get it again. Get help promptly from NHS 111 if symptoms suggest endocarditis."
+  },
+  {
+   "id": "ie-duke-information",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How doctors investigate",
+   "stem": "A clinician applies the modified Duke criteria to a patient with suspected infective endocarditis.",
+   "task": "Which information do these criteria combine?",
+   "options": [
+    {
+     "t": "Clinical findings, microbiology and imaging",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "Clinical findings and microbiology without imaging",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Imaging is part of the criteria. It can show anatomical findings such as vegetations and associated complications."
+    },
+    {
+     "t": "Clinical findings and imaging without microbiology",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Microbiology is part of the criteria. Blood cultures play a main role in diagnosis alongside imaging."
+    }
+   ],
+   "idea": "The modified Duke criteria combine clinical, microbiological and imaging information. Blood cultures and imaging tests are central to diagnosis."
+  },
+  {
+   "id": "ie-prosthetic-valve-imaging",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How doctors investigate",
+   "stem": "A patient with an artificial valve has suspected endocarditis. A transthoracic echocardiogram is negative.",
+   "task": "Which test can better show local abnormalities in this situation?",
+   "options": [
+    {
+     "t": "Transoesophageal echocardiography",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Transthoracic echocardiography again as the sole test",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Transthoracic echocardiography is the main initial imaging test. Transoesophageal echocardiography better detects and characterises local abnormalities, particularly after a negative study or with prosthetic infection."
+    },
+    {
+     "t": "Chest CT to look for pulmonary emboli",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      15
+     ],
+     "why": "Pulmonary emboli on chest CT can help diagnose certain forms of right-sided endocarditis. Transoesophageal echocardiography better characterises local valve abnormalities."
+    }
+   ],
+   "idea": "Transoesophageal echocardiography better detects and characterises local abnormalities, particularly with a negative transthoracic study, local complications, prosthetic valve infection or an infection associated with a cardiac device."
+  },
+  {
+   "id": "ie-vegetation-emboli",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "A patient with infective endocarditis has a valve vegetation and develops distant emboli.",
+   "task": "Which change in the vegetation can cause these emboli?",
+   "options": [
+    {
+     "t": "Pieces of the vegetation break away",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "The vegetation invades the tissue to which it is attached",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Local invasion can destroy valves and impair haemodynamics. Emboli result when fragments of the friable vegetation detach."
+    },
+    {
+     "t": "Continued growth releases bacteria into the blood",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Vegetation growth can cause continuous bacteraemia that seeds distant infections. Emboli result from fragments of the vegetation breaking away."
+    }
+   ],
+   "idea": "Pieces of a friable vegetation can detach and cause distant emboli, with substantial effects on function and prognosis."
+  },
+  {
+   "id": "ie-possible-stroke",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "A person with endocarditis suddenly develops a drooping face and slurred speech.",
+   "task": "What should the person with them do now?",
+   "options": [
+    {
+     "t": "Call 999 immediately",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Call NHS 111 about the new symptoms",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "NHS 111 is the route for symptoms of endocarditis itself. Sudden facial weakness and slurred speech are possible stroke symptoms and require an immediate 999 call."
+    },
+    {
+     "t": "Wait until the next scheduled check-up",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      23
+     ],
+     "why": "Scheduled check-ups are needed for recovery monitoring. Possible stroke needs immediate treatment."
+    }
+   ],
+   "idea": "Stroke can complicate endocarditis. Call 999 immediately for possible stroke symptoms such as facial weakness or slurred speech."
+  },
+  {
+   "id": "ie-recovery-checks",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How recovery and prevention fit together",
+   "stem": "A patient recovering from endocarditis asks how the team will make sure that the infection has gone and look for damage.",
+   "task": "Which follow-up plan is needed?",
+   "options": [
+    {
+     "t": "Regular checks and blood tests during and after recovery",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Blood tests during recovery but no planned checks afterward",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Regular checks and blood tests are needed after recovery as well as during it."
+    },
+    {
+     "t": "Assessment only if symptoms of recurrence develop",
+     "role": "do not",
+     "rows": [
+      20,
+      25
+     ],
+     "why": "Possible recurrence needs prompt assessment. Regular checks and blood tests are also needed during and after recovery."
+    }
+   ],
+   "idea": "Regular checks and blood tests during and after recovery make sure infection has gone and look for damage that could cause complications such as heart failure."
+  },
+  {
+   "id": "ie-dental-risk-reduction",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How recovery and prevention fit together",
+   "stem": "A person at higher risk of endocarditis asks which dental care can lower their chance of getting it.",
+   "task": "What advice should they follow?",
+   "options": [
+    {
+     "t": "Care for teeth and gums and have regular dental check-ups",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Skip dental check-ups unless dental symptoms develop",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Regular dental check-ups and good care of teeth and gums can reduce endocarditis risk in people at higher risk."
+    },
+    {
+     "t": "Discuss dental procedures with a doctor in place of regular dental checks",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "People at higher risk may be advised to speak to a doctor before procedures. Regular dental check-ups and looking after teeth and gums still help lower the risk."
+    }
+   ],
+   "idea": "People at higher risk can lower their chance of endocarditis by caring for teeth and gums and having regular dental check-ups."
+  }
+ ]
+}
