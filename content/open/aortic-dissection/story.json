@@ -1,0 +1,156 @@
+{
+ "topic": "Aortic dissection",
+ "shape": "emergency",
+ "writer": "gpt",
+ "from": "the agreed open-source statements",
+ "covers": "It covers the tear, anatomical types, risk factors, presentation and limitations of tests.",
+ "not_covered": "The gaps list topics outside the agreed statements.",
+ "idea": "Blood entering the media through an intimal tear creates a flap that divides the vessel into true and false lumens. Stanford classification depends on whether the ascending aorta is involved.",
+ "idea_rows": [
+  19,
+  3
+ ],
+ "steps": [
+  {
+   "h": "Where the tear leads",
+   "section": "Pathophysiology",
+   "pts": [
+    {
+     "row": 2
+    },
+    {
+     "row": 19
+    }
+   ]
+  },
+  {
+   "h": "How the types differ",
+   "section": "Pathophysiology",
+   "bridge": "The location of the dissection helps classify it.",
+   "pts": [
+    {
+     "row": 3,
+     "short": "Dissection can be classified by anatomy or onset. The commonest anatomical systems are DeBakey (where the tear starts) and Stanford (ascending aorta involved or not)."
+    },
+    {
+     "row": 4,
+     "short": "Types depend on site and/or tear origin and extent. Stanford A (DeBakey I/II) involves ascending aorta; B (IIIa/IIIb) descending thoracic and abdominal aorta."
+    }
+   ],
+   "table": {
+    "cap": "Two Stanford types",
+    "head": [
+     "Type",
+     "Distribution",
+     "DeBakey"
+    ],
+    "rows": [
+     [
+      "A",
+      "Involves the ascending aorta",
+      "I and II"
+     ],
+     [
+      "B",
+      "Involves the descending aorta, not the ascending aorta",
+      "IIIa and IIIb"
+     ]
+    ],
+    "claims": [
+     4
+    ],
+    "rule": "Ascending aortic involvement identifies Stanford type A."
+   }
+  },
+  {
+   "h": "Who is at higher risk",
+   "section": "Pathophysiology",
+   "bridge": "In pregnancy, inherited aortic disease such as Marfan syndrome is the biggest risk factor.",
+   "pts": [
+    {
+     "row": 5
+    },
+    {
+     "row": 6
+    },
+    {
+     "row": 8,
+     "short": "Pregnancy brings haemodynamic and rapid hormonal changes, raising thoracic aortic aneurysm/dissection risk. Genetic/environmental wall damage also raises risk."
+    }
+   ]
+  },
+  {
+   "h": "How it can present",
+   "section": "Presentation",
+   "bridge": "Acute, severe tearing pain in the chest or back is the classic presentation.",
+   "pts": [
+    {
+     "row": 9
+    },
+    {
+     "row": 10,
+     "short": "Most type A cases give sudden sharp or stabbing chest pain; type B presents with local back pain or pain migrating to the abdomen, suggesting distal extension."
+    },
+    {
+     "row": 13,
+     "short": "Presentation varies with age, comorbidities and complexity. Examine to consider and rule out ischaemia/malperfusion of brain, viscera, organs, cord and limbs."
+    }
+   ]
+  },
+  {
+   "h": "What tests can miss",
+   "section": "Investigations",
+   "bridge": "D-dimer is much higher in dissection than in other causes of chest pain such as acute coronary syndrome, though not pulmonary embolism.",
+   "pts": [
+    {
+     "row": 14
+    },
+    {
+     "row": 16
+    },
+    {
+     "row": 17,
+     "short": "D-dimer is significantly higher in acute aortic dissection than in other conditions with prominent chest pain (e.g. ACS), except acute pulmonary embolism."
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "Stanford type A involves the ascending aorta. Type B involves the descending aorta.",
+  "Type A dissection usually gives sudden sharp or stabbing chest pain; type B gives localised back pain or pain moving to the abdomen."
+ ],
+ "remember_rows": [
+  [
+   4
+  ],
+  [
+   10
+  ]
+ ],
+ "gaps": [
+  { "t": "How dissections that start in the arch without involving the ascending aorta are classified" },
+  {
+   "t": "First-line imaging and escalation pathways for suspected dissection"
+  },
+  {
+   "t": "Medical stabilisation, operative or endovascular treatment, and follow-up"
+  },
+  {
+   "t": "Distinguishing dissection from other acute causes of chest pain using a validated pathway"
+  }
+ ],
+ "moves": [
+  {
+   "move": "cause first",
+   "step": 1
+  },
+  {
+   "move": "tell apart",
+   "step": 2
+  },
+  {
+   "move": "illness script",
+   "step": 4
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+# Sepsis: how much of the topic has an agreed statement
+
+Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
+
+- Statements written: 20. Checked by at least one checker: 20. **Agreed by two: 12.**
+- Checklist items: 25. **With an agreed statement: 8.** Partly: 6. Written but not agreed: 6. Nothing found in the sources: 5.
+
+| Source | Statements | Agreed |
+|---|---|---|
+| nhs-sepsis | 15 | 10 |
+| pmc10179263 | 1 | 1 |
+| pmc11348270 | 4 | 1 |
+
+| # | Area | Item | State | Statement rows |
+|---|---|---|---|---|
+| 1 | Definition | What sepsis is | agreed | 2, 3 |
+| 2 | Definition | Septic shock | partly | 4, 5 |
+| 3 | Causes | Infections and source sites | agreed | 17 |
+| 4 | Risk factors | Groups at increased risk | written, not agreed | 18 |
+| 5 | Presentation | Adult warning signs | written, not agreed | 6 |
+| 6 | Presentation | Child warning signs | written, not agreed | 7 |
+| 7 | Presentation | Signs of organ dysfunction | partly | 3, 4, 6, 7 |
+| 8 | Assessment | Emergency help and escalation | agreed | 2, 8, 10, 11 |
+| 9 | Assessment | Clinical assessment and severity tools | nothing found |  |
+| 10 | Investigations | Lactate and blood tests | nothing found |  |
+| 11 | Investigations | Cultures and source investigation | written, not agreed | 19 |
+| 12 | Management | Antibiotic timing | partly | 12 |
+| 13 | Management | Fluids and monitoring | partly | 12 |
+| 14 | Management | Vasopressors and organ support | partly | 12 |
+| 15 | Management | Source control | agreed | 20 |
+| 16 | Prognosis | Recovery and sequelae | partly | 13, 14, 15 |
+| 17 | Prevention | Reducing risk | nothing found |  |
+| 18 | Confused with | Uncomplicated infection | agreed | 3 |
+| 19 | Confused with | Noninfectious causes of shock | nothing found |  |
+| 20 | Often missed | Sepsis without all typical symptoms | agreed | 8 |
+| 21 | Often missed | Higher-risk groups with subtle symptoms | agreed | 6, 9 |
+| 22 | Why | Why sepsis damages organs | agreed | 3, 16 |
+| 23 | Why | Why lactate can rise | nothing found |  |
+| 24 | Elsewhere in the world | Global burden and mortality | written, not agreed | 21 |
+| 25 | Elsewhere in the world | Regional variation | written, not agreed | 19 |
