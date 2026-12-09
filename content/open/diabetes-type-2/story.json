@@ -1,0 +1,89 @@
+{
+  "topic": "Type 2 diabetes",
+  "shape": "mechanism",
+  "writer": "gpt",
+  "written": "2026-12-09",
+  "from": "the topic's statements.csv",
+  "covers": "How type 2 diabetes relates to insulin and blood glucose, possible symptoms, diagnosis, prevention, management and medicines.",
+  "not_covered": "Diagnostic thresholds, risk categories and ages in row 9, course timing in row 17, check-up intervals in row 23, and eye-screening ages and intervals in row 24 are not used because those rows are held in the number check. Regional figures in rows 26 and 27 are pending in that check. Rows 8, 15 and 25 are not agreed by two checkers.",
+  "idea": "In type 2 diabetes, blood glucose rises too high because insulin does not work properly or there is too little of it.",
+  "idea_rows": [2],
+  "steps": [
+    {
+      "h": "How insulin relates to blood glucose",
+      "section": "Pathophysiology",
+      "pts": [
+        {"row": 2},
+        {"row": 4, "short": "Type 2 diabetes results from impaired insulin secretion by pancreatic beta cells and an inadequate response by insulin-sensitive tissues."},
+        {"row": 5, "short": "The process is incompletely understood; insulin resistance and beta-cell dysfunction play central roles."}
+      ]
+    },
+    {
+      "h": "Possible symptoms and their pattern",
+      "section": "Presentation",
+      "bridge": "The mechanism is followed by the symptoms described for type 2 diabetes and how they may develop.",
+      "pts": [
+        {"row": 6, "short": "Most common: marked tiredness, increased urination, persistent thirst and unintentional weight loss; other symptoms are in the full statement."},
+        {"row": 7}
+      ],
+      "table": {
+        "cap": "Symptoms listed for type 2 diabetes",
+        "head": ["Group", "What the statement says"],
+        "rows": [
+          ["Most common", "Marked tiredness, increased urination, persistent thirst and unintentional weight loss"],
+          ["Other possible symptoms", "Blurred vision, slow-healing cuts or wounds, genital itching or recurring thrush"]
+        ],
+        "claims": [6],
+        "rule": "The statement distinguishes the most common symptoms from other symptoms that can also occur."
+      }
+    },
+    {
+      "h": "Risk, diagnosis and prediabetes",
+      "bridge": "The symptom statements are followed by rows about type 2 diabetes in children, diagnosis and prediabetes.",
+      "pts": [
+        {"row": 3},
+        {"row": 10},
+        {"row": 11},
+        {"row": 12}
+      ]
+    },
+    {
+      "h": "Lifestyle changes and caution",
+      "section": "Management",
+      "bridge": "After diagnosis and prediabetes, the statements describe lifestyle discussions, glucose effects and a diet caution.",
+      "pts": [
+        {"row": 13},
+        {"row": 14},
+        {"row": 16}
+      ]
+    },
+    {
+      "h": "Medicines and hypoglycaemia",
+      "section": "Management",
+      "bridge": "The lifestyle statements are followed by medicine options and a possible effect of too much insulin.",
+      "pts": [
+        {"row": 18, "short": "Usually, the stated group is offered metformin with an SGLT2 inhibitor; the full statement describes how each lowers glucose."},
+        {"row": 19},
+        {"row": 20},
+        {"row": 21},
+        {"row": 22}
+      ]
+    }
+  ],
+  "remember": [
+    "In type 2 diabetes, blood glucose rises too high because insulin does not work properly or there is too little of it.",
+    "Type 2 diabetes symptoms may develop gradually, and some people do not develop symptoms.",
+    "Too much insulin can cause hypoglycaemia, in which blood glucose falls too low."
+  ],
+  "gaps": [
+    {"t": "Diagnostic thresholds"},
+    {"t": "Risk categories and ages in row 9 (held in the number check)"},
+    {"t": "Course timing in row 17, check-up intervals in row 23, and eye-screening ages and intervals in row 24 (held in the number check)"},
+    {"t": "Regional figures in rows 26 and 27 (pending in the number check)"},
+    {"t": "Type 1 symptom comparison in row 8, remission in row 15 and complications in row 25 (not agreed by two checkers)"}
+  ],
+  "moves": [
+    {"move": "mechanism first", "step": 1},
+    {"move": "tell apart", "step": 2}
+  ]
+}

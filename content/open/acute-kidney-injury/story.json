@@ -1,0 +1,117 @@
+{
+  "topic": "Acute kidney injury",
+  "shape": "mechanism",
+  "writer": "gpt",
+  "written": "2026-12-09",
+  "from": "the topic's statements.csv",
+  "covers": "What acute kidney injury is, possible causes and symptoms, seeking help, tests, treatment, outcomes and risk reduction.",
+  "not_covered": "Diagnostic thresholds and staging, the mechanisms of low perfusion and obstruction, and specific treatment doses or durations are not covered. The age and other risk factors in row 4 are not used because that row's age number is held in the number check.",
+  "idea": "Acute kidney injury is a sudden decline in how well the kidneys work that can be very serious in some people; anyone who suspects it should seek medical help.",
+  "idea_rows": [2],
+  "steps": [
+    {
+      "h": "What acute kidney injury is and what can cause it",
+      "section": "Pathophysiology",
+      "pts": [
+        {"row": 3, "short": "Kidney problems can cause AKI: infection/sepsis, dehydration, low BP/blood loss, obstruction, long-term conditions, some medicines or sometimes scan contrast."},
+        {"row": 2}
+      ],
+      "table": {
+        "cap": "Examples of problems associated with acute kidney injury",
+        "head": ["Cause named in the statement", "Examples or details"],
+        "rows": [
+          ["Infection or fluid/blood problems", "Infection or sepsis; dehydration; low blood pressure or blood loss"],
+          ["Swelling or obstruction", "Conditions such as stones, prostatitis, tumours or vasculitis"],
+          ["Long-term conditions", "Kidney, heart or liver conditions"],
+          ["Some medicines", "Long-term use of some ACE inhibitors, NSAIDs or diuretics"],
+          ["Contrast for scans", "Contrast sometimes injected for CT or angiography"]
+        ],
+        "claims": [3]
+      }
+    },
+    {
+      "h": "Symptoms may be absent or varied",
+      "section": "Presentation",
+      "bridge": "After the cause and definition, the next rows describe whether symptoms occur and what they may include.",
+      "pts": [
+        {"row": 5},
+        {"row": 6, "short": "Possible: much less urine, marked thirst, nausea/vomiting, swollen feet/legs, tiredness, dizziness, confusion/sleepiness, breathlessness especially lying down."}
+      ],
+      "table": {
+        "cap": "Symptoms described in the statements",
+        "head": ["Pattern", "What the statement says"],
+        "rows": [
+          ["No symptoms", "Many people have none, particularly when the injury is mild"],
+          ["Possible symptoms", "Much less urine, marked thirst, nausea or vomiting, swollen feet or legs, tiredness, dizziness, confusion or sleepiness, and breathlessness, particularly when lying down"]
+        ],
+        "claims": [5, 6],
+        "rule": "Many people, particularly when the injury is mild, have no symptoms; when symptoms occur, they may include the listed features."
+      }
+    },
+    {
+      "h": "Seeking help and investigations",
+      "section": "Investigations",
+      "bridge": "The symptom statements are followed by advice to seek urgent help and by tests used when acute kidney injury is suspected.",
+      "pts": [
+        {"row": 7},
+        {"row": 8, "short": "Diagnosis uses a creatinine blood test; this muscle-made waste is removed by kidneys, and above a person's usual value indicates worse kidney function."},
+        {"row": 9},
+        {"row": 10}
+      ],
+      "flow": {
+        "cap": "Seeking help",
+        "claims": [7],
+        "steps": [
+          {"t": "Think you may have symptoms of acute kidney injury."},
+          {"t": "Seek an urgent GP appointment or help from NHS 111."}
+        ]
+      }
+    },
+    {
+      "h": "Treatment",
+      "section": "Management",
+      "bridge": "After the investigation statements, the rows describe referral, treatment options and dialysis for severe injury.",
+      "pts": [
+        {"row": 11},
+        {"row": 12, "short": "Treatment depends on severity and cause; options include hospital care, medicines, changing harmful medicine, IV fluids, a bladder catheter or surgery."},
+        {"row": 13}
+      ]
+    },
+    {
+      "h": "Recovery and possible outcomes",
+      "section": "Complications",
+      "bridge": "The treatment rows are followed by statements about recovery, lasting damage and outcomes associated with acute kidney injury.",
+      "pts": [
+        {"row": 14, "short": "Without treatment AKI can be life-threatening; many recover fully within weeks without long-term effects, while more serious cases can take months."},
+        {"row": 15, "short": "Some develop permanent kidney damage causing chronic kidney disease, more likely after severe injury or with other long-term health problems."},
+        {"row": 17},
+        {"row": 18},
+        {"row": 19}
+      ]
+    },
+    {
+      "h": "Reducing risk",
+      "section": "Management",
+      "bridge": "The final statement describes actions that can reduce risk for people with previous acute kidney injury or greater risk.",
+      "pts": [
+        {"row": 16, "short": "People with previous AKI or greater age/medicine risk can reduce risk by drinking enough, checking new medicines with a doctor, and learning warning signs."}
+      ]
+    }
+  ],
+  "remember": [
+    "Many people with acute kidney injury have no symptoms, particularly when the injury is mild.",
+    "A person who thinks they may have acute kidney injury symptoms should seek an urgent GP appointment or help from NHS 111.",
+    "Acute kidney injury treatment depends on its severity and cause."
+  ],
+  "gaps": [
+    {"t": "Diagnostic thresholds and staging"},
+    {"t": "Distinguishing acute kidney injury from other conditions beyond the stated tests"},
+    {"t": "Mechanisms of low perfusion and obstruction"},
+    {"t": "Specific treatment doses and durations"},
+    {"t": "The age and other risk factors in row 4, whose age number is held in the number check"}
+  ],
+  "moves": [
+    {"move": "cause first", "step": 1},
+    {"move": "tell apart", "step": 2}
+  ]
+}

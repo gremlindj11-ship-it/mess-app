@@ -1,0 +1,245 @@
+{
+  "topic": "Acute kidney injury",
+  "writer": "gpt",
+  "written": "2026-12-09",
+  "questions": [
+    {
+      "id": "aki-definition",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "What acute kidney injury is and what can cause it",
+      "stem": "A person asks what acute kidney injury means.",
+      "task": "Which description matches the statement?",
+      "options": [
+        {"t": "A sudden decline in how well the kidneys work that can be very serious in some people", "role": "key", "rows": [2]},
+        {"t": "A sudden increase in how well the kidneys work that can be very serious in some people", "role": "do not", "rows": [2], "why": "The statement describes a sudden decline in how well the kidneys work."},
+        {"t": "Some people develop permanent kidney damage, and many people with acute kidney injury have no symptoms", "role": "elsewhere", "rows": [5, 15], "why": "Those are both stated, but the question asks what acute kidney injury means."}
+      ],
+      "idea": "Acute kidney injury is a sudden decline in how well the kidneys work that can be very serious in some people."
+    },
+    {
+      "id": "aki-causes",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "What acute kidney injury is and what can cause it",
+      "stem": "A learner reviews the possible causes of acute kidney injury.",
+      "task": "Which statement matches the row?",
+      "options": [
+        {"t": "It can result from problems inside or outside the kidneys", "role": "key", "rows": [3]},
+        {"t": "It can result only from problems inside the kidneys", "role": "do not", "rows": [3], "why": "The statement includes problems inside or outside the kidneys."},
+        {"t": "It cannot result from long-term use of some medicines", "role": "do not", "rows": [3], "why": "The statement includes long-term use of some medicines among possible causes."}
+      ],
+      "idea": "Acute kidney injury can result from problems inside or outside the kidneys."
+    },
+    {
+      "id": "aki-no-symptoms",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Symptoms may be absent or varied",
+      "stem": "A learner asks about symptoms when acute kidney injury is mild.",
+      "task": "What does the statement say?",
+      "options": [
+        {"t": "Many people, particularly when the injury is mild, have no symptoms", "role": "key", "rows": [5]},
+        {"t": "Symptoms occur in every person with acute kidney injury", "role": "do not", "rows": [5], "why": "The statement says many people, particularly when the injury is mild, have no symptoms."},
+        {"t": "No symptoms occur only after permanent kidney damage", "role": "elsewhere", "rows": [5, 15], "why": "Row 5 says many people have no symptoms; row 15 describes permanent damage in some people."}
+      ],
+      "idea": "Many people with acute kidney injury have no symptoms, particularly when the injury is mild."
+    },
+    {
+      "id": "aki-breathlessness",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Symptoms may be absent or varied",
+      "stem": "A learner reviews the possible symptom list for acute kidney injury.",
+      "task": "Which symptom has an additional qualifier about position?",
+      "options": [
+        {"t": "Breathlessness, particularly when lying down", "role": "key", "rows": [6]},
+        {"t": "Marked thirst, particularly when lying down", "role": "do not", "rows": [6], "why": "Marked thirst is listed, but the statement singles out breathlessness as particularly occurring when lying down."},
+        {"t": "Nausea or vomiting, particularly when lying down", "role": "do not", "rows": [6], "why": "Nausea or vomiting is listed, but the statement singles out breathlessness as particularly occurring when lying down."}
+      ],
+      "idea": "When symptoms occur, they may include breathlessness, particularly when lying down."
+    },
+    {
+      "id": "aki-urgent-help",
+      "kind": "safety",
+      "answer_first": true,
+      "story_step": "Seeking help and investigations",
+      "stem": "A person thinks they may have symptoms of acute kidney injury.",
+      "task": "What help should they seek?",
+      "options": [
+        {"t": "An urgent GP appointment or help from NHS 111", "role": "key", "rows": [7]},
+        {"t": "Wait until symptoms become severe before asking for help", "role": "do not", "rows": [2, 7], "why": "The statements say anyone who suspects acute kidney injury should seek medical help and specify an urgent GP appointment or NHS 111."},
+        {"t": "Only ask for help if a blood test has already confirmed it", "role": "do not", "rows": [7, 8], "why": "The statement says a person who thinks they may have symptoms should seek help; the blood test is used for diagnosis."}
+      ],
+      "idea": "A person who thinks they may have acute kidney injury symptoms should seek an urgent GP appointment or help from NHS 111."
+    },
+    {
+      "id": "aki-creatinine",
+      "kind": "threshold",
+      "answer_first": true,
+      "story_step": "Seeking help and investigations",
+      "stem": "A clinician compares a creatinine result with the person's usual value.",
+      "task": "What does a result above their usual value indicate in the statement?",
+      "options": [
+        {"t": "Worse kidney function", "role": "key", "rows": [8]},
+        {"t": "Better kidney function", "role": "do not", "rows": [8], "why": "The statement says a creatinine level above the person's usual value indicates worse kidney function."},
+        {"t": "That kidney function is unchanged", "role": "do not", "rows": [8], "why": "The statement says a creatinine level above the person's usual value indicates worse kidney function."}
+      ],
+      "idea": "A creatinine level above a person's usual value indicates worse kidney function."
+    },
+    {
+      "id": "aki-doctor-checks",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Seeking help and investigations",
+      "stem": "A doctor suspects acute kidney injury.",
+      "task": "What may the doctor request from the person, and which measurements may they take?",
+      "options": [
+        {"t": "A urine sample, urination frequency, pulse and blood pressure", "role": "key", "rows": [9]},
+        {"t": "A creatinine blood test compared with the person's usual value to indicate worse kidney function", "role": "elsewhere", "rows": [8], "why": "Row 8 describes the creatinine blood test; row 9 describes urination checks and vital signs."},
+        {"t": "An ECG and imaging such as X-ray, CT or ultrasound, depending on the suspected cause", "role": "elsewhere", "rows": [10], "why": "Row 10 lists other tests depending on suspected cause; row 9 describes urination checks and vital signs."}
+      ],
+      "idea": "A doctor suspecting acute kidney injury may ask for a urine sample and how often the person is urinating, and may check pulse and blood pressure."
+    },
+    {
+      "id": "aki-other-tests",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Seeking help and investigations",
+      "stem": "A clinician considers other tests for possible acute kidney injury.",
+      "task": "Which group may be included depending on the suspected cause?",
+      "options": [
+        {"t": "An ECG and imaging such as X-ray, CT or ultrasound", "role": "key", "rows": [10]},
+        {"t": "A urine sample, urination frequency, pulse and blood pressure", "role": "elsewhere", "rows": [9], "why": "Those checks are listed in row 9; row 10 names ECG and imaging as other tests that may depend on the suspected cause."},
+        {"t": "A creatinine blood test compared with the person's usual value", "role": "elsewhere", "rows": [8], "why": "Row 8 describes the creatinine blood test; row 10 lists other possible tests."}
+      ],
+      "idea": "Other tests may include an ECG and imaging such as an X-ray, CT or ultrasound, depending on the suspected cause of symptoms."
+    },
+    {
+      "id": "aki-referral",
+      "kind": "threshold",
+      "answer_first": true,
+      "story_step": "Treatment",
+      "stem": "A person has severe acute kidney injury or its cause is uncertain.",
+      "task": "What may happen next?",
+      "options": [
+        {"t": "They may be referred to a nephrologist or admitted to hospital", "role": "key", "rows": [11]},
+        {"t": "They must only be monitored at home", "role": "do not", "rows": [11], "why": "The statement says a person with severe acute kidney injury or an uncertain cause may be referred to a nephrologist or admitted to hospital."},
+        {"t": "They may be sent home as soon as the cause is uncertain", "role": "do not", "rows": [11], "why": "The statement says an uncertain cause may lead to referral or hospital admission."}
+      ],
+      "idea": "A person with severe acute kidney injury or an uncertain cause may be referred to a nephrologist or admitted to hospital."
+    },
+    {
+      "id": "aki-treatment",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "Treatment",
+      "stem": "A person asks what determines acute kidney injury treatment.",
+      "task": "Which factors does the statement name?",
+      "options": [
+        {"t": "Severity and cause", "role": "key", "rows": [12]},
+        {"t": "A fixed treatment regardless of severity or cause", "role": "do not", "rows": [12], "why": "The statement says treatment depends on severity and cause."},
+        {"t": "Only whether symptoms are present", "role": "do not", "rows": [5, 12], "why": "Row 12 says treatment depends on severity and cause; row 5 says many people have no symptoms, particularly when injury is mild."}
+      ],
+      "idea": "Acute kidney injury treatment depends on severity and cause."
+    },
+    {
+      "id": "aki-dialysis",
+      "kind": "threshold",
+      "answer_first": true,
+      "story_step": "Treatment",
+      "stem": "A person has severe acute kidney injury.",
+      "task": "What does the statement say about dialysis?",
+      "options": [
+        {"t": "Dialysis may be needed, usually for days or weeks until the kidneys recover", "role": "key", "rows": [13]},
+        {"t": "Dialysis is required for every case and continues permanently", "role": "do not", "rows": [13], "why": "The statement says severe acute kidney injury may require dialysis, usually for just days or weeks until the kidneys recover."},
+        {"t": "Dialysis is used only to treat infection", "role": "elsewhere", "rows": [12, 13], "why": "Row 12 says medicines may treat infection; row 13 says dialysis helps clean the blood."}
+      ],
+      "idea": "Severe acute kidney injury may require dialysis to help clean the blood, usually for just days or weeks until the kidneys recover."
+    },
+    {
+      "id": "aki-recovery",
+      "kind": "threshold",
+      "answer_first": true,
+      "story_step": "Recovery and possible outcomes",
+      "stem": "A learner asks what can happen after acute kidney injury.",
+      "task": "What does the statement say about many people?",
+      "options": [
+        {"t": "Many recover fully within weeks without long-term effects", "role": "key", "rows": [14]},
+        {"t": "More serious cases can take months to recover", "role": "elsewhere", "rows": [14], "why": "The statement says more serious cases may take months; the question asks what happens to many people."},
+        {"t": "It can be life-threatening without treatment", "role": "elsewhere", "rows": [14], "why": "That is also stated, but the question asks what can happen to many people after acute kidney injury."}
+      ],
+      "idea": "Many people recover fully within weeks without long-term effects, while more serious cases can take months."
+    },
+    {
+      "id": "aki-chronic-damage",
+      "kind": "threshold",
+      "answer_first": true,
+      "story_step": "Recovery and possible outcomes",
+      "stem": "A learner reviews a possible long-term outcome after acute kidney injury.",
+      "task": "What outcome does the statement describe?",
+      "options": [
+        {"t": "Some people may develop permanent kidney damage causing chronic kidney disease", "role": "key", "rows": [15]},
+        {"t": "Many people recover fully within weeks without long-term effects", "role": "elsewhere", "rows": [14], "why": "That is an outcome described in row 14; the question asks about permanent kidney damage."},
+        {"t": "Severe injury may require dialysis to clean the blood, usually for days or weeks until the kidneys recover", "role": "elsewhere", "rows": [13], "why": "That describes dialysis in severe acute kidney injury; row 15 describes permanent kidney damage."}
+      ],
+      "idea": "Some people develop permanent kidney damage causing chronic kidney disease, more likely after severe injury or in people with other long-term health problems."
+    },
+    {
+      "id": "aki-prevention",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "Reducing risk",
+      "stem": "A person with previous acute kidney injury wants to reduce their risk.",
+      "task": "Which medicine-related advice is included?",
+      "options": [
+        {"t": "Consult a doctor before starting new medicines or supplements", "role": "key", "rows": [16]},
+        {"t": "Drink enough to pass pale urine regularly, especially in hot weather or with vomiting or diarrhoea", "role": "elsewhere", "rows": [16], "why": "That is the drinking advice; the question asks about medicine-related advice."},
+        {"t": "Learn warning signs and ask a doctor if unsure", "role": "elsewhere", "rows": [16], "why": "That is another action listed; the question asks about medicine-related advice."}
+      ],
+      "idea": "People with previous acute kidney injury or greater risk because of age or medication can reduce risk by following the listed drinking, medicine and warning-sign advice."
+    },
+    {
+      "id": "aki-hospital-outcomes",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "Recovery and possible outcomes",
+      "stem": "A learner reviews acute kidney injury during hospitalisation.",
+      "task": "What does the statement associate it with?",
+      "options": [
+        {"t": "Higher risk of chronic kidney disease, end-stage renal disease and death", "role": "key", "rows": [17]},
+        {"t": "Acute kidney injury during hospitalisation is a common complication", "role": "elsewhere", "rows": [17], "why": "That is stated in the same row, but the task asks what outcomes it is associated with."},
+        {"t": "It is associated with lower risk of chronic kidney disease, end-stage renal disease and death", "role": "do not", "rows": [17], "why": "The statement says it is associated with a higher risk of those outcomes."}
+      ],
+      "idea": "Acute kidney injury is a common complication during hospitalisation associated with a higher risk of chronic kidney disease, end-stage renal disease and death."
+    },
+    {
+      "id": "aki-creatinine-risk",
+      "kind": "threshold",
+      "answer_first": true,
+      "story_step": "Recovery and possible outcomes",
+      "stem": "A learner asks what increasing evidence associates with mortality risk.",
+      "task": "Which finding does the statement name?",
+      "options": [
+        {"t": "Even small changes in serum creatinine", "role": "key", "rows": [18]},
+        {"t": "Only large changes in serum creatinine", "role": "do not", "rows": [18], "why": "The statement specifically mentions even small changes."},
+        {"t": "A normal serum creatinine value compared with the person's usual value", "role": "elsewhere", "rows": [8, 18], "why": "Row 8 says a level above the usual value indicates worse kidney function; row 18 describes small changes being associated with higher mortality risk."}
+      ],
+      "idea": "Increasing evidence associates even small changes in serum creatinine with higher mortality risk."
+    },
+    {
+      "id": "aki-sepsis",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Recovery and possible outcomes",
+      "stem": "A learner reviews the statement about acute kidney injury and sepsis.",
+      "task": "What does it say about their relationship and its mechanisms?",
+      "options": [
+        {"t": "They have a bidirectional relationship, but the mechanisms remain unclear", "role": "key", "rows": [19]},
+        {"t": "The relationship is one-directional and the mechanisms are clear", "role": "do not", "rows": [19], "why": "The statement describes a bidirectional relationship and says the mechanisms remain unclear."},
+        {"t": "No relationship is described between them", "role": "do not", "rows": [19], "why": "The statement says sepsis and acute kidney injury have a bidirectional relationship."}
+      ],
+      "idea": "Sepsis and acute kidney injury have a bidirectional relationship, although the mechanisms remain unclear."
+    }
+  ]
+}

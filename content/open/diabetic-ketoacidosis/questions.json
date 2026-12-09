@@ -1,0 +1,189 @@
+{
+  "topic": "Diabetic ketoacidosis",
+  "writer": "gpt",
+  "written": "2026-12-09",
+  "questions": [
+    {
+      "id": "dka-definition",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "What diabetic ketoacidosis is and how it develops",
+      "stem": "A person with diabetes asks what happens in diabetic ketoacidosis.",
+      "task": "Which description matches the statement?",
+      "options": [
+        {"t": "Insulin deficiency causes harmful ketones to build up in the blood", "role": "key", "rows": [2]},
+        {"t": "Lactic acidosis due to hypoperfusion adds to the acidosis", "role": "elsewhere", "rows": [18], "why": "That is an additional contribution to acidosis; row 2 describes insulin deficiency causing harmful ketones to accumulate."},
+        {"t": "High glucose and ketone levels cause osmotic diuresis, dehydration and electrolyte loss", "role": "elsewhere", "rows": [17], "why": "That row describes effects of high glucose and ketones, not what causes diabetic ketoacidosis."}
+      ],
+      "idea": "Insulin deficiency causes harmful ketones to accumulate in the blood of someone with diabetes."
+    },
+    {
+      "id": "dka-metabolic-changes",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "What diabetic ketoacidosis is and how it develops",
+      "stem": "Insulin deficiency occurs together with raised counter-regulatory hormones.",
+      "task": "Which metabolic changes does the statement describe?",
+      "options": [
+        {"t": "More hepatic and renal glucose production, less peripheral glucose use, and increased lipolysis and ketone production", "role": "key", "rows": [16]},
+        {"t": "Less hepatic and renal glucose production, more peripheral glucose use, and reduced lipolysis and ketone production", "role": "do not", "rows": [16], "why": "The statement describes increased glucose production and lipolysis and ketone production, and reduced peripheral glucose use."},
+        {"t": "Possible triggers include illness, injury, surgery, menstruation and insufficient insulin", "role": "elsewhere", "rows": [13], "why": "That row lists possible triggers; row 16 describes metabolic changes."}
+      ],
+      "idea": "Insulin deficiency with raised counter-regulatory hormones increases glucose production, reduces peripheral glucose use, and results in increased lipolysis and ketone production."
+    },
+    {
+      "id": "dka-dehydration",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "What diabetic ketoacidosis is and how it develops",
+      "stem": "High glucose and ketone levels occur in diabetic ketoacidosis.",
+      "task": "What effects does the statement link to these levels?",
+      "options": [
+        {"t": "Osmotic diuresis, dehydration and electrolyte loss", "role": "key", "rows": [17]},
+        {"t": "Reduced glucose production and increased peripheral glucose use", "role": "elsewhere", "rows": [16], "why": "Row 16 describes increased glucose production and reduced peripheral glucose use; row 17 links high glucose and ketones to osmotic diuresis, dehydration and electrolyte loss."},
+        {"t": "A safe ketone level and normal eating and drinking", "role": "elsewhere", "rows": [12], "why": "Those are conditions for going home after treatment, not effects of high glucose and ketones."}
+      ],
+      "idea": "High glucose and ketone levels cause osmotic diuresis, dehydration and loss of electrolytes."
+    },
+    {
+      "id": "dka-lactic-acidosis",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "What diabetic ketoacidosis is and how it develops",
+      "stem": "A learner asks how lactic acidosis relates to diabetic ketoacidosis.",
+      "task": "Which statement matches the row?",
+      "options": [
+        {"t": "Lactic acidosis due to hypoperfusion adds to the acidosis", "role": "key", "rows": [18]},
+        {"t": "Lactic acidosis replaces the ketone production", "role": "do not", "rows": [18], "why": "The row says lactic acidosis adds to the acidosis; it does not say it replaces ketone production."},
+        {"t": "Lactic acidosis is the condition that allows people to go home", "role": "elsewhere", "rows": [12, 18], "why": "Row 12 gives conditions for going home; row 18 says lactic acidosis due to hypoperfusion adds to acidosis."}
+      ],
+      "idea": "Lactic acidosis due to hypoperfusion adds to the acidosis in diabetic ketoacidosis."
+    },
+    {
+      "id": "dka-diabetes-type",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Who may develop it and possible triggers",
+      "stem": "A person with type 2 diabetes asks whether they could develop diabetic ketoacidosis.",
+      "task": "Which type 2 diabetes group does the row identify?",
+      "options": [
+        {"t": "People with type 2 diabetes who need insulin", "role": "key", "rows": [4]},
+        {"t": "People with type 2 diabetes who do not need insulin", "role": "do not", "rows": [4], "why": "The statement says diabetic ketoacidosis can occur in type 2 diabetes in people who need insulin."},
+        {"t": "People at first presentation of undiagnosed type 1 diabetes, especially children", "role": "elsewhere", "rows": [4], "why": "That is another context in row 4; the question asks about people with type 2 diabetes."}
+      ],
+      "idea": "Diabetic ketoacidosis usually occurs in type 1 diabetes but can also occur in people with type 2 diabetes who need insulin, or at first presentation of undiagnosed type 1 diabetes, especially in children."
+    },
+    {
+      "id": "dka-triggers",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Who may develop it and possible triggers",
+      "stem": "A learner reviews possible diabetic ketoacidosis triggers.",
+      "task": "Which list matches the statement?",
+      "options": [
+        {"t": "Illness, injury, surgery, menstruation and insufficient insulin", "role": "key", "rows": [13]},
+        {"t": "Illness, injury, surgery and sufficient insulin", "role": "do not", "rows": [13], "why": "The statement lists insufficient insulin, not sufficient insulin."},
+        {"t": "Raised blood glucose, osmotic diuresis and dehydration", "role": "elsewhere", "rows": [17], "why": "Row 17 describes effects of high glucose and ketone levels, not the list of possible triggers."}
+      ],
+      "idea": "Possible triggers include illness, injury, surgery, menstruation and insufficient insulin."
+    },
+    {
+      "id": "dka-checking",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "Checking glucose and ketones",
+      "stem": "A person with diabetes has symptoms of ketoacidosis.",
+      "task": "What check does the statement describe?",
+      "options": [
+        {"t": "Check glucose and, if it is high, test for ketones if possible", "role": "key", "rows": [5]},
+        {"t": "Check ketones first and then glucose only if ketones are high", "role": "do not", "rows": [5], "why": "The statement puts checking glucose first, then testing for ketones if glucose is high."},
+        {"t": "Check whether ketones are safe before eating and drinking normally", "role": "elsewhere", "rows": [12], "why": "Row 12 describes conditions for going home after treatment; row 5 gives the check for someone with symptoms."}
+      ],
+      "idea": "A person with diabetes and symptoms of ketoacidosis should check their glucose and, if it is high, test for ketones if possible."
+    },
+    {
+      "id": "dka-ketone-guide",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Checking glucose and ketones",
+      "stem": "A person asks how to interpret NHS ketone bands.",
+      "task": "Which statement matches the guidance?",
+      "options": [
+        {"t": "The bands are a guide; normal blood ketones may vary and the diabetes team advises what levels to look for", "role": "key", "rows": [7]},
+        {"t": "The bands give the same normal level for every individual", "role": "do not", "rows": [7], "why": "The statement says normal blood ketones may vary between individuals."},
+        {"t": "The bands are not a guide, normal blood ketones do not vary between individuals, and people should not ask a diabetes team what levels to look for", "role": "do not", "rows": [7], "why": "The statement says the bands are a guide, normal blood ketones may vary, and the diabetes team advises what levels to look for."}
+      ],
+      "idea": "NHS ketone bands are a guide; normal blood ketones may vary between individuals and the diabetes team advises what levels to look for."
+    },
+    {
+      "id": "dka-ae-transport",
+      "kind": "safety",
+      "answer_first": true,
+      "story_step": "Urgent help and hospital treatment",
+      "stem": "A person with suspected diabetic ketoacidosis is going to A&E.",
+      "task": "What should they arrange?",
+      "options": [
+        {"t": "Another driver or a 999 ambulance, and take their medicines", "role": "key", "rows": [9]},
+        {"t": "Drive themselves and leave their medicines at home", "role": "do not", "rows": [9], "why": "The statement says not to drive themselves, to arrange another driver or call 999, and to take medicines."},
+        {"t": "Wait until they can eat and drink normally before going", "role": "do not", "rows": [9, 12], "why": "The row says people going to A&E should arrange transport and take medicines; eating and drinking normally is mentioned as a condition for going home after treatment."}
+      ],
+      "idea": "People going to A&E with suspected diabetic ketoacidosis should arrange another driver or call 999 for an ambulance instead of driving themselves, and take their medicines."
+    },
+    {
+      "id": "dka-hospital-treatment",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "Urgent help and hospital treatment",
+      "stem": "A person is admitted to hospital with diabetic ketoacidosis.",
+      "task": "What treatment and monitoring does the statement describe?",
+      "options": [
+        {"t": "Urgent hospital admission, IV insulin, fluids and nutrients, and monitoring for complications", "role": "key", "rows": [11]},
+        {"t": "Going home when ketones are safe, even if unable to eat and drink normally", "role": "do not", "rows": [12], "why": "Row 12 requires both safe ketones and the ability to eat and drink normally before going home."},
+        {"t": "Home care without hospital admission, intravenous insulin, fluids, nutrients or complication monitoring", "role": "do not", "rows": [11], "why": "The statement says diabetic ketoacidosis requires urgent hospital admission and treatment with monitoring."}
+      ],
+      "idea": "Diabetic ketoacidosis requires urgent hospital admission and intravenous insulin, fluids and nutrients, with monitoring for complications."
+    },
+    {
+      "id": "dka-home",
+      "kind": "threshold",
+      "answer_first": true,
+      "story_step": "Recovery after hospital treatment",
+      "stem": "A person is recovering in hospital after diabetic ketoacidosis.",
+      "task": "When does the statement say they can go home?",
+      "options": [
+        {"t": "When ketones are at a safe level and they can eat and drink normally", "role": "key", "rows": [12]},
+        {"t": "When ketones are safe, even if they cannot eat or drink normally", "role": "do not", "rows": [12], "why": "The statement includes both safe ketones and being able to eat and drink normally."},
+        {"t": "When they have avoided eating and continued insulin", "role": "elsewhere", "rows": [21], "why": "Row 21 describes when euglycaemic diabetic ketoacidosis is more frequent, not hospital discharge conditions."}
+      ],
+      "idea": "After diabetic ketoacidosis, people can go home when ketones are at a safe level and they can eat and drink normally."
+    },
+    {
+      "id": "dka-euglycaemic",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "Who may develop it and possible triggers",
+      "stem": "A statement describes euglycaemic diabetic ketoacidosis.",
+      "task": "In which context is it more frequent?",
+      "options": [
+        {"t": "Among people who have gone without eating but kept taking insulin", "role": "key", "rows": [21]},
+        {"t": "Among people who have continued eating but stopped taking insulin", "role": "do not", "rows": [21], "why": "The statement identifies people who have gone without eating but kept taking insulin."},
+        {"t": "It is the usual context for all diabetic ketoacidosis", "role": "elsewhere", "rows": [4, 21], "why": "Row 21 describes when euglycaemic diabetic ketoacidosis is more frequent, while row 4 says diabetic ketoacidosis usually occurs in type 1 diabetes."}
+      ],
+      "idea": "Euglycaemic diabetic ketoacidosis is more frequent among patients who have gone without eating but have kept taking insulin."
+    },
+    {
+      "id": "dka-complications",
+      "kind": "safety",
+      "answer_first": true,
+      "story_step": "Urgent help and hospital treatment",
+      "stem": "A learner asks why diabetic ketoacidosis needs immediate emergency treatment.",
+      "task": "Which reason is stated?",
+      "options": [
+        {"t": "It can lead to life-threatening complications such as cerebral oedema, acute respiratory distress syndrome and sepsis", "role": "key", "rows": [20]},
+        {"t": "Possible triggers include illness, injury, surgery, menstruation and insufficient insulin", "role": "elsewhere", "rows": [13], "why": "That row lists possible triggers; row 20 gives the reason for immediate emergency treatment."},
+        {"t": "Doctors discuss what caused the episode and how to reduce recurrence; people may go home when ketones are safe and they can eat and drink normally", "role": "elsewhere", "rows": [12], "why": "That row describes recovery after treatment; row 20 explains why immediate emergency treatment is needed."}
+      ],
+      "idea": "Diabetic ketoacidosis requires immediate emergency treatment because it can lead to life-threatening complications such as cerebral oedema, acute respiratory distress syndrome and sepsis."
+    }
+  ]
+}

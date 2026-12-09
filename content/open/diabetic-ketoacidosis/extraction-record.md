@@ -8,6 +8,8 @@ GPT wrote these statements and therefore cannot be a checker for them. They awai
 
 - nhs-diabetic-ketoacidosis — OGL-UK-3.0
 - pmc10289692 — CC-BY-4.0
+
+2026-12-09: GPT (Copilot) wrote the story plan, story, questions and cards from the statement rows; GPT cannot check them.
 - pmc10416834 — CC-BY-4.0
 
 ## Coverage gaps
