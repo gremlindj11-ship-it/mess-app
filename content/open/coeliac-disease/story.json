@@ -1,0 +1,80 @@
+{
+ "topic": "Coeliac disease",
+ "shape": "presentation",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "from": "the open sources named in the statements",
+ "covers": "It covers the immune response, features, testing, confirmation, gluten-free eating, review and complications.",
+ "not_covered": "The statements do not cover wheat allergy, regional burden, or access to assessment or treatment.",
+ "idea": "In coeliac disease, eating gluten is followed by an immune attack on the body's own tissues. Small-bowel damage interferes with nutrient absorption and can cause gut and general features.",
+ "idea_rows": [2, 4, 5, 12],
+ "steps": [
+  {
+   "h": "What gluten does",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2, "short": "After eating gluten, the immune system attacks the body's own tissues; small-bowel damage interferes with nutrient absorption." },
+    { "row": 12, "short": "The immune response targets gliadin in gluten, producing antibodies that inflame and flatten villi, impairing nutrient digestion." }
+   ]
+  },
+  {
+   "h": "How it can show",
+   "section": "Presentation",
+   "bridge": "Small-bowel damage can interfere with absorption; features may involve the gut or other parts of the body.",
+   "pts": [
+    { "row": 4, "short": "Malabsorption commonly causes diarrhoea; it can also cause excess fat in stool; other common symptoms include pain, bloating, wind, constipation or vomiting." },
+    { "row": 5, "short": "General features may include fatigue (may signal iron, B12 or folate deficiency anaemia), weight loss, itchy dermatitis, infertility, neuropathy or ataxia." }
+   ]
+  },
+  {
+   "h": "Testing and confirmation",
+   "section": "Investigations",
+   "bridge": "The listed features and conditions can prompt testing; the statements describe how testing and confirmation proceed.",
+   "pts": [
+    { "row": 7, "short": "Eat gluten during testing; wait for specialist confirmation before gluten-free eating even after a positive test; a negative result does not exclude it." },
+    { "row": 8, "short": "A small-bowel biopsy may confirm coeliac disease and is usually performed in hospital by a gastroenterologist." }
+   ],
+   "flow": {
+    "cap": "Testing and confirmation",
+    "claims": [7, 8],
+    "steps": [
+     { "ask": "Is coeliac disease being assessed?", "paths": [ { "if": "Yes", "then": "Eat gluten during testing; assessment includes an antibody blood test and may require biopsy." } ] },
+     { "ask": "Are blood tests positive?", "paths": [ { "if": "Yes", "then": "Wait for specialist confirmation before starting gluten-free eating; referral may include repeat testing or biopsy." }, { "if": "No", "then": "A negative result does not exclude coeliac disease; persistent symptoms may still prompt referral." } ] }
+    ]
+   }
+  },
+  {
+   "h": "Gluten-free eating and review",
+   "section": "Management",
+   "bridge": "After diagnosis, the statements describe lifelong gluten elimination and follow-up.",
+   "pts": [
+    { "row": 9, "short": "Lifelong gluten-free eating prevents damage; reintroduction brings symptoms. Symptoms should improve considerably in weeks; full healing may take years." },
+    { "row": 10, "short": "Care includes an annual GP review and dietitian referral at diagnosis to help adjust to a balanced gluten-free diet with adequate nutrients." }
+   ]
+  },
+  {
+   "h": "Possible complications",
+   "section": "Complications",
+   "bridge": "The statements also describe potential long-term effects, especially with ongoing gluten exposure or undiagnosed disease.",
+   "pts": [
+    { "row": 11, "short": "Complications tend to affect people continuing gluten or undiagnosed; less common serious effects include bowel cancer and low birth weight." }
+   ]
+  }
+ ],
+ "remember": [
+  "In coeliac disease, gluten is followed by an immune attack and small-bowel damage.",
+  "Eat gluten during testing and wait for specialist confirmation before starting gluten-free eating.",
+  "Gluten elimination is lifelong; symptoms should improve considerably in weeks, while full digestive healing may take a few years."
+ ],
+ "gaps": [
+  { "t": "Wheat allergy" },
+  { "t": "Regional burden" },
+  { "t": "Access to assessment or treatment" }
+ ],
+ "moves": [
+  { "move": "cause first", "step": 1 },
+  { "move": "illness script", "step": 2 },
+  { "move": "sequence", "step": 3 },
+  { "move": "spaced cards", "step": 5 }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "topic": "Appendicitis",
+ "shape": "emergency",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "from": "the open sources named in the statements",
+ "covers": "It covers appendicitis, typical and differing symptoms, urgent help, assessment, treatment and complications.",
+ "not_covered": "The statements do not cover why pain migrates, regional burden, or access to assessment or treatment.",
+ "idea": "Appendicitis usually causes worsening pain that begins around the navel and moves to the right lower abdomen. Worsening, persistent or migrating right lower abdominal pain needs urgent help.",
+ "idea_rows": [2, 3, 7],
+ "steps": [
+  {
+   "h": "What appendicitis is",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 }
+   ]
+  },
+  {
+   "h": "How the pain can show",
+   "section": "Presentation",
+   "bridge": "The statements describe a usual pain pattern and note that some people have milder, slower or differently located pain.",
+   "pts": [
+    { "row": 3, "short": "Pain usually begins around the navel, moves to the right lower abdomen after a few hours and worsens; movement, coughing or pressure may worsen it." },
+    { "row": 4, "short": "Some people have milder, slower or differently located pain, more often in pregnancy, young children and older people." }
+   ]
+  },
+  {
+   "h": "Urgent help and hospital assessment",
+   "section": "Management",
+   "bridge": "Worsening or migrating pain needs urgent help; suspected appendicitis is assessed in hospital.",
+   "pts": [
+    { "row": 7, "short": "Worsening, persistent or migrating right-lower abdominal pain: urgent GP/111; 999/A&E for severe pain, confusion, skin changes or breathing difficulty." },
+    { "row": 8, "short": "Suspected appendicitis needs abdominal examination and hospital tests; no test detects every case, and doctors may observe or advise surgery without more tests." }
+   ],
+   "flow": {
+    "cap": "From urgent help to assessment",
+    "claims": [7, 8],
+    "steps": [
+     { "ask": "Is there severe abdominal pain, confusion, blotchy or unusually pale skin, or difficulty breathing?", "paths": [ { "if": "Yes", "then": "Call 999 or go to A&E; arrange another driver or an ambulance." }, { "if": "No", "then": "For worsening, persistent or migrating right lower abdominal pain, seek urgent GP or NHS 111 help." } ] },
+     { "t": "Suspected appendicitis is assessed in hospital with examination and tests." }
+    ]
+   }
+  },
+  {
+   "h": "Treatment",
+   "section": "Management",
+   "bridge": "After assessment, the statements describe surgery and situations in which antibiotics may be used.",
+   "pts": [
+    { "row": 9, "short": "Appendicitis is usually treated by appendectomy; surgery is done as soon as possible if needed, though a few hours' wait may be necessary." },
+    { "row": 10, "short": "Antibiotics instead of surgery may be used when infection has not spread and surgery is high risk; an appendix mass usually needs antibiotics first." }
+   ]
+  },
+  {
+   "h": "Rupture and complications",
+   "section": "Complications",
+   "bridge": "Without prompt treatment, rupture can change the pain and lead to complications.",
+   "pts": [
+    { "row": 5 },
+    { "row": 12, "short": "Perforation can cause peritonitis, life-threatening sepsis, abscess, bowel obstruction or pregnancy problems; complications need urgent surgery and antibiotics." }
+   ]
+  }
+ ],
+ "remember": [
+  "Appendicitis usually causes worsening pain that moves from around the navel to the right lower abdomen.",
+  "Worsening, persistent or migrating right lower abdominal pain needs urgent help.",
+  "No test detects every case of appendicitis."
+ ],
+ "gaps": [
+  { "t": "Why pain migrates" },
+  { "t": "Regional burden" },
+  { "t": "Access to assessment or treatment" }
+ ],
+ "moves": [
+  { "move": "illness script", "step": 2 },
+  { "move": "sequence", "step": 3 },
+  { "move": "spaced cards", "step": 5 }
+ ]
+}

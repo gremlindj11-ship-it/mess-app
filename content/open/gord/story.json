@@ -1,0 +1,78 @@
+{
+ "topic": "GORD",
+ "shape": "presentation",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "from": "the open sources named in the statements",
+ "covers": "It covers reflux, symptoms and possible triggers, pharmacy medicines, GP assessment and specialist referral.",
+ "not_covered": "The statements do not cover oesophageal injury, cardiac chest pain, regional burden, or access to assessment or treatment.",
+ "idea": "Stomach acid moving towards the throat causes heartburn; repeated reflux may be termed gastro-oesophageal reflux disease. For recurrent heartburn, antacids or alginates briefly relieve symptoms without curing the cause.",
+ "idea_rows": [2, 6],
+ "steps": [
+  {
+   "h": "What reflux means",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 }
+   ]
+  },
+  {
+    "h": "Symptoms",
+    "section": "Presentation",
+    "bridge": "The movement of acid towards the throat is associated with heartburn; the statements also describe other symptoms.",
+    "pts": [
+     { "row": 3, "short": "Acid reflux chiefly causes chest burning and sour taste; other symptoms can occur, and symptoms are often worse after eating, lying down or bending." }
+   ]
+   },
+   {
+    "h": "Possible triggers",
+    "section": "Presentation",
+    "bridge": "The statements describe possible causes or factors that may worsen occasional heartburn.",
+    "pts": [
+     { "row": 4, "short": "Occasional heartburn is common and often unexplained; listed foods, drinks, conditions and medicines may cause or worsen it." }
+   ]
+   },
+   {
+    "h": "Pharmacy relief",
+    "section": "Management",
+    "bridge": "People with recurrent heartburn can ask a pharmacist about brief symptom relief.",
+    "pts": [
+     { "row": 6, "short": "People with recurrent heartburn can ask a pharmacist about antacids/alginates: brief relief, not a cure or regular long-term use." }
+   ]
+  },
+  {
+   "h": "GP and specialist care",
+   "section": "Management",
+   "bridge": "The statements describe GP assessment and possible specialist care.",
+   "pts": [
+    { "row": 7, "short": "The NHS advises GP assessment if heartburn occurs most days, measures fail, or symptoms include food sticking, vomiting or unexplained weight loss." },
+    { "row": 9, "short": "Severe or medicine-resistant reflux may prompt specialist referral for gastroscopy, tests and treatment for bacteria, or surgery to stop reflux." }
+   ],
+   "flow": {
+    "cap": "From self-care to further assessment",
+    "claims": [7, 9],
+    "steps": [
+     { "ask": "Does heartburn occur most days, do measures fail, or are there concerning symptoms?", "paths": [ { "if": "Yes", "then": "The NHS advises GP assessment." } ] },
+     { "ask": "Are symptoms severe or medicine-resistant?", "paths": [ { "if": "Yes", "then": "Severe or medicine-resistant reflux symptoms may prompt specialist referral." } ] }
+    ]
+   }
+  }
+ ],
+ "remember": [
+  "Stomach acid moving towards the throat causes heartburn.",
+  "Antacids or alginates briefly relieve symptoms; they do not cure the cause and should not be used regularly for long periods.",
+  "The NHS advises GP assessment if heartburn occurs most days, measures fail, or listed concerning symptoms occur."
+ ],
+ "gaps": [
+  { "t": "Oesophageal injury" },
+  { "t": "Cardiac chest pain" },
+  { "t": "Regional burden" },
+  { "t": "Access to assessment or treatment" }
+ ],
+ "moves": [
+  { "move": "cause first", "step": 1 },
+  { "move": "illness script", "step": 2 },
+  { "move": "sequence", "step": 5 },
+  { "move": "spaced cards", "step": 5 }
+ ]
+}
