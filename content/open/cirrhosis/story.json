@@ -1,0 +1,81 @@
+{
+ "topic": "Cirrhosis",
+ "shape": "presentation",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "from": "the open sources named in the statements",
+ "covers": "It covers cirrhosis, symptoms, complications, help-seeking and treatment.",
+ "not_covered": "The statements do not cover blood tests and imaging, biopsy and staging, acute hepatitis, other causes of jaundice, regional burden, or access to assessment or treatment.",
+ "idea": "Cirrhosis is severe liver injury from long-term damage and can threaten life. It cannot be cured, but treatment and lifestyle changes may help stop it worsening.",
+ "idea_rows": [2, 8],
+ "steps": [
+  {
+   "h": "What cirrhosis is",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 }
+   ]
+  },
+  {
+   "h": "Symptoms",
+   "section": "Presentation",
+   "bridge": "The statements describe features that may appear early or as cirrhosis worsens.",
+   "pts": [
+    { "row": 3, "short": "Many people have no symptoms, especially early; early symptoms may include fatigue, poor appetite or weight loss, nausea, abdominal pain or skin changes." },
+    { "row": 4, "short": "Worsening cirrhosis may cause bruising, itching, jaundice, swelling, confusion, bleeding or other listed features." }
+   ]
+  },
+  {
+   "h": "Possible complications",
+   "section": "Complications",
+   "bridge": "The statements describe complications that may be serious or fatal.",
+   "pts": [
+    { "row": 6, "short": "Serious or fatal complications can include infection, sepsis, ascites, bleeding, liver failure or liver cancer." }
+   ]
+  },
+  {
+   "h": "When to get help",
+   "section": "Management",
+   "bridge": "After cirrhosis is diagnosed, the statements distinguish urgent GP or NHS 111 help from emergency help.",
+   "pts": [
+    { "row": 7, "short": "After diagnosis: GP/111 for jaundice, breathing difficulty or swelling; 999 for vomiting blood, very dark/black stool, sudden confusion or slurred speech." }
+   ],
+   "flow": {
+    "cap": "Urgent or emergency help after diagnosis",
+    "claims": [7],
+    "steps": [
+     { "t": "The advice is for people with diagnosed cirrhosis." },
+     { "ask": "Is there vomiting blood, very dark or black stool, sudden confusion or slurred speech?", "paths": [ { "if": "Yes", "then": "Call 999 or go to A&E; arrange a driver or ambulance." }, { "if": "No", "then": "For jaundice, breathing difficulty or swelling, seek urgent GP or NHS 111 help." } ] }
+    ]
+   }
+  },
+  {
+   "h": "Treatment and lifestyle",
+   "section": "Management",
+   "bridge": "The statements describe treatment of the cause and complications, alongside lifestyle changes.",
+   "pts": [
+    { "row": 8, "short": "Cirrhosis cannot be cured; treatment may slow or prevent worsening and usually addresses the cause and complications. Stopping alcohol is strongly recommended." },
+    { "row": 9 }
+   ]
+  }
+ ],
+ "remember": [
+  "Cirrhosis is severe liver injury from long-term damage.",
+  "Many people have no symptoms, especially early on.",
+  "Cirrhosis cannot be cured, but treatment may slow or prevent worsening."
+ ],
+ "gaps": [
+  { "t": "Blood tests and imaging" },
+  { "t": "Biopsy and staging" },
+  { "t": "Acute hepatitis" },
+  { "t": "Other causes of jaundice" },
+  { "t": "Regional burden" },
+  { "t": "Access to assessment or treatment" }
+ ],
+ "moves": [
+  { "move": "cause first", "step": 1 },
+  { "move": "illness script", "step": 2 },
+  { "move": "sequence", "step": 4 },
+  { "move": "spaced cards", "step": 5 }
+ ]
+}

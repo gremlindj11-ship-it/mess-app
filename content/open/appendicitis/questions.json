@@ -1,0 +1,146 @@
+{
+ "topic": "Appendicitis",
+ "writer": "gpt",
+ "questions": [
+  {
+   "id": "appendicitis-pain-pattern",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How the pain can show",
+   "stem": "A person with appendicitis develops abdominal pain that worsens.",
+   "task": "Where does the pain usually begin and move?",
+   "options": [
+    { "t": "Around the navel, then to the right lower abdomen", "role": "key", "rows": [3] },
+    { "t": "In the right lower abdomen, then around the navel", "role": "elsewhere", "rows": [3], "why": "Row 3 says pain usually begins around the navel and moves to the right lower abdomen after a few hours." },
+    { "t": "Around the navel, then to the left lower abdomen", "role": "elsewhere", "rows": [3], "why": "Row 3 says pain usually begins around the navel and moves to the right lower abdomen." }
+   ],
+   "idea": "Appendicitis pain usually begins around the navel and moves to the right lower abdomen after a few hours."
+  },
+  {
+   "id": "appendicitis-pain-worse",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How the pain can show",
+   "stem": "A person with appendicitis has pain that worsens with movement.",
+   "task": "Which position may relieve it slightly?",
+   "options": [
+    { "t": "Drawing the knees up", "role": "key", "rows": [3] },
+    { "t": "Coughing", "role": "elsewhere", "rows": [3], "why": "Row 3 says coughing may make pain worse; drawing the knees up may relieve it slightly." },
+    { "t": "Pressure on the abdomen", "role": "elsewhere", "rows": [3], "why": "Row 3 says pressure can make pain worse; drawing the knees up may relieve it slightly." }
+   ],
+   "idea": "Drawing the knees up may relieve pain slightly; movement, coughing or pressure can make it worse."
+  },
+  {
+   "id": "appendicitis-urgent-help",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Urgent help and hospital assessment",
+   "stem": "A person has worsening, persistent right lower abdominal pain without severe pain, confusion, blotchy or unusually pale skin, or breathing difficulty.",
+   "task": "What help does the NHS advise?",
+   "options": [
+    { "t": "Urgent GP or NHS 111 help", "role": "key", "rows": [7] },
+    { "t": "Wait for a routine appointment", "role": "elsewhere", "rows": [7], "why": "Row 7 advises urgent GP or NHS 111 help for worsening or persistent right lower abdominal pain." },
+    { "t": "Call 999 or go to A&E", "role": "elsewhere", "rows": [7], "why": "Row 7 lists emergency help for severe abdominal pain, confusion, skin changes or difficulty breathing; this person has none of those features." }
+   ],
+   "idea": "Worsening or persistent right lower abdominal pain needs urgent GP or NHS 111 help."
+  },
+  {
+   "id": "appendicitis-emergency-help",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Urgent help and hospital assessment",
+   "stem": "A person with severe abdominal pain is confused and has difficulty breathing.",
+   "task": "What urgent action is advised?",
+   "options": [
+    { "t": "Call 999 or go to A&E", "role": "key", "rows": [7] },
+    { "t": "Contact a GP or NHS 111 urgently", "role": "elsewhere", "rows": [7], "why": "Row 7 lists severe abdominal pain, confusion and difficulty breathing among features for 999 or A&E." },
+    { "t": "Wait to see whether the pain moves", "role": "do not", "rows": [7], "why": "Row 7 advises 999 or A&E for severe abdominal pain, confusion or difficulty breathing." }
+   ],
+   "idea": "Severe abdominal pain, confusion or breathing difficulty may indicate sepsis and need 999 or A&E."
+  },
+  {
+   "id": "appendicitis-hospital-exam",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Urgent help and hospital assessment",
+   "stem": "A person is suspected of having appendicitis and is assessed in hospital.",
+   "task": "What does the abdominal examination assess?",
+   "options": [
+    { "t": "Pain and swelling", "role": "key", "rows": [8] },
+    { "t": "Blood and urine results", "role": "elsewhere", "rows": [8], "why": "Row 8 lists blood and urine tests separately; the abdominal examination checks for pain and swelling." },
+    { "t": "Ultrasound or CT for appendix swelling", "role": "elsewhere", "rows": [8], "why": "Row 8 lists ultrasound or CT as tests; the abdominal examination checks for pain and swelling." }
+   ],
+   "idea": "Suspected appendicitis assessment includes abdominal examination for pain and swelling."
+  },
+  {
+   "id": "appendicitis-tests",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Urgent help and hospital assessment",
+   "stem": "A person with suspected appendicitis is having hospital tests.",
+   "task": "Which tests may be used to look for appendix swelling?",
+   "options": [
+    { "t": "Ultrasound or CT", "role": "key", "rows": [8] },
+    { "t": "Blood and urine tests", "role": "elsewhere", "rows": [8], "why": "Row 8 lists blood and urine tests separately from ultrasound or CT for appendix swelling." },
+    { "t": "A pregnancy test if pregnancy is possible", "role": "elsewhere", "rows": [8], "why": "Row 8 lists a pregnancy test separately from ultrasound or CT for appendix swelling." }
+   ],
+   "idea": "Tests may include ultrasound or CT to check for swelling in the appendix."
+  },
+  {
+   "id": "appendicitis-test-limit",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Urgent help and hospital assessment",
+   "stem": "A person with suspected appendicitis receives a test result.",
+   "task": "What does the statement say about test detection?",
+   "options": [
+    { "t": "No test detects every case", "role": "key", "rows": [8] },
+    { "t": "A negative test detects every case", "role": "elsewhere", "rows": [8], "why": "Row 8 says no test detects every case." },
+    { "t": "Every case is diagnosed without observation", "role": "elsewhere", "rows": [8], "why": "Row 8 says no test detects every case and doctors sometimes observe for a few hours." }
+   ],
+   "idea": "No test detects every case of appendicitis."
+  },
+  {
+   "id": "appendicitis-surgery",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A person with appendicitis, without perforation, needs an operation.",
+   "task": "What does the statement say about treatment?",
+   "options": [
+    { "t": "It is usually treated by appendectomy", "role": "key", "rows": [9] },
+    { "t": "Doctors may observe for a few hours", "role": "elsewhere", "rows": [8], "why": "Row 8 says doctors sometimes observe for a few hours during assessment; row 9 says appendicitis is usually treated by appendectomy." },
+    { "t": "Complications may need surgery and antibiotics", "role": "elsewhere", "rows": [12], "why": "Row 12 describes surgery and antibiotics for complications; row 9 says appendicitis is usually treated by appendectomy." }
+   ],
+   "idea": "Appendicitis is usually treated by appendectomy."
+  },
+  {
+   "id": "appendicitis-rupture-pain",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Rupture and complications",
+   "stem": "A person with appendicitis has a sudden change in pain without prompt treatment.",
+   "task": "What may happen after the appendix ruptures?",
+   "options": [
+    { "t": "Pain may briefly improve, then severe pain usually spreads throughout the abdomen", "role": "key", "rows": [5] },
+    { "t": "Pain may briefly improve, then severe pain usually remains in one area", "role": "elsewhere", "rows": [5], "why": "Row 5 says severe pain usually spreads throughout the abdomen after the brief improvement." },
+    { "t": "Pain may briefly improve, then severe pain usually does not spread", "role": "elsewhere", "rows": [5], "why": "Row 5 says severe pain usually spreads throughout the abdomen after the brief improvement." }
+   ],
+   "idea": "After rupture, pain may briefly improve before severe pain usually spreads throughout the abdomen."
+  },
+  {
+   "id": "appendicitis-perforation-complication",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Rupture and complications",
+   "stem": "A person has a perforated appendix.",
+   "task": "Which complication is an infection of the inner abdominal lining?",
+   "options": [
+    { "t": "Peritonitis", "role": "key", "rows": [12] },
+    { "t": "Sepsis", "role": "elsewhere", "rows": [12], "why": "Row 12 describes sepsis as a life-threatening reaction to infection; peritonitis is an infection of the abdominal lining." },
+    { "t": "Abscess", "role": "elsewhere", "rows": [12], "why": "Row 12 describes an abscess as a painful build-up of pus; peritonitis is an infection of the abdominal lining." }
+   ],
+   "idea": "A perforated appendix can cause peritonitis, life-threatening sepsis, an abscess, bowel obstruction or pregnancy problems."
+  }
+ ]
+}

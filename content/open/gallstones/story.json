@@ -1,0 +1,67 @@
+{
+ "topic": "Gallstones",
+ "shape": "presentation",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "from": "the open sources named in the statements",
+ "covers": "It covers silent gallstones, tests, treatment and possible complications.",
+ "not_covered": "The statements do not cover how stones form, duct imaging, regional burden, or access to assessment or treatment.",
+ "idea": "Most people with gallstones have no symptoms. Stones may be in the gallbladder or bile ducts; symptoms, complications or common bile duct stones may need treatment.",
+ "idea_rows": [2, 6],
+ "steps": [
+  {
+   "h": "Gallstones",
+   "section": "Presentation",
+   "pts": [
+    { "row": 2, "short": "Most people have no symptoms; stones may be in the gallbladder or bile ducts. Abdominal pain from stones may require gallbladder removal." }
+   ]
+  },
+  {
+   "h": "Tests",
+   "section": "Investigations",
+   "bridge": "The statements describe how gallstones may be found in people without symptoms and what tests people with symptoms may have.",
+   "pts": [
+    { "row": 5 }
+   ]
+  },
+  {
+   "h": "Treatment",
+   "section": "Management",
+   "bridge": "The statements describe when treatment may be needed and the main treatment.",
+   "pts": [
+    { "row": 6, "short": "Asymptomatic gallstones may need no treatment; symptoms, complications or common bile duct stones may need treatment, mainly gallbladder removal." }
+   ]
+  },
+  {
+   "h": "Common bile duct stones",
+   "section": "Management",
+   "bridge": "For common bile duct stones, the statements describe a procedure that may clear them.",
+   "pts": [
+    { "row": 7, "short": "Common bile duct stones may be cleared by ERCP, using an endoscope through the mouth and widening the duct opening." }
+   ]
+  },
+  {
+   "h": "Awaiting surgery and complications",
+   "section": "Complications",
+   "bridge": "The statements also describe support while awaiting surgery and rare complications.",
+   "pts": [
+    { "row": 8, "short": "While awaiting gallstone surgery, people may take painkillers, avoid trigger foods or be advised to eat a low-fat diet." },
+    { "row": 9, "short": "Gallstone complications are rare; blockage can lead to serious cholecystitis, pancreatitis or jaundice." }
+   ]
+  }
+ ],
+ "remember": [
+  "Most people with gallstones have no symptoms.",
+  "Symptoms, complications or common bile duct stones may need treatment."
+ ],
+ "gaps": [
+  { "t": "How stones form" },
+  { "t": "Duct imaging" },
+  { "t": "Regional burden" },
+  { "t": "Access to assessment or treatment" }
+ ],
+ "moves": [
+  { "move": "illness script", "step": 1 },
+  { "move": "spaced cards", "step": 5 }
+ ]
+}

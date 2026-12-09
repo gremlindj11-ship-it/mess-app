@@ -1,0 +1,146 @@
+{
+ "topic": "Cirrhosis",
+ "writer": "gpt",
+ "questions": [
+  {
+   "id": "cirrhosis-definition",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What cirrhosis is",
+   "stem": "A person asks what cirrhosis means.",
+   "task": "Which description matches the statement?",
+   "options": [
+    { "t": "Severe liver injury from long-term damage", "role": "key", "rows": [2] },
+    { "t": "Mild liver injury from short-term damage", "role": "elsewhere", "rows": [2], "why": "Row 2 describes cirrhosis as severe liver injury from long-term damage." },
+    { "t": "Severe liver injury from short-term damage", "role": "elsewhere", "rows": [2], "why": "Row 2 describes cirrhosis as severe liver injury from long-term damage." }
+   ],
+   "idea": "Cirrhosis is severe liver injury from long-term damage."
+  },
+  {
+   "id": "cirrhosis-early-symptoms",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Symptoms",
+   "stem": "A person has cirrhosis but reports feeling well, especially early on.",
+   "task": "How does the statement describe symptoms at this stage?",
+   "options": [
+    { "t": "Many people have no symptoms", "role": "key", "rows": [3] },
+    { "t": "Many people have symptoms, especially early on", "role": "elsewhere", "rows": [3], "why": "Row 3 says many people have no symptoms, especially early on." },
+    { "t": "Vomiting blood and very dark stools are early symptoms", "role": "elsewhere", "rows": [3, 4], "why": "Row 4 lists vomiting blood and very dark stools among worsening features; row 3 describes early symptoms." }
+   ],
+   "idea": "Many people with cirrhosis have no symptoms, especially early on."
+  },
+  {
+   "id": "cirrhosis-early-fatigue",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Symptoms",
+   "stem": "A person with cirrhosis is asking about possible early symptoms.",
+   "task": "Which feature is listed?",
+   "options": [
+    { "t": "Persistent fatigue", "role": "key", "rows": [3] },
+    { "t": "Vomiting blood", "role": "elsewhere", "rows": [4], "why": "Row 4 lists vomiting blood among worsening features; row 3 lists persistent fatigue among possible early symptoms." },
+    { "t": "Very dark stools", "role": "elsewhere", "rows": [4], "why": "Row 4 lists very dark stools among worsening features; row 3 lists persistent fatigue among possible early symptoms." }
+   ],
+   "idea": "Persistent fatigue may be an early symptom of cirrhosis."
+  },
+  {
+   "id": "cirrhosis-early-skin-feature",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Symptoms",
+   "stem": "A person with cirrhosis notices a new feature.",
+   "task": "Which early skin feature is listed?",
+   "options": [
+    { "t": "Visible skin vessels", "role": "key", "rows": [3] },
+    { "t": "White nails", "role": "elsewhere", "rows": [4], "why": "Row 4 lists white nails among worsening features; row 3 lists visible skin vessels as an early feature." },
+    { "t": "Jaundice", "role": "elsewhere", "rows": [4], "why": "Row 4 lists jaundice among worsening features; row 3 lists visible skin vessels as an early feature." }
+   ],
+   "idea": "Visible skin vessels may be an early symptom of cirrhosis."
+  },
+  {
+   "id": "cirrhosis-worsening-bruising",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Symptoms",
+   "stem": "A person with cirrhosis develops new features as the condition worsens.",
+   "task": "Which feature is listed?",
+   "options": [
+    { "t": "Easy bruising or bleeding", "role": "key", "rows": [4] },
+    { "t": "Poor appetite or weight loss", "role": "elsewhere", "rows": [3], "why": "Row 3 lists poor appetite or weight loss as early symptoms; row 4 lists easy bruising or bleeding as worsening features." },
+    { "t": "Nausea or vomiting", "role": "elsewhere", "rows": [3], "why": "Row 3 lists nausea or vomiting as possible early symptoms; row 4 lists easy bruising or bleeding among worsening features." }
+   ],
+   "idea": "Worsening cirrhosis may cause easy bruising or bleeding."
+  },
+  {
+   "id": "cirrhosis-jaundice-visibility",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Symptoms",
+   "stem": "A person with cirrhosis has jaundice.",
+   "task": "What does the statement note about visibility?",
+   "options": [
+    { "t": "Jaundice may be less visible on brown or black skin", "role": "key", "rows": [4] },
+    { "t": "Jaundice may be more visible on brown or black skin", "role": "elsewhere", "rows": [4], "why": "Row 4 says jaundice may be less visible on brown or black skin." },
+    { "t": "Jaundice may be equally visible on brown or black skin", "role": "elsewhere", "rows": [4], "why": "Row 4 says jaundice may be less visible on brown or black skin." }
+   ],
+   "idea": "Jaundice may be less visible in brown or black skin."
+  },
+  {
+   "id": "cirrhosis-urgent-help",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When to get help",
+   "stem": "A person with diagnosed cirrhosis develops jaundice.",
+   "task": "What help does the NHS advise?",
+   "options": [
+    { "t": "Urgent GP or NHS 111 help", "role": "key", "rows": [7] },
+    { "t": "Call 999 or go to A&E", "role": "elsewhere", "rows": [7], "why": "Row 7 lists jaundice for urgent GP or NHS 111 help; 999 or A&E is for vomiting blood, very dark stools, or sudden confusion or slurred speech." },
+    { "t": "Take no action about jaundice", "role": "elsewhere", "rows": [7], "why": "Row 7 advises urgent GP or NHS 111 help for jaundice after diagnosis." }
+   ],
+   "idea": "After diagnosis, jaundice needs urgent GP or NHS 111 help."
+  },
+  {
+   "id": "cirrhosis-emergency-help",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to get help",
+   "stem": "A person with diagnosed cirrhosis is vomiting blood.",
+   "task": "What help does the NHS advise?",
+   "options": [
+    { "t": "Call 999 or go to A&E", "role": "key", "rows": [7] },
+    { "t": "Seek urgent GP or NHS 111 help", "role": "elsewhere", "rows": [7], "why": "Row 7 lists vomiting blood among features requiring 999 or A&E, not the urgent GP or NHS 111 pathway." },
+    { "t": "Wait for the next appointment", "role": "do not", "rows": [7], "why": "Row 7 says vomiting blood requires 999 or A&E." }
+   ],
+   "idea": "Vomiting blood after a cirrhosis diagnosis needs 999 or A&E."
+  },
+  {
+   "id": "cirrhosis-ascites",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Possible complications",
+   "stem": "A person with cirrhosis develops ascites.",
+   "task": "What does this complication involve?",
+   "options": [
+    { "t": "Fluid accumulation in the abdomen", "role": "key", "rows": [6] },
+    { "t": "Brain changes causing confusion", "role": "elsewhere", "rows": [6], "why": "Row 6 describes brain changes causing confusion separately from abdominal fluid accumulation (ascites)." },
+    { "t": "A clot in the vessel supplying the liver", "role": "elsewhere", "rows": [6], "why": "Row 6 lists a clot in the vessel supplying blood to the liver as another complication; ascites is abdominal fluid accumulation." }
+   ],
+   "idea": "Ascites is abdominal fluid accumulation."
+  },
+  {
+   "id": "cirrhosis-treatment",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment and lifestyle",
+   "stem": "A person asks whether cirrhosis can be cured.",
+   "task": "What does the statement say about treatment?",
+   "options": [
+    { "t": "Not curable; treatment may slow or prevent worsening", "role": "key", "rows": [8] },
+    { "t": "Treatment can cure it and may slow worsening", "role": "elsewhere", "rows": [8], "why": "Row 8 says cirrhosis cannot be cured, though treatment may slow or prevent worsening." },
+    { "t": "Treatment usually manages complications, not the cause", "role": "elsewhere", "rows": [8], "why": "Row 8 says treatment usually addresses the cause alongside preventing and treating complications." }
+   ],
+   "idea": "Cirrhosis cannot be cured, but treatment may slow or prevent worsening."
+  }
+ ]
+}
