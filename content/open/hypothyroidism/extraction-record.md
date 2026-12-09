@@ -1,5 +1,4 @@
 Writer: GPT (through Codex), 2026-12-07
-Authorship update (GPT): 2026-12-09 — story-plan.md, story.json, questions.json, and cards.json drafted by GPT (Codex).
 
 # hypothyroidism: extraction record
 
