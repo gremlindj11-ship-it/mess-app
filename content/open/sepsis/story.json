@@ -1,0 +1,96 @@
+{
+  "topic": "Sepsis",
+  "shape": "emergency",
+  "writer": "gpt",
+  "written": "2026-12-09",
+  "from": "NHS sepsis information and two open-access review articles",
+  "covers": "What sepsis means, groups in whom signs can be harder to recognise, the possibility of missing symptoms, getting help, hospital treatment, and recovery.",
+  "not_covered": "The statements do not cover clinical assessment or severity tools, general use of lactate and blood tests, prevention, non-infectious causes of shock, or why lactate rises; cultures, treatment details and support have limited coverage.",
+  "idea": "Sepsis is a serious, potentially fatal reaction to infection that develops rapidly and needs urgent hospital care. The exact cause is unknown; the immune system is thought to overreact to infection and damage organs.",
+  "idea_rows": [2, 5, 16],
+  "steps": [
+    {
+      "h": "What sepsis means",
+      "section": "Pathophysiology",
+      "pts": [
+        {"row": 2},
+        {"row": 3},
+        {"row": 4, "short": "Sepsis-3: infection response is dysregulated→life-threatening organ dysfunction; septic shock subtype: circulatory/cellular/metabolic dysfunction, ↑ death risk."},
+        {"row": 5},
+        {"row": 16},
+        {"row": 17, "short": "Any infection can lead to sepsis; bacteria are the most frequent cause. See the full wording for examples."}
+      ]
+    },
+    {
+      "h": "Who may be harder to recognise",
+      "section": "Presentation",
+      "bridge": "The statements also identify groups in whom signs can be harder to recognise.",
+      "pts": [
+        {"row": 9}
+      ]
+    },
+    {
+      "h": "When signs are missing",
+      "section": "Presentation",
+      "bridge": "Recognition can be difficult, and a child or adult may not have every listed symptom.",
+      "pts": [
+        {"row": 8}
+      ]
+    },
+    {
+      "h": "Get help",
+      "section": "Management",
+      "bridge": "Because some people may lack listed symptoms, the next step is based on concern that something is seriously wrong.",
+      "pts": [
+        {"row": 10},
+        {"row": 11, "short": "NHS advice: people are advised not to drive themselves, to ask another driver or call 999, and to bring medicines."}
+      ],
+      "flow": {
+        "cap": "Sepsis: source-backed steps",
+        "claims": [8, 10, 11],
+        "steps": [
+          {"t": "A child or adult with sepsis may lack some listed symptoms."},
+          {"ask": "Are you or your child unwell and do you suspect something seriously wrong?", "paths": [{"if": "Yes", "then": "Get medical help straight away."}]},
+          {"ask": "Are you going to A&E?", "paths": [{"if": "Yes", "then": "Have someone else drive or call 999 for an ambulance; bring any medicines."}]}
+        ]
+      }
+    },
+    {
+      "h": "Hospital care",
+      "section": "Management",
+      "bridge": "After medical help is sought, the statements describe hospital treatment and constraints on diagnosis and source control.",
+      "pts": [
+        {"row": 12, "short": "Hospital care depends partly on age and severity; see full wording for treatment and specialist monitoring details."},
+        {"row": 19, "short": "Limited reliable-test access hinders pathogen ID and focused antibiotics; POC lactate/biomarker tests are often unavailable or prohibitively expensive."},
+        {"row": 20, "short": "In certain intra-abdominal/soft-tissue sepsis, source control is essential; measures are in full wording, access may be restricted in resource-limited settings."}
+      ]
+    },
+    {
+      "h": "Recovery and wider impact",
+      "section": "Complications",
+      "bridge": "The course continues after acute treatment, with recovery and post-sepsis syndrome described separately.",
+      "pts": [
+        {"row": 13},
+        {"row": 15},
+        {"row": 21}
+      ]
+    }
+  ],
+  "remember": [
+    "Sepsis can develop within a few hours and, without treatment, can progress to potentially fatal septic shock.",
+    "A child or adult with sepsis may lack some listed symptoms.",
+    "For certain sepsis infections, source control is essential, although timely and appropriate access may be restricted in resource-limited settings."
+  ],
+  "gaps": [
+    {"t": "Clinical assessment and severity tools"},
+    {"t": "General use of lactate and blood tests"},
+    {"t": "Prevention"},
+    {"t": "Non-infectious causes of shock"},
+    {"t": "Why lactate rises"},
+    {"t": "Cultures, antibiotic timing, fluids, vasopressors and organ support have partial or limited coverage"}
+  ],
+  "moves": [
+    {"move": "cause first", "step": 1},
+    {"move": "sequence", "step": 4}
+  ]
+}

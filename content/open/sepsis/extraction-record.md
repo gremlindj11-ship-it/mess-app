@@ -13,3 +13,5 @@ GPT wrote these statements and therefore cannot be a checker for them. They awai
 ## Coverage gaps
 
 No statements were extracted for assessment and severity tools, the general use of lactate and blood tests, prevention, noninfectious causes of shock or why lactate rises. Cultures, antibiotic timing, fluids, vasopressors and organ support have partial or limited coverage.
+
+2026-12-09: GPT (Copilot) wrote the story plan, story, questions and cards from the unchecked statement rows; GPT cannot check them.
