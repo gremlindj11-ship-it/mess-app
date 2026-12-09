@@ -1,0 +1,93 @@
+{
+  "topic": "Retinal detachment",
+  "shape": "presentation",
+  "writer": "gpt",
+  "from": "the open NHS statements in statements.csv",
+  "covers": "It covers what retinal detachment is, its symptoms and risk factors, urgent assessment, referral, surgery and recurrence.",
+  "not_covered": "These statements do not cover detachment subtypes, painful or painless onset, procedure choice, other causes of sudden visual loss, regional burden or access, the precise mechanism from tear to detachment, or the biological explanation for early treatment.",
+  "idea": "Retinal detachment is when the retina comes loose and needs rapid treatment to avoid permanent effects on vision. Floaters and flashes are common, particularly in older people, and usually come from harmless posterior vitreous detachment, but sometimes result from serious retinal detachment.",
+  "idea_rows": [2, 17],
+  "steps": [
+    {
+      "h": "What retinal detachment means",
+      "section": "Pathophysiology",
+      "pts": [
+        { "row": 2 },
+        { "row": 12, "short": "Usually follows age-related posterior vitreous detachment; why only some detach is unclear, and there is no prevention. Risk factors are listed in full." }
+      ]
+    },
+    {
+      "h": "Floaters: usually harmless, sometimes urgent",
+      "section": "Presentation",
+      "bridge": "Because floaters and flashes have several possible explanations, their pattern matters.",
+      "pts": [
+        { "row": 3 },
+        { "row": 14 },
+        { "row": 15, "short": "Warning signs need urgent optician or NHS 111 help; they could signal a serious back-of-eye problem that could permanently affect vision without prompt care." },
+        { "row": 17, "short": "Common in older people; usually harmless PVD (eye-gel change); sometimes serious retinal detachment can permanently affect vision untreated; no apparent cause." }
+      ],
+      "table": {
+        "cap": "A pattern that is usually harmless versus warning signs",
+        "head": ["Pattern", "What the statements say"],
+        "rows": [
+          ["Floaters or flashes are longstanding, not worsening, and have no effect on vision", "Usually harmless"],
+          ["First-time or sudden floaters or flashes, a sudden increase, a moving curtain or shadow, blur, eye pain, or floaters after surgery or injury", "Urgent optician appointment or NHS 111 help"]
+        ],
+        "claims": [14, 15],
+        "rule": "Longstanding, stable floaters or flashes without an effect on vision are usually harmless; the listed warning signs need urgent optician or NHS 111 help."
+      }
+    },
+    {
+      "h": "From urgent help to hospital referral",
+      "section": "Investigations",
+      "bridge": "Once symptoms need urgent attention, an optician checks whether specialist investigation or treatment is needed.",
+      "pts": [
+        { "row": 4 },
+        { "row": 16, "short": "An optician checks the eyes to decide whether an ophthalmologist should investigate or treat; treatment usually only if the problem could affect vision." },
+        { "row": 5 }
+      ]
+    },
+    {
+      "h": "What retinal surgery may involve",
+      "section": "Management",
+      "bridge": "When tests suggest detachment or a tear, the next step is a hospital referral for surgery.",
+      "pts": [
+        { "row": 7, "short": "Surgery may involve one of the procedures in the table to reattach a retina or repair a tear." },
+        { "row": 8 },
+        { "row": 6 }
+      ],
+      "table": {
+        "cap": "Procedures surgery may involve",
+        "head": ["Procedure", "What it does"],
+        "rows": [
+          ["Vitrectomy", "Replaces the gel inside the eye"],
+          ["Scleral buckling", "A small band brings the eye wall and retina together"],
+          ["Pneumatic retinopexy", "A gas bubble presses the retina against the back of the eye"],
+          ["Laser or freezing treatment", "Seals the tear"]
+        ],
+        "claims": [7]
+      }
+    },
+    {
+      "h": "After surgery and if symptoms return",
+      "section": "Complications",
+      "bridge": "Surgery usually prevents further deterioration, but worsening symptoms or a recurrence still need attention.",
+      "pts": [
+        { "row": 11 },
+        { "row": 13 }
+      ]
+    }
+  ],
+  "moves": [
+    { "move": "tell apart", "step": 2 },
+    { "move": "sequence", "step": 3 }
+  ],
+  "remember": [
+    "Retinal detachment is when the retina comes loose and needs rapid treatment to avoid permanent effects on vision.",
+    "Longstanding floaters or flashes that are not worsening and do not affect vision are usually harmless; the listed warning signs need urgent help."
+  ],
+  "remember_rows": [[2], [14, 15]],
+  "gaps": [
+    { "t": "Detachment subtypes; painful or painless onset; which operation is chosen; other causes of sudden visual loss; regional burden and access; the precise mechanism from tear to detachment; and the biological explanation for early treatment." }
+  ]
+}

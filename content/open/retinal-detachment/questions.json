@@ -1,0 +1,161 @@
+{
+  "topic": "Retinal detachment",
+  "writer": "gpt",
+  "written": "2026-12-09",
+  "questions": [
+    {
+      "id": "rd-sudden-warning-signs",
+      "kind": "safety",
+      "answer_first": true,
+      "story_step": "Floaters: usually harmless, sometimes urgent",
+      "stem": "A patient suddenly sees flashing lights and a dark shadow moving across their vision.",
+      "task": "What does the NHS advise?",
+      "options": [
+        { "t": "Get urgent help from NHS 111", "role": "key", "rows": [15] },
+        { "t": "Treat the symptoms as usually harmless without seeking urgent help", "role": "elsewhere", "rows": [14, 15], "why": "The usually harmless pattern is longstanding floaters or flashes that are not worsening and do not affect vision; this patient has sudden symptoms and a moving shadow." },
+        { "t": "Go straight to hospital for surgery before tests", "role": "elsewhere", "rows": [5], "why": "Hospital referral for surgery follows tests suggesting the retina may be detached or has started to come away as a tear." }
+      ],
+      "idea": "The NHS advises urgent NHS 111 help for sudden floaters or flashes and a dark curtain or shadow moving across vision."
+    },
+    {
+      "id": "rd-after-injury",
+      "kind": "safety",
+      "answer_first": true,
+      "story_step": "Floaters: usually harmless, sometimes urgent",
+      "stem": "A patient notices new floaters after an eye injury.",
+      "task": "What help is advised?",
+      "options": [
+        { "t": "Urgent optician help or NHS 111", "role": "key", "rows": [15] },
+        { "t": "No urgent help because floaters are usually harmless", "role": "elsewhere", "rows": [14, 15], "why": "The usually harmless description is especially for longstanding floaters that are not worsening and do not affect vision; row 15 lists floaters after injury as a reason for urgent help." },
+        { "t": "Wait until an eye problem could affect vision before asking for help", "role": "elsewhere", "rows": [15, 16], "why": "Row 16 describes what treatment is usually needed after an optician checks the eyes; row 15 separately advises urgent help for floaters after injury." }
+      ],
+      "idea": "First-time or sudden floaters and floaters after an eye injury are among the signs for urgent optician or NHS 111 help."
+    },
+    {
+      "id": "rd-optician-assessment",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "From urgent help to hospital referral",
+      "stem": "A patient with problematic floaters attends an optician.",
+      "task": "What is the optician's assessment for?",
+      "options": [
+        { "t": "Checking the eyes to decide whether an ophthalmologist should investigate or treat further", "role": "key", "rows": [16] },
+        { "t": "Confirming that treatment is needed even if the problem cannot affect vision", "role": "do not", "rows": [16], "why": "Treatment is usually needed only if the problem could affect vision." },
+        { "t": "Sending a patient directly to hospital for surgery", "role": "elsewhere", "rows": [5, 16], "why": "The optician checks whether ophthalmologist investigation or treatment is needed; hospital referral for surgery follows tests suggesting detachment or a tear." }
+      ],
+      "idea": "An optician checks the eyes to decide if an ophthalmologist should investigate or treat further; treatment is usually needed only if the problem could affect vision."
+    },
+    {
+      "id": "rd-tests-and-referral",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "From urgent help to hospital referral",
+      "stem": "Eye tests suggest that a patient's retina may be detached or has started to come away as a tear.",
+      "task": "What happens next according to the statement?",
+      "options": [
+        { "t": "Hospital referral for surgery", "role": "key", "rows": [5] },
+        { "t": "No hospital referral when the finding is a retinal tear", "role": "do not", "rows": [5], "why": "The statement includes a retina that has started to come away as a tear as a reason for hospital referral for surgery." },
+        { "t": "Only an optician check, with no possible ophthalmologist investigation or treatment", "role": "elsewhere", "rows": [5, 16], "why": "The statement says tests suggesting detachment or a tear lead to hospital referral for surgery; the optician check is an assessment step for problematic floaters or flashes." }
+      ],
+      "idea": "Tests suggesting retinal detachment or a retinal tear lead to hospital referral for surgery."
+    },
+    {
+      "id": "rd-scleral-buckle",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "What retinal surgery may involve",
+      "stem": "A retinal surgeon uses a small band to bring the eye wall and retina together.",
+      "task": "Which procedure name matches this description?",
+      "options": [
+        { "t": "Scleral buckling", "role": "key", "rows": [7] },
+        { "t": "Pneumatic retinopexy", "role": "elsewhere", "rows": [7], "why": "Pneumatic retinopexy places a gas bubble to press the retina against the back of the eye." },
+        { "t": "Vitrectomy", "role": "elsewhere", "rows": [7], "why": "Vitrectomy replaces the gel inside the eye; the small band describes scleral buckling." }
+      ],
+      "idea": "Scleral buckling uses a small band to bring the eye wall and retina together."
+    },
+    {
+      "id": "rd-local-anaesthetic",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "What retinal surgery may involve",
+      "stem": "A patient asks what to expect from the anaesthetic for retinal surgery.",
+      "task": "Which description matches the statement?",
+      "options": [
+        { "t": "Local anaesthesia; the patient is awake and the eye is numbed", "role": "key", "rows": [8] },
+        { "t": "General anaesthesia; the patient is asleep", "role": "elsewhere", "rows": [8], "why": "The statement says retinal surgery is usually done with local anaesthesia, so the patient is awake with the eye numbed." },
+        { "t": "Local anaesthesia, followed by a normally required overnight stay", "role": "elsewhere", "rows": [8], "why": "An overnight stay is not normally needed after retinal surgery." }
+      ],
+      "idea": "Retinal surgery is usually done with local anaesthesia, leaving the patient awake with the eye numbed; an overnight stay is not normally needed."
+    },
+    {
+      "id": "rd-worsening-after-surgery",
+      "kind": "safety",
+      "answer_first": true,
+      "story_step": "After surgery and if symptoms return",
+      "stem": "After retinal surgery, a patient's eye becomes more painful, red and blurry.",
+      "task": "What should the patient do?",
+      "options": [
+        { "t": "Call the hospital or go to A&E", "role": "key", "rows": [11] },
+        { "t": "Wait for symptoms to return after they have settled", "role": "elsewhere", "rows": [11, 13], "why": "Row 13 advises medical help if symptoms return; row 11 says worsening pain, redness or blurring after surgery warrants calling the hospital or going to A&E." },
+        { "t": "Assume further treatment cannot be needed", "role": "do not", "rows": [11], "why": "The statement says further treatment may be needed when pain, redness or blurring gets worse after surgery." }
+      ],
+      "idea": "Worsening pain, redness or blurring after retinal surgery warrants calling the hospital or going to A&E because further treatment may be needed."
+    },
+    {
+      "id": "rd-recurrent-symptoms",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "After surgery and if symptoms return",
+      "stem": "A patient who has had retinal detachment before notices the symptoms again.",
+      "task": "What does the statement advise?",
+      "options": [
+        { "t": "Get medical help as soon as possible", "role": "key", "rows": [13] },
+        { "t": "Assume a second detachment cannot happen", "role": "do not", "rows": [13], "why": "The statement says retinal detachment can happen more than once and advises medical help if symptoms return." },
+        { "t": "Wait until the symptoms have affected vision", "role": "elsewhere", "rows": [13], "why": "The statement advises medical help as soon as possible if symptoms come back." }
+      ],
+      "idea": "Retinal detachment can recur, and people whose symptoms return should get medical help as soon as possible."
+    },
+    {
+      "id": "rd-harmless-floaters",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Floaters: usually harmless, sometimes urgent",
+      "stem": "Someone has had the same eye symptoms for a long time. Their vision is unaffected and the symptoms are not getting worse.",
+      "task": "How does the statement describe this pattern?",
+      "options": [
+        { "t": "Floaters are usually harmless in this pattern", "role": "key", "rows": [14] },
+        { "t": "This pattern is usually caused by retinal detachment", "role": "elsewhere", "rows": [17], "why": "Floaters and flashes usually come from harmless posterior vitreous detachment; they sometimes result from retinal detachment." },
+        { "t": "This pattern needs urgent help because it is a first-time or sudden change", "role": "elsewhere", "rows": [14, 15], "why": "The scenario describes longstanding, stable floaters without an effect on vision; row 15's urgent advice includes first-time or sudden symptoms and other listed warning signs." }
+      ],
+      "idea": "Floaters and flashes are usually harmless especially when longstanding, not worsening and without an effect on vision."
+    },
+    {
+      "id": "rd-usual-floater-cause",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "Floaters: usually harmless, sometimes urgent",
+      "stem": "A patient with floaters and flashes asks about their common explanation.",
+      "task": "Which explanation matches the statement?",
+      "options": [
+        { "t": "Usually harmless changes in the eye gel called posterior vitreous detachment", "role": "key", "rows": [17] },
+        { "t": "Sometimes serious changes in the retina called retinal detachment", "role": "elsewhere", "rows": [17], "why": "The statement says floaters and flashes usually come from harmless posterior vitreous detachment and sometimes from retinal detachment." },
+        { "t": "They can also happen for no apparent reason", "role": "elsewhere", "rows": [17], "why": "The statement says floaters and flashes can happen for no apparent reason, but the question asks what they usually come from." }
+      ],
+      "idea": "Floaters and flashes are common, particularly in older people, and usually come from harmless posterior vitreous detachment; they sometimes result from retinal detachment or happen for no apparent reason."
+    },
+    {
+      "id": "rd-pvd-mechanism",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "What retinal detachment means",
+      "stem": "A patient asks for the explanation linking posterior vitreous detachment and retinal detachment.",
+      "task": "What does the statement say about this explanation?",
+      "options": [
+        { "t": "Why this happens in some people is unclear", "role": "key", "rows": [12] },
+        { "t": "The mechanism is fully explained by ageing", "role": "elsewhere", "rows": [12], "why": "The statement says posterior vitreous detachment can happen with ageing, but why it leads to retinal detachment in some people is unclear." },
+        { "t": "It happens only after previous eye surgery", "role": "elsewhere", "rows": [12], "why": "The statement lists previous eye surgery as one factor associated with higher risk; it does not say this explains the mechanism or is the only risk factor." }
+      ],
+      "idea": "Retinal detachment usually results from posterior vitreous detachment, but why it leads to detachment in some people is unclear."
+    }
+  ]
+}
