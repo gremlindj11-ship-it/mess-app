@@ -1,19 +1,32 @@
-// Consensus: a claim is agreed only when every checker confirms it and enough different models checked it.
+// Consensus: a claim is agreed only when every checker confirms it and its readers fill both checker seats (tools/checkers.mjs).
+// An extra reader (deepseek) can block a row but never stands in for gemini or qwen.
 const { execFileSync } = require('node:child_process');
 const { mkdtempSync, writeFileSync, readFileSync, rmSync } = require('node:fs');
 const { tmpdir } = require('node:os'); const { join } = require('node:path');
 const d = mkdtempSync(join(tmpdir(), 'mess-cons-'));
 try {
   const H = 'row,verdict,population,trigger,action,strength,numbers,alternatives,exceptions,safety,notes\n', ok = ',confirmed,yes,yes,yes,yes,yes,n.a.,n.a.,yes,fine\n';
-  writeFileSync(join(d, 'claims.csv'), 'topic,subject\nA,one\nA,two\nA,three\nA,four\n');
-  writeFileSync(join(d, 'factcheck.gpt.csv'), H + '2' + ok + '3' + ok + '4' + ok + '5' + ok);
-  writeFileSync(join(d, 'factcheck.claude.csv'), H + '2' + ok + '3,disputed,yes,yes,yes,yes,yes,no,yes,yes,drops the second branch\n' + '4,confirmed,no,yes,yes,yes,yes,yes,yes,yes,scope missing\n');
+  writeFileSync(join(d, 'claims.csv'), 'topic,subject\nA,one\nA,two\nA,three\nA,four\nA,five\nA,six\nA,seven\n');
+  writeFileSync(join(d, 'factcheck.gemini.csv'), H + '2' + ok + '3' + ok + '4' + ok + '5' + ok + '6' + ok + '7' + ok + '8' + ok);
+  writeFileSync(join(d, 'factcheck.qwen.csv'), H + '2' + ok + '3,disputed,yes,yes,yes,yes,yes,no,yes,yes,drops the second branch\n' + '4,confirmed,no,yes,yes,yes,yes,yes,yes,yes,scope missing\n' + '7' + ok + '8' + ok);
+  // deepseek alone with gemini (row 6) is not two seats; with both seats it can still block (row 8)
+  writeFileSync(join(d, 'factcheck.deepseek.csv'), H + '6' + ok + '7' + ok + '8,disputed,yes,yes,no,yes,yes,yes,yes,yes,wrong action\n');
   const o = execFileSync(process.execPath, ['tools/consensus.mjs', d], { encoding: 'utf8' }), c = readFileSync(join(d, 'consensus.csv'), 'utf8').split('\n');
   const st = (n) => c.find(l => l.startsWith(n + ',')).split(',')[1], bad = [];
   if (st(2) !== 'agreed') bad.push('both confirm → agreed');
   if (st(3) !== 'unresolved') bad.push('one disputes → unresolved');
   if (st(4) !== 'unresolved') bad.push('confirmed with a failed check → unresolved');
   if (st(5) !== 'unresolved') bad.push('only one checker → unresolved');
-  if (!/1 agreed/.test(o) || !/3 unresolved/.test(o)) bad.push('summary counts');
+  if (st(6) !== 'unresolved') bad.push('gemini and deepseek only → unresolved (deepseek fills no seat)');
+  if (st(7) !== 'agreed') bad.push('gemini and qwen confirm, deepseek too → agreed');
+  if (st(8) !== 'unresolved') bad.push('gemini and qwen confirm but deepseek disputes → unresolved');
+  if (!/no check by qwen/.test(o)) bad.push('the empty seat is not named');
+  if (!/2 agreed/.test(o) || !/5 unresolved/.test(o)) bad.push('summary counts');
   if (bad.length) { console.log('Error: ' + bad.join('; ')); process.exitCode = 1; } else console.log('Consensus works: agreed only when every checker confirms');
+  // a Mistral-written row: Mistral on Azure is still Mistral, so its dispute is set aside like any writer's verdict
+  { const e = mkdtempSync(join(tmpdir(), 'mess-cons-')); writeFileSync(join(e, 'claims.csv'), 'topic,subject\nA,one\n'); writeFileSync(join(e, 'extraction-record.md'), 'Writer: Mistral\n');
+    writeFileSync(join(e, 'factcheck.gemini.csv'), H + '2' + ok); writeFileSync(join(e, 'factcheck.qwen.csv'), H + '2' + ok); writeFileSync(join(e, 'factcheck.azure-mistral.csv'), H + '2,disputed,yes,yes,no,yes,yes,yes,yes,yes,x\n');
+    const o2 = execFileSync(process.execPath, ['tools/consensus.mjs', e], { encoding: 'utf8' });
+    if (!/azure-mistral wrote it/.test(o2) || !/1 agreed/.test(o2)) { console.log('Error: an Azure-hosted writer\'s verdict was not set aside: ' + o2); process.exitCode = 1; }
+    rmSync(e, { recursive: true, force: true }); }
 } finally { rmSync(d, { recursive: true, force: true }); }
