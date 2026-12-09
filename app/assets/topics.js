@@ -22,6 +22,7 @@ Pneumothorax||Respiratory|Pulmonary embolism,COPD|
 Lung cancer||Cancer|COPD,SIADH|
 Tuberculosis|TB|Infection|Pneumonia,HIV|
 Pulmonary fibrosis|IPF,interstitial lung disease,ILD|Respiratory|Rheumatoid arthritis|
+Sarcoidosis|sarcoid|Respiratory|Pulmonary fibrosis,Tuberculosis|
 Pleural effusion||Respiratory|Heart failure,Pneumonia,Lung cancer|Furosemide
 Sleep apnoea|OSA|Respiratory|Hypertension|
 Respiratory failure|type 1 respiratory failure,type 2 respiratory failure,hypoxaemic respiratory failure,hypercapnic respiratory failure|Respiratory|COPD,Pneumonia,Asthma,Pulmonary embolism,Sleep apnoea|
@@ -250,8 +251,12 @@ Beclometasone|Clenil|Inhaled corticosteroid
 Budesonide||Inhaled corticosteroid
 Cetirizine||Antihistamine
 Fexofenadine||Antihistamine`;
+// Drug links held back until an agreed statement backs them (Sofia, 30 Nov; BUILD's check: claude/topic-links-check.md).
+// They stay in the rows above but aren't shown on the topic, as chips, on the drug's page or in search. To switch one back on,
+// delete it here once its statement is agreed (tests/held-drugs.test.js checks whatever is listed here). Every other drug in the rows is shown.
+const DRUGS_HELD = { 'Atrial fibrillation': ['Digoxin'], 'Heart failure': ['Spironolactone'], 'Infective endocarditis': ['Amoxicillin', 'Gentamicin'] };
 const TOPICS = new Map();
-TOPIC_RAW.split('\n').forEach(l => { const [name, al, area, rel, drugs] = l.split('|'); TOPICS.set(name, { name, kind: 'c', area, al: al ? al.split(',') : [], rel: rel ? rel.split(',') : [], drugs: drugs ? drugs.split(',') : [] }); });
+TOPIC_RAW.split('\n').forEach(l => { const [name, al, area, rel, drugs] = l.split('|'), held = DRUGS_HELD[name] || []; TOPICS.set(name, { name, kind: 'c', area, al: al ? al.split(',') : [], rel: rel ? rel.split(',') : [], drugs: (drugs ? drugs.split(',') : []).filter(d => !held.includes(d)), held: held.slice() }); });
 DRUG_RAW.split('\n').forEach(l => { const [name, al, cls] = l.split('|'); TOPICS.set(name, { name, kind: 'd', area: cls, al: al ? al.split(',') : [], rel: [], drugs: [] }); });
 TOPICS.forEach(t => { if (t.kind === 'd') t.rel = [...TOPICS.values()].filter(x => x.drugs.includes(t.name)).map(x => x.name); });
 // Short capital abbreviations must match exactly, so "as" or "pad" in normal writing don't tag.
