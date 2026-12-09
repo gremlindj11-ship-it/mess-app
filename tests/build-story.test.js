@@ -17,12 +17,12 @@ const CLAIMS = [
   ['Test', 'An unchecked claim', 'should be', 'left out', '', '', '', 'GOV.UK NG1 1.1.4', 'Leave it out.']];
 writeFileSync(join(dir, 'claims.csv'), HEAD.map(q).join(',') + '\n' + CLAIMS.map(r => r.map(q).join(',')).join('\n') + '\n');
 writeFileSync(join(dir, 'consensus.csv'), 'row,status\n2,agreed\n3,agreed\n4,agreed\n5,unresolved\n');
-writeFileSync(join(dir, 'story-plan.md'), [1, 2, 3, 4, 5, 6, 7, 8].map(i => `${i}. **Question ${i}.** An answer.`).join('\n') + '\n');
+writeFileSync(join(dir, 'story-plan.md'), [1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => `${i}. **Question ${i}.** An answer.`).join('\n') + '\n');
 const good = () => ({ writer: 'claude', topic: 'Test topic', shape: 'presentation', from: 'GOV.UK NG1', covers: 'It covers treatment.', not_covered: 'It does not cover causes.', idea: 'Treatment depends on the score.', idea_rows: [2],
   steps: [{ h: 'Who is treated', pts: [{ row: 2, short: 'A score of 2 or above: drug A should be offered' }], table: { cap: 'By score', head: ['Score', 'Drug A'], rows: [['1', 'Can be considered'], ['2 or above', 'Should be offered']], claims: [2, 4] } },
     { h: 'Often got wrong', bridge: 'One idea to drop', pts: [{ row: 3, kind: 'wrong' }] },
     { h: 'Lower scores', bridge: 'Below the threshold', pts: [{ row: 4 }], flow: { cap: 'Which score?', claims: [2, 4], steps: [{ t: 'Work out the score' }, { ask: 'What is it?', paths: [{ if: '1', then: 'Drug A can be considered' }, { if: '2 or above', then: 'Drug A should be offered' }] }] } }],
-  remember: ['A score of 2 or above: offer drug A.', 'Drug E is not for prevention alone.'] });
+  remember: ['A score of 2 or above: offer drug A.', 'Drug E is not for prevention alone.'], moves: [{ move: 'threshold ladder', step: 1 }, { move: 'schema', step: 3 }] });
 const run = (story, extra = []) => { writeFileSync(join(dir, 'story.json'), JSON.stringify(story)); return spawnSync(process.execPath, ['tools/build-story.mjs', dir, '--out', out, ...extra], { cwd: root, encoding: 'utf8' }); };
 const expectFail = (name, change, needle) => { const s = good(); change(s); const r = run(s, ['--check']); if (r.status !== 1 || !r.stdout.includes(needle)) throw new Error(`${name}: expected a failure mentioning "${needle}", got ${r.status}: ${r.stdout}${r.stderr}`); };
 try {
@@ -38,15 +38,54 @@ try {
   expectFail('long point with no short version', s => { delete s.steps[0].pts[0].short; }, 'needs a "short" version');
   expectFail('invented wrong idea', s => { s.steps[1].pts[0] = { row: 4, kind: 'wrong' }; }, 'never invents a wrong idea');
   expectFail('table cell stronger than its claims', s => { s.steps[0].table.rows[0][1] = 'Should not be offered'; }, 'says "should not" but none of its claims does');
+  // Teaching moves (question 9): named moves must be on the menu, point at a step, and have the shape they need; a tell-apart
+  // table ends with its rule, which is read like any summary; read-more links go only to sources in the rights register
+  expectFail('no moves', s => { delete s.moves; }, 'story.json needs "moves"');
+  expectFail('move off the menu', s => { s.moves.push({ move: 'mnemonic rap', step: 1 }); }, 'is not on the menu');
+  expectFail('tell apart without a rule', s => { s.moves.push({ move: 'tell apart', step: 1 }); }, 'needs a table that ends with a "rule"');
+  expectFail('rule stronger than its claims', s => { s.moves.push({ move: 'tell apart', step: 1 }); s.steps[0].table.rule = 'Drug A should not be offered below 2.'; }, 'says "should not" but none of its claims does');
+  expectFail('rule on two lines', s => { s.moves.push({ move: 'tell apart', step: 1 }); s.steps[0].table.rule = 'The score decides.\nUse the higher band.'; }, 'must be one line');
+  expectFail('schema whose only question is hidden behind a box', s => { s.steps[2].flow.steps[1].t = 'A box'; }, 'a schema needs a flow with at least one question');
+  expectFail('hold marker written into story.json', s => { delete s.steps[2].flow; s.steps[2].heldVisual = true; }, 'a schema needs a flow with at least one question');
+  // a held row that drops step 2 renumbers step 3 to 2, and its move follows it (#265 review)
+  { writeFileSync(join(dir, 'numbers.csv'), 'row,result\n3,held\n'); const s4 = good(); s4.steps.push({ h: 'Once more', bridge: 'Again', pts: [{ row: 4 }] }); const rh = run(s4, ['--draft']); rmSync(join(dir, 'numbers.csv'));
+    if (rh.status !== 0) throw new Error('a move did not follow its step when a held row dropped an earlier step: ' + rh.status + rh.stdout + rh.stderr); run(good(), ['--draft']); }
+  expectFail('read more to an unknown site', s => { s.steps[0].read_more = [{ t: 'Somewhere', url: 'https://revision.example.com/x' }]; }, 'is not a source in content/rights.json');
+  { const s = good(); s.moves.push({ move: 'tell apart', step: 1 }); s.steps[0].table.rule = 'The score decides: drug A should be offered from 2.'; s.steps[0].read_more = [{ t: 'NHS', url: 'https://www.nhs.uk/conditions/high-blood-pressure/' }];
+    const rr = run(s, ['--draft']); if (rr.status !== 0) throw new Error('a story with a tell-apart rule and a read-more link did not build: ' + rr.stdout);
+    const T = new Function(require('node:fs').readFileSync(out, 'utf8') + '; return STORIES')()['Test topic'].steps[0];
+    if (T.table.rule !== s.steps[0].table.rule || !T.read_more || T.read_more[0].url !== s.steps[0].read_more[0].url) throw new Error('the rule or the read-more link did not reach the built story'); run(good(), ['--draft']); }
+  { const keep = require('node:fs').readFileSync(out, 'utf8'); rmSync(out); writeFileSync(join(dir, 'story-plan.md'), [1, 2, 3, 4, 5, 6, 7, 8].map(i => `${i}. **Question ${i}.** An answer.`).join('\n') + '\n');
+    const r9 = run(good(), ['--check']); if (!/fix: story-plan.md has no answer to question 9/.test(r9.stdout)) throw new Error('a story not yet in the app was let off question 9: ' + r9.stdout);
+    writeFileSync(out, keep); }
   expectFail('no plan', s => { writeFileSync(join(dir, 'story-plan.md'), '1. **Only one.** Answer.\n'); }, 'no answer to question 2');
   // A second model's reading of the summaries: the writer can't be the reader, a dispute is reported, and a reworded summary counts as unread.
   const SC = 'row,verdict,strength,numbers,nothing_added,not_misleading,notes,text\n';
-  writeFileSync(join(dir, 'story-plan.md'), [1, 2, 3, 4, 5, 6, 7, 8].map(i => `${i}. **Question ${i}.** An answer.`).join('\n') + '\n');
+  writeFileSync(join(dir, 'story-plan.md'), [1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => `${i}. **Question ${i}.** An answer.`).join('\n') + '\n');
   writeFileSync(join(dir, 'storycheck.claude.csv'), SC); r = run(good(), ['--check']); if (r.status !== 1 || !r.stdout.includes("the writer of a story can't be its checker")) throw new Error('the writer was allowed to check its own story: ' + r.stdout);
   rmSync(join(dir, 'storycheck.claude.csv'));
   writeFileSync(join(dir, 'storycheck.gemini.csv'), SC + '1,"disputed","no","yes","yes","yes","Stronger than the claim.","A score of 2 or above: drug A should be offered"\n'); r = run(good(), ['--check']);
   if (!r.stdout.includes('gemini disputes this short version of one claim') || !r.stdout.includes('gemini has not read')) throw new Error('a dispute or an unread summary was not reported: ' + r.stdout);
+  // A row with a blank verdict is not a confirmation: it counts against the reader, never for it.
+  writeFileSync(join(dir, 'storycheck.gemini.csv'), SC + '1,"","no","yes","yes","yes","","A score of 2 or above: drug A should be offered"\n'); r = run(good(), ['--check']);
+  if (!r.stdout.includes('gemini disputes this short version of one claim')) throw new Error('a blank verdict was not counted against the reader: ' + r.stdout);
   rmSync(join(dir, 'storycheck.gemini.csv'));
+  // Stand-ins (tools/checkers.mjs): Llama may fill Qwen's seat, Mistral either; two stand-ins can't both sit in Qwen's seat, and Llama never in Gemini's.
+  { const itemsF = join(tmp, 'items.json'); run(good(), ['--check', '--items', itemsF]);
+    const all = JSON.parse(require('node:fs').readFileSync(itemsF, 'utf8')).items, csv = SC + all.map((x, i) => `${i + 1},"confirmed","yes","yes","yes","yes","",${JSON.stringify(x.summary)}`).join('\n') + '\n';
+    const readers = (ms) => { for (const m of ['gemini', 'qwen', 'llama', 'mistral']) rmSync(join(dir, `storycheck.${m}.csv`), { force: true }); for (const m of ms) writeFileSync(join(dir, `storycheck.${m}.csv`), csv); return run(good(), ['--check']).stdout; };
+    let o = readers(['gemini', 'llama']); if (/has not confirmed every summary/.test(o)) throw new Error('gemini with llama standing in for qwen was not enough: ' + o);
+    o = readers(['mistral', 'qwen']); if (/has not confirmed every summary/.test(o)) throw new Error('mistral standing in for gemini with qwen was not enough: ' + o);
+    o = readers(['llama', 'qwen']); if (!/gemini has not confirmed every summary/.test(o)) throw new Error('llama was let into gemini\'s seat: ' + o);
+    o = readers(['gemini']); if (!/qwen has not confirmed every summary/.test(o)) throw new Error('one reader was enough: ' + o);
+    // a reader that disputes keeps its seat: mistral can't take gemini's place when gemini read the story and disputed it
+    readers(['qwen', 'mistral']); writeFileSync(join(dir, 'storycheck.gemini.csv'), csv.replace('"confirmed"', '"disputed"')); o = run(good(), ['--check']).stdout;
+    if (!/gemini has not confirmed every summary/.test(o)) throw new Error('mistral replaced a gemini that disputed the story: ' + o);
+    // an old partial confirmation (the story changed since gemini read it) does not hold the seat: mistral, who read all of it, may fill it
+    if (all.length < 2) throw new Error('the test story needs at least two summaries');
+    readers(['qwen', 'mistral']); writeFileSync(join(dir, 'storycheck.gemini.csv'), csv.split('\n').slice(0, 2).join('\n') + '\n'); o = run(good(), ['--check']).stdout;
+    if (/has not confirmed every summary/.test(o)) throw new Error('an old partial gemini read kept mistral out of its seat: ' + o);
+    readers([]); }
   // Story mode of the checker refuses the story's writer before any request is sent.
   r = spawnSync(process.execPath, ['tools/ai-factcheck.mjs', dir, '--story', '--provider', 'claude'], { cwd: root, encoding: 'utf8', env: { ...process.env, ANTHROPIC_API_KEY: 'test-not-a-key' } });
   if (r.status !== 1 || !r.stdout.includes("claude wrote this story, so it can't check it")) throw new Error('Claude was allowed to check a story Claude wrote: ' + r.stdout + r.stderr);
