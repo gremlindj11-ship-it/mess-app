@@ -1,0 +1,267 @@
+{
+  "topic": "Hypertension",
+  "writer": "gpt",
+  "written": "2026-12-01",
+  "cards": [
+    {
+      "id": "hbp-clinic-threshold",
+      "kind": "trap",
+      "front": "From what blood pressure is a reading taken by a healthcare professional usually considered high?",
+      "back": "140/90 mmHg or higher.",
+      "rows": [
+        2
+      ],
+      "story_step": "What counts as high"
+    },
+    {
+      "id": "hbp-home-threshold",
+      "kind": "trap",
+      "front": "From what blood pressure is a home reading usually considered high?",
+      "back": "135/85 mmHg or higher.",
+      "rows": [
+        2
+      ],
+      "story_step": "What counts as high"
+    },
+    {
+      "id": "hbp-confirm",
+      "kind": "recall",
+      "front": "How should a diagnosis of hypertension be confirmed after a raised blood pressure reading?",
+      "back": "Use ambulatory or home blood pressure monitoring.",
+      "rows": [
+        10
+      ],
+      "story_step": "What counts as high"
+    },
+    {
+      "id": "hbp-higher-arm",
+      "kind": "recall",
+      "front": "Which arm should be used for blood pressure measurements if the readings differ significantly between arms?",
+      "back": "Use the arm with the higher measurements.",
+      "rows": [
+        5
+      ],
+      "story_step": "Measuring it properly"
+    },
+    {
+      "id": "hbp-abnormal-rhythm",
+      "kind": "trap",
+      "front": "How should blood pressure be measured in someone with an abnormal heart rhythm such as atrial fibrillation?",
+      "back": "Measure manually by auscultation because semi-automatic devices are unreliable in people with abnormal heart rhythms.",
+      "rows": [
+        9
+      ],
+      "story_step": "Measuring it properly"
+    },
+    {
+      "id": "hbp-white-coat",
+      "kind": "trap",
+      "front": "What blood pressure pattern defines white coat hypertension?",
+      "back": "High clinic or office pressure with normal ambulatory or home pressure.",
+      "rows": [
+        13
+      ],
+      "story_step": "When clinic and home disagree"
+    },
+    {
+      "id": "hbp-masked",
+      "kind": "trap",
+      "front": "What blood pressure pattern defines masked hypertension?",
+      "back": "Normal clinic or office pressure with raised ambulatory or home pressure.",
+      "rows": [
+        14
+      ],
+      "story_step": "When clinic and home disagree"
+    },
+    {
+      "id": "hbp-masked-targets",
+      "kind": "recall",
+      "front": "In masked hypertension, should treatment be guided by clinic targets or by out-of-office targets?",
+      "back": "Out-of-office blood pressure targets.",
+      "rows": [
+        15
+      ],
+      "story_step": "When clinic and home disagree"
+    },
+    {
+      "id": "hbp-primary-cause",
+      "kind": "trap",
+      "front": "What distinguishes primary hypertension in terms of a treatable underlying cause?",
+      "back": "Primary hypertension has no specific, identifiable underlying cause that can be treated.",
+      "rows": [
+        19
+      ],
+      "story_step": "Why it happens"
+    },
+    {
+      "id": "hbp-apnoea-mechanism",
+      "kind": "why",
+      "front": "How does obstructive sleep apnoea cause night-time blood pressure spikes and sustained daytime hypertension?",
+      "back": "Interrupted breathing activates sympathetic nerves.",
+      "rows": [
+        33
+      ],
+      "story_step": "Why it happens"
+    },
+    {
+      "id": "hbp-aldosterone-test",
+      "kind": "recall",
+      "front": "What plasma measurement is used to screen for primary aldosteronism as a cause of hypertension?",
+      "back": "The plasma aldosterone–renin ratio.",
+      "rows": [
+        29
+      ],
+      "story_step": "Looking for a cause"
+    },
+    {
+      "id": "hbp-aldosterone-potassium",
+      "kind": "recall",
+      "front": "What should be corrected before measuring the plasma aldosterone–renin ratio to screen for primary aldosteronism?",
+      "back": "Hypokalaemia should be corrected.",
+      "rows": [
+        29
+      ],
+      "story_step": "Looking for a cause"
+    },
+    {
+      "id": "hbp-coarctation-imaging",
+      "kind": "recall",
+      "front": "What imaging is recommended for suspected aortic coarctation as a cause of hypertension?",
+      "back": "MR angiography or CT of the aorta.",
+      "rows": [
+        34
+      ],
+      "story_step": "Looking for a cause"
+    },
+    {
+      "id": "hbp-albuminuria-measure",
+      "kind": "recall",
+      "front": "What is recommended as a more robust measure of albuminuria than a urine dipstick when assessing possible hypertension-related organ damage?",
+      "back": "A formal urinary albumin:creatinine ratio.",
+      "rows": [
+        46
+      ],
+      "story_step": "What it damages, and looking for it"
+    },
+    {
+      "id": "hbp-retinal-exam",
+      "kind": "recall",
+      "front": "What eye examination should all patients presenting with severely raised blood pressure have to assess for malignant hypertension?",
+      "back": "Fundoscopy, with a slit lamp and pupil dilation if necessary.",
+      "rows": [
+        49
+      ],
+      "story_step": "What it damages, and looking for it"
+    },
+    {
+      "id": "hbp-salt",
+      "kind": "recall",
+      "front": "To below what daily amount of salt, given as a range in grams (x to y g), should people with hypertension be encouraged to cut their intake?",
+      "back": "Less than 5 to 6 g per day.",
+      "rows": [
+        51
+      ],
+      "story_step": "Lifestyle, for everyone"
+    },
+    {
+      "id": "hbp-lifestyle",
+      "kind": "recall",
+      "front": "Which people with hypertension should be offered advice on lifestyle changes?",
+      "back": "Lifestyle interventions should be recommended for all people with hypertension.",
+      "rows": [
+        54
+      ],
+      "story_step": "Lifestyle, for everyone"
+    },
+    {
+      "id": "hbp-start-drug",
+      "kind": "recall",
+      "front": "At what sustained home or ambulatory blood pressure does the British and Irish Hypertension Society recommend starting drugs, whatever the cardiovascular risk?",
+      "back": "135/85 mmHg or higher, despite diet and lifestyle advice.",
+      "rows": [
+        58
+      ],
+      "story_step": "Starting a drug, and the target"
+    },
+    {
+      "id": "hbp-target-setting",
+      "kind": "trap",
+      "front": "How do British and Irish Hypertension Society treatment targets compare between clinic readings, a 7-day home average and a daytime ambulatory average?",
+      "back": "The society recommends the same target for each of these measurement settings.",
+      "rows": [
+        72
+      ],
+      "story_step": "Starting a drug, and the target"
+    },
+    {
+      "id": "hbp-cuff-over-clothing",
+      "kind": "trap",
+      "front": "How can putting a blood pressure cuff over clothing affect the diagnosis of resistant hypertension?",
+      "back": "It may overestimate blood pressure and lead to a false diagnosis of resistant hypertension.",
+      "rows": [
+        7
+      ],
+      "story_step": "When it won't come down"
+    },
+    {
+      "id": "hbp-resistant-refer",
+      "kind": "recall",
+      "front": "What referral should be considered when blood pressure stays above target despite drug and non-drug interventions after confirming resistant hypertension and excluding pseudo-resistance?",
+      "back": "Consider referral to a hypertension specialist.",
+      "rows": [
+        77
+      ],
+      "story_step": "When it won't come down"
+    },
+    {
+      "id": "hbp-urgent-threshold",
+      "kind": "recall",
+      "front": "Above what blood pressure does the British and Irish Hypertension Society call for urgent assessment?",
+      "back": "Above 180/120 mmHg.",
+      "rows": [
+        83
+      ],
+      "story_step": "Severe and emergency"
+    },
+    {
+      "id": "hbp-severe-reduction",
+      "kind": "trap",
+      "front": "How quickly should blood pressure be lowered in severe hypertension without life-threatening end-organ damage?",
+      "back": "Over days to weeks rather than hours.",
+      "rows": [
+        84
+      ],
+      "story_step": "Severe and emergency"
+    },
+    {
+      "id": "hbp-organ-damage-referral",
+      "kind": "recall",
+      "front": "How urgently should an adult with raised blood pressure and life-threatening target-organ damage be referred to secondary care?",
+      "back": "Emergency or same-day referral is recommended.",
+      "rows": [
+        78
+      ],
+      "story_step": "Severe and emergency"
+    },
+    {
+      "id": "hbp-young-onset-review",
+      "kind": "recall",
+      "front": "Who should review an adult whose hypertension was diagnosed before age 40?",
+      "back": "A hypertension specialist should review them to exclude secondary causes and optimise treatment.",
+      "rows": [
+        81
+      ],
+      "story_step": "Groups that change the plan"
+    },
+    {
+      "id": "hbp-postural-target",
+      "kind": "trap",
+      "front": "Which blood pressure target should guide treatment in someone with postural hypotension?",
+      "back": "A standing blood pressure target.",
+      "rows": [
+        18
+      ],
+      "story_step": "Groups that change the plan"
+    }
+  ]
+}
