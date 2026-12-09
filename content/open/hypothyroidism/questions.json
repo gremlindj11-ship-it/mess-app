@@ -23,7 +23,7 @@
      "rows": [
       13
      ],
-     "why": "Row 13 describes myxoedema coma as life-threatening and an emergency requiring treatment in hospital."
+     "why": "Myxoedema coma is life-threatening and needs emergency treatment in hospital."
     },
     {
      "t": "Standard outpatient treatment review",
@@ -41,7 +41,7 @@
    "kind": "next step",
    "story_step": "When to suspect it",
    "stem": "A person thinks they might have hypothyroidism.",
-   "task": "What does the agreed NHS advice say they should do?",
+   "task": "What should they do first?",
    "options": [
     {
      "t": "See a GP for assessment now",
@@ -56,7 +56,7 @@
      "rows": [
       4
      ],
-     "why": "Row 4 says symptoms can have other causes but should still be checked by a GP."
+     "why": "Symptoms can have other causes but should still be checked by a GP."
     },
     {
      "t": "Start levothyroxine before GP assessment",
@@ -65,7 +65,7 @@
       4,
       7
      ],
-     "why": "Row 4 gives GP assessment as first action; row 7 describes treatment after diagnosis."
+     "why": "GP assessment is the first step; treatment follows diagnosis."
     }
    ],
    "idea": "If someone thinks they might have hypothyroidism, they should see a GP even though symptoms can overlap with other conditions."
@@ -75,7 +75,7 @@
    "kind": "next step",
    "story_step": "When to suspect it",
    "stem": "A GP is assessing suspected hypothyroidism.",
-   "task": "Which approach matches the agreed assessment row?",
+   "task": "Which assessment approach is best?",
    "options": [
     {
      "t": "Ask symptoms and key history, and may examine the neck",
@@ -90,7 +90,7 @@
      "rows": [
       5
      ],
-     "why": "Row 5 includes family thyroid/autoimmune history and recent pregnancy, not symptoms alone."
+     "why": "Assessment includes family thyroid or autoimmune history and recent pregnancy, not symptoms alone."
     },
     {
      "t": "Examine the neck only, without symptom or history questions",
@@ -98,7 +98,7 @@
      "rows": [
       5
      ],
-     "why": "Row 5 describes symptom and history questions plus possible neck examination, not examination alone."
+     "why": "Assessment includes symptom and history questions plus possible neck examination, not examination alone."
     }
    ],
    "idea": "Initial GP review for suspected hypothyroidism combines symptom review, relevant history, and possible neck examination."
@@ -108,7 +108,7 @@
    "kind": "next step",
    "story_step": "How to test and classify it",
    "stem": "A person is being investigated for suspected hypothyroidism.",
-   "task": "Which statement matches the agreed thyroid-testing row?",
+   "task": "Which first testing plan is most accurate?",
    "options": [
     {
      "t": "Blood tests may check both TSH and thyroxine",
@@ -123,7 +123,7 @@
      "rows": [
       6
      ],
-     "why": "Row 6 says tests may check TSH and thyroxine; it does not state TSH-only testing."
+     "why": "Testing may check both TSH and thyroxine, so TSH-only testing is not stated."
     },
     {
      "t": "No specialist referral is part of this testing pathway",
@@ -131,10 +131,10 @@
      "rows": [
       6
      ],
-     "why": "Row 6 says the GP may also refer to a specialist for more tests."
+     "why": "Specialist referral for more tests may also occur."
     }
    ],
-   "idea": "The agreed testing row says blood tests may check both TSH and thyroxine, and specialist referral for more tests may also occur."
+   "idea": "Blood tests may check both TSH and thyroxine, and specialist referral for more tests may also occur."
   },
   {
    "id": "hypo-tell-apart-patterns",
@@ -156,7 +156,7 @@
      "rows": [
       15
      ],
-     "why": "Row 15 defines overt disease as high TSH with low free T4 and subclinical disease as high TSH with normal free T4."
+     "why": "Overt disease is high TSH with low free T4, while subclinical disease is high TSH with normal free T4."
     },
     {
      "t": "Both overt and subclinical hypothyroidism require low free T4",
@@ -164,17 +164,17 @@
      "rows": [
       15
      ],
-     "why": "Row 15 states that subclinical hypothyroidism has normal free T4, not low free T4."
+     "why": "Subclinical hypothyroidism has normal free T4, not low free T4."
     }
    ],
-   "idea": "Row 15 distinguishes overt from subclinical hypothyroidism by free T4 level when TSH is high."
+   "idea": "Overt and subclinical hypothyroidism are distinguished by free T4 level when TSH is high."
   },
   {
    "id": "hypo-mild-tsh-older",
    "kind": "why",
    "story_step": "How to test and classify it",
    "stem": "An older person has a very mild TSH rise and no other clear thyroid evidence.",
-   "task": "How should this finding be interpreted from the agreed statement?",
+   "task": "How should this be interpreted?",
    "options": [
     {
      "t": "It may reflect normal ageing",
@@ -190,7 +190,7 @@
       15,
       16
      ],
-     "why": "Row 16 says very mild TSH elevation may reflect ageing; row 15 defines overt disease as high TSH with low free T4."
+     "why": "Very mild TSH elevation may reflect ageing, while overt disease requires high TSH with low free T4."
     },
     {
      "t": "It indicates subclinical thyroid dysfunction",
@@ -198,7 +198,7 @@
      "rows": [
       16
      ],
-     "why": "Row 16 explicitly says very mild TSH elevations in older people may reflect normal ageing."
+     "why": "Very mild TSH elevations in older people may reflect normal ageing."
     }
    ],
    "idea": "In older adults, very mild TSH elevation can represent normal ageing, so it is not automatically subclinical thyroid dysfunction."
@@ -208,7 +208,7 @@
    "kind": "why",
    "story_step": "Treatment and dose checks",
    "stem": "A patient with hypothyroidism asks why levothyroxine is continued long term.",
-   "task": "Which explanation best matches the agreed treatment row?",
+   "task": "Which explanation is best?",
    "options": [
     {
      "t": "It is usually lifelong replacement to prevent symptom return",
@@ -223,7 +223,7 @@
      "rows": [
       7
      ],
-     "why": "Row 7 says levothyroxine is usually needed for the rest of life to prevent symptoms returning."
+     "why": "Levothyroxine is usually needed for the rest of life to prevent symptoms returning."
     },
     {
      "t": "It is mainly a short-term bridge before no treatment",
@@ -231,7 +231,7 @@
      "rows": [
       7
      ],
-     "why": "Row 7 describes ongoing replacement therapy, not a short-term bridge to no treatment."
+     "why": "Treatment is usually ongoing replacement therapy, not a short-term bridge to no treatment."
     }
    ],
    "idea": "Levothyroxine usually continues lifelong in hypothyroidism to replace missing hormone and prevent recurrence of symptoms."
@@ -241,7 +241,7 @@
    "kind": "safety",
    "story_step": "Treatment and dose checks",
    "stem": "A person with hypothyroidism on levothyroxine reports nausea, diarrhoea, headache, and poor sleep.",
-   "task": "What action matches the agreed monitoring advice?",
+   "task": "What is the best next action?",
    "options": [
     {
      "t": "Discuss side effects with a GP or pharmacist and review dosing",
@@ -256,7 +256,7 @@
      "rows": [
       8
      ],
-     "why": "Row 8 links wrong-dose side effects with advice to talk to a GP or pharmacist."
+     "why": "Wrong-dose side effects should be discussed with a GP or pharmacist."
     },
     {
      "t": "Stop blood-test monitoring if symptoms settle later",
@@ -264,7 +264,7 @@
      "rows": [
       8
      ],
-     "why": "Row 8 says people taking levothyroxine have regular blood tests to check the dose."
+     "why": "People taking levothyroxine have regular blood tests to check dose."
     }
    ],
    "idea": "Levothyroxine safety in hypothyroidism includes regular blood-test monitoring and prompt discussion of possible wrong-dose side effects."
@@ -274,7 +274,7 @@
    "kind": "safety",
    "story_step": "Special situations and complications",
    "stem": "A woman with hypothyroidism is pregnant.",
-   "task": "Which advice best matches the agreed pregnancy row?",
+   "task": "What is the best advice now?",
    "options": [
     {
      "t": "Tell the GP; further tests are needed and dose changes are likely in pregnancy",
@@ -289,7 +289,7 @@
      "rows": [
       14
      ],
-     "why": "Row 14 states that further tests are needed and levothyroxine dose is likely to change during pregnancy."
+     "why": "During pregnancy, further tests are needed and levothyroxine dose is likely to change."
     },
     {
      "t": "Stop levothyroxine during pregnancy to lower complication risk",
@@ -297,7 +297,7 @@
      "rows": [
       14
      ],
-     "why": "Row 14 says untreated hypothyroidism can increase serious pregnancy risks and treatment usually helps prevent them."
+     "why": "Untreated hypothyroidism can increase serious pregnancy risks, and treatment usually helps prevent them."
     }
    ],
    "idea": "During pregnancy with hypothyroidism, GP review, further tests, and likely levothyroxine dose change are expected."
@@ -306,8 +306,8 @@
    "id": "hypo-calcium-interaction",
    "kind": "why",
    "story_step": "Treatment and dose checks",
-   "stem": "A patient with hypothyroidism on levothyroxine starts calcium carbonate and later has lower T4 with higher TSH.",
-   "task": "Which explanation matches the agreed interaction row?",
+   "stem": "A patient with hypothyroidism on levothyroxine starts calcium carbonate and later has lower total T4 than baseline with higher TSH than baseline.",
+   "task": "What is the best explanation?",
    "options": [
     {
      "t": "Calcium carbonate can bind levothyroxine and lower its bioavailability",
@@ -322,7 +322,7 @@
      "rows": [
       17
      ],
-     "why": "Row 17 links calcium carbonate supplementation with lower T4 and elevated TSH."
+     "why": "Calcium carbonate supplementation is associated with lower total T4 than baseline and higher TSH than baseline."
     },
     {
      "t": "Calcium carbonate increases levothyroxine bioavailability",
@@ -330,10 +330,10 @@
      "rows": [
       17
      ],
-     "why": "Row 17 describes the opposite direction: lower T4 and higher TSH with potential reduced levothyroxine bioavailability."
+     "why": "The associated pattern is lower total T4 than baseline and higher TSH than baseline, with potential reduced levothyroxine bioavailability."
     }
    ],
-   "idea": "Calcium carbonate supplementation is associated with lower T4 and higher TSH, and levothyroxine can bind calcium carbonate with potential reduction in bioavailability."
+   "idea": "Calcium carbonate supplementation is associated with lower total T4 and higher TSH than baseline, and levothyroxine can bind calcium carbonate with potential reduction in bioavailability."
   }
  ]
 }
