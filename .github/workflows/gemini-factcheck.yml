@@ -12,7 +12,7 @@ on:
         description: 'Rows to check, e.g. 67-107. Empty means all.'
         required: false
       provider:
-        description: 'gemini, groq, nvidia (Qwen, second route to the qwen seat), mistral, cloudflare or azure (stand-ins or extra readers) or claude (claude never checks rows Claude wrote)'
+        description: 'gemini, groq, nvidia (Qwen or Mistral Large on the free NVIDIA API), mistral, cloudflare or azure (stand-ins or extra readers) or claude (claude never checks rows Claude wrote)'
         required: false
         default: gemini
       batch:
