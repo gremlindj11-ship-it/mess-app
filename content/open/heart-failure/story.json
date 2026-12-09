@@ -1,0 +1,134 @@
+{
+ "topic": "Heart failure",
+ "shape": "presentation",
+ "writer": "claude",
+ "from": "public sector information under the Open Government Licence v3.0 and six open-access review papers",
+ "covers": "It covers what heart failure means, its two main types, causes, symptoms, tests, treatment, living with it, when to get urgent help, and what it looks like in parts of Africa and Latin America.",
+ "not_covered": "The open sources used did not cover the order to start medicines in reduced ejection fraction, the classes of symptom severity, BNP or NT-proBNP thresholds, or echocardiogram findings: they are listed at the end with where to read them.",
+ "idea": "Heart failure means the heart cannot pump blood properly, not that it has stopped or is about to stop. It has types and stages: reduced ejection fraction is mainly systolic dysfunction and preserved ejection fraction mainly diastolic. There is no cure, but treatment and lifestyle changes can help control symptoms and keep heart failure stable for many years.",
+ "idea_rows": [2, 9, 17, 19, 20],
+ "steps": [
+  {
+   "h": "What heart failure means",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 },
+    { "row": 20, "short": "Reduced ejection fraction: mainly systolic dysfunction, from direct damage to the heart such as an acute coronary syndrome, a cardiomyopathy or valve disease" },
+    { "row": 19, "short": "Preserved ejection fraction: mainly diastolic dysfunction, often from damage due to obesity, chronic kidney disease or chronic obstructive pulmonary disease, or cardiac amyloidosis" }
+   ],
+   "more": [ { "row": 21 }, { "row": 9 } ],
+   "table": {
+    "cap": "The two main types",
+    "head": ["Type", "What mainly fails", "Often from"],
+    "rows": [
+     ["Reduced ejection fraction", "Systolic function", "Acute coronary syndrome, cardiomyopathy, valve disease"],
+     ["Preserved ejection fraction", "Diastolic function", "Obesity, chronic kidney disease, chronic obstructive pulmonary disease, cardiac amyloidosis"]
+    ],
+    "claims": [19, 20]
+   }
+  },
+  {
+   "h": "Why it happens",
+   "section": "Pathophysiology",
+   "bridge": "Heart failure can follow something that damages or strains the heart, such as a heart attack or long-term high blood pressure.",
+   "pts": [
+    { "row": 4 },
+    { "row": 5, "short": "Other possible causes: heart valve disease, cardiomyopathy, rhythm problems, chronic kidney disease, anaemia, haemochromatosis and thyroid problems" },
+    { "row": 6, "short": "Anyone can get it, but risk may be greater at 65 or older, with overweight or obesity, in pregnancy, and with smoking, heavy drinking or cocaine" }
+   ],
+   "more": [ { "row": 25 } ]
+  },
+  {
+   "h": "How it shows",
+   "section": "Presentation",
+   "bridge": "A heart that cannot keep up shows as breathlessness, tiredness and fluid building up.",
+   "pts": [
+    { "row": 3, "short": "Breathless with everyday activity or lying down, weak, very tired or light-headed, swollen feet, ankles, legs or tummy, sudden weight gain, a cough at night, and frothy pink phlegm" },
+    { "row": 23, "short": "In older adults, less exercise tolerance may be ageing or another cause, other conditions can mimic heart failure, and preserved-ejection-fraction heart failure may present subtly" },
+    { "row": 26, "short": "It can be hard to diagnose early: low awareness, limited access to echocardiography, and breathlessness overlapping with chronic obstructive pulmonary disease, kidney disease, anaemia, diabetes" }
+   ]
+  },
+  {
+   "h": "Tests",
+   "section": "Investigations",
+   "bridge": "Tests check how well the heart and lungs are working.",
+   "pts": [
+    { "row": 7 },
+    { "row": 8, "short": "Tests may include blood and urine tests, an ECG, a chest X-ray, echocardiogram or MRI, and peak flow or spirometry" },
+    { "row": 22, "short": "BNP comes mainly from the ventricles under volume or pressure overload: BNP and NT-proBNP are normally very low and rise markedly in heart failure" },
+    { "row": 24 }
+   ]
+  },
+  {
+   "h": "Treatment",
+   "section": "Management",
+   "bridge": "Once the type and stage are known, treatment follows them.",
+   "pts": [
+    { "row": 10, "short": "There is no cure yet: treatment eases symptoms and helps prevent worsening, and depends on the type, the stage and the person's overall health" },
+    { "row": 11, "short": "Medicines may remove fluid (diuretics such as furosemide), widen blood vessels (candesartan or enalapril), or slow the heart so it needs less oxygen (beta blockers)" },
+    { "row": 12, "short": "Surgery may be needed to improve blood flow, repair or replace valves, or fit a pacemaker or implantable cardioverter defibrillator" },
+    { "row": 13 }
+   ]
+  },
+  {
+   "h": "Living with it",
+   "section": "Management",
+   "bridge": "Treatment does not end with medicines: rehabilitation and support keep people well for longer.",
+   "pts": [
+    { "row": 14, "short": "Everyone diagnosed should be offered cardiac rehabilitation: exercise advice and programmes, lifestyle support and support groups, in hospital, clinics, the community or online" },
+    { "row": 17 },
+    { "row": 18, "short": "Referral should be made to a palliative or symptom-control team: it focuses on quality of life, comfort, practical needs and family support" }
+   ]
+  },
+  {
+   "h": "When to get help",
+   "section": "Management",
+   "bridge": "Some signs need an urgent GP appointment or NHS 111, and some need 999.",
+   "pts": [
+    { "row": 15, "short": "Urgent GP appointment or NHS 111: breathless lying down or with everyday activity, coughing up frothy pink phlegm, or sudden weight gain" },
+    { "row": 16, "short": "Call 999: severe breathing difficulty, pale, blue or grey lips or skin, or someone who has passed out and is not responding normally. Do not drive yourself to A&E" }
+   ],
+   "flow": {
+    "cap": "Urgent or emergency",
+    "claims": [15, 16],
+    "steps": [
+     { "ask": "Severe breathing difficulty, pale, blue or grey lips or skin, or passed out and not responding normally?", "paths": [ { "if": "Yes", "then": "Call 999. Do not drive yourself to A&E" }, { "if": "No" } ] },
+     { "ask": "Breathless lying down or with everyday activity, frothy pink phlegm, or sudden weight gain?", "paths": [ { "if": "Yes", "then": "Urgent GP appointment or NHS 111" } ] }
+    ]
+   }
+  },
+  {
+   "h": "Elsewhere in the world",
+   "bridge": "Where the causes are different, heart failure looks different too.",
+   "pts": [
+    { "row": 27, "short": "In a sub-Saharan Africa hospital registry, rheumatic heart disease was the second major cause of acute heart failure admissions (in-patient mortality 4.2%, 180-day mortality 17.8%)" },
+    { "row": 28, "short": "Chagas disease is endemic across continental Latin America; chronic Chagas cardiomyopathy may bring sudden cardiac death, thromboembolism, syncope and heart failure" },
+    { "row": 29, "short": "Peripartum cardiomyopathy: systolic heart failure late in pregnancy or soon after, with no identifiable cause; Africans and African Americans seem at higher risk (estimates of 1:100 pregnancies)" }
+   ]
+  }
+ ],
+ "remember": [
+  "Heart failure means the heart cannot pump blood properly, not that it has stopped.",
+  "Reduced ejection fraction is mainly systolic dysfunction; preserved ejection fraction is mainly diastolic.",
+  "Breathless lying down, frothy pink phlegm or sudden weight gain: urgent GP appointment or NHS 111. Severe breathing difficulty or blue lips: call 999."
+ ],
+ "predict": {
+  "q": "Someone is told they have heart failure. What does that mean?",
+  "opts": ["Their heart has stopped for a moment", "Their heart is about to stop", "Their heart cannot pump blood properly", "They have had a heart attack"],
+  "a": 2,
+  "step": 0,
+  "why": "Heart failure means the heart cannot pump blood properly, not that it has stopped or is about to stop.",
+  "rows": [2]
+ },
+ "explain": {
+  "q": "Explain the difference between heart failure with reduced and with preserved ejection fraction.",
+  "check": ["Reduced: mainly systolic dysfunction", "From direct damage such as an acute coronary syndrome, cardiomyopathy or valve disease", "Preserved: mainly diastolic dysfunction", "Often from comorbidities such as obesity, chronic kidney disease or chronic obstructive pulmonary disease"],
+  "rows": [19, 20]
+ },
+ "gaps": [
+  { "t": "The order to start medicines in reduced ejection fraction", "url": "https://cks.nice.org.uk/topics/heart-failure-chronic/" },
+  { "t": "Classes of symptom severity" },
+  { "t": "BNP and NT-proBNP thresholds for referral" },
+  { "t": "Echocardiogram findings" }
+ ]
+}

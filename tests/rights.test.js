@@ -15,6 +15,15 @@ const temps = [];
 const expect = (name, files, pass, say) => { const d = tree(files); temps.push(d); const r = gate(d); if ((r.code === 0) !== pass || (say && !say.test(r.out))) errs.push(`${name}: expected ${pass ? 'a pass' : 'a failure'}${say ? ' saying ' + say : ''}, got exit ${r.code}: ${r.out.trim().split('\n').slice(-3).join(' / ')}`); };
 
 try {
+  // Written permission (Calgary Guide, SimpleMed, 7-8 Dec 2026): the record must say who, when (a real date) and the terms, whatever the use.
+  { const r = spawnSync(process.execPath, ['--input-type=module', '-e', `import { permissionGap, licenceOk } from './tools/rights.mjs';
+      const ok = { licence: 'written-permission', permission: { from: 'X', date: '2026-11-26', terms: 'Credit by name' } };
+      const out = [permissionGap(ok), permissionGap({ licence: 'written-permission', permission: { from: ' ', date: '2026-13-45', terms: '  ' } }), permissionGap({ licence: 'written-permission' }),
+        licenceOk(ok, 'written-permission'), licenceOk({ licence: 'CC-BY-4.0' }, 'written-permission'), licenceOk({}, 'CC-BY-4.0')];
+      console.log(JSON.stringify(out));`], { cwd: root, encoding: 'utf8' });
+    const [good, bad, none, okWp, wpOnOpenEntry, open] = JSON.parse(r.stdout || 'null') || [];
+    if (good !== '' || !/who.*when.*terms/.test(bad || '') || !/who.*when.*terms/.test(none || '') || okWp !== true || wpOnOpenEntry !== false || open !== true) errs.push('written-permission checks are wrong: ' + r.stdout + r.stderr); }
+
   // The repo as it stands passes.
   const real = gate(); if (real.code !== 0) errs.push('the repo fails the gate: ' + real.out.trim().split('\n').slice(-6).join(' / '));
   if (!/frozen/.test(real.out) || !/In practice links/.test(real.out)) errs.push('the gate did not report what it checked: ' + real.out.slice(0, 200));
@@ -48,6 +57,9 @@ try {
   expect('open statement, allowed', { 'content/open/t/statements.csv': S, 'content/open-sources/test-source.json': saved('nhs-website', 'https://www.nhs.uk/conditions/x/', 'OGL-UK-3.0') }, true);
   expect('open statement, no saved source', { 'content/open/t/statements.csv': S }, false, /no saved copy/);
   expect('open statement, frozen source', { 'content/open/t/statements.csv': S, 'content/open-sources/test-source.json': saved('nice', 'https://www.nice.org.uk/guidance/ng136', 'OGL-UK-3.0') }, false, /may not read|does not allow/);
+  // Wikipedia is a second source only: a fixed version may be saved, but no statement may cite it.
+  expect('a saved Wikipedia version beside an allowed statement', { 'content/open/t/statements.csv': S, 'content/open-sources/test-source.json': saved('nhs-website', 'https://www.nhs.uk/conditions/x/', 'OGL-UK-3.0'), 'content/open-sources/wikipedia-x.json': saved('wikipedia', 'https://en.wikipedia.org/w/index.php?title=X&oldid=1', 'CC-BY-SA-4.0').replace('"test-source"', '"wikipedia-x"') }, true);
+  expect('open statement citing Wikipedia', { 'content/open/t/statements.csv': S, 'content/open-sources/test-source.json': saved('wikipedia', 'https://en.wikipedia.org/w/index.php?title=X&oldid=1', 'CC-BY-SA-4.0') }, false, /second source only/);
   expect('open statement, non-commercial licence', { 'content/open/t/statements.csv': S, 'content/open-sources/test-source.json': saved('open-access-article', 'https://www.ebi.ac.uk/europepmc/x', 'CC-BY-NC-4.0') }, false, /not an open licence/);
   expect('open statement, address from another site', { 'content/open/t/statements.csv': S, 'content/open-sources/test-source.json': saved('nhs-website', 'https://www.nice.org.uk/guidance/ng136', 'OGL-UK-3.0') }, false, /does not belong/);
   // An In practice link to a site nobody has entered fails.
@@ -56,8 +68,8 @@ try {
   // The fetch tools ask the register first.
   const ask = spawnSync(process.execPath, ['--input-type=module', '-e', `import { allowFetch, refuseFrozenFile } from ${JSON.stringify('file://' + join(root, 'tools', 'rights.mjs'))};
     const t = (f) => { try { f(); return 'ok'; } catch (e) { return 'no'; } };
-    console.log([['https://www.nice.org.uk/guidance/ng136', 'https://www.brit-thoracic.org.uk/x', 'https://www.sign.ac.uk/x', 'https://goldcopd.org/x', 'https://geekymedics.com/x', 'https://example.org/x', 'http://www.gov.uk/x', 'https://www.gmc-uk.org/x'].map(u => t(() => allowFetch(u))).join(''), ['https://www.gov.uk/guidance/x', 'https://www.legislation.gov.uk/ukpga/2005/9', 'https://www.nhs.uk/conditions/x/', 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1/fullTextXML'].map(u => t(() => allowFetch(u))).join(''), t(() => refuseFrozenFile('content/sources/ng136.csv')), t(() => refuseFrozenFile('content/open-sources/x.json'))].join('|'));`], { cwd: root, encoding: 'utf8' });
-  if ((ask.stdout || '').trim() !== 'nononononononono|okokokok|no|ok') errs.push('the fetch guard is wrong: ' + (ask.stdout || ask.stderr).trim().slice(0, 300));
+    console.log([['https://www.nice.org.uk/guidance/ng136', 'https://www.brit-thoracic.org.uk/x', 'https://www.sign.ac.uk/x', 'https://goldcopd.org/x', 'https://geekymedics.com/x', 'https://example.org/x', 'http://www.gov.uk/x', 'https://www.gmc-uk.org/x'].map(u => t(() => allowFetch(u))).join(''), ['https://www.gov.uk/guidance/x', 'https://www.legislation.gov.uk/ukpga/2005/9', 'https://www.nhs.uk/conditions/x/', 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1/fullTextXML', 'https://en.wikipedia.org/wiki/Pericarditis'].map(u => t(() => allowFetch(u))).join(''), t(() => refuseFrozenFile('content/sources/ng136.csv')), t(() => refuseFrozenFile('content/open-sources/x.json'))].join('|'));`], { cwd: root, encoding: 'utf8' });
+  if ((ask.stdout || '').trim() !== 'nononononononono|okokokokok|no|ok') errs.push('the fetch guard is wrong: ' + (ask.stdout || ask.stderr).trim().slice(0, 300));
   for (const [tool, a] of [['dump-recs.mjs', ['https://www.nice.org.uk/guidance/ng136/chapter/Recommendations', join(tmpdir(), 'mess-never.csv')]], ['quotes-from-recs.mjs', [join(tmpdir(), 'mess-none.csv'), 'content/sources/ng136.csv']]].filter(([t]) => existsSync('tools/' + t))) {
     const r = spawnSync(process.execPath, [join(root, 'tools', tool), ...a], { cwd: root, encoding: 'utf8' });
     if (r.status === 0 || !/rights register|frozen source/.test(r.stdout || '')) errs.push(`${tool} did not refuse a frozen source: ${(r.stdout || r.stderr || '').trim().slice(0, 160)}`);
