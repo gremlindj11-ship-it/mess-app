@@ -1,0 +1,338 @@
+{
+ "topic": "Inflammatory bowel disease",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "questions": [
+  {
+   "id": "ibd-not-ibs-explanation",
+   "kind": "tell apart",
+   "story_step": "What inflammatory bowel disease means",
+   "stem": "A student says inflammatory bowel disease and irritable bowel syndrome are just two names for the same problem because both can involve abdominal pain and diarrhoea.",
+   "task": "Which reply best matches the cited statements?",
+   "options": [
+    {
+     "t": "They are different conditions, even though some symptoms may overlap",
+     "role": "key",
+     "rows": [
+      2
+     ]
+    },
+    {
+     "t": "They are the same condition, and the different names only reflect symptom severity",
+     "role": "do not",
+     "rows": [
+      2
+     ],
+     "why": "Row 2 states inflammatory bowel disease is different from irritable bowel syndrome despite symptom overlap."
+    },
+    {
+     "t": "Irritable bowel syndrome is one of the two inflammatory bowel disease types",
+     "role": "do not",
+     "rows": [
+      2
+     ],
+     "why": "Row 2 separates inflammatory bowel disease from irritable bowel syndrome rather than classifying irritable bowel syndrome as a type of inflammatory bowel disease."
+    }
+   ],
+   "idea": "Inflammatory bowel disease is distinct from irritable bowel syndrome even when symptom patterns overlap."
+  },
+  {
+   "id": "crohns-urgent-bloody-stool",
+   "kind": "safety",
+   "story_step": "Ulcerative colitis: pattern and urgent help",
+   "stem": "A person with known Crohn's disease reports black stool and bloody diarrhoea during a new flare.",
+   "task": "What action is advised in the cited Crohn's row?",
+   "options": [
+    {
+     "t": "Ask for an urgent GP appointment or get help from NHS 111",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Wait for routine specialist follow-up because bleeding can be expected in flares",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Row 5 gives urgent GP or NHS 111 advice for black or dark red stool or bloody diarrhoea."
+    },
+    {
+     "t": "Self-manage at home until stool colour returns to normal",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Row 5 directs urgent contact rather than watchful waiting when these stool features occur."
+    }
+   ],
+   "idea": "Black or dark red stool or bloody diarrhoea in the cited Crohn's advice is an urgent GP/NHS 111 trigger."
+  },
+  {
+   "id": "crohns-suspected-specialist-referral",
+   "kind": "next step",
+   "story_step": "Crohn's disease: tests and treatment path",
+   "stem": "A GP suspects Crohn's disease after initial assessment and plans blood and stool tests.",
+   "task": "What is the next required pathway step for confirmation and treatment?",
+   "options": [
+    {
+     "t": "Refer to a hospital specialist for further tests and treatment planning",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Confirm Crohn's disease in primary care if blood tests are inflammatory",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Row 6 says specialist hospital referral is required and no single test diagnoses Crohn's disease."
+    },
+    {
+     "t": "Use stool testing alone to confirm diagnosis before any referral",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Row 6 states there is no single diagnostic test and specialist referral is required."
+    }
+   ],
+   "idea": "Suspected Crohn's disease needs specialist referral; initial GP tests do not provide a single definitive diagnosis."
+  },
+  {
+   "id": "crohns-no-single-test",
+   "kind": "why",
+   "story_step": "Crohn's disease: tests and treatment path",
+   "stem": "A trainee asks why diagnosis of Crohn's disease can take time even after blood and stool testing.",
+   "task": "Which explanation best fits the statement set?",
+   "options": [
+    {
+     "t": "Symptoms vary and can overlap with other conditions, and no single test diagnoses Crohn's disease",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Diagnosis is delayed mainly because Crohn's blood tests are usually unavailable in primary care",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Row 6 attributes delay to symptom variation, overlap, and lack of a single diagnostic test, not to blood test unavailability."
+    },
+    {
+     "t": "Diagnosis waits for surgery because only tissue after bowel resection is diagnostic",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Row 6 lists several specialist tests including scopes, biopsy and imaging; it does not require bowel resection for diagnosis."
+    }
+   ],
+   "idea": "Crohn's diagnosis often takes time because symptom overlap is common and no single test confirms the condition."
+  },
+  {
+   "id": "crohns-surgery-return-risk",
+   "kind": "why",
+   "story_step": "Crohn's disease: tests and treatment path",
+   "stem": "A patient with Crohn's disease improved after bowel surgery asks whether symptoms can come back.",
+   "task": "Which counselling point matches the row wording?",
+   "options": [
+    {
+     "t": "Surgery can reduce symptoms, but symptoms may return in another part of the gut",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Surgery permanently prevents Crohn's symptoms from returning anywhere in the gut",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Row 8 says symptoms may return in another part of the gut after surgery."
+    },
+    {
+     "t": "Surgery is only for cosmetic stoma reasons and not for severe or medicine-resistant disease",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Row 8 says surgery may be offered for localised or severe symptoms not responding to medicines, or for complications."
+    }
+   ],
+   "idea": "Crohn's surgery may help significantly, but recurrence elsewhere in the gut remains possible."
+  },
+  {
+   "id": "uc-urgent-severe-bloody-diarrhoea",
+   "kind": "safety",
+   "story_step": "Ulcerative colitis: pattern and urgent help",
+   "stem": "A person with ulcerative colitis has very severe bloody diarrhoea, fever, and cannot pass stool.",
+   "task": "What is the advised route in the cited ulcerative colitis row?",
+   "options": [
+    {
+     "t": "Seek an urgent GP appointment or get help from NHS 111",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Wait for planned clinic review unless pain becomes unbearable",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "Row 12 lists these features as urgent GP/NHS 111 triggers."
+    },
+    {
+     "t": "Use only self-management because severe flares are expected and not triage triggers",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "Row 12 directly advises urgent contact for very severe or bloody diarrhoea and related severe signs."
+    }
+   ],
+   "idea": "Very severe or bloody diarrhoea with systemic or obstructive red flags in ulcerative colitis needs urgent GP/NHS 111 help."
+  },
+  {
+   "id": "uc-severe-flare-care-team",
+   "kind": "next step",
+   "story_step": "Shared urgent decisions and uncertainty",
+   "stem": "A patient already diagnosed with ulcerative colitis is having a severe flare and asks whether only NHS 111 can help.",
+   "task": "Which option best matches the statement wording?",
+   "options": [
+    {
+     "t": "They can also contact their ulcerative colitis care team during a severe flare",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "They should avoid contacting their care team until symptoms settle",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "Row 12 says people diagnosed with ulcerative colitis can also contact their care team for a severe flare."
+    },
+    {
+     "t": "Care-team contact is only for long-term routine medication reviews",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Row 12 specifically allows care-team contact during severe flare episodes, not only routine reviews."
+    }
+   ],
+   "idea": "In severe ulcerative colitis flares, diagnosed patients can also contact their care team."
+  },
+  {
+   "id": "uc-colectomy-consequence",
+   "kind": "tell apart",
+   "story_step": "Ulcerative colitis: treatment, surgery and complications",
+   "stem": "A person considering colectomy for ulcerative colitis asks what changes to expect afterward.",
+   "task": "Which statement best reflects the cited surgical row?",
+   "options": [
+    {
+     "t": "Colectomy can prevent recurrence but changes stool route via ileostomy or ileoanal pouch",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Colectomy leaves bowel function unchanged and does not alter stool route",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Row 14 states colectomy requires a different way to pass stool, either ileostomy or ileoanal pouch."
+    },
+    {
+     "t": "Colectomy is used for mild symptoms rather than major life impact or severe damage",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Row 14 says surgery may be recommended with major life impact, severe bowel damage, recurring symptoms, failed treatment, and may be urgent in severe flares."
+    }
+   ],
+   "idea": "Ulcerative colitis colectomy can prevent recurrence but requires a new stool pathway."
+  },
+  {
+   "id": "uc-rarely-life-threatening",
+   "kind": "why",
+   "story_step": "Ulcerative colitis: treatment, surgery and complications",
+   "stem": "A junior doctor tells a family that ulcerative colitis is always harmless and never needs emergency treatment.",
+   "task": "Which correction is most consistent with the statement set?",
+   "options": [
+    {
+     "t": "Ulcerative colitis is rarely life-threatening, but severe flares may need emergency hospital treatment",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Ulcerative colitis is commonly life-threatening in routine flare episodes",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "Row 15 says ulcerative colitis is rarely life-threatening."
+    },
+    {
+     "t": "Ulcerative colitis does not need emergency treatment once diagnosis is established",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "Row 15 states severe flare-ups may need emergency treatment in hospital even after diagnosis."
+    }
+   ],
+   "idea": "Ulcerative colitis is usually not life-threatening, but severe flares can still require emergency hospital care."
+  },
+  {
+   "id": "ibd-relapsing-pattern-both",
+   "kind": "tell apart",
+   "story_step": "Shared urgent decisions and uncertainty",
+   "stem": "A student asks whether only Crohn's disease relapses while ulcerative colitis stays steadily active.",
+   "task": "Which response best matches the cited rows?",
+   "options": [
+    {
+     "t": "Both Crohn's disease and ulcerative colitis can alternate between flares and remission periods",
+     "role": "key",
+     "rows": [
+      4,
+      11
+     ]
+    },
+    {
+     "t": "Only Crohn's disease fluctuates; ulcerative colitis does not have remission phases",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Row 11 states ulcerative colitis can have no or mild symptoms for periods and then severe flare-ups."
+    },
+    {
+     "t": "Only ulcerative colitis fluctuates; Crohn's disease is steadily symptomatic once it starts",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "Row 4 says Crohn's symptoms usually come and go over time with flare-ups and remissions."
+    }
+   ],
+   "idea": "Both major inflammatory bowel disease forms can relapse and remit, so trajectory alone does not distinguish them."
+  }
+ ]
+}
