@@ -1,0 +1,118 @@
+{
+ "topic": "Systemic lupus erythematosus",
+ "shape": "presentation",
+ "writer": "gpt",
+ "from": "public sector information under the Open Government Licence v3.0",
+ "covers": "It covers what lupus is, symptoms and flares, severity, assessment, monitoring and management.",
+ "not_covered": "The gaps list specific diagnostic tests, prescribing and complication details outside the agreed statements.",
+ "idea": "Lupus is an autoimmune condition in which the immune system attacks healthy parts of the body. Symptoms often flare and settle, and severe lupus can cause life-threatening damage to the heart, lungs, brain or kidneys.",
+ "idea_rows": [3, 9, 11],
+ "steps": [
+  {
+   "h": "What lupus is",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 },
+    { "row": 3 },
+    { "row": 4 },
+    { "row": 5 },
+    { "row": 6 }
+   ]
+  },
+  {
+   "h": "How symptoms and flares vary",
+   "section": "Presentation",
+   "bridge": "Lupus symptoms often worsen for a time and then settle. Some people have constant symptoms.",
+   "pts": [
+    { "row": 7, "short": "Main lupus symptoms include joint/muscle pain, extreme tiredness despite rest and rashes usually after sun exposure, often over the nose and cheeks." },
+    { "row": 9, "short": "Lupus often flares, with worse symptoms for a few weeks or sometimes longer before they settle (remission). Why they flare or settle is unknown." },
+    { "row": 10 }
+   ],
+   "table": {
+    "cap": "Other symptoms that may occur in lupus",
+    "head": ["Where or how they show", "Symptoms"],
+    "rows": [
+     ["Head, mouth and hair", "Headaches, mouth ulcers or hair loss"],
+     ["General", "High temperature, weight loss or swollen glands, usually in the neck, armpits or groin"],
+     ["Mood and pain", "Depression and anxiety, or chest or tummy pain"],
+     ["Fingers and toes", "Raynaud's involves changes in colour when cold, anxious or stressed"]
+    ],
+    "claims": [8]
+   }
+  },
+  {
+   "h": "How severity differs",
+   "section": "Complications",
+   "bridge": "Symptoms can improve if treatment starts early.",
+   "pts": [
+    { "row": 20 }
+   ],
+   "table": {
+    "cap": "Mild, moderate and severe lupus",
+    "head": ["Severity", "Features"],
+    "rows": [
+     ["Mild", "Joint and skin problems and tiredness"],
+     ["Moderate", "Inflammation of other parts of the skin and body, including the lungs, heart and kidneys"],
+     ["Severe", "Inflammation with severe damage to the heart, lungs, brain or kidneys, which can be life-threatening"]
+    ],
+    "claims": [11],
+    "rule": "The severity groups reflect which parts of the body are affected and whether there is severe organ damage."
+   }
+  },
+  {
+   "h": "How doctors assess and monitor lupus",
+   "section": "Investigations",
+   "bridge": "Assessment can take work because symptoms may resemble those of other conditions.",
+   "pts": [
+    { "row": 12 },
+    { "row": 13, "short": "GPs usually test blood when assessing lupus and may diagnose it when high levels of a certain antibody occur alongside typical symptoms." },
+    { "row": 14 },
+    { "row": 15 }
+   ]
+  },
+  {
+   "h": "How lupus is managed",
+   "section": "Management",
+   "bridge": "Medicines may address different symptoms and organ problems, and severe lupus sometimes needs medicines that control immune activity.",
+   "pts": [
+    { "row": 16, "short": "Lupus therapy may include anti-inflammatories e.g. ibuprofen, hydroxychloroquine for fatigue/skin/joints, steroid tablets/injections/creams for nephritis/rash." },
+    { "row": 17 },
+    { "row": 18 },
+    { "row": 19 },
+    { "row": 21, "short": "Lupus can cause pregnancy complications. See a doctor before trying to get pregnant to discuss risks and check whether medicines need changing." }
+   ]
+  }
+ ],
+ "remember": [
+  "In lupus the body's immune system attacks healthy parts of the body.",
+  "Symptoms often flare and settle, and some people have constant symptoms.",
+  "After lupus is confirmed, regular checks may include blood tests for anaemia and urine tests for kidney problems."
+ ],
+ "remember_rows": [[3], [9, 10], [15]],
+ "predict": {
+  "q": "What makes lupus an autoimmune condition?",
+  "opts": ["The immune system attacks healthy parts of the body", "The condition passes from person to person"],
+  "a": 0,
+  "step": 0,
+  "why": "In lupus the body's natural defence system attacks healthy parts of the body.",
+  "rows": [3, 4]
+ },
+ "explain": {
+  "q": "What are blood and urine checks used for after lupus is confirmed?",
+  "check": ["Blood tests can check for anaemia", "Urine tests can check for kidney problems"],
+  "rows": [15]
+ },
+ "gaps": [
+  { "t": "Named lupus subtypes, disease classification criteria and differentiating lupus from other multisystem conditions" },
+  { "t": "Specific antibodies, complement and inflammatory markers and their interpretation, including when assessing a possible flare or infection" },
+  { "t": "Detailed assessment and treatment of kidney involvement, including urine quantification and biopsy criteria" },
+  { "t": "Medicines by disease severity, drug safety monitoring and eye screening on hydroxychloroquine" },
+  { "t": "Specific complications of pregnancy, antibody screening and preventive management" },
+  { "t": "Clotting complications and the longer-term cardiovascular and infection risks" }
+ ],
+ "moves": [
+  { "move": "cause first", "step": 1 },
+  { "move": "illness script", "step": 2 },
+  { "move": "tell apart", "step": 3 }
+ ]
+}
