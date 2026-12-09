@@ -21,3 +21,5 @@ No sentence was set aside when the page was saved (0 named restricted guidance).
 The NHS page is written for patients, so the finals detail has no statement yet: discoid and drug-induced lupus, blood count changes, antiphospholipid syndrome, antinuclear antibody by name, anti-dsDNA and anti-Sm, complement, ESR and CRP, kidney biopsy, classification criteria, anti-Ro and neonatal lupus, cardiovascular and infection risk, kidney failure. See `coverage.md`.
 
 Next source to find: a CC BY review of systemic lupus erythematosus on Europe PMC. `node tools/find-open.mjs search` got "503 Service Unavailable" from Europe PMC on 25 Nov from the cloud chat, so no article was searched for or saved.
+
+- 7 Dec 2026 — GPT (Codex) wrote the story plan, story, questions and cards from the agreed rows, so GPT cannot check them.
