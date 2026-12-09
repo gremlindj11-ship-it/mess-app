@@ -1,0 +1,80 @@
+{
+ "topic": "Osteoarthritis",
+ "shape": "presentation",
+ "writer": "gpt",
+ "from": "NHS open pages (OGL-UK-3.0)",
+ "covers": "It covers agreed rows on core symptoms, common joint pattern, long-term course, differential clue toward rheumatoid arthritis, mobility support, surgery impact and disuse risk.",
+ "not_covered": "This agreed-row subset excludes unresolved rows on cartilage-breakdown mechanism, severe continuous symptoms, exercise detail and oral-NSAID escalation.",
+ "idea": "Osteoarthritis causes painful stiff joints with variable course, and practical management centers on preserving mobility and avoiding disuse that can worsen stiffness.",
+ "idea_rows": [2, 5, 7, 11, 13],
+ "steps": [
+  {
+   "h": "Core osteoarthritis pattern",
+   "section": "Presentation",
+   "pts": [
+    { "row": 2 },
+    { "row": 5 }
+   ]
+  },
+  {
+   "h": "Differential warning clue",
+   "section": "Presentation",
+   "bridge": "Not every stiff painful joint follows the same condition pattern.",
+   "pts": [
+    { "row": 8 }
+   ],
+   "table": {
+    "cap": "Pattern clue in this subset",
+    "head": ["Pattern", "Stiffness clue", "Interpretation"],
+    "rows": [
+     ["Osteoarthritis rows", "Painful and stiff joints", "Core OA pattern in this subset"],
+     ["Rheumatoid-warning clue", "Prolonged morning joint stiffness", "Can indicate rheumatoid arthritis"]
+    ],
+    "claims": [2, 8],
+    "rule": "Prolonged morning stiffness in this subset points toward rheumatoid-arthritis differential review."
+   }
+  },
+  {
+   "h": "Long-term course",
+   "section": "Complications",
+   "bridge": "Course varies over time and is not one fixed trajectory.",
+   "pts": [
+    { "row": 7 }
+   ]
+  },
+  {
+   "h": "Practical mobility support",
+   "section": "Management",
+   "bridge": "Management choices can improve function when mobility is affected.",
+   "pts": [
+    { "row": 11 },
+    { "row": 12 },
+    { "row": 13 }
+   ]
+  },
+  {
+   "h": "What to emphasise in follow-up",
+   "section": "Management",
+   "bridge": "Follow-up should reinforce function-preserving behaviour and realistic expectations.",
+   "pts": [
+    { "row": 13 },
+    { "row": 7 }
+   ]
+  }
+ ],
+ "remember": [
+  "Osteoarthritis is defined here by painful stiff joints and common knee/hip/small-hand involvement.",
+  "Prolonged morning stiffness in this subset is a rheumatoid-arthritis warning clue.",
+  "Not using joints can cause muscle wasting and may worsen osteoarthritis stiffness."
+ ],
+ "gaps": [
+  { "t": "Detailed exercise-composition and oral-NSAID escalation pathways" },
+  { "t": "Mechanistic cartilage-breakdown explanation in an agreed row" },
+  { "t": "Structured imaging and injection decision pathways" }
+ ],
+ "moves": [
+  { "move": "illness script", "step": 1 },
+  { "move": "tell apart", "step": 2 },
+  { "move": "sequence", "step": 4 }
+ ]
+}

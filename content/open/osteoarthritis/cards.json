@@ -1,0 +1,27 @@
+{
+ "topic": "Osteoarthritis",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "cards": [
+  { "id": "oa-core-symptoms", "kind": "recall", "front": "In osteoarthritis, which core joint symptoms are listed?", "back": "Pain and stiffness.", "rows": [2], "story_step": "Core osteoarthritis pattern" },
+  { "id": "oa-any-joint", "kind": "recall", "front": "In osteoarthritis, what breadth of joint involvement is listed?", "back": "Any joint can be affected.", "rows": [5], "story_step": "Core osteoarthritis pattern" },
+  { "id": "oa-common-knees", "kind": "recall", "front": "In osteoarthritis, which lower-limb joint site is commonly affected?", "back": "Knees.", "rows": [5], "story_step": "Core osteoarthritis pattern" },
+  { "id": "oa-common-hips", "kind": "recall", "front": "In osteoarthritis, which second major lower-limb joint site is commonly affected?", "back": "Hips.", "rows": [5], "story_step": "Core osteoarthritis pattern" },
+  { "id": "oa-common-small-hands", "kind": "recall", "front": "In osteoarthritis, which hand-joint pattern is commonly listed?", "back": "Small joints of the hands.", "rows": [5], "story_step": "Core osteoarthritis pattern" },
+  { "id": "oa-ra-clue", "kind": "trap", "front": "In osteoarthritis assessment, prolonged morning stiffness can indicate what alternative diagnosis?", "back": "Rheumatoid arthritis.", "rows": [8], "story_step": "Differential warning clue" },
+  { "id": "oa-longterm-label", "kind": "recall", "front": "In osteoarthritis, what time-course label is used?", "back": "A long-term condition.", "rows": [7], "story_step": "Long-term course" },
+  { "id": "oa-no-cure", "kind": "recall", "front": "In osteoarthritis, what cure status is stated?", "back": "There is no cure.", "rows": [7], "story_step": "Long-term course" },
+  { "id": "oa-course-variability", "kind": "trap", "front": "In osteoarthritis, what variability statement is given for long-term progression?", "back": "It does not necessarily worsen and can sometimes gradually improve.", "rows": [7], "story_step": "Long-term course" },
+  { "id": "oa-walking-aid-need", "kind": "recall", "front": "In osteoarthritis, when may a walking aid be needed?", "back": "When hip or knee osteoarthritis affects mobility.", "rows": [11], "story_step": "Practical mobility support" },
+  { "id": "oa-walking-aid-type", "kind": "recall", "front": "In osteoarthritis mobility support, which walking aids are listed?", "back": "A stick or cane.", "rows": [11], "story_step": "Practical mobility support" },
+  { "id": "oa-surgery-symptoms", "kind": "why", "front": "In osteoarthritis, what symptom effect can surgery have?", "back": "Surgery may greatly improve symptoms.", "rows": [12], "story_step": "Practical mobility support" },
+  { "id": "oa-surgery-mobility", "kind": "why", "front": "In osteoarthritis, what mobility effect can surgery have?", "back": "Surgery may greatly improve mobility.", "rows": [12], "story_step": "Practical mobility support" },
+  { "id": "oa-surgery-qol", "kind": "why", "front": "In osteoarthritis, what quality-of-life effect can surgery have?", "back": "Surgery may greatly improve quality of life.", "rows": [12], "story_step": "Practical mobility support" },
+  { "id": "oa-disuse-muscle", "kind": "trap", "front": "In osteoarthritis, what muscle effect can joint disuse cause?", "back": "Muscle wasting.", "rows": [13], "story_step": "Practical mobility support" },
+  { "id": "oa-disuse-stiffness", "kind": "trap", "front": "In osteoarthritis, what stiffness effect can joint disuse cause?", "back": "Stiffness may worsen.", "rows": [13], "story_step": "Practical mobility support" },
+  { "id": "oa-followup-message", "kind": "why", "front": "In osteoarthritis follow-up, what practical message is supported about joint use?", "back": "Avoid prolonged disuse because it can worsen stiffness.", "rows": [13], "story_step": "What to emphasise in follow-up" },
+  { "id": "oa-course-plus-disuse", "kind": "why", "front": "In osteoarthritis counselling, what two points should be linked from this subset?", "back": "Course can vary, and disuse can worsen stiffness.", "rows": [7, 13], "story_step": "What to emphasise in follow-up" },
+  { "id": "oa-differential-purpose", "kind": "recall", "front": "In this osteoarthritis subset, what is the purpose of the prolonged-morning-stiffness clue?", "back": "To flag possible rheumatoid-arthritis differential.", "rows": [8], "story_step": "Differential warning clue" },
+  { "id": "oa-management-combo", "kind": "recall", "front": "In osteoarthritis with mobility impact, which two support options are both listed?", "back": "Walking aids and potentially beneficial surgery.", "rows": [11, 12], "story_step": "Practical mobility support" }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "topic": "Gout",
+ "shape": "presentation",
+ "writer": "gpt",
+ "from": "NHS open pages (OGL-UK-3.0)",
+ "covers": "It covers agreed rows on attack pattern, urgent escalation signs, diagnosis pathway, flare treatment, recurrence strategy, causes and long-term complications.",
+ "not_covered": "This first slice does not include agreed lifestyle-prevention detail from row 14.",
+ "idea": "Gout is an abrupt painful crystal-related arthritis linked to excess uric acid, and care must separate urgent red flags from routine flare management while planning recurrence prevention.",
+ "idea_rows": [2, 5, 8, 9, 11],
+ "steps": [
+  {
+   "h": "What gout looks like",
+   "section": "Presentation",
+   "pts": [
+    { "row": 2 },
+    { "row": 3, "short": "Gout usually causes sudden severe pain, often in the big toe but also other joints, with hot, swollen, red skin and marked tenderness to touch." },
+    { "row": 11 }
+   ]
+  },
+  {
+   "h": "Usual flare versus urgent escalation",
+   "section": "Presentation",
+   "bridge": "Some attacks follow a usual flare pattern, but specific signs require urgent help.",
+   "pts": [
+    { "row": 5, "short": "With sudden painful swollen joint, urgent GP or NHS 111 help is advised if pain worsens, temperature is very high, the person feels hot/cold/shivery, or symptoms are still present after one to two weeks." },
+    { "row": 13, "short": "Flares may be triggered by febrile illness, excess alcohol, very large meal, dehydration, joint injury or certain medicines; immediate treatment at flare onset is advised." }
+   ],
+   "table": {
+    "cap": "When to escalate in gout",
+    "head": ["Pattern", "Features", "Action"],
+    "rows": [
+     ["Usual flare presentation", "Sudden severe painful hot swollen joint", "Assess and treat flare"],
+     ["Urgent pattern", "Worsening pain, very high temperature, hot/cold/shivery, or not improved in one to two weeks", "Seek urgent GP or NHS 111 help"]
+    ],
+    "claims": [3, 5],
+    "rule": "Escalate urgently when systemic upset or prolonged non-improving attack accompanies acute inflammatory joint pain."
+   }
+  },
+  {
+   "h": "How diagnosis is confirmed",
+   "section": "Investigations",
+   "bridge": "Initial tests can support diagnosis, and inconclusive cases are escalated.",
+   "pts": [
+    { "row": 6 },
+    { "row": 7, "short": "If testing is inconclusive, GP may refer to rheumatology for further tests, including joint-fluid sampling with a thin needle and specialist-arranged scan." }
+   ],
+   "flow": {
+    "cap": "Inconclusive-case pathway",
+    "claims": [6, 7],
+    "steps": [
+     { "t": "Assess painful swollen joint and measure blood uric acid" },
+     { "ask": "Is diagnosis still inconclusive?", "paths": [ { "if": "Yes", "then": "Refer to rheumatology for further tests" }, { "if": "No", "then": "Continue gout management" } ] },
+     { "t": "Further tests can include joint-fluid sampling and specialist scan" }
+    ]
+   }
+  },
+  {
+   "h": "How flares are treated and recurrence reduced",
+   "section": "Management",
+   "bridge": "Management starts with flare control, then plans prevention based on recurrence pattern.",
+   "pts": [
+    { "row": 8 },
+    { "row": 9, "short": "Gout can recur within months or after years, and more often without treatment; frequent attacks or high uric acid may need uric-acid lowering medicine, started only after flare settles." },
+    { "row": 11 }
+   ]
+  },
+  {
+   "h": "Risk context and long-term harm",
+   "section": "Complications",
+   "bridge": "Risk profile helps anticipate who may relapse and who may develop complications.",
+   "pts": [
+    { "row": 12, "short": "Gout may run in families and is more common in men, particularly with age; risk may be higher with overweight, alcohol, menopause, some medicines, kidney disease, high blood pressure, high cholesterol and diabetes." },
+    { "row": 15, "short": "Repeated untreated attacks over time may cause joint damage, painful tophi affecting daily life, kidney stones, and kidney disease with rising blood pressure and cardiovascular disease risk." }
+   ]
+  }
+ ],
+ "remember": [
+  "Gout is abrupt painful crystal-related arthritis linked to excess uric acid.",
+  "Urgent GP/NHS 111 contact is advised for worsening painful swollen joint with systemic upset or poor improvement by one to two weeks.",
+  "Uric-acid lowering treatment for recurrence risk is started only after a flare has settled."
+ ],
+ "gaps": [
+  { "t": "Exact urate target thresholds for long-term treat-to-target monitoring" },
+  { "t": "Detailed follow-up interval schedule after urate-lowering initiation" },
+  { "t": "Formal differential pathway versus other crystal arthropathies" }
+ ],
+ "moves": [
+  { "move": "illness script", "step": 1 },
+  { "move": "tell apart", "step": 2 },
+  { "move": "schema", "step": 3 },
+  { "move": "sequence", "step": 4 }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "topic": "Rheumatoid arthritis",
+ "shape": "presentation",
+ "writer": "gpt",
+ "from": "NHS open pages (OGL-UK-3.0)",
+ "covers": "It covers agreed rows on core definition, autoimmune mechanism, risk context, variable symptom pattern, diagnostic uncertainty, treatment framework and complications.",
+ "not_covered": "This agreed-row subset excludes held/unresolved rows on a stiffness-duration comparator and early-care prognosis statement.",
+ "idea": "Rheumatoid arthritis is chronic autoimmune synovial inflammation that can damage joints and nearby structures, and management relies on early assessment plus sustained treatment because no single definitive diagnostic test exists.",
+ "idea_rows": [2, 3, 8, 11],
+ "steps": [
+  {
+   "h": "What rheumatoid arthritis is",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 },
+    { "row": 3, "short": "Rheumatoid arthritis is an autoimmune condition with unknown trigger where antibodies attack tissues around joints, inflaming synovium and releasing chemicals that can damage cartilage, tendons, ligaments and bone." }
+   ]
+  },
+  {
+   "h": "Risk context and symptom pattern",
+   "section": "Presentation",
+   "bridge": "Risk factors and fluctuating inflammatory presentation shape early clinical suspicion.",
+   "pts": [
+    { "row": 4, "short": "Factors potentially increasing risk include family history, though inheritance risk is thought low and genes are thought to play a small role, plus smoking and female sex." },
+    { "row": 5, "short": "Symptoms often evolve over weeks but can progress in days and can vary, fluctuate or worsen in flares; any joint can be affected, often small hand or foot joints, usually symmetrically." },
+    { "row": 7, "short": "Extra-articular features can include fatigue or low energy, fever, sweating, poor appetite or weight loss, dry eyes when eyes are affected, and chest pain from pleuritic inflammation." }
+   ],
+   "table": {
+    "cap": "Pattern clues in this subset",
+    "head": ["Domain", "Rheumatoid-pattern clue", "Clinical implication"],
+    "rows": [
+     ["Course pattern", "Weeks-to-days onset with fluctuation and flares", "Symptoms can fluctuate over time"],
+     ["Joint pattern", "Often small joints of hands/feet, usually both sides", "Inflammatory distribution pattern is supported"],
+     ["Systemic pattern", "Fatigue, fever, appetite/weight and pleuritic features can occur", "Extra-articular features may accompany joint symptoms"]
+    ],
+    "claims": [5, 7],
+    "rule": "Variable inflammatory course with symmetrical small-joint and systemic features supports rheumatoid-pattern suspicion."
+   }
+  },
+  {
+   "h": "Diagnosis when no single test is definitive",
+   "section": "Investigations",
+   "bridge": "Assessment combines examination and supportive tests because overlap with other conditions is common.",
+   "pts": [
+    { "row": 8, "short": "Diagnosis can be difficult because other conditions also cause stiffness and inflammation and there is no definitive test; GP assessment includes swollen-joint and movement examination with blood tests and specialist referral." },
+    { "row": 9, "short": "Blood tests may support diagnosis but cannot prove or exclude it; ESR and CRP assess inflammation, and full blood count helps assess health, look for other causes and detect anaemia." },
+    { "row": 10, "short": "Rheumatoid factor can be raised in more than half of people at onset, but can be absent, and it can also be found in people without rheumatoid arthritis." }
+   ],
+   "flow": {
+    "cap": "Diagnostic pathway in uncertainty",
+    "claims": [8, 9, 10],
+    "steps": [
+     { "t": "Assess symptoms plus joint swelling and movement in primary care" },
+     { "t": "Use supportive blood tests including ESR, CRP and full blood count" },
+     { "ask": "Do clinical features still suggest inflammatory arthritis despite test limitations?", "paths": [ { "if": "Yes", "then": "Refer to rheumatology for specialist assessment" }, { "if": "No", "then": "Reassess differential and follow-up evolution" } ] }
+    ]
+   }
+  },
+  {
+   "h": "Treatment framework",
+   "section": "Management",
+   "bridge": "Treatment addresses progression control, safety monitoring and symptom relief in parallel.",
+   "pts": [
+    { "row": 11, "short": "Initial treatment usually uses a combination of DMARD tablets to ease symptoms and slow progression by blocking effects of substances released in immune attack on joints." },
+    { "row": 12, "short": "Methotrexate needs regular blood checks for blood-cell and liver effects; lung effects are less common, and baseline chest X-ray with possible breathing tests can provide a reference." },
+    { "row": 13, "short": "Additional symptom treatment may include paracetamol or co-codamol for pain without treating inflammation, and sometimes traditional NSAIDs, while steroids may be used for severe episodes while DMARDs take effect." }
+   ]
+  },
+  {
+   "h": "Complications to anticipate",
+   "section": "Complications",
+   "bridge": "Without control, complications can involve nerves, organs and vascular risk.",
+   "pts": [
+    { "row": 15, "short": "Complications can include carpal tunnel syndrome and lung, heart or eye inflammation, and increased risk of heart attack or stroke; some complications can be life-threatening." }
+   ]
+  }
+ ],
+ "remember": [
+  "Rheumatoid arthritis is chronic autoimmune synovial inflammation with potential structural joint damage.",
+  "No single blood test confirms or excludes diagnosis, so clinical pattern and supportive tests are combined.",
+  "DMARD-based treatment plus safety monitoring and symptom control is the core management framework."
+ ],
+ "gaps": [
+  { "t": "Detailed biologic and targeted therapy sequencing criteria" },
+  { "t": "Pregnancy and breastfeeding medication pathway detail" },
+  { "t": "Full interval schedules for monitoring by specific treatment agent" }
+ ],
+ "moves": [
+  { "move": "mechanism first", "step": 1 },
+  { "move": "illness script", "step": 2 },
+  { "move": "schema", "step": 3 },
+  { "move": "sequence", "step": 4 }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "topic": "Pre-eclampsia",
+ "shape": "presentation",
+ "writer": "gpt",
+ "from": "NHS open pages (OGL-UK-3.0)",
+ "covers": "It covers agreed rows on early signs, symptom qualifiers, post-birth onset, referral and testing, treatment aims, and post-birth monitoring.",
+ "not_covered": "This first slice does not include agreed rows on full complication detail and full risk-factor list.",
+ "idea": "Early pre-eclampsia signs may be missed without routine blood pressure and urine checks, and safe care depends on timely hospital assessment, treatment and post-birth follow-up.",
+ "idea_rows": [3, 4, 7, 9, 12],
+ "steps": [
+  {
+   "h": "What pre-eclampsia looks like early",
+   "section": "Presentation",
+   "pts": [
+    { "row": 3 },
+    { "row": 4, "short": "Early signs such as hypertension and proteinuria are unlikely to be noticed by the person, so routine antenatal appointments offer regular blood pressure and urine checks." },
+    { "row": 6 }
+   ]
+  },
+  {
+   "h": "Silent signs versus warning symptoms",
+   "section": "Presentation",
+   "bridge": "Objective checks often pick up early disease before symptoms, but some symptoms need immediate assessment.",
+   "pts": [
+    { "row": 5, "short": "Possible symptoms include severe headache persisting despite simple painkillers, visual blurring or flashing lights, pain below ribs, sudden swelling of face/hands/feet, feeling very unwell, and heartburn persisting despite heartburn medicines, with vomiting; any can be serious and need immediate assessment." }
+   ],
+   "table": {
+    "cap": "Detection pattern in agreed rows",
+    "head": ["Pattern", "Finding", "Clinical implication"],
+    "rows": [
+     ["Early often silent pattern", "Hypertension and protein in urine", "Routine antenatal blood pressure and urine checks are needed"],
+     ["Warning symptom pattern", "Severe headache, visual change, rib pain, swelling, persistent heartburn despite treatment, vomiting", "Any can be serious and needs immediate assessment"]
+    ],
+    "claims": [3, 4, 5],
+    "rule": "Early signs are often unnoticed, while listed warning symptoms can be serious and need immediate assessment."
+   }
+  },
+  {
+   "h": "What happens when pre-eclampsia is suspected",
+   "section": "Investigations",
+   "bridge": "Suspicion moves care from routine antenatal checks to hospital assessment.",
+   "pts": [
+    { "row": 7 }
+   ],
+   "flow": {
+    "cap": "Escalation after suspicion",
+    "claims": [7],
+    "steps": [
+     { "t": "Suspected pre-eclampsia" },
+     { "ask": "Is further assessment needed?", "paths": [ { "if": "Yes", "then": "Usually refer to hospital for further tests" } ] },
+     { "t": "Further tests can include blood test and ultrasound scans to check fetal growth" }
+    ]
+   }
+  },
+  {
+   "h": "How treatment is aimed",
+   "section": "Management",
+   "bridge": "Hospital findings guide treatment goals and escalation choices.",
+   "pts": [
+    { "row": 9 },
+    { "row": 10 }
+   ]
+  },
+  {
+   "h": "After birth follow-up",
+   "section": "Management",
+   "bridge": "Delivery does not end monitoring needs for parent and baby.",
+   "pts": [
+    { "row": 12, "short": "After birth, the person is monitored in hospital and the baby may also need monitoring; symptoms usually resolve but sometimes continue, and after leaving hospital medicine to lower blood pressure may be needed for a few weeks with regular blood pressure checks." },
+    { "row": 6 },
+    { "row": 9 }
+   ]
+  }
+ ],
+ "remember": [
+  "Early pre-eclampsia signs can be missed without routine blood pressure and urine checks.",
+  "Listed warning symptoms can be serious and need immediate assessment.",
+  "Post-birth monitoring can still be needed, including blood pressure checks and sometimes short-term medicine."
+ ],
+ "gaps": [
+  { "t": "Detailed medicine choice protocols and dosing pathways" },
+  { "t": "Detailed maternal blood-test threshold pathways" },
+  { "t": "Long-term post-partum cardiovascular follow-up detail" }
+ ],
+ "moves": [
+  { "move": "illness script", "step": 1 },
+  { "move": "tell apart", "step": 2 },
+  { "move": "schema", "step": 3 },
+  { "move": "sequence", "step": 5 }
+ ]
+}

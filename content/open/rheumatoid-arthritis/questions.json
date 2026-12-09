@@ -1,0 +1,137 @@
+{
+ "topic": "Rheumatoid arthritis",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "questions": [
+  {
+   "id": "ra-core-definition",
+   "kind": "tell apart",
+   "story_step": "What rheumatoid arthritis is",
+   "stem": "A patient asks what rheumatoid arthritis means in practical clinical terms.",
+   "task": "Which option best matches the condition description in this topic?",
+   "options": [
+    { "t": "A chronic condition causing painful swollen stiff joints, usually in hands, feet and wrists", "role": "key", "rows": [2] },
+    { "t": "A short-lived condition with isolated non-inflammatory muscle pain and no persistent small-joint pattern", "role": "do not", "rows": [2], "why": "The row describes chronic painful swollen stiff joints, not short-lived isolated muscle pain." },
+    { "t": "A condition without joint swelling or stiffness features, mainly causing non-articular discomfort", "role": "do not", "rows": [2], "why": "The row explicitly includes swelling and stiffness in joints." }
+   ],
+   "idea": "The definition row is a chronic inflammatory-joint pattern, especially in small peripheral joints."
+  },
+  {
+   "id": "ra-mechanism-synovitis",
+   "kind": "why",
+   "story_step": "What rheumatoid arthritis is",
+   "stem": "A medical student asks what immune process drives structural damage in rheumatoid arthritis.",
+   "task": "Which mechanism statement is most accurate in this topic?",
+   "options": [
+    { "t": "Autoimmune attack around joints inflames synovium and releases damaging chemicals", "role": "key", "rows": [3] },
+    { "t": "Damage is explained only by mechanical load without immune inflammation", "role": "do not", "rows": [3], "why": "The row describes autoimmune synovial inflammation with chemical-mediated tissue damage." },
+    { "t": "Primary pathology is isolated tendon overuse without synovial involvement", "role": "do not", "rows": [3], "why": "The row explicitly names synovial inflammation and wider tissue effects." }
+   ],
+   "idea": "The mechanism row links immune synovitis to multi-structure damage."
+  },
+  {
+   "id": "ra-risk-context",
+   "kind": "why",
+   "story_step": "Risk context and symptom pattern",
+   "stem": "During counselling, a patient asks what factors are linked with increased rheumatoid-arthritis risk.",
+   "task": "Which option best reflects the risk context listed here?",
+   "options": [
+    { "t": "Family history, smoking and female sex, with inheritance risk still thought low", "role": "key", "rows": [4] },
+    { "t": "Only heavy physical work, with no smoking or sex-linked context", "role": "do not", "rows": [4], "why": "The row lists smoking and female sex context, not only physical-work exposure." },
+    { "t": "A high deterministic inheritance model with major gene effect in most cases", "role": "do not", "rows": [4], "why": "The row states inheritance risk is thought low and gene role small." }
+   ],
+   "idea": "Risk context is multifactorial and explicitly avoids over-stating inheritance."
+  },
+  {
+   "id": "ra-symptom-pattern",
+   "kind": "tell apart",
+   "story_step": "Risk context and symptom pattern",
+   "stem": "A patient has fluctuating hand and foot symptoms with intermittent worsening episodes.",
+   "task": "Which pattern best fits this topic's rheumatoid-arthritis symptom row?",
+   "options": [
+    { "t": "Symptoms can evolve over weeks or days, fluctuate in flares, and often involve symmetrical small joints", "role": "key", "rows": [5] },
+    { "t": "Symptoms are static once established with little variation over time and no flare pattern", "role": "do not", "rows": [5], "why": "The row describes fluctuation and flares, not static symptoms." },
+    { "t": "Initial presentation is usually non-joint fatigue without hand or foot small-joint involvement", "role": "do not", "rows": [5], "why": "The row states small hand or foot joints are often affected." }
+   ],
+   "idea": "Variable inflammatory course and symmetrical small-joint pattern are key clues."
+  },
+  {
+   "id": "ra-extra-articular-clue",
+   "kind": "tell apart",
+   "story_step": "Risk context and symptom pattern",
+   "stem": "A person with inflammatory joint pain also reports pleuritic chest pain and marked fatigue.",
+   "task": "How do these features fit this topic's rheumatoid-arthritis rows?",
+   "options": [
+    { "t": "They can fit rheumatoid arthritis because extra-articular inflammatory features are listed", "role": "key", "rows": [7] },
+    { "t": "They exclude rheumatoid arthritis because only joints can be affected without systemic features", "role": "do not", "rows": [7], "why": "The row lists fatigue and pleuritic chest pain among possible features." },
+    { "t": "They indicate methotrexate-monitoring effects despite treatment not yet having started", "role": "elsewhere", "rows": [12], "why": "Row 12 covers treatment monitoring; this scenario is baseline presentation." }
+   ],
+   "idea": "Systemic and pleural features can accompany rheumatoid joint symptoms."
+  },
+  {
+   "id": "ra-diagnostic-uncertainty",
+   "kind": "why",
+   "story_step": "Diagnosis when no single test is definitive",
+   "stem": "A trainee asks why diagnosis can be difficult at first presentation.",
+   "task": "Which explanation best matches this topic?",
+   "options": [
+    { "t": "Other conditions can mimic inflammatory stiffness and no definitive single test exists", "role": "key", "rows": [8] },
+    { "t": "Diagnosis is immediate because one definitive blood test is available", "role": "do not", "rows": [8], "why": "The row explicitly says there is no definitive test and overlap with other conditions." },
+    { "t": "Diagnosis should be deferred until severe complications are present", "role": "do not", "rows": [8], "why": "The row describes active GP assessment with tests and referral, not delay until complications." }
+   ],
+   "idea": "Diagnostic uncertainty is expected because overlap exists and no single test confirms diagnosis."
+  },
+  {
+   "id": "ra-blood-test-interpretation",
+   "kind": "threshold",
+   "story_step": "Diagnosis when no single test is definitive",
+   "stem": "A patient's ESR and CRP are reviewed during workup for possible rheumatoid arthritis.",
+   "task": "Which interpretation best matches this topic?",
+   "options": [
+    { "t": "Blood tests support diagnosis context but cannot prove or exclude rheumatoid arthritis", "role": "key", "rows": [9] },
+    { "t": "A single blood panel can conclusively confirm or exclude rheumatoid arthritis", "role": "do not", "rows": [9], "why": "The row says blood tests may support diagnosis but cannot prove or exclude it." },
+    { "t": "Full blood count is unrelated to differential assessment or anaemia context", "role": "do not", "rows": [9], "why": "The row states full blood count helps assess health, other causes and anaemia." }
+   ],
+   "idea": "Inflammatory markers and blood counts are supportive, not definitive."
+  },
+  {
+   "id": "ra-rf-limits",
+   "kind": "why",
+   "story_step": "Diagnosis when no single test is definitive",
+   "stem": "A patient has suspected rheumatoid arthritis but a non-elevated rheumatoid-factor result.",
+   "task": "What is the best interpretation in this topic?",
+   "options": [
+    { "t": "Rheumatoid factor can be absent, and it can also be present in people without rheumatoid arthritis", "role": "key", "rows": [10] },
+    { "t": "A non-elevated rheumatoid factor alone excludes rheumatoid arthritis from further consideration", "role": "do not", "rows": [10], "why": "The row says rheumatoid factor can be absent at onset." },
+    { "t": "Rheumatoid factor result alone determines disease severity, differential certainty and treatment stage", "role": "do not", "rows": [10], "why": "The row describes presence/absence limitations, not sole staging role." }
+   ],
+   "idea": "Rheumatoid factor has both sensitivity and specificity limits in this row set."
+  },
+  {
+   "id": "ra-treatment-core",
+   "kind": "next step",
+   "story_step": "Treatment framework",
+   "stem": "A newly diagnosed patient asks what the usual initial long-term treatment approach is.",
+   "task": "Which approach is most accurate in this topic?",
+   "options": [
+    { "t": "Combination DMARD tablets to ease symptoms and slow progression", "role": "key", "rows": [11] },
+    { "t": "Analgesics alone as full disease-modifying strategy", "role": "do not", "rows": [13], "why": "Row 13 describes symptom medicines; row 11 describes progression-targeting DMARD strategy." },
+    { "t": "Immediate focus on monitoring without disease-modifying treatment", "role": "elsewhere", "rows": [12], "why": "Row 12 is safety monitoring detail, not the full initial disease-control strategy." }
+   ],
+   "idea": "Initial framework is DMARD-based disease control with symptom and safety support."
+  },
+  {
+   "id": "ra-complication-spectrum",
+   "kind": "safety",
+   "story_step": "Complications to anticipate",
+   "stem": "A patient asks why long-term control matters beyond day-to-day pain and stiffness.",
+   "task": "Which complication pattern is listed in this topic?",
+   "options": [
+    { "t": "Complications can include carpal tunnel, organ inflammation, and increased heart attack or stroke risk", "role": "key", "rows": [15] },
+    { "t": "Complications are limited to temporary stiffness with no organ inflammation or vascular risk", "role": "do not", "rows": [15], "why": "The row lists organ inflammation and increased heart-attack or stroke risk." },
+    { "t": "Complications are mainly methotrexate blood-test abnormalities without disease-related organ risk", "role": "elsewhere", "rows": [12], "why": "Row 12 is monitoring for treatment effects; row 15 lists disease complications." }
+   ],
+   "idea": "The complications row includes neurologic, organ-inflammatory and vascular risk consequences."
+  }
+ ]
+}
