@@ -1,0 +1,239 @@
+{
+ "topic": "Inflammatory bowel disease",
+ "shape": "presentation",
+ "writer": "gpt",
+ "from": "NHS open pages saved in content/open-sources under OGL v3.0",
+ "covers": "It covers what inflammatory bowel disease means, Crohn's disease and ulcerative colitis symptom patterns, urgent help triggers, investigations, treatment options, surgery context, and key complication framing.",
+ "not_covered": "It does not cover detailed infective diarrhoea differentiation, regional burden, or access-to-care pathway detail.",
+ "idea": "Inflammatory bowel disease is long-term gut inflammation that differs from irritable bowel syndrome despite overlap in symptoms. Crohn's disease and ulcerative colitis can relapse, need timely triage for severe features, and are managed with staged tests and treatment options rather than a single definitive quick fix.",
+ "idea_rows": [
+  2,
+  3,
+  4,
+  6,
+  10,
+  11,
+  12
+ ],
+ "steps": [
+  {
+   "h": "What inflammatory bowel disease means",
+   "section": "Presentation",
+   "pts": [
+    {
+     "row": 2,
+     "short": "Inflammatory bowel disease is long-term and differs from irritable bowel syndrome even when symptoms overlap"
+    },
+    {
+     "row": 3,
+     "short": "Crohn's disease has no current cure, but treatment can help prevent or manage symptoms"
+    },
+    {
+     "row": 10,
+     "short": "Ulcerative colitis affects the colon and rectum, and treatment can ease symptoms and lower recurrence risk"
+    }
+   ],
+   "table": {
+    "cap": "How the two main inflammatory bowel disease forms are framed",
+    "head": [
+     "Condition",
+     "Typical pattern in the row",
+     "Useful separator"
+    ],
+    "rows": [
+     [
+      "Crohn's disease",
+      "Part of the gut can be inflamed, with varying site-specific features",
+      "May involve mouth, stomach, bowel or anus"
+     ],
+     [
+      "Ulcerative colitis",
+      "Inflammation is in parts of the colon and rectum",
+      "Colon/rectum focus with frequent urgent stool symptoms"
+     ]
+    ],
+    "claims": [
+     2,
+     3,
+     10
+    ],
+    "rule": "Use inflammation distribution and symptom context to separate Crohn's disease from ulcerative colitis, while keeping both under inflammatory bowel disease rather than irritable bowel syndrome."
+   }
+  },
+  {
+   "h": "Crohn's disease: pattern and causes",
+   "section": "Pathophysiology",
+   "bridge": "After defining the condition family, the next decision is how Crohn's behaviour over time and causes are described.",
+   "pts": [
+    {
+     "row": 4,
+     "short": "Crohn's symptoms can be mild or severe and usually alternate between flares and remissions"
+    },
+    {
+     "row": 9,
+     "short": "Crohn's symptoms result from immune attack on part of the gut; causes are incompletely understood and thought partly inherited"
+    },
+    {
+     "row": 3,
+     "short": "Crohn's features vary by affected gut site and can include diarrhoea, stool blood or mucus, pain, fatigue, appetite loss or poor growth in children"
+    }
+   ]
+  },
+  {
+   "h": "Crohn's disease: tests and treatment path",
+   "section": "Management",
+   "bridge": "Because Crohn's can fluctuate and overlap with other conditions, assessment and treatment are staged.",
+   "pts": [
+    {
+     "row": 6,
+     "short": "Suspected Crohn's may prompt GP blood and stool tests, but specialist hospital referral is required and no single test confirms diagnosis"
+    },
+    {
+     "row": 7,
+     "short": "Crohn's flare treatment or prevention may include anti-inflammatory, immunosuppressant, biologic and symptom medicines"
+    },
+    {
+     "row": 8,
+     "short": "Crohn's surgery may be offered when symptoms are localised, severe, unresponsive to medicines, or complicated; symptoms may still return elsewhere"
+    }
+   ],
+   "more": [
+    {
+     "row": 7,
+     "kind": "aid",
+     "text": "Memory aid: Crohn's options are anti-inflammatory, immune-modifying, targeted biologic, symptom control, and in some people enteral nutrition."
+    }
+   ]
+  },
+  {
+   "h": "Ulcerative colitis: pattern and urgent help",
+   "section": "Presentation",
+   "bridge": "Ulcerative colitis has its own symptom pattern, but triage urgency is just as important.",
+   "pts": [
+    {
+     "row": 11,
+     "short": "Ulcerative colitis can switch between remission and severe flares lasting days to months, with possible joint, skin, eye or mouth features"
+    },
+    {
+     "row": 12,
+     "short": "Ulcerative colitis symptoms should prompt urgent GP/NHS111 for very severe or bloody diarrhoea, fever or shivers, fast heartbeat, no wind/stool, or concern."
+    },
+    {
+     "row": 5,
+     "short": "Crohn's advice also flags black or dark red stool or bloody diarrhoea for urgent GP or NHS 111 help"
+    }
+   ]
+  },
+  {
+   "h": "Ulcerative colitis: treatment, surgery and complications",
+   "section": "Complications",
+   "bridge": "Once urgency is handled, care decisions turn to relapse prevention, surgery thresholds and complications.",
+   "pts": [
+    {
+     "row": 13,
+     "short": "Ulcerative colitis treatment aims to ease flares and prevent recurrence, with anti-inflammatory, steroid, immunosuppressant, and biologic or targeted options"
+    },
+    {
+     "row": 14,
+     "short": "Ulcerative colitis surgery may be recommended for major life impact, severe bowel damage, recurrence or failed treatment, and may be urgent in severe flares"
+    },
+    {
+     "row": 15,
+     "short": "Ulcerative colitis is rarely life-threatening, but severe flares may need emergency hospital treatment and serious complications may occur"
+    }
+   ]
+  },
+  {
+   "h": "Shared urgent decisions and uncertainty",
+   "section": "Management",
+   "bridge": "Across both conditions, students must recognise urgent triggers while accepting diagnostic uncertainty and overlap.",
+   "pts": [
+    {
+     "row": 2,
+     "short": "Inflammatory bowel disease and irritable bowel syndrome can look similar, but they are different conditions"
+    },
+    {
+     "row": 6,
+     "short": "Crohn's diagnosis often takes time because symptoms vary and overlap with other conditions"
+    },
+    {
+     "row": 12,
+     "short": "People already diagnosed with ulcerative colitis can contact their care team during a severe flare"
+    }
+   ],
+   "flow": {
+    "cap": "When symptom change needs urgent contact",
+    "claims": [
+     5,
+     12
+    ],
+    "steps": [
+     {
+      "ask": "Is there very severe or bloody diarrhoea, fever/shivery episodes, fast heartbeat, inability to pass wind or stool, black or dark red stool, or concern about symptoms?",
+      "paths": [
+       {
+        "if": "Yes",
+        "then": "Ask for an urgent GP appointment or get help from NHS 111"
+       },
+       {
+        "if": "No",
+        "then": "Continue planned follow-up and reassess if symptoms worsen"
+       }
+      ]
+     },
+     {
+      "ask": "If ulcerative colitis is already diagnosed and flare is severe, is direct contact with the care team available?",
+      "paths": [
+       {
+        "if": "Yes",
+        "then": "Contact the care team as advised"
+       },
+       {
+        "if": "No",
+        "then": "Use urgent GP or NHS 111 route"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "remember": [
+  "Inflammatory bowel disease is long-term and is not the same as irritable bowel syndrome, even with symptom overlap.",
+  "Crohn's disease and ulcerative colitis can both flare and remit, so triage depends on severity signals rather than one-time labels.",
+  "Urgent GP or NHS 111 contact is advised for severe or bloody diarrhoea and related red flags in the cited Crohn's and ulcerative colitis rows."
+ ],
+ "gaps": [
+  {
+   "t": "Detailed infective diarrhoea differentiation"
+  },
+  {
+   "t": "Regional burden patterns"
+  },
+  {
+   "t": "Access-to-care pathway detail"
+  }
+ ],
+ "moves": [
+  {
+   "move": "tell apart",
+   "step": 1
+  },
+  {
+   "move": "mechanism first",
+   "step": 2
+  },
+  {
+   "move": "sequence",
+   "step": 3
+  },
+  {
+   "move": "schema",
+   "step": 6
+  },
+  {
+   "move": "spaced cards",
+   "step": 6
+  }
+ ]
+}

@@ -1,4 +1,5 @@
 Writer: GPT (through Codex), 2026-12-07
+Story/questions/cards authored by GPT (Copilot) on 2026-12-09.
 
 # Inflammatory bowel disease: extraction record
 
