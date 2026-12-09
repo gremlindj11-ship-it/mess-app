@@ -73,7 +73,7 @@ jobs:
             (
               set -e
               case "$CONDITION" in content/*) ;; *) echo "condition must start with content/"; exit 1;; esac
-              case "$PROVIDER" in groq) P=groq;; mistral) P=mistral;; cloudflare) P=cloudflare;; azure) P=azure;; claude) P=claude;; *) P=gemini;; esac
+              case "$PROVIDER" in groq) P=groq;; mistral) P=mistral;; cloudflare) P=cloudflare;; azure) P=azure;; nvidia) P=nvidia;; claude) P=claude;; *) P=gemini;; esac
               case "$BATCH" in ""|*[!0-9]*) if [ "$P" = gemini ]; then B=24; else B=12; fi;; *) B=$BATCH;; esac
               case "$MODEL" in "") M="";; *[!A-Za-z0-9./_@:-]*) echo "model name has characters that are not allowed"; exit 1;; *) M="$MODEL";; esac
               # --changed: questions and cards: only what this checker has not already agreed as it stands, quotes included; links: only links still open (none failed, fewer than two agreed). Planted faults and controls always go (orders BUILD 8b, 8d)
