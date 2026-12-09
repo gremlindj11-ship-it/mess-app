@@ -1,0 +1,120 @@
+{
+ "topic": "Atrial fibrillation",
+ "shape": "presentation",
+ "writer": "claude",
+ "from": "public sector information under the Open Government Licence v3.0 and four open-access papers",
+ "covers": "It covers what atrial fibrillation is, why it happens, how it shows and its patterns, tests, why it matters (clots and stroke), treatment, living with it, when to call 999, and what it looks like where rheumatic heart disease and Chagas disease are common.",
+ "not_covered": "The open sources used did not cover how stroke risk is scored and which anticoagulant to choose, how to choose between rate and rhythm control, or the ECG features: they are listed at the end with where to read them.",
+ "idea": "Atrial fibrillation is a heart rhythm problem in which the heartbeat is not steady, from a problem in the heart's electrical system. It sometimes causes no symptoms, but it raises the risk of complications such as blood clots, stroke and heart failure, so medicines may be given to control the rate and rhythm and to lower the risk of blood clots or stroke.",
+ "idea_rows": [2, 12, 4, 16, 8],
+ "steps": [
+  {
+   "h": "What it is",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 },
+    { "row": 12 },
+    { "row": 17, "short": "Electrical and structural remodelling of atrial tissue is proposed to drive it, and fibrosis has been studied thoroughly and confirmed to play a significant role" }
+   ],
+   "more": [ { "row": 18 }, { "row": 19 }, { "row": 22 } ]
+  },
+  {
+   "h": "Why it happens",
+   "section": "Pathophysiology",
+   "bridge": "It can come from another condition, such as high blood pressure, or from a medicine.",
+   "pts": [
+    { "row": 13, "short": "Causes include high blood pressure, heart failure, mitral valve problems, Wolff-Parkinson-White syndrome, heart attack, chronic kidney disease, overactive thyroid, diabetes, sleep apnoea" },
+    { "row": 14, "short": "It may be more likely at 55 or older, in men, with obesity or overweight, in smokers, with some medicines (levothyroxine, lithium, salbutamol) and with endurance sports" },
+    { "row": 10 }
+   ]
+  },
+  {
+   "h": "How it shows",
+   "section": "Presentation",
+   "bridge": "An unsteady beat may be felt, or not at all.",
+   "pts": [
+    { "row": 3, "short": "Irregular pulse; pounding, racing, fluttering or skipped beats; heart rate over 100 beats per minute; tiredness; trouble exercising; chest pain or tightness; breathlessness, dizziness, faintness" },
+    { "row": 4 },
+    { "row": 5, "short": "Paroxysmal: symptoms may start and stop on their own. Persistent: they stop after treatment. Permanent: over time they may always be present" },
+    { "row": 21 }
+   ],
+   "table": {
+    "cap": "The three patterns",
+    "head": ["Pattern", "Symptoms"],
+    "rows": [
+     ["Paroxysmal", "May start and stop on their own"],
+     ["Persistent", "Stop after treatment"],
+     ["Permanent", "Over time, may always be present"]
+    ],
+    "claims": [5]
+   }
+  },
+  {
+   "h": "Tests",
+   "section": "Investigations",
+   "bridge": "Tests check the heart rhythm and whether something else could be causing the symptoms.",
+   "pts": [
+    { "row": 6 },
+    { "row": 7, "short": "Tests check the heart rhythm and whether something else is causing the symptoms: they may include an electrocardiogram, echocardiogram, chest X-ray and blood tests" }
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "section": "Complications",
+   "bridge": "Whatever its pattern, it significantly increases the risk of blood clots and ischaemic stroke.",
+   "pts": [
+    { "row": 20, "short": "It significantly increases thromboembolic risk, including ischaemic stroke, whatever its pattern: untreated, stroke risk is five-fold, and one in every five strokes is linked to it" },
+    { "row": 16 }
+   ]
+  },
+  {
+   "h": "Treatment",
+   "section": "Management",
+   "bridge": "So treatment does two jobs: settle the heart and prevent clots.",
+   "pts": [
+    { "row": 8 },
+    { "row": 9, "short": "Other treatments: ablation (burning, freezing or electrical pulses destroy a section of heart), electrical cardioversion to reset the rhythm, or a pacemaker or implantable cardioverter defibrillator" },
+    { "row": 11, "short": "People should be able to continue most usual activities, exercise included, but should avoid intense exercise, try not to exercise during symptoms, and check with a doctor if unsure" }
+   ]
+  },
+  {
+   "h": "When to call 999",
+   "section": "Management",
+   "bridge": "Some symptoms that come with a fast or irregular heartbeat mean calling 999.",
+   "pts": [
+    { "row": 15, "short": "Call 999: fast or irregular heartbeat now with chest pain, breathlessness, fainting, severe headache, one-sided weakness, sight loss, confusion or trouble speaking. Do not drive to A&E" }
+   ]
+  },
+  {
+   "h": "Elsewhere in the world",
+   "bridge": "Where rheumatic heart disease and Chagas disease are common, atrial fibrillation comes with them.",
+   "pts": [
+    { "row": 23, "short": "In low-income regions where surgery is limited, atrial fibrillation is a major cause of illness and death in people with symptomatic rheumatic heart disease" },
+    { "row": 24, "short": "In chronic Chagas cardiomyopathy (Chagas is endemic across continental Latin America), atrial fibrillation, apical aneurysms and hypercoagulability give more embolic events" }
+   ]
+  }
+ ],
+ "remember": [
+  "Atrial fibrillation is a heart rhythm problem in which the heartbeat is not steady.",
+  "Without treatment it raises ischaemic stroke risk five-fold, whatever its pattern, and one in every five strokes is linked to it.",
+  "Medicines may be given to control the rate and rhythm of the heart, such as beta blockers, and to lower the risk of blood clots or stroke, using anticoagulants."
+ ],
+ "predict": {
+  "q": "Atrial fibrillation is found at a routine check-up in someone with no symptoms. Does it still matter?",
+  "opts": ["No: without symptoms it needs nothing", "Yes: it increases the risk of ischaemic stroke whatever its pattern", "Only if the heart rate is over 100", "Only if it is permanent"],
+  "a": 1,
+  "step": 4,
+  "why": "Atrial fibrillation sometimes causes no symptoms, but it significantly increases thromboembolic risk, including ischaemic stroke, regardless of its temporal pattern.",
+  "rows": [4, 20]
+ },
+ "explain": {
+  "q": "Explain why atrial fibrillation is treated even when it causes no symptoms.",
+  "check": ["It sometimes causes no symptoms", "It increases thromboembolic risk, including ischaemic stroke, whatever its pattern", "Untreated, stroke risk is five-fold", "Anticoagulants lower the risk of blood clots or stroke"],
+  "rows": [4, 20, 8]
+ },
+ "gaps": [
+  { "t": "How stroke risk is scored and which anticoagulant to choose", "url": "https://cks.nice.org.uk/topics/atrial-fibrillation/" },
+  { "t": "Choosing between rate and rhythm control" },
+  { "t": "ECG features of atrial fibrillation" }
+ ]
+}

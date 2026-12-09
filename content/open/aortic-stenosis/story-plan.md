@@ -1,0 +1,15 @@
+# Aortic stenosis: story plan
+
+Written by GPT (Codex) on 7 Dec 2026; the statements' writer was Claude.
+
+1. **What kind of thing is this?** A valve disease. The agreed rows take the reader from restricted opening and pressure overload to presentation, assessment and treatment (2, 17, 19, 24, 28, 51, 53).
+2. **The one idea.** Calcification restricts leaflet movement, narrows the valve opening and obstructs flow. Untreated left ventricular pressure overload can lead to hypertrophy, and long-term overload can eventually lead to systolic failure and congestive heart failure (17, 19).
+3. **Shape.** Mechanism. Start with the valve, follow the pressure load on the heart, then use the patient's symptoms and the echo to organise assessment and management (17, 19, 24, 27, 28, 31, 54, 61).
+4. **Mixed up with.** Valvular, subvalvular and supravalvular obstruction can be told apart with Doppler and anatomical assessment. Dynamic subvalvular obstruction is often linked to hypertrophic cardiomyopathy and has a late velocity peak (49, 50).
+5. **Often got wrong.** The agreed rows have no recorded misconception. The story includes the documented pitfall that people with severe aortic stenosis may appear symptom-free after cutting back on daily activities (27, 45).
+6. **Arbitrary lists.** The risk factors and possible symptoms stay with their own steps (14, 24, 25). Neither needs a memory aid.
+7. **Pictures or tables.** Compare mechanical and bioprosthetic valves by how long anticoagulation is needed (63, 64).
+8. **Not told by the agreed rows.** The character and radiation of the murmur, the pulse and second heart sound, the duration of the symptom-free period, differentials for chest pain and syncope, aortic sclerosis, the mechanism of exertional syncope, specific ECG and chest X-ray findings, numerical grading and low-gradient criteria, CT calcium cut-offs, UK follow-up intervals and how to choose a replacement procedure in UK practice.
+9. **Which teaching moves, and why?** Cause first in step 1 starts with restricted leaflet movement and the resulting obstruction (2, 17). Mechanism first in step 2 follows pressure overload to hypertrophy and possible failure (19, 20). Sequence in step 4 follows the initial valve views, the first Doppler measurement and the search for the highest velocity (30, 32, 33). Tell apart in step 7 highlights anticoagulation duration as the practical difference between the two prostheses (63, 64).
+
+**Statements not used:** Among the agreed rows, 10 and 12 give detailed cusp-fusion and worldwide rheumatic disease figures beyond the story's scope. Rows 16, 18, 21 and 23 give cellular and remodelling detail beyond the valve-to-ventricle explanation. Rows 56, 58, 59 and 68 give further surgical outcomes, trial background and repair detail. Row 70 lists additional transcatheter complications. Row 80 discusses proposed explanations for differences in access. Rows 21, 23 and 56 are used only to explain question distractors. The 16 held rows were ineligible.
