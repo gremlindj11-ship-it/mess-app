@@ -1,0 +1,69 @@
+// Mess · builtin.js · Mess's built-in AI for students with no key of their own (Sofia, 9 Dec 2026; server: worker/ask.js).
+// - Used only by Ask (the topic answer card and the chat), and only when no key is connected: a student's own key always wins.
+// - Before the first answer the student ticks "I'm 18 or over" once (kept on this device, db.builtin). "Not now" leaves
+//   the question as a prompt for their own AI, as before; it can be turned on later in Me › AI.
+// - A person, not a script: Cloudflare Turnstile makes a token the first time each day; the server then hands back a pass.
+// - A few answers a day each. When they run out, or the server can't answer, the question is offered as a prompt for the
+//   student's own AI, with "Use my own key". No guilt, no countdown.
+// - What leaves the device: the question, and on a topic Mess's points for it. Never a name, never the notes. A random
+//   device id (localStorage, not in a backup) so the daily count works.
+// Test hooks: route /api/ask and the Turnstile script; MESS_TURNSTILE_WAIT (ms).
+const BUILTIN_SITE = '0x4AAAAAAGnpez0zfcl8NCrq'; // Turnstile's public site key; the secret half is a Worker secret, never here
+const BUILTIN_Q = 1500, BUILTIN_USER = 14000, BUILTIN_NAME = "Mess's free AI";
+const builtinCan = () => !aiReady() && /^https?:$/.test(location.protocol) && !(typeof SAMPLE !== 'undefined' && SAMPLE) && !(db.builtin && db.builtin.ok === false);
+const builtinOk = () => builtinCan() && !!(db.builtin && db.builtin.ok === true);
+const builtinLs = (k, v) => { try { if (v === undefined) return localStorage.getItem(k) || ''; localStorage.setItem(k, v); } catch (e) { } return v || ''; };
+function builtinDevice() { let d = builtinLs('mess-ask-device'); if (!/^[A-Za-z0-9_-]{16,64}$/.test(d)) { const a = new Uint8Array(18); crypto.getRandomValues(a); d = [...a].map(x => 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_'[x & 63]).join(''); builtinLs('mess-ask-device', d); } return d; }
+let builtinTs = null;
+const builtinErr = (why) => { const e = new Error('builtin'); e.builtin = why; return e; };
+// One Turnstile token. The widget shows itself only if Cloudflare wants the student to tick a box.
+function builtinToken() {
+  builtinTs = builtinTs || new Promise((res, rej) => { if (window.turnstile) return res(); const s = document.createElement('script'); s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit'; s.async = true; s.onload = () => res(); s.onerror = () => { builtinTs = null; rej(builtinErr('human')); }; document.head.appendChild(s); });
+  return builtinTs.then(() => new Promise((res, rej) => {
+    if (!window.turnstile) return rej(builtinErr('human'));
+    const host = document.createElement('div'); host.id = 'tsbox'; host.setAttribute('aria-label', 'A quick check that you are a person'); document.body.appendChild(host); let id = null, t = 0;
+    const end = (fn, v) => { clearTimeout(t); try { if (id !== null) window.turnstile.remove(id); } catch (e) { } host.remove(); fn(v); };
+    t = setTimeout(() => end(rej, builtinErr('human')), Number(window.MESS_TURNSTILE_WAIT) || 45000);
+    try { id = window.turnstile.render(host, { sitekey: BUILTIN_SITE, appearance: 'interaction-only', callback: (tok) => end(res, tok), 'error-callback': () => { end(rej, builtinErr('human')); return true; } }); } catch (e) { end(rej, builtinErr('human')); }
+  }));
+}
+// kind: 'topic' (answers in Mess's step JSON) or 'chat' (a short plain answer). Returns { text, by }.
+async function builtinAsk(kind, q, user) {
+  q = String(q).trim(); if (q.length > BUILTIN_Q || user.length > BUILTIN_USER) throw builtinErr('long');
+  const post = (extra) => fetch('/api/ask', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(Object.assign({ kind, q, user, year: askYear(), device: builtinDevice() }, extra)) });
+  let res = null, j = null; const read = async () => { try { j = await res.json(); } catch (e) { j = {}; } if (j && j.pass) builtinLs('mess-ask-pass', j.pass); };
+  try {
+    const pass = builtinLs('mess-ask-pass'); if (pass) { res = await post({ pass }); await read(); }
+    if (!res || (res.status === 403 && j.why === 'human')) { const token = await builtinToken(); res = await post({ token }); await read(); }
+  } catch (e) { if (e && e.builtin) throw e; throw builtinErr('fail'); }
+  if (res.ok && j && j.ok && typeof j.text === 'string' && j.text.trim()) return { text: j.text, by: j.by === 'Cloudflare' ? 'Cloudflare' : 'Groq' };
+  throw builtinErr((j && j.why) || 'fail');
+}
+// What the chat says when Mess's own AI has no answer. Always followed by the question as a prompt for the student's own AI.
+const builtinMiss = (e) => (e.builtin === 'you' ? "That's today's free answers. There are more tomorrow." : e.builtin === 'site' ? "Mess's free answers are used up for today, for everyone. There are more tomorrow." : e.builtin === 'long' ? "That's too long for Mess's own AI." : e.builtin === 'human' ? "Mess couldn't check that you're a person, so it can't answer this itself just now." : "Mess's own AI didn't answer just now.") + ' Your question is ready for your own AI:';
+// The one-time question before the first built-in answer.
+const BUILTIN_GATE = "Mess can answer this itself: free, no key, a few answers a day. Your question goes to Groq (in the US) or Cloudflare to write the answer. It isn't used to train AI and isn't linked to you. Don't type patient details.";
+const builtinGateMsg = (q) => ({ me: false, plain: false, gate: true, text: BUILTIN_GATE, q });
+function builtinGateHTML(m, i) {
+  return `<div class="msg them bgate"><span class="who">Mess</span>${esc(m.text)}<label class="s b18"><input type="checkbox" id="b18_${i}"> I'm 18 or over</label><div class="row" style="gap:8px;margin-top:8px"><button class="btn sm pri" data-a="builtinyes" data-v="${i}">Answer it</button><button class="btn sm" data-a="builtinno" data-v="${i}">Not now</button></div></div>`;
+}
+// A question asked away from a topic: a short plain answer, labelled.
+async function builtinChat(text) {
+  if (ui.askBusy) { toast('Still answering the last one.'); return; }
+  const q = aiOut(text, false);
+  if (!builtinOk()) { ui.askLog.push({ me: true, text }, builtinGateMsg(text)); render(); return; }
+  ui.askLog.push({ me: true, text }, { me: false, text: '...' }); ui.askBusy = true; render(); const pend = ui.askLog[ui.askLog.length - 1];
+  try { const r = await builtinAsk('chat', q, 'Question: ' + q); pend.text = r.text.trim(); pend.built = BUILTIN_NAME + ' (' + r.by + ')'; }
+  catch (e) { pend.text = builtinMiss(e); pend.prompt = buildPrompt(text, { page: true }); pend.pid = 'op' + Date.now(); pend.go = [{ to: 'Profile', label: 'Use my own key' }]; }
+  ui.askBusy = false; render();
+}
+// Me › AI: one row to turn it off or on.
+function builtinRow() {
+  if (aiReady() || (typeof SAMPLE !== 'undefined' && SAMPLE)) return ''; const off = !!(db.builtin && db.builtin.ok === false);
+  return `<div class="ainow builtinrow" style="margin-top:10px"><div><b>${BUILTIN_NAME}</b><span class="s m">${off ? 'Off. Ask writes your question as a prompt for your own AI.' : 'On for Ask: a few answers a day, no key. Questions go to Groq (US) or Cloudflare. Not used for training, not linked to you.'}</span></div><button class="btn sm" data-a="builtinset" aria-pressed="${!off}">${off ? 'Turn on' : 'Turn off'}</button></div>`;
+}
+Object.assign(act, {
+  builtinyes: (v) => { const i = +v, m = ui.askLog[i], box = document.getElementById('b18_' + i); if (!m || !m.gate) return; if (!box || !box.checked) { toast("Tick the box first: Mess's own AI is for people aged 18 or over."); if (box) box.focus(); return; } db.builtin = { ok: true, at: new Date().toISOString() }; save(); ui.askLog.splice(Math.max(0, i - 1), i > 0 && ui.askLog[i - 1].me ? 2 : 1); ask(m.q); },
+  builtinno: (v) => { const i = +v, m = ui.askLog[i]; if (!m || !m.gate) return; db.builtin = { ok: false }; save(); ui.askLog.splice(Math.max(0, i - 1), i > 0 && ui.askLog[i - 1].me ? 2 : 1); ask(m.q); },
+  builtinset: () => { const off = !!(db.builtin && db.builtin.ok === false); if (off) delete db.builtin; else db.builtin = { ok: false }; save(); render(); toast(off ? "On. The first time you ask, Mess checks you're 18 or over." : "Off. Ask writes your question as a prompt for your own AI."); }
+});
