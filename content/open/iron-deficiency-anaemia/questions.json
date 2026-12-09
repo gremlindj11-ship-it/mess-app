@@ -1,0 +1,147 @@
+{
+ "topic": "Iron deficiency anaemia",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "questions": [
+  {
+   "id": "ida-fbc",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Initial tests",
+   "stem": "A GP is investigating possible iron deficiency anaemia.",
+   "task": "Which test does the statement say is usually requested?",
+   "options": [
+    { "t": "A full blood count", "role": "key", "rows": [5] },
+    { "t": "A faecal immunochemical test in every case", "role": "elsewhere", "rows": [5, 6], "why": "The full blood count is usually requested; a faecal immunochemical test may be considered if the cause is unclear." },
+    { "t": "A specialist referral in every case", "role": "elsewhere", "rows": [5, 6], "why": "The full blood count is usually requested; referral is one possible further check if the cause is unclear." }
+   ],
+   "idea": "A GP investigating possible iron deficiency anaemia usually requests a full blood count, which needs no preparation."
+  },
+  {
+   "id": "ida-fbc-preparation",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Initial tests",
+   "stem": "A patient asks whether they need to prepare before a full blood count for possible iron deficiency anaemia.",
+   "task": "What does the row say?",
+   "options": [
+    { "t": "No preparation is needed", "role": "key", "rows": [5] },
+    { "t": "A stool sample must be prepared", "role": "elsewhere", "rows": [5, 6], "why": "The full blood count needs no preparation; a stool-sample test may be arranged separately if the cause is unclear." },
+    { "t": "A specialist must arrange the test", "role": "elsewhere", "rows": [5, 6], "why": "The row says the GP usually requests the full blood count and that it needs no preparation." }
+   ],
+   "idea": "A full blood count for possible iron deficiency anaemia needs no preparation."
+  },
+  {
+   "id": "ida-side-effects",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Tablet safety and side effects",
+   "stem": "A person taking iron tablets has nausea and abdominal discomfort.",
+   "task": "Which measure may reduce the chance of side effects?",
+   "options": [
+    { "t": "Taking the tablets with or soon after food", "role": "key", "rows": [8] },
+    { "t": "Taking the tablets on an empty stomach", "role": "elsewhere", "rows": [8], "why": "The row says taking tablets with or soon after food can reduce the chance of side effects." },
+    { "t": "Stopping tablets whenever side effects occur", "role": "elsewhere", "rows": [8], "why": "The row says the NHS advises continuing tablets even if side effects occur." }
+   ],
+   "idea": "Taking iron tablets with or soon after food can reduce the chance of side effects; the NHS advises continuing them even if side effects occur."
+  },
+  {
+   "id": "ida-child-overdose",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Tablet safety and side effects",
+   "stem": "A household has iron tablets and a young child.",
+   "task": "What safety advice does the statement give?",
+   "options": [
+    { "t": "Keep iron tablets away from a young child", "role": "key", "rows": [10] },
+    { "t": "Keep iron tablets within a young child's reach", "role": "elsewhere", "rows": [10], "why": "The row says to keep iron tablets away from children because an overdose can kill a young child." },
+    { "t": "Keep iron tablets away only after an overdose", "role": "elsewhere", "rows": [10], "why": "The row gives a precaution to keep the tablets away from children." }
+   ],
+   "idea": "Iron tablets should be kept away from children because an overdose can kill a young child."
+  },
+  {
+   "id": "ida-pregnancy-cause",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Causes",
+   "stem": "A student compares causes described as very common with another common cause of iron deficiency anaemia.",
+   "task": "Which causes does the statement call very common?",
+   "options": [
+    { "t": "Heavy periods and pregnancy", "role": "key", "rows": [13] },
+    { "t": "Gastrointestinal bleeding", "role": "elsewhere", "rows": [14], "why": "The row calls gastrointestinal bleeding another common cause; heavy periods and pregnancy are described as very common." },
+    { "t": "NSAID use and gastric ulcers", "role": "elsewhere", "rows": [14], "why": "The row lists these among causes of gastrointestinal bleeding; it calls heavy periods and pregnancy very common causes." }
+   ],
+   "idea": "Heavy periods and pregnancy are very common causes; in pregnancy, anaemia most often results from insufficient dietary iron."
+  },
+  {
+   "id": "ida-ferritin-inflammation",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Reading iron markers",
+   "stem": "A patient with inflammation has a ferritin result that is not low, despite suspected iron deficiency.",
+   "task": "Which interpretation matches the statement?",
+   "options": [
+    { "t": "Inflammation or infection can make ferritin misleadingly normal or high", "role": "key", "rows": [16] },
+    { "t": "Inflammation or infection does not affect the ferritin result", "role": "elsewhere", "rows": [16], "why": "The row says inflammation or infection typically produces misleadingly normal or high ferritin." },
+    { "t": "Inflammation or infection makes ferritin misleadingly low", "role": "elsewhere", "rows": [16], "why": "The row says inflammation or infection typically produces misleadingly normal or high ferritin." }
+   ],
+   "idea": "Ferritin is usually the reference test for iron stores, but inflammation or infection typically produces misleadingly normal or high levels."
+  },
+  {
+   "id": "ida-transferrin-saturation",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Reading iron markers",
+   "stem": "A clinician considers markers when inflammation is heightened.",
+   "task": "Which marker did the chronic-disease review find less affected by inflammation?",
+   "options": [
+    { "t": "Transferrin saturation", "role": "key", "rows": [17] },
+    { "t": "Ferritin", "role": "elsewhere", "rows": [16, 17], "why": "The review found transferrin saturation less affected; ferritin may be misleadingly normal or high with inflammation or infection." },
+    { "t": "Soluble transferrin receptor", "role": "elsewhere", "rows": [17, 20], "why": "The row about the review identifies transferrin saturation as less affected by inflammation." }
+   ],
+   "idea": "Studies in the chronic-disease review found transferrin saturation less affected by inflammation; it may be more accurate and reliable than ferritin, particularly with heightened inflammation."
+  },
+  {
+   "id": "ida-ferritin-chronic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Reading iron markers",
+   "stem": "A patient has anaemia of chronic disease, and a student considers ferritin.",
+   "task": "What does the statement say ferritin may be in this condition?",
+   "options": [
+    { "t": "Normal or high", "role": "key", "rows": [20] },
+    { "t": "Low in every case", "role": "elsewhere", "rows": [20], "why": "The row says ferritin is normal or high in anaemia of chronic disease." },
+    { "t": "Absent from the blood count", "role": "elsewhere", "rows": [20], "why": "The row describes ferritin as normal or high in anaemia of chronic disease, not absent from a blood count." }
+   ],
+   "idea": "Ferritin reflects reduced iron stores in iron deficiency but is normal or high in anaemia of chronic disease."
+  },
+  {
+   "id": "ida-unclear-cause",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Initial tests",
+   "stem": "A GP cannot identify the reason for a patient's iron deficiency anaemia.",
+   "task": "What may the GP arrange?",
+   "options": [
+    { "t": "The GP may arrange other cause-related tests or specialist checks", "role": "key", "rows": [6] },
+    { "t": "The GP does not need further checks when the cause is unclear", "role": "elsewhere", "rows": [6], "why": "The row says that if the reason is unclear, the GP may arrange other tests or refer to a specialist." },
+    { "t": "The GP may arrange only a blood count when the cause is unclear", "role": "elsewhere", "rows": [5, 6], "why": "The row says other tests or referral may be arranged if the cause is unclear." }
+   ],
+   "idea": "If the cause is unclear, a GP may arrange other tests for the cause or refer to a specialist for further checks."
+  },
+  {
+   "id": "ida-gastrointestinal-bleeding",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Causes",
+   "stem": "A student reviews another common cause of iron deficiency anaemia.",
+   "task": "Which type of bleeding is named?",
+   "options": [
+    { "t": "Gastrointestinal bleeding", "role": "key", "rows": [14] },
+    { "t": "Bleeding only from heavy periods", "role": "elsewhere", "rows": [13, 14], "why": "The row identifies gastrointestinal bleeding as another common cause, in addition to the separate row on heavy periods." },
+    { "t": "Bleeding only during pregnancy", "role": "elsewhere", "rows": [13, 14], "why": "The statement names gastrointestinal bleeding as another common cause; pregnancy is described separately as a very common cause." }
+   ],
+   "idea": "Gastrointestinal bleeding is another common cause of iron deficiency anaemia."
+  }
+ ]
+}

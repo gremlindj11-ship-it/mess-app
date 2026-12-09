@@ -1,0 +1,147 @@
+{
+ "topic": "Epilepsy",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "questions": [
+  {
+   "id": "epilepsy-diagnosis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Review after a seizure",
+   "stem": "A person has had one seizure. The specialist is assessing whether this means epilepsy.",
+   "task": "Which statement about diagnosis matches the rows?",
+   "options": [
+    { "t": "Epilepsy is usually diagnosed after more than one seizure or when tests show a risk of further seizures", "role": "key", "rows": [11] },
+    { "t": "Every seizure is diagnosed as epilepsy", "role": "elsewhere", "rows": [11], "why": "A seizure can have causes other than epilepsy, and the row says epilepsy is usually diagnosed after more than one seizure or when tests show risk." },
+    { "t": "Epilepsy is diagnosed only after more than one seizure, with test results not part of diagnosis", "role": "elsewhere", "rows": [11], "why": "The row also says tests showing a risk of further seizures can lead to diagnosis." }
+   ],
+   "idea": "A seizure can have causes other than epilepsy. Diagnosis is usually after more than one seizure or when tests show a risk of further seizures."
+  },
+  {
+   "id": "epilepsy-review-history",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Review after a seizure",
+   "stem": "A specialist reviews a person after a seizure and asks them to describe the event.",
+   "task": "Which time period does the doctor ask about?",
+   "options": [
+    { "t": "What happened before, during and after the seizure", "role": "key", "rows": [9] },
+    { "t": "What happened only while the seizure was happening", "role": "elsewhere", "rows": [9], "why": "The row says the doctor asks what happened before, during and after." },
+    { "t": "What happened only before and after the seizure", "role": "elsewhere", "rows": [9], "why": "The row includes what happened during the seizure as well as before and after." }
+   ],
+   "idea": "The specialist asks what happened before, during and after; an eyewitness can help."
+  },
+  {
+   "id": "epilepsy-eeg",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Review after a seizure",
+   "stem": "A person is having tests after a seizure. One test is intended to assess electrical activity in the brain.",
+   "task": "Which test is this?",
+   "options": [
+    { "t": "EEG", "role": "key", "rows": [10] },
+    { "t": "ECG", "role": "elsewhere", "rows": [10], "why": "The row says an ECG may be among the investigations; EEG is the test for brain electrical activity." },
+    { "t": "Blood test", "role": "elsewhere", "rows": [10], "why": "Blood tests may be included, but the row identifies EEG as the test for brain electrical activity." }
+   ],
+   "idea": "EEG assesses brain electrical activity; the investigation may also include ECG, imaging, blood tests or genetic testing."
+  },
+  {
+   "id": "epilepsy-seizure-duration",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What epilepsy means",
+   "stem": "A person asks how a typical seizure may end.",
+   "task": "Which description matches the row?",
+   "options": [
+    { "t": "It typically stops by itself after seconds or minutes", "role": "key", "rows": [4] },
+    { "t": "It typically stops only after hospital treatment", "role": "elsewhere", "rows": [4, 7], "why": "The row says a seizure typically stops by itself; a person with epilepsy does not always need hospital care." },
+    { "t": "It typically continues without stopping for several days", "role": "elsewhere", "rows": [4], "why": "The row says a seizure typically stops by itself after seconds or minutes." }
+   ],
+   "idea": "A seizure typically stops by itself after seconds or minutes, although a person may or may not be aware of or remember it."
+  },
+  {
+   "id": "epilepsy-absence",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What epilepsy means",
+   "stem": "A student is matching a seizure description to one of the major types.",
+   "task": "Which type involves a brief loss of awareness?",
+   "options": [
+    { "t": "Absence seizure", "role": "key", "rows": [12] },
+    { "t": "Myoclonic seizure", "role": "elsewhere", "rows": [12], "why": "The row describes myoclonic seizures as brief jerks; brief loss of awareness describes absence seizures." },
+    { "t": "Tonic seizure", "role": "elsewhere", "rows": [12], "why": "The row describes tonic seizures as sudden stiffness, possibly followed by a fall and quick recovery." }
+   ],
+   "idea": "The row describes absence seizures as brief loss of awareness."
+  },
+  {
+   "id": "epilepsy-main-treatment",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A person with epilepsy asks what treatment is mainly used to prevent seizures.",
+   "task": "Which treatment matches the statement?",
+   "options": [
+    { "t": "Anti-seizure medicines", "role": "key", "rows": [13] },
+    { "t": "Brain surgery", "role": "elsewhere", "rows": [16], "why": "The row says brain surgery is rarely needed; anti-seizure medicines are the main treatment." },
+    { "t": "A specialist ketogenic diet", "role": "elsewhere", "rows": [16], "why": "The row says a specialist ketogenic diet is rarely needed; anti-seizure medicines are the main treatment." }
+   ],
+   "idea": "Anti-seizure medicines are the main treatment to prevent seizures; the recommendation depends on individual factors."
+  },
+  {
+   "id": "epilepsy-pregnancy-plan",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Pregnancy planning",
+   "stem": "A person taking epilepsy medicine is planning pregnancy and asks whether to stop the medicine.",
+   "task": "What does the row advise?",
+   "options": [
+    { "t": "Continue the medicine and contact the specialist team straight away for a treatment review", "role": "key", "rows": [19] },
+    { "t": "Stop the medicine before contacting the specialist team", "role": "elsewhere", "rows": [19], "why": "The row says to continue taking the medicine and contact the specialist team straight away." },
+    { "t": "Continue the medicine but wait until after pregnancy to contact the team", "role": "elsewhere", "rows": [19], "why": "The row says to contact the specialist team straight away for a treatment review." }
+   ],
+   "idea": "When planning pregnancy or pregnant, a person taking epilepsy medicine should continue it and contact the specialist team straight away."
+  },
+  {
+   "id": "epilepsy-driving",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Driving after a seizure",
+   "stem": "A person has just had a seizure and asks whether they can drive again when they feel recovered.",
+   "task": "What does the statement require after any seizure?",
+   "options": [
+    { "t": "Stop driving and tell the DVLA; resumption depends on seizure type and recency", "role": "key", "rows": [17] },
+    { "t": "Stop driving and tell the DVLA; resumption depends only on feeling recovered", "role": "elsewhere", "rows": [17], "why": "The row says resuming depends on seizure type and how recently it occurred, not only on feeling recovered." },
+    { "t": "Stop driving but do not tell the DVLA; resumption depends on seizure type and recency", "role": "elsewhere", "rows": [17], "why": "The row says anyone who has had any seizure must stop driving and tell the DVLA." }
+   ],
+   "idea": "Anyone who has had any seizure must stop driving and tell the DVLA; resuming depends on seizure type and timing."
+  },
+  {
+   "id": "epilepsy-valproate-risk",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Pregnancy planning",
+   "stem": "A person asks about birth-defect risk when valproate is used in pregnancy.",
+   "task": "Which estimate is given in the row?",
+   "options": [
+    { "t": "Around one in nine babies (11%) will have a birth defect", "role": "key", "rows": [25] },
+    { "t": "Around three or four in ten babies will have a birth defect", "role": "elsewhere", "rows": [25], "why": "The row gives around one in nine (11%) for birth defects; three or four in ten refers to early developmental problems." },
+    { "t": "Around one in nine children will have early developmental problems", "role": "elsewhere", "rows": [25], "why": "The row gives around one in nine (11%) for birth defects; around three or four in ten applies to early developmental problems." }
+   ],
+   "idea": "The row estimates around one in nine babies (11%) will have a birth defect when valproate is used in pregnancy."
+  },
+  {
+   "id": "epilepsy-status",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Urgent concerns",
+   "stem": "A person has a prolonged seizure, or several seizures occur without recovery between them.",
+   "task": "What term does the statement use for this rare situation?",
+   "options": [
+    { "t": "Status epilepticus, requiring urgent treatment to prevent brain damage", "role": "key", "rows": [18] },
+    { "t": "A usual seizure that needs no urgent treatment", "role": "elsewhere", "rows": [18], "why": "The row says this rare situation requires urgent treatment to prevent brain damage." },
+    { "t": "A seizure type that is managed only by changing driving plans", "role": "elsewhere", "rows": [17, 18], "why": "Driving rules are addressed separately; the row says status epilepticus requires urgent treatment." }
+   ],
+   "idea": "A prolonged seizure or several seizures without recovery can rarely be status epilepticus and requires urgent treatment."
+  }
+ ]
+}

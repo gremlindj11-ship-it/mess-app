@@ -1,0 +1,147 @@
+{
+ "topic": "Meningitis",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "questions": [
+  {
+   "id": "meningitis-definition",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What meningitis is",
+   "stem": "A student reviews what meningitis affects.",
+   "task": "Which structure is infected?",
+   "options": [
+    { "t": "The protective layers covering the brain and spinal cord", "role": "key", "rows": [2] },
+    { "t": "Brain tissue itself, rather than the protective layers", "role": "elsewhere", "rows": [2], "why": "The row defines meningitis as infection of the layers protecting the brain and spinal cord." },
+    { "t": "Spinal cord tissue itself, not the layers around it", "role": "elsewhere", "rows": [2], "why": "The row defines meningitis as infection of the layers protecting the brain and spinal cord." }
+   ],
+   "idea": "Meningitis is infection of the layers protecting the brain and spinal cord."
+  },
+  {
+   "id": "meningitis-rash",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Early signs and look-alikes",
+   "stem": "A student reviews common early meningitis signs.",
+   "task": "Which statement about a rash or spots matches the row?",
+   "options": [
+    { "t": "A rash or spots can be absent", "role": "key", "rows": [5] },
+    { "t": "A rash or spots must be present before meningitis is possible", "role": "elsewhere", "rows": [5], "why": "The row says a rash or spots can be absent." },
+    { "t": "A rash or spots are the only early signs described", "role": "elsewhere", "rows": [5], "why": "The row says early symptoms may resemble influenza, a stomach bug or a hangover, and a rash or spots can be absent." }
+   ],
+   "idea": "Early meningitis symptoms may resemble other illnesses, and a rash or spots can be absent."
+  },
+  {
+   "id": "meningitis-infant-age",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Early signs and look-alikes",
+   "stem": "A clinician reviews a statement about additional meningitis signs.",
+   "task": "Which age group does that statement describe?",
+   "options": [
+    { "t": "Babies and children under five", "role": "key", "rows": [4] },
+    { "t": "Teenagers and young adults", "role": "elsewhere", "rows": [4, 10], "why": "The additional signs in row 4 are described for babies and children under five; teenagers and young adults are listed separately as groups in whom meningitis is more common." },
+    { "t": "Older people", "role": "elsewhere", "rows": [4, 10], "why": "The additional signs in row 4 are described for babies and children under five; older people are listed separately as a group in whom meningitis is more common." }
+   ],
+   "idea": "The additional signs in row 4 are described for babies and children under five."
+  },
+  {
+   "id": "meningitis-suspected-action",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When meningitis is suspected",
+   "stem": "A parent suspects their child has meningitis and asks what to do.",
+   "task": "What does the statement advise?",
+   "options": [
+    { "t": "Get immediate medical help", "role": "key", "rows": [6] },
+    { "t": "Wait for a rash or spots to appear", "role": "elsewhere", "rows": [5, 6], "why": "The rows say a rash can be absent and suspected meningitis requires immediate medical help." },
+    { "t": "Wait until every listed symptom is present", "role": "elsewhere", "rows": [6], "why": "The row says not all listed symptoms need be present and advises immediate help if meningitis is suspected." }
+   ],
+   "idea": "Suspected meningitis in an adult or child requires immediate medical help; not all listed symptoms need to be present."
+  },
+  {
+   "id": "meningitis-bacterial-outcome",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Outcomes",
+   "stem": "A student compares bacterial and viral meningitis outcomes.",
+   "task": "Which statement describes bacterial meningitis?",
+   "options": [
+    { "t": "It is rarer and more serious than viral meningitis and can be fatal", "role": "key", "rows": [13] },
+    { "t": "It is more common and less serious than viral meningitis", "role": "elsewhere", "rows": [13], "why": "The row says bacterial meningitis is rarer and more serious than viral meningitis." },
+    { "t": "Most people recover fully without long-term problems", "role": "elsewhere", "rows": [13], "why": "The row describes this recovery as typical of viral meningitis, while bacterial meningitis is rarer and more serious." }
+   ],
+   "idea": "Bacterial meningitis is rarer and more serious than viral meningitis and can be fatal."
+  },
+  {
+   "id": "meningitis-spread",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it spreads",
+   "stem": "A student reviews how the listed agents move between people.",
+   "task": "Which route does the statement describe?",
+   "options": [
+    { "t": "Close contact with someone carrying the organisms", "role": "key", "rows": [9] },
+    { "t": "Contact only with a person who has symptoms", "role": "elsewhere", "rows": [9], "why": "The row says spread is usually from people carrying the organisms without illness." },
+    { "t": "Contact without any close contact with a carrier", "role": "elsewhere", "rows": [9], "why": "The row says organisms can spread through close contact with someone who carries them." }
+   ],
+   "idea": "Viruses or bacteria can spread through close contact with someone carrying them, often without illness."
+  },
+  {
+   "id": "meningitis-carriers",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it spreads",
+   "stem": "A person who carries an organism linked to meningitis has no illness.",
+   "task": "What does the statement say about this type of carrier?",
+   "options": [
+    { "t": "People carrying the organisms without illness usually spread them", "role": "key", "rows": [9] },
+    { "t": "Only carriers with symptoms usually spread the organisms", "role": "elsewhere", "rows": [9], "why": "The row says spread is usually from people carrying the organisms without illness." },
+    { "t": "People without illness cannot carry organisms linked to meningitis", "role": "elsewhere", "rows": [9], "why": "The row describes people carrying the organisms without illness." }
+   ],
+   "idea": "Spread is usually from people carrying the organisms without illness."
+  },
+  {
+   "id": "meningitis-common-groups",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who is more often affected",
+   "stem": "A student asks whether meningitis affects only one age group.",
+   "task": "Which statement matches the source?",
+   "options": [
+    { "t": "Anyone can be affected; it is more common in age groups and with impaired immunity", "role": "key", "rows": [10] },
+    { "t": "Only babies, young children, teenagers and young adults can be affected", "role": "elsewhere", "rows": [10], "why": "The row says meningitis can affect anyone and also lists older people and those with impaired immunity." },
+    { "t": "Only people with impaired immunity can be affected; other groups are excluded", "role": "elsewhere", "rows": [10], "why": "The row says meningitis can affect anyone, although it is more common in several groups." }
+   ],
+   "idea": "Meningitis can affect anyone and is more common in several age groups and people with impaired immunity."
+  },
+  {
+   "id": "meningitis-vaccination",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Vaccination and outcomes",
+   "stem": "A family asks how the statement characterizes vaccination against meningitis.",
+   "task": "Which description matches?",
+   "options": [
+    { "t": "Among the safest and most effective ways to protect against meningitis", "role": "key", "rows": [11] },
+    { "t": "Not an effective way to protect against meningitis", "role": "elsewhere", "rows": [11], "why": "The row says vaccination is among the safest and most effective ways to protect against meningitis." },
+    { "t": "Only a treatment after meningitis has developed, not a way to protect", "role": "elsewhere", "rows": [11], "why": "The row describes vaccination as a way to protect against meningitis." }
+   ],
+   "idea": "Vaccination is among the safest and most effective ways to protect against meningitis."
+  },
+  {
+   "id": "meningitis-viral-outcome",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Vaccination and outcomes",
+   "stem": "A patient has viral meningitis.",
+   "task": "Which recovery statement matches the row?",
+   "options": [
+    { "t": "Most people recover fully and generally have no long-term problems", "role": "key", "rows": [13] },
+    { "t": "Most people have lasting loss of hearing or sight", "role": "elsewhere", "rows": [13], "why": "The row says most people with viral meningitis recover fully and generally have no long-term problems." },
+    { "t": "Viral meningitis is rarer and more serious than bacterial meningitis", "role": "elsewhere", "rows": [13], "why": "The row says bacterial meningitis is rarer and more serious; most people with viral meningitis recover fully." }
+   ],
+   "idea": "Most people with viral meningitis recover fully and generally have no long-term problems."
+  }
+ ]
+}

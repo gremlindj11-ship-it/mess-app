@@ -1,5 +1,7 @@
 Writer: GPT (through Codex), 2026-12-07
 
+2026-12-09: GPT (Copilot) wrote the story plan, story, questions and cards from the statement rows; GPT cannot check its own outputs.
+
 # Anaphylaxis: extraction record
 
 GPT wrote these statements and therefore cannot check them. They await independent review by Gemini and Qwen.

@@ -1,0 +1,79 @@
+{
+ "topic": "Iron deficiency anaemia",
+ "shape": "presentation",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "from": "the open-source statements in statements.csv",
+ "covers": "It covers what iron deficiency anaemia results from, symptoms, initial tests, some causes, tablet side effects and safety, and iron-marker interpretation.",
+ "not_covered": "Intravenous iron and escalation, distinguishing thalassaemia trait, and the mechanism by which iron depletion causes anaemia remain uncovered.",
+ "idea": "Iron deficiency anaemia results from too little iron, often due to blood loss or pregnancy. The statements describe symptoms, tests and some treatment and monitoring.",
+ "idea_rows": [2, 13],
+ "steps": [
+  {
+   "h": "What iron deficiency anaemia is",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 }
+   ]
+  },
+  {
+   "h": "How it may show",
+   "section": "Presentation",
+   "bridge": "The condition can affect how a person feels and appears.",
+   "pts": [
+    { "row": 3 },
+    { "row": 4, "short": "Less common findings, generally unrelated to pregnancy, include tinnitus, altered taste and itching; further examples are in the full row." }
+   ]
+  },
+  {
+   "h": "Initial tests",
+   "section": "Investigations",
+   "bridge": "Symptoms lead to assessment, starting with a blood count.",
+   "pts": [
+    { "row": 5 },
+    { "row": 6, "short": "If anaemia's cause is unclear, a GP may arrange other tests such as a faecal immunochemical test, or refer to a specialist." }
+   ]
+  },
+  {
+   "h": "Causes",
+   "section": "Pathophysiology",
+   "bridge": "The tests are considered alongside possible causes.",
+   "pts": [
+    { "row": 13, "short": "Heavy periods and pregnancy are very common causes; medicine can treat heavy periods. Pregnancy anaemia most often results from insufficient dietary iron." }
+   ]
+  },
+  {
+   "h": "Tablet safety and side effects",
+   "section": "Management",
+   "bridge": "When iron tablets are used, the statements describe possible effects and a safety precaution.",
+   "pts": [
+    { "row": 8, "short": "Some people have side effects on iron tablets; taking them with or soon after food can reduce the chance, and the NHS advises continuing even if effects occur." },
+    { "row": 10 }
+   ]
+  },
+  {
+   "h": "Reading iron markers",
+   "section": "Investigations",
+   "bridge": "Test interpretation also depends on what each marker reflects.",
+   "pts": [
+    { "row": 16 },
+    { "row": 17, "short": "In chronic disease, transferrin saturation is less affected by inflammation; it may be more accurate and reliable than ferritin when inflammation is heightened." },
+    { "row": 20, "short": "Soluble transferrin receptor rises in iron deficiency; ferritin reflects reduced stores then but is normal or high in chronic-disease anaemia." }
+   ]
+  }
+ ],
+ "remember": [
+  "Iron deficiency anaemia results from too little iron.",
+  "A full blood count checks the number of red blood cells and other blood cells and needs no preparation.",
+  "Ferritin is usually the reference test for iron stores, but inflammation or infection typically produces misleadingly normal or high levels."
+ ],
+ "remember_rows": [[2], [5], [16]],
+ "moves": [
+  { "move": "spaced cards", "step": 6 }
+ ],
+ "gaps": [
+  { "t": "Intravenous iron and escalation are not covered." },
+  { "t": "Distinguishing thalassaemia trait is not covered." },
+  { "t": "The mechanism by which iron depletion causes anaemia is not covered." }
+ ]
+}

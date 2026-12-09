@@ -1,0 +1,147 @@
+{
+ "topic": "Anaphylaxis",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "questions": [
+  {
+   "id": "anaphylaxis-description",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What anaphylaxis is",
+   "stem": "A student reviews the agreed description of anaphylaxis.",
+   "task": "Which statement matches the row?",
+   "options": [
+    { "t": "It is a rapid, life-threatening allergic reaction", "role": "key", "rows": [2] },
+    { "t": "It is a slow allergic reaction that is not life-threatening", "role": "elsewhere", "rows": [2], "why": "The row describes anaphylaxis as rapid and life-threatening." },
+    { "t": "It is a rapid reaction that is not allergic", "role": "elsewhere", "rows": [2], "why": "The row describes anaphylaxis as an allergic reaction." }
+   ],
+   "idea": "Anaphylaxis is a rapid, life-threatening allergic reaction."
+  },
+  {
+   "id": "anaphylaxis-emergency-call",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "If anaphylaxis is suspected",
+   "stem": "A person suspects anaphylaxis in themselves or someone else.",
+   "task": "What immediate action is stated?",
+   "options": [
+    { "t": "Call 999 immediately", "role": "key", "rows": [2] },
+    { "t": "Wait for allergy-specialist advice after discharge", "role": "elsewhere", "rows": [2, 7], "why": "The row says to call 999 if anaphylaxis is suspected; specialist referral may follow hospital discharge." },
+    { "t": "Wait for an auto-injector demonstration at prescription", "role": "elsewhere", "rows": [2, 7], "why": "The row says to call 999 if anaphylaxis is suspected; a device demonstration is part of the later prescription process." }
+   ],
+   "idea": "Call 999 if anaphylaxis is suspected."
+  },
+  {
+   "id": "anaphylaxis-listed-causes",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What anaphylaxis is",
+   "stem": "A student checks which causes are named in the agreed statement.",
+   "task": "Which group includes all three listed causes?",
+   "options": [
+    { "t": "Food, medicines and insect stings", "role": "key", "rows": [2] },
+    { "t": "Food and medicines, without insect stings", "role": "elsewhere", "rows": [2], "why": "The row names food, medicines and insect stings as causes." },
+    { "t": "Medicines and insect stings, without food", "role": "elsewhere", "rows": [2], "why": "The row names food as well as medicines and insect stings as causes." }
+   ],
+   "idea": "The row names food, medicines or insect stings as causes of anaphylaxis."
+  },
+  {
+   "id": "anaphylaxis-discharge-number",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Before hospital discharge",
+   "stem": "A patient is preparing to leave hospital after anaphylaxis.",
+   "task": "What does the statement say patients should receive before discharge?",
+   "options": [
+    { "t": "Two adrenaline auto-injectors or a prescription for them", "role": "key", "rows": [7] },
+    { "t": "One adrenaline auto-injector only", "role": "elsewhere", "rows": [7], "why": "The row says patients should receive two auto-injectors or a prescription for them." },
+    { "t": "An allergy-specialist referral instead of auto-injectors or a prescription", "role": "elsewhere", "rows": [7], "why": "The row says patients should receive two auto-injectors or a prescription; referral may follow as well." }
+   ],
+   "idea": "Before hospital discharge after anaphylaxis, patients should receive two adrenaline auto-injectors or a prescription for them."
+  },
+  {
+   "id": "anaphylaxis-when-receive",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Before hospital discharge",
+   "stem": "A patient has been treated for anaphylaxis and is preparing to leave.",
+   "task": "When should they receive two auto-injectors or a prescription?",
+   "options": [
+    { "t": "Before discharge", "role": "key", "rows": [7] },
+    { "t": "Only at a later allergy-specialist visit", "role": "elsewhere", "rows": [7], "why": "The row says patients should receive two auto-injectors or a prescription before hospital discharge; specialist referral may follow." },
+    { "t": "Only after a later reaction", "role": "elsewhere", "rows": [7], "why": "The row says the devices or prescription are provided before discharge to keep in case of a later reaction." }
+   ],
+   "idea": "Patients should receive the auto-injectors or prescription before hospital discharge."
+  },
+  {
+   "id": "anaphylaxis-kept-for",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Before hospital discharge",
+   "stem": "A patient keeps adrenaline auto-injectors after an anaphylaxis admission.",
+   "task": "What does the row say they are kept in case of?",
+   "options": [
+    { "t": "A later reaction", "role": "key", "rows": [7] },
+    { "t": "A demonstration at the next prescription", "role": "elsewhere", "rows": [7], "why": "The row says the devices are kept in case of a later reaction; demonstrations occur at each prescription." },
+    { "t": "An allergy test before discharge", "role": "elsewhere", "rows": [7], "why": "The row says the devices are kept for a later reaction; specialist tests and advice may follow referral." }
+   ],
+   "idea": "The auto-injectors are kept in case of a later reaction."
+  },
+  {
+   "id": "anaphylaxis-device-action",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Learning to use an auto-injector",
+   "stem": "A patient asks what an adrenaline auto-injector device allows them to do.",
+   "task": "Which action does the statement identify?",
+   "options": [
+    { "t": "Self-injection", "role": "key", "rows": [7] },
+    { "t": "Book an allergy-specialist referral", "role": "elsewhere", "rows": [7], "why": "The row says the device allows self-injection; referral is a separate possible follow-up." },
+    { "t": "Measure the cause of the reaction", "role": "elsewhere", "rows": [7], "why": "The row says the device allows self-injection; specialist tests may follow a referral." }
+   ],
+   "idea": "The auto-injector device allows self-injection."
+  },
+  {
+   "id": "anaphylaxis-demonstration",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Learning to use an auto-injector",
+   "stem": "A patient receives a prescription for an adrenaline auto-injector after anaphylaxis.",
+   "task": "What demonstration does the statement say is given?",
+   "options": [
+    { "t": "A demonstration at each prescription", "role": "key", "rows": [7] },
+    { "t": "A demonstration only before the first prescription", "role": "elsewhere", "rows": [7], "why": "The row says people receive a demonstration at each prescription." },
+    { "t": "A demonstration only after a later reaction", "role": "elsewhere", "rows": [7], "why": "The row says people receive a demonstration at each prescription, before any later reaction." }
+   ],
+   "idea": "People are told when and how to use the device, including a demonstration at each prescription."
+  },
+  {
+   "id": "anaphylaxis-follow-up",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Possible specialist follow-up",
+   "stem": "A patient has been discharged after anaphylaxis and may receive a specialist referral.",
+   "task": "Which specialist may they be referred to, and for what?",
+   "options": [
+    { "t": "An allergy specialist for tests and advice", "role": "key", "rows": [7] },
+    { "t": "A heart specialist for auto-injector demonstrations", "role": "elsewhere", "rows": [7], "why": "The row says referral may be to an allergy specialist for tests and advice; the auto-injector demonstration is part of each prescription." },
+    { "t": "A lung specialist to provide two auto-injectors", "role": "elsewhere", "rows": [7], "why": "The row says patients receive the auto-injectors or prescription before discharge and may be referred to an allergy specialist for tests and advice." }
+   ],
+   "idea": "Referral to an allergy specialist for tests and advice may follow hospital discharge."
+  },
+  {
+   "id": "anaphylaxis-instructions",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Learning to use an auto-injector",
+   "stem": "A person with an adrenaline auto-injector asks what they are taught about using it.",
+   "task": "Which information does the row say they are given?",
+   "options": [
+    { "t": "When and how to use the device", "role": "key", "rows": [7] },
+    { "t": "Only where the device is stored", "role": "elsewhere", "rows": [7], "why": "The row says people are told when and how to use the device." },
+    { "t": "Only that they have the device", "role": "elsewhere", "rows": [7], "why": "The row says people are told when and how to use the device, including a demonstration at each prescription." }
+   ],
+   "idea": "People are told when and how to use their device."
+  }
+ ]
+}

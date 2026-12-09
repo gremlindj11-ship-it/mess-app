@@ -1,0 +1,147 @@
+{
+ "topic": "Urinary tract infection",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "questions": [
+  {
+   "id": "uti-cystitis-site",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What a urinary tract infection is",
+   "stem": "A clinician explains that a patient has cystitis.",
+   "task": "Which urinary site does cystitis affect?",
+   "options": [
+    { "t": "The bladder", "role": "key", "rows": [2] },
+    { "t": "The urethra", "role": "elsewhere", "rows": [2], "why": "The row names infection of the urethra as urethritis; cystitis is bladder infection." },
+    { "t": "The kidneys", "role": "elsewhere", "rows": [2], "why": "The row lists kidney infection separately from cystitis, which is bladder infection." }
+   ],
+   "idea": "The statement identifies cystitis as bladder infection, urethritis as urethral infection, and kidney infection as another site."
+  },
+  {
+   "id": "uti-urethritis-site",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What a urinary tract infection is",
+   "stem": "A patient asks which part of the urinary tract is affected by urethritis.",
+   "task": "Which site does the term identify?",
+   "options": [
+    { "t": "The urethra", "role": "key", "rows": [2] },
+    { "t": "The bladder", "role": "elsewhere", "rows": [2], "why": "The row identifies bladder infection as cystitis, not urethritis." },
+    { "t": "The kidneys", "role": "elsewhere", "rows": [2], "why": "The row lists kidney infection separately; urethritis is infection of the urethra." }
+   ],
+   "idea": "Urethritis is infection of the urethra."
+  },
+  {
+   "id": "uti-dark-urine",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it may show",
+   "stem": "A person with possible UTI notices dark, strong-smelling urine, with no other symptom.",
+   "task": "What may this sole symptom reflect?",
+   "options": [
+    { "t": "Inadequate water intake", "role": "key", "rows": [4] },
+    { "t": "A kidney infection that can lead to sepsis", "role": "elsewhere", "rows": [4, 8], "why": "The row says dark or smelly urine alone may reflect inadequate water intake; it does not identify kidney infection from this sole symptom." },
+    { "t": "A urinary infection site called cystitis", "role": "elsewhere", "rows": [2, 4], "why": "Cystitis names bladder infection; the row says dark or smelly urine alone may reflect inadequate water intake." }
+   ],
+   "idea": "Dark or smelly urine alone may reflect inadequate water intake."
+  },
+  {
+   "id": "uti-cause-entry",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What a urinary tract infection is",
+   "stem": "A student asks how urinary tract infections usually begin.",
+   "task": "Which route does the statement describe?",
+   "options": [
+    { "t": "Bacteria from faeces enter through the urethra", "role": "key", "rows": [14] },
+    { "t": "A biofilm allows an established infection to persist", "role": "elsewhere", "rows": [20], "why": "The biofilm row describes persistence, recurrence and relapse; row 14 describes how infection usually begins." },
+    { "t": "Uropathogenic E. coli is the leading cause", "role": "elsewhere", "rows": [18], "why": "That row names a leading pathogen; row 14 describes the usual route into the urinary tract." }
+   ],
+   "idea": "UTIs usually begin when bacteria from faeces enter through the urethra."
+  },
+  {
+   "id": "uti-urgent-confusion",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it may be serious",
+   "stem": "An adult with suspected UTI becomes confused and has difficulty speaking.",
+   "task": "What immediate action does the statement advise?",
+   "options": [
+    { "t": "Call 999 or attend A&E immediately; do not drive yourself", "role": "key", "rows": [9] },
+    { "t": "Arrange a urine test at a routine GP appointment", "role": "elsewhere", "rows": [9, 10], "why": "The row advises 999 or immediate A&E for confusion, drowsiness or difficulty speaking with suspected UTI." },
+    { "t": "Rest and drink enough to pass pale urine regularly", "role": "elsewhere", "rows": [9, 13], "why": "That is symptom-relief advice; the row advises immediate help for confusion and difficulty speaking." }
+   ],
+   "idea": "With suspected UTI and confusion, drowsiness or difficulty speaking, an adult or child needs a 999 call or immediate A&E attendance."
+  },
+  {
+   "id": "uti-child-presentation",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it may show",
+   "stem": "A baby has a urinary tract infection, and the family asks what may be seen in babies and young children.",
+   "task": "Which presentation is listed?",
+   "options": [
+    { "t": "Poor feeding, eating or drinking", "role": "key", "rows": [5] },
+    { "t": "Agitation or delirium in older frail people with memory difficulties", "role": "elsewhere", "rows": [6], "why": "That row describes older frail people with memory, learning or concentration difficulties; the child row lists feeding changes among babies and young children." },
+    { "t": "Worse urinary incontinence in a person with a catheter", "role": "elsewhere", "rows": [6], "why": "That row describes older frail people and people with a urinary catheter; the child row lists feeding changes among babies and young children." }
+   ],
+   "idea": "Babies and young children with UTI may have poor feeding, eating or drinking."
+  },
+  {
+   "id": "uti-kidney-infection",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it may be serious",
+   "stem": "A person with urinary symptoms develops signs that may indicate a serious complication.",
+   "task": "Why can this situation be serious without treatment?",
+   "options": [
+    { "t": "Kidney infection can lead to sepsis", "role": "key", "rows": [8] },
+    { "t": "It means dark urine alone reflects inadequate water intake", "role": "elsewhere", "rows": [4, 8], "why": "The statement says kidney infection can be serious without treatment because it can lead to sepsis." },
+    { "t": "It means every GP must request a urine test", "role": "elsewhere", "rows": [8, 10], "why": "The row says kidney infection can lead to sepsis; the test row says urine testing is not needed in every case." }
+   ],
+   "idea": "Some UTI symptoms may indicate kidney infection, which can be serious without treatment because it can lead to sepsis."
+  },
+  {
+   "id": "uti-self-care",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Self-care",
+   "stem": "A person asks which measures can relieve UTI symptoms.",
+   "task": "Which advice matches the statement?",
+   "options": [
+    { "t": "Rest and drink enough to pass pale urine regularly during the day", "role": "key", "rows": [13] },
+    { "t": "Use daily cranberry products as the general symptom-relief advice", "role": "elsewhere", "rows": [13, 17], "why": "The cranberry row concerns possible benefit for recurrent cystitis; row 13 describes symptom-relief measures." },
+    { "t": "Avoid drinking until the urine is clear", "role": "elsewhere", "rows": [13], "why": "The row advises drinking enough to pass pale urine regularly during the day." }
+   ],
+   "idea": "For symptom relief, people can rest, drink enough to pass pale urine regularly during the day and avoid potential bladder irritants."
+  },
+  {
+   "id": "uti-e-coli",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What a urinary tract infection is",
+   "stem": "A student reviews common causes of urinary tract infections.",
+   "task": "Which organism is the leading cause of uncomplicated and complicated UTIs?",
+   "options": [
+    { "t": "Uropathogenic Escherichia coli", "role": "key", "rows": [18] },
+    { "t": "Klebsiella pneumoniae", "role": "elsewhere", "rows": [18], "why": "The row lists Klebsiella among other pathogens, after uropathogenic E. coli as the leading cause." },
+    { "t": "Enterococcus faecalis", "role": "elsewhere", "rows": [18], "why": "The row lists Enterococcus among other pathogens, after uropathogenic E. coli as the leading cause." }
+   ],
+   "idea": "Uropathogenic E. coli is the leading cause of both uncomplicated and complicated UTIs."
+  },
+  {
+   "id": "uti-shorter-urethra",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it may show",
+   "stem": "A student asks why the statement says infection can reach the bladder or kidneys more easily in women.",
+   "task": "Which anatomical difference does the row give?",
+   "options": [
+    { "t": "Women generally have a shorter urethra than men", "role": "key", "rows": [15] },
+    { "t": "Women generally have a longer urethra than men", "role": "elsewhere", "rows": [15], "why": "The row says women generally have a shorter urethra than men." },
+    { "t": "The urethra carries urine into the body", "role": "elsewhere", "rows": [14, 15], "why": "The row says the urethra carries urine out of the body and women generally have a shorter one than men." }
+   ],
+   "idea": "Women generally have a shorter urethra than men, making it easier for bacteria to reach the bladder or kidneys and cause infection."
+  }
+ ]
+}
