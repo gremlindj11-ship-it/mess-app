@@ -2,10 +2,16 @@
   "name": "mess",
   "preview_urls": false,
   "compatibility_date": "2026-11-01",
+  // The contact form (worker/index.js): POST /api/contact emails the message. Every other request still goes to the files.
+  "main": "worker/index.js",
   "assets": {
     "directory": ".",
+    "binding": "ASSETS",
     "not_found_handling": "404-page"
   },
+  // Lets the Worker send email, only to verified destination addresses on this account (free on every plan).
+  // The address itself is CONTACT_TO, a Secret set in the Cloudflare dashboard so it isn't in the repo (a plain variable there is wiped by each deploy).
+  "send_email": [{ "name": "CONTACT" }],
   "previews": {},
   "build": {
     "command": "node tools/stamp-cache.mjs"

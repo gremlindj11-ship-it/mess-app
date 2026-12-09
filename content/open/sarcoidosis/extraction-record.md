@@ -23,3 +23,5 @@ Next source to find: a CC BY review of sarcoidosis on Europe PMC. `node tools/fi
 
 ## Also needed before a page exists
 - There is no "Sarcoidosis" row in `app/assets/topics.js`. That is an app change and is not part of this content-only pull request.
+
+- 7 Dec 2026 — GPT (Codex) wrote the story plan, story, questions and cards from the agreed rows, so GPT cannot check them.
