@@ -2,7 +2,7 @@
 // Loaded in this order by index.html: store.js, safety.js, intake.js, links.js, ai.js, flow.js, tools.js, intro.js, today.js, practice.js, stats.js, topics.js, story.js, curricula.js, route.js, diagrams.js, placement.js, profile.js, import.js, packs.js, apps.js, boot.js.
 // All files share one global scope (plain scripts, no build step).
 
-const APP_LIST = [['Gmail', 'Unread email, search and AI actions on Today'], ['Google Calendar', "Today's events on your day bar"], ['Google Drive', 'Find your slides and notes on topic pages'], ['PubMed', 'Recent reviews on topic pages'], ['Slack', "Your year's public channels on topic pages"]];
+const APP_LIST = [['Gmail', 'Unread email, search and AI actions on Home'], ['Google Calendar', "Today's events on your day bar"], ['Google Drive', 'Find your slides and notes on topic pages'], ['PubMed', 'Recent reviews on topic pages'], ['Slack', "Your year's public channels on topic pages"]];
 // Microsoft 365, Notion and Todoist were listed here but never tested end to end, so they're hidden until they are
 // (Fable's review: nothing shows unless it works).
 const CONNECT_URL = 'https://claude.ai/customize/connectors';
