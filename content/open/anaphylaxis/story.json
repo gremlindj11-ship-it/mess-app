@@ -1,0 +1,66 @@
+{
+ "topic": "Anaphylaxis",
+ "shape": "emergency",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "from": "the open-source statements in statements.csv",
+ "covers": "It covers the agreed description of anaphylaxis, the stated emergency call, and some preparation and follow-up before hospital discharge.",
+ "not_covered": "Symptoms, mild allergic reactions, recurrent symptoms, positioning, detailed emergency actions and hospital treatment are not covered by the rows used.",
+ "idea": "Anaphylaxis is a rapid, life-threatening allergic reaction, and the statement says to call 999 if it is suspected.",
+ "idea_rows": [2],
+ "steps": [
+  {
+   "h": "What anaphylaxis is",
+   "section": "Presentation",
+   "pts": [
+    { "row": 2, "short": "Anaphylaxis is a rapid, life-threatening allergic reaction that food, medicines or insect stings can cause." }
+   ]
+  },
+  {
+   "h": "If anaphylaxis is suspected",
+   "section": "Management",
+   "bridge": "The statement pairs the suspected emergency with an immediate action.",
+   "pts": [
+    { "row": 2, "short": "Call 999 if anaphylaxis is suspected." }
+   ]
+  },
+  {
+   "h": "Before hospital discharge",
+   "section": "Management",
+   "bridge": "The available statements also describe what patients should receive before leaving hospital.",
+   "pts": [
+    { "row": 7, "short": "Before hospital discharge after anaphylaxis, patients should receive two adrenaline auto-injectors or a prescription to keep for a later reaction." }
+   ]
+  },
+  {
+   "h": "Learning to use an auto-injector",
+   "section": "Management",
+   "bridge": "The discharge statement also describes how people learn about their device.",
+   "pts": [
+    { "row": 7, "short": "The device allows self-injection; people are told when and how to use it, including a demonstration at each prescription." }
+   ]
+  },
+  {
+   "h": "Possible specialist follow-up",
+   "section": "Management",
+   "bridge": "After discharge, the statement says specialist referral may follow.",
+   "pts": [
+    { "row": 7, "short": "Referral to an allergy specialist for tests and advice may follow." }
+   ]
+  }
+ ],
+ "remember": [
+  "Anaphylaxis is a rapid, life-threatening allergic reaction.",
+  "Call 999 if anaphylaxis is suspected.",
+  "Before hospital discharge after anaphylaxis, patients should receive two adrenaline auto-injectors or a prescription for them."
+ ],
+ "remember_rows": [[2], [2], [7]],
+ "moves": [
+  { "move": "spaced cards", "step": 4 }
+ ],
+ "gaps": [
+  { "t": "Symptoms and mild allergic reactions are not covered by the agreed rows used." },
+  { "t": "The statements about using an injector during a reaction, positioning and hospital treatment are not usable here because their rows are not agreed." },
+  { "t": "Recurrent symptoms, storage and specific allergens are not covered by the agreed rows used." }
+ ]
+}

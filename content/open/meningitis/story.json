@@ -1,0 +1,78 @@
+{
+ "topic": "Meningitis",
+ "shape": "emergency",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "from": "the open-source statements in statements.csv",
+ "covers": "It covers what meningitis is, some early presentation and look-alikes, the need for immediate help, spread, groups more often affected, vaccination and possible outcomes.",
+ "not_covered": "Imaging and timing, contact management, sepsis and meningococcal disease, why a rash may not blanch, regional burden and access to assessment or treatment are uncovered.",
+ "idea": "Meningitis can be serious or life-threatening without rapid treatment, and suspected meningitis needs immediate medical help.",
+ "idea_rows": [2, 6],
+ "steps": [
+  {
+   "h": "What meningitis is",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 }
+   ]
+  },
+  {
+   "h": "Early signs and look-alikes",
+   "section": "Presentation",
+   "bridge": "Knowing what the condition is helps put early symptoms and look-alikes in context.",
+   "pts": [
+    { "row": 5 },
+    { "row": 4, "short": "Babies and children under five may also show feeding refusal, an abnormal high-pitched cry, stiffness, floppiness, unresponsiveness or a bulging soft spot." }
+   ]
+  },
+  {
+   "h": "When meningitis is suspected",
+   "section": "Management",
+   "bridge": "Early symptoms can resemble other illnesses, so suspected meningitis still needs immediate action.",
+   "pts": [
+    { "row": 6, "short": "Suspected meningitis in adults or children needs immediate help; not all symptoms need be present; if unwell and seriously concerned, seek help." }
+   ]
+  },
+  {
+   "h": "How it spreads",
+   "section": "Pathophysiology",
+   "bridge": "The reason for urgency sits alongside how the organisms can spread.",
+   "pts": [
+    { "row": 9 }
+   ]
+  },
+  {
+   "h": "Who is more often affected",
+   "section": "Presentation",
+   "bridge": "Meningitis can affect anyone, although the statement names groups in whom it is more common.",
+   "pts": [
+    { "row": 10, "short": "Meningitis can affect anyone; it is more common in babies, young children, teenagers, young adults, older people and those with impaired immunity." }
+   ]
+  },
+  {
+   "h": "Vaccination and outcomes",
+   "section": "Management",
+   "bridge": "The statements also describe ways of protecting against major causes and possible outcomes.",
+   "pts": [
+    { "row": 11, "short": "Vaccination is among the safest and most effective ways to protect against meningitis; the NHS offers children and teenagers vaccines against major causes." },
+    { "row": 13, "short": "Most people with viral meningitis recover fully, generally without long-term problems; bacterial meningitis is rarer, more serious, and can be fatal." }
+   ]
+  }
+ ],
+ "remember": [
+  "Meningitis is infection of the layers protecting the brain and spinal cord.",
+  "Suspected meningitis in an adult or child requires immediate medical help.",
+  "A rash or spots can be absent in meningitis."
+ ],
+ "remember_rows": [[2], [6], [5]],
+ "moves": [
+  { "move": "spaced cards", "step": 6 }
+ ],
+ "gaps": [
+  { "t": "Imaging and timing are not covered." },
+  { "t": "Contact management is not covered." },
+  { "t": "Sepsis and meningococcal disease are not covered." },
+  { "t": "Why a rash may not blanch is not covered." },
+  { "t": "Regional burden and access to assessment or treatment are not covered." }
+ ]
+}

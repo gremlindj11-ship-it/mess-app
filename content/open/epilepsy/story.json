@@ -1,0 +1,82 @@
+{
+ "topic": "Epilepsy",
+ "shape": "presentation",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "from": "the open-source statements in statements.csv",
+ "covers": "It covers what epilepsy and seizures mean, specialist assessment, treatment, pregnancy planning and urgent concerns.",
+ "not_covered": "UK first-line choices by seizure type, ethosuximide, syncope differentiation and detailed seizure first aid are absent or only partially represented in the statements.",
+ "idea": "Epilepsy is a brain condition that causes seizures, but a seizure can have causes other than epilepsy. Specialist review assesses the cause and possible epilepsy.",
+ "idea_rows": [2, 11],
+ "steps": [
+  {
+   "h": "What epilepsy means",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 },
+    { "row": 30 },
+    { "row": 3, "short": "A seizure may affect movement, awareness, sensations or behaviour; the full row gives examples." },
+    { "row": 12, "short": "Major types include tonic-clonic, tonic, atonic, absence, focal and myoclonic seizures; their features are in the full row." }
+   ]
+  },
+  {
+   "h": "Review after a seizure",
+   "section": "Investigations",
+   "bridge": "Because seizures can have different causes, assessment looks at what happened and may use tests.",
+   "pts": [
+    { "row": 9 },
+    { "row": 10 },
+    { "row": 11 }
+   ]
+  },
+  {
+   "h": "Treatment",
+   "section": "Management",
+   "bridge": "After assessment, treatment aims to prevent seizures.",
+   "pts": [
+    { "row": 13, "short": "Anti-seizure medicines prevent seizures; choice depends on type, age, sex and other health conditions; a person may need to try different medicines." },
+    { "row": 21 },
+    { "row": 22 }
+   ]
+  },
+  {
+   "h": "Pregnancy planning",
+   "section": "Management",
+   "bridge": "Treatment plans also need review when pregnancy is planned or discovered.",
+   "pts": [
+    { "row": 19, "short": "If taking epilepsy medicine and planning pregnancy or pregnant, continue it and contact the specialist team straight away for a treatment review." }
+   ]
+  },
+  {
+   "h": "Driving after a seizure",
+   "section": "Management",
+   "bridge": "Treatment and pregnancy planning are not the only safety considerations.",
+   "pts": [
+    { "row": 17, "short": "Anyone after any seizure must stop driving and tell the DVLA; resuming depends on seizure type and recency, under DVLA epilepsy and driving rules." }
+   ]
+  },
+  {
+   "h": "Urgent concerns",
+   "section": "Management",
+   "bridge": "Some situations need urgent help, even when a person already has an epilepsy diagnosis.",
+   "pts": [
+    { "row": 8 },
+    { "row": 18 }
+   ]
+  }
+ ],
+ "remember": [
+  "Epilepsy causes seizures, but a seizure can have causes other than epilepsy.",
+  "Anti-seizure medicines are the main treatment to prevent seizures.",
+  "After any seizure, stop driving and tell the DVLA; resuming depends on the seizure type and how recently it occurred."
+ ],
+ "remember_rows": [[2, 11], [13], [17]],
+ "moves": [
+  { "move": "spaced cards", "step": 3 }
+ ],
+ "gaps": [
+  { "t": "UK first-line medicine choices by seizure type and ethosuximide are absent or only partially represented." },
+  { "t": "Differentiating a seizure from syncope is absent or only partially represented." },
+  { "t": "Detailed seizure first aid is absent or only partially represented." }
+ ]
+}
