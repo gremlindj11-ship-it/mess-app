@@ -1,0 +1,40 @@
+// Writes app/assets/items.js: Mess-made questions and cards that two checkers who didn't write them have agreed, by topic.
+//   node tools/build-items.mjs [content/open] [app/assets/items.js] [app/assets/stories.js]
+// For each content/open/<topic> with a questions.json or cards.json:
+// - questions come from tools/check-questions.mjs --agreed-json: agreed only, calculations left out, options in the order
+//   students see (order()), so the topic gets order: "students";
+// - cards come from tools/check-cards.mjs --agreed-json: agreed only;
+// - a topic goes live complete: nothing is written for a topic whose story is not in app/assets/stories.js (its story
+//   gate decides), so a question never shows ahead of the story and its source credits;
+// - a topic whose flaw check fails gives nothing; an item whose story_step is not a step title in story.json is left out.
+// The topic name is the one in story.json (as in app/assets/stories.js). Read by app/js/steps.js.
+import { readdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { execFileSync } from 'node:child_process';
+
+const base = process.argv[2] || 'content/open', out = process.argv[3] || 'app/assets/items.js';
+const run = (tool, dir) => JSON.parse(execFileSync(process.execPath, [tool, dir, '--agreed-json'], { encoding: 'utf8' }) || '[]');
+const storiesFile = process.argv[4] || 'app/assets/stories.js';
+const LIVE = new Set(existsSync(storiesFile) ? Object.keys(new Function(readFileSync(storiesFile, 'utf8') + '\n;return STORIES;')()) : []);
+const ITEMS = {}, notes = [], waiting = [];
+for (const t of readdirSync(base).sort()) {
+  const dir = join(base, t), hasQ = existsSync(join(dir, 'questions.json')), hasC = existsSync(join(dir, 'cards.json'));
+  if (!hasQ && !hasC || !existsSync(join(dir, 'story.json'))) continue;
+  const story = JSON.parse(readFileSync(join(dir, 'story.json'), 'utf8')), steps = new Set((story.steps || []).map(s => s.h)), name = story.topic;
+  if (!name) { console.log(`✗ ${dir}/story.json has no topic`); process.exit(1); }
+  if (!LIVE.has(name)) { waiting.push(name); continue; }
+  if (ITEMS[name]) { console.log(`✗ two folders give the topic "${name}"`); process.exit(1); }
+  const keep = (x) => { if (steps.has(x.story_step)) return true; notes.push(`${t}: ${x.id} left out, its story_step "${x.story_step}" is not a step title`); return false; };
+  const questions = hasQ ? run('tools/check-questions.mjs', dir).filter(keep) : [], cards = hasC ? run('tools/check-cards.mjs', dir).filter(keep) : [];
+  if (questions.length || cards.length) ITEMS[name] = { order: 'students', questions, cards };
+}
+const head = `/* Mess-made cards and questions, agreed items only, by topic: { "<topic>": { order: "students", questions: [...], cards: [...] } },
+   each item as in content/open/<topic>/questions.json and cards.json, except that each question's options are in the order students
+   see (tools/check-questions.mjs order()), not the stored key-first order. order: "students" says so; without it the app shows no questions.
+   Written by tools/build-items.mjs, never by hand: an item is here only when two checkers who didn't write it agreed its current wording
+   (tools/check-questions.mjs, tools/check-cards.mjs). Calculation questions are left out. Read by app/js/steps.js. */
+`;
+writeFileSync(out, head + 'const ITEMS = ' + JSON.stringify(ITEMS, null, 1) + ';\n');
+notes.forEach(n => console.log('  ' + n));
+if (waiting.length) console.log(`  waiting for their story to go live: ${waiting.join(', ')}`);
+console.log(`✓ ${out}: ${Object.entries(ITEMS).map(([k, v]) => `${k} ${v.questions.length} questions, ${v.cards.length} cards`).join('; ') || 'no agreed items yet'}`);
