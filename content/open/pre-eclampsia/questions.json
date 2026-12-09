@@ -1,0 +1,137 @@
+{
+ "topic": "Pre-eclampsia",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "questions": [
+  {
+   "id": "pe-early-signs-antenatal",
+   "kind": "tell apart",
+   "story_step": "What pre-eclampsia looks like early",
+   "stem": "At a routine antenatal visit, a woman feels well and asks what the team is screening for as early signs of pre-eclampsia.",
+   "task": "Which finding pair is most consistent with early signs in this setting?",
+   "options": [
+    { "t": "Hypertension with protein in the urine", "role": "key", "rows": [3] },
+    { "t": "Severe headache persisting despite simple painkillers with visual blurring", "role": "elsewhere", "rows": [5], "why": "Those are listed warning symptoms, not the early silent-sign pair used in routine screening." },
+    { "t": "Sudden swelling of face, hands or feet with vomiting", "role": "elsewhere", "rows": [5], "why": "Those are listed warning symptoms, not the early silent-sign pair used in routine screening." }
+   ],
+   "idea": "The listed early signs are objective findings: raised blood pressure and protein in urine."
+  },
+  {
+   "id": "pe-routine-check-rationale",
+   "kind": "why",
+   "story_step": "What pre-eclampsia looks like early",
+   "stem": "A first-time mother says she has no symptoms and wonders why urine and blood pressure are checked at each visit.",
+   "task": "What explanation best matches pre-eclampsia guidance in this topic?",
+   "options": [
+    { "t": "Early signs are often not noticed by the person, so routine checks are needed", "role": "key", "rows": [4] },
+    { "t": "Routine checks are mainly to decide if seizure prevention needs injection or drip", "role": "elsewhere", "rows": [10], "why": "Injection or drip route is treatment detail, not the rationale for repeated routine antenatal checks." },
+    { "t": "Routine checks are mainly because pre-eclampsia starts only after birth", "role": "elsewhere", "rows": [6], "why": "The row says post-birth onset can happen, not that onset is post-birth only." }
+   ],
+   "idea": "Screening is needed because early signs may not be felt or noticed."
+  },
+  {
+   "id": "pe-warning-symptom-urgency",
+   "kind": "safety",
+   "story_step": "Silent signs versus warning symptoms",
+   "stem": "A woman reports severe headache despite simple painkillers, flashing lights and vomiting.",
+   "task": "How should these symptoms be interpreted in this topic?",
+   "options": [
+    { "t": "They can be serious and need immediate assessment", "role": "key", "rows": [5] },
+    { "t": "They are expected minor symptoms suitable for routine review only", "role": "do not", "rows": [5], "why": "The row states any listed symptom can be serious and needs immediate assessment." },
+    { "t": "They are the same as early silent signs usually found only on routine checks", "role": "elsewhere", "rows": [4], "why": "Row 4 describes often-unnoticed early signs; this scenario contains listed warning symptoms." }
+   ],
+   "idea": "Warning-symptom qualifiers in the row carry immediate-assessment urgency."
+  },
+  {
+   "id": "pe-heartburn-qualifier-choice",
+   "kind": "tell apart",
+   "story_step": "Silent signs versus warning symptoms",
+   "stem": "A trainee asks when heartburn should raise concern in suspected pre-eclampsia.",
+   "task": "Which heartburn description best matches the listed warning pattern?",
+   "options": [
+    { "t": "Heartburn that persists despite heartburn medicines", "role": "key", "rows": [5] },
+    { "t": "Intermittent heartburn that settles with treatment", "role": "do not", "rows": [5], "why": "The row qualifies concern as persistence despite heartburn medicines." },
+    { "t": "Heartburn appearing after discharge with blood-pressure checks", "role": "elsewhere", "rows": [12], "why": "Post-discharge follow-up detail is not the symptom qualifier used in the warning-sign row." }
+   ],
+   "idea": "Persistence despite treatment is the listed heartburn qualifier."
+  },
+  {
+   "id": "pe-suspected-pathway-next-step",
+   "kind": "next step",
+   "story_step": "What happens when pre-eclampsia is suspected",
+   "stem": "A GP suspects pre-eclampsia during a same-day pregnancy assessment.",
+   "task": "What is the usual next step in care according to this topic?",
+   "options": [
+    { "t": "Hospital referral for further tests, including blood test and fetal-growth ultrasound", "role": "key", "rows": [7] },
+    { "t": "Community follow-up first, with no immediate further testing", "role": "do not", "rows": [7], "why": "The row says suspected pre-eclampsia usually leads to hospital referral for further tests." },
+    { "t": "Immediate postnatal monitoring plan for mother and baby after delivery", "role": "elsewhere", "rows": [12], "why": "That row addresses follow-up after birth, not first response to suspected antenatal pre-eclampsia." }
+   ],
+   "idea": "Suspicion usually triggers hospital assessment and testing."
+  },
+  {
+   "id": "pe-bp-treatment-purpose",
+   "kind": "why",
+   "story_step": "How treatment is aimed",
+   "stem": "A woman started on antihypertensive treatment asks what this specifically aims to prevent.",
+   "task": "Which treatment aim is most accurate in this topic?",
+   "options": [
+    { "t": "Lower blood pressure and reduce stroke risk", "role": "key", "rows": [9] },
+    { "t": "Provide immediate seizure prophylaxis by injection or drip", "role": "elsewhere", "rows": [10], "why": "Injection/drip seizure prevention is separate from the blood-pressure-treatment aim in row 9." },
+    { "t": "Shorten post-discharge blood-pressure follow-up duration", "role": "elsewhere", "rows": [12], "why": "Post-discharge follow-up detail is not the treatment aim stated in row 9." }
+   ],
+   "idea": "Row 9 ties blood-pressure treatment directly to stroke-risk reduction."
+  },
+  {
+   "id": "pe-seizure-prevention-route",
+   "kind": "next step",
+   "story_step": "How treatment is aimed",
+   "stem": "In hospital, the obstetric team decides to give medicine to prevent seizures in pre-eclampsia.",
+   "task": "Which treatment description matches the seizure-prevention row?",
+   "options": [
+    { "t": "Medicine may be given by injection or drip", "role": "key", "rows": [10] },
+    { "t": "Medicine is usually given to lower blood pressure and reduce stroke risk", "role": "elsewhere", "rows": [9], "why": "Row 9 gives the blood-pressure-treatment aim, not the seizure-prevention treatment description." },
+    { "t": "After discharge, blood-pressure medicine may be needed for a few weeks with regular checks", "role": "elsewhere", "rows": [12], "why": "Row 12 gives post-discharge follow-up detail, not the seizure-prevention treatment description." }
+   ],
+   "idea": "Seizure-prevention medicine route is explicitly listed as injection or drip."
+  },
+  {
+   "id": "pe-postbirth-onset-interpretation",
+   "kind": "tell apart",
+   "story_step": "After birth follow-up",
+   "stem": "A woman develops pre-eclampsia features after delivery and asks if this timing fits the condition.",
+   "task": "Which interpretation is most accurate in this topic?",
+   "options": [
+    { "t": "This timing fits: pre-eclampsia can develop in days or weeks after birth", "role": "key", "rows": [6] },
+    { "t": "This timing does not fit because pre-eclampsia is antepartum only", "role": "do not", "rows": [6], "why": "The row explicitly allows post-birth onset in days or weeks." },
+    { "t": "This timing fits only if routine antenatal early-sign checks were abnormal", "role": "elsewhere", "rows": [4], "why": "Row 4 explains antenatal detection but does not set a condition for post-birth onset validity." }
+   ],
+   "idea": "Postpartum onset is explicitly part of the condition timing range."
+  },
+  {
+   "id": "pe-postbirth-followup-plan",
+   "kind": "next step",
+   "story_step": "After birth follow-up",
+   "stem": "A patient preparing for discharge after pre-eclampsia asks what follow-up may still happen next.",
+   "task": "Which follow-up plan best matches this topic?",
+   "options": [
+    { "t": "Regular blood-pressure checks, and blood-pressure medicine may be needed for a few weeks", "role": "key", "rows": [12] },
+    { "t": "No further review once symptoms begin to improve in hospital", "role": "do not", "rows": [12], "why": "The row says symptoms can continue and follow-up checks may still be needed." },
+    { "t": "Follow-up focused only on seizure-prophylaxis injection route decisions", "role": "elsewhere", "rows": [10], "why": "Row 10 covers treatment route during care, not the post-discharge follow-up plan." }
+   ],
+   "idea": "The post-birth row includes possible short-term medicine and regular blood-pressure follow-up."
+  },
+  {
+   "id": "pe-swelling-site-qualifier",
+   "kind": "tell apart",
+   "story_step": "Silent signs versus warning symptoms",
+   "stem": "A junior clinician wants to recall the swelling-site qualifier in pre-eclampsia warning symptoms.",
+   "task": "Which swelling description is listed?",
+   "options": [
+    { "t": "Sudden swelling of face, hands or feet", "role": "key", "rows": [5] },
+    { "t": "Slowly progressive ankle swelling only", "role": "do not", "rows": [5], "why": "The row specifies sudden swelling and includes face, hands and feet." },
+    { "t": "Swelling pattern inferred from post-discharge blood-pressure checks", "role": "elsewhere", "rows": [12], "why": "Row 12 is about post-discharge monitoring, not swelling-site symptom qualifier." }
+   ],
+   "idea": "The symptom row names sudden swelling at specific sites."
+  }
+ ]
+}

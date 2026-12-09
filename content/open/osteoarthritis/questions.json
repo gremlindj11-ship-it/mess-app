@@ -1,0 +1,137 @@
+{
+ "topic": "Osteoarthritis",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "questions": [
+  {
+   "id": "oa-core-definition",
+   "kind": "tell apart",
+   "story_step": "Core osteoarthritis pattern",
+   "stem": "A patient asks for a plain-language definition of osteoarthritis.",
+   "task": "Which option best matches this topic's definition row?",
+   "options": [
+    { "t": "A condition causing painful and stiff joints", "role": "key", "rows": [2] },
+    { "t": "A condition causing painless flexible joints", "role": "do not", "rows": [2], "why": "The definition row states painful and stiff joints." },
+    { "t": "A condition defined by isolated skin swelling", "role": "do not", "rows": [2], "why": "The row is explicitly about joint pain and stiffness." }
+   ],
+   "idea": "The core definition in this subset is painful stiff joints."
+  },
+  {
+   "id": "oa-common-joint-pattern",
+   "kind": "tell apart",
+   "story_step": "Core osteoarthritis pattern",
+   "stem": "A student reviews joint distribution for osteoarthritis in clinic revision.",
+   "task": "Which distribution pattern is listed in this topic?",
+   "options": [
+    { "t": "Any joint can be affected, with knees, hips and small hand joints most common", "role": "key", "rows": [5] },
+    { "t": "Mostly shoulders and spine are affected, with little knee, hip or small-hand involvement", "role": "do not", "rows": [5], "why": "The row states any joint can be affected, with knee/hip/small-hand predominance." },
+    { "t": "A single isolated-joint pattern is expected rather than broad possible joint distribution", "role": "do not", "rows": [5], "why": "The row describes broad joint involvement potential." }
+   ],
+   "idea": "The row allows any-joint involvement but highlights common knee, hip and small-hand pattern."
+  },
+  {
+   "id": "oa-ra-warning-clue",
+   "kind": "tell apart",
+   "story_step": "Differential warning clue",
+   "stem": "A patient with chronic joint pain reports prolonged morning stiffness.",
+   "task": "What does this finding suggest in this topic subset?",
+   "options": [
+    { "t": "It can be a sign of rheumatoid arthritis", "role": "key", "rows": [8] },
+    { "t": "It confirms straightforward osteoarthritis only", "role": "do not", "rows": [8], "why": "The row says prolonged morning stiffness can be a sign of rheumatoid arthritis." },
+    { "t": "It has no differential significance in joint assessment", "role": "do not", "rows": [8], "why": "The row explicitly assigns differential significance to this feature." }
+   ],
+   "idea": "Prolonged morning stiffness is a rheumatoid-warning clue in this subset."
+  },
+  {
+   "id": "oa-course-trajectory",
+   "kind": "why",
+   "story_step": "Long-term course",
+   "stem": "A patient worries osteoarthritis will always deteriorate steadily.",
+   "task": "Which trajectory statement is most accurate in this topic?",
+   "options": [
+    { "t": "It is long-term with no cure, but it does not necessarily worsen and can sometimes improve", "role": "key", "rows": [7] },
+    { "t": "It follows a fixed progressive decline pattern with little variation across people", "role": "do not", "rows": [7], "why": "The row says it does not necessarily worsen and may sometimes improve." },
+    { "t": "It is usually short-lived and self-limiting rather than a long-term condition", "role": "do not", "rows": [7], "why": "The row defines it as a long-term condition." }
+   ],
+   "idea": "The row supports a variable, non-inevitably-worsening trajectory."
+  },
+  {
+   "id": "oa-walking-aid-context",
+   "kind": "next step",
+   "story_step": "Practical mobility support",
+   "stem": "A person with hip osteoarthritis has mobility limitation despite basic measures.",
+   "task": "Which support option is explicitly listed?",
+   "options": [
+    { "t": "A walking aid such as a stick or cane may be needed", "role": "key", "rows": [11] },
+    { "t": "Avoid all aids because they worsen mobility", "role": "do not", "rows": [11], "why": "The row explicitly says a walking aid may be needed when mobility is affected." },
+    { "t": "Use a walking aid only if prolonged morning stiffness suggests rheumatoid arthritis", "role": "elsewhere", "rows": [8], "why": "Row 8 is a differential clue row, not the mobility-aid indication row." }
+   ],
+   "idea": "Hip or knee OA affecting mobility can require a stick or cane."
+  },
+  {
+   "id": "oa-surgery-benefit",
+   "kind": "threshold",
+   "story_step": "Practical mobility support",
+   "stem": "A patient with significant ongoing limitation asks whether surgery can still help.",
+   "task": "Which statement aligns with this topic?",
+   "options": [
+    { "t": "Surgery may greatly improve symptoms, mobility and quality of life", "role": "key", "rows": [12] },
+    { "t": "Surgery has no meaningful role in mobility or quality-of-life outcomes", "role": "do not", "rows": [12], "why": "The row says surgery may greatly improve symptoms, mobility and quality of life." },
+    { "t": "Surgery is required in every osteoarthritis case", "role": "do not", "rows": [12], "why": "The row says surgery may help, not that it is mandatory for all." }
+   ],
+   "idea": "The row frames surgery as a potentially high-impact option, not universal or ineffective."
+  },
+  {
+   "id": "oa-disuse-consequence",
+   "kind": "why",
+   "story_step": "Practical mobility support",
+   "stem": "A patient avoids joint use because pain makes movement difficult.",
+   "task": "What consequence is listed in this topic?",
+   "options": [
+    { "t": "Joint disuse can cause muscle wasting and may worsen stiffness", "role": "key", "rows": [13] },
+    { "t": "Joint disuse preserves muscle mass and improves stiffness", "role": "do not", "rows": [13], "why": "The row states disuse can cause muscle wasting and may worsen stiffness." },
+    { "t": "Joint disuse has no important effect on stiffness trajectory", "role": "do not", "rows": [13], "why": "The row explicitly links disuse to worsening stiffness risk." }
+   ],
+   "idea": "Disuse is framed as harmful because of muscle wasting and stiffness worsening."
+  },
+  {
+   "id": "oa-followup-priority",
+   "kind": "next step",
+   "story_step": "What to emphasise in follow-up",
+   "stem": "In follow-up, a patient asks what practical message to focus on between visits.",
+   "task": "Which follow-up emphasis best matches this subset?",
+   "options": [
+    { "t": "Maintain joint use because prolonged disuse may worsen stiffness", "role": "key", "rows": [13] },
+    { "t": "Prioritise rest and avoid using painful joints for long periods", "role": "do not", "rows": [13], "why": "The row warns that not using joints can worsen stiffness." },
+    { "t": "Ignore function and focus only on differential clues", "role": "elsewhere", "rows": [8], "why": "Row 8 helps differential assessment; row 13 gives practical function advice." }
+   ],
+   "idea": "Follow-up in this subset emphasizes avoiding harmful disuse."
+  },
+  {
+   "id": "oa-course-plus-function",
+   "kind": "why",
+   "story_step": "What to emphasise in follow-up",
+   "stem": "A clinician wants to combine prognosis counselling with practical self-management advice.",
+   "task": "Which paired message is most consistent with this topic?",
+   "options": [
+    { "t": "Course can vary and may improve, but disuse can still worsen stiffness", "role": "key", "rows": [7, 13] },
+    { "t": "Course is fixed and disuse is protective against stiffness", "role": "do not", "rows": [7, 13], "why": "Rows 7 and 13 support variable course plus disuse risk, not fixed-protective assumptions." },
+    { "t": "Course is irrelevant if prolonged morning stiffness is present", "role": "elsewhere", "rows": [8], "why": "Row 8 is a differential clue and does not replace course-plus-function counselling." }
+   ],
+   "idea": "Rows 7 and 13 support a combined message: variable course plus active function preservation."
+  },
+  {
+   "id": "oa-mobility-decision",
+   "kind": "next step",
+   "story_step": "Practical mobility support",
+   "stem": "A patient with knee OA asks what options exist when mobility remains impaired.",
+   "task": "Which option set is best supported by this topic?",
+   "options": [
+    { "t": "Consider walking aid support and discuss possible surgical benefit", "role": "key", "rows": [11, 12] },
+    { "t": "Avoid aids and surgery because neither can improve mobility", "role": "do not", "rows": [11, 12], "why": "Rows 11 and 12 support walking aids and possible surgery benefit for mobility." },
+    { "t": "Treat prolonged morning stiffness as the only management step", "role": "elsewhere", "rows": [8], "why": "Row 8 is diagnostic clue context, not the mobility-support management pathway." }
+   ],
+   "idea": "Rows 11 and 12 support practical mobility interventions when function is affected."
+  }
+ ]
+}

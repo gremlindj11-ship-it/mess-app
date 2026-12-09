@@ -1,0 +1,137 @@
+{
+ "topic": "Gout",
+ "writer": "gpt",
+ "written": "2026-12-09",
+ "questions": [
+  {
+   "id": "gout-definition",
+   "kind": "tell apart",
+   "story_step": "What gout looks like",
+   "stem": "A patient asks what gout is in plain terms.",
+   "task": "Which option best matches the agreed row?",
+   "options": [
+    { "t": "An arthritis condition with abrupt severe joint pain", "role": "key", "rows": [2] },
+    { "t": "A long-term painless joint condition with little acute inflammatory pain", "role": "do not", "rows": [2], "why": "The agreed row describes abrupt and severe joint pain." },
+    { "t": "A skin-limited disorder without inflammatory joint pain episodes", "role": "do not", "rows": [2], "why": "The agreed row describes an arthritis presentation." }
+   ],
+   "idea": "Gout is explicitly described as abrupt severe joint-pain arthritis."
+  },
+  {
+   "id": "gout-joint-pattern",
+   "kind": "tell apart",
+   "story_step": "What gout looks like",
+   "stem": "A clinician reviews likely joint distribution in acute gout flare.",
+   "task": "Which distribution pattern is listed?",
+   "options": [
+    { "t": "Usually big toe, but also feet, ankles, hands, wrists, elbows or knees", "role": "key", "rows": [3] },
+    { "t": "Mainly shoulders, spine and jaw joints in a central axial pattern", "role": "do not", "rows": [3], "why": "The row lists big toe and multiple limb joints, not shoulder/spine/jaw focus." },
+    { "t": "A single fixed-joint pattern that does not vary between attacks", "role": "do not", "rows": [3], "why": "The row gives multiple possible joint sites beyond one fixed pattern." }
+   ],
+   "idea": "The agreed row gives big toe predominance with a wider peripheral-joint distribution."
+  },
+  {
+   "id": "gout-urgent-triage",
+   "kind": "safety",
+   "story_step": "Usual flare versus urgent escalation",
+   "stem": "A person with sudden painful swollen joint now has worsening pain, very high temperature and feels shivery.",
+   "task": "What action is advised by the agreed row?",
+   "options": [
+    { "t": "Seek urgent GP or NHS 111 help", "role": "key", "rows": [5] },
+    { "t": "Wait at home and review in routine clinic later", "role": "do not", "rows": [5], "why": "The row advises urgent contact for worsening pain with systemic upset." },
+    { "t": "Start uric-acid lowering treatment immediately during flare", "role": "elsewhere", "rows": [9], "why": "Row 9 says uric-acid lowering medicine should start only after flare settles." }
+   ],
+   "idea": "Systemic upset and worsening pain are urgent escalation criteria in the agreed row."
+  },
+  {
+   "id": "gout-uric-test",
+   "kind": "next step",
+   "story_step": "How diagnosis is confirmed",
+   "stem": "A GP suspects gout and starts initial assessment.",
+   "task": "Which test is directly listed?",
+   "options": [
+    { "t": "Blood uric acid measurement", "role": "key", "rows": [6] },
+    { "t": "DEXA scan as first test", "role": "do not", "rows": [6], "why": "The listed initial test in the row is blood uric acid." },
+    { "t": "Troponin and echocardiography first", "role": "do not", "rows": [6], "why": "Those tests are not listed in the gout assessment row." }
+   ],
+   "idea": "Blood uric acid measurement is explicitly listed in GP gout assessment."
+  },
+  {
+   "id": "gout-inconclusive-pathway",
+   "kind": "next step",
+   "story_step": "How diagnosis is confirmed",
+   "stem": "Initial tests are inconclusive in a person with recurrent acute painful swollen joint attacks.",
+   "task": "What pathway is listed?",
+   "options": [
+    { "t": "Refer to rheumatology, with possible joint-fluid sampling and specialist scan", "role": "key", "rows": [7] },
+    { "t": "Confirm diagnosis without referral and avoid any further diagnostic testing", "role": "do not", "rows": [7], "why": "The row states referral and further tests when inconclusive." },
+    { "t": "Give lifestyle advice only and end diagnostic workup despite uncertainty", "role": "elsewhere", "rows": [13], "why": "Row 13 lists flare triggers and urgency, not the inconclusive diagnostic pathway." }
+   ],
+   "idea": "Inconclusive cases are escalated to rheumatology with possible aspiration and specialist scan."
+  },
+  {
+   "id": "gout-flare-first-treatment",
+   "kind": "next step",
+   "story_step": "How flares are treated and recurrence reduced",
+   "stem": "A person presents with an acute gout flare and painful swelling.",
+   "task": "Which treatment is usually offered first?",
+   "options": [
+    { "t": "An NSAID such as ibuprofen", "role": "key", "rows": [8] },
+    { "t": "Uric-acid lowering medicine before flare settles", "role": "do not", "rows": [9], "why": "Row 9 says uric-acid lowering medicine should start after flare settles." },
+    { "t": "No medication unless attack lasts several weeks", "role": "do not", "rows": [8], "why": "The row says gout flares are usually treated with an NSAID." }
+   ],
+   "idea": "NSAID treatment is the listed usual first step for flare control."
+  },
+  {
+   "id": "gout-urate-lowering-timing",
+   "kind": "threshold",
+   "story_step": "How flares are treated and recurrence reduced",
+   "stem": "A patient with frequent attacks and high uric acid asks when uric-acid lowering treatment should begin.",
+   "task": "Which timing is listed?",
+   "options": [
+    { "t": "After the current flare has settled", "role": "key", "rows": [9] },
+    { "t": "At peak flare pain before anti-inflammatory treatment", "role": "do not", "rows": [9], "why": "The row says treatment should start only after the flare has settled." },
+    { "t": "When uric acid remains low and attacks are infrequent", "role": "do not", "rows": [9], "why": "The row links frequent attacks or high uric acid to possible need for treatment." }
+   ],
+   "idea": "Row 9 ties recurrence/high uric acid to treatment need and states start timing after flare resolution."
+  },
+  {
+   "id": "gout-trigger-list",
+   "kind": "tell apart",
+   "story_step": "Usual flare versus urgent escalation",
+   "stem": "A patient asks which factors can trigger a gout flare.",
+   "task": "Which trigger list matches the agreed row?",
+   "options": [
+    { "t": "Febrile illness, excess alcohol, very large meal, dehydration, joint injury or certain medicines", "role": "key", "rows": [13] },
+    { "t": "Psychological stress pattern only, without listed illness or exposure triggers", "role": "do not", "rows": [13], "why": "The row names several physical and exposure triggers." },
+    { "t": "Low uric acid context with hydration change, without injury or medicine triggers", "role": "do not", "rows": [13], "why": "Those are not the listed trigger pattern in the agreed row." }
+   ],
+   "idea": "The agreed row gives a specific multi-trigger list and advises immediate treatment at flare onset."
+  },
+  {
+   "id": "gout-risk-profile",
+   "kind": "why",
+   "story_step": "Risk context and long-term harm",
+   "stem": "A student asks which baseline profile increases gout risk in the agreed row.",
+   "task": "Which profile best matches it?",
+   "options": [
+    { "t": "Family pattern, male sex, increasing age, overweight, alcohol, and cardiometabolic factors", "role": "key", "rows": [12] },
+    { "t": "Lower-age and lower-weight profile without alcohol, kidney or blood-pressure risk context", "role": "do not", "rows": [12], "why": "The agreed row lists higher risk with age, overweight and alcohol among other factors." },
+    { "t": "Single-factor model focused only on one medicine class without broader risk profile", "role": "do not", "rows": [12], "why": "The agreed row gives a multi-factor profile, not a single-risk model." }
+   ],
+   "idea": "Row 12 describes a broad multi-factor risk profile."
+  },
+  {
+   "id": "gout-longterm-complications",
+   "kind": "why",
+   "story_step": "Risk context and long-term harm",
+   "stem": "A patient asks why repeated untreated attacks matter beyond short-term pain.",
+   "task": "Which long-term consequence set is listed?",
+   "options": [
+    { "t": "Joint damage, tophi, kidney stones, and kidney disease with rising blood pressure and cardiovascular disease risk", "role": "key", "rows": [15] },
+    { "t": "Temporary redness only, without renal disease, kidney stones, or cardiovascular consequences", "role": "do not", "rows": [15], "why": "The row lists articular, renal and cardiovascular consequences from repeated untreated attacks." },
+    { "t": "Skin changes only, without joint damage, stone risk, or kidney disease progression", "role": "do not", "rows": [15], "why": "The agreed row includes joint damage, tophi, stones and kidney disease consequences." }
+   ],
+   "idea": "The long-term complication row goes beyond pain to structural and systemic risk."
+  }
+ ]
+}
