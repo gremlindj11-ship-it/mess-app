@@ -1,0 +1,1445 @@
+// Stories: each topic told in the order that builds understanding, not as reference headings.
+// Shapes: mechanism (cause → consequence), presentation (start from the patient), comparison,
+// emergency (ABCDE order), drug (mechanism first, so side effects can be predicted).
+// Each step's "bridge" says how it follows from the one before. Every point ends with its source.
+// "pts" are what's needed for finals; "more" holds deeper points, folded under Go deeper.
+// A point can be { t, why }: "why" says why it matters clinically (shown by default in years 1 to 3).
+// Status is honest: AI drafts stay marked as drafts until the sources are checked by a person.
+const STORIES = {
+  // built:Thyroid cancer:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Thyroid cancer': {
+    shape: 'comparison',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access review papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers the five main types (papillary, follicular, medullary, anaplastic and thyroid lymphoma), who gets them, how they spread and their outlook, plus symptoms, tests, treatment and follow-up markers. The gaps list nodule grading, hormone targets, staging systems, surgical complications and molecular markers.',
+    idea: 'Most thyroid cancers are differentiated cancers from the follicular cells, and the commonest, papillary, has a favourable prognosis; medullary cancer starts in the C cells, while anaplastic cancer (a rapidly growing neck mass) and thyroid lymphoma (a painless, rapidly growing mass in the front of the neck) are rare.',
+    steps: [
+      { h: 'Two kinds of cell, five types', section: 'Pathophysiology', rows: [2, 3, 4, 5, 6, 7], pts: [
+        'Thyroid cancer is cancer found in the thyroid gland, and it is quite rare in the UK [NHS]',
+        'The main types of thyroid cancer include papillary, follicular, medullary and anaplastic thyroid carcinoma, each with its own clinical and molecular profile [Forma 2025]',
+        'Differentiated and undifferentiated thyroid cancers arise from thyroid follicular cells [Prete 2020]',
+        'Medullary thyroid cancer arises from the parafollicular C cells, and makes up 5% of thyroid cancers [Prete 2020]',
+        'Differentiated thyroid cancer (papillary and follicular) accounts for more than 90% of thyroid cancers [Prete 2020]'],
+        more: [
+        'Thyroid cancer is three times more common in females than in males; the less aggressive types are more common in females, while the more aggressive ones are equally common in both sexes [Forma 2025]'],
+        read_more: [{ t: 'NHS: Thyroid cancer', url: 'https://www.nhs.uk/conditions/thyroid-cancer/' }, { t: 'Wikipedia: Thyroid cancer', url: 'https://en.wikipedia.org/wiki/Thyroid_cancer' }] },
+      { h: 'Papillary and follicular: common and slow', rows: [8, 9, 10, 11, 12, 13, 14, 15, 16, 19, 20], bridge: 'Papillary is the most common type, and follicular is the second most common differentiated type.', pts: [
+        'Papillary thyroid cancer is the most common type of thyroid cancer, accounting for nearly 90% of cases [Forma 2025]',
+        'Papillary thyroid cancer usually spreads to the lymph nodes of the neck, which happens in about 70% of patients [Forma 2025]',
+        'Papillary thyroid cancer has a favourable prognosis, with a 10-year survival over 90%, though it comes back (especially in neck lymph nodes) in 20 to 30% of cases [Forma 2025]',
+        'Follicular thyroid cancer is the second most common differentiated thyroid cancer, and it starts in the follicular cells that make thyroid hormones [Forma 2025]',
+        'Follicular thyroid cancer characteristically shows vascular invasion, while spread to lymph nodes is uncommon (fewer than 10% of patients) [Forma 2025]',
+        'Follicular thyroid cancer may spread to distant sites in about 6 to 20% of patients, most often the lungs, followed by the bones, liver, brain and skin [Forma 2025]'],
+        more: [
+        'In papillary thyroid cancer, spread to the lymph nodes is not linked to a higher death rate, although it may be linked to a worse recovery and a higher risk of recurrence [Forma 2025]',
+        'Papillary thyroid cancer uncommonly spreads to distant sites, most often the lungs, bones, liver and brain [Forma 2025]',
+        'A poorer prognosis in papillary thyroid cancer is linked to age over 55 at diagnosis, distant spread, growth beyond the thyroid, a large tumour, male sex, aggressive subtypes, an aneuploid cell population, vascular invasion, and solid and less differentiated areas [Forma 2025]',
+        'Follicular thyroid cancer is more common in females (a female-to-male ratio of 3 to 1), with a mean age at diagnosis of about 60 and peak onset between 40 and 60 [Forma 2025]',
+        'Risk factors for follicular thyroid cancer include iodine deficiency, age over 50 and female sex [Forma 2025]'],
+        read_more: [{ t: 'Wikipedia: Papillary thyroid cancer', url: 'https://en.wikipedia.org/wiki/Papillary_thyroid_cancer' }, { t: 'Wikipedia: Follicular thyroid cancer', url: 'https://en.wikipedia.org/wiki/Follicular_thyroid_cancer' }] },
+      { h: 'Medullary: the C-cell cancer', rows: [21, 22, 23, 24, 25, 26, 27, 28], bridge: 'Medullary cancer starts in the other kind of thyroid cell, the C cells that make calcitonin.', pts: [
+        'Medullary thyroid cancer is a rare neuroendocrine cancer from the parafollicular C cells, which make calcitonin [Forma 2025]',
+        'Medullary thyroid cancer is mostly sporadic, with about 25% linked to multiple endocrine neoplasia type 2 (MEN2) [Forma 2025]',
+        'Mutations in the RET gene account for most medullary thyroid cancers, either sporadic or inherited in MEN2A and MEN2B [Prete 2020]',
+        'Medullary thyroid cancer can cause diarrhoea and flushing, from too much calcitonin [Forma 2025]',
+        'Medullary thyroid cancer has a rather poor prognosis compared with other thyroid cancers, mainly because it spreads more and is diagnosed later [Forma 2025]'],
+        more: [
+        'Genetic testing for RET mutations is recommended for all patients with medullary thyroid cancer [Forma 2025]',
+        'A person with a family history of medullary thyroid cancer or MEN2 who carries a RET mutation may have preventive surgery to remove the thyroid before cancer starts [Forma 2025]',
+        'Medullary thyroid cancer can spread to lymph nodes, and distant spread can occur in the lungs, liver or bones, as well as the brain [Forma 2025]'],
+        read_more: [{ t: 'Wikipedia: Medullary thyroid cancer', url: 'https://en.wikipedia.org/wiki/Medullary_thyroid_cancer' }] },
+      { h: 'Anaplastic and lymphoma: the fast-growing lumps', rows: [29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41], bridge: 'Two types present as a rapidly growing neck mass: anaplastic cancer, with very short survival, and lymphoma, which is linked to Hashimoto\'s thyroiditis.', pts: [
+        'Anaplastic thyroid cancer is a very rare but very aggressive undifferentiated thyroid cancer [Forma 2025]',
+        'Anaplastic thyroid cancer usually occurs in people over 65, more often females [Forma 2025]',
+        'Anaplastic thyroid cancer typically presents with a rapidly growing neck mass that presses on nearby structures, causing difficulty swallowing and breathlessness [Forma 2025]',
+        'Anaplastic thyroid cancer has an average survival of about five to six months after diagnosis, with fewer than 20% alive at one year [Forma 2025]',
+        'The most important risk factor for primary thyroid lymphoma is Hashimoto\'s thyroiditis, seen in over 80% of cases [Vita 2024]',
+        { t: 'Thyroid lymphoma often presents as a painless, rapidly growing front-of-neck mass, usually with symptoms of aero-digestive obstruction. [Vita 2024]', full: 'A frequent presentation of primary thyroid lymphoma is a painless, rapidly growing mass in the front of the neck, with or without swollen neck lymph nodes, usually with symptoms of aero-digestive obstruction' }],
+        more: [
+        'Anaplastic thyroid cancer has spread to distant sites in about 20 to 50% of patients, most often the lungs, bones and brain [Forma 2025]',
+        'Primary thyroid lymphoma represents 1 to 5% of thyroid cancers and about 2.5 to 7% of extranodal lymphomas [Vita 2024]',
+        'Primary thyroid lymphoma is diagnosed especially in women over 50, with the highest frequency in the seventh and eighth decades of life [Vita 2024]',
+        'Fewer than 20% of people with primary thyroid lymphoma have classical systemic symptoms of B-cell lymphoma, such as fever, night sweats and weight loss [Vita 2024]',
+        'The most common types of primary thyroid lymphoma are diffuse large B-cell lymphoma (50 to 80%) or MALT lymphoma (20 to 30%), the latter being linked to long-lasting autoimmune thyroiditis [Guidobaldi 2023]',
+        'The treatment of primary thyroid lymphoma is multidisciplinary (surgery, radiotherapy and chemotherapy), with no standardised protocol because the disease is rare [Vita 2024]',
+        'Primary thyroid lymphoma has a good prognosis, with survival depending on stage, age, subtype and treatment [Vita 2024]'],
+        read_more: [{ t: 'Wikipedia: Anaplastic thyroid cancer', url: 'https://en.wikipedia.org/wiki/Anaplastic_thyroid_cancer' }, { t: 'Wikipedia: Thyroid lymphoma', url: 'https://en.wikipedia.org/wiki/Thyroid_lymphoma' }] },
+      { h: 'Which type is it?', rows: [5, 6, 8, 9, 12, 14, 15, 17, 18, 19, 20, 21, 22, 27, 28, 29, 30, 31, 33, 34, 35, 36, 37, 41], bridge: 'Follicular cancer and a follicular adenoma look alike on a needle sample.', pts: [
+        'Follicular thyroid cancer cannot be told apart from a follicular adenoma on cytology (cells from a needle sample) alone [Forma 2025]',
+        'Follicular thyroid cancer is diagnosed on pathology showing follicular cells without nuclear atypia, with the diagnosis based mainly on capsular and vascular invasion [Forma 2025]'],
+        table: { cap: 'The five main types of thyroid cancer', head: ['Type', 'Starts in or linked to', 'Who and how common', 'Spread and outlook'], rows: [
+          ['Papillary', 'Follicular cells', 'Most common, nearly 90%', 'Neck lymph nodes in about 70%; 10-year survival over 90%'],
+          ['Follicular', 'Follicular cells', 'Second most common; more in females', 'Vascular invasion; lungs, then bones; nodes in fewer than 10%'],
+          ['Medullary', 'C cells, which make calcitonin', '5%; about 25% linked to MEN2', 'Lymph nodes and distant sites; rather poor outlook'],
+          ['Anaplastic', 'Follicular cells, undifferentiated', 'Very rare; people over 65', 'Rapidly growing mass; survival of about five to six months'],
+          ['Thyroid lymphoma', 'Hashimoto\'s thyroiditis in over 80%', '1 to 5%; women over 50', 'Painless, rapidly growing mass; good prognosis']], src: 'Prete 2020; Forma 2025; Vita 2024', rule: 'Ask which cell it started in and how fast it grows: C cells mean medullary, and a rapidly growing mass means anaplastic or, with Hashimoto\'s, lymphoma.' } },
+      { h: 'Who gets it and how it shows', section: 'Presentation', rows: [42, 43, 44, 45, 46, 47], bridge: 'Thyroid cancer can show as a neck lump, a hoarse voice, difficulty swallowing or breathing, or neck pain.', pts: [
+        'Thyroid cancer is more common in women, who are more likely to get it in their early 40s, while men are more likely to get it in their 70s [NHS]',
+        { t: 'Risks: overweight, goitre, Hashimoto\'s or nodules, a close relative with thyroid cancer, past radiation (especially in childhood), and some earlier cancers. [NHS]', full: 'A person is more likely to get thyroid cancer if they are overweight or obese, have a thyroid condition such as goitre, Hashimoto\'s disease or nodules, have a close family member who has had thyroid cancer, had a lot of radiation or radiotherapy in the past (especially as a child), or have had breast, oesophageal or testicular cancer or non-Hodgkin lymphoma' },
+        { t: 'Main symptoms: a hard, painless, slowly growing lump in the lower front neck, hoarse voice, difficulty swallowing or breathing, neck pain or pressure. [NHS]', full: 'Symptoms of thyroid cancer include a lump in the front, lower neck that is usually hard, slowly growing and painless, a hoarse voice, difficulty swallowing or breathing, and pain or a pressing feeling in the front of the neck' },
+        { t: 'See a GP for a neck lump, a hoarse voice or difficulty swallowing that is not getting better, or pain or pressure in the front of the neck. [NHS]', full: 'A person should see a GP if they have a lump in the neck, a hoarse voice that is not getting better, difficulty swallowing that is not getting better, or pain or a pressing feeling in the front of the neck' },
+        { t: 'With possible thyroid cancer symptoms and difficulty breathing (more short of breath than usual), you should get an urgent GP appointment or NHS 111. [NHS]', full: 'A person who thinks they have symptoms of thyroid cancer should ask for an urgent GP appointment or get help from NHS 111 if they are having difficulty breathing, such as being more short of breath than usual' }],
+        more: [
+        'Less common symptoms of thyroid cancer include a red face (flushing), which may be harder to see on brown or black skin, softer poos or diarrhoea, weight loss and a cough [NHS]'],
+        read_more: [{ t: 'NHS: Symptoms of thyroid cancer', url: 'https://www.nhs.uk/conditions/thyroid-cancer/symptoms/' }, { t: 'NHS: Causes of thyroid cancer', url: 'https://www.nhs.uk/conditions/thyroid-cancer/causes/' }] },
+      { h: 'Tests, then treatment', section: 'Management', rows: [48, 49, 50, 51, 52, 53, 54, 55, 56], bridge: 'A GP referral leads to tests, then staging, then a treatment plan.', pts: [
+        { t: 'After referral, tests may include blood tests, a neck ultrasound and a needle biopsy; not everyone has all of these. [NHS]', full: 'A person referred to a specialist with possible thyroid cancer may need tests including blood tests, an ultrasound scan of the neck, and a needle biopsy of the thyroid, though not everyone has all of these' },
+        'After a diagnosis of thyroid cancer, staging may use CT, MRI or PET scans and a camera passed through the nose to check the vocal cords [NHS]',
+        { t: 'Treatment depends on size, type, spread and health. It usually includes surgery; hormones, radioactive iodine, targeted medicines, radiotherapy or chemo may be added. [NHS]', full: 'Treatment for thyroid cancer depends on the size and type of cancer, whether it has spread and general health; it usually includes surgery and may also include hormone therapy, radioactive iodine, targeted medicines, radiotherapy or chemotherapy' },
+        { t: 'Surgery is the most common treatment: depending on type and stage, all or part of the thyroid is removed, plus neck lymph nodes if cancer has or might have spread. [NHS]', full: 'Surgery for thyroid cancer is the most common treatment; depending on the type and stage of the cancer, all (total thyroidectomy) or part (partial thyroidectomy or lobectomy) of the thyroid is removed, with some lymph nodes in the neck also removed if the cancer has or might have spread to them' },
+        'After the thyroid is removed, a person usually needs hormone tablets to replace thyroid hormones, which can also help stop the cancer coming back [NHS]',
+        { t: 'Radioactive iodine (a tablet or drink) may be given after surgery to kill cells left behind or stop it coming back, or if it has come back or spread. [NHS]', full: 'Radioactive iodine for thyroid cancer is taken as a tablet or drink, and may be given either after surgery (to kill any cancer cells left behind or help stop the cancer coming back) or if the cancer has come back or spread to another part of the body' }],
+        more: [
+        'Targeted medicines for thyroid cancer may be used if other treatments are not an option or no longer work, or the cancer has spread to another part of the body [NHS]',
+        'Radiotherapy for thyroid cancer may be used if the cancer cannot be removed by surgery, or has come back or spread to another part of the body [NHS]',
+        'Chemotherapy is not usually used for thyroid cancer, but may be used if it has come back or spread to another part of the body [NHS]'],
+        read_more: [{ t: 'NHS: Tests and next steps', url: 'https://www.nhs.uk/conditions/thyroid-cancer/diagnosis/' }, { t: 'NHS: Treatment for thyroid cancer', url: 'https://www.nhs.uk/conditions/thyroid-cancer/treatment/' }] },
+      { h: 'Markers after treatment', section: 'Investigations', rows: [57, 58, 59, 60, 61], bridge: 'The blood markers differ by type: thyroglobulin for differentiated cancer, and calcitonin and CEA for medullary cancer.', pts: [
+        'Thyroglobulin, a key substrate for thyroid hormone production, is an important tumour marker for differentiated thyroid cancer, more than 90% of which is papillary [Forma 2025]',
+        'Thyroglobulin detected after thyroidectomy suggests remaining thyroid tissue or cancer that has persisted or come back [Gray 2018]',
+        'The trend in serial thyroglobulin levels is more accurate in detecting cancer recurrence [Gray 2018]',
+        'Calcitonin and carcinoembryonic antigen (CEA) are key markers for diagnosing medullary thyroid cancer and judging its outlook [Forma 2025]'],
+        more: [
+        'False-negative thyroglobulin results may occur because of interference from anti-thyroglobulin antibodies through saturation (in up to 30% of patients), and because of Tg-negative tumours [Gray 2018]'] }
+    ],
+    remember: [
+      'Papillary is the most common thyroid cancer; it spreads to neck lymph nodes, yet its 10-year survival is over 90%.',
+      'Medullary thyroid cancer comes from the calcitonin-making C cells, and RET testing is recommended for everyone with it.',
+      'After thyroidectomy, thyroglobulin is the marker for differentiated cancer, and calcitonin and CEA are the markers for medullary cancer.'
+    ],
+    predict: { q: 'Which thyroid cells does medullary thyroid cancer come from?', opts: ['The follicular cells that make thyroid hormone', 'The parafollicular C cells', 'The parathyroid glands'], a: 1, step: 0, why: 'Medullary thyroid cancer arises from the parafollicular C cells, which make calcitonin.', rows: [6, 21] },
+    explain: { q: 'Why can\'t a needle sample alone diagnose follicular thyroid cancer?', check: ['Cells from a needle sample can\'t tell it apart from a follicular adenoma', 'The diagnosis rests on pathology showing capsular and vascular invasion'], rows: [17, 18] },
+    sources: [
+      { t: 'Thyroid cancer, www.nhs.uk (updated ). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/thyroid-cancer/' },
+      { t: 'Forma A, Kłodnicka K, Pająk W et al. Thyroid Cancer: Epidemiology, Classification, Risk Factors, Diagnostic and Prognostic Markers, and Current Treatment Strategies. International Journal of Molecular Sciences. 2025. https://doi.org/10.3390/ijms26115173. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijms26115173' },
+      { t: 'Prete A, Borges de Souza P, Censi S et al. Update on Fundamental Mechanisms of Thyroid Cancer. Frontiers in Endocrinology. 2020. https://doi.org/10.3389/fendo.2020.00102. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fendo.2020.00102' },
+      { t: 'Vita O, Dema A, Barna R et al. Primary Thyroid Lymphoma: A Retrospective-Observational Study in a Single Institutional Center. Medicina. 2024. https://doi.org/10.3390/medicina60030476. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/medicina60030476' },
+      { t: 'Guidobaldi L, Cafiero C, D’Amato G et al. Primary Thyroid Lymphoma: How Molecular Biology and Ancillary Techniques Can Help the Cytopathologist Overcome This Diagnostic Challenge. Journal of Personalized Medicine. 2023. https://doi.org/10.3390/jpm13081203. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jpm13081203' },
+      { t: 'Causes of thyroid cancer, www.nhs.uk (updated 2026-10-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/thyroid-cancer/causes/' },
+      { t: 'Symptoms of thyroid cancer, www.nhs.uk (updated 2026-10-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/thyroid-cancer/symptoms/' },
+      { t: 'Tests and next steps for thyroid cancer, www.nhs.uk (updated 2026-10-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/thyroid-cancer/diagnosis/' },
+      { t: 'Treatment for thyroid cancer, www.nhs.uk (updated 2026-10-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/thyroid-cancer/treatment/' },
+      { t: 'Gray JL, Singh G, Uttley L et al. Routine thyroglobulin, neck ultrasound and physical examination in the routine follow up of patients with differentiated thyroid cancer—Where is the evidence?. Endocrine. 2018. https://doi.org/10.1007/s12020-018-1720-3. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s12020-018-1720-3' }
+    ],
+    gaps: [
+      { t: 'How thyroid nodules are graded on ultrasound and chosen for biopsy' },
+      { t: 'TSH suppression targets with hormone tablets after treatment' },
+      { t: 'How radioactive iodine treatment is prepared for' },
+      { t: 'Staging systems for thyroid cancer' },
+      { t: 'The other features of MEN2 (such as phaeochromocytoma and parathyroid disease)' },
+      { t: 'Complications of thyroidectomy, such as low calcium and voice change from nerve injury' },
+      { t: 'Molecular markers such as BRAF' },
+      { t: 'How often follow-up tests are done' }
+    ]
+  },
+  // built:Thyroid cancer:end
+  // built:Hyperlipidaemia:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Hyperlipidaemia': {
+    shape: 'mechanism',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and two open-access reviews. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers lipid measurements, atherosclerotic risk, causes and clues, blood tests, statins and other treatments. The gaps list clinical decisions outside the agreed statements.',
+    idea: 'How high LDL cholesterol is and how long someone is exposed to it both have a causal link to atherosclerotic cardiovascular risk. Cholesterol levels are used alongside other factors when estimating cardiovascular risk.',
+    steps: [
+      { h: 'What the lipid result means', section: 'Pathophysiology', rows: [2, 3, 4, 5, 6, 15], pts: [
+        'High cholesterol means having too much cholesterol, a fatty substance, in the blood [NHS]',
+        { t: 'Dyslipidaemia, a key modifiable coronary artery disease predictor, is raised plasma total/LDL cholesterol or triglycerides, low HDL cholesterol, or combinations [Merćep 2022]', full: 'Dyslipidaemias, a crucial correctable predictive factor for coronary artery disease, are defined as alterations of the plasma lipid profile: increased levels of total cholesterol, LDL cholesterol or triglycerides, or a low plasma concentration of HDL cholesterol, or a combination of these' },
+        { t: 'Tests can measure total blood cholesterol, HDL (which may make heart problems or stroke less likely) and non-HDL cholesterol (total minus HDL). [NHS]', full: 'A cholesterol test can measure total cholesterol (the overall amount of cholesterol in the blood), good cholesterol (HDL), which may make heart problems or a stroke less likely, and non-HDL cholesterol, which is the difference between total cholesterol and HDL' },
+        'LDL and HDL are the primary lipoprotein carriers of endogenous cholesterol esters, but also carry smaller amounts of triglycerides, phospholipids and fat-soluble vitamins [Su 2021]',
+        'HDL carries cholesterol from peripheral cells to the liver and intestine [Su 2021]'],
+        more: [
+        'There is no current evidence for an established protective role for HDL against atherosclerosis [Su 2021]'] },
+      { h: 'Why LDL exposure matters', section: 'Pathophysiology', rows: [7, 8, 9, 10, 11, 13, 28, 78], bridge: 'LDL levels have been causally linked to atherosclerotic cardiovascular disease, through both how high LDL cholesterol is and how long a person is exposed to it.', pts: [
+        'LDL particles can pass through dysfunctional vascular endothelium and cause inflammation [Su 2021]',
+        { t: 'When LDL enters the artery lining, monocytes enter the subendothelium. Macrophages take up modified LDL and become foam cells named for high cholesterol load. [Su 2021]', full: 'When LDL invades the artery lining, monocytes infiltrate the subendothelial space, and macrophages take up the modified LDL particles and become foam cells, named for their high cholesterol load' },
+        'Atherosclerotic plaque formation can lead to narrowing of the artery and plaque rupture, possibly causing ischaemic or thrombotic events [Su 2021]',
+        'LDL levels have been causally linked to the risk of atherosclerotic cardiovascular disease, through both how high LDL cholesterol is and how long a person is exposed to it [Su 2021]',
+        'Raised cholesterol in the body can lead to plaque forming and building up in blood vessels, leading to atherosclerotic cardiovascular disease [Su 2021]',
+        'High cholesterol can cause cardiovascular disease, which can cause heart attacks, strokes and peripheral arterial disease [NHS]'],
+        more: [
+        'Too much cholesterol can block your blood vessels, making you more likely to have heart problems or a stroke [NHS]',
+        'Hypercholesterolaemia often lacks obvious symptoms but is a major risk factor for cardiovascular disease [Su 2021]'] },
+      { h: 'Causes and clues', section: 'Presentation', rows: [16, 19, 22, 24, 27, 29, 30, 81], bridge: 'High cholesterol does not usually cause symptoms, so a blood test is the only way to find out.', pts: [
+        { t: 'Dyslipidaemia can be primary (familial) or secondary to conditions such as diabetes, thyroid disease, obesity or unhealthy lifestyle. Secondary is more common. [Merćep 2022]', full: 'Dyslipidaemias are divided into primary (familial) dyslipidaemias and dyslipidaemias secondary to other conditions such as diabetes mellitus, thyroid disease, obesity or an unhealthy lifestyle; the secondary ones are more common' },
+        'Primary dyslipidaemias are caused by a genetic defect of a single gene (monogenic) or of several genes (polygenic) [Merćep 2022]',
+        'High cholesterol can also be caused by eating fatty food, not exercising enough, being overweight, smoking and drinking alcohol [NHS]',
+        'High cholesterol can run in families [NHS]',
+        'High cholesterol does not usually cause symptoms; you can only find out if you have it from a blood test [NHS]',
+        'Very high cholesterol levels, usually seen in familial hypercholesterolaemia, can show as xanthomas and corneal arcus [Su 2021]'],
+        more: [
+        { t: 'For primary dyslipidaemia, family history is very important alongside exam, which can often find xanthomas (lipid deposits in skin and sometimes under it). [Merćep 2022]', full: 'In evaluating primary dyslipidaemias, family history is of great importance, together with a physical examination, which can often reveal xanthomas (deposits of lipid in the skin and sometimes the tissue under it)' },
+        'Raised lipoprotein(a) is an independent risk factor for atherosclerosis and cardiovascular disease; Lp(a) is an LDL cholesterol variant that contains apolipoprotein(a) [Merćep 2022]'],
+        table: { cap: 'Primary and secondary dyslipidaemia', head: ['Type', 'Cause'], rows: [
+          ['Primary (familial)', 'A genetic defect of a single gene (monogenic) or of several genes (polygenic)'],
+          ['Secondary (more common)', 'Other conditions such as diabetes mellitus, thyroid disease or obesity, or an unhealthy lifestyle']], src: 'Merćep 2022', rule: 'Distinguish a genetic cause in primary dyslipidaemia from a cause such as another condition or an unhealthy lifestyle in secondary dyslipidaemia.' } },
+      { h: 'How to assess risk', section: 'Investigations', rows: [31, 32, 34, 35, 38, 40, 42], bridge: 'Blood cholesterol levels are one part of the estimate of cardiovascular risk.', pts: [
+        'A GP might suggest a cholesterol test because of your age, weight or a condition you have (like high blood pressure or diabetes) [NHS]',
+        'For a cholesterol test, blood will usually be taken from your arm with a needle and sent to a lab, and you should get the result in a few days [NHS]',
+        'A cholesterol test can be done by pricking your finger, putting a drop of blood on a strip of paper and putting it into a machine that checks cholesterol in a few minutes [NHS]',
+        'For the levels a cholesterol test measures, it does not make much difference whether you have eaten before your test or not [NHS]',
+        'A GP uses your cholesterol levels together with other factors, such as your age, blood pressure and health conditions, to estimate your risk of cardiovascular disease [NHS]',
+        'A good target cholesterol level for you depends on things like your age, whether you have any health conditions and your risk of cardiovascular disease [NHS]'],
+        more: [
+        'Cholesterol levels may be lower or higher if you have been ill, are taking some medicines, or have recently had a baby [NHS]'] },
+      { h: 'When treatment changes', section: 'Management', rows: [43, 44, 47, 48, 50, 52, 53, 55, 84, 89], bridge: 'Medicine might be needed if cholesterol has not gone down after diet and lifestyle changes, or if the risk of a heart attack or stroke is high.', pts: [
+        'High cholesterol can be lowered by eating healthily and getting more exercise; some people also need to take medicine [NHS]',
+        'To reduce cholesterol, try to cut down on fatty food, especially food with saturated fat; you can still have foods with unsaturated fat [NHS]',
+        'Medicine to lower cholesterol might be needed if your cholesterol has not gone down after changing your diet and lifestyle, or you are at high risk of a heart attack or stroke [NHS]',
+        'Statins are the most common medicine for high cholesterol; they reduce the amount of cholesterol your body makes [NHS]',
+        { t: 'Statins may be offered in CVD, or at higher CVD risk if healthy lifestyle changes did not help or are unlikely to help alone, to cut heart attack/stroke risk. [NHS]', full: 'Statins may be offered if you are at higher risk of cardiovascular disease and healthy lifestyle changes have not helped or are unlikely to help on their own, or you already have cardiovascular disease (to reduce the risk of a heart attack or stroke)' },
+        'A meta-analysis showed a dose-dependent reduction in the risk of major cardiovascular events, proportional to the reduction in LDL cholesterol from treatment [Su 2021]'],
+        more: [
+        { t: 'EMA-approved statins (listed in full wording) inhibit HMG-CoA reductase, blocking endogenous cholesterol synthesis and lowering serum LDL cholesterol. [Merćep 2022]', full: 'Statins approved by the EMA (atorvastatin, simvastatin, rosuvastatin, fluvastatin, pitavastatin, lovastatin and pravastatin) act as antagonists of HMG-CoA reductase; inhibiting the enzyme blocks the body\'s own cholesterol synthesis pathway, lowering serum LDL cholesterol' },
+        'Statins have been observed to stabilise atherosclerotic plaques and decrease the risk of cardiovascular events [Merćep 2022]',
+        'Statins are usually taken long term, to keep the risk of a heart attack or stroke as low as possible with age [NHS]',
+        'Dyslipidaemias are still unrecognised and undertreated in low-income countries, where statins are inaccessible to broad segments of the world\'s population [Merćep 2022]'] },
+      { h: 'Using statins safely', section: 'Management', rows: [57, 58, 59, 60, 63, 85], bridge: 'If a statin seems to cause side effects, a doctor checks what is causing the symptoms and may prescribe another statin or change the dose.', pts: [
+        { t: 'Most can take statins. They should not be taken in severe liver disease, pregnancy, when trying to conceive or at childbearing age without contraception. [NHS]', full: 'Most people can take statins, but statins should not be taken by people who have severe liver disease, are pregnant or trying to get pregnant, or are of childbearing age and not using contraception' },
+        'Common side effects of statins include headaches, dizziness, feeling sick, feeling more tired or weaker than usual, flatulence, constipation or diarrhoea, muscle pain and sleep problems [NHS]',
+        'If you think your medicine is causing side effects, talk to a doctor, who will check what is causing your symptoms and may prescribe another statin or change your dose [NHS]',
+        'Statins are generally well tolerated but can have significant adverse effects, including myopathy and rhabdomyolysis [Merćep 2022]',
+        'Stopping statins may affect your cholesterol levels; talk to a doctor or pharmacist before stopping [NHS]'],
+        more: [
+        'Taking statins with other medicines, herbal remedies or some foods or drinks can stop the medicines working properly or increase the risk of side effects [NHS]'] },
+      { h: 'How other medicines work', section: 'Management', rows: [66, 67, 70, 72, 73, 74, 76], bridge: 'Other medicines may be used if statins do not work or cannot be taken.', pts: [
+        { t: 'If statins fail or cannot be taken, ezetimibe tablets (sometimes with bempedoic acid) or injections (e.g. alirocumab, evolocumab, inclisiran) may be used. [NHS]', full: 'Other medicines for high cholesterol may be used if statins do not work or you cannot take them, including tablets such as ezetimibe (sometimes with bempedoic acid) and injections such as alirocumab, evolocumab and inclisiran' },
+        { t: 'Ezetimibe blocks NPC1L1 in the small intestine, inhibiting cholesterol absorption. Less cholesterol reaches the liver and clearance from blood rises. [Merćep 2022]', full: 'Ezetimibe inhibits cholesterol absorption by blocking the NPC1L1 sterol transporter in the small intestine, which lowers cholesterol reaching the liver and increases clearance of cholesterol from the blood' },
+        'Bempedoic acid inhibits ATP citrate lyase, an enzyme upstream of HMG-CoA reductase, which prevents cholesterol synthesis and indirectly increases LDL receptors, increasing LDL clearance [Merćep 2022]',
+        'Inclisiran is a small interfering RNA that cuts PCSK9 messenger RNA, reducing PCSK9 production, which upregulates LDL receptors and lowers circulating LDL cholesterol [Merćep 2022]',
+        { t: 'Ezetimibe is second-line with a statin. PCSK9 inhibitors come next if the combination is insufficient or the risk of major cardiovascular events is high. [Merćep 2022]', full: 'Ezetimibe is the second-line treatment in combination with statins, with PCSK9 inhibitors next when statin plus ezetimibe is not enough or patients are at high risk of major cardiovascular events' },
+        'Both monoclonal antibody PCSK9 inhibitors are safe, with an injection site reaction as the most common adverse effect [Merćep 2022]'],
+        more: [
+        'For PCSK9 inhibitors, the most limiting factor for wider use is their cost at the moment [Merćep 2022]'] }
+    ],
+    remember: [
+      'Both the level of LDL cholesterol and how long someone is exposed to it have a causal link to atherosclerotic cardiovascular risk.',
+      'High cholesterol does not usually cause symptoms. A blood test is how to find out if you have it.',
+      'Statins are the most common medicine for high cholesterol and reduce how much cholesterol the body makes.'
+    ],
+    predict: { q: 'Which pair describes LDL exposure linked causally to atherosclerotic cardiovascular risk?', opts: ['LDL level and duration of exposure', 'LDL level and HDL transport', 'Duration of exposure and HDL transport'], a: 0, step: 1, why: 'LDL levels have been causally linked to atherosclerotic cardiovascular disease through both how high LDL cholesterol is and how long a person is exposed to it.', rows: [6, 11] },
+    explain: { q: 'Explain how ezetimibe changes cholesterol handling.', check: ['Blocks the NPC1L1 sterol transporter in the small intestine and inhibits cholesterol absorption', 'Less cholesterol reaches the liver and more cholesterol is cleared from the blood'], rows: [67] },
+    sources: [
+      { t: 'What is high cholesterol? - High cholesterol, www.nhs.uk (updated 2026-03-13). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/high-cholesterol/' },
+      { t: 'Merćep I, Strikić D, Slišković AM et al. New Therapeutic Approaches in Treatment of Dyslipidaemia—A Narrative Review. Pharmaceuticals. 2022. https://doi.org/10.3390/ph15070839. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ph15070839' },
+      { t: 'Cholesterol levels - High cholesterol, www.nhs.uk (updated 2026-03-13). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/high-cholesterol/cholesterol-levels/' },
+      { t: 'Su L, Mittal R, Ramgobin D et al. Current Management Guidelines on Hyperlipidemia: The Silent Killer. Journal of Lipids. 2021. https://doi.org/10.1155/2021/9883352. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1155/2021/9883352' },
+      { t: 'Statins, www.nhs.uk (updated 2026-05-05). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/medicines/statins/' },
+      { t: 'Getting tested - High cholesterol, www.nhs.uk (updated 2026-03-13). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/high-cholesterol/getting-tested/' },
+      { t: 'How to lower your cholesterol - High cholesterol, www.nhs.uk (updated 2026-03-13). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/high-cholesterol/how-to-lower-your-cholesterol/' },
+      { t: 'Medicines for high cholesterol - High cholesterol, www.nhs.uk (updated 2026-03-13). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/high-cholesterol/treatment/' }
+    ],
+    gaps: [
+      { t: 'UK numerical cardiovascular-risk cut-offs, treatment targets and follow-up blood tests after starting treatment' },
+      { t: 'Referral criteria and cascade testing for familial hypercholesterolaemia, including management in children' },
+      { t: 'A structured assessment of possible statin-related muscle symptoms' },
+      { t: 'A treatment pathway for very high triglycerides and pancreatitis prevention' }
+    ]
+  },
+  // built:Hyperlipidaemia:end
+  // built:Systemic lupus erythematosus:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Systemic lupus erythematosus': {
+    shape: 'presentation',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers what lupus is, symptoms and flares, severity, assessment, monitoring and management. The gaps list specific diagnostic tests, prescribing and complication details outside the agreed statements.',
+    idea: 'Lupus is an autoimmune condition in which the immune system attacks healthy parts of the body. Symptoms often flare and settle, and severe lupus can cause life-threatening damage to the heart, lungs, brain or kidneys.',
+    steps: [
+      { h: 'What lupus is', section: 'Pathophysiology', rows: [2, 3, 4, 5, 6], pts: [
+        'Systemic lupus erythematosus (lupus) is a long-term condition causing joint pain, skin rashes and tiredness [NHS]',
+        'Lupus is an autoimmune condition, which means the immune system (the body\'s natural defence system) attacks healthy parts of the body [NHS]',
+        'Lupus is not contagious [NHS]',
+        'The causes of lupus are not fully understood; possible causes include viral infection, certain medicines, sunlight, puberty, childbirth and menopause [NHS]',
+        'Lupus affects more women than men, and is more common in women with an African, Caribbean, Asian or Chinese background [NHS]'] },
+      { h: 'How symptoms and flares vary', section: 'Presentation', rows: [7, 8, 9, 10], bridge: 'Lupus symptoms often worsen for a time and then settle. Some people have constant symptoms.', pts: [
+        { t: 'Main lupus symptoms include joint/muscle pain, extreme tiredness despite rest and rashes usually after sun exposure, often over the nose and cheeks. [NHS]', full: 'The main symptoms of lupus include joint and muscle pain; extreme tiredness that will not go away however much the person rests; and rashes that usually come on after being in the sun, often over the nose and cheeks' },
+        { t: 'Lupus often flares, with worse symptoms for a few weeks or sometimes longer before they settle (remission). Why they flare or settle is unknown. [NHS]', full: 'Lupus often flares up (relapses), with symptoms becoming worse for a few weeks, sometimes longer, and then settling down (remission); the reason why symptoms flare up or settle down is not known' },
+        'Some people with lupus do not notice any difference between flare-ups and remission, and their symptoms are constant [NHS]'],
+        table: { cap: 'Other symptoms that may occur in lupus', head: ['Where or how they show', 'Symptoms'], rows: [
+          ['Head, mouth and hair', 'Headaches, mouth ulcers or hair loss'],
+          ['General', 'High temperature, weight loss or swollen glands, usually in the neck, armpits or groin'],
+          ['Mood and pain', 'Depression and anxiety, or chest or tummy pain'],
+          ['Fingers and toes', 'Raynaud\'s involves changes in colour when cold, anxious or stressed']], src: 'NHS' } },
+      { h: 'How severity differs', section: 'Complications', rows: [11, 20], bridge: 'Symptoms can improve if treatment starts early.', pts: [
+        'Lupus has no cure, but symptoms can improve if treatment starts early, and lupus is better managed if it is found and treated early [NHS]'],
+        table: { cap: 'Mild, moderate and severe lupus', head: ['Severity', 'Features'], rows: [
+          ['Mild', 'Joint and skin problems and tiredness'],
+          ['Moderate', 'Inflammation of other parts of the skin and body, including the lungs, heart and kidneys'],
+          ['Severe', 'Inflammation with severe damage to the heart, lungs, brain or kidneys, which can be life-threatening']], src: 'NHS', rule: 'The severity groups reflect which parts of the body are affected and whether there is severe organ damage.' } },
+      { h: 'How doctors assess and monitor lupus', section: 'Investigations', rows: [12, 13, 14, 15], bridge: 'Assessment can take work because symptoms may resemble those of other conditions.', pts: [
+        'Lupus is not always easy to diagnose, because its symptoms can be similar to those of other conditions [NHS]',
+        { t: 'GPs usually test blood when assessing lupus and may diagnose it when high levels of a certain antibody occur alongside typical symptoms. [NHS]', full: 'A GP assessing a person for lupus will usually do some blood tests, and may diagnose lupus if the tests show high levels of a certain type of antibody and the person also has the typical symptoms of lupus' },
+        'A person being assessed for lupus might be referred for X-rays and scans of the heart, kidneys and other organs if the doctor thinks they might be affected [NHS]',
+        'A person with confirmed lupus is advised to have regular checks and tests, such as blood tests to check for anaemia and urine tests to check for kidney problems [NHS]'] },
+      { h: 'How lupus is managed', section: 'Management', rows: [16, 17, 18, 19, 21], bridge: 'Medicines may address different symptoms and organ problems, and severe lupus sometimes needs medicines that control immune activity.', pts: [
+        { t: 'Lupus therapy may include anti-inflammatories e.g. ibuprofen, hydroxychloroquine for fatigue/skin/joints, steroid tablets/injections/creams for nephritis/rash. [NHS]', full: 'Treatment for lupus may include anti-inflammatory medicines like ibuprofen; hydroxychloroquine for fatigue and skin and joint problems; and steroid tablets, injections and creams for kidney inflammation and rashes' },
+        'Immunosuppressant or biological medicines are sometimes used to treat severe lupus; they help to calm or control the body\'s immune system [NHS]',
+        'A person with lupus should not smoke: smoking makes lupus worse, so it is important to stop [NHS]',
+        'A person with lupus should not sit in direct sunlight or spend a lot of time in rooms with fluorescent lights [NHS]',
+        { t: 'Lupus can cause pregnancy complications. See a doctor before trying to get pregnant to discuss risks and check whether medicines need changing. [NHS]', full: 'Lupus can cause complications in pregnancy; a person with lupus should see a doctor before trying to get pregnant, who can discuss the risks and check whether their medicine needs to be changed' }] }
+    ],
+    remember: [
+      'In lupus the body\'s immune system attacks healthy parts of the body.',
+      'Symptoms often flare and settle, and some people have constant symptoms.',
+      'After lupus is confirmed, regular checks may include blood tests for anaemia and urine tests for kidney problems.'
+    ],
+    predict: { q: 'What makes lupus an autoimmune condition?', opts: ['The immune system attacks healthy parts of the body', 'The condition passes from person to person'], a: 0, step: 0, why: 'In lupus the body\'s natural defence system attacks healthy parts of the body.', rows: [3, 4] },
+    explain: { q: 'What are blood and urine checks used for after lupus is confirmed?', check: ['Blood tests can check for anaemia', 'Urine tests can check for kidney problems'], rows: [15] },
+    sources: [
+      { t: 'Lupus, www.nhs.uk (updated 2023-07-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/lupus/' }
+    ],
+    gaps: [
+      { t: 'Named lupus subtypes, disease classification criteria and differentiating lupus from other multisystem conditions' },
+      { t: 'Specific antibodies, complement and inflammatory markers and their interpretation, including when assessing a possible flare or infection' },
+      { t: 'Detailed assessment and treatment of kidney involvement, including urine quantification and biopsy criteria' },
+      { t: 'Medicines by disease severity, drug safety monitoring and eye screening on hydroxychloroquine' },
+      { t: 'Specific complications of pregnancy, antibody screening and preventive management' },
+      { t: 'Clotting complications and the longer-term cardiovascular and infection risks' }
+    ]
+  },
+  // built:Systemic lupus erythematosus:end
+  // built:Stroke:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Stroke': {
+    shape: 'emergency',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers emergency recognition, stroke types, risk factors, assessment, recovery and prevention. The gaps list the diagnostic and treatment decisions outside the agreed statements.',
+    idea: 'A stroke happens when blood stops flowing to part of the brain and needs urgent hospital medical help. In acute ischaemic stroke, “time is brain” refers to saving the penumbra, brain tissue that is ischaemic and still viable.',
+    steps: [
+      { h: 'How to recognise a stroke', section: 'Presentation', rows: [2, 3, 4], pts: [
+        { t: 'In stroke, blood stops reaching part of the brain. It can affect speech/movement and recovery can be long. Urgent hospital care is needed as it can be fatal. [NHS]', full: 'A stroke happens when blood stops flowing to part of the brain; it can affect speech and movement and take a long time to recover from, and needs urgent hospital medical help because it can be life-threatening' }],
+        table: { cap: 'Other signs of stroke', head: ['Where it shows', 'What it can look like'], rows: [
+          ['Movement and sensation', 'Weakness or numbness down one side of the body'],
+          ['Sight', 'Blurred vision or loss of sight in one or both eyes'],
+          ['Language and thinking', 'Difficulty speaking or thinking of words, confusion or memory loss'],
+          ['Other symptoms', 'Dizziness or falling over, a severe headache, or feeling or being sick']], src: 'NHS' },
+        flow: { cap: 'FAST for the main symptoms, which can begin suddenly', steps: [
+          { t: 'Face. One side of the face may droop, making it hard to smile.' },
+          { t: 'Arms. One arm may be weak or numb so the person cannot lift both arms fully and keep them raised.' },
+          { t: 'Speech. Speech may be slurred or sound confused.' },
+          { t: 'Time to call 999.' }], src: 'NHS' } },
+      { h: 'What interrupts blood flow', section: 'Pathophysiology', rows: [15, 16, 23], bridge: 'The type of stroke depends on what happens to the blood vessel.', pts: [
+        'An ischaemic stroke happens when a blood clot blocks blood flow to the brain, and is the most common type of stroke [NHS]',
+        'A haemorrhagic stroke occurs when a blood vessel bursts [NHS]',
+        'Neurologists\' phrase \'time is brain\' refers to saving the penumbra: ischaemic but still viable brain tissue in acute ischaemic stroke [Widimsky 2022]'],
+        table: { cap: 'Ischaemic and haemorrhagic stroke', head: ['Type', 'What happens'], rows: [
+          ['Ischaemic', 'A blood clot blocks blood flow to the brain. This is the most common type.'],
+          ['Haemorrhagic', 'A blood vessel bursts.']], src: 'NHS', rule: 'A clot that blocks blood flow causes an ischaemic stroke. A burst blood vessel causes a haemorrhagic stroke.' } },
+      { h: 'Who is at higher risk', section: 'Pathophysiology', rows: [7, 8, 9, 10, 11, 12, 13], bridge: 'Stroke can happen at any age, and some conditions increase risk.', pts: [
+        { t: 'CVD, esp. hypertension/AF, is a leading ischaemic stroke cause. Cardiologists help other specialists on acute admission and traditionally focus on prevention. [Widimsky 2022]', full: 'Cardiovascular diseases, especially hypertension and atrial fibrillation, are among the most frequent causes of ischaemic stroke, which is why cardiologists, while cooperating with other specialists during the acute admission, traditionally focused on stroke prevention' },
+        'Diabetes is one of the conditions that increase the risk of stroke [NHS]',
+        'High cholesterol is one of the conditions that increase the risk of stroke [NHS]',
+        'Stroke can happen to anyone at any age, but its risk may increase in people with sickle cell disease (SCD) [NHS]',
+        'Stroke can happen to anyone at any age, but its risk may increase in people with migraines [NHS]',
+        'Stroke can happen to anyone at any age, but its risk may increase in people who are pregnant and have pre-eclampsia [NHS]'],
+        more: [
+        'Atrial fibrillation is described among the most frequent cardiovascular causes of ischaemic stroke [Widimsky 2022]'] },
+      { h: 'How the stroke type is assessed', section: 'Investigations', rows: [14, 24, 25], bridge: 'Tests after a suspected stroke can show what type of stroke it was.', pts: [
+        { t: 'Suspected stroke prompts tests e.g. blood tests, CT/MRI/ultrasound in and around the brain, and ECG to check the heart. Tests can show the stroke type. [NHS]', full: 'If a doctor thinks someone has had a stroke, they will arrange tests such as blood tests; CT, MRI and ultrasound scans to check in and around the brain; and an ECG to check the heart, with these tests able to show the stroke type' },
+        { t: 'A review of global stroke guidance found most recommendations from high-income countries. Most omitted comorbidity, resource implications or implementation. [Mead 2023]', full: 'Among the multiple stroke guidelines globally, in a review summary most recommendations came from high-income countries, and most did not consider comorbidity, resource implications or implementation' }],
+        table: { cap: 'Stroke care with different levels of resources', head: ['Service level', 'Resources and care'], rows: [
+          ['Minimal', 'Local clinic staffed mainly by non-physicians, with scarce laboratory and diagnostic studies. Emphasis on bedside clinical skills, teaching and prevention.'],
+          ['Essential', 'Access to CT, physicians and possible acute thrombolytic therapy, with potentially limited stroke expertise.'],
+          ['Advanced', 'Multidisciplinary stroke expertise, multimodal imaging and comprehensive treatments including endovascular thrombectomy.']], src: 'Mead 2023' } },
+      { h: 'How recovery and prevention fit together', section: 'Management', rows: [19, 20, 21], bridge: 'Some stroke medicines are given long term.', pts: [
+        'Medicines for a stroke, often given long term, include anticoagulants to stop blood clots forming, medicines to lower blood pressure and statins to lower cholesterol [NHS]'],
+        table: { cap: 'What a home recovery plan after discharge may include', head: ['Area', 'Support'], rows: [
+          ['Movement and one-sided numbness', 'Physiotherapy and exercises'],
+          ['Anxiety, depression and tiredness', 'Cognitive behavioural therapy (CBT)'],
+          ['Memory, concentration, thinking and mood', 'Cognitive rehabilitation'],
+          ['Speech, swallowing or vision', 'Exercises'],
+          ['Bowel or bladder problems', 'Advice, exercises and medicines']], src: 'NHS' },
+        flow: { cap: 'Reducing the chance of another stroke', steps: [
+          { t: 'After a stroke or a TIA (mini-stroke), the risk of another stroke is higher.' },
+          { t: 'Quitting smoking, eating a balanced diet, exercising and cutting down on alcohol can lower the risk.' },
+          { t: 'Remember medicines for underlying conditions, such as high blood pressure or diabetes. Talk to a GP about any medicine problems.' }], src: 'NHS' } }
+    ],
+    remember: [
+      'FAST is face, arms, speech and time to call 999.',
+      'An ischaemic stroke involves a blood clot blocking blood flow to the brain. A haemorrhagic stroke happens when a blood vessel bursts.',
+      'After a stroke or TIA, changes such as stopping smoking, a balanced diet, exercise and less alcohol can help reduce the chance of another stroke.'
+    ],
+    predict: { q: 'What does “time is brain” refer to in acute ischaemic stroke?', opts: ['Saving affected brain tissue that is still viable', 'Reducing the chance of a later stroke during recovery'], a: 0, step: 1, why: 'The penumbra is ischaemic brain tissue that is still viable in acute ischaemic stroke.', rows: [20, 23] },
+    explain: { q: 'What do the letters in FAST prompt you to notice or do?', check: ['Face weakness or drooping and difficulty smiling', 'Arm weakness or numbness that prevents lifting and keeping both arms raised', 'Slurred or confused-sounding speech', 'Time to call 999'], rows: [3] },
+    sources: [
+      { t: 'Stroke, www.nhs.uk (updated ). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/' },
+      { t: 'Symptoms of a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/symptoms/' },
+      { t: 'Diagnosing a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/diagnosis/' },
+      { t: 'Widimsky P, Snyder K, Sulzenko J et al. Acute ischaemic stroke: recent advances in reperfusion treatment. European Heart Journal. 2022. https://doi.org/10.1093/eurheartj/ehac684. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/eurheartj/ehac684' },
+      { t: 'Causes of a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/causes/' },
+      { t: 'Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke. 2023. https://doi.org/10.1177/17474930231156753. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1177/17474930231156753' },
+      { t: 'Treatment for a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/treatment/' },
+      { t: 'Recovering from a stroke, www.nhs.uk (updated 2024-09-12). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/stroke/recovery/' }
+    ],
+    gaps: [
+      { t: 'Distinguishing stroke from TIA, seizure, migraine and other mimics, and emergency action after symptoms resolve' },
+      { t: 'Localising brain injury, the effect of lesion site, and scoring severity' },
+      { t: 'Interpreting imaging and assessment for deterioration, swallowing difficulties and acute complications' },
+      { t: 'Specific acute treatments, eligibility and treatment windows' },
+      { t: 'Individualised prevention regimens, rehabilitation pathways and long-term follow-up' }
+    ]
+  },
+  // built:Stroke:end
+  // built:Sarcoidosis:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Sarcoidosis': {
+    shape: 'presentation',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers granulomas, common sites and symptoms, investigations, acute and chronic courses, monitoring and treatment. The gaps list details of diagnosis, treatment and follow-up outside the agreed statements.',
+    idea: 'Sarcoidosis is a rare condition in which small patches of swollen tissue called granulomas develop in organs. Symptoms disappear within a few years for most people, but in some it slowly worsens and can cause organ damage.',
+    steps: [
+      { h: 'What sarcoidosis is', section: 'Pathophysiology', rows: [2, 3, 4, 5, 6, 7, 9], pts: [
+        'Sarcoidosis is a rare condition in which small patches of swollen tissue, called granulomas, develop in the organs of the body [NHS]',
+        'Sarcoidosis has no known exact cause [NHS]',
+        'Sarcoidosis is not infectious, so it cannot be passed from person to person [NHS]',
+        'Sarcoidosis is more common in women than men, and affects people from all ethnic backgrounds [NHS]'],
+        more: [
+        { t: 'Possible causes include environmental exposures (listed in full wording), viral or bacterial infections and autoimmunity (attacking one\'s own tissues/organs). [NHS]', full: 'Possible causes of sarcoidosis include exposure to substances in the environment (such as mould, wood stoves, soil, tree pollen, insecticides, silica and other substances), viral or bacterial infections, and autoimmunity (the body\'s immune system attacking its own tissues and organs)' },
+        'Genetics is a possible cause of sarcoidosis, as sarcoidosis is more common in certain groups of people, such as African-Americans, and in certain areas of the world, such as Scandinavia [NHS]',
+        'Sarcoidosis can occasionally occur in more than one family member, but there is no evidence that the condition is inherited [NHS]'] },
+      { h: 'How organ involvement shows', section: 'Presentation', rows: [11, 13, 14, 15], bridge: 'Sarcoidosis most often affects the lungs, skin and lymph nodes.', pts: [
+        'The organs sarcoidosis most often affects are the lungs, skin and lymph nodes (glands) [NHS]',
+        'The main symptoms of pulmonary sarcoidosis are shortness of breath and a persistent dry cough; some people have pain and discomfort in their chest, but this is uncommon [NHS]',
+        { t: 'Many have skin involvement, which can cause tender bumps/patches (esp. lower legs/arms) and upper-body bumps, red-brown/purple by skin colour and disease type. [NHS]', full: 'Skin involvement, which occurs in many people with sarcoidosis, can cause tender bumps or patches on the skin (particularly the lower legs and arms) as well as bumps on the upper body; these can be reddish-brown or purple, depending on skin colour and the type of sarcoidosis' },
+        { t: 'If other organs are affected, symptoms may include swollen tender glands, joint pain, sore/red eyes or arrhythmia (sites and other symptoms in full wording). [NHS]', full: 'If other organs are affected, a person with sarcoidosis may also have tender and swollen glands in the face, neck, armpits or groin; tiredness and a general feeling of being unwell; painful joints; red or sore eyes; an abnormal heart rhythm (arrhythmia); a blocked or stuffy nose; pain in the bones; kidney stones; or headache' }] },
+      { h: 'How doctors investigate', section: 'Investigations', rows: [10, 20, 21, 22], bridge: 'A chest image can help investigate suspected pulmonary sarcoidosis, and an X-ray for another reason can sometimes lead to a diagnosis.', pts: [
+        'Some people with sarcoidosis have no symptoms at all, and the condition is diagnosed after an X-ray carried out for another reason [NHS]',
+        'A person whose symptoms suggest pulmonary sarcoidosis (sarcoidosis affecting the lungs) may have a chest X-ray or a CT scan of the lungs to look for signs of the condition [NHS]',
+        { t: 'In some suspected lung cases, doctors may use a flexible camera and light down the throat to view the lungs and may take a small tissue sample for microscopy. [NHS]', full: 'In some cases of suspected pulmonary sarcoidosis, doctors may want to examine the inside of the lungs using an endoscope (a long, thin, flexible tube with a light source and a camera at the end) passed down the throat; a small sample of lung tissue may also be removed during this test to be studied under a microscope, which is known as a biopsy' },
+        'If doctors think sarcoidosis may be affecting other organs, such as the skin, heart or eyes, scans or examinations of these areas will usually be carried out [NHS]'] },
+      { h: 'How the course can differ', section: 'Complications', rows: [16, 17, 18, 19], bridge: 'Symptoms resolve within a few years in most people. For some people, sarcoidosis slowly worsens and causes organ damage.', pts: [
+        'Most people with sarcoidosis develop symptoms suddenly, but these usually clear within a few months or years and the condition does not come back; this is known as acute sarcoidosis [NHS]',
+        { t: 'A few with chronic sarcoidosis have gradual symptoms that worsen until severe. Many granulomas can form in an organ and stop it working properly. [NHS]', full: 'A few people with sarcoidosis find their symptoms develop gradually and get worse over time, to the point where they become severely affected; lots of granulomas may form in an organ and prevent it from working properly. This is known as chronic sarcoidosis' },
+        'Most people with sarcoidosis find their symptoms have disappeared within a few years of their diagnosis [NHS]',
+        { t: 'Sarcoidosis slowly worsens in some people and can cause organ damage. For example, the lungs may stop working properly, with increasing breathlessness. [NHS]', full: 'For some people with sarcoidosis, the condition slowly gets worse over time and they end up with organ damage; for example, their lungs may stop working properly, causing increasing breathlessness' }],
+        table: { cap: 'How symptoms change over time', head: ['Course', 'Onset', 'What follows'], rows: [
+          ['Acute', 'Sudden in most people', 'Symptoms usually clear within a few months or years. The condition does not come back.'],
+          ['Chronic', 'Gradual in a few people', 'Symptoms get worse over time and can be severe. Many granulomas may form in an organ and stop it working properly.']], src: 'NHS', rule: 'Symptoms begin suddenly and usually clear in acute sarcoidosis. In chronic sarcoidosis they develop gradually and get worse.' } },
+      { h: 'When treatment is needed', section: 'Management', rows: [23, 24, 25, 26, 27, 32], bridge: 'Many people need no treatment as their sarcoidosis often goes away on its own. When treatment is recommended, steroid tablets are usually used.', pts: [
+        'Sarcoidosis currently has no cure, but its symptoms can usually be managed with medicine [NHS]',
+        'Many people with sarcoidosis do not need treatment, as the condition often goes away on its own, usually within a few months or years [NHS]',
+        { t: 'Many do not need treatment as it often clears, usually in a few months/years. Doctors monitor for change, e.g. regular X-rays, breathing and blood tests. [NHS]', full: 'Many people with sarcoidosis do not need treatment, as the condition often goes away on its own, usually within a few months or years; doctors will monitor the condition of people not having treatment to check whether it is getting any better or worse without treatment; this can be done with regular X-rays, breathing tests and blood tests' },
+        { t: 'If treatment is recommended, steroid tablets are usual. They relieve symptoms and protect affected organs by reducing inflammation and preventing scarring. [NHS]', full: 'If treatment for sarcoidosis is recommended, steroid tablets are usually used; this helps relieve symptoms and prevent damage to affected organs by reducing inflammation and preventing scarring' },
+        { t: 'If steroids fall short or side effects worry, other drugs may be used. An immunosuppressant may be advised and may help symptoms by dampening immune activity. [NHS]', full: 'In sarcoidosis, other medicines may sometimes be used if steroids are not enough or there are concerns about side effects; in these cases an immunosuppressant might be recommended, which may help to improve symptoms by reducing the activity of the immune system' }],
+        more: [
+        { t: 'If sarcoidosis is resolving without treatment, lifestyle changes and OTC painkillers (e.g. paracetamol/ibuprofen) are often enough to control flare-up pain. [NHS]', full: 'When sarcoidosis is going away on its own and does not need treatment, simple lifestyle changes and over-the-counter painkillers (such as paracetamol or ibuprofen) are often all that is needed to control the pain of any flare-ups' }] },
+      { h: 'What to watch during treatment', section: 'Management', rows: [28, 29, 30, 31], bridge: 'When steroid tablets are used, doctors monitor how well treatment works. Side effects can depend on the dose and how long the medicine is used.', pts: [
+        { t: 'High-dose steroid tablets can cause weight gain or mood swings and long-term use can weaken bones (osteoporosis). In sarcoidosis, use them only when necessary. [NHS]', full: 'Steroid tablets used to treat sarcoidosis can cause side effects such as weight gain and mood swings if taken in high doses, and other side effects such as weakening of the bones (osteoporosis) if taken for a long time; they are therefore only used when necessary' },
+        { t: 'When steroid tablets are advised in sarcoidosis, a brief high dose may precede low dose for months/years. Monitor how well treatment works during this time. [NHS]', full: 'If treatment for sarcoidosis is recommended and steroid tablets are used, a person may initially be given a high dose for a short period of time, before switching to a low dose for the months or years that follow; their condition will be monitored during this time to see how well the treatment is working' },
+        { t: 'In some cases, calcium or vitamin D can help cut osteoporosis risk with long-term steroids for sarcoidosis. Take supplements only if a doctor advises them. [NHS]', full: 'In some cases of sarcoidosis treated with steroids, calcium or vitamin D supplements can help reduce the risk of osteoporosis caused by long-term use of steroid medicine, but they should be taken only if advised by a doctor' },
+        'Taking steroid medicine may increase the risk of complications, including kidney stones, in some people with sarcoidosis [NHS]'] }
+    ],
+    remember: [
+      'Sarcoidosis causes small patches of swollen tissue called granulomas in organs.',
+      'The lungs, skin and lymph nodes are the organs most often affected.',
+      'Many people need no treatment as the condition often goes away on its own, usually within a few months or years.'
+    ],
+    predict: { q: 'What develops in the organs in sarcoidosis?', opts: ['Small patches of swollen tissue called granulomas', 'Weakened bone from long-term steroid use', 'Stones in the kidney'], a: 0, step: 0, why: 'Granulomas are small patches of swollen tissue that develop in the organs in sarcoidosis.', rows: [2, 28, 31] },
+    explain: { q: 'How do steroid tablets help when treatment is recommended for sarcoidosis?', check: ['Reduce inflammation and prevent scarring', 'Relieve symptoms and help prevent damage to affected organs'], rows: [27] },
+    sources: [
+      { t: 'Sarcoidosis, www.nhs.uk (updated 2022-10-06). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/sarcoidosis/' }
+    ],
+    gaps: [
+      { t: 'Granuloma histology and how to exclude other causes of granulomas' },
+      { t: 'Specific named skin, eye, cardiac, musculoskeletal and neurological manifestations and syndromes' },
+      { t: 'Characteristic chest imaging findings and stages, lung function patterns, and interpretation of calcium and serum ACE' },
+      { t: 'Distinguishing sarcoidosis from tuberculosis, lymphoma and other multisystem diseases' },
+      { t: 'When to start treatment, detailed steroid or immunosuppressant regimens, and long-term complication surveillance' }
+    ]
+  },
+  // built:Sarcoidosis:end
+  // built:Respiratory failure:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Respiratory failure': {
+    shape: 'mechanism',
+    status: 'Written by AI from the agreed open-source statements. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers gas exchange failure, selected oxygen measurements, oxygen and non-invasive support, and effects of raised carbon dioxide. The gaps list topics outside the agreed statements.',
+    idea: 'Respiratory failure is the failure of gas exchange, including oxygenation and removal of carbon dioxide. Acute respiratory failure almost always disrupts gas exchange and may result in hypercapnia.',
+    steps: [
+      { h: 'What gas exchange fails to do', section: 'Pathophysiology', rows: [2, 3, 17], pts: [
+        'Respiratory failure is when the respiratory system fails to carry out its gas exchange functions, which include oxygenation and removing carbon dioxide [Thille 2024]',
+        'Patients with acute respiratory failure almost always develop gas exchange derangements that may result in hypercapnia [Morales-Quinteros 2019]'],
+        more: [
+        { t: 'Acute type 1 is de novo oxygenation failure, mainly due to pneumonia. It excludes hypoxaemia due to cardiogenic pulmonary oedema or chronic lung disease flares. [Thille 2024]', full: 'Acute hypoxaemic respiratory failure, also called type 1, specifically denotes oxygenation failure and refers to de novo respiratory failure, that is, excluding hypoxaemia caused by cardiogenic pulmonary oedema and exacerbations of chronic lung disease; the main cause of such de novo respiratory failure is pneumonia' }] },
+      { h: 'What oxygen is used for', section: 'Management', rows: [11, 13], bridge: 'Hypoxaemia determines the role of oxygen as a treatment.', pts: [
+        'Oxygen is a treatment for hypoxaemia, not breathlessness, and supplemental oxygen does not improve dyspnoea and breathlessness in patients who are not hypoxaemic [Thille 2024]',
+        { t: 'High FiO2 can cause respiratory failure/early death in animals (consistent data). Ventilator lung injury is established; oxygen-specific lesions hypothetical. [Thille 2024]', full: 'Animal studies have consistently shown that exposure to a high FiO2 can cause respiratory failure and early death; but whereas ventilator-induced lung injury is well established, specific lung lesions caused by oxygen toxicity remain hypothetical' }] },
+      { h: 'What effort can do during support', section: 'Complications', rows: [15, 16], bridge: 'Strong inspiratory effort can cause injury during non-invasive respiratory support.', pts: [
+        { t: 'Tidal volumes do not rise on switching from conventional to high-flow nasal oxygen. Strong efforts could still injure lungs with any non-invasive support. [Thille 2024]', full: 'Although tidal volumes do not increase when switching from conventional oxygen to high-flow nasal oxygen, patients with strong inspiratory efforts could still develop lung injury, whatever the type of non-invasive respiratory support' }],
+        table: { cap: 'Effort and injury during respiratory support', head: ['Setting', 'What the statement describes'], rows: [
+          ['Non-invasive ventilation with strong inspiratory efforts', 'Large tidal volumes may worsen lung injury by raising transpulmonary pressures.'],
+          ['Invasive mechanical ventilation in ARDS', 'Large tidal volumes are harmful.']], src: 'Thille 2024' } },
+      { h: 'What raised carbon dioxide can change', section: 'Pathophysiology', rows: [21, 22], bridge: 'Hypercapnia can change gas exchange and how the diaphragm works.', pts: [
+        'Hypercapnia potentiates hypoxic pulmonary vasoconstriction, reducing intrapulmonary shunt and improving gas exchange in normal and diseased lungs [Morales-Quinteros 2019]',
+        'Hypercapnic acidosis impairs diaphragmatic function in spontaneously breathing patients, through effects on afferent transmission by the vagal nerve [Morales-Quinteros 2019]'] }
+    ],
+    remember: [
+      'Oxygen treats hypoxaemia. Supplemental oxygen does not improve breathlessness in people without hypoxaemia.',
+      'Hypercapnic acidosis impairs diaphragmatic function in spontaneously breathing patients.'
+    ],
+    sources: [
+      { t: 'Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care. 2024. https://doi.org/10.1186/s13613-024-01389-w. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13613-024-01389-w' },
+      { t: 'Morales-Quinteros L, Camprubí-Rimblas M, Bringué J et al. The role of hypercapnia in acute respiratory failure. Intensive Care Medicine Experimental. 2019. https://doi.org/10.1186/s40635-019-0239-0. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s40635-019-0239-0' }
+    ],
+    gaps: [
+      { t: 'Blood gas definitions and thresholds for respiratory failure subtypes' },
+      { t: 'Oxygen saturation targets, escalation criteria and settings for ventilatory support' },
+      { t: 'Treatment pathways for specific causes and follow-up' }
+    ]
+  },
+  // built:Respiratory failure:end
+  // built:Pulmonary embolism:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Pulmonary embolism': {
+    shape: 'emergency',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access reviews. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers the clot and its origins, presentation, right ventricular strain, diagnostic sequence, risk and treatment, recovery and prevention. The gaps list specific diagnostic choices, treatment details and other decisions outside the agreed statements.',
+    idea: 'Pulmonary embolism is obstruction of a pulmonary artery, mostly by clot material dislodged from the lower limbs. The obstruction can strain the right ventricle, and right ventricular dysfunction is used to assess risk.',
+    steps: [
+      { h: 'What blocks the artery', section: 'Pathophysiology', rows: [2, 3, 4, 5, 12, 18, 19, 20], pts: [
+        'A pulmonary embolism happens when a blood vessel in the lungs becomes blocked, usually by a blood clot [NHS]',
+        'Pulmonary embolism (PE) is defined as the obstruction of a pulmonary artery, mostly resulting from the dislodgement of thrombotic material from the lower limbs [Leidi 2022]',
+        'A pulmonary embolism can be life-threatening if not treated quickly [NHS]',
+        { t: 'Most VTE events share one or more identifiable factors that may cause or facilitate VTE. Some occur without an apparent major reason (unprovoked). [Pastori 2023]', full: 'Most venous thromboembolism (VTE) events share one or more identifiable risk factors that may cause or facilitate the VTE, although some occur without any apparent major reason (so-called "unprovoked" VTE)' },
+        { t: 'Virchow\'s classic triad still sums up VTE: stasis, hypercoagulability, endothelial dysfunction/injury. Most commonly identified risks involve at least one. [Pastori 2023]', full: 'Virchow\'s triad has historically summarised the pathophysiology of VTE as blood flow stasis, hypercoagulability, and endothelial dysfunction and injury; it is still valid, and the most commonly identified risk factors of VTE play a role in at least one element of it' },
+        'Combined oral contraceptives and hormonal replacement therapy are established risk factors for thrombosis, both arterial and venous, with a higher incidence for venous thrombosis [Pastori 2023]'],
+        more: [
+        'A pulmonary embolism usually happens when a blood clot travels up to the lungs, causing a blockage [NHS]',
+        'Factor V Leiden (FVL) is the most prevalent inherited thrombophilia in the general population, but is rarely found in non-Caucasian populations [Pastori 2023]'] },
+      { h: 'When to suspect pulmonary embolism', section: 'Presentation', rows: [6, 7, 8, 10], bridge: 'A pulmonary embolism can produce effects ranging from no symptoms to a life-threatening emergency.', pts: [
+        'Symptoms of a pulmonary embolism include difficulty breathing that comes on suddenly, chest pain that is worse when breathing in, and coughing up blood [NHS]',
+        { t: 'People with PE may have DVT pain and swelling in leg (usually calf) or arm. Skin may look red, blue or darker (harder to see on black or brown skin). [NHS]', full: 'With a pulmonary embolism, you may also have pain and swelling in your leg (usually the calf) or arm, and the skin may become red, blue or darker than usual (harder to see on black or brown skin); these are symptoms of a blood clot, also called DVT (deep vein thrombosis)' },
+        { t: 'Urgent help for PE symptoms. Call 999 or go to A&E for sudden dyspnoea, chest/upper back pain, very fast heartbeat or passing out (PE or other serious illness). [NHS]', full: 'Someone with symptoms of a pulmonary embolism needs urgent medical help, and should call 999 or go to A&E if they have difficulty breathing which comes on suddenly, pain in the chest or upper back, a heart beating very fast, or if someone has passed out, as these could be signs of a pulmonary embolism or another serious condition' },
+        'The hemodynamic effects of pulmonary embolism (PE) can range widely, from none at all (asymptomatic) to a life-threatening medical emergency [Machanahalli 2022]'] },
+      { h: 'How the right ventricle comes under strain', section: 'Pathophysiology', rows: [24, 25, 27], bridge: 'The right ventricle normally works against low resistance. Acute massive or submassive pulmonary embolism or chronic thromboembolic pulmonary hypertension can raise its afterload.', pts: [
+        { t: 'RV suits low-resistance afterload. Acute massive/submassive PE or CTEPH raises it and may markedly impair RV function, risking haemodynamic collapse and death. [Bryce 2019]', full: 'The right ventricle is constructed to accommodate a low-resistance afterload; increases in afterload from acute massive and submassive pulmonary embolism (PE) and from chronic thromboembolic pulmonary hypertension (CTEPH) may markedly compromise its function, leading to hemodynamic collapse and death' },
+        { t: 'PE abruptly raises PA pressure then RV afterload/tension. RV dilates, LV underfills and coronary flow falls, causing RV hypoperfusion and ischaemic dysfunction. [Machanahalli 2022]', full: 'In pulmonary embolism, the abrupt increase in pulmonary artery pressure increases right ventricular afterload and right ventricular tension; as afterload rises, the right ventricle dilates, the left ventricle underfills and coronary artery blood supply falls, resulting in decreased right ventricular perfusion and dysfunction from ischaemia' },
+        { t: 'In acute PE, embolic hypoxia triggers local vasoconstriction via vasoactive mediators (e.g. serotonin, thromboxane, histamine), worsening RV afterload. [Bryce 2019]', full: 'In acute pulmonary embolus, right ventricular afterload is further worsened when hypoxia induced by the emboli causes localised vasoconstriction by stimulating the release of vasoactive mediators such as serotonin, thromboxane and histamine' }] },
+      { h: 'How diagnosis and risk assessment fit together', section: 'Investigations', rows: [11, 35, 36, 39], bridge: 'Diagnosis often combines pre-test probability assessment, D-dimer when indicated and thoracic imaging.', pts: [
+        'Diagnosis of PE often requires a sequential strategy combining a pre-test probability assessment, D-dimer measurement when indicated, and thoracic imaging [Leidi 2022]',
+        { t: 'In PE, RV dysfunction seen on CT angiography or echo is linked to adverse outcomes, so both are used to stratify risk by whether RV dysfunction is present. [Machanahalli 2022]', full: 'In pulmonary embolism (PE), right ventricular dysfunction identified by CT angiogram (CTA) or echocardiogram is associated with adverse clinical outcomes, so CTA and echocardiogram are used to risk-stratify PE by the presence of right ventricular dysfunction' },
+        { t: 'For risk stratification by RV dysfunction in PE, CT angiography and echo are used. CT angiography is more widely accessible and often the first imaging test. [Machanahalli 2022]', full: 'In risk stratifying PE based on right ventricular dysfunction, CT angiography (CTA) is more widely accessible than echocardiography (both are used) and is often the first imaging modality pursued' },
+        { t: 'BNP and NT-proBNP mark ventricular dysfunction and pressure overload. Many studies link high levels to clinical worsening in acute PE. [Machanahalli 2022]', full: 'BNP and NT-proBNP are markers of ventricular dysfunction and pressure overload, and numerous studies have linked high concentrations with clinical worsening in patients with acute pulmonary embolism' }],
+        flow: { cap: 'The diagnostic sequence often used in suspected pulmonary embolism', steps: [
+          { t: 'Assess pre-test probability' },
+          { t: 'Measure D-dimer when indicated' },
+          { t: 'Thoracic imaging' }], src: 'Leidi 2022' } },
+      { h: 'How risk changes treatment', section: 'Management', rows: [42, 43, 44, 50, 55], bridge: 'Management ranges from prompt reperfusion for high-risk acute pulmonary embolism to possible outpatient treatment in selected low-risk cases.', pts: [
+        { t: 'GP sends suspected PE to hospital. Anticoagulant injection may precede results. If confirmed, suitable tablets/injections stop clot growth and prevent new clots [NHS]', full: 'Someone a GP thinks has a pulmonary embolism is sent to hospital, where they may be given an injection of anticoagulant medicine before any test results; anticoagulants stop blood clots getting bigger and prevent new clots forming, and if tests confirm a pulmonary embolism, anticoagulant treatment starts, as tablets or injections depending on what is most suitable' },
+        'In high-risk acute pulmonary embolism, management relies on organ support and prompt reperfusion with thrombolytic therapies or percutaneous or surgical thrombectomy [Leidi 2022]',
+        'Intermediate-risk pulmonary embolism (PE) is managed mainly by systemic anticoagulation; other options include catheter-based therapy, systemic thrombolysis and surgical embolectomy [Machanahalli 2022]',
+        'Routine systemic thrombolysis in intermediate-risk pulmonary embolism (PE) is not recommended by the guidelines [Machanahalli 2022]',
+        'Outpatient treatment of pulmonary embolism (PE) appears to be safe for low-risk PE patients identified by PESI, sPESI or Hestia criteria and with no right ventricular dysfunction [Leidi 2022]'],
+        table: { cap: 'Management by pulmonary embolism risk', head: ['Risk', 'Management'], rows: [
+          ['High-risk acute PE', 'Organ support and prompt reperfusion with thrombolysis or percutaneous or surgical thrombectomy'],
+          ['Intermediate-risk PE', 'Mainly systemic anticoagulation. Other options include catheter-based therapy, systemic thrombolysis and surgical embolectomy. Routine systemic thrombolysis is not recommended.'],
+          ['Low-risk PE', 'In selected patients, outpatient treatment appears safe when PESI, sPESI or Hestia criteria identify low risk and there is no right ventricular dysfunction']], src: 'Leidi 2022; Machanahalli 2022', rule: 'High-risk acute PE calls for prompt reperfusion. Intermediate-risk PE is managed mainly with systemic anticoagulation. Outpatient care appears safe in selected PE identified as low risk by PESI, sPESI or Hestia if there is no right ventricular dysfunction.' } },
+      { h: 'Recovery and prevention', section: 'Complications', rows: [46, 60, 62], bridge: 'Someone whose pulmonary embolism is spotted and treated early should make a full recovery, and the risk of a pulmonary embolism can be lowered.', pts: [
+        'Someone with a pulmonary embolism should make a full recovery if it is spotted and treated early [NHS]',
+        { t: 'PE risk can be lowered. If someone is in hospital being treated for another condition, their team should help lower their risk of DVT. [NHS]', full: 'The risk of a pulmonary embolism can be lowered, and if someone is staying in hospital being treated for another condition, their medical team should help reduce the risk of them getting deep vein thrombosis (DVT)' },
+        'To reduce the risk of deep vein thrombosis (DVT) when travelling, people should not sit for long periods without moving or drink lots of alcohol [NHS]'] }
+    ],
+    remember: [
+      'A pulmonary embolism obstructs a pulmonary artery and mostly comes from clot material dislodged from the lower limbs.',
+      'Diagnosis often combines pre-test probability assessment, D-dimer when indicated and thoracic imaging.',
+      'High-risk acute pulmonary embolism relies on organ support and prompt reperfusion with thrombolytic therapy or percutaneous or surgical thrombectomy.'
+    ],
+    predict: { q: 'What most often blocks a pulmonary artery in pulmonary embolism?', opts: ['Clot material dislodged from the lower limbs', 'Local vasoconstriction after hypoxia', 'A rise in pulmonary arterial pressure'], a: 0, step: 0, why: 'Most pulmonary emboli result from clot material dislodged from the lower limbs.', rows: [5, 25, 27] },
+    explain: { q: 'How can the sudden pressure rise in pulmonary embolism impair right ventricular perfusion?', check: ['Pulmonary arterial pressure rises abruptly, raising right ventricular afterload and tension', 'The right ventricle dilates and the left ventricle underfills', 'Coronary blood flow falls, lowering right ventricular perfusion and causing ischaemic dysfunction'], rows: [25] },
+    sources: [
+      { t: 'Pulmonary embolism, www.nhs.uk (updated 2026-10-15). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/pulmonary-embolism/' },
+      { t: 'Leidi A, Bex S, Righini M et al. Risk Stratification in Patients with Acute Pulmonary Embolism: Current Evidence and Perspectives. Journal of Clinical Medicine. 2022. https://doi.org/10.3390/jcm11092533. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm11092533' },
+      { t: 'Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences. 2023. https://doi.org/10.3390/ijms24043169. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijms24043169' },
+      { t: 'Machanahalli Balakrishna A, Reddi V, Belford PM et al. Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management. Medicina. 2022. https://doi.org/10.3390/medicina58091186. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/medicina58091186' },
+      { t: 'Bryce YC, Perez-Johnston R, Bryce EB et al. Pathophysiology of right ventricular failure in acute pulmonary embolism and chronic thromboembolic pulmonary hypertension: a pictorial essay for the interventional radiologist. Insights into Imaging. 2019. https://doi.org/10.1186/s13244-019-0695-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13244-019-0695-9' }
+    ],
+    gaps: [
+      { t: 'What else decides whether a low-risk patient can be treated at home' },
+      { t: 'Details of clinical probability scoring, D-dimer indications and thresholds, and D-dimer sensitivity and specificity' },
+      { t: 'Choosing diagnostic thoracic imaging, including ventilation/perfusion scans, pregnancy and scarce access to scanning' },
+      { t: 'Specific ECG, chest X-ray and blood gas findings' },
+      { t: 'Differentiating pulmonary embolism from heart attack, pneumonia and pneumothorax' },
+      { t: 'Anticoagulant selection across groups and how long treatment lasts' },
+      { t: 'Recurrence, investigation for underlying cancer after an unprovoked clot, and presentation in older adults and hospital inpatients' }
+    ]
+  },
+  // built:Pulmonary embolism:end
+  // built:Infective endocarditis:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Infective endocarditis': {
+    shape: 'presentation',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers routes of infection, predisposition, symptoms, investigation, complications, recovery and prevention. The gaps list decisions about criteria, prescribing and procedures outside the agreed statements.',
+    idea: 'Infective endocarditis usually develops after bacteria or fungi reach the heart through the blood. A vegetation can sustain bloodstream infection, damage valves and send emboli elsewhere.',
+    steps: [
+      { h: 'How the infection reaches the heart', section: 'Pathophysiology', rows: [5], pts: [
+        { t: 'Endocarditis usually develops when bacteria or fungi enter blood via the mouth or skin and reach the heart, e.g. during dental work or through a cut or graze. [NHS]', full: 'Endocarditis usually develops when bacteria or fungi enter the blood through the mouth or skin and travel to the heart. Entry may occur during a dental procedure or through a cut or graze, for example' }] },
+      { h: 'Who is at higher risk', section: 'Pathophysiology', rows: [4, 7, 26], bridge: 'In low-income countries, rheumatic heart disease is reported as the principal risk factor in two-thirds of infective endocarditis cases.', pts: [
+        'In low-income countries, rheumatic heart disease is reported as the principal risk factor in two-thirds of infective endocarditis cases [Nappi 2022]',
+        'In low-income countries, streptococci cause infective endocarditis, with the oral viridans group remaining the most common cause [Nappi 2022]'],
+        table: { cap: 'Examples of factors associated with higher risk', head: ['Factor', 'Examples'], rows: [
+          ['Heart conditions', 'Heart valve disease, some types of congenital heart disease or hypertrophic cardiomyopathy'],
+          ['Devices and history', 'Artificial valve, pacemaker, implantable cardioverter defibrillator, previous heart transplant or prior endocarditis'],
+          ['Exposures', 'Working closely with farm animals or injecting illegal drugs']], src: 'NHS' } },
+      { h: 'How the infection shows', section: 'Presentation', rows: [10, 12, 14, 22], bridge: 'Symptoms often develop slowly over weeks or months. Sometimes they come on over a few days.', pts: [
+        'Endocarditis symptoms often develop slowly over weeks or months, but sometimes appear quickly over a few days [NHS]',
+        'If you have symptoms of endocarditis, get help from NHS 111 online or by calling 111 [NHS]'],
+        table: { cap: 'Symptoms and signs that may occur in endocarditis', head: ['Where or how it shows', 'What a person may notice'], rows: [
+          ['Temperature and general symptoms', 'High temperature or feeling hot, cold or shivery. Headache, marked tiredness, joint or muscle pain, frequent heavy night sweats, breathlessness, loss of appetite or unintended weight loss may also occur.'],
+          ['Skin, nails, fingers and toes', 'Small dark spots on the skin or red spots on palms or soles, which can be less obvious on brown or black skin. Dark spots or lines under the fingernails or small painful lumps on fingers or toes.'],
+          ['Other pain', 'Chest or back pain']], src: 'NHS' } },
+      { h: 'How doctors investigate', section: 'Investigations', rows: [3, 13, 24], bridge: 'When doctors suspect infective endocarditis, blood cultures and imaging are central to diagnosis.', pts: [
+        { t: 'For symptoms, doctors examine you, listen to the chest and ask about recent dental/medical procedures. Suspected endocarditis usually gets cardiology referral. [NHS]', full: 'If you have symptoms of endocarditis, a doctor will examine you, listen to your chest and ask about recent dental treatment or other medical procedures. If they suspect endocarditis, you will usually be referred to a heart specialist (cardiologist)' },
+        { t: 'Modified Duke criteria use clinical, microbiology and imaging findings. Diagnosis relies mainly on blood cultures and imaging for vegetations or complications. [Cuervo 2021]', full: 'The modified Duke criteria for infective endocarditis combine clinical, microbiological and imaging information. Diagnosis relies mainly on blood cultures and imaging tests that can detect anatomical changes such as valve vegetations or associated complications' },
+        { t: 'Pulmonary emboli on chest CT may help diagnose right-sided IE of the native tricuspid valve in IV drug use, or right-sided IE linked to a pacemaker. [Cuervo 2021]', full: 'Pulmonary emboli on chest CT may help diagnose right-sided endocarditis involving a native tricuspid valve in people who inject drugs intravenously, or right-sided endocarditis associated with a pacemaker' }] },
+      { h: 'What can go wrong', section: 'Complications', rows: [9, 21, 23], bridge: 'Damage to heart tissue or valves may require surgery.', pts: [
+        { t: 'About half with IE need surgery to remove/repair damaged heart tissue/valves. By site, pacemaker may need fitting for normal rhythm or removal/replacement. [NHS]', full: 'About half of people with endocarditis need surgery to remove or repair damaged heart tissue or valves. Depending on the site of infection, a pacemaker may need to be fitted to maintain a normal heartbeat, or an existing pacemaker may need to be removed and replaced' }],
+        table: { cap: 'Vegetations are the hallmark of infective endocarditis', head: ['What happens', 'Effect'], rows: [
+          ['The vegetation grows', 'Continuous bacteraemia with a high bacterial load can seed infections at distant sites.'],
+          ['It invades nearby structures', 'It can destroy valves and impair haemodynamics.'],
+          ['Pieces break away', 'Distant emboli can substantially affect function and prognosis.']], src: 'Cuervo 2021' },
+        flow: { cap: 'Possible stroke symptoms need an emergency response', steps: [
+          { t: 'Stroke can complicate endocarditis.' },
+          { ask: 'Does the person have possible stroke symptoms?', paths: [{ if: 'Facial weakness, potentially one-sided droop and difficulty smiling', then: 'Call 999 immediately' }, { if: 'Weakness or numbness in an arm or one side, or inability to raise and hold up both arms', then: 'Call 999 immediately' }, { if: 'Slurred or confused-sounding speech, difficulty speaking or finding words', then: 'Call 999 immediately' }, { if: 'Blurred vision or loss of sight in one or both eyes', then: 'Call 999 immediately' }] },
+          { t: 'Stroke needs immediate treatment.' }], src: 'NHS' } },
+      { h: 'How recovery and prevention fit together', section: 'Management', rows: [18, 20, 25], bridge: 'Endocarditis is more likely to recur in someone who has already had it.', pts: [
+        { t: 'During and after endocarditis recovery, regular checks and blood tests verify the infection is gone and look for damage that could lead to e.g. heart failure. [NHS]', full: 'During and after recovery from endocarditis, regular check-ups and blood tests are needed to make sure the infection has gone and look for damage that could cause other complications such as heart failure' },
+        'A person who has had endocarditis is more likely to get it again so it is important to know the symptoms and seek help quickly if symptoms suggest it has returned [NHS]'],
+        table: { cap: 'Precautions for people at higher risk of endocarditis', head: ['Area', 'Action or advice'], rows: [
+          ['Teeth and gums', 'Take care of teeth and gums and have regular dental check-ups. A doctor may recommend discussing any dental procedure in advance.'],
+          ['Cuts, grazes and hygiene', 'Clean and cover cuts and grazes properly to prevent infections. Wash hands regularly.'],
+          ['Symptoms', 'Know the symptoms of endocarditis and make sure family, friends or carers know them too.'],
+          ['Piercings and tattoos', 'Do not get any without speaking to a doctor first.']], src: 'NHS' } }
+    ],
+    remember: [
+      'Diagnosis relies mainly on blood cultures and imaging that can detect valve vegetations or associated complications.',
+      'People who have had endocarditis are more likely to get it again and should seek help quickly if symptoms suggest recurrence.'
+    ],
+    predict: { q: 'Which process can produce distant emboli in infective endocarditis?', opts: ['Pieces of the vegetation break away', 'The vegetation invades a valve where it is attached'], a: 0, step: 4, why: 'Pieces of a friable vegetation can detach and cause distant emboli.', rows: [9] },
+    sources: [
+      { t: 'Endocarditis, www.nhs.uk (updated 2026-02-16). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/endocarditis/' },
+      { t: 'Nappi F, Martuscelli G, Bellomo F et al. Infective Endocarditis in High-Income Countries. Metabolites. 2022. https://doi.org/10.3390/metabo12080682. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/metabo12080682' },
+      { t: 'Cuervo G, Escrihuela-Vidal F, Gudiol C et al. Current Challenges in the Management of Infective Endocarditis. Frontiers in Medicine. 2021. https://doi.org/10.3389/fmed.2021.641243. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fmed.2021.641243' }
+    ],
+    gaps: [
+      { t: 'Organism patterns across risk groups and settings and the differences from transient bacteraemia or non-bacterial thrombotic endocarditis' },
+      { t: 'Full modified Duke criteria, blood culture timing and assessment of culture-negative disease' },
+      { t: 'Other cardiac, peripheral and extracardiac findings and detailed imaging for complications' },
+      { t: 'Antimicrobial selection and duration, antibiotic prophylaxis and reducing injection-related risk' },
+      { t: 'Specific reasons and timelines for surgery and pacemaker management' },
+      { t: 'Diagnosis and follow-up where blood cultures or echocardiography are scarce' }
+    ]
+  },
+  // built:Infective endocarditis:end
+  // built:COPD:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'COPD': {
+    shape: 'mechanism',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and an open-access review paper. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers airway and lung damage, breathlessness, symptoms and flare-ups, assessment, and treatments and urgent help. The gaps list diagnostic thresholds, rehabilitation and management details outside the agreed statements.',
+    idea: 'Chronic obstructive pulmonary disease (COPD) involves airway and lung damage and progressive airflow limitation that is not fully reversible. As the disease progresses, dynamic hyperinflation leaves more air in the lungs after each breath out, which can make breathing in harder.',
+    steps: [
+      { h: 'How the airways and lungs change', section: 'Pathophysiology', rows: [2, 3, 4], pts: [
+        { t: 'COPD is caused by airway and lung damage, which can include inflamed main breathing tubes (chronic bronchitis) or damage to tiny lung air sacs (emphysema). [NHS]', full: 'Chronic obstructive pulmonary disease (COPD) is caused by damage to the airways and lungs, which can include inflammation of the main breathing tubes (chronic bronchitis) or damage to the tiny air sacs in the lungs (emphysema)' },
+        'COPD is characterised by progressive airflow limitation that is not fully reversible, associated with an abnormal inflammatory response of the lungs to noxious particles or gases [Rodrigues 2021]'],
+        table: { cap: 'Two changes that lungs with COPD can show', head: ['Change', 'Effect'], rows: [
+          ['Emphysema', 'Alveoli are destroyed and lung function is reduced.'],
+          ['Bronchitis', 'Mucus production increases, narrowing the airways and reducing airflow.']], src: 'Rodrigues 2021', rule: 'Emphysema reduces lung function through alveolar destruction. Bronchitis reduces airflow through mucus-related airway narrowing.' } },
+      { h: 'Why breathing takes more effort', section: 'Pathophysiology', rows: [5, 6, 7], bridge: 'Damage to alveolar walls reduces gas exchange and can limit airflow when breathing out.', pts: [
+        'Destruction of alveolar walls in emphysema leads to reduced gas exchange, permanent airspace enlargement, loss of elastic recoil, hyperinflation and expiratory flow limitation [Rodrigues 2021]',
+        'Dynamic hyperinflation in COPD puts the diaphragm at a mechanical disadvantage, leading to diaphragm dysfunction [Rodrigues 2021]'],
+        flow: { cap: 'Why inspiration becomes harder', steps: [
+          { t: 'Airflow limitation is the hallmark of COPD. Breathlessness is the main symptom and relates to increased resistive work.' },
+          { t: 'Disease progression and dynamic lung hyperinflation progressively increase the air left in the lungs after breathing out.' },
+          { t: 'The extra trapped air makes inspiration harder.' }], src: 'Rodrigues 2021' } },
+      { h: 'How symptoms and flare-ups show', section: 'Presentation', rows: [9, 10, 11], bridge: 'Symptoms usually develop gradually and get worse over time.', pts: [
+        'Symptoms of COPD include shortness of breath during or after activities that used to be easy, such as walking uphill, a persistent cough with mucus (phlegm), and frequent chest infections [NHS]',
+        'COPD symptoms usually start gradually and get worse over time. For example, in advanced COPD you may be short of breath all the time [NHS]'],
+        table: { cap: 'What can trigger flare-ups, when COPD symptoms may worsen', head: ['Source', 'Examples'], rows: [
+          ['Infection', 'Chest infections'],
+          ['Things breathed in', 'Smoke or strong smells such as cleaning products, hairspray or perfume'],
+          ['Weather and airborne triggers', 'Very hot, cold or windy weather, high pollen or high humidity']], src: 'NHS' } },
+      { h: 'How COPD is assessed', section: 'Investigations', rows: [8, 12, 13, 14, 20], bridge: 'When a GP thinks someone may have COPD, they will ask about smoking and what sort of job the person has.', pts: [
+        'When a GP suspects COPD, they will ask about smoking and what sort of job you have [NHS]',
+        'Tests for COPD may include spirometry to check how much air you breathe out, a chest X-ray and blood tests. These assess how well the lungs work and check for problems [NHS]',
+        { t: 'COPD is underdiagnosed. Official estimates are often low. Weak diagnostic standards, variable lung tests, inconsistent terms and limited government funding contribute. [Rodrigues 2021]', full: 'COPD prevalence is generally higher than estimated by health authorities, making COPD underdiagnosed. Reasons include a lack of robust diagnostic standards, variation in lung function tests, inconsistent COPD terminology and limited government funding' }],
+        more: [
+        'In developing countries, biomass exposure can be a risk factor for COPD unrelated to smoking, affecting prevention and treatment strategies [Rodrigues 2021]'],
+        table: { cap: 'COPD may be more likely in people with these exposures or histories', head: ['Area', 'Examples'], rows: [
+          ['Smoking', 'Current or past smoking, or regularly breathing other people\'s cigarette smoke'],
+          ['Work', 'A job where someone might breathe dust, fumes, chemicals or other pollution'],
+          ['Childhood lung conditions', 'A condition such as asthma as a child']], src: 'NHS' } },
+      { h: 'What treatment and urgent help can involve', section: 'Management', rows: [15, 16, 17, 19], bridge: 'Treatment can help widen the airways. More breathlessness than usual is a reason to seek urgent help.', pts: [
+        'Medicines offered for COPD symptoms may include inhalers containing medicines that help widen the airways (bronchodilators) [NHS]',
+        'People with COPD may be given a rescue pack of antibiotics and steroids to keep at home for use if they have a chest infection [NHS]',
+        'In COPD, home oxygen therapy may be offered if other treatments do not help. It involves breathing air with more oxygen than usual through a mask or tube connected to a device at home [NHS]',
+        'If you have COPD and are more short of breath than usual, ask for an urgent GP appointment or get help from NHS 111 [NHS]'] }
+    ],
+    remember: [
+      'COPD is characterised by progressive airflow limitation that is not fully reversible.',
+      'Symptoms include breathlessness during or after previously easy activities, a persistent cough with mucus and frequent chest infections.',
+      'People with COPD who are more short of breath than usual should ask for an urgent GP appointment or get help from NHS 111.'
+    ],
+    predict: { q: 'What happens to the air left in the lungs after breathing out as COPD progresses and dynamic hyperinflation increases?', opts: ['More air remains after breathing out', 'Less air remains after breathing out', 'The same amount remains after breathing out'], a: 0, step: 1, why: 'Progression and dynamic hyperinflation increase the air left in the lungs after breathing out, which makes inspiration harder.', rows: [6] },
+    explain: { q: 'How do emphysema and bronchitis affect the lungs in COPD?', check: ['Emphysema destroys alveoli and reduces lung function', 'Bronchitis increases mucus production, narrows the airways and reduces airflow'], rows: [4] },
+    sources: [
+      { t: 'Chronic obstructive pulmonary disease (COPD), www.nhs.uk (updated 2026-11-02). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/' },
+      { t: 'Rodrigues SdO, da Cunha CMC, Soares GMV et al. Mechanisms, Pathophysiology and Currently Proposed Treatments of Chronic Obstructive Pulmonary Disease. Pharmaceuticals. 2021. https://doi.org/10.3390/ph14100979. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ph14100979' }
+    ],
+    gaps: [
+      { t: 'Post-bronchodilator spirometry thresholds, grading airflow obstruction and assessing function or gas exchange' },
+      { t: 'Distinguishing COPD from asthma and heart failure, and testing for causes such as alpha-1 antitrypsin deficiency' },
+      { t: 'Smoking cessation support, vaccination and pulmonary rehabilitation pathways' },
+      { t: 'Selecting, using and stepping up inhalers or assessing eligibility for long-term oxygen' },
+      { t: 'Hospital exacerbation management, including controlled oxygen and non-invasive ventilation, and recognition of respiratory failure' }
+    ]
+  },
+  // built:COPD:end
+  // built:Asthma:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Asthma': {
+    shape: 'mechanism',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access review papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers airway changes, symptom variability, assessment, action plans, inhaler arrangements and emergency help. The gaps list specific diagnostic, prescribing and attack management details outside the agreed statements.',
+    idea: 'Inflammation and narrowing in asthma can limit airflow, with several airway changes contributing to its variability. Symptoms usually come and go and may be worse at night or early in the morning.',
+    steps: [
+      { h: 'Why the airways narrow', section: 'Pathophysiology', rows: [2, 3, 4, 5, 6], pts: [
+        'Asthma is an inflammatory disease of the airways that may result from exposure to allergens or other environmental irritants, resulting in bronchoconstriction, wheeze and shortness of breath [Hough 2020]',
+        'Airway swelling in asthma narrows the airways and causes breathing problems and asthma symptoms [NHS]',
+        'Variable airflow limitation in people with asthma results from a combination of bronchoconstriction, airway oedema, mucus secretion, airway hyper-responsiveness and airway remodelling [Hough 2020]',
+        { t: 'Asthma airflow is variably limited by bronchoconstriction, oedema, mucus, hyper-responsiveness and remodelling. Limitation may persist or become fixed in some. [Hough 2020]', full: 'In asthma, variable airflow limitation is due to bronchoconstriction, airway oedema, mucus secretion, airway hyper-responsiveness and airway remodelling in combination. In a subset of patients it may progress to persistent airflow limitation or fixed airway obstruction' }],
+        more: [
+        'Four subgroups of adults with asthma were identified: eosinophilic, neutrophilic, mixed granulocytic with both sputum eosinophils and neutrophils, and paucigranulocytic with neither [Hough 2020]'] },
+      { h: 'How symptoms vary', section: 'Presentation', rows: [7, 8, 9, 10, 11, 23, 25], bridge: 'Breathing symptoms usually come and go and may be worse at night or early in the morning.', pts: [
+        'The main symptoms of asthma are problems with breathing, such as wheezing, coughing, shortness of breath and chest tightness [NHS]',
+        'Asthma symptoms can range from mild to severe, usually come and go, and may be worse at night and early in the morning [NHS]',
+        'In people with asthma, allergies, exercise, smoke, cold air or infections are examples of things that can trigger symptoms [NHS]',
+        'Workplace exposures, such as breathing in certain chemicals, can also cause asthma [NHS]'],
+        more: [
+        'Asthma is often lifelong, although asthma in young children sometimes goes away by the time they are teenagers or adults [NHS]',
+        'Asthma prevalence, severity and mortality vary greatly by geography. Prevalence is higher in high income countries, while most asthma-related mortality occurs in low-middle income countries [Dharmage 2019]'],
+        table: { cap: 'Triggers, likelihood factors and workplace causes', head: ['Relationship to asthma', 'Examples'], rows: [
+          ['Can trigger symptoms in people with asthma', 'Allergies, exercise, smoke, cold air or infections'],
+          ['Asthma may be more likely with', 'Eczema, hay fever or food allergies, or relatives with asthma, hay fever, eczema or allergies'],
+          ['Asthma may be more likely with', 'Prematurity or low birth weight, childhood exposure to high air pollution or cigarette smoke, or childhood illnesses affecting breathing such as bronchiolitis or croup'],
+          ['Asthma may be more likely with', 'Overweight'],
+          ['Can cause asthma', 'Workplace exposures such as breathing in certain chemicals']], src: 'NHS' } },
+      { h: 'How asthma is assessed', section: 'Investigations', rows: [12, 13, 14], bridge: 'Symptoms often vary over time and breathing problems have different possible causes, so diagnosis can take time.', pts: [
+        'Asthma can take time to diagnose because symptoms often vary over time and breathing problems have different possible causes [NHS]',
+        'If you or your child have asthma symptoms, a GP or nurse will ask questions and listen to your chest [NHS]',
+        { t: 'Asthma checks may need a simple breathing test and sometimes a blood test. A handheld peak flow meter may be used at home for a few weeks to check lungs. [NHS]', full: 'To check for signs of asthma, you may need a simple breathing test and sometimes a blood test. You may also be given a handheld peak flow meter to use at home for a few weeks to check how well your lungs work' }] },
+      { h: 'How daily care is planned', section: 'Management', rows: [15, 16, 17, 18, 24], bridge: 'People with asthma should have check-ups at least yearly to see how well treatment works, including inhaler use and whether the action plan is up to date.', pts: [
+        'People with asthma should have check-ups at least yearly to see how well treatment works, including checking inhaler use and whether the asthma action plan is up to date [NHS]',
+        { t: 'Asthma team covers when/how to use meds, monitoring, trigger avoidance, symptom relief and action if worse. Take print and/or digital plan to each asthma visit. [NHS]', full: 'The asthma care team explains when and how to use medicines, how to monitor asthma, ways to avoid triggers and reduce symptoms, and what to do if symptoms worsen. These go in an action plan, provided in print, digitally or both, to take to every asthma appointment' },
+        'If inhalers fail to stop asthma symptoms, the care team may recommend a stronger inhaler or tablets that make breathing easier, such as montelukast [NHS]',
+        'If you are pregnant and have asthma, tell your doctor or midwife. Managing asthma during pregnancy is important for keeping you and your baby well [NHS]'],
+        table: { cap: 'Inhaler options that may be offered depending on symptom severity', head: ['Option', 'When it is used'], rows: [
+          ['Anti-inflammatory reliever (AIR)', 'For symptoms only'],
+          ['Maintenance and reliever therapy (MART)', 'One inhaler for daily prevention and symptom relief'],
+          ['Two separate inhalers', 'A daily preventer and a blue reliever for symptoms (a blue reliever should not be given on its own)']], src: 'NHS', rule: 'AIR is for symptoms only, MART serves both daily prevention and symptom relief, and a blue reliever should not be given on its own.' } },
+      { h: 'When an attack needs emergency help', section: 'Management', rows: [19, 21, 22], bridge: 'A severe attack with breathing difficulty can be life-threatening.', pts: [
+        'An asthma attack involves severe symptoms and difficulty breathing and can be life-threatening [NHS]',
+        'During an asthma attack, call 999 if the person starts to feel worse at any time, does not feel better after taking the maximum reliever dose, or has no asthma inhaler [NHS]',
+        'A severe asthma attack that does not get better may need hospital treatment, which may include oxygen through a mask, high doses of medicine via a nebuliser, or steroid tablets or injections [NHS]'],
+        flow: { cap: 'When to call 999 during an asthma attack', steps: [
+          { t: 'An asthma attack involves severe symptoms and difficulty breathing.' },
+          { ask: 'Does any of this apply during the attack?', paths: [{ if: 'The person starts to feel worse at any time', then: 'Call 999' }, { if: 'The person does not feel better after the maximum reliever dose', then: 'Call 999' }, { if: 'The person has no asthma inhaler', then: 'Call 999' }] },
+          { t: 'A severe attack that does not get better may need hospital treatment.' }], src: 'NHS' } }
+    ],
+    remember: [
+      'Asthma symptoms usually come and go and may be worse at night or early in the morning.',
+      'A blue reliever should not be given on its own.',
+      'Call 999 during an asthma attack if the person gets worse at any time, does not improve after the maximum reliever dose or has no asthma inhaler.'
+    ],
+    predict: { q: 'Which feature contributes to variable airflow limitation in asthma?', opts: ['Swelling of the airways', 'Feeling chest tightness'], a: 0, step: 0, why: 'Airway swelling is one of several changes that contributes to variable airflow limitation in asthma.', rows: [3, 5, 7] },
+    explain: { q: 'Explain how AIR and MART differ in when they are used.', check: ['AIR is an anti-inflammatory reliever used for symptoms only', 'MART has a daily prevention role and also gives symptom relief'], rows: [17] },
+    sources: [
+      { t: 'Hough KP, Curtiss ML, Blain TJ et al. Airway Remodeling in Asthma. Frontiers in Medicine. 2020. https://doi.org/10.3389/fmed.2020.00191. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fmed.2020.00191' },
+      { t: 'Asthma, www.nhs.uk (updated 2025-04-07). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/asthma/' },
+      { t: 'Dharmage SC, Perret JL, Custovic A. Epidemiology of Asthma in Children and Adults. Frontiers in Pediatrics. 2019. https://doi.org/10.3389/fped.2019.00246. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fped.2019.00246' }
+    ],
+    gaps: [
+      { t: 'Diagnostic thresholds, spirometry reversibility, peak-flow variability and interpretation of FeNO, blood eosinophils and bronchial challenge' },
+      { t: 'Distinguishing asthma from COPD and inducible laryngeal obstruction and how to interpret normal tests between episodes' },
+      { t: 'A full age-specific prescribing, treatment adjustment and referral pathway' },
+      { t: 'Inhaler doses and immediate treatment instructions during an asthma attack' },
+      { t: 'Diagnosis and follow-up of occupational asthma' }
+    ]
+  },
+  // built:Asthma:end
+  // built:Aortic stenosis:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Aortic stenosis': {
+    shape: 'mechanism',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access review papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers valve narrowing, pressure overload, symptoms, echocardiography, treatment, complications and access to surgery for rheumatic heart disease. The gaps list clinical signs, differentials, numerical criteria and management details outside the agreed statements.',
+    idea: 'In aortic stenosis, calcification restricts leaflet movement, narrows the valve opening and obstructs flow. Untreated left ventricular pressure overload can lead to hypertrophy, and long-term overload can eventually lead to systolic failure and congestive heart failure.',
+    steps: [
+      { h: 'What narrows the valve', section: 'Pathophysiology', rows: [2, 4, 5, 9, 11, 13, 14, 15, 17], pts: [
+        'Heart valve stenosis is when a heart valve does not open fully [NHS]',
+        'In aortic stenosis, valve calcification leads to restricted leaflet movement, a smaller valve area and obstruction to flow [Manzo 2023]',
+        'Calcific aortic stenosis is the most common valve disease in developed countries, in which valves thicken and stiffen, and in some cases nodular deposits form, limiting valve function [Zebhi 2021]',
+        'In calcific aortic stenosis, whether the underlying valve is tricuspid or bicuspid depends on age, as bicuspid valves are much more frequent in younger patients [Manzo 2023]',
+        'In aortic stenosis, calcification along the edges of the cusps leading to commissural fusion, with a triangular systolic orifice, suggests rheumatic heart disease as the cause [Manzo 2023]'],
+        more: [
+        'Aortic stenosis is the most frequent valvular heart disease worldwide, expected to increase in prevalence due to the ageing population [Manzo 2023]',
+        'Congenital aortic stenosis is rarely diagnosed in adults, as it is usually discovered in newborns or at a young age [Manzo 2023]',
+        'Old age, male sex, diabetes, coronary artery disease, chronic kidney disease, high blood pressure, high cholesterol and smoking are known to increase the risk of aortic valve calcification [Zebhi 2021]',
+        'Plasma lipoprotein (a) is an independent risk factor for aortic stenosis, identified through genome-wide association studies [Zebhi 2021]'] },
+      { h: 'What pressure overload does', section: 'Pathophysiology', rows: [19, 20, 22, 74, 76], bridge: 'When the left ventricle is under pressure overload, its muscle can thicken if the aortic stenosis is left untreated.', pts: [
+        { t: 'In untreated aortic stenosis, LV pressure overload can cause hypertrophy. Long-term overload can eventually cause systolic failure and congestive heart failure. [Zebhi 2021]', full: 'In aortic stenosis, pressure overload in the left ventricle can lead to hypertrophy when left untreated, and long-term pressure overload can eventually lead to systolic failure and congestive heart failure' },
+        { t: 'Severe AS: chronic pressure overload raises LV wall stress and causes hypertrophy, helpful early but raising O₂ demand without matching coronary capillaries. [Manzo 2023]', full: 'Severe aortic stenosis is associated with chronic pressure overload, which increases left ventricular wall stress and leads to hypertrophy of the heart muscle cells; although effective early on, this compensation increases the heart muscle\'s oxygen demand without a balanced increase in the coronary capillary network' },
+        'Cardiac damage in aortic stenosis is not limited to the aortic valve: it affects the whole cardiovascular system and can significantly alter the other heart chambers [Manzo 2023]',
+        'In severe aortic stenosis managed conservatively increasing peak velocity was associated with an incrementally higher risk of aortic valve-related death or heart failure hospitalisation [Manzo 2023]'],
+        more: [
+        'In aortic stenosis, reduced global longitudinal strain is the earliest change seen [Manzo 2023]'] },
+      { h: 'How it shows', section: 'Presentation', rows: [24, 25, 26, 27, 45], bridge: 'Severe aortic stenosis can come to attention through symptoms or a murmur, and daily activity can be limited enough to hide symptoms.', pts: [
+        'Patients with severe aortic stenosis can experience a heart murmur, chest pain, shortness of breath, tiredness and fainting (syncope) [Zebhi 2021]',
+        'Some people with heart valve disease have no symptoms, and it is sometimes found by chance when a doctor hears an unusual sound (a heart murmur) when listening to the chest [NHS]',
+        'People with severe aortic stenosis often limit their daily activities to avoid symptoms such as breathlessness, so they can be mistakenly classed as having no symptoms [Manzo 2023]',
+        { t: 'In severe AS, people who limit activity to avoid symptoms like dyspnoea can seem symptom-free. Exercise stress echo is recommended in them to reveal symptoms or abnormal BP responses. [Manzo 2023]', full: 'Patients with severe aortic stenosis can be mistakenly classed as having no symptoms because they limit daily activities to avoid symptoms such as breathlessness, so exercise stress echocardiography is recommended in them to unmask symptoms or abnormal blood pressure responses' }],
+        more: [
+        { t: 'Valve disease can cause dyspnoea, tiredness or weakness, dizziness, palpitations (sudden irregular or faster beats), ankle/foot swelling, chest pain/discomfort. [NHS]', full: 'Symptoms of heart valve disease can include shortness of breath, feeling tired or weak, feeling dizzy, heart palpitations (suddenly feeling the heart beat irregularly or faster than usual), swollen ankles and feet, and chest pain or discomfort' }] },
+      { h: 'What the echo measures', section: 'Investigations', rows: [28, 29, 30, 31, 32, 33, 35, 36], bridge: 'Echocardiography is the most important diagnostic tool when assessing aortic stenosis.', pts: [
+        'Echocardiography is the most important diagnostic tool in assessing aortic stenosis [Manzo 2023]',
+        { t: 'Start the AS echo with parasternal long- and short-axis views of the valve to see cusp count, motion, thickness and calcification and find the cause. [Manzo 2023]', full: 'Echocardiography in aortic stenosis begins by looking at the valve in parasternal long- and short-axis views to identify the number, movement, thickness and calcification of the cusps and to find the cause' },
+        'The first measurement to make when looking for aortic stenosis is the aortic jet velocity, measured with continuous-wave Doppler [Manzo 2023]',
+        'In the echocardiographic assessment of aortic stenosis severity, multiple acoustic windows should always be used to determine the highest velocity [Manzo 2023]',
+        'Aortic stenosis severity can be assessed from the flow velocity through the valve, the valve opening area and the pressure gradient across the valve [Zebhi 2021]',
+        { t: 'AS valve area should always be calculated, esp. at very low/high flow. More stable across haemodynamic states than cardiac output-dependent velocity/gradients. [Manzo 2023]', full: 'In aortic stenosis, aortic valve area should always be calculated, particularly with very low or very high flow rates, because unlike flow velocity and pressure gradients, which vary with cardiac output, it is more stable over a range of haemodynamic states' }],
+        more: [
+        { t: 'Heart valve disease tests may include heart ultrasound (echocardiogram), chest X-ray and ECG, with sensors on the chest to check the heart. [NHS]', full: 'Tests for heart valve disease may include an ultrasound scan of the heart (echocardiogram), an X-ray of the chest and an electrocardiogram (ECG), where sensors are put on the chest to check the heart' },
+        { t: 'In AS the mean valve gradient should always be measured over all of systole. It has shown better correlation with the peak-to-peak gradient at catheterisation. [Manzo 2023]', full: 'In aortic stenosis, the mean gradient across the valve should always be measured; the average gradient during the whole of systole and has been shown to correlate better with the peak-to-peak gradient obtained at cardiac catheterisation' }] },
+      { h: 'When the measurements disagree', section: 'Investigations', rows: [40, 46, 48, 49, 50], bridge: 'The criteria used to grade aortic stenosis do not always agree. Doppler and anatomy also help show where the obstruction is.', pts: [
+        'The criteria for grading aortic stenosis are not always consistent, and the proportion of patients with discordant measurements is not negligible [Manzo 2023]',
+        { t: 'CT can also assess calcific AS, showing calcification at high resolution and accurately measuring leaflet anatomy and annulus geometry. [Zebhi 2021]', full: 'Calcific aortic stenosis can also be assessed by computed tomography, which gives a high-resolution assessment of calcification and accurate measurement of leaflet anatomy and annulus geometry' },
+        'In aortic stenosis, cardiac catheterisation is used in rare cases where Doppler echocardiography measurements disagree, to measure pressure directly [Zebhi 2021]',
+        { t: 'In AS, colour and pulsed-wave Doppler plus LV outflow tract and ascending aorta anatomy distinguish valvular, supravalvular and subvalvular obstruction. [Manzo 2023]', full: 'In aortic stenosis, colour Doppler and pulsed-wave Doppler, together with anatomical evaluation of the left ventricular outflow tract and the ascending aorta, allow valvular, supravalvular and subvalvular obstruction to be told apart' },
+        { t: 'Dynamic subvalvular obstruction often linked to HCM varies in severity during the cardiac cycle and prevails mid-to-late systole with a late velocity peak. [Manzo 2023]', full: 'Dynamic subvalvular obstruction, often linked to hypertrophic cardiomyopathy, changes in severity during the cardiac cycle and prevails in mid-to-late systole, with a late peak in the velocity curve' }] },
+      { h: 'When treatment changes', section: 'Management', rows: [51, 52, 53, 54], bridge: 'Medicines have not been shown to slow calcific aortic stenosis, so treating the valve itself means repair or replacement.', pts: [
+        'People with mild heart valve disease and no symptoms may not need treatment, and usually have regular check-ups to see if the condition is getting worse [NHS]',
+        'In calcific aortic stenosis, medicines have not been shown to slow the progression of the disease or to reverse the calcification process [Zebhi 2021]',
+        'In aortic valve calcification, LDL suppression or lipid-lowering therapy with statins does not slow the progression of disease, even when given at early stages of calcification [Zebhi 2021]',
+        'At late stages of calcific aortic stenosis the only effective treatment is valve repair or replacement, as no therapies can manage the progression of calcification [Zebhi 2021]'] },
+      { h: 'How the procedures differ', section: 'Management', rows: [55, 57, 63, 65, 66, 67, 78], bridge: 'Aortic valve replacement can be surgical (SAVR) or transcatheter (TAVR).', pts: [
+        { t: 'SAVR is the most common treatment for severe calcific AS. Open-heart surgery removes calcified leaflets and fits a mechanical or bioprosthetic valve. [Zebhi 2021]', full: 'Surgical aortic valve replacement (SAVR) is the most common treatment for severe calcific aortic stenosis: open-heart surgery that replaces the valve with a mechanical or bioprosthetic valve after the calcified leaflets are removed' },
+        { t: 'TAVR is less invasive. A catheter delivers a stented valve, which expands in place to replace the calcified native aortic valve and its leaflets. [Zebhi 2021]', full: 'Transcatheter aortic valve replacement (TAVR) is a less invasive technology in which a stented valve is delivered through a catheter to the native valve and expanded to replace the calcified native aortic valve and its leaflets' },
+        { t: 'In adults with AS, balloon valvuloplasty gives no lasting improvement as renarrowing can occur. It temporarily bridges high-risk urgent cases to SAVR or TAVR. [Zebhi 2021]', full: 'Balloon aortic valvuloplasty in adults with aortic stenosis does not provide long-term improvement, as the valve can narrow again, so it is a temporary option and a bridge to SAVR or TAVR for high-risk patients needing urgent intervention' },
+        { t: 'Mechanical valves need lifelong anticoagulants against thrombosis/thromboembolism. Drugs raise bleeding, stroke, systemic embolism, tamponade and death risk. [Zebhi 2021]', full: 'Patients with mechanical heart valves need lifelong anticoagulants to prevent thrombosis and thromboembolism, but these drugs increase the risk of bleeding, stroke, systemic embolism, cardiac tamponade and death' }],
+        more: [
+        { t: 'Balloon aortic valvuloplasty dilates the narrowed native opening by passing a balloon up the femoral artery and inflating it at the stenosed valve. [Zebhi 2021]', full: 'Balloon aortic valvuloplasty is a catheter-based technique that dilates the native valve\'s narrowed opening by delivering and inflating a balloon at the site of the stenosed valve through the femoral artery' },
+        'Balloon aortic valvuloplasty is also used as a palliative option in terminal patients with under a year to live, often in the hospice population, to improve quality of life in the short term [Zebhi 2021]',
+        { t: 'SAVR remains first choice in rheumatic aortic valve disease, with less calcification in most cases, younger patients and limited evidence for TAVR. [Rwebembera 2022]', full: 'In rheumatic heart disease affecting the aortic valve surgical aortic valve replacement is still the first choice, because of less valve calcification in most cases, younger patients and limited evidence for TAVR' }] },
+      { h: 'Complications and access', section: 'Complications', rows: [69, 71, 73, 77, 79], bridge: 'Complications can follow valve disease or the procedure used to treat it.', pts: [
+        'Possible complications of heart valve disease include heart failure, atrial fibrillation, stroke and endocarditis [NHS]',
+        { t: 'AS can cause gut, skin and mucosal bleeding, partly via acquired von Willebrand syndrome (Heyde’s) from turbulent flow, often relieved after valve replacement. [Zebhi 2021]', full: 'Aortic stenosis can lead to gastrointestinal, skin and mucosal bleeding, partly due to acquired von Willebrand syndrome (Heyde\'s syndrome), which stems from turbulent flow and is often relieved once the valve is replaced' },
+        { t: 'In AS, tissue damage on TAVR deployment can cause conduction problems. Balloon-expandable valves generally need pacemakers less than self-expanding valves. [Zebhi 2021]', full: 'Conduction abnormalities after TAVR for aortic stenosis can be caused by tissue damage during valve deployment, and balloon-expandable valves generally need pacemakers less often than self-expanding valves' },
+        'Patients with symptomatic rheumatic heart disease are a burden of low-income regions where surgical treatment options are limited [Rwebembera 2022]'],
+        more: [
+        'Good dental hygiene and regular dental cleaning likely play an important role in preventing infective endocarditis and should be emphasised [Rwebembera 2022]'] }
+    ],
+    remember: [
+      'In aortic stenosis, calcification restricts leaflet movement, reduces valve area and obstructs flow.',
+      'People with severe aortic stenosis often cut back on daily activity to avoid symptoms such as breathlessness and can appear symptom-free.',
+      'In calcific aortic stenosis, medicines have not been shown to slow progression or reverse calcification.'
+    ],
+    predict: { q: 'Calcification restricts the aortic valve leaflets. Which change occurs at the valve?', opts: ['A smaller valve opening', 'An unchanged valve opening', 'A larger valve opening'], a: 0, step: 0, why: 'In aortic stenosis, calcification restricts leaflet movement, reduces valve area and obstructs flow.', rows: [17] },
+    explain: { q: 'What can left ventricular pressure overload in aortic stenosis lead to?', check: ['Hypertrophy if left untreated', 'Systolic failure and congestive heart failure can eventually follow long-term overload'], rows: [19] },
+    sources: [
+      { t: 'Heart valve disease, www.nhs.uk (updated 2025-01-22). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/heart-valve-disease/' },
+      { t: 'Manzo R, Ilardi F, Nappa D et al. Echocardiographic Evaluation of Aortic Stenosis: A Comprehensive Review. Diagnostics. 2023. https://doi.org/10.3390/diagnostics13152527. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/diagnostics13152527' },
+      { t: 'Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine. 2021. https://doi.org/10.3389/fcvm.2021.734175. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fcvm.2021.734175' },
+      { t: 'Rwebembera J, Nascimento BR, Minja NW et al. Recent Advances in the Rheumatic Fever and Rheumatic Heart Disease Continuum. Pathogens. 2022. https://doi.org/10.3390/pathogens11020179. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/pathogens11020179' }
+    ],
+    gaps: [
+      { t: 'When valve intervention is indicated in symptomatic severe aortic stenosis' },
+      { t: 'Murmur timing and radiation, pulse findings and the second heart sound, including why it softens' },
+      { t: 'Duration of the symptom-free period' },
+      { t: 'Differentiation from aortic sclerosis and other causes of chest pain or fainting' },
+      { t: 'Mechanism of exertional fainting' },
+      { t: 'Specific ECG and chest X-ray findings' },
+      { t: 'Numerical severity grades and low-gradient definitions and testing criteria' },
+      { t: 'CT calcium cut-offs for severity' },
+      { t: 'UK follow-up intervals and choosing between surgical and transcatheter replacement in UK practice' }
+    ]
+  },
+  // built:Aortic stenosis:end
+  // built:Aortic dissection:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Aortic dissection': {
+    shape: 'emergency',
+    status: 'Written by AI from the agreed open-source statements. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers the tear, anatomical types, risk factors, presentation and limitations of tests. The gaps list topics outside the agreed statements.',
+    idea: 'Blood entering the media through an intimal tear creates a flap that divides the vessel into true and false lumens. Stanford classification depends on whether the ascending aorta is involved.',
+    steps: [
+      { h: 'Where the tear leads', section: 'Pathophysiology', rows: [2, 19], pts: [
+        'Aortic dissection is a lethal condition in which an intimal tear is followed by bleeding within the aortic wall and separation of its layers into a full dissection [Yuan 2022]',
+        'In acute aortic dissection, a tear in the intima allows blood to enter the media, creating an intimal flap that divides the original vessel into true and false lumens [Yuan 2022]'] },
+      { h: 'How the types differ', section: 'Pathophysiology', rows: [3, 4], bridge: 'The location of the dissection helps classify it.', pts: [
+        { t: 'Dissection can be classified by anatomy or onset. The commonest anatomical systems are DeBakey (where the tear starts) and Stanford (ascending aorta involved or not). [Yuan 2022]', full: 'Aortic dissection can be classified in different ways by anatomy and symptom onset. The two most frequent anatomical classifications are DeBakey, based on the site of origin of the intimal tear, and Stanford, based on whether the ascending aorta is involved' },
+        { t: 'Types depend on site and/or tear origin and extent. Stanford A (DeBakey I/II) involves ascending aorta; B (IIIa/IIIb) descending thoracic and abdominal aorta. [Yuan 2022]', full: 'Aortic dissection is classified clinically by the location of the dissection and/or the origin of the intimal tear and the extent of the dissection. Stanford type A (DeBakey types I and II) involves the ascending aorta, while Stanford type B (DeBakey IIIa and IIIb) involves the descending thoracic and abdominal aorta' }],
+        table: { cap: 'Two Stanford types', head: ['Type', 'Distribution', 'DeBakey'], rows: [
+          ['A', 'Involves the ascending aorta', 'I and II'],
+          ['B', 'Involves the descending thoracic and abdominal aorta', 'IIIa and IIIb']], src: 'Yuan 2022', rule: 'Ascending aortic involvement identifies Stanford type A.' } },
+      { h: 'Who is at higher risk', section: 'Pathophysiology', rows: [6, 8], bridge: 'In pregnancy, inherited aortic disease such as Marfan syndrome is the biggest risk factor.', pts: [
+        'Syndromic heritable thoracic aortic diseases such as Marfan syndrome are the most significant risk factor for pregnancy-associated acute aortic dissection [Zhou 2022]',
+        { t: 'Pregnancy brings haemodynamic and rapid hormonal changes, raising thoracic aortic aneurysm/dissection risk. Genetic/environmental wall damage also raises risk. [Zhou 2022]', full: 'Pregnancy leads to haemodynamic changes and rapid hormonal alterations and is a risk factor for thoracic aortic aneurysms and dissections (TAD). Identified genetic variants and environmental conditions that disrupt aortic wall integrity also increase TAD risk' }] },
+      { h: 'How it can present', section: 'Presentation', rows: [9, 10, 13], bridge: 'Acute, severe tearing pain in the chest or back is the classic presentation.', pts: [
+        'The presentation of aortic dissection can vary with age, comorbidities and complexities. The classic presentation is severe, tearing pain in the chest or back with an acute onset [Yuan 2022]',
+        { t: 'Most type A cases give sudden sharp or stabbing chest pain; type B presents with local back pain or pain migrating to the abdomen, suggesting distal extension. [Yuan 2022]', full: 'Most patients with type A dissection have sudden sharp or stabbing chest pain, whereas those with type B dissection present with localised back pain or pain migrating to the abdomen, suggesting extension into the distal aorta' },
+        { t: 'Presentation varies with age, comorbidities and complexity. Examine to consider and rule out ischaemia/malperfusion of brain, viscera, organs, cord and limbs. [Yuan 2022]', full: 'The presentation of aortic dissection can vary with age, comorbidities and complexities. Physical and neurological examinations should consider and rule out other ischaemia and malperfusion, including in the brain, viscera, end organs, spinal cord and extremities' }] },
+      { h: 'What tests can miss', section: 'Investigations', rows: [17], bridge: 'D-dimer is much higher in dissection than in other causes of chest pain such as acute coronary syndrome, though not pulmonary embolism.', pts: [
+        { t: 'D-dimer is significantly higher in acute aortic dissection than in other conditions with prominent chest pain (e.g. ACS), except acute pulmonary embolism. [Yao 2021]', full: 'D-dimer levels in acute aortic dissection are significantly higher than in other diseases where chest pain is prominent, such as acute coronary syndrome, with acute pulmonary embolism as the exception' }] }
+    ],
+    remember: [
+      'Stanford type A involves the ascending aorta. Type B involves the descending aorta.',
+      'Type A dissection usually gives sudden sharp or stabbing chest pain; type B gives localised back pain or pain moving to the abdomen.'
+    ],
+    sources: [
+      { t: 'Yuan X, Mitsis A, Nienaber CA. Current Understanding of Aortic Dissection. Life. 2022. https://doi.org/10.3390/life12101606. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/life12101606' },
+      { t: 'Zhou Z, Cecchi AC, Prakash SK et al. Risk Factors for Thoracic Aortic Dissection. Genes. 2022. https://doi.org/10.3390/genes13101814. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/genes13101814' },
+      { t: 'Yao J, Bai T, Yang B et al. The diagnostic value of D-dimer in acute aortic dissection: a meta-analysis. Journal of Cardiothoracic Surgery. 2021. https://doi.org/10.1186/s13019-021-01726-1. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s13019-021-01726-1' }
+    ],
+    gaps: [
+      { t: 'How dissections that start in the arch without involving the ascending aorta are classified' },
+      { t: 'First-line imaging and escalation pathways for suspected dissection' },
+      { t: 'Medical stabilisation, operative or endovascular treatment, and follow-up' },
+      { t: 'Distinguishing dissection from other acute causes of chest pain using a validated pathway' }
+    ]
+  },
+  // built:Aortic dissection:end
+  // built:Acute coronary syndrome:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Acute coronary syndrome': {
+    shape: 'emergency',
+    status: 'Written by AI from the agreed open-source statements. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers heart attack mechanisms and warning signs, myocardial injury and infarction, tests, hospital treatment and recovery. The gaps list topics outside the agreed statements.',
+    idea: 'A heart attack occurs when blood flow to the heart is blocked. Myocardial infarction is death of myocardial cells after prolonged ischaemia.',
+    steps: [
+      { h: 'How infarction happens', section: 'Pathophysiology', rows: [2, 4, 5, 6, 7], pts: [
+        'A heart attack occurs when blood flow to the heart is blocked; it can be life-threatening and needs emergency hospital treatment [NHS]',
+        'A heart attack is usually caused by a blood clot preventing enough blood from reaching the heart [NHS]',
+        'Myocardial infarction is pathologically defined as myocardial cell death due to prolonged myocardial ischaemia, meaning inadequate oxygen supply to the myocardium [DeFilippis 2019]',
+        'Type 1 myocardial infarction is a primary coronary arterial event caused by atherothrombotic plaque rupture or erosion [DeFilippis 2019]'],
+        table: { cap: 'Mechanisms of myocardial infarction', head: ['Type', 'Cause'], rows: [
+          ['Type 1', 'A primary coronary arterial event caused by atherothrombotic plaque rupture or erosion.'],
+          ['Type 2', 'Acute myocardial oxygen supply–demand imbalance without atherothrombosis. Reduced perfusion or increased demand can contribute.']], src: 'DeFilippis 2019', rule: 'Atherothrombotic plaque rupture or erosion identifies the type 1 mechanism; type 2 is an acute imbalance without atherothrombosis.' } },
+      { h: 'How it can present', section: 'Presentation', rows: [3, 21, 22], bridge: 'A heart attack is life-threatening and can be fatal.', pts: [
+        'A heart attack is life-threatening and cannot always be treated; there is a chance the affected person may die [NHS]'],
+        more: [
+        { t: 'Heart attack risk is higher with smoking, high blood pressure or cholesterol, a close relative with prior heart attack, diabetes, overweight or obesity. [NHS]', full: 'A heart attack is more likely in people who smoke, have high blood pressure or high cholesterol, have a close relative who has had a heart attack, have diabetes, or live with overweight or obesity' }],
+        table: { cap: 'Possible heart attack symptoms', head: ['Feature', 'Examples'], rows: [
+          ['Chest and spreading pain', 'Crushing or squeezing chest pain that may spread to the arm, neck or jaw.'],
+          ['Breathing and digestion', 'Breathlessness, nausea or vomiting, indigestion with chest burning or feeling full or bloated.'],
+          ['Other changes', 'Sweating and pale, blue or grey skin, which may be easier to see on the palms in black or brown skin.']], src: 'NHS' } },
+      { h: 'When to get emergency help', section: 'Management', rows: [2, 16], bridge: 'A heart attack can be life-threatening and needs emergency hospital treatment.', pts: [
+        'A heart attack occurs when blood flow to the heart is blocked; it can be life-threatening and needs emergency hospital treatment [NHS]'],
+        flow: { cap: 'Possible heart attack', steps: [
+          { ask: 'Tight or squeezing chest pain, pain spreading to arms, neck or jaw, severe breathing difficulty, pale/blue/grey lips or skin, or someone who has passed out and is not responding normally?', paths: [{ if: 'Any of these signs', then: 'Call 999. Do not drive yourself to A&E. The call handler will advise you.' }] },
+          { t: 'Severe breathing difficulty includes gasping, choking or being unable to speak. Pale, blue or grey changes may be easier to see on the palms in brown or black skin.' }], src: 'NHS' } },
+      { h: 'How tests distinguish injury', section: 'Investigations', rows: [8, 9, 12, 13, 14], bridge: 'Tests for suspected heart attack include an ECG and blood tests.', pts: [
+        'To find out if someone is having a heart attack, they will need tests including an electrocardiogram (ECG) and blood tests [NHS]',
+        { t: 'On serial cardiac troponin measurement, acute myocardial injury shows dynamic changes; chronic injury shows stable or minimally changing concentrations. [DeFilippis 2019]', full: 'Myocardial injury may be acute or chronic: acute injury shows dynamic cardiac troponin changes on serial measurements, whereas chronic injury shows stable or minimally changing concentrations on serial measurements' },
+        { t: 'With acute myocardial injury, ischaemic symptoms or ischaemic ECG signs (e.g. ST changes or pathological Q waves) point to MI. [DeFilippis 2019]', full: 'In acute myocardial injury, a diagnosis of acute myocardial infarction applies when there are myocardial-ischaemia symptoms, ischaemic ECG signs such as ST-segment changes or pathological Q waves, or evidence of a new regional wall-motion abnormality' },
+        'Dynamic ST-segment changes are present in only a minority of people with myocardial infarction and cannot reliably distinguish type 1 from type 2 myocardial infarction [DeFilippis 2019]',
+        { t: 'Baseline or peak cardiac troponin cannot accurately distinguish causes of injury: ranges overlap despite differing distributions in several studies. [DeFilippis 2019]', full: 'Baseline or peak cardiac troponin levels cannot accurately distinguish myocardial-injury aetiologies because their ranges overlap, despite significant differences in distributions in several studies' }] },
+      { h: 'What hospital care and recovery can involve', section: 'Management', rows: [15, 18, 19, 20], bridge: 'After a heart attack, people usually need rest and referral to cardiac rehabilitation.', pts: [
+        { t: 'After a heart attack, people usually need rest (including time off work) and cardiac rehab referral. Rehab may be in person or remote via video calls/apps. [NHS]', full: 'After a heart attack, people usually need rest, including time off work, and referral to cardiac rehabilitation for recovery, which may be delivered in person or remotely using video calls or apps' }],
+        table: { cap: 'Tests, treatment and medicines', head: ['When', 'What may be involved'], rows: [
+          ['After initial tests show heart attack', 'Echo may check damage. Coronary angiography can locate the blockage and it may be treated at the same time. A doctor discusses what the results may mean.'],
+          ['In hospital, depending on severity', 'Medicines may treat blockage and improve flow. Angioplasty can open arteries with a stent; bypass surgery uses arteries from elsewhere to route blood around a blockage.'],
+          ['Long term after a heart attack', 'Medicines are given to treat causes and reduce recurrence risk and may include antiplatelets to help stop blockage, statins to lower cholesterol, and blood-pressure drugs such as ACE inhibitors and beta-blockers.']], src: 'NHS' } }
+    ],
+    remember: [
+      'In myocardial injury, troponin that changes on serial measurements marks acute injury; stable levels mark chronic injury. Evidence of ischaemia helps identify acute myocardial infarction.',
+      'A possible heart attack with emergency warning signs calls for 999. Do not drive yourself to A&E.'
+    ],
+    sources: [
+      { t: 'Heart attack, www.nhs.uk (updated 2026-03-31). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/heart-attack/' },
+      { t: 'DeFilippis AP, Chapman AR, Mills NL et al. Assessment and Treatment of Patients With Type 2 Myocardial Infarction and Acute Nonischemic Myocardial Injury. Circulation. 2019. https://doi.org/10.1161/CIRCULATIONAHA.119.040631. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1161/CIRCULATIONAHA.119.040631' }
+    ],
+    gaps: [
+      { t: 'Full classification and management of acute coronary syndrome subtypes' },
+      { t: 'Serial troponin cut-offs and timing, detailed ECG criteria and risk scoring' },
+      { t: 'Drug doses, reperfusion timing and the choice of emergency treatment' },
+      { t: 'Long-term follow-up and individualised rehabilitation pathways' }
+    ]
+  },
+  // built:Acute coronary syndrome:end
+  // built:Abdominal aortic aneurysm:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Abdominal aortic aneurysm': {
+    shape: 'presentation',
+    status: 'Written by AI from the agreed open-source statements. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers aortic weakness and swelling, risk, how aneurysms are found, monitoring and rupture. The gaps list topics outside the agreed statements.',
+    idea: 'An abdominal aortic aneurysm develops when the aorta weakens. It often causes no symptoms and is usually found during screening or tests for something else.',
+    steps: [
+      { h: 'How the artery changes', section: 'Pathophysiology', rows: [2, 4], pts: [
+        'An abdominal aortic aneurysm (AAA) is a swelling in the aorta, the artery that carries blood from the heart to the abdomen [NHS]',
+        'An abdominal aortic aneurysm develops when the aorta, the main artery carrying blood from the heart to the abdomen, weakens [NHS]'] },
+      { h: 'How it is found', section: 'Investigations', rows: [5, 6, 8], bridge: 'An aneurysm often causes no symptoms and is usually found during screening or another investigation.', pts: [
+        'Abdominal aortic aneurysms often cause no symptoms and are usually found at screening or during tests for another condition [NHS]',
+        'If an aneurysm grows, you might sometimes notice abdominal or back pain or a pulsing feeling in the abdomen [NHS]',
+        'An abdominal ultrasound scan is the main test for finding out whether you have an abdominal aortic aneurysm [NHS]'] },
+      { h: 'What happens during monitoring', section: 'Management', rows: [13, 14, 16, 18], bridge: 'Regular scans are usually needed to see if the aneurysm is growing.', pts: [
+        'Abdominal aortic aneurysms often enlarge over time, and regular scans are usually needed to see whether the aneurysm is growing [NHS]',
+        'If the abdominal aortic aneurysm is small, lifestyle changes such as stopping smoking and eating healthily may be recommended to help stop it growing [NHS]',
+        'Medicines to lower blood pressure and cholesterol may sometimes be needed in treating an abdominal aortic aneurysm and may help stop it getting bigger [NHS]',
+        { t: 'Other biological factors affect AAA morbidity, but diameter is the single most important rupture-risk predictor used in perioperative assessment. [Scali 2023]', full: 'Despite other biological factors implicated in abdominal aortic aneurysm morbidity, diameter remains the single most important predictor used in perioperative assessments of rupture risk' }] },
+      { h: 'When rupture is suspected', section: 'Management', rows: [7, 17], bridge: 'If an abdominal aortic aneurysm ruptures, emergency surgery is needed.', pts: [
+        'Emergency surgery is needed if an abdominal aortic aneurysm ruptures [NHS]'],
+        flow: { cap: 'When to call 999', steps: [
+          { ask: 'Sudden severe abdominal or back pain, struggling to breathe or stopped breathing, pale/grey skin, or loss of consciousness?', paths: [{ if: 'Any of these signs', then: 'Call 999. Possible rupture is life-threatening and needs hospital treatment as soon as possible.' }] },
+          { t: 'Pale or grey skin may be easier to see on the palms or soles on brown or black skin.' },
+          { t: 'Confirmed rupture requires emergency surgery.' }], src: 'NHS' } }
+    ],
+    remember: [
+      'Ultrasound is the main test for finding out whether an abdominal aortic aneurysm is present.',
+      'Possible rupture is an emergency needing hospital treatment as soon as possible.'
+    ],
+    sources: [
+      { t: 'Abdominal aortic aneurysm, www.nhs.uk (updated 2023-06-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/' },
+      { t: 'Scali ST, Stone DH. Modern management of ruptured abdominal aortic aneurysm. Frontiers in Cardiovascular Medicine. 2023. https://doi.org/10.3389/fcvm.2023.1323465. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fcvm.2023.1323465' }
+    ],
+    gaps: [
+      { t: 'Diagnostic diameter, size bands and surveillance intervals' },
+      { t: 'Screening eligibility and referral pathways' },
+      { t: 'Elective repair thresholds and choice of repair technique' }
+    ]
+  },
+  // built:Abdominal aortic aneurysm:end
+  // built:Mitral regurgitation:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Mitral regurgitation': {
+    shape: 'mechanism',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access review papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers backward flow, primary and secondary mechanisms, changes over time, imaging and care. The gaps list examination, grading and treatment decisions outside the agreed statements.',
+    idea: 'In isolated mitral regurgitation, left ventricular stroke volume includes forward flow into the aorta and backward flow through the mitral valve. Reduced afterload keeps ejection fraction normal or above normal until advanced disease, so ejection fraction can overestimate left ventricular contractility.',
+    steps: [
+      { h: 'Where the blood goes', section: 'Pathophysiology', rows: [2], pts: [
+        { t: 'In isolated MR, LV stroke volume is aortic flow plus mitral backflow. Lower LV afterload keeps EF normal/high until late. EF/GLS overestimate LV contractility. [Altes 2023]', full: 'In isolated mitral regurgitation, total left ventricular stroke volume includes both forward flow into the aorta and backward flow through the mitral valve. In mitral regurgitation, reduced left ventricular afterload keeps ejection fraction normal or above normal until advanced disease. Measures such as ejection fraction and global longitudinal strain therefore overestimate left ventricular contractility' }] },
+      { h: 'Why the valve leaks', section: 'Pathophysiology', rows: [3, 4, 6, 7, 8, 9], bridge: 'In secondary mitral regurgitation, changes in the left heart chambers can prevent the leaflets from meeting properly.', pts: [
+        { t: 'Secondary (functional) MR mainly reflects left chamber dysfunction. Closing/tethering imbalance impairs leaflet contact. Main types are atrial and ventricular. [Iliakis 2024]', full: 'Secondary or functional mitral regurgitation is mainly due to functional abnormalities of the left heart chambers. An imbalance between leaflet closing forces and tethering leads to poor or incomplete leaflet coaptation. Its two main forms are atrial and ventricular' },
+        'In high-income countries, the commonest cause of primary mitral regurgitation is myxomatous degeneration due to fibroelastic deficiency or Barlow\'s disease [Altes 2023]',
+        'Although the prevalence of rheumatic mitral heart disease has fallen, it remains the main cause of mitral regurgitation in low- and middle-income countries [Altes 2023]',
+        { t: 'Regional/global LV remodelling and dysfunction tether leaflets apically in ventricular functional MR, linked to many ischaemic/non-ischaemic LV myocyte diseases [Iliakis 2024]', full: 'In ventricular functional mitral regurgitation, regional or global left ventricular remodelling and dysfunction cause apical tethering of the mitral leaflets. This form is associated with many ischaemic and non-ischaemic diseases affecting left ventricular myocytes' },
+        { t: 'Less common atrial functional MR results from annular enlargement with marked left atrial dilatation and preserved left ventricular size and function. [Iliakis 2024]', full: 'Atrial functional mitral regurgitation, the less common form, results from annular enlargement associated with marked left atrial dilatation while left ventricular size and function are preserved' }],
+        table: { cap: 'Primary and secondary mitral regurgitation', head: ['Type', 'Mechanism', 'Clues'], rows: [
+          ['Primary', 'Organic leaflet abnormalities', 'Prolapse, perforation, a flail leaflet or papillary muscle rupture makes primary regurgitation relatively easy to identify'],
+          ['Secondary', 'Left ventricular dysfunction and/or high left atrial pressure', 'An imbalance between closing and tethering forces leads to poor or incomplete leaflet contact']], src: 'Altes 2023; Iliakis 2024', rule: 'Primary regurgitation involves organic leaflet abnormalities. Secondary regurgitation involves left ventricular dysfunction and/or high left atrial pressure.' } },
+      { h: 'What changes with worsening disease', section: 'Complications', rows: [5, 11, 23], bridge: 'Chronic primary mitral regurgitation first overloads the left atrium with volume and later with pressure.', pts: [
+        { t: 'Chronic primary MR overloads LA volume then pressure. LV stroke volume must offset backflow to keep forward flow. LV gradually dilates via Frank–Starling. [Altes 2023]', full: 'Chronic primary mitral regurgitation causes left atrial volume overload and later pressure overload. Left ventricular stroke volume must compensate for the regurgitant volume to maintain forward stroke volume. This gradually dilates the left ventricle through the Frank-Starling mechanism' },
+        { t: 'With advanced or acutely worsening MR (e.g. sudden chordal rupture), symptoms occur with LV systolic dysfunction and/or pulmonary hypertension. [Altes 2023]', full: 'In advanced mitral regurgitation, or after it worsens acutely, for example after sudden chordal rupture, symptoms occur alongside left ventricular systolic dysfunction and/or pulmonary hypertension' },
+        { t: 'Recent studies suggest cardiac damage staging with RV damage could add independent prognostic information in asymptomatic moderate/severe primary MR. [Altes 2023]', full: 'In patients with asymptomatic moderate or severe primary mitral regurgitation, recent studies suggest that a new staging classification of cardiac damage, which includes right ventricular damage, could provide independent and additional prognostic information' }] },
+      { h: 'How imaging guides assessment', section: 'Investigations', rows: [14, 16, 17, 26], bridge: 'Transthoracic echocardiography is the main imaging test to assess the leak and whether repair is likely.', pts: [
+        'Transthoracic echocardiography is the main imaging test for assessing the mechanism, cause, severity and likelihood of repair in mitral regurgitation [Altes 2023]'],
+        more: [
+        { t: 'Wider echo access (esp. portable) found undiagnosed rheumatic heart disease in many children/adults in low-resource settings. Global burden persists and varies. [Rwebembera 2022]', full: 'More widespread availability of echocardiography, especially portable echocardiography, identified many children and adults with undiagnosed rheumatic heart disease in low-resource settings and showed that the global burden persists and varies across settings' }],
+        table: { cap: 'Imaging roles in mitral regurgitation', head: ['Test', 'Role'], rows: [
+          ['Transthoracic echocardiography', 'Main test for mechanism, cause, severity and likelihood of repair'],
+          ['Cardiac MRI and/or transoesophageal echocardiography', 'Complement transthoracic echo if it quantifies regurgitation suboptimally or inconclusively. Transoesophageal echo also grades severity and is especially helpful for detailed lesion and mechanism assessment when planning surgery.'],
+          ['Exercise transthoracic echocardiography in primary regurgitation', 'Provides key information on clinical and haemodynamic tolerance']], src: 'Altes 2023' } },
+      { h: 'How care is planned', section: 'Management', rows: [18, 19, 20], bridge: 'The care team gives advice based on the person\'s experience of heart valve disease.', pts: [
+        { t: 'Valve disease varies by person. Care teams explain what to expect and advise on needed changes such as healthy habits and avoiding strenuous exercise. [NHS]', full: 'People experience heart valve disease differently and their care team will explain what to expect and advise about any needed changes. Advice can include healthy lifestyle changes and avoiding strenuous exercise' },
+        'People with symptoms of heart valve disease or severe heart valve disease may need medicines such as diuretics to reduce fluid build-up in the body and lungs [NHS]',
+        { t: 'Severe valve disease usually needs surgery to repair valves without serious damage or replace irreparable ones with artificial or human/animal tissue valves. [NHS]', full: 'People with severe heart valve disease usually need surgery to repair a valve that is not seriously damaged, or to replace a valve that cannot be repaired with an artificial valve or a valve made of human or animal tissue' }] },
+      { h: 'When to seek urgent or specialist help', section: 'Management', rows: [21, 22, 24], bridge: 'A GP may arrange tests or refer someone with valve disease symptoms. Pregnancy or plans for pregnancy are reasons to get advice from a heart specialist.', pts: [
+        'For symptoms of heart valve disease, a GP will listen to your heart and may arrange tests or refer you to a heart specialist (cardiologist) [NHS]',
+        { t: 'Pregnant/planning with valve disease? Get heart specialist advice. Symptoms can worsen. Safe pregnancy usually possible. Extra checks/treatment may be needed. [NHS]', full: 'If you have heart valve disease and are pregnant or want to get pregnant, it is important to get advice from a heart specialist. Pregnancy can worsen symptoms. A safe pregnancy is usually possible, though you may need extra monitoring and treatment' }],
+        flow: { cap: 'When severe breathing difficulty needs emergency help', steps: [
+          { t: 'Struggling to breathe, choking, gasping and unable to speak' },
+          { t: 'Get immediate help. Call 999 or go to A&E. Do not drive yourself. Ask someone to take you or call 999 for an ambulance.' },
+          { t: 'Bring any medicines you take.' }], src: 'NHS' } }
+    ],
+    remember: [
+      'In isolated mitral regurgitation, left ventricular stroke volume includes aortic forward flow and backflow through the valve.',
+      'Transthoracic echocardiography is the main imaging test for mechanism, cause, severity and likelihood of repair.',
+      'Severe heart valve disease usually needs surgery to repair a valve that is not seriously damaged or to replace a valve that cannot be repaired.'
+    ],
+    predict: { q: 'What makes up the total left ventricular stroke volume in isolated mitral regurgitation?', opts: ['Forward aortic flow and mitral backflow', 'Forward aortic flow alone', 'Mitral backflow alone'], a: 0, step: 0, why: 'Some blood is ejected forwards into the aorta and some goes backwards through the mitral valve.', rows: [2] },
+    explain: { q: 'Why can ejection fraction overestimate left ventricular contractility in mitral regurgitation?', check: ['Total stroke volume includes forward and backward flow in isolated mitral regurgitation', 'Reduced left ventricular afterload maintains a normal or above-normal ejection fraction until advanced disease'], rows: [2] },
+    sources: [
+      { t: 'Altes A, Vermes E, Levy F et al. Quantification of primary mitral regurgitation by echocardiography: A practical appraisal. Frontiers in Cardiovascular Medicine. 2023. https://doi.org/10.3389/fcvm.2023.1107724. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fcvm.2023.1107724' },
+      { t: 'Iliakis P, Dimitriadis K, Pyrpyris N et al. Atrial Functional Mitral Regurgitation: From Diagnosis to Current Interventional Therapies. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13175035. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/jcm13175035' },
+      { t: 'Rwebembera J, Nascimento BR, Minja NW et al. Recent Advances in the Rheumatic Fever and Rheumatic Heart Disease Continuum. Pathogens. 2022. https://doi.org/10.3390/pathogens11020179. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/pathogens11020179' },
+      { t: 'Heart valve disease, www.nhs.uk (updated 2025-01-22). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/mitral-valve-problems/' }
+    ],
+    gaps: [
+      { t: 'Characteristic murmur and examination findings and how to distinguish other valve murmurs' },
+      { t: 'ECG and chest X-ray findings' },
+      { t: 'Numerical severity criteria, surveillance and intervention thresholds' },
+      { t: 'Heart failure treatment pathways in secondary mitral regurgitation' },
+      { t: 'Criteria for catheter-based edge-to-edge repair and options for patients at high surgical risk' },
+      { t: 'A management pathway for acute severe mitral regurgitation' }
+    ]
+  },
+  // built:Mitral regurgitation:end
+  // built:Chronic kidney disease:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Chronic kidney disease': {
+    shape: 'presentation',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers causes, detection, effects beyond the kidneys, treatment and monitoring. The gaps list specific diagnostic criteria, treatment selection and referral decisions outside the agreed statements.',
+    idea: 'Chronic kidney disease is a long-term condition in which the kidneys do not work as well as they should, and early disease usually causes no symptoms. Blood and urine tests can help diagnose it, and treatment is guided by severity.',
+    steps: [
+      { h: 'What chronic kidney disease means', section: 'Pathophysiology', rows: [2, 19], pts: [
+        'Chronic kidney disease (CKD) is a long-term condition in which the kidneys do not work as well as they should [NHS]'],
+        table: { cap: 'Chronic kidney disease of unknown cause (CKDu)', head: ['Aspect', 'What the source describes'], rows: [
+          ['Cause', 'The precise causes are still debated.'],
+          ['Course', 'Associated with progressive loss of kidney function without initial symptoms until end-stage kidney failure, and ultimately death.'],
+          ['Public health', 'A worldwide hidden threat. Silent progression to end-stage kidney disease is often fatal where few patients can afford kidney replacement therapy.']], src: 'Ben 2024' } },
+      { h: 'What can damage the kidneys', section: 'Pathophysiology', rows: [6, 7, 8, 9, 10, 11, 12, 13], bridge: 'Conditions such as high blood pressure and diabetes can damage the kidneys through different mechanisms.', pts: [
+        'High blood pressure can cause CKD by putting strain over time on the kidneys\' small blood vessels and stopping the kidneys working properly [NHS]',
+        'Diabetes can cause CKD because too much glucose in the blood can damage the kidneys\' tiny filters [NHS]',
+        'High cholesterol can cause CKD through fatty deposits in the blood vessels supplying the kidneys, which can make kidney function more difficult [NHS]',
+        'Autosomal dominant polycystic kidney disease, an inherited condition with cyst growth in the kidneys, can cause CKD [NHS]',
+        'Blockages in the flow of urine, for example from kidney stones that keep coming back or an enlarged prostate, are a possible cause of CKD [NHS]',
+        'Long-term, regular use of certain medicines, such as lithium and NSAIDs, can cause CKD [NHS]'],
+        more: [
+        'Kidney infections are among the possible causes of CKD [NHS]',
+        'Glomerulonephritis, meaning kidney inflammation, can cause CKD [NHS]'] },
+      { h: 'How it is found', section: 'Investigations', rows: [3, 4, 5], bridge: 'A blood or urine test for another reason can reveal a possible kidney problem before symptoms appear.', pts: [
+        'Early kidney disease usually has no symptoms and may only be diagnosed when blood or urine tests performed for another reason show a possible kidney problem [NHS]',
+        { t: 'More advanced CKD can cause fatigue, ankle/foot/hand swelling, dyspnoea, nausea or haematuria. See a GP for persistent/worrying symptoms thought kidney-related. [NHS]', full: 'In more advanced kidney disease, symptoms can include tiredness, swollen ankles, feet or hands, shortness of breath, feeling sick and blood in the urine; people should see a GP for persistent or worrying symptoms they think could be caused by kidney disease' },
+        'CKD can be diagnosed using blood and urine tests looking for high levels of certain substances that indicate the kidneys are not working properly [NHS]'] },
+      { h: 'What else kidney disease affects', section: 'Complications', rows: [14, 16, 21], bridge: 'Chronic kidney disease carries a high risk of heart problems and can contribute to anaemia.', pts: [
+        'CKD conveys a high risk for coronary artery disease, heart failure, arrhythmias and sudden cardiac death [Zoccali 2023]',
+        { t: 'In CKD, inappropriately low erythropoietin synthesis by failing kidneys, uraemic toxin build-up, iron deficiency and inflammation all contribute to anaemia. [Zoccali 2023]', full: 'Inappropriately low erythropoietin synthesis by failing kidneys, accumulation of uremic toxins, iron deficiency and inflammation all participate in the pathogenesis of anaemia in patients with CKD' }],
+        table: { cap: 'CKD-mineral bone disorder is a systemic disorder caused by CKD. It can involve one or a combination of these abnormalities.', head: ['Area', 'Possible changes'], rows: [
+          ['Mineral metabolism', 'Abnormalities of calcium, phosphate, parathyroid hormone or vitamin D metabolism'],
+          ['Bone', 'Abnormalities of turnover, mineralisation, volume, linear growth or strength'],
+          ['Blood vessels and other soft tissues', 'Calcification']], src: 'Zoccali 2023' } }
+    ],
+    remember: [
+      'Early kidney disease usually causes no symptoms. It may be diagnosed after blood or urine tests for another reason.',
+      'Chronic kidney disease brings a high risk of coronary artery disease, heart failure, arrhythmias and sudden cardiac death.'
+    ],
+    predict: { q: 'Which pattern is usual in early kidney disease?', opts: ['No symptoms', 'Shortness of breath and swollen ankles'], a: 0, step: 2, why: 'Early kidney disease usually has no symptoms. Breathlessness and swollen ankles can occur in more advanced disease.', rows: [3, 4] },
+    explain: { q: 'How can high blood pressure and diabetes contribute to chronic kidney disease?', check: ['High blood pressure strains small kidney blood vessels over time', 'Too much glucose in the blood can damage the kidneys\' tiny filters'], rows: [6, 7] },
+    sources: [
+      { t: 'Overview - Chronic kidney disease, www.nhs.uk (updated 2023-03-22). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/kidney-disease/' },
+      { t: 'Ben Khadda Z, Lahmamsi H, El Karmoudi Y et al. Chronic Kidney Disease of Unknown Etiology: A Global Health Threat in Rural Agricultural Communities—Prevalence, Suspected Causes, Mechanisms, and Prevention Strategies. Pathophysiology. 2024. https://doi.org/10.3390/pathophysiology31040052. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/pathophysiology31040052' },
+      { t: 'Zoccali C, Mallamaci F, Adamczak M et al. Cardiovascular complications in chronic kidney disease: a review from the European Renal and Cardiovascular Medicine Working Group of the European Renal Association. Cardiovascular Research. 2023. https://doi.org/10.1093/cvr/cvad083. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/cvr/cvad083' }
+    ],
+    gaps: [
+      { t: 'Duration criteria, specific blood and urine tests, severity staging and how to assess progression' },
+      { t: 'Imaging, examination findings and how to distinguish chronic kidney disease from acute kidney injury or other causes of swelling and fatigue' },
+      { t: 'Screening and referral criteria and how to recognise or prevent acute deterioration' },
+      { t: 'Choice, timing and monitoring of specific therapies, kidney replacement and supportive care' },
+      { t: 'Management in pregnancy, childhood and other groups who need individual assessment' }
+    ]
+  },
+  // built:Chronic kidney disease:end
+  // built:Deep vein thrombosis:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Deep vein thrombosis': {
+    shape: 'presentation',
+    status: 'Written by AI from the agreed open-source statements. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers aetiology, symptoms, help-seeking, ultrasound and complications. The gaps list topics outside the agreed statements.',
+    idea: 'A deep vein thrombosis is a clot in a vein, usually in the leg. Proximal clots are far more likely to embolise than clots confined to distal calf veins.',
+    steps: [
+      { h: 'How a clot can form', section: 'Pathophysiology', rows: [2, 4, 12], pts: [
+        'Deep vein thrombosis (DVT) means a blood clot in a vein, usually in the leg [NHS]',
+        'Virchow’s triad summarises the pathophysiology of venous thromboembolism as blood flow stasis, hypercoagulability, and endothelial dysfunction and injury [Pastori 2023]',
+        { t: 'DVT is more likely after prior DVT, with HRT, combined pill or oestrogen contraception (e.g. patch/ring), or with cancer or heart failure. [NHS]', full: 'DVT is more likely if you have had DVT before, take HRT, take the combined contraceptive pill or use contraception that contains oestrogen such as the patch or vaginal ring, or have cancer or heart failure' }] },
+      { h: 'How it can show', section: 'Presentation', rows: [5, 6, 8, 9], bridge: 'A clot in the leg can cause pain and swelling.', pts: [
+        'Symptoms of DVT in the leg include throbbing pain, usually in the calf or thigh, and swelling. Pain and swelling each usually affect one leg and rarely both legs [NHS]',
+        { t: 'Leg DVT can cause swollen veins and red, blue or darker skin around the painful area, which may be harder to see on brown or black skin. [NHS]', full: 'Symptoms of DVT in the leg include red, blue or darkened skin around the painful area, which may be harder to see on brown or black skin, and swollen veins' },
+        'Pain in your lower tummy can sometimes be the only symptom of pelvic vein thrombosis, which is rare [NHS]',
+        'DVT can occasionally mimic cellulitis by causing erythema [Akram 2023]'] },
+      { h: 'When to get help', section: 'Management', rows: [16, 17], bridge: 'Chest pain or shortness of breath changes the urgency in someone with DVT symptoms.', pts: [
+        'Anyone who thinks they have DVT should ask for an urgent GP appointment or get help from NHS 111 [NHS]',
+        'Anyone with symptoms of DVT, such as pain and swelling, and shortness of breath or chest pain should call 999 or go to A&E [NHS]'],
+        table: { cap: 'When to seek help', head: ['Situation', 'Action'], rows: [
+          ['Suspected DVT', 'Urgent GP appointment or NHS 111'],
+          ['DVT symptoms with chest pain or shortness of breath', 'Call 999 or go to A&E']], src: 'NHS', rule: 'Chest pain or shortness of breath with DVT symptoms calls for emergency help.' } },
+      { h: 'What can follow a DVT', section: 'Complications', rows: [3, 13, 22], bridge: 'A DVT can be serious because a clot can travel to the lungs.', pts: [
+        'DVT can be very serious because blood clots can travel to the lungs, which is called a pulmonary embolism [NHS]',
+        { t: 'Popliteal/femoral/iliac DVT embolises far more often than isolated below-knee calf DVT (peroneal, posterior/anterior tibial and muscular veins). [Kabashneh 2020]', full: 'A proximal DVT in the popliteal, femoral or iliac veins is far more likely to embolise than a distal DVT below the knee confined to the calf veins (peroneal, posterior, anterior tibial and muscular veins) without a proximal component' },
+        'A significant number of patients with DVT continue to have leg swelling and pain despite anticoagulation, and these patients are at risk of post-thrombotic syndrome [Akram 2023]'] }
+    ],
+    remember: [
+      'Throbbing calf or thigh pain and swelling typically affect one leg.',
+      'With DVT symptoms and chest pain or shortness of breath, the advice is to call 999 or go to A&E.'
+    ],
+    sources: [
+      { t: 'DVT (deep vein thrombosis), www.nhs.uk (updated 2026-04-30). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/' },
+      { t: 'Pastori D, Cormaci VM, Marucci S et al. A Comprehensive Review of Risk Factors for Venous Thromboembolism: From Epidemiology to Pathophysiology. International Journal of Molecular Sciences. 2023. https://doi.org/10.3390/ijms24043169. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijms24043169' },
+      { t: 'Akram F, Fan BE, Tan CW et al. The clinical application of venous ultrasound in diagnosis and follow-up of lower extremity deep vein thrombosis (DVT): a case-based discussion. Thrombosis Journal. 2023. https://doi.org/10.1186/s12959-023-00550-y. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1186/s12959-023-00550-y' },
+      { t: 'Kabashneh S, Singh V, Alkassis S. A Comprehensive Literature Review on the Management of Distal Deep Vein Thrombosis. Cureus. 2020. https://doi.org/10.7759/cureus.8048. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.7759/cureus.8048' }
+    ],
+    gaps: [
+      { t: 'Clinical probability scoring, D-dimer thresholds and repeat ultrasound pathways' },
+      { t: 'Anticoagulant choice, dose and duration' },
+      { t: 'Prevention and management of post-thrombotic syndrome' }
+    ]
+  },
+  // built:Deep vein thrombosis:end
+  // built:Angina:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Angina': {
+    shape: 'presentation',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and open-access review papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers symptoms and triggers, reduced oxygen supply, urgent help, assessment and treatment aims. The gaps list formal diagnostic criteria, tests and treatment decisions outside the agreed statements.',
+    idea: 'Angina typically involves a relative shortage of oxygen supply to the heart muscle and typically follows activity or physiological stress. Coronary heart disease is the usual cause, and inappropriate tightening of heart vessels can also cause angina.',
+    steps: [
+      { h: 'How angina feels', section: 'Presentation', rows: [2, 3, 4, 5], pts: [
+        'Angina describes a feeling of pain or tightness, usually in the chest [NHS]',
+        'The main symptom of angina is sudden pain in the chest, neck, shoulders, jaw or arms [NHS]',
+        'Angina pain may feel like tightness, squeezing, pressure or a dull ache, and may make the person feel sick, breathless, dizzy or sweaty [NHS]',
+        'Angina episodes are often triggered by exercise, stress, emotion or cold temperatures, although sometimes there is no obvious trigger [NHS]'] },
+      { h: 'Why blood supply falls short', section: 'Pathophysiology', rows: [12, 20, 21, 22, 24], bridge: 'Angina typically reflects a relative shortage of oxygen supply to the heart muscle.', pts: [
+        'Angina typically involves a relative deficiency of myocardial oxygen supply, meaning ischaemia, and typically follows activity or physiological stress [Ford 2020]',
+        { t: 'Angina is low heart blood flow, usually from fatty narrowing/blockage in CHD. Inappropriate coronary tightening can cause vasospastic or microvascular angina. [NHS]', full: 'Angina happens when the heart does not receive enough blood, usually because coronary heart disease narrows or blocks its supplying vessels with fatty deposits, but it can also be caused by heart vessels tightening inappropriately, causing vasospastic or microvascular angina' },
+        'Coronary vasospastic angina is characterised by transient, reversible coronary vasoconstriction that leads to myocardial ischaemia [Rehan 2022]',
+        'Vasospastic angina can occur with or without atherosclerosis, affecting epicardial coronary arteries or the microvasculature [Rehan 2022]',
+        'The variable clinical spectrum of vasospastic angina essentially includes transient, non-exertional, nitrate-responsive angina tending to occur at night or early in the morning [Rehan 2022]'] },
+      { h: 'When chest symptoms need help', section: 'Management', rows: [8, 9], bridge: 'Diagnosed angina that worsens, comes more often, lasts longer or occurs at rest warrants help.', pts: [
+        { t: 'Use NHS 111 (call/online) if chest pain or other angina symptoms come and go, or diagnosed angina worsens, is more frequent, lasts longer or happens at rest. [NHS]', full: 'People with chest pain or other angina symptoms that come and go, or diagnosed angina that is worse, more frequent, longer-lasting or occurs at rest, should get help from NHS 111 by calling 111 or using 111 online' }],
+        flow: { cap: 'Emergency advice for chest symptoms', steps: [
+          { ask: 'Do any of these emergency patterns apply?', paths: [{ if: 'Diagnosed angina with chest pain that does not stop after a few minutes of rest or angina medicine', then: 'Call 999 immediately' }, { if: 'Sudden, persistent chest pain or discomfort like squeezing, pressure, burning or indigestion', then: 'Call 999 immediately' }, { if: 'Pain spreading to either arm, neck, jaw, shoulder, stomach or back', then: 'Call 999 immediately' }, { if: 'Chest pain with sweating, sickness, lightheadedness or breathlessness', then: 'Call 999 immediately' }] },
+          { t: 'These symptoms could be a heart attack needing immediate hospital treatment. Do not drive yourself to A&E. The 999 call-handler will advise what to do.' }], src: 'NHS' } },
+      { h: 'How suspected angina is assessed', section: 'Investigations', rows: [10, 11], bridge: 'When a GP suspects angina, they refer the person to a heart specialist.', pts: [
+        'If a GP thinks someone may have angina, they will be referred to a heart specialist, a cardiologist [NHS]',
+        'Tests for angina may include blood tests, an ECG to check cardiac electrical activity, measurement of blood oxygen and scans such as an angiogram, MRI or CT [NHS]'] },
+      { h: 'What treatment aims to do', section: 'Management', rows: [14, 15, 16, 17, 18], bridge: 'Treatment can address an attack, reduce the chance of attacks or help reduce heart attack or stroke risk.', pts: [
+        { t: 'Angina drugs may include glyceryl trinitrate for attacks, e.g. beta blockers to cut attack risk or e.g. low-dose aspirin or statins to cut MI or stroke risk. [NHS]', full: 'People with angina may receive medicines to treat an attack with glyceryl trinitrate, reduce the chance of an attack with medicines such as beta blockers, or reduce stroke or heart-attack risk with medicines such as low-dose aspirin or statins' },
+        'People with angina may sometimes be recommended surgery to increase blood flow to the heart, using coronary angioplasty or a coronary artery bypass [NHS]',
+        'Angina means a higher risk of heart attack or stroke, making treatment and healthy lifestyle changes important to reduce that risk [NHS]',
+        'With treatment, angina symptoms should improve over time and may eventually stop [NHS]',
+        'If angina symptoms are well controlled, angina will not usually have a major impact on life, and most activities, including exercise and sex, can usually continue [NHS]'] }
+    ],
+    remember: [
+      'Angina typically reflects a relative shortage of oxygen supply to the heart muscle and typically follows activity or physiological stress.',
+      'In diagnosed angina, if chest pain does not stop after a few minutes of rest or angina medicine, call 999 immediately. Do not drive yourself to A&E.',
+      'Angina means a higher risk of heart attack or stroke, so treatment and healthy lifestyle changes matter to reduce that risk.'
+    ],
+    predict: { q: 'Which vessel change characterises coronary vasospastic angina?', opts: ['Transient, reversible coronary tightening', 'Coronary narrowing or blockage by fatty deposits'], a: 0, step: 1, why: 'Transient, reversible coronary vasoconstriction leads to myocardial ischaemia in vasospastic angina.', rows: [12, 21] },
+    explain: { q: 'What different purposes can medicines serve in angina?', check: ['Treat an attack with glyceryl trinitrate', 'Reduce the chance of attacks, for example with beta blockers', 'Reduce heart attack or stroke risk, for example with low-dose aspirin or statins'], rows: [14] },
+    sources: [
+      { t: 'Angina, www.nhs.uk (updated 2025-03-18). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/angina/' },
+      { t: 'Ford TJ, Berry C. Angina: contemporary diagnosis and management. Heart. 2020. https://doi.org/10.1136/heartjnl-2018-314661. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1136/heartjnl-2018-314661' },
+      { t: 'Rehan R, Weaver J, Yong A. Coronary Vasospastic Angina: A Review of the Pathogenesis, Diagnosis, and Management. Life. 2022. https://doi.org/10.3390/life12081124. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/life12081124' }
+    ],
+    gaps: [
+      { t: 'Formal definitions and grading of stable and unstable angina and reliable distinctions from acute coronary syndromes or non-cardiac chest pain' },
+      { t: 'How to choose and interpret coronary imaging and functional tests, including when obstructive disease is absent' },
+      { t: 'Resting ECG interpretation and its limitations' },
+      { t: 'Long-term prescribing, escalation and revascularisation criteria' },
+      { t: 'Regional disease burden and options where access to assessment is limited' }
+    ]
+  },
+  // built:Angina:end
+  // built:Atrial fibrillation:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Atrial fibrillation': {
+    shape: 'presentation',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and four open-access papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers what atrial fibrillation is, why it happens, how it shows and its patterns, tests, why it matters (clots and stroke), treatment, living with it, when to call 999, and what it looks like where rheumatic heart disease and Chagas disease are common. The open sources used did not cover how stroke risk is scored and which anticoagulant to choose, how to choose between rate and rhythm control, or the ECG features: they are listed at the end with where to read them.',
+    idea: 'Atrial fibrillation is a heart rhythm problem in which the heartbeat is not steady, from a problem in the heart\'s electrical system. It sometimes causes no symptoms, but it raises the risk of complications such as blood clots, stroke and heart failure, so medicines may be given to control the rate and rhythm and to lower the risk of blood clots or stroke.',
+    steps: [
+      { h: 'What it is', section: 'Pathophysiology', rows: [2, 12, 17, 18, 19, 22], pts: [
+        'Atrial fibrillation, also called afib or AF, is a heart rhythm problem in which the heartbeat is not steady [NHS]',
+        'Atrial fibrillation results from a problem in the electrical system that makes the heart beat [NHS]',
+        { t: 'Electrical and structural remodelling of atrial tissue is proposed to drive it, and fibrosis has been studied thoroughly and confirmed to play a significant role [Sagris 2021]', full: 'Several mechanisms involving electrical and structural remodelling of atrial tissue have been proposed to contribute to atrial fibrillation, and fibrosis has been studied thoroughly, confirming its significant role in this process' }],
+        more: [
+        'Fibrosis is a significant factor maintaining atrial fibrillation, and it has been proposed that increased fibroblasts or myofibroblasts and extracellular matrix in fibrotic tissue disrupt myocardial-bundle continuity and interfere with cardiomyocyte gap-junction formation, leading to conduction abnormalities, slower conduction and eventually unidirectional conduction blocks [Sagris 2021]',
+        'Accumulating evidence links inflammation to the onset and maintenance of atrial fibrillation; inflammation contributes to structural and electrophysiological atrial remodelling that forms the basis for the disease [Sagris 2021]',
+        'Atrial fibrosis has emerged as a significant pathophysiological component of atrial fibrillation, linked with recurrence, resistance to medication and complications [Sagris 2021]'] },
+      { h: 'Why it happens', section: 'Pathophysiology', rows: [10, 13], bridge: 'It can come from another condition, such as high blood pressure, or from a medicine.', pts: [
+        { t: 'Causes include high blood pressure, heart failure, mitral valve problems, Wolff-Parkinson-White syndrome, heart attack, chronic kidney disease, overactive thyroid, diabetes, sleep apnoea [NHS]', full: 'Atrial fibrillation can also be caused by another condition such as high blood pressure; heart failure, mitral valve problems or Wolff-Parkinson-White syndrome; a heart attack; chronic kidney disease; an overactive thyroid; diabetes; or sleep apnoea' },
+        'Atrial fibrillation can sometimes be caused by another health condition or medicine; in these cases, treating that condition or stopping the medicine can improve symptoms [NHS]'] },
+      { h: 'How it shows', section: 'Presentation', rows: [4, 5, 21], bridge: 'Symptoms may come and go, may be absent, and may not match the heart rhythm.', pts: [
+        'Atrial fibrillation sometimes causes no symptoms and is discovered during a routine check-up or tests for something else [NHS]',
+        { t: 'Paroxysmal: symptoms may start and stop on their own. Persistent: they stop after treatment. Permanent: over time they may always be present [NHS]', full: 'Symptoms of atrial fibrillation may start and stop on their own in paroxysmal atrial fibrillation or stop after treatment in persistent atrial fibrillation; over time, symptoms may always be present in permanent atrial fibrillation' },
+        'In intermittent atrial fibrillation, symptoms and heart rhythm correlate poorly because symptoms are not specific and may result from coexisting comorbidities [Rienstra 2024]'],
+        table: { cap: 'The three patterns', head: ['Pattern', 'Symptoms'], rows: [
+          ['Paroxysmal', 'May start and stop on their own'],
+          ['Persistent', 'Stop after treatment'],
+          ['Permanent', 'Over time, may always be present']], src: 'NHS' } },
+      { h: 'Tests', section: 'Investigations', rows: [6, 7], bridge: 'Tests check the heart rhythm and whether something else could be causing the symptoms.', pts: [
+        'If a GP thinks a person could have atrial fibrillation, they will refer them to a heart specialist, who at the appointment will ask about symptoms and check the heart rate [NHS]',
+        { t: 'Tests check the heart rhythm and whether something else is causing the symptoms: they may include an electrocardiogram, echocardiogram, chest X-ray and blood tests [NHS]', full: 'Testing for atrial fibrillation will check the heart rhythm and whether something else could be causing the symptoms; tests may include an electrocardiogram, echocardiogram, chest X-ray and blood tests' }] },
+      { h: 'Why it matters', section: 'Complications', rows: [16], bridge: 'Treatment aims to lower the risk of complications such as blood clots, stroke and heart failure.', pts: [
+        'Atrial fibrillation currently has no cure, but treatment should help manage symptoms and lower the risk of complications such as blood clots, stroke and heart failure [NHS]'] },
+      { h: 'Treatment', section: 'Management', rows: [8, 9, 11], bridge: 'So treatment does two jobs: settle the heart and prevent clots.', pts: [
+        'For atrial fibrillation, medicines may be given to control the rate and rhythm of the heart, such as beta blockers, and to lower the risk of blood clots or stroke, using anticoagulants [NHS]',
+        { t: 'Other treatments: ablation (burning, freezing or electrical pulses destroy a section of heart), electrical cardioversion to reset the rhythm, or a pacemaker or implantable cardioverter defibrillator [NHS]', full: 'Other possible treatments for atrial fibrillation include ablation, using burning, freezing or high-energy electrical pulses to destroy a section of the heart; electrical cardioversion to reset the heart rhythm; and fitting a pacemaker or implantable cardioverter defibrillator' },
+        { t: 'People should be able to continue most usual activities, exercise included, but should avoid intense exercise, try not to exercise during symptoms, and check with a doctor if unsure [NHS]', full: 'People with atrial fibrillation should be able to continue most usual activities, including exercise, but should avoid intense exercise, try not to exercise while having atrial fibrillation symptoms and check with their doctor if unsure what exercise they can do' }] },
+      { h: 'When to call 999', section: 'Management', rows: [15], bridge: 'Some symptoms that come with a fast or irregular heartbeat mean calling 999.', pts: [
+        { t: 'Call 999: fast or irregular heartbeat now with chest pain, breathlessness, fainting, severe headache, one-sided weakness, sight loss, confusion or trouble speaking. Do not drive to A&E [NHS]', full: 'The emergency advice on the NHS atrial fibrillation page is to call 999 if you currently have a fast or irregular heartbeat with chest pain, shortness of breath, sweating, feeling or being sick, fainting or dizziness or falling over, a severe headache, one-sided facial or body weakness or numbness, blurred vision or loss of sight, or confusion or difficulty speaking; do not drive yourself to A&E, and the person answering 999 will advise what to do' }] },
+      { h: 'Elsewhere in the world', rows: [23, 24], bridge: 'Where rheumatic heart disease and Chagas disease are common, atrial fibrillation comes with them.', pts: [
+        { t: 'In low-income regions where surgery is limited, atrial fibrillation is a major cause of illness and death in people with symptomatic rheumatic heart disease [Rwebembera 2022]', full: 'Symptomatic rheumatic heart disease is a burden in low-income regions where surgical treatment options are limited; atrial fibrillation is a major cause of morbidity and mortality in patients with rheumatic heart disease' },
+        { t: 'In chronic Chagas cardiomyopathy (Chagas is endemic across continental Latin America), atrial fibrillation, apical aneurysms and hypercoagulability give more embolic events [Echeverría 2020]', full: 'Chagas disease is endemic to all continental Latin American countries; in chronic Chagas cardiomyopathy, the association of atrial fibrillation and apical aneurysms, along with a hypercoagulable state from T. cruzi infection, produces higher rates of embolic events than in heart failure of other causes' }] }
+    ],
+    remember: [
+      'Atrial fibrillation is a heart rhythm problem in which the heartbeat is not steady.',
+      'There is no cure yet, but treatment should help manage symptoms and lower the risk of blood clots, stroke and heart failure.',
+      'Medicines may be given to control the rate and rhythm of the heart, such as beta blockers, and to lower the risk of blood clots or stroke, using anticoagulants.'
+    ],
+    sources: [
+      { t: 'Atrial fibrillation, www.nhs.uk (updated 2025-01-13). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/atrial-fibrillation/' },
+      { t: 'Sagris M, Vardas EP, Theofilis P et al. Atrial Fibrillation: Pathogenesis, Predisposing Factors, and Genetics. International Journal of Molecular Sciences. 2021. https://doi.org/10.3390/ijms23010006. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/ijms23010006' },
+      { t: 'Rienstra M, Tzeis S, Bunting KV et al. Spotlight on the 2024 ESC/EACTS management of atrial fibrillation guidelines: 10 novel key aspects. Europace. 2024. https://doi.org/10.1093/europace/euae298. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1093/europace/euae298' },
+      { t: 'Rwebembera J, Nascimento BR, Minja NW et al. Recent Advances in the Rheumatic Fever and Rheumatic Heart Disease Continuum. Pathogens. 2022. https://doi.org/10.3390/pathogens11020179. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3390/pathogens11020179' },
+      { t: 'Echeverría LE, Marcus R, Novick G et al. WHF IASC Roadmap on Chagas Disease. Global Heart. 2020. https://doi.org/10.5334/gh.484. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.5334/gh.484' }
+    ],
+    gaps: [
+      { t: 'How stroke risk is scored and which anticoagulant to choose', url: 'https://cks.nice.org.uk/topics/atrial-fibrillation/' },
+      { t: 'Choosing between rate and rhythm control' },
+      { t: 'ECG features of atrial fibrillation' }
+    ]
+  },
+  // built:Atrial fibrillation:end
+  // built:Heart failure:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Heart failure': {
+    shape: 'presentation',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and six open-access review papers. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers what heart failure means, its two main types, causes, symptoms, tests, treatment, living with it, when to get urgent help, and what it looks like in parts of Africa and Latin America. The open sources used did not cover the order to start medicines in reduced ejection fraction, the classes of symptom severity, BNP or NT-proBNP thresholds, or echocardiogram findings: they are listed at the end with where to read them.',
+    idea: 'Heart failure means the heart cannot pump blood properly, not that it has stopped or is about to stop. It has types and stages: reduced ejection fraction is mainly systolic dysfunction and preserved ejection fraction mainly diastolic. There is no cure, but treatment and lifestyle changes can help control symptoms and keep heart failure stable for many years.',
+    steps: [
+      { h: 'What heart failure means', section: 'Pathophysiology', rows: [2, 9, 19, 20, 21], pts: [
+        'Heart failure means the heart cannot pump blood properly, not that it has stopped or is about to stop; there is no cure, but treatment and lifestyle changes can help [NHS]',
+        { t: 'Reduced ejection fraction: mainly systolic dysfunction, from direct damage to the heart such as an acute coronary syndrome, a cardiomyopathy or valve disease [Castiglione 2021]', full: 'Heart failure with reduced ejection fraction is predominantly characterised by systolic dysfunction secondary to direct cardiac damage such as an acute coronary syndrome, a cardiomyopathy or valve disease' },
+        { t: 'Preserved ejection fraction: mainly diastolic dysfunction, often from damage due to obesity, chronic kidney disease or chronic obstructive pulmonary disease, or cardiac amyloidosis [Castiglione 2021]', full: 'Heart failure with preserved ejection fraction is predominantly characterised by diastolic dysfunction and often results from cardiac damage due to comorbidities such as obesity, chronic kidney disease or chronic obstructive pulmonary disease, or accumulation disorders such as cardiac amyloidosis' }],
+        more: [
+        'Although preserved-ejection-fraction heart failure likely has multifactorial pathophysiology, reduced-ejection-fraction heart failure has a central imbalance of cardiovascular neuroendocrine systems: sympathetic and renin–angiotensin–aldosterone activation is not adequately opposed by increased natriuretic-peptide release, promoting progressive chamber hypertrophy and dilatation that impair pumping, cause symptoms and increase susceptibility to arrhythmias and conduction disorders [Castiglione 2021]',
+        'Heart failure has different types and stages, and after diagnosis the doctor will discuss the person\'s type and stage: type concerns why the heart pumps less well, while stage describes symptom severity [NHS]'],
+        table: { cap: 'The two main types', head: ['Type', 'What mainly fails', 'Often from'], rows: [
+          ['Reduced ejection fraction', 'Systolic function', 'Acute coronary syndrome, cardiomyopathy, valve disease'],
+          ['Preserved ejection fraction', 'Diastolic function', 'Obesity, chronic kidney disease, chronic obstructive pulmonary disease, cardiac amyloidosis']], src: 'Castiglione 2021' } },
+      { h: 'Why it happens', section: 'Pathophysiology', rows: [4, 5, 25], bridge: 'Heart failure can follow something that damages or strains the heart, such as a heart attack or long-term high blood pressure.', pts: [
+        'Heart failure can develop suddenly, for example after a heart attack or infection, or through long-term cardiac strain from conditions such as high blood pressure or coronary heart disease [NHS]',
+        { t: 'Other possible causes: heart valve disease, cardiomyopathy, rhythm problems, chronic kidney disease, anaemia, haemochromatosis and thyroid problems [NHS]', full: 'Other possible causes of heart failure include heart valve disease, cardiomyopathy, rhythm problems, chronic kidney disease, anaemia, haemochromatosis causing too much iron in the blood, and thyroid problems' }],
+        more: [
+        'Renal disease in heart failure has complex mechanisms: heart failure can cause chronic kidney disease through increased venous pressure and low cardiac output causing renal hypoperfusion, inflammation and sympathetic activation; conversely, renal dysfunction may worsen heart failure through sodium and fluid retention, accelerated atherosclerosis, inflammation, anaemia, uraemic toxins and neurohormonal activation [Lam 2019]'] },
+      { h: 'How it shows', section: 'Presentation', rows: [3, 23, 26], bridge: 'A heart that cannot keep up shows as breathlessness, tiredness and fluid building up.', pts: [
+        { t: 'Breathless with everyday activity or lying down, weak, very tired or light-headed, swollen feet, ankles, legs or tummy, sudden weight gain, a cough at night, and frothy pink phlegm [NHS]', full: 'Symptoms of heart failure include feeling out of breath when doing everyday activities or lying down; being more out of breath than expected when doing physical activity; feeling weak, light-headed or very tired, particularly after moving or doing physical activity; feeling light-headed or dizzy; swelling in the feet, ankles, legs or tummy, or feeling bloated; sudden weight gain; coughing at night; and coughing up frothy pink phlegm' },
+        { t: 'In older adults, less exercise tolerance may be ageing or another cause, other conditions can mimic heart failure, and preserved-ejection-fraction heart failure may present subtly [Upadhya 2019]', full: 'In older adults, reduced exercise tolerance may reflect normal physiological ageing or noncardiac causes, and comorbidities can mimic heart-failure signs and complicate diagnosis; older people with preserved-ejection-fraction heart failure may lack classic symptoms and have subtle presentations' },
+        { t: 'It can be hard to diagnose early: low awareness, limited access to echocardiography, and breathlessness overlapping with chronic obstructive pulmonary disease, kidney disease, anaemia, diabetes [Lam 2019]', full: 'Even symptomatic heart failure can be difficult to diagnose and treat early because of poor public awareness and suboptimal nonspecialist diagnosis with potentially limited access to tests such as echocardiography; its variable presentation includes breathlessness and exercise intolerance overlapping with chronic obstructive pulmonary disease, chronic kidney disease, anaemia and diabetes' }] },
+      { h: 'Tests', section: 'Investigations', rows: [7, 8, 22, 24], bridge: 'Tests check how well the heart and lungs are working.', pts: [
+        'If a doctor suspects heart failure, they will arrange tests of how well the heart and lungs are working and refer the person to a cardiologist [NHS]',
+        { t: 'Tests may include blood and urine tests, an ECG, a chest X-ray, echocardiogram or MRI, and peak flow or spirometry [NHS]', full: 'Tests for heart failure may include blood and urine samples, an ECG, scans such as chest X-ray or echocardiogram or MRI, and lung tests such as peak flow and spirometry; some tests may require going to hospital' },
+        { t: 'BNP comes mainly from the ventricles under volume or pressure overload: BNP and NT-proBNP are normally very low and rise markedly in heart failure [Castiglione 2021]', full: 'BNP is produced primarily by ventricular cardiomyocytes in response to volume or pressure overload; circulating BNP and NT-proBNP are normally very low but increase significantly in heart failure as a mechanism to restore normal haemodynamics' },
+        'Up to one-third of outpatients with preserved-ejection-fraction heart failure may have BNP below typical diagnostic thresholds, which can challenge using BNP to diagnose heart failure [Upadhya 2019]'] },
+      { h: 'Treatment', section: 'Management', rows: [10, 11, 12, 13], bridge: 'Once the type and stage are known, treatment follows them.', pts: [
+        { t: 'There is no cure yet: treatment eases symptoms and helps prevent worsening, and depends on the type, the stage and the person\'s overall health [NHS]', full: 'Heart failure currently has no cure, but treatment aims to ease symptoms and help prevent worsening, with the treatment depending on the type and stage of heart failure and the person\'s overall health' },
+        { t: 'Medicines may remove fluid (diuretics such as furosemide), widen blood vessels (candesartan or enalapril), or slow the heart so it needs less oxygen (beta blockers) [NHS]', full: 'For heart failure symptoms, different medicines may be given to increase urination and reduce fluid build-up, such as the diuretic furosemide; widen blood vessels so the heart does less work pumping, such as candesartan or enalapril; and slow the heart so it needs less oxygen, such as beta blockers' },
+        { t: 'Surgery may be needed to improve blood flow, repair or replace valves, or fit a pacemaker or implantable cardioverter defibrillator [NHS]', full: 'Surgery for heart failure may be needed to improve blood flow through blocked or damaged arteries, repair or replace damaged valves, or fit a pacemaker or implantable cardioverter defibrillator to control heart rate or correct an irregular heartbeat' },
+        'In severe heart failure, people may be offered a left ventricular assist device to help the heart pump properly, or a heart transplant if treatments are not helping [NHS]'] },
+      { h: 'Living with it', section: 'Management', rows: [14, 17, 18], bridge: 'Treatment does not end with medicines: rehabilitation and support keep people well for longer.', pts: [
+        { t: 'Everyone diagnosed should be offered cardiac rehabilitation: exercise advice and programmes, lifestyle support and support groups, in hospital, clinics, the community or online [NHS]', full: 'Everyone diagnosed with heart failure should be offered cardiac rehabilitation; depending on their condition and local availability, it may include safe-exercise assessment and advice, classes or an individual exercise programme, lifestyle information and support such as healthy eating, and support groups sharing experiences; programmes may run in hospital, clinics or the community with in-person or online sessions' },
+        'Although heart failure currently has no cure, treatment and lifestyle changes can help control symptoms and keep heart failure stable for many years [NHS]',
+        { t: 'Referral should be made to a palliative or symptom-control team: it focuses on quality of life, comfort, practical needs and family support [NHS]', full: 'As part of heart failure treatment, referral should be made to a doctor-and-nurse palliative or symptom-control team; palliative care focuses on quality of life for anyone with a lifelong incurable illness and includes symptom management, comfort, practical needs such as home equipment, family support and end-of-life care if appropriate' }] },
+      { h: 'When to get help', section: 'Management', rows: [15, 16], bridge: 'Some signs need an urgent GP appointment or NHS 111, and some need 999.', pts: [
+        { t: 'Urgent GP appointment or NHS 111: breathless lying down or with everyday activity, coughing up frothy pink phlegm, or sudden weight gain [NHS]', full: 'The NHS urgent advice in heart failure is to request an urgent GP appointment or help from NHS 111 if breathlessness occurs lying down or during everyday activity, frothy pink phlegm is coughed up, or weight has suddenly increased; NHS 111 can be contacted by phone or online' },
+        { t: 'Call 999: severe breathing difficulty, pale, blue or grey lips or skin, or someone who has passed out and is not responding normally. Do not drive yourself to A&E [NHS]', full: 'The NHS emergency advice for heart failure is to call 999 for severe breathing difficulty with gasping or choking or inability to speak, pale or blue or grey lips or skin that may be easier to see on palms or soles or gums in brown or black skin, or someone who has passed out and is not responding normally; do not drive yourself to A&E, and the person answering 999 will advise what to do' }],
+        flow: { cap: 'Urgent or emergency', steps: [
+          { ask: 'Severe breathing difficulty, pale, blue or grey lips or skin, or passed out and not responding normally?', paths: [{ if: 'Yes', then: 'Call 999. Do not drive yourself to A&E' }, { if: 'No' }] },
+          { ask: 'Breathless lying down or with everyday activity, frothy pink phlegm, or sudden weight gain?', paths: [{ if: 'Yes', then: 'Urgent GP appointment or NHS 111' }] }], src: 'NHS' } },
+      { h: 'Elsewhere in the world', rows: [28], bridge: 'In Latin America, Chagas cardiomyopathy is one cause of heart failure, with sudden death and clots among its complications.', pts: [
+        { t: 'Chagas disease is endemic across continental Latin America; chronic Chagas cardiomyopathy may bring sudden cardiac death, thromboembolism, syncope and heart failure [Echeverría 2020]', full: 'Chagas disease is endemic to all continental Latin American countries; patients with chronic Chagas cardiomyopathy may suffer sudden cardiac death, thromboembolic phenomena, syncope and congestive heart failure' }] }
+    ],
+    remember: [
+      'Heart failure means the heart cannot pump blood properly, not that it has stopped.',
+      'Reduced ejection fraction is mainly systolic dysfunction; preserved ejection fraction is mainly diastolic.',
+      'Breathless lying down, frothy pink phlegm or sudden weight gain: urgent GP appointment or NHS 111. Severe breathing difficulty or blue lips: call 999.'
+    ],
+    predict: { q: 'Someone is told they have heart failure. What does that mean?', opts: ['Their heart has stopped for a moment', 'Their heart is about to stop', 'Their heart cannot pump blood properly', 'They have had a heart attack'], a: 2, step: 0, why: 'Heart failure means the heart cannot pump blood properly, not that it has stopped or is about to stop.', rows: [2] },
+    explain: { q: 'Explain the difference between heart failure with reduced and with preserved ejection fraction.', check: ['Reduced: mainly systolic dysfunction', 'From direct damage such as an acute coronary syndrome, cardiomyopathy or valve disease', 'Preserved: mainly diastolic dysfunction', 'Often from comorbidities such as obesity, chronic kidney disease or chronic obstructive pulmonary disease'], rows: [19, 20] },
+    sources: [
+      { t: 'Heart failure, www.nhs.uk (updated 2026-06-26). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/heart-failure/' },
+      { t: 'Castiglione V, Aimo A, Vergaro G et al. Biomarkers for the diagnosis and management of heart failure. Heart Failure Reviews. 2021. https://doi.org/10.1007/s10741-021-10105-w. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1007/s10741-021-10105-w' },
+      { t: 'Lam CSP, Chandramouli C, Ahooja V et al. SGLT ‐2 Inhibitors in Heart Failure: Current Management, Unmet Needs, and Therapeutic Prospects. Journal of the American Heart Association: Cardiovascular and Cerebrovascular Disease. 2019. https://doi.org/10.1161/JAHA.119.013389. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1161/JAHA.119.013389' },
+      { t: 'Upadhya B, Kitzman DW. Heart failure with preserved ejection fraction: New approaches to diagnosis and management. Clinical Cardiology. 2019. https://doi.org/10.1002/clc.23321. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1002/clc.23321' },
+      { t: 'Echeverría LE, Marcus R, Novick G et al. WHF IASC Roadmap on Chagas Disease. Global Heart. 2020. https://doi.org/10.5334/gh.484. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.5334/gh.484' }
+    ],
+    gaps: [
+      { t: 'The order to start medicines in reduced ejection fraction', url: 'https://cks.nice.org.uk/topics/heart-failure-chronic/' },
+      { t: 'Classes of symptom severity' },
+      { t: 'BNP and NT-proBNP thresholds for referral' },
+      { t: 'Echocardiogram findings' }
+    ]
+  },
+  // built:Heart failure:end
+  // built:Hypertension:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
+  'Hypertension': {
+    shape: 'presentation',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and six open-access papers (five British and Irish Hypertension Society position statements and a Clinical Medicine review). Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers measuring and confirming blood pressure, causes, looking for damage, lifestyle, starting drugs, targets, resistant hypertension, emergencies and the groups that change the plan. The open sources used did not cover the stages of hypertension, which drug to start first and the steps after it, not combining an ACE inhibitor with an ARB, drug choice in diabetes and kidney disease, or blood tests after a drug change: they are listed at the end with where to read them.',
+    idea: 'High blood pressure is usually silent, and the leading modifiable risk factor for premature illness and death from cardiovascular disease. Outside a hypertensive crisis, one raised reading is not a diagnosis: it is confirmed with home or ambulatory readings. Then: look for a cause where the clues point to one, know what untreated pressure damages, and bring it down, with lifestyle interventions for everyone and, in the BIHS position, a drug once out-of-office blood pressure stays at 135/85 mmHg or higher despite diet and lifestyle advice. Blood pressure above 180/120 mmHg needs an urgent assessment.',
+    steps: [
+      { h: 'What counts as high', section: 'Investigations', rows: [2, 10, 11, 44, 45], pts: [
+        'High blood pressure is usually considered to be present when a reading is 140/90 or higher taken by a healthcare professional, or 135/85 or higher taken at home [NHS]',
+        { t: 'One raised reading is not a diagnosis: blood pressure varies markedly, so diagnosis and treatment decisions should not be made on a single occasion, except in a hypertensive crisis [Kulkarni 2024]', full: 'A diagnosis of hypertension, and the management decisions that follow, should not be made on a single occasion, because blood pressure varies markedly within an individual; a hypertensive crisis is the exception' },
+        'If blood pressure is raised, a diagnosis of hypertension should be confirmed by ambulatory or home blood pressure monitoring [Kulkarni 2024]',
+        'High blood pressure does not usually cause any symptoms, and many people have it without realising [NHS]'],
+        more: [
+        'Rarely, high blood pressure can cause symptoms such as headaches, blurred vision and chest pain [NHS]'],
+        table: { cap: 'When a reading counts as high', head: ['Where it is taken', 'Counts as high'], rows: [
+          ['By a healthcare professional', '140/90 or higher'],
+          ['At home', '135/85 or higher']], src: 'NHS' } },
+      { h: 'Measuring it properly', section: 'Investigations', rows: [5, 8, 9], bridge: 'Semi-automatic devices are unreliable when the heart rhythm is abnormal, so blood pressure is then measured by hand', pts: [
+        { t: 'In atrial fibrillation and other abnormal rhythms, semi-automatic devices are unreliable, so blood pressure should be measured manually by auscultation [Faconti 2024]', full: 'Semi-automatic blood pressure devices are unreliable in people with abnormal heart rhythms, including bradycardia, frequent extrasystoles and atrial fibrillation; in these people blood pressure should be measured manually by auscultation' }],
+        more: [
+        'In people where there is a significant difference in blood pressure between the arms, the arm with the higher measurements should be used [Faconti 2024]',
+        'Blood pressure can be affected by many factors, including ambient noise, low temperature, stress, a full bladder, recent exercise, and caffeine or tobacco taken within the last 30 minutes [Faconti 2024]'] },
+      { h: 'When clinic and home disagree', section: 'Investigations', rows: [13, 14, 15, 16], bridge: 'Readings outside the clinic show two patterns a clinic reading hides', pts: [
+        { t: 'White coat hypertension: high clinic blood pressure, normal home or ambulatory readings. It predicts sustained hypertension and cardiovascular disease [Kulkarni 2024]', full: 'White coat hypertension is a high office or clinic blood pressure with a normal ambulatory or home blood pressure; it is more common among women and predicts developing sustained hypertension and cardiovascular disease' },
+        { t: 'Masked hypertension: normal clinic blood pressure, raised home or ambulatory readings. It is more common in men, smokers and people with a higher body mass index [Kulkarni 2024]', full: 'Masked hypertension is a normal office or clinic blood pressure with a raised ambulatory or home blood pressure; it is more common in men, smokers and people with a higher body mass index and systolic blood pressure' },
+        'If masked hypertension is shown on ambulatory or home monitoring, treatment decisions should be based on out-of-office blood pressure targets [Kulkarni 2024]',
+        'In people with diagnosed white-coat hypertension, out-of-office blood pressure measurements should always be used to evaluate treatment [Faconti 2025]'],
+        table: { cap: 'Two patterns a clinic reading can hide', head: ['Pattern', 'Clinic', 'Home or ambulatory', 'Judge treatment by'], rows: [
+          ['White coat hypertension', 'High', 'Normal', 'Out-of-office readings'],
+          ['Masked hypertension', 'Normal', 'Raised', 'Out-of-office targets']], src: 'Kulkarni 2024; Faconti 2025' } },
+      { h: 'Why it happens', section: 'Pathophysiology', rows: [19, 21, 43], bridge: 'Most cases have no single treatable cause; several risk factors raise the chance', pts: [
+        { t: 'Primary (essential) hypertension is the most common form of hypertension: no specific cause that can be treated, thought to come from genes, environment and age-related stiffening of the blood vessels [Clark 2026]', full: 'Primary (essential) hypertension is the most common form of hypertension; it has no specific, identifiable underlying cause that can be treated, and its pathophysiology is not fully understood but is thought to come from a complex interplay of genetic predisposition, environmental influences and age-related stiffening of the blood vessels' },
+        { t: 'Risk rises with older age, a family history, a Black African, Black Caribbean or South Asian background, a salty diet, being overweight, smoking, too much alcohol and long-term stress [NHS]', full: 'The chance of having high blood pressure is increased by older age, having close relatives with high blood pressure, a Black African, Black Caribbean or South Asian ethnic background, an unhealthy diet (especially one high in salt), being overweight, smoking, drinking too much alcohol and feeling stressed over a long period' }],
+        more: [
+        'The pathophysiology of resistant hypertension is complex: inherited and environmental factors are both likely to contribute to salt and water retention, which in turn contributes to volume expansion, raised peripheral resistance and increased arterial stiffness, through the interplay of neurohormonal factors including raised aldosterone, vasopressin and sympathetic activity [Faconti 2024]'] },
+      { h: 'Looking for a cause', section: 'Investigations', rows: [27, 30, 31, 32, 33, 34, 36, 37, 38, 39, 40], bridge: 'A minority have a cause that can be found, and some clues point to it', pts: [
+        { t: 'Screen for a secondary cause in resistant, early-onset (before 40), sudden-onset or rapidly worsening, or severe (180/120 mmHg or higher) hypertension; with hypokalaemia on initial renal function testing; with target organ damage out of proportion to the degree or duration of hypertension; or with specific clinical clues (listed in the full wording) [Clark 2026]', full: 'The indications to screen for secondary causes of hypertension are resistant hypertension; early-onset hypertension (before the age of 40); sudden-onset or rapidly worsening hypertension; severe hypertension (180/120 mmHg or higher); hypokalaemia on initial renal function testing; target organ damage out of proportion to the degree or duration of hypertension; and specific clinical clues such as episodic headache and palpitations, renal asymmetry, abdominal bruits or features of endocrine disease' }],
+        more: [
+        'Obstructive sleep apnoea is a leading yet underdiagnosed cause of secondary hypertension; it causes night-time blood pressure spikes and sustained daytime hypertension through sympathetic nerve activation from interrupted breathing [Clark 2026]',
+        'Phaeochromocytoma and paraganglioma, as causes of secondary hypertension, are suspected with paroxysmal or sustained hypertension, headaches, palpitations, hyperhidrosis, and non-cardiovascular symptoms such as weight loss or hypoglycaemia; the recommended investigations are plasma free or urinary fractionated metanephrines, with or without adrenal MRI or high-resolution CT, with or without functional imaging and/or a clonidine suppression test [Faconti 2024]',
+        'Cushing syndrome, as a cause of secondary hypertension, is suspected with truncal obesity, striae, glucose intolerance and repeated infections; the recommended investigations are an overnight dexamethasone suppression test and a 24-hour urine free cortisol [Faconti 2024]',
+        'Obstructive sleep apnoea, as a cause of secondary hypertension, is suspected with snoring, daytime sleepiness, a raised body mass index or neck circumference, and a non-dipping profile on 24-hour ambulatory blood pressure monitoring; the recommended investigations are validated questionnaires such as the Epworth Sleepiness Scale or the STOP-BANG score, and an overnight oxygen saturation monitor [Faconti 2024]',
+        'Aortic coarctation, as a cause of secondary hypertension, is usually asymptomatic; signs may include radio-femoral delay and lower blood pressure in the lower limbs, and the recommended investigation is MR angiography or CT of the aorta [Faconti 2024]',
+        'The British and Irish Hypertension Society (BIHS) criteria for routine referral include suspected secondary hypertension, including but not limited to hyperaldosteronism (for example with hypokalaemia); phaeochromocytoma (for example with palpitations, headache, flushing, a family history or a history of neurofibromatosis); and drug-induced hypertension (for example with a combined oral contraceptive pill or implant, hormone substitutes, steroids, NSAIDs, VEGF inhibitors, tyrosine kinase inhibitors, tricyclic antidepressants, SSNRIs, dexamphetamine or methylphenidate) [Lewis 2024]',
+        'Therapeutic agents and other substances that may affect blood pressure include cocaine, stimulants often used for ADHD, narcolepsy and hypersomnias, decongestants, bronchodilators and antidepressants (sympathetic activation); NSAIDs, sex hormones such as the combined contraceptive pill, corticosteroids, liquorice and sodium-containing antacids (volume retention); VEGF inhibitors and calcineurin inhibitors (direct vasoconstriction); and erythrocyte stimulating agents, tyrosine kinase inhibitors and diet supplements such as ephedra, yohimbine and bitter orange (other mechanisms) [Faconti 2024]',
+        'NSAIDs lower the efficacy of antihypertensive drugs, so in people with resistant hypertension they should be withdrawn if no longer needed, or the minimum dose used [Faconti 2024]',
+        'Combined oral contraceptives have a well-recognised association with hypertension, with studies showing a dose-dependent relationship with oestrogen strength; this risk is not seen with progesterone-only pills [Faconti 2024]',
+        'Contraceptive options for women with hypertension include non-hormonal options, progesterone-only pills and intra-uterine devices [Faconti 2024]'] },
+      { h: 'What it damages, and looking for it', section: 'Complications', rows: [46, 47, 48, 49, 82, 94, 95], bridge: 'Next, what raised pressure damages and the investigations the sources name', pts: [
+        { t: 'Untreated, it strains the blood vessels, heart, brain, kidneys and eyes, raising the risk of heart disease, heart attacks, strokes, heart failure, kidney disease and vascular dementia [NHS]', full: 'Blood pressure that is too high puts extra strain on the blood vessels, heart and other organs such as the brain, kidneys and eyes; if not treated, it can increase the risk of serious conditions such as heart disease, heart attacks, strokes, heart failure, kidney disease and vascular dementia' },
+        { t: 'High blood pressure is the leading modifiable risk factor for premature illness and death from cardiovascular disease worldwide [Faconti 2025]', full: 'High blood pressure is the leading modifiable risk factor for premature morbidity and mortality from cardiovascular disease worldwide, and contributes significantly to chronic kidney disease, heart failure and dementia' },
+        { t: 'All adults with young-onset hypertension, investigations to consider: clinic and ambulatory or home blood pressure, ECG, echocardiogram, blood tests (listed in the full wording), fundoscopy, height, weight and waist, urine dipstick [Kulkarni 2024]', full: 'The investigations to consider for all adults with young-onset hypertension, to look for end-organ damage and assess cardiovascular risk, are clinic or office blood pressure; ambulatory or home blood pressure monitoring; an ECG; an echocardiogram (to assess end-organ damage and coarctation of the aorta); blood tests including creatinine, eGFR, total cholesterol, triglycerides, HDL, total cholesterol to HDL ratio, LDL, non-HDL cholesterol, glucose, HbA1c and liver function; fundoscopy; height, weight and waist circumference; and an office dipstick urinalysis' },
+        { t: 'Albuminuria and/or haematuria without a urinary tract infection may indicate renal parenchymal disease or end-organ damage and should be investigated further; for albuminuria, a formal albumin:creatinine ratio is more robust than a dipstick [Kulkarni 2024]', full: 'Albuminuria and/or haematuria in the absence of a urinary tract infection may indicate renal parenchymal disease or hypertension-associated end-organ damage and should be investigated further; a formal urinary albumin:creatinine ratio is recommended as a more robust measure of albuminuria than a dipstick' },
+        { t: 'Fundoscopy should be performed in all patients presenting with severely raised blood pressure, with a slit lamp and pupil dilation if necessary: retinal changes are key to diagnosing malignant hypertension [Kulkarni 2022]', full: 'Retinal changes are key to the diagnosis of malignant hypertension, so fundoscopy should be performed in all patients presenting with severely raised blood pressure, with a slit lamp and pupil dilation if necessary' }],
+        more: [
+        'The BIHS simplified screening protocol to exclude secondary hypertension in all people with resistant hypertension, in non-specialist settings, is history, symptoms, physical examination and factors affecting adherence; a blood test including kidney function, liver enzymes, full blood count, calcium and TSH; a urine dipstick; an ECG; renal imaging, such as ultrasound, to detect renal scarring and other gross abnormalities; and excluding obstructive sleep apnoea [Faconti 2024]',
+        'Because hypertension-mediated end-organ damage is not fully reversible, prompt identification and management of people with young-onset hypertension is important to reduce their increased lifetime risk of cardiovascular disease [Kulkarni 2024]'] },
+      { h: 'Lifestyle, for everyone', section: 'Management', rows: [54, 56], bridge: 'Bringing it down starts with what the person can change', pts: [
+        'Lifestyle interventions should be recommended for all individuals with hypertension; there is a consensus on this despite the uncertainties [Kulkarni 2024]',
+        'A causal association between alcohol consumption and increased blood pressure has been established by randomised controlled trials and Mendelian randomisation studies [Faconti 2024]'] },
+      { h: 'Starting a drug, and the target', section: 'Management', rows: [58, 62, 64, 69, 70], bridge: 'Alongside lifestyle, the next decision is when to add a drug', pts: [
+        { t: 'BIHS recommends starting a drug, whatever the cardiovascular risk, after a confirmed diagnosis: a sustained out-of-office blood pressure of 135/85 mmHg or higher despite diet and lifestyle advice [Faconti 2025]', full: 'The British and Irish Hypertension Society (BIHS) recommends starting antihypertensive drug treatment, whatever the cardiovascular disease risk, after a confirmed diagnosis of hypertension (a sustained out-of-office blood pressure of 135/85 mmHg or higher despite diet and lifestyle advice)' },
+        'There are lots of different medicines for high blood pressure, and the medicine recommended depends on things like how high the blood pressure is, the person\'s age and their ethnicity [NHS]',
+        'Long-acting blood pressure drugs are strongly preferred, to minimise the impact of a missed dose and reduce blood pressure variability [Lewis 2024]'],
+        more: [
+        'In people who cannot tolerate standard doses of amlodipine because of ankle oedema, switching to a more lipophilic agent, such as lercanidipine or lacidipine, may be helpful [Faconti 2024]',
+        'Low-dose thiazides have no placebo-controlled randomised trial evidence of mortality or morbidity benefit, and concerns have been raised about the risk of skin cancer with long-term use of hydrochlorothiazide, on which the MHRA has issued guidance for the UK; people need to be warned of the cancer risk and the need to avoid sun exposure, and hydrochlorothiazide should not be used in people with a history of skin cancer [Faconti 2024]'] },
+      { h: 'When it won\'t come down', section: 'Management', rows: [66, 74, 76, 77], bridge: 'If pressure stays above target on treatment, check the readings and adherence first, then optimise the drugs', pts: [
+        { t: 'Resistant hypertension (BIHS): clinic 140/90 mmHg or higher with average daytime ambulatory or home blood pressure of 135/85 mmHg or higher, despite lifestyle measures and at least 3 drugs at optimal or maximum tolerated doses, with non-adherence and secondary causes excluded [Faconti 2024]', full: 'The British and Irish Hypertension Society (BIHS) defines resistant hypertension as uncontrolled clinic blood pressure (140/90 mmHg or higher) in people with confirmed raised out-of-office values (average daytime ambulatory or home blood pressure of 135/85 mmHg or higher) despite appropriate lifestyle measures and treatment with an optimal or maximum tolerated dose of at least 3 antihypertensive drugs, ideally including an ACE inhibitor or ARB, a calcium channel blocker and a thiazide-like diuretic, with both non-adherence to antihypertensive treatment and secondary causes of hypertension excluded' },
+        { t: 'Pseudo-resistant hypertension commonly results from inaccurate measurement (an inaccurate device or wrong-sized cuff, the white-coat phenomenon, or marked brachial artery calcification); non-adherence is also a frequent cause [Faconti 2024]', full: 'Pseudo-resistant hypertension commonly results from inaccurate blood pressure measurement: causes include an inaccurate device or wrong-sized cuff, the white-coat phenomenon, or marked brachial artery calcification (the Osler phenomenon), which makes the brachial artery incompressible; non-adherence to antihypertensive therapy is also a frequent cause' },
+        { t: 'If blood pressure stays raised on optimal triple therapy, a fourth-line drug should be added; the PATHWAY-2 trial found spironolactone lowered it most [Faconti 2024]', full: 'If blood pressure remains raised despite optimal triple therapy, a fourth-line drug should be added; the classes available include alpha receptor antagonists, beta-blockers and mineralocorticoid receptor antagonists, and the PATHWAY-2 randomised controlled trial compared these three classes head to head and reported that spironolactone was the most effective at lowering blood pressure' }],
+        more: [
+        'If blood pressure remains above target after confirming the diagnosis of resistant hypertension, excluding pseudo-resistant hypertension and using drug and non-drug interventions, referral to a hypertension specialist should be considered [Faconti 2024]'] },
+      { h: 'Severe and emergency', section: 'Management', rows: [78, 79, 83, 84, 85, 86, 88, 89, 90], bridge: 'Above 180/120 mmHg needs urgent assessment; how fast to lower it depends on organ damage', pts: [
+        { t: 'Blood pressure above 180/120 mmHg needs an urgent assessment [Kulkarni 2024]', full: 'In cases of markedly raised blood pressure (above 180/120 mmHg), an urgent assessment is needed, and the recommendations in the BIHS guidance on the management of hypertensive crisis should be followed' },
+        { t: 'Hypertensive emergency: raised blood pressure that, if sustained over hours, may lead to life-threatening organ damage, as in pulmonary oedema, encephalopathy, aortic dissection or intracerebral haemorrhage [Kulkarni 2022]', full: 'A hypertensive emergency is raised blood pressure which, if sustained over the next few hours, may lead to progressive life-threatening end-organ damage; it mainly includes conditions such as acute pulmonary oedema, hypertensive encephalopathy, acute renal failure, aortic dissection, intracerebral haemorrhage, severe pre-eclampsia or eclampsia, phaeochromocytoma crisis and acute coronary syndrome' },
+        { t: 'Malignant hypertension: typically diastolic 120 mmHg or higher, with bilateral grade 3 or grade 4 hypertensive retinopathy [Kulkarni 2022]', full: 'Malignant hypertension is a distinct pathophysiological form of severe hypertension characterised by vascular damage from failure or loss of autoregulation of blood flow, usually in patients with chronic, uncontrolled hypertension; typically diastolic blood pressure is 120 mmHg or higher, and the clinical diagnosis requires concurrent bilateral grade 3 hypertensive retinopathy (flame or dot-shaped haemorrhages, cotton-wool spots, hard exudates and microaneurysms) or grade 4 hypertensive retinopathy (bilateral papilloedema), as defined by the Keith and Wagner classification' },
+        { t: 'Severe hypertension without life-threatening damage: lowered over days to weeks rather than hours, by mouth rather than intravenously [Kulkarni 2022]', full: 'In patients with severe hypertension without life-threatening end-organ damage, blood pressure should be reduced over days to weeks rather than hours, and managed with oral rather than intravenous therapy' },
+        { t: 'In chronic hypertension autoregulation is reset higher, so lowering blood pressure to low values can compromise blood flow to vital organs [Kulkarni 2022]', full: 'In chronic hypertension, cerebral autoregulation is shifted upwards, to higher mean arterial pressures, so organs cannot compensate for a sudden fall in pressure below the new lower limit of autoregulation, and in malignant hypertension autoregulation itself is impaired; this means that lowering blood pressure to low values can compromise blood flow to vital organs' }],
+        more: [
+        'For patients with hypertensive emergencies, who need immediate attention with management in most cases beginning in parallel with assessment, the choice of antihypertensive agents mainly includes labetalol (a combined alpha and beta blocker), which is commonly used first line, especially in hypertensive encephalopathy, intracerebral haemorrhage and aortic dissection, along with vasodilators [Kulkarni 2022]',
+        'By far the safest management of uncomplicated malignant hypertension is oral rather than intravenous therapy, unless there is a co-existent emergency condition or hypertension multi-organ damage [Kulkarni 2022]',
+        'The British and Irish Hypertension Society (BIHS) criteria for emergency or same-day referral include malignant (accelerated phase) hypertension, hypertensive crisis, and pre-eclampsia and severe hypertension in pregnancy [Lewis 2024]',
+        'National and international guidelines advise that adult referrals to secondary care hypertension specialists are targeted at patients in whom further investigations are likely to change management; referral is recommended as an emergency or same-day referral when patients have raised blood pressure with life-threatening target-organ damage, and as a routine referral when patients have, for example, suspected secondary hypertension, resistant hypertension or complex polypharmacy [Lewis 2024]'] },
+      { h: 'Groups that change the plan', section: 'Management', rows: [40, 80, 81, 93], bridge: 'Some people need the plan adjusted', pts: [
+        { t: 'Adults diagnosed under 40 (young-onset hypertension) are recommended for review by a hypertension specialist, to exclude secondary causes and optimise treatment [Kulkarni 2024]', full: 'National and international hypertension guidelines recommend that adults with young-onset hypertension (aged under 40 at diagnosis) are reviewed by a hypertension specialist to exclude secondary causes of hypertension and optimise treatment' },
+        { t: 'Young-onset hypertension, women of childbearing potential: discuss plans for future pregnancy and contraception use and, where appropriate, the potential harmful effects of ACE inhibitors and angiotensin II receptor antagonists in pregnancy; drugs routinely used in pregnancy are named in the full wording [Kulkarni 2024]', full: 'In the investigation and treatment of young-onset hypertension, among women of childbearing potential it is important to discuss plans for future pregnancy and contraception use and, where appropriate, the potential harmful effects of ACE inhibitors and angiotensin II receptor antagonists in pregnancy; an informed decision can then be made about whether drugs that can be routinely used during pregnancy (such as modified-release nifedipine, amlodipine or beta blockers) should be used in place of drugs that block the renin-angiotensin-aldosterone system' },
+        'Contraceptive options for women with hypertension include non-hormonal options, progesterone-only pills and intra-uterine devices [Faconti 2024]'],
+        more: [
+        'Before making a routine referral for hypertension, clinicians should have confirmed that hypertension is present, by either ambulatory or home blood pressure monitoring [Lewis 2024]'] }
+    ],
+    remember: [
+      'Outside a hypertensive crisis, a diagnosis is not made on a single occasion: it is confirmed by ambulatory or home monitoring.',
+      'Screen for a secondary cause when hypertension starts before 40, is resistant, or comes with hypokalaemia or other clues. Lifestyle interventions are for everyone with hypertension.',
+      'Blood pressure above 180/120 mmHg needs an urgent assessment, following the BIHS guidance on hypertensive crisis, because lowering blood pressure to low values can compromise blood flow to vital organs.'
+    ],
+    predict: { q: 'A clinic blood pressure reading is raised and there is no hypertensive crisis. What should come next?', opts: ['Start a blood pressure drug today', 'Confirm it with home or ambulatory readings', 'Refer to a specialist', 'Recheck it in a year'], a: 1, step: 0, why: 'Blood pressure varies markedly within a person, so a diagnosis should not be made on a single occasion, except in a hypertensive crisis: it should be confirmed by ambulatory or home monitoring.', rows: [10, 11] },
+    explain: { q: 'Explain why, outside a hypertensive crisis, one raised clinic reading is not enough to diagnose hypertension, and what is done instead.', check: ['Blood pressure varies markedly within a person', 'A hypertensive crisis is the exception', 'The diagnosis should be confirmed by ambulatory or home monitoring', 'Clinic and home can disagree: white coat and masked hypertension'], rows: [10, 11, 13, 14] },
+    sources: [
+      { t: 'High blood pressure, www.nhs.uk (updated 2024-07-19). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/high-blood-pressure/' },
+      { t: 'Kulkarni S, Faconti L, Partridge S et al. Investigation and management of young-onset hypertension: British and Irish hypertension society position statement. Journal of Human Hypertension. 2024. https://doi.org/10.1038/s41371-024-00922-5. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41371-024-00922-5' },
+      { t: 'Faconti L, George J, Partridge S et al. Investigation and management of resistant hypertension: British and Irish Hypertension Society position statement. Journal of Human Hypertension. 2024. https://doi.org/10.1038/s41371-024-00983-6. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41371-024-00983-6' },
+      { t: 'Faconti L, Tantirige N, Poulter NR et al. Call to action: British and Irish hypertension society position statement on blood pressure treatment thresholds and targets. Journal of Human Hypertension. 2025. https://doi.org/10.1038/s41371-025-01055-z. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41371-025-01055-z' },
+      { t: 'Clark CE, George A. Secondary hypertension for the generalist: When do you refer to hypertension specialist clinics, and how do you screen for secondary hypertension?. Clinical Medicine. 2026. https://doi.org/10.1016/j.clinme.2026.100597. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1016/j.clinme.2026.100597' },
+      { t: 'Lewis P, George J, Kapil V et al. Adult hypertension referral pathway and therapeutic management: British and Irish Hypertension Society position statement. Journal of Human Hypertension. 2024. https://doi.org/10.1038/s41371-023-00882-2. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41371-023-00882-2' },
+      { t: 'Kulkarni S, Glover M, Kapil V et al. Management of hypertensive crisis: British and Irish Hypertension Society Position document. Journal of Human Hypertension. 2022. https://doi.org/10.1038/s41371-022-00776-9. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41371-022-00776-9' },
+      { t: 'Blood pressure test, www.nhs.uk (updated 2025-11-25). Contains public sector information licensed under the Open Government Licence v3.0. Used to check a figure.', url: 'https://www.nhs.uk/tests-and-treatments/blood-pressure-test/' },
+      { t: 'Demiselle J, Florens N, Garnier-Kepka S et al. Hypertensive crisis in the critically ill. Annals of Intensive Care. 2026. https://doi.org/10.1016/j.aicoj.2026.100158. Licensed under CC BY 4.0. Used to check a figure.', url: 'https://doi.org/10.1016/j.aicoj.2026.100158' },
+      { t: 'Flack JM, Buhnerkempe MG, Moore KT. Resistant Hypertension: Disease Burden and Emerging Treatment Options. Current Hypertension Reports. 2024. https://doi.org/10.1007/s11906-023-01282-0. Licensed under CC BY 4.0. Used to check a figure.', url: 'https://doi.org/10.1007/s11906-023-01282-0' },
+      { t: 'Choudhary AK, Hait A, Baladaniya M. Mechanism-defined secondary hypertension enables precision diagnosis and treatment: an evidence review. Frontiers in Cardiovascular Medicine. 2026. https://doi.org/10.3389/fcvm.2026.1958980. Licensed under CC BY 4.0. Used to check a figure.', url: 'https://doi.org/10.3389/fcvm.2026.1958980' },
+      { t: 'Khan NN, Zurayyir EJ, Alghamdi AM et al. Management Strategies for Hypertensive Crisis: A Systematic Review. Cureus. 2024. https://doi.org/10.7759/cureus.66694. Licensed under CC BY 4.0. Used to check a figure.', url: 'https://doi.org/10.7759/cureus.66694' }
+    ],
+    gaps: [
+      { t: 'The stages of hypertension', url: 'https://www.nice.org.uk/guidance/ng136' },
+      { t: 'Which drug to start first, by age, ethnicity and diabetes, and the steps after it', url: 'https://www.nice.org.uk/guidance/ng136' },
+      { t: 'Not combining an ACE inhibitor with an ARB', url: 'https://www.nice.org.uk/guidance/ng136' },
+      { t: 'Drug choice in diabetes and chronic kidney disease', url: 'https://www.nice.org.uk/guidance/ng136' },
+      { t: 'Blood tests after starting or changing a drug', url: 'https://www.nice.org.uk/guidance/ng136' }
+    ]
+  },
+  // built:Hypertension:end
+};
