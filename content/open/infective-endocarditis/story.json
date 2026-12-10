@@ -1,0 +1,170 @@
+{
+ "topic": "Infective endocarditis",
+ "shape": "presentation",
+ "writer": "gpt",
+ "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
+ "covers": "It covers routes of infection, predisposition, symptoms, investigation, complications, recovery and prevention.",
+ "not_covered": "The gaps list decisions about criteria, prescribing and procedures outside the agreed statements.",
+ "idea": "Infective endocarditis usually develops after bacteria or fungi reach the heart through the blood. A vegetation can sustain bloodstream infection, damage valves and send emboli elsewhere.",
+ "idea_rows": [5, 9],
+ "steps": [
+  {
+   "h": "How the infection reaches the heart",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 5, "short": "Endocarditis usually develops when bacteria or fungi enter blood via the mouth or skin and reach the heart, e.g. during dental work or through a cut or graze." }
+   ],
+   "table": {
+    "cap": "Sites that infective endocarditis can affect",
+    "head": ["Where", "Examples"],
+    "rows": [
+     ["Endocardial surface", "The heart valves are the most common site."],
+     ["Other possible sites", "Mural endocardium, cardiac septal defects, arteriovenous or arterioarterial shunts, or intravascular devices"]
+    ],
+    "claims": [2]
+   }
+  },
+  {
+   "h": "Who is at higher risk",
+   "section": "Pathophysiology",
+   "bridge": "In low-income countries, rheumatic heart disease is reported as the principal risk factor in two-thirds of infective endocarditis cases.",
+   "pts": [
+    { "row": 26 },
+    { "row": 7 }
+   ],
+   "table": {
+    "cap": "Examples of factors associated with higher risk",
+    "head": ["Factor", "Examples"],
+    "rows": [
+     ["Heart conditions", "Heart valve disease, some types of congenital heart disease or hypertrophic cardiomyopathy"],
+     ["Devices and history", "Artificial valve, pacemaker, implantable cardioverter defibrillator, previous heart transplant or prior endocarditis"],
+     ["Exposures", "Working closely with farm animals or injecting illegal drugs"]
+    ],
+    "claims": [4]
+   }
+  },
+  {
+   "h": "How the infection shows",
+   "section": "Presentation",
+   "bridge": "Symptoms often develop slowly over weeks or months. Sometimes they come on over a few days.",
+   "pts": [
+    { "row": 14 },
+    { "row": 22 }
+   ],
+   "table": {
+    "cap": "Symptoms and signs that may occur in endocarditis",
+    "head": ["Where or how it shows", "What a person may notice"],
+    "rows": [
+     ["Temperature and general symptoms", "High temperature or feeling hot, cold or shivery. Headache, marked tiredness, joint or muscle pain, frequent heavy night sweats, breathlessness, loss of appetite or unintended weight loss may also occur."],
+     ["Skin, nails, fingers and toes", "Small dark spots on the skin or red spots on palms or soles, which can be less obvious on brown or black skin. Dark spots or lines under the fingernails or small painful lumps on fingers or toes."],
+     ["Other pain", "Chest or back pain"]
+    ],
+    "claims": [10, 12]
+   }
+  },
+  {
+   "h": "How doctors investigate",
+   "section": "Investigations",
+   "bridge": "When doctors suspect infective endocarditis, blood cultures and imaging are central to diagnosis.",
+   "pts": [
+    { "row": 24, "short": "For symptoms, doctors examine you, listen to the chest and ask about recent dental/medical procedures. Suspected endocarditis usually gets cardiology referral." },
+    { "row": 3, "short": "Modified Duke criteria use clinical, microbiology and imaging findings. Diagnosis relies mainly on blood cultures and imaging for vegetations or complications." },
+    { "row": 13, "short": "Pulmonary emboli on chest CT may help diagnose right-sided IE of the native tricuspid valve in IV drug use, or right-sided IE linked to a pacemaker." }
+   ],
+   "table": {
+    "cap": "Echocardiography for infective endocarditis",
+    "head": ["Test", "What it adds"],
+    "rows": [
+     ["Transthoracic echocardiography", "Main diagnostic imaging test. Sensitivity varies for valve and adjacent abnormalities, including vegetations (about 65% sensitivity), new regurgitation, prosthetic valve dehiscence, perforations, abscesses and fistulae."],
+     ["Transoesophageal echocardiography", "Detects and characterises local abnormalities better (about 95% sensitivity for intracardiac vegetations). Particularly helpful after a negative transthoracic study or with valve or paravalvular complications, prosthetic valve infection or a cardiac electronic implant infection."]
+    ],
+    "claims": [15],
+    "rule": "Use transthoracic echocardiography as the main imaging test. Transoesophageal echocardiography better detects and characterises local abnormalities, especially when the transthoracic study is negative or when complications, a prosthetic valve or an implanted device are involved."
+   }
+  },
+  {
+   "h": "What can go wrong",
+   "section": "Complications",
+   "bridge": "Damage to heart tissue or valves may require surgery.",
+   "pts": [
+    { "row": 21, "short": "About half with IE need surgery to remove/repair damaged heart tissue/valves. By site, pacemaker may need fitting for normal rhythm or removal/replacement." }
+   ],
+   "table": {
+    "cap": "Vegetations are the hallmark of infective endocarditis",
+    "head": ["What happens", "Effect"],
+    "rows": [
+     ["The vegetation grows", "Continuous bacteraemia with a high bacterial load can seed infections at distant sites."],
+     ["It invades nearby structures", "It can destroy valves and impair haemodynamics."],
+     ["Pieces break away", "Distant emboli can substantially affect function and prognosis."]
+    ],
+    "claims": [9]
+   },
+   "flow": {
+    "cap": "Possible stroke symptoms need an emergency response",
+    "claims": [23],
+    "steps": [
+     { "t": "Stroke can complicate endocarditis." },
+     { "ask": "Does the person have possible stroke symptoms?", "paths": [
+      { "if": "Facial weakness, potentially one-sided droop and difficulty smiling", "then": "Call 999 immediately" },
+      { "if": "Weakness or numbness in an arm or one side, or inability to raise and hold up both arms", "then": "Call 999 immediately" },
+      { "if": "Slurred or confused-sounding speech, difficulty speaking or finding words", "then": "Call 999 immediately" },
+      { "if": "Blurred vision or loss of sight in one or both eyes", "then": "Call 999 immediately" }
+     ] },
+     { "t": "Stroke needs immediate treatment." }
+    ]
+   }
+  },
+  {
+   "h": "How recovery and prevention fit together",
+   "section": "Management",
+   "bridge": "Endocarditis is more likely to recur in someone who has already had it.",
+   "pts": [
+    { "row": 20, "short": "During and after endocarditis recovery, regular checks and blood tests verify the infection is gone and look for damage that could lead to e.g. heart failure." },
+    { "row": 25 }
+   ],
+   "table": {
+    "cap": "Precautions for people at higher risk of endocarditis",
+    "head": ["Area", "Action or advice"],
+    "rows": [
+     ["Teeth and gums", "Take care of teeth and gums and have regular dental check-ups. A doctor may recommend discussing any dental procedure in advance."],
+     ["Cuts, grazes and hygiene", "Clean and cover cuts and grazes properly to prevent infections. Wash hands regularly."],
+     ["Symptoms", "Know the symptoms of endocarditis and make sure family, friends or carers know them too."],
+     ["Piercings and tattoos", "Do not get any without speaking to a doctor first."]
+    ],
+    "claims": [18]
+   }
+  }
+ ],
+ "remember": [
+  "Diagnosis relies mainly on blood cultures and imaging that can detect valve vegetations or associated complications.",
+  "People who have had endocarditis are more likely to get it again and should seek help quickly if symptoms suggest recurrence."
+ ],
+ "remember_rows": [[3], [25]],
+ "predict": {
+  "q": "Which process can produce distant emboli in infective endocarditis?",
+  "opts": ["Pieces of the vegetation break away", "The vegetation invades a valve where it is attached"],
+  "a": 0,
+  "step": 4,
+  "why": "Pieces of a friable vegetation can detach and cause distant emboli.",
+  "rows": [9]
+ },
+ "explain": {
+  "q": "What does an echocardiogram contribute to the assessment of infective endocarditis?",
+  "check": ["Transthoracic echocardiography is the main imaging test and can show valve and nearby abnormalities", "Transoesophageal echocardiography better detects and characterises local abnormalities, particularly after a negative transthoracic study or with valve, prosthetic valve or device complications"],
+  "rows": [15]
+ },
+ "gaps": [
+  { "t": "Organism patterns across risk groups and settings and the differences from transient bacteraemia or non-bacterial thrombotic endocarditis" },
+  { "t": "Full modified Duke criteria, blood culture timing and assessment of culture-negative disease" },
+  { "t": "Other cardiac, peripheral and extracardiac findings and detailed imaging for complications" },
+  { "t": "Antimicrobial selection and duration, antibiotic prophylaxis and reducing injection-related risk" },
+  { "t": "Specific reasons and timelines for surgery and pacemaker management" },
+  { "t": "Diagnosis and follow-up where blood cultures or echocardiography are scarce" }
+ ],
+ "moves": [
+  { "move": "cause first", "step": 1 },
+  { "move": "illness script", "step": 3 },
+  { "move": "tell apart", "step": 4 },
+  { "move": "sequence", "step": 5 }
+ ]
+}

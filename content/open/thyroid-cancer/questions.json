@@ -1,0 +1,356 @@
+{
+ "topic": "Thyroid cancer",
+ "writer": "claude",
+ "written": "2026-12-09",
+ "questions": [
+  {
+   "id": "tc-type-ret",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Medullary: the C-cell cancer",
+   "stem": "A man has a thyroid cancer. His blood calcitonin and CEA are raised, and genetic testing finds a RET mutation.",
+   "task": "Which type of thyroid cancer is most likely?",
+   "options": [
+    {
+     "t": "Medullary thyroid cancer",
+     "role": "key",
+     "rows": [
+      23,
+      61
+     ]
+    },
+    {
+     "t": "Papillary thyroid cancer",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      57
+     ],
+     "why": "Papillary cancer starts in the follicular cells; its tumour marker is thyroglobulin, not calcitonin and CEA."
+    },
+    {
+     "t": "Follicular thyroid cancer",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      57
+     ],
+     "why": "Follicular cancer starts in the follicular cells; its tumour marker is thyroglobulin, not calcitonin and CEA."
+    },
+    {
+     "t": "Primary thyroid lymphoma",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      37
+     ],
+     "why": "Thyroid lymphoma is linked to Hashimoto's thyroiditis and presents as a rapidly growing mass; RET mutations point to medullary cancer."
+    }
+   ],
+   "idea": "Calcitonin and CEA are markers for medullary thyroid cancer, and RET mutations account for most medullary cancers."
+  },
+  {
+   "id": "tc-type-hashimoto",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Anaplastic and lymphoma: the fast-growing lumps",
+   "stem": "A woman in her 70s has had Hashimoto's thyroiditis for years. She has a painless mass in the front of her neck that has grown rapidly, with symptoms of pressure on her airway.",
+   "task": "Which type of thyroid cancer is most likely?",
+   "options": [
+    {
+     "t": "Primary thyroid lymphoma",
+     "role": "key",
+     "rows": [
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "t": "Anaplastic thyroid cancer",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      36
+     ],
+     "why": "Anaplastic cancer also presents as a rapidly growing neck mass, but Hashimoto's thyroiditis is the main risk factor for lymphoma, seen in over 80% of cases."
+    },
+    {
+     "t": "Papillary thyroid cancer",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      44
+     ],
+     "why": "A thyroid cancer lump usually grows slowly; a painless, rapidly growing mass with Hashimoto's thyroiditis points to lymphoma."
+    },
+    {
+     "t": "Medullary thyroid cancer",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      26
+     ],
+     "why": "Medullary cancer comes from the C cells and can cause diarrhoea and flushing; Hashimoto's thyroiditis points to lymphoma."
+    }
+   ],
+   "idea": "A painless, rapidly growing neck mass in an older woman with Hashimoto's thyroiditis suggests primary thyroid lymphoma: Hashimoto's is present in over 80% of cases."
+  },
+  {
+   "id": "tc-type-anaplastic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Anaplastic and lymphoma: the fast-growing lumps",
+   "stem": "A man aged 78 with no history of thyroid disease has a neck mass that has grown rapidly. It presses on nearby structures, so he has difficulty swallowing and is breathless. Scans show spread to his lungs.",
+   "task": "Which type of thyroid cancer is most likely?",
+   "options": [
+    {
+     "t": "Anaplastic thyroid cancer",
+     "role": "key",
+     "rows": [
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "t": "Primary thyroid lymphoma",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      36
+     ],
+     "why": "Thyroid lymphoma is mainly seen in women over 50, and over 80% have Hashimoto's thyroiditis, which he does not have."
+    },
+    {
+     "t": "Papillary thyroid cancer",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      11
+     ],
+     "why": "Papillary cancer usually spreads to neck lymph nodes, and distant spread is uncommon; a rapidly growing compressing mass points to anaplastic cancer."
+    },
+    {
+     "t": "Follicular thyroid cancer",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      20
+     ],
+     "why": "Follicular cancer is more common in females and can spread to the lungs, but a rapidly growing compressing mass points to anaplastic cancer."
+    }
+   ],
+   "idea": "Anaplastic thyroid cancer usually affects people over 65 and presents as a rapidly growing neck mass that presses on nearby structures; distant spread is common."
+  },
+  {
+   "id": "tc-type-nodes",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Which type is it?",
+   "stem": "A woman's thyroid lump is a differentiated thyroid cancer, and it has already spread to lymph nodes in her neck.",
+   "task": "Which type of thyroid cancer is most likely?",
+   "options": [
+    {
+     "t": "Papillary thyroid cancer",
+     "role": "key",
+     "rows": [
+      8,
+      9
+     ]
+    },
+    {
+     "t": "Follicular thyroid cancer",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Follicular cancer is also differentiated, but spread to lymph nodes is uncommon (fewer than 10% of patients)."
+    },
+    {
+     "t": "Medullary thyroid cancer",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "The differentiated thyroid cancers are papillary and follicular; medullary cancer is not one of them."
+    },
+    {
+     "t": "Anaplastic thyroid cancer",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Anaplastic cancer is undifferentiated, not differentiated."
+    }
+   ],
+   "idea": "Of the two differentiated thyroid cancers, papillary usually spreads to neck lymph nodes (about 70%), while follicular rarely does."
+  },
+  {
+   "id": "tc-type-follicular",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Which type is it?",
+   "stem": "A woman aged 60 has a differentiated thyroid cancer with vascular invasion. It has spread to her lungs, but not to her lymph nodes.",
+   "task": "Which type of thyroid cancer is most likely?",
+   "options": [
+    {
+     "t": "Follicular thyroid cancer",
+     "role": "key",
+     "rows": [
+      15,
+      19,
+      20
+     ]
+    },
+    {
+     "t": "Papillary thyroid cancer",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      11
+     ],
+     "why": "Papillary cancer usually spreads to neck lymph nodes, and distant spread is uncommon."
+    },
+    {
+     "t": "Medullary thyroid cancer",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      28
+     ],
+     "why": "Medullary cancer is not a differentiated thyroid cancer, and it spreads to lymph nodes as well as distant sites."
+    },
+    {
+     "t": "Primary thyroid lymphoma",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "Thyroid lymphoma presents as a painless, rapidly growing neck mass, not as a differentiated cancer."
+    }
+   ],
+   "idea": "Vascular invasion is characteristic of follicular thyroid cancer, which spreads to the lungs, then the bones, more than to lymph nodes."
+  },
+  {
+   "id": "tc-follicular-proof",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Which type is it?",
+   "stem": "A needle sample from a woman's thyroid nodule shows follicular cells. The report says it could be a follicular adenoma or a follicular thyroid cancer.",
+   "task": "Which finding would confirm follicular thyroid cancer?",
+   "options": [
+    {
+     "t": "Capsular and vascular invasion",
+     "role": "key",
+     "rows": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "Follicular cells on cytology",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Cytology alone cannot tell follicular cancer apart from a follicular adenoma."
+    },
+    {
+     "t": "A raised calcitonin level",
+     "role": "elsewhere",
+     "rows": [
+      61
+     ],
+     "why": "Calcitonin is a marker for medullary thyroid cancer, not follicular cancer."
+    },
+    {
+     "t": "A raised thyroglobulin level",
+     "role": "elsewhere",
+     "rows": [
+      57,
+      58
+     ],
+     "why": "Thyroglobulin is used as a marker after thyroidectomy; it does not separate cancer from adenoma here."
+    }
+   ],
+   "idea": "Follicular thyroid cancer can't be told apart from a follicular adenoma on cytology; it is diagnosed on pathology showing capsular and vascular invasion."
+  },
+  {
+   "id": "tc-tg-detected",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Markers after treatment",
+   "stem": "A woman had a total thyroidectomy for papillary thyroid cancer. At follow-up, thyroglobulin is detected in her blood.",
+   "task": "What does this finding most likely suggest?",
+   "options": [
+    {
+     "t": "Remaining thyroid tissue or cancer",
+     "role": "key",
+     "rows": [
+      58
+     ]
+    },
+    {
+     "t": "Anti-thyroglobulin antibodies",
+     "role": "elsewhere",
+     "rows": [
+      59
+     ],
+     "why": "These antibodies cause falsely negative thyroglobulin results, not a detected level."
+    },
+    {
+     "t": "A new medullary thyroid cancer",
+     "role": "elsewhere",
+     "rows": [
+      61
+     ],
+     "why": "Medullary cancer is followed with calcitonin and CEA, not thyroglobulin."
+    }
+   ],
+   "idea": "Thyroglobulin detected after thyroidectomy suggests remaining thyroid tissue or cancer that has persisted or come back; the trend over time is more accurate than one level."
+  },
+  {
+   "id": "tc-ret-carrier",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medullary: the C-cell cancer",
+   "stem": "A young woman's father had medullary thyroid cancer as part of MEN2. Genetic testing shows she carries his RET mutation.",
+   "task": "Which treatment may be offered to prevent cancer?",
+   "options": [
+    {
+     "t": "Surgery to remove the thyroid",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Radioactive iodine treatment",
+     "role": "elsewhere",
+     "rows": [
+      53
+     ],
+     "why": "Radioactive iodine is given after surgery or when cancer has come back or spread to another part of the body, not to prevent cancer."
+    },
+    {
+     "t": "Thyroid hormone tablets alone",
+     "role": "elsewhere",
+     "rows": [
+      52
+     ],
+     "why": "Hormone tablets replace thyroid hormones after the thyroid is removed; they are not the preventive treatment."
+    },
+    {
+     "t": "Targeted cancer medicines",
+     "role": "elsewhere",
+     "rows": [
+      54
+     ],
+     "why": "Targeted medicines are for cancer that has spread to another part of the body, or when other treatments don't work."
+    }
+   ],
+   "idea": "A person with a family history of medullary thyroid cancer or MEN2 who carries a RET mutation may have preventive surgery to remove the thyroid."
+  }
+ ]
+}
