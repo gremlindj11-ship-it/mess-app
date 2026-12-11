@@ -1,0 +1,9591 @@
+/* Mess-made cards and questions, agreed items only, by topic: { "<topic>": { order: "students", questions: [...], cards: [...] } },
+   each item as in content/open/<topic>/questions.json and cards.json, except that each question's options are in the order students
+   see (tools/check-questions.mjs order()), not the stored key-first order. order: "students" says so; without it the app shows no questions.
+   Written by tools/build-items.mjs, never by hand: an item is here only when two checkers who didn't write it agreed its current wording
+   (tools/check-questions.mjs, tools/check-cards.mjs). Calculation questions are left out. Read by app/js/steps.js. */
+const ITEMS = {
+ "Abdominal aortic aneurysm": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "abdominal-aortic-aneurysm-04",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How it is found",
+    "stem": "An abdominal aortic aneurysm is found on a test arranged for another condition. The patient feels well.",
+    "task": "How does this presentation fit the usual pattern?",
+    "options": [
+     {
+      "t": "An incidental, asymptomatic finding is typical",
+      "role": "key",
+      "rows": [
+       5
+      ]
+     },
+     {
+      "t": "An incidental finding usually causes back pain",
+      "role": "do not",
+      "rows": [
+       5,
+       6
+      ],
+      "why": "Pain can sometimes occur with growth. Aneurysms often cause no symptoms."
+     },
+     {
+      "t": "An incidental finding is unusual without symptoms",
+      "role": "do not",
+      "rows": [
+       5
+      ],
+      "why": "Aneurysms are usually found at screening or during other tests and often cause no symptoms."
+     }
+    ],
+    "idea": "Abdominal aortic aneurysms often cause no symptoms and are usually found through screening or other tests."
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-05",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How it is found",
+    "stem": "A patient with a growing abdominal aortic aneurysm notices a new sensation in the abdomen.",
+    "task": "Which sensation is described with aneurysm growth?",
+    "options": [
+     {
+      "t": "A pulsing feeling",
+      "role": "key",
+      "rows": [
+       6
+      ]
+     },
+     {
+      "t": "A change in palm colour",
+      "role": "elsewhere",
+      "rows": [
+       7
+      ],
+      "why": "Pale or grey skin is described among signs of possible rupture. The sensation linked with growth is abdominal pulsing."
+     },
+     {
+      "t": "Pain in the back",
+      "role": "elsewhere",
+      "rows": [
+       6
+      ],
+      "why": "Back pain can occur with growth. The abdominal sensation described is pulsing."
+     }
+    ],
+    "idea": "A growing aneurysm can sometimes cause a pulsing feeling in the abdomen."
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-07",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "What happens during monitoring",
+    "stem": "A small abdominal aortic aneurysm is found in a person who smokes.",
+    "task": "Which pair of changes may be recommended to help stop it growing?",
+    "options": [
+     {
+      "t": "Stop smoking and eat healthily",
+      "role": "key",
+      "rows": [
+       13
+      ]
+     },
+     {
+      "t": "Continue smoking and eat healthily",
+      "role": "do not",
+      "rows": [
+       13
+      ],
+      "why": "Stopping smoking is the change that may be recommended."
+     },
+     {
+      "t": "Stop smoking and keep an unhealthy diet",
+      "role": "do not",
+      "rows": [
+       13
+      ],
+      "why": "Eating healthily is the dietary change described alongside stopping smoking."
+     }
+    ],
+    "idea": "For a small aneurysm, lifestyle changes such as stopping smoking and eating healthily may be recommended to help stop growth."
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-09",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "When rupture is suspected",
+    "stem": "A patient with a known abdominal aortic aneurysm develops sudden severe abdominal pain.",
+    "task": "Which action does the emergency advice recommend?",
+    "options": [
+     {
+      "t": "Wait until the next routine scan",
+      "role": "elsewhere",
+      "rows": [
+       16,
+       7
+      ],
+      "why": "Regular scans are for growth surveillance. Sudden severe pain can indicate a rupture."
+     },
+     {
+      "t": "Arrange a routine medicine review",
+      "role": "elsewhere",
+      "rows": [
+       14,
+       7
+      ],
+      "why": "Blood pressure and cholesterol medicines may be used in AAA care. A suspected rupture requires emergency help."
+     },
+     {
+      "t": "Call 999 for an ambulance",
+      "role": "key",
+      "rows": [
+       7
+      ]
+     }
+    ],
+    "idea": "Sudden severe abdominal or back pain can signal rupture. The advice is to call 999."
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-10",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "When rupture is suspected",
+    "stem": "A patient arrives at hospital with a confirmed ruptured abdominal aortic aneurysm.",
+    "task": "Which treatment does rupture require?",
+    "options": [
+     {
+      "t": "Lifestyle changes for a small aneurysm",
+      "role": "elsewhere",
+      "rows": [
+       13,
+       17
+      ],
+      "why": "This approach can be considered for a small aneurysm. It is not the treatment for rupture."
+     },
+     {
+      "t": "Emergency surgery",
+      "role": "key",
+      "rows": [
+       17
+      ]
+     },
+     {
+      "t": "Medicines to lower cholesterol alone",
+      "role": "elsewhere",
+      "rows": [
+       14,
+       17
+      ],
+      "why": "Such medicines may sometimes be used in aneurysm care. Rupture needs emergency surgery."
+     }
+    ],
+    "idea": "A ruptured abdominal aortic aneurysm needs emergency surgery."
+   }
+  ],
+  "cards": [
+   {
+    "id": "abdominal-aortic-aneurysm-01",
+    "kind": "recall",
+    "front": "What is an abdominal aortic aneurysm?",
+    "back": "A swelling in the abdominal aorta.",
+    "rows": [
+     2
+    ],
+    "story_step": "How the artery changes"
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-02",
+    "kind": "recall",
+    "front": "Which artery carries blood from the heart to the abdomen and can develop an abdominal aortic aneurysm?",
+    "back": "The aorta.",
+    "rows": [
+     2
+    ],
+    "story_step": "How the artery changes"
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-03",
+    "kind": "why",
+    "front": "What change in the aorta allows an abdominal aortic aneurysm to develop?",
+    "back": "The aorta weakens.",
+    "rows": [
+     4
+    ],
+    "story_step": "How the artery changes"
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-10",
+    "kind": "trap",
+    "front": "What symptoms does an abdominal aortic aneurysm often cause before it is detected?",
+    "back": "It often causes no symptoms.",
+    "rows": [
+     5
+    ],
+    "story_step": "How it is found"
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-11",
+    "kind": "recall",
+    "front": "Because abdominal aortic aneurysms often cause no symptoms, how are most of them usually found?",
+    "back": "At screening, or during tests for another condition.",
+    "rows": [
+     5
+    ],
+    "story_step": "How it is found"
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-12",
+    "kind": "recall",
+    "front": "What type of abdominal sensation may sometimes occur as an abdominal aortic aneurysm grows?",
+    "back": "A pulsing feeling in the abdomen.",
+    "rows": [
+     6
+    ],
+    "story_step": "How it is found"
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-13",
+    "kind": "recall",
+    "front": "Where may a growing abdominal aortic aneurysm sometimes cause pain?",
+    "back": "The abdomen or back.",
+    "rows": [
+     6
+    ],
+    "story_step": "How it is found"
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-14",
+    "kind": "recall",
+    "front": "What is the main test for finding out whether an abdominal aortic aneurysm is present?",
+    "back": "Abdominal ultrasound.",
+    "rows": [
+     8
+    ],
+    "story_step": "How it is found"
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-18",
+    "kind": "why",
+    "front": "Why do abdominal aortic aneurysms usually need regular scans?",
+    "back": "They often enlarge, and the scans check whether they are growing.",
+    "rows": [
+     16
+    ],
+    "story_step": "What happens during monitoring"
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-19",
+    "kind": "recall",
+    "front": "What is the most important predictor used in perioperative rupture-risk assessment for abdominal aortic aneurysm?",
+    "back": "Aneurysm diameter.",
+    "rows": [
+     18
+    ],
+    "story_step": "What happens during monitoring"
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-20",
+    "kind": "recall",
+    "front": "What pain pattern warrants calling 999 when an abdominal aortic aneurysm rupture is suspected?",
+    "back": "Sudden severe abdominal or back pain.",
+    "rows": [
+     7
+    ],
+    "story_step": "When rupture is suspected"
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-21",
+    "kind": "recall",
+    "front": "Which skin colours are listed as possible signs of a ruptured abdominal aortic aneurysm?",
+    "back": "Pale or grey skin.",
+    "rows": [
+     7
+    ],
+    "story_step": "When rupture is suspected"
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-22",
+    "kind": "trap",
+    "front": "Where may pale or grey skin be easier to see on brown or black skin during suspected aneurysm rupture?",
+    "back": "On the palms or soles.",
+    "rows": [
+     7
+    ],
+    "story_step": "When rupture is suspected"
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-23",
+    "kind": "recall",
+    "front": "Which emergency number should be called for signs of possible abdominal aortic aneurysm rupture?",
+    "back": "999.",
+    "rows": [
+     7
+    ],
+    "story_step": "When rupture is suspected"
+   },
+   {
+    "id": "abdominal-aortic-aneurysm-24",
+    "kind": "recall",
+    "front": "What treatment is needed when an abdominal aortic aneurysm ruptures?",
+    "back": "Emergency surgery.",
+    "rows": [
+     17
+    ],
+    "story_step": "When rupture is suspected"
+   }
+  ]
+ },
+ "Acute coronary syndrome": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "acute-coronary-syndrome-01",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How infarction happens",
+    "stem": "A patient has an infarction from an atherothrombotic plaque rupture in a coronary artery.",
+    "task": "Which mechanism is present?",
+    "options": [
+     {
+      "t": "Chronic myocardial injury",
+      "role": "elsewhere",
+      "rows": [
+       8
+      ],
+      "why": "Chronic injury has stable or minimally changing troponin on serial testing, rather than being defined by acute plaque rupture."
+     },
+     {
+      "t": "Type 1 myocardial infarction",
+      "role": "key",
+      "rows": [
+       6
+      ]
+     },
+     {
+      "t": "Type 2 myocardial infarction",
+      "role": "elsewhere",
+      "rows": [
+       7
+      ],
+      "why": "Type 2 results from an acute supply–demand imbalance without atherothrombosis."
+     }
+    ],
+    "idea": "Type 1 infarction results from a primary coronary event caused by atherothrombotic plaque rupture or erosion."
+   },
+   {
+    "id": "acute-coronary-syndrome-02",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "How infarction happens",
+    "stem": "A patient develops infarction during an acute oxygen supply–demand imbalance without atherothrombosis.",
+    "task": "Which factor can contribute by increasing myocardial oxygen demand?",
+    "options": [
+     {
+      "t": "Coronary spasm",
+      "role": "elsewhere",
+      "rows": [
+       7
+      ],
+      "why": "Spasm may reduce perfusion, rather than increasing oxygen demand."
+     },
+     {
+      "t": "Tachyarrhythmia",
+      "role": "key",
+      "rows": [
+       7
+      ]
+     },
+     {
+      "t": "Severe anaemia",
+      "role": "elsewhere",
+      "rows": [
+       7
+      ],
+      "why": "Anaemia may reduce oxygen supply, rather than increasing demand in the agreed account."
+     }
+    ],
+    "idea": "Tachyarrhythmia or severe hypertension can raise oxygen demand in a type 2 infarction."
+   },
+   {
+    "id": "acute-coronary-syndrome-03",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How it can present",
+    "stem": "A breathless patient with possible heart attack describes chest discomfort.",
+    "task": "Which quality of chest pain is listed among possible heart attack symptoms?",
+    "options": [
+     {
+      "t": "A crushing or squeezing pain",
+      "role": "key",
+      "rows": [
+       3
+      ]
+     },
+     {
+      "t": "A momentary pinprick of pain",
+      "role": "do not",
+      "rows": [
+       3,
+       10
+      ],
+      "why": "Crushing or squeezing pain is the pattern described. Infarction can have atypical symptoms."
+     },
+     {
+      "t": "A pain felt only when pressing the chest",
+      "role": "do not",
+      "rows": [
+       3,
+       10
+      ],
+      "why": "Crushing or squeezing pain is the pattern described. Infarction can have atypical symptoms."
+     }
+    ],
+    "idea": "Heart attack symptoms may include crushing or squeezing chest pain."
+   },
+   {
+    "id": "acute-coronary-syndrome-04",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How it can present",
+    "stem": "A patient with confirmed myocardial infarction recalls no symptoms during the event.",
+    "task": "Which interpretation is supported?",
+    "options": [
+     {
+      "t": "Infarction can occur without symptoms",
+      "role": "key",
+      "rows": [
+       10
+      ]
+     },
+     {
+      "t": "Infarction requires typical chest pain",
+      "role": "do not",
+      "rows": [
+       10
+      ],
+      "why": "It can cause atypical symptoms or no symptoms at all."
+     },
+     {
+      "t": "Infarction without symptoms is excluded",
+      "role": "do not",
+      "rows": [
+       10
+      ],
+      "why": "The agreed statement specifically includes asymptomatic infarction."
+     }
+    ],
+    "idea": "Myocardial infarction can present atypically or without symptoms."
+   },
+   {
+    "id": "acute-coronary-syndrome-05",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "When to get emergency help",
+    "stem": "A person develops tight chest pain spreading to the jaw.",
+    "task": "What action does the emergency advice recommend?",
+    "options": [
+     {
+      "t": "Wait to see whether the pain resolves",
+      "role": "do not",
+      "rows": [
+       16
+      ],
+      "why": "The symptoms are listed as reasons to call 999."
+     },
+     {
+      "t": "Drive to A&E without calling first",
+      "role": "do not",
+      "rows": [
+       16
+      ],
+      "why": "The advice is to call 999 and not drive to A&E."
+     },
+     {
+      "t": "Call 999 and follow the instructions given",
+      "role": "key",
+      "rows": [
+       16
+      ]
+     }
+    ],
+    "idea": "Tight chest pain or pain spreading to the arm, neck or jaw warrants calling 999, and the call handler will advise what to do."
+   },
+   {
+    "id": "acute-coronary-syndrome-06",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How tests distinguish injury",
+    "stem": "A patient has myocardial injury, and serial troponin measurements are taken.",
+    "task": "What pattern supports acute injury rather than chronic injury?",
+    "options": [
+     {
+      "t": "Persistently raised concentrations with little change",
+      "role": "elsewhere",
+      "rows": [
+       8,
+       23
+      ],
+      "why": "This is the pattern described for chronic injury."
+     },
+     {
+      "t": "A single high peak concentration",
+      "role": "elsewhere",
+      "rows": [
+       13
+      ],
+      "why": "Baseline or peak levels overlap between causes. Serial change is the pattern described for acute injury."
+     },
+     {
+      "t": "Dynamic changes between measurements",
+      "role": "key",
+      "rows": [
+       8
+      ]
+     }
+    ],
+    "idea": "In a patient with myocardial injury, dynamic troponin changes on serial testing indicate acute injury. Chronic injury has stable or minimally changing concentrations."
+   },
+   {
+    "id": "acute-coronary-syndrome-07",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How tests distinguish injury",
+    "stem": "A patient has acute myocardial injury on serial testing.",
+    "task": "Which additional finding supports an acute myocardial infarction diagnosis?",
+    "options": [
+     {
+      "t": "A close relative with prior infarction",
+      "role": "elsewhere",
+      "rows": [
+       21
+      ],
+      "why": "Family history increases risk but is not one of the listed indicators of myocardial ischaemia."
+     },
+     {
+      "t": "Known chronic kidney disease",
+      "role": "elsewhere",
+      "rows": [
+       23
+      ],
+      "why": "Chronic kidney disease can contribute to chronic myocardial injury. It does not supply the additional ischaemic evidence."
+     },
+     {
+      "t": "Ischaemic ST-segment changes on the ECG",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     }
+    ],
+    "idea": "Acute injury plus evidence of ischaemia, such as ischaemic ECG signs, supports acute myocardial infarction."
+   },
+   {
+    "id": "acute-coronary-syndrome-08",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How tests distinguish injury",
+    "stem": "A clinician sees dynamic ST-segment changes in a patient with myocardial infarction.",
+    "task": "What can these changes establish about the mechanism?",
+    "options": [
+     {
+      "t": "Either mechanism remains possible",
+      "role": "key",
+      "rows": [
+       12
+      ]
+     },
+     {
+      "t": "The changes reliably establish a type 2 mechanism",
+      "role": "do not",
+      "rows": [
+       12
+      ],
+      "why": "The changes can occur without distinguishing these two mechanisms."
+     },
+     {
+      "t": "The changes reliably establish a type 1 mechanism",
+      "role": "do not",
+      "rows": [
+       12
+      ],
+      "why": "Dynamic changes cannot reliably separate the types."
+     }
+    ],
+    "idea": "Dynamic ST-segment changes cannot reliably distinguish type 1 from type 2 infarction."
+   },
+   {
+    "id": "acute-coronary-syndrome-09",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What hospital care and recovery can involve",
+    "stem": "Initial tests show a heart attack. The team plans to find the exact site of blocked blood flow.",
+    "task": "Which test can identify that site?",
+    "options": [
+     {
+      "t": "Echocardiography",
+      "role": "elsewhere",
+      "rows": [
+       15
+      ],
+      "why": "Echo may be used to assess heart damage. Coronary angiography locates the blockage."
+     },
+     {
+      "t": "Coronary angiography",
+      "role": "key",
+      "rows": [
+       15
+      ]
+     },
+     {
+      "t": "Electrocardiography",
+      "role": "elsewhere",
+      "rows": [
+       14,
+       15
+      ],
+      "why": "An ECG is one of the initial tests. Coronary angiography is the test described for finding the exact blockage site."
+     }
+    ],
+    "idea": "A coronary angiogram can locate the blockage, which may be treated at the same time."
+   },
+   {
+    "id": "acute-coronary-syndrome-10",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What hospital care and recovery can involve",
+    "stem": "A patient receives long-term medicines after a heart attack. The clinician wants to lower cholesterol.",
+    "task": "Which medicine group serves that purpose?",
+    "options": [
+     {
+      "t": "Statins",
+      "role": "key",
+      "rows": [
+       19
+      ]
+     },
+     {
+      "t": "Antiplatelets",
+      "role": "elsewhere",
+      "rows": [
+       19
+      ],
+      "why": "Antiplatelets may help stop arterial blockage. The statin is used to lower cholesterol."
+     },
+     {
+      "t": "ACE inhibitors",
+      "role": "elsewhere",
+      "rows": [
+       19
+      ],
+      "why": "These are listed as blood-pressure medicines rather than cholesterol-lowering medicines."
+     }
+    ],
+    "idea": "Statins may be included after a heart attack to lower cholesterol."
+   }
+  ],
+  "cards": [
+   {
+    "id": "acute-coronary-syndrome-01",
+    "kind": "recall",
+    "front": "In a heart attack (myocardial infarction), what happens to the blood flow to the heart?",
+    "back": "It is blocked.",
+    "rows": [
+     2
+    ],
+    "story_step": "How infarction happens"
+   },
+   {
+    "id": "acute-coronary-syndrome-02",
+    "kind": "recall",
+    "front": "What usually prevents enough blood reaching the heart during a heart attack?",
+    "back": "A blood clot.",
+    "rows": [
+     4
+    ],
+    "story_step": "How infarction happens"
+   },
+   {
+    "id": "acute-coronary-syndrome-03",
+    "kind": "why",
+    "front": "Why do myocardial cells die in myocardial infarction?",
+    "back": "Prolonged myocardial ischaemia deprives the myocardium of adequate oxygen.",
+    "rows": [
+     5
+    ],
+    "story_step": "How infarction happens"
+   },
+   {
+    "id": "acute-coronary-syndrome-04",
+    "kind": "recall",
+    "front": "What plaque events cause type 1 myocardial infarction, a primary coronary arterial event?",
+    "back": "Atherothrombotic plaque rupture or erosion.",
+    "rows": [
+     6
+    ],
+    "story_step": "How infarction happens"
+   },
+   {
+    "id": "acute-coronary-syndrome-05",
+    "kind": "recall",
+    "front": "What imbalance causes type 2 myocardial infarction in the absence of atherothrombosis?",
+    "back": "An acute imbalance between myocardial oxygen supply and demand.",
+    "rows": [
+     7
+    ],
+    "story_step": "How infarction happens"
+   },
+   {
+    "id": "acute-coronary-syndrome-06",
+    "kind": "recall",
+    "front": "Which two factors can increase myocardial oxygen demand in type 2 infarction?",
+    "back": "Tachyarrhythmia or severe hypertension.",
+    "rows": [
+     7
+    ],
+    "story_step": "How infarction happens"
+   },
+   {
+    "id": "acute-coronary-syndrome-08",
+    "kind": "recall",
+    "front": "In a heart attack (myocardial infarction), where may the crushing chest pain spread?",
+    "back": "To the arm, neck or jaw.",
+    "rows": [
+     3
+    ],
+    "story_step": "How it can present"
+   },
+   {
+    "id": "acute-coronary-syndrome-09",
+    "kind": "recall",
+    "front": "Which digestive symptoms involving nausea may accompany a heart attack?",
+    "back": "Nausea or vomiting.",
+    "rows": [
+     3
+    ],
+    "story_step": "How it can present"
+   },
+   {
+    "id": "acute-coronary-syndrome-10",
+    "kind": "trap",
+    "front": "How can myocardial infarction present with regard to symptoms beyond a typical pattern?",
+    "back": "It may have atypical symptoms or no symptoms at all.",
+    "rows": [
+     10
+    ],
+    "story_step": "How it can present"
+   },
+   {
+    "id": "acute-coronary-syndrome-12",
+    "kind": "recall",
+    "front": "Which emergency number should someone call for possible heart attack symptoms such as tight chest pain?",
+    "back": "999.",
+    "rows": [
+     16
+    ],
+    "story_step": "When to get emergency help"
+   },
+   {
+    "id": "acute-coronary-syndrome-13",
+    "kind": "trap",
+    "front": "What is the advice about driving yourself to A&E during a possible heart attack?",
+    "back": "Do not drive yourself to A&E. Call 999.",
+    "rows": [
+     16
+    ],
+    "story_step": "When to get emergency help"
+   },
+   {
+    "id": "acute-coronary-syndrome-14",
+    "kind": "recall",
+    "front": "Where may pale, blue or grey changes be easier to see on brown or black skin in a possible heart attack?",
+    "back": "The palms.",
+    "rows": [
+     16
+    ],
+    "story_step": "When to get emergency help"
+   },
+   {
+    "id": "acute-coronary-syndrome-16",
+    "kind": "recall",
+    "front": "What serial troponin pattern characterises acute myocardial injury?",
+    "back": "Dynamic changes across measurements.",
+    "rows": [
+     8
+    ],
+    "story_step": "How tests distinguish injury"
+   },
+   {
+    "id": "acute-coronary-syndrome-17",
+    "kind": "recall",
+    "front": "What serial troponin pattern is typical of chronic myocardial injury?",
+    "back": "Stable or minimally changing troponin concentrations.",
+    "rows": [
+     8
+    ],
+    "story_step": "How tests distinguish injury"
+   },
+   {
+    "id": "acute-coronary-syndrome-19",
+    "kind": "trap",
+    "front": "How reliably do dynamic ST-segment changes distinguish type 1 from type 2 infarction?",
+    "back": "They cannot reliably distinguish the two types.",
+    "rows": [
+     12
+    ],
+    "story_step": "How tests distinguish injury"
+   },
+   {
+    "id": "acute-coronary-syndrome-20",
+    "kind": "why",
+    "front": "Why can baseline or peak troponin values fail to separate the causes of myocardial injury?",
+    "back": "Their ranges overlap between causes.",
+    "rows": [
+     13
+    ],
+    "story_step": "How tests distinguish injury"
+   },
+   {
+    "id": "acute-coronary-syndrome-22",
+    "kind": "recall",
+    "front": "Which test may identify the site of blocked blood flow after initial tests show a heart attack?",
+    "back": "A coronary angiogram.",
+    "rows": [
+     15
+    ],
+    "story_step": "What hospital care and recovery can involve"
+   },
+   {
+    "id": "acute-coronary-syndrome-23",
+    "kind": "recall",
+    "front": "What long-term medicine class may be used to lower cholesterol after heart attack?",
+    "back": "Statins.",
+    "rows": [
+     19
+    ],
+    "story_step": "What hospital care and recovery can involve"
+   },
+   {
+    "id": "acute-coronary-syndrome-24",
+    "kind": "recall",
+    "front": "After a heart attack (myocardial infarction), what kind of rehabilitation are people usually referred to?",
+    "back": "Cardiac rehabilitation.",
+    "rows": [
+     20
+    ],
+    "story_step": "What hospital care and recovery can involve"
+   }
+  ]
+ },
+ "Angina": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "angina-cold-trigger",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How angina feels",
+    "stem": "A man notices that chest tightness sometimes starts during exercise. He asks what else can bring on an angina episode.",
+    "task": "Which situation is a recognised trigger?",
+    "options": [
+     {
+      "t": "Resting after angina pain begins",
+      "role": "elsewhere",
+      "rows": [
+       5,
+       8
+      ],
+      "why": "The emergency advice for diagnosed angina uses whether pain has stopped after a few minutes of rest. Cold temperatures are a recognised trigger."
+     },
+     {
+      "t": "Going outside in cold weather",
+      "role": "key",
+      "rows": [
+       5
+      ]
+     },
+     {
+      "t": "Taking a prescribed nitrate",
+      "role": "elsewhere",
+      "rows": [
+       5,
+       14
+      ],
+      "why": "Glyceryl trinitrate may be used to treat an angina attack. Cold temperatures are a recognised trigger."
+     }
+    ],
+    "idea": "Exercise, stress, emotion and cold temperatures often trigger angina. Sometimes there is no obvious trigger."
+   },
+   {
+    "id": "angina-oxygen-supply",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Why blood supply falls short",
+    "stem": "A woman develops her usual angina during physical activity.",
+    "task": "What is the typical mechanism behind this episode?",
+    "options": [
+     {
+      "t": "Too little oxygen reaches the heart muscle for its needs",
+      "role": "key",
+      "rows": [
+       12,
+       20
+      ]
+     },
+     {
+      "t": "More blood reaches the heart muscle than it needs",
+      "role": "do not",
+      "rows": [
+       12,
+       20
+      ],
+      "why": "In angina the heart does not receive enough blood. During activity, oxygen supply can fall short of the heart muscle's needs."
+     },
+     {
+      "t": "A decrease in the heart muscle's need for oxygen",
+      "role": "do not",
+      "rows": [
+       20
+      ],
+      "why": "In angina the oxygen supplied to the heart muscle falls short of its needs. A fall in demand is not the shortfall described."
+     }
+    ],
+    "idea": "Angina typically follows activity or physiological stress, when myocardial oxygen supply is relatively deficient and ischaemia results."
+   },
+   {
+    "id": "angina-coronary-spasm",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Why blood supply falls short",
+    "stem": "A patient has angina at rest during the night. The episodes are short and respond to a nitrate.",
+    "task": "Which mechanism best accounts for this pattern?",
+    "options": [
+     {
+      "t": "Coronary narrowing due only to build-up of fatty deposits",
+      "role": "elsewhere",
+      "rows": [
+       12,
+       21,
+       22,
+       24
+      ],
+      "why": "Coronary heart disease can narrow the vessels with fatty deposits. Vasospastic angina is characterised by transient vasoconstriction and can occur with or without atherosclerosis."
+     },
+     {
+      "t": "An increase in blood flow through the coronary arteries",
+      "role": "elsewhere",
+      "rows": [
+       15,
+       21,
+       24
+      ],
+      "why": "Improving blood flow is an aim of procedures such as angioplasty. In vasospastic angina, reversible coronary vasoconstriction instead leads to ischaemia."
+     },
+     {
+      "t": "Transient, reversible narrowing from coronary vasoconstriction",
+      "role": "key",
+      "rows": [
+       21,
+       24
+      ]
+     }
+    ],
+    "idea": "Vasospastic angina involves transient, reversible coronary vasoconstriction and myocardial ischaemia. Its variable pattern includes non-exertional episodes at night or early in the morning that respond to nitrates."
+   },
+   {
+    "id": "angina-persistent-chest-pain",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "When chest symptoms need help",
+    "stem": "A man with diagnosed angina has chest pain that continues after a few minutes of rest and his angina medicine.",
+    "task": "What should he do now?",
+    "options": [
+     {
+      "t": "Call NHS 111 for advice",
+      "role": "elsewhere",
+      "rows": [
+       8,
+       9
+      ],
+      "why": "NHS 111 is advised for symptoms that come and go or for diagnosed angina that is worsening, more frequent, longer-lasting or starts at rest. Ongoing pain after rest or medicine needs 999."
+     },
+     {
+      "t": "Drive himself to A&E",
+      "role": "do not",
+      "rows": [
+       8
+      ],
+      "why": "The advice is to call 999 and follow the call-handler's instructions. He should not drive himself to A&E."
+     },
+     {
+      "t": "Call 999 immediately",
+      "role": "key",
+      "rows": [
+       8
+      ]
+     }
+    ],
+    "idea": "Chest pain that persists after a few minutes of rest or angina medicine in someone with diagnosed angina could be a heart attack. Call 999 immediately and do not drive yourself to A&E."
+   },
+   {
+    "id": "angina-more-frequent-episodes",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "When chest symptoms need help",
+    "stem": "A woman with diagnosed angina has more frequent episodes. Her discomfort has settled and she has no chest pain now.",
+    "task": "How should she seek help for the change?",
+    "options": [
+     {
+      "t": "Call 999 for an ambulance now",
+      "role": "elsewhere",
+      "rows": [
+       8,
+       9
+      ],
+      "why": "Call 999 for ongoing chest pain after rest or angina medicine, or other emergency features. Her current concern is an increase in frequency."
+     },
+     {
+      "t": "Call NHS 111 or use 111 online",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     },
+     {
+      "t": "Arrange a routine cardiology visit",
+      "role": "elsewhere",
+      "rows": [
+       9,
+       10
+      ],
+      "why": "A GP refers someone with suspected angina to a cardiologist. NHS 111 is advised for more frequent episodes in someone with diagnosed angina."
+     }
+    ],
+    "idea": "Get help from NHS 111 if diagnosed angina becomes more frequent, worse, longer-lasting or occurs at rest."
+   },
+   {
+    "id": "angina-ecg-purpose",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How suspected angina is assessed",
+    "stem": "A cardiologist assesses a patient for suspected angina and wants to check the heart's electrical activity.",
+    "task": "Which investigation serves this purpose?",
+    "options": [
+     {
+      "t": "An electrocardiogram",
+      "role": "key",
+      "rows": [
+       11
+      ]
+     },
+     {
+      "t": "A cardiac MRI scan",
+      "role": "elsewhere",
+      "rows": [
+       11
+      ],
+      "why": "MRI is one scan that may be used in investigating angina. An ECG checks electrical activity."
+     },
+     {
+      "t": "A blood oxygen measurement",
+      "role": "elsewhere",
+      "rows": [
+       11
+      ],
+      "why": "Blood oxygen may be measured when investigating suspected angina. An ECG checks electrical activity."
+     }
+    ],
+    "idea": "An ECG checks the heart's electrical activity. It is one of the tests that may be used in investigating angina."
+   },
+   {
+    "id": "angina-relieving-an-attack",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "What treatment aims to do",
+    "stem": "A patient with angina is reviewing the roles of her medicines.",
+    "task": "Which medicine is used to relieve an attack?",
+    "options": [
+     {
+      "t": "Glyceryl trinitrate",
+      "role": "key",
+      "rows": [
+       14
+      ]
+     },
+     {
+      "t": "Low-dose aspirin",
+      "role": "elsewhere",
+      "rows": [
+       14
+      ],
+      "why": "Low-dose aspirin may reduce the risk of heart attack or stroke. Glyceryl trinitrate is used to treat an angina attack."
+     },
+     {
+      "t": "A beta blocker",
+      "role": "elsewhere",
+      "rows": [
+       14
+      ],
+      "why": "Beta blockers are examples of medicines that may reduce the chance of an attack. Glyceryl trinitrate is used to treat an attack."
+     }
+    ],
+    "idea": "Glyceryl trinitrate may be used to treat an attack. Other medicines may be used to reduce the chance of attacks or lower the risk of heart attack or stroke."
+   },
+   {
+    "id": "angina-statin-purpose",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "What treatment aims to do",
+    "stem": "A person with angina is offered a statin as part of longer-term treatment.",
+    "task": "What is the aim of offering this medicine?",
+    "options": [
+     {
+      "t": "Relieve chest discomfort during an attack",
+      "role": "elsewhere",
+      "rows": [
+       14
+      ],
+      "why": "Glyceryl trinitrate is used for an attack. A statin may be used to reduce heart attack or stroke risk."
+     },
+     {
+      "t": "Reduce the chance of an angina attack",
+      "role": "elsewhere",
+      "rows": [
+       14
+      ],
+      "why": "Medicines such as beta blockers may be used to reduce the chance of an attack. A statin may reduce the risk of heart attack or stroke."
+     },
+     {
+      "t": "Reduce the risk of a heart attack or stroke",
+      "role": "key",
+      "rows": [
+       14,
+       16
+      ]
+     }
+    ],
+    "idea": "Angina means a higher risk of heart attack or stroke. A statin is one medicine that may be used to reduce that risk."
+   },
+   {
+    "id": "angina-procedure-purpose",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What treatment aims to do",
+    "stem": "A specialist discusses procedures with a person with angina. The aim is to increase blood flow to the heart.",
+    "task": "Which procedure has this aim?",
+    "options": [
+     {
+      "t": "Magnetic resonance imaging",
+      "role": "elsewhere",
+      "rows": [
+       11,
+       15
+      ],
+      "why": "MRI is one investigation that may be used for angina. Coronary artery bypass is one procedure that may improve blood flow."
+     },
+     {
+      "t": "Coronary artery bypass",
+      "role": "key",
+      "rows": [
+       15
+      ]
+     },
+     {
+      "t": "A diagnostic angiogram",
+      "role": "elsewhere",
+      "rows": [
+       11,
+       15
+      ],
+      "why": "An angiogram may be used to investigate angina. Coronary artery bypass is one procedure that may improve blood flow."
+     }
+    ],
+    "idea": "Coronary artery bypass or coronary angioplasty may sometimes be recommended to increase blood flow to the heart."
+   },
+   {
+    "id": "angina-controlled-activities",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "What treatment aims to do",
+    "stem": "A woman whose angina symptoms are well controlled asks about exercising and having sex.",
+    "task": "What advice is appropriate in this situation?",
+    "options": [
+     {
+      "t": "She can usually continue both activities",
+      "role": "key",
+      "rows": [
+       18
+      ]
+     },
+     {
+      "t": "She can usually exercise but should avoid sex",
+      "role": "do not",
+      "rows": [
+       18
+      ],
+      "why": "When symptoms are well controlled, most activities can usually continue, including sex."
+     },
+     {
+      "t": "She can usually have sex but should avoid exercise",
+      "role": "do not",
+      "rows": [
+       18
+      ],
+      "why": "When symptoms are well controlled, most activities can usually continue, including exercise."
+     }
+    ],
+    "idea": "When angina symptoms are well controlled, most activities, including exercise and sex, can usually continue."
+   }
+  ],
+  "cards": [
+   {
+    "id": "angina-other-pain-sites",
+    "kind": "recall",
+    "front": "Besides the chest, where can sudden angina pain be felt?",
+    "back": "The neck, shoulders, jaw or arms.",
+    "rows": [
+     3
+    ],
+    "story_step": "How angina feels"
+   },
+   {
+    "id": "angina-pain-quality",
+    "kind": "recall",
+    "front": "What can angina pain feel like?",
+    "back": "Tightness, squeezing, pressure or a dull ache.",
+    "rows": [
+     4
+    ],
+    "story_step": "How angina feels"
+   },
+   {
+    "id": "angina-coronary-disease",
+    "kind": "why",
+    "front": "How does coronary heart disease usually reduce the heart’s blood supply and cause angina?",
+    "back": "Fatty deposits narrow or block the blood vessels that supply the heart.",
+    "rows": [
+     12
+    ],
+    "story_step": "Why blood supply falls short"
+   },
+   {
+    "id": "angina-oxygen-supply",
+    "kind": "why",
+    "front": "What does myocardial ischaemia in angina mean for oxygen supply to the heart muscle?",
+    "back": "The oxygen supply is too low relative to the heart muscle’s needs.",
+    "rows": [
+     20
+    ],
+    "story_step": "Why blood supply falls short"
+   },
+   {
+    "id": "angina-coronary-spasm",
+    "kind": "why",
+    "front": "What change in the coronary vessels causes myocardial ischaemia in vasospastic angina?",
+    "back": "Transient, reversible coronary vasoconstriction.",
+    "rows": [
+     21
+    ],
+    "story_step": "Why blood supply falls short"
+   },
+   {
+    "id": "angina-atherosclerosis",
+    "kind": "trap",
+    "front": "How does the presence or absence of atherosclerosis affect whether vasospastic angina can occur?",
+    "back": "Vasospastic angina can occur with or without atherosclerosis.",
+    "rows": [
+     22
+    ],
+    "story_step": "Why blood supply falls short"
+   },
+   {
+    "id": "angina-vasospasm-timing",
+    "kind": "recall",
+    "front": "When does the non-exertional, nitrate-responsive pain of vasospastic angina tend to occur?",
+    "back": "At night or early in the morning.",
+    "rows": [
+     24
+    ],
+    "story_step": "Why blood supply falls short"
+   },
+   {
+    "id": "angina-silent-ischaemia",
+    "kind": "trap",
+    "front": "Why might the absence of anginal symptoms fail to indicate a benign prognosis in vasospastic angina?",
+    "back": "Many such patients have silent myocardial ischaemia.",
+    "rows": [
+     25
+    ],
+    "story_step": "Why blood supply falls short"
+   },
+   {
+    "id": "angina-persistent-pain",
+    "kind": "recall",
+    "front": "What should someone with diagnosed angina do if chest pain does not stop after a few minutes of rest or angina medicine?",
+    "back": "Call 999 immediately.",
+    "rows": [
+     8
+    ],
+    "story_step": "When chest symptoms need help"
+   },
+   {
+    "id": "angina-emergency-transport",
+    "kind": "trap",
+    "front": "What is the advice about driving to A&E when chest pain could be a heart attack and emergency care is needed?",
+    "back": "Do not drive yourself to A&E.",
+    "rows": [
+     8
+    ],
+    "story_step": "When chest symptoms need help"
+   },
+   {
+    "id": "angina-intermittent-symptoms",
+    "kind": "recall",
+    "front": "How should someone get help if chest pain or other angina symptoms come and go?",
+    "back": "Call NHS 111 or use NHS 111 online.",
+    "rows": [
+     9
+    ],
+    "story_step": "When chest symptoms need help"
+   },
+   {
+    "id": "angina-referral",
+    "kind": "recall",
+    "front": "Which specialist will a GP refer someone to if they think that person may have angina?",
+    "back": "A cardiologist.",
+    "rows": [
+     10
+    ],
+    "story_step": "How suspected angina is assessed"
+   },
+   {
+    "id": "angina-electrical-activity",
+    "kind": "recall",
+    "front": "In the assessment of suspected angina, which test checks the heart’s electrical activity?",
+    "back": "An ECG.",
+    "rows": [
+     11
+    ],
+    "story_step": "How suspected angina is assessed"
+   },
+   {
+    "id": "angina-scans",
+    "kind": "recall",
+    "front": "Which scans may be used as part of testing for angina?",
+    "back": "An angiogram, MRI or CT.",
+    "rows": [
+     11
+    ],
+    "story_step": "How suspected angina is assessed"
+   },
+   {
+    "id": "angina-attack-treatment",
+    "kind": "recall",
+    "front": "Which medicine may be given specifically to treat an angina attack?",
+    "back": "Glyceryl trinitrate.",
+    "rows": [
+     14
+    ],
+    "story_step": "What treatment aims to do"
+   },
+   {
+    "id": "angina-vascular-risk-medicines",
+    "kind": "recall",
+    "front": "Which medicines may people with angina receive to reduce the risk of a stroke or heart attack?",
+    "back": "Examples are low-dose aspirin and statins.",
+    "rows": [
+     14
+    ],
+    "story_step": "What treatment aims to do"
+   },
+   {
+    "id": "angina-revascularisation",
+    "kind": "recall",
+    "front": "What procedures may sometimes be recommended for angina to increase blood flow to the heart?",
+    "back": "Coronary angioplasty or coronary artery bypass.",
+    "rows": [
+     15
+    ],
+    "story_step": "What treatment aims to do"
+   },
+   {
+    "id": "angina-why-treat",
+    "kind": "why",
+    "front": "Why are both treatment and healthy lifestyle changes important for someone who has angina?",
+    "back": "Angina means a higher risk of a heart attack or stroke. Both measures can help reduce that risk.",
+    "rows": [
+     16
+    ],
+    "story_step": "What treatment aims to do"
+   },
+   {
+    "id": "angina-treated-course",
+    "kind": "recall",
+    "front": "How should angina symptoms change over time with treatment?",
+    "back": "They should improve and may eventually stop.",
+    "rows": [
+     17
+    ],
+    "story_step": "What treatment aims to do"
+   },
+   {
+    "id": "angina-continuing-activities",
+    "kind": "trap",
+    "front": "When can most activities, including exercise and sex, usually continue with angina?",
+    "back": "When angina symptoms are well controlled.",
+    "rows": [
+     18
+    ],
+    "story_step": "What treatment aims to do"
+   }
+  ]
+ },
+ "Aortic dissection": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "aortic-dissection-01",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Where the tear leads",
+    "stem": "A patient has an acute aortic dissection with an intimal flap.",
+    "task": "Which change produces the flap?",
+    "options": [
+     {
+      "t": "Blood stays within the original aortic lumen",
+      "role": "do not",
+      "rows": [
+       19
+      ],
+      "why": "The tear allows blood to enter the media."
+     },
+     {
+      "t": "Blood enters the aortic media through a tear",
+      "role": "key",
+      "rows": [
+       19
+      ]
+     },
+     {
+      "t": "Blood collects entirely outside the aortic wall",
+      "role": "do not",
+      "rows": [
+       2,
+       19
+      ],
+      "why": "The bleeding described in a dissection is within the wall."
+     }
+    ],
+    "idea": "Blood enters the media through an intimal tear, dividing the vessel into true and false lumens."
+   },
+   {
+    "id": "aortic-dissection-02",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "Where the tear leads",
+    "stem": "An intimal tear allows blood to enter the media of the aorta.",
+    "task": "Which anatomical finding follows?",
+    "options": [
+     {
+      "t": "A flap separates two channels",
+      "role": "key",
+      "rows": [
+       19
+      ]
+     },
+     {
+      "t": "The flap unites two channels",
+      "role": "do not",
+      "rows": [
+       19
+      ],
+      "why": "The flap divides the original vessel."
+     },
+     {
+      "t": "The original channel stays undivided",
+      "role": "do not",
+      "rows": [
+       19
+      ],
+      "why": "The intimal flap divides the vessel."
+     }
+    ],
+    "idea": "The intimal flap separates true and false lumens."
+   },
+   {
+    "id": "aortic-dissection-03",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How the types differ",
+    "stem": "A clinician classifies an aortic dissection as Stanford type A.",
+    "task": "Which feature determines the classification?",
+    "options": [
+     {
+      "t": "Involvement of the descending aorta alone",
+      "role": "elsewhere",
+      "rows": [
+       4
+      ],
+      "why": "The descending distribution is type B."
+     },
+     {
+      "t": "The site where the intimal tear originates",
+      "role": "elsewhere",
+      "rows": [
+       3
+      ],
+      "why": "Tear origin is the basis of DeBakey classification."
+     },
+     {
+      "t": "Involvement of the ascending aorta",
+      "role": "key",
+      "rows": [
+       3,
+       4
+      ]
+     }
+    ],
+    "idea": "Ascending aortic involvement defines type A."
+   },
+   {
+    "id": "aortic-dissection-04",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How the types differ",
+    "stem": "Imaging shows a dissection of the descending aorta that spares the ascending aorta. The report calls it Stanford type B.",
+    "task": "Which DeBakey type corresponds to this classification?",
+    "options": [
+     {
+      "t": "Type II",
+      "role": "elsewhere",
+      "rows": [
+       4
+      ],
+      "why": "DeBakey type II corresponds to Stanford type A."
+     },
+     {
+      "t": "Type III",
+      "role": "key",
+      "rows": [
+       4
+      ]
+     },
+     {
+      "t": "Type I",
+      "role": "elsewhere",
+      "rows": [
+       4
+      ],
+      "why": "DeBakey type I corresponds to Stanford type A."
+     }
+    ],
+    "idea": "DeBakey type III (IIIa and IIIb) corresponds to Stanford type B."
+   },
+   {
+    "id": "aortic-dissection-06",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How it can present",
+    "stem": "A patient develops abrupt severe tearing pain in the chest.",
+    "task": "Which condition has this classic presentation?",
+    "options": [
+     {
+      "t": "Aortic dissection",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     },
+     {
+      "t": "Acute coronary syndrome",
+      "role": "elsewhere",
+      "rows": [
+       17,
+       9
+      ],
+      "why": "The agreed comparison includes acute coronary syndrome as another cause of prominent chest pain. The tearing pattern is described for dissection."
+     },
+     {
+      "t": "Acute pulmonary embolism",
+      "role": "elsewhere",
+      "rows": [
+       17,
+       9
+      ],
+      "why": "The agreed comparison includes pulmonary embolism in the context of D-dimer. The classic tearing pattern is described for dissection."
+     }
+    ],
+    "idea": "Aortic dissection classically presents with acute severe tearing pain in the chest or back."
+   }
+  ],
+  "cards": [
+   {
+    "id": "aortic-dissection-01",
+    "kind": "recall",
+    "front": "Which layer tears at the start of aortic dissection?",
+    "back": "The intima.",
+    "rows": [
+     2
+    ],
+    "story_step": "Where the tear leads"
+   },
+   {
+    "id": "aortic-dissection-02",
+    "kind": "recall",
+    "front": "Which layer receives blood through the intimal tear in acute aortic dissection?",
+    "back": "The media.",
+    "rows": [
+     19
+    ],
+    "story_step": "Where the tear leads"
+   },
+   {
+    "id": "aortic-dissection-03",
+    "kind": "recall",
+    "front": "What divides the original vessel into two lumens in acute aortic dissection?",
+    "back": "An intimal flap.",
+    "rows": [
+     19
+    ],
+    "story_step": "Where the tear leads"
+   },
+   {
+    "id": "aortic-dissection-04",
+    "kind": "recall",
+    "front": "What are the two lumens of an acutely dissected aorta called?",
+    "back": "The true and false lumens.",
+    "rows": [
+     19
+    ],
+    "story_step": "Where the tear leads"
+   },
+   {
+    "id": "aortic-dissection-05",
+    "kind": "why",
+    "front": "Why does the aortic wall separate after an intimal tear?",
+    "back": "Bleeding occurs within the aortic wall.",
+    "rows": [
+     2
+    ],
+    "story_step": "Where the tear leads"
+   },
+   {
+    "id": "aortic-dissection-06",
+    "kind": "recall",
+    "front": "What feature is the basis of the DeBakey classification of aortic dissection?",
+    "back": "The site of origin of the intimal tear.",
+    "rows": [
+     3
+    ],
+    "story_step": "How the types differ"
+   },
+   {
+    "id": "aortic-dissection-07",
+    "kind": "recall",
+    "front": "What anatomical feature is the basis of the Stanford classification?",
+    "back": "Whether the ascending aorta is involved.",
+    "rows": [
+     3
+    ],
+    "story_step": "How the types differ"
+   },
+   {
+    "id": "aortic-dissection-08",
+    "kind": "recall",
+    "front": "Which DeBakey types correspond to Stanford type A?",
+    "back": "Types I and II.",
+    "rows": [
+     4
+    ],
+    "story_step": "How the types differ"
+   },
+   {
+    "id": "aortic-dissection-10",
+    "kind": "recall",
+    "front": "Which region is involved in Stanford type B dissection?",
+    "back": "The descending aorta (thoracic and abdominal), not the ascending aorta.",
+    "rows": [
+     4
+    ],
+    "story_step": "How the types differ"
+   },
+   {
+    "id": "aortic-dissection-15",
+    "kind": "recall",
+    "front": "What physiological changes accompany pregnancy, a risk factor for thoracic aortic aneurysms and dissections?",
+    "back": "Haemodynamic changes and rapid hormonal alterations.",
+    "rows": [
+     8
+    ],
+    "story_step": "Who is at higher risk"
+   },
+   {
+    "id": "aortic-dissection-16",
+    "kind": "recall",
+    "front": "How does the pain of classic aortic dissection begin?",
+    "back": "It has an acute onset.",
+    "rows": [
+     9
+    ],
+    "story_step": "How it can present"
+   },
+   {
+    "id": "aortic-dissection-17",
+    "kind": "recall",
+    "front": "How is the quality of pain classically described in aortic dissection?",
+    "back": "Severe and tearing.",
+    "rows": [
+     9
+    ],
+    "story_step": "How it can present"
+   },
+   {
+    "id": "aortic-dissection-19",
+    "kind": "recall",
+    "front": "In type B dissection, where can localised back pain migrate?",
+    "back": "To the abdomen.",
+    "rows": [
+     10
+    ],
+    "story_step": "How it can present"
+   },
+   {
+    "id": "aortic-dissection-20",
+    "kind": "why",
+    "front": "What does migration of back pain to the abdomen suggest in type B aortic dissection?",
+    "back": "Extension into the distal aorta.",
+    "rows": [
+     10
+    ],
+    "story_step": "How it can present"
+   },
+   {
+    "id": "aortic-dissection-24",
+    "kind": "recall",
+    "front": "Which disease was the exception to the reported higher D-dimer levels in acute dissection than in other prominent causes of chest pain?",
+    "back": "Acute pulmonary embolism.",
+    "rows": [
+     17
+    ],
+    "story_step": "What tests can miss"
+   }
+  ]
+ },
+ "Aortic stenosis": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "as-rheumatic-valve",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What narrows the valve",
+    "stem": "A woman has aortic stenosis. Calcification along the cusp edges fuses the commissures, leaving a triangular opening in systole.",
+    "task": "Which cause does this pattern suggest?",
+    "options": [
+     {
+      "t": "Rheumatic heart disease",
+      "role": "key",
+      "rows": [
+       11
+      ]
+     },
+     {
+      "t": "Congenital aortic stenosis",
+      "role": "elsewhere",
+      "rows": [
+       11,
+       13
+      ],
+      "why": "Congenital stenosis is usually discovered at a young age. The combination of cusp-edge calcification, commissural fusion and a triangular systolic opening suggests a rheumatic cause."
+     },
+     {
+      "t": "Dynamic subvalvular obstruction",
+      "role": "elsewhere",
+      "rows": [
+       11,
+       50
+      ],
+      "why": "Dynamic subvalvular obstruction varies through the cardiac cycle and predominates in mid-to-late systole. The finding here is the shape of the fused valve opening."
+     }
+    ],
+    "idea": "Cusp-edge calcification with commissural fusion and a triangular systolic opening suggests a rheumatic cause of aortic stenosis."
+   },
+   {
+    "id": "as-hidden-symptoms",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How it shows",
+    "stem": "A patient with severe aortic stenosis reports no symptoms in daily life. She has cut back her activities to avoid breathlessness.",
+    "task": "Which test is recommended to uncover symptoms or abnormal blood pressure responses?",
+    "options": [
+     {
+      "t": "Computed tomography of the valve",
+      "role": "elsewhere",
+      "rows": [
+       45,
+       46
+      ],
+      "why": "Computed tomography can assess calcification and valve anatomy. Exercise stress echocardiography is recommended when activity restriction may hide symptoms or an abnormal blood pressure response."
+     },
+     {
+      "t": "Cardiac catheterisation to measure pressure",
+      "role": "elsewhere",
+      "rows": [
+       45,
+       48
+      ],
+      "why": "Catheterisation measures pressure directly in rare cases with discordant Doppler echocardiography. The test recommended for apparent absence of symptoms after cutting activity is exercise stress echocardiography."
+     },
+     {
+      "t": "Exercise stress echocardiography",
+      "role": "key",
+      "rows": [
+       27,
+       45
+      ]
+     }
+    ],
+    "idea": "People with severe aortic stenosis can seem symptom-free when they limit daily activities. Exercise stress echocardiography is recommended in this situation to expose symptoms or abnormal blood pressure responses."
+   },
+   {
+    "id": "as-diagnostic-test",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "What the echo measures",
+    "stem": "A woman with a heart murmur is assessed for suspected aortic stenosis.",
+    "task": "Which test is most important for assessment?",
+    "options": [
+     {
+      "t": "Chest X-ray",
+      "role": "elsewhere",
+      "rows": [
+       28,
+       29
+      ],
+      "why": "A chest X-ray may be part of a heart valve disease assessment. Echocardiography is the most important test for assessing aortic stenosis."
+     },
+     {
+      "t": "Electrocardiogram",
+      "role": "elsewhere",
+      "rows": [
+       28,
+       29
+      ],
+      "why": "An electrocardiogram may be part of a heart valve disease assessment. Echocardiography is the most important test for assessing aortic stenosis."
+     },
+     {
+      "t": "Heart ultrasound",
+      "role": "key",
+      "rows": [
+       28,
+       30
+      ]
+     }
+    ],
+    "idea": "Echocardiography is the most important diagnostic tool in the assessment of aortic stenosis."
+   },
+   {
+    "id": "as-first-echo-measurement",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "What the echo measures",
+    "stem": "A patient with suspected aortic stenosis has an echocardiogram. The operator starts taking measurements after looking at the valve.",
+    "task": "Which measurement comes first?",
+    "options": [
+     {
+      "t": "Aortic valve area",
+      "role": "elsewhere",
+      "rows": [
+       32,
+       36
+      ],
+      "why": "Valve area should always be calculated, particularly at very low or very high flow. The first measurement is aortic jet velocity."
+     },
+     {
+      "t": "Aortic jet velocity",
+      "role": "key",
+      "rows": [
+       30,
+       32
+      ]
+     },
+     {
+      "t": "Mean valve gradient",
+      "role": "elsewhere",
+      "rows": [
+       32,
+       35
+      ],
+      "why": "The mean gradient should always be measured. The first measurement when looking for aortic stenosis is aortic jet velocity."
+     }
+    ],
+    "idea": "The first measurement when looking for aortic stenosis is aortic jet velocity, obtained with continuous-wave Doppler."
+   },
+   {
+    "id": "as-site-of-obstruction",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "When the measurements disagree",
+    "stem": "A patient with hypertrophic cardiomyopathy has outflow obstruction that varies through the cardiac cycle. It predominates in mid-to-late systole, with a late velocity peak.",
+    "task": "Which pattern does this describe?",
+    "options": [
+     {
+      "t": "Dynamic subvalvular obstruction",
+      "role": "key",
+      "rows": [
+       49,
+       50
+      ]
+     },
+     {
+      "t": "Obstruction above the aortic valve",
+      "role": "elsewhere",
+      "rows": [
+       49,
+       50
+      ],
+      "why": "Supravalvular obstruction is another anatomical alternative. Variation through the cardiac cycle with a late peak in this setting points to dynamic subvalvular obstruction."
+     },
+     {
+      "t": "Obstruction at the aortic valve",
+      "role": "elsewhere",
+      "rows": [
+       49,
+       50
+      ],
+      "why": "Valvular obstruction is assessed with Doppler and anatomy. The varying, late-peaking pattern in this case is described for dynamic subvalvular obstruction."
+     }
+    ],
+    "idea": "Dynamic subvalvular obstruction is often linked to hypertrophic cardiomyopathy. It varies through the cardiac cycle and prevails in mid-to-late systole, with a late velocity peak."
+   },
+   {
+    "id": "as-mild-follow-up",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "When treatment changes",
+    "stem": "A patient has mild heart valve disease and reports no symptoms.",
+    "task": "What is the usual management approach?",
+    "options": [
+     {
+      "t": "Balloon dilation as a bridge to replacement",
+      "role": "elsewhere",
+      "rows": [
+       54,
+       66
+      ],
+      "why": "In adults with aortic stenosis, balloon valvuloplasty is a temporary bridge for high-risk patients needing urgent intervention. Mild valve disease without symptoms usually calls for regular check-ups."
+     },
+     {
+      "t": "Open surgery to replace the affected valve",
+      "role": "elsewhere",
+      "rows": [
+       54,
+       55
+      ],
+      "why": "Surgical aortic valve replacement is the most common treatment for severe calcific aortic stenosis. Mild heart valve disease without symptoms usually calls for regular check-ups."
+     },
+     {
+      "t": "Regular check-ups to look for progression",
+      "role": "key",
+      "rows": [
+       54
+      ]
+     }
+    ],
+    "idea": "People with mild heart valve disease and no symptoms may not need treatment. They usually have regular check-ups to see if the condition worsens."
+   },
+   {
+    "id": "as-replacement-procedure",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How the procedures differ",
+    "stem": "A patient with calcific aortic stenosis has a stented valve delivered by catheter and expanded within the native valve.",
+    "task": "Which procedure does this describe?",
+    "options": [
+     {
+      "t": "Transcatheter aortic valve replacement",
+      "role": "key",
+      "rows": [
+       57
+      ]
+     },
+     {
+      "t": "Balloon aortic valvuloplasty",
+      "role": "elsewhere",
+      "rows": [
+       57,
+       65
+      ],
+      "why": "Balloon valvuloplasty inflates a balloon to dilate the native valve opening. The expanded stented valve in this case replaces the native valve."
+     },
+     {
+      "t": "Surgical aortic valve replacement",
+      "role": "elsewhere",
+      "rows": [
+       55,
+       57
+      ],
+      "why": "Surgical replacement uses open-heart surgery. The calcified leaflets are removed before the valve is replaced."
+     }
+    ],
+    "idea": "Transcatheter aortic valve replacement delivers a stented valve through a catheter and expands it to replace the calcified native valve and its leaflets."
+   },
+   {
+    "id": "as-bleeding-mechanism",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Complications and access",
+    "stem": "A person with aortic stenosis develops gastrointestinal and skin bleeding.",
+    "task": "Which mechanism can contribute to this bleeding pattern?",
+    "options": [
+     {
+      "t": "Tissue damage during valve deployment",
+      "role": "elsewhere",
+      "rows": [
+       71,
+       73
+      ],
+      "why": "Tissue damage during transcatheter valve deployment can cause conduction abnormalities. The bleeding described here can arise partly from acquired von Willebrand syndrome."
+     },
+     {
+      "t": "Acquired von Willebrand syndrome",
+      "role": "key",
+      "rows": [
+       73
+      ]
+     },
+     {
+      "t": "Chronic left ventricular pressure overload",
+      "role": "elsewhere",
+      "rows": [
+       19,
+       73
+      ],
+      "why": "Untreated left ventricular pressure overload can lead to hypertrophy and long-term overload can eventually lead to heart failure. The bleeding described here can arise partly from acquired von Willebrand syndrome."
+     }
+    ],
+    "idea": "Aortic stenosis can cause gastrointestinal, skin and mucosal bleeding partly through acquired von Willebrand syndrome, which stems from turbulent flow and is often relieved after valve replacement."
+   },
+   {
+    "id": "as-conduction-mechanism",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Complications and access",
+    "stem": "A patient develops a conduction abnormality after transcatheter aortic valve replacement for aortic stenosis.",
+    "task": "Which mechanism can account for this complication?",
+    "options": [
+     {
+      "t": "Tissue damage during valve deployment",
+      "role": "key",
+      "rows": [
+       71
+      ]
+     },
+     {
+      "t": "Turbulent flow through the narrowed valve",
+      "role": "elsewhere",
+      "rows": [
+       71,
+       73
+      ],
+      "why": "Turbulent flow can lead to acquired von Willebrand syndrome. In this case, the new conduction abnormality follows deployment of a transcatheter valve."
+     },
+     {
+      "t": "Thrombosis of a mechanical heart valve",
+      "role": "elsewhere",
+      "rows": [
+       56,
+       71
+      ],
+      "why": "Mechanical valve thrombosis after surgical replacement can cause stroke or heart attack. Tissue damage during transcatheter valve deployment can cause the conduction abnormality described here."
+     }
+    ],
+    "idea": "Tissue damage during deployment can cause a conduction abnormality after transcatheter replacement for aortic stenosis."
+   }
+  ],
+  "cards": [
+   {
+    "id": "as-stenosis-definition",
+    "kind": "recall",
+    "front": "What happens to valve opening in heart valve stenosis?",
+    "back": "The valve does not open fully.",
+    "rows": [
+     2
+    ],
+    "story_step": "What narrows the valve"
+   },
+   {
+    "id": "as-calcification-obstruction",
+    "kind": "why",
+    "front": "How does valve calcification obstruct flow through the aortic valve?",
+    "back": "It restricts leaflet movement and reduces the valve opening area.",
+    "rows": [
+     17
+    ],
+    "story_step": "What narrows the valve"
+   },
+   {
+    "id": "as-younger-bicuspid",
+    "kind": "recall",
+    "front": "Which aortic valve anatomy is much more frequent in younger patients with calcific aortic stenosis?",
+    "back": "A bicuspid aortic valve.",
+    "rows": [
+     9
+    ],
+    "story_step": "What narrows the valve"
+   },
+   {
+    "id": "as-lv-adaptation",
+    "kind": "recall",
+    "front": "What structural change can untreated left ventricular pressure overload cause in aortic stenosis?",
+    "back": "Left ventricular hypertrophy.",
+    "rows": [
+     19
+    ],
+    "story_step": "What pressure overload does"
+   },
+   {
+    "id": "as-hypertrophy-oxygen",
+    "kind": "why",
+    "front": "What oxygen supply and demand mismatch follows early compensatory hypertrophy in severe aortic stenosis?",
+    "back": "Hypertrophy raises the heart muscle's oxygen demand without a matching increase in the coronary capillary network.",
+    "rows": [
+     20
+    ],
+    "story_step": "What pressure overload does"
+   },
+   {
+    "id": "as-conservative-velocity-risk",
+    "kind": "recall",
+    "front": "How does increasing peak velocity relate to the risk of valve-related death or heart failure hospitalisation in conservatively managed severe aortic stenosis?",
+    "back": "It was associated with an incrementally higher risk of aortic valve-related death or heart failure hospitalisation.",
+    "rows": [
+     74
+    ],
+    "story_step": "What pressure overload does"
+   },
+   {
+    "id": "as-incidental-murmur",
+    "kind": "recall",
+    "front": "Which finding on listening to the chest can reveal heart valve disease by chance in someone with no symptoms?",
+    "back": "A heart murmur.",
+    "rows": [
+     26
+    ],
+    "story_step": "How it shows"
+   },
+   {
+    "id": "as-activity-symptom-label",
+    "kind": "trap",
+    "front": "A person with severe aortic stenosis cuts back on daily activity to avoid breathlessness. What error can that lead to when classifying their symptoms?",
+    "back": "They can be mistakenly classed as having no symptoms.",
+    "rows": [
+     27
+    ],
+    "story_step": "How it shows"
+   },
+   {
+    "id": "as-exercise-stress-echo",
+    "kind": "recall",
+    "front": "In severe aortic stenosis, which test is recommended to reveal symptoms or abnormal blood pressure responses in people who seem symptom-free because they limit daily activity?",
+    "back": "Exercise stress echocardiography.",
+    "rows": [
+     45
+    ],
+    "story_step": "How it shows"
+   },
+   {
+    "id": "as-key-diagnostic-tool",
+    "kind": "recall",
+    "front": "What is the most important diagnostic tool for assessing aortic stenosis?",
+    "back": "Echocardiography.",
+    "rows": [
+     28
+    ],
+    "story_step": "What the echo measures"
+   },
+   {
+    "id": "as-first-echo-measurement",
+    "kind": "recall",
+    "front": "What is the first measurement to make when looking for aortic stenosis with continuous-wave Doppler?",
+    "back": "Aortic jet velocity.",
+    "rows": [
+     32
+    ],
+    "story_step": "What the echo measures"
+   },
+   {
+    "id": "as-multiple-echo-windows",
+    "kind": "why",
+    "front": "Why should multiple acoustic windows be used when assessing aortic stenosis severity by echocardiography?",
+    "back": "To find the highest velocity.",
+    "rows": [
+     33
+    ],
+    "story_step": "What the echo measures"
+   },
+   {
+    "id": "as-calcific-ct",
+    "kind": "recall",
+    "front": "Which imaging test can show calcification at high resolution and measure leaflet and annulus anatomy in calcific aortic stenosis?",
+    "back": "Computed tomography.",
+    "rows": [
+     46
+    ],
+    "story_step": "When the measurements disagree"
+   },
+   {
+    "id": "as-catheter-pressure",
+    "kind": "recall",
+    "front": "In rare cases where Doppler echocardiography measurements disagree in aortic stenosis, what test is used to measure pressure directly?",
+    "back": "Cardiac catheterisation.",
+    "rows": [
+     48
+    ],
+    "story_step": "When the measurements disagree"
+   },
+   {
+    "id": "as-subvalvular-peak",
+    "kind": "recall",
+    "front": "When does the Doppler velocity curve peak in dynamic subvalvular obstruction?",
+    "back": "Late in systole.",
+    "rows": [
+     50
+    ],
+    "story_step": "When the measurements disagree"
+   },
+   {
+    "id": "as-mild-monitoring",
+    "kind": "recall",
+    "front": "What monitoring do people with mild heart valve disease and no symptoms usually have?",
+    "back": "Regular check-ups to see if the condition is getting worse.",
+    "rows": [
+     54
+    ],
+    "story_step": "When treatment changes"
+   },
+   {
+    "id": "as-late-effective-treatment",
+    "kind": "recall",
+    "front": "What is the only effective treatment at late stages of calcific aortic stenosis?",
+    "back": "Valve repair or replacement.",
+    "rows": [
+     53
+    ],
+    "story_step": "When treatment changes"
+   },
+   {
+    "id": "as-transcatheter-delivery",
+    "kind": "recall",
+    "front": "How is the replacement valve delivered in transcatheter aortic valve replacement?",
+    "back": "A stented valve is delivered through a catheter to the native valve, where it expands.",
+    "rows": [
+     57
+    ],
+    "story_step": "How the procedures differ"
+   },
+   {
+    "id": "as-balloon-durability",
+    "kind": "trap",
+    "front": "Why does balloon aortic valvuloplasty fail to provide long-term improvement in adults with aortic stenosis?",
+    "back": "The valve can narrow again.",
+    "rows": [
+     66
+    ],
+    "story_step": "How the procedures differ"
+   },
+   {
+    "id": "as-mechanical-anticoagulation",
+    "kind": "recall",
+    "front": "Which type of replacement heart valve needs lifelong anticoagulants to prevent thrombosis and thromboembolism?",
+    "back": "A mechanical heart valve.",
+    "rows": [
+     63
+    ],
+    "story_step": "How the procedures differ"
+   },
+   {
+    "id": "as-heyde-mechanism",
+    "kind": "why",
+    "front": "What feature of blood flow in aortic stenosis gives rise to acquired von Willebrand syndrome in Heyde's syndrome?",
+    "back": "Turbulent flow.",
+    "rows": [
+     73
+    ],
+    "story_step": "Complications and access"
+   },
+   {
+    "id": "as-dental-endocarditis",
+    "kind": "recall",
+    "front": "Which dental care measures are likely to help prevent infective endocarditis?",
+    "back": "Good dental hygiene and regular dental cleaning.",
+    "rows": [
+     77
+    ],
+    "story_step": "Complications and access"
+   }
+  ]
+ },
+ "Asthma": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "asthma-variable-flow",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Why the airways narrow",
+    "stem": "A patient with asthma has variable airflow limitation.",
+    "task": "Which mechanism explains this variation?",
+    "options": [
+     {
+      "t": "Bronchoconstriction with swelling, mucus and other airway changes",
+      "role": "key",
+      "rows": [
+       3,
+       4
+      ]
+     },
+     {
+      "t": "Fixed obstruction as the usual starting point for asthma",
+      "role": "do not",
+      "rows": [
+       3,
+       4
+      ],
+      "why": "Airflow limitation in asthma is variable. It can progress to persistent limitation or fixed obstruction in a subset of patients."
+     },
+     {
+      "t": "Bronchoconstriction in isolation from other airway changes",
+      "role": "do not",
+      "rows": [
+       3
+      ],
+      "why": "Bronchoconstriction acts alongside airway oedema, mucus secretion, hyper-responsiveness and remodelling."
+     }
+    ],
+    "idea": "Bronchoconstriction, airway oedema, mucus secretion, airway hyper-responsiveness and airway remodelling combine to produce variable airflow limitation."
+   },
+   {
+    "id": "asthma-night-symptoms",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How symptoms vary",
+    "stem": "A child has episodes of wheezing and chest tightness. The clinician considers asthma.",
+    "task": "Which timing pattern would fit asthma?",
+    "options": [
+     {
+      "t": "Symptoms come and go and can be worse at night",
+      "role": "key",
+      "rows": [
+       7,
+       8
+      ]
+     },
+     {
+      "t": "Symptoms reliably improve at night and in the early morning",
+      "role": "do not",
+      "rows": [
+       8
+      ],
+      "why": "Asthma symptoms may be worse at night and in the early morning."
+     },
+     {
+      "t": "Symptoms remain steady at the same intensity every day",
+      "role": "do not",
+      "rows": [
+       8
+      ],
+      "why": "Asthma symptoms usually come and go, and their severity can vary."
+     }
+    ],
+    "idea": "Wheezing and chest tightness can occur in asthma. Symptoms usually come and go and may worsen at night or in the early morning."
+   },
+   {
+    "id": "asthma-cold-trigger",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How symptoms vary",
+    "stem": "A man with asthma and eczema starts wheezing outside on a cold day. He has relatives with hay fever.",
+    "task": "Which detail could trigger this episode?",
+    "options": [
+     {
+      "t": "His history of eczema",
+      "role": "elsewhere",
+      "rows": [
+       9,
+       10
+      ],
+      "why": "A history of eczema can make asthma more likely. Cold air is a possible immediate trigger for symptoms."
+     },
+     {
+      "t": "Exposure to cold air",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     },
+     {
+      "t": "Hay fever in relatives",
+      "role": "elsewhere",
+      "rows": [
+       9,
+       10
+      ],
+      "why": "A family history of hay fever can make asthma more likely. Cold air is a possible immediate trigger for symptoms."
+     }
+    ],
+    "idea": "Cold air can trigger asthma symptoms. Allergy in the person or their relatives may make asthma more likely."
+   },
+   {
+    "id": "asthma-home-monitor",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How asthma is assessed",
+    "stem": "A GP investigates suspected asthma in a woman. They want her to measure how well her lungs work at home for a few weeks.",
+    "task": "Which equipment might she be given for this purpose?",
+    "options": [
+     {
+      "t": "A handheld peak flow meter",
+      "role": "key",
+      "rows": [
+       13
+      ]
+     },
+     {
+      "t": "A nebuliser for inhaled treatment",
+      "role": "elsewhere",
+      "rows": [
+       13,
+       22
+      ],
+      "why": "A nebuliser can deliver medicine during hospital treatment for a severe attack. A handheld peak flow meter can be used to measure lung function at home."
+     },
+     {
+      "t": "A kit for a blood test",
+      "role": "elsewhere",
+      "rows": [
+       13
+      ],
+      "why": "A blood test is sometimes used to check for signs of asthma. The handheld peak flow meter is what can be given to use at home for a few weeks."
+     }
+    ],
+    "idea": "To look for signs of asthma, a person may be given a handheld peak flow meter to use at home for a few weeks to check how well their lungs work."
+   },
+   {
+    "id": "asthma-diagnosis-takes-time",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "How asthma is assessed",
+    "stem": "A patient with breathing problems asks why the diagnosis of suspected asthma can take time.",
+    "task": "Which explanation should the clinician give?",
+    "options": [
+     {
+      "t": "Breathing problems have only one cause when asthma is suspected",
+      "role": "do not",
+      "rows": [
+       14
+      ],
+      "why": "Breathing problems can have different causes, which can add to the time needed to diagnose asthma."
+     },
+     {
+      "t": "Asthma symptoms are constant from one consultation to the next",
+      "role": "do not",
+      "rows": [
+       8,
+       14
+      ],
+      "why": "Asthma symptoms usually come and go. Variation over time is one reason diagnosis can take time."
+     },
+     {
+      "t": "Symptoms can vary over time and have more than one possible cause",
+      "role": "key",
+      "rows": [
+       8,
+       14
+      ]
+     }
+    ],
+    "idea": "Diagnosis can take time because asthma symptoms often vary and breathing problems can have different causes."
+   },
+   {
+    "id": "asthma-annual-review",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How daily care is planned",
+    "stem": "A patient with asthma attends a routine review.",
+    "task": "What should regular asthma check-ups include?",
+    "options": [
+     {
+      "t": "Review of home peak flow readings as the sole check",
+      "role": "elsewhere",
+      "rows": [
+       13,
+       15
+      ],
+      "why": "Home peak flow readings can help check for signs of asthma. Regular reviews also check how well treatment works, inhaler use and the action plan."
+     },
+     {
+      "t": "Inhaler use and whether the action plan is current",
+      "role": "key",
+      "rows": [
+       15
+      ]
+     },
+     {
+      "t": "Review of a blood test as the sole check",
+      "role": "elsewhere",
+      "rows": [
+       13,
+       15
+      ],
+      "why": "Blood tests may sometimes be used to check for signs of asthma. Regular reviews check treatment response, inhaler use and the action plan."
+     }
+    ],
+    "idea": "Asthma should be reviewed at least yearly to check how well treatment is working, including inhaler use and whether the asthma action plan is up to date."
+   },
+   {
+    "id": "asthma-mart-purpose",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How daily care is planned",
+    "stem": "A patient with asthma discusses an inhaler to use every day for prevention and again when symptoms occur.",
+    "task": "Which option uses the same inhaler for both purposes?",
+    "options": [
+     {
+      "t": "An anti-inflammatory reliever for symptoms only",
+      "role": "elsewhere",
+      "rows": [
+       17
+      ],
+      "why": "An anti-inflammatory reliever can be offered for use when symptoms occur. The inhaler used for both daily prevention and symptom relief is MART."
+     },
+     {
+      "t": "A daily preventer with a separate blue reliever",
+      "role": "elsewhere",
+      "rows": [
+       17
+      ],
+      "why": "A separate daily preventer and blue reliever may be offered. They are two inhalers with distinct roles."
+     },
+     {
+      "t": "Maintenance and reliever therapy (MART)",
+      "role": "key",
+      "rows": [
+       17
+      ]
+     }
+    ],
+    "idea": "A MART inhaler can provide daily prevention and symptom relief. Which regimen is offered depends on symptom severity."
+   },
+   {
+    "id": "asthma-pregnancy-contact",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How daily care is planned",
+    "stem": "A woman with asthma finds out she is pregnant and asks about her care.",
+    "task": "What should she do about her asthma at this point?",
+    "options": [
+     {
+      "t": "Wait to mention it at her next yearly asthma review",
+      "role": "elsewhere",
+      "rows": [
+       15,
+       24
+      ],
+      "why": "People with asthma should have check-ups at least yearly. Pregnancy is a reason to tell the doctor or midwife that she has asthma."
+     },
+     {
+      "t": "Tell her doctor or midwife that she has asthma",
+      "role": "key",
+      "rows": [
+       24
+      ]
+     },
+     {
+      "t": "Wait until she has difficulty breathing before telling her maternity team",
+      "role": "do not",
+      "rows": [
+       24
+      ],
+      "why": "Someone with asthma should tell a doctor or midwife about it during pregnancy. The advice does not depend on waiting for symptoms."
+     }
+    ],
+    "idea": "Managing asthma during pregnancy helps keep the pregnant person and baby well. Tell the doctor or midwife that the person has asthma."
+   },
+   {
+    "id": "asthma-attack-no-reliever",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "When an attack needs emergency help",
+    "stem": "A man is having an asthma attack away from home. He has no inhaler with him.",
+    "task": "What should happen now?",
+    "options": [
+     {
+      "t": "Wait until his inhaler can be brought to him",
+      "role": "do not",
+      "rows": [
+       21
+      ],
+      "why": "Having an asthma attack with no inhaler is a reason to call 999."
+     },
+     {
+      "t": "Arrange a routine asthma review",
+      "role": "elsewhere",
+      "rows": [
+       15,
+       19,
+       21
+      ],
+      "why": "At-least-yearly review is part of regular asthma care. An asthma attack without an inhaler needs emergency help."
+     },
+     {
+      "t": "Call 999 for emergency help",
+      "role": "key",
+      "rows": [
+       19,
+       21
+      ]
+     }
+    ],
+    "idea": "Call 999 during an asthma attack if the person has no inhaler, gets worse at any time, or does not improve after the maximum reliever dose."
+   },
+   {
+    "id": "asthma-hospital-treatment",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "When an attack needs emergency help",
+    "stem": "A patient has a severe asthma attack that does not get better. The hospital team starts treatment.",
+    "task": "Which intervention may be part of treatment in hospital?",
+    "options": [
+     {
+      "t": "Oxygen delivered through a mask",
+      "role": "key",
+      "rows": [
+       22
+      ]
+     },
+     {
+      "t": "Home peak flow monitoring for a few weeks",
+      "role": "elsewhere",
+      "rows": [
+       13,
+       22
+      ],
+      "why": "Home peak flow monitoring can check for signs of asthma. Oxygen through a mask may be used to treat a severe attack that does not improve."
+     },
+     {
+      "t": "A scheduled check of usual inhaler technique",
+      "role": "elsewhere",
+      "rows": [
+       15,
+       22
+      ],
+      "why": "Checking inhaler use is part of regular asthma follow-up. Hospital treatment of a severe, non-improving attack may include oxygen through a mask."
+     }
+    ],
+    "idea": "Severe attacks that do not improve may need hospital treatment, which may include oxygen through a mask, high-dose medicines through a nebuliser, or steroids as tablets or injections."
+   }
+  ],
+  "cards": [
+   {
+    "id": "asthma-exposure",
+    "kind": "recall",
+    "front": "What kind of exposure may contribute to developing inflammatory disease of the airways in asthma?",
+    "back": "Exposure to allergens or other environmental irritants.",
+    "rows": [
+     2
+    ],
+    "story_step": "Why the airways narrow"
+   },
+   {
+    "id": "asthma-swelling",
+    "kind": "why",
+    "front": "Why can airway swelling in asthma cause breathing problems?",
+    "back": "The swelling narrows the airways.",
+    "rows": [
+     5
+    ],
+    "story_step": "Why the airways narrow"
+   },
+   {
+    "id": "asthma-fixed-obstruction",
+    "kind": "trap",
+    "front": "How can variable airflow limitation change in a subset of people with asthma?",
+    "back": "It can progress to persistent airflow limitation or fixed airway obstruction.",
+    "rows": [
+     4
+    ],
+    "story_step": "Why the airways narrow"
+   },
+   {
+    "id": "asthma-mixed-sputum",
+    "kind": "recall",
+    "front": "Which inflammatory cells are found together in sputum in mixed granulocytic asthma in adults?",
+    "back": "Eosinophils and neutrophils.",
+    "rows": [
+     6
+    ],
+    "story_step": "Why the airways narrow"
+   },
+   {
+    "id": "asthma-time-of-day",
+    "kind": "recall",
+    "front": "At which times of day may asthma symptoms be worse?",
+    "back": "At night and early in the morning.",
+    "rows": [
+     8
+    ],
+    "story_step": "How symptoms vary"
+   },
+   {
+    "id": "asthma-childhood-course",
+    "kind": "trap",
+    "front": "How can asthma change by adolescence or adulthood in someone who had it as a young child?",
+    "back": "Asthma is often lifelong, but it sometimes goes away by the teenage years or adulthood.",
+    "rows": [
+     23
+    ],
+    "story_step": "How symptoms vary"
+   },
+   {
+    "id": "asthma-first-assessment",
+    "kind": "recall",
+    "front": "What will a GP or nurse do when first assessing an adult or child with asthma symptoms?",
+    "back": "They will ask questions and listen to the chest.",
+    "rows": [
+     12
+    ],
+    "story_step": "How asthma is assessed"
+   },
+   {
+    "id": "asthma-peak-flow",
+    "kind": "recall",
+    "front": "What device may someone use at home for a few weeks to check how well their lungs work when asthma is suspected?",
+    "back": "A handheld peak flow meter.",
+    "rows": [
+     13
+    ],
+    "story_step": "How asthma is assessed"
+   },
+   {
+    "id": "asthma-review-frequency",
+    "kind": "recall",
+    "front": "How often should people with asthma have a check-up to see how well treatment is working?",
+    "back": "At least yearly.",
+    "rows": [
+     15
+    ],
+    "story_step": "How daily care is planned"
+   },
+   {
+    "id": "asthma-action-plan",
+    "kind": "recall",
+    "front": "When should people with asthma take their written or digital action plan to an appointment?",
+    "back": "To every asthma appointment.",
+    "rows": [
+     16
+    ],
+    "story_step": "How daily care is planned"
+   },
+   {
+    "id": "asthma-air-use",
+    "kind": "recall",
+    "front": "How is an anti-inflammatory reliever (AIR) inhaler used when offered for asthma?",
+    "back": "It is used for symptoms only.",
+    "rows": [
+     17
+    ],
+    "story_step": "How daily care is planned"
+   },
+   {
+    "id": "asthma-mart-use",
+    "kind": "recall",
+    "front": "How is a maintenance and reliever therapy (MART) inhaler used when offered for asthma?",
+    "back": "For daily prevention and symptom relief.",
+    "rows": [
+     17
+    ],
+    "story_step": "How daily care is planned"
+   },
+   {
+    "id": "asthma-blue-alone",
+    "kind": "trap",
+    "front": "What should accompany a blue reliever inhaler when treating asthma with separate inhalers?",
+    "back": "A daily preventer. The blue reliever should not be given on its own.",
+    "rows": [
+     17
+    ],
+    "story_step": "How daily care is planned"
+   },
+   {
+    "id": "asthma-montelukast",
+    "kind": "recall",
+    "front": "If inhalers fail to stop asthma symptoms, which tablet that makes breathing easier may be recommended?",
+    "back": "Montelukast.",
+    "rows": [
+     18
+    ],
+    "story_step": "How daily care is planned"
+   },
+   {
+    "id": "asthma-pregnancy",
+    "kind": "recall",
+    "front": "Who should a person with asthma tell if they are pregnant?",
+    "back": "Their doctor or midwife.",
+    "rows": [
+     24
+    ],
+    "story_step": "How daily care is planned"
+   },
+   {
+    "id": "asthma-hospital",
+    "kind": "recall",
+    "front": "When may someone with a severe asthma attack need hospital treatment?",
+    "back": "When the attack does not get better.",
+    "rows": [
+     22
+    ],
+    "story_step": "When an attack needs emergency help"
+   },
+   {
+    "id": "asthma-nebuliser",
+    "kind": "recall",
+    "front": "What device may deliver high doses of medicine in hospital after a severe asthma attack that does not get better?",
+    "back": "A nebuliser.",
+    "rows": [
+     22
+    ],
+    "story_step": "When an attack needs emergency help"
+   }
+  ]
+ },
+ "Atrial fibrillation": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "af-call-999",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "When to call 999",
+    "stem": "A woman with atrial fibrillation has a fast, irregular heartbeat right now. Her face has drooped on one side and her speech is slurred.",
+    "task": "What should happen now?",
+    "options": [
+     {
+      "t": "Call 999 for an ambulance",
+      "role": "key",
+      "rows": [
+       15
+      ]
+     },
+     {
+      "t": "Drive herself to A&E straight away",
+      "role": "do not",
+      "rows": [
+       15
+      ],
+      "why": "The NHS advice is to call 999 and not to drive yourself to A&E."
+     },
+     {
+      "t": "Rest and wait for her next specialist appointment",
+      "role": "do not",
+      "rows": [
+       15
+      ],
+      "why": "A fast or irregular heartbeat with one-sided weakness or difficulty speaking needs a 999 call now."
+     }
+    ],
+    "idea": "A fast or irregular heartbeat with chest pain, breathlessness, fainting, one-sided weakness, sight loss, confusion or difficulty speaking needs a 999 call; do not drive yourself to A&E."
+   },
+   {
+    "id": "af-which-pattern",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How it shows",
+    "stem": "A woman has episodes of a racing, fluttering heartbeat that start and stop on their own without any treatment.",
+    "task": "Which pattern of atrial fibrillation does this describe?",
+    "options": [
+     {
+      "t": "Persistent atrial fibrillation",
+      "role": "elsewhere",
+      "rows": [
+       5
+      ],
+      "why": "In persistent AF, symptoms stop after treatment."
+     },
+     {
+      "t": "Permanent atrial fibrillation",
+      "role": "elsewhere",
+      "rows": [
+       5
+      ],
+      "why": "In permanent AF, symptoms may be present all the time."
+     },
+     {
+      "t": "Paroxysmal atrial fibrillation",
+      "role": "key",
+      "rows": [
+       5
+      ]
+     }
+    ],
+    "idea": "Paroxysmal AF starts and stops on its own; persistent AF stops after treatment; permanent AF may give symptoms all the time."
+   },
+   {
+    "id": "af-no-symptoms",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How it shows",
+    "stem": "At a routine check-up, a man is found to have an irregular pulse. He feels completely well and has noticed no palpitations.",
+    "task": "How should his lack of symptoms be read?",
+    "options": [
+     {
+      "t": "Having no symptoms makes AF unlikely here",
+      "role": "do not",
+      "rows": [
+       4
+      ],
+      "why": "AF sometimes causes no symptoms and is found at a routine check-up or tests for something else."
+     },
+     {
+      "t": "AF can cause no symptoms, so AF is still possible",
+      "role": "key",
+      "rows": [
+       4
+      ]
+     },
+     {
+      "t": "Symptoms track the rhythm closely, so it is harmless",
+      "role": "do not",
+      "rows": [
+       21
+      ],
+      "why": "In intermittent AF, symptoms and heart rhythm correlate poorly."
+     }
+    ],
+    "idea": "AF sometimes causes no symptoms and is found at a routine check or during tests for something else; symptoms and rhythm correlate poorly."
+   },
+   {
+    "id": "af-treat-the-cause",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "Why it happens",
+    "stem": "A woman develops atrial fibrillation, and tests show an overactive thyroid that is driving it.",
+    "task": "What can improve her AF symptoms?",
+    "options": [
+     {
+      "t": "Ablation as the first treatment",
+      "role": "elsewhere",
+      "rows": [
+       9,
+       10
+      ],
+      "why": "Ablation is a treatment option for AF, but when another condition causes AF, treating that condition can improve symptoms."
+     },
+     {
+      "t": "Stopping all physical activity",
+      "role": "do not",
+      "rows": [
+       11
+      ],
+      "why": "People with AF should be able to continue most usual activities, including exercise."
+     },
+     {
+      "t": "Treating the condition behind it",
+      "role": "key",
+      "rows": [
+       10,
+       13
+      ]
+     }
+    ],
+    "idea": "AF can be caused by another condition, such as an overactive thyroid, or a medicine; treating the condition or stopping the medicine can improve symptoms."
+   },
+   {
+    "id": "af-exercise-advice",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "Treatment",
+    "stem": "A keen amateur runner with atrial fibrillation asks whether he can keep exercising.",
+    "task": "What is the best advice?",
+    "options": [
+     {
+      "t": "Keep up most activity, avoid intense exercise and rest during symptoms",
+      "role": "key",
+      "rows": [
+       11
+      ]
+     },
+     {
+      "t": "Give up all exercise, as any activity can bring on AF",
+      "role": "do not",
+      "rows": [
+       11
+      ],
+      "why": "People with AF should be able to continue most usual activities, including exercise."
+     },
+     {
+      "t": "Keep training hard, and push on through any palpitations",
+      "role": "do not",
+      "rows": [
+       11
+      ],
+      "why": "Intense exercise should be avoided, and people should try not to exercise while having AF symptoms."
+     }
+    ],
+    "idea": "People with AF can usually continue most activities, including exercise, but should avoid intense exercise and not exercise while having symptoms; check with their doctor if unsure."
+   },
+   {
+    "id": "af-which-treatment-rate",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "Treatment",
+    "stem": "A man with atrial fibrillation has a fast heart rate that needs bringing under control with a daily medicine.",
+    "task": "Which treatment is used for this?",
+    "options": [
+     {
+      "t": "Electrical cardioversion",
+      "role": "elsewhere",
+      "rows": [
+       9
+      ],
+      "why": "Cardioversion resets the heart rhythm electrically; it is not a daily medicine."
+     },
+     {
+      "t": "A beta blocker",
+      "role": "key",
+      "rows": [
+       8
+      ]
+     },
+     {
+      "t": "An anticoagulant",
+      "role": "elsewhere",
+      "rows": [
+       8
+      ],
+      "why": "Anticoagulants lower the risk of blood clots or stroke; they do not control the heart rate."
+     }
+    ],
+    "idea": "In AF, medicines such as beta blockers control the rate and rhythm, and anticoagulants lower the risk of clots and stroke."
+   }
+  ],
+  "cards": [
+   {
+    "id": "af-what",
+    "kind": "recall",
+    "front": "What is atrial fibrillation?",
+    "back": "A heart rhythm problem in which the heartbeat is not steady.",
+    "rows": [
+     2
+    ],
+    "story_step": "What it is"
+   },
+   {
+    "id": "af-system",
+    "kind": "recall",
+    "front": "In which of the heart's systems does the problem behind atrial fibrillation lie?",
+    "back": "The electrical system that makes the heart beat.",
+    "rows": [
+     12
+    ],
+    "story_step": "What it is"
+   },
+   {
+    "id": "af-fibrosis-how",
+    "kind": "why",
+    "front": "How is fibrosis thought to keep atrial fibrillation going?",
+    "back": "Extra fibroblasts and matrix break up muscle bundles and gap junctions, slowing conduction and causing blocks.",
+    "rows": [
+     18
+    ],
+    "story_step": "What it is"
+   },
+   {
+    "id": "af-inflammation",
+    "kind": "why",
+    "front": "What does inflammation contribute to in atrial fibrillation?",
+    "back": "Structural and electrophysiological atrial remodelling.",
+    "rows": [
+     19
+    ],
+    "story_step": "What it is"
+   },
+   {
+    "id": "af-cause-fix",
+    "kind": "recall",
+    "front": "If another condition or a medicine is causing atrial fibrillation, what can improve symptoms?",
+    "back": "Treating that condition or stopping that medicine.",
+    "rows": [
+     10
+    ],
+    "story_step": "Why it happens"
+   },
+   {
+    "id": "af-silent",
+    "kind": "trap",
+    "front": "How is atrial fibrillation sometimes found when it causes no symptoms?",
+    "back": "At a routine check-up or during tests for something else.",
+    "rows": [
+     4
+    ],
+    "story_step": "How it shows"
+   },
+   {
+    "id": "af-paroxysmal",
+    "kind": "recall",
+    "front": "Paroxysmal atrial fibrillation: how do the symptoms behave?",
+    "back": "They start and stop on their own.",
+    "rows": [
+     5
+    ],
+    "story_step": "How it shows"
+   },
+   {
+    "id": "af-persistent",
+    "kind": "recall",
+    "front": "In which pattern of atrial fibrillation do symptoms stop after treatment?",
+    "back": "Persistent atrial fibrillation.",
+    "rows": [
+     5
+    ],
+    "story_step": "How it shows"
+   },
+   {
+    "id": "af-permanent",
+    "kind": "recall",
+    "front": "Permanent atrial fibrillation: how do the symptoms behave?",
+    "back": "They may be present all the time.",
+    "rows": [
+     5
+    ],
+    "story_step": "How it shows"
+   },
+   {
+    "id": "af-symptom-trap",
+    "kind": "trap",
+    "front": "In intermittent atrial fibrillation, how well do symptoms match the heart rhythm?",
+    "back": "Poorly: symptoms are non-specific and may come from other conditions.",
+    "rows": [
+     21
+    ],
+    "story_step": "How it shows"
+   },
+   {
+    "id": "af-refer",
+    "kind": "recall",
+    "front": "A GP thinks a person may have atrial fibrillation. Who do they refer them to?",
+    "back": "A heart specialist.",
+    "rows": [
+     6
+    ],
+    "story_step": "Tests"
+   },
+   {
+    "id": "af-anticoag",
+    "kind": "recall",
+    "front": "What are anticoagulants given for in atrial fibrillation?",
+    "back": "To lower the risk of blood clots or stroke.",
+    "rows": [
+     8
+    ],
+    "story_step": "Treatment"
+   },
+   {
+    "id": "af-ablation",
+    "kind": "recall",
+    "front": "What does ablation do in atrial fibrillation?",
+    "back": "Destroys a section of the heart using burning, freezing or high-energy electrical pulses.",
+    "rows": [
+     9
+    ],
+    "story_step": "Treatment"
+   },
+   {
+    "id": "af-cardioversion",
+    "kind": "recall",
+    "front": "What does electrical cardioversion do?",
+    "back": "Resets the heart rhythm.",
+    "rows": [
+     9
+    ],
+    "story_step": "Treatment"
+   },
+   {
+    "id": "af-exercise",
+    "kind": "recall",
+    "front": "Apart from avoiding intense exercise, when should people with atrial fibrillation try not to exercise?",
+    "back": "While they are having symptoms.",
+    "rows": [
+     11
+    ],
+    "story_step": "Treatment"
+   },
+   {
+    "id": "af-999",
+    "kind": "recall",
+    "front": "With a fast or irregular heartbeat now, which one-sided symptom means calling 999?",
+    "back": "Weakness or numbness on one side of the face or body.",
+    "rows": [
+     15
+    ],
+    "story_step": "When to call 999"
+   },
+   {
+    "id": "af-chagas",
+    "kind": "why",
+    "front": "Which infection causes a hypercoagulable state in chronic Chagas cardiomyopathy?",
+    "back": "T. cruzi infection.",
+    "rows": [
+     24
+    ],
+    "story_step": "Elsewhere in the world"
+   }
+  ]
+ },
+ "Chronic kidney disease": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "ckd-blood-pressure-mechanism",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "What can damage the kidneys",
+    "stem": "A man with long-standing high blood pressure develops chronic kidney disease.",
+    "task": "How can the high blood pressure damage his kidneys?",
+    "options": [
+     {
+      "t": "By putting strain over time on small kidney blood vessels",
+      "role": "key",
+      "rows": [
+       6
+      ]
+     },
+     {
+      "t": "By exposing the kidney filters to excess glucose",
+      "role": "elsewhere",
+      "rows": [
+       6,
+       7
+      ],
+      "why": "Excess blood glucose can damage the filters in diabetes. High blood pressure can strain the kidneys' small blood vessels over time."
+     },
+     {
+      "t": "By depositing fat in the vessels supplying the kidneys",
+      "role": "elsewhere",
+      "rows": [
+       6,
+       8
+      ],
+      "why": "Fatty deposits are a mechanism linked to high cholesterol. High blood pressure puts strain on small vessels within the kidneys."
+     }
+    ],
+    "idea": "High blood pressure can contribute to CKD by putting strain on the kidneys' small vessels over time and preventing the kidneys from working properly."
+   },
+   {
+    "id": "ckd-blocked-flow",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What can damage the kidneys",
+    "stem": "A patient has chronic kidney disease due to repeated blockage of urine flow.",
+    "task": "Which finding in the history could account for that blockage?",
+    "options": [
+     {
+      "t": "A history of kidney infection",
+      "role": "elsewhere",
+      "rows": [
+       9,
+       12
+      ],
+      "why": "Kidney infection is a possible cause of CKD. Recurrent stones are specifically listed as a cause of a blockage of urine flow."
+     },
+     {
+      "t": "Kidney stones that keep coming back",
+      "role": "key",
+      "rows": [
+       12
+      ]
+     },
+     {
+      "t": "An inherited cystic kidney condition",
+      "role": "elsewhere",
+      "rows": [
+       11,
+       12
+      ],
+      "why": "An inherited polycystic kidney condition can cause CKD. Recurrent kidney stones are a possible explanation for the blockage in this case."
+     }
+    ],
+    "idea": "Blockages of urine flow can lead to CKD. Repeated kidney stones or an enlarged prostate can account for this type of damage."
+   },
+   {
+    "id": "ckd-medicine-cause",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What can damage the kidneys",
+    "stem": "A clinician reviews a patient's long-term medication history when chronic kidney disease is found.",
+    "task": "Which exposure can contribute to the kidney disease?",
+    "options": [
+     {
+      "t": "Treatment to lower high blood pressure",
+      "role": "elsewhere",
+      "rows": [
+       13,
+       17
+      ],
+      "why": "Medicines for high blood pressure are part of CKD care. Long-term regular use of certain medicines such as NSAIDs can cause CKD."
+     },
+     {
+      "t": "Treatment to lower high cholesterol",
+      "role": "elsewhere",
+      "rows": [
+       13,
+       17
+      ],
+      "why": "Medicines for high cholesterol can be part of CKD care. Long-term regular use of certain medicines such as NSAIDs can cause CKD."
+     },
+     {
+      "t": "Regular use of an NSAID over a long period",
+      "role": "key",
+      "rows": [
+       13
+      ]
+     }
+    ],
+    "idea": "Long-term regular use of certain medicines, including NSAIDs and lithium, can cause CKD."
+   },
+   {
+    "id": "ckd-early-detection",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How it is found",
+    "stem": "A patient feels well. Tests performed for another reason suggest a kidney problem.",
+    "task": "What does feeling well mean in this setting?",
+    "options": [
+     {
+      "t": "Blood in the urine is needed before kidney disease is possible",
+      "role": "do not",
+      "rows": [
+       3,
+       4
+      ],
+      "why": "Blood in the urine can occur in more advanced kidney disease. Early kidney disease may be found on blood or urine tests without symptoms."
+     },
+     {
+      "t": "Early kidney disease usually causes swelling before it is found",
+      "role": "do not",
+      "rows": [
+       3,
+       4
+      ],
+      "why": "Early kidney disease usually has no symptoms. Swelling can occur in more advanced kidney disease."
+     },
+     {
+      "t": "Early kidney disease can be found before symptoms occur",
+      "role": "key",
+      "rows": [
+       3,
+       5
+      ]
+     }
+    ],
+    "idea": "Early kidney disease usually has no symptoms. A blood or urine test done for another reason may be how a possible kidney problem is first found."
+   },
+   {
+    "id": "ckd-persistent-symptoms",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How it is found",
+    "stem": "A woman with persistent tiredness and swollen ankles thinks her symptoms might be due to kidney disease.",
+    "task": "What action is advised?",
+    "options": [
+     {
+      "t": "Wait until she also notices blood in her urine",
+      "role": "do not",
+      "rows": [
+       4
+      ],
+      "why": "Blood in the urine is one possible symptom. Persistent symptoms thought to be caused by kidney disease are a reason to see a GP."
+     },
+     {
+      "t": "Dismiss them because early kidney disease often has no symptoms",
+      "role": "do not",
+      "rows": [
+       3,
+       4
+      ],
+      "why": "Early kidney disease often has no symptoms. Persistent or worrying symptoms that might be due to kidney disease should be discussed with a GP."
+     },
+     {
+      "t": "See a GP to discuss the symptoms",
+      "role": "key",
+      "rows": [
+       4
+      ]
+     }
+    ],
+    "idea": "More advanced kidney disease can cause tiredness and swollen ankles, feet or hands. People should see a GP about persistent or worrying symptoms they think could be due to kidney disease."
+   },
+   {
+    "id": "ckd-anaemia-erythropoietin",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "What else kidney disease affects",
+    "stem": "A patient with chronic kidney disease develops anaemia. The team considers the role of the failing kidneys.",
+    "task": "Which change in hormone production can contribute to the anaemia?",
+    "options": [
+     {
+      "t": "Excess erythropoietin production by the failing kidneys",
+      "role": "do not",
+      "rows": [
+       21
+      ],
+      "why": "Erythropoietin synthesis can be inappropriately low in CKD-associated anaemia."
+     },
+     {
+      "t": "Inappropriately low erythropoietin production",
+      "role": "key",
+      "rows": [
+       21
+      ]
+     },
+     {
+      "t": "Abnormal parathyroid hormone metabolism",
+      "role": "elsewhere",
+      "rows": [
+       16,
+       21
+      ],
+      "why": "Parathyroid hormone abnormalities can be part of CKD-mineral bone disorder. Low erythropoietin synthesis can contribute to anaemia."
+     }
+    ],
+    "idea": "Inappropriately low erythropoietin production by failing kidneys contributes to anaemia in CKD, along with other factors such as iron deficiency, inflammation and uraemic toxins."
+   },
+   {
+    "id": "ckd-dialysis-purpose",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How care changes with severity",
+    "stem": "A clinician discusses treatment options with a person who has advanced chronic kidney disease.",
+    "task": "Which treatment replicates some kidney functions?",
+    "options": [
+     {
+      "t": "A course of dialysis",
+      "role": "key",
+      "rows": [
+       17
+      ]
+     },
+     {
+      "t": "Medicine to lower cholesterol",
+      "role": "elsewhere",
+      "rows": [
+       17
+      ],
+      "why": "Cholesterol medicines treat an associated problem. Dialysis replicates some kidney functions."
+     },
+     {
+      "t": "Medicine to lower blood pressure",
+      "role": "elsewhere",
+      "rows": [
+       17
+      ],
+      "why": "Blood pressure medicines treat an associated problem. Dialysis replicates some kidney functions."
+     }
+    ],
+    "idea": "Dialysis may be needed in advanced chronic kidney disease. It replicates some of the kidneys' functions."
+   }
+  ],
+  "cards": [
+   {
+    "id": "ckd-unknown-cause-early-course",
+    "kind": "trap",
+    "front": "What is the early symptom pattern in chronic kidney disease of unknown aetiology as kidney function declines?",
+    "back": "There are no initial symptoms.",
+    "rows": [
+     19
+    ],
+    "story_step": "What chronic kidney disease means"
+   },
+   {
+    "id": "ckd-blood-pressure-mechanism",
+    "kind": "why",
+    "front": "How can high blood pressure cause chronic kidney disease?",
+    "back": "It puts strain on the kidneys’ small blood vessels over time and can stop the kidneys working properly.",
+    "rows": [
+     6
+    ],
+    "story_step": "What can damage the kidneys"
+   },
+   {
+    "id": "ckd-diabetes-mechanism",
+    "kind": "why",
+    "front": "How can diabetes damage the kidneys and cause chronic kidney disease?",
+    "back": "Too much glucose in the blood can damage the kidneys’ tiny filters.",
+    "rows": [
+     7
+    ],
+    "story_step": "What can damage the kidneys"
+   },
+   {
+    "id": "ckd-cholesterol-mechanism",
+    "kind": "why",
+    "front": "How can high cholesterol contribute to chronic kidney disease?",
+    "back": "Fatty deposits in blood vessels supplying the kidneys can make kidney function more difficult.",
+    "rows": [
+     8
+    ],
+    "story_step": "What can damage the kidneys"
+   },
+   {
+    "id": "ckd-inflammation",
+    "kind": "recall",
+    "front": "What is the term for kidney inflammation that can cause chronic kidney disease?",
+    "back": "Glomerulonephritis.",
+    "rows": [
+     10
+    ],
+    "story_step": "What can damage the kidneys"
+   },
+   {
+    "id": "ckd-inherited-cysts",
+    "kind": "recall",
+    "front": "Which inherited condition with cyst growth in the kidneys can cause chronic kidney disease?",
+    "back": "Autosomal dominant polycystic kidney disease.",
+    "rows": [
+     11
+    ],
+    "story_step": "What can damage the kidneys"
+   },
+   {
+    "id": "ckd-obstruction",
+    "kind": "why",
+    "front": "What mechanism links recurrent kidney stones or an enlarged prostate with chronic kidney disease?",
+    "back": "They can block the flow of urine.",
+    "rows": [
+     12
+    ],
+    "story_step": "What can damage the kidneys"
+   },
+   {
+    "id": "ckd-medicines-exposure",
+    "kind": "trap",
+    "front": "What pattern of lithium or NSAID use can cause chronic kidney disease?",
+    "back": "Long-term, regular use.",
+    "rows": [
+     13
+    ],
+    "story_step": "What can damage the kidneys"
+   },
+   {
+    "id": "ckd-incidental-testing",
+    "kind": "trap",
+    "front": "How may early kidney disease come to attention in a person without symptoms?",
+    "back": "Blood or urine tests done for another reason may suggest a kidney problem.",
+    "rows": [
+     3
+    ],
+    "story_step": "How it is found"
+   },
+   {
+    "id": "ckd-advanced-swelling",
+    "kind": "recall",
+    "front": "Which parts of the limbs can swell in more advanced kidney disease?",
+    "back": "The ankles, feet or hands.",
+    "rows": [
+     4
+    ],
+    "story_step": "How it is found"
+   },
+   {
+    "id": "ckd-when-to-see-gp",
+    "kind": "recall",
+    "front": "When should someone see a GP for symptoms they think could be due to kidney disease?",
+    "back": "If the symptoms are persistent or worrying.",
+    "rows": [
+     4
+    ],
+    "story_step": "How it is found"
+   },
+   {
+    "id": "ckd-kidney-tests",
+    "kind": "recall",
+    "front": "Which kinds of sample can be tested to help diagnose chronic kidney disease?",
+    "back": "Blood and urine.",
+    "rows": [
+     5
+    ],
+    "story_step": "How it is found"
+   },
+   {
+    "id": "ckd-heart-risks",
+    "kind": "recall",
+    "front": "Which major cardiovascular problems are people with chronic kidney disease at high risk of?",
+    "back": "Coronary artery disease, heart failure, arrhythmias and sudden cardiac death.",
+    "rows": [
+     14
+    ],
+    "story_step": "What else kidney disease affects"
+   },
+   {
+    "id": "ckd-mineral-and-bone",
+    "kind": "recall",
+    "front": "Which systemic complication of chronic kidney disease can alter calcium metabolism or bone strength or cause vascular calcification?",
+    "back": "CKD–mineral bone disorder.",
+    "rows": [
+     16
+    ],
+    "story_step": "What else kidney disease affects"
+   },
+   {
+    "id": "ckd-anaemia-erythropoietin",
+    "kind": "why",
+    "front": "What change in erythropoietin production by failing kidneys contributes to anaemia in chronic kidney disease?",
+    "back": "The kidneys produce inappropriately little erythropoietin.",
+    "rows": [
+     21
+    ],
+    "story_step": "What else kidney disease affects"
+   },
+   {
+    "id": "ckd-treatment-severity",
+    "kind": "recall",
+    "front": "What feature of chronic kidney disease determines which treatment may be needed?",
+    "back": "The severity of the condition.",
+    "rows": [
+     17
+    ],
+    "story_step": "How care changes with severity"
+   },
+   {
+    "id": "ckd-advanced-treatment",
+    "kind": "recall",
+    "front": "Which treatments for the loss of kidney function may be needed in advanced chronic kidney disease?",
+    "back": "Dialysis or kidney transplant.",
+    "rows": [
+     17
+    ],
+    "story_step": "How care changes with severity"
+   },
+   {
+    "id": "ckd-treatment-effect",
+    "kind": "trap",
+    "front": "What can treatment achieve in chronic kidney disease?",
+    "back": "It can relieve symptoms and prevent worsening.",
+    "rows": [
+     17
+    ],
+    "story_step": "How care changes with severity"
+   }
+  ]
+ },
+ "COPD": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "copd-bronchitis-emphysema",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How the airways and lungs change",
+    "stem": "In one person with COPD, mucus production narrows the airways. In another, the walls of the tiny air sacs are destroyed.",
+    "task": "Which pair of changes does this describe?",
+    "options": [
+     {
+      "t": "Emphysema in the first person and bronchitis in the second",
+      "role": "do not",
+      "rows": [
+       2,
+       4,
+       5
+      ],
+      "why": "Bronchitis involves mucus production that narrows the airways. Emphysema involves destruction of the alveoli."
+     },
+     {
+      "t": "The changes in both people are forms of emphysema",
+      "role": "do not",
+      "rows": [
+       2,
+       4,
+       5
+      ],
+      "why": "The air sac destruction describes emphysema. The mucus-related airway narrowing describes bronchitis."
+     },
+     {
+      "t": "Bronchitis in the first person and emphysema in the second",
+      "role": "key",
+      "rows": [
+       2,
+       4,
+       5
+      ]
+     }
+    ],
+    "idea": "Bronchitis can narrow the airways by increasing mucus production. Emphysema damages the air sacs and reduces lung function."
+   },
+   {
+    "id": "copd-hyperinflation-diaphragm",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Why breathing takes more effort",
+    "stem": "A patient with COPD has dynamic hyperinflation and increasing difficulty breathing in.",
+    "task": "Which effect of hyperinflation on the diaphragm can contribute?",
+    "options": [
+     {
+      "t": "It puts the diaphragm at a mechanical disadvantage",
+      "role": "key",
+      "rows": [
+       6,
+       7
+      ]
+     },
+     {
+      "t": "It leaves the diaphragm's function unchanged",
+      "role": "do not",
+      "rows": [
+       7
+      ],
+      "why": "Diaphragm dysfunction results from the mechanical disadvantage created by dynamic hyperinflation."
+     },
+     {
+      "t": "It improves the mechanical advantage of the diaphragm",
+      "role": "do not",
+      "rows": [
+       7
+      ],
+      "why": "Dynamic hyperinflation puts the diaphragm at a mechanical disadvantage and can lead to dysfunction."
+     }
+    ],
+    "idea": "Dynamic hyperinflation makes inspiration harder and puts the diaphragm at a mechanical disadvantage."
+   },
+   {
+    "id": "copd-biomass-exposure",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How COPD is assessed",
+    "stem": "A clinician sees a person with COPD in a developing country. The person has no smoking history but has been exposed to biomass.",
+    "task": "How should that exposure be interpreted?",
+    "options": [
+     {
+      "t": "It can raise the risk in someone who does not smoke",
+      "role": "key",
+      "rows": [
+       20
+      ]
+     },
+     {
+      "t": "It can be a COPD risk factor only in people who smoke",
+      "role": "do not",
+      "rows": [
+       8,
+       20
+      ],
+      "why": "Smoking can increase COPD risk, but biomass exposure can be a risk factor unrelated to smoking in developing countries."
+     },
+     {
+      "t": "It has no role as a COPD risk factor in this setting",
+      "role": "do not",
+      "rows": [
+       20
+      ],
+      "why": "Biomass exposure can be a risk factor for COPD in developing countries."
+     }
+    ],
+    "idea": "Biomass exposure can be a risk factor for COPD unrelated to smoking in developing countries."
+   },
+   {
+    "id": "copd-symptom-course",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How symptoms and flare-ups show",
+    "stem": "A person with persistent phlegmy cough and breathlessness on hills is being assessed for COPD.",
+    "task": "Which usual course would fit this condition?",
+    "options": [
+     {
+      "t": "Symptoms begin gradually but then usually resolve",
+      "role": "do not",
+      "rows": [
+       10
+      ],
+      "why": "Symptoms usually worsen over time. In advanced COPD, breathlessness can become constant."
+     },
+     {
+      "t": "Symptoms begin abruptly and then improve over time",
+      "role": "do not",
+      "rows": [
+       10
+      ],
+      "why": "COPD symptoms usually develop gradually and get worse over time."
+     },
+     {
+      "t": "Symptoms develop gradually and worsen over time",
+      "role": "key",
+      "rows": [
+       9,
+       10
+      ]
+     }
+    ],
+    "idea": "COPD can cause breathlessness with activities that used to be easy and a persistent phlegmy cough. Symptoms usually start gradually and worsen."
+   },
+   {
+    "id": "copd-infection-flare",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How symptoms and flare-ups show",
+    "stem": "A man with COPD develops a chest infection. During the infection his breathing symptoms become worse than usual.",
+    "task": "How does this change fit COPD?",
+    "options": [
+     {
+      "t": "The infection can trigger a flare-up",
+      "role": "key",
+      "rows": [
+       11
+      ]
+     },
+     {
+      "t": "A chest infection excludes a COPD flare-up as the explanation",
+      "role": "do not",
+      "rows": [
+       9,
+       11
+      ],
+      "why": "Chest infections can occur in COPD and can trigger flare-ups."
+     },
+     {
+      "t": "This must be the gradual progression that happens over time",
+      "role": "do not",
+      "rows": [
+       10,
+       11
+      ],
+      "why": "COPD symptoms usually worsen gradually over time. A chest infection can trigger a period of worsening symptoms."
+     }
+    ],
+    "idea": "A COPD flare-up is a period when symptoms may worsen. Chest infection is one possible trigger."
+   },
+   {
+    "id": "copd-more-breathless-help",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "What treatment and urgent help can involve",
+    "stem": "A woman with COPD becomes more short of breath than usual and asks what to do.",
+    "task": "Which action is advised?",
+    "options": [
+     {
+      "t": "Use a chest-infection rescue pack without seeking help",
+      "role": "elsewhere",
+      "rows": [
+       16,
+       19
+      ],
+      "why": "A rescue pack may be provided for a chest infection. Worsened breathlessness is a reason to seek urgent help."
+     },
+     {
+      "t": "Ask for an urgent GP appointment or get help from NHS 111",
+      "role": "key",
+      "rows": [
+       19
+      ]
+     },
+     {
+      "t": "Wait to discuss it at the next routine GP appointment",
+      "role": "do not",
+      "rows": [
+       19
+      ],
+      "why": "Being more short of breath than usual with COPD is a reason for an urgent GP appointment or NHS 111 help."
+     }
+    ],
+    "idea": "A person with COPD who is more short of breath than usual should ask for an urgent GP appointment or get help from NHS 111."
+   }
+  ],
+  "cards": [
+   {
+    "id": "copd-bronchitis-site",
+    "kind": "recall",
+    "front": "What part of the respiratory system is inflamed in chronic bronchitis associated with COPD?",
+    "back": "The main breathing tubes.",
+    "rows": [
+     2
+    ],
+    "story_step": "How the airways and lungs change"
+   },
+   {
+    "id": "copd-emphysema-site",
+    "kind": "recall",
+    "front": "What lung structures are damaged in emphysema?",
+    "back": "The tiny air sacs in the lungs.",
+    "rows": [
+     2
+    ],
+    "story_step": "How the airways and lungs change"
+   },
+   {
+    "id": "copd-airflow-reversibility",
+    "kind": "trap",
+    "front": "How reversible is the airflow limitation that characterises COPD?",
+    "back": "It is not fully reversible.",
+    "rows": [
+     3
+    ],
+    "story_step": "How the airways and lungs change"
+   },
+   {
+    "id": "copd-mucus-airflow",
+    "kind": "why",
+    "front": "How does increased mucus production in COPD-related bronchitis affect the airways and airflow?",
+    "back": "It narrows the airways and reduces airflow.",
+    "rows": [
+     4
+    ],
+    "story_step": "How the airways and lungs change"
+   },
+   {
+    "id": "copd-alveolar-wall-gas-exchange",
+    "kind": "why",
+    "front": "How does destruction of alveolar walls in emphysema affect gas exchange?",
+    "back": "It reduces gas exchange.",
+    "rows": [
+     5
+    ],
+    "story_step": "How the airways and lungs change"
+   },
+   {
+    "id": "copd-emphysema-elasticity",
+    "kind": "recall",
+    "front": "What happens to elastic recoil when alveolar walls are destroyed in emphysema?",
+    "back": "Elastic recoil is lost.",
+    "rows": [
+     5
+    ],
+    "story_step": "Why breathing takes more effort"
+   },
+   {
+    "id": "copd-diaphragm",
+    "kind": "why",
+    "front": "How does dynamic hyperinflation contribute to diaphragm dysfunction in COPD?",
+    "back": "It puts the diaphragm at a mechanical disadvantage.",
+    "rows": [
+     7
+    ],
+    "story_step": "Why breathing takes more effort"
+   },
+   {
+    "id": "copd-cough",
+    "kind": "recall",
+    "front": "What kind of cough can be a symptom of COPD?",
+    "back": "A persistent cough with mucus or phlegm.",
+    "rows": [
+     9
+    ],
+    "story_step": "How symptoms and flare-ups show"
+   },
+   {
+    "id": "copd-symptom-time-course",
+    "kind": "recall",
+    "front": "What is the usual time course for the onset and progression of COPD symptoms?",
+    "back": "They usually start gradually and get worse over time.",
+    "rows": [
+     10
+    ],
+    "story_step": "How symptoms and flare-ups show"
+   },
+   {
+    "id": "copd-advanced-breathlessness",
+    "kind": "trap",
+    "front": "How persistent can breathlessness become in advanced COPD?",
+    "back": "A person may be short of breath all the time.",
+    "rows": [
+     10
+    ],
+    "story_step": "How symptoms and flare-ups show"
+   },
+   {
+    "id": "copd-strong-smell-trigger",
+    "kind": "recall",
+    "front": "What feature of some cleaning products, hairspray or perfume can trigger a COPD flare-up?",
+    "back": "A strong smell.",
+    "rows": [
+     11
+    ],
+    "story_step": "How symptoms and flare-ups show"
+   },
+   {
+    "id": "copd-childhood-risk",
+    "kind": "trap",
+    "front": "Which childhood lung condition is an example of a factor that can make COPD more likely later?",
+    "back": "Asthma.",
+    "rows": [
+     8
+    ],
+    "story_step": "How COPD is assessed"
+   },
+   {
+    "id": "copd-biomass-risk",
+    "kind": "recall",
+    "front": "In developing countries, what exposure unrelated to smoking can be a risk factor for COPD?",
+    "back": "Biomass exposure.",
+    "rows": [
+     20
+    ],
+    "story_step": "How COPD is assessed"
+   },
+   {
+    "id": "copd-history",
+    "kind": "recall",
+    "front": "Besides smoking, what part of a person's history will a GP ask about when they suspect COPD?",
+    "back": "What sort of job the person does.",
+    "rows": [
+     12
+    ],
+    "story_step": "How COPD is assessed"
+   },
+   {
+    "id": "copd-other-tests",
+    "kind": "recall",
+    "front": "Alongside spirometry, which tests may be used to assess someone for COPD?",
+    "back": "A chest X-ray and blood tests.",
+    "rows": [
+     13
+    ],
+    "story_step": "How COPD is assessed"
+   },
+   {
+    "id": "copd-bronchodilators",
+    "kind": "why",
+    "front": "What do bronchodilators in inhalers for COPD symptoms do to the airways?",
+    "back": "They help widen the airways.",
+    "rows": [
+     15
+    ],
+    "story_step": "What treatment and urgent help can involve"
+   },
+   {
+    "id": "copd-rescue-pack",
+    "kind": "recall",
+    "front": "In COPD, when is a rescue pack of antibiotics and steroids kept at home meant to be used?",
+    "back": "If they have a chest infection.",
+    "rows": [
+     16
+    ],
+    "story_step": "What treatment and urgent help can involve"
+   }
+  ]
+ },
+ "Deep vein thrombosis": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "deep-vein-thrombosis-01",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "How a clot can form",
+    "stem": "A clinician considers how slowed venous flow can contribute to a clot.",
+    "task": "Which part of Virchow’s triad does this illustrate?",
+    "options": [
+     {
+      "t": "Endothelial injury",
+      "role": "elsewhere",
+      "rows": [
+       4
+      ],
+      "why": "Injury to the vessel lining is a different component of the triad."
+     },
+     {
+      "t": "Hypercoagulability",
+      "role": "elsewhere",
+      "rows": [
+       4
+      ],
+      "why": "Hypercoagulability concerns clotting tendency. The change in the scenario is slowing of blood flow."
+     },
+     {
+      "t": "Blood flow stasis",
+      "role": "key",
+      "rows": [
+       4
+      ]
+     }
+    ],
+    "idea": "Blood flow stasis is one of the three components of Virchow’s triad."
+   },
+   {
+    "id": "deep-vein-thrombosis-02",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How a clot can form",
+    "stem": "A patient who has previously had DVT asks which contraceptive pill is among the listed risk factors.",
+    "task": "Which exposure is identified?",
+    "options": [
+     {
+      "t": "Hormone replacement therapy",
+      "role": "elsewhere",
+      "rows": [
+       12
+      ],
+      "why": "HRT is listed as a risk factor, but it is not the contraceptive pill named."
+     },
+     {
+      "t": "An oestrogen vaginal ring",
+      "role": "elsewhere",
+      "rows": [
+       12
+      ],
+      "why": "The vaginal ring is also listed, but it is a different contraceptive method."
+     },
+     {
+      "t": "The combined contraceptive pill",
+      "role": "key",
+      "rows": [
+       12
+      ]
+     }
+    ],
+    "idea": "The combined contraceptive pill is one of the listed oestrogen-containing risk factors."
+   },
+   {
+    "id": "deep-vein-thrombosis-03",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How it can show",
+    "stem": "A clinician asks a patient with suspected leg DVT about throbbing pain.",
+    "task": "Which distribution is typical?",
+    "options": [
+     {
+      "t": "Both calves or thighs equally",
+      "role": "do not",
+      "rows": [
+       5
+      ],
+      "why": "Pain rarely affects both legs."
+     },
+     {
+      "t": "One arm with a local clot",
+      "role": "elsewhere",
+      "rows": [
+       7
+      ],
+      "why": "An arm clot sometimes causes local symptoms. The question concerns leg DVT."
+     },
+     {
+      "t": "One calf or thigh",
+      "role": "key",
+      "rows": [
+       5
+      ]
+     }
+    ],
+    "idea": "The pain usually affects one leg and is usually felt in the calf or thigh."
+   },
+   {
+    "id": "deep-vein-thrombosis-04",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How it can show",
+    "stem": "A person with brown skin has new painful leg swelling and a clinician suspects DVT.",
+    "task": "Which additional finding can be harder to see?",
+    "options": [
+     {
+      "t": "A change in skin colour",
+      "role": "key",
+      "rows": [
+       6
+      ]
+     },
+     {
+      "t": "Swelling of superficial veins",
+      "role": "elsewhere",
+      "rows": [
+       6
+      ],
+      "why": "Swollen veins can occur, but the statement identifies colour changes as harder to see."
+     },
+     {
+      "t": "Swelling of the affected leg",
+      "role": "elsewhere",
+      "rows": [
+       5,
+       6
+      ],
+      "why": "Swelling can occur, but the reduced visibility described in the statement concerns skin colour changes."
+     }
+    ],
+    "idea": "Red, blue or darkened skin around the painful area can be harder to see on brown or black skin."
+   },
+   {
+    "id": "deep-vein-thrombosis-05",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How it can show",
+    "stem": "A patient with a confirmed DVT has erythema over the affected area.",
+    "task": "Which condition can DVT occasionally resemble because of the erythema?",
+    "options": [
+     {
+      "t": "Post-thrombotic syndrome",
+      "role": "elsewhere",
+      "rows": [
+       22
+      ],
+      "why": "Ongoing leg swelling and pain after DVT can signal risk of post-thrombotic syndrome. Erythema is described as a reason DVT may mimic cellulitis."
+     },
+     {
+      "t": "Cellulitis",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     },
+     {
+      "t": "Pulmonary embolism",
+      "role": "elsewhere",
+      "rows": [
+       13
+      ],
+      "why": "Pulmonary embolism can follow a clot travelling to the lungs. Cellulitis is the mimic described for erythema."
+     }
+    ],
+    "idea": "DVT can occasionally mimic cellulitis by causing erythema."
+   },
+   {
+    "id": "deep-vein-thrombosis-06",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "When to get help",
+    "stem": "A person with a painful swollen calf suspects DVT. They have neither chest pain nor shortness of breath.",
+    "task": "What help does the advice recommend?",
+    "options": [
+     {
+      "t": "An urgent GP appointment or NHS 111",
+      "role": "key",
+      "rows": [
+       16
+      ]
+     },
+     {
+      "t": "Call 999 or go to A&E immediately",
+      "role": "elsewhere",
+      "rows": [
+       17
+      ],
+      "why": "The emergency advice quoted applies when DVT symptoms are accompanied by chest pain or shortness of breath."
+     },
+     {
+      "t": "Wait for a routine GP appointment",
+      "role": "do not",
+      "rows": [
+       16
+      ],
+      "why": "The advice is to seek an urgent GP appointment or NHS 111."
+     }
+    ],
+    "idea": "Suspected DVT needs an urgent GP appointment or help from NHS 111."
+   },
+   {
+    "id": "deep-vein-thrombosis-09",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What can follow a DVT",
+    "stem": "An ultrasound report localises a DVT and the clinician considers its potential to embolise.",
+    "task": "Which isolated site is associated with greater risk?",
+    "options": [
+     {
+      "t": "The posterior tibial vein",
+      "role": "elsewhere",
+      "rows": [
+       3
+      ],
+      "why": "It is one of the distal calf veins."
+     },
+     {
+      "t": "The popliteal vein",
+      "role": "key",
+      "rows": [
+       3
+      ]
+     },
+     {
+      "t": "The anterior tibial vein",
+      "role": "elsewhere",
+      "rows": [
+       3
+      ],
+      "why": "It is one of the distal calf veins."
+     }
+    ],
+    "idea": "Proximal DVT is far more likely to embolise than DVT confined to the distal calf veins."
+   },
+   {
+    "id": "deep-vein-thrombosis-10",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What can follow a DVT",
+    "stem": "A patient continues to have leg swelling and pain despite anticoagulation for DVT.",
+    "task": "Which later problem are they at risk of?",
+    "options": [
+     {
+      "t": "A presentation mimicking cellulitis",
+      "role": "elsewhere",
+      "rows": [
+       9
+      ],
+      "why": "DVT can mimic cellulitis through erythema. Persistent pain and swelling despite anticoagulation is linked to risk of post-thrombotic syndrome."
+     },
+     {
+      "t": "Post-thrombotic syndrome",
+      "role": "key",
+      "rows": [
+       22
+      ]
+     },
+     {
+      "t": "A pulmonary embolism explaining the persistent swelling",
+      "role": "elsewhere",
+      "rows": [
+       13
+      ],
+      "why": "Pulmonary embolism is clot travel to the lungs. The agreed statement on persistent symptoms identifies risk of post-thrombotic syndrome."
+     }
+    ],
+    "idea": "People with persistent leg pain and swelling despite anticoagulation are at risk of post-thrombotic syndrome."
+   }
+  ],
+  "cards": [
+   {
+    "id": "deep-vein-thrombosis-01",
+    "kind": "recall",
+    "front": "What does deep vein thrombosis (DVT) mean?",
+    "back": "A blood clot in a vein, usually in the leg.",
+    "rows": [
+     2
+    ],
+    "story_step": "How a clot can form"
+   },
+   {
+    "id": "deep-vein-thrombosis-02",
+    "kind": "recall",
+    "front": "In Virchow's triad for venous thromboembolism, what is the blood flow element?",
+    "back": "Blood flow stasis.",
+    "rows": [
+     4
+    ],
+    "story_step": "How a clot can form"
+   },
+   {
+    "id": "deep-vein-thrombosis-03",
+    "kind": "recall",
+    "front": "Which change in clotting tendency is part of Virchow’s triad?",
+    "back": "Hypercoagulability.",
+    "rows": [
+     4
+    ],
+    "story_step": "How a clot can form"
+   },
+   {
+    "id": "deep-vein-thrombosis-04",
+    "kind": "recall",
+    "front": "What vessel lining change is part of Virchow’s triad?",
+    "back": "Endothelial dysfunction and injury.",
+    "rows": [
+     4
+    ],
+    "story_step": "How a clot can form"
+   },
+   {
+    "id": "deep-vein-thrombosis-05",
+    "kind": "recall",
+    "front": "How does a previous DVT affect the likelihood of a further DVT?",
+    "back": "DVT is more likely.",
+    "rows": [
+     12
+    ],
+    "story_step": "How a clot can form"
+   },
+   {
+    "id": "deep-vein-thrombosis-07",
+    "kind": "recall",
+    "front": "Where is throbbing pain usually felt in leg DVT?",
+    "back": "In the calf or thigh.",
+    "rows": [
+     5
+    ],
+    "story_step": "How it can show"
+   },
+   {
+    "id": "deep-vein-thrombosis-08",
+    "kind": "recall",
+    "front": "How many legs are usually affected by swelling in leg DVT?",
+    "back": "One leg.",
+    "rows": [
+     5
+    ],
+    "story_step": "How it can show"
+   },
+   {
+    "id": "deep-vein-thrombosis-10",
+    "kind": "trap",
+    "front": "On which skin tones can the colour change of a leg DVT be harder to see?",
+    "back": "Brown or black skin.",
+    "rows": [
+     6
+    ],
+    "story_step": "How it can show"
+   },
+   {
+    "id": "deep-vein-thrombosis-11",
+    "kind": "trap",
+    "front": "Where can DVT-like pain, swelling and skin changes occur if a clot is outside the leg?",
+    "back": "The arm if the clot is there.",
+    "rows": [
+     7
+    ],
+    "story_step": "How it can show"
+   },
+   {
+    "id": "deep-vein-thrombosis-12",
+    "kind": "recall",
+    "front": "What can sometimes be the only symptom of rare pelvic vein thrombosis?",
+    "back": "Pain in the lower abdomen.",
+    "rows": [
+     8
+    ],
+    "story_step": "How it can show"
+   },
+   {
+    "id": "deep-vein-thrombosis-13",
+    "kind": "why",
+    "front": "What feature of DVT can make it resemble cellulitis?",
+    "back": "Erythema.",
+    "rows": [
+     9
+    ],
+    "story_step": "How it can show"
+   },
+   {
+    "id": "deep-vein-thrombosis-14",
+    "kind": "recall",
+    "front": "What help is recommended for someone who suspects DVT?",
+    "back": "An urgent GP appointment or help from NHS 111.",
+    "rows": [
+     16
+    ],
+    "story_step": "When to get help"
+   },
+   {
+    "id": "deep-vein-thrombosis-15",
+    "kind": "recall",
+    "front": "What help is recommended if DVT symptoms accompany chest pain?",
+    "back": "Call 999 or go to A&E.",
+    "rows": [
+     17
+    ],
+    "story_step": "When to get help"
+   },
+   {
+    "id": "deep-vein-thrombosis-21",
+    "kind": "recall",
+    "front": "Which form of DVT is far more likely to embolise than DVT confined to the calf veins?",
+    "back": "Proximal DVT.",
+    "rows": [
+     3
+    ],
+    "story_step": "What can follow a DVT"
+   },
+   {
+    "id": "deep-vein-thrombosis-22",
+    "kind": "recall",
+    "front": "Is a DVT in the popliteal vein a proximal or a distal DVT?",
+    "back": "Proximal.",
+    "rows": [
+     3
+    ],
+    "story_step": "What can follow a DVT"
+   },
+   {
+    "id": "deep-vein-thrombosis-23",
+    "kind": "why",
+    "front": "How can a DVT cause a pulmonary embolism?",
+    "back": "A blood clot can travel to the lungs.",
+    "rows": [
+     13
+    ],
+    "story_step": "What can follow a DVT"
+   },
+   {
+    "id": "deep-vein-thrombosis-24",
+    "kind": "recall",
+    "front": "What syndrome can follow persistent leg swelling and pain despite anticoagulation for DVT?",
+    "back": "Post-thrombotic syndrome.",
+    "rows": [
+     22
+    ],
+    "story_step": "What can follow a DVT"
+   }
+  ]
+ },
+ "Heart failure": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "hf-call-999",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "When to get help",
+    "stem": "A man with heart failure is at home. He is gasping for breath, cannot speak in sentences and his lips look blue-grey.",
+    "task": "What should happen now?",
+    "options": [
+     {
+      "t": "Drive himself to A&E straight away",
+      "role": "do not",
+      "rows": [
+       16
+      ],
+      "why": "The NHS emergency advice is to call 999 and not to drive yourself to A&E."
+     },
+     {
+      "t": "Ask for an urgent GP appointment or contact NHS 111",
+      "role": "elsewhere",
+      "rows": [
+       15
+      ],
+      "why": "NHS 111 or an urgent GP appointment is for breathlessness lying down or on everyday activity, pink frothy phlegm or sudden weight gain, not severe breathing difficulty with blue or grey lips."
+     },
+     {
+      "t": "Call 999 for an ambulance",
+      "role": "key",
+      "rows": [
+       16
+      ]
+     }
+    ],
+    "idea": "Severe breathing difficulty, blue, grey or pale lips or skin, or passing out are emergencies in heart failure: call 999, and do not drive yourself to A&E."
+   },
+   {
+    "id": "hf-urgent-111",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "When to get help",
+    "stem": "A woman with heart failure has become breathless when lying flat and her weight has gone up suddenly over a few days. She is talking normally and her lips are a normal colour.",
+    "task": "What does the NHS advise she do?",
+    "options": [
+     {
+      "t": "Ask for an urgent GP appointment or contact NHS 111",
+      "role": "key",
+      "rows": [
+       15
+      ]
+     },
+     {
+      "t": "Wait and raise it at a cardiac rehabilitation class",
+      "role": "elsewhere",
+      "rows": [
+       14
+      ],
+      "why": "Cardiac rehabilitation is offered to everyone with heart failure, but new breathlessness lying down and sudden weight gain need urgent advice."
+     },
+     {
+      "t": "Call 999 for an ambulance",
+      "role": "elsewhere",
+      "rows": [
+       16
+      ],
+      "why": "999 is for severe breathing difficulty (gasping, choking or being unable to speak), pale, blue or grey lips or skin, or passing out."
+     }
+    ],
+    "idea": "Breathlessness lying down or on everyday activity, frothy pink phlegm or sudden weight gain in heart failure need an urgent GP appointment or NHS 111."
+   },
+   {
+    "id": "hf-reduced-or-preserved",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What heart failure means",
+    "stem": "A man develops heart failure after an acute coronary syndrome. His heart failure is mainly due to systolic dysfunction.",
+    "task": "Which type of heart failure does this describe?",
+    "options": [
+     {
+      "t": "Heart failure with preserved ejection fraction",
+      "role": "elsewhere",
+      "rows": [
+       19
+      ],
+      "why": "Preserved ejection fraction heart failure is mainly diastolic dysfunction, often from comorbidities such as obesity or chronic kidney disease."
+     },
+     {
+      "t": "Heart failure with reduced ejection fraction",
+      "role": "key",
+      "rows": [
+       20
+      ]
+     },
+     {
+      "t": "A heart that has stopped pumping altogether",
+      "role": "do not",
+      "rows": [
+       2
+      ],
+      "why": "Heart failure means the heart cannot pump blood properly, not that it has stopped."
+     }
+    ],
+    "idea": "Reduced ejection fraction heart failure is mainly systolic dysfunction from direct cardiac damage such as an acute coronary syndrome, cardiomyopathy or valve disease."
+   },
+   {
+    "id": "hf-low-bnp-preserved",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Tests",
+    "stem": "An older woman has breathlessness and swollen ankles. Heart failure with preserved ejection fraction is suspected, but her BNP comes back below the usual diagnostic threshold.",
+    "task": "How should this BNP result be read?",
+    "options": [
+     {
+      "t": "It excludes heart failure, so stop looking for it",
+      "role": "do not",
+      "rows": [
+       24
+      ],
+      "why": "Up to one-third of outpatients with preserved ejection fraction heart failure have BNP below typical diagnostic thresholds."
+     },
+     {
+      "t": "It shows her ventricles are under volume overload",
+      "role": "do not",
+      "rows": [
+       22
+      ],
+      "why": "BNP is released in response to volume or pressure overload and rises in heart failure, so a low level does not show overload."
+     },
+     {
+      "t": "It does not rule out this kind of heart failure",
+      "role": "key",
+      "rows": [
+       24
+      ]
+     }
+    ],
+    "idea": "BNP rises with ventricular volume or pressure overload, but up to one-third of outpatients with preserved ejection fraction heart failure have BNP below typical thresholds."
+   },
+   {
+    "id": "hf-first-step-gp",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "Tests",
+    "stem": "A GP sees a man with breathlessness on everyday activity and ankle swelling, and suspects heart failure.",
+    "task": "What should the GP arrange?",
+    "options": [
+     {
+      "t": "Heart and lung tests, and a cardiologist referral",
+      "role": "key",
+      "rows": [
+       7,
+       8
+      ]
+     },
+     {
+      "t": "A pacemaker or defibrillator fitted straight away",
+      "role": "elsewhere",
+      "rows": [
+       12
+      ],
+      "why": "A pacemaker or defibrillator may be fitted later to control heart rate or correct an irregular beat, not as the first step."
+     },
+     {
+      "t": "A referral for heart transplant assessment",
+      "role": "elsewhere",
+      "rows": [
+       13
+      ],
+      "why": "A transplant may be offered in severe heart failure when treatments are not helping."
+     }
+    ],
+    "idea": "When heart failure is suspected, the doctor arranges tests of how well the heart and lungs work, such as bloods, ECG, echocardiogram and spirometry, and refers to a cardiologist."
+   },
+   {
+    "id": "hf-what-to-tell-patient",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Treatment",
+    "stem": "A man newly diagnosed with heart failure asks whether it means his heart is about to stop, and whether it can be cured.",
+    "task": "Which answer is most accurate?",
+    "options": [
+     {
+      "t": "His heart is not pumping properly; there is no cure, but treatment can keep it stable for years",
+      "role": "key",
+      "rows": [
+       2,
+       17
+      ]
+     },
+     {
+      "t": "Heart failure is cured in most people if treatment starts early, so long-term follow-up is rarely needed",
+      "role": "do not",
+      "rows": [
+       10
+      ],
+      "why": "Heart failure currently has no cure; treatment eases symptoms and helps prevent it getting worse."
+     },
+     {
+      "t": "His heart has stopped working properly and is likely to stop soon, so treatment is mainly for comfort",
+      "role": "do not",
+      "rows": [
+       2
+      ],
+      "why": "Heart failure means the heart cannot pump properly, not that it has stopped or is about to stop."
+     }
+    ],
+    "idea": "Heart failure means the heart cannot pump blood properly, not that it has stopped. There is no cure, but treatment and lifestyle changes can keep it stable for many years."
+   },
+   {
+    "id": "hf-offer-to-everyone",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "Living with it",
+    "stem": "A woman has just been diagnosed with heart failure. She is stable on medicines and asks what support she should expect.",
+    "task": "What should everyone diagnosed with heart failure be offered?",
+    "options": [
+     {
+      "t": "A left ventricular assist device",
+      "role": "elsewhere",
+      "rows": [
+       13
+      ],
+      "why": "A left ventricular assist device may be offered in severe heart failure."
+     },
+     {
+      "t": "Cardiac rehabilitation",
+      "role": "key",
+      "rows": [
+       14
+      ]
+     },
+     {
+      "t": "Surgery to replace a heart valve",
+      "role": "elsewhere",
+      "rows": [
+       12
+      ],
+      "why": "Valve surgery may be needed only when valves are damaged."
+     }
+    ],
+    "idea": "Everyone diagnosed with heart failure should be offered cardiac rehabilitation: exercise assessment and advice, lifestyle support and support groups."
+   },
+   {
+    "id": "hf-kidneys-two-way",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Why it happens",
+    "stem": "A man with heart failure also has chronic kidney disease, and each seems to make the other worse.",
+    "task": "Which explanation fits best?",
+    "options": [
+     {
+      "t": "Raised BNP injures the kidneys, and kidney disease lowers BNP release",
+      "role": "do not",
+      "rows": [
+       22
+      ],
+      "why": "BNP rises in heart failure as a mechanism to restore normal haemodynamics; it is not the stated link with the kidneys."
+     },
+     {
+      "t": "The two only coincide through shared risk factors, with no direct link",
+      "role": "do not",
+      "rows": [
+       25
+      ],
+      "why": "Heart failure can cause kidney disease through venous congestion and hypoperfusion, and kidney dysfunction can worsen heart failure through sodium and fluid retention."
+     },
+     {
+      "t": "Congestion and low output starve the kidneys; failing kidneys retain salt and fluid",
+      "role": "key",
+      "rows": [
+       25
+      ]
+     }
+    ],
+    "idea": "Heart failure can harm the kidneys through raised venous pressure and low output; kidney dysfunction worsens heart failure through sodium and fluid retention, inflammation, anaemia and neurohormones."
+   }
+  ],
+  "cards": [
+   {
+    "id": "hf-not-stopped",
+    "kind": "recall",
+    "front": "In plain words, what does heart failure mean?",
+    "back": "The heart cannot pump blood properly.",
+    "rows": [
+     2
+    ],
+    "story_step": "What heart failure means"
+   },
+   {
+    "id": "hf-ref-dysfunction",
+    "kind": "recall",
+    "front": "Heart failure with reduced ejection fraction: mainly which kind of dysfunction?",
+    "back": "Systolic dysfunction.",
+    "rows": [
+     20
+    ],
+    "story_step": "What heart failure means"
+   },
+   {
+    "id": "hf-pef-dysfunction",
+    "kind": "recall",
+    "front": "Heart failure with preserved ejection fraction: mainly which kind of dysfunction?",
+    "back": "Diastolic dysfunction.",
+    "rows": [
+     19
+    ],
+    "story_step": "What heart failure means"
+   },
+   {
+    "id": "hf-ref-neuro",
+    "kind": "why",
+    "front": "In reduced ejection fraction heart failure, what is not adequately opposed by natriuretic peptides?",
+    "back": "Sympathetic and renin–angiotensin–aldosterone activation.",
+    "rows": [
+     21
+    ],
+    "story_step": "What heart failure means"
+   },
+   {
+    "id": "hf-type-stage",
+    "kind": "recall",
+    "front": "On the NHS website, what does the stage of heart failure describe?",
+    "back": "How severe the symptoms are.",
+    "rows": [
+     9
+    ],
+    "story_step": "What heart failure means"
+   },
+   {
+    "id": "hf-type",
+    "kind": "recall",
+    "front": "In heart failure, what does the type describe?",
+    "back": "Why the heart pumps less well.",
+    "rows": [
+     9
+    ],
+    "story_step": "What heart failure means"
+   },
+   {
+    "id": "hf-iron",
+    "kind": "recall",
+    "front": "Which condition causing too much iron in the blood is a possible cause of heart failure?",
+    "back": "Haemochromatosis.",
+    "rows": [
+     5
+    ],
+    "story_step": "Why it happens"
+   },
+   {
+    "id": "hf-symptoms",
+    "kind": "recall",
+    "front": "When does coughing tend to come on in heart failure?",
+    "back": "At night.",
+    "rows": [
+     3
+    ],
+    "story_step": "How it shows"
+   },
+   {
+    "id": "hf-older-trap",
+    "kind": "trap",
+    "front": "In older adults, what can comorbidities do that makes heart failure harder to diagnose?",
+    "back": "Mimic the signs of heart failure.",
+    "rows": [
+     23
+    ],
+    "story_step": "How it shows"
+   },
+   {
+    "id": "hf-bnp-trigger",
+    "kind": "why",
+    "front": "What makes ventricular cardiomyocytes release BNP?",
+    "back": "Volume or pressure overload.",
+    "rows": [
+     22
+    ],
+    "story_step": "Tests"
+   },
+   {
+    "id": "hf-bnp-trap",
+    "kind": "trap",
+    "front": "What share of outpatients with preserved ejection fraction heart failure may have BNP below typical thresholds?",
+    "back": "Up to one-third.",
+    "rows": [
+     24
+    ],
+    "story_step": "Tests"
+   },
+   {
+    "id": "hf-furosemide",
+    "kind": "recall",
+    "front": "What does a diuretic such as furosemide do in heart failure?",
+    "back": "Increases urination and reduces fluid build-up.",
+    "rows": [
+     11
+    ],
+    "story_step": "Treatment"
+   },
+   {
+    "id": "hf-candesartan",
+    "kind": "why",
+    "front": "Why are candesartan or enalapril given in heart failure?",
+    "back": "They widen blood vessels so the heart does less work pumping.",
+    "rows": [
+     11
+    ],
+    "story_step": "Treatment"
+   },
+   {
+    "id": "hf-beta-blocker",
+    "kind": "why",
+    "front": "On the NHS website, beta blockers in heart failure slow the heart so that it needs less of what?",
+    "back": "Oxygen.",
+    "rows": [
+     11
+    ],
+    "story_step": "Treatment"
+   },
+   {
+    "id": "hf-devices",
+    "kind": "recall",
+    "front": "Which devices may be fitted in heart failure to control the rate or correct an irregular beat?",
+    "back": "A pacemaker or an implantable cardioverter defibrillator.",
+    "rows": [
+     12
+    ],
+    "story_step": "Treatment"
+   },
+   {
+    "id": "hf-severe",
+    "kind": "recall",
+    "front": "In severe heart failure, which device may be offered to help the heart pump properly?",
+    "back": "A left ventricular assist device.",
+    "rows": [
+     13
+    ],
+    "story_step": "Treatment"
+   },
+   {
+    "id": "hf-rehab",
+    "kind": "recall",
+    "front": "On the NHS website, who with heart failure should be offered cardiac rehabilitation?",
+    "back": "Everyone diagnosed with heart failure.",
+    "rows": [
+     14
+    ],
+    "story_step": "Living with it"
+   },
+   {
+    "id": "hf-palliative",
+    "kind": "recall",
+    "front": "What does palliative care focus on for anyone with a lifelong incurable illness such as heart failure?",
+    "back": "Quality of life.",
+    "rows": [
+     18
+    ],
+    "story_step": "Living with it"
+   },
+   {
+    "id": "hf-urgent",
+    "kind": "recall",
+    "front": "In heart failure, what kind of coughed-up phlegm needs an urgent GP appointment or NHS 111?",
+    "back": "Frothy pink phlegm.",
+    "rows": [
+     15
+    ],
+    "story_step": "When to get help"
+   },
+   {
+    "id": "hf-emergency",
+    "kind": "recall",
+    "front": "Someone with heart failure is gasping and cannot speak. Which number should be called?",
+    "back": "999.",
+    "rows": [
+     16
+    ],
+    "story_step": "When to get help"
+   },
+   {
+    "id": "hf-chagas",
+    "kind": "recall",
+    "front": "Which disease, endemic to all continental Latin American countries, can cause a cardiomyopathy with heart failure?",
+    "back": "Chagas disease.",
+    "rows": [
+     28
+    ],
+    "story_step": "Elsewhere in the world"
+   }
+  ]
+ },
+ "Hyperlipidaemia": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "lipids-total-cholesterol",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What the lipid result means",
+    "stem": "A patient reads the lipid results on her blood test.",
+    "task": "Which result gives the overall amount of cholesterol in the blood?",
+    "options": [
+     {
+      "t": "HDL cholesterol",
+      "role": "elsewhere",
+      "rows": [
+       4
+      ],
+      "why": "HDL cholesterol is one of the measurements on the test. Total cholesterol gives the overall amount."
+     },
+     {
+      "t": "Non-HDL",
+      "role": "elsewhere",
+      "rows": [
+       4
+      ],
+      "why": "Non-HDL cholesterol is the difference between total cholesterol and HDL cholesterol."
+     },
+     {
+      "t": "Total cholesterol",
+      "role": "key",
+      "rows": [
+       4
+      ]
+     }
+    ],
+    "idea": "Total cholesterol gives the overall amount in the blood. Non-HDL cholesterol is the difference between that total and HDL cholesterol."
+   },
+   {
+    "id": "lipids-foam-cell",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Why LDL exposure matters",
+    "stem": "LDL enters the artery lining and monocytes enter the space beneath it.",
+    "task": "Which process produces foam cells?",
+    "options": [
+     {
+      "t": "An atherosclerotic plaque ruptures",
+      "role": "elsewhere",
+      "rows": [
+       9,
+       10
+      ],
+      "why": "Plaque rupture can cause an ischaemic or thrombotic event. Foam cells form when macrophages take up modified LDL."
+     },
+     {
+      "t": "Macrophages take up modified LDL particles",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     },
+     {
+      "t": "LDL passes through dysfunctional endothelium",
+      "role": "elsewhere",
+      "rows": [
+       8,
+       9
+      ],
+      "why": "Passing through dysfunctional endothelium can cause inflammation. Foam cells form when macrophages take up modified LDL."
+     }
+    ],
+    "idea": "Macrophages that take up modified LDL become foam cells, named for their high cholesterol load."
+   },
+   {
+    "id": "lipids-primary-classification",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "Causes and clues",
+    "stem": "A patient has a lipid disorder caused by a defect in a single gene.",
+    "task": "How is this disorder classified?",
+    "options": [
+     {
+      "t": "Primary dyslipidaemia",
+      "role": "key",
+      "rows": [
+       19,
+       24
+      ]
+     },
+     {
+      "t": "Secondary dyslipidaemia related to thyroid disease",
+      "role": "elsewhere",
+      "rows": [
+       19,
+       24
+      ],
+      "why": "Thyroid disease can cause secondary dyslipidaemia. The cause identified here is a genetic defect."
+     },
+     {
+      "t": "Secondary dyslipidaemia related to diabetes",
+      "role": "elsewhere",
+      "rows": [
+       19,
+       24
+      ],
+      "why": "Diabetes can cause secondary dyslipidaemia. The cause identified here is a genetic defect."
+     }
+    ],
+    "idea": "A genetic defect causing dyslipidaemia makes it primary. Primary dyslipidaemia can result from one gene or several."
+   },
+   {
+    "id": "lipids-how-to-estimate-risk",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How to assess risk",
+    "stem": "A GP reviews a patient's lipid results. The patient also has high blood pressure.",
+    "task": "How does the GP estimate cardiovascular disease risk?",
+    "options": [
+     {
+      "t": "Use cholesterol levels alongside clinical risk factors",
+      "role": "key",
+      "rows": [
+       38
+      ]
+     },
+     {
+      "t": "Use the cholesterol results in isolation",
+      "role": "do not",
+      "rows": [
+       38
+      ],
+      "why": "The GP combines cholesterol levels with other factors, including blood pressure."
+     },
+     {
+      "t": "Use the blood pressure reading in isolation",
+      "role": "do not",
+      "rows": [
+       38
+      ],
+      "why": "Blood pressure contributes to the estimate alongside cholesterol levels and other factors."
+     }
+    ],
+    "idea": "Cholesterol levels contribute to the estimate alongside age, blood pressure and other health conditions."
+   },
+   {
+    "id": "lipids-dietary-fat",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "When treatment changes",
+    "stem": "A patient with high cholesterol asks about changing the types of fat she eats.",
+    "task": "Which change is advised to reduce cholesterol?",
+    "options": [
+     {
+      "t": "Cut out both saturated and unsaturated fat",
+      "role": "do not",
+      "rows": [
+       44
+      ],
+      "why": "Foods with unsaturated fat can still be eaten when reducing cholesterol."
+     },
+     {
+      "t": "Reduce unsaturated fat and keep foods with saturated fat",
+      "role": "do not",
+      "rows": [
+       44
+      ],
+      "why": "The advice is to cut down on fatty food, especially food with saturated fat. Foods with unsaturated fat can still be eaten."
+     },
+     {
+      "t": "Reduce saturated fat and keep foods with unsaturated fat",
+      "role": "key",
+      "rows": [
+       44
+      ]
+     }
+    ],
+    "idea": "The advice is to cut down on fatty food, especially food with saturated fat. Foods with unsaturated fat can still be eaten."
+   },
+   {
+    "id": "lipids-established-cvd",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "When treatment changes",
+    "stem": "A patient with established cardiovascular disease asks about starting a medicine to lower cholesterol and reduce the risk of a heart attack or stroke.",
+    "task": "Which medicine may be offered as her initial treatment?",
+    "options": [
+     {
+      "t": "Atorvastatin",
+      "role": "key",
+      "rows": [
+       54,
+       55
+      ]
+     },
+     {
+      "t": "Ezetimibe",
+      "role": "elsewhere",
+      "rows": [
+       54,
+       55,
+       66,
+       76
+      ],
+      "why": "Ezetimibe can be used if statins do not work or cannot be taken, or added to a statin as second-line treatment."
+     },
+     {
+      "t": "Evolocumab",
+      "role": "elsewhere",
+      "rows": [
+       54,
+       55,
+       66,
+       71,
+       76
+      ],
+      "why": "Evolocumab is a PCSK9 inhibitor. These follow statin plus ezetimibe if that combination is insufficient or major cardiovascular event risk is high."
+     }
+    ],
+    "idea": "A statin may be offered to someone who already has cardiovascular disease to reduce the risk of a heart attack or stroke."
+   },
+   {
+    "id": "lipids-muscle-pain-review",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "Using statins safely",
+    "stem": "A woman taking a statin develops muscle pain and thinks it may be a side effect.",
+    "task": "What should she do?",
+    "options": [
+     {
+      "t": "Stop taking the statin before seeking advice",
+      "role": "do not",
+      "rows": [
+       59,
+       85
+      ],
+      "why": "Stopping may affect cholesterol levels. The advice is to speak to a doctor or pharmacist first."
+     },
+     {
+      "t": "Speak to a doctor about the symptoms",
+      "role": "key",
+      "rows": [
+       58,
+       59
+      ]
+     },
+     {
+      "t": "Keep taking it without discussing the symptoms",
+      "role": "do not",
+      "rows": [
+       59
+      ],
+      "why": "Someone who suspects a side effect should talk to a doctor. The doctor can investigate and may change the dose or prescribe another statin."
+     }
+    ],
+    "idea": "Suspected side effects should prompt a discussion with a doctor, who can check the cause and may change the dose or the statin."
+   },
+   {
+    "id": "lipids-ezetimibe-absorption",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "How other medicines work",
+    "stem": "A patient starts ezetimibe for high cholesterol.",
+    "task": "Which mechanism lowers cholesterol with this medicine?",
+    "options": [
+     {
+      "t": "Blocking cholesterol absorption in the small intestine",
+      "role": "key",
+      "rows": [
+       67
+      ]
+     },
+     {
+      "t": "Blocking cholesterol synthesis through ATP citrate lyase",
+      "role": "elsewhere",
+      "rows": [
+       67,
+       70
+      ],
+      "why": "Bempedoic acid inhibits ATP citrate lyase, upstream of HMG-CoA reductase."
+     },
+     {
+      "t": "Blocking cholesterol synthesis through HMG-CoA reductase",
+      "role": "elsewhere",
+      "rows": [
+       50,
+       67
+      ],
+      "why": "Statins inhibit HMG-CoA reductase and block the body's cholesterol synthesis pathway."
+     }
+    ],
+    "idea": "Ezetimibe blocks the intestinal NPC1L1 transporter. Less cholesterol reaches the liver and clearance from the blood increases."
+   },
+   {
+    "id": "lipids-inclisiran-target",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How other medicines work",
+    "stem": "A patient starts an injectable lipid-lowering medicine that reduces PCSK9 production by cutting its messenger RNA.",
+    "task": "Which medicine has this mechanism?",
+    "options": [
+     {
+      "t": "Alirocumab injection",
+      "role": "elsewhere",
+      "rows": [
+       66,
+       71,
+       74
+      ],
+      "why": "Alirocumab is an antibody that blocks PCSK9 binding to liver LDL receptors."
+     },
+     {
+      "t": "Inclisiran injection",
+      "role": "key",
+      "rows": [
+       66,
+       74
+      ]
+     },
+     {
+      "t": "Evolocumab injection",
+      "role": "elsewhere",
+      "rows": [
+       66,
+       71,
+       74
+      ],
+      "why": "Evolocumab is an antibody that blocks PCSK9 binding to liver LDL receptors."
+     }
+    ],
+    "idea": "Inclisiran cuts PCSK9 messenger RNA. This reduces PCSK9 production, increases LDL receptors and lowers circulating LDL cholesterol."
+   }
+  ],
+  "cards": [
+   {
+    "id": "lipid-non-hdl",
+    "kind": "recall",
+    "front": "How is non-HDL cholesterol calculated from a cholesterol test?",
+    "back": "Subtract HDL cholesterol from total cholesterol.",
+    "rows": [
+     4
+    ],
+    "story_step": "What the lipid result means"
+   },
+   {
+    "id": "lipid-ldl-exposure",
+    "kind": "why",
+    "front": "Which aspects of LDL cholesterol exposure are causally linked to atherosclerotic cardiovascular risk?",
+    "back": "How high the LDL level is and how long the person is exposed to it.",
+    "rows": [
+     11
+    ],
+    "story_step": "Why LDL exposure matters"
+   },
+   {
+    "id": "lipid-foam-cells",
+    "kind": "why",
+    "front": "How do macrophages become foam cells after LDL enters the artery lining?",
+    "back": "They take up modified LDL particles and accumulate cholesterol.",
+    "rows": [
+     9
+    ],
+    "story_step": "Why LDL exposure matters"
+   },
+   {
+    "id": "lipid-plaque-rupture",
+    "kind": "recall",
+    "front": "What kinds of events can atherosclerotic plaque rupture cause?",
+    "back": "Ischaemic or thrombotic events.",
+    "rows": [
+     10
+    ],
+    "story_step": "Why LDL exposure matters"
+   },
+   {
+    "id": "lipid-common-type",
+    "kind": "recall",
+    "front": "Which class of dyslipidaemia occurs more often than familial forms?",
+    "back": "Secondary dyslipidaemia.",
+    "rows": [
+     19
+    ],
+    "story_step": "Causes and clues"
+   },
+   {
+    "id": "lipid-primary-genetics",
+    "kind": "recall",
+    "front": "What causes primary dyslipidaemias?",
+    "back": "A genetic defect, of a single gene (monogenic) or of several genes (polygenic).",
+    "rows": [
+     24
+    ],
+    "story_step": "Causes and clues"
+   },
+   {
+    "id": "lipid-physical-clues",
+    "kind": "recall",
+    "front": "Which physical findings can occur with very high cholesterol of the kind usually seen in familial hypercholesterolaemia?",
+    "back": "Xanthomas and corneal arcus.",
+    "rows": [
+     29
+    ],
+    "story_step": "Causes and clues"
+   },
+   {
+    "id": "lipid-asymptomatic-test",
+    "kind": "trap",
+    "front": "What is needed to find out whether someone without symptoms has high cholesterol?",
+    "back": "A blood test.",
+    "rows": [
+     27
+    ],
+    "story_step": "Causes and clues"
+   },
+   {
+    "id": "lipid-eating-before-test",
+    "kind": "trap",
+    "front": "How much difference does eating beforehand make to the levels measured by a cholesterol test?",
+    "back": "It makes little difference to the measured levels.",
+    "rows": [
+     34
+    ],
+    "story_step": "How to assess risk"
+   },
+   {
+    "id": "lipid-risk-estimate",
+    "kind": "recall",
+    "front": "Which blood levels does a GP use alongside age, blood pressure and health conditions to estimate cardiovascular risk?",
+    "back": "Cholesterol levels.",
+    "rows": [
+     38
+    ],
+    "story_step": "How to assess risk"
+   },
+   {
+    "id": "lipid-lifestyle-changes",
+    "kind": "recall",
+    "front": "Which changes to eating and activity can lower high cholesterol?",
+    "back": "Eating healthily and getting more exercise.",
+    "rows": [
+     43
+    ],
+    "story_step": "When treatment changes"
+   },
+   {
+    "id": "lipid-reduce-saturated-fat",
+    "kind": "recall",
+    "front": "Which type of fat should someone especially try to cut down on to reduce cholesterol?",
+    "back": "Saturated fat.",
+    "rows": [
+     44
+    ],
+    "story_step": "When treatment changes"
+   },
+   {
+    "id": "lipid-medicine-risk",
+    "kind": "recall",
+    "front": "Apart from an inadequate response to diet and lifestyle changes, what can make cholesterol-lowering medicine necessary?",
+    "back": "A high risk of heart attack or stroke.",
+    "rows": [
+     47
+    ],
+    "story_step": "When treatment changes"
+   },
+   {
+    "id": "lipid-statins-pregnancy",
+    "kind": "trap",
+    "front": "What is the advice about taking statins during pregnancy or while trying to become pregnant?",
+    "back": "Statins should not be taken in either situation.",
+    "rows": [
+     57
+    ],
+    "story_step": "Using statins safely"
+   },
+   {
+    "id": "lipid-ezetimibe",
+    "kind": "why",
+    "front": "How does ezetimibe reduce cholesterol absorption in the small intestine?",
+    "back": "It blocks the NPC1L1 sterol transporter.",
+    "rows": [
+     67
+    ],
+    "story_step": "How other medicines work"
+   },
+   {
+    "id": "lipid-bempedoic",
+    "kind": "why",
+    "front": "Which enzyme does bempedoic acid inhibit to reduce cholesterol synthesis?",
+    "back": "ATP citrate lyase.",
+    "rows": [
+     70
+    ],
+    "story_step": "How other medicines work"
+   },
+   {
+    "id": "lipid-inclisiran",
+    "kind": "why",
+    "front": "How does inclisiran reduce PCSK9 production?",
+    "back": "Its small interfering RNA cuts PCSK9 messenger RNA.",
+    "rows": [
+     74
+    ],
+    "story_step": "How other medicines work"
+   },
+   {
+    "id": "lipid-pcsk9-injection-reaction",
+    "kind": "recall",
+    "front": "What is the most common adverse effect of monoclonal antibody PCSK9 inhibitors?",
+    "back": "An injection site reaction.",
+    "rows": [
+     72
+    ],
+    "story_step": "How other medicines work"
+   }
+  ]
+ },
+ "Hypertension": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "hbp-confirm-raised-reading",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "When clinic and home disagree",
+    "stem": "An adult has a raised blood pressure at a first clinic visit, with no hypertensive crisis.",
+    "task": "What is the next step to establish the diagnosis?",
+    "options": [
+     {
+      "t": "Arrange ambulatory or home blood pressure monitoring",
+      "role": "key",
+      "rows": [
+       10,
+       11
+      ]
+     },
+     {
+      "t": "Start antihypertensive drug treatment",
+      "role": "elsewhere",
+      "rows": [
+       58
+      ],
+      "why": "The BIHS recommends starting drug treatment after hypertension is confirmed by sustained raised out-of-office readings despite diet and lifestyle advice."
+     },
+     {
+      "t": "Diagnose hypertension from this clinic pressure",
+      "role": "do not",
+      "rows": [
+       11
+      ],
+      "why": "A diagnosis should not be made on one occasion unless there is a hypertensive crisis."
+     }
+    ],
+    "idea": "Outside a hypertensive crisis, a single visit is insufficient for diagnosis. Confirm raised blood pressure by ambulatory or home monitoring."
+   },
+   {
+    "id": "hbp-masked-pattern",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "When clinic and home disagree",
+    "stem": "An adult has normal clinic blood pressure and raised readings on home monitoring.",
+    "task": "Which blood pressure pattern fits best?",
+    "options": [
+     {
+      "t": "Masked hypertension",
+      "role": "key",
+      "rows": [
+       14
+      ]
+     },
+     {
+      "t": "Resistant hypertension",
+      "role": "elsewhere",
+      "rows": [
+       74
+      ],
+      "why": "The BIHS definition of resistant hypertension requires uncontrolled clinic readings as well as confirmed raised out-of-office values and the specified treatment and exclusions."
+     },
+     {
+      "t": "White coat hypertension",
+      "role": "elsewhere",
+      "rows": [
+       13
+      ],
+      "why": "White coat hypertension has the reverse pattern: high clinic readings and normal home or ambulatory readings."
+     }
+    ],
+    "idea": "The direction of the discrepancy matters: raised blood pressure outside the clinic with normal clinic readings is masked hypertension."
+   },
+   {
+    "id": "hbp-treatment-threshold",
+    "kind": "threshold",
+    "answer_first": true,
+    "story_step": "Starting a drug, and the target",
+    "stem": "An adult follows diet and lifestyle advice and records sustained raised home blood pressure.",
+    "task": "What is the BIHS minimum sustained home blood pressure threshold for starting antihypertensive drugs, whatever the cardiovascular risk?",
+    "options": [
+     {
+      "t": "140/90 mmHg",
+      "role": "elsewhere",
+      "rows": [
+       2
+      ],
+      "why": "140/90 mmHg is the usual threshold for identifying high blood pressure in a reading taken by a healthcare professional, while the question asks about home readings."
+     },
+     {
+      "t": "Above 180/120 mmHg",
+      "role": "elsewhere",
+      "rows": [
+       83
+      ],
+      "why": "Above 180/120 mmHg calls for urgent assessment, a different decision from starting drug treatment for confirmed hypertension."
+     },
+     {
+      "t": "135/85 mmHg",
+      "role": "key",
+      "rows": [
+       58
+      ]
+     }
+    ],
+    "idea": "The BIHS uses a sustained out-of-office pressure of 135/85 mmHg or higher despite diet and lifestyle advice to confirm hypertension for this recommendation."
+   },
+   {
+    "id": "hbp-acute-organ-damage",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "Severe and emergency",
+    "stem": "An adult presents with raised blood pressure and acute pulmonary oedema.",
+    "task": "What is the appropriate referral or follow-up action?",
+    "options": [
+     {
+      "t": "Confirm hypertension with home or ambulatory monitoring before referral",
+      "role": "elsewhere",
+      "rows": [
+       80,
+       78
+      ],
+      "why": "Out-of-office confirmation is required before routine referral, while this presentation calls for emergency or same-day referral."
+     },
+     {
+      "t": "Arrange emergency or same-day referral",
+      "role": "key",
+      "rows": [
+       78,
+       85
+      ]
+     },
+     {
+      "t": "Arrange a routine hypertension specialist referral",
+      "role": "elsewhere",
+      "rows": [
+       78
+      ],
+      "why": "Routine referral is used for situations such as suspected secondary hypertension, resistant hypertension or complex polypharmacy, while life-threatening target-organ damage requires emergency or same-day referral."
+     }
+    ],
+    "idea": "Acute pulmonary oedema with raised blood pressure is a hypertensive emergency. Life-threatening target-organ damage changes the referral to emergency or same-day."
+   },
+   {
+    "id": "hbp-irregular-pulse",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "Measuring it properly",
+    "stem": "A man with atrial fibrillation comes for a blood pressure check. The surgery normally uses a semi-automatic monitor.",
+    "task": "How should his blood pressure be measured?",
+    "options": [
+     {
+      "t": "On whichever arm gives the lower reading",
+      "role": "do not",
+      "rows": [
+       5
+      ],
+      "why": "When the arms differ significantly, the arm with the higher readings is used."
+     },
+     {
+      "t": "Manually, by listening with a stethoscope",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     },
+     {
+      "t": "With the semi-automatic monitor, repeated until steady",
+      "role": "do not",
+      "rows": [
+       9
+      ],
+      "why": "Semi-automatic devices are unreliable in abnormal rhythms such as atrial fibrillation."
+     }
+    ],
+    "idea": "Semi-automatic monitors are unreliable with an irregular rhythm such as atrial fibrillation, so blood pressure is measured manually by auscultation.",
+    "writer": "claude"
+   },
+   {
+    "id": "hbp-which-arm",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "Measuring it properly",
+    "stem": "A woman's blood pressure differs markedly between her two arms at every check.",
+    "task": "Which arm should be used for her readings?",
+    "options": [
+     {
+      "t": "The arm with the higher readings",
+      "role": "key",
+      "rows": [
+       5
+      ]
+     },
+     {
+      "t": "Each arm in turn, recording the average",
+      "role": "do not",
+      "rows": [
+       5
+      ],
+      "why": "The higher arm is used, not an average of the two."
+     },
+     {
+      "t": "The arm with the lower readings",
+      "role": "do not",
+      "rows": [
+       5
+      ],
+      "why": "Where the arms differ significantly, the higher arm is used."
+     }
+    ],
+    "idea": "When there is a significant difference between the arms, the arm with the higher measurements is used.",
+    "writer": "claude"
+   },
+   {
+    "id": "hbp-white-coat-review",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "When clinic and home disagree",
+    "stem": "A man has white-coat hypertension: his clinic readings are high but his home readings are normal. He is now on treatment.",
+    "task": "How should his treatment be judged?",
+    "options": [
+     {
+      "t": "It needs no follow-up, as the pattern is harmless",
+      "role": "do not",
+      "rows": [
+       13
+      ],
+      "why": "White-coat hypertension predicts developing sustained hypertension and cardiovascular disease."
+     },
+     {
+      "t": "By clinic readings, as these are the higher ones",
+      "role": "do not",
+      "rows": [
+       16
+      ],
+      "why": "In white-coat hypertension, out-of-office measurements are always used to evaluate treatment."
+     },
+     {
+      "t": "By out-of-office blood pressure measurements",
+      "role": "key",
+      "rows": [
+       16
+      ]
+     }
+    ],
+    "idea": "In white-coat hypertension, treatment is judged on out-of-office readings, and the pattern itself predicts sustained hypertension and cardiovascular disease.",
+    "writer": "claude"
+   },
+   {
+    "id": "hbp-nsaid-resistant",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "When it won't come down",
+    "stem": "A woman with resistant hypertension takes an anti-inflammatory painkiller most days for an old knee injury that has since settled.",
+    "task": "What is the first change to make?",
+    "options": [
+     {
+      "t": "Refer her to a hypertension specialist straight away",
+      "role": "elsewhere",
+      "rows": [
+       77
+      ],
+      "why": "Referral is considered once pseudo-resistance has been excluded and drug and non-drug measures used."
+     },
+     {
+      "t": "Stop the NSAID if it is no longer needed",
+      "role": "key",
+      "rows": [
+       38
+      ]
+     },
+     {
+      "t": "Add a fourth-line blood pressure drug",
+      "role": "elsewhere",
+      "rows": [
+       66
+      ],
+      "why": "A fourth-line drug is added when blood pressure stays raised despite optimal triple therapy, after things that raise it are dealt with."
+     }
+    ],
+    "idea": "NSAIDs lower the efficacy of antihypertensive drugs, so in resistant hypertension they are withdrawn if no longer needed, or the minimum dose is used.",
+    "writer": "claude"
+   },
+   {
+    "id": "hbp-fundoscopy",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "What it damages, and looking for it",
+    "stem": "A man presents with a severely raised blood pressure. His doctor is considering malignant hypertension.",
+    "task": "Which examination should be done?",
+    "options": [
+     {
+      "t": "Fundoscopy, dilating the pupils if needed",
+      "role": "key",
+      "rows": [
+       49
+      ]
+     },
+     {
+      "t": "Intravenous treatment before any examination",
+      "role": "do not",
+      "rows": [
+       90
+      ],
+      "why": "Uncomplicated malignant hypertension is safest managed with oral therapy."
+     },
+     {
+      "t": "Home readings first, then a routine referral",
+      "role": "elsewhere",
+      "rows": [
+       80,
+       79
+      ],
+      "why": "Routine referral follows confirmed hypertension; malignant hypertension needs an emergency or same-day referral."
+     }
+    ],
+    "idea": "Retinal changes are key to diagnosing malignant hypertension, so fundoscopy is done in everyone presenting with severely raised blood pressure.",
+    "writer": "claude"
+   }
+  ],
+  "cards": [
+   {
+    "id": "hbp-clinic-threshold",
+    "kind": "trap",
+    "front": "From what blood pressure is a reading taken by a healthcare professional usually considered high?",
+    "back": "140/90 mmHg or higher.",
+    "rows": [
+     2
+    ],
+    "story_step": "What counts as high"
+   },
+   {
+    "id": "hbp-home-threshold",
+    "kind": "trap",
+    "front": "From what blood pressure is a home reading usually considered high?",
+    "back": "135/85 mmHg or higher.",
+    "rows": [
+     2
+    ],
+    "story_step": "What counts as high"
+   },
+   {
+    "id": "hbp-confirm",
+    "kind": "recall",
+    "front": "How should a diagnosis of hypertension be confirmed after a raised blood pressure reading?",
+    "back": "Use ambulatory or home blood pressure monitoring.",
+    "rows": [
+     10
+    ],
+    "story_step": "What counts as high"
+   },
+   {
+    "id": "hbp-higher-arm",
+    "kind": "recall",
+    "front": "Which arm should be used for blood pressure measurements if the readings differ significantly between arms?",
+    "back": "Use the arm with the higher measurements.",
+    "rows": [
+     5
+    ],
+    "story_step": "Measuring it properly"
+   },
+   {
+    "id": "hbp-abnormal-rhythm",
+    "kind": "trap",
+    "front": "How should blood pressure be measured in someone with an abnormal heart rhythm such as atrial fibrillation?",
+    "back": "Measure manually by auscultation because semi-automatic devices are unreliable in people with abnormal heart rhythms.",
+    "rows": [
+     9
+    ],
+    "story_step": "Measuring it properly"
+   },
+   {
+    "id": "hbp-white-coat",
+    "kind": "trap",
+    "front": "What blood pressure pattern defines white coat hypertension?",
+    "back": "High clinic or office pressure with normal ambulatory or home pressure.",
+    "rows": [
+     13
+    ],
+    "story_step": "When clinic and home disagree"
+   },
+   {
+    "id": "hbp-masked",
+    "kind": "trap",
+    "front": "What blood pressure pattern defines masked hypertension?",
+    "back": "Normal clinic or office pressure with raised ambulatory or home pressure.",
+    "rows": [
+     14
+    ],
+    "story_step": "When clinic and home disagree"
+   },
+   {
+    "id": "hbp-masked-targets",
+    "kind": "recall",
+    "front": "In masked hypertension, should treatment be guided by clinic targets or by out-of-office targets?",
+    "back": "Out-of-office blood pressure targets.",
+    "rows": [
+     15
+    ],
+    "story_step": "When clinic and home disagree"
+   },
+   {
+    "id": "hbp-primary-cause",
+    "kind": "trap",
+    "front": "What distinguishes primary hypertension in terms of a treatable underlying cause?",
+    "back": "Primary hypertension has no specific, identifiable underlying cause that can be treated.",
+    "rows": [
+     19
+    ],
+    "story_step": "Why it happens"
+   },
+   {
+    "id": "hbp-apnoea-mechanism",
+    "kind": "why",
+    "front": "How does obstructive sleep apnoea cause night-time blood pressure spikes and sustained daytime hypertension?",
+    "back": "Interrupted breathing activates sympathetic nerves.",
+    "rows": [
+     33
+    ],
+    "story_step": "Why it happens"
+   },
+   {
+    "id": "hbp-coarctation-imaging",
+    "kind": "recall",
+    "front": "What imaging is recommended for suspected aortic coarctation as a cause of hypertension?",
+    "back": "MR angiography or CT of the aorta.",
+    "rows": [
+     34
+    ],
+    "story_step": "Looking for a cause"
+   },
+   {
+    "id": "hbp-albuminuria-measure",
+    "kind": "recall",
+    "front": "What is recommended as a more robust measure of albuminuria than a urine dipstick when assessing possible hypertension-related organ damage?",
+    "back": "A formal urinary albumin:creatinine ratio.",
+    "rows": [
+     46
+    ],
+    "story_step": "What it damages, and looking for it"
+   },
+   {
+    "id": "hbp-retinal-exam",
+    "kind": "recall",
+    "front": "What eye examination should all patients presenting with severely raised blood pressure have to assess for malignant hypertension?",
+    "back": "Fundoscopy, with a slit lamp and pupil dilation if necessary.",
+    "rows": [
+     49
+    ],
+    "story_step": "What it damages, and looking for it"
+   },
+   {
+    "id": "hbp-lifestyle",
+    "kind": "recall",
+    "front": "Which people with hypertension should be offered advice on lifestyle changes?",
+    "back": "Lifestyle interventions should be recommended for all people with hypertension.",
+    "rows": [
+     54
+    ],
+    "story_step": "Lifestyle, for everyone"
+   },
+   {
+    "id": "hbp-cuff-over-clothing",
+    "kind": "trap",
+    "front": "How can putting a blood pressure cuff over clothing affect the diagnosis of resistant hypertension?",
+    "back": "It may overestimate blood pressure and lead to a false diagnosis of resistant hypertension.",
+    "rows": [
+     7
+    ],
+    "story_step": "When it won't come down"
+   },
+   {
+    "id": "hbp-resistant-refer",
+    "kind": "recall",
+    "front": "What referral should be considered when blood pressure stays above target despite drug and non-drug interventions after confirming resistant hypertension and excluding pseudo-resistance?",
+    "back": "Consider referral to a hypertension specialist.",
+    "rows": [
+     77
+    ],
+    "story_step": "When it won't come down"
+   },
+   {
+    "id": "hbp-urgent-threshold",
+    "kind": "recall",
+    "front": "Above what blood pressure does the British and Irish Hypertension Society call for urgent assessment?",
+    "back": "Above 180/120 mmHg.",
+    "rows": [
+     83
+    ],
+    "story_step": "Severe and emergency"
+   },
+   {
+    "id": "hbp-severe-reduction",
+    "kind": "trap",
+    "front": "How quickly should blood pressure be lowered in severe hypertension without life-threatening end-organ damage?",
+    "back": "Over days to weeks rather than hours.",
+    "rows": [
+     84
+    ],
+    "story_step": "Severe and emergency"
+   },
+   {
+    "id": "hbp-organ-damage-referral",
+    "kind": "recall",
+    "front": "How urgently should an adult with raised blood pressure and life-threatening target-organ damage be referred to secondary care?",
+    "back": "Emergency or same-day referral is recommended.",
+    "rows": [
+     78
+    ],
+    "story_step": "Severe and emergency"
+   },
+   {
+    "id": "hbp-young-onset-review",
+    "kind": "recall",
+    "front": "Who should review an adult whose hypertension was diagnosed before age 40?",
+    "back": "A hypertension specialist should review them to exclude secondary causes and optimise treatment.",
+    "rows": [
+     81
+    ],
+    "story_step": "Groups that change the plan"
+   }
+  ]
+ },
+ "Infective endocarditis": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "ie-bloodstream-entry",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "How the infection reaches the heart",
+    "stem": "A patient with endocarditis asks how an organism can reach the heart after dental treatment.",
+    "task": "Which route is described in endocarditis?",
+    "options": [
+     {
+      "t": "It spreads from mouth to heart without entering the bloodstream",
+      "role": "do not",
+      "rows": [
+       5
+      ],
+      "why": "Organisms can enter the blood through the mouth during a dental procedure and subsequently reach the heart."
+     },
+     {
+      "t": "It enters the bloodstream through the mouth and travels to the heart",
+      "role": "key",
+      "rows": [
+       5
+      ]
+     },
+     {
+      "t": "It begins in the heart and spreads to the mouth before entering blood",
+      "role": "do not",
+      "rows": [
+       5
+      ],
+      "why": "Entry can occur through the mouth. The organism then travels in the blood to the heart."
+     }
+    ],
+    "idea": "Endocarditis usually develops when bacteria or fungi enter the bloodstream through the mouth or skin and travel to the heart."
+   },
+   {
+    "id": "ie-artificial-valve-risk",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "Who is at higher risk",
+    "stem": "A person with an artificial heart valve asks what it means for their endocarditis risk.",
+    "task": "Which explanation is accurate?",
+    "options": [
+     {
+      "t": "The risk is higher in people with an artificial valve",
+      "role": "key",
+      "rows": [
+       4
+      ]
+     },
+     {
+      "t": "The risk is lower in people with an artificial valve",
+      "role": "do not",
+      "rows": [
+       4
+      ],
+      "why": "People with an artificial heart valve are at higher risk of endocarditis."
+     },
+     {
+      "t": "The risk is the same with or without an artificial valve",
+      "role": "do not",
+      "rows": [
+       4
+      ],
+      "why": "An artificial heart valve is among the listed factors associated with a higher risk."
+     }
+    ],
+    "idea": "Endocarditis risk is higher in people with conditions such as heart valve disease and in those with an artificial valve."
+   },
+   {
+    "id": "ie-symptom-time-course",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How the infection shows",
+    "stem": "A clinician assesses someone with possible endocarditis. The person asks how quickly the symptoms can start.",
+    "task": "Which description fits the condition?",
+    "options": [
+     {
+      "t": "Symptoms often build over weeks or months but can start over a few days",
+      "role": "key",
+      "rows": [
+       14
+      ]
+     },
+     {
+      "t": "Symptoms generally start over a few days and cannot take weeks to appear",
+      "role": "do not",
+      "rows": [
+       14
+      ],
+      "why": "Symptoms often develop slowly over weeks or months."
+     },
+     {
+      "t": "Symptoms take weeks or months to appear and cannot start over a few days",
+      "role": "do not",
+      "rows": [
+       14
+      ],
+      "why": "Although symptoms often develop slowly, they sometimes appear quickly over a few days."
+     }
+    ],
+    "idea": "Endocarditis symptoms often develop over weeks or months. Sometimes they appear quickly over a few days."
+   },
+   {
+    "id": "ie-contact-for-symptoms",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How the infection shows",
+    "stem": "A woman who previously had endocarditis develops a fever and heavy night sweats. She asks how to get help for a possible recurrence.",
+    "task": "Which service should she contact?",
+    "options": [
+     {
+      "t": "999 for an ambulance now",
+      "role": "elsewhere",
+      "rows": [
+       22,
+       23
+      ],
+      "why": "Possible stroke symptoms need an immediate 999 call. For symptoms suggesting endocarditis itself, the advice is to get help from NHS 111."
+     },
+     {
+      "t": "The routine recovery clinic at her next check-up",
+      "role": "elsewhere",
+      "rows": [
+       20,
+       22,
+       25
+      ],
+      "why": "Regular recovery check-ups are needed. Possible symptoms of recurrence need prompt help through NHS 111."
+     },
+     {
+      "t": "NHS 111 by telephone or online",
+      "role": "key",
+      "rows": [
+       10,
+       22,
+       25
+      ]
+     }
+    ],
+    "idea": "People who have had endocarditis are more likely to get it again. Get help promptly from NHS 111 if symptoms suggest endocarditis."
+   },
+   {
+    "id": "ie-duke-information",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How doctors investigate",
+    "stem": "A clinician applies the modified Duke criteria to a patient with suspected infective endocarditis.",
+    "task": "Which information do these criteria combine?",
+    "options": [
+     {
+      "t": "Clinical findings and imaging without microbiology",
+      "role": "do not",
+      "rows": [
+       3
+      ],
+      "why": "Microbiology is part of the criteria. Blood cultures play a main role in diagnosis alongside imaging."
+     },
+     {
+      "t": "Clinical findings and microbiology without imaging",
+      "role": "do not",
+      "rows": [
+       3
+      ],
+      "why": "Imaging is part of the criteria. It can show anatomical findings such as vegetations and associated complications."
+     },
+     {
+      "t": "Clinical findings, microbiology and imaging",
+      "role": "key",
+      "rows": [
+       3
+      ]
+     }
+    ],
+    "idea": "The modified Duke criteria combine clinical, microbiological and imaging information. Blood cultures and imaging tests are central to diagnosis."
+   },
+   {
+    "id": "ie-vegetation-emboli",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "What can go wrong",
+    "stem": "A patient with infective endocarditis has a valve vegetation and develops distant emboli.",
+    "task": "Which change in the vegetation can cause these emboli?",
+    "options": [
+     {
+      "t": "Pieces of the vegetation break away",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     },
+     {
+      "t": "The vegetation invades the tissue to which it is attached",
+      "role": "elsewhere",
+      "rows": [
+       9
+      ],
+      "why": "Local invasion can destroy valves and impair haemodynamics. Emboli result when fragments of the friable vegetation detach."
+     },
+     {
+      "t": "Continued growth releases bacteria into the blood",
+      "role": "elsewhere",
+      "rows": [
+       9
+      ],
+      "why": "Vegetation growth can cause continuous bacteraemia that seeds distant infections. Emboli result from fragments of the vegetation breaking away."
+     }
+    ],
+    "idea": "Pieces of a friable vegetation can detach and cause distant emboli, with substantial effects on function and prognosis."
+   },
+   {
+    "id": "ie-possible-stroke",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "What can go wrong",
+    "stem": "A person with endocarditis suddenly develops a drooping face and slurred speech.",
+    "task": "What should the person with them do now?",
+    "options": [
+     {
+      "t": "Call 999 immediately",
+      "role": "key",
+      "rows": [
+       23
+      ]
+     },
+     {
+      "t": "Call NHS 111 about the new symptoms",
+      "role": "elsewhere",
+      "rows": [
+       22,
+       23
+      ],
+      "why": "NHS 111 is the route for symptoms of endocarditis itself. Sudden facial weakness and slurred speech are possible stroke symptoms and require an immediate 999 call."
+     },
+     {
+      "t": "Wait until the next scheduled check-up",
+      "role": "elsewhere",
+      "rows": [
+       20,
+       23
+      ],
+      "why": "Scheduled check-ups are needed for recovery monitoring. Possible stroke needs immediate treatment."
+     }
+    ],
+    "idea": "Stroke can complicate endocarditis. Call 999 immediately for possible stroke symptoms such as facial weakness or slurred speech."
+   },
+   {
+    "id": "ie-recovery-checks",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How recovery and prevention fit together",
+    "stem": "A patient recovering from endocarditis asks how the team will make sure that the infection has gone and look for damage.",
+    "task": "Which follow-up plan is needed?",
+    "options": [
+     {
+      "t": "Blood tests during recovery but no planned checks afterward",
+      "role": "do not",
+      "rows": [
+       20
+      ],
+      "why": "Regular checks and blood tests are needed after recovery as well as during it."
+     },
+     {
+      "t": "Regular checks and blood tests during and after recovery",
+      "role": "key",
+      "rows": [
+       20
+      ]
+     },
+     {
+      "t": "Assessment only if symptoms of recurrence develop",
+      "role": "do not",
+      "rows": [
+       20,
+       25
+      ],
+      "why": "Possible recurrence needs prompt assessment. Regular checks and blood tests are also needed during and after recovery."
+     }
+    ],
+    "idea": "Regular checks and blood tests during and after recovery make sure infection has gone and look for damage that could cause complications such as heart failure."
+   },
+   {
+    "id": "ie-dental-risk-reduction",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How recovery and prevention fit together",
+    "stem": "A person at higher risk of endocarditis asks which dental care can lower their chance of getting it.",
+    "task": "What advice should they follow?",
+    "options": [
+     {
+      "t": "Skip dental check-ups unless dental symptoms develop",
+      "role": "do not",
+      "rows": [
+       18
+      ],
+      "why": "Regular dental check-ups and good care of teeth and gums can reduce endocarditis risk in people at higher risk."
+     },
+     {
+      "t": "Discuss dental procedures with a doctor in place of regular dental checks",
+      "role": "do not",
+      "rows": [
+       18
+      ],
+      "why": "People at higher risk may be advised to speak to a doctor before procedures. Regular dental check-ups and looking after teeth and gums still help lower the risk."
+     },
+     {
+      "t": "Care for teeth and gums and have regular dental check-ups",
+      "role": "key",
+      "rows": [
+       18
+      ]
+     }
+    ],
+    "idea": "People at higher risk can lower their chance of endocarditis by caring for teeth and gums and having regular dental check-ups."
+   }
+  ],
+  "cards": [
+   {
+    "id": "endocarditis-route-of-entry",
+    "kind": "why",
+    "front": "How do bacteria or fungi usually reach the heart in endocarditis?",
+    "back": "They enter the bloodstream through the mouth or skin and travel to the heart.",
+    "rows": [
+     5
+    ],
+    "story_step": "How the infection reaches the heart"
+   },
+   {
+    "id": "endocarditis-implanted-device-risk",
+    "kind": "recall",
+    "front": "Which two implanted rhythm devices are associated with a higher risk of endocarditis?",
+    "back": "A pacemaker or an implantable cardioverter defibrillator.",
+    "rows": [
+     4
+    ],
+    "story_step": "Who is at higher risk"
+   },
+   {
+    "id": "endocarditis-prior-transplant-risk",
+    "kind": "trap",
+    "front": "How does a previous heart transplant affect the risk of endocarditis?",
+    "back": "It is associated with a higher risk.",
+    "rows": [
+     4
+    ],
+    "story_step": "Who is at higher risk"
+   },
+   {
+    "id": "endocarditis-low-income-organism",
+    "kind": "recall",
+    "front": "Which group of streptococci remains the most common cause of infective endocarditis in low-income countries?",
+    "back": "The oral viridans group.",
+    "rows": [
+     7
+    ],
+    "story_step": "Who is at higher risk"
+   },
+   {
+    "id": "endocarditis-low-income-risk-factor",
+    "kind": "recall",
+    "front": "In low-income countries, which condition is reported as the principal risk factor in two-thirds of infective endocarditis cases?",
+    "back": "Rheumatic heart disease.",
+    "rows": [
+     26
+    ],
+    "story_step": "Who is at higher risk"
+   },
+   {
+    "id": "endocarditis-painful-lumps",
+    "kind": "recall",
+    "front": "Where can small, painful lumps appear in endocarditis?",
+    "back": "On the fingers or toes.",
+    "rows": [
+     12
+    ],
+    "story_step": "How the infection shows"
+   },
+   {
+    "id": "endocarditis-onset",
+    "kind": "trap",
+    "front": "How quickly can the symptoms of endocarditis develop?",
+    "back": "Often over weeks or months, but sometimes over a few days.",
+    "rows": [
+     14
+    ],
+    "story_step": "How the infection shows"
+   },
+   {
+    "id": "endocarditis-symptoms-help",
+    "kind": "recall",
+    "front": "Where should someone get help for symptoms of endocarditis?",
+    "back": "NHS 111 online or by calling 111.",
+    "rows": [
+     22
+    ],
+    "story_step": "How the infection shows"
+   },
+   {
+    "id": "endocarditis-duke-information",
+    "kind": "recall",
+    "front": "Which kinds of information are combined in the modified Duke criteria for infective endocarditis?",
+    "back": "Clinical, microbiological and imaging information.",
+    "rows": [
+     3
+    ],
+    "story_step": "How doctors investigate"
+   },
+   {
+    "id": "endocarditis-diagnostic-tests",
+    "kind": "recall",
+    "front": "What tests are mainly relied on to diagnose infective endocarditis?",
+    "back": "Blood cultures and imaging that can detect anatomical changes such as valve vegetations or associated complications.",
+    "rows": [
+     3
+    ],
+    "story_step": "How doctors investigate"
+   },
+   {
+    "id": "endocarditis-right-sided-ct",
+    "kind": "recall",
+    "front": "In which two settings might pulmonary emboli on chest CT help diagnose right-sided endocarditis?",
+    "back": "Native tricuspid valve involvement in people who inject drugs intravenously, or infection associated with a pacemaker.",
+    "rows": [
+     13
+    ],
+    "story_step": "How doctors investigate"
+   },
+   {
+    "id": "endocarditis-specialist-referral",
+    "kind": "recall",
+    "front": "To which specialist is a person usually referred when a doctor suspects endocarditis?",
+    "back": "A cardiologist.",
+    "rows": [
+     24
+    ],
+    "story_step": "How doctors investigate"
+   },
+   {
+    "id": "endocarditis-distant-infection",
+    "kind": "why",
+    "front": "How can a growing vegetation in infective endocarditis seed infections at distant sites?",
+    "back": "It can cause continuous bacteraemia with a high bacterial load.",
+    "rows": [
+     9
+    ],
+    "story_step": "What can go wrong"
+   },
+   {
+    "id": "endocarditis-valve-damage",
+    "kind": "why",
+    "front": "What can happen when an infective endocarditis vegetation invades the valve to which it is attached?",
+    "back": "It can destroy the valve and impair haemodynamics.",
+    "rows": [
+     9
+    ],
+    "story_step": "What can go wrong"
+   },
+   {
+    "id": "endocarditis-distal-emboli",
+    "kind": "why",
+    "front": "What complication can occur when pieces of an infective endocarditis vegetation break away?",
+    "back": "Distant emboli.",
+    "rows": [
+     9
+    ],
+    "story_step": "What can go wrong"
+   },
+   {
+    "id": "endocarditis-stroke-urgency",
+    "kind": "trap",
+    "front": "What should someone do immediately if a person with endocarditis develops possible stroke symptoms?",
+    "back": "Call 999 immediately.",
+    "rows": [
+     23
+    ],
+    "story_step": "What can go wrong"
+   },
+   {
+    "id": "endocarditis-recovery-monitoring",
+    "kind": "why",
+    "front": "Why are regular check-ups and blood tests needed during and after recovery from endocarditis?",
+    "back": "To make sure the infection has gone and check for damage that could lead to complications such as heart failure.",
+    "rows": [
+     20
+    ],
+    "story_step": "How recovery and prevention fit together"
+   },
+   {
+    "id": "endocarditis-surgery-proportion",
+    "kind": "recall",
+    "front": "Roughly what proportion of people with endocarditis need surgery to remove or repair damaged heart tissue or valves?",
+    "back": "About half.",
+    "rows": [
+     21
+    ],
+    "story_step": "What can go wrong"
+   },
+   {
+    "id": "endocarditis-recurrence-action",
+    "kind": "trap",
+    "front": "What should someone who has had endocarditis do if they develop symptoms suggesting it has returned?",
+    "back": "Seek help quickly.",
+    "rows": [
+     25
+    ],
+    "story_step": "How recovery and prevention fit together"
+   }
+  ]
+ },
+ "Mitral regurgitation": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "mr-stroke-volume",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Where the blood goes",
+    "stem": "A person has isolated mitral regurgitation. The team measures total left ventricular stroke volume.",
+    "task": "Which flows make up that volume?",
+    "options": [
+     {
+      "t": "The forward flow from the ventricle into the aorta alone",
+      "role": "do not",
+      "rows": [
+       2
+      ],
+      "why": "Total stroke volume also includes regurgitant flow backward through the mitral valve."
+     },
+     {
+      "t": "The backward flow from the ventricle through the mitral valve alone",
+      "role": "do not",
+      "rows": [
+       2
+      ],
+      "why": "Total stroke volume also includes forward flow into the aorta."
+     },
+     {
+      "t": "Forward flow into the aorta and backward flow through the mitral valve",
+      "role": "key",
+      "rows": [
+       2
+      ]
+     }
+    ],
+    "idea": "Total left ventricular stroke volume in isolated mitral regurgitation includes both the blood pumped into the aorta and the blood that leaks back through the mitral valve."
+   },
+   {
+    "id": "mr-normal-ejection-fraction",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "Where the blood goes",
+    "stem": "A person with mitral regurgitation has a normal ejection fraction. The team considers what this means for left ventricular contraction.",
+    "task": "How should the result be interpreted?",
+    "options": [
+     {
+      "t": "It can overestimate left ventricular contractility",
+      "role": "key",
+      "rows": [
+       2
+      ]
+     },
+     {
+      "t": "It can underestimate left ventricular contractility",
+      "role": "do not",
+      "rows": [
+       2
+      ],
+      "why": "Reduced afterload can preserve ejection fraction until advanced disease. The measured fraction can overestimate contractility."
+     },
+     {
+      "t": "It reliably gives the true left ventricular contractility",
+      "role": "do not",
+      "rows": [
+       2
+      ],
+      "why": "A normal ejection fraction is possible despite overestimation of left ventricular contractility in mitral regurgitation."
+     }
+    ],
+    "idea": "Reduced left ventricular afterload keeps ejection fraction normal or above normal until advanced disease, so ejection fraction can overestimate contractility."
+   },
+   {
+    "id": "mr-atrial-functional",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "Why the valve leaks",
+    "stem": "A patient with mitral regurgitation has a markedly enlarged left atrium and an enlarged mitral annulus. Left ventricular size and function are preserved.",
+    "task": "Which form best fits these findings?",
+    "options": [
+     {
+      "t": "Atrial functional mitral regurgitation",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     },
+     {
+      "t": "Primary mitral regurgitation from a leaflet lesion",
+      "role": "elsewhere",
+      "rows": [
+       3,
+       9
+      ],
+      "why": "Primary regurgitation arises from organic leaflet disease. The combination of left atrial and annular enlargement with a preserved ventricle describes the atrial functional form."
+     },
+     {
+      "t": "Ventricular functional mitral regurgitation",
+      "role": "elsewhere",
+      "rows": [
+       8,
+       9
+      ],
+      "why": "Ventricular functional regurgitation involves left ventricular remodelling and dysfunction. Here the left ventricle is preserved."
+     }
+    ],
+    "idea": "Atrial functional mitral regurgitation is the less common functional form. It results from annular enlargement associated with marked left atrial dilatation while left ventricular size and function are preserved."
+   },
+   {
+    "id": "mr-ventricular-tethering",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Why the valve leaks",
+    "stem": "A patient with functional mitral regurgitation has regional left ventricular remodelling and dysfunction.",
+    "task": "Which change explains the leak in this form of regurgitation?",
+    "options": [
+     {
+      "t": "Annular enlargement from marked left atrial dilatation",
+      "role": "elsewhere",
+      "rows": [
+       8,
+       9
+      ],
+      "why": "A larger annulus associated with left atrial dilatation is characteristic of the atrial form when left ventricular size and function are preserved."
+     },
+     {
+      "t": "A defect from a perforated mitral leaflet",
+      "role": "elsewhere",
+      "rows": [
+       3,
+       8
+      ],
+      "why": "A leaflet perforation points to primary disease. Ventricular remodelling and dysfunction can tether the leaflets in the ventricular functional form."
+     },
+     {
+      "t": "Apical tethering of the mitral leaflets",
+      "role": "key",
+      "rows": [
+       4,
+       8
+      ]
+     }
+    ],
+    "idea": "In ventricular functional mitral regurgitation, regional or global left ventricular remodelling and dysfunction cause apical leaflet tethering, which contributes to incomplete leaflet closure."
+   },
+   {
+    "id": "mr-limited-activity",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What changes with worsening disease",
+    "stem": "An older man with mitral regurgitation reports no breathlessness. He does much less in his daily life than before.",
+    "task": "How should his report be interpreted?",
+    "options": [
+     {
+      "t": "Reduced activity can hide valve-related breathlessness",
+      "role": "key",
+      "rows": [
+       13
+      ]
+     },
+     {
+      "t": "Lack of breathlessness confirms mild regurgitation",
+      "role": "do not",
+      "rows": [
+       13,
+       14
+      ],
+      "why": "Reduced activity can make symptoms hard to recognise. Transthoracic echocardiography is the main imaging test for assessing severity."
+     },
+     {
+      "t": "Lack of breathlessness confirms normal ventricular contraction",
+      "role": "do not",
+      "rows": [
+       2,
+       13
+      ],
+      "why": "A symptom report in someone who limits daily activity does not establish contractility. Even ejection fraction can overestimate contractility in mitral regurgitation."
+     }
+    ],
+    "idea": "Older people can reduce daily activity without reporting complaints. This can make valve-related breathlessness harder to recognise."
+   },
+   {
+    "id": "mr-main-imaging",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How imaging guides assessment",
+    "stem": "The team wants to image the valve in a patient with mitral regurgitation to assess its mechanism, severity and likelihood of repair.",
+    "task": "Which test is the main one for this assessment?",
+    "options": [
+     {
+      "t": "Cardiac magnetic resonance imaging",
+      "role": "elsewhere",
+      "rows": [
+       14,
+       16
+      ],
+      "why": "Cardiac MRI can give complementary information when quantification by transthoracic echocardiography is suboptimal or inconclusive."
+     },
+     {
+      "t": "Transoesophageal echocardiography",
+      "role": "elsewhere",
+      "rows": [
+       14,
+       16
+      ],
+      "why": "Transoesophageal echocardiography is complementary when transthoracic measurements are suboptimal or inconclusive."
+     },
+     {
+      "t": "Transthoracic echocardiography",
+      "role": "key",
+      "rows": [
+       14
+      ]
+     }
+    ],
+    "idea": "Transthoracic echocardiography is the main imaging test to assess mechanism, cause, severity and likelihood of repair in mitral regurgitation."
+   },
+   {
+    "id": "mr-surgery-imaging",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How imaging guides assessment",
+    "stem": "Transthoracic echocardiography gives inconclusive measurements in a person with mitral regurgitation. The team is planning surgery and needs a detailed view of the lesions and their mechanism.",
+    "task": "Which test offers the greatest advantage for this purpose?",
+    "options": [
+     {
+      "t": "Transoesophageal echocardiography",
+      "role": "key",
+      "rows": [
+       16
+      ]
+     },
+     {
+      "t": "Cardiac magnetic resonance imaging",
+      "role": "elsewhere",
+      "rows": [
+       16
+      ],
+      "why": "Cardiac MRI can provide complementary information. Transoesophageal imaging has the greatest advantage for detailing lesions and mechanisms, especially before surgery."
+     },
+     {
+      "t": "Exercise transthoracic echocardiography",
+      "role": "elsewhere",
+      "rows": [
+       16,
+       17
+      ],
+      "why": "Exercise echocardiography provides information about clinical and haemodynamic tolerance. Detailed lesion assessment for surgery is a particular strength of transoesophageal imaging."
+     }
+    ],
+    "idea": "If transthoracic quantification is suboptimal or inconclusive, transoesophageal echocardiography helps grade severity and assess lesions and mechanisms in detail, especially for surgical planning."
+   },
+   {
+    "id": "mr-repairable-valve",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How care is planned",
+    "stem": "A patient has severe mitral regurgitation. The specialist finds that the valve is not seriously damaged.",
+    "task": "Which surgical option fits these findings?",
+    "options": [
+     {
+      "t": "Replace it with an artificial valve",
+      "role": "elsewhere",
+      "rows": [
+       20
+      ],
+      "why": "An artificial valve is an option when the original valve cannot be repaired."
+     },
+     {
+      "t": "Repair the valve",
+      "role": "key",
+      "rows": [
+       20
+      ]
+     },
+     {
+      "t": "Replace it with a tissue valve",
+      "role": "elsewhere",
+      "rows": [
+       20
+      ],
+      "why": "A valve made of human or animal tissue is a replacement option for a valve that cannot be repaired."
+     }
+    ],
+    "idea": "Severe heart valve disease usually needs surgery. A valve that is not seriously damaged can be repaired. Replacement is used when repair is not possible."
+   },
+   {
+    "id": "mr-breathing-emergency",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "When to seek urgent or specialist help",
+    "stem": "A person with mitral regurgitation is gasping and cannot speak because of breathing difficulty.",
+    "task": "What should happen now?",
+    "options": [
+     {
+      "t": "Ask the person to drive to A&E",
+      "role": "do not",
+      "rows": [
+       21
+      ],
+      "why": "Someone with severe breathing difficulty should not drive themselves to A&E. Call 999 or ask someone to take them."
+     },
+     {
+      "t": "Call 999 for an ambulance",
+      "role": "key",
+      "rows": [
+       21
+      ]
+     },
+     {
+      "t": "Arrange a GP assessment",
+      "role": "elsewhere",
+      "rows": [
+       21,
+       22
+      ],
+      "why": "A GP can assess symptoms of heart valve disease and may order tests or refer. Gasping and inability to speak because of breathing difficulty need immediate help."
+     }
+    ],
+    "idea": "Gasping and being unable to speak because of breathing difficulty require immediate help. Call 999 or get someone else to take the person to A&E."
+   },
+   {
+    "id": "mr-pregnancy-advice",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "When to seek urgent or specialist help",
+    "stem": "A woman with mitral regurgitation is considering pregnancy.",
+    "task": "What advice is appropriate as she plans it?",
+    "options": [
+     {
+      "t": "Arrange valve replacement before trying to conceive",
+      "role": "do not",
+      "rows": [
+       20,
+       24
+      ],
+      "why": "A safe pregnancy is usually possible with heart valve disease, though extra monitoring and treatment may be needed. Valve replacement is an option for severe disease when repair is impossible."
+     },
+     {
+      "t": "Seek advice from a heart specialist now",
+      "role": "key",
+      "rows": [
+       24
+      ]
+     },
+     {
+      "t": "Wait until pregnant before seeking specialist advice",
+      "role": "do not",
+      "rows": [
+       24
+      ],
+      "why": "Heart specialist advice is important for people with valve disease who want to become pregnant as well as those who are pregnant."
+     }
+    ],
+    "idea": "Pregnancy can worsen valve symptoms. A safe pregnancy is usually possible, but extra monitoring and treatment may be needed, so seek advice from a heart specialist."
+   }
+  ],
+  "cards": [
+   {
+    "id": "mr-stroke-volume",
+    "kind": "recall",
+    "front": "Which flows make up total left ventricular stroke volume in isolated mitral regurgitation?",
+    "back": "Forward flow into the aorta and backward flow through the mitral valve.",
+    "rows": [
+     2
+    ],
+    "story_step": "Where the blood goes"
+   },
+   {
+    "id": "mr-afterload",
+    "kind": "why",
+    "front": "What keeps left ventricular ejection fraction normal or above normal until advanced mitral regurgitation?",
+    "back": "Reduced left ventricular afterload.",
+    "rows": [
+     2
+    ],
+    "story_step": "Where the blood goes"
+   },
+   {
+    "id": "mr-contractility",
+    "kind": "trap",
+    "front": "How can ejection fraction and global longitudinal strain misrepresent left ventricular contractility in mitral regurgitation?",
+    "back": "They can overestimate left ventricular contractility.",
+    "rows": [
+     2
+    ],
+    "story_step": "Where the blood goes"
+   },
+   {
+    "id": "mr-primary-leaflet-abnormality",
+    "kind": "recall",
+    "front": "What structural feature distinguishes primary mitral regurgitation when classifying the mechanism of valve leakage?",
+    "back": "An organic leaflet abnormality.",
+    "rows": [
+     3
+    ],
+    "story_step": "Why the valve leaks"
+   },
+   {
+    "id": "mr-closing-and-tethering",
+    "kind": "why",
+    "front": "What imbalance prevents the leaflets from closing fully in secondary mitral regurgitation?",
+    "back": "An imbalance between the leaflet closing forces and tethering.",
+    "rows": [
+     4
+    ],
+    "story_step": "Why the valve leaks"
+   },
+   {
+    "id": "mr-ventricular-tethering",
+    "kind": "why",
+    "front": "How can left ventricular remodelling and dysfunction affect the mitral leaflets in ventricular functional regurgitation?",
+    "back": "They cause apical tethering of the mitral leaflets.",
+    "rows": [
+     8
+    ],
+    "story_step": "Why the valve leaks"
+   },
+   {
+    "id": "mr-atrial-annulus",
+    "kind": "why",
+    "front": "What causes atrial functional mitral regurgitation when left ventricular size and function are preserved?",
+    "back": "Mitral annular enlargement associated with marked left atrial dilatation.",
+    "rows": [
+     9
+    ],
+    "story_step": "Why the valve leaks"
+   },
+   {
+    "id": "mr-high-income-cause",
+    "kind": "recall",
+    "front": "What is the commonest cause of primary mitral regurgitation in high-income countries?",
+    "back": "Myxomatous degeneration due to fibroelastic deficiency or Barlow’s disease.",
+    "rows": [
+     6
+    ],
+    "story_step": "Why the valve leaks"
+   },
+   {
+    "id": "mr-rheumatic-cause",
+    "kind": "recall",
+    "front": "What remains the main cause of mitral regurgitation in low- and middle-income countries?",
+    "back": "Rheumatic mitral heart disease.",
+    "rows": [
+     7
+    ],
+    "story_step": "Why the valve leaks"
+   },
+   {
+    "id": "mr-atrial-volume-overload",
+    "kind": "recall",
+    "front": "What type of left atrial overload precedes pressure overload in chronic primary mitral regurgitation?",
+    "back": "Volume overload.",
+    "rows": [
+     11
+    ],
+    "story_step": "What changes with worsening disease"
+   },
+   {
+    "id": "mr-forward-flow",
+    "kind": "why",
+    "front": "Why does left ventricular stroke volume need to compensate for the leaking blood in chronic primary mitral regurgitation?",
+    "back": "To maintain forward stroke volume.",
+    "rows": [
+     11
+    ],
+    "story_step": "What changes with worsening disease"
+   },
+   {
+    "id": "mr-hidden-symptoms",
+    "kind": "trap",
+    "front": "Why might an older person with mitral regurgitation report few complaints during their initial assessment?",
+    "back": "Older people are likely to limit daily activity without reporting complaints at assessment.",
+    "rows": [
+     13
+    ],
+    "story_step": "How imaging guides assessment"
+   },
+   {
+    "id": "mr-main-imaging",
+    "kind": "recall",
+    "front": "What is the main imaging test for assessing mitral regurgitation?",
+    "back": "Transthoracic echocardiography.",
+    "rows": [
+     14
+    ],
+    "story_step": "How imaging guides assessment"
+   },
+   {
+    "id": "mr-doppler-jet",
+    "kind": "recall",
+    "front": "What continuous-wave Doppler pattern from a mitral regurgitant jet supports severe regurgitation?",
+    "back": "A triangular signal with an early peak and low velocity.",
+    "rows": [
+     12
+    ],
+    "story_step": "How imaging guides assessment"
+   },
+   {
+    "id": "mr-exercise-advice",
+    "kind": "recall",
+    "front": "What advice about strenuous exercise might a care team give someone with heart valve disease?",
+    "back": "They may advise avoiding strenuous exercise.",
+    "rows": [
+     18
+    ],
+    "story_step": "How care is planned"
+   },
+   {
+    "id": "mr-diuretics",
+    "kind": "why",
+    "front": "Why might a person with symptomatic or severe heart valve disease need diuretics?",
+    "back": "To reduce fluid build-up in the body and lungs.",
+    "rows": [
+     19
+    ],
+    "story_step": "How care is planned"
+   },
+   {
+    "id": "mr-repair-versus-replace",
+    "kind": "recall",
+    "front": "In severe heart valve disease, what is usually done with a valve that is not seriously damaged?",
+    "back": "It is repaired with surgery.",
+    "rows": [
+     20
+    ],
+    "story_step": "How care is planned"
+   },
+   {
+    "id": "mr-severe-breathing",
+    "kind": "recall",
+    "front": "What should someone do immediately if they are struggling to breathe, choking, gasping and unable to speak?",
+    "back": "Call 999 or go to A&E. Do not drive yourself.",
+    "rows": [
+     21
+    ],
+    "story_step": "When to seek urgent or specialist help"
+   },
+   {
+    "id": "mr-primary-care-referral",
+    "kind": "recall",
+    "front": "Which specialist may a GP refer someone to if they have symptoms of heart valve disease?",
+    "back": "A cardiologist.",
+    "rows": [
+     22
+    ],
+    "story_step": "When to seek urgent or specialist help"
+   }
+  ]
+ },
+ "Pulmonary embolism": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "pe-usual-source",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What blocks the artery",
+    "stem": "A patient has an acute pulmonary embolism. A clot blocks one of his pulmonary arteries.",
+    "task": "Where does the obstructing material most often come from?",
+    "options": [
+     {
+      "t": "The pulmonary artery itself",
+      "role": "do not",
+      "rows": [
+       4,
+       5
+      ],
+      "why": "The clot usually travels to the lungs before it causes a blockage. Most embolic material comes from the lower limbs."
+     },
+     {
+      "t": "A lower limb",
+      "role": "key",
+      "rows": [
+       4,
+       5
+      ]
+     },
+     {
+      "t": "An upper limb",
+      "role": "elsewhere",
+      "rows": [
+       5,
+       7
+      ],
+      "why": "An arm clot can cause pain and swelling. Most pulmonary emboli come from thrombotic material that dislodges from the lower limbs."
+     }
+    ],
+    "idea": "Most pulmonary emboli come from thrombotic material that dislodges from the lower limbs and obstructs a pulmonary artery."
+   },
+   {
+    "id": "pe-chest-pain",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "When to suspect pulmonary embolism",
+    "stem": "A woman with sudden difficulty breathing also reports chest pain. A pulmonary embolism is suspected.",
+    "task": "Which pattern of chest pain supports this suspicion?",
+    "options": [
+     {
+      "t": "It eases on breathing in",
+      "role": "do not",
+      "rows": [
+       6
+      ],
+      "why": "Pain linked to PE can worsen when the person breathes in."
+     },
+     {
+      "t": "It stays the same on breathing in",
+      "role": "do not",
+      "rows": [
+       6
+      ],
+      "why": "The symptom described for PE is pain that gets worse on inspiration."
+     },
+     {
+      "t": "It worsens on breathing in",
+      "role": "key",
+      "rows": [
+       6
+      ]
+     }
+    ],
+    "idea": "Chest pain that worsens with inspiration can accompany sudden difficulty breathing in pulmonary embolism."
+   },
+   {
+    "id": "pe-acute-ventricular-strain",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "How the right ventricle comes under strain",
+    "stem": "A patient has an acute pulmonary embolism. His pulmonary artery pressure rises abruptly.",
+    "task": "Which pattern follows as right ventricular afterload rises?",
+    "options": [
+     {
+      "t": "Both ventricles dilate as the afterload rises",
+      "role": "do not",
+      "rows": [
+       25
+      ],
+      "why": "The right ventricle dilates but the left ventricle underfills."
+     },
+     {
+      "t": "The right ventricle dilates and the left underfills",
+      "role": "key",
+      "rows": [
+       25
+      ]
+     },
+     {
+      "t": "The left ventricle dilates and the right underfills",
+      "role": "do not",
+      "rows": [
+       25
+      ],
+      "why": "It is the right ventricle that dilates as its afterload rises. The left ventricle underfills."
+     }
+    ],
+    "idea": "The pulmonary artery pressure rise increases right ventricular afterload. As the right ventricle dilates, the left ventricle underfills."
+   },
+   {
+    "id": "pe-diagnostic-sequence",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How diagnosis and risk assessment fit together",
+    "stem": "A clinician assesses a patient with suspected pulmonary embolism using a sequential diagnostic strategy.",
+    "task": "What comes first?",
+    "options": [
+     {
+      "t": "Assess pre-test probability",
+      "role": "key",
+      "rows": [
+       11
+      ]
+     },
+     {
+      "t": "Arrange thoracic imaging",
+      "role": "elsewhere",
+      "rows": [
+       11
+      ],
+      "why": "Thoracic imaging follows the initial pre-test probability assessment in the sequential strategy."
+     },
+     {
+      "t": "Measure the D-dimer level",
+      "role": "elsewhere",
+      "rows": [
+       11
+      ],
+      "why": "D-dimer testing follows the assessment of pre-test probability when indicated."
+     }
+    ],
+    "idea": "The sequence starts with pre-test probability assessment. It includes D-dimer when indicated and thoracic imaging."
+   },
+   {
+    "id": "pe-ct-right-ventricular-dysfunction",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How diagnosis and risk assessment fit together",
+    "stem": "A patient with pulmonary embolism has a CT pulmonary angiogram.",
+    "task": "Which finding would indicate right ventricular dysfunction?",
+    "options": [
+     {
+      "t": "A decrease in pulmonary artery diameter",
+      "role": "do not",
+      "rows": [
+       37
+      ],
+      "why": "The CTPA findings in right ventricular dysfunction include pulmonary artery enlargement."
+     },
+     {
+      "t": "A reduction in the right-to-left ventricular diameter ratio",
+      "role": "do not",
+      "rows": [
+       37
+      ],
+      "why": "The right-to-left ventricular end-diastolic diameter ratio is elevated in right ventricular dysfunction."
+     },
+     {
+      "t": "Bowing of the interventricular septum",
+      "role": "key",
+      "rows": [
+       35,
+       37
+      ]
+     }
+    ],
+    "idea": "Interventricular septal bowing is a CT pulmonary angiogram sign of right ventricular dysfunction. In pulmonary embolism, right ventricular dysfunction is associated with adverse outcomes."
+   },
+   {
+    "id": "pe-high-risk-reperfusion",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How risk changes treatment",
+    "stem": "A patient with acute high-risk pulmonary embolism receives organ support.",
+    "task": "Which treatment strategy is used alongside this support?",
+    "options": [
+     {
+      "t": "Prompt reperfusion with thrombolysis or thrombectomy",
+      "role": "key",
+      "rows": [
+       42
+      ]
+     },
+     {
+      "t": "Systemic anticoagulation as the main treatment",
+      "role": "elsewhere",
+      "rows": [
+       42,
+       43
+      ],
+      "why": "Systemic anticoagulation is the main treatment in intermediate-risk PE. High-risk acute PE relies on organ support and prompt reperfusion."
+     },
+     {
+      "t": "An inferior vena cava filter as the main treatment",
+      "role": "elsewhere",
+      "rows": [
+       42,
+       52
+      ],
+      "why": "A filter is not the main treatment for high-risk PE: it can be considered in particular situations, such as recurrent PE despite therapeutic anticoagulation or a contraindication to anticoagulation."
+     }
+    ],
+    "idea": "High-risk acute pulmonary embolism calls for organ support and prompt reperfusion, with thrombolysis or percutaneous or surgical thrombectomy."
+   },
+   {
+    "id": "pe-intermediate-risk-treatment",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How risk changes treatment",
+    "stem": "A patient is diagnosed with intermediate-risk pulmonary embolism.",
+    "task": "Which treatment is the main approach for patients in this risk group?",
+    "options": [
+     {
+      "t": "Surgical embolectomy",
+      "role": "elsewhere",
+      "rows": [
+       43
+      ],
+      "why": "Surgical embolectomy is one option. Systemic anticoagulation is the main approach in this risk group."
+     },
+     {
+      "t": "Systemic anticoagulation",
+      "role": "key",
+      "rows": [
+       43
+      ]
+     },
+     {
+      "t": "Routine systemic thrombolysis",
+      "role": "do not",
+      "rows": [
+       43,
+       50
+      ],
+      "why": "Routine systemic thrombolysis is not recommended in intermediate-risk pulmonary embolism."
+     }
+    ],
+    "idea": "Systemic anticoagulation is the main treatment in intermediate-risk PE. Routine systemic thrombolysis is not recommended."
+   },
+   {
+    "id": "pe-outpatient-selection",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How risk changes treatment",
+    "stem": "A patient with pulmonary embolism is classed as low risk using the simplified pulmonary embolism severity index. The team considers outpatient treatment.",
+    "task": "Which additional finding supports this plan?",
+    "options": [
+     {
+      "t": "No right ventricular dysfunction on imaging",
+      "role": "key",
+      "rows": [
+       35,
+       55
+      ]
+     },
+     {
+      "t": "A high natriuretic peptide concentration",
+      "role": "elsewhere",
+      "rows": [
+       39,
+       55
+      ],
+      "why": "High BNP or NT-proBNP levels have been linked to clinical worsening in acute PE."
+     },
+     {
+      "t": "A rise in cardiac troponin",
+      "role": "elsewhere",
+      "rows": [
+       38,
+       55
+      ],
+      "why": "Elevated troponin in PE has been associated with short-term mortality and adverse outcomes."
+     }
+    ],
+    "idea": "In selected patients, outpatient treatment appears safe when the relevant criteria class them as low risk and they have no right ventricular dysfunction."
+   },
+   {
+    "id": "pe-filter-recurrence",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How risk changes treatment",
+    "stem": "A patient has a recurrent intermediate-risk pulmonary embolism while on therapeutic anticoagulation.",
+    "task": "Which additional option can be considered because of the recurrence?",
+    "options": [
+     {
+      "t": "Place an inferior vena cava filter",
+      "role": "key",
+      "rows": [
+       52
+      ]
+     },
+     {
+      "t": "Give routine systemic thrombolysis",
+      "role": "do not",
+      "rows": [
+       50,
+       52
+      ],
+      "why": "Routine systemic thrombolysis is not recommended for intermediate-risk PE. The option specifically linked to recurrence despite therapeutic anticoagulation is a filter."
+     },
+     {
+      "t": "Arrange outpatient treatment as a low-risk case",
+      "role": "elsewhere",
+      "rows": [
+       52,
+       55
+      ],
+      "why": "Outpatient treatment appears safe only in selected patients identified as low risk who have no right ventricular dysfunction. Recurrence during therapeutic anticoagulation is a reason a filter can be considered."
+     }
+    ],
+    "idea": "Recurrent PE despite therapeutic anticoagulation is one situation in which an inferior vena cava filter can be considered."
+   },
+   {
+    "id": "pe-chronic-right-ventricular-ischaemia",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Recovery and prevention",
+    "stem": "A patient with chronic thromboembolic pulmonary hypertension after pulmonary embolism develops right ventricular dilatation and wall hypertrophy.",
+    "task": "Why can the right ventricular muscle become ischaemic?",
+    "options": [
+     {
+      "t": "Clot-induced hypoxia triggers local vasoconstriction",
+      "role": "elsewhere",
+      "rows": [
+       27,
+       57
+      ],
+      "why": "In acute pulmonary embolism, hypoxia can trigger local vasoconstriction and raise right ventricular afterload. In this chronic complication, right ventricular growth raises oxygen demand beyond the supply."
+     },
+     {
+      "t": "An abrupt pressure rise makes the left ventricle underfill",
+      "role": "elsewhere",
+      "rows": [
+       25,
+       57
+      ],
+      "why": "This pattern is described during acute PE. In chronic thromboembolic pulmonary hypertension, dilatation and wall hypertrophy raise right ventricular oxygen demand beyond the supply."
+     },
+     {
+      "t": "Its oxygen demand outstrips coronary blood supply",
+      "role": "key",
+      "rows": [
+       57
+      ]
+     }
+    ],
+    "idea": "Right ventricular dilatation and wall hypertrophy increase oxygen demand in chronic thromboembolic pulmonary hypertension. Coronary blood flow cannot meet it, resulting in right ventricular wall ischaemia."
+   }
+  ],
+  "cards": [
+   {
+    "id": "pe-definition",
+    "kind": "recall",
+    "front": "What kind of blood vessel is obstructed in a pulmonary embolism?",
+    "back": "A pulmonary artery.",
+    "rows": [
+     5
+    ],
+    "story_step": "What blocks the artery"
+   },
+   {
+    "id": "pe-usual-source",
+    "kind": "recall",
+    "front": "Where does the thrombotic material in pulmonary embolism most often come from?",
+    "back": "The lower limbs.",
+    "rows": [
+     5
+    ],
+    "story_step": "What blocks the artery"
+   },
+   {
+    "id": "pe-unprovoked",
+    "kind": "trap",
+    "front": "What is venous thromboembolism called when it occurs without any apparent major reason?",
+    "back": "Unprovoked venous thromboembolism.",
+    "rows": [
+     12
+    ],
+    "story_step": "What blocks the artery"
+   },
+   {
+    "id": "pe-pain-on-inspiration",
+    "kind": "recall",
+    "front": "How can breathing in affect chest pain from a pulmonary embolism?",
+    "back": "The chest pain can get worse.",
+    "rows": [
+     6
+    ],
+    "story_step": "When to suspect pulmonary embolism"
+   },
+   {
+    "id": "pe-calf",
+    "kind": "recall",
+    "front": "Where in the leg do pain and swelling from accompanying deep vein thrombosis usually occur in pulmonary embolism?",
+    "back": "The calf.",
+    "rows": [
+     7
+    ],
+    "story_step": "When to suspect pulmonary embolism"
+   },
+   {
+    "id": "pe-urgent-help",
+    "kind": "recall",
+    "front": "What urgent action should someone take for sudden difficulty breathing that could be a pulmonary embolism?",
+    "back": "Call 999 or go to A&E.",
+    "rows": [
+     8
+    ],
+    "story_step": "When to suspect pulmonary embolism"
+   },
+   {
+    "id": "pe-baseline-afterload",
+    "kind": "recall",
+    "front": "What kind of afterload is the right ventricle designed to accommodate?",
+    "back": "A low-resistance afterload.",
+    "rows": [
+     24
+    ],
+    "story_step": "How the right ventricle comes under strain"
+   },
+   {
+    "id": "pe-right-ventricular-pressure",
+    "kind": "why",
+    "front": "What abrupt pressure change raises right ventricular afterload in pulmonary embolism?",
+    "back": "A rise in pulmonary artery pressure.",
+    "rows": [
+     25
+    ],
+    "story_step": "How the right ventricle comes under strain"
+   },
+   {
+    "id": "pe-left-ventricular-filling",
+    "kind": "recall",
+    "front": "What happens to left ventricular filling as the right ventricle dilates under increased afterload in pulmonary embolism?",
+    "back": "The left ventricle underfills.",
+    "rows": [
+     25
+    ],
+    "story_step": "How the right ventricle comes under strain"
+   },
+   {
+    "id": "pe-hypoxia",
+    "kind": "why",
+    "front": "How does embolus-induced hypoxia further increase right ventricular afterload in acute pulmonary embolism?",
+    "back": "Release of vasoactive mediators causes localised vasoconstriction.",
+    "rows": [
+     27
+    ],
+    "story_step": "How the right ventricle comes under strain"
+   },
+   {
+    "id": "pe-pre-test-probability",
+    "kind": "recall",
+    "front": "What is assessed first in the usual sequential diagnostic strategy for suspected pulmonary embolism?",
+    "back": "Pre-test probability.",
+    "rows": [
+     11
+    ],
+    "story_step": "How diagnosis and risk assessment fit together"
+   },
+   {
+    "id": "pe-adverse-imaging-finding",
+    "kind": "recall",
+    "front": "Which finding on CT angiography or echocardiography is associated with adverse outcomes in pulmonary embolism?",
+    "back": "Right ventricular dysfunction.",
+    "rows": [
+     35
+    ],
+    "story_step": "How diagnosis and risk assessment fit together"
+   },
+   {
+    "id": "pe-natriuretic-peptides",
+    "kind": "recall",
+    "front": "Which natriuretic peptides have been linked to clinical worsening when their concentrations are high in acute pulmonary embolism?",
+    "back": "BNP and NT-proBNP.",
+    "rows": [
+     39
+    ],
+    "story_step": "How diagnosis and risk assessment fit together"
+   },
+   {
+    "id": "pe-troponin-risk",
+    "kind": "recall",
+    "front": "What short-term risk has been associated with elevated cardiac troponin in pulmonary embolism?",
+    "back": "An increased risk of short-term mortality and adverse outcomes.",
+    "rows": [
+     38
+    ],
+    "story_step": "How diagnosis and risk assessment fit together"
+   },
+   {
+    "id": "pe-high-risk-reperfusion",
+    "kind": "recall",
+    "front": "In high-risk acute pulmonary embolism, what needs to be done promptly alongside organ support?",
+    "back": "Reperfusion with thrombolysis or percutaneous or surgical thrombectomy.",
+    "rows": [
+     42
+    ],
+    "story_step": "How risk changes treatment"
+   },
+   {
+    "id": "pe-intermediate-risk-mainstay",
+    "kind": "recall",
+    "front": "What is the main treatment for intermediate-risk pulmonary embolism?",
+    "back": "Systemic anticoagulation.",
+    "rows": [
+     43
+    ],
+    "story_step": "How risk changes treatment"
+   },
+   {
+    "id": "pe-thrombolysis-trap",
+    "kind": "trap",
+    "front": "What is the recommendation about routine systemic thrombolysis in intermediate-risk pulmonary embolism?",
+    "back": "It is not recommended routinely.",
+    "rows": [
+     50
+    ],
+    "story_step": "How risk changes treatment"
+   },
+   {
+    "id": "pe-outpatient",
+    "kind": "trap",
+    "front": "Which right ventricular finding supports outpatient treatment appearing safe when pulmonary embolism is classed as low risk by PESI, sPESI or Hestia?",
+    "back": "Absence of right ventricular dysfunction.",
+    "rows": [
+     55
+    ],
+    "story_step": "How risk changes treatment"
+   },
+   {
+    "id": "pe-early-recovery",
+    "kind": "recall",
+    "front": "What recovery should someone make if a pulmonary embolism is spotted and treated early?",
+    "back": "A full recovery.",
+    "rows": [
+     46
+    ],
+    "story_step": "Recovery and prevention"
+   },
+   {
+    "id": "pe-cteph-right-ventricle-oxygen",
+    "kind": "why",
+    "front": "How do right ventricular dilatation and wall thickening affect oxygen demand in chronic thromboembolic pulmonary hypertension?",
+    "back": "They increase oxygen demand beyond what coronary blood flow can meet.",
+    "rows": [
+     57
+    ],
+    "story_step": "Recovery and prevention"
+   },
+   {
+    "id": "pe-travel-movement",
+    "kind": "recall",
+    "front": "How should a traveller change their sitting habits to reduce the risk of deep vein thrombosis?",
+    "back": "Avoid sitting for long periods without moving.",
+    "rows": [
+     62
+    ],
+    "story_step": "Recovery and prevention"
+   }
+  ]
+ },
+ "Respiratory failure": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "respiratory-failure-01",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What gas exchange fails to do",
+    "stem": "A patient develops de novo acute hypoxaemic respiratory failure.",
+    "task": "Which underlying condition is its main cause?",
+    "options": [
+     {
+      "t": "Pneumonia",
+      "role": "key",
+      "rows": [
+       3
+      ]
+     },
+     {
+      "t": "Exacerbation of chronic lung disease",
+      "role": "do not",
+      "rows": [
+       3
+      ],
+      "why": "Hypoxaemia due to chronic lung disease exacerbation is excluded."
+     },
+     {
+      "t": "Cardiogenic pulmonary oedema",
+      "role": "do not",
+      "rows": [
+       3
+      ],
+      "why": "Hypoxaemia due to cardiogenic pulmonary oedema is excluded from this definition."
+     }
+    ],
+    "idea": "Pneumonia is the main cause within this definition, which excludes cardiogenic pulmonary oedema and exacerbations of chronic lung disease."
+   },
+   {
+    "id": "respiratory-failure-02",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What gas exchange fails to do",
+    "stem": "A clinician describes a patient’s acute respiratory failure as type 1.",
+    "task": "Which function specifically fails in this type?",
+    "options": [
+     {
+      "t": "Oxygenation during gas exchange",
+      "role": "key",
+      "rows": [
+       3
+      ]
+     },
+     {
+      "t": "Carbon dioxide removal specifically",
+      "role": "elsewhere",
+      "rows": [
+       3,
+       2
+      ],
+      "why": "Carbon dioxide removal is part of gas exchange, but type 1 specifically denotes oxygenation failure."
+     },
+     {
+      "t": "Gas exchange remains intact",
+      "role": "do not",
+      "rows": [
+       2,
+       3
+      ],
+      "why": "Type 1 is a gas exchange failure that specifically affects oxygenation."
+     }
+    ],
+    "idea": "Acute hypoxaemic respiratory failure specifically denotes oxygenation failure."
+   },
+   {
+    "id": "respiratory-failure-05",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What oxygen is used for",
+    "stem": "A breathless patient is assessed and has no hypoxaemia.",
+    "task": "What effect does supplemental oxygen have on the breathlessness?",
+    "options": [
+     {
+      "t": "It improves breathlessness directly",
+      "role": "do not",
+      "rows": [
+       13
+      ],
+      "why": "Supplemental oxygen does not improve breathlessness in someone without hypoxaemia."
+     },
+     {
+      "t": "It does not improve breathlessness",
+      "role": "key",
+      "rows": [
+       13
+      ]
+     },
+     {
+      "t": "It improves breathlessness by treating hypoxaemia",
+      "role": "do not",
+      "rows": [
+       13
+      ],
+      "why": "The patient has no hypoxaemia to treat."
+     }
+    ],
+    "idea": "Supplemental oxygen treats hypoxaemia and does not improve breathlessness in people without it."
+   },
+   {
+    "id": "respiratory-failure-06",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What oxygen is used for",
+    "stem": "A student reads animal studies of exposure to high inspired oxygen.",
+    "task": "Which claim retains the uncertainty described in those studies?",
+    "options": [
+     {
+      "t": "Ventilator-induced lung injury remains hypothetical",
+      "role": "do not",
+      "rows": [
+       11
+      ],
+      "why": "Ventilator-induced lung injury is established."
+     },
+     {
+      "t": "Specific lesions from oxygen toxicity remain hypothetical",
+      "role": "key",
+      "rows": [
+       11
+      ]
+     },
+     {
+      "t": "Specific lesions from oxygen toxicity are established",
+      "role": "do not",
+      "rows": [
+       11
+      ],
+      "why": "The specific lesions remain hypothetical."
+     }
+    ],
+    "idea": "Respiratory failure and early death have been shown in animals. Specific oxygen-toxic lung lesions remain hypothetical."
+   },
+   {
+    "id": "respiratory-failure-07",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "What effort can do during support",
+    "stem": "A patient generates large tidal volumes through strong inspiratory efforts during non-invasive ventilation.",
+    "task": "How can this worsen lung injury?",
+    "options": [
+     {
+      "t": "By decreasing transpulmonary pressure",
+      "role": "do not",
+      "rows": [
+       15
+      ],
+      "why": "The described mechanism is a rise in transpulmonary pressure."
+     },
+     {
+      "t": "By keeping transpulmonary pressure unchanged",
+      "role": "do not",
+      "rows": [
+       15
+      ],
+      "why": "Large tidal volumes can increase this pressure."
+     },
+     {
+      "t": "By increasing transpulmonary pressure",
+      "role": "key",
+      "rows": [
+       15
+      ]
+     }
+    ],
+    "idea": "Large tidal volumes generated during strong efforts can raise transpulmonary pressure and may worsen injury."
+   },
+   {
+    "id": "respiratory-failure-08",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What effort can do during support",
+    "stem": "A patient switches from conventional oxygen to high-flow nasal oxygen and still makes strong inspiratory efforts.",
+    "task": "How should the risk of lung injury be interpreted?",
+    "options": [
+     {
+      "t": "Injury remains possible despite the switch",
+      "role": "key",
+      "rows": [
+       16
+      ]
+     },
+     {
+      "t": "Injury requires tidal volumes to rise after switching",
+      "role": "do not",
+      "rows": [
+       16
+      ],
+      "why": "Tidal volumes do not rise on switching, yet injury remains possible with strong effort."
+     },
+     {
+      "t": "Injury becomes impossible after the switch",
+      "role": "do not",
+      "rows": [
+       16
+      ],
+      "why": "Strong efforts can still injure the lungs under non-invasive support."
+     }
+    ],
+    "idea": "Tidal volumes do not increase on switching, but strong inspiratory efforts could cause injury under any non-invasive support."
+   },
+   {
+    "id": "respiratory-failure-09",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "What raised carbon dioxide can change",
+    "stem": "A spontaneously breathing patient develops hypercapnic acidosis.",
+    "task": "Which muscle is impaired?",
+    "options": [
+     {
+      "t": "The diaphragm",
+      "role": "key",
+      "rows": [
+       22
+      ]
+     },
+     {
+      "t": "Small bronchial smooth muscle",
+      "role": "elsewhere",
+      "rows": [
+       20,
+       22
+      ],
+      "why": "Alveolar hypercapnia is described as relaxing small-bronchial smooth muscle. The stated effect of hypercapnic acidosis here is on the diaphragm."
+     },
+     {
+      "t": "The heart muscle",
+      "role": "elsewhere",
+      "rows": [
+       18,
+       22
+      ],
+      "why": "Hypercapnia can increase contractility through sympathoadrenal mechanisms. Hypercapnic acidosis impairs diaphragm function in the scenario."
+     }
+    ],
+    "idea": "Hypercapnic acidosis impairs diaphragm function in spontaneously breathing patients."
+   }
+  ],
+  "cards": [
+   {
+    "id": "respiratory-failure-01",
+    "kind": "recall",
+    "front": "What essential function fails in respiratory failure?",
+    "back": "Respiratory gas exchange.",
+    "rows": [
+     2
+    ],
+    "story_step": "What gas exchange fails to do"
+   },
+   {
+    "id": "respiratory-failure-02",
+    "kind": "recall",
+    "front": "Which gas does the respiratory system remove during normal gas exchange?",
+    "back": "Carbon dioxide.",
+    "rows": [
+     2
+    ],
+    "story_step": "What gas exchange fails to do"
+   },
+   {
+    "id": "respiratory-failure-03",
+    "kind": "recall",
+    "front": "Which function specifically fails in de novo acute type 1 hypoxaemic respiratory failure?",
+    "back": "Oxygenation.",
+    "rows": [
+     3
+    ],
+    "story_step": "What gas exchange fails to do"
+   },
+   {
+    "id": "respiratory-failure-04",
+    "kind": "recall",
+    "front": "What is the main cause of de novo acute hypoxaemic respiratory failure in the stated definition?",
+    "back": "Pneumonia.",
+    "rows": [
+     3
+    ],
+    "story_step": "What gas exchange fails to do"
+   },
+   {
+    "id": "respiratory-failure-06",
+    "kind": "recall",
+    "front": "Which carbon dioxide disturbance may follow gas exchange derangement in acute respiratory failure?",
+    "back": "Hypercapnia.",
+    "rows": [
+     17
+    ],
+    "story_step": "What gas exchange fails to do"
+   },
+   {
+    "id": "respiratory-failure-12",
+    "kind": "recall",
+    "front": "What oxygenation problem does supplemental oxygen treat?",
+    "back": "Hypoxaemia.",
+    "rows": [
+     13
+    ],
+    "story_step": "What oxygen is used for"
+   },
+   {
+    "id": "respiratory-failure-13",
+    "kind": "trap",
+    "front": "What effect does supplemental oxygen have on breathlessness in a patient without hypoxaemia?",
+    "back": "It does not improve the breathlessness.",
+    "rows": [
+     13
+    ],
+    "story_step": "What oxygen is used for"
+   },
+   {
+    "id": "respiratory-failure-14",
+    "kind": "recall",
+    "front": "What severe outcomes can high inspired oxygen cause in animal studies?",
+    "back": "Respiratory failure and early death.",
+    "rows": [
+     11
+    ],
+    "story_step": "What oxygen is used for"
+   },
+   {
+    "id": "respiratory-failure-16",
+    "kind": "recall",
+    "front": "What happens to tidal volumes with strong inspiratory efforts under non-invasive ventilation?",
+    "back": "The patient generates large tidal volumes.",
+    "rows": [
+     15
+    ],
+    "story_step": "What effort can do during support"
+   },
+   {
+    "id": "respiratory-failure-17",
+    "kind": "why",
+    "front": "How might large tidal volumes worsen lung injury during non-invasive ventilation?",
+    "back": "They can raise transpulmonary pressures.",
+    "rows": [
+     15
+    ],
+    "story_step": "What effort can do during support"
+   },
+   {
+    "id": "respiratory-failure-18",
+    "kind": "trap",
+    "front": "How do tidal volumes respond to a switch from conventional oxygen to high-flow nasal oxygen?",
+    "back": "They do not increase.",
+    "rows": [
+     16
+    ],
+    "story_step": "What effort can do during support"
+   },
+   {
+    "id": "respiratory-failure-19",
+    "kind": "why",
+    "front": "What type of effort can still cause lung injury during any non-invasive respiratory support?",
+    "back": "Strong inspiratory effort.",
+    "rows": [
+     16
+    ],
+    "story_step": "What effort can do during support"
+   },
+   {
+    "id": "respiratory-failure-21",
+    "kind": "recall",
+    "front": "How does hypercapnia affect hypoxic pulmonary vasoconstriction?",
+    "back": "It potentiates it.",
+    "rows": [
+     21
+    ],
+    "story_step": "What raised carbon dioxide can change"
+   },
+   {
+    "id": "respiratory-failure-22",
+    "kind": "why",
+    "front": "How can potentiation of hypoxic pulmonary vasoconstriction by hypercapnia improve gas exchange?",
+    "back": "It reduces intrapulmonary shunt.",
+    "rows": [
+     21
+    ],
+    "story_step": "What raised carbon dioxide can change"
+   },
+   {
+    "id": "respiratory-failure-23",
+    "kind": "recall",
+    "front": "Which respiratory muscle is impaired by hypercapnic acidosis in spontaneously breathing patients?",
+    "back": "The diaphragm.",
+    "rows": [
+     22
+    ],
+    "story_step": "What raised carbon dioxide can change"
+   }
+  ]
+ },
+ "Sarcoidosis": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "sarcoid-lung-biopsy",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How doctors investigate",
+    "stem": "A clinician investigates suspected pulmonary sarcoidosis and wants to examine a small sample of lung tissue under a microscope.",
+    "task": "Which investigation can provide the sample?",
+    "options": [
+     {
+      "t": "Plain radiography of the chest",
+      "role": "elsewhere",
+      "rows": [
+       20,
+       21
+      ],
+      "why": "A chest X-ray can look for signs of pulmonary sarcoidosis. Tissue can be removed for biopsy during endoscopic examination."
+     },
+     {
+      "t": "Endoscopic examination of the lungs",
+      "role": "key",
+      "rows": [
+       21
+      ]
+     },
+     {
+      "t": "Computed tomography of the lungs",
+      "role": "elsewhere",
+      "rows": [
+       20,
+       21
+      ],
+      "why": "CT can look for signs of pulmonary sarcoidosis. Tissue can be removed for biopsy during endoscopic examination."
+     }
+    ],
+    "idea": "An endoscope may be passed down the throat to examine the lungs. A small tissue sample can also be removed for biopsy."
+   },
+   {
+    "id": "sarcoid-gradual-course",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How the course can differ",
+    "stem": "A man has sarcoidosis. His symptoms develop gradually and worsen over time.",
+    "task": "Which course does this describe?",
+    "options": [
+     {
+      "t": "Acute sarcoidosis with sudden symptoms",
+      "role": "elsewhere",
+      "rows": [
+       16,
+       17
+      ],
+      "why": "In acute sarcoidosis, symptoms start suddenly and usually clear within a few months or years."
+     },
+     {
+      "t": "Chronic sarcoidosis with progressive symptoms",
+      "role": "key",
+      "rows": [
+       17
+      ]
+     },
+     {
+      "t": "Incidental sarcoidosis without any symptoms",
+      "role": "elsewhere",
+      "rows": [
+       10,
+       17
+      ],
+      "why": "Sarcoidosis can be found after an X-ray for another reason when the person has no symptoms. This person has progressively worse symptoms."
+     }
+    ],
+    "idea": "A few people have gradually worsening symptoms of chronic sarcoidosis. Many granulomas can form in an organ and impair its function."
+   },
+   {
+    "id": "sarcoid-monitoring-without-treatment",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "When treatment is needed",
+    "stem": "A patient with sarcoidosis is improving without treatment. The team wants to see whether that improvement continues.",
+    "task": "Which approach can be used for follow-up?",
+    "options": [
+     {
+      "t": "Regular X-rays, breathing tests and blood tests",
+      "role": "key",
+      "rows": [
+       26
+      ]
+     },
+     {
+      "t": "Endoscopic examination with lung tissue sampling",
+      "role": "elsewhere",
+      "rows": [
+       21,
+       26
+      ],
+      "why": "Endoscopy and possible biopsy can be used to investigate suspected pulmonary sarcoidosis. Improvement or worsening off treatment can be followed with regular X-rays, breathing tests and blood tests."
+     },
+     {
+      "t": "Scans and examinations of the skin, heart or eyes",
+      "role": "elsewhere",
+      "rows": [
+       22,
+       26
+      ],
+      "why": "These areas are usually investigated when involvement is suspected. Regular X-rays, breathing tests and blood tests can track the course without treatment."
+     }
+    ],
+    "idea": "People who do not need treatment are still monitored for improvement or worsening. Regular X-rays, breathing tests and blood tests can be used."
+   },
+   {
+    "id": "sarcoid-usual-medicine",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "When treatment is needed",
+    "stem": "A doctor recommends treatment for sarcoidosis to relieve symptoms and help prevent organ damage.",
+    "task": "Which medicine is usually used?",
+    "options": [
+     {
+      "t": "Paracetamol tablets",
+      "role": "elsewhere",
+      "rows": [
+       25,
+       27
+      ],
+      "why": "Paracetamol is an example of a painkiller that can help with flare-up pain when sarcoidosis is resolving on its own and does not need treatment."
+     },
+     {
+      "t": "An alternative immunosuppressant",
+      "role": "elsewhere",
+      "rows": [
+       27,
+       32
+      ],
+      "why": "Another immunosuppressant may be used if steroids are insufficient or there are concerns about steroid side effects."
+     },
+     {
+      "t": "Steroid tablets",
+      "role": "key",
+      "rows": [
+       27
+      ]
+     }
+    ],
+    "idea": "When treatment is recommended, steroid tablets are usually used to reduce inflammation, prevent scarring and help protect affected organs."
+   },
+   {
+    "id": "sarcoid-steroid-dose-pattern",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "What to watch during treatment",
+    "stem": "A patient with sarcoidosis starts treatment with steroid tablets.",
+    "task": "Which dose pattern might be used?",
+    "options": [
+     {
+      "t": "A short high-dose period followed by a longer low-dose period",
+      "role": "key",
+      "rows": [
+       29
+      ]
+     },
+     {
+      "t": "A high dose that continues unchanged for months or years",
+      "role": "do not",
+      "rows": [
+       29
+      ],
+      "why": "If an initial high dose is used, the described pattern switches to a low dose for the following months or years."
+     },
+     {
+      "t": "A short low-dose period followed by a longer high-dose period",
+      "role": "do not",
+      "rows": [
+       29
+      ],
+      "why": "The pattern described is an initial high dose for a short period, followed by a low dose."
+     }
+    ],
+    "idea": "An initial high dose may be used briefly, followed by a low dose for months or years. The condition is monitored to see how well treatment is working."
+   },
+   {
+    "id": "sarcoid-bone-supplements",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "What to watch during treatment",
+    "stem": "A man taking long-term steroid tablets for sarcoidosis asks about calcium and vitamin D to help protect his bones.",
+    "task": "How should he approach these supplements?",
+    "options": [
+     {
+      "t": "Avoid them regardless of a doctor's advice",
+      "role": "do not",
+      "rows": [
+       30
+      ],
+      "why": "A doctor may advise them in some cases to help reduce osteoporosis risk from long-term steroids."
+     },
+     {
+      "t": "Start them now without asking the doctor",
+      "role": "do not",
+      "rows": [
+       30
+      ],
+      "why": "Supplements may help reduce osteoporosis risk in some cases, but they should be taken only if a doctor advises them."
+     },
+     {
+      "t": "Take them only if a doctor advises it",
+      "role": "key",
+      "rows": [
+       30
+      ]
+     }
+    ],
+    "idea": "Calcium or vitamin D may reduce osteoporosis risk in some people taking long-term steroids for sarcoidosis. Take supplements only if advised by a doctor."
+   },
+   {
+    "id": "sarcoid-other-medicine",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "What to watch during treatment",
+    "stem": "A woman with sarcoidosis has persistent symptoms despite steroid treatment. She also has concerns about steroid side effects.",
+    "task": "Which other medicine might now be recommended to improve symptoms?",
+    "options": [
+     {
+      "t": "An immunosuppressive drug",
+      "role": "key",
+      "rows": [
+       32
+      ]
+     },
+     {
+      "t": "An over-the-counter painkiller alone",
+      "role": "elsewhere",
+      "rows": [
+       25,
+       32
+      ],
+      "why": "Painkillers can help with the pain of flare-ups when sarcoidosis is resolving by itself. Another immunosuppressant can be considered if steroids are insufficient."
+     },
+     {
+      "t": "A calcium or vitamin D supplement",
+      "role": "elsewhere",
+      "rows": [
+       30,
+       32
+      ],
+      "why": "Calcium or vitamin D can reduce osteoporosis risk from long-term steroids in some cases, if advised by a doctor."
+     }
+    ],
+    "idea": "Another immunosuppressant may be recommended if steroids are insufficient or side effects are a concern. It may help by reducing immune system activity."
+   }
+  ],
+  "cards": [
+   {
+    "id": "sarcoid-granulomas",
+    "kind": "recall",
+    "front": "What are the small patches of swollen tissue that form in the organs in sarcoidosis called?",
+    "back": "Granulomas.",
+    "rows": [
+     2
+    ],
+    "story_step": "What sarcoidosis is"
+   },
+   {
+    "id": "sarcoid-cause",
+    "kind": "recall",
+    "front": "What is known about the exact cause of sarcoidosis?",
+    "back": "Its exact cause is unknown.",
+    "rows": [
+     3
+    ],
+    "story_step": "What sarcoidosis is"
+   },
+   {
+    "id": "sarcoid-family",
+    "kind": "trap",
+    "front": "Sarcoidosis sometimes occurs in more than one family member. Is there evidence that sarcoidosis is inherited?",
+    "back": "There is no evidence that sarcoidosis is inherited.",
+    "rows": [
+     6
+    ],
+    "story_step": "What sarcoidosis is"
+   },
+   {
+    "id": "sarcoid-infectiousness",
+    "kind": "trap",
+    "front": "What is the risk of passing sarcoidosis to someone else?",
+    "back": "Sarcoidosis is not infectious and cannot pass from person to person.",
+    "rows": [
+     7
+    ],
+    "story_step": "What sarcoidosis is"
+   },
+   {
+    "id": "sarcoid-lung-symptoms",
+    "kind": "recall",
+    "front": "What are the main symptoms of pulmonary sarcoidosis?",
+    "back": "Shortness of breath and a persistent dry cough.",
+    "rows": [
+     13
+    ],
+    "story_step": "How organ involvement shows"
+   },
+   {
+    "id": "sarcoid-skin-sites",
+    "kind": "recall",
+    "front": "Where on the limbs do tender skin bumps or patches particularly occur in sarcoidosis?",
+    "back": "The lower legs and arms.",
+    "rows": [
+     14
+    ],
+    "story_step": "How organ involvement shows"
+   },
+   {
+    "id": "sarcoid-endoscope",
+    "kind": "recall",
+    "front": "How may doctors look inside the lungs in some cases of suspected pulmonary sarcoidosis?",
+    "back": "An endoscope may be passed down the throat.",
+    "rows": [
+     21
+    ],
+    "story_step": "How doctors investigate"
+   },
+   {
+    "id": "sarcoid-acute-course",
+    "kind": "recall",
+    "front": "In acute sarcoidosis, where symptoms start suddenly, what usually happens to the symptoms?",
+    "back": "They clear within a few months or years, and the condition does not come back.",
+    "rows": [
+     16
+    ],
+    "story_step": "How the course can differ"
+   },
+   {
+    "id": "sarcoid-medicines",
+    "kind": "recall",
+    "front": "Sarcoidosis has no cure. What can medicine usually do for it?",
+    "back": "Manage the symptoms.",
+    "rows": [
+     23
+    ],
+    "story_step": "When treatment is needed"
+   },
+   {
+    "id": "sarcoid-why-observe",
+    "kind": "why",
+    "front": "Why do many people with sarcoidosis need no treatment?",
+    "back": "It often clears on its own, usually within a few months or years.",
+    "rows": [
+     24
+    ],
+    "story_step": "When treatment is needed"
+   },
+   {
+    "id": "sarcoid-steroid-purpose",
+    "kind": "why",
+    "front": "How do steroid tablets help relieve symptoms and prevent organ damage when recommended for sarcoidosis?",
+    "back": "They reduce inflammation and prevent scarring.",
+    "rows": [
+     27
+    ],
+    "story_step": "When treatment is needed"
+   },
+   {
+    "id": "sarcoid-bone-risk",
+    "kind": "recall",
+    "front": "What can happen to the bones when steroid tablets are taken for sarcoidosis over a long time?",
+    "back": "They can weaken, causing osteoporosis.",
+    "rows": [
+     28
+    ],
+    "story_step": "What to watch during treatment"
+   },
+   {
+    "id": "sarcoid-steroid-alternative",
+    "kind": "recall",
+    "front": "In sarcoidosis, what type of medicine might be recommended if steroids are not enough or cause concern about side effects?",
+    "back": "An immunosuppressant.",
+    "rows": [
+     32
+    ],
+    "story_step": "What to watch during treatment"
+   }
+  ]
+ },
+ "Stroke": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "stroke-fast-action",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "How to recognise a stroke",
+    "stem": "One side of a man’s face suddenly droops. He cannot keep one arm raised and his speech is slurred.",
+    "task": "What should the person with him do?",
+    "options": [
+     {
+      "t": "Call 999 for urgent help",
+      "role": "key",
+      "rows": [
+       2,
+       3
+      ]
+     },
+     {
+      "t": "Wait to see whether the signs pass",
+      "role": "do not",
+      "rows": [
+       2,
+       3
+      ],
+      "why": "The sudden facial, arm and speech changes are FAST signs. The time to call 999 is now."
+     },
+     {
+      "t": "Arrange a routine GP assessment",
+      "role": "do not",
+      "rows": [
+       2,
+       3
+      ],
+      "why": "A suspected stroke needs urgent medical help in hospital. The FAST advice is to call 999."
+     }
+    ],
+    "idea": "Sudden facial droop, arm weakness or slurred speech can indicate stroke. The T in FAST means time to call 999."
+   },
+   {
+    "id": "stroke-clot-versus-burst",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "What interrupts blood flow",
+    "stem": "A clot blocks blood flow to part of the brain in one patient. A brain blood vessel bursts in another.",
+    "task": "Which interpretation describes the two strokes?",
+    "options": [
+     {
+      "t": "The first is ischaemic and the second haemorrhagic",
+      "role": "key",
+      "rows": [
+       15,
+       16
+      ]
+     },
+     {
+      "t": "Both are ischaemic strokes",
+      "role": "do not",
+      "rows": [
+       15,
+       16
+      ],
+      "why": "The clot blockage is ischaemic stroke. The burst vessel is haemorrhagic stroke."
+     },
+     {
+      "t": "The first is haemorrhagic and the second ischaemic",
+      "role": "do not",
+      "rows": [
+       15,
+       16
+      ],
+      "why": "The clot causes ischaemic stroke by blocking flow. The burst blood vessel causes haemorrhagic stroke."
+     }
+    ],
+    "idea": "Ischaemic stroke occurs when a clot blocks blood flow to the brain. Haemorrhagic stroke occurs when a blood vessel bursts."
+   },
+   {
+    "id": "stroke-viable-penumbra",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "What interrupts blood flow",
+    "stem": "A patient has an acute ischaemic stroke. The team explains the urgency using the phrase 'time is brain'.",
+    "task": "Which tissue are they trying to save?",
+    "options": [
+     {
+      "t": "Brain tissue that remains free of ischaemia",
+      "role": "do not",
+      "rows": [
+       23
+      ],
+      "why": "The tissue described by the phrase is ischaemic but still viable."
+     },
+     {
+      "t": "Ischaemic brain tissue that remains viable",
+      "role": "key",
+      "rows": [
+       23
+      ]
+     },
+     {
+      "t": "Ischaemic brain tissue that is no longer viable",
+      "role": "do not",
+      "rows": [
+       23
+      ],
+      "why": "The penumbra is still viable despite ischaemia and is the target of the phrase."
+     }
+    ],
+    "idea": "The penumbra in acute ischaemic stroke is brain tissue that is ischaemic but still viable. 'Time is brain' refers to saving that tissue."
+   },
+   {
+    "id": "stroke-atrial-fibrillation-risk",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "Who is at higher risk",
+    "stem": "A person with atrial fibrillation asks how the rhythm relates to the risk of ischaemic stroke.",
+    "task": "Which explanation is accurate?",
+    "options": [
+     {
+      "t": "It has no relationship to the risk of ischaemic stroke",
+      "role": "do not",
+      "rows": [
+       10,
+       11
+      ],
+      "why": "Atrial fibrillation is among the most frequent cardiovascular causes of ischaemic stroke."
+     },
+     {
+      "t": "It is an uncommon cardiovascular cause",
+      "role": "do not",
+      "rows": [
+       10,
+       11
+      ],
+      "why": "Atrial fibrillation is described as one of the most frequent cardiovascular causes of ischaemic stroke."
+     },
+     {
+      "t": "It is among the most frequent cardiovascular causes",
+      "role": "key",
+      "rows": [
+       10,
+       11
+      ]
+     }
+    ],
+    "idea": "Atrial fibrillation and hypertension are among the most frequent cardiovascular causes of ischaemic stroke."
+   },
+   {
+    "id": "stroke-pre-eclampsia-risk",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "Who is at higher risk",
+    "stem": "A pregnant woman with pre-eclampsia asks about stroke risk.",
+    "task": "Which explanation should she be given?",
+    "options": [
+     {
+      "t": "Stroke risk is unchanged in pregnancy with pre-eclampsia",
+      "role": "do not",
+      "rows": [
+       9
+      ],
+      "why": "The risk of stroke may be higher in people who are pregnant and have pre-eclampsia."
+     },
+     {
+      "t": "Pre-eclampsia makes stroke less likely in pregnancy",
+      "role": "do not",
+      "rows": [
+       9
+      ],
+      "why": "In pregnancy, pre-eclampsia may increase the risk of stroke."
+     },
+     {
+      "t": "Pre-eclampsia may increase her risk of stroke",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     }
+    ],
+    "idea": "Stroke can occur at any age. Its risk may increase in someone who is pregnant and has pre-eclampsia."
+   },
+   {
+    "id": "stroke-ecg-purpose",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How the stroke type is assessed",
+    "stem": "A doctor is investigating a person with suspected stroke and wants to check the heart.",
+    "task": "Which test is arranged for that purpose?",
+    "options": [
+     {
+      "t": "Computed tomography of the brain",
+      "role": "elsewhere",
+      "rows": [
+       14
+      ],
+      "why": "A CT scan checks in and around the brain. An ECG checks the heart."
+     },
+     {
+      "t": "Magnetic resonance imaging of the brain",
+      "role": "elsewhere",
+      "rows": [
+       14
+      ],
+      "why": "An MRI scan checks in and around the brain. An ECG checks the heart."
+     },
+     {
+      "t": "An electrocardiogram",
+      "role": "key",
+      "rows": [
+       14
+      ]
+     }
+    ],
+    "idea": "A suspected stroke can be investigated with blood tests and scans to check in and around the brain. An ECG may be used to check the heart."
+   },
+   {
+    "id": "stroke-essential-services",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How the stroke type is assessed",
+    "stem": "A stroke service has access to CT and physicians and can potentially provide acute thrombolysis. Stroke expertise may be limited.",
+    "task": "Which level of care does this describe?",
+    "options": [
+     {
+      "t": "Minimal-resource stroke care",
+      "role": "elsewhere",
+      "rows": [
+       25
+      ],
+      "why": "Minimal-resource care is based in a local clinic staffed mainly by non-physicians, with scarce laboratory and diagnostic studies."
+     },
+     {
+      "t": "Essential stroke services",
+      "role": "key",
+      "rows": [
+       25
+      ]
+     },
+     {
+      "t": "Advanced stroke services",
+      "role": "elsewhere",
+      "rows": [
+       25
+      ],
+      "why": "Advanced services provide multidisciplinary stroke expertise, multimodal imaging and comprehensive therapies including endovascular thrombectomy."
+     }
+    ],
+    "idea": "Essential stroke services have access to CT, physicians and potential acute thrombolysis, although their stroke expertise may be limited."
+   },
+   {
+    "id": "stroke-anticoagulant-purpose",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "How recovery and prevention fit together",
+    "stem": "The treatment plan for a person who has had a stroke includes an anticoagulant.",
+    "task": "What is the purpose of this medicine?",
+    "options": [
+     {
+      "t": "To stop blood clots forming",
+      "role": "key",
+      "rows": [
+       19
+      ]
+     },
+     {
+      "t": "To lower blood pressure",
+      "role": "elsewhere",
+      "rows": [
+       19
+      ],
+      "why": "Some medicines lower blood pressure. An anticoagulant is used to stop blood clots forming."
+     },
+     {
+      "t": "To lower cholesterol levels",
+      "role": "elsewhere",
+      "rows": [
+       19
+      ],
+      "why": "Statins lower cholesterol. An anticoagulant is used to stop blood clots forming."
+     }
+    ],
+    "idea": "Medicines used after a stroke can have different aims. Anticoagulants are used to prevent blood clots from forming."
+   },
+   {
+    "id": "stroke-cognitive-rehabilitation",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How recovery and prevention fit together",
+    "stem": "A woman returns home after a stroke. She needs help with memory and concentration.",
+    "task": "Which intervention may address these problems in her recovery plan?",
+    "options": [
+     {
+      "t": "Exercises for speech and swallowing",
+      "role": "elsewhere",
+      "rows": [
+       21
+      ],
+      "why": "Exercises may address speech and swallowing problems. Cognitive rehabilitation can address memory and concentration."
+     },
+     {
+      "t": "Cognitive rehabilitation",
+      "role": "key",
+      "rows": [
+       21
+      ]
+     },
+     {
+      "t": "Physiotherapy for movement",
+      "role": "elsewhere",
+      "rows": [
+       21
+      ],
+      "why": "Physiotherapy and exercises can help with movement. Cognitive rehabilitation can address problems such as memory and concentration."
+     }
+    ],
+    "idea": "A home recovery plan may include cognitive rehabilitation for memory, concentration, thinking and mood."
+   },
+   {
+    "id": "stroke-tia-blood-pressure-medicine",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How recovery and prevention fit together",
+    "stem": "A person who has had a TIA is changing their diet and asks about the medicine they take for high blood pressure.",
+    "task": "What advice applies to their existing medicine?",
+    "options": [
+     {
+      "t": "Keep taking it and discuss any problems with the GP",
+      "role": "key",
+      "rows": [
+       20
+      ]
+     },
+     {
+      "t": "Replace it with dietary and activity changes",
+      "role": "do not",
+      "rows": [
+       20
+      ],
+      "why": "Lifestyle changes can lower the risk of another stroke. The advice is also to keep taking medicines for underlying conditions."
+     },
+     {
+      "t": "Keep taking it but wait for another TIA to raise problems",
+      "role": "do not",
+      "rows": [
+       20
+      ],
+      "why": "People should talk to a GP about medicine problems. They do not need to wait for another event before doing so."
+     }
+    ],
+    "idea": "People are at higher risk of another stroke after a stroke or TIA. Lifestyle changes can lower that risk. Keep taking medicines for underlying conditions and discuss any medicine problems with a GP."
+   }
+  ],
+  "cards": [
+   {
+    "id": "stroke-face",
+    "kind": "recall",
+    "front": "What facial change can be a sudden warning sign of stroke?",
+    "back": "One side of the face can droop, making it hard to smile.",
+    "rows": [
+     3
+    ],
+    "story_step": "How to recognise a stroke"
+   },
+   {
+    "id": "stroke-arms",
+    "kind": "recall",
+    "front": "How can arm weakness or numbness show up during the FAST check for stroke?",
+    "back": "The person may be unable to lift both arms fully and keep them raised.",
+    "rows": [
+     3
+    ],
+    "story_step": "How to recognise a stroke"
+   },
+   {
+    "id": "stroke-speech",
+    "kind": "recall",
+    "front": "How can speech sound in the FAST check for stroke?",
+    "back": "It may sound slurred or confused.",
+    "rows": [
+     3
+    ],
+    "story_step": "How to recognise a stroke"
+   },
+   {
+    "id": "stroke-time-to-call",
+    "kind": "trap",
+    "front": "In the FAST check for stroke, what action does the T prompt?",
+    "back": "Call 999.",
+    "rows": [
+     3
+    ],
+    "story_step": "How to recognise a stroke"
+   },
+   {
+    "id": "stroke-vision",
+    "kind": "recall",
+    "front": "Besides the FAST signs, what changes in vision can occur in stroke?",
+    "back": "Blurred vision or loss of sight in one or both eyes.",
+    "rows": [
+     4
+    ],
+    "story_step": "How to recognise a stroke"
+   },
+   {
+    "id": "stroke-ischaemic-mechanism",
+    "kind": "why",
+    "front": "What interrupts blood flow to the brain in ischaemic stroke?",
+    "back": "A blood clot blocks blood flow to the brain.",
+    "rows": [
+     15
+    ],
+    "story_step": "What interrupts blood flow"
+   },
+   {
+    "id": "stroke-haemorrhagic-mechanism",
+    "kind": "why",
+    "front": "What happens to a blood vessel in haemorrhagic stroke?",
+    "back": "It bursts.",
+    "rows": [
+     16
+    ],
+    "story_step": "What interrupts blood flow"
+   },
+   {
+    "id": "stroke-time-is-brain",
+    "kind": "why",
+    "front": "Why do neurologists use the phrase ‘time is brain’ in acute ischaemic stroke?",
+    "back": "To emphasise saving the penumbra, brain tissue that is ischaemic but still viable.",
+    "rows": [
+     23
+    ],
+    "story_step": "What interrupts blood flow"
+   },
+   {
+    "id": "stroke-sickle-cell-risk",
+    "kind": "trap",
+    "front": "How can sickle cell disease affect stroke risk?",
+    "back": "Stroke risk may increase.",
+    "rows": [
+     7
+    ],
+    "story_step": "Who is at higher risk"
+   },
+   {
+    "id": "stroke-migraine-risk",
+    "kind": "recall",
+    "front": "Which headache condition may increase the risk of stroke?",
+    "back": "Migraine.",
+    "rows": [
+     8
+    ],
+    "story_step": "Who is at higher risk"
+   },
+   {
+    "id": "stroke-pregnancy-risk",
+    "kind": "recall",
+    "front": "Which condition during pregnancy may increase the risk of stroke?",
+    "back": "Pre-eclampsia.",
+    "rows": [
+     9
+    ],
+    "story_step": "Who is at higher risk"
+   },
+   {
+    "id": "stroke-atrial-fibrillation-risk",
+    "kind": "recall",
+    "front": "Which rhythm disorder is among the most frequent cardiovascular causes of ischaemic stroke?",
+    "back": "Atrial fibrillation.",
+    "rows": [
+     11
+    ],
+    "story_step": "Who is at higher risk"
+   },
+   {
+    "id": "stroke-diabetes-risk",
+    "kind": "trap",
+    "front": "How does having diabetes affect the risk of stroke?",
+    "back": "Diabetes increases stroke risk.",
+    "rows": [
+     12
+    ],
+    "story_step": "Who is at higher risk"
+   },
+   {
+    "id": "stroke-tests-purpose",
+    "kind": "recall",
+    "front": "What can hospital tests show when a doctor thinks someone has had a stroke?",
+    "back": "The type of stroke.",
+    "rows": [
+     14
+    ],
+    "story_step": "How the stroke type is assessed"
+   },
+   {
+    "id": "stroke-heart-ecg",
+    "kind": "recall",
+    "front": "Which test is used to check the heart in the assessment of a suspected stroke?",
+    "back": "An ECG.",
+    "rows": [
+     14
+    ],
+    "story_step": "How the stroke type is assessed"
+   },
+   {
+    "id": "stroke-brain-scans",
+    "kind": "recall",
+    "front": "Which scans can be arranged to check in and around the brain after a suspected stroke?",
+    "back": "CT, MRI and ultrasound scans.",
+    "rows": [
+     14
+    ],
+    "story_step": "How the stroke type is assessed"
+   },
+   {
+    "id": "stroke-anticoagulants",
+    "kind": "recall",
+    "front": "After a stroke, what are anticoagulant medicines given to do?",
+    "back": "Stop blood clots forming.",
+    "rows": [
+     19
+    ],
+    "story_step": "How recovery and prevention fit together"
+   },
+   {
+    "id": "stroke-statins",
+    "kind": "recall",
+    "front": "Which class of medicine can be given after stroke to lower cholesterol?",
+    "back": "Statins.",
+    "rows": [
+     19
+    ],
+    "story_step": "How recovery and prevention fit together"
+   },
+   {
+    "id": "stroke-recurrence-after-tia",
+    "kind": "trap",
+    "front": "How does having a TIA affect the risk of a subsequent stroke?",
+    "back": "The risk is higher.",
+    "rows": [
+     20
+    ],
+    "story_step": "How recovery and prevention fit together"
+   },
+   {
+    "id": "stroke-medicines-problems",
+    "kind": "recall",
+    "front": "Who should people talk to about problems taking medicines for an underlying condition after a stroke or TIA?",
+    "back": "Their GP.",
+    "rows": [
+     20
+    ],
+    "story_step": "How recovery and prevention fit together"
+   },
+   {
+    "id": "stroke-home-physiotherapy",
+    "kind": "recall",
+    "front": "What type of therapy can be included in a home recovery plan to help with movement after stroke?",
+    "back": "Physiotherapy.",
+    "rows": [
+     21
+    ],
+    "story_step": "How recovery and prevention fit together"
+   },
+   {
+    "id": "stroke-home-cbt",
+    "kind": "recall",
+    "front": "Which therapy may be included in home stroke recovery to help with anxiety, depression and tiredness?",
+    "back": "CBT.",
+    "rows": [
+     21
+    ],
+    "story_step": "How recovery and prevention fit together"
+   },
+   {
+    "id": "stroke-home-cognitive-rehab",
+    "kind": "recall",
+    "front": "Which type of rehabilitation can help with memory, concentration and thinking in a home stroke recovery plan?",
+    "back": "Cognitive rehabilitation.",
+    "rows": [
+     21
+    ],
+    "story_step": "How recovery and prevention fit together"
+   }
+  ]
+ },
+ "Systemic lupus erythematosus": {
+  "order": "students",
+  "questions": [
+   {
+    "id": "sle-autoimmune-mechanism",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "What lupus is",
+    "stem": "A person with lupus asks how the condition affects healthy tissue.",
+    "task": "What explanation should the clinician give?",
+    "options": [
+     {
+      "t": "The body's own immune system attacks healthy tissue",
+      "role": "key",
+      "rows": [
+       3
+      ]
+     },
+     {
+      "t": "The body's immune system leaves healthy tissue unharmed",
+      "role": "do not",
+      "rows": [
+       3
+      ],
+      "why": "Lupus is autoimmune. The immune system attacks healthy parts of the body."
+     },
+     {
+      "t": "An infection spreads lupus directly between people",
+      "role": "do not",
+      "rows": [
+       4,
+       5
+      ],
+      "why": "Infection is among the possible causes being considered, but lupus itself is not contagious."
+     }
+    ],
+    "idea": "Lupus is an autoimmune condition in which the body's defence system attacks healthy parts of the body."
+   },
+   {
+    "id": "sle-flare-and-remission",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How symptoms and flares vary",
+    "stem": "A woman's lupus symptoms worsen for several weeks and then settle.",
+    "task": "Which course does this describe?",
+    "options": [
+     {
+      "t": "A flare followed by remission",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     },
+     {
+      "t": "Symptoms that stay constant over time",
+      "role": "elsewhere",
+      "rows": [
+       9,
+       10
+      ],
+      "why": "Some people with lupus do have constant symptoms. This person's symptoms change as they worsen and then settle."
+     },
+     {
+      "t": "Remission followed by a flare",
+      "role": "do not",
+      "rows": [
+       9
+      ],
+      "why": "Symptoms worsen during a flare and settle during remission. The worsening comes first here."
+     }
+    ],
+    "idea": "Lupus often flares, with symptoms worsening for a few weeks or sometimes longer, then settling in remission."
+   },
+   {
+    "id": "sle-organ-damage-severity",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How severity differs",
+    "stem": "A clinician assesses a patient whose lupus causes inflammation and extensive kidney damage.",
+    "task": "Which severity category fits this presentation?",
+    "options": [
+     {
+      "t": "Moderate lupus",
+      "role": "elsewhere",
+      "rows": [
+       11
+      ],
+      "why": "Moderate lupus can cause inflammation in the kidneys. Severe damage to the kidneys fits the severe category."
+     },
+     {
+      "t": "Severe lupus",
+      "role": "key",
+      "rows": [
+       11
+      ]
+     },
+     {
+      "t": "Mild lupus",
+      "role": "elsewhere",
+      "rows": [
+       11
+      ],
+      "why": "Mild lupus causes joint and skin problems and tiredness. Severe kidney damage fits the severe category."
+     }
+    ],
+    "idea": "Severe lupus causes inflammation with severe damage to organs such as the kidneys. This can be life-threatening."
+   },
+   {
+    "id": "sle-diagnostic-blood-test",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How doctors assess and monitor lupus",
+    "stem": "A woman has joint pain, extreme tiredness that persists despite rest and a rash over her nose and cheeks after time in the sun. A GP suspects lupus.",
+    "task": "Which approach may let the GP make the diagnosis?",
+    "options": [
+     {
+      "t": "Use a relevant raised antibody level and typical symptoms",
+      "role": "key",
+      "rows": [
+       7,
+       13
+      ]
+     },
+     {
+      "t": "Use a scan of an affected organ as the sole basis",
+      "role": "elsewhere",
+      "rows": [
+       13,
+       14
+      ],
+      "why": "Scans may be arranged when specific organ involvement is suspected. The GP may diagnose lupus using the typical symptoms and high levels of a certain type of antibody."
+     },
+     {
+      "t": "Use a blood test for anaemia as the sole basis",
+      "role": "elsewhere",
+      "rows": [
+       13,
+       15
+      ],
+      "why": "Blood tests can check for anaemia during follow-up. The GP may diagnose lupus using typical symptoms together with a high level of a certain antibody type."
+     }
+    ],
+    "idea": "A GP may diagnose lupus when high levels of a certain antibody type are found alongside typical symptoms."
+   },
+   {
+    "id": "sle-kidney-follow-up",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How doctors assess and monitor lupus",
+    "stem": "A person with confirmed lupus has regular follow-up checks.",
+    "task": "Which test can be used in these checks to look for kidney problems?",
+    "options": [
+     {
+      "t": "A scan of the heart",
+      "role": "elsewhere",
+      "rows": [
+       14,
+       15
+      ],
+      "why": "A heart scan might be arranged if the doctor thinks that organ is affected. Regular checks for kidney problems can include urine tests."
+     },
+     {
+      "t": "A blood test for anaemia",
+      "role": "elsewhere",
+      "rows": [
+       15
+      ],
+      "why": "Blood tests can check for anaemia in regular follow-up. Urine tests can check for kidney problems."
+     },
+     {
+      "t": "A urine test",
+      "role": "key",
+      "rows": [
+       15
+      ]
+     }
+    ],
+    "idea": "Regular checks for confirmed lupus can include urine tests for kidney problems and blood tests for anaemia."
+   },
+   {
+    "id": "sle-hydroxychloroquine-symptoms",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How lupus is managed",
+    "stem": "A person with lupus asks about treatment for persistent fatigue, a rash and painful joints.",
+    "task": "Which medicine may be used for this combination of problems?",
+    "options": [
+     {
+      "t": "A steroid cream",
+      "role": "elsewhere",
+      "rows": [
+       16
+      ],
+      "why": "Steroid treatment can be used for rashes. Hydroxychloroquine is listed for fatigue as well as skin and joint problems."
+     },
+     {
+      "t": "Hydroxychloroquine",
+      "role": "key",
+      "rows": [
+       16
+      ]
+     },
+     {
+      "t": "An anti-inflammatory such as ibuprofen",
+      "role": "elsewhere",
+      "rows": [
+       16
+      ],
+      "why": "Lupus treatment can include an anti-inflammatory like ibuprofen. Hydroxychloroquine is the option described for fatigue and skin and joint problems together."
+     }
+    ],
+    "idea": "Hydroxychloroquine may be used for fatigue and for skin and joint problems in lupus."
+   },
+   {
+    "id": "sle-kidney-inflammation-treatment",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How lupus is managed",
+    "stem": "A woman with lupus has kidney inflammation as well as a rash. The clinician reviews treatments used for these problems.",
+    "task": "Which treatment group may be used for both?",
+    "options": [
+     {
+      "t": "Anti-inflammatory medicines such as ibuprofen",
+      "role": "elsewhere",
+      "rows": [
+       16
+      ],
+      "why": "Ibuprofen is listed as an anti-inflammatory option. Steroids are the group linked specifically to kidney inflammation as well as rashes."
+     },
+     {
+      "t": "Hydroxychloroquine for fatigue and skin symptoms",
+      "role": "elsewhere",
+      "rows": [
+       16
+      ],
+      "why": "Hydroxychloroquine is used for fatigue and skin and joint problems. Steroids are listed for kidney inflammation and rashes."
+     },
+     {
+      "t": "Steroids given in different formulations",
+      "role": "key",
+      "rows": [
+       16
+      ]
+     }
+    ],
+    "idea": "Steroids may be used to treat kidney inflammation and rashes in lupus. Available formulations include tablets, injections and creams."
+   },
+   {
+    "id": "sle-severe-biological-purpose",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "How lupus is managed",
+    "stem": "A patient with severe lupus is offered a biological medicine.",
+    "task": "What is the aim of this type of medicine?",
+    "options": [
+     {
+      "t": "Calm or control the immune system",
+      "role": "key",
+      "rows": [
+       17
+      ]
+     },
+     {
+      "t": "Increase the immune attack on healthy tissue",
+      "role": "do not",
+      "rows": [
+       3,
+       17
+      ],
+      "why": "The immune system in lupus attacks healthy tissue. Biological or immunosuppressant medicines can help to calm or control it."
+     },
+     {
+      "t": "Remove the condition permanently",
+      "role": "do not",
+      "rows": [
+       17,
+       20
+      ],
+      "why": "Lupus has no cure, although symptoms can improve with early treatment."
+     }
+    ],
+    "idea": "Biological or immunosuppressant medicines are sometimes used for severe lupus to help calm or control the immune system."
+   },
+   {
+    "id": "sle-smoking-sunlight-advice",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "How lupus is managed",
+    "stem": "A person with lupus smokes and often sits in direct sunlight. She asks what to change.",
+    "task": "Which advice applies to her?",
+    "options": [
+     {
+      "t": "Avoid sitting in direct sunlight and continue smoking",
+      "role": "do not",
+      "rows": [
+       18,
+       19
+      ],
+      "why": "Avoiding direct sunlight is advised. Smoking makes lupus worse, so it is important to stop."
+     },
+     {
+      "t": "Stop smoking and continue sitting in direct sunlight",
+      "role": "do not",
+      "rows": [
+       18,
+       19
+      ],
+      "why": "Stopping smoking is important. People with lupus should also avoid sitting in direct sunlight."
+     },
+     {
+      "t": "Stop smoking and avoid sitting in direct sunlight",
+      "role": "key",
+      "rows": [
+       18,
+       19
+      ]
+     }
+    ],
+    "idea": "Smoking makes lupus worse. A person with lupus should stop smoking and avoid sitting in direct sunlight."
+   },
+   {
+    "id": "sle-pregnancy-planning",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How lupus is managed",
+    "stem": "A woman with lupus takes regular medicines and wants to become pregnant.",
+    "task": "What is the advised next step?",
+    "options": [
+     {
+      "t": "Change her current medicines herself before seeing a doctor",
+      "role": "do not",
+      "rows": [
+       21
+      ],
+      "why": "A doctor should check whether her medicines need to be changed as part of the discussion before pregnancy."
+     },
+     {
+      "t": "Discuss pregnancy risks and medicines with a doctor before trying",
+      "role": "key",
+      "rows": [
+       21
+      ]
+     },
+     {
+      "t": "Wait for a confirmed pregnancy to discuss the risks with a doctor",
+      "role": "do not",
+      "rows": [
+       21
+      ],
+      "why": "Lupus can cause complications in pregnancy. A doctor should be seen before trying to conceive."
+     }
+    ],
+    "idea": "Lupus can cause complications in pregnancy. See a doctor before trying to get pregnant to discuss risks and whether medicines need changing."
+   }
+  ],
+  "cards": [
+   {
+    "id": "lupus-autoimmune-target",
+    "kind": "why",
+    "front": "In lupus, what does the immune system attack?",
+    "back": "Healthy parts of the body.",
+    "rows": [
+     3
+    ],
+    "story_step": "What lupus is"
+   },
+   {
+    "id": "lupus-contagious",
+    "kind": "trap",
+    "front": "What should you tell someone who worries they could catch lupus from another person?",
+    "back": "Lupus is not contagious.",
+    "rows": [
+     4
+    ],
+    "story_step": "What lupus is"
+   },
+   {
+    "id": "lupus-possible-causes",
+    "kind": "recall",
+    "front": "How well are the causes of lupus understood?",
+    "back": "They are not fully understood.",
+    "rows": [
+     5
+    ],
+    "story_step": "What lupus is"
+   },
+   {
+    "id": "lupus-more-common-backgrounds",
+    "kind": "recall",
+    "front": "In women of which backgrounds is lupus more common?",
+    "back": "African, Caribbean, Asian or Chinese backgrounds.",
+    "rows": [
+     6
+    ],
+    "story_step": "What lupus is"
+   },
+   {
+    "id": "lupus-fatigue-rest",
+    "kind": "trap",
+    "front": "How does rest affect the extreme tiredness that can occur in lupus?",
+    "back": "The tiredness does not go away, however much the person rests.",
+    "rows": [
+     7
+    ],
+    "story_step": "How symptoms and flares vary"
+   },
+   {
+    "id": "lupus-rash-after-sun",
+    "kind": "recall",
+    "front": "Where does the lupus rash that usually comes on after sun exposure often appear?",
+    "back": "Over the nose and cheeks.",
+    "rows": [
+     7
+    ],
+    "story_step": "How symptoms and flares vary"
+   },
+   {
+    "id": "lupus-remission",
+    "kind": "recall",
+    "front": "How long can symptoms get worse for during a lupus flare before settling down?",
+    "back": "A few weeks, sometimes longer.",
+    "rows": [
+     9
+    ],
+    "story_step": "How symptoms and flares vary"
+   },
+   {
+    "id": "lupus-constant-symptoms",
+    "kind": "trap",
+    "front": "What symptom pattern can some people with lupus have instead of noticeable periods of flare and remission?",
+    "back": "Their symptoms can stay constant.",
+    "rows": [
+     10
+    ],
+    "story_step": "How symptoms and flares vary"
+   },
+   {
+    "id": "lupus-severe-severity",
+    "kind": "why",
+    "front": "What makes severe lupus potentially life-threatening?",
+    "back": "Inflammation can cause severe damage to the heart, lungs, brain or kidneys.",
+    "rows": [
+     11
+    ],
+    "story_step": "How severity differs"
+   },
+   {
+    "id": "lupus-diagnostic-overlap",
+    "kind": "why",
+    "front": "Why can lupus be difficult to diagnose from symptoms?",
+    "back": "Its symptoms can resemble those of other conditions.",
+    "rows": [
+     12
+    ],
+    "story_step": "How doctors assess and monitor lupus"
+   },
+   {
+    "id": "lupus-when-to-image",
+    "kind": "recall",
+    "front": "When might a person being assessed for lupus be referred for X-rays or scans of the heart, kidneys or other organs?",
+    "back": "If the doctor thinks those organs may be affected.",
+    "rows": [
+     14
+    ],
+    "story_step": "How doctors assess and monitor lupus"
+   },
+   {
+    "id": "lupus-kidney-urine",
+    "kind": "recall",
+    "front": "What kind of test can be used during regular checks for kidney problems in confirmed lupus?",
+    "back": "A urine test.",
+    "rows": [
+     15
+    ],
+    "story_step": "How doctors assess and monitor lupus"
+   },
+   {
+    "id": "lupus-hydroxychloroquine",
+    "kind": "recall",
+    "front": "Which medicine may be used for fatigue and skin and joint problems in lupus?",
+    "back": "Hydroxychloroquine.",
+    "rows": [
+     16
+    ],
+    "story_step": "How lupus is managed"
+   },
+   {
+    "id": "lupus-steroid-role",
+    "kind": "recall",
+    "front": "Which type of lupus medicine, available as tablets, injections and creams, can be used for kidney inflammation and rashes?",
+    "back": "Steroids.",
+    "rows": [
+     16
+    ],
+    "story_step": "How lupus is managed"
+   },
+   {
+    "id": "lupus-severe-immune-medicine",
+    "kind": "recall",
+    "front": "Which types of medicine are sometimes used to calm or control the immune system in severe lupus?",
+    "back": "Immunosuppressant or biological medicines.",
+    "rows": [
+     17
+    ],
+    "story_step": "How lupus is managed"
+   },
+   {
+    "id": "lupus-smoking",
+    "kind": "why",
+    "front": "Why is it important for a person with lupus to stop smoking?",
+    "back": "Smoking makes lupus worse.",
+    "rows": [
+     18
+    ],
+    "story_step": "How lupus is managed"
+   },
+   {
+    "id": "lupus-early-treatment",
+    "kind": "trap",
+    "front": "What can happen to lupus symptoms if treatment starts early?",
+    "back": "Symptoms can improve.",
+    "rows": [
+     20
+    ],
+    "story_step": "How lupus is managed"
+   },
+   {
+    "id": "lupus-pregnancy-planning",
+    "kind": "recall",
+    "front": "When should a person with lupus who is planning pregnancy see a doctor to discuss risks and review their medicines?",
+    "back": "Before trying to get pregnant.",
+    "rows": [
+     21
+    ],
+    "story_step": "How lupus is managed"
+   }
+  ]
+ }
+};

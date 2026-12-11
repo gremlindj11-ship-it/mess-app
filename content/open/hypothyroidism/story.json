@@ -1,0 +1,120 @@
+{
+  "topic": "Hypothyroidism",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
+  "covers": "It covers what an underactive thyroid is, its causes, how TSH and T4 show it, treatment with levothyroxine, pregnancy and complications.",
+  "not_covered": "The gaps list the symptoms (not yet agreed), who gets Hashimoto disease (held by the figures check), and thyroid antibodies.",
+  "idea": "In hypothyroidism the thyroid gland produces insufficient hormones, most often because of Hashimoto disease; TSH rises as the gland fails, and treatment replaces the missing hormone with levothyroxine.",
+  "idea_rows": [
+    2,
+    9,
+    7,
+    15
+  ],
+  "steps": [
+    {
+      "h": "A gland that makes too little",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2
+        },
+        {
+          "row": 9
+        },
+        {
+          "row": 11,
+          "short": "Other causes include thyroiditis, neck surgery or radiotherapy, treatment of an overactive thyroid, too little iodine in the diet (rare in the UK) and some medicines."
+        }
+      ]
+    },
+    {
+      "h": "Reading the blood tests",
+      "bridge": "TSH is the most sensitive marker of thyroid status.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 4
+        },
+        {
+          "row": 5
+        },
+        {
+          "row": 6
+        },
+        {
+          "row": 15,
+          "short": "TSH rises as T4 falls (negative feedback). Overt hypothyroidism: high TSH, low free T4. Subclinical: high TSH, normal free T4."
+        },
+        {
+          "row": 16
+        }
+      ]
+    },
+    {
+      "h": "Replacing the hormone",
+      "bridge": "Hypothyroidism is usually treated by replacing the missing thyroid hormone with levothyroxine tablets.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 7,
+          "short": "It is usually treated by replacing the missing hormone with levothyroxine tablets, generally for life; people should be able to live a normal life."
+        },
+        {
+          "row": 8,
+          "short": "People on levothyroxine have regular blood tests to check the dose; the wrong dose can cause nausea, diarrhoea, headache or sleep problems."
+        },
+        {
+          "row": 17
+        }
+      ]
+    },
+    {
+      "h": "Pregnancy and complications",
+      "bridge": "Properly treated hypothyroidism is usually not serious.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 14,
+          "short": "People who are pregnant or planning pregnancy should tell their GP: the levothyroxine dose will likely change, and untreated disease raises risks such as pre-eclampsia and miscarriage."
+        },
+        {
+          "row": 12,
+          "short": "Properly treated, it is usually not serious; no treatment or the wrong dose may raise the risk of heart problems and osteoporosis."
+        },
+        {
+          "row": 13
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Underactive thyroid",
+          "url": "https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Hashimoto disease is the main UK cause of hypothyroidism.",
+    "TSH is the most sensitive marker: high TSH with low free T4 is overt hypothyroidism.",
+    "Treatment is levothyroxine, generally for life, with blood tests to check the dose."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Symptoms of an underactive thyroid"
+    },
+    {
+      "t": "Who gets Hashimoto disease"
+    },
+    {
+      "t": "Thyroid antibodies"
+    }
+  ]
+}
