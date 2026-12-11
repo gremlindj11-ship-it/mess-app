@@ -1,0 +1,150 @@
+{
+  "topic": "Giant cell arteritis",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0",
+  "covers": "It covers what giant cell arteritis is, its symptoms, why it is urgent, tests, steroid treatment and other medicines.",
+  "not_covered": "The gaps list the age it affects, ESR and CRP, and the main symptoms (held by the figures check).",
+  "idea": "Giant cell arteritis is inflammation of arteries, especially at the temples; without quick treatment it can cause stroke and blindness, so steroids such as prednisolone are started before the diagnosis is confirmed.",
+  "idea_rows": [
+    2,
+    6,
+    10
+  ],
+  "steps": [
+    {
+      "h": "Inflamed arteries",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2
+        },
+        {
+          "row": 4
+        },
+        {
+          "row": 5
+        }
+      ]
+    },
+    {
+      "h": "Why it is urgent",
+      "bridge": "Without quick treatment it can cause stroke and blindness.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6
+        },
+        {
+          "row": 9
+        }
+      ]
+    },
+    {
+      "h": "Tests",
+      "bridge": "A GP examines the temples and arranges tests and a specialist.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 7
+        },
+        {
+          "row": 8
+        }
+      ]
+    },
+    {
+      "h": "Steroids first",
+      "bridge": "Treatment starts before the diagnosis is confirmed.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 10
+        },
+        {
+          "row": 11,
+          "short": "Steroids come in two stages: a high dose for a few weeks to control symptoms, then a lower dose for longer, possibly years; a few people need them for life."
+        },
+        {
+          "row": 12
+        },
+        {
+          "row": 13
+        }
+      ],
+      "flow": {
+        "cap": "Suspected giant cell arteritis",
+        "claims": [
+          6,
+          9,
+          10,
+          7
+        ],
+        "steps": [
+          {
+            "t": "Urgent GP appointment or NHS 111"
+          },
+          {
+            "ask": "Any vision problems?",
+            "paths": [
+              {
+                "if": "Yes",
+                "then": "Same-day hospital eye appointment"
+              },
+              {
+                "if": "No",
+                "then": "Blood tests and specialist referral"
+              }
+            ]
+          },
+          {
+            "t": "Steroids started before the diagnosis is confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "h": "Protecting against side effects",
+      "bridge": "Other medicines lower the risks of the condition and of long-term steroids.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Other medicines may include low-dose aspirin to lower stroke or heart attack risk, and a PPI to protect the stomach from prednisolone."
+        },
+        {
+          "row": 15,
+          "short": "A bisphosphonate may protect against osteoporosis on prednisolone, and immunosuppressants can let the steroid dose come down and help stop it returning."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Temporal arteritis",
+          "url": "https://www.nhs.uk/conditions/temporal-arteritis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Giant cell arteritis is inflamed arteries, especially at the temples.",
+    "Without quick treatment it can cause stroke and blindness.",
+    "Steroids start before the diagnosis is confirmed, and must not be stopped suddenly."
+  ],
+  "moves": [
+    {
+      "move": "schema",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The main symptoms (headache, scalp tenderness, jaw pain, vision problems)"
+    },
+    {
+      "t": "ESR and CRP"
+    },
+    {
+      "t": "Who gets it"
+    }
+  ]
+}

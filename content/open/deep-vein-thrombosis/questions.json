@@ -1,0 +1,314 @@
+{
+ "topic": "Deep vein thrombosis",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "deep-vein-thrombosis-01",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How a clot can form",
+   "stem": "A clinician considers how slowed venous flow can contribute to a clot.",
+   "task": "Which part of Virchow’s triad does this illustrate?",
+   "options": [
+    {
+     "t": "Blood flow stasis",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Hypercoagulability",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Hypercoagulability concerns clotting tendency. The change in the scenario is slowing of blood flow."
+    },
+    {
+     "t": "Endothelial injury",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Injury to the vessel lining is a different component of the triad."
+    }
+   ],
+   "idea": "Blood flow stasis is one of the three components of Virchow’s triad."
+  },
+  {
+   "id": "deep-vein-thrombosis-02",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How a clot can form",
+   "stem": "A patient who has previously had DVT asks which contraceptive pill is among the listed risk factors.",
+   "task": "Which exposure is identified?",
+   "options": [
+    {
+     "t": "The combined contraceptive pill",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Hormone replacement therapy",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "HRT is listed as a risk factor, but it is not the contraceptive pill named."
+    },
+    {
+     "t": "An oestrogen vaginal ring",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "The vaginal ring is also listed, but it is a different contraceptive method."
+    }
+   ],
+   "idea": "The combined contraceptive pill is one of the listed oestrogen-containing risk factors."
+  },
+  {
+   "id": "deep-vein-thrombosis-03",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it can show",
+   "stem": "A clinician asks a patient with suspected leg DVT about throbbing pain.",
+   "task": "Which distribution is typical?",
+   "options": [
+    {
+     "t": "One calf or thigh",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Both calves or thighs equally",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Pain rarely affects both legs."
+    },
+    {
+     "t": "One arm with a local clot",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "An arm clot sometimes causes local symptoms. The question concerns leg DVT."
+    }
+   ],
+   "idea": "The pain usually affects one leg and is usually felt in the calf or thigh."
+  },
+  {
+   "id": "deep-vein-thrombosis-04",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it can show",
+   "stem": "A person with brown skin has new painful leg swelling and a clinician suspects DVT.",
+   "task": "Which additional finding can be harder to see?",
+   "options": [
+    {
+     "t": "A change in skin colour",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Swelling of the affected leg",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "Swelling can occur, but the reduced visibility described in the statement concerns skin colour changes."
+    },
+    {
+     "t": "Swelling of superficial veins",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Swollen veins can occur, but the statement identifies colour changes as harder to see."
+    }
+   ],
+   "idea": "Red, blue or darkened skin around the painful area can be harder to see on brown or black skin."
+  },
+  {
+   "id": "deep-vein-thrombosis-05",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it can show",
+   "stem": "A patient with a confirmed DVT has erythema over the affected area.",
+   "task": "Which condition can DVT occasionally resemble because of the erythema?",
+   "options": [
+    {
+     "t": "Cellulitis",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Pulmonary embolism can follow a clot travelling to the lungs. Cellulitis is the mimic described for erythema."
+    },
+    {
+     "t": "Post-thrombotic syndrome",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Ongoing leg swelling and pain after DVT can signal risk of post-thrombotic syndrome. Erythema is described as a reason DVT may mimic cellulitis."
+    }
+   ],
+   "idea": "DVT can occasionally mimic cellulitis by causing erythema."
+  },
+  {
+   "id": "deep-vein-thrombosis-06",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When to get help",
+   "stem": "A person with a painful swollen calf suspects DVT. They have neither chest pain nor shortness of breath.",
+   "task": "What help does the advice recommend?",
+   "options": [
+    {
+     "t": "An urgent GP appointment or NHS 111",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Call 999 or go to A&E immediately",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "The emergency advice quoted applies when DVT symptoms are accompanied by chest pain or shortness of breath."
+    },
+    {
+     "t": "Wait for a routine GP appointment",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "The advice is to seek an urgent GP appointment or NHS 111."
+    }
+   ],
+   "idea": "Suspected DVT needs an urgent GP appointment or help from NHS 111."
+  },
+  {
+   "id": "deep-vein-thrombosis-08",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How ultrasound looks for a clot",
+   "stem": "A sonographer performs complete duplex ultrasound for suspected acute DVT.",
+   "task": "Which length of vein is compressed in this protocol?",
+   "options": [
+    {
+     "t": "From the inguinal ligament to the ankle",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "From the inguinal ligament to the knee",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "The compression extends to the ankle."
+    },
+    {
+     "t": "From the knee to the ankle only",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "The compression starts at the inguinal ligament."
+    }
+   ],
+   "idea": "Complete duplex ultrasound compresses the deep veins from the inguinal ligament to the ankle."
+  },
+  {
+   "id": "deep-vein-thrombosis-09",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can follow a DVT",
+   "stem": "An ultrasound report localises a DVT and the clinician considers its potential to embolise.",
+   "task": "Which isolated site is associated with greater risk?",
+   "options": [
+    {
+     "t": "The popliteal vein",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "The posterior tibial vein",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "It is one of the distal calf veins."
+    },
+    {
+     "t": "The anterior tibial vein",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "It is one of the distal calf veins."
+    }
+   ],
+   "idea": "Proximal DVT is far more likely to embolise than DVT confined to the distal calf veins."
+  },
+  {
+   "id": "deep-vein-thrombosis-10",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can follow a DVT",
+   "stem": "A patient continues to have leg swelling and pain despite anticoagulation for DVT.",
+   "task": "Which later problem are they at risk of?",
+   "options": [
+    {
+     "t": "Post-thrombotic syndrome",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "A presentation mimicking cellulitis",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "DVT can mimic cellulitis through erythema. Persistent pain and swelling despite anticoagulation is linked to risk of post-thrombotic syndrome."
+    },
+    {
+     "t": "A pulmonary embolism explaining the persistent swelling",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Pulmonary embolism is clot travel to the lungs. The agreed statement on persistent symptoms identifies risk of post-thrombotic syndrome."
+    }
+   ],
+   "idea": "People with persistent leg pain and swelling despite anticoagulation are at risk of post-thrombotic syndrome."
+  }
+ ]
+}
