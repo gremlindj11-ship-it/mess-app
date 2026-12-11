@@ -1,0 +1,151 @@
+{
+ "topic": "Deep vein thrombosis",
+ "shape": "presentation",
+ "writer": "gpt",
+ "from": "the agreed open-source statements",
+ "covers": "It covers aetiology, symptoms, help-seeking, ultrasound and complications.",
+ "not_covered": "The gaps list topics outside the agreed statements.",
+ "idea": "A deep vein thrombosis is a clot in a vein, usually in the leg. Proximal clots are far more likely to embolise than clots confined to distal calf veins.",
+ "idea_rows": [
+  2,
+  3
+ ],
+ "steps": [
+  {
+   "h": "How a clot can form",
+   "section": "Pathophysiology",
+   "pts": [
+    {
+     "row": 2
+    },
+    {
+     "row": 4
+    },
+    {
+     "row": 12,
+     "short": "DVT is more likely after prior DVT, with HRT, combined pill or oestrogen contraception (e.g. patch/ring), or with cancer or heart failure."
+    }
+   ]
+  },
+  {
+   "h": "How it can show",
+   "section": "Presentation",
+   "bridge": "A clot in the leg can cause pain and swelling.",
+   "pts": [
+    {
+     "row": 5
+    },
+    {
+     "row": 6,
+     "short": "Leg DVT can cause swollen veins and red, blue or darker skin around the painful area, which may be harder to see on brown or black skin."
+    },
+    {
+     "row": 8
+    },
+    {
+     "row": 9
+    }
+   ]
+  },
+  {
+   "h": "When to get help",
+   "section": "Management",
+   "bridge": "Chest pain or shortness of breath changes the urgency in someone with DVT symptoms.",
+   "pts": [
+    {
+     "row": 16
+    },
+    {
+     "row": 17
+    }
+   ],
+   "table": {
+    "cap": "When to seek help",
+    "head": [
+     "Situation",
+     "Action"
+    ],
+    "rows": [
+     [
+      "Suspected DVT",
+      "Urgent GP appointment or NHS 111"
+     ],
+     [
+      "DVT symptoms with chest pain or shortness of breath",
+      "Call 999 or go to A&E"
+     ]
+    ],
+    "claims": [
+     16,
+     17
+    ],
+    "rule": "Chest pain or shortness of breath with DVT symptoms calls for emergency help."
+   }
+  },
+  {
+   "h": "How ultrasound looks for a clot",
+   "section": "Investigations",
+   "bridge": "Complete duplex ultrasound is the preferred venous ultrasound protocol for diagnosing acute DVT.",
+   "pts": [
+    {
+     "row": 14,
+     "short": "Preferred in acute DVT: complete duplex US. Deep vein compression inguinal ligament to ankle; common femoral/popliteal Doppler. Pooled sens 94%, spec 97.3%."
+    }
+   ]
+  },
+  {
+   "h": "What can follow a DVT",
+   "section": "Complications",
+   "bridge": "A DVT can be serious because a clot can travel to the lungs.",
+   "pts": [
+    {
+     "row": 13
+    },
+    {
+     "row": 3,
+     "short": "Popliteal/femoral/iliac DVT embolises far more often than isolated below-knee calf DVT (peroneal, posterior/anterior tibial and muscular veins)."
+    },
+    {
+     "row": 22
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "Throbbing calf or thigh pain and swelling typically affect one leg.",
+  "With DVT symptoms and chest pain or shortness of breath, the advice is to call 999 or go to A&E."
+ ],
+ "remember_rows": [
+  [
+   5
+  ],
+  [
+   17
+  ]
+ ],
+ "gaps": [
+  {
+   "t": "Clinical probability scoring, D-dimer thresholds and repeat ultrasound pathways"
+  },
+  {
+   "t": "Anticoagulant choice, dose and duration"
+  },
+  {
+   "t": "Prevention and management of post-thrombotic syndrome"
+  }
+ ],
+ "moves": [
+  {
+   "move": "illness script",
+   "step": 2
+  },
+  {
+   "move": "tell apart",
+   "step": 3
+  },
+  {
+   "move": "cause first",
+   "step": 5
+  }
+ ]
+}
