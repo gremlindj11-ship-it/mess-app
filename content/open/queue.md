@@ -175,3 +175,4 @@ Saved so a figure in an agreed row can be matched in a second allowed source (co
 | sarcoidosis | Sarcoidosis | wikipedia-sarcoidosis |
 | stroke | Stroke | wikipedia-stroke |
 | systemic-lupus-erythematosus | Systemic lupus erythematosus | wikipedia-lupus |
+| aortic-stenosis | Aortic stenosis (figures) | pmc12653840, pmc12685832, pmc13128192, pmc13355856, pmc13412188, pmc13473407, pmc13739349, wikipedia-aortic-stenosis |
