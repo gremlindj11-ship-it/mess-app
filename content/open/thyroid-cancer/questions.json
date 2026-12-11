@@ -1,0 +1,220 @@
+{
+  "topic": "Thyroid cancer",
+  "writer": "claude",
+  "written": "2026-12-09",
+  "questions": [
+    {
+      "id": "tc-type-ret",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Medullary: the C-cell cancer",
+      "stem": "A man has a thyroid cancer. His blood calcitonin and CEA are raised, and genetic testing finds a RET mutation.",
+      "task": "Which type of thyroid cancer is most likely?",
+      "options": [
+        {
+          "t": "Medullary thyroid cancer",
+          "role": "key",
+          "rows": [
+            23,
+            61
+          ]
+        },
+        {
+          "t": "Papillary thyroid cancer",
+          "role": "elsewhere",
+          "rows": [
+            23,
+            61
+          ],
+          "why": "Calcitonin and CEA are markers for medullary cancer, and RET mutations account for most medullary cancers, not papillary."
+        },
+        {
+          "t": "Follicular thyroid cancer",
+          "role": "elsewhere",
+          "rows": [
+            23,
+            61
+          ],
+          "why": "Calcitonin and CEA are markers for medullary cancer, and RET mutations account for most medullary cancers, not follicular."
+        },
+        {
+          "t": "Primary thyroid lymphoma",
+          "role": "elsewhere",
+          "rows": [
+            23,
+            37
+          ],
+          "why": "Thyroid lymphoma presents as a painless, rapidly growing mass; RET mutations point to medullary cancer."
+        }
+      ],
+      "idea": "Calcitonin and CEA are markers for medullary thyroid cancer, and RET mutations account for most medullary cancers."
+    },
+    {
+      "id": "tc-type-anaplastic",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Anaplastic and lymphoma: the fast-growing lumps",
+      "stem": "A man has a very aggressive, undifferentiated thyroid cancer. His neck mass has grown rapidly and presses on nearby structures, so he has difficulty swallowing and is breathless.",
+      "task": "Which type of thyroid cancer is most likely?",
+      "options": [
+        {
+          "t": "Anaplastic thyroid cancer",
+          "role": "key",
+          "rows": [
+            29,
+            31
+          ]
+        },
+        {
+          "t": "Papillary thyroid cancer",
+          "role": "elsewhere",
+          "rows": [
+            8,
+            14,
+            29
+          ],
+          "why": "Papillary, like follicular, is a differentiated cancer; anaplastic is the undifferentiated one."
+        },
+        {
+          "t": "Follicular thyroid cancer",
+          "role": "elsewhere",
+          "rows": [
+            14,
+            29
+          ],
+          "why": "Follicular is a differentiated cancer; anaplastic is the undifferentiated one."
+        },
+        {
+          "t": "Medullary thyroid cancer",
+          "role": "elsewhere",
+          "rows": [
+            21,
+            29
+          ],
+          "why": "Medullary cancer is a neuroendocrine cancer from the C cells; anaplastic is the undifferentiated cancer of the follicular cells."
+        }
+      ],
+      "idea": "Anaplastic thyroid cancer is a very rare but very aggressive undifferentiated cancer that presents as a rapidly growing neck mass pressing on nearby structures."
+    },
+    {
+      "id": "tc-follicular-proof",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Which type is it?",
+      "stem": "A needle sample from a woman's thyroid nodule shows follicular cells. The report says it could be a follicular adenoma or a follicular thyroid cancer.",
+      "task": "Which finding would confirm follicular thyroid cancer?",
+      "options": [
+        {
+          "t": "Capsular and vascular invasion",
+          "role": "key",
+          "rows": [
+            17,
+            18
+          ]
+        },
+        {
+          "t": "Follicular cells on cytology",
+          "role": "elsewhere",
+          "rows": [
+            17
+          ],
+          "why": "Cytology alone cannot tell follicular cancer apart from a follicular adenoma."
+        },
+        {
+          "t": "A raised calcitonin level",
+          "role": "elsewhere",
+          "rows": [
+            61
+          ],
+          "why": "Calcitonin is a marker for medullary thyroid cancer, not follicular cancer."
+        },
+        {
+          "t": "A raised thyroglobulin level",
+          "role": "elsewhere",
+          "rows": [
+            58
+          ],
+          "why": "Thyroglobulin is used as a marker after thyroidectomy; it does not separate cancer from adenoma here."
+        }
+      ],
+      "idea": "Follicular thyroid cancer can't be told apart from a follicular adenoma on cytology; it is diagnosed on pathology showing capsular and vascular invasion."
+    },
+    {
+      "id": "tc-tg-detected",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "Markers after treatment",
+      "stem": "A woman had a total thyroidectomy for papillary thyroid cancer. At follow-up, thyroglobulin is detected in her blood.",
+      "task": "What does this finding most likely suggest?",
+      "options": [
+        {
+          "t": "Remaining thyroid tissue or cancer",
+          "role": "key",
+          "rows": [
+            58
+          ]
+        },
+        {
+          "t": "A new anaplastic thyroid cancer",
+          "role": "elsewhere",
+          "rows": [
+            31,
+            58
+          ],
+          "why": "Anaplastic cancer presents as a rapidly growing neck mass; detected thyroglobulin after thyroidectomy suggests remaining thyroid tissue or cancer."
+        },
+        {
+          "t": "A new medullary thyroid cancer",
+          "role": "elsewhere",
+          "rows": [
+            61
+          ],
+          "why": "Medullary cancer is followed with calcitonin and CEA, not thyroglobulin."
+        }
+      ],
+      "idea": "Thyroglobulin detected after thyroidectomy suggests remaining thyroid tissue or cancer that has persisted or come back; the trend over time is more accurate than one level."
+    },
+    {
+      "id": "tc-ret-carrier",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "Medullary: the C-cell cancer",
+      "stem": "A young woman's father had medullary thyroid cancer as part of MEN2. Genetic testing shows she carries his RET mutation.",
+      "task": "Which treatment may be offered to prevent cancer?",
+      "options": [
+        {
+          "t": "Surgery to remove the thyroid",
+          "role": "key",
+          "rows": [
+            25
+          ]
+        },
+        {
+          "t": "Radioactive iodine treatment",
+          "role": "elsewhere",
+          "rows": [
+            53
+          ],
+          "why": "Radioactive iodine is given after surgery or when cancer has come back or spread to another part of the body, not to prevent cancer."
+        },
+        {
+          "t": "Thyroid hormone tablets alone",
+          "role": "elsewhere",
+          "rows": [
+            52
+          ],
+          "why": "Hormone tablets replace thyroid hormones after the thyroid is removed; they are not the preventive treatment."
+        },
+        {
+          "t": "Targeted cancer medicines",
+          "role": "elsewhere",
+          "rows": [
+            54
+          ],
+          "why": "Targeted medicines are for cancer that has spread to another part of the body, or when other treatments don't work."
+        }
+      ],
+      "idea": "A person with a family history of medullary thyroid cancer or MEN2 who carries a RET mutation may have preventive surgery to remove the thyroid."
+    }
+  ]
+}
