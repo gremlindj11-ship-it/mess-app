@@ -175,3 +175,4 @@ Saved so a figure in an agreed row can be matched in a second allowed source (co
 | sarcoidosis | Sarcoidosis | wikipedia-sarcoidosis |
 | stroke | Stroke | wikipedia-stroke |
 | systemic-lupus-erythematosus | Systemic lupus erythematosus | wikipedia-lupus |
+| hyperlipidaemia | Hyperlipidaemia (figures) | pmc13645037, wikipedia-phytosterol |
