@@ -1,0 +1,383 @@
+{
+ "id": "pmc13299267",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC13299267",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13299267/fullTextXML",
+ "doi": "10.3390/ijms27125222",
+ "title": "Identification of ANC-3 as a Novel Therapeutic Candidate for Anaplastic Thyroid Cancer Through Drug Screening and Multi-Platform Validation",
+ "authors": "Tsagaankhuu D, Baek H, Choi J et al",
+ "journal": "International Journal of Molecular Sciences",
+ "year": "2026",
+ "updated": "2026-06-09",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license.",
+ "credit": "Tsagaankhuu D, Baek H, Choi J et al. Identification of ANC-3 as a Novel Therapeutic Candidate for Anaplastic Thyroid Cancer Through Drug Screening and Multi-Platform Validation. International Journal of Molecular Sciences. 2026. https://doi.org/10.3390/ijms27125222. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-11",
+ "sha256": "8ad0749b167953af4f2e3a5c0a832ee662a7b73bc33289da3e44a1d0f1204158",
+ "sentences": 116,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Anaplastic thyroid carcinoma (ATC) is a rare but highly aggressive malignancy characterized by rapid progression, early metastasis, and extremely poor survival outcomes.",
+    "Effective therapeutic options remain limited, highlighting the need for efficient and biologically relevant preclinical drug-discovery platforms.",
+    "In this study, high-throughput compound screening using human ATC cell lines identified ANC-3 as a potential anticancer candidate.",
+    "Its antitumor activity was evaluated through cytotoxicity and functional assays, zebrafish xenograft validation with live fluorescence imaging, colony-formation assays, and bulk RNA sequencing with pathway enrichment analyses.",
+    "ANC-3 demonstrated consistent antitumor effects by significantly inhibiting cell viability, migration, invasion, and clonogenic survival, while also suppressing tumor growth in zebrafish xenograft models.",
+    "Transcriptomic analyses revealed modulation of multiple oncogenic pathways, including MAPK, Ras, and NF-κB signaling.",
+    "Collectively, these findings support zebrafish xenograft-based screening as a rapid and scalable platform for ATC drug discovery and suggest ANC-3 as a promising multi-pathway inhibitor warranting further preclinical development."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Anaplastic thyroid carcinoma (ATC) is a rare but nearly universally fatal malignancy originating from thyroid follicular cells and represents the most aggressive form of thyroid cancer .",
+    "Although ATC accounts for only 1–2% of thyroid carcinomas, it contributes disproportionately to thyroid cancer-related mortality, with a median overall survival of approximately 5–6 months after diagnosis .",
+    "The American Joint Committee on Cancer classifies all ATCs as stage IV disease regardless of tumor size or metastatic status, reflecting its intrinsically aggressive biology .",
+    "Clinically, ATC is characterized by rapid local invasion, early distant metastasis, and resistance to conventional therapies, and its prognosis has remained largely unchanged over recent decades despite advances in differentiated thyroid carcinoma management ."
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Molecular evidence suggests that many ATCs arise through dedifferentiation of pre-existing differentiated thyroid carcinoma via accumulation of additional genetic alterations .",
+    "Genomic studies demonstrate retention of early driver mutations such as BRAF or RAS, accompanied by high-risk alterations including TP53, TERT promoter mutations, and dysregulation of the PI3K–AKT–mTOR pathway, which together contribute to genomic instability and aggressive tumor behavior .",
+    "Current treatment strategies rely on multimodal approaches, including surgery, radiotherapy, and systemic therapy when feasible; however, survival benefits remain modest .",
+    "Although BRAF/MEK-targeted therapy has improved outcomes in BRAFV600E-mutated ATC, its applicability is limited to a molecular subset of patients, and resistance frequently develops ."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Given the fulminant clinical course and limited therapeutic efficacy, there is a critical need for efficient preclinical platforms capable of identifying novel therapeutic agents and rational drug combinations.",
+    "Conventional in vitro systems fail to recapitulate tumor heterogeneity and microenvironmental complexity, whereas mammalian in vivo models are resource-intensive and poorly suited for rapid screening .",
+    "In this context, zebrafish xenograft models have emerged as a promising intermediate platform that enables rapid tumor engraftment, real-time visualization of tumor behavior, and high-throughput drug evaluation .",
+    "These characteristics make zebrafish systems particularly attractive for early-stage therapeutic prioritization in highly aggressive cancers such as ATC ."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "In this study, we aimed to identify novel anticancer candidates through high-efficiency drug screening using the ATC-derived SNU80 cell line and to validate the antitumor efficacy of the selected compound, ANC-3, using integrative in vitro functional assays, a zebrafish xenograft model, and transcriptomic analyses.",
+    "We further sought to elucidate the molecular mechanisms underlying its anticancer activity by examining global gene-expression changes and pathway-level modulation associated with ATC progression."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "2. Results > 2.1. Identification of ANC-3 Through Drug Screening in ATC Cells",
+   "kind": "p",
+   "s": [
+    "To identify effective anticancer candidates, compounds potentially associated with cancer-related signaling pathways were first selected based on drug annotation data from the MedChemExpress (MCE) compound library, and a total of 46 compounds were chosen for screening in SNU80 cells using a Cell Counting Kit-8 (CCK-8)-based cell viability assay.",
+    "Their effects on cell viability were evaluated (Figure 1 A), and six compounds were found to significantly reduce cell viability (Table 1).",
+    "Among these, two compounds (No. 15 and No. 26), which had been previously reported to possess anticancer activity, were excluded to prioritize novel candidates.",
+    "The remaining four compounds were designated ANC-1 to ANC-4 ."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "2. Results > 2.1. Identification of ANC-3 Through Drug Screening in ATC Cells",
+   "kind": "p",
+   "s": [
+    "Subsequent dose- and time-dependent analyses were performed to further assess the anticancer effects of these candidates.",
+    "Three compounds, excluding ANC-2, significantly reduced SNU80 cell viability, with ANC-3 exhibiting the strongest inhibitory effect among the selected candidates (Figure 1 B).",
+    "These findings suggest that a mechanism-guided selection strategy based on the MCE library can be effective for identifying novel anticancer compounds, and support ANC-3 as a promising lead candidate for further functional and mechanistic investigations."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "2. Results > 2.2. Toxicity Evaluation of ANC Compounds in Zebrafish Larvae",
+   "kind": "p",
+   "s": [
+    "To assess in vivo toxicity, zebrafish larvae at 72 h post-fertilization (hpf) were treated with increasing concentrations of ANC compounds for 72 h (Figure 2 A).",
+    "Survival analysis showed that ANC-1, ANC-3, and ANC-4 did not significantly affect zebrafish viability across tested concentrations, indicating low toxicity (Figure 2 B–D).",
+    "These results suggest that ANC-3 is a safe candidate for further in vivo evaluation."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "2. Results > 2.3. ANC-3 Suppresses Tumor Growth in Zebrafish Xenograft Model",
+   "kind": "p",
+   "s": [
+    "To investigate the antitumor effect of ANC-3 in vivo, a zebrafish xenograft model was established.",
+    "Fluorescently labeled SNU80 cells were injected into zebrafish embryos, and tumor growth was monitored at 1 day post-injection (dpi) and 4 dpi (Figure 3 A).",
+    "ANC-3 treatment significantly reduced tumor fluorescence intensity compared to the control group.",
+    "Quantitative analysis confirmed a marked decrease in tumor size in ANC-3-treated embryos (Figure 3 B)."
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "2. Results > 2.4. ANC-3 Inhibits Migration and Invasion of ATC Cells",
+   "kind": "p",
+   "s": [
+    "The effect of ANC-3 on cell motility was evaluated using migration and invasion assays.",
+    "ANC-3 treatment markedly reduced the number of migrated and invaded SNU80 cells compared to control conditions (Figure 4 A).",
+    "Quantitative analysis confirmed a significant decrease in both migration and invasion abilities following ANC-3 treatment (Figure 4 B,C)."
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "2. Results > 2.5. ANC-3 Suppresses Clonogenic Capacity of SNU80 Cells",
+   "kind": "p",
+   "s": [
+    "Colony formation assays were conducted to assess the long-term proliferative and clonogenic potential of anaplastic thyroid cancer cells following ANC-3 treatment.",
+    "Compared with untreated control cells, ANC-3-treated cells exhibited a marked reduction in both the number and size of colonies formed, indicating substantial impairment of long-term survival and reproductive capacity (Figure 5 A).",
+    "In addition to suppressing colony initiation, ANC-3 treatment significantly limited sustained clonal expansion, resulting in fewer surviving colonies with reduced growth potential.",
+    "Quantitative analysis confirmed a significant decrease in colony numbers in the ANC-3-treated group relative to controls, demonstrating robust inhibition of clonogenic survival (Figure 5 B).",
+    "These findings suggest that ANC-3 effectively suppresses the long-term proliferative potential of ATC cells and may impair tumor regrowth capacity."
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "2. Results > 2.6. Transcriptomic Profiling Reveals Molecular Mechanisms of ANC-3",
+   "kind": "p",
+   "s": [
+    "To elucidate the molecular mechanisms underlying the antitumor effects of ANC-3, bulk RNA sequencing was performed in ANC-3-treated SNU80 cells compared with untreated controls.",
+    "Differential gene expression analysis identified substantial transcriptomic alterations, including 1483 upregulated and 2672 downregulated genes (|FC| > 2, adjusted p < 0.05) (Figure 6 A), which were further visualized by volcano plot analysis (Figure 6 B).",
+    "Gene Ontology analysis of molecular function revealed significant enrichment of genes associated with transcription regulator activity, DNA binding, sequence-specific double-stranded DNA binding, transcription factor activity, and RNA polymerase II regulatory region binding, suggesting that ANC-3 broadly affects transcriptional regulatory programs (Figure 6 C).",
+    "KEGG pathway enrichment analysis further demonstrated significant modulation of multiple cancer-related signaling pathways, including MAPK, Ras, TNF, NF-κB, and IL-17 signaling pathways, as well as pathways associated with viral infection, apoptosis-related signaling, and hepatocellular carcinoma (Figure 6 D).",
+    "Collectively, these findings suggest that ANC-3 exerts its antitumor activity through multi-target modulation of diverse oncogenic and inflammatory signaling networks."
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "3. Discussion",
+   "kind": "p",
+   "s": [
+    "ATC is one of the most aggressive and lethal malignancies, characterized by rapid progression, high metastatic potential, and resistance to conventional therapies .",
+    "Despite advances in targeted therapies, effective treatment options for ATC remain limited, underscoring the urgent need for novel therapeutic agents ."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "3. Discussion",
+   "kind": "p",
+   "s": [
+    "In this study, we performed a targeted drug screening approach and identified ANC-3 as a potent inhibitor of ATC cell viability.",
+    "Among 46 selected compounds enriched for cancer-related signaling pathways, ANC-3 exhibited the most pronounced cytotoxic effect in SNU80 cells.",
+    "Importantly, its inhibitory activity was consistently observed in a dose-dependent manner, supporting its potential as a pharmacologically active candidate.",
+    "Notably, Acridine-3,6-diamine hydrochloride-related compounds have previously been investigated in drug delivery and imaging applications, highlighting their broader biomedical relevance and potential translational applicability ."
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "3. Discussion",
+   "kind": "p",
+   "s": [
+    "A critical consideration in early-stage drug development is toxicity.",
+    "Using a zebrafish model, we demonstrated that ANC-3 did not significantly affect survival rates across tested concentrations, indicating a favorable safety profile in vivo.",
+    "This finding is particularly important, as many compounds with strong in vitro efficacy fail to progress due to systemic toxicity."
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "3. Discussion",
+   "kind": "p",
+   "s": [
+    "Beyond cytotoxicity, metastatic behavior is a key determinant of ATC prognosis.",
+    "Our results showed that ANC-3 significantly suppressed both migration and invasion of SNU80 cells, suggesting that it may interfere with mechanisms underlying tumor dissemination.",
+    "In addition, ANC-3 markedly reduced clonogenic survival, indicating its ability to impair long-term proliferative and tumorigenic potential."
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "3. Discussion",
+   "kind": "p",
+   "s": [
+    "To further validate its antitumor efficacy in vivo, we employed a zebrafish xenograft model.",
+    "ANC-3 treatment led to a significant reduction in tumor burden, as evidenced by decreased fluorescence intensity.",
+    "This result demonstrates that the anticancer effects of ANC-3 are not limited to in vitro conditions but are also effective in a living organism, supporting its translational potential."
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "3. Discussion",
+   "kind": "p",
+   "s": [
+    "At the molecular level, RNA sequencing and subsequent pathway analyses revealed that ANC-3 modulates multiple cancer-related signaling pathways.",
+    "Gene Ontology analysis indicated enrichment in transcriptional regulation and DNA-binding functions, while KEGG pathway analysis highlighted alterations in key oncogenic pathways.",
+    "These findings suggest that ANC-3 exerts its antitumor effects through a multi-target mechanism rather than a single pathway inhibition, which may be advantageous in overcoming resistance mechanisms commonly observed in ATC ."
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "3. Discussion",
+   "kind": "p",
+   "s": [
+    "Despite these promising findings, several limitations should be acknowledged.",
+    "First, this study was primarily conducted using a single ATC cell line, which may not fully represent the heterogeneity of ATC.",
+    "Second, although the zebrafish model provides rapid and efficient in vivo validation, it does not fully recapitulate the complexity of mammalian tumor microenvironments.",
+    "In addition, comprehensive pharmacokinetic and toxicological evaluations, including ADME (Absorption, Distribution, Metabolism, and Excretion) analysis of ANC-3, were not performed in the current study and will be necessary to further assess its clinical translational potential.",
+    "Therefore, further studies using additional ATC models, including patient-derived cells and murine xenograft systems, are warranted."
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "4. Materials and Methods > 4.1. Cell Lines and Culture Conditions",
+   "kind": "p",
+   "s": [
+    "The human ATC cell line SNU80 was obtained from a certified cell repository and maintained under standardized in vitro culture conditions routinely applied for aggressive thyroid cancer models.",
+    "Cells were cultured in RPMI-1640 medium supplemented with 10% fetal bovine serum (FBS) and 1% penicillin–streptomycin to prevent microbial contamination and ensure optimal proliferation .",
+    "Cultures were incubated at 37 °C in a humidified atmosphere containing 5% CO 2, representing conventional physiological conditions for mammalian cell growth and metabolic stability."
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "4. Materials and Methods > 4.2. Drug Screening and Cell Viability Assay",
+   "kind": "p",
+   "s": [
+    "A high-throughput drug screening assay was performed using a commercially available MedChemExpress (MCE) compound library to identify potential anticancer candidates for ATC.",
+    "From a total of 1165 small-molecule compounds, 46 agents targeting cancer-associated signaling pathways were pre-selected based on curated databases and prior experimental evidence.",
+    "SNU80 cells were seeded into 96-well plates at a density of 2 × 10 4 cells per well and treated with each compound for 48 h.",
+    "Cell viability was measured using the CCK-8 assay, and absorbance was recorded at 450 nm after 2 h of incubation using a SpectraMax Plus 384 microplate reader (Molecular Devices, San Jose, CA, USA), according to the manufacturer’s protocol."
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "4. Materials and Methods > 4.2. Drug Screening and Cell Viability Assay",
+   "kind": "p",
+   "s": [
+    "For further evaluation, selected compounds were subjected to dose- and time-dependent analyses.",
+    "Cells were treated with 0, 10, 50, and 100 μM of each compound for 24 and 48 h."
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "4. Materials and Methods > 4.3. Migration and Invasion Assays",
+   "kind": "p",
+   "s": [
+    "The impact of ANC-3 on the migratory and invasive potential of SNU80 cells was investigated using a Transwell chamber system with 8-μm pore size inserts (SPL Life Sciences, Pocheon, Republic of Korea), an established method for assessing tumor cell motility and extracellular matrix penetration.",
+    "For migration assays, 2 × 10 4 cells suspended in serum-free medium were seeded into the upper chamber, while complete medium was placed in the lower compartment as a chemoattractant."
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "4. Materials and Methods > 4.3. Migration and Invasion Assays",
+   "kind": "p",
+   "s": [
+    "For invasion assays, identical conditions were applied except that the inserts were pre-coated with Matrigel, thereby mimicking basement membrane architecture and enabling assessment of invasive capacity.",
+    "ANC-3 was administered immediately after cell seeding, and cells were incubated for 72 h, a time frame sufficient to observe significant motility changes in aggressive carcinoma phenotypes."
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "4. Materials and Methods > 4.3. Migration and Invasion Assays",
+   "kind": "p",
+   "s": [
+    "Following incubation, non-migrated cells were removed, and cells traversing the membrane were fixed with 4% paraformaldehyde and stained using hematoxylin and eosin (H&E) for morphological visualization.",
+    "Quantification was performed by counting stained cells in randomly selected microscopic fields, a standard semi-quantitative approach for invasion assays."
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "4. Materials and Methods > 4.4. Colony Formation Assay",
+   "kind": "p",
+   "s": [
+    "A colony formation assay was conducted to evaluate the long-term proliferative and clonogenic capacity of SNU80 cells after ANC-3 exposure, which reflects sustained tumorigenic potential beyond short-term cytotoxicity.",
+    "Cells (2 × 10 3 per well) were plated into 6-well plates and treated with ANC-3 for approximately 10 days, allowing sufficient time for colony development."
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "4. Materials and Methods > 4.4. Colony Formation Assay",
+   "kind": "p",
+   "s": [
+    "Colonies were subsequently fixed using 100% methanol and stained with 4% methylene blue, which enhances visualization of viable cell clusters.",
+    "Macroscopically distinguishable colonies containing more than 50 cells were counted manually under light microscopy to obtain quantitative measurements of clonogenic survival."
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "4. Materials and Methods > 4.5. Zebrafish Maintenance and Embryo Handling",
+   "kind": "p",
+   "s": [
+    "Zebrafish were maintained, handled, and bred in strict accordance with the guidelines approved by the Institutional Animal Care and Use Committee (IACUC) of Korea University.",
+    "Adult fish were housed at 26–28 °C under a controlled 14 h light/10 h dark cycle .",
+    "Embryos were obtained by natural spawning in breeding tanks containing one male and two female zebrafish.",
+    "Following collection, embryos were maintained at 28.5 °C in E3 medium supplemented with 0.2 mM phenylthiourea (PTU) for 48 h to inhibit melanization .",
+    "Wild-type zebrafish were obtained from the Korea University Zebrafish Translational Medical Research Center."
+   ]
+  },
+  {
+   "at": "b29",
+   "path": "4. Materials and Methods > 4.6. Zebrafish Xenograft Model",
+   "kind": "p",
+   "s": [
+    "A zebrafish xenograft model was established to evaluate in vivo antitumor efficacy, a system increasingly recognized for rapid, cost-efficient, and high-throughput oncology drug validation.",
+    "SNU80 cells were labeled with CellTracker fluorescent dye and microinjected into the yolk of 48 hpf zebrafish embryos using a WPI microinjection system (World Precision Instruments, Sarasota, FL, USA), a developmental stage that permits efficient engraftment without adaptive immune rejection ."
+   ]
+  },
+  {
+   "at": "b30",
+   "path": "4. Materials and Methods > 4.6. Zebrafish Xenograft Model",
+   "kind": "p",
+   "s": [
+    "Following transplantation, embryos were treated with ANC-3, and fluorescent images were captured at 1 dpi and 4 dpi using a LSM 900 confocal microscope (Carl Zeiss AG, Oberkochen, Germany).Tumor burden was quantified by measuring fluorescent area with ImageJ software version 1.53V, and tumor progression was calculated as the relative change in fluorescence intensity between time points.",
+    "This approach enables objective quantification of xenograft growth dynamics and therapeutic response."
+   ]
+  },
+  {
+   "at": "b31",
+   "path": "4. Materials and Methods > 4.7. RNA Sequencing and KEGG Pathway Analysis",
+   "kind": "p",
+   "s": [
+    "Total RNA was extracted from SNU80 cells treated with ANC-3 for 24 h and from untreated control cells using validated isolation protocols to preserve RNA integrity.",
+    "RNA quality and concentration were assessed prior to library preparation.",
+    "Bulk RNA sequencing (RNA-seq) was performed to comprehensively evaluate genome-wide transcriptional alterations.",
+    "Differentially expressed genes (DEGs) were identified using thresholds of an absolute fold change ≥ 2 and a raw p -value < 0.05."
+   ]
+  },
+  {
+   "at": "b32",
+   "path": "4. Materials and Methods > 4.7. RNA Sequencing and KEGG Pathway Analysis",
+   "kind": "p",
+   "s": [
+    "To determine the biological relevance of the identified DEGs, Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway enrichment analysis was conducted.",
+    "The significantly upregulated and downregulated genes were mapped to the KEGG database to identify enriched signaling pathways and functional networks.",
+    "Pathways with a p -value < 0.05 were considered statistically significant.",
+    "This analysis enabled the identification of key cancer-related pathways potentially associated with the molecular effects of ANC-3 treatment."
+   ]
+  },
+  {
+   "at": "b33",
+   "path": "4. Materials and Methods > 4.8. Statistical Analysis",
+   "kind": "p",
+   "s": [
+    "All experiments were independently repeated at least three times to ensure reproducibility and statistical reliability.",
+    "Quantitative data were expressed as mean ± standard deviation (SD).",
+    "Comparisons between two experimental groups were performed using the Student’s t -test, and p < 0.05 was considered statistically significant.",
+    "Statistical analyses were conducted using GraphPad Prism software version 9.0.0V, a commonly accepted platform in biomedical data analysis."
+   ]
+  },
+  {
+   "at": "b34",
+   "path": "5. Conclusions",
+   "kind": "p",
+   "s": [
+    "ATC remains a highly aggressive malignancy with limited effective therapeutic options.",
+    "In this study, ANC-3 was identified through systematic drug screening and demonstrated significant antitumor activity across in vitro and in vivo models.",
+    "ANC-3 inhibited cellular proliferation, migration, invasion, and clonogenic survival of ATC cells, and effectively suppressed tumor growth in a zebrafish xenograft system."
+   ]
+  },
+  {
+   "at": "b35",
+   "path": "5. Conclusions",
+   "kind": "p",
+   "s": [
+    "Transcriptomic analyses further revealed that its anticancer activity is associated with broad transcriptional reprogramming and coordinated modulation of multiple oncogenic signaling pathways.",
+    "Collectively, these findings position ANC-3 as a promising investigational candidate and support zebrafish-based drug-screening platforms as efficient translational tools for accelerating therapeutic discovery in ATC."
+   ]
+  }
+ ]
+}
