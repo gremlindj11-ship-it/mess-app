@@ -1,0 +1,109 @@
+{
+ "topic": "Vertigo",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "vert-999",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Warning signs",
+   "stem": "A 58-year-old man has sudden vertigo. His speech is slurred and his left arm feels numb.",
+   "task": "What should happen now?",
+   "options": [
+    {
+     "t": "Call 999 or go to A&E",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Book a GP appointment for next week",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Vertigo with trouble speaking or numbness in an arm needs 999 or A&E."
+    },
+    {
+     "t": "Rest and try balance exercises at home",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "These symptoms with vertigo need 999 or A&E straight away."
+    }
+   ],
+   "idea": "Vertigo with double vision or vision loss, hearing loss, trouble speaking, or weakness, numbness or tingling in an arm or leg needs 999 or A&E."
+  },
+  {
+   "id": "vert-urgent-gp",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Warning signs",
+   "stem": "A woman has vertigo, a very high temperature and keeps vomiting. She has no weakness and her speech is normal.",
+   "task": "What is the most fitting next step?",
+   "options": [
+    {
+     "t": "Ask for an urgent GP appointment or call NHS 111",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Wait a month, since vertigo usually settles",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Vertigo with vomiting or a very high temperature needs an urgent GP appointment or NHS 111."
+    },
+    {
+     "t": "Tell the DVLA and wait for their advice",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Drivers with vertigo must tell the DVLA, but her symptoms need an urgent GP appointment or NHS 111."
+    }
+   ],
+   "idea": "Vertigo with a severe headache, vomiting or feeling very sick, or a very high temperature needs an urgent GP appointment or NHS 111."
+  },
+  {
+   "id": "vert-bppv",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Mostly the inner ear",
+   "stem": "A man gets brief attacks of vertigo only when he turns his head in certain ways, such as rolling over in bed.",
+   "task": "Which cause of vertigo fits best?",
+   "options": [
+    {
+     "t": "Benign paroxysmal positional vertigo (BPPV)",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Labyrinthitis from a cold or flu virus",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Labyrinthitis is an inner ear infection; BPPV is the cause where specific head movements bring on vertigo."
+    },
+    {
+     "t": "A side effect of a medicine he takes",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Some medicines can cause vertigo, but vertigo set off by specific head movements fits BPPV."
+    }
+   ],
+   "idea": "In benign paroxysmal positional vertigo (BPPV), specific head movements cause vertigo; most common causes are inner ear problems."
+  }
+ ]
+}

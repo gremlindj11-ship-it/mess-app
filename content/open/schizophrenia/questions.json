@@ -1,0 +1,111 @@
+{
+ "topic": "Schizophrenia",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "scz-early",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Getting a diagnosis",
+   "stem": "A 19-year-old's family say he has been hearing voices nobody else hears and has stopped washing or seeing friends.",
+   "task": "What is the best advice?",
+   "options": [
+    {
+     "t": "See a GP as soon as possible",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Wait a few months to see if it passes",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Anyone with symptoms of schizophrenia should see a GP as soon as possible, because the earlier it is treated, the better."
+    },
+    {
+     "t": "Ask for a single blood test to confirm it",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "There is no single test; it is usually diagnosed after assessment by a mental health professional."
+    }
+   ],
+   "idea": "Anyone with symptoms of schizophrenia should see a GP as soon as possible, because the earlier it is treated, the better."
+  },
+  {
+   "id": "scz-myth",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Two kinds of symptom",
+   "stem": "A relative of a woman with newly diagnosed schizophrenia asks what the condition means.",
+   "task": "Which statement is accurate?",
+   "options": [
+    {
+     "t": "It is a type of psychosis, not a split personality",
+     "role": "key",
+     "rows": [
+      3,
+      6
+     ]
+    },
+    {
+     "t": "It means she has two separate personalities",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "People with schizophrenia do not have a split personality."
+    },
+    {
+     "t": "It usually makes people violent towards others",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Schizophrenia does not usually make someone violent."
+    }
+   ],
+   "idea": "Schizophrenia is often described as a type of psychosis; people with it do not have a split personality, and it does not usually make someone violent."
+  },
+  {
+   "id": "scz-treatment",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment and recovery",
+   "stem": "A man with schizophrenia asks what treatment usually involves.",
+   "task": "Which answer is most accurate?",
+   "options": [
+    {
+     "t": "Antipsychotic medicines and CBT, tailored to him",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Surgery once medicines have been tried",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Schizophrenia is usually treated with a combination of medicine and therapy, in most cases antipsychotics and CBT."
+    },
+    {
+     "t": "Rest alone, as it clears up without help",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "It is usually treated with medicine and therapy; support and treatment reduce its impact on daily life."
+    }
+   ],
+   "idea": "Schizophrenia is usually treated with medicine and therapy tailored to the person, in most cases antipsychotic medicines and CBT."
+  }
+ ]
+}
