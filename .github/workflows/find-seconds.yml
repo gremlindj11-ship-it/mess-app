@@ -32,46 +32,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Which topics
-        id: which
-        env:
-          INPUT_TOPICS: ${{ inputs.topics }}
+      - name: Filter experiment (scores the 35 judged hypertension pairs)
         run: |
-          t="$INPUT_TOPICS"
-          if [ -z "$t" ] && [ -f content/open/seconds-run.txt ]; then t="$(grep -v '^#' content/open/seconds-run.txt | head -1 | tr -d ' \r')"; fi
-          if ! [[ "$t" =~ ^[a-z0-9][a-z0-9,-]*$ ]]; then echo "✗ topics must be folder names separated by commas, or all (got: \"$t\")"; exit 1; fi
-          echo "topics=$t" >> "$GITHUB_OUTPUT"
-      - name: Search for each held figure
-        env:
-          TOPICS: ${{ steps.which.outputs.topics }}
-          S2_KEY: ${{ secrets.S2_KEY }}
-          OPENALEX_KEY: ${{ secrets.OPENALEX_KEY }}
-        run: node tools/find-seconds.mjs plan --topics "$TOPICS" --max-topic 8 --max 120 --minutes 40
-      - name: Save each listed source
-        run: |
-          # only "<PMCID or address>": every saved copy is fetched here, from its source, and fetch-open refuses what is not open
-          while IFS= read -r line || [ -n "$line" ]; do
-            case "$line" in ''|'#'*) continue;; esac
-            if ! [[ "$line" =~ ^(PMC[0-9]+|https://en\.wikipedia\.org/wiki/[^[:space:]]+)$ ]]; then echo "✗ skipped \"$line\""; continue; fi
-            node tools/fetch-open.mjs "$line" || echo "  (not saved: $line)"
-          done < content/open-sources/wanted.txt
-      - name: Add what was saved to queue.md and re-run the numbers check
-        env:
-          TOPICS: ${{ steps.which.outputs.topics }}
-        run: |
-          node tools/find-seconds.mjs queue
-          if [ "$TOPICS" = all ]; then node tools/check-numbers.mjs --all | grep -v '^  held' || true
-          else for t in ${TOPICS//,/ }; do [ -f "content/open/$t/statements.csv" ] && node tools/check-numbers.mjs "content/open/$t" | head -1; done; fi
-      - name: Commit the results to this branch
-        run: |
-          git config user.name "mess-sources"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content/open-sources/*.json content/open-sources/wanted.txt content/open/seconds-found.csv content/open/queue.md content/open/figures-wanted.csv content/open/*/numbers.csv
-          if ! git diff --cached --quiet; then
-            git commit -m "Second sources found for held figures (${{ steps.which.outputs.topics }})"
-            for try in 1 2 3; do
-              git push origin "HEAD:${GITHUB_REF}" && break
-              [ $try -eq 3 ] && { echo "✗ could not push after 3 tries"; exit 1; }
-              git pull --rebase origin "${GITHUB_REF#refs/heads/}" || { echo "✗ the branch changed under this run"; exit 1; }
-            done
-          fi
+          npm i --no-save --no-audit --no-fund @huggingface/transformers@3 > /dev/null
+          node tools/seconds-filter-eval.mjs
