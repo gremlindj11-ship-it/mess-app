@@ -1,0 +1,112 @@
+{
+ "topic": "Endometriosis",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "endo-delay",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why diagnosis takes time",
+   "stem": "A 24-year-old has had painful periods for years and was told it was irritable bowel syndrome. She is now found to have endometriosis.",
+   "task": "Why is endometriosis often diagnosed late?",
+   "options": [
+    {
+     "t": "Its symptoms resemble other conditions such as IBS",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "A single blood test misses it at first",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Laparoscopy can confirm the diagnosis; it takes time because symptoms resemble adenomyosis, fibroids, PID and IBS."
+    },
+    {
+     "t": "It only starts after the age of forty",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "It is commonly diagnosed from puberty to the menopause."
+    }
+   ],
+   "idea": "Diagnosing endometriosis can take a long time because its symptoms resemble adenomyosis, fibroids, pelvic inflammatory disease and irritable bowel syndrome."
+  },
+  {
+   "id": "endo-hormones",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Managing it",
+   "stem": "A woman with endometriosis wants a baby soon. She asks whether the combined pill could help her pain.",
+   "task": "Which advice fits best?",
+   "options": [
+    {
+     "t": "It is not given to someone trying to get pregnant",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "It will help her to get pregnant much sooner",
+     "role": "do not",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "Hormone treatment for endometriosis is not given to someone trying to get pregnant."
+    },
+    {
+     "t": "It will cure her endometriosis for good",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "There is no cure; treatment helps manage symptoms such as pain."
+    }
+   ],
+   "idea": "Hormone treatment for endometriosis is not given to someone trying to get pregnant."
+  },
+  {
+   "id": "endo-laparoscopy",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Why diagnosis takes time",
+   "stem": "A GP suspects endometriosis after an examination and an ultrasound that looks normal.",
+   "task": "Which test can confirm the diagnosis?",
+   "options": [
+    {
+     "t": "Laparoscopy, a camera through a small cut",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "A blood test for endometriosis cells",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Blood tests may be done, but laparoscopy can confirm the diagnosis."
+    },
+    {
+     "t": "A urine test at the time of a period",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Laparoscopy, a camera passed through a small cut in the tummy, can confirm the diagnosis."
+    }
+   ],
+   "idea": "Laparoscopy, a camera passed through a small cut in the tummy, can confirm endometriosis, and areas may be removed during it."
+  }
+ ]
+}

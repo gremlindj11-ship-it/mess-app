@@ -1,0 +1,109 @@
+{
+ "topic": "Peptic ulcer",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "pu-999",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Urgent or emergency",
+   "stem": "A 66-year-old man who takes ibuprofen most days vomits material that looks like ground coffee.",
+   "task": "What should happen now?",
+   "options": [
+    {
+     "t": "Call 999 or go to A&E",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Book a GP appointment for this week",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Vomit that looks like ground coffee needs 999 or A&E."
+    },
+    {
+     "t": "Take an antacid and see how he feels",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Vomiting blood or vomit like ground coffee needs 999 or A&E straight away."
+    }
+   ],
+   "idea": "Vomiting bright red blood or vomit like ground coffee, or passing black, sticky stools, needs 999 or A&E."
+  },
+  {
+   "id": "pu-causes",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Two main causes",
+   "stem": "A woman has a stomach ulcer. Her GP wants to find out what caused it.",
+   "task": "Which two causes matter most?",
+   "options": [
+    {
+     "t": "H pylori infection and NSAIDs such as ibuprofen",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "Spicy food and a stressful job",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "The main causes are Helicobacter pylori infection and regular use of NSAIDs such as ibuprofen."
+    },
+    {
+     "t": "A low-fibre diet and drinking coffee",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "The main causes are H pylori infection and regular use of anti-inflammatory painkillers."
+    }
+   ],
+   "idea": "The main causes of stomach ulcers are Helicobacter pylori infection and regular use of NSAIDs such as ibuprofen."
+  },
+  {
+   "id": "pu-urgent",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Urgent or emergency",
+   "stem": "A man with ulcer-type tummy pain has lost weight without trying and finds swallowing difficult.",
+   "task": "What is the most fitting next step?",
+   "options": [
+    {
+     "t": "Urgent GP appointment or NHS 111",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Routine GP visit in a few weeks",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Weight loss without trying or difficult swallowing needs an urgent GP appointment or NHS 111."
+    },
+    {
+     "t": "Buy indigestion tablets from a pharmacy",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "These symptoms need an urgent GP appointment or NHS 111."
+    }
+   ],
+   "idea": "With stomach ulcer symptoms, weight loss without trying, difficult or painful swallowing, a lump or repeated vomiting need an urgent GP appointment or NHS 111."
+  }
+ ]
+}

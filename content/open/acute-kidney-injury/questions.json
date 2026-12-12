@@ -1,0 +1,111 @@
+{
+ "topic": "Acute kidney injury",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "aki-silent",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Often silent",
+   "stem": "A 70-year-old in hospital after surgery feels well, but routine bloods show his creatinine is well above his usual level.",
+   "task": "What is the most accurate interpretation?",
+   "options": [
+    {
+     "t": "Possible AKI, even without symptoms",
+     "role": "key",
+     "rows": [
+      5,
+      8
+     ]
+    },
+    {
+     "t": "Nothing, as he has no symptoms",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Many people with acute kidney injury have no symptoms, particularly when it is mild."
+    },
+    {
+     "t": "Kidney disease he was born with",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "A creatinine above the person's usual value indicates worse kidney function, as in acute kidney injury."
+    }
+   ],
+   "idea": "Many people with acute kidney injury have no symptoms; diagnosis uses a blood test for creatinine, and a level above the usual value means worse function."
+  },
+  {
+   "id": "aki-dialysis",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treat the cause",
+   "stem": "A woman with severe acute kidney injury needs dialysis. She asks if it will be for life.",
+   "task": "Which answer is most accurate?",
+   "options": [
+    {
+     "t": "Usually days or weeks, till recovery",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Yes, dialysis is lifelong once started",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Dialysis for severe AKI is usually for just days or weeks until the kidneys recover."
+    },
+    {
+     "t": "Only until her blood pressure settles",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Dialysis helps clean the blood, usually for days or weeks until the kidneys recover."
+    }
+   ],
+   "idea": "Severe acute kidney injury may require dialysis, usually for just days or weeks until the kidneys recover."
+  },
+  {
+   "id": "aki-urgent",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Often silent",
+   "stem": "A man is passing much less urine than usual, is very thirsty and his ankles are swollen.",
+   "task": "What should he do?",
+   "options": [
+    {
+     "t": "Urgent GP appointment or NHS 111",
+     "role": "key",
+     "rows": [
+      7,
+      6
+     ]
+    },
+    {
+     "t": "Drink less to rest the kidneys",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Someone who may have acute kidney injury symptoms should seek an urgent GP appointment or NHS 111."
+    },
+    {
+     "t": "Wait a fortnight and see if it passes",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Possible AKI symptoms need an urgent GP appointment or NHS 111."
+    }
+   ],
+   "idea": "A person who may have acute kidney injury symptoms, such as much less urine, marked thirst or swollen feet, should seek an urgent GP appointment or NHS 111."
+  }
+ ]
+}

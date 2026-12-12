@@ -1,0 +1,111 @@
+{
+ "topic": "Addison's disease",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "add-crisis-999",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Adrenal crisis",
+   "stem": "A woman with Addison's disease has vomiting, severe tummy pain and feels very dizzy when she stands. She has just given herself her emergency steroid injection.",
+   "task": "What should happen now?",
+   "options": [
+    {
+     "t": "Call 999 as well",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Wait an hour to see if the injection works",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "She should still call 999 even after giving herself an emergency steroid injection."
+    },
+    {
+     "t": "Book a GP appointment for tomorrow",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Sudden worsening, very dizzy on standing or severe tummy pain need a 999 call."
+    }
+   ],
+   "idea": "With possible adrenal crisis, call 999, even after giving an emergency steroid injection."
+  },
+  {
+   "id": "add-sick-day",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Replace the hormones, for life",
+   "stem": "A man with Addison's disease has flu and a fever. He takes hydrocortisone every day.",
+   "task": "What is the best advice about his medicine?",
+   "options": [
+    {
+     "t": "He may need extra medicine while unwell",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Stop it until the flu has passed",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Steroid medicine for Addison's should not be stopped suddenly."
+    },
+    {
+     "t": "Keep the same dose; illness makes no difference",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "People with Addison's may need extra medicine when unwell."
+    }
+   ],
+   "idea": "People with Addison's disease may need extra medicine when unwell, before surgery or during stressful periods, and must not stop steroids suddenly."
+  },
+  {
+   "id": "add-cause",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Glands that stop working",
+   "stem": "A student asks what most often causes Addison's disease.",
+   "task": "Which answer is most accurate?",
+   "options": [
+    {
+     "t": "The immune system attacking the adrenal glands",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "A tumour pressing on the adrenal glands",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      5
+     ],
+     "why": "The most common cause is the immune system mistakenly attacking and damaging the adrenal glands."
+    },
+    {
+     "t": "Taking too much steroid medicine",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "The most common cause is the immune system attacking the adrenal glands."
+    }
+   ],
+   "idea": "The most common cause of Addison's disease is the immune system mistakenly attacking and damaging the adrenal glands."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "topic": "Inflammatory bowel disease",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "ibd-urgent",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Flares and remissions",
+   "stem": "A 20-year-old with Crohn's disease has had bloody diarrhoea since yesterday.",
+   "task": "What is the most fitting next step?",
+   "options": [
+    {
+     "t": "Urgent GP appointment or NHS 111",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Wait for his next clinic review",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Black or dark red stool or bloody diarrhoea needs urgent GP or NHS 111 help."
+    },
+    {
+     "t": "Stop all his medicines today",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Bloody diarrhoea needs urgent GP or NHS 111 help."
+    }
+   ],
+   "idea": "In Crohn's disease, black or dark red stool or bloody diarrhoea needs urgent GP or NHS 111 help."
+  },
+  {
+   "id": "ibd-vs-ibs",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Two diseases, one name",
+   "stem": "A student says inflammatory bowel disease and irritable bowel syndrome are the same thing.",
+   "task": "Which reply is accurate?",
+   "options": [
+    {
+     "t": "They differ, though symptoms overlap",
+     "role": "key",
+     "rows": [
+      2
+     ]
+    },
+    {
+     "t": "Yes, they are two names for one thing",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "Inflammatory bowel disease differs from irritable bowel syndrome despite symptom overlap."
+    },
+    {
+     "t": "IBS is a type of Crohn's disease",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      3
+     ],
+     "why": "IBD covers Crohn's disease and ulcerative colitis; it differs from IBS."
+    }
+   ],
+   "idea": "Inflammatory bowel disease differs from irritable bowel syndrome, despite symptom overlap."
+  },
+  {
+   "id": "ibd-uc-site",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Crohn's or ulcerative colitis?",
+   "stem": "A man has inflammation limited to his colon and rectum, with diarrhoea containing blood and mucus.",
+   "task": "Which condition fits best?",
+   "options": [
+    {
+     "t": "Ulcerative colitis",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Crohn's disease of the mouth",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Crohn's can affect sites such as the mouth; inflammation of the colon and rectum with bloody diarrhoea fits ulcerative colitis."
+    },
+    {
+     "t": "Irritable bowel syndrome",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "IBS differs from inflammatory bowel disease."
+    }
+   ],
+   "idea": "Ulcerative colitis involves inflammation of parts of the colon and rectum, with diarrhoea that may contain blood, mucus or pus."
+  }
+ ]
+}
