@@ -1,0 +1,146 @@
+{
+  "topic": "Gonorrhoea",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0",
+  "covers": "It covers what gonorrhoea is, symptoms by body site, warning signs, testing, treatment, partners and complications.",
+  "not_covered": "The gaps list the organism, antibiotic resistance, neonatal eye infection and disseminated infection.",
+  "idea": "Gonorrhoea is a sexually transmitted infection, and not everyone with it gets symptoms, so testing matters; it is treated with a single dose of antibiotics, and untreated it can cause pelvic inflammatory disease and infertility.",
+  "idea_rows": [
+    2,
+    3,
+    10,
+    14
+  ],
+  "steps": [
+    {
+      "h": "An STI that can hide",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2
+        },
+        {
+          "row": 3
+        }
+      ]
+    },
+    {
+      "h": "Symptoms depend on where it is",
+      "bridge": "Where symptoms do appear depends on the part of the body exposed.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 4
+        },
+        {
+          "row": 5
+        },
+        {
+          "row": 6
+        },
+        {
+          "row": 7,
+          "short": "Get an urgent GP appointment or NHS 111 help for red, painful eyes or pus on the eyelashes, fever, joint pain or swelling, or a rash: these can signal a more serious infection."
+        }
+      ]
+    },
+    {
+      "h": "Test, treat, test again",
+      "bridge": "People without symptoms can still be tested for gonorrhoea.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 8
+        },
+        {
+          "row": 9
+        },
+        {
+          "row": 10
+        },
+        {
+          "row": 11
+        },
+        {
+          "row": 12
+        },
+        {
+          "row": 13
+        }
+      ],
+      "flow": {
+        "cap": "From test to all clear",
+        "claims": [
+          8,
+          10,
+          11,
+          13
+        ],
+        "steps": [
+          {
+            "t": "Swab or urine test"
+          },
+          {
+            "t": "Single dose of antibiotics, which can start before results"
+          },
+          {
+            "t": "No sex until treatment is complete and tests show it has gone"
+          },
+          {
+            "ask": "Retest about a week later: has the infection gone?",
+            "paths": [
+              {
+                "if": "Yes",
+                "then": "All clear"
+              },
+              {
+                "if": "No",
+                "then": "Speak to the clinic again"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "h": "If it is not treated",
+      "bridge": "Untreated gonorrhoea can cause complications in the eyes, the pelvis, and the testicles or prostate.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Untreated gonorrhoea can cause conjunctivitis, pelvic inflammatory disease (which can lead to infertility), and infection of the testicles or prostate."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Gonorrhoea",
+          "url": "https://www.nhs.uk/conditions/gonorrhoea/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Not everyone with gonorrhoea gets symptoms, so testing matters.",
+    "It is treated with a single dose of antibiotics, then a retest about a week later.",
+    "Untreated, it can cause pelvic inflammatory disease and infertility."
+  ],
+  "moves": [
+    {
+      "move": "sequence",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Antibiotic resistance and which antibiotic is used"
+    },
+    {
+      "t": "Eye infection in newborns"
+    },
+    {
+      "t": "Disseminated gonococcal infection"
+    }
+  ]
+}
