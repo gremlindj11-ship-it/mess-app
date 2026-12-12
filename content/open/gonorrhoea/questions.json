@@ -1,0 +1,110 @@
+{
+ "topic": "Gonorrhoea",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "gon-urgent",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Symptoms depend on where it is",
+   "stem": "A man who may have gonorrhoea now has a fever, a swollen painful knee and a blotchy rash.",
+   "task": "What should he do?",
+   "options": [
+    {
+     "t": "Urgent GP appointment or NHS 111",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Wait for his routine sexual health appointment",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Fever, joint pain or swelling, or a rash can signal a more serious infection and need an urgent GP appointment or NHS 111."
+    },
+    {
+     "t": "Take ibuprofen and rest the knee",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "These symptoms with possible gonorrhoea need urgent help."
+    }
+   ],
+   "idea": "With possible gonorrhoea, eye symptoms, fever, joint pain or swelling, or a rash need an urgent GP appointment or NHS 111, as they can signal a more serious infection."
+  },
+  {
+   "id": "gon-retest",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Test, treat, test again",
+   "stem": "A woman had a single dose of antibiotics for gonorrhoea today. She feels better already.",
+   "task": "What should happen next?",
+   "options": [
+    {
+     "t": "Return about a week later to be tested again",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "No more tests are needed after one dose",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "She needs to return about a week later to check the infection has gone."
+    },
+    {
+     "t": "Repeat the antibiotics every day for a month",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Gonorrhoea is treated with a single dose of antibiotics."
+    }
+   ],
+   "idea": "After treatment for gonorrhoea, a person needs to return about a week later to be tested again to check the infection has gone."
+  },
+  {
+   "id": "gon-partners",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Test, treat, test again",
+   "stem": "A man with gonorrhoea is worried about telling his recent partners.",
+   "task": "Which statement is most accurate?",
+   "options": [
+    {
+     "t": "A clinic can contact partners without naming him",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Partners only need testing if they have symptoms",
+     "role": "do not",
+     "rows": [
+      12,
+      3
+     ],
+     "why": "Current and recent sexual partners need testing; not everyone with gonorrhoea gets symptoms."
+    },
+    {
+     "t": "He must tell each partner himself",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "A sexual health clinic can help him contact them, or contact them itself, without naming him."
+    }
+   ],
+   "idea": "Current and recent partners need testing; a sexual health clinic can contact them without naming the patient."
+  }
+ ]
+}

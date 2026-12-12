@@ -1,0 +1,110 @@
+{
+ "topic": "Piles (haemorrhoids)",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "piles-999",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to get help",
+   "stem": "A man with known piles is passing a lot of blood with large clots, and the bleeding will not stop.",
+   "task": "What should he do?",
+   "options": [
+    {
+     "t": "Go to A&E or call 999",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Book a non-urgent GP appointment",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Bleeding that will not stop, a lot of blood or large clots need A&E or 999."
+    },
+    {
+     "t": "Ask a pharmacist for a cream",
+     "role": "do not",
+     "rows": [
+      9,
+      6
+     ],
+     "why": "Creams ease pain, itching and swelling; heavy bleeding that will not stop needs A&E or 999."
+    }
+   ],
+   "idea": "With piles, bleeding that will not stop, a lot of blood or large clots, or severe pain need A&E or 999."
+  },
+  {
+   "id": "piles-ibuprofen",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Home care first",
+   "stem": "A woman with bleeding piles asks which painkiller to avoid.",
+   "task": "Which advice fits best?",
+   "options": [
+    {
+     "t": "Avoid ibuprofen while piles are bleeding",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Take ibuprofen, as it helps bleeding stop",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "People should not take ibuprofen if piles are bleeding."
+    },
+    {
+     "t": "Codeine is the best choice for piles",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Codeine can cause constipation, so people with piles should not take it."
+    }
+   ],
+   "idea": "People with piles should not take ibuprofen if piles are bleeding, or codeine, which can cause constipation."
+  },
+  {
+   "id": "piles-urgent",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to get help",
+   "stem": "A man with piles has painless bleeding from his bottom. He has no fever and the bleeding has stopped.",
+   "task": "What is the most fitting next step?",
+   "options": [
+    {
+     "t": "Urgent GP appointment or NHS 111",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Nothing, as painless bleeding is harmless",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Painless bleeding from the bottom needs an urgent GP appointment or NHS 111."
+    },
+    {
+     "t": "Call 999 straight away",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "999 or A&E is for bleeding that will not stop, a lot of blood or large clots, or severe pain."
+    }
+   ],
+   "idea": "With piles, painless bleeding from the bottom, pus leaking, or a high temperature and feeling unwell need an urgent GP appointment or NHS 111."
+  }
+ ]
+}
