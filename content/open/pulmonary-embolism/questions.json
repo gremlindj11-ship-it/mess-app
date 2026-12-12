@@ -1,0 +1,361 @@
+{
+ "topic": "Pulmonary embolism",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "pe-usual-source",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What blocks the artery",
+   "stem": "A patient has an acute pulmonary embolism. A clot blocks one of his pulmonary arteries.",
+   "task": "Where does the obstructing material most often come from?",
+   "options": [
+    {
+     "t": "A lower limb",
+     "role": "key",
+     "rows": [
+      4,
+      5
+     ]
+    },
+    {
+     "t": "An upper limb",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      7
+     ],
+     "why": "An arm clot can cause pain and swelling. Most pulmonary emboli come from thrombotic material that dislodges from the lower limbs."
+    },
+    {
+     "t": "The pulmonary artery itself",
+     "role": "do not",
+     "rows": [
+      4,
+      5
+     ],
+     "why": "The clot usually travels to the lungs before it causes a blockage. Most embolic material comes from the lower limbs."
+    }
+   ],
+   "idea": "Most pulmonary emboli come from thrombotic material that dislodges from the lower limbs and obstructs a pulmonary artery."
+  },
+  {
+   "id": "pe-chest-pain",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When to suspect pulmonary embolism",
+   "stem": "A woman with sudden difficulty breathing also reports chest pain. A pulmonary embolism is suspected.",
+   "task": "Which pattern of chest pain supports this suspicion?",
+   "options": [
+    {
+     "t": "It worsens on breathing in",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "It eases on breathing in",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Pain linked to PE can worsen when the person breathes in."
+    },
+    {
+     "t": "It stays the same on breathing in",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "The symptom described for PE is pain that gets worse on inspiration."
+    }
+   ],
+   "idea": "Chest pain that worsens with inspiration can accompany sudden difficulty breathing in pulmonary embolism."
+  },
+  {
+   "id": "pe-acute-ventricular-strain",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How the right ventricle comes under strain",
+   "stem": "A patient has an acute pulmonary embolism. His pulmonary artery pressure rises abruptly.",
+   "task": "Which pattern follows as right ventricular afterload rises?",
+   "options": [
+    {
+     "t": "The right ventricle dilates and the left underfills",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "The left ventricle dilates and the right underfills",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "It is the right ventricle that dilates as its afterload rises. The left ventricle underfills."
+    },
+    {
+     "t": "Both ventricles dilate as the afterload rises",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "The right ventricle dilates but the left ventricle underfills."
+    }
+   ],
+   "idea": "The pulmonary artery pressure rise increases right ventricular afterload. As the right ventricle dilates, the left ventricle underfills."
+  },
+  {
+   "id": "pe-diagnostic-sequence",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How diagnosis and risk assessment fit together",
+   "stem": "A clinician assesses a patient with suspected pulmonary embolism using a sequential diagnostic strategy.",
+   "task": "What comes first?",
+   "options": [
+    {
+     "t": "Assess pre-test probability",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Measure the D-dimer level",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "D-dimer testing follows the assessment of pre-test probability when indicated."
+    },
+    {
+     "t": "Arrange thoracic imaging",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Thoracic imaging follows the initial pre-test probability assessment in the sequential strategy."
+    }
+   ],
+   "idea": "The sequence starts with pre-test probability assessment. It includes D-dimer when indicated and thoracic imaging."
+  },
+  {
+   "id": "pe-ct-right-ventricular-dysfunction",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How diagnosis and risk assessment fit together",
+   "stem": "A patient with pulmonary embolism has a CT pulmonary angiogram.",
+   "task": "Which finding would indicate right ventricular dysfunction?",
+   "options": [
+    {
+     "t": "Bowing of the interventricular septum",
+     "role": "key",
+     "rows": [
+      35,
+      37
+     ]
+    },
+    {
+     "t": "A decrease in pulmonary artery diameter",
+     "role": "do not",
+     "rows": [
+      37
+     ],
+     "why": "The CTPA findings in right ventricular dysfunction include pulmonary artery enlargement."
+    },
+    {
+     "t": "A reduction in the right-to-left ventricular diameter ratio",
+     "role": "do not",
+     "rows": [
+      37
+     ],
+     "why": "The right-to-left ventricular end-diastolic diameter ratio is elevated in right ventricular dysfunction."
+    }
+   ],
+   "idea": "Interventricular septal bowing is a CT pulmonary angiogram sign of right ventricular dysfunction. In pulmonary embolism, right ventricular dysfunction is associated with adverse outcomes."
+  },
+  {
+   "id": "pe-high-risk-reperfusion",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How risk changes treatment",
+   "stem": "A patient with acute high-risk pulmonary embolism receives organ support.",
+   "task": "Which treatment strategy is used alongside this support?",
+   "options": [
+    {
+     "t": "Prompt reperfusion with thrombolysis or thrombectomy",
+     "role": "key",
+     "rows": [
+      42
+     ]
+    },
+    {
+     "t": "Systemic anticoagulation as the main treatment",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      43
+     ],
+     "why": "Systemic anticoagulation is the main treatment in intermediate-risk PE. High-risk acute PE relies on organ support and prompt reperfusion."
+    },
+    {
+     "t": "An inferior vena cava filter as the main treatment",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      52
+     ],
+     "why": "A filter is not the main treatment for high-risk PE: it can be considered in particular situations, such as recurrent PE despite therapeutic anticoagulation or a contraindication to anticoagulation."
+    }
+   ],
+   "idea": "High-risk acute pulmonary embolism calls for organ support and prompt reperfusion, with thrombolysis or percutaneous or surgical thrombectomy."
+  },
+  {
+   "id": "pe-intermediate-risk-treatment",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How risk changes treatment",
+   "stem": "A patient is diagnosed with intermediate-risk pulmonary embolism.",
+   "task": "Which treatment is the main approach for patients in this risk group?",
+   "options": [
+    {
+     "t": "Systemic anticoagulation",
+     "role": "key",
+     "rows": [
+      43
+     ]
+    },
+    {
+     "t": "Routine systemic thrombolysis",
+     "role": "do not",
+     "rows": [
+      43,
+      50
+     ],
+     "why": "Routine systemic thrombolysis is not recommended in intermediate-risk pulmonary embolism."
+    },
+    {
+     "t": "Surgical embolectomy",
+     "role": "elsewhere",
+     "rows": [
+      43
+     ],
+     "why": "Surgical embolectomy is one option. Systemic anticoagulation is the main approach in this risk group."
+    }
+   ],
+   "idea": "Systemic anticoagulation is the main treatment in intermediate-risk PE. Routine systemic thrombolysis is not recommended."
+  },
+  {
+   "id": "pe-outpatient-selection",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How risk changes treatment",
+   "stem": "A patient with pulmonary embolism is classed as low risk using the simplified pulmonary embolism severity index. The team considers outpatient treatment.",
+   "task": "Which additional finding supports this plan?",
+   "options": [
+    {
+     "t": "No right ventricular dysfunction on imaging",
+     "role": "key",
+     "rows": [
+      35,
+      55
+     ]
+    },
+    {
+     "t": "A rise in cardiac troponin",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      55
+     ],
+     "why": "Elevated troponin in PE has been associated with short-term mortality and adverse outcomes."
+    },
+    {
+     "t": "A high natriuretic peptide concentration",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      55
+     ],
+     "why": "High BNP or NT-proBNP levels have been linked to clinical worsening in acute PE."
+    }
+   ],
+   "idea": "In selected patients, outpatient treatment appears safe when the relevant criteria class them as low risk and they have no right ventricular dysfunction."
+  },
+  {
+   "id": "pe-filter-recurrence",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How risk changes treatment",
+   "stem": "A patient has a recurrent intermediate-risk pulmonary embolism while on therapeutic anticoagulation.",
+   "task": "Which additional option can be considered because of the recurrence?",
+   "options": [
+    {
+     "t": "Place an inferior vena cava filter",
+     "role": "key",
+     "rows": [
+      52
+     ]
+    },
+    {
+     "t": "Arrange outpatient treatment as a low-risk case",
+     "role": "elsewhere",
+     "rows": [
+      52,
+      55
+     ],
+     "why": "Outpatient treatment appears safe only in selected patients identified as low risk who have no right ventricular dysfunction. Recurrence during therapeutic anticoagulation is a reason a filter can be considered."
+    },
+    {
+     "t": "Give routine systemic thrombolysis",
+     "role": "do not",
+     "rows": [
+      50,
+      52
+     ],
+     "why": "Routine systemic thrombolysis is not recommended for intermediate-risk PE. The option specifically linked to recurrence despite therapeutic anticoagulation is a filter."
+    }
+   ],
+   "idea": "Recurrent PE despite therapeutic anticoagulation is one situation in which an inferior vena cava filter can be considered."
+  },
+  {
+   "id": "pe-chronic-right-ventricular-ischaemia",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Recovery and prevention",
+   "stem": "A patient with chronic thromboembolic pulmonary hypertension after pulmonary embolism develops right ventricular dilatation and wall hypertrophy.",
+   "task": "Why can the right ventricular muscle become ischaemic?",
+   "options": [
+    {
+     "t": "Its oxygen demand outstrips coronary blood supply",
+     "role": "key",
+     "rows": [
+      57
+     ]
+    },
+    {
+     "t": "Clot-induced hypoxia triggers local vasoconstriction",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      57
+     ],
+     "why": "In acute pulmonary embolism, hypoxia can trigger local vasoconstriction and raise right ventricular afterload. In this chronic complication, right ventricular growth raises oxygen demand beyond the supply."
+    },
+    {
+     "t": "An abrupt pressure rise makes the left ventricle underfill",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      57
+     ],
+     "why": "This pattern is described during acute PE. In chronic thromboembolic pulmonary hypertension, dilatation and wall hypertrophy raise right ventricular oxygen demand beyond the supply."
+    }
+   ],
+   "idea": "Right ventricular dilatation and wall hypertrophy increase oxygen demand in chronic thromboembolic pulmonary hypertension. Coronary blood flow cannot meet it, resulting in right ventricular wall ischaemia."
+  }
+ ]
+}
