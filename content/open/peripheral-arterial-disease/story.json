@@ -1,0 +1,114 @@
+{
+ "topic": "Peripheral arterial disease",
+ "shape": "mechanism",
+ "writer": "gpt",
+ "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
+ "covers": "It covers narrowing of arteries, symptom patterns, initial assessment, treatment options and vascular risks.",
+ "not_covered": "The gaps list detailed assessment and treatment decisions outside the agreed statements.",
+ "idea": "In peripheral arterial disease (PAD), fatty deposits can narrow or block the arteries supplying the legs. Intermittent claudication occurs when leg muscles get too little oxygen during exercise, causing pain that improves with rest.",
+ "idea_rows": [2, 3, 4],
+ "steps": [
+  {
+   "h": "Why blood flow falls",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2 },
+    { "row": 3 },
+    { "row": 4, "short": "PAD can be asymptomatic or cause intermittent claudication, where too little oxygen reaches muscles during exercise and causes leg pain that eases with rest." },
+    { "row": 9 }
+   ]
+  },
+  {
+   "h": "How leg symptoms differ",
+   "section": "Presentation",
+   "bridge": "Leg pain on walking that improves after rest is the main symptom. If PAD worsens, pain can be constant or occur even at rest.",
+   "pts": [
+    { "row": 5 },
+    { "row": 6 },
+    { "row": 7 }
+   ],
+   "table": {
+    "cap": "Categories used in PAD, including in systems such as Fontaine or Rutherford",
+    "head": ["Category", "What it describes"],
+    "rows": [
+     ["Asymptomatic", "PAD without symptoms."],
+     ["Intermittent claudication", "Leg pain during exercise from insufficient muscle oxygen, improving with rest."],
+     ["Chronic limb-threatening ischaemia", "The newer term replacing critical limb ischaemia, which described rest pain, ulceration or necrosis."]
+    ],
+    "claims": [4, 5, 10],
+    "rule": "In PAD, the groups distinguish absence of symptoms, exercise pain that eases with rest, and rest pain, ulceration or necrosis."
+   }
+  },
+  {
+   "h": "How PAD is assessed",
+   "section": "Investigations",
+   "bridge": "When PAD is suspected, a GP examines the legs and may arrange an ankle brachial pressure index (ABPI) test.",
+   "pts": [
+    { "row": 8, "short": "GPs examine legs in suspected PAD. They may ask about symptoms/family history and may order blood tests or ABPI for pressure/flow in the arms and ankles." }
+   ]
+  },
+  {
+   "h": "What treatment can involve",
+   "section": "Management",
+   "bridge": "Possible treatments include exercise and surgery to improve blood flow.",
+   "pts": [
+    { "row": 11 },
+    { "row": 12 },
+    { "row": 13 },
+    { "row": 14 }
+   ]
+  },
+  {
+   "h": "Why risks extend beyond leg pain",
+   "section": "Complications",
+   "bridge": "In addition to complications in the affected leg, people with PAD have a higher risk of heart attack and stroke.",
+   "pts": [
+    { "row": 15 },
+    { "row": 16 },
+    { "row": 17, "short": "PAD, even without symptoms, raises risk of local ischaemic events from leg-vessel atherothrombosis, systemic complications (MI/stroke) and mortality." }
+   ],
+   "table": {
+    "cap": "UK comparison of patients with and without diabetes who had similar histories of smoking, ischaemic heart disease and high cholesterol",
+    "head": ["Outcome", "In patients with diabetes"],
+    "rows": [
+     ["Amputation", "Five times the risk"],
+     ["PAD outcomes", "Worse outcomes"],
+     ["Mortality", "Higher rates"]
+    ],
+    "claims": [18]
+   }
+  }
+ ],
+ "remember": [
+  "In intermittent claudication, there is too little oxygen for the muscles during exercise, and rest eases the leg pain.",
+  "As PAD worsens, pain can occur even at rest and may be worse at night.",
+  "People with PAD have higher risks of vascular dementia, heart attack and stroke."
+ ],
+ "remember_rows": [[4], [6], [16]],
+ "predict": {
+  "q": "When does leg pain from intermittent claudication typically ease?",
+  "opts": ["After stopping to rest", "While continuing to walk"],
+  "a": 0,
+  "step": 1,
+  "why": "Intermittent claudication is leg pain during exercise that improves with rest.",
+  "rows": [4, 5]
+ },
+ "explain": {
+  "q": "Why can intermittent claudication cause pain during exercise?",
+  "check": ["Fatty deposits can narrow or block arteries and restrict blood flow to the legs", "The leg muscles get insufficient oxygen during exercise, and pain eases with rest"],
+  "rows": [3, 4]
+ },
+ "gaps": [
+  { "t": "Pulse examination, how to perform and interpret ankle brachial pressure measurements, toe pressures and duplex ultrasound" },
+  { "t": "Distinguishing PAD from neurogenic claudication and venous or musculoskeletal pain" },
+  { "t": "Acute limb ischaemia recognition and emergency referral, and detailed referral criteria for chronic limb-threatening ischaemia" },
+  { "t": "Foot care, antiplatelet and lipid-lowering treatment and individualised management in chronic kidney disease" },
+  { "t": "Detailed revascularisation options and indications, and the effects of arterial calcification on pressure measurements" },
+  { "t": "Detection and management where resources are limited" }
+ ],
+ "moves": [
+  { "move": "cause first", "step": 1 },
+  { "move": "illness script", "step": 2 },
+  { "move": "tell apart", "step": 2 }
+ ]
+}
