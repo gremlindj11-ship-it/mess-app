@@ -1,0 +1,109 @@
+{
+ "topic": "Kidney stones",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "ks-water",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Hard lumps from urine chemicals",
+   "stem": "A man who has had a kidney stone asks what he can do to make another less likely.",
+   "task": "Which advice is best supported?",
+   "options": [
+    {
+     "t": "Drink enough water to stay hydrated",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Eat a high-protein, low-fibre diet",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Stones are more likely to keep recurring in people who eat a high-protein, low-fibre diet."
+    },
+    {
+     "t": "Rest in bed as much as possible",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Being inactive or bed-bound makes stones more likely to keep recurring."
+    }
+   ],
+   "idea": "People who do not drink enough water are more likely to develop kidney stones, and stones recur more with a high-protein, low-fibre diet or inactivity."
+  },
+  {
+   "id": "ks-pain",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "The pain",
+   "stem": "A 40-year-old has pain in his side and lower back that spreads to his groin and comes and goes between severe and mild.",
+   "task": "Which condition fits best?",
+   "options": [
+    {
+     "t": "Kidney stones",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Acute cholecystitis",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Kidney stone pain usually starts in the side or lower back and may spread to the groin, fluctuating in severity."
+    },
+    {
+     "t": "Diverticulitis",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Pain in the side or lower back spreading to the groin and fluctuating fits kidney stones."
+    }
+   ],
+   "idea": "Kidney stone pain usually starts in the side of the abdomen or lower back, may spread to the groin, and may fluctuate between severe and milder pain."
+  },
+  {
+   "id": "ks-large",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A woman has a large kidney stone that has not passed on its own.",
+   "task": "What is most likely to be needed?",
+   "options": [
+    {
+     "t": "A hospital procedure or surgery",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "More fluids and painkillers alone",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Larger stones may require a hospital procedure or surgery to break them up or remove them."
+    },
+    {
+     "t": "Antibiotics to dissolve the stone",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Larger stones may need a procedure or surgery to break them up or remove them."
+    }
+   ],
+   "idea": "Larger kidney stones may require a hospital procedure or surgery to break them up or remove them."
+  }
+ ]
+}
