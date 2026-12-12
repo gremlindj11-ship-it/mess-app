@@ -1,0 +1,132 @@
+{
+ "topic": "Mitral regurgitation",
+ "shape": "mechanism",
+ "writer": "gpt",
+ "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+ "covers": "It covers backward flow, primary and secondary mechanisms, changes over time, imaging and care.",
+ "not_covered": "The gaps list examination, grading and treatment decisions outside the agreed statements.",
+ "idea": "In isolated mitral regurgitation, left ventricular stroke volume includes forward flow into the aorta and backward flow through the mitral valve. Reduced afterload keeps ejection fraction normal or above normal until advanced disease, so ejection fraction can overestimate left ventricular contractility.",
+ "idea_rows": [2],
+ "steps": [
+  {
+   "h": "Where the blood goes",
+   "section": "Pathophysiology",
+   "pts": [
+    { "row": 2, "short": "In isolated MR, LV stroke volume is aortic flow plus mitral backflow. Lower LV afterload keeps EF normal/high until late. EF/GLS overestimate LV contractility." }
+   ]
+  },
+  {
+   "h": "Why the valve leaks",
+   "section": "Pathophysiology",
+   "bridge": "In secondary mitral regurgitation, changes in the left heart chambers can prevent the leaflets from meeting properly.",
+   "pts": [
+    { "row": 4, "short": "Secondary (functional) MR mainly reflects left chamber dysfunction. Closing/tethering imbalance impairs leaflet contact. Main types are atrial and ventricular." },
+    { "row": 6 },
+    { "row": 7 },
+    { "row": 8, "short": "Regional/global LV remodelling and dysfunction tether leaflets apically in ventricular functional MR, linked to many ischaemic/non-ischaemic LV myocyte diseases" },
+    { "row": 9, "short": "Less common atrial functional MR results from annular enlargement with marked left atrial dilatation and preserved left ventricular size and function." }
+   ],
+   "table": {
+    "cap": "Primary and secondary mitral regurgitation",
+    "head": ["Type", "Mechanism", "Clues"],
+    "rows": [
+     ["Primary", "Organic leaflet abnormalities", "Prolapse, perforation, a flail leaflet or papillary muscle rupture makes primary regurgitation relatively easy to identify"],
+     ["Secondary", "Left ventricular dysfunction and/or high left atrial pressure", "An imbalance between closing and tethering forces leads to poor or incomplete leaflet contact"]
+    ],
+    "claims": [3, 4],
+    "rule": "Primary regurgitation involves organic leaflet abnormalities. Secondary regurgitation involves left ventricular dysfunction and/or high left atrial pressure."
+   }
+  },
+  {
+   "h": "What changes with worsening disease",
+   "section": "Complications",
+   "bridge": "Chronic primary mitral regurgitation first overloads the left atrium with volume and later with pressure.",
+   "pts": [
+    { "row": 11, "short": "Chronic primary MR overloads LA volume then pressure. LV stroke volume must offset backflow to keep forward flow. LV gradually dilates via Frank–Starling." },
+    { "row": 5, "short": "With advanced or acutely worsening MR (e.g. sudden chordal rupture), symptoms occur with LV systolic dysfunction and/or pulmonary hypertension." },
+    { "row": 23, "short": "Recent studies suggest cardiac damage staging with RV damage could add independent prognostic information in asymptomatic moderate/severe primary MR." }
+   ]
+  },
+  {
+   "h": "How imaging guides assessment",
+   "section": "Investigations",
+   "bridge": "Transthoracic echocardiography is the main imaging test to assess the leak and whether repair is likely.",
+   "pts": [
+    { "row": 14 }
+   ],
+   "more": [
+    { "row": 26, "short": "Wider echo access (esp. portable) found undiagnosed rheumatic heart disease in many children/adults in low-resource settings. Global burden persists and varies." }
+   ],
+   "table": {
+    "cap": "Imaging roles in mitral regurgitation",
+    "head": ["Test", "Role"],
+    "rows": [
+     ["Transthoracic echocardiography", "Main test for mechanism, cause, severity and likelihood of repair"],
+     ["Cardiac MRI and/or transoesophageal echocardiography", "Complement transthoracic echo if it quantifies regurgitation suboptimally or inconclusively. Transoesophageal echo also grades severity and is especially helpful for detailed lesion and mechanism assessment when planning surgery."],
+     ["Exercise transthoracic echocardiography in primary regurgitation", "Provides key information on clinical and haemodynamic tolerance"]
+    ],
+    "claims": [14, 16, 17]
+   }
+  },
+  {
+   "h": "How care is planned",
+   "section": "Management",
+   "bridge": "The care team gives advice based on the person's experience of heart valve disease.",
+   "pts": [
+    { "row": 18, "short": "Valve disease varies by person. Care teams explain what to expect and advise on needed changes such as healthy habits and avoiding strenuous exercise." },
+    { "row": 19 },
+    { "row": 20, "short": "Severe valve disease usually needs surgery to repair valves without serious damage or replace irreparable ones with artificial or human/animal tissue valves." }
+   ]
+  },
+  {
+   "h": "When to seek urgent or specialist help",
+   "section": "Management",
+   "bridge": "A GP may arrange tests or refer someone with valve disease symptoms. Pregnancy or plans for pregnancy are reasons to get advice from a heart specialist.",
+   "pts": [
+    { "row": 22 },
+    { "row": 24, "short": "Pregnant/planning with valve disease? Get heart specialist advice. Symptoms can worsen. Safe pregnancy usually possible. Extra checks/treatment may be needed." }
+   ],
+   "flow": {
+    "cap": "When severe breathing difficulty needs emergency help",
+    "claims": [21],
+    "steps": [
+     { "t": "Struggling to breathe, choking, gasping and unable to speak" },
+     { "t": "Get immediate help. Call 999 or go to A&E. Do not drive yourself. Ask someone to take you or call 999 for an ambulance." },
+     { "t": "Bring any medicines you take." }
+    ]
+   }
+  }
+ ],
+ "remember": [
+  "In isolated mitral regurgitation, left ventricular stroke volume includes aortic forward flow and backflow through the valve.",
+  "Transthoracic echocardiography is the main imaging test for mechanism, cause, severity and likelihood of repair.",
+  "Severe heart valve disease usually needs surgery to repair a valve that is not seriously damaged or to replace a valve that cannot be repaired."
+ ],
+ "remember_rows": [[2], [14], [20]],
+ "predict": {
+  "q": "What makes up the total left ventricular stroke volume in isolated mitral regurgitation?",
+  "opts": ["Forward aortic flow and mitral backflow", "Forward aortic flow alone", "Mitral backflow alone"],
+  "a": 0,
+  "step": 0,
+  "why": "Some blood is ejected forwards into the aorta and some goes backwards through the mitral valve.",
+  "rows": [2]
+ },
+ "explain": {
+  "q": "Why can ejection fraction overestimate left ventricular contractility in mitral regurgitation?",
+  "check": ["Total stroke volume includes forward and backward flow in isolated mitral regurgitation", "Reduced left ventricular afterload maintains a normal or above-normal ejection fraction until advanced disease"],
+  "rows": [2]
+ },
+ "gaps": [
+  { "t": "Characteristic murmur and examination findings and how to distinguish other valve murmurs" },
+  { "t": "ECG and chest X-ray findings" },
+  { "t": "Numerical severity criteria, surveillance and intervention thresholds" },
+  { "t": "Heart failure treatment pathways in secondary mitral regurgitation" },
+  { "t": "Criteria for catheter-based edge-to-edge repair and options for patients at high surgical risk" },
+  { "t": "A management pathway for acute severe mitral regurgitation" }
+ ],
+ "moves": [
+  { "move": "cause first", "step": 1 },
+  { "move": "tell apart", "step": 2 },
+  { "move": "sequence", "step": 6 }
+ ]
+}
