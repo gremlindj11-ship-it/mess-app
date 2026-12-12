@@ -1,0 +1,88 @@
+// tools/check-numbers.mjs (content pipeline stage 5): finds figures, ignores names and phone numbers, holds a figure with
+// no second source, and --check fails on a missing or stale numbers.csv.
+const { spawnSync } = require('node:child_process');
+const { readFileSync, writeFileSync, existsSync } = require('node:fs');
+const { join } = require('node:path');
+const root = process.cwd(), tool = join(root, 'tools', 'check-numbers.mjs');
+(async () => {
+  const { figures, kindOf } = await import('file://' + tool);
+  const vals = (t) => figures(t).map(f => f.value + (f.unit ? ' ' + f.unit : ''));
+  const want = [
+    ['stroke symptoms lasting less than 24 hours', ['24 hour']],
+    ['a prevalence of 70–80% among people with kidney failure', ['70-80 %']],
+    ['only around 2 in 100 progress to kidney failure', ['2/100']],
+    ['estimated at 1:100 pregnancies', ['1/100 pregnancy']],
+    ['stroke risk is five-fold', ['5 time']],
+    ['aspirin (300mg) within 24h', ['300 mg', '24 hour']],
+    ['for two to three days, then four hours', ['2-3 day', '4 hour']],
+    ['below 140/90 mmHg', ['140/90 mmhg']],
+    ['24/7 care', ['24/7']],
+    ['call 999 now; type 2 diabetes; SGLT2 inhibitors; vitamin B12; COVID-19', []],
+    ['one of the main causes', []],
+    ['between the fourth and twelfth weeks of pregnancy', ['4-12 week']],
+    ['in the first week; second-line treatment; the first time', ['1 week']],
+    ['the sixth to fifteenth weeks; the twenty-first week', ['6-15 week', '21 week']],
+    ['fourth–twelfth weeks', ['4-12 week']],
+    ['from the fourth week to the twelfth week', ['4-12 week']],
+  ];
+  // an ordinal year is a window ("the first year of life"), like an ordinal week
+  { const t = 'Symptoms usually start during the first year of life', f = figures(t); if (f.length !== 1 || kindOf(f[0], t) !== 'time window') throw new Error(`"${t}" is not a time window`); }
+  { const t = 'Symptoms start during the second year of life; episodes last two years.', f = figures(t); if (!f.some(x => x.value === '2' && x.unit === 'year' && kindOf(x, t) === 'time window')) throw new Error(`"${t}": the second year was not kept as a window`); }
+  { const t = 'Symptoms start in the second year of life; symptoms resolve within two years.', f = figures(t); if (f.filter(x => x.value === '2' && x.unit === 'year').length !== 2) throw new Error(`"${t}": the ordinal and the duration should be two figures`); }
+  { const t = 'The condition was described about a thousand years ago.', f = figures(t); if (f.some(x => kindOf(x, t) === 'time window')) throw new Error(`"${t}" was read as a time window`); }
+  // the same figure written another way reads the same (full-width signs, tilde ranges, a unit on both ends of a range)
+  want.push(['占结外非霍奇金淋巴瘤的2.5％～7％', ['2.5-7 %']], ['between 70% to 80% of cases', ['70-80 %']], ['from 4% to 7% per year', ['4-7 %']]);
+  // a share of patients is how common something is, not a cut-off; ages and survival-over figures are checked too
+  for (const [t, k] of [['more than 90% of papillary thyroid cancers', 'other'], ['up to 30% of patients in the registry', 'other'], ['10-year survival over 90%', 'other'], ['people aged over 65', 'threshold'], ['a QRISK score over 10%', 'threshold']]) {
+    const f = figures(t).find(x => x.unit === '%' || x.value === '65'); if (kindOf(f, t) !== k) throw new Error(`kindOf "${t}" gave ${kindOf(f, t)}, wanted ${k}`); }
+  for (const [t, v] of want) { const got = vals(t); if (JSON.stringify(got) !== JSON.stringify(v)) throw new Error(`figures("${t}") gave ${JSON.stringify(got)}, wanted ${JSON.stringify(v)}`); }
+  // every topic that has a numbers.csv must have a current one
+  const dirs = require('node:fs').readdirSync(join(root, 'content', 'open')).filter(d => existsSync(join(root, 'content', 'open', d, 'numbers.csv')));
+  for (const d of dirs) { const r = spawnSync(process.execPath, [tool, join('content', 'open', d), '--check'], { cwd: root, encoding: 'utf8' }); if (r.status !== 0) throw new Error(r.stdout); }
+  // a stale file fails --check
+  if (dirs.length) { const f = join(root, 'content', 'open', dirs[0], 'numbers.csv'), keep = readFileSync(f, 'utf8');
+    try { writeFileSync(f, keep + 'x\n'); if (spawnSync(process.execPath, [tool, join('content', 'open', dirs[0]), '--check']).status === 0) throw new Error('--check passed a stale numbers.csv'); } finally { writeFileSync(f, keep); } }
+  // a sentence a reader names and accepts counts even when the script ranked none (BIHS says "BP", the row "blood pressure");
+  // a named sentence without the figure, or in the row's own source, never does
+  { const { checkTopic } = await import('file://' + tool), os = require('node:os'), fs = require('node:fs');
+    const tmp = join(fs.mkdtempSync(join(os.tmpdir(), 'nums-')), 'hypertension'), src = join(root, 'content', 'open', 'hypertension');
+    fs.mkdirSync(tmp); fs.copyFileSync(join(src, 'statements.csv'), join(tmp, 'statements.csv'));
+    const row2 = (review) => { writeFileSync(join(tmp, 'numbers-review.csv'), 'row,figure,where,verdict,why\n' + review); return checkTopic(tmp).out.find(o => o.row === 2); };
+    if (!/135\/85 \(bihs-2025-resistant b5\.s1\)/.test(row2('2,135/85,bihs-2025-resistant b5.s1,accepted,same\n').found)) throw new Error('an accepted, named sentence with the figure did not count');
+    if (/135\/85 \(/.test(row2('2,135/85,bihs-2025-resistant b5.s2,accepted,wrong sentence\n').found)) throw new Error('a named sentence without the figure counted');
+    if (/135\/85 \(bihs-2025-resistant b5\.s1\)/.test(row2('2,135/85,bihs-2025-resistant b5.s1,accepted,same\n2,135/85,bihs-2025-resistant b5.s1,rejected,no\n').found)) throw new Error('a sentence both accepted and rejected counted: a rejection must win');
+    if (/135\/85 \(/.test(row2('2,135/85,nhs-high-blood-pressure b43.s1,accepted,own source\n').found)) throw new Error("the row's own source counted as a second source"); }
+  // Wikipedia is a second source only: a figure found in a saved version counts only once a reader has accepted that sentence
+  { const { checkTopic } = await import('file://' + tool), os = require('node:os'), fs = require('node:fs');
+    const base = fs.mkdtempSync(join(os.tmpdir(), 'nums-w-')), tmp = join(base, 'hypertension'), srcs = join(base, 'sources'), src = join(root, 'content', 'open', 'hypertension');
+    fs.mkdirSync(tmp); fs.mkdirSync(srcs); fs.copyFileSync(join(src, 'statements.csv'), join(tmp, 'statements.csv'));
+    const all = checkTopic(tmp).out, r0 = all.find(o => /\[other\]/.test(o.missing) && !/time window|dose|threshold/.test(o.kinds)); if (!r0) throw new Error('no hypertension row with an unfound "other" figure to test with');
+    const fig = r0.missing.match(/^(.*?) \[other\]/)[1];
+    writeFileSync(join(srcs, 'wikipedia-test.json'), JSON.stringify({ id: 'wikipedia-test', register: 'wikipedia', blocks: [{ at: 'b1', path: 'T', s: [r0.statement] }] }));
+    const row = (review) => { writeFileSync(join(tmp, 'numbers-review.csv'), 'row,figure,where,verdict,why\n' + review); return checkTopic(tmp, { sources: srcs, also: ['wikipedia-test'] }).out.find(o => o.row === r0.row); };
+    const a = row(''); if (a.found.includes('wikipedia-test') || !a.missing.includes('match to review: wikipedia-test b1.s1')) throw new Error('a Wikipedia match counted before a reader accepted it: ' + JSON.stringify(a));
+    const b = row(`${r0.row},${JSON.stringify(fig)},wikipedia-test b1.s1,accepted,same figure\n`); if (!b.found.includes(`${fig} (wikipedia-test b1.s1)`)) throw new Error('an accepted Wikipedia match did not count: ' + JSON.stringify(b));
+    // and never for a dose, a threshold or a time window, even when a reader accepted it
+    const act = all.find(o => o.result === 'held'); if (!act) throw new Error('no held hypertension row to test with');
+    const afig = act.missing.match(/^(.*?) \[(dose|threshold|time window)\]/)[1];
+    writeFileSync(join(srcs, 'wikipedia-test.json'), JSON.stringify({ id: 'wikipedia-test', register: 'wikipedia', blocks: [{ at: 'b1', path: 'T', s: [act.statement] }] }));
+    writeFileSync(join(tmp, 'numbers-review.csv'), 'row,figure,where,verdict,why\n' + `${act.row},${JSON.stringify(afig)},wikipedia-test b1.s1,accepted,same figure\n`);
+    const c = checkTopic(tmp, { sources: srcs, also: ['wikipedia-test'] }).out.find(o => o.row === act.row); if (c.found.includes('wikipedia-test') || c.missing.includes('wikipedia-test') || c.result !== 'held') throw new Error('Wikipedia stood as the second source for a held figure: ' + JSON.stringify(c));
+    checkTopic(src); }
+  // a near match (the source's range holds the row's figure) is only a candidate until a reader accepts it
+  { const { checkTopic } = await import('file://' + tool), os = require('node:os'), fs = require('node:fs');
+    const base = fs.mkdtempSync(join(os.tmpdir(), 'nums-n-')), tmp = join(base, 'hypertension'), srcs = join(base, 'sources'), src = join(root, 'content', 'open', 'hypertension');
+    fs.mkdirSync(tmp); fs.mkdirSync(srcs); fs.copyFileSync(join(src, 'statements.csv'), join(tmp, 'statements.csv'));
+    const r0 = checkTopic(tmp).out.find(o => /^(\d+)% \[other\]/.test(o.missing)); if (!r0) throw new Error('no hypertension row with a held single % figure to test with');
+    const fig = r0.missing.match(/^(\d+)% \[other\]/)[1], v = Number(fig), sent = r0.statement.replace(new RegExp(fig + '\\s?%'), `${v - 1}–${v + 2}%`);
+    writeFileSync(join(srcs, 'pmc-near-test.json'), JSON.stringify({ id: 'pmc-near-test', register: 'open-access-article', blocks: [{ at: 'b1', path: 'T', s: [sent] }] }));
+    const row = (review) => { writeFileSync(join(tmp, 'numbers-review.csv'), 'row,figure,where,verdict,why\n' + review); return checkTopic(tmp, { sources: srcs, also: ['pmc-near-test'] }).out.find(o => o.row === r0.row); };
+    const a = row(''); if (a.found.includes(`${fig}% (pmc-near-test`) || !a.missing.includes('near match to review: pmc-near-test b1.s1')) throw new Error('a near match counted before a reader accepted it: ' + JSON.stringify(a));
+    const b = row(`${r0.row},${fig}%,pmc-near-test b1.s1,accepted,range holds it\n`); if (!b.found.includes(`${fig}% (pmc-near-test b1.s1)`)) throw new Error('an accepted near match did not count: ' + JSON.stringify(b));
+    checkTopic(src); }
+  // sources the second-source finder saved (a "(figures)" row only) wait for the judge, like Wikipedia
+  { const { finderOnly } = await import('file://' + tool);
+    const got = [...finderOnly('| gout | Gout | nhs-gout, pmc1 |\n| gout | Gout (figures) | pmc1, pmc2, wikipedia-x |\n| gout-x | G (figures) | pmc9 |', 'gout')].sort().join();
+    if (got !== 'pmc2,wikipedia-x') throw new Error('finderOnly: ' + got); }
+  console.log(`Numbers check works: ${want.length} figure cases, ${dirs.length} numbers.csv files current`);
+})().catch(e => { console.error(e.message); process.exit(1); });
