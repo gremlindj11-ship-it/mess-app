@@ -1,0 +1,358 @@
+{
+ "topic": "Systemic lupus erythematosus",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "sle-autoimmune-mechanism",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What lupus is",
+   "stem": "A person with lupus asks how the condition affects healthy tissue.",
+   "task": "What explanation should the clinician give?",
+   "options": [
+    {
+     "t": "The body's own immune system attacks healthy tissue",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "An infection spreads lupus directly between people",
+     "role": "do not",
+     "rows": [
+      4,
+      5
+     ],
+     "why": "Infection is among the possible causes being considered, but lupus itself is not contagious."
+    },
+    {
+     "t": "The body's immune system leaves healthy tissue unharmed",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Lupus is autoimmune. The immune system attacks healthy parts of the body."
+    }
+   ],
+   "idea": "Lupus is an autoimmune condition in which the body's defence system attacks healthy parts of the body."
+  },
+  {
+   "id": "sle-flare-and-remission",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How symptoms and flares vary",
+   "stem": "A woman's lupus symptoms worsen for several weeks and then settle.",
+   "task": "Which course does this describe?",
+   "options": [
+    {
+     "t": "A flare followed by remission",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Remission followed by a flare",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Symptoms worsen during a flare and settle during remission. The worsening comes first here."
+    },
+    {
+     "t": "Symptoms that stay constant over time",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "Some people with lupus do have constant symptoms. This person's symptoms change as they worsen and then settle."
+    }
+   ],
+   "idea": "Lupus often flares, with symptoms worsening for a few weeks or sometimes longer, then settling in remission."
+  },
+  {
+   "id": "sle-organ-damage-severity",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How severity differs",
+   "stem": "A clinician assesses a patient whose lupus causes inflammation and extensive kidney damage.",
+   "task": "Which severity category fits this presentation?",
+   "options": [
+    {
+     "t": "Severe lupus",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Moderate lupus",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Moderate lupus can cause inflammation in the kidneys. Severe damage to the kidneys fits the severe category."
+    },
+    {
+     "t": "Mild lupus",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Mild lupus causes joint and skin problems and tiredness. Severe kidney damage fits the severe category."
+    }
+   ],
+   "idea": "Severe lupus causes inflammation with severe damage to organs such as the kidneys. This can be life-threatening."
+  },
+  {
+   "id": "sle-diagnostic-blood-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How doctors assess and monitor lupus",
+   "stem": "A woman has joint pain, extreme tiredness that persists despite rest and a rash over her nose and cheeks after time in the sun. A GP suspects lupus.",
+   "task": "Which approach may let the GP make the diagnosis?",
+   "options": [
+    {
+     "t": "Use a relevant raised antibody level and typical symptoms",
+     "role": "key",
+     "rows": [
+      7,
+      13
+     ]
+    },
+    {
+     "t": "Use a blood test for anaemia as the sole basis",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      15
+     ],
+     "why": "Blood tests can check for anaemia during follow-up. The GP may diagnose lupus using typical symptoms together with a high level of a certain antibody type."
+    },
+    {
+     "t": "Use a scan of an affected organ as the sole basis",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Scans may be arranged when specific organ involvement is suspected. The GP may diagnose lupus using the typical symptoms and high levels of a certain type of antibody."
+    }
+   ],
+   "idea": "A GP may diagnose lupus when high levels of a certain antibody type are found alongside typical symptoms."
+  },
+  {
+   "id": "sle-kidney-follow-up",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How doctors assess and monitor lupus",
+   "stem": "A person with confirmed lupus has regular follow-up checks.",
+   "task": "Which test can be used in these checks to look for kidney problems?",
+   "options": [
+    {
+     "t": "A urine test",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "A blood test for anaemia",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Blood tests can check for anaemia in regular follow-up. Urine tests can check for kidney problems."
+    },
+    {
+     "t": "A scan of the heart",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "A heart scan might be arranged if the doctor thinks that organ is affected. Regular checks for kidney problems can include urine tests."
+    }
+   ],
+   "idea": "Regular checks for confirmed lupus can include urine tests for kidney problems and blood tests for anaemia."
+  },
+  {
+   "id": "sle-hydroxychloroquine-symptoms",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How lupus is managed",
+   "stem": "A person with lupus asks about treatment for persistent fatigue, a rash and painful joints.",
+   "task": "Which medicine may be used for this combination of problems?",
+   "options": [
+    {
+     "t": "Hydroxychloroquine",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "A steroid cream",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Steroid treatment can be used for rashes. Hydroxychloroquine is listed for fatigue as well as skin and joint problems."
+    },
+    {
+     "t": "An anti-inflammatory such as ibuprofen",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Lupus treatment can include an anti-inflammatory like ibuprofen. Hydroxychloroquine is the option described for fatigue and skin and joint problems together."
+    }
+   ],
+   "idea": "Hydroxychloroquine may be used for fatigue and for skin and joint problems in lupus."
+  },
+  {
+   "id": "sle-kidney-inflammation-treatment",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How lupus is managed",
+   "stem": "A woman with lupus has kidney inflammation as well as a rash. The clinician reviews treatments used for these problems.",
+   "task": "Which treatment group may be used for both?",
+   "options": [
+    {
+     "t": "Steroids given in different formulations",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Hydroxychloroquine for fatigue and skin symptoms",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Hydroxychloroquine is used for fatigue and skin and joint problems. Steroids are listed for kidney inflammation and rashes."
+    },
+    {
+     "t": "Anti-inflammatory medicines such as ibuprofen",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Ibuprofen is listed as an anti-inflammatory option. Steroids are the group linked specifically to kidney inflammation as well as rashes."
+    }
+   ],
+   "idea": "Steroids may be used to treat kidney inflammation and rashes in lupus. Available formulations include tablets, injections and creams."
+  },
+  {
+   "id": "sle-severe-biological-purpose",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How lupus is managed",
+   "stem": "A patient with severe lupus is offered a biological medicine.",
+   "task": "What is the aim of this type of medicine?",
+   "options": [
+    {
+     "t": "Calm or control the immune system",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Remove the condition permanently",
+     "role": "do not",
+     "rows": [
+      17,
+      20
+     ],
+     "why": "Lupus has no cure, although symptoms can improve with early treatment."
+    },
+    {
+     "t": "Increase the immune attack on healthy tissue",
+     "role": "do not",
+     "rows": [
+      3,
+      17
+     ],
+     "why": "The immune system in lupus attacks healthy tissue. Biological or immunosuppressant medicines can help to calm or control it."
+    }
+   ],
+   "idea": "Biological or immunosuppressant medicines are sometimes used for severe lupus to help calm or control the immune system."
+  },
+  {
+   "id": "sle-smoking-sunlight-advice",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How lupus is managed",
+   "stem": "A person with lupus smokes and often sits in direct sunlight. She asks what to change.",
+   "task": "Which advice applies to her?",
+   "options": [
+    {
+     "t": "Stop smoking and avoid sitting in direct sunlight",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Stop smoking and continue sitting in direct sunlight",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "Stopping smoking is important. People with lupus should also avoid sitting in direct sunlight."
+    },
+    {
+     "t": "Avoid sitting in direct sunlight and continue smoking",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "Avoiding direct sunlight is advised. Smoking makes lupus worse, so it is important to stop."
+    }
+   ],
+   "idea": "Smoking makes lupus worse. A person with lupus should stop smoking and avoid sitting in direct sunlight."
+  },
+  {
+   "id": "sle-pregnancy-planning",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How lupus is managed",
+   "stem": "A woman with lupus takes regular medicines and wants to become pregnant.",
+   "task": "What is the advised next step?",
+   "options": [
+    {
+     "t": "Discuss pregnancy risks and medicines with a doctor before trying",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Wait for a confirmed pregnancy to discuss the risks with a doctor",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Lupus can cause complications in pregnancy. A doctor should be seen before trying to conceive."
+    },
+    {
+     "t": "Change her current medicines herself before seeing a doctor",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "A doctor should check whether her medicines need to be changed as part of the discussion before pregnancy."
+    }
+   ],
+   "idea": "Lupus can cause complications in pregnancy. See a doctor before trying to get pregnant to discuss risks and whether medicines need changing."
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "topic": "Asthma",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "asthma-variable-flow",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why the airways narrow",
+   "stem": "A patient with asthma has variable airflow limitation.",
+   "task": "Which mechanism explains this variation?",
+   "options": [
+    {
+     "t": "Bronchoconstriction with swelling, mucus and other airway changes",
+     "role": "key",
+     "rows": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "Bronchoconstriction in isolation from other airway changes",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Bronchoconstriction acts alongside airway oedema, mucus secretion, hyper-responsiveness and remodelling."
+    },
+    {
+     "t": "Fixed obstruction as the usual starting point for asthma",
+     "role": "do not",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "Airflow limitation in asthma is variable. It can progress to persistent limitation or fixed obstruction in a subset of patients."
+    }
+   ],
+   "idea": "Bronchoconstriction, airway oedema, mucus secretion, airway hyper-responsiveness and airway remodelling combine to produce variable airflow limitation."
+  },
+  {
+   "id": "asthma-night-symptoms",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How symptoms vary",
+   "stem": "A child has episodes of wheezing and chest tightness. The clinician considers asthma.",
+   "task": "Which timing pattern would fit asthma?",
+   "options": [
+    {
+     "t": "Symptoms come and go and can be worse at night",
+     "role": "key",
+     "rows": [
+      7,
+      8
+     ]
+    },
+    {
+     "t": "Symptoms remain steady at the same intensity every day",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Asthma symptoms usually come and go, and their severity can vary."
+    },
+    {
+     "t": "Symptoms reliably improve at night and in the early morning",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Asthma symptoms may be worse at night and in the early morning."
+    }
+   ],
+   "idea": "Wheezing and chest tightness can occur in asthma. Symptoms usually come and go and may worsen at night or in the early morning."
+  },
+  {
+   "id": "asthma-cold-trigger",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How symptoms vary",
+   "stem": "A man with asthma and eczema starts wheezing outside on a cold day. He has relatives with hay fever.",
+   "task": "Which detail could trigger this episode?",
+   "options": [
+    {
+     "t": "Exposure to cold air",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "His history of eczema",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "A history of eczema can make asthma more likely. Cold air is a possible immediate trigger for symptoms."
+    },
+    {
+     "t": "Hay fever in relatives",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "A family history of hay fever can make asthma more likely. Cold air is a possible immediate trigger for symptoms."
+    }
+   ],
+   "idea": "Cold air can trigger asthma symptoms. Allergy in the person or their relatives may make asthma more likely."
+  },
+  {
+   "id": "asthma-home-monitor",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How asthma is assessed",
+   "stem": "A GP investigates suspected asthma in a woman. They want her to measure how well her lungs work at home for a few weeks.",
+   "task": "Which equipment might she be given for this purpose?",
+   "options": [
+    {
+     "t": "A handheld peak flow meter",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "A kit for a blood test",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "A blood test is sometimes used to check for signs of asthma. The handheld peak flow meter is what can be given to use at home for a few weeks."
+    },
+    {
+     "t": "A nebuliser for inhaled treatment",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      22
+     ],
+     "why": "A nebuliser can deliver medicine during hospital treatment for a severe attack. A handheld peak flow meter can be used to measure lung function at home."
+    }
+   ],
+   "idea": "To look for signs of asthma, a person may be given a handheld peak flow meter to use at home for a few weeks to check how well their lungs work."
+  },
+  {
+   "id": "asthma-diagnosis-takes-time",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How asthma is assessed",
+   "stem": "A patient with breathing problems asks why the diagnosis of suspected asthma can take time.",
+   "task": "Which explanation should the clinician give?",
+   "options": [
+    {
+     "t": "Symptoms can vary over time and have more than one possible cause",
+     "role": "key",
+     "rows": [
+      8,
+      14
+     ]
+    },
+    {
+     "t": "Asthma symptoms are constant from one consultation to the next",
+     "role": "do not",
+     "rows": [
+      8,
+      14
+     ],
+     "why": "Asthma symptoms usually come and go. Variation over time is one reason diagnosis can take time."
+    },
+    {
+     "t": "Breathing problems have only one cause when asthma is suspected",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Breathing problems can have different causes, which can add to the time needed to diagnose asthma."
+    }
+   ],
+   "idea": "Diagnosis can take time because asthma symptoms often vary and breathing problems can have different causes."
+  },
+  {
+   "id": "asthma-annual-review",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How daily care is planned",
+   "stem": "A patient with asthma attends a routine review.",
+   "task": "What should regular asthma check-ups include?",
+   "options": [
+    {
+     "t": "Inhaler use and whether the action plan is current",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Review of a blood test as the sole check",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      15
+     ],
+     "why": "Blood tests may sometimes be used to check for signs of asthma. Regular reviews check treatment response, inhaler use and the action plan."
+    },
+    {
+     "t": "Review of home peak flow readings as the sole check",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      15
+     ],
+     "why": "Home peak flow readings can help check for signs of asthma. Regular reviews also check how well treatment works, inhaler use and the action plan."
+    }
+   ],
+   "idea": "Asthma should be reviewed at least yearly to check how well treatment is working, including inhaler use and whether the asthma action plan is up to date."
+  },
+  {
+   "id": "asthma-mart-purpose",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How daily care is planned",
+   "stem": "A patient with asthma discusses an inhaler to use every day for prevention and again when symptoms occur.",
+   "task": "Which option uses the same inhaler for both purposes?",
+   "options": [
+    {
+     "t": "Maintenance and reliever therapy (MART)",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "An anti-inflammatory reliever for symptoms only",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "An anti-inflammatory reliever can be offered for use when symptoms occur. The inhaler used for both daily prevention and symptom relief is MART."
+    },
+    {
+     "t": "A daily preventer with a separate blue reliever",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "A separate daily preventer and blue reliever may be offered. They are two inhalers with distinct roles."
+    }
+   ],
+   "idea": "A MART inhaler can provide daily prevention and symptom relief. Which regimen is offered depends on symptom severity."
+  },
+  {
+   "id": "asthma-pregnancy-contact",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How daily care is planned",
+   "stem": "A woman with asthma finds out she is pregnant and asks about her care.",
+   "task": "What should she do about her asthma at this point?",
+   "options": [
+    {
+     "t": "Tell her doctor or midwife that she has asthma",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Wait until she has difficulty breathing before telling her maternity team",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Someone with asthma should tell a doctor or midwife about it during pregnancy. The advice does not depend on waiting for symptoms."
+    },
+    {
+     "t": "Wait to mention it at her next yearly asthma review",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      24
+     ],
+     "why": "People with asthma should have check-ups at least yearly. Pregnancy is a reason to tell the doctor or midwife that she has asthma."
+    }
+   ],
+   "idea": "Managing asthma during pregnancy helps keep the pregnant person and baby well. Tell the doctor or midwife that the person has asthma."
+  },
+  {
+   "id": "asthma-attack-no-reliever",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When an attack needs emergency help",
+   "stem": "A man is having an asthma attack away from home. He has no inhaler with him.",
+   "task": "What should happen now?",
+   "options": [
+    {
+     "t": "Call 999 for emergency help",
+     "role": "key",
+     "rows": [
+      19,
+      21
+     ]
+    },
+    {
+     "t": "Wait until his inhaler can be brought to him",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Having an asthma attack with no inhaler is a reason to call 999."
+    },
+    {
+     "t": "Arrange a routine asthma review",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      19,
+      21
+     ],
+     "why": "At-least-yearly review is part of regular asthma care. An asthma attack without an inhaler needs emergency help."
+    }
+   ],
+   "idea": "Call 999 during an asthma attack if the person has no inhaler, gets worse at any time, or does not improve after the maximum reliever dose."
+  },
+  {
+   "id": "asthma-hospital-treatment",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When an attack needs emergency help",
+   "stem": "A patient has a severe asthma attack that does not get better. The hospital team starts treatment.",
+   "task": "Which intervention may be part of treatment in hospital?",
+   "options": [
+    {
+     "t": "Oxygen delivered through a mask",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Home peak flow monitoring for a few weeks",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      22
+     ],
+     "why": "Home peak flow monitoring can check for signs of asthma. Oxygen through a mask may be used to treat a severe attack that does not improve."
+    },
+    {
+     "t": "A scheduled check of usual inhaler technique",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      22
+     ],
+     "why": "Checking inhaler use is part of regular asthma follow-up. Hospital treatment of a severe, non-improving attack may include oxygen through a mask."
+    }
+   ],
+   "idea": "Severe attacks that do not improve may need hospital treatment, which may include oxygen through a mask, high-dose medicines through a nebuliser, or steroids as tablets or injections."
+  }
+ ]
+}
