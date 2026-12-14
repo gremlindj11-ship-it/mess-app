@@ -1,0 +1,112 @@
+{
+ "topic": "Eating disorders",
+ "writer": "claude",
+ "written": "2026-12-14",
+ "questions": [
+  {
+   "id": "ed-arfid",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "The main types",
+   "stem": "A 12-year-old eats only a few foods and has lost weight. Since choking on food a year ago she avoids many foods. She has no worries about her weight or shape.",
+   "task": "Which eating disorder fits best?",
+   "options": [
+    {
+     "t": "ARFID",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Anorexia nervosa",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      6
+     ],
+     "why": "In anorexia, weight is controlled by eating too little or over-exercising; ARFID is not driven by beliefs about weight or shape."
+    },
+    {
+     "t": "Bulimia",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      6
+     ],
+     "why": "Bulimia is losing control over how much is eaten, then taking drastic action to avoid weight gain; ARFID is not driven by beliefs about weight or shape."
+    }
+   ],
+   "idea": "ARFID means avoiding foods or limiting intake not driven by beliefs about weight or shape, for example after an upsetting experience such as choking."
+  },
+  {
+   "id": "ed-bulimia",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "The main types",
+   "stem": "A 19-year-old describes losing control over how much she eats, then making herself sick to avoid gaining weight.",
+   "task": "Which eating disorder does this describe?",
+   "options": [
+    {
+     "t": "Bulimia",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Binge eating disorder",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Binge eating disorder is eating large amounts until uncomfortably full; drastic action to avoid weight gain is bulimia."
+    },
+    {
+     "t": "ARFID",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "ARFID is avoiding foods or limiting intake, not driven by beliefs about weight or shape."
+    }
+   ],
+   "idea": "Bulimia is losing control over how much is eaten, then taking drastic action to avoid weight gain."
+  },
+  {
+   "id": "ed-osfed",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment and recovery",
+   "stem": "A young man's symptoms don't exactly fit any specific eating disorder, so he is diagnosed with OSFED. His symptoms are most like anorexia.",
+   "task": "How is his OSFED likely to be treated?",
+   "options": [
+    {
+     "t": "Much like anorexia",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Much like binge eating disorder",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Treatment for OSFED depends on which eating disorder the symptoms are most like."
+    },
+    {
+     "t": "With a group therapy programme for binge eating",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Group therapy may be offered for binge eating disorder; OSFED is treated like the disorder its symptoms are most like."
+    }
+   ],
+   "idea": "Treatment for OSFED depends on which eating disorder the symptoms are most like."
+  }
+ ]
+}
