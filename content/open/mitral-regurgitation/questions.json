@@ -1,0 +1,359 @@
+{
+ "topic": "Mitral regurgitation",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "mr-stroke-volume",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Where the blood goes",
+   "stem": "A person has isolated mitral regurgitation. The team measures total left ventricular stroke volume.",
+   "task": "Which flows make up that volume?",
+   "options": [
+    {
+     "t": "Forward flow into the aorta and backward flow through the mitral valve",
+     "role": "key",
+     "rows": [
+      2
+     ]
+    },
+    {
+     "t": "The forward flow from the ventricle into the aorta alone",
+     "role": "do not",
+     "rows": [
+      2
+     ],
+     "why": "Total stroke volume also includes regurgitant flow backward through the mitral valve."
+    },
+    {
+     "t": "The backward flow from the ventricle through the mitral valve alone",
+     "role": "do not",
+     "rows": [
+      2
+     ],
+     "why": "Total stroke volume also includes forward flow into the aorta."
+    }
+   ],
+   "idea": "Total left ventricular stroke volume in isolated mitral regurgitation includes both the blood pumped into the aorta and the blood that leaks back through the mitral valve."
+  },
+  {
+   "id": "mr-normal-ejection-fraction",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Where the blood goes",
+   "stem": "A person with mitral regurgitation has a normal ejection fraction. The team considers what this means for left ventricular contraction.",
+   "task": "How should the result be interpreted?",
+   "options": [
+    {
+     "t": "It can overestimate left ventricular contractility",
+     "role": "key",
+     "rows": [
+      2
+     ]
+    },
+    {
+     "t": "It can underestimate left ventricular contractility",
+     "role": "do not",
+     "rows": [
+      2
+     ],
+     "why": "Reduced afterload can preserve ejection fraction until advanced disease. The measured fraction can overestimate contractility."
+    },
+    {
+     "t": "It reliably gives the true left ventricular contractility",
+     "role": "do not",
+     "rows": [
+      2
+     ],
+     "why": "A normal ejection fraction is possible despite overestimation of left ventricular contractility in mitral regurgitation."
+    }
+   ],
+   "idea": "Reduced left ventricular afterload keeps ejection fraction normal or above normal until advanced disease, so ejection fraction can overestimate contractility."
+  },
+  {
+   "id": "mr-atrial-functional",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Why the valve leaks",
+   "stem": "A patient with mitral regurgitation has a markedly enlarged left atrium and an enlarged mitral annulus. Left ventricular size and function are preserved.",
+   "task": "Which form best fits these findings?",
+   "options": [
+    {
+     "t": "Atrial functional mitral regurgitation",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Ventricular functional mitral regurgitation",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "Ventricular functional regurgitation involves left ventricular remodelling and dysfunction. Here the left ventricle is preserved."
+    },
+    {
+     "t": "Primary mitral regurgitation from a leaflet lesion",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      9
+     ],
+     "why": "Primary regurgitation arises from organic leaflet disease. The combination of left atrial and annular enlargement with a preserved ventricle describes the atrial functional form."
+    }
+   ],
+   "idea": "Atrial functional mitral regurgitation is the less common functional form. It results from annular enlargement associated with marked left atrial dilatation while left ventricular size and function are preserved."
+  },
+  {
+   "id": "mr-ventricular-tethering",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why the valve leaks",
+   "stem": "A patient with functional mitral regurgitation has regional left ventricular remodelling and dysfunction.",
+   "task": "Which change explains the leak in this form of regurgitation?",
+   "options": [
+    {
+     "t": "Apical tethering of the mitral leaflets",
+     "role": "key",
+     "rows": [
+      4,
+      8
+     ]
+    },
+    {
+     "t": "Annular enlargement from marked left atrial dilatation",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "A larger annulus associated with left atrial dilatation is characteristic of the atrial form when left ventricular size and function are preserved."
+    },
+    {
+     "t": "A defect from a perforated mitral leaflet",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      8
+     ],
+     "why": "A leaflet perforation points to primary disease. Ventricular remodelling and dysfunction can tether the leaflets in the ventricular functional form."
+    }
+   ],
+   "idea": "In ventricular functional mitral regurgitation, regional or global left ventricular remodelling and dysfunction cause apical leaflet tethering, which contributes to incomplete leaflet closure."
+  },
+  {
+   "id": "mr-limited-activity",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What changes with worsening disease",
+   "stem": "An older man with mitral regurgitation reports no breathlessness. He does much less in his daily life than before.",
+   "task": "How should his report be interpreted?",
+   "options": [
+    {
+     "t": "Reduced activity can hide valve-related breathlessness",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Lack of breathlessness confirms mild regurgitation",
+     "role": "do not",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Reduced activity can make symptoms hard to recognise. Transthoracic echocardiography is the main imaging test for assessing severity."
+    },
+    {
+     "t": "Lack of breathlessness confirms normal ventricular contraction",
+     "role": "do not",
+     "rows": [
+      2,
+      13
+     ],
+     "why": "A symptom report in someone who limits daily activity does not establish contractility. Even ejection fraction can overestimate contractility in mitral regurgitation."
+    }
+   ],
+   "idea": "Older people can reduce daily activity without reporting complaints. This can make valve-related breathlessness harder to recognise."
+  },
+  {
+   "id": "mr-main-imaging",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How imaging guides assessment",
+   "stem": "The team wants to image the valve in a patient with mitral regurgitation to assess its mechanism, severity and likelihood of repair.",
+   "task": "Which test is the main one for this assessment?",
+   "options": [
+    {
+     "t": "Transthoracic echocardiography",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Transoesophageal echocardiography",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      16
+     ],
+     "why": "Transoesophageal echocardiography is complementary when transthoracic measurements are suboptimal or inconclusive."
+    },
+    {
+     "t": "Cardiac magnetic resonance imaging",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      16
+     ],
+     "why": "Cardiac MRI can give complementary information when quantification by transthoracic echocardiography is suboptimal or inconclusive."
+    }
+   ],
+   "idea": "Transthoracic echocardiography is the main imaging test to assess mechanism, cause, severity and likelihood of repair in mitral regurgitation."
+  },
+  {
+   "id": "mr-surgery-imaging",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How imaging guides assessment",
+   "stem": "Transthoracic echocardiography gives inconclusive measurements in a person with mitral regurgitation. The team is planning surgery and needs a detailed view of the lesions and their mechanism.",
+   "task": "Which test offers the greatest advantage for this purpose?",
+   "options": [
+    {
+     "t": "Transoesophageal echocardiography",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Cardiac magnetic resonance imaging",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Cardiac MRI can provide complementary information. Transoesophageal imaging has the greatest advantage for detailing lesions and mechanisms, especially before surgery."
+    },
+    {
+     "t": "Exercise transthoracic echocardiography",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "Exercise echocardiography provides information about clinical and haemodynamic tolerance. Detailed lesion assessment for surgery is a particular strength of transoesophageal imaging."
+    }
+   ],
+   "idea": "If transthoracic quantification is suboptimal or inconclusive, transoesophageal echocardiography helps grade severity and assess lesions and mechanisms in detail, especially for surgical planning."
+  },
+  {
+   "id": "mr-repairable-valve",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How care is planned",
+   "stem": "A patient has severe mitral regurgitation. The specialist finds that the valve is not seriously damaged.",
+   "task": "Which surgical option fits these findings?",
+   "options": [
+    {
+     "t": "Repair the valve",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Replace it with an artificial valve",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "An artificial valve is an option when the original valve cannot be repaired."
+    },
+    {
+     "t": "Replace it with a tissue valve",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "A valve made of human or animal tissue is a replacement option for a valve that cannot be repaired."
+    }
+   ],
+   "idea": "Severe heart valve disease usually needs surgery. A valve that is not seriously damaged can be repaired. Replacement is used when repair is not possible."
+  },
+  {
+   "id": "mr-breathing-emergency",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to seek urgent or specialist help",
+   "stem": "A person with mitral regurgitation is gasping and cannot speak because of breathing difficulty.",
+   "task": "What should happen now?",
+   "options": [
+    {
+     "t": "Call 999 for an ambulance",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Arrange a GP assessment",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "A GP can assess symptoms of heart valve disease and may order tests or refer. Gasping and inability to speak because of breathing difficulty need immediate help."
+    },
+    {
+     "t": "Ask the person to drive to A&E",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Someone with severe breathing difficulty should not drive themselves to A&E. Call 999 or ask someone to take them."
+    }
+   ],
+   "idea": "Gasping and being unable to speak because of breathing difficulty require immediate help. Call 999 or get someone else to take the person to A&E."
+  },
+  {
+   "id": "mr-pregnancy-advice",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When to seek urgent or specialist help",
+   "stem": "A woman with mitral regurgitation is considering pregnancy.",
+   "task": "What advice is appropriate as she plans it?",
+   "options": [
+    {
+     "t": "Seek advice from a heart specialist now",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Wait until pregnant before seeking specialist advice",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Heart specialist advice is important for people with valve disease who want to become pregnant as well as those who are pregnant."
+    },
+    {
+     "t": "Arrange valve replacement before trying to conceive",
+     "role": "do not",
+     "rows": [
+      20,
+      24
+     ],
+     "why": "A safe pregnancy is usually possible with heart valve disease, though extra monitoring and treatment may be needed. Valve replacement is an option for severe disease when repair is impossible."
+    }
+   ],
+   "idea": "Pregnancy can worsen valve symptoms. A safe pregnancy is usually possible, but extra monitoring and treatment may be needed, so seek advice from a heart specialist."
+  }
+ ]
+}
