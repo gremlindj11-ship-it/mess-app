@@ -1,0 +1,72 @@
+{
+  "topic": "Type 2 diabetes",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers why blood glucose rises, who gets type 2 diabetes, symptoms, diagnosis and prediabetes, lifestyle changes and the main medicines, including insulin and hypos.",
+  "not_covered": "The gaps list who is at higher risk, the diabetes course, check-ups and eye screening (held by the figures check).",
+  "idea": "In type 2 diabetes, blood glucose rises too high because insulin does not work properly or there is too little of it, and lifestyle changes can lower blood glucose.",
+  "idea_rows": [2, 14],
+  "steps": [
+    {
+      "h": "Insulin that does not work well",
+      "section": "Pathophysiology",
+      "pts": [
+        { "row": 2 },
+        { "row": 4, "short": "Type 2 diabetes results from both impaired insulin secretion by pancreatic beta cells and an inadequate response to insulin by insulin-sensitive tissues." },
+        { "row": 5 }
+      ]
+    },
+    {
+      "h": "Who gets it",
+      "bridge": "Type 2 diabetes occurs in adults and sometimes in children.",
+      "pts": [{ "row": 3 }, { "row": 10 }]
+    },
+    {
+      "h": "Symptoms, or none",
+      "bridge": "People with type 2 diabetes may develop symptoms gradually, and some do not develop symptoms.",
+      "section": "Presentation",
+      "pts": [
+        { "row": 7 },
+        { "row": 6, "short": "Type 2 diabetes most commonly causes marked tiredness, increased urination, persistent thirst and weight loss; also blurred vision, slow-healing wounds, genital itching or thrush." }
+      ]
+    },
+    {
+      "h": "Diagnosis and prediabetes",
+      "bridge": "A blood test measuring glucose is used to diagnose type 2 diabetes.",
+      "section": "Investigations",
+      "pts": [{ "row": 11 }, { "row": 12 }, { "row": 13 }]
+    },
+    {
+      "h": "Lifestyle changes",
+      "bridge": "Lifestyle changes in type 2 diabetes or prediabetes can lower blood glucose.",
+      "section": "Management",
+      "pts": [{ "row": 14 }, { "row": 16 }]
+    },
+    {
+      "h": "Medicines",
+      "bridge": "People needing medicine for type 2 diabetes who have no other serious health conditions are usually offered metformin together with an SGLT2 inhibitor.",
+      "section": "Management",
+      "pts": [
+        { "row": 18, "short": "Usual medicines: metformin plus an SGLT2 inhibitor; metformin improves how the body handles insulin, and SGLT2 inhibitors let excess glucose pass into urine." },
+        { "row": 19 },
+        { "row": 20 },
+        { "row": 21 },
+        { "row": 22 }
+      ],
+      "read_more": [{ "t": "NHS: Type 2 diabetes", "url": "https://www.nhs.uk/conditions/type-2-diabetes/" }]
+    }
+  ],
+  "remember": [
+    "In type 2 diabetes, blood glucose rises too high because insulin does not work properly or there is too little of it.",
+    "Prediabetes describes blood glucose above normal but below the level needed for a diabetes diagnosis, and indicates a greater future risk of diabetes.",
+    "Too much insulin can cause hypoglycaemia, also called a hypo, in which blood glucose falls too low."
+  ],
+  "moves": [{ "move": "cause first", "step": 1 }],
+  "gaps": [
+    { "t": "Who is at higher risk" },
+    { "t": "The diabetes course" },
+    { "t": "Check-ups" },
+    { "t": "Eye screening" }
+  ]
+}
