@@ -1,0 +1,111 @@
+{
+ "topic": "Cholecystitis",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "chole-999",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How fast to get help",
+   "stem": "A 50-year-old woman has sudden severe upper right tummy pain spreading to her right shoulder, and she keeps vomiting.",
+   "task": "What should happen now?",
+   "options": [
+    {
+     "t": "Call 999 or go to A&E",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Book a routine GP appointment",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Sudden severe tummy pain spreading to the back or right shoulder, or with vomiting, needs 999 or A&E."
+    },
+    {
+     "t": "Try a low-fat diet for a week",
+     "role": "do not",
+     "rows": [
+      6,
+      12
+     ],
+     "why": "These symptoms need 999 or A&E; a low-fat diet may not help."
+    }
+   ],
+   "idea": "Sudden severe tummy pain spreading to the back or right shoulder, or with vomiting or yellow skin or eyes, needs 999 or A&E."
+  },
+  {
+   "id": "chole-cause",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A blocked gallbladder",
+   "stem": "A student asks what most often causes acute cholecystitis.",
+   "task": "Which answer is most accurate?",
+   "options": [
+    {
+     "t": "Gallstones blocking its opening",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "A virus infecting the liver",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "The most common cause is gallstones completely blocking the gallbladder opening, trapping bile."
+    },
+    {
+     "t": "One large fatty meal",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "The most common cause is gallstones blocking the gallbladder opening; a low-fat diet may not help prevent it."
+    }
+   ],
+   "idea": "The most common cause of acute cholecystitis is gallstones completely blocking the gallbladder opening, trapping bile and causing inflammation."
+  },
+  {
+   "id": "chole-acalculous",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A blocked gallbladder",
+   "stem": "A man has gallbladder inflammation, but his scan shows no gallstones.",
+   "task": "Which term fits best?",
+   "options": [
+    {
+     "t": "Acalculous cholecystitis",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Gallbladder rupture",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "A rupture of the gallbladder wall is a complication; inflammation without gallstones is acalculous cholecystitis."
+    },
+    {
+     "t": "A gallbladder abscess",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "An abscess is a complication; inflammation without gallstones is acalculous cholecystitis."
+    }
+   ],
+   "idea": "Gallbladder inflammation without gallstones is called acalculous cholecystitis."
+  }
+ ]
+}
