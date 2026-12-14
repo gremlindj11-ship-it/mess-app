@@ -1,0 +1,111 @@
+{
+ "topic": "Bipolar disorder",
+ "writer": "claude",
+ "written": "2026-12-13",
+ "questions": [
+  {
+   "id": "bp-stop-meds",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment and staying well",
+   "stem": "A man with bipolar disorder has felt well for three months on a medicine he takes every day. He asks if he can stop it now.",
+   "task": "What is the right advice?",
+   "options": [
+    {
+     "t": "Keep taking it unless a doctor says to stop",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Stop now, as the mood episode is over",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "People with bipolar disorder should not stop their medicine unless a doctor says so, even if they feel better."
+    },
+    {
+     "t": "Halve the dose by himself each week until it is gone",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Medicine should not be stopped unless a doctor says so, even when feeling better."
+    }
+   ],
+   "idea": "In bipolar disorder, medicine is not stopped unless a doctor says so, even when the person feels better."
+  },
+  {
+   "id": "bp-hypomania",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "High mood",
+   "stem": "A woman with bipolar disorder describes a few days of a mild high: more energy, less need for sleep and racing thoughts, without hallucinations.",
+   "task": "What is this mild high mood called?",
+   "options": [
+    {
+     "t": "Hypomania",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Mania",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Mania is the name for a severe high mood; a mild high is hypomania."
+    },
+    {
+     "t": "A stable time",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      6
+     ],
+     "why": "Stable times are times without symptoms; more energy, less need for sleep and racing thoughts are high mood symptoms."
+    }
+   ],
+   "idea": "A high mood in bipolar disorder is called mania when severe and hypomania when mild."
+  },
+  {
+   "id": "bp-pregnancy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment and staying well",
+   "stem": "A woman with bipolar disorder on long-term medicine tells you she is planning a pregnancy next year.",
+   "task": "What should she do?",
+   "options": [
+    {
+     "t": "Talk to her doctor about her medicines",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Stop all her medicines when she starts trying",
+     "role": "do not",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "Medicine should not be stopped unless a doctor says so; she should talk to her doctor because some medicines are not safe in pregnancy."
+    },
+    {
+     "t": "Carry on as usual and raise it once pregnant",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Some medicines are not safe in pregnancy, so anyone planning a pregnancy should talk to their doctor."
+    }
+   ],
+   "idea": "Some bipolar medicines are not safe in pregnancy, so anyone pregnant or planning a pregnancy should talk to their doctor."
+  }
+ ]
+}
