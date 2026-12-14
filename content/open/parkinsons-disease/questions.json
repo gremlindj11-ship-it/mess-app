@@ -1,0 +1,109 @@
+{
+ "topic": "Parkinson's disease",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "pd-diagnosis",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A man asks which test will prove he has Parkinson's disease.",
+   "task": "Which answer is most accurate?",
+   "options": [
+    {
+     "t": "History and examination; no test is conclusive",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "A blood test measuring his dopamine level",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "No test is conclusive; it is diagnosed using symptoms, history and detailed examination."
+    },
+    {
+     "t": "A brain scan showing the damaged cells",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "It is diagnosed using symptoms, history and examination, as no test is conclusive."
+    }
+   ],
+   "idea": "Parkinson's disease is diagnosed using symptoms, history and detailed examination, as no test is conclusive."
+  },
+  {
+   "id": "pd-drug-cause",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A woman develops tremor, rigidity and slowness after starting a new tablet for psychosis.",
+   "task": "Which explanation fits best?",
+   "options": [
+    {
+     "t": "Parkinsonism caused by the antipsychotic",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Parkinson's disease, which it unmasked",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Certain antipsychotics are a rarer cause of parkinsonism, which usually improves after stopping them."
+    },
+    {
+     "t": "A sign that the dose is too low",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Parkinsonism can be caused by medicines such as certain antipsychotics."
+    }
+   ],
+   "idea": "Parkinsonism (tremor, rigidity and slowness) can be caused by medicines such as certain antipsychotics, usually improving after stopping them."
+  },
+  {
+   "id": "pd-levodopa",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Replacing dopamine",
+   "stem": "A man with Parkinson's disease asks how levodopa helps his movement.",
+   "task": "Which answer is most accurate?",
+   "options": [
+    {
+     "t": "Nerve cells in the brain convert it to dopamine",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "It replaces lost nerve cells in the brain",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Levodopa is converted in brain nerve cells to dopamine, which transmits signals for movement."
+    },
+    {
+     "t": "It relaxes the muscles of the limbs",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Levodopa is converted to dopamine in brain nerve cells and usually improves motor problems."
+    }
+   ],
+   "idea": "Levodopa is converted in brain nerve cells to dopamine, which transmits signals for movement, and usually improves motor problems."
+  }
+ ]
+}

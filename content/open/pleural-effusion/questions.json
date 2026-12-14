@@ -1,0 +1,363 @@
+{
+ "topic": "Pleural effusion",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "pleural-malignant-breathlessness",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How malignant effusion shows",
+   "stem": "Two people have malignant pleural effusions of similar size, but one is much more breathless.",
+   "task": "Which other factors can help explain the difference?",
+   "options": [
+    {
+     "t": "Rate of fluid accumulation and coexisting heart or lung disease",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "The histological type identified by immunohistochemistry",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      15
+     ],
+     "why": "Immunohistochemistry helps distinguish cell types. How quickly fluid collects and underlying cardiorespiratory disease influence breathlessness."
+    },
+    {
+     "t": "The result of the pleural fluid cytology test alone",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      13
+     ],
+     "why": "Cytology helps diagnose malignant effusion. Breathlessness also depends on the rate of fluid accumulation and underlying cardiorespiratory conditions."
+    }
+   ],
+   "idea": "Breathlessness is common in malignant pleural effusion and relates to the size of the effusion, the speed of fluid accumulation and underlying cardiorespiratory conditions."
+  },
+  {
+   "id": "pleural-tb-laterality",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How tuberculous effusion differs",
+   "stem": "A patient with tuberculous pleural effusion has a chest scan.",
+   "task": "Which pattern best describes this type of effusion?",
+   "options": [
+    {
+     "t": "It is typically unilateral and can vary widely in size",
+     "role": "key",
+     "rows": [
+      37
+     ]
+    },
+    {
+     "t": "It is typically bilateral and remains similar in size",
+     "role": "do not",
+     "rows": [
+      37
+     ],
+     "why": "The effusion is typically unilateral, and its size can vary widely."
+    },
+    {
+     "t": "It is typically unilateral and consistently large",
+     "role": "do not",
+     "rows": [
+      37
+     ],
+     "why": "The effusion is typically unilateral, but it can vary widely in size."
+    }
+   ],
+   "idea": "Tuberculous pleural effusion is typically unilateral. Its size can vary widely."
+  },
+  {
+   "id": "pleural-negative-ct",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How malignant effusion is investigated",
+   "stem": "A person has a pleural effusion that is suspected to be malignant. The CT scan is negative for evidence of malignancy.",
+   "task": "What does this result mean in this situation?",
+   "options": [
+    {
+     "t": "Malignancy remains a possible cause",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "The effusion is confirmed to be benign",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "Malignant effusion can still be present despite a negative CT. CT has low sensitivity for separating malignant and benign effusions."
+    },
+    {
+     "t": "The effusion is confirmed to be malignant",
+     "role": "do not",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "A negative CT does not confirm a malignant effusion. Pleural fluid cytology is the initial diagnostic test for malignant pleural effusion."
+    }
+   ],
+   "idea": "CT is specific but has low sensitivity for distinguishing malignant from benign pleural effusion. A negative scan does not rule out malignancy."
+  },
+  {
+   "id": "pleural-first-malignancy-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How malignant effusion is investigated",
+   "stem": "A clinician investigates a pleural effusion suspected to be malignant.",
+   "task": "Which test is used to look for malignant cells in the initial fluid sample?",
+   "options": [
+    {
+     "t": "Pleural fluid cytology",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Biopsy of pleural tissue",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      16
+     ],
+     "why": "Pleural biopsy is the gold standard procedure for diagnosis, but cytology is the initial test and examines pleural fluid."
+    },
+    {
+     "t": "Local anaesthetic thoracoscopy",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      21
+     ],
+     "why": "Local anaesthetic thoracoscopy can help identify malignancy in the pleural space. Cytology is the initial test in pleural fluid."
+    }
+   ],
+   "idea": "Pleural fluid cytology is the initial diagnostic test for malignant pleural effusion. Its performance varies by tumour type."
+  },
+  {
+   "id": "pleural-cytology-yield",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How malignant effusion is investigated",
+   "stem": "A patient with suspected mesothelioma has no malignant cells seen on pleural fluid cytology.",
+   "task": "Which explanation can account for a low yield from the fluid?",
+   "options": [
+    {
+     "t": "Tumour growth below the lining can leave few malignant cells in the fluid",
+     "role": "key",
+     "rows": [
+      13,
+      14,
+      22
+     ]
+    },
+    {
+     "t": "Patchy deposits can be missed by a percutaneous pleural biopsy",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      16
+     ],
+     "why": "Patchy malignant infiltration reduces the yield of percutaneous biopsy. Cytology can miss a tumour below the surface that sheds few cells into the fluid."
+    },
+    {
+     "t": "A tumour surface sheds many malignant cells into the pleural space",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "A low yield can occur when tumour below the surface sheds few malignant cells into the fluid."
+    }
+   ],
+   "idea": "Malignant cells can be shed from the pleural surface into fluid. If tumour grows below that surface, few cells may reach the pleural space. Cytology has a low yield in mesothelioma."
+  },
+  {
+   "id": "pleural-tb-low-culture-yield",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How tuberculous effusion is investigated",
+   "stem": "A patient with suspected tuberculous pleural effusion has negative pleural fluid microscopy and culture.",
+   "task": "What can explain these findings?",
+   "options": [
+    {
+     "t": "A delayed immune response is associated with few bacteria in the fluid",
+     "role": "key",
+     "rows": [
+      30,
+      39
+     ]
+    },
+    {
+     "t": "A high bacterial load makes both fluid tests uninformative",
+     "role": "do not",
+     "rows": [
+      30,
+      39
+     ],
+     "why": "The bacterial load in tuberculous pleural effusion is typically low. This explains why pleural fluid microscopy and culture are often negative."
+    },
+    {
+     "t": "There is little inflammation because pleural immune cells are absent",
+     "role": "do not",
+     "rows": [
+      29,
+      30,
+      39
+     ],
+     "why": "Tuberculous pleural effusion involves an inflammatory response with local T-cell infiltration. The low bacterial load helps explain the negative fluid tests."
+    }
+   ],
+   "idea": "Tuberculous pleural effusion develops from a delayed hypersensitivity reaction. The bacterial load in the pleural space is typically low, so pleural fluid microscopy and culture are often negative."
+  },
+  {
+   "id": "pleural-ada-high-prevalence",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How tuberculous effusion is investigated",
+   "stem": "A patient in a region with a high prevalence of tuberculosis has a lymphocyte-predominant pleural exudate and raised adenosine deaminase.",
+   "task": "How should these findings be interpreted?",
+   "options": [
+    {
+     "t": "The profile strongly suggests tuberculous pleural effusion",
+     "role": "key",
+     "rows": [
+      35
+     ]
+    },
+    {
+     "t": "The profile makes tuberculous pleural effusion unlikely",
+     "role": "do not",
+     "rows": [
+      35
+     ],
+     "why": "In a high-prevalence setting the combination of lymphocyte predominance and raised ADA is highly suggestive of tuberculosis."
+    },
+    {
+     "t": "The profile alone establishes a definitive diagnosis of tuberculosis",
+     "role": "do not",
+     "rows": [
+      35,
+      40
+     ],
+     "why": "The findings are suggestive. A definitive diagnosis rests on finding the organism in pleural samples or on the stated histological findings from pleural biopsy."
+    }
+   ],
+   "idea": "A lymphocyte-predominant exudate with raised ADA is highly suggestive of tuberculosis in a high-prevalence setting."
+  },
+  {
+   "id": "pleural-tb-thoracoscopy-appearance",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What thoracoscopy can add",
+   "stem": "At thoracoscopy, the pleura has diffuse pale micronodules on a hyperaemic background.",
+   "task": "Which cause is strongly suggested by this appearance?",
+   "options": [
+    {
+     "t": "Tuberculous pleural involvement",
+     "role": "key",
+     "rows": [
+      41
+     ]
+    },
+    {
+     "t": "Malignant pleural involvement",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      42
+     ],
+     "why": "Atypical tuberculous appearances may mimic malignant involvement. The classic micronodular appearance on a hyperaemic background is highly specific for tuberculosis."
+    },
+    {
+     "t": "Organising pleural infection with a pleural peel",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      41
+     ],
+     "why": "An organising pleural infection forms a pleural peel. Diffuse pale micronodules on a hyperaemic background are characteristic of tuberculous involvement."
+    }
+   ],
+   "idea": "A strawberry-like pleural surface with pale micronodules on a hyperaemic background, or sago-like nodules, is highly specific for tuberculous involvement."
+  },
+  {
+   "id": "pleural-lung-trapping",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What affects treatment and outcomes",
+   "stem": "Pleurodesis is considered for a patient whose trapped lung fails to re-expand to its normal position.",
+   "task": "Why can pleurodesis fail in this situation?",
+   "options": [
+    {
+     "t": "The two pleural layers cannot come together sufficiently",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "The two pleural layers are already in full contact",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "The trapped lung fails to re-expand. The pleural layers cannot come together enough for pleurodesis."
+    },
+    {
+     "t": "Too few malignant cells reach the pleural fluid",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      18
+     ],
+     "why": "Few malignant cells in fluid can reduce the yield of cytology. In this case, the problem for pleurodesis is insufficient contact between the pleural layers."
+    }
+   ],
+   "idea": "A trapped lung does not re-expand to its normal position. The two pleural layers may fail to come close enough for successful pleurodesis."
+  },
+  {
+   "id": "pleural-malignant-cells-prognosis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What affects treatment and outcomes",
+   "stem": "Malignant cells are found in a person's pleural fluid.",
+   "task": "What does this indicate about their cancer?",
+   "options": [
+    {
+     "t": "It is disseminated or advanced and is associated with shorter life expectancy",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "It is localised and has no association with lower life expectancy",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Malignant cells in pleural fluid or tissue confirm disseminated or advanced cancer and are associated with a lower life expectancy."
+    },
+    {
+     "t": "It can be classed as benign because the cells are outside the primary tumour",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Finding malignant cells in pleural fluid or tissue confirms disseminated or advanced cancer."
+    }
+   ],
+   "idea": "Malignant cells in pleural fluid or tissue confirm disseminated or advanced cancer and are associated with a lower life expectancy."
+  }
+ ]
+}
