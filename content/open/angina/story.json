@@ -1,0 +1,107 @@
+{
+ "topic": "Angina",
+ "shape": "presentation",
+ "writer": "gpt",
+ "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+ "covers": "It covers symptoms and triggers, reduced oxygen supply, urgent help, assessment and treatment aims.",
+ "not_covered": "The gaps list formal diagnostic criteria, tests and treatment decisions outside the agreed statements.",
+ "idea": "Angina typically involves a relative shortage of oxygen supply to the heart muscle and typically follows activity or physiological stress. Coronary heart disease is the usual cause, and inappropriate tightening of heart vessels can also cause angina.",
+ "idea_rows": [12, 20],
+ "steps": [
+  {
+   "h": "How angina feels",
+   "section": "Presentation",
+   "pts": [
+    { "row": 2 },
+    { "row": 3 },
+    { "row": 4 },
+    { "row": 5 }
+   ]
+  },
+  {
+   "h": "Why blood supply falls short",
+   "section": "Pathophysiology",
+   "bridge": "Angina typically reflects a relative shortage of oxygen supply to the heart muscle.",
+   "pts": [
+    { "row": 20 },
+    { "row": 12, "short": "Angina is low heart blood flow, usually from fatty narrowing/blockage in CHD. Inappropriate coronary tightening can cause vasospastic or microvascular angina." },
+    { "row": 21 },
+    { "row": 22 },
+    { "row": 24 }
+   ]
+  },
+  {
+   "h": "When chest symptoms need help",
+   "section": "Management",
+   "bridge": "Diagnosed angina that worsens, comes more often, lasts longer or occurs at rest warrants help.",
+   "pts": [
+    { "row": 9, "short": "Use NHS 111 (call/online) if chest pain or other angina symptoms come and go, or diagnosed angina worsens, is more frequent, lasts longer or happens at rest." }
+   ],
+   "flow": {
+    "cap": "Emergency advice for chest symptoms",
+    "claims": [8],
+    "steps": [
+     { "ask": "Do any of these emergency patterns apply?", "paths": [
+      { "if": "Diagnosed angina with chest pain that does not stop after a few minutes of rest or angina medicine", "then": "Call 999 immediately" },
+      { "if": "Sudden, persistent chest pain or discomfort like squeezing, pressure, burning or indigestion", "then": "Call 999 immediately" },
+      { "if": "Pain spreading to either arm, neck, jaw, shoulder, stomach or back", "then": "Call 999 immediately" },
+      { "if": "Chest pain with sweating, sickness, lightheadedness or breathlessness", "then": "Call 999 immediately" }
+     ] },
+     { "t": "These symptoms could be a heart attack needing immediate hospital treatment. Do not drive yourself to A&E. The 999 call-handler will advise what to do." }
+    ]
+   }
+  },
+  {
+   "h": "How suspected angina is assessed",
+   "section": "Investigations",
+   "bridge": "When a GP suspects angina, they refer the person to a heart specialist.",
+   "pts": [
+    { "row": 10 },
+    { "row": 11 }
+   ]
+  },
+  {
+   "h": "What treatment aims to do",
+   "section": "Management",
+   "bridge": "Treatment can address an attack, reduce the chance of attacks or help reduce heart attack or stroke risk.",
+   "pts": [
+    { "row": 14, "short": "Angina drugs may include glyceryl trinitrate for attacks, e.g. beta blockers to cut attack risk or e.g. low-dose aspirin or statins to cut MI or stroke risk." },
+    { "row": 15 },
+    { "row": 16 },
+    { "row": 17 },
+    { "row": 18 }
+   ]
+  }
+ ],
+ "remember": [
+  "Angina typically reflects a relative shortage of oxygen supply to the heart muscle and typically follows activity or physiological stress.",
+  "In diagnosed angina, if chest pain does not stop after a few minutes of rest or angina medicine, call 999 immediately. Do not drive yourself to A&E.",
+  "Angina means a higher risk of heart attack or stroke, so treatment and healthy lifestyle changes matter to reduce that risk."
+ ],
+ "remember_rows": [[20], [8], [16]],
+ "predict": {
+  "q": "Which vessel change characterises coronary vasospastic angina?",
+  "opts": ["Transient, reversible coronary tightening", "Coronary narrowing or blockage by fatty deposits"],
+  "a": 0,
+  "step": 1,
+  "why": "Transient, reversible coronary vasoconstriction leads to myocardial ischaemia in vasospastic angina.",
+  "rows": [12, 21]
+ },
+ "explain": {
+  "q": "What different purposes can medicines serve in angina?",
+  "check": ["Treat an attack with glyceryl trinitrate", "Reduce the chance of attacks, for example with beta blockers", "Reduce heart attack or stroke risk, for example with low-dose aspirin or statins"],
+  "rows": [14]
+ },
+ "gaps": [
+  { "t": "Formal definitions and grading of stable and unstable angina and reliable distinctions from acute coronary syndromes or non-cardiac chest pain" },
+  { "t": "How to choose and interpret coronary imaging and functional tests, including when obstructive disease is absent" },
+  { "t": "Resting ECG interpretation and its limitations" },
+  { "t": "Long-term prescribing, escalation and revascularisation criteria" },
+  { "t": "Regional disease burden and options where access to assessment is limited" }
+ ],
+ "moves": [
+  { "move": "illness script", "step": 1 },
+  { "move": "mechanism first", "step": 2 },
+  { "move": "sequence", "step": 3 }
+ ]
+}
