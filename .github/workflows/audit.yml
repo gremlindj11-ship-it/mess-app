@@ -1,0 +1,39 @@
+# Weekly third-model audit (Sofia, 15 Dec 2026): a sample of agreed rows re-read by DeepSeek (SambaNova) and Cohere Command A,
+# readers outside the checker pool. Results go to audit.<name>.csv beside each topic; no gate reads them. Disputes are leads
+# for a person. Runs on the public mess-app (free minutes), Mondays 06:00 UTC, or by hand.
+name: Weekly audit
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: weekly-audit
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Re-read a sample of agreed rows
+        env:
+          SAMBANOVA_API_KEY: ${{ secrets.SAMBANOVA_API_KEY }}
+          COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
+        run: |
+          node tools/audit-sample.mjs > /tmp/sample.txt; cat /tmp/sample.txt
+          while read -r dir rows; do
+            for p in sambanova cohere; do
+              if [ "$p" = sambanova ] && [ -z "$SAMBANOVA_API_KEY" ]; then echo "no SAMBANOVA_API_KEY"; continue; fi
+              if [ "$p" = cohere ] && [ -z "$COHERE_API_KEY" ]; then echo "no COHERE_API_KEY"; continue; fi
+              node tools/ai-factcheck.mjs "$dir" --provider "$p" --rows "$rows" --batch 8 --audit || echo "audit by $p failed for $dir"
+            done
+          done < /tmp/sample.txt
+          grep -h -i "disputed\|unsure" content/open/*/audit.*.csv | head -40 || true
+      - name: Save
+        run: |
+          git config user.name "mess-audit"; git config user.email "mess-audit@users.noreply.github.com"
+          git add content/open/*/audit.*.csv 2>/dev/null || true
+          git diff --cached --quiet || { git commit -qm "Weekly audit $(date -u +%F)"; git pull -q --rebase && git push -q; }
