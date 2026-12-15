@@ -1,0 +1,65 @@
+{
+  "topic": "Diabetic ketoacidosis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how insulin deficiency leads to ketones, dehydration and acidosis, who gets DKA and what triggers it, checking glucose and ketones, hospital treatment, complications and going home.",
+  "not_covered": "The gaps list the symptoms, ketone reading bands, when to call 999 or the diabetes team, and the hyperosmolar hyperglycaemic state (held by the figures check).",
+  "idea": "Diabetic ketoacidosis occurs when insulin deficiency causes harmful ketones to accumulate in the blood of someone with diabetes; it can be life-threatening and needs urgent hospital treatment.",
+  "idea_rows": [2],
+  "steps": [
+    {
+      "h": "No insulin, so fat becomes ketones",
+      "section": "Pathophysiology",
+      "pts": [
+        { "row": 2, "short": "In DKA, insulin deficiency causes harmful ketones to build up in the blood of someone with diabetes; it can be life-threatening and needs urgent hospital treatment." },
+        { "row": 16, "short": "Insulin deficiency plus raised counter-regulatory hormones increase glucose production and reduce glucose use, causing hyperglycaemia, hyperosmolarity, lipolysis and ketones." },
+        { "row": 17 },
+        { "row": 18 }
+      ]
+    },
+    {
+      "h": "Who gets it, and triggers",
+      "bridge": "Diabetic ketoacidosis usually occurs in type 1 diabetes.",
+      "pts": [
+        { "row": 4, "short": "DKA usually occurs in type 1 diabetes, but also in type 2 diabetes needing insulin, or as the first sign of undiagnosed type 1 diabetes, especially in children." },
+        { "row": 13 },
+        { "row": 21 }
+      ]
+    },
+    {
+      "h": "Checking glucose and ketones",
+      "bridge": "A person with diabetes and symptoms of ketoacidosis should check their glucose and, if it is high, test for ketones if possible.",
+      "section": "Investigations",
+      "pts": [{ "row": 5 }, { "row": 7 }]
+    },
+    {
+      "h": "Hospital treatment",
+      "bridge": "Diabetic ketoacidosis requires urgent hospital admission and intravenous insulin, fluids and nutrients.",
+      "section": "Management",
+      "pts": [
+        { "row": 9 },
+        { "row": 11, "short": "DKA needs urgent admission with intravenous insulin, fluids and nutrients, and monitoring for complications, as it can sometimes affect the brain, heart or lungs." },
+        { "row": 20 }
+      ]
+    },
+    {
+      "h": "Going home",
+      "bridge": "After diabetic ketoacidosis, people can go home when ketones are at a safe level and they can eat and drink normally.",
+      "pts": [{ "row": 12 }],
+      "read_more": [{ "t": "NHS: Diabetic ketoacidosis", "url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/" }]
+    }
+  ],
+  "remember": [
+    "Diabetic ketoacidosis occurs when insulin deficiency causes harmful ketones to accumulate in the blood of someone with diabetes.",
+    "High glucose and ketone levels in diabetic ketoacidosis cause osmotic diuresis, dehydration and loss of electrolytes.",
+    "Euglycaemic diabetic ketoacidosis is more frequent among patients who have gone without eating but have kept taking insulin."
+  ],
+  "moves": [{ "move": "cause first", "step": 1 }],
+  "gaps": [
+    { "t": "The symptoms" },
+    { "t": "Ketone reading bands" },
+    { "t": "When to call 999 or the diabetes team" },
+    { "t": "Hyperosmolar hyperglycaemic state" }
+  ]
+}
