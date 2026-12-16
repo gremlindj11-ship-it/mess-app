@@ -1,0 +1,318 @@
+{
+ "topic": "Pericarditis",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "peri-inflamed-sac",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What becomes inflamed",
+   "stem": "A patient with chest pain is told the protective fluid-filled sac around the heart is inflamed.",
+   "task": "Which diagnosis names this inflammation?",
+   "options": [
+    {
+     "t": "Pericarditis",
+     "role": "key",
+     "rows": [
+      2
+     ]
+    },
+    {
+     "t": "Acute myocarditis",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      21
+     ],
+     "why": "Acute myocarditis and pericarditis can occur together. Inflammation of the protective sac is called pericarditis."
+    },
+    {
+     "t": "Acute myocardial infarction",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      22
+     ],
+     "why": "An acute myocardial infarction can have ECG changes that resemble acute pericarditis. The inflamed sac described here is pericarditis."
+    }
+   ],
+   "idea": "The pericardium is the protective fluid-filled sac around the heart. Inflammation of this sac is called pericarditis."
+  },
+  {
+   "id": "peri-leaning-forward",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How chest pain and other symptoms show",
+   "stem": "A patient with pericarditis reports sharp chest pain that is worse when coughing.",
+   "task": "Which position tends to ease this pain?",
+   "options": [
+    {
+     "t": "Leaning forward",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Lying on the left side",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Lying down, especially on the left side, can worsen the pain."
+    },
+    {
+     "t": "Lying flat on the back",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Lying down can worsen the pain. Leaning forward can ease it."
+    }
+   ],
+   "idea": "Pericarditis pain usually worsens with lying down or coughing and improves on leaning forward."
+  },
+  {
+   "id": "peri-laboratory-markers",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How tests help",
+   "stem": "A clinician suspects pericarditis from a patient's symptoms and reviews the laboratory findings.",
+   "task": "Which pattern supports the diagnosis?",
+   "options": [
+    {
+     "t": "Raised CRP and raised ESR",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Lower CRP and raised ESR",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "The laboratory hallmark described is elevation of CRP as well as ESR."
+    },
+    {
+     "t": "Raised CRP and lower ESR",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "Both CRP and ESR are described as elevated markers in the laboratory assessment."
+    }
+   ],
+   "idea": "Diagnosis is largely based on symptoms. Raised CRP and ESR are laboratory findings that can support it."
+  },
+  {
+   "id": "peri-first-imaging",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How tests help",
+   "stem": "A patient is being assessed for pericardial disease. The team plans its first imaging test.",
+   "task": "Which plan fits this stage of assessment?",
+   "options": [
+    {
+     "t": "Start with transthoracic echocardiography",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Start with cardiac magnetic resonance imaging",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Cardiac magnetic resonance is a comprehensive second-line test. Transthoracic echocardiography is the first-line imaging test."
+    },
+    {
+     "t": "Wait for raised CRP and ESR before ordering any imaging",
+     "role": "do not",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "Raised CRP and ESR are part of the laboratory assessment. Transthoracic echocardiography is the first-line imaging test for pericardial disease."
+    }
+   ],
+   "idea": "Transthoracic echocardiography is first-line imaging for pericardial disease. It helps assess effusion size and features of constriction."
+  },
+  {
+   "id": "peri-ecg-mimics",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How tests help",
+   "stem": "A person has chest pain and ECG abnormalities that resemble acute pericarditis.",
+   "task": "How should the tracing be interpreted?",
+   "options": [
+    {
+     "t": "Early repolarisation and acute MI can mimic it",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "This pattern appears only in acute pericarditis",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Early repolarisation and acute myocardial infarction can produce ECG abnormalities that resemble acute pericarditis."
+    },
+    {
+     "t": "This pattern establishes acute myocardial infarction by itself",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Acute myocardial infarction and acute pericarditis can have similar ECG abnormalities, so this pattern alone is not diagnostic of infarction."
+    }
+   ],
+   "idea": "Acute myocardial infarction and early repolarisation can both have ECG changes that resemble acute pericarditis."
+  },
+  {
+   "id": "peri-cmr-acute-phase",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How tests help",
+   "stem": "A patient with acute pericarditis undergoes cardiac magnetic resonance imaging.",
+   "task": "What signal pattern is typical in this phase?",
+   "options": [
+    {
+     "t": "Increases in T2-STIR signal and late gadolinium enhancement",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Loss of increased T2-STIR signal with late enhancement linked to severity",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "The increased T2-STIR signal disappears in the chronic phase. Late gadolinium enhancement then correlates with severity and outcomes."
+    },
+    {
+     "t": "Increased T2-STIR signal and reduced late gadolinium enhancement",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "Both the T2-STIR signal and late gadolinium enhancement are typically increased in the acute phase."
+    }
+   ],
+   "idea": "In the acute phase both T2-STIR signal and late gadolinium enhancement are typically increased on cardiac magnetic resonance imaging."
+  },
+  {
+   "id": "peri-colchicine-after-painkillers",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How treatment changes with the cause and response",
+   "stem": "A patient has pericarditis. Anti-inflammatory painkillers have not helped, and no bacterial cause is identified.",
+   "task": "Which medicine may the GP prescribe at this stage?",
+   "options": [
+    {
+     "t": "Colchicine",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Steroids",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Steroids may be prescribed if colchicine is ineffective. Colchicine may be prescribed when anti-inflammatory painkillers have not worked."
+    },
+    {
+     "t": "Antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Antibiotics may be prescribed if bacterial infection is the cause. Colchicine may be used when anti-inflammatory painkillers are ineffective."
+    }
+   ],
+   "idea": "A GP may prescribe colchicine when anti-inflammatory painkillers do not help or pericarditis keeps recurring."
+  },
+  {
+   "id": "peri-bacterial-treatment",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How treatment changes with the cause and response",
+   "stem": "A patient with pericarditis is found to have a bacterial cause. The clinician considers treatment directed at that cause.",
+   "task": "Which class of medicine may be used for this purpose?",
+   "options": [
+    {
+     "t": "An antibiotic",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "An anti-inflammatory painkiller",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Anti-inflammatory painkillers may ease symptoms such as pain. Antibiotics may be prescribed for a bacterial cause."
+    },
+    {
+     "t": "A steroid",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Steroids may be used if colchicine is ineffective. Antibiotics may be prescribed if bacterial infection causes the pericarditis."
+    }
+   ],
+   "idea": "Treatment depends on the cause. Antibiotics may be prescribed if bacterial infection causes pericarditis."
+  },
+  {
+   "id": "peri-constriction-pressure",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What can recur or complicate the illness",
+   "stem": "An echocardiogram suggests constrictive physiology in a person with pericardial disease. Diastolic filling pressure is increased in both sides of the heart.",
+   "task": "What pressure pattern with breathing also fits constriction?",
+   "options": [
+    {
+     "t": "Pressure changes inside the chest and inside the heart are dissociated",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Pressure changes inside the chest and inside the heart remain coupled",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Constrictive physiology shows dissociation between intrathoracic and intracardiac pressures with respiration."
+    },
+    {
+     "t": "Breathing changes pressure in neither the chest nor the heart",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "In constriction there is dissociation of intrathoracic and intracardiac pressures with respiration, and ventricular dependence with raised filling pressure on both sides."
+    }
+   ],
+   "idea": "Constrictive physiology shows dissociation of intrathoracic and intracardiac pressures with respiration, plus interventricular dependence with increased diastolic filling pressures on both sides."
+  }
+ ]
+}
