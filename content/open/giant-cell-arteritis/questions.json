@@ -1,0 +1,144 @@
+{
+ "topic": "Giant cell arteritis",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "gca-urgent",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Why it is urgent",
+   "stem": "A 72-year-old woman has new severe headaches, a tender scalp at her temples and pain in her jaw when she chews.",
+   "task": "What should she do?",
+   "options": [
+    {
+     "t": "Urgent GP appointment or NHS 111",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Wait two weeks to see if it settles",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Without quick treatment temporal arteritis can lead to stroke and blindness, so she needs an urgent GP appointment or NHS 111."
+    },
+    {
+     "t": "Book a routine dental check-up",
+     "role": "do not",
+     "rows": [
+      3,
+      6
+     ],
+     "why": "Jaw pain on eating with headaches and temple tenderness are main symptoms of temporal arteritis, which needs urgent help."
+    }
+   ],
+   "idea": "Temporal arteritis needs an urgent GP appointment or NHS 111, because without quick treatment it can lead to stroke and blindness."
+  },
+  {
+   "id": "gca-steroids-before",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Steroids first",
+   "stem": "A man with suspected temporal arteritis is started on prednisolone before his biopsy result is back. He asks why they did not wait.",
+   "task": "Which explanation is most accurate?",
+   "options": [
+    {
+     "t": "Untreated, it risks loss of vision",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Steroids make the biopsy more accurate",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Steroids are started before diagnosis is confirmed because of the risk of vision loss if it is not treated quickly."
+    },
+    {
+     "t": "Steroids are only needed for one week",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Treatment has a high dose for a few weeks, then a lower dose over a longer time, possibly several years."
+    }
+   ],
+   "idea": "Steroids, usually prednisolone, are started before the diagnosis is confirmed because of the risk of vision loss if it is not treated quickly."
+  },
+  {
+   "id": "gca-vision",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Why it is urgent",
+   "stem": "A woman being assessed for temporal arteritis mentions she has had double vision since yesterday.",
+   "task": "Who should see her, and when?",
+   "options": [
+    {
+     "t": "An ophthalmologist in hospital, the same day",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "An optician within the next month",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "With vision problems she should have a same-day appointment with an ophthalmologist in a hospital eye department."
+    },
+    {
+     "t": "Her GP at the next routine review",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Vision problems in suspected temporal arteritis need a same-day hospital eye appointment."
+    }
+   ],
+   "idea": "Someone being assessed for temporal arteritis who has vision problems should be seen the same day by an ophthalmologist in a hospital eye department."
+  },
+  {
+   "id": "gca-stopping",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Steroids first",
+   "stem": "A man on prednisolone for temporal arteritis feels well and wants to stop his tablets today.",
+   "task": "What is the best advice?",
+   "options": [
+    {
+     "t": "Don't stop suddenly unless a doctor says so",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Stop today, as he feels well",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Stopping a course of steroids suddenly could make him very ill."
+    },
+    {
+     "t": "Halve the dose each day until he stops",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "The course should not be stopped unless a doctor says so."
+    }
+   ],
+   "idea": "A course of steroids for temporal arteritis should not be stopped suddenly unless a doctor says so, because stopping could make the person very ill."
+  }
+ ]
+}
