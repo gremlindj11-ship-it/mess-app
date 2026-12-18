@@ -1,0 +1,110 @@
+{
+ "topic": "Diverticulitis",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "div-nsaid",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Tests and treatment",
+   "stem": "A woman with diverticular disease asks if she can take ibuprofen or codeine for her tummy pain.",
+   "task": "What is the best advice?",
+   "options": [
+    {
+     "t": "Avoid both; paracetamol can be used",
+     "role": "key",
+     "rows": [
+      10,
+      8
+     ]
+    },
+    {
+     "t": "Ibuprofen is fine, but avoid codeine",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "NSAIDs such as ibuprofen can cause stomach problems and raise the risk of bowel perforation."
+    },
+    {
+     "t": "Codeine is fine, but avoid ibuprofen",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "Opioids such as codeine can cause constipation and raise the risk of bowel perforation."
+    }
+   ],
+   "idea": "People with diverticular disease should not take NSAIDs or opioids such as codeine; painkillers such as paracetamol can help."
+  },
+  {
+   "id": "div-stages",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Three names, three stages",
+   "stem": "A 70-year-old has diverticula seen on a scan done for another reason. He has never had any symptoms.",
+   "task": "Which term fits best?",
+   "options": [
+    {
+     "t": "Diverticulosis",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "Diverticulitis",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Diverticulitis is infection or inflammation of the bowel with diverticula, with symptoms such as severe pain and fever."
+    },
+    {
+     "t": "Diverticular disease",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Diverticular disease is diverticula with symptoms, such as lower left tummy pain."
+    }
+   ],
+   "idea": "Diverticulosis is having diverticula that cause no symptoms; most people get some diverticula as they get older."
+  },
+  {
+   "id": "div-sepsis",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Complications and emergencies",
+   "stem": "A man with diverticulitis becomes confused, breathes fast and has blotchy skin.",
+   "task": "What should happen now?",
+   "options": [
+    {
+     "t": "Call 999 or go to A&E",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Finish his antibiotics and rest",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Confusion, blotchy skin and fast breathing could be signs of sepsis, which needs 999 or A&E."
+    },
+    {
+     "t": "Book a GP appointment for next week",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Signs of sepsis need a 999 call or A&E."
+    }
+   ],
+   "idea": "Confusion, pale or blotchy skin, a very high or low temperature, or fast breathing could be sepsis, which needs 999 or A&E."
+  }
+ ]
+}
