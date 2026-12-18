@@ -1,0 +1,112 @@
+{
+ "topic": "Retinal detachment",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "rd-urgent",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Warning signs",
+   "stem": "A 60-year-old woman has had a sudden shower of new floaters and light flashes in one eye since this morning. Now a dark shadow is moving across part of her vision.",
+   "task": "What is the best next step?",
+   "options": [
+    {
+     "t": "Get urgent help today from NHS 111 or an optician",
+     "role": "key",
+     "rows": [
+      4,
+      15
+     ]
+    },
+    {
+     "t": "Wait a few weeks to see if the floaters settle",
+     "role": "do not",
+     "rows": [
+      4,
+      15
+     ],
+     "why": "Sudden new floaters, flashes and a moving dark shadow need urgent help, because they may signal a problem that could affect vision permanently."
+    },
+    {
+     "t": "Book a routine eye test for next month",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "These symptoms need urgent help from an optician or NHS 111, not a routine appointment."
+    }
+   ],
+   "idea": "Sudden floaters, light flashes, a dark curtain or shadow moving across vision, or sudden blurred eyesight need urgent help, because detachment needs rapid treatment."
+  },
+  {
+   "id": "rd-harmless-floaters",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Harmless floaters",
+   "stem": "A 70-year-old man has had the same few floaters for years. They are not getting worse and his vision is unchanged.",
+   "task": "Which statement fits best?",
+   "options": [
+    {
+     "t": "Longstanding, stable floaters are usually harmless",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Any floater means the retina is coming loose",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "Floaters are common and usually come from harmless changes in the eye gel; only sometimes do they come from retinal detachment."
+    },
+    {
+     "t": "Floaters like his need surgery to remove them",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Treatment is usually only needed if the problem could affect vision."
+    }
+   ],
+   "idea": "Floaters and flashes are common and usually harmless, especially when longstanding, not worsening and not affecting vision."
+  },
+  {
+   "id": "rd-after-surgery",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Surgery",
+   "stem": "Three days after surgery to reattach his retina, a man's eye is becoming more painful and red, and his vision is more blurred.",
+   "task": "What should he do?",
+   "options": [
+    {
+     "t": "Call the hospital or go to A&E",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Wait for his routine follow-up appointment",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Worsening pain, redness or blurring after surgery warrants calling the hospital or going to A&E, because further treatment may be needed."
+    },
+    {
+     "t": "Take paracetamol and carry on as normal",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Symptoms that are getting worse after surgery need the hospital or A&E."
+    }
+   ],
+   "idea": "Worsening pain, redness or blurring after retinal surgery means calling the hospital or going to A&E, because further treatment may be needed."
+  }
+ ]
+}
