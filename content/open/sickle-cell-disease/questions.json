@@ -1,0 +1,67 @@
+{
+ "topic": "Sickle cell disease",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "scd-sba-999",
+   "kind": "safety",
+   "story_step": "When to call 999",
+   "stem": "A 16-year-old boy with sickle cell disease phones his specialist nurse. He has had a painful erection that has not gone away for several hours. He has no fever and is not short of breath.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    { "t": "Call 999 for an ambulance", "role": "key", "rows": [6] },
+    { "t": "Drive himself to A&E", "role": "do not", "rows": [6], "why": "People with sickle cell disease and priapism should call 999 rather than drive to A&E." },
+    { "t": "Take paracetamol and wait", "role": "do not", "rows": [10, 6], "why": "Painkillers help sickle cell pain, but priapism needs a 999 call." },
+    { "t": "Book a routine check-up", "role": "do not", "rows": [14, 6], "why": "Regular check-ups matter, but priapism needs a 999 call now." },
+    { "t": "Start a course of penicillin", "role": "elsewhere", "rows": [10, 6], "why": "Penicillin prevents serious infections; it does not treat priapism." }
+   ],
+   "idea": "A person with sickle cell disease should call 999, not drive to A&E, for a crisis with severe pain, breathing difficulty or vomiting, a high temperature, or priapism."
+  },
+  {
+   "id": "scd-sba-crises",
+   "kind": "next step",
+   "story_step": "Treatment",
+   "stem": "A 24-year-old woman with sickle cell disease has had several painful crises needing hospital care this year, despite drinking plenty and avoiding sudden changes in temperature. Her specialist team want a regular medicine to make crises less frequent.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    { "t": "Hydroxycarbamide", "role": "key", "rows": [11] },
+    { "t": "Erythromycin", "role": "elsewhere", "rows": [10, 11], "why": "Erythromycin is used to prevent serious infections, not to reduce pain crises." },
+    { "t": "Ibuprofen", "role": "elsewhere", "rows": [10, 11], "why": "Ibuprofen treats pain but does not reduce how often crises happen." },
+    { "t": "Pneumonia vaccine", "role": "elsewhere", "rows": [10, 11], "why": "Vaccines help prevent infection, not pain crises." },
+    { "t": "Gene therapy", "role": "elsewhere", "rows": [12, 11], "why": "Gene therapy is sometimes used to cure the disease depending on many factors; it is not a regular medicine to reduce crises." }
+   ],
+   "idea": "Hydroxycarbamide (hydroxyurea) helps reduce pain crises in sickle cell disease."
+  },
+  {
+   "id": "scd-sba-trait",
+   "kind": "why",
+   "story_step": "An inherited red blood cell condition",
+   "stem": "A 30-year-old man had a blood test before starting a family and was told he carries the sickle cell trait. He has never had pain crises. He worries that he will develop sickle cell disease as he gets older.",
+   "task": "What is the most accurate explanation?",
+   "options": [
+    { "t": "He cannot develop the disease but could pass the trait to his children", "role": "key", "rows": [16] },
+    { "t": "He has a mild form of the disease that may cause crises later", "role": "do not", "rows": [16], "why": "Someone who carries the trait does not have sickle cell disease and cannot develop it." },
+    { "t": "He will develop the disease if he becomes dehydrated", "role": "do not", "rows": [16, 5], "why": "Dehydration can trigger crises in people with the disease, but a carrier cannot develop the disease." },
+    { "t": "He needs hydroxycarbamide to stop the disease developing", "role": "do not", "rows": [11, 16], "why": "Hydroxycarbamide reduces crises in the disease; a carrier cannot develop the disease." },
+    { "t": "He needs a stem cell transplant to cure the trait", "role": "do not", "rows": [12, 16], "why": "Transplants are sometimes used to cure the disease, which he does not have." }
+   ],
+   "idea": "Someone who carries the sickle cell trait does not have sickle cell disease and cannot develop it, but could pass it on to their children."
+  },
+  {
+   "id": "scd-sba-chest",
+   "kind": "safety",
+   "story_step": "Staying well",
+   "stem": "A 19-year-old student with sickle cell disease is starting university. She asks what she can do herself to lower her risk of acute chest syndrome.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    { "t": "Do not smoke or drink alcohol", "role": "key", "rows": [13] },
+    { "t": "Take ibuprofen every day", "role": "elsewhere", "rows": [10, 13], "why": "Ibuprofen is a painkiller for symptoms; avoiding smoking and alcohol lowers the risk of acute chest syndrome." },
+    { "t": "Have a blood test to check carrier status", "role": "elsewhere", "rows": [18, 13], "why": "Carrier testing is for people at risk of having a child with the disease; she already has the disease." },
+    { "t": "Have a newborn heel prick test repeated", "role": "elsewhere", "rows": [9, 13], "why": "The heel prick test screens babies; it does not lower her risk." },
+    { "t": "Stop attending regular check-ups", "role": "do not", "rows": [14], "why": "She should follow her healthcare plan and attend regular check-ups." }
+   ],
+   "idea": "People with sickle cell disease should not drink alcohol or smoke, which can raise the risk of acute chest syndrome."
+  }
+ ]
+}
