@@ -1,0 +1,59 @@
+{
+  "topic": "Pneumonia",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what pneumonia is, its causes in adults and children, symptoms, who becomes seriously ill, when to call 999, treatment with antibiotics, stopping smoking and why it still matters worldwide.",
+  "not_covered": "The gaps list when to get an urgent GP appointment, who needs hospital care, recovery time and pneumococcal vaccination (held by the figures check).",
+  "idea": "Pneumonia is inflammation of the lungs, usually due to an infection with a bacterium or virus, and people with bacterial pneumonia usually receive antibiotics.",
+  "idea_rows": [2, 3, 15],
+  "steps": [
+    {
+      "h": "An infection in the lungs",
+      "section": "Pathophysiology",
+      "pts": [{ "row": 2 }, { "row": 3 }, { "row": 4 }, { "row": 5 }]
+    },
+    {
+      "h": "Causes in adults and children",
+      "bridge": "In children with community-acquired pneumonia, viruses are by far the most frequently detected pathogens.",
+      "section": "Pathophysiology",
+      "pts": [{ "row": 21 }, { "row": 22 }, { "row": 23, "short": "Conjugate vaccines have reduced the burden of Streptococcus pneumoniae and Haemophilus influenzae type b, the former main causes of childhood community-acquired pneumonia." }, { "row": 24 }]
+    },
+    {
+      "h": "Symptoms",
+      "bridge": "Pneumonia symptoms can include cough, breathlessness, fever and chest pain.",
+      "section": "Presentation",
+      "pts": [{ "row": 7, "short": "Pneumonia symptoms can include cough, breathlessness, fever, chest pain, body aches, marked tiredness, loss of appetite, wheezing (babies may grunt) and confusion." }]
+    },
+    {
+      "h": "Who becomes seriously ill",
+      "bridge": "Babies, older people and people with heart or lung conditions are at risk of becoming seriously ill with pneumonia and may need hospital care.",
+      "section": "Management",
+      "pts": [{ "row": 6 }, { "row": 10, "short": "Call 999 or go to A&E for pneumonia with struggling to breathe, pale, blue or blotchy skin, lips or tongue, coughing up blood, sudden confusion, or a baby who cannot be woken or is floppy." }]
+    },
+    {
+      "h": "Treatment",
+      "bridge": "People with bacterial pneumonia usually receive antibiotics.",
+      "section": "Management",
+      "pts": [{ "row": 15 }, { "row": 13 }, { "row": 16 }]
+    },
+    {
+      "h": "Prevention and why it matters",
+      "bridge": "Stopping smoking reduces the chance of getting pneumonia.",
+      "pts": [{ "row": 20 }, { "row": 25 }],
+      "read_more": [{ "t": "NHS: Pneumonia", "url": "https://www.nhs.uk/conditions/pneumonia/" }]
+    }
+  ],
+  "remember": [
+    "Pneumonia is inflammation of the lungs, usually due to an infection.",
+    "In children with community-acquired pneumonia, viruses are by far the most frequently detected pathogens.",
+    "People prescribed antibiotics at home for pneumonia should finish the entire course even if they start to feel better."
+  ],
+  "moves": [{ "move": "cause first", "step": 1 }],
+  "gaps": [
+    { "t": "When to get an urgent GP appointment" },
+    { "t": "Who needs hospital care" },
+    { "t": "How long recovery takes" },
+    { "t": "Pneumococcal vaccination" }
+  ]
+}
