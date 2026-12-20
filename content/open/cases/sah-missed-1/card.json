@@ -1,0 +1,32 @@
+{
+  "id": "sah-missed-1",
+  "writer": "claude",
+  "title": "A headache that woke him",
+  "missedInRealLife": true,
+  "source": {"cite": "Montemayor ET, Long B, Pfaff JA, Moore GP. Patient with a Subarachnoid Headache. Clin Pract Cases Emerg Med. 2018;2(3):193-196.", "licence": "CC BY 4.0", "via": "GTAgentClinic (CC BY 4.0)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6075496/"},
+  "patient": {"name": "Rob Hale", "initials": "RH", "age": 53, "sex": "M", "intro": "Brought in by ambulance with a severe headache that woke him from sleep.", "rows": [2, 3], "clock": "05:40"},
+  "obs": {"hr": "75", "bp": "134/87", "rr": "16", "spo2": "100%", "high": [], "text": "Heart rate 75, blood pressure 134/87, breathing rate 16, oxygen saturation 100%.", "rows": [7]},
+  "ask": [
+    {"id": "onset", "group": "complaint", "label": "When did it start?", "say": "It woke me up about two hours ago. It's at the back of my head: throbbing, sharp and really bad, and it hasn't let up.", "note": "Woke him from sleep about two hours ago. Back of the head, persistent, throbbing, sharp, severe.", "key": true, "rows": [3]},
+    {"id": "other", "group": "complaint", "label": "Anything else with it?", "say": "I feel sick and dizzy, I've struggled to walk, my arms and legs are tingling, and I nearly passed out, but I didn't.", "note": "Nausea, dizziness, trouble walking, tingling limbs, near syncope without loss of consciousness.", "key": true, "rows": [4]},
+    {"id": "usual", "group": "complaint", "label": "Is it like your usual headaches?", "say": "I get migraines, but this one is different. Moving makes it worse.", "note": "Known migraines, but says this headache is different. Worse on movement.", "key": true, "rows": [5]},
+    {"id": "before", "group": "complaint", "label": "Anything before tonight?", "say": "My family say I got a headache yesterday evening, while I was lifting weights.", "note": "Family: headache began the evening before, while weightlifting.", "key": true, "rows": [6]},
+    {"id": "pmh", "group": "history", "label": "Any health problems?", "say": "Migraines, and I have sleep apnoea.", "note": "Migraine, sleep apnoea.", "key": false, "rows": [2]}
+  ],
+  "exam": [
+    {"id": "look", "region": "general", "label": "General look", "res": "Mildly anxious, with a headache at the back of his head.", "key": false, "rows": [8]},
+    {"id": "neck", "region": "neck", "label": "Neck stiffness", "res": "No meningism.", "key": true, "rows": [8]},
+    {"id": "neuro", "region": "neuro", "label": "Nerves and vision", "res": "No visual or neurological abnormalities.", "key": true, "rows": [8]}
+  ],
+  "tests": [
+    {"id": "ct", "group": "imaging", "label": "CT head, no contrast", "wait": 40, "res": "Read as negative for masses or bleeds.", "key": true, "rows": [10]},
+    {"id": "lp", "group": "other", "label": "Lumbar puncture", "wait": 90, "res": "Difficult to do. Red cells too numerous to count, no xanthochromia.", "key": true, "rows": [11]}
+  ],
+  "calls": [
+    {"id": "senior", "label": "Senior on call", "say": "Go through the history with me first, then the results."}
+  ],
+  "dx": {"options": ["Migraine", "Tension-type headache", "Meningitis", "Subarachnoid haemorrhage", "Sinusitis"], "right": 3, "text": "The diagnosis in this case was subarachnoid haemorrhage.", "rows": [13]},
+  "dispo": {"options": [{"id": "bleed", "label": "Keep a bleed on the list"}, {"id": "home", "label": "Home as a migraine"}], "right": "bleed", "text": "A headache that is different from his previous ones, with other symptoms, should lower the threshold for suspecting subarachnoid haemorrhage, so keep it on the list rather than sending him home as a migraine.", "rows": [15, 5, 4]},
+  "real": {"text": "The first team read the CT as negative. The lumbar puncture was difficult and showed many red cells but no xanthochromia, so they put the red cells down to a traumatic tap. His headache got much better with treatment. A subarachnoid haemorrhage from an aneurysm was found later.", "rows": [10, 11, 12, 9, 13]},
+  "learn": [{"topic": "Subarachnoid haemorrhage"}]
+}

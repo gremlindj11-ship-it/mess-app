@@ -1,0 +1,356 @@
+{
+ "topic": "Stroke",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "stroke-fast-action",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How to recognise a stroke",
+   "stem": "One side of a man’s face suddenly droops. He cannot keep one arm raised and his speech is slurred.",
+   "task": "What should the person with him do?",
+   "options": [
+    {
+     "t": "Call 999 for urgent help",
+     "role": "key",
+     "rows": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Wait to see whether the signs pass",
+     "role": "do not",
+     "rows": [
+      2,
+      3
+     ],
+     "why": "The sudden facial, arm and speech changes are FAST signs. The time to call 999 is now."
+    },
+    {
+     "t": "Arrange a routine GP assessment",
+     "role": "do not",
+     "rows": [
+      2,
+      3
+     ],
+     "why": "A suspected stroke needs urgent medical help in hospital. The FAST advice is to call 999."
+    }
+   ],
+   "idea": "Sudden facial droop, arm weakness or slurred speech can indicate stroke. The T in FAST means time to call 999."
+  },
+  {
+   "id": "stroke-clot-versus-burst",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What interrupts blood flow",
+   "stem": "A clot blocks blood flow to part of the brain in one patient. A brain blood vessel bursts in another.",
+   "task": "Which interpretation describes the two strokes?",
+   "options": [
+    {
+     "t": "The first is ischaemic and the second haemorrhagic",
+     "role": "key",
+     "rows": [
+      15,
+      16
+     ]
+    },
+    {
+     "t": "The first is haemorrhagic and the second ischaemic",
+     "role": "do not",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "The clot causes ischaemic stroke by blocking flow. The burst blood vessel causes haemorrhagic stroke."
+    },
+    {
+     "t": "Both are ischaemic strokes",
+     "role": "do not",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "The clot blockage is ischaemic stroke. The burst vessel is haemorrhagic stroke."
+    }
+   ],
+   "idea": "Ischaemic stroke occurs when a clot blocks blood flow to the brain. Haemorrhagic stroke occurs when a blood vessel bursts."
+  },
+  {
+   "id": "stroke-viable-penumbra",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What interrupts blood flow",
+   "stem": "A patient has an acute ischaemic stroke. The team explains the urgency using the phrase 'time is brain'.",
+   "task": "Which tissue are they trying to save?",
+   "options": [
+    {
+     "t": "Ischaemic brain tissue that remains viable",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Ischaemic brain tissue that is no longer viable",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "The penumbra is still viable despite ischaemia and is the target of the phrase."
+    },
+    {
+     "t": "Brain tissue that remains free of ischaemia",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "The tissue described by the phrase is ischaemic but still viable."
+    }
+   ],
+   "idea": "The penumbra in acute ischaemic stroke is brain tissue that is ischaemic but still viable. 'Time is brain' refers to saving that tissue."
+  },
+  {
+   "id": "stroke-atrial-fibrillation-risk",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who is at higher risk",
+   "stem": "A person with atrial fibrillation asks how the rhythm relates to the risk of ischaemic stroke.",
+   "task": "Which explanation is accurate?",
+   "options": [
+    {
+     "t": "It is among the most frequent cardiovascular causes",
+     "role": "key",
+     "rows": [
+      10,
+      11
+     ]
+    },
+    {
+     "t": "It is an uncommon cardiovascular cause",
+     "role": "do not",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "Atrial fibrillation is described as one of the most frequent cardiovascular causes of ischaemic stroke."
+    },
+    {
+     "t": "It has no relationship to the risk of ischaemic stroke",
+     "role": "do not",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "Atrial fibrillation is among the most frequent cardiovascular causes of ischaemic stroke."
+    }
+   ],
+   "idea": "Atrial fibrillation and hypertension are among the most frequent cardiovascular causes of ischaemic stroke."
+  },
+  {
+   "id": "stroke-pre-eclampsia-risk",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who is at higher risk",
+   "stem": "A pregnant woman with pre-eclampsia asks about stroke risk.",
+   "task": "Which explanation should she be given?",
+   "options": [
+    {
+     "t": "Pre-eclampsia may increase her risk of stroke",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Pre-eclampsia makes stroke less likely in pregnancy",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "In pregnancy, pre-eclampsia may increase the risk of stroke."
+    },
+    {
+     "t": "Stroke risk is unchanged in pregnancy with pre-eclampsia",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "The risk of stroke may be higher in people who are pregnant and have pre-eclampsia."
+    }
+   ],
+   "idea": "Stroke can occur at any age. Its risk may increase in someone who is pregnant and has pre-eclampsia."
+  },
+  {
+   "id": "stroke-ecg-purpose",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How the stroke type is assessed",
+   "stem": "A doctor is investigating a person with suspected stroke and wants to check the heart.",
+   "task": "Which test is arranged for that purpose?",
+   "options": [
+    {
+     "t": "An electrocardiogram",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Computed tomography of the brain",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "A CT scan checks in and around the brain. An ECG checks the heart."
+    },
+    {
+     "t": "Magnetic resonance imaging of the brain",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "An MRI scan checks in and around the brain. An ECG checks the heart."
+    }
+   ],
+   "idea": "A suspected stroke can be investigated with blood tests and scans to check in and around the brain. An ECG may be used to check the heart."
+  },
+  {
+   "id": "stroke-essential-services",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the stroke type is assessed",
+   "stem": "A stroke service has access to CT and physicians and can potentially provide acute thrombolysis. Stroke expertise may be limited.",
+   "task": "Which level of care does this describe?",
+   "options": [
+    {
+     "t": "Essential stroke services",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Minimal-resource stroke care",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Minimal-resource care is based in a local clinic staffed mainly by non-physicians, with scarce laboratory and diagnostic studies."
+    },
+    {
+     "t": "Advanced stroke services",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Advanced services provide multidisciplinary stroke expertise, multimodal imaging and comprehensive therapies including endovascular thrombectomy."
+    }
+   ],
+   "idea": "Essential stroke services have access to CT, physicians and potential acute thrombolysis, although their stroke expertise may be limited."
+  },
+  {
+   "id": "stroke-anticoagulant-purpose",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How recovery and prevention fit together",
+   "stem": "The treatment plan for a person who has had a stroke includes an anticoagulant.",
+   "task": "What is the purpose of this medicine?",
+   "options": [
+    {
+     "t": "To stop blood clots forming",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "To lower blood pressure",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Some medicines lower blood pressure. An anticoagulant is used to stop blood clots forming."
+    },
+    {
+     "t": "To lower cholesterol levels",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Statins lower cholesterol. An anticoagulant is used to stop blood clots forming."
+    }
+   ],
+   "idea": "Medicines used after a stroke can have different aims. Anticoagulants are used to prevent blood clots from forming."
+  },
+  {
+   "id": "stroke-cognitive-rehabilitation",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How recovery and prevention fit together",
+   "stem": "A woman returns home after a stroke. She needs help with memory and concentration.",
+   "task": "Which intervention may address these problems in her recovery plan?",
+   "options": [
+    {
+     "t": "Cognitive rehabilitation",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Physiotherapy for movement",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Physiotherapy and exercises can help with movement. Cognitive rehabilitation can address problems such as memory and concentration."
+    },
+    {
+     "t": "Exercises for speech and swallowing",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Exercises may address speech and swallowing problems. Cognitive rehabilitation can address memory and concentration."
+    }
+   ],
+   "idea": "A home recovery plan may include cognitive rehabilitation for memory, concentration, thinking and mood."
+  },
+  {
+   "id": "stroke-tia-blood-pressure-medicine",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How recovery and prevention fit together",
+   "stem": "A person who has had a TIA is changing their diet and asks about the medicine they take for high blood pressure.",
+   "task": "What advice applies to their existing medicine?",
+   "options": [
+    {
+     "t": "Keep taking it and discuss any problems with the GP",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Replace it with dietary and activity changes",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Lifestyle changes can lower the risk of another stroke. The advice is also to keep taking medicines for underlying conditions."
+    },
+    {
+     "t": "Keep taking it but wait for another TIA to raise problems",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "People should talk to a GP about medicine problems. They do not need to wait for another event before doing so."
+    }
+   ],
+   "idea": "People are at higher risk of another stroke after a stroke or TIA. Lifestyle changes can lower that risk. Keep taking medicines for underlying conditions and discuss any medicine problems with a GP."
+  }
+ ]
+}

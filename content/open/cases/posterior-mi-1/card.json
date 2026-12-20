@@ -1,0 +1,34 @@
+{
+ "id": "posterior-mi-1",
+ "writer": "claude",
+ "title": "Chest pain that had nearly settled",
+ "missedInRealLife": true,
+ "source": {"cite": "Khalid WKK, Aziz ST, Ibrahim HAM, Zafar H. Atypical Posterior Myocardial Infarction With Minimal Symptoms: Diagnostic Impact of Point-of-Care Ultrasound. Cureus. 2026;18(4):e107446.", "licence": "CC BY 4.0", "via": "GTAgentClinic (CC BY 4.0)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13193562/"},
+ "patient": {"name": "Tom Ellery", "initials": "TE", "age": 39, "sex": "M", "intro": "Chest pain that woke him at 1 am. By the time he arrived it had almost gone.", "rows": [3, 4], "clock": "04:00"},
+ "obs": {"hr": "86", "bp": "144/80", "rr": "18", "spo2": "98%", "temp": "36.8", "high": [], "text": "Heart rate 86, blood pressure 144/80, breathing rate 18, oxygen saturation 98% on air, temperature 36.8.", "rows": [8]},
+ "ask": [
+  {"id": "pain", "group": "complaint", "label": "Tell me about the pain", "say": "It woke me at about 1 am. It was bad, about 7 out of 10, and I was sweaty and sick but didn't throw up.", "note": "Woke him at about 1:00 AM, initially severe (7/10), with sweating and nausea, no vomiting.", "key": true, "rows": [3]},
+  {"id": "now", "group": "complaint", "label": "How is it now?", "say": "Much better. It's about 1 out of 10.", "note": "Pain now 1/10.", "key": false, "rows": [4]},
+  {"id": "before", "group": "complaint", "label": "Have you had it before?", "say": "It's been coming and going for four days.", "note": "Four days of intermittent chest discomfort.", "key": true, "rows": [2]},
+  {"id": "pmh", "group": "history", "label": "Any health problems or medicines?", "say": "Nothing, and I don't take any medicines.", "note": "No significant past medical history, no regular medicines.", "key": false, "rows": [2]},
+  {"id": "risk", "group": "social", "label": "Smoking, diabetes, blood pressure?", "say": "I smoke a little, under 10 a day. No diabetes, no high blood pressure.", "note": "Light smoker (under 10 a day). Not diabetic, no hypertension, CKD or AF.", "key": true, "rows": [6]},
+  {"id": "fit", "group": "social", "label": "How active are you?", "say": "I'm at the gym regularly.", "note": "Physically active, BMI 22, no central obesity.", "key": false, "rows": [5]},
+  {"id": "family", "group": "family", "label": "Heart trouble in the family?", "say": "No, nobody in my family had heart problems young.", "note": "No personal or family history of premature cardiovascular disease.", "key": false, "rows": [7]}
+ ],
+ "exam": [
+  {"id": "heart", "region": "heart", "label": "Heart and lungs", "res": "Unremarkable.", "key": false, "rows": [9]}
+ ],
+ "tests": [
+  {"id": "ecg", "group": "bedside", "label": "12-lead ECG", "wait": 5, "res": "About 1 mm ST depression in V1-V3 with tall R waves, but R/S ratio below 1 and T waves in V1 not upright.", "flag": "Abnormal", "key": true, "rows": [10]},
+  {"id": "post", "group": "bedside", "label": "Posterior leads V7-V9", "wait": 5, "res": "ST elevation of about 1 mm in V7 and V8 and 0.5 mm in V9.", "flag": "Abnormal", "key": true, "rows": [11]},
+  {"id": "trop", "group": "bloods", "label": "High-sensitivity troponin", "wait": 60, "res": "Above 1,000 ng/L (upper reference limit 14 ng/L).", "flag": "High", "key": true, "rows": [12]},
+  {"id": "pocus", "group": "imaging", "label": "Bedside heart ultrasound", "wait": 10, "res": "Clear regional wall motion abnormalities of the inferior/inferolateral wall.", "flag": "Abnormal", "key": false, "rows": [13]}
+ ],
+ "calls": [
+  {"id": "cards", "label": "Cardiology registrar", "say": "Talk me through the ECG and the troponin.", "sayAfter": "Thanks. Let me look at those posterior leads now.", "after": ["post"]}
+ ],
+ "dx": {"options": ["Musculoskeletal chest pain", "Posterior myocardial infarction", "Pericarditis", "Anxiety", "Gastro-oesophageal reflux"], "right": 1, "text": "Posterior leads showed ST elevation supporting the diagnosis, and he was accepted for urgent transfer with a working diagnosis of posterior MI.", "rows": [11, 15]},
+ "dispo": {"options": [{"id": "transfer", "label": "Urgent transfer to the cardiac centre"}, {"id": "local", "label": "Admit locally as low risk"}], "right": "transfer", "text": "He was first thought lower risk and admitted locally as an NSTEMI because the ECG did not meet traditional criteria, but the wall motion abnormalities prompted escalation and urgent transfer with a working diagnosis of posterior MI. Younger patients with few risk factors are often seen as lower risk, which may reduce suspicion for MI.", "rows": [14, 15, 20]},
+ "real": {"text": "The first ECG did not meet traditional criteria for posterior MI, so he was first considered lower risk and managed as an NSTEMI with local admission. A bedside ultrasound showed wall motion abnormalities, care was escalated, and he was transferred urgently. Angiography found a proximal right coronary artery lesion.", "rows": [14, 13, 15, 16]},
+ "learn": [{"topic": "Acute coronary syndrome"}]
+}
