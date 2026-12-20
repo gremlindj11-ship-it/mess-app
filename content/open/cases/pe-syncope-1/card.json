@@ -1,0 +1,37 @@
+{
+ "id": "pe-syncope-1",
+ "writer": "claude",
+ "title": "Two faints and no breathlessness",
+ "missedInRealLife": false,
+ "source": {"cite": "Wery L. Syncope as the Initial Presentation of Severe Pulmonary Embolism Without Hypoxemia: A Clinical Case. Cureus. 2025;17(7):e87159.", "licence": "CC BY 4.0", "via": "GTAgentClinic (CC BY 4.0)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12315597/"},
+ "patient": {"name": "Graham Holt", "initials": "GH", "age": 71, "sex": "M", "intro": "Brought in by ambulance after fainting twice: once on the toilet, once at the top of the stairs.", "rows": [2, 3]},
+ "obs": {"hr": "111", "bp": "86/45", "rr": "18", "spo2": "98%", "temp": "36", "high": ["hr", "bp"], "text": "Heart rate 111, blood pressure 86/45, breathing rate 18, oxygen saturation 98% on air, temperature 36. Blood sugar 21.1 mmol/L.", "rows": [9]},
+ "ask": [
+  {"id": "what", "group": "complaint", "label": "What happened?", "say": "I fainted twice. Once straining on the toilet, then again standing at the top of the stairs.", "note": "Two faints: one straining on the toilet (Valsalva), one standing at the top of a staircase.", "key": true, "rows": [2, 3]},
+  {"id": "warn", "group": "complaint", "label": "Any warning before you went?", "say": "None. No warning at all.", "note": "No prodromal symptoms before either faint.", "key": true, "rows": [4]},
+  {"id": "breath", "group": "complaint", "label": "Breathless? Chest pain?", "say": "No. My breathing's fine, no chest pain, no palpitations.", "note": "No breathlessness, orthopnoea or PND; denies chest pain and palpitations.", "key": true, "rows": [5]},
+  {"id": "pmh", "group": "history", "label": "Any health problems?", "say": "I've had a quadruple heart bypass. High blood pressure, on treatment. Type 2 diabetes, not on insulin. And I'm carrying too much weight.", "note": "Quadruple CABG, treated hypertension, non-insulin-dependent type 2 diabetes, obesity.", "key": false, "rows": [6]},
+  {"id": "home", "group": "social", "label": "How do you manage at home?", "say": "Fine. I do everything for myself.", "note": "Lives independently, fully independent in daily activities.", "key": false, "rows": [7]},
+  {"id": "clots", "group": "family", "label": "Any clots, you or family?", "say": "Never had one myself. There's something about clotting in the family, though.", "note": "Family history suggestive of thrombophilia; no personal history of clots.", "key": true, "rows": [8]}
+ ],
+ "exam": [
+  {"id": "look", "region": "general", "label": "General look and circulation", "res": "Pale, cold hands and feet, mottled legs, capillary refill 4 seconds, weak thready radial pulses. Signs of shock.", "key": true, "rows": [10]},
+  {"id": "heart", "region": "heart", "label": "Heart and neck veins", "res": "Tachycardic, no murmurs, no signs of raised jugular venous pressure.", "key": false, "rows": [12]},
+  {"id": "legs", "region": "legs", "label": "Legs and calves", "res": "Pitting oedema in both legs, which he says is stable. No tenderness along the veins, calves soft, Homans' sign negative.", "key": false, "rows": [11]}
+ ],
+ "tests": [
+  {"id": "ecg", "group": "bedside", "label": "12-lead ECG", "wait": 5, "res": "Sinus tachycardia without repolarisation abnormalities.", "flag": "Abnormal", "key": false, "rows": [13]},
+  {"id": "fluid", "group": "other", "label": "Fluid challenge", "wait": 10, "res": "250 mL of crystalloid over 10 minutes: heart rate a little lower, blood pressure not significantly better.", "flag": "No response", "key": true, "rows": [14]},
+  {"id": "abg", "group": "bloods", "label": "Arterial blood gas", "wait": 10, "res": "Metabolic acidosis: pH 7.33, PaCO2 27 mmHg, PaO2 86 mmHg, lactate 6.33 mmol/L, bicarbonate 14 mmol/L, base excess -12 mmol/L.", "flag": "Abnormal", "key": true, "rows": [15]},
+  {"id": "echo", "group": "imaging", "label": "Bedside heart ultrasound", "wait": 10, "res": "Right ventricular dilation, a moderately dilated right atrium and paradoxical septal motion. Left ventricular ejection fraction about 45%. No pericardial effusion.", "flag": "Abnormal", "key": true, "rows": [16]},
+  {"id": "ctpa", "group": "imaging", "label": "CT pulmonary angiogram", "wait": 30, "res": "Massive bilateral pulmonary embolism with perfusion defects in both lung fields.", "flag": "Abnormal", "key": true, "rows": [19]},
+  {"id": "bloods", "group": "bloods", "label": "D-dimer, troponin, kidney function", "wait": 60, "res": "Taken after thrombolysis: D-dimer above 7,650 ng/mL, high-sensitivity troponin T 41 ng/L, NT-proBNP 855 pg/mL, creatinine 1.9 mg/dL, urea 99 mg/dL, eGFR 35.", "flag": "High", "key": false, "rows": [21]}
+ ],
+ "calls": [
+  {"id": "icu", "label": "Intensive care registrar", "say": "Talk me through his blood pressure and what you've done so far.", "sayAfter": "Thanks. Let me look at that heart scan with you now.", "after": ["echo"]}
+ ],
+ "dx": {"options": ["Vasovagal syncope", "Arrhythmia", "Massive pulmonary embolism", "Septic shock", "Acute myocardial infarction"], "right": 2, "text": "The shock with a dilated right heart raised a high suspicion of pulmonary embolism causing obstructive shock, and CTPA confirmed massive bilateral pulmonary embolism.", "rows": [17, 19]},
+ "dispo": {"options": [{"id": "ctpa", "label": "Heparin now, CT pulmonary angiogram straight away"}, {"id": "faint", "label": "More fluids, admit for a faint work-up"}], "right": "ctpa", "text": "He was given unfractionated heparin and went straight for CTPA, with thrombolysis to follow if indicated. Isolated syncope may be the only symptom of a life-threatening PE, and syncope with PE is a major predictor of haemodynamic instability and early death.", "rows": [18, 25, 26]},
+ "real": {"text": "Bedside ultrasound in the emergency department showed a dilated right heart. He had heparin, CTPA confirmed massive bilateral PE, and because of persistent hypotension he needed thrombolysis. He stayed stable in intensive care, a leg DVT and factor V Leiden were found, and he went home on apixaban.", "rows": [16, 18, 19, 20, 22, 23]},
+ "learn": [{"topic": "Pulmonary embolism"}]
+}
