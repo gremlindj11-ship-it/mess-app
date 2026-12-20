@@ -1,0 +1,363 @@
+{
+ "topic": "Chronic kidney disease",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "ckd-meaning",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What chronic kidney disease means",
+   "stem": "Someone is told their test results show chronic kidney disease.",
+   "task": "What does this diagnosis mean?",
+   "options": [
+    {
+     "t": "A long-term reduction in how well the kidneys work",
+     "role": "key",
+     "rows": [
+      2
+     ]
+    },
+    {
+     "t": "A brief change in kidney function that then resolves",
+     "role": "do not",
+     "rows": [
+      2
+     ],
+     "why": "Chronic kidney disease is a long-term condition in which the kidneys do not work as well as they should."
+    },
+    {
+     "t": "Kidney failure that already needs dialysis",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      17,
+      18
+     ],
+     "why": "Dialysis may be needed in advanced CKD. Most people with CKD manage it with medicines and regular check-ups."
+    }
+   ],
+   "idea": "Chronic kidney disease means the kidneys do not work as well as they should over the long term. It covers more than kidney failure."
+  },
+  {
+   "id": "ckd-blood-pressure-mechanism",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What can damage the kidneys",
+   "stem": "A man with long-standing high blood pressure develops chronic kidney disease.",
+   "task": "How can the high blood pressure damage his kidneys?",
+   "options": [
+    {
+     "t": "By putting strain over time on small kidney blood vessels",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "By exposing the kidney filters to excess glucose",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "Excess blood glucose can damage the filters in diabetes. High blood pressure can strain the kidneys' small blood vessels over time."
+    },
+    {
+     "t": "By depositing fat in the vessels supplying the kidneys",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "Fatty deposits are a mechanism linked to high cholesterol. High blood pressure puts strain on small vessels within the kidneys."
+    }
+   ],
+   "idea": "High blood pressure can contribute to CKD by putting strain on the kidneys' small vessels over time and preventing the kidneys from working properly."
+  },
+  {
+   "id": "ckd-blocked-flow",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can damage the kidneys",
+   "stem": "A patient has chronic kidney disease due to repeated blockage of urine flow.",
+   "task": "Which finding in the history could account for that blockage?",
+   "options": [
+    {
+     "t": "Kidney stones that keep coming back",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "A history of kidney infection",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      12
+     ],
+     "why": "Kidney infection is a possible cause of CKD. Recurrent stones are specifically listed as a cause of a blockage of urine flow."
+    },
+    {
+     "t": "An inherited cystic kidney condition",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "An inherited polycystic kidney condition can cause CKD. Recurrent kidney stones are a possible explanation for the blockage in this case."
+    }
+   ],
+   "idea": "Blockages of urine flow can lead to CKD. Repeated kidney stones or an enlarged prostate can account for this type of damage."
+  },
+  {
+   "id": "ckd-medicine-cause",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can damage the kidneys",
+   "stem": "A clinician reviews a patient's long-term medication history when chronic kidney disease is found.",
+   "task": "Which exposure can contribute to the kidney disease?",
+   "options": [
+    {
+     "t": "Regular use of an NSAID over a long period",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Treatment to lower high blood pressure",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      17
+     ],
+     "why": "Medicines for high blood pressure are part of CKD care. Long-term regular use of certain medicines such as NSAIDs can cause CKD."
+    },
+    {
+     "t": "Treatment to lower high cholesterol",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      17
+     ],
+     "why": "Medicines for high cholesterol can be part of CKD care. Long-term regular use of certain medicines such as NSAIDs can cause CKD."
+    }
+   ],
+   "idea": "Long-term regular use of certain medicines, including NSAIDs and lithium, can cause CKD."
+  },
+  {
+   "id": "ckd-early-detection",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it is found",
+   "stem": "A patient feels well. Tests performed for another reason suggest a kidney problem.",
+   "task": "What does feeling well mean in this setting?",
+   "options": [
+    {
+     "t": "Early kidney disease can be found before symptoms occur",
+     "role": "key",
+     "rows": [
+      3,
+      5
+     ]
+    },
+    {
+     "t": "Early kidney disease usually causes swelling before it is found",
+     "role": "do not",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "Early kidney disease usually has no symptoms. Swelling can occur in more advanced kidney disease."
+    },
+    {
+     "t": "Blood in the urine is needed before kidney disease is possible",
+     "role": "do not",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "Blood in the urine can occur in more advanced kidney disease. Early kidney disease may be found on blood or urine tests without symptoms."
+    }
+   ],
+   "idea": "Early kidney disease usually has no symptoms. A blood or urine test done for another reason may be how a possible kidney problem is first found."
+  },
+  {
+   "id": "ckd-persistent-symptoms",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How it is found",
+   "stem": "A woman with persistent tiredness and swollen ankles thinks her symptoms might be due to kidney disease.",
+   "task": "What action is advised?",
+   "options": [
+    {
+     "t": "See a GP to discuss the symptoms",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Wait until she also notices blood in her urine",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "Blood in the urine is one possible symptom. Persistent symptoms thought to be caused by kidney disease are a reason to see a GP."
+    },
+    {
+     "t": "Dismiss them because early kidney disease often has no symptoms",
+     "role": "do not",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "Early kidney disease often has no symptoms. Persistent or worrying symptoms that might be due to kidney disease should be discussed with a GP."
+    }
+   ],
+   "idea": "More advanced kidney disease can cause tiredness and swollen ankles, feet or hands. People should see a GP about persistent or worrying symptoms they think could be due to kidney disease."
+  },
+  {
+   "id": "ckd-anaemia-erythropoietin",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What else kidney disease affects",
+   "stem": "A patient with chronic kidney disease develops anaemia. The team considers the role of the failing kidneys.",
+   "task": "Which change in hormone production can contribute to the anaemia?",
+   "options": [
+    {
+     "t": "Inappropriately low erythropoietin production",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Excess erythropoietin production by the failing kidneys",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Erythropoietin synthesis can be inappropriately low in CKD-associated anaemia."
+    },
+    {
+     "t": "Abnormal parathyroid hormone metabolism",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      21
+     ],
+     "why": "Parathyroid hormone abnormalities can be part of CKD-mineral bone disorder. Low erythropoietin synthesis can contribute to anaemia."
+    }
+   ],
+   "idea": "Inappropriately low erythropoietin production by failing kidneys contributes to anaemia in CKD, along with other factors such as iron deficiency, inflammation and uraemic toxins."
+  },
+  {
+   "id": "ckd-mineral-bone-manifestations",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What else kidney disease affects",
+   "stem": "A patient with chronic kidney disease has abnormalities of phosphate metabolism and bone mineralisation as well as vascular calcification.",
+   "task": "Which complication accounts for this combination?",
+   "options": [
+    {
+     "t": "CKD-mineral bone disorder",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Left ventricular hypertrophy",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "Left ventricular hypertrophy can occur early in CKD and is a risk factor for heart failure. The mineral, bone and vascular abnormalities belong to CKD-mineral bone disorder."
+    },
+    {
+     "t": "CKD-associated anaemia",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      21
+     ],
+     "why": "Factors such as low erythropoietin synthesis contribute to CKD-associated anaemia. The combination here is described in CKD-mineral bone disorder."
+    }
+   ],
+   "idea": "CKD-mineral bone disorder can involve abnormal mineral metabolism, bone changes or calcification in vessels or other soft tissues."
+  },
+  {
+   "id": "ckd-dialysis-purpose",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How care changes with severity",
+   "stem": "A clinician discusses treatment options with a person who has advanced chronic kidney disease.",
+   "task": "Which treatment replicates some kidney functions?",
+   "options": [
+    {
+     "t": "A course of dialysis",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Medicine to lower blood pressure",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Blood pressure medicines treat an associated problem. Dialysis replicates some kidney functions."
+    },
+    {
+     "t": "Medicine to lower cholesterol",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Cholesterol medicines treat an associated problem. Dialysis replicates some kidney functions."
+    }
+   ],
+   "idea": "Dialysis may be needed in advanced chronic kidney disease. It replicates some of the kidneys' functions."
+  },
+  {
+   "id": "ckd-progression",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How care changes with severity",
+   "stem": "A patient who has recently learnt they have chronic kidney disease asks if they are likely to progress to kidney failure.",
+   "task": "What should the clinician say?",
+   "options": [
+    {
+     "t": "Most people manage it with medicines and regular check-ups",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Most people progress to kidney failure despite treatment",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Only a small proportion of people with CKD progress to kidney failure."
+    },
+    {
+     "t": "Regular medication is expected to cure the disease",
+     "role": "do not",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "CKD has no cure. Treatment can ease symptoms and prevent worsening."
+    }
+   ],
+   "idea": "Most people with CKD can control it with medicine and regular check-ups. Around 2 in 100 progress to kidney failure."
+  }
+ ]
+}
