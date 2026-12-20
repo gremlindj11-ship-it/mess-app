@@ -1,0 +1,29 @@
+Mess · Natural voice (read aloud) · third-party software in this folder
+
+These files run only on your device, and only after you choose "Natural voice" in Me > Read aloud.
+The voice model itself (Kokoro-82M, Apache-2.0, https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX)
+is downloaded from Hugging Face the first time and kept on your device.
+
+kokoro.web.js is kokoro-js 1.2.1, unmodified (https://www.npmjs.com/package/kokoro-js, source https://github.com/hexgrad/kokoro).
+It is one bundled file that contains:
+  - kokoro-js: Apache License 2.0
+  - Transformers.js 3.x (Hugging Face): Apache License 2.0, https://github.com/huggingface/transformers.js
+  - ONNX Runtime Web: MIT License, Copyright (c) Microsoft Corporation, https://github.com/microsoft/onnxruntime
+  - phonemizer.js 1.2.1: Apache License 2.0 (LICENSE-phonemizer.txt), source https://github.com/xenova/phonemizer.js
+  - eSpeak NG, compiled to WebAssembly inside phonemizer.js: GNU General Public License v3.0 or later
+    (COPYING-espeak-ng-GPL-3.0.txt). Corresponding source: https://github.com/espeak-ng/espeak-ng and the build in
+    https://github.com/xenova/phonemizer.js. Mess does not modify it. You may redistribute it under the GPL.
+
+ort-wasm-simd-threaded.jsep.module.js and ort-wasm-simd-threaded.jsep.wasm are ONNX Runtime Web
+1.22.0-dev.20250409-89f8206ba4 (MIT License, Copyright (c) Microsoft Corporation), unmodified; the .module.js file is
+ort-wasm-simd-threaded.jsep.mjs renamed so every server gives it a JavaScript type.
+
+MIT License text (ONNX Runtime): Permission is hereby granted, free of charge, to any person obtaining a copy of this
+software and associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the
+Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above
+copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
