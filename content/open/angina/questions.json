@@ -1,0 +1,363 @@
+{
+ "topic": "Angina",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "angina-cold-trigger",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How angina feels",
+   "stem": "A man notices that chest tightness sometimes starts during exercise. He asks what else can bring on an angina episode.",
+   "task": "Which situation is a recognised trigger?",
+   "options": [
+    {
+     "t": "Going outside in cold weather",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Taking a prescribed nitrate",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      14
+     ],
+     "why": "Glyceryl trinitrate may be used to treat an angina attack. Cold temperatures are a recognised trigger."
+    },
+    {
+     "t": "Resting after angina pain begins",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      8
+     ],
+     "why": "The emergency advice for diagnosed angina uses whether pain has stopped after a few minutes of rest. Cold temperatures are a recognised trigger."
+    }
+   ],
+   "idea": "Exercise, stress, emotion and cold temperatures often trigger angina. Sometimes there is no obvious trigger."
+  },
+  {
+   "id": "angina-oxygen-supply",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why blood supply falls short",
+   "stem": "A woman develops her usual angina during physical activity.",
+   "task": "What is the typical mechanism behind this episode?",
+   "options": [
+    {
+     "t": "Too little oxygen reaches the heart muscle for its needs",
+     "role": "key",
+     "rows": [
+      12,
+      20
+     ]
+    },
+    {
+     "t": "More blood reaches the heart muscle than it needs",
+     "role": "do not",
+     "rows": [
+      12,
+      20
+     ],
+     "why": "In angina the heart does not receive enough blood. During activity, oxygen supply can fall short of the heart muscle's needs."
+    },
+    {
+     "t": "A decrease in the heart muscle's need for oxygen",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "In angina the oxygen supplied to the heart muscle falls short of its needs. A fall in demand is not the shortfall described."
+    }
+   ],
+   "idea": "Angina typically follows activity or physiological stress, when myocardial oxygen supply is relatively deficient and ischaemia results."
+  },
+  {
+   "id": "angina-coronary-spasm",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why blood supply falls short",
+   "stem": "A patient has angina at rest during the night. The episodes are short and respond to a nitrate.",
+   "task": "Which mechanism best accounts for this pattern?",
+   "options": [
+    {
+     "t": "Transient, reversible narrowing from coronary vasoconstriction",
+     "role": "key",
+     "rows": [
+      21,
+      24
+     ]
+    },
+    {
+     "t": "Coronary narrowing due only to build-up of fatty deposits",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      21,
+      22,
+      24
+     ],
+     "why": "Coronary heart disease can narrow the vessels with fatty deposits. Vasospastic angina is characterised by transient vasoconstriction and can occur with or without atherosclerosis."
+    },
+    {
+     "t": "An increase in blood flow through the coronary arteries",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      21,
+      24
+     ],
+     "why": "Improving blood flow is an aim of procedures such as angioplasty. In vasospastic angina, reversible coronary vasoconstriction instead leads to ischaemia."
+    }
+   ],
+   "idea": "Vasospastic angina involves transient, reversible coronary vasoconstriction and myocardial ischaemia. Its variable pattern includes non-exertional episodes at night or early in the morning that respond to nitrates."
+  },
+  {
+   "id": "angina-persistent-chest-pain",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When chest symptoms need help",
+   "stem": "A man with diagnosed angina has chest pain that continues after a few minutes of rest and his angina medicine.",
+   "task": "What should he do now?",
+   "options": [
+    {
+     "t": "Call 999 immediately",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Call NHS 111 for advice",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "NHS 111 is advised for symptoms that come and go or for diagnosed angina that is worsening, more frequent, longer-lasting or starts at rest. Ongoing pain after rest or medicine needs 999."
+    },
+    {
+     "t": "Drive himself to A&E",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "The advice is to call 999 and follow the call-handler's instructions. He should not drive himself to A&E."
+    }
+   ],
+   "idea": "Chest pain that persists after a few minutes of rest or angina medicine in someone with diagnosed angina could be a heart attack. Call 999 immediately and do not drive yourself to A&E."
+  },
+  {
+   "id": "angina-more-frequent-episodes",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When chest symptoms need help",
+   "stem": "A woman with diagnosed angina has more frequent episodes. Her discomfort has settled and she has no chest pain now.",
+   "task": "How should she seek help for the change?",
+   "options": [
+    {
+     "t": "Call NHS 111 or use 111 online",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Call 999 for an ambulance now",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "Call 999 for ongoing chest pain after rest or angina medicine, or other emergency features. Her current concern is an increase in frequency."
+    },
+    {
+     "t": "Arrange a routine cardiology visit",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "A GP refers someone with suspected angina to a cardiologist. NHS 111 is advised for more frequent episodes in someone with diagnosed angina."
+    }
+   ],
+   "idea": "Get help from NHS 111 if diagnosed angina becomes more frequent, worse, longer-lasting or occurs at rest."
+  },
+  {
+   "id": "angina-ecg-purpose",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How suspected angina is assessed",
+   "stem": "A cardiologist assesses a patient for suspected angina and wants to check the heart's electrical activity.",
+   "task": "Which investigation serves this purpose?",
+   "options": [
+    {
+     "t": "An electrocardiogram",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "A blood oxygen measurement",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Blood oxygen may be measured when investigating suspected angina. An ECG checks electrical activity."
+    },
+    {
+     "t": "A cardiac MRI scan",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "MRI is one scan that may be used in investigating angina. An ECG checks electrical activity."
+    }
+   ],
+   "idea": "An ECG checks the heart's electrical activity. It is one of the tests that may be used in investigating angina."
+  },
+  {
+   "id": "angina-relieving-an-attack",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What treatment aims to do",
+   "stem": "A patient with angina is reviewing the roles of her medicines.",
+   "task": "Which medicine is used to relieve an attack?",
+   "options": [
+    {
+     "t": "Glyceryl trinitrate",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "A beta blocker",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Beta blockers are examples of medicines that may reduce the chance of an attack. Glyceryl trinitrate is used to treat an attack."
+    },
+    {
+     "t": "Low-dose aspirin",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Low-dose aspirin may reduce the risk of heart attack or stroke. Glyceryl trinitrate is used to treat an angina attack."
+    }
+   ],
+   "idea": "Glyceryl trinitrate may be used to treat an attack. Other medicines may be used to reduce the chance of attacks or lower the risk of heart attack or stroke."
+  },
+  {
+   "id": "angina-statin-purpose",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What treatment aims to do",
+   "stem": "A person with angina is offered a statin as part of longer-term treatment.",
+   "task": "What is the aim of offering this medicine?",
+   "options": [
+    {
+     "t": "Reduce the risk of a heart attack or stroke",
+     "role": "key",
+     "rows": [
+      14,
+      16
+     ]
+    },
+    {
+     "t": "Relieve chest discomfort during an attack",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Glyceryl trinitrate is used for an attack. A statin may be used to reduce heart attack or stroke risk."
+    },
+    {
+     "t": "Reduce the chance of an angina attack",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Medicines such as beta blockers may be used to reduce the chance of an attack. A statin may reduce the risk of heart attack or stroke."
+    }
+   ],
+   "idea": "Angina means a higher risk of heart attack or stroke. A statin is one medicine that may be used to reduce that risk."
+  },
+  {
+   "id": "angina-procedure-purpose",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What treatment aims to do",
+   "stem": "A specialist discusses procedures with a person with angina. The aim is to increase blood flow to the heart.",
+   "task": "Which procedure has this aim?",
+   "options": [
+    {
+     "t": "Coronary artery bypass",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "A diagnostic angiogram",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      15
+     ],
+     "why": "An angiogram may be used to investigate angina. Coronary artery bypass is one procedure that may improve blood flow."
+    },
+    {
+     "t": "Magnetic resonance imaging",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      15
+     ],
+     "why": "MRI is one investigation that may be used for angina. Coronary artery bypass is one procedure that may improve blood flow."
+    }
+   ],
+   "idea": "Coronary artery bypass or coronary angioplasty may sometimes be recommended to increase blood flow to the heart."
+  },
+  {
+   "id": "angina-controlled-activities",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What treatment aims to do",
+   "stem": "A woman whose angina symptoms are well controlled asks about exercising and having sex.",
+   "task": "What advice is appropriate in this situation?",
+   "options": [
+    {
+     "t": "She can usually continue both activities",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "She can usually exercise but should avoid sex",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "When symptoms are well controlled, most activities can usually continue, including sex."
+    },
+    {
+     "t": "She can usually have sex but should avoid exercise",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "When symptoms are well controlled, most activities can usually continue, including exercise."
+    }
+   ],
+   "idea": "When angina symptoms are well controlled, most activities, including exercise and sex, can usually continue."
+  }
+ ]
+}

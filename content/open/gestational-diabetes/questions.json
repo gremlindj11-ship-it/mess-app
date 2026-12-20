@@ -1,0 +1,113 @@
+{
+ "topic": "Gestational diabetes",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "gdm-sba-next",
+   "kind": "next step",
+   "story_step": "Lowering blood sugar",
+   "stem": "A 32-year-old woman at 28 weeks of pregnancy was diagnosed with gestational diabetes two weeks ago. She has changed her diet and walks daily, but her home blood sugar readings remain above target.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Add tablets or insulin injections",
+     "role": "key",
+     "rows": [
+      16,
+      15
+     ]
+    },
+    {
+     "t": "Stop checking her blood sugar at home",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "A testing kit is given so treatment can be monitored."
+    },
+    {
+     "t": "Wait until after the birth, when it goes away",
+     "role": "do not",
+     "rows": [
+      15,
+      18
+     ],
+     "why": "It usually goes away after birth, but controlling blood sugar now lowers the chance of pregnancy problems."
+    },
+    {
+     "t": "Refer to a diabetes pre-conception clinic",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      16
+     ],
+     "why": "That clinic is for women with diabetes planning a future pregnancy; she needs tablets or insulin now."
+    },
+    {
+     "t": "Stop the daily walks, as they have not worked",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Activity still helps lower blood sugar; when diet and activity are not enough, tablets or insulin are added."
+    }
+   ],
+   "idea": "Blood sugar in gestational diabetes may be lowered by diet and activity, with tablets or insulin injections if these are not enough."
+  },
+  {
+   "id": "gdm-sba-after",
+   "kind": "next step",
+   "story_step": "After the birth",
+   "stem": "A 35-year-old woman had gestational diabetes in her first pregnancy two years ago. Her blood sugar was normal after the birth. She now plans to try for another baby.",
+   "task": "What is the most appropriate step before she tries to conceive?",
+   "options": [
+    {
+     "t": "Get checked for diabetes by her GP",
+     "role": "key",
+     "rows": [
+      21,
+      18
+     ]
+    },
+    {
+     "t": "Start insulin injections now",
+     "role": "do not",
+     "rows": [
+      21,
+      16
+     ],
+     "why": "She first needs checking for diabetes; insulin is for high blood sugar that diet and activity do not control."
+    },
+    {
+     "t": "No checks are needed because it went away",
+     "role": "do not",
+     "rows": [
+      18,
+      21
+     ],
+     "why": "It usually goes away, but she is more likely to get it again and to develop type 2 diabetes, so she should be checked."
+    },
+    {
+     "t": "Wait for symptoms such as thirst",
+     "role": "do not",
+     "rows": [
+      7,
+      21
+     ],
+     "why": "Gestational diabetes usually causes no symptoms; she should be checked before pregnancy."
+    },
+    {
+     "t": "Stop all exercise until she is pregnant",
+     "role": "do not",
+     "rows": [
+      16,
+      21
+     ],
+     "why": "Activity helps lower blood sugar; she needs a diabetes check before pregnancy."
+    }
+   ],
+   "idea": "Women who had gestational diabetes and plan another pregnancy should get checked for diabetes by their GP, and anyone with diabetes should be referred to a pre-conception clinic."
+  }
+ ]
+}
