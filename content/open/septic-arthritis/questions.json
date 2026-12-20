@@ -1,0 +1,110 @@
+{
+ "topic": "Septic arthritis",
+ "writer": "claude",
+ "written": "2026-12-14",
+ "questions": [
+  {
+   "id": "sa-stop-early",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Afterwards",
+   "stem": "A woman is home from hospital after septic arthritis of the knee, taking antibiotic tablets. After a week she feels well and wants to stop them.",
+   "task": "What is the right advice?",
+   "options": [
+    {
+     "t": "Take them for as long as instructed",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Stop them now, as she feels better",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Stopping antibiotic tablets too soon could let the infection come back."
+    },
+    {
+     "t": "Take them only on days the knee hurts",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "The tablets should be taken for as long as instructed, even if the person feels better."
+    }
+   ],
+   "idea": "Antibiotic tablets after septic arthritis are taken for as long as instructed, because stopping too soon could let the infection come back."
+  },
+  {
+   "id": "sa-risk",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Germs in a joint",
+   "stem": "Four adults each come in with a hot, swollen, painful knee.",
+   "task": "Whose history puts them at higher risk of septic arthritis?",
+   "options": [
+    {
+     "t": "A man with rheumatoid arthritis",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "A man who runs three times a week",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Higher risk groups include people with rheumatoid arthritis, a weakened immune system, recent joint surgery, an artificial joint, diabetes or gonorrhoea, and people who inject drugs."
+    },
+    {
+     "t": "A woman who had a cold last year",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Higher risk groups include people with rheumatoid arthritis, a weakened immune system, recent joint surgery, an artificial joint, diabetes or gonorrhoea, and people who inject drugs."
+    }
+   ],
+   "idea": "Rheumatoid arthritis, a weakened immune system, recent joint surgery, an artificial joint, diabetes, gonorrhoea and injecting drugs raise the risk of septic arthritis."
+  },
+  {
+   "id": "sa-prosthesis",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A man has septic arthritis in his hip replacement.",
+   "task": "What may need to happen to the artificial joint?",
+   "options": [
+    {
+     "t": "Removal, with a new one once the infection is treated",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Nothing, as artificial joints cannot be infected",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Septic arthritis can affect an artificial joint, which may need removing."
+    },
+    {
+     "t": "Left in, with antibiotic tablets at home only",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      10
+     ],
+     "why": "People with septic arthritis are usually admitted to hospital, and an infected artificial joint may need removing."
+    }
+   ],
+   "idea": "When septic arthritis affects an artificial joint, the joint may need removing and may be replaced once the infection has been treated."
+  }
+ ]
+}
