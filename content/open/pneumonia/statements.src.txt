@@ -1,0 +1,31 @@
+# Pneumonia: statements written from open sources only. Writer: GPT (through Codex), 7 Dec 2026.
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: N nhs-pneumonia, A pmc7533148, C pmc10950989, W pmc10341596.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | usually | core | N | b1.s1 | Pneumonia | is | inflammation of the lungs, usually due to an infection.
+3p | pathophysiology | usually | core | N | b39 | Pneumonia | usually results from | infection with a bacterium or virus.
+3p | pathophysiology | may | extension | N | b44 | Fungal infection | can cause | pneumonia, although this is rare in healthy people in the UK.
+3p | pathophysiology | may | core | N | b45 | Aspiration pneumonia | may result from | something such as food or water entering the lungs.
+4p,12p,15p | risk factors | may | core | N | b1.s2 | Some people with pneumonia | need | antibiotics; babies, older people and people with heart or lung conditions are at risk of becoming seriously ill and may need hospital care.
+5,6,21p | clinical features | may | core | N | b3+b4+b5+b6+b7+b8+b9+b10+b11+b12 | Pneumonia symptoms | can include | cough, breathlessness, fever, chest pain, body aches, marked tiredness, loss of appetite, wheezing (babies may also grunt) and confusion, which is common in older people.
+5p,6p | clinical features | may | core | N | b2 | Pneumonia symptoms | can start | suddenly or gradually over several days.
+8 | management | should | core | N | b13.h+b13+b14+b15+b16 | In the NHS advice on pneumonia symptoms, people | should seek | an urgent GP appointment or NHS 111 help for cough for up to three weeks, yellow or green sputum, intermittent chest pain or pain when breathing or coughing, or breathlessness.
+9 | management | should | core | N | b18.h+b18+b19+b20+b21+b22 | In the NHS advice on pneumonia symptoms, people | should call | 999 or go to A&E if struggling to breathe with choking, gasping and inability to speak, pale, blue or blotchy skin, lips or tongue, coughing up blood, sudden confusion such as not knowing where they are, or if their baby cannot be woken or feels floppy.
+9p | management | do not | core | N | b23+b24 | People going to A&E under the NHS pneumonia advice | should | avoid driving themselves, ask someone else to drive or call 999 for an ambulance, and bring any medicines they take.
+12p,22p | management | may | core | N | b27.s2+b28+b29+b30+b31+b32 | People with pneumonia | may need | hospital treatment if over 65, if they have cardiovascular disease or a long-term lung condition, if they are a baby or young child, if very unwell, or if they are not improving after taking antibiotics.
+14 | management | usually | core | N | b33.s1-s2 | People treated in hospital for pneumonia | usually receive | antibiotics and sometimes steroids to treat the infection, and may also be given oxygen to help them breathe.
+10p | investigations | may | core | N | b34 | People with pneumonia | may be sent for | a chest X-ray and blood tests to check for other conditions.
+15p | management | usually | core | N | b25.s2 | People with bacterial pneumonia | usually receive | antibiotics.
+13p,15p | management | should | core | N | b35.s1 | People prescribed antibiotics at home for pneumonia | should finish | the entire course even if they start to feel better.
+16p,22 | monitoring | should | core | N | b35.s2 | People taking antibiotics at home for pneumonia | should contact | their doctor if they do not feel any better after two to three days.
+16p | prognosis | most | core | N | b26 | Most people with pneumonia | recover | within two to four weeks, depending on their symptoms.
+17p | prevention | should | core | N | b46+b47 | Pneumococcal vaccination | helps protect against | infections that can cause pneumonia and is recommended for babies, adults over 65 and people at greater risk of pneumococcal infection.
+17p | prevention | always | core | N | b51 | Stopping smoking | reduces | the chance of getting pneumonia.
+3p,26p | pathophysiology | always | extension | A | b3.s1 | Streptococcus pneumoniae | remains | the most common cause of community-acquired pneumonia, although its incidence has declined more in the United States than elsewhere. | @US
+3p | pathophysiology | always | extension | C | b1.s3 | In children with community-acquired pneumonia, viruses | are | by far the most frequently detected pathogens.
+17p | prevention | always | extension | C | b1.s2 | Over the past three decades in childhood community-acquired pneumonia, conjugate vaccines | have reduced | the burden of the former main causes, Streptococcus pneumoniae and Haemophilus influenzae type b.
+19p | differential | do not | extension | C | b15.s1 | Multiple studies of children with community-acquired pneumonia | found | that clinical, laboratory and radiological criteria cannot reliably distinguish bacterial from viral causes.
+25p | consequences | always | extension | W | b1.s1 | Despite advances in anti-infective treatment and vaccine development, community-acquired pneumonia | remains | the most persistent cause of infection-related mortality globally. | @global
+18p | complications | often | extension | W | b1.s2-s3 | Pneumococcal community-acquired pneumonia | remains | a particular threat to non-immune older people because of their propensity to develop invasive disease and the organism’s predilection for the heart; cardiovascular events, often fatal and particularly occurring in the first seven days of acute infection, are recognised as a relatively common complication of invasive pneumococcal disease. Pneumococcus is the most common bacterial cause of community-acquired pneumonia.
+7p | clinical features | may | core | C | b13.s5 | In children with community-acquired pneumonia, tachypnoea | appears to be | the most important clinical sign because it correlates with hypoxaemia, radiographic pulmonary infiltrates and overall severity.
+11p | investigations | some | extension | A | b81.s3 | Adult CAP studies using viral PCR most consistently | identified | a respiratory virus in 30–40% of patients, with bacterial and viral coinfection in 25–35% of those cases.

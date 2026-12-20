@@ -1,0 +1,26 @@
+{
+  "name": "mess",
+  "preview_urls": false,
+  "compatibility_date": "2026-11-01",
+  // The contact form (worker/index.js): POST /api/contact emails the message. Every other request still goes to the files.
+  "main": "worker/index.js",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page"
+  },
+  // Lets the Worker send email, only to verified destination addresses on this account (free on every plan).
+  // The address itself is CONTACT_TO, a Secret set in the Cloudflare dashboard so it isn't in the repo (a plain variable there is wiped by each deploy).
+  "send_email": [{ "name": "CONTACT" }],
+  // Mess's built-in AI (worker/ask.js, POST /api/ask). Its two keys, GROQ_API_KEY and TURNSTILE_SECRET, are Secrets set in the
+  // Cloudflare dashboard. Never add variables with those names here: a deploy would replace the secret with the variable.
+  // AI: Cloudflare Workers AI, the second choice after Groq. On the Workers Free plan it stops at its daily allowance, it does not bill.
+  "ai": { "binding": "AI" },
+  // ASK_GATE: the day's counts (per device, per address, whole site) so the free allowance can't be drained. SQLite-backed: the kind the Free plan has.
+  "durable_objects": { "bindings": [{ "name": "ASK_GATE", "class_name": "AskGate" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["AskGate"] }],
+  "previews": {},
+  "build": {
+    "command": "node tools/stamp-cache.mjs"
+  }
+}
