@@ -1,0 +1,67 @@
+{
+ "topic": "Sepsis",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "sepsis-sba-treatment",
+   "kind": "next step",
+   "story_step": "Treatment in hospital",
+   "stem": "A 68-year-old man is brought to the emergency department with a cough, confusion and fast breathing. He is cold and clammy, his skin is mottled and he has passed very little urine today. The team suspect sepsis from a chest infection. Blood cultures have been taken, but the organism will not be known for some time.",
+   "task": "What is the most appropriate treatment now?",
+   "options": [
+    { "t": "General antibiotics, oxygen and intravenous fluids, narrowing antibiotics later", "role": "key", "rows": [12, 17] },
+    { "t": "Wait for the organism to be confirmed before giving any antibiotics", "role": "do not", "rows": [12, 5], "why": "Sepsis can progress to septic shock within hours; antibiotics may start general and be narrowed once the cause is confirmed." },
+    { "t": "Oral antibiotics and discharge home with advice to return if worse", "role": "do not", "rows": [12, 5], "why": "Sepsis is treated in hospital, and without treatment it can progress to potentially fatal septic shock." },
+    { "t": "Physiotherapy and counselling to support his recovery", "role": "elsewhere", "rows": [15], "why": "These help post-sepsis syndrome after the illness, not the acute treatment of sepsis." },
+    { "t": "Surgical debridement of the infected tissue", "role": "elsewhere", "rows": [20, 17], "why": "Source control such as debridement is essential for soft-tissue or intra-abdominal sources, but his source is a chest infection." }
+   ],
+   "idea": "Sepsis is treated in hospital with antibiotics, which may start general and be narrowed once the cause is confirmed, plus oxygen and intravenous fluids."
+  },
+  {
+   "id": "sepsis-sba-source",
+   "kind": "next step",
+   "story_step": "Treatment in hospital",
+   "stem": "A 54-year-old woman is in hospital with sepsis. She has been started on intravenous antibiotics, oxygen and fluids. A CT scan of her abdomen shows a collection of pus next to her appendix.",
+   "task": "What is the most important additional step?",
+   "options": [
+    { "t": "Drainage of the abscess", "role": "key", "rows": [20] },
+    { "t": "Physiotherapy and counselling", "role": "elsewhere", "rows": [15, 20], "why": "These treat post-sepsis syndrome; with an abdominal abscess, source control is essential." },
+    { "t": "Stopping the antibiotics once she feels better", "role": "do not", "rows": [12, 20], "why": "Antibiotics may be narrowed once the cause is confirmed, but the abscess still needs source control." },
+    { "t": "Discharge with oral antibiotics", "role": "do not", "rows": [12, 20], "why": "Sepsis is treated in hospital, and an abscess needs source control such as drainage." },
+    { "t": "Close monitoring alone without drainage", "role": "do not", "rows": [12, 20], "why": "Monitoring may be needed, but in sepsis from an intra-abdominal infection source control is essential." }
+   ],
+   "idea": "In sepsis from intra-abdominal or soft-tissue infections, source control such as surgical debridement or abscess drainage is essential."
+  },
+  {
+   "id": "sepsis-sba-definition",
+   "kind": "why",
+   "story_step": "The body's response to infection goes wrong",
+   "stem": "A 45-year-old man with a urinary tract infection becomes confused, and his blood tests show that his kidneys have started to fail. A medical student asks why this is now called sepsis rather than just an infection.",
+   "task": "What best explains why this is sepsis?",
+   "options": [
+    { "t": "His response to infection is damaging his organs", "role": "key", "rows": [3, 16] },
+    { "t": "Bacteria are the most frequent cause", "role": "elsewhere", "rows": [17, 3], "why": "Bacteria are the commonest cause, but sepsis is defined by organ dysfunction from a dysregulated host response, not by the organism." },
+    { "t": "The infection started in the urinary tract", "role": "elsewhere", "rows": [17, 3], "why": "Any infection can lead to sepsis; what makes it sepsis is life-threatening organ dysfunction." },
+    { "t": "He will need weeks or months to recover", "role": "elsewhere", "rows": [13, 3], "why": "Recovery can take weeks or months, but that does not define sepsis." },
+    { "t": "He needs care in a specialist unit", "role": "elsewhere", "rows": [12, 3], "why": "Some people need a specialist unit, but sepsis is defined by organ dysfunction from a dysregulated response to infection." }
+   ],
+   "idea": "Sepsis means life-threatening organ dysfunction resulting from a dysregulated response of the host to infection."
+  },
+  {
+   "id": "sepsis-sba-recovery",
+   "kind": "next step",
+   "story_step": "Recovery",
+   "stem": "A 39-year-old woman was treated in intensive care for sepsis from pneumonia. Four months later she sees her GP with ongoing tiredness, weakness and low mood. Her infection has fully cleared.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    { "t": "Physiotherapy, counselling and extra support", "role": "key", "rows": [15, 13] },
+    { "t": "A further course of general antibiotics", "role": "do not", "rows": [12, 15], "why": "Her infection has cleared; post-sepsis syndrome treatment addresses symptoms rather than infection." },
+    { "t": "Admission for intravenous fluids and oxygen", "role": "elsewhere", "rows": [12, 15], "why": "Fluids and oxygen treat acute sepsis, not post-sepsis syndrome." },
+    { "t": "Surgical drainage to look for a hidden abscess", "role": "elsewhere", "rows": [20, 15], "why": "Drainage is source control in acute sepsis; her symptoms fit post-sepsis syndrome." },
+    { "t": "Urgent referral to the emergency department", "role": "elsewhere", "rows": [10, 15], "why": "Suspected sepsis needs help straight away, but slow recovery after sepsis is expected and treated by symptoms." }
+   ],
+   "idea": "Recovery from sepsis can take weeks or months, and post-sepsis syndrome treatment addresses symptoms with physiotherapy, counselling and extra support."
+  }
+ ]
+}
