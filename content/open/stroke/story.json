@@ -1,0 +1,153 @@
+{
+ "topic": "Stroke",
+ "shape": "emergency",
+ "writer": "gpt",
+ "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
+ "covers": "It covers emergency recognition, stroke types, risk factors, assessment, recovery and prevention.",
+ "not_covered": "The gaps list the diagnostic and treatment decisions outside the agreed statements.",
+ "idea": "A stroke happens when blood stops flowing to part of the brain and needs urgent hospital medical help. In acute ischaemic stroke, “time is brain” refers to saving the penumbra, brain tissue that is ischaemic and still viable.",
+ "idea_rows": [2, 23],
+ "steps": [
+  {
+   "h": "How to recognise a stroke",
+   "section": "Presentation",
+   "pts": [
+    { "row": 2, "short": "In stroke, blood stops reaching part of the brain. It can affect speech/movement and recovery can be long. Urgent hospital care is needed as it can be fatal." }
+   ],
+   "flow": {
+    "cap": "FAST for the main symptoms, which can begin suddenly",
+    "claims": [3],
+    "steps": [
+     { "t": "Face. One side of the face may droop, making it hard to smile." },
+     { "t": "Arms. One arm may be weak or numb so the person cannot lift both arms fully and keep them raised." },
+     { "t": "Speech. Speech may be slurred or sound confused." },
+     { "t": "Time to call 999." }
+    ]
+   },
+   "table": {
+    "cap": "Other signs of stroke",
+    "head": ["Where it shows", "What it can look like"],
+    "rows": [
+     ["Movement and sensation", "Weakness or numbness down one side of the body"],
+     ["Sight", "Blurred vision or loss of sight in one or both eyes"],
+     ["Language and thinking", "Difficulty speaking or thinking of words, confusion or memory loss"],
+     ["Other symptoms", "Dizziness or falling over, a severe headache, or feeling or being sick"]
+    ],
+    "claims": [4]
+   }
+  },
+  {
+   "h": "What interrupts blood flow",
+   "section": "Pathophysiology",
+   "bridge": "The type of stroke depends on what happens to the blood vessel.",
+   "pts": [
+    { "row": 15 },
+    { "row": 16 },
+    { "row": 23 }
+   ],
+   "table": {
+    "cap": "Ischaemic and haemorrhagic stroke",
+    "head": ["Type", "What happens"],
+    "rows": [
+     ["Ischaemic", "A blood clot blocks blood flow to the brain. This is the most common type."],
+     ["Haemorrhagic", "A blood vessel bursts."]
+    ],
+    "claims": [15, 16],
+    "rule": "A clot that blocks blood flow causes an ischaemic stroke. A burst blood vessel causes a haemorrhagic stroke."
+   }
+  },
+  {
+   "h": "Who is at higher risk",
+   "section": "Pathophysiology",
+   "bridge": "Stroke can happen at any age, and some conditions increase risk.",
+   "pts": [
+    { "row": 10, "short": "CVD, esp. hypertension/AF, is a leading ischaemic stroke cause. Cardiologists help other specialists on acute admission and traditionally focus on prevention." },
+    { "row": 12 },
+    { "row": 13 },
+    { "row": 7 },
+    { "row": 8 },
+    { "row": 9 }
+   ],
+   "more": [ { "row": 11 } ]
+  },
+  {
+   "h": "How the stroke type is assessed",
+   "section": "Investigations",
+   "bridge": "Tests after a suspected stroke can show what type of stroke it was.",
+   "pts": [
+    { "row": 14, "short": "Suspected stroke prompts tests e.g. blood tests, CT/MRI/ultrasound in and around the brain, and ECG to check the heart. Tests can show the stroke type." },
+    { "row": 24, "short": "A review of global stroke guidance found most recommendations from high-income countries. Most omitted comorbidity, resource implications or implementation." }
+   ],
+   "table": {
+    "cap": "Stroke care with different levels of resources",
+    "head": ["Service level", "Resources and care"],
+    "rows": [
+     ["Minimal", "Local clinic staffed mainly by non-physicians, with scarce laboratory and diagnostic studies. Emphasis on bedside clinical skills, teaching and prevention."],
+     ["Essential", "Access to CT, physicians and possible acute thrombolytic therapy, with potentially limited stroke expertise."],
+     ["Advanced", "Multidisciplinary stroke expertise, multimodal imaging and comprehensive treatments including endovascular thrombectomy."]
+    ],
+    "claims": [25]
+   }
+  },
+  {
+   "h": "How recovery and prevention fit together",
+   "section": "Management",
+   "bridge": "Some stroke medicines are given long term.",
+   "pts": [
+    { "row": 19 }
+   ],
+   "flow": {
+    "cap": "Reducing the chance of another stroke",
+    "claims": [20],
+    "steps": [
+     { "t": "After a stroke or a TIA (mini-stroke), the risk of another stroke is higher." },
+     { "t": "Quitting smoking, eating a balanced diet, exercising and cutting down on alcohol can lower the risk." },
+     { "t": "Remember medicines for underlying conditions, such as high blood pressure or diabetes. Talk to a GP about any medicine problems." }
+    ]
+   },
+   "table": {
+    "cap": "What a home recovery plan after discharge may include",
+    "head": ["Area", "Support"],
+    "rows": [
+     ["Movement and one-sided numbness", "Physiotherapy and exercises"],
+     ["Anxiety, depression and tiredness", "Cognitive behavioural therapy (CBT)"],
+     ["Memory, concentration, thinking and mood", "Cognitive rehabilitation"],
+     ["Speech, swallowing or vision", "Exercises"],
+     ["Bowel or bladder problems", "Advice, exercises and medicines"]
+    ],
+    "claims": [21]
+   }
+  }
+ ],
+ "remember": [
+  "FAST is face, arms, speech and time to call 999.",
+  "An ischaemic stroke involves a blood clot blocking blood flow to the brain. A haemorrhagic stroke happens when a blood vessel bursts.",
+  "After a stroke or TIA, changes such as stopping smoking, a balanced diet, exercise and less alcohol can help reduce the chance of another stroke."
+ ],
+ "remember_rows": [[3], [15, 16], [20]],
+ "predict": {
+  "q": "What does “time is brain” refer to in acute ischaemic stroke?",
+  "opts": ["Saving affected brain tissue that is still viable", "Reducing the chance of a later stroke during recovery"],
+  "a": 0,
+  "step": 1,
+  "why": "The penumbra is ischaemic brain tissue that is still viable in acute ischaemic stroke.",
+  "rows": [20, 23]
+ },
+ "explain": {
+  "q": "What do the letters in FAST prompt you to notice or do?",
+  "check": ["Face weakness or drooping and difficulty smiling", "Arm weakness or numbness that prevents lifting and keeping both arms raised", "Slurred or confused-sounding speech", "Time to call 999"],
+  "rows": [3]
+ },
+ "gaps": [
+  { "t": "Distinguishing stroke from TIA, seizure, migraine and other mimics, and emergency action after symptoms resolve" },
+  { "t": "Localising brain injury, the effect of lesion site, and scoring severity" },
+  { "t": "Interpreting imaging and assessment for deterioration, swallowing difficulties and acute complications" },
+  { "t": "Specific acute treatments, eligibility and treatment windows" },
+  { "t": "Individualised prevention regimens, rehabilitation pathways and long-term follow-up" }
+ ],
+ "moves": [
+  { "move": "illness script", "step": 1 },
+  { "move": "sequence", "step": 1 },
+  { "move": "tell apart", "step": 2 }
+ ]
+}
