@@ -1,0 +1,34 @@
+{
+ "id": "thyroid-storm-1",
+ "writer": "claude",
+ "title": "The sore throat that wasn't tonsillitis",
+ "missedInRealLife": false,
+ "source": {"cite": "Kunz MJ, Martini WA, Filler L. The Rare Sore Throat: A Case of Thyroid Storm and Agranulocytosis. Clinical Practice and Cases in Emergency Medicine. 2024. doi:10.5811/cpcem.6609.", "licence": "CC BY 4.0", "via": "GTAgentClinic (CC BY 4.0)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10966501/"},
+ "patient": {"name": "Jordan Reid", "initials": "JR", "age": 26, "sex": "M", "intro": "Known overactive thyroid. Sore throat, fever and diarrhoea.", "rows": [2], "clock": "14:10"},
+ "obs": {"hr": "167", "bp": "146/70", "rr": "20", "spo2": "99%", "temp": "38.6", "high": ["hr", "temp"], "text": "Heart rate 167, blood pressure 146/70, breathing rate 20, oxygen saturation 99% on room air, temperature 38.6.", "rows": [7]},
+ "ask": [
+  {"id": "what", "group": "complaint", "label": "What's brought you in?", "say": "My throat's been getting worse for nine days. Now I've got a fever and diarrhoea.", "note": "Worsening sore throat for nine days, fever, diarrhoea.", "key": true, "rows": [2, 3]},
+  {"id": "meds", "group": "meds", "label": "Are you taking your thyroid tablets?", "say": "I'm meant to take methimazole, but my throat's been too sore to take them.", "note": "Prescribed methimazole; stopped taking it because of the sore throat.", "key": true, "rows": [3]},
+  {"id": "bowels", "group": "complaint", "label": "Tell me about the diarrhoea", "say": "Watery, several times a day, ever since the sore throat started.", "note": "Watery stools several times a day since the sore throat began.", "key": false, "rows": [4]},
+  {"id": "before", "group": "history", "label": "Has this happened before?", "say": "Three times in the last year. I went to other hospitals. The last time was 2 or 3 months ago.", "note": "Three similar episodes in the past year, the last 2–3 months ago.", "key": true, "rows": [5]}
+ ],
+ "exam": [
+  {"id": "look", "region": "general", "label": "General look", "res": "Uncomfortable, visibly sweaty and lethargic, but oriented to person, place and time.", "key": true, "rows": [6]},
+  {"id": "throat", "region": "head", "label": "Throat", "res": "Redness at the back of the oropharynx and swollen tonsils, no exudate.", "key": false, "rows": [8]},
+  {"id": "neck", "region": "neck", "label": "Thyroid", "res": "No goitre or thyroid masses palpable.", "key": false, "rows": [9]}
+ ],
+ "tests": [
+  {"id": "bwps", "group": "bedside", "label": "Burch-Wartofsky score", "wait": 2, "res": "60: temperature 15, agitation 10, diarrhoea 10, heart rate 25.", "flag": "High", "key": true, "rows": [10]},
+  {"id": "fbc", "group": "bloods", "label": "Full blood count", "wait": 20, "res": "White cell count 0.5 × 10^9/L (range 4.5–11.0). The lab phoned it through as critical.", "flag": "Low", "key": true, "rows": [11]},
+  {"id": "tft", "group": "bloods", "label": "Thyroid function", "wait": 40, "res": "TSH less than 0.015 IU/mL, T4 greater than 6.99 ng/dL, T3 greater than 22.80 ng/dL.", "flag": "Abnormal", "key": true, "rows": [15]},
+  {"id": "ue", "group": "bloods", "label": "Sodium and potassium", "wait": 20, "res": "Sodium 130, potassium 3.3. Both low.", "flag": "Low", "key": false, "rows": [16]},
+  {"id": "lact", "group": "bloods", "label": "Lactate and clotting", "wait": 20, "res": "Lactate 5 mmol/L. INR 2.5.", "flag": "High", "key": false, "rows": [15]}
+ ],
+ "calls": [
+  {"id": "endo", "label": "Endocrinology", "say": "We'll come and see him. What's his white cell count?"}
+ ],
+ "dx": {"options": ["Thyroid storm with drug-induced agranulocytosis", "Bacterial tonsillitis", "Thyroid storm alone", "Glandular fever", "Peritonsillar abscess (quinsy)"], "right": 0, "text": "His Burch-Wartofsky score of 60 supported thyroid storm, and a white cell count of 0.5 raised concern for drug-induced agranulocytosis.", "rows": [10, 11, 12]},
+ "dispo": {"options": [{"id": "stop", "label": "Stop methimazole, isolate, antibiotics"}, {"id": "iodine", "label": "Lugol's iodine now, then more methimazole"}], "right": "stop", "text": "The first step in treating drug-induced agranulocytosis is to stop the offending drug, and without a thionamide on board, Lugol's iodine is contraindicated in the emergency department, as it can increase thyroid hormone release. The team cancelled the methimazole, isolated him and gave broad-spectrum antibiotics.", "rows": [22, 23, 13, 14]},
+ "real": {"text": "IV fluids and IV propranolol brought his heart rate down from 167 to 110. A bone marrow biopsy suggested methimazole-induced marrow suppression. Fourteen days after he first came in, he had a total thyroidectomy and went home the next day.", "rows": [17, 18, 19]},
+ "learn": [{"topic": "Thyroid storm"}, {"topic": "Agranulocytosis"}]
+}
