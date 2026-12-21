@@ -1,0 +1,30 @@
+{
+ "id": "tca-overdose-1",
+ "writer": "claude",
+ "title": "Seizing after an overdose",
+ "missedInRealLife": false,
+ "source": {"cite": "Giwa A, Oey E. The return of an old nemesis: Survival after severe tricyclic antidepressant toxicity, a case report. Toxicology Reports. 2018. doi:10.1016/j.toxrep.2018.03.009.", "licence": "CC BY 4.0", "via": "GTAgentClinic (CC BY 4.0)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5977411/"},
+ "patient": {"name": "Chloe Barnes", "initials": "CB", "age": 34, "sex": "F", "intro": "Brought in by ambulance, seizing, after an apparent intentional overdose.", "rows": [2, 4], "clock": "05:27"},
+ "obs": {"hr": "140", "bp": "139/77", "rr": "25", "spo2": "99%", "temp": "38.8", "gcs": "8", "high": ["hr", "rr", "temp", "gcs"], "text": "Heart rate 140, blood pressure 139/77, breathing rate 25, oxygen saturation 99% on a non-rebreather mask, temperature 38.8. GCS 8.", "rows": [5, 6]},
+ "ask": [
+  {"id": "what", "group": "complaint", "label": "Crew: what has she taken?", "say": "An unknown amount of alprazolam, eszopiclone and tramadol. It looks intentional.", "note": "Unknown amount of alprazolam, eszopiclone and tramadol, apparently intentional.", "key": true, "rows": [2]},
+  {"id": "mood", "group": "history", "label": "Husband: how has she been?", "say": "She's been talking about suicide, and she's tried before.", "note": "Suicidal thoughts; previous suicide attempt.", "key": false, "rows": [3]},
+  {"id": "pmh", "group": "history", "label": "Any health problems?", "say": "Depression, anxiety, high blood pressure and rheumatoid arthritis.", "note": "Depression, anxiety, hypertension, rheumatoid arthritis.", "key": false, "rows": [2]},
+  {"id": "other", "group": "meds", "label": "Partner: anything else she could have taken?", "say": "No... wait. There was an unopened bottle of nortriptyline in the cabinet. It's been there for weeks.", "note": "Partner first denied other medicines, then recalled an \"unopened\" bottle of nortriptyline in a cabinet for several weeks.", "key": true, "rows": [8]}
+ ],
+ "exam": [
+  {"id": "look", "region": "general", "label": "Conscious level", "res": "GCS 8. She arrived having a generalised tonic-clonic seizure.", "key": true, "rows": [4, 5]}
+ ],
+ "tests": [
+  {"id": "ecg", "group": "bedside", "label": "12-lead ECG", "wait": 5, "res": "Wide complex tachycardia, concerning for polymorphic VT. Ventricular rate 165, QRS longer than 150 ms.", "flag": "Abnormal", "key": true, "rows": [7]},
+  {"id": "vbg", "group": "bloods", "label": "Venous blood gas", "wait": 10, "res": "pH 6.94, pCO2 74 mmHg, HCO3 16, potassium 3.8 mEq/L, lactate above 15 mmol/L.", "flag": "Abnormal", "key": true, "rows": [9]},
+  {"id": "ecg2", "group": "bedside", "label": "Repeat ECG after sodium bicarbonate", "wait": 15, "res": "QRS narrower but still prolonged at 156 ms. Regular tachycardia, rate 153. QTc prolonged at 619 ms.", "flag": "Abnormal", "key": false, "rows": [10, 11]}
+ ],
+ "calls": [
+  {"id": "tox", "label": "Poisons advice line", "say": "Tell me what she's taken and what the ECG shows."}
+ ],
+ "dx": {"options": ["Tricyclic antidepressant overdose", "Benzodiazepine overdose", "Serotonin syndrome", "Status epilepticus from epilepsy", "Hyperkalaemia"], "right": 0, "text": "Her partner recalled a bottle of nortriptyline. QRS prolongation has played a vital role in judging and predicting how severe TCA poisoning is.", "rows": [8, 16]},
+ "dispo": {"options": [{"id": "bicarb", "label": "Sodium bicarbonate now"}, {"id": "amio", "label": "Amiodarone first for the VT"}], "right": "bicarb", "text": "Hypertonic sodium bicarbonate is the mainstay of treatment, as it narrows the QRS complex, improves blood pressure and acidaemia and helps control ventricular arrhythmias. Other antiarrhythmic medicines should be considered only if sodium bicarbonate fails.", "rows": [17, 18]},
+ "real": {"text": "She had 5 pulseless VT arrests in 2 hours, each preceded by a widening rhythm and each followed by more sodium bicarbonate, adrenaline and defibrillation. She then stabilised, and after 5 more days she made a complete recovery with normal neurological function.", "rows": [12, 13, 14, 15]},
+ "learn": [{"topic": "Tricyclic antidepressant overdose"}]
+}

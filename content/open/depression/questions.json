@@ -1,0 +1,93 @@
+{
+ "topic": "Depression",
+ "writer": "claude",
+ "written": "2026-12-19",
+ "questions": [
+  {
+   "id": "dep-sba-grief",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Not depression: grief and bipolar",
+   "stem": "A 74-year-old woman sees her GP three weeks after her husband died. She feels sad, cries often and misses him, but she still sees friends, looks after her garden and says each week feels a little easier.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Grief",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Depression",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      9
+     ],
+     "why": "Depression is low mood lasting weeks or months that affects daily life; her symptoms are improving with time after a loss."
+    },
+    {
+     "t": "Bipolar disorder",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Bipolar disorder includes episodes of excessively high mood (mania), which she does not describe."
+    },
+    {
+     "t": "Postnatal depression",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Postnatal depression occurs after having a baby."
+    }
+   ],
+   "idea": "Grief is a natural response to loss and may include symptoms of depression that usually improve with time."
+  },
+  {
+   "id": "dep-sba-bipolar",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Not depression: grief and bipolar",
+   "stem": "A 29-year-old man has had two past episodes of low mood lasting several weeks. His partner now reports a week of excessively high mood, during which he spent his savings and gambled heavily.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Bipolar disorder",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Depression",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      8
+     ],
+     "why": "Depression explains his low episodes, but episodes of excessively high mood with harmful behaviour point to bipolar disorder."
+    },
+    {
+     "t": "Grief",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Grief is a natural response to loss; he describes no loss and has high mood."
+    },
+    {
+     "t": "Postnatal depression",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Postnatal depression occurs after having a baby, and is low mood rather than mania."
+    }
+   ],
+   "idea": "Bipolar disorder involves episodes of depression and episodes of excessively high mood (mania) that can involve harmful behaviour such as gambling or spending sprees."
+  }
+ ]
+}
