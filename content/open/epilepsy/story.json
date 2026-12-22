@@ -1,0 +1,77 @@
+{
+  "topic": "Epilepsy",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what epilepsy is, what seizures look like, seizure types, why not every seizure is epilepsy, tests, anti-seizure medicines, pregnancy and valproate, status epilepticus, care plans and driving.",
+  "not_covered": "The gaps list when to call 999 for a seizure, stopping medicine after a seizure-free period and the size of valproate's risks in pregnancy (held by the figures check).",
+  "idea": "Epilepsy is a brain condition that causes seizures; there is currently no cure, though treatment often helps manage it, and anti-seizure medicines are the main epilepsy treatment to prevent seizures.",
+  "idea_rows": [2, 13],
+  "steps": [
+    {
+      "h": "A brain condition with seizures",
+      "section": "Pathophysiology",
+      "pts": [{ "row": 30 }, { "row": 2 }]
+    },
+    {
+      "h": "What a seizure looks like",
+      "bridge": "A seizure typically stops by itself after seconds or minutes, and the person may or may not be aware of it and remember it afterwards.",
+      "section": "Presentation",
+      "pts": [
+        { "row": 4 },
+        { "row": 3, "short": "A seizure may involve stiffness or floppiness, falling, jerking or twitching, wetting, staring or not responding, odd sensations or sudden fear, and fidgeting or walking without awareness." },
+        { "row": 12, "short": "Seizure types: tonic-clonic, tonic, atonic, absence (brief loss of awareness), focal (unusual feelings, sensations or movements) and myoclonic (brief jerks)." }
+      ]
+    },
+    {
+      "h": "Not every seizure is epilepsy",
+      "bridge": "A seizure can have causes other than epilepsy.",
+      "section": "Investigations",
+      "pts": [{ "row": 11 }, { "row": 5 }, { "row": 9 }, { "row": 10 }]
+    },
+    {
+      "h": "Anti-seizure medicines",
+      "bridge": "Anti-seizure medicines are the main epilepsy treatment to prevent seizures.",
+      "section": "Management",
+      "pts": [
+        { "row": 13, "short": "Anti-seizure medicines are the main epilepsy treatment; the choice depends on seizure type, age, sex and other conditions, and a person may need to try several." },
+        { "row": 16, "short": "For most people, epilepsy medicines prevent seizures effectively; brain surgery, vagus nerve stimulation or a specialist ketogenic diet are rarely needed." },
+        { "row": 21 },
+        { "row": 22 }
+      ]
+    },
+    {
+      "h": "Pregnancy and valproate",
+      "bridge": "Some anti-seizure medicines can harm the baby if taken in pregnancy or by either partner around conception.",
+      "section": "Management",
+      "pts": [
+        { "row": 15, "short": "Some anti-seizure medicines can harm the baby if taken in pregnancy or by either partner around conception; contraception or a change of medicine may be needed." },
+        { "row": 19, "short": "A person on epilepsy medicine who is planning pregnancy or is pregnant should keep taking it and contact their specialist team straight away for a review." },
+        { "row": 24, "short": "Women or girls able to have children must not be prescribed valproate unless the Pregnancy Prevention Programme conditions are followed." },
+        { "row": 26, "short": "A person taking valproate should consult their specialist before stopping it, and contact their doctor at once if planning a family, possibly pregnant or known to be pregnant." }
+      ]
+    },
+    {
+      "h": "Emergencies and driving",
+      "bridge": "A prolonged seizure or several seizures without recovery between them are called status epilepticus, which requires urgent treatment to prevent brain damage.",
+      "pts": [
+        { "row": 18 },
+        { "row": 7, "short": "A person with epilepsy having a seizure does not always need hospital care; their care plan can describe emergency medicine and when to call 999." },
+        { "row": 8 },
+        { "row": 17 }
+      ],
+      "read_more": [{ "t": "NHS: Epilepsy", "url": "https://www.nhs.uk/conditions/epilepsy/" }]
+    }
+  ],
+  "remember": [
+    "A seizure can have causes other than epilepsy. Epilepsy is usually diagnosed after more than one seizure or when tests show a risk of further seizures.",
+    "A person taking epilepsy medicine who is planning pregnancy or finds out they are pregnant should continue taking their medicine and contact their specialist team straight away for a treatment review.",
+    "Anyone who has had any seizure must stop driving and tell the DVLA."
+  ],
+  "moves": [{ "move": "cause first", "step": 1 }],
+  "gaps": [
+    { "t": "When to call 999 for a seizure" },
+    { "t": "Stopping medicine after a seizure-free period" },
+    { "t": "How big valproate's risks in pregnancy are" }
+  ]
+}
