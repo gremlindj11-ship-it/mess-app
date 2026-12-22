@@ -1,0 +1,52 @@
+{
+ "topic": "Febrile seizure",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "fs-sba-cooling",
+   "kind": "safety",
+   "story_step": "What to do",
+   "stem": "An 18-month-old boy with a cold and a high temperature suddenly goes stiff and starts jerking all four limbs at home. His father has called for help and asks what he should do while waiting.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    { "t": "Keep him safe without moving or restraining him", "role": "key", "rows": [7] },
+    { "t": "Undress him and sponge him with cold water", "role": "do not", "rows": [7], "why": "Carers should not try to cool the child by undressing or sponging with cold water." },
+    { "t": "Hold his arms and legs still", "role": "do not", "rows": [7], "why": "Carers should not move or restrain the child." },
+    { "t": "Put something in his mouth to protect his tongue", "role": "do not", "rows": [7], "why": "Nothing should be put in the child's mouth." },
+    { "t": "Drive him straight to A&E", "role": "do not", "rows": [6], "why": "A child still seizing needs a 999 call; do not drive to A&E yourself." }
+   ],
+   "idea": "While waiting for help during a febrile seizure, keep the child safe and do not move or restrain them, put anything in their mouth, or try to cool them."
+  },
+  {
+   "id": "fs-sba-epilepsy",
+   "kind": "why",
+   "story_step": "Afterwards",
+   "stem": "A 2-year-old girl had her first febrile seizure during a chest infection. She has recovered fully. Her mother asks whether this means her daughter has epilepsy.",
+   "task": "What is the most accurate explanation?",
+   "options": [
+    { "t": "Febrile seizures differ from epilepsy, and later epilepsy is rare", "role": "key", "rows": [13] },
+    { "t": "Febrile seizures are an early form of epilepsy", "role": "do not", "rows": [13], "why": "Febrile seizures differ from epilepsy." },
+    { "t": "Febrile seizures can be prevented by treating every fever", "role": "do not", "rows": [12], "why": "Febrile seizures cannot be prevented." },
+    { "t": "She will need a medicine to stop further seizures", "role": "elsewhere", "rows": [11, 8], "why": "Most febrile seizures need no treatment; a medicine is prescribed only very rarely, for repeated seizures." },
+    { "t": "A CT scan is needed to rule out a brain cause", "role": "elsewhere", "rows": [16, 9], "why": "In one study a positive CT was rare in children with a normal examination; tests are guided by the cause of the fever." }
+   ],
+   "idea": "Febrile seizures differ from epilepsy; the chance of later epilepsy is slightly higher but remains rare."
+  },
+  {
+   "id": "fs-sba-first",
+   "kind": "next step",
+   "story_step": "In hospital",
+   "stem": "A 14-month-old girl had a seizure lasting about a minute at home while she had a fever. She is now awake, a little sleepy and irritable. Her parents have brought her to the emergency department. This is her first seizure.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    { "t": "Hospital assessment, with a possible brief stay", "role": "key", "rows": [8] },
+    { "t": "Send home without any assessment", "role": "do not", "rows": [8, 2], "why": "After a first febrile seizure the child needs hospital assessment, and a child who has a seizure should still get medical help." },
+    { "t": "Start a regular anti-seizure medicine", "role": "do not", "rows": [8, 11], "why": "Most febrile seizures need no treatment; a seizure medicine is prescribed only very rarely, for repeated seizures." },
+    { "t": "Undress her and sponge her with cold water", "role": "do not", "rows": [7], "why": "Cooling by undressing or sponging is advised against." },
+    { "t": "An urgent CT scan of her head", "role": "elsewhere", "rows": [16, 8], "why": "In one study a positive CT was rare in children with febrile seizures and a normal examination; she needs hospital assessment." }
+   ],
+   "idea": "Most febrile seizures do not need treatment, but after a first febrile seizure the child needs hospital assessment and may need a brief stay."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "topic": "Multiple sclerosis",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "ms-sba-relapses",
+   "kind": "next step",
+   "story_step": "Medicines",
+   "stem": "A 32-year-old woman with relapsing remitting multiple sclerosis has had three relapses in the past year, each with blurred vision or numbness that slowly improved. Between relapses she works full time. Her neurologist wants to reduce how many relapses she has and how serious they are.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    { "t": "A disease-modifying therapy", "role": "key", "rows": [14] },
+    { "t": "A muscle relaxant", "role": "elsewhere", "rows": [15, 14], "why": "Muscle relaxants treat spasms, cramps or stiffness, not the number of relapses." },
+    { "t": "A medicine to help improve walking", "role": "elsewhere", "rows": [15, 14], "why": "This eases a symptom; disease-modifying therapies reduce relapses." },
+    { "t": "Cognitive behavioural therapy", "role": "elsewhere", "rows": [17, 14], "why": "CBT helps anxiety, depression and fatigue, not relapse frequency." },
+    { "t": "A biological medicine as first choice", "role": "elsewhere", "rows": [14], "why": "Biological medicines are used if disease-modifying therapies have not worked." }
+   ],
+   "idea": "Disease-modifying therapies reduce how many relapses there are and how serious they are; biological medicines do the same if they have not worked."
+  },
+  {
+   "id": "ms-sba-type",
+   "kind": "tell apart",
+   "story_step": "Symptoms that come and go",
+   "stem": "A 58-year-old man has had slowly worsening stiffness and difficulty walking over four years. He has never had a relapse, and his symptoms have never improved for a time.",
+   "task": "What is the most likely type of multiple sclerosis?",
+   "options": [
+    { "t": "Primary progressive MS", "role": "key", "rows": [12] },
+    { "t": "Relapsing remitting MS", "role": "elsewhere", "rows": [6, 12], "why": "Relapsing remitting MS has flare-ups and remissions; he has had none." },
+    { "t": "Secondary progressive MS", "role": "elsewhere", "rows": [12], "why": "Secondary progressive MS often follows relapsing remitting MS, and he has never had relapses." },
+    { "t": "MS in a remission phase", "role": "elsewhere", "rows": [6, 12], "why": "His symptoms have never improved for a time, so there has been no remission." },
+    { "t": "MS in a relapse", "role": "elsewhere", "rows": [6, 12], "why": "A relapse is a flare-up; his course is a slow worsening with no remissions." }
+   ],
+   "idea": "Primary progressive MS, which is less common, worsens slowly with no remissions; secondary progressive MS often follows relapsing remitting MS."
+  },
+  {
+   "id": "ms-sba-diagnosis",
+   "kind": "why",
+   "story_step": "Diagnosis",
+   "stem": "A 29-year-old woman has had numbness in her legs and blurred vision in one eye. Her GP thinks she could have multiple sclerosis and refers her to a neurologist. She asks why she cannot just have one test to find out.",
+   "task": "What is the best explanation?",
+   "options": [
+    { "t": "There is no single test for MS", "role": "key", "rows": [9, 10] },
+    { "t": "An MRI scan alone confirms MS", "role": "do not", "rows": [9, 10], "why": "MRI is one of several tests; there is no single test for MS." },
+    { "t": "A lumbar puncture alone confirms MS", "role": "do not", "rows": [9, 10], "why": "A lumbar puncture may be one of the tests, but there is no single test." },
+    { "t": "Her symptoms alone confirm MS", "role": "do not", "rows": [7], "why": "These symptoms have many other causes, so they do not definitely mean MS." },
+    { "t": "MS can only be diagnosed after remission", "role": "do not", "rows": [9, 6], "why": "MS is assessed by a neurologist with several tests, whatever the phase." }
+   ],
+   "idea": "There is no single test for MS; a neurologist uses the history and tests such as examination, blood tests, MRI, lumbar puncture and evoked-response tests."
+  },
+  {
+   "id": "ms-sba-fatigue",
+   "kind": "next step",
+   "story_step": "Support and the future",
+   "stem": "A 41-year-old man with multiple sclerosis says his biggest problem is extreme tiredness that stops him getting through the working day, along with low mood. He has had no recent relapse.",
+   "task": "Which support is most appropriate for these symptoms?",
+   "options": [
+    { "t": "Fatigue advice and CBT", "role": "key", "rows": [17] },
+    { "t": "A course of steroids", "role": "elsewhere", "rows": [14, 17], "why": "Steroids reduce swelling in a relapse; he has had no recent relapse." },
+    { "t": "A muscle relaxant", "role": "elsewhere", "rows": [15, 17], "why": "Muscle relaxants treat spasms and stiffness, not fatigue and low mood." },
+    { "t": "Home adaptations", "role": "elsewhere", "rows": [17], "why": "Home adaptations help movement problems; his problems are fatigue and mood." },
+    { "t": "Mobility equipment", "role": "elsewhere", "rows": [17], "why": "Mobility equipment helps movement problems; his problems are fatigue and mood." }
+   ],
+   "idea": "Support for MS symptoms includes advice on managing fatigue and CBT for anxiety, depression and fatigue."
+  }
+ ]
+}
