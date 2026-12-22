@@ -1,0 +1,111 @@
+{
+ "topic": "Chlamydia",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "chl-no-symptoms",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A silent STI",
+   "stem": "A 22-year-old man had sex without a condom with a new partner last month. He feels completely well and asks if he needs a chlamydia test.",
+   "task": "Which answer is most accurate?",
+   "options": [
+    {
+     "t": "Yes: most people with chlamydia have no symptoms",
+     "role": "key",
+     "rows": [
+      5,
+      10
+     ]
+    },
+    {
+     "t": "No: chlamydia causes obvious discharge",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Most people with chlamydia have no symptoms, so feeling well does not rule it out."
+    },
+    {
+     "t": "No: only people with symptoms can be tested",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "People without symptoms can still be tested, including with a home self-test kit."
+    }
+   ],
+   "idea": "Most people with chlamydia have no symptoms, and people without symptoms can still be tested."
+  },
+  {
+   "id": "chl-partners",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Test, treat, test again",
+   "stem": "A woman has just tested positive for chlamydia and started antibiotics. She has a regular partner.",
+   "task": "What is the best advice about sex?",
+   "options": [
+    {
+     "t": "No sex until both are treated and clear",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Sex is fine after her first tablet",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "She should avoid sex until she and any partner have finished treatment and tests show the infection has gone."
+    },
+    {
+     "t": "Her partner needs no test if well",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Current and recent sexual partners need testing."
+    }
+   ],
+   "idea": "People with chlamydia should avoid sex until they and any partner have finished treatment and tests show the infection has gone."
+  },
+  {
+   "id": "chl-untreated",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "If it is not treated",
+   "stem": "A student asks why it matters to treat chlamydia in someone with a womb, even when there are no symptoms.",
+   "task": "Which answer is most accurate?",
+   "options": [
+    {
+     "t": "It can lead to pelvic inflammatory disease and infertility",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "It clears up on its own within weeks",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      15
+     ],
+     "why": "Untreated chlamydia can cause serious health problems, including pelvic inflammatory disease."
+    },
+    {
+     "t": "It mainly causes long-term high blood pressure",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Untreated chlamydia can lead to pelvic inflammatory disease, which can cause infertility or ectopic pregnancy."
+    }
+   ],
+   "idea": "Untreated chlamydia can lead to pelvic inflammatory disease, which can cause infertility or ectopic pregnancy."
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "id": "dissection-legs-1",
+ "writer": "claude",
+ "title": "Legs that stopped working",
+ "missedInRealLife": true,
+ "source": {
+  "cite": "Nagarajan S, Ganessane E, Kowsthubha BG et al. A Diagnostic Pitfall in the Emergency Department: Aortic Dissection Masquerading as Acute Paraplegia: A Case Report. Clin Pract Cases Emerg Med. 2026. doi:10.5811/cpcem.61883.",
+  "licence": "CC BY 4.0",
+  "via": "GTAgentClinic (CC BY 4.0)",
+  "url": "https://doi.org/10.5811/cpcem.61883"
+ },
+ "patient": {
+  "name": "Dan Pereira",
+  "initials": "DP",
+  "age": 52,
+  "sex": "M",
+  "intro": "Transferred in with both legs paralysed and no diagnosis yet.",
+  "rows": [
+   4,
+   6
+  ],
+  "clock": "01:40"
+ },
+ "obs": {
+  "hr": "76",
+  "bp": "170/110",
+  "rr": "20",
+  "spo2": "98%",
+  "temp": "37",
+  "high": [
+   "bp"
+  ],
+  "text": "Heart rate 76, blood pressure 170/110 (right arm), breathing rate 20, oxygen saturation 98% on air, temperature 37.",
+  "rows": [
+   8
+  ]
+ },
+ "ask": [
+  {
+   "id": "legs",
+   "group": "complaint",
+   "label": "What happened to your legs?",
+   "say": "Both legs tingled and went numb, then very quickly I couldn't move them at all. And I wet myself.",
+   "note": "Tingling and numbness in both legs, quickly progressing to complete paralysis, with urinary incontinence.",
+   "key": true,
+   "rows": [
+    4
+   ]
+  },
+  {
+   "id": "before",
+   "group": "complaint",
+   "label": "Anything before your legs went?",
+   "say": "This morning I had pain in the middle of my chest for a few minutes, with sweating and my heart racing. It went away by itself. I wasn't breathless and I didn't faint.",
+   "note": "Central chest pain this morning, not spreading, with sweating and palpitations; lasted minutes, settled by itself. No breathlessness or syncope.",
+   "key": true,
+   "rows": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "since",
+   "group": "complaint",
+   "label": "How long has this been going on?",
+   "say": "About 17 hours now.",
+   "note": "About 17 hours since onset; deficit persisting, no diagnosis yet.",
+   "key": false,
+   "rows": [
+    6
+   ]
+  },
+  {
+   "id": "scans",
+   "group": "history",
+   "label": "Any scans so far?",
+   "say": "They scanned my lower back at the first hospital and found nothing acute.",
+   "note": "CT lumbar spine at the first hospital: no acute abnormality.",
+   "key": false,
+   "rows": [
+    5
+   ]
+  },
+  {
+   "id": "pmh",
+   "group": "history",
+   "label": "Any health problems?",
+   "say": "I was born blind. No high blood pressure that I know of, no diabetes, no connective tissue problems.",
+   "note": "Congenital blindness. No known hypertension, diabetes or connective tissue disease.",
+   "key": false,
+   "rows": [
+    7
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "look",
+   "region": "general",
+   "label": "General look",
+   "res": "Alert and oriented.",
+   "key": false,
+   "rows": [
+    9
+   ]
+  },
+  {
+   "id": "power",
+   "region": "legs",
+   "label": "Leg power and reflexes",
+   "res": "Both legs 0/5, deep tendon reflexes absent, plantars mute.",
+   "key": true,
+   "rows": [
+    11
+   ]
+  },
+  {
+   "id": "sense",
+   "region": "neuro",
+   "label": "Sensation",
+   "res": "Pain and temperature lost below the first lumbar dermatome; vibration and position sense kept. Fits anterior spinal artery syndrome.",
+   "key": true,
+   "rows": [
+    12
+   ]
+  },
+  {
+   "id": "pulses",
+   "region": "arms",
+   "label": "Pulses in all four limbs",
+   "res": "Palpable and equal in all four limbs.",
+   "key": false,
+   "rows": [
+    13
+   ]
+  },
+  {
+   "id": "heart",
+   "region": "heart",
+   "label": "Heart, chest and belly",
+   "res": "Heart sounds normal, no murmurs. Chest and abdomen normal.",
+   "key": false,
+   "rows": [
+    10
+   ]
+  }
+ ],
+ "tests": [
+  {
+   "id": "bp4",
+   "group": "bedside",
+   "label": "Blood pressure in all four limbs",
+   "wait": 5,
+   "res": "170/110 right arm, 182/100 left arm, 180/100 both legs.",
+   "low": true,
+   "key": false,
+   "rows": [
+    16
+   ]
+  },
+  {
+   "id": "abg",
+   "group": "bedside",
+   "label": "Arterial blood gas",
+   "wait": 10,
+   "res": "High anion gap metabolic acidosis with a raised lactate.",
+   "flag": "Abnormal",
+   "key": true,
+   "rows": [
+    14
+   ]
+  },
+  {
+   "id": "cxr",
+   "group": "imaging",
+   "label": "Chest X-ray",
+   "wait": 30,
+   "res": "Widened mediastinum.",
+   "flag": "Abnormal",
+   "key": true,
+   "rows": [
+    15
+   ]
+  },
+  {
+   "id": "ct",
+   "group": "imaging",
+   "label": "Contrast CT chest and abdomen",
+   "wait": 60,
+   "res": "Stanford type A aortic dissection involving the ascending aorta and arch, extending into the descending thoracic aorta.",
+   "key": true,
+   "rows": [
+    18
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "id": "senior",
+   "label": "Emergency medicine consultant",
+   "say": "What's your working diagnosis, and what would change your mind?"
+  }
+ ],
+ "dx": {
+  "options": [
+   "Spinal cord compression",
+   "Aortic dissection",
+   "Guillain-Barré syndrome",
+   "Transverse myelitis",
+   "Spinal cord stroke from a spinal cause"
+  ],
+  "right": 1,
+  "text": "The CT showed a Stanford type A aortic dissection. Aortic dissection may present atypically with neurological deficits, including spinal cord ischaemia causing paraplegia.",
+  "rows": [
+   18,
+   20
+  ]
+ },
+ "dispo": {
+  "options": [
+   {
+    "id": "ct",
+    "label": "Contrast CT chest and abdomen now"
+   },
+   {
+    "id": "neuro",
+    "label": "Spine scan, then the neurology team"
+   }
+  ],
+  "right": "ct",
+  "text": "Emergency physicians should be cautious about blaming acute paraplegia solely on primary spinal cord disease and should consider vascular causes such as aortic dissection, keeping a high index of suspicion particularly with signs of end-organ hypoperfusion. His raised lactate raised concern about systemic hypoperfusion, and the contrast CT of the chest and abdomen showed the dissection.",
+  "rows": [
+   22,
+   23,
+   14,
+   18
+  ]
+ },
+ "real": {
+  "text": "The first hospital scanned his lumbar spine and found nothing acute. At the tertiary centre his signs fitted anterior spinal artery syndrome. About six hours after he arrived, a raised lactate raised concern about systemic hypoperfusion, a chest X-ray showed a widened mediastinum, and a CT about eight hours after arrival showed a type A aortic dissection.",
+  "rows": [
+   5,
+   12,
+   14,
+   15,
+   17,
+   18
+  ]
+ },
+ "learn": [
+  {
+   "topic": "Aortic dissection"
+  }
+ ]
+}
