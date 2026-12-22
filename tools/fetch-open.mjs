@@ -48,10 +48,12 @@ export function sentences(t) {
   if (cur) out.push(cur);
   return out.map(s => s.trim()).filter(Boolean);
 }
-// Blocks of text become numbered sentences; a sentence naming restricted guidance becomes a marker.
+// Blocks of text become numbered sentences; a sentence naming restricted guidance becomes a marker, and so does everything under a
+// heading that names it (22 Dec 2026: a review's "British thoracic society (BTS) guidelines" section had only its first line set aside).
+export const UNDER = '[heading set aside: names guidance a model may not read]';
 export function number(blocks) {
   let aside = 0, kept = 0;
-  const out = blocks.filter(b => b.text).map((b, i) => ({ at: 'b' + (i + 1), path: b.path || '', kind: b.kind || 'p', s: (b.kind === 'aside' ? [SET_ASIDE_ART] : b.kind === 'caption' || b.kind === 'note' ? b.text.replace(/([.!?])\s+[a-z]\s+(?=[A-Z])/g, '$1\n').split('\n').flatMap(sentences) : sentences(b.text)).map(s => { if (s === SET_ASIDE_ART) { aside++; return s; } if (s.includes(FLAG)) { aside++; return SET_ASIDE_UNSOURCED; } if (RESTRICTED.test(s)) { aside++; return SET_ASIDE; } kept++; return s; }) }));
+  const out = blocks.filter(b => b.text).map((b, i) => ({ at: 'b' + (i + 1), path: RESTRICTED.test(b.path || '') ? UNDER : b.path || '', kind: b.kind || 'p', s: (b.kind === 'aside' ? [SET_ASIDE_ART] : b.kind === 'caption' || b.kind === 'note' ? b.text.replace(/([.!?])\s+[a-z]\s+(?=[A-Z])/g, '$1\n').split('\n').flatMap(sentences) : sentences(b.text)).map(s => { if (s === SET_ASIDE_ART) { aside++; return s; } if (s.includes(FLAG)) { aside++; return SET_ASIDE_UNSOURCED; } if (RESTRICTED.test(s) || RESTRICTED.test(b.path || '')) { aside++; return SET_ASIDE; } kept++; return s; }) }));
   return { blocks: out, set_aside: aside, kept };
 }
 
@@ -163,6 +165,13 @@ async function get(url, accept) {
   if (/^\s*1\b/.test(r.headers.get('tdm-reservation') || '')) throw new Error(`not saved: ${new URL(url).hostname} reserves text and data mining rights (tdm-reservation: 1). Read its policy and update the rights register.`);
   return { s, text: await r.text() };
 }
+// The people who wrote the paper, "Surname AB". Cureus files list the journal's editors as their own <contrib-group>, sometimes
+// first, so a person counts only if not marked as another kind of contributor; a group that wrote it together is its <collab> name.
+export const jatsAuthors = (xml) => {
+  const front = (xml.match(/<article-meta\b[\s\S]*?<\/article-meta>/) || [xml])[0].replace(/<(sub-article|response)\b[\s\S]*?<\/\1>/g, '').replace(/(<collab\b[^>]*>[\s\S]*?)<contrib-group\b[\s\S]*?<\/contrib-group>([\s\S]*?<\/collab>)/g, '$1$2'), all = [...front.matchAll(/<contrib(?=[\s>])([^>]*)>([\s\S]*?)<\/contrib>/g)].filter(([, a]) => /contrib-type="author"/.test(a) || !/contrib-type=/.test(a)).map(([, , b]) => b);
+  const people = all.map(b => b.match(/<surname>([^<]+)<\/surname>(?:\s*<given-names[^>]*>([^<]+)<\/given-names>)?/)).filter(Boolean).map(a => a[1] + (a[2] ? ' ' + a[2].split(/\s+/).map(w => w[0]).join('') : ''));
+  return people.length ? people : all.map(b => (b.match(/<collab\b[^>]*>([\s\S]*?)<\/collab>/) || ['', ''])[1].replace(/<(contrib-group|author-comment)\b[\s\S]*$/, '').replace(/<[^>]+>/g, '').trim()).filter(Boolean).slice(0, 1);
+};
 export async function fetchOpen(target, { id, from } = {}) {
   const today = new Date().toISOString().slice(0, 10); let doc;
   if (/^https?:/.test(target)) allowFetch(target); // the register decides before anything else
@@ -171,7 +180,7 @@ export async function fetchOpen(target, { id, from } = {}) {
     const lic = jatsLicence(xml); if (!OPEN.has(lic.id)) throw new Error(`not saved: ${pmc} states its licence as "${lic.id || 'none found'}", which is not an open licence (${[...OPEN].join(', ')})`);
     const meta = (re) => plain((xml.match(re) || ['', ''])[1]), title = meta(/<article-title[^>]*>([\s\S]*?)<\/article-title>/), journal = meta(/<journal-title[^>]*>([\s\S]*?)<\/journal-title>/), doi = meta(/<article-id pub-id-type="doi">([^<]+)</), pub = xml.match(/<pub-date[^>]*>(?:(?!<\/pub-date>)[\s\S])*?<year>(\d{4})<\/year>/), year = pub ? pub[1] : '';
     const date = (xml.match(/<pub-date[^>]*pub-type="epub"[^>]*>([\s\S]*?)<\/pub-date>/) || xml.match(/<pub-date[^>]*>([\s\S]*?)<\/pub-date>/) || ['', ''])[1], ymd = ['year', 'month', 'day'].map(k => (date.match(new RegExp(`<${k}>(\\d+)</${k}>`)) || [])[1]).filter(Boolean).map((v, i) => i ? v.padStart(2, '0') : v).join('-');
-    const authors = [...((xml.match(/<contrib-group\b[\s\S]*?<\/contrib-group>/) || [''])[0]).matchAll(/<surname>([^<]+)<\/surname>(?:\s*<given-names[^>]*>([^<]+)<\/given-names>)?/g)].map(a => a[1] + (a[2] ? ' ' + a[2].split(/\s+/).map(w => w[0]).join('') : '')), who = authors.length > 3 ? authors.slice(0, 3).join(', ') + ' et al' : authors.join(', ');
+    const authors = jatsAuthors(xml), who = authors.length > 3 ? authors.slice(0, 3).join(', ') + ' et al' : authors.join(', ');
     doc = { id: id || pmc.toLowerCase(), register: s.id, kind: 'article', url: `https://europepmc.org/article/PMC/${pmc}`, fetched_from: api, doi, title, authors: who, journal, year, updated: ymd, licence: lic.id, licence_evidence: lic.evidence,
       credit: `${who}. ${title}. ${journal}. ${year}. https://doi.org/${doi}. Licensed under ${lic.id.replace(/^CC-BY-/, 'CC BY ').replace('CC0-1.0', 'CC0')}. Reworded by Mess.`, ...number(jatsBlocks(xml)) };
   } else if (/^https:\/\/mhraproducts4853\.blob\.core\.windows\.net\/docs\/[0-9a-f]{20,}$/.test(target)) {
