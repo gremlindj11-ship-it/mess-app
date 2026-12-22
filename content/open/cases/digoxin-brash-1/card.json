@@ -1,0 +1,31 @@
+{
+ "id": "digoxin-brash-1",
+ "writer": "claude",
+ "title": "Slow in the heatwave",
+ "missedInRealLife": false,
+ "source": {"cite": "Costantini I, Mantelli G, Carollo M et al. Not only Van Gogh: a case of BRASH syndrome with concomitant digoxin toxicity. Journal of Medical Case Reports. 2024. doi:10.1186/s13256-024-04600-5.", "licence": "CC BY 4.0", "via": "GTAgentClinic (CC BY 4.0)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11162566/"},
+ "patient": {"name": "Margaret Ellis", "initials": "ME", "age": 66, "sex": "F", "intro": "Sent in by her GP during a heatwave: worsening tiredness, a very slow pulse and low blood pressure.", "rows": [2, 3], "clock": "16:40"},
+ "obs": {"hr": "28", "bp": "90/45", "rr": "40", "spo2": "89%", "high": ["hr", "bp", "rr", "spo2"], "text": "Heart rate 28, blood pressure 90/45, breathing rate 40, oxygen saturation 89% on room air.", "rows": [7]},
+ "ask": [
+  {"id": "what", "group": "complaint", "label": "What's been happening?", "say": "I've been getting more and more tired for 3 or 4 days, in all this heat.", "note": "Worsening fatigue for 3–4 days, during a heatwave.", "key": true, "rows": [2]},
+  {"id": "meds", "group": "meds", "label": "What tablets do you take?", "say": "Digoxin, bisoprolol, ramipril, spironolactone, furosemide and pravastatin. I take them all as I should. I had my digoxin, ramipril and bisoprolol 2 hours before I came in.", "note": "Digoxin, bisoprolol, ramipril, spironolactone, furosemide, pravastatin. Takes them as prescribed; last digoxin, ramipril and bisoprolol 2 hours before arrival.", "key": true, "rows": [5, 6]},
+  {"id": "pmh", "group": "history", "label": "Any health problems?", "say": "High blood pressure, atrial fibrillation, mitral valve prolapse, pulmonary hypertension, low iron, cirrhosis with fluid in my tummy, and I've just had treatment for H. pylori.", "note": "Hypertension, AF (atrial appendage occlusion 2 years ago), mitral valve prolapse, pulmonary hypertension, iron deficiency anaemia, cirrhosis with ascites, recent H. pylori eradication.", "key": false, "rows": [4]},
+  {"id": "urine", "group": "complaint", "label": "Are you passing urine?", "say": "No. Not for 3 days.", "note": "Anuric for 3 days.", "key": true, "rows": [9]},
+  {"id": "eyes", "group": "complaint", "label": "Any trouble with your eyes?", "say": "Flashing lights and sparkles around things, for about a week.", "note": "\"Flashing lights and sparkles around objects\" for the past week.", "key": true, "rows": [9]}
+ ],
+ "exam": [
+  {"id": "look", "region": "general", "label": "General look", "res": "Confused. Mottled skin. Breathing fast.", "key": true, "rows": [7, 8]}
+ ],
+ "tests": [
+  {"id": "ecg", "group": "bedside", "label": "12-lead ECG", "wait": 5, "res": "Idioventricular rhythm, rate 28.", "flag": "Abnormal", "key": true, "rows": [10, 7]},
+  {"id": "abg", "group": "bloods", "label": "Arterial blood gas", "wait": 10, "res": "pH 7.10, pCO2 32, pO2 69, bicarbonate 10, lactate normal. Potassium 8.9.", "flag": "Abnormal", "key": true, "rows": [10]},
+  {"id": "dig", "group": "bloods", "label": "Digoxin level, creatinine, potassium", "wait": 60, "res": "Digoxin 13.7 μg/L. Creatinine 8.11 mg/dL. Potassium 8.64 mmol/L.", "flag": "High", "key": true, "rows": [14]}
+ ],
+ "calls": [
+  {"id": "renal", "label": "Nephrology", "say": "I'm coming down now. Keep me posted on her potassium."}
+ ],
+ "dx": {"options": ["Digoxin toxicity with BRASH syndrome", "Heat stroke", "Complete heart block from an inferior MI", "Septic shock", "Addisonian crisis"], "right": 0, "text": "Her visual disturbances were suggestive of digitalis intoxication, and her digoxin level was 13.7 μg/L. The report's authors think dehydration in the heat, worsened by beta-blockers, digoxin, furosemide, ramipril and spironolactone, triggered her BRASH syndrome.", "rows": [19, 14, 18]},
+ "dispo": {"options": [{"id": "fab", "label": "Digoxin immune fab, call nephrology"}, {"id": "fluids", "label": "IV fluids only, recheck in an hour"}], "right": "fab", "text": "Effective treatment of BRASH syndrome includes correcting hyperkalaemia, ensuring organ perfusion, haemodynamic stabilisation, withdrawing AV nodal blocking drugs and considering dialysis. Hyperkalaemia often does not respond to potassium shifting. With digoxin toxicity suspected, she was started on digoxin immune fab.", "rows": [23, 24, 13]},
+ "real": {"text": "Despite potassium-shifting therapy her potassium stayed at 9.3, and she stayed bradycardic and hypotensive on isoproterenol. After more digoxin immune fab she went to intensive care for haemofiltration. Her digoxin fell to 1.38 over 17 days, and she went home after 35 days, still needing intermittent dialysis.", "rows": [11, 12, 15, 16, 17]},
+ "learn": [{"topic": "Digoxin toxicity"}, {"topic": "Hyperkalaemia"}]
+}

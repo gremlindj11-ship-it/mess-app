@@ -1,0 +1,35 @@
+{
+ "topic": "Tonsillitis",
+ "writer": "claude",
+ "written": "2026-12-14",
+ "questions": [
+  {
+   "id": "to-quinsy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Quinsy",
+   "stem": "A 24-year-old with tonsillitis has a sore throat that is quickly getting worse. She cannot swallow and can hardly open her mouth.",
+   "task": "What should she do?",
+   "options": [
+    {"t": "Call 999 or go to A&E", "role": "key", "rows": [16]},
+    {"t": "Ask a pharmacist for lozenges", "role": "do not", "rows": [16], "why": "A sore throat that quickly gets worse, being unable to swallow and difficulty opening the mouth are signs of quinsy, which need a 999 call or a trip to A&E."},
+    {"t": "Book a routine GP appointment", "role": "do not", "rows": [16], "why": "Signs of quinsy need a 999 call or a trip to A&E."}
+   ],
+   "idea": "A severe sore throat that quickly gets worse, with trouble swallowing, speaking, breathing or opening the mouth, may be quinsy and needs 999 or A&E."
+  },
+  {
+   "id": "to-antibiotics",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A GP sees a teenager with tonsillitis and takes a throat swab to check for bacteria.",
+   "task": "When is the GP likely to prescribe antibiotics?",
+   "options": [
+    {"t": "Usually after the results show bacterial tonsillitis", "role": "key", "rows": [13]},
+    {"t": "Straight away, for every case of tonsillitis", "role": "elsewhere", "rows": [13], "why": "Most tonsillitis is viral and clears up on its own; antibiotics are for bacterial tonsillitis, usually after test results."},
+    {"t": "Only once the tonsils have been removed", "role": "elsewhere", "rows": [13, 14], "why": "A GP may prescribe antibiotics for bacterial tonsillitis, and removal of the tonsils is very rarely needed."}
+   ],
+   "idea": "Most tonsillitis is viral and clears up on its own; a GP may prescribe antibiotics for bacterial tonsillitis, usually after test results."
+  }
+ ]
+}
