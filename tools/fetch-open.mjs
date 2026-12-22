@@ -168,9 +168,10 @@ async function get(url, accept) {
 // The people who wrote the paper, "Surname AB". Cureus files list the journal's editors as their own <contrib-group>, sometimes
 // first, so a person counts only if not marked as another kind of contributor; a group that wrote it together is its <collab> name.
 export const jatsAuthors = (xml) => {
-  const front = (xml.match(/<article-meta\b[\s\S]*?<\/article-meta>/) || [xml])[0].replace(/<(sub-article|response)\b[\s\S]*?<\/\1>/g, '').replace(/(<collab\b[^>]*>[\s\S]*?)<contrib-group\b[\s\S]*?<\/contrib-group>([\s\S]*?<\/collab>)/g, '$1$2'), all = [...front.matchAll(/<contrib(?=[\s>])([^>]*)>([\s\S]*?)<\/contrib>/g)].filter(([, a]) => /contrib-type="author"/.test(a) || !/contrib-type=/.test(a)).map(([, , b]) => b);
-  const people = all.map(b => b.match(/<surname>([^<]+)<\/surname>(?:\s*<given-names[^>]*>([^<]+)<\/given-names>)?/)).filter(Boolean).map(a => a[1] + (a[2] ? ' ' + a[2].split(/\s+/).map(w => w[0]).join('') : ''));
-  return people.length ? people : all.map(b => (b.match(/<collab\b[^>]*>([\s\S]*?)<\/collab>/) || ['', ''])[1].replace(/<(contrib-group|author-comment)\b[\s\S]*$/, '').replace(/<[^>]+>/g, '').trim()).filter(Boolean).slice(0, 1);
+  const front = (xml.match(/<article-meta\b[\s\S]*?<\/article-meta>/) || [xml])[0].replace(/<(sub-article|response)\b[\s\S]*?<\/\1>/g, '').replace(/(<collab\b[^>]*>[\s\S]*?)<contrib-group\b[\s\S]*?<\/contrib-group>([\s\S]*?<\/collab>)/g, '$1$2'), all = [...front.matchAll(/<contrib(?=[\s>])([^>]*)>([\s\S]*?)<\/contrib>/g)];
+  const typed = all.filter(([, a]) => /contrib-type="author"/.test(a)), mine = (typed.length ? typed : all.filter(([, a]) => !/contrib-type=/.test(a))).map(([, , b]) => b);
+  const people = mine.map(b => b.match(/<surname>([^<]+)<\/surname>(?:\s*<given-names[^>]*>([^<]+)<\/given-names>)?/)).filter(Boolean).map(a => a[1] + (a[2] ? ' ' + a[2].split(/\s+/).map(w => w[0]).join('') : ''));
+  return people.length ? people : mine.map(b => (b.match(/<collab\b[^>]*>([\s\S]*?)<\/collab>/) || ['', ''])[1].replace(/<(contrib-group|author-comment)\b[\s\S]*$/, '').replace(/<[^>]+>/g, '').trim()).filter(Boolean).slice(0, 1);
 };
 export async function fetchOpen(target, { id, from } = {}) {
   const today = new Date().toISOString().slice(0, 10); let doc;
