@@ -1,0 +1,35 @@
+{
+ "id": "serotonin-toxicity-1",
+ "writer": "claude",
+ "title": "Twitching after a new migraine tablet",
+ "missedInRealLife": false,
+ "source": {"cite": "Jin G, Stokes P. Drug interaction between a selective serotonin reuptake inhibitor and a triptan leading to serotonin toxicity: a case report and review of the literature. Journal of Medical Case Reports. 2021. doi:10.1186/s13256-021-02946-8.", "licence": "CC BY 4.0", "via": "GTAgentClinic (CC BY 4.0)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8311984/"},
+ "patient": {"name": "Hannah Clarke", "initials": "HC", "age": 30, "sex": "F", "intro": "Right-sided face and leg twitching that keeps getting worse.", "rows": [2], "clock": "21:15"},
+ "obs": {"hr": "120", "bp": "144/96", "temp": "36.5", "gcs": "15", "high": ["hr", "bp"], "text": "Heart rate 120, blood pressure 144/96, temperature 36.5, other vital signs normal. GCS 15.", "rows": [9, 10]},
+ "ask": [
+  {"id": "what", "group": "complaint", "label": "What's been happening?", "say": "My right face and leg started twitching, and it's getting worse. My right arm and leg ache and I'm struggling to get my words out.", "note": "Gradually worsening right-sided facial and leg twitching, right arm and leg discomfort, difficulty with speech.", "key": true, "rows": [5]},
+  {"id": "headache", "group": "complaint", "label": "Any headache?", "say": "For 5 days. It's like my usual migraines.", "note": "Headache for 5 days, like her usual migraines.", "key": false, "rows": [3]},
+  {"id": "new", "group": "meds", "label": "Taken anything new?", "say": "My GP gave me sumatriptan. I took my first ever dose about 6 to 8 hours ago, and the twitching started soon after.", "note": "First ever dose of newly prescribed sumatriptan 6–8 hours ago; twitching began shortly after.", "key": true, "rows": [4, 5]},
+  {"id": "regular", "group": "meds", "label": "What do you take regularly?", "say": "Fluvoxamine for my depression. Nothing's changed with the dose.", "note": "Regular fluvoxamine for depression; no recent dose change.", "key": true, "rows": [7, 8]},
+  {"id": "else", "group": "meds", "label": "Anything else, alcohol or drugs?", "say": "Just paracetamol. Nothing herbal or from the chemist, no alcohol, no drugs.", "note": "Paracetamol only; no other medicines, supplements, alcohol or illicit drugs.", "key": false, "rows": [6]},
+  {"id": "pmh", "group": "history", "label": "Any other health problems?", "say": "Hemiplegic migraines, endometriosis, and episodes of a fast heartbeat (SVT).", "note": "Hemiplegic migraines, endometriosis, paroxysmal SVT.", "key": false, "rows": [7]}
+ ],
+ "exam": [
+  {"id": "look", "region": "hands", "label": "Hands and tremor", "res": "Notably sweaty palms. Resting tremor in the right arm and leg.", "key": true, "rows": [10]},
+  {"id": "eyes", "region": "eyes", "label": "Pupils and eye movements", "res": "Both pupils dilated and sluggish. Ocular clonus.", "key": true, "rows": [11]},
+  {"id": "legs", "region": "legs", "label": "Tone and reflexes", "res": "Both legs hypertonic and hyperreflexic. Six to seven beats of inducible clonus at both ankles.", "key": true, "rows": [12]},
+  {"id": "neuro", "region": "neuro", "label": "Power and sensation", "res": "Normal power and sensation in all four limbs. Rest of the neurological examination unremarkable.", "key": false, "rows": [13]}
+ ],
+ "tests": [
+  {"id": "ecg", "group": "bedside", "label": "12-lead ECG", "wait": 5, "res": "Sinus tachycardia. QT below the treatment line on the QT nomogram.", "flag": "Abnormal", "key": true, "rows": [14]},
+  {"id": "bloods", "group": "bloods", "label": "Bloods and pregnancy test", "wait": 40, "res": "Full blood count, electrolytes, liver function and beta-hCG unremarkable.", "key": false, "rows": [15]},
+  {"id": "ct", "group": "imaging", "label": "CT head", "wait": 45, "res": "Unremarkable.", "key": false, "rows": [15]}
+ ],
+ "calls": [
+  {"id": "tox", "label": "Poisons advice line", "say": "Tell me exactly what she takes and when the twitching started."}
+ ],
+ "dx": {"options": ["Serotonin toxicity", "Focal seizure", "Hemiplegic migraine", "Anticholinergic toxicity", "Neuroleptic malignant syndrome"], "right": 0, "text": "Serotonin toxicity is a clinical toxidrome with a triad of autonomic hyperactivity, neuromuscular excitation and altered mental state. Based on her presentation and SSRI use, she was diagnosed with serotonin toxicity.", "rows": [21, 16]},
+ "dispo": {"options": [{"id": "stop", "label": "Stop both drugs, cyproheptadine, observe"}, {"id": "more", "label": "Another sumatriptan for the headache"}], "right": "stop", "text": "Management of serotonin toxicity is typically supportive, with withdrawal of serotonergic medicines. Mild-to-moderate cases often need only observation and symptom management with benzodiazepines or cyproheptadine. Her fluvoxamine and sumatriptan were withheld and she was given cyproheptadine.", "rows": [22, 23, 17, 18]},
+ "real": {"text": "By the morning her clonus and tremor had gone, apart from mild residual hyperreflexia in her legs. She went home told to withhold fluvoxamine for 24 hours and avoid triptans with it in future. The risk from an SSRI and a triptan together is low, but not absent.", "rows": [19, 20, 26]},
+ "learn": [{"topic": "Serotonin toxicity"}]
+}
