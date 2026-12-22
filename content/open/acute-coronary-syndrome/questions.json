@@ -1,0 +1,863 @@
+{
+ "topic": "Acute coronary syndrome",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "acute-coronary-syndrome-01",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How infarction happens",
+   "stem": "A patient has an infarction from an atherothrombotic plaque rupture in a coronary artery.",
+   "task": "Which mechanism is present?",
+   "options": [
+    {
+     "t": "Type 1 myocardial infarction",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Type 2 myocardial infarction",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Type 2 results from an acute supply–demand imbalance without atherothrombosis."
+    },
+    {
+     "t": "Chronic myocardial injury",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Chronic injury has stable or minimally changing troponin on serial testing, rather than being defined by acute plaque rupture."
+    }
+   ],
+   "idea": "Type 1 infarction results from a primary coronary event caused by atherothrombotic plaque rupture or erosion."
+  },
+  {
+   "id": "acute-coronary-syndrome-02",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How infarction happens",
+   "stem": "A patient develops infarction during an acute oxygen supply–demand imbalance without atherothrombosis.",
+   "task": "Which factor can contribute by increasing myocardial oxygen demand?",
+   "options": [
+    {
+     "t": "Tachyarrhythmia",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Severe anaemia",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Anaemia may reduce oxygen supply, rather than increasing demand in the agreed account."
+    },
+    {
+     "t": "Coronary spasm",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Spasm may reduce perfusion, rather than increasing oxygen demand."
+    }
+   ],
+   "idea": "Tachyarrhythmia or severe hypertension can raise oxygen demand in a type 2 infarction."
+  },
+  {
+   "id": "acute-coronary-syndrome-03",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it can present",
+   "stem": "A breathless patient with possible heart attack describes chest discomfort.",
+   "task": "Which quality of chest pain is listed among possible heart attack symptoms?",
+   "options": [
+    {
+     "t": "A crushing or squeezing pain",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "A momentary pinprick of pain",
+     "role": "do not",
+     "rows": [
+      3,
+      10
+     ],
+     "why": "Crushing or squeezing pain is the pattern described. Infarction can have atypical symptoms."
+    },
+    {
+     "t": "A pain felt only when pressing the chest",
+     "role": "do not",
+     "rows": [
+      3,
+      10
+     ],
+     "why": "Crushing or squeezing pain is the pattern described. Infarction can have atypical symptoms."
+    }
+   ],
+   "idea": "Heart attack symptoms may include crushing or squeezing chest pain."
+  },
+  {
+   "id": "acute-coronary-syndrome-04",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it can present",
+   "stem": "A patient with confirmed myocardial infarction recalls no symptoms during the event.",
+   "task": "Which interpretation is supported?",
+   "options": [
+    {
+     "t": "Infarction can occur without symptoms",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Infarction requires typical chest pain",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "It can cause atypical symptoms or no symptoms at all."
+    },
+    {
+     "t": "Infarction without symptoms is excluded",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "The agreed statement specifically includes asymptomatic infarction."
+    }
+   ],
+   "idea": "Myocardial infarction can present atypically or without symptoms."
+  },
+  {
+   "id": "acute-coronary-syndrome-05",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to get emergency help",
+   "stem": "A person develops tight chest pain spreading to the jaw.",
+   "task": "What action does the emergency advice recommend?",
+   "options": [
+    {
+     "t": "Call 999 and follow the instructions given",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Drive to A&E without calling first",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "The advice is to call 999 and not drive to A&E."
+    },
+    {
+     "t": "Wait to see whether the pain resolves",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "The symptoms are listed as reasons to call 999."
+    }
+   ],
+   "idea": "Tight chest pain or pain spreading to the arm, neck or jaw warrants calling 999, and the call handler will advise what to do."
+  },
+  {
+   "id": "acute-coronary-syndrome-06",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How tests distinguish injury",
+   "stem": "A patient has myocardial injury, and serial troponin measurements are taken.",
+   "task": "What pattern supports acute injury rather than chronic injury?",
+   "options": [
+    {
+     "t": "Dynamic changes between measurements",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Persistently raised concentrations with little change",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      23
+     ],
+     "why": "This is the pattern described for chronic injury."
+    },
+    {
+     "t": "A single high peak concentration",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Baseline or peak levels overlap between causes. Serial change is the pattern described for acute injury."
+    }
+   ],
+   "idea": "In a patient with myocardial injury, dynamic troponin changes on serial testing indicate acute injury. Chronic injury has stable or minimally changing concentrations."
+  },
+  {
+   "id": "acute-coronary-syndrome-07",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How tests distinguish injury",
+   "stem": "A patient has acute myocardial injury on serial testing.",
+   "task": "Which additional finding supports an acute myocardial infarction diagnosis?",
+   "options": [
+    {
+     "t": "Ischaemic ST-segment changes on the ECG",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Known chronic kidney disease",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Chronic kidney disease can contribute to chronic myocardial injury. It does not supply the additional ischaemic evidence."
+    },
+    {
+     "t": "A close relative with prior infarction",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Family history increases risk but is not one of the listed indicators of myocardial ischaemia."
+    }
+   ],
+   "idea": "Acute injury plus evidence of ischaemia, such as ischaemic ECG signs, supports acute myocardial infarction."
+  },
+  {
+   "id": "acute-coronary-syndrome-08",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How tests distinguish injury",
+   "stem": "A clinician sees dynamic ST-segment changes in a patient with myocardial infarction.",
+   "task": "What can these changes establish about the mechanism?",
+   "options": [
+    {
+     "t": "Either mechanism remains possible",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "The changes reliably establish a type 1 mechanism",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "Dynamic changes cannot reliably separate the types."
+    },
+    {
+     "t": "The changes reliably establish a type 2 mechanism",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "The changes can occur without distinguishing these two mechanisms."
+    }
+   ],
+   "idea": "Dynamic ST-segment changes cannot reliably distinguish type 1 from type 2 infarction."
+  },
+  {
+   "id": "acute-coronary-syndrome-09",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What hospital care and recovery can involve",
+   "stem": "Initial tests show a heart attack. The team plans to find the exact site of blocked blood flow.",
+   "task": "Which test can identify that site?",
+   "options": [
+    {
+     "t": "Coronary angiography",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Echocardiography",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Echo may be used to assess heart damage. Coronary angiography locates the blockage."
+    },
+    {
+     "t": "Electrocardiography",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "An ECG is one of the initial tests. Coronary angiography is the test described for finding the exact blockage site."
+    }
+   ],
+   "idea": "A coronary angiogram can locate the blockage, which may be treated at the same time."
+  },
+  {
+   "id": "acute-coronary-syndrome-10",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What hospital care and recovery can involve",
+   "stem": "A patient receives long-term medicines after a heart attack. The clinician wants to lower cholesterol.",
+   "task": "Which medicine group serves that purpose?",
+   "options": [
+    {
+     "t": "Statins",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Antiplatelets",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Antiplatelets may help stop arterial blockage. The statin is used to lower cholesterol."
+    },
+    {
+     "t": "ACE inhibitors",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "These are listed as blood-pressure medicines rather than cholesterol-lowering medicines."
+    }
+   ],
+   "idea": "Statins may be included after a heart attack to lower cholesterol."
+  },
+  {
+   "id": "acs-sba-type2",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How infarction happens",
+   "stem": "A 79-year-old woman is admitted with melaena and a haemoglobin of 61 g/L. Two hours later she develops central chest tightness and breathlessness. Her ECG shows new ST depression and serial troponins rise. Coronary angiography after transfusion shows stable narrowing of the coronary arteries with no plaque rupture or thrombus.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Type 2 myocardial infarction",
+     "role": "key",
+     "rows": [
+      7,
+      9
+     ]
+    },
+    {
+     "t": "Type 1 myocardial infarction",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Type 1 infarction is caused by atherothrombotic plaque rupture or erosion, which angiography did not show."
+    },
+    {
+     "t": "Chronic myocardial injury",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      23
+     ],
+     "why": "Chronic injury shows stable troponin on serial tests; hers rose."
+    },
+    {
+     "t": "Acute non-ischaemic myocardial injury",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "With ischaemic symptoms and ischaemic ECG changes, acute myocardial injury counts as infarction."
+    }
+   ],
+   "idea": "Type 2 myocardial infarction comes from an oxygen supply-demand imbalance without atherothrombosis, for example severe anaemia on a background of fixed coronary narrowing."
+  },
+  {
+   "id": "acs-sba-chronic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How tests distinguish injury",
+   "stem": "A 66-year-old man on haemodialysis for kidney failure has a raised high-sensitivity troponin on routine pre-operative bloods. He has no chest pain or breathlessness, and his ECG is unchanged from last year apart from left ventricular hypertrophy. Repeat troponins three and six hours later are almost the same as the first.",
+   "task": "What is the most likely explanation for the raised troponin?",
+   "options": [
+    {
+     "t": "Chronic myocardial injury",
+     "role": "key",
+     "rows": [
+      23,
+      8
+     ]
+    },
+    {
+     "t": "Type 1 myocardial infarction",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      9
+     ],
+     "why": "Infarction needs acute injury with a dynamic troponin change plus ischaemic symptoms, ECG signs or a new wall-motion abnormality."
+    },
+    {
+     "t": "Type 2 myocardial infarction",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      9
+     ],
+     "why": "Type 2 infarction is acute, with dynamic troponin and signs of ischaemia, which he does not have."
+    },
+    {
+     "t": "Acute non-ischaemic myocardial injury",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Acute injury shows dynamic troponin changes on serial measurements; his are stable."
+    }
+   ],
+   "idea": "Chronic myocardial injury is persistently raised troponin without a dynamic rise or fall; left ventricular hypertrophy and chronic kidney disease may contribute."
+  },
+  {
+   "id": "acs-sba-scad",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What hospital care and recovery can involve",
+   "stem": "A 34-year-old woman has chest pain two weeks after giving birth. Troponin is raised. Coronary angiography shows a spontaneous dissection of a distal coronary artery with good flow beyond it. Her pain has settled and her pulse and blood pressure are normal.",
+   "task": "What is the most appropriate approach??",
+   "options": [
+    {
+     "t": "Conservative management",
+     "role": "key",
+     "rows": [
+      55,
+      54
+     ]
+    },
+    {
+     "t": "Stenting of the dissected segment",
+     "role": "do not",
+     "rows": [
+      55,
+      56
+     ],
+     "why": "Healing is common and passing a wire into a dissected segment is hazardous; invasive treatment is reserved for ongoing ischaemia or critical flow limitation."
+    },
+    {
+     "t": "Coronary artery bypass surgery",
+     "role": "elsewhere",
+     "rows": [
+      56,
+      55,
+      18
+     ],
+     "why": "Bypass surgery is a treatment for some heart attacks, but in this condition invasive treatment is reserved for ongoing ischaemia or critical flow limitation."
+    },
+    {
+     "t": "Calcium-channel blocker and nitrate for spasm",
+     "role": "elsewhere",
+     "rows": [
+      58,
+      55
+     ],
+     "why": "These treat coronary spasm, not a dissection."
+    },
+    {
+     "t": "Staged stenting of non-culprit lesions",
+     "role": "elsewhere",
+     "rows": [
+      63,
+      53
+     ],
+     "why": "This is for ST-elevation infarction with multivessel disease; a spontaneous dissection is non-atherosclerotic."
+    }
+   ],
+   "idea": "Stable spontaneous coronary artery dissection is usually managed conservatively, because most heal and wiring the segment is hazardous."
+  },
+  {
+   "id": "acs-sba-spasm",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What hospital care and recovery can involve",
+   "stem": "A 47-year-old man has severe chest pain at rest with a small troponin rise. Angiography shows no plaque disruption. During the test one artery narrows tightly, reproducing his pain, and then opens fully again.",
+   "task": "Which treatment is most appropriate for the cause of his pain?",
+   "options": [
+    {
+     "t": "Calcium-channel blocker and nitrate",
+     "role": "key",
+     "rows": [
+      58,
+      57
+     ]
+    },
+    {
+     "t": "Stent at the site of narrowing",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      58
+     ],
+     "why": "Stents open blocked arteries; his artery opened fully again, and spasm is treated with calcium-channel blockers and nitrates."
+    },
+    {
+     "t": "Coronary artery bypass surgery",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      58
+     ],
+     "why": "Bypass surgery takes blood around a blockage; he has spasm, not a fixed blockage."
+    },
+    {
+     "t": "Conservative care for a dissection",
+     "role": "elsewhere",
+     "rows": [
+      55,
+      58
+     ],
+     "why": "This is the approach for a stable spontaneous dissection, not for vasospasm."
+    },
+    {
+     "t": "Combination nicotine replacement",
+     "role": "elsewhere",
+     "rows": [
+      73,
+      58
+     ],
+     "why": "This helps people who smoke to stop; it does not treat coronary spasm."
+    }
+   ],
+   "idea": "Coronary vasospasm is treated with calcium-channel blockers and nitrates, unlike atherothrombotic acute coronary syndrome."
+  },
+  {
+   "id": "acs-sba-antiplatelet",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What hospital care and recovery can involve",
+   "stem": "A 59-year-old man has just had a stent placed for a non-ST-elevation myocardial infarction. He has no history of bleeding or stroke, takes no anticoagulant and has no drug intolerances.",
+   "task": "Which antiplatelet treatment is the usual default?",
+   "options": [
+    {
+     "t": "Aspirin and ticagrelor",
+     "role": "key",
+     "rows": [
+      64
+     ]
+    },
+    {
+     "t": "Aspirin and clopidogrel",
+     "role": "elsewhere",
+     "rows": [
+      64
+     ],
+     "why": "Clopidogrel is reserved for intolerance or where prasugrel or ticagrelor is unsuitable."
+    },
+    {
+     "t": "Aspirin alone",
+     "role": "do not",
+     "rows": [
+      64
+     ],
+     "why": "The default after a stent for acute coronary syndrome is aspirin plus a potent P2Y12 inhibitor."
+    },
+    {
+     "t": "Clopidogrel alone",
+     "role": "do not",
+     "rows": [
+      64
+     ],
+     "why": "The default is two antiplatelets, and clopidogrel is reserved for when potent agents are unsuitable."
+    },
+    {
+     "t": "Prasugrel and ticagrelor",
+     "role": "do not",
+     "rows": [
+      64
+     ],
+     "why": "Both are P2Y12 inhibitors; one of them is combined with aspirin."
+    }
+   ],
+   "idea": "After a stent for ACS, the default is aspirin plus a potent P2Y12 inhibitor (prasugrel or ticagrelor)."
+  },
+  {
+   "id": "acs-sba-ppi",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What hospital care and recovery can involve",
+   "stem": "A 78-year-old woman is going home after a stent for a myocardial infarction. She takes aspirin and ticagrelor. She has had a bleeding gastric ulcer in the past and has mild anaemia.",
+   "task": "What is the most appropriate step to reduce her risk of gastrointestinal bleeding?",
+   "options": [
+    {
+     "t": "Prescribe a proton-pump inhibitor",
+     "role": "key",
+     "rows": [
+      67
+     ]
+    },
+    {
+     "t": "Stop both antiplatelet drugs",
+     "role": "do not",
+     "rows": [
+      64,
+      67
+     ],
+     "why": "Aspirin plus a P2Y12 inhibitor is the default after a stent; a proton-pump inhibitor is recommended alongside it."
+    },
+    {
+     "t": "Swap aspirin for prasugrel",
+     "role": "do not",
+     "rows": [
+      64,
+      67
+     ],
+     "why": "This pairs two P2Y12 inhibitors; one is combined with aspirin, with a proton-pump inhibitor added."
+    },
+    {
+     "t": "Wait and treat only if she bleeds",
+     "role": "do not",
+     "rows": [
+      67
+     ],
+     "why": "Her ulcer history, anaemia and age mark high risk, so co-therapy is recommended now."
+    },
+    {
+     "t": "Prescribe a calcium-channel blocker",
+     "role": "elsewhere",
+     "rows": [
+      58,
+      67
+     ],
+     "why": "This treats coronary spasm and does not protect against gastrointestinal bleeding."
+    }
+   ],
+   "idea": "People on dual antiplatelet therapy at high risk of gastrointestinal bleeding should have a proton-pump inhibitor."
+  },
+  {
+   "id": "acs-sba-multivessel",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What hospital care and recovery can involve",
+   "stem": "A 67-year-old man has an ST-elevation myocardial infarction. Angiography shows a blocked right coronary artery, which is the culprit, and tight narrowings in two other arteries. He is breathless with crackles at both lung bases.",
+   "task": "What is the most appropriate plan for his coronary arteries?",
+   "options": [
+    {
+     "t": "Treat the culprit now and the others before discharge",
+     "role": "key",
+     "rows": [
+      63,
+      62
+     ]
+    },
+    {
+     "t": "Treat the culprit now and leave the others untreated",
+     "role": "do not",
+     "rows": [
+      62,
+      63
+     ],
+     "why": "Complete revascularisation improves outcomes compared with treating only the culprit."
+    },
+    {
+     "t": "Treat all three arteries now in a single procedure",
+     "role": "do not",
+     "rows": [
+      63
+     ],
+     "why": "Staged treatment is supported in most patients, especially with heart-failure symptoms."
+    },
+    {
+     "t": "Treat the two narrowed arteries first, then the culprit",
+     "role": "do not",
+     "rows": [
+      63
+     ],
+     "why": "The culprit lesion is treated acutely; the non-culprit lesions follow."
+    },
+    {
+     "t": "Treat none of them until his breathlessness has settled",
+     "role": "do not",
+     "rows": [
+      63
+     ],
+     "why": "The culprit lesion is treated acutely; it is the non-culprit lesions that are staged."
+    }
+   ],
+   "idea": "In STEMI with multivessel disease, treat the culprit acutely and stage the other lesions before discharge."
+  },
+  {
+   "id": "acs-sba-shock",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What hospital care and recovery can involve",
+   "stem": "A 71-year-old woman is having an acute myocardial infarction. She is drowsy with cold hands, pulse 116/min and blood pressure 76/50 mmHg. Echocardiography shows a poorly contracting left ventricle. She is recognised as being in cardiogenic shock.",
+   "task": "What is the central part of her treatment?",
+   "options": [
+    {
+     "t": "Prompt revascularisation",
+     "role": "key",
+     "rows": [
+      76
+     ]
+    },
+    {
+     "t": "CT coronary angiography",
+     "role": "elsewhere",
+     "rows": [
+      60,
+      76
+     ],
+     "why": "This is for suspected acute coronary syndrome when the diagnosis is still uncertain; hers is established."
+    },
+    {
+     "t": "Revascularisation once shock settles",
+     "role": "do not",
+     "rows": [
+      76
+     ],
+     "why": "Prompt revascularisation is central in cardiogenic shock due to infarction, so it should not wait."
+    },
+    {
+     "t": "Conservative management",
+     "role": "elsewhere",
+     "rows": [
+      55,
+      76
+     ],
+     "why": "This suits a stable patient with spontaneous coronary artery dissection, not infarction with shock."
+    },
+    {
+     "t": "Early cardiac rehabilitation",
+     "role": "elsewhere",
+     "rows": [
+      72,
+      76
+     ],
+     "why": "This is a high-value part of secondary prevention after recovery, not a treatment for shock."
+    }
+   ],
+   "idea": "In cardiogenic shock from acute MI, recognise low flow early and revascularise promptly."
+  },
+  {
+   "id": "acs-sba-ctca",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How tests distinguish injury",
+   "stem": "A 45-year-old woman has had an episode of chest pain. Her ECG and serial troponins have not settled whether this is an acute coronary syndrome. She is now pain-free and stable, and her pre-test probability of coronary disease is low to intermediate.",
+   "task": "Which investigation is most appropriate next?",
+   "options": [
+    {
+     "t": "CT coronary angiography",
+     "role": "key",
+     "rows": [
+      60
+     ]
+    },
+    {
+     "t": "Invasive coronary angiography",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      60
+     ],
+     "why": "This finds and may treat a blockage after a heart attack is shown; CT can rapidly rule out obstructive disease at her level of risk."
+    },
+    {
+     "t": "Echocardiography",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      60
+     ],
+     "why": "This checks for heart damage after a heart attack; it does not show whether her arteries are obstructed."
+    },
+    {
+     "t": "A single further troponin",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      60
+     ],
+     "why": "Troponin levels cannot accurately tell the causes of myocardial injury apart, and serial tests have already left doubt."
+    },
+    {
+     "t": "No further investigation",
+     "role": "do not",
+     "rows": [
+      60
+     ],
+     "why": "CT coronary angiography is recommended when the diagnosis stays uncertain after biomarkers and ECG."
+    }
+   ],
+   "idea": "When ACS remains uncertain after ECG and troponin, CT coronary angiography can rapidly rule out obstructive disease."
+  },
+  {
+   "id": "acs-sba-smoking",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What hospital care and recovery can involve",
+   "stem": "A 53-year-old man is recovering from a myocardial infarction. He smokes 20 cigarettes a day and wants to stop. He would like to use nicotine replacement and asks which form works best.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Use a patch plus a rapid-acting form",
+     "role": "key",
+     "rows": [
+      73
+     ]
+    },
+    {
+     "t": "Use a patch on its own",
+     "role": "do not",
+     "rows": [
+      73
+     ],
+     "why": "A patch plus a rapid-acting form improves long-term abstinence compared with a single form."
+    },
+    {
+     "t": "Use a rapid-acting form on its own",
+     "role": "do not",
+     "rows": [
+      73
+     ],
+     "why": "Combination nicotine replacement improves long-term abstinence compared with a single form."
+    },
+    {
+     "t": "Use willpower without any medicine",
+     "role": "do not",
+     "rows": [
+      73
+     ],
+     "why": "Evidence-based medicines should be offered to every tobacco user after acute coronary syndrome."
+    },
+    {
+     "t": "Use nothing until rehabilitation ends",
+     "role": "do not",
+     "rows": [
+      73,
+      72
+     ],
+     "why": "Stopping smoking is imperative after acute coronary syndrome, so treatment should be offered now."
+    }
+   ],
+   "idea": "After ACS, offer combination nicotine replacement: a patch plus a rapid-acting form beats a single form."
+  }
+ ]
+}
