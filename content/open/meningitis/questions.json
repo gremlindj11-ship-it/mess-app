@@ -1,0 +1,335 @@
+{
+ "topic": "Meningitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mening-sba-norash",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Get help at once",
+   "stem": "A 19-year-old university student has had a severe, worsening headache, fever and vomiting since this morning. She keeps her eyes closed because light hurts and cannot bend her neck forward. Her flatmates think it is a hangover. She has no rash.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Get emergency medical help now",
+     "role": "key",
+     "rows": [
+      36,
+      6,
+      5
+     ]
+    },
+    {
+     "t": "Wait to see if a rash appears",
+     "role": "do not",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "Not everyone with meningitis gets a rash, so waiting for one delays help."
+    },
+    {
+     "t": "Rest at home with painkillers",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      6
+     ],
+     "why": "This often suits viral meningitis once tests have shown the cause; suspected meningitis needs immediate help first."
+    },
+    {
+     "t": "Give flu advice and review tomorrow",
+     "role": "do not",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "Early meningitis can look like flu; suspected meningitis needs immediate medical help."
+    },
+    {
+     "t": "Book a meningitis vaccine this week",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      6
+     ],
+     "why": "Vaccines help prevent meningitis; they are not the response to suspected disease."
+    }
+   ],
+   "idea": "Suspected meningitis needs immediate medical help, whether or not there is a rash."
+  },
+  {
+   "id": "mening-sba-antibiotic",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 6-year-old boy in the emergency department has fever, a stiff neck, photophobia and increasing drowsiness. The team strongly suspects bacterial meningitis. He has no allergies.",
+   "task": "What is the most appropriate antibiotic plan?",
+   "options": [
+    {
+     "t": "Start ceftriaxone without delay",
+     "role": "key",
+     "rows": [
+      25,
+      24
+     ]
+    },
+    {
+     "t": "Start ceftriaxone once culture is back",
+     "role": "do not",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "The drug is right, but treatment should start without delay when suspicion is high."
+    },
+    {
+     "t": "Start ampicillin as the only antibiotic",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "Ampicillin is added in very young children to cover Listeria; it is not the usual choice on its own."
+    },
+    {
+     "t": "Start dexamethasone and no antibiotic",
+     "role": "do not",
+     "rows": [
+      27,
+      24
+     ],
+     "why": "Dexamethasone goes before or with antibiotics in some cases; it does not replace them."
+    },
+    {
+     "t": "Start painkillers and send him home",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      24
+     ],
+     "why": "Home care often suits viral meningitis; bacterial meningitis needs hospital treatment."
+    }
+   ],
+   "idea": "When bacterial meningitis is strongly suspected in a child, a cephalosporin such as ceftriaxone should start without delay."
+  },
+  {
+   "id": "mening-sba-newborn",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Which germ",
+   "stem": "A 5-day-old baby born at term is floppy, feeding poorly and has a high-pitched cry. Her temperature is low and her fontanelle is bulging. Lumbar puncture findings suggest bacterial meningitis; culture is awaited.",
+   "task": "Which organism is the most likely cause?",
+   "options": [
+    {
+     "t": "Group B streptococcus",
+     "role": "key",
+     "rows": [
+      15,
+      14
+     ]
+    },
+    {
+     "t": "Streptococcus pneumoniae",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "This is one of the most common causes outside infancy."
+    },
+    {
+     "t": "Neisseria meningitidis",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "This is one of the most common causes outside infancy."
+    },
+    {
+     "t": "Haemophilus influenzae type b",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "This is one of the most common causes outside infancy."
+    },
+    {
+     "t": "Listeria monocytogenes",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "It should be considered in newborns, but it is an uncommon cause."
+    }
+   ],
+   "idea": "In newborns, group B streptococcus and Escherichia coli are the leading causes of bacterial meningitis."
+  },
+  {
+   "id": "mening-sba-falseneg",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Lumbar puncture",
+   "stem": "A 4-year-old girl with fever and a stiff neck was given ceftriaxone before transfer to hospital. Lumbar puncture several hours later shows raised protein, low glucose and mostly neutrophils, but Gram stain and culture grow nothing.",
+   "task": "What best explains the negative culture?",
+   "options": [
+    {
+     "t": "Earlier antibiotic treatment",
+     "role": "key",
+     "rows": [
+      23,
+      21
+     ]
+    },
+    {
+     "t": "Viral infection of the meninges",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      21
+     ],
+     "why": "Viruses can cause meningitis, but raised protein, low glucose and mostly neutrophils suggest a bacterial cause."
+    },
+    {
+     "t": "Influenza that mimics meningitis",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      21
+     ],
+     "why": "Early meningitis can look like flu, but this cerebrospinal fluid suggests bacterial meningitis."
+    },
+    {
+     "t": "Bacteria confined to mucosal surfaces",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      21
+     ],
+     "why": "Colonising mucosa is often the first step; these findings suggest bacteria have already reached the meninges."
+    },
+    {
+     "t": "Infection confined to the sinuses",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      21
+     ],
+     "why": "Sinusitis can spread directly to cause meningitis, but this fluid suggests meningitis is already present."
+    }
+   ],
+   "idea": "Antibiotics given to a child before lumbar puncture can cause false-negative cerebrospinal fluid results."
+  },
+  {
+   "id": "mening-sba-dex",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 2-year-old boy who has had no vaccines has suspected bacterial meningitis. Gram stain strongly suggests Haemophilus influenzae type b. Antibiotics are drawn up and ready to give.",
+   "task": "When should dexamethasone be given?",
+   "options": [
+    {
+     "t": "Before or with the first antibiotic dose",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "After the antibiotic course has finished",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "It is recommended before or with the first antibiotic dose, not at the end."
+    },
+    {
+     "t": "Only once hearing loss is confirmed",
+     "role": "do not",
+     "rows": [
+      27,
+      31
+     ],
+     "why": "It is given at the start; hearing is assessed separately, even when loss is not suspected."
+    },
+    {
+     "t": "Only once seizures have developed",
+     "role": "do not",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "Seizures are a short-term complication, not the trigger for dexamethasone."
+    },
+    {
+     "t": "Only if the culture grows meningococcus",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "It was not proven to reduce neurological after-effects in meningococcal meningitis."
+    }
+   ],
+   "idea": "When Haemophilus influenzae is confirmed or strongly suspected, dexamethasone is generally recommended before or with the first antibiotic dose."
+  },
+  {
+   "id": "mening-sba-hearing",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "After-effects",
+   "stem": "A 3-year-old girl is ready to go home after hospital treatment for pneumococcal meningitis. She is playing, walking and talking as before, and her parents have no worries about her.",
+   "task": "Which assessment should she have before discharge or soon after?",
+   "options": [
+    {
+     "t": "Hearing assessment",
+     "role": "key",
+     "rows": [
+      31,
+      29
+     ]
+    },
+    {
+     "t": "Vision assessment",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      31
+     ],
+     "why": "Sight loss can follow bacterial meningitis; the check advised for every child, even without concerns, is hearing."
+    },
+    {
+     "t": "Coordination assessment",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      31
+     ],
+     "why": "Problems with movement and coordination can follow, but the check advised for every child is hearing."
+    },
+    {
+     "t": "Memory assessment",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      31
+     ],
+     "why": "Memory problems can follow, but the check advised for every child is hearing."
+    },
+    {
+     "t": "Seizure assessment",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      31
+     ],
+     "why": "Epilepsy can follow, but the check advised for every child is hearing."
+    }
+   ],
+   "idea": "Every child diagnosed with meningitis should have a hearing assessment, even if hearing loss is not suspected."
+  }
+ ]
+}
