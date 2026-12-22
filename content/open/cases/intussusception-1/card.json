@@ -1,0 +1,35 @@
+{
+ "id": "intussusception-1",
+ "writer": "claude",
+ "title": "The floppy baby",
+ "missedInRealLife": false,
+ "source": {"cite": "Salloum S. Altered mental status in a 5-month-old boy. Clinical Case Reports. 2020. doi:10.1002/ccr3.2932.", "licence": "CC BY 4.0", "via": "GTAgentClinic (CC BY 4.0)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7455435/"},
+ "patient": {"name": "Leo Murphy", "initials": "LM", "age": "5 months", "sex": "M", "intro": "Transferred in after a sudden floppy, drowsy spell and two stiffening episodes.", "rows": [2, 6], "clock": "19:20"},
+ "obs": {"hr": "117", "bp": "98/57", "rr": "36", "spo2": "99%", "temp": "37.1", "high": [], "text": "Heart rate 117, blood pressure 98/57, breathing rate 36, oxygen saturation 99% on room air, temperature 37.1.", "rows": [10]},
+ "ask": [
+  {"id": "what", "group": "complaint", "label": "Parent: what happened?", "say": "He suddenly went drowsy and limp, with shallow breathing, for about a minute. Since then he's been crying on and off, then sleepy.", "note": "Sudden drowsy, limp spell with shallow breathing for one minute, then intermittent crying and sleepiness.", "key": true, "rows": [2]},
+  {"id": "before", "group": "complaint", "label": "Parent: was he well before?", "say": "Completely normal this morning. Feeding well. No fever, no vomiting, no diarrhoea.", "note": "Normal health earlier that day, feeding well, no fever, vomiting or diarrhoea.", "key": false, "rows": [3]},
+  {"id": "fits", "group": "complaint", "label": "Crew: anything happen at the first hospital?", "say": "Two episodes of stiffening where he didn't respond, about 30 seconds each. They gave levetiracetam. He was sick once on the way here, not green.", "note": "Two 30-second episodes of stiffness and unresponsiveness, thought to be seizures; IV levetiracetam; one non-bilious vomit en route.", "key": true, "rows": [6, 8, 9]},
+  {"id": "birth", "group": "history", "label": "Parent: birth and jabs?", "say": "Born at full term at home. We didn't have any checks before or after. He hasn't had his vaccinations.", "note": "Full-term home birth, no prenatal or postnatal care, unimmunised.", "key": false, "rows": [4]},
+  {"id": "growth", "group": "history", "label": "Parent: growing and developing OK?", "say": "Yes, he's right on track.", "note": "Growth and milestones normal for age.", "key": false, "rows": [5]}
+ ],
+ "exam": [
+  {"id": "look", "region": "general", "label": "General look", "res": "Pale and somnolent.", "key": true, "rows": [11]},
+  {"id": "head", "region": "head", "label": "Pupils and fontanelle", "res": "Pupils 3 mm, reactive to light. Anterior fontanelle soft and flat.", "key": false, "rows": [12]},
+  {"id": "tummy", "region": "abdomen", "label": "Abdomen", "res": "Soft, not distended. No masses or organomegaly.", "key": true, "rows": [13]}
+ ],
+ "tests": [
+  {"id": "gluc", "group": "bedside", "label": "Glucose", "wait": 2, "res": "102 mg/dL. Normal.", "key": true, "rows": [7]},
+  {"id": "bloods", "group": "bloods", "label": "Bloods", "wait": 30, "res": "Electrolytes, glucose and renal function normal. White cell count 14 800/μL; rest of the full blood count unremarkable.", "flag": "Abnormal", "key": false, "rows": [14]},
+  {"id": "screen", "group": "imaging", "label": "Head CT, lumbar puncture, ECG, urine toxicology", "wait": 90, "res": "All unremarkable.", "key": false, "rows": [15]},
+  {"id": "nappy", "group": "bedside", "label": "Keep watching his nappies", "wait": 300, "res": "Five hours after admission: bloody stool.", "flag": "Abnormal", "key": true, "rows": [16]},
+  {"id": "us", "group": "imaging", "label": "Abdominal ultrasound", "wait": 30, "res": "Target sign: a large ileocolic intussusception.", "flag": "Abnormal", "key": true, "rows": [17]}
+ ],
+ "calls": [
+  {"id": "surg", "label": "Paediatric surgeons", "say": "We'll come and see him. Tell us what the scan shows."}
+ ],
+ "dx": {"options": ["Intussusception", "Bacterial meningitis", "Febrile convulsion", "Hypoglycaemia", "Non-accidental head injury"], "right": 0, "text": "In infants, intussusception can present early as lethargy or altered mental status alone, without apparent gut features. His ultrasound showed a target sign from a large ileocolic intussusception.", "rows": [21, 17]},
+ "dispo": {"options": [{"id": "enema", "label": "Enema reduction, surgeons told"}, {"id": "home", "label": "Antiepileptic and observe on the ward"}], "right": "enema", "text": "Abdominal ultrasound is the gold standard for diagnosing intussusception. Paediatric surgery should be consulted even in stable children having enema reduction, in case of complications and the need for emergency laparotomy. Enema reduction is contraindicated in late presentation with perforation and peritonitis.", "rows": [24, 26, 25]},
+ "real": {"text": "A pneumatic enema showed the intussusception reaching the sigmoid colon. It came back three more times, so he needed laparoscopy with manual reduction. He tolerated the surgery well and went home the next day.", "rows": [18, 19, 20]},
+ "learn": [{"topic": "Intussusception"}]
+}

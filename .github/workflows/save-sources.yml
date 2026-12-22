@@ -1,0 +1,48 @@
+name: Save open sources
+# Cloud sessions can't reach Europe PMC (the proxy refuses it, 6 Dec 2026), so articles are saved here instead.
+# Runs in the public mess-app copy (free minutes), on a push to a sources/* branch that changes
+# content/open-sources/wanted.txt: one "<PMCID or address> [--id name]" per line (NHS, GOV.UK, Wikipedia, or an MHRA report PDF with --id mhra-par-<drug>), # for notes.
+# fetch-open.mjs asks the rights register first and refuses anything without an open licence, as it does anywhere.
+# The saved JSON is committed back to the same branch; copy it into the work repo from there.
+on:
+  push:
+    branches: ['sources/**']
+    paths: ['content/open-sources/wanted.txt']
+permissions:
+  contents: write
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: pdftotext, for MHRA reports
+        run: command -v pdftotext >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils; }
+      - name: Save each wanted source
+        run: |
+          failed=0
+          while IFS= read -r line || [ -n "$line" ]; do
+            case "$line" in ''|'#'*) continue;; esac
+            read -r -a parts <<< "$line"
+            # only "<target>" or "<target> --id <name>": never --from, so every saved copy is fetched here, from its source
+            if [ ${#parts[@]} -ne 1 ] && { [ ${#parts[@]} -ne 3 ] || [ "${parts[1]}" != "--id" ] || [[ ! "${parts[2]}" =~ ^[a-z0-9][a-z0-9-]*$ ]]; }; then
+              echo "✗ skipped \"$line\": a line is a PMCID or address, optionally followed by --id <lowercase-name>"; failed=1; continue
+            fi
+            node tools/fetch-open.mjs "${parts[@]}" || failed=1
+          done < content/open-sources/wanted.txt
+          git config user.name "mess-sources"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/open-sources/*.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Saved open sources listed in wanted.txt"
+            # only ever to the branch that started the run; if it moved meanwhile, replay on top (never force)
+            for try in 1 2 3; do
+              git push origin "HEAD:${GITHUB_REF}" && break
+              [ $try -eq 3 ] && { echo "✗ could not push after 3 tries"; exit 1; }
+              git pull --rebase origin "${GITHUB_REF#refs/heads/}" || { echo "✗ the branch changed under this run and the saved files conflict"; exit 1; }
+            done
+          fi
+          exit $failed
