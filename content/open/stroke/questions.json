@@ -1,0 +1,786 @@
+{
+  "topic": "Stroke",
+  "writer": "gpt",
+  "written": "2026-12-07",
+  "questions": [
+    {
+      "id": "stroke-fast-action",
+      "kind": "safety",
+      "answer_first": true,
+      "story_step": "How to recognise a stroke",
+      "stem": "One side of a man’s face suddenly droops. He cannot keep one arm raised and his speech is slurred.",
+      "task": "What should the person with him do?",
+      "options": [
+        {
+          "t": "Call 999 for urgent help",
+          "role": "key",
+          "rows": [
+            2,
+            3
+          ]
+        },
+        {
+          "t": "Wait to see whether the signs pass",
+          "role": "do not",
+          "rows": [
+            2,
+            3
+          ],
+          "why": "The sudden facial, arm and speech changes are FAST signs. The time to call 999 is now."
+        },
+        {
+          "t": "Arrange a routine GP assessment",
+          "role": "do not",
+          "rows": [
+            2,
+            3
+          ],
+          "why": "A suspected stroke needs urgent medical help in hospital. The FAST advice is to call 999."
+        }
+      ],
+      "idea": "Sudden facial droop, arm weakness or slurred speech can indicate stroke. The T in FAST means time to call 999."
+    },
+    {
+      "id": "stroke-clot-versus-burst",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "What interrupts blood flow",
+      "stem": "A clot blocks blood flow to part of the brain in one patient. A brain blood vessel bursts in another.",
+      "task": "Which interpretation describes the two strokes?",
+      "options": [
+        {
+          "t": "The first is ischaemic and the second haemorrhagic",
+          "role": "key",
+          "rows": [
+            15,
+            16
+          ]
+        },
+        {
+          "t": "The first is haemorrhagic and the second ischaemic",
+          "role": "do not",
+          "rows": [
+            15,
+            16
+          ],
+          "why": "The clot causes ischaemic stroke by blocking flow. The burst blood vessel causes haemorrhagic stroke."
+        },
+        {
+          "t": "Both are ischaemic strokes",
+          "role": "do not",
+          "rows": [
+            15,
+            16
+          ],
+          "why": "The clot blockage is ischaemic stroke. The burst vessel is haemorrhagic stroke."
+        }
+      ],
+      "idea": "Ischaemic stroke occurs when a clot blocks blood flow to the brain. Haemorrhagic stroke occurs when a blood vessel bursts."
+    },
+    {
+      "id": "stroke-viable-penumbra",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "What interrupts blood flow",
+      "stem": "A patient has an acute ischaemic stroke. The team explains the urgency using the phrase 'time is brain'.",
+      "task": "Which tissue are they trying to save?",
+      "options": [
+        {
+          "t": "Ischaemic brain tissue that remains viable",
+          "role": "key",
+          "rows": [
+            23
+          ]
+        },
+        {
+          "t": "Ischaemic brain tissue that is no longer viable",
+          "role": "do not",
+          "rows": [
+            23
+          ],
+          "why": "The penumbra is still viable despite ischaemia and is the target of the phrase."
+        },
+        {
+          "t": "Brain tissue that remains free of ischaemia",
+          "role": "do not",
+          "rows": [
+            23
+          ],
+          "why": "The tissue described by the phrase is ischaemic but still viable."
+        }
+      ],
+      "idea": "The penumbra in acute ischaemic stroke is brain tissue that is ischaemic but still viable. 'Time is brain' refers to saving that tissue."
+    },
+    {
+      "id": "stroke-atrial-fibrillation-risk",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Who is at higher risk",
+      "stem": "A person with atrial fibrillation asks how the rhythm relates to the risk of ischaemic stroke.",
+      "task": "Which explanation is accurate?",
+      "options": [
+        {
+          "t": "It is among the most frequent cardiovascular causes",
+          "role": "key",
+          "rows": [
+            10,
+            11
+          ]
+        },
+        {
+          "t": "It is an uncommon cardiovascular cause",
+          "role": "do not",
+          "rows": [
+            10,
+            11
+          ],
+          "why": "Atrial fibrillation is described as one of the most frequent cardiovascular causes of ischaemic stroke."
+        },
+        {
+          "t": "It has no relationship to the risk of ischaemic stroke",
+          "role": "do not",
+          "rows": [
+            10,
+            11
+          ],
+          "why": "Atrial fibrillation is among the most frequent cardiovascular causes of ischaemic stroke."
+        }
+      ],
+      "idea": "Atrial fibrillation and hypertension are among the most frequent cardiovascular causes of ischaemic stroke."
+    },
+    {
+      "id": "stroke-pre-eclampsia-risk",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "Who is at higher risk",
+      "stem": "A pregnant woman with pre-eclampsia asks about stroke risk.",
+      "task": "Which explanation should she be given?",
+      "options": [
+        {
+          "t": "Pre-eclampsia may increase her risk of stroke",
+          "role": "key",
+          "rows": [
+            9
+          ]
+        },
+        {
+          "t": "Pre-eclampsia makes stroke less likely in pregnancy",
+          "role": "do not",
+          "rows": [
+            9
+          ],
+          "why": "In pregnancy, pre-eclampsia may increase the risk of stroke."
+        },
+        {
+          "t": "Stroke risk is unchanged in pregnancy with pre-eclampsia",
+          "role": "do not",
+          "rows": [
+            9
+          ],
+          "why": "The risk of stroke may be higher in people who are pregnant and have pre-eclampsia."
+        }
+      ],
+      "idea": "Stroke can occur at any age. Its risk may increase in someone who is pregnant and has pre-eclampsia."
+    },
+    {
+      "id": "stroke-ecg-purpose",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "How the stroke type is assessed",
+      "stem": "A doctor is investigating a person with suspected stroke and wants to check the heart.",
+      "task": "Which test is arranged for that purpose?",
+      "options": [
+        {
+          "t": "An electrocardiogram",
+          "role": "key",
+          "rows": [
+            14
+          ]
+        },
+        {
+          "t": "Computed tomography of the brain",
+          "role": "elsewhere",
+          "rows": [
+            14
+          ],
+          "why": "A CT scan checks in and around the brain. An ECG checks the heart."
+        },
+        {
+          "t": "Magnetic resonance imaging of the brain",
+          "role": "elsewhere",
+          "rows": [
+            14
+          ],
+          "why": "An MRI scan checks in and around the brain. An ECG checks the heart."
+        }
+      ],
+      "idea": "A suspected stroke can be investigated with blood tests and scans to check in and around the brain. An ECG may be used to check the heart."
+    },
+    {
+      "id": "stroke-essential-services",
+      "kind": "tell apart",
+      "answer_first": true,
+      "story_step": "How the stroke type is assessed",
+      "stem": "A stroke service has access to CT and physicians and can potentially provide acute thrombolysis. Stroke expertise may be limited.",
+      "task": "Which level of care does this describe?",
+      "options": [
+        {
+          "t": "Essential stroke services",
+          "role": "key",
+          "rows": [
+            25
+          ]
+        },
+        {
+          "t": "Minimal-resource stroke care",
+          "role": "elsewhere",
+          "rows": [
+            25
+          ],
+          "why": "Minimal-resource care is based in a local clinic staffed mainly by non-physicians, with scarce laboratory and diagnostic studies."
+        },
+        {
+          "t": "Advanced stroke services",
+          "role": "elsewhere",
+          "rows": [
+            25
+          ],
+          "why": "Advanced services provide multidisciplinary stroke expertise, multimodal imaging and comprehensive therapies including endovascular thrombectomy."
+        }
+      ],
+      "idea": "Essential stroke services have access to CT, physicians and potential acute thrombolysis, although their stroke expertise may be limited."
+    },
+    {
+      "id": "stroke-anticoagulant-purpose",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "How recovery and prevention fit together",
+      "stem": "The treatment plan for a person who has had a stroke includes an anticoagulant.",
+      "task": "What is the purpose of this medicine?",
+      "options": [
+        {
+          "t": "To stop blood clots forming",
+          "role": "key",
+          "rows": [
+            19
+          ]
+        },
+        {
+          "t": "To lower blood pressure",
+          "role": "elsewhere",
+          "rows": [
+            19
+          ],
+          "why": "Some medicines lower blood pressure. An anticoagulant is used to stop blood clots forming."
+        },
+        {
+          "t": "To lower cholesterol levels",
+          "role": "elsewhere",
+          "rows": [
+            19
+          ],
+          "why": "Statins lower cholesterol. An anticoagulant is used to stop blood clots forming."
+        }
+      ],
+      "idea": "Medicines used after a stroke can have different aims. Anticoagulants are used to prevent blood clots from forming."
+    },
+    {
+      "id": "stroke-cognitive-rehabilitation",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "How recovery and prevention fit together",
+      "stem": "A woman returns home after a stroke. She needs help with memory and concentration.",
+      "task": "Which intervention may address these problems in her recovery plan?",
+      "options": [
+        {
+          "t": "Cognitive rehabilitation",
+          "role": "key",
+          "rows": [
+            21
+          ]
+        },
+        {
+          "t": "Physiotherapy for movement",
+          "role": "elsewhere",
+          "rows": [
+            21
+          ],
+          "why": "Physiotherapy and exercises can help with movement. Cognitive rehabilitation can address problems such as memory and concentration."
+        },
+        {
+          "t": "Exercises for speech and swallowing",
+          "role": "elsewhere",
+          "rows": [
+            21
+          ],
+          "why": "Exercises may address speech and swallowing problems. Cognitive rehabilitation can address memory and concentration."
+        }
+      ],
+      "idea": "A home recovery plan may include cognitive rehabilitation for memory, concentration, thinking and mood."
+    },
+    {
+      "id": "stroke-tia-blood-pressure-medicine",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "How recovery and prevention fit together",
+      "stem": "A person who has had a TIA is changing their diet and asks about the medicine they take for high blood pressure.",
+      "task": "What advice applies to their existing medicine?",
+      "options": [
+        {
+          "t": "Keep taking it and discuss any problems with the GP",
+          "role": "key",
+          "rows": [
+            20
+          ]
+        },
+        {
+          "t": "Replace it with dietary and activity changes",
+          "role": "do not",
+          "rows": [
+            20
+          ],
+          "why": "Lifestyle changes can lower the risk of another stroke. The advice is also to keep taking medicines for underlying conditions."
+        },
+        {
+          "t": "Keep taking it but wait for another TIA to raise problems",
+          "role": "do not",
+          "rows": [
+            20
+          ],
+          "why": "People should talk to a GP about medicine problems. They do not need to wait for another event before doing so."
+        }
+      ],
+      "idea": "People are at higher risk of another stroke after a stroke or TIA. Lifestyle changes can lower that risk. Keep taking medicines for underlying conditions and discuss any medicine problems with a GP."
+    },
+    {
+      "id": "stroke-sba-scan-first",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "How the stroke type is assessed",
+      "stem": "A 71-year-old man is brought to the emergency department 50 minutes after his right arm and leg suddenly became weak. He cannot find his words. Blood pressure 164/92 mmHg, and his capillary glucose is normal.",
+      "task": "What is the most appropriate next step?",
+      "options": [
+        {
+          "t": "CT of the head",
+          "role": "key",
+          "rows": [
+            26
+          ]
+        },
+        {
+          "t": "Intravenous thrombolysis",
+          "role": "do not",
+          "rows": [
+            26,
+            30
+          ],
+          "why": "Brain imaging must come before any specific treatment for stroke; thrombolysis is considered once he has been scanned."
+        },
+        {
+          "t": "Aspirin",
+          "role": "do not",
+          "rows": [
+            26
+          ],
+          "why": "Brain imaging should come before any specific treatment for stroke."
+        },
+        {
+          "t": "Carotid ultrasound",
+          "role": "elsewhere",
+          "rows": [
+            47,
+            26
+          ],
+          "why": "This looks for severe narrowing that may benefit from carotid surgery; it does not replace immediate brain imaging."
+        },
+        {
+          "t": "Serum troponin first",
+          "role": "do not",
+          "rows": [
+            29,
+            26
+          ],
+          "why": "Blood tests including troponin are sent, but they should not delay reperfusion, and brain imaging should be done without delay."
+        }
+      ],
+      "idea": "In suspected acute stroke, image the brain without delay and before any specific treatment."
+    },
+    {
+      "id": "stroke-sba-bridge",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "How recovery and prevention fit together",
+      "stem": "A 66-year-old woman has a dense left hemiparesis that began 90 minutes ago. CT shows no bleeding, and CT angiography shows a blocked right middle cerebral artery. She is eligible for both thrombolysis and thrombectomy, and the thrombectomy team is on its way.",
+      "task": "What is the most appropriate treatment?",
+      "options": [
+        {
+          "t": "Intravenous thrombolysis, then thrombectomy",
+          "role": "key",
+          "rows": [
+            30
+          ]
+        },
+        {
+          "t": "Thrombectomy, with thrombolysis withheld",
+          "role": "do not",
+          "rows": [
+            30
+          ],
+          "why": "Eligible patients should receive intravenous thrombolysis even if thrombectomy is being considered."
+        },
+        {
+          "t": "Full-dose heparin, then thrombectomy",
+          "role": "do not",
+          "rows": [
+            34,
+            30
+          ],
+          "why": "Full therapeutic doses of heparin are contraindicated in acute ischaemic stroke."
+        },
+        {
+          "t": "Thrombolysis once all blood results are back",
+          "role": "do not",
+          "rows": [
+            29,
+            30
+          ],
+          "why": "Blood tests should be sent, but they should not delay the start of reperfusion therapy."
+        },
+        {
+          "t": "A direct oral anticoagulant",
+          "role": "elsewhere",
+          "rows": [
+            44,
+            45,
+            30
+          ],
+          "why": "This prevents another stroke in atrial fibrillation; it does not reopen a blocked artery."
+        }
+      ],
+      "idea": "In ischaemic stroke, eligible patients should get thrombolysis even if thrombectomy is being considered."
+    },
+    {
+      "id": "stroke-sba-cta",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "How the stroke type is assessed",
+      "stem": "A 59-year-old man developed right-sided weakness, loss of speech and gaze deviation to the left an hour ago. CT of the head shows no bleeding. The team suspects that a large artery in the brain is blocked.",
+      "task": "Which investigation is most appropriate now?",
+      "options": [
+        {
+          "t": "CT angiography",
+          "role": "key",
+          "rows": [
+            31
+          ]
+        },
+        {
+          "t": "MR venography",
+          "role": "elsewhere",
+          "rows": [
+            49,
+            31
+          ],
+          "why": "This is for suspected cerebral venous sinus thrombosis, not a blocked artery."
+        },
+        {
+          "t": "Serum troponin",
+          "role": "elsewhere",
+          "rows": [
+            29,
+            31
+          ],
+          "why": "This blood test is part of the early work-up, but it cannot show a blocked artery in the brain."
+        },
+        {
+          "t": "Electrocardiography",
+          "role": "elsewhere",
+          "rows": [
+            29,
+            31
+          ],
+          "why": "An ECG is recorded in stroke, but it cannot show which artery is blocked."
+        },
+        {
+          "t": "Lipid profile",
+          "role": "elsewhere",
+          "rows": [
+            13,
+            31
+          ],
+          "why": "High cholesterol raises stroke risk, but a blood test cannot show a blocked artery."
+        }
+      ],
+      "idea": "When a large vessel occlusion is suspected in acute ischaemic stroke, do non-invasive angiography such as CT angiography."
+    },
+    {
+      "id": "stroke-sba-late-core",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "How recovery and prevention fit together",
+      "stem": "An 80-year-old man wakes with a severe left hemiparesis and was last seen well 18 hours ago. Imaging shows a blocked middle cerebral artery. Almost all the tissue it supplies is already irreversibly damaged, with very little penumbra. The team decides against thrombectomy.",
+      "task": "What is the best reason for this decision?",
+      "options": [
+        {
+          "t": "Reperfusion would raise bleeding risk without benefit",
+          "role": "key",
+          "rows": [
+            33
+          ]
+        },
+        {
+          "t": "Restoring blood flow would damage the viable penumbra",
+          "role": "do not",
+          "rows": [
+            23,
+            33
+          ],
+          "why": "The penumbra is ischaemic but still viable tissue that treatment aims to save."
+        },
+        {
+          "t": "Thrombolysis has to fail before thrombectomy is used",
+          "role": "do not",
+          "rows": [
+            30,
+            33
+          ],
+          "why": "Thrombolysis can be given even when thrombectomy is planned; it does not have to fail first."
+        },
+        {
+          "t": "Full-dose heparin has to be given before thrombectomy",
+          "role": "do not",
+          "rows": [
+            34,
+            33
+          ],
+          "why": "Full therapeutic doses of heparin are contraindicated in acute ischaemic stroke."
+        },
+        {
+          "t": "His symptoms must be caused by a burst blood vessel",
+          "role": "elsewhere",
+          "rows": [
+            16,
+            15,
+            33
+          ],
+          "why": "A burst vessel causes a haemorrhagic stroke; his imaging shows a blocked artery."
+        }
+      ],
+      "idea": "Reopening an artery that supplies irreversibly damaged brain cannot improve the outcome and raises the risk of bleeding."
+    },
+    {
+      "id": "stroke-sba-dabigatran",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "How recovery and prevention fit together",
+      "stem": "A 77-year-old woman who takes dabigatran for atrial fibrillation has a sudden headache and left-sided weakness. CT shows a spontaneous intracerebral haemorrhage. Her dabigatran is stopped.",
+      "task": "Which drug should be given to reverse her anticoagulant?",
+      "options": [
+        {
+          "t": "Idarucizumab",
+          "role": "key",
+          "rows": [
+            38,
+            36
+          ]
+        },
+        {
+          "t": "Andexanet alfa",
+          "role": "elsewhere",
+          "rows": [
+            38
+          ],
+          "why": "This reverses factor Xa inhibitors, not dabigatran."
+        },
+        {
+          "t": "Prothrombin complex concentrate",
+          "role": "elsewhere",
+          "rows": [
+            38
+          ],
+          "why": "This is an alternative for factor Xa inhibitors when andexanet alfa is not available."
+        },
+        {
+          "t": "Protamine sulfate",
+          "role": "elsewhere",
+          "rows": [
+            37,
+            38
+          ],
+          "why": "This is recommended for bleeding related to heparin."
+        },
+        {
+          "t": "No reversal drug",
+          "role": "do not",
+          "rows": [
+            36,
+            38
+          ],
+          "why": "The anticoagulant should be stopped and its effect reversed as soon as possible."
+        }
+      ],
+      "idea": "In intracerebral haemorrhage on dabigatran, stop the drug and reverse it with idarucizumab."
+    },
+    {
+      "id": "stroke-sba-af-prevention",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "How recovery and prevention fit together",
+      "stem": "A 73-year-old man is recovering from an ischaemic stroke. Cardiac monitoring shows paroxysmal atrial fibrillation, and he has no valve disease. He is suitable for anticoagulation, and the team is ready to start long-term prevention.",
+      "task": "What is the most appropriate treatment?",
+      "options": [
+        {
+          "t": "A direct oral anticoagulant",
+          "role": "key",
+          "rows": [
+            44,
+            45
+          ]
+        },
+        {
+          "t": "Warfarin",
+          "role": "elsewhere",
+          "rows": [
+            45,
+            44
+          ],
+          "why": "Direct oral anticoagulants are preferred over vitamin K antagonists in non-valvular atrial fibrillation."
+        },
+        {
+          "t": "Aspirin",
+          "role": "do not",
+          "rows": [
+            46,
+            44
+          ],
+          "why": "Patients who are suitable for anticoagulation should not have antiplatelets for secondary stroke prevention."
+        },
+        {
+          "t": "Clopidogrel plus aspirin",
+          "role": "do not",
+          "rows": [
+            46,
+            45
+          ],
+          "why": "Antiplatelets should not be given for secondary stroke prevention when anticoagulation is suitable."
+        },
+        {
+          "t": "No drug in sinus rhythm",
+          "role": "do not",
+          "rows": [
+            44
+          ],
+          "why": "Oral anticoagulation is recommended whether atrial fibrillation is paroxysmal, persistent or permanent."
+        }
+      ],
+      "idea": "After an ischaemic stroke with non-valvular AF, even paroxysmal, give a direct oral anticoagulant without an antiplatelet."
+    },
+    {
+      "id": "stroke-sba-venous",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "How recovery and prevention fit together",
+      "stem": "A 31-year-old woman has had a worsening headache for five days since giving birth. CT venography confirms a cerebral venous sinus thrombosis. The scan also shows a small haemorrhage within the brain.",
+      "task": "What is the most appropriate next step?",
+      "options": [
+        {
+          "t": "Start anticoagulation now",
+          "role": "key",
+          "rows": [
+            48
+          ]
+        },
+        {
+          "t": "Withhold anticoagulation because of the haemorrhage",
+          "role": "do not",
+          "rows": [
+            48
+          ],
+          "why": "Anticoagulation should start immediately after the diagnosis, even if there is intracranial haemorrhage."
+        },
+        {
+          "t": "Give intravenous thrombolysis",
+          "role": "elsewhere",
+          "rows": [
+            30,
+            48
+          ],
+          "why": "This is reperfusion treatment for eligible patients with acute ischaemic stroke."
+        },
+        {
+          "t": "Arrange carotid endarterectomy",
+          "role": "elsewhere",
+          "rows": [
+            47,
+            48
+          ],
+          "why": "This is for severe narrowing of the internal carotid artery, not a clot in a venous sinus."
+        },
+        {
+          "t": "Repeat the venogram before treating",
+          "role": "do not",
+          "rows": [
+            48,
+            49
+          ],
+          "why": "The venogram has already confirmed the diagnosis, so anticoagulation should start immediately."
+        }
+      ],
+      "idea": "In cerebral venous sinus thrombosis, start anticoagulation immediately, even if there is intracranial haemorrhage."
+    },
+    {
+      "id": "stroke-sba-cerebellar",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "How recovery and prevention fit together",
+      "stem": "A 64-year-old man was admitted yesterday with a cerebellar infarction. He has become drowsy and is vomiting. Repeat CT shows obstructive hydrocephalus and swelling that compresses the brainstem.",
+      "task": "What is the most appropriate treatment?",
+      "options": [
+        {
+          "t": "Ventriculostomy and suboccipital decompression",
+          "role": "key",
+          "rows": [
+            39
+          ]
+        },
+        {
+          "t": "Intravenous thrombolysis",
+          "role": "elsewhere",
+          "rows": [
+            30,
+            39
+          ],
+          "why": "This is reperfusion therapy for eligible patients; it does not relieve hydrocephalus or brainstem compression."
+        },
+        {
+          "t": "Full-dose low molecular weight heparin",
+          "role": "do not",
+          "rows": [
+            34,
+            39
+          ],
+          "why": "Full therapeutic doses are contraindicated in acute ischaemic stroke."
+        },
+        {
+          "t": "Urgent carotid endarterectomy",
+          "role": "elsewhere",
+          "rows": [
+            47,
+            39
+          ],
+          "why": "This is for severe internal carotid artery stenosis; it does not relieve pressure on the brainstem."
+        },
+        {
+          "t": "An antiseizure medicine",
+          "role": "elsewhere",
+          "rows": [
+            43,
+            39
+          ],
+          "why": "Antiseizure medicines are only indicated for documented seizures, and he needs the pressure relieved."
+        }
+      ],
+      "idea": "After cerebellar infarction, symptomatic hydrocephalus needs ventriculostomy, with suboccipital decompression if the brainstem is compressed."
+    }
+  ]
+}
