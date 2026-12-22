@@ -1,0 +1,63 @@
+{
+  "topic": "Sepsis",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what sepsis is, the infections that cause it, how fast it develops, why it is easy to miss, getting help, hospital treatment and source control, and recovery.",
+  "not_covered": "The gaps list the signs in adults and in children, who is at higher risk and how long post-sepsis syndrome lasts (held by the figures check).",
+  "idea": "Sepsis means life-threatening organ dysfunction resulting from a dysregulated response of the host to infection; it typically develops within a few hours, so anyone suspecting it needs medical help straight away.",
+  "idea_rows": [3, 5, 10],
+  "steps": [
+    {
+      "h": "The body's response to infection goes wrong",
+      "section": "Pathophysiology",
+      "pts": [
+        { "row": 3 },
+        { "row": 16 },
+        { "row": 17, "short": "Any infection can lead to sepsis, but bacteria are the most frequent cause, including pneumonia, UTIs, abdominal infections and skin infections." }
+      ]
+    },
+    {
+      "h": "Fast and easy to miss",
+      "bridge": "Sepsis typically develops within a few hours and, without treatment, can progress to potentially fatal septic shock.",
+      "section": "Presentation",
+      "pts": [{ "row": 5 }, { "row": 9 }, { "row": 8, "short": "A child or adult with sepsis may lack some listed symptoms, so someone who is unwell with something seriously wrong suspected needs immediate medical help." }]
+    },
+    {
+      "h": "Getting help",
+      "bridge": "Anyone suspecting sepsis in themselves or their child needs medical help straight away.",
+      "section": "Management",
+      "pts": [
+        { "row": 10 },
+        { "row": 11, "short": "With suspected sepsis, NHS advice is for another person to drive to A&E or to call 999 for an ambulance, not for the person to drive themselves, and to bring any medicines they take." }
+      ]
+    },
+    {
+      "h": "Treatment in hospital",
+      "bridge": "Sepsis is treated in hospital, with care depending in part on age and severity.",
+      "section": "Management",
+      "pts": [
+        { "row": 12, "short": "Sepsis is treated in hospital with antibiotics, general at first and narrowed once the cause is confirmed, oxygen and intravenous fluids; some need a specialist unit." },
+        { "row": 20, "short": "In sepsis from infections such as intra-abdominal or soft-tissue infections, source control is essential and can include surgical debridement or abscess drainage." }
+      ]
+    },
+    {
+      "h": "Recovery",
+      "bridge": "Recovery from sepsis can take weeks or months because sepsis is a serious illness.",
+      "pts": [{ "row": 13 }, { "row": 15 }],
+      "read_more": [{ "t": "NHS: Sepsis", "url": "https://www.nhs.uk/conditions/sepsis/" }]
+    }
+  ],
+  "remember": [
+    "Sepsis means life-threatening organ dysfunction resulting from a dysregulated response of the host to infection.",
+    "Signs of sepsis can be harder to recognise in babies, young children and people with dementia, learning disabilities or difficulty communicating.",
+    "Anyone suspecting sepsis in themselves or their child needs medical help straight away."
+  ],
+  "moves": [{ "move": "cause first", "step": 1 }],
+  "gaps": [
+    { "t": "Signs of sepsis in adults" },
+    { "t": "Signs of sepsis in babies and children" },
+    { "t": "Who is at higher risk" },
+    { "t": "How long post-sepsis syndrome lasts" }
+  ]
+}
