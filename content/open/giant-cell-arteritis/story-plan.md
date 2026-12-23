@@ -4,7 +4,7 @@ Rewritten by Claude on 23 Dec 2026 as the pilot for "One question runs through t
 
 **What must be here:** what it is (2), how it shows (33), how it is confirmed (7, 8, 23, 24), what you do (10, 27) and when it is urgent (6, 9). Row 3, the old symptoms row, is held over the "1" in "1 or both eyes"; row 33 says the same without the figure.
 
-**The question that runs through it:** do steroids wait for proof? Asked first (predict), chased by steps 1 to 3, answered in step 4 (10, 27), and asked again a week later as "why?" (explain). Its two wrong options are ruled out by rows 10 and 27, and rows 23 and 24 say why a blood test or biopsy can't be waited on. No source shows that students pick them.
+**The question that runs through it:** do steroids wait for proof? Asked first (predict), chased by steps 1 to 3, answered in step 4 (10, 27), and asked again a week later as "why?" (explain). Its two wrong options are ruled out by rows 10 and 27, and rows 23 and 24 say what a blood test and a biopsy can miss. No source shows that students pick them.
 
 1. **What kind of thing is this?** An inflammatory condition of the arteries that is an emergency (2, 6).
 2. **The one idea.** Vessels narrow and clot, which threatens sight (2, 18, 6). The idea leaves out when steroids start, because it sits right under the opening question.
