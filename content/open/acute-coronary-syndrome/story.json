@@ -82,7 +82,7 @@
     {
       "h": "Do you wait and see?",
       "section": "Management",
-      "bridge": "A heart attack can be life-threatening and needs emergency hospital treatment.",
+      "bridge": "These may be symptoms of a heart attack, which is life-threatening.",
       "pts": [
         {
           "row": 22
@@ -112,8 +112,11 @@
     {
       "h": "What has blocked the artery?",
       "section": "Pathophysiology",
-      "bridge": "A heart attack occurs when blood flow to the heart is blocked, usually by a blood clot.",
+      "bridge": "The heart muscle can lose its oxygen supply in more than one way.",
       "pts": [
+        {
+          "row": 44
+        },
         {
           "row": 4
         },
@@ -122,9 +125,7 @@
         },
         {
           "row": 7,
-          "short": "Type 2 myocardial infarction is a supply-demand imbalance without atherothrombosis. Hypoxaemia, anaemia or hypotension may reduce supply; tachyarrhythmia or severe hypertension may increase demand (full list in the full wording).",
-          "learn": "link",
-          "hook": "iron-deficiency-anaemia#15"
+          "short": "Type 2 myocardial infarction is a supply-demand imbalance without atherothrombosis. Hypoxaemia, anaemia or hypotension may reduce supply; tachyarrhythmia or severe hypertension may increase demand (full list in the full wording)."
         }
       ],
       "more": [
@@ -142,10 +143,13 @@
     {
       "h": "Is a raised troponin enough?",
       "section": "Investigations",
-      "bridge": "Tests for suspected heart attack include an ECG and blood tests.",
+      "bridge": "Type 1 and type 2 cannot be reliably told apart by dynamic ST-segment changes.",
       "pts": [
         {
           "row": 14
+        },
+        {
+          "row": 36
         },
         {
           "row": 8,
@@ -159,8 +163,7 @@
           "row": 12
         },
         {
-          "row": 13,
-          "short": "Baseline or peak cardiac troponin cannot accurately distinguish causes of injury: ranges overlap despite differing distributions in several studies."
+          "row": 13
         }
       ],
       "more": [
@@ -175,7 +178,7 @@
     {
       "h": "How is blood flow restored?",
       "section": "Management",
-      "bridge": "If initial tests show a heart attack, hospital treatment may open the blocked arteries or take blood around the blockage.",
+      "bridge": "If initial tests show a heart attack, further tests may find the blockage, and it may be treated at the same time.",
       "pts": [
         {
           "row": 15,
@@ -205,7 +208,7 @@
     {
       "h": "What stops the next one?",
       "section": "Management",
-      "bridge": "Hospital treatment may improve blood flow. Long-term medicines then treat the causes of the heart attack.",
+      "bridge": "Hospital treatment depends on severity. After a heart attack, long-term medicines are given to treat its causes.",
       "pts": [
         {
           "row": 19,
@@ -238,7 +241,7 @@
   ],
   "remember": [
     "A possible heart attack with emergency warning signs calls for 999. Do not drive yourself to A&E.",
-    "In myocardial injury, troponin that changes on serial measurements marks acute injury; stable levels mark chronic injury. Evidence of ischaemia helps identify acute myocardial infarction.",
+    "In myocardial injury, troponin that changes on serial measurements marks acute injury; stable levels mark chronic injury.",
     "After a heart attack, long-term medicines help reduce the risk of another."
   ],
   "remember_rows": [
@@ -246,8 +249,7 @@
       16
     ],
     [
-      8,
-      9
+      8
     ],
     [
       19
@@ -265,7 +267,7 @@
   ],
   "gaps": [
     {
-      "t": "STEMI, NSTEMI and unstable angina, and how each is treated"
+      "t": "How unstable angina, NSTEMI and STEMI are each treated"
     },
     {
       "t": "Serial troponin cut-offs and timing, detailed ECG criteria and risk scoring"
