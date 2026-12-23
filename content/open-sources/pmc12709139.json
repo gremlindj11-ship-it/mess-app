@@ -1,0 +1,803 @@
+{
+ "id": "pmc12709139",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC12709139",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12709139/fullTextXML",
+ "doi": "10.7759/cureus.97025",
+ "title": "Weather and Seasonality Associations With Vestibular Neuritis",
+ "authors": "Vlachodimitropoulos A, Danielides G, Stathas T et al",
+ "journal": "Cureus",
+ "year": "2025",
+ "updated": "2025-11-17",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "This is an open access article distributed under the terms of the Creative Commons Attribution License CC-BY 4.0., which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+ "credit": "Vlachodimitropoulos A, Danielides G, Stathas T et al. Weather and Seasonality Associations With Vestibular Neuritis. Cureus. 2025. https://doi.org/10.7759/cureus.97025. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-23",
+ "sha256": "d113b6c489bcc303582002b6e15b069247730dce0b7f917358d3b1e4815d2c23",
+ "sentences": 193,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Background: Vestibular neuritis (VN) is an acute vestibular syndrome often attributed to viral or post-viral inflammation, though evidence for seasonal or environmental triggers remains inconsistent.",
+    "While early studies suggested spring or summer peaks, more recent data have questioned whether VN incidence follows a clear seasonal pattern.",
+    "Beyond broad seasonality, specific meteorological factors may influence VN occurrence."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Objective: This study aims to investigate seasonal variation and associations between VN incidence and local weather anomalies in a Mediterranean climate."
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Methods: We retrospectively reviewed VN cases presenting to a tertiary hospital in Patras, Greece, between January 2020 and September 2025.",
+    "Diagnoses were based on Bárány Society criteria.",
+    "Daily meteorological data (temperature, wind speed, atmospheric pressure) were obtained from Meteostat and aggregated by month.",
+    "We assessed seasonality with a chi-square goodness-of-fit test and calculated Pearson correlations between monthly VN cases and weather anomalies (deviations from long-term monthly means).",
+    "Bonferroni correction was applied for multiple testing."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Results: A total of 102 VN patients were identified (mean age, 54.7 ± 15.4 years; 58 (56.9%) female cases).",
+    "No significant seasonality was observed in monthly case distribution (χ² = 14.58, p = 0.2).",
+    "However, maximum temperature anomalies were positively correlated with VN cases (r = 0.39, p = 0.0009; Bonferroni-adjusted p = 0.0047).",
+    "Wind speed and average temperature anomalies demonstrated a negative and positive correlation with VN cases, respectively (p < 0.05), which did not reach significance after Bonferroni correction (p > 0.01).",
+    "Other meteorological variables showed no significant associations."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Conclusion: The incidence of VN in our cohort did not follow a strict seasonal pattern but was significantly associated with higher-than-average monthly maximum temperatures.",
+    "This supports a multifactorial pathogenesis in which viral reactivation, vascular compromise, and immune dysregulation may interact with environmental stressors.",
+    "These findings highlight the importance of considering climatic influences in VN and warrant further multicenter, high-resolution studies integrating virological and environmental data."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Keywords: climate, environmental factors, heat stress, seasonality, temperature, vestibular disorders, vestibular neuritis"
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Vestibular neuritis (VN) is an acute vestibular syndrome characterized by the sudden onset of severe vertigo, nausea, and imbalance without hearing loss .",
+    "It is thought to result from dysfunction of the vestibular nerve, often presumed to be due to a viral infection or post-viral inflammatory process .",
+    "Indeed, many patients report an upper respiratory infection or \"viral prodrome\" preceding the vertigo onset .",
+    "The annual incidence of VN is relatively low (around 3.5 per 100,000 population) , but VN accounts for a significant subset of acute dizziness cases in ENT and neurology practice.",
+    "If a viral etiology is correct, one might expect seasonal patterns in VN occurrence, as many viruses show seasonal cycles (for example, influenza in winter ).",
+    "Early descriptions suggested VN cases tended to occur in spring and early summer , paralleling some viral infection peaks.",
+    "Histopathologic studies have also noted vestibular nerve degeneration in VN similar to that seen in viral inner ear diseases such as mumps , lending plausibility to the viral hypothesis."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "However, the evidence for seasonality in VN has been mixed.",
+    "Recent studies have failed to demonstrate any significant seasonal variation in VN incidence .",
+    "On the other hand, some clinicians maintain that VN can cluster in certain months , so the question remains controversial.",
+    "Moreover, beyond broad seasons, specific weather conditions (temperature, atmospheric pressure, and others) could theoretically influence VN incidence, for instance, via effects on viral transmission or on the inner ear’s homeostasis (e.g., barometric pressure changes on labyrinthine fluid).",
+    "To our knowledge, the relationship between VN and specific meteorological variables has not been well characterized."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "The aim of this study was to investigate the seasonality of VN and its potential associations with weather factors.",
+    "A retrospective analysis of VN cases over a recent five-year period was conducted.",
+    "First, VN cases were examined to determine whether they were distributed evenly throughout the year or showed seasonal peaks.",
+    "Then, correlations between VN case frequencies and local weather parameters such as temperature, wind, and atmospheric pressure were analyzed using an anomaly-based approach to adjust for normal seasonal fluctuations.",
+    "By integrating clinical data with meteorological data, we sought to clarify whether VN occurrence is truly random throughout the year or if subtle environmental influences can be detected.",
+    "This could provide insight into VN’s underlying causes, for example, supporting a viral hypothesis if a winter respiratory virus pattern emerged or suggesting other mechanisms if non-viral weather correlations were found.",
+    "Ultimately, understanding any temporal or environmental triggers for VN could improve our understanding of its pathogenesis and help anticipate case patterns or triggers in susceptible patients."
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "Materials and methods",
+   "kind": "p",
+   "s": [
+    "Study design and setting"
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "Materials and methods",
+   "kind": "p",
+   "s": [
+    "A retrospective observational study of VN cases presenting to a tertiary hospital in Patras, Greece, was performed over a period of approximately 5.75 years.",
+    "The study period was from January 1, 2020, through September 30, 2025.",
+    "Patras is in a Mediterranean climate zone with mild, wet winters and hot, dry summers, which provides a broad range of weather conditions for analysis.",
+    "All patients included were from the hospital’s Otolaryngology services, serving a regional population.",
+    "The hospital’s ethics committee approved the data collection and analysis (approval no.",
+    "23111)."
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "Materials and methods",
+   "kind": "p",
+   "s": [
+    "Inclusion criteria"
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "Materials and methods",
+   "kind": "p",
+   "s": [
+    "All patients who were diagnosed with VN during the study period were included.",
+    "The diagnosis was made by ENT specialists based on the diagnostic criteria of the Bárány Society for VN: acute or subacute onset of sustained spinning or non-spinning vertigo of moderate to severe intensity with symptoms lasting for at least 24 hours, spontaneous peripheral vestibular nystagmus with a trajectory appropriate to the semicircular canal afferents involved (generally horizontal-torsional, direction-fixed, and enhanced by removal of visual fixation), unambiguous evidence of reduced vestibulo-ocular reflex (VOR) function on the side opposite the direction of the fast phase of the spontaneous nystagmus, no evidence of acute central neurological, otological, or audiological symptoms, and no acute central neurological signs .",
+    "Patients with findings suggestive of benign paroxysmal positional vertigo (BPPV), Ménière’s disease, or labyrinthitis (vestibular labyrinth involvement with hearing loss) were excluded.",
+    "Evidence of reduced VOR function was established with a positive head impulse test (HIT)."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "Materials and methods",
+   "kind": "p",
+   "s": [
+    "Data collection"
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "Materials and methods",
+   "kind": "p",
+   "s": [
+    "For each VN case, the date of presentation and patient demographics (age and sex) were recorded.",
+    "Meteorological data were sourced from the Meteostat API using the hospital’s geographic coordinates (latitude 38.2411°, longitude 21.7350°).",
+    "Daily meteorological measurements, including average temperature (°C), minimum and maximum temperature (°C), average wind speed (m/s), and mean sea-level atmospheric pressure (hPa), were collected.",
+    "These daily weather variables were merged with the daily patient counts.",
+    "For analysis purposes, data were aggregated by month to assess seasonality, as some weather variables (e.g., temperature) vary more discernibly by month."
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "Materials and methods",
+   "kind": "p",
+   "s": [
+    "Statistical analysis"
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "Materials and methods",
+   "kind": "p",
+   "s": [
+    "First, the data were described using summary statistics.",
+    "Patient characteristics are reported as counts and percentages for categorical variables and as mean ± standard deviation (SD) for age.",
+    "The weather variables studied are summarized over the 2020-2025 period."
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "Materials and methods",
+   "kind": "p",
+   "s": [
+    "Next, to assess the seasonality of VN cases, the total number of cases in each month of the year from January 2020 through December 2024 was tabulated.",
+    "The distribution of cases across the 12 months was evaluated to determine whether it was significantly different from a uniform distribution using a chi-square goodness-of-fit test.",
+    "A p-value < 0.05 was considered statistically significant for this seasonality test."
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "Materials and methods",
+   "kind": "p",
+   "s": [
+    "For the weather correlation analysis, an anomaly method was employed to adjust for normal seasonal variation.",
+    "Specifically, for each calendar month, the average of each weather variable was calculated.",
+    "Then, monthly \"weather anomalies\" were defined as the deviation of each month’s value from the average for that month.",
+    "Thus, each monthly interval from January 2020 to September 2025 received an anomaly value for all weather variables studied."
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "Materials and methods",
+   "kind": "p",
+   "s": [
+    "After adjusting for seasonal variation, the Pearson correlation coefficient (r) between the monthly number of VN cases and each weather variable for the entire period (January 2020 through September 2025) was computed.",
+    "Given that multiple weather factors were tested, a Bonferroni correction was applied to adjust for multiple comparisons and avoid false-positive findings.",
+    "P values < 0.05 were considered statistically significant for correlation testing, whereas p values < 0.01 were considered significant after Bonferroni correction.",
+    "All statistical tests were conducted using Python 3.11, with libraries including pandas, numpy, scipy, matplotlib, and seaborn.",
+    "All p-values are two-tailed."
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "Patient characteristics"
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "Over the study period, a total of 102 patients were diagnosed with VN (from January 2020 to September 2025).",
+    "Of these, 84 cases occurred in the five-year span from 2020 to 2024, which was used for the seasonality analysis (the remaining 18 occurred in the first nine months of 2025).",
+    "The patients had a mean age of approximately 54.7 years (SD = 15.4, range 16 to 82 years).",
+    "Fifty-eight (56.9%) patients were female, and 44 (43.1%) were male (Table 1)."
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Table 1 Characteristics of Vestibular Neuritis Cases (2020–2025)"
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Variable | Value"
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Total cases | 102"
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Age (mean ± SD, range) | 54.7 ± 15.4 (16-82)"
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Female sex | 58 (56.9%)"
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "Seasonality of VN cases (2020-2024)"
+   ]
+  },
+  {
+   "at": "b29",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "A total of 84 cases occurred in this five-year period, averaging approximately 1.4 cases per month.",
+    "August had the highest number of cases (12 cases over five years, representing 14.3% of the total), while March had the fewest (2 cases, 2.4% of the total).",
+    "In general, late spring and summer months (May and August) had slightly elevated case counts, whereas late winter and mid-summer (March and July) had lower counts (Table 2).",
+    "However, these differences did not reach statistical significance (χ² = 14.58, p = 0.2)."
+   ]
+  },
+  {
+   "at": "b30",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Table 2 Monthly Distribution of Vestibular Neuritis Cases (2020–2024)"
+   ]
+  },
+  {
+   "at": "b31",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Month | Number of Cases | Percentage of Total (%)"
+   ]
+  },
+  {
+   "at": "b32",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "January | 9 | 10.7"
+   ]
+  },
+  {
+   "at": "b33",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "February | 6 | 7.1"
+   ]
+  },
+  {
+   "at": "b34",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "March | 2 | 2.4"
+   ]
+  },
+  {
+   "at": "b35",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "April | 6 | 7.1"
+   ]
+  },
+  {
+   "at": "b36",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "May | 11 | 13.1"
+   ]
+  },
+  {
+   "at": "b37",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "June | 8 | 9.5"
+   ]
+  },
+  {
+   "at": "b38",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "July | 3 | 3.6"
+   ]
+  },
+  {
+   "at": "b39",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "August | 12 | 14.3"
+   ]
+  },
+  {
+   "at": "b40",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "September | 6 | 7.1"
+   ]
+  },
+  {
+   "at": "b41",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "October | 4 | 4.8"
+   ]
+  },
+  {
+   "at": "b42",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "November | 9 | 10.7"
+   ]
+  },
+  {
+   "at": "b43",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "December | 8 | 9.5"
+   ]
+  },
+  {
+   "at": "b44",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "Correlation of VN cases with weather variables"
+   ]
+  },
+  {
+   "at": "b45",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "A total of 69 monthly intervals (January 2020 to September 2025) were analyzed (Table 3)."
+   ]
+  },
+  {
+   "at": "b46",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Table 3 Summary of Meteorological Variables (2020–2025)"
+   ]
+  },
+  {
+   "at": "b47",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Variable | Mean ± SD"
+   ]
+  },
+  {
+   "at": "b48",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Average temperature (°C) (tavg) | 18.66 ± 6.36"
+   ]
+  },
+  {
+   "at": "b49",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Minimum temperature (°C) (tmin) | 14.85 ± 5.85"
+   ]
+  },
+  {
+   "at": "b50",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Maximum temperature (°C) (tmax) | 23.00 ± 6.94"
+   ]
+  },
+  {
+   "at": "b51",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Atmospheric pressure (hPa) (pres) | 1015.73 ± 3.48"
+   ]
+  },
+  {
+   "at": "b52",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Wind speed (m/s) (wspd) | 7.89 ± 1.34"
+   ]
+  },
+  {
+   "at": "b53",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "Pearson correlation tests were performed between monthly VN case counts and anomalies of five weather variables (tavg, tmin, tmax, wspd, pres), calculated as deviations from the long-term monthly mean (Table 4)."
+   ]
+  },
+  {
+   "at": "b54",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Table 4 Monthly Mean Meteorological Parameters (2020–2025)"
+   ]
+  },
+  {
+   "at": "b55",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Month | Average Temperature (°C) (tavg) | Minimum Temperature (°C) (tmin) | Maximum Temperature (°C) (tmax) | Atmospheric Pressure (hPa) (pres) | Wind Speed (m/s) (wspd)"
+   ]
+  },
+  {
+   "at": "b56",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "January | 10.83 | 7.90 | 14.68 | 1019.28 | 8.32"
+   ]
+  },
+  {
+   "at": "b57",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "February | 11.23 | 7.97 | 15.36 | 1020.48 | 8.09"
+   ]
+  },
+  {
+   "at": "b58",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "March | 12.46 | 8.95 | 16.64 | 1016.97 | 8.57"
+   ]
+  },
+  {
+   "at": "b59",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "April | 15.38 | 11.33 | 19.98 | 1014.66 | 9.22"
+   ]
+  },
+  {
+   "at": "b60",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "May | 19.97 | 15.87 | 24.43 | 1014.60 | 8.23"
+   ]
+  },
+  {
+   "at": "b61",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "June | 25.04 | 20.38 | 29.55 | 1013.33 | 7.76"
+   ]
+  },
+  {
+   "at": "b62",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "July | 28.31 | 23.39 | 33.27 | 1011.21 | 7.88"
+   ]
+  },
+  {
+   "at": "b63",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "August | 27.56 | 23.04 | 32.45 | 1011.33 | 7.33"
+   ]
+  },
+  {
+   "at": "b64",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "September | 23.94 | 19.77 | 28.72 | 1014.59 | 7.38"
+   ]
+  },
+  {
+   "at": "b65",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "October | 19.48 | 15.69 | 23.97 | 1018.21 | 6.86"
+   ]
+  },
+  {
+   "at": "b66",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "November | 15.83 | 13.01 | 19.41 | 1017.81 | 7.34"
+   ]
+  },
+  {
+   "at": "b67",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "December | 12.53 | 9.95 | 15.88 | 1017.37 | 7.32"
+   ]
+  },
+  {
+   "at": "b68",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "Maximum temperature anomaly (tmax-a) showed a statistically significant positive correlation with VN case counts (r = 0.39, p = 0.0009).",
+    "This association remained significant after Bonferroni correction for multiple comparisons (adjusted p = 0.0047) (Table 5, Figure 1).",
+    "Wind speed anomaly (wspd-a) and average temperature anomaly (tavg-a) demonstrated negative and positive correlations with VN cases, respectively (p < 0.05), but these did not reach significance after Bonferroni correction (p > 0.01).",
+    "Minimum temperature anomaly (tmin-a) and pressure anomaly (pres-a) showed no significant correlation (Table 5)."
+   ]
+  },
+  {
+   "at": "b69",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Table 5 Correlation Between Vestibular Neuritis Cases and Meteorological Variables (2020–2025) Pearson's r: Pearson's correlation coefficient; p-value: p-values < 0.05 are considered statistically significant; Bonferroni-adjusted p: p-values < 0.01 are considered statistically significant; *: non-significant p-values."
+   ]
+  },
+  {
+   "at": "b70",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Variable | Pearson’s r | p-value | Bonferroni-Adjusted p"
+   ]
+  },
+  {
+   "at": "b71",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Average temperature anomaly (°C) (tavg-a) | 0.302 | 0.0116 | 0.0581*"
+   ]
+  },
+  {
+   "at": "b72",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Minimum temperature anomaly (°C) (tmin-a) | –0.041 | 0.7369* | 10.000*"
+   ]
+  },
+  {
+   "at": "b73",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Maximum temperature anomaly (°C) (tmax-a) | 0.390 | 0.0009 | 0.0047"
+   ]
+  },
+  {
+   "at": "b74",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Atmospheric pressure anomaly (hPa) (pres-a) | –0.055 | 0.6522* | 10.000*"
+   ]
+  },
+  {
+   "at": "b75",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Wind speed anomaly (m/s) (wspd-a) | –0.271 | 0.0243 | 0.1215*"
+   ]
+  },
+  {
+   "at": "b76",
+   "path": "Results",
+   "kind": "caption",
+   "s": [
+    "Figure 1 Monthly Vestibular Neuritis Cases vs Monthly Maximum Temperature Anomalies (2020–2025) VN: vestibular neuritis."
+   ]
+  },
+  {
+   "at": "b77",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "The absence of a significant seasonal pattern in VN in our data aligns with the growing consensus in recent research.",
+    "Earlier hypotheses postulated a spring or summer peak for VN (presumably due to viral causes) , but most empirical studies have failed to confirm a strong seasonal concentration.",
+    "Our results corroborate those of Koors et al. (2013), who found only \"minimal evidence\" of seasonality in VN cases over 36 months .",
+    "Similarly, Jeong et al. (2022) reported no significant monthly or seasonal differences among 248 VN patients in Korea, despite a slight numerical peak in July .",
+    "A large German analysis also showed uniform VN incidence across seasons .",
+    "In Brazil’s tropical climate, Bilecki et al. (2005) also concluded there was no seasonal correlation for vestibular disorders, including VN .",
+    "Taken together, these studies, along with our own, strongly suggest that VN is not tied to a particular season in the way that many viral illnesses are.",
+    "This finding has important implications.",
+    "It suggests that if viruses are involved in VN, it may not be a single seasonal virus or a narrow window of viral outbreaks.",
+    "Instead, VN might be caused by a variety of pathogens that strike at different times, or by ubiquitous viruses (such as reactivations of Herpes Simplex Virus (HSV) type 1 ) that are not season-dependent.",
+    "It also raises the possibility that non-viral factors play a role in precipitating VN."
+   ]
+  },
+  {
+   "at": "b78",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Recent research in the past decade has indeed highlighted non-viral triggers for VN, including vascular, immune-mediated, and stress-related factors.",
+    "On the vascular side, mounting epidemiological evidence links VN with cardiovascular risk factors.",
+    "Oron et al. (2017) found that patients hospitalized with VN had a higher prevalence of hypertension, diabetes, and dyslipidemia compared to controls .",
+    "This aligns with Adamec et al. (2015)’s prospective study, which reported that a significant proportion of VN patients over 50 had hypertension (30%), diabetes (9%), or hyperlipidemia .",
+    "Such comorbidities could predispose to microvascular compromise of the inner ear.",
+    "Indeed, an inflammatory thrombogenic process in the anterior vestibular artery has been proposed: VN patients show elevated peripheral monocyte activation (CD40-positive monocytes/macrophages) and cytokines that can promote microthromboses, leading to reduced perfusion of the vestibular organ .",
+    "This small-vessel ischemic injury to the vestibular nerve or labyrinth could produce an acute vestibular syndrome clinically indistinguishable from viral neuronitis."
+   ]
+  },
+  {
+   "at": "b79",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Autoimmune or immune-mediated pathways represent another non-viral etiologic avenue.",
+    "An influential review by Greco et al. (2014) asks whether VN could be an immune-related neuropathy analogous to a localized Guillain-Barré or multiple sclerosis (MS) affecting the vestibular nerve .",
+    "Support for this idea comes from immunological findings: patients with VN can exhibit an imbalance between T-helper and T-suppressor cells similar to that seen in MS .",
+    "There are case reports of demyelinating lesions (MS plaques) selectively involving the vestibular nerve and mimicking VN , implying that autoimmunity can selectively target this system.",
+    "It is conceivable that in some instances a viral infection serves as a trigger for an autoimmune reaction against vestibular nerve epitopes, or that idiopathic autoimmunity arises, causing VN without any active infection.",
+    "The efficacy of corticosteroids in VN treatment, which may improve peripheral vestibular recovery, whereas antivirals alone do not , is consistent with an inflammatory or immune-mediated injury as the final common pathway."
+   ]
+  },
+  {
+   "at": "b80",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Stress-related mechanisms also deserve mention.",
+    "\"Stress\" in this context can be physiological (heat or exertion) or psychological.",
+    "Recent studies have revealed a robust relationship between stress (both physiological and psychological) and symptomatic HSV recurrence , which has been linked to the onset of VN .",
+    "Additionally, stress elevates cortisol and catecholamine levels , which might transiently reduce inner ear blood flow or modulate immune responses, compounding the risk of either a viral or ischemic event in the vestibular nerve.",
+    "While direct studies on stress as a trigger for VN are lacking, the concept aligns with the multifactorial etiology that recent literature endorses."
+   ]
+  },
+  {
+   "at": "b81",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "The positive correlation of VN incidence with high temperature anomalies, coupled with a nonsignificant negative correlation with wind anomalies, can thus be interpreted in light of the above mechanisms.",
+    "First, unusually hot weather constitutes a physiologic stressor that might precipitate reactivation of latent viruses implicated in VN (HSV type 1) or otherwise impair host immune responses .",
+    "Second, heat exposure can promote dehydration and hemoconcentration , potentially compromising the inner ear’s microcirculation.",
+    "Higher temperatures have been linked to increased blood viscosity and cardiovascular strain, which in susceptible individuals could lead to labyrinthine ischemia (similar to how temperature or pressure shifts can trigger strokes or myocardial infarctions ), a proposed non-viral mechanism for acute vestibular dysfunction ."
+   ]
+  },
+  {
+   "at": "b82",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "In our analysis, higher-than-average wind speeds showed a slight negative correlation with VN case frequency, but this trend was not statistically significant.",
+    "There is little direct literature on wind as an isolated trigger for vestibular disorders, which is consistent with the absence of a significant effect in our data.",
+    "Indirectly, windiness often accompanies specific weather systems that include pressure and temperature changes, so any influence of wind could be confounded by those factors.",
+    "One speculative hypothesis is that strong winds disperse environmental pollutants or viral particles and thus might reduce exposure to certain triggers.",
+    "Another possibility is behavioral, for instance, very windy or stormy conditions might reduce outdoor activities and close-contact gatherings, slightly decreasing transmission of respiratory viruses that can antecede VN.",
+    "However, these ideas remain conjectural.",
+    "Notably, the UK Ménière’s disease study monitored wind speed along with other variables, and it found that wind per se did not emerge as a significant predictor of symptom severity when pressure and humidity were accounted for .",
+    "Therefore, the mild negative association between wind anomalies and VN in our findings is likely incidental or mediated by other meteorological conditions."
+   ]
+  },
+  {
+   "at": "b83",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "We should acknowledge several limitations in our study.",
+    "First, the sample size (84 cases for seasonality, 102 total) is moderate, sufficient to detect large effects but possibly underpowered for subtle patterns.",
+    "A few more cases could tip a month’s count and change the outcome.",
+    "Second, as an observational study, we can only report associations, not prove causation.",
+    "Unmeasured confounders such as air pollution levels, viral infection rates, or individual patient comorbidities could underlie or modulate the observed weather relationships.",
+    "Third, our analysis was ecological (monthly aggregate level), which is appropriate for detecting broad correlations but cannot prove causality at the individual level.",
+    "We assumed that if a weather factor is a trigger, it would show up in aggregate timing of cases, but individual susceptibility varies.",
+    "Fourth, our study is from a single geographic region, and results might differ in other climates.",
+    "Finally, meteorological data were taken from area-wide stations, and individual patients’ true exposures might differ (for example, indoor climate control or travel could modify personal exposure to ambient conditions)."
+   ]
+  },
+  {
+   "at": "b84",
+   "path": "Conclusions",
+   "kind": "p",
+   "s": [
+    "In this study, we found no evidence of strict seasonality in vestibular neuritis incidence, but we identified a significant positive correlation between monthly maximum temperature anomalies and case frequency.",
+    "This finding suggests that environmental stressors, particularly heat, may act as triggers for VN, potentially through viral reactivation, vascular compromise, or immune modulation.",
+    "The absence of a clear seasonal pattern, combined with growing evidence of vascular and autoimmune contributors, underscores the multifactorial nature of VN.",
+    "VN appears to arise from the interplay of infectious, vascular, and immune mechanisms influenced by environmental exposures.",
+    "Clinically, awareness of heat-related susceptibility may help guide patient counseling during periods of extreme weather, particularly in older patients or those with vascular comorbidities.",
+    "Future multicenter studies with larger sample sizes and daily-level weather linkage are warranted to clarify the role of specific meteorological triggers.",
+    "Integrating meteorological data with clinical and virological markers may ultimately improve risk stratification and help predict case patterns in vestibular disorders."
+   ]
+  }
+ ]
+}
