@@ -12,7 +12,7 @@ Rewritten by Claude on 23 Dec 2026 as the pilot for "One question runs through t
 4. **Mixed up with.** Polymyalgia rheumatica, which can occur with it (5).
 5. **Often got wrong.** No source says what students get wrong, so no "often thought" line is made.
 6. **Arbitrary lists.** Medicine lists (14, 15) stay as lists.
-7. **Pictures or tables.** A flow from suspicion to steroids, with the vision question (6, 7, 9, 10).
+7. **Pictures or tables.** A flow from suspicion to steroids, with the vision question (6, 7, 9, 10, 27). Bloods and referral are for everyone, not only people with no vision problems. No row says whether bloods come before the first dose, so the gaps say that.
 8. **Not told by the agreed rows.** The usual age (17, held: no second source for 50), steroid doses, whether bloods are taken before the first dose. Sources differ on aspirin (14, 34), and the last step says so.
 9. **Which teaching moves, and why?** Cause first in step 1: narrowing and clotting explain the jaw and eye problems (18). Schema in step 4: the vision question decides how fast the eye team sees them (9, 10).
 

@@ -31,14 +31,13 @@
     "check": [
       "Without quick treatment it can lead to stroke and blindness",
       "Lost vision has little chance of recovery",
-      "No routine blood marker settles it, and skip lesions limit what a biopsy can pick up"
+      "So high-dose steroids start once it is suspected"
     ],
     "rows": [
       6,
       10,
-      31,
-      23,
-      24
+      27,
+      31
     ]
   },
   "steps": [
@@ -118,32 +117,35 @@
         }
       ],
       "flow": {
-        "cap": "Suspected giant cell arteritis",
+        "cap": "When giant cell arteritis is suspected",
         "claims": [
           6,
+          7,
           9,
           10,
-          7
+          27
         ],
         "steps": [
           {
-            "t": "Urgent GP appointment or NHS 111"
+            "t": "Urgent GP appointment or help from NHS 111"
+          },
+          {
+            "t": "High-dose steroids once it is suspected, before it is confirmed"
           },
           {
             "ask": "Any vision problems?",
             "paths": [
               {
                 "if": "Yes",
-                "then": "Same-day hospital eye appointment"
+                "then": "Same-day hospital eye appointment as well"
               },
               {
-                "if": "No",
-                "then": "Blood tests and specialist referral"
+                "if": "No"
               }
             ]
           },
           {
-            "t": "Steroids started before the diagnosis is confirmed"
+            "t": "Blood tests and referral to a specialist"
           }
         ]
       }
@@ -225,7 +227,7 @@
     }
   ],
   "remember": [
-    "Vision problems need a same-day hospital eye appointment.",
+    "In suspected giant cell arteritis, vision problems need a same-day hospital eye appointment.",
     "Start high-dose steroids once giant cell arteritis is suspected, before it is confirmed.",
     "Do not stop the steroids suddenly unless a doctor says so."
   ],

@@ -7,7 +7,7 @@
    "id": "gca-urgent",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Why it is urgent",
+   "story_step": "Why can't it wait?",
    "stem": "A 72-year-old woman has new severe headaches, a tender scalp at her temples and pain in her jaw when she chews.",
    "task": "What should she do?",
    "options": [
@@ -42,7 +42,7 @@
    "id": "gca-steroids-before",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Steroids first",
+   "story_step": "Treat before you're sure",
    "stem": "A man with suspected temporal arteritis is started on prednisolone before his biopsy result is back. He asks why they did not wait.",
    "task": "Which explanation is most accurate?",
    "options": [
@@ -76,7 +76,7 @@
    "id": "gca-vision",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Why it is urgent",
+   "story_step": "Why can't it wait?",
    "stem": "A woman being assessed for temporal arteritis mentions she has had double vision since yesterday.",
    "task": "Who should see her, and when?",
    "options": [
@@ -110,7 +110,7 @@
    "id": "gca-stopping",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Steroids first",
+   "story_step": "Staying safe on steroids",
    "stem": "A man on prednisolone for temporal arteritis feels well and wants to stop his tablets today.",
    "task": "What is the best advice?",
    "options": [
@@ -144,7 +144,7 @@
    "id": "gca-sba-negative",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Tests",
+   "story_step": "Then look for proof",
    "stem": "A 76-year-old woman has had three weeks of new temporal headache, scalp tenderness and jaw pain on chewing. Her CRP and platelet count are raised. Her headache settled within two days of starting high-dose prednisolone. A biopsy of a short segment of one temporal artery, taken a week later, is reported as normal.",
    "task": "What is the most appropriate next step?",
    "options": [
@@ -163,7 +163,7 @@
       13,
       24
      ],
-     "why": "Skip lesions can make a biopsy falsely negative, and steroids should not be stopped suddenly."
+     "why": "Skip lesions limit the sensitivity of a biopsy, and steroids should not be stopped suddenly."
     },
     {
      "t": "Replace prednisolone with methotrexate",
@@ -193,13 +193,13 @@
      "why": "New headache at 76 with jaw pain and raised inflammatory markers fits arteritis, whatever this biopsy shows."
     }
    ],
-   "idea": "Skip lesions risk a false negative temporal artery biopsy if the sample comes from a spared segment, so the clinical picture still counts."
+   "idea": "Skip lesions limit the sensitivity of temporal artery biopsy, so a normal result does not rule giant cell arteritis out."
   },
   {
    "id": "gca-sba-optic",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Why it is urgent",
+   "story_step": "Why can't it wait?",
    "stem": "An 80-year-old man wakes with painless loss of vision in his right eye. He has had scalp tenderness and weight loss for a month. The right pupil reacts poorly to direct light. The right optic disc is pale and swollen, the rest of the retina looks normal, and his eye movements are full. His ESR is 88 mm/hour.",
    "task": "Which complication explains his visual loss?",
    "options": [
@@ -250,7 +250,7 @@
    "id": "gca-sba-jaw",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Inflamed arteries",
+   "story_step": "What is inflamed?",
    "stem": "A 74-year-old woman has pain in both cheeks that starts after two minutes of chewing and eases when she rests. She has new headaches and thickened, tender vessels at both temples. Her teeth and jaw joints are normal, and muscle power is full.",
    "task": "Which process best explains her facial pain?",
    "options": [
@@ -301,7 +301,7 @@
    "id": "gca-sba-large",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Inflamed arteries",
+   "story_step": "How does it show?",
    "stem": "A 69-year-old woman who has never smoked has had three months of fever, weight loss and aching in the left arm when she hangs out washing. The left radial pulse is weak, and blood pressure is 25 mmHg lower in the left arm. She has no headache or visual symptoms. CRP is 74 mg/L, and ultrasound of the temporal arteries is normal.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -309,8 +309,7 @@
      "t": "Large vessel giant cell arteritis",
      "role": "key",
      "rows": [
-      21,
-      26
+      21
      ]
     },
     {
@@ -350,13 +349,13 @@
      "why": "This would cause headache, jaw pain or visual symptoms, which she does not have."
     }
    ],
-   "idea": "Large vessel giant cell arteritis can cause limb claudication or absent pulses, and the temporal arteries can be spared."
+   "idea": "Large vessel giant cell arteritis can cause limb claudication or absent pulses, depending on the vessels affected."
   },
   {
    "id": "gca-sba-tocilizumab",
    "kind": "why",
    "answer_first": true,
-   "story_step": "Steroids first",
+   "story_step": "Staying safe on steroids",
    "stem": "A 71-year-old man with giant cell arteritis has relapsed twice while his prednisolone was being reduced, and he now has diabetes and a vertebral fracture. His specialist adds weekly tocilizumab injections so that the steroid dose can come down.",
    "task": "How does the new drug control the disease?",
    "options": [
@@ -409,7 +408,7 @@
    "id": "gca-sba-aorta",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "Why it is urgent",
+   "story_step": "Why can't it wait?",
    "stem": "A 78-year-old woman had giant cell arteritis three years ago and stopped treatment early. She now has a week of deep pain between the shoulder blades. She has a new early diastolic murmur, and chest X-ray shows a widened mediastinum. Her spine is not tender and her haemoglobin is normal.",
    "task": "Which complication needs to be excluded urgently?",
    "options": [
