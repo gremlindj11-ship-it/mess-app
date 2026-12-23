@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 24. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 25. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 18. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 18. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-colchicine-questions | 10 | 0 |
 | pmc12263481 | 2 | 0 |
 | nhs-allopurinol-questions | 1 | 0 |
-| nhs-gout-treatment | 1 | 0 |
+| nhs-gout-treatment | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -30,6 +30,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Interactions | Grapefruit juice | written, not agreed | 22 |
 | 14 | Advice for patients | Missed doses and spacing | written, not agreed | 23 |
 | 15 | Confused with | Allopurinol | written, not agreed | 24 |
-| 16 | Confused with | NSAIDs | written, not agreed | 25 |
+| 16 | Confused with | NSAIDs | written, not agreed | 25, 26 |
 | 17 | Often missed | Vomiting and diarrhoea as an early warning | written, not agreed | 10 |
 | 18 | Why | Why the gut and marrow suffer first | written, not agreed | 14 |

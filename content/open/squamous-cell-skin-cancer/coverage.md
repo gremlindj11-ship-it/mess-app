@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 29. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 19. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 18. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc9323313 | 10 | 0 |
 | nhs-non-melanoma-skin-cancer-tests-and-next-steps | 1 | 0 |
 | pmc11941642 | 1 | 0 |
-| nhs-non-melanoma-skin-cancer-symptoms | 1 | 0 |
+| nhs-non-melanoma-skin-cancer-symptoms | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 5 | Presentation | Precursors, actinic keratosis and Bowen disease | written, not agreed | 9, 10, 11 |
 | 6 | Presentation | Invasive squamous cell carcinoma | written, not agreed | 12, 13, 14 |
 | 7 | Presentation | High-risk features | written, not agreed | 15 |
-| 8 | Investigations | Biopsy | written, not agreed | 18, 19 |
+| 8 | Investigations | Biopsy | written, not agreed | 18, 19, 30 |
 | 9 | Investigations | Checking lymph nodes and imaging | written, not agreed | 20, 21 |
 | 10 | Management | Surgical excision | written, not agreed | 22, 23 |
 | 11 | Management | Positive margins | written, not agreed | 24 |

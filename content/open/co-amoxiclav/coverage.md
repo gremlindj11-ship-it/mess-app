@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 25. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 26. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 16. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 16. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -12,6 +12,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-co-amoxiclav | 12 | 0 |
 | pmc7819498 | 6 | 0 |
 | pmc6789713 | 1 | 0 |
+| nhs-antibiotics | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -23,7 +24,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 6 | Side effects | Liver injury: pattern, risk and timing | written, not agreed | 11, 12, 13, 14, 15 |
 | 7 | Side effects | Liver injury: what to do | written, not agreed | 16, 17, 18 |
 | 8 | Cautions | Allergy | written, not agreed | 19 |
-| 9 | Cautions | Past liver problems, kidney problems and glandular fever | written, not agreed | 20 |
+| 9 | Cautions | Past liver problems, kidney problems and glandular fever | written, not agreed | 20, 27 |
 | 10 | Cautions | Pregnancy and breastfeeding | written, not agreed | 22, 23 |
 | 11 | Interactions | Medicines that may not mix well | written, not agreed | 24 |
 | 12 | Advice for patients | Food and finishing the course | written, not agreed | 25, 26 |

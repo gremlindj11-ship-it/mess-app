@@ -12,4 +12,4 @@ Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check
 8. **Not told by the agreed rows.** Antibiotics, wound care, fistula surgery.
 9. **Which teaching moves, and why?** Site first; the sphincter explains the later choices.
 
-**Statements not used:** 10, 13, 16, 23, 25 (disputed, held or detail kept for questions and cards).
+**Statements not used:** 2, 10, 13, 16, 17, 23, 25 (disputed, held or detail kept for questions and cards).

@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 21. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 22. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 16. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 16. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-codeine-about | 8 | 0 |
-| mhra-codeine-children | 10 | 0 |
+| mhra-codeine-children | 11 | 0 |
 | pmc12476432 | 1 | 0 |
 | pmc10144480 | 1 | 0 |
 | mhra-benzo-opioid | 1 | 0 |
@@ -23,7 +23,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 6 | Side effects | Serious ones and toxicity | written, not agreed | 9, 10 |
 | 7 | Side effects | Constipation and laxatives | written, not agreed | 11 |
 | 8 | Cautions | Who needs care | written, not agreed | 7, 12 |
-| 9 | Cautions | Children | written, not agreed | 13, 14, 15 |
+| 9 | Cautions | Children | written, not agreed | 13, 14, 15, 23 |
 | 10 | Cautions | Breastfeeding | written, not agreed | 16 |
 | 11 | Cautions | Kidney disease | written, not agreed | 17 |
 | 12 | Interactions | Other sedating medicines | written, not agreed | 18, 19 |

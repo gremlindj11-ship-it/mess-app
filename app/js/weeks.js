@@ -11,7 +11,7 @@ async function weeksGet() { const d = await idb(); return new Promise((ok, no) =
 async function weeksKeep(now) {
   if (SAMPLE) return; const at = now || Date.now();
   try { WEEKS = await weeksGet(); const last = WEEKS[WEEKS.length - 1]; if (hasWork(db) && (!last || at - last.at >= WEEK || at < last.at)) { WEEKS = [...WEEKS, { at, db: JSON.stringify(db) }].slice(-WEEKS_KEPT); await weeksPut(WEEKS); } } catch (e) { /* private windows and full disks: Mess works as before, with no weekly copy */ }
-  if (ui.page === 'Profile') render();
+  const rows = document.getElementById('weekrows'); if (rows) rows.innerHTML = weeksRow(); // Me may be open and in use: fill in its list, never redraw the page
 }
 const weekSays = (w) => { let n = 0, c = 0; try { const o = JSON.parse(w.db); n = (o.history || []).length; c = (o.cards || []).length; } catch (e) { } return n + (n === 1 ? ' question' : ' questions') + ' and ' + c + (c === 1 ? ' card' : ' cards'); };
 // In Me, under Backup, More.

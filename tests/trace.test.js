@@ -20,6 +20,11 @@ const root = process.cwd();
   s = copy(); s[name].remember[0] += ' Never.'; expect(s, 'a changed remember line');
   const tn = Object.keys(base).find(t => base[t].steps.some(x => x.table)); if (tn) { s = copy(); const tb = s[tn].steps.find(x => x.table).table; tb.rows[0][1] = tb.rows[0][1] + ' or more'; expect(s, 'a changed table cell'); }
   const on = Object.keys(base).find(t => base[t].steps.some(x => (x.pts || []).some(p => p && typeof p === 'object'))); if (on) { s = copy(); const p = s[on].steps.find(x => (x.pts || []).some(p => p && typeof p === 'object')).pts.find(p => p && typeof p === 'object'); p.t = p.t.replace(/^(\w+)/, '$1 always'); expect(s, 'a changed short version'); }
+  // a hook onto another topic's agreed row is followed there, and only there: a changed word, or a tag that names the wrong topic, is caught
+  const tags = (t) => base[t].steps.flatMap((x, i) => (x.pts || []).map((p, j) => [i, j, p && p.learn])).filter(x => x[2] && x[2].hook && (x[2].at || []).some(a => a.n !== t)), hn = Object.keys(base).find(t => tags(t).length);
+  if (hn) { const [i, j] = tags(hn)[0], L = (x) => x[hn].steps[i].pts[j].learn;
+    s = copy(); L(s).hook = L(s).hook.replace(/\b(\w{5,})\b/, 'often $1'); expect(s, 'a changed hook onto another topic');
+    s = copy(); L(s).at = [{ n: hn, row: 2 }]; expect(s, 'a hook whose tag names the wrong topic'); }
   // a story served with no story.json behind it
   s = copy(); s['Made-up topic'] = base[name]; expect(s, 'a story with no source folder');
   console.log(`Trace check works: ${ok.lines.length} served story lines traced; changed points, bridges, ideas, remember lines, table cells and short versions are caught`);

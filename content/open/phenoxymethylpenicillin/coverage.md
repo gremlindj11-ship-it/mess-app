@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 22. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 23. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 15. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 15. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -12,6 +12,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc11327957 | 1 | 0 |
 | pmc7593338 | 2 | 0 |
 | nhs-phenoxymethylpenicillin-questions | 17 | 0 |
+| nhs-clarithromycin-questions | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -21,7 +22,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 4 | When it is used | Preventing infection in sickle cell disease and after splenectomy | written, not agreed | 8 |
 | 5 | Side effects | Common side effects | written, not agreed | 10 |
 | 6 | Side effects | Serious side effects and emergencies | written, not agreed | 11, 12, 13, 14 |
-| 7 | Cautions | Allergy and asthma | written, not agreed | 15 |
+| 7 | Cautions | Allergy and asthma | written, not agreed | 15, 24 |
 | 8 | Cautions | Vomiting and kidney problems | written, not agreed | 16 |
 | 9 | Cautions | Pregnancy and breastfeeding | written, not agreed | 17, 18 |
 | 10 | Interactions | Medicines that may not mix well | written, not agreed | 19 |

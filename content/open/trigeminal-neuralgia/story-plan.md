@@ -12,4 +12,4 @@ Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check
 8. **Not told by the agreed rows.** Doses, pregnancy, success rates of surgery, other facial pain.
 9. **Which teaching moves, and why?** Cause first in step 1, because it explains the triggers and the operation.
 
-**Statements not used:** 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29 (disputed, held or detail kept for questions and cards).
+**Statements not used:** 2, 4, 6, 12, 15, 17, 25, 27 (disputed, held or detail kept for questions and cards).

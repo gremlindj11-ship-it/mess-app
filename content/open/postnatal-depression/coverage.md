@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 32. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 18. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 17. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc11083152 | 4 | 0 |
 | pmc10438791 | 2 | 0 |
 | pmc12641302 | 5 | 0 |
-| nhs-postpartum-psychosis | 6 | 0 |
+| nhs-postpartum-psychosis | 7 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -24,8 +24,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Management | Talking therapy | written, not agreed | 17, 18 |
 | 8 | Management | Antidepressants | written, not agreed | 18, 19 |
 | 9 | Management | Breastfeeding | written, not agreed | 20, 21, 22, 23 |
-| 10 | Management | Severe illness | written, not agreed | 18, 24 |
-| 11 | Emergency | Postpartum psychosis | written, not agreed | 7, 25, 26, 27, 28, 29 |
+| 10 | Management | Severe illness | written, not agreed | 18, 24, 33 |
+| 11 | Emergency | Postpartum psychosis | written, not agreed | 7, 25, 26, 27, 28, 29, 33 |
 | 12 | Complications | Effects on the baby, partner and family | written, not agreed | 31 |
 | 13 | Prognosis | Recovery | written, not agreed | 32 |
 | 14 | Confused with | Baby blues | written, not agreed | 9, 10 |

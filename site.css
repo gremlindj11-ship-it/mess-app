@@ -606,3 +606,15 @@ html,body{overflow-x:clip}
 .allf i{width:28px;height:28px;border-radius:8px;background:#f1e6cf;grid-row:1/3}.allf svg{width:18px;height:18px;fill:var(--navy)}
 .allf b{font:600 15px/1.3 var(--body)}.allf small{font-size:13.5px;line-height:1.35;color:var(--muted)}
 @media (max-width:1000px){.allg{columns:2}}@media (max-width:640px){.allg{columns:1}.allg section{margin-bottom:24px}}
+/* 23 Dec 2026 (Sofia: "maybe some small parts in white as highlight? done artistically"): the page stays cream, and white means
+   "look here". Step 2 sits in a sweep of white whose edges break up into the cream in pixels, like light in The Royal Mess;
+   above and below it, only the one card you are using is white. */
+.web{--e:4px;isolation:isolate;border-top:0;padding-block:clamp(96px,9vw,128px) clamp(84px,8vw,112px)}
+.knows{border-top:0}
+.web::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);image-rendering:pixelated;
+  background:url(art/white-edge-top.png) 50% 0/calc(64*var(--e)) calc(14*var(--e)) repeat-x,url(art/white-edge-bottom.png) 50% 100%/calc(64*var(--e)) calc(14*var(--e)) repeat-x,linear-gradient(#fff,#fff) 0 50%/100% calc(100% - 28*var(--e)) no-repeat}
+.web .net{background:none;box-shadow:none}
+.web .node .sp{background:#fff}
+.home .story,.rota>li.on>.slot,.day.on li.on>.v{background:#fff}
+@media (min-width:901px){.rota>li.on>.slot::before{background:linear-gradient(#fff,#fff) 50%/100% 3px no-repeat}}
+@media (max-width:900px){.web{--e:3px;padding-block:84px 72px}.rota>li.on>.slot{background:none}}

@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 22. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 24. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 17. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 17. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -19,6 +19,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-tramadol-interactions | 4 | 0 |
 | nhs-tramadol-questions | 1 | 0 |
 | mhra-benzo-opioid | 1 | 0 |
+| nhs-ibuprofen-about | 1 | 0 |
+| pmc13290370 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -31,8 +33,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Cautions | Who needs care | written, not agreed | 9, 10 |
 | 8 | Cautions | Slow-release tablets | written, not agreed | 11 |
 | 9 | Interactions | Warfarin | written, not agreed | 12 |
-| 10 | Interactions | MAOIs and serotonin syndrome | written, not agreed | 14, 15 |
-| 11 | Interactions | Other opioids and sedatives | written, not agreed | 16, 17, 19 |
+| 10 | Interactions | MAOIs and serotonin syndrome | written, not agreed | 14, 15, 25 |
+| 11 | Interactions | Other opioids and sedatives | written, not agreed | 16, 17, 19, 24 |
 | 12 | Interactions | Medicines that weaken it | written, not agreed | 18 |
 | 13 | Monitoring | INR and sodium | written, not agreed | 7, 13 |
 | 14 | Stopping | Withdrawal and tapering | written, not agreed | 20, 21 |

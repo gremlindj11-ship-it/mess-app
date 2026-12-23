@@ -12,4 +12,4 @@ Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check
 8. **Not told by the agreed rows.** Doses, course lengths, allergy alternatives.
 9. **Which teaching moves, and why?** Cause first, because the spectrum explains the uses.
 
-**Statements not used:** 2, 13, 15, 18, 20, 22 (disputed, held or detail kept for questions and cards).
+**Statements not used:** 2, 13, 15, 18, 20, 22, 24 (disputed, held or detail kept for questions and cards).

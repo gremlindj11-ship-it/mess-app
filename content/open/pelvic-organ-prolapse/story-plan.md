@@ -12,4 +12,4 @@ Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check
 8. **Not told by the agreed rows.** Other vaginal lumps, pessary changes, choice of repair.
 9. **Which teaching moves, and why?** Cause first, because each treatment either strengthens, replaces or rebuilds support.
 
-**Statements not used:** 8, 13, 14, 19, 24 (disputed, held or detail kept for questions and cards).
+**Statements not used:** 2, 3, 8, 13, 14, 19, 24 (disputed, held or detail kept for questions and cards).

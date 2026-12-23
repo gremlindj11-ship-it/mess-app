@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 25. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 27. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 18. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 18. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc10383968 | 1 | 0 |
-| nhs-allopurinol-questions | 17 | 0 |
-| nhs-gout-treatment | 3 | 0 |
+| nhs-allopurinol-questions | 18 | 0 |
+| nhs-gout-treatment | 4 | 0 |
 | pmc9498246 | 1 | 0 |
 | pmc12263481 | 1 | 0 |
 | nhs-colchicine-questions | 2 | 0 |
@@ -28,9 +28,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Cautions | Pregnancy and breastfeeding | written, not agreed | 17, 18 |
 | 11 | Interactions | Azathioprine | written, not agreed | 19 |
 | 12 | Interactions | Other medicines | written, not agreed | 20 |
-| 13 | Advice for patients | Not stopping, and missed doses | written, not agreed | 21, 22 |
+| 13 | Advice for patients | Not stopping, and missed doses | written, not agreed | 21, 22, 28 |
 | 14 | Confused with | Colchicine | written, not agreed | 25 |
-| 15 | Confused with | NSAIDs for the attack | written, not agreed | 26 |
+| 15 | Confused with | NSAIDs for the attack | written, not agreed | 26, 27 |
 | 16 | Often missed | More attacks when it is started | written, not agreed | 23, 24 |
 | 17 | Often missed | A new rash | written, not agreed | 13 |
 | 18 | Why | Why blocking the enzyme lowers uric acid | written, not agreed | 2 |

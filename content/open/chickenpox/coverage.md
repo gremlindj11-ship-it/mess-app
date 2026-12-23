@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 30. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 20. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 20. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc11857854 | 5 | 0 |
-| gov-varicella-pep | 12 | 0 |
+| gov-varicella-pep | 13 | 0 |
 | nhs-shingles | 1 | 0 |
 | gov-schools-a-to-z | 2 | 0 |
 | nhs-chickenpox | 6 | 0 |
@@ -28,7 +28,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Management | Care of a well child | written, not agreed | 14, 15 |
 | 10 | Management | Medicines to avoid | written, not agreed | 16, 17 |
 | 11 | Management | Contact in pregnancy or weakened immunity | written, not agreed | 21, 22, 23 |
-| 12 | Management | Chickenpox in pregnancy | written, not agreed | 24, 25 |
+| 12 | Management | Chickenpox in pregnancy | written, not agreed | 24, 25, 31 |
 | 13 | Management | Newborn babies | written, not agreed | 28, 29 |
 | 14 | Complications | Skin infection and sepsis | written, not agreed | 12, 13 |
 | 15 | Complications | Pneumonia and brain infection | written, not agreed | 13, 26 |

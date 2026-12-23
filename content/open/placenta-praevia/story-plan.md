@@ -12,4 +12,4 @@ Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check
 8. **Not told by the agreed rows.** Exact birth timing, anti-D, vasa praevia, world figures.
 9. **Which teaching moves, and why?** Cause first, because position explains the bleeding, the examination rule and the caesarean section.
 
-**Statements not used:** 3, 8, 18, 20, 23, 26 (disputed, held or detail kept for questions and cards).
+**Statements not used:** 3, 8, 9, 18, 20, 23, 26 (disputed, held or detail kept for questions and cards).

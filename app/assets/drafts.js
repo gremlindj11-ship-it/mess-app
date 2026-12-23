@@ -58,7 +58,7 @@ const DRAFTS = {
       "src": "Young 2020"
      },
      {
-      "t": "Adults with ADHD are not uncommonly first treated for anxiety or depression; ADHD should be considered when these do not respond.",
+      "t": "Adults with ADHD are not uncommonly first treated for anxiety or depression; if these resist treatment, they should be screened for ADHD.",
       "src": "Young 2020"
      },
      {
@@ -100,6 +100,10 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
+      "t": "Methylphenidate is a first-line medicine for ADHD in both children and adults.",
+      "src": "Silczuk 2025"
+     },
+     {
       "t": "ADHD medicines must be started and monitored by an ADHD specialist; a GP may take over only under a shared care agreement.",
       "src": "NHS"
      },
@@ -108,7 +112,7 @@ const DRAFTS = {
       "src": "Silczuk 2025"
      },
      {
-      "t": "A non-stimulant such as atomoxetine or guanfacine may be used, especially when stimulants are unsuitable or have not worked.",
+      "t": "A non-stimulant such as atomoxetine or extended-release guanfacine may be used in certain cases, especially when stimulants are unsuitable or have not worked.",
       "src": "Young 2020"
      }
     ]
@@ -188,7 +192,7 @@ const DRAFTS = {
     "bridge": "Acetazolamide is mainly used for eye diseases such as glaucoma.",
     "pts": [
      {
-      "t": "This drug group is standard treatment in many cases of acute angle-closure glaucoma.",
+      "t": "This drug group is standard treatment in many cases of acute angle-closure glaucoma, but should not be given again if a sulfonamide-related effusion is suspected.",
       "src": "Alarfaj 2026"
      },
      {
@@ -573,10 +577,15 @@ const DRAFTS = {
    },
    {
     "h": "Is there a hormonal cause?",
+    "bridge": "Adult acne with signs of a hormonal disorder often needs a search for an endocrine cause.",
     "section": "Investigations",
     "pts": [
      {
       "t": "Clues to raised androgens: irregular periods, hirsutism, clitoral enlargement, female-pattern hair loss, and sudden-onset or resistant acne.",
+      "src": "Kim 2024"
+     },
+     {
+      "t": "When those signs are present, one review advises testing testosterone, DHEA-S, androstenedione, sex hormone-binding globulin, prolactin and cortisol.",
       "src": "Kim 2024"
      }
     ]
@@ -600,6 +609,10 @@ const DRAFTS = {
      },
      {
       "t": "Benzoyl peroxide helps reduce bacterial resistance when combined with antibiotics.",
+      "src": "Kim 2024"
+     },
+     {
+      "t": "Topical retinoids carry a possible risk of fetal malformations, so in pregnancy azelaic acid or topical clindamycin is the better-studied option.",
       "src": "Kim 2024"
      }
     ]
@@ -914,6 +927,10 @@ const DRAFTS = {
       "src": "Bolanowski 2022"
      },
      {
+      "t": "Pegvisomant, a growth hormone receptor antagonist, can normalise IGF-I in most patients.",
+      "src": "Giustina 2023"
+     },
+     {
       "t": "Radiotherapy can target the tumour and lower growth hormone levels.",
       "src": "NHS"
      },
@@ -965,6 +982,148 @@ const DRAFTS = {
    "Giustina A, Biermasz N, Casanueva FF et al. Consensus on criteria for acromegaly diagnosis and remission. Pituitary. 2023. https://doi.org/10.1007/s11102-023-01360-1. Licensed under CC BY 4.0. Reworded by Mess.",
    "Bray DP, Mannam S, Rindler RS et al. Surgery for acromegaly: Indications and goals. Frontiers in Endocrinology. 2022. https://doi.org/10.3389/fendo.2022.924589. Licensed under CC BY 4.0. Reworded by Mess.",
    "Sisco J, van der Lely AJ, Ezzat S et al. Towards an Earlier Diagnosis of Acromegaly and Gigantism. Journal of Clinical Medicine. 2021. https://doi.org/10.3390/jcm10071363. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Actinic keratosis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "An actinic keratosis is a sign of sun-damaged skin that can become squamous cell carcinoma: treat troublesome or multiple patches and biopsy suspicious ones.",
+  "steps": [
+   {
+    "h": "Sun damage that can turn malignant",
+    "bridge": "Actinic keratoses are dysplastic growths of keratinocytes.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Ultraviolet radiation is the main cause, with individual factors adding to it.",
+      "src": "Reinehr 2019"
+     },
+     {
+      "t": "Risk factors: age, sex, fair skin, previous skin cancer and sun exposure at work.",
+      "src": "Reinehr 2019"
+     },
+     {
+      "t": "Immunosuppressed people have more lesions, with a higher risk of progression.",
+      "src": "Reinehr 2019"
+     },
+     {
+      "t": "In severe sun damage, a whole field holds lesions in different phases, from subclinical keratoses to squamous cell carcinoma.",
+      "src": "Reinehr 2019"
+     }
+    ]
+   },
+   {
+    "h": "Rough patches on exposed skin",
+    "bridge": "Run a finger over the skin as well as looking at it.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Early lesions may be easier to feel than to see.",
+      "src": "Reinehr 2019"
+     },
+     {
+      "t": "Dry, rough and scaly, like sandpaper. Skin-coloured, pink, red or brown.",
+      "src": "NHS"
+     },
+     {
+      "t": "Usual sites: face, ears, scalp, hands, arms and legs.",
+      "src": "NHS"
+     },
+     {
+      "t": "Most cause no symptoms. Some burn, itch, hurt or bleed.",
+      "src": "Reinehr 2019"
+     }
+    ]
+   },
+   {
+    "h": "Is it still only a keratosis?",
+    "bridge": "Most are diagnosed clinically.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "If it is unclear, dermoscopy improves accuracy. Doubtful cases need histology.",
+      "src": "Reinehr 2019"
+     },
+     {
+      "t": "Major reasons for biopsy include bleeding, ulceration, induration, rapid growth, redness and large size.",
+      "src": "Reinehr 2019"
+     },
+     {
+      "t": "A lesion that does not respond to usual treatment may also need histology.",
+      "src": "Reinehr 2019"
+     },
+     {
+      "t": "A patch on the lips should be checked in case it is skin cancer.",
+      "src": "NHS"
+     },
+     {
+      "t": "Look-alikes include seborrhoeic keratosis, Bowen's disease, skin cancers, psoriasis and viral warts.",
+      "src": "Reinehr 2019"
+     }
+    ]
+   },
+   {
+    "h": "Choosing treatment",
+    "bridge": "The number of lesions and the trouble they cause guide the plan.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Single patch: a GP might suggest waiting to see if it clears.",
+      "src": "NHS"
+     },
+     {
+      "t": "More than one patch, or a painful or itchy one: treatment is usually recommended.",
+      "src": "NHS"
+     },
+     {
+      "t": "Options: creams and gels, cryotherapy, surgery and photodynamic therapy.",
+      "src": "NHS"
+     },
+     {
+      "t": "For a field: fluorouracil, imiquimod, diclofenac or photodynamic therapy.",
+      "src": "Sinclair 2020"
+     },
+     {
+      "t": "Fluorouracil commonly causes redness, crusting, blistering, erosion and pain. Explain this beforehand.",
+      "src": "Reinehr 2019"
+     }
+    ]
+   },
+   {
+    "h": "Looking after sun-damaged skin",
+    "bridge": "The keratosis is also a marker of wider risk.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "A keratosis may stay stable, clear and recur, or transform into squamous cell carcinoma.",
+      "src": "Reinehr 2019"
+     },
+     {
+      "t": "The risk of melanoma and non-melanoma skin cancer is higher, so surveillance matters.",
+      "src": "Reinehr 2019"
+     },
+     {
+      "t": "Do not sunbathe or use sunlamps or sunbeds, which can damage the skin further.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Early lesions may be easier to feel than to see.",
+   "Bleeding, induration or rapid growth is a reason for biopsy.",
+   "Several studies support treating the field rather than single lesions."
+  ],
+  "gaps": [
+   "How long each cream is used for",
+   "How lesions are graded by thickness",
+   "How transplant recipients are followed up",
+   "Which treatment suits thick lesions best"
+  ],
+  "sources": [
+   "Reinehr CPH, Bakos RM. Actinic keratoses: review of clinical, dermoscopic, and therapeutic aspects ☆ ☆☆. Anais Brasileiros de Dermatologia. 2019. https://doi.org/10.1016/j.abd.2019.10.004. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Sinclair R, Baker C, Spelman L et al. A review of actinic keratosis, skin field cancerisation and the efficacy of topical therapies. The Australasian Journal of Dermatology. 2020. https://doi.org/10.1111/ajd.13447. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Acute angle-closure glaucoma": {
@@ -1133,6 +1292,148 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Tanaka N, Terao E, Fujisawa Y et al. Seventeen-Year Clinical Analysis of Acute Primary Angle-Closure Glaucoma at a Single Japanese Tertiary Center. Cureus. 2026. https://doi.org/10.7759/cureus.112749. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Acute bronchitis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Acute bronchitis is a self-limited, usually viral inflammation of the large airways in which antibiotics have no routine role.",
+  "steps": [
+   {
+    "h": "What is inflamed",
+    "bridge": "Acute bronchitis is inflammation of the large airways.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It is characterised by a cough, sputum or both, and usually lasts for weeks.",
+      "src": "Park 2016"
+     },
+     {
+      "t": "It is self-limited and caused by a virus in most cases.",
+      "src": "Fu 2021"
+     },
+     {
+      "t": "Some patients have had mixed infections with viruses and bacteria.",
+      "src": "Park 2016"
+     }
+    ]
+   },
+   {
+    "h": "What patients notice",
+    "bridge": "Symptoms can be similar to a cold or flu.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "A cough that may bring up mucus, chest pain when coughing, shortness of breath, a sore throat, a runny nose and a high temperature.",
+      "src": "NHS"
+     },
+     {
+      "t": "It usually clears up without treatment, over a few weeks.",
+      "src": "NHS"
+     },
+     {
+      "t": "A post-infectious cough might persist even after a bacterial infection has been treated.",
+      "src": "Park 2016"
+     }
+    ]
+   },
+   {
+    "h": "What else it could be",
+    "bridge": "It is a clinical diagnosis, so a wrong diagnosis is possible.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Severe symptoms, for example shortness of breath with yellow or green mucus, may mean pneumonia.",
+      "src": "NHS"
+     },
+     {
+      "t": "Chest X-rays are done in some cases to rule out pneumonia.",
+      "src": "Park 2016"
+     },
+     {
+      "t": "In an upper respiratory infection, the key symptoms are typically sore throat and nasal symptoms, with cough.",
+      "src": "Park 2016"
+     },
+     {
+      "t": "In adults and adolescents with waning immunity, whooping cough may cause only a prolonged dry cough.",
+      "src": "Machado 2019"
+     },
+     {
+      "t": "Chronic bronchitis is long-term airway inflammation, known as COPD.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Who needs help quickly",
+    "bridge": "Some features need more than self-care.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Struggling to breathe, pale, blue or grey lips or skin, or sudden confusion needs an emergency ambulance.",
+      "src": "NHS"
+     },
+     {
+      "t": "Coughing up blood, chest pain when breathing or coughing, shortness of breath or a weakened immune system needs an urgent GP appointment.",
+      "src": "NHS"
+     },
+     {
+      "t": "So do pregnancy and long-term conditions, such as diabetes or heart, lung or kidney disease.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Treatment",
+    "bridge": "Most cases need self-care, not antibiotics.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Rest, staying at home and not smoking ease symptoms and reduce spread.",
+      "src": "NHS"
+     },
+     {
+      "t": "Antibiotics are not effective for acute bronchitis, which is usually viral, and guidelines advise against them in uncomplicated cases.",
+      "src": "Morley 2020"
+     },
+     {
+      "t": "Unnecessary antibiotics give no clinical improvement and increase resistance.",
+      "src": "Fu 2021"
+     },
+     {
+      "t": "Nausea, rash and diarrhoea were more common with antibiotics than with placebo.",
+      "src": "Willcox 2021"
+     },
+     {
+      "t": "A delayed prescription, taken only if there is no improvement, reduces antibiotic use and keeps patients satisfied.",
+      "src": "Willcox 2021"
+     },
+     {
+      "t": "Antibiotics may be offered if bronchitis is caused by a more serious infection.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Acute bronchitis is usually viral and clears up without treatment.",
+   "Severe symptoms may mean pneumonia.",
+   "A cough that lingers does not mean that antibiotics are needed."
+  ],
+  "gaps": [
+   "Which antibiotic is used when one is needed",
+   "How C-reactive protein testing guides treatment",
+   "Whether inhalers help",
+   "When a chest X-ray is needed after a long cough"
+  ],
+  "sources": [
+   "Park JY, Park S, Lee SH et al. Microorganisms Causing Community-Acquired Acute Bronchitis: The Role of Bacterial Infection. PLoS ONE. 2016. https://doi.org/10.1371/journal.pone.0165553. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Fu M, Wushouer H, Hu L et al. Outpatient prescribing pattern for acute bronchitis in primary healthcare settings in China. NPJ Primary Care Respiratory Medicine. 2021. https://doi.org/10.1038/s41533-021-00234-y. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Machado MB, Passos SD. SEVERE PERTUSSIS IN CHILDHOOD: UPDATE AND CONTROVERSY - SYSTEMATIC REVIEW. Revista Paulista de Pediatria. 2019. https://doi.org/10.1590/1984-0462/;2019;37;3;00006. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Morley VJ, Firgens EPC, Vanderbilt RR et al. Factors associated with antibiotic prescribing for acute bronchitis at a university health center. BMC Infectious Diseases. 2020. https://doi.org/10.1186/s12879-020-4825-2. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Willcox M, Simpson C, Wilding S et al. Pelargonium sidoides root extract for the treatment of acute cough due to lower respiratory tract infection in adults: a feasibility double-blind, placebo-controlled randomised trial. BMC Complementary Medicine and Therapies. 2021. https://doi.org/10.1186/s12906-021-03206-4. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Acute pancreatitis": {
@@ -1482,6 +1783,146 @@ const DRAFTS = {
    "Slobod D, Damia A, Leali M et al. Pathophysiology and Clinical Meaning of Ventilation-Perfusion Mismatch in the Acute Respiratory Distress Syndrome. Biology. 2022. https://doi.org/10.3390/biology12010067. Licensed under CC BY 4.0. Reworded by Mess.",
    "Battaglini D, Fazzini B, Silva PL et al. Challenges in ARDS Definition, Management, and Identification of Effective Personalized Therapies. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12041381. Licensed under CC BY 4.0. Reworded by Mess.",
    "Morales-Quinteros L, Camprubí-Rimblas M, Bringué J et al. The role of hypercapnia in acute respiratory failure. Intensive Care Medicine Experimental. 2019. https://doi.org/10.1186/s40635-019-0239-0. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Acute stress reaction": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A temporary, understandable reaction to an extreme event: give safety and practical support, avoid routine debriefing, and look again if it does not settle.",
+  "steps": [
+   {
+    "h": "A normal reaction to an extreme event",
+    "bridge": "An acute stress reaction is a set of temporary symptoms after an extremely threatening or horrifying event.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "The sympathetic system and the hypothalamic-pituitary-adrenal axis are strongly activated.",
+      "src": "Rao 2026"
+     },
+     {
+      "t": "It is regarded as a normal response given how severe the event was, not as a disorder.",
+      "src": "Adler 2022"
+     },
+     {
+      "t": "It can follow a medical emergency, massive bleeding or a violent assault.",
+      "src": "Rao 2026"
+     },
+     {
+      "t": "Threats that are intense, prolonged or unpredictable are more likely to cause it.",
+      "src": "Rao 2026"
+     }
+    ]
+   },
+   {
+    "h": "What it looks like",
+    "bridge": "The body, thinking and behaviour can all be affected.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Features can include a fast heart rate, sweating, rapid breathing, disorientation, not responding or being overalert.",
+      "src": "Adler 2022"
+     },
+     {
+      "t": "The person may be in a stupor or overactive.",
+      "src": "Adler 2022"
+     }
+    ]
+   },
+   {
+    "h": "Reaction, panic or PTSD?",
+    "bridge": "Time and trigger separate the look-alikes.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Panic attacks often come without a clear outside trigger and tend to recur.",
+      "src": "Adler 2022"
+     },
+     {
+      "t": "Acute stress disorder is a clinical disorder: symptoms persist for days or weeks and impair normal functioning.",
+      "src": "Adler 2022"
+     },
+     {
+      "t": "An acute stress reaction can come before PTSD, but does not mean that PTSD will follow.",
+      "src": "Adler 2022"
+     }
+    ]
+   },
+   {
+    "h": "The first look",
+    "bridge": "It is recognised by observation, not by formal scales.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "First ask whether the person is safe, conscious and alert, can communicate and can follow simple instructions.",
+      "src": "Rao 2026"
+     },
+     {
+      "t": "Severe confusion, disorientation, marked agitation, a trance-like state or aggression may need immediate help.",
+      "src": "Rao 2026"
+     }
+    ]
+   },
+   {
+    "h": "Look, listen, link",
+    "bridge": "Psychological first aid is the most widely used immediate approach.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Look for safety, needs and risks; listen calmly; link to information, family, medical care and social support.",
+      "src": "Rao 2026"
+     },
+     {
+      "t": "The aim is not to work through distressing memories, but to lower arousal and help the person reconnect with reality.",
+      "src": "Rao 2026"
+     },
+     {
+      "t": "Debriefing straight after trauma does not prevent PTSD and was sometimes linked with worse outcomes.",
+      "src": "Bandelow 2026"
+     },
+     {
+      "t": "Support should help restore sleep, nutrition, activity, daily routines and communication.",
+      "src": "Rao 2026"
+     },
+     {
+      "t": "Routine benzodiazepines are discouraged after trauma.",
+      "src": "Rao 2026"
+     }
+    ]
+   },
+   {
+    "h": "When it does not settle",
+    "bridge": "Symptoms that persist or worsen need a fresh look.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Clear worsening or significant loss of function should lead to referral for specialist assessment.",
+      "src": "Rao 2026"
+     },
+     {
+      "t": "Trauma-focused CBT may be considered for adults whose symptoms come with significant loss of function.",
+      "src": "Rao 2026"
+     },
+     {
+      "t": "Medicines should be kept for selected people, such as those with severe insomnia or severe anxiety.",
+      "src": "Rao 2026"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "An acute stress reaction is a temporary, normal response to an extreme event.",
+   "Offer practical support straight after trauma, not routine debriefing.",
+   "Routine benzodiazepines after trauma are discouraged."
+  ],
+  "gaps": [
+   "How soon to review someone after a trauma",
+   "Acute stress reactions in children",
+   "Care after sexual assault or domestic abuse"
+  ],
+  "sources": [
+   "Rao H, Ding L, Wang Y et al. Advances in time-sensitive assessment and intervention for acute stress reaction. Frontiers in Psychology. 2026. https://doi.org/10.3389/fpsyg.2026.1836560. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Adler AB, Gutierrez IA. Acute Stress Reaction in Combat: Emerging Evidence and Peer-Based Interventions. Current Psychiatry Reports. 2022. https://doi.org/10.1007/s11920-022-01335-2. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Bandelow B. Treatment of posttraumatic stress disorder (PTSD). Dialogues in Clinical Neuroscience. 2026. https://doi.org/10.1080/19585969.2026.2680838. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Adrenaline": {
@@ -2096,6 +2537,10 @@ const DRAFTS = {
      {
       "t": "Not taking it increases the chance of breaking a bone, so people should speak to a doctor before stopping.",
       "src": "NHS"
+     },
+     {
+      "t": "Someone who takes too much needs urgent advice, and should drink a full glass of milk, stay upright and not make themselves vomit.",
+      "src": "NHS"
      }
     ]
    }
@@ -2159,6 +2604,10 @@ const DRAFTS = {
      {
       "t": "Colchicine is different: it relieves an attack by reducing pain and inflammation.",
       "src": "NHS"
+     },
+     {
+      "t": "An attack may also be treated with an NSAID such as ibuprofen, or with steroids.",
+      "src": "NHS"
      }
     ]
    },
@@ -2168,6 +2617,10 @@ const DRAFTS = {
     "pts": [
      {
       "t": "Colchicine can be used for a short time to prevent these early attacks.",
+      "src": "NHS"
+     },
+     {
+      "t": "Patients should not stop it unless their doctor tells them to, except that a rash means stopping at once and speaking to a doctor.",
       "src": "NHS"
      },
      {
@@ -2475,6 +2928,10 @@ const DRAFTS = {
       "src": "GOV.UK"
      },
      {
+      "t": "Consider a chest X-ray before starting. Routine imaging is not needed after that, but new or worsening breathing symptoms must be reported; consider CT if lung toxicity is suspected.",
+      "src": "GOV.UK"
+     },
+     {
       "t": "Lung toxicity is usually, but not always, reversible when the drug is withdrawn early, with or without corticosteroids.",
       "src": "GOV.UK"
      }
@@ -2673,6 +3130,7 @@ const DRAFTS = {
    },
    {
     "h": "Who needs care",
+    "bridge": "Amoxicillin is a type of penicillin, and some people are allergic to penicillins.",
     "pts": [
      {
       "t": "Clarithromycin is sometimes used by people who are allergic to penicillin and similar antibiotics.",
@@ -2712,6 +3170,7 @@ const DRAFTS = {
    }
   ],
   "remember": [
+   "Amoxicillin is a penicillin: with a penicillin allergy, clarithromycin can be used instead.",
    "Rashes on amoxicillin are particularly frequent in people who also have glandular fever.",
    "Clavulanic acid stops beta-lactamases from inactivating amoxicillin."
   ],
@@ -2972,6 +3431,10 @@ const DRAFTS = {
     "section": "Presentation",
     "pts": [
      {
+      "t": "Severe, sharp pain on passing stool, then burning pain afterwards, with bright red blood in the toilet or on the paper.",
+      "src": "NHS"
+     },
+     {
       "t": "Patients often describe passing broken glass, with spasm, intermittent bleeding or both.",
       "src": "Tarasconi 2021"
      },
@@ -2994,6 +3457,10 @@ const DRAFTS = {
     "bridge": "The diagnosis of anal fissure is mainly clinical.",
     "section": "Investigations",
     "pts": [
+     {
+      "t": "The GP asks about symptoms and looks at the anus. If this is too painful, or something serious may be the cause, a specialist may examine under general anaesthetic.",
+      "src": "NHS"
+     },
      {
       "t": "Lateral or multiple fissures are atypical: rule out inflammatory bowel disease, HIV, syphilis, herpes, anorectal cancer and tuberculosis.",
       "src": "Tarasconi 2021"
@@ -3375,7 +3842,7 @@ const DRAFTS = {
       "src": "Walsh 2020"
      },
      {
-      "t": "X-ray normal or unclear but still suspected: consider an MRI of the pelvis.",
+      "t": "X-ray normal or unclear but still suspected: a pelvic MRI should be considered.",
       "src": "Walsh 2020"
      }
     ]
@@ -3682,7 +4149,7 @@ const DRAFTS = {
     "section": "Management",
     "pts": [
      {
-      "t": "Appendicectomy remains the definitive treatment, with a very low risk of recurrence.",
+      "t": "Appendicectomy remains the definitive treatment, with a very low risk of recurrence; antibiotics are a feasible alternative in carefully selected patients.",
       "src": "Rincon Mora 2026"
      },
      {
@@ -3789,6 +4256,10 @@ const DRAFTS = {
     "pts": [
      {
       "t": "In healthy older people without cardiovascular disease, it raised major bleeding without improving prevention.",
+      "src": "Menichelli 2024"
+     },
+     {
+      "t": "After confirmed upper gastrointestinal bleeding, aspirin taken only for primary prevention should be stopped.",
       "src": "Menichelli 2024"
      },
      {
@@ -4333,7 +4804,7 @@ const DRAFTS = {
       "src": "Obeid 2024"
      },
      {
-      "t": "Deficiency can lead to nervous system problems, temporary infertility, heart conditions and pregnancy complications.",
+      "t": "Deficiency can, uncommonly, lead to nervous system problems, temporary infertility, heart conditions and pregnancy complications.",
       "src": "NHS"
      },
      {
@@ -4627,6 +5098,10 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
+      "t": "It often causes no symptoms.",
+      "src": "NHS"
+     },
+     {
       "t": "Symptoms of thrush include itching and irritation, with a white discharge that is often like cottage cheese and does not usually smell.",
       "src": "NHS"
      },
@@ -4703,7 +5178,7 @@ const DRAFTS = {
     "section": "Complications",
     "pts": [
      {
-      "t": "Women with it are at higher risk of sexually transmitted infections, including HIV, and pelvic inflammatory disease.",
+      "t": "Women with it are at higher risk of preterm birth, sexually transmitted infections, including HIV, and pelvic inflammatory disease.",
       "src": "Abbe 2023"
      },
      {
@@ -4813,6 +5288,10 @@ const DRAFTS = {
     "bridge": "The diagnosis is confirmed in the laboratory.",
     "section": "Investigations",
     "pts": [
+     {
+      "t": "If a GP thinks symptoms of non-melanoma skin cancer could be cancer, the patient may be referred to a hospital specialist.",
+      "src": "NHS"
+     },
      {
       "t": "The specialist may recommend an excision biopsy: affected skin is cut out and checked for cancer.",
       "src": "NHS"
@@ -5147,6 +5626,171 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Biliary atresia": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A baby with persistent jaundice, pale stools and dark urine needs prompt assessment, because outcomes of surgery for biliary atresia worsen with delay.",
+  "steps": [
+   {
+    "h": "Blocked from birth",
+    "bridge": "In biliary atresia, bile cannot leave the liver.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "The bile ducts inside and outside the liver are obliterated, almost always by birth.",
+      "src": "Davenport 2025"
+     },
+     {
+      "t": "Cholestasis triggers fibrosis that begins at birth and ends in cirrhosis some months later.",
+      "src": "Davenport 2025"
+     },
+     {
+      "t": "The cause is uncertain. Genetic or developmental factors, a toxin or a virus around birth may play a part.",
+      "src": "Davenport 2025"
+     },
+     {
+      "t": "It is typically isolated, but a syndromic form has abnormal spleens, situs inversus, and vascular and cardiac anomalies.",
+      "src": "Davenport 2025"
+     }
+    ]
+   },
+   {
+    "h": "Pale stools, dark urine",
+    "bridge": "Biliary atresia is easy to miss unless the signs are looked for.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The triad is conjugated jaundice, pale stools and dark urine, sometimes with an enlarged liver and spleen.",
+      "src": "Davenport 2025"
+     },
+     {
+      "t": "No bile reaches the gut, so stools are pale. Conjugated bilirubin spills into the urine, so it is dark.",
+      "src": "Davenport 2025"
+     },
+     {
+      "t": "Pale stools and dark urine must be actively looked for.",
+      "src": "Davenport 2025"
+     },
+     {
+      "t": "Poor weight gain is subtle until the disease is long-established.",
+      "src": "Davenport 2025"
+     },
+     {
+      "t": "Some infants present with bleeding from vitamin K deficiency.",
+      "src": "Davenport 2025"
+     }
+    ]
+   },
+   {
+    "h": "Is it conjugated?",
+    "bridge": "Biliary atresia has to be picked out from the common causes of newborn jaundice.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Persistent jaundice with pale stools or conjugated hyperbilirubinaemia needs prompt assessment.",
+      "src": "de Carvalho 2026"
+     },
+     {
+      "t": "A rising conjugated bilirubin is always found in biliary atresia but is not exclusive to it.",
+      "src": "Davenport 2025"
+     },
+     {
+      "t": "Liver enzymes are raised, including ALP and gamma-GT.",
+      "src": "Davenport 2025"
+     },
+     {
+      "t": "Other causes include choledochal malformation, Alagille syndrome and neonatal hepatitis.",
+      "src": "Davenport 2025"
+     }
+    ]
+   },
+   {
+    "h": "Find the bile ducts",
+    "bridge": "Imaging, and sometimes biopsy, come before surgery for biliary atresia.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Ultrasound is the recommended first imaging test.",
+      "src": "Zhou 2021"
+     },
+     {
+      "t": "An abnormal gallbladder and the triangular cord sign support the diagnosis.",
+      "src": "Zhou 2021"
+     },
+     {
+      "t": "A normal gallbladder or absent cord sign does not rule it out, particularly early on.",
+      "src": "de Carvalho 2026"
+     },
+     {
+      "t": "Dilated ducts inside the liver make it highly unlikely, and suggest an obstructed choledochal cyst.",
+      "src": "Sinha 2008"
+     },
+     {
+      "t": "Liver biopsy should not delay surgical exploration when suspicion is high.",
+      "src": "de Carvalho 2026"
+     },
+     {
+      "t": "Cholangiography during surgery is widely regarded as the reference standard.",
+      "src": "de Carvalho 2026"
+     }
+    ]
+   },
+   {
+    "h": "Restore the flow",
+    "bridge": "Treatment of biliary atresia is surgical.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Kasai portoenterostomy is the primary treatment to restore bile flow.",
+      "src": "Zhou 2021"
+     },
+     {
+      "t": "A loop of jejunum is joined to the cut surface of the porta hepatis.",
+      "src": "Davenport 2025"
+     },
+     {
+      "t": "Age at surgery is the strongest predictor of survival with the child's own liver: outcomes worsen with delay.",
+      "src": "de Carvalho 2026"
+     }
+    ]
+   },
+   {
+    "h": "After the Kasai",
+    "bridge": "Biliary atresia can still cause problems after surgery.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Cholangitis causes fever, pale stools and worsening jaundice. It needs urgent intravenous broad-spectrum antibiotics.",
+      "src": "Davenport 2025"
+     },
+     {
+      "t": "Liver transplantation is usually needed if bile drainage fails, or for recurrent cholangitis or treatment-resistant varices.",
+      "src": "Davenport 2025"
+     },
+     {
+      "t": "Ascites appears later, as progressive liver disease sets in.",
+      "src": "Davenport 2025"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Pale stools and dark urine in a jaundiced baby must be actively looked for.",
+   "A normal ultrasound does not rule out biliary atresia, particularly early on.",
+   "Outcomes worsen as the Kasai portoenterostomy is delayed."
+  ],
+  "gaps": [
+   "Survival with the child's own liver after a Kasai operation",
+   "Which vitamins and feeds are given in cholestasis",
+   "The use of steroids and ursodeoxycholic acid after surgery"
+  ],
+  "sources": [
+   "Davenport M, Sukhotnik I. Updates in Biliary Atresia: Aetiology, Diagnosis and Surgery. Children. 2025. https://doi.org/10.3390/children12010095. Licensed under CC BY 4.0. Reworded by Mess.",
+   "de Carvalho E, Ciocca ME, Porta G et al. Biliary Atresia: advances and challenges in early diagnosis and management. Jornal de Pediatria. 2026. https://doi.org/10.1016/j.jped.2026.101522. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Zhou W, Zhou L, Vernuccio F et al. Ultrasound for the Diagnosis of Biliary Atresia: From Conventional Ultrasound to Artificial Intelligence. Diagnostics. 2021. https://doi.org/10.3390/diagnostics12010051. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Sinha CK, Davenport M. Biliary atresia. Journal of Indian Association of Pediatric Surgeons. 2008. https://doi.org/10.4103/0971-9261.43015. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Bisoprolol": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -5159,6 +5803,10 @@ const DRAFTS = {
      {
       "t": "Beta blockers stop adrenaline and noradrenaline binding to beta-1 receptors in the heart, which lowers heart rate, force of contraction and cardiac output.",
       "src": "Altoum 2023"
+     },
+     {
+      "t": "Selective beta blockers mainly block beta-1 receptors. In asthma their risk of bronchospasm is lower than with non-selective ones such as propranolol, but not absent.",
+      "src": "Martinez 2023"
      }
     ]
    },
@@ -5236,6 +5884,7 @@ const DRAFTS = {
    }
   ],
   "remember": [
+   "Selective beta blockers carry a lower risk of bronchospasm than non-selective ones, but can still trigger asthma symptoms.",
    "Beta blockers may not suit people with asthma or COPD, heart block, poorly controlled heart failure or low blood pressure.",
    "If bisoprolol needs to stop, the dose is reduced gradually."
   ],
@@ -5246,6 +5895,7 @@ const DRAFTS = {
   ],
   "sources": [
    "Altoum SM, Al-Mahayri ZN, Ali BR. Antihypertensives associated adverse events: a review of mechanisms and pharmacogenomic biomarkers available evidence in multi-ethnic populations. Frontiers in Pharmacology. 2023. https://doi.org/10.3389/fphar.2023.1286494. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Martinez A, Lakkimsetti M, Maharjan S et al. Beta-Blockers and Their Current Role in Maternal and Neonatal Health: A Narrative Review of the Literature. Cureus. 2023. https://doi.org/10.7759/cureus.44043. Licensed under CC BY 3.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Wiersinga J, Jansen S, Peters MJ et al. Hypertension and orthostatic hypotension in the elderly: a challenging balance. The Lancet Regional Health - Europe. 2024. https://doi.org/10.1016/j.lanepe.2024.101154. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
@@ -5449,6 +6099,318 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Blepharitis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Blepharitis is chronic inflammation of the eyelids that is usually treated with daily eyelid cleaning first; pain, a very red eye or changed vision can mean something more serious.",
+  "steps": [
+   {
+    "h": "Two parts of the eyelid",
+    "bridge": "Blepharitis is inflammation of the eyelids.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Anterior: base of the lashes and follicles (staphylococcal and seborrhoeic types). Posterior: posterior lid margin, associated with meibomian gland dysfunction.",
+      "src": "Di Zazzo 2024"
+     },
+     {
+      "t": "The chronic form is more common; acute blepharitis, from bacteria, viruses or parasites, is rare.",
+      "src": "Di Zazzo 2024"
+     },
+     {
+      "t": "Frequent causes: bacterial overgrowth, Demodex mites or meibomian gland dysfunction.",
+      "src": "Di Zazzo 2024"
+     }
+    ]
+   },
+   {
+    "h": "Why the lid margin inflames",
+    "bridge": "Bacteria, skin conditions and poorly working oil glands can all cause blepharitis.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Staphylococcal type: toxins or staphylococcal antigens may trigger an inflammatory response.",
+      "src": "Di Zazzo 2024"
+     },
+     {
+      "t": "Meibomian gland dysfunction: blocked ducts, altered secretion or both make the tear film unstable, with inflammation, irritation and dryness.",
+      "src": "Di Zazzo 2024"
+     },
+     {
+      "t": "Known secondary causes of gland dysfunction: seborrhoeic dermatitis and acne rosacea.",
+      "src": "Di Zazzo 2024"
+     },
+     {
+      "t": "Isotretinoin has been shown to increase Staphylococcus aureus colonisation, leading to anterior blepharitis.",
+      "src": "Di Zazzo 2024"
+     }
+    ]
+   },
+   {
+    "h": "Symptoms",
+    "bridge": "Blepharitis tends to be worse in the morning.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Sore eyelids, itchy eyes, a gritty feeling, flakes or crusts at the lash roots, and lids stuck together on waking.",
+      "src": "NHS"
+     },
+     {
+      "t": "Symptoms fluctuate through the day, with episodes of exacerbation and remission.",
+      "src": "Di Zazzo 2024"
+     },
+     {
+      "t": "It cannot be spread to other people.",
+      "src": "NHS"
+     },
+     {
+      "t": "Eye pain, changes to vision or very red eyes can be signs of a more serious eye problem.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Signs that show the type",
+    "bridge": "The look of the lid margin points to the type of blepharitis.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Staphylococcal: often red, swollen lid margins with telangiectasia; there may be brittle scales around the lashes.",
+      "src": "Di Zazzo 2024"
+     },
+     {
+      "t": "Seborrhoeic: oily or greasy deposits, frequently with seborrhoeic dermatitis.",
+      "src": "Di Zazzo 2024"
+     },
+     {
+      "t": "Demodex: collarettes, readily seen when the person looks down at the slit lamp, are the pathognomonic sign.",
+      "src": "Davey 2024"
+     },
+     {
+      "t": "Posterior: glands often capped with oil, dilated or obstructed, with thickened secretions that sometimes look like toothpaste.",
+      "src": "Di Zazzo 2024"
+     },
+     {
+      "t": "A chalazion is different: a localised, typically firm and painless nodule from an obstructed, inflamed meibomian gland.",
+      "src": "Di Zazzo 2024"
+     }
+    ]
+   },
+   {
+    "h": "Treatment",
+    "bridge": "Blepharitis can often be treated by washing the eyelids every day.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Warm, damp cloth on the closed lid, gentle massage, then wipe along the lid edge to remove flakes or crusts.",
+      "src": "NHS"
+     },
+     {
+      "t": "Contact lenses and eye makeup should not be worn while there are symptoms.",
+      "src": "NHS"
+     },
+     {
+      "t": "If regular cleaning does not clear it, a GP might suggest an antibiotic cream or ointment on the eyelid.",
+      "src": "NHS"
+     },
+     {
+      "t": "If it has caused other problems, such as a cyst, antibiotic eye drops or tablets may be recommended.",
+      "src": "NHS"
+     },
+     {
+      "t": "If it is severe, or there are other eye symptoms, the GP may refer to an ophthalmologist.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "What can go wrong",
+    "bridge": "Blepharitis is not usually serious, but severe disease can damage the lid and cornea.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "A hordeolum is a common complication of staphylococcal blepharitis.",
+      "src": "Di Zazzo 2024"
+     },
+     {
+      "t": "Advanced or chronic staphylococcal disease: lashes may turn inward, lose pigment or fall out, with lid ulceration and scarring of the lid and cornea.",
+      "src": "Di Zazzo 2024"
+     },
+     {
+      "t": "Severe blepharitis can cause vision loss through superficial keratopathy, new corneal vessels or ulceration.",
+      "src": "Di Zazzo 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Anterior blepharitis affects the lash bases; posterior blepharitis is associated with meibomian gland dysfunction.",
+   "If regular cleaning does not clear it, a GP might suggest an antibiotic cream or ointment.",
+   "Eye pain, changes to vision or very red eyes can be signs of a more serious eye problem."
+  ],
+  "gaps": [
+   "Which antibiotic, and for how long",
+   "How long lid cleaning should continue",
+   "How Demodex is treated in the UK"
+  ],
+  "sources": [
+   "Di Zazzo A, Villani E, Barabino S et al. How Eyelid Changes May Impact on Tears. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13226927. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Davey PG, Farid M, Karpecki P et al. Lotilaner Ophthalmic Solution, 0.25%, for the Treatment of Demodex Blepharitis. Healthcare. 2024. https://doi.org/10.3390/healthcare12151487. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Bone cancer": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Primary bone cancer is rare: night pain or a lump in bone needs an X-ray, and a suspected tumour goes to a bone sarcoma centre before anyone takes a biopsy.",
+  "steps": [
+   {
+    "h": "Which tumour, and where",
+    "bridge": "Chondrosarcoma, osteosarcoma and Ewing sarcoma are the main primary bone cancers.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Chondrosarcoma is the most common primary bone cancer and more common in older patients; osteosarcoma is the second most frequent.",
+      "src": "Gerrand 2024"
+     },
+     {
+      "t": "In childhood, the main diagnoses are osteosarcoma and Ewing sarcoma.",
+      "src": "Gerrand 2024"
+     },
+     {
+      "t": "Osteosarcoma usually arises in the metaphysis of the long bones of the limbs, most commonly around the knee.",
+      "src": "Gerrand 2024"
+     },
+     {
+      "t": "Risk factors for osteosarcoma include previous radiotherapy, Paget's disease of bone, Li-Fraumeni syndrome and familial retinoblastoma.",
+      "src": "Gerrand 2024"
+     }
+    ]
+   },
+   {
+    "h": "Warning symptoms",
+    "bridge": "The most common symptoms are pain, a lump or swelling, or both.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Bone pain at night is a red flag symptom that needs investigation.",
+      "src": "Gerrand 2024"
+     },
+     {
+      "t": "Close to a joint, it may cause difficulty moving the joint and a limp.",
+      "src": "NHS"
+     },
+     {
+      "t": "Some patients present with a pathological fracture; spinal tumours may cause spinal cord compression.",
+      "src": "Gerrand 2024"
+     },
+     {
+      "t": "A history of recent injury does not exclude a primary bone cancer.",
+      "src": "Gerrand 2024"
+     }
+    ]
+   },
+   {
+    "h": "Primary or spread from elsewhere",
+    "bridge": "In adults, especially older adults, cancer that has spread to bone is much more common than primary bone cancer.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Metastatic carcinoma (usually bronchus, breast, thyroid, kidney or prostate), myeloma and lymphoma considerably outnumber primary bone cancers.",
+      "src": "Gerrand 2024"
+     },
+     {
+      "t": "In older adults, suitable tests before referral include CT of the chest, abdomen and pelvis, whole skeletal imaging and a myeloma screen.",
+      "src": "Gerrand 2024"
+     },
+     {
+      "t": "Low-grade chondrosarcoma can be difficult to tell apart from enchondroma, a benign cartilage tumour.",
+      "src": "Gerrand 2024"
+     }
+    ]
+   },
+   {
+    "h": "X-ray, MRI, then biopsy",
+    "bridge": "A plain X-ray is the first investigation of choice.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Bone destruction, new bone formation, periosteal swelling or soft tissue swelling needs further investigation.",
+      "src": "Gerrand 2024"
+     },
+     {
+      "t": "A normal X-ray does not exclude it: persistent pain or a mass needs an urgent MRI or referral to a bone sarcoma centre.",
+      "src": "Gerrand 2024"
+     },
+     {
+      "t": "Refer urgently to a bone sarcoma centre before any biopsy, because a poorly performed biopsy can compromise treatment.",
+      "src": "Gerrand 2024"
+     },
+     {
+      "t": "Biopsy is the definitive diagnostic test and should be done at a bone sarcoma centre with the surgical team.",
+      "src": "Gerrand 2024"
+     },
+     {
+      "t": "Confirmed tumours should have staging that includes a chest CT.",
+      "src": "Gerrand 2024"
+     }
+    ]
+   },
+   {
+    "h": "Treatment depends on the type",
+    "bridge": "Surgery and chemotherapy are the main treatments, and the mix depends on the tumour.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "High-grade osteosarcoma, curative treatment: chemotherapy, then surgical resection, then more chemotherapy.",
+      "src": "Gerrand 2024"
+     },
+     {
+      "t": "Ewing sarcoma: chemotherapy is standard; radiotherapy can be the definitive local treatment or be combined with surgery.",
+      "src": "Gerrand 2024"
+     },
+     {
+      "t": "Chondrosarcoma: surgical excision with wide margins; chemotherapy is considered only in dedifferentiated and mesenchymal variants.",
+      "src": "Gerrand 2024"
+     },
+     {
+      "t": "Pathological fracture through a suspected tumour: splint or immobilise and control pain until diagnosis; internal fixation is contraindicated.",
+      "src": "Gerrand 2024"
+     }
+    ]
+   },
+   {
+    "h": "Spread and late effects",
+    "bridge": "Follow-up looks for the cancer coming back and for late harm from treatment.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "In osteosarcoma, removing lung metastases, if possible, may prolong survival.",
+      "src": "Gerrand 2024"
+     },
+     {
+      "t": "Second cancers may arise in survivors of bone sarcoma, whether or not related to treatment.",
+      "src": "Gerrand 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Bone pain at night is a red flag symptom.",
+   "A normal X-ray does not exclude primary bone cancer.",
+   "Refer to a bone sarcoma centre before any biopsy."
+  ],
+  "gaps": [
+   "Survival by type and stage",
+   "Names and doses of chemotherapy regimens",
+   "Treatment of cancer that has spread to bone from elsewhere",
+   "Giant cell tumour of bone"
+  ],
+  "sources": [
+   "Gerrand C, Amary F, Anwar HA et al. UK guidelines for the management of bone sarcomas. British Journal of Cancer. 2024. https://doi.org/10.1038/s41416-024-02868-4. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Bowel obstruction": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -5645,6 +6607,157 @@ const DRAFTS = {
    "Kushram B, Kori A, Thakur DK et al. Assessment of intestinal obstruction: Clinical presentation, pathological findings and management. Bioinformation. 2025. https://doi.org/10.6026/973206300210892. Licensed under CC BY 3.0. Reworded by Mess.",
    "Chauhan S, Shinde RK, Jain Y. Navigating Abdominal Volvulus: A Comprehensive Review of Management Strategies. Cureus. 2024. https://doi.org/10.7759/cureus.57978. Licensed under CC BY 4.0. Reworded by Mess.",
    "Fugazzola P, Ceresoli M, Agnoletti V et al. The SIFIPAC/WSES/SICG/SIMEU guidelines for diagnosis and treatment of acute appendicitis in the elderly (2019 edition). World Journal of Emergency Surgery: WJES. 2020. https://doi.org/10.1186/s13017-020-00298-0. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Brain abscess": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A brain abscess is pus in the brain with a source to find: image it, start antibiotics early, and drain it when it is large.",
+  "steps": [
+   {
+    "h": "Infection reaches the brain",
+    "bridge": "A brain abscess is a swelling full of pus in the brain.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It usually occurs when bacteria or fungi enter the brain after an infection or severe head injury.",
+      "src": "NHS"
+     },
+     {
+      "t": "Germs spread directly from an ear, sinus or dental infection, through the blood, or through a skull injury.",
+      "src": "NHS"
+     },
+     {
+      "t": "The source is sometimes unknown.",
+      "src": "NHS"
+     },
+     {
+      "t": "Swelling can disrupt the brain's blood and oxygen supply, and the abscess may burst.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Headache, fever or focal signs",
+    "bridge": "Symptoms of a brain abscess may develop quickly or slowly.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "They can include severe headache in one part of the head, confusion or irritability, weakness or slurred speech, fever and seizures.",
+      "src": "NHS"
+     },
+     {
+      "t": "It can also cause nausea, vomiting, a stiff neck and changes in vision.",
+      "src": "NHS"
+     },
+     {
+      "t": "An older patient may have only confusion and drowsiness, with normal observations and inflammatory markers.",
+      "src": "Bristowe 2024"
+     },
+     {
+      "t": "A cerebellar abscess causes incoordination with ataxia, and occasionally nystagmus.",
+      "src": "Sunnychan 2022"
+     }
+    ]
+   },
+   {
+    "h": "A ring on the scan",
+    "bridge": "Hospital tests for a suspected brain abscess include a CT or MRI scan.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "On CT, abscesses typically show a smooth, thin wall with ring enhancement around a dark centre.",
+      "src": "Sunnychan 2022"
+     },
+     {
+      "t": "MRI gives more information than CT.",
+      "src": "Sunnychan 2022"
+     },
+     {
+      "t": "Rim-enhancing lesions with restricted diffusion in the centre suggest pyogenic abscesses.",
+      "src": "Bristowe 2024"
+     },
+     {
+      "t": "CT-guided aspiration may be used to take a sample of pus for testing.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Start antibiotics early",
+    "bridge": "A brain abscess is a medical emergency.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Antibiotics often start before the diagnosis is confirmed, to reduce the risk of complications.",
+      "src": "NHS"
+     },
+     {
+      "t": "UK centres use an intravenous third-generation cephalosporin, mostly with metronidazole.",
+      "src": "Perea 2026"
+     },
+     {
+      "t": "Steroid use is disputed: some specialists use it for significant oedema, others avoid it.",
+      "src": "Perea 2026"
+     }
+    ]
+   },
+   {
+    "h": "Drain or treat with medicine alone",
+    "bridge": "Treatment depends on the size and number of brain abscesses.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "When the abscess is large, it is usually necessary to drain the pus, and antibiotics are still needed afterwards.",
+      "src": "NHS"
+     },
+     {
+      "t": "The preferred operation at UK centres is aspiration through a burr hole.",
+      "src": "Perea 2026"
+     },
+     {
+      "t": "Medicines are recommended over surgery for a small abscess or one deep inside the brain.",
+      "src": "NHS"
+     },
+     {
+      "t": "A craniotomy may be recommended when the abscess does not respond to aspiration or comes back.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Afterwards",
+    "bridge": "An untreated brain abscess can cause permanent brain damage and could be fatal.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Complications can include recurrence, brain damage, epilepsy and meningitis.",
+      "src": "NHS"
+     },
+     {
+      "t": "Recurrence is more common in people with a weakened immune system or cyanotic heart disease.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "A brain abscess usually follows infection elsewhere or a severe head injury.",
+   "Ring enhancement with restricted diffusion in the centre suggests pus.",
+   "Antibiotics often start before the diagnosis is confirmed."
+  ],
+  "gaps": [
+   "The risk of lumbar puncture",
+   "Length of antibiotic treatment",
+   "Preventing seizures",
+   "Driving rules after treatment"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Bristowe H, Dissanayake K, Chandra J et al. Listeria brain abscess: a therapeutically challenging rare presentation of listeriosis. BMC Infectious Diseases. 2024. https://doi.org/10.1186/s12879-024-09295-z. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Sunnychan S, Deshmukh P, Gaurkar SS et al. Otogenic Brain Abscess: Judicious Management in a Case of Chronic Suppurative Otitis Media. Cureus. 2022. https://doi.org/10.7759/cureus.30430. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Perea CT, Roy H, Hatcher J et al. Management of community-acquired brain abscess and intracranial empyema: a survey of UK neurosurgical centres. European Journal of Clinical Microbiology & Infectious Diseases. 2026. https://doi.org/10.1007/s10096-026-05522-4. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
  "Brain tumours": {
@@ -6033,6 +7146,147 @@ const DRAFTS = {
    "Burguin A, Diorio C, Durocher F. Breast Cancer Treatments: Updates and New Challenges. Journal of Personalized Medicine. 2021. https://doi.org/10.3390/jpm11080808. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Breast cyst": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A breast cyst is a harmless sac of fluid, but a new lump still needs breast clinic tests, because sometimes a lump is cancer.",
+  "steps": [
+   {
+    "h": "What it is",
+    "bridge": "A breast cyst is a sac of fluid, one of the most common breast masses.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Breast tissue is very sensitive to oestrogen and progesterone, and fluid is made and absorbed in each menstrual cycle.",
+      "src": "Azimi 2019"
+     },
+     {
+      "t": "Cysts are most common before the menopause and usually disappear after it, though they may persist or come back.",
+      "src": "Azimi 2019"
+     },
+     {
+      "t": "Oestrogen replacement therapy raises the risk.",
+      "src": "Azimi 2019"
+     }
+    ]
+   },
+   {
+    "h": "How it shows itself",
+    "bridge": "Many cysts are silent and found by chance on imaging.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The lump usually feels smooth, soft or rubbery and well defined, and moves easily.",
+      "src": "Sosnowska-Sienkiewicz 2024"
+     },
+     {
+      "t": "It may grow and become tender just before a period, then shrink.",
+      "src": "Sosnowska-Sienkiewicz 2024"
+     },
+     {
+      "t": "Some come with nipple discharge.",
+      "src": "Sosnowska-Sienkiewicz 2024"
+     }
+    ]
+   },
+   {
+    "h": "Do not guess",
+    "bridge": "A lump cannot be labelled a cyst by feel alone.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It may be a fibroadenoma, a cyst or an abscess, and sometimes it is a sign of breast cancer.",
+      "src": "NHS"
+     },
+     {
+      "t": "Compared with a fibroadenoma, a cyst often changes in size and may cause breast pain.",
+      "src": "Pandit 2023"
+     },
+     {
+      "t": "If the cause is not clear, the person is referred to a hospital or breast clinic.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Simple or complex",
+    "bridge": "Imaging decides what happens next.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Clinic tests may include an examination, a mammogram or ultrasound, and a biopsy.",
+      "src": "NHS"
+     },
+     {
+      "t": "On ultrasound, a cyst is typically well defined and black, with posterior acoustic enhancement.",
+      "src": "Azimi 2019"
+     },
+     {
+      "t": "In a woman, a simple cyst with classic benign features does not need a biopsy.",
+      "src": "Azimi 2019"
+     },
+     {
+      "t": "Complex cystic and solid masses usually need a biopsy to rule out cancer.",
+      "src": "Azimi 2019"
+     }
+    ]
+   },
+   {
+    "h": "Leave it or drain it",
+    "bridge": "Most breast lumps are harmless and may go away without treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Fine-needle aspiration can confirm the diagnosis.",
+      "src": "Pandit 2023"
+     },
+     {
+      "t": "In children, aspiration may be done for a large, painful or uncertain cyst, and can relieve symptoms at once.",
+      "src": "Sosnowska-Sienkiewicz 2024"
+     },
+     {
+      "t": "Many cysts in children are simply observed, with examination and ultrasound.",
+      "src": "Sosnowska-Sienkiewicz 2024"
+     },
+     {
+      "t": "In children, surgery is rare.",
+      "src": "Sosnowska-Sienkiewicz 2024"
+     }
+    ]
+   },
+   {
+    "h": "A cyst in a man",
+    "bridge": "Breast cysts are extremely rare in men.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Male breasts lack lobules and are mostly fat, with few ducts.",
+      "src": "Azimi 2019"
+     },
+     {
+      "t": "In a reported case, a biopsy was done to rule out cancer although the scan looked benign.",
+      "src": "Azimi 2019"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "A simple breast cyst with classic benign features on imaging does not need a biopsy in a woman.",
+   "Complex cystic and solid breast masses usually need a biopsy.",
+   "A breast lump is sometimes a sign of breast cancer."
+  ],
+  "gaps": [
+   "What to do when the aspirated fluid is bloodstained or a lump remains",
+   "Cysts that keep coming back in adults",
+   "Whether cysts change the risk of breast cancer"
+  ],
+  "sources": [
+   "Azimi N, Azar A, Khan A et al. Benign Breast Cyst in a Young Male. Cureus. 2019. https://doi.org/10.7759/cureus.4814. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Sosnowska-Sienkiewicz P, Januszkiewicz-Lewandowska D, Mańkowski P. Benign and malignant breast lesions in children and adolescents - diagnostic and therapeutic approach. Frontiers in Pediatrics. 2024. https://doi.org/10.3389/fped.2024.1417050. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Pandit P, Murkey SP, Agarwal A et al. Understanding Fibroadenoma of the Breast: A Comprehensive Review of Pre-operative and Post-operative Clinicopathological Correlations. Cureus. 2023. https://doi.org/10.7759/cureus.51329. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Bronchiectasis": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -6419,6 +7673,468 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Burns": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Stop the burning and cool it, look early for an airway burn, give fluids when the burn is extensive, and watch for tight and infected burns.",
+  "steps": [
+   {
+    "h": "More than a skin injury",
+    "bridge": "Burns come from dry heat, electricity or chemicals. Scalds come from hot liquids or steam.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Burned skin loses control of temperature, fluid and electrolytes, and its barrier to infection.",
+      "src": "Shingleton 2024"
+     },
+     {
+      "t": "Extensive burns make hypothermia likely, and it is linked with higher mortality.",
+      "src": "Tang 2026"
+     }
+    ]
+   },
+   {
+    "h": "First aid",
+    "bridge": "Stop the burning, then cool and cover.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Remove the person from the heat, chemical or current first.",
+      "src": "Tang 2026"
+     },
+     {
+      "t": "Hold the burn under cool running water as soon as possible.",
+      "src": "NHS"
+     },
+     {
+      "t": "Remove nearby clothing and jewellery unless stuck to the skin.",
+      "src": "NHS"
+     },
+     {
+      "t": "Once cool, lay cling film over the burn, not wrapped round it.",
+      "src": "NHS"
+     },
+     {
+      "t": "No creams, oils or butter, no sticky dressings, and do not burst blisters.",
+      "src": "NHS"
+     },
+     {
+      "t": "Emergency care: very large or deep burns, burns of the face, genitals or bottom, and chemical or electrical burns.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "How deep and how big?",
+    "bridge": "Pain fades as a burn gets deeper.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Superficial: epidermis only. Red, dry and mildly painful.",
+      "src": "Siu 2025"
+     },
+     {
+      "t": "Superficial partial thickness: painful, weeping blisters.",
+      "src": "Siu 2025"
+     },
+     {
+      "t": "Deep partial thickness: often drier and less painful, and more likely to scar.",
+      "src": "Siu 2025"
+     },
+     {
+      "t": "Full thickness: often painless, because nerve endings are destroyed. Most need surgery.",
+      "src": "Siu 2025"
+     },
+     {
+      "t": "Early on, focus on surface area: rule of nines, Lund and Browder chart or rule of hands.",
+      "src": "Shingleton 2024"
+     }
+    ]
+   },
+   {
+    "h": "Protect the airway",
+    "bridge": "Swelling can turn a quiet airway into an obstructed one.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Suspect an airway burn with facial burns, a hoarse voice, singed nasal hairs or soot in the mouth or sputum.",
+      "src": "Giurgiu 2025"
+     },
+     {
+      "t": "Early signs may be minimal or absent, then progress rapidly.",
+      "src": "Giurgiu 2025"
+     },
+     {
+      "t": "Stridor, wheeze, breathlessness and cyanosis are signs of advanced injury.",
+      "src": "Giurgiu 2025"
+     },
+     {
+      "t": "Consider early intubation: swelling can obstruct the airway, and may grow rapidly with fluid resuscitation.",
+      "src": "Giurgiu 2025"
+     },
+     {
+      "t": "If stable: laryngoscopy, chest X-ray, arterial blood gas and carbon monoxide level.",
+      "src": "Giurgiu 2025"
+     }
+    ]
+   },
+   {
+    "h": "Hospital treatment",
+    "bridge": "Fluids, oxygen and surgery come in as needed.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Extensive burns need intravenous fluid resuscitation.",
+      "src": "Tang 2026"
+     },
+     {
+      "t": "Carbon monoxide poisoning: pure oxygen by a high-flow non-rebreather mask, or by tube if intubated.",
+      "src": "Giurgiu 2025"
+     },
+     {
+      "t": "Skin grafts are often used for deep partial-thickness and full-thickness burns.",
+      "src": "Siu 2025"
+     }
+    ]
+   },
+   {
+    "h": "Dangers to watch for",
+    "bridge": "A tight burn and an infected burn both threaten life or limb.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Full-thickness burn round a limb: pulse change, a lost oximetry signal or a nerve deficit is an indication for escharotomy.",
+      "src": "Shingleton 2024"
+     },
+     {
+      "t": "Chest or abdominal burn: escharotomy may be needed if ventilation is difficult.",
+      "src": "Shingleton 2024"
+     },
+     {
+      "t": "Sepsis with multiple organ failure is the most frequent cause of death.",
+      "src": "Siu 2025"
+     },
+     {
+      "t": "Keep systemic antibiotics for active infection, or another injury that needs prophylaxis.",
+      "src": "Shingleton 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "A painless burn may be a deep one.",
+   "Airway burns can look mild at first, then obstruct rapidly.",
+   "A tight full-thickness burn round a limb may need escharotomy."
+  ],
+  "gaps": [
+   "How to calculate fluids for a large burn",
+   "Which burns UK burn centres accept",
+   "How burns in children differ, including safeguarding",
+   "How tetanus risk is managed"
+  ],
+  "sources": [
+   "Shingleton S, Folwell J, Jones I et al. Burn Wound Care Strategies for the Battlefield and Austere Settings. European Burn Journal. 2024. https://doi.org/10.3390/ebj5010005. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Tang H, Yu S, Zhang R et al. Bridging the Evidence–Practice Gap in Early Burn Injury Care: A Comprehensive Evidence Synthesis of Global Guidelines, Consensus, and Systematic Reviews for Resource-Limited Settings. European Burn Journal. 2026. https://doi.org/10.3390/ebj7020034. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Siu WS, Ma H, Leung PC et al. Review on Current Advancements in Facilitation of Burn Wound Healing. Bioengineering. 2025. https://doi.org/10.3390/bioengineering12040428. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Giurgiu R, Bordeanu-Diaconescu E, Grosu-Bularda A et al. Comprehensive review of clinical presentation, treatment, and prognostic factors of airway burns. Journal of Medicine and Life. 2025. https://doi.org/10.25122/jml-2025-0081. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Bursitis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Bursitis is inflammation of the sac that cushions a joint; the main question is whether it is infected.",
+  "steps": [
+   {
+    "h": "The sac over the joint",
+    "bridge": "Bursitis is painful, swollen inflammation of a bursa.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Bursae are sacs of synovial fluid that help tissue layers to move over each other.",
+      "src": "Herring 2018"
+     },
+     {
+      "t": "Causes include sudden or repeated injury, inflammation such as gout or rheumatoid arthritis, and infection.",
+      "src": "Herring 2018"
+     },
+     {
+      "t": "Septic bursitis occurs when bacteria enter, typically through injury, cellulitis or a break in the skin.",
+      "src": "Herring 2018"
+     }
+    ]
+   },
+   {
+    "h": "A swelling at a pressure point",
+    "bridge": "It is most common in the shoulders, hips, elbows and knees.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Dull, achy pain, tenderness, warmth and swelling, worse on movement or pressure.",
+      "src": "NHS"
+     },
+     {
+      "t": "Housemaid's knee (prepatellar bursitis) is commonly due to repeated kneeling on hard surfaces.",
+      "src": "Kratimenos 2014"
+     },
+     {
+      "t": "Septic bursitis most often affects the olecranon and prepatellar bursae, which lie close to the skin.",
+      "src": "Herring 2018"
+     }
+    ]
+   },
+   {
+    "h": "Bursa or joint?",
+    "bridge": "A hot, swollen knee or elbow could be a septic joint.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Septic bursitis typically does not cause pain on passive movement, unlike septic arthritis.",
+      "src": "Herring 2018"
+     },
+     {
+      "t": "In prepatellar bursitis, the range of knee movement is normally preserved.",
+      "src": "Kratimenos 2014"
+     },
+     {
+      "t": "Fever is not a strong sign of septic bursitis, because many people do not have one.",
+      "src": "Herring 2018"
+     },
+     {
+      "t": "For a tender, swollen knee, the differential also includes gout, rheumatoid arthritis and osteoarthritis.",
+      "src": "Kratimenos 2014"
+     }
+    ]
+   },
+   {
+    "h": "Test the fluid",
+    "bridge": "Fluid from the bursa helps to separate infection from crystals.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Send the fluid for cell count, culture, Gram stain and crystal analysis.",
+      "src": "Herring 2018"
+     },
+     {
+      "t": "Staphylococcus aureus is the most common cause of septic bursitis.",
+      "src": "Herring 2018"
+     },
+     {
+      "t": "MRI helps to show how far infection has spread and to look for osteomyelitis.",
+      "src": "Herring 2018"
+     }
+    ]
+   },
+   {
+    "h": "Treat the cause",
+    "bridge": "Most bursitis can be treated at home.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Rest, wrapped ice packs, and paracetamol or ibuprofen can ease it.",
+      "src": "NHS"
+     },
+     {
+      "t": "Bursitis caused by infection is treated with antibiotics.",
+      "src": "NHS"
+     },
+     {
+      "t": "Many recommendations add aspiration and drainage in septic bursitis.",
+      "src": "Herring 2018"
+     },
+     {
+      "t": "A steroid injection may reduce swelling, but not if the bursitis is caused by infection.",
+      "src": "NHS"
+     },
+     {
+      "t": "If untreated, infected prepatellar bursitis can progress to osteomyelitis of the patella.",
+      "src": "Kratimenos 2014"
+     }
+    ]
+   },
+   {
+    "h": "Pain over the outer hip",
+    "bridge": "Trochanteric bursitis is one part of greater trochanteric pain syndrome.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Pain is typically brought on by pressing over the greater trochanter, bearing weight or resisted abduction.",
+      "src": "Gill 2025"
+     },
+     {
+      "t": "The most common cause is disease of the abductor tendons.",
+      "src": "Gill 2025"
+     },
+     {
+      "t": "A home exercise programme guided by a physiotherapist is the initial recommended treatment.",
+      "src": "Gill 2025"
+     },
+     {
+      "t": "A steroid injection is the most effective short-term treatment, but many people relapse if nothing else is started.",
+      "src": "Gill 2025"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Pain on passive movement points to septic arthritis, not septic bursitis.",
+   "A steroid injection is not given if bursitis is caused by infection.",
+   "Outer hip pain is most often due to the abductor tendons."
+  ],
+  "gaps": [
+   "Which antibiotic to use and for how long",
+   "Cell counts that suggest infection",
+   "Shoulder (subacromial) bursitis",
+   "When to operate on lateral hip pain"
+  ],
+  "sources": [
+   "Herring K, Mathern S, Khodaee M. Septic Infrapatellar Bursitis in an Immunocompromised Female. Case Reports in Orthopedics. 2018. https://doi.org/10.1155/2018/9086201. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Kratimenos P, Koutroulis I, Marconi D et al. Septic Bursitis in an 8-Year-Old Boy. Case Reports in Pediatrics. 2014. https://doi.org/10.1155/2014/823921. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Gill JK, Neal-Smith G, Saed A et al. Management of Greater Trochanteric Pain Syndrome: A Narrative Review. Cureus. 2025. https://doi.org/10.7759/cureus.85859. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "COVID-19": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "COVID-19 has an early viral phase, treated with antivirals in people at highest risk, and a later inflammatory phase, treated with dexamethasone when oxygen is needed.",
+  "steps": [
+   {
+    "h": "How the virus gets in",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It spreads very easily through close contact, in small droplets released by breathing, speaking, coughing or sneezing.",
+      "src": "NHS"
+     },
+     {
+      "t": "It most likely affects alveolar epithelial cells, leading to diffuse alveolar damage in both lungs.",
+      "src": "El Zawily 2025"
+     },
+     {
+      "t": "Sometimes an aggressive inflammatory response follows and progresses to severe pneumonia and acute respiratory distress syndrome.",
+      "src": "El Zawily 2025"
+     }
+    ]
+   },
+   {
+    "h": "Symptoms and who is at risk",
+    "bridge": "Most people recover on their own, but COVID-19 can make some people seriously ill.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Fever, continuous cough, loss or change of smell or taste, breathlessness, tiredness, aches, headache, sore throat, runny nose, diarrhoea or vomiting.",
+      "src": "NHS"
+     },
+     {
+      "t": "Symptoms are very similar to those of a cold or flu.",
+      "src": "NHS"
+     },
+     {
+      "t": "Highest risk may include certain cancers, sickle cell disease, advanced kidney disease, an organ transplant or weakened immunity.",
+      "src": "NHS"
+     },
+     {
+      "t": "Sudden chest pain, severe or suddenly worse breathlessness, coughing up blood, collapse or a first seizure needs 999 or A&E.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Tests",
+    "bridge": "Testing matters most for people who may be able to have treatment.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "People at highest risk should take a rapid lateral flow test as soon as symptoms start.",
+      "src": "NHS"
+     },
+     {
+      "t": "A low lymphocyte count is frequent and is associated with advanced disease and mortality.",
+      "src": "El Zawily 2025"
+     }
+    ]
+   },
+   {
+    "h": "Early treatment",
+    "bridge": "For most people, rest, fluids and over-the-counter medicines are enough.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Oral antivirals are available for people at the highest risk of becoming seriously ill.",
+      "src": "NHS"
+     },
+     {
+      "t": "First line in early disease is nirmatrelvir with ritonavir, although drug interactions may limit its use.",
+      "src": "Sixt 2023"
+     },
+     {
+      "t": "It can interact with anti-rejection medicines in particular, and with lipid-lowering, antiarrhythmic and antipsychotic medicines.",
+      "src": "Sixt 2023"
+     },
+     {
+      "t": "The other oral antiviral is molnupiravir; a doctor advises which treatment is most suitable.",
+      "src": "NHS"
+     },
+     {
+      "t": "Corticosteroids are of no benefit in early disease and were linked to a higher risk of death in patients who did not need oxygen.",
+      "src": "Sixt 2023"
+     }
+    ]
+   },
+   {
+    "h": "Severe disease in hospital",
+    "bridge": "Respiratory support is the primary focus in people who need hospital care.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Dexamethasone is strongly recommended for patients with hypoxaemia who need oxygen.",
+      "src": "Sixt 2023"
+     },
+     {
+      "t": "Tocilizumab is recommended for hospitalised adults with progressive severe or critical disease and raised inflammatory markers.",
+      "src": "Sixt 2023"
+     }
+    ]
+   },
+   {
+    "h": "What can follow",
+    "bridge": "COVID-19 can cause blood clots, and symptoms can last long after the infection.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "A prothrombotic state raises the risk of venous thromboembolism and disseminated intravascular coagulation.",
+      "src": "El Zawily 2025"
+     },
+     {
+      "t": "Long COVID most commonly causes extreme tiredness, breathlessness, aching joints and muscles, and problems with memory and concentration.",
+      "src": "NHS"
+     },
+     {
+      "t": "The vaccine is usually offered on the NHS to people at increased risk of serious illness.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Dexamethasone is recommended for patients with COVID-19 who have hypoxaemia and need oxygen.",
+   "Corticosteroids do not help early COVID-19 and may harm patients who do not need oxygen.",
+   "Nirmatrelvir with ritonavir interacts with many medicines, especially anti-rejection medicines."
+  ],
+  "gaps": [
+   "Anticoagulant dose in hospital",
+   "How long to stay away from others",
+   "Vaccine dates and who is eligible this season",
+   "Which monoclonal antibody works against current variants"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "El Zawily A, Eckert S, Adajar R et al. Comprehensive review on COVID-19: etiology, pathogenicity, and treatment. Frontiers in Medicine. 2025. https://doi.org/10.3389/fmed.2025.1569013. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Sixt T, Moretto F, Esteve C et al. Healing Treatments in COVID-19 Patients: A Narrative Review. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12144672. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Calcium gluconate": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -6682,6 +8398,169 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Candidiasis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Candida is normally harmless; superficial infection can often be treated topically, but oesophageal and invasive infection need systemic treatment.",
+  "steps": [
+   {
+    "h": "A harmless yeast that takes its chance",
+    "bridge": "Thrush is caused by Candida, a fungus that is normally harmless.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It can cause superficial infection of skin and mucosa, or invasive infection of several organs.",
+      "src": "Talapko 2021"
+     },
+     {
+      "t": "Thrush can develop with damaged skin, antibiotics, poorly controlled diabetes, a weakened immune system, HRT or pregnancy.",
+      "src": "NHS"
+     },
+     {
+      "t": "Mouth: also linked with dentures, asthma inhalers, chemotherapy and HIV.",
+      "src": "NHS"
+     },
+     {
+      "t": "Invasive disease: broad-spectrum antibiotics, chemotherapy, major abdominal surgery, transplant, long intensive care stay, central lines and parenteral feeding.",
+      "src": "Ben-Ami 2018"
+     }
+    ]
+   },
+   {
+    "h": "Thrush of the genitals and skin",
+    "bridge": "The discharge is typically white.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Women: white discharge, often like cottage cheese and usually without a smell, with itching, soreness and stinging.",
+      "src": "NHS"
+     },
+     {
+      "t": "Men: redness and irritation around the head of the penis, white discharge, a smell and a tight foreskin.",
+      "src": "NHS"
+     },
+     {
+      "t": "Skin folds: a red, itchy or painful rash that scales over. It may be less obvious on darker skin.",
+      "src": "NHS"
+     },
+     {
+      "t": "If it is not clear-cut or keeps coming back, a swab may be taken to check the cause and test for other infections.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Mouth and oesophagus",
+    "bridge": "Can the white patches be scraped off?",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Yes: pseudomembranous candidiasis, the most common form in the mouth.",
+      "src": "Talapko 2021"
+     },
+     {
+      "t": "No: chronic hyperplastic candidiasis (Candida leukoplakia).",
+      "src": "Talapko 2021"
+     },
+     {
+      "t": "Red area under a denture, most often on the palate: denture stomatitis, often without symptoms.",
+      "src": "Talapko 2021"
+     },
+     {
+      "t": "Painful or difficult swallowing with pain behind the breastbone: oesophageal candidiasis.",
+      "src": "Talapko 2021"
+     },
+     {
+      "t": "Oesophageal candidiasis occurs in immunosuppressed people and is AIDS-defining in people with HIV.",
+      "src": "Talapko 2021"
+     }
+    ]
+   },
+   {
+    "h": "Treating superficial disease",
+    "bridge": "The site decides between topical and systemic treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Genital thrush: an antifungal tablet, pessary or cream. Someone who is pregnant or breastfeeding should see a GP.",
+      "src": "NHS"
+     },
+     {
+      "t": "Partners do not need treatment unless they have symptoms.",
+      "src": "NHS"
+     },
+     {
+      "t": "Antifungal creams can damage condoms and diaphragms.",
+      "src": "NHS"
+     },
+     {
+      "t": "Mild mouth infection: miconazole oral gel is first line in the UK. People on warfarin should not use the pharmacy gel: serious bleeding can follow.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Severe mouth infection: fluconazole is most commonly used.",
+      "src": "Talapko 2021"
+     },
+     {
+      "t": "Oesophagus: always systemic, not topical.",
+      "src": "Talapko 2021"
+     }
+    ]
+   },
+   {
+    "h": "Invasive candidiasis",
+    "bridge": "Delay in treatment is associated with higher mortality.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Blood culture is the standard test, but it can miss cases, especially deep-seated infection.",
+      "src": "Ben-Ami 2018"
+     },
+     {
+      "t": "Echinocandins are recommended first for most forms.",
+      "src": "Ben-Ami 2018"
+     },
+     {
+      "t": "Central venous catheters should be removed as early as possible, by general agreement.",
+      "src": "Ben-Ami 2018"
+     }
+    ]
+   },
+   {
+    "h": "Where it can spread",
+    "bridge": "Candida in the blood can seed other organs.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Candida can spread to the eyes and cause loss of vision.",
+      "src": "Ben-Ami 2018"
+     },
+     {
+      "t": "Endocarditis is rare but devastating. Prosthetic valves and injectable drug use raise the risk.",
+      "src": "Ben-Ami 2018"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "White patches that scrape off suggest pseudomembranous candidiasis.",
+   "Oesophageal candidiasis should always be treated systemically.",
+   "Candida in the blood can spread to the eyes and cause loss of vision."
+  ],
+  "gaps": [
+   "Which antifungal to use in pregnancy",
+   "How long each course lasts",
+   "How azoles interact with warfarin and other medicines",
+   "How resistant Candida species are managed"
+  ],
+  "sources": [
+   "Talapko J, Juzbašić M, Matijević T et al. Candida albicans— The Virulence Factors and Clinical Manifestations of Infection. Journal of Fungi. 2021. https://doi.org/10.3390/jof7020079. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Ben-Ami R. Treatment of Invasive Candidiasis: A Narrative Review. Journal of Fungi. 2018. https://doi.org/10.3390/jof4030097. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Carbimazole": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -6832,6 +8711,168 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Carbon monoxide poisoning": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Carbon monoxide takes the place of oxygen on haemoglobin while the pulse oximeter still looks normal: think of it, move the patient out and give high-concentration oxygen.",
+  "steps": [
+   {
+    "h": "A gas nobody can see or smell",
+    "bridge": "Carbon monoxide is made when fuels burn without enough oxygen.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It attaches to haemoglobin, which reduces the oxygen that blood can carry.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "The remaining oxygen is held more tightly, so it reaches the tissues less easily.",
+      "src": "Afzal 2025"
+     },
+     {
+      "t": "Heating and cooking appliances can produce it if they are badly installed, faulty or poorly maintained.",
+      "src": "NHS"
+     },
+     {
+      "t": "Barbecues or camping stoves used indoors, and engines running in enclosed spaces, can cause it to build up.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Headache, dizziness, nausea",
+    "bridge": "Symptoms of carbon monoxide poisoning are non-specific.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Others include vomiting, weakness, tiredness, confusion, chest and muscle pain, breathlessness, flushing and loss of vision.",
+      "src": "NHS"
+     },
+     {
+      "t": "Headache is the most common presenting symptom, but its intensity does not reflect the carboxyhaemoglobin level.",
+      "src": "Afzal 2025"
+     },
+     {
+      "t": "Severe exposure can cause loss of consciousness, arrhythmias, seizures and death.",
+      "src": "Afzal 2025"
+     },
+     {
+      "t": "Cherry-red skin is rarely seen.",
+      "src": "Afzal 2025"
+     }
+    ]
+   },
+   {
+    "h": "Ask who else is ill, and where",
+    "bridge": "Early carbon monoxide poisoning is sometimes confused with flu or food poisoning.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Symptoms may get worse in an affected building and better outside.",
+      "src": "NHS"
+     },
+     {
+      "t": "Suspect it especially when several people in the same place have the same symptoms.",
+      "src": "Afzal 2025"
+     },
+     {
+      "t": "Long exposure to small amounts may cause headaches, tiredness, personality changes and memory problems.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Children, pregnant women, older people, and people with coronary heart disease, asthma or anaemia are more at risk of harm.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "Do not trust the pulse oximeter",
+    "bridge": "Standard pulse oximeters cannot tell carboxyhaemoglobin from oxyhaemoglobin.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Oxygen saturation can be falsely normal or high.",
+      "src": "Afzal 2025"
+     },
+     {
+      "t": "Blood gas analysis is the gold standard for measuring carboxyhaemoglobin.",
+      "src": "Afzal 2025"
+     },
+     {
+      "t": "A venous sample is enough.",
+      "src": "Fucili 2022"
+     },
+     {
+      "t": "The level does not match severity well, and may be affected by time since exposure or oxygen given before the test.",
+      "src": "Fucili 2022"
+     }
+    ]
+   },
+   {
+    "h": "Out of the gas, onto oxygen",
+    "bridge": "The first step is to remove the patient from the contaminated place.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Give high-concentration oxygen by non-rebreather mask, or by intubation if needed.",
+      "src": "Afzal 2025"
+     },
+     {
+      "t": "This helps to displace carbon monoxide from haemoglobin quickly.",
+      "src": "Afzal 2025"
+     },
+     {
+      "t": "Vital signs and heart rhythm must be monitored continuously, but a standard pulse oximeter can read falsely normal.",
+      "src": "Afzal 2025"
+     },
+     {
+      "t": "Hyperbaric oxygen may be advised in severe poisoning, such as after loss of consciousness.",
+      "src": "Afzal 2025"
+     },
+     {
+      "t": "After a house fire, suspect cyanide poisoning as well.",
+      "src": "Fucili 2022"
+     }
+    ]
+   },
+   {
+    "h": "Later effects and a safer home",
+    "bridge": "Harm from carbon monoxide poisoning can appear after recovery.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Delayed effects range from mild cognitive problems to severe dementia, movement problems or incontinence.",
+      "src": "Afzal 2025"
+     },
+     {
+      "t": "Even low carboxyhaemoglobin levels can worsen myocardial ischaemia.",
+      "src": "Afzal 2025"
+     },
+     {
+      "t": "An audible alarm helps to protect against high levels, but should not replace regular servicing of appliances.",
+      "src": "GOV.UK"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Several people with the same headache in one building suggests carbon monoxide.",
+   "A normal pulse oximeter reading does not exclude it.",
+   "Give high-concentration oxygen."
+  ],
+  "gaps": [
+   "Carboxyhaemoglobin cut-offs, including in smokers",
+   "How long to give oxygen",
+   "When to discuss hyperbaric oxygen",
+   "Support after deliberate exposure"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Afzal M, Agarwal S, Elshaikh RH et al. Carbon Monoxide Poisoning: Diagnosis, Prognostic Factors, Treatment Strategies, and Future Perspectives. Diagnostics. 2025. https://doi.org/10.3390/diagnostics15050581. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Fucili G, Brauzzi M. Tips for avoiding common mistakes in out-of-hospital diagnosis of carbon monoxide poisoning. Journal of Anesthesia, Analgesia and Critical Care. 2022. https://doi.org/10.1186/s44158-022-00041-y. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Cardiac arrest": {
@@ -7206,6 +9247,161 @@ const DRAFTS = {
    "Iorgoveanu C, Zaghloul A, Ashwath M. Peripartum cardiomyopathy: a review. Heart Failure Reviews. 2021. https://doi.org/10.1007/s10741-020-10061-x. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Carotid artery dissection": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Carotid artery dissection is a haematoma in the artery wall that can show itself as neck pain and Horner's syndrome before it causes a stroke.",
+  "steps": [
+   {
+    "h": "What tears",
+    "bridge": "Blood collects inside the wall of the artery.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Cervical artery dissection is a haematoma within the wall of the carotid or vertebral arteries, spontaneous or soon after trauma.",
+      "src": "Dejakum 2024"
+     },
+     {
+      "t": "The cause is essentially unknown, but mild head or neck trauma or systemic infection may be triggers.",
+      "src": "Dejakum 2024"
+     },
+     {
+      "t": "A subintimal dissection is assumed to involve an intimal tear and a false lumen, which narrows or blocks the vessel.",
+      "src": "Dejakum 2024"
+     },
+     {
+      "t": "A subadventitial haematoma typically widens the vessel.",
+      "src": "Dejakum 2024"
+     },
+     {
+      "t": "Cerebral ischaemia from a dissection usually has an embolic pattern.",
+      "src": "Dejakum 2024"
+     }
+    ]
+   },
+   {
+    "h": "Local signs come first",
+    "bridge": "The artery can hurt, and press on nearby nerves, before a stroke.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Head or neck pain is typically pulling or dull, slowly worsening and on the side of the dissection.",
+      "src": "Dejakum 2024"
+     },
+     {
+      "t": "Horner's syndrome on the same side is common in internal carotid dissection and can be the only symptom.",
+      "src": "Dejakum 2024"
+     },
+     {
+      "t": "It classically includes a drooping upper eyelid, a constricted pupil and loss of sweating on one side of the face.",
+      "src": "Min 2021"
+     },
+     {
+      "t": "Tinnitus, often pulsatile, can occur.",
+      "src": "Dejakum 2024"
+     },
+     {
+      "t": "The lower cranial nerves can be affected, because they lie close to the internal carotid artery at the base of the skull.",
+      "src": "Dejakum 2024"
+     },
+     {
+      "t": "Local symptoms typically come before a stroke, so swift recognition would allow it to be prevented.",
+      "src": "Dejakum 2024"
+     }
+    ]
+   },
+   {
+    "h": "When it becomes a stroke",
+    "bridge": "Dissection is a leading cause of ischaemic stroke in young adults.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Sudden face weakness, arm weakness or speech problems need an immediate emergency call.",
+      "src": "NHS"
+     },
+     {
+      "t": "Stroke symptoms that stop after a short time still need medical help straight away.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Imaging",
+    "bridge": "The aim is to see the vessel wall, not only the lumen.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Ultrasound may miss a dissection that has widened the vessel, especially near the base of the skull.",
+      "src": "Dejakum 2024"
+     },
+     {
+      "t": "A double lumen, an intimal flap or a haematoma in the vessel wall, seen on CT or MR angiography or MRI, confirms it.",
+      "src": "Zhu 2022"
+     },
+     {
+      "t": "Digital subtraction angiography is no longer recommended for diagnosis.",
+      "src": "Zhu 2022"
+     },
+     {
+      "t": "Carotid dissection may present with visual symptoms and headache, so it is a close differential for migraine aura.",
+      "src": "Gawde 2023"
+     },
+     {
+      "t": "A subarachnoid haemorrhage can cause an extremely painful headache that starts suddenly, called a thunderclap headache.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Treatment",
+    "bridge": "Treatment covers the acute stroke and then prevents another.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "In acute ischaemic stroke from a dissection, thrombolysis should not be withheld from patients who meet its licensed criteria.",
+      "src": "Kaufmann 2025"
+     },
+     {
+      "t": "Antiplatelet and anticoagulant treatment showed no significant difference, so the choice should be tailored to the person.",
+      "src": "The 2022"
+     },
+     {
+      "t": "A pooled analysis linked anticoagulation to fewer ischaemic strokes but more major bleeding.",
+      "src": "Kaufmann 2025"
+     },
+     {
+      "t": "Managing vascular risk factors is essential.",
+      "src": "Kaufmann 2025"
+     },
+     {
+      "t": "Dissecting aneurysms are a frequent consequence, but seem to have a benign prognosis.",
+      "src": "Kaufmann 2025"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Neck pain with a small pupil and a drooping eyelid on the same side may be a carotid dissection.",
+   "Local signs typically come before the stroke.",
+   "Antiplatelets and anticoagulants are both used, and the choice depends on the person."
+  ],
+  "gaps": [
+   "How long antithrombotic treatment should last",
+   "When endovascular treatment or a stent is used",
+   "Advice on sport and neck movement afterwards",
+   "How to test for a connective tissue disorder"
+  ],
+  "sources": [
+   "Dejakum B, Kiechl S, Knoflach M et al. A narrative review on cervical artery dissection-related cranial nerve palsies. Frontiers in Neurology. 2024. https://doi.org/10.3389/fneur.2024.1364218. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Min Y, Chen H, Wang X et al. Case report and literature review: Horner syndrome subsequent to endoscopic thyroid surgery. BMC Surgery. 2021. https://doi.org/10.1186/s12893-020-01042-w. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Zhu X, Shan Y, Guo R et al. Three-Dimensional High-Resolution Magnetic Resonance Imaging for the Assessment of Cervical Artery Dissection. Frontiers in Aging Neuroscience. 2022. https://doi.org/10.3389/fnagi.2022.785661. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Gawde P, Shah H, Patel H et al. Revisiting Migraine: The Evolving Pathophysiology and the Expanding Management Armamentarium. Cureus. 2023. https://doi.org/10.7759/cureus.34553. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Kaufmann JE, Mayer-Suess L, Seiffge D et al. Management of cervical artery dissection: new evidence and future directions. Journal of Neurology. 2025. https://doi.org/10.1007/s00415-025-13166-1. Licensed under CC BY 4.0. Reworded by Mess.",
+   "The EZ, Lin NN, Chan CJ et al. Antiplatelets or anticoagulants? Secondary prevention in cervical artery dissection: an updated meta-analysis. Neurological Research and Practice. 2022. https://doi.org/10.1186/s42466-022-00188-7. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Ceftriaxone": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -7236,6 +9432,10 @@ const DRAFTS = {
      {
       "t": "Its use in meningitis does not extend to Listeria monocytogenes or enterococci.",
       "src": "Yaseen 2025"
+     },
+     {
+      "t": "As a single drug, it is a recommended first-line treatment for gonorrhoea.",
+      "src": "Colón Pérez 2024"
      }
     ]
    },
@@ -7335,10 +9535,165 @@ const DRAFTS = {
    "Stocco G, Lucafò M, Decorti G. Pharmacogenomics of Antibiotics. International Journal of Molecular Sciences. 2020. https://doi.org/10.3390/ijms21175975. Licensed under CC BY 4.0. Reworded by Mess.",
    "Sharma B, Chalikwar R, Bhalerao S et al. Cefotaxime Versus Ceftriaxone: A Comprehensive Comparative Review. Cureus. 2024. https://doi.org/10.7759/cureus.69146. Licensed under CC BY 4.0. Reworded by Mess.",
    "Yaseen T, Alam K, Zawiah M et al. Ceftriaxone-induced cholelithiasis in pediatrics: pooled frequency, symptoms, and associated factors — systematic review and meta-analysis. Italian Journal of Pediatrics. 2025. https://doi.org/10.1186/s13052-025-02057-w. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Colón Pérez J, Villarino Fernández R, Domínguez Lago A et al. Addressing Sexually Transmitted Infections Due to Neisseria gonorrhoeae in the Present and Future. Microorganisms. 2024. https://doi.org/10.3390/microorganisms12050884. Licensed under CC BY 4.0. Reworded by Mess.",
    "Castellazzi ML, Agostoni CV, Palella J et al. Ceftriaxone-induced cholestatic hepatitis in a child: A case report and a review of the literature. Frontiers in Pediatrics. 2022. https://doi.org/10.3389/fped.2022.1051887. Licensed under CC BY 4.0. Reworded by Mess.",
    "Lashkar MO, Nahata MC. Treatment of Urinary Tract Infections in Neonates and Young Infants: Evidence and Recommendations. Antibiotics. 2026. https://doi.org/10.3390/antibiotics15080788. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Central retinal artery occlusion": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Central retinal artery occlusion is a stroke of the eye: sudden, painless loss of vision in one eye that needs emergency review, a check for giant cell arteritis and secondary prevention.",
+  "steps": [
+   {
+    "h": "What blocks the artery",
+    "bridge": "Central retinal artery occlusion is an ocular emergency that is analogous to an ischaemic stroke.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Most cases are non-arteritic, most often from emboli from the carotid artery on the same side, the heart or the aortic arch.",
+      "src": "Roskal-Wałek 2024"
+     },
+     {
+      "t": "A minority are arteritic, most commonly from giant cell arteritis.",
+      "src": "Chen 2024"
+     },
+     {
+      "t": "The artery supplies the inner retina, so occlusion causes ischaemia and, if prolonged, necrosis of the retina.",
+      "src": "Chen 2024"
+     },
+     {
+      "t": "The longer the ischaemia lasts, the more ganglion cells are lost, so time is critical.",
+      "src": "Chen 2024"
+     }
+    ]
+   },
+   {
+    "h": "How it presents",
+    "bridge": "Central retinal artery occlusion typically causes sudden, painless loss of vision in one eye.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Most central occlusions greatly reduce acuity; branch occlusion causes milder loss with local field defects.",
+      "src": "Roskal-Wałek 2024"
+     },
+     {
+      "t": "With cilioretinal sparing, central vision is preserved because the cilioretinal artery still supplies the macula.",
+      "src": "Chen 2024"
+     },
+     {
+      "t": "A detached retina is different: floaters or flashes, or a dark curtain or shadow in the vision.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Looking at the eye",
+    "bridge": "A cherry-red spot with an opaque retina is the most common finding.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Other findings: disc pallor, narrowed retinal arteries, disc swelling and box-carring.",
+      "src": "Chen 2024"
+     },
+     {
+      "t": "Check visual acuity, relative afferent pupillary defect, colour vision and visual fields.",
+      "src": "Chen 2024"
+     },
+     {
+      "t": "Retinal haemorrhages, twisted vessels and cotton wool spots may be seen in retinal vein occlusion instead.",
+      "src": "Marcinkowska 2021"
+     }
+    ]
+   },
+   {
+    "h": "Emergency treatment",
+    "bridge": "Sudden loss of vision needs immediate hospital care.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Prompt review, checking for symptoms of giant cell arteritis and other neurological symptoms. Thrombolysis may be considered, but its benefit is not yet proven.",
+      "src": "Chen 2024"
+     },
+     {
+      "t": "There is currently no officially recommended treatment.",
+      "src": "Chen 2024"
+     },
+     {
+      "t": "Ocular massage, paracentesis and pressure-lowering drugs do not change the clinical outcome.",
+      "src": "Chen 2024"
+     },
+     {
+      "t": "If giant cell arteritis is suspected, high-dose glucocorticoids should be started as soon as it is suspected.",
+      "src": "Bilton 2023"
+     }
+    ]
+   },
+   {
+    "h": "Finding the cause",
+    "bridge": "People with central retinal artery occlusion often have undiagnosed vascular risk factors.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Vascular imaging, with blood tests for risk factors such as lipids and glycated haemoglobin.",
+      "src": "Chen 2024"
+     },
+     {
+      "t": "If atrial fibrillation is suspected, Holter monitoring and echocardiography may help.",
+      "src": "Chen 2024"
+     },
+     {
+      "t": "Neuroimaging should be considered: a proportion have ischaemic changes in the brain.",
+      "src": "Chen 2024"
+     },
+     {
+      "t": "Too late for thrombolysis: antiplatelet therapy can be started, with referral to a stroke clinic.",
+      "src": "Chen 2024"
+     },
+     {
+      "t": "Control blood pressure, lipids, diabetes, obesity and sleep apnoea, with smoking cessation, diet and physical activity.",
+      "src": "Chen 2024"
+     }
+    ]
+   },
+   {
+    "h": "What can follow",
+    "bridge": "The outlook for sight is poor, and the risk to the heart and brain continues.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "There is a low chance of spontaneous visual recovery.",
+      "src": "Chen 2024"
+     },
+     {
+      "t": "There is a significant risk of future cardiovascular and cerebrovascular events.",
+      "src": "Chen 2024"
+     },
+     {
+      "t": "New vessels can form in the eye; prompt treatment, including pan-retinal photocoagulation, should be considered if they do.",
+      "src": "Chen 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Sudden, painless loss of vision in one eye needs immediate hospital care.",
+   "If giant cell arteritis is suspected, high-dose glucocorticoids should be started.",
+   "People with central retinal artery occlusion often have undiagnosed vascular risk factors."
+  ],
+  "gaps": [
+   "The exact time window for thrombolysis",
+   "Which antiplatelet drug, and for how long",
+   "How often the eye should be checked for new vessels"
+  ],
+  "sources": [
+   "Roskal-Wałek J, Ruzik A, Kubiś N et al. Therapeutic Strategies for Retinal Artery Occlusion—A Literature Review. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13226813. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Chen C, Singh G, Madike R et al. Central retinal artery occlusion: a stroke of the eye. Eye. 2024. https://doi.org/10.1038/s41433-024-03029-w. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Marcinkowska A, Cisiecki S, Rozalski M et al. Platelet and Thrombophilia-Related Risk Factors of Retinal Vein Occlusion. Journal of Clinical Medicine. 2021. https://doi.org/10.3390/jcm10143080. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye. 2023. https://doi.org/10.1038/s41433-023-02433-y. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Cerebral palsy": {
@@ -7504,6 +9859,151 @@ const DRAFTS = {
    "Kumar DS, Perez G, Friel KM. Adults with Cerebral Palsy: Navigating the Complexities of Aging. Brain Sciences. 2023. https://doi.org/10.3390/brainsci13091296. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Cerebral venous sinus thrombosis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Cerebral venous sinus thrombosis raises intracranial pressure and can cause haemorrhage; image the veins, then anticoagulate, mostly even when there is haemorrhage.",
+  "steps": [
+   {
+    "h": "A clot blocks the brain's veins",
+    "bridge": "Cerebral venous sinus thrombosis is partial or complete blockage of a venous sinus or vein of the brain.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "The clot delays venous emptying and reduces reabsorption of cerebrospinal fluid, which increases venous and capillary pressure.",
+      "src": "Sadik 2022"
+     },
+     {
+      "t": "With good collateral veins, the only symptoms are those of raised intracranial pressure.",
+      "src": "Sadik 2022"
+     },
+     {
+      "t": "Brain lesions cross arterial boundaries and often contain haemorrhage, unlike arterial stroke.",
+      "src": "Sadik 2022"
+     }
+    ]
+   },
+   {
+    "h": "Who gets it",
+    "bridge": "Cerebral venous thrombosis more often affects young people.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Pregnant women and women taking oestrogen and progestogen contraceptives are particularly affected.",
+      "src": "Sadik 2022"
+     },
+     {
+      "t": "Other factors: clotting tendency, autoimmune disease, HRT, the postpartum period, heart failure, brain tumours and infections.",
+      "src": "Sadik 2022"
+     },
+     {
+      "t": "Imaging should look for local causes: facial staphylococcal infection, mastoiditis, and sphenoidal or ethmoidal sinusitis.",
+      "src": "Sadik 2022"
+     }
+    ]
+   },
+   {
+    "h": "Headache with something extra",
+    "bridge": "Headache is usually the most common symptom of cerebral venous sinus thrombosis.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Look for double vision from a sixth nerve palsy, papilloedema and altered mental status.",
+      "src": "Sadik 2022"
+     },
+     {
+      "t": "Seizures occur more often than in other causes of stroke.",
+      "src": "Sadik 2022"
+     },
+     {
+      "t": "Weakness, other focal deficits or altered mental status may also occur.",
+      "src": "Moraes AAdA 2022"
+     },
+     {
+      "t": "Sudden symptoms can reveal a subarachnoid haemorrhage that has no arterial cause.",
+      "src": "Sadik 2022"
+     }
+    ]
+   },
+   {
+    "h": "Image the veins",
+    "bridge": "CT is the first-line examination because it is more widely available.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "A CT scan can sometimes be normal.",
+      "src": "Sadik 2022"
+     },
+     {
+      "t": "If non-enhanced CT leaves the clot suspected, CT or MR venography should follow.",
+      "src": "Sadik 2022"
+     },
+     {
+      "t": "Empty delta sign on contrast CT: a filling defect, the clot, inside a dural sinus with enhancing edges.",
+      "src": "Sadik 2022"
+     },
+     {
+      "t": "MR venography should be performed for any unusual headache with neurological or visual signs or confusion, even if sudden.",
+      "src": "Sadik 2022"
+     }
+    ]
+   },
+   {
+    "h": "Anticoagulate",
+    "bridge": "Guidelines recommend heparin followed by a vitamin K antagonist such as warfarin.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Low molecular weight heparin is generally preferred to unfractionated heparin.",
+      "src": "Paccagnella 2024"
+     },
+     {
+      "t": "Anticoagulation is mostly given even when there is intracranial haemorrhage.",
+      "src": "Moraes AAdA 2022"
+     },
+     {
+      "t": "In eligible patients, early studies suggest that direct oral anticoagulants may be given safely.",
+      "src": "Moraes AAdA 2022"
+     },
+     {
+      "t": "With antiphospholipid syndrome, warfarin is the anticoagulant of choice.",
+      "src": "Moraes AAdA 2022"
+     }
+    ]
+   },
+   {
+    "h": "When pressure keeps rising",
+    "bridge": "The main cause of death in acute cerebral venous thrombosis is transtentorial herniation.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Herniation follows a large haemorrhage or diffuse brain swelling.",
+      "src": "Moraes AAdA 2022"
+     },
+     {
+      "t": "Emergency decompressive surgery can save patients with mass effect and midline shift who get worse despite anticoagulation.",
+      "src": "Moraes AAdA 2022"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Headache is usually the most common symptom of cerebral venous sinus thrombosis.",
+   "A CT scan can sometimes be normal, so image the veins.",
+   "Anticoagulation is mostly given even when there is intracranial haemorrhage."
+  ],
+  "gaps": [
+   "How long to continue anticoagulation",
+   "The role of D-dimer",
+   "Treating and preventing seizures",
+   "Contraception and future pregnancy"
+  ],
+  "sources": [
+   "Sadik J, Jianu DC, Sadik R et al. Imaging of Cerebral Venous Thrombosis. Life. 2022. https://doi.org/10.3390/life12081215. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Moraes AAdA, Conforto AB. Cerebral venous thrombosis. Arquivos de Neuro-Psiquiatria. 2022. https://doi.org/10.1590/0004-282X-ANP-2022-S108. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Paccagnella M, Pizzo A, Calabrò V et al. Association Between Thyrotoxicosis and Cerebral Venous Thrombosis. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13216547. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Cervical cancer": {
@@ -7730,6 +10230,168 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Cervical ectropion": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "An ectropion is a normal change in which columnar epithelium shows on the outer cervix, so it needs treatment only when it causes symptoms, once other causes are looked for.",
+  "steps": [
+   {
+    "h": "What it is",
+    "bridge": "Columnar epithelium from the canal extends onto the outer cervix, in place of squamous epithelium.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It is considered a normal physiological change.",
+      "src": "Machado 2008"
+     },
+     {
+      "t": "It is associated with oestrogen: frequent at reproductive age and rare after the menopause.",
+      "src": "Machado 2008"
+     },
+     {
+      "t": "It is more common in pregnancy and with oestrogen-based contraceptives.",
+      "src": "Machado 2008"
+     }
+    ]
+   },
+   {
+    "h": "How it changes",
+    "bridge": "The exposed tissue slowly becomes squamous.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Squamous metaplasia converts some or all of it, and the area where this happens is the transformation zone.",
+      "src": "Machado 2008"
+     },
+     {
+      "t": "This almost always shrinks or clears an ectropion, but more slowly than treatment does.",
+      "src": "Machado 2008"
+     },
+     {
+      "t": "Immature metaplasia should not be confused with dysplasia: it is a normal repair process.",
+      "src": "Ybaseta-Medina 2026"
+     }
+    ]
+   },
+   {
+    "h": "What it may cause",
+    "bridge": "The exposed tissue secretes mucus and can bleed.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It is associated with more mucus, which may cause discomfort.",
+      "src": "Machado 2008"
+     },
+     {
+      "t": "It is one cause of bleeding after sex.",
+      "src": "NHS"
+     },
+     {
+      "t": "More symptoms are attributed to it than a controlled study could show.",
+      "src": "Machado 2008"
+     },
+     {
+      "t": "Chlamydia infection is very likely associated with it, because the organism prefers glandular epithelium.",
+      "src": "Machado 2008"
+     }
+    ]
+   },
+   {
+    "h": "Look for other causes",
+    "bridge": "Bleeding after sex should not be put down to an ectropion too quickly.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Other causes include polyps, vaginal dryness and sexually transmitted infections such as chlamydia.",
+      "src": "NHS"
+     },
+     {
+      "t": "It can sometimes be a sign of cancer.",
+      "src": "NHS"
+     },
+     {
+      "t": "Tests may include a pregnancy test, a blood test, infection tests and an examination of the vagina and cervix.",
+      "src": "NHS"
+     },
+     {
+      "t": "With abnormal bleeding or persistent discharge, refer without waiting for a screening result: a normal one could falsely reassure.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "With a recently missed period and tummy pain, unusual bleeding could be a sign of ectopic pregnancy.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Leave it or treat it",
+    "bridge": "Symptoms decide.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Without symptoms, no treatment is required.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "With symptoms, the person should be referred to colposcopy.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Cancer should be ruled out before treatment, because some treatments may mask or worsen it.",
+      "src": "Tarney 2014"
+     },
+     {
+      "t": "Ablation by cryotherapy or electrocautery is effective in reducing bleeding after sex.",
+      "src": "Tarney 2014"
+     },
+     {
+      "t": "It can cause heavy discharge until healed, and cervical stenosis, which can affect later pregnancies.",
+      "src": "Tarney 2014"
+     },
+     {
+      "t": "Evidence does not support treating it to protect against cervical cancer.",
+      "src": "Machado 2008"
+     }
+    ]
+   },
+   {
+    "h": "When it is not an ectropion",
+    "bridge": "A cervix that looks suspicious of cancer changes the plan.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "The person must be referred urgently to a gynaecologist, and a cervical sample should not be taken.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Bleeding when a sample is taken is not uncommon, especially from columnar epithelium.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "For bleeding after sex, or bleeding that repeatedly spoils samples, consider referral to a gynaecologist.",
+      "src": "GOV.UK"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Cervical ectropion does not require treatment unless there are symptoms.",
+   "A normal screening result could falsely reassure when there is abnormal bleeding.",
+   "A cervix that looks suspicious of cancer must be referred urgently, without taking a sample."
+  ],
+  "gaps": [
+   "How cryotherapy and electrocautery compare",
+   "Whether to change an oestrogen-based contraceptive",
+   "How often an ectropion comes back after treatment"
+  ],
+  "sources": [
+   "Machado LC, Dalmaso ASW, de Carvalho HB. Evidence for benefits from treating cervical ectopy: literature review. São Paulo Medical Journal. 2008. https://doi.org/10.1590/S1516-31802008000200014. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Ybaseta-Medina J, Munive-Bendezú R, Flores-Hernández N et al. Association between cervical ectropion and high-grade cervical dysplasia in women of reproductive age. BMC Women's Health. 2026. https://doi.org/10.1186/s12905-026-04617-6. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Tarney CM, Han J. Postcoital Bleeding: A Review on Etiology, Diagnosis, and Management. Obstetrics and Gynecology International. 2014. https://doi.org/10.1155/2014/192087. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Cetirizine": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -7931,6 +10593,7 @@ const DRAFTS = {
    },
    {
     "h": "Infection in pregnancy and newborns",
+    "bridge": "A pregnant woman with a chickenpox rash needs oral antiviral treatment from the start of the rash; severe disease needs admission for intravenous aciclovir.",
     "section": "Management",
     "pts": [
      {
@@ -8316,6 +10979,300 @@ const DRAFTS = {
    "Masuda S, Imamura Y, Jinushi R et al. Navigating antibiotic therapy in acute cholangitis: Best practices and new insights. Journal of Hepato-Biliary-Pancreatic Sciences. 2024. https://doi.org/10.1002/jhbp.12087. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Cholesteatoma": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Cholesteatoma is trapped skin that erodes bone: a smelly, discharging ear with attic debris needs ENT referral and surgery.",
+  "steps": [
+   {
+    "h": "Skin in the wrong place",
+    "bridge": "Cholesteatoma is an abnormal pouch of epithelium in which keratin debris builds up and is not cleared.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "In the most widely accepted theory, Eustachian tube dysfunction causes negative pressure, which pulls in the weakest part of the eardrum.",
+      "src": "Gulati 2019"
+     },
+     {
+      "t": "The pocket gradually loses its self-cleaning, so keratin debris collects.",
+      "src": "Gulati 2019"
+     },
+     {
+      "t": "It can also develop after damage to the eardrum from injury, infection or ear surgery.",
+      "src": "NHS"
+     },
+     {
+      "t": "A cholesteatoma can rarely be present from birth.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "A smelly, discharging ear",
+    "bridge": "Cholesteatoma commonly causes smelly discharge and gradual hearing loss, usually in one ear.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It can also cause ear infections that keep coming back, vertigo and tinnitus.",
+      "src": "NHS"
+     },
+     {
+      "t": "On otoscopy it classically looks like a cluster of pearly white structures in the attic.",
+      "src": "Gulati 2019"
+     },
+     {
+      "t": "It is also suspected with a polyp at the pars flaccida, a marginal perforation or granulation tissue.",
+      "src": "Gulati 2019"
+     },
+     {
+      "t": "There are typically no symptoms until the late stages.",
+      "src": "Zamfir-Chiru-Anton 2025"
+     }
+    ]
+   },
+   {
+    "h": "Referral and scans",
+    "bridge": "A GP may refer to an ENT specialist for more tests, including a CT scan.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "High-resolution CT before surgery shows extent, complications and anatomy.",
+      "src": "Gulati 2019"
+     },
+     {
+      "t": "After surgery, diffusion-weighted MRI is especially useful for finding residual or recurrent disease.",
+      "src": "Popescu 2024"
+     },
+     {
+      "t": "If a cholesteatoma seems to be infected, the GP may give ear drops.",
+      "src": "NHS"
+     },
+     {
+      "t": "Biofilms over the debris make them resistant to antimicrobial treatment.",
+      "src": "Gulati 2019"
+     }
+    ]
+   },
+   {
+    "h": "Surgery and follow-up",
+    "bridge": "Cholesteatoma is usually removed by surgery.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "The aim is to remove the lesion completely and rebuild the eardrum and ossicular chain as well as possible.",
+      "src": "Zamfir-Chiru-Anton 2025"
+     },
+     {
+      "t": "Surgery may improve hearing, but hearing may stay the same or possibly get worse.",
+      "src": "NHS"
+     },
+     {
+      "t": "Long-term follow-up is essential, because the disease tends to recur.",
+      "src": "Popescu 2024"
+     }
+    ]
+   },
+   {
+    "h": "When it erodes",
+    "bridge": "Cholesteatoma often damages the ossicular chain and nearby bone.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "If it erodes the facial nerve canal, it can cause a lower motor neurone facial palsy.",
+      "src": "Gulati 2019"
+     },
+     {
+      "t": "A labyrinthine fistula causes vertigo and nystagmus.",
+      "src": "Gulati 2019"
+     },
+     {
+      "t": "Infection can rarely cause a brain abscess or meningitis.",
+      "src": "NHS"
+     },
+     {
+      "t": "Emergency surgery is rare and is for complicated cases, such as facial nerve damage and intracranial infection.",
+      "src": "Zamfir-Chiru-Anton 2025"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "It commonly causes smelly discharge and gradual hearing loss, usually in one ear.",
+   "Cholesteatoma is usually removed by surgery.",
+   "Emergency surgery is for complicated cases, such as facial nerve damage and intracranial infection."
+  ],
+  "gaps": [
+   "How quickly a suspected cholesteatoma should be seen",
+   "Which operation suits which person",
+   "How often to scan after surgery"
+  ],
+  "sources": [
+   "Gulati M, Gupta S, Prakash A et al. HRCT imaging of acquired cholesteatoma: a pictorial review. Insights into Imaging. 2019. https://doi.org/10.1186/s13244-019-0782-y. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Zamfir-Chiru-Anton A, Manda D, Gheorghe D. Emerging Paradigms in Cholesteatoma: From a Traditional Approach to Personalized Therapy. International Journal of Molecular Sciences. 2025. https://doi.org/10.3390/ijms26199545. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Popescu C, Văruț RM, Puticiu M et al. Comprehensive Management of Cholesteatoma in Otitis Media: Diagnostic Challenges, Imaging Advances, and Surgical Outcome. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13226791. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Chronic fatigue syndrome": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "ME/CFS is a long-term condition marked by worsening after activity, so care is built on energy management and not on graded exercise.",
+  "steps": [
+   {
+    "h": "What it is",
+    "bridge": "ME/CFS is a long-term condition that can affect different parts of the body.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Its most common symptom is extreme tiredness, and its cause is unknown.",
+      "src": "NHS"
+     },
+     {
+      "t": "It usually follows or is triggered by a viral infection, with an acute or gradual onset.",
+      "src": "Vink 2019"
+     },
+     {
+      "t": "It affects more women than men.",
+      "src": "Vink 2019"
+     },
+     {
+      "t": "Reduced exercise capacity and skeletal muscle abnormalities in ME/CFS cannot be explained by deconditioning.",
+      "src": "Vink 2026"
+     }
+    ]
+   },
+   {
+    "h": "The main symptoms",
+    "bridge": "ME/CFS has a recognisable group of main symptoms.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "They are extreme tiredness, sleep problems, brain fog, and symptoms getting worse after physical or mental activity.",
+      "src": "NHS"
+     },
+     {
+      "t": "The tiredness does not go away with rest or sleep.",
+      "src": "NHS"
+     },
+     {
+      "t": "Others can include muscle or joint pain, headaches, sore throat, palpitations, sensitivity to light and sound, and dizziness on standing.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Post-exertional malaise",
+    "bridge": "Symptoms of ME/CFS can get worse after activity.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Physical or mental activity can trigger it. It can start hours or days later and take weeks to recover from.",
+      "src": "NHS"
+     },
+     {
+      "t": "Post-exertional malaise with abnormally prolonged recovery differentiates ME/CFS from other fatiguing conditions.",
+      "src": "Vink 2019"
+     },
+     {
+      "t": "In severe ME/CFS, a person may be housebound or bedbound, and sensitive to noise and light.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Making the diagnosis",
+    "bridge": "There is no specific test for ME/CFS.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "It is diagnosed from the symptoms and by ruling out other conditions.",
+      "src": "NHS"
+     },
+     {
+      "t": "Blood or urine tests may be offered to rule out anaemia, an underactive thyroid, or liver and kidney problems.",
+      "src": "NHS"
+     },
+     {
+      "t": "Common alternative diagnoses are fatigue from a chronic disease, obstructive sleep apnoea, depression and anxiety.",
+      "src": "Vink 2019"
+     }
+    ]
+   },
+   {
+    "h": "Managing energy",
+    "bridge": "There is no cure for ME/CFS at present, but treatments may help manage it.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Energy management teaches a person to make best use of their energy without making symptoms worse.",
+      "src": "NHS"
+     },
+     {
+      "t": "Pacing means staying within cognitive and physical limits, to try to reduce post-exertional malaise and relapse. It is not a cure.",
+      "src": "Vink 2026"
+     },
+     {
+      "t": "Graded exercise therapy, which gradually increases physical activity, is not recommended.",
+      "src": "NHS"
+     },
+     {
+      "t": "A person who thinks more exercise would help should be offered a personalised plan with an experienced professional.",
+      "src": "NHS"
+     },
+     {
+      "t": "Cognitive behavioural therapy aims to help a person live with symptoms; it does not directly treat them.",
+      "src": "NHS"
+     },
+     {
+      "t": "There is no specific medicine, but painkillers and low-dose amitriptyline can relieve some symptoms.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Relapse and severe disease",
+    "bridge": "Relapses are common in ME/CFS.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "An infection or unplanned activity can cause one. More breaks, relaxation and breathing techniques can help.",
+      "src": "NHS"
+     },
+     {
+      "t": "Severe disease may lead to malnutrition, pressure sores and blood clots.",
+      "src": "NHS"
+     },
+     {
+      "t": "If symptoms are severe, the doctor should ask a specialist for advice.",
+      "src": "NHS"
+     },
+     {
+      "t": "Markers of more severe illness tend to be associated with a poor outcome.",
+      "src": "Vink 2019"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Post-exertional malaise differentiates ME/CFS from other fatiguing conditions.",
+   "Graded exercise therapy is not recommended for people with ME/CFS.",
+   "Cognitive behavioural therapy does not directly treat the symptoms of ME/CFS."
+  ],
+  "gaps": [
+   "How long symptoms last before the diagnosis is made",
+   "School and workplace adjustments",
+   "Treating dizziness on standing in ME/CFS",
+   "How services for long COVID overlap"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Vink M, Vink-Niese F. Work Rehabilitation and Medical Retirement for Myalgic Encephalomyelitis/Chronic Fatigue Syndrome Patients. A Review and Appraisal of Diagnostic Strategies. Diagnostics. 2019. https://doi.org/10.3390/diagnostics9040124. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Vink M, Vink-Niese A, Bileviciute-Ljungar I. An Overview of Severe Myalgic Encephalomyelitis. Journal of Clinical Medicine. 2026. https://doi.org/10.3390/jcm15020805. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Chronic glaucoma": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -8373,6 +11330,7 @@ const DRAFTS = {
    },
    {
     "h": "Found at the optician",
+    "bridge": "It does not usually have symptoms, and most people do not realise they have it.",
     "section": "Investigations",
     "pts": [
      {
@@ -8438,6 +11396,10 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
+      "t": "Ask about asthma, chronic obstructive pulmonary disease, a slow or irregular heartbeat and heart failure before timolol drops: they can be dangerous.",
+      "src": "NHS"
+     },
+     {
       "t": "Beta blocker drops can cause bronchospasm and bradycardia.",
       "src": "Bilal 2025"
      }
@@ -8461,7 +11423,8 @@ const DRAFTS = {
   ],
   "remember": [
    "Chronic glaucoma usually has no symptoms and is found at a routine eye test.",
-   "Lowering intraocular pressure slows the damage but does not cure it."
+   "Lowering intraocular pressure slows the damage but does not cure it.",
+   "Timolol eye drops can cause bronchospasm and bradycardia, so ask about asthma and a slow heartbeat first."
   ],
   "gaps": [
    "Which part of the visual field is lost first",
@@ -8475,6 +11438,7 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Zgryźniak A, Przeździecka-Dołyk J, Szaliński M et al. Selective Laser Trabeculoplasty in the Treatment of Ocular Hypertension and Open-Angle Glaucoma: Clinical Review. Journal of Clinical Medicine. 2021. https://doi.org/10.3390/jcm10153307. Licensed under CC BY 4.0. Reworded by Mess.",
    "Bilal A, Constantin F, Chirila S et al. New trends in the treatment of open-angle glaucoma: a critical review. International Ophthalmology. 2025. https://doi.org/10.1007/s10792-025-03773-2. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
@@ -8578,6 +11542,10 @@ const DRAFTS = {
      },
      {
       "t": "A balanced diet without fat restriction is recommended; high fibre can make enzymes less effective.",
+      "src": "Tłustochowicz 2025"
+     },
+     {
+      "t": "Fat-soluble vitamins are likely to be low, so screening for deficiencies is important from diagnosis onwards.",
       "src": "Tłustochowicz 2025"
      },
      {
@@ -9143,6 +12111,10 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
+      "t": "First infection: oral vancomycin is preferred to metronidazole.",
+      "src": "Sinnathamby 2023"
+     },
+     {
       "t": "Fulminant: higher-dose oral vancomycin, intravenous metronidazole and a vancomycin enema.",
       "src": "Sinnathamby 2023"
      },
@@ -9221,7 +12193,7 @@ const DRAFTS = {
       "src": "Patel 2021"
      },
      {
-      "t": "It works better than all other antipsychotics for treatment-resistant schizophrenia.",
+      "t": "It is a first-line, gold standard option for treatment-resistant schizophrenia.",
       "src": "Skokou 2022"
      },
      {
@@ -9441,7 +12413,12 @@ const DRAFTS = {
    },
    {
     "h": "Cautions and interactions",
+    "bridge": "Co-amoxiclav is a penicillin; for people with a penicillin allergy, a macrolide such as clarithromycin can be an alternative.",
     "pts": [
+     {
+      "t": "It may also not suit people who have or may have glandular fever, or have kidney problems.",
+      "src": "NHS"
+     },
      {
       "t": "It may not mix well with warfarin, methotrexate, or gout medicines such as allopurinol or probenecid.",
       "src": "NHS"
@@ -9459,7 +12436,8 @@ const DRAFTS = {
   ],
   "remember": [
    "Clavulanic acid stops beta-lactamases from inactivating amoxicillin.",
-   "Jaundice from co-amoxiclav can appear after the antibiotic has been stopped."
+   "Jaundice from co-amoxiclav can appear after the antibiotic has been stopped.",
+   "Someone who had cholestatic jaundice from co-amoxiclav should avoid it in the future."
   ],
   "gaps": [
    "Doses and dose changes in kidney disease",
@@ -9498,6 +12476,10 @@ const DRAFTS = {
     "pts": [
      {
       "t": "Examples are period pain, muscle pain and toothache.",
+      "src": "NHS"
+     },
+     {
+      "t": "It can be taken with ibuprofen or aspirin, but not with other medicines that contain paracetamol unless a doctor advises it.",
       "src": "NHS"
      }
     ]
@@ -9576,8 +12558,8 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
-   "Abutineh MA, Lodha C, Mitchell G. Multiorgan Failure Secondary to Intentional Acetaminophen Overdose-Induced Methemoglobinemia. Cureus. 2025. https://doi.org/10.7759/cureus.83833. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Abutineh MA, Lodha C, Mitchell G. Multiorgan Failure Secondary to Intentional Acetaminophen Overdose-Induced Methemoglobinemia. Cureus. 2025. https://doi.org/10.7759/cureus.83833. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
@@ -9643,6 +12625,10 @@ const DRAFTS = {
     "pts": [
      {
       "t": "This includes anyone known to be an ultra-rapid metaboliser.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "It should not be used for pain in younger children, and is contraindicated in all children having their tonsils or adenoids removed for obstructive sleep apnoea.",
       "src": "GOV.UK"
      },
      {
@@ -9927,6 +12913,10 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
+      "t": "An attack may also be treated with an NSAID such as ibuprofen, or with steroids.",
+      "src": "NHS"
+     },
+     {
       "t": "With an NSAID, it is the first-line treatment for acute pericarditis.",
       "src": "Wassif 2025"
      },
@@ -10008,6 +12998,7 @@ const DRAFTS = {
   ],
   "sources": [
    "Sugathan S, Ammampalayam Venkatachalam V, Khan A et al. Severe Colchicine Toxicity After Ingestion of a Dose Below Traditionally Reported Lethal Levels: A Case Report. Cureus. 2026. https://doi.org/10.7759/cureus.116034. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Wassif H, Ghandakly E, Layoun H et al. Autoimmune Pericarditis: Diagnosis and New Therapeutics. Current Cardiology Reports. 2025. https://doi.org/10.1007/s11886-025-02248-1. Licensed under CC BY 4.0. Reworded by Mess."
@@ -10261,6 +13252,7 @@ const DRAFTS = {
    },
    {
     "h": "Late signs and hidden cases",
+    "bridge": "Pallor, pulselessness and paralysis are mostly late signs of acute compartment syndrome.",
     "section": "Presentation",
     "pts": [
      {
@@ -10380,6 +13372,164 @@ const DRAFTS = {
    "Nester M, Borrelli J. Well Leg Compartment Syndrome: Pathophysiology, Prevention, and Treatment. Journal of Clinical Medicine. 2022. https://doi.org/10.3390/jcm11216448. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Congenital heart disease": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Some babies with congenital heart disease depend on the ductus arteriosus for blood flow, so they can deteriorate as it closes and need prostaglandin to keep it open.",
+  "steps": [
+   {
+    "h": "When the duct closes",
+    "bridge": "Congenital heart disease is a problem with the structure and function of the heart that is present at birth.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "At birth, systemic resistance rises, pulmonary resistance falls, and the ductus arteriosus and foramen ovale close, turning a parallel circulation into one in series.",
+      "src": "Patel 2024"
+     },
+     {
+      "t": "Some defects depend on the duct for pulmonary or systemic blood flow. The effects can appear soon after birth, as the duct closes.",
+      "src": "Patel 2024"
+     },
+     {
+      "t": "Closure may cause profound cyanosis, or poor systemic perfusion with hypotension and acidosis, depending on the type.",
+      "src": "Patel 2024"
+     }
+    ]
+   },
+   {
+    "h": "Defects to know",
+    "bridge": "Each defect has its own weak point.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Tetralogy of Fallot is the most common cyanotic congenital heart defect.",
+      "src": "Patel 2024"
+     },
+     {
+      "t": "With a pulmonary valve present, outflow obstruction and dependence on the duct determine how cyanosed the baby is.",
+      "src": "Patel 2024"
+     },
+     {
+      "t": "In transposition of the great arteries, the circulations run in parallel, so oxygenation relies on wide open mixing between the atria.",
+      "src": "Patel 2024"
+     },
+     {
+      "t": "Coarctation of the aorta commonly presents in babies with congestive heart failure and has a poor prognosis if untreated.",
+      "src": "Meliota 2023"
+     },
+     {
+      "t": "Hypoplastic left heart syndrome needs an open duct for systemic blood flow, and enough communication between the atria.",
+      "src": "Patel 2024"
+     }
+    ]
+   },
+   {
+    "h": "Who is at risk",
+    "bridge": "Family, genes and the pregnancy can all carry risk factors for congenital heart disease.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Chromosomal or genetic abnormalities, an affected first-degree relative, parental consanguinity, and maternal viral exposure, type 1 diabetes, epilepsy, lupus or teratogenic drugs.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Children may feed poorly, gain weight slowly, and have swelling of the tummy, hands, ankles and feet.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Signs in a newborn",
+    "bridge": "Critical congenital heart disease does not always present with a murmur.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Signs include rapid breathing at rest, recession, nasal flaring, central cyanosis, heaves or thrills, absent or weak femoral pulses, and murmurs or extra heart sounds.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Absent or weak femoral pulses may suggest coarctation of the aorta.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Benign murmurs are typically short, soft, systolic and at the left sternal border, with no added sounds or other abnormalities.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Significant murmurs are usually loud, harsh and heard over a wide area.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "Finding and confirming it",
+    "bridge": "Congenital heart disease is screened for in pregnancy and again after birth.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "The screening scan in pregnancy cannot find all conditions, so congenital heart disease can be missed.",
+      "src": "NHS"
+     },
+     {
+      "t": "A suspected major or critical heart condition on newborn screening should be urgently escalated to a paediatric or neonatal consultant.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Tests include pulse oximetry, an ECG, chest X-rays, echocardiography, MRI, genetic tests and angiography.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Keep blood flowing, then repair",
+    "bridge": "Duct-dependent congenital heart disease needs the ductus arteriosus kept open.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Most patients with duct-dependent disease rely on a prostaglandin infusion to keep the duct open.",
+      "src": "Meliota 2023"
+     },
+     {
+      "t": "In transposition with a restrictive atrial communication, a balloon atrial septostomy is often required.",
+      "src": "Meliota 2023"
+     },
+     {
+      "t": "In hypoplastic left heart syndrome, give oxygen cautiously: it can lower pulmonary resistance and compromise systemic perfusion.",
+      "src": "Patel 2024"
+     },
+     {
+      "t": "Surgery is the first choice for native coarctation in infancy, although it carries higher risks in low birth-weight babies.",
+      "src": "Meliota 2023"
+     },
+     {
+      "t": "Tetralogy with good-sized branch pulmonary arteries is generally repaired electively in infancy.",
+      "src": "Meliota 2023"
+     },
+     {
+      "t": "Complications can include heart failure, endocarditis, pulmonary hypertension and stroke.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Babies with duct-dependent disease may become cyanosed or poorly perfused as the duct closes.",
+   "Critical congenital heart disease does not always present with a murmur.",
+   "Absent or weak femoral pulses may suggest coarctation of the aorta."
+  ],
+  "gaps": [
+   "Septal defects, and what happens when a shunt reverses",
+   "The four features of tetralogy of Fallot",
+   "How a hypercyanotic spell is treated",
+   "Follow-up and pregnancy in adult life"
+  ],
+  "sources": [
+   "Patel SR, Michelfelder E. Prenatal Diagnosis of Congenital Heart Disease: The Crucial Role of Perinatal and Delivery Planning. Journal of Cardiovascular Development and Disease. 2024. https://doi.org/10.3390/jcdd11040108. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Meliota G, Vairo U, Noutsias M et al. Transcatheter Interventions for Neonates with Congenital Heart Disease: A Review. Diagnostics. 2023. https://doi.org/10.3390/diagnostics13162673. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Conjunctivitis": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -10463,6 +13613,7 @@ const DRAFTS = {
    },
    {
     "h": "Treatment by cause",
+    "bridge": "It usually gets better without treatment.",
     "section": "Management",
     "pts": [
      {
@@ -10505,6 +13656,14 @@ const DRAFTS = {
       "src": "Mahoney 2023"
      },
      {
+      "t": "It is treated with a third-generation cephalosporin.",
+      "src": "Mahoney 2023"
+     },
+     {
+      "t": "Ceftriaxone must not be used in premature newborns, or in newborns who have jaundice or need calcium-containing solutions.",
+      "src": "GOV.UK"
+     },
+     {
       "t": "Topical corticosteroids should be avoided in herpes simplex conjunctivitis: they potentiate the virus.",
       "src": "Muto 2023"
      }
@@ -10524,6 +13683,7 @@ const DRAFTS = {
   ],
   "sources": [
    "Mahoney MJ, Bekibele R, Notermann SL et al. Pediatric Conjunctivitis: A Review of Clinical Manifestations, Diagnosis, and Management. Children. 2023. https://doi.org/10.3390/children10050808. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Muto T, Imaizumi S, Kamoi K et al. Viral Conjunctivitis. Viruses. 2023. https://doi.org/10.3390/v15030676. Licensed under CC BY 4.0. Reworded by Mess."
@@ -10596,6 +13756,14 @@ const DRAFTS = {
      {
       "t": "Thyroid function, a chemistry panel or a full blood count may be ordered to look for a metabolic cause.",
       "src": "Włodarczyk 2021"
+     },
+     {
+      "t": "No further investigation is recommended if it improves with over-the-counter laxatives or fibre, unless there are alarm signs.",
+      "src": "Włodarczyk 2021"
+     },
+     {
+      "t": "Blood in the stool, unexplained weight loss or an unusual change in bowel habit needs a GP review: a FIT stool test and an urgent referral may follow.",
+      "src": "NHS"
      }
     ]
    },
@@ -10632,6 +13800,10 @@ const DRAFTS = {
     "section": "Management",
     "pts": [
      {
+      "t": "Osmotic laxatives such as a macrogol, and stimulants such as senna, are both used.",
+      "src": "Portincasa 2025"
+     },
+     {
       "t": "Fibre-based bulking agents are generally contraindicated and may worsen bloating.",
       "src": "Portincasa 2025"
      }
@@ -10649,12 +13821,17 @@ const DRAFTS = {
      {
       "t": "Treatment may be stronger laxatives, a suppository, a mini enema or removal of stool by a healthcare professional.",
       "src": "NHS"
+     },
+     {
+      "t": "Constipation on clozapine should be reported immediately and actively treated: it can progress to bowel obstruction or paralytic ileus, which can be fatal.",
+      "src": "GOV.UK"
      }
     ]
    }
   ],
   "remember": [
    "Build up from fibre, fluids and activity to a bulk-forming laxative, then an osmotic one, then a stimulant.",
+   "In opioid-induced constipation, avoid bulk-forming laxatives; osmotic and stimulant laxatives are used.",
    "New diarrhoea after long-term constipation can be overflow past impacted stool."
   ],
   "gaps": [
@@ -10668,7 +13845,173 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
-   "Portincasa P, Luglio CV, Sozzi S et al. Opioid-induced constipation in internal medicine: recognition and management pathways. Internal and Emergency Medicine. 2025. https://doi.org/10.1007/s11739-025-04091-2. Licensed under CC BY 4.0. Reworded by Mess."
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Portincasa P, Luglio CV, Sozzi S et al. Opioid-induced constipation in internal medicine: recognition and management pathways. Internal and Emergency Medicine. 2025. https://doi.org/10.1007/s11739-025-04091-2. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Contact dermatitis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Contact dermatitis is caused by direct damage from an irritant or a delayed allergic reaction, and identifying and avoiding the cause is one of the most important steps in treating it.",
+  "steps": [
+   {
+    "h": "Two ways skin reacts",
+    "bridge": "Contact dermatitis is skin inflammation after exposure to an external substance.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Irritants such as soap, detergent, solvents or regular contact with water are the most common cause. The allergic type is less common.",
+      "src": "NHS"
+     },
+     {
+      "t": "Irritant: the substance directly damages the outer layer of skin.",
+      "src": "NHS"
+     },
+     {
+      "t": "Allergic: a delayed-type (type IV) hypersensitivity reaction driven by allergen-specific T cells in someone already sensitised.",
+      "src": "Tramontana 2023"
+     },
+     {
+      "t": "The first contact with an allergen sensitises without a reaction. The rash comes on later exposure.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Who gets it",
+    "bridge": "Work and jewellery are common clues.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Irritant type: may be more likely with wet work or irritants in the job.",
+      "src": "NHS"
+     },
+     {
+      "t": "Atopic eczema raises the risk of the irritant type.",
+      "src": "NHS"
+     },
+     {
+      "t": "Contact allergy: more likely in hairdressers, wet workers, food handlers, health care workers, and building and metal workers.",
+      "src": "Tramontana 2023"
+     },
+     {
+      "t": "Most often positive on patch testing: metals, especially nickel, fragrance mix, isothiazolinones and para-phenylenediamine.",
+      "src": "Tramontana 2023"
+     }
+    ]
+   },
+   {
+    "h": "Irritant or allergic?",
+    "bridge": "The edge and the main symptom help separate the two.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Acute allergic type: erythema, oedema, vesicles, scaling and intense itch.",
+      "src": "Tramontana 2023"
+     },
+     {
+      "t": "Allergic: typically ill defined, spreading beyond the contact site. Irritant: usually well defined.",
+      "src": "Tramontana 2023"
+     },
+     {
+      "t": "Itch is the main symptom of the allergic type. Burning and pain are more typical of the irritant type.",
+      "src": "Tramontana 2023"
+     },
+     {
+      "t": "Photoallergic: sun-exposed skin, usually sparing behind the ears and under the jaw.",
+      "src": "Tramontana 2023"
+     },
+     {
+      "t": "If the allergen is not found or removed, the skin may lichenify: thickened, with deeper grooves.",
+      "src": "Tramontana 2023"
+     }
+    ]
+   },
+   {
+    "h": "Finding the allergen",
+    "bridge": "The patch test is the gold standard for allergic contact dermatitis.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "The skin is usually examined again after the first reading, because most reactions take days to develop.",
+      "src": "NHS"
+     },
+     {
+      "t": "Reasons not to test yet: severe or generalised dermatitis, a rash on the upper back, systemic immunosuppressants, recent topical steroids, or recent ultraviolet exposure of the area.",
+      "src": "Tramontana 2023"
+     },
+     {
+      "t": "A photopatch test is used if a photoallergic reaction is suspected.",
+      "src": "Tramontana 2023"
+     }
+    ]
+   },
+   {
+    "h": "Treatment",
+    "bridge": "Identifying and avoiding the cause is one of the most important steps.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Irritants at work: protective clothing, plus emollients regularly during and after work.",
+      "src": "NHS"
+     },
+     {
+      "t": "Sore, inflamed skin: a topical corticosteroid may be prescribed.",
+      "src": "NHS"
+     },
+     {
+      "t": "Weaker steroid for the face and neck; stronger for palms and soles, or short term for severe disease.",
+      "src": "NHS"
+     },
+     {
+      "t": "Steroid tablets are rarely needed: a severe episode over a large area.",
+      "src": "NHS"
+     },
+     {
+      "t": "Not controlled: a dermatologist may offer immunosuppressants, phototherapy, or alitretinoin for severe hand eczema.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "When it is not settling",
+    "bridge": "Look for infection, a missed cause or an allergy to the treatment.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Rapid worsening, discharge, more pain, or feeling unwell or shivery: immediate medical advice, as antibiotics may be needed.",
+      "src": "NHS"
+     },
+     {
+      "t": "Topical corticosteroids can themselves cause allergic contact dermatitis.",
+      "src": "Tramontana 2023"
+     },
+     {
+      "t": "Referral to a dermatologist may follow if the cause cannot be identified or treatment is not working.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "The first contact with an allergen sensitises without a rash.",
+   "The allergic type typically spreads beyond the contact site; the irritant type usually has a well-defined edge.",
+   "The patch test is the gold standard for allergic contact dermatitis."
+  ],
+  "gaps": [
+   "Exact patch test timing and how long to stop steroids first",
+   "Which named steroid suits each site",
+   "When work-related dermatitis must be reported",
+   "How often hand dermatitis clears"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Tramontana M, Hansel K, Bianchi L et al. Advancing the understanding of allergic contact dermatitis: from pathophysiology to novel therapeutic approaches. Frontiers in Medicine. 2023. https://doi.org/10.3389/fmed.2023.1184289. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
  "Contraception": {
@@ -10740,6 +14083,10 @@ const DRAFTS = {
       "src": "Castro Rivero 2026"
      },
      {
+      "t": "Older people who smoke should generally avoid combined methods. Obesity also raises the clot risk.",
+      "src": "Waluszewska 2026"
+     },
+     {
       "t": "Blood pressure should be measured before combined hormonal contraception is started, and again at follow-up.",
       "src": "Waluszewska 2026"
      },
@@ -10790,7 +14137,7 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
-      "t": "People taking medicines for tuberculosis, epilepsy or HIV, or griseofulvin or St John's wort, may be advised to have an IUD instead of the pill.",
+      "t": "People taking medicines for tuberculosis, epilepsy or HIV, or griseofulvin or St John's wort, should ask for advice before the pill, and may be advised to have an IUD instead.",
       "src": "NHS"
      }
     ]
@@ -10910,6 +14257,10 @@ const DRAFTS = {
     "section": "Management",
     "pts": [
      {
+      "t": "Rapid delivery is important to prevent fetal death or hypoxic brain injury.",
+      "src": "Houri 2023"
+     },
+     {
       "t": "In one hospital's protocol, the baby is born by emergency caesarean section or vacuum extraction, depending on the circumstances.",
       "src": "Houri 2023"
      }
@@ -10952,6 +14303,320 @@ const DRAFTS = {
   "sources": [
    "Houri O, Walfisch A, Shilony A et al. Decision-to-delivery interval and neonatal outcomes in intrapartum umbilical cord prolapse. BMC Pregnancy and Childbirth. 2023. https://doi.org/10.1186/s12884-023-05788-y. Licensed under CC BY 4.0. Reworded by Mess.",
    "Botezatu R, Gica N, Peltecu G et al. Umbilical Cord Prolapse—Interesting CTG Traces. Diagnostics. 2022. https://doi.org/10.3390/diagnostics12112845. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Corneal abrasion": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A corneal abrasion is a painful epithelial defect confirmed with fluorescein; most heal within days, but penetrating injury, a hidden foreign body and infection must be looked for.",
+  "steps": [
+   {
+    "h": "What gets scratched",
+    "bridge": "A corneal abrasion is a defect in the most superficial layer of the cornea.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Usual cause: superficial trauma, such as a fingernail, makeup brush, plant or foreign body; chemicals and contact lenses are other common mechanisms.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "Contact lens use is a major risk factor, through poor handling, damaged or contaminated lenses, or overnight wear.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "Dense sensory nerves in the cornea explain why even minor injuries are severely painful.",
+      "src": "Cooper 2026"
+     }
+    ]
+   },
+   {
+    "h": "Symptoms",
+    "bridge": "Corneal abrasion should be considered in anyone with eye pain after recent trauma or contact lens use.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Other clues: foreign body sensation, photophobia, tearing, difficulty opening the eye, redness or reduced vision.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "Recurrent corneal erosion: sudden eye pain, often on waking, without a clear history of trauma.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "Its risk factors include earlier corneal trauma, epithelial basement membrane dystrophy, dry eye and diabetes.",
+      "src": "Cooper 2026"
+     }
+    ]
+   },
+   {
+    "h": "Examining the eye",
+    "bridge": "Fluorescein staining confirms the abrasion and shows its size and pattern.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Visual acuity should be assessed early; a clear fall from baseline needs urgent ophthalmology review.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "Inspect with a penlight before staining, looking for foreign material or signs of thermal or chemical injury.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "The abrasion fluoresces green under cobalt-blue light.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "Signs of a penetrating injury need urgent ophthalmology advice. In an uncomplicated abrasion, the eyelid is turned inside out to find hidden foreign material.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "Linear or punctate staining may suggest a retained foreign body; branching patterns raise concern for herpetic disease.",
+      "src": "Cooper 2026"
+     }
+    ]
+   },
+   {
+    "h": "When it is more than an abrasion",
+    "bridge": "In an uncomplicated abrasion the pupil is typically round and reactive.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Urgent ophthalmology advice: an irregular or peaked pupil, corneal infiltrates, hyphaema, hypopyon or marked vision loss.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "Fluorescein leaking through a corneal tear (positive Seidel's test) is an ophthalmic emergency.",
+      "src": "Fusco 2019"
+     },
+     {
+      "t": "A&E at once: strong chemical (keep rinsing), sharp object piercing the eye, high-speed impact or any change in sight after an injury.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Treatment",
+    "bridge": "Pain control is an important part of treating a corneal abrasion.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Oral analgesics such as paracetamol and non-steroidal anti-inflammatory drugs are often enough.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "Topical non-steroidal anti-inflammatory drops may be a reasonable short-term option in uncomplicated abrasions.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "Anaesthetic drops are only for examining the eye: prolonged or unsupervised use has been linked with permanent corneal damage.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "Antibiotic prophylaxis is favoured with risk factors for microbial keratitis, such as contact lens use or contaminated trauma.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "For contact lens-associated abrasions, fluoroquinolones are preferred, to cover Pseudomonas.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "A systematic review found no clear evidence of benefit or harm from an eye patch.",
+      "src": "Fusco 2019"
+     }
+    ]
+   },
+   {
+    "h": "What can go wrong",
+    "bridge": "Most corneal abrasions are superficial and heal within days.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Delayed diagnosis or inappropriate management can lead to infectious keratitis, ulceration, scarring and permanent vision loss.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "In contact lens users, bacteria, most commonly Pseudomonas aeruginosa, can invade through tiny abrasions.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "Closer follow-up: contact lens-associated, large or visual-axis abrasions, or those from contaminated or organic material.",
+      "src": "Cooper 2026"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Look for signs of a penetrating injury first, then for foreign material under the eyelid.",
+   "An irregular or peaked pupil needs urgent ophthalmology advice.",
+   "Anaesthetic drops are only for examining the eye."
+  ],
+  "gaps": [
+   "Which antibiotic to use when there is no contact lens",
+   "How recurrent corneal erosion is treated",
+   "When contact lenses can be worn again"
+  ],
+  "sources": [
+   "Cooper CM, Berg E, Ashurst J et al. Scratching the Surface: Re-evaluating the Management of Corneal Abrasions. Cureus. 2026. https://doi.org/10.7759/cureus.103351. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Fusco N, Stead TG, Lebowitz D et al. Traumatic Corneal Abrasion. Cureus. 2019. https://doi.org/10.7759/cureus.4396. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Cow's milk allergy": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Cow's milk allergy is an immune reaction to milk protein; the diagnosis depends on symptoms improving without milk and returning when it is reintroduced.",
+  "steps": [
+   {
+    "h": "Protein, not sugar",
+    "bridge": "Cow's milk allergy is an immune-mediated reaction to cow's milk protein.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "The proteins involved are particularly casein and beta-lactoglobulin.",
+      "src": "Darma 2024"
+     },
+     {
+      "t": "Lactose intolerance is different: a non-immune enzyme problem with a carbohydrate.",
+      "src": "Darma 2024"
+     },
+     {
+      "t": "Atopy, the timing and frequency of exposure to cow's milk, and early weaning off breast milk may influence whether it develops.",
+      "src": "Darma 2024"
+     }
+    ]
+   },
+   {
+    "h": "Fast and slow",
+    "bridge": "Cow's milk allergy is IgE-mediated, non-IgE-mediated or mixed.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "IgE-mediated allergy has an acute onset. Non-IgE-mediated allergy is cell-mediated and has a delayed onset.",
+      "src": "Darma 2024"
+     },
+     {
+      "t": "The non-IgE-mediated type is harder to diagnose, because the gap between milk and symptoms varies and can be days.",
+      "src": "Darma 2024"
+     }
+    ]
+   },
+   {
+    "h": "What it looks like",
+    "bridge": "The features of cow's milk allergy are broad, and none is diagnostic on its own.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Skin: urticaria, atopic dermatitis, angioedema and contact rashes are the most common reactions.",
+      "src": "Darma 2024"
+     },
+     {
+      "t": "Gut: nausea, vomiting, colic, diarrhoea (sometimes with blood), colitis, enterocolitis or constipation.",
+      "src": "Darma 2024"
+     },
+     {
+      "t": "Airway: rhinoconjunctivitis, asthma, wheezing, laryngeal oedema or life-threatening anaphylaxis.",
+      "src": "Darma 2024"
+     },
+     {
+      "t": "Sudden swelling of the lips, mouth, throat or tongue, or trouble breathing or swallowing, needs an emergency ambulance call, and adrenaline at once if the person has it.",
+      "src": "NHS"
+     },
+     {
+      "t": "Give more weight to symptoms that are multiple, persistent, severe or resistant to treatment.",
+      "src": "Fox 2019"
+     }
+    ]
+   },
+   {
+    "h": "Prove it",
+    "bridge": "Diagnosis begins with an allergy-focused history.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "A skin prick test or specific IgE can be useful when IgE-mediated allergy is suspected.",
+      "src": "Darma 2024"
+     },
+     {
+      "t": "Non-IgE-mediated allergy has no biomarker to guide the diagnosis.",
+      "src": "Giannetti 2021"
+     },
+     {
+      "t": "Symptoms improve when cow's milk is strictly avoided and return when it is reintroduced.",
+      "src": "Darma 2024"
+     },
+     {
+      "t": "Without re-challenge, the diagnosis is only presumptive, and some infants may be wrongly labelled as allergic.",
+      "src": "Fox 2019"
+     },
+     {
+      "t": "Reintroduce under medical supervision in IgE-mediated allergy and more severe non-IgE-mediated forms; other non-IgE-mediated forms can be done at home.",
+      "src": "Darma 2024"
+     }
+    ]
+   },
+   {
+    "h": "Feed the baby",
+    "bridge": "Infants with cow's milk allergy should avoid cow's milk protein as strictly as possible.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Mothers should be encouraged to continue breastfeeding.",
+      "src": "Giannetti 2021"
+     },
+     {
+      "t": "If a baby reacts while being breastfed, the first step is strict elimination of cow's milk protein from the mother's diet.",
+      "src": "Darma 2024"
+     },
+     {
+      "t": "If formula-fed, use an extensively hydrolysed formula, or even an amino acid formula.",
+      "src": "Darma 2024"
+     },
+     {
+      "t": "Avoiding lactose is needed only if there is an enteropathy with secondary lactase deficiency.",
+      "src": "Darma 2024"
+     }
+    ]
+   },
+   {
+    "h": "Growing out of it",
+    "bridge": "Many children outgrow an allergy to milk, but some allergies can be lifelong.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Children with non-IgE-mediated milk allergy almost always develop tolerance in early childhood.",
+      "src": "Fox 2019"
+     },
+     {
+      "t": "Higher or rising IgE levels are linked with a lower chance of outgrowing it.",
+      "src": "Giannetti 2021"
+     },
+     {
+      "t": "A milk ladder is a stepwise home reintroduction designed for non-IgE-mediated allergy; a complete guideline for IgE-mediated allergy has not been established.",
+      "src": "Cronin 2023"
+     },
+     {
+      "t": "Misdiagnosis might lead to nutritional risks from an unsuitable or unnecessary diet.",
+      "src": "Darma 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Cow's milk allergy is a reaction to protein; lactose intolerance is a problem with a sugar.",
+   "Without re-challenge, cow's milk allergy is only a presumptive diagnosis.",
+   "Mothers of infants with cow's milk allergy should be encouraged to continue breastfeeding."
+  ],
+  "gaps": [
+   "How long an infant should stay milk-free before trying again",
+   "Calcium and vitamin D for a mother on a milk-free diet",
+   "How each step of a milk ladder is done"
+  ],
+  "sources": [
+   "Darma A, Sumitro KR, Jo J et al. Lactose Intolerance versus Cow’s Milk Allergy in Infants: A Clinical Dilemma. Nutrients. 2024. https://doi.org/10.3390/nu16030414. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Fox A, Brown T, Walsh J et al. An update to the Milk Allergy in Primary Care guideline. Clinical and Translational Allergy. 2019. https://doi.org/10.1186/s13601-019-0281-8. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Giannetti A, Toschi Vespasiani G, Ricci G et al. Cow’s Milk Protein Allergy as a Model of Food Allergies. Nutrients. 2021. https://doi.org/10.3390/nu13051525. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Cronin C, Ramesh Y, De Pieri C et al. ‘Early Introduction’ of Cow’s Milk for Children with IgE-Mediated Cow’s Milk Protein Allergy: A Review of Current and Emerging Approaches for CMPA Management. Nutrients. 2023. https://doi.org/10.3390/nu15061397. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Croup": {
@@ -11229,7 +14894,7 @@ const DRAFTS = {
       "src": "Ke 2026"
      },
      {
-      "t": "Infection care includes regular sputum cultures, prompt treatment of flare-ups and early eradication of new Pseudomonas.",
+      "t": "Infection care includes regular microbiological surveillance, prompt treatment of flare-ups and early eradication of new Pseudomonas.",
       "src": "Ke 2026"
      },
      {
@@ -11524,7 +15189,7 @@ const DRAFTS = {
       "src": "Lauretani 2020"
      },
      {
-      "t": "Falls, sudden incontinence or a rapid change in behaviour should raise the possibility of delirium.",
+      "t": "Falls or sudden incontinence can be masked signs of delirium, and even a rapid change in behaviour should be considered delirium until proven otherwise.",
       "src": "Lauretani 2020"
      }
     ]
@@ -11625,6 +15290,153 @@ const DRAFTS = {
    "Jeyakanthan J, Corso G, Woldetsadik B et al. Delirium in Hospitalized Older Adults: A Narrative Review. Cureus. 2026. https://doi.org/10.7759/cureus.109991. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Lauretani F, Bellelli G, Pelà G et al. Treatment of Delirium in Older Persons: What We Should Not Do!. International Journal of Molecular Sciences. 2020. https://doi.org/10.3390/ijms21072397. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Delusional disorder": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "One fixed false belief with a largely intact life around it. Build trust, assess risk and treat, without arguing or pretending to agree.",
+  "steps": [
+   {
+    "h": "One fixed belief",
+    "bridge": "Delusional disorder is a psychotic disorder with a fixed, illogical belief that preoccupies the person.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "The belief comes from misreading external reality, and persuasion or education does not remove it.",
+      "src": "González-Rodríguez 2022"
+     },
+     {
+      "t": "It usually comes to medical attention in middle or late adult life.",
+      "src": "González-Rodríguez 2022"
+     },
+     {
+      "t": "It is reported most often in people with low socioeconomic status and new immigrants.",
+      "src": "González-Rodríguez 2022"
+     }
+    ]
+   },
+   {
+    "h": "A life that looks intact",
+    "bridge": "Functioning outside the delusion stays relatively intact.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Prominent mood symptoms, hallucinations and thought disorder are usually absent.",
+      "src": "González-Rodríguez 2023"
+     },
+     {
+      "t": "The main delusion gives the type: persecutory, erotomanic, grandiose, jealous, somatic, mixed or unspecified.",
+      "src": "González-Rodríguez 2023"
+     },
+     {
+      "t": "The jealous type, Othello syndrome, is a danger to the person, the partner and any imagined rival.",
+      "src": "González-Rodríguez 2023"
+     },
+     {
+      "t": "In a shared delusion, a dominant person has the primary delusion and a second person takes it on.",
+      "src": "González-Rodríguez 2023"
+     }
+    ]
+   },
+   {
+    "h": "What else could it be?",
+    "bridge": "Other psychoses and medical causes come first in the differential.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Schizophrenia can add hallucinations, muddled thought and speech, self-neglect and social withdrawal.",
+      "src": "NHS"
+     },
+     {
+      "t": "Psychosis can also be caused by dementia, Parkinson's disease, hypoglycaemia, lupus, brain tumour, alcohol or drugs.",
+      "src": "NHS"
+     },
+     {
+      "t": "Depression can come with delusional disorder, and suicide risk is reported most with somatic and persecutory delusions.",
+      "src": "González-Rodríguez 2023"
+     }
+    ]
+   },
+   {
+    "h": "The assessment",
+    "bridge": "No test diagnoses psychosis, so the history matters most.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "It covers medicines, alcohol and drugs, mood, daily functioning, details of the delusions, and self-harm.",
+      "src": "NHS"
+     },
+     {
+      "t": "Many people do not think of themselves as ill, so they never seek treatment.",
+      "src": "González-Rodríguez 2022"
+     },
+     {
+      "t": "Clinicians must assess the potential for violent behaviour carefully.",
+      "src": "González-Rodríguez 2020"
+     }
+    ]
+   },
+   {
+    "h": "Trust before treatment",
+    "bridge": "People with delusional disorder tend to be suspicious.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Building trust, starting with active listening, should come before exploring the delusion.",
+      "src": "González-Rodríguez 2020"
+     },
+     {
+      "t": "Arguing about whether the delusion is true is futile, and pretending to agree is not advised either.",
+      "src": "González-Rodríguez 2020"
+     },
+     {
+      "t": "Families should learn to respond to the feeling behind the delusion rather than its content.",
+      "src": "González-Rodríguez 2020"
+     }
+    ]
+   },
+   {
+    "h": "Medicines and therapy",
+    "bridge": "Antipsychotics are usually the first treatment recommended for psychosis.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "No antipsychotic has been shown to work better than another, but they differ in how well they are tolerated, and robust evidence is lacking.",
+      "src": "González-Rodríguez 2022"
+     },
+     {
+      "t": "Doses need to be kept low, because patients are older on average and side effects matter more.",
+      "src": "González-Rodríguez 2020"
+     },
+     {
+      "t": "Pimozide is now rarely used because it is toxic to the heart.",
+      "src": "González-Rodríguez 2022"
+     },
+     {
+      "t": "Antidepressants are often needed, and cognitive behavioural therapy may help.",
+      "src": "González-Rodríguez 2022"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Delusional disorder: one fixed belief, with other functioning relatively intact.",
+   "Do not argue about the delusion or pretend to agree with it.",
+   "Risk to the person and to others must be assessed, particularly with jealous delusions."
+  ],
+  "gaps": [
+   "UK law on admission without consent",
+   "Which antipsychotic is chosen first in the UK",
+   "Driving and work"
+  ],
+  "sources": [
+   "González-Rodríguez A, Monreal JA, Natividad M et al. Seventy Years of Treating Delusional Disorder with Antipsychotics: A Historical Perspective. Biomedicines. 2022. https://doi.org/10.3390/biomedicines10123281. Licensed under CC BY 4.0. Reworded by Mess.",
+   "González-Rodríguez A, Seeman MV, Román E et al. Critical Issues in the Management of Agitation, Aggression, and End-of-Life in Delusional Disorder: A Mini-Review. Healthcare. 2023. https://doi.org/10.3390/healthcare11040458. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "González-Rodríguez A, Seeman MV. Addressing Delusions in Women and Men with Delusional Disorder: Key Points for Clinical Management. International Journal of Environmental Research and Public Health. 2020. https://doi.org/10.3390/ijerph17124583. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Dementia": {
@@ -11765,7 +15577,7 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
-      "t": "Memantine for moderate or severe Alzheimer's disease, and for those who cannot take or tolerate acetylcholinesterase inhibitors.",
+      "t": "Memantine is for moderate or severe Alzheimer's disease, Lewy body dementia, or Alzheimer's with vascular dementia, and suits those who cannot take or tolerate acetylcholinesterase inhibitors.",
       "src": "NHS"
      },
      {
@@ -12031,6 +15843,10 @@ const DRAFTS = {
       "src": "Song 2024"
      },
      {
+      "t": "Adults with suspected bacterial meningitis should be given steroids empirically, without waiting for the organism.",
+      "src": "Ellis 2022"
+     },
+     {
       "t": "In COVID-19 pneumonia it reduces early mortality, with no benefit in people breathing room air.",
       "src": "Dequin 2025"
      },
@@ -12131,9 +15947,176 @@ const DRAFTS = {
    "Mistry AM. Perioperative dexamethasone in high-grade gliomas: the short-term benefits and long-term harms. Frontiers in Oncology. 2023. https://doi.org/10.3389/fonc.2023.1335730. Licensed under CC BY 4.0. Reworded by Mess.",
    "Kornbluth JA, Wallace J, Hwang DY. Neuro-oncological emergencies requiring critical care intervention. Clinical Medicine. 2026. https://doi.org/10.1016/j.clinme.2026.100653. Licensed under CC BY 4.0. Reworded by Mess.",
    "Song H, Kwon J, Park SH et al. Comparison of Croup Management Patterns between Pediatricians and Emergency Medicine Physicians: A Single Pediatric Emergency Department Study. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13206095. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Ellis J, Harvey D, Defres S et al. Clinical management of community-acquired meningitis in adults in the UK and Ireland in 2017: a retrospective cohort study on behalf of the National Infection Trainees Collaborative for Audit and Research (NITCAR). BMJ Open. 2022. https://doi.org/10.1136/bmjopen-2022-062698. Licensed under CC BY 4.0. Reworded by Mess.",
    "Dequin P, Confalonieri M. Glucocorticoid Treatment in Community-Acquired Pneumonia. Seminars in Respiratory and Critical Care Medicine. 2025. https://doi.org/10.1055/a-2704-6851. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Tavares LCP, Caetano LdVN, Ianhez M. Side effects of chronic systemic glucocorticoid therapy: what dermatologists should know ☆. Anais Brasileiros de Dermatologia. 2024. https://doi.org/10.1016/j.abd.2023.05.005. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Diabetes insipidus": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "In diabetes insipidus the kidney cannot concentrate urine, either because AVP is lacking or because the kidney does not respond to it; the type decides the treatment.",
+  "steps": [
+   {
+    "h": "Two ways to lose the water signal",
+    "bridge": "In diabetes insipidus the kidney cannot concentrate urine, so excess dilute urine is passed.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Antidiuretic hormone (AVP) normally binds its receptor in the kidney tubule and activates aquaporin channels, so urine is concentrated.",
+      "src": "Flynn 2025"
+     },
+     {
+      "t": "AVP deficiency, the most common type: too little AVP is made.",
+      "src": "NHS"
+     },
+     {
+      "t": "AVP resistance, a rarer form: there is enough AVP, but the kidneys do not respond.",
+      "src": "NHS"
+     },
+     {
+      "t": "The older names are central and nephrogenic diabetes insipidus.",
+      "src": "Arima 2023"
+     }
+    ]
+   },
+   {
+    "h": "What causes each type",
+    "bridge": "Damage near the pituitary causes AVP deficiency; kidney problems cause AVP resistance.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "AVP deficiency: most often a brain tumour, severe head injury, or brain or pituitary surgery.",
+      "src": "NHS"
+     },
+     {
+      "t": "Acquired AVP resistance: lithium is the most common cause.",
+      "src": "NHS"
+     },
+     {
+      "t": "Other causes of AVP resistance include hypercalcaemia, hypokalaemia, pyelonephritis and ureteral obstruction.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Thirst and dilute urine",
+    "bridge": "Polyuria, polydipsia and nocturia are the most common presenting symptoms.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Young children may cry a lot, be irritable, grow slowly, have a high temperature or lose weight.",
+      "src": "NHS"
+     },
+     {
+      "t": "The differential includes primary polydipsia and solute diuresis, such as uncontrolled diabetes mellitus.",
+      "src": "Flynn 2025"
+     },
+     {
+      "t": "A lot of sugar in the urine may point to type 1 or type 2 diabetes instead.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Prove it, then tell the types apart",
+    "bridge": "The gold standard test for diabetes insipidus is an indirect water deprivation test.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "With hypotonic polyuria, a high sodium points to diabetes insipidus and a low sodium to primary polydipsia.",
+      "src": "Flynn 2025"
+     },
+     {
+      "t": "Most patients have a normal sodium because they drink to thirst, so they need further tests.",
+      "src": "Flynn 2025"
+     },
+     {
+      "t": "With water deprivation, urine osmolality should rise in primary polydipsia but stays low in diabetes insipidus.",
+      "src": "Flynn 2025"
+     },
+     {
+      "t": "After desmopressin, urine osmolality rises clearly in complete AVP deficiency, with no or minimal rise in complete AVP resistance.",
+      "src": "Flynn 2025"
+     },
+     {
+      "t": "MRI may be needed when damage to the hypothalamus or pituitary is suspected.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Treat the type",
+    "bridge": "Adequate access to water is a mainstay of treatment for both types.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Desmopressin is the main treatment for AVP deficiency.",
+      "src": "Flynn 2025"
+     },
+     {
+      "t": "Mild AVP deficiency may need no medicine; drinking more water may ease symptoms.",
+      "src": "NHS"
+     },
+     {
+      "t": "Acquired AVP resistance should be treated by reversing the cause, if possible.",
+      "src": "Flynn 2025"
+     },
+     {
+      "t": "AVP resistance is usually not treatable with desmopressin.",
+      "src": "NHS"
+     },
+     {
+      "t": "In more severe AVP resistance, a thiazide diuretic plus a non-steroidal anti-inflammatory drug may be used.",
+      "src": "NHS"
+     },
+     {
+      "t": "Neither type of medicine may mix well with lithium, the most common cause of acquired AVP resistance.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Never leave out desmopressin",
+    "bridge": "Desmopressin has been withheld from several patients with central diabetes insipidus, with serious harm, including death.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Hypernatraemic dehydration needs admission and, without hypovolaemic shock, hypotonic intravenous fluids.",
+      "src": "Flynn 2025"
+     },
+     {
+      "t": "In chronic hypernatraemia, avoid rapid correction, which can lead to cerebral oedema.",
+      "src": "Flynn 2025"
+     },
+     {
+      "t": "Hyponatraemia is a common complication of starting desmopressin.",
+      "src": "Flynn 2025"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Lithium is the most common cause of acquired AVP resistance.",
+   "After water deprivation, desmopressin raises urine osmolality in AVP deficiency, with little or no rise in AVP resistance.",
+   "Withholding desmopressin from patients with AVP deficiency has caused serious harm, including death."
+  ],
+  "gaps": [
+   "Urine osmolality cut-offs in the water deprivation test",
+   "How fast to correct a high sodium",
+   "When to use copeptin testing",
+   "The changing pattern of urine output after pituitary surgery"
+  ],
+  "sources": [
+   "Flynn K, Hatfield J, Brown K et al. Central and nephrogenic diabetes insipidus: updates on diagnosis and management. Frontiers in Endocrinology. 2025. https://doi.org/10.3389/fendo.2024.1479764. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Arima H, Cheetham T, Christ-Crain M et al. Changing the Name of Diabetes Insipidus: A Position Statement of the Working Group for Renaming Diabetes Insipidus. The Journal of Clinical Endocrinology and Metabolism. 2023. https://doi.org/10.1210/clinem/dgac547. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
  "Diabetes type 1": {
@@ -12399,6 +16382,167 @@ const DRAFTS = {
    "Dhatariya KK, Vellanki P. Treatment of Diabetic Ketoacidosis (DKA)/Hyperglycemic Hyperosmolar State (HHS): Novel Advances in the Management of Hyperglycemic Crises (UK Versus USA). Current Diabetes Reports. 2017. https://doi.org/10.1007/s11892-017-0857-4. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Diabetic nephropathy": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Diabetic nephropathy is persistent albuminuria in someone with diabetes and no evidence of another kidney disease; blocking the renin-angiotensin system slows it.",
+  "steps": [
+   {
+    "h": "How diabetes harms the glomerulus",
+    "bridge": "Hyperfiltration is widely recognised as the first step in diabetic kidney disease.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "The afferent arteriole widens and the efferent arteriole narrows, which can lead to hyperfiltration.",
+      "src": "Wang 2024"
+     },
+     {
+      "t": "Angiotensin II made inside the kidney raises glomerular capillary pressure and permeability, causing proteinuria, and promotes matrix build-up and inflammation.",
+      "src": "Samsu 2021"
+     },
+     {
+      "t": "Main risk factors: hyperglycaemia, hypertension, obesity, smoking, race, male sex, dyslipidaemia, age and genetic factors.",
+      "src": "Samsu 2021"
+     }
+    ]
+   },
+   {
+    "h": "How it shows itself",
+    "bridge": "The conventional course starts with a small rise in urine albumin.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Microalbuminuria comes first, followed by macroalbuminuria and decreased kidney function.",
+      "src": "Samsu 2021"
+     },
+     {
+      "t": "The hallmark of established disease is persistent albuminuria with retinopathy and no evidence of another kidney disease.",
+      "src": "Samsu 2021"
+     },
+     {
+      "t": "It typically develops after years of type 1 diabetes, but may already be present when type 2 diabetes is diagnosed.",
+      "src": "Wang 2024"
+     },
+     {
+      "t": "Some people lose kidney function without proteinuria: non-proteinuric diabetic nephropathy.",
+      "src": "Samsu 2021"
+     }
+    ]
+   },
+   {
+    "h": "Screening",
+    "bridge": "Kidney function and urine albumin are measured to find it.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "In type 2 diabetes, screening starts at diagnosis and is then repeated regularly; people with type 1 diabetes are screened too.",
+      "src": "Samsu 2021"
+     },
+     {
+      "t": "A spot urine albumin-creatinine ratio measures albuminuria; serum creatinine is used to estimate kidney function.",
+      "src": "Samsu 2021"
+     },
+     {
+      "t": "An increase in albuminuria should be confirmed on repeat testing.",
+      "src": "Samsu 2021"
+     },
+     {
+      "t": "People with raised albumin should be evaluated for associated disease, especially retinopathy and macrovascular disease.",
+      "src": "Samsu 2021"
+     }
+    ]
+   },
+   {
+    "h": "When it may be something else",
+    "bridge": "Non-diabetic kidney disease should always be considered.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Kidney biopsy is indicated when an atypical presentation suggests another disorder that may benefit from specific treatment.",
+      "src": "Samsu 2021"
+     },
+     {
+      "t": "Criteria: short-duration type 1 diabetes, autoimmune disease, mild or absent retinopathy, red cell casts, significant persistent proteinuria, or a family history of non-diabetic kidney disease.",
+      "src": "Samsu 2021"
+     }
+    ]
+   },
+   {
+    "h": "Slowing it down",
+    "bridge": "Standard therapy focuses on glucose and blood pressure control.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "ACE inhibitors or angiotensin receptor blockers are the preferred blood pressure medicines, particularly with albuminuria.",
+      "src": "Wang 2024"
+     },
+     {
+      "t": "Combining the two is not recommended: less evidence of benefit, and more side effects such as hyperkalaemia.",
+      "src": "Samsu 2021"
+     },
+     {
+      "t": "SGLT2 inhibitors are commonly recommended for most patients whose eGFR is not too low, whatever their glucose control.",
+      "src": "Wang 2024"
+     },
+     {
+      "t": "Finerenone is recommended when albuminuria is still increased despite an ACE inhibitor or angiotensin receptor blocker and an SGLT2 inhibitor.",
+      "src": "Wang 2024"
+     },
+     {
+      "t": "Finerenone carries a risk of hyperkalaemia.",
+      "src": "Wang 2024"
+     },
+     {
+      "t": "Other measures include weight loss, lipid lowering and smoking cessation.",
+      "src": "Samsu 2021"
+     }
+    ]
+   },
+   {
+    "h": "Safety and outlook",
+    "bridge": "Treatment slows the disease but does not stop or reverse it.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Anyone on an SGLT2 inhibitor should know the signs of diabetic ketoacidosis; the medicine is stopped immediately if it is suspected.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "SGLT2 inhibitors should be interrupted for major surgery or acute serious illness, and may be restarted once the patient is stable.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Diabetic kidney disease significantly raises the risk of cardiovascular disease.",
+      "src": "Wang 2024"
+     },
+     {
+      "t": "It is the leading attributable cause of end-stage renal disease.",
+      "src": "Wang 2024"
+     },
+     {
+      "t": "It can progress faster with heavier albuminuria, hypertension and retinopathy.",
+      "src": "Samsu 2021"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "In type 2 diabetes, kidney disease may already be present at diagnosis.",
+   "An ACE inhibitor and an angiotensin receptor blocker should not be combined.",
+   "Little or no retinopathy, or red cell casts, should raise suspicion of another kidney disease."
+  ],
+  "gaps": [
+   "Blood pressure and glucose targets",
+   "The eGFR limits for each medicine",
+   "How it is managed in pregnancy",
+   "When to refer to a kidney specialist"
+  ],
+  "sources": [
+   "Wang N, Zhang C. Recent Advances in the Management of Diabetic Kidney Disease: Slowing Progression. International Journal of Molecular Sciences. 2024. https://doi.org/10.3390/ijms25063086. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Samsu N. Diabetic Nephropathy: Challenges in Pathogenesis, Diagnosis, and Treatment. BioMed Research International. 2021. https://doi.org/10.1155/2021/1497449. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Diabetic retinopathy": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -12460,7 +16604,15 @@ const DRAFTS = {
       "src": "GOV.UK"
      },
      {
+      "t": "Higher-risk pre-proliferative: features such as widespread venous beading, or many haemorrhages in every quadrant of the retina.",
+      "src": "GOV.UK"
+     },
+     {
       "t": "Active proliferative: any new vessels, or new vitreous haemorrhage, pre-retinal fibrosis or tractional detachment.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Referable maculopathy includes exudate or thickening close to the centre of the fovea.",
       "src": "GOV.UK"
      },
      {
@@ -12475,7 +16627,7 @@ const DRAFTS = {
     "section": "Investigations",
     "pts": [
      {
-      "t": "It is not the same as a regular eye test with an optician: people need both.",
+      "t": "It is not the same as a regular eye test with an optician: regular eye tests still matter, to check for other conditions.",
       "src": "NHS"
      },
      {
@@ -12498,6 +16650,14 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
+      "t": "Background disease does not need eye treatment, but is monitored at eye screening.",
+      "src": "NHS"
+     },
+     {
+      "t": "Pre-proliferative disease: lower risk goes to digital surveillance, higher risk is referred to hospital eye services.",
+      "src": "GOV.UK"
+     },
+     {
       "t": "Active proliferative disease should be referred to hospital eye services as urgent.",
       "src": "GOV.UK"
      },
@@ -12513,6 +16673,7 @@ const DRAFTS = {
    },
    {
     "h": "When sight is at stake",
+    "bridge": "Proliferative disease can cause sight loss.",
     "section": "Complications",
     "pts": [
      {
@@ -12522,6 +16683,10 @@ const DRAFTS = {
      {
       "t": "Anti-VEGF injections can cause raised pressure, retinal detachment, endophthalmitis and cataract.",
       "src": "Seo 2025"
+     },
+     {
+      "t": "The aim of treatment is to help stop vision getting worse.",
+      "src": "NHS"
      }
     ]
    }
@@ -12755,6 +16920,14 @@ const DRAFTS = {
       "src": "Clifford 2023"
      },
      {
+      "t": "Risk factors for build-up include impaired renal function, older age and other medicines.",
+      "src": "Clifford 2023"
+     },
+     {
+      "t": "Low potassium, for example from furosemide, can worsen digoxin's toxic effects.",
+      "src": "Bustea 2025"
+     },
+     {
       "t": "In chronic toxicity, gut symptoms are less pronounced and neurological features are typically more common.",
       "src": "Clifford 2023"
      }
@@ -12789,6 +16962,7 @@ const DRAFTS = {
   ],
   "remember": [
    "Digoxin blocks the sodium-potassium ATPase pump.",
+   "Impaired renal function lets digoxin build up; low potassium worsens its toxic effects.",
    "Digoxin-specific antibodies treat life-threatening arrhythmia from digoxin toxicity."
   ],
   "gaps": [
@@ -12800,7 +16974,8 @@ const DRAFTS = {
   "sources": [
    "Clifford LM, Meere W. Chronic Digoxin Toxicity: An Evaluation of Digoxin-Specific Antibodies and Other Management Options. Cureus. 2023. https://doi.org/10.7759/cureus.38692. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
-   "Șorodoc V, Indrei L, Dobroghii C et al. Amiodarone Therapy: Updated Practical Insights. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13206094. Licensed under CC BY 4.0. Reworded by Mess."
+   "Șorodoc V, Indrei L, Dobroghii C et al. Amiodarone Therapy: Updated Practical Insights. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13206094. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Bustea C, Radu A, Vesa CM et al. Drug-Induced Complete Atrioventricular Block in an Elderly Patient: A Case Report Highlighting Digoxin-Beta Blocker Interactions and a Paradoxical State. Life. 2025. https://doi.org/10.3390/life15020215. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Disseminated intravascular coagulation": {
@@ -12899,6 +17074,10 @@ const DRAFTS = {
      },
      {
       "t": "Platelet transfusion is advised for DIC with thrombocytopenia and major bleeding.",
+      "src": "Gong 2025"
+     },
+     {
+      "t": "Heparin is recommended when thrombosis is the main feature. It is used with caution, or stopped, if the patient is bleeding or at high risk of bleeding.",
       "src": "Gong 2025"
      }
     ]
@@ -13051,6 +17230,10 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
+      "t": "After a long gap in doses, people should speak to their doctor before taking more.",
+      "src": "NHS"
+     },
+     {
       "t": "People are monitored, and usually keep taking it for as long as it helps.",
       "src": "NHS"
      }
@@ -13140,7 +17323,7 @@ const DRAFTS = {
       "src": "Koul 2023"
      },
      {
-      "t": "A single palmar crease, a short curved fifth finger and a wide gap between the first toes are common.",
+      "t": "A single palmar crease, a short curved fifth finger and a wide gap between the first and second toes are common.",
       "src": "Koul 2023"
      },
      {
@@ -13788,6 +17971,156 @@ const DRAFTS = {
    "Almoalem M, AlAlharith I, Alomer H et al. Extensive eczema herpeticum in a previously well child. International Journal of Emergency Medicine. 2022. https://doi.org/10.1186/s12245-022-00425-5. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Ehlers-Danlos syndrome": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Ehlers-Danlos syndromes make connective tissue weak: the hypermobile type is the most common, and the vascular type can be life-threatening.",
+  "steps": [
+   {
+    "h": "Weak connective tissue",
+    "bridge": "Ehlers-Danlos syndromes are a group of rare genetic conditions of connective tissue.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Most single-gene types affect collagen, or enzymes that help to make collagen or proteoglycan.",
+      "src": "van Dijk 2024"
+     },
+     {
+      "t": "Most types share joint hypermobility, stretchy or fragile skin, and generalised tissue fragility.",
+      "src": "van Dijk 2024"
+     }
+    ]
+   },
+   {
+    "h": "Joints and skin",
+    "bridge": "The common symptoms come from loose joints and fragile skin.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "They often cause very flexible joints, stretchy skin that bruises or scars easily, pain, repeated injuries, tiredness and slow healing.",
+      "src": "NHS"
+     },
+     {
+      "t": "In the classical type, skin splits and heals as thin, wrinkly atrophic scars.",
+      "src": "van Dijk 2024"
+     },
+     {
+      "t": "Postural orthostatic tachycardia syndrome is increasingly linked with the hypermobile type in older children.",
+      "src": "Tofts 2023"
+     }
+    ]
+   },
+   {
+    "h": "Clues to the vascular type",
+    "bridge": "Loose joints may not be the main sign here.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Typical signs are easy bruising, often in unusual places, and thin, translucent skin with visible veins.",
+      "src": "van Dijk 2024"
+     },
+     {
+      "t": "Prominent eyes, a thin nose and lips, and ears without lobes are clues, but their absence should not stop further tests.",
+      "src": "Bowen 2023"
+     },
+     {
+      "t": "Major criteria include arterial dissection, sigmoid colon perforation without other bowel disease, and third-trimester uterine rupture.",
+      "src": "van Dijk 2024"
+     },
+     {
+      "t": "Most diagnoses still follow a vascular event or rupture of a hollow organ.",
+      "src": "Bowen 2023"
+     }
+    ]
+   },
+   {
+    "h": "Naming the type",
+    "bridge": "The type decides the risks and the follow-up.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Start with medical history, family history and examination; the Beighton score defines generalised hypermobility.",
+      "src": "van Dijk 2024"
+     },
+     {
+      "t": "The hypermobile type is a clinical diagnosis with strict criteria.",
+      "src": "van Dijk 2024"
+     },
+     {
+      "t": "A single-gene type still needs confirmation by genetic testing.",
+      "src": "van Dijk 2024"
+     },
+     {
+      "t": "Spontaneous bowel perforation should prompt genetic testing for the vascular type in all cases.",
+      "src": "Bowen 2023"
+     },
+     {
+      "t": "Clotting disorders and non-accidental injury are also in the differential diagnosis, because of easy bruising.",
+      "src": "van Dijk 2024"
+     }
+    ]
+   },
+   {
+    "h": "Living with loose joints",
+    "bridge": "There is no cure, so care supports daily life.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Support may include physiotherapy to strengthen joints, occupational therapy, and cognitive behavioural therapy if mental health is affected.",
+      "src": "NHS"
+     },
+     {
+      "t": "Avoiding heavy lifting and contact sports may help, because they are more likely to cause serious injury.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Safety in the vascular type",
+    "bridge": "Fragile vessels and bowel make procedures risky.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Regular cardiovascular imaging is recommended, with conservative management unless an invasive procedure is unavoidable.",
+      "src": "van Dijk 2024"
+     },
+     {
+      "t": "Colonoscopy should be considered carefully and avoided where possible.",
+      "src": "Bowen 2023"
+     },
+     {
+      "t": "Drug treatment includes celiprolol, or a beta blocker with an angiotensin II receptor blocker.",
+      "src": "van Dijk 2024"
+     },
+     {
+      "t": "Evidence that medication reduces vascular events is still limited.",
+      "src": "Bowen 2023"
+     },
+     {
+      "t": "Pregnancy carries a risk of death, so obstetric care should take place in a tertiary centre.",
+      "src": "van Dijk 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "The hypermobile type is a clinical diagnosis; the vascular type needs genetic confirmation.",
+   "Spontaneous bowel perforation should prompt genetic testing for the vascular type.",
+   "In the vascular type, invasive procedures are avoided unless unavoidable."
+  ],
+  "gaps": [
+   "Beighton score cut-offs by age",
+   "The rarest types of Ehlers-Danlos syndrome",
+   "Drug doses",
+   "How to manage chronic pain and fatigue in the hypermobile type"
+  ],
+  "sources": [
+   "van Dijk FS, Angwin C, Demirdas S et al. Clinical diagnosis of the monogenic Ehlers-Danlos syndromes. Medizinische Genetik. 2024. https://doi.org/10.1515/medgen-2024-2060. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Tofts LJ, Simmonds J, Schwartz SB et al. Pediatric joint hypermobility: a diagnostic framework and narrative review. Orphanet Journal of Rare Diseases. 2023. https://doi.org/10.1186/s13023-023-02717-2. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Bowen JM, Hernandez M, Johnson DS et al. Diagnosis and management of vascular Ehlers-Danlos syndrome: Experience of the UK national diagnostic service, Sheffield. European Journal of Human Genetics. 2023. https://doi.org/10.1038/s41431-023-01343-7. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Emotionally unstable personality disorder": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -13848,6 +18181,14 @@ const DRAFTS = {
     "bridge": "The key sign is that mood swings in unpredictable ways.",
     "section": "Presentation",
     "pts": [
+     {
+      "t": "Mood can swing from despair to feeling reasonably positive over a short space of time.",
+      "src": "NHS"
+     },
+     {
+      "t": "In bipolar disorder, high or low moods usually last longer.",
+      "src": "NHS"
+     },
      {
       "t": "PTSD requires a severe trauma; this condition can occur without one, and the symptoms differ.",
       "src": "Bandelow 2026"
@@ -13929,6 +18270,7 @@ const DRAFTS = {
    }
   ],
   "remember": [
+   "Mood often changes over a short time, unlike the longer spells of bipolar disorder.",
    "Treatment is usually psychological therapy; no medicine is licensed for it.",
    "Many people recover over time."
   ],
@@ -13940,6 +18282,7 @@ const DRAFTS = {
   "sources": [
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Choi-Kain LW, Finch EF, Masland SR et al. What Works in the Treatment of Borderline Personality Disorder. Current Behavioral Neuroscience Reports. 2017. https://doi.org/10.1007/s40473-017-0103-z. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Bandelow B. Treatment of posttraumatic stress disorder (PTSD). Dialogues in Clinical Neuroscience. 2026. https://doi.org/10.1080/19585969.2026.2680838. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
@@ -14087,6 +18430,162 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Empyema": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Empyema is pus in the pleural space: suspect it when pneumonia does not respond, sample the fluid, start antibiotics and drain pus at once.",
+  "steps": [
+   {
+    "h": "From effusion to pus",
+    "bridge": "Parapneumonic effusions usually arise as a consequence of pneumonia.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Pleural infection is a spectrum that includes complicated parapneumonic effusion and empyema.",
+      "src": "Pearce 2025"
+     },
+     {
+      "t": "Empyema means purulent material within the pleural cavity.",
+      "src": "Abdulelah 2024"
+     },
+     {
+      "t": "Progression has three phases: exudative, fibrinopurulent and organising.",
+      "src": "Abdulelah 2024"
+     },
+     {
+      "t": "In the fibrinopurulent phase, neutrophils increase in the fluid and fibrin is laid down.",
+      "src": "Abdulelah 2024"
+     },
+     {
+      "t": "Pleural infection can occur without radiological features of pneumonia.",
+      "src": "Pearce 2025"
+     }
+    ]
+   },
+   {
+    "h": "Pneumonia that does not settle",
+    "bridge": "The symptoms of pleural infection closely resemble those of pneumonia.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Young people with few comorbidities often have an acute febrile illness with pleuritic chest pain, breathlessness and cough.",
+      "src": "Pearce 2025"
+     },
+     {
+      "t": "People who are frail, immunocompromised or have other illnesses frequently have an insidious onset, with anorexia, malaise and weight loss.",
+      "src": "Pearce 2025"
+     },
+     {
+      "t": "Failure of presumed simple pneumonia to respond to appropriate antibiotics should prompt a search for pleural effusion.",
+      "src": "Pearce 2025"
+     }
+    ]
+   },
+   {
+    "h": "Sample the fluid",
+    "bridge": "Diagnostic thoracocentesis confirms pleural infection.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Chest X-ray is first line, but may miss a significant parapneumonic effusion, particularly with basal pneumonia.",
+      "src": "Pearce 2025"
+     },
+     {
+      "t": "Thoracic ultrasound is more sensitive and specific for pleural effusion.",
+      "src": "Pearce 2025"
+     },
+     {
+      "t": "Aspirating pus confirms empyema. Positive cultures or organisms on Gram stain give a microscopic diagnosis.",
+      "src": "Pearce 2025"
+     },
+     {
+      "t": "Pleural fluid pH is the biochemical test with the highest diagnostic accuracy in parapneumonic effusions.",
+      "src": "Pearce 2025"
+     },
+     {
+      "t": "Read a low pH in context: rheumatoid and malignant effusions can also cause it.",
+      "src": "Pearce 2025"
+     },
+     {
+      "t": "Send fluid in blood culture bottles as well as universal containers.",
+      "src": "Pearce 2025"
+     }
+    ]
+   },
+   {
+    "h": "Antibiotics and a drain",
+    "bridge": "Pleural infection needs early antibiotics and drainage.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Start broad-spectrum antibiotics, almost always with anaerobic cover, before culture results are available.",
+      "src": "Pearce 2025"
+     },
+     {
+      "t": "In hospital-acquired infection, consider cover for Gram-negative organisms and MRSA.",
+      "src": "Pearce 2025"
+     },
+     {
+      "t": "If the aspirate is purulent, proceed immediately to chest drain insertion.",
+      "src": "Pearce 2025"
+     },
+     {
+      "t": "Uncomplicated parapneumonic effusions may resolve with antibiotics alone.",
+      "src": "Abdulelah 2024"
+     }
+    ]
+   },
+   {
+    "h": "When the drain is not enough",
+    "bridge": "Pleural sepsis can continue despite a chest drain and antibiotics.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Contrast-enhanced CT is recommended, and sooner in complex or concerning cases.",
+      "src": "Pearce 2025"
+     },
+     {
+      "t": "Intrapleural tPA with DNase is recommended when drainage has ceased and a concerning collection persists.",
+      "src": "Pearce 2025"
+     },
+     {
+      "t": "This slightly increases the risk of bleeding, particularly with therapeutic anticoagulation.",
+      "src": "Pearce 2025"
+     },
+     {
+      "t": "Surgery should be explored if sepsis persists despite drainage and antibiotics.",
+      "src": "Abdulelah 2024"
+     }
+    ]
+   },
+   {
+    "h": "If it is left",
+    "bridge": "Untreated effusions progressing to empyema can scar.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Fibrin becomes a thick, non-elastic pleural peel, which traps the lung and restricts breathing.",
+      "src": "Abdulelah 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Pneumonia that does not respond to antibiotics should prompt investigation for a pleural effusion.",
+   "Pus on aspiration confirms empyema and needs a chest drain immediately.",
+   "Antibiotics should start before culture results are available."
+  ],
+  "gaps": [
+   "Pleural fluid cut-offs that call for drainage",
+   "Antibiotic choice and course length",
+   "Which size of drain to use",
+   "When early surgery is better than enzyme therapy"
+  ],
+  "sources": [
+   "Pearce C, Crapnell A, Bedawi EO et al. Pleural Infection: Diagnosis, Management, and Future Directions. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14051685. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Abdulelah M, Abu Hishmeh M. Infective Pleural Effusions—A Comprehensive Narrative Review Article. Clinics and Practice. 2024. https://doi.org/10.3390/clinpract14030068. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Encephalitis": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -14183,6 +18682,10 @@ const DRAFTS = {
       "src": "Granerod 2026"
      },
      {
+      "t": "An early lumbar puncture that gives no diagnosis should be repeated if suspicion continues.",
+      "src": "Granerod 2026"
+     },
+     {
       "t": "An EEG should be done when it is unclear whether the cause is psychiatric or organic.",
       "src": "Granerod 2026"
      }
@@ -14194,7 +18697,7 @@ const DRAFTS = {
     "section": "Complications",
     "pts": [
      {
-      "t": "Without seizures, antiseizure medicine should not be started as prevention.",
+      "t": "Without seizures, the balance of benefit and potential harm is against starting antiseizure medicine as prevention.",
       "src": "Granerod 2026"
      },
      {
@@ -14637,7 +19140,11 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
-      "t": "If torsion is possible, the patient needs immediate referral to urology, without waiting for imaging results.",
+      "t": "An absent cremasteric reflex suggests torsion, but a normal reflex does not rule it out.",
+      "src": "Kapp 2021"
+     },
+     {
+      "t": "If torsion is suspected, the patient needs immediate referral to urology while imaging results are awaited.",
       "src": "Bao 2025"
      },
      {
@@ -14679,7 +19186,19 @@ const DRAFTS = {
       "src": "Bao 2025"
      },
      {
+      "t": "Enteric organisms: ofloxacin or levofloxacin may be used, depending on local protocol.",
+      "src": "Lam Shin Cheung 2026"
+     },
+     {
+      "t": "These are fluoroquinolones, which are no longer used routinely because of the risk of serious side effects.",
+      "src": "NHS"
+     },
+     {
       "t": "Pain relief, scrotal elevation, less activity and cold compresses may help.",
+      "src": "Bao 2025"
+     },
+     {
+      "t": "When the cause is sexually transmitted, partners must be examined and treated at the same time.",
       "src": "Bao 2025"
      },
      {
@@ -14719,7 +19238,9 @@ const DRAFTS = {
    "Bao B, Wen H, Wang F et al. Inflammation of the male reproductive system: clinical aspects and mechanisms. Frontiers in Endocrinology. 2025. https://doi.org/10.3389/fendo.2025.1547020. Licensed under CC BY 4.0. Reworded by Mess.",
    "Lam Shin Cheung J, Bhaduri M. A sound approach to stay on the ball—a review of scrotal pathologies on ultrasound imaging. The British Journal of Radiology. 2026. https://doi.org/10.1093/bjr/tqag063. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Kapp A, Troxler D, Prüfer F et al. Testicular Torsion in the Absence of Severe Pain: Considerations for the Pediatric Surgeon. Children. 2021. https://doi.org/10.3390/children8060429. Licensed under CC BY 4.0. Reworded by Mess.",
    "Watari M, Yoshimura S, Nagao H et al. Diagnostic Challenges in Acute Infantile Epididymitis: A Case Report. Cureus. 2025. https://doi.org/10.7759/cureus.82196. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Bokhari A, Aldarwish H, Albladi F et al. An Overview of Emphysematous Epididymo-Orchitis: A Systematic Review of Case Reports. Cureus. 2023. https://doi.org/10.7759/cureus.38326. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
@@ -14788,7 +19309,7 @@ const DRAFTS = {
       "src": "Taniguchi 2025"
      },
      {
-      "t": "Since Hib vaccination began, epiglottitis has become more common in adults.",
+      "t": "Since Hib vaccination began, the incidence of epiglottitis has been increasing in adults.",
       "src": "Tan 2022"
      }
     ]
@@ -14798,6 +19319,10 @@ const DRAFTS = {
     "bridge": "Epiglottitis is diagnosed primarily through clinical assessment.",
     "section": "Investigations",
     "pts": [
+     {
+      "t": "The gold standard is a direct view by fibreoptic laryngoscopy, but securing the airway comes first, with airway experts at the bedside.",
+      "src": "Tan 2022"
+     },
      {
       "t": "Imaging is not considered necessary for the diagnosis.",
       "src": "Apuy 2022"
@@ -14830,7 +19355,15 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
+      "t": "ENT and anaesthetic experts should be called promptly to the bedside; severe respiratory distress is an airway emergency.",
+      "src": "Tan 2022"
+     },
+     {
       "t": "Intubation should be done by the most experienced team member, ideally in the operating theatre.",
+      "src": "Apuy 2022"
+     },
+     {
+      "t": "Antibiotics are essential, including a third-generation cephalosporin.",
       "src": "Apuy 2022"
      }
     ]
@@ -14841,7 +19374,7 @@ const DRAFTS = {
     "section": "Complications",
     "pts": [
      {
-      "t": "Epiglottitis can lead to airway obstruction, respiratory failure and death.",
+      "t": "Epiglottitis can lead to airway obstruction, ventilatory failure and death.",
       "src": "Apuy 2022"
      },
      {
@@ -14930,6 +19463,10 @@ const DRAFTS = {
      {
       "t": "The person sits leaning forward, pinches the nose just above the nostrils and breathes through the mouth.",
       "src": "NHS"
+     },
+     {
+      "t": "Emergency care is needed for bleeding that outlasts the advised pinching time or is very heavy, a blow to the head, vomiting swallowed blood, weakness, dizziness or difficulty breathing.",
+      "src": "NHS"
      }
     ]
    },
@@ -14939,7 +19476,11 @@ const DRAFTS = {
     "section": "Investigations",
     "pts": [
      {
-      "t": "Bleeding from both nostrils, blood in the oropharynx, or coughed or vomited blood may point to a posterior source.",
+      "t": "In haemorrhagic shock, the patient is stabilised while temporary posterior packing slows or stops the bleeding at once; urgent blood transfusion may be needed.",
+      "src": "Koskinas 2023"
+     },
+     {
+      "t": "Bleeding from both nostrils, significant blood in the oropharynx, or coughed or vomited blood may point to a posterior source.",
       "src": "Koskinas 2023"
      },
      {
@@ -15015,6 +19556,308 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Koskinas I, Terzis T, Georgalas C et al. Posterior epistaxis management: review of the literature and proposed guidelines of the hellenic rhinological-facial plastic surgery society. European Archives of Oto-Rhino-Laryngology. 2023. https://doi.org/10.1007/s00405-023-08310-4. Licensed under CC BY 4.0. Reworded by Mess.",
    "Mukanova Z, Zhangelova S, Kapsultanova D et al. Epistaxis During Antiplatelet and Anticoagulant Therapy in Patients with Cardiovascular Disease: Clinical Dilemmas, Guideline Comparison, and a Personalized Management Algorithm. Diseases. 2026. https://doi.org/10.3390/diseases14110414. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Erythema nodosum": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Erythema nodosum is an acute, usually self-limited inflammation of the fat under the skin, and treatment should be aimed at the underlying cause, if known.",
+  "steps": [
+   {
+    "h": "What goes wrong in the skin",
+    "bridge": "Erythema nodosum is an acute, usually self-limited condition with painful nodules under the skin.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It is the prototype of septal panniculitis without primary vasculitis: the septa of the fat under the skin are thickened and full of inflammatory cells.",
+      "src": "Trapani 2022"
+     },
+     {
+      "t": "The mechanism is not fully understood; several authors consider it a delayed-type hypersensitivity reaction, which may involve immune complexes in the septal venules.",
+      "src": "Trapani 2022"
+     },
+     {
+      "t": "More common in women than men among adults, and rare in children.",
+      "src": "Trapani 2022"
+     }
+    ]
+   },
+   {
+    "h": "What sets it off",
+    "bridge": "The cause is often unknown, but it can be the first clue to another disease.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Common causes: inflammatory bowel conditions, bacterial infections (throat, chest, tuberculosis), sarcoidosis, and some medicines, including the contraceptive pill and some antibiotics.",
+      "src": "NHS"
+     },
+     {
+      "t": "Secondary erythema nodosum is also related to malignancy, vaccinations and pregnancy.",
+      "src": "Trapani 2022"
+     },
+     {
+      "t": "In children it may appear weeks after a streptococcal sore throat, so the throat may no longer be sore.",
+      "src": "Trapani 2022"
+     },
+     {
+      "t": "In western countries, despite its low frequency, it may be the first presentation of tuberculosis.",
+      "src": "Trapani 2022"
+     },
+     {
+      "t": "Löfgren's syndrome is acute, self-limiting sarcoidosis with erythema nodosum, hilar lymph node enlargement and polyarthritis.",
+      "src": "Trapani 2022"
+     },
+     {
+      "t": "With abdominal pain and diarrhoea, it may reflect an acute flare of inflammatory bowel disease.",
+      "src": "Trapani 2022"
+     }
+    ]
+   },
+   {
+    "h": "How it looks and feels",
+    "bridge": "The nodules are typically painful and most often on the legs.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Nodules are usually round or oval, warm, red or violet, symmetrical and commonly on the extensor surface of the legs; forearms, thighs and trunk may be affected.",
+      "src": "Trapani 2022"
+     },
+     {
+      "t": "They go from raised, tender nodules to a bruised appearance, then resolve completely.",
+      "src": "Trapani 2022"
+     },
+     {
+      "t": "Before or with the patches there may be a high temperature, feeling unwell, and swollen, aching joints, particularly knees, ankles and wrists.",
+      "src": "NHS"
+     },
+     {
+      "t": "In children, the differential should include cellulitis, Henoch-Schönlein purpura and cutaneous polyarteritis nodosa; infections under the skin can also resemble it.",
+      "src": "Trapani 2022"
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, then the cause",
+    "bridge": "The diagnosis is made on clinical grounds alone; tests look for the cause.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Biopsy is rarely required, but should be done for atypical lesions (such as ulcerated) or immunosuppression, and is essential in uncertain cases, including recurrent or persistent disease.",
+      "src": "Trapani 2022"
+     },
+     {
+      "t": "Children should have testing for streptococcal infection, such as a throat culture or anti-streptolysin O titre.",
+      "src": "Trapani 2022"
+     },
+     {
+      "t": "A chest X-ray in a child can reveal tuberculosis, other lung infections and lymphoma.",
+      "src": "Trapani 2022"
+     },
+     {
+      "t": "Bilateral hilar lymph node enlargement suggests sarcoidosis; one-sided enlargement is more common in tuberculosis, brucellosis and coccidioidomycosis.",
+      "src": "Trapani 2022"
+     },
+     {
+      "t": "A raised erythrocyte sedimentation rate is common in both idiopathic and secondary disease.",
+      "src": "Trapani 2022"
+     }
+    ]
+   },
+   {
+    "h": "Treatment and outlook",
+    "bridge": "Treatment should be aimed at the underlying cause, if known.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "A careful review of all medicines is essential, with removal of the causative agent if present.",
+      "src": "Trapani 2022"
+     },
+     {
+      "t": "Rest, elevation and compression may help relieve symptoms.",
+      "src": "Trapani 2022"
+     },
+     {
+      "t": "Anti-inflammatories such as ibuprofen help, but need caution in inflammatory bowel disease because they may trigger or worsen a flare.",
+      "src": "Trapani 2022"
+     },
+     {
+      "t": "Corticosteroids may be considered for severe cases, with caution, after infection has been excluded.",
+      "src": "Trapani 2022"
+     },
+     {
+      "t": "The skin usually heals on its own without a scar, but joint pain and swelling can last for several weeks.",
+      "src": "NHS"
+     },
+     {
+      "t": "If the trigger persists it may last several months, so look for and treat an underlying disease.",
+      "src": "Trapani 2022"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Erythema nodosum is diagnosed on clinical grounds; tests look for the cause.",
+   "Bilateral hilar lymph node enlargement suggests sarcoidosis.",
+   "Infection should be excluded before corticosteroids are used."
+  ],
+  "gaps": [
+   "When to refer to a specialist",
+   "How it is treated in pregnancy",
+   "Which tests come first in adults",
+   "How often no cause is ever found in UK patients"
+  ],
+  "sources": [
+   "Trapani S, Rubino C, Lodi L et al. Erythema Nodosum in Children: A Narrative Review and a Practical Approach. Children. 2022. https://doi.org/10.3390/children9040511. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Essential tremor": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Essential tremor is an action tremor of both arms without other neurological signs; treat it when it affects daily life, starting with propranolol or primidone.",
+  "steps": [
+   {
+    "h": "A tremor network",
+    "bridge": "Essential tremor is the most common movement disorder.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Its mechanism is not fully understood, but involves a network linking the cerebellum, thalamus and cerebral cortex.",
+      "src": "Kosmowska 2021"
+     },
+     {
+      "t": "A family history of tremor is common, which supports a significant role for genetic factors.",
+      "src": "Kosmowska 2021"
+     },
+     {
+      "t": "Prevalence rises markedly with age.",
+      "src": "Kosmowska 2021"
+     }
+    ]
+   },
+   {
+    "h": "Shaking when the hands are in use",
+    "bridge": "Essential tremor is an action tremor of both arms without other neurological signs.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It is typically postural and kinetic: present when holding a position and when moving.",
+      "src": "Mittal 2020"
+     },
+     {
+      "t": "It mainly affects the hands, and can also affect the head, tongue and legs, and less often the voice.",
+      "src": "Kosmowska 2021"
+     },
+     {
+      "t": "It usually progresses and eventually impairs eating, writing, personal hygiene and driving.",
+      "src": "Patel 2024"
+     }
+    ]
+   },
+   {
+    "h": "Not every tremor is essential",
+    "bridge": "Look for features that point to another cause of tremor.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Parkinson's disease: classically a pill-rolling rest tremor that starts in one arm.",
+      "src": "Mittal 2020"
+     },
+     {
+      "t": "Slowness of movement and muscle stiffness are other main symptoms of Parkinson's disease.",
+      "src": "NHS"
+     },
+     {
+      "t": "Anxiety, stress, some medicines and too much caffeine can enhance normal physiological tremor.",
+      "src": "Kosmowska 2021"
+     },
+     {
+      "t": "Ataxia, dystonia or resting tremor mean it is not isolated essential tremor.",
+      "src": "Kosmowska 2021"
+     }
+    ]
+   },
+   {
+    "h": "Ask and examine",
+    "bridge": "To find the cause of a tremor, a GP may examine the patient and take a history.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Ask about other symptoms, medicines, and personal and family history.",
+      "src": "NHS"
+     },
+     {
+      "t": "Refer to a specialist when it could be a symptom of Parkinson's disease or multiple sclerosis.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Treat when it affects daily life",
+    "bridge": "A mild tremor that is not caused by another condition does not usually need treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "First-line drugs are propranolol and primidone.",
+      "src": "Kosmowska 2021"
+     },
+     {
+      "t": "Before propranolol, ask about asthma or lung disease, a slow heart rate and worsening heart failure.",
+      "src": "NHS"
+     },
+     {
+      "t": "Primidone is indicated when propranolol is not tolerated or the tremor is resistant to it.",
+      "src": "Patel 2024"
+     },
+     {
+      "t": "Primidone often causes sedation, fatigue, nausea and imbalance.",
+      "src": "Patel 2024"
+     }
+    ]
+   },
+   {
+    "h": "When first drugs fail",
+    "bridge": "Current drugs often do not relieve essential tremor enough.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "If propranolol and primidone each fail alone, they can be combined.",
+      "src": "Patel 2024"
+     },
+     {
+      "t": "Topiramate is second line; do not use it in women who could become pregnant unless Pregnancy Prevention Programme conditions are met.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "For head or voice tremor, injections that block the nerves and relax the muscles may be offered.",
+      "src": "NHS"
+     },
+     {
+      "t": "In advanced, drug-resistant tremor, deep brain stimulation is most effective, but it can cause many undesirable effects.",
+      "src": "Kosmowska 2021"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Essential tremor shakes both hands during action, not mainly at rest.",
+   "Slowness and stiffness point to Parkinson's disease.",
+   "Ask about asthma before starting propranolol."
+  ],
+  "gaps": [
+   "Thyroid tests for a new tremor",
+   "Medicines that can cause tremor",
+   "Driving rules",
+   "Access to focused ultrasound"
+  ],
+  "sources": [
+   "Kosmowska B, Wardas J, Gao Z. The Pathophysiology and Treatment of Essential Tremor: The Role of Adenosine and Dopamine Receptors in Animal Models. Biomolecules. 2021. https://doi.org/10.3390/biom11121813. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Mittal SO, Jog M, Lee J et al. Novel Botulinum Toxin Injection Protocols for Parkinson Tremor and Essential Tremor – the Yale Technique and Sensor-Based Kinematics Procedure for Safe and Effective Treatment. Tremor and Other Hyperkinetic Movements. 2020. https://doi.org/10.5334/tohm.582. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Patel MD, Patel M, Jani R et al. Essential Tremors: A Literature Review of Current Therapeutics. Cureus. 2024. https://doi.org/10.7759/cureus.59451. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
  "Falls": {
@@ -15105,7 +19948,7 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
-      "t": "Subdural haematoma symptoms may start straight away or gradually over weeks: headache, confusion, personality change, drowsiness.",
+      "t": "Subdural haematoma symptoms may start straight away or gradually over weeks: a bad headache painkillers do not relieve, confusion, memory problems, personality changes, drowsiness.",
       "src": "NHS"
      },
      {
@@ -15139,11 +19982,11 @@ const DRAFTS = {
     "section": "Investigations",
     "pts": [
      {
-      "t": "Evaluation should cover postural hypotension, vision, cognition, neurological deficits, gait, transfers, walking aids and medicines.",
+      "t": "Evaluation should cover postural hypotension, vision, cognition, neurological deficits, gait, transfers, assistive devices and medicines.",
       "src": "Yadav 2025"
      },
      {
-      "t": "Community tests include Timed Up and Go, Chair Stand and multi-stage balance tests.",
+      "t": "Community tests include Timed Up and Go, backward walking, Chair Stand and multi-stage balance tests.",
       "src": "Yadav 2025"
      },
      {
@@ -15208,6 +20051,157 @@ const DRAFTS = {
    "Zhong Y, Meng Q, Su C. Mechanism-Driven Strategies for Reducing Fall Risk in the Elderly: A Multidisciplinary Review of Exercise Interventions. Healthcare. 2024. https://doi.org/10.3390/healthcare12232394. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Faltering growth": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Faltering growth is a sign that nutrition is not enough for growth; most well children need feeding support and few tests.",
+  "steps": [
+   {
+    "h": "A sign, not a diagnosis",
+    "bridge": "Faltering growth used to be called failure to thrive.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It is an abnormal pattern of growth caused by inadequate nutrition.",
+      "src": "Lezo 2020"
+     },
+     {
+      "t": "It is better seen as a physical sign than as a diagnosis.",
+      "src": "Lezo 2020"
+     }
+    ]
+   },
+   {
+    "h": "Why growth falters",
+    "bridge": "The cause is often a mix of illness and non-illness factors.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Without disease, the usual cause is undernutrition from a feeding problem, particularly breastfeeding difficulties, or a short-lived illness.",
+      "src": "Cooke 2023"
+     },
+     {
+      "t": "Psychosocial, socioeconomic and environmental factors, including neglect and deprivation, can affect feeding.",
+      "src": "Cooke 2023"
+     },
+     {
+      "t": "Disease may reduce intake: sucking and swallowing disorders, or poor appetite from heart or lung disease.",
+      "src": "Cooke 2023"
+     },
+     {
+      "t": "Disease may cause losses: vomiting, or malabsorption such as untreated coeliac disease or cystic fibrosis.",
+      "src": "Cooke 2023"
+     },
+     {
+      "t": "Infection and inflammation increase requirements.",
+      "src": "Cooke 2023"
+     }
+    ]
+   },
+   {
+    "h": "Weight falls first",
+    "bridge": "Poor nutrition affects some measurements before others.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Weight is affected first, then length and head circumference. Cognitive skills and immune function can also suffer.",
+      "src": "Lezo 2020"
+     },
+     {
+      "t": "Faltering growth may be the first symptom of many diseases, even in a child who seems healthy.",
+      "src": "Cooke 2023"
+     },
+     {
+      "t": "If there is no sign of disease, think of normal variation: catch-down growth, familial short stature or constitutional delay.",
+      "src": "Lezo 2020"
+     }
+    ]
+   },
+   {
+    "h": "Look, then test",
+    "bridge": "A detailed history and examination come before tests.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Weight for sex and corrected age is the most used measure, but length and weight for length are also crucial.",
+      "src": "Lezo 2020"
+     },
+     {
+      "t": "The history should cover family, medical conditions, diet and socioeconomic issues.",
+      "src": "Lezo 2020"
+     },
+     {
+      "t": "Examine for signs of organic disease, neglect and micronutrient deficiency.",
+      "src": "Lezo 2020"
+     },
+     {
+      "t": "A well, asymptomatic child needs few tests beyond screening for urinary tract infection and coeliac disease.",
+      "src": "Cooke 2023"
+     },
+     {
+      "t": "Further tests are generally for children with extra symptoms, such as vomiting, cough or persistent diarrhoea, or other medical concerns.",
+      "src": "Cooke 2023"
+     }
+    ]
+   },
+   {
+    "h": "Feed the child",
+    "bridge": "Management should be tailored to the underlying problem.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Breastfed: check technique and supply first. Consider fortification or supplementary formula only where appropriate.",
+      "src": "Cooke 2023"
+     },
+     {
+      "t": "Formula-fed: make sure the feed is prepared properly.",
+      "src": "Lezo 2020"
+     },
+     {
+      "t": "If family factors are the cause, regular, time-limited meals without grazing and with few distractions usually help.",
+      "src": "Lezo 2020"
+     }
+    ]
+   },
+   {
+    "h": "Do not miss",
+    "bridge": "Some children with faltering growth need more than feeding advice.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "A child with alarm signs should be admitted to hospital.",
+      "src": "Lezo 2020"
+     },
+     {
+      "t": "Always consider neglect, especially if the child worsens despite multidisciplinary care or the plan is not followed.",
+      "src": "Lezo 2020"
+     },
+     {
+      "t": "Refeeding syndrome may occur when a malnourished child is fed again, by any route, especially if malnutrition is severe.",
+      "src": "Cooke 2023"
+     },
+     {
+      "t": "Longer-term effects include short stature and poorer schooling and cognitive outcomes.",
+      "src": "Cooke 2023"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Faltering growth is a sign of inadequate nutrition, not a diagnosis.",
+   "Weight is affected first, then length and head circumference.",
+   "A well, asymptomatic child needs few investigations."
+  ],
+  "gaps": [
+   "The number of centile lines crossed that should start an assessment",
+   "How often to reweigh a child whose growth is faltering",
+   "Which high-energy feeds are used and when tube feeding starts"
+  ],
+  "sources": [
+   "Lezo A, Baldini L, Asteggiano M. Failure to Thrive in the Outpatient Clinic: A New Insight. Nutrients. 2020. https://doi.org/10.3390/nu12082202. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Cooke R, Goulet O, Huysentruyt K et al. Catch-Up Growth in Infants and Young Children With Faltering Growth: Expert Opinion to Guide General Clinicians. Journal of Pediatric Gastroenterology and Nutrition. 2023. https://doi.org/10.1097/MPG.0000000000003784. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Fatty liver disease": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -15263,6 +20257,10 @@ const DRAFTS = {
      {
       "t": "Ultrasound is typically the first scan, but it is less sensitive for mild fat.",
       "src": "Hashim 2025"
+     },
+     {
+      "t": "Many people with fatty liver have normal liver function tests, which are only a crude guide.",
+      "src": "Mawson 2019"
      },
      {
       "t": "The fibrosis score uses age, AST, ALT and platelets to separate low from high fibrosis risk.",
@@ -15332,6 +20330,10 @@ const DRAFTS = {
      {
       "t": "Cirrhosis can lead to decompensation, variceal bleeding and liver cancer, but the cancer can also arise without cirrhosis.",
       "src": "Hashim 2025"
+     },
+     {
+      "t": "People with fatty liver disease need regular check-ups, with repeat tests, to monitor it.",
+      "src": "NHS"
      }
     ]
    }
@@ -15350,7 +20352,8 @@ const DRAFTS = {
   "sources": [
    "Hashim MMA, Khan MAM, Ashraf MU et al. Pathological Evolution and Internal Medicine Management of Nonalcoholic Fatty Liver Disease (NAFLD) in the Era of Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD). Cureus. 2025. https://doi.org/10.7759/cureus.86963. Licensed under CC BY 4.0. Reworded by Mess.",
    "Lionis C, Papadakis S, Anastasaki M et al. Practice Recommendations for the Management of MASLD in Primary Care: Consensus Results. Diseases. 2024. https://doi.org/10.3390/diseases12080180. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Contains public sector information licensed under the Open Government Licence v3.0."
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Mawson AR, Croft AM. Rubella Virus Infection, the Congenital Rubella Syndrome, and the Link to Autism. International Journal of Environmental Research and Public Health. 2019. https://doi.org/10.3390/ijerph16193543. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Ferrous sulfate": {
@@ -15599,6 +20602,309 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Fibroadenoma": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A fibroadenoma is a benign, mobile lump of young women; triple assessment tells it from cancer, and many need no active treatment.",
+  "steps": [
+   {
+    "h": "Two tissues, one lump",
+    "bridge": "Fibroadenoma is a common benign breast lesion, mainly of young women.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It is made of both glandular and connective tissue.",
+      "src": "Pandit 2023"
+     },
+     {
+      "t": "Fibroadenomas often develop or grow when hormones fluctuate: in puberty, pregnancy and the menstrual cycle.",
+      "src": "Pandit 2023"
+     },
+     {
+      "t": "They become less common with age.",
+      "src": "Pandit 2023"
+     },
+     {
+      "t": "They are rare after the menopause and exceedingly uncommon in men.",
+      "src": "Pandit 2023"
+     }
+    ]
+   },
+   {
+    "h": "Smooth and mobile",
+    "bridge": "A fibroadenoma has a typical feel.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The lump is usually painless, well defined, smooth and rubbery.",
+      "src": "Pandit 2023"
+     },
+     {
+      "t": "It moves under the skin on palpation, which sets it apart from other lumps.",
+      "src": "Pandit 2023"
+     },
+     {
+      "t": "Fibroadenomas typically do not cause nipple discharge.",
+      "src": "Pandit 2023"
+     },
+     {
+      "t": "Giant fibroadenomas can compress normal breast tissue, causing more discomfort and pain.",
+      "src": "Eleftheriades 2023"
+     }
+    ]
+   },
+   {
+    "h": "Three-part assessment",
+    "bridge": "Even a breast lump that feels benign needs assessment.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Any breast lump should be assessed by a GP. Most are harmless, but some are serious.",
+      "src": "NHS"
+     },
+     {
+      "t": "Triple assessment is the standard: clinical, radiological and histopathological.",
+      "src": "Rayzah 2020"
+     },
+     {
+      "t": "Ultrasound is the reference standard imaging for a juvenile fibroadenoma, which appears hypoechoic.",
+      "src": "Eleftheriades 2023"
+     },
+     {
+      "t": "Mammography is not routine in adolescents, whose dense breast tissue limits its value.",
+      "src": "Eleftheriades 2023"
+     }
+    ]
+   },
+   {
+    "h": "What else could it be?",
+    "bridge": "Other breast lumps can feel like a fibroadenoma.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Breast cancer can present like a fibroadenoma. Imaging and biopsy tell them apart.",
+      "src": "Pandit 2023"
+     },
+     {
+      "t": "Cysts are filled with fluid, often change in size, may be painful and are detected on ultrasound.",
+      "src": "Pandit 2023"
+     },
+     {
+      "t": "Phyllodes tumours can mimic a fibroadenoma, and sometimes grow rapidly.",
+      "src": "Rayzah 2020"
+     },
+     {
+      "t": "Fine-needle aspiration is unreliable for telling the two apart; core needle biopsy is better.",
+      "src": "Rayzah 2020"
+     }
+    ]
+   },
+   {
+    "h": "Leave it or remove it",
+    "bridge": "Treatment depends on the size, symptoms and features of the fibroadenoma.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Many need no active treatment, because they tend to shrink and resolve over time.",
+      "src": "Pandit 2023"
+     },
+     {
+      "t": "If left, monitor for changes in size or character.",
+      "src": "Pandit 2023"
+     },
+     {
+      "t": "Giant fibroadenomas need surgery, especially if they grow rapidly, cause symptoms or compress breast tissue.",
+      "src": "Pandit 2023"
+     },
+     {
+      "t": "Excise a juvenile fibroadenoma if imaging looks suspicious or it grows rapidly.",
+      "src": "Eleftheriades 2023"
+     },
+     {
+      "t": "Vacuum-assisted excision under ultrasound suits smaller lumps.",
+      "src": "Pandit 2023"
+     },
+     {
+      "t": "Excision can cause scarring, dimpling, duct damage and changes that make later mammograms less accurate.",
+      "src": "Eleftheriades 2023"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "A fibroadenoma is usually painless, smooth, rubbery and mobile.",
+   "A breast lump that feels benign still needs assessment, because cancer can present in the same way.",
+   "A rapidly growing lump could be a phyllodes tumour, and fine-needle aspiration is unreliable for finding out."
+  ],
+  "gaps": [
+   "The ages at which a breast lump needs an urgent suspected cancer referral",
+   "Whether some fibroadenomas raise the later risk of breast cancer",
+   "How often, and for how long, an untreated fibroadenoma is followed up"
+  ],
+  "sources": [
+   "Pandit P, Murkey SP, Agarwal A et al. Understanding Fibroadenoma of the Breast: A Comprehensive Review of Pre-operative and Post-operative Clinicopathological Correlations. Cureus. 2023. https://doi.org/10.7759/cureus.51329. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Eleftheriades A, Tsarna E, Toutoudaki K et al. Giant Juvenile Fibroadenoma: Case Report and Review of the Literature. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12051855. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Rayzah M. Phyllodes Tumors of the Breast: A Literature Review. Cureus. 2020. https://doi.org/10.7759/cureus.10288. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Fibromyalgia": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Fibromyalgia is long-term widespread pain from amplified pain processing, not organic damage; explanation and exercise come first, and medicines are only for symptoms.",
+  "steps": [
+   {
+    "h": "Pain that is amplified",
+    "bridge": "Fibromyalgia is often described as a disorder of pain processing in the central nervous system.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It is chronic, generalised musculoskeletal pain with poor sleep, low mood, fatigue and poor cognition.",
+      "src": "Filipovic 2025"
+     },
+     {
+      "t": "It does not involve organic damage.",
+      "src": "Siracusa 2021"
+     },
+     {
+      "t": "Signals are amplified in the central nervous system, so pain is felt more strongly.",
+      "src": "Siracusa 2021"
+     },
+     {
+      "t": "The cause is not known.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Who gets it",
+    "bridge": "Fibromyalgia may be more likely after certain events or illnesses.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It may be more likely with an affected close relative, a stressful event, some infections or an autoimmune condition.",
+      "src": "NHS"
+     },
+     {
+      "t": "Women are more prone to it than men.",
+      "src": "Siracusa 2021"
+     }
+    ]
+   },
+   {
+    "h": "Widespread pain and more",
+    "bridge": "Symptoms of fibromyalgia can include widespread pain, poor sleep and constant tiredness.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "There can be pain and stiffness in different parts of the body.",
+      "src": "NHS"
+     },
+     {
+      "t": "Poor concentration, tingling, headaches, anxiety and low mood can occur.",
+      "src": "NHS"
+     },
+     {
+      "t": "Abdominal pain, altered bowel habit, urinary urgency and restless legs are often reported.",
+      "src": "Filipovic 2025"
+     },
+     {
+      "t": "There are no visible signs, but examination shows increased sensitivity to pressure.",
+      "src": "Filipovic 2025"
+     }
+    ]
+   },
+   {
+    "h": "Diagnosed from the story",
+    "bridge": "Diagnosis of fibromyalgia is based on the clinical picture and known criteria.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "No test can diagnose it.",
+      "src": "NHS"
+     },
+     {
+      "t": "Blood tests may look for iron deficiency anaemia or an underactive thyroid.",
+      "src": "NHS"
+     },
+     {
+      "t": "It may be overdiagnosed if rheumatoid arthritis, lupus or a psychiatric condition is not ruled out.",
+      "src": "Filipovic 2025"
+     },
+     {
+      "t": "Having another disease does not rule it out.",
+      "src": "Filipovic 2025"
+     }
+    ]
+   },
+   {
+    "h": "Explain, move, support",
+    "bridge": "Patient education is recommended as the first step in managing fibromyalgia.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "It is real and disabling, but not progressive, and there is no peripheral tissue damage.",
+      "src": "Filipovic 2025"
+     },
+     {
+      "t": "Slowly increasing exercise is usually recommended and can reduce pain and improve sleep.",
+      "src": "NHS"
+     },
+     {
+      "t": "Talking therapies such as CBT can help with thoughts about pain and with stress.",
+      "src": "NHS"
+     },
+     {
+      "t": "Amitriptyline should be preferred for poor sleep, and duloxetine for depression, fatigue and overall pain.",
+      "src": "Jones 2024"
+     },
+     {
+      "t": "Medicines may be added, only for symptoms.",
+      "src": "Jones 2024"
+     },
+     {
+      "t": "Codeine and other pure opioids are contraindicated: the response is poor and they can increase pain sensitivity.",
+      "src": "Jones 2024"
+     }
+    ]
+   },
+   {
+    "h": "The long run",
+    "bridge": "Fibromyalgia is usually long-term.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Symptoms often come and go, with flare-ups.",
+      "src": "NHS"
+     },
+     {
+      "t": "There is no cure, but exercise and some treatments can help.",
+      "src": "NHS"
+     },
+     {
+      "t": "It does not respond to NSAIDs aimed at inflammation or tissue damage.",
+      "src": "Siracusa 2021"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Fibromyalgia pain is real, although there is no tissue damage.",
+   "No test diagnoses fibromyalgia; tests are used to exclude other conditions.",
+   "In fibromyalgia, start with explanation and exercise, and avoid opioids."
+  ],
+  "gaps": [
+   "Pregabalin and gabapentin",
+   "Criteria scores",
+   "How common it is"
+  ],
+  "sources": [
+   "Filipovic T, Filipović A, Nikolic D et al. Fibromyalgia: Understanding, Diagnosis and Modern Approaches to Treatment. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14030955. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Siracusa R, Paola RD, Cuzzocrea S et al. Fibromyalgia: Pathogenesis, Mechanisms, Diagnosis and Treatment Options Update. International Journal of Molecular Sciences. 2021. https://doi.org/10.3390/ijms22083891. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Jones EA, Asaad F, Patel N et al. Management of Fibromyalgia: An Update. Biomedicines. 2024. https://doi.org/10.3390/biomedicines12061266. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Flucloxacillin": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -15692,7 +20998,12 @@ const DRAFTS = {
    },
    {
     "h": "Cautions and advice",
+    "bridge": "Flucloxacillin is a penicillin antibiotic, so a penicillin allergy matters.",
     "pts": [
+     {
+      "t": "Someone allergic to penicillin antibiotics can take clarithromycin instead.",
+      "src": "NHS"
+     },
      {
       "t": "It may not mix well with warfarin, methotrexate, some gout medicines, or paracetamol in people with severe kidney problems.",
       "src": "NHS"
@@ -15724,7 +21035,327 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Liu C, Luo D, Lin R. A pharmacist-led framework for antibiotic-associated liver injury: from pharmacovigilance signals to bedside surveillance with the updated RUCAM and susceptibility markers. Frontiers in Pharmacology. 2026. https://doi.org/10.3389/fphar.2026.1956601. Licensed under CC BY 4.0. Reworded by Mess.",
    "Scafetta T, Kovacs O, Milani GP et al. Drug-Related Pyroglutamic Acidosis: Systematic Literature Review. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13195781. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Food allergy": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A food triggers an immune reaction. Test results show sensitisation, so the history decides, and adrenaline treats a severe reaction.",
+  "steps": [
+   {
+    "h": "An immune reaction to food",
+    "bridge": "Food allergy is an immune reaction that comes back each time the food is eaten.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Food allergy is IgE-mediated (the most common form), non-IgE-mediated or mixed.",
+      "src": "ÇELEBİOĞLU 2021"
+     },
+     {
+      "t": "In anaphylaxis, mast cells and basophils release histamine and leukotrienes, causing vasodilation, leaky vessels, bronchoconstriction and swelling.",
+      "src": "Mehdi 2026"
+     },
+     {
+      "t": "The chance is slightly higher in people with a personal or close family history of other allergies, asthma or eczema.",
+      "src": "NHS"
+     },
+     {
+      "t": "Common triggers include cows' milk, eggs, peanuts, tree nuts, shellfish, soya and wheat.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Skin, gut, airway, circulation",
+    "bridge": "Symptoms often start soon after the food is eaten.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Clues include urticaria, angioedema, sneezing, stridor, wheeze, vomiting, abdominal pain, diarrhoea and shock.",
+      "src": "ÇELEBİOĞLU 2021"
+     },
+     {
+      "t": "Symptoms may come on straight after eating the food, or days later.",
+      "src": "NHS"
+     },
+     {
+      "t": "In some people, exercise, NSAIDs or alcohol act as cofactors that make an IgE-mediated food allergy worse.",
+      "src": "ÇELEBİOĞLU 2021"
+     }
+    ]
+   },
+   {
+    "h": "Allergy or something else?",
+    "bridge": "Non-immune reactions to food can look similar.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Food intolerance causes symptoms such as bloating and tummy pain, usually later after eating.",
+      "src": "NHS"
+     },
+     {
+      "t": "Lactose intolerance and food poisoning are non-immune reactions.",
+      "src": "ÇELEBİOĞLU 2021"
+     },
+     {
+      "t": "Oral allergy syndrome is an itchy mouth and throat after raw fruit, vegetables or nuts; it is not usually serious.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "History, then tests",
+    "bridge": "Diagnosis starts with a careful history of the reaction.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "History and examination come first, but history alone is not enough for a diagnosis.",
+      "src": "ÇELEBİOĞLU 2021"
+     },
+     {
+      "t": "A negative skin prick test makes food allergy unlikely; a positive result has a low predictive value.",
+      "src": "ÇELEBİOĞLU 2021"
+     },
+     {
+      "t": "A positive specific IgE result shows sensitivity and has to be interpreted carefully.",
+      "src": "ÇELEBİOĞLU 2021"
+     },
+     {
+      "t": "The double-blind placebo-controlled food challenge is the gold standard, but it carries a risk of anaphylaxis.",
+      "src": "ÇELEBİOĞLU 2021"
+     }
+    ]
+   },
+   {
+    "h": "Treating a severe reaction",
+    "bridge": "A severe reaction to food needs adrenaline at once.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "An adrenaline auto-injector or nasal spray is used immediately, followed by an ambulance call even if the person seems better.",
+      "src": "NHS"
+     },
+     {
+      "t": "The person lies down, or sits up slowly if struggling to breathe, and does not stand or walk. A second auto-injector is used if symptoms have not improved minutes after the first.",
+      "src": "NHS"
+     },
+     {
+      "t": "Two auto-injectors should be prescribed, so that there is a backup.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Antihistamines are used for mild reactions.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Living with it",
+    "bridge": "There is no cure, so avoiding the food is the main treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Management rests on an elimination diet, learning to read labels, avoiding cross-contamination, follow-up and dietary advice.",
+      "src": "ÇELEBİOĞLU 2021"
+     },
+     {
+      "t": "Children with a peanut allergy may have immunotherapy, but should still avoid eating peanuts.",
+      "src": "NHS"
+     },
+     {
+      "t": "Many children come to tolerate milk, egg, soy or wheat; peanut, tree nut and fish allergies are lifelong in most cases.",
+      "src": "ÇELEBİOĞLU 2021"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "A negative skin prick test makes food allergy unlikely; a positive result shows sensitivity and needs the history.",
+   "In a severe reaction, adrenaline is used immediately, then an ambulance is called even if the person seems better.",
+   "The oral food challenge is the gold standard, but it carries a risk of anaphylaxis."
+  ],
+  "gaps": [
+   "Adrenaline doses by age",
+   "Cut-offs for skin prick and specific IgE tests",
+   "When to retest a child who may have outgrown an allergy"
+  ],
+  "sources": [
+   "ÇELEBİOĞLU E, AKARSU A, ŞAHİNER ÜM. IgE-mediated food allergy throughout life. Turkish Journal of Medical Sciences. 2021. https://doi.org/10.3906/sag-2006-95. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Mehdi SS, Khanum M. Anaphylaxis Management in Acute Care Settings: A Review Based on UK Guidelines. Cureus. 2026. https://doi.org/10.7759/cureus.106669. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Fungal skin infection": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Fungal skin infection is usually treated on the skin when it is mild and localised, but the scalp needs oral treatment.",
+  "steps": [
+   {
+    "h": "How it spreads",
+    "bridge": "Tinea infections are typically caused by dermatophyte fungi such as Trichophyton rubrum.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Passed on by close contact with an infected person or animal, or infected objects such as bedsheets, combs or towels; less commonly, soil.",
+      "src": "NHS"
+     },
+     {
+      "t": "Athlete's foot is more likely with wet or sweaty feet, or damaged skin on the feet.",
+      "src": "NHS"
+     },
+     {
+      "t": "Ringworm can appear anywhere on the body, including the scalp and the groin.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "What it looks like",
+    "bridge": "The look depends on the site.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Skin: usually a red circular plaque with a slightly raised scaly border, turning into a ring with scale at the edge as it expands.",
+      "src": "Zacharopoulou 2024"
+     },
+     {
+      "t": "Feet: itchy white patches between the toes; sometimes sore, flaky patches too.",
+      "src": "NHS"
+     },
+     {
+      "t": "Nails: brittle, discoloured or thicker than usual.",
+      "src": "NHS"
+     },
+     {
+      "t": "Scalp: from no symptoms, or mild itch and scaling, to extensive inflammation and hair loss.",
+      "src": "Hill 2024"
+     },
+     {
+      "t": "Kerion: a boggy, inflamed plaque, usually on the occipital scalp, with pus from the hair follicles. Pain, fever and enlarged lymph nodes are typical.",
+      "src": "Hill 2024"
+     }
+    ]
+   },
+   {
+    "h": "When steroids hide it",
+    "bridge": "Tinea incognito is a dermatophyte infection made atypical by topical immunosuppressants or systemic steroids.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Steroids can suppress the inflammation that limits the fungus. It may spread while redness, itching and scaling are masked.",
+      "src": "Zacharopoulou 2024"
+     },
+     {
+      "t": "The margin is less raised, less scaly and more often pustular, and the ring shape may be absent.",
+      "src": "Zacharopoulou 2024"
+     },
+     {
+      "t": "Treatment typically means stopping the steroid cream and treating the fungus.",
+      "src": "Zacharopoulou 2024"
+     },
+     {
+      "t": "Steroid tablets should not be stopped suddenly without a doctor: they may need to be reduced gradually.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Proving it",
+    "bridge": "Tests look for the fungus itself.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Suspected tinea incognito: stop topical steroids, then take scales from the periphery of the plaque. A positive scraping shows hyphal filaments.",
+      "src": "Zacharopoulou 2024"
+     },
+     {
+      "t": "Suspected scalp ringworm: confirm it with fungal culture. Results are slow, and delayed or inadequate treatment can leave scarring hair loss.",
+      "src": "Hill 2024"
+     },
+     {
+      "t": "A scaly scalp with silvery or greyish plaques on knees and elbows, or pitted nails, points to psoriasis instead.",
+      "src": "Hill 2024"
+     }
+    ]
+   },
+   {
+    "h": "Cream or tablets",
+    "bridge": "Site and extent decide between topical and oral treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Mild or localised tinea: a topical antifungal such as terbinafine or clotrimazole is typically first line.",
+      "src": "Zacharopoulou 2024"
+     },
+     {
+      "t": "Severe, widespread or in a hair-bearing area: oral antifungals may be prescribed.",
+      "src": "Zacharopoulou 2024"
+     },
+     {
+      "t": "Scalp ringworm: oral treatment is the mainstay, because topical antifungals penetrate hair and scalp poorly.",
+      "src": "Hill 2024"
+     },
+     {
+      "t": "Scalp, by fungus: a review preferred terbinafine for Trichophyton and griseofulvin for Microsporum.",
+      "src": "Hay 2018"
+     },
+     {
+      "t": "Tablets for nails may need liver blood tests before and during treatment.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "What can go wrong",
+    "bridge": "Late or inadequate treatment can leave lasting damage.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Scalp ringworm can leave scarring hair loss; inflammatory forms such as kerion carry a higher risk.",
+      "src": "Hill 2024"
+     },
+     {
+      "t": "Untreated athlete's foot can spread to the toenails.",
+      "src": "NHS"
+     },
+     {
+      "t": "Athlete's foot with a hot, painful, red foot or leg could be a more serious infection. Redness may be less noticeable on brown or black skin.",
+      "src": "NHS"
+     },
+     {
+      "t": "People with diabetes or a weakened immune system should have athlete's foot reviewed.",
+      "src": "NHS"
+     },
+     {
+      "t": "A child with ringworm can go to school once treatment has started. Towels, combs and bedsheets should not be shared.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Scalp ringworm needs oral treatment; antifungal shampoo is not recommended on its own.",
+   "Steroids can mask tinea while the infection spreads.",
+   "Scale is taken from the edge of the plaque."
+  ],
+  "gaps": [
+   "How long each treatment should last",
+   "How pityriasis versicolor looks and is treated",
+   "How to treat ringworm that resists terbinafine",
+   "When household contacts need testing"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Zacharopoulou A, Tsiogka A, Tsimpidakis A et al. Tinea Incognito: Challenges in Diagnosis and Management. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13113267. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Hill RC, Gold JAW, Lipner SR. Comprehensive Review of Tinea Capitis in Adults: Epidemiology, Risk Factors, Clinical Presentations, and Management. Journal of Fungi. 2024. https://doi.org/10.3390/jof10050357. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Hay R. Therapy of Skin, Hair and Nail Fungal Infections. Journal of Fungi. 2018. https://doi.org/10.3390/jof4030099. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Furosemide": {
@@ -16496,6 +22127,316 @@ const DRAFTS = {
    "Nve E, Badia JM, Amillo-Zaragüeta M et al. Early Management of Severe Biliary Infection in the Era of the Tokyo Guidelines. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12144711. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Gambling disorder": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "An addiction without a substance. Ask about it, ask about suicide, look for a dopamine medicine, and offer psychological treatment.",
+  "steps": [
+   {
+    "h": "An addiction without a substance",
+    "bridge": "Gambling disorder is persistent, recurrent problem gambling that people struggle to control despite harm.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It is classed with substance addictions, although it does not involve a substance.",
+      "src": "Sharma 2025"
+     },
+     {
+      "t": "Patients describe it as rewarding and exciting, with an inability to control it despite harmful consequences.",
+      "src": "Sharma 2025"
+     },
+     {
+      "t": "Imaging shows disturbed reward circuits and suggests increased dopamine release.",
+      "src": "Bissig 2026"
+     }
+    ]
+   },
+   {
+    "h": "Who is at risk?",
+    "bridge": "People experiencing problem gambling in England are typically male and in younger age groups.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "In children and young people, impulsivity, substance use, being male and depression are the strongest risk factors.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Dopamine agonists for Parkinson's disease have been reported to cause pathological gambling, especially at high doses.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Patients taking dopamine agonists should be warned, and told to seek help if behaviour becomes unusual.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "Asking about gambling",
+    "bridge": "Direct questions help to show whether gambling is a problem.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Ask about betting more than one can afford, needing larger amounts, chasing losses, and borrowing to gamble.",
+      "src": "NHS"
+     },
+     {
+      "t": "People who cannot satisfy the urge often experience agitation, restlessness, tension or anxiety.",
+      "src": "Bissig 2026"
+     },
+     {
+      "t": "Gambling-related debt can lead to relationship problems, health problems and crime.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Gambling is linked to poor concentration, lateness and absence from work.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "What else is going on?",
+    "bridge": "Problem gambling often occurs with other mental health disorders.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Substance and alcohol use disorders and mood disorders are particularly common.",
+      "src": "Sharma 2025"
+     },
+     {
+      "t": "Mania can also cause extravagant spending, with a high mood.",
+      "src": "NHS"
+     },
+     {
+      "t": "Deaths from suicide are significantly higher than in the general adult population.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "Treatment",
+    "bridge": "Psychological interventions are the main treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Cognitive behavioural therapy and motivational interviewing are first choice.",
+      "src": "Bissig 2026"
+     },
+     {
+      "t": "Mental illness that occurs with it should be treated in parallel.",
+      "src": "Bissig 2026"
+     },
+     {
+      "t": "No medicine has been officially approved for gambling disorder.",
+      "src": "Bissig 2026"
+     }
+    ]
+   },
+   {
+    "h": "Practical help",
+    "bridge": "Support is available for the person who gambles and for the people around them.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "People in England can refer themselves to a specialist NHS gambling clinic, or ask a GP about local services.",
+      "src": "NHS"
+     },
+     {
+      "t": "They can block gambling websites and apps, and ask their bank to block payments.",
+      "src": "NHS"
+     },
+     {
+      "t": "Advice includes paying important bills on payday and dealing with debts.",
+      "src": "NHS"
+     },
+     {
+      "t": "NHS gambling clinics and charities support family and friends too.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Gambling disorder is an addiction, so ask about control, chasing losses and harm.",
+   "New gambling in a person on a dopamine agonist may be a side effect.",
+   "Ask about suicide, and offer psychological treatment through a specialist clinic."
+  ],
+  "gaps": [
+   "The full diagnostic criteria",
+   "When specialist clinics start a medicine",
+   "Services in Scotland, Wales and Northern Ireland"
+  ],
+  "sources": [
+   "Sharma R, Weinstein A. Gambling disorder comorbidity a narrative review. Dialogues in Clinical Neuroscience. 2025. https://doi.org/10.1080/19585969.2025.2484288. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Bissig L, Mutschler J. Off-label and investigational drugs in the treatment of gambling disorder: a critical review. Frontiers in Pharmacology. 2026. https://doi.org/10.3389/fphar.2026.1806954. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Gangrene": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Gangrene is the death of a body part, from a blocked blood supply or from infection, and it needs emergency hospital care.",
+  "steps": [
+   {
+    "h": "Two ways tissue dies",
+    "bridge": "Tissue is lost when its blood supply fails or infection destroys it.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Gangrene is a serious condition in which a toe, finger or other body part begins to die.",
+      "src": "NHS"
+     },
+     {
+      "t": "It is mainly caused by a blocked blood supply, or by infection, usually after a serious injury or wound.",
+      "src": "NHS"
+     },
+     {
+      "t": "In chronic limb-threatening ischaemia, very low blood flow leads to gangrene, mainly in the toes and forefoot.",
+      "src": "Houghton 2024"
+     },
+     {
+      "t": "High blood sugar, conditions that affect blood supply and a weakened immune system make it more likely.",
+      "src": "NHS"
+     },
+     {
+      "t": "So do smoking, drinking lots of alcohol and injecting drugs, which can damage blood vessels.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "What to look for",
+    "bridge": "The skin, the feeling in it and the pain all change.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The affected part turns dark red, purple or black, with numb or cold skin and swelling around it.",
+      "src": "NHS"
+     },
+     {
+      "t": "The colour change can be harder to see on brown or black skin.",
+      "src": "NHS"
+     },
+     {
+      "t": "Pain gradually gets worse or is sudden and severe, and blisters and sores leak unpleasant-smelling pus or blood.",
+      "src": "NHS"
+     },
+     {
+      "t": "A person who thinks they have gangrene needs emergency care immediately.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Gas gangrene",
+    "bridge": "This is a fast infection of muscle by anaerobic bacteria.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It is commonly caused by Clostridium perfringens, whose toxins lead to tissue death.",
+      "src": "Lu 2022"
+     },
+     {
+      "t": "Pain is severe and out of proportion to the findings, and at first there is little inflammation on the surface.",
+      "src": "Hassan 2019"
+     },
+     {
+      "t": "The skin changes from pale to bronze and then to purple or red.",
+      "src": "Hassan 2019"
+     },
+     {
+      "t": "Gas forms at the wound and causes the classic crackling on touch.",
+      "src": "Hassan 2019"
+     },
+     {
+      "t": "Cellulitis does not typically involve muscle pain.",
+      "src": "Lu 2022"
+     },
+     {
+      "t": "Untreated, it may lead to septic shock and organ failure.",
+      "src": "Hassan 2019"
+     }
+    ]
+   },
+   {
+    "h": "Fournier's gangrene",
+    "bridge": "This is necrotising fasciitis of the genitals or perineum.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It is rare but potentially life-threatening, and cases have been linked to SGLT2 inhibitors.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "If it is suspected, the SGLT2 inhibitor must be stopped and treatment started urgently.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "Tests",
+    "bridge": "Tests look for infection, for its spread and for a blocked vessel.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "They include blood tests, a biopsy to look for infection, and scans.",
+      "src": "NHS"
+     },
+     {
+      "t": "Angiography is used to look at blood vessels.",
+      "src": "NHS"
+     },
+     {
+      "t": "In gas gangrene, extensive tests should not delay antibiotics and surgery.",
+      "src": "Hassan 2019"
+     }
+    ]
+   },
+   {
+    "h": "Treatment",
+    "bridge": "Dead tissue is removed, and the cause is treated.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Surgery can remove dead tissue or restore the blood supply.",
+      "src": "NHS"
+     },
+     {
+      "t": "In chronic limb-threatening ischaemia, everyone should be considered for treatment to restore blood flow.",
+      "src": "Houghton 2024"
+     },
+     {
+      "t": "Treatment can include antibiotics for any infection, painkillers, and medicines to improve the blood supply.",
+      "src": "NHS"
+     },
+     {
+      "t": "Amputation may be necessary if other treatments have not helped or are unlikely to help.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Gangrene is an emergency, whatever its cause.",
+   "Pain out of proportion to the skin may be gas gangrene.",
+   "Treatment removes dead tissue and deals with the blocked vessel or the infection."
+  ],
+  "gaps": [
+   "The difference between dry and wet gangrene",
+   "Which antibiotics are used first in the UK",
+   "Foot care after a toe has been removed",
+   "How fast gas gangrene spreads"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Houghton JSM, Saratzis AN, Sayers RD et al. New Horizons in Peripheral Artery Disease. Age and Ageing. 2024. https://doi.org/10.1093/ageing/afae114. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Lu J, Jiang X, Huang H et al. Infectious shock after liposuction. BMC Infectious Diseases. 2022. https://doi.org/10.1186/s12879-022-07574-1. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Hassan SA, Akhtar A, Khan M et al. Frightening\" Resistant Clostridial Myonecrosis: A Case Report. Cureus. 2019. https://doi.org/10.7759/cureus.4539. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Gastric cancer": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -16864,6 +22805,163 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Gastrointestinal perforation": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Sudden severe pain with peritonitis suggests perforation; resuscitate, give antibiotics, scan and call the surgeons at once.",
+  "steps": [
+   {
+    "h": "What makes a hole",
+    "bridge": "A perforation lets gut contents leak, which can cause peritonitis or mediastinitis.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "In the stomach and duodenum, the main factors include non-steroidal anti-inflammatory drugs, steroids, smoking and Helicobacter pylori.",
+      "src": "Sartelli 2017"
+     },
+     {
+      "t": "In Western countries, most small bowel perforations are due to unrecognised ischaemia or inflammatory bowel disease such as Crohn's.",
+      "src": "Sartelli 2017"
+     },
+     {
+      "t": "In the oesophagus, the cause is most often iatrogenic.",
+      "src": "Predescu 2025"
+     },
+     {
+      "t": "In Boerhaave syndrome, a sudden rise in pressure, most often from vomiting, ruptures the oesophagus.",
+      "src": "Predescu 2025"
+     }
+    ]
+   },
+   {
+    "h": "Sudden pain",
+    "bridge": "Gastroduodenal perforation usually starts with sudden abdominal pain.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Peritonitis may be minimal or absent, particularly when the leak is contained or sealed.",
+      "src": "Tarasconi 2020"
+     },
+     {
+      "t": "In someone unconscious or sedated, lack of signs may obscure a perforated stress ulcer.",
+      "src": "Sartelli 2017"
+     },
+     {
+      "t": "A raised white cell count, metabolic acidosis and raised amylase are usually associated with perforation, but are not specific.",
+      "src": "Tarasconi 2020"
+     }
+    ]
+   },
+   {
+    "h": "Vomiting, then chest pain",
+    "bridge": "Boerhaave syndrome can be mistaken for a heart attack or a dissection.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The specific picture is vomiting, chest pain and subcutaneous emphysema in the neck.",
+      "src": "Predescu 2025"
+     },
+     {
+      "t": "The differential includes myocardial infarction, pulmonary embolism, dissection, pneumothorax, pancreatitis and perforated ulcer.",
+      "src": "Predescu 2025"
+     },
+     {
+      "t": "A Mallory-Weiss tear bleeds with only mild pain; Boerhaave syndrome causes severe pain with mild haematemesis.",
+      "src": "Predescu 2025"
+     }
+    ]
+   },
+   {
+    "h": "Find the leak",
+    "bridge": "CT is recommended for an acute abdomen from suspected perforated peptic ulcer.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "If CT is not promptly available, a chest or abdominal X-ray is recommended first.",
+      "src": "Tarasconi 2020"
+     },
+     {
+      "t": "A negative X-ray does not rule out perforation.",
+      "src": "Tarasconi 2020"
+     },
+     {
+      "t": "For spontaneous oesophageal rupture, CT with oral contrast is considered the gold standard.",
+      "src": "Predescu 2025"
+     },
+     {
+      "t": "A contrast swallow should use a water-soluble agent, not barium first.",
+      "src": "Predescu 2025"
+     },
+     {
+      "t": "Endoscopy can worsen an oesophageal perforation.",
+      "src": "Predescu 2025"
+     }
+    ]
+   },
+   {
+    "h": "Resuscitate and operate",
+    "bridge": "In unstable, septic people, resuscitation must happen alongside surgical consultation, cultures and antibiotics.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Surgery is recommended for a perforated ulcer with peritonitis, significant free gas or contrast leak.",
+      "src": "Tarasconi 2020"
+     },
+     {
+      "t": "Mortality increases with every hour of delay to surgery.",
+      "src": "Tarasconi 2020"
+     },
+     {
+      "t": "Non-operative care could be considered in extremely selected cases where the perforation has sealed.",
+      "src": "Tarasconi 2020"
+     },
+     {
+      "t": "Surgery is the treatment of choice for small bowel perforation.",
+      "src": "Sartelli 2017"
+     },
+     {
+      "t": "Diffuse peritonitis after a colonoscopic perforation needs immediate surgery.",
+      "src": "Sartelli 2017"
+     }
+    ]
+   },
+   {
+    "h": "Treat an oesophageal leak",
+    "bridge": "Oesophageal perforation can lead to mediastinitis.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Leaking gastric contents and bacteria cause chemical mediastinitis and polymicrobial contamination.",
+      "src": "Predescu 2025"
+     },
+     {
+      "t": "Treatment aims to clear infection, limit contamination with drainage and antibiotics, restore the gut and support nutrition.",
+      "src": "Shaqran 2024"
+     },
+     {
+      "t": "Surgical consultation must be prompt, because rapid deterioration is possible.",
+      "src": "Shaqran 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Sudden severe abdominal pain with peritonitis suggests perforation.",
+   "A normal X-ray does not rule out perforation.",
+   "Vomiting followed by severe chest pain should raise Boerhaave syndrome."
+  ],
+  "gaps": [
+   "Resuscitation targets for blood pressure and urine output",
+   "Which antibiotics local guidelines recommend",
+   "When an oesophageal perforation is stented, repaired or left to heal"
+  ],
+  "sources": [
+   "Sartelli M, Chichom-Mefire A, Labricciosa FM et al. The management of intra-abdominal infections from a global perspective: 2017 WSES guidelines for management of intra-abdominal infections. World Journal of Emergency Surgery: WJES. 2017. https://doi.org/10.1186/s13017-017-0141-6. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Predescu D, Achim F, Socea B et al. Boerhaave Syndrome—Narrative Review. Diagnostics. 2025. https://doi.org/10.3390/diagnostics15192463. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Tarasconi A, Coccolini F, Biffl WL et al. Perforated and bleeding peptic ulcer: WSES guidelines. World Journal of Emergency Surgery: WJES. 2020. https://doi.org/10.1186/s13017-019-0283-9. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Shaqran TM, Engineer R, Abdalla EM et al. The Management of Esophageal Perforation: A Systematic Review. Cureus. 2024. https://doi.org/10.7759/cureus.63651. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Genital herpes": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -16900,6 +22998,10 @@ const DRAFTS = {
      {
       "t": "Symptoms also include tingling, burning or itching, pain on passing urine and unusual discharge.",
       "src": "NHS"
+     },
+     {
+      "t": "Tingling, burning or altered sensation is often felt before the lesions appear.",
+      "src": "Terrinoni 2025"
      },
      {
       "t": "A primary episode is often more extensive, with fever, malaise and muscle pain; tender regional lymph nodes are common.",
@@ -17009,6 +23111,160 @@ const DRAFTS = {
   "sources": [
    "Borase H, Shukla D, Weidner-Glunde M et al. The Interplay of Genital Herpes with Cellular Processes: A Pathogenesis and Therapeutic Perspective. Viruses. 2023. https://doi.org/10.3390/v15112195. Licensed under CC BY 4.0. Reworded by Mess.",
    "Terrinoni M, Golia D’Augè T, D’Oria O et al. Viral Infections of the Vulva: A Narrative Review. Life. 2025. https://doi.org/10.3390/life15091365. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Genitourinary syndrome of menopause": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Low oestrogen causes dryness, painful sex and urinary symptoms; diagnose it clinically, take any bleeding seriously, and offer moisturisers and vaginal oestrogen.",
+  "steps": [
+   {
+    "h": "What low oestrogen does",
+    "bridge": "Genitourinary syndrome of menopause is the newer name for atrophic vaginitis.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Most symptoms come from the lack of oestrogen in menopause.",
+      "src": "Angelou 2020"
+     },
+     {
+      "t": "The vaginal epithelium becomes thinner, less elastic and more fragile.",
+      "src": "Sarmento 2021"
+     },
+     {
+      "t": "Less glycogen means fewer lactobacilli and a higher vaginal pH.",
+      "src": "Angelou 2020"
+     },
+     {
+      "t": "It mainly affects postmenopausal women, but many premenopausal women have it too.",
+      "src": "Angelou 2020"
+     }
+    ]
+   },
+   {
+    "h": "Dryness, pain and bladder symptoms",
+    "bridge": "Genitourinary syndrome of menopause affects the vagina, sex and the bladder.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It includes dryness, burning, painful sex, urgency, dysuria and recurrent urinary tract infection.",
+      "src": "Iuhas 2026"
+     },
+     {
+      "t": "Signs include less moisture, loss of rugae, pallor and reduced elasticity.",
+      "src": "Angelou 2020"
+     },
+     {
+      "t": "It is frequently underdiagnosed, because symptoms are often mistaken for normal ageing.",
+      "src": "Cuccu 2024"
+     },
+     {
+      "t": "Unlike hot flushes, it rarely settles by itself and mostly gets worse if untreated.",
+      "src": "Angelou 2020"
+     }
+    ]
+   },
+   {
+    "h": "Do not blame bleeding on atrophy",
+    "bridge": "Atrophic vaginitis can cause bleeding after the menopause, but so can cancer.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Even a single episode of bleeding after the menopause should prompt tests for endometrial hyperplasia or cancer.",
+      "src": "Chou 2024"
+     },
+     {
+      "t": "Most bleeding after the menopause has a benign cause, but it is still a red flag.",
+      "src": "Lv 2026"
+     }
+    ]
+   },
+   {
+    "h": "A clinical diagnosis",
+    "bridge": "Genitourinary syndrome of menopause is diagnosed mostly by history and pelvic examination.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Always exclude similar conditions, such as lichen sclerosus or planus, eczema, vaginitis and cancer.",
+      "src": "Angelou 2020"
+     },
+     {
+      "t": "White, lumpy discharge with itching suggests thrush instead.",
+      "src": "NHS"
+     },
+     {
+      "t": "Cultures or biopsy could be done if the appearance is not typical or does not improve with treatment.",
+      "src": "Angelou 2020"
+     }
+    ]
+   },
+   {
+    "h": "Moisturisers and vaginal oestrogen",
+    "bridge": "Treatment of genitourinary syndrome of menopause can be hormonal, non-hormonal or both.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Moisturisers are used regularly and lubricants mainly during sex, alone or with local hormonal treatment.",
+      "src": "Iuhas 2026"
+     },
+     {
+      "t": "Low-dose vaginal oestrogen has the strongest evidence for persistent symptoms in women with no history of breast cancer.",
+      "src": "Iuhas 2026"
+     },
+     {
+      "t": "Systemic hormone replacement therapy is not needed if this is the only reason for treatment.",
+      "src": "Iuhas 2026"
+     },
+     {
+      "t": "Vaginal oestrogen may also reduce recurrent urinary tract infection.",
+      "src": "Iuhas 2026"
+     }
+    ]
+   },
+   {
+    "h": "Is vaginal oestrogen safe?",
+    "bridge": "Vaginal oestrogen is a low dose that mostly stays local.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "It does not increase the risk of breast cancer, blood clots or other conditions.",
+      "src": "NHS"
+     },
+     {
+      "t": "It can be used without progestogen, even in someone who still has a womb.",
+      "src": "NHS"
+     },
+     {
+      "t": "It will not help hot flushes, mood swings or sleeping problems.",
+      "src": "NHS"
+     },
+     {
+      "t": "After an oestrogen-sensitive cancer, use hormonal treatment with caution and involve an oncologist.",
+      "src": "Angelou 2020"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Dryness, painful sex and recurrent urinary tract infection can be one syndrome.",
+   "Bleeding after the menopause needs investigation, even with visible atrophy.",
+   "Vaginal oestrogen does not need added progestogen."
+  ],
+  "gaps": [
+   "Doses of vaginal oestrogen",
+   "How often to review long-term vaginal oestrogen",
+   "Which treatment to use after breast cancer"
+  ],
+  "sources": [
+   "Angelou K, Grigoriadis T, Diakosavvas M et al. The Genitourinary Syndrome of Menopause: An Overview of the Recent Data. Cureus. 2020. https://doi.org/10.7759/cureus.7586. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Sarmento ACA, Costa APF, Vieira-Baptista P et al. Genitourinary Syndrome of Menopause: Epidemiology, Physiopathology, Clinical Manifestation and Diagnostic. Frontiers in Reproductive Health. 2021. https://doi.org/10.3389/frph.2021.779398. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Iuhas CI, Marinescu M, Danciu C et al. From Established Care to Precision Menopause Medicine: A Clinical-Actionability Framework for Contemporary Menopause Management. Journal of Clinical Medicine. 2026. https://doi.org/10.3390/jcm15218674. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Cuccu I, Golia D’Augè T, Firulli I et al. Update on Genitourinary Syndrome of Menopause: A Scoping Review of a Tailored Treatment-Based Approach. Life. 2024. https://doi.org/10.3390/life14111504. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Chou A, Bing R, Ding D. Endometrial Atypical Hyperplasia and Risk of Endometrial Cancer. Diagnostics. 2024. https://doi.org/10.3390/diagnostics14222471. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Lv C, Su M, Zheng X et al. Long-term risk of gynecologic malignancies in postmenopausal women with vaginal bleeding and benign endometrial lesions: a cohort study. Frontiers in Oncology. 2026. https://doi.org/10.3389/fonc.2026.1859662. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
@@ -17240,6 +23496,14 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
+      "t": "Co-amoxiclav, which contains amoxicillin, may not be suitable for anyone who has, or may have, glandular fever.",
+      "src": "NHS"
+     },
+     {
+      "t": "A rash is not usually seen in glandular fever except in people given penicillins.",
+      "src": "Balfour 2015"
+     },
+     {
       "t": "Systemic corticosteroids should not be used for symptom relief, only for acute complications such as impending airway compromise.",
       "src": "Fugl 2019"
      },
@@ -17287,7 +23551,8 @@ const DRAFTS = {
   "sources": [
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Fugl A, Andersen CL. Epstein-Barr virus and its association with disease - a review of relevance to general practice. BMC Family Practice. 2019. https://doi.org/10.1186/s12875-019-0954-3. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Balfour HH, Dunmire SK, Hogquist KA. Infectious mononucleosis. Clinical & Translational Immunology. 2015. https://doi.org/10.1038/cti.2015.1. Licensed under CC BY 4.0. Reworded by Mess."
+   "Balfour HH, Dunmire SK, Hogquist KA. Infectious mononucleosis. Clinical & Translational Immunology. 2015. https://doi.org/10.1038/cti.2015.1. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
  "Gliclazide": {
@@ -17387,6 +23652,10 @@ const DRAFTS = {
     "h": "Toxicity and stopping",
     "bridge": "The first episode of hypoglycaemia in sulfonylurea toxicity needs an intravenous glucose bolus, then complex carbohydrates.",
     "pts": [
+     {
+      "t": "Intravenous glucose is still used, but judiciously: continued glucose stimulates more insulin release and can keep the hypoglycaemia returning.",
+      "src": "Gunaratne 2018"
+     },
      {
       "t": "Octreotide is recommended to prevent repeated hypoglycaemia, because it stops insulin secretion.",
       "src": "Gunaratne 2018"
@@ -17490,6 +23759,10 @@ const DRAFTS = {
       "src": "Wendt 2024"
      },
      {
+      "t": "Post-streptococcal disease typically follows some time after the infection, and may cause haematuria, oedema and hypertension.",
+      "src": "Altaho 2025"
+     },
+     {
       "t": "In a young patient with haematuria, proteinuria and sensorineural hearing loss, Alport syndrome should be considered.",
       "src": "Udomkarnjananun 2025"
      }
@@ -17580,6 +23853,7 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Udomkarnjananun S, Kanjanabuch T, Hesselink DA. A beginner’s guide to the clinical approach and key concepts of glomerular disease: a mini review. Asian Biomedicine: Research, Reviews and News. 2025. https://doi.org/10.2478/abm-2025-0036. Licensed under CC BY 4.0. Reworded by Mess.",
    "Wendt R, Sobhani A, Diefenhardt P et al. An Updated Comprehensive Review on Diseases Associated with Nephrotic Syndromes. Biomedicines. 2024. https://doi.org/10.3390/biomedicines12102259. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Altaho N, AlQusaimi R. Pediatric Bullous Impetigo: A Case Report and Literature Review. Cureus. 2025. https://doi.org/10.7759/cureus.99351. Licensed under CC BY 4.0. Reworded by Mess.",
    "Pop A, Bot (Rachisan) AL, Botan E et al. Renal Involvement in Pediatric Small-Vessel Vasculitis: A Comprehensive Review of Clinical Impact, Diagnosis, and Management. Medical Sciences. 2026. https://doi.org/10.3390/medsci14020333. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
@@ -17765,6 +24039,155 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Leonhard SE, Mandarakas MR, Gondim FAA et al. Diagnosis and management of Guillain–Barré syndrome in ten steps. Nature Reviews. Neurology. 2019. https://doi.org/10.1038/s41582-019-0250-9. Licensed under CC BY 4.0. Reworded by Mess.",
    "Weiss N, Marois C, Le Guennec L et al. Critical insights for intensivists on Guillain-Barré syndrome. Annals of Intensive Care. 2025. https://doi.org/10.1186/s13613-025-01464-w. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Haemangioma": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "An infantile haemangioma appears soon after birth, grows, then shrinks; most need only observation, but one that threatens sight, breathing or feeding needs early referral, with propranolol first-line.",
+  "steps": [
+   {
+    "h": "It grows, then shrinks",
+    "bridge": "Infantile haemangioma is the benign blood vessel tumour seen most in children.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "At birth it is usually not visible, or only a faint mark with a pale halo.",
+      "src": "Kowalska 2021"
+     },
+     {
+      "t": "It grows rapidly, reaches a plateau, then slowly shrinks.",
+      "src": "Kowalska 2021"
+     },
+     {
+      "t": "It is seen more in girls, multiples, and babies born early or with a low birthweight.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "What it looks like",
+    "bridge": "It may be anywhere, but is most often on the head and neck.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "A superficial one, the most common type, is a bright red raised spot, lump or plaque.",
+      "src": "Rešić 2025"
+     },
+     {
+      "t": "A deep one is a raised, skin-coloured lump that is often bluish.",
+      "src": "Rešić 2025"
+     },
+     {
+      "t": "In most cases the history and examination make the diagnosis.",
+      "src": "Rešić 2025"
+     },
+     {
+      "t": "Vascular malformations are often fully there at birth and grow in step with the child.",
+      "src": "Rešić 2025"
+     }
+    ]
+   },
+   {
+    "h": "The ones that matter",
+    "bridge": "A few are dangerous because of where they are or how far they spread.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Over the lower face and front of the neck, one may obstruct the airway, often with hoarseness or stridor.",
+      "src": "Rešić 2025"
+     },
+     {
+      "t": "Around the eye, one may block the line of sight and cause squint or amblyopia.",
+      "src": "Rešić 2025"
+     },
+     {
+      "t": "A segmental one usually has more complications.",
+      "src": "Rešić 2025"
+     },
+     {
+      "t": "Many on the skin may mean that other organs are affected, most often the liver.",
+      "src": "Kowalska 2021"
+     },
+     {
+      "t": "Ulceration is the most common complication.",
+      "src": "Kowalska 2021"
+     }
+    ]
+   },
+   {
+    "h": "Watch or refer",
+    "bridge": "Most need observation only, because they are small and go by themselves.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Treatment may be needed if sight, breathing or feeding is affected.",
+      "src": "NHS"
+     },
+     {
+      "t": "Infants likely to need treatment should be referred to a vascular anomaly specialist as early as possible.",
+      "src": "Rešić 2025"
+     }
+    ]
+   },
+   {
+    "h": "Propranolol, safely",
+    "bridge": "Propranolol is first-line for haemangiomas that threaten life or function, or risk scarring.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "First come a heart and lung history and examination, with heart rate and blood pressure.",
+      "src": "Rešić 2025"
+     },
+     {
+      "t": "Bronchospasm and heart failure are among the contraindications.",
+      "src": "Rešić 2025"
+     },
+     {
+      "t": "It should be given after a feed, to lower the risk of hypoglycaemia.",
+      "src": "Kowalska 2021"
+     },
+     {
+      "t": "Poor sleep and irritability are mild effects; bronchospasm, bradycardia and hypotension are serious.",
+      "src": "Kowalska 2021"
+     }
+    ]
+   },
+   {
+    "h": "Other choices, and what is left",
+    "bridge": "Some children need a different treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Topical timolol is effective for small, superficial ones without complications.",
+      "src": "Kowalska 2021"
+     },
+     {
+      "t": "Systemic corticosteroids are still used for complicated ones when a beta-blocker is contraindicated.",
+      "src": "Rešić 2025"
+     },
+     {
+      "t": "Fibrofatty tissue, scarring or fine visible vessels may stay behind.",
+      "src": "Kowalska 2021"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Infantile haemangiomas grow after birth; vascular malformations are often fully there at birth.",
+   "Stridor with a haemangioma over the lower face or neck suggests airway obstruction.",
+   "Oral propranolol is given after a feed, to lower the risk of hypoglycaemia."
+  ],
+  "gaps": [
+   "UK advice on doses and length of propranolol treatment",
+   "Which babies with several haemangiomas need a liver scan",
+   "How well topical timolol works in early growth",
+   "When laser or surgery is used"
+  ],
+  "sources": [
+   "Kowalska M, Dębek W, Matuszczak E. Infantile Hemangiomas: An Update on Pathogenesis and Treatment. Journal of Clinical Medicine. 2021. https://doi.org/10.3390/jcm10204631. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Rešić A, Barčot Z, Habek D et al. The Evaluation, Diagnosis, and Management of Infantile Hemangiomas—A Comprehensive Review. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14020425. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Haemochromatosis": {
@@ -17955,6 +24378,10 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
+      "t": "Joint bleeds mostly affect the knees, ankles and elbows.",
+      "src": "Leuci 2023"
+     },
+     {
       "t": "The less clotting factor there is, the more severe the disease.",
       "src": "NHS"
      },
@@ -17991,6 +24418,10 @@ const DRAFTS = {
      {
       "t": "Mild or moderate disease usually needs treatment only once bleeding starts, but may need it before surgery or dental work.",
       "src": "NHS"
+     },
+     {
+      "t": "In haemophilia A, emicizumab replaces the function of factor VIII, desmopressin helps in mild disease, and tranexamic acid helps clotting in dental surgery.",
+      "src": "Iurea 2024"
      },
      {
       "t": "Treat bleeds, including those into joints or muscles, as soon as possible.",
@@ -18050,7 +24481,8 @@ const DRAFTS = {
   ],
   "sources": [
    "Leuci A, Dargaud Y, Zanon E. Blood-Induced Arthropathy: A Major Disabling Complication of Haemophilia. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm13010225. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Contains public sector information licensed under the Open Government Licence v3.0."
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Iurea I, Severin E, Matei A et al. Transforming Hemophilia A Care: Insights into New Therapeutic Options. Life. 2024. https://doi.org/10.3390/life14121568. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Hand foot and mouth disease": {
@@ -18164,7 +24596,7 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
-      "t": "Features linked with severe disease are high fever, nervous system involvement, abnormal breathing and poor circulation.",
+      "t": "Features linked with severe disease include high fever, nervous system involvement, abnormal breathing and poor circulation.",
       "src": "Zhu 2023"
      },
      {
@@ -18215,6 +24647,156 @@ const DRAFTS = {
    "Li Y, Yang J, Liang L et al. Clinical characteristics and severity of hand, foot, and mouth disease by virus serotype: A prospective hospital-based cohort study. PLOS Neglected Tropical Diseases. 2025. https://doi.org/10.1371/journal.pntd.0013039. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Head and neck cancer": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Head and neck cancer is mainly squamous: persistent hoarseness, a mouth ulcer that does not heal or a neck lump needs urgent assessment, and nodes are sampled with a needle.",
+  "steps": [
+   {
+    "h": "Who gets it",
+    "bridge": "Squamous cell carcinoma is the main type of head and neck cancer.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "In the UK, the major risk factors are tobacco smoking and alcohol.",
+      "src": "Shaw 2016"
+     },
+     {
+      "t": "One type of human papillomavirus is an increasingly important cause of oropharyngeal and mouth cancer.",
+      "src": "Shaw 2016"
+     },
+     {
+      "t": "In nasopharyngeal carcinoma, Epstein-Barr virus and salted fish have been implicated.",
+      "src": "Simo 2016"
+     },
+     {
+      "t": "Leukoplakia and erythroplakia are common premalignant lesions, but most people have no history of them.",
+      "src": "Shaw 2016"
+     }
+    ]
+   },
+   {
+    "h": "Symptoms by site",
+    "bridge": "Persistent symptoms in the mouth, throat or voice should be checked.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Mouth cancer can cause an ulcer that does not heal, a red or white patch, a lump or pain.",
+      "src": "NHS"
+     },
+     {
+      "t": "Laryngeal cancer: a hoarse voice that does not go away, a neck lump, trouble swallowing and breathlessness.",
+      "src": "NHS"
+     },
+     {
+      "t": "Nasopharyngeal carcinoma: nasal obstruction, nosebleeds, conductive hearing loss, cranial nerve palsies and neck lumps.",
+      "src": "Simo 2016"
+     },
+     {
+      "t": "The hearing loss often comes from a blocked Eustachian tube, which leads to otitis media with effusion.",
+      "src": "Simo 2016"
+     },
+     {
+      "t": "Severe difficulty breathing needs immediate emergency care.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "The neck lump",
+    "bridge": "A neck node that may hold metastatic squamous cell carcinoma should be sampled.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "The best way is ultrasound-guided fine needle aspiration, core biopsy or both.",
+      "src": "Mackenzie 2016"
+     },
+     {
+      "t": "A cystic malignant node is often considered a hallmark of HPV-related squamous carcinoma.",
+      "src": "Mackenzie 2016"
+     },
+     {
+      "t": "If no primary is apparent, people should have PET-CT, then panendoscopy with biopsies and bilateral tonsillectomy.",
+      "src": "Mackenzie 2016"
+     }
+    ]
+   },
+   {
+    "h": "Finding the extent",
+    "bridge": "Staging usually involves contrast CT or MRI of the primary site and CT of the chest.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Shared causes increase the risk of a separate primary lung cancer.",
+      "src": "Lewis-Jones 2016"
+     },
+     {
+      "t": "A GP may make an urgent referral for tests; a dentist can also help with ulcers, lumps and patches.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Treatment",
+    "bridge": "For early disease at many sites, surgery and radiotherapy have similar cure rates but different side effects.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Advanced disease: surgery with postoperative radiotherapy, or combined chemotherapy and radiotherapy, often gives the best chance of cure.",
+      "src": "Nutting 2016"
+     },
+     {
+      "t": "In the larynx and tongue base, radiotherapy allows natural speech and swallowing to be preserved.",
+      "src": "Nutting 2016"
+     },
+     {
+      "t": "HPV-related oropharyngeal cancer appears to do very well with chemoradiotherapy.",
+      "src": "Nutting 2016"
+     }
+    ]
+   },
+   {
+    "h": "Living with it",
+    "bridge": "Palliative and supportive care must be multidisciplinary.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Enteral feeding must be considered early in people who cannot keep up their intake by mouth.",
+      "src": "Cocks 2016"
+     },
+     {
+      "t": "People who keep smoking during radiotherapy are more likely to develop osteoradionecrosis.",
+      "src": "Shaw 2016"
+     },
+     {
+      "t": "Intensity-modulated radiotherapy reduces long-term dry mouth.",
+      "src": "Nutting 2016"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "In the UK, the major risk factors are tobacco smoking and alcohol.",
+   "Laryngeal cancer can cause a hoarse voice that does not go away.",
+   "A neck node that may hold metastatic squamous cell carcinoma should be sampled."
+  ],
+  "gaps": [
+   "How long hoarseness or an ulcer should last before referral",
+   "Which drugs are used when the cancer comes back",
+   "How long follow-up should last",
+   "Whether HPV vaccination prevents these cancers"
+  ],
+  "sources": [
+   "Shaw R, Beasley N. Aetiology and risk factors for head and neck cancer: United Kingdom National Multidisciplinary Guidelines. The Journal of Laryngology and Otology. 2016. https://doi.org/10.1017/S0022215116000360. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Simo R, Robinson M, Lei M et al. Nasopharyngeal carcinoma: United Kingdom National Multidisciplinary Guidelines. The Journal of Laryngology and Otology. 2016. https://doi.org/10.1017/S0022215116000517. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Mackenzie K, Watson M, Jankowska P et al. Investigation and management of the unknown primary with metastatic neck disease: United Kingdom National Multidisciplinary Guidelines. The Journal of Laryngology and Otology. 2016. https://doi.org/10.1017/S0022215116000591. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Lewis-Jones H, Colley S, Gibson D. Imaging in head and neck cancer: United Kingdom National Multidisciplinary Guidelines. The Journal of Laryngology and Otology. 2016. https://doi.org/10.1017/S0022215116000396. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Nutting C. Radiotherapy in head and neck cancer management: United Kingdom National Multidisciplinary Guidelines. The Journal of Laryngology and Otology. 2016. https://doi.org/10.1017/S0022215116000463. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Cocks H, Ah-See K, Capel M et al. Palliative and supportive care in head and neck cancer: United Kingdom National Multidisciplinary Guidelines. The Journal of Laryngology and Otology. 2016. https://doi.org/10.1017/S0022215116000633. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Heart block": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -18234,7 +24816,7 @@ const DRAFTS = {
       "src": "Sullivan 2020"
      },
      {
-      "t": "Mobitz type II: the PR interval does not visibly change before or after a dropped beat.",
+      "t": "Mobitz type II: the PR interval does not visibly change before and after a dropped beat.",
       "src": "Barold 2024"
      },
      {
@@ -18252,6 +24834,10 @@ const DRAFTS = {
     "bridge": "Some causes are reversible.",
     "section": "Pathophysiology",
     "pts": [
+     {
+      "t": "Heart conditions such as coronary heart disease or a heart attack are common causes.",
+      "src": "NHS"
+     },
      {
       "t": "Inferior infarction may damage the atrioventricular node.",
       "src": "Bustea 2025"
@@ -18309,6 +24895,10 @@ const DRAFTS = {
     "bridge": "Treatment depends on the type, the symptoms and the cause.",
     "section": "Management",
     "pts": [
+     {
+      "t": "First-degree block does not usually need treatment.",
+      "src": "NHS"
+     },
      {
       "t": "Mobitz type II is an indication for a pacemaker.",
       "src": "Barold 2024"
@@ -18371,8 +24961,8 @@ const DRAFTS = {
    "Sullivan T, Rogalska A, Vargas L et al. Atrioventricular Block in Pregnancy: 15.8 Seconds of Asystole. Cureus. 2020. https://doi.org/10.7759/cureus.10720. Licensed under CC BY 4.0. Reworded by Mess.",
    "Barold SS, Herweg B. Mobitz type II second-degree atrioventricular block: a commonly overdiagnosed and misinterpreted arrhythmia. Frontiers in Cardiovascular Medicine. 2024. https://doi.org/10.3389/fcvm.2024.1450705. Licensed under CC BY 4.0. Reworded by Mess.",
    "Bustea C, Radu A, Vesa CM et al. Drug-Induced Complete Atrioventricular Block in an Elderly Patient: A Case Report Highlighting Digoxin-Beta Blocker Interactions and a Paradoxical State. Life. 2025. https://doi.org/10.3390/life15020215. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Ring S, Llop A, Khawaja H et al. Dialysis-Reversible Complete Heart Block Without Severe Metabolic Derangements. Cureus. 2024. https://doi.org/10.7759/cureus.60339. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Ring S, Llop A, Khawaja H et al. Dialysis-Reversible Complete Heart Block Without Severe Metabolic Derangements. Cureus. 2024. https://doi.org/10.7759/cureus.60339. Licensed under CC BY 4.0. Reworded by Mess.",
    "De Lazzari M, Martini N, Migliore F et al. Efficacy and Safety of Isoprenaline during Unstable Third-Degree Atrioventricular Block. Journal of Cardiovascular Development and Disease. 2023. https://doi.org/10.3390/jcdd10120475. Licensed under CC BY 4.0. Reworded by Mess.",
    "Boarescu P, Bosancu A, Boarescu I. From Acute Infectious Myocarditis to Chronic Inflammatory Cardiomyopathy: Pathophysiological Mechanisms, Key Investigations, and Current Treatment Strategies. Pathogens. 2026. https://doi.org/10.3390/pathogens15111217. Licensed under CC BY 4.0. Reworded by Mess.",
    "Bhattad PB, Yukselen Z, Filiberti A et al. Atrioventricular Block: An Unusual Presentation of Overactive Thyroid. Cureus. 2023. https://doi.org/10.7759/cureus.35141. Licensed under CC BY 4.0. Reworded by Mess.",
@@ -18442,6 +25032,14 @@ const DRAFTS = {
       "src": "Marginean 2022"
      },
      {
+      "t": "The stool antigen test is a sensitive and specific test for infection.",
+      "src": "Marginean 2022"
+     },
+     {
+      "t": "The breath test is excellent for checking eradication after treatment.",
+      "src": "Sun 2023"
+     },
+     {
       "t": "At endoscopy, the rapid urease test on a biopsy is quick, cheap and easy.",
       "src": "Marginean 2022"
      },
@@ -18456,6 +25054,14 @@ const DRAFTS = {
     "bridge": "Some medicines and bleeding make tests less accurate.",
     "section": "Investigations",
     "pts": [
+     {
+      "t": "The breath test is less accurate after recent PPIs or antibiotics, so both should be stopped for a time beforehand.",
+      "src": "Sun 2023"
+     },
+     {
+      "t": "PPIs and antibiotics also affect the accuracy of the stool antigen test.",
+      "src": "Marginean 2022"
+     },
      {
       "t": "Upper gastrointestinal bleeding makes stool tests less sensitive.",
       "src": "Sun 2023"
@@ -18808,6 +25414,14 @@ const DRAFTS = {
      {
       "t": "Breathlessness is under-recognised, especially in older adults.",
       "src": "Morillo 2025"
+     },
+     {
+      "t": "Reflux with unintended weight loss, difficulty swallowing, frequent vomiting or upper abdominal pain needs an urgent GP appointment.",
+      "src": "NHS"
+     },
+     {
+      "t": "Vomiting bright red blood, or vomit like ground coffee, needs emergency care.",
+      "src": "NHS"
      }
     ]
    },
@@ -18896,7 +25510,166 @@ const DRAFTS = {
    "Khan MZ, Yousaf H, Dahiya DS et al. Chest Pain: A Relatively Benign Symptom of Type IV Hiatal Hernia. Cureus. 2020. https://doi.org/10.7759/cureus.11459. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Fuchs KH, Kafetzis I, Hann A et al. Hiatal Hernias Revisited—A Systematic Review of Definitions, Classifications, and Applications. Life. 2024. https://doi.org/10.3390/life14091145. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Tanvir F, Nijjar GS, Aulakh SK et al. Gastroesophageal Reflux Disease: New Insights and Treatment Approaches. Cureus. 2024. https://doi.org/10.7759/cureus.67654. Licensed under CC BY 4.0. Reworded by Mess."
+   "Tanvir F, Nijjar GS, Aulakh SK et al. Gastroesophageal Reflux Disease: New Insights and Treatment Approaches. Cureus. 2024. https://doi.org/10.7759/cureus.67654. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Hidradenitis suppurativa": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Hidradenitis suppurativa starts with a blocked hair follicle that ruptures and inflames; it is not primarily an infection.",
+  "steps": [
+   {
+    "h": "Blocked follicles",
+    "bridge": "Hidradenitis suppurativa is a chronic inflammatory skin disease.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "The primary defect is a blocked hair follicle, followed by rupture and an immune response.",
+      "src": "Scala 2021"
+     },
+     {
+      "t": "The cycle of inflammation finally results in pain, pus, tissue destruction and scarring.",
+      "src": "Scala 2021"
+     },
+     {
+      "t": "It is not infectious and is not linked to poor hygiene.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Who gets it",
+    "bridge": "It usually starts around puberty, but can occur at any age after it.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Smoking and obesity are strongly associated with it and make symptoms worse.",
+      "src": "NHS"
+     },
+     {
+      "t": "In rare cases it may be linked to Crohn's disease, particularly around the groin and near the anus.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Recognising it",
+    "bridge": "Look for painful, returning lumps in skin folds.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Usual sites: groin, bottom, breasts and armpits.",
+      "src": "NHS"
+     },
+     {
+      "t": "A mixture of boil-like lumps, blackheads, cysts, scarring and channels that leak pus.",
+      "src": "NHS"
+     },
+     {
+      "t": "Sinus tracts can form under the skin and leak pus onto the surface.",
+      "src": "NHS"
+     },
+     {
+      "t": "It could be mistaken for acne or ingrown hairs.",
+      "src": "NHS"
+     },
+     {
+      "t": "It seems to be under-recognised, with a significant delay in diagnosis.",
+      "src": "Mendes-Bastos 2024"
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis and stage",
+    "bridge": "There is no definitive test.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "The diagnosis rests on typical lesions, typical locations and chronicity.",
+      "src": "Scala 2021"
+     },
+     {
+      "t": "A swab of an infected area may help: the condition is not usually associated with the bacteria that cause skin infections.",
+      "src": "NHS"
+     },
+     {
+      "t": "Mildest Hurley stage: isolated abscesses without sinus tracts or scarring.",
+      "src": "Mendes-Bastos 2024"
+     },
+     {
+      "t": "Most severe Hurley stage: many interconnected tracts with no normal skin in between.",
+      "src": "Mendes-Bastos 2024"
+     }
+    ]
+   },
+   {
+    "h": "Treatment by severity",
+    "bridge": "Early disease may be controlled with medicine; severe or persistent disease may need surgery.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "For everyone: stop smoking, lose weight if overweight, use an antiseptic wash, wear loose clothes and avoid shaving affected skin.",
+      "src": "NHS"
+     },
+     {
+      "t": "Mild, sporadic lesions: treatment aimed at the lesion, such as topical clindamycin or minor surgery.",
+      "src": "Mendes-Bastos 2024"
+     },
+     {
+      "t": "Low-dose antibiotics such as lymecycline or doxycycline may be used to prevent inflammation.",
+      "src": "NHS"
+     },
+     {
+      "t": "Severe disease: clindamycin with rifampicin can be effective.",
+      "src": "NHS"
+     },
+     {
+      "t": "Severe disease: adalimumab or infliximab can be useful, usually only from a dermatologist when other treatments do not work.",
+      "src": "NHS"
+     },
+     {
+      "t": "Surgery may be considered when medicine cannot control it.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Living with it",
+    "bridge": "It can persist for many years.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Constant pain and dressings can affect quality of life and lead to depression.",
+      "src": "NHS"
+     },
+     {
+      "t": "Retinoids such as acitretin cannot be taken during pregnancy, and only dermatologists prescribe them.",
+      "src": "NHS"
+     },
+     {
+      "t": "Acitretin carries a significant risk of birth defects even years after stopping, so it should be avoided in anyone who could become pregnant.",
+      "src": "Arcuri 2023"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "The diagnosis rests on typical lesions, typical locations and chronicity.",
+   "It is not infectious and is not linked to poor hygiene.",
+   "Adalimumab is usually only used by a dermatologist when other treatments do not work."
+  ],
+  "gaps": [
+   "Which newer biologics are offered in the UK",
+   "How long each antibiotic course lasts",
+   "Which blood tests and checks to do for linked conditions",
+   "Which treatments are suitable in pregnancy"
+  ],
+  "sources": [
+   "Scala E, Cacciapuoti S, Garzorz-Stark N et al. Hidradenitis Suppurativa: Where We Are and Where We Are Going. Cells. 2021. https://doi.org/10.3390/cells10082094. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Mendes-Bastos P, Benhadou F, Venturini M et al. Biologic drugs in hidradenitis suppurativa: what does the GP have to know? A narrative review. Frontiers in Medicine. 2024. https://doi.org/10.3389/fmed.2024.1403455. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Arcuri D, Ramchatesingh B, Lagacé F et al. Pharmacological Agents Used in the Prevention and Treatment of Actinic Keratosis: A Review. International Journal of Molecular Sciences. 2023. https://doi.org/10.3390/ijms24054989. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Hip fracture": {
@@ -19085,6 +25858,158 @@ const DRAFTS = {
    "Tarazona-Santabalbina FJ, Ojeda-Thies C, Figueroa Rodríguez J et al. Orthogeriatric Management: Improvements in Outcomes during Hospital Admission Due to Hip Fracture. International Journal of Environmental Research and Public Health. 2021. https://doi.org/10.3390/ijerph18063049. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Hospital-acquired infections": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Hospital-acquired infections mostly follow devices, surgery or antibiotics, and clean hands and fewer devices prevent them.",
+  "steps": [
+   {
+    "h": "What makes hospitals risky",
+    "bridge": "Hospitals bring ill people, devices and resistant bacteria together.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "These are infections that occur while a patient is receiving care in a hospital or other healthcare facility.",
+      "src": "Ananda 2022"
+     },
+     {
+      "t": "Common bacteria include Staphylococcus aureus, including MRSA, Escherichia coli and enterococci.",
+      "src": "Ananda 2022"
+     },
+     {
+      "t": "The most common causes include catheters, surgical procedures and mechanical ventilation.",
+      "src": "Ananda 2022"
+     },
+     {
+      "t": "Organisms shed by patients or staff settle on sites in the hospital, where they survive for days.",
+      "src": "Ananda 2022"
+     }
+    ]
+   },
+   {
+    "h": "Where infection shows up",
+    "bridge": "The site often matches the device or treatment.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Catheter-associated urinary tract infection is one of the most common healthcare-associated infections.",
+      "src": "Westgeest 2024"
+     },
+     {
+      "t": "New confusion, a change in behaviour or worse incontinence may suggest a urinary tract infection, though confusion has many other causes.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Those causes include other infections, dehydration, metabolic disturbance, respiratory failure, urinary retention, constipation and drugs.",
+      "src": "Cocks 2016"
+     },
+     {
+      "t": "An endotracheal tube is a significant risk factor for ventilator-associated pneumonia.",
+      "src": "Miron 2024"
+     },
+     {
+      "t": "C. difficile infection commonly causes diarrhoea, a high temperature and stomach ache.",
+      "src": "NHS"
+     },
+     {
+      "t": "If MRSA spreads to the blood or lungs, symptoms may include shivering, difficulty breathing and confusion.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Proving it",
+    "bridge": "Bacteria in a sample do not always mean infection.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Many older adults with catheters may have bacteria in the urine without an infection.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Unnecessary urine samples often lead to antibiotics that the person did not need.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "For ventilator-associated pneumonia, cultures from the lower respiratory tract are a cornerstone of diagnosis.",
+      "src": "Miron 2024"
+     },
+     {
+      "t": "Norovirus also causes diarrhoea and vomiting, and is highly infectious.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "Treatment",
+    "bridge": "Treat the infection, then narrow or stop the antibiotics.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "The first antibiotics for hospital-acquired pneumonia are chosen by severity and the risk of resistant organisms, then guided by culture results.",
+      "src": "Miron 2024"
+     },
+     {
+      "t": "In critically ill patients, antibiotics should be changed to match culture results, to avoid overuse.",
+      "src": "Miron 2024"
+     },
+     {
+      "t": "For C. difficile, other antibiotics are stopped if possible, and one that treats it is given.",
+      "src": "NHS"
+     },
+     {
+      "t": "People with C. difficile infection should not take loperamide unless a healthcare professional advises it.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Removing an infected catheter, with its biofilm, may prevent recurrence.",
+      "src": "Westgeest 2024"
+     }
+    ]
+   },
+   {
+    "h": "Stopping the spread",
+    "bridge": "Most prevention is simple and done at the bedside.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Hands are cleaned before touching a patient or an aseptic procedure, and after contact with a patient or their surroundings.",
+      "src": "Ji 2024"
+     },
+     {
+      "t": "Soap and water are necessary to remove C. difficile spores.",
+      "src": "Sinnathamby 2023"
+     },
+     {
+      "t": "People due to have surgery may be offered a screening test for MRSA.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Ask every day whether a catheter or line is still needed.",
+   "New diarrhoea after antibiotics may be C. difficile infection.",
+   "Use soap and water, not gel, after contact with C. difficile."
+  ],
+  "gaps": [
+   "Which antibiotics are used for hospital-acquired pneumonia in the UK",
+   "How surgical wound infection is treated",
+   "How infections from drips and central lines are managed",
+   "What a ward does in an outbreak"
+  ],
+  "sources": [
+   "Ananda T, Modi A, Chakraborty I et al. Nosocomial Infections and Role of Nanotechnology. Bioengineering. 2022. https://doi.org/10.3390/bioengineering9020051. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Westgeest AC, van Uhm JI, Pattacini L et al. “Catheter replacement in catheter-associated urinary tract infection: current state of evidence “. European Journal of Clinical Microbiology & Infectious Diseases. 2024. https://doi.org/10.1007/s10096-024-04878-9. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Cocks H, Ah-See K, Capel M et al. Palliative and supportive care in head and neck cancer: United Kingdom National Multidisciplinary Guidelines. The Journal of Laryngology and Otology. 2016. https://doi.org/10.1017/S0022215116000633. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Miron M, Blaj M, Ristescu AI et al. Hospital-Acquired Pneumonia and Ventilator-Associated Pneumonia: A Literature Review. Microorganisms. 2024. https://doi.org/10.3390/microorganisms12010213. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Ji B, Ye W. Prevention and control of hospital-acquired infections with multidrug-resistant organism: A review. Medicine. 2024. https://doi.org/10.1097/MD.0000000000037018. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Sinnathamby ES, Mason JW, Flanagan CJ et al. Clostridioides difficile Infection: A Clinical Review of Pathogenesis, Clinical Considerations, and Treatment Strategies. Cureus. 2023. https://doi.org/10.7759/cureus.51167. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Huntington's disease": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -19157,6 +26082,7 @@ const DRAFTS = {
    },
    {
     "h": "The genetic test",
+    "bridge": "Adults with symptoms, or with an affected parent, can choose to have a genetic test.",
     "section": "Investigations",
     "pts": [
      {
@@ -19229,6 +26155,169 @@ const DRAFTS = {
   ],
   "sources": [
    "Kim A, Lalonde K, Truesdell A et al. New Avenues for the Treatment of Huntington’s Disease. International Journal of Molecular Sciences. 2021. https://doi.org/10.3390/ijms22168363. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Hydrocele": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A hydrocele is fluid around the testis, a varicocele is widened veins, and an epididymal cyst sits on the epididymis; a solid testicular lump suggests a tumour.",
+  "steps": [
+   {
+    "h": "Fluid, veins or cyst",
+    "bridge": "Three common swellings come from three different structures.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Hydrocele: serous fluid between the two layers of the tunica vaginalis.",
+      "src": "Pogorelić 2024"
+     },
+     {
+      "t": "Varicocele: widened or twisted veins of the pampiniform plexus.",
+      "src": "Franco 2023"
+     },
+     {
+      "t": "In children, a hydrocele is mainly caused by a congenital patent processus vaginalis.",
+      "src": "Pogorelić 2024"
+     },
+     {
+      "t": "Varicocele is most often on the left, where the vein drains at a right angle into the left renal vein.",
+      "src": "Napolitano 2022"
+     }
+    ]
+   },
+   {
+    "h": "What each one feels like",
+    "bridge": "The history and the feel give the first clues.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Hydrocele: most often a painless scrotal swelling.",
+      "src": "Lam Shin Cheung 2026"
+     },
+     {
+      "t": "Varicocele: may feel like a \"bag of worms\", with dull aching or throbbing.",
+      "src": "Lam Shin Cheung 2026"
+     },
+     {
+      "t": "Epididymal cyst: most common at the head of the epididymis.",
+      "src": "Lam Shin Cheung 2026"
+     },
+     {
+      "t": "Extra symptoms with a hydrocele may point to inflammation, infection, injury or a tumour.",
+      "src": "Lam Shin Cheung 2026"
+     }
+    ]
+   },
+   {
+    "h": "Rule out danger",
+    "bridge": "Some serious causes also start as a lump or swelling.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Seminoma typically presents as painless scrotal swelling or a palpable lump.",
+      "src": "Lam Shin Cheung 2026"
+     },
+     {
+      "t": "Testicular torsion is a surgical emergency: a twisted cord cuts off the blood supply to the testis.",
+      "src": "Lam Shin Cheung 2026"
+     },
+     {
+      "t": "Sudden, severe testicular pain, or pain with nausea or vomiting, needs hospital care as soon as possible.",
+      "src": "NHS"
+     },
+     {
+      "t": "An indirect inguinal hernia can contain abdominal contents, such as bowel.",
+      "src": "Lam Shin Cheung 2026"
+     }
+    ]
+   },
+   {
+    "h": "Torch, then ultrasound",
+    "bridge": "The key question is whether the lump is fluid or solid.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Assessment may include feeling the testicles, shining a torch through the scrotum and referral for ultrasound.",
+      "src": "NHS"
+     },
+     {
+      "t": "Simple hydrocele: a black (anechoic) collection beside the testis with no blood flow.",
+      "src": "Lam Shin Cheung 2026"
+     },
+     {
+      "t": "Tumour: typically a solid lesion with blood flow.",
+      "src": "Lam Shin Cheung 2026"
+     },
+     {
+      "t": "Varicocele: wide, tube-like veins that widen further with a Valsalva manoeuvre.",
+      "src": "Lam Shin Cheung 2026"
+     },
+     {
+      "t": "In hydrocele, ultrasound also helps to look for a testicular mass or inflammation.",
+      "src": "Lam Shin Cheung 2026"
+     }
+    ]
+   },
+   {
+    "h": "Often no treatment",
+    "bridge": "Treatment depends on symptoms and cause.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Small hydroceles without symptoms are managed by watching and waiting.",
+      "src": "Lam Shin Cheung 2026"
+     },
+     {
+      "t": "In children, they often disappear on their own, so most surgeons may avoid early surgery unless a hernia cannot be excluded.",
+      "src": "Pogorelić 2024"
+     },
+     {
+      "t": "A painful or very big swelling may be referred for an operation.",
+      "src": "NHS"
+     },
+     {
+      "t": "Most epididymal cysts need no further treatment.",
+      "src": "Lam Shin Cheung 2026"
+     }
+    ]
+   },
+   {
+    "h": "Varicocele and fertility",
+    "bridge": "This is the swelling most linked to fertility.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "It may damage sperm production and the growth of the affected testis.",
+      "src": "Franco 2023"
+     },
+     {
+      "t": "Whether to treat it for infertility remains controversial.",
+      "src": "Franco 2023"
+     },
+     {
+      "t": "European guidelines advise against treatment when semen analysis is normal or the varicocele is subclinical.",
+      "src": "Franco 2023"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Hydrocele is most often a painless swelling, but a tumour can present in the same way.",
+   "Sudden, severe testicular pain needs hospital care as soon as possible.",
+   "Small hydroceles without symptoms can be watched."
+  ],
+  "gaps": [
+   "Aspiration of hydroceles",
+   "A new varicocele on the right side",
+   "The age at which boys are offered surgery",
+   "Tropical causes, such as filarial infection"
+  ],
+  "sources": [
+   "Pogorelić Z, Stanić P, Bašković M. Comparison of Percutaneous Internal Ring Suturing (PIRS) versus Open Ligation of the Patent Processus Vaginalis for the Treatment of Communicating Pediatric Hydrocele. Children. 2024. https://doi.org/10.3390/children11040437. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Franco A, Proietti F, Palombi V et al. Varicocele: To Treat or Not to Treat?. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12124062. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Napolitano L, Pandolfo SD, Aveta A et al. The Management of Clinical Varicocele: Robotic Surgery Approach. Frontiers in Reproductive Health. 2022. https://doi.org/10.3389/frph.2022.791330. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Lam Shin Cheung J, Bhaduri M. A sound approach to stay on the ball—a review of scrotal pathologies on ultrasound imaging. The British Journal of Radiology. 2026. https://doi.org/10.1093/bjr/tqag063. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
@@ -19387,6 +26476,152 @@ const DRAFTS = {
    "Shaikh S, Nagendra L, Shaikh S et al. Adrenal Failure: An Evidence-Based Diagnostic Approach. Diagnostics. 2023. https://doi.org/10.3390/diagnostics13101812. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Hydronephrosis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Hydronephrosis is a swollen kidney, usually from a blockage to urine flow; treatment is to drain it and then treat the cause.",
+  "steps": [
+   {
+    "h": "A swollen collecting system",
+    "bridge": "Hydronephrosis is widening of the renal pelvis, the calyces or both.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "The usual cause is a blockage, such as kidney stones, an enlarged prostate, a tumour, a blood clot or ureteric injury.",
+      "src": "NHS"
+     },
+     {
+      "t": "Urine backs up into the kidney, distending the collecting system and causing nephropathy.",
+      "src": "Ilgi 2020"
+     },
+     {
+      "t": "In pregnancy, the growing uterus and progesterone commonly cause physiological hydronephrosis.",
+      "src": "Weerapolchai 2026"
+     },
+     {
+      "t": "Obstruction causes acute kidney injury when both sides are blocked, or one side in a person with a single kidney.",
+      "src": "Feliciangeli 2024"
+     }
+    ]
+   },
+   {
+    "h": "Symptoms",
+    "bridge": "Hydronephrosis may cause pain in the back, side or abdomen.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Urinary frequency or difficulty, cloudy or bloody urine, and fever can also occur.",
+      "src": "NHS"
+     },
+     {
+      "t": "Flank pain, fever with chills or rigors, and pus cells in the urine suggest an infected, obstructed kidney.",
+      "src": "Latcu 2026"
+     },
+     {
+      "t": "In pyelonephritis, by contrast, the collecting system is not significantly obstructed.",
+      "src": "Latcu 2026"
+     }
+    ]
+   },
+   {
+    "h": "Imaging",
+    "bridge": "Tests look for infection, an enlarged prostate and a blockage.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Ultrasound is quick, easy to get and free of radiation.",
+      "src": "Feliciangeli 2024"
+     },
+     {
+      "t": "Non-contrast CT is the standard test for obstruction, showing widening above the blockage.",
+      "src": "Feliciangeli 2024"
+     },
+     {
+      "t": "Slight dilatation on ultrasound does not always mean obstruction.",
+      "src": "Weerapolchai 2026"
+     },
+     {
+      "t": "Significant obstruction can be present without hydronephrosis.",
+      "src": "Feliciangeli 2024"
+     },
+     {
+      "t": "A negative midstream urine culture does not exclude infection above the blockage.",
+      "src": "Latcu 2026"
+     }
+    ]
+   },
+   {
+    "h": "Drain, then treat the cause",
+    "bridge": "In adults, the first treatment is usually to drain the urine.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Bladder outlet blockage should be relieved with a urinary catheter; a suprapubic catheter should be considered if this fails.",
+      "src": "Weerapolchai 2026"
+     },
+     {
+      "t": "Upper tract blockage is usually relieved with a ureteric stent; nephrostomy should be considered if this is not feasible.",
+      "src": "Weerapolchai 2026"
+     },
+     {
+      "t": "Urgent drainage is needed for urosepsis, pyonephrosis, a single kidney, blockage on both sides, previous chronic kidney disease or hyperkalaemia.",
+      "src": "Weerapolchai 2026"
+     }
+    ]
+   },
+   {
+    "h": "Complications",
+    "bridge": "Untreated or severe hydronephrosis can damage the kidneys and may eventually cause kidney failure.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Pyonephrosis is pus under pressure in an obstructed kidney; it is an emergency that can progress to septic shock.",
+      "src": "Latcu 2026"
+     },
+     {
+      "t": "After the obstruction is relieved, a large diuresis can cause dehydration and electrolyte imbalance.",
+      "src": "Weerapolchai 2026"
+     },
+     {
+      "t": "Weight, fluid status, urine output and electrolytes should be monitored in patients at risk.",
+      "src": "Weerapolchai 2026"
+     }
+    ]
+   },
+   {
+    "h": "Before birth",
+    "bridge": "Hydronephrosis in an unborn baby is usually found at the routine mid-pregnancy scan.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "It usually needs no treatment, and often improves during pregnancy or after birth.",
+      "src": "NHS"
+     },
+     {
+      "t": "Hydronephrosis that is treated promptly does not usually cause long-term problems.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Fever with an obstructed kidney needs urgent drainage as well as antibiotics.",
+   "A normal-looking collecting system does not exclude obstruction.",
+   "Watch fluid balance and electrolytes after the blockage is relieved."
+  ],
+  "gaps": [
+   "Grading",
+   "Stent or nephrostomy in sepsis",
+   "Follow-up of children"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Ilgi M, Bayar G, Abdullayev E et al. Rare Causes of Hydronephrosis in Adults and Diagnosis Algorithm: Analysis of 100 Cases During 15 Years. Cureus. 2020. https://doi.org/10.7759/cureus.8226. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Weerapolchai K, Lumlertgul N, Srisawat N et al. Acute kidney injury in urological conditions. Asian Biomedicine: Research, Reviews and News. 2026. https://doi.org/10.2478/abm-2026-0002. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Feliciangeli V, Noce A, Montalto G et al. Non-dilated obstructive nephropathy. Clinical Kidney Journal. 2024. https://doi.org/10.1093/ckj/sfae249. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Latcu S, Novacescu D, Baloi A et al. Pyonephrosis—An Updated Morphological Glimpse into the Contemporary Management of an Immemorial Pathology: A Narrative Review. Diagnostics. 2026. https://doi.org/10.3390/diagnostics16203334. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Hydroxocobalamin": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -19470,7 +26705,12 @@ const DRAFTS = {
    },
    {
     "h": "Not missing nerve damage",
+    "bridge": "Nerve symptoms from vitamin B12 deficiency need treatment as soon as possible, as well as referral to a haematologist.",
     "pts": [
+     {
+      "t": "Prompt treatment helps to avoid permanent nerve symptoms.",
+      "src": "GOV.UK"
+     },
      {
       "t": "Nerve damage can occur without anaemia or large red blood cells.",
       "src": "Azzini 2021"
@@ -19499,7 +26739,8 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
-   "Jin W, Huang D, Guo J et al. Evidence for Hydroxocobalamin in Cyanide Toxicity Caused by Smoke Inhalation: An Updated Systematic Review. Emergency Medicine International. 2025. https://doi.org/10.1155/emmi/1779752. Licensed under CC BY 4.0. Reworded by Mess."
+   "Jin W, Huang D, Guo J et al. Evidence for Hydroxocobalamin in Cyanide Toxicity Caused by Smoke Inhalation: An Updated Systematic Review. Emergency Medicine International. 2025. https://doi.org/10.1155/emmi/1779752. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
  "Hydroxychloroquine": {
@@ -19887,6 +27128,10 @@ const DRAFTS = {
       "src": "Gerede 2025"
      },
      {
+      "t": "Electrolyte disturbances such as low potassium are linked to ventricular arrhythmias and QT prolongation, so correcting them matters.",
+      "src": "Gerede 2025"
+     },
+     {
       "t": "After admission, patients should be discharged only once they can tolerate adequate oral nutrition, hydration and antiemetic treatment.",
       "src": "Martin 2026"
      }
@@ -19917,11 +27162,15 @@ const DRAFTS = {
     "section": "Complications",
     "pts": [
      {
-      "t": "Wernicke's encephalopathy is underdiagnosed, because its symptoms are not specific.",
+      "t": "They may raise the risk of Wernicke's encephalopathy and venous thrombosis.",
       "src": "Gerede 2025"
      },
      {
-      "t": "Case reports describe ventricular arrhythmias and QT prolongation, often linked to electrolyte abnormalities such as hypokalaemia.",
+      "t": "Correcting a low sodium too quickly can cause osmotic demyelination, with severe damage to the nervous system.",
+      "src": "Al Zaman 2025"
+     },
+     {
+      "t": "Wernicke's encephalopathy is underdiagnosed, because its symptoms are not specific.",
       "src": "Gerede 2025"
      },
      {
@@ -19953,7 +27202,8 @@ const DRAFTS = {
   "sources": [
    "Martin K, Legg R. Hyperemesis gravidarum and the dental patient. British Dental Journal. 2026. https://doi.org/10.1038/s41415-026-9534-9. Licensed under CC BY 4.0. Reworded by Mess.",
    "Gerede A, Stavros S, Moustakli E et al. Hyperemesis in Pregnancy: Complications and Treatment. Medical Sciences. 2025. https://doi.org/10.3390/medsci13030132. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Contains public sector information licensed under the Open Government Licence v3.0."
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Al Zaman K, Alhebsi AA, Almheiri A et al. Syndrome of Inappropriate Antidiuretic Hormone (SIADH) in Chronic Respiratory Diseases: A Comprehensive Review. Cureus. 2025. https://doi.org/10.7759/cureus.77407. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Hyperkalaemia": {
@@ -20530,6 +27780,163 @@ const DRAFTS = {
    "Wang Z, Yu X. Hyperparathyroidism: current concepts in diagnosis and surgical treatment. Frontiers in Endocrinology. 2026. https://doi.org/10.3389/fendo.2026.1809252. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Bandeira F, Nóbrega JdM, de Oliveira LB et al. Medical management of primary hyperparathyroidism. Archives of Endocrinology and Metabolism. 2022. https://doi.org/10.20945/2359-3997000000558. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Hypertensive retinopathy": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "High blood pressure damages retinal vessels; when it is severely raised, haemorrhages, cotton wool spots or a swollen disc in both eyes mean malignant hypertension.",
+  "steps": [
+   {
+    "h": "What pressure does to the retina",
+    "bridge": "The retina shows damage to small vessels directly.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Hypertensive retinopathy is caused by a long-term or sudden rise in blood pressure.",
+      "src": "Zabochnicki 2026"
+     },
+     {
+      "t": "Cotton wool spots are caused by focal ischaemia of the nerve fibre layer.",
+      "src": "Mishra 2022"
+     },
+     {
+      "t": "Breakdown of the blood-retinal barrier results in haemorrhages, exudates and macular oedema.",
+      "src": "Mishra 2022"
+     },
+     {
+      "t": "Secondary causes, such as kidney disease and stopping medication, can lead to hypertensive crisis.",
+      "src": "Kulkarni 2022"
+     }
+    ]
+   },
+   {
+    "h": "What the patient notices",
+    "bridge": "Often nothing, until the damage is advanced.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "In the early and moderate stages, people may have no symptoms.",
+      "src": "Zabochnicki 2026"
+     },
+     {
+      "t": "Untreated, it may cause disturbed vision or, more rarely, loss of vision.",
+      "src": "Zabochnicki 2026"
+     },
+     {
+      "t": "High blood pressure rarely causes headaches or blurred vision.",
+      "src": "NHS"
+     },
+     {
+      "t": "Sudden loss of sight in one or both eyes needs emergency care.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Reading the fundus",
+    "bridge": "The signs move from the vessels to the retina and then the disc.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "The mild stage has arterial narrowing, arteriovenous nipping and silver wire vessels.",
+      "src": "Zabochnicki 2026"
+     },
+     {
+      "t": "The moderate stage has haemorrhages, microaneurysms, cotton wool spots and exudates.",
+      "src": "Zabochnicki 2026"
+     },
+     {
+      "t": "The malignant stage adds swelling of the optic disc.",
+      "src": "Zabochnicki 2026"
+     },
+     {
+      "t": "Malignant hypertension means severe hypertension with advanced retinopathy, typically in both eyes.",
+      "src": "Kulkarni 2022"
+     },
+     {
+      "t": "Without the typical picture in both eyes, a hypertensive emergency must not be missed.",
+      "src": "Mishra 2022"
+     },
+     {
+      "t": "In papilloedema, blood pressure must be measured to exclude malignant hypertension.",
+      "src": "Mollan 2018"
+     }
+    ]
+   },
+   {
+    "h": "Looking beyond the eye",
+    "bridge": "The same damage may affect other organs.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Fundoscopy should be done in all patients presenting with severely raised blood pressure.",
+      "src": "Kulkarni 2022"
+     },
+     {
+      "t": "There may be no eye changes, even when other organs show damage.",
+      "src": "Kulkarni 2022"
+     },
+     {
+      "t": "A urine dipstick for blood and protein is important.",
+      "src": "Kulkarni 2022"
+     },
+     {
+      "t": "Untreated malignant hypertension typically causes widespread vessel damage, including kidney failure.",
+      "src": "Kulkarni 2022"
+     }
+    ]
+   },
+   {
+    "h": "Lowering the pressure",
+    "bridge": "The speed matters as much as the target.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Without life-threatening organ damage, blood pressure should be reduced gradually, with oral rather than intravenous treatment.",
+      "src": "Kulkarni 2022"
+     },
+     {
+      "t": "In malignant hypertension, a period of observation at the start of oral treatment is usually beneficial.",
+      "src": "Kulkarni 2022"
+     },
+     {
+      "t": "In uncomplicated malignant hypertension, oral treatment is by far safer than intravenous treatment.",
+      "src": "Kulkarni 2022"
+     },
+     {
+      "t": "Short-acting nifedipine must not be used.",
+      "src": "Kulkarni 2022"
+     },
+     {
+      "t": "Rapid lowering can be more damaging than no change at all.",
+      "src": "Kulkarni 2022"
+     },
+     {
+      "t": "The eye changes usually regress with treatment.",
+      "src": "Kulkarni 2022"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Look at the fundus in anyone with severely raised blood pressure.",
+   "With severely raised blood pressure, haemorrhages, cotton wool spots or disc swelling in both eyes mean malignant hypertension.",
+   "Lower the pressure gradually, unless there is an emergency."
+  ],
+  "gaps": [
+   "Which blood pressure readings need same-day assessment",
+   "When an eye specialist should follow up",
+   "Whether routine eye checks help in hypertension",
+   "Which intravenous drugs are used in an emergency"
+  ],
+  "sources": [
+   "Zabochnicki M, Łebek-Szatańska A, Łazicka-Gałecka M et al. Adaptive Optics RTX1 Imaging for Early Detection of Retinal Vascular Remodeling in Hypertensive Retinopathy: A Review. Journal of Clinical Medicine. 2026. https://doi.org/10.3390/jcm15093376. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Mishra P, Dash N, Sahu SK et al. Malignant Hypertension and the Role of Ophthalmologists: A Review Article. Cureus. 2022. https://doi.org/10.7759/cureus.27140. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Kulkarni S, Glover M, Kapil V et al. Management of hypertensive crisis: British and Irish Hypertension Society Position document. Journal of Human Hypertension. 2022. https://doi.org/10.1038/s41371-022-00776-9. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Mollan SP, Davies B, Silver NC et al. Idiopathic intracranial hypertension: consensus guidelines on management. Journal of Neurology, Neurosurgery, and Psychiatry. 2018. https://doi.org/10.1136/jnnp-2017-317440. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Hyperthyroidism": {
@@ -21126,6 +28533,466 @@ const DRAFTS = {
    "Koumpis E, Florentin M, Hatzimichael E et al. Hyponatremia in Patients with Hematologic Diseases. Journal of Clinical Medicine. 2020. https://doi.org/10.3390/jcm9113721. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Hypopituitarism": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Hypopituitarism is low secretion of one or more pituitary hormones; adequate cortisol must be assured before levothyroxine is started.",
+  "steps": [
+   {
+    "h": "Losing the pituitary signals",
+    "bridge": "Hypopituitarism is low secretion of one or more anterior pituitary hormones, with or without posterior involvement.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "In adults, pituitary tumours or their treatment are the largest group of causes.",
+      "src": "Iglesias 2024"
+     },
+     {
+      "t": "A tumour can compress normal pituitary tissue, disturb its blood supply, inflame it or damage pathways from the hypothalamus.",
+      "src": "Iglesias 2024"
+     },
+     {
+      "t": "Other causes include cranial irradiation, brain injury, autoimmune disease and immune checkpoint inhibitors.",
+      "src": "Iglesias 2024"
+     },
+     {
+      "t": "Sheehan's syndrome is pituitary necrosis after postpartum haemorrhage, with absent periods and failure to lactate.",
+      "src": "Iglesias 2024"
+     }
+    ]
+   },
+   {
+    "h": "What goes missing in each axis",
+    "bridge": "In hypopituitarism the picture depends on which hormones are missing.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Chronic ACTH deficiency: weakness, poor appetite, nausea, vomiting, weight loss, pale skin and hypoglycaemia.",
+      "src": "Iglesias 2024"
+     },
+     {
+      "t": "Hyponatraemia is common, but hyperkalaemia does not occur, because the aldosterone system still works.",
+      "src": "Iglesias 2024"
+     },
+     {
+      "t": "TSH deficiency is usually similar to primary hypothyroidism, but milder.",
+      "src": "Iglesias 2024"
+     },
+     {
+      "t": "Women: infrequent or absent periods, infertility and loss of libido.",
+      "src": "Iglesias 2024"
+     },
+     {
+      "t": "Men: erectile dysfunction, low libido, less muscle and bone, and impaired fertility.",
+      "src": "Iglesias 2024"
+     },
+     {
+      "t": "Growth hormone deficiency: short stature in children; less muscle and more body fat in adults.",
+      "src": "Iglesias 2024"
+     }
+    ]
+   },
+   {
+    "h": "Two emergencies",
+    "bridge": "Pituitary apoplexy and adrenal crisis are both life-threatening.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Apoplexy: sudden headache with vomiting, visual disturbance and neurological symptoms, including reduced consciousness.",
+      "src": "Alexandraki 2019"
+     },
+     {
+      "t": "Acute ACTH deficiency may cause hypotension, reduced consciousness and even circulatory shock.",
+      "src": "Iglesias 2024"
+     },
+     {
+      "t": "Adrenal crisis is seen particularly with serious infection, acute stress, surgery or trauma.",
+      "src": "Alexandraki 2019"
+     }
+    ]
+   },
+   {
+    "h": "Measure the hormone and its target",
+    "bridge": "In suspected hypopituitarism, pituitary hormones are measured alongside the hormones they control.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Pairs include ACTH with cortisol, TSH with free thyroxine, and FSH and LH with testosterone or oestradiol; add prolactin, growth hormone and insulin-like growth factor.",
+      "src": "Iglesias 2024"
+     },
+     {
+      "t": "A low morning cortisol, confirmed on a second sample, with a normal or low ACTH is highly suggestive of secondary adrenal insufficiency.",
+      "src": "Iglesias 2024"
+     },
+     {
+      "t": "A low free thyroxine with a low, normal or slightly raised TSH usually confirms central hypothyroidism.",
+      "src": "Iglesias 2024"
+     },
+     {
+      "t": "Stimulation tests are often necessary for the ACTH and growth hormone axes.",
+      "src": "Iglesias 2024"
+     }
+    ]
+   },
+   {
+    "h": "Cortisol first",
+    "bridge": "Hydrocortisone is the glucocorticoid of choice for central adrenal insufficiency.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Suspected crisis: take blood for cortisol, give hydrocortisone by vein or muscle at once, then rapid intravenous isotonic saline.",
+      "src": "Alexandraki 2019"
+     },
+     {
+      "t": "Start levothyroxine only after cortisol secretion is confirmed or adequate hydrocortisone is being given.",
+      "src": "Iglesias 2024"
+     },
+     {
+      "t": "Levothyroxine may lower blood cortisol, because thyroid hormones speed its breakdown in the liver.",
+      "src": "Iglesias 2024"
+     },
+     {
+      "t": "Mineralocorticoid replacement is not needed in ACTH deficiency.",
+      "src": "Iglesias 2024"
+     },
+     {
+      "t": "Sick-day rules suggest a higher glucocorticoid dose for a few days during minor illness.",
+      "src": "Alexandraki 2019"
+     }
+    ]
+   },
+   {
+    "h": "Then the other hormones",
+    "bridge": "In hypopituitarism, thyroid and sex hormones are replaced after cortisol has been made safe.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "In central hypothyroidism, monitor free thyroxine; TSH is not useful.",
+      "src": "Iglesias 2024"
+     },
+     {
+      "t": "Hypogonadism: testosterone in men, or oestradiol and progesterone in premenopausal women. If fertility is wanted, gonadotrophins or gonadotrophin-releasing hormone are used.",
+      "src": "Iglesias 2024"
+     },
+     {
+      "t": "Vasopressin deficiency may be masked by adrenal insufficiency and uncovered once glucocorticoids are started.",
+      "src": "Iglesias 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Hyperkalaemia does not occur in secondary adrenal insufficiency.",
+   "A normal TSH does not exclude central hypothyroidism when free thyroxine is low.",
+   "In hypopituitarism, replace cortisol before thyroid hormone."
+  ],
+  "gaps": [
+   "Hormone cut-offs for each axis",
+   "Daily hydrocortisone and levothyroxine doses",
+   "How stimulation tests are done",
+   "When to operate for pituitary apoplexy"
+  ],
+  "sources": [
+   "Iglesias P, Ezzat S. An Update on Advances in Hypopituitarism: Etiology, Diagnosis, and Current Management. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13206161. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Alexandraki KI, Grossman AB. Management of Hypopituitarism. Journal of Clinical Medicine. 2019. https://doi.org/10.3390/jcm8122153. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Hyposplenism": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Without a working spleen, encapsulated bacteria can cause sudden overwhelming infection, so prevention lasts for life and fever is an emergency.",
+  "steps": [
+   {
+    "h": "What the spleen does",
+    "bridge": "The spleen normally fights germs in the blood and filters out old or damaged red cells.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Without it the body loses an opsonising filter and splenic macrophages, and makes immunoglobulin late and poorly.",
+      "src": "Tahir 2020"
+     },
+     {
+      "t": "Sepsis is then more likely to be from encapsulated organisms, which resist phagocytosis better.",
+      "src": "Tahir 2020"
+     },
+     {
+      "t": "The most common is Streptococcus pneumoniae.",
+      "src": "Tahir 2020"
+     },
+     {
+      "t": "Neisseria meningitidis and Haemophilus influenzae type b are also common causes.",
+      "src": "Tahir 2020"
+     }
+    ]
+   },
+   {
+    "h": "Why the spleen is missing or not working",
+    "bridge": "The spleen can be removed, or it can stop working because of another disease.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Common reasons for splenectomy are trauma and blood disorders such as immune thrombocytopenia and hereditary spherocytosis.",
+      "src": "Tahir 2020"
+     },
+     {
+      "t": "Coeliac disease and haemoglobinopathies such as sickle cell disease can come with splenic dysfunction and need the same extra vaccines.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Overwhelming infection is a greater risk in very young children, after trauma or malignant conditions, and with weakened immunity.",
+      "src": "Tahir 2020"
+     }
+    ]
+   },
+   {
+    "h": "The clue on the blood film",
+    "bridge": "Howell-Jolly bodies on a blood smear suggest hyposplenism in adults with coeliac disease.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "A working spleen can remove these inclusions from red cells without destroying the whole cell.",
+      "src": "Attina’ 2021"
+     },
+     {
+      "t": "An enlarged spleen is a different problem: it can cause early fullness and discomfort behind the left ribs.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Overwhelming infection",
+    "bridge": "Overwhelming post-splenectomy infection is the major long-term complication of splenectomy.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It starts with fever, chills, muscle pain, headache, vomiting and abdominal pain, then progresses to septic shock and disseminated intravascular coagulation.",
+      "src": "Tahir 2020"
+     },
+     {
+      "t": "Anyone with a splenectomy and fever, chills, diarrhoea or vomiting should be assessed for it.",
+      "src": "Tahir 2020"
+     },
+     {
+      "t": "The risk is highest in the first few years but stays raised for life.",
+      "src": "Tahir 2020"
+     }
+    ]
+   },
+   {
+    "h": "Emergency treatment",
+    "bridge": "Overwhelming post-splenectomy infection is a medical emergency.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Blood cultures should be taken before antibiotics, but antibiotics must still be given promptly.",
+      "src": "Tahir 2020"
+     },
+     {
+      "t": "It needs fluid resuscitation and immediate empirical antimicrobials.",
+      "src": "Tahir 2020"
+     }
+    ]
+   },
+   {
+    "h": "Prevention for life",
+    "bridge": "Vaccines, antibiotics and simple precautions lower the risk.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Vaccines are advised before a planned splenectomy if there is time.",
+      "src": "NHS"
+     },
+     {
+      "t": "Pneumococcal, yearly flu, MenACWY and MenB vaccines, as well as all routine ones.",
+      "src": "NHS"
+     },
+     {
+      "t": "Low-dose antibiotics are recommended long term and, in many cases, for life.",
+      "src": "NHS"
+     },
+     {
+      "t": "People can be prescribed a course of antibiotics to keep ready.",
+      "src": "NHS"
+     },
+     {
+      "t": "After an animal bite, particularly from a dog, they should start the antibiotics they carry and seek urgent advice.",
+      "src": "NHS"
+     },
+     {
+      "t": "They should tell all medical staff and carry medical identification.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Streptococcus pneumoniae is the most common encapsulated cause of infection after splenectomy.",
+   "Howell-Jolly bodies on a blood smear suggest hyposplenism.",
+   "Fever after a splenectomy should prompt assessment for overwhelming infection, however long ago the operation was."
+  ],
+  "gaps": [
+   "Exact timing of vaccines around surgery",
+   "How often boosters are needed",
+   "Which antibiotic to give in hospital",
+   "How long children need prophylaxis"
+  ],
+  "sources": [
+   "Tahir F, Ahmed J, Malik F. Post-splenectomy Sepsis: A Review of the Literature. Cureus. 2020. https://doi.org/10.7759/cureus.6898. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Attina’ G, Triarico S, Romano A et al. Role of Partial Splenectomy in Hematologic Childhood Disorders. Pathogens. 2021. https://doi.org/10.3390/pathogens10111436. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Hypothermia": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Hypothermia is a dangerous drop in core temperature: prevent more heat loss, move the person gently, and rewarm them.",
+  "steps": [
+   {
+    "h": "Losing more heat than is made",
+    "bridge": "Hypothermia occurs when heat loss is greater than heat production.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Primary: exposure to cold. Secondary: triggered by other conditions, most commonly illness, intoxication or trauma.",
+      "src": "Paal 2022"
+     },
+     {
+      "t": "Vital signs decrease until cardiac arrest occurs; the heart, brain, kidneys and clotting are harmed.",
+      "src": "Paal 2022"
+     }
+    ]
+   },
+   {
+    "h": "Who cools easily",
+    "bridge": "It can happen indoors as well as outdoors.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Causes include too few clothes, cold water, wet clothes and a cold house; older people living alone are particularly at risk.",
+      "src": "NHS"
+     },
+     {
+      "t": "Children and small adults with a low body mass index have a large body surface for their weight.",
+      "src": "Paal 2022"
+     },
+     {
+      "t": "People who misuse drugs or alcohol, or who have cancer or sepsis, often produce less heat.",
+      "src": "Bjertnæs 2022"
+     }
+    ]
+   },
+   {
+    "h": "Signs and their traps",
+    "bridge": "The signs can look like other causes of confusion.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Symptoms include shivering, pale, cold and dry skin, slurred speech, slow breathing, and tiredness or confusion.",
+      "src": "NHS"
+     },
+     {
+      "t": "A baby may be cold to touch, floppy, unusually quiet and sleepy, and may refuse to feed.",
+      "src": "NHS"
+     },
+     {
+      "t": "Shivering can be suppressed, so it should not be used to judge severity.",
+      "src": "Paal 2022"
+     },
+     {
+      "t": "Intoxication and trauma may also change the level of consciousness.",
+      "src": "Paal 2022"
+     }
+    ]
+   },
+   {
+    "h": "Measure the core",
+    "bridge": "Consider hypothermia after cold exposure or if the trunk feels cold.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "A definite diagnosis needs a core temperature.",
+      "src": "Paal 2022"
+     },
+     {
+      "t": "Skin, oral, axillary and infrared ear temperatures are not accurate in hypothermia.",
+      "src": "Paal 2022"
+     },
+     {
+      "t": "In severe hypothermia, the ECG can show sinus bradycardia, a long QT interval and J (Osborn) waves.",
+      "src": "Ledoux 2020"
+     }
+    ]
+   },
+   {
+    "h": "Stop the loss, then rewarm",
+    "bridge": "The first aim is to prevent more heat loss.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Before hospital: remove from the cold, limit further heat loss and transfer rapidly.",
+      "src": "Paal 2022"
+     },
+     {
+      "t": "If the person cannot walk, lay them flat, wrap them in several layers and cut off wet clothing in a protected place if dry layers are available.",
+      "src": "Paal 2022"
+     },
+     {
+      "t": "Mild, in hospital: passive and active external rewarming, with warm fluids by mouth.",
+      "src": "Paal 2022"
+     },
+     {
+      "t": "Moderate or severe: active external rewarming usually works; if it fails, use active internal rewarming.",
+      "src": "Paal 2022"
+     },
+     {
+      "t": "In moderate or severe hypothermia, a slow heart rate and low blood pressure do not need specific treatment other than rewarming.",
+      "src": "Paal 2022"
+     },
+     {
+      "t": "While waiting for help, do not use a hot bath, hot water bottle or heat lamp, rub the limbs or give alcohol.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "When the heart is at risk",
+    "bridge": "A cold heart can stop, and a cold person can look dead.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Collapse during rescue is most often triggered by mechanical stimuli such as sudden movement.",
+      "src": "Paal 2022"
+     },
+     {
+      "t": "Rigidity is not a reliable sign of death in a hypothermic patient.",
+      "src": "Paal 2022"
+     },
+     {
+      "t": "Hypothermic cardiac arrest needs circulatory support and active internal rewarming, best achieved with extracorporeal life support.",
+      "src": "Paal 2022"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Shivering can be absent, so it does not show how severe hypothermia is.",
+   "Measure a core temperature, because peripheral readings are not accurate.",
+   "In moderate or severe hypothermia, a slow heart rate is treated by rewarming."
+  ],
+  "gaps": [
+   "Temperature cut-offs for each stage",
+   "When to give adrenaline or repeat shocks in cardiac arrest",
+   "Exact transfer criteria for extracorporeal life support",
+   "Frostbite care"
+  ],
+  "sources": [
+   "Paal P, Pasquier M, Darocha T et al. Accidental Hypothermia: 2021 Update. International Journal of Environmental Research and Public Health. 2022. https://doi.org/10.3390/ijerph19010501. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Bjertnæs LJ, Næsheim TO, Reierth E et al. Physiological Changes in Subjects Exposed to Accidental Hypothermia: An Update. Frontiers in Medicine. 2022. https://doi.org/10.3389/fmed.2022.824395. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Ledoux A, Saint Leger P. Therapeutic management of severe hypothermia with veno-arterial ECMO: where do we stand? Case report and review of the current literature. Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine. 2020. https://doi.org/10.1186/s13049-020-00723-y. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Ibuprofen": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -21308,6 +29175,10 @@ const DRAFTS = {
     "bridge": "Papilloedema needs an urgent search for a treatable cause.",
     "section": "Investigations",
     "pts": [
+     {
+      "t": "Emergency care: sudden severe headache, change in vision, confusion or weakness; a recent head injury; or a high temperature or feeling generally unwell.",
+      "src": "NHS"
+     },
      {
       "t": "Blood pressure must be measured to exclude malignant hypertension.",
       "src": "Mollan 2018"
@@ -21576,6 +29447,10 @@ const DRAFTS = {
      {
       "t": "Platelets coated with autoantibodies are destroyed early by macrophages.",
       "src": "Liu 2023"
+     },
+     {
+      "t": "Secondary ITP goes with another disease, such as HIV, hepatitis C, lupus or lymphoma, or a drug such as quinidine.",
+      "src": "Mititelu 2024"
      }
     ]
    },
@@ -21700,8 +29575,8 @@ const DRAFTS = {
   ],
   "sources": [
    "Liu X, Hou Y, Hou M. How we treat primary immune thrombocytopenia in adults. Journal of Hematology & Oncology. 2023. https://doi.org/10.1186/s13045-023-01401-z. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Grainger JD, Kühne T, Hippenmeyer J et al. Romiplostim in children with newly diagnosed or persistent primary immune thrombocytopenia. Annals of Hematology. 2021. https://doi.org/10.1007/s00277-021-04590-0. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Mititelu A, Onisâi M, Roșca A et al. Current Understanding of Immune Thrombocytopenia: A Review of Pathogenesis and Treatment Options. International Journal of Molecular Sciences. 2024. https://doi.org/10.3390/ijms25042163. Licensed under CC BY 4.0. Reworded by Mess."
+   "Mititelu A, Onisâi M, Roșca A et al. Current Understanding of Immune Thrombocytopenia: A Review of Pathogenesis and Treatment Options. International Journal of Molecular Sciences. 2024. https://doi.org/10.3390/ijms25042163. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Grainger JD, Kühne T, Hippenmeyer J et al. Romiplostim in children with newly diagnosed or persistent primary immune thrombocytopenia. Annals of Hematology. 2021. https://doi.org/10.1007/s00277-021-04590-0. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Impetigo": {
@@ -21973,6 +29848,169 @@ const DRAFTS = {
    "Brici AC, Murariu MO, Manole A et al. Drug-Induced Electrolyte Disturbances in Older Adults Presenting to the Emergency Department: Mechanisms, Recognition and Prevention. Journal of Clinical Medicine. 2026. https://doi.org/10.3390/jcm15218719. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Infertility": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Infertility can come from either partner, so both are assessed, and treatment depends on the cause: ovulation, tubes, semen or unexplained.",
+  "steps": [
+   {
+    "h": "Where it goes wrong",
+    "bridge": "Infertility is when a couple cannot get pregnant despite regular unprotected sex.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Primary: never conceived before. Secondary: one or more past pregnancies, but difficulty conceiving again.",
+      "src": "NHS"
+     },
+     {
+      "t": "Common causes: lack of regular ovulation, poor quality semen, blocked or damaged tubes and endometriosis.",
+      "src": "NHS"
+     },
+     {
+      "t": "Ovulation problems can come from polyendocrine metabolic ovarian syndrome (PMOS, formerly PCOS) or an overactive or underactive thyroid.",
+      "src": "NHS"
+     },
+     {
+      "t": "Pelvic inflammatory disease can scar the fallopian tubes, so an egg can hardly travel down to the womb.",
+      "src": "NHS"
+     },
+     {
+      "t": "In men, possible reasons for poor-quality semen include a lack of sperm, sperm that do not move properly and abnormally shaped sperm.",
+      "src": "NHS"
+     },
+     {
+      "t": "Damage to the testicles, for example from infection, cancer, surgery, injury or undescended testicles, can affect semen quality.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Who needs help sooner",
+    "bridge": "Fertility problems can affect either partner.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Age, being overweight, being severely underweight (in women), infections such as chlamydia, smoking and too much alcohol can all affect fertility.",
+      "src": "NHS"
+     },
+     {
+      "t": "In women, long-term or high-dose NSAIDs can make it more difficult to conceive.",
+      "src": "NHS"
+     },
+     {
+      "t": "In men, sulfasalazine can lower the sperm count for a time, and long-term misuse of anabolic steroids can reduce count and mobility.",
+      "src": "NHS"
+     },
+     {
+      "t": "People with a reason for concern, such as past cancer treatment or a possible sexually transmitted infection, should see a GP sooner.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Test both partners",
+    "bridge": "It is always best for both partners to visit the GP.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Blood progesterone, timed by how regular the periods are, can check for ovulation.",
+      "src": "NHS"
+     },
+     {
+      "t": "Women with irregular periods are offered a blood test for gonadotrophins.",
+      "src": "NHS"
+     },
+     {
+      "t": "Men have semen analysis, to check for problems such as a low count or sperm that are not moving properly.",
+      "src": "NHS"
+     },
+     {
+      "t": "Both partners have a chlamydia test.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Check the tubes",
+    "bridge": "Blocked tubes can stop eggs reaching the womb.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "A hysterosalpingogram, an X-ray with dye, can find blockages in the fallopian tubes.",
+      "src": "NHS"
+     },
+     {
+      "t": "Laparoscopy is usually only used if a problem is likely, such as after pelvic inflammatory disease or when scans suggest a blockage.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Treat the cause",
+    "bridge": "Different medicines help different ovulation problems.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Clomifene encourages the monthly release of an egg in women who do not ovulate regularly or at all.",
+      "src": "NHS"
+     },
+     {
+      "t": "Metformin is particularly beneficial for women with PMOS.",
+      "src": "NHS"
+     },
+     {
+      "t": "Medicine that stimulates the ovaries is not recommended in unexplained infertility: it has not been found to increase the chance of pregnancy.",
+      "src": "NHS"
+     },
+     {
+      "t": "Blocked or scarred tubes may need surgery.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "IVF and its risks",
+    "bridge": "In IVF, eggs are fertilised in a laboratory.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "IVF may be recommended when other treatments have not worked: eggs are fertilised in a laboratory and an embryo is placed in the womb.",
+      "src": "NHS"
+     },
+     {
+      "t": "People whose tests show they are unlikely to get pregnant without IVF should be referred immediately.",
+      "src": "NHS"
+     },
+     {
+      "t": "IVF can cause multiple pregnancy and slightly raises the risk of ectopic pregnancy.",
+      "src": "NHS"
+     },
+     {
+      "t": "Medicine that stimulates ovulation carries a small chance of ovarian hyperstimulation syndrome. Breathlessness, chest pain, dehydration or swelling needs emergency care.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Fertility problems can affect either partner, so both should be assessed.",
+   "Medicine that stimulates the ovaries is not recommended for unexplained infertility.",
+   "Pelvic inflammatory disease can scar the fallopian tubes."
+  ],
+  "gaps": [
+   "Folic acid and rubella checks before pregnancy",
+   "Hormone patterns that separate the types of ovulation problem",
+   "Who is offered IVF on the NHS in each area",
+   "When varicocele should be treated"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Influenza": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -22142,6 +30180,14 @@ const DRAFTS = {
      {
       "t": "In fat tissue, it stimulates glucose uptake and triglyceride synthesis, and suppresses the breakdown of triglyceride.",
       "src": "Galicia-Garcia 2020"
+     },
+     {
+      "t": "It stimulates the sodium-potassium pump, moving potassium into cells, so a variable rate insulin infusion runs with glucose and potassium.",
+      "src": "Dhatariya 2025"
+     },
+     {
+      "t": "In hyperkalaemia, intravenous insulin with glucose is used to shift potassium into cells.",
+      "src": "Brici 2026"
      }
     ]
    },
@@ -22248,7 +30294,8 @@ const DRAFTS = {
   ],
   "remember": [
    "Insulin should not be stopped during vomiting or diarrhoea unless a doctor says so.",
-   "A sudden move away from a lumpy injection site may cause hypoglycaemia."
+   "A sudden move away from a lumpy injection site may cause hypoglycaemia.",
+   "Insulin moves potassium into cells, so blood potassium can fall."
   ],
   "gaps": [
    "Insulin doses and blood glucose targets",
@@ -22258,8 +30305,9 @@ const DRAFTS = {
   ],
   "sources": [
    "Galicia-Garcia U, Benito-Vicente A, Jebari S et al. Pathophysiology of Type 2 Diabetes Mellitus. International Journal of Molecular Sciences. 2020. https://doi.org/10.3390/ijms21176275. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Dhatariya K, Levy NA, Stubbs D et al. Development of insulin and its pharmacology and perioperative use: a narrative review. BJA: British Journal of Anaesthesia. 2025. https://doi.org/10.1016/j.bja.2025.05.006. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Brici AC, Murariu MO, Manole A et al. Drug-Induced Electrolyte Disturbances in Older Adults Presenting to the Emergency Department: Mechanisms, Recognition and Prevention. Journal of Clinical Medicine. 2026. https://doi.org/10.3390/jcm15218719. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Hölzen L, Schultes B, Meyhöfer SM et al. Hypoglycemia Unawareness—A Review on Pathophysiology and Clinical Implications. Biomedicines. 2024. https://doi.org/10.3390/biomedicines12020391. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
@@ -22654,6 +30702,319 @@ const DRAFTS = {
    "Papale AJ, Flattau R, Vithlani N et al. A Review of Pharmacologic and Non-Pharmacologic Therapies in the Management of Irritable Bowel Syndrome: Current Recommendations and Evidence. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13226948. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Joint dislocation": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A displaced joint can press on nerves and vessels, so check them first, take X-rays, put the joint back promptly, and check again.",
+  "steps": [
+   {
+    "h": "Out of the socket",
+    "bridge": "A dislocated joint has been forced out of its normal place.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Anterior shoulder dislocations often result from falls and direct blows.",
+      "src": "VAN GASTEL 2026"
+     },
+     {
+      "t": "A single shoulder usually goes forwards; when both dislocate it tends to be posterior, often after a seizure or electrical injury.",
+      "src": "Tierney 2025"
+     },
+     {
+      "t": "In a true knee dislocation, the femur and tibia lose all contact and at least two main ligaments are torn.",
+      "src": "Rathod 2026"
+     },
+     {
+      "t": "Hip dislocations are severe emergencies that commonly follow high-energy injury.",
+      "src": "Regenbogen 2025"
+     }
+    ]
+   },
+   {
+    "h": "What it looks like",
+    "bridge": "The history of injury and the shape of the joint give the clue.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Signs of a dislocated shoulder include a joint that looks out of place, pain, swelling and an arm that cannot be moved.",
+      "src": "NHS"
+     },
+     {
+      "t": "A dislocated kneecap is a patella out of place, usually after injury; it often moves back by itself.",
+      "src": "NHS"
+     },
+     {
+      "t": "Many dislocated knees also go back by themselves before the person reaches hospital.",
+      "src": "Rathod 2026"
+     }
+    ]
+   },
+   {
+    "h": "Nerves and vessels first",
+    "bridge": "A displaced joint can injure the nerves and arteries beside it.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Check distal pulses, capillary refill, skin colour and temperature, and light touch.",
+      "src": "Rossie 2026"
+     },
+     {
+      "t": "Findings must be recorded before any reduction or manipulation.",
+      "src": "Rossie 2026"
+     },
+     {
+      "t": "Shoulder dislocation can injure the axillary nerve; posterior hip dislocation can injure the sciatic nerve.",
+      "src": "Rossie 2026"
+     },
+     {
+      "t": "Knee dislocation threatens the popliteal artery, and vascular injury is an emergency.",
+      "src": "Rossie 2026"
+     }
+    ]
+   },
+   {
+    "h": "X-ray before and after",
+    "bridge": "Imaging confirms the dislocation and looks for fractures.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "A shoulder should have X-rays in at least two views before and after reduction, with CT if there is uncertainty.",
+      "src": "VAN GASTEL 2026"
+     },
+     {
+      "t": "They confirm the diagnosis, show that reduction has worked and identify additional fractures.",
+      "src": "VAN GASTEL 2026"
+     }
+    ]
+   },
+   {
+    "h": "Putting it back",
+    "bridge": "Reduction should be prompt.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Early reduction of a shoulder limits nerve and vessel compression, tissue stretch and muscle spasm.",
+      "src": "VAN GASTEL 2026"
+     },
+     {
+      "t": "A doctor rotates the arm back into place, with a local anaesthetic or a sedative.",
+      "src": "NHS"
+     },
+     {
+      "t": "A dislocated knee needs reduction first, then repeated vascular checks and a low threshold for CT angiography.",
+      "src": "Rathod 2026"
+     },
+     {
+      "t": "A shoulder is then supported in a sling, and a physiotherapist may recommend exercises.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "What can follow",
+    "bridge": "A joint that has dislocated once can cause further trouble.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Shoulder dislocations often come with Hill-Sachs or glenoid lesions and fractures, and can come with rotator cuff tears.",
+      "src": "VAN GASTEL 2026"
+     },
+     {
+      "t": "Male sex and young age are risk factors for dislocating the shoulder again.",
+      "src": "VAN GASTEL 2026"
+     },
+     {
+      "t": "Surgery is sometimes needed to reduce the risk of another shoulder dislocation.",
+      "src": "NHS"
+     },
+     {
+      "t": "The most serious complications of hip dislocation include avascular necrosis and osteoarthritis, which can appear years later.",
+      "src": "Regenbogen 2025"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Nerve and blood supply findings must be recorded before any reduction.",
+   "A dislocated knee threatens the popliteal artery, even if it has gone back into place.",
+   "Both shoulders dislocating together tends to be posterior and is often linked to a seizure or electrical injury."
+  ],
+  "gaps": [
+   "Arm and leg position in shoulder and hip dislocation",
+   "How quickly a dislocated hip must be reduced",
+   "Elbow and finger dislocations",
+   "Pulled elbow in young children"
+  ],
+  "sources": [
+   "VAN GASTEL ML, HEKMAN KMC, BOON F et al. Clinical practice on treatment of primary traumatic anterior shoulder dislocation: a multidisciplinary guideline. Acta Orthopaedica. 2026. https://doi.org/10.2340/17453674.2026.46434. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Tierney J, Waugh D, Putti A et al. Bilateral Anterior Shoulder Dislocations: A Narrative Review and Case Report. Cureus. 2025. https://doi.org/10.7759/cureus.95186. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Rathod R, Lingayat MB. Traumatic Knee Dislocation: A Retrospective Case Series Evaluating Clinical Presentation, Management, and Outcomes at a Tertiary Care Centre. Cureus. 2026. https://doi.org/10.7759/cureus.118008. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Regenbogen S, Grützner PA, Beck M et al. Long-term outcomes of traumatic hip dislocation: a minimum 10-year follow-up study in 18 patients. Archives of Orthopaedic and Trauma Surgery. 2025. https://doi.org/10.1007/s00402-025-06048-8. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Rossie D. A Systematic Approach to the Evaluation of Acute Musculoskeletal Injuries in the Emergency Department. Cureus. 2026. https://doi.org/10.7759/cureus.111769. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Juvenile idiopathic arthritis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Juvenile idiopathic arthritis is chronic childhood joint inflammation of unknown cause; rule out infection and cancer, step up treatment, and check the eyes even when they feel normal.",
+  "steps": [
+   {
+    "h": "Chronic arthritis that starts in childhood",
+    "bridge": "Juvenile idiopathic arthritis is chronic arthritis that begins in childhood and has an unknown cause.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It is the most common rheumatological disorder of childhood.",
+      "src": "Zaripova 2021"
+     },
+     {
+      "t": "Inflammatory cells in the joint lining release mediators that break down cartilage and bone.",
+      "src": "Zaripova 2021"
+     }
+    ]
+   },
+   {
+    "h": "Stiff joints, and which ones",
+    "bridge": "Children have joint stiffness early in the day or after inactivity, with or without pain.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The oligoarticular type affects few joints, usually larger ones such as the knee and ankle.",
+      "src": "Nijhuis 2023"
+     },
+     {
+      "t": "The polyarticular type affects more joints, often including small joints of the hands and feet.",
+      "src": "Nijhuis 2023"
+     },
+     {
+      "t": "The systemic type causes fever and arthritis, and can bring rash and a large liver and spleen.",
+      "src": "Nijhuis 2023"
+     },
+     {
+      "t": "The enthesitis-related type affects lower limb joints and entheses, and is linked with sacroiliac disease and uveitis.",
+      "src": "Zaripova 2021"
+     }
+    ]
+   },
+   {
+    "h": "Rule out infection and cancer first",
+    "bridge": "Diagnosis relies on excluding other causes, because there is no definitive test.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Septic arthritis can look similar; an organism grown from the joint points to infection.",
+      "src": "Huang 2024"
+     },
+     {
+      "t": "It is crucial to consider cancers as well as infection.",
+      "src": "Huang 2024"
+     },
+     {
+      "t": "Pain in the bones or joints is a main symptom of acute lymphoblastic leukaemia, which is not always obvious at first.",
+      "src": "NHS"
+     },
+     {
+      "t": "Antibodies and inflammatory markers are not specific, so no result settles the diagnosis.",
+      "src": "Huang 2024"
+     },
+     {
+      "t": "Only a minority of children with the polyarticular type have rheumatoid factor.",
+      "src": "Nijhuis 2023"
+     }
+    ]
+   },
+   {
+    "h": "From anti-inflammatories to biologicals",
+    "bridge": "Treatment begins at diagnosis with non-steroidal anti-inflammatory drugs.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Steroid joint injections may be first-line in oligoarticular disease.",
+      "src": "Zaripova 2021"
+     },
+     {
+      "t": "Methotrexate is the first-choice disease-modifying drug when those are not enough.",
+      "src": "Zaripova 2021"
+     },
+     {
+      "t": "If methotrexate fails, a TNF blocker is usually next, and works better with methotrexate.",
+      "src": "Nijhuis 2023"
+     },
+     {
+      "t": "In systemic disease, TNF blockers are less effective, so treatment has been interleukin blockade.",
+      "src": "Zaripova 2021"
+     },
+     {
+      "t": "Prolonged systemic steroids are linked with growth suppression and do not change the long-term outcome.",
+      "src": "Zaripova 2021"
+     }
+    ]
+   },
+   {
+    "h": "Check eyes that feel fine",
+    "bridge": "Juvenile idiopathic arthritis can cause anterior uveitis without any symptoms.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Uveitis is most frequent in children with antinuclear antibodies.",
+      "src": "Nijhuis 2023"
+     },
+     {
+      "t": "Children have regular eye examinations, because uveitis may cause no symptoms.",
+      "src": "Kelly 2023"
+     },
+     {
+      "t": "Uveitis can lead to permanent loss of vision.",
+      "src": "Carlsson 2021"
+     },
+     {
+      "t": "First-line treatment includes steroid eye drops.",
+      "src": "Carlsson 2021"
+     }
+    ]
+   },
+   {
+    "h": "When a feverish child gets sicker",
+    "bridge": "Some children with systemic disease develop macrophage activation syndrome.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "It is potentially life-threatening.",
+      "src": "Zaripova 2021"
+     },
+     {
+      "t": "It causes unremitting fever and bleeding, with falling blood counts and raised ferritin.",
+      "src": "Zaripova 2021"
+     },
+     {
+      "t": "In oligoarticular disease, the affected limb grows faster at first, then ends up shorter.",
+      "src": "Maggio 2023"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "In juvenile idiopathic arthritis, pain may be absent, so look for stiffness and lost movement.",
+   "In juvenile idiopathic arthritis, check the eyes even when they feel normal.",
+   "In systemic juvenile idiopathic arthritis, falling blood counts with fever suggest macrophage activation syndrome."
+  ],
+  "gaps": [
+   "Psoriatic arthritis in children",
+   "Monitoring of methotrexate and biological drugs",
+   "Moving from child to adult services"
+  ],
+  "sources": [
+   "Zaripova LN, Midgley A, Christmas SE et al. Juvenile idiopathic arthritis: from aetiopathogenesis to therapeutic approaches. Pediatric Rheumatology Online Journal. 2021. https://doi.org/10.1186/s12969-021-00629-8. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Nijhuis L, Swart JF, Prakken BJ et al. The clinical and experimental treatment of Juvenile Idiopathic Arthritis. Clinical and Experimental Immunology. 2023. https://doi.org/10.1093/cei/uxad045. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Huang HYR, Wireko AA, Miteu GD et al. Advancements and progress in juvenile idiopathic arthritis: A Review of pathophysiology and treatment. Medicine. 2024. https://doi.org/10.1097/MD.0000000000037567. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Kelly E, Choi E, Petrushkin H et al. Recognising and managing childhood onset uveitis: a guide for primary care. The British Journal of General Practice. 2023. https://doi.org/10.3399/bjgp23X735225. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Carlsson E, Beresford MW, Ramanan AV et al. Juvenile Idiopathic Arthritis Associated Uveitis. Children. 2021. https://doi.org/10.3390/children8080646. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Maggio MC, Miniaci A, Gallizzi R et al. “Neuroimmunoendocrinology” in Children with Rheumatic Diseases: How Glucocorticoids Are the Orchestra Director. International Journal of Molecular Sciences. 2023. https://doi.org/10.3390/ijms241713192. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Kawasaki disease": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -22780,7 +31141,7 @@ const DRAFTS = {
       "src": "Buda 2021"
      },
      {
-      "t": "Disease that does not respond may be treated with a second dose of immunoglobulin, corticosteroids, infliximab or other immunosuppressive agents.",
+      "t": "Patients at increased risk of coronary artery lesions whose disease does not respond may have a second dose of immunoglobulin, corticosteroids, infliximab or other immunosuppressive agents.",
       "src": "Buda 2021"
      }
     ]
@@ -22825,6 +31186,157 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Conte C, Sogni F, Rigante D et al. An Update on Reports of Atypical Presentations of Kawasaki Disease and the Recognition of IVIG Non-Responder Children. Diagnostics. 2023. https://doi.org/10.3390/diagnostics13081441. Licensed under CC BY 4.0. Reworded by Mess.",
    "Kuo H. Diagnosis, Progress, and Treatment Update of Kawasaki Disease. International Journal of Molecular Sciences. 2023. https://doi.org/10.3390/ijms241813948. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Keratitis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Microbial keratitis is an ophthalmic emergency: a painful corneal defect with an infiltrate needs a scrape and urgent broad-spectrum antibacterial drops.",
+  "steps": [
+   {
+    "h": "Which germs infect the cornea",
+    "bridge": "Microbial keratitis is a severe condition that inflames the cornea.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Bacteria, fungi, protozoa or viruses can cause it; bacteria are the most common cause.",
+      "src": "Hatami 2021"
+     },
+     {
+      "t": "Risk factors: contact lens wear, a poor ocular surface, previous eye surgery or trauma, and pressure-lowering drops.",
+      "src": "Sharma 2025"
+     },
+     {
+      "t": "Herpes simplex virus can cause keratitis, as well as conjunctivitis and anterior uveitis.",
+      "src": "Muto 2023"
+     }
+    ]
+   },
+   {
+    "h": "Why contact lenses matter",
+    "bridge": "Contact lens wear is the biggest risk factor for microbial keratitis in the UK.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Pseudomonas aeruginosa is the leading cause of the contact lens-related form.",
+      "src": "Sharma 2025"
+     },
+     {
+      "t": "Bacteria may be trapped behind the lens, where they stagnate without tears washing over them.",
+      "src": "Sharma 2025"
+     },
+     {
+      "t": "During sleep, the lens reduces oxygen delivery to the cornea and makes it easier for bacteria to adhere.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "Showering or swimming in contact lenses increases the risk of Acanthamoeba keratitis.",
+      "src": "Cooper 2026"
+     }
+    ]
+   },
+   {
+    "h": "Symptoms and signs",
+    "bridge": "Microbial keratitis is an ophthalmic emergency.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Eye discomfort and redness, eyelid swelling, reduced sight and photophobia.",
+      "src": "Hatami 2021"
+     },
+     {
+      "t": "Look for a painful epithelial defect with a corneal infiltrate; urgent treatment is needed to preserve vision.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "A branching pattern of fluorescein staining raises concern for herpetic disease and warrants referral.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "An uncomplicated abrasion is different: typically a round, reactive pupil, conjunctival redness and localised epithelial disruption.",
+      "src": "Cooper 2026"
+     },
+     {
+      "t": "Conjunctivitis in a contact lens wearer always needs further investigation.",
+      "src": "Mahoney 2023"
+     }
+    ]
+   },
+   {
+    "h": "Samples",
+    "bridge": "Corneal scraping for smears and cultures is the gold standard for diagnosis.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "In contact lens wearers, the lens, its case and the solution should be cultured too.",
+      "src": "Pasricha 2025"
+     },
+     {
+      "t": "In one English study, samples went for PCR when viral or Acanthamoeba keratitis was suspected.",
+      "src": "Sharma 2025"
+     },
+     {
+      "t": "Antimicrobial drops before the scrape were the likely reason for a low culture-positive rate in a US series.",
+      "src": "Pasricha 2025"
+     }
+    ]
+   },
+   {
+    "h": "First treatment",
+    "bridge": "Initial treatment in the UK is commonly broad-spectrum antibacterial drops.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Treatment can later be adapted to microscopy, culture and sensitivity results.",
+      "src": "Sharma 2025"
+     },
+     {
+      "t": "Many UK trusts choose a fluoroquinolone alone: broad cover, high ocular penetration and low surface toxicity.",
+      "src": "Sharma 2025"
+     },
+     {
+      "t": "Acanthamoeba: a biguanide (such as chlorhexidine) combined with a diamidine (propamidine).",
+      "src": "Pasricha 2025"
+     }
+    ]
+   },
+   {
+    "h": "Steroids and what can go wrong",
+    "bridge": "Steroid drops can be the wrong choice in keratitis, depending on the cause.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Corticosteroids are not recommended while the cause is unknown, because of atypical organisms such as fungi or Acanthamoeba.",
+      "src": "Pasricha 2025"
+     },
+     {
+      "t": "Viral: steroid drops are contraindicated in initial treatment of epithelial disease, but are used with oral antivirals for stromal and endothelial disease.",
+      "src": "Pasricha 2025"
+     },
+     {
+      "t": "Untreated microbial keratitis can lead to corneal scarring, perforation, endophthalmitis and visual loss.",
+      "src": "Hatami 2021"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Contact lens wear is the biggest risk factor for microbial keratitis in the UK.",
+   "A branching pattern of fluorescein staining raises concern for herpetic disease and warrants referral.",
+   "Corticosteroids are not recommended while the cause of infectious keratitis is unknown."
+  ],
+  "gaps": [
+   "How long antibiotic drops continue",
+   "Which antifungal or antiviral to use",
+   "When contact lenses can be worn again"
+  ],
+  "sources": [
+   "Hatami H, Ghaffari Jolfayi A, Ebrahimi A et al. Contact Lens Associated Bacterial Keratitis: Common Organisms, Antibiotic Therapy, and Global Resistance Trends: A Systematic Review. Frontiers in Ophthalmology. 2021. https://doi.org/10.3389/fopht.2021.759271. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Sharma P, Chipeta C, O’Kane K et al. Five-Year Analysis of Microbial Keratitis Incidence, Isolates, and In Vitro Antimicrobial Sensitivity in the South West of England: An Epidemiological Study. Microorganisms. 2025. https://doi.org/10.3390/microorganisms13071578. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Muto T, Imaizumi S, Kamoi K et al. Viral Conjunctivitis. Viruses. 2023. https://doi.org/10.3390/v15030676. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Cooper CM, Berg E, Ashurst J et al. Scratching the Surface: Re-evaluating the Management of Corneal Abrasions. Cureus. 2026. https://doi.org/10.7759/cureus.103351. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Mahoney MJ, Bekibele R, Notermann SL et al. Pediatric Conjunctivitis: A Review of Clinical Manifestations, Diagnosis, and Management. Children. 2023. https://doi.org/10.3390/children10050808. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Pasricha ND, Larco P, Miller D et al. Infectious Keratitis Management: 10-Year Update. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14175987. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Kidney cancer": {
@@ -22970,6 +31482,159 @@ const DRAFTS = {
    "Tejura A, Fernandes R, Hubay S et al. Contemporary Management of Renal Cell Carcinoma: A Review for General Practitioners in Oncology. Current Oncology. 2024. https://doi.org/10.3390/curroncol31080359. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Klinefelter syndrome": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "In Klinefelter syndrome an extra X chromosome makes the testicles fail, so testosterone runs low, LH and FSH run high, and most men have no sperm in the semen.",
+  "steps": [
+   {
+    "h": "An extra X chromosome",
+    "bridge": "Klinefelter syndrome is a congenital condition with one or more extra X chromosomes.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Most cases have the karyotype XXY; the rest include mosaicism and higher-grade forms.",
+      "src": "Bearelly 2019"
+     },
+     {
+      "t": "The extra chromosome is due to non-disjunction in meiosis or mitosis.",
+      "src": "Bearelly 2019"
+     },
+     {
+      "t": "It happens by chance and is not inherited from a parent.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "The testicles fail",
+    "bridge": "The hypogonadism is primary: the problem is in the testicles.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "LH and FSH are high because Leydig cells fail to respond to LH and Sertoli cells fail to respond to FSH.",
+      "src": "Sá 2023"
+     },
+     {
+      "t": "Fibrosis and hyalinisation of the seminiferous tubules cause small, hard testicles and azoospermia.",
+      "src": "Sá 2023"
+     },
+     {
+      "t": "Sperm-forming cells are lost by progressive apoptosis.",
+      "src": "Bearelly 2019"
+     }
+    ]
+   },
+   {
+    "h": "Signs by age",
+    "bridge": "There is no single classic appearance, so it is easy to miss.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Childhood: it can cause delayed speech, learning difficulties, difficulty with social skills and poor coordination.",
+      "src": "NHS"
+     },
+     {
+      "t": "It may cause tall stature with long limbs, incomplete puberty with small testicles and little hair, and gynaecomastia.",
+      "src": "NHS"
+     },
+     {
+      "t": "In adolescents, other sexual characteristics may look right for the stage, but almost all have reduced testicular volume.",
+      "src": "Bearelly 2019"
+     },
+     {
+      "t": "In adulthood it is often found during tests for primary infertility.",
+      "src": "Bearelly 2019"
+     }
+    ]
+   },
+   {
+    "h": "Hormones and karyotype",
+    "bridge": "Blood tests look for the extra chromosome and check the hormones.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Men typically have raised LH and FSH, with low normal testosterone.",
+      "src": "Bearelly 2019"
+     },
+     {
+      "t": "Most men have non-obstructive azoospermia.",
+      "src": "Bearelly 2019"
+     },
+     {
+      "t": "It is often underdiagnosed until adulthood, because some men have only mild physical changes.",
+      "src": "Sá 2023"
+     }
+    ]
+   },
+   {
+    "h": "Hormones, fertility and support",
+    "bridge": "Treatment depends on age, symptoms and what matters to the person.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Testosterone gel or injections may need to continue throughout life.",
+      "src": "NHS"
+     },
+     {
+      "t": "With minimal or no signs of puberty, testosterone may be used to advance puberty.",
+      "src": "Bearelly 2019"
+     },
+     {
+      "t": "Testosterone replacement inhibits sperm production, so fertility preservation comes before treatment where possible.",
+      "src": "Sá 2023"
+     },
+     {
+      "t": "For a biological child: testicular sperm extraction, then intracytoplasmic sperm injection.",
+      "src": "Bearelly 2019"
+     },
+     {
+      "t": "Children may need extra support at school, and speech and language therapy if speech is delayed.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Long-term risks",
+    "bridge": "Klinefelter syndrome can affect bones, metabolism, clotting and cancer risk.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Endocrine and metabolic effects include osteoporosis, metabolic syndrome, obesity and type 2 diabetes.",
+      "src": "Sá 2023"
+     },
+     {
+      "t": "Cardiovascular deaths are increased, usually from aortic valve anomalies, pulmonary embolism, deep vein thrombosis and peripheral vascular disease.",
+      "src": "Bearelly 2019"
+     },
+     {
+      "t": "Breast cancer and extragonadal germ cell tumours are increased, but routine screening without symptoms is not recommended.",
+      "src": "Bearelly 2019"
+     },
+     {
+      "t": "Most of its germ cell tumours arise in the mediastinum; older boys may have chest pain or breathing symptoms.",
+      "src": "Bearelly 2019"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "LH and FSH are raised because the testicles fail to respond.",
+   "Almost all adolescents have reduced testicular volume.",
+   "Testosterone does not restore fertility."
+  ],
+  "gaps": [
+   "How common Klinefelter syndrome is",
+   "Testosterone doses and monitoring",
+   "Other causes of low testosterone or tall stature",
+   "The best age for sperm retrieval"
+  ],
+  "sources": [
+   "Bearelly P, Oates R. Recent advances in managing and understanding Klinefelter syndrome. F1000Research. 2019. https://doi.org/10.12688/f1000research.16747.1. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Sá R, Ferraz L, Barros A et al. The Klinefelter Syndrome and Testicular Sperm Retrieval Outcomes. Genes. 2023. https://doi.org/10.3390/genes14030647. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Labetalol": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -23106,6 +31771,140 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Labyrinthitis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Labyrinthitis is sudden vertigo with hearing loss; rule out stroke, use medicines briefly and encourage movement.",
+  "steps": [
+   {
+    "h": "The labyrinth",
+    "bridge": "Labyrinthitis is inflammation of the labyrinth, a maze of fluid-filled channels in the inner ear.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It is usually caused by a viral infection, such as a cold or flu.",
+      "src": "NHS"
+     },
+     {
+      "t": "Bacterial infection can also cause it, and it may be caused by systemic autoimmune disease or HIV infection.",
+      "src": "Dreu 2025"
+     },
+     {
+      "t": "Inflammation of the labyrinth affects hearing; inflammation of the vestibular nerve does not.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Vertigo with hearing loss",
+    "bridge": "It typically causes sudden vertigo, nausea, sensorineural hearing loss and tinnitus.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Vestibular neuritis is very similar, but it does not cause hearing loss or tinnitus.",
+      "src": "NHS"
+     },
+     {
+      "t": "Nystagmus is commonly seen, with the fast phase away from the affected ear.",
+      "src": "Dreu 2025"
+     },
+     {
+      "t": "Weber and Rinne tests usually indicate sensorineural hearing loss.",
+      "src": "Dreu 2025"
+     },
+     {
+      "t": "Sudden hearing loss in one ear needs urgent medical help: a specialist may need to test and treat it.",
+      "src": "NHS"
+     },
+     {
+      "t": "Meniere's disease can affect balance and hearing too, but its symptoms come in episodes.",
+      "src": "Koukoulithras 2022"
+     }
+    ]
+   },
+   {
+    "h": "Is it a stroke?",
+    "bridge": "Central causes of vertigo include stroke, haemorrhage, multiple sclerosis and tumours.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Look for weakness, slurred speech, incoordination, other nerve deficits and an abnormal gait.",
+      "src": "Koukoulithras 2022"
+     },
+     {
+      "t": "The HINTS examination can distinguish central from peripheral causes at the bedside.",
+      "src": "Koukoulithras 2022"
+     },
+     {
+      "t": "A normal head impulse test, direction-changing nystagmus or skew deviation points to a central cause.",
+      "src": "Koukoulithras 2022"
+     },
+     {
+      "t": "Vertigo with hearing loss, double vision, trouble speaking or limb weakness needs immediate emergency care.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Treatment",
+    "bridge": "Because the cause is usually viral, antibiotics will not help most people.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "A GP may prescribe a short course of antihistamines, motion sickness tablets or anti-sickness medicines.",
+      "src": "NHS"
+     },
+     {
+      "t": "Longer use can slow recovery.",
+      "src": "NHS"
+     },
+     {
+      "t": "In bacterial labyrinthitis, intravenous antibiotics are needed if meningitis is suspected or initial treatment does not work.",
+      "src": "Dreu 2025"
+     },
+     {
+      "t": "People who feel dizzy should not drive, cycle or use tools or machinery.",
+      "src": "NHS"
+     },
+     {
+      "t": "Early mobilisation is recommended in viral labyrinthitis, even with vertigo.",
+      "src": "Dreu 2025"
+     }
+    ]
+   },
+   {
+    "h": "Recovery",
+    "bridge": "Labyrinthitis usually gets better without treatment within a few weeks.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Some people have lasting hearing or balance problems.",
+      "src": "Dreu 2025"
+     },
+     {
+      "t": "Supervised vestibular rehabilitation exercises can help lasting balance problems.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Vestibular neuritis is very similar, but it does not cause hearing loss or tinnitus.",
+   "A normal head impulse test points to a central cause.",
+   "Longer use of anti-sickness medicines can slow recovery."
+  ],
+  "gaps": [
+   "When steroids should be given for sudden hearing loss",
+   "Which anti-sickness medicine to choose",
+   "Who with vertigo and hearing loss needs a brain scan"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Dreu L, Gabor M, Povalej Bržan P et al. Comparison of Audiometric Outcomes Following Acute Labyrinthitis. Medicina. 2025. https://doi.org/10.3390/medicina61122083. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Koukoulithras I, Drousia G, Kolokotsios S et al. A Holistic Approach to a Dizzy Patient: A Practical Update. Cureus. 2022. https://doi.org/10.7759/cureus.27681. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Lamotrigine": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -23237,6 +32036,156 @@ const DRAFTS = {
    "Costa B, Vale N. Understanding Lamotrigine’s Role in the CNS and Possible Future Evolution. International Journal of Molecular Sciences. 2023. https://doi.org/10.3390/ijms24076050. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Costa I, Esteves-Sousa D. Lamotrigine, Contraceptives, and Psychiatry: A Narrative Review. Cureus. 2025. https://doi.org/10.7759/cureus.100392. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Leg ulcers": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Most leg ulcers are venous and heal with compression, but the ankle brachial index comes first because compression may harm a limb with arterial disease.",
+  "steps": [
+   {
+    "h": "Pressure in the veins",
+    "bridge": "A venous ulcer is the most common type of leg ulcer.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It is a full-thickness skin defect, often near the ankle, sustained by chronic venous disease.",
+      "src": "Raffetto 2020"
+     },
+     {
+      "t": "Venous pressure stays high on walking because of reflux or outflow obstruction.",
+      "src": "Stanek 2023"
+     },
+     {
+      "t": "A weak calf pump, often with a stiff ankle, may make it worse.",
+      "src": "Stanek 2023"
+     },
+     {
+      "t": "Risks: older age, damaged leg veins, previous deep vein thrombosis, leg infection and being overweight.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Read the ulcer",
+    "bridge": "Site and surrounding skin point to the cause.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Venous: gaiter region, with oedema, dermatitis, lipodermatosclerosis, hyperpigmentation or white atrophy.",
+      "src": "Raffetto 2020"
+     },
+     {
+      "t": "Venous ulcers are usually shallow, on the lower part of the leg.",
+      "src": "Stanek 2023"
+     },
+     {
+      "t": "Early skin colour changes may be harder to see on black or brown skin.",
+      "src": "NHS"
+     },
+     {
+      "t": "Arterial: mainly at the ends of the limbs, usually with pain, coldness and colour change when the leg is raised.",
+      "src": "Raffetto 2020"
+     },
+     {
+      "t": "Neuropathic, in diabetes: the sole of the foot.",
+      "src": "Raffetto 2020"
+     }
+    ]
+   },
+   {
+    "h": "Check the arteries first",
+    "bridge": "A pulse that can be felt is not enough.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Measure the ankle brachial index in all patients: palpable pulses cannot rule out arterial disease.",
+      "src": "Stanek 2023"
+     },
+     {
+      "t": "Older people may have arterial disease without claudication, because they move less.",
+      "src": "Stanek 2023"
+     },
+     {
+      "t": "Duplex ultrasound shows which veins are incompetent.",
+      "src": "Stanek 2023"
+     },
+     {
+      "t": "Other tests may be needed to rule out diabetes or vasculitis.",
+      "src": "NHS"
+     },
+     {
+      "t": "If it does not improve with compression or looks atypical, biopsy the skin edges.",
+      "src": "Raffetto 2020"
+     }
+    ]
+   },
+   {
+    "h": "Heal a venous ulcer",
+    "bridge": "Compression with good wound care is the mainstay.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Compression improves blood flow, reduces swelling and pressure, and helps healing.",
+      "src": "NHS"
+     },
+     {
+      "t": "The ulcer and surrounding skin are usually cleaned and covered with a dressing.",
+      "src": "NHS"
+     },
+     {
+      "t": "With superficial reflux, adding endovenous ablation shortens healing time.",
+      "src": "Raffetto 2020"
+     },
+     {
+      "t": "Gentle exercise and raising the leg at rest can help.",
+      "src": "NHS"
+     },
+     {
+      "t": "With arterial disease, compression may worsen critical limb ischaemia.",
+      "src": "Stanek 2023"
+     }
+    ]
+   },
+   {
+    "h": "Trouble and recurrence",
+    "bridge": "Healing is not the end of the story.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Fever, hot red skin, pus, smell, heavy bleeding, rapid growth or worsening pain: assess urgently.",
+      "src": "NHS"
+     },
+     {
+      "t": "Chronic ulcers can lead to cellulitis, osteomyelitis and malignant change.",
+      "src": "Raffetto 2020"
+     },
+     {
+      "t": "Compression stockings can prevent recurrence.",
+      "src": "Stanek 2023"
+     },
+     {
+      "t": "Poor adherence to compression means more recurrence.",
+      "src": "Stanek 2023"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Palpable pulses do not rule out arterial disease.",
+   "Compression with good wound care is the mainstay for venous ulcers.",
+   "An ulcer that fails to improve or looks atypical needs a biopsy."
+  ],
+  "gaps": [
+   "Which ankle brachial index values allow full compression",
+   "How arterial ulcers are treated",
+   "Which antibiotic to use for an infected ulcer",
+   "How soon to refer to a vascular service"
+  ],
+  "sources": [
+   "Raffetto JD, Ligi D, Maniscalco R et al. Why Venous Leg Ulcers Have Difficulty Healing: Overview on Pathophysiology, Clinical Consequences, and Treatment. Journal of Clinical Medicine. 2020. https://doi.org/10.3390/jcm10010029. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Stanek A, Mosti G, Nematillaevich TS et al. No More Venous Ulcers—What More Can We Do?. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12196153. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
@@ -23690,6 +32639,10 @@ const DRAFTS = {
       "src": "Woodruff 2021"
      },
      {
+      "t": "Iron, antipsychotics and blood pressure medicines can affect it or increase side effects. Always ask about MAOIs such as phenelzine, even if recently stopped.",
+      "src": "NHS"
+     },
+     {
       "t": "A high-protein meal can reduce how much levodopa the body absorbs.",
       "src": "NHS"
      }
@@ -23743,6 +32696,7 @@ const DRAFTS = {
    "Aradi SD, Hauser RA. Medical Management and Prevention of Motor Complications in Parkinson’s Disease. Neurotherapeutics. 2020. https://doi.org/10.1007/s13311-020-00889-4. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Woodruff BC, Garcia D, Chaudhari S et al. Preoperative Evaluation of Parkinson’s Disease. Cureus. 2021. https://doi.org/10.7759/cureus.15933. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
@@ -23820,6 +32774,14 @@ const DRAFTS = {
      {
       "t": "Older people and people with heart disease should have lower doses.",
       "src": "Gluvic 2021"
+     },
+     {
+      "t": "It may also not suit people with an overactive thyroid or diabetes.",
+      "src": "NHS"
+     },
+     {
+      "t": "With central adrenal insufficiency, steroids should be started before thyroid hormone, to prevent an adrenal crisis.",
+      "src": "Iglesias 2024"
      }
     ]
    },
@@ -23829,6 +32791,10 @@ const DRAFTS = {
     "pts": [
      {
       "t": "It should be taken on an empty stomach before the first meal, any caffeine drink or any other medicine, at the same time each day.",
+      "src": "NHS"
+     },
+     {
+      "t": "In pregnancy, the dose is likely to need changing and further tests are needed: an untreated underactive thyroid raises the chance of serious complications.",
       "src": "NHS"
      },
      {
@@ -23864,7 +32830,457 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Miccoli P, Materazzi G, Rossi L. Levothyroxine Therapy in Thyrodectomized Patients. Frontiers in Endocrinology. 2021. https://doi.org/10.3389/fendo.2020.626268. Licensed under CC BY 4.0. Reworded by Mess.",
    "Caron P, Grunenwald S, Persani L et al. Factors influencing the levothyroxine dose in the hormone replacement therapy of primary hypothyroidism in adults. Reviews in Endocrine & Metabolic Disorders. 2021. https://doi.org/10.1007/s11154-021-09691-9. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Iglesias P, Ezzat S. An Update on Advances in Hypopituitarism: Etiology, Diagnosis, and Current Management. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13206161. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Lichen planus": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Lichen planus is an immune-mediated condition; the skin usually clears on its own, but mouth disease can last for years and is considered potentially malignant.",
+  "steps": [
+   {
+    "h": "An immune attack",
+    "bridge": "Lichen planus is an immune-mediated inflammatory condition, mainly of the skin and mouth.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "In the prevailing theory for the mouth, autoreactive T cells trigger death of epithelial cells.",
+      "src": "Nukaly 2024"
+     },
+     {
+      "t": "Influences on oral disease include stress, medicines, dental materials such as gold or amalgam, and viral infections such as hepatitis C.",
+      "src": "Nukaly 2024"
+     },
+     {
+      "t": "Medicines commonly linked with lichenoid reactions: beta-blockers, ACE inhibitors, NSAIDs, antimalarials such as hydroxychloroquine, and certain antibiotics.",
+      "src": "Nukaly 2024"
+     }
+    ]
+   },
+   {
+    "h": "On the skin",
+    "bridge": "The skin rash is made of clusters of shiny, raised, purple-red blotches.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It affects the arms, legs or body, sometimes with fine white lines on the surface.",
+      "src": "NHS"
+     },
+     {
+      "t": "It can be very itchy, but is not always.",
+      "src": "NHS"
+     },
+     {
+      "t": "It may be harder to see on black or brown skin.",
+      "src": "NHS"
+     },
+     {
+      "t": "Other sites: bald patches on the scalp, rough and grooved nails, sore red patches on the vulva, or ring-shaped patches on the penis.",
+      "src": "NHS"
+     },
+     {
+      "t": "Red, flaky patches on the elbows or knees suggest psoriasis instead.",
+      "src": "NHS"
+     },
+     {
+      "t": "Itching with white patches on the vulva suggests lichen sclerosus instead.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "In the mouth",
+    "bridge": "White lacy lines are a defining feature of oral lichen planus.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Wickham's striae: fine white lines in a web-like pattern, most commonly on the buccal mucosa, tongue and gums.",
+      "src": "Nukaly 2024"
+     },
+     {
+      "t": "The reticular type is the most common, typically on both sides of the mouth.",
+      "src": "Nukaly 2024"
+     },
+     {
+      "t": "The erosive type causes painful ulcers, erosions and red areas.",
+      "src": "Nukaly 2024"
+     },
+     {
+      "t": "Burning and stinging can be worse when eating or drinking.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Confirming it",
+    "bridge": "Classic cases are typically diagnosed clinically.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Biopsy confirmation is recommended, particularly when the presentation is atypical.",
+      "src": "Nukaly 2024"
+     },
+     {
+      "t": "Histology typically shows a saw-tooth epidermis with a dense, mainly T cell infiltrate at the junction with the dermis.",
+      "src": "Nukaly 2024"
+     }
+    ]
+   },
+   {
+    "h": "Treatment",
+    "bridge": "Corticosteroids are the primary treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Skin: prescribed creams and ointments can help control the rash and ease itching.",
+      "src": "NHS"
+     },
+     {
+      "t": "Mouth: prescribed mouthwashes and sprays can ease burning or sore gums.",
+      "src": "NHS"
+     },
+     {
+      "t": "Severe disease, or creams not working: steroid tablets or light therapy can help.",
+      "src": "NHS"
+     },
+     {
+      "t": "Drug-induced lichenoid reaction: stopping the culprit medicine can lead to improvement or resolution.",
+      "src": "Nukaly 2024"
+     },
+     {
+      "t": "Long use of topical steroid in the mouth can thin the lining and raise the risk of candidiasis.",
+      "src": "Nukaly 2024"
+     }
+    ]
+   },
+   {
+    "h": "Outlook and cancer risk",
+    "bridge": "Skin and mouth disease follow different courses.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Skin disease usually gets better on its own; mouth disease can last for several years.",
+      "src": "NHS"
+     },
+     {
+      "t": "It does not usually come back once it has cleared.",
+      "src": "NHS"
+     },
+     {
+      "t": "Oral disease is considered potentially malignant: it can develop into oral squamous cell carcinoma.",
+      "src": "Nukaly 2024"
+     },
+     {
+      "t": "People who smoke have a higher rate of malignant change than those who do not.",
+      "src": "Nukaly 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Wickham's striae are fine white lines in a web-like pattern.",
+   "Several common medicines can cause a lichenoid reaction.",
+   "Oral lichen planus can develop into oral squamous cell carcinoma."
+  ],
+  "gaps": [
+   "Which strength of steroid suits each site",
+   "Who should have a hepatitis C test",
+   "How often oral disease should be reviewed",
+   "Whether scalp hair grows back"
+  ],
+  "sources": [
+   "Nukaly HY, Halawani IR, Alghamdi SMS et al. Oral Lichen Planus: A Narrative Review Navigating Etiologies, Clinical Manifestations, Diagnostics, and Therapeutic Approaches. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13175280. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Lichen sclerosus": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Itchy white patches that scar on genital skin suggest lichen sclerosus; treat with a strong topical steroid and watch for cancer.",
+  "steps": [
+   {
+    "h": "A scarring skin disease",
+    "bridge": "Lichen sclerosus is a chronic inflammatory disease that scars, mainly on anogenital skin.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "In females it peaks before the first period and around the menopause.",
+      "src": "De Luca 2023"
+     },
+     {
+      "t": "It is not caused by infection or poor hygiene, and cannot be passed on.",
+      "src": "NHS"
+     },
+     {
+      "t": "Rubbing or damage to the skin can trigger it or make it worse.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "White, itchy and fragile",
+    "bridge": "The patches of lichen sclerosus are usually itchy, white, smooth or crinkled, and easily damaged.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Vulval disease may extend around the anus in a figure-of-eight shape.",
+      "src": "Corazza 2021"
+     },
+     {
+      "t": "The vagina is usually spared.",
+      "src": "Corazza 2021"
+     },
+     {
+      "t": "In boys and men, it usually affects the glans and foreskin, and rarely the skin around the anus.",
+      "src": "De Luca 2023"
+     },
+     {
+      "t": "Scarring leads to phimosis in a foreskin that used to retract.",
+      "src": "De Luca 2023"
+     }
+    ]
+   },
+   {
+    "h": "What it is mistaken for",
+    "bridge": "Lichen sclerosus could easily be misdiagnosed.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Lichen planus, candidal vulvitis, postmenopausal atrophy and vitiligo can look similar.",
+      "src": "De Luca 2023"
+     },
+     {
+      "t": "Thrush can coexist, and might be treated repeatedly before lichen sclerosus is diagnosed.",
+      "src": "De Luca 2023"
+     },
+     {
+      "t": "In girls, fissures and bruising can be mistaken for sexual abuse.",
+      "src": "De Luca 2023"
+     }
+    ]
+   },
+   {
+    "h": "Diagnose by looking",
+    "bridge": "Lichen sclerosus is usually a clinical diagnosis.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Skin biopsy is only for clinical doubt, differential diagnosis or suspected cancer.",
+      "src": "De Luca 2023"
+     },
+     {
+      "t": "Screening for thyroid disease should be considered.",
+      "src": "De Luca 2023"
+     }
+    ]
+   },
+   {
+    "h": "Strong steroid, gentle skin care",
+    "bridge": "First-line treatment for lichen sclerosus is a potent or ultrapotent topical corticosteroid.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "It cannot be cured, but a strong steroid ointment usually relieves symptoms.",
+      "src": "NHS"
+     },
+     {
+      "t": "In men, combine treatment with an emollient soap substitute and less contact with urine.",
+      "src": "Kwok 2020"
+     },
+     {
+      "t": "In males, circumcision is typically recommended when topical corticosteroids have failed.",
+      "src": "Kwok 2020"
+     },
+     {
+      "t": "All vulval disease should be treated, even without symptoms, because it is progressive and could develop into cancer.",
+      "src": "Corazza 2021"
+     }
+    ]
+   },
+   {
+    "h": "Scars and cancer",
+    "bridge": "Lichen sclerosus can change anatomy and rarely turns into cancer.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Scarring may cause irreversible loss of the labia minora, a narrow vaginal opening and a buried clitoris.",
+      "src": "Corazza 2021"
+     },
+     {
+      "t": "In men, disease around the urethral opening can spread, causing narrowing and, when more severe, retention.",
+      "src": "Kwok 2020"
+     },
+     {
+      "t": "It increases the risk of vulval, penile or anal cancer, although the risk is low.",
+      "src": "NHS"
+     },
+     {
+      "t": "Look for a lump, thickened skin or an ulcer that does not go away.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "White, itchy, crinkled skin around the vulva and anus suggests lichen sclerosus.",
+   "A strong topical steroid is first-line, even on genital skin.",
+   "A lump or an ulcer that does not heal needs checking for cancer."
+  ],
+  "gaps": [
+   "How long to use a strong steroid ointment",
+   "How often to follow up someone who is well",
+   "When to repeat a biopsy during follow-up"
+  ],
+  "sources": [
+   "De Luca DA, Papara C, Vorobyev A et al. Lichen sclerosus: The 2023 update. Frontiers in Medicine. 2023. https://doi.org/10.3389/fmed.2023.1106318. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Corazza M, Schettini N, Zedde P et al. Vulvar Lichen Sclerosus from Pathophysiology to Therapeutic Approaches: Evidence and Prospects. Biomedicines. 2021. https://doi.org/10.3390/biomedicines9080950. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Kwok R, Shah TT, Minhas S. Recent advances in understanding and managing Lichen Sclerosus. F1000Research. 2020. https://doi.org/10.12688/f1000research.21529.1. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Lipoma": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A lipoma is a harmless lump of fat; the skill is spotting the deep, firm or growing lump that could be a sarcoma.",
+  "steps": [
+   {
+    "h": "A lump of fat",
+    "bridge": "Lipomas are soft, fatty lumps that grow under the skin.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "They are benign tumours of fat tissue and the most common tumour under the skin.",
+      "src": "Savarese 2026"
+     },
+     {
+      "t": "They most often appear in adults in middle and later life, but can occur at any age.",
+      "src": "Savarese 2026"
+     },
+     {
+      "t": "Most have a thin fibrous capsule.",
+      "src": "Savarese 2026"
+     },
+     {
+      "t": "They are superficial or deep, according to whether they lie above or below the fascia covering the deep muscles.",
+      "src": "Savarese 2026"
+     }
+    ]
+   },
+   {
+    "h": "How it feels",
+    "bridge": "The examination usually gives the answer.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "A lipoma is soft, may move slightly when pressed, grows slowly and is not usually painful.",
+      "src": "NHS"
+     },
+     {
+      "t": "Angiolipomas are often several small, tender nodules in young people, particularly on the forearm.",
+      "src": "Savarese 2026"
+     }
+    ]
+   },
+   {
+    "h": "Other lumps",
+    "bridge": "Other lumps under the skin have their own clues.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "A skin cyst is a round lump that sometimes has a small dark spot in the middle.",
+      "src": "NHS"
+     },
+     {
+      "t": "A skin abscess contains pus and may feel painful and warm.",
+      "src": "NHS"
+     },
+     {
+      "t": "A well-differentiated liposarcoma is a painless, slow-growing mass, mainly deep in a limb or behind the peritoneum.",
+      "src": "Caraban 2026"
+     },
+     {
+      "t": "A large, firm, nodular or fixed lump, or one that has recently changed, needs further assessment.",
+      "src": "Umair 2025"
+     }
+    ]
+   },
+   {
+    "h": "When to scan",
+    "bridge": "Imaging is for doubt or warning features.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "The first imaging should be ultrasound, MRI or both.",
+      "src": "Umair 2025"
+     },
+     {
+      "t": "On MRI, a lipoma is typically a well-defined mass of uniform fat.",
+      "src": "Savarese 2026"
+     },
+     {
+      "t": "Atypical lipomatous tumours have thick, irregular septa that often enhance with contrast.",
+      "src": "Umair 2025"
+     },
+     {
+      "t": "Histology is the gold standard for telling the two apart.",
+      "src": "Abdullah Sani 2026"
+     }
+    ]
+   },
+   {
+    "h": "Leave it or remove it",
+    "bridge": "Most lipomas can be left alone.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Lipomas are harmless and do not usually need treatment.",
+      "src": "NHS"
+     },
+     {
+      "t": "On the NHS, one is removed only if it is growing or its position causes symptoms.",
+      "src": "NHS"
+     },
+     {
+      "t": "A lipoma that has been removed may be sent to a laboratory to confirm the diagnosis.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "The lump that is not a lipoma",
+    "bridge": "Soft tissue sarcoma is a rare cancer that can start in fat.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Atypical lipomatous tumours can recur or change into a more aggressive form.",
+      "src": "Abdullah Sani 2026"
+     },
+     {
+      "t": "European guidelines advise referral to a sarcoma centre for a deep fatty mass of the trunk or limbs.",
+      "src": "Savarese 2026"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "A lipoma is soft, slow-growing and usually painless, and may move slightly under the skin.",
+   "A lump that is deep, firm, fixed or growing needs imaging.",
+   "Lipomas do not usually need treatment."
+  ],
+  "gaps": [
+   "The UK urgent referral pathway for a suspected sarcoma",
+   "Inherited conditions with many lipomas",
+   "How a lipoma is removed, and the risks"
+  ],
+  "sources": [
+   "Savarese LG, Papalexis N, Hernandes MA et al. Fat-containing soft-tissue tumors: Imaging findings and pathologic correlation. Skeletal Radiology. 2026. https://doi.org/10.1007/s00256-026-05160-z. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Caraban BM, Aschie M, Orasanu CI et al. Liposarcoma: State of the Art—A Scoping Review. Medical Sciences. 2026. https://doi.org/10.3390/medsci14020275. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Umair M, Mahmood M, Zafar A et al. Management Algorithm for Atypical Lipomatous Tumours: A Retrospective Case Series. Cureus. 2025. https://doi.org/10.7759/cureus.77384. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Abdullah Sani MH, Nor Asikin MZ, Aziz S et al. Evaluation of Magnetic Resonance Imaging Features to Distinguish Lipomas from Atypical Lipomatous Tumours in the Extremities and Back. Diagnostics. 2026. https://doi.org/10.3390/diagnostics16162598. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Lithium": {
@@ -24023,6 +33439,306 @@ const DRAFTS = {
    "Volkmann C, Bschor T, Köhler S. Lithium Treatment Over the Lifespan in Bipolar Disorders. Frontiers in Psychiatry. 2020. https://doi.org/10.3389/fpsyt.2020.00377. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Liver abscess": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A liver abscess causes fever and right upper abdominal pain; image it, sample it, treat pyogenic abscess with intravenous antibiotics and usually drainage, and look for a source.",
+  "steps": [
+   {
+    "h": "How infection reaches the liver",
+    "bridge": "Liver abscess can be bacterial (pyogenic) or amoebic.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Most have traditionally been polymicrobial, secondary to biliary disease, appendicitis or abdominal sepsis.",
+      "src": "Hasan 2026"
+     },
+     {
+      "t": "In a London cohort, the most common bacteria were Escherichia coli, Klebsiella and the Streptococcus milleri group.",
+      "src": "Neill 2019"
+     },
+     {
+      "t": "Diabetes appears to be a major risk factor for pyogenic abscess and is associated with severe disease.",
+      "src": "Neill 2019"
+     },
+     {
+      "t": "Hypervirulent Klebsiella can spread from the gut through the portal vein.",
+      "src": "Angeles-Solano 2025"
+     },
+     {
+      "t": "In Europe, amoebic abscess is rare and usually imported.",
+      "src": "Neill 2019"
+     }
+    ]
+   },
+   {
+    "h": "Fever and right upper quadrant pain",
+    "bridge": "Amoebic and pyogenic liver abscesses present similarly.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Both cause fever, right upper quadrant pain and hepatomegaly.",
+      "src": "Tharmaratnam 2020"
+     },
+     {
+      "t": "Amoebic abscess may also cause nausea, vomiting, weakness, weight loss and shoulder pain, with or without jaundice.",
+      "src": "Tharmaratnam 2020"
+     },
+     {
+      "t": "Clinical or radiological features cannot tell the two apart, although amoebic abscess is more common in young male patients with a history of travel.",
+      "src": "Neill 2019"
+     }
+    ]
+   },
+   {
+    "h": "Scan it, then sample it",
+    "bridge": "Imaging finds a liver abscess, and culture names the cause.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "In suspected amoebic abscess, a negative ultrasound should be followed by CT, which is more sensitive.",
+      "src": "Tharmaratnam 2020"
+     },
+     {
+      "t": "Culture of aspirated fluid is the most effective way to get a microbiological diagnosis.",
+      "src": "Neill 2019"
+     },
+     {
+      "t": "In pyogenic abscess, aspirate culture gave a diagnosis more often than blood culture.",
+      "src": "Neill 2019"
+     },
+     {
+      "t": "A UK service did amoebic serology when Entamoeba histolytica was suspected.",
+      "src": "Neill 2019"
+     },
+     {
+      "t": "In Klebsiella abscess, liver enzymes, white cells and C-reactive protein are frequently raised, and albumin is low.",
+      "src": "Angeles-Solano 2025"
+     }
+    ]
+   },
+   {
+    "h": "Antibiotics and drainage",
+    "bridge": "Pyogenic liver abscess needs intravenous broad-spectrum antibiotics.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Antibiotics with image-guided percutaneous treatment should be considered first line.",
+      "src": "He 2020"
+     },
+     {
+      "t": "Options include percutaneous aspiration, percutaneous drainage and open surgical drainage.",
+      "src": "Neill 2019"
+     },
+     {
+      "t": "Resistance to common empirical antibiotics makes early identification of the organism important.",
+      "src": "Neill 2019"
+     }
+    ]
+   },
+   {
+    "h": "Amoebic abscess is different",
+    "bridge": "Amoebic liver abscess generally does not need drainage.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "It can be treated with shorter antimicrobial courses than pyogenic abscess.",
+      "src": "Neill 2019"
+     },
+     {
+      "t": "In Sri Lanka, treatment includes metronidazole, with a luminal drug such as paromomycin to clear the bowel.",
+      "src": "Tharmaratnam 2020"
+     }
+    ]
+   },
+   {
+    "h": "Find the source, watch for spread",
+    "bridge": "Pyogenic liver abscess can be a clue to disease elsewhere.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "If there is no obvious source, seriously consider luminal imaging or colonoscopy, because gastrointestinal cancer is easily missed on initial imaging.",
+      "src": "Neill 2019"
+     },
+     {
+      "t": "Hypervirulent Klebsiella can spread to cause endophthalmitis, meningitis and brain abscess.",
+      "src": "Hasan 2026"
+     },
+     {
+      "t": "These complications are common when diagnosis or drainage is delayed.",
+      "src": "Hasan 2026"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Fever with right upper quadrant pain and hepatomegaly can be a liver abscess.",
+   "Pyogenic abscess needs intravenous antibiotics, with image-guided drainage considered first line.",
+   "An abscess with no obvious source should prompt a search for gastrointestinal cancer."
+  ],
+  "gaps": [
+   "How long to give antibiotics",
+   "How large an abscess must be to need drainage",
+   "Which luminal drug is used in the UK for amoebic abscess"
+  ],
+  "sources": [
+   "Hasan GM, Mohammad T, Zaidi S et al. Klebsiella pneumoniae and pyogenic liver abscess: Emerging clinical threats, virulence mechanisms and therapeutic strategies (Review). Molecular Medicine Reports. 2026. https://doi.org/10.3892/mmr.2026.13800. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Neill L, Edwards F, Collin SM et al. Clinical characteristics and treatment outcomes in a cohort of patients with pyogenic and amoebic liver abscess. BMC Infectious Diseases. 2019. https://doi.org/10.1186/s12879-019-4127-8. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Angeles-Solano M, Tabashsum Z, Chen L et al. Klebsiella pneumoniae liver abscesses: pathogenesis, treatment, and ongoing challenges. Infection and Immunity. 2025. https://doi.org/10.1128/iai.00508-24. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Tharmaratnam T, Kumanan T, Iskandar MA et al. Entamoeba histolytica and amoebic liver abscess in northern Sri Lanka: a public health problem. Tropical Medicine and Health. 2020. https://doi.org/10.1186/s41182-020-0193-2. Licensed under CC BY 4.0. Reworded by Mess.",
+   "He S, Yu J, Wang H et al. Percutaneous fine-needle aspiration for pyogenic liver abscess (3-6 cm): a two-center retrospective study. BMC Infectious Diseases. 2020. https://doi.org/10.1186/s12879-020-05239-5. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Liver cancer": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Hepatocellular carcinoma usually grows in a cirrhotic liver without early symptoms, so people with cirrhosis are offered ultrasound surveillance while cure is still possible.",
+  "steps": [
+   {
+    "h": "Cirrhosis to cancer",
+    "bridge": "Hepatocellular carcinoma is the most common primary liver cancer.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It typically follows inflammation and fibrosis, then cirrhosis, in which nodules can progress through dysplasia to cancer.",
+      "src": "Da 2022"
+     },
+     {
+      "t": "It can invade nearby liver and blood vessels, with the potential to spread widely.",
+      "src": "Da 2022"
+     },
+     {
+      "t": "Conditions that may raise the risk include hepatitis, cirrhosis, gallstones, diabetes, liver flukes and HIV.",
+      "src": "NHS"
+     },
+     {
+      "t": "Many liver cancers are linked to smoking, heavy drinking, and overweight or obesity.",
+      "src": "NHS"
+     },
+     {
+      "t": "Secondary liver cancer has spread from a cancer elsewhere.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Quiet, then jaundice and weight loss",
+    "bridge": "Early liver cancer may cause no symptoms.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Symptoms can include jaundice, itch, dark urine, pale stools, weight loss, tiredness or a lump in the right side of the abdomen.",
+      "src": "NHS"
+     },
+     {
+      "t": "It can also cause vomiting, right upper abdominal or right shoulder pain, early fullness and abdominal swelling.",
+      "src": "NHS"
+     },
+     {
+      "t": "Primary and secondary liver cancer cause the same symptoms.",
+      "src": "NHS"
+     },
+     {
+      "t": "People usually present with intermediate or advanced hepatocellular carcinoma, which has a poor prognosis.",
+      "src": "Da 2022"
+     }
+    ]
+   },
+   {
+    "h": "Watch the cirrhotic liver",
+    "bridge": "Early hepatocellular carcinoma may be curable.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Regular abdominal ultrasound, with or without alpha-fetoprotein, is recommended for people with cirrhosis.",
+      "src": "Da 2022"
+     },
+     {
+      "t": "Some people without cirrhosis, such as certain people with hepatitis B, are also recommended to have screening.",
+      "src": "Da 2022"
+     },
+     {
+      "t": "Both tests have limited sensitivity and specificity.",
+      "src": "Da 2022"
+     }
+    ]
+   },
+   {
+    "h": "Confirm it",
+    "bridge": "Contrast-enhanced CT and MRI detect hepatocellular carcinoma better than surveillance tests.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Contrast-enhanced CT and MRI have traditionally been able to make the diagnosis.",
+      "src": "Da 2022"
+     },
+     {
+      "t": "Tissue sampling is again indicated for classification and for genomic testing to select targeted treatment.",
+      "src": "Da 2022"
+     },
+     {
+      "t": "Biopsy was used infrequently because of the risk of bleeding and of seeding along the needle track.",
+      "src": "Da 2022"
+     }
+    ]
+   },
+   {
+    "h": "Match treatment to tumour and liver",
+    "bridge": "Treatment of liver cancer depends on the cancer, the liver and general health.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Resection is generally for a single tumour confined to the liver, with well-compensated cirrhosis and no significant portal hypertension.",
+      "src": "Da 2022"
+     },
+     {
+      "t": "Transplantation removes both the tumour and the diseased liver.",
+      "src": "Da 2022"
+     },
+     {
+      "t": "Thermal ablation may be used when surgery is not possible.",
+      "src": "NHS"
+     },
+     {
+      "t": "Chemoembolisation can shrink the cancer or control symptoms when surgery is not possible.",
+      "src": "NHS"
+     },
+     {
+      "t": "Targeted medicines or immunotherapy may be used if cancer has spread or surgery is not possible.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "When cure is not possible",
+    "bridge": "Advanced liver cancer may not be curable.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Treatment then aims to limit the cancer and its symptoms and prolong life, with referral to palliative care.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Hepatocellular carcinoma typically follows cirrhosis.",
+   "People with cirrhosis are recommended regular ultrasound surveillance, with or without alpha-fetoprotein.",
+   "Transplantation removes both the tumour and the diseased liver."
+  ],
+  "gaps": [
+   "Tumour size and number limits for transplant",
+   "How liver cancer is staged",
+   "Which immunotherapy is used first",
+   "How often a liver tumour is secondary"
+  ],
+  "sources": [
+   "Da BL, Suchman KI, Lau L et al. Pathogenesis to management of hepatocellular carcinoma. Genes & Cancer. 2022. https://doi.org/10.18632/genesandcancer.226. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Liver failure": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -24147,6 +33863,17 @@ const DRAFTS = {
      },
      {
       "t": "Kidney injury is common; continuous renal replacement is preferred.",
+      "src": "Ozturk 2023"
+     }
+    ]
+   },
+   {
+    "h": "When the liver will not recover",
+    "bridge": "The hard decision is who needs a new liver, and when.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Transplantation is life-saving, but irreversible brain injury or cancer infiltrating the liver rules it out.",
       "src": "Ozturk 2023"
      }
     ]
@@ -24444,6 +34171,139 @@ const DRAFTS = {
    "Hirai T, Katayama K. Mineralocorticoid Receptor Antagonists in Chronic Kidney Disease: Clinical Evidence, Pharmacology, and Drug–Drug Interactions for Personalized Management of Hyperkalemia. International Journal of Molecular Sciences. 2026. https://doi.org/10.3390/ijms27104272. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Lung abscess": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A lung abscess is a cavity of pus in dead lung tissue, usually in someone at risk of aspiration; it develops slowly, shows an air-fluid level and is treated first with antibiotics.",
+  "steps": [
+   {
+    "h": "Aspiration, infection, cavity",
+    "bridge": "Primary lung abscess, the predominant type, occurs in people at risk of aspiration.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Infected lung tissue dies and forms a thick-walled cavity containing pus.",
+      "src": "Yousef 2022"
+     },
+     {
+      "t": "Risk factors include alcohol misuse, gum disease, older age, vomiting, gastric reflux and underlying lung conditions.",
+      "src": "Akinboboye 2022"
+     },
+     {
+      "t": "Secondary abscesses are caused by conditions such as immunocompromise, malignancy and complications of surgery.",
+      "src": "Akinboboye 2022"
+     },
+     {
+      "t": "Infection is usually polymicrobial and may involve anaerobes and aerobes.",
+      "src": "Akinboboye 2022"
+     },
+     {
+      "t": "Anaerobes include Fusobacterium, Peptostreptococcus and Bacteroides.",
+      "src": "Akinboboye 2022"
+     }
+    ]
+   },
+   {
+    "h": "Weeks of fever and sweats",
+    "bridge": "People with lung abscess usually have an indolent course.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Fever, cough, purulent sputum, pleuritic chest pain and weight loss.",
+      "src": "Akinboboye 2022"
+     },
+     {
+      "t": "Look for poor dentition and abnormal breath sounds, and for clubbing if there is underlying lung disease.",
+      "src": "Akinboboye 2022"
+     },
+     {
+      "t": "Necrotising pneumonia differs: its onset is rapid, often with sepsis.",
+      "src": "Kapania 2024"
+     }
+    ]
+   },
+   {
+    "h": "Look for a fluid level",
+    "bridge": "Chest X-ray usually shows a cavity in lung abscess.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "The cavity usually contains an air-fluid level.",
+      "src": "Akinboboye 2022"
+     },
+     {
+      "t": "CT can help to tell an abscess from malignancy and from empyema, and can find smaller cavities.",
+      "src": "Akinboboye 2022"
+     },
+     {
+      "t": "Some features of an abscess can mimic cancer.",
+      "src": "Akinboboye 2022"
+     },
+     {
+      "t": "Necrotising pneumonia frequently shows multiple micro-abscesses, not one larger cavity.",
+      "src": "Kapania 2024"
+     },
+     {
+      "t": "Microbiology and bronchoscopy can be used to tailor management.",
+      "src": "Akinboboye 2022"
+     }
+    ]
+   },
+   {
+    "h": "Antibiotics first",
+    "bridge": "Lung abscess is treated with antibiotics.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "In children, intravenous antibiotics alone are recommended as initial treatment.",
+      "src": "Yousef 2022"
+     },
+     {
+      "t": "Options include clindamycin, a penicillin with a beta-lactamase inhibitor, or a carbapenem.",
+      "src": "Akinboboye 2022"
+     },
+     {
+      "t": "In children, think of an underlying cause, especially if the response is not optimal.",
+      "src": "Yousef 2022"
+     }
+    ]
+   },
+   {
+    "h": "If antibiotics fail",
+    "bridge": "Lung abscess sometimes needs more than antibiotics.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "In children, percutaneous aspiration is advisable before more invasive procedures.",
+      "src": "Yousef 2022"
+     },
+     {
+      "t": "Reasons for surgery include a very large cavity, an obstructing tumour, antibiotic resistance and massive haemoptysis.",
+      "src": "Akinboboye 2022"
+     },
+     {
+      "t": "Associated conditions include bronchopulmonary fistula, empyema and necrotising pneumonia.",
+      "src": "Akinboboye 2022"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Weeks of fever, sweats and purulent sputum in someone at risk of aspiration suggest a lung abscess.",
+   "A cavity with an air-fluid level is the usual X-ray finding.",
+   "CT helps to tell an abscess from cancer and empyema."
+  ],
+  "gaps": [
+   "Which lung segments are most often affected",
+   "Which antibiotic to start in adults, and for how long",
+   "When to drain an abscess in adults"
+  ],
+  "sources": [
+   "Yousef L, Yousef A, Al-Shamrani A et al. Lung Abscess Case Series and Review of the Literature. Children. 2022. https://doi.org/10.3390/children9071047. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Akinboboye O, Walls S. The Mass-Querade: Lung Abscess Mimicking Primary Lung Cancer. Cureus. 2022. https://doi.org/10.7759/cureus.27725. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Kapania EM, Cavallazzi R. Necrotizing Pneumonia: A Practical Guide for the Clinician. Pathogens. 2024. https://doi.org/10.3390/pathogens13110984. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Lung cancer": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -24588,7 +34448,7 @@ const DRAFTS = {
     "section": "Complications",
     "pts": [
      {
-      "t": "Metastases most often appear in regional lymph nodes, then the liver, brain, other lung, bones and adrenal glands.",
+      "t": "Metastases most often appear in regional lymph nodes, then the liver, brain, other lung, bones, adrenal glands, subcutaneous tissue and bone marrow.",
       "src": "Smolarz 2025"
      }
     ]
@@ -25204,6 +35064,10 @@ const DRAFTS = {
     "section": "Complications",
     "pts": [
      {
+      "t": "If vision gets worse, people should contact their specialist as soon as possible.",
+      "src": "NHS"
+     },
+     {
       "t": "Untreated wet disease may lead to subretinal fibrosis and scarring.",
       "src": "Vyawahare 2022"
      },
@@ -25367,6 +35231,148 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Malabsorption": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Malabsorption is the faulty uptake of nutrients, and the task is to spot it, find the cause and replace what is missing.",
+  "steps": [
+   {
+    "h": "Nutrients that do not get in",
+    "bridge": "Absorption needs enzymes, bile and a healthy bowel lining.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Malabsorption is the faulty passage of nutrients into the blood and lymph.",
+      "src": "Lenti 2025"
+     },
+     {
+      "t": "Causes may include coeliac disease, pancreatic insufficiency, Crohn's disease, lactase deficiency and bowel surgery.",
+      "src": "Lenti 2025"
+     },
+     {
+      "t": "Bile acid malabsorption is an under-recognised cause of chronic diarrhoea.",
+      "src": "Lyutakov 2019"
+     },
+     {
+      "t": "Overt malabsorption should not be put down to normal ageing.",
+      "src": "Lenti 2025"
+     }
+    ]
+   },
+   {
+    "h": "How it shows",
+    "bridge": "Stools, weight and blood tests all give clues.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Stools may be fatty, foul-smelling, greasy, frothy and hard to flush away.",
+      "src": "NHS"
+     },
+     {
+      "t": "People may develop micronutrient deficiencies, which depend on the part of the gut affected.",
+      "src": "Lenti 2025"
+     },
+     {
+      "t": "Folate can become deficient in coeliac disease, inflammatory bowel disease or after bariatric surgery.",
+      "src": "Lenti 2025"
+     },
+     {
+      "t": "Conditions with fat malabsorption are among the most common causes of vitamin K deficiency.",
+      "src": "Lenti 2025"
+     },
+     {
+      "t": "Classic symptoms in children include failure to thrive, weight loss and chronic diarrhoea.",
+      "src": "Lenti 2025"
+     }
+    ]
+   },
+   {
+    "h": "Finding the cause",
+    "bridge": "Start with simple tests and look for the common cause first.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "The first assessment should include a detailed history, examination and screening blood tests.",
+      "src": "Lenti 2025"
+     },
+     {
+      "t": "Coeliac disease should always be looked for when there is no other obvious explanation.",
+      "src": "Lenti 2025"
+     },
+     {
+      "t": "People being tested need to keep eating gluten, and should not start a gluten-free diet until a specialist confirms the diagnosis.",
+      "src": "NHS"
+     },
+     {
+      "t": "Faecal elastase is a simple test for pancreatic insufficiency, but may be falsely positive in watery stools.",
+      "src": "Lenti 2025"
+     }
+    ]
+   },
+   {
+    "h": "What can look similar",
+    "bridge": "Bowel symptoms alone do not prove malabsorption.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Lactose intolerance gives symptoms after eating food containing lactose.",
+      "src": "NHS"
+     },
+     {
+      "t": "Irritable bowel syndrome can cause cramps, bloating and diarrhoea.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Treating it",
+    "bridge": "Treat the cause and replace what is missing.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Treatment aims to treat the cause, help the remaining gut to adapt, and replace missing nutrients.",
+      "src": "Lenti 2025"
+     },
+     {
+      "t": "People with malnutrition need dietetic advice, and oral supplements are the first step in medical nutrition.",
+      "src": "Lenti 2025"
+     },
+     {
+      "t": "In chronic pancreatitis with exocrine insufficiency, enzyme replacement works best with meals.",
+      "src": "Tłustochowicz 2025"
+     },
+     {
+      "t": "Some people may develop intestinal failure, which requires intravenous supplementation.",
+      "src": "Lenti 2025"
+     },
+     {
+      "t": "Parenteral nutrition should be kept for patients with intestinal failure.",
+      "src": "Lenti 2025"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Think of malabsorption when fatty stools, weight loss and deficiencies come together.",
+   "Look for coeliac disease when there is no other obvious cause.",
+   "Keep gluten in the diet until testing is finished."
+  ],
+  "gaps": [
+   "How breath tests are used",
+   "Treatment of small intestinal bacterial overgrowth",
+   "Treatment of bile acid malabsorption",
+   "Infections that cause malabsorption after travel"
+  ],
+  "sources": [
+   "Lenti MV, Hammer HF, Tacheci I et al. European Consensus on Malabsorption—UEG & SIGE, LGA, SPG, SRGH, CGS, ESPCG, EAGEN, ESPEN, and ESPGHAN. United European Gastroenterology Journal. 2025. https://doi.org/10.1002/ueg2.70011. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Lyutakov I, Ursini F, Penchev P et al. Methods for diagnosing bile acid malabsorption: a systematic review. BMC Gastroenterology. 2019. https://doi.org/10.1186/s12876-019-1102-1. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Tłustochowicz K, Krajewska A, Kowalik A et al. Treatment Strategies for Chronic Pancreatitis (CP). Pharmaceuticals. 2025. https://doi.org/10.3390/ph18030311. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Malaria": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -25524,6 +35530,743 @@ const DRAFTS = {
    "Alghamdi JM, Al-Qahtani AA, Alhamlan FS et al. Recent Advances in the Treatment of Malaria. Pharmaceutics. 2024. https://doi.org/10.3390/pharmaceutics16111416. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Mallory-Weiss tear": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Retching followed by haematemesis with little pain suggests a Mallory-Weiss tear; resuscitate, assess risk and confirm by endoscopy.",
+  "steps": [
+   {
+    "h": "A tear at the junction",
+    "bridge": "A Mallory-Weiss tear is a longitudinal tear in the mucosa, typically where the oesophagus meets the stomach.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It usually results from prolonged vomiting, coughing, straining or raised intra-abdominal pressure.",
+      "src": "Gharib 2026"
+     },
+     {
+      "t": "Excessive alcohol is a major predisposing factor; bulimia nervosa and reflux disease are others.",
+      "src": "Gharib 2026"
+     },
+     {
+      "t": "Most tears stay in the mucosa, but deeper ones can involve vessels and bleed significantly.",
+      "src": "Gharib 2026"
+     }
+    ]
+   },
+   {
+    "h": "Blood after retching",
+    "bridge": "Vomiting blood is the main symptom of a Mallory-Weiss tear.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Bleeding can present as haematemesis and melaena, depending on the amount.",
+      "src": "Shi 2023"
+     },
+     {
+      "t": "Pain is uncommon unless complications occur.",
+      "src": "Gharib 2026"
+     },
+     {
+      "t": "It can occur without vomiting, when something else suddenly raises pressure in the stomach.",
+      "src": "Homma 2026"
+     },
+     {
+      "t": "If forceful, repeated vomiting came first, keep a high suspicion for small bowel obstruction.",
+      "src": "Gharib 2026"
+     }
+    ]
+   },
+   {
+    "h": "Tear or rupture?",
+    "bridge": "Mallory-Weiss tear and Boerhaave syndrome can both follow vomiting.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Bleeding with less pain commonly points to Mallory-Weiss; minimal haematemesis with more pain points to Boerhaave.",
+      "src": "Haba 2020"
+     },
+     {
+      "t": "Boerhaave syndrome goes through the full wall; Mallory-Weiss does not go beyond the submucosa.",
+      "src": "Predescu 2025"
+     },
+     {
+      "t": "Peptic ulcer is the most common cause of upper gastrointestinal bleeding, and varices are the usual cause in cirrhosis.",
+      "src": "Menichelli 2024"
+     }
+    ]
+   },
+   {
+    "h": "Look with an endoscope",
+    "bridge": "Endoscopy confirms a Mallory-Weiss tear.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "It allows direct viewing, treatment, exclusion of other sources and assessment of bleeding activity.",
+      "src": "Gharib 2026"
+     },
+     {
+      "t": "Radiological tests are not useful for diagnosing it.",
+      "src": "Haba 2020"
+     },
+     {
+      "t": "The Glasgow Blatchford Score uses haemoglobin, urea, heart rate, blood pressure, comorbidity, syncope and melaena.",
+      "src": "Orpen-Palmer 2023"
+     }
+    ]
+   },
+   {
+    "h": "Resuscitate, then usually wait",
+    "bridge": "Care of a Mallory-Weiss tear starts like any upper gastrointestinal bleed.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Thorough assessment and appropriate resuscitation are essential to stabilise the patient.",
+      "src": "Orpen-Palmer 2023"
+     },
+     {
+      "t": "Very low-risk patients can safely have outpatient management; higher-risk patients receive inpatient care.",
+      "src": "Orpen-Palmer 2023"
+     },
+     {
+      "t": "A conservative approach is appropriate for most people, because tears are mostly self-limited and rarely recur.",
+      "src": "Shi 2023"
+     },
+     {
+      "t": "With severe bleeding, endoscopic haemostasis is the first choice.",
+      "src": "Shi 2023"
+     },
+     {
+      "t": "Tranexamic acid is not recommended in upper gastrointestinal bleeding.",
+      "src": "Menichelli 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Retching and then blood suggests a Mallory-Weiss tear.",
+   "Severe chest pain after vomiting suggests Boerhaave syndrome instead.",
+   "Most tears settle without endoscopic treatment, but severe bleeding needs it."
+  ],
+  "gaps": [
+   "How soon endoscopy should be done after a suspected tear",
+   "Which endoscopic treatment works best for a bleeding tear",
+   "When to restart anticoagulants after a tear"
+  ],
+  "sources": [
+   "Gharib DT, Ghalib OH, Salih SH et al. Mallory-Weiss tear with intestinal obstruction: case report and literature review. Journal of Surgical Case Reports. 2026. https://doi.org/10.1093/jscr/rjag585. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Shi S, Yang X, Zhang X et al. Mallory-Weiss syndrome in four hemodialysis patients: a case study. BMC Nephrology. 2023. https://doi.org/10.1186/s12882-023-03250-x. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Homma S. Mallory-Weiss Syndrome Without Vomiting Following Cardiopulmonary Resuscitation With a Laryngeal Tube. Cureus. 2026. https://doi.org/10.7759/cureus.110809. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Haba Y, Yano S, Akizuki H et al. Boerhaave syndrome due to excessive alcohol consumption: two case reports. International Journal of Emergency Medicine. 2020. https://doi.org/10.1186/s12245-020-00318-5. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Predescu D, Achim F, Socea B et al. Boerhaave Syndrome—Narrative Review. Diagnostics. 2025. https://doi.org/10.3390/diagnostics15192463. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Menichelli D, Gazzaniga G, Del Sole F et al. Acute upper and lower gastrointestinal bleeding management in older people taking or not taking anticoagulants: a literature review. Frontiers in Medicine. 2024. https://doi.org/10.3389/fmed.2024.1399429. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Orpen-Palmer J, Stanley AJ. A Review of Risk Scores within Upper Gastrointestinal Bleeding. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12113678. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Malnutrition": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Malnutrition comes from low intake, higher needs or poor absorption; feeding has to be restarted carefully in severe cases.",
+  "steps": [
+   {
+    "h": "Three routes in",
+    "bridge": "Malnutrition (undernutrition) is caused by a lack of nutrients.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Three main conditions lead to it: low intake, increased requirements and impaired nutrient bioavailability.",
+      "src": "Norman 2021"
+     },
+     {
+      "t": "Illnesses that can lead to it include cancer, liver disease, COPD, depression, inflammatory bowel disease, dementia and eating disorders.",
+      "src": "NHS"
+     },
+     {
+      "t": "Healing after surgery or a burn, or involuntary movements such as a tremor, can raise energy needs.",
+      "src": "NHS"
+     },
+     {
+      "t": "Poor teeth, disability, isolation, limited cooking knowledge, alcohol or drug dependency and low income can contribute.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Spotting it",
+    "bridge": "The main symptom of malnutrition is unintentional weight loss.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Others include reduced appetite, tiredness, weakness, frequent illness, slow wound healing, poor concentration, feeling cold and low mood.",
+      "src": "NHS"
+     },
+     {
+      "t": "Clothes, belts and jewellery that become looser over time may be a clue.",
+      "src": "NHS"
+     },
+     {
+      "t": "A person who is a healthy weight or overweight can still be malnourished.",
+      "src": "NHS"
+     },
+     {
+      "t": "In a child, it can cause faltering growth, changes in behaviour and low energy.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Confirming it",
+    "bridge": "Checking starts with weight, height and recent changes in appetite.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "A GP can measure weight and height, and ask about medical problems and recent changes in weight or appetite.",
+      "src": "NHS"
+     },
+     {
+      "t": "The GLIM criteria need a physical sign (weight loss, low BMI or low muscle mass) plus a cause (reduced intake or absorption, or inflammation).",
+      "src": "Norman 2021"
+     },
+     {
+      "t": "Cachexia is wasting driven by inflammation, with striking muscle loss, in diseases such as cancer, chronic kidney disease and COPD.",
+      "src": "Norman 2021"
+     }
+    ]
+   },
+   {
+    "h": "What it does",
+    "bridge": "Malnutrition is associated with increased mortality in both acute and chronic disease.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Loss of skeletal muscle increases the risk of sarcopenia: loss of muscle mass, strength and function.",
+      "src": "Norman 2021"
+     },
+     {
+      "t": "Malnutrition impairs immune function; in older adults this increases the risk of infection and delays recovery.",
+      "src": "Norman 2021"
+     },
+     {
+      "t": "It impairs wound healing, partly because of micronutrient deficiency.",
+      "src": "Norman 2021"
+     }
+    ]
+   },
+   {
+    "h": "Feeding, step by step",
+    "bridge": "Treatment moves from food to supplements, then tubes, then a vein.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "The first advice is usually to eat fortified foods high in calories and protein, snack between meals and have high-calorie drinks.",
+      "src": "NHS"
+     },
+     {
+      "t": "If these changes are not enough, nutritional drinks or supplements may be suggested.",
+      "src": "NHS"
+     },
+     {
+      "t": "If a person cannot eat enough, for example with dysphagia, options include a nasogastric tube, a PEG tube or parenteral nutrition.",
+      "src": "NHS"
+     },
+     {
+      "t": "Parenteral nutrition is indicated when oral or enteral nutrition is insufficient, or when the gut fails.",
+      "src": "Reber 2019"
+     },
+     {
+      "t": "Home care, occupational therapy, meals at home and speech and language therapy may also help.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Restarting food safely",
+    "bridge": "Severely malnourished patients can develop refeeding syndrome.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Refeeding with carbohydrate increases insulin, which shifts electrolytes into cells and can sharply lower their serum levels.",
+      "src": "Reber 2019"
+     },
+     {
+      "t": "Refeeding syndrome brings low phosphate, potassium and magnesium, thiamine depletion, fluid imbalance and cardiac arrhythmias.",
+      "src": "Reber 2019"
+     },
+     {
+      "t": "Phosphate, magnesium, calcium and potassium are monitored regularly, corrected carefully and replaced quickly when needed.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Thiamine and a multivitamin are given immediately before and during refeeding, to help prevent neurological complications.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Severely malnourished children cannot be given a normal diet immediately and usually need special care in hospital.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "A person who is a healthy weight or overweight can still be malnourished.",
+   "Parenteral nutrition is indicated when oral or enteral nutrition is insufficient, or when the gut fails.",
+   "Thiamine is given immediately before and during refeeding, with electrolytes monitored and corrected."
+  ],
+  "gaps": [
+   "The malnutrition screening tool used in UK hospitals",
+   "Energy and protein targets",
+   "Consent and capacity in tube feeding",
+   "How to check a nasogastric tube is in the right place"
+  ],
+  "sources": [
+   "Norman K, Haß U, Pirlich M. Malnutrition in Older Adults—Recent Advances and Remaining Challenges. Nutrients. 2021. https://doi.org/10.3390/nu13082764. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Reber E, Friedli N, Vasiloglou MF et al. Management of Refeeding Syndrome in Medical Inpatients. Journal of Clinical Medicine. 2019. https://doi.org/10.3390/jcm8122202. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Marfan syndrome": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Marfan syndrome is a connective tissue disorder: weak fibrillin affects the skeleton and eyes, and the aorta carries the greatest threat to life.",
+  "steps": [
+   {
+    "h": "A weak support protein",
+    "bridge": "Marfan syndrome is a disorder of the connective tissues.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Less fibrillin lets parts of the body stretch abnormally, and some bones grow too long.",
+      "src": "NHS"
+     },
+     {
+      "t": "It is autosomal dominant: a child can inherit it when only one parent has it.",
+      "src": "NHS"
+     },
+     {
+      "t": "In some people neither parent has it, because the gene changed for the first time in an egg or sperm.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Bones, eyes and spine",
+    "bridge": "The signs can appear in several parts of the body.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Someone may be tall and slim with long, thin limbs and loose joints.",
+      "src": "NHS"
+     },
+     {
+      "t": "A high, arched palate, flat feet, scoliosis and a breastbone that protrudes or indents can occur.",
+      "src": "NHS"
+     },
+     {
+      "t": "Vision problems affect many people, and lens dislocation is common.",
+      "src": "NHS"
+     },
+     {
+      "t": "Short-sightedness, glaucoma, cataracts and retinal detachment can also occur.",
+      "src": "NHS"
+     },
+     {
+      "t": "Dural ectasia can cause backache, headache, and numbness or pain in the legs.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "The aorta matters most",
+    "bridge": "Cardiovascular problems are the main causes of illness.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "The aortic root widens, and dissection of an aneurysm is the greatest threat to life.",
+      "src": "Marelli 2023"
+     },
+     {
+      "t": "The mitral, tricuspid or aortic valve may leak.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Making the diagnosis",
+    "bridge": "The revised Ghent criteria combine signs, family history and genetics.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Aortic root involvement with lens dislocation gives a definite diagnosis.",
+      "src": "Marelli 2023"
+     },
+     {
+      "t": "A transthoracic echocardiogram is recommended to assess and follow the aortic root.",
+      "src": "Marelli 2023"
+     },
+     {
+      "t": "Most signs do not usually appear until later childhood and the teenage years, so diagnosis in children is difficult.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Syndromes that look similar",
+    "bridge": "Tall, slim children do not necessarily have Marfan syndrome.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Loeys-Dietz syndrome: many have a bifid uvula, cleft palate or widely spaced eyes, and lens dislocation is never present.",
+      "src": "Marelli 2023"
+     },
+     {
+      "t": "Homocystinuria: lens dislocation too, but also thromboembolic events and variable intellectual disability.",
+      "src": "Marelli 2023"
+     },
+     {
+      "t": "Ehlers-Danlos syndrome can also be difficult to distinguish.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Protecting the aorta",
+    "bridge": "Treatment aims to slow enlargement and operate in time.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Beta blockers are often prescribed and help to slow enlargement of the aorta.",
+      "src": "NHS"
+     },
+     {
+      "t": "If beta blockers cannot be taken, an angiotensin receptor blocker such as losartan may be prescribed.",
+      "src": "NHS"
+     },
+     {
+      "t": "Surgery to replace an enlarged section must be done before the aorta becomes too big.",
+      "src": "NHS"
+     },
+     {
+      "t": "Sports such as heavy weightlifting may need to be avoided, because raised blood pressure may increase the risk of a tear.",
+      "src": "NHS"
+     },
+     {
+      "t": "Pregnancy raises the risk of aortic dissection, especially straight after the birth.",
+      "src": "Marelli 2023"
+     },
+     {
+      "t": "Preconception care is recommended; angiotensin receptor blockers and ACE inhibitors should be avoided in pregnancy.",
+      "src": "Marelli 2023"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Dissection of an aortic aneurysm is the greatest threat to life in Marfan syndrome.",
+   "Aortic root involvement with lens dislocation gives a definite diagnosis.",
+   "Angiotensin receptor blockers should be avoided in pregnancy."
+  ],
+  "gaps": [
+   "The aortic diameter at which surgery is offered",
+   "How often to repeat scans",
+   "Drug doses",
+   "How to manage acute aortic dissection (see its own topic)"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Marelli S, Micaglio E, Taurino J et al. Marfan Syndrome: Enhanced Diagnostic Tools and Follow-up Management Strategies. Diagnostics. 2023. https://doi.org/10.3390/diagnostics13132284. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Mastitis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Most mastitis settles with continued milk removal and pain relief; antibiotics are for symptoms that are not improving, and an abscess needs drainage.",
+  "steps": [
+   {
+    "h": "Milk that does not move",
+    "bridge": "Mastitis is inflammation of breast tissue, with or without breastfeeding.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Bacteria are thought to enter through nipple cracks and multiply in ducts where milk flow has slowed or is blocked.",
+      "src": "Pathan 2026"
+     },
+     {
+      "t": "Staphylococcus aureus is the organism found most often in lactational mastitis.",
+      "src": "Pathan 2026"
+     },
+     {
+      "t": "Without breastfeeding, causes include smoking, nipple damage, a breast implant and a weakened immune system.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "One hot, sore breast",
+    "bridge": "Mastitis often comes on quickly.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It usually affects one breast: a swollen, hot, painful area, a wedge-shaped lump or hard area, or a burning pain.",
+      "src": "NHS"
+     },
+     {
+      "t": "It may also cause aches, a high temperature and tiredness.",
+      "src": "NHS"
+     },
+     {
+      "t": "Redness can be harder to see on black or brown skin.",
+      "src": "NHS"
+     },
+     {
+      "t": "The diagnosis is generally clinical. In some cases a culture guides antibiotics.",
+      "src": "Saifi 2024"
+     }
+    ]
+   },
+   {
+    "h": "Keep the milk moving",
+    "bridge": "Mastitis can usually be treated at home, but sometimes needs medical help.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Breastfeeding women should keep feeding on demand, or hand express if feeding is too painful, with good attachment.",
+      "src": "NHS"
+     },
+     {
+      "t": "They should not press firmly, express more than the baby needs or stop breastfeeding suddenly.",
+      "src": "NHS"
+     },
+     {
+      "t": "A cold compress, paracetamol or ibuprofen, and rest may ease symptoms.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "When antibiotics are needed",
+    "bridge": "Some women with mastitis need more than home treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Antibiotics are usually prescribed when symptoms are not getting better.",
+      "src": "NHS"
+     },
+     {
+      "t": "Very small amounts of the antibiotic may pass into breast milk, which might make the baby irritable and restless.",
+      "src": "NHS"
+     },
+     {
+      "t": "Feeling very unwell, or getting worse quickly, needs an urgent GP appointment.",
+      "src": "NHS"
+     },
+     {
+      "t": "Signs of sepsis need emergency care: very fast breathing, confusion, slurred speech, or blue, pale or blotchy skin.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "If it becomes an abscess",
+    "bridge": "Mastitis that is not treated quickly can lead to a breast abscess.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "An abscess may cause a lump or swelling with pain, warmth, a high temperature and feeling unwell.",
+      "src": "NHS"
+     },
+     {
+      "t": "A suspected abscess needs hospital referral for an ultrasound scan.",
+      "src": "NHS"
+     },
+     {
+      "t": "The pus is drained in hospital with a needle or a small cut.",
+      "src": "NHS"
+     },
+     {
+      "t": "Flucloxacillin is an antibiotic of choice in lactational abscess, unless tests or MRSA point elsewhere. Penicillin allergy needs another drug, such as clindamycin if severe.",
+      "src": "Egbe 2020"
+     },
+     {
+      "t": "Women should keep feeding from both breasts if they can.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "If it does not settle",
+    "bridge": "Not every inflamed breast is simple mastitis.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Ultrasound is the main imaging test for breast inflammation.",
+      "src": "Pathan 2026"
+     },
+     {
+      "t": "A galactocele may look like an abscess. Aspirating milky fluid usually confirms it.",
+      "src": "Pathan 2026"
+     },
+     {
+      "t": "Chronic inflammatory conditions can mimic breast cancer clinically and on imaging.",
+      "src": "Pathan 2026"
+     },
+     {
+      "t": "If mastitis recurs or does not respond when not breastfeeding, a biopsy is needed.",
+      "src": "Pathan 2026"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Breastfeeding should continue during mastitis.",
+   "Antibiotics are usually for mastitis that is not getting better.",
+   "A suspected breast abscess needs an ultrasound scan and drainage in hospital."
+  ],
+  "gaps": [
+   "How long a course of antibiotics lasts",
+   "The antibiotic for mastitis in someone allergic to penicillin",
+   "How to prevent mastitis from coming back"
+  ],
+  "sources": [
+   "Pathan H, Zeeshan S, Khan A. Image-guided and surgical management of breast infections: Addressing diagnostic and therapeutic challenges. Pakistan Journal of Medical Sciences. 2026. https://doi.org/10.12669/pjms.42.(11AASC).15596. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Saifi F, Jeoboam B, Demory Beckler M et al. The Association Between Lactational Infective Mastitis and the Microbiome: Development, Onset, and Treatments. Cureus. 2024. https://doi.org/10.7759/cureus.62717. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Egbe TO, Njamen TN, Essome H et al. The estimated incidence of lactational breast abscess and description of its management by percutaneous aspiration at the Douala General Hospital, Cameroon. International Breastfeeding Journal. 2020. https://doi.org/10.1186/s13006-020-00271-2. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Mastoiditis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Mastoiditis is a complication of acute otitis media that pushes the ear forward and needs hospital treatment with intravenous antibiotics.",
+  "steps": [
+   {
+    "h": "From the middle ear to the mastoid",
+    "bridge": "Mastoiditis is a rare but serious infection of the mastoid bone behind the ear.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It mostly affects young children and often follows acute otitis media.",
+      "src": "Shiner 2024"
+     },
+     {
+      "t": "The mastoid air cells are continuous with the middle ear cleft.",
+      "src": "Shiner 2024"
+     },
+     {
+      "t": "The organism most often implicated is Streptococcus pneumoniae.",
+      "src": "Saeed 2023"
+     }
+    ]
+   },
+   {
+    "h": "Behind the ear",
+    "bridge": "There is usually pain or tenderness, redness and swelling behind the ear.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The ear is pushed forward; the diagnosis rests on these clinical signs.",
+      "src": "Shrestha 2021"
+     },
+     {
+      "t": "Redness can be harder to see on brown or black skin.",
+      "src": "NHS"
+     },
+     {
+      "t": "Other symptoms: ear discharge, fever, tiredness, irritability, headache and hearing loss.",
+      "src": "NHS"
+     },
+     {
+      "t": "A fluctuant swelling over the mastoid might indicate a subperiosteal abscess.",
+      "src": "Shiner 2024"
+     }
+    ]
+   },
+   {
+    "h": "Look at the eardrum",
+    "bridge": "The GP looks for infection inside the ear with an otoscope.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Clues to otitis externa are severe pain over the tragus and pinna, a swollen canal and canal discharge.",
+      "src": "Saeed 2023"
+     },
+     {
+      "t": "Samples should come from the mastoid or middle ear, because Pseudomonas colonises the outer ear.",
+      "src": "Saeed 2023"
+     },
+     {
+      "t": "Imaging should be used to look for possible complications, not to confirm the diagnosis.",
+      "src": "Sarno 2025"
+     }
+    ]
+   },
+   {
+    "h": "Hospital treatment",
+    "bridge": "Mastoiditis is treated by an ear specialist in hospital.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "The main treatment is intravenous antibiotics.",
+      "src": "NHS"
+     },
+     {
+      "t": "If antibiotics do not work, drainage of pus or mastoidectomy may be needed.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "When it spreads",
+    "bridge": "Mastoiditis that is not treated quickly can lead to permanent hearing loss or meningitis.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "It can also cause epidural or subdural abscess, brain abscess and lateral sinus thrombophlebitis.",
+      "src": "Shrestha 2021"
+     },
+     {
+      "t": "Cerebral venous sinus thrombosis is rare but serious, and often diagnosed late because symptoms are nonspecific.",
+      "src": "Sellam 2025"
+     },
+     {
+      "t": "Intracranial complications are an indication for immediate surgery.",
+      "src": "Shrestha 2021"
+     },
+     {
+      "t": "With early recognition and effective treatment, the outlook is good.",
+      "src": "Shrestha 2021"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "There is usually pain or tenderness, redness and swelling behind the ear.",
+   "The main treatment is intravenous antibiotics.",
+   "Mastoiditis that is not treated quickly can lead to permanent hearing loss or meningitis."
+  ],
+  "gaps": [
+   "Which children need a scan on admission",
+   "How long antibiotics should continue",
+   "When mastoidectomy should be done",
+   "How hearing should be followed up"
+  ],
+  "sources": [
+   "Shiner YA, Samuel O, Saliba W et al. Risk factors for recurrent acute mastoiditis in pediatric patients: a registry-based cohort study. European Archives of Oto-Rhino-Laryngology. 2024. https://doi.org/10.1007/s00405-024-08473-8. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Saeed A, Maharjan R. A Child With Retroauricular Tenderness: Is It Really Mastoiditis?. Cureus. 2023. https://doi.org/10.7759/cureus.39394. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Shrestha IB, Pokharel M, Dhakal A et al. Pediatric Acute Mastoiditis: Our Experience in a Tertiary Care Center. Cureus. 2021. https://doi.org/10.7759/cureus.15052. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Sarno M, Pascarella A, De Lucia A et al. Epidemiological and Clinical Changes in Pediatric Acute Mastoiditis Before and After the COVID-19 Pandemic: An Eight-Year Retrospective Study from a Tertiary-Level Center. Medical Sciences. 2025. https://doi.org/10.3390/medsci13040297. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Sellam Y, Zloczower E, Gete M et al. Acute mastoiditis–associated cerebral sinus venous thrombosis in children: a retrospective review. European Journal of Pediatrics. 2025. https://doi.org/10.1007/s00431-025-06477-y. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Measles": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -25631,7 +36374,7 @@ const DRAFTS = {
     "section": "Complications",
     "pts": [
      {
-      "t": "Higher risk: a weak immune system, infants, and pregnant women who are not fully vaccinated and have never had measles.",
+      "t": "Higher risk: a weak immune system, infants, and pregnant women who are not fully vaccinated or have never had measles.",
       "src": "GOV.UK"
      },
      {
@@ -26017,6 +36760,10 @@ const DRAFTS = {
      {
       "t": "It can affect daily life and mental health; counselling and relaxation techniques can help.",
       "src": "NHS"
+     },
+     {
+      "t": "A driver with sudden or frequent dizziness must tell the DVLA, and must not drive when dizzy or when vertigo is coming on.",
+      "src": "NHS"
      }
     ]
    }
@@ -26067,6 +36814,10 @@ const DRAFTS = {
     "bridge": "Many viruses or bacteria can cause meningitis.",
     "section": "Pathophysiology",
     "pts": [
+     {
+      "t": "Main bacterial causes: Streptococcus pneumoniae and Neisseria meningitidis; vaccination has essentially eradicated Hib meningitis. In infants, group B streptococcus.",
+      "src": "Schiess 2021"
+     },
      {
       "t": "In newborns, group B streptococcus and Escherichia coli lead.",
       "src": "Zainel 2021"
@@ -26152,6 +36903,14 @@ const DRAFTS = {
       "src": "Zainel 2021"
      },
      {
+      "t": "Very young children: Listeria monocytogenes also needs cover, so ampicillin is added.",
+      "src": "Zainel 2021"
+     },
+     {
+      "t": "In UK hospitals, either ampicillin or amoxicillin is used for Listeria cover.",
+      "src": "Ellis 2022"
+     },
+     {
       "t": "All adults with suspected bacterial meningitis should be given empirical steroids, which reduce mortality in pneumococcal meningitis.",
       "src": "Ellis 2022"
      },
@@ -26199,6 +36958,7 @@ const DRAFTS = {
   "sources": [
    "Herold R, Schroten H, Schwerk C. Virulence Factors of Meningitis-Causing Bacteria: Enabling Brain Entry across the Blood–Brain Barrier. International Journal of Molecular Sciences. 2019. https://doi.org/10.3390/ijms20215393. Licensed under CC BY 4.0. Reworded by Mess.",
    "Zainel A, Mitchell H, Sadarangani M. Bacterial Meningitis in Children: Neurological Complications, Associated Risk Factors, and Prevention. Microorganisms. 2021. https://doi.org/10.3390/microorganisms9030535. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Schiess N, Groce NE, Dua T. The Impact and Burden of Neurological Sequelae Following Bacterial Meningitis: A Narrative Review. Microorganisms. 2021. https://doi.org/10.3390/microorganisms9050900. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Kim H, Roh Y, Yoon S. Blood Procalcitonin Level as a Diagnostic Marker of Pediatric Bacterial Meningitis: A Systematic Review and Meta-Analysis. Diagnostics. 2021. https://doi.org/10.3390/diagnostics11050846. Licensed under CC BY 4.0. Reworded by Mess.",
@@ -26445,7 +37205,12 @@ const DRAFTS = {
    },
    {
     "h": "When it is used",
+    "bridge": "Mesalazine is standard treatment for mild to moderate ulcerative colitis.",
     "pts": [
+     {
+      "t": "This is recommended for both adults and children.",
+      "src": "Moss 2022"
+     },
      {
       "t": "In most cases of mild or moderate ulcerative colitis, it can induce and maintain remission.",
       "src": "Liu 2024"
@@ -26539,6 +37304,161 @@ const DRAFTS = {
    "da Cunha Marques J, Nogueira F, Pereira C et al. Mesalazine-Induced Interstitial Nephritis in a Patient With Ulcerative Colitis. Cureus. 2022. https://doi.org/10.7759/cureus.32488. Licensed under CC BY 3.0. Reworded by Mess."
   ]
  },
+ "Mesenteric adenitis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Mesenteric adenitis settles by itself, so the task is to find the child who needs surgery first, then to explain and support.",
+  "steps": [
+   {
+    "h": "What it is",
+    "bridge": "Lymph nodes in the mesentery become inflamed, and then settle by themselves.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "In most cases the cause is thought to be a viral infection of the terminal ileum.",
+      "src": "Helbling 2017"
+     },
+     {
+      "t": "In the primary type, nodes are enlarged, mostly on the right, with no other inflammation found.",
+      "src": "Helbling 2017"
+     },
+     {
+      "t": "It typically occurs in children, adolescents and young adults.",
+      "src": "Helbling 2017"
+     },
+     {
+      "t": "It often follows or accompanies an upper respiratory illness.",
+      "src": "Helbling 2017"
+     }
+    ]
+   },
+   {
+    "h": "How it looks like appendicitis",
+    "bridge": "The symptoms overlap.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Abdominal pain, fever, diarrhoea, nausea and vomiting are usual.",
+      "src": "Shahba 2024"
+     },
+     {
+      "t": "Pain is usually severe, around the umbilicus and in the right iliac fossa, but the child does not usually look very unwell.",
+      "src": "Helbling 2017"
+     },
+     {
+      "t": "It is the most frequent other diagnosis on imaging when appendicitis or intussusception is suspected.",
+      "src": "Helbling 2017"
+     },
+     {
+      "t": "Others include constipation, inflammatory bowel disease, ovarian torsion, basal pneumonia and urinary infection.",
+      "src": "Helbling 2017"
+     }
+    ]
+   },
+   {
+    "h": "Clues on examination",
+    "bridge": "No sign settles it, but some help.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Tenderness is greatest in the right iliac fossa but often extends higher.",
+      "src": "Helbling 2017"
+     },
+     {
+      "t": "One paediatric team finds it less marked and deeper than in appendicitis.",
+      "src": "Helbling 2017"
+     },
+     {
+      "t": "The painful area tends to shift when the child is moved; in appendicitis it is more fixed.",
+      "src": "Helbling 2017"
+     },
+     {
+      "t": "Rebound can occur, but true rigidity is usually absent.",
+      "src": "Helbling 2017"
+     }
+    ]
+   },
+   {
+    "h": "Tests",
+    "bridge": "Ultrasound does more than blood tests.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "White cells and C-reactive protein are often mildly to moderately raised, but are of very limited use.",
+      "src": "Helbling 2017"
+     },
+     {
+      "t": "Urinalysis may help to rule out a urinary tract infection.",
+      "src": "Helbling 2017"
+     },
+     {
+      "t": "Ultrasound shows several enlarged, hypoechoic nodes; no thickened, blind-ending tube supports the diagnosis.",
+      "src": "Helbling 2017"
+     },
+     {
+      "t": "Stool tests for Yersinia and Salmonella are advised only with diarrhoea, especially if it is bloody.",
+      "src": "Helbling 2017"
+     }
+    ]
+   },
+   {
+    "h": "Surgeons first, then support",
+    "bridge": "Appendicitis must not be missed.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "The first aim is to identify quickly any patient who needs surgery, and refer them.",
+      "src": "Helbling 2017"
+     },
+     {
+      "t": "Once the diagnosis is definite, care is fluids and pain relief with paracetamol or a nonsteroidal anti-inflammatory drug.",
+      "src": "Helbling 2017"
+     },
+     {
+      "t": "There is no reason to believe that removing the appendix changes the course.",
+      "src": "Helbling 2017"
+     }
+    ]
+   },
+   {
+    "h": "Explain it, and look behind it",
+    "bridge": "Families need a clear explanation.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Enlarged nodes often make families worry about cancer, so explanation and reassurance are essential.",
+      "src": "Helbling 2017"
+     },
+     {
+      "t": "Patients recover without lasting effects.",
+      "src": "Helbling 2017"
+     },
+     {
+      "t": "Recovery can be slow, and families should be warned of this.",
+      "src": "Helbling 2017"
+     },
+     {
+      "t": "Swollen nodes can also be secondary to appendicitis, inflammatory bowel disease or, more rarely, lupus or sarcoidosis.",
+      "src": "Helbling 2017"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "The first aim is to identify quickly any patient who needs surgery.",
+   "White cells and C-reactive protein are of very limited use in telling who has mesenteric adenitis.",
+   "Care is supportive, and patients recover without lasting effects."
+  ],
+  "gaps": [
+   "How large a node must be to count as abnormal",
+   "How often ultrasound misses appendicitis",
+   "When to scan again if pain goes on"
+  ],
+  "sources": [
+   "Helbling R, Conficconi E, Wyttenbach M et al. Acute Nonspecific Mesenteric Lymphadenitis: More Than “No Need for Surgery”. BioMed Research International. 2017. https://doi.org/10.1155/2017/9784565. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Shahba L, Kuhestani Parizi M, Shafie M et al. Comparison of Clinical and Laboratory Manifestations Between Acute Appendicitis and Mesenteric Lymphadenitis in Children. Cureus. 2024. https://doi.org/10.7759/cureus.62437. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Mesenteric ischaemia": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -26627,8 +37547,13 @@ const DRAFTS = {
    },
    {
     "h": "Resuscitate while the team gathers",
+    "bridge": "Resuscitation starts as soon as acute mesenteric ischaemia is suspected.",
     "section": "Management",
     "pts": [
+     {
+      "t": "Fluid resuscitation is essential when it is suspected.",
+      "src": "Bala 2022"
+     },
      {
       "t": "Start fluids immediately, correct electrolytes and decompress the stomach with a nasogastric tube.",
       "src": "Bala 2022"
@@ -26636,6 +37561,14 @@ const DRAFTS = {
      {
       "t": "Give broad-spectrum antibiotics immediately: loss of the mucosal barrier lets bacteria translocate.",
       "src": "Bala 2022"
+     },
+     {
+      "t": "When a blocked vessel is known or suspected, full-dose unfractionated heparin should be started before surgery.",
+      "src": "Gries 2024"
+     },
+     {
+      "t": "After surgery, anticoagulation is often delayed because the bleeding risk is raised.",
+      "src": "Gries 2024"
      }
     ]
    },
@@ -26696,7 +37629,147 @@ const DRAFTS = {
   "sources": [
    "Bala M, Catena F, Kashuk J et al. Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery. World Journal of Emergency Surgery: WJES. 2022. https://doi.org/10.1186/s13017-022-00443-x. Licensed under CC BY 4.0. Reworded by Mess.",
    "Xhepa G, Vanzulli A, Sciacqua LV et al. Advancements in Treatment Strategies for Chronic Mesenteric Ischemia: A Comprehensive Review. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12227112. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Phan HS, Strate LL. Management of Colonic Diverticular Disease in the Older Adult. Current Gastroenterology Reports. 2025. https://doi.org/10.1007/s11894-025-00986-4. Licensed under CC BY 4.0. Reworded by Mess."
+   "Phan HS, Strate LL. Management of Colonic Diverticular Disease in the Older Adult. Current Gastroenterology Reports. 2025. https://doi.org/10.1007/s11894-025-00986-4. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Gries JJ, Sakamoto T, Chen B et al. Revascularization Strategies for Acute and Chronic Mesenteric Ischemia: A Narrative Review. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13051217. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Metabolic syndrome": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Metabolic syndrome is a cluster of insulin resistance, atherogenic dyslipidaemia, central obesity and hypertension that raises the risk of cardiovascular disease and type 2 diabetes.",
+  "steps": [
+   {
+    "h": "The cluster",
+    "bridge": "Metabolic syndrome is a group of problems linked to insulin resistance.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It includes insulin resistance, atherogenic dyslipidaemia, central obesity and hypertension.",
+      "src": "Fahed 2022"
+     },
+     {
+      "t": "It is more likely with obesity, a high-saturated-fat diet, little exercise, smoking, a lot of alcohol, or a Hispanic or South Asian background.",
+      "src": "NHS"
+     },
+     {
+      "t": "The risk increases with age.",
+      "src": "NHS"
+     },
+     {
+      "t": "Antipsychotics, notably olanzapine, may be associated with metabolic syndrome.",
+      "src": "Bandelow 2026"
+     }
+    ]
+   },
+   {
+    "h": "How the parts connect",
+    "bridge": "Insulin resistance in fat tissue lets free fatty acids rise, and these worsen insulin resistance elsewhere.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Visceral fat matters more than subcutaneous fat because its free fatty acids go directly to the liver.",
+      "src": "Fahed 2022"
+     },
+     {
+      "t": "High free fatty acids raise triglycerides and VLDL; triglyceride moves to HDL, which is cleared faster, so HDL falls.",
+      "src": "Fahed 2022"
+     },
+     {
+      "t": "Insulin resistance adds to hypertension through loss of insulin's vasodilatory effect, sympathetic stimulation and sodium reabsorption.",
+      "src": "Fahed 2022"
+     },
+     {
+      "t": "The end result is a pro-inflammatory state, which explains the raised C-reactive protein.",
+      "src": "Fahed 2022"
+     }
+    ]
+   },
+   {
+    "h": "How it is found",
+    "bridge": "It may cause no symptoms and is usually found after a blood test or check-up.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "The findings that count: raised blood pressure, raised triglycerides, lowered HDL cholesterol, raised fasting glucose and central obesity.",
+      "src": "Fahed 2022"
+     },
+     {
+      "t": "Blood insulin is not part of the criteria; waist circumference is used instead.",
+      "src": "Fahed 2022"
+     },
+     {
+      "t": "Waist circumference must be interpreted along with body mass index.",
+      "src": "Fahed 2022"
+     },
+     {
+      "t": "Checks include body mass index, waist, blood pressure and, usually, blood tests for glucose and blood fats.",
+      "src": "NHS"
+     },
+     {
+      "t": "It is different from metabolic disorders, which are rare genetic conditions.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Treatment",
+    "bridge": "Treatment usually involves making changes to lifestyle.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "In the Diabetes Prevention Program, diet and exercise cut new cases of metabolic syndrome more than metformin did, each compared with placebo.",
+      "src": "Fahed 2022"
+     },
+     {
+      "t": "A Mediterranean diet lowers the risk, and greater adherence is linked with greater reversal.",
+      "src": "Fahed 2022"
+     },
+     {
+      "t": "Medicines may also be offered to help with weight, insulin resistance and glucose, cholesterol and blood pressure.",
+      "src": "NHS"
+     },
+     {
+      "t": "Patients on statins must be monitored for muscular symptoms, liver changes and diabetes, especially with metabolic syndrome or prediabetes.",
+      "src": "Jansen-Chaparro 2021"
+     }
+    ]
+   },
+   {
+    "h": "What it leads to",
+    "bridge": "Metabolic syndrome increases the chances of cardiovascular disease and type 2 diabetes.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Cardiovascular disease and type 2 diabetes are the main risks.",
+      "src": "NHS"
+     },
+     {
+      "t": "It may also increase the chances of fatty liver, osteoarthritis, gout and some cancers, and can sometimes affect fertility.",
+      "src": "NHS"
+     },
+     {
+      "t": "Excess visceral fat is often accompanied by fat in the liver, which may progress to cirrhosis or liver cancer.",
+      "src": "Fahed 2022"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Raised triglycerides and low HDL cholesterol are the lipid changes that count.",
+   "Lifestyle change comes first; medicines treat each part.",
+   "Olanzapine may be associated with metabolic syndrome."
+  ],
+  "gaps": [
+   "The exact cut-off for each finding",
+   "When a statin should be started",
+   "Where weight-loss medicines and surgery fit",
+   "How often to repeat the checks"
+  ],
+  "sources": [
+   "Fahed G, Aoun L, Bou Zerdan M et al. Metabolic Syndrome: Updates on Pathophysiology and Management in 2021. International Journal of Molecular Sciences. 2022. https://doi.org/10.3390/ijms23020786. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Bandelow B. Treatment of posttraumatic stress disorder (PTSD). Dialogues in Clinical Neuroscience. 2026. https://doi.org/10.1080/19585969.2026.2680838. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Jansen-Chaparro S, López-Carmona MD, Cobos-Palacios L et al. Statins and Peripheral Arterial Disease: A Narrative Review. Frontiers in Cardiovascular Medicine. 2021. https://doi.org/10.3389/fcvm.2021.777016. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Metformin": {
@@ -26807,6 +37880,10 @@ const DRAFTS = {
      {
       "t": "In vitamin B12 deficiency, give corrective treatment and continue metformin while it is tolerated and not contraindicated.",
       "src": "GOV.UK"
+     },
+     {
+      "t": "Severe metformin-associated lactic acidosis is treated with renal replacement therapy.",
+      "src": "Caturano 2026"
      }
     ]
    }
@@ -26903,6 +37980,10 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
+      "t": "It can stop a pregnancy from growing and can harm a baby, so reliable contraception is needed.",
+      "src": "NHS"
+     },
+     {
       "t": "People who could get pregnant should use contraception during treatment and for a period after stopping.",
       "src": "NHS"
      },
@@ -26963,6 +38044,7 @@ const DRAFTS = {
   "sources": [
    "Pathak S. Fatal Flaw in the Folate Pathway: Methotrexate-Bactrim Interaction, Misleading Levels, and a Cautionary Case. Cureus. 2025. https://doi.org/10.7759/cureus.99984. Licensed under CC BY 4.0. Reworded by Mess.",
    "Taylor PC, Balsa Criado A, Mongey A et al. How to Get the Most from Methotrexate (MTX) Treatment for Your Rheumatoid Arthritis Patient?—MTX in the Treat-to-Target Strategy. Journal of Clinical Medicine. 2019. https://doi.org/10.3390/jcm8040515. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
@@ -27062,6 +38144,10 @@ const DRAFTS = {
      {
       "t": "Neuroimaging is rarely necessary; its only role is to confirm or exclude secondary causes suspected from red flags.",
       "src": "Eigenbrodt 2021"
+     },
+     {
+      "t": "A GP review is needed for severe, worsening or unusually long attacks, frequent attacks, poor control, or regular attacks around periods.",
+      "src": "NHS"
      }
     ]
    },
@@ -27083,12 +38169,16 @@ const DRAFTS = {
       "src": "Eigenbrodt 2021"
      },
      {
-      "t": "Domperidone or metoclopramide are useful additions for nausea or vomiting.",
+      "t": "Oral ergot alkaloids, opioids and barbiturates should be avoided.",
       "src": "Eigenbrodt 2021"
      },
      {
-      "t": "Oral ergot alkaloids, opioids and barbiturates should be avoided.",
+      "t": "In pregnancy, paracetamol should be used first for an acute attack.",
       "src": "Eigenbrodt 2021"
+     },
+     {
+      "t": "NSAIDs should be avoided from the middle of pregnancy unless clinically required, and are contraindicated in the last trimester.",
+      "src": "GOV.UK"
      }
     ]
    },
@@ -27151,6 +38241,7 @@ const DRAFTS = {
    "Gawde P, Shah H, Patel H et al. Revisiting Migraine: The Evolving Pathophysiology and the Expanding Management Armamentarium. Cureus. 2023. https://doi.org/10.7759/cureus.34553. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Martin VT, Feoktistov A, Solomon GD. A rational approach to migraine diagnosis and management in primary care. Annals of Medicine. 2021. https://doi.org/10.1080/07853890.2021.1995626. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
@@ -27188,6 +38279,10 @@ const DRAFTS = {
      {
       "t": "A second-line medicine, mainly because of side effects such as sedation and weight gain.",
       "src": "Gao 2025"
+     },
+     {
+      "t": "It does not work straight away; people who are not starting to feel better should tell their doctor.",
+      "src": "NHS"
      },
      {
       "t": "People should be told about the risk of suicidal thoughts, and to seek urgent help for new or worsening ones.",
@@ -27244,6 +38339,10 @@ const DRAFTS = {
      {
       "t": "May not suit people with liver, kidney or heart disease, epilepsy, diabetes or schizophrenia.",
       "src": "NHS"
+     },
+     {
+      "t": "After an MAOI, a gap is needed before starting another antidepressant such as mirtazapine, to prevent interactions.",
+      "src": "Gao 2025"
      }
     ]
    },
@@ -27960,6 +39059,465 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Multiple pregnancy": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "The key question in a twin pregnancy is whether the babies share a placenta, because a shared placenta brings its own complications and needs closer scans.",
+  "steps": [
+   {
+    "h": "One egg or two",
+    "bridge": "A multiple pregnancy can start from one egg or more.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Identical twins come from one fertilised egg that divides in two.",
+      "src": "NHS"
+     },
+     {
+      "t": "Non-identical twins come from two separately fertilised eggs.",
+      "src": "NHS"
+     },
+     {
+      "t": "Non-identical twins are more likely with older age, a family history on the mother's side and IVF.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Count the placentas",
+    "bridge": "The risk in a twin pregnancy depends on the placenta.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Monochorionic twins share a placenta, but usually have separate amniotic sacs.",
+      "src": "Sorrenti 2024"
+     },
+     {
+      "t": "The first routine scan usually finds twins, and should also show whether they share a placenta.",
+      "src": "NHS"
+     },
+     {
+      "t": "If this is not clear, another scan should be offered.",
+      "src": "NHS"
+     },
+     {
+      "t": "Monochorionic pregnancies have a higher risk of complications than dichorionic ones.",
+      "src": "Sorrenti 2024"
+     },
+     {
+      "t": "They need different ultrasound surveillance, because complications can become severe quickly.",
+      "src": "Sorrenti 2024"
+     }
+    ]
+   },
+   {
+    "h": "When the blood is shared",
+    "bridge": "Blood vessels can connect monochorionic twins through the shared placenta.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "In twin-twin transfusion syndrome, unbalanced flow overloads the recipient twin and depletes the donor twin.",
+      "src": "Sorrenti 2024"
+     },
+     {
+      "t": "Ultrasound shows too little fluid around the donor and too much around the recipient.",
+      "src": "Sorrenti 2024"
+     },
+     {
+      "t": "The gold standard fetal treatment is fetoscopic laser ablation of the connecting vessels.",
+      "src": "Sorrenti 2024"
+     },
+     {
+      "t": "In twin anaemia polycythaemia sequence, one twin becomes anaemic and the other polycythaemic, without a volume imbalance.",
+      "src": "Sorrenti 2024"
+     },
+     {
+      "t": "In selective growth restriction, one twin is much smaller, probably from unequal sharing of the placenta.",
+      "src": "Sorrenti 2024"
+     },
+     {
+      "t": "If one twin dies after the first trimester, the survivor may develop brain damage.",
+      "src": "Sorrenti 2024"
+     }
+    ]
+   },
+   {
+    "h": "Risks to the mother",
+    "bridge": "A twin pregnancy raises the mother's risks too.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Gestational hypertension, pre-eclampsia and eclampsia are more likely.",
+      "src": "Abdulsalam 2024"
+     },
+     {
+      "t": "Daily aspirin may be prescribed for women at higher risk of pre-eclampsia. Twins or triplets are a risk factor.",
+      "src": "NHS"
+     },
+     {
+      "t": "Preterm labour, early rupture of the membranes, placenta praevia and placental abruption are more likely.",
+      "src": "Abdulsalam 2024"
+     },
+     {
+      "t": "The stretched uterus contracts poorly after delivery, which raises the risk of postpartum haemorrhage.",
+      "src": "Abdulsalam 2024"
+     }
+    ]
+   },
+   {
+    "h": "The birth",
+    "bridge": "Women having twins are normally advised to give birth in hospital.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Electronic monitoring of the babies is usually advised, because complications are more likely.",
+      "src": "NHS"
+     },
+     {
+      "t": "Many twins are born vaginally, which is more likely if the first twin is head down.",
+      "src": "NHS"
+     },
+     {
+      "t": "A planned caesarean section may be recommended if the first twin is breech, one twin is lying sideways or the placenta is low.",
+      "src": "NHS"
+     },
+     {
+      "t": "Triplets or more are almost always delivered by planned caesarean section.",
+      "src": "NHS"
+     },
+     {
+      "t": "Active management of the third stage, including prompt oxytocin, reduces postpartum haemorrhage.",
+      "src": "Abdulsalam 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Early in a twin pregnancy, find out whether the twins share a placenta.",
+   "Too little fluid around one twin and too much around the other suggests twin-twin transfusion syndrome.",
+   "Twin pregnancies raise the risk of pre-eclampsia and postpartum haemorrhage."
+  ],
+  "gaps": [
+   "The recommended week of birth for each type of twins",
+   "Screening for trisomies in a multiple pregnancy",
+   "How often the mother is seen in antenatal clinic"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Sorrenti S, Khalil A, D’Antonio F et al. Counselling in Fetal Medicine: Complications of Monochorionic Diamniotic Twin Pregnancies. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13237295. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Abdulsalam FAM, Bourdakos NE, Burns JWF et al. Twin pregnancy and postpartum haemorrhage: a systematic review and meta-analysis. BMC Pregnancy and Childbirth. 2024. https://doi.org/10.1186/s12884-024-06798-0. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Mumps": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Mumps is a viral infection that causes painful parotid swelling, usually clears without treatment, and matters most for its complications after puberty.",
+  "steps": [
+   {
+    "h": "How it spreads",
+    "bridge": "Mumps is a highly infectious RNA virus.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It spreads in droplets from the nose and throat, and in saliva.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "The virus multiplies in lymphoid tissue of the airways and may then spread through the blood to several organs.",
+      "src": "Wu 2021"
+     },
+     {
+      "t": "This is why the testes, ovaries, brain or meninges can become inflamed after the parotid swelling.",
+      "src": "Wu 2021"
+     }
+    ]
+   },
+   {
+    "h": "The swollen face",
+    "bridge": "Painful swelling of the cheeks and neck is the main symptom.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Headache, fever, muscle aches, tiredness and poor appetite might start a few days before the swelling.",
+      "src": "NHS"
+     },
+     {
+      "t": "The swelling usually begins on one side of the face, then appears on both.",
+      "src": "NHS"
+     },
+     {
+      "t": "It may cause earache, or make chewing, swallowing or speaking difficult.",
+      "src": "NHS"
+     },
+     {
+      "t": "Sometimes there is no swelling, or there are no symptoms at all.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Confirming it",
+    "bridge": "Vaccination history and a saliva test help to settle the diagnosis.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Vaccination or past mumps makes mumps very unlikely, but does not rule it out.",
+      "src": "NHS"
+     },
+     {
+      "t": "Large outbreaks have occurred, including in vaccinated populations.",
+      "src": "Wu 2021"
+     },
+     {
+      "t": "Laboratory testing of an oral fluid (saliva) sample can confirm it.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Mumps is notifiable: doctors must report it to the UK Health Security Agency.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "Looking after the patient",
+    "bridge": "Mumps usually clears without treatment, and there is no specific antiviral.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Very bad headache, vomiting, stiff neck, dislike of bright light, confusion, a seizure or fainting needs A&E or 999.",
+      "src": "NHS"
+     },
+     {
+      "t": "Mumps with abdominal or back pain, or painful or swollen testicles, needs an urgent GP appointment.",
+      "src": "NHS"
+     },
+     {
+      "t": "Sudden, severe testicular pain needs emergency care, as it can be testicular torsion.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "When the testis is involved",
+    "bridge": "Orchitis is the most common complication in young adult men, and mostly affects one testis.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Urine analysis is needed to rule out bacterial infection.",
+      "src": "Wu 2021"
+     },
+     {
+      "t": "Mumps mostly involves the head of the epididymis; bacterial epididymitis commonly affects the tail.",
+      "src": "Wu 2021"
+     },
+     {
+      "t": "Treatment generally includes bed rest, scrotal support, and pain-relieving and anti-inflammatory medicines.",
+      "src": "Wu 2021"
+     },
+     {
+      "t": "Steroids do not change the course of mumps orchitis or prevent later atrophy.",
+      "src": "Wu 2021"
+     },
+     {
+      "t": "The testis can shrink afterwards.",
+      "src": "Wu 2021"
+     }
+    ]
+   },
+   {
+    "h": "Other complications and prevention",
+    "bridge": "Complications are more likely in teenagers and adults, but do not usually cause serious long-term problems.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Mumps sometimes causes meningitis, pancreatitis, swollen ovaries or temporary hearing loss in one ear.",
+      "src": "NHS"
+     },
+     {
+      "t": "MMRV is offered to all young children in the UK; MMR is recommended for older children and adults who missed vaccination.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Mumps with headache, vomiting and a stiff neck needs A&E: think of meningitis.",
+   "Mumps orchitis is viral, so treatment is supportive.",
+   "Mumps can occur without any facial swelling."
+  ],
+  "gaps": [
+   "How often mumps orchitis leads to infertility",
+   "Time from contact to symptoms",
+   "Follow-up after hearing loss"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Wu H, Wang F, Tang D et al. Mumps Orchitis: Clinical Aspects and Mechanisms. Frontiers in Immunology. 2021. https://doi.org/10.3389/fimmu.2021.582946. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Muscular dystrophy": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Muscular dystrophy is inherited muscle weakness that gets worse: Duchenne starts in early childhood, and myotonic dystrophy is the most common adult type.",
+  "steps": [
+   {
+    "h": "The missing muscle protein",
+    "bridge": "Muscular dystrophy is a rare genetic condition that causes worsening muscle weakness.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Duchenne and Becker types are X-linked and affect the gene for dystrophin.",
+      "src": "Nakamura 2019"
+     },
+     {
+      "t": "Duchenne: no dystrophin is made. Becker, which is milder: a shortened dystrophin is made.",
+      "src": "Nakamura 2019"
+     },
+     {
+      "t": "Without dystrophin, the membrane is unstable, calcium rises in the cell and muscle breaks down.",
+      "src": "Nakamura 2019"
+     },
+     {
+      "t": "The altered gene can be inherited, or present from birth even if neither parent has it.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "A boy who struggles to stand up",
+    "bridge": "Duchenne usually affects only boys and progresses quickly.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Typical signs: difficulty running, climbing stairs and rising from the floor (Gowers' sign), falls, toe walking and large calves.",
+      "src": "Mercuri 2023"
+     },
+     {
+      "t": "Early milestones are often delayed, such as head control, sitting and walking.",
+      "src": "Mercuri 2023"
+     },
+     {
+      "t": "The Becker type is milder but can also cause large calves and dilated cardiomyopathy.",
+      "src": "Nakamura 2019"
+     }
+    ]
+   },
+   {
+    "h": "Myotonic dystrophy",
+    "bridge": "This is the most common muscular dystrophy in adults.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Type 1 is autosomal dominant: muscle weakness, myotonia, cataracts, diabetes and heart conduction defects.",
+      "src": "de Pontual 2022"
+     },
+     {
+      "t": "The CTG repeat gets longer with each generation, so disease starts earlier and is more severe.",
+      "src": "de Pontual 2022"
+     }
+    ]
+   },
+   {
+    "h": "Creatine kinase, then genes",
+    "bridge": "A simple blood test can shorten the delay.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Creatine kinase should be routine in the work-up of global developmental delay.",
+      "src": "Mercuri 2023"
+     },
+     {
+      "t": "For Duchenne, always test creatine kinase when ALT and AST are raised, especially if GGT is normal or untested.",
+      "src": "Mercuri 2023"
+     },
+     {
+      "t": "Raised ALT and AST have been mistaken for liver disease, which has delayed the diagnosis.",
+      "src": "Mercuri 2023"
+     },
+     {
+      "t": "Duchenne and Becker types are diagnosed by finding the gene mutation.",
+      "src": "Nakamura 2019"
+     }
+    ]
+   },
+   {
+    "h": "Slowing decline",
+    "bridge": "There is no cure, but treatment can help.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Corticosteroids are recommended as the standard of care for Duchenne muscular dystrophy.",
+      "src": "Malaga 2024"
+     },
+     {
+      "t": "They can cause weight gain, growth failure, behavioural changes, fractures and cataracts.",
+      "src": "Malaga 2024"
+     },
+     {
+      "t": "Care may include physiotherapy, surgery for scoliosis and tight joints, and a machine to help with breathing.",
+      "src": "NHS"
+     },
+     {
+      "t": "Heart problems may be treated with a pacemaker, ACE inhibitors or beta blockers.",
+      "src": "NHS"
+     },
+     {
+      "t": "Couples who could have an affected child may be offered referral to a genetic counsellor.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Heart, lungs and anaesthetics",
+    "bridge": "The greatest dangers lie outside the limb muscles.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "People with Duchenne often die from respiratory or heart failure.",
+      "src": "Nakamura 2019"
+     },
+     {
+      "t": "In myotonic dystrophy type 1, first-degree heart block often progresses to more severe conduction defects.",
+      "src": "Ginjupalli 2025"
+     },
+     {
+      "t": "ECGs and ambulatory monitoring find early problems, so that a pacemaker or defibrillator can be fitted in time.",
+      "src": "Ginjupalli 2025"
+     },
+     {
+      "t": "Suxamethonium or halogenated gases can trigger rhabdomyolysis, mostly in Duchenne and Becker types.",
+      "src": "Tengan 2026"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Creatine kinase is always tested when ALT and AST are raised and Duchenne is possible.",
+   "Myotonic dystrophy type 1 can cause heart block.",
+   "Suxamethonium and halogenated gases can trigger rhabdomyolysis."
+  ],
+  "gaps": [
+   "Limb-girdle and facioscapulohumeral types",
+   "Newer gene-based drugs",
+   "Steroid doses and when to start",
+   "When to start breathing support"
+  ],
+  "sources": [
+   "Nakamura A. Mutation-Based Therapeutic Strategies for Duchenne Muscular Dystrophy: From Genetic Diagnosis to Therapy. Journal of Personalized Medicine. 2019. https://doi.org/10.3390/jpm9010016. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Mercuri E, Pane M, Cicala G et al. Detecting early signs in Duchenne muscular dystrophy: comprehensive review and diagnostic implications. Frontiers in Pediatrics. 2023. https://doi.org/10.3389/fped.2023.1276144. Licensed under CC BY 4.0. Reworded by Mess.",
+   "de Pontual L, Tomé S, Tsuchida K. Overview of the Complex Relationship between Epigenetics Markers, CTG Repeat Instability and Symptoms in Myotonic Dystrophy Type 1. International Journal of Molecular Sciences. 2022. https://doi.org/10.3390/ijms23073477. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Malaga M, Rodriguez-Calienes A, Chavez-Ecos FA et al. Clinical practice guidelines for the diagnosis and management of Duchenne muscular dystrophy: a scoping review. Frontiers in Neurology. 2024. https://doi.org/10.3389/fneur.2023.1260610. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Ginjupalli VKM, Reisqs J, Cupelli M et al. Cardiac Involvement in Myotonic Dystrophy Type 1: Mechanisms, Clinical Perspectives, and Emerging Therapeutic Strategies. International Journal of Molecular Sciences. 2025. https://doi.org/10.3390/ijms262210992. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Tengan CH, Oliveira ASB, Carvalho AAdS et al. Rhabdomyolysis: a narrative review. Arquivos de Neuro-Psiquiatria. 2026. https://doi.org/10.1055/s-0046-1824437. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Myasthenia gravis": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -28059,7 +39617,7 @@ const DRAFTS = {
     "section": "Management",
     "pts": [
      {
-      "t": "Starting high-dose corticosteroids can cause a paradoxical worsening, so one specialist clinic starts low and increases gradually.",
+      "t": "Starting high-dose corticosteroids can cause a paradoxical worsening, so the authors of one review start low and increase gradually.",
       "src": "Farrugia 2020"
      },
      {
@@ -28135,6 +39693,14 @@ const DRAFTS = {
     "pts": [
      {
       "t": "Common viral infections are the most frequent cause.",
+      "src": "Mohee 2026"
+     },
+     {
+      "t": "Autoimmune disorders and immune checkpoint inhibitors are other triggers.",
+      "src": "Golino 2026"
+     },
+     {
+      "t": "It is rare after COVID vaccination: infection itself carries a higher risk, and the benefits of vaccination significantly outweigh the risks.",
       "src": "Mohee 2026"
      },
      {
@@ -28269,9 +39835,155 @@ const DRAFTS = {
   ],
   "sources": [
    "Mohee K, Antoun I, Ambrogetti R et al. Myocarditis in the Modern Era: Navigating Diagnosis, Innovative Treatments, the COVID‐19 Challenge and the Role of Artificial Intelligence. Cardiology Research and Practice. 2026. https://doi.org/10.1155/crp/5956965. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Golino M, Del Buono MG, Marchetta M et al. Acute Myocarditis: From Pathophysiology to Risk‐Stratified Management—A Clinical Review. European Journal of Clinical Investigation. 2026. https://doi.org/10.1111/eci.70247. Licensed under CC BY 4.0. Reworded by Mess.",
    "Bevere EML, Di Peppo M, Tricarico L et al. Acute Myocarditis: Contemporary Diagnosis, Risk Stratification and Management, with a Focus on Heart Failure and Fulminant Presentations. Journal of Cardiovascular Development and Disease. 2026. https://doi.org/10.3390/jcdd13110549. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Boarescu P, Bosancu A, Boarescu I. From Acute Infectious Myocarditis to Chronic Inflammatory Cardiomyopathy: Pathophysiological Mechanisms, Key Investigations, and Current Treatment Strategies. Pathogens. 2026. https://doi.org/10.3390/pathogens15111217. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Golino M, Del Buono MG, Marchetta M et al. Acute Myocarditis: From Pathophysiology to Risk‐Stratified Management—A Clinical Review. European Journal of Clinical Investigation. 2026. https://doi.org/10.1111/eci.70247. Licensed under CC BY 4.0. Reworded by Mess."
+   "Boarescu P, Bosancu A, Boarescu I. From Acute Infectious Myocarditis to Chronic Inflammatory Cardiomyopathy: Pathophysiological Mechanisms, Key Investigations, and Current Treatment Strategies. Pathogens. 2026. https://doi.org/10.3390/pathogens15111217. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Myositis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "In myositis, immune damage makes proximal muscles weak; confirm it with creatine kinase, antibodies, MRI and biopsy, treat with high-dose steroid, and consider cancer in every adult.",
+  "steps": [
+   {
+    "h": "Muscle under immune attack",
+    "bridge": "Myositis is a group of rare conditions that cause weak muscles, and most types are autoimmune.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "In dermatomyositis, damaged capillaries leave muscle short of blood, so fibres die and weakness follows.",
+      "src": "Cristofori 2025"
+     },
+     {
+      "t": "Dermatomyositis combines proximal weakness with distinctive skin lesions.",
+      "src": "Cristofori 2025"
+     }
+    ]
+   },
+   {
+    "h": "Weak shoulders and hips, and a telling rash",
+    "bridge": "The main symptom of myositis is muscle weakness.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It is hard to rise from a chair, climb stairs, lift things or comb hair.",
+      "src": "NHS"
+     },
+     {
+      "t": "Gottron's papules and the heliotrope sign are highly specific for dermatomyositis.",
+      "src": "Cristofori 2025"
+     },
+     {
+      "t": "Skin signs may come before, with or without muscle disease.",
+      "src": "Cristofori 2025"
+     },
+     {
+      "t": "Dysphagia comes from weak throat muscles and is a risk factor for aspiration pneumonia.",
+      "src": "Cristofori 2025"
+     },
+     {
+      "t": "Complete relief within days of a steroid supports polymyalgia rheumatica instead.",
+      "src": "Colina 2026"
+     }
+    ]
+   },
+   {
+    "h": "Enzymes, antibodies, MRI, biopsy",
+    "bridge": "In dermatomyositis, creatine kinase is the most sensitive marker of muscle damage.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "A normal creatine kinase does not exclude significant weakness.",
+      "src": "Cristofori 2025"
+     },
+     {
+      "t": "Patients should be tested for myositis autoantibodies.",
+      "src": "Oldroyd 2022"
+     },
+     {
+      "t": "Anti-synthetase antibodies suggest a raised risk of interstitial lung disease, arthritis and mechanic's hands.",
+      "src": "Cristofori 2025"
+     },
+     {
+      "t": "MRI is the imaging of choice and guides biopsy to inflamed muscle.",
+      "src": "Cristofori 2025"
+     },
+     {
+      "t": "Biopsy is the gold standard when there is doubt.",
+      "src": "Cristofori 2025"
+     }
+    ]
+   },
+   {
+    "h": "Steroid plus a sparing drug",
+    "bridge": "In myositis, active muscle inflammation should be treated with high-dose glucocorticoids.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Disease-modifying drugs should be used to achieve remission and reduce steroid use.",
+      "src": "Oldroyd 2022"
+     },
+     {
+      "t": "Management should include a safe exercise programme led by a specialist therapist.",
+      "src": "Oldroyd 2022"
+     },
+     {
+      "t": "Adults should have a bone health assessment, whether or not they take steroids.",
+      "src": "Oldroyd 2022"
+     },
+     {
+      "t": "Sun avoidance and sun cream should be considered in dermatomyositis.",
+      "src": "Oldroyd 2022"
+     },
+     {
+      "t": "A swallowing assessment should be considered in those with dysphagia.",
+      "src": "Oldroyd 2022"
+     },
+     {
+      "t": "Intravenous immunoglobulin should be considered for severe or refractory disease.",
+      "src": "Oldroyd 2022"
+     }
+    ]
+   },
+   {
+    "h": "Cancer, lungs and heart",
+    "bridge": "Adult-onset myositis is associated with cancer, lung disease and heart disease.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Cancer risk should be considered in all adults, but routine screening is not needed in children.",
+      "src": "Oldroyd 2022"
+     },
+     {
+      "t": "Older age, dysphagia, skin necrosis, rapid onset and anti-TIF antibodies raise the risk of cancer.",
+      "src": "Oldroyd 2022"
+     },
+     {
+      "t": "High-risk adults should be screened for interstitial lung disease.",
+      "src": "Oldroyd 2022"
+     },
+     {
+      "t": "Troponin I should be used for the heart, because healing muscle can release the other form.",
+      "src": "Oldroyd 2022"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "In myositis, weakness rather than pain is the main symptom.",
+   "In every adult with new myositis, consider cancer.",
+   "In myositis, use troponin I rather than troponin T to look for heart disease."
+  ],
+  "gaps": [
+   "Inclusion body myositis",
+   "Statin-related muscle disease",
+   "Specialist drugs for resistant disease"
+  ],
+  "sources": [
+   "Cristofori M, González-Rodríguez JC, Cortés - Marín EE et al. Dermatomyositis: A Narrative Review of Skin as a Window to Muscle and Malignancy. Cureus. 2025. https://doi.org/10.7759/cureus.88601. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Colina M, Campana G. The aspiration of precision glucocorticoid pharmacotherapy in immune-mediated diseases: where do we stand in integrating pharmacogenomics and biomarkers for individualized treatment?. Frontiers in Immunology. 2026. https://doi.org/10.3389/fimmu.2026.1889058. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Oldroyd AGS, Lilleker JB, Amin T et al. British Society for Rheumatology guideline on management of paediatric, adolescent and adult patients with idiopathic inflammatory myopathy. Rheumatology (Oxford, England). 2022. https://doi.org/10.1093/rheumatology/keac115. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Necrotising enterocolitis": {
@@ -28479,6 +40191,10 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
+      "t": "Skin changes can be limited even when muscle compartments are affected, so mild-looking skin does not rule it out.",
+      "src": "Shivalingappa 2021"
+     },
+     {
       "t": "Later symptoms can include vomiting, confusion, blisters and dark blotches on the skin.",
       "src": "NHS"
      },
@@ -28537,7 +40253,7 @@ const DRAFTS = {
       "src": "Sartelli 2022"
      },
      {
-      "t": "Clindamycin or linezolid may help by reducing toxin production.",
+      "t": "Clindamycin and linezolid may reduce toxin production, which may help, particularly in toxic shock syndrome.",
       "src": "Sartelli 2022"
      },
      {
@@ -28931,6 +40647,156 @@ const DRAFTS = {
    "Lal K, Perveen A. Nephrotic syndrome in children: A review. Medicine. 2026. https://doi.org/10.1097/MD.0000000000047921. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Berke I, Bruchfeld A, Frangou E et al. Ten tips for the diagnosis and management of nephrotic syndrome. Clinical Kidney Journal. 2026. https://doi.org/10.1093/ckj/sfag268. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Neuroleptic malignant syndrome": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Neuroleptic malignant syndrome is caused by a sudden loss of dopamine activity: stop the drug that blocks it, or restart the one that was withdrawn.",
+  "steps": [
+   {
+    "h": "Dopamine is blocked or withdrawn",
+    "bridge": "Neuroleptic malignant syndrome is a rare, life-threatening neurological emergency.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Dopamine blockade is thought to cause fever and autonomic disturbance through the hypothalamus, and rigidity through nigrostriatal pathways.",
+      "src": "Macedo 2024"
+     },
+     {
+      "t": "It typically occurs after starting an antipsychotic, increasing its dose, or suddenly stopping a dopaminergic medicine.",
+      "src": "Özdemir 2026"
+     },
+     {
+      "t": "Antiemetics such as metoclopramide, domperidone and prochlorperazine can also cause it.",
+      "src": "Özdemir 2026"
+     },
+     {
+      "t": "In Parkinson's disease, suddenly stopping or reducing medicines such as levodopa may cause it.",
+      "src": "Seth 2024"
+     }
+    ]
+   },
+   {
+    "h": "Fever, rigidity, confusion, unstable pulse",
+    "bridge": "Neuroleptic malignant syndrome is defined by fever, rigidity, changes in mental status and autonomic instability.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Altered mental status is often the first symptom and may progress from stupor to coma.",
+      "src": "Özdemir 2026"
+     },
+     {
+      "t": "Rigidity ranges from mild stiffness to severe lead-pipe rigidity.",
+      "src": "Özdemir 2026"
+     },
+     {
+      "t": "Autonomic signs include a fast heart rate, high or low blood pressure, sweating, fast breathing and arrhythmias.",
+      "src": "Özdemir 2026"
+     },
+     {
+      "t": "Fever or rigidity may be missing, and that does not exclude the diagnosis.",
+      "src": "Özdemir 2026"
+     }
+    ]
+   },
+   {
+    "h": "Not serotonin syndrome",
+    "bridge": "Serotonin syndrome and neuroleptic malignant syndrome can look alike.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Reflexes are typically reduced, with normal pupils and bowel sounds; serotonin syndrome often causes the opposite.",
+      "src": "Sweileh 2024"
+     },
+     {
+      "t": "Rigidity and fever are less severe in serotonin syndrome.",
+      "src": "Macedo 2024"
+     },
+     {
+      "t": "Malignant catatonia usually has behavioural changes for some weeks beforehand.",
+      "src": "Macedo 2024"
+     }
+    ]
+   },
+   {
+    "h": "Check creatine kinase and exclude infection",
+    "bridge": "Neuroleptic malignant syndrome is a diagnosis of exclusion.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Blood tests often show a marked rise in creatine kinase.",
+      "src": "Macedo 2024"
+     },
+     {
+      "t": "A raised white cell count, metabolic acidosis and low serum iron also support it, though none is required.",
+      "src": "Özdemir 2026"
+     },
+     {
+      "t": "Exclude central nervous system infection, serotonin syndrome, malignant catatonia, malignant hyperthermia and heat stroke.",
+      "src": "Özdemir 2026"
+     }
+    ]
+   },
+   {
+    "h": "Stop the drug, support the patient",
+    "bridge": "Removing the causative drug is the single most important treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Stop the causative drug immediately and give intensive supportive care.",
+      "src": "Özdemir 2026"
+     },
+     {
+      "t": "Restart any dopaminergic medicine that was withdrawn.",
+      "src": "Seth 2024"
+     },
+     {
+      "t": "Drug treatment includes bromocriptine, dantrolene and benzodiazepines.",
+      "src": "Macedo 2024"
+     },
+     {
+      "t": "In refractory cases, electroconvulsive therapy may also be used.",
+      "src": "Özdemir 2026"
+     }
+    ]
+   },
+   {
+    "h": "Protect the kidneys and lungs",
+    "bridge": "Severe neuroleptic malignant syndrome can cause organ failure.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Muscle breakdown can cause acute kidney damage from myoglobin.",
+      "src": "Macedo 2024"
+     },
+     {
+      "t": "Mechanical ventilation and continuous renal replacement therapy may be needed.",
+      "src": "Özdemir 2026"
+     },
+     {
+      "t": "Most episodes resolve within weeks, but some last for months, with residual movement signs.",
+      "src": "Macedo 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Stopping the causative drug is the single most important treatment.",
+   "Reduced reflexes and normal pupils suggest neuroleptic malignant syndrome rather than serotonin syndrome.",
+   "Stopping levodopa suddenly can also cause it."
+  ],
+  "gaps": [
+   "Temperature and creatine kinase thresholds",
+   "How to cool the patient",
+   "When and how to restart an antipsychotic",
+   "Doses of bromocriptine and dantrolene"
+  ],
+  "sources": [
+   "Macedo E, Rodrigues F, Marques AR et al. Neuroleptic Malignant Syndrome: An Intensive Care Unit Case of Exceptionally High Creatinine Kinase and Myoglobin Levels. Cureus. 2024. https://doi.org/10.7759/cureus.56306. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Özdemir F, Birtane D, Yılmaz N et al. Intensive Care Management and Outcomes of Neuroleptic Malignant Syndrome: A Single-Center Retrospective Study. Medicina. 2026. https://doi.org/10.3390/medicina62020378. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Seth NH, Raghuveer R, Qureshi MI et al. Integrating Physiotherapy in Neuroleptic Malignant Syndrome Management: A Case Report. Cureus. 2024. https://doi.org/10.7759/cureus.62808. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Sweileh WM. Neuroleptic malignant syndrome and serotonin syndrome: a comparative bibliometric analysis. Orphanet Journal of Rare Diseases. 2024. https://doi.org/10.1186/s13023-024-03227-5. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Neutropenic sepsis": {
@@ -29577,6 +41443,310 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Obesity": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Obesity is more body fat than the body needs; it raises the risk of many diseases, and even a small weight loss can improve health.",
+  "steps": [
+   {
+    "h": "Why weight builds up",
+    "bridge": "Overweight and obesity are when a person has more body fat than their body needs.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "The causes are multi-factorial: biological, physiological, psychosocial, behavioural and environmental.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Leptin, secreted by white fat, promotes satiety and energy expenditure. Mutations in leptin or its receptor cause overeating and severe obesity.",
+      "src": "Gjermeni 2021"
+     },
+     {
+      "t": "Such genetic defects are rare: people with obesity usually have raised leptin levels in proportion to their body fat.",
+      "src": "Gjermeni 2021"
+     },
+     {
+      "t": "PMOS, an underactive thyroid, Cushing's syndrome and medicines such as some steroids, antidepressants and beta blockers can make it harder to stay a healthy weight.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "How excess fat does harm",
+    "bridge": "Excess fat, particularly visceral fat, is active tissue.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It releases pro-inflammatory cytokines and free fatty acids that disrupt insulin signalling, which leads to systemic insulin resistance.",
+      "src": "Ullah 2025"
+     },
+     {
+      "t": "Central obesity restricts diaphragm movement and reduces lung compliance, which predisposes to obstructive sleep apnoea.",
+      "src": "Ullah 2025"
+     }
+    ]
+   },
+   {
+    "h": "What it causes",
+    "bridge": "Living with overweight and obesity affects daily life and long-term health.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It can cause breathlessness, difficulty moving around, fatigue, joint and back pain, snoring, and mental health problems such as depression.",
+      "src": "NHS"
+     },
+     {
+      "t": "It increases the risk of type 2 diabetes, heart disease, stroke, high blood pressure, some cancers, osteoarthritis and fatty liver disease.",
+      "src": "NHS"
+     },
+     {
+      "t": "Weight stigma may affect self-esteem.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "Measuring it",
+    "bridge": "Excess body fat is calculated by body mass index (BMI) and waist circumference.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "People from a South Asian, Chinese, other Asian, Middle Eastern, Black African or African-Caribbean background are at risk of health problems at a slightly lower BMI.",
+      "src": "NHS"
+     },
+     {
+      "t": "The BMI calculator cannot tell muscle from fat, so a very muscular person may be placed in the overweight or obese category.",
+      "src": "NHS"
+     },
+     {
+      "t": "BMI also overlooks fat distribution, although visceral fat predicts disease risk more strongly than subcutaneous fat.",
+      "src": "Ullah 2025"
+     }
+    ]
+   },
+   {
+    "h": "Losing weight",
+    "bridge": "Losing just a small amount of weight can improve health.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "The aim is to eat and drink fewer calories than the body uses, and to do more physical activity.",
+      "src": "NHS"
+     },
+     {
+      "t": "A GP can advise on losing weight safely and refer for weight management programmes, medicines or surgery.",
+      "src": "NHS"
+     },
+     {
+      "t": "Programmes might include coaching, cognitive behavioural therapy, group support, online exercise classes and healthy eating advice.",
+      "src": "NHS"
+     },
+     {
+      "t": "Semaglutide, tirzepatide and liraglutide reduce appetite and increase fullness; orlistat reduces how much fat is absorbed from food.",
+      "src": "NHS"
+     },
+     {
+      "t": "Medicines are usually prescribed alongside diet and lifestyle advice, with support offered after they are stopped.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Side effects and surgery",
+    "bridge": "Medicines and surgery help some people but carry risks.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Semaglutide commonly causes nausea, vomiting, diarrhoea and constipation. Serious effects may include acute pancreatitis, gallbladder disease or renal impairment.",
+      "src": "Ullah 2025"
+     },
+     {
+      "t": "Orlistat, a pancreatic lipase inhibitor, is limited by gastrointestinal side effects such as steatorrhoea and faecal incontinence.",
+      "src": "Ullah 2025"
+     },
+     {
+      "t": "Surgery may be offered at a very high BMI, or at a lower threshold with conditions that weight loss could improve, such as type 2 diabetes.",
+      "src": "NHS"
+     },
+     {
+      "t": "Risks of Roux-en-Y gastric bypass include dumping syndrome, micronutrient deficiencies and, rarely, anastomotic leaks.",
+      "src": "Ullah 2025"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "The BMI calculator cannot tell muscle from fat.",
+   "Losing just a small amount of weight can improve health.",
+   "Weight loss medicines are usually prescribed alongside diet and lifestyle advice."
+  ],
+  "gaps": [
+   "Obesity in children and young people",
+   "Weight management in pregnancy",
+   "Exact prescribing rules for weight loss medicines",
+   "Long-term follow-up after bariatric surgery"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Gjermeni E, Kirstein AS, Kolbig F et al. Obesity–An Update on the Basic Pathophysiology and Review of Recent Therapeutic Advances. Biomolecules. 2021. https://doi.org/10.3390/biom11101426. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Ullah MI, Tamanna S. Obesity: Clinical Impact, Pathophysiology, Complications, and Modern Innovations in Therapeutic Strategies. Medicines. 2025. https://doi.org/10.3390/medicines12030019. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Obesity in pregnancy": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "The higher the BMI, the higher the chance of complications, so care aims to prevent them rather than to lose weight during pregnancy.",
+  "steps": [
+   {
+    "h": "Why it matters",
+    "bridge": "Obesity raises the risks for mother and baby, step by step with BMI.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "The higher the BMI, the higher the chance of complications.",
+      "src": "NHS"
+     },
+     {
+      "t": "For the mother: miscarriage, gestational diabetes, pre-eclampsia, blood clots, shoulder dystocia and heavier bleeding after birth.",
+      "src": "NHS"
+     },
+     {
+      "t": "For the baby: early birth, stillbirth and conditions such as neural tube defects.",
+      "src": "NHS"
+     },
+     {
+      "t": "Leptin from fat tissue rises with BMI; high levels are linked with placental ischaemia, which probably explains the link with pre-eclampsia.",
+      "src": "Olerich 2022"
+     },
+     {
+      "t": "Even so, most pregnancies result in a healthy baby.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Before and early in pregnancy",
+    "bridge": "The best protection starts before conception.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Against hypertensive disease: a lower BMI before pregnancy, no weight gain between pregnancies, and low-dose aspirin in pregnancy for those with another risk factor for pre-eclampsia.",
+      "src": "Coroyannakis 2019"
+     },
+     {
+      "t": "Folate and vitamin D deficiency are more common in women with obesity.",
+      "src": "Redfern 2022"
+     },
+     {
+      "t": "After bariatric surgery, women are encouraged to delay pregnancy until the most rapid weight loss has passed.",
+      "src": "Coroyannakis 2019"
+     }
+    ]
+   },
+   {
+    "h": "Weight during pregnancy",
+    "bridge": "Pregnancy is not the time to lose weight.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Women should not try to lose weight: it does not reduce complications and may not be safe.",
+      "src": "NHS"
+     },
+     {
+      "t": "A balanced diet and daily activity are advised, with the offer of a dietitian; activity will not harm the baby.",
+      "src": "NHS"
+     },
+     {
+      "t": "Excessive weight gain is associated with gestational hypertension and pre-eclampsia.",
+      "src": "Coroyannakis 2019"
+     }
+    ]
+   },
+   {
+    "h": "Tests that change",
+    "bridge": "Obesity adds one test and makes others less reliable.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "A test for gestational diabetes is offered.",
+      "src": "NHS"
+     },
+     {
+      "t": "Ultrasound is less sensitive for structural anomalies, more so as obesity class rises.",
+      "src": "Olerich 2022"
+     },
+     {
+      "t": "Fundal height is less accurate, so consider growth scans.",
+      "src": "Olerich 2022"
+     },
+     {
+      "t": "Obstructive sleep apnoea is more common with obesity.",
+      "src": "Olerich 2022"
+     }
+    ]
+   },
+   {
+    "h": "Planning the birth",
+    "bridge": "Difficulties are easier to handle when they are expected.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "An anaesthetist may discuss pain relief early, because an epidural can be difficult to give.",
+      "src": "NHS"
+     },
+     {
+      "t": "Early epidural placement in labour should be considered.",
+      "src": "Olerich 2022"
+     },
+     {
+      "t": "A hospital birth with easy access to medical care may be advised.",
+      "src": "NHS"
+     },
+     {
+      "t": "Instrumental delivery and emergency caesarean section are more likely.",
+      "src": "NHS"
+     },
+     {
+      "t": "Caesarean section brings longer operations, more blood loss and more complications afterwards.",
+      "src": "Olerich 2022"
+     }
+    ]
+   },
+   {
+    "h": "After the birth",
+    "bridge": "Support continues, for feeding and for the next pregnancy.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Breastfeeding is started less often and for a shorter time, and delayed milk is associated with it.",
+      "src": "Olerich 2022"
+     },
+     {
+      "t": "Weight gain between pregnancies is linked to hypertensive disease in later ones, so support to lose weight belongs in the postnatal period.",
+      "src": "Coroyannakis 2019"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "The higher the BMI, the higher the chance of complications.",
+   "Women should not try to lose weight during pregnancy.",
+   "With obesity, it is even more important to start folic acid before conception."
+  ],
+  "gaps": [
+   "When heparin is offered to prevent clots",
+   "When birth should be planned or induced",
+   "How much weight gain is healthy in pregnancy",
+   "Whether metformin reduces hypertensive disease"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Olerich K, Soper D, Delaney S et al. Pregnancy Care for Patients With Super Morbid Obesity. Frontiers in Pediatrics. 2022. https://doi.org/10.3389/fped.2022.839377. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Coroyannakis C, Khalil A. Management of Hypertension in the Obese Pregnant Patient. Current Hypertension Reports. 2019. https://doi.org/10.1007/s11906-019-0927-x. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Redfern KM, Hollands HJ, Welch CR et al. Dietary Intakes of Folate, Vitamin D and Iodine during the First Trimester of Pregnancy and the Association between Supplement Use and Demographic Characteristics amongst White Caucasian Women Living with Obesity in the UK. Nutrients. 2022. https://doi.org/10.3390/nu14235135. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Obsessive-compulsive disorder": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -29671,6 +41841,10 @@ const DRAFTS = {
      {
       "t": "An SSRI may be needed when therapy does not help or the OCD is fairly severe.",
       "src": "NHS"
+     },
+     {
+      "t": "Antidepressants may increase the risk of suicidal thoughts in children and adolescents, so risks and benefits are discussed with the child and parents.",
+      "src": "Katzman 2014"
      }
     ]
    },
@@ -29727,7 +41901,8 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Singh A, Anjankar VP, Sapkale B. Obsessive-Compulsive Disorder (OCD): A Comprehensive Review of Diagnosis, Comorbidities, and Treatment Approaches. Cureus. 2023. https://doi.org/10.7759/cureus.48960. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Contains public sector information licensed under the Open Government Licence v3.0."
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Katzman MA, Bleau P, Blier P et al. Canadian clinical practice guidelines for the management of anxiety, posttraumatic stress and obsessive-compulsive disorders. BMC Psychiatry. 2014. https://doi.org/10.1186/1471-244X-14-S1-S1. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Obstetric cholestasis": {
@@ -29889,6 +42064,169 @@ const DRAFTS = {
    "Jasak K, Gajzlerska-Majewska W, Jabiry-Zieniewicz Z et al. Intrahepatic Cholestasis of Pregnancy: Diagnosis, Management, and Future Directions—A Review of the Literature. Diagnostics. 2025. https://doi.org/10.3390/diagnostics15162002. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Majsterek M, Wierzchowska-Opoka M, Makosz I et al. Bile Acids in Intrahepatic Cholestasis of Pregnancy. Diagnostics. 2022. https://doi.org/10.3390/diagnostics12112746. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Occupational lung disease": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Ask about work: occupational asthma improves away from the job and needs removal from the cause, whereas asbestos and silica scar the lungs years later and cannot be cured.",
+  "steps": [
+   {
+    "h": "What was breathed in at work",
+    "bridge": "Workplace agents can cause asthma or scar the lungs.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Occupational asthma is new asthma caused by sensitisation to a workplace substance, or by high concentrations of an irritant.",
+      "src": "Tiotiu 2020"
+     },
+     {
+      "t": "Sensitiser-induced asthma follows a latency period. Irritant-induced asthma can occur without one.",
+      "src": "Tiotiu 2020"
+     },
+     {
+      "t": "Silica dust, usually inhaled over many years, causes inflammation and gradual fibrosis.",
+      "src": "NHS"
+     },
+     {
+      "t": "Asbestos exposure is the usual cause of mesothelioma, a rare cancer of the lining of the body's organs.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Which jobs",
+    "bridge": "The job often gives the clue to occupational lung disease.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Asthma: cereals and flours, animals, latex and enzymes.",
+      "src": "Tiotiu 2020"
+     },
+     {
+      "t": "Asthma from diisocyanates: makers and installers of polyurethane foam, and urethane spray painters.",
+      "src": "Tiotiu 2020"
+     },
+     {
+      "t": "Asbestosis: past building work, and work in old buildings today, such as demolition, plumbing and electrical work.",
+      "src": "NHS"
+     },
+     {
+      "t": "Silicosis: stone cutting, construction, worktop manufacturing, pottery, mining, quarrying and sand blasting.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Better on holiday, or breathless years later",
+    "bridge": "Timing separates occupational asthma from the dust diseases.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Occupational asthma: symptoms are worse at work and better at weekends or on holiday.",
+      "src": "Tiotiu 2020"
+     },
+     {
+      "t": "This relief tends to disappear if exposure continues.",
+      "src": "Tiotiu 2020"
+     },
+     {
+      "t": "Asbestosis: breathlessness, persistent cough, wheeze, fatigue, chest or shoulder pain and, in more advanced cases, finger clubbing.",
+      "src": "NHS"
+     },
+     {
+      "t": "Asbestosis may take decades to cause symptoms.",
+      "src": "NHS"
+     },
+     {
+      "t": "Silicosis: cough, breathlessness and tiredness can worsen even after exposure stops.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Prove the link",
+    "bridge": "Occupational asthma is best diagnosed from a detailed history and objective tests.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Investigate occupational asthma while the person is still in the job.",
+      "src": "Tiotiu 2020"
+     },
+     {
+      "t": "Monitoring peak flow at work and off work makes a correct diagnosis more likely.",
+      "src": "Tiotiu 2020"
+     },
+     {
+      "t": "For pneumoconiosis, match high-resolution CT features with the exposure history.",
+      "src": "Masanori 2021"
+     },
+     {
+      "t": "Asbestosis is slow to progress or stable over time, unlike idiopathic pulmonary fibrosis.",
+      "src": "Masanori 2021"
+     }
+    ]
+   },
+   {
+    "h": "Remove the cause",
+    "bridge": "Drug treatment does not replace removal of the workplace cause.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "In sensitiser-induced asthma, strongly advise stopping exposure at once, ideally by relocation to different work.",
+      "src": "Tiotiu 2020"
+     },
+     {
+      "t": "Early removal is linked with a better outcome, and complete avoidance works better than partial reduction.",
+      "src": "Tiotiu 2020"
+     },
+     {
+      "t": "Asbestosis cannot be cured. Pulmonary rehabilitation, oxygen if levels are low, and an inhaler for mild symptoms can help.",
+      "src": "NHS"
+     },
+     {
+      "t": "People with asbestosis are advised to stop smoking and to have flu and pneumococcal vaccination.",
+      "src": "NHS"
+     },
+     {
+      "t": "People with asbestosis may be able to claim compensation.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Later risks",
+    "bridge": "Dust disease raises the risk of other illnesses.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Silicosis can increase the risk of tuberculosis, pulmonary hypertension, heart failure, COPD, lung cancer, arthritis and kidney disease.",
+      "src": "NHS"
+     },
+     {
+      "t": "A test for tuberculosis may be recommended in silicosis.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Asthma that is worse at work and better on holiday suggests occupational asthma.",
+   "Investigate while the person is still in the job, then stop the exposure.",
+   "Asbestosis and silicosis can appear years after exposure and cannot be cured."
+  ],
+  "gaps": [
+   "Coal workers' pneumoconiosis and pleural plaques",
+   "Hypersensitivity pneumonitis",
+   "How mesothelioma is diagnosed and treated",
+   "Which cases must be reported"
+  ],
+  "sources": [
+   "Tiotiu AI, Novakova S, Labor M et al. Progress in Occupational Asthma. International Journal of Environmental Research and Public Health. 2020. https://doi.org/10.3390/ijerph17124553. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Masanori A. Imaging diagnosis of classical and new pneumoconiosis: predominant reticular HRCT pattern. Insights into Imaging. 2021. https://doi.org/10.1186/s13244-021-00966-y. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Oesophageal cancer": {
@@ -30775,6 +43113,159 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Osteomalacia": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "In osteomalacia, too little vitamin D or calcium leaves new bone unmineralised, causing bone pain and weak muscles; vitamin D and calcium are replaced.",
+  "steps": [
+   {
+    "h": "Bone that does not mineralise",
+    "bridge": "Osteomalacia is defective mineralisation of newly formed bone matrix, called osteoid.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Weak, soft bones are called rickets in children and osteomalacia in adults.",
+      "src": "NHS"
+     },
+     {
+      "t": "Calcium deficiency comes from low intake, vitamin D deficiency or both.",
+      "src": "Arboleya 2023"
+     },
+     {
+      "t": "Active vitamin D promotes absorption of calcium from the gut.",
+      "src": "Arboleya 2023"
+     },
+     {
+      "t": "Secondary hyperparathyroidism and a rising alkaline phosphatase come before changes on imaging.",
+      "src": "Arboleya 2023"
+     }
+    ]
+   },
+   {
+    "h": "Where vitamin D and calcium run short",
+    "bridge": "Osteomalacia can come from too little sun or calcium, from illness or from drugs.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Low calcium intake, clothing with ample coverage and dark skin may combine.",
+      "src": "Arboleya 2023"
+     },
+     {
+      "t": "Older age, morbid obesity, malabsorption, chronic kidney disease and long-term anticonvulsants can cause it.",
+      "src": "Arboleya 2023"
+     },
+     {
+      "t": "Diuretics and corticosteroids can cause it, generally through a low phosphate.",
+      "src": "Arboleya 2023"
+     },
+     {
+      "t": "Rarely, a tumour makes the kidneys lose phosphate.",
+      "src": "Arboleya 2023"
+     },
+     {
+      "t": "X-linked hypophosphataemia is the most relevant hereditary cause and appears in childhood.",
+      "src": "Arboleya 2023"
+     }
+    ]
+   },
+   {
+    "h": "Pain, weakness and fractures",
+    "bridge": "Osteomalacia can cause bone pain, weak muscles and fractures.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Pain can be in the back, shoulders, ribs, pelvis or legs.",
+      "src": "NHS"
+     },
+     {
+      "t": "Weak muscles make it hard to climb stairs or rise from a chair.",
+      "src": "NHS"
+     },
+     {
+      "t": "Fractures are more frequent or follow a minor accident, especially at the hips, lower back and feet.",
+      "src": "NHS"
+     },
+     {
+      "t": "Symptoms include tingling, cramping or twitching of muscles.",
+      "src": "NHS"
+     },
+     {
+      "t": "The pain may resemble polymyalgia rheumatica or inflammatory myopathy.",
+      "src": "Arboleya 2023"
+     }
+    ]
+   },
+   {
+    "h": "Bloods first, then X-ray",
+    "bridge": "A blood and urine study is essential in suspected osteomalacia.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Measure calcium, phosphate, alkaline phosphatase, vitamin D and PTH.",
+      "src": "Arboleya 2023"
+     },
+     {
+      "t": "Looser's zones, linear lucencies in the cortex, are the most characteristic finding of advanced disease.",
+      "src": "Arboleya 2023"
+     },
+     {
+      "t": "Early imaging is usually non-specific and hard to tell from osteoporosis.",
+      "src": "Arboleya 2023"
+     },
+     {
+      "t": "Osteopenia and fragility fractures sometimes lead to a wrong diagnosis of osteoporosis.",
+      "src": "Arboleya 2023"
+     },
+     {
+      "t": "Generalised pain, weakness, raised alkaline phosphatase and low phosphate favour osteomalacia over spondyloarthritis.",
+      "src": "Arboleya 2023"
+     }
+    ]
+   },
+   {
+    "h": "Replace, treat the cause, prevent",
+    "bridge": "Osteomalacia is usually caused by low vitamin D and calcium, so these are replaced.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Treatment for rickets includes vitamin D and calcium supplements and a balanced diet.",
+      "src": "NHS"
+     },
+     {
+      "t": "When another condition is the cause, treating that condition will help.",
+      "src": "NHS"
+     },
+     {
+      "t": "Vitamin D deficiency should be treated before parenteral anti-osteoporosis drugs start.",
+      "src": "Gregson 2022"
+     },
+     {
+      "t": "Low calcium from vitamin D deficiency must be treated before denosumab.",
+      "src": "Gregson 2022"
+     },
+     {
+      "t": "Enough vitamin D and calcium can prevent it; supplements are advised especially in older people and pregnancy.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Osteomalacia is unmineralised bone in adults; rickets is the name in children.",
+   "Bone pain with weak muscles and a raised alkaline phosphatase suggests osteomalacia.",
+   "In osteomalacia, antiresorptive drugs can do serious harm, so vitamin D deficiency is treated first."
+  ],
+  "gaps": [
+   "Vitamin D doses",
+   "Blood level cut-offs",
+   "Specialist treatment of low-phosphate forms"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Arboleya L, Braña I, Pardo E et al. Osteomalacia in Adults: A Practical Insight for Clinicians. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12072714. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Gregson CL, Armstrong DJ, Bowden J et al. UK clinical guideline for the prevention and treatment of osteoporosis. Archives of Osteoporosis. 2022. https://doi.org/10.1007/s11657-022-01061-5. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Osteomyelitis": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -30991,7 +43482,7 @@ const DRAFTS = {
       "src": "Gregson 2022"
      },
      {
-      "t": "Acute back pain in a postmenopausal woman: always keep vertebral fracture in mind, especially with thoracic pain and risk factors for osteoporosis.",
+      "t": "Acute back pain in a postmenopausal woman or older man: always keep vertebral fracture in mind, especially with thoracic pain and risk factors for osteoporosis.",
       "src": "Gregson 2022"
      },
      {
@@ -31131,6 +43622,158 @@ const DRAFTS = {
   "sources": [
    "Gregson CL, Armstrong DJ, Bowden J et al. UK clinical guideline for the prevention and treatment of osteoporosis. Archives of Osteoporosis. 2022. https://doi.org/10.1007/s11657-022-01061-5. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Otitis externa": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Otitis externa is treated with drops first; suspect necrotising disease when severe pain persists in an older, diabetic or immunocompromised person.",
+  "steps": [
+   {
+    "h": "Why the ear canal gets inflamed",
+    "bridge": "Acute otitis externa is an inflammatory condition of the ear canal.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Common factors: long exposure to water, eczema or psoriasis, a narrow canal, trauma, hearing aids and ear syringing.",
+      "src": "Gelardi 2023"
+     },
+     {
+      "t": "The most common cause is bacterial infection with Pseudomonas aeruginosa and Staphylococcus aureus.",
+      "src": "Gelardi 2023"
+     },
+     {
+      "t": "Candida or Aspergillus rarely cause it; fungi are more common in chronic disease or after antibiotics.",
+      "src": "Gelardi 2023"
+     }
+    ]
+   },
+   {
+    "h": "Itch, pain and a tender tragus",
+    "bridge": "It usually begins with itching, followed by pain.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Ear pain, discharge, impaired hearing, a red canal and a tender tragus or pinna.",
+      "src": "Gelardi 2023"
+     },
+     {
+      "t": "Crucial for diagnosis: sudden pain, discharge and itching, with an inflamed canal and pain on pulling the pinna or moving the tragus.",
+      "src": "Sobol 2026"
+     },
+     {
+      "t": "The GP or pharmacist may use an otoscope to look in the ear.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Drops first",
+    "bridge": "Topical antibiotics are the most effective treatment for uncomplicated disease.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Mild disease can usually be treated by cleaning the canal, a topical antiseptic or antimicrobial, and adequate pain relief.",
+      "src": "Sobol 2026"
+     },
+     {
+      "t": "In UK general practice, the drops most often prescribed combine a steroid with an antibiotic.",
+      "src": "Mughal 2021"
+     },
+     {
+      "t": "People should not swim or let water or shampoo get in the ear during the infection.",
+      "src": "NHS"
+     },
+     {
+      "t": "If debris or swelling stops drops getting in, early ENT care may be needed for microsuction or a wick.",
+      "src": "Mughal 2021"
+     }
+    ]
+   },
+   {
+    "h": "When oral antibiotics are needed",
+    "bridge": "Oral antibiotics are not a good first choice in mild otitis externa.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "They should be limited to disease outside the ear canal, diabetes or a weakened immune system, or when topical treatment cannot be used.",
+      "src": "Gelardi 2023"
+     },
+     {
+      "t": "Amoxicillin and co-amoxiclav are inactive against Pseudomonas aeruginosa, one of the main causes.",
+      "src": "Mughal 2021"
+     },
+     {
+      "t": "If treatment does not work, that is a reason for referral to the ENT emergency clinic.",
+      "src": "Mughal 2021"
+     }
+    ]
+   },
+   {
+    "h": "Necrotising disease",
+    "bridge": "Necrotising otitis externa is an invasive infection usually seen in older, diabetic or immunocompromised people.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Severe ear pain, night pain, discharge and hearing loss point to it; a cranial nerve palsy is a serious complication.",
+      "src": "Hodgson 2022"
+     },
+     {
+      "t": "Other clues are otitis externa that does not respond to treatment, and granulation tissue in the canal.",
+      "src": "Hodgson 2022"
+     },
+     {
+      "t": "It is reasonable to start with CT, but bone erosion may not be visible early.",
+      "src": "Hodgson 2022"
+     },
+     {
+      "t": "Normal inflammatory markers cannot exclude it.",
+      "src": "Hodgson 2022"
+     },
+     {
+      "t": "In a UK series, most people were treated with intravenous antibiotics that work against Pseudomonas.",
+      "src": "Hodgson 2022"
+     },
+     {
+      "t": "Untreated, it can lead to skull base osteomyelitis, sigmoid sinus thrombosis, meningitis and sepsis.",
+      "src": "Sideris 2024"
+     }
+    ]
+   },
+   {
+    "h": "Keeping it away",
+    "bridge": "Keeping the ear dry and unharmed can help prevent ear infections.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Keep cotton buds and fingers out, use earplugs or a swimming hat, and treat conditions such as eczema.",
+      "src": "NHS"
+     },
+     {
+      "t": "Repeated contact with water can make the ear more vulnerable to inflammation.",
+      "src": "Sobol 2026"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Topical antibiotics are the most effective treatment for uncomplicated disease.",
+   "Oral antibiotics are not a good first choice in mild otitis externa.",
+   "Normal inflammatory markers cannot exclude necrotising disease."
+  ],
+  "gaps": [
+   "Which drops are safe with a perforated eardrum",
+   "How long to use ear drops",
+   "When to take an ear swab",
+   "How long to treat necrotising disease"
+  ],
+  "sources": [
+   "Gelardi M, Giancaspro R, Landi M et al. Perspectives of Italian Physicians and Patients in the Treatment of Otitis Externa: A Real-Life Study. Journal of Personalized Medicine. 2023. https://doi.org/10.3390/jpm13071083. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Sobol M, Sielska-Badurek E, Cięciara M et al. Efficacy and Safety of Glycerol Lidocaine Ear Drops in the Non-Antibiotic Treatment of Otitis Externa Symptoms—An Observational Study. Clinics and Practice. 2026. https://doi.org/10.3390/clinpract16050090. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Mughal Z, Swaminathan R, Al-Deerawi HB et al. A Systematic Review of Antibiotic Prescription for Acute Otitis Externa. Cureus. 2021. https://doi.org/10.7759/cureus.14149. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Hodgson SH, Sinclair VJ, Arwyn-Jones J et al. Characteristics, management and outcome of a large necrotising otitis externa case series: need for standardised case definition. The Journal of Laryngology and Otology. 2022. https://doi.org/10.1017/S002221512100462X. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Sideris G, Petsiou D, Kourklidou M et al. Fungal Malignant Otitis Externa: A Systematic Review. Cureus. 2024. https://doi.org/10.7759/cureus.71345. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Otitis media": {
@@ -31550,6 +44193,163 @@ const DRAFTS = {
    "Charkhchi P, Cybulski C, Gronwald J et al. CA125 and Ovarian Cancer: A Comprehensive Review. Cancers. 2020. https://doi.org/10.3390/cancers12123730. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Ovarian cyst": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Most ovarian cysts are harmless and go away; the job is to spot torsion, bleeding and possible cancer.",
+  "steps": [
+   {
+    "h": "Two families of cyst",
+    "bridge": "An ovarian cyst is a sac of fluid on an ovary.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Functional cysts are the most common type, and are usually harmless and short-lived. Pathological cysts are much less common.",
+      "src": "NHS"
+     },
+     {
+      "t": "A functional cyst forms when a follicle does not release its egg, or does not empty and shrink afterwards.",
+      "src": "NHS"
+     },
+     {
+      "t": "A pathological cyst comes from abnormal cell growth, before or after the menopause.",
+      "src": "NHS"
+     },
+     {
+      "t": "Endometriomas come from endometriosis and hold thick, dark brown fluid.",
+      "src": "Birbas 2023"
+     },
+     {
+      "t": "A dermoid cyst (mature teratoma) is made only of mature tissues.",
+      "src": "Birbas 2023"
+     }
+    ]
+   },
+   {
+    "h": "Silent until something happens",
+    "bridge": "Ovarian cysts are very common.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "They do not usually cause symptoms.",
+      "src": "NHS"
+     },
+     {
+      "t": "Symptoms usually come only if a cyst ruptures, is very large or twists.",
+      "src": "NHS"
+     },
+     {
+      "t": "These may be pelvic pain, pain during sex, difficulty emptying the bowels, frequent urination or bloating.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "The emergencies",
+    "bridge": "Sudden, severe pain may mean torsion of, or bleeding from, an ovarian cyst.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Torsion is a gynaecological emergency. Untreated, it can lead to ovarian necrosis.",
+      "src": "Bandhon 2025"
+     },
+     {
+      "t": "Torsion can mimic urinary or bowel problems. Most young patients have sudden, severe pain low on one side, a palpable mass, nausea or vomiting.",
+      "src": "Birbas 2023"
+     },
+     {
+      "t": "Dermoid cysts are more associated with torsion.",
+      "src": "Rocha 2020"
+     },
+     {
+      "t": "Bleeding into a functional cyst can mimic ectopic pregnancy or torsion.",
+      "src": "Bhatia 2026"
+     },
+     {
+      "t": "In a bleeding cyst, urgency depends on haemodynamic status, falling haemoglobin and active bleeding, not appearance alone.",
+      "src": "Bhatia 2026"
+     }
+    ]
+   },
+   {
+    "h": "Benign or not?",
+    "bridge": "Most ovarian cysts are benign, but a small number are cancerous.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "A transvaginal ultrasound scan is the usual first test.",
+      "src": "NHS"
+     },
+     {
+      "t": "Cancerous cysts are more common after the menopause.",
+      "src": "NHS"
+     },
+     {
+      "t": "If a cyst might be cancerous, blood tests for tumour markers are arranged too.",
+      "src": "NHS"
+     },
+     {
+      "t": "Endometriosis, pelvic infection, fibroids or a period can also raise these markers.",
+      "src": "NHS"
+     },
+     {
+      "t": "The risk of malignancy index combines CA125, menopausal status and an ultrasound score.",
+      "src": "Rocha 2020"
+     }
+    ]
+   },
+   {
+    "h": "Wait, or operate",
+    "bridge": "Treatment of an ovarian cyst depends on its size and look, symptoms and the menopause.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Watchful waiting suits most cysts. A later scan may check that the cyst has gone.",
+      "src": "NHS"
+     },
+     {
+      "t": "Oral contraceptives do not affect whether functional cysts resolve.",
+      "src": "Rocha 2020"
+     },
+     {
+      "t": "After the menopause, regular scans and blood tests are usually recommended.",
+      "src": "NHS"
+     },
+     {
+      "t": "Surgery may be needed if a cyst is large, causing symptoms or potentially cancerous.",
+      "src": "NHS"
+     },
+     {
+      "t": "Laparoscopy is preferred, but laparotomy may be recommended for a particularly large or possibly cancerous cyst.",
+      "src": "NHS"
+     },
+     {
+      "t": "Surgery can reduce the ovarian reserve, especially with endometriomas.",
+      "src": "Rocha 2020"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Most ovarian cysts go away without treatment.",
+   "Sudden, severe pain with an ovarian cyst could be torsion, which is an emergency.",
+   "A raised ovarian tumour marker does not always mean cancer."
+  ],
+  "gaps": [
+   "The size at which a cyst needs a repeat scan or surgery",
+   "How ovarian cysts are managed in pregnancy",
+   "The score at which the risk of malignancy index prompts referral"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Birbas E, Kanavos T, Gkrozou F et al. Ovarian Masses in Children and Adolescents: A Review of the Literature with Emphasis on the Diagnostic Approach. Children. 2023. https://doi.org/10.3390/children10071114. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Bandhon BZ, Rajadurai V, Johansson C. Ovarian Torsion in Normal Ovaries in Reproductive-Aged Women. Case Reports in Obstetrics and Gynecology. 2025. https://doi.org/10.1155/crog/6630642. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Rocha RM, Barcelos IDES. Practical Recommendations for the Management of Benign Adnexal Masses. RBGO Gynecology & Obstetrics. 2020. https://doi.org/10.1055/s-0040-1714049. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Bhatia S, Bhatia C, Rana L et al. Multimodality Imaging Insights Into Acute Gynaecologic Presentations: Key Findings and Diagnostic Pitfalls. Cureus. 2026. https://doi.org/10.7759/cureus.120030. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Ovarian torsion": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -31605,6 +44405,10 @@ const DRAFTS = {
      {
       "t": "People often report sudden onset of pain, nausea, vomiting and low-grade fever.",
       "src": "Bandhon 2025"
+     },
+     {
+      "t": "Lower abdominal pain with tenderness is the most constant finding; a mass can be felt in some patients, but not all.",
+      "src": "Verma 2021"
      },
      {
       "t": "In women of reproductive age with acute abdominal pain, clinicians should keep a high suspicion, even if imaging is inconclusive.",
@@ -31740,7 +44544,7 @@ const DRAFTS = {
       "src": "Kaswa 2024"
      },
      {
-      "t": "A reduced conscious level is common, but other causes such as diabetes, stroke, head injury, epilepsy, meningitis and encephalitis must be ruled out first.",
+      "t": "A reduced conscious level is common, but other causes such as diabetes, syncope, stroke, head injury, epilepsy, meningitis and encephalopathy must be ruled out first.",
       "src": "Kaswa 2024"
      },
      {
@@ -31930,6 +44734,10 @@ const DRAFTS = {
     "bridge": "Oxytocin is widely used to start labour, to speed it up and to prevent bleeding after birth.",
     "pts": [
      {
+      "t": "In active management of the third stage of labour, it is given promptly after the birth.",
+      "src": "Abdulsalam 2024"
+     },
+     {
       "t": "It is the first drug to contract the uterus in most guidelines on bleeding after birth.",
       "src": "Ichim 2026"
      },
@@ -31990,12 +44798,17 @@ const DRAFTS = {
      {
       "t": "Carbetocin acts on the same receptor as oxytocin, but for longer.",
       "src": "Melinte 2026"
+     },
+     {
+      "t": "If bleeding continues after oxytocin, carboprost is a second-line drug that should not be used in asthma.",
+      "src": "Ichim 2026"
      }
     ]
    }
   ],
   "remember": [
    "Too many contractions reduce blood flow to the placenta.",
+   "Carboprost should not be used in asthma.",
    "Atosiban blocks the oxytocin receptor."
   ],
   "gaps": [
@@ -32006,6 +44819,7 @@ const DRAFTS = {
   ],
   "sources": [
    "Arrowsmith S, Kendrick A, Wray S. Drugs acting on the pregnant uterus. Obstetrics, Gynaecology and Reproductive Medicine. 2010. https://doi.org/10.1016/j.ogrm.2010.05.001. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Abdulsalam FAM, Bourdakos NE, Burns JWF et al. Twin pregnancy and postpartum haemorrhage: a systematic review and meta-analysis. BMC Pregnancy and Childbirth. 2024. https://doi.org/10.1186/s12884-024-06798-0. Licensed under CC BY 4.0. Reworded by Mess.",
    "Ichim M, Marin A, Bot M et al. Management of obstetric and gynecologic hemorrhage: a narrative review of current guidelines and evidence. Journal of Medicine and Life. 2026. https://doi.org/10.25122/jml-2026-0036. Licensed under CC BY 4.0. Reworded by Mess.",
    "Melinte IM, Mitranovici MI, Voidazan S et al. Postpartum Hemorrhage, Diagnosis, and Management—A Narrative Review. Journal of Clinical Medicine. 2026. https://doi.org/10.3390/jcm15239456. Licensed under CC BY 4.0. Reworded by Mess.",
    "Ai W, Zeng Y, Zhen M et al. Side-effects of intravenously versus intramuscularly oxytocin for postpartum hemorrhage: a systematic review and meta-analysis of randomized controlled trials. Frontiers in Pharmacology. 2023. https://doi.org/10.3389/fphar.2023.1273771. Licensed under CC BY 4.0. Reworded by Mess."
@@ -32235,6 +45049,169 @@ const DRAFTS = {
    "Pezzilli R, Caccialanza R, Capurso G et al. Pancreatic Enzyme Replacement Therapy in Pancreatic Cancer. Cancers. 2020. https://doi.org/10.3390/cancers12020275. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Pancytopenia": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Pancytopenia means low red cells, white cells and platelets; the marrow shows whether cells are not being made or are being lost after they are made.",
+  "steps": [
+   {
+    "h": "How all three counts fall",
+    "bridge": "Pancytopenia means fewer red cells, white cells and platelets than normal in the blood.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It can come from suppressed marrow, faulty production with cells dying in the marrow, destruction by antibodies, or trapping by an overactive reticuloendothelial system.",
+      "src": "Fazal 2024"
+     },
+     {
+      "t": "A production defect generally leaves the marrow hypocellular; destruction in the periphery leaves it hypercellular or normocellular.",
+      "src": "Fazal 2024"
+     },
+     {
+      "t": "In aplastic anaemia, self-reactive T cells release cytokines that destroy haematopoietic stem cells.",
+      "src": "Solimando 2022"
+     }
+    ]
+   },
+   {
+    "h": "Common causes",
+    "bridge": "Pancytopenia can be the first sign of a reversible condition such as infection or megaloblastic anaemia.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Malignant causes predominate in Western countries.",
+      "src": "Fazal 2024"
+     },
+     {
+      "t": "Severe vitamin B12 deficiency can cause pancytopenia and spinal cord damage.",
+      "src": "Jajoo 2024"
+     },
+     {
+      "t": "Hypersplenism is another cause; in one hospital study it was most often due to decompensated chronic liver disease.",
+      "src": "Fazal 2024"
+     },
+     {
+      "t": "Medicines that can cause it include methotrexate, azathioprine, cyclophosphamide and valproate.",
+      "src": "Fazal 2024"
+     },
+     {
+      "t": "Trimethoprim with methotrexate is dangerous: both block folate metabolism, and it reduces renal excretion of methotrexate.",
+      "src": "Pathak 2025"
+     }
+    ]
+   },
+   {
+    "h": "What the patient notices",
+    "bridge": "Symptoms and signs of the low counts dominate the clinical picture of aplastic anaemia.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Most people with acute myeloid leukaemia have marrow failure symptoms: infection, anaemia, bruising or bleeding.",
+      "src": "Stubbins 2022"
+     },
+     {
+      "t": "Mouth ulcers or gut bleeding with pancytopenia can mean too much methotrexate.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "Finding the cause",
+    "bridge": "A full work-up includes laboratory tests and a peripheral blood smear.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Suspected marrow failure needs both an aspirate, which looks for blasts and dysplasia, and a biopsy.",
+      "src": "Solimando 2022"
+     },
+     {
+      "t": "Aplastic anaemia: hypocellular marrow without major dysplasia, extra blasts or fibrosis.",
+      "src": "Solimando 2022"
+     },
+     {
+      "t": "In one study the marrow was hypercellular with abnormal cells in malignancy, and hypercellular or normocellular in macrocytic anaemia.",
+      "src": "Fazal 2024"
+     },
+     {
+      "t": "Megakaryocytes are often reduced or absent in aplastic anaemia, but small or aberrant in myelodysplastic syndrome.",
+      "src": "Solimando 2022"
+     },
+     {
+      "t": "The work-up of aplastic anaemia should include a search for PNH (paroxysmal nocturnal haemoglobinuria) clones.",
+      "src": "Solimando 2022"
+     }
+    ]
+   },
+   {
+    "h": "Keeping the patient safe",
+    "bridge": "Fever with a low neutrophil count needs rapid empirical antibiotics.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Broad-spectrum antibiotics should be given once cultures have been taken.",
+      "src": "Gri 2023"
+     },
+     {
+      "t": "In aplastic anaemia, red cell transfusion should aim to relieve symptoms rather than reach a set haemoglobin.",
+      "src": "Solimando 2022"
+     },
+     {
+      "t": "Steroids are not recommended while aplastic anaemia is being diagnosed: they do not restore blood cell production and can increase infection risk.",
+      "src": "Solimando 2022"
+     }
+    ]
+   },
+   {
+    "h": "Treating the cause",
+    "bridge": "Treatment depends on the cause of the pancytopenia.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Vitamin B12 or folate deficiency: replace the missing vitamin. Vitamin B12 is usually given by injection at first.",
+      "src": "NHS"
+     },
+     {
+      "t": "Check vitamin B12 before starting folic acid, which can mask a deficiency that could harm the nervous system.",
+      "src": "NHS"
+     },
+     {
+      "t": "Severe aplastic anaemia in children and young adults: stem cell transplant from an HLA-identical family donor is the first choice.",
+      "src": "Solimando 2022"
+     },
+     {
+      "t": "Older adults, and younger patients with no identical donor or not fit for transplant: anti-lymphocyte serum and ciclosporin.",
+      "src": "Solimando 2022"
+     },
+     {
+      "t": "After immunosuppressive therapy, patients need lifelong monitoring for neoplastic change.",
+      "src": "Solimando 2022"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Pancytopenia can be the first sign of a reversible condition such as megaloblastic anaemia.",
+   "Aplastic anaemia means low counts with a hypocellular marrow and no extra blasts.",
+   "Patients with febrile neutropenia need rapid empirical antibiotics."
+  ],
+  "gaps": [
+   "Exact count cut-offs used in the UK",
+   "When platelets should be transfused",
+   "Inherited marrow failure, such as Fanconi anaemia",
+   "How long recovery takes after a medicine is stopped"
+  ],
+  "sources": [
+   "Fazal W, Khan S, Akhtar R et al. A Comprehensive Analysis of Clinical Presentations, Laboratory Findings, and Etiologies of Pancytopenia: A Tertiary Care Experience. Cureus. 2024. https://doi.org/10.7759/cureus.73148. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Solimando AG, Palumbo C, Pragnell MV et al. Aplastic Anemia as a Roadmap for Bone Marrow Failure: An Overview and a Clinical Workflow. International Journal of Molecular Sciences. 2022. https://doi.org/10.3390/ijms231911765. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Jajoo SS, Zamwar UM, Nagrale P et al. Etiology, Clinical Manifestations, Diagnosis, and Treatment of Cobalamin (Vitamin B12) Deficiency. Cureus. 2024. https://doi.org/10.7759/cureus.52153. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Pathak S. Fatal Flaw in the Folate Pathway: Methotrexate-Bactrim Interaction, Misleading Levels, and a Cautionary Case. Cureus. 2025. https://doi.org/10.7759/cureus.99984. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Stubbins RJ, Francis A, Kuchenbauer F et al. Management of Acute Myeloid Leukemia: A Review for General Practitioners in Oncology. Current Oncology. 2022. https://doi.org/10.3390/curroncol29090491. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Gri N, Longhitano Y, Zanza C et al. Acute Oncologic Complications: Clinical–Therapeutic Management in Critical Care and Emergency Departments. Current Oncology. 2023. https://doi.org/10.3390/curroncol30080531. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Paracetamol": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -32359,6 +45336,157 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Paraphimosis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A retracted foreskin that will not go back is an emergency: diagnose it by looking, and reduce it by hand without delay.",
+  "steps": [
+   {
+    "h": "Stuck back or stuck forward",
+    "bridge": "Paraphimosis and phimosis sound alike, but only one is an emergency.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "In paraphimosis, a pulled-back foreskin cannot be returned to its normal position.",
+      "src": "Grandez-Urbina 2019"
+     },
+     {
+      "t": "In phimosis, the foreskin cannot be fully pulled back.",
+      "src": "Rosato 2024"
+     },
+     {
+      "t": "Phimosis is not an emergency.",
+      "src": "Davis 2022"
+     },
+     {
+      "t": "A very tight foreskin can get stuck when pulled back, causing paraphimosis.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "A tightening ring",
+    "bridge": "In paraphimosis, the trapped foreskin acts as a tight ring.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "The ring blocks blood vessels, and can cause tissue death if not treated quickly.",
+      "src": "Grandez-Urbina 2019"
+     },
+     {
+      "t": "Oedema grows as blood supply falls, making the foreskin harder to reduce.",
+      "src": "Davis 2022"
+     }
+    ]
+   },
+   {
+    "h": "Spot it after a catheter",
+    "bridge": "A person with paraphimosis can have a very swollen, painful glans.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "In healthcare settings, the foreskin was often pulled back for a catheter and not replaced.",
+      "src": "Davis 2022"
+     },
+     {
+      "t": "People who are critically ill may not be able to report penile pain.",
+      "src": "Davis 2022"
+     },
+     {
+      "t": "Balanitis also makes the head of the penis swollen and sore, and usually itchy.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Look, do not scan",
+    "bridge": "Paraphimosis should be readily diagnosed by physical examination.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Diagnostic imaging is not done to diagnose it.",
+      "src": "Davis 2022"
+     },
+     {
+      "t": "Confusing it with phimosis may delay care.",
+      "src": "Davis 2022"
+     }
+    ]
+   },
+   {
+    "h": "Reduce it now",
+    "bridge": "Paraphimosis needs immediate treatment to avoid restricted blood flow to the penis.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "First-line conservative treatment is an attempt to reduce the foreskin by hand.",
+      "src": "Davis 2022"
+     },
+     {
+      "t": "If manipulation does not work, a dorsal slit should be done, usually followed by circumcision.",
+      "src": "Hayashi 2011"
+     },
+     {
+      "t": "Untreated, it may eventually cause necrosis of the foreskin or erectile tissue.",
+      "src": "Davis 2022"
+     }
+    ]
+   },
+   {
+    "h": "Phimosis takes longer",
+    "bridge": "Phimosis is normal in young boys, but scarring or symptoms may need treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "A tight foreskin in babies and young boys usually loosens with age, so often needs no treatment.",
+      "src": "NHS"
+     },
+     {
+      "t": "A child's foreskin should never be forced back.",
+      "src": "NHS"
+     },
+     {
+      "t": "Most pathological phimosis without lichen sclerosus can be treated with gentle stretching, alone or with a steroid ointment.",
+      "src": "Dewan 2025"
+     },
+     {
+      "t": "Phimosis that does not respond or comes back in a child usually suggests lichen sclerosus.",
+      "src": "Raju 2025"
+     },
+     {
+      "t": "Lichen sclerosus of the foreskin is treated with circumcision, then long-term topical steroid.",
+      "src": "Raju 2025"
+     },
+     {
+      "t": "Circumcision is usually only offered when other treatments have not worked or it is the only option.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "A foreskin stuck behind the glans is an emergency.",
+   "Return the foreskin to its normal position after a urinary catheter.",
+   "Never force back a child's foreskin."
+  ],
+  "gaps": [
+   "Ways to reduce the swelling before manual reduction",
+   "Which pain relief to use for reduction",
+   "How long can pass before tissue dies",
+   "Steroid strength and length of course for phimosis in the UK"
+  ],
+  "sources": [
+   "Grandez-Urbina JA, Corrales-Acosta E, Tejeda-Mariaca JE et al. Case Report: Penile necrosis associated to paraphimosis with calciphylaxis due to terminal chronic kidney disease. F1000Research. 2019. https://doi.org/10.12688/f1000research.18834.1. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Rosato E, Miano R, Germani S et al. Phimosis in Adults: Narrative Review of the New Available Devices and the Standard Treatments. Clinics and Practice. 2024. https://doi.org/10.3390/clinpract14010028. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Davis JR, Baaklini GT, Schwope RB. The “Wet Collar” Sign: A Case of Paraphimosis on CT. Cureus. 2022. https://doi.org/10.7759/cureus.24345. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Hayashi Y, Kojima Y, Mizuno K et al. Prepuce: Phimosis, Paraphimosis, and Circumcision. The Scientific World Journal. 2011. https://doi.org/10.1100/tsw.2011.31. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Dewan PA. Efficacy of Topical Steroid Ointment in Treating Phimosis: A Review of Clinical Practice. Cureus. 2025. https://doi.org/10.7759/cureus.88130. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Raju RS, Sharma A, Mahadevappa K et al. Routine Histological Examination of Prepuce in Pathological Phimosis: A Recommended Sustainable Practice. Cureus. 2025. https://doi.org/10.7759/cureus.86653. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Pelvic organ prolapse": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -32370,7 +45498,7 @@ const DRAFTS = {
     "section": "Pathophysiology",
     "pts": [
      {
-      "t": "Birth-related risk factors include higher parity, vaginal or assisted delivery, higher birthweight and defects of the levator ani muscle.",
+      "t": "Risk factors include higher parity, vaginal or assisted delivery, higher birthweight, raised body mass index and defects of the levator ani muscle.",
       "src": "Padoa 2025"
      },
      {
@@ -32427,7 +45555,7 @@ const DRAFTS = {
     "section": "Management",
     "pts": [
      {
-      "t": "With few or no symptoms, observation should be the recommended approach, because most cases do not progress rapidly or cause complications.",
+      "t": "With few or no symptoms, observation without intervention should be the recommended approach.",
       "src": "Padoa 2025"
      },
      {
@@ -32460,6 +45588,14 @@ const DRAFTS = {
      {
       "t": "Most complications, such as rare fistulae into the bladder or rectum, are linked to neglected pessary care.",
       "src": "Sethi 2025"
+     },
+     {
+      "t": "If a woman with a pessary bleeds after the menopause, a speculum examination looks for erosions or abrasions.",
+      "src": "Sethi 2025"
+     },
+     {
+      "t": "Any bleeding after the menopause is abnormal and should be investigated: it can be a sign of endometrial cancer.",
+      "src": "Chou 2024"
      }
     ]
    },
@@ -32501,7 +45637,311 @@ const DRAFTS = {
    "Padoa A, Braga A, Brecher S et al. Pelvic Organ Prolapse: Current Challenges and Future Perspectives. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14207313. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Bø K, Anglès-Acedo S, Batra A et al. International urogynecology consultation chapter 3 committee 2; conservative treatment of patient with pelvic organ prolapse: Pelvic floor muscle training. International Urogynecology Journal. 2022. https://doi.org/10.1007/s00192-022-05324-0. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Sethi N, Yadav GS, Ferrero S. Updates in Pessary Care for Pelvic Organ Prolapse: A Narrative Review. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14082737. Licensed under CC BY 4.0. Reworded by Mess."
+   "Sethi N, Yadav GS, Ferrero S. Updates in Pessary Care for Pelvic Organ Prolapse: A Narrative Review. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14082737. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Chou A, Bing R, Ding D. Endometrial Atypical Hyperplasia and Risk of Endometrial Cancer. Diagnostics. 2024. https://doi.org/10.3390/diagnostics14222471. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Penile cancer": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Penile cancer is almost always a squamous cell carcinoma that spreads first to the groin nodes, so a biopsy and rapid tests of the nodes guide treatment.",
+  "steps": [
+   {
+    "h": "Two routes to one cancer",
+    "bridge": "Penile cancer is rare, and almost all cases are squamous cell carcinoma.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Two pathways are proposed: one caused by HPV and one through lichen sclerosus.",
+      "src": "Johnston 2019"
+     },
+     {
+      "t": "Most people affected by HPV will not get penile cancer.",
+      "src": "NHS"
+     },
+     {
+      "t": "Penile intraepithelial neoplasia is pre-malignant.",
+      "src": "Johnston 2019"
+     },
+     {
+      "t": "Smoking, phimosis, earlier PUVA treatment and a weakened immune system may raise the risk.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "How it shows itself",
+    "bridge": "Most penile cancers affect the foreskin or the glans.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "A growth, lump or sore that does not heal is among the most common symptoms.",
+      "src": "NHS"
+     },
+     {
+      "t": "Others are a rash, bleeding, a smelly discharge, phimosis and a change in skin colour.",
+      "src": "NHS"
+     },
+     {
+      "t": "A lump in the groin, tiredness, tummy pain or weight loss may also occur.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Prove it",
+    "bridge": "The diagnosis rests on tissue.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Symptoms that could be cancer may lead to an urgent referral.",
+      "src": "NHS"
+     },
+     {
+      "t": "Biopsy is the main test.",
+      "src": "NHS"
+     },
+     {
+      "t": "Further tests may include MRI, CT or PET scans and a lymph node biopsy.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Follow it to the groin",
+    "bridge": "It spreads in steps.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "The inguinal lymph nodes are the first place it spreads to.",
+      "src": "Johnston 2019"
+     },
+     {
+      "t": "Groin nodes that can be felt are investigated rapidly with CT and ultrasound-guided needle sampling.",
+      "src": "Johnston 2019"
+     },
+     {
+      "t": "Watching them in case they are due to infection can cause a critical delay.",
+      "src": "Johnston 2019"
+     },
+     {
+      "t": "Sentinel node sampling is used to find spread in nodes that cannot be felt.",
+      "src": "Johnston 2019"
+     },
+     {
+      "t": "In certain patients it avoids the significant harm of groin dissection.",
+      "src": "Johnston 2019"
+     }
+    ]
+   },
+   {
+    "h": "Treat it and spare the penis",
+    "bridge": "The stage decides the treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Pre-cancerous change is usually treated with chemotherapy cream, with surgery such as circumcision if this fails.",
+      "src": "Johnston 2019"
+     },
+     {
+      "t": "For cancer, laser treatment may be used if the affected area is small or the cancer is early.",
+      "src": "NHS"
+     },
+     {
+      "t": "If it is found later, treatment may include surgery, chemotherapy and radiotherapy.",
+      "src": "NHS"
+     },
+     {
+      "t": "Surgery now spares tissue and reconstructs, without making cancer control worse.",
+      "src": "Johnston 2019"
+     },
+     {
+      "t": "Removing part or all of the penis is offered only if no other treatment is possible.",
+      "src": "NHS"
+     },
+     {
+      "t": "If cure is not possible, treatment aims to slow growth, ease symptoms and lengthen life.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Lower the risk",
+    "bridge": "Several of the causes can be avoided or treated.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "HPV vaccination, condoms, stopping smoking, and circumcision when recommended for phimosis may lower the chance.",
+      "src": "NHS"
+     },
+     {
+      "t": "HPV vaccination will not affect the lichen sclerosus pathway.",
+      "src": "Johnston 2019"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Penile cancer spreads first to the inguinal lymph nodes.",
+   "Palpable groin nodes are investigated rapidly, because watching them can cause a critical delay.",
+   "Pre-cancerous change is usually treated with chemotherapy cream, with surgery if this fails."
+  ],
+  "gaps": [
+   "Survival by stage",
+   "The place of radiotherapy for groin nodes",
+   "Follow-up after treatment that spares the penis"
+  ],
+  "sources": [
+   "Johnston MJ, Nigam R. Recent advances in the management of penile cancer. F1000Research. 2019. https://doi.org/10.12688/f1000research.18185.1. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Perforated eardrum": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A hole in the eardrum stops sound being passed on well. Most close by themselves if the ear is kept dry; the rest may need repair.",
+  "steps": [
+   {
+    "h": "How it bursts",
+    "bridge": "A perforated eardrum is a hole or tear in the eardrum.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It is caused by infection, trauma or medical procedures.",
+      "src": "Kaga 2026"
+     },
+     {
+      "t": "Rupture of the eardrum is a complication of acute otitis media.",
+      "src": "Castelli Gattinara 2025"
+     },
+     {
+      "t": "A blast wave can rupture the eardrum, disrupt the ossicles, and damage the cochlea and balance organs.",
+      "src": "Boicu 2026"
+     },
+     {
+      "t": "The hearing loss is usually conductive, sometimes with ear fullness, tinnitus and hearing one's own voice loudly.",
+      "src": "Pinho AMdMR 2020"
+     }
+    ]
+   },
+   {
+    "h": "What patients notice",
+    "bridge": "Symptoms usually start suddenly.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "They follow an ear infection, a blow to the ear, a loud noise, or a sudden change in air pressure.",
+      "src": "NHS"
+     },
+     {
+      "t": "They include hearing loss, tinnitus, ear pain, itching, dizziness, fever, and clear fluid, blood or pus from the ear.",
+      "src": "NHS"
+     },
+     {
+      "t": "The larger the hole, the greater the hearing loss.",
+      "src": "Pinho AMdMR 2020"
+     }
+    ]
+   },
+   {
+    "h": "Is there more to find?",
+    "bridge": "Discharge or deafness can have another cause.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Cholesteatoma usually affects one ear, with watery, smelly discharge, gradual hearing loss and pain.",
+      "src": "NHS"
+     },
+     {
+      "t": "After a blast, hearing loss is commonly mixed: conductive from the eardrum or ossicles, sensorineural from the cochlea.",
+      "src": "Boicu 2026"
+     }
+    ]
+   },
+   {
+    "h": "Checking the ear",
+    "bridge": "Otoscopy and hearing tests show the hole and its effect.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "On tympanometry, a large ear canal volume with a flat trace shows a perforation.",
+      "src": "Jamal 2022"
+     },
+     {
+      "t": "Sudden or worsening hearing loss, or hearing loss with earache, fever or discharge, needs an urgent GP appointment.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Let it heal, keep it dry",
+    "bridge": "The first treatment is conservative.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Surgery is kept for traumatic perforations that have not healed by themselves.",
+      "src": "Pinho AMdMR 2020"
+     },
+     {
+      "t": "A person should not swim or get the ear wet until it heals, or use cotton buds, or drops unless a doctor recommends them.",
+      "src": "NHS"
+     },
+     {
+      "t": "Antibiotics may be needed to treat an ear infection, or to prevent one while the eardrum heals.",
+      "src": "NHS"
+     },
+     {
+      "t": "Combined ear drops may be ototoxic when the eardrum is perforated.",
+      "src": "Sobol 2026"
+     },
+     {
+      "t": "Flying is safe with a perforated eardrum, but after a repair a person should not fly until told it is safe.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "If the hole stays",
+    "bridge": "A hole that does not close can cause further ear disease.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "A long-standing perforation increases the risk of repeated discharge, middle ear infection and cholesteatoma.",
+      "src": "Boicu 2026"
+     },
+     {
+      "t": "Large perforations, and those at the margin, are less likely to heal by themselves.",
+      "src": "Boicu 2026"
+     },
+     {
+      "t": "Myringoplasty may be needed if the eardrum is not healing.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Most perforated eardrums heal by themselves if kept dry.",
+   "Combined ear drops may be ototoxic when the eardrum is perforated.",
+   "Large or marginal perforations are less likely to heal and may benefit from earlier surgical review."
+  ],
+  "gaps": [
+   "Which antibiotic is used, and for how long",
+   "Rinne and Weber test findings",
+   "Follow-up after a traumatic perforation"
+  ],
+  "sources": [
+   "Kaga S, Capanoglu F, Kaga E et al. A New Treatment Approach for Tympanic Membrane Repair: Stabilization of Fascia Grafts Using a PLGA-Based Tissue Stabilizer. Polymers. 2026. https://doi.org/10.3390/polym18091025. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Castelli Gattinara G, Bergamini M, Simeone G et al. Antibiotic treatment of acute and recurrent otitis media in children: an Italian intersociety Consensus. Italian Journal of Pediatrics. 2025. https://doi.org/10.1186/s13052-025-01894-z. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Boicu DG, Bitere-Popa OR, Cozma RS et al. Trauma-Associated Tinnitus and Hearing Loss: A Comprehensive Narrative Review of Prevalence, Risk Factors, and Clinical Outcomes. Medicina. 2026. https://doi.org/10.3390/medicina62061164. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Pinho AMdMR, Kencis CCS, Miranda DRP et al. Traumatic perforations of the tympanic membrane: immediate clinical recovery with the use of bacterial cellulose film ☆. Brazilian Journal of Otorhinolaryngology. 2020. https://doi.org/10.1016/j.bjorl.2019.05.001. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Jamal A, Alsabea A, Tarakmeh M et al. Etiology, Diagnosis, Complications, and Management of Acute Otitis Media in Children. Cureus. 2022. https://doi.org/10.7759/cureus.28019. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Sobol M, Sielska-Badurek E, Cięciara M et al. Efficacy and Safety of Glycerol Lidocaine Ear Drops in the Non-Antibiotic Treatment of Otitis Externa Symptoms—An Observational Study. Clinics and Practice. 2026. https://doi.org/10.3390/clinpract16050090. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Perianal abscess": {
@@ -32588,6 +46028,14 @@ const DRAFTS = {
       "src": "Tarasconi 2021"
      },
      {
+      "t": "Antibiotics as well as drainage: for sepsis, surrounding infection or a disturbed immune response.",
+      "src": "Tarasconi 2021"
+     },
+     {
+      "t": "If sepsis is highly suspected, antibiotics should be given immediately.",
+      "src": "Guarino 2023"
+     },
+     {
       "t": "Packing the wound is common, but its role is unproven.",
       "src": "Tarasconi 2021"
      }
@@ -32640,7 +46088,8 @@ const DRAFTS = {
   ],
   "sources": [
    "Tarasconi A, Perrone G, Davies J et al. Anorectal emergencies: WSES-AAST guidelines. World Journal of Emergency Surgery: WJES. 2021. https://doi.org/10.1186/s13017-021-00384-x. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Vergara Torrente JA, Huerta LA, Sanchez CF et al. Benign lesions prolapsing through the anus: a differential diagnostic algorithm and evidence-based surgical management—a narrative review. Frontiers in Surgery. 2026. https://doi.org/10.3389/fsurg.2026.1825956. Licensed under CC BY 4.0. Reworded by Mess."
+   "Vergara Torrente JA, Huerta LA, Sanchez CF et al. Benign lesions prolapsing through the anus: a differential diagnostic algorithm and evidence-based surgical management—a narrative review. Frontiers in Surgery. 2026. https://doi.org/10.3389/fsurg.2026.1825956. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12093188. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Periorbital cellulitis": {
@@ -32704,6 +46153,14 @@ const DRAFTS = {
       "src": "Wu 2022"
      },
      {
+      "t": "Pain on eye movement is a key sign that separates orbital infection from preseptal cellulitis.",
+      "src": "Sdeeq Rashid 2025"
+     },
+     {
+      "t": "Preseptal cellulitis causes no loss of vision and no restriction of eye movement.",
+      "src": "Romano 2025"
+     },
+     {
       "t": "Cellulitis with a very high temperature, fast heartbeat, fast breathing or confusion needs emergency care.",
       "src": "NHS"
      }
@@ -32737,6 +46194,10 @@ const DRAFTS = {
     "bridge": "Treatment depends on the side of the septum.",
     "section": "Management",
     "pts": [
+     {
+      "t": "Severe cellulitis may need treatment in hospital.",
+      "src": "NHS"
+     },
      {
       "t": "Orbital cellulitis requires hospital admission and intravenous antibiotics.",
       "src": "Al-Madani 2013"
@@ -32792,7 +46253,164 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Wu P, Lin Y, Lee Y et al. Predictors of Surgical Intervention for Pediatric Acute Rhinosinusitis with Periorbital Infection. Journal of Clinical Medicine. 2022. https://doi.org/10.3390/jcm11133831. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Sdeeq Rashid H, Bani-Saad AA, Ismail M. Orbital Abscesses: A Systematic Review of Clinical Presentation, Diagnostic Tools, and Treatment Modalities. Cureus. 2025. https://doi.org/10.7759/cureus.77704. Licensed under CC BY 4.0. Reworded by Mess."
+   "Sdeeq Rashid H, Bani-Saad AA, Ismail M. Orbital Abscesses: A Systematic Review of Clinical Presentation, Diagnostic Tools, and Treatment Modalities. Cureus. 2025. https://doi.org/10.7759/cureus.77704. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Romano FR, Anselmo-Lima WT, Kosugi EM et al. Rhinosinusitis: Evidence and experience – 2024. Brazilian Journal of Otorhinolaryngology. 2025. https://doi.org/10.1016/j.bjorl.2025.101595. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Peripheral nerve injury": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A peripheral nerve injury is graded by how much of the nerve is damaged, and the pattern of weakness and numbness shows which nerve it is.",
+  "steps": [
+   {
+    "h": "Bruised, broken inside or cut",
+    "bridge": "The grade depends on which part of the nerve is damaged.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Neurapraxia: the mildest grade, usually from compression, with temporary loss of movement and feeling.",
+      "src": "Hostiuc 2025"
+     },
+     {
+      "t": "Axonotmesis: the axon and its myelin sheath are damaged, with loss below the injury.",
+      "src": "Hostiuc 2025"
+     },
+     {
+      "t": "Neurotmesis: the nerve and its covering are both injured, usually by a cut or severe stretch, with the worst prognosis.",
+      "src": "Hostiuc 2025"
+     },
+     {
+      "t": "Slow regrowth leads to poor recovery, because muscle wastes and scars.",
+      "src": "Grosu-Bularda 2025"
+     }
+    ]
+   },
+   {
+    "h": "Arm nerves",
+    "bridge": "Test movement and feeling for each nerve.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Radial: wrist drop, weak finger extension and altered feeling over the back of the hand.",
+      "src": "Vallejos G 2026"
+     },
+     {
+      "t": "Saturday night palsy: neurapraxia of the radial nerve after long compression against the humerus.",
+      "src": "Kesserwani 2021"
+     },
+     {
+      "t": "Ulnar: numb ring and little fingers, with weakness on spreading the fingers.",
+      "src": "Vallejos G 2026"
+     },
+     {
+      "t": "Median: numb thumb, index and middle fingers; any weakness mostly affects the thumb.",
+      "src": "Vallejos G 2026"
+     },
+     {
+      "t": "Axillary: weak shoulder abduction and altered feeling over the outer upper arm, typically after shoulder dislocation.",
+      "src": "Baskaran 2026"
+     }
+    ]
+   },
+   {
+    "h": "Leg nerves",
+    "bridge": "Foot drop has more than one cause.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Common peroneal: foot drop, with loss of feeling over the top of the foot and outer shin.",
+      "src": "Vallejos G 2026"
+     },
+     {
+      "t": "This nerve is easily injured at the head of the fibula, where it lies close to the surface.",
+      "src": "Vallejos G 2026"
+     },
+     {
+      "t": "Femoral: weak quadriceps and numbness over the front of the thigh.",
+      "src": "Vallejos G 2026"
+     }
+    ]
+   },
+   {
+    "h": "Do not miss",
+    "bridge": "Some causes threaten the limb or the brain.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Severe pain out of proportion, or pain on passive stretch with tense swelling, should prompt immediate escalation.",
+      "src": "Vallejos G 2026"
+     },
+     {
+      "t": "A significant blood vessel injury may be present with normal distal pulses.",
+      "src": "Baskaran 2026"
+     },
+     {
+      "t": "A sudden deficit with facial droop or speech disturbance should raise concern for stroke.",
+      "src": "Vallejos G 2026"
+     }
+    ]
+   },
+   {
+    "h": "Test at the right time",
+    "bridge": "Examination comes first, and nerve tests follow.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "After a shoulder is reduced, the neurovascular examination must be repeated and compared with the findings before.",
+      "src": "Baskaran 2026"
+     },
+     {
+      "t": "Nerve conduction studies and electromyography help to confirm the site and separate neurapraxia from axon loss.",
+      "src": "Vallejos G 2026"
+     },
+     {
+      "t": "Tests done too early may look normal, because axon loss takes time to show.",
+      "src": "Vallejos G 2026"
+     }
+    ]
+   },
+   {
+    "h": "Repair, wait or splint",
+    "bridge": "Treatment depends on whether the nerve is cut.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Open injuries that cut a nerve must be treated surgically as quickly as possible.",
+      "src": "Costa 2025"
+     },
+     {
+      "t": "For closed injuries with the nerve in continuity, it is recommended to wait, because the axons may regrow.",
+      "src": "Costa 2025"
+     },
+     {
+      "t": "A dislocated shoulder with a nerve deficit needs prompt reduction.",
+      "src": "Baskaran 2026"
+     },
+     {
+      "t": "Rehabilitation for foot drop includes prompt use of an ankle-foot orthosis and reducing the risk of falls.",
+      "src": "Vallejos G 2026"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Neurotmesis has the worst prognosis of the three grades.",
+   "Nerve conduction studies done too early may look normal.",
+   "Normal distal pulses do not rule out a blood vessel injury."
+  ],
+  "gaps": [
+   "How long recovery takes",
+   "How long to wait before surgery on a closed injury",
+   "Claw hand and named hand tests",
+   "Brachial plexus injury at birth"
+  ],
+  "sources": [
+   "Hostiuc S, Ciobanu O, Popa E et al. Clinical Anatomy and Diagnostic Challenges in Peripheral Nerve Trauma for the Forensic Physician. Diagnostics. 2025. https://doi.org/10.3390/diagnostics15131597. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Grosu-Bularda A, Vancea C, Hodea F et al. Optimizing Peripheral Nerve Regeneration: Surgical Techniques, Biomolecular and Regenerative Strategies—A Narrative Review. International Journal of Molecular Sciences. 2025. https://doi.org/10.3390/ijms26083895. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Vallejos G J, Fajardo C B. A Narrative Review of Perioperative Peripheral Nerve Injuries After Major Surgery: Clinical Recognition, Electrodiagnostic Evaluation, and Rehabilitation Implications. Cureus. 2026. https://doi.org/10.7759/cureus.103887. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Kesserwani H. The \"Dangles\" — Wrist, Finger and Thumb Drop: A Case Report of Saturday Night Palsy and a Historical and Molecular Detour. Cureus. 2021. https://doi.org/10.7759/cureus.13195. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Baskaran P, Bower AS, Simpson AI. Early and Emergency Department Management of Infraclavicular Brachial Plexus Injuries Secondary to Shoulder Trauma. Cureus. 2026. https://doi.org/10.7759/cureus.110594. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Costa NN, dos Santos JF, Aranha MFdAC et al. Repair methods in peripheral nerves after traumatic injuries: a systematic literature review. Acta Cirúrgica Brasileira. 2025. https://doi.org/10.1590/acb401225. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Peripheral neuropathy": {
@@ -32814,7 +46432,7 @@ const DRAFTS = {
       "src": "Galiero 2023"
      },
      {
-      "t": "Others include B12 deficiency, long-term heavy alcohol use, nerve injury, HIV, Lyme disease, kidney disease, some cancers, some antibiotics and chemotherapy.",
+      "t": "Others include B12 deficiency, long-term heavy alcohol use, nerve injury, surgery, shingles, HIV, Lyme disease, coeliac disease, kidney disease, some cancers, some antibiotics and chemotherapy.",
       "src": "NHS"
      }
     ]
@@ -32861,6 +46479,10 @@ const DRAFTS = {
      {
       "t": "Inspect the feet; test vibration, ankle reflexes and touch with a monofilament.",
       "src": "Galiero 2023"
+     },
+     {
+      "t": "Other causes must be excluded, such as vitamin B12 deficiency, alcohol, hypothyroidism, kidney disease, drugs, vasculitis and myeloma.",
+      "src": "Wang 2024"
      },
      {
       "t": "Nerve conduction studies could be needed when typical features are missing or other conditions confuse the picture.",
@@ -32935,8 +46557,164 @@ const DRAFTS = {
    "Galiero R, Caturano A, Vetrano E et al. Peripheral Neuropathy in Diabetes Mellitus: Pathogenetic Mechanisms and Diagnostic Options. International Journal of Molecular Sciences. 2023. https://doi.org/10.3390/ijms24043554. Licensed under CC BY 4.0. Reworded by Mess.",
    "Julian T, Glascow N, Syeed R et al. Alcohol-related peripheral neuropathy: a systematic review and meta-analysis. Journal of Neurology. 2018. https://doi.org/10.1007/s00415-018-9123-1. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Wang N, Zhang C. Recent Advances in the Management of Diabetic Kidney Disease: Slowing Progression. International Journal of Molecular Sciences. 2024. https://doi.org/10.3390/ijms25063086. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Peritonitis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A rigid, painful abdomen with fever suggests peritonitis; resuscitate, give intravenous antibiotics and control the source.",
+  "steps": [
+   {
+    "h": "Three types of peritonitis",
+    "bridge": "Peritonitis is infection of the lining of the abdomen, and can become life threatening if untreated.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Secondary peritonitis is the most common form. It results from a perforated gastrointestinal tract or infected abdominal organs.",
+      "src": "Sartelli 2017"
+     },
+     {
+      "t": "Primary peritonitis is rare and has no perforation. It mainly affects infants, young children and people with cirrhosis.",
+      "src": "Sartelli 2017"
+     },
+     {
+      "t": "Tertiary peritonitis is recurrent infection that follows primary or secondary peritonitis.",
+      "src": "Sartelli 2017"
+     },
+     {
+      "t": "After a stomach or duodenal perforation, acid and digestive enzymes cause a chemical injury first.",
+      "src": "Bezzerri 2025"
+     }
+    ]
+   },
+   {
+    "h": "A painful, rigid abdomen",
+    "bridge": "Peritonitis causes abdominal pain and signs of infection.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Symptoms include abdominal pain, fever or shivering, a rapid heartbeat, and passing little or no urine.",
+      "src": "NHS"
+     },
+     {
+      "t": "There might also be loss of appetite, nausea or vomiting, and a swollen abdomen.",
+      "src": "NHS"
+     },
+     {
+      "t": "Abdominal rigidity suggests peritonitis.",
+      "src": "Sartelli 2017"
+     },
+     {
+      "t": "Low blood pressure, lactic acidosis, low urine output and acute confusion are signs of ongoing sepsis.",
+      "src": "Sartelli 2017"
+     }
+    ]
+   },
+   {
+    "h": "Look for the source",
+    "bridge": "The cause of peritonitis decides which operation or procedure is needed.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Causes include a burst ulcer or appendix, Crohn's disease, diverticulitis, pancreatitis, surgery, injury, pelvic inflammatory disease and cirrhosis.",
+      "src": "NHS"
+     },
+     {
+      "t": "In stable people with non-biliary infection, contrast-enhanced CT is the gold standard.",
+      "src": "Sartelli 2024"
+     },
+     {
+      "t": "After bowel surgery, the most common cause is an anastomotic leak.",
+      "src": "Sartelli 2017"
+     },
+     {
+      "t": "No clinical sign or blood test is absolutely specific for postoperative peritonitis.",
+      "src": "Sartelli 2017"
+     }
+    ]
+   },
+   {
+    "h": "Resuscitate and control the source",
+    "bridge": "Peritonitis is treated in hospital, usually with intravenous antibiotics.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Care rests on timely diagnosis, source control and early antimicrobials, with fluids and vasopressors in critical illness.",
+      "src": "Sartelli 2024"
+     },
+     {
+      "t": "Intervention aims to find the cause, drain collections and control the origin of the sepsis.",
+      "src": "Sartelli 2017"
+     },
+     {
+      "t": "Some people might need an operation, such as removal of a burst appendix.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Cirrhosis: tap the ascites",
+    "bridge": "Spontaneous bacterial peritonitis almost always occurs in people with cirrhosis and ascites.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Abdominal pain or tenderness, fever or altered mental status should prompt a diagnostic paracentesis.",
+      "src": "MacIntosh 2018"
+     },
+     {
+      "t": "Some people have no abdominal pain.",
+      "src": "Fadlallah 2025"
+     },
+     {
+      "t": "A prolonged prothrombin time does not rule out paracentesis.",
+      "src": "MacIntosh 2018"
+     },
+     {
+      "t": "Infection increases the number of neutrophils in ascitic fluid.",
+      "src": "MacIntosh 2018"
+     }
+    ]
+   },
+   {
+    "h": "Treat spontaneous infection early",
+    "bridge": "In spontaneous bacterial peritonitis there is no perforation to repair.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Once it is diagnosed, empirical antibiotics must be started directly.",
+      "src": "Fadlallah 2025"
+     },
+     {
+      "t": "Adding albumin to antibiotics reduces renal impairment and in-hospital mortality.",
+      "src": "MacIntosh 2018"
+     },
+     {
+      "t": "When an organism is found, it is most commonly Gram-negative, such as Escherichia coli or Klebsiella pneumoniae.",
+      "src": "Fadlallah 2025"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Abdominal rigidity suggests peritonitis.",
+   "Secondary peritonitis needs antibiotics and control of the source.",
+   "Someone with ascites who becomes confused or feverish needs an ascitic tap."
+  ],
+  "gaps": [
+   "Which antibiotics local guidelines recommend",
+   "The ascitic neutrophil count that confirms spontaneous bacterial peritonitis",
+   "How peritoneal dialysis peritonitis is treated"
+  ],
+  "sources": [
+   "Sartelli M, Chichom-Mefire A, Labricciosa FM et al. The management of intra-abdominal infections from a global perspective: 2017 WSES guidelines for management of intra-abdominal infections. World Journal of Emergency Surgery: WJES. 2017. https://doi.org/10.1186/s13017-017-0141-6. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Bezzerri V, Putignani L, Mantuano E et al. A Focus on Inflammatory and Bacterial Biomarkers in Secondary Peritonitis. Cells. 2025. https://doi.org/10.3390/cells14211653. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Sartelli M, Tascini C, Coccolini F et al. Management of intra-abdominal infections: recommendations by the Italian council for the optimization of antimicrobial use. World Journal of Emergency Surgery: WJES. 2024. https://doi.org/10.1186/s13017-024-00551-w. Licensed under CC BY 4.0. Reworded by Mess.",
+   "MacIntosh T. Emergency Management of Spontaneous Bacterial Peritonitis – A Clinical Review. Cureus. 2018. https://doi.org/10.7759/cureus.2253. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Fadlallah H, El Masri D, Bahmad HF et al. Update on the Complications and Management of Liver Cirrhosis. Medical Sciences. 2025. https://doi.org/10.3390/medsci13010013. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Perthes disease": {
@@ -32993,6 +46771,10 @@ const DRAFTS = {
     "pts": [
      {
       "t": "A limping child who cannot bear weight, or who is unwell with a fever, needs emergency care.",
+      "src": "NHS"
+     },
+     {
+      "t": "Sudden hip, knee or thigh pain needs emergency assessment. It may be irritable hip, but could be something serious.",
       "src": "NHS"
      },
      {
@@ -33293,6 +47075,7 @@ const DRAFTS = {
    },
    {
     "h": "Cautions and interactions",
+    "bridge": "People allergic to penicillin antibiotics need a different one, such as clarithromycin.",
     "pts": [
      {
       "t": "It may also not suit people with kidney problems or a stomach condition that regularly makes them vomit.",
@@ -33339,6 +47122,159 @@ const DRAFTS = {
    "Jena D, Kanti Ghosh T, Pal A et al. Exploring the Therapeutic Potential of High Dose Co-amoxiclav (1 gm) in Different Clinical Conditions: A Review. Cureus. 2024. https://doi.org/10.7759/cureus.64717. Licensed under CC BY 4.0. Reworded by Mess.",
    "Mustafa Z, Ghaffari M. Diagnostic Methods, Clinical Guidelines, and Antibiotic Treatment for Group A Streptococcal Pharyngitis: A Narrative Review. Frontiers in Cellular and Infection Microbiology. 2020. https://doi.org/10.3389/fcimb.2020.563627. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Phobias": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A phobia is an intense fear tied to a thing or situation; avoidance keeps it going, and facing it step by step is the main treatment.",
+  "steps": [
+   {
+    "h": "Three kinds of phobia",
+    "bridge": "Phobias are an anxiety condition usually caused by a particular object or situation.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Some are triggered only by contact with the feared thing, such as animals, flying, heights, small spaces or blood.",
+      "src": "NHS"
+     },
+     {
+      "t": "Social anxiety disorder: a long-term and overwhelming fear of social situations.",
+      "src": "NHS"
+     },
+     {
+      "t": "Agoraphobia: fear of places where escape could be difficult or something could go wrong.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Where the fear comes from",
+    "bridge": "The cause is not always clear.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Many phobias can be linked to a frightening event or stressful situation.",
+      "src": "NHS"
+     },
+     {
+      "t": "A phobia is more likely with a frightening childhood experience, or a family history of anxiety disorders.",
+      "src": "NHS"
+     },
+     {
+      "t": "In social anxiety, safety behaviours, such as avoiding eye contact, help to keep the anxiety going.",
+      "src": "Leigh 2018"
+     }
+    ]
+   },
+   {
+    "h": "What it looks like",
+    "bridge": "The body reacts as if there were danger.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Symptoms include severe anxiety, dizziness, palpitations, chest tightness, feeling sick and trembling.",
+      "src": "NHS"
+     },
+     {
+      "t": "With blood, injury or needles, blood pressure and heart rate may rise and then drop suddenly, causing fainting.",
+      "src": "von Mücke-Heim 2022"
+     },
+     {
+      "t": "Social anxiety: avoiding group conversations, eating with others and parties, and worrying about blushing.",
+      "src": "NHS"
+     },
+     {
+      "t": "Agoraphobia: open or crowded spaces, public transport, shops or travelling far from home.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Telling it apart",
+    "bridge": "Ask what the person is afraid of.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Specific phobia: marked fear with distress or loss of function, and active avoidance or intense anxiety.",
+      "src": "Katzman 2014"
+     },
+     {
+      "t": "For panic disorder, consider the focus of the fear, whether attacks are unexpected, and how many situations are avoided.",
+      "src": "Katzman 2014"
+     },
+     {
+      "t": "Social anxiety is more than shyness: the fear does not go away and affects everyday life.",
+      "src": "NHS"
+     },
+     {
+      "t": "Many people with social anxiety also have depression, generalised anxiety disorder or panic disorder.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Facing the fear",
+    "bridge": "Exposure is the core of treatment for specific phobia.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Psychological treatment, particularly exposure, is the treatment of choice.",
+      "src": "Katzman 2014"
+     },
+     {
+      "t": "Step-by-step exposure is generally easier to tolerate than flooding, and seems equally effective.",
+      "src": "Katzman 2014"
+     },
+     {
+      "t": "For blood or needle phobia, applied muscle tension is often used with exposure to reduce fainting.",
+      "src": "von Mücke-Heim 2022"
+     },
+     {
+      "t": "Medicines are generally thought to be of limited benefit in specific phobia.",
+      "src": "Thng 2020"
+     }
+    ]
+   },
+   {
+    "h": "Social anxiety and agoraphobia",
+    "bridge": "Talking therapy usually comes first.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Social anxiety: cognitive behavioural therapy is generally considered the best treatment.",
+      "src": "NHS"
+     },
+     {
+      "t": "A selective serotonin reuptake inhibitor is an option, but it is usually not used in children and young people.",
+      "src": "NHS"
+     },
+     {
+      "t": "Agoraphobia: a GP will usually advise a talking therapy before medicine.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Exposure-based therapy is the treatment of choice for specific phobia.",
+   "Fainting is typical of blood and needle phobia, not other specific phobias.",
+   "Social anxiety is more than shyness, because it affects everyday life."
+  ],
+  "gaps": [
+   "How long symptoms must last for a diagnosis",
+   "The number of therapy sessions",
+   "Drug doses",
+   "Phobias in autistic people"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Leigh E, Clark DM. Understanding Social Anxiety Disorder in Adolescents and Improving Treatment Outcomes: Applying the Cognitive Model of Clark and Wells (1995). Clinical Child and Family Psychology Review. 2018. https://doi.org/10.1007/s10567-018-0258-5. Licensed under CC BY 4.0. Reworded by Mess.",
+   "von Mücke-Heim I, Walter I, Nischwitz S et al. Combined Fainting and Psychogenic Non-epileptic Seizures as Significant Therapy Hurdles in Blood-Injury-Injection Phobia: A Mini-Review and Case Report. Frontiers in Psychiatry. 2022. https://doi.org/10.3389/fpsyt.2022.915058. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Katzman MA, Bleau P, Blier P et al. Canadian clinical practice guidelines for the management of anxiety, posttraumatic stress and obsessive-compulsive disorders. BMC Psychiatry. 2014. https://doi.org/10.1186/1471-244X-14-S1-S1. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Thng CE, Lim-Ashworth NS, Poh BZ et al. Recent developments in the intervention of specific phobia among adults: a rapid review. F1000Research. 2020. https://doi.org/10.12688/f1000research.20082.1. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Piperacillin-tazobactam": {
@@ -33538,6 +47474,10 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
+      "t": "Digital vaginal examination should be avoided.",
+      "src": "Sahu 2024"
+     },
+     {
       "t": "Care should put first the mother's haemodynamic stability and the baby's well-being, with ultrasound and a sterile speculum examination to assess the amount and source of bleeding.",
       "src": "Sahu 2024"
      }
@@ -33588,6 +47528,7 @@ const DRAFTS = {
   ],
   "remember": [
    "A low-lying placenta can be associated with painless, bright red bleeding late in pregnancy.",
+   "Digital vaginal examination should be avoided in placenta praevia.",
    "Previous caesarean delivery and placenta praevia are common risk factors for placenta accreta spectrum."
   ],
   "gaps": [
@@ -33701,6 +47642,10 @@ const DRAFTS = {
       "src": "Page 2020"
      },
      {
+      "t": "After trauma, the uterus can compress the inferior vena cava when the mother lies flat, causing low blood pressure.",
+      "src": "Page 2020"
+     },
+     {
       "t": "After trauma, the mother's Rh status should be checked, with anti-D immunoglobulin given when indicated.",
       "src": "Page 2020"
      },
@@ -33726,6 +47671,10 @@ const DRAFTS = {
      {
       "t": "Disseminated intravascular coagulation: raised prothrombin time, partial thromboplastin time, INR and D-dimer, a lower fibrinogen and acute haemolytic anaemia.",
       "src": "Page 2020"
+     },
+     {
+      "t": "Complications include severe haemorrhage, fetal death, coagulopathy, repeated transfusions and hysterectomy.",
+      "src": "Bączkowska 2021"
      },
      {
       "t": "For the baby, it raises the risk of premature birth, growth problems and stillbirth.",
@@ -34434,6 +48383,175 @@ const DRAFTS = {
    "Tefferi A, Vannucchi AM, Barbui T. Polycythemia vera: historical oversights, diagnostic details, and therapeutic views. Leukemia. 2021. https://doi.org/10.1038/s41375-021-01401-3. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Polyhydramnios": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Fluid is made mainly from fetal urine and removed mainly by swallowing, so too much points to swallowing or urine excess, and too little to kidneys, placenta or ruptured membranes.",
+  "steps": [
+   {
+    "h": "Fluid in, fluid out",
+    "bridge": "Amniotic fluid depends on what the fetus passes and swallows.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "In late pregnancy, fluid comes mainly from fetal urine and lung liquid, and leaves mainly by swallowing and absorption across the amnion.",
+      "src": "Huri 2023"
+     },
+     {
+      "t": "Polyhydramnios: too much fluid, not usually serious and often with no cause.",
+      "src": "NHS"
+     },
+     {
+      "t": "Oligohydramnios: too little, traditionally a possible sign of placental insufficiency or fetal compromise.",
+      "src": "Huri 2023"
+     }
+    ]
+   },
+   {
+    "h": "Why there is too much",
+    "bridge": "A fetal problem can raise fluid in three main ways.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Impaired swallowing (as in oesophageal atresia), high cardiac output (as in severe fetal anaemia) or overproduction of urine.",
+      "src": "Huri 2023"
+     },
+     {
+      "t": "In maternal diabetes, it is thought that high glucose may reach the fetus and make it pass more urine.",
+      "src": "Huri 2023"
+     },
+     {
+      "t": "Other possible causes include more than one baby, infection and a genetic condition in the baby.",
+      "src": "NHS"
+     },
+     {
+      "t": "Monochorionic twins with twin-to-twin transfusion may have too little fluid around the donor and too much around the recipient.",
+      "src": "Huri 2023"
+     }
+    ]
+   },
+   {
+    "h": "Why there is too little",
+    "bridge": "Look at the kidneys, the placenta, the membranes and the medicines.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Causes may include fetal anomalies, infection, growth restriction, post-term pregnancy, premature rupture of membranes and pre-eclampsia.",
+      "src": "Huri 2023"
+     },
+     {
+      "t": "Major fetal anomalies such as renal agenesis or lower urinary tract obstruction are significantly more common.",
+      "src": "Huri 2023"
+     },
+     {
+      "t": "Placental insufficiency diverts fetal blood away from the kidneys, so less urine is made.",
+      "src": "Huri 2023"
+     },
+     {
+      "t": "ACE inhibitors, angiotensin receptor blockers and indometacin can lower the fluid.",
+      "src": "Huri 2023"
+     }
+    ]
+   },
+   {
+    "h": "How it is found",
+    "bridge": "Polyhydramnios does not usually cause symptoms.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "When present, symptoms might be indigestion, heartburn, constipation, breathlessness, swollen legs and urinary infections, which can also be usual in pregnancy.",
+      "src": "NHS"
+     },
+     {
+      "t": "The tummy may be larger than expected, or the baby's heartbeat harder to hear.",
+      "src": "NHS"
+     },
+     {
+      "t": "Fluid that builds up quickly can cause pain and sudden swelling of the tummy, more often with more than one baby.",
+      "src": "NHS"
+     },
+     {
+      "t": "Ultrasound most often measures the amniotic fluid index or the single deepest pocket.",
+      "src": "Huri 2023"
+     }
+    ]
+   },
+   {
+    "h": "Find the cause, then treat",
+    "bridge": "A diagnosis leads to a search for the cause.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Too much: a detailed scan to exclude fetal anomalies, though some cannot be seen before birth.",
+      "src": "Huri 2023"
+     },
+     {
+      "t": "Too much: also screen for gestational diabetes, if not already done, and assess growth.",
+      "src": "Huri 2023"
+     },
+     {
+      "t": "Too little: initial ultrasound must look particularly at the fetal urinary tract.",
+      "src": "Huri 2023"
+     },
+     {
+      "t": "Too little: evaluation for rupture of membranes is also advised.",
+      "src": "Whittington 2024"
+     },
+     {
+      "t": "Polyhydramnios usually needs only extra check-ups, plus treatment of any cause.",
+      "src": "NHS"
+     },
+     {
+      "t": "Draining fluid is only for significant breathing difficulty and discomfort in severe cases.",
+      "src": "Huri 2023"
+     }
+    ]
+   },
+   {
+    "h": "Birth and complications",
+    "bridge": "Risks differ for too much and too little fluid.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Severe polyhydramnios, rarely: early breaking of the waters, placental abruption, cord prolapse, premature birth and low birth weight.",
+      "src": "NHS"
+     },
+     {
+      "t": "An overstretched uterus is believed to raise the risk of postpartum haemorrhage.",
+      "src": "Huri 2023"
+     },
+     {
+      "t": "Mild isolated polyhydramnios should not be a reason for induction of labour.",
+      "src": "Huri 2023"
+     },
+     {
+      "t": "Severe oligohydramnios at critical periods may leave the lungs underdeveloped.",
+      "src": "Huri 2023"
+     },
+     {
+      "t": "Later in pregnancy, low fluid may let the cord be compressed.",
+      "src": "Huri 2023"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Too much fluid: think of diabetes, twins and a baby who cannot swallow.",
+   "Too little fluid: think of the fetal urinary tract, the placenta and ruptured membranes.",
+   "Severe oligohydramnios may cause underdeveloped lungs."
+  ],
+  "gaps": [
+   "Checking the newborn's oesophagus after polyhydramnios",
+   "When to deliver in severe cases",
+   "How often to monitor the baby",
+   "The risk of stillbirth"
+  ],
+  "sources": [
+   "Huri M, Di Tommaso M, Seravalli V et al. Amniotic Fluid Disorders: From Prenatal Management to Neonatal Outcomes. Children. 2023. https://doi.org/10.3390/children10030561. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Whittington JR, Chauhan SP, Wendel MP et al. Historical Assessment, Practical Management, and Future Recommendations for Abnormal Amniotic Fluid Volumes. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13164702. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Polymyalgia rheumatica": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -35047,6 +49165,10 @@ const DRAFTS = {
      {
       "t": "Postpartum psychosis is different: hallucinations, delusions, mania, rapidly changing mood and marked confusion.",
       "src": "NHS"
+     },
+     {
+      "t": "It usually starts suddenly, often soon after birth, but it can start later.",
+      "src": "NHS"
      }
     ]
    },
@@ -35089,6 +49211,14 @@ const DRAFTS = {
      {
       "t": "Some guidelines advise against fluoxetine, because of possible build-up in breast milk.",
       "src": "Durrani 2025"
+     },
+     {
+      "t": "Hospital care may be needed if it is severe or does not respond to antidepressants.",
+      "src": "Dimcea 2024"
+     },
+     {
+      "t": "Possible danger of imminent harm needs an emergency call or A&E.",
+      "src": "NHS"
      }
     ]
    },
@@ -35343,6 +49473,167 @@ const DRAFTS = {
    "Ichim M, Marin A, Bot M et al. Management of obstetric and gynecologic hemorrhage: a narrative review of current guidelines and evidence. Journal of Medicine and Life. 2026. https://doi.org/10.25122/jml-2026-0036. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Postural hypotension": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Postural hypotension is a significant fall in blood pressure on standing; review the medicines first, then use simple measures before drugs.",
+  "steps": [
+   {
+    "h": "Standing up",
+    "bridge": "Postural hypotension is a significant fall in blood pressure on standing.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "On standing, blood pressure falls briefly. Baroreceptors then trigger a faster heart rate and vasoconstriction through noradrenaline from sympathetic nerves.",
+      "src": "Grosu 2025"
+     },
+     {
+      "t": "Neurogenic disease: autonomic failure impairs that vasoconstriction, as in Parkinson's disease, multiple system atrophy, diabetic neuropathy or spinal cord injury.",
+      "src": "Verma 2025"
+     },
+     {
+      "t": "Non-neurogenic disease is often due to dehydration, blood loss, medicines or a weakly pumping heart.",
+      "src": "Verma 2025"
+     }
+    ]
+   },
+   {
+    "h": "Who gets it",
+    "bridge": "Postural hypotension becomes more common with age.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Baroreceptor sensitivity falls with age, and autonomic neurodegenerative disease becomes more common.",
+      "src": "Verma 2025"
+     },
+     {
+      "t": "The cardiovascular medicines most often linked are diuretics, alpha-blockers, beta-blockers, nitrates and calcium channel blockers.",
+      "src": "Grosu 2025"
+     },
+     {
+      "t": "Tricyclic antidepressants, antipsychotics and SGLT2 inhibitors were also associated with increased odds.",
+      "src": "Bhanu 2021"
+     },
+     {
+      "t": "Risk may add up, so people taking many medicines could benefit from postural blood pressure monitoring.",
+      "src": "Bhanu 2021"
+     }
+    ]
+   },
+   {
+    "h": "Dizzy, blurred, falling",
+    "bridge": "Symptoms come from reduced brain perfusion.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The most common symptoms include light-headedness, dizziness and blurred vision.",
+      "src": "Grosu 2025"
+     },
+     {
+      "t": "There may be fatigue, weakness, cognitive decline and a \"coat hanger\" headache that typically eases on lying down.",
+      "src": "Verma 2025"
+     },
+     {
+      "t": "Older people are particularly susceptible to falls and syncope, which can lead to head injury and fractures.",
+      "src": "Verma 2025"
+     },
+     {
+      "t": "Syncope from the neurogenic type is not typically accompanied by sweating, nausea or abdominal discomfort.",
+      "src": "Grosu 2025"
+     },
+     {
+      "t": "Many patients with the neurogenic type have no symptoms, but falls and cognitive decline are still more likely.",
+      "src": "Grosu 2025"
+     }
+    ]
+   },
+   {
+    "h": "Measure it lying and standing",
+    "bridge": "The diagnosis is made by comparing lying and standing blood pressure.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Ideally, measure blood pressure after a period lying down and repeat it more than once after standing.",
+      "src": "Grosu 2025"
+     },
+     {
+      "t": "In delayed postural hypotension the fall comes later, and it can progress to the classic form.",
+      "src": "Grosu 2025"
+     },
+     {
+      "t": "Only a small rise in heart rate on standing is highly suggestive of the neurogenic type.",
+      "src": "Grosu 2025"
+     },
+     {
+      "t": "Look for a cause with tests such as an ECG, full blood count, electrolytes, renal function, glucose, thyroid function and vitamin B12.",
+      "src": "Grosu 2025"
+     },
+     {
+      "t": "A head-up tilt test can also confirm it.",
+      "src": "Grosu 2025"
+     }
+    ]
+   },
+   {
+    "h": "Medicines out, simple measures in",
+    "bridge": "A medication review is essential, because many medicines cause or worsen postural hypotension.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "In the neurogenic type, the aim is fewer symptoms and falls, not a normal standing blood pressure.",
+      "src": "Grosu 2025"
+     },
+     {
+      "t": "Lifestyle changes and physical manoeuvres are important first-line strategies.",
+      "src": "Verma 2025"
+     },
+     {
+      "t": "Teach patients to spot warning symptoms and avoid hot baths, alcohol, large meals and sudden standing.",
+      "src": "Grosu 2025"
+     },
+     {
+      "t": "Raising the head of the bed reduces overnight salt and water loss and lowers high blood pressure when lying down.",
+      "src": "Grosu 2025"
+     },
+     {
+      "t": "Leg crossing, squatting and muscle tensing can prevent symptoms, but leg manoeuvres may be unsafe in Parkinson's disease.",
+      "src": "Grosu 2025"
+     }
+    ]
+   },
+   {
+    "h": "When medicines are needed",
+    "bridge": "Medicines are often needed for severe or resistant postural hypotension.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Midodrine, an alpha agonist, causes vasoconstriction. It should not be taken close to bedtime, because of the risk of high blood pressure when lying down.",
+      "src": "Grosu 2025"
+     },
+     {
+      "t": "Fludrocortisone increases sodium retention and plasma volume. It has been associated with supine hypertension, oedema, heart failure and headache.",
+      "src": "Grosu 2025"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "A medication review is essential in postural hypotension.",
+   "Only a small rise in heart rate on standing is highly suggestive of a neurogenic cause.",
+   "Midodrine should not be taken close to bedtime."
+  ],
+  "gaps": [
+   "Driving with postural hypotension",
+   "Which blood tests to monitor on fludrocortisone",
+   "How to treat high blood pressure when lying down in the same patient",
+   "Doses of midodrine and fludrocortisone"
+  ],
+  "sources": [
+   "Grosu C, Noea O, Maștaleru A et al. Neurogenic Orthostatic Hypotension in Parkinson Disease—A Narrative Review of Diagnosis and Management. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14020630. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Verma A, Saraya E, Haque MS et al. Pharmacological Interventions for Orthostatic Hypotension: A Systematic Review. Cureus. 2025. https://doi.org/10.7759/cureus.89911. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Bhanu C, Nimmons D, Petersen I et al. Drug-induced orthostatic hypotension: A systematic review and meta-analysis of randomised controlled trials. PLoS Medicine. 2021. https://doi.org/10.1371/journal.pmed.1003821. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Pre-eclampsia": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -35545,6 +49836,142 @@ const DRAFTS = {
    "Andronikidi PE, Orovou E, Mavrigiannaki E et al. Placental and Renal Pathways Underlying Pre-Eclampsia. International Journal of Molecular Sciences. 2024. https://doi.org/10.3390/ijms25052741. Licensed under CC BY 4.0. Reworded by Mess.",
    "Chang K, Seow K, Chen K. Preeclampsia: Recent Advances in Predicting, Preventing, and Managing the Maternal and Fetal Life-Threatening Condition. International Journal of Environmental Research and Public Health. 2023. https://doi.org/10.3390/ijerph20042994. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Prediabetes": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "In prediabetes the blood glucose is above normal but not in the diabetes range, and lifestyle change can reduce the risk of type 2 diabetes.",
+  "steps": [
+   {
+    "h": "What prediabetes is",
+    "bridge": "Blood glucose is above the normal range but not high enough to be diagnosed as diabetes.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It is also known as non-diabetic hyperglycaemia.",
+      "src": "NHS"
+     },
+     {
+      "t": "Beta cells can no longer secrete enough insulin to compensate for the high glucose.",
+      "src": "Lu 2024"
+     },
+     {
+      "t": "There is already a loss of beta cells and impairment of the tissues that insulin acts on.",
+      "src": "Lu 2024"
+     },
+     {
+      "t": "Glucocorticoids may also precipitate hyperglycaemia by countering insulin.",
+      "src": "Umpierrez 2024"
+     }
+    ]
+   },
+   {
+    "h": "Who gets it and how it shows",
+    "bridge": "Most people with prediabetes do not have symptoms of type 2 diabetes.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Excess weight is the main modifiable risk factor for type 2 diabetes; age, family history and certain ethnicities cannot be controlled.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Tiredness, passing more urine, constant thirst and weight loss without trying are the most common symptoms of type 2 diabetes itself.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Finding it",
+    "bridge": "It is found on blood tests, often after a check-up.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "The NHS programme defines non-diabetic hyperglycaemia by HbA1c or fasting plasma glucose.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "NHS Health Checks should include a diabetes risk assessment, with blood tests for people found to be at risk.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "It may also be picked up during routine care.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "Lowering the risk",
+    "bridge": "The higher risk of type 2 diabetes can be reduced through lifestyle changes.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "People may be eligible for the NHS Diabetes Prevention Programme, which has been shown to help prevent type 2 diabetes.",
+      "src": "NHS"
+     },
+     {
+      "t": "Its core goals are a healthy weight and meeting dietary and physical activity recommendations.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "People already diagnosed with type 2 diabetes are not eligible.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "People who have, or have had, gestational diabetes can also be supported by the programme.",
+      "src": "NHS"
+     },
+     {
+      "t": "In the Diabetes Prevention Program trial, metformin was proven to delay or prevent the change to diabetes.",
+      "src": "Drzewoski 2021"
+     },
+     {
+      "t": "Metformin lowers glucose without increasing the risk of hypoglycaemia or weight gain.",
+      "src": "Drzewoski 2021"
+     }
+    ]
+   },
+   {
+    "h": "What it can lead to",
+    "bridge": "Prediabetes means a higher risk of getting diabetes in the future.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "The risk of progressing to type 2 diabetes is high, but it can be prevented or delayed.",
+      "src": "Schlesinger 2021"
+     },
+     {
+      "t": "It is also associated with a higher risk of cardiovascular disease, stroke, chronic kidney disease, cancer, dementia and death from any cause.",
+      "src": "Schlesinger 2021"
+     },
+     {
+      "t": "Patients on statins must be monitored for diabetes, especially with prediabetes.",
+      "src": "Jansen-Chaparro 2021"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Thirst, passing more urine or weight loss point to diabetes, not prediabetes.",
+   "The NHS Diabetes Prevention Programme is for prediabetes, not for type 2 diabetes.",
+   "Prediabetes is associated with cardiovascular disease, not just future diabetes."
+  ],
+  "gaps": [
+   "How often to repeat the blood test",
+   "When metformin is offered in the UK",
+   "Conditions that make HbA1c misleading",
+   "The role of weight-loss medicines"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Lu X, Xie Q, Pan X et al. Type 2 diabetes mellitus in adults: pathogenesis, prevention and therapy. Signal Transduction and Targeted Therapy. 2024. https://doi.org/10.1038/s41392-024-01951-9. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Umpierrez GE, Davis GM, ElSayed NA et al. Hyperglycaemic crises in adults with diabetes: a consensus report. Diabetologia. 2024. https://doi.org/10.1007/s00125-024-06183-8. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Drzewoski J, Hanefeld M, Carvalho F. The Current and Potential Therapeutic Use of Metformin—The Good Old Drug. Pharmaceuticals. 2021. https://doi.org/10.3390/ph14020122. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Schlesinger S, Neuenschwander M, Barbaresko J et al. Prediabetes and risk of mortality, diabetes-related complications and comorbidities: umbrella review of meta-analyses of prospective studies. Diabetologia. 2021. https://doi.org/10.1007/s00125-021-05592-3. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Jansen-Chaparro S, López-Carmona MD, Cobos-Palacios L et al. Statins and Peripheral Arterial Disease: A Narrative Review. Frontiers in Cardiovascular Medicine. 2021. https://doi.org/10.3389/fcvm.2021.777016. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Prednisolone": {
@@ -35798,6 +50225,620 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Prematurity": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A premature baby has immature organs, so care aims to prepare the lungs and brain before birth and to support breathing, warmth and feeding after it.",
+  "steps": [
+   {
+    "h": "Born too soon",
+    "bridge": "The earlier a baby is born, the more vulnerable the baby is.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Risks include an earlier preterm birth, a mid-pregnancy miscarriage, waters that broke early before, or injury to the cervix.",
+      "src": "NHS"
+     },
+     {
+      "t": "Twins and triplets are often born prematurely.",
+      "src": "NHS"
+     },
+     {
+      "t": "Some preterm births are planned because early birth is safer, for example in pre-eclampsia.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Before the birth",
+    "bridge": "Treatment for a premature baby starts before birth.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Steroid injections for the mother help the baby's lungs get ready for breathing.",
+      "src": "NHS"
+     },
+     {
+      "t": "Magnesium sulphate can help protect the baby's brain in very premature labour.",
+      "src": "NHS"
+     },
+     {
+      "t": "If early delivery is likely, the mother should be admitted to a hospital with a neonatal unit.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Lungs without surfactant",
+    "bridge": "Respiratory distress syndrome starts soon after a preterm birth.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "The lungs are immature and lack surfactant.",
+      "src": "Sweet 2023"
+     },
+     {
+      "t": "Most preterm infants manage on CPAP. Those with RDS show increased work of breathing, sternal recession and rising oxygen needs.",
+      "src": "Sweet 2023"
+     },
+     {
+      "t": "If surfactant is needed, give it early. A less invasive method is preferred for a baby breathing spontaneously on CPAP.",
+      "src": "Sweet 2023"
+     }
+    ]
+   },
+   {
+    "h": "The first minutes",
+    "bridge": "Early care protects a preterm baby's circulation, breathing and temperature.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Avoid immediate cord clamping: deferring it improves the circulatory transition and reduces deaths.",
+      "src": "Sweet 2023"
+     },
+     {
+      "t": "A preterm infant who is breathing spontaneously should be stabilised with CPAP.",
+      "src": "Sweet 2023"
+     },
+     {
+      "t": "Very preterm babies should be put in a plastic bag or wrap under a radiant warmer, with humidified gas, to prevent hypothermia.",
+      "src": "Sweet 2023"
+     },
+     {
+      "t": "Hypothermia can lead to apnoea, hypoglycaemia and poor weight gain.",
+      "src": "Zivaljevic 2024"
+     },
+     {
+      "t": "Caffeine for apnoea or coming off a ventilator reduces the need for respiratory support.",
+      "src": "Sweet 2023"
+     }
+    ]
+   },
+   {
+    "h": "Gut, brain and heart",
+    "bridge": "Other immature organs also cause early problems in preterm babies.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Patent ductus arteriosus can cause pulmonary oedema and less blood flow to the gut, kidneys and brain.",
+      "src": "Zivaljevic 2024"
+     },
+     {
+      "t": "Necrotising enterocolitis: rapid necrosis of the bowel wall with perforation and peritonitis.",
+      "src": "Zivaljevic 2024"
+     },
+     {
+      "t": "Mother's milk is important for preventing necrotising enterocolitis.",
+      "src": "Zivaljevic 2024"
+     },
+     {
+      "t": "Intraventricular haemorrhage arises in the germinal matrix, where capillaries are immature.",
+      "src": "Zivaljevic 2024"
+     },
+     {
+      "t": "Late sepsis is most often caused by coagulase-negative staphylococci, spread through contact with hospital staff.",
+      "src": "Zivaljevic 2024"
+     }
+    ]
+   },
+   {
+    "h": "Later on",
+    "bridge": "Some complications of prematurity appear or last beyond the first days.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Bronchopulmonary dysplasia is a chronic lung disease, mainly after ventilation or supplemental oxygen.",
+      "src": "Zivaljevic 2024"
+     },
+     {
+      "t": "Retinopathy of prematurity can cause irreversible visual impairment.",
+      "src": "Zivaljevic 2024"
+     },
+     {
+      "t": "Lower oxygen saturation targets reduce severe retinopathy but increase deaths and necrotising enterocolitis.",
+      "src": "Sweet 2023"
+     },
+     {
+      "t": "Periventricular leukomalacia is associated with cerebral palsy and intellectual disability.",
+      "src": "Zivaljevic 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Respiratory distress syndrome is caused by immature lungs and a lack of surfactant.",
+   "Before a very premature birth, steroids help the lungs and magnesium sulphate helps protect the brain.",
+   "Hypothermia in preterm infants can lead to apnoea, hypoglycaemia and poor weight gain."
+  ],
+  "gaps": [
+   "Survival at each week of gestation",
+   "How to correct age for prematurity when checking growth and development",
+   "Which babies are screened for retinopathy of prematurity, and when"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Sweet DG, Carnielli VP, Greisen G et al. European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2022 Update. Neonatology. 2023. https://doi.org/10.1159/000528914. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Zivaljevic J, Jovandaric MZ, Babic S et al. Complications of Preterm Birth—The Importance of Care for the Outcome: A Narrative Review. Medicina. 2024. https://doi.org/10.3390/medicina60061014. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Pressure ulcers": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A pressure ulcer is tissue death from pressure and shear: find it early, take the pressure off first, and look for deep infection.",
+  "steps": [
+   {
+    "h": "Pressure starves the tissue",
+    "bridge": "Skin is trapped between bone and a hard surface.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Capillary flow stops, so the tissue becomes hypoxic, then ischaemic and necrotic.",
+      "src": "Vecin 2022"
+     },
+     {
+      "t": "Shear can tear vessels and injure deep tissue. Reclining and dragging up the bed raise the risk.",
+      "src": "Vecin 2022"
+     },
+     {
+      "t": "Damage is greatest where bone meets muscle, so a surface ulcer is likely to have deep injury already.",
+      "src": "Vecin 2022"
+     }
+    ]
+   },
+   {
+    "h": "Who is at risk?",
+    "bridge": "Think of anyone who cannot move or cannot feel.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Without sensation and mobility, pressure does not trigger a change of position.",
+      "src": "Vecin 2022"
+     },
+     {
+      "t": "Other risks: previous ulcer, intensive care, surgery, low weight, damp or fragile skin and poor circulation.",
+      "src": "NHS"
+     },
+     {
+      "t": "Poor nutrition is a well-established risk that can be modified.",
+      "src": "Veríssimo 2026"
+     },
+     {
+      "t": "The Braden scale scores sensation, moisture, activity, mobility, nutrition, and friction and shear.",
+      "src": "Vecin 2022"
+     }
+    ]
+   },
+   {
+    "h": "Find it early",
+    "bridge": "Look over the heels, elbows, hips and tailbone.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "A discoloured patch that does not change colour when pressed. It may be warm, spongy, hard, painful or itchy.",
+      "src": "NHS"
+     },
+     {
+      "t": "Usually red on white skin, and purple or blue on black or brown skin.",
+      "src": "NHS"
+     },
+     {
+      "t": "Persistent maroon or purple skin that does not blanch may be deep tissue injury, and can evolve rapidly.",
+      "src": "Vecin 2022"
+     }
+    ]
+   },
+   {
+    "h": "How deep is it?",
+    "bridge": "Name the deepest tissue that can be seen.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Intact skin with redness that does not blanch: the earliest stage.",
+      "src": "Vecin 2022"
+     },
+     {
+      "t": "Dermis exposed: partial thickness, like an abrasion, blister or shallow crater.",
+      "src": "Vecin 2022"
+     },
+     {
+      "t": "Fat visible, but not muscle, tendon or bone: full thickness.",
+      "src": "Vecin 2022"
+     },
+     {
+      "t": "Depth hidden by slough or eschar: unstageable.",
+      "src": "Vecin 2022"
+     }
+    ]
+   },
+   {
+    "h": "Take the pressure off",
+    "bridge": "Nothing heals until the pressure is relieved.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Regular changes of position relieve pressure and help to stop new ulcers.",
+      "src": "NHS"
+     },
+     {
+      "t": "In bed: use a tilted side-lying position, avoid shear and keep the head of the bed as flat as possible, if this is not contraindicated.",
+      "src": "Vecin 2022"
+     },
+     {
+      "t": "Raising the head of the bed helps to prevent aspiration, so lying flat does not suit everyone.",
+      "src": "Miron 2024"
+     },
+     {
+      "t": "Alternating pressure air surfaces can reduce ulcers compared with foam, on low-certainty evidence.",
+      "src": "Cortés 2024"
+     },
+     {
+      "t": "Healing needs pressure relief, a good blood supply, nutrition and control of infection.",
+      "src": "Vecin 2022"
+     }
+    ]
+   },
+   {
+    "h": "When it goes wrong",
+    "bridge": "Infection can spread to bone and blood.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Hot, swollen skin, pus, fever or worsening pain needs urgent assessment.",
+      "src": "NHS"
+     },
+     {
+      "t": "Antibiotics are for infected ulcers.",
+      "src": "NHS"
+     },
+     {
+      "t": "Osteomyelitis must be eradicated. The reference test is bone biopsy with microbiology.",
+      "src": "Vecin 2022"
+     },
+     {
+      "t": "Advancing cellulitis, suspected sepsis, tunnelling or extensive necrosis needs a surgical opinion.",
+      "src": "Vecin 2022"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Early damage does not change colour when pressed, and may look purple or blue on darker skin.",
+   "Pressure relief comes before any dressing.",
+   "Advancing cellulitis or suspected sepsis needs a surgical opinion."
+  ],
+  "gaps": [
+   "Which risk tool the local trust uses",
+   "How often to turn each patient",
+   "Which antibiotic to give for an infected ulcer",
+   "How pressure ulcers are reported as a safety incident"
+  ],
+  "sources": [
+   "Vecin NM, Gater DR, Starkweather AR. Pressure Injuries and Management after Spinal Cord Injury. Journal of Personalized Medicine. 2022. https://doi.org/10.3390/jpm12071130. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Veríssimo JJ, Fernandes JB. Rehabilitation Workforce Interventions for Pressure Ulcer Prevention: A Scoping Review. Nursing Reports. 2026. https://doi.org/10.3390/nursrep16090339. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Miron M, Blaj M, Ristescu AI et al. Hospital-Acquired Pneumonia and Ventilator-Associated Pneumonia: A Literature Review. Microorganisms. 2024. https://doi.org/10.3390/microorganisms12010213. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Cortés OL, Vásquez SM. Patient Repositioning during Hospitalization and Prevention of Pressure Ulcers: a Narrative Review. Investigacion y Educacion en Enfermeria. 2024. https://doi.org/10.17533/udea.iee.v42n1e07. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Primary aldosteronism": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Primary aldosteronism is autonomous aldosterone production: aldosterone is high, renin is suppressed and blood pressure rises; one-sided disease is treated by surgery and two-sided disease with a mineralocorticoid antagonist.",
+  "steps": [
+   {
+    "h": "Aldosterone without a signal",
+    "bridge": "Primary aldosteronism is excessive, autonomous production of aldosterone.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It is mainly caused by adrenal adenomas or bilateral idiopathic hypertrophy.",
+      "src": "Ekman 2024"
+     },
+     {
+      "t": "Aldosterone increases sodium channels in the distal tubule or collecting duct, so sodium and water are reabsorbed.",
+      "src": "Ekman 2024"
+     },
+     {
+      "t": "It also increases loss of potassium and hydrogen ions, causing metabolic alkalosis.",
+      "src": "Ekman 2024"
+     },
+     {
+      "t": "The result is high aldosterone, suppressed renin and hypertension.",
+      "src": "Ekman 2024"
+     }
+    ]
+   },
+   {
+    "h": "Resistant blood pressure, often with normal potassium",
+    "bridge": "Hypertension with a normal potassium is now the most common presentation of primary aldosteronism.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "There are no pathognomonic symptoms; hypertension is usually moderate to severe.",
+      "src": "Ekman 2024"
+     },
+     {
+      "t": "Some have headache, muscle cramps, weakness, or thirst with polyuria.",
+      "src": "Ekman 2024"
+     },
+     {
+      "t": "Consider it in resistant hypertension, or hypertension with hypokalaemia, an adrenal mass or sleep apnoea.",
+      "src": "Ekman 2024"
+     },
+     {
+      "t": "Consider it too when a first-degree relative is affected, or with a family history of early hypertension or young stroke.",
+      "src": "Ekman 2024"
+     },
+     {
+      "t": "A normal potassium should not exclude a patient from screening.",
+      "src": "Ekman 2024"
+     }
+    ]
+   },
+   {
+    "h": "Test the ratio, then confirm",
+    "bridge": "The aldosterone-to-renin ratio detects possible primary aldosteronism.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "First correct hypokalaemia, and stop any low-sodium diet, mineralocorticoid antagonists and other diuretics ahead of the test.",
+      "src": "Ekman 2024"
+     },
+     {
+      "t": "But in severe hypertension some medicines cannot be stopped safely; the ratio is then interpreted with them in mind.",
+      "src": "Ekman 2024"
+     },
+     {
+      "t": "Diuretics, ACE inhibitors, angiotensin receptor blockers and dihydropyridines may cause a false negative ratio.",
+      "src": "Ekman 2024"
+     },
+     {
+      "t": "Doxazosin and verapamil are among the medicines that do not interfere.",
+      "src": "Ekman 2024"
+     },
+     {
+      "t": "After a positive ratio, a confirmatory test is generally used to exclude a false positive result.",
+      "src": "Ekman 2024"
+     }
+    ]
+   },
+   {
+    "h": "One side or both?",
+    "bridge": "CT and adrenal vein sampling separate one-sided from two-sided primary aldosteronism.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "All patients should have adrenal CT; surgical candidates then have adrenal vein sampling, because CT accuracy is limited.",
+      "src": "Ekman 2024"
+     },
+     {
+      "t": "CT cannot reliably tell a small adenoma from a non-secreting incidentaloma.",
+      "src": "Ekman 2024"
+     }
+    ]
+   },
+   {
+    "h": "Operate or block",
+    "bridge": "The side of the disease decides the treatment of primary aldosteronism.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Adenoma or one-sided hyperplasia: surgery, ideally laparoscopic adrenalectomy.",
+      "src": "Ekman 2024"
+     },
+     {
+      "t": "Before surgery, control blood pressure with a mineralocorticoid antagonist and correct hypokalaemia.",
+      "src": "Ekman 2024"
+     },
+     {
+      "t": "Two-sided disease, or one-sided when surgery is not possible: spironolactone or eplerenone.",
+      "src": "Ekman 2024"
+     }
+    ]
+   },
+   {
+    "h": "Why it is worth finding",
+    "bridge": "Primary aldosteronism harms the heart and vessels beyond the effect of blood pressure.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Myocardial infarction, heart failure, stroke and atrial fibrillation are more frequent, independent of blood pressure.",
+      "src": "Ekman 2024"
+     },
+     {
+      "t": "After adrenalectomy, hyperkalaemia may occur: stop mineralocorticoid antagonists and potassium supplements, and monitor potassium.",
+      "src": "Ekman 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Primary aldosteronism: high aldosterone, suppressed renin and hypertension.",
+   "A normal potassium does not exclude primary aldosteronism.",
+   "CT alone is not enough to choose surgery: vein sampling is the accepted next step for surgical candidates."
+  ],
+  "gaps": [
+   "Ratio cut-offs",
+   "The blood pressure level that should prompt testing",
+   "Doses of spironolactone and eplerenone",
+   "When adrenal vein sampling can be skipped"
+  ],
+  "sources": [
+   "Ekman N, Grossman AB, Dworakowska D. What We Know about and What Is New in Primary Aldosteronism. International Journal of Molecular Sciences. 2024. https://doi.org/10.3390/ijms25020900. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Prolactinoma": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "A prolactinoma is the commonest pituitary neuroendocrine tumour; high prolactin suppresses gonadotrophins, and dopamine agonists are the primary treatment for most.",
+  "steps": [
+   {
+    "h": "Dopamine normally holds prolactin down",
+    "bridge": "Prolactinomas are the commonest pituitary neuroendocrine tumours.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Hypothalamic dopamine is the main regulator of prolactin secretion, and it is inhibitory.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "Elevated prolactin suppresses gonadotrophin secretion, leading to cycles without ovulation.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "Microprolactinomas rarely increase in size, even if left untreated.",
+      "src": "Inder 2022"
+     }
+    ]
+   },
+   {
+    "h": "What high prolactin and the tumour do",
+    "bridge": "Prolactinoma shows itself through reproductive symptoms or pressure from the tumour.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Women: menstrual disturbance and galactorrhoea.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "Women with hyperprolactinaemia present with infrequent or absent periods and subfertility.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "Men: erectile dysfunction, loss of libido and, rarely, galactorrhoea.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "It is less common in men, but a higher proportion have macroadenomas, particularly large, invasive ones.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "Pressure effects include a bitemporal visual field defect; some tumours are found by chance on a scan.",
+      "src": "Inder 2022"
+     }
+    ]
+   },
+   {
+    "h": "Prove the prolactin is real",
+    "bridge": "A high prolactin has other explanations besides a prolactinoma.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "A macroprolactinoma usually has a prolactin many times the upper limit of the reference range.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "Pregnancy and breastfeeding are the commonest physiological causes of a high prolactin.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "Consider medicines, particularly antipsychotics and antiemetics, and macroprolactin, an inactive complex.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "The stress of venepuncture may raise prolactin; sampling through a cannula avoids this.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "A non-functioning mass may raise prolactin by interrupting dopamine transport: the stalk effect.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "An extremely high prolactin may read falsely low (the hook effect); if in doubt, the sample should be serially diluted.",
+      "src": "Inder 2022"
+     }
+    ]
+   },
+   {
+    "h": "Shrink it with a dopamine agonist",
+    "bridge": "Dopamine agonists have been the primary treatment for most prolactinomas, with surgery second line.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Cabergoline remains an appropriate and reliable choice for most patients.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "Compared with bromocriptine, cabergoline was better at restoring normal prolactin and ovulation, with fewer gut effects.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "One position statement suggests surgery if visual impairment is not reversed by a dopamine agonist.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "With an expert, high-volume surgeon, first-line surgery should be offered as an option for a newly diagnosed, well-circumscribed microprolactinoma.",
+      "src": "Inder 2022"
+     }
+    ]
+   },
+   {
+    "h": "What to watch for on treatment",
+    "bridge": "Dopamine agonists have side effects that can limit treatment.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "These include nausea, vomiting, fatigue, headache and dizziness.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "Impulse control disorders may occur, including gambling, compulsive buying and hypersexuality.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "Shrinking a large, invasive tumour may let cerebrospinal fluid leak from the nose, with a major risk of meningitis.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "For microprolactinomas and tumours within the sella, treatment is withdrawn once pregnancy is confirmed.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "In pregnancy, new or worsening headaches should lead to a visual field examination and MRI without gadolinium.",
+      "src": "Inder 2022"
+     },
+     {
+      "t": "Some patients stay in remission after cabergoline is stopped; a visible remnant makes recurrence more likely.",
+      "src": "Inder 2022"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Hypothalamic dopamine inhibits prolactin, so interrupting its transport may raise prolactin.",
+   "Consider pregnancy, antipsychotics and antiemetics when prolactin is high.",
+   "Dopamine agonists are the primary treatment for most prolactinomas, even though the tumour is in the pituitary."
+  ],
+  "gaps": [
+   "Prolactin cut-offs and what each level means",
+   "Heart valve checks during cabergoline treatment",
+   "Cabergoline doses",
+   "Planning a pregnancy while on treatment"
+  ],
+  "sources": [
+   "Inder WJ, Jang C, Ntali G et al. Treatment of Prolactinoma. Medicina. 2022. https://doi.org/10.3390/medicina58081095. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Propranolol": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -35807,6 +50848,14 @@ const DRAFTS = {
     "h": "How it works",
     "bridge": "Propranolol is a non-selective beta blocker.",
     "pts": [
+     {
+      "t": "It binds to both main types of beta receptor.",
+      "src": "Altoum 2023"
+     },
+     {
+      "t": "Cardioselective beta blockers favour one type, but this depends on the dose.",
+      "src": "Martinez 2023"
+     },
      {
       "t": "It slows the heart rate and makes it easier for the heart to pump blood.",
       "src": "NHS"
@@ -35923,11 +50972,12 @@ const DRAFTS = {
    "Which medicine comes first for migraine"
   ],
   "sources": [
+   "Altoum SM, Al-Mahayri ZN, Ali BR. Antihypertensives associated adverse events: a review of mechanisms and pharmacogenomic biomarkers available evidence in multi-ethnic populations. Frontiers in Pharmacology. 2023. https://doi.org/10.3389/fphar.2023.1286494. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Martinez A, Lakkimsetti M, Maharjan S et al. Beta-Blockers and Their Current Role in Maternal and Neonatal Health: A Narrative Review of the Literature. Cureus. 2023. https://doi.org/10.7759/cureus.44043. Licensed under CC BY 3.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Fadlallah H, El Masri D, Bahmad HF et al. Update on the Complications and Management of Liver Cirrhosis. Medical Sciences. 2025. https://doi.org/10.3390/medsci13010013. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
-   "Martinez A, Lakkimsetti M, Maharjan S et al. Beta-Blockers and Their Current Role in Maternal and Neonatal Health: A Narrative Review of the Literature. Cureus. 2023. https://doi.org/10.7759/cureus.44043. Licensed under CC BY 3.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
@@ -36548,6 +51598,158 @@ const DRAFTS = {
    "Senhaji L, Senhaji N, Abbassi M et al. Idiopathic Pulmonary Fibrosis: A Comprehensive Review of Risk Factors, Genetics, Diagnosis, and Therapeutic Approaches. Biomedicines. 2026. https://doi.org/10.3390/biomedicines14010090. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Pulmonary hypertension": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Pulmonary hypertension is high pressure in the pulmonary arteries that strains the right side of the heart; the cause decides the treatment.",
+  "steps": [
+   {
+    "h": "Pressure on the right heart",
+    "bridge": "Pulmonary hypertension is high blood pressure in the blood vessels that supply the lungs.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Thick, stiff pulmonary artery walls reduce blood flow, so the right side of the heart works harder and can gradually weaken, which can lead to heart failure.",
+      "src": "NHS"
+     },
+     {
+      "t": "Pulmonary hypertension usually gets worse over time. Left untreated, it may cause heart failure, which can be fatal.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Four routes to it",
+    "bridge": "Pulmonary hypertension can come from the arteries, the left heart, the lungs or clots.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Causes include disease of the smaller pulmonary artery branches, left heart conditions, lung disease or hypoxia, and clots that narrow or block the pulmonary arteries.",
+      "src": "NHS"
+     },
+     {
+      "t": "Pulmonary hypertension associated with left heart disease is the most common type.",
+      "src": "Ntiloudi 2024"
+     },
+     {
+      "t": "Most people with chronic thromboembolic pulmonary hypertension have had an acute pulmonary embolism.",
+      "src": "Ntiloudi 2024"
+     }
+    ]
+   },
+   {
+    "h": "Symptoms and signs",
+    "bridge": "The symptoms of pulmonary hypertension are similar to those of many other heart and lung conditions.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The first symptoms include breathlessness on exertion, fatigue and rapid exhaustion.",
+      "src": "Ntiloudi 2024"
+     },
+     {
+      "t": "Others include feeling faint or dizzy, chest pain, palpitations and swelling of the legs, ankles, feet or abdomen. Symptoms often get worse during exercise.",
+      "src": "NHS"
+     },
+     {
+      "t": "Signs include cyanosis, a loud second heart sound and murmurs of tricuspid and pulmonary regurgitation.",
+      "src": "Ntiloudi 2024"
+     },
+     {
+      "t": "Backward failure of the right ventricle can cause peripheral oedema, distended jugular veins, ascites, hepatomegaly and abdominal distension.",
+      "src": "Ntiloudi 2024"
+     }
+    ]
+   },
+   {
+    "h": "From suspicion to proof",
+    "bridge": "Echocardiography is a valuable non-invasive screening tool for pulmonary hypertension.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "An ECG may raise suspicion of pulmonary arterial hypertension when it shows right ventricular strain and right axis deviation.",
+      "src": "Ntiloudi 2024"
+     },
+     {
+      "t": "Echocardiography can also help distinguish patients whose pulmonary hypertension is associated with left heart disease.",
+      "src": "Ntiloudi 2024"
+     },
+     {
+      "t": "A ventilation/perfusion lung scan is required in the work-up to rule out chronic thromboembolic pulmonary hypertension.",
+      "src": "Ntiloudi 2024"
+     },
+     {
+      "t": "Right heart catheterisation is the gold standard for diagnosing and classifying pulmonary hypertension.",
+      "src": "Ntiloudi 2024"
+     },
+     {
+      "t": "In idiopathic, heritable or drug-induced disease, vasoreactivity testing finds responders, who can have high-dose calcium channel blockers.",
+      "src": "Ntiloudi 2024"
+     }
+    ]
+   },
+   {
+    "h": "Treat the cause",
+    "bridge": "If another condition is causing pulmonary hypertension, it should be treated first.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "With left heart disease, optimise treatment of that condition; routine use of pulmonary arterial hypertension medicines is not generally recommended.",
+      "src": "Ntiloudi 2024"
+     },
+     {
+      "t": "All patients with chronic thromboembolic pulmonary hypertension are recommended lifelong therapeutic anticoagulation.",
+      "src": "Ntiloudi 2024"
+     },
+     {
+      "t": "Pulmonary endarterectomy is the treatment of choice in operable chronic thromboembolic pulmonary hypertension.",
+      "src": "Ntiloudi 2024"
+     },
+     {
+      "t": "Home oxygen therapy may be prescribed if the blood oxygen level is low.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Treat arterial disease",
+    "bridge": "Pulmonary arterial hypertension has its own medicines.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "With positive acute vasoreactivity testing, high doses of calcium channel blockers are recommended.",
+      "src": "Ntiloudi 2024"
+     },
+     {
+      "t": "At low or intermediate risk without cardiopulmonary comorbidities, initial combination therapy is recommended, as in a trial of tadalafil with ambrisentan.",
+      "src": "Ntiloudi 2024"
+     },
+     {
+      "t": "Diuretics are recommended for patients with right heart failure and fluid retention.",
+      "src": "Ntiloudi 2024"
+     },
+     {
+      "t": "Medicines effective in left heart failure, such as ACE inhibitors and beta-blockers, are not recommended in pulmonary arterial hypertension.",
+      "src": "Ntiloudi 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Pulmonary hypertension associated with left heart disease is the most common type.",
+   "A ventilation/perfusion lung scan is required to rule out chronic thromboembolic pulmonary hypertension.",
+   "Right heart catheterisation is the gold standard for diagnosing pulmonary hypertension."
+  ],
+  "gaps": [
+   "When to refer to a specialist centre",
+   "Pregnancy with pulmonary hypertension",
+   "When lung transplant is considered",
+   "Palliative and end-of-life care"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Ntiloudi D, Kasinos N, Kalesi A et al. Diagnosis and Management of Pulmonary Hypertension: New Insights. Diagnostics. 2024. https://doi.org/10.3390/diagnostics14182052. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Pyloric stenosis": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -36736,6 +51938,161 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Pyrexia of unknown origin": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Pyrexia of unknown origin is a prolonged fever without a diagnosis, and it is solved by following clues, not by treating blindly.",
+  "steps": [
+   {
+    "h": "What the name means",
+    "bridge": "The label is for a fever that lasts and has no cause after proper tests.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "The updated definition asks for an appropriate, intelligent standard set of tests, not a fixed number of days.",
+      "src": "Unger 2016"
+     },
+     {
+      "t": "It is divided into classical, nosocomial, neutropenic and HIV-associated types.",
+      "src": "Unger 2016"
+     },
+     {
+      "t": "The main groups of cause are infections, cancers and non-infectious inflammatory diseases.",
+      "src": "Fusco 2019"
+     },
+     {
+      "t": "Many cases remain undiagnosed.",
+      "src": "Fusco 2019"
+     }
+    ]
+   },
+   {
+    "h": "The usual suspects",
+    "bridge": "The likely cause changes with age and background.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Infections, mainly abscesses, endocarditis, tuberculosis and complicated urinary infections, were the leading cause in most studies.",
+      "src": "Unger 2016"
+     },
+     {
+      "t": "In older people, non-infectious inflammatory diseases are more frequent causes than infections.",
+      "src": "Unger 2016"
+     },
+     {
+      "t": "Still's disease and lupus are the most frequent of these in younger patients, and temporal arteritis in older ones.",
+      "src": "Unger 2016"
+     },
+     {
+      "t": "In people with cancer, it can be due to the tumour or, more often, to a complicating infection.",
+      "src": "Unger 2016"
+     }
+    ]
+   },
+   {
+    "h": "Emergencies first",
+    "bridge": "Some fevers cannot wait for a slow search.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "In someone back from the tropics, fever should be treated as malaria until proven to be something else.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "In neutropenia during chemotherapy, fever may be the only symptom of a bloodstream infection that can be fatal.",
+      "src": "Alves 2023"
+     },
+     {
+      "t": "In neutropenia, antibiotics are started promptly, as soon as fever occurs, to reduce the risk of sepsis and death.",
+      "src": "Blijlevens 2023"
+     },
+     {
+      "t": "Temporal arteritis is treated with steroids before the diagnosis is confirmed, because of the risk of vision loss.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Following clues",
+    "bridge": "Each clue decides the next test.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "A detailed history and physical examination are crucial.",
+      "src": "Unger 2016"
+     },
+     {
+      "t": "Most authors support a broad panel of blood tests, urinalysis, cultures, a chest X-ray and abdominal ultrasound.",
+      "src": "Unger 2016"
+     },
+     {
+      "t": "A potentially diagnostic clue requires a directed choice of further tests.",
+      "src": "Unger 2016"
+     },
+     {
+      "t": "High temperature, night sweats, itchy skin and sudden weight loss can be symptoms of Hodgkin lymphoma.",
+      "src": "NHS"
+     },
+     {
+      "t": "PET-CT may contribute substantially, although its place in the order of tests is not settled.",
+      "src": "Unger 2016"
+     }
+    ]
+   },
+   {
+    "h": "When to hold back",
+    "bridge": "Treating without a diagnosis can hide it.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "In a stable person with prolonged fever, empirical treatment is not recommended: it may hide the diagnosis and delay it.",
+      "src": "Unger 2016"
+     },
+     {
+      "t": "Suspected sepsis is different: if it is highly suspected, antibiotics should be given immediately.",
+      "src": "Guarino 2023"
+     },
+     {
+      "t": "Treatment on suspicion is also needed for culture-negative endocarditis, active tuberculosis, and temporal arteritis threatening vision.",
+      "src": "Unger 2016"
+     },
+     {
+      "t": "Empirical steroids are needed only in highly exceptional cases.",
+      "src": "Unger 2016"
+     },
+     {
+      "t": "Medicines that lower the temperature may be necessary for people who cannot tolerate the fever.",
+      "src": "Unger 2016"
+     },
+     {
+      "t": "People whose fever stays undiagnosed usually have a good prognosis.",
+      "src": "Unger 2016"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Start with the history and examination, and repeat them.",
+   "Think of infection, inflammation and cancer.",
+   "Do not give antibiotics or steroids blindly to a stable person."
+  ],
+  "gaps": [
+   "When a medicine is the cause of a fever",
+   "Inherited fever syndromes",
+   "Which UK clinic to refer to",
+   "How often to repeat tests that were normal"
+  ],
+  "sources": [
+   "Unger M, Karanikas G, Kerschbaumer A et al. Fever of unknown origin (FUO) revised. Wiener Klinische Wochenschrift. 2016. https://doi.org/10.1007/s00508-016-1083-9. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Fusco FM, Pisapia R, Nardiello S et al. Fever of unknown origin (FUO): which are the factors influencing the final diagnosis? A 2005–2015 systematic review. BMC Infectious Diseases. 2019. https://doi.org/10.1186/s12879-019-4285-8. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Alves J, Abreu B, Palma P et al. Antimicrobial Stewardship on Patients with Neutropenia: A Narrative Review Commissioned by Microorganisms. Microorganisms. 2023. https://doi.org/10.3390/microorganisms11051127. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Blijlevens NMA, de Mooij CEM. Mucositis and Infection in Hematology Patients. International Journal of Molecular Sciences. 2023. https://doi.org/10.3390/ijms24119592. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Guarino M, Perna B, Cesaro AE et al. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12093188. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Ramipril": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -36866,6 +52223,756 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Raynaud's phenomenon": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "In Raynaud's phenomenon, cold or stress makes small vessels constrict too much; look for a connective tissue disease, treat with warmth first, then a calcium channel blocker.",
+  "steps": [
+   {
+    "h": "Vessels that clamp down",
+    "bridge": "Raynaud's phenomenon is intermittent, excessive constriction of small vessels, set off by cold or emotional stress.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "The normal reflex that cuts skin blood flow in the cold is exaggerated.",
+      "src": "Nawaz 2022"
+     },
+     {
+      "t": "White is loss of blood supply, blue is loss of oxygen, and red is the return of flow.",
+      "src": "Nawaz 2022"
+     }
+    ]
+   },
+   {
+    "h": "Primary or secondary",
+    "bridge": "Raynaud's phenomenon is primary when no underlying disease is found, and secondary when a disease causes it.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Primary disease is an isolated problem of vessel function.",
+      "src": "Nawaz 2022"
+     },
+     {
+      "t": "Primary disease most often occurs in young women.",
+      "src": "Maciejewska 2022"
+     },
+     {
+      "t": "Secondary causes include systemic sclerosis, lupus, Sjögren's syndrome and inflammatory myopathies.",
+      "src": "Maciejewska 2022"
+     },
+     {
+      "t": "Almost all patients with systemic sclerosis have it, and it may come years before other signs.",
+      "src": "Maciejewska 2022"
+     },
+     {
+      "t": "Non-selective beta-blockers, migraine drugs and ciclosporin can cause it.",
+      "src": "Nawaz 2022"
+     },
+     {
+      "t": "Long-term work with vibrating tools is sometimes the cause.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "White, blue, red",
+    "bridge": "Classically, Raynaud's phenomenon turns the skin white, then blue, then red.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The colour changes may not all be present.",
+      "src": "Nawaz 2022"
+     },
+     {
+      "t": "There can be pain, numbness, and pins and needles.",
+      "src": "NHS"
+     },
+     {
+      "t": "Some people have it in the ears, nose, lips or nipples.",
+      "src": "NHS"
+     },
+     {
+      "t": "Chilblains are burning or itchy swellings that worsen on warming.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Look for a cause",
+    "bridge": "Raynaud's phenomenon can be the first sign of a connective tissue disease.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "One-sided symptoms, later onset, joint pain, rash or muscle weakness need assessment.",
+      "src": "NHS"
+     },
+     {
+      "t": "Tests should include full blood count, inflammatory markers, thyroid function and antinuclear antibodies.",
+      "src": "Maciejewska 2022"
+     },
+     {
+      "t": "Obstructive arterial disease can also cause it.",
+      "src": "Nawaz 2022"
+     }
+    ]
+   },
+   {
+    "h": "Keep warm, then a calcium channel blocker",
+    "bridge": "First-line treatment of Raynaud's phenomenon is to avoid triggers such as cold, stress and cigarette smoke.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Calcium channel blockers are generally the first-line drug treatment for primary disease.",
+      "src": "Maciejewska 2022"
+     },
+     {
+      "t": "Nifedipine may be offered when symptoms are severe or worsening.",
+      "src": "NHS"
+     },
+     {
+      "t": "Doses should be adjusted to tolerance, with particular caution when blood pressure is low.",
+      "src": "Maciejewska 2022"
+     },
+     {
+      "t": "Iloprost infusions are the first choice for digital ulcers and critical ischaemia.",
+      "src": "Maciejewska 2022"
+     }
+    ]
+   },
+   {
+    "h": "When fingers are at risk",
+    "bridge": "Secondary Raynaud's phenomenon may damage tissue.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Long episodes may cause digital ulcers, tissue death and infection.",
+      "src": "Maciejewska 2022"
+     },
+     {
+      "t": "Primary disease does not usually lead to ulcers or gangrene.",
+      "src": "Nawaz 2022"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Raynaud's phenomenon can be the first sign of systemic sclerosis.",
+   "In Raynaud's phenomenon, warmth comes first, then a calcium channel blocker such as nifedipine."
+  ],
+  "gaps": [
+   "How often it occurs",
+   "Other drugs after calcium channel blockers",
+   "Capillaroscopy patterns"
+  ],
+  "sources": [
+   "Nawaz I, Nawaz Y, Nawaz E et al. Raynaud’s Phenomenon: Reviewing the Pathophysiology and Management Strategies. Cureus. 2022. https://doi.org/10.7759/cureus.21681. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Maciejewska M, Sikora M, Maciejewski C et al. Raynaud’s Phenomenon with Focus on Systemic Sclerosis. Journal of Clinical Medicine. 2022. https://doi.org/10.3390/jcm11092490. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Rectal prolapse": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "In rectal prolapse the full thickness of the rectum comes out in concentric folds; adults need surgery for a cure, while children mostly need treatment of the bowel habit.",
+  "steps": [
+   {
+    "h": "What comes out",
+    "bridge": "In external prolapse, the full thickness of the rectal wall comes out through the anus.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "The rectum is poorly fixed to the sacrum, the levator ani is separated and the sphincters are weak.",
+      "src": "Vergara Torrente 2026"
+     },
+     {
+      "t": "In mucosal prolapse only part of the wall comes out, often with haemorrhoids.",
+      "src": "Vergara Torrente 2026"
+     },
+     {
+      "t": "In internal prolapse the rectum folds into itself above the sphincters, usually with constipation or obstructed defecation.",
+      "src": "Kumar 2020"
+     },
+     {
+      "t": "It is more common in women; risk factors include traumatic or repeated vaginal delivery, straining and old age.",
+      "src": "Kumar 2020"
+     }
+    ]
+   },
+   {
+    "h": "What patients notice",
+    "bridge": "A circular lump appears during or after defecation.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Mucous discharge that irritates the skin, and mild to moderate bleeding, complete the classic picture.",
+      "src": "Vergara Torrente 2026"
+     },
+     {
+      "t": "It is often associated with incontinence or difficulty with defecation, and harms quality of life.",
+      "src": "Pellino 2022"
+     },
+     {
+      "t": "In children it is usually first seen while straining; it is painless but may cause discomfort and tenesmus.",
+      "src": "Moon 2024"
+     }
+    ]
+   },
+   {
+    "h": "Look while they strain",
+    "bridge": "The diagnosis is made by looking.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "The patient strains or squats while the clinician looks.",
+      "src": "Vergara Torrente 2026"
+     },
+     {
+      "t": "Concentric folds, with no groove between bowel and anal skin, mean a complete prolapse.",
+      "src": "Vergara Torrente 2026"
+     },
+     {
+      "t": "Haemorrhoids have radial folds.",
+      "src": "Vergara Torrente 2026"
+     },
+     {
+      "t": "External prolapse needs no specific test unless there is incontinence; defecography may help for internal prolapse.",
+      "src": "Kumar 2020"
+     },
+     {
+      "t": "When a lump is in doubt, endoscopy with biopsy is needed to rule out cancer.",
+      "src": "Vergara Torrente 2026"
+     }
+    ]
+   },
+   {
+    "h": "Repair in adults",
+    "bridge": "Surgery is the only definitive treatment of a full-thickness prolapse.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Conservative treatment may ease symptoms but does not correct the defect.",
+      "src": "Vergara Torrente 2026"
+     },
+     {
+      "t": "Laparoscopic ventral rectopexy is now the operation of choice.",
+      "src": "Formisano 2021"
+     },
+     {
+      "t": "Perineal surgery is traditionally reserved for frail, older or unfit patients.",
+      "src": "Kumar 2020"
+     },
+     {
+      "t": "Constipation and incontinence can follow surgery.",
+      "src": "Kumar 2020"
+     }
+    ]
+   },
+   {
+    "h": "The child is different",
+    "bridge": "There is usually another condition behind it.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "The most common is chronic constipation with stool withholding.",
+      "src": "Moon 2024"
+     },
+     {
+      "t": "Spina bifida, Hirschsprung's disease, Ehlers-Danlos syndrome and cystic fibrosis also make children prone to it.",
+      "src": "Moon 2024"
+     },
+     {
+      "t": "It often goes back by itself, but may need gentle, steady pressure with a lubricated glove.",
+      "src": "Moon 2024"
+     },
+     {
+      "t": "The preferred treatment is a bowel programme: fluid, fibre, toilet habits and stool softeners or laxatives.",
+      "src": "Moon 2024"
+     }
+    ]
+   },
+   {
+    "h": "When it will not go back",
+    "bridge": "A complete prolapse that stays out is an emergency.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "It needs urgent reduction, with a check that the bowel is viable; sugar can reduce the swelling before gentle, sustained pressure.",
+      "src": "Vergara Torrente 2026"
+     },
+     {
+      "t": "If reduction fails, or there are signs of ischaemia or necrosis, the patient needs urgent surgery.",
+      "src": "Vergara Torrente 2026"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Complete rectal prolapse has concentric folds; haemorrhoids have radial folds.",
+   "Surgery is the only definitive treatment of a full-thickness rectal prolapse.",
+   "In children, the usual condition behind it is chronic constipation."
+  ],
+  "gaps": [
+   "Whether abdominal or perineal repair has less recurrence",
+   "Problems caused by mesh",
+   "When a child with prolapse should be tested for cystic fibrosis"
+  ],
+  "sources": [
+   "Vergara Torrente JA, Huerta LA, Sanchez CF et al. Benign lesions prolapsing through the anus: a differential diagnostic algorithm and evidence-based surgical management—a narrative review. Frontiers in Surgery. 2026. https://doi.org/10.3389/fsurg.2026.1825956. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Kumar N, Kumar D. Fecal incontinence and rectal prolapse. Indian Journal of Gastroenterology. 2020. https://doi.org/10.1007/s12664-020-01014-1. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Pellino G, Fuschillo G, Simillis C et al. Abdominal versus perineal approach for external rectal prolapse: systematic review with meta-analysis. BJS Open. 2022. https://doi.org/10.1093/bjsopen/zrac018. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Moon JK, Stratigis JD, Lipskar AM. Rectal Prolapse in the Pediatric Population. Current Gastroenterology Reports. 2024. https://doi.org/10.1007/s11894-024-00953-5. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Formisano G, Ferraro L, Salaj A et al. Update on Robotic Rectal Prolapse Treatment. Journal of Personalized Medicine. 2021. https://doi.org/10.3390/jpm11080706. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Refeeding syndrome": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "In refeeding syndrome, food after starvation brings an insulin surge that drives phosphate, potassium and magnesium into cells; start energy low and give thiamine before feeding.",
+  "steps": [
+   {
+    "h": "Starved cells, empty stores",
+    "bridge": "Refeeding syndrome is the metabolic response to the switch from starvation to a fed state.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "In starvation insulin falls, and vitamin and electrolyte stores are depleted.",
+      "src": "Reber 2019"
+     },
+     {
+      "t": "Phosphate stores shrink; glucose metabolism then uses large amounts of phosphate once carbohydrate is eaten.",
+      "src": "Reber 2019"
+     }
+    ]
+   },
+   {
+    "h": "Carbohydrate brings an insulin surge",
+    "bridge": "Rapid refeeding, above all with carbohydrate, increases insulin secretion.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Insulin drives phosphate, potassium and magnesium into cells and uses up thiamine.",
+      "src": "Ponzo 2020"
+     },
+     {
+      "t": "Without enough thiamine there may be lactate build-up, Wernicke's encephalopathy or wet beriberi.",
+      "src": "Reber 2019"
+     },
+     {
+      "t": "Insulin also makes the kidneys retain sodium, then water, which may cause oedema and heart failure.",
+      "src": "Reber 2019"
+     }
+    ]
+   },
+   {
+    "h": "Who gets it, and how it looks",
+    "bridge": "Refeeding syndrome generally occurs within the first few days of feeding and may progress very rapidly.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Risk is particularly high with severe underweight or weight loss, prolonged fasting or low electrolytes.",
+      "src": "Ponzo 2020"
+     },
+     {
+      "t": "Cancer, older age, bariatric surgery, eating disorders and chronic vomiting or diarrhoea raise the risk.",
+      "src": "Reber 2019"
+     },
+     {
+      "t": "It can occur with oral, enteral or parenteral feeding.",
+      "src": "Reber 2019"
+     },
+     {
+      "t": "The most common features are peripheral oedema, tachypnoea and tachycardia.",
+      "src": "Reber 2019"
+     },
+     {
+      "t": "Mild imbalances are often without symptoms.",
+      "src": "Reber 2019"
+     }
+    ]
+   },
+   {
+    "h": "Watch the blood and the heart",
+    "bridge": "Severe hypophosphataemia is a typical hallmark of refeeding syndrome.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Phosphate, potassium and magnesium must be closely monitored and supplemented throughout refeeding.",
+      "src": "Reber 2019"
+     },
+     {
+      "t": "ECG monitoring is recommended at the start for patients at very high risk or with severe imbalance beforehand.",
+      "src": "Reber 2019"
+     },
+     {
+      "t": "Acute respiratory alkalosis is another common cause of a low phosphate in hospital.",
+      "src": "Reber 2019"
+     }
+    ]
+   },
+   {
+    "h": "Start low, thiamine first",
+    "bridge": "In patients at risk of refeeding syndrome, energy should be started low and increased stepwise.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Thiamine should be given before feeding restarts, even when blood levels are normal.",
+      "src": "Ponzo 2020"
+     },
+     {
+      "t": "At very high risk, phosphate should be supplemented even when the serum level is normal.",
+      "src": "Reber 2019"
+     },
+     {
+      "t": "If potassium stays low despite supplements, it can be corrected only with magnesium replacement as well.",
+      "src": "Reber 2019"
+     },
+     {
+      "t": "Fluid balance should be corrected cautiously and checked daily.",
+      "src": "Reber 2019"
+     },
+     {
+      "t": "Sodium restriction should be considered early on at very high risk.",
+      "src": "Reber 2019"
+     }
+    ]
+   },
+   {
+    "h": "What can go wrong",
+    "bridge": "The electrolyte falls in refeeding syndrome can be lethal.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Severe hypokalaemia or hypomagnesaemia may trigger lethal arrhythmia, paresis and confusion.",
+      "src": "Reber 2019"
+     },
+     {
+      "t": "Hypophosphataemia may cause rhabdomyolysis, haemolysis and respiratory failure.",
+      "src": "Reber 2019"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Refeeding drives phosphate, potassium and magnesium into cells.",
+   "A normal phosphate before feeding does not mean that phosphate stores are full.",
+   "In patients at risk of refeeding syndrome, give thiamine before feeding and start energy low."
+  ],
+  "gaps": [
+   "How many calories to start with",
+   "Electrolyte cut-offs",
+   "The thiamine dose",
+   "The refeeding plan in anorexia nervosa"
+  ],
+  "sources": [
+   "Reber E, Friedli N, Vasiloglou MF et al. Management of Refeeding Syndrome in Medical Inpatients. Journal of Clinical Medicine. 2019. https://doi.org/10.3390/jcm8122202. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Ponzo V, Pellegrini M, Cioffi I et al. The Refeeding Syndrome: a neglected but potentially serious condition for inpatients. A narrative review. Internal and Emergency Medicine. 2020. https://doi.org/10.1007/s11739-020-02525-7. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Retinal vein occlusion": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "In retinal vein occlusion, a clot in a retinal vein leads to haemorrhage, macular oedema and sometimes new vessels; anti-VEGF injections treat the oedema and vascular risks need checking.",
+  "steps": [
+   {
+    "h": "What blocks the vein",
+    "bridge": "In retinal vein occlusion, a thrombus obstructs the return of blood from the retina.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It is classified by the site of the blockage: branch or central.",
+      "src": "Marcinkowska 2021"
+     },
+     {
+      "t": "Branch type: artery and vein share a sheath where they cross, and the rigid artery obstructs the vein.",
+      "src": "Hirano 2021"
+     },
+     {
+      "t": "Central type: mainly in older people, when an arteriosclerotic central retinal artery compresses the vein near the lamina cribrosa.",
+      "src": "Noma 2020"
+     },
+     {
+      "t": "A review proposes that ischaemia and haemorrhage raise VEGF, which disrupts the blood-retina barrier and leads to macular oedema.",
+      "src": "Noma 2020"
+     }
+    ]
+   },
+   {
+    "h": "Who is at risk",
+    "bridge": "Retinal vein occlusion becomes more common with advancing age.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Systemic risks include hypertension, arteriosclerosis, diabetes, high cholesterol, smoking, oral contraceptives, pregnancy and thrombophilia.",
+      "src": "Marcinkowska 2021"
+     },
+     {
+      "t": "Eye-related risks: high intraocular pressure, glaucoma and a short eye.",
+      "src": "Marcinkowska 2021"
+     }
+    ]
+   },
+   {
+    "h": "What is seen",
+    "bridge": "In most people with retinal vein occlusion, macular oedema is the main cause of visual loss.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Sudden loss of sight in one or both eyes needs immediate emergency care.",
+      "src": "NHS"
+     },
+     {
+      "t": "Changes seen on the retina: twisted vessels, haemorrhages, oedema and cotton wool spots.",
+      "src": "Marcinkowska 2021"
+     },
+     {
+      "t": "Ischaemic central occlusion is the more severe form: low visual acuity, a relative afferent pupillary defect and more cotton wool patches.",
+      "src": "Tang 2022"
+     },
+     {
+      "t": "A non-ischaemic central occlusion can convert rapidly to the ischaemic type.",
+      "src": "Tang 2022"
+     },
+     {
+      "t": "In central retinal artery occlusion, the most common finding is a cherry-red spot with an opaque retina.",
+      "src": "Chen 2024"
+     }
+    ]
+   },
+   {
+    "h": "Tests",
+    "bridge": "Everyone with retinal vein occlusion should have common cardiovascular risk factors and eye pressure checked.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Blood pressure, full blood count, glucose, a lipid panel and intraocular pressure.",
+      "src": "Marcinkowska 2021"
+     },
+     {
+      "t": "If these are negative, test for thrombophilia, particularly in young people with both eyes affected and a history of thrombosis.",
+      "src": "Marcinkowska 2021"
+     },
+     {
+      "t": "Stroke risk is highest early after the occlusion, so attention to preventing stroke is crucial then.",
+      "src": "Tang 2022"
+     }
+    ]
+   },
+   {
+    "h": "Treating macular oedema",
+    "bridge": "Injections of anti-VEGF drugs into the vitreous have revolutionised treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "They are used for macular oedema associated with retinal vein occlusion.",
+      "src": "Hirano 2021"
+     },
+     {
+      "t": "In branch occlusion they are generally effective if used early after onset.",
+      "src": "Noma 2019"
+     },
+     {
+      "t": "In some people with central occlusion, the oedema recurs or is resistant.",
+      "src": "Noma 2020"
+     },
+     {
+      "t": "Steroid injections into the vitreous are effective for oedema in central occlusion that resists anti-VEGF drugs.",
+      "src": "Noma 2020"
+     }
+    ]
+   },
+   {
+    "h": "New vessels and outlook",
+    "bridge": "Central occlusion generally has a worse outcome than branch occlusion.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Worsening ischaemia can result in neovascular glaucoma, with rapid vision loss, or in vitreous haemorrhage; both are more common in the central type.",
+      "src": "Noma 2020"
+     },
+     {
+      "t": "Neovascular glaucoma ends in eye pain and reduced or completely lost vision.",
+      "src": "Tang 2022"
+     },
+     {
+      "t": "In central occlusion, anti-VEGF therapy only delays neovascular complications; it does not reduce the risk.",
+      "src": "Noma 2020"
+     },
+     {
+      "t": "New vessels on the iris or drainage angle are usually treated promptly with pan-retinal photocoagulation.",
+      "src": "Tang 2022"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Macular oedema is the main cause of visual loss in most people with retinal vein occlusion.",
+   "Blood pressure, full blood count, glucose, lipids and intraocular pressure should be checked in everyone.",
+   "Anti-VEGF therapy only delays neovascular complications in central occlusion."
+  ],
+  "gaps": [
+   "How the loss of vision usually starts and feels",
+   "How often injections are given",
+   "How long to watch for new vessels"
+  ],
+  "sources": [
+   "Marcinkowska A, Cisiecki S, Rozalski M et al. Platelet and Thrombophilia-Related Risk Factors of Retinal Vein Occlusion. Journal of Clinical Medicine. 2021. https://doi.org/10.3390/jcm10143080. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Hirano Y, Suzuki N, Tomiyasu T et al. Multimodal Imaging of Microvascular Abnormalities in Retinal Vein Occlusion. Journal of Clinical Medicine. 2021. https://doi.org/10.3390/jcm10030405. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Noma H, Yasuda K, Shimura M. Cytokines and Pathogenesis of Central Retinal Vein Occlusion. Journal of Clinical Medicine. 2020. https://doi.org/10.3390/jcm9113457. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Tang Y, Cheng Y, Wang S et al. Review: The Development of Risk Factors and Cytokines in Retinal Vein Occlusion. Frontiers in Medicine. 2022. https://doi.org/10.3389/fmed.2022.910600. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Chen C, Singh G, Madike R et al. Central retinal artery occlusion: a stroke of the eye. Eye. 2024. https://doi.org/10.1038/s41433-024-03029-w. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Noma H, Yasuda K, Shimura M. Cytokines and the Pathogenesis of Macular Edema in Branch Retinal Vein Occlusion. Journal of Ophthalmology. 2019. https://doi.org/10.1155/2019/5185128. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Retinoblastoma": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Retinoblastoma appears when both copies of the retinoblastoma gene are lost, and the white pupil is the main sign, so a missed red reflex costs sight and life.",
+  "steps": [
+   {
+    "h": "Losing both copies of one gene",
+    "bridge": "Retinoblastoma is a rare cancer of the retina in young children.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Either both mutations arise in the tumour cells, or a germline mutation is followed by a second one in the eye.",
+      "src": "Gerrish 2021"
+     },
+     {
+      "t": "Tumours in both eyes are always due to a germline mutation.",
+      "src": "Schefler 2021"
+     },
+     {
+      "t": "Most germline cases come from a new mutation, with no family history.",
+      "src": "Schefler 2021"
+     }
+    ]
+   },
+   {
+    "h": "The white pupil",
+    "bridge": "The main symptom is a white glow or reflection in the pupil.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It may be seen by just looking, in low light or in flash photographs.",
+      "src": "NHS"
+     },
+     {
+      "t": "A squint is the second most common early sign.",
+      "src": "Cruz-Gálvez 2022"
+     },
+     {
+      "t": "Others include a change in iris colour, swelling, uncontrolled eye movements, vision problems and pain.",
+      "src": "NHS"
+     },
+     {
+      "t": "The child may otherwise seem well.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Look and refer",
+    "bridge": "The first change is in the red reflex.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "It often goes unnoticed, so diagnosis is usually made late, with a worse prognosis.",
+      "src": "Cruz-Gálvez 2022"
+     },
+     {
+      "t": "A white reflection, a swollen or painful eye, vision problems or uncontrolled movements need an urgent GP or optician appointment.",
+      "src": "NHS"
+     },
+     {
+      "t": "Look-alikes include Coats disease, cataract, vitreous haemorrhage, toxocariasis and retinal detachment.",
+      "src": "Cruz-Gálvez 2022"
+     }
+    ]
+   },
+   {
+    "h": "Tests without a biopsy",
+    "bridge": "The diagnosis rests on examination and imaging.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Tests may include a red reflex test, eye ultrasound, a blood test for gene changes, a vision test and MRI.",
+      "src": "NHS"
+     },
+     {
+      "t": "Very young children may need sedation or a general anaesthetic.",
+      "src": "NHS"
+     },
+     {
+      "t": "A biopsy is not performed, because it risks spreading the tumour.",
+      "src": "Gerrish 2021"
+     }
+    ]
+   },
+   {
+    "h": "Life, then eye, then sight",
+    "bridge": "Treatment aims to save life first, then the eye and sight.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Laser treatment may be used for a small tumour at the back of the eye.",
+      "src": "NHS"
+     },
+     {
+      "t": "Cryotherapy may be used for a small tumour or one on the outer edge of the retina.",
+      "src": "NHS"
+     },
+     {
+      "t": "Chemotherapy may shrink the tumour before other treatment, or treat both eyes or spread.",
+      "src": "NHS"
+     },
+     {
+      "t": "The eye may need to be removed when the cancer is spreading within it or other treatments have not worked.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "After treatment, and the family",
+    "bridge": "The gene matters for life.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "It can usually be treated if found early, but there is a high chance of losing some or all sight in that eye.",
+      "src": "NHS"
+     },
+     {
+      "t": "Without treatment it is fatal, and delay brings a risk of metastasis.",
+      "src": "Kaewkhaw 2020"
+     },
+     {
+      "t": "A child with an affected close relative should be considered for screening, which can be done from birth.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "The main symptom of retinoblastoma is a white reflection in the pupil.",
+   "A biopsy is not performed, because it risks spreading the tumour.",
+   "Retinoblastoma in both eyes is always due to a germline mutation."
+  ],
+  "gaps": [
+   "Chemotherapy given into the eye or its artery in the UK",
+   "How long follow-up should last",
+   "Testing in pregnancy when a parent carries the gene change"
+  ],
+  "sources": [
+   "Gerrish A, Jenkinson H, Cole T. The Impact of Cell-Free DNA Analysis on the Management of Retinoblastoma. Cancers. 2021. https://doi.org/10.3390/cancers13071570. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Schefler AC, Kim RS. Recent advancements in the management of retinoblastoma and uveal melanoma. Faculty Reviews. 2021. https://doi.org/10.12703/r/10-51. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Cruz-Gálvez CC, Ordaz-Favila JC, Villar-Calvo VM et al. Retinoblastoma: Review and new insights. Frontiers in Oncology. 2022. https://doi.org/10.3389/fonc.2022.963780. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Kaewkhaw R, Rojanaporn D. Retinoblastoma: Etiology, Modeling, and Treatment. Cancers. 2020. https://doi.org/10.3390/cancers12082304. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Rhabdomyolysis": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -36885,7 +52992,7 @@ const DRAFTS = {
       "src": "Tengan 2026"
      },
      {
-      "t": "Excessive muscle activity in status epilepticus, tetanus or delirium can cause it.",
+      "t": "Excessive muscle activity in status epilepticus, tetanus or delirium tremens can cause it.",
       "src": "Tengan 2026"
      },
      {
@@ -36904,7 +53011,15 @@ const DRAFTS = {
       "src": "GOV.UK"
      },
      {
-      "t": "Hypokalaemia, hypophosphataemia, diabetic ketoacidosis and thyroiditis can also cause it.",
+      "t": "If fusidic acid is essential, the statin should be stopped for the whole course and not restarted straight after the last dose.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Muscle breakdown from medicines is more common with drugs that slow the liver's breakdown of other medicines, such as clarithromycin or verapamil.",
+      "src": "Tengan 2026"
+     },
+     {
+      "t": "Hypokalaemia, hypophosphataemia, diabetic ketoacidosis and Hashimoto thyroiditis can also cause it.",
       "src": "Kuok 2025"
      }
     ]
@@ -36921,6 +53036,10 @@ const DRAFTS = {
      {
       "t": "It is crucial to look for weak or swollen muscle groups, dark urine and abnormal muscle enzymes.",
       "src": "Tengan 2026"
+     },
+     {
+      "t": "Compartment syndrome starts with a swollen, tense muscle and pain on passive stretching. Lost pulses and paralysis are rare or late.",
+      "src": "Novak 2022"
      }
     ]
    },
@@ -36944,6 +53063,10 @@ const DRAFTS = {
      {
       "t": "Low calcium is common, because it moves into injured muscle.",
       "src": "Kuok 2025"
+     },
+     {
+      "t": "Replacing calcium is controversial, because low calcium at first is followed by high calcium.",
+      "src": "Tengan 2026"
      }
     ]
    },
@@ -36968,6 +53091,7 @@ const DRAFTS = {
    },
    {
     "h": "Treatment",
+    "bridge": "The cause is controlled, fluids are given and complications are managed.",
     "section": "Management",
     "pts": [
      {
@@ -36981,6 +53105,10 @@ const DRAFTS = {
      {
       "t": "Mannitol and bicarbonate have not been shown to prevent kidney injury.",
       "src": "Tengan 2026"
+     },
+     {
+      "t": "Hyperkalaemia: intravenous calcium if the ECG has changed, insulin with glucose or nebulised beta agonists, then removal of potassium.",
+      "src": "Brici 2026"
      },
      {
       "t": "Medicines that are toxic to the kidneys should be avoided.",
@@ -37007,7 +53135,478 @@ const DRAFTS = {
   "sources": [
    "Tengan CH, Oliveira ASB, Carvalho AAdS et al. Rhabdomyolysis: a narrative review. Arquivos de Neuro-Psiquiatria. 2026. https://doi.org/10.1055/s-0046-1824437. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
-   "Kuok MCI, Chan WKY. Rhabdomyolysis in Children: A State-of-the-Art Review. Children. 2025. https://doi.org/10.3390/children12040492. Licensed under CC BY 4.0. Reworded by Mess."
+   "Kuok MCI, Chan WKY. Rhabdomyolysis in Children: A State-of-the-Art Review. Children. 2025. https://doi.org/10.3390/children12040492. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Novak M, Penhaker M, Raska P et al. Extremity compartment syndrome: A review with a focus on non-invasive methods of diagnosis. Frontiers in Bioengineering and Biotechnology. 2022. https://doi.org/10.3389/fbioe.2022.801586. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Brici AC, Murariu MO, Manole A et al. Drug-Induced Electrolyte Disturbances in Older Adults Presenting to the Emergency Department: Mechanisms, Recognition and Prevention. Journal of Clinical Medicine. 2026. https://doi.org/10.3390/jcm15218719. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Rhesus disease": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "An RhD-negative mother can become sensitised by an RhD-positive baby, so anti-D is given before antibodies form; it does not work afterwards.",
+  "steps": [
+   {
+    "h": "Primed the first time",
+    "bridge": "Rhesus disease starts when a mother makes antibodies against her baby's red cells.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "RhD-positive fetal cells enter the blood of an RhD-negative mother, and she makes anti-D antibodies.",
+      "src": "Yang 2019"
+     },
+     {
+      "t": "This can happen at any time in pregnancy, but is most common in the third trimester and at birth.",
+      "src": "Yang 2019"
+     },
+     {
+      "t": "It does not usually affect that pregnancy. The danger is to a later RhD-positive fetus.",
+      "src": "Yang 2019"
+     },
+     {
+      "t": "A blood transfusion can also expose her to D-positive blood.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Harm to the next baby",
+    "bridge": "In rhesus disease, the mother's antibodies attack the baby's red cells.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "IgG antibodies cross the placenta and can cause haemolysis and anaemia in the fetus.",
+      "src": "de Winter 2023"
+     },
+     {
+      "t": "Untreated, worsening anaemia leads to hydrops fetalis and then death of the fetus.",
+      "src": "de Winter 2023"
+     },
+     {
+      "t": "After birth, continuing haemolysis causes anaemia and hyperbilirubinaemia, which untreated can end in kernicterus.",
+      "src": "de Winter 2023"
+     },
+     {
+      "t": "An anaemic baby may be pale, sleepy, breathing fast and feeding poorly.",
+      "src": "NHS"
+     },
+     {
+      "t": "On brown or black skin, jaundice is easier to see on the palms or soles.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Find the risk early",
+    "bridge": "Haemolytic disease is screened for in every pregnancy.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "A blood test is offered at the first antenatal appointment. If the mother is D negative, the baby's type is tested from her blood.",
+      "src": "NHS"
+     },
+     {
+      "t": "This test detects cell-free fetal DNA in the mother's plasma.",
+      "src": "Yang 2019"
+     },
+     {
+      "t": "If both are D negative, there is no risk of rhesus disease due to the D antigen.",
+      "src": "NHS"
+     },
+     {
+      "t": "An RhD-positive mother can still have an affected baby, from ABO incompatibility or other antibodies.",
+      "src": "Routray 2021"
+     }
+    ]
+   },
+   {
+    "h": "Stop her being primed",
+    "bridge": "Anti-D stops an RhD-negative woman from making antibodies.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Offer it to a D-negative woman carrying a D-positive baby.",
+      "src": "NHS"
+     },
+     {
+      "t": "It is recommended routinely, and after events that could cause sensitisation.",
+      "src": "Yang 2019"
+     },
+     {
+      "t": "An RhD-negative woman is given it after surgery for ectopic pregnancy.",
+      "src": "NHS"
+     },
+     {
+      "t": "Anti-D given only after birth does not prevent sensitisation during the pregnancy.",
+      "src": "Runkel 2020"
+     },
+     {
+      "t": "It does not work once the mother already has antibodies.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "When antibodies are there",
+    "bridge": "A sensitised mother with a D-positive baby needs closer care.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Extra scans and blood tests are offered to monitor the baby.",
+      "src": "NHS"
+     },
+     {
+      "t": "Before birth, treatment still relies mainly on intrauterine transfusion, often repeated, with risks for mother and fetus.",
+      "src": "de Winter 2023"
+     },
+     {
+      "t": "If the baby becomes anaemic late in pregnancy, a caesarean section may be needed before the due date.",
+      "src": "NHS"
+     },
+     {
+      "t": "After birth, intensive phototherapy and exchange transfusion prevent permanent harm from severe hyperbilirubinaemia.",
+      "src": "de Winter 2023"
+     },
+     {
+      "t": "A negative direct antiglobulin test does not rule out haemolytic disease, particularly with ABO incompatibility.",
+      "src": "Routray 2021"
+     },
+     {
+      "t": "Later anaemia may be monitored and treated with red cell transfusion if needed.",
+      "src": "de Winter 2023"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Sensitisation harms a later RhD-positive baby more than the present one.",
+   "Anti-D prevents antibodies from forming but does not work once they are there.",
+   "Untreated haemolysis can cause hydrops before birth and kernicterus after it."
+  ],
+  "gaps": [
+   "The dose of anti-D and how the size of a bleed is measured",
+   "The antibody level that prompts referral to fetal medicine",
+   "The bilirubin levels at which phototherapy or exchange transfusion starts"
+  ],
+  "sources": [
+   "Yang H, Llewellyn A, Walker R et al. High-throughput, non-invasive prenatal testing for fetal rhesus D status in RhD-negative women: a systematic review and meta-analysis. BMC Medicine. 2019. https://doi.org/10.1186/s12916-019-1254-4. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "de Winter DP, Kaminski A, Tjoa ML et al. Hemolytic disease of the fetus and newborn: systematic literature review of the antenatal landscape. BMC Pregnancy and Childbirth. 2023. https://doi.org/10.1186/s12884-022-05329-z. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Routray SS, Behera R, Mallick B et al. The Spectrum of Hemolytic Disease of the Newborn: Evaluating the Etiology of Unconjugated Hyperbilirubinemia Among Neonates Pertinent to Immunohematological Workup. Cureus. 2021. https://doi.org/10.7759/cureus.16940. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Runkel B, Bein G, Sieben W et al. Targeted antenatal anti-D prophylaxis for RhD-negative pregnant women: a systematic review. BMC Pregnancy and Childbirth. 2020. https://doi.org/10.1186/s12884-020-2742-4. Licensed under CC BY 4.0. Reworded by Mess.",
+   "de Winter DP, Kaminski A, Tjoa ML et al. Hemolytic disease of the fetus and newborn: rapid review of postnatal care and outcomes. BMC Pregnancy and Childbirth. 2023. https://doi.org/10.1186/s12884-023-06061-y. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Rosacea": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Rosacea is a chronic inflammatory disease of the central face, and treatment depends on whether papules, redness or thickened skin is the main problem.",
+  "steps": [
+   {
+    "h": "Why the face flushes",
+    "bridge": "Rosacea is a chronic inflammatory disease of the facial skin.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Abnormal innate immunity and neurovascular dysregulation are considered the main contributors.",
+      "src": "Woo 2016"
+     },
+     {
+      "t": "Dilated arterioles lead to flushing and redness; dilated venules result in swelling.",
+      "src": "Woo 2016"
+     },
+     {
+      "t": "The mite Demodex folliculorum is found at a much higher density than in people without rosacea.",
+      "src": "Woo 2016"
+     },
+     {
+      "t": "Common triggers: alcohol, spicy food, hot drinks, sunlight, heat or cold, aerobic exercise and stress.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "On the skin",
+    "bridge": "It generally affects the central face: cheeks, forehead, chin and nose.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "More common in women and people with lighter skin, but symptoms can be worse in men.",
+      "src": "NHS"
+     },
+     {
+      "t": "First signs: redness that comes and goes, and burning or stinging with water or skincare products.",
+      "src": "NHS"
+     },
+     {
+      "t": "Vascular pattern: frequent flushing and persistent redness, sometimes with small visible vessels.",
+      "src": "Andrusiewicz 2026"
+     },
+     {
+      "t": "Papulopustular pattern: redness with bumps and pus-filled lesions that resemble acne.",
+      "src": "Andrusiewicz 2026"
+     },
+     {
+      "t": "Phymatous pattern: thickened, irregular, enlarged skin, most commonly on the nose.",
+      "src": "Andrusiewicz 2026"
+     },
+     {
+      "t": "Redness may be harder to see on brown or black skin.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Look-alikes",
+    "bridge": "Several facial rashes can look like rosacea.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Acne, contact dermatitis, seborrhoeic dermatitis, lupus and keratosis pilaris can look very similar.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "In the eyes",
+    "bridge": "Rosacea can affect the eyes as well as the skin.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Symptoms include a foreign body feeling, burning, dryness, itch, light sensitivity and blurred vision.",
+      "src": "Andrusiewicz 2026"
+     },
+     {
+      "t": "Sore eyelids or crusts at the lash roots could be blepharitis.",
+      "src": "NHS"
+     },
+     {
+      "t": "A painful, red or gritty eye, blurred vision or sensitivity to light could mean keratitis, which can be serious if not treated urgently.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Matching treatment to the pattern",
+    "bridge": "Avoiding known triggers is the first step.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "A high-SPF sunscreen is advised.",
+      "src": "NHS"
+     },
+     {
+      "t": "Topical anti-inflammatory treatment is the cornerstone, particularly for papules and pustules.",
+      "src": "Andrusiewicz 2026"
+     },
+     {
+      "t": "Ivermectin cream is an option for mild to moderate inflammatory rosacea. It calms inflammation and reduces Demodex.",
+      "src": "Andrusiewicz 2026"
+     },
+     {
+      "t": "Oral tetracyclines such as doxycycline work largely by reducing inflammation, not by killing bacteria.",
+      "src": "Andrusiewicz 2026"
+     },
+     {
+      "t": "Persistent redness: topical brimonidine constricts small skin vessels.",
+      "src": "Woo 2016"
+     },
+     {
+      "t": "Redness and visible vessels: light-based treatment such as intense pulsed light or pulsed dye laser.",
+      "src": "Andrusiewicz 2026"
+     }
+    ]
+   },
+   {
+    "h": "Long-term course",
+    "bridge": "Rosacea cannot be cured, but treatment can help control it.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "It can get worse without treatment.",
+      "src": "NHS"
+     },
+     {
+      "t": "Advanced thickening of the nose (rhinophyma): surgery such as excision or dermabrasion is an option.",
+      "src": "Andrusiewicz 2026"
+     },
+     {
+      "t": "A GP may refer to a dermatologist if creams, gels or a course of antibiotics fail.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Tetracyclines help rosacea largely by reducing inflammation.",
+   "A painful, red eye in rosacea could be keratitis.",
+   "Avoiding known triggers is the first step."
+  ],
+  "gaps": [
+   "What topical steroids do to rosacea",
+   "Which antibiotic is used in pregnancy",
+   "Dose and length of each treatment",
+   "How relapse is prevented"
+  ],
+  "sources": [
+   "Woo YR, Lim JH, Cho DH et al. Rosacea: Molecular Mechanisms and Management of a Chronic Cutaneous Inflammatory Condition. International Journal of Molecular Sciences. 2016. https://doi.org/10.3390/ijms17091562. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Andrusiewicz A, Khimuk S, Niżnik J et al. The Latest Advances in Rosacea Treatment: A Systematic Review. Pharmaceuticals. 2026. https://doi.org/10.3390/ph19070982. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Rubella": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Rubella is usually a mild viral illness with a rash, but infection early in pregnancy can cause miscarriage or birth defects.",
+  "steps": [
+   {
+    "h": "How it spreads",
+    "bridge": "Rubella is a highly infectious viral illness.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It spreads by coughs and sneezes, and by contact with an infected person's saliva.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "In early pregnancy, the virus spreads through the circulation to the placenta.",
+      "src": "Mawson 2019"
+     },
+     {
+      "t": "It damages the fetus by destroying cells and stopping them dividing.",
+      "src": "Mawson 2019"
+     }
+    ]
+   },
+   {
+    "h": "The rash",
+    "bridge": "The main symptom is a spotty rash, but some people have none.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The rash starts on the face or behind the ears, then spreads to the neck and body.",
+      "src": "NHS"
+     },
+     {
+      "t": "Fever, cough, runny nose, headache, sore throat and sore, red eyes can occur.",
+      "src": "NHS"
+     },
+     {
+      "t": "Fingers, wrists or knees can ache, especially in adults.",
+      "src": "NHS"
+     },
+     {
+      "t": "Enlarged lymph nodes are often behind the ears or at the base of the skull, unlike in measles.",
+      "src": "Gailani 2025"
+     },
+     {
+      "t": "Koplik spots occur in early measles but not in rubella.",
+      "src": "Gailani 2025"
+     }
+    ]
+   },
+   {
+    "h": "Testing",
+    "bridge": "The rash looks like measles, so laboratory tests are needed to confirm rubella.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Acute rubella is diagnosed by finding viral RNA with RT-PCR, or by antibody tests.",
+      "src": "Gailani 2025"
+     },
+     {
+      "t": "IgM in serum can be used to diagnose acute infection.",
+      "src": "Gailani 2025"
+     },
+     {
+      "t": "IgG is typically used to show immunity, such as in pregnancy.",
+      "src": "Gailani 2025"
+     },
+     {
+      "t": "Rubella is notifiable: doctors must report it to the UK Health Security Agency.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "Mild illness, urgent in pregnancy",
+    "bridge": "Rubella usually gets better by itself, and there is no specific antiviral.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Paracetamol can be taken for discomfort, or ibuprofen in people who are not pregnant.",
+      "src": "NHS"
+     },
+     {
+      "t": "Ibuprofen should be avoided in pregnancy unless a doctor or pharmacist advises it.",
+      "src": "NHS"
+     },
+     {
+      "t": "A pregnant woman with a new rash or close contact with rubella needs to call the midwife, maternity unit or GP urgently.",
+      "src": "NHS"
+     },
+     {
+      "t": "If she has been exposed and her immunity is unknown, both IgM and IgG should be measured.",
+      "src": "Gailani 2025"
+     }
+    ]
+   },
+   {
+    "h": "When the fetus is infected",
+    "bridge": "The risk to the baby is highest early in pregnancy.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Infection can lead to miscarriage, fetal death or congenital rubella syndrome.",
+      "src": "Gailani 2025"
+     },
+     {
+      "t": "The syndrome can cause cataracts, sensorineural hearing loss, patent ductus arteriosus, pulmonary artery stenosis and microcephaly.",
+      "src": "Gailani 2025"
+     },
+     {
+      "t": "In a young infant, rubella IgM, or viral RNA from the nose, throat or urine, indicates congenital infection.",
+      "src": "Gailani 2025"
+     },
+     {
+      "t": "Diabetes and thyroid disorders are also among its complications.",
+      "src": "Mawson 2019"
+     }
+    ]
+   },
+   {
+    "h": "Prevention",
+    "bridge": "Vaccination can prevent rubella.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "MMRV is offered to all young children in the UK.",
+      "src": "NHS"
+     },
+     {
+      "t": "MMR is recommended for unvaccinated adults, but is not suitable in pregnancy.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Rubella can occur without a rash, so a flu-like illness in early pregnancy can matter.",
+   "Contact with rubella in pregnancy needs urgent advice, even without symptoms.",
+   "MMR is not suitable in pregnancy."
+  ],
+  "gaps": [
+   "Timing of repeat blood tests in pregnancy",
+   "Fetal medicine follow-up",
+   "Care of a baby with congenital rubella syndrome"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Mawson AR, Croft AM. Rubella Virus Infection, the Congenital Rubella Syndrome, and the Link to Autism. International Journal of Environmental Research and Public Health. 2019. https://doi.org/10.3390/ijerph16193543. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Gailani AE, Dehority W, Katz SE. Clinical progress note: Rubella. Journal of Hospital Medicine. 2025. https://doi.org/10.1002/jhm.70169. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
  "SIADH": {
@@ -37469,6 +54068,440 @@ const DRAFTS = {
    "Talaga-Ćwiertnia K. Sarcoptes Infestation. What Is Already Known, and What Is New about Scabies at the Beginning of the Third Decade of the 21st Century?. Pathogens. 2021. https://doi.org/10.3390/pathogens10070868. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Scarlet fever": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Scarlet fever is a group A streptococcal infection with a sandpaper-like rash; antibiotics speed recovery, reduce serious illness and make spread less likely.",
+  "steps": [
+   {
+    "h": "A throat germ with a toxin",
+    "bridge": "Scarlet fever is caused by Streptococcus pyogenes, also called group A streptococcus.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Toxins made by the bacteria set off the rash, the red, swollen tongue and the flushed cheeks.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "The rash is now understood to be a delayed hypersensitivity reaction to streptococcal antigens rather than direct toxicity.",
+      "src": "Hurst 2021"
+     },
+     {
+      "t": "It mostly affects young children, but people of any age can have it.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "It spreads by close contact, by being near someone coughing, sneezing, talking or singing, by contaminated objects, and through broken skin.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "From sore throat to rash",
+    "bridge": "The first signs of scarlet fever can be flu-like: a high temperature, a sore throat and swollen neck glands.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Early symptoms often include fever, headache, sore throat, nausea and vomiting.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "The rash is small raised bumps. It starts on the chest and tummy, then spreads, and feels like sandpaper.",
+      "src": "NHS"
+     },
+     {
+      "t": "On brown and black skin, a change in colour may be harder to see, but the rash can still be felt.",
+      "src": "NHS"
+     },
+     {
+      "t": "A white coating on the tongue peels to leave a red, swollen, bumpy strawberry tongue.",
+      "src": "NHS"
+     },
+     {
+      "t": "The face can be flushed but pale around the mouth.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "As the rash fades, skin can peel on the fingertips, toes and groin.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "Making the diagnosis",
+    "bridge": "In most cases scarlet fever can be diagnosed from the symptoms alone.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "A throat swab can confirm it by identifying the bacteria.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "The rash can be confused with measles.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "In measles the rash usually appears on the face and upper neck, and Koplik spots can be seen inside the mouth.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Kawasaki disease may also cause a rash and strawberry tongue, but may cause bloodshot eyes and dry, cracked lips too.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Treat and complete the course",
+    "bridge": "A person with scarlet fever should be prescribed antibiotics.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Antibiotics speed recovery, reduce the chance of a serious illness such as pneumonia, and make spread less likely.",
+      "src": "NHS"
+     },
+     {
+      "t": "The whole course should be taken to clear the bacteria from the throat, even though the fever usually settles early.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "Stop the spread",
+    "bridge": "Children with scarlet fever should not return to nursery or school straight after starting antibiotics.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "They should not return until a minimum period after starting treatment has passed.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "People who are not treated with antibiotics should stay away until their symptoms are gone.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Scarlet fever is notifiable: doctors must report any suspected case without waiting for laboratory confirmation.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Scarlet fever and chickenpox together can be more serious; linked cases need the local health protection team.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "Later problems",
+    "bridge": "Complications of scarlet fever are rare.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "They can include ear infection, throat abscess, sinusitis, pneumonia, meningitis and rheumatic fever.",
+      "src": "NHS"
+     },
+     {
+      "t": "Rarely, kidney or heart damage can follow; symptoms suggesting this in the first few weeks after recovery need immediate medical help.",
+      "src": "GOV.UK"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "The scarlet fever rash feels like sandpaper, even when a colour change is hard to see.",
+   "A suspected case of scarlet fever must be reported without waiting for laboratory confirmation.",
+   "The whole antibiotic course should be taken in scarlet fever, even though the fever usually settles early."
+  ],
+  "gaps": [
+   "Which antibiotic is used first, and what is used in penicillin allergy",
+   "How an outbreak in a school is managed",
+   "How rheumatic fever is recognised after scarlet fever"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Hurst JR, Brouwer S, Walker MJ et al. Streptococcal superantigens and the return of scarlet fever. PLoS Pathogens. 2021. https://doi.org/10.1371/journal.ppat.1010097. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Schizoaffective disorder": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Psychosis and mood episodes in one illness, with a period of psychosis alone. Draw the timeline before choosing a label.",
+  "steps": [
+   {
+    "h": "Two illnesses in one",
+    "bridge": "Schizoaffective disorder combines symptoms of schizophrenia and of a mood disorder.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It is described as intermediate between schizophrenia and bipolar disorder, but seems closer to schizophrenia.",
+      "src": "Minwalla 2021"
+     },
+     {
+      "t": "Dopamine dysfunction plays a large role, but it is not the only cause.",
+      "src": "Minwalla 2021"
+     },
+     {
+      "t": "No single cause is responsible; many genes interact with a person's environment, psychology and social surroundings.",
+      "src": "Minwalla 2021"
+     },
+     {
+      "t": "It is strongly linked with a family history of mood disorders.",
+      "src": "Minwalla 2021"
+     }
+    ]
+   },
+   {
+    "h": "What does it look like?",
+    "bridge": "It usually presents in early adulthood.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Hallucinations and delusions are prominent, along with disorganised thinking and behaviour.",
+      "src": "Paul 2021"
+     },
+     {
+      "t": "Negative symptoms include reduced emotional expression, low motivation and social withdrawal.",
+      "src": "Karageorgiou 2025"
+     },
+     {
+      "t": "In the bipolar type, there may be periods of both depression and mania.",
+      "src": "Paul 2021"
+     }
+    ]
+   },
+   {
+    "h": "The timeline decides",
+    "bridge": "The key question is when psychosis and mood symptoms overlap, and when they do not.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Psychotic symptoms occur at the same time as a major mood episode.",
+      "src": "Minwalla 2021"
+     },
+     {
+      "t": "A period of hallucinations or delusions must also occur without a major mood episode.",
+      "src": "Minwalla 2021"
+     },
+     {
+      "t": "Diagnosis needs a major mood episode for most of the total duration of the illness.",
+      "src": "Karageorgiou 2025"
+     }
+    ]
+   },
+   {
+    "h": "What else could it be?",
+    "bridge": "It is one of the most often misdiagnosed psychiatric disorders.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "In bipolar disorder with psychotic features, psychotic symptoms are present only during the mood episode.",
+      "src": "Paul 2021"
+     },
+     {
+      "t": "It is diagnosed only when the symptoms are not caused by another condition or by substance use.",
+      "src": "Minwalla 2021"
+     },
+     {
+      "t": "A detailed history and examination help to tell these disorders apart.",
+      "src": "Paul 2021"
+     }
+    ]
+   },
+   {
+    "h": "Starting treatment",
+    "bridge": "People with suspected psychosis should be referred urgently to a mental health specialist.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Antipsychotics are usually recommended first for psychosis.",
+      "src": "NHS"
+     },
+     {
+      "t": "For the depressive type, an antipsychotic with an antidepressant is an acceptable first treatment.",
+      "src": "Paul 2021"
+     },
+     {
+      "t": "For the bipolar type, a mood stabiliser may be used with an antipsychotic instead of an antidepressant.",
+      "src": "Paul 2021"
+     },
+     {
+      "t": "Most of the treatment evidence comes indirectly, from studies of people with schizophrenia.",
+      "src": "Minwalla 2021"
+     }
+    ]
+   },
+   {
+    "h": "Staying well",
+    "bridge": "Treatment combines antipsychotics, talking therapies and social support.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Long-acting injections can help people who find daily tablets difficult to keep taking.",
+      "src": "Minwalla 2021"
+     },
+     {
+      "t": "Antipsychotics should not be stopped suddenly, because symptoms could return.",
+      "src": "NHS"
+     },
+     {
+      "t": "The prognosis is considerably better than in schizophrenia.",
+      "src": "Minwalla 2021"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Psychosis with mood episodes, plus a period of psychosis alone: schizoaffective disorder.",
+   "Psychosis only during mood episodes suggests bipolar disorder or depression with psychosis.",
+   "Treatment combines an antipsychotic with a medicine that fits the mood type."
+  ],
+  "gaps": [
+   "Which medicines are chosen first in the UK",
+   "The ICD criteria",
+   "Physical health checks on antipsychotics"
+  ],
+  "sources": [
+   "Minwalla HD, Wrzesinski P, Desforges A et al. Paliperidone to Treat Psychotic Disorders. Neurology International. 2021. https://doi.org/10.3390/neurolint13030035. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Paul T, Javed S, Karam A et al. A Misdiagnosed Case of Schizoaffective Disorder With Bipolar Manifestations. Cureus. 2021. https://doi.org/10.7759/cureus.16686. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Karageorgiou V, Michopoulos I, Tsigkaropoulou E et al. Comparative Effectiveness of Cognitive Behavioral Therapies in Schizophrenia and Schizoaffective Disorder: A Systematic Review and Meta-Regression Analysis. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14155521. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Seborrhoeic keratosis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Seborrhoeic keratosis is benign and usually needs no treatment, but a doubtful lesion needs histology and a sudden itchy crop needs a search for cancer.",
+  "steps": [
+   {
+    "h": "A benign growth of later life",
+    "bridge": "Seborrhoeic keratosis is very common and becomes more so with age.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "A benign growth of the epidermis that particularly affects older people.",
+      "src": "Lubis 2026"
+     },
+     {
+      "t": "Mutations in growth signalling genes are often found, but they do not make it malignant.",
+      "src": "Wollina 2019"
+     },
+     {
+      "t": "Ultraviolet exposure has been implicated, but a direct causal link is unclear.",
+      "src": "Lubis 2026"
+     }
+    ]
+   },
+   {
+    "h": "The stuck-on look",
+    "bridge": "The surface and the edge give it away.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Well-demarcated brown papules that look stuck on, with a velvety or granular surface.",
+      "src": "Lubis 2026"
+     },
+     {
+      "t": "Colour varies: black, white, yellow, maroon or grey-blue are possible.",
+      "src": "Lubis 2026"
+     },
+     {
+      "t": "It may start flat, then tends to become warty as it grows.",
+      "src": "Lubis 2026"
+     },
+     {
+      "t": "Most common on the face and upper trunk, but it can occur anywhere.",
+      "src": "Lubis 2026"
+     },
+     {
+      "t": "Dermatosis papulosa nigra: a variant with many tiny lesions, more common in darker skin and in women.",
+      "src": "Wollina 2019"
+     }
+    ]
+   },
+   {
+    "h": "Is it really benign?",
+    "bridge": "A dark, irregular keratosis can look like melanoma.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Look-alikes include melanoma, pigmented basal cell carcinoma, pigmented Bowen's disease and common warts.",
+      "src": "Wollina 2019"
+     },
+     {
+      "t": "Dermoscopy helps to tell it from melanoma.",
+      "src": "Wollina 2019"
+     },
+     {
+      "t": "Most show fissures and ridges, hairpin vessels with a white halo, comedo-like openings and milia-like cysts.",
+      "src": "Wollina 2019"
+     },
+     {
+      "t": "If it is inflamed, bleeding, ulcerated or very irritated, it should be biopsied or excised to rule out malignancy.",
+      "src": "Wollina 2019"
+     }
+    ]
+   },
+   {
+    "h": "Leave it or remove it?",
+    "bridge": "A benign lesion does not usually need treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Treatment is generally not necessary.",
+      "src": "Lubis 2026"
+     },
+     {
+      "t": "Some people want removal because of embarrassment, irritation or itching.",
+      "src": "Wollina 2019"
+     },
+     {
+      "t": "Common methods: cryotherapy, shave excision, electrodesiccation and curettage.",
+      "src": "Lubis 2026"
+     },
+     {
+      "t": "Cryotherapy is recommended when the clinical diagnosis is certain, and is used most for flat or thin lesions.",
+      "src": "Lubis 2026"
+     },
+     {
+      "t": "Discomfort and after-effects are a particular concern in darker skin.",
+      "src": "Lubis 2026"
+     }
+    ]
+   },
+   {
+    "h": "A sudden crop",
+    "bridge": "Many new keratoses at once are a different story.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Leser-Trélat sign: the sudden appearance of many, often itchy, keratoses with an underlying malignancy.",
+      "src": "Wollina 2019"
+     },
+     {
+      "t": "Screening for an internal tumour is recommended when many itchy ones develop abruptly.",
+      "src": "Wollina 2019"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "A stuck-on, well-demarcated lesion suggests seborrhoeic keratosis.",
+   "Bleeding, ulcerated or inflamed lesions should be sampled.",
+   "Many itchy ones appearing abruptly should prompt tumour screening."
+  ],
+  "gaps": [
+   "When the NHS funds removal of benign lesions",
+   "How to refer a lesion that might be melanoma",
+   "Which tests to use when screening for an internal cancer",
+   "How recurrence after removal is managed"
+  ],
+  "sources": [
+   "Lubis SND, Putra IB. An update on the diagnosis and treatment of seborrheic keratosis. Frontiers in Medicine. 2026. https://doi.org/10.3389/fmed.2026.1764657. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Wollina U. Recent advances in managing and understanding seborrheic keratosis. F1000Research. 2019. https://doi.org/10.12688/f1000research.18983.1. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Self-harm": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -37735,6 +54768,161 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Serotonin syndrome": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Serotonin syndrome is too much serotonin activity from medicines: look for clonus and brisk reflexes, stop every serotonergic drug, and support the patient.",
+  "steps": [
+   {
+    "h": "Too much serotonin activity",
+    "bridge": "Serotonin syndrome is an adverse drug reaction caused by too much activation of serotonin receptors.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Causes include SSRIs, monoamine oxidase inhibitors, opioids, antiemetics and illicit drugs.",
+      "src": "Francescangeli 2019"
+     },
+     {
+      "t": "Most severe cases result from an interaction between drugs that increase serotonin transmission.",
+      "src": "Hernandez 2019"
+     },
+     {
+      "t": "Tramadol can cause it when taken with other serotonergic medicines, such as SSRIs.",
+      "src": "Francescangeli 2019"
+     },
+     {
+      "t": "Linezolid is linked to it when given with serotonergic drugs, although cases are rare.",
+      "src": "SanFilippo 2023"
+     }
+    ]
+   },
+   {
+    "h": "Clonus is the clue",
+    "bridge": "Serotonin syndrome is characterised by altered mental status, neuromuscular irritability and autonomic instability.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It usually appears soon after a dose increase, a second serotonergic drug or an overdose.",
+      "src": "Hernandez 2019"
+     },
+     {
+      "t": "Hallmark signs are spontaneous myoclonus, tremor, shivering and increased tone in the legs.",
+      "src": "Hernandez 2019"
+     },
+     {
+      "t": "Mild cases also cause dilated pupils, sweating, brisk reflexes, and mild hypertension and tachycardia, usually without fever.",
+      "src": "Hernandez 2019"
+     },
+     {
+      "t": "Mild cases are easily overlooked: they may cause little more than diarrhoea and flu-like symptoms.",
+      "src": "Francescangeli 2019"
+     }
+    ]
+   },
+   {
+    "h": "Similar drug reactions",
+    "bridge": "Several drug reactions share signs with serotonin syndrome.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Serotonin syndrome tends to start abruptly; neuroleptic malignant syndrome tends to develop gradually.",
+      "src": "Hernandez 2019"
+     },
+     {
+      "t": "Brisk reflexes, dilated pupils and overactive bowels suggest serotonin syndrome.",
+      "src": "Sweileh 2024"
+     },
+     {
+      "t": "Dry, hot skin and absent bowel sounds suggest anticholinergic toxicity.",
+      "src": "Francescangeli 2019"
+     },
+     {
+      "t": "Antidepressant withdrawal does not usually cause hyperthermia or a fast heart rate.",
+      "src": "Francescangeli 2019"
+     }
+    ]
+   },
+   {
+    "h": "Diagnose at the bedside",
+    "bridge": "Serotonin syndrome is a clinical diagnosis of exclusion.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "No single test confirms it.",
+      "src": "Hernandez 2019"
+     },
+     {
+      "t": "Hunter criteria need a serotonergic drug plus clonus, mostly with other signs, or tremor with brisk reflexes.",
+      "src": "Hernandez 2019"
+     },
+     {
+      "t": "These are the most accurate criteria available.",
+      "src": "Hernandez 2019"
+     }
+    ]
+   },
+   {
+    "h": "Stop the drugs and calm the muscles",
+    "bridge": "Serotonin syndrome usually resolves after serotonergic medicines are stopped.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Stop all serotonergic drugs, stabilise vital signs and oxygen, give intravenous fluids and monitor the heart.",
+      "src": "Hernandez 2019"
+     },
+     {
+      "t": "Benzodiazepines can be used for restlessness, anxiety, myoclonus, rigidity and seizures.",
+      "src": "Poian 2023"
+     },
+     {
+      "t": "For a high temperature, cool the patient and reduce muscle activity.",
+      "src": "Poian 2023"
+     },
+     {
+      "t": "Antipyretics are not recommended: the heat comes from overactive muscle.",
+      "src": "Poian 2023"
+     }
+    ]
+   },
+   {
+    "h": "When it is severe",
+    "bridge": "Unrecognised serotonin syndrome can progress quickly.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "It can progress to muscle rigidity, severe hyperthermia and death.",
+      "src": "Francescangeli 2019"
+     },
+     {
+      "t": "Severe cases can cause seizures, rhabdomyolysis, metabolic acidosis, organ failure, widespread clotting and coma.",
+      "src": "Hernandez 2019"
+     },
+     {
+      "t": "Some authors advise cyproheptadine in severe cases if benzodiazepines fail to control symptoms.",
+      "src": "Poian 2023"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "A second serotonergic drug, such as tramadol with an SSRI, can cause serotonin syndrome.",
+   "Look for clonus and brisk reflexes.",
+   "Stop all serotonergic drugs."
+  ],
+  "gaps": [
+   "Safe gaps when switching antidepressants",
+   "When to involve intensive care",
+   "How cyproheptadine is used in the UK",
+   "Restarting an antidepressant afterwards"
+  ],
+  "sources": [
+   "Francescangeli J, Karamchandani K, Powell M et al. The Serotonin Syndrome: From Molecular Mechanisms to Clinical Practice. International Journal of Molecular Sciences. 2019. https://doi.org/10.3390/ijms20092288. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Hernandez M, Walsh M, Stead T et al. Serotonin Syndrome in the Emergency Department. Cureus. 2019. https://doi.org/10.7759/cureus.6307. Licensed under CC BY 4.0. Reworded by Mess.",
+   "SanFilippo S, Turgeon J, Michaud V et al. The Association of Serotonin Toxicity with Combination Linezolid–Serotonergic Agent Therapy: A Systematic Review and Meta-Analysis. Pharmacy. 2023. https://doi.org/10.3390/pharmacy11060182. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Sweileh WM. Neuroleptic malignant syndrome and serotonin syndrome: a comparative bibliometric analysis. Orphanet Journal of Rare Diseases. 2024. https://doi.org/10.1186/s13023-024-03227-5. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Poian LR, Chiavegatto S. Serotonin Syndrome: The Role of Pharmacology in Understanding Its Occurrence. Cureus. 2023. https://doi.org/10.7759/cureus.38897. Licensed under CC BY 3.0. Reworded by Mess."
+  ]
+ },
  "Sertraline": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -37763,7 +54951,7 @@ const DRAFTS = {
     "bridge": "People need to know what to expect.",
     "pts": [
      {
-      "t": "Common: nausea, diarrhoea, headache, dry mouth, dizziness and problems sleeping.",
+      "t": "Common: nausea, vomiting, diarrhoea, headache, dry mouth, dizziness or drowsiness, and problems sleeping.",
       "src": "NHS"
      },
      {
@@ -37801,6 +54989,10 @@ const DRAFTS = {
       "src": "Alam 2022"
      },
      {
+      "t": "Anticoagulants such as warfarin and apixaban may not mix well with it.",
+      "src": "NHS"
+     },
+     {
       "t": "SSRIs carry the highest risk of low sodium of all antidepressants, mostly in older people and early in treatment.",
       "src": "Edinoff 2021"
      }
@@ -37817,6 +55009,10 @@ const DRAFTS = {
      {
       "t": "St John's wort should not be used with sertraline.",
       "src": "NHS"
+     },
+     {
+      "t": "An MAOI with an SSRI can cause severe serotonin syndrome, which can be fatal.",
+      "src": "Poian 2023"
      },
      {
       "t": "The triad: altered mental state, neuromuscular irritability and autonomic instability.",
@@ -37847,6 +55043,10 @@ const DRAFTS = {
      {
       "t": "It should not be stopped suddenly, because this may cause withdrawal symptoms; the dose is reduced gradually.",
       "src": "NHS"
+     },
+     {
+      "t": "When switching between an MAOI and an SSRI, there should be a set gap before the new drug starts.",
+      "src": "Gao 2025"
      }
     ]
    }
@@ -37868,7 +55068,9 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Alam SM, Qasswal M, Ahsan MJ et al. Selective serotonin reuptake inhibitors increase risk of upper gastrointestinal bleeding when used with NSAIDs: a systemic review and meta-analysis. Scientific Reports. 2022. https://doi.org/10.1038/s41598-022-18654-2. Licensed under CC BY 4.0. Reworded by Mess.",
    "Hernandez M, Walsh M, Stead T et al. Serotonin Syndrome in the Emergency Department. Cureus. 2019. https://doi.org/10.7759/cureus.6307. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Contains public sector information licensed under the Open Government Licence v3.0."
+   "Poian LR, Chiavegatto S. Serotonin Syndrome: The Role of Pharmacology in Understanding Its Occurrence. Cureus. 2023. https://doi.org/10.7759/cureus.38897. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Gao K, Oruc EB, Koparal B. Pharmacological Monotherapy for Depressive Disorders: Current and Future—A Narrative Review. Medicina. 2025. https://doi.org/10.3390/medicina61040558. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Shingles": {
@@ -37962,6 +55164,10 @@ const DRAFTS = {
       "src": "Lim 2024"
      },
      {
+      "t": "Complicated shingles is treated first with intravenous aciclovir.",
+      "src": "Lim 2024"
+     },
+     {
       "t": "Eye disease: antivirals are always recommended, with referral to an ophthalmologist, especially if there are lesions on the nose.",
       "src": "Lim 2024"
      },
@@ -37982,6 +55188,10 @@ const DRAFTS = {
     "pts": [
      {
       "t": "Severe acute pain is a risk factor for post-herpetic neuralgia.",
+      "src": "Lim 2024"
+     },
+     {
+      "t": "It can be treated with amitriptyline, gabapentin or pregabalin.",
       "src": "Lim 2024"
      },
      {
@@ -38170,7 +55380,7 @@ const DRAFTS = {
       "src": "Hasanin 2024"
      },
      {
-      "t": "Established cardiogenic shock from an acute coronary syndrome: percutaneous coronary intervention, favouring the culprit lesion only, with inotropes or vasopressors for support.",
+      "t": "Established cardiogenic shock from an acute coronary syndrome: percutaneous coronary intervention, favouring the culprit lesion only, with inotropes or vasopressors, and mechanical circulatory support if necessary.",
       "src": "Giovenali 2026"
      }
     ]
@@ -38535,6 +55745,158 @@ const DRAFTS = {
    "Mawkili AA, Alghazi JH, Alqahtani AM et al. The Efficacy and Safety of Intranasal Corticosteroids in Chronic Rhinosinusitis: A Systematic Review. Cureus. 2025. https://doi.org/10.7759/cureus.87674. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Sjögren's syndrome": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "In Sjögren's syndrome the immune system attacks tear and saliva glands; test for anti-Ro, replace moisture, and investigate any new salivary gland swelling early for lymphoma.",
+  "steps": [
+   {
+    "h": "Glands under attack",
+    "bridge": "Sjögren's syndrome happens when the immune system attacks the glands that produce fluid.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Glands that make tears and saliva stop working properly.",
+      "src": "NHS"
+     },
+     {
+      "t": "Overactive B cells produce many autoantibodies, including anti-Ro and anti-La.",
+      "src": "Maleki-Fischbach 2024"
+     },
+     {
+      "t": "It is more common in women; the cause is unclear but may involve genes, hormones and infection.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Dry eyes, dry mouth, tired and aching",
+    "bridge": "In Sjögren's syndrome, almost all patients have dry eyes and a dry mouth.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Aching muscles and joints, and extreme tiredness, are common.",
+      "src": "NHS"
+     },
+     {
+      "t": "Swollen salivary glands, a lasting cough, dry skin and vaginal dryness can occur.",
+      "src": "NHS"
+     },
+     {
+      "t": "A very dry mouth may lead to difficulty swallowing, tooth decay and gum disease.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Beyond the glands",
+    "bridge": "Sjögren's syndrome can affect organs beyond the glands.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Arthritis, skin disease, neuropathy and interstitial lung disease can occur.",
+      "src": "Price 2024"
+     },
+     {
+      "t": "Distal renal tubular acidosis is associated; a low bicarbonate fits with the complete form.",
+      "src": "Price 2024"
+     }
+    ]
+   },
+   {
+    "h": "Antibodies, then a lip biopsy if unsure",
+    "bridge": "Anti-Ro antibodies play a key role in diagnosis of Sjögren's syndrome.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Antinuclear antibody should be used as the screening test.",
+      "src": "Price 2024"
+     },
+     {
+      "t": "If suspicion is strong, extractable nuclear antigen antibodies should be measured even if it is negative.",
+      "src": "Price 2024"
+     },
+     {
+      "t": "Salivary gland ultrasound can add information for or against the diagnosis.",
+      "src": "Price 2024"
+     },
+     {
+      "t": "Ultrasound may not tell it from sarcoidosis.",
+      "src": "Price 2024"
+     },
+     {
+      "t": "A lip gland biopsy should be considered when clinical and blood findings are not enough.",
+      "src": "Price 2024"
+     }
+    ]
+   },
+   {
+    "h": "Replace, stimulate, protect",
+    "bridge": "In Sjögren's syndrome, treatment replaces and stimulates secretions and prevents damage.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Regular preservative-free lubricating eye drops should be advised.",
+      "src": "Price 2024"
+     },
+     {
+      "t": "Saliva substitutes are suggested for a dry mouth.",
+      "src": "Price 2024"
+     },
+     {
+      "t": "Pilocarpine should be considered if some gland function remains.",
+      "src": "Price 2024"
+     },
+     {
+      "t": "A trial of hydroxychloroquine should be considered for significant fatigue and systemic symptoms.",
+      "src": "Price 2024"
+     },
+     {
+      "t": "Systemic steroids should not be offered routinely.",
+      "src": "Price 2024"
+     },
+     {
+      "t": "Fluoride toothpaste and proactive dental care are recommended to prevent decay.",
+      "src": "Price 2024"
+     }
+    ]
+   },
+   {
+    "h": "Lymphoma and pregnancy",
+    "bridge": "Sjögren's syndrome makes non-Hodgkin lymphoma more likely, although it is rare.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Predictors include low complement, salivary gland enlargement and lymphadenopathy.",
+      "src": "Price 2024"
+     },
+     {
+      "t": "New salivary gland swelling should be investigated early.",
+      "src": "Price 2024"
+     },
+     {
+      "t": "Maternal anti-Ro or anti-La antibodies are associated with congenital heart block in the fetus.",
+      "src": "Price 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "New salivary gland swelling in Sjögren's syndrome needs early investigation for lymphoma.",
+   "A negative antinuclear antibody does not exclude Sjögren's syndrome.",
+   "Anti-Ro antibodies in the mother are associated with congenital heart block."
+  ],
+  "gaps": [
+   "Lymphoma risk figures",
+   "Test cut-offs",
+   "Treatment of fetal heart block"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Maleki-Fischbach M, Kastsianok L, Koslow M et al. Manifestations and management of Sjögren’s disease. Arthritis Research & Therapy. 2024. https://doi.org/10.1186/s13075-024-03262-4. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Price EJ, Benjamin S, Bombardieri M et al. British Society for Rheumatology guideline on management of adult and juvenile onset Sjögren disease. Rheumatology (Oxford, England). 2024. https://doi.org/10.1093/rheumatology/keae152. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Sleep apnoea": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -38793,6 +56155,10 @@ const DRAFTS = {
     "section": "Investigations",
     "pts": [
      {
+      "t": "Anteroposterior and lateral X-rays are taken.",
+      "src": "P 2026"
+     },
+     {
       "t": "Trethowan's sign is positive when Klein's line, along the upper femoral neck, does not cross the growth plate region.",
       "src": "Pavone 2023"
      }
@@ -38989,6 +56355,163 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Soft tissue injury": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Most sprains and strains recover with protection and early movement, once a fracture, tendon rupture and compartment syndrome have been thought of.",
+  "steps": [
+   {
+    "h": "Overstretched or twisted",
+    "bridge": "Sprains and strains are common injuries of ligaments and muscles.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Common causes are not warming up, tired muscles and playing sport.",
+      "src": "NHS"
+     },
+     {
+      "t": "In the ankle, the lateral ligaments are most often hurt because they resist inward rolling.",
+      "src": "Maduka 2023"
+     },
+     {
+      "t": "The anterior talofibular ligament is the one most often affected.",
+      "src": "Maduka 2023"
+     },
+     {
+      "t": "Ligaments heal through inflammation, proliferation, and then maturation or remodelling.",
+      "src": "Maduka 2023"
+     }
+    ]
+   },
+   {
+    "h": "Sprain or break?",
+    "bridge": "Pain, swelling and bruising occur in both.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "A sprain or strain causes pain, tenderness or weakness, with swelling or bruising and trouble using the part.",
+      "src": "NHS"
+     },
+     {
+      "t": "Tenderness at one point over a bone suggests a fracture; diffuse tenderness along a muscle or ligament may suggest a strain or sprain.",
+      "src": "Rossie 2026"
+     },
+     {
+      "t": "Being unable to bear weight raises concern for a fracture, complete ligament tear or tendon rupture.",
+      "src": "Rossie 2026"
+     }
+    ]
+   },
+   {
+    "h": "The injuries that get missed",
+    "bridge": "Some serious injuries look like a simple sprain.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Achilles tendon rupture feels like being kicked from behind on push-off.",
+      "src": "Rossie 2026"
+     },
+     {
+      "t": "It is often missed because other muscles still allow weak plantarflexion.",
+      "src": "Rossie 2026"
+     },
+     {
+      "t": "In the Thompson test, no plantarflexion on squeezing the calf is highly specific for a complete rupture.",
+      "src": "Rossie 2026"
+     },
+     {
+      "t": "After a fall on an outstretched hand, snuffbox tenderness should be treated as a scaphoid fracture until proven otherwise.",
+      "src": "Rossie 2026"
+     }
+    ]
+   },
+   {
+    "h": "Who needs an X-ray?",
+    "bridge": "The Ottawa Ankle Rules guide imaging.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Pain near the malleoli needs an X-ray if there is bony tenderness at either malleolus, or inability to bear weight.",
+      "src": "Rossie 2026"
+     },
+     {
+      "t": "Midfoot pain needs one if the fifth metatarsal base or navicular is tender, or weight cannot be borne.",
+      "src": "Rossie 2026"
+     },
+     {
+      "t": "Scaphoid fractures often have normal X-rays at first.",
+      "src": "Rossie 2026"
+     },
+     {
+      "t": "If Achilles rupture is uncertain, a bedside ultrasound should be done.",
+      "src": "Rossie 2026"
+     }
+    ]
+   },
+   {
+    "h": "Protect, then move",
+    "bridge": "Early care limits swelling; movement then prevents stiffness.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Early on, heat, alcohol and massage should be avoided to help prevent swelling.",
+      "src": "NHS"
+     },
+     {
+      "t": "Paracetamol and topical ibuprofen are tried first, with oral ibuprofen if needed.",
+      "src": "NHS"
+     },
+     {
+      "t": "Once pain allows, the part should be kept moving to prevent stiffness.",
+      "src": "NHS"
+     },
+     {
+      "t": "For lateral ankle injuries, functional treatment gives better results than immobilisation.",
+      "src": "Maduka 2023"
+     },
+     {
+      "t": "Physiotherapy may help an injury that is slow to recover.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Danger signs and after-effects",
+    "bridge": "Severe pain or a change in the limb is a warning.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "A crack, a change in shape, numbness, or cold or discoloured skin needs emergency assessment and an X-ray.",
+      "src": "NHS"
+     },
+     {
+      "t": "Acute compartment syndrome causes severe muscle pain, which may be worse on stretching, with swelling and numbness.",
+      "src": "NHS"
+     },
+     {
+      "t": "Lateral ankle injuries have a high chance of lasting instability and chronic pain.",
+      "src": "Maduka 2023"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Bony tenderness at a malleolus or inability to bear weight means an ankle X-ray.",
+   "Weak plantarflexion does not rule out Achilles rupture: do the Thompson test.",
+   "For lateral ankle injuries, functional treatment gives better results than immobilisation."
+  ],
+  "gaps": [
+   "How ankle sprains are graded",
+   "Tests for the knee ligaments and menisci",
+   "Open wounds, tetanus cover and muscle haematoma"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Maduka GC, Jakusonoka R, Maduka DC et al. Conservative Management of Acute Lateral Ligaments of the Ankle Injuries: An Analytical Literature Review. Cureus. 2023. https://doi.org/10.7759/cureus.47709. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Rossie D. A Systematic Approach to the Evaluation of Acute Musculoskeletal Injuries in the Emergency Department. Cureus. 2026. https://doi.org/10.7759/cureus.111769. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Spinal cord compression": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -39170,6 +56693,154 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Spinal cord injury": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "In spinal cord injury the first damage is usually irreversible, so protect the spine, breathing and blood pressure to limit secondary injury.",
+  "steps": [
+   {
+    "h": "Two injuries, not one",
+    "bridge": "Spinal cord injury can change movement, sensation or autonomic function.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "The primary injury happens at the time of trauma and is usually irreversible; secondary injury follows from cellular and systemic processes.",
+      "src": "Valdez-Resendiz 2025"
+     },
+     {
+      "t": "Low blood flow and low oxygen worsen secondary injury.",
+      "src": "Valdez-Resendiz 2025"
+     },
+     {
+      "t": "Motor vehicle accidents are the most common traumatic cause overall; falls are the most common in elderly patients.",
+      "src": "Thomas 2022"
+     }
+    ]
+   },
+   {
+    "h": "Two kinds of shock",
+    "bridge": "Spinal shock and neurogenic shock can follow spinal cord injury together, but they are different.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Spinal shock is temporary: sudden loss of reflexes and muscle tone below the injury.",
+      "src": "Thomas 2022"
+     },
+     {
+      "t": "Suspect neurogenic shock with a cervical or upper thoracic injury, a slow heart rate and low blood pressure.",
+      "src": "Valdez-Resendiz 2025"
+     },
+     {
+      "t": "Damaged sympathetic tracts leave vagal activity unopposed.",
+      "src": "Valdez-Resendiz 2025"
+     }
+    ]
+   },
+   {
+    "h": "Can the patient breathe?",
+    "bridge": "Failure to breathe effectively is common after spinal cord injury.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The diaphragm, controlled by C3 to C5, and the intercostal muscles may be affected, with a weak cough and poor control of secretions.",
+      "src": "Thomas 2022"
+     },
+     {
+      "t": "Patients with a lesion at or above C5 are likely to need immediate intubation.",
+      "src": "Thomas 2022"
+     }
+    ]
+   },
+   {
+    "h": "Assess, then scan",
+    "bridge": "First assessment starts with airway, breathing and circulation.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Get a CT scan of the spine quickly to look for a fracture.",
+      "src": "Thomas 2022"
+     },
+     {
+      "t": "With a neurological deficit, emergency MRI looks for disc herniation, epidural haematoma, cord injury and ligament injury.",
+      "src": "Thomas 2022"
+     },
+     {
+      "t": "Children can have a cord injury without an abnormality on imaging, classically CT.",
+      "src": "Thomas 2022"
+     },
+     {
+      "t": "An injury is complete or incomplete by whether any motor or sensory function remains in the lowest sacral segments.",
+      "src": "Valdez-Resendiz 2025"
+     }
+    ]
+   },
+   {
+    "h": "Protect the cord",
+    "bridge": "Immediate management of spinal cord injury focuses on preventing further injury to the cord.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "External immobilisation is indicated first, before hospital, when spine injury is suspected.",
+      "src": "Thomas 2022"
+     },
+     {
+      "t": "Maintain normal blood volume, and use vasoactive drugs early to prevent hypotension and avoid too much fluid.",
+      "src": "Valdez-Resendiz 2025"
+     },
+     {
+      "t": "Patients with a fracture compressing the cord may benefit from early reduction or surgical decompression.",
+      "src": "Thomas 2022"
+     },
+     {
+      "t": "Steroids are not recommended for traumatic spinal cord injury.",
+      "src": "Thomas 2022"
+     }
+    ]
+   },
+   {
+    "h": "Life after injury",
+    "bridge": "Autonomic dysreflexia is a life-threatening complication of a high spinal cord injury.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "It presents with sudden severe headache, flushing and sweating above the injury, and pale, cool skin below it.",
+      "src": "Thomas 2022"
+     },
+     {
+      "t": "The most common cause is an overfull bladder.",
+      "src": "Thomas 2022"
+     },
+     {
+      "t": "Sit the patient upright to help the blood pressure fall, loosen tight clothing, and find and remove the trigger.",
+      "src": "Thomas 2022"
+     },
+     {
+      "t": "If blood pressure stays high, treat with fast-acting drugs to lower it.",
+      "src": "Thomas 2022"
+     },
+     {
+      "t": "Patients are also at increased risk of thromboembolism and high risk of pressure ulcers.",
+      "src": "Valdez-Resendiz 2025"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Low blood flow and low oxygen worsen secondary injury.",
+   "A slow heart rate with low blood pressure suggests neurogenic shock.",
+   "In autonomic dysreflexia, find and remove the trigger."
+  ],
+  "gaps": [
+   "Which patients need spinal imaging",
+   "Central, anterior and hemicord syndromes",
+   "Which drugs to use in autonomic dysreflexia",
+   "Rehabilitation and emotional support"
+  ],
+  "sources": [
+   "Valdez-Resendiz I, Salgado-Camarillo EN, Hernández-Morales F et al. Perioperative management in acute and chronic spinal cord injury, narrative review. Journal of Anesthesia, Analgesia and Critical Care. 2025. https://doi.org/10.1186/s44158-025-00252-z. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Thomas AX, Riviello JJ, Davila-Williams D et al. Pharmacologic and Acute Management of Spinal Cord Injury in Adults and Children. Current Treatment Options in Neurology. 2022. https://doi.org/10.1007/s11940-022-00720-9. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Spironolactone": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -39348,6 +57019,14 @@ const DRAFTS = {
       "src": "Comune 2024"
      },
      {
+      "t": "It bleeds easily, even after mild trauma.",
+      "src": "Comune 2024"
+     },
+     {
+      "t": "A growth that keeps hurting, itching, bleeding, crusting or scabbing should be checked by a GP.",
+      "src": "NHS"
+     },
+     {
       "t": "Nodular basal cell carcinoma instead typically looks pearly, with raised, rolled borders and often a central ulcer.",
       "src": "Sergi 2025"
      },
@@ -39362,6 +57041,10 @@ const DRAFTS = {
     "bridge": "The diagnosis is made definitively by histology.",
     "section": "Investigations",
     "pts": [
+     {
+      "t": "If a GP thinks the symptoms could be cancer, the patient may get an urgent referral to a hospital specialist.",
+      "src": "NHS"
+     },
      {
       "t": "The lesion is suspected clinically, then biopsied or excised for histology.",
       "src": "Comune 2024"
@@ -39436,6 +57119,7 @@ const DRAFTS = {
   ],
   "sources": [
    "Comune R, Ruggiero A, Portarapillo A et al. Cutaneous Squamous Cell Carcinoma: From Diagnosis to Follow-Up. Cancers. 2024. https://doi.org/10.3390/cancers16172960. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Sergi MC, Ambrogio F, Della Mura M et al. Basal Cell Carcinoma: An Old Friend with Multiple Faces. Cancers. 2025. https://doi.org/10.3390/cancers17060993. Licensed under CC BY 4.0. Reworded by Mess.",
    "Dessinioti C, Stratigos AJ. Recent Advances in the Diagnosis and Management of High-Risk Cutaneous Squamous Cell Carcinoma. Cancers. 2022. https://doi.org/10.3390/cancers14143556. Licensed under CC BY 4.0. Reworded by Mess."
   ]
@@ -39823,6 +57507,133 @@ const DRAFTS = {
    "Vergouwen MDI, Rinkel GJE. Emergency Medical Management of Aneurysmal Subarachnoid Hemorrhage. Neurocritical Care. 2023. https://doi.org/10.1007/s12028-023-01757-7. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Subconjunctival haemorrhage": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Subconjunctival haemorrhage is a painless red patch that usually clears without treatment; look for injury, hypertension and a bleeding tendency.",
+  "steps": [
+   {
+    "h": "A burst vessel under the conjunctiva",
+    "bridge": "Subconjunctival haemorrhage is caused by rupture of a conjunctival vessel.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Most come from spontaneous rupture of a vessel, with or without an obvious cause.",
+      "src": "Hu 2015"
+     },
+     {
+      "t": "Local trauma is one of the most common causes.",
+      "src": "Hu 2015"
+     },
+     {
+      "t": "Other local causes: acute conjunctival inflammation, tumours, eye surgery and contact lens use.",
+      "src": "Chiang 2021"
+     },
+     {
+      "t": "Major risk factors for the non-traumatic form: hypertension, purpura and thrombocytopenia, and use of aspirin.",
+      "src": "Hu 2015"
+     }
+    ]
+   },
+   {
+    "h": "A flat, painless red patch",
+    "bridge": "It typically causes sudden but painless redness of the eye.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The haemorrhage is usually flat, with sharply defined edges.",
+      "src": "Hu 2015"
+     },
+     {
+      "t": "It seldom reduces visual acuity.",
+      "src": "Chiang 2021"
+     },
+     {
+      "t": "It usually turns from red to orange and yellow as the blood is broken down and absorbed.",
+      "src": "Hu 2015"
+     }
+    ]
+   },
+   {
+    "h": "Is it another red eye?",
+    "bridge": "Pain, a change in sight or an injury points to something more serious.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "A red eye with a change in sight, or pain on looking at light, needs emergency care.",
+      "src": "NHS"
+     },
+     {
+      "t": "So does a red eye with severe headache and nausea, or with one pupil bigger than the other.",
+      "src": "NHS"
+     },
+     {
+      "t": "A red eye after an injury or a chemical splash also needs emergency care.",
+      "src": "NHS"
+     },
+     {
+      "t": "People who wear contact lenses should have an urgent appointment, because they could have an eye infection.",
+      "src": "NHS"
+     },
+     {
+      "t": "Acute haemorrhagic conjunctivitis can cause these haemorrhages, with watery discharge.",
+      "src": "Muto 2023"
+     }
+    ]
+   },
+   {
+    "h": "Blood pressure and bleeding",
+    "bridge": "A small proportion are linked to bleeding disorders, antithrombotic drugs or vascular disease.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Look for unnoticed hypertension and bleeding disorders, especially if it persists or recurs.",
+      "src": "Hu 2015"
+     },
+     {
+      "t": "If a spontaneous haemorrhage soon recurs, the doctor should check clotting tests.",
+      "src": "Chiang 2021"
+     },
+     {
+      "t": "For someone taking aspirin or an anticoagulant, the prescriber should be consulted about the drug and its dose.",
+      "src": "Hu 2015"
+     }
+    ]
+   },
+   {
+    "h": "Reassure and explain",
+    "bridge": "Subconjunctival haemorrhage normally needs no treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "It usually has a benign course and clears without treatment.",
+      "src": "Kul 2017"
+     },
+     {
+      "t": "It often causes considerable alarm, although its course is benign.",
+      "src": "Hu 2015"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Sudden but painless redness with sharply defined edges is typical.",
+   "A red eye with a change in sight or after an injury needs emergency care.",
+   "Look for unnoticed hypertension and bleeding disorders, especially if it persists or recurs."
+  ],
+  "gaps": [
+   "Which tests, if any, are needed after a first episode",
+   "When an anticoagulant should be stopped or its dose changed",
+   "Which signs after a head injury suggest a skull fracture"
+  ],
+  "sources": [
+   "Hu D, Mou C, Chao S et al. Incidence of Non-Traumatic Subconjunctival Hemorrhage in a Nationwide Study in Taiwan from 2000 to 2011. PLoS ONE. 2015. https://doi.org/10.1371/journal.pone.0132762. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Chiang P, Lai J, Chiang Y et al. Association Between Subconjunctival Hemorrhage and Acute Coronary Syndrome: A 14-Year Nationwide Population-Based Cohort Study. Frontiers in Cardiovascular Medicine. 2021. https://doi.org/10.3389/fcvm.2021.728570. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Muto T, Imaizumi S, Kamoi K et al. Viral Conjunctivitis. Viruses. 2023. https://doi.org/10.3390/v15030676. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Kul S, Sayın MR. Bilateral subconjunctival hemorrhage secondary to abciximab use: case report. São Paulo Medical Journal. 2017. https://doi.org/10.1590/1516-3180.2017.0182150717. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Subdural haematoma": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -40143,6 +57954,166 @@ const DRAFTS = {
    "Ljubisavljevic S, Ljubisavljevic M, Damjanovic R et al. A Descriptive Review of Medication-Overuse Headache: From Pathophysiology to the Comorbidities. Brain Sciences. 2023. https://doi.org/10.3390/brainsci13101408. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Superior vena cava obstruction": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Superior vena cava obstruction raises venous pressure in the upper body; it is most often caused by cancer in the chest, so relieve the blockage and find the cause.",
+  "steps": [
+   {
+    "h": "A blocked vein",
+    "bridge": "Superior vena cava obstruction causes a recognisable group of symptoms and signs.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "In cancer, the vein can be blocked by tumour inside it, pressure from outside or thrombosis.",
+      "src": "Patriarcheas 2022"
+     },
+     {
+      "t": "The features come from raised venous pressure in the upper body.",
+      "src": "Patriarcheas 2022"
+     },
+     {
+      "t": "Pressure also rises in collateral veins, which form another route back to the right atrium.",
+      "src": "Patriarcheas 2022"
+     }
+    ]
+   },
+   {
+    "h": "What blocks it",
+    "bridge": "The most common cause of superior vena cava obstruction is cancer within the chest.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Most malignant cases are lung cancer or non-Hodgkin lymphoma.",
+      "src": "Patriarcheas 2022"
+     },
+     {
+      "t": "It is more common in patients with small cell lung cancer, but non-small cell lung cancer causes more cases overall.",
+      "src": "Patriarcheas 2022"
+     },
+     {
+      "t": "Non-malignant cases now arise from thrombosis around devices such as catheters and pacemakers.",
+      "src": "Patriarcheas 2022"
+     },
+     {
+      "t": "It can be the first presentation of an undiagnosed cancer.",
+      "src": "Patriarcheas 2022"
+     }
+    ]
+   },
+   {
+    "h": "Swollen face, full veins",
+    "bridge": "The presentation depends on how fast and how completely the vein is blocked.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Common: swelling of the face or neck, breathlessness, head fullness, cough, distended chest and neck veins, swollen arms, and dizziness worse on bending.",
+      "src": "Patriarcheas 2022"
+     },
+     {
+      "t": "Symptoms generally get worse when lying flat.",
+      "src": "Shah 2023"
+     },
+     {
+      "t": "More severe obstruction: upper body cyanosis, hoarseness, stridor, headache, visual change, confusion or syncope.",
+      "src": "Patriarcheas 2022"
+     },
+     {
+      "t": "The level, speed and degree of obstruction matter, and so does how extensive the collateral veins are.",
+      "src": "Patriarcheas 2022"
+     }
+    ]
+   },
+   {
+    "h": "Image, then get tissue",
+    "bridge": "Confirming superior vena cava obstruction requires imaging.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "A chest X-ray can show indirect signs: a widened mediastinum, pleural effusion, lung masses or enlarged right hilar nodes.",
+      "src": "Patriarcheas 2022"
+     },
+     {
+      "t": "Contrast-enhanced CT is the most helpful: it shows the extent and collaterals, and separates outside compression from thrombosis.",
+      "src": "Patriarcheas 2022"
+     },
+     {
+      "t": "Duplex ultrasound can find thrombus in the jugular, subclavian and axillary veins, but cannot show the superior vena cava adequately.",
+      "src": "Shah 2023"
+     },
+     {
+      "t": "A biopsy taken after radiotherapy is sometimes unable to give the diagnosis.",
+      "src": "Patriarcheas 2022"
+     }
+    ]
+   },
+   {
+    "h": "First measures",
+    "bridge": "Raising the head should be the initial measure in all patients with superior vena cava obstruction.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Raising the head reduces head and neck swelling.",
+      "src": "Patriarcheas 2022"
+     },
+     {
+      "t": "Laryngeal or cerebral oedema is rare but life-threatening: stabilise airway, breathing and circulation, and urgently reopen the vein.",
+      "src": "Patriarcheas 2022"
+     },
+     {
+      "t": "Glucocorticoids can be effective in steroid-sensitive cancers such as lymphoma and thymoma.",
+      "src": "Patriarcheas 2022"
+     },
+     {
+      "t": "A biopsy should come before treatment, because the obstruction can be the first sign of an undiagnosed cancer.",
+      "src": "Patriarcheas 2022"
+     },
+     {
+      "t": "Loop diuretics have no clear evidence of benefit: the problem is obstruction, not fluid overload.",
+      "src": "Patriarcheas 2022"
+     }
+    ]
+   },
+   {
+    "h": "Reopen the vein, treat the cause",
+    "bridge": "Treatment relieves the obstruction and treats the disease behind it.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Endovascular therapy should be considered the standard for symptomatic cancer-related obstruction with short to medium life expectancy.",
+      "src": "Patriarcheas 2022"
+     },
+     {
+      "t": "It relieves symptoms faster than radiotherapy, which is no longer considered the best option.",
+      "src": "Patriarcheas 2022"
+     },
+     {
+      "t": "If not life-threatening, chemotherapy can effectively relieve symptoms in sensitive cancers, such as small cell lung cancer, lymphoma or germ cell tumours.",
+      "src": "Patriarcheas 2022"
+     },
+     {
+      "t": "With thrombosis, mild symptoms or incomplete clot can be managed with anticoagulation alone; offer thrombectomy to highly symptomatic patients.",
+      "src": "Shah 2023"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Cancer within the chest is the most common cause of superior vena cava obstruction.",
+   "Contrast-enhanced CT is the most helpful imaging.",
+   "Stridor or confusion suggests severe obstruction."
+  ],
+  "gaps": [
+   "Dose and length of a steroid course",
+   "Bedside tests such as raising both arms",
+   "Anticoagulation after a stent",
+   "Palliative care and what to tell the patient"
+  ],
+  "sources": [
+   "Patriarcheas V, Grammoustianou M, Ptohis N et al. Malignant Superior Vena Cava Syndrome: State of the Art. Cureus. 2022. https://doi.org/10.7759/cureus.20924. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Shah RP, Bolaji O, Duhan S et al. Superior Vena Cava Syndrome: An Umbrella Review. Cureus. 2023. https://doi.org/10.7759/cureus.42227. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Syncope": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -40159,6 +58130,10 @@ const DRAFTS = {
      },
      {
       "t": "Vasovagal syncope is the most common cause at every age.",
+      "src": "Hatoum 2021"
+     },
+     {
+      "t": "Orthostatic hypotension is another common cause; patients should be referred for expert assessment.",
       "src": "Hatoum 2021"
      },
      {
@@ -40244,6 +58219,10 @@ const DRAFTS = {
      {
       "t": "Reflex and orthostatic syncope can be managed after discharge, with education and lifestyle advice.",
       "src": "Boel 2026"
+     },
+     {
+      "t": "Vasovagal syncope: explain it, reassure, advise on triggers, and change or stop medicines that may be responsible.",
+      "src": "Williford 2018"
      },
      {
       "t": "Counter-pressure manoeuvres are recommended when the warning is long enough.",
@@ -40426,6 +58405,161 @@ const DRAFTS = {
    "Ciccarese G, Facciorusso A, Mastrolonardo M et al. Atypical Manifestations of Syphilis: A 10-Year Retrospective Study. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13061603. Licensed under CC BY 4.0. Reworded by Mess.",
    "Villarreal DD, Babalola CM. Expanding Horizons in Syphilis Treatment: Challenges, Advances, and Opportunities for Alternative Antibiotics. Current HIV/AIDS Reports. 2025. https://doi.org/10.1007/s11904-025-00725-4. Licensed under CC BY 4.0. Reworded by Mess.",
    "Amo‐Tachie S. Neurosyphilis: Discussing the Diagnostic Challenges. Clinical Case Reports. 2025. https://doi.org/10.1002/ccr3.70504. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Systemic sclerosis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Systemic sclerosis scars skin and organs and damages small vessels; screen lungs, heart and kidneys, avoid high-dose steroids, and give an ACE inhibitor at once in renal crisis.",
+  "steps": [
+   {
+    "h": "Scarring and small vessel damage",
+    "bridge": "Systemic sclerosis is an autoimmune disease with small vessel damage and fibrosis.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Overactive immunity is thought to make connective tissue cells produce too much collagen.",
+      "src": "NHS"
+     },
+     {
+      "t": "It mostly affects women, and can involve internal organs as well as skin.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Limited or diffuse",
+    "bridge": "Systemic sclerosis is limited or diffuse, depending on the skin involved.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Limited disease usually affects only the hands, lower arms, feet, lower legs and face.",
+      "src": "NHS"
+     },
+     {
+      "t": "Diffuse disease can affect skin anywhere and is more likely to affect internal organs.",
+      "src": "NHS"
+     },
+     {
+      "t": "Localised scleroderma, or morphoea, mostly affects the skin.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Fingers, skin and gullet",
+    "bridge": "Almost all patients with systemic sclerosis have Raynaud's phenomenon, typically first.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It is typically the first sign, sometimes many years before organ involvement.",
+      "src": "Maciejewska 2022"
+     },
+     {
+      "t": "Limited disease causes thick skin, red spots, lumps under the skin, heartburn and dysphagia.",
+      "src": "NHS"
+     },
+     {
+      "t": "Diffuse disease can also cause weight loss, fatigue and joint stiffness.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Antibodies and yearly screening",
+    "bridge": "In systemic sclerosis, antibodies predict which organs are at risk.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Anticentromere antibodies go with limited or no skin involvement.",
+      "src": "Almaabdi 2023"
+     },
+     {
+      "t": "Anti-topoisomerase antibodies go with diffuse disease and severe pulmonary fibrosis.",
+      "src": "Almaabdi 2023"
+     },
+     {
+      "t": "Anti-RNA polymerase antibodies are strongly associated with renal crisis.",
+      "src": "Cole 2022"
+     },
+     {
+      "t": "Annual screening for pulmonary arterial hypertension uses echocardiography and pulmonary function tests.",
+      "src": "Syed Gaggatur 2021"
+     },
+     {
+      "t": "Lung screening includes pulmonary function tests and high-resolution CT.",
+      "src": "Syed Gaggatur 2021"
+     },
+     {
+      "t": "Blood pressure, urine and creatinine should be checked at routine reviews.",
+      "src": "Cole 2022"
+     }
+    ]
+   },
+   {
+    "h": "Treat each organ",
+    "bridge": "There is no cure for systemic sclerosis, so treatment aims to relieve symptoms and treat complications.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Symptomatic reflux must be treated with a proton pump inhibitor.",
+      "src": "Hachulla 2021"
+     },
+     {
+      "t": "Lung disease is typically treated with immunosuppressants such as mycophenolate.",
+      "src": "Syed Gaggatur 2021"
+     },
+     {
+      "t": "High-dose glucocorticoids are avoided, particularly in early diffuse disease, because of renal crisis.",
+      "src": "Cole 2022"
+     }
+    ]
+   },
+   {
+    "h": "Renal crisis and lung disease",
+    "bridge": "Scleroderma renal crisis classically presents with accelerated hypertension and acute kidney injury.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Narrowed renal vessels keep the renin-angiotensin-aldosterone system active, which raises blood pressure.",
+      "src": "Cole 2022"
+     },
+     {
+      "t": "A normal blood pressure does not exclude it.",
+      "src": "Cole 2022"
+     },
+     {
+      "t": "An ACE inhibitor should be started as soon as it is diagnosed.",
+      "src": "Cole 2022"
+     },
+     {
+      "t": "It should not be stopped if creatinine goes on rising.",
+      "src": "Cole 2022"
+     },
+     {
+      "t": "Most deaths are caused by pulmonary hypertension and interstitial lung disease.",
+      "src": "Syed Gaggatur 2021"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "In systemic sclerosis, new high blood pressure with a rising creatinine is renal crisis until proven otherwise.",
+   "An ACE inhibitor is started at once in scleroderma renal crisis and is not stopped if creatinine rises.",
+   "In early diffuse systemic sclerosis, avoid high-dose steroids."
+  ],
+  "gaps": [
+   "Survival figures",
+   "Preventive ACE inhibitors",
+   "Antifibrotic and biological drugs"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Maciejewska M, Sikora M, Maciejewski C et al. Raynaud’s Phenomenon with Focus on Systemic Sclerosis. Journal of Clinical Medicine. 2022. https://doi.org/10.3390/jcm11092490. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Almaabdi K, Ahmad Z, Johnson SR. Advanced Autoantibody Testing in Systemic Sclerosis. Diagnostics. 2023. https://doi.org/10.3390/diagnostics13050851. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Cole A, Ong VH, Denton CP. Renal Disease and Systemic Sclerosis: an Update on Scleroderma Renal Crisis. Clinical Reviews in Allergy & Immunology. 2022. https://doi.org/10.1007/s12016-022-08945-x. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Syed Gaggatur N, Sange AH, Srinivas N et al. Systemic Sclerosis: Highlighting Respiratory Complications and Significance of Early Screening. Cureus. 2021. https://doi.org/10.7759/cureus.17291. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Hachulla E, Agard C, Allanore Y et al. French recommendations for the management of systemic sclerosis. Orphanet Journal of Rare Diseases. 2021. https://doi.org/10.1186/s13023-021-01844-y. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Tamsulosin": {
@@ -41036,6 +59170,166 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Tetanus": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Tetanus is caused by a toxin that blocks inhibitory nerves, giving lockjaw and spasms; it is diagnosed clinically and treated as an emergency.",
+  "steps": [
+   {
+    "h": "From wound to spasm",
+    "bridge": "Tetanus is caused by a neurotoxin from Clostridium tetani, whose spores are widespread in soil and animal faeces.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Infection starts when spores enter a contaminated wound.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "It is more likely after incomplete vaccination, or with a wound that is large, deep, very dirty or has something stuck in it.",
+      "src": "NHS"
+     },
+     {
+      "t": "It may also follow injecting drug use or abdominal surgery, and sometimes no wound is reported.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "The toxin travels along motor nerves to the central nervous system and blocks release of glycine and GABA, causing spastic paralysis.",
+      "src": "Popoff 2026"
+     }
+    ]
+   },
+   {
+    "h": "Lockjaw and spasms",
+    "bridge": "Without glycine and GABA to restrain them, muscles contract and go into spasm.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Lockjaw, sustained contractions and spasms may lead to difficulty swallowing, an arched back and a rigid abdomen.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Fever, sweating and a fast heartbeat can occur too.",
+      "src": "NHS"
+     },
+     {
+      "t": "Consciousness is not affected.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Localised tetanus causes stiffness and spasms around the infected site only, and may become generalised.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Botulism, by contrast, causes flaccid paralysis.",
+      "src": "Popoff 2026"
+     }
+    ]
+   },
+   {
+    "h": "A clinical diagnosis",
+    "bridge": "Tetanus is primarily a clinical diagnosis.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Treatment must not be delayed for laboratory results; serum should be taken before immunoglobulin is given.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Tissue removed from the wound is the best sample for culture and PCR.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "A negative wound test or a protective antibody level does not rule out tetanus.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "Emergency treatment",
+    "bridge": "Tetanus needs immediate hospital treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Management includes early wound debridement, antibiotics active against anaerobes, and intravenous immunoglobulin.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Supportive care includes benzodiazepines for spasms, ventilation support and nursing in a quiet room.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "A vaccine dose should follow as soon as possible, so that the patient makes their own antibodies.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Suspected localised tetanus should be treated as a clinical case, not as a simple wound.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Suspected cases must be reported, because tetanus is notifiable.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "What makes it dangerous",
+    "bridge": "Severe tetanus threatens breathing and circulation.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Severe spasms may cause breathing difficulty, and autonomic instability is typical of generalised disease.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "The tetanus-prone wound",
+    "bridge": "Most patients in the emergency department have a wound, not tetanus, and the aim is prevention.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Tetanus-prone wounds include punctures, foreign bodies, compound fractures, certain animal bites, and wounds or burns with sepsis.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Heavy contamination, for example with soil or manure, or a lot of devitalised tissue makes the wound high risk.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "All wounds need thorough cleaning; high-risk ones also need surgical removal of devitalised tissue.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "High-risk wound: intramuscular tetanus immunoglobulin should be considered for people not well protected by past vaccination.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "If vaccination is uncertain or inadequate, the patient is given a vaccine dose and immunoglobulin at a different site.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Full vaccination is the best way to prevent tetanus.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Treatment starts on clinical suspicion, before any laboratory result.",
+   "A normal antibody level or a negative PCR does not exclude tetanus.",
+   "After a tetanus-prone wound, vaccination history decides what is given."
+  ],
+  "gaps": [
+   "Immunoglobulin doses",
+   "Booster timing by age and last dose",
+   "Recovery and rehabilitation"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Popoff MR. Advances in Clostridial Neurotoxins: Passage of the Intestinal Barrier and Targeting of Specific Neuronal Cells. Toxins. 2026. https://doi.org/10.3390/toxins18010035. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Thiamine": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -41151,6 +59445,164 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Kaye AD, Staser AN, Mccollins TS et al. Delirium Tremens: A Review of Clinical Studies. Cureus. 2024. https://doi.org/10.7759/cureus.57601. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Thyroid cancer": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Thyroid cancer is usually a painless hard lump: ultrasound guides needle sampling, surgery is the main treatment, and stridor needs an immediate opinion.",
+  "steps": [
+   {
+    "h": "A lump in the neck",
+    "bridge": "Thyroid nodules are common, but thyroid cancer is rare.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The lump usually feels hard, slowly gets bigger and is not painful.",
+      "src": "NHS"
+     },
+     {
+      "t": "Other symptoms: a hoarse voice, difficulty swallowing or breathing, and pain or pressure in the neck.",
+      "src": "NHS"
+     },
+     {
+      "t": "It is more common in women, and may be more likely with an affected close relative or past radiation, especially in childhood.",
+      "src": "NHS"
+     },
+     {
+      "t": "Papillary thyroid cancer is the most common type.",
+      "src": "Nylén 2020"
+     }
+    ]
+   },
+   {
+    "h": "Who to refer",
+    "bridge": "Some features of a nodule are linked to a higher risk of malignancy.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "They include a firm or fixed nodule, rapid growth, vocal cord paralysis, enlarged lymph nodes, neck irradiation and a family history.",
+      "src": "Mitchell 2016"
+     },
+     {
+      "t": "A voice change, a nodule in a child, neck lymph nodes or a painless mass growing over weeks needs an urgent opinion.",
+      "src": "Mitchell 2016"
+     },
+     {
+      "t": "Stridor or other airway compromise should have an immediate opinion.",
+      "src": "Mitchell 2016"
+     }
+    ]
+   },
+   {
+    "h": "Ultrasound, then needle",
+    "bridge": "Ultrasound of the nodule should be used to decide whether further tests are needed.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Recommended first tests include thyroid-stimulating hormone and ultrasound.",
+      "src": "Mitchell 2016"
+     },
+     {
+      "t": "Fine needle aspiration cytology should be considered for nodules that look suspicious.",
+      "src": "Mitchell 2016"
+     },
+     {
+      "t": "Serum thyroglobulin should not be used at this stage.",
+      "src": "Mitchell 2016"
+     },
+     {
+      "t": "Most people with follicular cancer have no firm diagnosis at the first operation.",
+      "src": "Mitchell 2016"
+     }
+    ]
+   },
+   {
+    "h": "Surgery and radioactive iodine",
+    "bridge": "Surgery is the most common treatment for thyroid cancer.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Hemithyroidectomy may be a diagnostic operation after indeterminate cytology.",
+      "src": "Mitchell 2016"
+     },
+     {
+      "t": "Radioactive iodine may be used to kill remaining cells, or to treat cancer that has come back or spread.",
+      "src": "NHS"
+     },
+     {
+      "t": "Exclude pregnancy before giving it.",
+      "src": "Mitchell 2016"
+     },
+     {
+      "t": "After the thyroid is removed, people usually need hormone tablets, which can also help stop the cancer coming back.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Medullary and anaplastic cancer",
+    "bridge": "Medullary thyroid cancer arises from parafollicular C cells, which produce calcitonin.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Flushing and loose stools or diarrhoea suggest it.",
+      "src": "Mitchell 2016"
+     },
+     {
+      "t": "Before surgery, everyone should have serum calcitonin and biochemical screening for phaeochromocytoma.",
+      "src": "Mitchell 2016"
+     },
+     {
+      "t": "Everyone with this cancer must have genetic testing for RET mutations, because some cases are familial.",
+      "src": "Mitchell 2016"
+     },
+     {
+      "t": "Anaplastic cancer often presents as a rapidly enlarging mass in a long-standing goitre, and its prognosis is poor.",
+      "src": "Mitchell 2016"
+     }
+    ]
+   },
+   {
+    "h": "After treatment",
+    "bridge": "Long-term prognosis in differentiated thyroid cancer is excellent.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "After thyroidectomy, calcium should be checked soon, and hypocalcaemia treated.",
+      "src": "Mitchell 2016"
+     },
+     {
+      "t": "A voice problem that persists should be investigated.",
+      "src": "Mitchell 2016"
+     },
+     {
+      "t": "After total thyroidectomy and radioactive iodine, a rising thyroglobulin is highly suspicious of recurrence.",
+      "src": "Mitchell 2016"
+     },
+     {
+      "t": "Long-term TSH suppression can cause atrial fibrillation and osteoporosis.",
+      "src": "Mitchell 2016"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Stridor or other airway compromise should have an immediate opinion.",
+   "Ultrasound of the nodule should be used to decide whether further tests are needed.",
+   "Before surgery for medullary thyroid cancer, everyone should have biochemical screening for phaeochromocytoma."
+  ],
+  "gaps": [
+   "What tumour size needs total thyroidectomy",
+   "How far to suppress thyroid-stimulating hormone, and for how long",
+   "Which targeted drugs to use in advanced disease"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Nylén C, Mechera R, Maréchal-Ross I et al. Molecular Markers Guiding Thyroid Cancer Management. Cancers. 2020. https://doi.org/10.3390/cancers12082164. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Mitchell AL, Gandhi A, Scott-Coombes D et al. Management of thyroid cancer: United Kingdom National Multidisciplinary Guidelines. The Journal of Laryngology and Otology. 2016. https://doi.org/10.1017/S0022215116000578. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
@@ -41382,6 +59834,448 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Toxic megacolon": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Severe colitis with a dilated colon and systemic toxicity is an emergency; treat hard, stop drugs that slow the bowel, and involve surgeons at once.",
+  "steps": [
+   {
+    "h": "Colitis turned dangerous",
+    "bridge": "Toxic megacolon is a rare but severe, potentially fatal complication of colonic inflammation.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It is a severe complication of acute severe ulcerative colitis.",
+      "src": "Pillay 2024"
+     },
+     {
+      "t": "In Clostridioides difficile infection, it marks fulminant disease.",
+      "src": "Rotondo 2026"
+     },
+     {
+      "t": "It may develop in shigellosis, particularly in young children, older adults, and malnourished or immunocompromised people.",
+      "src": "Rotondo 2026"
+     }
+    ]
+   },
+   {
+    "h": "What tips the colon over",
+    "bridge": "Some drugs and low electrolytes can promote dilatation in severe colitis.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Stop anticholinergic, anti-diarrhoeal and opioid drugs, because they can precipitate dilatation.",
+      "src": "Rosiou 2021"
+     },
+     {
+      "t": "Correct low potassium and low magnesium, because they can promote toxic dilatation.",
+      "src": "Rosiou 2021"
+     },
+     {
+      "t": "Constipation from clozapine can cause obstruction, perforation, toxic megacolon and death.",
+      "src": "Dell’Osso 2024"
+     }
+    ]
+   },
+   {
+    "h": "See the dilated colon",
+    "bridge": "Imaging shows the dilated colon of toxic megacolon.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "In acute severe ulcerative colitis, a plain X-ray should be requested on admission and repeated to monitor.",
+      "src": "Rosiou 2021"
+     },
+     {
+      "t": "Infection such as Clostridioides difficile should be excluded before steroids are given.",
+      "src": "Pillay 2024"
+     },
+     {
+      "t": "CT plays a vital role in detecting complications, especially perforation.",
+      "src": "Rosiou 2021"
+     },
+     {
+      "t": "The transverse colon is the area of greatest concern; in obstruction, it is the caecum.",
+      "src": "De Simone 2021"
+     },
+     {
+      "t": "Stool should be sent early for culture and Clostridioides difficile toxin.",
+      "src": "Rosiou 2021"
+     }
+    ]
+   },
+   {
+    "h": "Treat hard, together",
+    "bridge": "Toxic megacolon needs medical and surgical teams working together.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Medical treatment such as fluids and transfusion should be aggressive and timely.",
+      "src": "De Simone 2021"
+     },
+     {
+      "t": "In acute severe ulcerative colitis, intravenous corticosteroids are the cornerstone.",
+      "src": "Rosiou 2021"
+     },
+     {
+      "t": "Prophylactic low molecular weight heparin is advised unless contraindicated; rectal bleeding is not a contraindication.",
+      "src": "Rosiou 2021"
+     },
+     {
+      "t": "In fulminant Clostridioides difficile infection with toxic megacolon, early surgical consultation is essential.",
+      "src": "Rotondo 2026"
+     }
+    ]
+   },
+   {
+    "h": "Know when to operate",
+    "bridge": "Surgery for toxic megacolon should not be delayed in someone critically ill.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "It is mandatory with perforation, massive bleeding, clinical deterioration or signs of shock.",
+      "src": "De Simone 2021"
+     },
+     {
+      "t": "People taking steroids may not show typical features of perforation, so image again if they get worse.",
+      "src": "Kuriakose Kuzhiyanjal 2024"
+     },
+     {
+      "t": "In acute severe ulcerative colitis, the operation of choice is total or subtotal colectomy with an end ileostomy.",
+      "src": "Rosiou 2021"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Toxic megacolon means a dilated colon and a systemically unwell patient.",
+   "Opioids and anti-diarrhoeal drugs can make a severely inflamed colon dilate.",
+   "Perforation, massive bleeding, shock or deterioration means surgery."
+  ],
+  "gaps": [
+   "Which signs define systemic toxicity",
+   "Which antibiotics to give when the cause is not known",
+   "Steroid and rescue drug doses in severe ulcerative colitis"
+  ],
+  "sources": [
+   "Pillay L, Selvarajah J, Andrew B et al. Future of Acute Severe Ulcerative Colitis—A Narrative Review. Journal of Clinical Medicine. 2024. https://doi.org/10.3390/jcm13247723. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Rotondo R, Cicchetti P, Olivelli S et al. Antibiotic Therapy in Acute Infectious Diarrhea and Clostridioides difficile Infection: Clinical Indications, Antimicrobial Stewardship, and Evidence Gaps. Antibiotics. 2026. https://doi.org/10.3390/antibiotics15100957. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Rosiou K, Selinger CP. Acute severe ulcerative colitis: management advice for internal medicine and emergency physicians. Internal and Emergency Medicine. 2021. https://doi.org/10.1007/s11739-021-02704-0. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Dell’Osso L, Bonelli C, Nardi B et al. Rethinking Clozapine: Lights and Shadows of a Revolutionary Drug. Brain Sciences. 2024. https://doi.org/10.3390/brainsci14010103. Licensed under CC BY 4.0. Reworded by Mess.",
+   "De Simone B, Davies J, Chouillard E et al. WSES-AAST guidelines: management of inflammatory bowel disease in the emergency setting. World Journal of Emergency Surgery: WJES. 2021. https://doi.org/10.1186/s13017-021-00362-3. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Kuriakose Kuzhiyanjal AJ, Limdi JK. Management of acute severe ulcerative colitis—an update for generalist and specialist clinicians. British Medical Bulletin. 2024. https://doi.org/10.1093/bmb/ldae006. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Toxic shock syndrome": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Toxic shock syndrome is sudden shock caused by a bacterial toxin; treatment is resuscitation, removing the source, and antibiotics that kill bacteria and stop toxin production.",
+  "steps": [
+   {
+    "h": "A toxin that overstimulates T cells",
+    "bridge": "Toxic shock syndrome is nearly always caused by toxin-producing Staphylococcus aureus or Streptococcus pyogenes.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "A superantigen binds T cell receptors and MHC class II outside the usual site, activating many T cells at once.",
+      "src": "Atchade 2024"
+     },
+     {
+      "t": "The massive cytokine release causes leaky capillaries, low blood pressure, clotting activation and organ failure.",
+      "src": "Atchade 2024"
+     }
+    ]
+   },
+   {
+    "h": "Where it starts",
+    "bridge": "The source may be a vagina, a wound or a deep soft tissue infection.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It can follow tampon, menstrual cup, diaphragm or cap use, childbirth, or an infected cut, wound, boil or burn.",
+      "src": "NHS"
+     },
+     {
+      "t": "The non-menstrual staphylococcal form most often follows surgery, even a fairly simple procedure.",
+      "src": "Atchade 2024"
+     },
+     {
+      "t": "The streptococcal form is most often linked to a necrotising soft tissue infection.",
+      "src": "Atchade 2024"
+     }
+    ]
+   },
+   {
+    "h": "Recognising it",
+    "bridge": "It can come on quickly and look like flu or gastroenteritis.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Symptoms include fever, muscle aches and a raised rash that feels like sandpaper.",
+      "src": "NHS"
+     },
+     {
+      "t": "There may be vomiting, diarrhoea, dizziness, confusion, and bright red eyes, tongue, palms or soles.",
+      "src": "NHS"
+     },
+     {
+      "t": "Severe pain with a nearly normal examination should raise suspicion of the streptococcal form.",
+      "src": "Schmitz 2018"
+     },
+     {
+      "t": "That form is often first mistaken for deep vein thrombosis, limb ischaemia, gastroenteritis, peritonitis or meningitis.",
+      "src": "Schmitz 2018"
+     },
+     {
+      "t": "Peeling of the palms and soles comes late in the staphylococcal form.",
+      "src": "Atchade 2024"
+     }
+    ]
+   },
+   {
+    "h": "Looking for the source",
+    "bridge": "No routine bedside test can detect the toxins in blood.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "In menstrual disease, a vaginal or cervical sample must be taken to look for S. aureus.",
+      "src": "Atchade 2024"
+     },
+     {
+      "t": "Published menstrual cases have had negative blood cultures.",
+      "src": "Atchade 2024"
+     },
+     {
+      "t": "CT or MRI is usually useful to find a soft tissue source and to separate skin infection from fasciitis.",
+      "src": "Schmitz 2018"
+     },
+     {
+      "t": "Streptococcal disease often causes kidney failure, liver failure and disseminated intravascular coagulation.",
+      "src": "Atchade 2024"
+     }
+    ]
+   },
+   {
+    "h": "Emergency treatment",
+    "bridge": "Toxic shock syndrome needs urgent hospital treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Resuscitation starts at once as for septic shock: fluids, early vasopressors and organ support if needed.",
+      "src": "Atchade 2024"
+     },
+     {
+      "t": "A tampon, cup or intrauterine device must be removed as soon as possible.",
+      "src": "Atchade 2024"
+     },
+     {
+      "t": "Intravenous bactericidal antibiotics that cover Gram-positive cocci must be given as soon as possible.",
+      "src": "Atchade 2024"
+     },
+     {
+      "t": "In streptococcal disease, clindamycin is usually added because it blocks protein synthesis and so may reduce toxin production.",
+      "src": "Schmitz 2018"
+     },
+     {
+      "t": "Non-menstrual and streptococcal disease needs urgent surgery to explore the site, remove dead tissue and drain abscesses.",
+      "src": "Atchade 2024"
+     },
+     {
+      "t": "The benefit of intravenous immunoglobulin is still uncertain.",
+      "src": "Atchade 2024"
+     }
+    ]
+   },
+   {
+    "h": "Outcome and recurrence",
+    "bridge": "Streptococcal toxic shock syndrome has a high mortality despite progress in septic shock care.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "In streptococcal disease, antibiotics alone are not enough to cure the illness.",
+      "src": "Schmitz 2018"
+     },
+     {
+      "t": "Someone who has had toxic shock syndrome before is more likely to have it.",
+      "src": "NHS"
+     },
+     {
+      "t": "Doctors may advise them not to use tampons, contraceptive caps or diaphragms.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Negative blood cultures do not exclude toxic shock syndrome.",
+   "Pain far worse than the examination suggests needs urgent surgical review.",
+   "Antibiotics alone are not enough: the source must go too."
+  ],
+  "gaps": [
+   "Antibiotic choice when MRSA is likely",
+   "Immunoglobulin dose",
+   "Antibiotic duration"
+  ],
+  "sources": [
+   "Atchade E, De Tymowski C, Grall N et al. Toxic Shock Syndrome: A Literature Review. Antibiotics. 2024. https://doi.org/10.3390/antibiotics13010096. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Schmitz M, Roux X, Huttner B et al. Streptococcal toxic shock syndrome in the intensive care unit. Annals of Intensive Care. 2018. https://doi.org/10.1186/s13613-018-0438-y. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Toxoplasmosis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Toxoplasmosis is usually silent, but it can damage the brain and eyes when immunity is weak, and the fetus when caught in pregnancy.",
+  "steps": [
+   {
+    "h": "A dormant parasite",
+    "bridge": "Toxoplasma gondii is a parasite that can live only inside cells.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It comes from the faeces of infected cats, soil contaminated by them, and undercooked meat.",
+      "src": "NHS"
+     },
+     {
+      "t": "It stays dormant in tissue cysts and can reactivate, for example when immunity is suppressed.",
+      "src": "Miyagaki 2024"
+     },
+     {
+      "t": "People most at risk are pregnant women, who can pass it to the unborn baby, and people with a weak immune system.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "Silent, or serious",
+    "bridge": "Toxoplasmosis usually causes no symptoms.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Some people have a flu-like illness with fever, sore throat, aches and swollen glands.",
+      "src": "NHS"
+     },
+     {
+      "t": "Headache and focal neurological deficit are the most common features of brain disease; swelling causes confusion and drowsiness.",
+      "src": "Turkistani 2024"
+     },
+     {
+      "t": "It becomes severe in people with AIDS, especially when the CD4 count is low.",
+      "src": "Turkistani 2024"
+     },
+     {
+      "t": "Confusion or slurred speech needs A&E or 999.",
+      "src": "NHS"
+     },
+     {
+      "t": "Eye disease mainly causes retinochoroiditis, with yellowish-white retinal lesions and reduced vision.",
+      "src": "Miyagaki 2024"
+     },
+     {
+      "t": "Floaters and visual changes are often the first eye symptoms.",
+      "src": "Miyagaki 2024"
+     }
+    ]
+   },
+   {
+    "h": "Finding it",
+    "bridge": "Blood tests may show whether someone has been infected.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "For suspected brain disease, MRI is preferred to CT because it is more sensitive.",
+      "src": "Turkistani 2024"
+     },
+     {
+      "t": "CT typically shows ring-enhancing lesions with surrounding swelling, more often several than one.",
+      "src": "Turkistani 2024"
+     },
+     {
+      "t": "A positive PCR in cerebrospinal fluid can establish cerebral toxoplasmosis; a negative result does not exclude it.",
+      "src": "Turkistani 2024"
+     },
+     {
+      "t": "A single or periventricular lesion that enhances evenly favours primary CNS lymphoma, but imaging cannot separate them for certain.",
+      "src": "Turkistani 2024"
+     }
+    ]
+   },
+   {
+    "h": "Who is treated",
+    "bridge": "Most people recover without treatment.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Medicines are usually given in pregnancy, when immunity is weak or when the eyes are affected.",
+      "src": "NHS"
+     },
+     {
+      "t": "In cerebral disease, pyrimethamine plus sulfadiazine improves symptoms and scans in most patients.",
+      "src": "Turkistani 2024"
+     },
+     {
+      "t": "Steroids should be used only for significant mass effect or massive brain swelling.",
+      "src": "Turkistani 2024"
+     }
+    ]
+   },
+   {
+    "h": "Pregnancy",
+    "bridge": "Infection caught in pregnancy can cause miscarriage or harm the baby.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Spread to the fetus is less likely early in pregnancy, but fetal disease is then more severe.",
+      "src": "Bollani 2022"
+     },
+     {
+      "t": "Early in pregnancy, positive IgG with negative IgM suggests infection before this pregnancy.",
+      "src": "Bollani 2022"
+     },
+     {
+      "t": "PCR on amniotic fluid allows early prenatal diagnosis.",
+      "src": "Bollani 2022"
+     },
+     {
+      "t": "Early in pregnancy, spiramycin is recommended to reduce spread to the fetus, but it does not treat a fetus already infected.",
+      "src": "Bollani 2022"
+     },
+     {
+      "t": "The classic triad is hydrocephalus, intracranial calcification and chorioretinitis, but it is now very rarely seen.",
+      "src": "Bollani 2022"
+     }
+    ]
+   },
+   {
+    "h": "Prevention",
+    "bridge": "Food and soil are the main things to talk about with people at risk.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "They should avoid raw, undercooked or cured meat, unpasteurised goats' milk, and touching pregnant sheep or lambs.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Several ring-enhancing brain lesions in someone with a low CD4 count suggest toxoplasmosis.",
+   "A negative PCR in cerebrospinal fluid does not exclude cerebral toxoplasmosis.",
+   "Spread to the fetus is likelier late in pregnancy, but damage is worse early."
+  ],
+  "gaps": [
+   "Drug doses",
+   "Preventive treatment in HIV",
+   "UK specialist advice on treatment in pregnancy"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Miyagaki M, Zong Y, Yang M et al. Ocular Toxoplasmosis: Advances in Toxoplasma gondii Biology, Clinical Manifestations, Diagnostics, and Therapy. Pathogens. 2024. https://doi.org/10.3390/pathogens13100898. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Turkistani AN, AlSindi T, Homoud M et al. Solitary Cerebellar Toxoplasmosis as the First Presentation of HIV Infection: A Case Report and Review of Literature. Cureus. 2024. https://doi.org/10.7759/cureus.70456. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Bollani L, Auriti C, Achille C et al. Congenital Toxoplasmosis: The State of the Art. Frontiers in Pediatrics. 2022. https://doi.org/10.3389/fped.2022.894573. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Tramadol": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -41401,6 +60295,14 @@ const DRAFTS = {
     "h": "When it is used",
     "bridge": "Tramadol is used for moderate to severe pain.",
     "pts": [
+     {
+      "t": "It can be taken with paracetamol, or with ibuprofen if ibuprofen suits the patient.",
+      "src": "NHS"
+     },
+     {
+      "t": "Ibuprofen may not suit people with a stomach ulcer, a heart, liver or kidney condition, or in pregnancy.",
+      "src": "NHS"
+     },
      {
       "t": "Medicines containing codeine should not be taken with it, because side effects are more likely.",
       "src": "NHS"
@@ -41432,6 +60334,14 @@ const DRAFTS = {
      {
       "t": "It should not be taken with monoamine oxidase inhibitors.",
       "src": "NHS"
+     },
+     {
+      "t": "It can cause serotonin syndrome with MDMA, cocaine, amphetamines or LSD.",
+      "src": "NHS"
+     },
+     {
+      "t": "Prescribed drugs can trigger serotonin syndrome too, such as SSRIs and tricyclic antidepressants.",
+      "src": "Tengan 2026"
      },
      {
       "t": "It may not be suitable for people with a seizure disorder, a head injury or breathing difficulties.",
@@ -41480,8 +60390,185 @@ const DRAFTS = {
    "Babul A, Gill A, Ashraf S et al. Seizures Following Single-Dose Intravenous Tramadol for Postsurgical Pain: A Report of Two Cases. Cureus. 2025. https://doi.org/10.7759/cureus.93354. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Brici AC, Murariu MO, Manole A et al. Drug-Induced Electrolyte Disturbances in Older Adults Presenting to the Emergency Department: Mechanisms, Recognition and Prevention. Journal of Clinical Medicine. 2026. https://doi.org/10.3390/jcm15218719. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Tengan CH, Oliveira ASB, Carvalho AAdS et al. Rhabdomyolysis: a narrative review. Arquivos de Neuro-Psiquiatria. 2026. https://doi.org/10.1055/s-0046-1824437. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Transfusion reactions": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Any new symptom soon after a blood transfusion should be treated as a transfusion reaction until proven otherwise, and the first step is to stop the transfusion.",
+  "steps": [
+   {
+    "h": "What goes wrong",
+    "bridge": "Any new symptom or change in vital signs soon after a blood transfusion should be considered a transfusion reaction until proven otherwise.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Acute haemolytic reactions are most often related to ABO incompatibility, but non-ABO antigens can also cause them.",
+      "src": "Ackfeld 2022"
+     },
+     {
+      "t": "Incompatibility is generally caused by misidentifying the patient or the blood sample at collection or transfusion.",
+      "src": "Ackfeld 2022"
+     },
+     {
+      "t": "Red cells carry more ABO antigens than other antigens, so there are more sites for complement activation; this may explain the severity.",
+      "src": "Ackfeld 2022"
+     },
+     {
+      "t": "Allergic reactions are type 1 hypersensitivity: histamine release causes anything from skin signs to airway and cardiovascular involvement.",
+      "src": "Ackfeld 2022"
+     },
+     {
+      "t": "TACO (transfusion-associated circulatory overload): excess volume raises hydrostatic pressure and fluid leaks into the alveoli.",
+      "src": "Jha 2022"
+     },
+     {
+      "t": "TRALI (transfusion-related acute lung injury): activated neutrophils damage lung vessels, and leaky capillaries cause non-cardiogenic pulmonary oedema.",
+      "src": "Ackfeld 2022"
+     }
+    ]
+   },
+   {
+    "h": "Fever after a transfusion",
+    "bridge": "Fever and chills may be the only early signs of an acute haemolytic reaction.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Acute haemolytic reaction: the classic triad is fever, kidney pain and haemoglobinuria, but symptoms vary widely.",
+      "src": "Ackfeld 2022"
+     },
+     {
+      "t": "Septic reaction: fever, low blood pressure, chills and other signs of bacterial infection.",
+      "src": "Ackfeld 2022"
+     },
+     {
+      "t": "Febrile non-haemolytic reaction: fever without haemolysis, sometimes with chills, fast breathing, anxiety or headache.",
+      "src": "Ackfeld 2022"
+     },
+     {
+      "t": "Febrile non-haemolytic reaction: antipyretics can be started once the work-up excludes a severe reaction.",
+      "src": "Ackfeld 2022"
+     }
+    ]
+   },
+   {
+    "h": "Breathlessness after a transfusion",
+    "bridge": "TACO and TRALI both cause acute hypoxia, breathlessness, crackles and bilateral infiltrates on chest X-ray.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Risk factors for TACO include a history of heart failure, renal failure and older age.",
+      "src": "Ackfeld 2022"
+     },
+     {
+      "t": "Unlike TACO, TRALI may bring fever, low blood pressure and a transient low white cell count.",
+      "src": "Jha 2022"
+     },
+     {
+      "t": "In TRALI, neck veins are not distended, the echocardiogram is normal and BNP or NT-proBNP is normal.",
+      "src": "Jha 2022"
+     },
+     {
+      "t": "A raised BNP or NT-proBNP helps point to TACO when combined with other clinical information.",
+      "src": "Jha 2022"
+     }
+    ]
+   },
+   {
+    "h": "First steps",
+    "bridge": "The first steps are the same for all types of transfusion reaction.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "For all types: stop the transfusion, keep the intravenous line open, support the patient, and check the patient's identification and the blood product label.",
+      "src": "Ackfeld 2022"
+     },
+     {
+      "t": "Any transfusion reaction should be reported to the transfusion service or blood bank.",
+      "src": "Jha 2022"
+     },
+     {
+      "t": "Haemolysis shows as low haptoglobin, raised bilirubin or LDH, haemoglobinuria with haemoglobinaemia, or spherocytes on the smear.",
+      "src": "Ackfeld 2022"
+     },
+     {
+      "t": "Suspected haemolytic reaction: repeat the crossmatch and grouping and do an elution test.",
+      "src": "Ackfeld 2022"
+     },
+     {
+      "t": "Suspected bacterial infection: take culture and Gram stain samples from the patient and every transfused blood product.",
+      "src": "Ackfeld 2022"
+     }
+    ]
+   },
+   {
+    "h": "Treating each reaction",
+    "bridge": "Once the transfusion has stopped, treatment depends on the type of reaction.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Acute haemolytic reaction: a medical emergency with no specific treatment, managed mainly with fluid resuscitation aimed at a target urine output.",
+      "src": "Ackfeld 2022"
+     },
+     {
+      "t": "Septic reaction: treat like sepsis, in particular with broad-spectrum antibiotics.",
+      "src": "Ackfeld 2022"
+     },
+     {
+      "t": "Mild reaction, such as a rash: an antihistamine may be given, and slowing or stopping the transfusion usually helps.",
+      "src": "NHS"
+     },
+     {
+      "t": "Anaphylaxis: treat immediately with adrenaline.",
+      "src": "NHS"
+     },
+     {
+      "t": "TACO: oxygen, ventilatory support if needed, and a diuretic.",
+      "src": "Jha 2022"
+     },
+     {
+      "t": "TRALI: oxygen or even mechanical ventilation; diuretics should be avoided because they may cause low blood pressure.",
+      "src": "Ackfeld 2022"
+     }
+    ]
+   },
+   {
+    "h": "Preventing a reaction",
+    "bridge": "The best way to prevent transfusion complications is to avoid unnecessary transfusions.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Unnecessary transfusions are avoided by respecting the transfusion thresholds.",
+      "src": "Ackfeld 2022"
+     },
+     {
+      "t": "Mix-ups of patient or blood product can be fatal, so the process must stop immediately when in doubt.",
+      "src": "Ackfeld 2022"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "For all types of transfusion reaction, stop the transfusion and check the patient's identification and the blood product label.",
+   "TACO is treated with oxygen and a diuretic; in TRALI diuretics should be avoided.",
+   "Fever and chills may be the only early signs of an acute haemolytic reaction."
+  ],
+  "gaps": [
+   "Haemoglobin thresholds for transfusion in the UK",
+   "Delayed reactions, days or weeks later",
+   "When it is safe to restart a transfusion",
+   "How serious reactions are reported nationally"
+  ],
+  "sources": [
+   "Ackfeld T, Schmutz T, Guechi Y et al. Blood Transfusion Reactions—A Comprehensive Review of the Literature including a Swiss Perspective. Journal of Clinical Medicine. 2022. https://doi.org/10.3390/jcm11102859. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Jha S, Patel KV, Bukhari A et al. Chronicle of Hypoxemia: Transfusion-Associated Circulatory Overload Versus Transfusion-Related Acute Lung Injury. Cureus. 2022. https://doi.org/10.7759/cureus.28712. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
@@ -41690,6 +60777,297 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
+ "Trichomoniasis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Trichomoniasis is a common, curable sexually transmitted infection, often silent, that is usually treated with metronidazole for the patient and partners.",
+  "steps": [
+   {
+    "h": "A sexually transmitted parasite",
+    "bridge": "Trichomonas vaginalis is a protozoan parasite.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It is passed on by vaginal sex without a condom, skin contact between genital areas, and sharing sex toys.",
+      "src": "NHS"
+     },
+     {
+      "t": "Symptoms come from the inflammatory response set off when the parasite settles.",
+      "src": "Ibáñez-Escribano 2024"
+     }
+    ]
+   },
+   {
+    "h": "Symptoms and signs",
+    "bridge": "Many people have no symptoms at all.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Women can have yellow-green discharge that may be frothy or smell of fish, itching or soreness, and pain on passing urine or during sex.",
+      "src": "NHS"
+     },
+     {
+      "t": "Men can have discharge from the penis, pain on passing urine and needing to urinate often.",
+      "src": "NHS"
+     },
+     {
+      "t": "Most men have no symptoms, although urethritis, epididymitis or prostatitis may occur.",
+      "src": "Ibáñez-Escribano 2024"
+     },
+     {
+      "t": "Punctate lesions on the vagina or cervix are a characteristic sign, sometimes seen at colposcopy.",
+      "src": "Ibáñez-Escribano 2024"
+     }
+    ]
+   },
+   {
+    "h": "Is it trichomoniasis?",
+    "bridge": "Bacterial vaginosis and thrush also cause discharge.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Vaginal pH is raised in both trichomoniasis and bacterial vaginosis, so it cannot tell them apart.",
+      "src": "Ibáñez-Escribano 2024"
+     },
+     {
+      "t": "Vulval irritation is more prominent than in bacterial vaginosis in some studies.",
+      "src": "Ibáñez-Escribano 2024"
+     },
+     {
+      "t": "A fishy odour with potassium hydroxide is common in trichomoniasis and bacterial vaginosis, but not in vaginal candidiasis.",
+      "src": "Ibáñez-Escribano 2024"
+     },
+     {
+      "t": "A swab from the vagina or penis may be taken, and a urine sample may be requested.",
+      "src": "NHS"
+     },
+     {
+      "t": "A nucleic acid test (NAAT) has become the preferred way to make the diagnosis.",
+      "src": "Van Gerwen 2019"
+     },
+     {
+      "t": "Wet mount microscopy looks for moving parasites; it is quick but misses many infections.",
+      "src": "Van Gerwen 2019"
+     }
+    ]
+   },
+   {
+    "h": "Treating the patient and partners",
+    "bridge": "Trichomoniasis is usually treated with metronidazole.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "In women, a course cleared infection more effectively than a single dose in trials.",
+      "src": "Van Gerwen 2019"
+     },
+     {
+      "t": "Current and recent sexual partners also need treatment.",
+      "src": "NHS"
+     },
+     {
+      "t": "If symptoms do not go away, the patient may be given another course of antibiotics.",
+      "src": "NHS"
+     },
+     {
+      "t": "Drug resistance should be distinguished from reinfection by an untreated partner.",
+      "src": "Van Gerwen 2019"
+     }
+    ]
+   },
+   {
+    "h": "Why it matters",
+    "bridge": "Untreated infection can cause serious problems.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "It raises the chance of getting or passing on HIV, and of getting bacterial vaginosis.",
+      "src": "NHS"
+     },
+     {
+      "t": "It can lead to pelvic inflammatory disease or prostatitis.",
+      "src": "NHS"
+     },
+     {
+      "t": "In pregnancy, it can cause preterm birth or low birthweight.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Prevention",
+    "bridge": "Someone who has been treated can catch it again.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Condoms lower the risk, as does not sharing sex toys, or washing and covering them between uses.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Treating the patient alone risks reinfection from an untreated partner.",
+   "A raised vaginal pH does not separate trichomoniasis from bacterial vaginosis.",
+   "No symptoms does not mean no infection, especially in men."
+  ],
+  "gaps": [
+   "Drug doses",
+   "Resistant infection",
+   "UK advice on treatment in pregnancy"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Ibáñez-Escribano A, Nogal-Ruiz JJ. The Past, Present, and Future in the Diagnosis of a Neglected Sexually Transmitted Infection: Trichomoniasis. Pathogens. 2024. https://doi.org/10.3390/pathogens13020126. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Van Gerwen OT, Muzny CA. Recent advances in the epidemiology, diagnosis, and management of Trichomonas vaginalis infection. F1000Research. 2019. https://doi.org/10.12688/f1000research.19972.1. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Tricuspid regurgitation": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Tricuspid regurgitation usually comes from disease elsewhere in the heart that stretches the valve ring, and it shows itself as right-sided heart failure.",
+  "steps": [
+   {
+    "h": "A valve that leaks backwards",
+    "bridge": "The tricuspid valve lies between the right atrium and the right ventricle.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Blood flows back from the right ventricle to the right atrium because the valve does not close properly.",
+      "src": "Tasouli-Drakou 2025"
+     },
+     {
+      "t": "Secondary regurgitation is more common than primary, and is due to changes in the right ventricle or right atrium that widen the valve ring.",
+      "src": "Tasouli-Drakou 2025"
+     },
+     {
+      "t": "The atrial type is often associated with atrial fibrillation.",
+      "src": "Tasouli-Drakou 2025"
+     },
+     {
+      "t": "The ventricular type occurs with left-sided heart disease, pulmonary hypertension and shunts.",
+      "src": "Minciunescu 2024"
+     },
+     {
+      "t": "Primary disease can result from rheumatic fever, Ebstein anomaly, infective endocarditis or valve prolapse.",
+      "src": "Tasouli-Drakou 2025"
+     },
+     {
+      "t": "Pacemaker and defibrillator leads can interact with the leaflets and cause a leak.",
+      "src": "Minciunescu 2024"
+     }
+    ]
+   },
+   {
+    "h": "Signs of a failing right heart",
+    "bridge": "Pressure backs up into the veins.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It can range from no symptoms to breathlessness, distended neck veins, swollen legs and ascites.",
+      "src": "Tasouli-Drakou 2025"
+     },
+     {
+      "t": "Leg swelling and congestion of the liver may signify right-sided heart failure.",
+      "src": "Tasouli-Drakou 2025"
+     },
+     {
+      "t": "In pulmonary hypertension, a systolic murmur can be a sign of tricuspid regurgitation.",
+      "src": "Ntiloudi 2024"
+     },
+     {
+      "t": "Heart valve disease is sometimes found when a doctor hears a murmur.",
+      "src": "NHS"
+     },
+     {
+      "t": "Struggling to breathe or sudden spreading chest pain needs an emergency call.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Seeing the leak",
+    "bridge": "A leak on a scan is not always a disease.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Echocardiography is the diagnostic standard.",
+      "src": "Minciunescu 2024"
+     },
+     {
+      "t": "A small, physiological leak is found in most people without symptoms, so its presence alone does not mean disease.",
+      "src": "Tasouli-Drakou 2025"
+     },
+     {
+      "t": "No single measurement is best for severity, so several are combined.",
+      "src": "Minciunescu 2024"
+     },
+     {
+      "t": "Cardiac MRI is useful when the echocardiogram does not match the clinical picture.",
+      "src": "Minciunescu 2024"
+     }
+    ]
+   },
+   {
+    "h": "Medicines first",
+    "bridge": "Medical treatment eases congestion and deals with the cause.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "In right-sided heart failure from severe regurgitation, diuretics may be useful.",
+      "src": "Tasouli-Drakou 2025"
+     },
+     {
+      "t": "In secondary disease the underlying condition needs to be treated, for example atrial fibrillation or heart failure.",
+      "src": "Tasouli-Drakou 2025"
+     }
+    ]
+   },
+   {
+    "h": "Repairing the valve",
+    "bridge": "Timing matters, because the right ventricle can be damaged for good.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "European guidelines recommend surgery for people with symptoms from severe primary regurgitation.",
+      "src": "Tasouli-Drakou 2025"
+     },
+     {
+      "t": "In secondary disease, they support repair during surgery on the left side of the heart.",
+      "src": "Tasouli-Drakou 2025"
+     },
+     {
+      "t": "Transcatheter therapy is an option for some people with severe secondary disease, or who are not eligible for surgery.",
+      "src": "Tasouli-Drakou 2025"
+     },
+     {
+      "t": "Moderate or severe regurgitation left untreated can lead to irreversible damage to the heart muscle.",
+      "src": "Tasouli-Drakou 2025"
+     },
+     {
+      "t": "Earlier referral, before right ventricular dysfunction or organ damage, may improve outcomes.",
+      "src": "Minciunescu 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Most tricuspid regurgitation is secondary to disease elsewhere in the heart.",
+   "A small leak on an echocardiogram is common and may be normal.",
+   "Look for distended neck veins, leg swelling and ascites."
+  ],
+  "gaps": [
+   "Where the murmur is heard and how it changes with breathing",
+   "What the neck vein wave looks like",
+   "How severity is graded on an echocardiogram",
+   "Which transcatheter devices are used in the UK"
+  ],
+  "sources": [
+   "Tasouli-Drakou V, Youssef I, Siddiqui A et al. Long-Term Outcomes of Surgical and Transcatheter Interventions for Tricuspid Regurgitation: A Comprehensive Review. Journal of Clinical Medicine. 2025. https://doi.org/10.3390/jcm14072451. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Minciunescu A, Emaminia A. Contemporary evaluation and treatment of tricuspid regurgitation. Frontiers in Cardiovascular Medicine. 2024. https://doi.org/10.3389/fcvm.2024.1350536. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Ntiloudi D, Kasinos N, Kalesi A et al. Diagnosis and Management of Pulmonary Hypertension: New Insights. Diagnostics. 2024. https://doi.org/10.3390/diagnostics14182052. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Trigeminal neuralgia": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -41777,6 +61155,10 @@ const DRAFTS = {
       "src": "Lambru 2021"
      },
      {
+      "t": "Before starting, test people of Han Chinese, Hong Kong Chinese or Thai origin for an HLA-B allele linked to severe skin reactions.",
+      "src": "GOV.UK"
+     },
+     {
       "t": "If carbamazepine does not work, oxcarbazepine can be tried.",
       "src": "Lambru 2021"
      },
@@ -41827,6 +61209,7 @@ const DRAFTS = {
   ],
   "sources": [
    "Lambru G, Zakrzewska J, Matharu M. Trigeminal neuralgia: a practical guide. Practical Neurology. 2021. https://doi.org/10.1136/practneurol-2020-002782. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },
@@ -41908,6 +61291,14 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
+      "t": "Methotrexate should not be used with a treatment course of co-trimoxazole, which contains trimethoprim: it may cause bone marrow toxicity.",
+      "src": "Taylor 2019"
+     },
+     {
+      "t": "A fatal case of severe pancytopenia has been reported with this combination.",
+      "src": "Pathak 2025"
+     },
+     {
       "t": "In older adults, the extra risk of hyperkalaemia appeared greater with renin-angiotensin system inhibitors or spironolactone.",
       "src": "Brici 2026"
      },
@@ -41938,7 +61329,8 @@ const DRAFTS = {
   ],
   "remember": [
    "Trimethoprim can raise potassium, especially in older people who also take an ACE inhibitor or spironolactone.",
-   "It can raise creatinine without a true fall in kidney function."
+   "It can raise creatinine without a true fall in kidney function.",
+   "Methotrexate should not be used with a treatment course of co-trimoxazole, which contains trimethoprim: a fatal pancytopenia has been reported."
   ],
   "gaps": [
    "Doses and course lengths",
@@ -41953,6 +61345,8 @@ const DRAFTS = {
    "Gerçek ÖZ, Alaycı B, Borlu F. When Trimethoprim-Sulfamethoxazole Turns Pernicious: Type 4 Renal Tubular Acidosis in a Diabetic Patient With Sjögren’s Syndrome. Cureus. 2025. https://doi.org/10.7759/cureus.91588. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Taylor PC, Balsa Criado A, Mongey A et al. How to Get the Most from Methotrexate (MTX) Treatment for Your Rheumatoid Arthritis Patient?—MTX in the Treat-to-Target Strategy. Journal of Clinical Medicine. 2019. https://doi.org/10.3390/jcm8040515. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Pathak S. Fatal Flaw in the Folate Pathway: Methotrexate-Bactrim Interaction, Misleading Levels, and a Cautionary Case. Cureus. 2025. https://doi.org/10.7759/cureus.99984. Licensed under CC BY 4.0. Reworded by Mess.",
    "Brici AC, Murariu MO, Manole A et al. Drug-Induced Electrolyte Disturbances in Older Adults Presenting to the Emergency Department: Mechanisms, Recognition and Prevention. Journal of Clinical Medicine. 2026. https://doi.org/10.3390/jcm15218719. Licensed under CC BY 4.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
@@ -42153,6 +61547,462 @@ const DRAFTS = {
    "Jones NT, Abadie R, Keller CL et al. Treatment and Toxicity Considerations in Tuberculosis: A Narrative Review. Cureus. 2024. https://doi.org/10.7759/cureus.62698. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Turner syndrome": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Turner syndrome is the loss of all or part of one X chromosome: short stature and ovarian failure are the most consistent features, and the heart and aorta carry the main danger.",
+  "steps": [
+   {
+    "h": "A missing X chromosome",
+    "bridge": "Turner syndrome comes from the partial or total loss of one of the two X chromosomes.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Monosomy X is the most prevalent karyotype; others have mosaicism, with one or more additional cell lines.",
+      "src": "Khan 2024"
+     },
+     {
+      "t": "Most of the time it happens by chance; it is not linked to the parents' ages.",
+      "src": "NHS"
+     },
+     {
+      "t": "Having only one working copy of the growth gene SHOX contributes to the short stature.",
+      "src": "Khan 2024"
+     },
+     {
+      "t": "Faster loss of egg cells from early fetal life causes streak gonads.",
+      "src": "Porcu 2023"
+     }
+    ]
+   },
+   {
+    "h": "Signs by age",
+    "bridge": "Short stature and gonadal dysgenesis are the most consistent features.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Often seen at birth: a short webbed neck, low hairline at the back, low-set ears, and swollen hands and feet.",
+      "src": "Khan 2024"
+     },
+     {
+      "t": "It generally causes primary amenorrhoea or delayed puberty because of premature ovarian failure.",
+      "src": "Khan 2024"
+     },
+     {
+      "t": "Most people with mosaic Turner syndrome do not have the classic features.",
+      "src": "Porcu 2023"
+     },
+     {
+      "t": "It does not usually affect intelligence, language or reading, but may cause some types of learning difficulty.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Confirm with a karyotype",
+    "bridge": "Turner syndrome is diagnosed with a standard karyotype.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Suspect it with an unexplained delay in puberty, short stature, swollen hands and feet, a left-sided heart defect or a raised FSH.",
+      "src": "Porcu 2023"
+     },
+     {
+      "t": "Before birth, increased nuchal translucency, cystic hygroma, coarctation of the aorta or renal anomalies should raise suspicion.",
+      "src": "Porcu 2023"
+     },
+     {
+      "t": "Ultrasound and maternal blood screening are not diagnostic: the karyotype must confirm it.",
+      "src": "Porcu 2023"
+     }
+    ]
+   },
+   {
+    "h": "Growth, then puberty",
+    "bridge": "Treatment supports growth first, then replaces the missing hormones.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Growth hormone is recommended in girls, and starting it before low-dose oestrogen is important for growth.",
+      "src": "Porcu 2023"
+     },
+     {
+      "t": "Most need hormone replacement, which helps puberty to progress, maintains secondary sexual development and promotes bone health.",
+      "src": "Porcu 2023"
+     },
+     {
+      "t": "A progestogen is added after an initial period of oestrogen, to reduce irregular bleeding, endometrial hyperplasia and endometrial cancer.",
+      "src": "Porcu 2023"
+     },
+     {
+      "t": "Infertility treatment may include egg donation and IVF.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Heart, kidney, thyroid, ears and bone",
+    "bridge": "The most prevalent cardiovascular complications include congenital heart abnormalities, aortic dissection and hypertension.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Bicuspid aortic valve is the most prevalent congenital heart defect; coarctation of the aorta also occurs.",
+      "src": "Khan 2024"
+     },
+     {
+      "t": "Horseshoe kidney is the most prevalent kidney abnormality.",
+      "src": "Khan 2024"
+     },
+     {
+      "t": "Autoimmune thyroid dysfunction is the most prevalent autoimmune problem.",
+      "src": "Khan 2024"
+     },
+     {
+      "t": "Otitis media and hearing problems are highly prevalent.",
+      "src": "Khan 2024"
+     },
+     {
+      "t": "Regular checks may include blood pressure, bone density and thyroid function.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Pregnancy is high risk",
+    "bridge": "A pregnancy needs planning, because the heart and aorta may not cope.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Pregnancy increases cardiac output, so people with Turner syndrome are susceptible to aortic dissection or rupture.",
+      "src": "Khan 2024"
+     },
+     {
+      "t": "Before a pregnancy they should have cardiac screening with echocardiography, ECG and MRI; a severe cardiac anomaly should be a contraindication to assisted reproduction.",
+      "src": "Porcu 2023"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Short stature and gonadal dysgenesis are the most consistent features.",
+   "A karyotype confirms Turner syndrome.",
+   "Bicuspid aortic valve is the most prevalent congenital heart defect."
+  ],
+  "gaps": [
+   "How common Turner syndrome is in the UK",
+   "Doses of growth hormone and oestrogen",
+   "When the aorta needs surgery",
+   "Other causes of short stature and late puberty"
+  ],
+  "sources": [
+   "Khan N, Farooqui A, Ishrat R. Turner Syndrome where are we?. Orphanet Journal of Rare Diseases. 2024. https://doi.org/10.1186/s13023-024-03337-0. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Porcu E, Cipriani L, Damiano G. Reproductive health in Turner’s syndrome: from puberty to pregnancy. Frontiers in Endocrinology. 2023. https://doi.org/10.3389/fendo.2023.1269009. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Typhoid": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Typhoid is a systemic infection, usually caught abroad, that causes a rising fever; it is diagnosed on blood culture and treated with antibiotics.",
+  "steps": [
+   {
+    "h": "From gut to blood",
+    "bridge": "Typhoid fever is a systemic infection with Salmonella Typhi.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "It mainly spreads by food or water contaminated with faeces from someone who is ill or is a chronic carrier.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "The bacteria invade the small intestine, survive inside macrophages, and spread through the blood to the liver, spleen, bone marrow and gallbladder.",
+      "src": "Neupane 2021"
+     }
+    ]
+   },
+   {
+    "h": "A fever after travel",
+    "bridge": "In the UK, most patients have recently travelled to India, Pakistan or Bangladesh.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The temperature may slowly worsen over days, with headache, cough, chills, aches, tiredness and poor appetite.",
+      "src": "NHS"
+     },
+     {
+      "t": "Constipation can occur.",
+      "src": "NHS"
+     },
+     {
+      "t": "Abdominal pain and diarrhoea are common, but usually come after the other symptoms.",
+      "src": "NHS"
+     },
+     {
+      "t": "Some people have light-pink spots, usually on the upper body, which can be hard to see on black or brown skin.",
+      "src": "NHS"
+     },
+     {
+      "t": "Malaria, dengue, influenza and tuberculosis can look similar.",
+      "src": "Neupane 2021"
+     }
+    ]
+   },
+   {
+    "h": "Culture the blood",
+    "bridge": "Blood cultures are the test of choice.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "They are best taken before antibiotics.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "They can miss cases, especially after earlier antibiotics.",
+      "src": "Neupane 2021"
+     },
+     {
+      "t": "Stool and urine are tested as well.",
+      "src": "NHS"
+     },
+     {
+      "t": "The Widal test can give false positives, because other bacteria carry the same antigens.",
+      "src": "Neupane 2021"
+     }
+    ]
+   },
+   {
+    "h": "Antibiotics and public health",
+    "bridge": "Typhoid is treated with antibiotics.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Anyone unwell after travel to an area with typhoid needs urgent medical advice, even if vaccinated.",
+      "src": "NHS"
+     },
+     {
+      "t": "Resistance is increasingly common, so sensitivity must be confirmed and treatment should be discussed with a specialist.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Typhoid is notifiable: doctors and laboratories must report it.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "People who work with food, in healthcare or with young children may have to stay off work until stool tests are clear.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "When it goes wrong",
+    "bridge": "Untreated typhoid can cause internal bleeding or peritonitis.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Sudden worsening abdominal pain, black or dark red stool, or vomiting blood needs 999 or A&E.",
+      "src": "NHS"
+     },
+     {
+      "t": "It may progress to intestinal perforation, hepatitis and septicaemia.",
+      "src": "Shafqat 2025"
+     },
+     {
+      "t": "Symptoms sometimes return after treatment, and then need further treatment.",
+      "src": "NHS"
+     },
+     {
+      "t": "A small number of people recover but go on spreading typhoid for months or years.",
+      "src": "NHS"
+     },
+     {
+      "t": "In chronic carriers, the bacteria persist mainly in the gallbladder and are shed in stool from time to time.",
+      "src": "Neupane 2021"
+     }
+    ]
+   },
+   {
+    "h": "Before travel",
+    "bridge": "Clean water, careful food choices and hand washing help to prevent typhoid.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Vaccine is usually recommended before travel to a high-risk area, but typhoid can still occur after it.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "A fever after travel needs urgent assessment, and malaria must be considered too.",
+   "A negative blood culture does not exclude typhoid, especially after antibiotics.",
+   "Sudden abdominal pain in typhoid suggests perforation."
+  ],
+  "gaps": [
+   "First-choice antibiotic for the UK",
+   "Stool clearance schedules",
+   "Treating long-term carriers"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Neupane DP, Dulal HP, Song J et al. Enteric Fever Diagnosis: Current Challenges and Future Directions. Pathogens. 2021. https://doi.org/10.3390/pathogens10040410. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Shafqat Z, Kanwal S, Yousaf A et al. Clinical Spectrum and Outcomes of Typhoid Fever: A Retrospective Study. Cureus. 2025. https://doi.org/10.7759/cureus.94621. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
+ "Undescended testicle": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "An undescended testis often comes down by itself in early infancy; one that does not needs surgery, and two testes that cannot be felt in a newborn need urgent review.",
+  "steps": [
+   {
+    "h": "Where the testis stops",
+    "bridge": "In undescended testis, one or both testes fail to descend from the abdomen into the scrotum.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "First, a hormone from Leydig cells acts on the gubernaculum and keeps the testis close to the inguinal area.",
+      "src": "Rodprasert 2024"
+     },
+     {
+      "t": "Then androgens drive the testis through the inguinal canal to the bottom of the scrotum.",
+      "src": "Rodprasert 2024"
+     },
+     {
+      "t": "Disruption of these hormones or abdominal wall development can be associated with congenital cryptorchidism.",
+      "src": "Rodprasert 2024"
+     },
+     {
+      "t": "In acquired cryptorchidism, the testes are in the scrotum at birth but one or both later ascend.",
+      "src": "Rodprasert 2024"
+     }
+    ]
+   },
+   {
+    "h": "Who is at risk",
+    "bridge": "Some babies are more likely to have undescended testes.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Babies born prematurely, with a low birth weight or with affected relatives may be at higher risk.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Finding it",
+    "bridge": "Undescended testicles are usually found at the newborn physical examination.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The main symptom is not being able to feel two testicles in the scrotum: only one, or neither, may be felt.",
+      "src": "NHS"
+     },
+     {
+      "t": "Palpate each scrotal sac with warm hands, then the groins and perineum if a testis is not there.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Palpable: it can be felt but is not in the scrotum, often in the inguinal region.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Impalpable: it cannot be felt at all.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Examination is the main investigation. Ultrasound can help with a non-palpable testis if the choice of surgery depends on it, but must not delay referral.",
+      "src": "Pakkasjärvi 2024"
+     }
+    ]
+   },
+   {
+    "h": "The urgent ones",
+    "bridge": "Some findings at the newborn examination require urgent review.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Urgent: both testes impalpable, one testis impalpable, one palpable testis outside the scrotum with hypospadias, or a disorder of sexual development.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Two impalpable testes may be associated with a disorder of sex development, including congenital adrenal hyperplasia in a female infant, which needs immediate investigation and treatment.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "A consultant paediatrician or associate specialist rules out an underlying condition and confirms that gender assignment is correct.",
+      "src": "GOV.UK"
+     }
+    ]
+   },
+   {
+    "h": "Watch, then refer",
+    "bridge": "A testis that can be felt outside the scrotum, without hypospadias, has a non-urgent review at the infant screening examination.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "This review is at the infant check, not as an emergency.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "If the testis is still undescended or impalpable at a later GP review, refer to a surgeon: descent after this is unlikely.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Surgery (orchidopexy) may be needed to move the testicle to the correct place.",
+      "src": "NHS"
+     },
+     {
+      "t": "One-stage orchidopexy is standard for palpable inguinal testes; European and Nordic guidelines favour laparoscopy for non-palpable ones.",
+      "src": "Pakkasjärvi 2024"
+     },
+     {
+      "t": "Hormone therapy is controversial, and the main urology guidelines advise against it.",
+      "src": "Pakkasjärvi 2024"
+     }
+    ]
+   },
+   {
+    "h": "Why it matters",
+    "bridge": "Undescended testes are associated with later problems.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Increased risk of testicular cancer (mainly seminoma), reduced fertility (particularly when bilateral) and other urogenital problems such as hypospadias.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Early diagnosis and intervention maximise the potential for fertility and reduce the risk of testicular cancer.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Torsion of an undescended testis is rare and often diagnosed late: groin pain or swelling seems less alarming, and fever, vomiting or abdominal pain are non-specific.",
+      "src": "Komarowska 2021"
+     },
+     {
+      "t": "Boys with cryptorchidism and suspected torsion need urgent surgery whatever the Doppler ultrasound shows.",
+      "src": "Komarowska 2021"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Two impalpable testes in a newborn need urgent review for conditions such as congenital adrenal hyperplasia.",
+   "Imaging must not delay referral for an undescended testis.",
+   "Early treatment of undescended testes maximises fertility and reduces the risk of testicular cancer."
+  ],
+  "gaps": [
+   "How a retractile testis is told apart from an undescended one",
+   "What happens at each stage of surgery for an abdominal testis",
+   "How men should be followed up after childhood surgery"
+  ],
+  "sources": [
+   "Rodprasert W, Virtanen HE, Toppari J. Cryptorchidism and puberty. Frontiers in Endocrinology. 2024. https://doi.org/10.3389/fendo.2024.1347435. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Pakkasjärvi N, Taskinen S. Surgical treatment of cryptorchidism: current insights and future directions. Frontiers in Endocrinology. 2024. https://doi.org/10.3389/fendo.2024.1327957. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Komarowska MD, Pawelczyk A, Matuszczak E et al. Is Testicular Torsion a Real Problem in Pediatric Patients With Cryptorchidism?. Frontiers in Pediatrics. 2021. https://doi.org/10.3389/fped.2020.575741. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Upper GI bleed": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -42332,6 +62182,173 @@ const DRAFTS = {
    "Orpen-Palmer J, Stanley AJ. A Review of Risk Scores within Upper Gastrointestinal Bleeding. Journal of Clinical Medicine. 2023. https://doi.org/10.3390/jcm12113678. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Upper respiratory tract infection": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Most upper respiratory infections are viral and settle by themselves, so care is symptom relief while watching for airway danger or bacterial illness.",
+  "steps": [
+   {
+    "h": "Mostly viral",
+    "bridge": "Upper respiratory tract infections affect the sinuses and throat.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "They include the common cold, sinusitis, tonsillitis and laryngitis.",
+      "src": "NHS"
+     },
+     {
+      "t": "Colds are caused by viruses and spread easily to other people.",
+      "src": "NHS"
+     },
+     {
+      "t": "Sore throats are usually caused by viruses or smoking.",
+      "src": "NHS"
+     },
+     {
+      "t": "Group A streptococcus causes some sore throats, more often in children than in adults.",
+      "src": "Guntinas-Lichius 2023"
+     },
+     {
+      "t": "A person with a cold can spread it from a few days before the symptoms begin until they have finished.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "How a cold runs",
+    "bridge": "Symptoms peak early, then slowly ease.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The main symptoms are a blocked or runny nose, sneezing, sore throat, hoarse voice, cough and tiredness.",
+      "src": "NHS"
+     },
+     {
+      "t": "There may also be a high temperature, aching muscles, loss of taste and smell, and ear or face pressure.",
+      "src": "NHS"
+     },
+     {
+      "t": "Very intense early symptoms do not indicate a bacterial infection.",
+      "src": "Romano 2025"
+     },
+     {
+      "t": "Young children can be ill for longer, with irritability, poor feeding, mouth breathing and vomiting after coughing.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "What else could it be?",
+    "bridge": "Some illnesses start like a cold but need different care.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Flu has similar symptoms but tends to be more severe.",
+      "src": "NHS"
+     },
+     {
+      "t": "Lower respiratory tract infections affect the airways and lungs, and include bronchitis, bronchiolitis and pneumonia.",
+      "src": "NHS"
+     },
+     {
+      "t": "Epiglottitis commonly brings a toxic appearance, high fever, difficulty swallowing, a muffled voice, drooling and stridor.",
+      "src": "Ferreira 2026"
+     },
+     {
+      "t": "Improvement followed by significant worsening suggests acute bacterial rhinosinusitis.",
+      "src": "Romano 2025"
+     }
+    ]
+   },
+   {
+    "h": "Few tests needed",
+    "bridge": "Most cases are recognised from the history and examination.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Respiratory virus panels are not a routine test.",
+      "src": "Romano 2025"
+     },
+     {
+      "t": "Imaging is not part of diagnosing uncomplicated acute rhinosinusitis: most people with a cold have opaque sinuses.",
+      "src": "Romano 2025"
+     },
+     {
+      "t": "For a sore throat, the Centor score counts enlarged cervical nodes, fever, tonsillar exudate and absence of cough.",
+      "src": "Seeley 2021"
+     },
+     {
+      "t": "Neither FeverPAIN nor Centor performs well at ruling streptococcal infection in or out when it is uncommon.",
+      "src": "Seeley 2021"
+     },
+     {
+      "t": "But these scores are more accurate than clinical assessment alone, and show how likely a streptococcal infection is.",
+      "src": "Daniels 2024"
+     }
+    ]
+   },
+   {
+    "h": "Treating the symptoms",
+    "bridge": "A cold can usually be treated at home.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Rest and fluids help, with paracetamol or ibuprofen for aches or a raised temperature.",
+      "src": "NHS"
+     },
+     {
+      "t": "Decongestant sprays with xylometazoline or oxymetazoline should be used only for a short time: longer use can cause rebound congestion.",
+      "src": "GOV.UK"
+     },
+     {
+      "t": "Antibiotics are not recommended for colds: they do not relieve symptoms or speed recovery.",
+      "src": "NHS"
+     },
+     {
+      "t": "Purulent nasal discharge in a viral infection is not a reason for antibiotics.",
+      "src": "Romano 2025"
+     }
+    ]
+   },
+   {
+    "h": "Danger signs and complications",
+    "bridge": "A few people with a sore throat need emergency care.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Difficulty breathing, inability to swallow, drooling, stridor or rapid worsening is an emergency.",
+      "src": "NHS"
+     },
+     {
+      "t": "Tonsillitis is sometimes complicated by quinsy, an abscess between the tonsil and the wall of the throat.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Antibiotics do not relieve the symptoms of a cold or speed recovery, even when nasal discharge is purulent.",
+   "Improvement followed by significant worsening suggests acute bacterial rhinosinusitis.",
+   "Drooling, stridor or difficulty breathing with a sore throat is an emergency."
+  ],
+  "gaps": [
+   "Choice, dose and length of antibiotics",
+   "Repeat attendances and frequent infections",
+   "Complications in children, such as otitis media"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Guntinas-Lichius O, Geißler K, Mäkitie AA et al. Treatment of recurrent acute tonsillitis—a systematic review and clinical practice recommendations. Frontiers in Surgery. 2023. https://doi.org/10.3389/fsurg.2023.1221932. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Romano FR, Anselmo-Lima WT, Kosugi EM et al. Rhinosinusitis: Evidence and experience – 2024. Brazilian Journal of Otorhinolaryngology. 2025. https://doi.org/10.1016/j.bjorl.2025.101595. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Ferreira M, Condessa L, Roquette M et al. Haemophilus influenzae Epiglottitis: A Rare Disease Not to Be Forgotten. Cureus. 2026. https://doi.org/10.7759/cureus.101680. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Seeley A, Fanshawe T, Voysey M et al. Diagnostic accuracy of Fever-PAIN and Centor criteria for bacterial throat infection in adults with sore throat: a secondary analysis of a randomised controlled trial. BJGP Open. 2021. https://doi.org/10.3399/BJGPO.2021.0122. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Daniels R, El Omda T, Mokbel K. Improving Antimicrobial Stewardship in Acute Sore Throat: Comparison of FeverPAIN and McIsaac Scores with Molecular Point of Care Testing Using Abbott ID NOW. Diagnostics. 2024. https://doi.org/10.3390/diagnostics14232680. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Urinary incontinence": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -42443,11 +62460,15 @@ const DRAFTS = {
     "section": "Management",
     "pts": [
      {
+      "t": "A GP may prescribe an antimuscarinic, such as tolterodine or darifenacin.",
+      "src": "NHS"
+     },
+     {
       "t": "Side effects can include dry mouth, constipation and blurred vision and, rarely, angle-closure glaucoma.",
       "src": "NHS"
      },
      {
-      "t": "They may cause neurological side effects, especially in older people.",
+      "t": "In older adults, oxybutynin carries a higher risk of affecting thinking than solifenacin, trospium or darifenacin.",
       "src": "Kreydin 2021"
      },
      {
@@ -42812,6 +62833,14 @@ const DRAFTS = {
       "src": "Kanani 2018"
      },
      {
+      "t": "If a standard dose does not control symptoms, it is common practice to increase it, up to a maximum set in guidelines.",
+      "src": "Kanani 2018"
+     },
+     {
+      "t": "Doses above the licensed dose are off label.",
+      "src": "Naclerio 2024"
+     },
+     {
       "t": "If increased doses fail, omalizumab, an anti-IgE antibody, is the third-line add-on.",
       "src": "Kanani 2018"
      },
@@ -42835,7 +62864,8 @@ const DRAFTS = {
   ],
   "sources": [
    "Kanani A, Betschel SD, Warrington R. Urticaria and angioedema. Allergy, Asthma, and Clinical Immunology: Official Journal of the Canadian Society of Allergy and Clinical Immunology. 2018. https://doi.org/10.1186/s13223-018-0288-z. Licensed under CC BY 4.0. Reworded by Mess.",
-   "Contains public sector information licensed under the Open Government Licence v3.0."
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Naclerio RM, Ansotegui IJ, Canonica GW et al. Twenty-five years: The fexofenadine clinical experience ☆. The World Allergy Organization Journal. 2024. https://doi.org/10.1016/j.waojou.2024.100950. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
  "Uterine fibroids": {
@@ -42930,7 +62960,7 @@ const DRAFTS = {
       "src": "NHS"
      },
      {
-      "t": "The levonorgestrel intrauterine system reduces blood loss but not fibroid volume, and it is expelled more often than in people without fibroids.",
+      "t": "The levonorgestrel intrauterine system reduces blood loss and uterine volume but not fibroid volume, and it is expelled more often than in people without fibroids.",
       "src": "Centini 2024"
      },
      {
@@ -42953,11 +62983,11 @@ const DRAFTS = {
       "src": "Centini 2024"
      },
      {
-      "t": "Most symptoms during treatment come from low oestrogen: hot flushes, vaginal dryness, reduced libido and osteoporosis.",
+      "t": "Most symptoms during treatment come from low oestrogen, including hot flushes, vaginal dryness, reduced libido and osteoporosis.",
       "src": "Centini 2024"
      },
      {
-      "t": "Procedures include myomectomy, hysterectomy and uterine artery embolisation, which blocks the blood supply so that the fibroids shrink.",
+      "t": "Surgery includes myomectomy and hysterectomy; uterine artery embolisation is a non-surgical option, which blocks the blood supply so that the fibroids shrink.",
       "src": "NHS"
      },
      {
@@ -43345,6 +63375,618 @@ const DRAFTS = {
    "Menichelli D, Gazzaniga G, Del Sole F et al. Acute upper and lower gastrointestinal bleeding management in older people taking or not taking anticoagulants: a literature review. Frontiers in Medicine. 2024. https://doi.org/10.3389/fmed.2024.1399429. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Varicose veins": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Varicose veins form when vein valves fail and pressure builds up; the same high pressure can go on to damage the skin.",
+  "steps": [
+   {
+    "h": "Failed valves",
+    "bridge": "Varicose veins are swollen, twisted veins under the skin, usually on the legs.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Valves in the leg veins normally prevent blood flowing backwards when the muscles relax.",
+      "src": "Fayyaz 2024"
+     },
+     {
+      "t": "When the valves do not work properly, blood builds up and the pressure makes the vein swell and twist.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Who gets them",
+    "bridge": "Varicose veins are more likely in some people.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "More likely in women, older or overweight people, in pregnancy, with long periods of standing or sitting, and with a family history.",
+      "src": "NHS"
+     },
+     {
+      "t": "They are also more likely after a deep vein thrombosis.",
+      "src": "NHS"
+     },
+     {
+      "t": "A previous acute deep vein thrombosis is the most common event behind secondary disease, in which vein walls and valves are damaged.",
+      "src": "Ortega 2021"
+     }
+    ]
+   },
+   {
+    "h": "Legs that ache, then skin that changes",
+    "bridge": "Varicose veins sometimes cause leg symptoms.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "They sometimes cause aching, heaviness, itching, colour changes, dry or scaly skin, and swollen ankles or legs.",
+      "src": "NHS"
+     },
+     {
+      "t": "Symptoms may be worse after long standing and may get better on resting with the legs up.",
+      "src": "NHS"
+     },
+     {
+      "t": "Untreated, chronic venous insufficiency may progress to oedema, discolouration, eczema, lipodermatosclerosis and venous ulcers.",
+      "src": "Fayyaz 2024"
+     },
+     {
+      "t": "Thread veins are different: small red, blue or purple veins that are usually harmless.",
+      "src": "NHS"
+     },
+     {
+      "t": "Exclude other causes of ankle oedema, such as cardiac failure, hypoalbuminaemia or hypothyroidism.",
+      "src": "Ortega 2021"
+     }
+    ]
+   },
+   {
+    "h": "Check the veins, and the arteries",
+    "bridge": "Duplex ultrasound is usually used to confirm varicose veins and plan treatment.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Referral may follow symptoms such as pain, heaviness, swelling, itching or skin changes, or complications such as leg ulcers.",
+      "src": "NHS"
+     },
+     {
+      "t": "The ankle brachial pressure index should be measured before compression, to rule out arterial disease.",
+      "src": "Ortega 2021"
+     }
+    ]
+   },
+   {
+    "h": "The order of treatment",
+    "bridge": "Endothermal ablation is usually the first choice of treatment for varicose veins.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "It uses radio waves or a laser to heat the vein and close it off.",
+      "src": "NHS"
+     },
+     {
+      "t": "Foam sclerotherapy is usually offered if endothermal ablation is not suitable.",
+      "src": "NHS"
+     },
+     {
+      "t": "Ligation and stripping may be offered if simpler procedures are not suitable.",
+      "src": "NHS"
+     },
+     {
+      "t": "Compression stockings are offered only if procedures are not suitable or not needed, and not with arterial blood flow problems.",
+      "src": "NHS"
+     },
+     {
+      "t": "In pregnancy, stockings may be used; procedures are not usually recommended, and the veins often improve after the birth.",
+      "src": "NHS"
+     },
+     {
+      "t": "Self-care: healthy weight, raised legs, no smoking, and no long periods of standing or sitting.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "What can go wrong",
+    "bridge": "Varicose veins do not usually cause serious problems, but complications can happen.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "They can sometimes cause bleeding, varicose eczema, venous leg ulcers, superficial vein thrombosis and deep vein thrombosis.",
+      "src": "NHS"
+     },
+     {
+      "t": "Venous leg ulcers can happen when high pressure in the leg veins damages the skin.",
+      "src": "NHS"
+     },
+     {
+      "t": "Venous ulcers are usually cleaned and dressed, and compression bandages or stockings may be given to help healing.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Endothermal ablation is usually the first choice for varicose veins that need treatment.",
+   "Check for arterial disease before compression.",
+   "A previous deep vein thrombosis makes varicose veins more likely."
+  ],
+  "gaps": [
+   "First aid for a bleeding varicose vein",
+   "How superficial vein thrombosis is treated",
+   "Bedside tests for reflux at the saphenous junctions",
+   "What to do when deep and superficial veins are both diseased"
+  ],
+  "sources": [
+   "Fayyaz F, Vaghani V, Ekhator C et al. Advancements in Varicose Vein Treatment: Anatomy, Pathophysiology, Minimally Invasive Techniques, Sclerotherapy, Patient Satisfaction, and Future Directions. Cureus. 2024. https://doi.org/10.7759/cureus.51990. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Ortega MA, Fraile-Martínez O, García-Montero C et al. Understanding Chronic Venous Disease: A Critical Overview of Its Pathophysiology and Medical Management. Journal of Clinical Medicine. 2021. https://doi.org/10.3390/jcm10153239. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Vasa praevia": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "In vasa praevia, unprotected fetal vessels lie over the cervix; if they rupture in labour, the baby can bleed to death quickly, so caesarean section before labour is usual.",
+  "steps": [
+   {
+    "h": "Vessels in the wrong place",
+    "bridge": "The fetal vessels lie over the cervix without protection.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Fetal vessels run through the membranes over the internal cervical os, below the presenting part, unprotected by placenta or cord.",
+      "src": "Attilakos 2024"
+     },
+     {
+      "t": "This can follow a velamentous cord insertion, or vessels running between the lobes of a placenta with an accessory lobe.",
+      "src": "Attilakos 2024"
+     },
+     {
+      "t": "In velamentous insertion, the cord attaches to the membranes instead of the central placenta.",
+      "src": "Buchanan-Hughes 2020"
+     },
+     {
+      "t": "Risk factors: abnormal placentation, IVF, multiple pregnancy, placenta praevia or a low-lying placenta, and velamentous cord insertion.",
+      "src": "Oladipo 2024"
+     }
+    ]
+   },
+   {
+    "h": "Why the baby is in danger",
+    "bridge": "The vessels that can tear belong to the baby.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "If they rupture in labour, the baby can lose blood rapidly and die.",
+      "src": "Attilakos 2024"
+     },
+     {
+      "t": "The baby's movements and compression may also cut the oxygen supply.",
+      "src": "Oladipo 2024"
+     }
+    ]
+   },
+   {
+    "h": "Blood when the waters break",
+    "bridge": "It may not be known until labour.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Among UK women diagnosed around birth, most had bleeding, most often when the membranes ruptured.",
+      "src": "Attilakos 2024"
+     },
+     {
+      "t": "Bleeding after the membranes rupture, with an abnormal fetal heart tracing, should bring vasa praevia to mind.",
+      "src": "Oladipo 2024"
+     },
+     {
+      "t": "Bleeding earlier in pregnancy could be a missed opportunity to diagnose it.",
+      "src": "Attilakos 2024"
+     }
+    ]
+   },
+   {
+    "h": "Tell it from other bleeding",
+    "bridge": "It may mimic other causes of bleeding late in pregnancy.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Ruptured vasa praevia may mimic placental abruption.",
+      "src": "Attilakos 2024"
+     },
+     {
+      "t": "Abruption can cause stomach pain, bleeding and frequent contractions.",
+      "src": "NHS"
+     },
+     {
+      "t": "Placenta praevia covers the cervix; a low-lying placenta can cause painless, bright red bleeding.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Find it before labour",
+    "bridge": "Finding it before labour changes the outcome.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Guidelines agree on transvaginal ultrasound with colour and pulsed Doppler in mid-pregnancy, confirmed in the third trimester.",
+      "src": "Attilakos 2024"
+     },
+     {
+      "t": "It can resolve in the second and early third trimesters.",
+      "src": "Oladipo 2024"
+     },
+     {
+      "t": "Routine screening is not advised in the UK, because it could do more harm than good, although evidence is scarce.",
+      "src": "Attilakos 2024"
+     },
+     {
+      "t": "In the UK study, there were no perinatal deaths when it was diagnosed or suspected before labour.",
+      "src": "Attilakos 2024"
+     },
+     {
+      "t": "Cases not diagnosed before labour had high perinatal mortality and morbidity.",
+      "src": "Attilakos 2024"
+     }
+    ]
+   },
+   {
+    "h": "Deliver by caesarean",
+    "bridge": "The aim is birth before the membranes rupture.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "A suspicion before labour usually leads to caesarean section before labour, avoiding rupture of the vessels.",
+      "src": "Attilakos 2024"
+     },
+     {
+      "t": "Antenatal steroids and hospital admission are to be considered in the weeks before the planned birth.",
+      "src": "Attilakos 2024"
+     },
+     {
+      "t": "Vaginal bleeding or other risk factors are reasons to bring the operation forward.",
+      "src": "Attilakos 2024"
+     },
+     {
+      "t": "When it was found around birth, nearly all UK women had a caesarean section, mostly in the most urgent category.",
+      "src": "Attilakos 2024"
+     },
+     {
+      "t": "Many of those babies needed a blood transfusion.",
+      "src": "Attilakos 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "In vasa praevia, the blood that is lost can be the baby's.",
+   "Bleeding as the membranes rupture, with an abnormal fetal heart tracing, should suggest vasa praevia.",
+   "When vasa praevia is suspected before labour, caesarean section before labour is usual."
+  ],
+  "gaps": [
+   "Tests that show the blood is fetal",
+   "How the newborn is resuscitated and transfused",
+   "How close to the cervix a vessel must be",
+   "What to do in a planned vaginal birth after it resolves"
+  ],
+  "sources": [
+   "Attilakos G, David AL, Tunn R et al. Incidence and outcomes of vasa praevia in the United Kingdom. NIHR Open Research. 2024. https://doi.org/10.3310/nihropenres.13696.2. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Buchanan-Hughes A, Bobrowska A, Visintin C et al. Velamentous cord insertion: results from a rapid review of incidence, risk factors, adverse outcomes and screening. Systematic Reviews. 2020. https://doi.org/10.1186/s13643-020-01355-0. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Oladipo AF, Voity K, Murphy K et al. Vasa Previa and the Role of Fetal Fibronectin and Cervical Length Surveillance: A Review. Diagnostics. 2024. https://doi.org/10.3390/diagnostics14101016. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Vasculitis": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Vasculitis is inflammation of blood vessels: the signs depend on the vessels affected, and ANCA-associated vasculitis can damage the lungs and kidneys.",
+  "steps": [
+   {
+    "h": "Inflamed vessels starve tissue",
+    "bridge": "Vasculitis is inflammation of the blood vessels, which reduces blood flow.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Inflammation of the vessel wall can cause stenosis, aneurysm or thrombosis; the main result is ischaemia of the tissue supplied.",
+      "src": "Shumnalieva 2024"
+     }
+    ]
+   },
+   {
+    "h": "Types by vessel size",
+    "bridge": "Vessel size helps to sort the types.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Large vessel: giant cell arteritis and Takayasu arteritis.",
+      "src": "Schäfer 2020"
+     },
+     {
+      "t": "Takayasu arteritis primarily affects young women and can cause limb claudication and diminished pulses.",
+      "src": "Shumnalieva 2024"
+     },
+     {
+      "t": "Medium vessel: polyarteritis nodosa. New hypertension with fever, weight loss and joint pain is a clue.",
+      "src": "Shumnalieva 2024"
+     },
+     {
+      "t": "ANCA-associated: granulomatosis with polyangiitis, microscopic polyangiitis and eosinophilic granulomatosis with polyangiitis.",
+      "src": "Almaani 2021"
+     }
+    ]
+   },
+   {
+    "h": "What it looks like",
+    "bridge": "General symptoms come with signs from the organs affected.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Common symptoms: high temperature, sweating, tiredness, muscle or joint pain, loss of appetite and weight loss.",
+      "src": "NHS"
+     },
+     {
+      "t": "ANCA-associated, upper airway: rhinitis, sinusitis, deafness or nosebleeds.",
+      "src": "Almaani 2021"
+     },
+     {
+      "t": "ANCA-associated, lungs: cough, haemoptysis, breathlessness or low oxygen, typically with bilateral infiltrates.",
+      "src": "Almaani 2021"
+     },
+     {
+      "t": "ANCA-associated, kidneys: haematuria, proteinuria and a raised serum creatinine.",
+      "src": "Almaani 2021"
+     },
+     {
+      "t": "ANCA-associated, nerves and skin: mononeuritis multiplex, hearing loss and purpura.",
+      "src": "Almaani 2021"
+     },
+     {
+      "t": "Eosinophilic granulomatosis with polyangiitis is associated with asthma and eosinophilia.",
+      "src": "Shumnalieva 2024"
+     }
+    ]
+   },
+   {
+    "h": "Antibody, then tissue",
+    "bridge": "ANCA testing is routine when ANCA-associated vasculitis is suspected.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "ANCAs can also be found in other autoimmune or infectious conditions.",
+      "src": "Almaani 2021"
+     },
+     {
+      "t": "With kidney involvement, a kidney biopsy is preferred, when possible, to confirm the diagnosis.",
+      "src": "Almaani 2021"
+     },
+     {
+      "t": "Bleeding into the alveoli can look like pulmonary oedema, pneumonia or anti-glomerular basement membrane disease.",
+      "src": "Da Silva 2022"
+     }
+    ]
+   },
+   {
+    "h": "Induce, then maintain",
+    "bridge": "ANCA-associated vasculitis is treated in two phases: control the disease, then prevent relapse.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Induction: cyclophosphamide added to glucocorticoids improves remission rates; rituximab was non-inferior in a trial that left out severe kidney disease.",
+      "src": "Almaani 2021"
+     },
+     {
+      "t": "Maintenance is typically started after remission to lower the risk of relapse, with rituximab or azathioprine.",
+      "src": "Almaani 2021"
+     },
+     {
+      "t": "Suspected giant cell arteritis: start high-dose steroids before the diagnosis is confirmed, because vision can be lost.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Harm from treatment",
+    "bridge": "The drugs that control vasculitis also bring risks.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "With rituximab, prophylactic co-trimoxazole should be considered: immunosuppression raises the infection rate, including Pneumocystis jirovecii pneumonia.",
+      "src": "Almaani 2021"
+     },
+     {
+      "t": "Consider protection against osteoporosis, gastric ulcer and candida for everyone on high-dose or prolonged glucocorticoids.",
+      "src": "Almaani 2021"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "The lungs and kidneys are the most common sites in ANCA-associated vasculitis.",
+   "A positive ANCA can also occur in other autoimmune or infectious conditions.",
+   "A kidney biopsy is preferred, when possible, to confirm kidney vasculitis."
+  ],
+  "gaps": [
+   "Doses of steroids, rituximab and cyclophosphamide",
+   "When plasma exchange helps",
+   "Details of giant cell arteritis, IgA vasculitis and Kawasaki disease",
+   "Behçet's disease and cryoglobulinaemia"
+  ],
+  "sources": [
+   "Shumnalieva R, Mileva N, Padjen I et al. Management of Coronary Artery Diseases in Systemic Vasculitides: Complications and Strategies. Medicina. 2024. https://doi.org/10.3390/medicina60101574. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Schäfer VS, Jin L, Schmidt WA. Imaging for Diagnosis, Monitoring, and Outcome Prediction of Large Vessel Vasculitides. Current Rheumatology Reports. 2020. https://doi.org/10.1007/s11926-020-00955-y. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Almaani S, Fussner LA, Brodsky S et al. ANCA-Associated Vasculitis: An Update. Journal of Clinical Medicine. 2021. https://doi.org/10.3390/jcm10071446. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Da Silva RC, Adhikari P. Granulomatosis With Polyangiitis Presenting With Diffuse Alveolar Hemorrhage: A Systematic Review. Cureus. 2022. https://doi.org/10.7759/cureus.29909. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
+ "Venous thromboembolism in pregnancy": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Pregnancy raises all three parts of Virchow's triad, so suspected clots are treated early with low-molecular-weight heparin, which does not cross the placenta.",
+  "steps": [
+   {
+    "h": "Why pregnancy makes clots",
+    "bridge": "Pregnancy increases all three parts of Virchow's triad.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Endothelial trauma, venous stasis and hypercoagulability all increase; this limits blood loss in labour but raises the risk of clots.",
+      "src": "Moroi Ș 2024"
+     },
+     {
+      "t": "The uterus presses on the inferior vena cava or iliac veins, so blood pools in the legs.",
+      "src": "Moroi Ș 2024"
+     },
+     {
+      "t": "The risk rises through pregnancy and is greatest in the postpartum period.",
+      "src": "Moroi Ș 2024"
+     },
+     {
+      "t": "The strongest risk factors are a previous clot and high-risk thrombophilia.",
+      "src": "Raia-Barjat 2022"
+     },
+     {
+      "t": "Others include age, BMI, smoking, twins, pre-eclampsia, caesarean section and haemorrhage.",
+      "src": "Raia-Barjat 2022"
+     },
+     {
+      "t": "Some may appear later: hyperemesis, ovarian hyperstimulation, admission or immobility, fractures and surgery.",
+      "src": "Moroi Ș 2024"
+     }
+    ]
+   },
+   {
+    "h": "Clues in the leg",
+    "bridge": "Pain and swelling mainly on one side are the most frequent symptoms.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "They can come with warmth, redness or tenderness.",
+      "src": "Moroi Ș 2024"
+     },
+     {
+      "t": "The left leg is affected more often, perhaps because the left iliac vein is compressed by the right iliac artery and the uterus.",
+      "src": "Moroi Ș 2024"
+     },
+     {
+      "t": "In pregnancy, clots often start in the iliac or femoral veins rather than the calf.",
+      "src": "Moroi Ș 2024"
+     },
+     {
+      "t": "Rarely, pelvic vein thrombosis causes only lower tummy pain.",
+      "src": "NHS"
+     },
+     {
+      "t": "Normal cramps and swelling, cellulitis, a Baker's cyst or a muscle tear can look similar.",
+      "src": "Moroi Ș 2024"
+     }
+    ]
+   },
+   {
+    "h": "Clues in the chest",
+    "bridge": "Symptoms of a lung clot overlap with normal pregnancy.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "The most frequent are shortness of breath, a fast heart rate and chest pain; these may also occur in normal pregnancy.",
+      "src": "Moroi Ș 2024"
+     },
+     {
+      "t": "Leg symptoms with shortness of breath or chest pain need emergency help at once.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Leg scan, then chest",
+    "bridge": "The first test avoids radiation.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Doppler ultrasound of the leg is the first-line test for a symptomatic deep vein thrombosis.",
+      "src": "Moroi Ș 2024"
+     },
+     {
+      "t": "If it shows a clot, chest imaging is not required, because treatment is the same.",
+      "src": "Moroi Ș 2024"
+     },
+     {
+      "t": "If leg ultrasound shows no proximal clot or is not conclusive: chest X-ray, then V/Q scan or CTPA.",
+      "src": "Moroi Ș 2024"
+     },
+     {
+      "t": "D-dimer rises in normal pregnancy, and can be normal even with a confirmed lung clot, which limits its value.",
+      "src": "Moroi Ș 2024"
+     }
+    ]
+   },
+   {
+    "h": "Heparin first",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Low-molecular-weight heparin is the first choice, and heparins do not cross the placenta.",
+      "src": "Moroi Ș 2024"
+     },
+     {
+      "t": "Warfarin can cross the placenta and cause miscarriage, stillbirth, birth defects and bleeding, so heparin is used instead.",
+      "src": "Moroi Ș 2024"
+     },
+     {
+      "t": "Direct oral anticoagulants should not be used in pregnancy or breastfeeding.",
+      "src": "Moroi Ș 2024"
+     },
+     {
+      "t": "After birth, warfarin or low-molecular-weight heparin can be used, and warfarin is suitable in breastfeeding.",
+      "src": "Moroi Ș 2024"
+     }
+    ]
+   },
+   {
+    "h": "Collapse, and prevention",
+    "bridge": "The most dangerous clots cause haemodynamic instability.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "With instability, start with bedside echocardiography; if the right ventricle is failing, reperfusion starts without further imaging.",
+      "src": "Hobohm 2022"
+     },
+     {
+      "t": "Thrombolysis must be considered in these women, although pregnancy is a relative contraindication.",
+      "src": "Hobohm 2022"
+     },
+     {
+      "t": "Risk should be assessed in all pregnant women as early as possible.",
+      "src": "Moroi Ș 2024"
+     },
+     {
+      "t": "Women at high risk should have heparin prophylaxis before and after birth.",
+      "src": "Moroi Ș 2024"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "The risk of clots is greatest in the postpartum period.",
+   "Direct oral anticoagulants should not be used in pregnancy or breastfeeding."
+  ],
+  "gaps": [
+   "When to stop heparin around labour and epidural anaesthesia",
+   "Risk scores and when prophylaxis starts",
+   "Radiation from a V/Q scan compared with CTPA",
+   "Whether D-dimer can safely rule out a clot in pregnancy"
+  ],
+  "sources": [
+   "Moroi Ș, Weiss E, Stanciu S et al. Pregnancy-Related Thromboembolism—Current Challenges at the Emergency Department. Journal of Personalized Medicine. 2024. https://doi.org/10.3390/jpm14090926. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Raia-Barjat T, Edebiri O, Chauleur C. Venous Thromboembolism Risk Score and Pregnancy. Frontiers in Cardiovascular Medicine. 2022. https://doi.org/10.3389/fcvm.2022.863612. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Hobohm L, Farmakis IT, Münzel T et al. Pulmonary Embolism and Pregnancy—Challenges in Diagnostic and Therapeutic Decisions in High-Risk Patients. Frontiers in Cardiovascular Medicine. 2022. https://doi.org/10.3389/fcvm.2022.856594. Licensed under CC BY 4.0. Reworded by Mess."
+  ]
+ },
  "Viral-induced wheeze": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -43455,6 +64097,10 @@ const DRAFTS = {
     "bridge": "Many young children wheeze, but not all of them develop asthma later.",
     "section": "Management",
     "pts": [
+     {
+      "t": "Recurrent wheezing or severe attacks: a trial of daily inhaled steroids is recommended, then a check on how well it has worked.",
+      "src": "Fainardi 2022"
+     },
      {
       "t": "Flu vaccination can reduce the risk of influenza infection and wheezing.",
       "src": "Grandinetti 2022"
@@ -43649,6 +64295,161 @@ const DRAFTS = {
    "Catena F, De Simone B, Coccolini F et al. Bowel obstruction: a narrative review for all physicians. World Journal of Emergency Surgery: WJES. 2019. https://doi.org/10.1186/s13017-019-0240-7. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Vulval cancer": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Most vulval cancers are squamous cell carcinomas that arise through HPV or through lichen sclerosus, so any suspicious lesion should have a biopsy.",
+  "steps": [
+   {
+    "h": "Two routes to one cancer",
+    "bridge": "Vulval cancer is rare, and its most common type is squamous cell carcinoma.",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "Many cases are caused by certain types of HPV.",
+      "src": "NHS"
+     },
+     {
+      "t": "The HPV type is usually found in younger women; the other is linked with lichen sclerosus, mostly after the menopause.",
+      "src": "Pedrão 2022"
+     },
+     {
+      "t": "Differentiated VIN arises from lichen sclerosus or lichen planus and is more likely to progress than usual VIN.",
+      "src": "Pedrão 2022"
+     },
+     {
+      "t": "Smoking, a weakened immune system and earlier cervical cancer may raise the risk.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "How it shows itself",
+    "bridge": "The labia are the most common site.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Symptoms include a lump, ulcer or wart-like growth, bleeding, itching that does not improve, skin changes, a changing mole and burning on passing urine.",
+      "src": "NHS"
+     },
+     {
+      "t": "It may be raised, flat, ulcerated or warty, and skin-coloured, white, red or pigmented.",
+      "src": "Pedrão 2022"
+     },
+     {
+      "t": "Some people have no symptoms.",
+      "src": "Pedrão 2022"
+     }
+    ]
+   },
+   {
+    "h": "Why it is missed",
+    "bridge": "It often looks like an inflammatory skin condition.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "It is commonly first diagnosed as one, which delays treatment and worsens the prognosis.",
+      "src": "Pedrão 2022"
+     },
+     {
+      "t": "VIN and cancer can resemble common skin diseases, so biopsy is essential.",
+      "src": "Pedrão 2022"
+     }
+    ]
+   },
+   {
+    "h": "Prove it, then stage it",
+    "bridge": "The diagnosis rests on tissue.",
+    "section": "Investigations",
+    "pts": [
+     {
+      "t": "Symptoms that could be cancer may lead to an urgent referral.",
+      "src": "NHS"
+     },
+     {
+      "t": "Vulvoscopy uses a colposcope to look closely at the vulva.",
+      "src": "NHS"
+     },
+     {
+      "t": "Any suspicious lesion should have a biopsy.",
+      "src": "Pedrão 2022"
+     },
+     {
+      "t": "It spreads first to the inguinal and femoral lymph nodes, then to the pelvic nodes.",
+      "src": "Pedrão 2022"
+     },
+     {
+      "t": "Further tests may include blood tests and CT, MRI or PET scans.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Surgery first",
+    "bridge": "Surgery is usually the main treatment, especially when the cancer is found early.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Wide local excision is standard for early cancer: as effective as radical vulvectomy, with less psychosexual harm.",
+      "src": "Pedrão 2022"
+     },
+     {
+      "t": "Proper management of the groin nodes is the most important factor in reducing deaths.",
+      "src": "Pedrão 2022"
+     },
+     {
+      "t": "Sentinel node biopsy lowers the risk of lymphoedema and wound problems without worse survival.",
+      "src": "Pedrão 2022"
+     }
+    ]
+   },
+   {
+    "h": "Beyond surgery, and prevention",
+    "bridge": "Other treatments support surgery or replace it.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Radiotherapy may be given before or after surgery, or when surgery is not possible or the cancer has spread.",
+      "src": "NHS"
+     },
+     {
+      "t": "Chemotherapy may be used in the same settings, and to treat symptoms.",
+      "src": "NHS"
+     },
+     {
+      "t": "When cure is not possible, treatment aims to slow growth, ease symptoms and lengthen life.",
+      "src": "NHS"
+     },
+     {
+      "t": "For younger people, HPV vaccination is the best protection.",
+      "src": "NHS"
+     },
+     {
+      "t": "Treating vulval skin conditions, using condoms, which do not protect fully, and stopping smoking can lower the chance.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Any suspicious vulval lesion should have a biopsy.",
+   "Vulval cancer is commonly first diagnosed as an inflammatory condition, which delays treatment.",
+   "Vulval cancer spreads first to the inguinal and femoral lymph nodes."
+  ],
+  "gaps": [
+   "How wide the margin around the cancer should be",
+   "Who can have sentinel node biopsy instead of full node removal",
+   "Follow-up after treatment",
+   "Survival by stage"
+  ],
+  "sources": [
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Pedrão PG, Guimarães YM, Godoy LR et al. Management of Early-Stage Vulvar Cancer. Cancers. 2022. https://doi.org/10.3390/cancers14174184. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Warfarin": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -43785,6 +64586,154 @@ const DRAFTS = {
    "Menichelli D, Gazzaniga G, Del Sole F et al. Acute upper and lower gastrointestinal bleeding management in older people taking or not taking anticoagulants: a literature review. Frontiers in Medicine. 2024. https://doi.org/10.3389/fmed.2024.1399429. Licensed under CC BY 4.0. Reworded by Mess."
   ]
  },
+ "Warts": {
+  "status": "unchecked",
+  "written": "22 Dec 2026",
+  "idea": "Most warts clear by themselves; treat those that bother the patient, and reassess any that bleed or change.",
+  "steps": [
+   {
+    "h": "A virus in the skin",
+    "bridge": "Warts are benign growths caused by human papillomavirus (HPV).",
+    "section": "Pathophysiology",
+    "pts": [
+     {
+      "t": "HPV damages keratinocytes, producing rough papules or plaques.",
+      "src": "Kore 2023"
+     },
+     {
+      "t": "It spreads by close skin contact or contaminated surfaces.",
+      "src": "NHS"
+     },
+     {
+      "t": "Wet or damaged skin makes spread more likely.",
+      "src": "NHS"
+     },
+     {
+      "t": "Plantar warts: barefoot walking in public, sweaty feet, heated pools and weak immunity raise the risk.",
+      "src": "Rayo Pérez 2024"
+     }
+    ]
+   },
+   {
+    "h": "Wart or callus?",
+    "bridge": "Look at the skin lines and for dots.",
+    "section": "Presentation",
+    "pts": [
+     {
+      "t": "Plantar warts are typically small, round, flat papules, tending to develop on weight-bearing areas.",
+      "src": "Rayo Pérez 2024"
+     },
+     {
+      "t": "Some people find warts itchy or painful. Verrucas are more likely to hurt.",
+      "src": "NHS"
+     },
+     {
+      "t": "Clues to a plantar wart: a positive pinch test, loss of the normal skin lines and pinpoint bleeding.",
+      "src": "Rayo Pérez 2024"
+     },
+     {
+      "t": "Dermoscopy may show red, brown or black dots, which are probably dilated capillaries.",
+      "src": "Bristow 2022"
+     },
+     {
+      "t": "Callus lacks the dots and does not interrupt the skin lines.",
+      "src": "Bristow 2022"
+     }
+    ]
+   },
+   {
+    "h": "Treat or wait?",
+    "bridge": "Leaving a wart alone is a reasonable plan.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "Warts usually go away by themselves, but may take months or even years.",
+      "src": "NHS"
+     },
+     {
+      "t": "Natural clearance is generally accepted to need cell-mediated immunity.",
+      "src": "Bristow 2022"
+     },
+     {
+      "t": "Treat if it is bothersome, painful or keeps coming back.",
+      "src": "NHS"
+     },
+     {
+      "t": "Do not use pharmacy wart treatments on the face.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "When simple treatment fails",
+    "bridge": "Plantar warts are more resistant than warts elsewhere.",
+    "section": "Management",
+    "pts": [
+     {
+      "t": "A GP may be able to freeze the wart, sometimes over several sessions.",
+      "src": "NHS"
+     },
+     {
+      "t": "Freezing commonly causes pain, blistering and skin colour change, especially in dark skin.",
+      "src": "Kore 2023"
+     },
+     {
+      "t": "Treatment failure or a facial wart: a GP might refer to dermatology.",
+      "src": "NHS"
+     },
+     {
+      "t": "A podiatrist may help if a verruca affects walking or the foot is at high risk.",
+      "src": "NHS"
+     }
+    ]
+   },
+   {
+    "h": "Genital warts and warning signs",
+    "bridge": "Site and change alter the plan.",
+    "section": "Complications",
+    "pts": [
+     {
+      "t": "Genital warts can be treated at a sexual health clinic.",
+      "src": "NHS"
+     },
+     {
+      "t": "They are frequently diagnosed by appearance, without a biopsy.",
+      "src": "Kore 2023"
+     },
+     {
+      "t": "In pregnancy with several genital warts, cryotherapy is the treatment of choice.",
+      "src": "Kore 2023"
+     },
+     {
+      "t": "The HPV vaccine reduces the chance of HPV infection, which can cause genital warts.",
+      "src": "NHS"
+     },
+     {
+      "t": "A wart that bleeds or changes in appearance should be assessed.",
+      "src": "NHS"
+     }
+    ]
+   }
+  ],
+  "remember": [
+   "Pinpoint bleeding and lost skin lines suggest a plantar wart, not callus.",
+   "Salicylic acid has better evidence than cryotherapy.",
+   "A wart that bleeds or changes should be assessed."
+  ],
+  "gaps": [
+   "Which topical treatment suits genital warts",
+   "How warts are managed in immunosuppressed people",
+   "When salicylic acid is unsafe on the feet",
+   "When a biopsy is needed"
+  ],
+  "sources": [
+   "Kore VB, Anjankar A. A Comprehensive Review of Treatment Approaches for Cutaneous and Genital Warts. Cureus. 2023. https://doi.org/10.7759/cureus.47685. Licensed under CC BY 3.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Rayo Pérez AM, Juárez Jiménez JM, Rayo Rosado R et al. The Effectiveness of Topical Treatment for Plantar Warts: A Retrospective Cohort Study. Infectious Disease Reports. 2024. https://doi.org/10.3390/idr16060090. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Bristow I. Paediatric Cutaneous Warts and Verrucae: An Update. International Journal of Environmental Research and Public Health. 2022. https://doi.org/10.3390/ijerph192416400. Licensed under CC BY 4.0. Reworded by Mess.",
+   "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+ },
  "Whooping cough": {
   "status": "unchecked",
   "written": "22 Dec 2026",
@@ -43888,8 +64837,12 @@ const DRAFTS = {
     "section": "Management",
     "pts": [
      {
-      "t": "Antibiotics help stop spread to other people, but may not reduce symptoms.",
+      "t": "If whooping cough is found early, antibiotics are given to help stop it spreading; they may not reduce symptoms.",
       "src": "NHS"
+     },
+     {
+      "t": "These antibiotics should start before the diagnosis is confirmed.",
+      "src": "Machado 2019"
      },
      {
       "t": "Macrolides remain the antibiotics of choice. Cough suppressants do not work.",

@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 34. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 35. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 19. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 18. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -10,7 +10,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc10733572 | 2 | 0 |
 | nhs-adhd-children | 8 | 0 |
 | nhs-adhd-adults | 12 | 0 |
-| pmc12443935 | 3 | 0 |
+| pmc12443935 | 4 | 0 |
 | pmc7422602 | 5 | 0 |
 | nhs-methylphenidate-children-side | 4 | 0 |
 
@@ -25,7 +25,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Presentation | Girls and women | written, not agreed | 13, 14 |
 | 8 | Investigations | Specialist assessment and informants | written, not agreed | 11, 17, 18, 19 |
 | 9 | Management | Support at home and school | written, not agreed | 20, 21 |
-| 10 | Management | Medicines and who starts them | written, not agreed | 22, 23, 24, 25, 27 |
+| 10 | Management | Medicines and who starts them | written, not agreed | 22, 23, 24, 25, 27, 36 |
 | 11 | Management | Checks before and during a stimulant | written, not agreed | 28, 29, 31 |
 | 12 | Management | Non-stimulants | written, not agreed | 26 |
 | 13 | Side effects | Appetite, sleep, heart and mental state | written, not agreed | 29, 30, 31, 32 |

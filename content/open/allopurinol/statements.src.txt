@@ -2,14 +2,14 @@
 # One line each: covers | step | how sure | level | source | where | subject | relation | object.
 # Sources: pmc10383968, nhs-allopurinol-questions, nhs-gout-treatment, pmc9498246, pmc12263481, nhs-colchicine-questions.
 # Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
-18 | mechanism | always | core | pmc10383968 | b92 | Allopurinol, a xanthine oxidase inhibitor, | blocks | the change of hypoxanthine to xanthine and the final step that makes uric acid.
+18 | mechanism | always | core | pmc10383968 | b92 | Allopurinol, a xanthine oxidase inhibitor, | inhibits | the change of hypoxanthine to xanthine and the final step that makes uric acid, and can lead to xanthine-containing stones.
 1 | mechanism | always | core | nhs-allopurinol-questions | b2 | Allopurinol | lowers | the amount of uric acid, a waste product, in the body.
 1p | mechanism | always | core | nhs-gout-treatment | b25 | Too much uric acid in the blood | causes gout because | it can lead to painful crystals around the joints.
 2 | indications | always | core | nhs-allopurinol-questions | b1.s1+b3+b4 | Allopurinol | is mainly used to | prevent gout attacks.
 2p | indications | may | core | nhs-gout-treatment | b21 | People with frequent gout attacks or high uric acid levels | may need | a uric acid-lowering medicine.
 3 | indications | sometimes | core | nhs-allopurinol-questions | b3+b5 | Allopurinol | can be used to prevent | some types of kidney stones.
 4 | indications | sometimes | core | nhs-allopurinol-questions | b3+b6 | Allopurinol | can be used to prevent | problems from a build-up of uric acid during some types of cancer treatment.
-4p | indications | usually | core | pmc9498246 | b7.s4 | Most people with acute myeloid leukaemia | should receive | preventive allopurinol and intravenous fluids, to prevent kidney complications of tumour lysis syndrome.
+4p | indications | usually | core | pmc9498246 | b7.s4 | Most people with acute myeloid leukaemia | should receive | preventive allopurinol and intravenous fluids, to prevent kidney complications of tumour lysis syndrome; those with active tumour lysis syndrome should be considered for rasburicase.
 5 | management | may | core | nhs-allopurinol-questions | b9.s2 | Allopurinol for gout or kidney stones | may be needed | long term.
 5p | management | should | core | nhs-allopurinol-questions | b10+b13+b14 | People taking allopurinol | should | drink plenty of fluids, and are best taking it with food.
 6 | side effects | may | core | nhs-allopurinol-questions | b27+b28+b29+b30 | Side effects of allopurinol | include | rash or other skin reactions, nausea, vomiting and diarrhoea.
@@ -27,3 +27,5 @@
 16p | management | may | core | nhs-colchicine-questions | b2+b3+b5 | Colchicine | can be used for a short time to prevent | the attacks that may follow the start of other gout medicines.
 14 | differential | always | core | nhs-colchicine-questions | b2+b3+b4 | Colchicine | relieves | a gout attack by reducing pain and joint inflammation.
 15 | differential | usually | core | nhs-gout-treatment | b18 | Gout attacks | are usually treated with | an NSAID such as ibuprofen.
+15p | differential | usually | core | nhs-gout-treatment | b18+b19 | Attacks of gout | are usually treated with | an NSAID such as ibuprofen; steroids, as tablets or an injection, may be given if the pain and swelling do not improve.
+13p | management | do not | core | nhs-allopurinol-questions | b17+b28 | People taking allopurinol | should not stop it | unless their doctor tells them to, except that a rash or other skin reaction means stopping it and speaking to a doctor straight away.

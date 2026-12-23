@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 76. Checked by at least one checker: 74. **Agreed by two: 20.**
-- Checklist items: 38. **With an agreed statement: 15.** Partly: 12. Written but not agreed: 10. Nothing found in the sources: 1.
+- Statements written: 76. Checked by at least one checker: 76. **Agreed by two: 40.**
+- Checklist items: 38. **With an agreed statement: 20.** Partly: 10. Written but not agreed: 7. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -14,7 +14,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc9683083 | 6 | 0 |
 | nhs-pericarditis | 2 | 0 |
 | pmc7408729 | 1 | 0 |
-| pmc12787086 | 31 | 0 |
+| pmc12787086 | 31 | 20 |
 | pmc5329082 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
@@ -34,17 +34,17 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Presentation | Associated autonomic and respiratory symptoms | agreed | 3 |
 | 14 | Presentation | Presentations without typical chest pain | agreed | 3, 10, 11 |
 | 15 | Assessment | Immediate ECG assessment | partly | 12, 14, 36 |
-| 16 | Assessment | Serial cardiac biomarkers and their interpretation | partly | 8, 13, 14, 48, 59 |
+| 16 | Assessment | Serial cardiac biomarkers and their interpretation | agreed | 8, 13, 14, 48, 59 |
 | 17 | Assessment | Clinical assessment and differential diagnosis | partly | 9, 15 |
 | 18 | Assessment | Coronary angiography and culprit identification | agreed | 15, 60 |
 | 19 | Assessment | Risk assessment and complications at presentation | written, not agreed | 45, 61 |
-| 20 | Lifestyle | Risk-factor modification after an event | written, not agreed | 30, 73, 74 |
+| 20 | Lifestyle | Risk-factor modification after an event | agreed | 30, 73, 74 |
 | 21 | Lifestyle | Cardiac rehabilitation and recovery | agreed | 20, 32, 72 |
-| 22 | Drug treatment | Initial antithrombotic treatment | partly | 18, 42, 64, 65, 66, 67 |
-| 23 | Drug treatment | Reperfusion and invasive treatment | partly | 18, 36, 41, 49, 55, 56, 61, 62, 63 |
+| 22 | Drug treatment | Initial antithrombotic treatment | agreed | 18, 42, 64, 65, 66, 67 |
+| 23 | Drug treatment | Reperfusion and invasive treatment | agreed | 18, 36, 41, 49, 55, 56, 61, 62, 63 |
 | 24 | Drug treatment | Secondary-prevention treatment | agreed | 19, 42, 58, 68, 69, 70, 71, 74 |
 | 25 | Emergencies and referral | Emergency action for suspected acute coronary syndrome | partly | 2, 16, 17, 26, 34 |
-| 26 | Emergencies and referral | Immediate complications needing resuscitation | written, not agreed | 17, 33, 46, 75, 76 |
+| 26 | Emergencies and referral | Immediate complications needing resuscitation | agreed | 17, 33, 46, 75, 76 |
 | 27 | Outcomes | Complications prognosis and recurrent events | partly | 22, 29, 31, 32, 75 |
 | 28 | Confused with | Acute coronary syndrome compared with stable angina | written, not agreed | 24, 25, 26, 27, 28 |
 | 29 | Confused with | Acute coronary syndrome compared with other life-threatening chest-pain causes | written, not agreed | 33, 37, 38, 39 |
@@ -54,6 +54,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 33 | Often missed | Ongoing risk after symptoms improve | partly | 19, 27, 29 |
 | 34 | Why | Why a coronary event causes myocardial ischaemia | agreed | 4, 5, 28 |
 | 35 | Why | Why ECG and biomarker findings can differ | partly | 8, 12, 13, 23, 37, 47 |
-| 36 | Why | Why early restoration of blood flow matters | written, not agreed | 41, 76 |
+| 36 | Why | Why early restoration of blood flow matters | partly | 41, 76 |
 | 37 | Elsewhere in the world | Regional burden and presentation of acute coronary syndrome | written, not agreed | 43 |
 | 38 | Elsewhere in the world | Recognition and access to care for acute coronary syndrome where resources are limited | nothing found |  |

@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 30. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 20. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 19. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -10,6 +10,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc9580452 | 25 | 0 |
 | pmc10672107 | 2 | 0 |
 | pmc12182447 | 1 | 0 |
+| pmc10931623 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -22,7 +23,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Presentation | Chronic mesenteric ischaemia | written, not agreed | 5, 12, 13 |
 | 8 | Investigations | CT angiography without delay | written, not agreed | 14 |
 | 9 | Investigations | What blood tests and X-rays can and cannot show | written, not agreed | 16, 17 |
-| 10 | Management | Resuscitation, antibiotics and heparin | written, not agreed | 21, 22, 23 |
+| 10 | Management | Resuscitation, antibiotics and heparin | written, not agreed | 21, 22, 23, 30, 31 |
 | 11 | Management | Restoring blood flow | written, not agreed | 25 |
 | 12 | Management | When laparotomy comes first | written, not agreed | 24, 26 |
 | 13 | Management | Venous thrombosis and low-flow ischaemia | written, not agreed | 7, 27, 28 |

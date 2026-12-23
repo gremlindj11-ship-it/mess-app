@@ -1932,45 +1932,70 @@ const STORIES = {
   // built:Giant cell arteritis:start (by tools/build-story.mjs from the topic's story.json; edit that, not this)
   'Giant cell arteritis': {
     shape: 'emergency',
-    status: 'Written by AI from public sector information under the Open Government Licence v3.0. Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers what giant cell arteritis is, its symptoms, why it is urgent, tests, steroid treatment and other medicines. The gaps list the age it affects, ESR and CRP, and the main symptoms (held by the figures check).',
-    idea: 'Giant cell arteritis is inflammation of arteries, especially at the temples; without quick treatment it can cause stroke and blindness, so steroids such as prednisolone are started before the diagnosis is confirmed.',
+    status: 'Written by AI from public sector information under the Open Government Licence v3.0 and two open-access review articles (CC BY 4.0). Every point comes from a statement that at least two independent AI models checked against its source\'s own words; short versions, tables and diagrams are Mess\'s own summaries of those statements. It has not been checked against a clinical guideline. It covers what giant cell arteritis is, its main symptoms, why it is urgent, why steroids start before it is confirmed, what the tests can miss, and staying on steroids. The gaps list the age it usually starts and steroid doses.',
+    idea: 'Giant cell arteritis is inflammation of arteries. Narrowing and thrombosis of the vessels cause jaw claudication and eye problems, and without quick treatment it can lead to stroke and blindness.',
     steps: [
-      { h: 'Inflamed arteries', section: 'Pathophysiology', rows: [2, 4, 5], pts: [
+      { h: 'What is inflamed?', section: 'Pathophysiology', rows: [2, 16, 18, 19], pts: [
         'Giant cell arteritis (temporal arteritis) is inflammation of arteries, especially those at the temples, and is serious and needs urgent treatment [NHS]',
+        'In giant cell arteritis, narrowing and thrombosis of vessels from thickening of the intima is responsible for the jaw claudication and the eye problems [Szekeres 2022]'],
+        more: [
+        'The strongest risk factor for giant cell arteritis is ageing; other risk factors are a history of vascular disease, smoking, low body mass index and early menopause [Bilton 2023]',
+        'In giant cell arteritis, cytokines, particularly interleukin-6, are responsible for constitutional signs such as fever, malaise and myalgia [Szekeres 2022]'] },
+      { h: 'How does it show?', section: 'Presentation', rows: [4, 5, 20, 21, 33], bridge: 'Narrowing and thrombosis explain the jaw claudication and the eye problems. The main symptoms depend on the arteries affected.', pts: [
+        { t: 'Main symptoms, depending on the arteries affected: frequent, severe headaches; temple or scalp pain or tenderness; jaw pain while eating or talking; double vision or loss of vision. [NHS]', full: 'The main symptoms of giant cell arteritis (temporal arteritis), which depend on the arteries affected, are frequent, severe headaches, pain or tenderness at the temples or on the scalp, jaw pain while eating or talking, and vision problems such as double vision or loss of vision in one or both eyes' },
         'General symptoms of temporal arteritis are common, such as flu-like symptoms, unintentional weight loss, depression and tiredness [NHS]',
-        'Some people with temporal arteritis also develop polymyalgia rheumatica, with pain, stiffness and inflammation in the muscles around the shoulders, neck and hips [NHS]'] },
-      { h: 'Why it is urgent', section: 'Presentation', rows: [6, 9], bridge: 'Without quick treatment, temporal arteritis can lead to stroke and blindness.', pts: [
+        'Some people with temporal arteritis also develop polymyalgia rheumatica, with pain, stiffness and inflammation in the muscles around the shoulders, neck and hips [NHS]'],
+        more: [
+        { t: 'Large vessel disease can cause limb claudication or absent pulses, and chest or back pain if the aorta is involved. [Bilton 2023]', full: 'Large vessel giant cell arteritis can cause intermittent limb claudication or absent pulses, depending on the vessels affected, and chest or back pain if the aorta is involved' },
+        { t: 'Visual symptoms include amaurosis fugax, double vision and devastating visual loss (eye findings listed in the full wording). [Bilton 2023]', full: 'Visual symptoms of giant cell arteritis include amaurosis fugax, double vision and devastating visual loss; the most common eye findings include anterior and posterior ischaemic optic neuropathy, large cotton wool spots around the disc, central or cilioretinal artery occlusion and oculomotor nerve palsy' }] },
+      { h: 'Why can\'t it wait?', section: 'Complications', rows: [6, 9, 31], bridge: 'Loss of vision is one of those symptoms, and a person being assessed who has vision problems should have a same-day hospital eye appointment.', pts: [
         'Anyone who thinks they might have temporal arteritis should ask for an urgent GP appointment or get help from NHS 111, because without quick treatment it can lead to stroke and blindness [NHS]',
+        'Visual loss from giant cell arteritis has a poor outcome, with little chance of recovery [Bilton 2023]',
         'A person being assessed for temporal arteritis who has vision problems should have a same-day appointment with an ophthalmologist in a hospital eye department [NHS]'] },
-      { h: 'Tests', section: 'Investigations', rows: [7, 8], bridge: 'A GP assessing temporal arteritis asks about symptoms and examines the temples.', pts: [
-        'A GP assessing temporal arteritis asks about symptoms and examines the temples, then arranges blood tests and referral to a specialist [NHS]',
-        'Further tests for temporal arteritis may include an ultrasound scan of the temples or a temporal artery biopsy under local anaesthetic to look for signs of the condition [NHS]'] },
-      { h: 'Steroids first', section: 'Management', rows: [6, 7, 9, 10, 11, 12, 13], bridge: 'Temporal arteritis is treated with steroid medicine, started before the diagnosis is confirmed.', pts: [
+      { h: 'Treat before you\'re sure', section: 'Management', rows: [6, 7, 9, 10, 27], bridge: 'Lost vision has little chance of recovery, so treatment does not wait for proof.', pts: [
         'Temporal arteritis is treated with steroid medicine, usually prednisolone, started before the diagnosis is confirmed because of the risk of vision loss if it is not treated quickly [NHS]',
+        'High-dose glucocorticoids should be started once giant cell arteritis (GCA) is suspected [Bilton 2023]'],
+        flow: { cap: 'When giant cell arteritis is suspected', steps: [
+          { t: 'Urgent GP appointment or help from NHS 111' },
+          { t: 'High-dose steroids once it is suspected, before it is confirmed' },
+          { ask: 'Any vision problems?', paths: [{ if: 'Yes', then: 'Same-day hospital eye appointment as well' }, { if: 'No' }] },
+          { t: 'Blood tests and referral to a specialist' }], src: 'NHS; Bilton 2023' } },
+      { h: 'Then look for proof', section: 'Investigations', rows: [7, 8, 23, 24, 25], bridge: 'Steroids have started, but the diagnosis is still not confirmed. No single blood test will settle it.', pts: [
+        'A GP assessing temporal arteritis asks about symptoms and examines the temples, then arranges blood tests and referral to a specialist [NHS]',
+        'Further tests for temporal arteritis may include an ultrasound scan of the temples or a temporal artery biopsy under local anaesthetic to look for signs of the condition [NHS]',
+        { t: 'No routine blood marker definitively diagnoses it: CRP, ESR or plasma viscosity, and platelets are not specific, but with the clinical findings, imaging or biopsy they may add certainty. [Bilton 2023]', full: 'No routine blood marker definitively diagnoses giant cell arteritis: CRP, ESR or plasma viscosity, and platelet count are not specific, but used together with the clinical findings, vascular imaging or biopsy they may add diagnostic certainty' },
+        'The presence of skip lesions in giant cell arteritis is a widely known factor limiting the sensitivity of temporal artery biopsy (TAB) [Bilton 2023]'],
+        more: [
+        { t: 'Typical ultrasound finding: a dilated superficial temporal artery with a dark, non-compressible halo in its wall, though the halo is not pathognomonic. [Szekeres 2022]', full: 'The typical ultrasound finding in giant cell arteritis is a dilated superficial temporal artery with a non-compressible, dark (hypoechoic) halo in the vessel wall, though this halo sign is not unique to the condition' }] },
+      { h: 'Staying safe on steroids', section: 'Management', rows: [11, 12, 13, 14, 15, 28, 29, 30, 34], bridge: 'The lower steroid dose may go on for several years, and it should not be stopped suddenly unless a doctor says so.', pts: [
         { t: 'Steroids come in two stages: a high dose for a few weeks to control symptoms, then a lower dose for longer, possibly years; a few people need them for life. [NHS]', full: 'Steroid treatment for temporal arteritis has two stages: a high initial dose for a few weeks to control symptoms, then a lower dose over a longer time, possibly several years; a small number of people need steroids for life' },
-        'People treated for temporal arteritis have regular follow-ups to check progress and look for side effects [NHS]',
-        'A prescribed course of steroids for temporal arteritis should not be stopped suddenly unless a doctor says so, because stopping could make the person very ill [NHS]'],
-        flow: { cap: 'Suspected giant cell arteritis', steps: [
-          { t: 'Urgent GP appointment or NHS 111' },
-          { ask: 'Any vision problems?', paths: [{ if: 'Yes', then: 'Same-day hospital eye appointment' }, { if: 'No', then: 'Blood tests and specialist referral' }] },
-          { t: 'Steroids started before the diagnosis is confirmed' }], src: 'NHS' } },
-      { h: 'Protecting against side effects', section: 'Management', rows: [14, 15], bridge: 'Other medicines for temporal arteritis may include low-dose aspirin and a proton pump inhibitor.', pts: [
+        { t: 'A prescribed course of steroids for temporal arteritis should not be stopped suddenly unless a doctor says so, because stopping could make the person very ill [NHS]', learn: { k: 'l', hook: 'People taking steroids for Addison\'s disease should carry a steroid emergency card at all times, showing they take steroid medicine that should not be stopped suddenly', at: [{ n: 'Addison\'s disease', row: 14 }] } },
+        { t: 'Gradual, controlled steroid reduction is imperative, to balance the risk of flare or relapse against the risk of metabolic side effects. [Bilton 2023]', full: 'In giant cell arteritis, gradual and controlled glucocorticoid reduction is imperative, to balance the risk of flare or relapse against the risk of metabolic side effects; the burden of side effects from long-term glucocorticoids, and their management, are well known' },
+        { t: 'A bisphosphonate may protect against osteoporosis on prednisolone, and immunosuppressants can let the steroid dose come down and help stop it returning. [NHS]', full: 'People with temporal arteritis may also take a bisphosphonate to lower the risk of osteoporosis on prednisolone, and immunosuppressants to allow the steroid dose to be reduced and help stop the condition returning' },
         { t: 'Other medicines may include low-dose aspirin to lower stroke or heart attack risk, and a PPI to protect the stomach from prednisolone. [NHS]', full: 'Other medicines for temporal arteritis may include low-dose aspirin to lower the risk of stroke or heart attack, and a proton pump inhibitor to lower the risk of indigestion or a stomach ulcer from prednisolone' },
-        { t: 'A bisphosphonate may protect against osteoporosis on prednisolone, and immunosuppressants can let the steroid dose come down and help stop it returning. [NHS]', full: 'People with temporal arteritis may also take a bisphosphonate to lower the risk of osteoporosis on prednisolone, and immunosuppressants to allow the steroid dose to be reduced and help stop the condition returning' }],
+        { t: 'Sources differ on aspirin: a review finds not good enough evidence to consider it as an add-on, and its bleeding risk matters, especially with steroids. [Bilton 2023]', full: 'In giant cell arteritis, there is not good enough evidence to consider low-dose aspirin as an adjunctive (add-on) treatment, and clinicians must recognise its established bleeding (haemorrhagic) risks, especially when it is taken with glucocorticoids' }],
+        more: [
+        'People treated for temporal arteritis have regular follow-ups to check progress and look for side effects [NHS]',
+        'Tocilizumab, a monoclonal antibody that blocks the interleukin-6 receptor, has significant glucocorticoid-sparing effects in new-onset and relapsing giant cell arteritis [Bilton 2023]',
+        'In giant cell arteritis, low-dose methotrexate gives a modest reduction in relapse and in total glucocorticoid dose, and is used routinely in clinical practice in the UK and Europe [Bilton 2023]'],
         read_more: [{ t: 'NHS: Temporal arteritis', url: 'https://www.nhs.uk/conditions/temporal-arteritis/' }] }
     ],
     remember: [
-      'Giant cell arteritis is inflamed arteries, especially at the temples.',
-      'Without quick treatment it can cause stroke and blindness.',
-      'Steroids start before the diagnosis is confirmed, and must not be stopped suddenly.'
+      'In suspected giant cell arteritis, vision problems need a same-day hospital eye appointment.',
+      'Start high-dose steroids once giant cell arteritis is suspected, before it is confirmed.',
+      'Do not stop the steroids suddenly unless a doctor says so.'
     ],
+    predict: { q: 'You suspect giant cell arteritis, but nothing has confirmed it yet. When should high-dose steroids start?', opts: ['Once it is suspected', 'Once a biopsy confirms it', 'Once a blood test confirms it'], a: 0, step: 3, why: 'They start before the diagnosis is confirmed because of the risk of vision loss if it is not treated quickly.', rows: [10, 27] },
+    explain: { q: 'Why do steroids start before giant cell arteritis is confirmed?', check: ['There is a risk of vision loss if it is not treated quickly', 'Lost vision has little chance of recovery', 'So high-dose steroids start once it is suspected'], rows: [10, 27, 31] },
     sources: [
-      { t: 'Temporal arteritis, www.nhs.uk (updated 2023-08-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/giant-cell-arteritis/' }
+      { t: 'Temporal arteritis, www.nhs.uk (updated 2023-08-14). Contains public sector information licensed under the Open Government Licence v3.0.', url: 'https://www.nhs.uk/conditions/giant-cell-arteritis/' },
+      { t: 'Szekeres D, Al Othman B. Current developments in the diagnosis and treatment of giant cell arteritis. Frontiers in Medicine. 2022. https://doi.org/10.3389/fmed.2022.1066503. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.3389/fmed.2022.1066503' },
+      { t: 'Bilton EJ, Mollan SP. Giant cell arteritis: reviewing the advancing diagnostics and management. Eye. 2023. https://doi.org/10.1038/s41433-023-02433-y. Licensed under CC BY 4.0. Reworded by Mess.', url: 'https://doi.org/10.1038/s41433-023-02433-y' }
     ],
     gaps: [
-      { t: 'The main symptoms (headache, scalp tenderness, jaw pain, vision problems)' },
-      { t: 'ESR and CRP' },
-      { t: 'Who gets it' }
+      { t: 'The age it usually starts (written, but waiting for a second source)' },
+      { t: 'Steroid doses' },
+      { t: 'Whether blood tests are taken before the first steroid dose' }
     ]
   },
   // built:Giant cell arteritis:end

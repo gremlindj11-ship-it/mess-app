@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 29. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 18. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 18. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -10,6 +10,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc13309279 | 10 | 0 |
 | pmc12372004 | 11 | 0 |
 | nhs-severe-vomiting-pregnancy | 7 | 0 |
+| pmc11822327 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -25,9 +26,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Investigations | Clinical diagnosis and scoring severity | written, not agreed | 12, 13 |
 | 11 | Management | Who can stay at home and who needs hospital | written, not agreed | 14, 15, 22 |
 | 12 | Management | Anti-sickness medicines | written, not agreed | 18, 19 |
-| 13 | Management | Fluids and electrolytes | written, not agreed | 16, 17 |
+| 13 | Management | Fluids and electrolytes | written, not agreed | 16, 17, 30 |
 | 14 | Management | Thiamine and heparin | written, not agreed | 20, 21 |
-| 15 | Complications | For the mother | written, not agreed | 23, 25, 26 |
+| 15 | Complications | For the mother | written, not agreed | 23, 25, 26, 30 |
 | 16 | Complications | For the baby | written, not agreed | 28, 29 |
 | 17 | Prognosis | How long it lasts and the next pregnancy | written, not agreed | 5 |
 | 18 | Why | Why thyroid tests can look abnormal | written, not agreed | 7 |

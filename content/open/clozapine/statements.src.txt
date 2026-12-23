@@ -2,9 +2,9 @@
 # One line each: covers | step | how sure | level | source | where | subject | relation | object.
 # Sources: pmc9317288, pmc8191852, pmc10813979, mhra-clozapine-constipation, pmc8378287, mhra-clozapine-levels, mhra-smoking-interactions, pmc11738859.
 # Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
-1 | mechanism | always | core | pmc9317288 | b4.s2+b4.s4 | Clozapine | has | weak effects on most dopamine receptors, but strongly blocks D4, serotonin, histamine, muscarinic and alpha receptors.
+1 | mechanism | always | core | pmc9317288 | b4.s2+b4.s4 | Clozapine | has | weak blocking activity at D1, D2, D3 and D5 dopamine receptors, but strongly blocks D4; it also has potent anti-adrenergic, anticholinergic, antihistaminic, antiserotoninergic and anti-GABAergic properties.
 2 | indications | usually | core | pmc8191852 | b1.s1 | Clozapine | is recommended | for schizophrenia that has not responded to two or more antipsychotics.
-2p,14p | indications | always | core | pmc9317288 | b3.s3 | Clozapine | works better than | all other antipsychotics for treatment-resistant schizophrenia.
+2p,14p | indications | always | core | pmc9317288 | b3.s3 | Clozapine | is proven superior to | all other antipsychotics for multi-episode schizophrenia, and is a first-line, gold standard option for treatment-resistant schizophrenia.
 14 | side effects | usually | core | pmc10813979 | b137 | Clozapine | is much less likely than | first-generation antipsychotics to cause movement disorders.
 3 | complications | sometimes | core | pmc10813979 | b140.s2 | Clozapine-induced agranulocytosis | usually occurs | early in treatment, but can appear later.
 3p | management | must | core | pmc10813979 | b140.s8 | If agranulocytosis develops, | clozapine | must be stopped immediately.
@@ -24,4 +24,4 @@
 10 | monitoring | must | core | pmc8191852 | b5.s1 | Neutrophil counts | must be | monitored closely during clozapine treatment, because of the risk of agranulocytosis.
 11 | monitoring | should | core | mhra-clozapine-levels | b1+b2+b3+b5+b6 | Clozapine levels | should also be | checked when there is pneumonia or serious infection, an interacting medicine, or suspected toxicity; this does not replace blood counts.
 12 | management | should | core | pmc8378287 | b25.s4 | Clozapine that has been interrupted | should be | restarted at a low dose, to avoid acute intoxication.
-12p | management | should | core | pmc11738859 | b2.s3 | Clozapine | needs | to be built up again from a low dose if doses have been missed for 48 hours.
+12p | management | should | core | pmc11738859 | b2.s2-s3 | Some patients taking clozapine | have needed prompts | about the need for re-titration if a dose is missed for 48 hours.

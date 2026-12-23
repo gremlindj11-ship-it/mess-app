@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 22. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 23. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 17. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 17. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc10864552 | 2 | 0 |
 | nhs-mesalazine-about | 3 | 0 |
-| pmc9052675 | 4 | 0 |
+| pmc9052675 | 5 | 0 |
 | nhs-mesalazine-questions | 4 | 0 |
 | nhs-mesalazine-side-effects | 4 | 0 |
 | pmc9836385 | 2 | 0 |
@@ -23,7 +23,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 2 | Mechanism | How it calms inflammation | written, not agreed | 5 |
 | 3 | Uses | Ulcerative colitis and Crohn's disease | written, not agreed | 2, 3, 4 |
 | 4 | Uses | Tablets, foams, suppositories and enemas | written, not agreed | 6 |
-| 5 | Side effects | Common ones | written, not agreed | 8 |
+| 5 | Side effects | Common ones | written, not agreed | 8, 24 |
 | 6 | Side effects | Kidney inflammation | written, not agreed | 9, 11, 12 |
 | 7 | Side effects | Blood problems | written, not agreed | 13 |
 | 8 | Side effects | Pancreas, liver and heart | written, not agreed | 14 |

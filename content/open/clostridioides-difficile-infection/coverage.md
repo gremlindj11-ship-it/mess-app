@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 29. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 18. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 17. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc10811429 | 20 | 0 |
+| pmc10811429 | 21 | 0 |
 | gov-ipc-infections-a-z | 1 | 0 |
 | nhs-c-difficile | 7 | 0 |
 
@@ -21,7 +21,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 6 | Investigations | Two-step stool testing | written, not agreed | 13, 14 |
 | 7 | Investigations | Imaging the acute abdomen | written, not agreed | 15 |
 | 8 | Management | Stopping the cause and supportive care | written, not agreed | 18 |
-| 9 | Management | First-episode antibiotics | written, not agreed | 20, 21 |
+| 9 | Management | First-episode antibiotics | written, not agreed | 20, 21, 30 |
 | 10 | Management | Fulminant disease and surgery | written, not agreed | 24, 25 |
 | 11 | Management | Recurrence | written, not agreed | 21, 22, 23 |
 | 12 | Complications | Toxic megacolon, perforation and sepsis | written, not agreed | 12, 15, 26 |

@@ -12,4 +12,4 @@ Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check
 8. **Not told by the agreed rows.** Risk scores, seizure timing, children, carotid sinus syndrome.
 9. **Which teaching moves, and why?** Predictors in step 2 decide who is monitored in step 4 (10, 17).
 
-**Statements not used:** 7, 13, 16, 24, 25, 26 (disputed, held or detail kept for questions and cards).
+**Statements not used:** 7, 13, 16, 22, 24, 25, 26 (disputed, held or detail kept for questions and cards).

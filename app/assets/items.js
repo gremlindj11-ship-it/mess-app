@@ -8531,7 +8531,7 @@ const ITEMS = {
     "id": "gca-steroids-before",
     "kind": "why",
     "answer_first": true,
-    "story_step": "Steroids first",
+    "story_step": "Treat before you're sure",
     "stem": "A man with suspected temporal arteritis is started on prednisolone before his biopsy result is back. He asks why they did not wait.",
     "task": "Which explanation is most accurate?",
     "options": [
@@ -8565,7 +8565,7 @@ const ITEMS = {
     "id": "gca-vision",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "Why it is urgent",
+    "story_step": "Why can't it wait?",
     "stem": "A woman being assessed for temporal arteritis mentions she has had double vision since yesterday.",
     "task": "Who should see her, and when?",
     "options": [
@@ -8599,7 +8599,7 @@ const ITEMS = {
     "id": "gca-stopping",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "Steroids first",
+    "story_step": "Staying safe on steroids",
     "stem": "A man on prednisolone for temporal arteritis feels well and wants to stop his tablets today.",
     "task": "What is the best advice?",
     "options": [
@@ -8639,7 +8639,7 @@ const ITEMS = {
     "rows": [
      2
     ],
-    "story_step": "Inflamed arteries"
+    "story_step": "What is inflamed?"
    },
    {
     "id": "gca-pmr",
@@ -8649,7 +8649,7 @@ const ITEMS = {
     "rows": [
      5
     ],
-    "story_step": "Inflamed arteries"
+    "story_step": "How does it show?"
    },
    {
     "id": "gca-risks",
@@ -8659,7 +8659,7 @@ const ITEMS = {
     "rows": [
      6
     ],
-    "story_step": "Why it is urgent"
+    "story_step": "Why can't it wait?"
    },
    {
     "id": "gca-biopsy",
@@ -8669,7 +8669,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "Tests"
+    "story_step": "Then look for proof"
    },
    {
     "id": "gca-steroid",
@@ -8679,7 +8679,7 @@ const ITEMS = {
     "rows": [
      10
     ],
-    "story_step": "Steroids first"
+    "story_step": "Treat before you're sure"
    },
    {
     "id": "gca-ppi",
@@ -8689,7 +8689,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "Protecting against side effects"
+    "story_step": "Staying safe on steroids"
    },
    {
     "id": "gca-bisphosphonate",
@@ -8699,7 +8699,7 @@ const ITEMS = {
     "rows": [
      15
     ],
-    "story_step": "Protecting against side effects"
+    "story_step": "Staying safe on steroids"
    }
   ]
  },

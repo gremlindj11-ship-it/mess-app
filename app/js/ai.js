@@ -176,6 +176,8 @@ async function runIntent(it, text) { const t = it.topic || '', ask1 = (x) => ({ 
   case 'open': { setTimeout(() => act.topicopen(t), 0); return { text: 'Opening ' + t + '.' }; }
   } return { text: "Couldn't do that one." }; }
 async function intentReply(text, it) { ui.askLog.push({ me: true, text }, { me: false, text: '...' }); render(); const m = ui.askLog[ui.askLog.length - 1]; try { Object.assign(m, await runIntent(it, text)); } catch (e) { if (aiOffline() || (e && e.net)) { m.text = aiOffline() ? OFFLINE_MSG : NONET_MSG(e); m.prompt = buildPrompt(text, { page: true }); m.pid = 'op' + Date.now(); } else m.text = aiMsg(e); } if (ui.askOpen) render(); else render(); }
+// A list of topics as plain links, the first few showing (a cloud of 14 pills was the messiest thing on a topic page).
+const tLinks = (ns) => { const a = (n) => `<button class="tl" data-a="topicopen" data-v="${esc(n)}">${esc(n)}</button>`, few = ns.length > 5 ? 4 : 5; return `<div class="tls">${ns.slice(0, few).map(a).join('')}</div>${ns.length > few ? `<details class="tlm"><summary class="tlink s">${ns.length - few} more ▾</summary><div class="tls">${ns.slice(few).map(a).join('')}</div></details>` : ''}`; };
 const tChip = (n) => `<button class="tag" data-a="topicopen" data-v="${esc(n)}">${esc(n)}</button>`;
 Object.assign(act, {
   aion: () => { ui.aiFrom = ui.page; if (db.ai === 'none') { db.ai = 'groq'; save(); } go('Profile'); setTimeout(() => { const n = $('#aisec'); if (n) n.scrollIntoView({ block: 'start' }); const k = $('#keyin'); if (k) k.focus({ preventScroll: true }); }, 30); },

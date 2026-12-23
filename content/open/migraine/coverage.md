@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 48. Checked by at least one checker: 12. **Agreed by two: 9.**
+- Statements written: 49. Checked by at least one checker: 12. **Agreed by two: 9.**
 - Checklist items: 24. **With an agreed statement: 11.** Partly: 4. Written but not agreed: 6. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
@@ -12,6 +12,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc9985459 | 3 | 0 |
 | pmc8567924 | 1 | 0 |
 | mhra-topiramate-pregnancy | 2 | 0 |
+| mhra-nsaid-pregnancy | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -26,7 +27,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Assessment | Clinical diagnosis | written, not agreed | 24, 25 |
 | 10 | Assessment | When to seek urgent help | written, not agreed | 7 |
 | 11 | Assessment | Emergency headache features | agreed | 8, 26, 27, 28 |
-| 12 | Treatment | Acute treatments | agreed | 9, 31, 32, 33, 34, 35, 36, 37, 44, 49 |
+| 12 | Treatment | Acute treatments | agreed | 9, 31, 32, 33, 34, 35, 36, 37, 44, 49, 50 |
 | 13 | Treatment | Preventive treatments | agreed | 10, 38, 39, 40, 41, 42, 43 |
 | 14 | Treatment | Self-care and diary | agreed | 10, 13 |
 | 15 | Monitoring | When treatment needs review | agreed | 6, 10, 40 |

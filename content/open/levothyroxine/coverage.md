@@ -2,18 +2,19 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 24. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 26. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 17. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 17. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc8600254 | 6 | 0 |
 | pmc6367787 | 2 | 0 |
-| nhs-underactive-thyroid-treatment | 1 | 0 |
+| nhs-underactive-thyroid-treatment | 2 | 0 |
 | nhs-levothyroxine | 8 | 0 |
 | pmc7878675 | 1 | 0 |
 | pmc8528480 | 4 | 0 |
 | gov-levothyroxine-switching | 2 | 0 |
+| pmc11508259 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -23,8 +24,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 4 | Uses | Underactive thyroid and after thyroid surgery | written, not agreed | 5, 6 |
 | 5 | Side effects | Effects of too high a dose | written, not agreed | 7, 8 |
 | 6 | Side effects | Heart rhythm and bone | written, not agreed | 9 |
-| 7 | Cautions | Older people and heart disease | written, not agreed | 11, 12, 13 |
-| 8 | Cautions | Pregnancy | written, not agreed | 14, 15 |
+| 7 | Cautions | Older people and heart disease | written, not agreed | 11, 12, 13, 26 |
+| 8 | Cautions | Pregnancy | written, not agreed | 14, 15, 27 |
 | 9 | Interactions | Calcium, iron and acid-lowering medicines | written, not agreed | 17, 18 |
 | 10 | Interactions | Oestrogen and binding proteins | written, not agreed | 15, 16 |
 | 11 | Monitoring | Thyroid function tests | written, not agreed | 4, 12, 20 |

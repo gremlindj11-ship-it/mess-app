@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 29. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 18. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 18. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -15,6 +15,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc12904692 | 1 | 0 |
 | nhs-dexamethasone-about | 13 | 0 |
 | pmc10943326 | 3 | 0 |
+| pmc9315913 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -22,7 +23,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 2 | Mechanism | How it reduces swelling around a brain tumour | written, not agreed | 3 |
 | 3 | Uses | Swelling around a brain tumour | written, not agreed | 6, 7 |
 | 4 | Uses | Croup | written, not agreed | 8 |
-| 5 | Uses | Bacterial meningitis | written, not agreed | 9 |
+| 5 | Uses | Bacterial meningitis | written, not agreed | 9, 30 |
 | 6 | Uses | Severe COVID-19 and other uses | written, not agreed | 10, 11 |
 | 7 | Side effects | Common effects | written, not agreed | 12 |
 | 8 | Side effects | Mental health and sleep | written, not agreed | 12, 13, 14 |

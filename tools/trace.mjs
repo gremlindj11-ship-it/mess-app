@@ -48,10 +48,12 @@ export function trace({ stories = load('app/assets/stories.js', 'STORIES'), evid
       else if (!s) bad.push(`${topic} ${path}: "${text.slice(0, 90)}" is in Mess's own words but ${who.length ? 'only ' + who.join(', ') + ' confirmed it' : 'no reader confirmed it as served'}`);
       else add(path, text, 'summary', { readers: Object.values(s).join(' and ') }); };
     const label = (path, text) => { labels[path.replace(/\[\d+\]/g, '[]')] = (labels[path.replace(/\[\d+\]/g, '[]')] || 0) + 1; add(path, text, 'label'); };
-    // learn tags (understand/link): "why" or "hook" is served text made of whole agreed rows, one after another
+    // learn tags (understand/link): "why" or "hook" is served text made of whole agreed rows, one after another. A hook can hang on
+    // another topic's agreed row: the tag's "at" names that topic, so only that topic's rows are looked in
     const learnLine = (l, path) => { if (!l) return; const text = l.why || l.hook; if (!text) return; let rest = norm(text).toLowerCase().replace(/\.$/, ''), ids = [];
+      const from = [...new Set([topic, ...(l.hook ? (l.at || []).map(x => x.n) : [])])], ev = new Map(from.flatMap(n => (evidence[n] || []).map(e => [norm(e.text).toLowerCase(), e])));
       while (rest) { const k = [...ev.keys()].filter(k => rest.startsWith(k.replace(/\.$/, ''))).sort((a, b) => b.length - a.length)[0]; if (!k) break; ids.push(ev.get(k).id); rest = rest.slice(k.replace(/\.$/, '').length).replace(/^[.\s]+/, ''); }
-      if (rest || !ids.length) bad.push(`${topic} ${path}.learn: "${text.slice(0, 90)}" is not made of agreed rows of ${topic}`);
+      if (rest || !ids.length) bad.push(`${topic} ${path}.learn: "${text.slice(0, 90)}" is not made of agreed rows of ${from.join(' or ')}`);
       else add(path + '.learn', text, 'agreed row', { evidence: ids.join(' ') }); };
     const point = (p, path) => {
       if (typeof p === 'string') { const t = untag(p);

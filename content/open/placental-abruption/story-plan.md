@@ -12,4 +12,4 @@ Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check
 8. **Not told by the agreed rows.** Blood product targets, steroids, anti-D dosing, next pregnancy.
 9. **Which teaching moves, and why?** Cause first, because blood behind the placenta explains the pain, the hard uterus, the hidden loss and the clotting failure.
 
-**Statements not used:** 4, 11, 17, 24 (disputed, held or detail kept for questions and cards).
+**Statements not used:** 2, 4, 11, 17, 24 (disputed, held or detail kept for questions and cards).

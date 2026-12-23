@@ -12,4 +12,4 @@ Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check
 8. **Not told by the agreed rows.** Time to surgery, children and pregnancy, prevention of recurrence.
 9. **Which teaching moves, and why?** Cause first, because veins closing before arteries explains why Doppler can mislead.
 
-**Statements not used:** 3, 12, 14, 21, 29 (disputed, held or detail kept for questions and cards).
+**Statements not used:** 2, 3, 12, 14, 21, 29 (disputed, held or detail kept for questions and cards).

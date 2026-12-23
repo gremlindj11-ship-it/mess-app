@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 22. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 23. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 17. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 17. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -13,11 +13,12 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | gov-insulin-amyloidosis | 3 | 0 |
 | pmc10887081 | 1 | 0 |
 | gov-insulin-high-strength | 1 | 0 |
+| pmc13764195 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Mechanism | How insulin lowers glucose | written, not agreed | 2 |
-| 2 | Mechanism | Insulin and potassium | written, not agreed | 4 |
+| 2 | Mechanism | Insulin and potassium | written, not agreed | 4, 24 |
 | 3 | Types | Rapid, short, intermediate, long and mixed insulins | written, not agreed | 5, 6 |
 | 4 | Uses | Type 1, type 2 and gestational diabetes | written, not agreed | 7 |
 | 5 | Uses | Basal-bolus and mixed regimens | written, not agreed | 8 |

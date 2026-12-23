@@ -12,4 +12,4 @@ Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check
 8. **Not told by the agreed rows.** Margins, follow-up intervals and metastatic treatment.
 9. **Which teaching moves, and why?** Cause first, then precursor to cancer, then contrast with basal cell carcinoma.
 
-**Statements not used:** 3, 7, 14 (disputed, held or detail kept for questions and cards).
+**Statements not used:** 2, 3, 7, 14, 16 (disputed, held or detail kept for questions and cards).

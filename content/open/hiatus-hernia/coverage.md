@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 29. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 18. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 17. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -12,6 +12,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc7733775 | 10 | 0 |
 | nhs-hiatus-hernia | 7 | 0 |
 | pmc11417972 | 1 | 0 |
+| nhs-gastritis | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -21,7 +22,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 4 | Risk factors | Age, obesity and raised abdominal pressure | written, not agreed | 8, 9 |
 | 5 | Presentation | Reflux symptoms | written, not agreed | 11, 12 |
 | 6 | Presentation | Pressure symptoms from a large hernia | written, not agreed | 13 |
-| 7 | Presentation | Alarm symptoms | written, not agreed | 15 |
+| 7 | Presentation | Alarm symptoms | written, not agreed | 15, 30 |
 | 8 | Investigations | Endoscopy, barium swallow and CT | written, not agreed | 17, 18, 19 |
 | 9 | Management | Self-care and medicines | written, not agreed | 20, 21, 22 |
 | 10 | Management | When surgery is considered | written, not agreed | 23, 24, 25 |

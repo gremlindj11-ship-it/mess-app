@@ -2,13 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 29. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 18. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 17. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc8447593 | 27 | 0 |
 | pmc13294052 | 1 | 0 |
+| pmc10179263 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -21,7 +22,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Investigations | Checking for diabetes and sepsis | written, not agreed | 15, 16 |
 | 8 | Management | Incision and drainage | written, not agreed | 17, 18 |
 | 9 | Management | How soon to drain | written, not agreed | 19, 20, 21 |
-| 10 | Management | Antibiotics and packing | written, not agreed | 22, 23, 24 |
+| 10 | Management | Antibiotics and packing | written, not agreed | 22, 23, 24, 30 |
 | 11 | Management | A fistula found at drainage | written, not agreed | 26, 27 |
 | 12 | Complications | Fistula and recurrence | written, not agreed | 18, 25 |
 | 13 | Complications | Fournier's gangrene | written, not agreed | 10, 29 |

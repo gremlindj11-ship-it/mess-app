@@ -12,4 +12,4 @@ Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check
 8. **Not told by the agreed rows.** Fluid targets, surgery for compartment syndrome, restarting statins, length of monitoring.
 9. **Which teaching moves, and why?** Mechanism first, so the kidney injury and the fluids make sense (19, 24).
 
-**Statements not used:** 2, 11, 13, 23 (disputed, held or detail kept for questions and cards).
+**Statements not used:** 2, 11, 13, 22, 23 (disputed, held or detail kept for questions and cards).

@@ -12,4 +12,4 @@ Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check
 8. **Not told by the agreed rows.** Doses, warfarin mechanism, potassium checks.
 9. **Which teaching moves, and why?** Two separate actions, folate and sodium channel, explain the hazards.
 
-**Statements not used:** 2, 5, 7, 10, 12, 20, 22, 23, 25 (disputed, held or detail kept for questions and cards).
+**Statements not used:** 2, 5, 7, 10, 12, 20, 22, 23, 24 (disputed, held or detail kept for questions and cards).

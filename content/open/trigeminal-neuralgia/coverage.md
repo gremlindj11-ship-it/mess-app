@@ -7,8 +7,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc8461413 | 19 | 0 |
+| pmc8461413 | 18 | 0 |
 | nhs-trigeminal-neuralgia | 9 | 0 |
+| mhra-carbamazepine-skin | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|

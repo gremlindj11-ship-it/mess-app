@@ -252,7 +252,141 @@ Haemophilia|haemophilia A,haemophilia B,factor VIII deficiency,factor IX deficie
 Polycythaemia vera|polycythaemia,polycythaemia rubra vera,erythrocytosis|Clinical haematology|Deep vein thrombosis,Pulmonary embolism,Stroke,Gout,Leukaemia|Aspirin,Allopurinol
 Haemochromatosis|hereditary haemochromatosis,iron overload|Gastrointestinal (GI)|Cirrhosis,Diabetes type 2,Heart failure,Osteoarthritis|
 Phaeochromocytoma|pheochromocytoma,phaeo,paraganglioma,adrenal medulla tumour|Endocrine, diabetes and metabolic|Hypertension,Anxiety,Hyperthyroidism,Hyperparathyroidism|Propranolol,Bisoprolol,Labetalol
-Acromegaly|gigantism,growth hormone excess|Endocrine, diabetes and metabolic|Diabetes type 2,Hypertension,Sleep apnoea,Osteoarthritis,Heart failure|`;
+Acromegaly|gigantism,growth hormone excess|Endocrine, diabetes and metabolic|Diabetes type 2,Hypertension,Sleep apnoea,Osteoarthritis,Heart failure|
+Hidradenitis suppurativa|acne inversa|Dermatology|Acne,Inflammatory bowel disease,Perianal abscess|Doxycycline,Clarithromycin
+Seborrhoeic keratosis|seborrheic keratosis,seborrhoeic wart,basal cell papilloma,dermatosis papulosa nigra|Dermatology|Melanoma,Actinic keratosis,Basal cell carcinoma,Squamous cell skin cancer,Warts|
+Warts|verruca,verrucas,plantar wart,common wart,genital warts,condylomata acuminata|Dermatology|Seborrhoeic keratosis,Actinic keratosis,Squamous cell skin cancer,Cervical cancer,Genital herpes|
+Leg ulcers|venous leg ulcer,venous ulcer,arterial ulcer,chronic venous insufficiency,varicose ulcer|Dermatology|Peripheral arterial disease,Deep vein thrombosis,Cellulitis,Diabetes type 2,Pressure ulcers,Osteomyelitis|Paracetamol
+Lichen planus|oral lichen planus,lichenoid drug eruption|Dermatology|Psoriasis,Eczema,Candidiasis,Fungal skin infection|Hydrocortisone,Prednisolone
+Fungal skin infection|ringworm,tinea,tinea capitis,tinea corporis,athlete's foot,fungal nail infection,onychomycosis,kerion|Dermatology|Eczema,Psoriasis,Cellulitis,Candidiasis|
+Contact dermatitis|irritant contact dermatitis,allergic contact dermatitis,occupational dermatitis|Dermatology|Eczema,Psoriasis,Fungal skin infection|Hydrocortisone
+Rosacea|acne rosacea,rhinophyma,ocular rosacea|Dermatology|Acne,Contact dermatitis,Systemic lupus erythematosus|Doxycycline
+Burns|burn,scald,scalds,thermal injury,inhalation injury,smoke inhalation|Dermatology|Sepsis,Shock,Cellulitis,Acute respiratory distress syndrome|Paracetamol,Ibuprofen,Morphine
+Pressure ulcers|pressure sore,bed sore,bedsore,decubitus ulcer,pressure injury|Dermatology|Osteomyelitis,Sepsis,Cellulitis,Spinal cord compression,Leg ulcers|Morphine
+Actinic keratosis|solar keratosis,actinic keratoses,field cancerisation,actinic cheilitis|Dermatology|Squamous cell skin cancer,Basal cell carcinoma,Melanoma,Seborrhoeic keratosis,Psoriasis|Diclofenac
+Candidiasis|thrush,oral thrush,vaginal thrush,candidaemia,candidosis|Infection|HIV,Diabetes type 2,Bacterial vaginosis,Sepsis,Infective endocarditis|
+Blepharitis|inflamed eyelids,eyelid inflammation|Ophthalmology|Conjunctivitis,Keratitis|Doxycycline
+Keratitis|corneal ulcer,corneal infection,microbial keratitis|Ophthalmology|Corneal abrasion,Conjunctivitis,Uveitis,Acute angle-closure glaucoma,Blepharitis|Aciclovir
+Corneal abrasion|scratched cornea,scratched eye|Ophthalmology|Keratitis,Conjunctivitis,Subconjunctival haemorrhage|Paracetamol,Ibuprofen
+Central retinal artery occlusion|CRAO,retinal artery occlusion|Ophthalmology|Retinal vein occlusion,Giant cell arteritis,Stroke,Atrial fibrillation,Retinal detachment|Prednisolone,Aspirin,Clopidogrel,Alteplase
+Retinal vein occlusion|RVO,CRVO,BRVO,central retinal vein occlusion,branch retinal vein occlusion|Ophthalmology|Central retinal artery occlusion,Hypertension,Chronic glaucoma,Diabetic retinopathy,Macular degeneration|
+Subconjunctival haemorrhage|burst blood vessel in the eye|Ophthalmology|Conjunctivitis,Hypertension,Corneal abrasion,Immune thrombocytopenia|Aspirin,Warfarin,Apixaban
+Otitis externa|swimmer's ear,outer ear infection,necrotising otitis externa,malignant otitis externa|Ear, nose and throat|Otitis media,Mastoiditis,Cholesteatoma,Eczema|Paracetamol,Ibuprofen
+Mastoiditis|acute mastoiditis,mastoid infection|Ear, nose and throat|Otitis media,Otitis externa,Meningitis,Cholesteatoma|Ceftriaxone
+Cholesteatoma||Ear, nose and throat|Otitis media,Mastoiditis,Otitis externa,Bell's palsy,Meningitis|
+Labyrinthitis|vestibular neuritis,inner ear infection|Ear, nose and throat|Vertigo,Meniere's disease,Stroke,Acoustic neuroma|
+Head and neck cancer|mouth cancer,oral cancer,throat cancer,laryngeal cancer,nasopharyngeal cancer|Cancer|Lung cancer,Oesophageal cancer,Lymphoma,Thyroid cancer|
+Thyroid cancer|papillary thyroid cancer,medullary thyroid cancer,anaplastic thyroid cancer,thyroid nodule|Cancer|Hypothyroidism,Hyperthyroidism,Phaeochromocytoma,Head and neck cancer,Lymphoma|Levothyroxine
+Hypopituitarism|pituitary failure,pituitary insufficiency,panhypopituitarism,Sheehan's syndrome,pituitary apoplexy|Endocrine, diabetes and metabolic|Addison's disease,Hypothyroidism,Prolactinoma,Diabetes insipidus,Brain tumours,Hyponatraemia,Postpartum haemorrhage|Hydrocortisone,Levothyroxine
+Prolactinoma|prolactin-secreting pituitary adenoma,hyperprolactinaemia,pituitary adenoma|Endocrine, diabetes and metabolic|Hypopituitarism,Acromegaly,Hypothyroidism,Brain tumours|
+Diabetes insipidus|arginine vasopressin deficiency,arginine vasopressin resistance,AVP deficiency,AVP resistance,AVP-D,AVP-R,cranial diabetes insipidus,nephrogenic diabetes insipidus|Endocrine, diabetes and metabolic|Hypopituitarism,Diabetes type 1,Diabetes type 2,Hypercalcaemia,Hyponatraemia,Bipolar disorder|Lithium
+Primary aldosteronism|Conn's syndrome,hyperaldosteronism,primary hyperaldosteronism|Endocrine, diabetes and metabolic|Hypertension,Cushing's syndrome,Phaeochromocytoma|Spironolactone
+Refeeding syndrome|refeeding,refeeding hypophosphataemia|Endocrine, diabetes and metabolic|Eating disorders,Alcohol misuse|Thiamine
+Osteomalacia|vitamin D deficiency,rickets|Musculoskeletal|Osteoporosis,Coeliac disease,Chronic kidney disease,Hyperparathyroidism,Fibromyalgia|
+Fibromyalgia|fibromyalgia syndrome,FMS,chronic widespread pain|Musculoskeletal|Rheumatoid arthritis,Polymyalgia rheumatica,Hypothyroidism,Depression,Irritable bowel syndrome|
+Raynaud's phenomenon|Raynaud's,Raynaud's disease,Raynaud's syndrome,Raynaud phenomenon|Musculoskeletal|Systemic sclerosis,Systemic lupus erythematosus,Sjögren's syndrome,Peripheral arterial disease|
+Systemic sclerosis|scleroderma,limited cutaneous systemic sclerosis,diffuse cutaneous systemic sclerosis,CREST syndrome|Musculoskeletal|Raynaud's phenomenon,Pulmonary fibrosis,GORD,Hypertension|Ramipril
+Sjögren's syndrome|Sjogren's syndrome,Sjögren's disease,Sjogren's disease,Sjögren's,sicca syndrome|Musculoskeletal|Rheumatoid arthritis,Systemic lupus erythematosus,Lymphoma,Raynaud's phenomenon|Hydroxychloroquine
+Myositis|polymyositis,dermatomyositis,inflammatory myopathy,idiopathic inflammatory myopathy|Musculoskeletal|Polymyalgia rheumatica,Pulmonary fibrosis,Lung cancer,Systemic sclerosis|Prednisolone,Methotrexate
+Juvenile idiopathic arthritis|JIA,juvenile arthritis,juvenile rheumatoid arthritis,Still's disease|Musculoskeletal|Rheumatoid arthritis,Septic arthritis,Uveitis,Leukaemia,Perthes disease|Methotrexate,Ibuprofen
+Undescended testicle|undescended testis,undescended testes,cryptorchidism,UDT|Child health|Newborn baby check,Testicular torsion,Testicular cancer,Prematurity|
+Scarlet fever|scarlatina|Infection|Tonsillitis,Measles,Kawasaki disease|Paracetamol
+Cow's milk allergy|CMPA,cow's milk protein allergy,milk allergy|Child health|Anaphylaxis,Eczema,GORD,Urticaria,Faltering growth|Adrenaline
+Faltering growth|failure to thrive,FTT|Child health|Coeliac disease,Cystic fibrosis,Cow's milk allergy,GORD|
+Prematurity|preterm birth,premature baby,respiratory distress syndrome,retinopathy of prematurity|Child health|Necrotising enterocolitis,Cerebral palsy,Neonatal jaundice,Pre-eclampsia,Multiple pregnancy|Magnesium sulfate
+Biliary atresia||Child health|Neonatal jaundice,Newborn baby check,Cirrhosis,Faltering growth|
+Fibroadenoma|phyllodes tumour,juvenile fibroadenoma|Surgery|Breast cancer,Mastitis|
+Mastitis|breast abscess,breast infection,lactational mastitis|Obstetrics and gynaecology|Breast cancer,Postnatal care,Cellulitis,Fibroadenoma,Sepsis|Flucloxacillin,Paracetamol,Ibuprofen
+Ovarian cyst|dermoid cyst,endometrioma,functional cyst|Obstetrics and gynaecology|Ovarian torsion,Ovarian cancer,Endometriosis,Ectopic pregnancy,Polycystic ovary syndrome|
+Multiple pregnancy|twins,twin pregnancy,triplets,monochorionic twins,twin-twin transfusion syndrome,TTTS|Obstetrics and gynaecology|Pre-eclampsia,Postpartum haemorrhage,Prematurity,Placenta praevia,Placental abruption|Aspirin
+Rhesus disease|haemolytic disease of the fetus and newborn,HDFN,haemolytic disease of the newborn,rhesus incompatibility|Obstetrics and gynaecology|Neonatal jaundice,Blood transfusion,Ectopic pregnancy,Miscarriage|
+Chorioamnionitis|intra-amniotic infection,intrauterine infection,amnionitis|Obstetrics and gynaecology|Prematurity,Sepsis,Postpartum haemorrhage,Cerebral palsy,Necrotising enterocolitis|
+Congenital heart disease|congenital heart defects,tetralogy of Fallot,transposition of the great arteries,coarctation of the aorta,ventricular septal defect,VSD,patent ductus arteriosus,hole in the heart|Child health|Newborn baby check,Down's syndrome,Heart failure,Infective endocarditis,Pulmonary hypertension,Brain abscess|Digoxin,Furosemide
+Pulmonary hypertension|pulmonary arterial hypertension,PAH,cor pulmonale,CTEPH,chronic thromboembolic pulmonary hypertension|Respiratory|Heart failure,Pulmonary embolism,COPD,Pulmonary fibrosis,Congenital heart disease|Furosemide,Warfarin
+Varicose veins|venous insufficiency,chronic venous disease,varicosities,saphenous varices,venous eczema|Surgery|Deep vein thrombosis,Peripheral arterial disease,Eczema|
+Postural hypotension|orthostatic hypotension,postural drop,neurogenic orthostatic hypotension|Medicine of the older adult|Falls,Syncope,Parkinson's disease,Diabetes type 2,Peripheral neuropathy,Benign prostatic hyperplasia|Tamsulosin,Furosemide,Bisoprolol
+Cerebral venous sinus thrombosis|CVST,CVT,cerebral venous thrombosis,cerebral vein thrombosis,dural sinus thrombosis,sagittal sinus thrombosis|Neurosciences|Deep vein thrombosis,Stroke,Subarachnoid haemorrhage,Idiopathic intracranial hypertension|Warfarin,Enoxaparin
+Spinal cord injury|SCI,traumatic spinal cord injury,cord transection,spinal shock,neurogenic shock,autonomic dysreflexia|Acute and emergency|Spinal cord compression,Pulmonary embolism,Shock,Urinary retention|Gabapentin,Enoxaparin
+Neuroleptic malignant syndrome|NMS,antipsychotic malignant syndrome|Acute and emergency|Serotonin syndrome,Schizophrenia,Rhabdomyolysis,Acute kidney injury,Parkinson's disease|Olanzapine,Clozapine,Lorazepam,Levodopa
+Serotonin syndrome|serotonin toxicity,serotonergic toxicity|Acute and emergency|Neuroleptic malignant syndrome,Depression,Rhabdomyolysis,Delirium|Sertraline,Tramadol,Lorazepam,Olanzapine
+Essential tremor|familial tremor,benign essential tremor|Neurosciences|Parkinson's disease,Hyperthyroidism,Asthma|Propranolol,Gabapentin
+Carbon monoxide poisoning|CO poisoning,carboxyhaemoglobin|Acute and emergency|Migraine,Dementia,Acute coronary syndrome|
+Superior vena cava obstruction|SVCO,SVC obstruction,superior vena cava syndrome,SVCS,Pemberton's sign|Acute and emergency|Lung cancer,Lymphoma,Deep vein thrombosis,Cerebral venous sinus thrombosis|Dexamethasone,Enoxaparin
+Brain abscess|cerebral abscess,intracranial abscess,otogenic brain abscess|Neurosciences|Meningitis,Otitis media,Sinusitis,Epilepsy,Congenital heart disease|Ceftriaxone,Dexamethasone
+Transfusion reactions|haemolytic transfusion reaction,TACO,TRALI|Clinical haematology|Anaphylaxis,Sepsis,Anaemia,Sickle cell disease,Disseminated intravascular coagulation|Adrenaline,Furosemide,Paracetamol
+Pancytopenia|bone marrow failure,aplastic anaemia|Clinical haematology|Leukaemia,B12 deficiency,Neutropenic sepsis,Anaemia,Hyposplenism|Methotrexate
+Hyposplenism|asplenia|Clinical haematology|Sickle cell disease,Coeliac disease,Sepsis,Meningitis,Malaria|Phenoxymethylpenicillin,Amoxicillin
+COVID-19|COVID,coronavirus,SARS-CoV-2,long COVID|Infection|Influenza,Pneumonia,Pulmonary embolism,Acute respiratory distress syndrome|Dexamethasone
+Mumps|epidemic parotitis|Infection|Meningitis,Epididymo-orchitis,Acute pancreatitis,Rubella,Measles|Ibuprofen,Paracetamol
+Rubella|German measles,congenital rubella syndrome|Infection|Measles,Congenital heart disease,Cataracts,Mumps,Miscarriage|Paracetamol,Ibuprofen
+Tetanus|lockjaw,Clostridium tetani|Infection|Respiratory failure,Sepsis,Meningitis|
+Toxic shock syndrome|staphylococcal toxic shock,streptococcal toxic shock|Infection|Sepsis,Shock,Necrotising fasciitis,Scarlet fever|
+Toxoplasmosis|cerebral toxoplasmosis,congenital toxoplasmosis|Infection|HIV,Brain abscess,Encephalitis,Uveitis,Miscarriage|
+Trichomoniasis|Trichomonas vaginalis|Infection|Bacterial vaginosis,Candidiasis,Chlamydia,Gonorrhoea,Pelvic inflammatory disease|
+Typhoid|typhoid fever,enteric fever,Salmonella Typhi|Infection|Malaria,Gastroenteritis,Sepsis|Ceftriaxone
+Hydronephrosis|pyonephrosis|Renal and urology|Kidney stones,Acute kidney injury,Benign prostatic hyperplasia,Urinary retention,Urinary tract infection|
+Empyema|pleural infection,empyema thoracis,parapneumonic effusion,complicated parapneumonic effusion|Respiratory|Pneumonia,Pleural effusion,Lung abscess,Sepsis,Tuberculosis|Co-amoxiclav,Piperacillin-tazobactam,Alteplase
+Lung abscess|pulmonary abscess|Respiratory|Pneumonia,Empyema,Lung cancer,Tuberculosis,Alcohol misuse,Bronchiectasis|Co-amoxiclav
+Occupational lung disease|pneumoconiosis,asbestosis,silicosis,occupational asthma,work-related asthma,asbestos-related lung disease,mesothelioma|Respiratory|Asthma,Pulmonary fibrosis,Lung cancer,Tuberculosis,COPD,Pleural effusion|Salbutamol,Prednisolone
+Liver cancer|hepatocellular carcinoma,HCC,hepatoma,primary liver cancer|Cancer|Cirrhosis,Hepatitis,Fatty liver disease,Haemochromatosis,Alcohol misuse,Colorectal cancer|
+Liver abscess|pyogenic liver abscess,amoebic liver abscess,hepatic abscess,Entamoeba histolytica|Gastrointestinal (GI)|Cholangitis,Diverticulitis,Appendicitis,Sepsis,Colorectal cancer,Diabetes type 2,Liver cancer|Co-amoxiclav,Piperacillin-tazobactam
+Peritonitis|secondary peritonitis,spontaneous bacterial peritonitis,peritoneal dialysis peritonitis|Surgery|Appendicitis,Peptic ulcer,Diverticulitis,Cirrhosis,Sepsis,Pelvic inflammatory disease,Acute pancreatitis,Gastrointestinal perforation|Piperacillin-tazobactam,Ceftriaxone
+Gastrointestinal perforation|GI perforation,perforated viscus,perforated peptic ulcer,perforated duodenal ulcer,bowel perforation,oesophageal perforation,Boerhaave syndrome|Surgery|Peptic ulcer,Peritonitis,Diverticulitis,Bowel obstruction,Appendicitis,Sepsis,Mallory-Weiss tear,Acute coronary syndrome|Ibuprofen,Omeprazole,Piperacillin-tazobactam
+Mallory-Weiss tear|Mallory-Weiss syndrome,oesophageal mucosal tear,gastro-oesophageal junction tear|Gastrointestinal (GI)|Upper GI bleed,Peptic ulcer,Varices,Alcohol misuse,Eating disorders,Hyperemesis gravidarum,Hiatus hernia,Gastrointestinal perforation|Omeprazole
+Toxic megacolon|toxic dilatation of the colon,fulminant colitis|Gastrointestinal (GI)|Inflammatory bowel disease,Clostridioides difficile infection,Gastroenteritis,Bowel obstruction,Volvulus,Peritonitis,Sepsis,Gastrointestinal perforation|Hydrocortisone,Clozapine
+Genitourinary syndrome of menopause|atrophic vaginitis,vaginal atrophy,vulvovaginal atrophy,urogenital atrophy|Obstetrics and gynaecology|Menopause,Urinary tract infection,Urinary incontinence,Endometrial cancer,Lichen sclerosus,Candidiasis,Pelvic organ prolapse,Breast cancer|
+Lichen sclerosus|lichen sclerosus et atrophicus,vulval lichen sclerosus,balanitis xerotica obliterans,BXO|Dermatology|Lichen planus,Genitourinary syndrome of menopause,Paraphimosis,Candidiasis,Squamous cell skin cancer,Hypothyroidism,Urinary retention,Eczema|
+Paraphimosis|phimosis,tight foreskin,retracted foreskin|Renal and urology|Urinary retention,Lichen sclerosus,Urinary tract infection,Candidiasis,Diabetes type 2|
+Bone cancer|bone sarcoma,osteosarcoma,Ewing sarcoma,chondrosarcoma,primary bone tumour,bone tumour|Cancer|Osteomyelitis,Multiple myeloma,Breast cancer,Prostate cancer|Methotrexate
+Turner syndrome|Turner's syndrome,monosomy X,gonadal dysgenesis|Child health|Congenital heart disease,Aortic dissection,Hypothyroidism,Coeliac disease,Otitis media,Osteoporosis,Klinefelter syndrome|
+Klinefelter syndrome|Klinefelter's syndrome,47 XXY,XXY|Endocrine, diabetes and metabolic|Turner syndrome,Undescended testicle,Osteoporosis,Diabetes type 2,Deep vein thrombosis,Marfan syndrome|
+Hypothermia|accidental hypothermia|Acute and emergency|Sepsis,Hypothyroidism,Alcohol misuse,Acute kidney injury,Falls,Rhabdomyolysis,Cardiac arrest|
+Marfan syndrome|Marfan's syndrome|Cardiovascular|Aortic dissection,Pneumothorax,Retinal detachment,Mitral regurgitation,Ehlers-Danlos syndrome|Propranolol,Losartan,Bisoprolol
+Ehlers-Danlos syndrome|Ehlers-Danlos syndromes,hypermobile EDS,hEDS,vascular EDS,vEDS,classical EDS,hypermobility spectrum disorder|Musculoskeletal|Marfan syndrome,Fibromyalgia,Aortic dissection,Pneumothorax,Postural hypotension|Losartan,Bisoprolol
+Muscular dystrophy|Duchenne,Duchenne muscular dystrophy,Becker muscular dystrophy,myotonic dystrophy|Neurosciences|Myositis,Motor neurone disease,Heart block,Rhabdomyolysis,Cardiomyopathy,Respiratory failure,Cerebral palsy|Prednisolone,Ramipril
+Vasculitis|systemic vasculitis,ANCA vasculitis,ANCA-associated vasculitis,granulomatosis with polyangiitis,microscopic polyangiitis,EGPA,Churg-Strauss,polyarteritis nodosa,Takayasu arteritis,Wegener's|Musculoskeletal|Giant cell arteritis,IgA vasculitis,Kawasaki disease,Glomerulonephritis,Acute kidney injury,Asthma,Hepatitis,Osteoporosis|Prednisolone,Methotrexate
+Hydrocele|varicocele,epididymal cyst,spermatocele,haematocele|Renal and urology|Testicular cancer,Testicular torsion,Epididymo-orchitis,Hernia,Undescended testicle|
+Phobias|phobia,specific phobia,social anxiety disorder,social phobia,agoraphobia,claustrophobia,needle phobia,blood-injection-injury phobia|Mental health|Anxiety,Depression,Obsessive-compulsive disorder,Post-traumatic stress disorder,Syncope,Autism,Alcohol misuse|Sertraline,Propranolol
+Bursitis|prepatellar bursitis,housemaid's knee,olecranon bursitis,septic bursitis,trochanteric bursitis,greater trochanteric pain syndrome,GTPS,subacromial bursitis|Musculoskeletal|Septic arthritis,Gout,Rheumatoid arthritis,Osteoarthritis,Osteomyelitis,Cellulitis,Polymyalgia rheumatica|Ibuprofen,Paracetamol
+Peripheral nerve injury|neurapraxia,axonotmesis,neurotmesis,radial nerve palsy,ulnar nerve palsy,common peroneal nerve palsy,axillary nerve injury,Saturday night palsy|Neurosciences|Peripheral neuropathy,Compartment syndrome,Stroke,Spinal cord compression,Back pain,Guillain-Barre syndrome|
+Erythema nodosum||Dermatology|Sarcoidosis,Inflammatory bowel disease,Tuberculosis,Tonsillitis,Cellulitis|Ibuprofen,Prednisolone
+Diabetic nephropathy|diabetic kidney disease|Renal and urology|Diabetes type 1,Diabetes type 2,Chronic kidney disease,Hypertension,Diabetic retinopathy|Ramipril,Losartan,Dapagliflozin,Empagliflozin
+Metabolic syndrome|insulin resistance syndrome|Endocrine, diabetes and metabolic|Diabetes type 2,Hypertension,Hyperlipidaemia,Fatty liver disease,Prediabetes|Atorvastatin,Metformin
+Prediabetes|pre-diabetes,non-diabetic hyperglycaemia|Endocrine, diabetes and metabolic|Diabetes type 2,Metabolic syndrome,Gestational diabetes|Metformin
+Acute bronchitis|chest cold,acute tracheobronchitis|Respiratory|Pneumonia,Whooping cough,Influenza,COPD|
+Carotid artery dissection|internal carotid artery dissection|Neurosciences|Stroke,Transient ischaemic attack,Migraine,Subarachnoid haemorrhage|Alteplase,Aspirin,Clopidogrel,Warfarin
+Gangrene||Surgery|Peripheral arterial disease,Necrotising fasciitis,Diabetes type 2,Diabetes type 1,Sepsis|Dapagliflozin,Empagliflozin
+Tricuspid regurgitation|tricuspid valve regurgitation|Cardiovascular|Heart failure,Pulmonary hypertension,Atrial fibrillation,Infective endocarditis,Mitral regurgitation|Furosemide
+Hypertensive retinopathy||Ophthalmology|Hypertension,Diabetic retinopathy,Retinal vein occlusion,Idiopathic intracranial hypertension,Stroke|Amlodipine
+Malabsorption|malabsorption syndrome|Gastrointestinal (GI)|Coeliac disease,Chronic pancreatitis,Inflammatory bowel disease,Cystic fibrosis,B12 deficiency,Iron deficiency anaemia,Osteomalacia|
+Hospital-acquired infections|nosocomial infections,hospital-acquired infection|Infection|Pneumonia,Urinary tract infection,Clostridioides difficile infection,Sepsis|
+Pyrexia of unknown origin|fever of unknown origin|Infection|Tuberculosis,Infective endocarditis,Lymphoma,Giant cell arteritis,Malaria,HIV|
+Infertility|subfertility,primary infertility,secondary infertility,male infertility,female infertility,unexplained infertility,male factor infertility,anovulatory infertility|Obstetrics and gynaecology|Polycystic ovary syndrome,Endometriosis,Uterine fibroids,Pelvic inflammatory disease,Chlamydia,Undescended testicle,Klinefelter syndrome,Ectopic pregnancy,Hydrocele,Multiple pregnancy|Metformin
+Polyhydramnios|hydramnios,oligohydramnios,anhydramnios,abnormal amniotic fluid volume|Obstetrics and gynaecology|Gestational diabetes,Multiple pregnancy,Cord prolapse,Placental abruption,Postpartum haemorrhage,Rhesus disease,Prematurity,Pre-eclampsia,Down's syndrome,Polycystic kidney disease|Ramipril
+Vasa praevia|vasa previa,ruptured vasa praevia|Obstetrics and gynaecology|Placenta praevia,Placental abruption,Multiple pregnancy,Prematurity,Cord prolapse,Infertility|
+Vulval cancer|vulvar cancer,vulval carcinoma,cancer of the vulva,vulval squamous cell carcinoma|Obstetrics and gynaecology|Lichen sclerosus,Lichen planus,Cervical cancer,Warts,HIV,Squamous cell skin cancer,Melanoma,Basal cell carcinoma|
+Obesity in pregnancy|maternal obesity,raised BMI in pregnancy,high BMI in pregnancy|Obstetrics and gynaecology|Pre-eclampsia,Gestational diabetes,Venous thromboembolism in pregnancy,Shoulder dystocia,Postpartum haemorrhage,Miscarriage,Sleep apnoea,Prematurity|Aspirin,Metformin
+Cervical ectropion|cervical ectopy,cervical erosion,cervical eversion,ectropion of the cervix|Obstetrics and gynaecology|Cervical cancer,Chlamydia,Contraception,Bacterial vaginosis,Pelvic inflammatory disease,Ectopic pregnancy,HIV|
+Penile cancer|cancer of the penis,penile carcinoma,carcinoma of the penis,penile squamous cell carcinoma|Renal and urology|Lichen sclerosus,Paraphimosis,Warts,HIV,Psoriasis,Squamous cell skin cancer|
+Breast cyst|breast cysts,simple breast cyst,cyst of the breast|Surgery|Fibroadenoma,Breast cancer,Mastitis|
+Mesenteric adenitis|mesenteric lymphadenitis,acute mesenteric adenitis,acute nonspecific mesenteric lymphadenitis|Child health|Appendicitis,Intussusception,Gastroenteritis,Ectopic pregnancy,Urinary tract infection|Paracetamol,Ibuprofen
+Retinoblastoma|hereditary retinoblastoma,heritable retinoblastoma,bilateral retinoblastoma,retinal cancer in children|Child health|Cataracts,Retinal detachment,Newborn baby check,Bone cancer|
+Rectal prolapse|rectal procidentia,complete rectal prolapse,full-thickness rectal prolapse,external rectal prolapse,internal rectal prolapse,mucosal rectal prolapse|Surgery|Haemorrhoids,Constipation,Pelvic organ prolapse,Cystic fibrosis,Colorectal cancer,Intussusception|Macrogol
+Haemangioma|infantile haemangioma,strawberry mark,strawberry naevus,strawberry haemangioma,strawberry birthmark,capillary haemangioma|Child health|Prematurity,Hypoglycaemia,Heart failure,Hypothyroidism|Propranolol
+Venous thromboembolism in pregnancy|VTE in pregnancy,DVT in pregnancy,pulmonary embolism in pregnancy,pregnancy-associated VTE,postpartum VTE,maternal thromboembolism|Obstetrics and gynaecology|Deep vein thrombosis,Pulmonary embolism,Pre-eclampsia,Obesity in pregnancy,Hyperemesis gravidarum,Postpartum haemorrhage,Multiple pregnancy,Postnatal care,Varicose veins,Cerebral venous sinus thrombosis|Enoxaparin,Warfarin,Alteplase
+Chronic fatigue syndrome|ME/CFS,CFS/ME,myalgic encephalomyelitis,myalgic encephalomyelitis/chronic fatigue syndrome|Neurosciences|Fibromyalgia,Depression,Hypothyroidism,Anaemia,Sleep apnoea,Glandular fever,Postural hypotension,COVID-19,Malnutrition|Paracetamol
+Upper respiratory tract infection|URTI,upper RTI,upper respiratory infection,common cold,viral upper respiratory tract infection|Infection|Influenza,COVID-19,Sinusitis,Tonsillitis,Otitis media,Glandular fever,Epiglottitis,Croup,Pneumonia,Bronchiolitis,Asthma|Paracetamol,Ibuprofen,Phenoxymethylpenicillin
+Perforated eardrum|burst eardrum,ruptured eardrum,tympanic membrane perforation,perforated tympanic membrane,eardrum perforation|Ear, nose and throat|Otitis media,Otitis externa,Cholesteatoma,Mastoiditis,Vertigo,Labyrinthitis|Amoxicillin,Paracetamol,Ibuprofen
+Joint dislocation|dislocated joint,dislocated shoulder,shoulder dislocation,anterior shoulder dislocation,posterior shoulder dislocation,dislocated kneecap,patellar dislocation,knee dislocation,hip dislocation|Musculoskeletal|Peripheral nerve injury,Compartment syndrome,Hip fracture,Osteoarthritis,Soft tissue injury,Ehlers-Danlos syndrome,Developmental dysplasia of the hip|Morphine,Paracetamol,Ibuprofen
+Soft tissue injury|sprain,sprains and strains,pulled muscle,ankle sprain,sprained ankle,ligament sprain|Musculoskeletal|Joint dislocation,Compartment syndrome,Peripheral nerve injury,Rhabdomyolysis,Deep vein thrombosis,Septic arthritis,Bursitis|Paracetamol,Ibuprofen
+Lipoma|lipomas,intramuscular lipoma,angiolipoma|Surgery|Bone cancer,Peripheral nerve injury|
+Acute stress reaction|acute stress response,acute stress disorder,combat stress reaction|Mental health|Post-traumatic stress disorder,Anxiety,Depression,Phobias,Alcohol misuse,Self-harm|Propranolol,Lorazepam
+Gambling disorder|pathological gambling,problem gambling,gambling addiction,compulsive gambling,harmful gambling|Mental health|Depression,Anxiety,Alcohol misuse,Bipolar disorder,Parkinson's disease,Obsessive-compulsive disorder,Self-harm,Post-traumatic stress disorder|Levodopa
+Schizoaffective disorder|schizoaffective psychosis,schizoaffective disorder bipolar type,schizoaffective disorder depressive type|Mental health|Schizophrenia,Bipolar disorder,Depression,Delusional disorder,Self-harm|Clozapine,Lithium
+Malnutrition|undernutrition,protein-energy malnutrition,protein-energy undernutrition|Gastrointestinal (GI)|Refeeding syndrome,Eating disorders,Inflammatory bowel disease,Coeliac disease,Faltering growth,Pressure ulcers,Falls,Dementia,B12 deficiency,Iron deficiency anaemia,Alcohol misuse,Obesity|Thiamine
+Food allergy|food allergies,IgE-mediated food allergy,peanut allergy,nut allergy|Acute and emergency|Anaphylaxis,Urticaria,Eczema,Asthma,Cow's milk allergy,Coeliac disease,Irritable bowel syndrome,Malnutrition|Adrenaline,Cetirizine
+Delusional disorder|persistent delusional disorder,delusional jealousy,Othello syndrome,erotomania,de Clerambault's syndrome,delusional parasitosis,delusional infestation|Mental health|Schizophrenia,Schizoaffective disorder,Depression,Bipolar disorder,Dementia,Delirium,Parkinson's disease,Obsessive-compulsive disorder|Olanzapine,Clozapine
+Obesity|severe obesity,morbid obesity|Endocrine, diabetes and metabolic|Diabetes type 2,Hypertension,Sleep apnoea,Fatty liver disease,Osteoarthritis,Polycystic ovary syndrome,Hypothyroidism,Cushing's syndrome,Eating disorders,Hyperlipidaemia|Metformin,Olanzapine`;
 const DRUG_RAW = `Apixaban|Eliquis|DOAC
 Warfarin||Anticoagulant
 Enoxaparin|LMWH|Anticoagulant

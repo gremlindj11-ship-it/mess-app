@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 29. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 20. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 19. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -10,7 +10,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-haemophilia | 20 | 0 |
 | pmc10779541 | 4 | 0 |
 | pmc11733103 | 1 | 0 |
-| pmc11677678 | 3 | 0 |
+| pmc11677678 | 4 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Investigations | Prolonged APTT and factor assay | written, not agreed | 10, 11, 12 |
 | 8 | Investigations | Testing in pregnancy and at birth | written, not agreed | 13 |
 | 9 | Management | Factor replacement: prophylaxis and on demand | written, not agreed | 14, 15, 16 |
-| 10 | Management | Emicizumab, desmopressin and tranexamic acid | written, not agreed | 17, 18 |
+| 10 | Management | Emicizumab, desmopressin and tranexamic acid | written, not agreed | 17, 18, 30 |
 | 11 | Management | Surgery and dental work | written, not agreed | 15, 18 |
 | 12 | Red flags | Head injury and other emergencies | written, not agreed | 20, 21 |
 | 13 | Cautions | Aspirin and other NSAIDs | written, not agreed | 22 |

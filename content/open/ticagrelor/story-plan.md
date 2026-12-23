@@ -12,4 +12,4 @@ Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check
 8. **Not told by the agreed rows.** Doses, timing before surgery, other interactions, treating breathlessness.
 9. **Which teaching moves, and why?** Cause first: direct action explains why genes matter less.
 
-**Statements not used:** 22 (disputed, held or detail kept for questions and cards).
+**Statements not used:** 2, 5, 9, 10, 11, 22 (disputed, held or detail kept for questions and cards).

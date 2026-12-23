@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 29. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 18. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 17. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -11,6 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc9477909 | 3 | 0 |
 | pmc12565515 | 8 | 0 |
 | pmc12028327 | 3 | 0 |
+| pmc11593242 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -20,7 +21,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 4 | Presentation | Heaviness and a bulge | written, not agreed | 9 |
 | 5 | Presentation | Bladder, bowel and sexual symptoms | written, not agreed | 10 |
 | 6 | Confused with | Other causes of a vaginal lump | nothing found |  |
-| 7 | Confused with | Bleeding with a pessary in place | written, not agreed | 23 |
+| 7 | Confused with | Bleeding with a pessary in place | written, not agreed | 23, 30 |
 | 8 | Often missed | Prolapse without symptoms | written, not agreed | 8 |
 | 9 | Often missed | Blocked kidneys from prolapse | written, not agreed | 25 |
 | 10 | Investigations | Examination and staging | written, not agreed | 11, 12, 13 |

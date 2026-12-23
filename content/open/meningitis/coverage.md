@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 38. Checked by at least one checker: 12. **Agreed by two: 8.**
+- Statements written: 39. Checked by at least one checker: 12. **Agreed by two: 8.**
 - Checklist items: 24. **With an agreed statement: 12.** Partly: 1. Written but not agreed: 6. Nothing found in the sources: 5.
 
 | Source | Statements | Agreed |
@@ -13,7 +13,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc6862235 | 1 | 0 |
 | pmc8151301 | 4 | 0 |
 | nhs-listeriosis | 1 | 0 |
-| pmc9315913 | 1 | 0 |
+| pmc9315913 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Assessment | Assessing rash and other signs | written, not agreed | 3, 34 |
 | 9 | Investigations | Blood tests and lumbar puncture | written, not agreed | 12, 20, 21, 22, 23 |
 | 10 | Investigations | Imaging and timing | written, not agreed | 23 |
-| 11 | Management | Hospital care | written, not agreed | 12, 24, 25, 26, 35 |
+| 11 | Management | Hospital care | written, not agreed | 12, 24, 25, 26, 35, 40 |
 | 12 | Management | Supportive treatment | written, not agreed | 12, 27, 35, 39 |
 | 13 | Prevention | Vaccination | agreed | 11 |
 | 14 | Prevention | Contact management | nothing found |  |

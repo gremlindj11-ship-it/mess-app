@@ -70,11 +70,18 @@ function kkLoad() {
 async function kkForget() { kkP = null; kkState = ''; try { localStorage.removeItem('mess-kk'); } catch (e) { } db.rdNatural = false; if (db.rdKind === 'natural') db.rdKind = 'rec'; save();
   try { for (const k of await caches.keys()) { const c = await caches.open(k); for (const r of await c.keys()) if (/Kokoro-82M/i.test(r.url)) await c.delete(r); } } catch (e) { } }
 // ---------- playing
+// What can be read: an open paper, a story, or anything marked data-rd (a question, a card). js/reading.js knows how to say a question, and holds the Aa settings.
+const rdRoot = () => document.querySelector('#examfull [data-rd]') || document.querySelector('.story, [data-rd]'), rdKeyOf = (r) => r ? r.dataset.rd || r.dataset.n : '';
+const aaSet = () => { const r = db.read && typeof db.read === 'object' ? db.read : {}, n = (x) => x === 1 || x === 2 ? x : 0; return { z: n(r.z), s: n(r.s), f: r.f === 'od' ? 'od' : '' }; };
+let READ_LOAD = null;
+function readLoad() { if (typeof aaPaint === 'function') return Promise.resolve(); if (READ_LOAD) return READ_LOAD; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'js/reading.css'; document.head.append(l); return READ_LOAD = loadScript('js/reading.js', () => typeof aaPaint === 'function').catch(() => { READ_LOAD = null; l.remove(); toast('That didn’t load. Try again when you’re online.'); }); }
+const aaBtn = () => `<button class="ib aabtn rdignore" data-a="aaopen" aria-label="Easier reading: size, spacing and letters" title="Easier reading" aria-haspopup="dialog">Aa</button>`;
+const rdTools = () => { readLoad(); return `<span class="rdtools rdignore">${aaBtn()}<button class="ib rdbtn" data-a="rdplay" aria-label="Read this aloud" title="Read aloud">${rdIcon('say')}</button></span>`; };
 function rdStart() {
-  const root = document.querySelector('.story'); if (!root) return; rdStop();
-  const lines = rdLines(root); if (!lines.length) return;
-  const me = rd = { lines, i: 0, on: true, n: root.dataset.n, gen: 0, audio: null, next: null, rec: null, watch: setInterval(rdWatch, 250) };
-  if (rdKind() !== 'rec') { rdBarPaint(); rdPlay(); return; }
+  const root = rdRoot(); if (!root) return; rdStop(); if (root.dataset.rd && typeof rdqLines !== 'function') { readLoad().then(() => { if (typeof rdqLines === 'function') rdStart(); }); return; }
+  const lines = root.dataset.rd ? rdqLines(root) : rdLines(root); if (!lines.length) return;
+  const me = rd = { lines, i: 0, on: true, n: rdKeyOf(root), gen: 0, audio: null, next: null, rec: null, watch: setInterval(rdWatch, 250) };
+  if (rdKind() !== 'rec' || root.dataset.rd) { rdBarPaint(); rdPlay(); return; }
   rd.wait = true; rdBarPaint();
   rvLoad().then(m => { if (rd !== me) return; const e = m && m.s && m.s[me.n]; if (e) rvSetup(e); rd.wait = false; rdPlay(); });
 }
@@ -117,15 +124,16 @@ const rdBtn = () => `<button class="ib rdbtn rdignore" data-a="rdplay" aria-labe
 function rdRow() {
   const vs = rdVoices(), cur = rdDeviceVoice(), here = rdKKHere(), kind = rdKind(), nat = kind === 'natural' && here, rec = kind === 'rec', pill = (v, on, t) => `<button class="pill ${on ? 'on' : ''}" data-a="rdvoicekind" data-v="${v}" aria-pressed="${on}">${t}</button>`;
   const kv = [['bf_emma', 'Emma'], ['bf_isabella', 'Isabella'], ['bm_george', 'George'], ['bm_lewis', 'Lewis']];
-  return `<section class="prow rdrow" id="readaloud"><h2 style="margin:0">Read aloud</h2><p class="s m" style="margin:4px 0 12px">Tap the speaker at the top of a story. Nothing you do is sent anywhere.</p>
+  return `<section class="prow rdrow" id="readaloud"><h2 style="margin:0">Read aloud</h2><p class="s m" style="margin:4px 0 12px">Tap the speaker on a story, a question or a card. Nothing you do is sent anywhere.</p>
   <div class="row" style="gap:6px" role="group" aria-label="Voice">${pill('rec', rec, 'Mess voice')}${pill('device', !rec && !nat, 'This device’s voice')}${pill('natural', nat, 'Other natural voices' + (here ? '' : ' (92 MB, once)'))}</div>
-  ${rec ? `<p class="s m" style="margin:10px 0 0">Emma, recorded ahead for every story with Kokoro, an open voice model. Nothing to download first. A line that changed since the recording is read by this device’s voice. <button class="tlink s" data-a="rdtry">Hear it</button></p>`
+  ${rec ? `<p class="s m" style="margin:10px 0 0">Emma, recorded ahead for every story with Kokoro, an open voice model. Nothing to download first. Questions, cards and any line that changed since the recording are read by this device’s voice. <button class="tlink s" data-a="rdtry">Hear it</button></p>`
     : nat ? `<div class="row" style="margin-top:10px;gap:6px">${kv.map(([k, n]) => `<button class="pill ${(db.rdKKVoice || 'bf_emma') === k ? 'on' : ''}" data-a="rdkkvoice" data-v="${k}" aria-pressed="${(db.rdKKVoice || 'bf_emma') === k}">${n}</button>`).join('')}<button class="tlink s" data-a="rdtry">Hear it</button></div><p class="s m" style="margin:8px 0 0">Kokoro, an open voice model, kept on this device. <button class="tlink s" data-a="rdkkforget">Delete it from this device</button> · <a class="tlink s" href="assets/kk/NOTICE.txt" target="_blank" rel="noopener">Licences</a></p>`
     : vs.length ? `<label class="s" style="display:block;margin-top:10px">Voice <select class="f" id="rdvoice" style="max-width:280px;min-height:40px">${vs.map(v => `<option ${cur && v.name === cur.name ? 'selected' : ''}>${esc(v.name)}</option>`).join('')}</select></label> <button class="tlink s" data-a="rdtry">Hear it</button>` : '<p class="s m">This browser has no voices to read with.</p>'}
-  ${kkState === 'loading' ? '<p class="s m" role="status">Downloading the natural voice…</p>' : kkState === 'failed' ? '<p class="s m" role="status">The natural voice couldn’t start on this device. The device voice still works.</p>' : ''}</section>`;
+  ${kkState === 'loading' ? '<p class="s m" role="status">Downloading the natural voice…</p>' : kkState === 'failed' ? '<p class="s m" role="status">The natural voice couldn’t start on this device. The device voice still works.</p>' : ''}<p class="s m" style="margin:12px 0 0"><button class="tlink s" data-a="aaopen">Easier reading</button>: bigger text, wider spacing and OpenDyslexic letters.</p></section>`;
 }
 Object.assign(act, {
-  rdplay: () => { if (rd && rd.n === (document.querySelector('.story') || {}).dataset?.n) { rdPause(); return; } rdStart(); },
+  aaopen: () => readLoad().then(() => { if (typeof aaShow === 'function') aaShow(); }),
+  rdplay: () => { if (rd && rd.n === rdKeyOf(rdRoot())) { rdPause(); return; } rdStart(); },
   rdpause: () => rdPause(),
   rdback: () => rdJump(-1),
   rdnext: () => rdJump(1),
@@ -138,6 +146,7 @@ Object.assign(act, {
   rdtry: () => { const t = 'Revision’s usually a mess. This one’s free.'; if (rdKind() === 'rec') { rvLoad().then(m => { const e = m && Object.values(m.s || {})[0], c = e && e.c[0]; if (!c) { toast('The Mess voice didn’t load. Try again when you’re online.'); return; } const a = new Audio(rdBase() + 'assets/voice/' + e.f + '#t=' + c[1] + ',' + c[2]); window.RV_TRY = a; a.play().catch(() => toast('The Mess voice didn’t load. Try again when you’re online.')); }); return; } if (rdNatural()) rdKKMake(t, 1).then(a => { const ac = new (window.AudioContext || window.webkitAudioContext)(), buf = ac.createBuffer(1, a.audio.length, a.sampling_rate); buf.copyToChannel(a.audio, 0); const s = ac.createBufferSource(); s.buffer = buf; s.connect(ac.destination); s.onended = () => ac.close(); s.start(); }, () => toast('The natural voice couldn’t start here.')); else rdSpeak(t, 1, () => { }); }
 });
 // Leaving the story stops reading; a redraw of the same story keeps the place (boot.js replaces render, so this watches instead).
-function rdWatch() { if (!rd) return; const root = document.querySelector('.story'); if (!root || root.dataset.n !== rd.n) { rdStop(); return; } const l = rd.lines[rd.i]; if (l && !l.el.isConnected) { const L = rdLines(root); if (L.length === rd.lines.length) L.forEach((x, k) => { rd.lines[k].el = x.el; }); rdMark(); } }
+function rdWatch() { if (!rd) return; const root = rdRoot(); if (!root || rdKeyOf(root) !== rd.n) { rdStop(); return; } const l = rd.lines[rd.i]; if (l && !l.el.isConnected) { const L = root.dataset.rd ? rdqLines(root) : rdLines(root); if (L.length === rd.lines.length) L.forEach((x, k) => { rd.lines[k].el = x.el; }); rdMark(); } }
 document.addEventListener('change', (e) => { if (e.target && e.target.id === 'rdvoice') act.rdvoice(); });
 if (window.speechSynthesis) speechSynthesis.addEventListener && speechSynthesis.addEventListener('voiceschanged', () => { if (ui.page === 'Profile' && document.getElementById('readaloud')) render(); });
+if (db.read) readLoad(); // a student who set easier reading sees it from the first screen

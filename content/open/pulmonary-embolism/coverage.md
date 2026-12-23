@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 61. Checked by at least one checker: 61. **Agreed by two: 40.**
+- Statements written: 64. Checked by at least one checker: 61. **Agreed by two: 40.**
 - Checklist items: 39. **With an agreed statement: 14.** Partly: 14. Written but not agreed: 3. Nothing found in the sources: 8.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-pulmonary-embolism | 12 | 10 |
-| pmc9104204 | 12 | 8 |
-| pmc9504600 | 16 | 13 |
+| pmc9104204 | 13 | 8 |
+| pmc9504600 | 17 | 13 |
 | pmc9964264 | 12 | 6 |
-| pmc6375098 | 9 | 3 |
+| pmc6375098 | 10 | 3 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 14 | Assessment | Ventilation/perfusion (V/Q) scan, for example in pregnancy or kidney impairment | nothing found |  |
 | 15 | Assessment | ECG, chest X-ray and blood gases: what they can show | partly | 35 |
 | 16 | Assessment | Echocardiography and troponin for right heart strain and risk | agreed | 35, 36, 37, 38, 39, 40 |
-| 17 | Severity | Risk stratification: high, intermediate and low risk | agreed | 29, 30, 34, 40, 41 |
+| 17 | Severity | Risk stratification: high, intermediate and low risk | agreed | 29, 30, 34, 40, 41, 63, 64, 65 |
 | 18 | Management | Anticoagulation as the main treatment | agreed | 43, 44 |
 | 19 | Management | Choice of anticoagulant (DOACs, heparin, warfarin) | agreed | 47 |
 | 20 | Management | Thrombolysis for high-risk PE with shock | agreed | 42, 49, 50, 51 |

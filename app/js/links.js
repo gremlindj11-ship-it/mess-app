@@ -17,14 +17,19 @@ const qTags = (Q) => [...new Set([...(Q.tp ? [Q.tp] : []), ...topicsIn(Q.stem + 
 // ---------- gaps
 const histTopics = (x) => x.ts || [];
 const areaOf = (n) => { const t = TOPICS.get(n); if (!t) return ''; return t.kind === 'c' ? t.area : ((TOPICS.get(t.rel[0]) || {}).area || 'Drugs'); };
-const caseTags = (c) => db.autoTag === false ? [] : topicsIn(caseText(c)).slice(0, 6);
+// Words that hold a topic's name but mean something else, so "ST depression" isn't tagged as Depression.
+const NOT_TOPIC = /\b(st|st[- ]segment|respiratory|cns|(bone )?marrow|sternal|skull|convex)[- ]depression\b|\b(dc|electric|synchronised) shocks?\b|\bfalls asleep\b/gi;
+const caseTopics = (c) => topicsIn(caseText(c).replace(NOT_TOPIC, ' '));
+const caseTags = (c) => db.autoTag === false ? [] : caseTopics(c).slice(0, 6);
 // ---------- links + profile
 // ---------- topics: the web that joins everything up
 // A quick log (js/logs.js) has one Notes section, plus any case sections already filled in. A case has the student's whole layout.
-const fullCase = (c) => !c.kind || c.kind === 'case';
-const secsOf = (c) => { const full = fullCase(c); return [...(!full || c.note ? [['note', 'Notes', 'What happened, what you want to remember']] : []), ...(full ? db.layout : db.layout.filter(([k]) => c[k]))]; };
+// What the box sorts a sentence into when the student's own layout has no section for it (js/logsmart.js). Shown only when filled in.
+const LOG_SECS = [['s_hx', 'History'], ['s_ex', 'Exam and tests'], ['s_ice', 'Concerns'], ['s_dx', 'Impression'], ['s_plan', 'Plan'], ['s_how', 'How it went'], ['s_fb', 'Feedback'], ['s_learn', 'What you learned'], ['s_look', 'To look up']];
+const fullCase = (c) => !c.kind || c.kind === 'case' || Array.isArray(c.also) && c.also.includes('case');
+const secsOf = (c) => { const full = fullCase(c), own = LOG_SECS.filter(([k]) => c[k]), rest = full ? db.layout : db.layout.filter(([k]) => c[k]); return [...(c.note || !full ? [['note', 'Notes', 'What happened, what you want to remember']] : []), ...rest, ...own]; };
 const caseText = (c) => [c.title, ...secsOf(c).map(([k]) => c[k] || '')].join(' ');
-const casesFor = (n) => db.cases.filter(c => topicsIn(caseText(c)).includes(n));
+const casesFor = (n) => db.cases.filter(c => caseTopics(c).includes(n));
 const cardsFor = (n) => (db.cards || []).filter(c => topicsIn(c.f + ' ' + c.b + ' ' + (c.topic || '')).includes(n));
 // A topic's questions are its own: a Mess question (tp set, from assets/items.js) belongs to the topic it was written for,
 // even when its words mention another condition. A student's own or pack question has no topic of its own, so it goes by its words.

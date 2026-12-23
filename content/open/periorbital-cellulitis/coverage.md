@@ -2,18 +2,19 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 31. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 20. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 20. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc9442403 | 5 | 0 |
+| pmc9442403 | 4 | 0 |
 | pmc11507393 | 12 | 0 |
 | pmc9267572 | 4 | 0 |
-| nhs-cellulitis | 2 | 0 |
+| nhs-cellulitis | 3 | 0 |
 | nhs-eyelid-problems | 1 | 0 |
-| pmc11836085 | 4 | 0 |
+| pmc11836085 | 5 | 0 |
 | nhs-uveitis | 1 | 0 |
+| pmc12148406 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -27,7 +28,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Red flags | Sepsis | written, not agreed | 14 |
 | 9 | Investigations | Eye examination | written, not agreed | 15 |
 | 10 | Investigations | CT and MRI | written, not agreed | 16, 17 |
-| 11 | Management | Preseptal cellulitis | written, not agreed | 18 |
+| 11 | Management | Preseptal cellulitis | written, not agreed | 18, 31, 32 |
 | 12 | Management | Orbital cellulitis | written, not agreed | 19, 20, 21, 23 |
 | 13 | Management | Abscess drainage | written, not agreed | 22 |
 | 14 | Monitoring | Response to treatment | written, not agreed | 24 |

@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 29. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 22. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 21. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -12,7 +12,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-urinary-incontinence-causes | 2 | 0 |
 | nhs-urinary-incontinence-diagnosis | 5 | 0 |
 | nhs-urinary-incontinence-treatment | 8 | 0 |
-| pmc8486454 | 2 | 0 |
+| pmc8486454 | 3 | 0 |
 | pmc13226424 | 1 | 0 |
 | nhs-urinary-incontinence-surgery | 2 | 0 |
 
@@ -30,7 +30,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Investigations | Urodynamics and cystoscopy | written, not agreed | 16 |
 | 11 | Management | Conservative treatment | written, not agreed | 17, 18, 19 |
 | 12 | Management | Stress incontinence after exercises | written, not agreed | 20, 21 |
-| 13 | Management | Medicines for urge incontinence | written, not agreed | 19, 22, 25 |
+| 13 | Management | Medicines for urge incontinence | written, not agreed | 19, 22, 25, 30 |
 | 14 | Management | Invasive treatment for urge incontinence | written, not agreed | 27 |
 | 15 | Management | Overflow incontinence | written, not agreed | 29 |
 | 16 | Safety | Antimuscarinics in older people | written, not agreed | 23, 24, 26 |

@@ -27,10 +27,14 @@ function partnerLast(id) {
   const r = pvRecord(id); if (!r) return '';
   return `<p class="s pvlast" id="pvlast"><b>Last time:</b> ${r.last.got} of ${r.last.total}${r.often.length ? `. <b>Often missed:</b> ${r.often.map(esc).join('; ')}` : r.lastMissed.length ? `. <b>Missed:</b> ${r.lastMissed.slice(0, 3).map(esc).join('; ')}` : ''}.</p>`;
 }
+// Full histories (js/histories.js, .css) and their checked stations (assets/histories.js) load when this list first opens. Nothing shows if there are none.
+let HX_LOAD = null; const hxOn = () => typeof hxTiles === 'function' && typeof HISTORIES !== 'undefined';
+function hxLoad() { if (hxOn() || HX_LOAD) return; if (!document.querySelector('link[href="js/histories.css"]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'js/histories.css'; document.head.append(l); }
+  HX_LOAD = loadScript('assets/histories.js', () => typeof HISTORIES !== 'undefined').then(() => loadScript('js/histories.js', hxOn)).then(() => { if (hxAll().length && ui.page === 'Practice' && !PV) render(); }).catch(() => { setTimeout(() => { HX_LOAD = null; }, 60000); }); }
 // On the station list, with a friend: the student's own mark sheets, and the way to add one.
 function partnerTiles() {
-  const d = pvData();
-  return `<section class="pvmine" aria-label="Your own mark sheets"><div class="row" style="justify-content:space-between;align-items:center;margin:0 0 8px"><h2 style="margin:0;font-size:18px">Your own mark sheets</h2><button class="btn" data-a="pvnew">+ Add a mark sheet</button></div>${d.sheets.length ? `<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(210px,1fr))">${d.sheets.map(s => { const r = pvRecord(s.id); return `<div class="pvtile"><button class="pvgo" data-a="pvsheet" data-v="${esc(s.id)}"><b>${esc(s.title)}</b><span class="s m">${s.marks.length} mark${s.marks.length === 1 ? '' : 's'}${r ? ` · last ${r.last.got} of ${r.last.total}` : ''}</span></button><button class="ib" data-a="pvedit" data-v="${esc(s.id)}" aria-label="Change ${esc(s.title)}"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M2 14l1-4 8-8 3 3-8 8z" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg></button></div>`; }).join('')}</div>` : '<p class="s m" style="margin:0">Type or paste your own uni\'s checklist, one line a mark. It stays on this device, and your partner ticks it while you do the station.</p>'}</section>`;
+  const d = pvData(); hxLoad();
+  return `${hxOn() ? hxTiles() : ''}<section class="pvmine" aria-label="Your own mark sheets"><div class="row" style="justify-content:space-between;align-items:center;margin:0 0 8px"><h2 style="margin:0;font-size:18px">Your own mark sheets</h2><button class="btn" data-a="pvnew">+ Add a mark sheet</button></div>${d.sheets.length ? `<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(210px,1fr))">${d.sheets.map(s => { const r = pvRecord(s.id); return `<div class="pvtile"><button class="pvgo" data-a="pvsheet" data-v="${esc(s.id)}"><b>${esc(s.title)}</b><span class="s m">${s.marks.length} mark${s.marks.length === 1 ? '' : 's'}${r ? ` · last ${r.last.got} of ${r.last.total}` : ''}</span></button><button class="ib" data-a="pvedit" data-v="${esc(s.id)}" aria-label="Change ${esc(s.title)}"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M2 14l1-4 8-8 3 3-8 8z" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg></button></div>`; }).join('')}</div>` : '<p class="s m" style="margin:0">Type or paste your own uni\'s checklist, one line a mark. It stays on this device, and your partner ticks it while you do the station.</p>'}</section>`;
 }
 
 function pvOpen(step, more) {
@@ -42,6 +46,7 @@ function pvOpen(step, more) {
   box.addEventListener('input', (e) => { const k = e.target.dataset && e.target.dataset.pf; if (k) PV[k] = e.target.value; });
   PV.key = (e) => { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); pvPress('x'); } else if (e.key === 'Tab') { const f = [...box.querySelectorAll('button:not([disabled]),input,textarea,select,[tabindex="0"]')].filter(x => x.offsetParent !== null); if (!f.length) return; const i = f.indexOf(document.activeElement); if (e.shiftKey ? i <= 0 : i === f.length - 1 || i < 0) { e.preventDefault(); f[e.shiftKey ? f.length - 1 : 0].focus(); } } };
   document.addEventListener('keydown', PV.key, true);
+  if (PV.hx) { PV.t0 = pvNow(); PV.timer = setInterval(pvTick, 250); }
   pvPaint();
 }
 function pvClose(quiet) {
@@ -49,15 +54,15 @@ function pvClose(quiet) {
   document.removeEventListener('keydown', P.key, true); P.box.remove(); document.body.classList.remove('povopen');
   if (!quiet) { render(); if (P.back && P.back.isConnected && P.back.focus) P.back.focus(); }
 }
-const pvLeft = () => { const P = PV; if (P.step === 'read') return PV_READ - Math.floor((pvNow() - P.t0) / 1000); return P.mins * 60 - Math.floor((pvNow() - P.t0) / 1000); };
+const pvLeft = () => { const P = PV; if (P.step === 'read' || P.step === 'door') return (P.readSecs || PV_READ) - Math.floor((pvNow() - P.t0) / 1000); return P.mins * 60 - Math.floor((pvNow() - P.t0) / 1000); };
 function pvTick() {
-  const P = PV; if (!P || (P.step !== 'read' && P.step !== 'live')) return; const left = pvLeft(), c = P.box.querySelector('#pvclock'), bar = P.box.querySelector('#pvbar');
+  const P = PV; if (!P || !['read', 'live', 'door'].includes(P.step)) return; const left = pvLeft(), c = P.box.querySelector('#pvclock'), bar = P.box.querySelector('#pvbar');
   if (P.step === 'read' && left <= 0) return pvPress('go');
-  if (c) c.textContent = left <= 0 ? 'Time' : pvClock(left); if (bar) bar.style.setProperty('--left', Math.max(0, left / (P.step === 'read' ? PV_READ : P.mins * 60)));
+  if (c) c.textContent = left <= 0 ? (P.step === 'door' ? 'Go in' : 'Time') : pvClock(left); if (bar) bar.style.setProperty('--left', Math.max(0, left / (P.step === 'live' ? P.mins * 60 : P.readSecs || PV_READ)));
   if (P.step === 'live') {
     const warn = left <= PV_WARN && left > 0, over = left <= 0, top = P.box.querySelector('#pvtop'), say = P.box.querySelector('#pvsay');
     if (top) { top.classList.toggle('warn', warn); top.classList.toggle('over', over); }
-    const msg = over ? 'Time. Finish your ticks, then end the station.' : warn ? '2 minutes left' : ''; if (say && say.textContent !== msg) say.textContent = msg;
+    const msg = P.hx && (warn || over) && P.tab !== 'x' ? 'Stop them here and go to the examiner’s questions.' : over ? 'Time. Finish your ticks, then end the station.' : warn ? '2 minutes left' : ''; if (say && say.textContent !== msg) say.textContent = msg;
     if (warn && !P.warned) { P.warned = true; if (navigator.vibrate) navigator.vibrate(200); }
     if (over && !P.ended) { P.ended = true; if (navigator.vibrate) navigator.vibrate([200, 100, 200]); }
   }
@@ -65,7 +70,8 @@ function pvTick() {
 function pvPaint() {
   const P = PV; if (!P) return; const st = P.st, x = `<button class="pvx" data-p="x" aria-label="Close partner mode"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2.2" fill="none"/></svg></button>`;
   let h = '';
-  if (P.step === 'sheet') {
+  if (P.hx) h = HXV[P.step](P, st, x);
+  else if (P.step === 'sheet') {
     const f = P.form;
     h = `<div class="pvin"><div class="pvhead"><h1>${f.id ? 'Change your mark sheet' : 'Your own mark sheet'}</h1>${x}</div><p class="s m">Your uni's checklist for a station. It stays on this device.</p>
 <label class="pvlab" for="pvt">Station name</label><input class="f" id="pvt" data-pf="ftitle" maxlength="80" value="${esc(P.ftitle)}" placeholder="Respiratory examination">
@@ -111,7 +117,8 @@ ${st.teach && typeof teachBlock === 'function' ? `<details class="teachd"><summa
 }
 function pvPress(k, v) {
   const P = PV; if (!P) return; const d = pvData(), st = P.st;
-  if (k === 'x') { if ((P.step === 'read' || P.step === 'live' || P.step === 'wrap') && !P.sure) { P.sure = true; const b = P.box.querySelector('.pvx'); b.classList.add('sure'); b.setAttribute('aria-label', 'Press again to leave: this run will not be kept'); b.insertAdjacentHTML('beforebegin', '<span class="pvsure" role="status">Press again to leave. This run will not be kept.</span>'); return; } return pvClose(); }
+  if (P.hx && hxPress(k, v, P)) return;
+  if (k === 'x') { if (['read', 'live', 'wrap', 'check'].includes(P.step) && !P.sure) { P.sure = true; const b = P.box.querySelector('.pvx'); b.classList.add('sure'); b.setAttribute('aria-label', 'Press again to leave: this run will not be kept'); b.insertAdjacentHTML('beforebegin', '<span class="pvsure" role="status">Press again to leave. This run will not be kept.</span>'); return; } return pvClose(); }
   if (k === 'mins') { P.mins = +v; return pvPaint(); }
   if (k === 'read') { P.read = !P.read; return pvPaint(); }
   if (k === 'begin') { if (navigator.wakeLock && navigator.wakeLock.request) navigator.wakeLock.request('screen').then(l => { if (PV === P) P.lock = l; else l.release(); }, () => {}); P.timer = setInterval(pvTick, 250); if (P.read) { P.step = 'read'; P.t0 = pvNow(); return pvPaint(); } k = 'go'; }

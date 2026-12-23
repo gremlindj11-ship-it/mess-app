@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 90. Checked by at least one checker: 88. **Agreed by two: 69.**
+- Statements written: 90. Checked by at least one checker: 90. **Agreed by two: 70.**
 - Checklist items: 35. **With an agreed statement: 27.** Partly: 4. Written but not agreed: 0. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
@@ -15,7 +15,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-high-cholesterol-getting-tested | 6 | 3 |
 | nhs-high-cholesterol-treatment | 4 | 4 |
 | nhs-statins | 12 | 11 |
-| nhs-atorvastatin-questions | 1 | 0 |
+| nhs-atorvastatin-questions | 1 | 1 |
 | nhs-simvastatin-questions | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |

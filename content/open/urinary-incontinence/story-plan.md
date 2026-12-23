@@ -12,4 +12,4 @@ Written by Claude on 22 Dec 2026. Claude wrote the story, so Claude cannot check
 8. **Not told by the agreed rows.** Neurological red flags, leaking after prostate surgery, catheter care, vaginal oestrogen.
 9. **Which teaching moves, and why?** Mechanism beside type, so the treatment follows (6, 7).
 
-**Statements not used:** 12, 17 (disputed, held or detail kept for questions and cards).
+**Statements not used:** 12, 17, 24 (disputed, held or detail kept for questions and cards).

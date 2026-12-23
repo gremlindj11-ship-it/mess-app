@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 23. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 24. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 16. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 16. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -12,7 +12,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc11843904 | 1 | 0 |
 | nhs-propranolol-questions | 3 | 0 |
 | nhs-propranolol-side | 1 | 0 |
-| pmc10517705 | 3 | 0 |
+| pmc10517705 | 4 | 0 |
 | nhs-propranolol-who | 1 | 0 |
 | nhs-propranolol-preg | 2 | 0 |
 | nhs-propranolol-inter | 3 | 0 |
@@ -20,7 +20,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Mechanism | Class, receptors and effect on the heart | written, not agreed | 2, 3 |
+| 1 | Mechanism | Class, receptors and effect on the heart | written, not agreed | 2, 3, 25 |
 | 2 | Indications | Heart and blood pressure uses | written, not agreed | 4 |
 | 3 | Indications | Anxiety, migraine, thyrotoxicosis and portal hypertension | written, not agreed | 5, 6, 7 |
 | 4 | Side effects | Common side effects | written, not agreed | 9 |

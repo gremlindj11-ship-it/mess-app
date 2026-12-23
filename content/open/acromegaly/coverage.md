@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 29. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 21. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 20. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8902495 | 5 | 0 |
 | pmc10239382 | 3 | 0 |
 | pmc8036484 | 3 | 0 |
-| pmc10837217 | 5 | 0 |
+| pmc10837217 | 6 | 0 |
 | pmc9386525 | 2 | 0 |
 | pmc7864830 | 1 | 0 |
 
@@ -28,7 +28,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Investigations | Growth hormone during a glucose tolerance test | written, not agreed | 15, 16 |
 | 10 | Investigations | Pituitary MRI | written, not agreed | 17 |
 | 11 | Management | Transsphenoidal surgery | written, not agreed | 18, 19 |
-| 12 | Management | Somatostatin analogues and other medicines | written, not agreed | 20, 21 |
+| 12 | Management | Somatostatin analogues and other medicines | written, not agreed | 20, 21, 30 |
 | 13 | Management | Radiotherapy and hypopituitarism | written, not agreed | 22, 23 |
 | 14 | Complications | Diabetes, hypertension and heart disease | written, not agreed | 24 |
 | 15 | Complications | Sleep apnoea and anaesthetic airway problems | written, not agreed | 26, 27 |

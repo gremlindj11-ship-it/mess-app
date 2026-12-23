@@ -4,13 +4,13 @@
 # Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
 1 | pathophysiology | always | core | nhs-osteoporosis | b1.s1 | Osteoporosis | makes | bones weak.
 3p | risk factors | most | core | nhs-osteoporosis | b2.s2 | Osteoporosis | is most common in | older adults and women after the menopause, though anyone can have it.
-4;18 | clinical features | often | core | nhs-osteoporosis | b17 | A broken bone after a minor fall or injury | is often | the first symptom of osteoporosis.
+4;18 | clinical features | often | core | nhs-osteoporosis | b17.h+b17 | A broken bone after a minor fall or injury | is often | the first symptom of osteoporosis.
 17 | clinical features | may | core | nhs-osteoporosis | b18+b21 | Symptoms of osteoporosis | can include | getting shorter.
 4;5p | clinical features | may | core | nhs-osteoporosis | b18+b19+b20+b21+b22 | Back pain, a curved spine or hunched posture, and getting shorter | can be | symptoms of osteoporosis due to small breaks in the bones of the spine.
 6p | investigations | always | core | nhs-osteoporosis | b32.s1 | A GP checking for osteoporosis | assesses | the person's risk and asks about symptoms.
-7 | investigations | may | core | nhs-osteoporosis | b33 | A GP checking for osteoporosis | may refer | the person for a bone density scan (DEXA) to check how strong their bones are.
+7 | investigations | may | core | nhs-osteoporosis | b32+b33 | A GP checking for osteoporosis | may refer | the person for a bone density scan (DEXA) to check how strong their bones are.
 8p | management | may | core | nhs-osteoporosis | b35 | Bisphosphonates and anabolic agents | can help by | stopping or slowing bone damage and speeding up new bone formation, respectively.
-8p | management | always | core | nhs-osteoporosis | b36 | The most suitable osteoporosis treatment | depends on | factors such as bone density scan results, age and sex.
+8p | management | always | core | nhs-osteoporosis | b36.h+b36 | The most suitable osteoporosis treatment | depends on | factors such as bone density scan results, age and sex.
 3p;12p | prevention | do not | core | nhs-osteoporosis | b40+b41+b42 | People with osteoporosis or a higher risk of developing it | can help keep their bones strong by | avoiding smoking and drinking too much alcohol.
 2p;19p | consequences | may | core | nhs-osteoporosis | b45.s1-s2 | People with osteoporosis | have | a higher risk of broken bones, and even a minor fall could cause a break.
 # New rows below. Writer: Claude (BUILD chat, 22 Dec 2026). Sources: nhs-osteoporosis, pmc8979902.
@@ -24,9 +24,9 @@
 3p | risk factors | always | core | pmc8979902 | b49.s1 | Besides glucocorticoids, things known to increase hip fracture risk | include | thyroid hormone excess, aromatase inhibitors for breast cancer and androgen deprivation for prostate cancer.
 4;18p | clinical features | usually | core | nhs-osteoporosis | b2.s1+b3.s1-s2 | Osteoporosis | develops | slowly over several years, usually with no obvious symptoms, so a person may not realise they have it unless they break a bone.
 17p;18p | clinical features | most | core | pmc8979902 | b61.s1 | The majority of vertebral fractures | do not | currently come to medical attention and so remain undiagnosed.
-16 | differential | should | core | pmc8979902 | b277 | In postmenopausal women with acute onset back pain, especially thoracic pain if they have risk factors for osteoporosis, | primary care clinicians should always have in mind | the possibility of vertebral fracture.
+16 | differential | should | core | pmc8979902 | b277 | In postmenopausal women and older men with acute onset back pain, especially thoracic pain if they have risk factors for osteoporosis, | primary care clinicians should always have in mind | the possibility of vertebral fracture.
 17 | complications | may | core | pmc8979902 | b270.s1 | Vertebral fractures | can cause | acute and chronic pain, height loss, spinal deformity and altered body shape, functional impairment and reduced health-related quality of life.
-6 | investigations | should | core | pmc8979902 | b15 | In any postmenopausal woman with a clinical risk factor for fragility fracture, a FRAX assessment | should be performed | to guide bone mineral density measurement and to prompt timely referral, drug treatment or both where indicated.
+6 | investigations | should | core | pmc8979902 | b15 | In any postmenopausal woman or older man with a clinical risk factor for fragility fracture, a FRAX assessment | should be performed | to guide bone mineral density measurement and to prompt timely referral, drug treatment or both where indicated.
 6p | investigations | always | core | pmc8979902 | b50.s6-s7 | The FRAX tool | computes | the probability of hip fracture, of major osteoporotic fracture (a clinical spine, hip, forearm or humerus fracture), or of both.
 7p | investigations | should | core | pmc8979902 | b87.s1-s2 | People with intermediate fracture risk (between the upper and lower assessment thresholds) | should be referred for | bone mineral density measurement, if practical, after which fracture probability should be reassessed using FRAX.
 7p | investigations | always | core | pmc8979902 | b37.s1 | The recommended reference technology for measuring bone mineral density | is | dual-energy X-ray absorptiometry (DXA) of the femoral neck, because it better predicts fracture.

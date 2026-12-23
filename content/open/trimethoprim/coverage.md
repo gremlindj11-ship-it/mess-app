@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 26. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 27. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 18. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 18. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -19,6 +19,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc12828435 | 2 | 0 |
 | nhs-trimethoprim-interactions | 1 | 0 |
 | nhs-trimethoprim-how | 1 | 0 |
+| pmc6518419 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -33,7 +34,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Cautions | Kidney, liver and blood conditions | written, not agreed | 20, 27 |
 | 10 | Cautions | Pregnancy | written, not agreed | 21, 22, 23 |
 | 11 | Interactions | ACE inhibitors, ARBs and spironolactone | written, not agreed | 13 |
-| 12 | Interactions | Methotrexate | written, not agreed | 24, 25, 26 |
+| 12 | Interactions | Methotrexate | written, not agreed | 24, 25, 26, 28 |
 | 13 | Interactions | Warfarin, phenytoin and digoxin | written, not agreed | 26 |
 | 14 | Monitoring | Creatinine and potassium | written, not agreed | 12, 16 |
 | 15 | Confused with | Raised creatinine without kidney injury | written, not agreed | 16 |

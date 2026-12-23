@@ -2,13 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 29. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 30. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 19. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 18. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc6157046 | 27 | 0 |
 | nhs-hives | 2 | 0 |
+| pmc11382105 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -25,7 +26,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 11 | Investigations | Testing for allergy and physical triggers | written, not agreed | 19, 20 |
 | 12 | Management | Second-generation antihistamines | written, not agreed | 22, 23, 24 |
 | 13 | Management | Avoiding triggers | written, not agreed | 28 |
-| 14 | Management | Steroids and next steps | written, not agreed | 25, 26, 27 |
+| 14 | Management | Steroids and next steps | written, not agreed | 25, 26, 27, 31 |
 | 15 | Confused with | Urticarial vasculitis and anaphylaxis | written, not agreed | 17, 21 |
 | 16 | Confused with | Angioedema without wheals | written, not agreed | 29 |
 | 17 | Often missed | ACE inhibitor angioedema | written, not agreed | 29 |

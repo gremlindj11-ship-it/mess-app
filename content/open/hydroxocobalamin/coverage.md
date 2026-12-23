@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 24. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 25. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 17. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 17. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -13,6 +13,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-b12-folate-causes | 2 | 0 |
 | pmc12961199 | 4 | 0 |
 | pmc12767669 | 1 | 0 |
+| gov-metformin-b12 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -30,6 +31,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 12 | Confused with | Cyanocobalamin | written, not agreed | 21 |
 | 13 | Confused with | Folic acid | written, not agreed | 22 |
 | 14 | Often missed | Folic acid can hide the deficiency | written, not agreed | 23 |
-| 15 | Often missed | Nerve symptoms need a haematologist | written, not agreed | 24, 25 |
+| 15 | Often missed | Nerve symptoms need a haematologist | written, not agreed | 24, 25, 26 |
 | 16 | Why | Why an injection rather than a tablet | written, not agreed | 6 |
 | 17 | Why | How it takes up cyanide | written, not agreed | 11, 12 |

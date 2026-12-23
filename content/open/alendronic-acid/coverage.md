@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 29. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 18. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 18. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -10,7 +10,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-alendronic-acid-about | 4 | 0 |
 | pmc10916794 | 1 | 0 |
 | pmc8979902 | 5 | 0 |
-| nhs-alendronic-acid-how | 4 | 0 |
+| nhs-alendronic-acid-how | 5 | 0 |
 | nhs-alendronic-acid-interactions | 3 | 0 |
 | gov-bisphosphonates-safety | 2 | 0 |
 | nhs-alendronic-acid-side-effects | 2 | 0 |
@@ -35,7 +35,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 11 | Patient advice | How to take it | written, not agreed | 7, 8, 9 |
 | 12 | Patient advice | Teeth and warning symptoms | written, not agreed | 16, 17, 18, 21 |
 | 13 | Monitoring | Reviewing treatment | written, not agreed | 27 |
-| 14 | Toxicity | Taking too much | written, not agreed | 29 |
+| 14 | Toxicity | Taking too much | written, not agreed | 29, 30 |
 | 15 | Stopping | What happens to fracture risk | written, not agreed | 27, 28 |
 | 16 | Confused with | Weekly and daily tablets | written, not agreed | 6 |
 | 17 | Often missed | Taking it with tea, milk or calcium | written, not agreed | 10, 11, 12 |

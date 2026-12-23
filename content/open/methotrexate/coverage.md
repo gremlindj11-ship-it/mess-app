@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 29. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 16. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 16. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -12,6 +12,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc6518419 | 4 | 0 |
 | mhra-methotrexate-weekly | 4 | 0 |
 | mhra-methotrexate-sun | 1 | 0 |
+| nhs-ectopic-pregnancy-treatment | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -22,7 +23,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 5 | Side effects | Bone marrow, mouth and gut toxicity | written, not agreed | 12, 13 |
 | 6 | Side effects | Liver problems | written, not agreed | 14 |
 | 7 | Cautions | Liver, kidney and blood problems, ulcers and live vaccines | written, not agreed | 15 |
-| 8 | Cautions | Pregnancy, contraception, fertility and breastfeeding | written, not agreed | 17, 18, 19, 29 |
+| 8 | Cautions | Pregnancy, contraception, fertility and breastfeeding | written, not agreed | 17, 18, 19, 29, 30 |
 | 9 | Interactions | Trimethoprim and co-trimoxazole | written, not agreed | 20 |
 | 10 | Interactions | NSAIDs and other medicines, and alcohol | written, not agreed | 21, 22 |
 | 11 | Monitoring | Blood, kidney and liver tests | written, not agreed | 23 |

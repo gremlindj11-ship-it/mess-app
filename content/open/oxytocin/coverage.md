@@ -8,8 +8,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc3892726 | 10 | 0 |
-| pmc13155169 | 4 | 0 |
+| pmc11451219 | 1 | 0 |
 | pmc10770861 | 5 | 0 |
+| pmc13155169 | 3 | 0 |
 | pmc13860957 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |

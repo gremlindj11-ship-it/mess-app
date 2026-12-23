@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 0. **Agreed by two: 0.**
+- Statements written: 31. Checked by at least one checker: 0. **Agreed by two: 0.**
 - Checklist items: 20. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 19. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
@@ -11,6 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-conjunctivitis | 8 | 0 |
 | nhs-chloramphenicol-about | 1 | 0 |
 | pmc10057170 | 2 | 0 |
+| gov-dsu-ceftriaxone-calcium | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -28,7 +29,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 12 | Management | Bacterial conjunctivitis | written, not agreed | 23, 24, 25 |
 | 13 | Management | Viral conjunctivitis | written, not agreed | 26, 27 |
 | 14 | Management | Allergic conjunctivitis | written, not agreed | 28 |
-| 15 | Management | Newborn babies | written, not agreed | 20 |
+| 15 | Management | Newborn babies | written, not agreed | 20, 32 |
 | 16 | Complications | Keratitis in contact lens wearers | written, not agreed | 15 |
 | 17 | Confused with | Acute glaucoma, uveitis and keratitis | written, not agreed | 12 |
 | 18 | Often missed | Herpes simplex and steroid drops | written, not agreed | 29, 30, 31 |

@@ -27,7 +27,7 @@ const NUM = '(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|f
 const WORDS = new RegExp(['per cent|percent|milligrams?|micrograms?|millilitres?|units? per', `${NUM}(?:[- ](?:to|or)[- ]${NUM})?[- ](?:more )?${TIME}`, `within (?:an? |half an? )?(?:minutes?|hour|day|week|month|year)`, `(?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth) (?:decade|week|month)`,
   `${NUM} (?:in|out of) (?:every )?(?:${NUM}|a hundred|a thousand)`, `(?:about|around|nearly|almost|over|more than|less than|up to) (?:a |one )?(?:half|third|quarter)`, `(?:two|three)[- ](?:thirds|quarters|fifths)`, `a (?:third|quarter|fifth|tenth) of`, 'doubled|doubles the|tripled?s? the|\\w+fold|hundreds|thousands', 'once (?:weekly|daily|a day|a week|a month)'].map(x => `\\b(?:${x})\\b`).join('|') + '|[½¼¾⅓⅔]', 'i');
 export const hasFigure = (t) => /\d|%/.test(String(t || '').replace(NAMES, '')) || WORDS.test(t || '');
-// Lines left out by hand after a read-through, until the topic is fixed: content/open/draft-holds.csv (topic, line, why).
+// Lines left out by hand after a read-through, until the topic is fixed: content/open/draft-holds.csv (topic, line, why; a line of * holds the whole story).
 export const HOLDS = new Set(load('content/open/draft-holds.csv').map(r => `${r.topic}|${r.line}`));
 
 const ctx = {}; vm.runInNewContext(read('app/assets/stories.js') + ';this.S=STORIES', ctx);
@@ -36,6 +36,7 @@ const LIVE = new Set(Object.keys(ctx.S));
 export function draftOf(dir, live = LIVE) {
   const base = `content/open/${dir}/`; if (!has(base + 'story.json') || !has(base + 'statements.csv')) return null;
   const st = JSON.parse(read(base + 'story.json')); if (live.has(st.topic)) return null;
+  if (HOLDS.has(`${st.topic}|*`)) return { topic: st.topic, off: 'held whole after a read-through' };
   const checks = readdirSync(new URL(base, ROOT)).filter(f => /^storycheck\..+\.csv$/.test(f));
   const texts = new Set([st.idea, ...(st.remember || []), ...st.steps.flatMap(s => [s.bridge, ...s.pts.map(p => p.short)])]);
   // a verdict counts only against the wording it read
