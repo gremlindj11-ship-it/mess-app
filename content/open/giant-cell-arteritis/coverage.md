@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 33. **Agreed by two: 30.**
+- Statements written: 34. Checked by at least one checker: 33. **Agreed by two: 30.**
 - Checklist items: 12. **With an agreed statement: 12.** Partly: 0. Written but not agreed: 0. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
@@ -10,12 +10,13 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-giant-cell-arteritis | 15 | 14 |
 | pmc9927059 | 13 | 11 |
 | pmc9792614 | 5 | 5 |
+| pmc9435397 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | What giant cell arteritis is | agreed | 2 |
 | 2 | Presentation | Main and general symptoms; link with PMR | agreed | 3, 4, 5, 33 |
-| 3 | Escalation | Urgency and risk of stroke and blindness | agreed | 6 |
+| 3 | Escalation | Urgency and risk of stroke and blindness | agreed | 6, 35 |
 | 4 | Investigations | Blood tests ultrasound biopsy eye review | agreed | 7, 8, 9 |
 | 5 | Management | Steroids before confirmation and two stages | agreed | 10, 11, 12, 13 |
 | 6 | Management | Other medicines alongside steroids | agreed | 14, 15, 34 |
