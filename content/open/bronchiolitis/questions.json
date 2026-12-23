@@ -1,0 +1,387 @@
+{
+ "topic": "Bronchiolitis",
+ "writer": "claude",
+ "written": "2026-12-14",
+ "questions": [
+  {
+   "id": "br-999",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to get help",
+   "stem": "A 6-month-old with bronchiolitis is grunting, and his tummy sucks in under his ribs with each breath.",
+   "task": "What should his parents do?",
+   "options": [
+    {
+     "t": "Call 999 now",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Book a routine GP check next week",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Difficulty breathing, such as grunting or the tummy sucking under the ribs, needs a 999 call."
+    },
+    {
+     "t": "Keep caring for him at home",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Grunting or the tummy sucking under the ribs is difficulty breathing, and parents should call 999."
+    }
+   ],
+   "idea": "In bronchiolitis, difficulty breathing such as grunting or the tummy sucking under the ribs means calling 999."
+  },
+  {
+   "id": "br-high-risk",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who is at higher risk",
+   "stem": "Four babies on a ward round all have bronchiolitis.",
+   "task": "Which one is at higher risk of serious illness?",
+   "options": [
+    {
+     "t": "A baby born very prematurely",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "A baby born at term with no other conditions",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Higher risk groups include babies born very prematurely and those with a heart or lung condition or a weakened immune system."
+    },
+    {
+     "t": "A baby whose older sibling had a cold",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Higher risk groups are babies born very prematurely and those with a heart or lung condition or a weakened immune system."
+    }
+   ],
+   "idea": "Children born very prematurely, or with a heart or lung condition or a weakened immune system, are at higher risk of serious bronchiolitis."
+  },
+  {
+   "id": "br-sba-tests",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Like a cold at first",
+   "stem": "A 5-month-old boy has had a runny nose for three days and now has a cough and fast breathing. He is alert, with a temperature of 37.9°C, mild recession and scattered crackles and wheeze on both sides. His oxygen saturation is 96% and he takes most of his feeds.",
+   "task": "What is the most appropriate investigation plan?",
+   "options": [
+    {
+     "t": "No routine investigations",
+     "role": "key",
+     "rows": [
+      21,
+      20
+     ]
+    },
+    {
+     "t": "Chest X-ray",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Radiological exams are not usually indicated; the diagnosis is made from the history and examination."
+    },
+    {
+     "t": "Capillary blood gas",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is for severe respiratory distress or respiratory failure, and his distress is mild."
+    },
+    {
+     "t": "Blood count and culture",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Bacterial co-infection is rare; these are for clinical evidence or strong suspicion of sepsis."
+    },
+    {
+     "t": "Nasopharyngeal viral swab",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This can help hospitals to group patients; naming the virus has no demonstrated value for his care."
+    }
+   ],
+   "idea": "Bronchiolitis is diagnosed from the history and examination; laboratory tests and X-rays are not usually indicated."
+  },
+  {
+   "id": "br-sba-salbutamol",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Like a cold at first",
+   "stem": "A 7-month-old girl in hospital has bronchiolitis with widespread wheeze and crackles. Her father has asthma. She is alert, with mild recession, an oxygen saturation of 95% and near-normal feeding. She has had a low fever for two days and does not look septic.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Supportive care and observation",
+     "role": "key",
+     "rows": [
+      11,
+      25
+     ]
+    },
+    {
+     "t": "Nebulised salbutamol",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "In infants with bronchiolitis it does not improve oxygen saturation, symptom duration or length of stay, and may cause harm."
+    },
+    {
+     "t": "Three-day oral prednisolone course",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Corticosteroids are not recommended for acute bronchiolitis, whatever the family history."
+    },
+    {
+     "t": "Oral amoxicillin",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Antibiotics are for a strong suspicion or clear evidence of secondary bacterial infection."
+    },
+    {
+     "t": "Chest physiotherapy",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "This cannot be recommended as standard practice for infants in hospital with bronchiolitis."
+    }
+   ],
+   "idea": "Bronchiolitis has no specific treatment; salbutamol does not help infants with bronchiolitis and may cause harm."
+  },
+  {
+   "id": "br-sba-feeding",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When to get help",
+   "stem": "A 4-month-old girl is admitted on day 4 of bronchiolitis. She tires and vomits with each bottle, has taken a third of her usual milk since yesterday and has had few wet nappies. Her oxygen saturation is 96% on air. She is alert and not in respiratory failure.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Start nasogastric feeds",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Start high-flow oxygen",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This is a rescue therapy for hypoxaemia that standard oxygen has not corrected; her saturation is normal on air."
+    },
+    {
+     "t": "Start nebulised steroids",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Nebulised corticosteroids are not recommended for acute bronchiolitis."
+    },
+    {
+     "t": "Start intravenous antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "These are for a strong suspicion or clear evidence of secondary bacterial infection."
+    },
+    {
+     "t": "Start continuous positive airway pressure",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "This is for respiratory failure, which she does not have."
+    }
+   ],
+   "idea": "In bronchiolitis, nasogastric feeding or intravenous fluids are recommended when oral feeding is not tolerated."
+  },
+  {
+   "id": "br-sba-apnoea",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A virus, usually RSV",
+   "stem": "A 5-week-old boy with bronchiolitis due to respiratory syncytial virus (RSV) has several pauses in breathing. During each pause his chest and abdomen do not move at all, and his airway is clear. Between pauses his breathing is only mildly laboured.",
+   "task": "Which mechanism best explains these pauses?",
+   "options": [
+    {
+     "t": "Central autonomic dysfunction",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Mucus blocking the bronchioles",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      19
+     ],
+     "why": "Blocked bronchioles cause air trapping and atelectasis, with effort still present; he makes no breathing effort."
+    },
+    {
+     "t": "High resistance in the airways",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "Raised airway resistance increases the work of breathing; between pauses his breathing is only mildly laboured."
+    },
+    {
+     "t": "Bacterial co-infection with sepsis",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      19
+     ],
+     "why": "Bacterial co-infection is rare in bronchiolitis, and nothing here suggests sepsis."
+    },
+    {
+     "t": "Bronchitis with heavy mucus",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      19
+     ],
+     "why": "Bronchitis is a different condition that causes a cough with a lot of mucus."
+    }
+   ],
+   "idea": "In young infants, respiratory virus infection can cause profound central autonomic dysfunction, which leads to prolonged pauses in breathing."
+  },
+  {
+   "id": "br-sba-picu",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to get help",
+   "stem": "A 6-week-old girl born at 31 weeks has bronchiolitis. On high-flow nasal oxygen on the ward she has had three apnoeas in the past hour, each with a fall in oxygen saturation. She is pale and hard to rouse. A senior paediatrician is at the bedside.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer to intensive care",
+     "role": "key",
+     "rows": [
+      31
+     ]
+    },
+    {
+     "t": "Give nebulised salbutamol",
+     "role": "do not",
+     "rows": [
+      25,
+      31
+     ],
+     "why": "Salbutamol does not improve oxygen saturation in bronchiolitis and may cause harm."
+    },
+    {
+     "t": "Change to standard oxygen",
+     "role": "do not",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "High-flow oxygen is used when standard oxygen is not enough, so this would reduce her support."
+    },
+    {
+     "t": "Start chest physiotherapy",
+     "role": "do not",
+     "rows": [
+      28,
+      31
+     ],
+     "why": "This is not recommended as standard practice and would not treat apnoea."
+    },
+    {
+     "t": "Give systemic corticosteroid",
+     "role": "do not",
+     "rows": [
+      26,
+      31
+     ],
+     "why": "Corticosteroids are not recommended for acute bronchiolitis."
+    }
+   ],
+   "idea": "Apnoea with desaturation, respiratory failure or severe general impairment in bronchiolitis needs referral to intensive care."
+  },
+  {
+   "id": "br-sba-course",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Like a cold at first",
+   "stem": "A 9-month-old boy is seen on the first day of cough and fast breathing after a day of runny nose. He has mild bronchiolitis, takes most of his feeds, is alert and has normal oxygen saturation. He was born at term and is otherwise well. He is going home.",
+   "task": "What should his parents be told about the likely course?",
+   "options": [
+    {
+     "t": "Symptoms may get worse before they improve",
+     "role": "key",
+     "rows": [
+      32,
+      9
+     ]
+    },
+    {
+     "t": "Symptoms should be at their worst today",
+     "role": "do not",
+     "rows": [
+      32
+     ],
+     "why": "Symptoms are usually worst a few days into the illness, so he may not have reached the peak."
+    },
+    {
+     "t": "The cough should clear within a few days",
+     "role": "do not",
+     "rows": [
+      32
+     ],
+     "why": "The cough usually takes weeks to get better."
+    },
+    {
+     "t": "Antibiotics are needed if the cough persists",
+     "role": "do not",
+     "rows": [
+      27,
+      32
+     ],
+     "why": "A cough can last for weeks; antibiotics are for a strong suspicion or clear evidence of bacterial infection."
+    },
+    {
+     "t": "An inhaler will help if wheeze develops",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Salbutamol does not shorten symptoms in infants with bronchiolitis and may cause harm."
+    }
+   ],
+   "idea": "Symptoms of bronchiolitis are usually worst a few days into the illness, and the cough usually takes weeks to get better."
+  }
+ ]
+}

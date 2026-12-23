@@ -1,0 +1,266 @@
+{
+ "topic": "Rosacea",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "rosacea-sba-eye",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "In the eyes",
+   "stem": "A 48-year-old woman with rosacea has had a painful, gritty right eye for two days. Bright light hurts and her vision on that side is blurred. The eye is red. Her cheeks are flushed as usual, and she uses topical ivermectin every night.",
+   "task": "What is the most important diagnosis to exclude?",
+   "options": [
+    {
+     "t": "Keratitis",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Blepharitis",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "Blepharitis gives sore, crusted lid margins; pain, light sensitivity and blurred vision raise concern for keratitis."
+    },
+    {
+     "t": "Rhinophyma",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This is thickening of the skin of the nose."
+    },
+    {
+     "t": "Contact dermatitis",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "It can mimic facial rosacea, but it does not account for a painful eye with blurred vision."
+    },
+    {
+     "t": "Seborrhoeic dermatitis",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "It can mimic facial rosacea, but it does not account for a painful eye with blurred vision."
+    }
+   ],
+   "idea": "In rosacea, a painful, red eye with blurred vision or light sensitivity could be keratitis, which can be serious if not treated urgently."
+  },
+  {
+   "id": "rosacea-sba-topical",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Matching treatment to the pattern",
+   "stem": "A 44-year-old man has had red cheeks and nose for a year, with crops of small papules and pustules. There are few visible vessels and the skin is not thickened. His eyes are normal. He already avoids his triggers and uses sunscreen. The rash is mild.",
+   "task": "What is the most appropriate treatment to add?",
+   "options": [
+    {
+     "t": "Topical ivermectin",
+     "role": "key",
+     "rows": [
+      21,
+      20
+     ]
+    },
+    {
+     "t": "Topical brimonidine",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      11
+     ],
+     "why": "This constricts vessels to reduce redness; his main problem is papules and pustules."
+    },
+    {
+     "t": "Pulsed dye laser",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is for redness, flushing and visible vessels."
+    },
+    {
+     "t": "Ablative laser",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is mainly for phymatous changes, and his skin is not thickened."
+    },
+    {
+     "t": "Surgical excision",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Surgery is an option for advanced phymatous disease such as rhinophyma."
+    }
+   ],
+   "idea": "Topical ivermectin is an option for mild to moderate inflammatory rosacea."
+  },
+  {
+   "id": "rosacea-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "On the skin",
+   "stem": "A 39-year-old woman has had flushing for two years, worse after wine and hot drinks. Her cheeks, nose and chin are now persistently red with fine visible vessels. Skincare products sting. There are no papules, pustules or thickened areas.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Erythematotelangiectatic rosacea",
+     "role": "key",
+     "rows": [
+      10,
+      9
+     ]
+    },
+    {
+     "t": "Papulopustular rosacea",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This pattern has bumps and pus-filled lesions as well as redness."
+    },
+    {
+     "t": "Phymatous rosacea",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This pattern has thickened, irregular skin, most commonly on the nose."
+    },
+    {
+     "t": "Acne limited to the central face",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      11
+     ],
+     "why": "Acne resembles the papulopustular pattern; she has no papules or pustules."
+    },
+    {
+     "t": "Contact dermatitis",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      10
+     ],
+     "why": "It can look similar, but flushing with wine and persistent central redness with visible vessels fit rosacea."
+    }
+   ],
+   "idea": "Frequent flushing and persistent central redness, sometimes with visible vessels, is the erythematotelangiectatic pattern."
+  },
+  {
+   "id": "rosacea-sba-vessels",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Matching treatment to the pattern",
+   "stem": "A 51-year-old woman's papules have cleared with topical treatment, but her cheeks still show constant redness and a network of fine vessels. She avoids triggers and wears sunscreen. She finds the visible vessels distressing and asks what could reduce them.",
+   "task": "What is the most appropriate treatment to offer?",
+   "options": [
+    {
+     "t": "Pulsed dye laser",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Oral doxycycline",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Doxycycline helps largely by reducing inflammation; her inflammatory lesions have cleared."
+    },
+    {
+     "t": "Topical metronidazole",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Its benefit is anti-inflammatory, and her papules have already cleared."
+    },
+    {
+     "t": "Topical ivermectin",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This is for mild to moderate inflammatory rosacea."
+    },
+    {
+     "t": "Dermabrasion",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This is an option for advanced thickening such as rhinophyma."
+    }
+   ],
+   "idea": "Light-based treatments such as pulsed dye laser are effective for redness, flushing and visible vessels in rosacea."
+  },
+  {
+   "id": "rosacea-sba-doxy",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Matching treatment to the pattern",
+   "stem": "A 57-year-old man with papulopustular rosacea has not improved enough with topical treatment. His GP suggests a course of doxycycline. He asks why he needs an antibiotic, as he has been told that rosacea is not an infection.",
+   "task": "What best explains how doxycycline helps?",
+   "options": [
+    {
+     "t": "It dampens skin inflammation",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "It kills bacteria in the pustules",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Direct antibacterial action is not the main reason it helps rosacea."
+    },
+    {
+     "t": "It paralyses the Demodex mite",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "Ivermectin has the antiparasitic effect."
+    },
+    {
+     "t": "It constricts small skin vessels",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is how brimonidine reduces redness."
+    },
+    {
+     "t": "It removes thickened skin",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Thickened skin is treated with surgery or ablative laser."
+    }
+   ],
+   "idea": "Tetracyclines such as doxycycline help rosacea largely by reducing inflammation rather than by direct antibacterial action."
+  }
+ ]
+}

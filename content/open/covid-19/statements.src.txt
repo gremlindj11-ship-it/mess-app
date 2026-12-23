@@ -1,0 +1,32 @@
+# COVID-19: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc12502089, nhs-covid-19, pmc10380607, nhs-long-covid.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | pathophysiology | always | core | pmc12502089 | b1.s5+b36.s2 | SARS-CoV-2, the RNA virus that causes COVID-19, | enters by | binding its spike protein to the ACE2 receptor on host cells.
+1p | mechanism | always | core | nhs-covid-19 | b57.s1+b58 | COVID-19 | spreads very easily through | close contact, in small droplets released when an infected person breathes, speaks, coughs or sneezes.
+2 | mechanism | always | core | pmc12502089 | b39.s1+b39.s5 | In SARS-CoV-2 infection, the first cells infected | are | lung and small intestine epithelial cells, which carry a lot of ACE2.
+3p | pathophysiology | always | core | pmc12502089 | b35.s1-s2 | SARS-CoV-2 | most likely affects | alveolar epithelial cells, leading to diffuse alveolar damage in both lungs with oedema and inflammation inside the alveoli.
+3p | mechanism | may | core | pmc12502089 | b59.s2+b59.s6 | COVID-19 | sometimes causes | an aggressive inflammatory response, with large-scale cytokine release, that progresses to severe pneumonia and acute respiratory distress syndrome.
+4 | risk factors | may | core | nhs-covid-19 | b20.h+b20+b22+b23+b25+b27+b30 | People who may be at highest risk of serious illness from COVID-19 | include | those with certain cancers, sickle cell disease, advanced chronic kidney disease, an organ transplant or a condition affecting the immune system.
+4p | risk factors | always | core | pmc12502089 | b33.s5-s6 | In COVID-19, age and diabetes | are linked with | severe symptoms.
+5 | clinical features | may | core | nhs-covid-19 | b2+b3+b4+b5+b6+b7+b8+b9+b10+b11+b12 | Symptoms of COVID-19 | can include | high temperature, continuous cough, loss or change of smell or taste, shortness of breath, tiredness, aches, headache, sore throat, blocked or runny nose, loss of appetite, diarrhoea, nausea and vomiting.
+15 | differential | always | core | nhs-covid-19 | b2.h+b13 | COVID-19 symptoms | are very similar to | those of other illnesses such as cold and flu.
+6 | clinical features | must | core | nhs-covid-19 | b35+b46.h+b46+b47+b48+b49 | In COVID-19, sudden chest pain, severe or suddenly worse breathlessness, coughing up blood, collapse or a first seizure | needs | 999 or A&E.
+7 | investigations | should | core | nhs-covid-19 | b17+b18 | People at highest risk from COVID-19 | should | take a rapid lateral flow test as soon as symptoms start, because they may be able to have treatment if it is positive.
+8 | investigations | often | core | pmc12502089 | b45.s1 | In COVID-19, a low lymphocyte count | is a frequent finding and | is associated with advanced disease and mortality.
+9 | management | may | core | pmc12502089 | b56.s1 | For most people, COVID-19 | can be treated with | rest, fluids and over-the-counter medicines for symptoms.
+10p | management | should | core | pmc10380607 | b52.s1-s2 | In early COVID-19, first-line antiviral treatment | should be | nirmatrelvir with ritonavir, although drug interactions may limit its use.
+10p | management | may | core | nhs-covid-19 | b76+b77+b78+b79+b80 | Oral antivirals for COVID-19, nirmatrelvir with ritonavir or molnupiravir, | are available for | people at the highest risk of becoming seriously ill.
+17 | interactions | may | core | pmc10380607 | b24.s1 | Nirmatrelvir with ritonavir | can interact with | anti-rejection medicines in particular, and also with lipid-lowering, antiarrhythmic and antipsychotic medicines.
+17p,10p | mechanism | always | core | pmc10380607 | b22.s1-s2+b22.s6 | In COVID-19 treatment, ritonavir | boosts nirmatrelvir by | inhibiting the liver enzymes that break it down; nirmatrelvir itself blocks the virus's main protease.
+10p | management | may | core | pmc10380607 | b27.s1+b27.s3 | In early COVID-19 in high-risk outpatients, intravenous remdesivir | is a possible option | when drug interactions rule out nirmatrelvir with ritonavir.
+11p | management | should | core | pmc10380607 | b35 | Dexamethasone | is strongly recommended for | patients with COVID-19 who have hypoxaemia and need oxygen.
+16,18p | cautions | do not | core | pmc10380607 | b32.s1-s3 | In early COVID-19, corticosteroids | are not beneficial and | were linked to a higher risk of death in patients who did not need oxygen.
+11p | management | always | core | pmc12502089 | b56.s1-s2 | In people with COVID-19 who need hospital care for severe symptoms, | the primary focus of treatment | is respiratory support.
+12p | management | should | core | pmc10380607 | b36.s4 | In COVID-19, tocilizumab | is recommended for | hospitalised adults with progressive severe or critical disease and raised markers of systemic inflammation.
+12p,18p | mechanism | always | core | pmc12502089 | b63.s1-s4 | In severe COVID-19, interleukin-6 levels are high, and tocilizumab | works by | blocking the interleukin-6 receptor.
+18p | mechanism | always | core | pmc10380607 | b58.s6 | COVID-19 treatment | targets | the viral phase with antivirals and the later inflammatory phase with anti-inflammatory treatments.
+13 | complications | always | core | pmc12502089 | b47.s1-s3 | In COVID-19, a prothrombotic state | raises the risk of | venous thromboembolism and disseminated intravascular coagulation.
+14p | complications | always | core | nhs-long-covid | b1.s1+b3+b4+b5+b6+b7 | Long COVID, when symptoms outlast the usual recovery time, | most commonly causes | extreme tiredness, shortness of breath, joint pain and aching muscles, and problems with memory and concentration.
+14p | complications | always | core | nhs-long-covid | b1.s1 | Long COVID | is diagnosed when | symptoms of COVID-19 last longer than 12 weeks.
+19 | prevention | usually | core | nhs-covid-19 | b74+b75 | The COVID-19 vaccine | is usually offered on the NHS to | people who need extra protection because they are at increased risk of serious illness.

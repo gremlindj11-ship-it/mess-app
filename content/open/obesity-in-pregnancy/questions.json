@@ -1,0 +1,265 @@
+{
+ "topic": "Obesity in pregnancy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "obpreg-sba-weight",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Weight during pregnancy",
+   "stem": "A 30-year-old woman attends her first antenatal appointment at 9 weeks. Her BMI is 38. She does not smoke, takes no regular medicines and walks for 20 minutes most days. Her blood pressure is 118/74 mmHg and her urine is clear. She has joined a slimming programme that promises a loss of 10 kg by the time the baby is born.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Stop the programme, eat a balanced diet and keep active",
+     "role": "key",
+     "rows": [
+      13,
+      14
+     ]
+    },
+    {
+     "t": "Continue the programme, since losing weight lowers the risks",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Losing weight in pregnancy does not reduce complications and may not be safe."
+    },
+    {
+     "t": "Stop walking until after the birth, and rest more",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Physical activity will not harm the baby and is advised daily."
+    },
+    {
+     "t": "Delay the programme until the second trimester",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Women should not try to lose weight at any time in pregnancy."
+    },
+    {
+     "t": "Eat freely, since weight gain does not matter now",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "Excessive weight gain is associated with gestational hypertension and pre-eclampsia."
+    }
+   ],
+   "idea": "Women with obesity should not try to lose weight in pregnancy; a balanced diet and daily activity are advised."
+  },
+  {
+   "id": "obpreg-sba-folic",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Before and early in pregnancy",
+   "stem": "A 28-year-old woman with a BMI of 36 plans to stop her contraception and try for a baby. She has no medical conditions, and there is no family history of spina bifida. She takes a standard pregnancy multivitamin from the supermarket. Her blood pressure is 122/78 mmHg and HbA1c is normal.",
+   "task": "Which change to her supplements is most appropriate?",
+   "options": [
+    {
+     "t": "Prescribe higher-dose folic acid",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Stop all supplements until pregnant",
+     "role": "do not",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "Folate deficiency is more common with obesity, and extra folic acid is recommended."
+    },
+    {
+     "t": "Start metformin to prevent pre-eclampsia",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "It is not clear whether metformin reduces hypertensive disease in pregnancy."
+    },
+    {
+     "t": "Start low-dose aspirin before conception",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Aspirin is taken during pregnancy, to prevent pre-eclampsia."
+    },
+    {
+     "t": "Keep to the standard multivitamin alone",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "A higher dose of folic acid is recommended for women with obesity in the UK."
+    }
+   ],
+   "idea": "In the UK, women with obesity are recommended to take a higher dose of folic acid."
+  },
+  {
+   "id": "obpreg-sba-growth",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests that change",
+   "stem": "A 34-year-old woman with a BMI of 43 is 28 weeks pregnant. Her anomaly scan was normal, and she feels the baby move every day. Her glucose tolerance test and blood pressure are normal. The midwife finds the top of the uterus hard to feel, and three measurements taken on the same day differ by 5 cm.",
+   "task": "What is the most appropriate way to follow the baby's growth?",
+   "options": [
+    {
+     "t": "Serial ultrasound scans",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Fundal height at every visit",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "Fundal height is measured less accurately in women with obesity."
+    },
+    {
+     "t": "The mother's weight gain each week",
+     "role": "do not",
+     "rows": [
+      15,
+      12
+     ],
+     "why": "Weight gain is linked to the mother's blood pressure risk and does not measure the baby."
+    },
+    {
+     "t": "A repeat glucose tolerance test",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This looks for gestational diabetes; it does not measure growth."
+    },
+    {
+     "t": "A count of the baby's daily movements",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "Movements do not measure growth; ultrasound should be considered."
+    }
+   ],
+   "idea": "Fundal height is less accurate in women with obesity, so ultrasound scans to follow growth should be considered."
+  },
+  {
+   "id": "obpreg-sba-epidural",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Planning the birth",
+   "stem": "A 32-year-old woman with a BMI of 46 is 30 weeks pregnant with her first baby. She has no other illness. She hopes for a vaginal birth and wants an epidural. Examination of her back is difficult because the bony landmarks cannot be felt. Her platelet count is normal.",
+   "task": "What is the most appropriate step in planning her pain relief?",
+   "options": [
+    {
+     "t": "Refer to an anaesthetist now, during pregnancy",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "Tell her that an epidural is not possible",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "It can be harder to place, but it is considered early in labour, not ruled out."
+    },
+    {
+     "t": "Wait until she asks for pain relief in labour",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Placement can take longer and need repeating, so early placement should be considered."
+    },
+    {
+     "t": "Book a caesarean section under general anaesthetic",
+     "role": "do not",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "Caesarean is more likely with obesity, but nothing here makes it necessary."
+    },
+    {
+     "t": "Arrange a home birth without an epidural",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "A hospital with easy access to medical care may be advised."
+    }
+   ],
+   "idea": "An epidural can be difficult to give in obesity, so women may see an anaesthetist before labour."
+  },
+  {
+   "id": "obpreg-sba-scan",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Tests that change",
+   "stem": "A 29-year-old woman with a BMI of 44 has her anomaly scan at 20 weeks. The sonographer sees no abnormality but writes that the views of the heart and spine were limited, and asks her to come back. The woman's blood tests are normal, she takes folic acid, and the baby's size is as expected.",
+   "task": "What best explains the need for another scan?",
+   "options": [
+    {
+     "t": "Ultrasound is less sensitive as BMI rises",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Obesity delays the growth of the baby's heart and spine",
+     "role": "do not",
+     "rows": [
+      11,
+      6
+     ],
+     "why": "The problem is the view; the baby's size is as expected."
+    },
+    {
+     "t": "Two scans are needed to diagnose gestational diabetes",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Gestational diabetes is found with its own test, not with a scan."
+    },
+    {
+     "t": "High leptin levels blur the ultrasound image",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Leptin is linked with placental ischaemia, not with image quality."
+    },
+    {
+     "t": "Limited views mean that an anomaly is probably present",
+     "role": "do not",
+     "rows": [
+      7,
+      11
+     ],
+     "why": "Most pregnancies result in a healthy baby; the scan is simply less sensitive."
+    }
+   ],
+   "idea": "Ultrasound is less sensitive for structural anomalies in women with obesity, and sensitivity falls as obesity class rises."
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+  "topic": "Ticagrelor",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how ticagrelor blocks platelets, its use with aspirin in acute coronary syndrome, bleeding, breathlessness, slow heart rhythms, and why it should not be stopped early.",
+  "not_covered": "The gaps list doses, timing before surgery and other interacting medicines.",
+  "idea": "Ticagrelor blocks platelets directly, which prevents more clots than clopidogrel but causes more bleeding.",
+  "idea_rows": [
+    2,
+    3,
+    6
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Ticagrelor binds reversibly to the platelet P2Y12 receptor and limits its response to ADP.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It works without needing to be activated first, unlike clopidogrel."
+        },
+        {
+          "row": 4,
+          "short": "Genetic variation does not change how well it works in patients."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "In suitable patients with acute coronary syndrome, ticagrelor or prasugrel is recommended in addition to aspirin.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Compared with clopidogrel, it leads to fewer repeat clots but a higher risk of bleeding."
+        },
+        {
+          "row": 7,
+          "short": "Longer treatment with aspirin after a heart attack reduced cardiovascular events, but major bleeding was more common."
+        },
+        {
+          "row": 8,
+          "short": "It is not approved for preventing further strokes."
+        },
+        {
+          "row": 9,
+          "short": "After bypass surgery for acute coronary syndrome, aspirin alone is the usual treatment."
+        }
+      ]
+    },
+    {
+      "h": "Bleeding",
+      "bridge": "Ticagrelor is linked with more gastrointestinal bleeding than clopidogrel.",
+      "pts": [
+        {
+          "row": 16,
+          "short": "In older people with a higher bleeding risk, clopidogrel may be an alternative."
+        },
+        {
+          "row": 17,
+          "short": "If bleeding occurs, changing ticagrelor to clopidogrel may be an option."
+        },
+        {
+          "row": 18,
+          "short": "In a trial, continuing ticagrelor alone after an early period with aspirin reduced bleeding."
+        }
+      ]
+    },
+    {
+      "h": "Breathlessness and slow heart rhythm",
+      "bridge": "Side effects include breathlessness, gut upset and slow heart rhythms.",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Ticagrelor can cause pauses in the heartbeat."
+        },
+        {
+          "row": 13,
+          "short": "Pauses are more common early in treatment, but rarely cause important symptoms."
+        },
+        {
+          "row": 14,
+          "short": "It may slow the heart by blocking the re-uptake of adenosine, but the exact mechanism is unclear."
+        },
+        {
+          "row": 15,
+          "short": "If someone has long pauses or faints, consider ticagrelor as a possible cause and change it if needed."
+        }
+      ]
+    },
+    {
+      "h": "Interactions and stopping",
+      "bridge": "Check other medicines before and during treatment.",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Clarithromycin does not mix well with ticagrelor."
+        },
+        {
+          "row": 20,
+          "short": "If an anticoagulant is needed with dual antiplatelet therapy, clopidogrel should be chosen rather than ticagrelor."
+        },
+        {
+          "row": 21,
+          "short": "After a recent coronary stent, stopping early is the strongest predictor of stent thrombosis."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Clopidogrel compared with ticagrelor",
+          "url": "https://www.nhs.uk/medicines/clopidogrel/common-questions-about-clopidogrel/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Ticagrelor does not need to be activated by the liver.",
+    "Breathlessness and slow heart rhythms are possible side effects.",
+    "Stopping early after a coronary stent risks stent thrombosis."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "How long to stop it before surgery"
+    },
+    {
+      "t": "Other medicines that interact through CYP3A4"
+    },
+    {
+      "t": "How to treat breathlessness caused by ticagrelor"
+    }
+  ]
+}

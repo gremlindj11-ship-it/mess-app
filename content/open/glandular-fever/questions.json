@@ -1,0 +1,268 @@
+{
+ "topic": "Glandular fever",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "gland-sba-spleen",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "An 18-year-old man was diagnosed with glandular fever 12 days ago. He now has sudden pain in the left upper abdomen and left shoulder tip, with no injury. Pulse is 118/min and blood pressure 96/58 mmHg. He is pale and his abdomen is tender.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Splenic rupture",
+     "role": "key",
+     "rows": [
+      27,
+      26
+     ]
+    },
+    {
+     "t": "Acute hepatitis",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      30
+     ],
+     "why": "Hepatitis is common in glandular fever, but it does not explain sudden pain with circulatory collapse."
+    },
+    {
+     "t": "Myocarditis",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "Heart inflammation can occur, but it does not explain left upper abdominal tenderness."
+    },
+    {
+     "t": "Sepsis",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "Sepsis is a listed complication; sudden left-sided pain with pallor points to the spleen."
+    },
+    {
+     "t": "Autoimmune thrombocytopenia",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "Low platelets can occur, but on their own they do not cause sudden abdominal pain."
+    }
+   ],
+   "idea": "Splenic rupture can be spontaneous and should be suspected in glandular fever with acute abdominal or chest pain."
+  },
+  {
+   "id": "gland-sba-early",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Confirming it",
+   "stem": "A 17-year-old girl has had fever, a very sore throat and tender neck lumps for 4 days. Her tonsils have a white coating and the lymphocyte count is raised. A heterophile antibody test is negative. She is drinking well and breathing normally.",
+   "task": "What best explains the test result?",
+   "options": [
+    {
+     "t": "The test was done too early",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Past infection with the same virus",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "EBNA antibodies point to past infection; a heterophile result this early does not."
+    },
+    {
+     "t": "The illness is bacterial tonsillitis",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      9
+     ],
+     "why": "The triad with a high lymphocyte count and sheet-like exudate fits glandular fever better."
+    },
+    {
+     "t": "The virus is latent in her B cells",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      6
+     ],
+     "why": "Latency follows infection; her symptoms come from an active immune response."
+    },
+    {
+     "t": "Her age makes the test unreliable",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "The test is often unreliable in young children, not at 17."
+    }
+   ],
+   "idea": "Early in glandular fever, a heterophile antibody test may be falsely negative."
+  },
+  {
+   "id": "gland-sba-airway",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Looking after it",
+   "stem": "A 15-year-old boy with confirmed glandular fever is brought to the emergency department. His tonsils meet in the midline. He has stridor and is breathing fast. The airway team is on the way.",
+   "task": "Which medicine is most appropriate?",
+   "options": [
+    {
+     "t": "Systemic corticosteroid",
+     "role": "key",
+     "rows": [
+      24,
+      28
+     ]
+    },
+    {
+     "t": "Oral aciclovir",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "There is no specific treatment for glandular fever, and he needs treatment for airway swelling."
+    },
+    {
+     "t": "Oral amoxicillin",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "Antibiotics do not treat the virus, and amoxicillin may cause a rash."
+    },
+    {
+     "t": "Regular ibuprofen",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Simple painkillers suit uncomplicated illness; stridor needs emergency treatment."
+    },
+    {
+     "t": "Intravenous ceftriaxone",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "The cause is a virus and there is no sign of bacterial infection here."
+    }
+   ],
+   "idea": "In glandular fever, systemic corticosteroids are for acute complications such as impending airway compromise, not symptom relief."
+  },
+  {
+   "id": "gland-sba-care",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Looking after it",
+   "stem": "A 19-year-old student has glandular fever confirmed on blood tests. She is tired with a sore throat, but is eating and drinking. Breathing is normal and her abdomen is soft. She has exams in 2 weeks and asks what would help her recover.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Painkillers, fluids and rest as needed",
+     "role": "key",
+     "rows": [
+      20,
+      21
+     ]
+    },
+    {
+     "t": "Strict bed rest until the tiredness has gone",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Prolonged bed rest may slow recovery through deconditioning."
+    },
+    {
+     "t": "A short course of oral prednisolone",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Systemic corticosteroids should not be used for symptom relief."
+    },
+    {
+     "t": "A course of oral amoxicillin",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "Antibiotics do not work against a virus, and this one may cause a rash."
+    },
+    {
+     "t": "Early return to the gym to rebuild fitness",
+     "role": "do not",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "Strenuous activity should be avoided during recovery."
+    }
+   ],
+   "idea": "Uncomplicated glandular fever is managed with simple painkillers, antipyretics, hydration and rest, without prolonged bed rest."
+  },
+  {
+   "id": "gland-sba-cells",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why lymphocytes rise",
+   "stem": "A 20-year-old man has fever, pharyngitis and enlarged neck nodes. His blood film shows many large atypical lymphocytes, and the heterophile antibody test is positive.",
+   "task": "What are these atypical cells?",
+   "options": [
+    {
+     "t": "Activated T cells",
+     "role": "key",
+     "rows": [
+      7,
+      6
+     ]
+    },
+    {
+     "t": "Infected B cells",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      7
+     ],
+     "why": "The virus infects B cells, but the atypical cells are T cells responding to them."
+    },
+    {
+     "t": "Malignant B cells",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Lymphoma is a later association; this is an acute infection with a positive heterophile test."
+    },
+    {
+     "t": "Infected epithelial cells",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "Atypical lymphocytes are blood cells of the immune response, not infected throat lining."
+    },
+    {
+     "t": "Immature neutrophils",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "The usual blood change is lymphocytosis, not a neutrophil response."
+    }
+   ],
+   "idea": "The atypical lymphocytes in glandular fever are activated CD8 T cells responding to infected B cells."
+  }
+ ]
+}

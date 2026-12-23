@@ -1,0 +1,337 @@
+{
+ "topic": "Lung cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "lungca-sba-small-cell",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment follows type and stage",
+   "stem": "A 64-year-old man who has smoked for 45 years has six weeks of cough and breathlessness. CT shows a mass beside the right hilum with enlarged lymph nodes on the same side and no distant spread. Biopsy shows a high-grade neuroendocrine carcinoma with small cells.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Chemotherapy with chest radiotherapy",
+     "role": "key",
+     "rows": [
+      48,
+      7
+     ]
+    },
+    {
+     "t": "Lobectomy with lymph node removal",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      29,
+      48
+     ],
+     "why": "Lobectomy is for non-small cell lung cancer that qualifies for surgery; this is small cell disease."
+    },
+    {
+     "t": "Wedge resection of the mass",
+     "role": "elsewhere",
+     "rows": [
+      47,
+      48
+     ],
+     "why": "A smaller resection is for early non-small cell disease, not for small cell disease with enlarged nodes."
+    },
+    {
+     "t": "EGFR tyrosine kinase inhibitor tablets",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      48
+     ],
+     "why": "These are for advanced adenocarcinoma with a confirmed EGFR mutation."
+    },
+    {
+     "t": "Symptom control treatment alone",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      48
+     ],
+     "why": "This is the aim when advanced disease cannot be cured; small cell disease has a standard active treatment."
+    }
+   ],
+   "idea": "The standard treatment for limited-stage small cell lung cancer is concurrent chest radiotherapy and chemotherapy with cisplatin and etoposide."
+  },
+  {
+   "id": "lungca-sba-svc",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Syndromes to recognise",
+   "stem": "A 59-year-old man with advanced lung cancer has had a tight collar and a swollen face for a week. His face, neck and both arms are swollen, the veins over his neck and chest wall are distended, and there is bruising of the skin of his face. His pupils are equal.",
+   "task": "What is the most likely complication?",
+   "options": [
+    {
+     "t": "Superior vena cava syndrome",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Horner's syndrome",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "Horner's syndrome is another local effect of lung cancer, but swelling of the face and arms with widened veins is superior vena cava syndrome."
+    },
+    {
+     "t": "Paraneoplastic Cushing's syndrome",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "Cushing's syndrome is a paraneoplastic syndrome of lung cancer; widened neck and chest wall veins with arm swelling point to the superior vena cava."
+    },
+    {
+     "t": "Lambert-Eaton syndrome",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "This is a paraneoplastic syndrome of lung cancer and does not explain widened chest wall veins and arm swelling."
+    },
+    {
+     "t": "Inappropriate antidiuretic hormone secretion",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "This is a paraneoplastic syndrome of lung cancer; it does not explain swelling limited to the face, neck and arms."
+    }
+   ],
+   "idea": "Swelling of the face, neck and arms with widened neck and chest wall veins in advanced lung cancer is superior vena cava syndrome."
+  },
+  {
+   "id": "lungca-sba-confirm",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Confirm it and stage it",
+   "stem": "A 67-year-old woman has had a cough for two months and has lost 5 kg. CT shows a 3 cm irregular mass at the edge of the left upper lobe. She is well enough for any investigation, and the team needs to know the type of tumour before planning treatment.",
+   "task": "What is the most appropriate way to confirm the diagnosis?",
+   "options": [
+    {
+     "t": "Tissue biopsy of the mass",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Sputum cytology on three samples",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "Sputum cytology has low sensitivity and is used only when material cannot be obtained another way."
+    },
+    {
+     "t": "Repeat chest X-ray in six weeks",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "A plain X-ray is less effective than CT for peripheral lesions and cannot show the type of tumour."
+    },
+    {
+     "t": "Low-dose CT of the chest",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      23
+     ],
+     "why": "Low-dose CT is used to screen for lung cancer, not to confirm its type."
+    },
+    {
+     "t": "PET scan of the whole body",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      23
+     ],
+     "why": "PET is one of the further tests after diagnosis; it does not give tissue."
+    }
+   ],
+   "idea": "A tissue biopsy is the gold standard for confirming lung cancer, and the sample must be adequate to identify the subtype."
+  },
+  {
+   "id": "lungca-sba-reserve",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment follows type and stage",
+   "stem": "A 73-year-old man with severe COPD has a 1.5 cm squamous cell lung cancer at the edge of the right lower lobe. Staging shows stage I disease. Lung function tests show that he has very little respiratory reserve, but the surgeons think he could tolerate a small operation.",
+   "task": "What is the most appropriate operation or treatment?",
+   "options": [
+    {
+     "t": "Segmentectomy",
+     "role": "key",
+     "rows": [
+      46,
+      47,
+      29
+     ]
+    },
+    {
+     "t": "Lobectomy",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      47,
+      46
+     ],
+     "why": "This has been the standard for early disease, but a smaller resection is used when cardiorespiratory reserve is inadequate."
+    },
+    {
+     "t": "Chemotherapy with chest radiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      48,
+      29
+     ],
+     "why": "This is the standard treatment for limited-stage small cell lung cancer; surgery is the treatment of choice for stage I non-small cell disease."
+    },
+    {
+     "t": "EGFR tyrosine kinase inhibitor",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      29
+     ],
+     "why": "This is for advanced adenocarcinoma with a confirmed EGFR mutation, not stage I squamous cell cancer."
+    },
+    {
+     "t": "Immunotherapy",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      29
+     ],
+     "why": "Immunotherapy is sometimes used for advanced lung cancer that has spread; this is stage I disease."
+    }
+   ],
+   "idea": "In small stage I non-small cell lung cancer, segmentectomy may be a useful alternative to lobectomy, and smaller resections are used when cardiorespiratory reserve is inadequate."
+  },
+  {
+   "id": "lungca-sba-egfr",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment follows type and stage",
+   "stem": "A 52-year-old woman who has never smoked has a lung adenocarcinoma with metastases in the liver and bones. She is active and has few symptoms. Genetic testing of the biopsy finds an EGFR mutation that suggests the tumour will respond to treatment aimed at it.",
+   "task": "What is the most appropriate first-line treatment?",
+   "options": [
+    {
+     "t": "EGFR tyrosine kinase inhibitor",
+     "role": "key",
+     "rows": [
+      35
+     ]
+    },
+    {
+     "t": "Lobectomy with lymph node removal",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      30,
+      35
+     ],
+     "why": "Surgery is the treatment of choice for stage I and II disease; this cancer has already spread."
+    },
+    {
+     "t": "Chemotherapy with chest radiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      48,
+      35
+     ],
+     "why": "This is the standard treatment for limited-stage small cell lung cancer, not adenocarcinoma with an EGFR mutation."
+    },
+    {
+     "t": "Segmentectomy of the primary tumour",
+     "role": "elsewhere",
+     "rows": [
+      46,
+      35
+     ],
+     "why": "This may be an alternative to lobectomy for small stage I tumours; this cancer has spread."
+    },
+    {
+     "t": "Postoperative radiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      35
+     ],
+     "why": "This is for tumour cells found at the incision line after an operation."
+    }
+   ],
+   "idea": "In advanced lung adenocarcinoma with a confirmed, treatable EGFR mutation, first-line palliative treatment is an EGFR tyrosine kinase inhibitor."
+  },
+  {
+   "id": "lungca-sba-genes",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Confirm it and stage it",
+   "stem": "A 60-year-old man has a new diagnosis of lung adenocarcinoma, confirmed on a core biopsy with plenty of tissue left. CT shows metastases in the other lung and the adrenal glands. The team is considering tablets that block a tyrosine kinase.",
+   "task": "Which test decides whether this treatment is suitable?",
+   "options": [
+    {
+     "t": "EGFR, ALK and ROS1 testing on the biopsy",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "PD-L1 expression on the biopsy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "PD-L1 is assessed when immune checkpoint inhibitors are planned, not tyrosine kinase inhibitors."
+    },
+    {
+     "t": "Sputum cytology for malignant cells",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      27
+     ],
+     "why": "Sputum cytology is a low-sensitivity test used when no other material can be obtained; the diagnosis is already confirmed."
+    },
+    {
+     "t": "CT staging of the chest and lymph nodes",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "Staging shows how far the cancer has spread, not whether a targetable gene change is present."
+    },
+    {
+     "t": "Low-dose CT follow-up of the chest",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      27
+     ],
+     "why": "Low-dose CT is used for screening and does not show gene changes."
+    }
+   ],
+   "idea": "In advanced non-squamous lung cancer, EGFR, ALK and ROS1 are tested because changes in them guide treatment with tyrosine kinase inhibitors."
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+# Multiple pregnancy: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc11642260, pmc11451219, nhs-pregnant-with-twins, nhs-birth-twins, nhs-pre-eclampsia-causes.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | nhs-pregnant-with-twins | b3+b4 | Identical (monozygotic) twins | come from | one fertilised egg that divides in two.
+1p | pathophysiology | always | core | nhs-pregnant-with-twins | b6 | Non-identical (dizygotic) twins | come from | two eggs that are fertilised separately and then implant.
+2 | pathophysiology | usually | core | pmc11642260 | b3.s2 | Most monochorionic twin pregnancies | arise when | one fertilised egg splits early, so the twins share a placenta but usually have separate amniotic sacs.
+3 | risk factors | often | core | nhs-pregnant-with-twins | b17.s2+b19+b20+b21 | Non-identical twins | are more likely with | older maternal age, a family history on the mother's side and IVF.
+4 | investigations | usually | core | nhs-pregnant-with-twins | b13+b14 | Twins | are usually found at | the first routine scan, which should also show whether they share a placenta.
+4p,16 | investigations | should | core | nhs-pregnant-with-twins | b14+b15 | If the first scan does not show clearly whether twins share a placenta, | another scan | should be offered.
+4p | investigations | should | core | nhs-pregnant-with-twins | b23.s2+b22.s1 | Scanning before 14 weeks | should allow | the type of placenta in a twin pregnancy to be told accurately.
+5 | complications | always | core | pmc11642260 | b1.s2 | Monochorionic twin pregnancies | have | a higher risk of complications than dichorionic ones.
+5p | complications | may | core | pmc11642260 | b4.s2-s3 | Blood vessel connections in the shared placenta of monochorionic twins | can cause | twin-twin transfusion syndrome, selective growth restriction, twin anaemia polycythaemia sequence and reversed arterial perfusion.
+6 | monitoring | should | core | pmc11642260 | b7 | Monochorionic pregnancies | need | different ultrasound surveillance from dichorionic ones, because complications can become severe quickly.
+6p | monitoring | should | core | pmc11642260 | b16.s1+b16.s2 | Ultrasound monitoring of monochorionic twins | is recommended | every two weeks from 16 weeks.
+7 | mechanism | always | core | pmc11642260 | b27.s2+b27.s4 | In twin-twin transfusion syndrome, unbalanced flow through the shared placenta | overloads | the recipient twin and depletes the donor twin.
+8,17 | investigations | always | core | pmc11642260 | b28.s1 | Twin-twin transfusion syndrome | is diagnosed on ultrasound by | too little amniotic fluid around the donor and too much around the recipient.
+9 | management | always | core | pmc11642260 | b41.s1 | The gold standard fetal treatment for twin-twin transfusion syndrome | is | fetoscopic laser ablation of the connecting placental vessels.
+9p | management | may | core | pmc11642260 | b47+b47.h+b45.s1 | In stage I twin-twin transfusion syndrome, conservative management with close surveillance | may be | a reasonable option, with laser considered at once if it progresses.
+14 | mechanism | always | core | pmc11642260 | b56 | In twin anaemia polycythaemia sequence, very small placental connections | let | red cells pass slowly, so one twin becomes anaemic and the other polycythaemic without a fluid volume imbalance.
+15 | pathophysiology | usually | core | pmc11642260 | b86.s2-s3+b86.h | Selective fetal growth restriction, in which one twin is much smaller, | is thought to result from | unequal sharing of the placenta.
+10 | complications | may | core | pmc11642260 | b108.s1 | If one twin dies after the first trimester, | the surviving twin | may develop brain damage.
+11 | complications | often | core | pmc11451219 | b9.s3 | Twin pregnancies | have | a higher risk of gestational hypertension, pre-eclampsia and eclampsia.
+11p | prevention | may | core | nhs-pre-eclampsia-causes | b53+b57+b62+b63 | Daily aspirin | may be prescribed for | women at higher risk of pre-eclampsia, and carrying twins or triplets is a risk factor.
+11p | complications | often | core | pmc11451219 | b9.s4-s5 | Twin pregnancies | have | higher risks of preterm labour, early rupture of the membranes, placenta praevia and placental abruption.
+12 | complications | often | core | pmc11451219 | b81.s3+b82.s1 | Extra stretching of the uterus in twin pregnancies | raises | the risk of postpartum haemorrhage, because the uterus contracts poorly after delivery.
+12p | prevention | should | core | pmc11451219 | b84.s1+b84.s2+b78.h+b82.s3 | Active management of the third stage, including prompt oxytocin, | should be | routine, and it reduces postpartum haemorrhage.
+13 | management | usually | core | nhs-birth-twins | b4+b6 | Women having twins | are normally advised | to give birth in hospital with electronic monitoring of the babies, because complications are more likely.
+13p | management | usually | core | nhs-birth-twins | b11+b15 | Many twins | are born vaginally, | which is more likely if the first twin is head down.
+13p | management | may | core | nhs-birth-twins | b23+b24+b25+b26+b27+b28 | A planned caesarean section | may be recommended if | the first twin is breech, one twin is transverse, the placenta is low or the twins share a placenta.
+13p | management | usually | core | nhs-birth-twins | b10 | Triplets or more | are almost always delivered by | planned caesarean section.

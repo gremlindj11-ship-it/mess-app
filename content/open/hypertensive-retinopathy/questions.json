@@ -1,0 +1,267 @@
+{
+ "topic": "Hypertensive retinopathy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hyret-sba-next",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Looking beyond the eye",
+   "stem": "A 46-year-old man is sent to hospital because his blood pressure is 224/132 mmHg on repeated readings. He has had mild headaches for a week. He has no chest pain, breathlessness or weakness, and he is fully alert. An ECG and blood tests have been requested.",
+   "task": "Which bedside examination is needed to look for malignant hypertension?",
+   "options": [
+    {
+     "t": "Fundoscopy of both eyes",
+     "role": "key",
+     "rows": [
+      16,
+      13
+     ]
+    },
+    {
+     "t": "Visual field testing",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This can find field loss, but does not show the retinal changes needed for the diagnosis."
+    },
+    {
+     "t": "Pupil light reflexes",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "These are part of an eye examination but do not show the retina."
+    },
+    {
+     "t": "Lying and standing blood pressure",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This looks for a postural drop, not for retinal damage."
+    },
+    {
+     "t": "Ankle reflexes and tone",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      13
+     ],
+     "why": "These may help if a neurological cause is suspected, but the diagnosis rests on retinal changes."
+    }
+   ],
+   "idea": "Fundoscopy should be done in all patients with severely raised blood pressure, because retinal changes are key to the diagnosis."
+  },
+  {
+   "id": "hyret-sba-treat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Lowering the pressure",
+   "stem": "A 51-year-old woman has a blood pressure of 218/128 mmHg, with flame haemorrhages and cotton wool spots in both eyes. She is alert, with normal kidney function, a normal ECG and no neurological signs. She stopped amlodipine six months ago. She is admitted.",
+   "task": "What is the most appropriate approach to her blood pressure?",
+   "options": [
+    {
+     "t": "Oral treatment with a gradual reduction",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Intravenous treatment to normalise it today",
+     "role": "do not",
+     "rows": [
+      24,
+      27
+     ],
+     "why": "She has no emergency condition, and a rapid fall can harm the brain, heart and kidneys."
+    },
+    {
+     "t": "Short-acting nifedipine to lower it quickly",
+     "role": "do not",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "Short-acting nifedipine must not be used, because of the risk of a sudden fall."
+    },
+    {
+     "t": "No drug treatment until a clinic review",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Untreated malignant hypertension causes widespread organ damage."
+    },
+    {
+     "t": "Lifestyle advice with home readings first",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      25
+     ],
+     "why": "This has a place in long-term care, but malignant hypertension needs drug treatment now."
+    }
+   ],
+   "idea": "In uncomplicated malignant hypertension, oral treatment is the safest route, with a gradual fall in blood pressure."
+  },
+  {
+   "id": "hyret-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Reading the fundus",
+   "stem": "A 38-year-old man has had blurred vision and headaches for ten days. Both optic discs are swollen, with flame haemorrhages, cotton wool spots and a star of exudates at each macula. He does not have diabetes. CT of the head is normal. No other observations have been recorded yet.",
+   "task": "Which measurement is most likely to reveal the cause?",
+   "options": [
+    {
+     "t": "Blood pressure",
+     "role": "key",
+     "rows": [
+      22,
+      13
+     ]
+    },
+    {
+     "t": "Capillary blood glucose",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Diabetic retinopathy can cause haemorrhages and exudates, but does not explain swollen discs in both eyes in a man without diabetes."
+    },
+    {
+     "t": "Lumbar puncture pressure",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "This helps when raised intracranial pressure is suspected, after blood pressure has been checked."
+    },
+    {
+     "t": "Intraocular pressure",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Raised eye pressure suggests glaucoma, which does not cause haemorrhages with a macular star."
+    },
+    {
+     "t": "Erythrocyte sedimentation rate",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is raised in giant cell arteritis, which is a disease of older adults."
+    }
+   ],
+   "idea": "In papilloedema, blood pressure must be measured to exclude malignant hypertension."
+  },
+  {
+   "id": "hyret-sba-speed",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Lowering the pressure",
+   "stem": "A 57-year-old man with malignant hypertension and no organ emergency has a blood pressure of 226/130 mmHg. A colleague suggests an intravenous infusion to bring it to 130/80 mmHg within the hour.",
+   "task": "What is the main danger of this plan?",
+   "options": [
+    {
+     "t": "Reduced blood flow to the brain and heart",
+     "role": "key",
+     "rows": [
+      27,
+      24
+     ]
+    },
+    {
+     "t": "Bleeding from the damaged retinal vessels",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      28
+     ],
+     "why": "Haemorrhages come from the high pressure, and the eye changes usually regress with treatment."
+    },
+    {
+     "t": "Rebound swelling of both optic discs",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "The eye changes usually regress when the pressure is treated."
+    },
+    {
+     "t": "Loss of response to later oral treatment",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Oral treatment remains the main treatment and does not stop working for this reason."
+    },
+    {
+     "t": "Detachment of the retina in both eyes",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This can follow severe damage from high pressure, not a fall in pressure."
+    }
+   ],
+   "idea": "Rapid lowering of blood pressure can be more damaging than no change at all, because blood flow to vital organs falls."
+  },
+  {
+   "id": "hyret-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What pressure does to the retina",
+   "stem": "A 62-year-old woman with poorly controlled hypertension has a retinal photograph. It shows several pale, fluffy patches with blurred edges near the optic disc. Her vision is normal.",
+   "task": "What causes these patches?",
+   "options": [
+    {
+     "t": "Focal ischaemia of the nerve fibre layer",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Leakage of lipid from damaged vessels",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This gives hard exudates, which are yellow with sharp edges."
+    },
+    {
+     "t": "Bleeding into the nerve fibre layer",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This gives red, flame-shaped haemorrhages."
+    },
+    {
+     "t": "Thickening of the arteriolar walls",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This gives silver wire vessels and arteriovenous nipping."
+    },
+    {
+     "t": "Growth of new vessels on the disc",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This is a feature of advanced diabetic eye disease and looks red, not pale."
+    }
+   ],
+   "idea": "Pale, fluffy patches are cotton wool spots, caused by focal ischaemia of the nerve fibre layer."
+  }
+ ]
+}

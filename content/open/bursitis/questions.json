@@ -1,0 +1,276 @@
+{
+ "topic": "Bursitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bursitis-sba-aspirate",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Test the fluid",
+   "stem": "A 46-year-old carpet fitter has had a red, warm, tender swelling over the front of his right kneecap for 3 days. He grazed the knee last week. He can bend and straighten it almost fully, and passive movement does not hurt. Temperature is 37.2°C, pulse 78 beats/min, and CRP 64 mg/L. He has no drug allergies.",
+   "task": "What is the most useful next investigation?",
+   "options": [
+    {
+     "t": "Bursal fluid analysis",
+     "role": "key",
+     "rows": [
+      19,
+      18,
+      5
+     ]
+    },
+    {
+     "t": "Serum urate level",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      19
+     ],
+     "why": "Gout can cause bursitis, but crystals are looked for in the fluid, which can also show infection."
+    },
+    {
+     "t": "Plain knee X-ray",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "This does not show which bacteria are present; fluid from the bursa does."
+    },
+    {
+     "t": "Rheumatoid factor test",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      19
+     ],
+     "why": "A single swelling that came on after a graze does not suggest rheumatoid arthritis."
+    },
+    {
+     "t": "Urgent knee arthroscopy",
+     "role": "do not",
+     "rows": [
+      14,
+      11
+     ],
+     "why": "His knee moves without pain on passive movement, so a septic joint is unlikely."
+    }
+   ],
+   "idea": "In suspected septic bursitis, bursal fluid should be sent for cell count, culture, Gram stain and crystal analysis."
+  },
+  {
+   "id": "bursitis-sba-septicjoint",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Bursa or joint?",
+   "stem": "A 67-year-old woman with rheumatoid arthritis has had a hot, swollen, very painful left knee since yesterday. She holds it slightly bent and cries out when the doctor moves it gently in either direction. There is swelling on both sides of the kneecap. Temperature is 38.4°C and CRP is 188 mg/L.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Septic arthritis",
+     "role": "key",
+     "rows": [
+      14,
+      11
+     ]
+    },
+    {
+     "t": "Prepatellar bursitis",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      14
+     ],
+     "why": "In this condition the range of knee movement is normally preserved."
+    },
+    {
+     "t": "Infrapatellar bursitis",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      10
+     ],
+     "why": "An infected bursa typically does not cause pain when the joint is moved passively."
+    },
+    {
+     "t": "Osteoarthritis flare",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This can cause a tender, swollen knee, but not a high fever with a very high CRP."
+    },
+    {
+     "t": "Iliotibial band syndrome",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This causes pain on the outer knee during running, not a hot, swollen joint with fever."
+    }
+   ],
+   "idea": "Pain on passive movement points to septic arthritis, because septic bursitis typically does not cause it."
+  },
+  {
+   "id": "bursitis-sba-steroid",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treat the cause",
+   "stem": "A 52-year-old plumber has a tender, red swelling over the point of his left elbow. The overlying skin is cracked. Elbow movement is full. Fluid drawn from the swelling is cloudy, and Gram stain shows clusters of Gram-positive cocci. He asks for an injection like the one that helped his shoulder. He is otherwise well.",
+   "task": "Which treatment should be avoided?",
+   "options": [
+    {
+     "t": "Steroid injection",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Oral antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      6
+     ],
+     "why": "These treat the infection, and the stain fits Staphylococcus aureus, the most common cause."
+    },
+    {
+     "t": "Needle drainage",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This can ease symptoms and lower the number of bacteria."
+    },
+    {
+     "t": "Resting the elbow",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Rest helps to ease bursitis."
+    },
+    {
+     "t": "Oral paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This is a suitable painkiller for bursitis."
+    }
+   ],
+   "idea": "A steroid injection is not given when bursitis is caused by infection."
+  },
+  {
+   "id": "bursitis-sba-hip",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Pain over the outer hip",
+   "stem": "A 55-year-old woman has had pain over the outside of her right hip for 4 months. It is worse when she lies on that side and climbs stairs. Pressing over the greater trochanter reproduces the pain, as does resisted abduction. Hip rotation is full and does not hurt. Walking is normal, and an X-ray of the hip is normal.",
+   "task": "What is the most appropriate initial treatment?",
+   "options": [
+    {
+     "t": "Guided home exercises",
+     "role": "key",
+     "rows": [
+      26,
+      13
+     ]
+    },
+    {
+     "t": "Surgical bursectomy",
+     "role": "do not",
+     "rows": [
+      26,
+      13
+     ],
+     "why": "Surgery is kept for cases where other treatment has failed, and the abductor tendons are the most common cause."
+    },
+    {
+     "t": "Total hip replacement",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This is for severe joint disease; her hip rotation and X-ray are normal."
+    },
+    {
+     "t": "Repeated steroid injections",
+     "role": "do not",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "These work in the short term, but many people relapse if nothing else is started."
+    },
+    {
+     "t": "Oral flucloxacillin",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      12
+     ],
+     "why": "There is no sign of infection."
+    }
+   ],
+   "idea": "In greater trochanteric pain syndrome, home exercise guided by a physiotherapist is the initial recommended treatment."
+  },
+  {
+   "id": "bursitis-sba-selfcare",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the cause",
+   "stem": "A 38-year-old cleaner has had a soft, slightly tender swelling over her left kneecap for 2 weeks. She kneels for much of her working day. The skin is intact and not red or hot. She can walk, squat and fully bend the knee. Temperature is 36.7°C. She has no other joint problems, takes no medicines and has no history of gout.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Rest from kneeling and ice packs",
+     "role": "key",
+     "rows": [
+      21,
+      22,
+      7
+     ]
+    },
+    {
+     "t": "Two weeks of oral antibiotics",
+     "role": "do not",
+     "rows": [
+      23,
+      5
+     ],
+     "why": "Antibiotics are for infected bursitis, and her skin is intact with no redness or heat."
+    },
+    {
+     "t": "Surgical removal of the bursa",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Surgery is rarely needed, and is for severe or recurrent bursitis."
+    },
+    {
+     "t": "Emergency washout of the knee",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      11
+     ],
+     "why": "This is for septic arthritis; her knee moves fully."
+    },
+    {
+     "t": "Long-term daily allopurinol",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      15
+     ],
+     "why": "This prevents gout, and she has no history of it."
+    }
+   ],
+   "idea": "Bursitis can usually be treated at home with rest, ice packs and simple painkillers."
+  }
+ ]
+}

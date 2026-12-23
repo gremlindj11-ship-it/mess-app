@@ -1,0 +1,32 @@
+# Pressure ulcers: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-pressure-sores, pmc9325194, pmc11290892, pmc13610841.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | nhs-pressure-sores | b1.s1-s2 | Pressure ulcers | are | areas of damage to the skin and the tissue underneath, more likely in people who have difficulty moving.
+2 | pathophysiology | always | core | pmc9325194 | b13.s2-s3 | In pressure ulcers, soft tissue squeezed between bone and a surface | loses | its capillary flow, leading to hypoxia, ischaemia and necrosis.
+2p,18 | mechanism | always | core | pmc9325194 | b13.s1+b13.s5-s6 | In people without sensation and mobility, pressure | does not trigger | a change of position, so the skin breaks down.
+3p | pathophysiology | always | core | pmc9325194 | b13.s1+b13.s9-s11 | Shear, a cause of pressure ulcers, | can | tear blood vessels and injure deep tissue; immobility, repositioning in bed and reclining seats raise the risk.
+3p,17 | pathophysiology | usually | core | pmc9325194 | b16.s1-s3 | Under pressure, damage | is greatest | where bone meets muscle, so an ulcer at the skin surface is likely to have deep injury already.
+4p | risk factors | may | core | nhs-pressure-sores | b40+b41+b42+b43+b44+b45+b46+b47 | Pressure ulcers | are more likely with | immobility, a previous pressure ulcer, intensive care or surgery, being underweight, damp or fragile skin, poor circulation and loss of sensation.
+4p | risk factors | may | extension | pmc11290892 | b59.s1-s2 | Sedatives and analgesics | are associated with | pressure ulcers, because they reduce sensitivity to the pain of staying in one position.
+5 | risk factors | always | core | pmc13610841 | b5.s1 | Poor nutrition | is | a well-established and modifiable contributor to pressure ulcer risk.
+6p | clinical features | may | core | nhs-pressure-sores | b3+b4+b5+b6 | An early pressure ulcer | causes | discoloured skin that does not change colour when pressed, which may feel warm, spongy or hard, painful or itchy.
+6p | clinical features | usually | core | nhs-pressure-sores | b3+b4 | The discoloured patch of a pressure ulcer | is usually | red on white skin, or purple or blue on black or brown skin.
+7 | clinical features | usually | core | nhs-pressure-sores | b2 | Pressure ulcers | usually form over | bony parts such as the heels, elbows, hips and tailbone.
+7p | clinical features | usually | core | nhs-pressure-sores | b1.s1+b7+b8.s1-s2 | Pressure ulcers | usually develop | gradually but can appear quickly, and may blister, open and reach muscle or bone if untreated.
+8p,6p | clinical features | always | core | pmc9325194 | b35.s2 | The earliest stage of pressure ulcer | is | redness of intact skin that does not blanch, which may be hard to detect in darker skin.
+8p | clinical features | always | core | pmc9325194 | b35.s3 | A partial-thickness pressure ulcer | exposes | the dermis and may look like an abrasion, a blister or a shallow crater.
+8p | clinical features | always | core | pmc9325194 | b35.s6-s7 | A full-thickness pressure ulcer without deeper exposure | shows | fat, but not muscle, tendon or bone.
+8p | clinical features | always | core | pmc9325194 | b35.s8+b35.s12 | A pressure ulcer | is unstageable when | slough or eschar hides the depth of tissue loss.
+8p,17p | clinical features | may | core | pmc9325194 | b35.s1+b35.s14-s15 | Deep tissue injury from pressure | is | persistent deep red, maroon or purple skin that does not blanch, and may evolve rapidly.
+9p | investigations | always | core | pmc9325194 | b24.s1 | The Braden scale | identifies people at risk of pressure ulcers using | sensation, moisture, activity, mobility, nutrition, and friction and shear.
+11p,13p | management | should | core | nhs-pressure-sores | b30 | In pressure ulcers, changing position and moving regularly | helps to | relieve pressure and stop new ulcers forming.
+11p | prevention | should | core | pmc9325194 | b48.s1 | When positioning people at risk of pressure ulcers in bed, | carers should use | a tilted side-lying position rather than fully on the side, avoid shear and keep the head of the bed as flat as possible.
+12p | prevention | may | core | pmc11290892 | b56.s1 | Alternating pressure air surfaces | can reduce | pressure ulcers compared with foam surfaces, although the certainty of evidence is low.
+13p | management | always | core | pmc9325194 | b59.s1 | Healing of a pressure ulcer | first requires | pressure relief, and the cause must be found and corrected.
+13p | management | should | core | pmc9325194 | b59.s1-s2 | The bed of a pressure ulcer | must be | clean and free of eschar, slough and biofilm so that new epithelium can grow.
+14p | management | may | core | nhs-pressure-sores | b29+b31+b35 | Antibiotics | are a treatment for | pressure ulcers that are infected.
+15p | management | should | core | pmc9325194 | b74.s1+b74.s3 | Negative pressure wound therapy | is recommended for | deep, full-thickness pressure ulcers.
+15p,16p | management | should | core | pmc9325194 | b90.s1 | Pressure ulcers with advancing cellulitis, suspected sepsis, tunnelling or extensive necrosis | need | surgical consultation.
+10,16p | investigations | always | core | pmc9325194 | b59.s1+b59.s3+b66.s1 | Osteomyelitis under a pressure ulcer | must be eradicated, and the reference test for it is | bone biopsy with microbiology.
+14p,16p | clinical features | should | core | nhs-pressure-sores | b14+b15+b16+b17+b18 | A pressure ulcer with hot, swollen or discoloured skin, pus, fever or severe or worsening pain | needs | urgent assessment.

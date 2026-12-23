@@ -1,0 +1,32 @@
+# Liver cancer: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-liver-cancer-symptoms, nhs-liver-cancer-causes, nhs-liver-cancer-tests, nhs-liver-cancer-treatment, pmc9746873.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p,2 | pathophysiology | most | core | pmc9746873 | b1.s1+b5.s6-s7 | Hepatocellular carcinoma is the most common primary liver cancer, whereas cholangiocarcinoma, another type, | develops from | the bile ducts.
+1 | pathophysiology | always | core | nhs-liver-cancer-causes | b8 | Secondary liver cancer | is caused by | cancer cells spreading to the liver from a cancer elsewhere in the body.
+3 | mechanism | usually | core | pmc9746873 | b1.s1+b5.s1 | Hepatocellular carcinoma | typically follows | liver inflammation and fibrosis, then cirrhosis, in which nodules can progress through dysplasia to cancer.
+17 | mechanism | may | core | pmc9746873 | b1.s1+b5.s3 | Once malignant, hepatocellular carcinoma | can invade | nearby liver and blood vessels, with the potential to spread widely.
+4 | risk factors | may | core | nhs-liver-cancer-causes | b2+b5 | Medical conditions that may make primary liver cancer more likely | include | hepatitis, cirrhosis, gallstones, diabetes, liver flukes and HIV.
+5 | risk factors | may | core | nhs-liver-cancer-causes | b2+b4+b6+b7 | Primary liver cancer may be more likely in men, in people with a parent or sibling who had it, | and after contact with | chemicals such as vinyl chloride and arsenic.
+5 | risk factors | often | core | nhs-liver-cancer-causes | b9 | Many liver cancers | are linked to | smoking, heavy drinking, and overweight or obesity.
+10 | risk factors | sometimes | core | pmc9746873 | b35.s4 | Some hepatocellular carcinomas | arise in people without | established cirrhosis, which makes screening harder.
+6 | clinical features | may | core | nhs-liver-cancer-symptoms | b1 | In its early stages, liver cancer | may cause | no symptoms.
+7,9 | clinical features | may | core | nhs-liver-cancer-symptoms | b2+b3+b4+b5+b6+b7 | Symptoms of liver cancer | can include | jaundice, itch, dark urine and pale stools, weight loss or poor appetite, tiredness, a flu-like illness, and a lump in the right side of the abdomen.
+7 | clinical features | may | core | nhs-liver-cancer-symptoms | b1+b8+b9+b10+b11+b12 | Liver cancer | can also cause | nausea or vomiting, pain in the right upper abdomen or right shoulder, early fullness and abdominal swelling.
+8 | differential | always | core | nhs-liver-cancer-symptoms | b13 | The symptoms of primary liver cancer | are the same as | those of secondary liver cancer.
+9 | management | may | core | nhs-liver-cancer-symptoms | b26.s1 | People with symptoms that could be liver cancer | may need | an urgent referral for more tests or to a hospital specialist.
+6 | prognosis | usually | core | pmc9746873 | b1.s2 | Early hepatocellular carcinoma may be curable, but people | usually present with | intermediate or advanced disease, which has a poor prognosis.
+11 | investigations | should | core | pmc9746873 | b34.s1 | Regular surveillance for hepatocellular carcinoma by abdominal ultrasound, with or without alpha-fetoprotein, | is recommended for | people with cirrhosis.
+11 | monitoring | should | core | pmc9746873 | b34.s1 | In people with cirrhosis, ultrasound surveillance for hepatocellular carcinoma | is recommended | every 6 months.
+11,10 | investigations | should | core | pmc9746873 | b34.s2 | Some people without cirrhosis, such as certain people with hepatitis B, | are also recommended to have | screening for hepatocellular carcinoma.
+11 | cautions | may | core | pmc9746873 | b35.s1 | Both ultrasound and alpha-fetoprotein | can miss or wrongly suggest | hepatocellular carcinoma, because their sensitivity and specificity are limited.
+12 | investigations | always | core | pmc9746873 | b36.s1 | Contrast-enhanced CT and MRI | are better at | detecting hepatocellular carcinoma, and have traditionally been able to make the diagnosis.
+13 | investigations | may | core | pmc9746873 | b25.s1-s2 | In hepatocellular carcinoma, characteristic contrast imaging once made most diagnoses, but tissue sampling | is again indicated for | histological classification and for genomic testing to select targeted treatment.
+13 | cautions | may | extension | pmc9746873 | b25.s1 | Biopsy was used infrequently in hepatocellular carcinoma because of | the risk of | bleeding and of seeding tumour along the needle track.
+8 | investigations | may | extension | nhs-liver-cancer-tests | b7 | In someone with a previous cancer, suspected secondary liver cancer | may need | a PET scan.
+14 | management | usually | core | pmc9746873 | b39.s4-s5 | Surgical resection for hepatocellular carcinoma | is generally limited to | a single tumour confined to the liver, with well-compensated cirrhosis, no significant portal hypertension and enough liver left afterwards.
+14,18 | management | always | core | pmc9746873 | b1.s1+b41.s2 | In hepatocellular carcinoma, liver transplantation | removes | both the tumour and the diseased liver in which tumours form.
+14 | management | may | core | nhs-liver-cancer-treatment | b24 | Thermal ablation | may be used for | liver cancer when a person is too unwell for surgery or surgery cannot remove the cancer.
+15 | management | usually | core | nhs-liver-cancer-treatment | b19+b20+b21 | Chemotherapy for liver cancer is usually given into the blood vessels of the cancer (chemoembolisation), | to shrink the cancer or control symptoms when | surgery is not possible.
+16 | management | may | core | nhs-liver-cancer-treatment | b28+b29+b30 | Targeted medicines or immunotherapy | may be used for | liver cancer that has spread, or when surgery is not possible.
+16 | management | always | core | nhs-liver-cancer-treatment | b39.s2+b40+b42 | People with incurable advanced liver cancer | are referred to | a palliative care team, and treatment aims to limit the cancer and its symptoms and prolong life.

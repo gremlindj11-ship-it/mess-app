@@ -1,0 +1,27 @@
+# Thiamine: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-thiamine-about, pmc7791272, nhs-thiamine-inter, gov-alcohol-16-hospital, pmc11069634, nhs-hydroxocobalamin-questions, gov-alcohol-20-brain.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | mechanism | always | core | nhs-thiamine-about | b1+b2.s1-s2 | Thiamine | is | vitamin B1, which helps to turn food into energy and keeps the nervous system healthy; the body cannot make it.
+17 | mechanism | always | core | pmc7791272 | b17.s2-s4 | Lack of thiamine | limits | the energy supply of cells, because its active form is a cofactor for enzymes such as pyruvate dehydrogenase in glucose metabolism.
+2 | indications | always | core | nhs-thiamine-inter | b1.s1 | Thiamine | is used to | treat and prevent vitamin B1 deficiency.
+2p | indications | sometimes | core | nhs-thiamine-about | b4 | Thiamine | is sometimes used by specialists to treat | children with rare conditions such as maple syrup urine disease and congenital lactic acidosis.
+3 | indications | should | core | gov-alcohol-16-hospital | b277.s3-s4 | Thiamine | should be offered to | all people who drink harmfully and dependently, whether or not they plan medically assisted withdrawal.
+3p | indications | should | core | gov-alcohol-16-hospital | b275.s1 | Thiamine | should be prescribed as | part of medically assisted alcohol withdrawal, to prevent Wernicke's encephalopathy.
+4 | indications | must | core | gov-alcohol-16-hospital | b273 | Wernicke's encephalopathy | should be treated | in hospital with thiamine by injection, preferably intravenous because intramuscular injection is painful.
+4p | management | should | core | gov-alcohol-16-hospital | b302 | A course of thiamine injections | should be followed by | oral thiamine until a review of overall recovery shows it is no longer needed.
+5 | indications | must | core | gov-alcohol-16-hospital | b431.s1 | Thiamine replacement | should be given | immediately before and during refeeding, with a multivitamin.
+6 | mechanism | may | core | gov-alcohol-16-hospital | b279 | Oral thiamine | may not be enough to | replace depleted stores in people with alcohol dependence, because their gut may absorb very little of it, especially if they are malnourished.
+6p | management | should | core | gov-alcohol-16-hospital | b276 | People at risk of Wernicke's encephalopathy who choose not to have thiamine injections | should be | offered oral thiamine.
+7 | side effects | may | core | nhs-thiamine-inter | b27+b28+b29+b30 | Side effects of thiamine | include | tummy pain, diarrhoea, nausea and vomiting.
+8 | side effects | rarely | core | nhs-thiamine-inter | b34+b35+b36 | Thiamine | can cause | anaphylaxis, which is a rare, serious side effect.
+8p | cautions | should | core | gov-alcohol-16-hospital | b312 | Intravenous thiamine for suspected Wernicke's encephalopathy | should be given | where there are facilities and trained staff to treat anaphylaxis.
+8p | cautions | do not | core | gov-alcohol-16-hospital | b278.s1 | The risk of anaphylaxis with thiamine and other vitamins by injection | should not | deter clinicians, because the risks of failing to correct thiamine deficiency are significant.
+9 | cautions | may | core | nhs-thiamine-inter | b46+b47 | Thiamine | can usually be taken during | pregnancy after getting advice, but it can sometimes cause problems while breastfeeding, so advice is needed first.
+10 | interactions | may | core | gov-alcohol-16-hospital | b317 | Magnesium deficiency | can prevent | thiamine from working properly, so Wernicke's encephalopathy may not respond to standard treatment until it is corrected.
+11 | interactions | may | core | pmc11069634 | b37.s4-s5 | Giving pure glucose to a person with alcohol dependence | can | trigger Wernicke's encephalopathy, by using up the last thiamine reserves.
+12 | management | should | core | nhs-thiamine-about | b7+b10 | Thiamine for vitamin B1 deficiency | may take | a few weeks to make a person feel better, and alcohol is best avoided while taking it.
+13 | differential | always | core | nhs-hydroxocobalamin-questions | b2 | Hydroxocobalamin | is | a man-made version of vitamin B12, used to treat and prevent vitamin B12 deficiency.
+14 | differential | usually | core | pmc7791272 | b11.s2 | Korsakoff's syndrome, with severe memory loss and confabulation, | is | largely irreversible, while Wernicke's encephalopathy can resolve with appropriate treatment.
+15 | clinical features | may | core | pmc7791272 | b24 | Thiamine deficiency and Wernicke's encephalopathy | can also follow | anorexia nervosa, malnutrition in older people, parenteral nutrition without thiamine, and hyperemesis gravidarum.
+16 | clinical features | may | core | gov-alcohol-20-brain | b36+b37+b38+b39 | The main symptoms of Wernicke's encephalopathy, which are unusual eye movements, confusion and ataxia, | are not | always all present.
