@@ -173,3 +173,17 @@ function askDodge() {
   ui.askD = at || (spot ? [spot.left ? left : 0, up0] : [0, 0]); apply();
 }
 { let t; const later = () => { clearTimeout(t); t = setTimeout(() => { try { askDodge(); } catch (e) { } }, 140); }; addEventListener('resize', later); { const draw2 = render; render = function () { const r = draw2.apply(this, arguments); setTimeout(later, 300); return r; }; } /* once more when a new page has settled */ try { new ResizeObserver(later).observe(document.body); } catch (e) { } } // and when the page grows or shrinks (a summary or picture arriving)
+// A redraw of the same story leaves the page where it was (Sofia, 23 Dec 2026: "when i click on test me sometimes page jumps around").
+// Every answer redraws the whole page, which shut the folds the student had opened, closed a test on another step and could add a
+// line at the top; all of that moved what they were looking at. So the folds open again, and what was pressed (or the step at the
+// top of the screen) goes back to the same height.
+let storyTap = null; addEventListener('click', (e) => { const s = e.target && e.target.closest && e.target.closest('.story'), a = s && e.target.closest('.sitems, .squick, .sstep'); storyTap = s ? { id: a ? a.id : '', at: Date.now() } : null; /* no id: pressed above the steps, so the page just stays put */ }, true);
+const storyFoldKeys = (root) => { const seen = {}; return [...root.querySelectorAll('details:not([id]):not(.fixwhyd)')].map(d => { const p = d.closest('[data-pk]'), s = d.closest('.sstep'), k = (s ? s.id : '') + '|' + (p ? p.dataset.pk : '') + '|' + d.className; seen[k] = (seen[k] || 0) + 1; return [d, k + '|' + seen[k]]; }); };
+{ const draw = render; render = function () {
+  const s0 = ui.page === 'Topics' && !ui.fresh && document.querySelector('.story'); if (!s0) return draw.apply(this, arguments);
+  const n = s0.dataset.n, open = new Set(storyFoldKeys(s0).filter(x => x[0].open).map(x => x[1])), fresh = storyTap && Date.now() - storyTap.at < 1500, el = fresh ? storyTap.id && document.getElementById(storyTap.id) : [...s0.querySelectorAll('.sstep')].find(x => x.getBoundingClientRect().bottom > 80), id = el && el.id, y = el ? el.getBoundingClientRect().top : 0;
+  const r = draw.apply(this, arguments), s1 = document.querySelector('.story'); if (!s1 || s1.dataset.n !== n) return r;
+  if (open.size) storyFoldKeys(s1).forEach(([d, k]) => { if (open.has(k)) d.open = true; });
+  const now = id && document.getElementById(id); if (now) { const dy = now.getBoundingClientRect().top - y; if (Math.abs(dy) > 1) window.scrollBy({ top: dy, behavior: 'instant' }); }
+  return r;
+}; }

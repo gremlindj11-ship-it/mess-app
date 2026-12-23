@@ -48694,6 +48694,10 @@ const DRAFTS = {
     "section": "Complications",
     "pts": [
      {
+      "t": "A patient may develop polymyalgia rheumatica or giant cell arteritis alone, or both, together or at separate points in life.",
+      "src": "Farinango 2022"
+     },
+     {
       "t": "Suspect it with temporal headache, temporal artery changes, scalp tenderness, jaw claudication or visual disturbance. Biopsy, ultrasound or both can confirm it.",
       "src": "Ramon 2022"
      },
@@ -48734,6 +48738,7 @@ const DRAFTS = {
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
    "Contains public sector information licensed under the Open Government Licence v3.0.",
+   "Farinango M, Ansary A, Dakka A et al. Is Tocilizumab Effective and Safe in Polymyalgia Rheumatica and Giant-Cell Arteritis With Polymyalgia Rheumatica?. Cureus. 2022. https://doi.org/10.7759/cureus.27606. Licensed under CC BY 3.0. Reworded by Mess.",
    "Contains public sector information licensed under the Open Government Licence v3.0."
   ]
  },

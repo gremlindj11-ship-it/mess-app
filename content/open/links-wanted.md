@@ -394,7 +394,7 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Ectopic pregnancy ↔ Pelvic inflammatory disease | related in the topic web | related in the topic web | waiting for checkers |
 | Endometriosis ↔ Pelvic inflammatory disease | related in the topic web | related in the topic web | waiting for checkers |
 | Epilepsy ↔ Febrile seizure | related in the topic web | related in the topic web | waiting for checkers, rejected L1, waiting for checkers |
-| Giant cell arteritis ↔ Polymyalgia rheumatica | related in the topic web | related in the topic web | waiting for checkers, waiting for checkers |
+| Giant cell arteritis ↔ Polymyalgia rheumatica | related in the topic web | related in the topic web | waiting for checkers, waiting for checkers, waiting for checkers, waiting for checkers |
 | Gonorrhoea ↔ Pelvic inflammatory disease | related in the topic web | related in the topic web | waiting for checkers, waiting for checkers |
 | GORD ↔ Peptic ulcer | related in the topic web | related in the topic web | waiting for checkers |
 | Heart failure ↔ Mitral regurgitation | related in the topic web | related in the topic web | no candidate |

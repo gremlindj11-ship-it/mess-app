@@ -20,7 +20,7 @@ try {
   const get = async (at) => { const r = await fetch(SITE + at, { signal: AbortSignal.timeout(20000) }); return [r.status, await r.text()]; };
   if (!process.env.MESS_NO_API) {
     try { const [s, t] = await get('/app/sw.js'); if (s !== 200 || !/^const C='mess-/.test(t)) errs.push('sw.js answered ' + s); else if (/^const C='mess-dev'/.test(t)) errs.push('sw.js was not stamped by the build, so phones would keep old files'); } catch (e) { errs.push('sw.js: ' + e.message); }
-    for (const a of ['/api/ask', '/api/contact']) try { const [s, t] = await get(a); if (s !== 405 || !/"method"/.test(t)) errs.push(a + ' should turn down a GET with 405, but answered ' + s); } catch (e) { errs.push(a + ': ' + e.message); }
+    for (const a of ['/api/ask', '/api/contact']) try { const [s, t] = await get(a); if (s !== 405 || !/"method"/.test(t)) errs.push(a + ' should turn down a GET with 405, but answered ' + s); else if (a === '/api/ask') { const m = JSON.parse(t); if (Array.isArray(m.missing) && m.missing.length) errs.push("Mess's own AI " + (m.ready ? 'works but' : 'cannot answer:') + ' the live site has no ' + m.missing.join(', ')); if (Array.isArray(m.wrong) && m.wrong.length) errs.push("Mess's own AI: these keys on the live site are not the right ones: " + m.wrong.join(', ')); } } catch (e) { errs.push(a + ': ' + e.message); }
   }
 } finally { await b.close(); }
 console.log(errs.length ? 'NOT WELL\n' + errs.join('\n') : 'All well'); process.exit(errs.length ? 1 : 0);

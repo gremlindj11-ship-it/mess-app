@@ -95,7 +95,23 @@ function rdPlay() {
   if (rdNatural()) { rdKK(l.t, rate, g).then(done, () => { if (!rd || rd.gen !== g) return; kkState = 'failed'; toast('The natural voice stopped working here, so this is the device voice.'); rdSpeak(l.t, rate, done); }); return; }
   rdSpeak(l.t, rate, done);
 }
-function rdSpeak(t, rate, done) { if (!window.speechSynthesis) { rdStop(); toast("This browser can't read aloud."); return; } speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t), v = rdDeviceVoice(); if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-GB'; u.rate = rate; u.onend = done; u.onerror = (e) => { if (e.error !== 'interrupted' && e.error !== 'canceled') done(); }; speechSynthesis.speak(u); }
+// The device's own voice. It can fail without a word: end the moment it starts, never start, or answer with an error, and reading then ran
+// through every line in silence (Sofia, 23 Dec 2026: "voice i dont htink works"). So a line only counts as read if the voice really
+// started. If not, it is tried once more with a voice kept on the device; if that fails too, reading stops and says so.
+function rdSpeak(t, rate, done, again) {
+  const S = window.speechSynthesis; if (!S) { rdStop(); toast("This browser can't read aloud."); return; }
+  const me = rd, g = rd && rd.gen, mine = () => rd === me && (!rd || rd.gen === g), busy = S.speaking || S.pending, vs = rdVoices(), v = again ? vs.find(x => x.localService !== false) || null : rdDeviceVoice();
+  const u = new SpeechSynthesisUtterance(t), t0 = Date.now(); let started = false, over = false, w = 0;
+  const end = (ok) => { if (over) return; over = true; clearTimeout(w); if (!mine()) return; if (ok) { done(); return; } if (!again) { S.cancel(); setTimeout(() => { if (mine() && (!rd || rd.on)) rdSpeak(t, rate, done, true); }, 250); return; } rdDumb(); };
+  if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-GB'; u.rate = rate;
+  u.onstart = () => { started = true; clearTimeout(w); };
+  u.onend = () => end(started || Date.now() - t0 > 60);
+  u.onerror = (e) => { if (e.error !== 'interrupted' && e.error !== 'canceled') end(false); else { over = true; clearTimeout(w); } };
+  const wait = () => { w = setTimeout(() => { if (started || over || !mine()) return; if (rd && !rd.on) { wait(); return; } end(false); }, Number(window.MESS_RD_WAIT) || 5000); };
+  S.cancel(); const say = () => { if (!mine() || over) return; S.speak(u); wait(); };
+  if (busy) setTimeout(say, 60); else say(); // some browsers drop a line spoken in the same moment as a cancel
+}
+function rdDumb() { rdStop(); toast("This device's voice didn't start, so Mess can't read this part. Check the sound, or pick another voice in Me › Read aloud."); }
 async function rdKKMake(t, rate) { const tts = await kkLoad(); const a = await tts.generate(t, { voice: db.rdKKVoice || 'bf_emma', speed: rate }); return a; }
 async function rdKK(t, rate, g) {
   const a = rd.next && rd.next.t === t ? await rd.next.p : await rdKKMake(t, rate); if (!rd || rd.gen !== g) return;

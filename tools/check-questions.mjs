@@ -32,11 +32,14 @@ const isCalc = (q) => q.kind === 'calculation';
 // The wording a checker's verdict belongs to. Change any of it and the verdict no longer counts.
 const stamp = (q) => sha(JSON.stringify([q.stem, q.task, isCalc(q) ? [q.given, q.expr, q.answer, q.unit] : q.options.map(o => [o.t, o.role, o.rows, o.why || '']), q.idea, q.nugget ? [q.nugget.t, q.nugget.rows] : ''])).slice(0, 12);
 // The order students see: fixed by the question's own text, so no model chooses where the right answer sits.
-// The key's place is spread across the topic: questions are ranked by a hash of their id, and the k-th one has its key
-// at place k (wrapping round its own option count), so a topic's keys don't bunch on one letter by chance.
-const KEYRANK = new Map((QS || []).filter(q => q && q.kind !== 'calculation').map(q => [q.id, sha('rank|' + q.id)]).sort((a, b) => a[1] < b[1] ? -1 : 1).map(([id], k) => [id, k]));
+// The key's place is spread two ways. Within a topic, questions with the same number of options are ranked by a hash of
+// their id and take the places in turn, so a topic's keys don't bunch on one letter. Each topic starts from its own place
+// (a hash of its name): when they all started at A, a third of the live five-option answers sat at A and few at D or E.
+const KEYPLACE = new Map(); for (const n of new Set((QS || []).filter(q => q && Array.isArray(q.options)).map(q => q.options.length))) {
+  const start = parseInt(sha(`start|${n}|${file.topic || ''}`).slice(0, 8), 16);
+  QS.filter(q => q && Array.isArray(q.options) && q.options.length === n).map(q => [q.id, sha('rank|' + q.id)]).sort((a, b) => a[1] < b[1] ? -1 : 1).forEach(([id], k) => KEYPLACE.set(id, (start + k) % n)); }
 const order = (q) => { const rest = q.options.map((o, i) => [sha(q.id + '|' + o.t), i]).filter(x => x[1] !== 0).sort((a, b) => a[0] < b[0] ? -1 : 1).map(x => x[1]);
-  const at = (KEYRANK.get(q.id) ?? 0) % q.options.length; return [...rest.slice(0, at), 0, ...rest.slice(at)]; };
+  const at = KEYPLACE.get(q.id) ?? 0; return [...rest.slice(0, at), 0, ...rest.slice(at)]; };
 const calc = (q) => { if (!/^[\w\s+\-*/().]+$/.test(q.expr || '')) return NaN; const k = Object.keys(q.given || {}); try { return Function(...k, `"use strict"; return (${q.expr});`)(...k.map(x => q.given[x])); } catch { return NaN; } };
 
 // ---- The flaw check ----
@@ -81,6 +84,7 @@ for (const q of QS) {
     if (/\b(always|never|all of the above|none of the above)\b/i.test(o.t)) F(`${what} uses an absolute ("always", "never") or "all/none of the above"`);
     O.forEach((p, j) => { if (j !== i && p.t && o.t.toLowerCase().trim() === p.t.toLowerCase().trim()) F(`${what} is the same as another option`); else if (j !== i && p.t && p.t.length > 12 && o.t.toLowerCase().includes(p.t.toLowerCase())) F(`${what} contains another option, so they overlap`); }); });
   if (len[0] > rest * 1.25 && len[0] - rest > 12) F('the key is clearly the longest option');
+  else if (len[0] > rest * 1.1 && len[0] - rest > 5) W('the key is the longest option: trim it, or give a wrong option the same detail');
   if (Math.max(...len) > Math.max(Math.min(...len), 12) * 3) F('the options differ too much in length');
   const words = (s) => new Set((s.toLowerCase().match(/[a-z]{6,}/g) || [])), st = words(q.stem + ' ' + q.task), others = O.slice(1).map(o => words(o.t));
   const cue = [...words(O[0].t)].filter(w => st.has(w) && !others.some(s => s.has(w)));

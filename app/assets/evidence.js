@@ -8833,6 +8833,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-ba5039923b90dc18",
+      "topic": "Giant cell arteritis",
+      "step": "clinical features",
+      "text": "A patient may develop polymyalgia rheumatica or giant cell arteritis alone, both together, or at different times in their life.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Farinango M, Ansary A, Dakka A et al. Is Tocilizumab Effective and Safe in Polymyalgia Rheumatica and Giant-Cell Arteritis With Polymyalgia Rheumatica?. Cureus 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9435397",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-c13cd489c8ca3918",
       "topic": "Giant cell arteritis",
       "step": "clinical features",
@@ -16301,6 +16314,19 @@ const EVIDENCE = {
     }
   ],
   "Polymyalgia rheumatica": [
+    {
+      "id": "open-0c0faa07d42dd12a",
+      "topic": "Polymyalgia rheumatica",
+      "step": "clinical features",
+      "text": "A patient may develop polymyalgia rheumatica or giant cell arteritis alone, both together, or at different times in their life.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Farinango M, Ansary A, Dakka A et al. Is Tocilizumab Effective and Safe in Polymyalgia Rheumatica and Giant-Cell Arteritis With Polymyalgia Rheumatica?. Cureus 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9435397",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
     {
       "id": "open-ea28cdf40a3e8a27",
       "topic": "Polymyalgia rheumatica",

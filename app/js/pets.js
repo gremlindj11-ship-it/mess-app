@@ -294,6 +294,9 @@ function petWake() {
   petHatCheck();
   petIdleT = setTimeout(() => { if (!petOn() || ui.askOpen || ui.tour || (typeof pfDesk === 'function' && pfDesk()) /* it is studying, not dozing */) return petWake(); ui.petTucked = true; petCorner(); petPeek(); }, petIdleMs());
 }
+// Reading is not idling (Sofia, 23 Dec 2026: "i cnat see my pet" on a long story): a scroll keeps the buddy awake, looked at once every few seconds.
+let petScrollAt = 0;
+if (typeof addEventListener === 'function') addEventListener('scroll', () => { if (ui.petAway || (!ui.petTucked && Date.now() - petScrollAt < 3000)) return; petScrollAt = Date.now(); petWake(); }, { passive: true, capture: true });
 // Redraw only the corner button's picture, so tucking never re-renders the page under the student.
 const petAskLabel = (tuck) => tuck ? petName() + ' is asleep: tap to wake' : petName() + ', your buddy: find things, show you round, or help with this page';
 // The head rises once as the buddy settles down to sleep, not on every redraw after that.

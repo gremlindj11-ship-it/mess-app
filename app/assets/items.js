@@ -16,6 +16,13 @@ const ITEMS = {
     "task": "How does this presentation fit the usual pattern?",
     "options": [
      {
+      "t": "An incidental, asymptomatic finding is typical",
+      "role": "key",
+      "rows": [
+       5
+      ]
+     },
+     {
       "t": "An incidental finding usually causes back pain",
       "role": "do not",
       "rows": [
@@ -31,13 +38,6 @@ const ITEMS = {
        5
       ],
       "why": "Aneurysms are usually found at screening or during other tests and often cause no symptoms."
-     },
-     {
-      "t": "An incidental, asymptomatic finding is typical",
-      "role": "key",
-      "rows": [
-       5
-      ]
      }
     ],
     "idea": "Abdominal aortic aneurysms often cause no symptoms and are usually found through screening or other tests."
@@ -51,19 +51,19 @@ const ITEMS = {
     "task": "Which sensation is described with aneurysm growth?",
     "options": [
      {
+      "t": "A pulsing feeling",
+      "role": "key",
+      "rows": [
+       6
+      ]
+     },
+     {
       "t": "A change in palm colour",
       "role": "elsewhere",
       "rows": [
        7
       ],
       "why": "Pale or grey skin is described among signs of possible rupture. The sensation linked with growth is abdominal pulsing."
-     },
-     {
-      "t": "A pulsing feeling",
-      "role": "key",
-      "rows": [
-       6
-      ]
      },
      {
       "t": "Pain in the back",
@@ -128,13 +128,6 @@ const ITEMS = {
       "why": "Regular scans are for growth surveillance. Sudden severe pain can indicate a rupture."
      },
      {
-      "t": "Call 999 for an ambulance",
-      "role": "key",
-      "rows": [
-       7
-      ]
-     },
-     {
       "t": "Arrange a routine medicine review",
       "role": "elsewhere",
       "rows": [
@@ -142,6 +135,13 @@ const ITEMS = {
        7
       ],
       "why": "Blood pressure and cholesterol medicines may be used in AAA care. A suspected rupture requires emergency help."
+     },
+     {
+      "t": "Call 999 for an ambulance",
+      "role": "key",
+      "rows": [
+       7
+      ]
      }
     ],
     "idea": "Sudden severe abdominal or back pain can signal rupture. The advice is to call 999."
@@ -357,6 +357,14 @@ const ITEMS = {
       "why": "Chronic injury shows stable troponin on serial tests; hers rose."
      },
      {
+      "t": "Type 2 myocardial infarction",
+      "role": "key",
+      "rows": [
+       7,
+       9
+      ]
+     },
+     {
       "t": "Acute non-ischaemic myocardial injury",
       "role": "elsewhere",
       "rows": [
@@ -371,14 +379,6 @@ const ITEMS = {
        6
       ],
       "why": "Type 1 infarction is caused by atherothrombotic plaque rupture or erosion, which angiography did not show."
-     },
-     {
-      "t": "Type 2 myocardial infarction",
-      "role": "key",
-      "rows": [
-       7,
-       9
-      ]
      }
     ],
     "idea": "Type 2 myocardial infarction comes from an oxygen supply-demand imbalance without atherothrombosis, for example severe anaemia on a background of fixed coronary narrowing."
@@ -391,6 +391,14 @@ const ITEMS = {
     "stem": "A 66-year-old man on haemodialysis for kidney failure has a raised high-sensitivity troponin on routine pre-operative bloods. He has no chest pain or breathlessness, and his ECG is unchanged from last year apart from left ventricular hypertrophy. Repeat troponins three and six hours later are almost the same as the first.",
     "task": "What is the most likely explanation for the raised troponin?",
     "options": [
+     {
+      "t": "Chronic myocardial injury",
+      "role": "key",
+      "rows": [
+       23,
+       8
+      ]
+     },
      {
       "t": "Acute non-ischaemic myocardial injury",
       "role": "elsewhere",
@@ -416,14 +424,6 @@ const ITEMS = {
        9
       ],
       "why": "Type 2 infarction is acute, with dynamic troponin and signs of ischaemia, which he does not have."
-     },
-     {
-      "t": "Chronic myocardial injury",
-      "role": "key",
-      "rows": [
-       23,
-       8
-      ]
      }
     ],
     "idea": "Chronic myocardial injury is persistently raised troponin without a dynamic rise or fall; left ventricular hypertrophy and chronic kidney disease may contribute."
@@ -446,14 +446,6 @@ const ITEMS = {
       "why": "Bypass surgery takes blood around a blockage; he has spasm, not a fixed blockage."
      },
      {
-      "t": "Calcium-channel blocker and nitrate",
-      "role": "key",
-      "rows": [
-       58,
-       57
-      ]
-     },
-     {
       "t": "Stent at the site of narrowing",
       "role": "elsewhere",
       "rows": [
@@ -461,6 +453,14 @@ const ITEMS = {
        58
       ],
       "why": "Stents open blocked arteries; his artery opened fully again, and spasm is treated with calcium-channel blockers and nitrates."
+     },
+     {
+      "t": "Calcium-channel blocker and nitrate",
+      "role": "key",
+      "rows": [
+       58,
+       57
+      ]
      },
      {
       "t": "Conservative care for a dissection",
@@ -516,19 +516,19 @@ const ITEMS = {
       "why": "The default is two antiplatelets, and clopidogrel is reserved for when potent agents are unsuitable."
      },
      {
+      "t": "Aspirin and prasugrel",
+      "role": "key",
+      "rows": [
+       64
+      ]
+     },
+     {
       "t": "Prasugrel and ticagrelor",
       "role": "do not",
       "rows": [
        64
       ],
       "why": "Both are P2Y12 inhibitors; one of them is combined with aspirin."
-     },
-     {
-      "t": "Aspirin and prasugrel",
-      "role": "key",
-      "rows": [
-       64
-      ]
      }
     ],
     "idea": "After a stent for ACS, the default is aspirin plus a potent P2Y12 inhibitor (prasugrel or ticagrelor)."
@@ -559,13 +559,6 @@ const ITEMS = {
       "why": "Her ulcer history, anaemia and age mark high risk, so co-therapy is recommended now."
      },
      {
-      "t": "Prescribe a proton-pump inhibitor",
-      "role": "key",
-      "rows": [
-       67
-      ]
-     },
-     {
       "t": "Prescribe a calcium-channel blocker",
       "role": "elsewhere",
       "rows": [
@@ -573,6 +566,13 @@ const ITEMS = {
        67
       ],
       "why": "This treats coronary spasm and does not protect against gastrointestinal bleeding."
+     },
+     {
+      "t": "Prescribe a proton-pump inhibitor",
+      "role": "key",
+      "rows": [
+       67
+      ]
      },
      {
       "t": "Swap aspirin for prasugrel",
@@ -612,20 +612,20 @@ const ITEMS = {
       "why": "The culprit lesion is treated acutely; the non-culprit lesions follow."
      },
      {
-      "t": "Treat none of them until his breathlessness has settled",
-      "role": "do not",
-      "rows": [
-       63
-      ],
-      "why": "The culprit lesion is treated acutely; it is the non-culprit lesions that are staged."
-     },
-     {
       "t": "Treat the culprit now and the others before discharge",
       "role": "key",
       "rows": [
        63,
        62
       ]
+     },
+     {
+      "t": "Treat none of them until his breathlessness has settled",
+      "role": "do not",
+      "rows": [
+       63
+      ],
+      "why": "The culprit lesion is treated acutely; it is the non-culprit lesions that are staged."
      },
      {
       "t": "Treat all three arteries now in a single procedure",
@@ -753,19 +753,19 @@ const ITEMS = {
     "task": "What is the most appropriate advice?",
     "options": [
      {
-      "t": "Use a patch plus a rapid-acting form",
-      "role": "key",
-      "rows": [
-       73
-      ]
-     },
-     {
       "t": "Use willpower without any medicine",
       "role": "do not",
       "rows": [
        73
       ],
       "why": "Evidence-based medicines should be offered to every tobacco user after acute coronary syndrome."
+     },
+     {
+      "t": "Use a patch plus a rapid-acting form",
+      "role": "key",
+      "rows": [
+       73
+      ]
      },
      {
       "t": "Use a rapid-acting form on its own",
@@ -1036,13 +1036,6 @@ const ITEMS = {
     "task": "Which answer is most accurate?",
     "options": [
      {
-      "t": "Usually days or weeks, till recovery",
-      "role": "key",
-      "rows": [
-       13
-      ]
-     },
-     {
       "t": "Only until her blood pressure settles",
       "role": "elsewhere",
       "rows": [
@@ -1057,6 +1050,13 @@ const ITEMS = {
        13
       ],
       "why": "Dialysis for severe AKI is usually for just days or weeks until the kidneys recover."
+     },
+     {
+      "t": "Usually days or weeks, till recovery",
+      "role": "key",
+      "rows": [
+       13
+      ]
      }
     ],
     "idea": "Severe acute kidney injury may require dialysis, usually for just days or weeks until the kidneys recover."
@@ -1078,20 +1078,20 @@ const ITEMS = {
       "why": "Possible AKI symptoms need an urgent GP appointment or NHS 111."
      },
      {
-      "t": "Drink less to rest the kidneys",
-      "role": "do not",
-      "rows": [
-       7
-      ],
-      "why": "Someone who may have acute kidney injury symptoms should seek an urgent GP appointment or NHS 111."
-     },
-     {
       "t": "Urgent GP appointment or NHS 111",
       "role": "key",
       "rows": [
        7,
        6
       ]
+     },
+     {
+      "t": "Drink less to rest the kidneys",
+      "role": "do not",
+      "rows": [
+       7
+      ],
+      "why": "Someone who may have acute kidney injury symptoms should seek an urgent GP appointment or NHS 111."
      }
     ],
     "idea": "A person who may have acute kidney injury symptoms, such as much less urine, marked thirst or swollen feet, should seek an urgent GP appointment or NHS 111."
@@ -1197,13 +1197,6 @@ const ITEMS = {
     "task": "What is the best advice about his medicine?",
     "options": [
      {
-      "t": "He may need extra medicine while unwell",
-      "role": "key",
-      "rows": [
-       13
-      ]
-     },
-     {
       "t": "Stop it until the flu has passed",
       "role": "do not",
       "rows": [
@@ -1218,6 +1211,13 @@ const ITEMS = {
        13
       ],
       "why": "People with Addison's may need extra medicine when unwell."
+     },
+     {
+      "t": "He may need extra medicine while unwell",
+      "role": "key",
+      "rows": [
+       13
+      ]
      }
     ],
     "idea": "People with Addison's disease may need extra medicine when unwell, before surgery or during stressful periods, and must not stop steroids suddenly."
@@ -1231,19 +1231,19 @@ const ITEMS = {
     "task": "Which answer is most accurate?",
     "options": [
      {
+      "t": "The immune system attacking the adrenal glands",
+      "role": "key",
+      "rows": [
+       4
+      ]
+     },
+     {
       "t": "Taking too much steroid medicine",
       "role": "elsewhere",
       "rows": [
        4
       ],
       "why": "The most common cause is the immune system attacking the adrenal glands."
-     },
-     {
-      "t": "The immune system attacking the adrenal glands",
-      "role": "key",
-      "rows": [
-       4
-      ]
      },
      {
       "t": "A tumour pressing on the adrenal glands",
@@ -1369,6 +1369,14 @@ const ITEMS = {
     "task": "What is the typical mechanism behind this episode?",
     "options": [
      {
+      "t": "Too little oxygen reaches the heart muscle for its needs",
+      "role": "key",
+      "rows": [
+       12,
+       20
+      ]
+     },
+     {
       "t": "More blood reaches the heart muscle than it needs",
       "role": "do not",
       "rows": [
@@ -1384,14 +1392,6 @@ const ITEMS = {
        20
       ],
       "why": "In angina the oxygen supplied to the heart muscle falls short of its needs. A fall in demand is not the shortfall described."
-     },
-     {
-      "t": "Too little oxygen reaches the heart muscle for its needs",
-      "role": "key",
-      "rows": [
-       12,
-       20
-      ]
      }
     ],
     "idea": "Angina typically follows activity or physiological stress, when myocardial oxygen supply is relatively deficient and ischaemia results."
@@ -1404,14 +1404,6 @@ const ITEMS = {
     "stem": "A patient has angina at rest during the night. The episodes are short and respond to a nitrate.",
     "task": "Which mechanism best accounts for this pattern?",
     "options": [
-     {
-      "t": "Transient, reversible narrowing from coronary vasoconstriction",
-      "role": "key",
-      "rows": [
-       21,
-       24
-      ]
-     },
      {
       "t": "Coronary narrowing due only to build-up of fatty deposits",
       "role": "elsewhere",
@@ -1432,6 +1424,14 @@ const ITEMS = {
        24
       ],
       "why": "Improving blood flow is an aim of procedures such as angioplasty. In vasospastic angina, reversible coronary vasoconstriction instead leads to ischaemia."
+     },
+     {
+      "t": "Transient, reversible narrowing from coronary vasoconstriction",
+      "role": "key",
+      "rows": [
+       21,
+       24
+      ]
      }
     ],
     "idea": "Vasospastic angina involves transient, reversible coronary vasoconstriction and myocardial ischaemia. Its variable pattern includes non-exertional episodes at night or early in the morning that respond to nitrates."
@@ -1454,19 +1454,19 @@ const ITEMS = {
       "why": "NHS 111 is advised for symptoms that come and go or for diagnosed angina that is worsening, more frequent, longer-lasting or starts at rest. Ongoing pain after rest or medicine needs 999."
      },
      {
-      "t": "Call 999 immediately",
-      "role": "key",
-      "rows": [
-       8
-      ]
-     },
-     {
       "t": "Drive himself to A&E",
       "role": "do not",
       "rows": [
        8
       ],
       "why": "The advice is to call 999 and follow the call-handler's instructions. He should not drive himself to A&E."
+     },
+     {
+      "t": "Call 999 immediately",
+      "role": "key",
+      "rows": [
+       8
+      ]
      }
     ],
     "idea": "Chest pain that persists after a few minutes of rest or angina medicine in someone with diagnosed angina could be a heart attack. Call 999 immediately and do not drive yourself to A&E."
@@ -1489,6 +1489,13 @@ const ITEMS = {
       "why": "Call 999 for ongoing chest pain after rest or angina medicine, or other emergency features. Her current concern is an increase in frequency."
      },
      {
+      "t": "Call NHS 111 or use 111 online",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     },
+     {
       "t": "Arrange a routine cardiology visit",
       "role": "elsewhere",
       "rows": [
@@ -1496,13 +1503,6 @@ const ITEMS = {
        10
       ],
       "why": "A GP refers someone with suspected angina to a cardiologist. NHS 111 is advised for more frequent episodes in someone with diagnosed angina."
-     },
-     {
-      "t": "Call NHS 111 or use 111 online",
-      "role": "key",
-      "rows": [
-       9
-      ]
      }
     ],
     "idea": "Get help from NHS 111 if diagnosed angina becomes more frequent, worse, longer-lasting or occurs at rest."
@@ -1515,6 +1515,13 @@ const ITEMS = {
     "stem": "A cardiologist assesses a patient for suspected angina and wants to check the heart's electrical activity.",
     "task": "Which investigation serves this purpose?",
     "options": [
+     {
+      "t": "An electrocardiogram",
+      "role": "key",
+      "rows": [
+       11
+      ]
+     },
      {
       "t": "A cardiac MRI scan",
       "role": "elsewhere",
@@ -1530,13 +1537,6 @@ const ITEMS = {
        11
       ],
       "why": "Blood oxygen may be measured when investigating suspected angina. An ECG checks electrical activity."
-     },
-     {
-      "t": "An electrocardiogram",
-      "role": "key",
-      "rows": [
-       11
-      ]
      }
     ],
     "idea": "An ECG checks the heart's electrical activity. It is one of the tests that may be used in investigating angina."
@@ -1592,20 +1592,20 @@ const ITEMS = {
       "why": "Glyceryl trinitrate is used for an attack. A statin may be used to reduce heart attack or stroke risk."
      },
      {
-      "t": "Reduce the risk of a heart attack or stroke",
-      "role": "key",
-      "rows": [
-       14,
-       16
-      ]
-     },
-     {
       "t": "Reduce the chance of an angina attack",
       "role": "elsewhere",
       "rows": [
        14
       ],
       "why": "Medicines such as beta blockers may be used to reduce the chance of an attack. A statin may reduce the risk of heart attack or stroke."
+     },
+     {
+      "t": "Reduce the risk of a heart attack or stroke",
+      "role": "key",
+      "rows": [
+       14,
+       16
+      ]
      }
     ],
     "idea": "Angina means a higher risk of heart attack or stroke. A statin is one medicine that may be used to reduce that risk."
@@ -1619,13 +1619,6 @@ const ITEMS = {
     "task": "Which procedure has this aim?",
     "options": [
      {
-      "t": "Coronary artery bypass",
-      "role": "key",
-      "rows": [
-       15
-      ]
-     },
-     {
       "t": "Magnetic resonance imaging",
       "role": "elsewhere",
       "rows": [
@@ -1633,6 +1626,13 @@ const ITEMS = {
        15
       ],
       "why": "MRI is one investigation that may be used for angina. Coronary artery bypass is one procedure that may improve blood flow."
+     },
+     {
+      "t": "Coronary artery bypass",
+      "role": "key",
+      "rows": [
+       15
+      ]
      },
      {
       "t": "A diagnostic angiogram",
@@ -2359,13 +2359,6 @@ const ITEMS = {
     "task": "Which cause does this pattern suggest?",
     "options": [
      {
-      "t": "Rheumatic heart disease",
-      "role": "key",
-      "rows": [
-       11
-      ]
-     },
-     {
       "t": "Congenital aortic stenosis",
       "role": "elsewhere",
       "rows": [
@@ -2373,6 +2366,13 @@ const ITEMS = {
        13
       ],
       "why": "Congenital stenosis is usually discovered at a young age. The combination of cusp-edge calcification, commissural fusion and a triangular systolic opening suggests a rheumatic cause."
+     },
+     {
+      "t": "Rheumatic heart disease",
+      "role": "key",
+      "rows": [
+       11
+      ]
      },
      {
       "t": "Dynamic subvalvular obstruction",
@@ -2395,6 +2395,14 @@ const ITEMS = {
     "task": "Which test is recommended to uncover symptoms or abnormal blood pressure responses?",
     "options": [
      {
+      "t": "Exercise stress echocardiography",
+      "role": "key",
+      "rows": [
+       27,
+       45
+      ]
+     },
+     {
       "t": "Computed tomography of the valve",
       "role": "elsewhere",
       "rows": [
@@ -2411,14 +2419,6 @@ const ITEMS = {
        48
       ],
       "why": "Catheterisation measures pressure directly in rare cases with discordant Doppler echocardiography. The test recommended for apparent absence of symptoms after cutting activity is exercise stress echocardiography."
-     },
-     {
-      "t": "Exercise stress echocardiography",
-      "role": "key",
-      "rows": [
-       27,
-       45
-      ]
      }
     ],
     "idea": "People with severe aortic stenosis can seem symptom-free when they limit daily activities. Exercise stress echocardiography is recommended in this situation to expose symptoms or abnormal blood pressure responses."
@@ -2431,6 +2431,14 @@ const ITEMS = {
     "stem": "A woman with a heart murmur is assessed for suspected aortic stenosis.",
     "task": "Which test is most important for assessment?",
     "options": [
+     {
+      "t": "Heart ultrasound",
+      "role": "key",
+      "rows": [
+       28,
+       30
+      ]
+     },
      {
       "t": "Chest X-ray",
       "role": "elsewhere",
@@ -2448,14 +2456,6 @@ const ITEMS = {
        29
       ],
       "why": "An electrocardiogram may be part of a heart valve disease assessment. Echocardiography is the most important test for assessing aortic stenosis."
-     },
-     {
-      "t": "Heart ultrasound",
-      "role": "key",
-      "rows": [
-       28,
-       30
-      ]
      }
     ],
     "idea": "Echocardiography is the most important diagnostic tool in the assessment of aortic stenosis."
@@ -2478,14 +2478,6 @@ const ITEMS = {
       "why": "Valve area should always be calculated, particularly at very low or very high flow. The first measurement is aortic jet velocity."
      },
      {
-      "t": "Aortic jet velocity",
-      "role": "key",
-      "rows": [
-       30,
-       32
-      ]
-     },
-     {
       "t": "Mean valve gradient",
       "role": "elsewhere",
       "rows": [
@@ -2493,6 +2485,14 @@ const ITEMS = {
        35
       ],
       "why": "The mean gradient should always be measured. The first measurement when looking for aortic stenosis is aortic jet velocity."
+     },
+     {
+      "t": "Aortic jet velocity",
+      "role": "key",
+      "rows": [
+       30,
+       32
+      ]
      }
     ],
     "idea": "The first measurement when looking for aortic stenosis is aortic jet velocity, obtained with continuous-wave Doppler."
@@ -2515,6 +2515,14 @@ const ITEMS = {
       "why": "Supravalvular obstruction is another anatomical alternative. Variation through the cardiac cycle with a late peak in this setting points to dynamic subvalvular obstruction."
      },
      {
+      "t": "Dynamic subvalvular obstruction",
+      "role": "key",
+      "rows": [
+       49,
+       50
+      ]
+     },
+     {
       "t": "Obstruction at the aortic valve",
       "role": "elsewhere",
       "rows": [
@@ -2522,14 +2530,6 @@ const ITEMS = {
        50
       ],
       "why": "Valvular obstruction is assessed with Doppler and anatomy. The varying, late-peaking pattern in this case is described for dynamic subvalvular obstruction."
-     },
-     {
-      "t": "Dynamic subvalvular obstruction",
-      "role": "key",
-      "rows": [
-       49,
-       50
-      ]
      }
     ],
     "idea": "Dynamic subvalvular obstruction is often linked to hypertrophic cardiomyopathy. It varies through the cardiac cycle and prevails in mid-to-late systole, with a late velocity peak."
@@ -2588,6 +2588,13 @@ const ITEMS = {
       "why": "Balloon valvuloplasty inflates a balloon to dilate the native valve opening. The expanded stented valve in this case replaces the native valve."
      },
      {
+      "t": "Transcatheter aortic valve replacement",
+      "role": "key",
+      "rows": [
+       57
+      ]
+     },
+     {
       "t": "Surgical aortic valve replacement",
       "role": "elsewhere",
       "rows": [
@@ -2595,13 +2602,6 @@ const ITEMS = {
        57
       ],
       "why": "Surgical replacement uses open-heart surgery. The calcified leaflets are removed before the valve is replaced."
-     },
-     {
-      "t": "Transcatheter aortic valve replacement",
-      "role": "key",
-      "rows": [
-       57
-      ]
      }
     ],
     "idea": "Transcatheter aortic valve replacement delivers a stented valve through a catheter and expands it to replace the calcified native valve and its leaflets."
@@ -2651,13 +2651,6 @@ const ITEMS = {
     "task": "Which mechanism can account for this complication?",
     "options": [
      {
-      "t": "Tissue damage during valve deployment",
-      "role": "key",
-      "rows": [
-       71
-      ]
-     },
-     {
       "t": "Turbulent flow through the narrowed valve",
       "role": "elsewhere",
       "rows": [
@@ -2665,6 +2658,13 @@ const ITEMS = {
        73
       ],
       "why": "Turbulent flow can lead to acquired von Willebrand syndrome. In this case, the new conduction abnormality follows deployment of a transcatheter valve."
+     },
+     {
+      "t": "Tissue damage during valve deployment",
+      "role": "key",
+      "rows": [
+       71
+      ]
      },
      {
       "t": "Thrombosis of a mechanical heart valve",
@@ -2705,13 +2705,6 @@ const ITEMS = {
       "why": "A chest X-ray is one test for valve disease, but exercise stress echocardiography is recommended to unmask symptoms."
      },
      {
-      "t": "Exercise stress echocardiography",
-      "role": "key",
-      "rows": [
-       45
-      ]
-     },
-     {
       "t": "CT of the aortic valve",
       "role": "elsewhere",
       "rows": [
@@ -2726,6 +2719,13 @@ const ITEMS = {
        48
       ],
       "why": "Catheterisation is used in rare cases where Doppler echocardiography measurements disagree."
+     },
+     {
+      "t": "Exercise stress echocardiography",
+      "role": "key",
+      "rows": [
+       45
+      ]
      }
     ],
     "idea": "Severe aortic stenosis can be wrongly classed as asymptomatic when patients limit their activity, so exercise stress echocardiography is recommended to unmask symptoms."
@@ -2755,6 +2755,13 @@ const ITEMS = {
       "why": "Statins do not slow progression even when given at early stages of calcification."
      },
      {
+      "t": "No, statins do not slow its progression",
+      "role": "key",
+      "rows": [
+       52
+      ]
+     },
+     {
       "t": "Only with intensive LDL suppression",
       "role": "elsewhere",
       "rows": [
@@ -2770,13 +2777,6 @@ const ITEMS = {
        51
       ],
       "why": "Lipoprotein (a) is a risk factor, but no medicine has been shown to slow progression."
-     },
-     {
-      "t": "No, statins do not slow its progression",
-      "role": "key",
-      "rows": [
-       52
-      ]
      }
     ],
     "idea": "In calcific aortic stenosis, statins and LDL lowering do not slow progression, even at early stages; only valve repair or replacement is effective late on."
@@ -2790,19 +2790,19 @@ const ITEMS = {
     "task": "What is the most likely underlying valve anatomy or cause?",
     "options": [
      {
-      "t": "A bicuspid aortic valve",
-      "role": "key",
-      "rows": [
-       9
-      ]
-     },
-     {
       "t": "Dynamic obstruction from hypertrophic cardiomyopathy",
       "role": "elsewhere",
       "rows": [
        50
       ],
       "why": "Dynamic subvalvular obstruction changes during the cardiac cycle; this obstruction is fixed and at the valve."
+     },
+     {
+      "t": "A bicuspid aortic valve",
+      "role": "key",
+      "rows": [
+       9
+      ]
      },
      {
       "t": "Congenital stenosis first found in adulthood",
@@ -2900,14 +2900,6 @@ const ITEMS = {
       "why": "Congenital aortic stenosis is rarely diagnosed in adults and is a valvular obstruction."
      },
      {
-      "t": "Hypertrophic cardiomyopathy",
-      "role": "key",
-      "rows": [
-       50,
-       49
-      ]
-     },
-     {
       "t": "Bicuspid aortic valve",
       "role": "elsewhere",
       "rows": [
@@ -2922,6 +2914,14 @@ const ITEMS = {
        11
       ],
       "why": "Rheumatic disease causes calcification along cusp edges with commissural fusion and a triangular orifice."
+     },
+     {
+      "t": "Hypertrophic cardiomyopathy",
+      "role": "key",
+      "rows": [
+       50,
+       49
+      ]
      },
      {
       "t": "Calcific aortic stenosis",
@@ -2942,6 +2942,14 @@ const ITEMS = {
     "stem": "A 38-year-old woman who grew up in a region where rheumatic fever is common has increasing breathlessness on exertion. Echocardiography shows severe aortic stenosis with commissural fusion and a triangular systolic orifice. She has little valve calcification and no other medical problems.",
     "task": "What is the most appropriate definitive treatment?",
     "options": [
+     {
+      "t": "Surgical aortic valve replacement",
+      "role": "key",
+      "rows": [
+       78,
+       11
+      ]
+     },
      {
       "t": "Transcatheter aortic valve replacement",
       "role": "elsewhere",
@@ -2967,14 +2975,6 @@ const ITEMS = {
        61
       ],
       "why": "No medicine slows aortic stenosis, and symptomatic severe disease is an indication for valve replacement."
-     },
-     {
-      "t": "Surgical aortic valve replacement",
-      "role": "key",
-      "rows": [
-       78,
-       11
-      ]
      },
      {
       "t": "Balloon aortic valvuloplasty",
@@ -3223,6 +3223,14 @@ const ITEMS = {
     "task": "Which mechanism explains this variation?",
     "options": [
      {
+      "t": "Bronchoconstriction with swelling, mucus and other airway changes",
+      "role": "key",
+      "rows": [
+       3,
+       4
+      ]
+     },
+     {
       "t": "Fixed obstruction as the usual starting point for asthma",
       "role": "do not",
       "rows": [
@@ -3238,14 +3246,6 @@ const ITEMS = {
        3
       ],
       "why": "Bronchoconstriction acts alongside airway oedema, mucus secretion, hyper-responsiveness and remodelling."
-     },
-     {
-      "t": "Bronchoconstriction with swelling, mucus and other airway changes",
-      "role": "key",
-      "rows": [
-       3,
-       4
-      ]
      }
     ],
     "idea": "Bronchoconstriction, airway oedema, mucus secretion, airway hyper-responsiveness and airway remodelling combine to produce variable airflow limitation."
@@ -3258,6 +3258,14 @@ const ITEMS = {
     "stem": "A child has episodes of wheezing and chest tightness. The clinician considers asthma.",
     "task": "Which timing pattern would fit asthma?",
     "options": [
+     {
+      "t": "Symptoms come and go and can be worse at night",
+      "role": "key",
+      "rows": [
+       7,
+       8
+      ]
+     },
      {
       "t": "Symptoms reliably improve at night and in the early morning",
       "role": "do not",
@@ -3273,14 +3281,6 @@ const ITEMS = {
        8
       ],
       "why": "Asthma symptoms usually come and go, and their severity can vary."
-     },
-     {
-      "t": "Symptoms come and go and can be worse at night",
-      "role": "key",
-      "rows": [
-       7,
-       8
-      ]
      }
     ],
     "idea": "Wheezing and chest tightness can occur in asthma. Symptoms usually come and go and may worsen at night or in the early morning."
@@ -3373,14 +3373,6 @@ const ITEMS = {
       "why": "Breathing problems can have different causes, which can add to the time needed to diagnose asthma."
      },
      {
-      "t": "Symptoms can vary over time and have more than one possible cause",
-      "role": "key",
-      "rows": [
-       8,
-       14
-      ]
-     },
-     {
       "t": "Asthma symptoms are constant from one consultation to the next",
       "role": "do not",
       "rows": [
@@ -3388,6 +3380,14 @@ const ITEMS = {
        14
       ],
       "why": "Asthma symptoms usually come and go. Variation over time is one reason diagnosis can take time."
+     },
+     {
+      "t": "Symptoms can vary over time and have more than one possible cause",
+      "role": "key",
+      "rows": [
+       8,
+       14
+      ]
      }
     ],
     "idea": "Diagnosis can take time because asthma symptoms often vary and breathing problems can have different causes."
@@ -3401,13 +3401,6 @@ const ITEMS = {
     "task": "What should regular asthma check-ups include?",
     "options": [
      {
-      "t": "Inhaler use and whether the action plan is current",
-      "role": "key",
-      "rows": [
-       15
-      ]
-     },
-     {
       "t": "Review of home peak flow readings as the sole check",
       "role": "elsewhere",
       "rows": [
@@ -3415,6 +3408,13 @@ const ITEMS = {
        15
       ],
       "why": "Home peak flow readings can help check for signs of asthma. Regular reviews also check how well treatment works, inhaler use and the action plan."
+     },
+     {
+      "t": "Inhaler use and whether the action plan is current",
+      "role": "key",
+      "rows": [
+       15
+      ]
      },
      {
       "t": "Review of a blood test as the sole check",
@@ -3445,19 +3445,19 @@ const ITEMS = {
       "why": "An anti-inflammatory reliever can be offered for use when symptoms occur. The inhaler used for both daily prevention and symptom relief is MART."
      },
      {
-      "t": "Maintenance and reliever therapy (MART)",
-      "role": "key",
-      "rows": [
-       17
-      ]
-     },
-     {
       "t": "A daily preventer with a separate blue reliever",
       "role": "elsewhere",
       "rows": [
        17
       ],
       "why": "A separate daily preventer and blue reliever may be offered. They are two inhalers with distinct roles."
+     },
+     {
+      "t": "Maintenance and reliever therapy (MART)",
+      "role": "key",
+      "rows": [
+       17
+      ]
      }
     ],
     "idea": "A MART inhaler can provide daily prevention and symptom relief. Which regimen is offered depends on symptom severity."
@@ -3480,19 +3480,19 @@ const ITEMS = {
       "why": "People with asthma should have check-ups at least yearly. Pregnancy is a reason to tell the doctor or midwife that she has asthma."
      },
      {
+      "t": "Tell her doctor or midwife that she has asthma",
+      "role": "key",
+      "rows": [
+       24
+      ]
+     },
+     {
       "t": "Wait until she has difficulty breathing before telling her maternity team",
       "role": "do not",
       "rows": [
        24
       ],
       "why": "Someone with asthma should tell a doctor or midwife about it during pregnancy. The advice does not depend on waiting for symptoms."
-     },
-     {
-      "t": "Tell her doctor or midwife that she has asthma",
-      "role": "key",
-      "rows": [
-       24
-      ]
      }
     ],
     "idea": "Managing asthma during pregnancy helps keep the pregnant person and baby well. Tell the doctor or midwife that the person has asthma."
@@ -3756,19 +3756,19 @@ const ITEMS = {
     "task": "What should happen now?",
     "options": [
      {
+      "t": "Call 999 for an ambulance",
+      "role": "key",
+      "rows": [
+       15
+      ]
+     },
+     {
       "t": "Drive herself to A&E straight away",
       "role": "do not",
       "rows": [
        15
       ],
       "why": "The NHS advice is to call 999 and not to drive yourself to A&E."
-     },
-     {
-      "t": "Call 999 for an ambulance",
-      "role": "key",
-      "rows": [
-       15
-      ]
      },
      {
       "t": "Rest and wait for her next specialist appointment",
@@ -3790,13 +3790,6 @@ const ITEMS = {
     "task": "Which pattern of atrial fibrillation does this describe?",
     "options": [
      {
-      "t": "Paroxysmal atrial fibrillation",
-      "role": "key",
-      "rows": [
-       5
-      ]
-     },
-     {
       "t": "Persistent atrial fibrillation",
       "role": "elsewhere",
       "rows": [
@@ -3811,6 +3804,13 @@ const ITEMS = {
        5
       ],
       "why": "In permanent AF, symptoms may be present all the time."
+     },
+     {
+      "t": "Paroxysmal atrial fibrillation",
+      "role": "key",
+      "rows": [
+       5
+      ]
      }
     ],
     "idea": "Paroxysmal AF starts and stops on its own; persistent AF stops after treatment; permanent AF may give symptoms all the time."
@@ -3823,14 +3823,6 @@ const ITEMS = {
     "stem": "A woman develops atrial fibrillation, and tests show an overactive thyroid that is driving it.",
     "task": "What can improve her AF symptoms?",
     "options": [
-     {
-      "t": "Treating the condition behind it",
-      "role": "key",
-      "rows": [
-       10,
-       13
-      ]
-     },
      {
       "t": "Ablation as the first treatment",
       "role": "elsewhere",
@@ -3847,6 +3839,14 @@ const ITEMS = {
        11
       ],
       "why": "People with AF should be able to continue most usual activities, including exercise."
+     },
+     {
+      "t": "Treating the condition behind it",
+      "role": "key",
+      "rows": [
+       10,
+       13
+      ]
      }
     ],
     "idea": "AF can be caused by another condition, such as an overactive thyroid, or a medicine; treating the condition or stopping the medicine can improve symptoms."
@@ -3894,15 +3894,6 @@ const ITEMS = {
     "task": "What is the most appropriate next step?",
     "options": [
      {
-      "t": "Fitting a pacemaker",
-      "role": "elsewhere",
-      "rows": [
-       9,
-       10
-      ],
-      "why": "A pacemaker is one AF treatment, but a likely underlying cause should be found and treated first."
-     },
-     {
       "t": "Blood tests to look for an overactive thyroid",
       "role": "key",
       "rows": [
@@ -3910,6 +3901,15 @@ const ITEMS = {
        10,
        7
       ]
+     },
+     {
+      "t": "Fitting a pacemaker",
+      "role": "elsewhere",
+      "rows": [
+       9,
+       10
+      ],
+      "why": "A pacemaker is one AF treatment, but a likely underlying cause should be found and treated first."
      },
      {
       "t": "Calling 999 for emergency care",
@@ -4232,6 +4232,13 @@ const ITEMS = {
     "task": "What is the part that can be depolarised again called?",
     "options": [
      {
+      "t": "The excitable gap",
+      "role": "key",
+      "rows": [
+       14
+      ]
+     },
+     {
       "t": "The slow-conduction zone",
       "role": "elsewhere",
       "rows": [
@@ -4248,13 +4255,6 @@ const ITEMS = {
        14
       ],
       "why": "The crista terminalis and its continuation with the Eustachian valve make up the posterior barrier. The excitable gap is tissue that has recovered."
-     },
-     {
-      "t": "The excitable gap",
-      "role": "key",
-      "rows": [
-       14
-      ]
      }
     ],
     "idea": "Slow conduction gives the initially activated tissue time to regain excitability. Its reactivation allows the impulse to keep propagating."
@@ -4302,6 +4302,13 @@ const ITEMS = {
     "task": "What typically accounts for these symptoms?",
     "options": [
      {
+      "t": "An increased ventricular response",
+      "role": "key",
+      "rows": [
+       19
+      ]
+     },
+     {
       "t": "Formation of a surgical scar",
       "role": "elsewhere",
       "rows": [
@@ -4309,13 +4316,6 @@ const ITEMS = {
        19
       ],
       "why": "An atypical circuit can activate around a surgical scar. The increased ventricular response typically explains the symptoms."
-     },
-     {
-      "t": "An increased ventricular response",
-      "role": "key",
-      "rows": [
-       19
-      ]
      },
      {
       "t": "Prolongation of the ECG P wave",
@@ -4338,13 +4338,6 @@ const ITEMS = {
     "task": "Which feature should be used to identify the rhythm?",
     "options": [
      {
-      "t": "The pattern of atrial activity",
-      "role": "key",
-      "rows": [
-       22
-      ]
-     },
-     {
       "t": "The regularity of the ventricular rhythm",
       "role": "do not",
       "rows": [
@@ -4359,6 +4352,13 @@ const ITEMS = {
        22
       ],
       "why": "Different degrees of atrioventricular block can affect the ventricular rate. Diagnosis should be based on atrial activity."
+     },
+     {
+      "t": "The pattern of atrial activity",
+      "role": "key",
+      "rows": [
+       22
+      ]
      }
     ],
     "idea": "Use atrial ECG activity to identify atrial flutter. Different degrees of atrioventricular block can make the ventricular rate irregular."
@@ -4380,19 +4380,19 @@ const ITEMS = {
       "why": "The ECG in atypical atrial flutter has uniform flutter waves and absent P waves."
      },
      {
+      "t": "Uniform flutter waves with an isoelectric line",
+      "role": "key",
+      "rows": [
+       21
+      ]
+     },
+     {
       "t": "Normal P waves without any flutter waves",
       "role": "do not",
       "rows": [
        21
       ],
       "why": "Atypical atrial flutter shows flutter waves and absent P waves. An isoelectric line may appear if conduction is significantly delayed."
-     },
-     {
-      "t": "Uniform flutter waves with an isoelectric line",
-      "role": "key",
-      "rows": [
-       21
-      ]
      }
     ],
     "idea": "An isoelectric line can appear in atypical atrial flutter if conduction is significantly delayed. Flutter waves are uniform and P waves are absent."
@@ -4406,19 +4406,19 @@ const ITEMS = {
     "task": "What did previous studies find?",
     "options": [
      {
-      "t": "Lower rates than in atrial fibrillation but higher than in healthy people",
-      "role": "key",
-      "rows": [
-       5
-      ]
-     },
-     {
       "t": "Lower rates than in both atrial fibrillation and healthy people",
       "role": "do not",
       "rows": [
        5
       ],
       "why": "Reported rates were lower than with atrial fibrillation but higher than in healthy people without a cardiac arrhythmia."
+     },
+     {
+      "t": "Lower rates than in atrial fibrillation but higher than in healthy people",
+      "role": "key",
+      "rows": [
+       5
+      ]
      },
      {
       "t": "Higher rates than in both atrial fibrillation and healthy people",
@@ -4627,19 +4627,19 @@ const ITEMS = {
     "task": "What is the most appropriate treatment?",
     "options": [
      {
+      "t": "Tamsulosin",
+      "role": "key",
+      "rows": [
+       11
+      ]
+     },
+     {
       "t": "Finasteride",
       "role": "elsewhere",
       "rows": [
        11
       ],
       "why": "Finasteride helps stop the prostate growing in those at high risk of their condition getting worse; tamsulosin helps a person pee."
-     },
-     {
-      "t": "Tamsulosin",
-      "role": "key",
-      "rows": [
-       11
-      ]
      },
      {
       "t": "A urinary catheter",
@@ -4677,13 +4677,6 @@ const ITEMS = {
     "task": "What is the most appropriate advice?",
     "options": [
      {
-      "t": "Urgent GP or NHS 111 help now",
-      "role": "key",
-      "rows": [
-       6
-      ]
-     },
-     {
       "t": "Try lifestyle changes first",
       "role": "elsewhere",
       "rows": [
@@ -4717,6 +4710,13 @@ const ITEMS = {
        11
       ],
       "why": "Finasteride helps stop the prostate growing; not passing urine at all needs urgent help."
+     },
+     {
+      "t": "Urgent GP or NHS 111 help now",
+      "role": "key",
+      "rows": [
+       6
+      ]
      }
     ],
     "idea": "A person with symptoms of an enlarged prostate who cannot pass urine at all should ask for an urgent GP appointment or get help from NHS 111."
@@ -4775,19 +4775,19 @@ const ITEMS = {
       "why": "Medicine should not be stopped unless a doctor says so, even when feeling better."
      },
      {
-      "t": "Keep taking it unless a doctor says to stop",
-      "role": "key",
-      "rows": [
-       16
-      ]
-     },
-     {
       "t": "Stop now, as the mood episode is over",
       "role": "do not",
       "rows": [
        16
       ],
       "why": "People with bipolar disorder should not stop their medicine unless a doctor says so, even if they feel better."
+     },
+     {
+      "t": "Keep taking it unless a doctor says to stop",
+      "role": "key",
+      "rows": [
+       16
+      ]
      }
     ],
     "idea": "In bipolar disorder, medicine is not stopped unless a doctor says so, even when the person feels better."
@@ -4809,6 +4809,13 @@ const ITEMS = {
       "why": "Mania is the name for a severe high mood; a mild high is hypomania."
      },
      {
+      "t": "Hypomania",
+      "role": "key",
+      "rows": [
+       5
+      ]
+     },
+     {
       "t": "A stable time",
       "role": "elsewhere",
       "rows": [
@@ -4816,13 +4823,6 @@ const ITEMS = {
        6
       ],
       "why": "Stable times are times without symptoms; more energy, less need for sleep and racing thoughts are high mood symptoms."
-     },
-     {
-      "t": "Hypomania",
-      "role": "key",
-      "rows": [
-       5
-      ]
      }
     ],
     "idea": "A high mood in bipolar disorder is called mania when severe and hypomania when mild."
@@ -4835,6 +4835,13 @@ const ITEMS = {
     "stem": "A woman with bipolar disorder on long-term medicine tells you she is planning a pregnancy next year.",
     "task": "What should she do?",
     "options": [
+     {
+      "t": "Talk to her doctor about her medicines",
+      "role": "key",
+      "rows": [
+       17
+      ]
+     },
      {
       "t": "Carry on as usual and raise it once pregnant",
       "role": "do not",
@@ -4851,13 +4858,6 @@ const ITEMS = {
        17
       ],
       "why": "Medicine should not be stopped unless a doctor says so; she should talk to her doctor because some medicines are not safe in pregnancy."
-     },
-     {
-      "t": "Talk to her doctor about her medicines",
-      "role": "key",
-      "rows": [
-       17
-      ]
      }
     ],
     "idea": "Some bipolar medicines are not safe in pregnancy, so anyone pregnant or planning a pregnancy should talk to their doctor."
@@ -4936,19 +4936,19 @@ const ITEMS = {
       "why": "Difficulty breathing, such as grunting or the tummy sucking under the ribs, needs a 999 call."
      },
      {
-      "t": "Call 999 now",
-      "role": "key",
-      "rows": [
-       8
-      ]
-     },
-     {
       "t": "Keep caring for him at home",
       "role": "do not",
       "rows": [
        8
       ],
       "why": "Grunting or the tummy sucking under the ribs is difficulty breathing, and parents should call 999."
+     },
+     {
+      "t": "Call 999 now",
+      "role": "key",
+      "rows": [
+       8
+      ]
      }
     ],
     "idea": "In bronchiolitis, difficulty breathing such as grunting or the tummy sucking under the ribs means calling 999."
@@ -4961,6 +4961,13 @@ const ITEMS = {
     "stem": "Four babies on a ward round all have bronchiolitis.",
     "task": "Which one is at higher risk of serious illness?",
     "options": [
+     {
+      "t": "A baby born very prematurely",
+      "role": "key",
+      "rows": [
+       5
+      ]
+     },
      {
       "t": "A baby born at term with no other conditions",
       "role": "elsewhere",
@@ -4976,13 +4983,6 @@ const ITEMS = {
        5
       ],
       "why": "Higher risk groups are babies born very prematurely and those with a heart or lung condition or a weakened immune system."
-     },
-     {
-      "t": "A baby born very prematurely",
-      "role": "key",
-      "rows": [
-       5
-      ]
      }
     ],
     "idea": "Children born very prematurely, or with a heart or lung condition or a weakened immune system, are at higher risk of serious bronchiolitis."
@@ -5043,19 +5043,19 @@ const ITEMS = {
     "task": "What must he do about driving?",
     "options": [
      {
+      "t": "Tell the DVLA about his vision",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     },
+     {
       "t": "Keep driving, as cataracts are very common",
       "role": "do not",
       "rows": [
        9
       ],
       "why": "People with cataracts must tell the DVLA if their vision fails the minimum driving standards."
-     },
-     {
-      "t": "Tell the DVLA about his vision",
-      "role": "key",
-      "rows": [
-       9
-      ]
      },
      {
       "t": "Keep driving until his cataract surgery",
@@ -5085,19 +5085,19 @@ const ITEMS = {
       "why": "After cataract surgery the patient should go home the same day."
      },
      {
-      "t": "Local anaesthetic and home the same day",
-      "role": "key",
-      "rows": [
-       7
-      ]
-     },
-     {
       "t": "General anaesthetic and an overnight stay",
       "role": "elsewhere",
       "rows": [
        7
       ],
       "why": "Cataract surgery uses local anaesthesia so the patient is awake, and the patient should go home the same day."
+     },
+     {
+      "t": "Local anaesthetic and home the same day",
+      "role": "key",
+      "rows": [
+       7
+      ]
      }
     ],
     "idea": "Cataract surgery uses local anaesthesia, so the patient is awake and feels no pain, and should go home the same day."
@@ -5111,19 +5111,19 @@ const ITEMS = {
     "task": "What is a possible cause?",
     "options": [
      {
-      "t": "Posterior capsule opacification",
-      "role": "key",
-      "rows": [
-       16
-      ]
-     },
-     {
       "t": "The removed cloudy lens growing back",
       "role": "elsewhere",
       "rows": [
        7
       ],
       "why": "In cataract surgery an artificial lens replaces the cloudy one."
+     },
+     {
+      "t": "Posterior capsule opacification",
+      "role": "key",
+      "rows": [
+       16
+      ]
      },
      {
       "t": "The dilating drops from the operation",
@@ -5182,13 +5182,6 @@ const ITEMS = {
     "task": "What is the most appropriate action now?",
     "options": [
      {
-      "t": "Call 999 or go to A&E",
-      "role": "key",
-      "rows": [
-       14
-      ]
-     },
-     {
       "t": "Long-term low-dose antibiotics",
       "role": "elsewhere",
       "rows": [
@@ -5204,6 +5197,13 @@ const ITEMS = {
        11
       ],
       "why": "Compression stockings should be avoided until recovered."
+     },
+     {
+      "t": "Call 999 or go to A&E",
+      "role": "key",
+      "rows": [
+       14
+      ]
      },
      {
       "t": "Raise the leg and take paracetamol",
@@ -5243,13 +5243,6 @@ const ITEMS = {
       "why": "Cellulitis does not spread from person to person because it affects deeper skin layers."
      },
      {
-      "t": "Raise the leg on a pillow or chair",
-      "role": "key",
-      "rows": [
-       11
-      ]
-     },
-     {
       "t": "Wear a compression stocking",
       "role": "do not",
       "rows": [
@@ -5264,6 +5257,13 @@ const ITEMS = {
        11
       ],
       "why": "She should move the nearby joint, such as the ankle, regularly to avoid stiffness."
+     },
+     {
+      "t": "Raise the leg on a pillow or chair",
+      "role": "key",
+      "rows": [
+       11
+      ]
      },
      {
       "t": "Drink less to reduce the swelling",
@@ -5381,6 +5381,13 @@ const ITEMS = {
     "task": "Which answer is most accurate?",
     "options": [
      {
+      "t": "It can lead to pelvic inflammatory disease and infertility",
+      "role": "key",
+      "rows": [
+       15
+      ]
+     },
+     {
       "t": "It clears up on its own within weeks",
       "role": "elsewhere",
       "rows": [
@@ -5388,13 +5395,6 @@ const ITEMS = {
        15
       ],
       "why": "Untreated chlamydia can cause serious health problems, including pelvic inflammatory disease."
-     },
-     {
-      "t": "It can lead to pelvic inflammatory disease and infertility",
-      "role": "key",
-      "rows": [
-       15
-      ]
      },
      {
       "t": "It mainly causes long-term high blood pressure",
@@ -5491,6 +5491,13 @@ const ITEMS = {
       "why": "Sudden severe tummy pain spreading to the back or right shoulder, or with vomiting, needs 999 or A&E."
      },
      {
+      "t": "Call 999 or go to A&E",
+      "role": "key",
+      "rows": [
+       6
+      ]
+     },
+     {
       "t": "Try a low-fat diet for a week",
       "role": "do not",
       "rows": [
@@ -5498,13 +5505,6 @@ const ITEMS = {
        12
       ],
       "why": "These symptoms need 999 or A&E; a low-fat diet may not help."
-     },
-     {
-      "t": "Call 999 or go to A&E",
-      "role": "key",
-      "rows": [
-       6
-      ]
      }
     ],
     "idea": "Sudden severe tummy pain spreading to the back or right shoulder, or with vomiting or yellow skin or eyes, needs 999 or A&E."
@@ -5553,19 +5553,19 @@ const ITEMS = {
     "task": "Which term fits best?",
     "options": [
      {
+      "t": "Acalculous cholecystitis",
+      "role": "key",
+      "rows": [
+       11
+      ]
+     },
+     {
       "t": "Gallbladder rupture",
       "role": "elsewhere",
       "rows": [
        9
       ],
       "why": "A rupture of the gallbladder wall is a complication; inflammation without gallstones is acalculous cholecystitis."
-     },
-     {
-      "t": "Acalculous cholecystitis",
-      "role": "key",
-      "rows": [
-       11
-      ]
      },
      {
       "t": "A gallbladder abscess",
@@ -5653,6 +5653,13 @@ const ITEMS = {
       "why": "Excess blood glucose can damage the filters in diabetes. High blood pressure can strain the kidneys' small blood vessels over time."
      },
      {
+      "t": "By putting strain over time on small kidney blood vessels",
+      "role": "key",
+      "rows": [
+       6
+      ]
+     },
+     {
       "t": "By depositing fat in the vessels supplying the kidneys",
       "role": "elsewhere",
       "rows": [
@@ -5660,13 +5667,6 @@ const ITEMS = {
        8
       ],
       "why": "Fatty deposits are a mechanism linked to high cholesterol. High blood pressure puts strain on small vessels within the kidneys."
-     },
-     {
-      "t": "By putting strain over time on small kidney blood vessels",
-      "role": "key",
-      "rows": [
-       6
-      ]
      }
     ],
     "idea": "High blood pressure can contribute to CKD by putting strain on the kidneys' small vessels over time and preventing the kidneys from working properly."
@@ -5679,13 +5679,6 @@ const ITEMS = {
     "stem": "A patient has chronic kidney disease due to repeated blockage of urine flow.",
     "task": "Which finding in the history could account for that blockage?",
     "options": [
-     {
-      "t": "Kidney stones that keep coming back",
-      "role": "key",
-      "rows": [
-       12
-      ]
-     },
      {
       "t": "A history of kidney infection",
       "role": "elsewhere",
@@ -5703,6 +5696,13 @@ const ITEMS = {
        12
       ],
       "why": "An inherited polycystic kidney condition can cause CKD. Recurrent kidney stones are a possible explanation for the blockage in this case."
+     },
+     {
+      "t": "Kidney stones that keep coming back",
+      "role": "key",
+      "rows": [
+       12
+      ]
      }
     ],
     "idea": "Blockages of urine flow can lead to CKD. Repeated kidney stones or an enlarged prostate can account for this type of damage."
@@ -5716,6 +5716,13 @@ const ITEMS = {
     "task": "Which exposure can contribute to the kidney disease?",
     "options": [
      {
+      "t": "Regular use of an NSAID over a long period",
+      "role": "key",
+      "rows": [
+       13
+      ]
+     },
+     {
       "t": "Treatment to lower high blood pressure",
       "role": "elsewhere",
       "rows": [
@@ -5723,13 +5730,6 @@ const ITEMS = {
        17
       ],
       "why": "Medicines for high blood pressure are part of CKD care. Long-term regular use of certain medicines such as NSAIDs can cause CKD."
-     },
-     {
-      "t": "Regular use of an NSAID over a long period",
-      "role": "key",
-      "rows": [
-       13
-      ]
      },
      {
       "t": "Treatment to lower high cholesterol",
@@ -5752,6 +5752,14 @@ const ITEMS = {
     "task": "What does feeling well mean in this setting?",
     "options": [
      {
+      "t": "Early kidney disease can be found before symptoms occur",
+      "role": "key",
+      "rows": [
+       3,
+       5
+      ]
+     },
+     {
       "t": "Blood in the urine is needed before kidney disease is possible",
       "role": "do not",
       "rows": [
@@ -5768,14 +5776,6 @@ const ITEMS = {
        4
       ],
       "why": "Early kidney disease usually has no symptoms. Swelling can occur in more advanced kidney disease."
-     },
-     {
-      "t": "Early kidney disease can be found before symptoms occur",
-      "role": "key",
-      "rows": [
-       3,
-       5
-      ]
      }
     ],
     "idea": "Early kidney disease usually has no symptoms. A blood or urine test done for another reason may be how a possible kidney problem is first found."
@@ -5832,13 +5832,6 @@ const ITEMS = {
       "why": "Erythropoietin synthesis can be inappropriately low in CKD-associated anaemia."
      },
      {
-      "t": "Inappropriately low erythropoietin production",
-      "role": "key",
-      "rows": [
-       21
-      ]
-     },
-     {
       "t": "Abnormal parathyroid hormone metabolism",
       "role": "elsewhere",
       "rows": [
@@ -5846,6 +5839,13 @@ const ITEMS = {
        21
       ],
       "why": "Parathyroid hormone abnormalities can be part of CKD-mineral bone disorder. Low erythropoietin synthesis can contribute to anaemia."
+     },
+     {
+      "t": "Inappropriately low erythropoietin production",
+      "role": "key",
+      "rows": [
+       21
+      ]
      }
     ],
     "idea": "Inappropriately low erythropoietin production by failing kidneys contributes to anaemia in CKD, along with other factors such as iron deficiency, inflammation and uraemic toxins."
@@ -5859,19 +5859,19 @@ const ITEMS = {
     "task": "Which treatment replicates some kidney functions?",
     "options": [
      {
-      "t": "A course of dialysis",
-      "role": "key",
-      "rows": [
-       17
-      ]
-     },
-     {
       "t": "Medicine to lower cholesterol",
       "role": "elsewhere",
       "rows": [
        17
       ],
       "why": "Cholesterol medicines treat an associated problem. Dialysis replicates some kidney functions."
+     },
+     {
+      "t": "A course of dialysis",
+      "role": "key",
+      "rows": [
+       17
+      ]
      },
      {
       "t": "Medicine to lower blood pressure",
@@ -6080,15 +6080,6 @@ const ITEMS = {
     "task": "Which pair of changes does this describe?",
     "options": [
      {
-      "t": "Bronchitis in the first person and emphysema in the second",
-      "role": "key",
-      "rows": [
-       2,
-       4,
-       5
-      ]
-     },
-     {
       "t": "Emphysema in the first person and bronchitis in the second",
       "role": "do not",
       "rows": [
@@ -6107,6 +6098,15 @@ const ITEMS = {
        5
       ],
       "why": "The air sac destruction describes emphysema. The mucus-related airway narrowing describes bronchitis."
+     },
+     {
+      "t": "Bronchitis in the first person and emphysema in the second",
+      "role": "key",
+      "rows": [
+       2,
+       4,
+       5
+      ]
      }
     ],
     "idea": "Bronchitis can narrow the airways by increasing mucus production. Emphysema damages the air sacs and reduces lung function."
@@ -6225,6 +6225,13 @@ const ITEMS = {
     "task": "How does this change fit COPD?",
     "options": [
      {
+      "t": "The infection can trigger a flare-up",
+      "role": "key",
+      "rows": [
+       11
+      ]
+     },
+     {
       "t": "A chest infection excludes a COPD flare-up as the explanation",
       "role": "do not",
       "rows": [
@@ -6241,13 +6248,6 @@ const ITEMS = {
        11
       ],
       "why": "COPD symptoms usually worsen gradually over time. A chest infection can trigger a period of worsening symptoms."
-     },
-     {
-      "t": "The infection can trigger a flare-up",
-      "role": "key",
-      "rows": [
-       11
-      ]
      }
     ],
     "idea": "A COPD flare-up is a period when symptoms may worsen. Chest infection is one possible trigger."
@@ -6261,13 +6261,6 @@ const ITEMS = {
     "task": "Which action is advised?",
     "options": [
      {
-      "t": "Ask for an urgent GP appointment or get help from NHS 111",
-      "role": "key",
-      "rows": [
-       19
-      ]
-     },
-     {
       "t": "Use a chest-infection rescue pack without seeking help",
       "role": "elsewhere",
       "rows": [
@@ -6275,6 +6268,13 @@ const ITEMS = {
        19
       ],
       "why": "A rescue pack may be provided for a chest infection. Worsened breathlessness is a reason to seek urgent help."
+     },
+     {
+      "t": "Ask for an urgent GP appointment or get help from NHS 111",
+      "role": "key",
+      "rows": [
+       19
+      ]
      },
      {
       "t": "Wait to discuss it at the next routine GP appointment",
@@ -6623,19 +6623,19 @@ const ITEMS = {
       "why": "Injury to the vessel lining is a different component of the triad."
      },
      {
-      "t": "Blood flow stasis",
-      "role": "key",
-      "rows": [
-       4
-      ]
-     },
-     {
       "t": "Hypercoagulability",
       "role": "elsewhere",
       "rows": [
        4
       ],
       "why": "Hypercoagulability concerns clotting tendency. The change in the scenario is slowing of blood flow."
+     },
+     {
+      "t": "Blood flow stasis",
+      "role": "key",
+      "rows": [
+       4
+      ]
      }
     ],
     "idea": "Blood flow stasis is one of the three components of Virchow’s triad."
@@ -6691,19 +6691,19 @@ const ITEMS = {
       "why": "Pain rarely affects both legs."
      },
      {
-      "t": "One calf or thigh",
-      "role": "key",
-      "rows": [
-       5
-      ]
-     },
-     {
       "t": "One arm with a local clot",
       "role": "elsewhere",
       "rows": [
        7
       ],
       "why": "An arm clot sometimes causes local symptoms. The question concerns leg DVT."
+     },
+     {
+      "t": "One calf or thigh",
+      "role": "key",
+      "rows": [
+       5
+      ]
      }
     ],
     "idea": "The pain usually affects one leg and is usually felt in the calf or thigh."
@@ -6716,6 +6716,13 @@ const ITEMS = {
     "stem": "A person with brown skin has new painful leg swelling and a clinician suspects DVT.",
     "task": "Which additional finding can be harder to see?",
     "options": [
+     {
+      "t": "A change in skin colour",
+      "role": "key",
+      "rows": [
+       6
+      ]
+     },
      {
       "t": "Swelling of superficial veins",
       "role": "elsewhere",
@@ -6732,13 +6739,6 @@ const ITEMS = {
        6
       ],
       "why": "Swelling can occur, but the reduced visibility described in the statement concerns skin colour changes."
-     },
-     {
-      "t": "A change in skin colour",
-      "role": "key",
-      "rows": [
-       6
-      ]
      }
     ],
     "idea": "Red, blue or darkened skin around the painful area can be harder to see on brown or black skin."
@@ -6828,19 +6828,19 @@ const ITEMS = {
       "why": "It is one of the distal calf veins."
      },
      {
+      "t": "The popliteal vein",
+      "role": "key",
+      "rows": [
+       3
+      ]
+     },
+     {
       "t": "The anterior tibial vein",
       "role": "elsewhere",
       "rows": [
        3
       ],
       "why": "It is one of the distal calf veins."
-     },
-     {
-      "t": "The popliteal vein",
-      "role": "key",
-      "rows": [
-       3
-      ]
      }
     ],
     "idea": "Proximal DVT is far more likely to embolise than DVT confined to the distal calf veins."
@@ -6862,19 +6862,19 @@ const ITEMS = {
       "why": "DVT can mimic cellulitis through erythema. Persistent pain and swelling despite anticoagulation is linked to risk of post-thrombotic syndrome."
      },
      {
+      "t": "Post-thrombotic syndrome",
+      "role": "key",
+      "rows": [
+       22
+      ]
+     },
+     {
       "t": "A pulmonary embolism explaining the persistent swelling",
       "role": "elsewhere",
       "rows": [
        13
       ],
       "why": "Pulmonary embolism is clot travel to the lungs. The agreed statement on persistent symptoms identifies risk of post-thrombotic syndrome."
-     },
-     {
-      "t": "Post-thrombotic syndrome",
-      "role": "key",
-      "rows": [
-       22
-      ]
      }
     ],
     "idea": "People with persistent leg pain and swelling despite anticoagulation are at risk of post-thrombotic syndrome."
@@ -7065,6 +7065,13 @@ const ITEMS = {
     "task": "What is the most likely explanation?",
     "options": [
      {
+      "t": "Grief",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     },
+     {
       "t": "Depression",
       "role": "elsewhere",
       "rows": [
@@ -7072,13 +7079,6 @@ const ITEMS = {
        9
       ],
       "why": "Depression is low mood lasting weeks or months that affects daily life; her symptoms are improving with time after a loss."
-     },
-     {
-      "t": "Grief",
-      "role": "key",
-      "rows": [
-       9
-      ]
      },
      {
       "t": "Bipolar disorder",
@@ -7125,19 +7125,19 @@ const ITEMS = {
       "why": "Depression explains his low episodes, but episodes of excessively high mood with harmful behaviour point to bipolar disorder."
      },
      {
-      "t": "Bipolar disorder",
-      "role": "key",
-      "rows": [
-       8
-      ]
-     },
-     {
       "t": "Postnatal depression",
       "role": "elsewhere",
       "rows": [
        10
       ],
       "why": "Postnatal depression occurs after having a baby, and is low mood rather than mania."
+     },
+     {
+      "t": "Bipolar disorder",
+      "role": "key",
+      "rows": [
+       8
+      ]
      }
     ],
     "idea": "Bipolar disorder involves episodes of depression and episodes of excessively high mood (mania) that can involve harmful behaviour such as gambling or spending sprees."
@@ -7204,14 +7204,6 @@ const ITEMS = {
       "why": "Insulin is for people whose diabetes does not improve with metformin or other medicines."
      },
      {
-      "t": "Metformin together with an SGLT2 inhibitor",
-      "role": "key",
-      "rows": [
-       18,
-       14
-      ]
-     },
-     {
       "t": "A GLP1 agonist first",
       "role": "elsewhere",
       "rows": [
@@ -7219,6 +7211,14 @@ const ITEMS = {
        18
       ],
       "why": "A GLP1 agonist may be offered to people with obesity if other treatments cannot lower glucose."
+     },
+     {
+      "t": "Metformin together with an SGLT2 inhibitor",
+      "role": "key",
+      "rows": [
+       18,
+       14
+      ]
      }
     ],
     "idea": "People needing medicine for type 2 diabetes with no other serious conditions are usually offered metformin together with an SGLT2 inhibitor."
@@ -7248,13 +7248,6 @@ const ITEMS = {
       "why": "GLP1 agonists are for people with obesity when other treatments cannot lower glucose."
      },
      {
-      "t": "An SGLT2 inhibitor alone",
-      "role": "key",
-      "rows": [
-       19
-      ]
-     },
-     {
       "t": "Stop all diabetes medicines",
       "role": "do not",
       "rows": [
@@ -7262,6 +7255,13 @@ const ITEMS = {
        14
       ],
       "why": "She still needs treatment; an SGLT2 inhibitor alone is the usual option."
+     },
+     {
+      "t": "An SGLT2 inhibitor alone",
+      "role": "key",
+      "rows": [
+       19
+      ]
      },
      {
       "t": "Insulin straight away",
@@ -7292,19 +7292,19 @@ const ITEMS = {
       "why": "A hypo is blood glucose falling too low; his is above normal."
      },
      {
-      "t": "Prediabetes",
-      "role": "key",
-      "rows": [
-       12
-      ]
-     },
-     {
       "t": "Insulin resistance only",
       "role": "do not",
       "rows": [
        12
       ],
       "why": "Glucose above normal but below the diabetes level is called prediabetes, and it means a greater future risk."
+     },
+     {
+      "t": "Prediabetes",
+      "role": "key",
+      "rows": [
+       12
+      ]
      },
      {
       "t": "Type 2 diabetes",
@@ -7334,14 +7334,6 @@ const ITEMS = {
     "task": "What is the most appropriate advice?",
     "options": [
      {
-      "t": "Speak to a health professional before starting it",
-      "role": "key",
-      "rows": [
-       16,
-       22
-      ]
-     },
-     {
       "t": "Start an SGLT2 inhibitor with the diet",
       "role": "do not",
       "rows": [
@@ -7349,6 +7341,14 @@ const ITEMS = {
        18
       ],
       "why": "Medicines should not be added on her own; she should consult a professional first."
+     },
+     {
+      "t": "Speak to a health professional before starting it",
+      "role": "key",
+      "rows": [
+       16,
+       22
+      ]
      },
      {
       "t": "Stop her insulin before starting the diet",
@@ -7433,20 +7433,20 @@ const ITEMS = {
       "why": "Opioids such as codeine can cause constipation and raise the risk of bowel perforation."
      },
      {
-      "t": "Avoid both; paracetamol can be used",
-      "role": "key",
-      "rows": [
-       10,
-       8
-      ]
-     },
-     {
       "t": "Ibuprofen is fine, but avoid codeine",
       "role": "do not",
       "rows": [
        10
       ],
       "why": "NSAIDs such as ibuprofen can cause stomach problems and raise the risk of bowel perforation."
+     },
+     {
+      "t": "Avoid both; paracetamol can be used",
+      "role": "key",
+      "rows": [
+       10,
+       8
+      ]
      }
     ],
     "idea": "People with diverticular disease should not take NSAIDs or opioids such as codeine; painkillers such as paracetamol can help."
@@ -7468,19 +7468,19 @@ const ITEMS = {
       "why": "Diverticulitis is infection or inflammation of the bowel with diverticula, with symptoms such as severe pain and fever."
      },
      {
+      "t": "Diverticulosis",
+      "role": "key",
+      "rows": [
+       3
+      ]
+     },
+     {
       "t": "Diverticular disease",
       "role": "elsewhere",
       "rows": [
        4
       ],
       "why": "Diverticular disease is diverticula with symptoms, such as lower left tummy pain."
-     },
-     {
-      "t": "Diverticulosis",
-      "role": "key",
-      "rows": [
-       3
-      ]
      }
     ],
     "idea": "Diverticulosis is having diverticula that cause no symptoms; most people get some diverticula as they get older."
@@ -7493,6 +7493,13 @@ const ITEMS = {
     "stem": "A man with diverticulitis becomes confused, breathes fast and has blotchy skin.",
     "task": "What should happen now?",
     "options": [
+     {
+      "t": "Call 999 or go to A&E",
+      "role": "key",
+      "rows": [
+       14
+      ]
+     },
      {
       "t": "Finish his antibiotics and rest",
       "role": "do not",
@@ -7508,13 +7515,6 @@ const ITEMS = {
        14
       ],
       "why": "Signs of sepsis need a 999 call or A&E."
-     },
-     {
-      "t": "Call 999 or go to A&E",
-      "role": "key",
-      "rows": [
-       14
-      ]
      }
     ],
     "idea": "Confusion, pale or blotchy skin, a very high or low temperature, or fast breathing could be sepsis, which needs 999 or A&E."
@@ -7595,13 +7595,6 @@ const ITEMS = {
     "task": "What is the most likely diagnosis?",
     "options": [
      {
-      "t": "ARFID",
-      "role": "key",
-      "rows": [
-       6
-      ]
-     },
-     {
       "t": "Bulimia",
       "role": "elsewhere",
       "rows": [
@@ -7617,6 +7610,13 @@ const ITEMS = {
        6
       ],
       "why": "OSFED is for symptoms that do not exactly fit a specific eating disorder; avoiding foods after choking, without weight or shape beliefs, fits ARFID."
+     },
+     {
+      "t": "ARFID",
+      "role": "key",
+      "rows": [
+       6
+      ]
      },
      {
       "t": "Binge eating disorder",
@@ -7655,13 +7655,6 @@ const ITEMS = {
       "why": "Anorexia is controlling weight by eating too little or over-exercising; she loses control over how much she eats, then acts to avoid weight gain."
      },
      {
-      "t": "Bulimia",
-      "role": "key",
-      "rows": [
-       4
-      ]
-     },
-     {
       "t": "Binge eating disorder",
       "role": "elsewhere",
       "rows": [
@@ -7677,6 +7670,13 @@ const ITEMS = {
        5
       ],
       "why": "OSFED is for symptoms that do not exactly fit a specific eating disorder; losing control then acting to avoid weight gain fits bulimia."
+     },
+     {
+      "t": "Bulimia",
+      "role": "key",
+      "rows": [
+       4
+      ]
      },
      {
       "t": "ARFID",
@@ -7743,6 +7743,13 @@ const ITEMS = {
       "why": "It is commonly diagnosed from puberty to the menopause."
      },
      {
+      "t": "Its symptoms resemble other conditions such as IBS",
+      "role": "key",
+      "rows": [
+       10
+      ]
+     },
+     {
       "t": "A single blood test misses it at first",
       "role": "elsewhere",
       "rows": [
@@ -7750,13 +7757,6 @@ const ITEMS = {
        12
       ],
       "why": "Laparoscopy can confirm the diagnosis; it takes time because symptoms resemble adenomyosis, fibroids, PID and IBS."
-     },
-     {
-      "t": "Its symptoms resemble other conditions such as IBS",
-      "role": "key",
-      "rows": [
-       10
-      ]
      }
     ],
     "idea": "Diagnosing endometriosis can take a long time because its symptoms resemble adenomyosis, fibroids, pelvic inflammatory disease and irritable bowel syndrome."
@@ -7769,13 +7769,6 @@ const ITEMS = {
     "stem": "A woman with endometriosis wants a baby soon. She asks whether the combined pill could help her pain.",
     "task": "Which advice fits best?",
     "options": [
-     {
-      "t": "It is not given to someone trying to get pregnant",
-      "role": "key",
-      "rows": [
-       16
-      ]
-     },
      {
       "t": "It will help her to get pregnant much sooner",
       "role": "do not",
@@ -7792,6 +7785,13 @@ const ITEMS = {
        14
       ],
       "why": "There is no cure; treatment helps manage symptoms such as pain."
+     },
+     {
+      "t": "It is not given to someone trying to get pregnant",
+      "role": "key",
+      "rows": [
+       16
+      ]
      }
     ],
     "idea": "Hormone treatment for endometriosis is not given to someone trying to get pregnant."
@@ -7805,6 +7805,13 @@ const ITEMS = {
     "task": "Which test can confirm the diagnosis?",
     "options": [
      {
+      "t": "Laparoscopy, a camera through a small cut",
+      "role": "key",
+      "rows": [
+       12
+      ]
+     },
+     {
       "t": "A blood test for endometriosis cells",
       "role": "elsewhere",
       "rows": [
@@ -7812,13 +7819,6 @@ const ITEMS = {
        12
       ],
       "why": "Blood tests may be done, but laparoscopy can confirm the diagnosis."
-     },
-     {
-      "t": "Laparoscopy, a camera through a small cut",
-      "role": "key",
-      "rows": [
-       12
-      ]
      },
      {
       "t": "A urine test at the time of a period",
@@ -7905,14 +7905,6 @@ const ITEMS = {
       "why": "Valproate must not be prescribed to women able to have children unless the Pregnancy Prevention Programme conditions are followed."
      },
      {
-      "t": "Keep taking the medicine and contact her specialist team straight away",
-      "role": "key",
-      "rows": [
-       19,
-       15
-      ]
-     },
-     {
       "t": "Halve the dose of the medicine until she sees her specialist",
       "role": "do not",
       "rows": [
@@ -7937,6 +7929,14 @@ const ITEMS = {
        19
       ],
       "why": "She should continue her medicine while her specialist team reviews treatment, not stop it on her own."
+     },
+     {
+      "t": "Keep taking the medicine and contact her specialist team straight away",
+      "role": "key",
+      "rows": [
+       19,
+       15
+      ]
      }
     ],
     "idea": "A person taking epilepsy medicine who finds out they are pregnant should continue taking their medicine and contact their specialist team straight away for a treatment review."
@@ -7948,13 +7948,6 @@ const ITEMS = {
     "stem": "A 42-year-old delivery driver is brought to the emergency department after collapsing at home with stiffening and shaking of all four limbs, witnessed by his partner. He has never had a seizure before. He is now fully recovered and asks whether he can drive his van to work tomorrow.",
     "task": "What is the most appropriate advice about driving?",
     "options": [
-     {
-      "t": "Stop driving and tell the DVLA",
-      "role": "key",
-      "rows": [
-       17
-      ]
-     },
      {
       "t": "Keep driving once an anti-seizure medicine is started",
       "role": "do not",
@@ -7980,6 +7973,13 @@ const ITEMS = {
        11
       ],
       "why": "Anyone who has had any seizure must stop driving and tell the DVLA, whether or not epilepsy is later diagnosed."
+     },
+     {
+      "t": "Stop driving and tell the DVLA",
+      "role": "key",
+      "rows": [
+       17
+      ]
      },
      {
       "t": "Drive only if his EEG is normal",
@@ -8010,6 +8010,13 @@ const ITEMS = {
       "why": "An atonic seizure is a sudden loss of muscle tone with quick recovery, not repeated seizures without recovery."
      },
      {
+      "t": "Status epilepticus",
+      "role": "key",
+      "rows": [
+       18
+      ]
+     },
+     {
       "t": "Febrile seizure",
       "role": "elsewhere",
       "rows": [
@@ -8026,13 +8033,6 @@ const ITEMS = {
        18
       ],
       "why": "A focal seizure causes unusual feelings, sensations or movements; seizures without recovery between them are status epilepticus."
-     },
-     {
-      "t": "Status epilepticus",
-      "role": "key",
-      "rows": [
-       18
-      ]
      },
      {
       "t": "Absence seizure",
@@ -8054,6 +8054,13 @@ const ITEMS = {
     "task": "What must happen before valproate can be prescribed for her?",
     "options": [
      {
+      "t": "The Pregnancy Prevention Programme conditions are followed",
+      "role": "key",
+      "rows": [
+       24
+      ]
+     },
+     {
       "t": "A trial of a specialist ketogenic diet has failed",
       "role": "elsewhere",
       "rows": [
@@ -8070,13 +8077,6 @@ const ITEMS = {
        24
       ],
       "why": "Vagus nerve stimulation is rarely needed; the condition for valproate is the Pregnancy Prevention Programme."
-     },
-     {
-      "t": "The Pregnancy Prevention Programme conditions are followed",
-      "role": "key",
-      "rows": [
-       24
-      ]
      },
      {
       "t": "Genetic testing shows the cause of her epilepsy",
@@ -8123,6 +8123,13 @@ const ITEMS = {
       "why": "Focal seizures cause unusual feelings, sensations or movements; brief loss of awareness alone fits an absence."
      },
      {
+      "t": "Absence seizure",
+      "role": "key",
+      "rows": [
+       12
+      ]
+     },
+     {
       "t": "Febrile seizure",
       "role": "elsewhere",
       "rows": [
@@ -8137,13 +8144,6 @@ const ITEMS = {
        12
       ],
       "why": "Tonic-clonic seizures cause unconsciousness with stiffness and shaking, which she does not have."
-     },
-     {
-      "t": "Absence seizure",
-      "role": "key",
-      "rows": [
-       12
-      ]
      }
     ],
     "idea": "Absence seizures cause a brief loss of awareness."
@@ -8223,6 +8223,13 @@ const ITEMS = {
     "task": "What is the most appropriate advice?",
     "options": [
      {
+      "t": "Keep him safe without moving or restraining him",
+      "role": "key",
+      "rows": [
+       7
+      ]
+     },
+     {
       "t": "Drive him straight to A&E",
       "role": "do not",
       "rows": [
@@ -8237,13 +8244,6 @@ const ITEMS = {
        7
       ],
       "why": "Carers should not move or restrain the child."
-     },
-     {
-      "t": "Keep him safe without moving or restraining him",
-      "role": "key",
-      "rows": [
-       7
-      ]
      },
      {
       "t": "Put something in his mouth to protect his tongue",
@@ -8272,13 +8272,6 @@ const ITEMS = {
     "task": "What is the most accurate explanation?",
     "options": [
      {
-      "t": "Febrile seizures differ from epilepsy, and later epilepsy is rare",
-      "role": "key",
-      "rows": [
-       13
-      ]
-     },
-     {
       "t": "Febrile seizures are an early form of epilepsy",
       "role": "do not",
       "rows": [
@@ -8302,6 +8295,13 @@ const ITEMS = {
        12
       ],
       "why": "Febrile seizures cannot be prevented."
+     },
+     {
+      "t": "Febrile seizures differ from epilepsy, and later epilepsy is rare",
+      "role": "key",
+      "rows": [
+       13
+      ]
      },
      {
       "t": "She will need a medicine to stop further seizures",
@@ -8332,13 +8332,6 @@ const ITEMS = {
       "why": "In one study a positive CT was rare in children with febrile seizures and a normal examination; she needs hospital assessment."
      },
      {
-      "t": "Hospital assessment, with a possible brief stay",
-      "role": "key",
-      "rows": [
-       8
-      ]
-     },
-     {
       "t": "Send home without any assessment",
       "role": "do not",
       "rows": [
@@ -8363,6 +8356,13 @@ const ITEMS = {
        11
       ],
       "why": "Most febrile seizures need no treatment; a seizure medicine is prescribed only very rarely, for repeated seizures."
+     },
+     {
+      "t": "Hospital assessment, with a possible brief stay",
+      "role": "key",
+      "rows": [
+       8
+      ]
      }
     ],
     "idea": "Most febrile seizures do not need treatment, but after a first febrile seizure the child needs hospital assessment and may need a brief stay."
@@ -8402,20 +8402,20 @@ const ITEMS = {
     "task": "What is the most appropriate next step?",
     "options": [
      {
-      "t": "Add tablets or insulin injections",
-      "role": "key",
-      "rows": [
-       16,
-       15
-      ]
-     },
-     {
       "t": "Stop checking her blood sugar at home",
       "role": "do not",
       "rows": [
        15
       ],
       "why": "A testing kit is given so treatment can be monitored."
+     },
+     {
+      "t": "Add tablets or insulin injections",
+      "role": "key",
+      "rows": [
+       16,
+       15
+      ]
      },
      {
       "t": "Stop the daily walks, as they have not worked",
@@ -8463,14 +8463,6 @@ const ITEMS = {
       "why": "Activity helps lower blood sugar; she needs a diabetes check before pregnancy."
      },
      {
-      "t": "Get checked for diabetes by her GP",
-      "role": "key",
-      "rows": [
-       21,
-       18
-      ]
-     },
-     {
       "t": "No checks are needed because it went away",
       "role": "do not",
       "rows": [
@@ -8478,6 +8470,14 @@ const ITEMS = {
        21
       ],
       "why": "It usually goes away, but she is more likely to get it again and to develop type 2 diabetes, so she should be checked."
+     },
+     {
+      "t": "Get checked for diabetes by her GP",
+      "role": "key",
+      "rows": [
+       21,
+       18
+      ]
      },
      {
       "t": "Wait for symptoms such as thirst",
@@ -8570,13 +8570,6 @@ const ITEMS = {
     "task": "Who should see her, and when?",
     "options": [
      {
-      "t": "An ophthalmologist in hospital, the same day",
-      "role": "key",
-      "rows": [
-       9
-      ]
-     },
-     {
       "t": "Her GP at the next routine review",
       "role": "do not",
       "rows": [
@@ -8591,6 +8584,13 @@ const ITEMS = {
        9
       ],
       "why": "With vision problems she should have a same-day appointment with an ophthalmologist in a hospital eye department."
+     },
+     {
+      "t": "An ophthalmologist in hospital, the same day",
+      "role": "key",
+      "rows": [
+       9
+      ]
      }
     ],
     "idea": "Someone being assessed for temporal arteritis who has vision problems should be seen the same day by an ophthalmologist in a hospital eye department."
@@ -8715,6 +8715,13 @@ const ITEMS = {
     "task": "What should he do?",
     "options": [
      {
+      "t": "Urgent GP appointment or NHS 111",
+      "role": "key",
+      "rows": [
+       7
+      ]
+     },
+     {
       "t": "Take ibuprofen and rest the knee",
       "role": "do not",
       "rows": [
@@ -8729,13 +8736,6 @@ const ITEMS = {
        7
       ],
       "why": "Fever, joint pain or swelling, or a rash can signal a more serious infection and need an urgent GP appointment or NHS 111."
-     },
-     {
-      "t": "Urgent GP appointment or NHS 111",
-      "role": "key",
-      "rows": [
-       7
-      ]
      }
     ],
     "idea": "With possible gonorrhoea, eye symptoms, fever, joint pain or swelling, or a rash need an urgent GP appointment or NHS 111, as they can signal a more serious infection."
@@ -8749,19 +8749,19 @@ const ITEMS = {
     "task": "What should happen next?",
     "options": [
      {
-      "t": "Return about a week later to be tested again",
-      "role": "key",
-      "rows": [
-       11
-      ]
-     },
-     {
       "t": "No more tests are needed after one dose",
       "role": "do not",
       "rows": [
        11
       ],
       "why": "She needs to return about a week later to check the infection has gone."
+     },
+     {
+      "t": "Return about a week later to be tested again",
+      "role": "key",
+      "rows": [
+       11
+      ]
      },
      {
       "t": "Repeat the antibiotics every day for a month",
@@ -8881,14 +8881,6 @@ const ITEMS = {
       "why": "Uric acid-lowering medication is for frequent attacks or high uric acid, not to treat a flare."
      },
      {
-      "t": "An NSAID such as ibuprofen",
-      "role": "key",
-      "rows": [
-       8,
-       3
-      ]
-     },
-     {
       "t": "Avoid sugary snacks alone",
       "role": "elsewhere",
       "rows": [
@@ -8904,6 +8896,14 @@ const ITEMS = {
        8
       ],
       "why": "Steroid tablets or an injection are offered if pain and swelling do not improve with an NSAID."
+     },
+     {
+      "t": "An NSAID such as ibuprofen",
+      "role": "key",
+      "rows": [
+       8,
+       3
+      ]
      }
     ],
     "idea": "Gout flares are usually treated with an NSAID such as ibuprofen; steroid tablets or an injection may be offered if pain and swelling do not improve."
@@ -8915,13 +8915,6 @@ const ITEMS = {
     "stem": "A 62-year-old man with gout started uric acid-lowering medication after several flares in a year. Three months later he has had no flares and feels well. He asks whether he can stop the tablets now.",
     "task": "What is the most appropriate advice?",
     "options": [
-     {
-      "t": "Keep taking them regularly",
-      "role": "key",
-      "rows": [
-       9
-      ]
-     },
      {
       "t": "Stop them now that he is well",
       "role": "do not",
@@ -8938,6 +8931,13 @@ const ITEMS = {
        8
       ],
       "why": "Flares are treated with an NSAID; uric acid-lowering medication is taken regularly."
+     },
+     {
+      "t": "Keep taking them regularly",
+      "role": "key",
+      "rows": [
+       9
+      ]
      },
      {
       "t": "Switch to ibuprofen every day",
@@ -8976,13 +8976,6 @@ const ITEMS = {
       "why": "Gout causes a hot swollen joint, but worsening pain, shivers and not eating can mean a joint infection."
      },
      {
-      "t": "A joint infection needing urgent care",
-      "role": "key",
-      "rows": [
-       5
-      ]
-     },
-     {
       "t": "Kidney stones from high uric acid",
       "role": "elsewhere",
       "rows": [
@@ -8999,6 +8992,13 @@ const ITEMS = {
        5
       ],
       "why": "Tophi are hard lumps from repeated untreated attacks, not an acute illness with shivers."
+     },
+     {
+      "t": "A joint infection needing urgent care",
+      "role": "key",
+      "rows": [
+       5
+      ]
      },
      {
       "t": "Osteoarthritis of the knee",
@@ -9068,13 +9068,6 @@ const ITEMS = {
     "task": "What should he do?",
     "options": [
      {
-      "t": "Go to A&E or call 999",
-      "role": "key",
-      "rows": [
-       9
-      ]
-     },
-     {
       "t": "Ask a pharmacist for a cream",
       "role": "do not",
       "rows": [
@@ -9090,6 +9083,13 @@ const ITEMS = {
        9
       ],
       "why": "Bleeding that will not stop, a lot of blood or large clots need A&E or 999."
+     },
+     {
+      "t": "Go to A&E or call 999",
+      "role": "key",
+      "rows": [
+       9
+      ]
      }
     ],
     "idea": "With piles, bleeding that will not stop, a lot of blood or large clots, or severe pain need A&E or 999."
@@ -9103,19 +9103,19 @@ const ITEMS = {
     "task": "Which advice fits best?",
     "options": [
      {
-      "t": "Avoid ibuprofen while piles are bleeding",
-      "role": "key",
-      "rows": [
-       5
-      ]
-     },
-     {
       "t": "Take ibuprofen, as it helps bleeding stop",
       "role": "do not",
       "rows": [
        5
       ],
       "why": "People should not take ibuprofen if piles are bleeding."
+     },
+     {
+      "t": "Avoid ibuprofen while piles are bleeding",
+      "role": "key",
+      "rows": [
+       5
+      ]
      },
      {
       "t": "Codeine is the best choice for piles",
@@ -9137,6 +9137,13 @@ const ITEMS = {
     "task": "What is the most fitting next step?",
     "options": [
      {
+      "t": "Urgent GP appointment or NHS 111",
+      "role": "key",
+      "rows": [
+       8
+      ]
+     },
+     {
       "t": "Call 999 straight away",
       "role": "elsewhere",
       "rows": [
@@ -9151,13 +9158,6 @@ const ITEMS = {
        8
       ],
       "why": "Painless bleeding from the bottom needs an urgent GP appointment or NHS 111."
-     },
-     {
-      "t": "Urgent GP appointment or NHS 111",
-      "role": "key",
-      "rows": [
-       8
-      ]
      }
     ],
     "idea": "With piles, painless bleeding from the bottom, pus leaking, or a high temperature and feeling unwell need an urgent GP appointment or NHS 111."
@@ -9209,19 +9209,19 @@ const ITEMS = {
     "task": "What should happen now?",
     "options": [
      {
+      "t": "Call 999 for an ambulance",
+      "role": "key",
+      "rows": [
+       16
+      ]
+     },
+     {
       "t": "Drive himself to A&E straight away",
       "role": "do not",
       "rows": [
        16
       ],
       "why": "The NHS emergency advice is to call 999 and not to drive yourself to A&E."
-     },
-     {
-      "t": "Call 999 for an ambulance",
-      "role": "key",
-      "rows": [
-       16
-      ]
      },
      {
       "t": "Ask for an urgent GP appointment or contact NHS 111",
@@ -9449,13 +9449,6 @@ const ITEMS = {
     "task": "What should everyone diagnosed with heart failure be offered?",
     "options": [
      {
-      "t": "Cardiac rehabilitation",
-      "role": "key",
-      "rows": [
-       14
-      ]
-     },
-     {
       "t": "A left ventricular assist device",
       "role": "elsewhere",
       "rows": [
@@ -9470,6 +9463,13 @@ const ITEMS = {
        12
       ],
       "why": "Valve surgery may be needed only when valves are damaged."
+     },
+     {
+      "t": "Cardiac rehabilitation",
+      "role": "key",
+      "rows": [
+       14
+      ]
      }
     ],
     "idea": "Everyone diagnosed with heart failure should be offered cardiac rehabilitation: exercise assessment and advice, lifestyle support and support groups."
@@ -9517,19 +9517,19 @@ const ITEMS = {
     "task": "What is the most likely diagnosis?",
     "options": [
      {
-      "t": "Heart failure with preserved ejection fraction",
-      "role": "key",
-      "rows": [
-       19
-      ]
-     },
-     {
       "t": "Heart failure with reduced ejection fraction",
       "role": "elsewhere",
       "rows": [
        20
       ],
       "why": "Reduced-ejection-fraction heart failure is predominantly systolic dysfunction from direct cardiac damage."
+     },
+     {
+      "t": "Heart failure with preserved ejection fraction",
+      "role": "key",
+      "rows": [
+       19
+      ]
      },
      {
       "t": "Chronic kidney disease alone",
@@ -9586,19 +9586,19 @@ const ITEMS = {
       "why": "BNP is produced primarily by ventricular cardiomyocytes."
      },
      {
+      "t": "It does not exclude preserved-EF heart failure",
+      "role": "key",
+      "rows": [
+       24
+      ]
+     },
+     {
       "t": "It excludes heart failure as the cause",
       "role": "do not",
       "rows": [
        24
       ],
       "why": "Up to one-third of outpatients with preserved-ejection-fraction heart failure may have BNP below typical thresholds."
-     },
-     {
-      "t": "It does not exclude preserved-EF heart failure",
-      "role": "key",
-      "rows": [
-       24
-      ]
      },
      {
       "t": "It means his heart failure is already cured",
@@ -9836,6 +9836,14 @@ const ITEMS = {
     "task": "What is the most appropriate advice?",
     "options": [
      {
+      "t": "Get urgent help from NHS 111",
+      "role": "key",
+      "rows": [
+       11,
+       8
+      ]
+     },
+     {
       "t": "Book a routine GP appointment",
       "role": "do not",
       "rows": [
@@ -9843,14 +9851,6 @@ const ITEMS = {
        11
       ],
       "why": "A routine GP visit suits an uncomplicated hernia; pain, bloating and vomiting need urgent help."
-     },
-     {
-      "t": "Get urgent help from NHS 111",
-      "role": "key",
-      "rows": [
-       11,
-       8
-      ]
      },
      {
       "t": "Wait, as hernias can improve on their own",
@@ -9898,20 +9898,20 @@ const ITEMS = {
       "why": "An umbilical hernia is under or near the belly button."
      },
      {
-      "t": "Stoma hernia",
-      "role": "elsewhere",
-      "rows": [
-       5
-      ],
-      "why": "A stoma hernia is under or near a stoma."
-     },
-     {
       "t": "Femoral hernia",
       "role": "key",
       "rows": [
        4,
        7
       ]
+     },
+     {
+      "t": "Stoma hernia",
+      "role": "elsewhere",
+      "rows": [
+       5
+      ],
+      "why": "A stoma hernia is under or near a stoma."
      },
      {
       "t": "Hiatus hernia",
@@ -9940,13 +9940,6 @@ const ITEMS = {
     "stem": "A 75-year-old man has a large bulge in his tummy that has been there for years. It looks uncomfortable, but he says it does not hurt.",
     "task": "What best explains why his large hernia is painless?",
     "options": [
-     {
-      "t": "The weak muscle is stretched wide",
-      "role": "key",
-      "rows": [
-       9
-      ]
-     },
      {
       "t": "It is strangulated",
       "role": "do not",
@@ -9982,6 +9975,13 @@ const ITEMS = {
        9
       ],
       "why": "Some hernias improve on their own, but his is still large."
+     },
+     {
+      "t": "The weak muscle is stretched wide",
+      "role": "key",
+      "rows": [
+       9
+      ]
      }
     ],
     "idea": "A large hernia may not be painful, even if it looks uncomfortable, because the stretched weak muscle lets it pass through easily."
@@ -10031,13 +10031,6 @@ const ITEMS = {
     "task": "What is the most accurate answer?",
     "options": [
      {
-      "t": "He cannot pass HIV on while his viral load stays undetectable",
-      "role": "key",
-      "rows": [
-       10
-      ]
-     },
-     {
       "t": "He can pass HIV on only through kissing",
       "role": "do not",
       "rows": [
@@ -10071,6 +10064,13 @@ const ITEMS = {
        10
       ],
       "why": "There is no cure, but someone on effective treatment with an undetectable viral load cannot pass HIV on."
+     },
+     {
+      "t": "He cannot pass HIV on while his viral load stays undetectable",
+      "role": "key",
+      "rows": [
+       10
+      ]
      }
     ],
     "idea": "Someone on effective HIV treatment with an undetectable viral load cannot pass HIV on to anyone else."
@@ -10083,6 +10083,13 @@ const ITEMS = {
     "task": "What is the most appropriate advice?",
     "options": [
      {
+      "t": "Have another test in a few weeks",
+      "role": "key",
+      "rows": [
+       20
+      ]
+     },
+     {
       "t": "Have a clinic blood test to confirm HIV",
       "role": "elsewhere",
       "rows": [
@@ -10090,13 +10097,6 @@ const ITEMS = {
        20
       ],
       "why": "A clinic blood test follows a positive test, not a negative one."
-     },
-     {
-      "t": "Have another test in a few weeks",
-      "role": "key",
-      "rows": [
-       20
-      ]
      },
      {
       "t": "Wait for symptoms before testing again",
@@ -10144,6 +10144,13 @@ const ITEMS = {
       "why": "Treatment options are discussed at a specialist HIV clinic after a positive clinic blood test."
      },
      {
+      "t": "A clinic blood test to confirm the result",
+      "role": "key",
+      "rows": [
+       21
+      ]
+     },
+     {
       "t": "Wait until symptoms appear",
       "role": "do not",
       "rows": [
@@ -10151,13 +10158,6 @@ const ITEMS = {
        21
       ],
       "why": "There may be no symptoms for years; a positive test needs a clinic blood test."
-     },
-     {
-      "t": "A clinic blood test to confirm the result",
-      "role": "key",
-      "rows": [
-       21
-      ]
      },
      {
       "t": "Accept the home result as a diagnosis",
@@ -10243,19 +10243,19 @@ const ITEMS = {
       "why": "HDL cholesterol is one of the measurements on the test. Total cholesterol gives the overall amount."
      },
      {
+      "t": "Total cholesterol",
+      "role": "key",
+      "rows": [
+       4
+      ]
+     },
+     {
       "t": "Non-HDL",
       "role": "elsewhere",
       "rows": [
        4
       ],
       "why": "Non-HDL cholesterol is the difference between total cholesterol and HDL cholesterol."
-     },
-     {
-      "t": "Total cholesterol",
-      "role": "key",
-      "rows": [
-       4
-      ]
      }
     ],
     "idea": "Total cholesterol gives the overall amount in the blood. Non-HDL cholesterol is the difference between that total and HDL cholesterol."
@@ -10269,6 +10269,13 @@ const ITEMS = {
     "task": "Which process produces foam cells?",
     "options": [
      {
+      "t": "Macrophages take up modified LDL particles",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     },
+     {
       "t": "An atherosclerotic plaque ruptures",
       "role": "elsewhere",
       "rows": [
@@ -10276,13 +10283,6 @@ const ITEMS = {
        10
       ],
       "why": "Plaque rupture can cause an ischaemic or thrombotic event. Foam cells form when macrophages take up modified LDL."
-     },
-     {
-      "t": "Macrophages take up modified LDL particles",
-      "role": "key",
-      "rows": [
-       9
-      ]
      },
      {
       "t": "LDL passes through dysfunctional endothelium",
@@ -10305,14 +10305,6 @@ const ITEMS = {
     "task": "How is this disorder classified?",
     "options": [
      {
-      "t": "Primary dyslipidaemia",
-      "role": "key",
-      "rows": [
-       19,
-       24
-      ]
-     },
-     {
       "t": "Secondary dyslipidaemia related to thyroid disease",
       "role": "elsewhere",
       "rows": [
@@ -10329,6 +10321,14 @@ const ITEMS = {
        24
       ],
       "why": "Diabetes can cause secondary dyslipidaemia. The cause identified here is a genetic defect."
+     },
+     {
+      "t": "Primary dyslipidaemia",
+      "role": "key",
+      "rows": [
+       19,
+       24
+      ]
      }
     ],
     "idea": "A genetic defect causing dyslipidaemia makes it primary. Primary dyslipidaemia can result from one gene or several."
@@ -10384,6 +10384,14 @@ const ITEMS = {
     "task": "What should she do?",
     "options": [
      {
+      "t": "Speak to a doctor about the symptoms",
+      "role": "key",
+      "rows": [
+       58,
+       59
+      ]
+     },
+     {
       "t": "Stop taking the statin before seeking advice",
       "role": "do not",
       "rows": [
@@ -10399,14 +10407,6 @@ const ITEMS = {
        59
       ],
       "why": "Someone who suspects a side effect should talk to a doctor. The doctor can investigate and may change the dose or prescribe another statin."
-     },
-     {
-      "t": "Speak to a doctor about the symptoms",
-      "role": "key",
-      "rows": [
-       58,
-       59
-      ]
      }
     ],
     "idea": "Suspected side effects should prompt a discussion with a doctor, who can check the cause and may change the dose or the statin."
@@ -10429,6 +10429,13 @@ const ITEMS = {
       "why": "Foods with unsaturated fat can still be eaten when trying to reduce cholesterol. Too much grapefruit juice is the interaction identified here."
      },
      {
+      "t": "Drinking a lot of grapefruit juice",
+      "role": "key",
+      "rows": [
+       90
+      ]
+     },
+     {
       "t": "Eating less food with saturated fat",
       "role": "elsewhere",
       "rows": [
@@ -10436,13 +10443,6 @@ const ITEMS = {
        90
       ],
       "why": "Eating less saturated fat is advised to reduce cholesterol. Too much grapefruit juice can increase the chance of atorvastatin's side effects."
-     },
-     {
-      "t": "Drinking a lot of grapefruit juice",
-      "role": "key",
-      "rows": [
-       90
-      ]
      }
     ],
     "idea": "People taking atorvastatin should avoid having too much grapefruit juice, as it can increase the chance of side effects."
@@ -10455,13 +10455,6 @@ const ITEMS = {
     "stem": "A patient starts ezetimibe for high cholesterol.",
     "task": "Which mechanism lowers cholesterol with this medicine?",
     "options": [
-     {
-      "t": "Blocking cholesterol absorption in the small intestine",
-      "role": "key",
-      "rows": [
-       67
-      ]
-     },
      {
       "t": "Blocking cholesterol synthesis through ATP citrate lyase",
       "role": "elsewhere",
@@ -10479,6 +10472,13 @@ const ITEMS = {
        67
       ],
       "why": "Statins inhibit HMG-CoA reductase and block the body's cholesterol synthesis pathway."
+     },
+     {
+      "t": "Blocking cholesterol absorption in the small intestine",
+      "role": "key",
+      "rows": [
+       67
+      ]
      }
     ],
     "idea": "Ezetimibe blocks the intestinal NPC1L1 transporter. Less cholesterol reaches the liver and clearance from the blood increases."
@@ -10492,6 +10492,14 @@ const ITEMS = {
     "task": "Which medicine has this mechanism?",
     "options": [
      {
+      "t": "Inclisiran injection",
+      "role": "key",
+      "rows": [
+       66,
+       74
+      ]
+     },
+     {
       "t": "Alirocumab injection",
       "role": "elsewhere",
       "rows": [
@@ -10500,14 +10508,6 @@ const ITEMS = {
        74
       ],
       "why": "Alirocumab is an antibody that blocks PCSK9 binding to liver LDL receptors."
-     },
-     {
-      "t": "Inclisiran injection",
-      "role": "key",
-      "rows": [
-       66,
-       74
-      ]
      },
      {
       "t": "Evolocumab injection",
@@ -10540,15 +10540,6 @@ const ITEMS = {
       "why": "Nephrotic syndrome can drive excess VLDL production, but his urine is normal and the skin and eye signs suggest a familial cause."
      },
      {
-      "t": "Dyslipidaemia secondary to diabetes",
-      "role": "elsewhere",
-      "rows": [
-       19,
-       29
-      ],
-      "why": "Diabetes causes secondary dyslipidaemia, but his glucose is normal and xanthomas with corneal arcus point to familial hypercholesterolaemia."
-     },
-     {
       "t": "Primary (familial) dyslipidaemia",
       "role": "key",
       "rows": [
@@ -10556,6 +10547,15 @@ const ITEMS = {
        30,
        24
       ]
+     },
+     {
+      "t": "Dyslipidaemia secondary to diabetes",
+      "role": "elsewhere",
+      "rows": [
+       19,
+       29
+      ],
+      "why": "Diabetes causes secondary dyslipidaemia, but his glucose is normal and xanthomas with corneal arcus point to familial hypercholesterolaemia."
      },
      {
       "t": "Dyslipidaemia secondary to thyroid disease",
@@ -10605,6 +10605,13 @@ const ITEMS = {
       "why": "Grapefruit can increase statin side effects, but the issue here is that statins should not be taken when trying to conceive."
      },
      {
+      "t": "She should not take it while trying to conceive",
+      "role": "key",
+      "rows": [
+       57
+      ]
+     },
+     {
       "t": "Continue it, as her cardiovascular risk is high",
       "role": "do not",
       "rows": [
@@ -10619,13 +10626,6 @@ const ITEMS = {
        57
       ],
       "why": "The caution is about taking statins at all when trying to get pregnant, not about the dose."
-     },
-     {
-      "t": "She should not take it while trying to conceive",
-      "role": "key",
-      "rows": [
-       57
-      ]
      }
     ],
     "idea": "Statins should not be taken by people who are pregnant or trying to get pregnant, or of childbearing age and not using contraception."
@@ -10638,14 +10638,6 @@ const ITEMS = {
     "stem": "A 58-year-old man with type 2 diabetes and no history of cardiovascular disease has taken atorvastatin for a year for primary prevention. He takes it every day without side effects and has made the diet and exercise changes advised. His LDL cholesterol is still above the level his GP is aiming for.",
     "task": "Which medicine should be added next?",
     "options": [
-     {
-      "t": "Ezetimibe",
-      "role": "key",
-      "rows": [
-       76,
-       67
-      ]
-     },
      {
       "t": "Inclisiran",
       "role": "elsewhere",
@@ -10673,6 +10665,14 @@ const ITEMS = {
       "why": "PCSK9 inhibitors come next when a statin plus ezetimibe is not enough; cost limits their wider use."
      },
      {
+      "t": "Ezetimibe",
+      "role": "key",
+      "rows": [
+       76,
+       67
+      ]
+     },
+     {
       "t": "Bempedoic acid",
       "role": "elsewhere",
       "rows": [
@@ -10693,14 +10693,6 @@ const ITEMS = {
     "task": "What is the most appropriate next step after checking the cause of her symptoms?",
     "options": [
      {
-      "t": "Use another statin or a lower dose",
-      "role": "key",
-      "rows": [
-       62,
-       59
-      ]
-     },
-     {
       "t": "Stop statins and give no lipid-lowering",
       "role": "do not",
       "rows": [
@@ -10708,6 +10700,14 @@ const ITEMS = {
        84
       ],
       "why": "Stopping statins may affect cholesterol levels; they are usually taken long term to keep heart attack and stroke risk low."
+     },
+     {
+      "t": "Use another statin or a lower dose",
+      "role": "key",
+      "rows": [
+       62,
+       59
+      ]
      },
      {
       "t": "Add ezetimibe and keep the same dose",
@@ -10746,6 +10746,13 @@ const ITEMS = {
     "task": "Which medicine has he most likely started?",
     "options": [
      {
+      "t": "Ezetimibe",
+      "role": "key",
+      "rows": [
+       67
+      ]
+     },
+     {
       "t": "Alirocumab",
       "role": "elsewhere",
       "rows": [
@@ -10768,13 +10775,6 @@ const ITEMS = {
        74
       ],
       "why": "Inclisiran is a small interfering RNA that cuts PCSK9 messenger RNA."
-     },
-     {
-      "t": "Ezetimibe",
-      "role": "key",
-      "rows": [
-       67
-      ]
      },
      {
       "t": "Bempedoic acid",
@@ -10813,14 +10813,6 @@ const ITEMS = {
       "why": "Obesity is a common secondary cause, but his weight is normal."
      },
      {
-      "t": "Nephrotic syndrome",
-      "role": "key",
-      "rows": [
-       20,
-       19
-      ]
-     },
-     {
       "t": "Familial hypercholesterolaemia",
       "role": "elsewhere",
       "rows": [
@@ -10836,6 +10828,14 @@ const ITEMS = {
        19
       ],
       "why": "Thyroid disease is a secondary cause, but heavy proteinuria with oedema points to nephrotic syndrome."
+     },
+     {
+      "t": "Nephrotic syndrome",
+      "role": "key",
+      "rows": [
+       20,
+       19
+      ]
      }
     ],
     "idea": "Secondary dyslipidaemias are more common than primary ones; nephrotic syndrome is one driver of excessive VLDL production by the liver."
@@ -11080,19 +11080,19 @@ const ITEMS = {
       "why": "When the arms differ significantly, the arm with the higher readings is used."
      },
      {
+      "t": "Manually, by listening with a stethoscope",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     },
+     {
       "t": "With the semi-automatic monitor, repeated until steady",
       "role": "do not",
       "rows": [
        9
       ],
       "why": "Semi-automatic devices are unreliable in abnormal rhythms such as atrial fibrillation."
-     },
-     {
-      "t": "Manually, by listening with a stethoscope",
-      "role": "key",
-      "rows": [
-       9
-      ]
      }
     ],
     "idea": "Semi-automatic monitors are unreliable with an irregular rhythm such as atrial fibrillation, so blood pressure is measured manually by auscultation.",
@@ -11150,19 +11150,19 @@ const ITEMS = {
       "why": "White-coat hypertension predicts developing sustained hypertension and cardiovascular disease."
      },
      {
-      "t": "By out-of-office blood pressure measurements",
-      "role": "key",
-      "rows": [
-       16
-      ]
-     },
-     {
       "t": "By clinic readings, as these are the higher ones",
       "role": "do not",
       "rows": [
        16
       ],
       "why": "In white-coat hypertension, out-of-office measurements are always used to evaluate treatment."
+     },
+     {
+      "t": "By out-of-office blood pressure measurements",
+      "role": "key",
+      "rows": [
+       16
+      ]
      }
     ],
     "idea": "In white-coat hypertension, treatment is judged on out-of-office readings, and the pattern itself predicts sustained hypertension and cardiovascular disease.",
@@ -11177,19 +11177,19 @@ const ITEMS = {
     "task": "What is the first change to make?",
     "options": [
      {
-      "t": "Stop the NSAID if it is no longer needed",
-      "role": "key",
-      "rows": [
-       38
-      ]
-     },
-     {
       "t": "Refer her to a hypertension specialist straight away",
       "role": "elsewhere",
       "rows": [
        77
       ],
       "why": "Referral is considered once pseudo-resistance has been excluded and drug and non-drug measures used."
+     },
+     {
+      "t": "Stop the NSAID if it is no longer needed",
+      "role": "key",
+      "rows": [
+       38
+      ]
      },
      {
       "t": "Add a fourth-line blood pressure drug",
@@ -11212,19 +11212,19 @@ const ITEMS = {
     "task": "Which examination should be done?",
     "options": [
      {
+      "t": "Fundoscopy, dilating the pupils if needed",
+      "role": "key",
+      "rows": [
+       49
+      ]
+     },
+     {
       "t": "Intravenous treatment before any examination",
       "role": "do not",
       "rows": [
        90
       ],
       "why": "Uncomplicated malignant hypertension is safest managed with oral therapy."
-     },
-     {
-      "t": "Fundoscopy, dilating the pupils if needed",
-      "role": "key",
-      "rows": [
-       49
-      ]
      },
      {
       "t": "Home readings first, then a routine referral",
@@ -11256,13 +11256,6 @@ const ITEMS = {
       "why": "Without life-threatening end-organ damage, blood pressure should be lowered over days to weeks with oral, not intravenous, therapy."
      },
      {
-      "t": "Oral treatment, lowering BP over days to weeks",
-      "role": "key",
-      "rows": [
-       84
-      ]
-     },
-     {
       "t": "Admission for a hypertensive emergency",
       "role": "elsewhere",
       "rows": [
@@ -11287,6 +11280,13 @@ const ITEMS = {
        84
       ],
       "why": "Untreated high blood pressure raises the risk of serious conditions; severe hypertension needs treatment."
+     },
+     {
+      "t": "Oral treatment, lowering BP over days to weeks",
+      "role": "key",
+      "rows": [
+       84
+      ]
      }
     ],
     "idea": "Severe hypertension without life-threatening end-organ damage is lowered over days to weeks with oral rather than intravenous therapy."
@@ -11317,6 +11317,13 @@ const ITEMS = {
       "why": "Malignant hypertension is a severe form with vascular damage, usually in chronic, uncontrolled hypertension."
      },
      {
+      "t": "White coat hypertension",
+      "role": "key",
+      "rows": [
+       13
+      ]
+     },
+     {
       "t": "Masked hypertension",
       "role": "elsewhere",
       "rows": [
@@ -11332,13 +11339,6 @@ const ITEMS = {
        77
       ],
       "why": "Resistant hypertension is blood pressure that stays above target despite treatment; she is not on treatment."
-     },
-     {
-      "t": "White coat hypertension",
-      "role": "key",
-      "rows": [
-       13
-      ]
      }
     ],
     "idea": "White coat hypertension is a high clinic blood pressure with a normal home or ambulatory blood pressure."
@@ -11453,6 +11453,13 @@ const ITEMS = {
       "why": "Phaeochromocytoma is suspected with headaches, palpitations and sweating, which he does not have."
      },
      {
+      "t": "Aortic coarctation",
+      "role": "key",
+      "rows": [
+       34
+      ]
+     },
+     {
       "t": "Drug-induced hypertension",
       "role": "elsewhere",
       "rows": [
@@ -11476,13 +11483,6 @@ const ITEMS = {
        36
       ],
       "why": "Hyperaldosteronism is suggested, for example, by hypokalaemia; his potassium is normal."
-     },
-     {
-      "t": "Aortic coarctation",
-      "role": "key",
-      "rows": [
-       34
-      ]
      }
     ],
     "idea": "Aortic coarctation is usually asymptomatic; signs include radio-femoral delay and lower blood pressure in the legs, and it is investigated with MR angiography or CT of the aorta."
@@ -11540,19 +11540,19 @@ const ITEMS = {
     "task": "What is the most appropriate change to his treatment?",
     "options": [
      {
-      "t": "Switch to lercanidipine",
-      "role": "key",
-      "rows": [
-       69
-      ]
-     },
-     {
       "t": "Add low-dose hydrochlorothiazide",
       "role": "elsewhere",
       "rows": [
        70
       ],
       "why": "His blood pressure is at target; low-dose thiazides also lack trial evidence of outcome benefit."
+     },
+     {
+      "t": "Switch to lercanidipine",
+      "role": "key",
+      "rows": [
+       69
+      ]
      },
      {
       "t": "Add a fourth-line drug",
@@ -11757,13 +11757,6 @@ const ITEMS = {
       "why": "Very mild TSH rises in older people may be ageing, but she is 46 with a low free T4."
      },
      {
-      "t": "Overt hypothyroidism",
-      "role": "key",
-      "rows": [
-       15
-      ]
-     },
-     {
       "t": "Myxoedema coma",
       "role": "elsewhere",
       "rows": [
@@ -11771,6 +11764,13 @@ const ITEMS = {
        15
       ],
       "why": "Myxoedema coma is a very rare life-threatening state needing emergency care, not a blood test pattern in a well outpatient."
+     },
+     {
+      "t": "Overt hypothyroidism",
+      "role": "key",
+      "rows": [
+       15
+      ]
      },
      {
       "t": "Subclinical hypothyroidism",
@@ -11817,13 +11817,6 @@ const ITEMS = {
       "why": "Calcium carbonate can lower levothyroxine absorption."
      },
      {
-      "t": "Tell her GP for tests, as her dose will likely change",
-      "role": "key",
-      "rows": [
-       14
-      ]
-     },
-     {
       "t": "Refer for emergency hospital treatment",
       "role": "elsewhere",
       "rows": [
@@ -11831,6 +11824,13 @@ const ITEMS = {
        14
       ],
       "why": "Emergency treatment is for myxoedema coma; she needs GP tests and a dose review."
+     },
+     {
+      "t": "Tell her GP for tests, as her dose will likely change",
+      "role": "key",
+      "rows": [
+       14
+      ]
      },
      {
       "t": "Stop levothyroxine for the pregnancy",
@@ -11852,13 +11852,6 @@ const ITEMS = {
     "task": "What is the best explanation for her rising TSH?",
     "options": [
      {
-      "t": "Less levothyroxine is absorbed",
-      "role": "key",
-      "rows": [
-       17
-      ]
-     },
-     {
       "t": "Too much levothyroxine",
       "role": "elsewhere",
       "rows": [
@@ -11866,6 +11859,13 @@ const ITEMS = {
        17
       ],
       "why": "An incorrect dose causes side effects, but a rising TSH with calcium suggests reduced absorption."
+     },
+     {
+      "t": "Less levothyroxine is absorbed",
+      "role": "key",
+      "rows": [
+       17
+      ]
      },
      {
       "t": "Her thyroid has recovered",
@@ -11953,19 +11953,19 @@ const ITEMS = {
     "task": "Which route is described in endocarditis?",
     "options": [
      {
+      "t": "It enters the bloodstream through the mouth and travels to the heart",
+      "role": "key",
+      "rows": [
+       5
+      ]
+     },
+     {
       "t": "It spreads from mouth to heart without entering the bloodstream",
       "role": "do not",
       "rows": [
        5
       ],
       "why": "Organisms can enter the blood through the mouth during a dental procedure and subsequently reach the heart."
-     },
-     {
-      "t": "It enters the bloodstream through the mouth and travels to the heart",
-      "role": "key",
-      "rows": [
-       5
-      ]
      },
      {
       "t": "It begins in the heart and spreads to the mouth before entering blood",
@@ -11987,13 +11987,6 @@ const ITEMS = {
     "task": "Which explanation is accurate?",
     "options": [
      {
-      "t": "The risk is higher in people with an artificial valve",
-      "role": "key",
-      "rows": [
-       4
-      ]
-     },
-     {
       "t": "The risk is lower in people with an artificial valve",
       "role": "do not",
       "rows": [
@@ -12008,6 +12001,13 @@ const ITEMS = {
        4
       ],
       "why": "An artificial heart valve is among the listed factors associated with a higher risk."
+     },
+     {
+      "t": "The risk is higher in people with an artificial valve",
+      "role": "key",
+      "rows": [
+       4
+      ]
      }
     ],
     "idea": "Endocarditis risk is higher in people with conditions such as heart valve disease and in those with an artificial valve."
@@ -12020,13 +12020,6 @@ const ITEMS = {
     "stem": "A clinician assesses someone with possible endocarditis. The person asks how quickly the symptoms can start.",
     "task": "Which description fits the condition?",
     "options": [
-     {
-      "t": "Symptoms often build over weeks or months but can start over a few days",
-      "role": "key",
-      "rows": [
-       14
-      ]
-     },
      {
       "t": "Symptoms generally start over a few days and cannot take weeks to appear",
       "role": "do not",
@@ -12042,6 +12035,13 @@ const ITEMS = {
        14
       ],
       "why": "Although symptoms often develop slowly, they sometimes appear quickly over a few days."
+     },
+     {
+      "t": "Symptoms often build over weeks or months but can start over a few days",
+      "role": "key",
+      "rows": [
+       14
+      ]
      }
     ],
     "idea": "Endocarditis symptoms often develop over weeks or months. Sometimes they appear quickly over a few days."
@@ -12064,6 +12064,15 @@ const ITEMS = {
       "why": "Possible stroke symptoms need an immediate 999 call. For symptoms suggesting endocarditis itself, the advice is to get help from NHS 111."
      },
      {
+      "t": "NHS 111 by telephone or online",
+      "role": "key",
+      "rows": [
+       10,
+       22,
+       25
+      ]
+     },
+     {
       "t": "The routine recovery clinic at her next check-up",
       "role": "elsewhere",
       "rows": [
@@ -12072,15 +12081,6 @@ const ITEMS = {
        25
       ],
       "why": "Regular recovery check-ups are needed. Possible symptoms of recurrence need prompt help through NHS 111."
-     },
-     {
-      "t": "NHS 111 by telephone or online",
-      "role": "key",
-      "rows": [
-       10,
-       22,
-       25
-      ]
      }
     ],
     "idea": "People who have had endocarditis are more likely to get it again. Get help promptly from NHS 111 if symptoms suggest endocarditis."
@@ -12102,19 +12102,19 @@ const ITEMS = {
       "why": "Microbiology is part of the criteria. Blood cultures play a main role in diagnosis alongside imaging."
      },
      {
+      "t": "Clinical findings, microbiology and imaging",
+      "role": "key",
+      "rows": [
+       3
+      ]
+     },
+     {
       "t": "Clinical findings and microbiology without imaging",
       "role": "do not",
       "rows": [
        3
       ],
       "why": "Imaging is part of the criteria. It can show anatomical findings such as vegetations and associated complications."
-     },
-     {
-      "t": "Clinical findings, microbiology and imaging",
-      "role": "key",
-      "rows": [
-       3
-      ]
      }
     ],
     "idea": "The modified Duke criteria combine clinical, microbiological and imaging information. Blood cultures and imaging tests are central to diagnosis."
@@ -12127,13 +12127,6 @@ const ITEMS = {
     "stem": "A patient with infective endocarditis has a valve vegetation and develops distant emboli.",
     "task": "Which change in the vegetation can cause these emboli?",
     "options": [
-     {
-      "t": "Pieces of the vegetation break away",
-      "role": "key",
-      "rows": [
-       9
-      ]
-     },
      {
       "t": "The vegetation invades the tissue to which it is attached",
       "role": "elsewhere",
@@ -12149,6 +12142,13 @@ const ITEMS = {
        9
       ],
       "why": "Vegetation growth can cause continuous bacteraemia that seeds distant infections. Emboli result from fragments of the vegetation breaking away."
+     },
+     {
+      "t": "Pieces of the vegetation break away",
+      "role": "key",
+      "rows": [
+       9
+      ]
      }
     ],
     "idea": "Pieces of a friable vegetation can detach and cause distant emboli, with substantial effects on function and prognosis."
@@ -12161,13 +12161,6 @@ const ITEMS = {
     "stem": "A person with endocarditis suddenly develops a drooping face and slurred speech.",
     "task": "What should the person with them do now?",
     "options": [
-     {
-      "t": "Call 999 immediately",
-      "role": "key",
-      "rows": [
-       23
-      ]
-     },
      {
       "t": "Call NHS 111 about the new symptoms",
       "role": "elsewhere",
@@ -12185,6 +12178,13 @@ const ITEMS = {
        23
       ],
       "why": "Scheduled check-ups are needed for recovery monitoring. Possible stroke needs immediate treatment."
+     },
+     {
+      "t": "Call 999 immediately",
+      "role": "key",
+      "rows": [
+       23
+      ]
      }
     ],
     "idea": "Stroke can complicate endocarditis. Call 999 immediately for possible stroke symptoms such as facial weakness or slurred speech."
@@ -12198,19 +12198,19 @@ const ITEMS = {
     "task": "Which follow-up plan is needed?",
     "options": [
      {
+      "t": "Regular checks and blood tests during and after recovery",
+      "role": "key",
+      "rows": [
+       20
+      ]
+     },
+     {
       "t": "Blood tests during recovery but no planned checks afterward",
       "role": "do not",
       "rows": [
        20
       ],
       "why": "Regular checks and blood tests are needed after recovery as well as during it."
-     },
-     {
-      "t": "Regular checks and blood tests during and after recovery",
-      "role": "key",
-      "rows": [
-       20
-      ]
      },
      {
       "t": "Assessment only if symptoms of recurrence develop",
@@ -12241,19 +12241,19 @@ const ITEMS = {
       "why": "Regular dental check-ups and good care of teeth and gums can reduce endocarditis risk in people at higher risk."
      },
      {
+      "t": "Care for teeth and gums and have regular dental check-ups",
+      "role": "key",
+      "rows": [
+       18
+      ]
+     },
+     {
       "t": "Discuss dental procedures with a doctor in place of regular dental checks",
       "role": "do not",
       "rows": [
        18
       ],
       "why": "People at higher risk may be advised to speak to a doctor before procedures. Regular dental check-ups and looking after teeth and gums still help lower the risk."
-     },
-     {
-      "t": "Care for teeth and gums and have regular dental check-ups",
-      "role": "key",
-      "rows": [
-       18
-      ]
      }
     ],
     "idea": "People at higher risk can lower their chance of endocarditis by caring for teeth and gums and having regular dental check-ups."
@@ -12464,13 +12464,6 @@ const ITEMS = {
     "task": "What is the most fitting next step?",
     "options": [
      {
-      "t": "Urgent GP appointment or NHS 111",
-      "role": "key",
-      "rows": [
-       5
-      ]
-     },
-     {
       "t": "Wait for his next clinic review",
       "role": "do not",
       "rows": [
@@ -12485,6 +12478,13 @@ const ITEMS = {
        5
       ],
       "why": "Bloody diarrhoea needs urgent GP or NHS 111 help."
+     },
+     {
+      "t": "Urgent GP appointment or NHS 111",
+      "role": "key",
+      "rows": [
+       5
+      ]
      }
     ],
     "idea": "In Crohn's disease, black or dark red stool or bloody diarrhoea needs urgent GP or NHS 111 help."
@@ -12578,14 +12578,6 @@ const ITEMS = {
     "task": "What is the most appropriate next test to look for the cause?",
     "options": [
      {
-      "t": "Faecal immunochemical test",
-      "role": "key",
-      "rows": [
-       6,
-       14
-      ]
-     },
-     {
       "t": "Repeat full blood count",
       "role": "elsewhere",
       "rows": [
@@ -12593,6 +12585,14 @@ const ITEMS = {
        6
       ],
       "why": "Repeat blood tests check whether iron returns to normal; they do not look for the cause of blood loss."
+     },
+     {
+      "t": "Faecal immunochemical test",
+      "role": "key",
+      "rows": [
+       6,
+       14
+      ]
      },
      {
       "t": "Soluble transferrin receptor",
@@ -12640,13 +12640,6 @@ const ITEMS = {
       "why": "Darker stools are a known side effect of iron tablets."
      },
      {
-      "t": "Take the tablets with or soon after food, and keep taking them",
-      "role": "key",
-      "rows": [
-       8
-      ]
-     },
-     {
       "t": "Replace the tablets with iron-rich foods alone",
       "role": "elsewhere",
       "rows": [
@@ -12654,6 +12647,13 @@ const ITEMS = {
        2
       ],
       "why": "Iron-rich foods help when diet contributes, but iron deficiency anaemia is treated with tablets as well as foods."
+     },
+     {
+      "t": "Take the tablets with or soon after food, and keep taking them",
+      "role": "key",
+      "rows": [
+       8
+      ]
      },
      {
       "t": "Stop the tablets until the side effects settle",
@@ -12700,13 +12700,6 @@ const ITEMS = {
       "why": "Bowel cancer is a less common cause, and in pregnancy diet is the most likely cause."
      },
      {
-      "t": "Not enough iron in her diet",
-      "role": "key",
-      "rows": [
-       13
-      ]
-     },
-     {
       "t": "Bleeding from a gastric ulcer",
       "role": "elsewhere",
       "rows": [
@@ -12714,6 +12707,13 @@ const ITEMS = {
        13
       ],
       "why": "Ulcers can cause iron deficiency through blood loss, but she has no symptoms, and in pregnancy diet is the commonest cause."
+     },
+     {
+      "t": "Not enough iron in her diet",
+      "role": "key",
+      "rows": [
+       13
+      ]
      },
      {
       "t": "Bleeding caused by NSAIDs",
@@ -12859,19 +12859,19 @@ const ITEMS = {
       "why": "Larger stones may need a procedure or surgery to break them up or remove them."
      },
      {
-      "t": "A hospital procedure or surgery",
-      "role": "key",
-      "rows": [
-       10
-      ]
-     },
-     {
       "t": "More fluids and painkillers alone",
       "role": "elsewhere",
       "rows": [
        10
       ],
       "why": "Larger stones may require a hospital procedure or surgery to break them up or remove them."
+     },
+     {
+      "t": "A hospital procedure or surgery",
+      "role": "key",
+      "rows": [
+       10
+      ]
      }
     ],
     "idea": "Larger kidney stones may require a hospital procedure or surgery to break them up or remove them."
@@ -13000,13 +13000,6 @@ const ITEMS = {
     "task": "Which form best fits these findings?",
     "options": [
      {
-      "t": "Atrial functional mitral regurgitation",
-      "role": "key",
-      "rows": [
-       9
-      ]
-     },
-     {
       "t": "Primary mitral regurgitation from a leaflet lesion",
       "role": "elsewhere",
       "rows": [
@@ -13014,6 +13007,13 @@ const ITEMS = {
        9
       ],
       "why": "Primary regurgitation arises from organic leaflet disease. The combination of left atrial and annular enlargement with a preserved ventricle describes the atrial functional form."
+     },
+     {
+      "t": "Atrial functional mitral regurgitation",
+      "role": "key",
+      "rows": [
+       9
+      ]
      },
      {
       "t": "Ventricular functional mitral regurgitation",
@@ -13082,6 +13082,13 @@ const ITEMS = {
       "why": "Reduced activity can make symptoms hard to recognise. Transthoracic echocardiography is the main imaging test for assessing severity."
      },
      {
+      "t": "Reduced activity can hide valve-related breathlessness",
+      "role": "key",
+      "rows": [
+       13
+      ]
+     },
+     {
       "t": "Lack of breathlessness confirms normal ventricular contraction",
       "role": "do not",
       "rows": [
@@ -13089,13 +13096,6 @@ const ITEMS = {
        13
       ],
       "why": "A symptom report in someone who limits daily activity does not establish contractility. Even ejection fraction can overestimate contractility in mitral regurgitation."
-     },
-     {
-      "t": "Reduced activity can hide valve-related breathlessness",
-      "role": "key",
-      "rows": [
-       13
-      ]
      }
     ],
     "idea": "Older people can reduce daily activity without reporting complaints. This can make valve-related breathlessness harder to recognise."
@@ -13108,6 +13108,13 @@ const ITEMS = {
     "stem": "The team wants to image the valve in a patient with mitral regurgitation to assess its mechanism, severity and likelihood of repair.",
     "task": "Which test is the main one for this assessment?",
     "options": [
+     {
+      "t": "Transthoracic echocardiography",
+      "role": "key",
+      "rows": [
+       14
+      ]
+     },
      {
       "t": "Cardiac magnetic resonance imaging",
       "role": "elsewhere",
@@ -13125,13 +13132,6 @@ const ITEMS = {
        16
       ],
       "why": "Transoesophageal echocardiography is complementary when transthoracic measurements are suboptimal or inconclusive."
-     },
-     {
-      "t": "Transthoracic echocardiography",
-      "role": "key",
-      "rows": [
-       14
-      ]
      }
     ],
     "idea": "Transthoracic echocardiography is the main imaging test to assess mechanism, cause, severity and likelihood of repair in mitral regurgitation."
@@ -13214,13 +13214,6 @@ const ITEMS = {
     "task": "What advice is appropriate as she plans it?",
     "options": [
      {
-      "t": "Seek advice from a heart specialist now",
-      "role": "key",
-      "rows": [
-       24
-      ]
-     },
-     {
       "t": "Arrange valve replacement before trying to conceive",
       "role": "do not",
       "rows": [
@@ -13236,6 +13229,13 @@ const ITEMS = {
        24
       ],
       "why": "Heart specialist advice is important for people with valve disease who want to become pregnant as well as those who are pregnant."
+     },
+     {
+      "t": "Seek advice from a heart specialist now",
+      "role": "key",
+      "rows": [
+       24
+      ]
      }
     ],
     "idea": "Pregnancy can worsen valve symptoms. A safe pregnancy is usually possible, but extra monitoring and treatment may be needed, so seek advice from a heart specialist."
@@ -13265,13 +13265,6 @@ const ITEMS = {
       "why": "Ventricular functional regurgitation comes from left ventricular remodelling and dysfunction, and his ventricle is normal."
      },
      {
-      "t": "Myxomatous degeneration",
-      "role": "key",
-      "rows": [
-       6
-      ]
-     },
-     {
       "t": "Rheumatic heart disease",
       "role": "elsewhere",
       "rows": [
@@ -13279,6 +13272,13 @@ const ITEMS = {
        6
       ],
       "why": "Rheumatic disease remains the main cause in low- and middle-income countries; in high-income countries myxomatous degeneration is commonest."
+     },
+     {
+      "t": "Myxomatous degeneration",
+      "role": "key",
+      "rows": [
+       6
+      ]
      }
     ],
     "idea": "In high-income countries, the commonest cause of primary mitral regurgitation is myxomatous degeneration (fibroelastic deficiency or Barlow's disease)."
@@ -13308,14 +13308,6 @@ const ITEMS = {
       "why": "Rheumatic disease is the main cause in low- and middle-income countries and affects the leaflets."
      },
      {
-      "t": "Atrial functional regurgitation",
-      "role": "key",
-      "rows": [
-       9,
-       10
-      ]
-     },
-     {
       "t": "Ventricular functional regurgitation",
       "role": "elsewhere",
       "rows": [
@@ -13330,6 +13322,14 @@ const ITEMS = {
        5
       ],
       "why": "Sudden chordal rupture makes mitral regurgitation worsen acutely; her history is long and slow."
+     },
+     {
+      "t": "Atrial functional regurgitation",
+      "role": "key",
+      "rows": [
+       9,
+       10
+      ]
      }
     ],
     "idea": "Atrial functional mitral regurgitation comes from annular enlargement with marked left atrial dilatation while left ventricular size and function are preserved; loss of the atrial kick in AF has been proposed as a cause."
@@ -13556,6 +13556,13 @@ const ITEMS = {
       "why": "This eases a symptom; disease-modifying therapies reduce relapses."
      },
      {
+      "t": "A disease-modifying therapy",
+      "role": "key",
+      "rows": [
+       14
+      ]
+     },
+     {
       "t": "A muscle relaxant",
       "role": "elsewhere",
       "rows": [
@@ -13563,13 +13570,6 @@ const ITEMS = {
        14
       ],
       "why": "Muscle relaxants treat spasms, cramps or stiffness, not the number of relapses."
-     },
-     {
-      "t": "A disease-modifying therapy",
-      "role": "key",
-      "rows": [
-       14
-      ]
      },
      {
       "t": "Cognitive behavioural therapy",
@@ -13590,13 +13590,6 @@ const ITEMS = {
     "stem": "A 58-year-old man has had slowly worsening stiffness and difficulty walking over four years. He has never had a relapse, and his symptoms have never improved for a time.",
     "task": "What is the most likely type of multiple sclerosis?",
     "options": [
-     {
-      "t": "Primary progressive MS",
-      "role": "key",
-      "rows": [
-       12
-      ]
-     },
      {
       "t": "MS in a relapse",
       "role": "elsewhere",
@@ -13631,6 +13624,13 @@ const ITEMS = {
        12
       ],
       "why": "Secondary progressive MS often follows relapsing remitting MS, and he has never had relapses."
+     },
+     {
+      "t": "Primary progressive MS",
+      "role": "key",
+      "rows": [
+       12
+      ]
      }
     ],
     "idea": "Primary progressive MS, which is less common, worsens slowly with no remissions; secondary progressive MS often follows relapsing remitting MS."
@@ -13643,20 +13643,20 @@ const ITEMS = {
     "task": "What is the best explanation?",
     "options": [
      {
-      "t": "Her symptoms alone confirm MS",
-      "role": "do not",
-      "rows": [
-       7
-      ],
-      "why": "These symptoms have many other causes, so they do not definitely mean MS."
-     },
-     {
       "t": "There is no single test for MS",
       "role": "key",
       "rows": [
        9,
        10
       ]
+     },
+     {
+      "t": "Her symptoms alone confirm MS",
+      "role": "do not",
+      "rows": [
+       7
+      ],
+      "why": "These symptoms have many other causes, so they do not definitely mean MS."
      },
      {
       "t": "MS can only be diagnosed after remission",
@@ -13705,6 +13705,13 @@ const ITEMS = {
       "why": "Steroids reduce swelling in a relapse; he has had no recent relapse."
      },
      {
+      "t": "Fatigue advice and CBT",
+      "role": "key",
+      "rows": [
+       17
+      ]
+     },
+     {
       "t": "A muscle relaxant",
       "role": "elsewhere",
       "rows": [
@@ -13712,13 +13719,6 @@ const ITEMS = {
        17
       ],
       "why": "Muscle relaxants treat spasms and stiffness, not fatigue and low mood."
-     },
-     {
-      "t": "Fatigue advice and CBT",
-      "role": "key",
-      "rows": [
-       17
-      ]
      },
      {
       "t": "Home adaptations",
@@ -13804,19 +13804,19 @@ const ITEMS = {
       "why": "No test is conclusive; it is diagnosed using symptoms, history and detailed examination."
      },
      {
-      "t": "History and examination; no test is conclusive",
-      "role": "key",
-      "rows": [
-       7
-      ]
-     },
-     {
       "t": "A brain scan showing the damaged cells",
       "role": "elsewhere",
       "rows": [
        7
       ],
       "why": "It is diagnosed using symptoms, history and examination, as no test is conclusive."
+     },
+     {
+      "t": "History and examination; no test is conclusive",
+      "role": "key",
+      "rows": [
+       7
+      ]
      }
     ],
     "idea": "Parkinson's disease is diagnosed using symptoms, history and detailed examination, as no test is conclusive."
@@ -13872,19 +13872,19 @@ const ITEMS = {
       "why": "Levodopa is converted to dopamine in brain nerve cells and usually improves motor problems."
      },
      {
+      "t": "Nerve cells in the brain convert it to dopamine",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     },
+     {
       "t": "It replaces lost nerve cells in the brain",
       "role": "elsewhere",
       "rows": [
        9
       ],
       "why": "Levodopa is converted in brain nerve cells to dopamine, which transmits signals for movement."
-     },
-     {
-      "t": "Nerve cells in the brain convert it to dopamine",
-      "role": "key",
-      "rows": [
-       9
-      ]
      }
     ],
     "idea": "Levodopa is converted in brain nerve cells to dopamine, which transmits signals for movement, and usually improves motor problems."
@@ -13954,13 +13954,6 @@ const ITEMS = {
     "task": "What is the most appropriate advice?",
     "options": [
      {
-      "t": "Call 999 or go straight to A&E",
-      "role": "key",
-      "rows": [
-       7
-      ]
-     },
-     {
       "t": "See her GP in the next few days",
       "role": "do not",
       "rows": [
@@ -13988,6 +13981,13 @@ const ITEMS = {
       "why": "Sexual health referral suits stable PID; sudden intense pain, right shoulder pain and faintness need 999 or A&E."
      },
      {
+      "t": "Call 999 or go straight to A&E",
+      "role": "key",
+      "rows": [
+       7
+      ]
+     },
+     {
       "t": "Wait for her partner to be tested first",
       "role": "do not",
       "rows": [
@@ -14007,6 +14007,13 @@ const ITEMS = {
     "task": "What is the most likely cause of her PID?",
     "options": [
      {
+      "t": "A sexually transmitted infection",
+      "role": "key",
+      "rows": [
+       11
+      ]
+     },
+     {
       "t": "Bacteria after a hysteroscopy",
       "role": "elsewhere",
       "rows": [
@@ -14023,13 +14030,6 @@ const ITEMS = {
        11
       ],
       "why": "A coil raises the risk of PID from vaginal bacteria, but she has none fitted."
-     },
-     {
-      "t": "A sexually transmitted infection",
-      "role": "key",
-      "rows": [
-       11
-      ]
      },
      {
       "t": "Bacteria after a previous birth",
@@ -14068,14 +14068,6 @@ const ITEMS = {
       "why": "She should wait until both have finished antibiotics, symptoms have gone and tests show the infection has gone."
      },
      {
-      "t": "When both are treated and tests are clear",
-      "role": "key",
-      "rows": [
-       17,
-       16
-      ]
-     },
-     {
       "t": "Once her own antibiotics are finished",
       "role": "do not",
       "rows": [
@@ -14098,6 +14090,14 @@ const ITEMS = {
        17
       ],
       "why": "She is advised to stop having sex until treatment is complete; condoms are advised if she does have sex."
+     },
+     {
+      "t": "When both are treated and tests are clear",
+      "role": "key",
+      "rows": [
+       17,
+       16
+      ]
      }
     ],
     "idea": "People treated for PID should stop having sex until they and their partners have finished antibiotics, symptoms have gone and tests show the infection has gone."
@@ -14138,6 +14138,13 @@ const ITEMS = {
     "task": "What should happen now?",
     "options": [
      {
+      "t": "Call 999 or go to A&E",
+      "role": "key",
+      "rows": [
+       8
+      ]
+     },
+     {
       "t": "Book a GP appointment for this week",
       "role": "do not",
       "rows": [
@@ -14152,13 +14159,6 @@ const ITEMS = {
        8
       ],
       "why": "Vomiting blood or vomit like ground coffee needs 999 or A&E straight away."
-     },
-     {
-      "t": "Call 999 or go to A&E",
-      "role": "key",
-      "rows": [
-       8
-      ]
      }
     ],
     "idea": "Vomiting bright red blood or vomit like ground coffee, or passing black, sticky stools, needs 999 or A&E."
@@ -14180,19 +14180,19 @@ const ITEMS = {
       "why": "The main causes are Helicobacter pylori infection and regular use of NSAIDs such as ibuprofen."
      },
      {
+      "t": "H pylori infection and NSAIDs such as ibuprofen",
+      "role": "key",
+      "rows": [
+       3
+      ]
+     },
+     {
       "t": "A low-fibre diet and drinking coffee",
       "role": "elsewhere",
       "rows": [
        3
       ],
       "why": "The main causes are H pylori infection and regular use of anti-inflammatory painkillers."
-     },
-     {
-      "t": "H pylori infection and NSAIDs such as ibuprofen",
-      "role": "key",
-      "rows": [
-       3
-      ]
      }
     ],
     "idea": "The main causes of stomach ulcers are Helicobacter pylori infection and regular use of NSAIDs such as ibuprofen."
@@ -14214,19 +14214,19 @@ const ITEMS = {
       "why": "Weight loss without trying or difficult swallowing needs an urgent GP appointment or NHS 111."
      },
      {
-      "t": "Urgent GP appointment or NHS 111",
-      "role": "key",
-      "rows": [
-       7
-      ]
-     },
-     {
       "t": "Buy indigestion tablets from a pharmacy",
       "role": "do not",
       "rows": [
        7
       ],
       "why": "These symptoms need an urgent GP appointment or NHS 111."
+     },
+     {
+      "t": "Urgent GP appointment or NHS 111",
+      "role": "key",
+      "rows": [
+       7
+      ]
      }
     ],
     "idea": "With stomach ulcer symptoms, weight loss without trying, difficult or painful swallowing, a lump or repeated vomiting need an urgent GP appointment or NHS 111."
@@ -14323,13 +14323,6 @@ const ITEMS = {
     "task": "Which position tends to ease this pain?",
     "options": [
      {
-      "t": "Leaning forward",
-      "role": "key",
-      "rows": [
-       6
-      ]
-     },
-     {
       "t": "Lying flat on the back",
       "role": "do not",
       "rows": [
@@ -14344,6 +14337,13 @@ const ITEMS = {
        6
       ],
       "why": "Lying down, especially on the left side, can worsen the pain."
+     },
+     {
+      "t": "Leaning forward",
+      "role": "key",
+      "rows": [
+       6
+      ]
      }
     ],
     "idea": "Pericarditis pain usually worsens with lying down or coughing and improves on leaning forward."
@@ -14357,19 +14357,19 @@ const ITEMS = {
     "task": "How should the tracing be interpreted?",
     "options": [
      {
+      "t": "Early repolarisation and acute MI can mimic it",
+      "role": "key",
+      "rows": [
+       22
+      ]
+     },
+     {
       "t": "This pattern establishes acute myocardial infarction by itself",
       "role": "do not",
       "rows": [
        22
       ],
       "why": "Acute myocardial infarction and acute pericarditis can have similar ECG abnormalities, so this pattern alone is not diagnostic of infarction."
-     },
-     {
-      "t": "Early repolarisation and acute MI can mimic it",
-      "role": "key",
-      "rows": [
-       22
-      ]
      },
      {
       "t": "This pattern appears only in acute pericarditis",
@@ -14391,6 +14391,13 @@ const ITEMS = {
     "task": "What signal pattern is typical in this phase?",
     "options": [
      {
+      "t": "Increases in T2-STIR signal and late gadolinium enhancement",
+      "role": "key",
+      "rows": [
+       12
+      ]
+     },
+     {
       "t": "Increased T2-STIR signal and reduced late gadolinium enhancement",
       "role": "do not",
       "rows": [
@@ -14405,13 +14412,6 @@ const ITEMS = {
        12
       ],
       "why": "The increased T2-STIR signal disappears in the chronic phase. Late gadolinium enhancement then correlates with severity and outcomes."
-     },
-     {
-      "t": "Increases in T2-STIR signal and late gadolinium enhancement",
-      "role": "key",
-      "rows": [
-       12
-      ]
      }
     ],
     "idea": "In the acute phase both T2-STIR signal and late gadolinium enhancement are typically increased on cardiac magnetic resonance imaging."
@@ -14459,13 +14459,6 @@ const ITEMS = {
     "task": "Which class of medicine may be used for this purpose?",
     "options": [
      {
-      "t": "An antibiotic",
-      "role": "key",
-      "rows": [
-       14
-      ]
-     },
-     {
       "t": "An anti-inflammatory painkiller",
       "role": "elsewhere",
       "rows": [
@@ -14481,6 +14474,13 @@ const ITEMS = {
        14
       ],
       "why": "Steroids may be used if colchicine is ineffective. Antibiotics may be prescribed if bacterial infection causes the pericarditis."
+     },
+     {
+      "t": "An antibiotic",
+      "role": "key",
+      "rows": [
+       14
+      ]
      }
     ],
     "idea": "Treatment depends on the cause. Antibiotics may be prescribed if bacterial infection causes pericarditis."
@@ -14502,19 +14502,19 @@ const ITEMS = {
       "why": "In constriction there is dissociation of intrathoracic and intracardiac pressures with respiration, and ventricular dependence with raised filling pressure on both sides."
      },
      {
+      "t": "Pressure changes inside the chest and inside the heart are dissociated",
+      "role": "key",
+      "rows": [
+       20
+      ]
+     },
+     {
       "t": "Pressure changes inside the chest and inside the heart remain coupled",
       "role": "do not",
       "rows": [
        20
       ],
       "why": "Constrictive physiology shows dissociation between intrathoracic and intracardiac pressures with respiration."
-     },
-     {
-      "t": "Pressure changes inside the chest and inside the heart are dissociated",
-      "role": "key",
-      "rows": [
-       20
-      ]
      }
     ],
     "idea": "Constrictive physiology shows dissociation of intrathoracic and intracardiac pressures with respiration, plus interventricular dependence with increased diastolic filling pressures on both sides."
@@ -14705,14 +14705,6 @@ const ITEMS = {
     "task": "How can the deposits affect blood flow to the legs?",
     "options": [
      {
-      "t": "They narrow or block arteries and restrict flow",
-      "role": "key",
-      "rows": [
-       2,
-       3
-      ]
-     },
-     {
       "t": "They widen arteries and increase flow to the legs",
       "role": "do not",
       "rows": [
@@ -14727,6 +14719,14 @@ const ITEMS = {
        3
       ],
       "why": "Narrowing or blockage caused by fatty deposits restricts blood flow to the legs."
+     },
+     {
+      "t": "They narrow or block arteries and restrict flow",
+      "role": "key",
+      "rows": [
+       2,
+       3
+      ]
      }
     ],
     "idea": "Atherosclerosis is the build-up of fatty deposits that narrow or block arteries and restrict blood flow to the legs."
@@ -14749,6 +14749,15 @@ const ITEMS = {
       "why": "Chronic limb-threatening ischaemia refers to rest pain, ulceration or necrosis. This pain goes away with rest."
      },
      {
+      "t": "Intermittent claudication",
+      "role": "key",
+      "rows": [
+       4,
+       5,
+       10
+      ]
+     },
+     {
       "t": "Asymptomatic peripheral arterial disease",
       "role": "elsewhere",
       "rows": [
@@ -14757,15 +14766,6 @@ const ITEMS = {
        10
       ],
       "why": "Peripheral arterial disease can be asymptomatic, but this patient has leg pain on walking that improves with rest."
-     },
-     {
-      "t": "Intermittent claudication",
-      "role": "key",
-      "rows": [
-       4,
-       5,
-       10
-      ]
      }
     ],
     "idea": "Exercise-related leg pain in intermittent claudication reflects insufficient oxygen supply to the muscles. The pain improves with rest."
@@ -14788,14 +14788,6 @@ const ITEMS = {
       "why": "Asymptomatic disease has no symptoms. Rest pain and ulceration fit chronic limb-threatening ischaemia."
      },
      {
-      "t": "Chronic limb-threatening ischaemia",
-      "role": "key",
-      "rows": [
-       7,
-       10
-      ]
-     },
-     {
       "t": "Intermittent claudication",
       "role": "elsewhere",
       "rows": [
@@ -14803,6 +14795,14 @@ const ITEMS = {
        10
       ],
       "why": "Intermittent claudication causes pain on walking that eases with rest. Rest pain and ulceration fit chronic limb-threatening ischaemia."
+     },
+     {
+      "t": "Chronic limb-threatening ischaemia",
+      "role": "key",
+      "rows": [
+       7,
+       10
+      ]
      }
     ],
     "idea": "Chronic limb-threatening ischaemia is the term for peripheral arterial disease with rest pain, ulceration or necrosis."
@@ -14816,19 +14816,19 @@ const ITEMS = {
     "task": "Which test is used for this purpose?",
     "options": [
      {
-      "t": "An ankle brachial pressure index test",
-      "role": "key",
-      "rows": [
-       8
-      ]
-     },
-     {
       "t": "An examination of the legs alone",
       "role": "elsewhere",
       "rows": [
        8
       ],
       "why": "Examining the legs is part of assessment. Comparing arm and ankle pressures is the role of the ankle brachial pressure index test."
+     },
+     {
+      "t": "An ankle brachial pressure index test",
+      "role": "key",
+      "rows": [
+       8
+      ]
      },
      {
       "t": "A blood test as part of the assessment",
@@ -14850,13 +14850,6 @@ const ITEMS = {
     "task": "Which advice applies to him?",
     "options": [
      {
-      "t": "Avoid smoking because it can worsen the symptoms",
-      "role": "key",
-      "rows": [
-       11
-      ]
-     },
-     {
       "t": "Avoid smoking only once the pain starts to occur at rest",
       "role": "do not",
       "rows": [
@@ -14864,6 +14857,13 @@ const ITEMS = {
        11
       ],
       "why": "Rest pain may develop if the disease worsens. The advice to avoid smoking already applies after diagnosis, without waiting for rest pain."
+     },
+     {
+      "t": "Avoid smoking because it can worsen the symptoms",
+      "role": "key",
+      "rows": [
+       11
+      ]
      },
      {
       "t": "Continue smoking because it leaves leg symptoms unchanged",
@@ -14885,19 +14885,19 @@ const ITEMS = {
     "task": "How might the programme be carried out?",
     "options": [
      {
+      "t": "With professional help or on their own, where possible",
+      "role": "key",
+      "rows": [
+       12
+      ]
+     },
+     {
       "t": "Independently, with no role for professional help",
       "role": "do not",
       "rows": [
        12
       ],
       "why": "A healthcare professional can help with an exercise programme. Some people may be able to do it on their own."
-     },
-     {
-      "t": "With professional help or on their own, where possible",
-      "role": "key",
-      "rows": [
-       12
-      ]
      },
      {
       "t": "Only with professional supervision",
@@ -14919,6 +14919,13 @@ const ITEMS = {
     "task": "What is the aim of this procedure?",
     "options": [
      {
+      "t": "Improve blood flow to the affected leg",
+      "role": "key",
+      "rows": [
+       13
+      ]
+     },
+     {
       "t": "Remove the affected leg to address severe pain",
       "role": "elsewhere",
       "rows": [
@@ -14926,13 +14933,6 @@ const ITEMS = {
        14
       ],
       "why": "Amputation may be needed for severe pain when other treatments have not helped. Widening or unblocking an artery aims to improve blood flow."
-     },
-     {
-      "t": "Improve blood flow to the affected leg",
-      "role": "key",
-      "rows": [
-       13
-      ]
      },
      {
       "t": "Address the higher risk of heart attack and stroke directly",
@@ -14965,6 +14965,13 @@ const ITEMS = {
       "why": "Pain on walking that settles with rest is intermittent claudication. Gangrene may mean the leg needs amputation."
      },
      {
+      "t": "Gangrene in the affected leg",
+      "role": "key",
+      "rows": [
+       15
+      ]
+     },
+     {
       "t": "Peripheral arterial disease without symptoms",
       "role": "elsewhere",
       "rows": [
@@ -14973,13 +14980,6 @@ const ITEMS = {
        15
       ],
       "why": "Peripheral arterial disease can have no symptoms. Gangrene, as a complication in the leg, can lead to amputation."
-     },
-     {
-      "t": "Gangrene in the affected leg",
-      "role": "key",
-      "rows": [
-       15
-      ]
      }
     ],
     "idea": "Ulceration and gangrene are possible complications of peripheral arterial disease and may mean the affected leg needs amputation."
@@ -14993,19 +14993,19 @@ const ITEMS = {
     "task": "Which explanation should they receive?",
     "options": [
      {
+      "t": "Risk is higher for leg ischaemia as well as heart attack and stroke",
+      "role": "key",
+      "rows": [
+       17
+      ]
+     },
+     {
       "t": "Risk of local and systemic events increases only once symptoms appear",
       "role": "do not",
       "rows": [
        17
       ],
       "why": "Increased risk of local ischaemic events and systemic complications is also reported in people with asymptomatic disease."
-     },
-     {
-      "t": "Risk is higher for leg ischaemia as well as heart attack and stroke",
-      "role": "key",
-      "rows": [
-       17
-      ]
      },
      {
       "t": "Risk is higher for leg ischaemia but unchanged for heart attack and stroke",
@@ -15182,19 +15182,19 @@ const ITEMS = {
       "why": "The effusion is typically unilateral, but it can vary widely in size."
      },
      {
-      "t": "It is typically unilateral and can vary widely in size",
-      "role": "key",
-      "rows": [
-       37
-      ]
-     },
-     {
       "t": "It is typically bilateral and remains similar in size",
       "role": "do not",
       "rows": [
        37
       ],
       "why": "The effusion is typically unilateral, and its size can vary widely."
+     },
+     {
+      "t": "It is typically unilateral and can vary widely in size",
+      "role": "key",
+      "rows": [
+       37
+      ]
      }
     ],
     "idea": "Tuberculous pleural effusion is typically unilateral. Its size can vary widely."
@@ -15217,13 +15217,6 @@ const ITEMS = {
       "why": "An organising pleural infection forms a pleural peel. Diffuse pale micronodules on a hyperaemic background are characteristic of tuberculous involvement."
      },
      {
-      "t": "Tuberculous pleural involvement",
-      "role": "key",
-      "rows": [
-       41
-      ]
-     },
-     {
       "t": "Malignant pleural involvement",
       "role": "elsewhere",
       "rows": [
@@ -15231,6 +15224,13 @@ const ITEMS = {
        42
       ],
       "why": "Atypical tuberculous appearances may mimic malignant involvement. The classic micronodular appearance on a hyperaemic background is highly specific for tuberculosis."
+     },
+     {
+      "t": "Tuberculous pleural involvement",
+      "role": "key",
+      "rows": [
+       41
+      ]
      }
     ],
     "idea": "A strawberry-like pleural surface with pale micronodules on a hyperaemic background, or sago-like nodules, is highly specific for tuberculous involvement."
@@ -15279,19 +15279,19 @@ const ITEMS = {
     "task": "What does this indicate about their cancer?",
     "options": [
      {
-      "t": "It is disseminated or advanced and is associated with shorter life expectancy",
-      "role": "key",
-      "rows": [
-       3
-      ]
-     },
-     {
       "t": "It can be classed as benign because the cells are outside the primary tumour",
       "role": "do not",
       "rows": [
        3
       ],
       "why": "Finding malignant cells in pleural fluid or tissue confirms disseminated or advanced cancer."
+     },
+     {
+      "t": "It is disseminated or advanced and is associated with shorter life expectancy",
+      "role": "key",
+      "rows": [
+       3
+      ]
      },
      {
       "t": "It is localised and has no association with lower life expectancy",
@@ -15312,6 +15312,14 @@ const ITEMS = {
     "stem": "A 26-year-old man moved to the UK two months ago from a country with a high prevalence of tuberculosis. He has had three weeks of fever, night sweats, a non-productive cough and pleuritic chest pain. A chest X-ray shows a unilateral moderate pleural effusion. Diagnostic aspiration shows a lymphocyte-predominant exudate.",
     "task": "Which further pleural fluid finding would most strongly support the likely diagnosis?",
     "options": [
+     {
+      "t": "Raised adenosine deaminase",
+      "role": "key",
+      "rows": [
+       35,
+       37
+      ]
+     },
      {
       "t": "Adenocarcinoma cells on immunohistochemistry",
       "role": "elsewhere",
@@ -15336,14 +15344,6 @@ const ITEMS = {
        23
       ],
       "why": "A fibrinopurulent stage belongs to pleural infection, after the simple exudate stage."
-     },
-     {
-      "t": "Raised adenosine deaminase",
-      "role": "key",
-      "rows": [
-       35,
-       37
-      ]
      }
     ],
     "idea": "A lymphocyte-predominant exudate with raised ADA is highly suggestive of tuberculosis in high-prevalence settings; cultures from pleural fluid have a low yield."
@@ -15373,6 +15373,14 @@ const ITEMS = {
       "why": "The LENT score estimates mortality risk in malignant pleural effusion; it does not make the diagnosis."
      },
      {
+      "t": "Empirical anti-tuberculous treatment",
+      "role": "do not",
+      "rows": [
+       35
+      ],
+      "why": "In a low-prevalence region, no lymphocyte predominance and no raised ADA make tuberculosis unlikely."
+     },
+     {
       "t": "Thoracoscopy with biopsy",
       "role": "key",
       "rows": [
@@ -15380,14 +15388,6 @@ const ITEMS = {
        35,
        24
       ]
-     },
-     {
-      "t": "Empirical anti-tuberculous treatment",
-      "role": "do not",
-      "rows": [
-       35
-      ],
-      "why": "In a low-prevalence region, no lymphocyte predominance and no raised ADA make tuberculosis unlikely."
      }
     ],
     "idea": "Medical thoracoscopy gives the highest diagnostic yield for pleural malignancy and tuberculosis; negative cytology does not exclude malignancy because few malignant cells may reach the fluid."
@@ -15409,14 +15409,6 @@ const ITEMS = {
       "why": "The organising stage of pleural infection forms a pleural peel."
      },
      {
-      "t": "Tuberculous pleurisy",
-      "role": "key",
-      "rows": [
-       41,
-       26
-      ]
-     },
-     {
       "t": "Metastatic adenocarcinoma",
       "role": "elsewhere",
       "rows": [
@@ -15424,6 +15416,14 @@ const ITEMS = {
        15
       ],
       "why": "Malignant effusion is common, but this thoracoscopic pattern is considered highly specific for tuberculosis."
+     },
+     {
+      "t": "Tuberculous pleurisy",
+      "role": "key",
+      "rows": [
+       41,
+       26
+      ]
      },
      {
       "t": "Malignant pleural mesothelioma",
@@ -15622,20 +15622,20 @@ const ITEMS = {
     "task": "Which medicine is used to improve her fertility?",
     "options": [
      {
-      "t": "Clomifene",
-      "role": "key",
-      "rows": [
-       10,
-       12
-      ]
-     },
-     {
       "t": "The combined pill",
       "role": "elsewhere",
       "rows": [
        10
       ],
       "why": "The combined pill treats irregular periods and is not used while trying to conceive."
+     },
+     {
+      "t": "Clomifene",
+      "role": "key",
+      "rows": [
+       10,
+       12
+      ]
      },
      {
       "t": "Spironolactone",
@@ -15688,19 +15688,19 @@ const ITEMS = {
       "why": "Clomifene improves fertility; it does not reduce hair growth."
      },
      {
-      "t": "Eflornithine",
-      "role": "key",
-      "rows": [
-       10
-      ]
-     },
-     {
       "t": "The progestogen-only pill",
       "role": "elsewhere",
       "rows": [
        10
       ],
       "why": "The progestogen-only pill is used for irregular periods."
+     },
+     {
+      "t": "Eflornithine",
+      "role": "key",
+      "rows": [
+       10
+      ]
      },
      {
       "t": "An IUS",
@@ -15730,14 +15730,6 @@ const ITEMS = {
       "why": "An IUS treats irregular periods and would not help pregnancy."
      },
      {
-      "t": "Laparoscopic ovarian drilling",
-      "role": "key",
-      "rows": [
-       13,
-       12
-      ]
-     },
-     {
       "t": "Electrolysis",
       "role": "elsewhere",
       "rows": [
@@ -15745,6 +15737,14 @@ const ITEMS = {
        13
       ],
       "why": "Electrolysis removes unwanted hair; it does not help release eggs."
+     },
+     {
+      "t": "Laparoscopic ovarian drilling",
+      "role": "key",
+      "rows": [
+       13,
+       12
+      ]
      },
      {
       "t": "An ultrasound scan of the ovaries",
@@ -15822,6 +15822,14 @@ const ITEMS = {
       "why": "The clot usually travels to the lungs before it causes a blockage. Most embolic material comes from the lower limbs."
      },
      {
+      "t": "A lower limb",
+      "role": "key",
+      "rows": [
+       4,
+       5
+      ]
+     },
+     {
       "t": "An upper limb",
       "role": "elsewhere",
       "rows": [
@@ -15829,14 +15837,6 @@ const ITEMS = {
        7
       ],
       "why": "An arm clot can cause pain and swelling. Most pulmonary emboli come from thrombotic material that dislodges from the lower limbs."
-     },
-     {
-      "t": "A lower limb",
-      "role": "key",
-      "rows": [
-       4,
-       5
-      ]
      }
     ],
     "idea": "Most pulmonary emboli come from thrombotic material that dislodges from the lower limbs and obstructs a pulmonary artery."
@@ -15849,13 +15849,6 @@ const ITEMS = {
     "stem": "A woman with sudden difficulty breathing also reports chest pain. A pulmonary embolism is suspected.",
     "task": "Which pattern of chest pain supports this suspicion?",
     "options": [
-     {
-      "t": "It worsens on breathing in",
-      "role": "key",
-      "rows": [
-       6
-      ]
-     },
      {
       "t": "It eases on breathing in",
       "role": "do not",
@@ -15871,6 +15864,13 @@ const ITEMS = {
        6
       ],
       "why": "The symptom described for PE is pain that gets worse on inspiration."
+     },
+     {
+      "t": "It worsens on breathing in",
+      "role": "key",
+      "rows": [
+       6
+      ]
      }
     ],
     "idea": "Chest pain that worsens with inspiration can accompany sudden difficulty breathing in pulmonary embolism."
@@ -15884,19 +15884,19 @@ const ITEMS = {
     "task": "Which pattern follows as right ventricular afterload rises?",
     "options": [
      {
-      "t": "The right ventricle dilates and the left underfills",
-      "role": "key",
-      "rows": [
-       25
-      ]
-     },
-     {
       "t": "Both ventricles dilate as the afterload rises",
       "role": "do not",
       "rows": [
        25
       ],
       "why": "The right ventricle dilates but the left ventricle underfills."
+     },
+     {
+      "t": "The right ventricle dilates and the left underfills",
+      "role": "key",
+      "rows": [
+       25
+      ]
      },
      {
       "t": "The left ventricle dilates and the right underfills",
@@ -15918,6 +15918,13 @@ const ITEMS = {
     "task": "What comes first?",
     "options": [
      {
+      "t": "Assess pre-test probability",
+      "role": "key",
+      "rows": [
+       11
+      ]
+     },
+     {
       "t": "Arrange thoracic imaging",
       "role": "elsewhere",
       "rows": [
@@ -15932,13 +15939,6 @@ const ITEMS = {
        11
       ],
       "why": "D-dimer testing follows the assessment of pre-test probability when indicated."
-     },
-     {
-      "t": "Assess pre-test probability",
-      "role": "key",
-      "rows": [
-       11
-      ]
      }
     ],
     "idea": "The sequence starts with pre-test probability assessment. It includes D-dimer when indicated and thoracic imaging."
@@ -15951,14 +15951,6 @@ const ITEMS = {
     "stem": "A patient with pulmonary embolism has a CT pulmonary angiogram.",
     "task": "Which finding would indicate right ventricular dysfunction?",
     "options": [
-     {
-      "t": "Bowing of the interventricular septum",
-      "role": "key",
-      "rows": [
-       35,
-       37
-      ]
-     },
      {
       "t": "A decrease in pulmonary artery diameter",
       "role": "do not",
@@ -15974,6 +15966,14 @@ const ITEMS = {
        37
       ],
       "why": "The right-to-left ventricular end-diastolic diameter ratio is elevated in right ventricular dysfunction."
+     },
+     {
+      "t": "Bowing of the interventricular septum",
+      "role": "key",
+      "rows": [
+       35,
+       37
+      ]
      }
     ],
     "idea": "Interventricular septal bowing is a CT pulmonary angiogram sign of right ventricular dysfunction. In pulmonary embolism, right ventricular dysfunction is associated with adverse outcomes."
@@ -16031,6 +16031,13 @@ const ITEMS = {
       "why": "Surgical embolectomy is one option. Systemic anticoagulation is the main approach in this risk group."
      },
      {
+      "t": "Systemic anticoagulation",
+      "role": "key",
+      "rows": [
+       43
+      ]
+     },
+     {
       "t": "Routine systemic thrombolysis",
       "role": "do not",
       "rows": [
@@ -16038,13 +16045,6 @@ const ITEMS = {
        50
       ],
       "why": "Routine systemic thrombolysis is not recommended in intermediate-risk pulmonary embolism."
-     },
-     {
-      "t": "Systemic anticoagulation",
-      "role": "key",
-      "rows": [
-       43
-      ]
      }
     ],
     "idea": "Systemic anticoagulation is the main treatment in intermediate-risk PE. Routine systemic thrombolysis is not recommended."
@@ -16058,6 +16058,14 @@ const ITEMS = {
     "task": "Which additional finding supports this plan?",
     "options": [
      {
+      "t": "No right ventricular dysfunction on imaging",
+      "role": "key",
+      "rows": [
+       35,
+       55
+      ]
+     },
+     {
       "t": "A high natriuretic peptide concentration",
       "role": "elsewhere",
       "rows": [
@@ -16065,14 +16073,6 @@ const ITEMS = {
        55
       ],
       "why": "High BNP or NT-proBNP levels have been linked to clinical worsening in acute PE."
-     },
-     {
-      "t": "No right ventricular dysfunction on imaging",
-      "role": "key",
-      "rows": [
-       35,
-       55
-      ]
      },
      {
       "t": "A rise in cardiac troponin",
@@ -16095,6 +16095,13 @@ const ITEMS = {
     "task": "Which additional option can be considered because of the recurrence?",
     "options": [
      {
+      "t": "Place an inferior vena cava filter",
+      "role": "key",
+      "rows": [
+       52
+      ]
+     },
+     {
       "t": "Give routine systemic thrombolysis",
       "role": "do not",
       "rows": [
@@ -16111,13 +16118,6 @@ const ITEMS = {
        55
       ],
       "why": "Outpatient treatment appears safe only in selected patients identified as low risk who have no right ventricular dysfunction. Recurrence during therapeutic anticoagulation is a reason a filter can be considered."
-     },
-     {
-      "t": "Place an inferior vena cava filter",
-      "role": "key",
-      "rows": [
-       52
-      ]
      }
     ],
     "idea": "Recurrent PE despite therapeutic anticoagulation is one situation in which an inferior vena cava filter can be considered."
@@ -16140,13 +16140,6 @@ const ITEMS = {
       "why": "In acute pulmonary embolism, hypoxia can trigger local vasoconstriction and raise right ventricular afterload. In this chronic complication, right ventricular growth raises oxygen demand beyond the supply."
      },
      {
-      "t": "Its oxygen demand outstrips coronary blood supply",
-      "role": "key",
-      "rows": [
-       57
-      ]
-     },
-     {
       "t": "An abrupt pressure rise makes the left ventricle underfill",
       "role": "elsewhere",
       "rows": [
@@ -16154,6 +16147,13 @@ const ITEMS = {
        57
       ],
       "why": "This pattern is described during acute PE. In chronic thromboembolic pulmonary hypertension, dilatation and wall hypertrophy raise right ventricular oxygen demand beyond the supply."
+     },
+     {
+      "t": "Its oxygen demand outstrips coronary blood supply",
+      "role": "key",
+      "rows": [
+       57
+      ]
      }
     ],
     "idea": "Right ventricular dilatation and wall hypertrophy increase oxygen demand in chronic thromboembolic pulmonary hypertension. Coronary blood flow cannot meet it, resulting in right ventricular wall ischaemia."
@@ -16166,6 +16166,14 @@ const ITEMS = {
     "stem": "A 68-year-old man on the orthopaedic ward, 3 days after a hip replacement, suddenly becomes breathless. He is cold and clammy, pulse 128/min, blood pressure 78/50 mmHg despite fluids. A bedside echocardiogram shows a dilated right ventricle, and CT pulmonary angiography confirms a large pulmonary embolism.",
     "task": "What is the most appropriate next step in management?",
     "options": [
+     {
+      "t": "Organ support and prompt reperfusion with thrombolysis",
+      "role": "key",
+      "rows": [
+       42,
+       34
+      ]
+     },
      {
       "t": "Insertion of an inferior vena cava filter",
       "role": "elsewhere",
@@ -16193,14 +16201,6 @@ const ITEMS = {
       "why": "Anticoagulation is the main treatment for intermediate-risk PE; a high-risk PE in shock needs organ support and prompt reperfusion."
      },
      {
-      "t": "Organ support and prompt reperfusion with thrombolysis",
-      "role": "key",
-      "rows": [
-       42,
-       34
-      ]
-     },
-     {
       "t": "A direct oral anticoagulant with early discharge",
       "role": "do not",
       "rows": [
@@ -16221,20 +16221,20 @@ const ITEMS = {
     "task": "What is the most appropriate initial treatment?",
     "options": [
      {
-      "t": "Systemic anticoagulation with LMWH or a DOAC",
-      "role": "key",
-      "rows": [
-       43,
-       47
-      ]
-     },
-     {
       "t": "Routine systemic thrombolysis",
       "role": "do not",
       "rows": [
        50
       ],
       "why": "Routine systemic thrombolysis in intermediate-risk PE is not recommended."
+     },
+     {
+      "t": "Systemic anticoagulation with LMWH or a DOAC",
+      "role": "key",
+      "rows": [
+       43,
+       47
+      ]
      },
      {
       "t": "Outpatient DOAC with clinic follow-up",
@@ -16325,14 +16325,6 @@ const ITEMS = {
     "task": "What is the most appropriate plan?",
     "options": [
      {
-      "t": "Anticoagulation as an outpatient",
-      "role": "key",
-      "rows": [
-       55,
-       44
-      ]
-     },
-     {
       "t": "Systemic thrombolysis",
       "role": "elsewhere",
       "rows": [
@@ -16364,6 +16356,14 @@ const ITEMS = {
        55
       ],
       "why": "Hospital monitoring is for patients at increased risk of complications; low-risk PE without RV dysfunction can be treated as an outpatient."
+     },
+     {
+      "t": "Anticoagulation as an outpatient",
+      "role": "key",
+      "rows": [
+       55,
+       44
+      ]
      }
     ],
     "idea": "Low-risk PE (by PESI, sPESI or Hestia) without right ventricular dysfunction can be treated with anticoagulation as an outpatient."
@@ -16377,19 +16377,19 @@ const ITEMS = {
     "task": "What is the best reason for this choice?",
     "options": [
      {
-      "t": "He may soon need fibrinolysis, catheter treatment or surgery",
-      "role": "key",
-      "rows": [
-       47
-      ]
-     },
-     {
       "t": "Guidelines name it for all intermediate-risk PE",
       "role": "elsewhere",
       "rows": [
        47
       ],
       "why": "There are no clear recommendations on the anticoagulant of choice in intermediate-risk PE."
+     },
+     {
+      "t": "He may soon need fibrinolysis, catheter treatment or surgery",
+      "role": "key",
+      "rows": [
+       47
+      ]
      },
      {
       "t": "It clears thrombus faster than thrombolysis",
@@ -16445,6 +16445,14 @@ const ITEMS = {
       "why": "Anticoagulant may be given before any test results, and PE can be life-threatening if not treated quickly."
      },
      {
+      "t": "Anticoagulant injection before the scan",
+      "role": "key",
+      "rows": [
+       44,
+       11
+      ]
+     },
+     {
       "t": "Discharge with outpatient follow-up",
       "role": "do not",
       "rows": [
@@ -16460,14 +16468,6 @@ const ITEMS = {
        50
       ],
       "why": "Thrombolysis is reperfusion for high-risk PE; she is haemodynamically stable."
-     },
-     {
-      "t": "Anticoagulant injection before the scan",
-      "role": "key",
-      "rows": [
-       44,
-       11
-      ]
      }
     ],
     "idea": "In suspected PE, an anticoagulant injection may be given before any test results, because anticoagulants stop clots growing and prevent new ones."
@@ -16698,19 +16698,19 @@ const ITEMS = {
     "task": "Which underlying condition is its main cause?",
     "options": [
      {
-      "t": "Pneumonia",
-      "role": "key",
-      "rows": [
-       3
-      ]
-     },
-     {
       "t": "Exacerbation of chronic lung disease",
       "role": "do not",
       "rows": [
        3
       ],
       "why": "Hypoxaemia due to chronic lung disease exacerbation is excluded."
+     },
+     {
+      "t": "Pneumonia",
+      "role": "key",
+      "rows": [
+       3
+      ]
      },
      {
       "t": "Cardiogenic pulmonary oedema",
@@ -16732,13 +16732,6 @@ const ITEMS = {
     "task": "Which function specifically fails in this type?",
     "options": [
      {
-      "t": "Oxygenation during gas exchange",
-      "role": "key",
-      "rows": [
-       3
-      ]
-     },
-     {
       "t": "Carbon dioxide removal specifically",
       "role": "elsewhere",
       "rows": [
@@ -16746,6 +16739,13 @@ const ITEMS = {
        2
       ],
       "why": "Carbon dioxide removal is part of gas exchange, but type 1 specifically denotes oxygenation failure."
+     },
+     {
+      "t": "Oxygenation during gas exchange",
+      "role": "key",
+      "rows": [
+       3
+      ]
      },
      {
       "t": "Gas exchange remains intact",
@@ -16810,19 +16810,19 @@ const ITEMS = {
       "why": "Ventilator-induced lung injury is established."
      },
      {
-      "t": "Specific lesions from oxygen toxicity remain hypothetical",
-      "role": "key",
-      "rows": [
-       11
-      ]
-     },
-     {
       "t": "Specific lesions from oxygen toxicity are established",
       "role": "do not",
       "rows": [
        11
       ],
       "why": "The specific lesions remain hypothetical."
+     },
+     {
+      "t": "Specific lesions from oxygen toxicity remain hypothetical",
+      "role": "key",
+      "rows": [
+       11
+      ]
      }
     ],
     "idea": "Respiratory failure and early death have been shown in animals. Specific oxygen-toxic lung lesions remain hypothetical."
@@ -17106,20 +17106,20 @@ const ITEMS = {
       "why": "Sudden new floaters, flashes and a moving dark shadow need urgent help, because they may signal a problem that could affect vision permanently."
      },
      {
-      "t": "Get urgent help today from NHS 111 or an optician",
-      "role": "key",
-      "rows": [
-       4,
-       15
-      ]
-     },
-     {
       "t": "Book a routine eye test for next month",
       "role": "do not",
       "rows": [
        15
       ],
       "why": "These symptoms need urgent help from an optician or NHS 111, not a routine appointment."
+     },
+     {
+      "t": "Get urgent help today from NHS 111 or an optician",
+      "role": "key",
+      "rows": [
+       4,
+       15
+      ]
      }
     ],
     "idea": "Sudden floaters, light flashes, a dark curtain or shadow moving across vision, or sudden blurred eyesight need urgent help, because detachment needs rapid treatment."
@@ -17132,6 +17132,13 @@ const ITEMS = {
     "stem": "A 70-year-old man has had the same few floaters for years. They are not getting worse and his vision is unchanged.",
     "task": "Which statement fits best?",
     "options": [
+     {
+      "t": "Longstanding, stable floaters are usually harmless",
+      "role": "key",
+      "rows": [
+       14
+      ]
+     },
      {
       "t": "Any floater means the retina is coming loose",
       "role": "elsewhere",
@@ -17148,13 +17155,6 @@ const ITEMS = {
        16
       ],
       "why": "Treatment is usually only needed if the problem could affect vision."
-     },
-     {
-      "t": "Longstanding, stable floaters are usually harmless",
-      "role": "key",
-      "rows": [
-       14
-      ]
      }
     ],
     "idea": "Floaters and flashes are common and usually harmless, especially when longstanding, not worsening and not affecting vision."
@@ -17168,19 +17168,19 @@ const ITEMS = {
     "task": "What should he do?",
     "options": [
      {
-      "t": "Call the hospital or go to A&E",
-      "role": "key",
-      "rows": [
-       11
-      ]
-     },
-     {
       "t": "Take paracetamol and carry on as normal",
       "role": "do not",
       "rows": [
        11
       ],
       "why": "Symptoms that are getting worse after surgery need the hospital or A&E."
+     },
+     {
+      "t": "Call the hospital or go to A&E",
+      "role": "key",
+      "rows": [
+       11
+      ]
      },
      {
       "t": "Wait for his routine follow-up appointment",
@@ -17289,19 +17289,19 @@ const ITEMS = {
     "task": "Which medicine is usually started first?",
     "options": [
      {
-      "t": "Methotrexate",
-      "role": "key",
-      "rows": [
-       11
-      ]
-     },
-     {
       "t": "Co-codamol",
       "role": "elsewhere",
       "rows": [
        13
       ],
       "why": "Co-codamol treats pain without treating inflammation and does not slow progression."
+     },
+     {
+      "t": "Methotrexate",
+      "role": "key",
+      "rows": [
+       11
+      ]
      },
      {
       "t": "A biologic",
@@ -17356,19 +17356,19 @@ const ITEMS = {
       "why": "A chest X-ray at the start gives a baseline in case breathlessness or a dry cough develops; it is not the regular check."
      },
      {
-      "t": "Regular blood tests of cells and liver",
-      "role": "key",
-      "rows": [
-       12
-      ]
-     },
-     {
       "t": "Regular breathing tests",
       "role": "elsewhere",
       "rows": [
        12
       ],
       "why": "Breathing tests may be done at the start as a baseline; regular blood checks are what methotrexate needs."
+     },
+     {
+      "t": "Regular blood tests of cells and liver",
+      "role": "key",
+      "rows": [
+       12
+      ]
      },
      {
       "t": "No checks while he feels well",
@@ -17398,19 +17398,19 @@ const ITEMS = {
       "why": "Anaemia is common in rheumatoid arthritis but does not establish it."
      },
      {
-      "t": "They support but cannot prove it",
-      "role": "key",
-      "rows": [
-       9
-      ]
-     },
-     {
       "t": "They confirm rheumatoid arthritis",
       "role": "elsewhere",
       "rows": [
        9
       ],
       "why": "Blood tests may support the diagnosis but cannot prove it."
+     },
+     {
+      "t": "They support but cannot prove it",
+      "role": "key",
+      "rows": [
+       9
+      ]
      },
      {
       "t": "Normal results would exclude it",
@@ -17477,6 +17477,13 @@ const ITEMS = {
     "task": "Which investigation can provide the sample?",
     "options": [
      {
+      "t": "Endoscopic examination of the lungs",
+      "role": "key",
+      "rows": [
+       21
+      ]
+     },
+     {
       "t": "Plain radiography of the chest",
       "role": "elsewhere",
       "rows": [
@@ -17493,13 +17500,6 @@ const ITEMS = {
        21
       ],
       "why": "CT can look for signs of pulmonary sarcoidosis. Tissue can be removed for biopsy during endoscopic examination."
-     },
-     {
-      "t": "Endoscopic examination of the lungs",
-      "role": "key",
-      "rows": [
-       21
-      ]
      }
     ],
     "idea": "An endoscope may be passed down the throat to examine the lungs. A small tissue sample can also be removed for biopsy."
@@ -17522,13 +17522,6 @@ const ITEMS = {
       "why": "In acute sarcoidosis, symptoms start suddenly and usually clear within a few months or years."
      },
      {
-      "t": "Chronic sarcoidosis with progressive symptoms",
-      "role": "key",
-      "rows": [
-       17
-      ]
-     },
-     {
       "t": "Incidental sarcoidosis without any symptoms",
       "role": "elsewhere",
       "rows": [
@@ -17536,6 +17529,13 @@ const ITEMS = {
        17
       ],
       "why": "Sarcoidosis can be found after an X-ray for another reason when the person has no symptoms. This person has progressively worse symptoms."
+     },
+     {
+      "t": "Chronic sarcoidosis with progressive symptoms",
+      "role": "key",
+      "rows": [
+       17
+      ]
      }
     ],
     "idea": "A few people have gradually worsening symptoms of chronic sarcoidosis. Many granulomas can form in an organ and impair its function."
@@ -17548,13 +17548,6 @@ const ITEMS = {
     "stem": "A doctor recommends treatment for sarcoidosis to relieve symptoms and help prevent organ damage.",
     "task": "Which medicine is usually used?",
     "options": [
-     {
-      "t": "Steroid tablets",
-      "role": "key",
-      "rows": [
-       27
-      ]
-     },
      {
       "t": "Paracetamol tablets",
       "role": "elsewhere",
@@ -17572,6 +17565,13 @@ const ITEMS = {
        32
       ],
       "why": "Another immunosuppressant may be used if steroids are insufficient or there are concerns about steroid side effects."
+     },
+     {
+      "t": "Steroid tablets",
+      "role": "key",
+      "rows": [
+       27
+      ]
      }
     ],
     "idea": "When treatment is recommended, steroid tablets are usually used to reduce inflammation, prevent scarring and help protect affected organs."
@@ -17585,19 +17585,19 @@ const ITEMS = {
     "task": "Which dose pattern might be used?",
     "options": [
      {
+      "t": "A short high-dose period followed by a longer low-dose period",
+      "role": "key",
+      "rows": [
+       29
+      ]
+     },
+     {
       "t": "A high dose that continues unchanged for months or years",
       "role": "do not",
       "rows": [
        29
       ],
       "why": "If an initial high dose is used, the described pattern switches to a low dose for the following months or years."
-     },
-     {
-      "t": "A short high-dose period followed by a longer low-dose period",
-      "role": "key",
-      "rows": [
-       29
-      ]
      },
      {
       "t": "A short low-dose period followed by a longer high-dose period",
@@ -17619,19 +17619,19 @@ const ITEMS = {
     "task": "How should he approach these supplements?",
     "options": [
      {
-      "t": "Take them only if a doctor advises it",
-      "role": "key",
-      "rows": [
-       30
-      ]
-     },
-     {
       "t": "Avoid them regardless of a doctor's advice",
       "role": "do not",
       "rows": [
        30
       ],
       "why": "A doctor may advise them in some cases to help reduce osteoporosis risk from long-term steroids."
+     },
+     {
+      "t": "Take them only if a doctor advises it",
+      "role": "key",
+      "rows": [
+       30
+      ]
      },
      {
       "t": "Start them now without asking the doctor",
@@ -17652,14 +17652,6 @@ const ITEMS = {
     "stem": "A 34-year-old woman had a chest X-ray for a pre-employment check. It showed changes, and after further tests she was diagnosed with pulmonary sarcoidosis. She has no symptoms and works full time. At review six months later her X-ray changes are smaller than before.",
     "task": "What is the most appropriate management?",
     "options": [
-     {
-      "t": "Monitoring without treatment",
-      "role": "key",
-      "rows": [
-       24,
-       26
-      ]
-     },
      {
       "t": "An immunosuppressant medicine",
       "role": "elsewhere",
@@ -17684,6 +17676,14 @@ const ITEMS = {
        30
       ],
       "why": "These help reduce osteoporosis risk from long-term steroid use, and only if advised by a doctor; she is not taking steroids."
+     },
+     {
+      "t": "Monitoring without treatment",
+      "role": "key",
+      "rows": [
+       24,
+       26
+      ]
      },
      {
       "t": "Isolation from her colleagues",
@@ -17928,14 +17928,6 @@ const ITEMS = {
     "task": "Which statement is accurate?",
     "options": [
      {
-      "t": "It is a type of psychosis, not a split personality",
-      "role": "key",
-      "rows": [
-       3,
-       6
-      ]
-     },
-     {
       "t": "It means she has two separate personalities",
       "role": "elsewhere",
       "rows": [
@@ -17950,6 +17942,14 @@ const ITEMS = {
        6
       ],
       "why": "Schizophrenia does not usually make someone violent."
+     },
+     {
+      "t": "It is a type of psychosis, not a split personality",
+      "role": "key",
+      "rows": [
+       3,
+       6
+      ]
      }
     ],
     "idea": "Schizophrenia is often described as a type of psychosis; people with it do not have a split personality, and it does not usually make someone violent."
@@ -17962,6 +17962,13 @@ const ITEMS = {
     "stem": "A man with schizophrenia asks what treatment usually involves.",
     "task": "Which answer is most accurate?",
     "options": [
+     {
+      "t": "Antipsychotic medicines and CBT, tailored to him",
+      "role": "key",
+      "rows": [
+       10
+      ]
+     },
      {
       "t": "Surgery once medicines have been tried",
       "role": "elsewhere",
@@ -17978,13 +17985,6 @@ const ITEMS = {
        12
       ],
       "why": "It is usually treated with medicine and therapy; support and treatment reduce its impact on daily life."
-     },
-     {
-      "t": "Antipsychotic medicines and CBT, tailored to him",
-      "role": "key",
-      "rows": [
-       10
-      ]
      }
     ],
     "idea": "Schizophrenia is usually treated with medicine and therapy tailored to the person, in most cases antipsychotic medicines and CBT."
@@ -18054,14 +18054,6 @@ const ITEMS = {
     "task": "What is the most appropriate treatment now?",
     "options": [
      {
-      "t": "General antibiotics, oxygen and intravenous fluids, narrowing antibiotics later",
-      "role": "key",
-      "rows": [
-       12,
-       17
-      ]
-     },
-     {
       "t": "Wait for the organism to be confirmed before giving any antibiotics",
       "role": "do not",
       "rows": [
@@ -18069,6 +18061,14 @@ const ITEMS = {
        5
       ],
       "why": "Sepsis can progress to septic shock within hours; antibiotics may start general and be narrowed once the cause is confirmed."
+     },
+     {
+      "t": "General antibiotics, oxygen and intravenous fluids, narrowing antibiotics later",
+      "role": "key",
+      "rows": [
+       12,
+       17
+      ]
      },
      {
       "t": "Surgical debridement of the infected tissue",
@@ -18134,13 +18134,6 @@ const ITEMS = {
       "why": "These treat post-sepsis syndrome; with an abdominal abscess, source control is essential."
      },
      {
-      "t": "Drainage of the abscess",
-      "role": "key",
-      "rows": [
-       20
-      ]
-     },
-     {
       "t": "Stopping the antibiotics once she feels better",
       "role": "do not",
       "rows": [
@@ -18148,6 +18141,13 @@ const ITEMS = {
        20
       ],
       "why": "Antibiotics may be narrowed once the cause is confirmed, but the abscess still needs source control."
+     },
+     {
+      "t": "Drainage of the abscess",
+      "role": "key",
+      "rows": [
+       20
+      ]
      }
     ],
     "idea": "In sepsis from intra-abdominal or soft-tissue infections, source control such as surgical debridement or abscess drainage is essential."
@@ -18160,14 +18160,6 @@ const ITEMS = {
     "task": "What best explains why this is sepsis?",
     "options": [
      {
-      "t": "His response to infection is damaging his organs",
-      "role": "key",
-      "rows": [
-       3,
-       16
-      ]
-     },
-     {
       "t": "He will need weeks or months to recover",
       "role": "elsewhere",
       "rows": [
@@ -18175,6 +18167,14 @@ const ITEMS = {
        3
       ],
       "why": "Recovery can take weeks or months, but that does not define sepsis."
+     },
+     {
+      "t": "His response to infection is damaging his organs",
+      "role": "key",
+      "rows": [
+       3,
+       16
+      ]
      },
      {
       "t": "The infection started in the urinary tract",
@@ -18214,6 +18214,14 @@ const ITEMS = {
     "task": "What is the most appropriate management?",
     "options": [
      {
+      "t": "Physiotherapy, counselling and extra support",
+      "role": "key",
+      "rows": [
+       15,
+       13
+      ]
+     },
+     {
       "t": "Urgent referral to the emergency department",
       "role": "elsewhere",
       "rows": [
@@ -18248,14 +18256,6 @@ const ITEMS = {
        15
       ],
       "why": "Fluids and oxygen treat acute sepsis, not post-sepsis syndrome."
-     },
-     {
-      "t": "Physiotherapy, counselling and extra support",
-      "role": "key",
-      "rows": [
-       15,
-       13
-      ]
      }
     ],
     "idea": "Recovery from sepsis can take weeks or months, and post-sepsis syndrome treatment addresses symptoms with physiotherapy, counselling and extra support."
@@ -18269,15 +18269,6 @@ const ITEMS = {
     "task": "What should be done next?",
     "options": [
      {
-      "t": "Take blood and urine cultures, then give the antibiotics",
-      "role": "key",
-      "rows": [
-       23,
-       24,
-       22
-      ]
-     },
-     {
       "t": "Infuse albumin first to improve her chance of survival",
       "role": "do not",
       "rows": [
@@ -18285,6 +18276,15 @@ const ITEMS = {
        24
       ],
       "why": "Albumin did not improve mortality in multiple randomised trials and meta-analyses, and it would delay antimicrobials."
+     },
+     {
+      "t": "Take blood and urine cultures, then give the antibiotics",
+      "role": "key",
+      "rows": [
+       23,
+       24,
+       22
+      ]
      },
      {
       "t": "Hold the antibiotics until the organism is identified",
@@ -18334,13 +18334,6 @@ const ITEMS = {
       "why": "Albumin did not improve mortality in sepsis trials; vasopressin should be combined with noradrenaline to control the pressure."
      },
      {
-      "t": "Vasopressin",
-      "role": "key",
-      "rows": [
-       42
-      ]
-     },
-     {
       "t": "Paracetamol",
       "role": "elsewhere",
       "rows": [
@@ -18348,6 +18341,13 @@ const ITEMS = {
        42
       ],
       "why": "Paracetamol can be given for symptoms, but it does not treat refractory shock."
+     },
+     {
+      "t": "Vasopressin",
+      "role": "key",
+      "rows": [
+       42
+      ]
      },
      {
       "t": "Adrenaline (epinephrine)",
@@ -18396,14 +18396,6 @@ const ITEMS = {
       "why": "She is improving and the organism is known, so the aim is to de-escalate, not to broaden."
      },
      {
-      "t": "Switch to a narrower antibiotic that covers the organism",
-      "role": "key",
-      "rows": [
-       28,
-       12
-      ]
-     },
-     {
       "t": "Continue the broad-spectrum antibiotic for the full course",
       "role": "do not",
       "rows": [
@@ -18411,6 +18403,14 @@ const ITEMS = {
        12
       ],
       "why": "Treatment should be re-evaluated daily, aiming to de-escalate as soon as culture results are available."
+     },
+     {
+      "t": "Switch to a narrower antibiotic that covers the organism",
+      "role": "key",
+      "rows": [
+       28,
+       12
+      ]
      },
      {
       "t": "Stop all antibiotics now that she is improving",
@@ -18442,13 +18442,6 @@ const ITEMS = {
       "why": "Paracetamol treats the symptom; a fever is not an indication for renal replacement therapy."
      },
      {
-      "t": "Fluid overload that does not respond to treatment",
-      "role": "key",
-      "rows": [
-       50
-      ]
-     },
-     {
       "t": "Escherichia coli growing in his blood cultures",
       "role": "elsewhere",
       "rows": [
@@ -18457,6 +18450,13 @@ const ITEMS = {
        50
       ],
       "why": "This is a common organism in sepsis and guides the choice of antibiotic, not the decision to dialyse."
+     },
+     {
+      "t": "Fluid overload that does not respond to treatment",
+      "role": "key",
+      "rows": [
+       50
+      ]
      },
      {
       "t": "The need to add vasopressin to noradrenaline",
@@ -18515,13 +18515,6 @@ const ITEMS = {
       "why": "This is a kidney injury linked to colloid treatment, not a change in the vessel lining."
      },
      {
-      "t": "Shedding of the endothelial glycocalyx",
-      "role": "key",
-      "rows": [
-       38
-      ]
-     },
-     {
       "t": "Hyperchloraemic acidosis",
       "role": "elsewhere",
       "rows": [
@@ -18529,6 +18522,13 @@ const ITEMS = {
        38
       ],
       "why": "This is a risk of large volumes of chloride-rich fluid, not the process that makes vessels leak."
+     },
+     {
+      "t": "Shedding of the endothelial glycocalyx",
+      "role": "key",
+      "rows": [
+       38
+      ]
      }
     ],
     "idea": "In sepsis, shedding of the endothelial glycocalyx increases vascular permeability and causes oedema."
@@ -18609,19 +18609,19 @@ const ITEMS = {
     "task": "What is the right advice?",
     "options": [
      {
-      "t": "Take them for as long as instructed",
-      "role": "key",
-      "rows": [
-       8
-      ]
-     },
-     {
       "t": "Take them only on days the knee hurts",
       "role": "do not",
       "rows": [
        8
       ],
       "why": "The tablets should be taken for as long as instructed, even if the person feels better."
+     },
+     {
+      "t": "Take them for as long as instructed",
+      "role": "key",
+      "rows": [
+       8
+      ]
      },
      {
       "t": "Stop them now, as she feels better",
@@ -18995,14 +18995,6 @@ const ITEMS = {
     "task": "What should the person with him do?",
     "options": [
      {
-      "t": "Call 999 for urgent help",
-      "role": "key",
-      "rows": [
-       2,
-       3
-      ]
-     },
-     {
       "t": "Wait to see whether the signs pass",
       "role": "do not",
       "rows": [
@@ -19019,6 +19011,14 @@ const ITEMS = {
        3
       ],
       "why": "A suspected stroke needs urgent medical help in hospital. The FAST advice is to call 999."
+     },
+     {
+      "t": "Call 999 for urgent help",
+      "role": "key",
+      "rows": [
+       2,
+       3
+      ]
      }
     ],
     "idea": "Sudden facial droop, arm weakness or slurred speech can indicate stroke. The T in FAST means time to call 999."
@@ -19031,14 +19031,6 @@ const ITEMS = {
     "stem": "A clot blocks blood flow to part of the brain in one patient. A brain blood vessel bursts in another.",
     "task": "Which interpretation describes the two strokes?",
     "options": [
-     {
-      "t": "The first is ischaemic and the second haemorrhagic",
-      "role": "key",
-      "rows": [
-       15,
-       16
-      ]
-     },
      {
       "t": "Both are ischaemic strokes",
       "role": "do not",
@@ -19056,6 +19048,14 @@ const ITEMS = {
        16
       ],
       "why": "The clot causes ischaemic stroke by blocking flow. The burst blood vessel causes haemorrhagic stroke."
+     },
+     {
+      "t": "The first is ischaemic and the second haemorrhagic",
+      "role": "key",
+      "rows": [
+       15,
+       16
+      ]
      }
     ],
     "idea": "Ischaemic stroke occurs when a clot blocks blood flow to the brain. Haemorrhagic stroke occurs when a blood vessel bursts."
@@ -19069,19 +19069,19 @@ const ITEMS = {
     "task": "Which tissue are they trying to save?",
     "options": [
      {
+      "t": "Ischaemic brain tissue that remains viable",
+      "role": "key",
+      "rows": [
+       23
+      ]
+     },
+     {
       "t": "Brain tissue that remains free of ischaemia",
       "role": "do not",
       "rows": [
        23
       ],
       "why": "The tissue described by the phrase is ischaemic but still viable."
-     },
-     {
-      "t": "Ischaemic brain tissue that remains viable",
-      "role": "key",
-      "rows": [
-       23
-      ]
      },
      {
       "t": "Ischaemic brain tissue that is no longer viable",
@@ -19112,6 +19112,14 @@ const ITEMS = {
       "why": "Atrial fibrillation is among the most frequent cardiovascular causes of ischaemic stroke."
      },
      {
+      "t": "It is among the most frequent cardiovascular causes",
+      "role": "key",
+      "rows": [
+       10,
+       11
+      ]
+     },
+     {
       "t": "It is an uncommon cardiovascular cause",
       "role": "do not",
       "rows": [
@@ -19119,14 +19127,6 @@ const ITEMS = {
        11
       ],
       "why": "Atrial fibrillation is described as one of the most frequent cardiovascular causes of ischaemic stroke."
-     },
-     {
-      "t": "It is among the most frequent cardiovascular causes",
-      "role": "key",
-      "rows": [
-       10,
-       11
-      ]
      }
     ],
     "idea": "Atrial fibrillation and hypertension are among the most frequent cardiovascular causes of ischaemic stroke."
@@ -19148,19 +19148,19 @@ const ITEMS = {
       "why": "The risk of stroke may be higher in people who are pregnant and have pre-eclampsia."
      },
      {
+      "t": "Pre-eclampsia may increase her risk of stroke",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     },
+     {
       "t": "Pre-eclampsia makes stroke less likely in pregnancy",
       "role": "do not",
       "rows": [
        9
       ],
       "why": "In pregnancy, pre-eclampsia may increase the risk of stroke."
-     },
-     {
-      "t": "Pre-eclampsia may increase her risk of stroke",
-      "role": "key",
-      "rows": [
-       9
-      ]
      }
     ],
     "idea": "Stroke can occur at any age. Its risk may increase in someone who is pregnant and has pre-eclampsia."
@@ -19182,19 +19182,19 @@ const ITEMS = {
       "why": "A CT scan checks in and around the brain. An ECG checks the heart."
      },
      {
+      "t": "An electrocardiogram",
+      "role": "key",
+      "rows": [
+       14
+      ]
+     },
+     {
       "t": "Magnetic resonance imaging of the brain",
       "role": "elsewhere",
       "rows": [
        14
       ],
       "why": "An MRI scan checks in and around the brain. An ECG checks the heart."
-     },
-     {
-      "t": "An electrocardiogram",
-      "role": "key",
-      "rows": [
-       14
-      ]
      }
     ],
     "idea": "A suspected stroke can be investigated with blood tests and scans to check in and around the brain. An ECG may be used to check the heart."
@@ -19208,19 +19208,19 @@ const ITEMS = {
     "task": "Which level of care does this describe?",
     "options": [
      {
+      "t": "Essential stroke services",
+      "role": "key",
+      "rows": [
+       25
+      ]
+     },
+     {
       "t": "Minimal-resource stroke care",
       "role": "elsewhere",
       "rows": [
        25
       ],
       "why": "Minimal-resource care is based in a local clinic staffed mainly by non-physicians, with scarce laboratory and diagnostic studies."
-     },
-     {
-      "t": "Essential stroke services",
-      "role": "key",
-      "rows": [
-       25
-      ]
      },
      {
       "t": "Advanced stroke services",
@@ -19242,13 +19242,6 @@ const ITEMS = {
     "task": "What is the purpose of this medicine?",
     "options": [
      {
-      "t": "To stop blood clots forming",
-      "role": "key",
-      "rows": [
-       19
-      ]
-     },
-     {
       "t": "To lower blood pressure",
       "role": "elsewhere",
       "rows": [
@@ -19263,6 +19256,13 @@ const ITEMS = {
        19
       ],
       "why": "Statins lower cholesterol. An anticoagulant is used to stop blood clots forming."
+     },
+     {
+      "t": "To stop blood clots forming",
+      "role": "key",
+      "rows": [
+       19
+      ]
      }
     ],
     "idea": "Medicines used after a stroke can have different aims. Anticoagulants are used to prevent blood clots from forming."
@@ -19276,19 +19276,19 @@ const ITEMS = {
     "task": "Which intervention may address these problems in her recovery plan?",
     "options": [
      {
+      "t": "Cognitive rehabilitation",
+      "role": "key",
+      "rows": [
+       21
+      ]
+     },
+     {
       "t": "Exercises for speech and swallowing",
       "role": "elsewhere",
       "rows": [
        21
       ],
       "why": "Exercises may address speech and swallowing problems. Cognitive rehabilitation can address memory and concentration."
-     },
-     {
-      "t": "Cognitive rehabilitation",
-      "role": "key",
-      "rows": [
-       21
-      ]
      },
      {
       "t": "Physiotherapy for movement",
@@ -19310,13 +19310,6 @@ const ITEMS = {
     "task": "What advice applies to their existing medicine?",
     "options": [
      {
-      "t": "Keep taking it and discuss any problems with the GP",
-      "role": "key",
-      "rows": [
-       20
-      ]
-     },
-     {
       "t": "Replace it with dietary and activity changes",
       "role": "do not",
       "rows": [
@@ -19331,6 +19324,13 @@ const ITEMS = {
        20
       ],
       "why": "People should talk to a GP about medicine problems. They do not need to wait for another event before doing so."
+     },
+     {
+      "t": "Keep taking it and discuss any problems with the GP",
+      "role": "key",
+      "rows": [
+       20
+      ]
      }
     ],
     "idea": "People are at higher risk of another stroke after a stroke or TIA. Lifestyle changes can lower that risk. Keep taking medicines for underlying conditions and discuss any medicine problems with a GP."
@@ -19651,19 +19651,19 @@ const ITEMS = {
     "task": "Which severity category fits this presentation?",
     "options": [
      {
-      "t": "Severe lupus",
-      "role": "key",
-      "rows": [
-       11
-      ]
-     },
-     {
       "t": "Moderate lupus",
       "role": "elsewhere",
       "rows": [
        11
       ],
       "why": "Moderate lupus can cause inflammation in the kidneys. Severe damage to the kidneys fits the severe category."
+     },
+     {
+      "t": "Severe lupus",
+      "role": "key",
+      "rows": [
+       11
+      ]
      },
      {
       "t": "Mild lupus",
@@ -19685,6 +19685,14 @@ const ITEMS = {
     "task": "Which approach may let the GP make the diagnosis?",
     "options": [
      {
+      "t": "Use a relevant raised antibody level and typical symptoms",
+      "role": "key",
+      "rows": [
+       7,
+       13
+      ]
+     },
+     {
       "t": "Use a scan of an affected organ as the sole basis",
       "role": "elsewhere",
       "rows": [
@@ -19701,14 +19709,6 @@ const ITEMS = {
        15
       ],
       "why": "Blood tests can check for anaemia during follow-up. The GP may diagnose lupus using typical symptoms together with a high level of a certain antibody type."
-     },
-     {
-      "t": "Use a relevant raised antibody level and typical symptoms",
-      "role": "key",
-      "rows": [
-       7,
-       13
-      ]
      }
     ],
     "idea": "A GP may diagnose lupus when high levels of a certain antibody type are found alongside typical symptoms."
@@ -19799,19 +19799,19 @@ const ITEMS = {
       "why": "Ibuprofen is listed as an anti-inflammatory option. Steroids are the group linked specifically to kidney inflammation as well as rashes."
      },
      {
-      "t": "Steroids given in different formulations",
-      "role": "key",
-      "rows": [
-       16
-      ]
-     },
-     {
       "t": "Hydroxychloroquine for fatigue and skin symptoms",
       "role": "elsewhere",
       "rows": [
        16
       ],
       "why": "Hydroxychloroquine is used for fatigue and skin and joint problems. Steroids are listed for kidney inflammation and rashes."
+     },
+     {
+      "t": "Steroids given in different formulations",
+      "role": "key",
+      "rows": [
+       16
+      ]
      }
     ],
     "idea": "Steroids may be used to treat kidney inflammation and rashes in lupus. Available formulations include tablets, injections and creams."
@@ -19896,6 +19896,14 @@ const ITEMS = {
     "task": "Which additional treatment is most appropriate for her severe lupus?",
     "options": [
      {
+      "t": "An immunosuppressant or biological",
+      "role": "key",
+      "rows": [
+       11,
+       17
+      ]
+     },
+     {
       "t": "Sun avoidance as the only change",
       "role": "elsewhere",
       "rows": [
@@ -19919,14 +19927,6 @@ const ITEMS = {
        16
       ],
       "why": "Steroid creams treat lupus rashes; they do not treat severe inflammation of the kidneys or heart."
-     },
-     {
-      "t": "An immunosuppressant or biological",
-      "role": "key",
-      "rows": [
-       11,
-       17
-      ]
      },
      {
       "t": "Hydroxychloroquine tablets",
@@ -20135,19 +20135,19 @@ const ITEMS = {
     "task": "What should she do?",
     "options": [
      {
-      "t": "Call 999 or go to A&E",
-      "role": "key",
-      "rows": [
-       16
-      ]
-     },
-     {
       "t": "Book a routine GP appointment",
       "role": "do not",
       "rows": [
        16
       ],
       "why": "Signs of quinsy need a 999 call or a trip to A&E."
+     },
+     {
+      "t": "Call 999 or go to A&E",
+      "role": "key",
+      "rows": [
+       16
+      ]
      },
      {
       "t": "Ask a pharmacist for lozenges",
@@ -20169,6 +20169,13 @@ const ITEMS = {
     "task": "When is the GP likely to prescribe antibiotics?",
     "options": [
      {
+      "t": "Usually after the results show bacterial tonsillitis",
+      "role": "key",
+      "rows": [
+       13
+      ]
+     },
+     {
       "t": "Straight away, for every case of tonsillitis",
       "role": "elsewhere",
       "rows": [
@@ -20184,13 +20191,6 @@ const ITEMS = {
        14
       ],
       "why": "A GP may prescribe antibiotics for bacterial tonsillitis, and removal of the tonsils is very rarely needed."
-     },
-     {
-      "t": "Usually after the results show bacterial tonsillitis",
-      "role": "key",
-      "rows": [
-       13
-      ]
      }
     ],
     "idea": "Most tonsillitis is viral and clears up on its own; a GP may prescribe antibiotics for bacterial tonsillitis, usually after test results."
@@ -20249,14 +20249,6 @@ const ITEMS = {
       "why": "Cranberry products may help prevent recurrent cystitis, not treat a possible serious infection."
      },
      {
-      "t": "Call 999 or go to A&E now",
-      "role": "key",
-      "rows": [
-       9,
-       8
-      ]
-     },
-     {
       "t": "Rest and drink enough to pass pale urine",
       "role": "do not",
       "rows": [
@@ -20282,6 +20274,14 @@ const ITEMS = {
        9
       ],
       "why": "D-mannose may help prevent recurrent cystitis, not treat a possible serious infection."
+     },
+     {
+      "t": "Call 999 or go to A&E now",
+      "role": "key",
+      "rows": [
+       9,
+       8
+      ]
      }
     ],
     "idea": "With a suspected urinary tract infection and confusion, drowsiness or difficulty speaking, the NHS advises calling 999 or going to A&E immediately."
@@ -20293,13 +20293,6 @@ const ITEMS = {
     "stem": "A 58-year-old woman has recurrent cystitis. She takes warfarin for atrial fibrillation. She asks what she could take every day to make infections less likely.",
     "task": "What is the most appropriate option for her?",
     "options": [
-     {
-      "t": "Daily D-mannose powder or tablets",
-      "role": "key",
-      "rows": [
-       17
-      ]
-     },
      {
       "t": "A glass of fruit juice each day",
       "role": "do not",
@@ -20323,6 +20316,13 @@ const ITEMS = {
        16
       ],
       "why": "Wiping back to front after using the toilet makes infection more likely."
+     },
+     {
+      "t": "Daily D-mannose powder or tablets",
+      "role": "key",
+      "rows": [
+       17
+      ]
      },
      {
       "t": "Spermicide-coated condoms",
@@ -20411,13 +20411,6 @@ const ITEMS = {
     "task": "What should happen now?",
     "options": [
      {
-      "t": "Call 999 or go to A&E",
-      "role": "key",
-      "rows": [
-       7
-      ]
-     },
-     {
       "t": "Rest and try balance exercises at home",
       "role": "do not",
       "rows": [
@@ -20432,6 +20425,13 @@ const ITEMS = {
        7
       ],
       "why": "Vertigo with trouble speaking or numbness in an arm needs 999 or A&E."
+     },
+     {
+      "t": "Call 999 or go to A&E",
+      "role": "key",
+      "rows": [
+       7
+      ]
      }
     ],
     "idea": "Vertigo with double vision or vision loss, hearing loss, trouble speaking, or weakness, numbness or tingling in an arm or leg needs 999 or A&E."
@@ -20445,19 +20445,19 @@ const ITEMS = {
     "task": "What is the most fitting next step?",
     "options": [
      {
+      "t": "Ask for an urgent GP appointment or call NHS 111",
+      "role": "key",
+      "rows": [
+       6
+      ]
+     },
+     {
       "t": "Wait a month, since vertigo usually settles",
       "role": "do not",
       "rows": [
        6
       ],
       "why": "Vertigo with vomiting or a very high temperature needs an urgent GP appointment or NHS 111."
-     },
-     {
-      "t": "Ask for an urgent GP appointment or call NHS 111",
-      "role": "key",
-      "rows": [
-       6
-      ]
      },
      {
       "t": "Tell the DVLA and wait for their advice",
@@ -20487,19 +20487,19 @@ const ITEMS = {
       "why": "Some medicines can cause vertigo, but vertigo set off by specific head movements fits BPPV."
      },
      {
+      "t": "Benign paroxysmal positional vertigo (BPPV)",
+      "role": "key",
+      "rows": [
+       11
+      ]
+     },
+     {
       "t": "Labyrinthitis from a cold or flu virus",
       "role": "elsewhere",
       "rows": [
        11
       ],
       "why": "Labyrinthitis is an inner ear infection; BPPV is the cause where specific head movements bring on vertigo."
-     },
-     {
-      "t": "Benign paroxysmal positional vertigo (BPPV)",
-      "role": "key",
-      "rows": [
-       11
-      ]
      }
     ],
     "idea": "In benign paroxysmal positional vertigo (BPPV), specific head movements cause vertigo; most common causes are inner ear problems."
