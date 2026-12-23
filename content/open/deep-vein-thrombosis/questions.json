@@ -1,0 +1,639 @@
+{
+ "topic": "Deep vein thrombosis",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "deep-vein-thrombosis-01",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How a clot can form",
+   "stem": "A clinician considers how slowed venous flow can contribute to a clot.",
+   "task": "Which part of Virchow’s triad does this illustrate?",
+   "options": [
+    {
+     "t": "Blood flow stasis",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Hypercoagulability",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Hypercoagulability concerns clotting tendency. The change in the scenario is slowing of blood flow."
+    },
+    {
+     "t": "Endothelial injury",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Injury to the vessel lining is a different component of the triad."
+    }
+   ],
+   "idea": "Blood flow stasis is one of the three components of Virchow’s triad."
+  },
+  {
+   "id": "deep-vein-thrombosis-02",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How a clot can form",
+   "stem": "A patient who has previously had DVT asks which contraceptive pill is among the listed risk factors.",
+   "task": "Which exposure is identified?",
+   "options": [
+    {
+     "t": "The combined contraceptive pill",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Hormone replacement therapy",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "HRT is listed as a risk factor, but it is not the contraceptive pill named."
+    },
+    {
+     "t": "An oestrogen vaginal ring",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "The vaginal ring is also listed, but it is a different contraceptive method."
+    }
+   ],
+   "idea": "The combined contraceptive pill is one of the listed oestrogen-containing risk factors."
+  },
+  {
+   "id": "deep-vein-thrombosis-03",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it can show",
+   "stem": "A clinician asks a patient with suspected leg DVT about throbbing pain.",
+   "task": "Which distribution is typical?",
+   "options": [
+    {
+     "t": "One calf or thigh",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Both calves or thighs equally",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Pain rarely affects both legs."
+    },
+    {
+     "t": "One arm with a local clot",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "An arm clot sometimes causes local symptoms. The question concerns leg DVT."
+    }
+   ],
+   "idea": "The pain usually affects one leg and is usually felt in the calf or thigh."
+  },
+  {
+   "id": "deep-vein-thrombosis-04",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it can show",
+   "stem": "A person with brown skin has new painful leg swelling and a clinician suspects DVT.",
+   "task": "Which additional finding can be harder to see?",
+   "options": [
+    {
+     "t": "A change in skin colour",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Swelling of the affected leg",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "Swelling can occur, but the reduced visibility described in the statement concerns skin colour changes."
+    },
+    {
+     "t": "Swelling of superficial veins",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Swollen veins can occur, but the statement identifies colour changes as harder to see."
+    }
+   ],
+   "idea": "Red, blue or darkened skin around the painful area can be harder to see on brown or black skin."
+  },
+  {
+   "id": "deep-vein-thrombosis-05",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it can show",
+   "stem": "A patient with a confirmed DVT has erythema over the affected area.",
+   "task": "Which condition can DVT occasionally resemble because of the erythema?",
+   "options": [
+    {
+     "t": "Cellulitis",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Pulmonary embolism can follow a clot travelling to the lungs. Cellulitis is the mimic described for erythema."
+    },
+    {
+     "t": "Post-thrombotic syndrome",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Ongoing leg swelling and pain after DVT can signal risk of post-thrombotic syndrome. Erythema is described as a reason DVT may mimic cellulitis."
+    }
+   ],
+   "idea": "DVT can occasionally mimic cellulitis by causing erythema."
+  },
+  {
+   "id": "deep-vein-thrombosis-06",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When to get help",
+   "stem": "A person with a painful swollen calf suspects DVT. They have neither chest pain nor shortness of breath.",
+   "task": "What help does the advice recommend?",
+   "options": [
+    {
+     "t": "An urgent GP appointment or NHS 111",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Call 999 or go to A&E immediately",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "The emergency advice quoted applies when DVT symptoms are accompanied by chest pain or shortness of breath."
+    },
+    {
+     "t": "Wait for a routine GP appointment",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "The advice is to seek an urgent GP appointment or NHS 111."
+    }
+   ],
+   "idea": "Suspected DVT needs an urgent GP appointment or help from NHS 111."
+  },
+  {
+   "id": "deep-vein-thrombosis-08",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How ultrasound looks for a clot",
+   "stem": "A sonographer performs complete duplex ultrasound for suspected acute DVT.",
+   "task": "Which length of vein is compressed in this protocol?",
+   "options": [
+    {
+     "t": "From the inguinal ligament to the ankle",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "From the inguinal ligament to the knee",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "The compression extends to the ankle."
+    },
+    {
+     "t": "From the knee to the ankle only",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "The compression starts at the inguinal ligament."
+    }
+   ],
+   "idea": "Complete duplex ultrasound compresses the deep veins from the inguinal ligament to the ankle."
+  },
+  {
+   "id": "deep-vein-thrombosis-09",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can follow a DVT",
+   "stem": "An ultrasound report localises a DVT and the clinician considers its potential to embolise.",
+   "task": "Which isolated site is associated with greater risk?",
+   "options": [
+    {
+     "t": "The popliteal vein",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "The posterior tibial vein",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "It is one of the distal calf veins."
+    },
+    {
+     "t": "The anterior tibial vein",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "It is one of the distal calf veins."
+    }
+   ],
+   "idea": "Proximal DVT is far more likely to embolise than DVT confined to the distal calf veins."
+  },
+  {
+   "id": "deep-vein-thrombosis-10",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can follow a DVT",
+   "stem": "A patient continues to have leg swelling and pain despite anticoagulation for DVT.",
+   "task": "Which later problem are they at risk of?",
+   "options": [
+    {
+     "t": "Post-thrombotic syndrome",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "A presentation mimicking cellulitis",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "DVT can mimic cellulitis through erythema. Persistent pain and swelling despite anticoagulation is linked to risk of post-thrombotic syndrome."
+    },
+    {
+     "t": "A pulmonary embolism explaining the persistent swelling",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Pulmonary embolism is clot travel to the lungs. The agreed statement on persistent symptoms identifies risk of post-thrombotic syndrome."
+    }
+   ],
+   "idea": "People with persistent leg pain and swelling despite anticoagulation are at risk of post-thrombotic syndrome."
+  },
+  {
+   "id": "dvt-sba-dimer",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "How ultrasound looks for a clot",
+   "stem": "A 34-year-old woman has had a sore right calf for three days since starting a new exercise class. She takes no medicines and has never had a clot. There is one tender point in the calf, with no swelling or colour change. Her clinical probability of deep vein thrombosis is assessed as low. Her D-dimer is negative.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Treat as a likely muscle strain",
+     "role": "key",
+     "rows": [
+      24,
+      23
+     ]
+    },
+    {
+     "t": "Arrange a proximal leg ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "Ultrasound is the usual imaging test, but low probability with a negative D-dimer already excludes DVT."
+    },
+    {
+     "t": "Start a direct oral anticoagulant",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      24
+     ],
+     "why": "This is first-line treatment once DVT is likely or confirmed. It has been excluded here."
+    },
+    {
+     "t": "Repeat the D-dimer next week",
+     "role": "do not",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "The negative result has already answered the question, and later false positives are common."
+    },
+    {
+     "t": "Start low-molecular-weight heparin until scanned",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      24
+     ],
+     "why": "Heparin is the choice in pregnancy. She has no DVT to treat."
+    }
+   ],
+   "idea": "A negative D-dimer effectively excludes DVT when the pretest probability is low or moderate."
+  },
+  {
+   "id": "dvt-sba-repeat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How ultrasound looks for a clot",
+   "stem": "A 57-year-old man has had a swollen, painful left calf for four days after a long drive. He is otherwise well, with no cancer and no previous clot. His clinical probability of deep vein thrombosis is high and his D-dimer is raised. On ultrasound his popliteal and femoral veins compress fully.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Repeat the proximal scan in a week",
+     "role": "key",
+     "rows": [
+      27,
+      28
+     ]
+    },
+    {
+     "t": "Discharge with DVT excluded",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "The scan rules out proximal DVT but not isolated distal DVT, which can extend."
+    },
+    {
+     "t": "Start long-term anticoagulation",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      28
+     ],
+     "why": "Anticoagulation is for confirmed proximal DVT. At standard risk it can be deferred until the repeat scan."
+    },
+    {
+     "t": "Arrange catheter-directed thrombolysis",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      27
+     ],
+     "why": "This is for extensive iliofemoral DVT. His proximal veins are clear."
+    },
+    {
+     "t": "Repeat the D-dimer in a week",
+     "role": "do not",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "D-dimer has poor specificity and was already raised. Imaging is needed to look for extension."
+    }
+   ],
+   "idea": "A negative proximal ultrasound does not exclude distal DVT, so the scan may need repeating and anticoagulation can wait for it."
+  },
+  {
+   "id": "dvt-sba-pregnancy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What can follow a DVT",
+   "stem": "A 29-year-old woman is 24 weeks pregnant. She has had swelling and pain in her whole left leg for two days. She has no chest pain or breathlessness. Ultrasound confirms a clot in the left femoral vein. Her platelet count and kidney function are normal, and she has no bleeding.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Low-molecular-weight heparin",
+     "role": "key",
+     "rows": [
+      32
+     ]
+    },
+    {
+     "t": "Rivaroxaban",
+     "role": "do not",
+     "rows": [
+      33,
+      31
+     ],
+     "why": "Direct oral anticoagulants are first line for most people, but they cross the placenta and are avoided in pregnancy."
+    },
+    {
+     "t": "Warfarin",
+     "role": "do not",
+     "rows": [
+      33
+     ],
+     "why": "Vitamin K antagonists cross the placenta and may harm the fetus."
+    },
+    {
+     "t": "Observation with repeat scanning",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      30
+     ],
+     "why": "Waiting for a repeat scan is for people whose first scan is negative. She has a proximal DVT, which needs anticoagulation."
+    },
+    {
+     "t": "Catheter-directed thrombolysis",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      32
+     ],
+     "why": "This is for extensive iliofemoral DVT, particularly when the limb is threatened."
+    }
+   ],
+   "idea": "Low-molecular-weight heparin is the anticoagulant of choice in pregnancy because it does not cross the placenta."
+  },
+  {
+   "id": "dvt-sba-bluelimb",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What can follow a DVT",
+   "stem": "A 38-year-old woman develops severe pain in her left leg over 12 hours. The whole leg is tense, very swollen and blue. Her foot is cool with faint pulses. Ultrasound shows clot filling the left iliac and femoral veins. She has no bleeding risk, no recent surgery and is not pregnant. Heparin has been started.",
+   "task": "Which additional treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Catheter-directed thrombolysis",
+     "role": "key",
+     "rows": [
+      36
+     ]
+    },
+    {
+     "t": "Compression and walking",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      30
+     ],
+     "why": "Her limb is tense, blue and poorly perfused, so she needs the clot removed quickly."
+    },
+    {
+     "t": "Repeat ultrasound in a week",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      36
+     ],
+     "why": "This is for a first proximal scan that is negative. Her scan shows extensive clot."
+    },
+    {
+     "t": "Intravenous antibiotics for cellulitis",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      36
+     ],
+     "why": "DVT can mimic cellulitis through redness, but her leg is blue and the scan shows the cause."
+    },
+    {
+     "t": "Switch to an oral anticoagulant alone",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      36
+     ],
+     "why": "Direct oral anticoagulants are first line for most DVT. An anticoagulant alone leaves the clot that threatens her limb."
+    }
+   ],
+   "idea": "Catheter-directed thrombolysis is recommended for extensive iliofemoral DVT, particularly with phlegmasia cerulea dolens."
+  },
+  {
+   "id": "dvt-sba-postthrombotic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can follow a DVT",
+   "stem": "A 61-year-old man had a left popliteal deep vein thrombosis two years ago. Since then the leg has ached and swollen by the evening, easing overnight. It is no worse this month. The lower leg is mildly swollen with brown skin staining. Ultrasound shows the same small area of clot as his scan at the end of treatment.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Post-thrombotic syndrome",
+     "role": "key",
+     "rows": [
+      38,
+      37
+     ]
+    },
+    {
+     "t": "Acute recurrent thrombosis",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      38
+     ],
+     "why": "This is suggested by rapid, progressive worsening. His symptoms are steady and the clot is unchanged."
+    },
+    {
+     "t": "Lower leg cellulitis",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      37
+     ],
+     "why": "Cellulitis and DVT can both cause redness, but he has long-standing swelling that eases overnight."
+    },
+    {
+     "t": "Pelvic vein thrombosis",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      38
+     ],
+     "why": "This is rare and may cause only lower abdominal pain."
+    },
+    {
+     "t": "Phlegmasia cerulea dolens",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      37
+     ],
+     "why": "This goes with extensive iliofemoral DVT and is sudden and severe."
+    }
+   ],
+   "idea": "Thrombus unchanged from earlier imaging suggests chronic thrombus and post-thrombotic syndrome, whereas rapid worsening suggests acute DVT."
+  },
+  {
+   "id": "dvt-sba-distal",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "What can follow a DVT",
+   "stem": "A 66-year-old man in hospital for chemotherapy for colon cancer has had right calf pain for a day. He is eating normally. His platelet count and kidney function are normal and he has no bleeding. Whole-leg ultrasound shows clot in two calf veins. The popliteal and femoral veins are clear.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Start anticoagulation now",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Repeat the scan before treating",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "Observation suits lower-risk people. Active cancer and being an inpatient put him at higher risk."
+    },
+    {
+     "t": "Reassure that calf clots are harmless",
+     "role": "do not",
+     "rows": [
+      3,
+      29
+     ],
+     "why": "Distal clots embolise less often than proximal ones, but his risk is high enough to treat."
+    },
+    {
+     "t": "Insert a catheter for thrombolysis",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      29
+     ],
+     "why": "This is for extensive iliofemoral DVT. His proximal veins are clear."
+    },
+    {
+     "t": "Use the D-dimer to decide",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      29
+     ],
+     "why": "D-dimer often gives false positives in cancer, and his clot is already confirmed."
+    }
+   ],
+   "idea": "In isolated distal DVT, anticoagulation is recommended over observation for people with active cancer and hospital inpatients."
+  }
+ ]
+}

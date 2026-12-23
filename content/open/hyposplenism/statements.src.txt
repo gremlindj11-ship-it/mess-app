@@ -1,0 +1,32 @@
+# Hyposplenism: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-spleen, pmc10773617, pmc7059871, gov-immunisation-schedule, pmc6647104, pmc8620563.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | nhs-spleen | b4.h+b5+b7 | The spleen | normally | fights germs in the blood and filters out old or damaged red blood cells.
+1p | consequences | may | core | pmc10773617 | b1.s3 | Loss of splenic function | increases the risk of | infection, thromboembolism and haematological cancers.
+2 | mechanism | may | core | pmc7059871 | b4.s7 | In people without a spleen, sepsis | is more likely to be caused by | encapsulated organisms, because these resist phagocytosis better.
+2p | mechanism | always | core | pmc7059871 | b49.s4 | After splenectomy, infection is more frequent and severe because of | loss of | the spleen's opsonising filter, delayed and impaired immunoglobulin production, lack of splenic macrophages and low tuftsin production.
+2p | risk factors | most | core | pmc7059871 | b1.s6 | Among the encapsulated bacteria that infect people after splenectomy, | the most common | is Streptococcus pneumoniae.
+2p | risk factors | always | core | pmc7059871 | b54.s2 | Neisseria meningitidis and Haemophilus influenzae type b | are also | common causes of infection after splenectomy.
+3 | risk factors | often | core | pmc7059871 | b34.s2+b34.s5 | The most common reasons for splenectomy | are | trauma and haematological disorders, which include immune thrombocytopenia, sickle cell disease, thalassaemia and hereditary spherocytosis.
+4,10p | prevention | should | core | gov-immunisation-schedule | b33 | People with coeliac disease and splenic dysfunction, or with haemoglobinopathies such as homozygous sickle cell disease, | need | the same additional vaccines as other people with asplenia or splenic dysfunction.
+7,4p | investigations | always | core | pmc6647104 | b63.s8 | In adults with coeliac disease, Howell-Jolly bodies on a blood smear | suggest | underlying hyposplenism.
+18,7p | mechanism | may | core | pmc8620563 | b8.s8 | Phagocytes in a working spleen | can remove | inclusions such as Howell-Jolly bodies from red cells without destroying the whole cell.
+5 | clinical features | always | core | pmc7059871 | b52.s1 | Overwhelming post-splenectomy infection (OPSI) | is | the major long-term complication of splenectomy: a non-specific flu-like illness that rapidly worsens to septic shock.
+5p,15 | clinical features | always | core | pmc7059871 | b55.s1-s2 | Overwhelming post-splenectomy infection, a medical emergency, | starts with | fever, chills, muscle pain, headache, vomiting and abdominal pain, and progresses to coma, septic shock and disseminated intravascular coagulation.
+15p,8p | investigations | should | core | pmc7059871 | b56.s2 | Anyone who has had a splenectomy and has symptoms such as fever, chills, diarrhoea and vomiting | should be | assessed for overwhelming post-splenectomy infection.
+17 | prognosis | always | core | pmc7059871 | b53.s1 | After splenectomy, the risk of infection | is highest | in the first few years but stays raised for life.
+6 | risk factors | always | core | pmc7059871 | b53.s2 | Overwhelming post-splenectomy infection | is a greater risk in | very young children, people whose spleen was removed after trauma or for malignant conditions, and people with weakened immunity.
+8p | investigations | should | core | pmc7059871 | b56.s2+b56.s4 | In suspected overwhelming post-splenectomy infection, at least two sets of blood cultures | should be taken | before antibiotic therapy.
+9p | management | must | core | pmc7059871 | b1.s7 | Overwhelming post-splenectomy infection | needs | prompt diagnosis, fluid resuscitation and immediate empirical antimicrobials.
+10p | prevention | should | core | nhs-spleen | b35 | Before a planned splenectomy, if there is time, certain vaccinations | are advised because | losing the spleen weakens the immune system and makes infection more likely.
+10p | prevention | should | core | nhs-spleen | b61.h+b55.h+b61+b62+b63+b64+b65 | People living without a spleen | should be vaccinated against | pneumococcal infection, flu (every year), MenACWY and MenB, as well as having all routine vaccines.
+10p | prevention | should | core | pmc8620563 | b34.s2-s3 | Vaccines for a child having a splenectomy | should be given | two weeks before a planned operation, or from 14 days after an emergency one.
+11p | prevention | should | core | nhs-spleen | b55.h+b66 | After the spleen is removed, low-dose antibiotics | are recommended | long term and, in many cases, for life to prevent bacterial infection.
+11p | prevention | always | core | pmc8620563 | b39+b40.s3 | For antibiotic prophylaxis after splenectomy in children, the antibiotic indicated | is | oral penicillin.
+11p,9p | prevention | may | core | nhs-spleen | b55.h+b81 | People living without a spleen | can be prescribed | a course of antibiotics to keep ready for use if they get an infection.
+12p | management | should | core | nhs-spleen | b88.h+b84 | After an animal bite, particularly from a dog, a person without a working spleen | should | start their antibiotic course if they have it with them and seek medical advice urgently.
+12p | prevention | should | core | nhs-spleen | b98+b99 | People without a working spleen | have a higher risk of severe malaria, so | they should avoid malarial areas if possible, or get advice on antimalarial medicine before travel.
+13 | prevention | should | core | nhs-spleen | b89+b90+b92 | People without a working spleen | should | tell all medical staff, including the dentist, and carry medical identification such as a splenectomy card.
+14 | complications | may | core | pmc8620563 | b40.s9-s10 | Splenectomy | is associated with | a raised platelet count and a higher risk of thromboembolism, such as portal vein thrombosis, deep vein thrombosis and pulmonary embolism.
+16 | differential | may | core | nhs-spleen | b22.h+b22.s2+b25+b26 | An enlarged spleen, which can result from cirrhosis, leukaemia or rheumatoid arthritis, | may cause | early fullness after eating and discomfort behind the left ribs.

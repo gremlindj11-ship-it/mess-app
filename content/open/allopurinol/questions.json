@@ -1,0 +1,216 @@
+{
+ "topic": "Allopurinol",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "allo-sba-azathioprine",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 48-year-old woman takes azathioprine and a low dose of prednisolone for an autoimmune condition. She has had four gout attacks this year, and her uric acid level is high. A colleague wants to start allopurinol. Her kidney and thyroid function are normal, and she is not pregnant.",
+   "task": "What is the main danger of adding it?",
+   "options": [
+    {
+     "t": "Bone marrow toxicity from azathioprine",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Loss of the effect of azathioprine",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "The effect of azathioprine on the marrow is increased, not lost."
+    },
+    {
+     "t": "Adrenal failure from the prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "Allopurinol is not known here to affect prednisolone; the danger lies with azathioprine."
+    },
+    {
+     "t": "Kidney stones made of uric acid",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Allopurinol can prevent some types of kidney stones."
+    },
+    {
+     "t": "A rise in her uric acid level",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Allopurinol lowers uric acid."
+    }
+   ],
+   "idea": "Allopurinol increases the toxic effect of azathioprine on the bone marrow, so the two should not be combined."
+  },
+  {
+   "id": "allo-sba-rash",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Reactions",
+   "stem": "A 57-year-old man started allopurinol three weeks ago for gout. He now has a spreading red rash and feels as if he has flu. He has no blisters, and his breathing and blood pressure are normal. He has changed no other medicine, food or washing powder.",
+   "task": "What should happen to his allopurinol now?",
+   "options": [
+    {
+     "t": "Stop it and arrange urgent assessment",
+     "role": "key",
+     "rows": [
+      13,
+      14
+     ]
+    },
+    {
+     "t": "Halve it and review in a few weeks",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "A rash means it should be stopped and a doctor spoken to straight away."
+    },
+    {
+     "t": "Continue it and add an antihistamine",
+     "role": "do not",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "The rash may be the start of a severe skin reaction, so it should not be continued."
+    },
+    {
+     "t": "Continue it, as early rashes settle",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "A rash should not be watched at home while the drug is continued."
+    },
+    {
+     "t": "Stop it and restart it after the weekend",
+     "role": "do not",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "He may be having a severe reaction, so he needs assessment and not a planned restart."
+    }
+   ],
+   "idea": "A person who develops a rash on allopurinol should stop it and speak to a doctor straight away."
+  },
+  {
+   "id": "allo-sba-early",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Starting it",
+   "stem": "A 52-year-old man started allopurinol two weeks ago after repeated gout attacks. His big toe is now hot and very painful again. He has no fever or rash, and no other joint is affected. He is sure that the tablets have made things worse and wants to give up on them.",
+   "task": "Which explanation should he be given?",
+   "options": [
+    {
+     "t": "Attacks may be more likely at first, so do not give up",
+     "role": "key",
+     "rows": [
+      23,
+      21
+     ]
+    },
+    {
+     "t": "The tablets have failed, so another drug is needed",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "More attacks at the start are expected and do not show that the treatment has failed."
+    },
+    {
+     "t": "The tablets have caused an allergy, so stop them today",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      23
+     ],
+     "why": "An allergic reaction would show as a rash or swelling, not as a typical gout attack."
+    },
+    {
+     "t": "The tablets relieve pain, so take extra ones now",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      3
+     ],
+     "why": "Allopurinol lowers uric acid; colchicine or an NSAID relieves an attack."
+    },
+    {
+     "t": "The attack shows that his diagnosis is wrong",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "An early attack fits gout in a person who has just started this treatment."
+    }
+   ],
+   "idea": "Gout attacks may be more likely when a person first starts allopurinol, and patients should not stop it on their own."
+  },
+  {
+   "id": "allo-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 60-year-old man with frequent gout takes one tablet every day. His uric acid level falls and, after a few months, his attacks stop. When he once took an extra tablet for a painful toe, it did not ease the pain.",
+   "task": "Which action of the tablet explains both findings?",
+   "options": [
+    {
+     "t": "It blocks the enzyme that makes uric acid",
+     "role": "key",
+     "rows": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "It stops microtubules forming inside cells",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is how colchicine reduces inflammation, and colchicine does ease an attack."
+    },
+    {
+     "t": "It blocks the production of prostaglandins",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is how an NSAID eases an attack; it does not lower uric acid."
+    },
+    {
+     "t": "It breaks down crystals inside the joint",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      4
+     ],
+     "why": "It reduces the making of uric acid, from which crystals form."
+    },
+    {
+     "t": "It blocks pain signals in the brain",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "It has no direct effect on pain; it acts on the making of uric acid."
+    }
+   ],
+   "idea": "Allopurinol blocks xanthine oxidase, so less uric acid is made; it does not treat the inflammation of an attack."
+  }
+ ]
+}

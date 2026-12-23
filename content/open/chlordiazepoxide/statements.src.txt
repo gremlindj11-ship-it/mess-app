@@ -1,0 +1,26 @@
+# Chlordiazepoxide: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc12898709, pmc10805424, gov-alcohol-10-medicines, gov-alcohol-16-hospital, mhra-benzodiazepines-opioids.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | mechanism | always | core | pmc12898709 | b8.s1-s3 | Benzodiazepines | bind | a regulatory site on the GABA A receptor, separate from the GABA site, and make the chloride channel more likely to open in response to GABA.
+16 | pathophysiology | always | core | pmc10805424 | b35.s1-s3 | When alcohol is stopped suddenly after regular use, | there is | less GABA activity and more glutamate activity, which leads to alcohol withdrawal syndrome.
+3 | indications | always | core | gov-alcohol-10-medicines | b118.s1 | Benzodiazepine reducing regimens | are | the standard medicine treatment of choice for managing withdrawal from alcohol.
+3p | indications | always | core | gov-alcohol-10-medicines | b130.s1+b21.s2 | Chlordiazepoxide and diazepam | are | the most commonly used benzodiazepines for acute alcohol withdrawal in the UK.
+2p | mechanism | usually | core | pmc10805424 | b48.s4 | Longer-acting benzodiazepines such as diazepam or chlordiazepoxide | are preferred for | mild to moderate alcohol withdrawal, because they need less frequent dosing.
+2p | mechanism | always | core | pmc10805424 | b48.s7-s8 | Chlordiazepoxide and diazepam | are | first oxidised by cytochrome P450, which produces active metabolites that can prolong their action and increase the risk of sedation.
+4 | management | may | core | gov-alcohol-10-medicines | b12+b127.s2-s3 | Benzodiazepine regimens for alcohol withdrawal | can be | fixed-dose, with a planned reduction, or symptom-triggered, with doses that respond to symptoms and stop when symptoms stop.
+4p | management | should | extension | gov-alcohol-10-medicines | b128.s3+b128.s1 | In hospitals without suitably trained staff, fixed-dose regimens with daily review | are | more appropriate than symptom-triggered regimens for alcohol withdrawal.
+5p | management | should | core | gov-alcohol-16-hospital | b239.s1-s2 | In delirium tremens, benzodiazepines | should be | the first-line treatment, at adequate doses before an antipsychotic is considered.
+5p,15 | cautions | do not | core | gov-alcohol-10-medicines | b188.s2+b189+b192.s2 | Neuroleptics such as haloperidol | should not be given | as first-line treatment or alone for delirium tremens; haloperidol can lower the seizure threshold.
+5p | management | should | core | gov-alcohol-16-hospital | b188 | Alcohol withdrawal seizures | should be | managed with adequate doses of benzodiazepines.
+6,11p | monitoring | must | core | gov-alcohol-16-hospital | b257.s1+b257.s3 | High-dose benzodiazepines for delirium tremens | carry | a risk of respiratory depression, so frequent monitoring is essential, including oxygen saturations and respiratory rate.
+7p | side effects | always | core | pmc12898709 | b76.s1 | Use of benzodiazepines | is associated with | an increased risk of falls, particularly in older adults.
+7p | side effects | may | extension | pmc12898709 | b78 | Benzodiazepines | have been associated with | paradoxical behaviour: more anxiety, excitement, agitation, impulsivity, hostility and aggression.
+8,14 | cautions | consider | core | gov-alcohol-10-medicines | b482.s1-s2 | In alcohol withdrawal with significantly compromised liver function, particularly hepatic encephalopathy, | consider | a shorter-acting benzodiazepine such as oxazepam or lorazepam.
+8p | cautions | may | core | gov-alcohol-10-medicines | b131 | For people with extensive liver disease or older patients, chlordiazepoxide | can still be used | successfully in alcohol withdrawal, and skilled monitoring matters more than which benzodiazepine is chosen.
+8p,11p | cautions | should | core | gov-alcohol-10-medicines | b486.s1-s3+b482.s1 | If hepatic encephalopathy worsens during alcohol withdrawal treatment, the benzodiazepine | should be | stopped, and prescribed at a lower dose if it is needed later.
+9p | cautions | do not | core | gov-alcohol-10-medicines | b134.s1 | Chlordiazepoxide | should not be used | during pregnancy, especially in the first and last trimesters, unless the woman's condition requires it.
+9p | cautions | should | extension | gov-alcohol-10-medicines | b138.s2-s3 | When chlordiazepoxide is prescribed, both men and women | should be | advised about contraception after treatment ends.
+10p | interactions | always | core | mhra-benzodiazepines-opioids | b1+b2 | Benzodiazepines and opioids | have | additive effects on the central nervous system that raise the risk of sedation, respiratory depression, coma and death, so they should only be prescribed together if there is no alternative.
+12 | management | should | core | gov-alcohol-10-medicines | b15.s1+b198.s1 | People having medically assisted withdrawal from alcohol | should be given | thiamine to prevent Wernicke's encephalopathy.
+13 | cautions | do not | core | gov-alcohol-10-medicines | b361 | After alcohol withdrawal has been managed, benzodiazepines | should not be | started or continued to prevent relapse or promote abstinence.

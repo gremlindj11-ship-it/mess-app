@@ -1,0 +1,25 @@
+# Ticagrelor: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc8983962, pmc7408729, pmc7899257, pmc8467899, pmc12787086, nhs-clopidogrel-questions, nhs-clarithromycin-interactions.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | mechanism | always | core | pmc8983962 | b20.s1 | Ticagrelor | binds | reversibly to the platelet P2Y12 receptor and limits its response to ADP.
+1p,14p | mechanism | always | core | pmc8983962 | b20.s2 | Ticagrelor | works | without needing to be activated first; CYP3A4 turns it into a product that also blocks platelets.
+2 | mechanism | always | extension | pmc8983962 | b26.s1 | Unlike with clopidogrel, genetic variation | does not change | how well ticagrelor works in patients.
+3 | indications | should | core | pmc7408729 | b5.s2 | In suitable patients with acute coronary syndrome, ticagrelor or prasugrel | is recommended | in addition to aspirin, whether or not they have PCI.
+14p,6p | cautions | always | core | pmc8983962 | b3.s2 | Compared with clopidogrel, ticagrelor or prasugrel | leads to | fewer repeat clots but a higher risk of bleeding.
+4 | indications | may | extension | pmc7408729 | b64.s1-s2 | In the years after a heart attack, longer treatment with ticagrelor and aspirin | reduced | cardiovascular death, heart attack or stroke, but major bleeding was more common than with aspirin alone.
+5p | indications | do not | core | nhs-clopidogrel-questions | b24 | Ticagrelor | is not approved for | preventing further strokes in people who have already had one.
+5p | indications | do not | extension | pmc12787086 | b36 | After coronary artery bypass surgery for acute coronary syndrome, adding ticagrelor to aspirin | did not improve | outcomes in a trial and increased major bleeding, so aspirin alone is the usual treatment.
+6p | side effects | often | core | pmc7408729 | b78.s2-s3 | Ticagrelor | is linked with | more gastrointestinal bleeding than clopidogrel; P2Y12 inhibitors are thought to slow ulcer healing rather than cause ulcers directly.
+7 | side effects | may | core | pmc7899257 | b11.s2 | Reported side effects of ticagrelor | include | major bleeding, breathlessness, gut upset and slow heart rhythms.
+8p | side effects | may | core | pmc7899257 | b2.s1+b2.s3 | Ticagrelor | can cause | slow heart rhythms and pauses in the heartbeat.
+8p | side effects | may | core | pmc7899257 | b11.s3 | Heartbeat pauses with ticagrelor | are | more common than with clopidogrel early in treatment, but rarely cause important symptoms.
+16 | mechanism | may | extension | pmc7899257 | b2.s4+b2.s6 | Ticagrelor | may slow | the heart by blocking the re-uptake of adenosine, which acts on the sinoatrial and atrioventricular nodes; the exact mechanism is unclear.
+15,12p | management | should | core | pmc7899257 | b13 | If someone on ticagrelor has long pauses or faints, clinicians | should consider | ticagrelor as a possible cause and change to another antiplatelet if needed.
+9 | cautions | may | core | pmc8467899 | b21.s1+b21.s4 | In older people with acute coronary syndrome and a higher bleeding risk, clopidogrel | may be | an alternative to ticagrelor or prasugrel.
+12p | management | may | core | pmc7408729 | b96 | If bleeding occurs on aspirin with ticagrelor, changing ticagrelor to clopidogrel | may be | an option.
+12p | management | may | extension | pmc7408729 | b103.s1+b103.s3 | After an uncomplicated early period of ticagrelor with aspirin following PCI, continuing ticagrelor alone | reduced | bleeding in a trial, without more deaths, heart attacks or strokes.
+10 | interactions | may | core | nhs-clarithromycin-interactions | b1+b2+b7 | Clarithromycin | does not mix well with | some medicines, including ticagrelor, so a pharmacist or doctor should be asked first.
+11 | interactions | should | core | pmc7408729 | b108.s1 | When an oral anticoagulant is needed with dual antiplatelet therapy, clopidogrel | should be | the P2Y12 inhibitor chosen, rather than ticagrelor or prasugrel.
+13 | cautions | often | core | pmc7408729 | b87.s4 | After a recent coronary stent, stopping antiplatelet treatment early, especially the P2Y12 inhibitor, | is | the strongest predictor of stent thrombosis.
+14p | management | always | core | nhs-clopidogrel-questions | b25 | Ticagrelor | is taken | twice a day, while clopidogrel is usually taken once a day.

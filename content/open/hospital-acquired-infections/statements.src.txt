@@ -1,0 +1,32 @@
+# Hospital-acquired infections: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc8869428, pmc11271365, gov-ipc-infections-a-z, pmc10820465, nhs-c-difficile, nhs-mrsa, pmc10817162, pmc10811429.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | pmc8869428 | b3.s9 | Hospital-acquired (nosocomial) infections | are | infections that occur while a patient is receiving care in a hospital or other healthcare facility.
+2 | pathophysiology | usually | core | pmc8869428 | b3.s13 | The bacteria that most often cause hospital-acquired infections | include | Staphylococcus aureus, including MRSA, Escherichia coli and enterococci.
+3 | risk factors | usually | core | pmc8869428 | b4.s3 | The most common causes of hospital-acquired infections | include | the use of catheters, surgical procedures and mechanical ventilation.
+4 | pathophysiology | may | core | pmc8869428 | b7.s1-s2 | In hospital-acquired infections, organisms shed by patients or staff who are infected or carriers | settle on | sites in the hospital, where they survive for days and put others at risk.
+5p | pathophysiology | usually | core | pmc11271365 | b1.s1 | Catheter-associated urinary tract infection | is | the most common healthcare-associated infection.
+5p,18 | clinical features | may | core | gov-ipc-infections-a-z | b99 | In a person receiving care, a change in behaviour, new confusion or agitation, or worse incontinence | may suggest | a urinary tract infection.
+6p | pathophysiology | always | core | pmc10820465 | b3.s2 | Hospital-acquired pneumonia | is defined as | infection of the lung tissue that appears after at least 48 hours in hospital.
+6p | pathophysiology | always | core | pmc10820465 | b6.s3 | Pneumonia acquired in intensive care | is not | present when the patient is admitted, or when ventilation is started.
+6p | pathophysiology | always | extension | pmc10820465 | b27 | In ventilator-associated pneumonia, an endotracheal tube | is | a significant risk factor, because organisms from the throat can be breathed in past it.
+10p,6p | investigations | usually | extension | pmc10820465 | b31.s3 | In ventilator-associated pneumonia, most patients | have | new and worsening shadowing on chest imaging, with fever, an abnormal white cell count or purulent secretions.
+7p | risk factors | always | core | nhs-c-difficile | b11+b12+b13+b14+b15+b16+b1.h | C. difficile infection | is more likely with | older age, current or recent antibiotics, a long stay in hospital or a care home, a weakened immune system, or a proton pump inhibitor.
+7p | clinical features | may | core | nhs-c-difficile | b2+b3+b4+b5+b6+b7 | Common symptoms of C. difficile infection | include | diarrhoea, a high temperature, loss of appetite, feeling sick and stomach ache.
+8 | pathophysiology | usually | core | nhs-mrsa | b1+b2.s1 | MRSA | usually lives | harmlessly on the skin, but it can cause a serious infection if it gets inside the body.
+9 | clinical features | may | core | nhs-mrsa | b8+b9+b10+b11+b12 | If an MRSA infection spreads to the blood or lungs, symptoms | may include | a high temperature or shivering, difficulty breathing, dizziness and confusion.
+9 | clinical features | must | core | nhs-mrsa | b20.h+b20+b21+b22+b1.h | In a person with possible MRSA infection, new confusion, difficulty breathing or blue, grey or blotchy skin | needs | emergency care.
+10p | investigations | should | core | pmc10820465 | b43.s1 | For ventilator-associated pneumonia, cultures of samples from the lower respiratory tract | are recommended as | a cornerstone of diagnosis.
+11 | differential | may | core | gov-ipc-infections-a-z | b105 | Many older adults, especially those with catheters, | may have | bacteria in the urine without an infection, so a urine dipstick should not be used alone to diagnose one.
+11 | cautions | usually | core | gov-ipc-infections-a-z | b106 | Unnecessary urine samples | often lead to | antibiotics that the person did not need, which adds to antibiotic resistance.
+12 | differential | always | core | gov-ipc-infections-a-z | b62 | Norovirus, the winter vomiting bug, | is | a highly infectious virus that causes diarrhoea and vomiting.
+13p | management | always | extension | pmc10820465 | b64 | Treatment of hospital-acquired pneumonia | starts with | empirical intravenous antibiotics, chosen by severity and the risk of resistant organisms, and is then guided by culture results.
+13p | management | should | core | pmc10820465 | b66.s1+b64 | In hospital-acquired pneumonia in critically ill patients, antibiotics | should be | changed to match culture results, and stopped when no organisms are found.
+14 | management | should | core | nhs-c-difficile | b24+b25+b26 | C. difficile infection | is treated by | stopping any antibiotics already being taken, if possible, and giving a new antibiotic that treats it.
+14p | cautions | do not | core | gov-ipc-infections-a-z | b34 | People with C. difficile infection | should not take | medicines that stop diarrhoea, such as loperamide, unless a healthcare professional advises it, because they can stop the body clearing the infection.
+15 | management | may | core | pmc11271365 | b39.s4-s5+b1.s1 | In catheter-associated urinary tract infection, removing the catheter, with the biofilm on it, | may prevent | recurrence.
+15p | management | may | extension | pmc11271365 | b43.s1 | In catheter-associated urinary tract infection, the evidence on whether the catheter needs to be replaced | is | limited.
+16p | prevention | always | core | pmc10817162 | b4.s3 | The World Health Organization's moments for hand hygiene | include | before touching a patient, before a clean or aseptic procedure, and after contact with a patient, their body fluids or their surroundings.
+19 | prevention | must | core | pmc10811429 | b26.s8-s9 | Alcohol hand rub may reduce the vegetative form of C. difficile, but soap and water | are necessary to | remove its spores.
+17p | prevention | may | core | nhs-mrsa | b33 | People who are due to have surgery | may be offered | a screening test for MRSA before they go into hospital.

@@ -1,0 +1,27 @@
+# Levodopa: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-parkinsons-disease-treatment, pmc12939244, pmc8744877, nhs-co-beneldopa-side, pmc7851275, nhs-co-beneldopa-questions, nhs-co-beneldopa-who, pmc8311805, nhs-co-beneldopa-inter, nhs-co-beneldopa-how.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | mechanism | always | core | nhs-parkinsons-disease-treatment | b41 | Levodopa | is taken up by | nerve cells in the brain, which turn it into dopamine.
+2 | mechanism | always | core | pmc12939244 | b22.s3-s5 | Benserazide and carbidopa | do not cross | the blood–brain barrier; they block the conversion of levodopa to dopamine outside the brain.
+2p,4p | mechanism | always | core | pmc12939244 | b30.s4-s5 | Dopamine receptors activated outside the brain | cause | nausea and vomiting, so levodopa is generally given with a decarboxylase inhibitor.
+3 | indications | always | core | pmc8744877 | b31.s1 | Levodopa | is | the most effective medicine for the symptoms caused by lack of dopamine in Parkinson's disease.
+3p | prognosis | never | core | pmc8744877 | b31.s1+b31.s3 | Levodopa | does not affect | the progression of Parkinson's disease.
+4 | side effects | may | core | nhs-co-beneldopa-side | b2+b3+b5+b13+b17 | Common side effects of co-beneldopa (levodopa with benserazide) | include | nausea, loss of appetite, insomnia, and dizziness on standing up.
+5 | side effects | may | core | nhs-co-beneldopa-side | b26+b28+b29+b35 | Co-beneldopa | can cause | hallucinations, delusions, unusual sleepiness, and suddenly falling asleep during the day.
+5p | side effects | may | core | pmc7851275 | b44.s3 | Impulse control disorders, such as compulsive gambling, shopping, eating and hypersexuality, | can be caused by | both dopamine agonists and levodopa, but are more common with dopamine agonists.
+6,14p | complications | often | core | pmc7851275 | b4.s2 | Wearing off | is | a gradual return of symptoms before the next dose of levodopa is due.
+6p | complications | may | core | nhs-parkinsons-disease-treatment | b53 | Long-term levodopa | is linked to | dyskinesias and to rapid switches between being able to move (on) and being immobile (off).
+16 | pathophysiology | usually | core | pmc7851275 | b16.s3 | As more dopamine neurons are lost, | the brain | is less able to store the dopamine made from levodopa, so its effect rises and falls with the level in the blood.
+7,14p | clinical features | often | core | pmc7851275 | b6.s1+b6.s3 | The most common levodopa-induced dyskinesia | is | extra involuntary movements at the peak of the response to a dose.
+7p | risk factors | usually | core | pmc7851275 | b11.s1 | Younger age at onset, worse disease severity and a higher levodopa dose | are | the strongest predictors of motor complications.
+7p | prevention | should | core | pmc7851275 | b15.s2 | Levodopa doses above those needed to control symptoms | should be | avoided, because they may increase the risk of motor fluctuations and dyskinesia.
+6p | management | may | extension | nhs-co-beneldopa-questions | b23 | Entacapone or opicapone | can be added | when the effect of co-beneldopa is wearing off.
+8 | cautions | may | core | nhs-co-beneldopa-who | b2+b4+b5+b6+b7+b8 | Co-beneldopa | may not be suitable for | people who have glaucoma, or who have had psychosis, melanoma, a heart attack or a stomach ulcer.
+9 | interactions | do not | core | pmc8311805 | b15.s3 | Metoclopramide, prochlorperazine and haloperidol | can | bring on or worsen parkinsonism, so they should be withheld before surgery in people with Parkinson's disease.
+9p,10 | interactions | may | core | nhs-co-beneldopa-inter | b1+b3+b4+b5+b7+b8 | Iron, phenelzine and similar MAOIs, some anti-sickness medicines, antipsychotics, and blood pressure medicines | can | affect how co-beneldopa works or increase the chance of side effects.
+11 | interactions | may | core | nhs-co-beneldopa-how | b13 | A high-protein meal | can reduce | how much levodopa the body absorbs, so co-beneldopa is best not taken at the same time.
+12p,15 | management | should | core | nhs-co-beneldopa-how | b12 | Co-beneldopa | should be taken | at the same times each day, because symptoms can come back if a dose is delayed.
+12 | cautions | never | core | nhs-co-beneldopa-how | b31+b32 | Co-beneldopa | should not be stopped | suddenly, because this can cause stiff muscles, a high temperature and confusion.
+13,15p | management | should | core | pmc8311805 | b8.s1-s3 | Parkinson's medicines | should not be | withheld around surgery; if they are withheld for too long, parkinsonism-hyperpyrexia syndrome can develop.
+13p | management | may | core | pmc8311805 | b14.s2 | Levodopa | can be given | through a nasogastric tube.

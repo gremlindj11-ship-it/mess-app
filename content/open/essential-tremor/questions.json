@@ -1,0 +1,269 @@
+{
+ "topic": "Essential tremor",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "etrm-sba-asthma",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat when it affects daily life",
+   "stem": "A 52-year-old woman has had a slowly worsening tremor in both hands for 6 years, and now struggles to write and to drink from a cup. Her father had the same problem. There is no rest tremor, stiffness or slowness. She has asthma and uses her preventer inhaler daily. Thyroid function tests are normal.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Primidone",
+     "role": "key",
+     "rows": [
+      22,
+      20,
+      21
+     ]
+    },
+    {
+     "t": "Propranolol",
+     "role": "do not",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "This is first line, but her asthma makes a non-selective beta blocker unsafe."
+    },
+    {
+     "t": "Co-careldopa",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "This treats Parkinson's disease; she has no rest tremor, stiffness or slowness."
+    },
+    {
+     "t": "Deep brain stimulation",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This is for advanced tremor that has not responded to drugs."
+    },
+    {
+     "t": "No treatment",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      10
+     ],
+     "why": "This suits a mild tremor; hers affects writing and drinking."
+    }
+   ],
+   "idea": "Propranolol and primidone are the first-line drugs for essential tremor, and asthma steers the choice away from propranolol."
+  },
+  {
+   "id": "etrm-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat when it affects daily life",
+   "stem": "A 61-year-old man has essential tremor. He can no longer eat soup or sign his name reliably, and avoids meals with friends. He has no other medical problems and takes no medicines. Pulse is 76 beats per minute and blood pressure is 142/84 mmHg.",
+   "task": "What is the most appropriate first-line treatment?",
+   "options": [
+    {
+     "t": "Propranolol",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Topiramate",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is a second-line drug for essential tremor."
+    },
+    {
+     "t": "Diazepam",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Benzodiazepines are not first line."
+    },
+    {
+     "t": "Co-careldopa",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This treats Parkinson's disease, which causes slowness and stiffness."
+    },
+    {
+     "t": "Botulinum toxin",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Injections may be offered for tremor of the head or voice."
+    }
+   ],
+   "idea": "Propranolol and primidone are the first-line drugs for essential tremor."
+  },
+  {
+   "id": "etrm-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Not every tremor is essential",
+   "stem": "A 67-year-old man has a tremor in both hands that has worsened over 8 years. It is most obvious when he holds a newspaper or pours tea, and disappears when his hands rest in his lap. His head also shakes slightly. Tone, speed of finger tapping and gait are normal. His brother is affected.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Essential tremor",
+     "role": "key",
+     "rows": [
+      2,
+      8,
+      4
+     ]
+    },
+    {
+     "t": "Parkinson's disease",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "This classically causes a rest tremor that starts on one side, with slowness and stiffness."
+    },
+    {
+     "t": "Cerebellar disease",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      2
+     ],
+     "why": "This causes ataxia; his gait is normal and he has no other neurological signs."
+    },
+    {
+     "t": "Enhanced physiological tremor",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This is linked to anxiety, medicines or caffeine, not years of progression with a head tremor."
+    },
+    {
+     "t": "Dystonic tremor",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This comes with dystonia, such as abnormal postures, which he does not have."
+    }
+   ],
+   "idea": "Essential tremor is an action tremor of both arms without other neurological signs, with or without a head tremor."
+  },
+  {
+   "id": "etrm-sba-mild",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat when it affects daily life",
+   "stem": "A 45-year-old teacher has noticed a slight tremor in both hands when she holds her arms out. It does not affect writing, eating or work. Her mother has essential tremor. She takes no medicines and drinks one coffee a day. Examination is otherwise normal.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Reassurance and monitoring",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Regular propranolol",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "This is first line when treatment is needed, but her tremor does not affect daily life."
+    },
+    {
+     "t": "Regular primidone",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19,
+      23
+     ],
+     "why": "This often causes sedation and imbalance, and her tremor is mild."
+    },
+    {
+     "t": "Referral for deep brain stimulation",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This is for advanced tremor that has not responded to drugs."
+    },
+    {
+     "t": "Alcohol before lessons",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Alcohol may dampen the tremor for a short time, but it is not a sustainable solution."
+    }
+   ],
+   "idea": "A mild tremor that is not caused by another condition does not usually need treatment."
+  },
+  {
+   "id": "etrm-sba-topiramate",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When first drugs fail",
+   "stem": "A 28-year-old woman has disabling essential tremor. Propranolol made her faint, and primidone caused marked sedation. Her neurologist is considering topiramate. She has no plans for pregnancy and does not use contraception.",
+   "task": "What is most important before starting topiramate?",
+   "options": [
+    {
+     "t": "Meeting the Pregnancy Prevention Programme conditions",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Taking folic acid and starting at the lowest possible dose",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "This does not meet the conditions for using topiramate in women who could become pregnant."
+    },
+    {
+     "t": "Measuring peak expiratory flow and pulse rate",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Asthma and a slow heart rate matter before propranolol, not topiramate."
+    },
+    {
+     "t": "Restarting propranolol at the same time",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Combining first-line drugs is an option, but propranolol made her faint."
+    },
+    {
+     "t": "Checking thyroid function every month",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "A cause of tremor should be considered at assessment; this is not the key safety step for topiramate."
+    }
+   ],
+   "idea": "Topiramate should not be used in women who could become pregnant unless Pregnancy Prevention Programme conditions are met."
+  }
+ ]
+}

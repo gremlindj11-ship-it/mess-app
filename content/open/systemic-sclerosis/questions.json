@@ -1,0 +1,273 @@
+{
+ "topic": "Systemic sclerosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ssc-sba-src",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Renal crisis and lung disease",
+   "stem": "A 48-year-old woman with diffuse systemic sclerosis has had headache and blurred vision for two days. Blood pressure is 198/112 mmHg; it was 118/70 mmHg last month. Creatinine has risen from 68 to 210 micromol/L. Platelets are slightly low.",
+   "task": "What is the most appropriate treatment to start?",
+   "options": [
+    {
+     "t": "Ramipril",
+     "role": "key",
+     "rows": [
+      20,
+      23,
+      25
+     ]
+    },
+    {
+     "t": "Prednisolone",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "High-dose steroids are linked with this crisis and could make it worse."
+    },
+    {
+     "t": "Bisoprolol",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      20
+     ],
+     "why": "This lowers blood pressure but does not address the overactive renin-angiotensin system."
+    },
+    {
+     "t": "Cyclophosphamide",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This is used for lung disease and does not treat renal crisis."
+    },
+    {
+     "t": "Losartan",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is for patients who cannot take an ACE inhibitor, because it may be less effective."
+    }
+   ],
+   "idea": "An ACE inhibitor should be started as soon as scleroderma renal crisis is diagnosed."
+  },
+  {
+   "id": "ssc-sba-continue",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Renal crisis and lung disease",
+   "stem": "A 55-year-old man with scleroderma renal crisis started ramipril three days ago. Blood pressure has fallen from 190/110 to 136/82 mmHg. Creatinine has gone from 240 to 290 micromol/L. Potassium is 4.6 mmol/L and ultrasound shows no obstruction.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Continue ramipril",
+     "role": "key",
+     "rows": [
+      21,
+      20
+     ]
+    },
+    {
+     "t": "Stop ramipril",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Creatinine may go on rising despite treatment, and this should not lead to stopping."
+    },
+    {
+     "t": "Change to losartan",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is only for contraindication or intolerance, and he has neither."
+    },
+    {
+     "t": "Add losartan",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Using the two together carries a higher risk of harm."
+    },
+    {
+     "t": "Change to amlodipine",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "This can be added for blood pressure, but it does not replace the ACE inhibitor."
+    }
+   ],
+   "idea": "Kidney function can go on falling after an ACE inhibitor is started, and the drug is continued."
+  },
+  {
+   "id": "ssc-sba-antibody",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Antibodies and yearly screening",
+   "stem": "A 51-year-old woman has had Raynaud's phenomenon for twelve years. She now has tight skin over her fingers, small red spots on her face, and heartburn. Skin above her elbows is normal. Lung function and creatinine are normal. Antinuclear antibodies are positive.",
+   "task": "Which antibody is most likely to be present?",
+   "options": [
+    {
+     "t": "Anticentromere",
+     "role": "key",
+     "rows": [
+      10,
+      5,
+      8
+     ]
+    },
+    {
+     "t": "Anti-topoisomerase I",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      6
+     ],
+     "why": "This goes with diffuse skin disease and severe lung fibrosis, which she does not have."
+    },
+    {
+     "t": "Anti-RNA polymerase III",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      6
+     ],
+     "why": "This is more common in diffuse disease and goes with renal crisis."
+    },
+    {
+     "t": "Anti-double-stranded DNA",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This goes with systemic lupus erythematosus; tight skin and reflux do not fit."
+    },
+    {
+     "t": "Anti-cyclic citrullinated peptide",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "This goes with rheumatoid arthritis, and she has no joint swelling."
+    }
+   ],
+   "idea": "Anticentromere antibodies go with limited or no skin involvement."
+  },
+  {
+   "id": "ssc-sba-pah",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Antibodies and yearly screening",
+   "stem": "A 62-year-old woman with limited systemic sclerosis is more breathless on hills than last year. Chest is clear. Forced vital capacity is normal, but gas transfer has fallen. High-resolution CT shows no fibrosis, and echocardiography suggests raised pulmonary pressure.",
+   "task": "Which test should confirm the diagnosis?",
+   "options": [
+    {
+     "t": "Right heart catheterisation",
+     "role": "key",
+     "rows": [
+      14,
+      13
+     ]
+    },
+    {
+     "t": "CT pulmonary angiogram",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      14
+     ],
+     "why": "This looks for clots and does not measure pulmonary pressure."
+    },
+    {
+     "t": "Bronchoscopy with lavage",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This helps in lung infection or some lung disease, but her CT shows no lung disease."
+    },
+    {
+     "t": "Repeat echocardiogram in a year",
+     "role": "do not",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "This screens for the problem, but she already has symptoms and a positive screen."
+    },
+    {
+     "t": "Surgical lung biopsy",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This is for unexplained interstitial lung disease, and her CT is clear."
+    }
+   ],
+   "idea": "Right heart catheterisation confirms pulmonary hypertension after a positive echocardiogram."
+  },
+  {
+   "id": "ssc-sba-steroid",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treat each organ",
+   "stem": "A 44-year-old man has had diffuse systemic sclerosis for one year, with rapidly thickening skin and anti-RNA polymerase III antibodies. He has painful, stiff hands. A colleague suggests prednisolone 40 mg daily. Blood pressure and creatinine are normal.",
+   "task": "What is the main reason to avoid this?",
+   "options": [
+    {
+     "t": "Risk of scleroderma renal crisis",
+     "role": "key",
+     "rows": [
+      27,
+      12
+     ]
+    },
+    {
+     "t": "Risk of worse skin thickening",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      27
+     ],
+     "why": "Skin thickening comes from collagen overproduction and is not the main steroid danger here."
+    },
+    {
+     "t": "Risk of digital ulcers",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "These come from vessel disease and are not the main danger of a high steroid dose."
+    },
+    {
+     "t": "Risk of pulmonary hypertension",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      13
+     ],
+     "why": "This is a leading cause of death, but it is not the known hazard of high-dose steroids."
+    },
+    {
+     "t": "Risk of severe acid reflux",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Reflux is common in this disease, but it is far less dangerous."
+    }
+   ],
+   "idea": "High-dose glucocorticoids are linked with scleroderma renal crisis, above all in early diffuse disease."
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "topic": "Gastrointestinal perforation",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "giperf-sba-xray",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Find the leak",
+   "stem": "A 58-year-old man has had sudden, severe upper abdominal pain for 3 hours. He takes naproxen for knee pain. His abdomen is rigid throughout. Temperature is 37.6°C, heart rate 112 beats per minute and blood pressure 118/70 mmHg. Serum amylase is mildly raised. An erect chest X-ray shows no free gas.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "CT scan of the abdomen",
+     "role": "key",
+     "rows": [
+      20,
+      22
+     ]
+    },
+    {
+     "t": "Upper gastrointestinal endoscopy",
+     "role": "do not",
+     "rows": [
+      20,
+      25
+     ],
+     "why": "Endoscopy could worsen a leak, and he has peritonitis."
+    },
+    {
+     "t": "Ultrasound of the gallbladder",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      11
+     ],
+     "why": "This looks for gallstones, but sudden pain with rigidity suggests perforation."
+    },
+    {
+     "t": "Repeat erect chest X-ray this evening",
+     "role": "do not",
+     "rows": [
+      22,
+      28
+     ],
+     "why": "A normal X-ray does not rule out perforation, and delay is harmful."
+    },
+    {
+     "t": "Barium swallow and meal",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Barium should not be used first when a leak is suspected."
+    }
+   ],
+   "idea": "A negative X-ray does not rule out gastroduodenal perforation, so CT is needed."
+  },
+  {
+   "id": "giperf-sba-boer",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Vomiting, then chest pain",
+   "stem": "A 49-year-old man vomited repeatedly after a night of heavy drinking. He then developed severe chest pain and breathlessness. He brought up a few streaks of blood. There is crackling under the skin of his neck. ECG shows sinus tachycardia. Chest X-ray shows a left pleural effusion.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Boerhaave syndrome",
+     "role": "key",
+     "rows": [
+      15,
+      9,
+      19
+     ]
+    },
+    {
+     "t": "Mallory-Weiss tear",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This causes mild pain with heavier bleeding, not crackling under the skin."
+    },
+    {
+     "t": "Acute coronary syndrome",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      15
+     ],
+     "why": "This can cause severe chest pain, but not air under the skin of the neck."
+    },
+    {
+     "t": "Aortic dissection",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      15
+     ],
+     "why": "This can cause chest pain and an effusion, but his pain followed vomiting and there is air in the neck."
+    },
+    {
+     "t": "Acute pancreatitis",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      15
+     ],
+     "why": "This can follow alcohol and cause an effusion, but not air under the skin."
+    }
+   ],
+   "idea": "The specific clinical picture of Boerhaave syndrome is vomiting, chest pain and subcutaneous emphysema in the neck."
+  },
+  {
+   "id": "giperf-sba-op",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Resuscitate and operate",
+   "stem": "A 73-year-old woman has a perforated duodenal ulcer on CT, with a large volume of free gas. She has generalised peritonitis. She is being given intravenous fluids and broad-spectrum antibiotics. Blood pressure has improved from 84/50 to 104/62 mmHg.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency surgical repair",
+     "role": "key",
+     "rows": [
+      27,
+      28
+     ]
+    },
+    {
+     "t": "Intravenous omeprazole and observation",
+     "role": "do not",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "Non-operative care is for extremely selected cases with a sealed leak."
+    },
+    {
+     "t": "Endoscopic clipping of the ulcer",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Clipping treats a bleeding ulcer, not a perforation with peritonitis."
+    },
+    {
+     "t": "Helicobacter pylori eradication therapy",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      27
+     ],
+     "why": "This may matter later, but it does not close the hole."
+    },
+    {
+     "t": "Percutaneous drain and repeat CT",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "A drain can treat a contained collection, not a free perforation."
+    }
+   ],
+   "idea": "Surgery is recommended for perforated peptic ulcer with signs of peritonitis or significant free gas."
+  },
+  {
+   "id": "giperf-sba-colon",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Resuscitate and operate",
+   "stem": "A 66-year-old man had a large polyp removed at colonoscopy this morning. He now has severe generalised abdominal pain. His abdomen is rigid and heart rate is 121 beats per minute. CT shows free gas and fluid throughout the abdomen. Fluids and antibiotics have been started.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Immediate surgery to repair or resect",
+     "role": "key",
+     "rows": [
+      32
+     ]
+    },
+    {
+     "t": "Repeat colonoscopy to clip the defect",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "Clipping may suit a hole seen during the procedure, not diffuse peritonitis."
+    },
+    {
+     "t": "Bowel rest with antibiotics on the ward",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "This may suit a small leak without peritonitis, which he has."
+    },
+    {
+     "t": "Flatus tube to decompress the colon",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "This treats sigmoid volvulus, not a perforation."
+    },
+    {
+     "t": "Oral analgesia for trapped gas",
+     "role": "do not",
+     "rows": [
+      32,
+      11
+     ],
+     "why": "Gas pain can follow colonoscopy, but does not cause a rigid abdomen."
+    }
+   ],
+   "idea": "People with diffuse peritonitis from a colonoscopic perforation should have immediate surgery."
+  },
+  {
+   "id": "giperf-sba-contrast",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Find the leak",
+   "stem": "A 38-year-old woman has severe chest pain and neck swelling 2 hours after dilation of an oesophageal stricture. CT is unclear, and the surgeon asks for a contrast swallow. She is alert and swallowing safely.",
+   "task": "Which contrast agent should be used first?",
+   "options": [
+    {
+     "t": "Water-soluble contrast",
+     "role": "key",
+     "rows": [
+      24,
+      6
+     ]
+    },
+    {
+     "t": "Barium sulfate suspension",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Barium that leaks out of the oesophagus has severe consequences."
+    },
+    {
+     "t": "Effervescent gas granules",
+     "role": "do not",
+     "rows": [
+      24,
+      9
+     ],
+     "why": "These release gas, which would raise pressure inside the injured oesophagus."
+    },
+    {
+     "t": "Intravenous iodinated contrast",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "This is given for CT; it does not outline the oesophageal lumen."
+    },
+    {
+     "t": "Methylene blue by mouth",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This dye does not show on X-ray."
+    }
+   ],
+   "idea": "In suspected oesophageal rupture, a contrast swallow should use a water-soluble agent."
+  }
+ ]
+}

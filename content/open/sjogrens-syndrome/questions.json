@@ -1,0 +1,269 @@
+{
+ "topic": "Sjögren's syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "sjo-sba-lymphoma",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Lymphoma and pregnancy",
+   "stem": "A 61-year-old woman has had Sjögren's syndrome for fourteen years. For eight weeks her left parotid gland has been firm and enlarged. It is not painful, and she has no fever. C4 is low and a paraprotein has appeared.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent imaging and biopsy of the gland",
+     "role": "key",
+     "rows": [
+      25,
+      24
+     ]
+    },
+    {
+     "t": "A course of oral antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      25
+     ],
+     "why": "This suits infection, but the gland is painless and she has no fever."
+    },
+    {
+     "t": "A trial of hydroxychloroquine",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This may help fatigue and systemic symptoms, but it would delay a diagnosis here."
+    },
+    {
+     "t": "A trial of pilocarpine",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This stimulates secretions and does not explain a firm swelling."
+    },
+    {
+     "t": "Repeat antibody tests in six months",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Waiting could delay a diagnosis of lymphoma."
+    }
+   ],
+   "idea": "New salivary gland swelling in Sjögren's syndrome should be investigated early for lymphoma."
+  },
+  {
+   "id": "sjo-sba-ena",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Antibodies, then a lip biopsy if unsure",
+   "stem": "A 47-year-old woman has had gritty eyes and a dry mouth for two years, with fatigue and two swollen parotid glands. She takes no medicines. Glucose is normal and antinuclear antibody is negative.",
+   "task": "What is the most appropriate next test?",
+   "options": [
+    {
+     "t": "Extractable nuclear antigen antibodies",
+     "role": "key",
+     "rows": [
+      12,
+      13
+     ]
+    },
+    {
+     "t": "Labial salivary gland biopsy",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This is for when blood tests have not settled the diagnosis, and they are not complete."
+    },
+    {
+     "t": "No further tests",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "The first screen can be negative even when the disease is present."
+    },
+    {
+     "t": "MRI of the salivary glands",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Ultrasound is the usual imaging, and it does not replace antibody tests."
+    },
+    {
+     "t": "Anti-double-stranded DNA antibodies",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "These help when lupus is suspected, but she has no features of it."
+    }
+   ],
+   "idea": "If suspicion is strong, extractable nuclear antigen antibodies are measured even if the antinuclear antibody is negative."
+  },
+  {
+   "id": "sjo-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Dry eyes, dry mouth, tired and aching",
+   "stem": "A 53-year-old woman has burning eyes, needs water to swallow bread, and has had four new fillings this year. Her finger joints ache but are not swollen. She takes only paracetamol. Glucose is normal and anti-Ro antibodies are positive.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Sjögren's syndrome",
+     "role": "key",
+     "rows": [
+      6,
+      13,
+      27,
+      7
+     ]
+    },
+    {
+     "t": "Sarcoidosis",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This can also swell the glands and cause dryness, but it does not produce this antibody."
+    },
+    {
+     "t": "Rheumatoid arthritis",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      9
+     ],
+     "why": "This causes swollen joints, and hers ache without swelling."
+    },
+    {
+     "t": "Systemic sclerosis",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "This can cause swallowing trouble, but from the gullet and with tight skin."
+    },
+    {
+     "t": "Diabetes mellitus",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This can cause a dry mouth, but her glucose is normal."
+    }
+   ],
+   "idea": "Dry eyes, dry mouth, dental decay and anti-Ro antibodies fit Sjögren's syndrome."
+  },
+  {
+   "id": "sjo-sba-dryness",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Replace, stimulate, protect",
+   "stem": "A 56-year-old man with Sjögren's syndrome still has a very dry mouth and gritty eyes despite preservative-free drops and saliva substitutes. Saliva flow rises a little when he chews gum. He has no asthma, glaucoma or heart disease, and no joint, lung or skin problems.",
+   "task": "What is the most appropriate treatment to consider next?",
+   "options": [
+    {
+     "t": "Pilocarpine",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Prednisolone",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Systemic steroids should not be routine, and he has no systemic complication."
+    },
+    {
+     "t": "Methotrexate",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is for specific systemic complications, which he does not have."
+    },
+    {
+     "t": "Rituximab",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      9
+     ],
+     "why": "This is reserved for severe systemic disease, not for dryness alone."
+    },
+    {
+     "t": "Amitriptyline",
+     "role": "do not",
+     "rows": [
+      19,
+      6
+     ],
+     "why": "Its anticholinergic effect would dry his mouth further."
+    }
+   ],
+   "idea": "Pilocarpine should be considered for significant dryness when some gland function remains."
+  },
+  {
+   "id": "sjo-sba-pregnancy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Lymphoma and pregnancy",
+   "stem": "A 32-year-old woman with Sjögren's syndrome is ten weeks pregnant and well. Anti-Ro and anti-La antibodies are strongly positive. Antiphospholipid antibodies are negative, and blood pressure and urine are normal.",
+   "task": "Which fetal problem is most closely linked to her antibodies?",
+   "options": [
+    {
+     "t": "Heart block",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Spina bifida",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This is linked to low folate and some epilepsy medicines, not to these antibodies."
+    },
+    {
+     "t": "Red cell haemolysis",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      4
+     ],
+     "why": "This is linked to maternal red cell antibodies such as anti-D."
+    },
+    {
+     "t": "Cleft palate",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This is linked to some medicines and genes, not to these antibodies."
+    },
+    {
+     "t": "Duodenal atresia",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This is linked to Down's syndrome, not to maternal antibodies."
+    }
+   ],
+   "idea": "Maternal anti-Ro and anti-La antibodies are associated with congenital heart block."
+  }
+ ]
+}

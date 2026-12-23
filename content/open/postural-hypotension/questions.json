@@ -1,0 +1,281 @@
+{
+ "topic": "Postural hypotension",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "post-sba-review",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medicines out, simple measures in",
+   "stem": "An 81-year-old woman has been dizzy on getting out of bed for 6 weeks and has fallen once. She takes furosemide, amlodipine and amitriptyline. Blood pressure is 138/78 mmHg lying and 106/62 mmHg after 1 minute of standing. She is well hydrated and her blood tests and ECG are normal.",
+   "task": "What is the most appropriate first step?",
+   "options": [
+    {
+     "t": "Review and reduce her medicines",
+     "role": "key",
+     "rows": [
+      22,
+      10,
+      9
+     ]
+    },
+    {
+     "t": "Start midodrine before breakfast",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      24
+     ],
+     "why": "Medicines are for severe or resistant cases; a likely cause can be removed first."
+    },
+    {
+     "t": "Start fludrocortisone each morning",
+     "role": "do not",
+     "rows": [
+      29,
+      24
+     ],
+     "why": "It adds a risk of oedema and heart failure, and a likely cause can be removed first."
+    },
+    {
+     "t": "Arrange a head-up tilt test",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      2
+     ],
+     "why": "Her lying and standing readings already show postural hypotension."
+    },
+    {
+     "t": "Advise leg crossing on standing",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      22
+     ],
+     "why": "Manoeuvres can help, but three of her medicines are likely to be contributing."
+    }
+   ],
+   "idea": "A medication review is essential in postural hypotension, because many medicines can cause or worsen it."
+  },
+  {
+   "id": "post-sba-neuro",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Measure it lying and standing",
+   "stem": "A 70-year-old man with Parkinson's disease feels faint after standing. Blood pressure falls from 152/84 mmHg lying to 108/60 mmHg standing, and his pulse rises from 70 to 74 beats per minute. He is not dehydrated, takes no blood pressure medicines and has a normal ECG.",
+   "task": "What is the most likely cause of his fall in blood pressure?",
+   "options": [
+    {
+     "t": "Autonomic nerve failure",
+     "role": "key",
+     "rows": [
+      5,
+      19,
+      6
+     ]
+    },
+    {
+     "t": "Loss of circulating volume",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      19
+     ],
+     "why": "Dehydration or blood loss would usually bring a clear rise in pulse; his barely changed."
+    },
+    {
+     "t": "Weak pumping of the heart",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      5
+     ],
+     "why": "This is a non-neurogenic cause, but nothing here suggests heart disease and Parkinson's disease explains the picture."
+    },
+    {
+     "t": "Complete heart block",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "A rhythm problem can prevent the pulse rising, but his ECG is normal."
+    },
+    {
+     "t": "Vitamin B12 deficiency",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      5
+     ],
+     "why": "This is worth testing for, but he already has a common neurodegenerative cause."
+    }
+   ],
+   "idea": "Only a small rise in heart rate on standing is highly suggestive of neurogenic postural hypotension."
+  },
+  {
+   "id": "post-sba-mido",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When medicines are needed",
+   "stem": "A 66-year-old woman with multiple system atrophy still faints on standing despite simple measures. She is about to start midodrine. She goes to bed at 10 pm.",
+   "task": "Which instruction is most important?",
+   "options": [
+    {
+     "t": "Avoid taking a dose close to bedtime",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Take the last dose as she goes to bed",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "This raises the risk of high blood pressure while she is lying down."
+    },
+    {
+     "t": "Lie flat for an hour after each dose",
+     "role": "do not",
+     "rows": [
+      28,
+      26
+     ],
+     "why": "Lying down after a dose risks high blood pressure; raising the head of the bed lowers it."
+    },
+    {
+     "t": "Stop when standing pressure is normal",
+     "role": "do not",
+     "rows": [
+      23,
+      28
+     ],
+     "why": "The aim is to improve symptoms and reduce falls, not to make standing blood pressure normal."
+    },
+    {
+     "t": "Take each dose with a hot bath",
+     "role": "do not",
+     "rows": [
+      25,
+      28
+     ],
+     "why": "Hot baths are a trigger that patients should avoid."
+    }
+   ],
+   "idea": "Midodrine should not be taken close to bedtime, because of the risk of high blood pressure when lying down."
+  },
+  {
+   "id": "post-sba-delayed",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Measure it lying and standing",
+   "stem": "A 74-year-old man feels light-headed after queuing for about 10 minutes, but not when he first stands. Blood pressure is 134/80 mmHg lying and 130/78 mmHg after 1 and 3 minutes of standing. ECG and blood tests are normal, and he takes no medicines.",
+   "task": "Which investigation is most likely to confirm the diagnosis?",
+   "options": [
+    {
+     "t": "Head-up tilt test",
+     "role": "key",
+     "rows": [
+      21,
+      17
+     ]
+    },
+    {
+     "t": "Repeat lying blood pressure",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "The problem is a late fall on standing, so another lying reading will not show it."
+    },
+    {
+     "t": "Repeat electrocardiogram",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "This looks for a rhythm problem, but does not measure the blood pressure response to standing."
+    },
+    {
+     "t": "Thyroid function test",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "This looks for a contributing cause, but does not show whether blood pressure falls."
+    },
+    {
+     "t": "Fasting blood glucose",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "This looks for diabetes as a cause, but does not show whether blood pressure falls."
+    }
+   ],
+   "idea": "In delayed postural hypotension blood pressure falls later after standing; the head-up tilt test is the gold standard for diagnosis."
+  },
+  {
+   "id": "post-sba-fludro",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "When medicines are needed",
+   "stem": "A 72-year-old man with diabetic autonomic neuropathy started fludrocortisone for postural hypotension 5 weeks ago. He now has swollen ankles and is breathless when lying flat. His jugular venous pressure is raised.",
+   "task": "Which action of the medicine best explains this?",
+   "options": [
+    {
+     "t": "Sodium retention expanding plasma volume",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Alpha receptor stimulation narrowing veins",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "This is how midodrine works, not fludrocortisone."
+    },
+    {
+     "t": "Beta receptor blockade slowing the heart",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      29
+     ],
+     "why": "Beta-blockers do this and can worsen postural hypotension; fludrocortisone does not."
+    },
+    {
+     "t": "Loss of noradrenaline from nerve endings",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      29
+     ],
+     "why": "This is part of autonomic failure and causes the fall in blood pressure, not fluid overload."
+    },
+    {
+     "t": "Blunted baroreceptor sensitivity with age",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      29
+     ],
+     "why": "This contributes to postural hypotension, but does not explain oedema after a new medicine."
+    }
+   ],
+   "idea": "Fludrocortisone increases sodium retention and plasma volume, and has been associated with oedema and heart failure."
+  }
+ ]
+}
