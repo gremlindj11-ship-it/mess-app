@@ -1,0 +1,277 @@
+{
+ "topic": "Acne",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "acne-sba-topical",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment on the skin",
+   "stem": "A 15-year-old boy has had spots for six months. He has blackheads, whiteheads and a few papules on his forehead and cheeks, with no nodules or scars. Washing twice a day has not helped.",
+   "task": "What is the most appropriate first treatment?",
+   "options": [
+    {
+     "t": "Topical adapalene with benzoyl peroxide",
+     "role": "key",
+     "rows": [
+      10,
+      12
+     ]
+    },
+    {
+     "t": "Topical clindamycin on its own",
+     "role": "do not",
+     "rows": [
+      15,
+      10
+     ],
+     "why": "Topical antibiotics alone are discouraged because bacterial resistance can develop."
+    },
+    {
+     "t": "Oral lymecycline on its own",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      10
+     ],
+     "why": "An oral antibiotic is for moderate to severe inflammatory acne, alongside topical treatment."
+    },
+    {
+     "t": "Oral isotretinoin capsules",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      10
+     ],
+     "why": "This is for severe or scarring acne when other treatments have not been effective."
+    },
+    {
+     "t": "Exfoliating facial scrub",
+     "role": "do not",
+     "rows": [
+      7,
+      10
+     ],
+     "why": "Scrubbing can irritate the skin and make acne worse."
+    }
+   ],
+   "idea": "In mild to moderate acne, benzoyl peroxide combined with a topical retinoid is highly effective."
+  },
+  {
+   "id": "acne-sba-oral",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When creams are not enough",
+   "stem": "A 17-year-old boy has many inflamed papules and pustules on his face, chest and back. They have not settled after three months of adapalene with benzoyl peroxide. He has no scars or nodules. He is otherwise well.",
+   "task": "What is the most appropriate change to his treatment?",
+   "options": [
+    {
+     "t": "Add oral lymecycline to the topical treatment",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Replace the topical treatment with lymecycline",
+     "role": "do not",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "Topical treatment should continue alongside an oral antibiotic and after it stops."
+    },
+    {
+     "t": "Replace the topical treatment with clindamycin gel",
+     "role": "do not",
+     "rows": [
+      15,
+      17
+     ],
+     "why": "A topical antibiotic alone is discouraged because resistance can develop."
+    },
+    {
+     "t": "Add oral isotretinoin to the topical treatment",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      17
+     ],
+     "why": "This is for severe or scarring acne when other appropriate treatments have not been effective."
+    },
+    {
+     "t": "Add a facial scrub to the topical treatment",
+     "role": "do not",
+     "rows": [
+      7,
+      17
+     ],
+     "why": "Scrubbing can make acne worse."
+    }
+   ],
+   "idea": "In moderate to severe inflammatory acne, an oral antibiotic is advised alongside a topical retinoid and benzoyl peroxide."
+  },
+  {
+   "id": "acne-sba-iso",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Isotretinoin, used safely",
+   "stem": "A 22-year-old woman has nodular acne with new scars despite topical treatment and two courses of oral antibiotics. A dermatologist plans isotretinoin. She has no mental health history and is not sexually active at present.",
+   "task": "What is essential before treatment starts?",
+   "options": [
+    {
+     "t": "Entry into a Pregnancy Prevention Programme",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "A further course of oral doxycycline",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      22
+     ],
+     "why": "Oral antibiotics have already failed, and she has scarring."
+    },
+    {
+     "t": "A change to a progestogen-only pill",
+     "role": "do not",
+     "rows": [
+      21,
+      25
+     ],
+     "why": "This may worsen acne, and does not replace the programme."
+    },
+    {
+     "t": "A trial of a topical retinoid alone",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      22
+     ],
+     "why": "Topical treatment has already failed in severe, scarring acne."
+    },
+    {
+     "t": "Measurement of adrenal androgens",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9,
+      25
+     ],
+     "why": "Hormone tests are for signs of a hormonal disorder, which she does not have."
+    }
+   ],
+   "idea": "Isotretinoin can seriously harm an unborn baby, so patients who may be able to get pregnant are entered into a Pregnancy Prevention Programme."
+  },
+  {
+   "id": "acne-sba-pregnant",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment on the skin",
+   "stem": "A 29-year-old woman is eight weeks pregnant. She has mild acne with whiteheads and a few papules on her chin, and asks for treatment. She has no other medical conditions.",
+   "task": "Which treatment is most suitable?",
+   "options": [
+    {
+     "t": "Azelaic acid",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Adapalene",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Topical retinoids are generally not recommended in pregnancy."
+    },
+    {
+     "t": "Isotretinoin",
+     "role": "do not",
+     "rows": [
+      25,
+      29
+     ],
+     "why": "This can seriously harm an unborn baby."
+    },
+    {
+     "t": "Trifarotene",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Topical retinoids are generally not recommended in pregnancy."
+    },
+    {
+     "t": "Tretinoin with clindamycin",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Clindamycin is an option in pregnancy, but this product contains a retinoid."
+    }
+   ],
+   "idea": "In pregnancy, topical retinoids are generally not recommended for acne; azelaic acid or topical clindamycin is better studied."
+  },
+  {
+   "id": "acne-sba-androgen",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Is there a hormonal cause?",
+   "stem": "A 26-year-old woman has acne along her jaw that has not improved with topical treatment and an oral antibiotic. Her periods come every two to three months, and she has coarse hair on her chin and abdomen. She takes no medicines.",
+   "task": "Which investigation is most appropriate?",
+   "options": [
+    {
+     "t": "Serum testosterone",
+     "role": "key",
+     "rows": [
+      9,
+      8
+     ]
+    },
+    {
+     "t": "Skin swab for culture",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      8
+     ],
+     "why": "C. acnes colonises follicles in acne, but her irregular periods and hirsutism suggest raised androgens."
+    },
+    {
+     "t": "Skin biopsy",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      8
+     ],
+     "why": "Her lesions are typical of acne; the unexplained features are hormonal."
+    },
+    {
+     "t": "Serum vitamin A",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      8
+     ],
+     "why": "Retinoids are treatments for acne; this does not explain her periods or hair growth."
+    },
+    {
+     "t": "Serum creatine kinase",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      8
+     ],
+     "why": "Muscle aches can occur with isotretinoin, which she is not taking."
+    }
+   ],
+   "idea": "In adult acne, irregular periods, hirsutism and resistant acne may indicate raised androgens, and testosterone should be measured."
+  }
+ ]
+}

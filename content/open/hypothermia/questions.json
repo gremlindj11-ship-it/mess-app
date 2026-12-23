@@ -1,0 +1,279 @@
+{
+ "topic": "Hypothermia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hypo-sba-brady",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Stop the loss, then rewarm",
+   "stem": "A 79-year-old man is found on his kitchen floor in January after a fall the night before. He is drowsy and not shivering. Oesophageal temperature is 29.6°C, heart rate 38 beats/min and regular, and blood pressure 94/58 mmHg. The ECG shows sinus bradycardia with J waves. Glucose is 6.1 mmol/L. He has been moved gently onto a warm trolley and is on a cardiac monitor.",
+   "task": "What is the most appropriate management of his slow heart rate?",
+   "options": [
+    {
+     "t": "Active external rewarming",
+     "role": "key",
+     "rows": [
+      23,
+      22
+     ]
+    },
+    {
+     "t": "Intravenous atropine",
+     "role": "do not",
+     "rows": [
+      23,
+      28
+     ],
+     "why": "In hypothermia, a slow heart rate needs no specific treatment other than rewarming, and the cold heart responds poorly to drugs."
+    },
+    {
+     "t": "Transcutaneous pacing",
+     "role": "do not",
+     "rows": [
+      23,
+      28
+     ],
+     "why": "The cold heart is relatively unresponsive to pacing; rewarming treats the cause."
+    },
+    {
+     "t": "Intravenous adrenaline infusion",
+     "role": "do not",
+     "rows": [
+      23,
+      28
+     ],
+     "why": "Vasoactive drugs work poorly in the cold heart, and his low blood pressure is a response to the cold."
+    },
+    {
+     "t": "Passive rewarming with blankets",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "This can be enough in mild hypothermia, but active rewarming is necessary in moderate or severe hypothermia."
+    }
+   ],
+   "idea": "In moderate or severe hypothermia, a slow heart rate and low blood pressure are treated by rewarming."
+  },
+  {
+   "id": "hypo-sba-core",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Measure the core",
+   "stem": "A 72-year-old woman who lives alone is brought in from an unheated flat. She is confused, with slurred speech. Her abdomen feels cold. A tympanic infrared thermometer reads 35.4°C, and an axillary reading is 34.1°C. Glucose is 5.8 mmol/L, and she has no facial or limb weakness.",
+   "task": "Which measurement should be done next?",
+   "options": [
+    {
+     "t": "Oesophageal temperature",
+     "role": "key",
+     "rows": [
+      16,
+      17,
+      13
+     ]
+    },
+    {
+     "t": "Oral temperature",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "Oral readings are affected by the surroundings and are not accurate in hypothermia."
+    },
+    {
+     "t": "Forehead skin temperature",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "Skin readings are not accurate in hypothermia."
+    },
+    {
+     "t": "Repeat infrared ear temperature",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "Infrared ear readings are not accurate in hypothermia, so a repeat would not settle the diagnosis."
+    },
+    {
+     "t": "Degree of shivering",
+     "role": "do not",
+     "rows": [
+      11,
+      16
+     ],
+     "why": "Shivering can be suppressed, so it should not be used to judge severity."
+    }
+   ],
+   "idea": "In suspected hypothermia, a definite diagnosis needs a core temperature."
+  },
+  {
+   "id": "hypo-sba-handle",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When the heart is at risk",
+   "stem": "Mountain rescuers reach a 34-year-old walker who has been lying in snow for several hours. She mumbles when spoken to and cannot stand. Her jacket is soaked. Her pulse is slow but palpable, and she has no visible injury. A tent, dry blankets and a stretcher are available.",
+   "task": "What should the rescuers do first?",
+   "options": [
+    {
+     "t": "Lay her flat and insulate her",
+     "role": "key",
+     "rows": [
+      20,
+      19,
+      26
+     ]
+    },
+    {
+     "t": "Help her to walk to warm up",
+     "role": "do not",
+     "rows": [
+      20,
+      26
+     ],
+     "why": "She cannot stand, and sudden movement can trigger circulatory collapse."
+    },
+    {
+     "t": "Rub her arms and legs briskly",
+     "role": "do not",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "Rubbing the limbs should be avoided in hypothermia."
+    },
+    {
+     "t": "Give her brandy to sip",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Alcohol should not be given to someone with hypothermia."
+    },
+    {
+     "t": "Sit her up beside a heater",
+     "role": "do not",
+     "rows": [
+      25,
+      20
+     ],
+     "why": "Direct heat such as a heat lamp should not be used, and she should be kept horizontal."
+    }
+   ],
+   "idea": "A hypothermic person who cannot walk should be kept horizontal, handled gently and protected from more heat loss."
+  },
+  {
+   "id": "hypo-sba-arrest",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When the heart is at risk",
+   "stem": "A 26-year-old man is pulled from a snowdrift. He has no pulse or breathing after a careful check, and his limbs are rigid. CPR is started. Rectal temperature is 23°C, and the monitor shows asystole. There is no sign of injury and no advance decision. A specialist cardiac centre can accept him.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Transfer for extracorporeal support",
+     "role": "key",
+     "rows": [
+      24,
+      15
+     ]
+    },
+    {
+     "t": "Stop CPR and confirm death at scene",
+     "role": "do not",
+     "rows": [
+      15,
+      24
+     ],
+     "why": "Rigidity is not a reliable sign of death in hypothermia, and he can still be rewarmed."
+    },
+    {
+     "t": "Warm him with heated blankets alone",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      24
+     ],
+     "why": "External rewarming suits patients with a stable circulation; he also needs circulatory support."
+    },
+    {
+     "t": "Start emergency transvenous cardiac pacing",
+     "role": "do not",
+     "rows": [
+      28,
+      24
+     ],
+     "why": "The hypothermic heart is relatively unresponsive to pacing."
+    },
+    {
+     "t": "Give warm fluids by mouth",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This is part of rewarming in mild hypothermia, not in cardiac arrest."
+    }
+   ],
+   "idea": "Hypothermic cardiac arrest needs circulatory support with active internal rewarming, best achieved with extracorporeal life support."
+  },
+  {
+   "id": "hypo-sba-ecg",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Measure the core",
+   "stem": "A 45-year-old man who sleeps outdoors is found unresponsive on a frosty morning. His trunk is cold. Heart rate is 42 beats/min. The ECG shows a long QT interval and an extra positive deflection where each QRS complex meets the ST segment. Potassium is 4.3 mmol/L and troponin is normal.",
+   "task": "What is the most likely cause of the ECG changes?",
+   "options": [
+    {
+     "t": "Severe hypothermia",
+     "role": "key",
+     "rows": [
+      18,
+      13
+     ]
+    },
+    {
+     "t": "Hyperkalaemia",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "His potassium is normal, and the extra deflection is a J wave, which is seen in severe hypothermia."
+    },
+    {
+     "t": "Acute myocardial infarction",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "The troponin is normal; J waves with sinus bradycardia and a cold trunk point to hypothermia."
+    },
+    {
+     "t": "Alcohol intoxication alone",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      18
+     ],
+     "why": "Intoxication can lower consciousness, but it does not explain J waves with a cold trunk."
+    },
+    {
+     "t": "Acute pericarditis",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This does not explain sinus bradycardia, a long QT interval and J waves in a cold patient."
+    }
+   ],
+   "idea": "Severe hypothermia can cause sinus bradycardia, a long QT interval and J (Osborn) waves."
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "topic": "Hospital-acquired infections",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hospinf-sba-asb",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Proving it",
+   "stem": "An 84-year-old woman with a long-term urinary catheter is in hospital after a hip fracture. A routine urine dipstick is positive for nitrites and leucocytes. She has no fever, pain or new confusion. She is eating well and her observations are normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Give no antibiotics and keep observing her",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Start an oral antibiotic for urinary infection",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "Bacteria in the urine without symptoms are common with a catheter and do not mean infection."
+    },
+    {
+     "t": "Start an intravenous antibiotic for sepsis",
+     "role": "do not",
+     "rows": [
+      18,
+      15
+     ],
+     "why": "She is well with normal observations, so nothing suggests sepsis."
+    },
+    {
+     "t": "Send repeat dipsticks until one is clear",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "A dipstick should not be used alone, and extra tests lead to antibiotics she does not need."
+    },
+    {
+     "t": "Start a low-dose antibiotic to prevent infection",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "This would add to antibiotic resistance without treating an infection."
+    }
+   ],
+   "idea": "Many older people with catheters have bacteria in the urine without an infection, so a dipstick alone should not lead to treatment."
+  },
+  {
+   "id": "hospinf-sba-cdiff",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 79-year-old man has been in hospital for two weeks. He is taking co-amoxiclav for a leg wound that has now healed. He develops frequent watery diarrhoea and a temperature of 38.2 °C. A stool test confirms C. difficile infection. He is drinking well.",
+   "task": "Alongside fluids and isolation, what is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Stop co-amoxiclav and give an antibiotic for C. difficile",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Continue co-amoxiclav and add an antibiotic for C. difficile",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Other antibiotics are stopped if possible, and his wound has healed."
+    },
+    {
+     "t": "Stop co-amoxiclav and give loperamide for the diarrhoea",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "This can stop the body clearing the infection."
+    },
+    {
+     "t": "Stop co-amoxiclav and wait for the diarrhoea to settle",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Stopping the cause is right, but the infection also needs its own antibiotic."
+    },
+    {
+     "t": "Continue co-amoxiclav and give loperamide for the diarrhoea",
+     "role": "do not",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "This keeps the cause going and slows clearance of the infection."
+    }
+   ],
+   "idea": "C. difficile infection is treated by stopping other antibiotics if possible and giving one that treats it."
+  },
+  {
+   "id": "hospinf-sba-soap",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Stopping the spread",
+   "stem": "A foundation doctor has examined a patient with confirmed C. difficile infection in a side room. They have taken off their gloves and apron. There is alcohol gel on the wall and a sink by the door.",
+   "task": "How should they clean their hands?",
+   "options": [
+    {
+     "t": "Wash with soap and water",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Use the alcohol gel once",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Alcohol does not remove the spores."
+    },
+    {
+     "t": "Use the alcohol gel twice",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "A second dose of gel still does not remove the spores."
+    },
+    {
+     "t": "Rinse with water alone",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "Soap is needed as well as water."
+    },
+    {
+     "t": "Put on fresh gloves instead",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Hands need cleaning after contact with a patient, and gloves do not replace this."
+    }
+   ],
+   "idea": "Soap and water are necessary to remove C. difficile spores."
+  },
+  {
+   "id": "hospinf-sba-vap",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Where infection shows up",
+   "stem": "A 56-year-old man has been ventilated in intensive care for six days after a head injury. His chest X-ray was clear on admission. He now has a temperature of 38.7 °C, thick yellow secretions, a raised white cell count and new shadowing at the right base.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Ventilator-associated pneumonia",
+     "role": "key",
+     "rows": [
+      11,
+      9,
+      10
+     ]
+    },
+    {
+     "t": "Community-acquired pneumonia",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "His chest was clear on admission, so the infection began in hospital."
+    },
+    {
+     "t": "Pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This can cause fever and shadowing, but does not explain the purulent secretions."
+    },
+    {
+     "t": "Catheter-associated urinary infection",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This causes fever but not new chest shadowing."
+    },
+    {
+     "t": "Neurogenic pulmonary oedema",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This follows soon after a head injury and is not a late illness with purulent secretions."
+    }
+   ],
+   "idea": "New shadowing with fever, a raised white cell count and purulent secretions in a ventilated patient suggests ventilator-associated pneumonia."
+  },
+  {
+   "id": "hospinf-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 68-year-old man with a long-term urinary catheter has had three symptomatic urinary infections with the same organism. Each improved on the right antibiotic, then came back. Scans show no stone or obstruction.",
+   "task": "What best explains why the infection keeps returning?",
+   "options": [
+    {
+     "t": "Bacteria survive in a biofilm on the plastic",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Bacteria survive as spores in the bladder",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Spores are a feature of C. difficile, which infects the bowel."
+    },
+    {
+     "t": "Bacteria are carried harmlessly on his skin",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This describes MRSA carriage, not the same urinary infection returning."
+    },
+    {
+     "t": "Bacteria change the balance in his bowel",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Antibiotics can upset bowel bacteria, but this leads to diarrhoea."
+    },
+    {
+     "t": "Bacteria enter his lungs past a tube",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This is how ventilator-associated pneumonia begins."
+    }
+   ],
+   "idea": "Organisms persist in biofilm on a catheter despite treatment, so removing it may prevent recurrence."
+  }
+ ]
+}
