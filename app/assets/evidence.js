@@ -147,19 +147,6 @@ const EVIDENCE = {
   ],
   "Acute coronary syndrome": [
     {
-      "id": "open-3ccede2e7087c86f",
-      "topic": "Acute coronary syndrome",
-      "step": "clinical features",
-      "text": "Pericarditis is inflammation of the lining around the heart that causes chest pain, which usually feels sharp or stabbing, spreads to the shoulders, arms or tummy, gets worse on breathing in deeply, swallowing, coughing or lying down (especially on the left side) and gets better when leaning forward; it is not usually serious but can sometimes cause serious health problems.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Pericarditis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/pericarditis/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-60458ab0de351e4c",
       "topic": "Acute coronary syndrome",
       "step": "clinical features",
@@ -177,45 +164,6 @@ const EVIDENCE = {
       "topic": "Acute coronary syndrome",
       "step": "clinical features",
       "text": "Heart attack symptoms may include crushing or squeezing chest pain that may spread to the arm, neck or jaw; breathlessness; nausea or vomiting; indigestion with chest burning or feeling full or bloated; sweating; and pale, blue or grey skin, which may be easier to see on the palms in black or brown skin.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart attack. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/heart-attack/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-b64a591df3345986",
-      "topic": "Acute coronary syndrome",
-      "step": "clinical features",
-      "text": "The main symptom of angina is sudden pain in the chest, neck, shoulders, jaw or arms, which may feel like tightness, squeezing or pressure, or like a dull ache, and may make the person feel sick, breathless, dizzy or sweaty.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/angina/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-da4b728118f281de",
-      "topic": "Acute coronary syndrome",
-      "step": "clinical features",
-      "text": "Besides chest pain, pericarditis may also cause a high temperature or feeling hot, cold or shivery, a cough, or painful joints, and it often follows a viral infection like a cold or flu.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Pericarditis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/pericarditis/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-eaa5ee0e689bf272",
-      "topic": "Acute coronary syndrome",
-      "step": "clinical features",
-      "text": "Cardiac arrest is when the heart stops suddenly and causes loss of consciousness; it is life-threatening but different to a heart attack, and needs different treatment.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart attack. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -264,19 +212,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-81bcfd5baaa69319",
-      "topic": "Acute coronary syndrome",
-      "step": "investigations",
-      "text": "Acute myocardial infarction is of two kinds: non-ST-segment elevation myocardial infarction (NSTEMI) and ST-segment elevation myocardial infarction (STEMI), in which ST-segment elevation is seen on the ECG.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9683083",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-9d2104816b2f218b",
       "topic": "Acute coronary syndrome",
       "step": "investigations",
@@ -285,45 +220,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: DeFilippis AP, Chapman AR, Mills NL et al. Assessment and Treatment of Patients With Type 2 Myocardial Infarction and Acute Nonischemic Myocardial Injury. Circulation 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6855329",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-adfbac25faa60104",
-      "topic": "Acute coronary syndrome",
-      "step": "investigations",
-      "text": "Acute pericarditis and ST-elevation myocardial infarction share comparable ECG features, so telling them apart is often challenging; pericarditis, early repolarisation syndrome and takotsubo cardiomyopathy are well documented to resemble ST-elevation myocardial infarction.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9683083",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-b2ea6634cc157221",
-      "topic": "Acute coronary syndrome",
-      "step": "investigations",
-      "text": "Rapid rule-in and rule-out strategies for chest pain in the emergency department help clinicians risk stratify patients and allow those judged to be at very low risk to be discharged.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Garg P, Morris P, Fazlanie AL et al. Cardiac biomarkers of acute coronary syndrome: from history to high-sensitivity cardiac troponin. Internal and Emergency Medicine 2017",
-      "source_url": "https://europepmc.org/article/PMC/PMC5329082",
-      "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-bdff1b52b29601fa",
-      "topic": "Acute coronary syndrome",
-      "step": "investigations",
-      "text": "The 12-lead ECG remains the mainstay of early STEMI diagnosis and the key indicator of which patients with ST-elevation myocardial infarction need emergency reperfusion treatment.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9683083",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -403,19 +299,6 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-233879ec342bad5c",
-      "topic": "Acute coronary syndrome",
-      "step": "management",
-      "text": "Dual antiplatelet therapy, which inhibits platelet function, is the cornerstone of treatment of acute coronary syndrome; while it prevents ischaemic recurrences, it is clearly associated with an increased bleeding risk, a feared complication that may lead to significant morbidity and mortality.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Tersalvi G, Biasco L, Cioffi GM et al. Acute Coronary Syndrome, Antiplatelet Therapy, and Bleeding: A Clinical Perspective. Journal of Clinical Medicine 2020",
-      "source_url": "https://europepmc.org/article/PMC/PMC7408729",
-      "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -524,32 +407,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-573da49845a7c19a",
-      "topic": "Acute coronary syndrome",
-      "step": "management",
-      "text": "Someone diagnosed with angina whose chest pain does not stop after resting for a few minutes or after taking their angina medicine could be having a heart attack: NHS advice is to call 999 straight away because they need immediate treatment in hospital, and not to drive themselves to A&E.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/angina/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-702f8a5b56749242",
-      "topic": "Acute coronary syndrome",
-      "step": "management",
-      "text": "NHS advice on the angina page is to call 999 straight away, because it could be a heart attack, for chest pain in diagnosed angina that does not stop after resting for a few minutes or after angina medicine, sudden chest pain or discomfort that does not go away (squeezing, pressure, burning or like indigestion), pain spreading to the left or right arm, neck, jaw, shoulder, stomach or back, or chest pain with sweating, feeling sick, light-headedness or breathlessness; for chest pain or other angina symptoms that come and go, or diagnosed angina that feels worse than before, happens more often, lasts longer or happens at rest, the advice is to call 111 or get help from 111 online.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/angina/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-944bd89cd24b2cbe",
       "topic": "Acute coronary syndrome",
       "step": "management",
@@ -589,32 +446,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-bf1a1a9b71211f19",
-      "topic": "Acute coronary syndrome",
-      "step": "management",
-      "text": "Rapid invasive coronary angiography followed by interventional or surgical revascularisation is associated with low death rates in high-risk patients with non-ST-elevation acute coronary syndrome.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9683083",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-cf1fcfeaac98d0ea",
-      "topic": "Acute coronary syndrome",
-      "step": "management",
-      "text": "NHS advice on the heart attack page is to call 999 for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathing difficulty with gasping, choking or being unable to speak, pale, blue or grey lips or skin (easier to see on the palms in brown or black skin), or someone who has passed out and is not responding normally; and to call NHS 111 for suddenly being more short of breath than usual, chest pain with feeling sick or being sick, or chest pain with a feeling that the heart is racing, going too slowly, skipping a beat or fluttering.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart attack. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/heart-attack/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-d876cbd8e7a6cc43",
       "topic": "Acute coronary syndrome",
       "step": "management",
@@ -624,19 +455,6 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-dad1c387a6d7eaeb",
-      "topic": "Acute coronary syndrome",
-      "step": "management",
-      "text": "After a heart attack, people may feel anxious or worried about getting back to usual tasks or going back to work; they should talk to their GP if they feel anxious or have low mood, and the GP can help them get support.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart attack. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/heart-attack/",
-      "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -732,19 +550,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-2af49616de8a59d5",
-      "topic": "Acute coronary syndrome",
-      "step": "pathophysiology",
-      "text": "A steep release of troponins is caused by acute injury to heart muscle cells, as in acute myocardial infarction, shock, myocarditis, pulmonary embolus and Tako-tsubo (stress-induced) cardiomyopathy.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Garg P, Morris P, Fazlanie AL et al. Cardiac biomarkers of acute coronary syndrome: from history to high-sensitivity cardiac troponin. Internal and Emergency Medicine 2017",
-      "source_url": "https://europepmc.org/article/PMC/PMC5329082",
-      "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-780e38d420a9f024",
       "topic": "Acute coronary syndrome",
       "step": "pathophysiology",
@@ -768,32 +573,6 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC6855329",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-b2279caa83ddfe66",
-      "topic": "Acute coronary syndrome",
-      "step": "pathophysiology",
-      "text": "Angina happens when the heart does not get enough blood, usually because of coronary heart disease, where the blood vessels supplying the heart become narrowed or blocked by fatty deposits; it can also be caused by the heart's blood vessels tightening when they should not (vasospastic angina or microvascular angina).",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/angina/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-b96e7c0560dbed0a",
-      "topic": "Acute coronary syndrome",
-      "step": "pathophysiology",
-      "text": "Approximately seven million people worldwide are identified with acute coronary syndrome every year.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
-      "source_url": "https://europepmc.org/article/PMC/PMC9683083",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "global",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -836,19 +615,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-e6aad489d4e095dd",
-      "topic": "Acute coronary syndrome",
-      "step": "pathophysiology",
-      "text": "Acute coronary syndrome covers a spectrum that runs from unstable angina through non-ST-elevation myocardial infarction (NSTEMI) to ST-elevation myocardial infarction (STEMI).",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC12787086",
-      "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-579a76108483b815",
       "topic": "Acute coronary syndrome",
       "step": "prevention",
@@ -858,32 +624,6 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-0f1884d8cdc98d20",
-      "topic": "Acute coronary syndrome",
-      "step": "prognosis",
-      "text": "Having angina means a higher risk of having a heart attack or stroke, so it is important to treat it and make healthy lifestyle changes to reduce this risk.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/angina/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-831b94c74e5404ee",
-      "topic": "Acute coronary syndrome",
-      "step": "prognosis",
-      "text": "Recovery from a heart attack varies: for some people it may take several weeks with little impact on their life, for others recovery can take months or years; most people can continue with their normal activities once they have recovered.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart attack. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/heart-attack/",
-      "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -909,19 +649,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart attack. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/heart-attack/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-3d3c7c328e4b225b",
-      "topic": "Acute coronary syndrome",
-      "step": "risk factors",
-      "text": "Coronary heart disease describes the heart's blood supply being blocked or interrupted by a build-up of fatty substances in the coronary arteries: over time artery walls can become furred up with fatty deposits called atheroma, a process known as atherosclerosis, which can be caused by lifestyle factors such as smoking and regularly drinking excessive amounts of alcohol, and is more likely in people with high cholesterol, high blood pressure or diabetes.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Overview - Coronary heart disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/coronary-heart-disease/",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"

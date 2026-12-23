@@ -1,315 +1,228 @@
 {
-  "topic": "Acute coronary syndrome",
-  "shape": "emergency",
-  "writer": "claude",
-  "from": "the agreed open-source statements",
-  "covers": "It covers warning signs and emergency help, what blocks the artery, why a raised troponin is not enough on its own, hospital treatment and preventing another heart attack.",
-  "not_covered": "The gaps list topics outside the agreed statements.",
-  "idea": "A heart attack happens when blood flow to the heart is blocked. Prolonged lack of oxygen kills heart muscle cells.",
-  "idea_rows": [
-    2,
-    5
-  ],
-  "predict": {
-    "q": "A patient's troponin is raised and changing on repeat tests. Is that enough to call it a heart attack?",
-    "opts": [
-      "No, not without evidence of ischaemia",
-      "Yes, a changing troponin always means a heart attack",
-      "Yes, if the level is high enough"
+ "topic": "Acute coronary syndrome",
+ "shape": "emergency",
+ "writer": "gpt",
+ "from": "the agreed open-source statements",
+ "covers": "It covers heart attack mechanisms and warning signs, myocardial injury and infarction, tests, hospital treatment and recovery.",
+ "not_covered": "The gaps list topics outside the agreed statements.",
+ "idea": "A heart attack occurs when blood flow to the heart is blocked. Myocardial infarction is death of myocardial cells after prolonged ischaemia.",
+ "idea_rows": [
+  2,
+  5
+ ],
+ "steps": [
+  {
+   "h": "How infarction happens",
+   "section": "Pathophysiology",
+   "pts": [
+    {
+     "row": 2
+    },
+    {
+     "row": 4
+    },
+    {
+     "row": 5
+    },
+    {
+     "row": 6
+    }
+   ],
+   "table": {
+    "cap": "Mechanisms of myocardial infarction",
+    "head": [
+     "Type",
+     "Cause"
     ],
-    "a": 0,
-    "step": 3,
-    "why": "A changing troponin shows acute heart muscle injury. Ischaemic symptoms, ischaemic ECG signs or a new regional wall-motion abnormality make it a heart attack.",
     "rows": [
-      8,
-      9,
-      13,
-      59
-    ]
+     [
+      "Type 1",
+      "A primary coronary arterial event caused by atherothrombotic plaque rupture or erosion."
+     ],
+     [
+      "Type 2",
+      "Acute myocardial oxygen supply–demand imbalance without atherothrombosis. Reduced perfusion or increased demand can contribute."
+     ]
+    ],
+    "claims": [
+     6,
+     7
+    ],
+    "rule": "Atherothrombotic plaque rupture or erosion identifies the type 1 mechanism; type 2 is an acute imbalance without atherothrombosis."
+   }
   },
-  "explain": {
-    "q": "Why is a raised troponin not enough to diagnose a heart attack?",
-    "check": [
-      "Troponin changes may also reflect non-ischaemic myocardial injury",
-      "Changes on serial measurements show that the injury is acute",
-      "Acute myocardial infarction also needs evidence of ischaemia"
+  {
+   "h": "How it can present",
+   "section": "Presentation",
+   "bridge": "A heart attack is life-threatening and can be fatal.",
+   "pts": [
+    {
+     "row": 22
+    }
+   ],
+   "table": {
+    "cap": "Possible heart attack symptoms",
+    "head": [
+     "Feature",
+     "Examples"
     ],
     "rows": [
-      8,
-      9,
-      59
+     [
+      "Chest and spreading pain",
+      "Crushing or squeezing chest pain that may spread to the arm, neck or jaw."
+     ],
+     [
+      "Breathing and digestion",
+      "Breathlessness, nausea or vomiting, indigestion with chest burning or feeling full or bloated."
+     ],
+     [
+      "Other changes",
+      "Sweating and pale, blue or grey skin, which may be easier to see on the palms in black or brown skin."
+     ]
+    ],
+    "claims": [
+     3
     ]
+   },
+   "more": [
+    {
+     "row": 21,
+     "short": "Heart attack risk is higher with smoking, high blood pressure or cholesterol, a close relative with prior heart attack, diabetes, overweight or obesity."
+    }
+   ]
   },
-  "steps": [
+  {
+   "h": "When to get emergency help",
+   "section": "Management",
+   "bridge": "A heart attack can be life-threatening and needs emergency hospital treatment.",
+   "pts": [
     {
-      "h": "What does it look like?",
-      "section": "Presentation",
-      "pts": [
-        {
-          "row": 10,
-          "short": "Myocardial infarction may have atypical symptoms or no symptoms at all. The symptoms linked with ischaemia are not specific for it, however long they last."
-        }
-      ],
-      "table": {
-        "cap": "Possible heart attack symptoms",
-        "head": [
-          "Feature",
-          "Examples"
-        ],
-        "rows": [
-          [
-            "Chest and spreading pain",
-            "Crushing or squeezing chest pain that may spread to the arm, neck or jaw."
-          ],
-          [
-            "Breathing and digestion",
-            "Breathlessness, nausea or vomiting, indigestion with chest burning or feeling full or bloated."
-          ],
-          [
-            "Other changes",
-            "Sweating and pale, blue or grey skin, which may be easier to see on the palms in black or brown skin."
-          ]
-        ],
-        "claims": [
-          3
-        ]
-      },
-      "more": [
-        {
-          "row": 21,
-          "short": "Heart attack risk is higher with smoking, high blood pressure or cholesterol, a close relative with prior heart attack, diabetes, overweight or obesity."
-        }
-      ]
-    },
-    {
-      "h": "Do you wait and see?",
-      "section": "Management",
-      "bridge": "Symptoms come in various combinations, and myocardial infarction may have no symptoms at all.",
-      "pts": [
-        {
-          "row": 2
-        }
-      ],
-      "flow": {
-        "cap": "Possible heart attack",
-        "claims": [
-          16
-        ],
-        "steps": [
-          {
-            "ask": "Tight or squeezing chest pain, pain spreading to arms, neck or jaw, severe breathing difficulty, pale/blue/grey lips or skin, or someone who has passed out and is not responding normally?",
-            "paths": [
-              {
-                "if": "Any of these signs",
-                "then": "Call 999. Do not drive yourself to A&E. The call handler will advise you."
-              }
-            ]
-          },
-          {
-            "t": "Severe breathing difficulty includes gasping, choking or being unable to speak. Pale, blue or grey changes may be easier to see on the palms in brown or black skin."
-          }
-        ]
-      },
-      "more": [
-        {
-          "row": 22
-        }
-      ]
-    },
-    {
-      "h": "Is it always a clot?",
-      "section": "Pathophysiology",
-      "bridge": "A heart attack is usually caused by a blood clot, but type 2 myocardial infarction happens without atherothrombosis.",
-      "pts": [
-        {
-          "row": 44
-        },
-        {
-          "row": 4
-        },
-        {
-          "row": 6
-        },
-        {
-          "row": 7,
-          "short": "Type 2 myocardial infarction is an acute oxygen supply-demand imbalance without atherothrombosis. Hypoxaemia, anaemia or hypotension may reduce supply; tachyarrhythmia or severe hypertension may increase demand (full list in the full wording)."
-        }
-      ],
-      "more": [
-        {
-          "row": 5
-        },
-        {
-          "row": 51
-        },
-        {
-          "row": 54
-        },
-        {
-          "row": 57
-        }
-      ]
-    },
-    {
-      "h": "Is a raised troponin enough?",
-      "section": "Investigations",
-      "bridge": "Type 1 and type 2 cannot be reliably told apart by dynamic ST-segment changes.",
-      "pts": [
-        {
-          "row": 14
-        },
-        {
-          "row": 12
-        },
-        {
-          "row": 8,
-          "short": "On serial cardiac troponin measurement, acute myocardial injury shows dynamic changes; chronic injury shows stable or minimally changing concentrations."
-        },
-        {
-          "row": 9,
-          "short": "In acute myocardial injury, acute myocardial infarction is diagnosed when there are ischaemic symptoms, ischaemic ECG signs (such as ST changes or pathological Q waves) or a new regional wall-motion abnormality."
-        },
-        {
-          "row": 59,
-          "short": "Troponin changes must be interpreted in clinical context, because they may also reflect type 2 myocardial infarction or non-ischaemic myocardial injury, which need different management."
-        },
-        {
-          "row": 13,
-          "short": "Baseline or peak troponin levels cannot accurately distinguish causes of myocardial injury because their ranges overlap, despite significant differences in distributions in several studies."
-        }
-      ],
-      "more": [
-        {
-          "row": 35
-        },
-        {
-          "row": 36
-        },
-        {
-          "row": 60,
-          "short": "In suspected non-ST-elevation acute coronary syndrome, the European Society of Cardiology recommends coronary CT angiography when the diagnosis remains uncertain after biomarkers and ECG."
-        },
-        {
-          "row": 23
-        }
-      ]
-    },
-    {
-      "h": "How is blood flow restored?",
-      "section": "Management",
-      "bridge": "If initial tests show a heart attack, further tests may find the blockage, and it may be treated at the same time.",
-      "pts": [
-        {
-          "row": 15,
-          "short": "If initial tests show a heart attack, further tests may include an echocardiogram to check for heart damage or a coronary angiogram to find the blockage, which may be treated at the same time."
-        },
-        {
-          "row": 18,
-          "short": "Depending on severity, treatment may include medicines to improve blood flow, coronary angioplasty with a stent to open blocked arteries, or bypass surgery to take blood around the blockage."
-        },
-        {
-          "row": 64,
-          "short": "In acute coronary syndrome treated with PCI, aspirin plus prasugrel or ticagrelor remains the default, with prasugrel preferred in invasive pathways. Clopidogrel is reserved for intolerance or where those are unsuitable."
-        }
-      ],
-      "more": [
-        {
-          "row": 62
-        },
-        {
-          "row": 67
-        },
-        {
-          "row": 76
-        },
-        {
-          "row": 55,
-          "short": "Spontaneous coronary artery dissection in a haemodynamically stable patient is managed conservatively as the prevailing approach, given high rates of spontaneous healing and the hazards of passing a wire."
-        },
-        {
-          "row": 58,
-          "short": "Treatment of vasomotor causes differs: calcium-channel blockers and nitrates for spasm, and tailored anti-anginal and risk-factor therapy for coronary microvascular dysfunction."
-        }
-      ]
-    },
-    {
-      "h": "What stops the next one?",
-      "section": "Management",
-      "bridge": "Hospital treatment depends on severity. After a heart attack, long-term medicines are given to treat its causes.",
-      "pts": [
-        {
-          "row": 19,
-          "short": "Long-term medicines after a heart attack may include antiplatelets, statins to lower cholesterol, and high-blood-pressure medicines such as ACE inhibitors and beta-blockers."
-        },
-        {
-          "row": 70
-        },
-        {
-          "row": 73,
-          "short": "Smoking cessation is imperative. Every tobacco user should be offered evidence-based medicines, such as a nicotine patch plus a rapid-acting form, or varenicline."
-        },
-        {
-          "row": 72
-        }
-      ],
-      "more": [
-        {
-          "row": 69
-        },
-        {
-          "row": 71
-        },
-        {
-          "row": 20,
-          "short": "After a heart attack, people usually need rest (including time off work) and cardiac rehab referral. Rehab may be in person or remote via video calls/apps."
-        }
-      ]
+     "row": 2
     }
-  ],
-  "remember": [
-    "A possible heart attack with emergency warning signs calls for 999. Do not drive yourself to A&E.",
-    "In myocardial injury, troponin that changes on serial measurements marks acute injury; stable or minimally changing levels mark chronic injury.",
-    "In acute myocardial injury, evidence of ischaemia makes the diagnosis acute myocardial infarction."
-  ],
-  "remember_rows": [
-    [
-      16
+   ],
+   "flow": {
+    "cap": "Possible heart attack",
+    "claims": [
+     16
     ],
-    [
-      8
-    ],
-    [
-      9
+    "steps": [
+     {
+      "ask": "Tight or squeezing chest pain, pain spreading to arms, neck or jaw, severe breathing difficulty, pale/blue/grey lips or skin, or someone who has passed out and is not responding normally?",
+      "paths": [
+       {
+        "if": "Any of these signs",
+        "then": "Call 999. Do not drive yourself to A&E. The call handler will advise you."
+       }
+      ]
+     },
+     {
+      "t": "Severe breathing difficulty includes gasping, choking or being unable to speak. Pale, blue or grey changes may be easier to see on the palms in brown or black skin."
+     }
     ]
-  ],
-  "moves": [
+   }
+  },
+  {
+   "h": "How tests distinguish injury",
+   "section": "Investigations",
+   "bridge": "Tests for suspected heart attack include an ECG and blood tests.",
+   "pts": [
     {
-      "move": "illness script",
-      "step": 1
+     "row": 14
     },
     {
-      "move": "sequence",
-      "step": 2
+     "row": 8,
+     "short": "On serial cardiac troponin measurement, acute myocardial injury shows dynamic changes; chronic injury shows stable or minimally changing concentrations."
+    },
+    {
+     "row": 9,
+     "short": "With acute myocardial injury, ischaemic symptoms or ischaemic ECG signs (e.g. ST changes or pathological Q waves) point to MI."
+    },
+    {
+     "row": 12
+    },
+    {
+     "row": 13,
+     "short": "Baseline or peak cardiac troponin cannot accurately distinguish causes of injury: ranges overlap despite differing distributions in several studies."
     }
-  ],
-  "gaps": [
+   ]
+  },
+  {
+   "h": "What hospital care and recovery can involve",
+   "section": "Management",
+   "bridge": "After a heart attack, people usually need rest and referral to cardiac rehabilitation.",
+   "pts": [
     {
-      "t": "The full treatment pathways for unstable angina, NSTEMI and STEMI"
-    },
-    {
-      "t": "First aid while waiting for the ambulance, including aspirin"
-    },
-    {
-      "t": "How long dual antiplatelet treatment lasts"
-    },
-    {
-      "t": "Serial troponin cut-offs and timing, detailed ECG criteria and risk scoring"
-    },
-    {
-      "t": "Drug doses, reperfusion timing and the choice of emergency treatment"
-    },
-    {
-      "t": "Long-term follow-up and individualised rehabilitation pathways"
+     "row": 20,
+     "short": "After a heart attack, people usually need rest (including time off work) and cardiac rehab referral. Rehab may be in person or remote via video calls/apps."
     }
+   ],
+   "table": {
+    "cap": "Tests, treatment and medicines",
+    "head": [
+     "When",
+     "What may be involved"
+    ],
+    "rows": [
+     [
+      "After initial tests show heart attack",
+      "Echo may check damage. Coronary angiography can locate the blockage and it may be treated at the same time. A doctor discusses what the results may mean."
+     ],
+     [
+      "In hospital, depending on severity",
+      "Medicines may treat blockage and improve flow. Angioplasty can open arteries with a stent; bypass surgery uses arteries from elsewhere to route blood around a blockage."
+     ],
+     [
+      "Long term after a heart attack",
+      "Medicines are given to treat causes and reduce recurrence risk and may include antiplatelets to help stop blockage, statins to lower cholesterol, and blood-pressure drugs such as ACE inhibitors and beta-blockers."
+     ]
+    ],
+    "claims": [
+     15,
+     18,
+     19
+    ]
+   }
+  }
+ ],
+ "remember": [
+  "In myocardial injury, troponin that changes on serial measurements marks acute injury; stable levels mark chronic injury. Evidence of ischaemia helps identify acute myocardial infarction.",
+  "A possible heart attack with emergency warning signs calls for 999. Do not drive yourself to A&E."
+ ],
+ "remember_rows": [
+  [
+   8,
+   9
+  ],
+  [
+   16
   ]
+ ],
+ "gaps": [
+  {
+   "t": "Full classification and management of acute coronary syndrome subtypes"
+  },
+  {
+   "t": "Serial troponin cut-offs and timing, detailed ECG criteria and risk scoring"
+  },
+  {
+   "t": "Drug doses, reperfusion timing and the choice of emergency treatment"
+  },
+  {
+   "t": "Long-term follow-up and individualised rehabilitation pathways"
+  }
+ ],
+ "moves": [
+  {
+   "move": "tell apart",
+   "step": 1
+  },
+  {
+   "move": "illness script",
+   "step": 2
+  },
+  {
+   "move": "sequence",
+   "step": 3
+  }
+ ]
 }

@@ -343,7 +343,7 @@ const ITEMS = {
     "id": "acs-sba-type2",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "What has blocked the artery?",
+    "story_step": "How infarction happens",
     "stem": "A 79-year-old woman is admitted with melaena and a haemoglobin of 61 g/L. Two hours later she develops central chest tightness and breathlessness. Her ECG shows new ST depression and serial troponins rise. Coronary angiography after transfusion shows stable narrowing of the coronary arteries with no plaque rupture or thrombus.",
     "task": "What is the most likely diagnosis?",
     "options": [
@@ -387,7 +387,7 @@ const ITEMS = {
     "id": "acs-sba-chronic",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "Is a raised troponin enough?",
+    "story_step": "How tests distinguish injury",
     "stem": "A 66-year-old man on haemodialysis for kidney failure has a raised high-sensitivity troponin on routine pre-operative bloods. He has no chest pain or breathlessness, and his ECG is unchanged from last year apart from left ventricular hypertrophy. Repeat troponins three and six hours later are almost the same as the first.",
     "task": "What is the most likely explanation for the raised troponin?",
     "options": [
@@ -432,7 +432,7 @@ const ITEMS = {
     "id": "acs-sba-spasm",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How is blood flow restored?",
+    "story_step": "What hospital care and recovery can involve",
     "stem": "A 47-year-old man has severe chest pain at rest with a small troponin rise. Angiography shows no plaque disruption. During the test one artery narrows tightly, reproducing his pain, and then opens fully again.",
     "task": "Which treatment is most appropriate for the cause of his pain?",
     "options": [
@@ -487,7 +487,7 @@ const ITEMS = {
     "id": "acs-sba-antiplatelet",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How is blood flow restored?",
+    "story_step": "What hospital care and recovery can involve",
     "stem": "A 59-year-old man has just had a stent placed for a non-ST-elevation myocardial infarction. He has no history of bleeding or stroke, takes no anticoagulant and has no drug intolerances.",
     "task": "Which antiplatelet treatment is the usual default?",
     "options": [
@@ -537,7 +537,7 @@ const ITEMS = {
     "id": "acs-sba-ppi",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "How is blood flow restored?",
+    "story_step": "What hospital care and recovery can involve",
     "stem": "A 78-year-old woman is going home after a stent for a myocardial infarction. She takes aspirin and ticagrelor. She has had a bleeding gastric ulcer in the past and has mild anaemia.",
     "task": "What is the most appropriate step to reduce her risk of gastrointestinal bleeding?",
     "options": [
@@ -590,7 +590,7 @@ const ITEMS = {
     "id": "acs-sba-multivessel",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How is blood flow restored?",
+    "story_step": "What hospital care and recovery can involve",
     "stem": "A 67-year-old man has an ST-elevation myocardial infarction. Angiography shows a blocked right coronary artery, which is the culprit, and tight narrowings in two other arteries. He is breathless with crackles at both lung bases.",
     "task": "What is the most appropriate plan for his coronary arteries?",
     "options": [
@@ -642,7 +642,7 @@ const ITEMS = {
     "id": "acs-sba-shock",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How is blood flow restored?",
+    "story_step": "What hospital care and recovery can involve",
     "stem": "A 71-year-old woman is having an acute myocardial infarction. She is drowsy with cold hands, pulse 116/min and blood pressure 76/50 mmHg. Echocardiography shows a poorly contracting left ventricle. She is recognised as being in cardiogenic shock.",
     "task": "What is the central part of her treatment?",
     "options": [
@@ -695,7 +695,7 @@ const ITEMS = {
     "id": "acs-sba-ctca",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "Is a raised troponin enough?",
+    "story_step": "How tests distinguish injury",
     "stem": "A 45-year-old woman has had an episode of chest pain. Her ECG and serial troponins have not settled whether this is an acute coronary syndrome. She is now pain-free and stable, and her pre-test probability of coronary disease is low to intermediate.",
     "task": "Which investigation is most appropriate next?",
     "options": [
@@ -748,7 +748,7 @@ const ITEMS = {
     "id": "acs-sba-smoking",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "What stops the next one?",
+    "story_step": "What hospital care and recovery can involve",
     "stem": "A 53-year-old man is recovering from a myocardial infarction. He smokes 20 cigarettes a day and wants to stop. He would like to use nicotine replacement and asks which form works best.",
     "task": "What is the most appropriate advice?",
     "options": [
@@ -805,7 +805,7 @@ const ITEMS = {
     "rows": [
      2
     ],
-    "story_step": "What has blocked the artery?"
+    "story_step": "How infarction happens"
    },
    {
     "id": "acute-coronary-syndrome-02",
@@ -815,7 +815,7 @@ const ITEMS = {
     "rows": [
      4
     ],
-    "story_step": "What has blocked the artery?"
+    "story_step": "How infarction happens"
    },
    {
     "id": "acute-coronary-syndrome-03",
@@ -825,7 +825,7 @@ const ITEMS = {
     "rows": [
      5
     ],
-    "story_step": "What has blocked the artery?"
+    "story_step": "How infarction happens"
    },
    {
     "id": "acute-coronary-syndrome-04",
@@ -835,7 +835,7 @@ const ITEMS = {
     "rows": [
      6
     ],
-    "story_step": "What has blocked the artery?"
+    "story_step": "How infarction happens"
    },
    {
     "id": "acute-coronary-syndrome-05",
@@ -845,7 +845,7 @@ const ITEMS = {
     "rows": [
      7
     ],
-    "story_step": "What has blocked the artery?"
+    "story_step": "How infarction happens"
    },
    {
     "id": "acute-coronary-syndrome-06",
@@ -855,7 +855,7 @@ const ITEMS = {
     "rows": [
      7
     ],
-    "story_step": "What has blocked the artery?"
+    "story_step": "How infarction happens"
    },
    {
     "id": "acute-coronary-syndrome-08",
@@ -865,7 +865,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "What does it look like?"
+    "story_step": "How it can present"
    },
    {
     "id": "acute-coronary-syndrome-09",
@@ -875,7 +875,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "What does it look like?"
+    "story_step": "How it can present"
    },
    {
     "id": "acute-coronary-syndrome-10",
@@ -885,7 +885,7 @@ const ITEMS = {
     "rows": [
      10
     ],
-    "story_step": "What does it look like?"
+    "story_step": "How it can present"
    },
    {
     "id": "acute-coronary-syndrome-12",
@@ -895,7 +895,7 @@ const ITEMS = {
     "rows": [
      16
     ],
-    "story_step": "Do you wait and see?"
+    "story_step": "When to get emergency help"
    },
    {
     "id": "acute-coronary-syndrome-13",
@@ -905,7 +905,7 @@ const ITEMS = {
     "rows": [
      16
     ],
-    "story_step": "Do you wait and see?"
+    "story_step": "When to get emergency help"
    },
    {
     "id": "acute-coronary-syndrome-14",
@@ -915,7 +915,7 @@ const ITEMS = {
     "rows": [
      16
     ],
-    "story_step": "Do you wait and see?"
+    "story_step": "When to get emergency help"
    },
    {
     "id": "acute-coronary-syndrome-16",
@@ -925,7 +925,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "Is a raised troponin enough?"
+    "story_step": "How tests distinguish injury"
    },
    {
     "id": "acute-coronary-syndrome-17",
@@ -935,7 +935,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "Is a raised troponin enough?"
+    "story_step": "How tests distinguish injury"
    },
    {
     "id": "acute-coronary-syndrome-19",
@@ -945,7 +945,7 @@ const ITEMS = {
     "rows": [
      12
     ],
-    "story_step": "Is a raised troponin enough?"
+    "story_step": "How tests distinguish injury"
    },
    {
     "id": "acute-coronary-syndrome-20",
@@ -955,7 +955,7 @@ const ITEMS = {
     "rows": [
      13
     ],
-    "story_step": "Is a raised troponin enough?"
+    "story_step": "How tests distinguish injury"
    },
    {
     "id": "acute-coronary-syndrome-22",
@@ -965,7 +965,7 @@ const ITEMS = {
     "rows": [
      15
     ],
-    "story_step": "How is blood flow restored?"
+    "story_step": "What hospital care and recovery can involve"
    },
    {
     "id": "acute-coronary-syndrome-23",
@@ -975,7 +975,7 @@ const ITEMS = {
     "rows": [
      19
     ],
-    "story_step": "What stops the next one?"
+    "story_step": "What hospital care and recovery can involve"
    },
    {
     "id": "acute-coronary-syndrome-24",
@@ -985,7 +985,7 @@ const ITEMS = {
     "rows": [
      20
     ],
-    "story_step": "What stops the next one?"
+    "story_step": "What hospital care and recovery can involve"
    }
   ]
  },

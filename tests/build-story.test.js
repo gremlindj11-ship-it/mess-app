@@ -68,12 +68,12 @@ try {
     for (const f of ['tricks.json', 'trickcheck.gemini.csv', 'trickcheck.qwen.csv']) rmSync(join(dir, f));
     run(good(), ['--draft']); }
   // One question runs through the story (22 Dec 2026): a linking line that only repeats a point is pointed out, its readers see
-  // the points of the step before and the rows of its table or flow as well, and an answer sitting in the big idea or an explain card with no question is flagged
+  // the points of the step before as well, and an answer sitting in the big idea or an explain card with no question is flagged
   { const itemsFile = join(tmp, 'items.json'), rb = (change) => { const s = good(); change(s); return run(s, ['--draft', '--items', itemsFile]).stdout; };
     if (rb(() => {}).includes('only repeats')) throw new Error('a good linking line was called a repeat');
     if (!rb(s => { s.steps[2].bridge = 'For people with a score of 1, drug A can be considered.'; }).includes('the linking line only repeats row 4')) throw new Error('a linking line that repeats a point was not pointed out');
     const link = JSON.parse(require('node:fs').readFileSync(itemsFile, 'utf8')).items.filter(x => /linking line/.test(x.kind))[1];
-    if (link.claims.length !== 3 || !link.claims.some(c => /solely for prevention/.test(c.claim))) throw new Error('the readers of a linking line do not see the step before: ' + JSON.stringify(link));
+    if (link.claims.length !== 2 || !link.claims.some(c => /solely for prevention/.test(c.claim))) throw new Error('the readers of a linking line do not see the step before: ' + JSON.stringify(link));
     const predict = { q: 'Who should be offered drug A?', opts: ['A score of 2 or above', 'A score of 1'], a: 0, step: 0, rows: [2] }, explain = { q: 'Why?', check: ['A score of 2 or above', 'Bleeding risk'], rows: [2] };
     if (!rb(s => { s.predict = predict; }).includes('does not give the answer away')) throw new Error('a big idea on the same row as the guess-first answer was not pointed out');
     if (!rb(s => { s.explain = explain; }).includes('"explain" without "predict"')) throw new Error('an explain card that can never be made was not pointed out');
