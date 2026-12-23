@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 15. Checked by at least one checker: 15. **Agreed by two: 13.**
+- Statements written: 16. Checked by at least one checker: 15. **Agreed by two: 13.**
 - Checklist items: 24. **With an agreed statement: 7.** Partly: 10. Written but not agreed: 4. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-febrile-seizures | 12 | 10 |
+| nhs-febrile-seizures | 13 | 10 |
 | pmc6352402 | 3 | 3 |
 
 | # | Area | Item | State | Statement rows |
@@ -18,7 +18,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 4 | Causes | Association with fever and infection | agreed | 10, 12 |
 | 5 | Presentation | Typical seizure features | agreed | 3 |
 | 6 | Presentation | Duration and recovery | partly | 3, 4 |
-| 7 | Assessment | First seizure and emergency signs | written, not agreed | 5 |
+| 7 | Assessment | First seizure and emergency signs | written, not agreed | 5, 17 |
 | 8 | Management | Immediate seizure first aid | partly | 7 |
 | 9 | Management | Emergency escalation | partly | 5, 6 |
 | 10 | Investigations | Assessing fever and source | partly | 9 |
