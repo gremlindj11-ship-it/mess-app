@@ -1,0 +1,87 @@
+{
+ "topic": "COVID-19",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "cards": [
+  {
+   "id": "covid-ace2",
+   "kind": "recall",
+   "front": "Which receptor does the SARS-CoV-2 spike protein bind to?",
+   "back": "ACE2.",
+   "rows": [
+    2
+   ],
+   "story_step": "How the virus gets in"
+  },
+  {
+   "id": "covid-dex",
+   "kind": "recall",
+   "front": "Which steroid is recommended for COVID-19 when a patient needs oxygen?",
+   "back": "Dexamethasone.",
+   "rows": [
+    20
+   ],
+   "story_step": "Severe disease in hospital"
+  },
+  {
+   "id": "covid-nodex",
+   "kind": "trap",
+   "front": "Why should steroids be avoided in early COVID-19 when oxygen is not needed?",
+   "back": "They do not help and were linked to a higher risk of death.",
+   "rows": [
+    21
+   ],
+   "story_step": "Early treatment"
+  },
+  {
+   "id": "covid-ritonavir",
+   "kind": "why",
+   "front": "Why is ritonavir given with nirmatrelvir in COVID-19?",
+   "back": "It inhibits the liver enzymes that break nirmatrelvir down.",
+   "rows": [
+    18
+   ],
+   "story_step": "Early treatment"
+  },
+  {
+   "id": "covid-lymph",
+   "kind": "recall",
+   "front": "Which white cell count is often low in COVID-19?",
+   "back": "The lymphocyte count.",
+   "rows": [
+    13
+   ],
+   "story_step": "Tests"
+  },
+  {
+   "id": "covid-toci",
+   "kind": "recall",
+   "front": "Which receptor does tocilizumab block in severe COVID-19?",
+   "back": "The interleukin-6 receptor.",
+   "rows": [
+    24
+   ],
+   "story_step": "Severe disease in hospital"
+  },
+  {
+   "id": "covid-clot",
+   "kind": "why",
+   "front": "Why can a patient with COVID-19 suddenly become more hypoxic with an unchanged chest X-ray?",
+   "back": "A pulmonary embolism: COVID-19 causes a prothrombotic state.",
+   "rows": [
+    26
+   ],
+   "story_step": "What can follow"
+  },
+  {
+   "id": "covid-interact",
+   "kind": "trap",
+   "front": "Which group of transplant medicines interacts with nirmatrelvir and ritonavir?",
+   "back": "Anti-rejection medicines.",
+   "rows": [
+    17
+   ],
+   "story_step": "Early treatment"
+  }
+ ]
+}

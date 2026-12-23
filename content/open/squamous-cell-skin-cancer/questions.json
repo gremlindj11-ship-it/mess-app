@@ -1,0 +1,283 @@
+{
+ "topic": "Squamous cell skin cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "scc-sba-diagnosis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Invasive disease",
+   "stem": "A 72-year-old roofer has a lesion on the rim of his ear that has enlarged over four months. It is painless but bleeds when he dries his face. There is a rough, red plaque with an ulcerated centre. The edge is neither pearly nor rolled.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Invasive squamous cell carcinoma",
+     "role": "key",
+     "rows": [
+      12,
+      13
+     ]
+    },
+    {
+     "t": "Nodular basal cell carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      12
+     ],
+     "why": "This typically looks pearly or translucent with raised, rolled borders."
+    },
+    {
+     "t": "Squamous cell carcinoma in situ",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Bowen disease is a rough patch or slightly raised plaque; central ulceration and easy bleeding point to invasion."
+    },
+    {
+     "t": "Actinic keratosis",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "This is a small, rough, scaly lesion that is more easily felt than seen; this one is ulcerated and growing."
+    },
+    {
+     "t": "Keratoacanthoma",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      12
+     ],
+     "why": "This has a large central keratin plug rather than an ulcer."
+    }
+   ],
+   "idea": "Invasive squamous cell carcinoma is a rough, red papule or plaque, frequently with central ulceration, that bleeds easily."
+  },
+  {
+   "id": "scc-sba-nodes",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tissue, then nodes",
+   "stem": "A 69-year-old woman has had a biopsy of an ulcerated lump on her temple. Histology shows invasive squamous cell carcinoma. She feels well and asks what the specialist will do at this visit.",
+   "task": "Which examination is most important for detecting spread?",
+   "options": [
+    {
+     "t": "Palpation of the regional lymph nodes",
+     "role": "key",
+     "rows": [
+      20,
+      28
+     ]
+    },
+    {
+     "t": "Dermoscopy of the primary lesion",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "The diagnosis has already been made by histology; this does not look for spread."
+    },
+    {
+     "t": "Inspection of the whole skin surface",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This is also done, but it looks for another skin cancer."
+    },
+    {
+     "t": "Palpation of the lesion for scale",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      20
+     ],
+     "why": "Feeling for roughness helps find actinic keratosis; this cancer is already confirmed."
+    },
+    {
+     "t": "Repeat biopsy of the lesion edge",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "Histology has already given the definitive diagnosis."
+    }
+   ],
+   "idea": "After histological confirmation of cutaneous squamous cell carcinoma, the regional lymph nodes should be palpated to exclude palpable metastasis."
+  },
+  {
+   "id": "scc-sba-margin",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Clear margins",
+   "stem": "A 66-year-old man had a squamous cell carcinoma removed from his lip. Histology reports a poorly differentiated tumour that extends to the deep margin. There are no palpable lymph nodes. The surgeon thinks a further operation is feasible and he is fit for it.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Re-excision of the site",
+     "role": "key",
+     "rows": [
+      24,
+      22
+     ]
+    },
+    {
+     "t": "Post-operative radiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This is recommended when re-excision is not possible."
+    },
+    {
+     "t": "Topical fluorouracil cream",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "This can treat Bowen disease, which is in situ; his tumour is invasive."
+    },
+    {
+     "t": "Clinical follow-up alone",
+     "role": "do not",
+     "rows": [
+      27,
+      24
+     ],
+     "why": "Follow-up looks for recurrence, but tumour at the margin needs treatment first."
+    },
+    {
+     "t": "Topical imiquimod cream",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "This can treat Bowen disease, which is in situ; his tumour is invasive."
+    }
+   ],
+   "idea": "In high-risk cutaneous squamous cell carcinoma with positive margins, re-excision is recommended whenever possible."
+  },
+  {
+   "id": "scc-sba-transplant",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Tissue, then nodes",
+   "stem": "A 58-year-old man who takes tacrolimus and mycophenolate after a kidney transplant has a crusted, ulcerated lump on the back of his hand. It has doubled in size in two months and bleeds when knocked. He assumes it is a stubborn wart.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Urgent referral for biopsy",
+     "role": "key",
+     "rows": [
+      18,
+      19,
+      6
+     ]
+    },
+    {
+     "t": "Review after a course of wart treatment",
+     "role": "do not",
+     "rows": [
+      6,
+      19
+     ],
+     "why": "His medicines raise his risk of squamous cell carcinoma, and the lesion needs histology."
+    },
+    {
+     "t": "Topical fluorouracil for Bowen disease",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      12,
+      19
+     ],
+     "why": "This can treat in situ disease; an ulcerated, bleeding lump suggests invasion and needs histology first."
+    },
+    {
+     "t": "Topical imiquimod for actinic keratosis",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      12,
+      19
+     ],
+     "why": "Actinic keratosis is small, rough and scaly; this lump is ulcerated and growing."
+    },
+    {
+     "t": "Primary radiotherapy to the hand",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      19
+     ],
+     "why": "This may be considered in patients who cannot have surgery, once the diagnosis is made."
+    }
+   ],
+   "idea": "People on immunosuppressive therapy after a transplant are at increased risk of squamous cell carcinoma, which is diagnosed definitively by histology."
+  },
+  {
+   "id": "scc-sba-frail",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Clear margins",
+   "stem": "A 91-year-old woman with severe heart failure and dementia has a biopsy-proven invasive squamous cell carcinoma of the scalp that bleeds daily. There are no palpable lymph nodes. The surgical and anaesthetic teams judge that she is not eligible for an operation.",
+   "task": "Which primary treatment should be considered?",
+   "options": [
+    {
+     "t": "Radiotherapy",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Wide local excision",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23,
+      25
+     ],
+     "why": "This is first line for resectable disease, but she is not eligible for surgery."
+    },
+    {
+     "t": "Topical fluorouracil",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "This can treat Bowen disease, which has not invaded."
+    },
+    {
+     "t": "Topical imiquimod",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "This can treat Bowen disease, which has not invaded."
+    },
+    {
+     "t": "Lymph node imaging",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      25
+     ],
+     "why": "This may be considered for staging; it does not treat the tumour."
+    }
+   ],
+   "idea": "Radiotherapy may be considered as primary treatment for cutaneous squamous cell carcinoma when a patient is not eligible for surgery."
+  }
+ ]
+}

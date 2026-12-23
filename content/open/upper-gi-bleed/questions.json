@@ -1,0 +1,316 @@
+{
+ "topic": "Upper GI bleed",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ugib-sba-variceal",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Medicines at the start",
+   "stem": "A 51-year-old man is brought to A&E after vomiting fresh blood twice. He drinks heavily. He has jaundice, spider naevi and ascites. He takes no regular medicines. He is being resuscitated and is awaiting endoscopy.",
+   "task": "Which medicine should be started now to act on the most likely source of bleeding?",
+   "options": [
+    {
+     "t": "Terlipressin",
+     "role": "key",
+     "rows": [
+      36,
+      4
+     ]
+    },
+    {
+     "t": "Tranexamic acid",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "It is not recommended, because of a high risk of clots without a benefit for mortality."
+    },
+    {
+     "t": "Famotidine",
+     "role": "do not",
+     "rows": [
+      35
+     ],
+     "why": "H2 receptor antagonists are less effective than proton pump inhibitors, and he is likely to have varices."
+    },
+    {
+     "t": "Hydrocortisone",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Corticosteroids are a risk factor for upper gastrointestinal bleeding."
+    },
+    {
+     "t": "Aspirin",
+     "role": "do not",
+     "rows": [
+      40,
+      5
+     ],
+     "why": "Antiplatelet medicines are a risk factor for bleeding."
+    }
+   ],
+   "idea": "In suspected variceal bleeding, a vasoactive agent such as terlipressin is recommended at hospital admission."
+  },
+  {
+   "id": "ugib-sba-aspirin",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Medicines at the start",
+   "stem": "A 72-year-old man had a coronary stent after a heart attack two years ago and takes aspirin. He passes black, tarry stools. Endoscopy shows a clean-based duodenal ulcer, and he is haemodynamically stable. His ward team asks what to do about his aspirin.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Continue the aspirin",
+     "role": "key",
+     "rows": [
+      40
+     ]
+    },
+    {
+     "t": "Stop the aspirin for good",
+     "role": "do not",
+     "rows": [
+      40
+     ],
+     "why": "This applies to primary prevention; he takes it for secondary prevention."
+    },
+    {
+     "t": "Swap it for ibuprofen",
+     "role": "do not",
+     "rows": [
+      5,
+      7
+     ],
+     "why": "NSAIDs leave the gastric mucosa less protected and are a risk factor for bleeding."
+    },
+    {
+     "t": "Swap it for warfarin",
+     "role": "do not",
+     "rows": [
+      5,
+      41
+     ],
+     "why": "Anticoagulants are a risk factor, and warfarin is stopped in severe bleeding."
+    },
+    {
+     "t": "Stop it until the ulcer heals",
+     "role": "do not",
+     "rows": [
+      40
+     ],
+     "why": "Aspirin for secondary prevention is continued, not paused."
+    }
+   ],
+   "idea": "In confirmed upper gastrointestinal bleeding, aspirin should be stopped if taken for primary prevention but continued for secondary prevention."
+  },
+  {
+   "id": "ugib-sba-cleanbase",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Endoscopy",
+   "stem": "A 45-year-old woman who takes ibuprofen most days has had two episodes of melaena. Her pulse and blood pressure are normal. Endoscopy shows a gastric ulcer with a clean base and no visible vessel, clot or bleeding.",
+   "task": "What should be done to the ulcer during this endoscopy?",
+   "options": [
+    {
+     "t": "No haemostatic treatment",
+     "role": "key",
+     "rows": [
+      31
+     ]
+    },
+    {
+     "t": "Clips across the ulcer",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      38
+     ],
+     "why": "Haemostatic treatment is for spurting, oozing or a visible vessel; clips are also used for rebleeding."
+    },
+    {
+     "t": "Adrenaline injection",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "Haemostatic treatment is recommended only for higher-risk ulcers than hers."
+    },
+    {
+     "t": "Heat coagulation",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "This would suit active bleeding or a visible vessel, not a clean base."
+    },
+    {
+     "t": "Removal of adherent clot",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "She has no clot, and the value of treating a clot that resists washing is unclear."
+    }
+   ],
+   "idea": "Ulcers with only flat pigmented spots or a clean base are not an indication for endoscopic treatment."
+  },
+  {
+   "id": "ugib-sba-nsaid",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Where it comes from and why",
+   "stem": "A 67-year-old woman with knee osteoarthritis has taken naproxen daily for three months. She now has melaena, and endoscopy shows an antral ulcer. Tests for Helicobacter pylori are negative.",
+   "task": "Which mechanism best explains her ulcer?",
+   "options": [
+    {
+     "t": "Reduced prostaglandin production",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Raised portal venous pressure",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "This causes varices in cirrhosis, not an antral ulcer."
+    },
+    {
+     "t": "Chronic bacterial infection",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Helicobacter pylori is a main cause of ulcers, but her tests are negative."
+    },
+    {
+     "t": "Raised gastric pH",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "A higher pH helps coagulation; it does not cause ulcers."
+    },
+    {
+     "t": "Repeated forceful vomiting",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This can damage the oesophagus; it does not explain an antral ulcer."
+    }
+   ],
+   "idea": "NSAIDs greatly reduce prostaglandin production, which leaves the gastric mucosa less protected."
+  },
+  {
+   "id": "ugib-sba-rebleed",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Rebleeding and aftercare",
+   "stem": "A 70-year-old man had an oozing duodenal ulcer treated successfully at endoscopy yesterday. He is on a high-dose proton pump inhibitor. He now has fresh melaena, a pulse of 118 and a falling blood pressure. Resuscitation has started.",
+   "task": "What is the most appropriate next step to stop the bleeding?",
+   "options": [
+    {
+     "t": "Repeat endoscopic treatment",
+     "role": "key",
+     "rows": [
+      38,
+      39
+     ]
+    },
+    {
+     "t": "Tranexamic acid infusion",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "It is not recommended, because of a high risk of clots without a benefit for mortality."
+    },
+    {
+     "t": "Switch to an H2 antagonist",
+     "role": "do not",
+     "rows": [
+      35
+     ],
+     "why": "These are less effective than proton pump inhibitors at stopping recurrent haemorrhage."
+    },
+    {
+     "t": "Helicobacter pylori eradication",
+     "role": "elsewhere",
+     "rows": [
+      42
+     ],
+     "why": "This treats the cause of many ulcers, but it does not stop a bleed now."
+    },
+    {
+     "t": "Discharge with an outpatient scope",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Outpatient management is for very low-risk patients."
+    }
+   ],
+   "idea": "In upper gastrointestinal bleeding that recurs after successful endoscopic treatment, the recommended next step is a new endoscopic treatment with clips."
+  },
+  {
+   "id": "ugib-sba-erythro",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Medicines at the start",
+   "stem": "A 60-year-old woman has vomited blood and has a stomach full of clot and food. She has been resuscitated and is haemodynamically stable. She has no chest signs or fever. The endoscopist asks for a dose of intravenous erythromycin before the procedure.",
+   "task": "What is the purpose of this medicine here?",
+   "options": [
+    {
+     "t": "To clear the view",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "To prevent infection",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "Antibiotic prophylaxis is for suspected variceal bleeding; here erythromycin is used as a prokinetic."
+    },
+    {
+     "t": "To eradicate Helicobacter pylori",
+     "role": "elsewhere",
+     "rows": [
+      42
+     ],
+     "why": "This is part of ulcer treatment, not preparation for endoscopy."
+    },
+    {
+     "t": "To raise gastric pH",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "This is what acid suppression does."
+    },
+    {
+     "t": "To lower portal pressure",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "Vasoactive medicines such as terlipressin are used in variceal bleeding."
+    }
+   ],
+   "idea": "Erythromycin given before endoscopy to haemodynamically stable patients as a prokinetic improves visualisation."
+  }
+ ]
+}

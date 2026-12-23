@@ -1,0 +1,28 @@
+# Tramadol: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-tramadol-about, pmc12558427, mhra-warfarin-tramadol, nhs-tramadol-side-effects, pmc13764195, pmc6262480, nhs-tramadol-who, pmc10144480, nhs-tramadol-how, nhs-tramadol-interactions, nhs-tramadol-questions, mhra-benzo-opioid.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1,3 | indications | always | core | nhs-tramadol-about | b1 | Tramadol | is | a strong opioid painkiller used for moderate to severe pain.
+2,17 | mechanism | always | core | pmc12558427 | b3.s1-s2 | Tramadol | acts as | a weak agonist at mu opioid receptors and also modestly inhibits the reuptake of noradrenaline and serotonin.
+2p | mechanism | always | extension | mhra-warfarin-tramadol | b25.s1 | Tramadol | is | a non-selective opioid that activates mu, delta and kappa receptors.
+4 | side effects | may | core | nhs-tramadol-side-effects | b2.s1+b3+b5+b9+b13+b16+b18+b20 | Common side effects of tramadol | include | headache, sleepiness, dizziness, nausea or vomiting, constipation, dry mouth, sweating and low energy.
+5p | side effects | sometimes | core | nhs-tramadol-side-effects | b23+b24+b25+b26+b27+b28+b29+b30+b31 | Less common, serious side effects of tramadol | include | seizures, hallucinations, confusion, low blood pressure, trouble passing urine and shallow breathing.
+6p,13p | side effects | may | core | pmc13764195 | b46.s2 | Tramadol | may cause or worsen | hyponatraemia, so sodium should be monitored closely in older adults when it is started or the dose changes.
+6p | side effects | may | extension | pmc6262480 | b1.s9 | In one study of Asian people with diabetes, tramadol | was linked with | more hypoglycaemia.
+5p,7p | cautions | may | core | nhs-tramadol-who | b2+b3+b4+b5+b6+b7+b8+b10 | Tramadol | may not be suitable for | people with a seizure disorder, head injury, addiction, breathing difficulties or kidney or liver problems, or who are pregnant or breastfeeding.
+7p | cautions | should | core | pmc10144480 | b40.s5 | In advanced chronic kidney disease, one review suggests that tramadol, codeine, morphine, oxycodone and hydrocodone | should be | avoided.
+8 | cautions | do not | core | nhs-tramadol-how | b21 | Slow-release tramadol | should not be | broken, crushed or chewed, because the whole dose may enter the body at once and cause a dangerous overdose.
+9,16 | interactions | may | core | mhra-warfarin-tramadol | b3 | Tramadol taken with warfarin | can cause | a raised INR, with a risk of major bruising and life-threatening bleeding.
+13p | monitoring | consider | core | mhra-warfarin-tramadol | b5 | When tramadol is started in a patient taking warfarin, | consider | extra INR monitoring.
+10p | interactions | do not | core | nhs-tramadol-interactions | b16 | Tramadol | should not be taken with | monoamine oxidase inhibitors, such as phenelzine, moclobemide, selegiline or rasagiline, because anxiety, confusion and hallucinations can result.
+10p | interactions | may | core | nhs-tramadol-questions | b54+b55+b56+b57+b58+b59 | Tramadol taken with MDMA, cocaine, amphetamines or LSD | can cause | serotonin syndrome, with a very high temperature, seizures, an irregular heartbeat and loss of consciousness when severe.
+11p | interactions | do not | core | nhs-tramadol-interactions | b18.s1 | Medicines containing codeine | should not be taken with | tramadol, because side effects are more likely.
+11p | interactions | always | core | mhra-benzo-opioid | b1 | Benzodiazepines and opioids | have additive effects on | the central nervous system when used together, increasing the risks of sedation, respiratory depression, coma and death.
+12 | interactions | may | core | nhs-tramadol-interactions | b10+b11+b12+b13+b14 | Carbamazepine, buprenorphine, ondansetron and rifampicin | may | weaken or shorten the effect of tramadol.
+11p | interactions | always | core | nhs-tramadol-interactions | b17 | Tramadol | can safely be taken with | paracetamol, ibuprofen or, in people old enough for it, aspirin.
+14 | clinical features | may | core | nhs-tramadol-how | b45+b46+b47+b48 | Suddenly stopping tramadol after long-term use | can cause | withdrawal symptoms, such as agitation, anxiety, shaking and sweating.
+14 | management | usually | core | nhs-tramadol-how | b49.s2 | When tramadol is stopped, the dose | is usually | reduced gradually to prevent withdrawal symptoms.
+15p | side effects | may | core | nhs-tramadol-side-effects | b47+b49.s1 | With long-term use of tramadol, people | may become | tolerant, needing higher doses to control pain, and addiction is possible.
+15p | side effects | sometimes | core | nhs-tramadol-side-effects | b48 | Some people taking tramadol long term | become | more sensitive to pain (hyperalgesia), which is managed by reducing the dose gradually.
+11p | cautions | may | core | nhs-ibuprofen-about | b75.s1-s2+b77+b80+b83 | Ibuprofen | may not be suitable for | people with a stomach ulcer now or in the past, a heart, liver or kidney condition, or who are pregnant.
+10p | interactions | may | core | pmc13290370 | b66.s1 | Serotonin syndrome | can be triggered by | tramadol, amphetamines, cocaine, SSRIs, tricyclic antidepressants and monoamine oxidase inhibitors.

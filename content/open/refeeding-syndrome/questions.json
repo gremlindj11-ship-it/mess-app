@@ -1,0 +1,278 @@
+{
+ "topic": "Refeeding syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "rfs-sba-start",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Start low, thiamine first",
+   "stem": "A 72-year-old man with oesophageal cancer has eaten almost nothing for 12 days and has lost 18% of his weight. Potassium, magnesium and phosphate are just within the normal range. Nasogastric feeding is planned today.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Give thiamine, then start feeding at a low rate",
+     "role": "key",
+     "rows": [
+      19,
+      18,
+      8
+     ]
+    },
+    {
+     "t": "Start feeding at full energy needs, then give thiamine",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "Energy should start low, and thiamine should come before feeding."
+    },
+    {
+     "t": "Give intravenous glucose to build up his stores first",
+     "role": "do not",
+     "rows": [
+      4,
+      6
+     ],
+     "why": "Carbohydrate brings on the insulin surge and uses up thiamine."
+    },
+    {
+     "t": "Switch to parenteral feeding to avoid the syndrome",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "The syndrome can occur by any route, and the risk may be greater than with oral intake."
+    },
+    {
+     "t": "Feed normally, as his electrolytes are in range",
+     "role": "do not",
+     "rows": [
+      5,
+      20
+     ],
+     "why": "Normal blood levels can hide depleted stores."
+    }
+   ],
+   "idea": "In patients at risk of refeeding syndrome, thiamine is given before feeding and energy is started low."
+  },
+  {
+   "id": "rfs-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Watch the blood and the heart",
+   "stem": "A 34-year-old woman with Crohn's disease started parenteral nutrition three days ago after weeks of poor intake. She has ankle swelling, breathlessness and weakness. Pulse is 112/min. She has no fever or chest pain, and a CT pulmonary angiogram is normal.",
+   "task": "Which blood result would best support the likely diagnosis?",
+   "options": [
+    {
+     "t": "Low phosphate",
+     "role": "key",
+     "rows": [
+      15,
+      12,
+      14
+     ]
+    },
+    {
+     "t": "High potassium",
+     "role": "do not",
+     "rows": [
+      4,
+      16
+     ],
+     "why": "Potassium moves into cells during refeeding, so it falls."
+    },
+    {
+     "t": "High magnesium",
+     "role": "do not",
+     "rows": [
+      4,
+      16
+     ],
+     "why": "Magnesium moves into cells during refeeding, so it falls."
+    },
+    {
+     "t": "Low glucose",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "Carbohydrate is being given, so glucose would not be expected to fall."
+    },
+    {
+     "t": "High bicarbonate",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Thiamine deficiency leads to a metabolic acidosis, which would lower bicarbonate."
+    }
+   ],
+   "idea": "Severe hypophosphataemia is a typical hallmark of refeeding syndrome."
+  },
+  {
+   "id": "rfs-sba-mg",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Start low, thiamine first",
+   "stem": "A 58-year-old man with alcohol dependence is on day 3 of nasogastric feeding. Potassium is still 2.8 mmol/L despite two days of intravenous replacement. Phosphate is now normal, and he has had no diarrhoea or diuretics.",
+   "task": "Which action is most likely to help correct his potassium?",
+   "options": [
+    {
+     "t": "Check and replace magnesium",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Add more carbohydrate",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "This would raise insulin and drive more potassium into cells."
+    },
+    {
+     "t": "Add extra sodium",
+     "role": "do not",
+     "rows": [
+      23,
+      7
+     ],
+     "why": "Sodium adds to fluid overload and does not correct potassium."
+    },
+    {
+     "t": "Add extra phosphate",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "Phosphate matters in refeeding, but his is normal."
+    },
+    {
+     "t": "Add folic acid",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      21
+     ],
+     "why": "The key vitamin in refeeding is thiamine, and it does not correct potassium."
+    }
+   ],
+   "idea": "Persistently low potassium in refeeding can be corrected only with simultaneous magnesium replacement."
+  },
+  {
+   "id": "rfs-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Carbohydrate brings an insulin surge",
+   "stem": "A 19-year-old woman with a very low body weight begins supervised meals in hospital. Phosphate was 0.9 mmol/L on admission and is 0.4 mmol/L two days later. Kidney function is normal.",
+   "task": "Which change best explains the fall in phosphate?",
+   "options": [
+    {
+     "t": "Insulin-driven uptake into cells",
+     "role": "key",
+     "rows": [
+      4,
+      5
+     ]
+    },
+    {
+     "t": "Increased breakdown of fat for energy",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      3
+     ],
+     "why": "This is the starvation state, when phosphate is hardly needed for energy."
+    },
+    {
+     "t": "Dilution by retained salt and water",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Fluid retention occurs, but the phosphate fall comes from cell uptake and use."
+    },
+    {
+     "t": "Thiamine loss through the kidneys",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      4
+     ],
+     "why": "Thiamine is used up in carbohydrate metabolism; this does not lower phosphate."
+    },
+    {
+     "t": "Reduced insulin secretion",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "Insulin is low in starvation and rises on refeeding."
+    }
+   ],
+   "idea": "Refeeding increases insulin secretion, which drives phosphate into cells, where glucose metabolism uses it."
+  },
+  {
+   "id": "rfs-sba-monitor",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Watch the blood and the heart",
+   "stem": "A 66-year-old man at very high risk of refeeding syndrome is about to start tube feeding. Potassium is 2.4 mmol/L and magnesium is 0.45 mmol/L. Replacement has been started.",
+   "task": "Which extra monitoring is most important at the start?",
+   "options": [
+    {
+     "t": "Continuous ECG",
+     "role": "key",
+     "rows": [
+      17,
+      25
+     ]
+    },
+    {
+     "t": "Daily chest X-ray",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      22
+     ],
+     "why": "Fluid overload is watched for with daily weight and fluid balance."
+    },
+    {
+     "t": "Weekly body weight",
+     "role": "do not",
+     "rows": [
+      24,
+      14
+     ],
+     "why": "Weight is checked daily, because the syndrome generally appears within a few days."
+    },
+    {
+     "t": "Daily liver ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "The key tests are phosphate, potassium and magnesium."
+    },
+    {
+     "t": "Weekly electrolytes",
+     "role": "do not",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "Electrolytes need close monitoring, because changes may be very rapid."
+    }
+   ],
+   "idea": "ECG monitoring is recommended for patients at very high risk or with severe electrolyte imbalance, because of arrhythmia."
+  }
+ ]
+}

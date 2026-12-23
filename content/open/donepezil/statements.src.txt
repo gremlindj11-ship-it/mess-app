@@ -1,0 +1,26 @@
+# Donepezil: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc13361284, nhs-dementia-treatment, nhs-dementia-with-lewy-bodies-treatment, nhs-donepezil-about, pmc5937610.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | mechanism | always | core | pmc13361284 | b25.s2-s5 | Donepezil | reversibly and non-competitively blocks | acetylcholinesterase, which prevents the breakdown (hydrolysis) of acetylcholine.
+1p | pathophysiology | usually | core | pmc13361284 | b16.s4 | In Alzheimer's disease, the cholinergic hypothesis | is that | there is too little acetylcholine in the brain.
+2 | indications | always | core | nhs-dementia-treatment | b5 | Donepezil | is used for | the symptoms of mild to moderate Alzheimer's disease, and also for more severe disease.
+3 | indications | may | core | nhs-dementia-treatment | b6 | Acetylcholinesterase inhibitors | can also help | dementia with Lewy bodies, Parkinson's disease dementia, and mixed Alzheimer's and vascular dementia.
+3p | indications | may | extension | nhs-dementia-with-lewy-bodies-treatment | b9 | In dementia with Lewy bodies, donepezil and similar medicines | may improve | hallucinations, confusion and sleepiness in some people.
+4 | prognosis | never | core | nhs-donepezil-about | b2 | Donepezil | does not cure | Alzheimer's disease, but can help with the symptoms.
+4p | prognosis | never | core | pmc13361284 | b16.s2-s3 | Donepezil and the other licensed Alzheimer's medicines in its class | do not affect | the cause of the disease.
+5 | side effects | often | core | nhs-donepezil-about | b23+b24+b25+b26+b27+b28 | Common side effects of donepezil | include | nausea, vomiting, diarrhoea, headache, dizziness and sleep problems.
+5p | mechanism | usually | core | pmc13361284 | b35.s1 | The side effects of acetylcholinesterase inhibitors | come from | too much activity in the parasympathetic nervous system.
+6p,15p,16 | side effects | may | core | pmc5937610 | b54.s2 | Acetylcholinesterase inhibitors such as donepezil | may cause | bradycardia, because they increase vagal activity on the heart.
+6,15 | side effects | sometimes | core | nhs-donepezil-about | b34+b35+b36+b40 | Serious side effects of donepezil | include | fainting, seizures, and stomach ulcers or bleeding.
+6p | side effects | sometimes | extension | nhs-donepezil-about | b35+b37+b38 | Donepezil | can cause | neuroleptic malignant syndrome or muscle breakdown (rhabdomyolysis), which may show as fever with stiff or painful muscles.
+7 | cautions | may | core | nhs-donepezil-about | b48+b50+b51+b52+b53+b54 | Donepezil | may not be suitable for | people with asthma, COPD, some heart problems, an irregular heartbeat, a stomach ulcer, liver problems or epilepsy.
+8 | interactions | may | core | nhs-donepezil-about | b60+b62 | Beta blockers such as atenolol, and amiodarone, | may not | mix well with donepezil.
+9 | interactions | may | core | nhs-donepezil-about | b60+b61 | NSAIDs, such as ibuprofen, | may not | mix well with donepezil.
+9p | interactions | may | core | nhs-donepezil-about | b60+b65+b66 | Tolterodine for the bladder and amitriptyline | may not | mix well with donepezil.
+10 | management | always | core | nhs-donepezil-about | b8+b9 | Donepezil | is taken | at bedtime.
+10p | management | should | core | nhs-donepezil-about | b17 | If donepezil has been missed for more than a week, | the person should | speak to their doctor before taking more.
+11 | monitoring | usually | core | nhs-donepezil-about | b14 | People taking donepezil | are | monitored to see how well it works, and usually keep taking it for as long as it helps.
+12 | management | may | core | nhs-dementia-treatment | b7 | Rivastigmine | may be preferred | to donepezil if hallucinations are a main symptom; otherwise there is little difference in effect.
+12p,14 | management | may | core | nhs-dementia-treatment | b10 | Memantine, which blocks the effects of glutamate, | is suitable for | people who cannot take or tolerate acetylcholinesterase inhibitors.
+13 | clinical features | may | core | nhs-donepezil-about | b18 | Too much donepezil | can cause | sweating, drooling, light-headedness and breathing problems.

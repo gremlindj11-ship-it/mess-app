@@ -1,0 +1,281 @@
+{
+ "topic": "Malnutrition",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "maln-sba-refeed",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Restarting food safely",
+   "stem": "A 58-year-old man with alcohol dependency is admitted after eating almost nothing for 2 weeks. He is very thin and weak. His phosphate, potassium and magnesium are all low. The ward team is ready to start nasogastric feeding.",
+   "task": "What is most appropriate as feeding starts?",
+   "options": [
+    {
+     "t": "Give thiamine first and replace his electrolytes",
+     "role": "key",
+     "rows": [
+      30,
+      27,
+      26
+     ]
+    },
+    {
+     "t": "Give a glucose infusion and recheck tomorrow",
+     "role": "do not",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "Carbohydrate raises insulin, which would push his electrolytes lower still."
+    },
+    {
+     "t": "Start full-rate feeding and monitor weight",
+     "role": "do not",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "Refeeding syndrome can cause cardiac arrhythmias, so his electrolytes must be monitored and replaced."
+    },
+    {
+     "t": "Change the plan to parenteral nutrition",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      27
+     ],
+     "why": "This is for a failing gut or when enteral feeding is not enough; his electrolytes would still need replacing."
+    },
+    {
+     "t": "Advise fortified meals and snacks instead",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      27
+     ],
+     "why": "This is usual first advice for malnutrition, but his low electrolytes need replacing quickly."
+    }
+   ],
+   "idea": "In refeeding, thiamine is given immediately before and during feeding, while electrolytes are monitored, corrected carefully and replaced quickly when needed."
+  },
+  {
+   "id": "maln-sba-pn",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Feeding, step by step",
+   "stem": "A 46-year-old woman with Crohn's disease has lost a large part of her small bowel after several operations. She has a high-output stoma and keeps losing weight despite supplements and 2 weeks of nasogastric feeding. Her electrolytes have been corrected.",
+   "task": "What is the most appropriate nutritional support?",
+   "options": [
+    {
+     "t": "Parenteral nutrition",
+     "role": "key",
+     "rows": [
+      24,
+      23
+     ]
+    },
+    {
+     "t": "Percutaneous gastrostomy feeding",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "This still relies on her gut absorbing the feed, and tube feeding has already failed."
+    },
+    {
+     "t": "Fortified food with extra snacks",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      24
+     ],
+     "why": "This is usual first advice, but her gut cannot absorb enough."
+    },
+    {
+     "t": "Higher-calorie nutritional drinks",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      24
+     ],
+     "why": "Supplements help when diet alone is not enough; they have already failed here."
+    },
+    {
+     "t": "Swallowing therapy and soft foods",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      24
+     ],
+     "why": "This helps with dysphagia; her problem is absorption."
+    }
+   ],
+   "idea": "Parenteral nutrition is indicated when oral or enteral nutrition is insufficient, or when the gut fails."
+  },
+  {
+   "id": "maln-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Feeding, step by step",
+   "stem": "A 79-year-old woman who lives alone has lost weight over 5 months since her husband died. She eats tea and toast because cooking feels pointless. She swallows normally. Examination, blood tests and chest X-ray show no underlying illness. She is weak but not severely malnourished.",
+   "task": "What is the most appropriate first dietary step?",
+   "options": [
+    {
+     "t": "Fortified food and high-calorie drinks",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Overnight feeding through a nasogastric tube",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "Tube feeding is for people who cannot eat enough, for example with dysphagia."
+    },
+    {
+     "t": "Percutaneous endoscopic gastrostomy",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "This is an option when a person cannot eat enough; she swallows normally and has not tried dietary changes."
+    },
+    {
+     "t": "Parenteral nutrition in hospital",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "This is for a failing gut or when oral or enteral feeding is insufficient."
+    },
+    {
+     "t": "Reassurance that this comes with age",
+     "role": "do not",
+     "rows": [
+      8,
+      21
+     ],
+     "why": "Weight loss is not an inevitable result of old age."
+    }
+   ],
+   "idea": "The first dietary advice for malnutrition is usually fortified foods high in calories and protein, snacks and high-calorie drinks."
+  },
+  {
+   "id": "maln-sba-cachexia",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Confirming it",
+   "stem": "A 66-year-old man with metastatic lung cancer has marked muscle wasting. He has kept eating well with a dietitian's help, yet continues to lose muscle. His C-reactive protein is persistently raised. He has no diarrhoea and swallows normally.",
+   "task": "What best explains his weight loss?",
+   "options": [
+    {
+     "t": "Cachexia driven by inflammation",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Malabsorption of nutrients",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      16
+     ],
+     "why": "Poor absorption is one route to malnutrition, but he has no bowel symptoms."
+    },
+    {
+     "t": "Low intake from poor appetite",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      16
+     ],
+     "why": "Low intake is one route to malnutrition, but he is eating well."
+    },
+    {
+     "t": "Loss of muscle from ageing alone",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "Sarcopenia is loss of muscle mass and function, but advanced cancer with inflammation explains this better."
+    },
+    {
+     "t": "Poor intake from dysphagia",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      16
+     ],
+     "why": "He swallows normally."
+    }
+   ],
+   "idea": "Cachexia is a wasting syndrome driven by inflammation, seen in diseases such as cancer, with striking loss of muscle."
+  },
+  {
+   "id": "maln-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Restarting food safely",
+   "stem": "A 24-year-old woman with severe anorexia nervosa starts nasogastric feeding. Two days later she is breathless and weak with ankle oedema, and her phosphate has fallen from normal to very low.",
+   "task": "What is the main cause of the fall in phosphate?",
+   "options": [
+    {
+     "t": "Insulin moving phosphate into cells",
+     "role": "key",
+     "rows": [
+      26,
+      25
+     ]
+    },
+    {
+     "t": "Loss of phosphate in diarrhoea",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      26
+     ],
+     "why": "Poor absorption can cause malnutrition, but the fall followed the start of feeding."
+    },
+    {
+     "t": "Too little phosphate in the feed",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "Phosphate needs monitoring and replacing, but a rapid fall after feeding starts is caused by the insulin response."
+    },
+    {
+     "t": "Cytokines breaking down muscle",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      26
+     ],
+     "why": "Inflammation drives cachexia, not a sudden fall in phosphate on feeding."
+    },
+    {
+     "t": "Lack of thiamine in her diet before treatment",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "Thiamine depletion is part of refeeding syndrome but does not move phosphate into cells."
+    }
+   ],
+   "idea": "Refeeding increases insulin secretion, which shifts electrolytes into cells and can sharply lower their serum levels."
+  }
+ ]
+}

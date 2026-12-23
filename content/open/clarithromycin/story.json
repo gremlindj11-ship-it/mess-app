@@ -1,0 +1,140 @@
+{
+  "topic": "Clarithromycin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how clarithromycin works, its uses, side effects, QT prolongation, statin and anticoagulant interactions, cautions and advice.",
+  "not_covered": "The gaps list doses, what to do about warfarin or digoxin during a course, and local resistance.",
+  "idea": "Clarithromycin stops bacterial protein synthesis; its main dangers are QT prolongation and interactions from blocking a cytochrome enzyme.",
+  "idea_rows": [
+    3,
+    9,
+    18
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Clarithromycin is a macrolide antibiotic, which stops bacteria growing.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Macrolides bind to the bacterial ribosome and interfere with peptide chain elongation, so bacteria cannot make proteins normally."
+        },
+        {
+          "row": 4,
+          "short": "Resistance in pneumococci most commonly comes from an acquired gene for an enzyme that changes the ribosomal RNA."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Clarithromycin is used to treat chest, skin and ear infections, and Helicobacter pylori.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "It is sometimes used by people who are allergic to penicillin and similar antibiotics, such as amoxicillin."
+        }
+      ]
+    },
+    {
+      "h": "Common and serious side effects",
+      "bridge": "Common side effects of clarithromycin are feeling or being sick, stomach cramps and diarrhoea.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Rare serious side effects include a faster or irregular heartbeat, liver problems, pancreatitis, diarrhoea with blood or mucus, and hallucinations."
+        }
+      ]
+    },
+    {
+      "h": "The heart",
+      "bridge": "Clarithromycin has been reported to prolong the QT interval.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "It blocks a cardiac potassium current (the delayed rectifier), which explains its tendency to cause torsades de pointes."
+        },
+        {
+          "row": 10,
+          "short": "In pooled studies, it carried a higher risk of ventricular arrhythmia or sudden cardiac death than no macrolide."
+        },
+        {
+          "row": 13,
+          "short": "It should be avoided in people with a prolonged QT interval."
+        },
+        {
+          "row": 12,
+          "short": "People with heart problems, or low potassium or magnesium, should tell their doctor before taking it."
+        }
+      ]
+    },
+    {
+      "h": "Interactions",
+      "bridge": "Clarithromycin has a high risk of drug interactions, because it inhibits an important cytochrome enzyme.",
+      "pts": [
+        {
+          "row": 19,
+          "short": "It is contraindicated with simvastatin and avoided with atorvastatin if possible; pausing atorvastatin can be considered during a short course."
+        },
+        {
+          "row": 20,
+          "short": "Statin interactions may increase the risk of myopathy or rhabdomyolysis."
+        },
+        {
+          "row": 21,
+          "short": "It can raise the peak blood concentration of rivaroxaban."
+        },
+        {
+          "row": 22,
+          "short": "Other medicines that do not mix well with it include warfarin, digoxin, colchicine, theophylline, carbamazepine and phenytoin."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and advice",
+      "bridge": "Clarithromycin can worsen the symptoms of myasthenia gravis.",
+      "pts": [
+        {
+          "row": 15,
+          "short": "People with liver or kidney problems, or past diarrhoea on antibiotics, should tell their doctor before taking it."
+        },
+        {
+          "row": 16,
+          "short": "It can be taken in pregnancy, but other antibiotics may be more suitable."
+        },
+        {
+          "row": 24,
+          "short": "People should finish the course, even if they feel better."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Clarithromycin",
+          "url": "https://www.nhs.uk/medicines/clarithromycin/about-clarithromycin/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Clarithromycin should not be taken with simvastatin.",
+    "Clarithromycin should be avoided in people with a prolonged QT interval.",
+    "Clarithromycin inhibits an important cytochrome enzyme; azithromycin does not."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and course lengths"
+    },
+    {
+      "t": "How to manage warfarin or digoxin during a course"
+    },
+    {
+      "t": "Which antibiotic to use when the QT interval is long"
+    }
+  ]
+}

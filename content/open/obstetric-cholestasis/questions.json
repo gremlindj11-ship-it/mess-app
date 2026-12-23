@@ -1,0 +1,286 @@
+{
+ "topic": "Obstetric cholestasis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "icp-sba-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Blood tests",
+   "stem": "A 31-year-old woman who is 33 weeks pregnant with twins has had itching of her palms and soles for ten days. It keeps her awake at night. She has scratch marks but no rash. Her blood pressure is 114/70 mmHg and her urine is clear of protein.",
+   "task": "Which blood test is most useful to support the likely diagnosis?",
+   "options": [
+    {
+     "t": "Total serum bile acids",
+     "role": "key",
+     "rows": [
+      15,
+      8,
+      9
+     ]
+    },
+    {
+     "t": "Serum aminotransferases",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17,
+      15
+     ],
+     "why": "These may be raised, but the main laboratory abnormality is a raised bile acid concentration."
+    },
+    {
+     "t": "Prothrombin time",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      15
+     ],
+     "why": "Vitamin K deficiency is a possible effect of poor bile flow, not the main test for the diagnosis."
+    },
+    {
+     "t": "Serum oestradiol",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      15
+     ],
+     "why": "Reproductive hormones are thought to contribute, but the diagnosis rests on symptoms and bile acids."
+    },
+    {
+     "t": "Viral hepatitis serology",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "Other causes of liver dysfunction are excluded, but this does not support the likely diagnosis itself."
+    }
+   ],
+   "idea": "The main laboratory abnormality in intrahepatic cholestasis of pregnancy is a raised total serum bile acid concentration."
+  },
+  {
+   "id": "icp-sba-repeat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Blood tests",
+   "stem": "A 27-year-old woman who is 30 weeks pregnant has intense itching of her hands and feet that is worse at night. She has no rash. Liver function tests and bile acids are normal. Two weeks later she is still itching and feels otherwise well.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Repeat the liver tests and bile acids",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Reassure her that her skin is stretching",
+     "role": "do not",
+     "rows": [
+      12,
+      19
+     ],
+     "why": "Skin stretching can cause itching, but this pattern suggests cholestasis and blood tests may lag behind the itch."
+    },
+    {
+     "t": "Arrange ultrasound to confirm cholestasis",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "The bile ducts and liver look normal on imaging, so a scan cannot confirm it."
+    },
+    {
+     "t": "Start inducing labour this week",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "Timing of birth depends on the bile acid level, and the diagnosis has not been made."
+    },
+    {
+     "t": "Wait for jaundice before testing again",
+     "role": "do not",
+     "rows": [
+      11,
+      19
+     ],
+     "why": "Itching is the primary symptom; repeat tests should not wait for jaundice."
+    }
+   ],
+   "idea": "Itching may come several weeks before serum bile acids rise, so normal blood tests should be repeated."
+  },
+  {
+   "id": "icp-sba-timing",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment and planning the birth",
+   "stem": "A 35-year-old woman who is 35 weeks pregnant has confirmed intrahepatic cholestasis of pregnancy. Her itching has eased with treatment. The cardiotocograph is normal and the baby is moving well. She asks what will decide when her labour is induced.",
+   "task": "Which finding is considered most important for this decision?",
+   "options": [
+    {
+     "t": "Her bile acid level",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Severity of her itching",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Itching is what she notices, but the bile acid level is considered the most important factor."
+    },
+    {
+     "t": "Her aminotransferase level",
+     "role": "do not",
+     "rows": [
+      17,
+      24
+     ],
+     "why": "This does not correlate with severity or predict complications."
+    },
+    {
+     "t": "The cardiotocograph result",
+     "role": "do not",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "Death of the baby may follow a normal cardiotocograph, so this cannot decide it."
+    },
+    {
+     "t": "Pattern of fetal movements",
+     "role": "do not",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "Death of the baby may follow normal fetal movements, so these cannot decide it."
+    }
+   ],
+   "idea": "In intrahepatic cholestasis of pregnancy, the bile acid level is considered the most important factor in deciding when to induce labour."
+  },
+  {
+   "id": "icp-sba-udca",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment and planning the birth",
+   "stem": "A 29-year-old woman who is 32 weeks pregnant with intrahepatic cholestasis of pregnancy is offered ursodeoxycholic acid. She asks what she can expect from it.",
+   "task": "Which explanation is most accurate?",
+   "options": [
+    {
+     "t": "It may ease itching but may not protect the baby",
+     "role": "key",
+     "rows": [
+      20,
+      21
+     ]
+    },
+    {
+     "t": "It lowers stillbirth risk, so early birth is not needed",
+     "role": "do not",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "The UK trial found no improvement in the main outcomes for the baby, and early induction may still be suggested."
+    },
+    {
+     "t": "It treats the cause, so the condition will not recur",
+     "role": "do not",
+     "rows": [
+      29,
+      21
+     ],
+     "why": "The condition often recurs in later pregnancies."
+    },
+    {
+     "t": "It replaces vitamin K, so bleeding becomes less likely",
+     "role": "do not",
+     "rows": [
+      28,
+      21
+     ],
+     "why": "Vitamin K deficiency may follow poor bile flow; this medicine is not a replacement for it."
+    },
+    {
+     "t": "It confirms the diagnosis if the itching improves",
+     "role": "do not",
+     "rows": [
+      14,
+      21
+     ],
+     "why": "The diagnosis rests on symptoms, blood tests and excluding other causes."
+    }
+   ],
+   "idea": "In a UK trial, ursodeoxycholic acid lowered the mother's itch score but did not improve the main outcomes for the baby."
+  },
+  {
+   "id": "icp-sba-benign",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "The itch",
+   "stem": "A 26-year-old woman who is 34 weeks pregnant has itching all over her body that is worst on her palms and soles, especially at night. She has scratch marks on her arms. There is no other rash. Her ALT is raised. Ultrasound shows a normal liver and bile ducts that are not dilated.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Intrahepatic cholestasis of pregnancy",
+     "role": "key",
+     "rows": [
+      8,
+      9,
+      10,
+      16,
+      18
+     ]
+    },
+    {
+     "t": "Itching from stretching of the skin",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      16
+     ],
+     "why": "This is a common cause of itching in pregnancy, but it does not explain a raised ALT."
+    },
+    {
+     "t": "Itching from normal hormone changes",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      16
+     ],
+     "why": "Hormone changes can cause itching, but the palms, soles and raised ALT point to cholestasis."
+    },
+    {
+     "t": "Obstruction of the common bile duct",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      14
+     ],
+     "why": "Other causes of liver dysfunction need excluding, and her bile ducts are not dilated."
+    },
+    {
+     "t": "Vitamin K deficiency on its own",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      8
+     ],
+     "why": "This may follow poor bile flow; it does not cause the itching."
+    }
+   ],
+   "idea": "Itching of the palms and soles that is worse at night, without a rash, is typical of intrahepatic cholestasis of pregnancy."
+  }
+ ]
+}
