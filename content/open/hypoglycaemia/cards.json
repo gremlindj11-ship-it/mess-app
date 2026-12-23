@@ -1,0 +1,129 @@
+{
+ "topic": "Hypoglycaemia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "cards": [
+  {
+   "id": "hypo-order",
+   "kind": "recall",
+   "front": "Which group of symptoms usually comes first as glucose falls in hypoglycaemia?",
+   "back": "Autonomic symptoms, such as sweating and palpitations.",
+   "rows": [
+    26,
+    24
+   ],
+   "story_step": "Symptoms, in order"
+  },
+  {
+   "id": "hypo-neuro",
+   "kind": "why",
+   "front": "What causes the neuroglycopenic symptoms of hypoglycaemia?",
+   "back": "A lack of glucose in the brain.",
+   "rows": [
+    23
+   ],
+   "story_step": "Symptoms, in order"
+  },
+  {
+   "id": "hypo-severe",
+   "kind": "trap",
+   "front": "What makes an episode of hypoglycaemia severe?",
+   "back": "The person needs help from someone else, whatever the glucose value.",
+   "rows": [
+    22
+   ],
+   "story_step": "Symptoms, in order"
+  },
+  {
+   "id": "hypo-defence",
+   "kind": "recall",
+   "front": "What is the first response to falling glucose in a healthy person, before hypoglycaemia is reached?",
+   "back": "Less insulin is secreted.",
+   "rows": [
+    27
+   ],
+   "story_step": "How the body fights back"
+  },
+  {
+   "id": "hypo-insulin",
+   "kind": "why",
+   "front": "Why does the body's first defence against hypoglycaemia fail in type 1 diabetes?",
+   "back": "Injected insulin keeps insulin levels high.",
+   "rows": [
+    29,
+    27
+   ],
+   "story_step": "How the body fights back"
+  },
+  {
+   "id": "hypo-iah",
+   "kind": "why",
+   "front": "Why do repeated episodes of hypoglycaemia reduce awareness of the next one?",
+   "back": "They blunt the release of hormones such as glucagon and adrenaline.",
+   "rows": [
+    31
+   ],
+   "story_step": "When the warnings fade"
+  },
+  {
+   "id": "hypo-kidney",
+   "kind": "why",
+   "front": "Why does kidney failure raise the risk of severe hypoglycaemia?",
+   "back": "Less insulin is cleared and the kidney makes less glucose.",
+   "rows": [
+    40
+   ],
+   "story_step": "What drives glucose down"
+  },
+  {
+   "id": "hypo-uncon",
+   "kind": "trap",
+   "front": "Why should an unconscious person with a severe hypo not be given a sugary drink?",
+   "back": "They cannot swallow safely.",
+   "rows": [
+    12
+   ],
+   "story_step": "Treating a hypo"
+  },
+  {
+   "id": "hypo-whipple",
+   "kind": "recall",
+   "front": "What is the name of the triad that verifies hypoglycaemia in adults without diabetes?",
+   "back": "Whipple's triad.",
+   "rows": [
+    42
+   ],
+   "story_step": "Hypoglycaemia without diabetes"
+  },
+  {
+   "id": "hypo-insulinoma",
+   "kind": "recall",
+   "front": "What does C-peptide show during hypoglycaemia from an insulinoma?",
+   "back": "It is high.",
+   "rows": [
+    44
+   ],
+   "story_step": "Hypoglycaemia without diabetes"
+  },
+  {
+   "id": "hypo-su",
+   "kind": "trap",
+   "front": "Which class of diabetes tablet can mimic an insulinoma in a patient with hypoglycaemia?",
+   "back": "Sulfonylureas.",
+   "rows": [
+    46
+   ],
+   "story_step": "Hypoglycaemia without diabetes"
+  },
+  {
+   "id": "hypo-addison",
+   "kind": "trap",
+   "front": "Which adrenal condition should falling insulin needs and new hypoglycaemia suggest in type 1 diabetes?",
+   "back": "Primary hypoadrenalism (Addison's disease).",
+   "rows": [
+    41
+   ],
+   "story_step": "What goes wrong, and preventing it"
+  }
+ ]
+}

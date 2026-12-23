@@ -1,0 +1,277 @@
+{
+ "topic": "Tetanus",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "tetanus-sba-treat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Emergency treatment",
+   "stem": "A 74-year-old gardener cannot open her mouth fully and has painful spasms of her back and abdomen. Ten days ago a thorn pierced her hand, and the wound is now dirty and inflamed. She is alert. She does not recall any vaccinations. Clinical tetanus is suspected and serum has been taken.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Start intravenous immunoglobulin now",
+     "role": "key",
+     "rows": [
+      21,
+      16,
+      20
+     ]
+    },
+    {
+     "t": "Wait for the serum antibody result",
+     "role": "do not",
+     "rows": [
+      16,
+      18
+     ],
+     "why": "Treatment must not wait for laboratory results."
+    },
+    {
+     "t": "Give a vaccine dose alone",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "A vaccine dose is needed, but it takes time to work and does not replace immunoglobulin."
+    },
+    {
+     "t": "Clean the wound and discharge",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      19
+     ],
+     "why": "Cleaning suits an uncomplicated wound; she already has clinical tetanus."
+    },
+    {
+     "t": "Observe without treatment overnight",
+     "role": "do not",
+     "rows": [
+      19,
+      24
+     ],
+     "why": "Tetanus is an emergency, and spasms can progress to breathing difficulty."
+    }
+   ],
+   "idea": "Intravenous immunoglobulin is recommended for suspected clinical tetanus, without waiting for laboratory results."
+  },
+  {
+   "id": "tetanus-sba-wound",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The tetanus-prone wound",
+   "stem": "A 45-year-old farmer has a deep puncture wound from a fork used to move manure. It happened one hour ago. The wound is heavily soiled but he feels well and has no stiffness. He grew up abroad and has no record of any vaccinations. The wound has been cleaned and debrided.",
+   "task": "What else should he be given now?",
+   "options": [
+    {
+     "t": "Tetanus vaccine and immunoglobulin",
+     "role": "key",
+     "rows": [
+      27,
+      9,
+      26
+     ]
+    },
+    {
+     "t": "Tetanus vaccine alone",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "This can be enough when earlier vaccination was adequate; his history is unknown."
+    },
+    {
+     "t": "Tetanus immunoglobulin alone",
+     "role": "do not",
+     "rows": [
+      27,
+      23
+     ],
+     "why": "This gives short-term protection only; he also needs vaccine to make his own antibodies."
+    },
+    {
+     "t": "Oral diazepam and observation",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      9
+     ],
+     "why": "Benzodiazepines treat spasms, and he has none."
+    },
+    {
+     "t": "No further tetanus treatment",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      9
+     ],
+     "why": "This would suit someone with up-to-date vaccination."
+    }
+   ],
+   "idea": "After a tetanus-prone wound, a patient with an uncertain vaccination history is given a vaccine dose and immunoglobulin at a different site."
+  },
+  {
+   "id": "tetanus-sba-botulism",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Lockjaw and spasms",
+   "stem": "A 38-year-old man who injects heroin has had a stiff jaw since yesterday. Today he has painful contractions of his back muscles, which are set off by noise. He is alert, sweating and has a pulse of 124/min. His limb tone is increased. There is an abscess at an injection site. Serum calcium is normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Tetanus",
+     "role": "key",
+     "rows": [
+      10,
+      4,
+      12
+     ]
+    },
+    {
+     "t": "Botulism",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This can also follow injecting, but it causes flaccid weakness."
+    },
+    {
+     "t": "Hypocalcaemic tetany",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "His serum calcium is normal, and this usually causes cramps in the hands and feet."
+    },
+    {
+     "t": "Meningitis",
+     "role": "do not",
+     "rows": [
+      12,
+      10
+     ],
+     "why": "This can stiffen the neck, but lockjaw with spasms and clear consciousness fits tetanus."
+    },
+    {
+     "t": "Opioid withdrawal",
+     "role": "do not",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "This can cause sweating and a fast pulse, but not lockjaw or increased tone."
+    }
+   ],
+   "idea": "Generalised tetanus causes lockjaw, sustained contractions and spasms, and may follow injecting drug use."
+  },
+  {
+   "id": "tetanus-sba-test",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "A clinical diagnosis",
+   "stem": "A 66-year-old woman has lockjaw and generalised spasms one week after cutting her foot in the garden. Treatment has begun. The laboratory reports that PCR on the wound tissue is negative and that her tetanus antibody level is within the protective range. No other cause for the spasms has been found.",
+   "task": "How should these results be interpreted?",
+   "options": [
+    {
+     "t": "Tetanus remains the working diagnosis",
+     "role": "key",
+     "rows": [
+      18,
+      15
+     ]
+    },
+    {
+     "t": "Tetanus is excluded by the antibody level",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "A protective level does not rule out tetanus."
+    },
+    {
+     "t": "Tetanus is excluded by the negative PCR",
+     "role": "do not",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "These are the most sensitive tests available, but a negative result does not rule it out."
+    },
+    {
+     "t": "Immunoglobulin should be stopped",
+     "role": "do not",
+     "rows": [
+      21,
+      18
+     ],
+     "why": "The clinical picture has not changed, so treatment should continue."
+    },
+    {
+     "t": "Localised tetanus is now more likely",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      10
+     ],
+     "why": "Localised disease affects the area around the wound; her spasms are generalised."
+    }
+   ],
+   "idea": "Tetanus is primarily a clinical diagnosis, and negative tests do not rule it out."
+  },
+  {
+   "id": "tetanus-sba-mech",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "From wound to spasm",
+   "stem": "A 70-year-old man is ventilated for generalised tetanus after a leg wound. His jaw and back muscles contract strongly whenever he is touched. A student asks how a toxin made in the leg can produce these spasms.",
+   "task": "Which process best explains them?",
+   "options": [
+    {
+     "t": "Blocked release of glycine and GABA",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Blocked release of acetylcholine",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This happens in botulism and causes flaccid paralysis."
+    },
+    {
+     "t": "Antibodies to acetylcholine receptors",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "This is myasthenia gravis, which causes weakness."
+    },
+    {
+     "t": "Reduced ionised calcium in blood",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "This makes nerves more excitable but is not how tetanus toxin acts."
+    },
+    {
+     "t": "Demyelination of peripheral nerves",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "This occurs in Guillain-Barré syndrome and usually causes weakness."
+    }
+   ],
+   "idea": "Tetanus toxin blocks release of glycine and GABA from inhibitory interneurons."
+  }
+ ]
+}

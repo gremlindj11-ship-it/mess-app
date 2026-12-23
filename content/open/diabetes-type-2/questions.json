@@ -1,0 +1,67 @@
+{
+ "topic": "Diabetes type 2",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "t2d-sba-first",
+   "kind": "next step",
+   "story_step": "Medicines",
+   "stem": "A 55-year-old man was diagnosed with type 2 diabetes six months ago. Despite changes to his diet and more exercise, his blood glucose remains high. He has no other serious health conditions and takes no regular medicines.",
+   "task": "What medicine is he usually offered?",
+   "options": [
+    { "t": "Metformin together with an SGLT2 inhibitor", "role": "key", "rows": [18, 14] },
+    { "t": "An SGLT2 inhibitor alone", "role": "elsewhere", "rows": [19, 18], "why": "An SGLT2 inhibitor alone is for people who have side effects from metformin." },
+    { "t": "A GLP1 agonist first", "role": "elsewhere", "rows": [20, 18], "why": "A GLP1 agonist may be offered to people with obesity if other treatments cannot lower glucose." },
+    { "t": "Insulin from the start", "role": "elsewhere", "rows": [21, 18], "why": "Insulin is for people whose diabetes does not improve with metformin or other medicines." },
+    { "t": "A very strict low-calorie diet alone", "role": "elsewhere", "rows": [16, 14], "why": "Lifestyle change has not been enough, and a very strict diet should be discussed with a professional first." }
+   ],
+   "idea": "People needing medicine for type 2 diabetes with no other serious conditions are usually offered metformin together with an SGLT2 inhibitor."
+  },
+  {
+   "id": "t2d-sba-sideeffects",
+   "kind": "next step",
+   "story_step": "Medicines",
+   "stem": "A 61-year-old woman started metformin with a second glucose-lowering tablet for type 2 diabetes. She has had to stop the metformin because of side effects. She has no other serious health conditions.",
+   "task": "What is the most appropriate treatment now?",
+   "options": [
+    { "t": "An SGLT2 inhibitor alone", "role": "key", "rows": [19] },
+    { "t": "Insulin straight away", "role": "elsewhere", "rows": [21, 19], "why": "Insulin is for diabetes that does not improve with metformin or other medicines; she can take an SGLT2 inhibitor alone." },
+    { "t": "A GLP1 agonist alone", "role": "elsewhere", "rows": [20, 19], "why": "GLP1 agonists are for people with obesity when other treatments cannot lower glucose." },
+    { "t": "Restart metformin at the same dose", "role": "do not", "rows": [19], "why": "People with side effects from metformin may be advised to take an SGLT2 inhibitor alone." },
+    { "t": "Stop all diabetes medicines", "role": "do not", "rows": [19, 14], "why": "She still needs treatment; an SGLT2 inhibitor alone is the usual option." }
+   ],
+   "idea": "People who have side effects from metformin may be advised to take an SGLT2 inhibitor alone."
+  },
+  {
+   "id": "t2d-sba-prediabetes",
+   "kind": "tell apart",
+   "story_step": "Diagnosis and prediabetes",
+   "stem": "A 47-year-old man has a blood test at a health check. His glucose is above normal but below the level needed to diagnose diabetes. He has no symptoms.",
+   "task": "What does this result most likely show?",
+   "options": [
+    { "t": "Prediabetes", "role": "key", "rows": [12] },
+    { "t": "Type 2 diabetes", "role": "do not", "rows": [12, 11], "why": "His glucose is below the level needed for a diabetes diagnosis." },
+    { "t": "Hypoglycaemia", "role": "elsewhere", "rows": [22, 12], "why": "A hypo is blood glucose falling too low; his is above normal." },
+    { "t": "Insulin resistance only", "role": "do not", "rows": [12], "why": "Glucose above normal but below the diabetes level is called prediabetes, and it means a greater future risk." },
+    { "t": "A normal glucose level", "role": "do not", "rows": [12], "why": "His glucose is above normal." }
+   ],
+   "idea": "Prediabetes is blood glucose above normal but below the diabetes level, and it means a greater future risk of diabetes."
+  },
+  {
+   "id": "t2d-sba-diet",
+   "kind": "safety",
+   "story_step": "Lifestyle changes",
+   "stem": "A 58-year-old woman with type 2 diabetes takes insulin. She has read about a very strict low-calorie diet that could reverse diabetes and wants to start it next week.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    { "t": "Speak to a health professional before starting it", "role": "key", "rows": [16, 22] },
+    { "t": "Start it and keep the same insulin dose", "role": "do not", "rows": [16, 22], "why": "A very strict diet may be unsuitable with insulin, and too much insulin can cause a hypo." },
+    { "t": "Stop her insulin before starting the diet", "role": "do not", "rows": [16], "why": "She should consult a health professional before the diet, not change her medicines alone." },
+    { "t": "Start an SGLT2 inhibitor with the diet", "role": "do not", "rows": [16, 18], "why": "Medicines should not be added on her own; she should consult a professional first." },
+    { "t": "The diet is unsafe for everyone with diabetes", "role": "do not", "rows": [16, 14], "why": "Lifestyle changes can help; the diet may be unsuitable for some people, so she should get advice first." }
+   ],
+   "idea": "People with type 2 diabetes should consult a health professional before a very strict low-calorie diet, which may be unsuitable for those using insulin or other diabetes medicines."
+  }
+ ]
+}

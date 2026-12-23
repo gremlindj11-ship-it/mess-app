@@ -1,0 +1,276 @@
+{
+ "topic": "Self-harm",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "selfharm-sba-scale",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Risk scales and going home",
+   "stem": "A 34-year-old woman is medically fit after treatment in the emergency department for self-harm. She is calm and tired. A colleague has completed a suicide risk scale, which gives a low score, and suggests that she can go home. No one has yet talked with her about why this happened.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Psychosocial assessment by liaison psychiatry",
+     "role": "key",
+     "rows": [
+      18,
+      19,
+      23
+     ]
+    },
+    {
+     "t": "Discharge on the basis of the low score",
+     "role": "do not",
+     "rows": [
+      23,
+      27
+     ],
+     "why": "Risk scales are not suitable for predicting repeat self-harm or suicide."
+    },
+    {
+     "t": "A second risk scale to confirm the score",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Another scale would share the same weakness."
+    },
+    {
+     "t": "Discharge with a listening service number",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      18
+     ],
+     "why": "These services can add support, but do not replace assessment."
+    },
+    {
+     "t": "Discharge with advice to see her GP",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      18
+     ],
+     "why": "A GP can help later; she should be offered assessment while she is here."
+    }
+   ],
+   "idea": "Risk scales are not suitable for predicting repeat self-harm or suicide, so she should be offered a psychosocial assessment."
+  },
+  {
+   "id": "selfharm-sba-timing",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First contact in hospital",
+   "stem": "A 22-year-old man arrives in the emergency department after an episode of self-harm. He is alert, sober and willing to talk. He needs physical treatment that will take several hours. He has no known mental illness.",
+   "task": "When should he be offered referral to liaison psychiatry?",
+   "options": [
+    {
+     "t": "As soon as possible, alongside his physical care",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Once his physical treatment has been completed",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Support should run alongside physical healthcare, not wait for it to end."
+    },
+    {
+     "t": "Once a mental illness has been diagnosed",
+     "role": "do not",
+     "rows": [
+      27,
+      18
+     ],
+     "why": "A diagnosis is not needed; the lack of one should not decide his care."
+    },
+    {
+     "t": "Once a risk scale shows that he is at high risk",
+     "role": "do not",
+     "rows": [
+      23,
+      18
+     ],
+     "why": "Risk scales are not suitable for predicting repeat self-harm or suicide."
+    },
+    {
+     "t": "Once he has been home and seen his GP",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      18
+     ],
+     "why": "A GP may refer people who seek help in the community; he is already in hospital."
+    }
+   ],
+   "idea": "After self-harm, referral to liaison psychiatry should be offered as soon as possible after arrival, alongside any physical healthcare."
+  },
+  {
+   "id": "selfharm-sba-intoxicated",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First contact in hospital",
+   "stem": "A 41-year-old man is brought to the emergency department late at night after an episode of self-harm. He has no physical injury that needs treatment. He is heavily intoxicated and tearful, and cannot follow the liaison nurse's questions. He is willing to stay.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Consider admission until he can be assessed",
+     "role": "key",
+     "rows": [
+      26,
+      28
+     ]
+    },
+    {
+     "t": "Complete the assessment now from his notes",
+     "role": "do not",
+     "rows": [
+      22,
+      26
+     ],
+     "why": "Assessment means working with the person, which he cannot yet do."
+    },
+    {
+     "t": "Discharge him, as alcohol explains his distress",
+     "role": "do not",
+     "rows": [
+      28,
+      16
+     ],
+     "why": "Self-harm should be taken seriously whether or not he is intoxicated, and intoxication raises risk."
+    },
+    {
+     "t": "Use a risk scale in place of an assessment",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Risk scales are not suitable for predicting repeat self-harm or suicide."
+    },
+    {
+     "t": "Discharge him and ask his GP to refer him",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      26
+     ],
+     "why": "This route suits people seeking help in the community; he has not yet been assessed."
+    }
+   ],
+   "idea": "If a person is too distressed or intoxicated to engage in a psychosocial assessment, admission to the acute hospital should be considered."
+  },
+  {
+   "id": "selfharm-sba-leaving",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "First contact in hospital",
+   "stem": "A 28-year-old woman attends the emergency department after self-harm. Her injury has been treated. She has waited three hours for the liaison team and now says that she is going home. She is sober and calm.",
+   "task": "What should be done before she leaves?",
+   "options": [
+    {
+     "t": "Assess her safety and any mental health problems",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Confirm that her score on a risk scale is low",
+     "role": "do not",
+     "rows": [
+      23,
+      25
+     ],
+     "why": "Risk scales are not suitable for predicting repeat self-harm or suicide."
+    },
+    {
+     "t": "Confirm that she has no past psychiatric history",
+     "role": "do not",
+     "rows": [
+      27,
+      25
+     ],
+     "why": "The absence of a mental illness should not be the basis for discharge."
+    },
+    {
+     "t": "Refer her for dialectical behaviour therapy",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      25
+     ],
+     "why": "There is some support for this in adolescents; it does not make leaving now safe."
+    },
+    {
+     "t": "Ask her GP to arrange a mental health referral",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      25
+     ],
+     "why": "This may help later, but her safety needs assessing before she leaves."
+    }
+   ],
+   "idea": "If someone wants to leave before a full psychosocial assessment, their safety and any mental health problems should be assessed first."
+  },
+  {
+   "id": "selfharm-sba-discharge",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Risk scales and going home",
+   "stem": "A 45-year-old man has been assessed after a first episode of self-harm. He has no mental illness, and the assessor thinks that another episode is unlikely. The team is considering discharge without follow-up.",
+   "task": "What else should inform this decision?",
+   "options": [
+    {
+     "t": "His social and personal problems",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "His score on a suicide risk scale",
+     "role": "do not",
+     "rows": [
+      23,
+      27
+     ],
+     "why": "Risk scales are not suitable for predicting repeat self-harm or suicide."
+    },
+    {
+     "t": "The absence of suicidal intent this time",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      27
+     ],
+     "why": "Self-harm without suicidal thoughts still carries a significant risk of later suicide."
+    },
+    {
+     "t": "His agreement that he is not suicidal",
+     "role": "do not",
+     "rows": [
+      32,
+      27
+     ],
+     "why": "When asked in this way, patients are more likely to agree, so it can mislead."
+    },
+    {
+     "t": "The low likelihood of repeat self-harm",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "This should not be the only basis for discharge, and the team already has it."
+    }
+   ],
+   "idea": "Discharge without follow-up after self-harm should include an assessment of social and personal problems, not rest on apparent low risk alone."
+  }
+ ]
+}
