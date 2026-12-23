@@ -1,0 +1,175 @@
+{
+  "topic": "Rhesus disease",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers sensitisation, harm to the fetus and newborn, blood group and fetal testing, anti-D prophylaxis, and treatment before and after birth.",
+  "not_covered": "The gaps list anti-D doses, antibody levels that prompt referral and bilirubin treatment lines.",
+  "idea": "An RhD-negative mother can become sensitised by an RhD-positive baby, so anti-D is given before antibodies form; it does not work afterwards.",
+  "idea_rows": [
+    3,
+    17,
+    23
+  ],
+  "steps": [
+    {
+      "h": "Primed the first time",
+      "bridge": "Rhesus disease starts when a mother makes antibodies against her baby's red cells.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "RhD-positive fetal cells enter the blood of an RhD-negative mother, and she makes anti-D antibodies."
+        },
+        {
+          "row": 6,
+          "short": "This can happen at any time in pregnancy, but is most common in the third trimester and at birth."
+        },
+        {
+          "row": 5,
+          "short": "It does not usually affect that pregnancy. The danger is to a later RhD-positive fetus."
+        },
+        {
+          "row": 7,
+          "short": "A blood transfusion can also expose her to D-positive blood."
+        }
+      ]
+    },
+    {
+      "h": "Harm to the next baby",
+      "bridge": "In rhesus disease, the mother's antibodies attack the baby's red cells.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 4,
+          "short": "IgG antibodies cross the placenta and can cause haemolysis and anaemia in the fetus."
+        },
+        {
+          "row": 8,
+          "short": "Untreated, worsening anaemia leads to hydrops fetalis and then death of the fetus."
+        },
+        {
+          "row": 9,
+          "short": "After birth, continuing haemolysis causes anaemia and hyperbilirubinaemia, which untreated can end in kernicterus."
+        },
+        {
+          "row": 11,
+          "short": "An anaemic baby may be pale, sleepy, breathing fast and feeding poorly."
+        },
+        {
+          "row": 12,
+          "short": "On brown or black skin, jaundice is easier to see on the palms or soles."
+        }
+      ]
+    },
+    {
+      "h": "Find the risk early",
+      "bridge": "Haemolytic disease is screened for in every pregnancy.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 13,
+          "short": "A blood test is offered at the first antenatal appointment. If the mother is D negative, the baby's type is tested from her blood."
+        },
+        {
+          "row": 14,
+          "short": "This test detects cell-free fetal DNA in the mother's plasma."
+        },
+        {
+          "row": 15,
+          "short": "If both are D negative, there is no risk of rhesus disease due to the D antigen."
+        },
+        {
+          "row": 16,
+          "short": "An RhD-positive mother can still have an affected baby, from ABO incompatibility or other antibodies."
+        }
+      ]
+    },
+    {
+      "h": "Stop her being primed",
+      "bridge": "Anti-D stops an RhD-negative woman from making antibodies.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Offer it to a D-negative woman carrying a D-positive baby."
+        },
+        {
+          "row": 18,
+          "short": "It is recommended routinely, and after events that could cause sensitisation."
+        },
+        {
+          "row": 20,
+          "short": "An RhD-negative woman is given it after surgery for ectopic pregnancy."
+        },
+        {
+          "row": 22,
+          "short": "Anti-D given only after birth does not prevent sensitisation during the pregnancy."
+        },
+        {
+          "row": 23,
+          "short": "It does not work once the mother already has antibodies."
+        }
+      ]
+    },
+    {
+      "h": "When antibodies are there",
+      "bridge": "A sensitised mother with a D-positive baby needs closer care.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Extra scans and blood tests are offered to monitor the baby."
+        },
+        {
+          "row": 25,
+          "short": "Before birth, treatment still relies mainly on intrauterine transfusion, often repeated, with risks for mother and fetus."
+        },
+        {
+          "row": 26,
+          "short": "If the baby becomes anaemic late in pregnancy, a caesarean section may be needed before the due date."
+        },
+        {
+          "row": 27,
+          "short": "After birth, intensive phototherapy and exchange transfusion prevent permanent harm from severe hyperbilirubinaemia."
+        },
+        {
+          "row": 29,
+          "short": "A negative direct antiglobulin test does not rule out haemolytic disease, particularly with ABO incompatibility."
+        },
+        {
+          "row": 28,
+          "short": "Later anaemia may be monitored and treated with red cell transfusion if needed."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Haemolytic disease of the fetus and newborn",
+          "url": "https://www.nhs.uk/conditions/rhesus-disease/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Sensitisation harms a later RhD-positive baby more than the present one.",
+    "Anti-D prevents antibodies from forming but does not work once they are there.",
+    "Untreated haemolysis can cause hydrops before birth and kernicterus after it."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The dose of anti-D and how the size of a bleed is measured"
+    },
+    {
+      "t": "The antibody level that prompts referral to fetal medicine"
+    },
+    {
+      "t": "The bilirubin levels at which phototherapy or exchange transfusion starts"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+# Leg ulcers: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc7795034, pmc10573394, nhs-leg-ulcer-symptoms, nhs-varicose-eczema.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | pmc7795034 | b5.s1 | A venous leg ulcer | is | a full-thickness skin defect, often near the ankle, that fails to heal by itself and is sustained by chronic venous disease.
+1p | clinical features | most | core | pmc7795034 | b2.s1 | Venous leg ulcer | is | the most common type of lower limb ulcer.
+2p | pathophysiology | always | core | pmc10573394 | b11 | In venous leg ulcers, venous pressure | stays abnormally high on walking because of | vein reflux or outflow obstruction.
+2p | pathophysiology | may | core | pmc10573394 | b11+b12.s1-s2 | In venous leg ulcers, a poor calf muscle pump, often with limited ankle movement, | may | impair venous outflow further.
+3 | risk factors | may | core | nhs-leg-ulcer-symptoms | b37+b38+b39+b40+b41+b42 | Venous leg ulcers | are more common with | older age, weak or damaged leg veins, previous deep vein thrombosis, leg infection and being overweight.
+4p | clinical features | most | core | nhs-leg-ulcer-symptoms | b2.s1-s3 | Venous leg ulcer | causes | a non-healing lower leg wound that may leak, may be painful and may enlarge.
+4p | clinical features | usually | core | pmc10573394 | b62.s3 | Venous ulcers | are usually | shallow with well-defined edges, on the lower part of the leg.
+4p | clinical features | usually | core | pmc7795034 | b14.s2 | Venous leg ulcers | usually lie in | the gaiter region, with oedema, dermatitis, lipodermatosclerosis, hyperpigmentation or white atrophy.
+4p | clinical features | may | core | nhs-leg-ulcer-symptoms | b5+b9 | Skin colour changes before a venous leg ulcer, such as brown, red or blue patches, | may be | harder to see on black or brown skin.
+5p | clinical features | usually | core | pmc7795034 | b14.s2-s3 | Arterial ulcers | are | mainly at the ends of the limbs, usually with pain, coldness and a change in skin colour when the leg is raised.
+6p | clinical features | always | core | pmc7795034 | b14.s4 | Neuropathic ulcers in people with diabetes | occur on | the sole of the foot.
+7p,17p | investigations | should | core | pmc10573394 | b139.s4-s5 | In venous leg ulcers, the ankle brachial index | should be measured in | all patients, because palpable pulses cannot rule out arterial disease.
+17p | clinical features | may | core | pmc10573394 | b139.s1+b139.s4 | Older people with a venous leg ulcer and arterial disease | may not have | claudication, because they move less.
+8p | investigations | always | core | pmc10573394 | b62.s3+b62.s6 | In venous ulcers, duplex ultrasound | shows | incompetence of superficial, deep or perforating veins.
+8p | investigations | may | core | nhs-leg-ulcer-symptoms | b22+b24 | In suspected venous leg ulcer, other tests | may be needed to rule out | conditions such as diabetes or vasculitis.
+9p | investigations | should | core | pmc7795034 | b16.s3-s4 | A venous leg ulcer that does not improve with wound and compression therapy, or looks atypical, | should have | biopsies of the skin edges to look for other causes.
+10p | management | always | core | pmc7795034 | b59.s1 | Compression with good wound care | is | the mainstay of treatment for venous leg ulcers.
+10p | mechanism | always | core | nhs-leg-ulcer-symptoms | b25.s1+b29.s1-s2 | Compression for a venous leg ulcer | improves | blood flow, reduces swelling and pressure, and helps the ulcer heal.
+11p | management | usually | core | nhs-leg-ulcer-symptoms | b25.s1+b26+b27+b28 | For a venous leg ulcer, the professional | will usually | clean the ulcer and surrounding skin and cover it with a dressing.
+12p | management | always | core | pmc7795034 | b83.s4+b83.s6 | In venous leg ulcers with superficial reflux, endovenous ablation plus compression | shortens | healing time compared with compression alone.
+13p,18p | cautions | may | core | pmc10573394 | b139.s1 | In people with venous leg ulcers and peripheral arterial disease, compression | may worsen | critical limb ischaemia.
+13p,18p | cautions | may | core | nhs-varicose-eczema | b18.s1-s2+b28.s1-s2 | In varicose eczema, which can lead to leg ulcers, compression stockings | may not be safe if | ankle and arm pressures differ significantly.
+14p | management | should | core | nhs-leg-ulcer-symptoms | b25.s1+b32+b33+b34 | During treatment of a venous leg ulcer, advice | can include | gentle exercise such as walking, and raising the leg when resting.
+15p | clinical features | should | core | nhs-leg-ulcer-symptoms | b14+b15+b16+b17+b18+b19+b20 | A venous leg ulcer with fever, hot red swollen skin, pus, a bad smell, heavy bleeding, rapid growth or worsening pain | needs | urgent assessment.
+15p | complications | may | core | pmc7795034 | b25 | Chronic venous leg ulcers | can lead to | immobility, cellulitis, severe infection, osteomyelitis and malignant change.
+15p | investigations | should | core | pmc7795034 | b25+b26 | In chronic venous leg ulcers with suspected osteomyelitis, the work-up | needs | radiography, bone scanning and bone biopsy.
+16p | prevention | always | core | pmc10573394 | b63.s1+b63.s5 | Medical compression stockings | can prevent | recurrence of venous leg ulcers.
+16p | prevention | always | core | pmc10573394 | b151.s1+b151.s6 | Poor adherence to compression | causes | a higher rate of venous leg ulcer recurrence.

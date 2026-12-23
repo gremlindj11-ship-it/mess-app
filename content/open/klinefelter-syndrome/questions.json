@@ -1,0 +1,282 @@
+{
+ "topic": "Klinefelter syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "klin-sba-karyotype",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Hormones and karyotype",
+   "stem": "A 34-year-old man and his partner have been trying to conceive for 3 years. He is of average height, with a full beard and normal erections. Both testicles are small and firm. Two semen samples contain no sperm, with normal volume. LH and FSH are raised and testosterone is low normal.",
+   "task": "Which investigation is most likely to give the cause?",
+   "options": [
+    {
+     "t": "Karyotype",
+     "role": "key",
+     "rows": [
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Bone density scan",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      17
+     ],
+     "why": "Osteoporosis is a possible complication; a scan would not explain the absent sperm."
+    },
+    {
+     "t": "Testicular biopsy",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      17
+     ],
+     "why": "Sampling the testicle is used to find sperm for treatment; a blood test for an extra X chromosome gives the cause."
+    },
+    {
+     "t": "Fasting glucose",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      17
+     ],
+     "why": "Diabetes is a possible complication; it would not explain small testicles with raised FSH."
+    },
+    {
+     "t": "Chest X-ray",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      17
+     ],
+     "why": "This could show a mediastinal tumour, a rare complication, but he has no chest symptoms."
+    }
+   ],
+   "idea": "Small testicles, no sperm and raised LH and FSH point to Klinefelter syndrome, confirmed by finding an extra X chromosome."
+  },
+  {
+   "id": "klin-sba-fertility",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Hormones, fertility and support",
+   "stem": "A 29-year-old man has Klinefelter syndrome. Semen analysis shows no sperm. He feels well, with normal energy and libido. He and his wife want to have a child who is genetically related to both of them.",
+   "task": "Which treatment offers the best chance of this?",
+   "options": [
+    {
+     "t": "Sperm extraction with ICSI",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Long-term testosterone gel",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "Testosterone has no positive effect on sperm production or fertility."
+    },
+    {
+     "t": "Testosterone injections",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "The route makes no difference: testosterone does not improve fertility."
+    },
+    {
+     "t": "Weight loss programme",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "This can help with enlarged breasts; it does not provide sperm."
+    },
+    {
+     "t": "Gynaecomastia surgery",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "This is for enlarged breasts when other treatments have not helped."
+    }
+   ],
+   "idea": "In Klinefelter syndrome, testicular sperm extraction followed by intracytoplasmic sperm injection can allow biological fatherhood."
+  },
+  {
+   "id": "klin-sba-puberty",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Hormones, fertility and support",
+   "stem": "A 15-year-old boy is reviewed after a karyotype confirms Klinefelter syndrome. He is embarrassed that he has no facial or body hair and his voice has not broken. His testicles are small, and he has minimal signs of puberty. Testosterone is low, with raised LH and FSH.",
+   "task": "Which treatment is most appropriate for his delayed puberty?",
+   "options": [
+    {
+     "t": "Testosterone",
+     "role": "key",
+     "rows": [
+      21,
+      6
+     ]
+    },
+    {
+     "t": "LH injections",
+     "role": "do not",
+     "rows": [
+      7,
+      21
+     ],
+     "why": "His own LH is already raised, because the Leydig cells do not respond to it."
+    },
+    {
+     "t": "FSH injections",
+     "role": "do not",
+     "rows": [
+      7,
+      21
+     ],
+     "why": "His own FSH is already raised, because the Sertoli cells do not respond to it."
+    },
+    {
+     "t": "Sperm extraction",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "This is for a man who wants a biological child; it does not bring on puberty."
+    },
+    {
+     "t": "Breast surgery",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "This is for enlarged breasts that have not improved with other treatment."
+    }
+   ],
+   "idea": "In an adolescent with Klinefelter syndrome and minimal signs of puberty, testosterone may be used to advance puberty."
+  },
+  {
+   "id": "klin-sba-mediastinal",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Long-term risks",
+   "stem": "A 17-year-old boy with Klinefelter syndrome has had central chest pain and worsening breathlessness for 5 weeks. He has no leg swelling. Chest X-ray shows a large anterior mediastinal mass. Serum human chorionic gonadotropin is raised.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Germ cell tumour",
+     "role": "key",
+     "rows": [
+      29,
+      28
+     ]
+    },
+    {
+     "t": "Pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      29
+     ],
+     "why": "This is a risk in Klinefelter syndrome, but it does not cause a mediastinal mass."
+    },
+    {
+     "t": "Metastatic breast cancer",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "Breast cancer risk is raised, but it does not fit a raised human chorionic gonadotropin at this age."
+    },
+    {
+     "t": "Aortic valve disease",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      29
+     ],
+     "why": "Aortic valve anomalies occur, but do not cause a mass or raised human chorionic gonadotropin."
+    },
+    {
+     "t": "Osteoporotic fracture",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      29
+     ],
+     "why": "Low bone density is a complication, but it does not explain the mass."
+    }
+   ],
+   "idea": "Germ cell tumours in Klinefelter syndrome are mostly mediastinal and may present with chest pain or breathing symptoms."
+  },
+  {
+   "id": "klin-sba-why-fsh",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The testicles fail",
+   "stem": "A 38-year-old man with Klinefelter syndrome asks about his blood results. His LH and FSH are well above the normal range, but his testosterone is low normal. MRI of his pituitary gland 2 years ago was normal.",
+   "task": "What best explains the raised LH and FSH?",
+   "options": [
+    {
+     "t": "Testicular cells that fail to respond",
+     "role": "key",
+     "rows": [
+      7,
+      6
+     ]
+    },
+    {
+     "t": "Extra release from a pituitary tumour",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "The problem in Klinefelter syndrome is in the testicles, and his pituitary scan was normal."
+    },
+    {
+     "t": "Blocked tubes that stop sperm escaping",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      7
+     ],
+     "why": "Azoospermia in Klinefelter syndrome is non-obstructive."
+    },
+    {
+     "t": "High oestrogen made by fat around the waist",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      7
+     ],
+     "why": "Obesity is a possible effect of the condition, not the cause of the raised gonadotropins."
+    },
+    {
+     "t": "An inherited gene change from his mother",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      7
+     ],
+     "why": "Klinefelter syndrome happens by chance and is not inherited."
+    }
+   ],
+   "idea": "In Klinefelter syndrome, LH and FSH are high because Leydig and Sertoli cells do not respond to them."
+  }
+ ]
+}

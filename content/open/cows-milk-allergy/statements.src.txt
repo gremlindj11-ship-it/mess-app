@@ -1,0 +1,37 @@
+# Cow's milk allergy: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc10856892, pmc8147250, pmc6689885, pmc10057913, nhs-food-allergy, nhs-food-allergies-babies.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | pmc10856892 | b17.s1 | Cow's milk allergy | is | a reproducible, immune-mediated hypersensitivity reaction to cow's milk protein.
+1p | pathophysiology | always | core | pmc10856892 | b1.s3 | Cow's milk allergy | is | an abnormal immune reaction to cow's milk proteins, particularly casein or beta-lactoglobulin.
+2 | mechanism | always | core | pmc10856892 | b20.s1 | Cow's milk allergy | is classified as | IgE-mediated (acute onset), non-IgE-mediated (cell-mediated, delayed onset) or mixed.
+2p | clinical features | usually | core | pmc10856892 | b20.s2 | Symptoms of IgE-mediated cow's milk allergy | usually appear | within minutes to 2 hours of having cow's milk or cow's milk-based formula.
+2p,16 | clinical features | usually | core | pmc10856892 | b20.s2-s3 | Non-IgE-mediated cow's milk allergy | is harder to diagnose than | IgE-mediated allergy, because the gap between milk and symptoms varies and can be days.
+3 | risk factors | may | core | pmc10856892 | b20.s4 | Development of cow's milk allergy | may be influenced by | genetic predisposition (atopy), the allergenicity of the protein, the timing and frequency of exposure to cow's milk, and early weaning off breast milk.
+3p | risk factors | may | core | nhs-food-allergy | b30+b40+b33+b32 | Food allergy, including to cow's milk, | is slightly more likely in | people who have, or whose close family has, other allergies, asthma or eczema.
+4 | clinical features | most | core | pmc10856892 | b41.s3 | The most common skin reactions in cow's milk allergy | are | urticaria, atopic dermatitis, angioedema and contact rashes.
+5 | clinical features | may | core | pmc10856892 | b41.s4+b41.s1 | Gastrointestinal reactions in cow's milk allergy | can include | nausea, vomiting, colic, diarrhoea (including visible or occult blood), colitis, enterocolitis and constipation.
+6 | clinical features | may | core | pmc10856892 | b41.s1+b41.s5-s6 | Cow's milk allergy | can cause | rhinoconjunctivitis, asthma, wheezing, laryngeal oedema and life-threatening anaphylaxis.
+5p,15 | clinical features | always | core | pmc10856892 | b41.s1 | The features of cow's milk allergy | are | broad and non-specific, and none is diagnostic on its own.
+15 | clinical features | often | core | pmc6689885 | b8.s1 | Symptoms of mild to moderate non-IgE-mediated cow's milk allergy | overlap with | those of many completely well infants, so unnecessary diagnostic elimination diets must be avoided.
+15p | clinical features | should | core | pmc6689885 | b8.s3 | When cow's milk allergy is suspected, more weight | should be given to | symptoms that are multiple, persistent, severe or resistant to treatment.
+6p | management | must | core | nhs-food-allergy | b14.h+b16+b17+b18+b27+b29 | Sudden swelling of the lips, mouth, throat or tongue, or difficulty breathing or swallowing, in food allergy | needs | a 999 call, and an adrenaline auto-injector or nasal spray at once if the person has one.
+7 | investigations | should | core | pmc8147250 | b22 | Diagnosis of cow's milk allergy | begins with | an allergy-focused history, followed by a skin prick test or specific IgE blood test if the history suggests allergy.
+7p | investigations | may | core | pmc10856892 | b44.s1 | A skin prick test or raised cow's milk protein-specific IgE | can be useful when | IgE-mediated cow's milk allergy is suspected.
+7p | investigations | never | core | pmc8147250 | b16.s1+b16.s3 | Non-IgE-mediated cow's milk allergy | has | no specific symptoms or biomarkers to guide the diagnosis.
+8 | investigations | must | core | pmc10856892 | b42.s1-s2 | Diagnosing cow's milk allergy | depends on | symptoms improving when cow's milk is strictly avoided and returning when it is reintroduced.
+8p | investigations | usually | core | pmc10856892 | b42.s2-s3 | The short diagnostic elimination diet for cow's milk allergy | lasts | 1 to 2 weeks in IgE-mediated and 2 to 4 weeks in non-IgE-mediated allergy.
+8p,14 | investigations | must | core | pmc6689885 | b13.s1-s2 | Without re-challenge after a diagnostic milk-free trial, cow's milk allergy | is only | a presumptive diagnosis, and infants whose symptoms settled by themselves may be wrongly labelled as allergic.
+8p | investigations | should | core | pmc10856892 | b43.s6 | Reintroducing cow's milk | needs medical supervision in | IgE-mediated allergy and more severe non-IgE-mediated forms such as food protein-induced enterocolitis syndrome; it can be done at home in other non-IgE-mediated forms.
+9 | management | should | core | pmc10856892 | b47.s1 | For breastfed infants with cow's milk allergy, the first step | should be | strict elimination of cow's milk protein from the mother's diet.
+9p | management | should | core | pmc8147250 | b80 | Mothers of infants with cow's milk allergy | should be encouraged | to continue breastfeeding.
+10 | management | usually | core | pmc10856892 | b47.s1 | For formula-fed infants with cow's milk allergy, the preferred approach | is | an extensively hydrolysed formula, or even an amino acid formula, with strict avoidance of cow's milk.
+10p | cautions | do not | core | pmc10856892 | b47.s2-s3 | Soya formula for cow's milk allergy | is not recommended in | infants under 6 months old.
+10p,12 | management | do not | core | pmc10856892 | b47.s1+b47.s4 | In infants with cow's milk allergy, avoiding lactose | is needed only when | there is an enteropathy with secondary lactase deficiency; otherwise purified lactose is well tolerated.
+12 | differential | always | core | pmc10856892 | b22.s1 | Lactose intolerance | differs from cow's milk allergy because | it is a non-immune enzyme problem with a carbohydrate, while the allergy is an immune reaction to a protein.
+13 | differential | may | core | pmc10856892 | b45.s1 | Non-IgE-mediated cow's milk allergy | can mimic | gastro-oesophageal reflux disease, functional gut disorders, eosinophilic oesophagitis and anatomical, metabolic or neurological disease.
+11p | complications | may | core | pmc10856892 | b22.s3 | Misdiagnosis of cow's milk allergy or lactose intolerance | might lead to | nutritional risks from an unsuitable or unnecessary diet.
+11 | prognosis | most | core | pmc6689885 | b4.s1 | Children with non-IgE-mediated milk allergy | almost always develop | tolerance in early childhood.
+11p | prognosis | usually | core | pmc8147250 | b49+b47.s1+b50.s1 | In cow's milk allergy, rising or higher IgE levels | are linked with | a lower chance of outgrowing the allergy.
+11p | prognosis | often | core | nhs-food-allergies-babies | b22 | Many children | outgrow | an allergy to milk, but some allergies can be lifelong.
+11p | management | may | core | pmc10057913 | b61.s1+b62.s1 | A milk ladder, a stepwise home reintroduction of milk, | was designed for | non-IgE-mediated cow's milk allergy; a complete guideline for its use in IgE-mediated allergy has not been established.

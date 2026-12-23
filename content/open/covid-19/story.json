@@ -1,0 +1,173 @@
+{
+  "topic": "COVID-19",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how SARS-CoV-2 infects the lungs, symptoms and emergency signs, testing, early antivirals, oxygen and dexamethasone, tocilizumab, blood clots and long COVID.",
+  "not_covered": "The gaps list hospital anticoagulation, isolation times, vaccine dates and the choice of monoclonal antibody.",
+  "idea": "COVID-19 has an early viral phase, treated with antivirals in people at highest risk, and a later inflammatory phase, treated with dexamethasone when oxygen is needed.",
+  "idea_rows": [
+    25,
+    15,
+    20
+  ],
+  "steps": [
+    {
+      "h": "How the virus gets in",
+      "bridge": "SARS-CoV-2 enters by binding its spike protein to the ACE2 receptor on host cells.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It spreads very easily through close contact, in small droplets released by breathing, speaking, coughing or sneezing."
+        },
+        {
+          "row": 4,
+          "short": "Lung and small intestine epithelial cells, which carry a lot of ACE2, are infected first."
+        },
+        {
+          "row": 5,
+          "short": "It most likely affects alveolar epithelial cells, leading to diffuse alveolar damage in both lungs."
+        },
+        {
+          "row": 6,
+          "short": "Sometimes an aggressive inflammatory response follows and progresses to severe pneumonia and acute respiratory distress syndrome."
+        }
+      ]
+    },
+    {
+      "h": "Symptoms and who is at risk",
+      "bridge": "Most people recover on their own, but COVID-19 can make some people seriously ill.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Fever, continuous cough, loss or change of smell or taste, breathlessness, tiredness, aches, headache, sore throat, runny nose, diarrhoea or vomiting."
+        },
+        {
+          "row": 10,
+          "short": "Symptoms are very similar to those of a cold or flu."
+        },
+        {
+          "row": 7,
+          "short": "Highest risk may include certain cancers, sickle cell disease, advanced kidney disease, an organ transplant or weakened immunity."
+        },
+        {
+          "row": 11,
+          "short": "Sudden chest pain, severe or suddenly worse breathlessness, coughing up blood, collapse or a first seizure needs 999 or A&E."
+        }
+      ]
+    },
+    {
+      "h": "Tests",
+      "bridge": "Testing matters most for people who may be able to have treatment.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 12,
+          "short": "People at highest risk should take a rapid lateral flow test as soon as symptoms start."
+        },
+        {
+          "row": 13,
+          "short": "A low lymphocyte count is frequent and is associated with advanced disease and mortality."
+        }
+      ]
+    },
+    {
+      "h": "Early treatment",
+      "bridge": "For most people, rest, fluids and over-the-counter medicines are enough.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Oral antivirals are available for people at the highest risk of becoming seriously ill."
+        },
+        {
+          "row": 15,
+          "short": "First line in early disease is nirmatrelvir with ritonavir, although drug interactions may limit its use."
+        },
+        {
+          "row": 17,
+          "short": "It can interact with anti-rejection medicines in particular, and with lipid-lowering, antiarrhythmic and antipsychotic medicines."
+        },
+        {
+          "row": 19,
+          "short": "Intravenous remdesivir is a possible option when interactions rule it out."
+        },
+        {
+          "row": 21,
+          "short": "Corticosteroids are of no benefit in early disease and were linked to a higher risk of death in patients who did not need oxygen."
+        }
+      ]
+    },
+    {
+      "h": "Severe disease in hospital",
+      "bridge": "Respiratory support is the primary focus in people who need hospital care.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Dexamethasone is strongly recommended for patients with hypoxaemia who need oxygen."
+        },
+        {
+          "row": 23,
+          "short": "Tocilizumab is recommended for hospitalised adults with progressive severe or critical disease and raised inflammatory markers."
+        },
+        {
+          "row": 24,
+          "short": "It blocks the interleukin-6 receptor; interleukin-6 levels are high in severe disease."
+        }
+      ]
+    },
+    {
+      "h": "What can follow",
+      "bridge": "COVID-19 can cause blood clots, and symptoms can last long after the infection.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 26,
+          "short": "A prothrombotic state raises the risk of venous thromboembolism and disseminated intravascular coagulation."
+        },
+        {
+          "row": 27,
+          "short": "Long COVID most commonly causes extreme tiredness, breathlessness, aching joints and muscles, and problems with memory and concentration."
+        },
+        {
+          "row": 29,
+          "short": "The vaccine is usually offered on the NHS to people at increased risk of serious illness."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: COVID-19",
+          "url": "https://www.nhs.uk/conditions/covid-19/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Dexamethasone is recommended for patients with COVID-19 who have hypoxaemia and need oxygen.",
+    "Corticosteroids do not help early COVID-19 and may harm patients who do not need oxygen.",
+    "Nirmatrelvir with ritonavir interacts with many medicines, especially anti-rejection medicines."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Anticoagulant dose in hospital"
+    },
+    {
+      "t": "How long to stay away from others"
+    },
+    {
+      "t": "Vaccine dates and who is eligible this season"
+    },
+    {
+      "t": "Which monoclonal antibody works against current variants"
+    }
+  ]
+}

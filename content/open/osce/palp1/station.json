@@ -1,0 +1,343 @@
+{
+ "writer": "claude",
+ "id": "palp1",
+ "title": "Palpitations",
+ "n": 0,
+ "who": {
+  "sprite": "dol",
+  "name": "Dolores Quinn",
+  "dob": "2 August 1960",
+  "age": 66,
+  "job": "hospital cleaner"
+ },
+ "door": "You are a foundation doctor in a GP surgery. Dolores Quinn, 66, has come in with palpitations.",
+ "first": "My heart keeps going funny. It comes and goes.",
+ "hold": "Don't mention the weight loss, the shaky hands or the ibuprofen unless they ask about weight, other symptoms or medicines.",
+ "hx": [
+  [
+   "The palpitations",
+   [
+    [
+     "char",
+     "What does it feel like?",
+     "Fast and fluttering in my chest."
+    ],
+    [
+     "reg",
+     "Regular or irregular? Can you tap it?",
+     "(Tap a fast, uneven beat with no pattern.) Like that. All over the place.",
+     "In atrial fibrillation the heartbeat is not steady.",
+     "atrial-fibrillation 2"
+    ],
+    [
+     "when",
+     "When did it start?",
+     "About three weeks ago."
+    ],
+    [
+     "onset",
+     "How does it start and stop?",
+     "Suddenly, and it stops on its own.",
+     "Atrial fibrillation that starts and stops by itself is called paroxysmal.",
+     "atrial-fibrillation 5"
+    ],
+    [
+     "dur",
+     "How long does it last?",
+     "Anything from ten minutes to two hours."
+    ],
+    [
+     "freq",
+     "How often?",
+     "Three or four times a week. It was once a week at first."
+    ],
+    [
+     "last",
+     "When was the last one? Is it happening now?",
+     "This morning, for about an hour. It has stopped now.",
+     "Symptoms happening now, with chest pain, breathlessness or fainting, need 999.",
+     "atrial-fibrillation 15"
+    ],
+    [
+     "trig",
+     "Does anything bring it on?",
+     "It was worse after wine on Saturday. It can come on when I'm just sitting down."
+    ]
+   ]
+  ],
+  [
+   "Symptoms with it",
+   [
+    [
+     "cp",
+     "Any chest pain?",
+     "No.",
+     "Chest pain with a fast or irregular heartbeat needs 999.",
+     "atrial-fibrillation 15"
+    ],
+    [
+     "sob",
+     "Any breathlessness?",
+     "A little on the stairs while it is happening. Never lying down."
+    ],
+    [
+     "syn",
+     "Dizzy, or blacked out?",
+     "Lightheaded twice. I've never blacked out.",
+     "Fainting with a fast or irregular heartbeat needs 999.",
+     "atrial-fibrillation 15"
+    ],
+    [
+     "fast",
+     "Face, arm or speech problems, even briefly?",
+     "No, never.",
+     "Atrial fibrillation can cause clots and stroke.",
+     "atrial-fibrillation 16"
+    ],
+    [
+     "oed",
+     "Ankle swelling?",
+     "No.",
+     "Heart failure can cause atrial fibrillation, and can follow it.",
+     "atrial-fibrillation 13; atrial-fibrillation 16"
+    ]
+   ]
+  ],
+  [
+   "Looking for a cause",
+   [
+    [
+     "wt",
+     "Weight and appetite?",
+     "I've lost about 4 kg in two months without trying. I'm eating more than usual.",
+     "Losing weight while eating more suggests an overactive thyroid.",
+     "hyperthyroidism 19"
+    ],
+    [
+     "heat",
+     "Hot, sweaty or shaky?",
+     "Yes. I feel hot when nobody else does, and my hands shake.",
+     "An overactive thyroid can cause atrial fibrillation.",
+     "atrial-fibrillation 13"
+    ],
+    [
+     "bowel",
+     "Bowels?",
+     "Looser than normal, about three times a day. No blood."
+    ],
+    [
+     "neck",
+     "Neck swelling or eye problems?",
+     "My neck looks a bit fuller. My eyes are fine."
+    ],
+    [
+     "inf",
+     "Fever, cough or recent illness?",
+     "No."
+    ],
+    [
+     "mood",
+     "Stress or anxiety?",
+     "I'm a bit on edge, and I'm sleeping badly."
+    ]
+   ]
+  ],
+  [
+   "Past medical history",
+   [
+    [
+     "htn",
+     "High blood pressure?",
+     "Yes, for ten years.",
+     "High blood pressure can cause atrial fibrillation.",
+     "atrial-fibrillation 13"
+    ],
+    [
+     "heart",
+     "Heart attack, heart failure or valve problems?",
+     "No, none of those.",
+     "All three can cause atrial fibrillation.",
+     "atrial-fibrillation 13"
+    ],
+    [
+     "str",
+     "Stroke, clots or diabetes?",
+     "No.",
+     "Diabetes or a past stroke raises her stroke risk, which helps decide on an anticoagulant.",
+     "apixaban 4"
+    ],
+    [
+     "bleed",
+     "Ulcers or bleeding?",
+     "A bleeding stomach ulcer in 2015. Nothing since.",
+     "She may be offered an anticoagulant, so past bleeding matters.",
+     "apixaban 9; atrial-fibrillation 8"
+    ],
+    [
+     "fall",
+     "Any falls?",
+     "No."
+    ]
+   ]
+  ],
+  [
+   "Medicines and allergies",
+   [
+    [
+     "dh",
+     "Regular medicines?",
+     "Ramipril 5 mg once a day."
+    ],
+    [
+     "otc",
+     "Anything over the counter?",
+     "Ibuprofen, 400 mg most days, for my knees.",
+     "Ibuprofen may not mix well with an anticoagulant.",
+     "warfarin 13; apixaban 19"
+    ],
+    [
+     "all",
+     "Allergies?",
+     "None that I know of."
+    ]
+   ]
+  ],
+  [
+   "Family history",
+   [
+    [
+     "fh",
+     "Heart, stroke or thyroid problems?",
+     "My sister had a stroke at 70. My mum took thyroid tablets."
+    ]
+   ]
+  ],
+  [
+   "Social history",
+   [
+    [
+     "etoh",
+     "Alcohol?",
+     "A bottle of wine over the weekend. Nothing in the week."
+    ],
+    [
+     "caff",
+     "Caffeine?",
+     "Five mugs of tea and coffee a day."
+    ],
+    [
+     "smoke",
+     "Smoking and drugs?",
+     "Never smoked. No drugs."
+    ],
+    [
+     "home",
+     "Home and work?",
+     "I live alone and manage everything. I clean at the hospital five mornings a week. I don't drive."
+    ]
+   ]
+  ],
+  [
+   "Ideas, concerns, expectations",
+   [
+    [
+     "idea",
+     "What do you think it is?",
+     "I thought it was stress."
+    ],
+    [
+     "conc",
+     "What worries you most?",
+     "Having a stroke like my sister."
+    ],
+    [
+     "exp",
+     "What were you hoping for?",
+     "To find out if it's my heart, and if I can keep working."
+    ]
+   ]
+  ]
+ ],
+ "asks": "Am I going to have a stroke?",
+ "dx": "Atrial fibrillation that comes and goes, possibly caused by an overactive thyroid",
+ "present": "Dolores is a 66-year-old cleaner with three weeks of fast, irregular palpitations. They start and stop suddenly, last ten minutes to two hours, and now come three or four times a week. She has been lightheaded but has not blacked out, and has no chest pain or stroke symptoms. She has also lost 4 kg while eating more, with heat intolerance, shaky hands and loose stools. She has high blood pressure and had a bleeding ulcer in 2015. She takes ramipril, and ibuprofen most days. Her sister had a stroke, which is her main worry. I think this is paroxysmal atrial fibrillation, possibly caused by an overactive thyroid.",
+ "ddx": [
+  [
+   "Paroxysmal atrial fibrillation",
+   "Fast, irregular, starts and stops on its own, high blood pressure",
+   "Needs a heart tracing to prove it",
+   "atrial-fibrillation 3; atrial-fibrillation 5; atrial-fibrillation 13"
+  ],
+  [
+   "Overactive thyroid as the cause",
+   "Weight loss with a good appetite, feeling hot, shaky hands",
+   "Needs a blood test to prove it",
+   "hyperthyroidism 19; hyperthyroidism 6; atrial-fibrillation 13"
+  ],
+  [
+   "Anxiety",
+   "On edge and sleeping badly. Anxiety can cause palpitations",
+   "Weight loss despite eating more",
+   "anxiety 4"
+  ]
+ ],
+ "qs": [
+  [
+   "Which tests would you do?",
+   [
+    [
+     "An ECG to look at the rhythm. She may also need an echocardiogram, a chest X-ray and blood tests.",
+     "atrial-fibrillation 7"
+    ],
+    [
+     "Include thyroid function in the bloods.",
+     "hyperthyroidism 7; atrial-fibrillation 13"
+    ]
+   ]
+  ],
+  [
+   "How is atrial fibrillation treated?",
+   [
+    [
+     "Medicines to control the rate and rhythm, such as beta blockers.",
+     "atrial-fibrillation 8"
+    ],
+    [
+     "An anticoagulant to lower the risk of clots and stroke.",
+     "atrial-fibrillation 8"
+    ],
+    [
+     "Treat the cause. If it is her thyroid, treating that can improve the symptoms.",
+     "atrial-fibrillation 10"
+    ]
+   ]
+  ],
+  [
+   "What matters before an anticoagulant?",
+   [
+    [
+     "Her past bleeding ulcer may make one unsuitable, and ibuprofen may not mix well with it.",
+     "apixaban 9; apixaban 19"
+    ],
+    [
+     "Advise her to stop the ibuprofen now, because she has had a bleeding ulcer.",
+     "ibuprofen 14"
+    ]
+   ]
+  ],
+  [
+   "When should she call 999?",
+   [
+    [
+     "If it happens with chest pain, breathlessness, sweating, dizziness, fainting, confusion, trouble speaking, or weakness on one side.",
+     "atrial-fibrillation 15"
+    ]
+   ]
+  ]
+ ],
+ "act": [
+  "She looks after you so you can't look after her.",
+  "On the rhythm: \"It's irregular. So's the 42.\"",
+  "She says \"yes, love\" to everything, so ask her to say it back."
+ ]
+}

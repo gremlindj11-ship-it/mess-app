@@ -1,0 +1,273 @@
+{
+ "topic": "Epistaxis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "epi-sba-spa",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Stepping up treatment",
+   "stem": "A 66-year-old man is in hospital with posterior epistaxis. Cautery failed, and a balloon catheter was placed as a posterior pack yesterday. He is still bleeding around it. He has been resuscitated and is now stable, takes no antithrombotic medicines and has normal clotting.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Endoscopic ligation of the sphenopalatine artery",
+     "role": "key",
+     "rows": [
+      25,
+      6
+     ]
+    },
+    {
+     "t": "Silver nitrate cautery to the front of the septum",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      6
+     ],
+     "why": "This seals a visible point; his bleed is posterior and cautery has failed."
+    },
+    {
+     "t": "Ribbon gauze packing at the front of the nose",
+     "role": "do not",
+     "rows": [
+      23,
+      25
+     ],
+     "why": "Posterior packing has already failed, so front packing would be a step back."
+    },
+    {
+     "t": "Another day of observation with the same pack",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Packing that has failed should lead to surgery or embolisation."
+    },
+    {
+     "t": "Antiseptic cream to the nose and discharge home",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      25
+     ],
+     "why": "The cream prevents crusting after bleeding has stopped."
+    }
+   ],
+   "idea": "When packing fails in posterior epistaxis, the next step is surgery, mainly sphenopalatine artery ligation, or embolisation."
+  },
+  {
+   "id": "epi-sba-caut",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Stepping up treatment",
+   "stem": "A 34-year-old woman has bled from her right nostril, on and off, all morning despite correct first aid. She is well, with normal observations. After suction, a single oozing vessel is seen on the right side of the front of her septum. The left side looks normal.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Silver nitrate to the right side of the septum",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Silver nitrate to both sides of the septum",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Treating both sides together may cause a perforation, and only the right is bleeding."
+    },
+    {
+     "t": "Posterior packing with a balloon catheter",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "This is for severe bleeding or failed anterior packing."
+    },
+    {
+     "t": "Embolisation of the sphenopalatine artery",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      3
+     ],
+     "why": "This is for posterior bleeding when packing has failed."
+    },
+    {
+     "t": "Ribbon gauze packing of the right nostril",
+     "role": "do not",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "Packing is used when the source cannot be sealed; hers is visible."
+    }
+   ],
+   "idea": "A visible bleeding point is sealed with silver nitrate or electrocautery, on one side only."
+  },
+  {
+   "id": "epi-sba-anti",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Medicines and prevention",
+   "stem": "A 74-year-old man takes apixaban for atrial fibrillation. A small bleed from the front of his septum has stopped after pressure and cautery. His observations and full blood count are normal. He asks whether he should stop apixaban for good.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Continue apixaban without any change",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Stop apixaban and take nothing instead",
+     "role": "do not",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "Stopping is kept for massive or resistant bleeding, because it leaves him at risk of clots."
+    },
+    {
+     "t": "Change from apixaban to aspirin tablets",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Minor bleeding controlled by local measures does not usually need any change."
+    },
+    {
+     "t": "Stop apixaban until the next clinic visit",
+     "role": "do not",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "His bleeding is minor and controlled, so a gap adds clot risk without need."
+    },
+    {
+     "t": "Change from apixaban to warfarin tablets",
+     "role": "do not",
+     "rows": [
+      27,
+      9
+     ],
+     "why": "Warfarin can itself cause nosebleeds, and no change is needed."
+    }
+   ],
+   "idea": "Minor epistaxis controlled by local measures does not usually need any change to antithrombotic treatment."
+  },
+  {
+   "id": "epi-sba-hht",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Why it bled",
+   "stem": "A 29-year-old man has had several nosebleeds a month since his teens. His mother has the same problem. He has small red dilated vessels on his lips and fingertips. His blood pressure, platelet count and clotting tests are normal, and he takes no medicines.",
+   "task": "What is the most likely underlying cause?",
+   "options": [
+    {
+     "t": "Hereditary haemorrhagic telangiectasia",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Haemophilia, first seen as nosebleeds",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      12
+     ],
+     "why": "A clotting problem can cause nosebleeds, but his clotting tests are normal."
+    },
+    {
+     "t": "Long-standing undiagnosed hypertension",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "It makes nosebleeds more likely, but his blood pressure is normal."
+    },
+    {
+     "t": "Local damage from repeated nose picking",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      12
+     ],
+     "why": "It can cause nosebleeds but not dilated vessels on the lips and fingers."
+    },
+    {
+     "t": "Malignant tumour of the nasal cavity",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "It is a local cause and would not explain the skin vessels or family history."
+    }
+   ],
+   "idea": "Hereditary haemorrhagic telangiectasia causes fragile dilated vessels in skin and mucosa, with recurrent epistaxis."
+  },
+  {
+   "id": "epi-sba-post",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Where the blood comes from",
+   "stem": "A 71-year-old woman has heavy bleeding from both nostrils, with blood running down her throat. Anterior rhinoscopy after suction shows no bleeding point on the septum. A posterior source is confirmed on endoscopy.",
+   "task": "Which artery is the most likely source?",
+   "options": [
+    {
+     "t": "Sphenopalatine artery",
+     "role": "key",
+     "rows": [
+      6,
+      5
+     ]
+    },
+    {
+     "t": "Anterior ethmoidal artery",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Posterior epistaxis usually comes from the sphenopalatine artery or its branches."
+    },
+    {
+     "t": "Superior labial artery",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      3
+     ],
+     "why": "This supplies the lip and front of the nose; hers is a posterior bleed."
+    },
+    {
+     "t": "Middle meningeal artery",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This supplies the dura; posterior epistaxis usually comes from the sphenopalatine artery."
+    },
+    {
+     "t": "Superficial temporal artery",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This supplies the scalp; posterior epistaxis usually comes from the sphenopalatine artery."
+    }
+   ],
+   "idea": "Posterior epistaxis usually has an arterial source: the sphenopalatine artery or its branches."
+  }
+ ]
+}

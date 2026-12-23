@@ -1,0 +1,275 @@
+{
+ "topic": "Retinal vein occlusion",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "rvo-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What is seen",
+   "stem": "A 69-year-old woman with hypertension notices this morning that the vision in her right eye is blurred. There is no pain. The retina shows haemorrhages in all four quadrants, dilated and twisted veins, cotton wool spots and swelling at the macula. The left eye is normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Central retinal vein occlusion",
+     "role": "key",
+     "rows": [
+      12,
+      9,
+      3
+     ]
+    },
+    {
+     "t": "Branch retinal vein occlusion",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      3
+     ],
+     "why": "This blocks one branch at an artery crossing; her haemorrhages are in all four quadrants."
+    },
+    {
+     "t": "Central retinal artery occlusion",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "The most common finding is a cherry-red spot with an opaque retina, not widespread haemorrhage."
+    },
+    {
+     "t": "Diabetic retinopathy",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      12
+     ],
+     "why": "This is the most common retinal vascular disorder, but it would not affect one eye overnight."
+    },
+    {
+     "t": "Neovascular glaucoma",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "This is a later complication that brings eye pain; she has none."
+    }
+   ],
+   "idea": "In retinal vein occlusion, twisted vessels, retinal haemorrhages, retinal oedema and cotton wool spots can be seen."
+  },
+  {
+   "id": "rvo-sba-antivegf",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating macular oedema",
+   "stem": "A 64-year-old man has a branch retinal vein occlusion that began 5 weeks ago. Acuity in that eye is 6/24. Scans show macular oedema. There are no new vessels, and intraocular pressure is normal.",
+   "task": "What is the most appropriate treatment for his vision?",
+   "options": [
+    {
+     "t": "Anti-VEGF injections into the vitreous",
+     "role": "key",
+     "rows": [
+      19,
+      20
+     ]
+    },
+    {
+     "t": "Laser photocoagulation to the macula",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      19
+     ],
+     "why": "Laser for macular oedema in branch occlusion did not achieve satisfactory outcomes."
+    },
+    {
+     "t": "Pan-retinal photocoagulation",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is used when new vessels grow; he has none."
+    },
+    {
+     "t": "Pressure-lowering eye drops",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      17
+     ],
+     "why": "Raised eye pressure is a risk factor worth checking, but his is normal and the problem is macular oedema."
+    },
+    {
+     "t": "Steroid injection after anti-VEGF failure",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is effective when anti-VEGF drugs have not worked; he has not yet had them."
+    }
+   ],
+   "idea": "Treatment of macular oedema in retinal vein occlusion has been revolutionised by injecting anti-VEGF drugs into the vitreous."
+  },
+  {
+   "id": "rvo-sba-tests",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 71-year-old man has a new central retinal vein occlusion in one eye. He has not seen a doctor for years and takes no medicines. There is no personal or family history of thrombosis. Intraocular pressure has been measured and is normal.",
+   "task": "Which further tests are most appropriate at this stage?",
+   "options": [
+    {
+     "t": "Blood pressure, blood count, glucose and lipids",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Protein C, protein S and factor V Leiden",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Thrombophilia tests follow if the common tests are negative, particularly in young people with a history of thrombosis."
+    },
+    {
+     "t": "VEGF level in fluid from the eye",
+     "role": "do not",
+     "rows": [
+      10,
+      17
+     ],
+     "why": "VEGF drives the oedema, but the recommended checks are for vascular risk factors."
+    },
+    {
+     "t": "No tests, as the cause is his age",
+     "role": "do not",
+     "rows": [
+      7,
+      17
+     ],
+     "why": "Prevalence rises with age, but everyone should have common cardiovascular risk factors checked."
+    },
+    {
+     "t": "Thrombophilia tests in his close relatives",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Family history guides who should be tested; testing his relatives is not part of his workup."
+    }
+   ],
+   "idea": "Blood pressure, full blood count, glucose, a lipid panel and intraocular pressure should be checked in everyone with retinal vein occlusion."
+  },
+  {
+   "id": "rvo-sba-rubeosis",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "New vessels and outlook",
+   "stem": "A 74-year-old woman had an ischaemic central retinal vein occlusion 3 months ago and is having monthly anti-VEGF injections for macular oedema. At review there are new vessels on the iris. The eye is not painful and intraocular pressure is normal.",
+   "task": "What is the most appropriate treatment to add?",
+   "options": [
+    {
+     "t": "Pan-retinal photocoagulation",
+     "role": "key",
+     "rows": [
+      25,
+      24
+     ]
+    },
+    {
+     "t": "Laser aimed at the macular oedema alone",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      25
+     ],
+     "why": "This targets oedema and has given unsatisfactory results; it does not treat widespread ischaemia."
+    },
+    {
+     "t": "Steroid injections into the vitreous",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      25
+     ],
+     "why": "These help macular oedema that does not respond to anti-VEGF drugs; new iris vessels need laser."
+    },
+    {
+     "t": "No change, as injections prevent glaucoma",
+     "role": "do not",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "Anti-VEGF therapy only delays neovascular complications; it does not reduce the risk."
+    },
+    {
+     "t": "Review again when the eye becomes painful",
+     "role": "do not",
+     "rows": [
+      27,
+      25
+     ],
+     "why": "Pain marks established neovascular glaucoma; new vessels are usually treated promptly."
+    }
+   ],
+   "idea": "When new vessels grow on the iris after central retinal vein occlusion, they are usually treated promptly with pan-retinal photocoagulation."
+  },
+  {
+   "id": "rvo-sba-crossing",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What blocks the vein",
+   "stem": "A 67-year-old man with long-standing hypertension has a branch retinal vein occlusion. The blockage is at a point where a retinal artery crosses the vein.",
+   "task": "What best explains why the vein blocked at this point?",
+   "options": [
+    {
+     "t": "Compression by a stiff artery in a shared sheath",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Compression by a stiff artery at the lamina cribrosa",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      8
+     ],
+     "why": "This is the usual site for central, not branch, retinal vein occlusion."
+    },
+    {
+     "t": "Swelling of the macula pressing on the vein",
+     "role": "do not",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "Macular oedema follows the occlusion; it does not cause it."
+    },
+    {
+     "t": "New vessels pulling on the vein wall",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "New vessels are a later result of ischaemia, not the cause."
+    },
+    {
+     "t": "Raised pressure in the eye collapsing the vein",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "High eye pressure is a risk factor, but it does not explain a blockage at an artery crossing."
+    }
+   ],
+   "idea": "In branch retinal vein occlusion, the artery and vein share a sheath where they cross, and the rigid artery obstructs the vein."
+  }
+ ]
+}

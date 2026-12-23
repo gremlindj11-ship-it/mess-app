@@ -1,0 +1,31 @@
+# Mastitis: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc13169946, nhs-mastitis, nhs-breast-abscess, pmc11259407, pmc7146872.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | pmc11259407 | b4.s1 | Mastitis | is | inflammation of breast tissue, and is either lactational or non-lactational.
+2 | mechanism | may | core | pmc13169946 | b13.s1-s2 | Lactational mastitis | is thought to start when | bacteria enter through cracks in the nipple and multiply in milk-filled ducts where flow has slowed or is blocked.
+2p | mechanism | most | core | pmc13169946 | b13.s4 | The organism found most often in lactational mastitis | is | Staphylococcus aureus.
+3 | risk factors | usually | core | pmc7146872 | b7.s1 | Mastitis | usually occurs | in the first 6 weeks of breastfeeding, but can happen at any time during lactation.
+4 | risk factors | may | core | nhs-mastitis | b29+b30+b31+b32+b33+b34 | Mastitis in people who are not breastfeeding | can be caused by | smoking, nipple damage, a breast implant, a weakened immune system or removing hair around the nipple.
+5 | clinical features | usually | core | nhs-mastitis | b3+b4+b5+b6 | Mastitis | usually affects | one breast and often comes on quickly, with a swollen, hot, painful area, a wedge-shaped lump or hard area, or a burning pain.
+5p | clinical features | may | core | nhs-mastitis | b8+b8.h | Mastitis | may also cause | aches, a high temperature and tiredness.
+5p,16 | clinical features | may | core | nhs-mastitis | b4+b4.h | Redness from mastitis | can be | harder to see on black or brown skin.
+6 | investigations | usually | core | pmc11259407 | b4.s3-s4 | Mastitis | is generally diagnosed | clinically; a culture is taken in some cases to guide antibiotics.
+7 | investigations | always | core | pmc13169946 | b19+b1.s1+b3.s3 | Ultrasound | is | the main imaging test for breast inflammation, including mastitis.
+8 | management | usually | core | nhs-mastitis | b15 | Mastitis | can usually be | treated at home, but sometimes needs medical help.
+8p,17 | management | should | core | nhs-mastitis | b9.h | Breastfeeding women with mastitis | should | keep feeding on demand, or hand express if feeding is too painful, and make sure the baby is well attached.
+9 | management | may | core | nhs-mastitis | b9.h | Pain or fever in mastitis | may be eased with | a cold compress, paracetamol or ibuprofen, and rest.
+9p | cautions | do not | core | nhs-mastitis | b11+b12+b13+b11.h | Women with mastitis | should not | press firmly on the breast, express more milk than the baby needs or stop breastfeeding suddenly.
+10 | management | usually | core | nhs-mastitis | b23 | Antibiotics for mastitis | are usually prescribed when | symptoms are not getting better.
+10p | management | should | core | nhs-mastitis | b16+b17+b15 | People with mastitis | should see a GP if | symptoms do not start to improve 12 to 24 hours after home treatment, or 48 hours after starting antibiotics.
+10p | cautions | never | core | nhs-mastitis | b24+b23 | Antibiotics taken for mastitis while breastfeeding | pass into milk in very small amounts and | carry no risk to the baby, though the baby may be irritable and restless.
+11 | management | must | core | nhs-mastitis | b19+b20+b21 | Mastitis | needs an urgent GP appointment when | the person feels very unwell or symptoms are getting worse quickly.
+12 | complications | may | core | nhs-breast-abscess | b28 | Mastitis that is not treated quickly | can lead to | a breast abscess.
+12p,13 | clinical features | may | core | nhs-breast-abscess | b2+b3+b4+b5+b6 | A breast abscess | may cause | a lump or swelling with pain, warmth, a high temperature and feeling unwell.
+12p | investigations | must | core | nhs-breast-abscess | b16 | A suspected breast abscess | needs | hospital referral for an ultrasound scan.
+12p | management | must | core | nhs-breast-abscess | b20+b21+b22+b19 | Treatment of a breast abscess | is | drainage of the pus in hospital, with a needle or a small cut.
+12p | management | should | core | nhs-breast-abscess | b26+b25+b25.h | Women treated for a breast abscess | should | keep feeding from both breasts if they can; it does not harm the baby.
+10p | management | may | core | pmc7146872 | b9.s2 | Flucloxacillin | is | an antibiotic of choice for a lactational breast abscess, unless susceptibility tests or MRSA point to another drug.
+14 | differential | may | core | pmc13169946 | b26 | A galactocele in a lactating woman | may look like | a breast abscess, but follows the ducts; aspirating milky fluid usually confirms it.
+15 | differential | may | core | pmc13169946 | b5 | Chronic inflammatory breast conditions, such as granulomatous mastitis, | can mimic | breast cancer clinically and on imaging.
+15p | investigations | must | core | pmc13169946 | b34.s3+b32.h+b34.h+b1.s1+b35.s2+b14 | Mastitis that recurs or does not respond to standard treatment when not breastfeeding | needs | a biopsy.

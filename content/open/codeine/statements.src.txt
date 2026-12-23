@@ -1,0 +1,25 @@
+# Codeine: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-codeine-about, mhra-codeine-children, pmc12476432, pmc10144480, mhra-benzo-opioid.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1,4 | indications | often | core | nhs-codeine-about | b3+b4 | Codeine | is | an opioid used to treat pain, for example after an operation or injury, and often used when paracetamol and ibuprofen have not worked.
+4 | indications | may | core | nhs-codeine-about | b5 | Besides pain, codeine | may be used for | diarrhoea, or for a cough that is dry or painful.
+2 | mechanism | always | core | mhra-codeine-children | b3.s1 | Codeine | is converted to | morphine in the liver by the enzyme CYP2D6.
+3p,16 | mechanism | always | core | mhra-codeine-children | b4.s1 | Poor metabolisers | convert | very little codeine into morphine, so they have little or no pain relief.
+3p,16 | mechanism | may | core | mhra-codeine-children | b5.s1 | Ultra-rapid or extensive metabolisers | have | an excessive amount of morphine in the blood after codeine, which can lead to severe side effects on the brain and breathing.
+3p,8p | cautions | do not | core | mhra-codeine-children | b24 | Codeine | is contraindicated in | patients of any age known to be CYP2D6 ultra-rapid metabolisers.
+5 | side effects | may | core | nhs-codeine-about | b26+b27+b28+b29+b30 | Common side effects of codeine | include | constipation, nausea or vomiting, sleepiness or tiredness, and sweating.
+6p,14 | side effects | rarely | core | nhs-codeine-about | b34+b35+b36+b37+b38+b39 | Serious side effects of codeine, most of them rare, | include | anaphylaxis, slow or shallow breathing, palpitations and low blood pressure.
+6p | clinical features | may | core | mhra-codeine-children | b23 | Codeine toxicity | can cause | reduced consciousness, sleepiness, pinpoint pupils, respiratory depression, constipation, poor appetite, and nausea and vomiting.
+7 | prevention | should | core | pmc12476432 | b14.s1 | When opioids are prescribed for long-term use, laxative treatment | is strongly recommended | at the same time, as a preventive measure.
+8p | cautions | may | core | nhs-codeine-about | b45+b46+b47+b48+b49+b50+b51+b52+b53 | Codeine | may not be suitable for | people with a past allergic reaction to an opioid, a liver or kidney condition, lung problems such as asthma, a past addiction to alcohol or drugs, hypothyroidism, adrenal problems, an enlarged prostate, low blood pressure or a head injury.
+9p | cautions | do not | core | mhra-codeine-children | b19 | Codeine | is contraindicated in | all children who have their tonsils or adenoids removed for obstructive sleep apnoea.
+9p | complications | may | core | mhra-codeine-children | b15.s1+b15.s3 | Children with sleep apnoea given codeine after tonsil or adenoid surgery | have an increased risk of | life-threatening reactions, including loss of consciousness and respiratory arrest, whatever their CYP2D6 status.
+9p | cautions | do not | core | mhra-codeine-children | b20.s1 | Codeine | is not recommended in | children whose breathing might be compromised, for example by neuromuscular disorders, severe heart or lung conditions, chest infections, multiple trauma or extensive surgery.
+10 | cautions | should | core | mhra-codeine-children | b25 | Codeine | should not be used by | breastfeeding mothers, because it can pass into breast milk and may harm the baby.
+11 | cautions | should | core | pmc10144480 | b40.s5 | In advanced chronic kidney disease, one review suggests that codeine, morphine, oxycodone, tramadol and hydrocodone | should be | avoided.
+12p | interactions | always | core | mhra-benzo-opioid | b1 | Benzodiazepines and opioids | have additive effects on | the central nervous system when used together, increasing the risks of sedation, respiratory depression, coma and death.
+12p | interactions | may | core | nhs-codeine-about | b60+b61+b62+b63+b64+b65+b66 | Medicines that may not mix well with codeine | include | other opioids, medicines for depression or other mental health conditions, antihistamines, anti-sickness medicines and other diarrhoea medicines.
+13p | management | do not | core | nhs-codeine-about | b20+b21+b22.s1 | After long-term use, codeine | should not be | stopped suddenly, because of withdrawal symptoms such as agitation and anxiety. The dose is reduced gradually.
+13p | side effects | may | core | nhs-codeine-about | b23.s1 | It | is possible to | become addicted to codeine.
+15 | cautions | often | core | mhra-codeine-children | b2.s2 | Codeine | is commonly combined with | other drugs, mainly paracetamol, but also aspirin, caffeine or ibuprofen.

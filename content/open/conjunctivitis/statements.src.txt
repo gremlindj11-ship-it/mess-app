@@ -1,0 +1,34 @@
+# Conjunctivitis: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-conjunctivitis, nhs-chloramphenicol-about, nhs-chloramphenicol-who, pmc10217501, pmc10057170.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | pmc10217501 | b3.s1-s2 | Conjunctivitis | is | inflammation or infection of the conjunctiva, the thin membrane that lines the inside of the eyelids and the surface of the globe.
+1p | clinical features | usually | core | nhs-conjunctivitis | b1.h+b3+b4+b5+b6+b7+b8 | Conjunctivitis | usually affects | both eyes and makes them red, gritty, itchy, watery or sticky with pus.
+19p | prognosis | usually | core | nhs-conjunctivitis | b1 | Conjunctivitis | usually gets better | within a couple of weeks without treatment.
+4 | clinical features | usually | core | pmc10217501 | b11.s4+b11.s6 | Bacterial conjunctivitis | typically causes | redness and mucopurulent discharge at the lid margins that comes back within minutes of wiping.
+2p | pathophysiology | often | extension | pmc10217501 | b11.s1-s2 | Common causes of bacterial conjunctivitis in children | are | Haemophilus influenzae, Streptococcus pneumoniae and Moraxella catarrhalis.
+2p | pathophysiology | most | core | pmc10217501 | b12.s1 | The vast majority of viral conjunctivitis | is caused by | adenoviruses.
+5 | clinical features | often | core | pmc10217501 | b12.h+b12.s2+b12.s4 | Viral conjunctivitis | often causes | a burning or gritty feeling with watery discharge, and there may be fever, preauricular lymphadenopathy, a sore throat or other upper respiratory symptoms.
+6 | clinical features | usually | core | pmc10217501 | b15.s1+b15.s5+b15.s7 | Allergic conjunctivitis | is typically | bilateral with watery discharge, and itching is the key distinguishing feature.
+3 | mechanism | always | core | pmc10217501 | b15.s1-s2 | Allergic conjunctivitis | is | an IgE-mediated type I hypersensitivity reaction, in which mast cells release histamine and other mediators.
+7 | clinical features | should | core | nhs-conjunctivitis | b1.s1+b27.h+b27+b28+b29+b30+b32 | With symptoms of conjunctivitis, eye pain, sensitivity to light, changes in vision or a very red eye | needs | an urgent GP appointment or help from 111, because these can be signs of a more serious eye problem.
+17 | differential | may | core | pmc10217501 | b4.s4 | Cellulitis, uveitis, endophthalmitis and acute glaucoma | may present | similarly to conjunctivitis but are more serious.
+7p | investigations | should | core | pmc10217501 | b6.s1+b7.s1 | In a child with suspected conjunctivitis, the examination | should begin with | measurement of vision in each eye separately.
+10 | investigations | usually | core | pmc10217501 | b8.s7 | Laboratory testing and imaging | are not typically necessary in | uncomplicated conjunctivitis.
+8,16 | cautions | should | core | pmc10217501 | b45.s2+b45.h+b1.s9 | Contact lens wearers with conjunctivitis | should | stop wearing lenses, be treated, and be referred for a slit lamp examination to rule out a corneal ulcer.
+8p,11p | cautions | do not | core | nhs-conjunctivitis | b14+b17 | People with conjunctivitis | should not | wear contact lenses until their eyes are better.
+9 | clinical features | should | core | nhs-conjunctivitis | b24.h+b24 | A newborn baby with red, sticky eyes | needs | an urgent GP appointment.
+9p | pathophysiology | most | core | pmc10217501 | b25.s3 | Most neonatal conjunctivitis | is | bacterial, and Chlamydia trachomatis causes the largest share.
+9p | clinical features | usually | core | pmc10217501 | b25.s6-s7 | Neonatal conjunctivitis caused by Neisseria gonorrhoeae | typically appears | earlier than chlamydial conjunctivitis, with marked redness, swelling and purulent discharge.
+15 | management | always | core | pmc10217501 | b42.s5 | Conjunctivitis caused by N. gonorrhoeae in a newborn | is treated with | a cephalosporin such as ceftriaxone.
+11 | management | should | core | nhs-conjunctivitis | b14+b15+b16 | Self-care for conjunctivitis | includes | wiping crusts off the lashes with cooled boiled water, using a clean pad for each eye, and holding a cold flannel on the eyes.
+11 | prevention | should | core | nhs-conjunctivitis | b20+b21+b22 | People with infectious conjunctivitis | should not | share towels or pillows, or rub their eyes, to stop it spreading.
+12,19 | management | most | core | pmc10217501 | b29.s1-s2 | The vast majority of bacterial conjunctivitis | is | self-limiting; antibiotics shorten symptoms but have not been shown to change sight-threatening outcomes.
+12 | management | may | core | pmc10217501 | b30.s1 | In suspected uncomplicated bacterial conjunctivitis, no treatment, delayed treatment and immediate treatment | are all | appropriate.
+12 | management | may | core | nhs-chloramphenicol-about | b3+b4 | Chloramphenicol eye drops or ointment | are used to treat | eye infections such as conjunctivitis, and can be bought from pharmacies or prescribed.
+13,19 | management | never | core | nhs-conjunctivitis | b35 | Antibiotics | do not work for | conjunctivitis caused by a virus or an allergy.
+13 | management | always | core | pmc10217501 | b32.s1 | Viral conjunctivitis, including COVID-19 conjunctivitis, | is treated | mainly symptomatically, with cool compresses and lubricating artificial tears.
+14 | management | may | core | pmc10217501 | b33.s1+b33.s3 | Allergic conjunctivitis | is treated by | avoiding the allergen and controlling symptoms; mild disease can be treated with topical antihistamines, preferably second-generation H1 antagonists.
+18 | clinical features | always | core | pmc10217501 | b13.s2-s3 | Herpes simplex conjunctivitis | can resemble | adenoviral conjunctivitis, often with vesicles on the face; fluorescein shows small branching dendrites on the cornea.
+18 | management | may | core | pmc10057170 | b30.h+b30.s1 | Herpes simplex conjunctivitis | can be treated with | aciclovir.
+18 | cautions | do not | core | pmc10057170 | b30.h+b30.s1+b30.s9 | In herpes simplex conjunctivitis, topical corticosteroids | should be avoided because | they potentiate the virus and may cause harm.

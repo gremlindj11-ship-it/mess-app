@@ -1,0 +1,278 @@
+{
+ "topic": "Cerebral venous sinus thrombosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cvst-sba-venog",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Image the veins",
+   "stem": "A 26-year-old woman has had a worsening headache for 6 days, with nausea and blurred vision. She takes the combined oral contraceptive pill. She has bilateral papilloedema and a left sixth nerve palsy. She is afebrile. Non-enhanced CT of the head is normal.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "CT venography",
+     "role": "key",
+     "rows": [
+      17,
+      16
+     ]
+    },
+    {
+     "t": "Lumbar puncture",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      11
+     ],
+     "why": "Opening pressure does not show the cause; the veins need imaging first in a woman with this risk factor."
+    },
+    {
+     "t": "CT angiography",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "This shows the arteries, for a suspected aneurysm; her features suggest a clot in the veins."
+    },
+    {
+     "t": "Carotid duplex scan",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      17
+     ],
+     "why": "This looks for a cause of arterial stroke; she has features of raised intracranial pressure."
+    },
+    {
+     "t": "Repeat plain CT",
+     "role": "do not",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "A plain CT can be normal in cerebral venous sinus thrombosis, so repeating it delays the diagnosis."
+    }
+   ],
+   "idea": "In suspected cerebral venous sinus thrombosis, non-enhanced CT should be followed by CT or MR venography."
+  },
+  {
+   "id": "cvst-sba-bleed",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Anticoagulate",
+   "stem": "A 31-year-old woman has a severe headache and a focal seizure 10 days after giving birth. She is alert, with mild right arm weakness. MR venography shows thrombosis of the superior sagittal sinus. MRI shows a small haemorrhage in the left parietal lobe, with no midline shift.",
+   "task": "What is the most appropriate initial treatment?",
+   "options": [
+    {
+     "t": "Low molecular weight heparin",
+     "role": "key",
+     "rows": [
+      25,
+      24
+     ]
+    },
+    {
+     "t": "Aspirin until the haemorrhage resolves",
+     "role": "do not",
+     "rows": [
+      23,
+      25
+     ],
+     "why": "Anticoagulation, not an antiplatelet drug, is the standard treatment."
+    },
+    {
+     "t": "Observation until the haemorrhage resolves",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Haemorrhage caused by the venous clot is mostly not a reason to withhold anticoagulation."
+    },
+    {
+     "t": "Emergency decompressive craniectomy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      25
+     ],
+     "why": "This is for mass effect and midline shift with worsening despite anticoagulation."
+    },
+    {
+     "t": "Warfarin without heparin",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Heparin is recommended first, followed by an oral anticoagulant."
+    }
+   ],
+   "idea": "In cerebral venous sinus thrombosis, anticoagulation is mostly given even when there is intracranial haemorrhage."
+  },
+  {
+   "id": "cvst-sba-surgery",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When pressure keeps rising",
+   "stem": "A 38-year-old man is receiving therapeutic heparin for extensive cerebral venous sinus thrombosis. Overnight, his GCS falls from 14 to 8. Repeat CT shows a large right temporal haemorrhage with mass effect and 10 mm of midline shift. His airway has been secured.",
+   "task": "Which definitive treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Decompressive craniectomy",
+     "role": "key",
+     "rows": [
+      28,
+      29
+     ]
+    },
+    {
+     "t": "Switch to oral warfarin",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      28
+     ],
+     "why": "This follows heparin in a stable patient; he is getting worse from mass effect."
+    },
+    {
+     "t": "Switch to oral apixaban",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      28
+     ],
+     "why": "This may suit eligible stable patients; changing the drug will not relieve his midline shift."
+    },
+    {
+     "t": "Unfractionated heparin infusion",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      28
+     ],
+     "why": "He is already anticoagulated and getting worse from mass effect."
+    },
+    {
+     "t": "Lumbar puncture drainage",
+     "role": "do not",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "He has a large haemorrhage with mass effect and is at risk of herniation."
+    }
+   ],
+   "idea": "Decompressive surgery can save the life of patients with cerebral venous sinus thrombosis who have mass effect and get worse despite anticoagulation."
+  },
+  {
+   "id": "cvst-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Headache with something extra",
+   "stem": "A 29-year-old woman who is 34 weeks pregnant has had a progressive headache for 4 days and has now had a generalised seizure. Blood pressure is 118/72 mmHg and there is no protein in her urine. She has papilloedema and left leg weakness. CT shows bilateral parasagittal haemorrhages that cross arterial territories.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Cerebral venous sinus thrombosis",
+     "role": "key",
+     "rows": [
+      7,
+      3,
+      13
+     ]
+    },
+    {
+     "t": "Middle cerebral artery infarction",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Lesions of arterial stroke follow an arterial territory; hers are on both sides and cross boundaries."
+    },
+    {
+     "t": "Ruptured berry aneurysm",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      7
+     ],
+     "why": "This causes a sudden headache; hers built up over days, with haemorrhages on both sides."
+    },
+    {
+     "t": "Eclampsia",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      7
+     ],
+     "why": "This is an important cause of seizure in pregnancy, but her blood pressure and urine are normal."
+    },
+    {
+     "t": "Idiopathic intracranial hypertension",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      7
+     ],
+     "why": "This can cause headache and papilloedema, but not weakness with haemorrhages on CT."
+    }
+   ],
+   "idea": "In cerebral venous sinus thrombosis, brain lesions cross arterial boundaries and often contain haemorrhage."
+  },
+  {
+   "id": "cvst-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A clot blocks the brain's veins",
+   "stem": "A 24-year-old man with protein C deficiency has a headache and papilloedema. His neurological examination is otherwise normal. MR venography shows a clot in the superior sagittal sinus. MRI of the brain tissue is normal.",
+   "task": "What best explains his papilloedema?",
+   "options": [
+    {
+     "t": "Reduced reabsorption of cerebrospinal fluid",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Increased production of cerebrospinal fluid",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "The clot raises pressure by reducing reabsorption and delaying venous emptying."
+    },
+    {
+     "t": "Obstruction of the cerebral aqueduct",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "The blockage is in a dural venous sinus, not in the fluid pathways inside the brain."
+    },
+    {
+     "t": "Inflammation of both optic nerves",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      5
+     ],
+     "why": "His disc swelling comes from raised intracranial pressure."
+    },
+    {
+     "t": "Ischaemia of the optic nerve heads",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "Ischaemic damage follows when collaterals are poor; he has only features of raised pressure."
+    }
+   ],
+   "idea": "A clot in the dural sinuses delays venous emptying and reduces reabsorption of cerebrospinal fluid."
+  }
+ ]
+}

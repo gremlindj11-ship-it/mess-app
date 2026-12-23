@@ -1,0 +1,333 @@
+{
+ "writer": "claude",
+ "id": "leg1",
+ "title": "Painful leg",
+ "n": 1,
+ "who": {
+  "sprite": "mo",
+  "name": "Mo Hassan",
+  "dob": "14 March 1965",
+  "age": 61,
+  "job": "hospital porter"
+ },
+ "door": "You are a foundation doctor in an urgent GP clinic. Mo Hassan, 61, has come in with a painful left leg.",
+ "first": "My left leg's been really painful for two days, and it's swollen up.",
+ "hold": "Don't mention the breathing or chest pain unless they ask about your breathing, your chest or any other symptoms.",
+ "hx": [
+  [
+   "The leg",
+   [
+    [
+     "site",
+     "Where is it?",
+     "The back of my left calf, up to just behind the knee."
+    ],
+    [
+     "when",
+     "When did it start?",
+     "Two days ago, in the evening. It built up over a few hours."
+    ],
+    [
+     "char",
+     "What is it like?",
+     "It throbs. It's there all the time."
+    ],
+    [
+     "score",
+     "How bad is it?",
+     "6 out of 10 sitting down, 8 when I walk."
+    ],
+    [
+     "rad",
+     "Does it go anywhere?",
+     "No. I have no back pain and it doesn't shoot down the leg."
+    ],
+    [
+     "mod",
+     "Better or worse with anything?",
+     "Worse walking or standing. A bit better with my leg up. Paracetamol takes the edge off."
+    ],
+    [
+     "swell",
+     "Swelling?",
+     "Yes, just the left calf. My sock leaves a deep mark. The right leg is normal.",
+     "Swelling on one side points towards a clot in the leg.",
+     "deep-vein-thrombosis 5"
+    ],
+    [
+     "skin",
+     "Colour, heat, broken skin?",
+     "It's darker than the other leg and it feels warm. No cuts, no rash.",
+     "Skin over a clot can turn red, blue or darker. That is harder to see on brown or black skin.",
+     "deep-vein-thrombosis 6"
+    ],
+    [
+     "inj",
+     "Any injury?",
+     "No. I haven't knocked it, twisted it or done anything new."
+    ],
+    [
+     "nerve",
+     "Numbness, weakness, cold foot?",
+     "None of those."
+    ]
+   ]
+  ],
+  [
+   "Breathing and chest",
+   [
+    [
+     "sob",
+     "Any breathlessness?",
+     "Yes. It came on suddenly yesterday evening, walking up a slope. I'm all right sitting still, but one flight of stairs sets it off.",
+     "Sudden breathlessness with a swollen calf means the clot may have reached the lungs.",
+     "pulmonary-embolism 6; pulmonary-embolism 7"
+    ],
+    [
+     "cp",
+     "Any chest pain?",
+     "Yes, since last night. It's sharp, on the right side, when I breathe in. About 4 out of 10. It doesn't spread.",
+     "Pain that is worse on breathing in is a symptom of a clot in the lung.",
+     "pulmonary-embolism 6"
+    ],
+    [
+     "haem",
+     "Coughing up blood? Any cough?",
+     "No blood and no cough.",
+     "Coughing up blood is a symptom of a clot in the lung.",
+     "pulmonary-embolism 6"
+    ],
+    [
+     "palp",
+     "Heart racing?",
+     "It has felt fast on and off today."
+    ],
+    [
+     "syn",
+     "Dizzy, or passed out?",
+     "Lightheaded once this morning. I didn't pass out.",
+     "A very fast heartbeat or passing out needs 999 or A&E.",
+     "pulmonary-embolism 8"
+    ]
+   ]
+  ],
+  [
+   "Feeling unwell",
+   [
+    [
+     "fever",
+     "Fever or shivering?",
+     "No, neither."
+    ],
+    [
+     "wt",
+     "Weight loss, appetite, night sweats?",
+     "My weight's steady, I'm eating normally and I have no sweats."
+    ],
+    [
+     "sys",
+     "Bowels and waterworks?",
+     "Both normal."
+    ]
+   ]
+  ],
+  [
+   "Clot risks",
+   [
+    [
+     "prev",
+     "Had a clot before?",
+     "Yes, in the same leg in 2009, after I broke my ankle and was in plaster for six weeks. I took warfarin for six months.",
+     "A previous DVT makes another one more likely.",
+     "deep-vein-thrombosis 12"
+    ],
+    [
+     "immob",
+     "Surgery, bed rest, long journeys?",
+     "No operations and no bed rest. I went to Cornwall by coach ten days ago, about seven hours each way.",
+     "Long journeys and time in bed raise the risk of a clot.",
+     "pulmonary-embolism 61; deep-vein-thrombosis 11"
+    ],
+    [
+     "ca",
+     "Any cancer?",
+     "No, never.",
+     "Cancer makes a clot more likely.",
+     "deep-vein-thrombosis 12"
+    ]
+   ]
+  ],
+  [
+   "Past medical history",
+   [
+    [
+     "pmh",
+     "Medical conditions?",
+     "High blood pressure for eight years. No heart, lung or kidney problems, and no diabetes."
+    ],
+    [
+     "bleed",
+     "Ulcers or bleeding problems?",
+     "No stomach ulcers, no bleeding and I've never had a stroke.",
+     "He may need an anticoagulant, so ask about bleeding first.",
+     "apixaban 9; pulmonary-embolism 44"
+    ]
+   ]
+  ],
+  [
+   "Medicines and allergies",
+   [
+    [
+     "dh",
+     "Regular medicines?",
+     "Amlodipine 5 mg once a day. No blood thinners now."
+    ],
+    [
+     "otc",
+     "Anything over the counter?",
+     "Paracetamol, two 500 mg tablets, about three times a day since it started. No ibuprofen or aspirin."
+    ],
+    [
+     "all",
+     "Allergies?",
+     "Penicillin. I had an itchy rash as a child."
+    ]
+   ]
+  ],
+  [
+   "Family history",
+   [
+    [
+     "fh",
+     "Clots or heart disease in the family?",
+     "My mum had a clot in her lung at 58, after a hip operation. My dad had a heart attack at 70.",
+     "Some conditions that make blood clot too easily can be inherited.",
+     "pulmonary-embolism 20; pulmonary-embolism 15"
+    ]
+   ]
+  ],
+  [
+   "Social history",
+   [
+    [
+     "smoke",
+     "Smoking?",
+     "I stopped at 45. Before that it was 10 a day from the age of 18."
+    ],
+    [
+     "etoh",
+     "Alcohol and drugs?",
+     "About four pints a week. No recreational drugs."
+    ],
+    [
+     "home",
+     "Home and work?",
+     "I live alone in a first-floor flat with no lift. I work nights as a porter and I'm on my feet all shift. I manage everything myself."
+    ]
+   ]
+  ],
+  [
+   "Ideas, concerns, expectations",
+   [
+    [
+     "idea",
+     "What do you think it is?",
+     "I thought I'd pulled a muscle."
+    ],
+    [
+     "conc",
+     "What worries you most?",
+     "That it's another clot. My mum was very ill with hers."
+    ],
+    [
+     "exp",
+     "What were you hoping for?",
+     "Something stronger for the pain, so I can work tonight."
+    ]
+   ]
+  ]
+ ],
+ "asks": "Can I still go to work tonight?",
+ "dx": "A clot in the leg (DVT) that has probably reached the lungs (PE)",
+ "present": "Mo is a 61-year-old porter with two days of constant, throbbing left calf pain, with swelling and darker skin on that side only. Since yesterday he has had sudden breathlessness on exertion and sharp right-sided chest pain on breathing in. He has not coughed up blood or passed out, and has no fever or injury. He had a DVT in the same leg in 2009 and took a seven-hour coach journey ten days ago. His mother had a PE. He takes amlodipine, is allergic to penicillin and has no history of bleeding. He is worried about another clot. I am most concerned about a DVT with a pulmonary embolism.",
+ "ddx": [
+  [
+   "DVT with PE",
+   "One swollen, throbbing calf, sudden breathlessness, pain on breathing in, previous DVT",
+   "Nothing here rules it out",
+   "pulmonary-embolism 6; pulmonary-embolism 7; deep-vein-thrombosis 12"
+  ],
+  [
+   "Cellulitis",
+   "A warm, discoloured, painful leg. A DVT can look like this",
+   "No fever, no shivering, no broken skin",
+   "cellulitis 4; cellulitis 14; deep-vein-thrombosis 9"
+  ],
+  [
+   "Calf muscle tear",
+   "A pulled muscle can make the leg painful and swollen",
+   "No injury, and it would not explain his chest",
+   "soft-tissue-injury 7; soft-tissue-injury 2"
+  ],
+  [
+   "Chest infection",
+   "Breathlessness and pain on breathing in",
+   "No cough or fever, and it would not explain his calf",
+   "pneumonia 7; pneumonia 9"
+  ]
+ ],
+ "qs": [
+  [
+   "What would you do now?",
+   [
+    [
+     "Send him to A&E now, or call 999. DVT symptoms with breathlessness or chest pain are an emergency.",
+     "deep-vein-thrombosis 17"
+    ],
+    [
+     "Do a set of observations straight away: oxygen level, breathing rate, pulse and blood pressure.",
+     "no source needed"
+    ],
+    [
+     "Tell him in plain words that you are worried about a clot in his lung, and that he cannot work tonight.",
+     "no source needed"
+    ]
+   ]
+  ],
+  [
+   "How is a PE diagnosed?",
+   [
+    [
+     "Work out how likely it is before testing (the pre-test probability).",
+     "pulmonary-embolism 11"
+    ],
+    [
+     "He is likely to have one, so he needs chest imaging. A normal D-dimer only helps rule out a clot when one is less likely.",
+     "pulmonary-embolism 11; deep-vein-thrombosis 24"
+    ]
+   ]
+  ],
+  [
+   "How is it treated?",
+   [
+    [
+     "Anticoagulation. In hospital the first dose may be given before the test results are back.",
+     "pulmonary-embolism 44"
+    ],
+    [
+     "It stops the clot getting bigger and stops new ones forming.",
+     "pulmonary-embolism 44"
+    ],
+    [
+     "A high-risk PE needs organ support and urgent treatment to reopen the artery, such as thrombolysis.",
+     "pulmonary-embolism 42"
+    ]
+   ]
+  ]
+ ],
+ "act": [
+  "He plays it down. He is only here because Dolores made him come.",
+  "On the swelling: \"That was a loose sock.\"",
+  "On the pain: \"I've pushed quieter trolleys.\""
+ ]
+}

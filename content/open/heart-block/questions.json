@@ -1,0 +1,278 @@
+{
+ "topic": "Heart block",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hb-sba-mob",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Reading the pattern",
+   "stem": "A 77-year-old woman has a routine ECG before cataract surgery. The sinus rate is steady. PR intervals are all the same length, but every so often a single P wave has no QRS complex after it. The PR interval of the beat after each pause is unchanged. QRS complexes are broad.",
+   "task": "What does the ECG show?",
+   "options": [
+    {
+     "t": "Mobitz type II block",
+     "role": "key",
+     "rows": [
+      5,
+      19
+     ]
+    },
+    {
+     "t": "Wenckebach block",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "In this pattern the PR interval lengthens progressively until a beat is dropped."
+    },
+    {
+     "t": "First-degree block",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "This is a prolonged PR interval; here, some P waves are not conducted."
+    },
+    {
+     "t": "Complete heart block",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This shows complete dissociation of atria and ventricles, but most of her P waves conduct."
+    },
+    {
+     "t": "Block from vagal tone",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "A vagal surge slows the sinus rate at the same time, but hers is steady."
+    }
+   ],
+   "idea": "In Mobitz type II block, the PR interval does not visibly change before and after a single non-conducted P wave."
+  },
+  {
+   "id": "hb-sba-pace",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 70-year-old man had an ECG at a hypertension review. It showed Mobitz type II block with a steady sinus rate, and a cardiologist has confirmed this. He feels well. He takes amlodipine only. Pulse is 58 and blood pressure 138/80. Electrolytes, thyroid function and echocardiography are normal.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Refer him for a permanent pacemaker",
+     "role": "key",
+     "rows": [
+      6,
+      8
+     ]
+    },
+    {
+     "t": "Reassure him, as he has no symptoms",
+     "role": "do not",
+     "rows": [
+      20,
+      6
+     ],
+     "why": "Block without symptoms often needs no treatment, but this type is an indication for a pacemaker."
+    },
+    {
+     "t": "Give regular intravenous atropine",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "Atropine is for unstable slow rhythms, and carries more risk in block at this level."
+    },
+    {
+     "t": "Stop amlodipine and repeat the ECG",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      7
+     ],
+     "why": "Medicines can cause reversible block, but his is most likely from fibrosis of the conduction system."
+    },
+    {
+     "t": "Test for Lyme disease and wait",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      6
+     ],
+     "why": "Lyme disease can cause block, but this pattern is already an indication for a pacemaker."
+    }
+   ],
+   "idea": "Correctly identified Mobitz type II block is an indication for a pacemaker."
+  },
+  {
+   "id": "hb-sba-tcp",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "An 81-year-old woman is brought to the emergency department after two blackouts. She is confused and clammy. Pulse is 28 and blood pressure 74/40. ECG shows complete heart block with broad escape beats. Repeated intravenous atropine has had no effect. Potassium is normal, and she takes no regular medicines. A cardiologist has been called.",
+   "task": "What is the most appropriate immediate treatment?",
+   "options": [
+    {
+     "t": "Transcutaneous pacing",
+     "role": "key",
+     "rows": [
+      22,
+      24,
+      17
+     ]
+    },
+    {
+     "t": "Permanent pacemaker",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "This is often the definitive treatment, but she needs a rapid way to maintain perfusion now."
+    },
+    {
+     "t": "Bisoprolol tablets",
+     "role": "do not",
+     "rows": [
+      27,
+      13
+     ],
+     "why": "Medicines can cause heart block, and beta-blocker toxicity must be considered in bradycardia."
+    },
+    {
+     "t": "Further atropine alone",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "When atropine fails, treatment escalates to adrenaline or isoprenaline and transcutaneous pacing."
+    },
+    {
+     "t": "Observation on a monitor",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Unstable complete heart block can be fatal without prompt treatment."
+    }
+   ],
+   "idea": "When atropine fails in heart block, treatment escalates to adrenaline or isoprenaline and transcutaneous pacing."
+  },
+  {
+   "id": "hb-sba-drug",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Pacing and driving",
+   "stem": "A 79-year-old man with atrial fibrillation has had three days of nausea and dizziness. He takes digoxin and bisoprolol, and his kidney function has recently worsened. Pulse is 34 and blood pressure 104/60. ECG shows complete heart block. Potassium is 5.1 mmol/L. He is alert, without chest pain. Pacing pads are in place.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Stop both and treat for toxicity",
+     "role": "key",
+     "rows": [
+      27,
+      28,
+      13
+     ]
+    },
+    {
+     "t": "Arrange a permanent pacemaker today",
+     "role": "do not",
+     "rows": [
+      25,
+      28
+     ],
+     "why": "This follows when no reversible cause is found; two of his medicines may be the cause."
+    },
+    {
+     "t": "Stop digoxin and increase his bisoprolol",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Toxicity from either drug must be considered in a bradycardic patient."
+    },
+    {
+     "t": "Continue both, with temporary pacing",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Pacing alone is not enough without treating the underlying cause."
+    },
+    {
+     "t": "Arrange urgent coronary angiography",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      27
+     ],
+     "why": "Coronary disease is a common cause, but his drugs and lack of chest pain point elsewhere."
+    }
+   ],
+   "idea": "When drug toxicity causes heart block, pacing alone is not enough without treating the underlying cause."
+  },
+  {
+   "id": "hb-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 62-year-old man has an ECG at a well-man check. The PR interval is slightly prolonged. Every P wave is followed by a narrow QRS complex. He has never fainted, runs twice a week and takes no medicines. Pulse is 60 and blood pressure 126/78. Examination and blood tests are normal.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Reassure him: no treatment is needed",
+     "role": "key",
+     "rows": [
+      20,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Refer him for a permanent pacemaker",
+     "role": "do not",
+     "rows": [
+      6,
+      20
+     ],
+     "why": "This is indicated in Mobitz type II block; all his P waves conduct."
+    },
+    {
+     "t": "Give a dose of intravenous atropine",
+     "role": "do not",
+     "rows": [
+      22,
+      20
+     ],
+     "why": "Atropine is for slow rhythms that need treatment, and his block causes no symptoms."
+    },
+    {
+     "t": "Advise him to stop driving and running",
+     "role": "do not",
+     "rows": [
+      29,
+      20
+     ],
+     "why": "The DVLA rule here concerns people with a pacemaker, and his block causes no symptoms."
+    },
+    {
+     "t": "Admit him for temporary pacing",
+     "role": "do not",
+     "rows": [
+      24,
+      20
+     ],
+     "why": "Temporary pacing is for symptomatic complete heart block."
+    }
+   ],
+   "idea": "Heart block that causes no symptoms does not usually need treatment, and first-degree block typically causes none."
+  }
+ ]
+}
