@@ -1,0 +1,33 @@
+# Encephalitis: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-encephalitis, nhs-encephalitis-causes, nhs-encephalitis-symptoms, pmc13650609.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | pmc13650609 | b7.s1 | Encephalitis | is | life-threatening inflammation of the brain tissue, and survivors often have serious lasting problems.
+2 | risk factors | most | core | nhs-encephalitis-causes | b4+b5 | Herpes simplex virus | is | the most common cause of encephalitis.
+2 | risk factors | sometimes | core | nhs-encephalitis-causes | b4+b6+b7 | Viruses that can cause encephalitis | include | varicella zoster, measles, mumps and rubella.
+3 | pathophysiology | rarely | core | nhs-encephalitis-causes | b12+b13+b14+b15 | In encephalitis caused by the immune system, the attack on the brain | can be triggered by | an earlier infection elsewhere or a tumour.
+4 | risk factors | most | core | nhs-encephalitis | b1+b3 | Encephalitis | can affect anyone, but the risk is highest in | the very young and the very old.
+5p | clinical features | often | core | nhs-encephalitis-symptoms | b3+b4+b5+b6+b7 | The first symptoms of encephalitis | can be like flu, with | fever, headache, nausea and vomiting, and aching muscles and joints.
+5p | clinical features | sometimes | core | nhs-encephalitis-symptoms | b3+b9 | The flu-like stage of encephalitis | may be absent, so | serious symptoms can be the first sign.
+6p | clinical features | often | core | nhs-encephalitis | b4+b5+b6+b7+b8+b9+b10+b11 | Serious symptoms of encephalitis | include | confusion, seizures, changed personality or behaviour, difficulty speaking, weakness and loss of consciousness.
+6p | clinical features | often | core | pmc13650609 | b53.s2 | Herpes simplex encephalitis | commonly causes | altered mental state, seizures, fever and aphasia.
+6p | clinical features | should | core | pmc13650609 | b56 | In suspected infectious encephalitis, management | should not rely on | whether a particular feature, such as fever or seizures, is present.
+7 | differential | may | core | nhs-encephalitis-symptoms | b22+b23 | Encephalitis | may also cause | symptoms of meningitis, such as severe headache, dislike of bright light and a stiff neck.
+8,11 | investigations | should | core | pmc13650609 | b247+b248+b249+b250.s1 | An EEG for suspected encephalitis | should be done when | it is unclear whether the cause is psychiatric or organic, or when subtle or non-convulsive seizures are suspected.
+9p | investigations | should | core | pmc13650609 | b136 | Lumbar puncture in suspected encephalitis | should be done | as soon as possible after admission, unless there is a contraindication.
+9p | investigations | always | core | pmc13650609 | b14.s1 | Cerebrospinal fluid from lumbar puncture | is | the cornerstone of testing for encephalitis.
+9p,17 | investigations | should | core | pmc13650609 | b165 | In suspected encephalitis, an early lumbar puncture that gives no diagnosis | should be | repeated a few days later if suspicion continues.
+17 | investigations | may | core | pmc13650609 | b167.s2 | In herpes simplex encephalitis, the first PCR on cerebrospinal fluid, taken early, | may be | negative, with a later PCR positive.
+18 | investigations | may | core | pmc13650609 | b273.s2 | Herpes simplex encephalitis | can present at first with | a normal white cell count in the cerebrospinal fluid, a negative PCR and a normal MRI.
+10p | investigations | should | core | pmc13650609 | b133.s2+b137.s1 | In suspected encephalitis with signs of raised intracranial pressure and possible brain shift, a CT or MRI brain scan | should be done | as soon as possible to look for contraindications to lumbar puncture.
+10p | investigations | should | core | pmc13650609 | b234 | MRI | is preferred over | other brain imaging in suspected infectious encephalitis, and should be done as soon as possible.
+10p | investigations | often | core | pmc13650609 | b221.s2 | On MRI, herpes simplex encephalitis | typically shows | changes on both sides, uneven, in the limbic system, including the medial temporal lobes.
+12p,19p | management | should | core | pmc13650609 | b257.s1 | Suspected encephalitis | should be treated with | intravenous aciclovir as soon as possible.
+12p | management | never | core | pmc13650609 | b133.s2+b137.s2 | Aciclovir for suspected encephalitis | should not be delayed for | imaging or lumbar puncture.
+19p | mechanism | always | core | pmc13650609 | b260.s3 | Aciclovir is started on suspicion of encephalitis because herpes simplex | is | a common cause with high mortality, and early treatment helps.
+13p | monitoring | should | core | pmc13650609 | b255.s2+b288.s2 | Patients treated with aciclovir for encephalitis | need | enough fluid and regular kidney blood tests, because it can harm the kidneys.
+13p | management | may | core | pmc13650609 | b270 | Aciclovir for encephalitis with a low suspicion of herpes simplex | can be stopped only if | a late enough PCR, the cerebrospinal fluid white cell count and the temporal lobes on MRI are all negative or normal.
+14p | management | must | core | pmc13650609 | b344 | Patients with infectious encephalitis and falling consciousness or status epilepticus | need | admission to intensive care.
+14p | management | should | core | pmc13650609 | b331 | In infectious encephalitis without seizures, antiseizure medicine | should not be started | as prevention.
+15 | complications | often | core | nhs-encephalitis | b30+b31+b32+b33+b34+b35+b36 | Common complications of encephalitis | include | memory loss, frequent seizures, personality change, poor concentration and persistent tiredness.
+16 | complications | should | core | pmc13650609 | b353.s1 | Recurrent or worsening symptoms after recent herpes simplex encephalitis | should prompt | testing of cerebrospinal fluid for anti-NMDA receptor antibodies.

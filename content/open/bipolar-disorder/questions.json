@@ -1,0 +1,443 @@
+{
+ "topic": "Bipolar disorder",
+ "writer": "claude",
+ "written": "2026-12-13",
+ "questions": [
+  {
+   "id": "bp-stop-meds",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment and staying well",
+   "stem": "A man with bipolar disorder has felt well for three months on a medicine he takes every day. He asks if he can stop it now.",
+   "task": "What is the right advice?",
+   "options": [
+    {
+     "t": "Keep taking it unless a doctor says to stop",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Stop now, as the mood episode is over",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "People with bipolar disorder should not stop their medicine unless a doctor says so, even if they feel better."
+    },
+    {
+     "t": "Halve the dose by himself each week until it is gone",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Medicine should not be stopped unless a doctor says so, even when feeling better."
+    }
+   ],
+   "idea": "In bipolar disorder, medicine is not stopped unless a doctor says so, even when the person feels better."
+  },
+  {
+   "id": "bp-hypomania",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "High mood",
+   "stem": "A woman with bipolar disorder describes a few days of a mild high: more energy, less need for sleep and racing thoughts, without hallucinations.",
+   "task": "What is this mild high mood called?",
+   "options": [
+    {
+     "t": "Hypomania",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Mania",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Mania is the name for a severe high mood; a mild high is hypomania."
+    },
+    {
+     "t": "A stable time",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      6
+     ],
+     "why": "Stable times are times without symptoms; more energy, less need for sleep and racing thoughts are high mood symptoms."
+    }
+   ],
+   "idea": "A high mood in bipolar disorder is called mania when severe and hypomania when mild."
+  },
+  {
+   "id": "bp-pregnancy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment and staying well",
+   "stem": "A woman with bipolar disorder on long-term medicine tells you she is planning a pregnancy next year.",
+   "task": "What should she do?",
+   "options": [
+    {
+     "t": "Talk to her doctor about her medicines",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Stop all her medicines when she starts trying",
+     "role": "do not",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "Medicine should not be stopped unless a doctor says so; she should talk to her doctor because some medicines are not safe in pregnancy."
+    },
+    {
+     "t": "Carry on as usual and raise it once pregnant",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Some medicines are not safe in pregnancy, so anyone planning a pregnancy should talk to their doctor."
+    }
+   ],
+   "idea": "Some bipolar medicines are not safe in pregnancy, so anyone pregnant or planning a pregnancy should talk to their doctor."
+  },
+  {
+   "id": "bp-sba-ibuprofen",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment and staying well",
+   "stem": "A 59-year-old woman has taken the same dose of lithium for bipolar disorder for eight years, with stable levels. Two weeks after starting one new medicine she is vomiting, unsteady and confused, with a coarse tremor. Her serum lithium is well above the target range.",
+   "task": "Which new medicine is most likely to have caused this?",
+   "options": [
+    {
+     "t": "Ibuprofen",
+     "role": "key",
+     "rows": [
+      26,
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Aspirin",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Unlike NSAIDs such as ibuprofen, aspirin does not reduce lithium clearance."
+    },
+    {
+     "t": "Nifedipine",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      26
+     ],
+     "why": "This can increase lithium clearance, which would lower the level."
+    },
+    {
+     "t": "Theophylline",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      26
+     ],
+     "why": "This can increase lithium clearance, which would lower the level."
+    },
+    {
+     "t": "Acetazolamide",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      26
+     ],
+     "why": "This can increase lithium clearance, which would lower the level."
+    }
+   ],
+   "idea": "NSAIDs reduce lithium clearance, so adding one can lead to lithium intoxication."
+  },
+  {
+   "id": "bp-sba-toxicity",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment and staying well",
+   "stem": "A 71-year-old man on long-term lithium for bipolar disorder has had fever and diarrhoea for three days and has drunk very little. Today he is confused, falling and has a coarse tremor in both hands. A month ago he had only a slight tremor when lifting a cup.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Send blood for an urgent drug level",
+     "role": "key",
+     "rows": [
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Check calcium and parathyroid hormone",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      24
+     ],
+     "why": "Calcium is monitored regularly on lithium; confusion, gross tremor and falls after dehydration need lithium intoxication ruled out."
+    },
+    {
+     "t": "Check thyroid function within a week",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      24
+     ],
+     "why": "TSH is monitored regularly, but hypothyroidism does not explain this sudden illness."
+    },
+    {
+     "t": "Lower the dose and review in a month",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      24
+     ],
+     "why": "Lowering the dose suits a troublesome fine tremor; these signs suggest intoxication, which cannot wait."
+    },
+    {
+     "t": "Explain that tremor is expected",
+     "role": "do not",
+     "rows": [
+      35,
+      24
+     ],
+     "why": "A fine tremor is a common side effect; a gross tremor with confusion and falls suggests intoxication."
+    }
+   ],
+   "idea": "Confusion, gross tremor, ataxia and falls suggest lithium intoxication, which dehydration and fever can bring on."
+  },
+  {
+   "id": "bp-sba-polyuria",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment and staying well",
+   "stem": "A 44-year-old woman with bipolar disorder has taken lithium for three years. She is passing about five litres of pale urine a day and wakes at night to drink. Her glucose, calcium and eGFR are normal, and her urine is very dilute. Her mood is stable.",
+   "task": "What is the most likely mechanism?",
+   "options": [
+    {
+     "t": "Reduced response to antidiuretic hormone",
+     "role": "key",
+     "rows": [
+      30,
+      31
+     ]
+    },
+    {
+     "t": "Scarring of the kidney tubules and interstitium",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      30
+     ],
+     "why": "Lithium can cause this with long-term use, but it lowers the filtration rate, and her eGFR is normal."
+    },
+    {
+     "t": "Excess release of parathyroid hormone",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      30
+     ],
+     "why": "Lithium may raise parathyroid hormone and calcium, but her calcium is normal."
+    },
+    {
+     "t": "Increased thirst during a manic episode",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      30
+     ],
+     "why": "Her mood is stable, and drinking in response to losing dilute urine is typical of lithium."
+    },
+    {
+     "t": "Reduced thyroid hormone production",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      30
+     ],
+     "why": "Lithium raises the risk of hypothyroidism, but that does not explain large volumes of dilute urine."
+    }
+   ],
+   "idea": "Lithium acts on the collecting tubules and reduces the kidney's ability to concentrate urine, which can cause nephrogenic diabetes insipidus."
+  },
+  {
+   "id": "bp-sba-thyroid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment and staying well",
+   "stem": "A 38-year-old woman with bipolar disorder has had no mood episodes since starting lithium two years ago. She is now tired, cold and constipated. Her TSH is 24 mU/L and her free T4 is low. Her lithium level is in range and her kidney function is normal. She is not pregnant.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Start levothyroxine and continue lithium",
+     "role": "key",
+     "rows": [
+      34,
+      22
+     ]
+    },
+    {
+     "t": "Stop lithium today and recheck her TSH",
+     "role": "do not",
+     "rows": [
+      36,
+      34
+     ],
+     "why": "Lithium should not be stopped abruptly, and hypothyroidism is not a reason to stop it."
+    },
+    {
+     "t": "Swap lithium for another mood stabiliser",
+     "role": "do not",
+     "rows": [
+      34,
+      22
+     ],
+     "why": "Hypothyroidism can be managed with levothyroxine, so she need not lose a medicine that is working."
+    },
+    {
+     "t": "Start an antidepressant and continue lithium",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      34
+     ],
+     "why": "Her tiredness is explained by hypothyroidism, and antidepressants can worsen some bipolar disorder."
+    },
+    {
+     "t": "Reduce the lithium dose and recheck later",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      34
+     ],
+     "why": "Dose reduction is used for lithium tremor; she has overt hypothyroidism that needs treating."
+    }
+   ],
+   "idea": "Hypothyroidism on lithium can be managed with levothyroxine and is no reason to stop lithium."
+  },
+  {
+   "id": "bp-sba-calcium",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Treatment and staying well",
+   "stem": "A 56-year-old man has taken lithium for bipolar disorder for 15 years. He has constipation, aching bones and a recent kidney stone. His calcium is 2.84 mmol/L (normal 2.2–2.6) and parathyroid hormone is raised. His lithium level, TSH and eGFR are normal.",
+   "task": "Which complication of lithium is most likely?",
+   "options": [
+    {
+     "t": "Hyperparathyroidism",
+     "role": "key",
+     "rows": [
+      33,
+      34
+     ]
+    },
+    {
+     "t": "Hypothyroidism",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      34
+     ],
+     "why": "Lithium raises the risk of this, and it can cause constipation, but his TSH is normal."
+    },
+    {
+     "t": "Lithium nephropathy",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      33
+     ],
+     "why": "This lowers the filtration rate, but his eGFR is normal."
+    },
+    {
+     "t": "Lithium intoxication",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      33
+     ],
+     "why": "This causes confusion, gross tremor and ataxia; his level is normal."
+    },
+    {
+     "t": "Nephrogenic diabetes insipidus",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      33
+     ],
+     "why": "This causes polyuria and polydipsia; it does not explain raised calcium with raised parathyroid hormone."
+    }
+   ],
+   "idea": "Lithium may raise blood calcium and parathyroid hormone, so calcium should be monitored regularly."
+  },
+  {
+   "id": "bp-sba-lowmood",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Getting a diagnosis",
+   "stem": "A 26-year-old man has had low mood, poor sleep and no interest in his hobbies for six weeks. He has no thoughts of harming himself. Last year he had ten days of unusual energy, slept two hours a night, talked non-stop and spent his savings. He has never been treated.",
+   "task": "What is the most appropriate next step in general practice?",
+   "options": [
+    {
+     "t": "Refer him to a mental health specialist",
+     "role": "key",
+     "rows": [
+      11,
+      12,
+      6
+     ]
+    },
+    {
+     "t": "Start sertraline and review in a few weeks",
+     "role": "do not",
+     "rows": [
+      37,
+      11
+     ],
+     "why": "His past high mood suggests bipolar disorder, where an antidepressant may increase the risk of switching mood."
+    },
+    {
+     "t": "Start lithium and monitor his blood levels",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      11
+     ],
+     "why": "Lithium is the first choice for prevention, but a specialist should assess him and agree the plan first."
+    },
+    {
+     "t": "Advise regular sleep and less caffeine only",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      11
+     ],
+     "why": "These can help keep moods stable, but on their own they leave a possible bipolar disorder unassessed."
+    },
+    {
+     "t": "Arrange a hospital stay under a crisis team",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      11
+     ],
+     "why": "This is for people at risk of harming themselves or others; he has no such risk described."
+    }
+   ],
+   "idea": "Low mood with a past spell of high mood suggests bipolar disorder, which needs assessment by a mental health specialist."
+  }
+ ]
+}

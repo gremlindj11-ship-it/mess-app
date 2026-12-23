@@ -1,0 +1,336 @@
+{
+ "topic": "Oesophageal cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "oesca-sba-firsttest",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding it",
+   "stem": "A 68-year-old man has had six weeks of worsening difficulty swallowing, first with meat and now with soup. He has lost 7 kg. He has taken omeprazole for reflux for many years. Examination shows recent weight loss but no palpable neck nodes. His haemoglobin is 118 g/L.",
+   "task": "Which investigation should be done first?",
+   "options": [
+    {
+     "t": "Endoscopy with biopsies",
+     "role": "key",
+     "rows": [
+      26,
+      24
+     ]
+    },
+    {
+     "t": "Barium swallow",
+     "role": "elsewhere",
+     "rows": [
+      53,
+      26
+     ],
+     "why": "It can show narrowing, but it can rarely tell primary achalasia from a small tumour, and it gives no tissue."
+    },
+    {
+     "t": "Oesophageal manometry",
+     "role": "elsewhere",
+     "rows": [
+      53,
+      26
+     ],
+     "why": "It assesses motility disorders such as achalasia; other causes, especially cancer, should be excluded first."
+    },
+    {
+     "t": "Whole-body FDG PET-CT",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      26
+     ],
+     "why": "It looks for distant spread once cancer has been diagnosed."
+    },
+    {
+     "t": "Endoscopic ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      26
+     ],
+     "why": "It is used for T staging once cancer has been diagnosed."
+    }
+   ],
+   "idea": "Everyone referred for dysphagia should first have an upper gastrointestinal endoscopy with mucosal biopsies, especially to exclude oesophageal cancer."
+  },
+  {
+   "id": "oesca-sba-occultmets",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Staging it",
+   "stem": "A 63-year-old woman has biopsy-proven adenocarcinoma of the lower oesophagus. Contrast-enhanced CT shows no metastases, and she is fit enough for major surgery. The team wants to look for distant spread that CT may have missed.",
+   "task": "Which test is most sensitive for this purpose?",
+   "options": [
+    {
+     "t": "Whole-body FDG PET-CT",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Endoscopic ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "It is better for T staging and locoregional disease, not distant metastases."
+    },
+    {
+     "t": "Repeat gastroscopy",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      29
+     ],
+     "why": "It looks inside the oesophagus and stomach, and the diagnosis has already been made."
+    },
+    {
+     "t": "Oesophageal manometry",
+     "role": "elsewhere",
+     "rows": [
+      53,
+      29
+     ],
+     "why": "It assesses motility, for example in suspected achalasia; it does not look for spread."
+    },
+    {
+     "t": "HER2 testing of the biopsy",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      29
+     ],
+     "why": "It may guide treatment, but it does not show where the cancer has spread."
+    }
+   ],
+   "idea": "In staging oesophageal adenocarcinoma, FDG PET-CT is the most sensitive imaging for distant metastases."
+  },
+  {
+   "id": "oesca-sba-fistula",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When cure is not possible",
+   "stem": "A 71-year-old man with advanced oesophageal cancer has become more breathless over two weeks. His swallowing is worse, and he coughs violently each time he drinks. Temperature is 38.1°C and there are crackles at the right base. He has had no bleeding.",
+   "task": "Which complication best explains these features?",
+   "options": [
+    {
+     "t": "Oesophagorespiratory fistula",
+     "role": "key",
+     "rows": [
+      46,
+      45,
+      47
+     ]
+    },
+    {
+     "t": "Aortic fistula",
+     "role": "elsewhere",
+     "rows": [
+      48,
+      46
+     ],
+     "why": "An aortic fistula threatens massive arterial bleeding, which he has not had."
+    },
+    {
+     "t": "Tumour-related dysmotility",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      46
+     ],
+     "why": "It can cause dysphagia, but coughing linked to drinking with breathlessness points to a fistula."
+    },
+    {
+     "t": "Lung metastases",
+     "role": "elsewhere",
+     "rows": [
+      49,
+      46
+     ],
+     "why": "The lungs are a site of spread, but coughing with each drink is highly suggestive of a fistula."
+    },
+    {
+     "t": "Cancer-related cachexia",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      46
+     ],
+     "why": "Cachexia is linked with malnutrition; it does not explain coughing with each drink."
+    }
+   ],
+   "idea": "In oesophageal cancer, worsening dysphagia and breathlessness with coughing linked to eating and drinking is highly suggestive of an oesophagorespiratory fistula."
+  },
+  {
+   "id": "oesca-sba-stent",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When cure is not possible",
+   "stem": "An 84-year-old woman with adenocarcinoma of the oesophagus and multiple liver metastases can now swallow only sips of water. She is frail and spends most of the day in bed. Her prognosis is thought to be a few weeks. She would like to be able to eat soft food again as soon as possible.",
+   "task": "What is the most appropriate treatment for her dysphagia?",
+   "options": [
+    {
+     "t": "Covered self-expandable metallic stent",
+     "role": "key",
+     "rows": [
+      41,
+      40
+     ]
+    },
+    {
+     "t": "Palliative external beam radiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      41
+     ],
+     "why": "It is a common option, but more appropriate for patients with a longer life expectancy."
+    },
+    {
+     "t": "Two-stage (Ivor Lewis) oesophagectomy",
+     "role": "do not",
+     "rows": [
+      40,
+      39
+     ],
+     "why": "With distant metastases, treatment should have palliative intent."
+    },
+    {
+     "t": "Perioperative FLOT and surgical resection",
+     "role": "do not",
+     "rows": [
+      34,
+      40
+     ],
+     "why": "This is for locally advanced, resectable cancer, not metastatic disease."
+    },
+    {
+     "t": "Endoscopic mucosal resection of the tumour",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      41
+     ],
+     "why": "This is typically reserved for superficial cancers with a low risk of lymph node metastasis."
+    }
+   ],
+   "idea": "For immediate relief of dysphagia in oesophageal cancer, the first option is generally a covered self-expandable metallic stent."
+  },
+  {
+   "id": "oesca-sba-alcohol",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What raises the risk of each type",
+   "stem": "A 66-year-old white man has progressive dysphagia. Endoscopy shows a tumour in the middle third of the oesophagus, and biopsy confirms squamous cell carcinoma. He has a hiatus hernia and long-standing reflux, his BMI is 34 kg/m², and he drinks about 60 units a week. He has never smoked.",
+   "task": "Which part of his history most clearly raised his risk of this cancer?",
+   "options": [
+    {
+     "t": "Heavy alcohol intake",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Raised body mass index",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "This is frequently linked to a higher risk of adenocarcinoma but a lower risk of squamous cell carcinoma."
+    },
+    {
+     "t": "Long-standing acid reflux",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      14
+     ],
+     "why": "This is the strongest known risk factor for adenocarcinoma, not the type he has."
+    },
+    {
+     "t": "Hiatus hernia",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      14
+     ],
+     "why": "This is associated with a higher risk of Barrett's oesophagus and adenocarcinoma."
+    },
+    {
+     "t": "White ethnicity",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      14
+     ],
+     "why": "This is associated with a higher risk of Barrett's oesophagus and adenocarcinoma."
+    }
+   ],
+   "idea": "Drinking alcohol increases the risk of oesophageal squamous cell carcinoma but not adenocarcinoma."
+  },
+  {
+   "id": "oesca-sba-mucosal",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Treatment aimed at cure",
+   "stem": "A 59-year-old man with Barrett's oesophagus has a small raised lesion at endoscopy. Biopsies show a well-differentiated adenocarcinoma. Staging shows that it invades only the mucosa, with no lymph node or distant spread. He is otherwise well.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Endoscopic mucosal resection",
+     "role": "key",
+     "rows": [
+      32,
+      33
+     ]
+    },
+    {
+     "t": "Two-stage oesophagectomy",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      39
+     ],
+     "why": "Lymph node metastasis is rare at this depth, which supports local treatment rather than oesophagectomy."
+    },
+    {
+     "t": "Perioperative FLOT and surgery",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      33
+     ],
+     "why": "This is generally recommended for locally advanced, resectable adenocarcinoma."
+    },
+    {
+     "t": "Definitive chemoradiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      33
+     ],
+     "why": "This is an alternative in locally advanced disease when surgery is not suitable."
+    },
+    {
+     "t": "Self-expandable metallic stent",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      32
+     ],
+     "why": "This relieves dysphagia; it does not remove an early cancer."
+    }
+   ],
+   "idea": "Endoscopic treatments are typically reserved for superficial oesophageal cancers with a low risk of lymph node metastasis."
+  }
+ ]
+}

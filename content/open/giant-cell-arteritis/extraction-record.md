@@ -1,0 +1,7 @@
+Writer: Claude, 2026-12-09
+
+# giant cell arteritis: extraction record
+
+Claude wrote these statements from saved open sources (see each row's source_id and quote) and therefore cannot check them. Gemini and Qwen (or their stand-ins) check them; see factcheck.*.csv and consensus.csv.
+
+- Rows added by Claude, 22 Dec 2026: 16-32. Claude wrote these rows and therefore cannot check them. Sources: pmc9927059 (advances in diagnostics and management) and pmc9792614 (current developments), both CC BY 4.0. Left out on purpose: starting tocilizumab in every suspected case (pmc9792614), because that is not usual UK practice; test accuracy figures and steroid doses. The first review says there is not good enough evidence for adding low-dose aspirin, while the agreed NHS row 14 says other medicines may include it; no new row was written on aspirin.

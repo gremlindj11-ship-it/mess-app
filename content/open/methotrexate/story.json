@@ -1,0 +1,163 @@
+{
+  "topic": "Methotrexate",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how methotrexate blocks folate, safe dosing, marrow and liver toxicity, the co-trimoxazole interaction, pregnancy, monitoring and folinic acid rescue.",
+  "not_covered": "The gaps list doses, how often blood is tested, lung toxicity and high-dose cancer treatment.",
+  "idea": "Methotrexate blocks folate metabolism; anything that adds to that block or slows its renal excretion can cause toxicity.",
+  "idea_rows": [
+    3,
+    16,
+    20
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Methotrexate is a DMARD and an immunosuppressant, which works by calming the immune system or changing the way it responds.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It inhibits dihydrofolate reductase, which prevents dihydrofolate being converted to tetrahydrofolate."
+        },
+        {
+          "row": 4,
+          "short": "How low doses work in rheumatoid arthritis is not fully understood. One proposed mechanism is release of adenosine, which calms T lymphocytes."
+        }
+      ]
+    },
+    {
+      "h": "When and how it is taken",
+      "bridge": "Methotrexate is used for autoimmune conditions such as rheumatoid arthritis and psoriasis, and for some cancers.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Accidental overdose, from taking weekly methotrexate more often than prescribed, can be fatal."
+        },
+        {
+          "row": 8,
+          "short": "Prescribers should agree the day of the week with the patient and write it in full on the prescription."
+        },
+        {
+          "row": 9,
+          "short": "Folic acid or folinic acid may be prescribed to reduce side effects, and is taken on a different day from methotrexate."
+        }
+      ]
+    },
+    {
+      "h": "Side effects and why",
+      "bridge": "Side effects of methotrexate include nausea or vomiting, tiredness, headache, diarrhoea, loss of appetite and skin that is more sensitive to sunlight.",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Overdose can cause low blood counts and gut reactions such as mucositis, mouth ulcers and bleeding."
+        },
+        {
+          "row": 13,
+          "short": "A serious blood problem can show as easy bruising or bleeding, a sudden sore throat or a high temperature."
+        },
+        {
+          "row": 14,
+          "short": "Rises in liver enzymes are usually transient, but should alert the doctor to possible liver toxicity."
+        },
+        {
+          "row": 11,
+          "short": "Photosensitivity reactions can occur with low and high doses, so patients should protect themselves from the sun."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Methotrexate may not be suitable for people with liver, blood or severe kidney problems, a stomach ulcer or a recent live vaccine.",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Co-trimoxazole is one of the most dangerous interactions: both drugs block folate metabolism, and it reduces renal excretion of methotrexate."
+        },
+        {
+          "row": 21,
+          "short": "NSAIDs, diuretics, some antibiotics, diabetes medicines and medicines that reduce stomach acid may not mix well with it."
+        },
+        {
+          "row": 17,
+          "short": "It can affect how a baby develops, so it is used in pregnancy only if a specialist recommends it."
+        },
+        {
+          "row": 18,
+          "short": "People who could get pregnant should use contraception during treatment and for a period after stopping."
+        },
+        {
+          "row": 19,
+          "short": "It is not used in people who are breastfeeding."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and advice",
+      "bridge": "People taking methotrexate need regular tests to monitor their blood, kidneys and liver.",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Alcohol should not be drunk, because it can increase the risk of liver damage."
+        },
+        {
+          "row": 27,
+          "short": "People should have the vaccinations they are offered, but tell the person giving them, as some vaccines may not be suitable."
+        },
+        {
+          "row": 28,
+          "short": "They need plenty of fluids to avoid dehydration."
+        }
+      ]
+    },
+    {
+      "h": "Toxicity",
+      "bridge": "Folate deficiency, older age, poor kidney function and other folate inhibitors all predispose to methotrexate toxicity.",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Methotrexate is excreted mainly by the kidneys, through glomerular filtration and active tubular excretion."
+        },
+        {
+          "row": 26,
+          "short": "A serum methotrexate level should not be used to rule out toxicity from low-dose treatment."
+        },
+        {
+          "row": 25,
+          "short": "Folinic acid is the cornerstone of treatment for severe toxicity, because it bypasses the block of dihydrofolate reductase."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Methotrexate",
+          "url": "https://www.nhs.uk/medicines/methotrexate/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Weekly methotrexate taken every day by mistake can be fatal.",
+    "Co-trimoxazole and methotrexate are a dangerous combination.",
+    "Folinic acid treats severe methotrexate toxicity, and a low drug level does not rule toxicity out."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and dose changes in kidney disease"
+    },
+    {
+      "t": "How often blood tests are done"
+    },
+    {
+      "t": "Lung toxicity from methotrexate"
+    },
+    {
+      "t": "High-dose treatment for cancer"
+    }
+  ]
+}

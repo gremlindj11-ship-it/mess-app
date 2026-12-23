@@ -1,0 +1,337 @@
+{
+ "topic": "Croup",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "croup-sba-epiglottitis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Croup or something else",
+   "stem": "A 5-year-old boy who has had no vaccines has been unwell since this morning with fever and a very sore throat. He looks toxic, sits upright leaning forward, and saliva runs from his mouth. His voice is muffled. He has no cough.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Epiglottitis",
+     "role": "key",
+     "rows": [
+      33,
+      32,
+      31
+     ]
+    },
+    {
+     "t": "Croup",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      11
+     ],
+     "why": "Nearly all children with croup have a cough; sore throat and drooling point to epiglottitis."
+    },
+    {
+     "t": "Whooping cough",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      33
+     ],
+     "why": "Whooping cough causes bouts of coughing, which he does not have."
+    },
+    {
+     "t": "Bronchiolitis",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      33
+     ],
+     "why": "Bronchiolitis causes cold-like symptoms, wheezing and fast breathing, not drooling with a muffled voice."
+    },
+    {
+     "t": "Laryngeal foreign body",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      33
+     ],
+     "why": "This causes stridor and a voice change, but fever, a toxic look and sore throat fit epiglottitis."
+    }
+   ],
+   "idea": "Children with epiglottitis usually have a toxic appearance, fever, difficulty swallowing and sore throat, and may sit leaning forward, drool and have a muffled voice."
+  },
+  {
+   "id": "croup-sba-adrenaline",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 2-year-old girl has had a runny nose for two days and a barking cough since last night. She has stridor at rest and marked chest wall retractions. She is alert and has no drooling. Oral dexamethasone has just been given.",
+   "task": "Which additional treatment is most appropriate now?",
+   "options": [
+    {
+     "t": "Nebulised adrenaline",
+     "role": "key",
+     "rows": [
+      27,
+      26
+     ]
+    },
+    {
+     "t": "Intravenous antibiotics",
+     "role": "do not",
+     "rows": [
+      29,
+      16
+     ],
+     "why": "Bacterial causes of croup are rare, and accepted algorithms regard additional antibiotics as unnecessary."
+    },
+    {
+     "t": "Repeat dexamethasone",
+     "role": "do not",
+     "rows": [
+      23,
+      27
+     ],
+     "why": "A single dose is generally considered sufficient; moderate to severe obstruction calls for nebulised adrenaline."
+    },
+    {
+     "t": "Upright rest at home",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      26
+     ],
+     "why": "Home care suits confirmed mild croup, not a child with this much obstruction."
+    },
+    {
+     "t": "Discharge corticosteroids",
+     "role": "do not",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "Accepted algorithms regard corticosteroids as discharge medicines as unnecessary, and she is not ready to go home."
+    }
+   ],
+   "idea": "In acute viral croup, nebulised adrenaline is recommended for moderate to severe upper airway obstruction."
+  },
+  {
+   "id": "croup-sba-mild",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 3-year-old boy has a hoarse voice and a barking cough that began overnight after two days of a cold. He is playing in the clinic, with no stridor at rest, no retractions and normal air entry. The doctor diagnoses mild croup.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Oral dexamethasone",
+     "role": "key",
+     "rows": [
+      26,
+      25,
+      23
+     ]
+    },
+    {
+     "t": "Nebulised adrenaline",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      26
+     ],
+     "why": "This is advised from moderate disease; in mild croup it does not give sustained benefit."
+    },
+    {
+     "t": "Oral antibiotics",
+     "role": "do not",
+     "rows": [
+      29,
+      16
+     ],
+     "why": "Bacterial causes are rare, and accepted algorithms regard additional antibiotics as unnecessary."
+    },
+    {
+     "t": "Intramuscular dexamethasone",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "This route can be used, but the oral route is preferred for children with mild croup."
+    },
+    {
+     "t": "Fluids and comfort alone",
+     "role": "do not",
+     "rows": [
+      23,
+      30
+     ],
+     "why": "These help at home, but corticosteroids are the mainstay for all patients with croup."
+    }
+   ],
+   "idea": "Accepted algorithms recommend a corticosteroid alone for mild croup, and the oral route is preferred."
+  },
+  {
+   "id": "croup-sba-foreignbody",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Croup or something else",
+   "stem": "An 11-month-old girl suddenly coughed and gagged while playing with small beads. She then developed stridor and was treated for croup with dexamethasone and nebulised adrenaline. She improved, but the stridor has returned. She has no fever or runny nose.",
+   "task": "Which diagnosis best explains her illness?",
+   "options": [
+    {
+     "t": "Laryngeal foreign body",
+     "role": "key",
+     "rows": [
+      38,
+      37
+     ]
+    },
+    {
+     "t": "Epiglottitis",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      38
+     ],
+     "why": "Epiglottitis usually causes fever and a toxic appearance; she has a sudden onset while playing with small objects."
+    },
+    {
+     "t": "Viral croup",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      38
+     ],
+     "why": "Croup usually follows a few days of cold-like symptoms, which she did not have."
+    },
+    {
+     "t": "Deep neck infection",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      38
+     ],
+     "why": "This is considered with severe sore throat or prolonged illness; her sudden onset without fever fits a foreign body."
+    },
+    {
+     "t": "Whooping cough",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      38
+     ],
+     "why": "Whooping cough causes bouts of coughing; it does not fit sudden stridor after gagging."
+    }
+   ],
+   "idea": "A foreign body in the larynx can cause stridor that improves for a time with croup treatment."
+  },
+  {
+   "id": "croup-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How the airway narrows",
+   "stem": "A 2-year-old boy has a barking cough, hoarse voice and a high-pitched noise on breathing in, two days after a cold began. He is drinking normally and does not have a sore throat. Viral croup is diagnosed.",
+   "task": "What best explains the noise when he breathes in?",
+   "options": [
+    {
+     "t": "Subglottic narrowing and oedema",
+     "role": "key",
+     "rows": [
+      12,
+      13
+     ]
+    },
+    {
+     "t": "Swelling around the epiglottis",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      32
+     ],
+     "why": "Epiglottitis usually causes sore throat, difficulty swallowing and a toxic appearance."
+    },
+    {
+     "t": "Pus collecting behind the pharynx",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      35
+     ],
+     "why": "A retropharyngeal abscess is another cause to consider, but it is not how viral croup causes stridor."
+    },
+    {
+     "t": "Bacterial infection of the trachea",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      16
+     ],
+     "why": "Bacterial tracheitis is a separate condition; bacterial causes of croup are rare."
+    },
+    {
+     "t": "A fixed structural airway lesion",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      12
+     ],
+     "why": "Structural lesions such as subglottic stenosis are separate causes; viral croup narrows the airway by inflammation."
+    }
+   ],
+   "idea": "Croup narrows the laryngeal lumen and subglottic region, leading to airway inflammation and oedema."
+  },
+  {
+   "id": "croup-sba-airway",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it is an emergency",
+   "stem": "A 4-year-old girl is brought to the emergency department with fever, a severe sore throat, drooling and a muffled voice. She is sitting upright and leaning forward on her mother's lap. The team suspects epiglottitis.",
+   "task": "What is the most appropriate first action?",
+   "options": [
+    {
+     "t": "Keep her comfortable and call for airway support",
+     "role": "key",
+     "rows": [
+      34,
+      31
+     ]
+    },
+    {
+     "t": "Examine her throat with a tongue depressor and torch",
+     "role": "do not",
+     "rows": [
+      34
+     ],
+     "why": "Manipulation of the throat should be kept to a minimum in possible epiglottitis."
+    },
+    {
+     "t": "Lie her flat to obtain a frontal neck radiograph first",
+     "role": "do not",
+     "rows": [
+      34,
+      39
+     ],
+     "why": "She should stay in a position of comfort, and subglottic narrowing on this film is not specific."
+    },
+    {
+     "t": "Take a throat swab to identify the bacterium involved",
+     "role": "do not",
+     "rows": [
+      34
+     ],
+     "why": "Airway management comes first, with minimal manipulation of the throat."
+    },
+    {
+     "t": "Give oral dexamethasone and observe her for an hour",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      34
+     ],
+     "why": "Dexamethasone is the mainstay in croup; possible epiglottitis needs airway management first."
+    }
+   ],
+   "idea": "A patient with possible epiglottitis should stay in a position of comfort, with airway management as the first step and minimal manipulation of the throat."
+  }
+ ]
+}
