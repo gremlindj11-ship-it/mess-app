@@ -1,0 +1,427 @@
+{
+ "topic": "Acute kidney injury",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "aki-silent",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Often silent",
+   "stem": "A 70-year-old in hospital after surgery feels well, but routine bloods show his creatinine is well above his usual level.",
+   "task": "What is the most accurate interpretation?",
+   "options": [
+    {
+     "t": "Possible AKI, even without symptoms",
+     "role": "key",
+     "rows": [
+      5,
+      8
+     ]
+    },
+    {
+     "t": "Nothing, as he has no symptoms",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Many people with acute kidney injury have no symptoms, particularly when it is mild."
+    },
+    {
+     "t": "Kidney disease he was born with",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "A creatinine above the person's usual value indicates worse kidney function, as in acute kidney injury."
+    }
+   ],
+   "idea": "Many people with acute kidney injury have no symptoms; diagnosis uses a blood test for creatinine, and a level above the usual value means worse function."
+  },
+  {
+   "id": "aki-dialysis",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treat the cause",
+   "stem": "A woman with severe acute kidney injury needs dialysis. She asks if it will be for life.",
+   "task": "Which answer is most accurate?",
+   "options": [
+    {
+     "t": "Usually days or weeks, till recovery",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Yes, dialysis is lifelong once started",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Dialysis for severe AKI is usually for just days or weeks until the kidneys recover."
+    },
+    {
+     "t": "Only until her blood pressure settles",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Dialysis helps clean the blood, usually for days or weeks until the kidneys recover."
+    }
+   ],
+   "idea": "Severe acute kidney injury may require dialysis, usually for just days or weeks until the kidneys recover."
+  },
+  {
+   "id": "aki-urgent",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Often silent",
+   "stem": "A man is passing much less urine than usual, is very thirsty and his ankles are swollen.",
+   "task": "What should he do?",
+   "options": [
+    {
+     "t": "Urgent GP appointment or NHS 111",
+     "role": "key",
+     "rows": [
+      7,
+      6
+     ]
+    },
+    {
+     "t": "Drink less to rest the kidneys",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Someone who may have acute kidney injury symptoms should seek an urgent GP appointment or NHS 111."
+    },
+    {
+     "t": "Wait a fortnight and see if it passes",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Possible AKI symptoms need an urgent GP appointment or NHS 111."
+    }
+   ],
+   "idea": "A person who may have acute kidney injury symptoms, such as much less urine, marked thirst or swollen feet, should seek an urgent GP appointment or NHS 111."
+  },
+  {
+   "id": "aki-sba-retention",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the cause",
+   "stem": "A 79-year-old man is brought to hospital drowsy after two days of dribbling urine. He has had a poor stream for a year. His blood pressure is 158/84 mmHg and he is not dehydrated. There is a smooth, dull swelling from his pubis to his umbilicus. His creatinine is 480 µmol/L, having been 92 µmol/L in the summer. His potassium is 5.4 mmol/L.",
+   "task": "What is the most appropriate immediate management?",
+   "options": [
+    {
+     "t": "Bladder catheterisation",
+     "role": "key",
+     "rows": [
+      12,
+      31
+     ]
+    },
+    {
+     "t": "Intravenous furosemide",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Diuretics are kept for volume overload. His urine cannot drain."
+    },
+    {
+     "t": "Rapid intravenous fluids",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "Fluids suit prerenal injury from low volume. He is not dehydrated and has an obstruction."
+    },
+    {
+     "t": "Urgent haemodialysis",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      36
+     ],
+     "why": "Dialysis can wait while a reversible cause is treated, and he has no urgent indication."
+    },
+    {
+     "t": "Kidney biopsy",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "Biopsy looks for disease within the kidney. His full bladder explains the injury."
+    }
+   ],
+   "idea": "Benign prostatic hyperplasia is the most common cause of obstruction in older men, and a catheter drains the bladder."
+  },
+  {
+   "id": "aki-sba-medicines",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treat the cause",
+   "stem": "A 74-year-old woman with high blood pressure has had vomiting and diarrhoea for three days. She takes ramipril, furosemide, atorvastatin and paracetamol. Her mouth is dry, pulse 104 beats per minute and blood pressure 94/58 mmHg. Her creatinine is 212 µmol/L, having been 88 µmol/L. Urine dipstick is normal and ultrasound shows no obstruction. Intravenous fluid is started.",
+   "task": "Which change to her medicines is most appropriate?",
+   "options": [
+    {
+     "t": "Pause ramipril and furosemide",
+     "role": "key",
+     "rows": [
+      21,
+      12
+     ]
+    },
+    {
+     "t": "Pause atorvastatin and paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "These are not the medicines reducing her circulating volume and kidney blood flow."
+    },
+    {
+     "t": "Double furosemide until urine output rises",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Diuretics should not be used for low urine output without overload, and she is dehydrated."
+    },
+    {
+     "t": "Replace ramipril with candesartan",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Angiotensin receptor blockers can reduce filtration in the same way."
+    },
+    {
+     "t": "Add ibuprofen for abdominal cramps",
+     "role": "do not",
+     "rows": [
+      3,
+      28
+     ],
+     "why": "NSAIDs are a recognised cause of acute kidney injury."
+    }
+   ],
+   "idea": "Diuretics and ACE inhibitors can reduce circulating volume, kidney blood flow and filtration, so they add to prerenal injury."
+  },
+  {
+   "id": "aki-sba-longlie",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Kidneys that suddenly struggle",
+   "stem": "An 81-year-old man is found on his kitchen floor, where he had lain for about 20 hours. His thigh is swollen and tender. His urine is dark brown. Dipstick is strongly positive for blood, but microscopy shows no red cells. His creatinine is 310 µmol/L and creatine kinase is very high. His bladder is empty on scanning.",
+   "task": "What best explains his kidney injury?",
+   "options": [
+    {
+     "t": "Muscle proteins damaging the tubules",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Immune complexes inflaming the glomeruli",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "Glomerulonephritis causes blood and protein in the urine. Microscopy shows no red cells."
+    },
+    {
+     "t": "Drug allergy inflaming the interstitium",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "This usually follows a medicine. The swollen thigh and creatine kinase point to muscle breakdown."
+    },
+    {
+     "t": "Prostate enlargement blocking the outflow",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      33
+     ],
+     "why": "Obstruction is common in older men, but his bladder is empty."
+    },
+    {
+     "t": "Emboli blocking the small renal arteries",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      27
+     ],
+     "why": "Vascular disease can reduce kidney blood flow, but would not explain the creatine kinase."
+    }
+   ],
+   "idea": "In rhabdomyolysis, myoglobin released from muscle is filtered and blocks and damages the tubules."
+  },
+  {
+   "id": "aki-sba-interstitial",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 62-year-old woman feels tired three weeks after starting omeprazole for indigestion. She has a faint widespread rash and a temperature of 37.9°C. Her blood pressure is 128/74 mmHg and she is well hydrated. Her creatinine is 246 µmol/L, having been 71 µmol/L. Urine shows white cells, no red cells and a trace of protein. Urine culture is negative and ultrasound is normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Acute interstitial nephritis",
+     "role": "key",
+     "rows": [
+      28,
+      29
+     ]
+    },
+    {
+     "t": "Acute glomerulonephritis",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This is characterised by blood and protein in the urine with high blood pressure. She has neither pattern."
+    },
+    {
+     "t": "Prerenal kidney injury",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      22
+     ],
+     "why": "This follows poor blood flow to the kidneys. She is well hydrated with a normal blood pressure."
+    },
+    {
+     "t": "Acute tubular necrosis",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This mainly follows poor blood supply, sepsis or toxins. She has had none of these."
+    },
+    {
+     "t": "Obstruction of the urinary tract",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      34
+     ],
+     "why": "Imaging is used to detect obstruction, and her ultrasound is normal."
+    }
+   ],
+   "idea": "Acute interstitial nephritis is most often caused by medicines, most commonly proton pump inhibitors, NSAIDs and some antibiotics."
+  },
+  {
+   "id": "aki-sba-dialysis",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Treat the cause",
+   "stem": "A 70-year-old man in intensive care has acute kidney injury from sepsis. He has passed almost no urine for a day despite good blood pressure. He is now breathless with pulmonary oedema that has not improved with high-dose furosemide. His potassium is 6.9 mmol/L and remains high after repeated medical treatment.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Start kidney replacement therapy",
+     "role": "key",
+     "rows": [
+      35,
+      36
+     ]
+    },
+    {
+     "t": "Give a further fluid challenge",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Excess fluid worsens outcomes in acute kidney injury, and he already has pulmonary oedema."
+    },
+    {
+     "t": "Continue furosemide by infusion",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Diuretics are used for overload, but high doses have already failed and his potassium remains high."
+    },
+    {
+     "t": "Wait for his kidneys to recover",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "Waiting is reasonable in a stable person with reversible causes under control. He is deteriorating."
+    },
+    {
+     "t": "Arrange an urgent kidney biopsy",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Sepsis is a likely cause of tubular necrosis. A biopsy would not treat his overload or potassium."
+    }
+   ],
+   "idea": "Volume overload and electrolyte disturbance are common indications for dialysis, which can be delayed only if the person is stable."
+  },
+  {
+   "id": "aki-sba-onekidney",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 45-year-old man has severe left loin pain. CT shows a stone completely blocking his left ureter, with swelling of the left kidney. He has no fever. He is surprised to hear that his creatinine is 78 µmol/L, the same as last year, because he has been told that the left kidney is blocked.",
+   "task": "What best explains his normal creatinine?",
+   "options": [
+    {
+     "t": "His other kidney is working normally",
+     "role": "key",
+     "rows": [
+      32
+     ]
+    },
+    {
+     "t": "The blocked kidney is still filtering normally",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      33
+     ],
+     "why": "Complete obstruction stops drainage. The normal result comes from the unblocked side."
+    },
+    {
+     "t": "Creatinine is unaffected by obstruction",
+     "role": "do not",
+     "rows": [
+      8,
+      32
+     ],
+     "why": "Creatinine rises when both kidneys, or a single working kidney, are obstructed."
+    },
+    {
+     "t": "The stone is letting some urine past",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "Partial obstruction can allow urine flow, but CT shows a complete blockage."
+    },
+    {
+     "t": "Fluid intake is diluting his creatinine",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      32
+     ],
+     "why": "Creatinine reflects how well the kidneys clear it. His other kidney explains the result."
+    }
+   ],
+   "idea": "Creatinine usually stays normal when only one of two kidneys is obstructed."
+  }
+ ]
+}

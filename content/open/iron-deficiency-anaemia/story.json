@@ -1,0 +1,76 @@
+{
+  "topic": "Iron deficiency anaemia",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers why iron runs low, common causes including bleeding from the gut, symptoms, blood tests and their limits, iron tablets and food, and why it should be treated.",
+  "not_covered": "The gaps list how long iron tablets are taken and how common it is in children (held by the figures check).",
+  "idea": "Iron deficiency anaemia results from too little iron, often due to blood loss or pregnancy, and is treated with iron tablets and foods rich in iron.",
+  "idea_rows": [2],
+  "steps": [
+    {
+      "h": "Too little iron",
+      "section": "Pathophysiology",
+      "pts": [{ "row": 2 }]
+    },
+    {
+      "h": "Where the iron goes",
+      "bridge": "Heavy periods and pregnancy are very common causes of iron deficiency anaemia.",
+      "pts": [
+        { "row": 13, "short": "Heavy periods and pregnancy are very common causes of iron deficiency anaemia; in pregnancy it most often results from insufficient dietary iron." },
+        { "row": 14, "short": "Gut bleeding is another common cause: NSAIDs, gastric ulcers, bowel or oesophageal inflammation, haemorrhoids and, less commonly, bowel or gastric cancer." }
+      ]
+    },
+    {
+      "h": "Symptoms",
+      "bridge": "Iron deficiency anaemia can cause fatigue and low energy, breathlessness, noticeable heartbeats, skin paler than usual and headaches.",
+      "section": "Presentation",
+      "pts": [
+        { "row": 3 },
+        { "row": 4, "short": "Less common: tinnitus, altered taste, itching, sore tongue, hair shedding, pica (e.g. paper or ice), dysphagia, mouth-corner ulcers, spoon-shaped nails and restless legs." }
+      ]
+    },
+    {
+      "h": "Blood tests",
+      "bridge": "A GP investigating possible iron deficiency anaemia usually requests a full blood count.",
+      "section": "Investigations",
+      "pts": [
+        { "row": 5 },
+        { "row": 6, "short": "If the reason for anaemia is unclear, a GP may arrange tests for the cause, such as a faecal immunochemical test for blood in stool, or refer to a specialist." },
+        { "row": 16 },
+        { "row": 17, "short": "Transferrin saturation is less affected by inflammation, so it may be more accurate and reliable than ferritin, particularly with heightened inflammation." },
+        { "row": 20, "short": "Soluble transferrin receptor rises in iron deficiency. Ferritin is low in iron deficiency but normal or high in anaemia of chronic disease." }
+      ]
+    },
+    {
+      "h": "Treatment",
+      "bridge": "Some people taking iron tablets experience constipation or diarrhoea, abdominal pain, heartburn, nausea or darker stools.",
+      "section": "Management",
+      "pts": [
+        { "row": 8, "short": "Iron tablets can cause constipation or diarrhoea, abdominal pain, heartburn, nausea or darker stools; taking them with or soon after food can reduce this." },
+        { "row": 11, "short": "If diet contributes, eat more iron-rich foods: dark-green leafy vegetables, iron-fortified bread or cereals, meat, dried fruits and pulses; a dietitian may help." },
+        { "row": 9 },
+        { "row": 10 }
+      ]
+    },
+    {
+      "h": "Why treat it",
+      "bridge": "Untreated iron deficiency anaemia can increase risk of illness or infection because iron deficiency affects the immune system.",
+      "section": "Complications",
+      "pts": [
+        { "row": 15, "short": "Untreated iron deficiency anaemia raises the risk of infection, heart or lung complications such as tachycardia or heart failure, and complications in pregnancy and birth." }
+      ],
+      "read_more": [{ "t": "NHS: Iron deficiency anaemia", "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/" }]
+    }
+  ],
+  "remember": [
+    "Iron deficiency anaemia results from too little iron, often due to blood loss or pregnancy.",
+    "Ferritin is usually used as the reference test for iron stores, but inflammation or infection typically produces misleadingly normal or high levels.",
+    "Iron tablets should be kept away from children because an overdose can kill a young child."
+  ],
+  "moves": [{ "move": "cause first", "step": 1 }],
+  "gaps": [
+    { "t": "How long iron tablets are taken" },
+    { "t": "How common it is in children" }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+ "topic": "Neutropenic sepsis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "neut-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First antibiotic",
+   "stem": "A 61-year-old man with acute myeloid leukaemia feels shivery 11 days after intensive chemotherapy. His temperature is 38.6 °C, blood pressure 124/76 mmHg and neutrophil count 0.1 × 10⁹/L. Examination shows no source of infection. Blood cultures have just been taken. He has no allergies.",
+   "task": "What is the most appropriate treatment to start?",
+   "options": [
+    {
+     "t": "Intravenous piperacillin-tazobactam",
+     "role": "key",
+     "rows": [
+      32,
+      29,
+      40
+     ]
+    },
+    {
+     "t": "Intravenous vancomycin alone",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      46,
+      32
+     ],
+     "why": "Vancomycin treats MRSA; with no line, skin or lung infection and no shock, one anti-pseudomonal beta-lactam is the usual start."
+    },
+    {
+     "t": "Intravenous antifungal alone",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      32
+     ],
+     "why": "Antifungal cover is for fever or instability that lasts several days with negative cultures."
+    },
+    {
+     "t": "Noradrenaline infusion",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "A vasopressor is for hypotension that persists after fluids; his blood pressure is normal."
+    },
+    {
+     "t": "Paracetamol until cultures report",
+     "role": "do not",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "Each hour of delay in effective antibiotics raises the risk of death, and cultures often find no organism."
+    }
+   ],
+   "idea": "Initial treatment of neutropenic fever typically is monotherapy with an anti-pseudomonal beta-lactam."
+  },
+  {
+   "id": "neut-sba-gut",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How bacteria get in",
+   "stem": "A 54-year-old woman is in hospital after induction chemotherapy for acute leukaemia. She has a very sore mouth and diarrhoea, and then develops a temperature of 38.9 °C. Her neutrophil count is 0.05 × 10⁹/L. Blood cultures grow Escherichia coli. Her chest and urine are clear and her catheter site looks normal.",
+   "task": "What best explains how the bacteria reached her blood?",
+   "options": [
+    {
+     "t": "Movement across a damaged gut lining",
+     "role": "key",
+     "rows": [
+      6,
+      5,
+      8
+     ]
+    },
+    {
+     "t": "Spread along the catheter from the skin",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "Catheters are linked with Gram-positive infections, and skin organisms are Staphylococcus and Streptococcus."
+    },
+    {
+     "t": "Spread from the respiratory tract",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "The respiratory organism named is Streptococcus; Escherichia coli belongs to the gut."
+    },
+    {
+     "t": "Release of cytokines by treated T cells",
+     "role": "elsewhere",
+     "rows": [
+      44
+     ],
+     "why": "This is an inflammatory reaction to CAR T-cell therapy; it does not put bacteria in the blood."
+    },
+    {
+     "t": "Direct toxicity of the chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      6
+     ],
+     "why": "Chemotherapy toxicity can cause fever by itself, but she has a proven bloodstream infection."
+    }
+   ],
+   "idea": "Damage to the mucosal barrier with movement of bacteria from the gut is a major cause of bloodstream infection in haematology patients."
+  },
+  {
+   "id": "neut-sba-shock",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Septic shock",
+   "stem": "A 66-year-old man with lymphoma is admitted with neutropenic sepsis. Two hours after piperacillin-tazobactam and adequate intravenous fluids he is confused, with cold, mottled hands. His blood pressure is 76/40 mmHg and he has passed very little urine. Blood culture results are awaited.",
+   "task": "What is the most appropriate treatment to add now?",
+   "options": [
+    {
+     "t": "Noradrenaline infusion",
+     "role": "key",
+     "rows": [
+      38,
+      18
+     ]
+    },
+    {
+     "t": "Oral outpatient antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      18
+     ],
+     "why": "These may suit low-risk patients with neutropenic fever; he is in septic shock."
+    },
+    {
+     "t": "Narrower antibiotic cover",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      18
+     ],
+     "why": "Narrowing follows once an organism is isolated or others are excluded; results are awaited."
+    },
+    {
+     "t": "Antifungal cover alone",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      38
+     ],
+     "why": "This is for fever or instability after several days with negative cultures, and it does not treat persistent hypotension."
+    },
+    {
+     "t": "A glucocorticoid to lower his fever",
+     "role": "do not",
+     "rows": [
+      17,
+      38
+     ],
+     "why": "Glucocorticoids can obscure fever and complicate diagnosis; persistent hypotension needs a vasopressor."
+    }
+   ],
+   "idea": "In septic shock, a vasopressor, typically noradrenaline, follows fluids if hypotension persists."
+  },
+  {
+   "id": "neut-sba-line",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Adding, narrowing and risk",
+   "stem": "A 45-year-old woman having chemotherapy has a temperature of 38.7 °C and a neutrophil count of 0.2 × 10⁹/L. The skin around her tunnelled central line is red, tender and discharging pus. Her blood pressure is 118/72 mmHg. Piperacillin-tazobactam has been started.",
+   "task": "What is the most appropriate addition to her treatment?",
+   "options": [
+    {
+     "t": "Vancomycin",
+     "role": "key",
+     "rows": [
+      36,
+      46
+     ]
+    },
+    {
+     "t": "Noradrenaline",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "A vasopressor is for hypotension that persists after fluids; her blood pressure is normal."
+    },
+    {
+     "t": "An antifungal medicine",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "This is added when fever or instability lasts several days with negative cultures."
+    },
+    {
+     "t": "A carbapenem",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      36
+     ],
+     "why": "This is another anti-pseudomonal beta-lactam used as the first single agent; the gap here is MRSA cover."
+    },
+    {
+     "t": "A glucocorticoid",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Glucocorticoids can obscure fever and complicate diagnosis in neutropenic fever."
+    }
+   ],
+   "idea": "Empirical therapy usually does not cover MRSA, but cover is recommended in suspected catheter-related infection."
+  },
+  {
+   "id": "neut-sba-risk",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Adding, narrowing and risk",
+   "stem": "A 47-year-old woman has a temperature of 38.4 °C nine days after chemotherapy. Her neutrophil count is 0.4 × 10⁹/L. She looks well, her blood pressure is normal and she has no other medical conditions. The team is deciding between oral antibiotics at home and intravenous treatment in hospital.",
+   "task": "Which further finding would most strongly support intravenous treatment?",
+   "options": [
+    {
+     "t": "Profound neutropenia expected to be prolonged",
+     "role": "key",
+     "rows": [
+      40,
+      12
+     ]
+    },
+    {
+     "t": "Fever without any focal sign of infection",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "This is common in neutropenic fever and does not separate high from low risk."
+    },
+    {
+     "t": "A solid tumour as the underlying cancer",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Solid tumours carry a lower risk of febrile neutropenia than haematological tumours."
+    },
+    {
+     "t": "Blood cultures with no growth so far",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "The infection often remains without a microbiological diagnosis, whatever the risk."
+    },
+    {
+     "t": "A raised C-reactive protein on its own",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "C-reactive protein should not be used alone to decide on bacterial infection."
+    }
+   ],
+   "idea": "Patients with prolonged, profound neutropenia or comorbidities should receive intravenous broad-spectrum antibiotics."
+  },
+  {
+   "id": "neut-sba-cultures",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests to send",
+   "stem": "A 58-year-old man with lymphoma has a temperature of 38.5 °C a week after chemotherapy. His neutrophil count is 0.3 × 10⁹/L. He has a central venous catheter with two lumens. Its exit site looks normal.",
+   "task": "Where should blood cultures be taken from?",
+   "options": [
+    {
+     "t": "Both catheter lumens and a peripheral vein",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Both catheter lumens without a peripheral vein",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "A peripheral set is also needed."
+    },
+    {
+     "t": "A peripheral vein without the catheter",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "The catheter lumens are also sampled when one is present."
+    },
+    {
+     "t": "One catheter lumen and a peripheral vein",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Each lumen should be sampled, not just one."
+    },
+    {
+     "t": "The catheter exit site and a peripheral vein",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "The samples come from each lumen, not the skin around the catheter."
+    }
+   ],
+   "idea": "Blood cultures should be taken from each lumen of a central venous catheter and a peripheral vein."
+  }
+ ]
+}

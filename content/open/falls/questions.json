@@ -1,0 +1,334 @@
+{
+ "topic": "Falls",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "falls-sba-alpha",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Prevent the next one",
+   "stem": "A 78-year-old man has fallen twice in a month, each time after getting out of bed at night. He felt lightheaded first and remembers both falls. He started doxazosin, an alpha-blocker, for blood pressure six weeks ago. Blood pressure is 142/82 lying and 108/68 standing. ECG, gait and vision are normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Change his blood pressure medicine",
+     "role": "key",
+     "rows": [
+      19,
+      35,
+      39
+     ]
+    },
+    {
+     "t": "Start a drug to raise blood pressure",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "This is rarely needed; a medicine that may be the cause should be changed or reduced first."
+    },
+    {
+     "t": "Refer him for cataract surgery",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Weak vision increases the risk of falls, but his vision is normal."
+    },
+    {
+     "t": "Advise him to walk less often",
+     "role": "do not",
+     "rows": [
+      44,
+      34
+     ],
+     "why": "Less movement leads to physical decline; exercise tailored to risk is recommended."
+    },
+    {
+     "t": "Add a night-time sedative",
+     "role": "do not",
+     "rows": [
+      10,
+      9
+     ],
+     "why": "Psychotropic medicines are consistently associated with an increased risk of falls."
+    }
+   ],
+   "idea": "Alpha-blockers are strongly associated with orthostatic hypotension, and fall-risk-increasing drugs should be deprescribed where possible."
+  },
+  {
+   "id": "falls-sba-longlie",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "After a long lie",
+   "stem": "An 85-year-old woman is found on her bathroom floor by a carer. She slipped the evening before and could not get up. She has a red, blistered area over one hip but can move both legs without pain. Temperature is 35.6°C. Her urine is reddish-brown, and a blood test shows a raised creatine kinase.",
+   "task": "Which treatment is most important to protect her kidneys?",
+   "options": [
+    {
+     "t": "Intravenous fluids",
+     "role": "key",
+     "rows": [
+      42,
+      40
+     ]
+    },
+    {
+     "t": "Oral antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      40
+     ],
+     "why": "Reddish-brown urine here is indicative of myoglobinuria, not infection."
+    },
+    {
+     "t": "A loop diuretic",
+     "role": "do not",
+     "rows": [
+      20,
+      40
+     ],
+     "why": "This can cause volume depletion, and a long lie is already associated with dehydration."
+    },
+    {
+     "t": "A blood transfusion",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      40
+     ],
+     "why": "Nothing suggests blood loss; the urine colour is indicative of myoglobinuria."
+    },
+    {
+     "t": "Warming massage of the limbs",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      40
+     ],
+     "why": "Hypothermia needs attention, but it is infusion therapy that is recommended to prevent renal failure."
+    }
+   ],
+   "idea": "After a long lie, reddish-brown urine is indicative of myoglobinuria, and infusion therapy is recommended to prevent acute renal failure."
+  },
+  {
+   "id": "falls-sba-syncope",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Was it really a fall?",
+   "stem": "An 80-year-old woman is brought in with a bruised face. She says she must have tripped in the kitchen but cannot remember going down. She lives alone and nobody saw it. She was fully alert when she got up. She has aortic stenosis. Lying and standing blood pressures are the same. Neurological examination is normal.",
+   "task": "Which explanation most needs to be considered?",
+   "options": [
+    {
+     "t": "Syncope",
+     "role": "key",
+     "rows": [
+      21,
+      22,
+      13
+     ]
+    },
+    {
+     "t": "A trip on a loose rug",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      21
+     ],
+     "why": "Trip hazards cause falls, but she cannot remember going down, so she may have lost consciousness."
+    },
+    {
+     "t": "Postural hypotension",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      15
+     ],
+     "why": "This causes a sustained drop on standing; hers did not fall."
+    },
+    {
+     "t": "Progressive supranuclear palsy",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Falls may be an early feature, but her neurological examination is normal."
+    },
+    {
+     "t": "Age-related muscle loss",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      21
+     ],
+     "why": "This reduces stability, but it does not explain amnesia for the event."
+    }
+   ],
+   "idea": "If syncope is unwitnessed and the person has amnesia, it may be wrongly interpreted as a fall."
+  },
+  {
+   "id": "falls-sba-subdural",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Injuries not to miss",
+   "stem": "An 82-year-old man who takes warfarin tripped on a kerb and hit his head an hour ago. He did not lose consciousness. He has a small bruise on his forehead, no headache, and a normal neurological examination at his GP surgery. He would like to go home.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Send him to A&E now",
+     "role": "key",
+     "rows": [
+      28,
+      27
+     ]
+    },
+    {
+     "t": "Send him home with painkillers",
+     "role": "do not",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "He takes a blood thinner, so a head injury needs A&E even though he feels well."
+    },
+    {
+     "t": "Review him in a week's time",
+     "role": "do not",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "Symptoms of a subdural haematoma can come on gradually; his risk needs assessing now."
+    },
+    {
+     "t": "Refer him to the falls service",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      28
+     ],
+     "why": "This helps prevent further falls, but the head injury on a blood thinner comes first."
+    },
+    {
+     "t": "Arrange a home safety visit",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      28
+     ],
+     "why": "This reduces trip hazards, but the head injury on a blood thinner comes first."
+    }
+   ],
+   "idea": "A person with a head injury who takes blood-thinning medicine should go to A&E."
+  },
+  {
+   "id": "falls-sba-baroreflex",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The drop on standing",
+   "stem": "A 76-year-old woman with long-standing hypertension feels faint on rising from a chair and has fallen once. Blood pressure falls from 156/84 lying to 124/70 standing. Pulse barely changes. She is well hydrated and takes only amlodipine. Heart sounds and ECG are normal.",
+   "task": "Which mechanism best explains this drop?",
+   "options": [
+    {
+     "t": "A blunted baroreflex",
+     "role": "key",
+     "rows": [
+      15,
+      16
+     ]
+    },
+    {
+     "t": "Loss of circulating volume",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      15
+     ],
+     "why": "This can follow loop diuretics, but she takes none and is well hydrated."
+    },
+    {
+     "t": "Blockade of alpha receptors",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Alpha-blockers are strongly associated with this, but she does not take one."
+    },
+    {
+     "t": "A brief fast arrhythmia",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This may cause a fall, but her pressure drops on standing and her pulse barely changes."
+    },
+    {
+     "t": "Weakness of the thigh muscles",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      15
+     ],
+     "why": "Muscle loss reduces stability; it does not explain a measured fall in blood pressure."
+    }
+   ],
+   "idea": "In orthostatic hypotension the baroreflex falls short, and its sensitivity decreases with age and with hypertension."
+  },
+  {
+   "id": "falls-sba-exercise",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Prevent the next one",
+   "stem": "A 74-year-old woman has tripped twice in six months without injury. She is unsteady on turning and needs her arms to rise from a chair. She now avoids going out for fear of falling. She takes no regular medicines. Lying and standing blood pressure, vision, cognition and ECG are normal, and her home has been made safe.",
+   "task": "Which intervention is most appropriate now?",
+   "options": [
+    {
+     "t": "Strength and balance training",
+     "role": "key",
+     "rows": [
+      34,
+      32,
+      44
+     ]
+    },
+    {
+     "t": "Compression stockings",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      17
+     ],
+     "why": "These help low blood pressure, but hers does not fall on standing."
+    },
+    {
+     "t": "Deprescribing",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "This helps when medicines raise the risk, but she takes none."
+    },
+    {
+     "t": "Rest until she feels confident",
+     "role": "do not",
+     "rows": [
+      44,
+      34
+     ],
+     "why": "Less movement leads to a cycle of physical decline."
+    },
+    {
+     "t": "Antidepressant treatment",
+     "role": "do not",
+     "rows": [
+      9,
+      11
+     ],
+     "why": "Fear of falling alone is not depression, and antidepressants are linked to an increased risk of falls."
+    }
+   ],
+   "idea": "To prevent falls, recommendations emphasise balance, strength and mobility exercise tailored to individual risk."
+  }
+ ]
+}

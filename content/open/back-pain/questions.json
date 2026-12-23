@@ -1,0 +1,333 @@
+{
+ "topic": "Back pain",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "backpain-sba-cauda",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cauda equina syndrome",
+   "stem": "A 44-year-old man has had left-sided sciatica for three weeks. Since yesterday the pain has been in both legs. He has to strain to start passing urine, and the skin between his legs feels numb when he wipes. Ankle movements are weak on both sides.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency MRI in hospital today",
+     "role": "key",
+     "rows": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "t": "Physiotherapy and a review in two weeks",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      17
+     ],
+     "why": "This can help sciatica, but these signs suggest cauda equina syndrome, a surgical emergency."
+    },
+    {
+     "t": "Outpatient MRI if the pain persists",
+     "role": "do not",
+     "rows": [
+      29,
+      17
+     ],
+     "why": "A later scan can suit persistent symptoms; this needs rapid identification."
+    },
+    {
+     "t": "Routine referral to discuss discectomy",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      17
+     ],
+     "why": "This suits sciatica that persists despite treatment, not new bladder and saddle symptoms."
+    },
+    {
+     "t": "A stronger painkiller and rest at home",
+     "role": "do not",
+     "rows": [
+      34,
+      18
+     ],
+     "why": "Bladder change, saddle numbness and symptoms in both legs need emergency care."
+    }
+   ],
+   "idea": "Cauda equina syndrome is a surgical emergency that needs rapid identification, most commonly using MRI."
+  },
+  {
+   "id": "backpain-sba-axspa",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Other red flags",
+   "stem": "A 26-year-old man has had low back pain for eight months. It came on gradually. It wakes him in the second half of the night, he feels stiff when he gets up, and it eases once he goes for a run. Sitting at his desk makes it no better. There is no leg pain and neurological examination is normal.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Axial spondyloarthritis",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Muscle strain",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      25
+     ],
+     "why": "This follows an injury; gradual onset with relief from exercise and not rest suggests inflammatory disease."
+    },
+    {
+     "t": "Slipped disc with sciatica",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "Sciatica usually gives leg pain that is worse than the back pain; he has none."
+    },
+    {
+     "t": "Osteoporotic vertebral fracture",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "This is a concern with acute pain in postmenopausal women; his pain is gradual and chronic."
+    },
+    {
+     "t": "Metastatic cord compression",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "Pain at night can occur, but he has no weakness or history of cancer, and exercise eases the pain."
+    }
+   ],
+   "idea": "Back pain in axial spondyloarthritis is characteristically chronic, gradual in onset, better with exercise and no better with rest."
+  },
+  {
+   "id": "backpain-sba-simple",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Who needs a scan",
+   "stem": "A 35-year-old warehouse worker has had low back pain for four days since a long shift. It does not spread to the legs. He has no fever, weight loss, bladder or bowel symptoms, and no past illness. Power, reflexes and sensation are normal. He asks for a scan.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Advice to stay active and an NSAID",
+     "role": "key",
+     "rows": [
+      33,
+      35,
+      27
+     ]
+    },
+    {
+     "t": "MRI of the lumbar spine",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "MRI can suit persistent symptoms or people who may have surgery; he has acute pain with no red flags."
+    },
+    {
+     "t": "X-ray of the lumbar spine",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Routine imaging is not recommended for acute low back pain without trauma or concerning features."
+    },
+    {
+     "t": "Bed rest for one week",
+     "role": "do not",
+     "rows": [
+      34,
+      33
+     ],
+     "why": "People with back pain should not stay in bed for long periods."
+    },
+    {
+     "t": "Regular oral morphine",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      35
+     ],
+     "why": "Opioids are suggested only for severe pain that has not responded to other treatment."
+    }
+   ],
+   "idea": "Acute low back pain without red flags needs education and staying active, with an NSAID as the first-line medicine, and not routine imaging."
+  },
+  {
+   "id": "backpain-sba-mscc",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Who needs a scan",
+   "stem": "A 67-year-old woman treated for breast cancer three years ago has had worsening mid-back pain for two weeks. It is worst at night and when she coughs. For two days her legs have felt weak on the stairs. Both legs are weak on examination. Her kidney function is normal.",
+   "task": "Which investigation is most appropriate?",
+   "options": [
+    {
+     "t": "Contrast-enhanced MRI of the entire spine",
+     "role": "key",
+     "rows": [
+      24,
+      22
+     ]
+    },
+    {
+     "t": "Contrast-enhanced MRI of the lumbar spine",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Imaging one region can miss metastases at other levels; the entire spine needs imaging."
+    },
+    {
+     "t": "X-ray of the thoracic and lumbar spine",
+     "role": "do not",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "MRI is the imaging of choice when metastatic cord compression is suspected."
+    },
+    {
+     "t": "CT once symptoms have become subacute",
+     "role": "do not",
+     "rows": [
+      29,
+      22
+     ],
+     "why": "Her symptoms must be evaluated urgently because she has a history of cancer."
+    },
+    {
+     "t": "Straight leg raise and slump tests alone",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      24
+     ],
+     "why": "These tests are used to confirm sciatica; they do not show cord compression."
+    }
+   ],
+   "idea": "When metastatic epidural spinal cord compression is suspected, contrast-enhanced MRI is the imaging of choice and the entire spine needs imaging."
+  },
+  {
+   "id": "backpain-sba-weakness",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it lasts",
+   "stem": "A 49-year-old woman has a slipped disc with right-sided leg pain. After eight weeks of physiotherapy and naproxen the pain is unchanged. Over the past fortnight lifting her right foot has become harder. Bladder, bowel and saddle sensation are normal, and the left leg is unaffected.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Specialist referral to discuss surgery",
+     "role": "key",
+     "rows": [
+      43,
+      42
+     ]
+    },
+    {
+     "t": "Further physiotherapy on its own",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      43
+     ],
+     "why": "Physiotherapy can help, but symptoms have persisted and the weakness is getting worse."
+    },
+    {
+     "t": "A short course of diazepam",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "Benzodiazepines are not recommended for sciatica."
+    },
+    {
+     "t": "A trial of amitriptyline",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "Antidepressants are not recommended for sciatica."
+    },
+    {
+     "t": "A procedure to seal off back nerves",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      43
+     ],
+     "why": "This is only for long-term lower back pain; her problem is leg pain with worsening weakness."
+    }
+   ],
+   "idea": "A specialist may discuss surgery for a slipped disc when other treatments have not helped or muscle weakness is getting worse."
+  },
+  {
+   "id": "backpain-sba-vertebral",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Other red flags",
+   "stem": "A 78-year-old woman developed sudden pain between her shoulder blades while lifting a shopping bag this morning. She has taken prednisolone for two years and went through the menopause at 48. She is tender over one thoracic vertebra. Leg power, sensation and bladder function are normal. She has never had cancer.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Vertebral fracture",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Axial spondyloarthritis",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "This gives chronic pain of gradual onset; hers was sudden."
+    },
+    {
+     "t": "Metastatic cord compression",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      26
+     ],
+     "why": "This is a concern with leg weakness and a history of cancer; she has neither."
+    },
+    {
+     "t": "Cauda equina syndrome",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      26
+     ],
+     "why": "This gives bladder, bowel, leg or saddle symptoms; hers are absent."
+    },
+    {
+     "t": "Sciatica",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      26
+     ],
+     "why": "This usually affects the bottom and the back of one leg, not the thoracic spine."
+    }
+   ],
+   "idea": "In a postmenopausal woman with acute back pain, especially thoracic pain with risk factors for osteoporosis, keep vertebral fracture in mind."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+# Sinusitis: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-sinusitis, pmc12148406, pmc9444058, pmc12577779, pmc12335323.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | clinical features | usually | core | nhs-sinusitis | b1.s1-s2 | Sinusitis | is | swelling of the sinuses, common and usually due to infection.
+1p | clinical features | must | extension | pmc12148406 | b7.s1 | Rhinosinusitis | is | inflammation of the lining of both the nose and the paranasal sinuses.
+2 | pathophysiology | usually | core | nhs-sinusitis | b2+b19+b20 | Sinusitis, common after a cold or flu, | blocks the nose because | the swollen lining stops mucus draining.
+3,9p | pathophysiology | usually | core | nhs-sinusitis | b52.s1-s2 | Sinusitis | is usually caused by | a virus, so antibiotics are rarely needed.
+4 | clinical features | may | core | nhs-sinusitis | b3+b4+b5+b6+b7+b8 | The main symptoms of sinusitis | include | facial pain and tenderness, a blocked or runny nose, reduced smell, green or yellow mucus and a high temperature.
+4p | clinical features | may | extension | nhs-sinusitis | b9+b10+b11+b12+b13+b14+b3 | Other symptoms of sinusitis | include | headache, toothache, bad breath, cough and ear pressure.
+14 | prognosis | usually | core | nhs-sinusitis | b1.s2 | Sinusitis | usually | clears up on its own within 4 weeks.
+15,3p | cautions | do not | core | pmc12148406 | b18.s1-s2 | In acute viral rhinosinusitis, severe symptoms in the first few days | do not mean | bacterial infection and should not lead to antibiotics.
+3 | clinical features | should | core | pmc12148406 | b21 | In acute rhinosinusitis, clear worsening after early improvement, or symptoms becoming one-sided, | should raise suspicion of | bacterial infection.
+6 | investigations | should | core | pmc12148406 | b242.s1-s2 | Uncomplicated acute rhinosinusitis | should be diagnosed | clinically; X-rays are not recommended.
+5,7p | investigations | must | core | pmc12148406 | b11+b10.s2 | Chronic rhinosinusitis | needs | typical symptoms plus inflammation seen on nasal endoscopy or CT.
+5p | clinical features | must | core | pmc12148406 | b10.s1+b11 | Chronic rhinosinusitis | is defined by | symptoms lasting more than 12 weeks.
+5 | clinical features | usually | core | pmc12577779 | b2.s1+b4.s1 | Nasal polyps in chronic rhinosinusitis | usually cause | nasal blockage on both sides, loss of smell, runny nose and facial pressure.
+5p | risk factors | often | core | pmc12577779 | b2.s1+b2.s3 | Chronic rhinosinusitis with nasal polyps | often occurs with | asthma, aspirin-exacerbated respiratory disease or cystic fibrosis.
+16 | differential | should | core | pmc12148406 | b581.s3+b11 | Nasal polyps on one side only | should prompt | a search for another cause, such as inverted papilloma or a nasal tumour.
+17 | differential | should | core | pmc12148406 | b408.s1 | In chronic sinusitis of a single sinus, usually the maxillary, that resists treatment, | a dental cause | should be looked for.
+8 | management | usually | core | nhs-sinusitis | b21+b22+b23+b24+b27 | Mild sinusitis | can usually be managed with | rest, fluids, paracetamol or ibuprofen, and salt water nasal rinses.
+9 | management | should | core | pmc12148406 | b97.s1-s2+b14.s1 | Antibiotics for acute bacterial rhinosinusitis | should be kept for | clear and severe cases; watchful waiting or a delayed prescription suits moderate ones.
+9p,11p | management | should | core | nhs-sinusitis | b44+b45+b46+b47 | Sinusitis | needs urgent assessment if | the person is very unwell, is getting worse or has a weakened immune system.
+10 | management | may | core | nhs-sinusitis | b49+b50 | A steroid nasal spray or drops | may be prescribed for | sinusitis, to reduce the swelling.
+10p | management | should | core | pmc12335323 | b5.s1-s2+b1.s1 | In chronic rhinosinusitis, a nasal corticosteroid | is | the first-line medicine, with or without polyps.
+11 | management | may | core | nhs-sinusitis | b53+b54+b55+b56 | ENT referral for sinusitis | may be needed if | symptoms persist despite treatment, keep returning or affect one side of the face.
+11 | management | usually | core | pmc12577779 | b8.s1+b2.s1 | In chronic rhinosinusitis with polyps, functional endoscopic sinus surgery | is usually kept for | disease that persists or returns despite full medical treatment.
+11p | management | may | extension | pmc12577779 | b8.s3+b2.s1 | In severe or recurrent chronic rhinosinusitis with polyps, a biologic medicine such as dupilumab | may | help.
+12 | complications | should | core | pmc12148406 | b187.s4-s5+b14.s1 | In acute rhinosinusitis, periorbital swelling and redness, proptosis, reduced eye movement, double vision or reduced vision | should raise suspicion of | an orbital complication.
+12 | management | must | core | pmc12148406 | b3.s1+b7.s1 | A suspected orbital complication of rhinosinusitis | needs | hospital admission, contrast CT and intravenous antibiotics.
+12p | management | must | core | pmc12148406 | b200.s2+b199.s3+b187.s4 | In orbital cellulitis complicating acute rhinosinusitis, worsening vision | needs | immediate surgery.
+18 | mechanism | may | core | pmc9444058 | b6.s1-s2 | In acute bacterial rhinosinusitis, infection | can spread directly because | the ethmoid and frontal sinuses lie next to the orbit and anterior cranial fossa.
+13 | complications | may | core | pmc9444058 | b7 | Acute bacterial rhinosinusitis | can lead to | cavernous sinus thrombosis, meningitis, brain abscess or frontal bone osteomyelitis.
+13 | clinical features | should | core | pmc9444058 | b9.s1-s3 | In acute rhinosinusitis, focal neurological signs, lethargy or seizures | should raise concern about | a complication; MRI is added if spread inside the skull is suspected.

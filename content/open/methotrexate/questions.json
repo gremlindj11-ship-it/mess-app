@@ -1,0 +1,224 @@
+{
+ "topic": "Methotrexate",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mtx-sba-antibiotic",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 66-year-old woman with rheumatoid arthritis takes methotrexate and folic acid. She has dysuria and frequency, and her urine culture grows Escherichia coli, sensitive to all the antibiotics tested. Her eGFR is 62 mL/min/1.73 m². Her doctor checks each option against her regular medicines.",
+   "task": "Which antibiotic is most important to avoid?",
+   "options": [
+    {
+     "t": "Co-trimoxazole",
+     "role": "key",
+     "rows": [
+      20,
+      24
+     ]
+    },
+    {
+     "t": "Nitrofurantoin",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "This is not among the antibiotics named as a problem with methotrexate."
+    },
+    {
+     "t": "Fosfomycin",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "This is not among the antibiotics named as a problem with methotrexate."
+    },
+    {
+     "t": "Cefalexin",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "It is not named here, and it does not share the block of folate metabolism."
+    },
+    {
+     "t": "Pivmecillinam",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "Some antibiotics need care with methotrexate, but the most dangerous is the one that also blocks folate."
+    }
+   ],
+   "idea": "Co-trimoxazole with methotrexate is dangerous because both block folate metabolism and it reduces renal excretion of methotrexate."
+  },
+  {
+   "id": "mtx-sba-rescue",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Toxicity",
+   "stem": "A 74-year-old man with psoriasis is confused about his tablets and has taken methotrexate every day for a week. He has painful mouth ulcers and a fever. Haemoglobin is 88 g/L, neutrophils 0.4 × 10⁹/L and platelets 31 × 10⁹/L. Methotrexate is stopped and he is given antibiotics.",
+   "task": "Which drug should be given to treat the cause?",
+   "options": [
+    {
+     "t": "Folinic acid",
+     "role": "key",
+     "rows": [
+      25,
+      12
+     ]
+    },
+    {
+     "t": "Hydroxocobalamin",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "Folate deficiency predisposes to this toxicity; vitamin B12 does not bypass the block."
+    },
+    {
+     "t": "Sulfasalazine",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      2
+     ],
+     "why": "This is another anti-rheumatic drug, not a treatment for methotrexate toxicity."
+    },
+    {
+     "t": "Co-trimoxazole",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "This also blocks folate metabolism and slows excretion of methotrexate, so it would worsen toxicity."
+    },
+    {
+     "t": "Ferrous sulfate",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      25
+     ],
+     "why": "His anaemia is part of the low blood counts caused by overdose, not lack of iron."
+    }
+   ],
+   "idea": "Folinic acid is the cornerstone of treatment for severe toxicity because it bypasses the block of dihydrofolate reductase."
+  },
+  {
+   "id": "mtx-sba-level",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Toxicity",
+   "stem": "A 70-year-old woman on weekly methotrexate finished a course of co-trimoxazole ten days ago. She has a sore mouth, bruising and a fever. Neutrophils are 0.3 × 10⁹/L and platelets 22 × 10⁹/L. Her serum methotrexate level is below the laboratory's toxic range.",
+   "task": "How should the methotrexate level be interpreted?",
+   "options": [
+    {
+     "t": "It does not rule out methotrexate toxicity",
+     "role": "key",
+     "rows": [
+      26,
+      20
+     ]
+    },
+    {
+     "t": "It shows that the co-trimoxazole is the only cause",
+     "role": "do not",
+     "rows": [
+      20,
+      26
+     ],
+     "why": "The danger comes from the two drugs together, and a level cannot separate them."
+    },
+    {
+     "t": "It means folinic acid would not help her",
+     "role": "do not",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "Folinic acid is the cornerstone of treatment for severe toxicity, and the decision does not rest on the level."
+    },
+    {
+     "t": "It proves that she has missed her weekly doses",
+     "role": "do not",
+     "rows": [
+      26,
+      16
+     ],
+     "why": "Methotrexate is cleared by the kidneys, so a low level some time later does not prove missed doses."
+    },
+    {
+     "t": "It means the next weekly dose can be given",
+     "role": "do not",
+     "rows": [
+      12,
+      26
+     ],
+     "why": "She has low blood counts and mouth symptoms of toxicity, whatever the level."
+    }
+   ],
+   "idea": "A serum methotrexate level should not be used to rule out toxicity from low-dose methotrexate."
+  },
+  {
+   "id": "mtx-sba-counsel",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When and how it is taken",
+   "stem": "A 52-year-old man is about to start oral methotrexate for psoriasis. He takes amlodipine every morning from a pill organiser that his wife fills. He drinks two glasses of wine at weekends. He is given folic acid as well.",
+   "task": "Which instruction is most important to prevent a fatal error?",
+   "options": [
+    {
+     "t": "Take methotrexate on one agreed day each week",
+     "role": "key",
+     "rows": [
+      7,
+      8,
+      6
+     ]
+    },
+    {
+     "t": "Take methotrexate with amlodipine each morning",
+     "role": "do not",
+     "rows": [
+      7,
+      6
+     ],
+     "why": "Taking weekly methotrexate every day can cause a fatal overdose."
+    },
+    {
+     "t": "Take folic acid on the same day as methotrexate",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Folic acid is taken on a different day from methotrexate."
+    },
+    {
+     "t": "Take ibuprofen with it if his joints ache",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "NSAIDs may not mix well with methotrexate."
+    },
+    {
+     "t": "Take a double dose if he misses one",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Taking more than prescribed can lead to overdose."
+    }
+   ],
+   "idea": "Weekly methotrexate can be fatal if it is taken more often than prescribed, such as every day."
+  }
+ ]
+}

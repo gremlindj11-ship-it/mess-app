@@ -1,0 +1,33 @@
+# Zoledronic acid: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc12745876, pmc10916794, pmc8979902, gov-zoledronic-renal, pmc10073684, gov-bisphosphonates-safety, gov-bisphosphonates-ear, gov-bisphosphonates-femur.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | mechanism | always | core | pmc12745876 | b10.s1 | Zoledronic acid | is | a nitrogen-containing bisphosphonate, used for bone disease associated with cancer.
+1p | mechanism | always | core | pmc10916794 | b8.s1+b8.s3-s4 | Nitrogen-containing bisphosphonates | inhibit | farnesyl pyrophosphate synthase, so fewer osteoclasts are recruited, osteoclasts die by apoptosis and bone resorption falls.
+2p | mechanism | always | core | pmc10916794 | b1.s3 | Bisphosphonates | have | a high affinity for hydroxyapatite crystals in bone, and most stay on the bone surface for a long time.
+3p | indications | should | core | pmc8979902 | b179.s1 | Zoledronic acid (zoledronate) by intravenous infusion | is recommended for | postmenopausal osteoporosis, osteoporosis in men, and glucocorticoid-induced osteoporosis in men and postmenopausal women.
+3p | management | always | extension | gov-zoledronic-renal | b2 | Zoledronic acid for osteoporosis | is given | once a year.
+3p | prognosis | always | core | pmc8979902 | b179.s2 | In postmenopausal women with osteoporosis, zoledronic acid (zoledronate) | reduces | vertebral, non-vertebral and hip fractures.
+4p | indications | may | core | gov-zoledronic-renal | b2+b3 | Zoledronic acid | is also used | in Paget's disease, tumour-induced hypercalcaemia, and advanced cancer involving bone, where it reduces bone damage.
+4p | indications | always | core | pmc12745876 | b10.s2 | In bone metastases, zoledronic acid | helps prevent | pathological fractures, spinal cord compression, and the need for radiotherapy or surgery to bone.
+18p | management | should | core | pmc10073684 | b43.s1 | In hypercalcaemia of malignancy, bisphosphonates | should be | given early, because they take a few days to work.
+18p | management | always | core | pmc10073684 | b1.s8 | Mainstays of treatment for hypercalcaemia of malignancy | include | intravenous hydration as well as bisphosphonates.
+5 | side effects | often | core | pmc8979902 | b180.s1 | Zoledronic acid (zoledronate) | commonly causes | an acute phase reaction, usually only after the first infusion, which paracetamol can ease.
+5p | clinical features | sometimes | core | pmc10916794 | b21.s3 | The acute phase reaction to a first bisphosphonate infusion | causes | flu-like symptoms: headache, joint pain, muscle pain and a short-lived fever.
+6p | mechanism | may | core | pmc12745876 | b11.s1 | Zoledronic acid | can cause | hypocalcaemia, because inhibiting bone resorption by osteoclasts briefly lowers serum calcium.
+6p | risk factors | often | core | pmc10916794 | b21.s4 | Hypocalcaemia after an intravenous bisphosphonate | is | most frequent with high bone resorption, renal dysfunction, low vitamin D or undiagnosed hypoparathyroidism.
+17,11p | cautions | must | core | pmc8979902 | b181.s5 | Before zoledronic acid (zoledronate), hypocalcaemia | must be | investigated, and treated with vitamin D if vitamin D deficiency is the cause.
+11p | cautions | do not | core | pmc8979902 | b181.s1 | Oral and intravenous bisphosphonates | are contraindicated | in hypocalcaemia, in people hypersensitive to them, and in women who are pregnant or breastfeeding.
+7p | side effects | may | core | gov-zoledronic-renal | b4.s1 | Zoledronic acid | is associated with | renal impairment and renal failure, especially in people with existing renal dysfunction or other risk factors.
+13p | monitoring | should | core | gov-zoledronic-renal | b8 | Renal function | should be measured | before each infusion of zoledronic acid.
+13p | cautions | should | core | gov-zoledronic-renal | b9 | People having zoledronic acid, especially older people and those taking diuretics, | should be | well hydrated before the infusion.
+13p,12p | monitoring | consider | core | gov-zoledronic-renal | b11 | Checking renal function after zoledronic acid | should be considered | particularly with existing renal dysfunction, advanced age, dehydration, nephrotoxic drugs or diuretics.
+12p | interactions | should | core | gov-zoledronic-renal | b12 | Zoledronic acid | should be used | with caution alongside medicines that could affect renal function.
+7p | cautions | usually | core | gov-bisphosphonates-safety | b62.s2+b63 | Zoledronic acid in severe renal impairment | is generally | not recommended, but may be considered for tumour-induced hypercalcaemia if the benefits outweigh the risks.
+8p,16p | side effects | always | core | gov-bisphosphonates-safety | b39 | The risk of osteonecrosis of the jaw | is | greater with intravenous bisphosphonates for cancer than with oral bisphosphonates for osteoporosis or Paget's disease.
+8p,14p | prevention | should | core | gov-bisphosphonates-safety | b41.s1-s2 | Everyone receiving an intravenous bisphosphonate | should have | a dental check-up before treatment, or as soon as possible if treatment is urgent and cannot wait.
+14p | prevention | should | core | gov-bisphosphonates-safety | b43+b44+b45+b46 | People taking bisphosphonates | should be encouraged | to keep good oral hygiene, have routine dental check-ups, and report loose teeth, pain or swelling.
+9,14p | monitoring | should | core | gov-bisphosphonates-safety | b57.s2-s3 | Thigh, hip or groin pain during bisphosphonate treatment | should be | reported and assessed for an incomplete femoral fracture.
+8p,14p | differential | consider | core | gov-bisphosphonates-ear | b2 | Osteonecrosis of the external auditory canal | should be considered | in people receiving bisphosphonates who have ear symptoms, including chronic ear infections.
+10 | side effects | may | core | gov-bisphosphonates-safety | b48+b49 | Zoledronic acid | has | atrial fibrillation as a possible side effect, although the risk seems to be low.
+15 | management | should | core | gov-bisphosphonates-femur | b16.s2 | The need for continued bisphosphonate treatment | should be | re-evaluated periodically, weighing the benefits and potential risks for each person.
