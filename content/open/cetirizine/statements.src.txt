@@ -1,0 +1,28 @@
+# Cetirizine: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-cetirizine-questions, pmc11382105, nhs-cetirizine-about, pmc8139870.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | mechanism | always | core | nhs-cetirizine-questions | b2+b3+b4 | Cetirizine | is | an antihistamine that blocks the effects of histamine, which in an allergic reaction causes itchy, watery eyes, a runny or blocked nose, sneezing and skin rashes.
+1p | mechanism | always | core | pmc11382105 | b14.s1 | The H1 receptor | is responsible for | most of the allergic reactions caused by histamine.
+15 | mechanism | always | core | pmc11382105 | b14.s3-s4 | Second-generation antihistamines | cause fewer side effects than first-generation ones because | they are more specific to the receptor and enter the central nervous system less.
+2 | indications | always | core | nhs-cetirizine-about | b4+b5+b6+b7 | Cetirizine | is used to treat | hay fever, year-round allergies such as dust mite or animal allergy, and allergic skin conditions such as hives or atopic eczema.
+3 | side effects | often | core | nhs-cetirizine-about | b32+b33+b34+b35+b36 | Common side effects of cetirizine | include | headaches, dizziness, drowsiness, dry mouth, diarrhoea, indigestion, nausea and tummy pain.
+3p | side effects | often | core | nhs-cetirizine-about | b37 | Children taking cetirizine | commonly get | a sore throat and runny nose.
+4 | side effects | rarely | core | nhs-cetirizine-about | b41+b42+b43+b44+b45+b46 | Serious side effects of cetirizine, most of them rare, | include | anaphylaxis, seizures, hallucinations and loss of consciousness.
+5 | cautions | may | core | nhs-cetirizine-about | b56+b58 | Cetirizine | may not be suitable for | people with serious kidney problems, such as chronic kidney disease.
+5p | cautions | may | core | nhs-cetirizine-about | b56+b59 | Cetirizine | may not be suitable for | people with a condition that can cause seizures, such as epilepsy.
+5p | cautions | may | core | nhs-cetirizine-about | b56+b57 | Cetirizine | may not be suitable for | people who have had an allergic reaction or other serious side effect from it or another antihistamine.
+6 | cautions | may | core | nhs-cetirizine-about | b61.s2+b64.s1 | Cetirizine | can be used during | pregnancy and breastfeeding if needed.
+7 | interactions | may | core | nhs-cetirizine-about | b66+b67+b68+b69+b70+b71 | Medicines that may not mix well with cetirizine | include | other antihistamines such as diphenhydramine, cough or cold medicines that contain an antihistamine, betahistine, and MAOI antidepressants such as phenelzine.
+7p | interactions | do not | core | nhs-cetirizine-questions | b21 | Two antihistamines | should not be taken together unless | a doctor recommends it.
+8 | interactions | may | core | nhs-cetirizine-about | b74 | Alcohol | is best avoided with cetirizine because | it can increase the risk of side effects such as drowsiness.
+9 | management | do not | core | nhs-cetirizine-about | b23+b24 | A missed dose of cetirizine | should be | taken as soon as it is remembered, without taking two doses to make up for it.
+9p | management | should | core | nhs-cetirizine-questions | b8+b9.s1 | Cetirizine | is unlikely to | cause harm with long-term use, but it is best taken only for as long as needed.
+13 | side effects | rarely | core | nhs-cetirizine-questions | b9.s2 | Stopping cetirizine suddenly after long, regular use | carries | a very small chance of severe itching.
+13p | management | should | core | nhs-cetirizine-questions | b10 | People who have taken cetirizine every day for a long time | should | talk to their doctor before stopping it.
+10 | management | should | core | nhs-cetirizine-about | b11 | People whose symptoms are no better, or feel worse, after 3 days of cetirizine | should | see a GP.
+9p | management | may | core | nhs-cetirizine-questions | b34 | Cetirizine, although classed as non-drowsy, | can still | make a person feel sleepy.
+11 | differential | may | core | nhs-cetirizine-questions | b14 | Other non-drowsy antihistamines, such as loratadine and fexofenadine, | seem to | work just as well as cetirizine.
+11p | differential | may | core | nhs-cetirizine-questions | b15 | Cetirizine | seems to be | more likely to cause sleepiness than loratadine, desloratadine or fexofenadine.
+12 | differential | always | core | nhs-cetirizine-questions | b12 | Cetirizine | is less likely to cause | sleepiness than sedating antihistamines such as chlorphenamine.
+14 | differential | do not | core | pmc8139870 | b75.s1 | Antihistamines | do not | resolve the respiratory or cardiovascular symptoms of anaphylaxis, or improve survival.

@@ -1,0 +1,332 @@
+{
+ "topic": "Intussusception",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "intus-sba-ultrasound",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding it",
+   "stem": "A 9-month-old boy has had bouts of screaming for ten hours, drawing up his knees each time. Between bouts he is pale and floppy. He has vomited twice. There is a sausage-shaped mass in the right upper abdomen, with no peritonism. His observations and blood glucose are normal.",
+   "task": "Which investigation is most appropriate first?",
+   "options": [
+    {
+     "t": "Abdominal ultrasound",
+     "role": "key",
+     "rows": [
+      26,
+      27
+     ]
+    },
+    {
+     "t": "Air contrast enema",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      26
+     ],
+     "why": "This can confirm and reduce it, but ultrasound is the preferred imaging for diagnosis and uses no ionising radiation."
+    },
+    {
+     "t": "Diagnostic laparotomy",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      26
+     ],
+     "why": "Surgery is limited to cases such as failed enema reduction or haemodynamic instability."
+    },
+    {
+     "t": "Lumbar puncture",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      17
+     ],
+     "why": "Meningitis can make an infant drowsy, but bouts of pain with a mass point to the bowel."
+    },
+    {
+     "t": "Brain imaging",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      17
+     ],
+     "why": "Trauma can cause lethargy, but his pallor between bouts of pain and the mass fit intussusception."
+    }
+   ],
+   "idea": "Ultrasound is the preferred imaging for diagnosing intussusception in children."
+  },
+  {
+   "id": "intus-sba-enema",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 10-month-old girl has had colicky abdominal pain since this morning. Ultrasound shows a target sign in the right side of the abdomen, with no free fluid. She has had intravenous fluids. Her pulse and blood pressure are normal and her abdomen is soft between episodes.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Air enema reduction",
+     "role": "key",
+     "rows": [
+      29,
+      30
+     ]
+    },
+    {
+     "t": "Open surgical reduction",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      29
+     ],
+     "why": "This is for cases where non-operative reduction is contraindicated or fails, or the child is unstable."
+    },
+    {
+     "t": "Resection of the segment",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      29
+     ],
+     "why": "She is stable with no peritonitis, so non-operative reduction comes first."
+    },
+    {
+     "t": "Observation on the ward",
+     "role": "do not",
+     "rows": [
+      28,
+      34
+     ],
+     "why": "Intussusception needs prompt treatment; left untreated it can lead to perforation and death."
+    },
+    {
+     "t": "Oral rehydration at home",
+     "role": "do not",
+     "rows": [
+      28,
+      34
+     ],
+     "why": "Dehydration can occur, but the obstruction itself needs prompt hospital treatment."
+    }
+   ],
+   "idea": "In idiopathic intussusception, non-operative reduction is first line for a haemodynamically stable child with no signs of perforation or peritonitis."
+  },
+  {
+   "id": "intus-sba-surgery",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 7-month-old boy has had vomiting and abdominal pain for two days. His abdomen is rigid and tender throughout. Ultrasound shows a target sign and free fluid. His blood pressure remains low despite intravenous fluids, and antibiotics have been given.",
+   "task": "What is the most appropriate next treatment?",
+   "options": [
+    {
+     "t": "Emergency surgery",
+     "role": "key",
+     "rows": [
+      32,
+      29
+     ]
+    },
+    {
+     "t": "Air enema reduction",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "This is first line only when the child is stable with no signs of perforation or peritonitis."
+    },
+    {
+     "t": "Repeat ultrasound",
+     "role": "do not",
+     "rows": [
+      26,
+      28
+     ],
+     "why": "The diagnosis is already made, and prompt treatment is needed."
+    },
+    {
+     "t": "Continued observation",
+     "role": "do not",
+     "rows": [
+      28,
+      34
+     ],
+     "why": "Untreated disease can lead to perforation, peritonitis and death."
+    },
+    {
+     "t": "Nasogastric feeding",
+     "role": "do not",
+     "rows": [
+      2,
+      28
+     ],
+     "why": "The bowel is obstructed, and feeding would not treat the cause."
+    }
+   ],
+   "idea": "Surgery is limited to cases where non-operative reduction is contraindicated, enema reduction fails or the child is haemodynamically unstable."
+  },
+  {
+   "id": "intus-sba-blood",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What happens to the trapped bowel",
+   "stem": "An 8-month-old girl has had bouts of severe abdominal pain since yesterday. She now passes dark red stool mixed with mucus. Ultrasound shows an ileocolic target sign. No mass or polyp is seen within the bowel.",
+   "task": "Which process best explains the blood in her stool?",
+   "options": [
+    {
+     "t": "Obstructed venous return from the bowel",
+     "role": "key",
+     "rows": [
+      14,
+      21
+     ]
+    },
+    {
+     "t": "Bleeding from a Meckel's diverticulum",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      5
+     ],
+     "why": "This can be a lead point, but that is uncommon in children and none is seen."
+    },
+    {
+     "t": "Viral hyperplasia of the Peyer's patches",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      14
+     ],
+     "why": "This can start the telescoping by acting as a lead point; it does not explain the bleeding."
+    },
+    {
+     "t": "Perforation of the ischaemic bowel wall",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "This is a later complication; bleeding comes from engorged, ischaemic bowel."
+    },
+    {
+     "t": "Erosion of an intestinal lymphoma",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      8
+     ],
+     "why": "Lymphoma can be a lead point, but lead points are more common in older children and none is seen."
+    }
+   ],
+   "idea": "In intussusception, the mesentery is drawn in with the bowel, which obstructs venous return and causes engorgement and ischaemia, leading to blood in the stool."
+  },
+  {
+   "id": "intus-sba-lethargy",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Symptoms",
+   "stem": "A 6-month-old boy has been increasingly drowsy for eight hours. He has not vomited. He is pale and afebrile. Blood glucose, inflammatory markers, brain imaging and cerebrospinal fluid are normal. A firm mass is felt in the right side of the abdomen.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Intussusception",
+     "role": "key",
+     "rows": [
+      22,
+      23,
+      20
+     ]
+    },
+    {
+     "t": "Meningitis",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Meningitis can cause lethargy, but his cerebrospinal fluid is normal and he has an abdominal mass."
+    },
+    {
+     "t": "Sepsis",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Sepsis can cause lethargy, but he has no fever, his inflammatory markers are normal and he has an abdominal mass."
+    },
+    {
+     "t": "Non-accidental head injury",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Trauma must be considered in a drowsy infant, but brain imaging is normal and he has an abdominal mass."
+    },
+    {
+     "t": "Hypoglycaemia",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Low glucose can cause lethargy, but his blood glucose is normal."
+    }
+   ],
+   "idea": "Lethargy or an altered level of consciousness may be the only presenting feature of intussusception, especially in infants."
+  },
+  {
+   "id": "intus-sba-vaccine",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Afterwards and the vaccine",
+   "stem": "A 12-week-old girl attends for routine vaccines. Four weeks ago she had intussusception, which was reduced by enema. She has recovered fully, is feeding well and has a normal examination. Her parents ask about her oral rotavirus dose.",
+   "task": "What is the most appropriate plan for this vaccine?",
+   "options": [
+    {
+     "t": "Withhold it permanently from this infant",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Give it today with advice on warning signs",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      38
+     ],
+     "why": "This advice suits parents of infants who can have the vaccine; previous intussusception is a contraindication."
+    },
+    {
+     "t": "Give it after a normal abdominal ultrasound",
+     "role": "do not",
+     "rows": [
+      38,
+      26
+     ],
+     "why": "The contraindication is the previous history, whatever a scan shows now."
+    },
+    {
+     "t": "Give it at her next routine appointment",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "Her history of intussusception will still be a contraindication."
+    },
+    {
+     "t": "Give it as programme benefits outweigh risks",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      38
+     ],
+     "why": "This is true for infants overall, but not for those with a previous history."
+    }
+   ],
+   "idea": "Rotavirus vaccine is contraindicated in infants with a previous history of intussusception."
+  }
+ ]
+}

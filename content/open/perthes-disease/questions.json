@@ -1,0 +1,279 @@
+{
+ "topic": "Perthes disease",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "per-sba-knee",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How it shows",
+   "stem": "A 6-year-old boy has had pain in his right knee and a limp for 6 weeks. He is well and has no fever. The knee has no swelling, no tenderness and full movement. Abduction and internal rotation of the right hip are limited.",
+   "task": "Which investigation should be done first?",
+   "options": [
+    {
+     "t": "Hip X-ray",
+     "role": "key",
+     "rows": [
+      14,
+      12,
+      11
+     ]
+    },
+    {
+     "t": "Knee X-ray",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "The knee is normal, and hip pain can spread to the knee."
+    },
+    {
+     "t": "Hip MRI",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "MRI is sensitive in early disease, but plain X-rays are the main means of diagnosis."
+    },
+    {
+     "t": "Bone marrow aspirate",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      14
+     ],
+     "why": "This tests for blood cancer; he is well, with signs limited to one hip."
+    },
+    {
+     "t": "Hip joint aspiration",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is for suspected infection, in a child who is feverish or cannot bear weight."
+    }
+   ],
+   "idea": "Clinical signs of Perthes disease include knee pain and limited hip abduction and internal rotation; X-rays are the main means of diagnosis."
+  },
+  {
+   "id": "per-sba-mri",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Imaging",
+   "stem": "A 5-year-old boy has limped for 5 weeks. He is well and afebrile. Internal rotation of the left hip is limited and mildly painful. Hip X-rays, in two views, are normal. Blood count and CRP are normal.",
+   "task": "Which investigation is most likely to give the diagnosis?",
+   "options": [
+    {
+     "t": "MRI of the hips",
+     "role": "key",
+     "rows": [
+      15,
+      14
+     ]
+    },
+    {
+     "t": "Ultrasound of the knee",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "The signs are in the hip, which can send pain to the knee."
+    },
+    {
+     "t": "X-ray of the lumbar spine",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "The limited movement is in the hip."
+    },
+    {
+     "t": "Blood film for sickle cells",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      14
+     ],
+     "why": "Sickle cell anaemia is a cause of similar X-ray changes; his X-rays and blood count are normal."
+    },
+    {
+     "t": "CT of the pelvis",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "MRI shows marrow oedema and perfusion deficits before X-rays change."
+    }
+   ],
+   "idea": "In Perthes disease X-rays can be normal in the early phase, and MRI is a sensitive way to detect it early."
+  },
+  {
+   "id": "per-sba-watch",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 5-year-old boy has early Perthes disease of the right hip. A small part of the femoral head is involved on X-ray and its height is kept. He has full hip movement and no pain at rest or on walking.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Observation and activity modification",
+     "role": "key",
+     "rows": [
+      22,
+      23
+     ]
+    },
+    {
+     "t": "Femoral varus osteotomy",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      23
+     ],
+     "why": "This is usually reserved for older children with severe collapse of the lateral femoral head."
+    },
+    {
+     "t": "Pavlik harness",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      22
+     ],
+     "why": "This is for babies with hip dysplasia; he has good movement and needs observation."
+    },
+    {
+     "t": "Total hip replacement",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      28
+     ],
+     "why": "He has an early, low-risk hip that can remodel."
+    },
+    {
+     "t": "Salter innominate osteotomy",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      23
+     ],
+     "why": "This containment operation is usually for older children with severe collapse."
+    }
+   ],
+   "idea": "In younger children with Perthes disease and limited femoral head involvement, observation and activity modification may be used."
+  },
+  {
+   "id": "per-sba-septic",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Other causes of a limp",
+   "stem": "A 5-year-old girl has had a limp since yesterday. Today she will not stand. Her temperature is 38.9°C and she lies with the right hip flexed and cries when it is moved. Her GP wonders about Perthes disease.",
+   "task": "What is the most appropriate action by the GP?",
+   "options": [
+    {
+     "t": "Same-day emergency hospital assessment",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Routine referral for hip X-ray",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "This suits a well child with a longer limp; she is feverish and cannot bear weight."
+    },
+    {
+     "t": "Ibuprofen and review in a week",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      17
+     ],
+     "why": "Pain relief alone would delay care for a possible joint infection."
+    },
+    {
+     "t": "Routine MRI of the hips",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      17
+     ],
+     "why": "MRI finds early Perthes disease, but she needs emergency assessment."
+    },
+    {
+     "t": "Rest at home as irritable hip",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "Irritable hip causes sudden pain, but fever and inability to bear weight need emergency care."
+    }
+   ],
+   "idea": "A limping child who cannot bear weight, or who is unwell with a fever, needs emergency care."
+  },
+  {
+   "id": "per-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The femoral head loses its blood supply",
+   "stem": "An 8-year-old boy with Perthes disease has a flattened femoral head on X-ray. His father asks why it has changed shape.",
+   "task": "Which explanation is correct?",
+   "options": [
+    {
+     "t": "Dead bone is weaker and gives way under load",
+     "role": "key",
+     "rows": [
+      4,
+      3
+     ]
+    },
+    {
+     "t": "The head slips off the neck through the growth plate",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      3
+     ],
+     "why": "That is a slipped epiphysis; here the head loses its blood supply."
+    },
+    {
+     "t": "Joint infection destroys the cartilage",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      3
+     ],
+     "why": "Infection makes a child acutely unwell; this disease follows loss of blood supply."
+    },
+    {
+     "t": "The socket was too shallow from birth",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      3
+     ],
+     "why": "That is hip dysplasia; here the problem starts in the femoral epiphysis."
+    },
+    {
+     "t": "Overgrowth of new bone pushes the head outwards",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      5
+     ],
+     "why": "New bone forms later, during healing; the weak necrotic head deforms under load."
+    }
+   ],
+   "idea": "In Perthes disease the femoral head deforms when the forces on it exceed its capacity to resist, which necrosis reduces."
+  }
+ ]
+}

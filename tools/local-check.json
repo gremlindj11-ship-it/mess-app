@@ -1,0 +1,12 @@
+{
+ "about": "Which open models read which folders (folder:rows) in the local-check trial (.github/workflows/local-check.yml).",
+ "jobs": [
+  {
+   "name": "qwen3.6-35b-a3b",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "pneumonia:2-28 osteoarthritis:2-13 sepsis:2-52 meningitis:2-13 kidney-stones:2-13 diabetes-type-2:2-27 iron-deficiency-anaemia:2-20 depression:2-15 subarachnoid-haemorrhage:2-10",
+   "batch": "4"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+# Squamous cell skin cancer: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-non-melanoma-skin-cancer-symptoms, nhs-non-melanoma-skin-cancer-causes, nhs-non-melanoma-skin-cancer-tests-and-next-steps, nhs-non-melanoma-skin-cancer-treatment, pmc11394133, pmc9323313, pmc11941642.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | pathophysiology | always | core | pmc11394133 | b10.s1 | Squamous cell carcinoma (SCC) of the skin | is | a non-melanocytic skin cancer that originates from keratinocytes.
+1p | pathophysiology | always | core | pmc9323313 | b3.s1 | Cutaneous squamous cell carcinoma | is | the second most common skin cancer.
+2p | risk factors | always | core | pmc11394133 | b10.s3 | Ultraviolet exposure | is | the main risk factor for the development of SCC of the skin.
+2 | risk factors | always | core | pmc11394133 | b5.s2-s3+b5.s5 | The risk of SCC of the skin | is higher with | older age, male sex and lighter skin types, especially pale complexions, freckles and light-coloured eyes or hair.
+3p,17 | risk factors | always | core | pmc11394133 | b5.s1+b5.s8 | People having immunosuppressive therapy, such as organ transplant recipients, | are at increased risk of | SCC of the skin, because their weakened immune systems are less able to identify and eliminate cancerous cells.
+3p | risk factors | always | extension | pmc11394133 | b5.s11 | Genetic syndromes such as xeroderma pigmentosum and epidermodysplasia verruciformis | increase | susceptibility to SCC of the skin through inherent defects in DNA repair or immune function.
+4 | mechanism | may | core | pmc11394133 | b5.s7 | Ultraviolet radiation | can cause | direct DNA damage in skin cells, leading to mutations that drive the development of SCC.
+5p | pathophysiology | may | core | pmc11394133 | b11.s7-s8 | SCC of the skin | may arise | de novo or from actinic keratoses, which are proliferations of atypical keratinocytes after chronic ultraviolet exposure.
+5p,16p | clinical features | usually | core | pmc11394133 | b14.s1-s2 | Actinic keratosis, which may be a precursor of SCC, | presents as | a small, red, rough, scaly papule, macule or plaque on light-exposed skin, and is more easily felt than seen.
+5p | clinical features | usually | core | pmc11394133 | b15.s1 | Bowen disease (SCC in situ) | presents as | a red, rough patch or slightly elevated plaque; occasionally it is pigmented.
+6 | clinical features | often | core | pmc11394133 | b16.s1 | Invasive SCC of the skin | is | a slightly elevated, rough, red papule or plaque, frequently with central ulceration.
+6 | clinical features | always | core | pmc11394133 | b16.s1+b16.s4 | Invasive SCC of the skin | is | asymptomatic but bleeds easily, even after mild trauma.
+6p | clinical features | may | extension | pmc11394133 | b16.s3 | Keratoacanthoma, which could be considered a highly differentiated form of cutaneous SCC, | presents as | a rough, raised papule on a red base with a large central keratin plug.
+7p | prognosis | always | core | pmc9323313 | b6.s2 | European high-risk factors for local or metastatic recurrence of cutaneous SCC | include | a large diameter; a site on the temple, ear or lip; greater thickness or invasion beyond subcutaneous fat; poor differentiation; desmoplasia; perineural invasion; bone erosion; and immunosuppression.
+16p | differential | sometimes | core | nhs-non-melanoma-skin-cancer-tests-and-next-steps | b24+b25 | Squamous cell carcinoma | sometimes spreads, whereas | basal cell carcinoma, the most common type of non-melanoma skin cancer, rarely spreads to other areas of the body.
+16p | differential | usually | core | pmc11941642 | b21.s1-s2 | Nodular basal cell carcinoma, in contrast to SCC, | typically presents as | a pearly or translucent papule or nodule with raised, rolled borders and often a central ulceration.
+8p | investigations | may | core | nhs-non-melanoma-skin-cancer-symptoms | b17+b24.s1 | When a GP thinks symptoms of non-melanoma skin cancer could be cancer, the patient | may get | an urgent referral for more tests or to see a specialist in hospital.
+8 | investigations | always | core | pmc11394133 | b12.s1-s2 | The diagnosis of cutaneous SCC | is | suspected clinically and made definitively by histology, through biopsy or excision of the lesion.
+9,18 | investigations | should | core | pmc9323313 | b11.s1+b11.s3-s4 | After histological confirmation of cutaneous SCC, examination | should include | palpation of the regional lymph nodes, to exclude palpable metastasis, and a full-body skin examination for another skin cancer.
+9 | investigations | may | extension | pmc9323313 | b12.s1 | In high-risk cutaneous SCC without palpable lymph nodes, European guidelines | propose considering | imaging to rule out subclinical nodal metastasis.
+10 | management | always | core | pmc9323313 | b17.s1 | In resectable primary cutaneous SCC, surgical excision | is | the first-line treatment, and it aims at complete resection with clear histological margins.
+10 | management | always | core | pmc9323313 | b18.s1 | High-risk cutaneous SCC | needs | wider safety margins at excision than low-risk tumours.
+11 | management | should | core | pmc9323313 | b20.s1-s2 | In high-risk cutaneous SCC with positive surgical margins, re-excision | is recommended | whenever possible; when it is not possible, post-operative radiotherapy is recommended.
+12 | management | may | core | pmc9323313 | b16.s1+b16.s3 | In cutaneous SCC, radiotherapy | may be considered as primary treatment when | patients are not eligible for surgery, such as those with locally advanced disease or frail older patients with comorbidities.
+13 | management | may | core | pmc11394133 | b27.s1 | In Bowen disease, topical fluorouracil or imiquimod | can be used as | treatment.
+14 | monitoring | always | core | pmc9323313 | b30.s2 | Follow-up after cutaneous SCC | aims to | detect a possible recurrence and monitor for a new primary skin cancer.
+15,18 | complications | often | core | pmc11394133 | b32.s1+b32.s3 | In high-risk cutaneous SCC, regional lymph nodes, particularly the cervical and parotid nodes, | are | the most frequent sites of metastasis.
+15 | prognosis | usually | core | pmc9323313 | b3.s5 | Primary common cutaneous SCC, which is localised with no metastasis at presentation, | has | a very good prognosis overall.

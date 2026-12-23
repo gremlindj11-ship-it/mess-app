@@ -1,0 +1,27 @@
+# Ibuprofen: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-ibuprofen-about, pmc10888557, mhra-nsaid-balance, pmc13207202, mhra-ibuprofen-cv, mhra-nsaid-pregnancy, pmc9867198, pmc13764195, pmc8256335.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1,2 | indications | always | core | nhs-ibuprofen-about | b3+b4+b5+b6+b7+b8+b9+b10 | Ibuprofen | is | a non-steroidal anti-inflammatory drug (NSAID) that helps with pain, such as headache, joint and muscle pain, toothache and period pain, and can reduce a fever.
+3 | mechanism | always | core | pmc10888557 | b38.s1-s2 | NSAIDs | work by | suppressing cyclo-oxygenase, the enzyme that helps make the prostaglandins that promote inflammation, pain and fever.
+13p,14 | indications | should | core | nhs-ibuprofen-about | b11 | Paracetamol | should be tried before | ibuprofen by people who can take it, because ibuprofen can cause more side effects.
+4 | side effects | may | core | nhs-ibuprofen-about | b53+b54+b55+b56+b57+b58+b59 | Common side effects of ibuprofen taken by mouth | include | indigestion, stomach ache, nausea and vomiting, headache, rash, dizziness, and diarrhoea or constipation.
+5p,6p | side effects | rarely | core | nhs-ibuprofen-about | b64+b65+b66+b67+b68 | Serious side effects of ibuprofen, most of them rare, | include | stomach ulcers or bleeding, anaphylaxis and kidney problems.
+5p | side effects | always | core | mhra-nsaid-balance | b9.s3 | Among the traditional NSAIDs, low-dose ibuprofen | has | the lowest gastrointestinal risk.
+5p | management | always | core | mhra-nsaid-balance | b9.s6 | Proton pump inhibitors | reduce | the gastrointestinal risks associated with NSAIDs.
+6p,16 | mechanism | always | core | pmc13207202 | b61.s1 | By blocking prostaglandin synthesis, NSAIDs | inhibit | renin secretion and constrict the afferent arterioles, which lowers the filtration rate of the kidney.
+6p,10 | interactions | may | core | pmc13207202 | b61.s2 | An NSAID taken with both a renin-angiotensin-aldosterone system inhibitor and a diuretic | can lead to | acute kidney injury and then hyperkalaemia, a harmful combination called the triple whammy.
+7p | cautions | should | core | mhra-ibuprofen-cv | b2+b3+b4+b5+b6 | High-dose ibuprofen | should be avoided in | established ischaemic heart disease, peripheral arterial disease, cerebrovascular disease, congestive heart failure (NYHA class II-III) or uncontrolled hypertension.
+8p | cautions | do not | core | mhra-ibuprofen-cv | b9 | Ibuprofen | is contraindicated in | severe heart failure.
+7p | side effects | always | core | mhra-ibuprofen-cv | b20 | Naproxen and low-dose ibuprofen | are considered to have | the most favourable thrombotic cardiovascular safety profiles of all NSAIDs.
+8p | cautions | may | core | nhs-ibuprofen-about | b75+b76+b77+b78+b79+b80+b81+b82 | Ibuprofen | may not be suitable for | people with a past reaction to an NSAID, a stomach ulcer now or before, asthma or allergies, chickenpox, a clotting problem, a past stroke, or a heart, liver or kidney condition.
+9p | cautions | do not | core | mhra-nsaid-pregnancy | b3+b27.s2 | Systemic NSAIDs, such as ibuprofen, | are contraindicated in | the last trimester of pregnancy, because of early closure of the ductus arteriosus, fetal renal dysfunction, longer maternal bleeding and weaker contractions in labour.
+9p | side effects | may | core | mhra-nsaid-pregnancy | b4+b27.s2 | Prolonged use of an NSAID such as ibuprofen from the middle of pregnancy | may be associated with | too little amniotic fluid (oligohydramnios) from fetal renal dysfunction, which is usually reversible when the drug is stopped.
+9p | cautions | should | extension | mhra-nsaid-pregnancy | b6+b27.s2 | Systemic NSAIDs, such as ibuprofen, | should be avoided | from week 20 of pregnancy unless clinically required.
+11 | interactions | should | core | pmc9867198 | b48.s4-s5 | NSAIDs | can lower | lithium clearance, so if one is needed for longer the lithium dose should be lowered and its level tested often.
+12p | interactions | may | core | mhra-ibuprofen-cv | b16.s4 | Long-term daily ibuprofen | might reduce | the heart-protecting effect of low-dose aspirin; this cannot be ruled out.
+12p | interactions | do not | core | nhs-ibuprofen-about | b100 | Ibuprofen | should not be taken with | other NSAIDs, such as naproxen or aspirin, because this can increase the risk of serious side effects like stomach ulcers.
+8p,12p | interactions | may | core | nhs-ibuprofen-about | b92+b93+b94+b95+b96+b97 | Some medicines that may not mix well with ibuprofen | are | anticoagulants such as warfarin, steroids, antidepressants and medicines that lower blood pressure.
+13p | management | should | core | mhra-ibuprofen-cv | b18+b21 | When any NSAID is prescribed, | the plan should be | the lowest effective dose for the shortest time needed to control symptoms, with regular review.
+15 | monitoring | should | core | pmc13764195 | b123.s3 | NSAIDs bought over the counter | should be asked about | explicitly in a medication history, because patients or families may not mention them.
+5p | mechanism | always | core | pmc8256335 | b40.s4+b41.s1 | Traditional NSAIDs | inhibit | both forms of cyclo-oxygenase (COX-1 and COX-2), and the prostaglandins made mainly by COX-1 are essential for protecting the stomach and gut.

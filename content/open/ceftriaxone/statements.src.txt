@@ -1,0 +1,31 @@
+# Ceftriaxone: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: gov-dsu-ceftriaxone-calcium, pmc7504675, pmc11467699, pmc12512820, pmc11124187, pmc9760817, pmc13509295, nhs-antibiotics, pmc11844117.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | mechanism | always | core | gov-dsu-ceftriaxone-calcium | b2.s1-s2 | Ceftriaxone | is | a broad-spectrum cephalosporin antibiotic given by injection or intravenous infusion.
+1p | mechanism | always | core | pmc7504675 | b5.s2+b18.s1 | Cephalosporins are beta-lactams, which | work by | blocking the last step in making peptidoglycan, a component of the bacterial cell wall that eukaryotes do not have.
+2p,14 | mechanism | always | core | pmc11467699 | b88.s3 | Ceftriaxone, compared with cefotaxime, | has | higher protein binding, a longer elimination half-life and more excretion in bile.
+2p,12 | mechanism | always | core | pmc11467699 | b29.s2-s3 | Ceftriaxone | is cleared by | both the liver and the kidneys, so it might be preferred in people with renal dysfunction, but it should be used cautiously in people with hepatic impairment.
+3 | indications | often | core | pmc11467699 | b1.s1 | Cefotaxime and ceftriaxone, two third-generation cephalosporins, | are commonly used for | severe bacterial infections, including meningitis, sepsis and respiratory tract infections.
+4p | indications | often | core | pmc12512820 | b6.s1 | Ceftriaxone | is commonly used for | meningitis, because it penetrates well into the cerebrospinal fluid even when the meninges are not inflamed.
+4p | cautions | always | core | pmc12512820 | b6.s1 | The use of ceftriaxone in meningitis | does not extend to | infection with Listeria monocytogenes or faecal streptococci (enterococci).
+5 | indications | always | core | pmc11124187 | b33.s4 | Ceftriaxone, alone or with azithromycin, | is | the currently recommended first-line treatment for gonorrhoea.
+6 | side effects | often | core | pmc11467699 | b89.s4 | Ceftriaxone | commonly causes | diarrhoea, rash, itching and reactions at the injection site.
+7,16 | side effects | may | core | pmc12512820 | b6.s3-s4 | Prolonged ceftriaxone use | is linked to | gallstones and pseudolithiasis, particularly in children, because ceftriaxone-calcium complexes can precipitate in the biliary system and form sludge or stones.
+7 | prognosis | always | core | pmc12512820 | b76.s7 | Gallstones caused by ceftriaxone | are reversible and | dissolve spontaneously after the drug is stopped.
+7 | risk factors | always | extension | pmc11467699 | b99.s11 | Gallbladder sludge or stones with ceftriaxone | are more likely with | high daily doses, prolonged treatment and impaired gallbladder emptying.
+8 | side effects | always | core | pmc11467699 | b92.s3-s5+b93.s1+b93.s4 | Ceftriaxone | is linked to a higher risk of | Clostridioides difficile infection, because much of it is excreted in bile and disturbs the gut bacteria that normally protect against it.
+9 | side effects | may | core | pmc9760817 | b4.s2 | Ceftriaxone | can cause | haemolytic anaemia, as well as nausea, vomiting, diarrhoea, biliary pseudolithiasis and urinary stones.
+9 | side effects | sometimes | extension | pmc7504675 | b21.s1-s2 | Beta-lactams given at high dose for a prolonged course | can cause | neutropenia, which is completely reversible when treatment is stopped.
+10p | cautions | do not | core | gov-dsu-ceftriaxone-calcium | b9 | Ceftriaxone | is contraindicated in | premature newborns up to a corrected age of 41 weeks.
+10p | cautions | do not | core | gov-dsu-ceftriaxone-calcium | b10+b11 | Ceftriaxone | is contraindicated in | full-term newborns up to 28 days old who need calcium-containing solutions, or who have jaundice, low albumin or acidosis.
+10p | cautions | do not | core | gov-dsu-ceftriaxone-calcium | b9+b11 | Ceftriaxone | is contraindicated in | premature newborns, and in full-term newborns who have jaundice, low albumin or acidosis, because their bilirubin binding is likely to be impaired.
+17 | mechanism | always | core | pmc13509295 | b24.s1 | Ceftriaxone | competes with | bilirubin for binding sites on albumin, which raises the risk of bilirubin encephalopathy in jaundiced newborn babies.
+14 | management | always | core | pmc13509295 | b26.s2 | Cefotaxime | is preferred over | ceftriaxone when a newborn baby needs an injected third-generation cephalosporin, because it does not share the bilirubin or calcium concerns.
+11 | cautions | may | core | nhs-antibiotics | b35+b36 | Some people | have | an allergic reaction to antibiotics, especially penicillins and cephalosporins, and in very rare cases this leads to anaphylaxis.
+11 | cautions | always | extension | pmc11844117 | b137.s1+b137.s7 | The risk of cross-reactivity between penicillin and cephalosporins | is | debated, and cross-reactions are more familiar with first-generation cephalosporins.
+13p | interactions | do not | core | gov-dsu-ceftriaxone-calcium | b12 | Ceftriaxone | must not be mixed or given at the same time as | calcium-containing intravenous solutions, in any patient, even through a different infusion line.
+13p,15 | interactions | do not | core | gov-dsu-ceftriaxone-calcium | b3.s1+b7 | Calcium-containing solutions that can precipitate with ceftriaxone | include | Hartmann's, Ringer's and some total parenteral nutrition solutions.
+13p | interactions | may | core | gov-dsu-ceftriaxone-calcium | b13 | Calcium and ceftriaxone | may be infused | one after the other in patients aged 28 days or older.
+13p | interactions | may | core | gov-dsu-ceftriaxone-calcium | b13 | Beyond the newborn period, calcium and ceftriaxone | may be infused | one after the other, if the line is flushed between them or different lines at different sites are used.
+13p | consequences | may | extension | pmc13509295 | b25.s1 | Giving ceftriaxone with calcium-containing intravenous solutions | has been associated with | fatal cardiopulmonary events in newborn babies.

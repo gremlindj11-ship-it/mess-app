@@ -1,0 +1,26 @@
+# Gabapentin: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: mhra-gabapentin-resp, pmc11070715, pmc10144480, nhs-gabapentin-questions, nhs-gabapentin-side-effects, nhs-gabapentin-who, mhra-pregabalin-resp, nhs-gabapentin-interactions, nhs-gabapentin-how.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+3 | indications | always | core | mhra-gabapentin-resp | b15+b16+b17 | Gabapentin | is indicated for | focal seizures and, in adults, peripheral neuropathic pain such as painful diabetic neuropathy and post-herpetic neuralgia.
+1,2,16 | mechanism | always | core | pmc11070715 | b56.s1-s2 | Gabapentin, a gabapentinoid, | binds to | the alpha-2-delta-1 subunit of presynaptic calcium channels, which reduces calcium currents and neurotransmitter release.
+2p,14 | mechanism | always | core | pmc10144480 | b10.s1-s2 | Gabapentin and pregabalin | both act on | the alpha-2-delta subunit of calcium channels, reducing the release of substance P, glutamate and noradrenaline.
+14 | indications | may | core | nhs-gabapentin-questions | b27+b28+b29 | Pregabalin | works in a similar way to | gabapentin, but it can also be taken for anxiety, is taken in different doses and can be taken less often.
+4 | side effects | may | core | nhs-gabapentin-side-effects | b2+b4+b7+b9+b12+b15+b17+b19 | Common side effects of gabapentin, usually mild, | include | sleepiness, tiredness, dizziness, nausea, vomiting, diarrhoea, mood changes, swollen arms and legs and blurred vision.
+4p | side effects | may | core | nhs-gabapentin-side-effects | b2+b21+b23+b25+b29+b31+b34 | Other common side effects of gabapentin | include | dry mouth, difficulty getting an erection, weight gain, memory problems, headaches and more infections than usual.
+5 | side effects | rarely | core | nhs-gabapentin-side-effects | b37+b38+b40+b42+b43+b44 | Rare serious side effects of gabapentin | include | signs of an inflamed pancreas, hallucinations, trouble breathing, and thoughts of self-harm or suicide.
+5p,8p | side effects | rarely | extension | nhs-gabapentin-side-effects | b37+b38+b41 | Muscle pain or weakness in someone on dialysis who takes gabapentin | is | a rare serious side effect that needs urgent medical advice.
+6 | side effects | may | core | mhra-gabapentin-resp | b1+b4.s1 | Gabapentin | carries a risk of | central nervous system depression, including severe respiratory depression, which has been reported even without opioids.
+7 | management | consider | core | mhra-gabapentin-resp | b2 | A change in gabapentin dose | should be considered for | patients at higher risk of respiratory depression: elderly people, those with lung or neurological disease or renal impairment, and those taking other central nervous system depressants.
+8 | cautions | should | core | pmc10144480 | b10.s4 | Gabapentin and pregabalin | are excreted by | the kidneys, so the dose should be titrated carefully to the estimated glomerular filtration rate.
+9p | cautions | should | core | nhs-gabapentin-who | b2+b3+b4+b5+b6+b7+b8 | People with a past allergic reaction or addiction to a medicine, poor kidney function, COPD or severe asthma, or who are pregnant or planning to be, | should tell | their doctor before taking gabapentin.
+9 | cautions | always | core | mhra-pregabalin-resp | b24 | In the UK, pregabalin and gabapentin | are | controlled drugs, Class C under the Misuse of Drugs Act.
+9p,12p | monitoring | should | core | mhra-pregabalin-resp | b25 | Before gabapentin is prescribed, patients | should be assessed for | a history of drug misuse, and then watched for signs of misuse and dependence.
+10,15 | interactions | may | core | nhs-gabapentin-interactions | b2 | Antacids | can reduce | the amount of gabapentin the body takes in, so it works less well.
+10,15 | management | should | core | nhs-gabapentin-interactions | b3 | People who need an antacid | should take | it well before or after gabapentin, not together with it.
+11,12 | management | should | core | mhra-gabapentin-resp | b13 | Patients who take gabapentin with an opioid | should be | observed carefully for sleepiness, sedation and respiratory depression, with the dose of one or the other reduced as needed.
+11p | interactions | may | core | nhs-gabapentin-interactions | b4+b5+b6+b7 | Medicines to check before gabapentin is taken | include | strong painkillers such as morphine, antidepressants such as amitriptyline, and antipsychotics such as olanzapine.
+13 | cautions | may | core | nhs-gabapentin-how | b31 | In epilepsy, stopping gabapentin suddenly | can cause | seizures that will not stop.
+13 | clinical features | may | core | nhs-gabapentin-how | b32+b33+b34+b35+b36+b37 | Stopping gabapentin suddenly, whatever it is taken for, | may cause | severe withdrawal symptoms, such as anxiety, difficulty sleeping, feeling sick, pain and sweating.
+13p | prevention | may | core | nhs-gabapentin-how | b38 | Gradually reducing the dose of gabapentin | can prevent | withdrawal seizures and other symptoms.
+2p | complications | may | extension | pmc11070715 | b56.s4 | Gabapentin and pregabalin | can | induce or worsen myoclonic and absence seizures.

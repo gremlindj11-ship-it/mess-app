@@ -1,0 +1,59 @@
+# Cervical cancer: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-cervical-cancer-symptoms, -causes, -tests-and-next-steps, -treatment, nhs-cervical-screening, nhs-cervical-screening-your-results, nhs-hpv-vaccine, pmc11941113, pmc9139662, pmc12469036, pmc8229781, pmc8871036.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | pathophysiology | always | extension | pmc11941113 | b58.s2 | Cervical cancer subtypes | include | squamous cell carcinoma, adenocarcinoma and adenosquamous carcinoma.
+1p | pathophysiology | always | extension | pmc8229781 | b15.s1-s2 | In a large study of invasive cervical cancer, adenocarcinomas | were less likely than | squamous cell carcinomas to test positive for HPV.
+2p | pathophysiology | most | core | nhs-cervical-cancer-causes | b1 | Nearly all cervical cancers | are caused by | infection with certain high-risk types of human papillomavirus (HPV).
+2p | pathophysiology | always | core | pmc11941113 | b3.s5 | Cervical cancer | results from | prolonged, unresolved infection with specific HPV types.
+2p,13 | pathophysiology | most | core | pmc11941113 | b13.s1 | Most HPV infections | are | transient, and early primary infection causes no noticeable symptoms.
+2p | pathophysiology | always | core | pmc11941113 | b5.s5 | HPV types 16 and 18 | have | the highest potential to cause cancer.
+3p | mechanism | always | core | pmc11941113 | b16.s1+b16.s3 | In HPV-related cancers, the viral protein E6 | inactivates | p53, which disrupts control of the cell cycle.
+3p | mechanism | always | core | pmc11941113 | b16.s1+b16.s6-s7 | In HPV-related cancers, the viral protein E7 | inhibits | pRb, which activates E2F and promotes the move from G1 to S phase.
+4 | pathophysiology | always | core | pmc11941113 | b18.s6-s7 | Cervical lesions caused by chronic high-risk HPV infection | start in | the transformation zone, at the junction between the ectocervix and endocervix.
+4 | pathophysiology | always | extension | pmc11941113 | b18.s7-s8 | Among cervical lesions, low-grade squamous intraepithelial lesions | correspond to | CIN 1, and high-grade lesions to CIN 2 and CIN 3.
+5p | risk factors | may | core | nhs-cervical-cancer-causes | b8+b9+b10+b11+b12+b13 | Cervical cancer | may be more likely with | weakened immunity (such as HIV), smoking, several births or having children at an early age, exposure in the womb to diethylstilbestrol, or past vaginal, vulval, kidney or bladder cancer.
+5p | risk factors | may | extension | nhs-cervical-cancer-causes | b8+b14 | Long-term use of the contraceptive pill | only slightly increases | the risk of cervical cancer, and for many people the benefits outweigh the risks.
+5p | risk factors | always | core | pmc11941113 | b9.s1 | Tobacco smoking | promotes | progression of lesions caused by high-risk HPV to precancer and squamous cell carcinoma of the cervix.
+5p | risk factors | may | extension | pmc11941113 | b9.s5 | HPV, especially high-risk types, | may persist in | people with defective immune responses, such as those with HIV.
+5p | risk factors | most | extension | nhs-cervical-cancer-causes | b6 | Cervical cancer | is most common in | women aged 30 to 35, but can occur at any age.
+2p | risk factors | may | core | nhs-cervical-cancer-causes | b2+b3+b4+b5+b1 | The HPV that can cause cervical cancer | can be caught from | any skin-to-skin contact of the genital area, vaginal, anal or oral sex, or sharing sex toys.
+6p,7p | prevention | always | core | nhs-cervical-cancer-causes | b16 | Cervical screening and HPV vaccination | are | the best protection against cervical cancer.
+6p | prevention | always | core | nhs-cervical-cancer-causes | b18.s2 | The HPV vaccine | helps protect against | the HPV types that cause most cervical cancers, as well as some other cancers and genital warts.
+6p | prevention | always | core | nhs-cervical-cancer-causes | b18 | The HPV vaccine that helps prevent cervical cancer | is offered to | all children aged 12 to 13.
+11 | prevention | should | core | nhs-hpv-vaccine | b59 | People vaccinated against HPV | should still attend | cervical screening, because a small chance of cervical cancer remains.
+7p | prevention | always | core | nhs-cervical-screening | b1.s1-s2 | Cervical screening invitations | are sent to | all women aged 25 to 64, every 5 years.
+7p | prevention | always | core | nhs-cervical-cancer-causes | b17 | Cervical screening | helps | find and treat changes in cervical cells before they can turn into cancer.
+7p,13 | investigations | always | core | nhs-cervical-screening-your-results | b7+b8 | A cervical screening sample in which HPV is not found | means | a very low risk of cervical cancer, with no need for further tests for abnormal cell changes, even if there have been changes in the past.
+7p | investigations | may | core | nhs-cervical-screening-your-results | b20 | Cervical screening that shows HPV with abnormal cell changes | may lead to | colposcopy.
+23 | investigations | always | core | pmc11941113 | b49.s3 | In randomised trials of cervical cancer screening, HPV testing | was | more effective than cytology.
+8 | clinical features | may | core | nhs-cervical-cancer-symptoms | b1+b2 | Cervical cancer | can cause | unusual vaginal bleeding, including bleeding during or after sex, between periods or after the menopause, or heavier periods than usual.
+8 | clinical features | may | core | nhs-cervical-cancer-symptoms | b1+b3+b4+b5 | Other symptoms of cervical cancer | include | changes in vaginal discharge, pain during sex, and pain in the lower back, pelvis or lower abdomen.
+10,12 | differential | may | core | nhs-cervical-cancer-symptoms | b1+b6 | Fibroids and endometriosis | may regularly cause | symptoms like those of cervical cancer.
+10 | clinical features | should | core | nhs-cervical-cancer-symptoms | b1+b6+b7 | People with fibroids or endometriosis who have symptoms like those of cervical cancer | should be checked by | a GP if the symptoms change, get worse or do not feel normal for them.
+14p | investigations | may | core | nhs-cervical-cancer-symptoms | b16+b17+b18+b19+b20+b24.h+b24+b11 | For symptoms that could be cervical cancer, the GP | may | examine the vulva, do a bimanual examination, view the cervix with a speculum and take a swab, then refer urgently if cancer is possible.
+15p | investigations | usually | core | nhs-cervical-cancer-tests-and-next-steps | b1 | People with abnormal cervical cells that could mean cervical cancer | are usually referred for | colposcopy, a closer look at the cervix.
+14p | investigations | may | core | nhs-cervical-cancer-tests-and-next-steps | b3 | Symptoms that could be caused by cervical cancer | may lead to | referral for colposcopy.
+15p | investigations | may | core | nhs-cervical-cancer-tests-and-next-steps | b1.h+b8+b9+b10 | At colposcopy for possible cervical cancer, | the cervix is viewed | with a microscope, usually after a liquid is applied to show abnormal areas, and a biopsy may be taken.
+15p | investigations | always | core | pmc9139662 | b3.s6 | Cervical cancer | is traditionally diagnosed by | histology of a biopsy from the primary or metastatic site.
+16 | investigations | may | core | nhs-cervical-cancer-tests-and-next-steps | b29+b30+b32+b33+b34+b35 | After a diagnosis of cervical cancer, staging tests | may include | blood tests, CT, MRI, PET or chest X-ray, and an internal examination under general anaesthetic.
+9 | pathophysiology | always | core | pmc9139662 | b4.s1 | Cervical cancer | spreads | directly to the vagina, parametrium, body of the uterus and nearby organs, through lymphatics to regional and distant nodes, and in the blood to the lungs, liver and skeleton.
+17p | management | always | core | pmc9139662 | b1.s1+b1.s3 | The mainstay of treatment for early-stage cervical cancer | is | surgery first.
+17p | management | always | core | pmc9139662 | b6.s1-s2 | Radical hysterectomy with pelvic lymph node dissection | is suitable for | early-stage invasive cervical cancer.
+17p | cautions | always | extension | pmc9139662 | b5+b6.s1+b6.s6 | In a randomised study of hysterectomy for early-stage cervical cancer, minimally invasive surgery | was associated with | more frequent relapse than open surgery.
+18p | management | some | core | pmc9139662 | b4.s3 | For highly selected patients with invasive cervical cancer, fertility-sparing surgery | can be done by | cone resection or trachelectomy.
+18p | management | always | core | nhs-cervical-cancer-treatment | b16+b18+b14 | In cervical cancer, an operation that removes the cervix but leaves the womb | makes it possible | to become pregnant in the future.
+18p | cautions | do not | core | pmc12469036 | b28.s1 | In early cervical cancer, hidden lymph node metastases | rule out | keeping the uterus, because chemoradiation is needed.
+18p | cautions | do not | extension | pmc12469036 | b26 | Fertility-sparing surgery | is not recommended for | rare, aggressive types of cervical cancer, such as small-cell neuroendocrine carcinoma, because of a high risk of recurrence and poor prognosis.
+19 | management | always | core | pmc9139662 | b1.s5 | The standard treatment for locally advanced cervical cancer | is | concurrent pelvic chemoradiotherapy, followed by a brachytherapy boost.
+19 | management | always | core | pmc8871036 | b3.s1-s2 | In locally advanced cervical cancer, the chemotherapy added to radiotherapy | is | cisplatin-based, which improved survival in randomised trials.
+22p | prognosis | always | core | pmc9139662 | b5+b7.s2 | After surgery for early-stage cervical cancer, relapse risk | is high with | positive or close margins, positive lymph nodes or microscopic involvement of the parametrium.
+22p,17p | management | always | core | pmc9139662 | b8.s7 | After surgery for high-risk, early-stage cervical cancer, adding chemotherapy to adjuvant radiotherapy | is considered | the standard way to improve survival.
+24 | management | should | core | pmc9139662 | b5+b11.s6 | In early-stage cervical cancer, when radiotherapy is likely to be needed after surgery, chemoradiation with brachytherapy | should be preferred | to avoid the combined harms of surgery and adjuvant treatment.
+20p | management | may | core | nhs-cervical-cancer-treatment | b39+b40+b37+b38 | Targeted medicines and immunotherapy | may be used for | advanced or recurrent cervical cancer, to shrink the cancer or stop it growing rather than to cure it.
+20p | management | may | extension | nhs-cervical-cancer-treatment | b31+b34 | Radiotherapy | may be given for cervical cancer | to improve symptoms such as bleeding.
+21p | complications | may | core | pmc9139662 | b5+b6.s3 | Pelvic lymph node dissection for early-stage cervical cancer | can cause | bleeding, ureteric or nerve injury, and lymphoedema.
+21p | complications | always | core | pmc9139662 | b12.s1+b1.s1 | Pelvic radiotherapy or brachytherapy for gynaecological cancer | causes | long-term gastrointestinal symptoms.
+22p | prognosis | may | core | nhs-cervical-cancer-treatment | b42+b43 | Advanced cervical cancer | may not be | curable, in which case treatment aims to limit the cancer and its symptoms and help the patient live longer.
+25p | prognosis | most | extension | pmc9139662 | b3.s4-s5 | Most new cases of cervical cancer and deaths from it | occur in | low-income and middle-income countries, where patients are often diagnosed at an advanced stage. | @LMIC
+25p | prevention | always | extension | pmc12469036 | b16.s1-s2 | Far fewer women in low-income countries than in high-income countries | have ever been | screened for cervical cancer. | @LMIC

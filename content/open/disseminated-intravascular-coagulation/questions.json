@@ -1,0 +1,278 @@
+{
+ "topic": "Disseminated intravascular coagulation",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "dic-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "The blood test pattern",
+   "stem": "A 58-year-old man is in intensive care with septic shock from pyelonephritis. Blood is oozing around his cannulas and he has new bruising. Platelets have fallen to 42 × 10⁹/L, the prothrombin time is prolonged and D-dimer is markedly raised.",
+   "task": "What is the most likely cause of the bleeding?",
+   "options": [
+    {
+     "t": "Disseminated intravascular coagulation",
+     "role": "key",
+     "rows": [
+      11,
+      7,
+      8
+     ]
+    },
+    {
+     "t": "Thrombotic thrombocytopenic purpura",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      11
+     ],
+     "why": "This requires a markedly decreased ADAMTS13 level; low platelets with a prolonged prothrombin time are the hallmark of disseminated intravascular coagulation."
+    },
+    {
+     "t": "Immune thrombocytopenia",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      11
+     ],
+     "why": "This causes isolated thrombocytopenia, but his clotting is abnormal too."
+    },
+    {
+     "t": "Haemolytic uraemic syndrome",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      11
+     ],
+     "why": "The atypical form drops platelets more but changes the prothrombin time less than he shows."
+    },
+    {
+     "t": "Heparin-induced thrombocytopenia",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      11
+     ],
+     "why": "Here the fall in platelets is more prominent and the change in prothrombin time is milder."
+    }
+   ],
+   "idea": "Low platelets, raised fibrin degradation products and a prolonged prothrombin time are the hallmark of DIC, and sepsis is its most common cause."
+  },
+  {
+   "id": "dic-sba-mx",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the cause first",
+   "stem": "A 66-year-old woman has disseminated intravascular coagulation caused by sepsis from an infected gallbladder. Platelets are 64 × 10⁹/L and the prothrombin time is slightly prolonged. She has no bleeding.",
+   "task": "Which part of her management matters most?",
+   "options": [
+    {
+     "t": "Antibiotics and control of the infection",
+     "role": "key",
+     "rows": [
+      15,
+      16
+     ]
+    },
+    {
+     "t": "Transfusion of pooled platelets",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      15
+     ],
+     "why": "This is advised when there is thrombocytopenia with major bleeding."
+    },
+    {
+     "t": "Urgent plasma exchange",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is recommended for certain thrombotic microangiopathies, such as TTP, but not for this condition."
+    },
+    {
+     "t": "Intravenous tranexamic acid",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      15
+     ],
+     "why": "This may be permitted for early fibrinolytic disease after trauma or childbirth."
+    },
+    {
+     "t": "Treatment-dose heparin infusion",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      15
+     ],
+     "why": "Heparin is recommended where thrombosis is the main clinical feature."
+    }
+   ],
+   "idea": "Treating the underlying disorder is the most important principle in DIC; in sepsis that means treating the infection and supporting the circulation and organs."
+  },
+  {
+   "id": "dic-sba-plt",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the cause first",
+   "stem": "A 30-year-old woman develops disseminated intravascular coagulation after placental abruption. The baby has been delivered and the uterus is well contracted. She has heavy vaginal bleeding and oozing from her wound. Platelets are 28 × 10⁹/L.",
+   "task": "Alongside treating the cause and replacing blood, what should be given?",
+   "options": [
+    {
+     "t": "Platelet transfusion",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Prophylactic enoxaparin",
+     "role": "do not",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "This is for patients who are not bleeding; heparin is used with caution or suspended in those who are."
+    },
+    {
+     "t": "Treatment-dose heparin infusion",
+     "role": "do not",
+     "rows": [
+      27,
+      19
+     ],
+     "why": "Heparin is for disease where thrombosis predominates, and is used with caution or suspended in bleeding patients."
+    },
+    {
+     "t": "High-dose prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      18
+     ],
+     "why": "Platelets are what is advised for thrombocytopenia with major bleeding."
+    },
+    {
+     "t": "Plasma exchange",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is recommended for TTP but not for this condition."
+    }
+   ],
+   "idea": "Platelet transfusion is advised for DIC with thrombocytopenia and major bleeding."
+  },
+  {
+   "id": "dic-sba-hep",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treat the cause first",
+   "stem": "A 72-year-old man with metastatic pancreatic cancer has disseminated intravascular coagulation. He is receiving prophylactic low molecular weight heparin. Overnight he passes a large amount of melaena, and his platelets are 17 × 10⁹/L.",
+   "task": "What should happen to his heparin?",
+   "options": [
+    {
+     "t": "It should be suspended",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "It should be increased to a treatment dose",
+     "role": "do not",
+     "rows": [
+      19,
+      27
+     ],
+     "why": "Heparin is recommended where thrombosis predominates; he is bleeding with very low platelets."
+    },
+    {
+     "t": "It should be continued at the same dose",
+     "role": "do not",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "Prophylaxis is advocated for patients who are not bleeding."
+    },
+    {
+     "t": "It should be changed to unfractionated heparin",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "The caution about bleeding applies to heparin use in general."
+    },
+    {
+     "t": "It should be given with tranexamic acid",
+     "role": "do not",
+     "rows": [
+      19,
+      21
+     ],
+     "why": "Tranexamic acid may be permitted after trauma or childbirth, and heparin should be suspended while he bleeds."
+    }
+   ],
+   "idea": "In DIC, heparin should be used with caution or suspended in patients who are bleeding or have very low platelets."
+  },
+  {
+   "id": "dic-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Clotting spreads out of control",
+   "stem": "A 24-year-old man with severe burns develops disseminated intravascular coagulation. He has dusky, necrotic toes and is also bleeding from his cannula sites.",
+   "task": "What best explains why he is bleeding as well as clotting?",
+   "options": [
+    {
+     "t": "Platelets and clotting factors are used up",
+     "role": "key",
+     "rows": [
+      4,
+      2
+     ]
+    },
+    {
+     "t": "Thrombin is no longer being generated",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "Thrombin generation spreads beyond the first site of injury in this condition."
+    },
+    {
+     "t": "Fibrinolysis is persistently suppressed",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      4
+     ],
+     "why": "This is typical of the condition, but it promotes clotting."
+    },
+    {
+     "t": "His ADAMTS13 level is severely reduced",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      4
+     ],
+     "why": "A markedly decreased level is required for the diagnosis of TTP."
+    },
+    {
+     "t": "He was born without a clotting factor",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      4
+     ],
+     "why": "The condition is acquired, and its factors are lost by consumption."
+    }
+   ],
+   "idea": "Platelet dysfunction and the consumption of platelets and clotting factors contribute to bleeding in DIC."
+  }
+ ]
+}

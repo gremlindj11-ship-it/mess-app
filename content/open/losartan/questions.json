@@ -1,0 +1,222 @@
+{
+ "topic": "Losartan",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "losartan-sba-cough",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 58-year-old woman started ramipril for high blood pressure two months ago. She has had a tickly dry cough since then, and it keeps her awake. Her blood pressure is well controlled at 132/78 mmHg. Chest examination and chest X-ray are normal. She does not smoke.",
+   "task": "What is the most suitable change to her treatment?",
+   "options": [
+    {
+     "t": "Stop ramipril and start losartan",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Stop ramipril and start lisinopril",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "Lisinopril is another ACE inhibitor, so the cough may continue."
+    },
+    {
+     "t": "Continue ramipril and add losartan",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "An ACE inhibitor with an ARB is not recommended."
+    },
+    {
+     "t": "Continue ramipril and add spironolactone",
+     "role": "do not",
+     "rows": [
+      18,
+      5
+     ],
+     "why": "This does not treat the cough and raises the risk of severe hyperkalaemia."
+    },
+    {
+     "t": "Stop ramipril and use a potassium salt substitute",
+     "role": "do not",
+     "rows": [
+      19,
+      5
+     ],
+     "why": "This leaves her without treatment, and potassium does not help the cough."
+    }
+   ],
+   "idea": "A person who cannot take an ACE inhibitor because of a dry cough may be able to switch to an ARB such as losartan."
+  },
+  {
+   "id": "losartan-sba-triple",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 74-year-old man takes losartan and indapamide for high blood pressure. For the past week he has taken ibuprofen three times a day for knee pain. He feels tired. Creatinine has risen from 96 to 214 micromol/L, and potassium is 5.9 mmol/L. He has no urinary symptoms.",
+   "task": "What best explains these results?",
+   "options": [
+    {
+     "t": "Kidney injury from combined medicines",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Severe allergic reaction to losartan",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      20
+     ],
+     "why": "Anaphylaxis causes throat swelling, a rash or breathing difficulty."
+    },
+    {
+     "t": "Potassium loss caused by losartan",
+     "role": "do not",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "Losartan can raise potassium by reducing aldosterone."
+    },
+    {
+     "t": "Kidney disease caused by type 2 diabetes",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      20
+     ],
+     "why": "He is not known to have diabetes, and the change came within a week of a new medicine."
+    },
+    {
+     "t": "Liver damage caused by losartan",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      20
+     ],
+     "why": "Liver problems are possible, but they do not explain the sudden rise in creatinine."
+    }
+   ],
+   "idea": "A renin-angiotensin inhibitor, a diuretic and an NSAID together can cause acute kidney injury and then hyperkalaemia."
+  },
+  {
+   "id": "losartan-sba-pregnancy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions",
+   "stem": "A 31-year-old woman takes losartan for high blood pressure. She did not plan to become pregnant, but a test is positive and she is about six weeks pregnant. Her blood pressure is 138/84 mmHg, and she feels well.",
+   "task": "What should be done about losartan?",
+   "options": [
+    {
+     "t": "Stop it now and start a suitable alternative",
+     "role": "key",
+     "rows": [
+      13,
+      15
+     ]
+    },
+    {
+     "t": "Continue it until the second trimester, then stop",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "It should be stopped as soon as possible after pregnancy is diagnosed."
+    },
+    {
+     "t": "Change it to ramipril for the rest of the pregnancy",
+     "role": "do not",
+     "rows": [
+      13,
+      15
+     ],
+     "why": "ACE inhibitors carry the same warning."
+    },
+    {
+     "t": "Continue it, with extra scans of the baby's kidneys",
+     "role": "do not",
+     "rows": [
+      13,
+      15
+     ],
+     "why": "Scans do not remove the risk to the baby's kidneys."
+    },
+    {
+     "t": "Stop it only if her blood pressure falls",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "The reason to stop is the risk to the baby, not her blood pressure."
+    }
+   ],
+   "idea": "An ACE inhibitor or ARB should be stopped as soon as possible once pregnancy is diagnosed."
+  },
+  {
+   "id": "losartan-sba-monitoring",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and illness",
+   "stem": "A 63-year-old man with type 2 diabetes starts losartan for diabetic kidney disease. He takes metformin and no other medicine. He asks which checks he will need because of the losartan.",
+   "task": "Which checks are most important?",
+   "options": [
+    {
+     "t": "Blood pressure, creatinine and potassium",
+     "role": "key",
+     "rows": [
+      22,
+      8
+     ]
+    },
+    {
+     "t": "Blood pressure, thyroid function and calcium",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      8
+     ],
+     "why": "Losartan can affect the kidneys and potassium, not the thyroid."
+    },
+    {
+     "t": "Weight, blood glucose and cholesterol",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      8
+     ],
+     "why": "These matter in diabetes but do not detect the recognised harms of losartan."
+    },
+    {
+     "t": "Clotting tests, platelets and haemoglobin",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      8
+     ],
+     "why": "Clotting tests do not detect raised potassium or renal dysfunction."
+    },
+    {
+     "t": "Lung function, chest X-ray and oxygen saturation",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      6
+     ],
+     "why": "These do not check for the recognised harms of losartan."
+    }
+   ],
+   "idea": "ARBs can cause renal dysfunction and raise potassium, so these are checked along with blood pressure."
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+  "topic": "Hydroxocobalamin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers why vitamin B12 is injected, who needs it for life, how it differs from cyanocobalamin and folic acid, and its use for cyanide poisoning.",
+  "not_covered": "The gaps list doses, exact intervals, how high-dose tablets compare with injections, and whether the cyanide use can harm the kidneys.",
+  "idea": "Hydroxocobalamin replaces vitamin B12 by injection, which bypasses a gut that cannot absorb it; the same molecule can take up cyanide.",
+  "idea_rows": [
+    2,
+    6,
+    11
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Hydroxocobalamin is a man-made version of vitamin B12, which the body needs to make red blood cells.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Lack of vitamin B12 or folic acid impairs DNA synthesis and causes megaloblastic anaemia."
+        },
+        {
+          "row": 11,
+          "short": "It also binds cyanide to form cyanocobalamin, which is passed in the urine."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Vitamin B12 deficiency anaemia is usually treated with injections of hydroxocobalamin.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "The most common cause in the UK is pernicious anaemia."
+        },
+        {
+          "row": 6,
+          "short": "The immune system attacks the stomach cells that make intrinsic factor, so vitamin B12 cannot be absorbed."
+        },
+        {
+          "row": 10,
+          "short": "It is also given intravenously for suspected cyanide poisoning, for example from smoke in a fire."
+        }
+      ]
+    },
+    {
+      "h": "How it is given",
+      "bridge": "Hydroxocobalamin is given as an injection, a few times a week at first and then less often.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "If the cause is not diet, injections are usually needed for life."
+        },
+        {
+          "row": 9,
+          "short": "If the cause is diet, daily tablets or occasional injections may be enough."
+        },
+        {
+          "row": 21,
+          "short": "It is preferred to cyanocobalamin for injections in the UK, because it stays in the body for longer."
+        },
+        {
+          "row": 20,
+          "short": "Missing an injection may let the level fall further and make symptoms worse."
+        }
+      ]
+    },
+    {
+      "h": "Side effects and cautions",
+      "bridge": "Side effects of hydroxocobalamin include soreness or itching at the injection site, nausea, headaches and hot flushes.",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Serious side effects are mostly rare: anaphylaxis, arrhythmia and blistering skin reactions."
+        },
+        {
+          "row": 16,
+          "short": "It may not be suitable for people who are allergic to cobalt."
+        },
+        {
+          "row": 17,
+          "short": "It can usually be given in pregnancy."
+        },
+        {
+          "row": 19,
+          "short": "When used for cyanide poisoning, it can interfere with pulse oximetry and creatinine measurements."
+        }
+      ]
+    },
+    {
+      "h": "Not missing nerve damage",
+      "bridge": "People with nerve symptoms from vitamin B12 deficiency should be referred to a haematologist.",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Nerve damage can occur without anaemia or large red blood cells."
+        },
+        {
+          "row": 23,
+          "short": "Vitamin B12 should be checked before folic acid is started, because folic acid can mask the deficiency while nerves are harmed."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Hydroxocobalamin",
+          "url": "https://www.nhs.uk/medicines/hydroxocobalamin/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Check vitamin B12 before starting folic acid.",
+    "Nerve damage can occur without anaemia.",
+    "Deficiency not caused by diet usually needs injections for life."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and exact intervals"
+    },
+    {
+      "t": "How high-dose tablets compare with injections"
+    },
+    {
+      "t": "Whether the cyanide use can harm the kidneys"
+    },
+    {
+      "t": "How quickly nerve symptoms recover"
+    }
+  ]
+}
