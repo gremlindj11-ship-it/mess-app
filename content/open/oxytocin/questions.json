@@ -1,0 +1,215 @@
+{
+ "topic": "Oxytocin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "oxy-sba-distress",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Harms",
+   "stem": "A 28-year-old woman in slow labour is having an oxytocin infusion. Over the last half hour her contractions have come one after another with no rest between them, and the baby's heart rate has become abnormal. Her blood pressure is normal, and there is no bleeding.",
+   "task": "What is the most likely cause of the baby's distress?",
+   "options": [
+    {
+     "t": "Reduced blood flow to the placenta",
+     "role": "key",
+     "rows": [
+      15,
+      14
+     ]
+    },
+    {
+     "t": "Direct effect of oxytocin on the baby's heart",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "The distress comes from the over-contracted uterus, not from a direct effect on the baby's heart."
+    },
+    {
+     "t": "A fall in the mother's blood pressure",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      15
+     ],
+     "why": "This is a recognised side effect, but her blood pressure is normal."
+    },
+    {
+     "t": "Water intoxication in the mother",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      15
+     ],
+     "why": "This would affect the mother first, for example with convulsions; the contractions explain the picture."
+    },
+    {
+     "t": "Blood loss from the mother",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "There is no bleeding, and the change followed very frequent contractions."
+    }
+   ],
+   "idea": "Over-contraction of the uterus squeezes blood vessels and reduces blood flow to the placenta."
+  },
+  {
+   "id": "oxy-sba-asthma",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What it is not",
+   "stem": "A 32-year-old woman bleeds heavily after a vaginal birth. Her uterus is soft despite massage and an oxytocin infusion, and tranexamic acid has been given. The placenta is complete and there are no tears. She has severe asthma. Her blood pressure was normal throughout pregnancy.",
+   "task": "Which drug should be avoided?",
+   "options": [
+    {
+     "t": "Carboprost",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Methylergometrine",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This should be avoided in hypertension, which she does not have."
+    },
+    {
+     "t": "Misoprostol",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This is another second-line drug; it is carboprost that should not be used in asthma."
+    },
+    {
+     "t": "Further oxytocin",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "This is the usual first drug, and asthma is not a reason to avoid it."
+    },
+    {
+     "t": "Fluids into a vein",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "These should be given alongside the drugs that contract the uterus."
+    }
+   ],
+   "idea": "Carboprost should not be used in asthma, and methylergometrine should not be used in hypertension."
+  },
+  {
+   "id": "oxy-sba-third",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 30-year-old woman has just given birth to a healthy baby after an uncomplicated labour. The placenta has now been delivered complete. She has no asthma or high blood pressure, and her bleeding so far is light. She has agreed to active management of this stage.",
+   "task": "Which drug should be given now to reduce her risk of heavy bleeding?",
+   "options": [
+    {
+     "t": "Oxytocin",
+     "role": "key",
+     "rows": [
+      6,
+      7
+     ]
+    },
+    {
+     "t": "Atosiban",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This blocks the oxytocin receptor and would stop the uterus contracting."
+    },
+    {
+     "t": "Carboprost",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This is a second-line drug for bleeding that continues after oxytocin."
+    },
+    {
+     "t": "Dinoprostone",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This prostaglandin is used to ripen the cervix before labour."
+    },
+    {
+     "t": "None until she bleeds heavily",
+     "role": "do not",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "The drug is given to prevent heavy bleeding, not only to treat it."
+    }
+   ],
+   "idea": "Oxytocin should be given immediately after delivery of the placenta, and is the first choice for preventing postpartum haemorrhage."
+  },
+  {
+   "id": "oxy-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 26-year-old woman is offered an infusion to speed up her labour at term. A student notes that the same dose has much less effect on the uterus early in pregnancy, although natural levels of the hormone change little.",
+   "task": "What best explains the difference?",
+   "options": [
+    {
+     "t": "The uterus has more oxytocin receptors at term",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "The kidneys clear oxytocin more slowly at term",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "The change lies in the uterus itself, which gains receptors."
+    },
+    {
+     "t": "The placenta blocks oxytocin in early pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "The change lies in the uterus itself, which gains receptors."
+    },
+    {
+     "t": "The uterus has less calcium in early pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "Oxytocin raises calcium in muscle cells through its receptors, and it is the receptors that increase."
+    },
+    {
+     "t": "The pituitary stops making oxytocin before term",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      4
+     ],
+     "why": "Levels of the hormone change little; the number of receptors rises."
+    }
+   ],
+   "idea": "Oxytocin receptors increase in number during pregnancy, which may partly explain the greater sensitivity at term."
+  }
+ ]
+}

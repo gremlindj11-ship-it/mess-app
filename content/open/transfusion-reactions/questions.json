@@ -1,0 +1,283 @@
+{
+ "topic": "Transfusion reactions",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "transf-sba-stop",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First steps",
+   "stem": "A 58-year-old woman on a surgical ward is having a red cell transfusion for anaemia after a hemicolectomy. Fifteen minutes after it starts she feels cold and shivery and has pain in both loins. Her temperature is 38.9°C, pulse 118/min and blood pressure 92/54 mmHg.",
+   "task": "What is the most appropriate immediate action?",
+   "options": [
+    {
+     "t": "Stop the transfusion and keep the line open",
+     "role": "key",
+     "rows": [
+      3,
+      7
+     ]
+    },
+    {
+     "t": "Slow the transfusion and give paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      7
+     ],
+     "why": "This can suit a mild rise in temperature alone; loin pain and low blood pressure suggest haemolysis."
+    },
+    {
+     "t": "Slow the transfusion and give a diuretic",
+     "role": "do not",
+     "rows": [
+      21,
+      10
+     ],
+     "why": "A diuretic is for circulatory overload; a haemolytic reaction is managed with fluid resuscitation."
+    },
+    {
+     "t": "Continue the transfusion and take blood cultures",
+     "role": "do not",
+     "rows": [
+      24,
+      7
+     ],
+     "why": "Cultures are useful if infection is suspected, but the transfusion has to stop first."
+    },
+    {
+     "t": "Continue the transfusion and repeat the crossmatch",
+     "role": "do not",
+     "rows": [
+      9,
+      7
+     ],
+     "why": "The repeat crossmatch is part of the work-up, done after the transfusion has stopped."
+    }
+   ],
+   "idea": "Initial management for all types of transfusion reaction includes stopping the transfusion and keeping the intravenous line open."
+  },
+  {
+   "id": "transf-sba-taco",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating each reaction",
+   "stem": "An 81-year-old man with heart failure and chronic kidney disease becomes breathless two hours into his second unit of red cells. The transfusion is stopped and he is given oxygen. He has distended neck veins, bilateral crackles and a blood pressure of 178/96 mmHg. Chest X-ray shows pulmonary oedema and NT-proBNP is markedly raised.",
+   "task": "What is the most appropriate treatment to add?",
+   "options": [
+    {
+     "t": "Intravenous furosemide",
+     "role": "key",
+     "rows": [
+      21,
+      17,
+      20
+     ]
+    },
+    {
+     "t": "Intravenous fluid bolus",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      16
+     ],
+     "why": "Fluid resuscitation is for an acute haemolytic reaction; he already has pulmonary oedema from excess volume."
+    },
+    {
+     "t": "Intramuscular adrenaline",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This treats anaphylaxis; he has signs of overload and no skin or allergic features."
+    },
+    {
+     "t": "Intravenous broad-spectrum antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      23
+     ],
+     "why": "This is for a septic reaction, which brings fever and low blood pressure."
+    },
+    {
+     "t": "Oral antihistamine",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      21
+     ],
+     "why": "An antihistamine may be given for a rash; it does not treat circulatory overload."
+    }
+   ],
+   "idea": "TACO is managed with oxygen, ventilatory support if needed, and a diuretic once the diagnosis is confirmed."
+  },
+  {
+   "id": "transf-sba-trali",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Breathlessness after a transfusion",
+   "stem": "A 34-year-old woman with no heart or kidney disease is given fresh frozen plasma after a postpartum haemorrhage. Three hours later she is severely breathless. Her temperature is 38.2°C, blood pressure 88/50 mmHg and oxygen saturation 84% on air. Her neck veins are flat. Chest X-ray shows bilateral infiltrates, and her echocardiogram and NT-proBNP are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Transfusion-related acute lung injury",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Transfusion-associated circulatory overload",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      18
+     ],
+     "why": "It also causes hypoxia and bilateral infiltrates, but a raised NT-proBNP would support it, and fever with low blood pressure points to lung injury."
+    },
+    {
+     "t": "Febrile non-haemolytic transfusion reaction",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      18
+     ],
+     "why": "This is fever without haemolysis; it does not explain severe hypoxia with bilateral infiltrates."
+    },
+    {
+     "t": "Acute haemolytic transfusion reaction",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      18
+     ],
+     "why": "The classic triad is fever, kidney pain and haemoglobinuria; lung infiltrates with hypoxia fit lung injury."
+    },
+    {
+     "t": "Allergic transfusion reaction",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      18
+     ],
+     "why": "This ranges from skin signs to airway involvement; she has bilateral infiltrates and no skin signs."
+    }
+   ],
+   "idea": "Unlike TACO, TRALI may bring fever and low blood pressure, with flat neck veins, a normal echocardiogram and normal NT-proBNP."
+  },
+  {
+   "id": "transf-sba-septic",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First steps",
+   "stem": "A 66-year-old man with acute leukaemia develops rigors 40 minutes into a platelet infusion. His temperature is 39.8°C and blood pressure 84/46 mmHg. The transfusion is stopped and fluids are started. The laboratory finds no evidence of haemolysis.",
+   "task": "Which samples are most likely to confirm the suspected cause?",
+   "options": [
+    {
+     "t": "Cultures from the patient and the unit",
+     "role": "key",
+     "rows": [
+      24,
+      23
+     ]
+    },
+    {
+     "t": "Repeat crossmatch and elution test",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      23
+     ],
+     "why": "These look for a haemolytic reaction, and there is no evidence of haemolysis."
+    },
+    {
+     "t": "Haptoglobin and lactate dehydrogenase",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      23
+     ],
+     "why": "These show haemolysis, which has not been found."
+    },
+    {
+     "t": "Brain natriuretic peptide",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      23
+     ],
+     "why": "This helps with circulatory overload, which causes breathlessness and pulmonary oedema."
+    },
+    {
+     "t": "Blood smear for spherocytes",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      23
+     ],
+     "why": "Spherocytes support haemolysis; high fever and low blood pressure without haemolysis suggest bacterial infection."
+    }
+   ],
+   "idea": "When bacterial infection after a transfusion is suspected, culture samples should be taken from the patient and every transfused blood product."
+  },
+  {
+   "id": "transf-sba-id",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What goes wrong",
+   "stem": "A 47-year-old man in a busy emergency department is given red cells labelled group A. Within minutes he has fever, loin pain and red urine. His own blood group is later confirmed as group O.",
+   "task": "Which error most commonly leads to this reaction?",
+   "options": [
+    {
+     "t": "Misidentifying the patient or the sample",
+     "role": "key",
+     "rows": [
+      6,
+      28,
+      4
+     ]
+    },
+    {
+     "t": "Using a unit contaminated with bacteria",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      6
+     ],
+     "why": "Bacterial contamination causes a septic reaction; it does not cause an ABO mismatch."
+    },
+    {
+     "t": "Giving the unit too quickly",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      6
+     ],
+     "why": "Excess volume leads to circulatory overload, with breathlessness and pulmonary oedema."
+    },
+    {
+     "t": "Overlooking a past allergy to plasma",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      6
+     ],
+     "why": "Allergic reactions come from histamine release, not from red cells being destroyed."
+    },
+    {
+     "t": "Overlooking his heart failure history",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      6
+     ],
+     "why": "Heart failure is a risk factor for circulatory overload, not for haemolysis."
+    }
+   ],
+   "idea": "Immunological incompatibility is generally caused by misidentification of the patient or the blood sample at collection or transfusion."
+  }
+ ]
+}

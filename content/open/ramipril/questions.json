@@ -1,0 +1,223 @@
+{
+ "topic": "Ramipril",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ramipril-sba-cough",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 58-year-old man has had a tickly, dry cough since shortly after starting ramipril for high blood pressure. It wakes him at night and he wants to stop the tablets. He has never smoked. His chest is clear, his chest X-ray is normal and his blood pressure is now well controlled.",
+   "task": "What is the most appropriate change to his treatment?",
+   "options": [
+    {
+     "t": "Switch ramipril to candesartan",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Switch ramipril to lisinopril",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      5
+     ],
+     "why": "Lisinopril is another ACE inhibitor, so it does not solve a cough caused by the class."
+    },
+    {
+     "t": "Add candesartan to ramipril",
+     "role": "do not",
+     "rows": [
+      15,
+      7
+     ],
+     "why": "Combining the two classes is not recommended, and the ACE inhibitor would still be there."
+    },
+    {
+     "t": "Move ramipril to bedtime",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      7
+     ],
+     "why": "Bedtime dosing helps with first-dose dizziness, not with cough."
+    },
+    {
+     "t": "Stop ramipril with no replacement",
+     "role": "do not",
+     "rows": [
+      22,
+      7
+     ],
+     "why": "Blood pressure may rise again; another type of blood pressure medicine can be used."
+    }
+   ],
+   "idea": "When a dry cough means an ACE inhibitor cannot be taken, the usual switch is to an angiotensin receptor blocker."
+  },
+  {
+   "id": "ramipril-sba-sickday",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 71-year-old woman with type 2 diabetes and chronic kidney disease takes ramipril. For two days she has had vomiting and severe watery diarrhoea and has kept little down. Her blood pressure is 98/60 mmHg. Potassium is 5.9 mmol/L (normal 3.5 to 5.3) and creatinine is well above her usual level.",
+   "task": "What is the most appropriate plan for her ramipril?",
+   "options": [
+    {
+     "t": "Pause it until she is eating and drinking normally",
+     "role": "key",
+     "rows": [
+      20,
+      10
+     ]
+    },
+    {
+     "t": "Continue it and repeat the blood tests at her next review",
+     "role": "do not",
+     "rows": [
+      20,
+      10
+     ],
+     "why": "Dehydration adds to the risk of renal dysfunction leading to hyperkalaemia, and she already has both."
+    },
+    {
+     "t": "Swap it for losartan and carry on treatment",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      7
+     ],
+     "why": "This switch is used for cough; angiotensin receptor blockers also raise potassium and affect the kidneys."
+    },
+    {
+     "t": "Move the dose to bedtime until she recovers",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "Bedtime dosing is for first-dose dizziness; she needs the medicine paused."
+    },
+    {
+     "t": "Continue it and add a potassium-based salt substitute",
+     "role": "do not",
+     "rows": [
+      18,
+      20
+     ],
+     "why": "Salt substitutes are high in potassium and could raise her level further."
+    }
+   ],
+   "idea": "A person on ramipril with vomiting or severe diarrhoea may be advised to stop it until eating and drinking normally."
+  },
+  {
+   "id": "ramipril-sba-pregnancy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 33-year-old woman has taken ramipril for high blood pressure for three years. She did not plan to conceive, but a home test this morning is positive and her last period was seven weeks ago. She feels well and her blood pressure is 134/82 mmHg.",
+   "task": "What is the most appropriate advice about her blood pressure treatment?",
+   "options": [
+    {
+     "t": "Stop ramipril now and review the need for an alternative",
+     "role": "key",
+     "rows": [
+      13,
+      12
+     ]
+    },
+    {
+     "t": "Switch ramipril to losartan for the rest of the pregnancy",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Angiotensin receptor blockers should also be stopped when pregnancy is diagnosed."
+    },
+    {
+     "t": "Stay on ramipril until the start of the third trimester",
+     "role": "do not",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "The baby's kidneys can be affected, especially in the second and third trimesters."
+    },
+    {
+     "t": "Stay on ramipril with closer potassium checks",
+     "role": "do not",
+     "rows": [
+      19,
+      13
+     ],
+     "why": "Potassium checks protect the mother; they do not remove the risk to the baby."
+    },
+    {
+     "t": "Stop ramipril once her blood pressure is lower",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "The reason to stop is the pregnancy, so it should not wait for a blood pressure change."
+    }
+   ],
+   "idea": "When pregnancy is diagnosed, an ACE inhibitor should be stopped as soon as possible and an alternative started if appropriate."
+  },
+  {
+   "id": "ramipril-sba-potassium",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 76-year-old man with heart failure and chronic kidney disease takes ramipril. A week after a new medicine was added he feels weak. His potassium is 6.6 mmol/L (normal 3.5 to 5.3); it was 4.9 mmol/L before the change.",
+   "task": "Which added medicine is most likely to have contributed to this result?",
+   "options": [
+    {
+     "t": "Spironolactone",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Low-dose aspirin",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "Daily low-dose aspirin is safe to take with ramipril."
+    },
+    {
+     "t": "Isosorbide mononitrate",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      14
+     ],
+     "why": "Nitrates can add to low blood pressure; the medicine linked with severe hyperkalaemia here is spironolactone."
+    },
+    {
+     "t": "Baclofen",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      14
+     ],
+     "why": "Baclofen can add to low blood pressure; the medicine linked with severe hyperkalaemia here is spironolactone."
+    },
+    {
+     "t": "Tamsulosin",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      14
+     ],
+     "why": "Medicines for an enlarged prostate can add to low blood pressure, not severe hyperkalaemia."
+    }
+   ],
+   "idea": "Spironolactone with an ACE inhibitor increases the risk of severe hyperkalaemia, particularly with marked renal impairment."
+  }
+ ]
+}

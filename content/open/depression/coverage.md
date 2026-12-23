@@ -1,0 +1,41 @@
+# Depression: how much of the topic has an agreed statement
+
+Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
+
+- Statements written: 34. Checked by at least one checker: 14. **Agreed by two: 11.**
+- Checklist items: 22. **With an agreed statement: 8.** Partly: 4. Written but not agreed: 4. Nothing found in the sources: 6.
+
+| Source | Statements | Agreed |
+|---|---|---|
+| nhs-depression-in-adults | 1 | 1 |
+| nhs-depression-in-adults-causes | 1 | 1 |
+| nhs-depression-in-adults-symptoms | 7 | 7 |
+| nhs-depression-in-adults-treatment | 5 | 2 |
+| pmc8395812 | 12 | 0 |
+| pmc12028769 | 3 | 0 |
+| pmc13186301 | 5 | 0 |
+
+| # | Area | Item | State | Statement rows |
+|---|---|---|---|---|
+| 1 | Definition | Distinguishing depression from low mood | agreed | 2 |
+| 2 | Risk | Risk factors | partly | 3 |
+| 3 | Presentation | Psychological symptoms | partly | 4 |
+| 4 | Presentation | Physical symptoms | agreed | 5 |
+| 5 | Presentation | Social and functional symptoms | agreed | 6 |
+| 6 | Assessment | Duration and severity | agreed | 7 |
+| 7 | Assessment | Urgent safety assessment | nothing found |  |
+| 8 | Investigations | Excluding physical causes | nothing found |  |
+| 9 | Management | Support and self-help | written, not agreed | 11 |
+| 10 | Management | Talking therapies | partly | 12 |
+| 11 | Management | Medication | written, not agreed | 13, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31 |
+| 12 | Management | Specialist care | partly | 14, 31, 32, 33, 34, 35 |
+| 13 | Monitoring | Follow-up | written, not agreed | 11, 17, 19, 21, 29, 30 |
+| 14 | Prevention | Relapse prevention | nothing found |  |
+| 15 | Confused with | Bipolar disorder | agreed | 8 |
+| 16 | Confused with | Bereavement | agreed | 9 |
+| 17 | Often missed | Depression with physical complaints | agreed | 5 |
+| 18 | Often missed | Depression after childbirth | agreed | 10 |
+| 19 | Why | Why activity can help | nothing found |  |
+| 20 | Why | Why antidepressants should be tapered | written, not agreed | 15, 26 |
+| 21 | Elsewhere in the world | Regional burden | nothing found |  |
+| 22 | Elsewhere in the world | Access to assessment or treatment | nothing found |  |

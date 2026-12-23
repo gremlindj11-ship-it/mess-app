@@ -1,0 +1,429 @@
+{
+ "topic": "Endometriosis",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "endo-delay",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why diagnosis takes time",
+   "stem": "A 24-year-old has had painful periods for years and was told it was irritable bowel syndrome. She is now found to have endometriosis.",
+   "task": "Why is endometriosis often diagnosed late?",
+   "options": [
+    {
+     "t": "Its symptoms resemble other conditions such as IBS",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "A single blood test misses it at first",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Laparoscopy can confirm the diagnosis; it takes time because symptoms resemble adenomyosis, fibroids, PID and IBS."
+    },
+    {
+     "t": "It only starts after the age of forty",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "It is commonly diagnosed from puberty to the menopause."
+    }
+   ],
+   "idea": "Diagnosing endometriosis can take a long time because its symptoms resemble adenomyosis, fibroids, pelvic inflammatory disease and irritable bowel syndrome."
+  },
+  {
+   "id": "endo-hormones",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Managing it",
+   "stem": "A woman with endometriosis wants a baby soon. She asks whether the combined pill could help her pain.",
+   "task": "Which advice fits best?",
+   "options": [
+    {
+     "t": "It is not given to someone trying to get pregnant",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "It will help her to get pregnant much sooner",
+     "role": "do not",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "Hormone treatment for endometriosis is not given to someone trying to get pregnant."
+    },
+    {
+     "t": "It will cure her endometriosis for good",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "There is no cure; treatment helps manage symptoms such as pain."
+    }
+   ],
+   "idea": "Hormone treatment for endometriosis is not given to someone trying to get pregnant."
+  },
+  {
+   "id": "endo-laparoscopy",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Why diagnosis takes time",
+   "stem": "A GP suspects endometriosis after an examination and an ultrasound that looks normal.",
+   "task": "Which test can confirm the diagnosis?",
+   "options": [
+    {
+     "t": "Laparoscopy, a camera through a small cut",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "A blood test for endometriosis cells",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Blood tests may be done, but laparoscopy can confirm the diagnosis."
+    },
+    {
+     "t": "A urine test at the time of a period",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Laparoscopy, a camera passed through a small cut in the tummy, can confirm the diagnosis."
+    }
+   ],
+   "idea": "Laparoscopy, a camera passed through a small cut in the tummy, can confirm endometriosis, and areas may be removed during it."
+  },
+  {
+   "id": "endo-sba-normal-scan",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Why diagnosis takes time",
+   "stem": "A 27-year-old woman has had severe period pain since her teens, with pain on opening her bowels during each period and pain during sex. She misses work every month despite ibuprofen and a progestogen-only pill taken every day for six months. Pelvic examination and transvaginal ultrasound are normal. Tests for infection are negative.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer her to gynaecology for possible endometriosis",
+     "role": "key",
+     "rows": [
+      28,
+      26
+     ]
+    },
+    {
+     "t": "Reassure her that the scan has excluded endometriosis",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "A normal ultrasound should not exclude endometriosis when suspicion and symptoms persist."
+    },
+    {
+     "t": "Measure CA-125 and refer her only if it is raised",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "CA-125 has low sensitivity and specificity, so it is not recommended as a standalone marker."
+    },
+    {
+     "t": "Repeat the examination and ultrasound in one year",
+     "role": "do not",
+     "rows": [
+      26,
+      28
+     ],
+     "why": "Both can be normal in endometriosis; with persistent symptoms this only adds delay."
+    },
+    {
+     "t": "Treat her for irritable bowel syndrome and review",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      22
+     ],
+     "why": "Bowel symptoms can mislead, but severe period pain, pain during sex and cyclical bowel pain point to endometriosis."
+    }
+   ],
+   "idea": "A normal examination and ultrasound do not exclude endometriosis; persistent symptoms need referral."
+  },
+  {
+   "id": "endo-sba-first-line",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Managing it",
+   "stem": "A 23-year-old woman has severe period pain and pelvic pain that is worst just before and during her periods. Regular paracetamol and naproxen have helped only a little. Endometriosis is suspected. Examination and transvaginal ultrasound are normal. She has no medical problems and does not want to become pregnant for several years. She would like treatment to start now.",
+   "task": "What is the most appropriate treatment to offer?",
+   "options": [
+    {
+     "t": "A continuous progestogen",
+     "role": "key",
+     "rows": [
+      32
+     ]
+    },
+    {
+     "t": "A GnRH agonist injection",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      32
+     ],
+     "why": "This is second-line therapy because of risks such as bone loss."
+    },
+    {
+     "t": "Laparoscopy before any hormones",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "Diagnostic laparoscopy is no longer considered necessary before treatment is started."
+    },
+    {
+     "t": "Surgical removal of both ovaries",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      17
+     ],
+     "why": "Surgery is for disease that has not responded, is extensive or affects fertility, and removing ovaries would not suit her plans."
+    },
+    {
+     "t": "Opioid tablets with each period",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      15
+     ],
+     "why": "Opioids do not suppress oestrogen; hormonal treatment is the first-line step after simple painkillers."
+    }
+   ],
+   "idea": "Continuous progestogens or combined pills are first-line hormonal treatment and can start without a laparoscopy."
+  },
+  {
+   "id": "endo-sba-deep",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Why diagnosis takes time",
+   "stem": "A 35-year-old woman has pelvic pain and sees blood in her urine only during her periods. Repeated urine cultures are negative. Transvaginal ultrasound shows a cyst on the left ovary typical of an endometrioma and a solid nodule in the bladder wall. Her renal function is normal and she is not pregnant. She is otherwise well.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer to a specialised endometriosis centre",
+     "role": "key",
+     "rows": [
+      31,
+      23
+     ]
+    },
+    {
+     "t": "Start a combined pill and review in one year",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      31
+     ],
+     "why": "Hormones are first-line in primary care, but an endometrioma and suspected bladder disease warrant specialist referral."
+    },
+    {
+     "t": "Give a course of antibiotics for cystitis",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "The cultures are negative, and bleeding only with periods suggests endometriosis of the urinary tract."
+    },
+    {
+     "t": "Measure CA-125 to confirm endometriosis",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "CA-125 may be raised in endometriosis but is not recommended as a standalone diagnostic marker."
+    },
+    {
+     "t": "Repeat the ultrasound after her next period",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      35
+     ],
+     "why": "The scan already shows findings that warrant referral; waiting would only add delay."
+    }
+   ],
+   "idea": "Endometriomas and suspected deep disease of the bladder, bowel or ureters warrant referral to a specialised centre."
+  },
+  {
+   "id": "endo-sba-postop",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Managing it",
+   "stem": "A 30-year-old woman has had laparoscopic surgery for endometriosis. All the areas that could be seen were removed, and her pain has settled. She has no children, does not plan a pregnancy in the next few years and asks how to lower the chance of the pain returning. She has no medical problems and takes no medicines.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Start long-term hormonal treatment now",
+     "role": "key",
+     "rows": [
+      34,
+      32
+     ]
+    },
+    {
+     "t": "Start hormonal treatment only if pain returns",
+     "role": "do not",
+     "rows": [
+      34
+     ],
+     "why": "Microscopic disease often remains, and hormonal therapy after surgery reduces the risk of recurrence."
+    },
+    {
+     "t": "Have a hysterectomy once she has recovered",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      34
+     ],
+     "why": "This can be part of surgery for some people, but she may want children and hormones can reduce recurrence."
+    },
+    {
+     "t": "Have a second laparoscopy in six months",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      17
+     ],
+     "why": "Surgery is for symptoms that persist or affect fertility; hormones are used to suppress remaining disease."
+    },
+    {
+     "t": "Take no treatment, as surgery is curative",
+     "role": "do not",
+     "rows": [
+      14,
+      34
+     ],
+     "why": "There is no cure, and removing all endometriotic tissue is often not possible."
+    }
+   ],
+   "idea": "Hormonal therapy after surgery suppresses remaining microscopic disease and reduces the risk of recurrence."
+  },
+  {
+   "id": "endo-sba-bone",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Managing it",
+   "stem": "A 34-year-old woman with severe endometriosis has been treated with a GnRH agonist, given without any other hormones. Her pelvic pain is much better, but she now has hot flushes and vaginal dryness. A bone density scan shows a fall since treatment began. Her calcium, vitamin D and thyroid function are normal.",
+   "task": "What best explains the change in her bone density?",
+   "options": [
+    {
+     "t": "Low oestrogen throughout the body",
+     "role": "key",
+     "rows": [
+      33
+     ]
+    },
+    {
+     "t": "Low prostaglandin levels in the pelvis",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      32
+     ],
+     "why": "Less inflammation may ease pain, but bone loss comes from low oestrogen throughout the body."
+    },
+    {
+     "t": "Direct stimulation of cells that break down bone",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "The medicine acts by lowering oestrogen, and bone loss follows from this."
+    },
+    {
+     "t": "High progesterone made by the ovaries",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "GnRH agonists suppress the ovaries, so this would not occur."
+    },
+    {
+     "t": "Spread of endometriosis into the bones",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      33
+     ],
+     "why": "Endometriosis is mostly in the pelvis; her pain is better and flushes point to low oestrogen."
+    }
+   ],
+   "idea": "GnRH agonists cause low oestrogen throughout the body, which can lead to bone loss."
+  },
+  {
+   "id": "endo-sba-stage",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What it causes",
+   "stem": "A 29-year-old woman has severe pelvic pain that stops her working for several days each month. Laparoscopy shows a few small patches of endometriosis on the pelvic lining, reported as minimal disease. Her ovaries, bowel and bladder look normal. She is upset and says, 'It must all be in my head if there is so little there.'",
+   "task": "Which explanation is most appropriate?",
+   "options": [
+    {
+     "t": "Pain in endometriosis does not reliably match its extent",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Pain this severe means that deep disease has been missed",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Severe symptoms can occur with minimal disease, so severity alone does not show that deep disease was missed."
+    },
+    {
+     "t": "Pain this severe must come from a different condition",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Some women with minimal endometriosis have severe symptoms."
+    },
+    {
+     "t": "Pain in endometriosis becomes severe only if ovaries are affected",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      3
+     ],
+     "why": "Symptoms do not reliably follow the stage or extent of disease."
+    },
+    {
+     "t": "Pain with so little disease will settle without any treatment",
+     "role": "do not",
+     "rows": [
+      24,
+      15
+     ],
+     "why": "Minimal disease can still cause severe symptoms, and treatment can help to manage them."
+    }
+   ],
+   "idea": "Staging does not reliably match symptoms: minimal endometriosis can cause severe pain."
+  }
+ ]
+}

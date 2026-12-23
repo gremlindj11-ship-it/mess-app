@@ -1,0 +1,269 @@
+{
+ "topic": "Acute respiratory distress syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ar-sba-echo",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A 57-year-old woman has become more breathless since yesterday morning. She has no recent infection, injury, transfusion or other known trigger, and takes amlodipine for hypertension. Respiratory rate is 34. Arterial blood gas on high-flow oxygen shows marked hypoxaemia. Chest X-ray shows new bilateral opacities without effusion or collapse. ARDS is being considered.",
+   "task": "Which investigation is most useful next to decide whether this is ARDS?",
+   "options": [
+    {
+     "t": "Echocardiography",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Repeat chest X-ray",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "An X-ray shows the opacities, which are already known, but not whether the heart explains them."
+    },
+    {
+     "t": "Lung ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "This is an alternative way to image the lungs, which have already been imaged."
+    },
+    {
+     "t": "CT of the chest",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "CT can show the bilateral opacities, but these are already established."
+    },
+    {
+     "t": "Repeat arterial blood gas",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      14
+     ],
+     "why": "Hypoxaemia is a feature of ARDS and is already established."
+    }
+   ],
+   "idea": "When no risk factor for ARDS is present, objective assessment such as echocardiography is needed to exclude hydrostatic oedema."
+  },
+  {
+   "id": "ar-sba-vent",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Supporting the lungs",
+   "stem": "A 44-year-old man with severe pancreatitis is ventilated in intensive care for ARDS. Tidal volume and plateau pressure are now within the unit's low, lung-protective targets, and oxygenation is satisfactory. His carbon dioxide has risen slightly above normal, with a pH of 7.32. He is haemodynamically stable.",
+   "task": "What is the most appropriate approach to his ventilation?",
+   "options": [
+    {
+     "t": "Continue the current settings and monitor",
+     "role": "key",
+     "rows": [
+      21,
+      18
+     ]
+    },
+    {
+     "t": "Raise the tidal volume to clear carbon dioxide",
+     "role": "do not",
+     "rows": [
+      21,
+      19
+     ],
+     "why": "Low tidal volume is thought to prevent overinflation injury; hypercapnia may be the price."
+    },
+    {
+     "t": "Start veno-venous ECMO today",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "ECMO is for severe disease after simpler measures have proven ineffective."
+    },
+    {
+     "t": "Remove positive end-expiratory pressure",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "This pressure improves hypoxaemia and limits repeated collapse of lung units."
+    },
+    {
+     "t": "Give salbutamol to lower carbon dioxide",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Salbutamol did not improve outcomes in ARDS when compared with placebo."
+    }
+   ],
+   "idea": "Lung-protective ventilation in ARDS may come at the price of hypercapnia and hypercapnic acidosis."
+  },
+  {
+   "id": "ar-sba-prone",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Supporting the lungs",
+   "stem": "A 51-year-old woman with pneumonia was intubated yesterday for severe ARDS. She is deeply sedated, with low tidal volumes and a low plateau pressure. Positive end-expiratory pressure has been adjusted. She still needs a very high inspired oxygen concentration. She has no spinal injury, and her blood pressure is stable on a small dose of noradrenaline.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Turn her into the prone position",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Start veno-venous ECMO",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      23
+     ],
+     "why": "Simpler measures, including prone positioning, should be explored first."
+    },
+    {
+     "t": "Increase her tidal volume",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "Low tidal volume is thought to prevent injury from overinflation."
+    },
+    {
+     "t": "Give a large fluid bolus",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "A conservative fluid strategy improves outcomes, and her blood pressure is stable."
+    },
+    {
+     "t": "Change to high-flow nasal oxygen",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Non-invasive support may be used initially, but she already needs invasive ventilation."
+    }
+   ],
+   "idea": "In moderate-to-severe ARDS, prone positioning is recommended by American and European guidelines."
+  },
+  {
+   "id": "ar-sba-shunt",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The leaking lung",
+   "stem": "A 36-year-old man developed ARDS yesterday after inhaling vomit. He is intubated, and his oxygen saturation remains 86% despite a very high inspired oxygen concentration. Echocardiography shows normal heart function. Chest X-ray shows dense bilateral opacities.",
+   "task": "What is the main cause of his low oxygen level?",
+   "options": [
+    {
+     "t": "Blood flow through unventilated lung",
+     "role": "key",
+     "rows": [
+      8,
+      6
+     ]
+    },
+    {
+     "t": "Raised pressure in the left atrium",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Cardiac failure does not fully explain ARDS, and his heart function is normal."
+    },
+    {
+     "t": "Fibrous tissue across the alveoli",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Fibrosis follows impaired repair in only some patients, and he became ill yesterday."
+    },
+    {
+     "t": "Excess surfactant in the alveoli",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Injury to type II cells reduces surfactant production."
+    },
+    {
+     "t": "Carbon dioxide retention from ventilation",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      8
+     ],
+     "why": "This may follow low tidal volumes, but shunt is the main cause of hypoxaemia."
+    }
+   ],
+   "idea": "In ARDS, the main cause of arterial hypoxaemia is blood flowing through poorly ventilated or non-ventilated lung."
+  },
+  {
+   "id": "ar-sba-fluid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Other care and outlook",
+   "stem": "A 62-year-old man has been ventilated for three days for ARDS caused by pneumonia. He is on antibiotics, with lung-protective settings and steadily improving oxygenation. He is no longer in shock and is off vasopressors. He is several litres positive, with ankle oedema. Creatinine and urine output are normal.",
+   "task": "What is the most appropriate fluid plan?",
+   "options": [
+    {
+     "t": "A conservative strategy, with renal checks",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "A liberal strategy, to protect the kidneys",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "A conservative strategy improves outcomes, with renal function assessed alongside."
+    },
+    {
+     "t": "Restriction, with no further renal checks",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Renal function must be assessed, and adverse effects of restriction monitored."
+    },
+    {
+     "t": "Repeated boluses, to loosen his secretions",
+     "role": "do not",
+     "rows": [
+      25,
+      6
+     ],
+     "why": "His alveolar barrier is leaking, and a conservative strategy improves outcomes."
+    },
+    {
+     "t": "Fluid removal through an ECMO circuit",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "ECMO is for severe disease when simpler measures have proven ineffective."
+    }
+   ],
+   "idea": "In ARDS a conservative fluid strategy improves outcomes, but renal function must be assessed."
+  }
+ ]
+}

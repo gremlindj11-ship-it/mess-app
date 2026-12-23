@@ -1,0 +1,282 @@
+{
+ "topic": "Hydrocele",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hydro-sba-tumour",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Torch, then ultrasound",
+   "stem": "A 31-year-old man has had a painless swelling of the right side of his scrotum for 2 months. Torchlight passes through it, and the testis is hard to feel because of the fluid. He has no fever, injury or urinary symptoms. He had surgery for an undescended right testis when he was 4 years old.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Ultrasound scan",
+     "role": "key",
+     "rows": [
+      20,
+      18,
+      6
+     ]
+    },
+    {
+     "t": "Watchful waiting",
+     "role": "do not",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "This suits small hydroceles without symptoms, but here the testis cannot be felt, so a mass must be looked for."
+    },
+    {
+     "t": "Needle aspiration",
+     "role": "do not",
+     "rows": [
+      20,
+      15
+     ],
+     "why": "Draining the fluid does not show whether there is a mass, and a tumour has not been ruled out."
+    },
+    {
+     "t": "Oral antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      6
+     ],
+     "why": "He has no pain, fever or urinary symptoms to suggest infection."
+    },
+    {
+     "t": "Semen analysis",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      20
+     ],
+     "why": "This helps when infertility is linked to a varicocele, not when a mass may lie behind fluid."
+    }
+   ],
+   "idea": "In a man with a hydrocele, ultrasound helps to look for an underlying cause such as a testicular mass."
+  },
+  {
+   "id": "hydro-sba-varicocele",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What each one feels like",
+   "stem": "A 24-year-old man has had a dull ache on the left side of his scrotum for several months. It is worse after standing all day at work and eases when he lies down. On standing there is a soft, lumpy swelling above the left testis that increases when he bears down. The testis feels normal, and urine dipstick is negative.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Varicocele",
+     "role": "key",
+     "rows": [
+      9,
+      5,
+      22
+     ]
+    },
+    {
+     "t": "Hydrocele",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "This is most often a smooth, painless collection of fluid around the testis."
+    },
+    {
+     "t": "Epididymal cyst",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      10
+     ],
+     "why": "This is a separate cyst, most often at the head of the epididymis, and it does not change with standing."
+    },
+    {
+     "t": "Epididymitis",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      9
+     ],
+     "why": "This causes an inflamed, tender epididymis, not veins that fill on standing."
+    },
+    {
+     "t": "Seminoma",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      9
+     ],
+     "why": "This typically causes a painless swelling or lump, and his testis feels normal."
+    }
+   ],
+   "idea": "A varicocele is most often on the left, may feel like a bag of worms and can cause a dull ache."
+  },
+  {
+   "id": "hydro-sba-infant",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Often no treatment",
+   "stem": "A 7-month-old boy has a soft swelling around his right testis that is larger in the evening and smaller in the morning. Torchlight passes through it. Both testes are in the scrotum. There is no swelling in the groin, even when he cries. He is feeding and growing well, and the swelling does not seem to hurt.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Observe, as it may resolve",
+     "role": "key",
+     "rows": [
+      25,
+      4
+     ]
+    },
+    {
+     "t": "Early ligation of the sac",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Hydroceles in children often disappear on their own, so most surgeons may avoid early surgery."
+    },
+    {
+     "t": "Emergency scrotal exploration",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      25
+     ],
+     "why": "This is for suspected testicular torsion, which causes sudden pain."
+    },
+    {
+     "t": "Urgent hernia repair",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      25
+     ],
+     "why": "There is no swelling in the groin when he cries, so a hernia is unlikely."
+    },
+    {
+     "t": "Repeated needle drainage",
+     "role": "do not",
+     "rows": [
+      4,
+      25
+     ],
+     "why": "Fluid can keep passing through the patent processus vaginalis, so it would build up again."
+    }
+   ],
+   "idea": "Hydroceles in children often disappear on their own, so early surgery is avoided unless a hernia cannot be excluded."
+  },
+  {
+   "id": "hydro-sba-torsion",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Rule out danger",
+   "stem": "A 14-year-old boy has had severe pain in his left testis since waking 2 hours ago. He has vomited twice. The left testis is swollen, very tender and lies high in the scrotum. Stroking the inner thigh does not move it. A small hydrocele was found on that side last year. Temperature is 36.8°C, and urine dipstick is negative.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency referral to urology",
+     "role": "key",
+     "rows": [
+      16,
+      17
+     ]
+    },
+    {
+     "t": "Routine outpatient ultrasound",
+     "role": "do not",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "This would delay treatment; the blood supply to the testis may be cut off."
+    },
+    {
+     "t": "Antibiotics for epididymitis",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      16
+     ],
+     "why": "Sudden pain with vomiting and a high testis suggests torsion, not infection."
+    },
+    {
+     "t": "Reassurance about his hydrocele",
+     "role": "do not",
+     "rows": [
+      8,
+      17
+     ],
+     "why": "A hydrocele is most often painless, so it does not explain sudden, severe pain."
+    },
+    {
+     "t": "Pain relief and review tomorrow",
+     "role": "do not",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "Pain relief alone delays surgery, and the testis may be lost."
+    }
+   ],
+   "idea": "Testicular torsion is a surgical emergency because the twisted cord cuts off the blood supply to the testis."
+  },
+  {
+   "id": "hydro-sba-fertility",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Varicocele and fertility",
+   "stem": "A 33-year-old man has a small swelling above his left testis, found by chance during a routine medical examination. It feels like a bag of worms on standing. He has no pain. He and his partner have been trying to conceive for 14 months. Both testes are the same size, and two semen analyses are normal.",
+   "task": "What is the most appropriate advice about the swelling?",
+   "options": [
+    {
+     "t": "No treatment is needed for it",
+     "role": "key",
+     "rows": [
+      27,
+      26
+     ]
+    },
+    {
+     "t": "Surgery will improve his fertility",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "European guidelines advise against treating varicocele when semen analysis is normal."
+    },
+    {
+     "t": "Vein embolisation should be offered",
+     "role": "do not",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "Treatment is considered when semen analysis is abnormal, and his results are normal."
+    },
+    {
+     "t": "The testis on that side is removed",
+     "role": "do not",
+     "rows": [
+      3,
+      27
+     ],
+     "why": "The problem is widened veins, and his testis is normal."
+    },
+    {
+     "t": "The fluid should be drained",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      3
+     ],
+     "why": "This is a varicocele, made of widened veins, not a collection of fluid."
+    }
+   ],
+   "idea": "European guidelines advise against treating a varicocele for fertility when the man's semen analysis is normal."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+# Chronic fatigue syndrome: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-me-cfs, nhs-me-cfs-symptoms, nhs-me-cfs-diagnosis, nhs-me-cfs-treatment, pmc12841657, pmc6963831.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | nhs-me-cfs | b1.s1-s3 | ME/CFS | is | a long-term condition that can affect different parts of the body, whose most common symptom is extreme tiredness and whose cause is unknown.
+1p | risk factors | may | core | nhs-me-cfs | b2 | Children as well as adults | can develop | ME/CFS.
+2 | pathophysiology | usually | core | pmc6963831 | b11.s1-s2 | ME/CFS | usually | follows or is triggered by a viral infection, and its onset can be acute or gradual.
+2p | risk factors | always | core | pmc6963831 | b2.s1+b2.s3 | ME/CFS | affects | more women than men.
+3 | mechanism | may | extension | pmc12841657 | b47.s1-s3 | In one study of moderately and severely affected patients, mitochondrial function | was | impaired in ME/CFS whatever the severity of the disease.
+3p | mechanism | never | extension | pmc12841657 | b48.s1 | In ME/CFS, reduced exercise capacity and skeletal muscle abnormalities | cannot be explained by | deconditioning.
+4 | clinical features | always | core | nhs-me-cfs | b3+b4+b5+b6+b7 | The four main symptoms of ME/CFS | are | extreme tiredness all the time, sleep problems, problems with thinking, concentration and memory (brain fog), and symptoms getting worse after physical or mental activity.
+4p | clinical features | never | core | nhs-me-cfs-symptoms | b2.s1 | The extreme tiredness of ME/CFS | does not go away with | rest or sleep.
+5 | clinical features | may | core | nhs-me-cfs-symptoms | b16+b17+b18 | In ME/CFS, post-exertional malaise | can be triggered by | physical or mental activity, can start hours or days afterwards, and can take weeks to recover from.
+5p,17 | differential | always | core | pmc6963831 | b2.s1 | Post-exertional malaise with abnormally prolonged recovery after exercise and activities that were once trivial | differentiates | ME/CFS from other fatiguing conditions.
+6 | clinical features | may | core | nhs-me-cfs-symptoms | b19+b20+b21+b22+b24+b25+b26+b28+b30 | Other symptoms of ME/CFS | can include | muscle or joint pain, headaches, sore throat, palpitations, muscle twitches, great sensitivity to light and sound, and dizziness, sickness or fainting on standing.
+7 | clinical features | may | core | nhs-me-cfs-symptoms | b33+b36 | A person with severe ME/CFS | may be | able to do only very basic daily tasks or no activity, housebound or bedbound, and sensitive to noise and light.
+8 | investigations | always | core | nhs-me-cfs | b11 | ME/CFS has no specific test, so it | is diagnosed | from the symptoms and by ruling out other conditions.
+8,9 | investigations | may | core | nhs-me-cfs-diagnosis | b1+b3 | When ME/CFS is suspected, blood or urine tests | may be offered to rule out | other conditions, such as anaemia, an underactive thyroid, or liver and kidney problems.
+9 | differential | often | core | pmc6963831 | b17.s1+b17.s3+b14.s2 | Common alternative diagnoses in people wrongly diagnosed with ME/CFS | are | fatigue from a chronic disease, obstructive sleep apnoea, depression and anxiety.
+7p | management | should | core | nhs-me-cfs-treatment | b1+b9 | If ME/CFS symptoms are severe, the doctor | should | ask a specialist for advice.
+11p | management | may | core | nhs-me-cfs | b15+b16+b17+b18+b19 | ME/CFS has no cure at present, but treatments that may help manage it | include | energy management, cognitive behavioural therapy, and medicine for symptoms such as pain and sleeping problems.
+11 | management | always | core | nhs-me-cfs-treatment | b1+b12 | In ME/CFS, energy management | aims to | teach a person to make best use of their energy in daily life without making symptoms worse.
+11 | management | always | core | pmc12841657 | b95.s1+b96.s1-s4 | For people with ME/CFS, pacing | is | a self-management strategy, not a cure, of staying within cognitive and physical limits to try to reduce post-exertional malaise and relapse.
+12 | management | do not | core | nhs-me-cfs-treatment | b16 | Graded exercise therapy, which aims to gradually increase physical activity, | is not recommended for | people with ME/CFS.
+12p | management | should | core | nhs-me-cfs-treatment | b14+b15 | A person with ME/CFS who thinks they would benefit from more exercise | should be offered | a personalised plan supported by a healthcare professional experienced in ME/CFS.
+12p | cautions | do not | core | nhs-me-cfs-treatment | b1+b44 | People with ME/CFS | should not | take up vigorous unsupervised exercise, as it may make symptoms worse.
+13 | management | always | core | nhs-me-cfs-treatment | b17+b18 | In ME/CFS, cognitive behavioural therapy | aims to | help a person live with their symptoms; it does not directly treat the symptoms.
+14 | management | may | core | nhs-me-cfs-treatment | b20+b21+b23 | ME/CFS has no specific medicine, but | medicine can relieve some symptoms: | painkillers for headaches and for muscle and joint pain, and low-dose amitriptyline for muscle pain.
+15p | management | do not | core | nhs-me-cfs-treatment | b28 | In ME/CFS, diets that exclude certain food types | are not recommended, and | there is insufficient evidence for supplements such as vitamin B12, vitamin C, magnesium or co-enzyme Q10.
+10 | complications | may | core | nhs-me-cfs-treatment | b26+b37 | Severe ME/CFS | may lead to | malnutrition, from loss of appetite and difficulty chewing and swallowing, and to pressure sores and blood clots from spending much of the time in bed.
+16 | management | may | core | nhs-me-cfs-treatment | b46+b47+b48+b49 | Relapses are common in ME/CFS, can be caused by an infection or unplanned activity, and | can be managed by | adding more breaks to current activity and learning relaxation and breathing techniques.
+18 | prognosis | usually | core | pmc6963831 | b24.s1-s3 | In ME/CFS, markers of more severe illness, such as severe disability and more severe fatigue, | tend to be associated with | a poor outcome.

@@ -1,0 +1,28 @@
+# Lithium: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-lithium-questions, nhs-lithium-about, pmc9867198, pmc7221175.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | mechanism | may | core | nhs-lithium-questions | b3 | How lithium works | is not really known, | but it is thought that it may protect nerve cells and help to create more of them.
+2 | indications | always | core | nhs-lithium-about | b2 | Lithium, a mood stabiliser, | is used to | treat and prevent mania, depression and the symptoms of bipolar disorder.
+2p | indications | always | extension | pmc9867198 | b36.s1 | People who take lithium for a long time | have | a lower risk of suicide.
+3 | side effects | may | core | nhs-lithium-about | b28+b29+b30+b31+b32+b33 | Side effects when lithium is first started | may include | nausea, diarrhoea, dizziness and muscle weakness.
+4 | side effects | may | core | pmc9867198 | b5.s1+b5.s3-s4 | Lithium | reduces | the concentrating ability of the kidney, because it acts on the collecting tubules that respond to antidiuretic hormone; this causes polyuria and thirst, and at its most extreme a form of diabetes insipidus.
+5p | side effects | always | core | pmc9867198 | b19.s3-s4 | Lithium | reduces | the production and release of thyroid hormones; hypothyroidism and goitre are its most common long-term thyroid side effects.
+5p | side effects | may | core | pmc9867198 | b25.s1 | Lithium | can | increase calcium reabsorption in the kidneys and stimulate parathyroid hormone, which causes primary hyperparathyroidism.
+6p,16p | risk factors | may | core | pmc9867198 | b17.s1-s2 | Lithium poisoning | can be caused by | overdose, dehydration, infection with fever, or the addition of other medicines.
+6p | clinical features | may | core | pmc9867198 | b17.s4-s6 | Severe lithium poisoning | presents with | vomiting, cerebellar signs (tremor, nystagmus, dysarthria, dizziness and ataxia), sometimes seizures, and reduced consciousness.
+14 | differential | always | core | pmc7221175 | b37.s2 | A gross tremor | is a feature of | lithium intoxication, whereas a fine tremor is a typical side effect at therapeutic serum levels.
+7p | management | should | core | pmc7221175 | b37.s5 | Management of lithium intoxication | includes | stopping lithium, giving fluid by mouth or into a vein, and haemodialysis.
+7p | management | always | core | pmc9867198 | b17.s8 | In severe lithium poisoning with a high level, haemodialysis | is | very effective at lowering the lithium concentration quickly.
+8p,15 | interactions | may | core | pmc9867198 | b42.s7-s8 | NSAIDs | decrease | lithium clearance by increasing its reabsorption in the distal nephron; aspirin does not have this effect.
+8p,15 | interactions | may | core | pmc9867198 | b42.s2-s4 | Thiazides, amiloride, spironolactone, ACE inhibitors and ARBs | reduce | lithium clearance; loop diuretics such as furosemide have a lesser effect.
+16 | mechanism | may | core | pmc9867198 | b42.s1 | When the proximal tubule reabsorbs more sodium, | it also reabsorbs | more lithium, which lowers lithium clearance.
+8p | interactions | do not | core | pmc9867198 | b48.s2 | Combining lithium with thiazides, ACE inhibitors or ARBs | is generally | not recommended.
+9 | cautions | may | core | nhs-lithium-about | b51+b53+b54+b55+b56+b57 | Lithium | may not be suitable for | people with epilepsy, heart or kidney disease, hypothyroidism, Addison's disease, or a low sodium level or low sodium diet.
+10 | cautions | usually | core | pmc7221175 | b21.s2 | Lithium taken in the first trimester | is associated with | an increased risk of cardiac malformations in the baby.
+10 | cautions | should | core | nhs-lithium-about | b18+b63.s1 | People who could become pregnant | should use | contraception while taking lithium, because it can affect the baby's development; it is not usually used during pregnancy.
+11 | monitoring | must | core | nhs-lithium-about | b16 | People taking lithium | need | regular check-ups and blood tests to measure how much lithium is in the blood.
+11 | monitoring | should | core | pmc9867198 | b13.s1 | In long-term lithium treatment, serum lithium, urea, electrolytes and creatinine | should be | measured regularly.
+11p | monitoring | should | extension | pmc9867198 | b22.s1 | After starting lithium, thyroid function | should be | monitored regularly.
+12,16p | cautions | should | core | nhs-lithium-about | b76.s1+b77.s1 | People taking lithium | should | drink plenty of fluids to avoid dehydration, and should not suddenly reduce the salt they eat.
+13 | cautions | do not | core | nhs-lithium-about | b26+b27.s1 | Lithium | should not be stopped | suddenly, because symptoms can come back; the dose usually needs to be reduced gradually.

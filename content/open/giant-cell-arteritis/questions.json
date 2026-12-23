@@ -1,0 +1,460 @@
+{
+ "topic": "Giant cell arteritis",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "gca-urgent",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Why it is urgent",
+   "stem": "A 72-year-old woman has new severe headaches, a tender scalp at her temples and pain in her jaw when she chews.",
+   "task": "What should she do?",
+   "options": [
+    {
+     "t": "Urgent GP appointment or NHS 111",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Wait two weeks to see if it settles",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Without quick treatment temporal arteritis can lead to stroke and blindness, so she needs an urgent GP appointment or NHS 111."
+    },
+    {
+     "t": "Book a routine dental check-up",
+     "role": "do not",
+     "rows": [
+      3,
+      6
+     ],
+     "why": "Jaw pain on eating with headaches and temple tenderness are main symptoms of temporal arteritis, which needs urgent help."
+    }
+   ],
+   "idea": "Temporal arteritis needs an urgent GP appointment or NHS 111, because without quick treatment it can lead to stroke and blindness."
+  },
+  {
+   "id": "gca-steroids-before",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Steroids first",
+   "stem": "A man with suspected temporal arteritis is started on prednisolone before his biopsy result is back. He asks why they did not wait.",
+   "task": "Which explanation is most accurate?",
+   "options": [
+    {
+     "t": "Untreated, it risks loss of vision",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Steroids make the biopsy more accurate",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Steroids are started before diagnosis is confirmed because of the risk of vision loss if it is not treated quickly."
+    },
+    {
+     "t": "Steroids are only needed for one week",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Treatment has a high dose for a few weeks, then a lower dose over a longer time, possibly several years."
+    }
+   ],
+   "idea": "Steroids, usually prednisolone, are started before the diagnosis is confirmed because of the risk of vision loss if it is not treated quickly."
+  },
+  {
+   "id": "gca-vision",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Why it is urgent",
+   "stem": "A woman being assessed for temporal arteritis mentions she has had double vision since yesterday.",
+   "task": "Who should see her, and when?",
+   "options": [
+    {
+     "t": "An ophthalmologist in hospital, the same day",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "An optician within the next month",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "With vision problems she should have a same-day appointment with an ophthalmologist in a hospital eye department."
+    },
+    {
+     "t": "Her GP at the next routine review",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Vision problems in suspected temporal arteritis need a same-day hospital eye appointment."
+    }
+   ],
+   "idea": "Someone being assessed for temporal arteritis who has vision problems should be seen the same day by an ophthalmologist in a hospital eye department."
+  },
+  {
+   "id": "gca-stopping",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Steroids first",
+   "stem": "A man on prednisolone for temporal arteritis feels well and wants to stop his tablets today.",
+   "task": "What is the best advice?",
+   "options": [
+    {
+     "t": "Don't stop suddenly unless a doctor says so",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Stop today, as he feels well",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Stopping a course of steroids suddenly could make him very ill."
+    },
+    {
+     "t": "Halve the dose each day until he stops",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "The course should not be stopped unless a doctor says so."
+    }
+   ],
+   "idea": "A course of steroids for temporal arteritis should not be stopped suddenly unless a doctor says so, because stopping could make the person very ill."
+  },
+  {
+   "id": "gca-sba-negative",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 76-year-old woman has had three weeks of new temporal headache, scalp tenderness and jaw pain on chewing. Her CRP and platelet count are raised. Her headache settled within two days of starting high-dose prednisolone. A biopsy of a short segment of one temporal artery, taken a week later, is reported as normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Continue treatment for giant cell arteritis",
+     "role": "key",
+     "rows": [
+      24,
+      23
+     ]
+    },
+    {
+     "t": "Stop prednisolone today",
+     "role": "do not",
+     "rows": [
+      13,
+      24
+     ],
+     "why": "Skip lesions can make a biopsy falsely negative, and steroids should not be stopped suddenly."
+    },
+    {
+     "t": "Replace prednisolone with methotrexate",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      27
+     ],
+     "why": "Methotrexate may be used to reduce relapse and steroid dose; high-dose steroid is the main treatment."
+    },
+    {
+     "t": "Replace prednisolone with low-dose aspirin",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      27
+     ],
+     "why": "Aspirin may be added to lower the risk of stroke; it does not treat the arteritis."
+    },
+    {
+     "t": "Change to treatment for migraine",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      24
+     ],
+     "why": "New headache at 76 with jaw pain and raised inflammatory markers fits arteritis, whatever this biopsy shows."
+    }
+   ],
+   "idea": "Skip lesions risk a false negative temporal artery biopsy if the sample comes from a spared segment, so the clinical picture still counts."
+  },
+  {
+   "id": "gca-sba-optic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Why it is urgent",
+   "stem": "An 80-year-old man wakes with painless loss of vision in his right eye. He has had scalp tenderness and weight loss for a month. The right pupil reacts poorly to direct light. The right optic disc is pale and swollen, the rest of the retina looks normal, and his eye movements are full. His ESR is 88 mm/hour.",
+   "task": "Which complication explains his visual loss?",
+   "options": [
+    {
+     "t": "Anterior ischaemic optic neuropathy",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Central retinal artery occlusion",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Arteritis can cause this too, but the retina would be pale with a cherry red spot; his retina looks normal."
+    },
+    {
+     "t": "Posterior ischaemic optic neuropathy",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Here the disc looks normal at first because the damage is behind the eye; his disc is pale and swollen."
+    },
+    {
+     "t": "Oculomotor nerve palsy",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This causes double vision and a drooping lid, not loss of vision in one eye with full eye movements."
+    },
+    {
+     "t": "Stroke of the occipital lobe",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      32
+     ],
+     "why": "Arteritis can lead to stroke, but this affects the same side of vision in both eyes with normal discs."
+    }
+   ],
+   "idea": "Anterior ischaemic optic neuropathy is among the most common eye findings in giant cell arteritis."
+  },
+  {
+   "id": "gca-sba-jaw",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Inflamed arteries",
+   "stem": "A 74-year-old woman has pain in both cheeks that starts after two minutes of chewing and eases when she rests. She has new headaches and thickened, tender vessels at both temples. Her teeth and jaw joints are normal, and muscle power is full.",
+   "task": "Which process best explains her facial pain?",
+   "options": [
+    {
+     "t": "Intimal thickening narrowing the arteries",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Inflammation of the trigeminal nerve",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Nerve pain comes in brief electric shocks set off by touch, not after minutes of chewing."
+    },
+    {
+     "t": "Inflammation of muscle fibres in the jaw",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      18
+     ],
+     "why": "Muscle disease would cause weakness; her power is full and her pain comes with use and eases with rest."
+    },
+    {
+     "t": "Interleukin-6 acting on the jaw muscles",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Interleukin-6 explains fever, malaise and widespread aching, not pain that comes only with chewing."
+    },
+    {
+     "t": "Wear of the temporomandibular joints",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This gives clicking and joint tenderness; her joints are normal and the vessels at her temples are not."
+    }
+   ],
+   "idea": "In giant cell arteritis, narrowing and thrombosis of vessels from intimal thickening is responsible for jaw claudication."
+  },
+  {
+   "id": "gca-sba-large",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Inflamed arteries",
+   "stem": "A 69-year-old woman who has never smoked has had three months of fever, weight loss and aching in the left arm when she hangs out washing. The left radial pulse is weak, and blood pressure is 25 mmHg lower in the left arm. She has no headache or visual symptoms. CRP is 74 mg/L, and ultrasound of the temporal arteries is normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Large vessel giant cell arteritis",
+     "role": "key",
+     "rows": [
+      21,
+      26
+     ]
+    },
+    {
+     "t": "Takayasu arteritis",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      16
+     ],
+     "why": "This can look the same but starts at a younger age; she is 69."
+    },
+    {
+     "t": "Polymyalgia rheumatica alone",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      21
+     ],
+     "why": "This causes pain and stiffness of the shoulders, neck and hips; it does not weaken a pulse."
+    },
+    {
+     "t": "Atherosclerosis of the subclavian artery",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      19
+     ],
+     "why": "This can weaken a pulse, but it does not explain fever, weight loss and a high CRP in a non-smoker."
+    },
+    {
+     "t": "Cranial giant cell arteritis",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      20
+     ],
+     "why": "This would cause headache, jaw pain or visual symptoms, which she does not have."
+    }
+   ],
+   "idea": "Large vessel giant cell arteritis can cause limb claudication or absent pulses, and the temporal arteries can be spared."
+  },
+  {
+   "id": "gca-sba-tocilizumab",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Steroids first",
+   "stem": "A 71-year-old man with giant cell arteritis has relapsed twice while his prednisolone was being reduced, and he now has diabetes and a vertebral fracture. His specialist adds weekly tocilizumab injections so that the steroid dose can come down.",
+   "task": "How does the new drug control the disease?",
+   "options": [
+    {
+     "t": "Blockade of the interleukin-6 receptor",
+     "role": "key",
+     "rows": [
+      29,
+      19
+     ]
+    },
+    {
+     "t": "Depletion of circulating B cells",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This is how rituximab works; tocilizumab acts on interleukin-6 signalling."
+    },
+    {
+     "t": "Neutralisation of tumour necrosis factor",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This is how drugs such as adalimumab work; tocilizumab acts on interleukin-6 signalling."
+    },
+    {
+     "t": "Inhibition of folate metabolism",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      29
+     ],
+     "why": "This is how methotrexate works, which is another option for reducing relapse."
+    },
+    {
+     "t": "Inhibition of platelet cyclo-oxygenase",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      29
+     ],
+     "why": "This is how aspirin works; it may lower the risk of stroke but does not treat the inflammation."
+    }
+   ],
+   "idea": "Tocilizumab blocks the interleukin-6 receptor and has significant glucocorticoid-sparing effects in giant cell arteritis."
+  },
+  {
+   "id": "gca-sba-aorta",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Why it is urgent",
+   "stem": "A 78-year-old woman had giant cell arteritis three years ago and stopped treatment early. She now has a week of deep pain between the shoulder blades. She has a new early diastolic murmur, and chest X-ray shows a widened mediastinum. Her spine is not tender and her haemoglobin is normal.",
+   "task": "Which complication needs to be excluded urgently?",
+   "options": [
+    {
+     "t": "Thoracic aortic aneurysm",
+     "role": "key",
+     "rows": [
+      32,
+      21
+     ]
+    },
+    {
+     "t": "Vertebral fracture",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Steroids raise the risk of osteoporosis, but her spine is not tender and this does not cause a murmur."
+    },
+    {
+     "t": "Peptic ulcer",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Steroids raise this risk, but it does not cause a murmur or a widened mediastinum."
+    },
+    {
+     "t": "Relapse of polymyalgia rheumatica",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This causes pain and stiffness around the shoulders, neck and hips, not a murmur or a widened mediastinum."
+    },
+    {
+     "t": "Cerebral ischaemia",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "Arteritis can cause this, but it would give neurological signs, which she does not have."
+    }
+   ],
+   "idea": "Flares of giant cell arteritis may cause aortic aneurysm if not treated promptly, and aortic involvement can cause chest or back pain."
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+  "topic": "Peritonitis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers primary, secondary and tertiary peritonitis, abdominal pain with rigidity and sepsis, CT, intravenous antibiotics with source control, and spontaneous bacterial peritonitis in cirrhosis.",
+  "not_covered": "The gaps list antibiotic choice by local guideline, the ascitic neutrophil cut-off and treatment of peritoneal dialysis peritonitis.",
+  "idea": "A rigid, painful abdomen with fever suggests peritonitis; resuscitate, give intravenous antibiotics and control the source.",
+  "idea_rows": [
+    14,
+    12,
+    27,
+    28,
+    19
+  ],
+  "steps": [
+    {
+      "h": "Three types of peritonitis",
+      "bridge": "Peritonitis is infection of the lining of the abdomen, and can become life threatening if untreated.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Secondary peritonitis is the most common form. It results from a perforated gastrointestinal tract or infected abdominal organs."
+        },
+        {
+          "row": 3,
+          "short": "Primary peritonitis is rare and has no perforation. It mainly affects infants, young children and people with cirrhosis."
+        },
+        {
+          "row": 5,
+          "short": "Tertiary peritonitis is recurrent infection that follows primary or secondary peritonitis."
+        },
+        {
+          "row": 10,
+          "short": "After a stomach or duodenal perforation, acid and digestive enzymes cause a chemical injury first."
+        }
+      ]
+    },
+    {
+      "h": "A painful, rigid abdomen",
+      "bridge": "Peritonitis causes abdominal pain and signs of infection.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Symptoms include abdominal pain, fever or shivering, a rapid heartbeat, and passing little or no urine."
+        },
+        {
+          "row": 13,
+          "short": "There might also be loss of appetite, nausea or vomiting, and a swollen abdomen."
+        },
+        {
+          "row": 14,
+          "short": "Abdominal rigidity suggests peritonitis."
+        },
+        {
+          "row": 15,
+          "short": "Low blood pressure, lactic acidosis, low urine output and acute confusion are signs of ongoing sepsis."
+        }
+      ]
+    },
+    {
+      "h": "Look for the source",
+      "bridge": "The cause of peritonitis decides which operation or procedure is needed.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Causes include a burst ulcer or appendix, Crohn's disease, diverticulitis, pancreatitis, surgery, injury, pelvic inflammatory disease and cirrhosis."
+        },
+        {
+          "row": 25,
+          "short": "In stable people with non-biliary infection, contrast-enhanced CT is the gold standard."
+        },
+        {
+          "row": 23,
+          "short": "After bowel surgery, the most common cause is an anastomotic leak."
+        },
+        {
+          "row": 24,
+          "short": "No clinical sign or blood test is absolutely specific for postoperative peritonitis."
+        }
+      ]
+    },
+    {
+      "h": "Resuscitate and control the source",
+      "bridge": "Peritonitis is treated in hospital, usually with intravenous antibiotics.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Care rests on timely diagnosis, source control and early antimicrobials, with fluids and vasopressors in critical illness."
+        },
+        {
+          "row": 28,
+          "short": "Intervention aims to find the cause, drain collections and control the origin of the sepsis."
+        },
+        {
+          "row": 29,
+          "short": "Some people might need an operation, such as removal of a burst appendix."
+        }
+      ]
+    },
+    {
+      "h": "Cirrhosis: tap the ascites",
+      "bridge": "Spontaneous bacterial peritonitis almost always occurs in people with cirrhosis and ascites.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Abdominal pain or tenderness, fever or altered mental status should prompt a diagnostic paracentesis."
+        },
+        {
+          "row": 20,
+          "short": "Some people have no abdominal pain."
+        },
+        {
+          "row": 21,
+          "short": "A prolonged prothrombin time does not rule out paracentesis."
+        },
+        {
+          "row": 22,
+          "short": "Infection increases the number of neutrophils in ascitic fluid."
+        }
+      ]
+    },
+    {
+      "h": "Treat spontaneous infection early",
+      "bridge": "In spontaneous bacterial peritonitis there is no perforation to repair.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 30,
+          "short": "Once it is diagnosed, empirical antibiotics must be started directly."
+        },
+        {
+          "row": 31,
+          "short": "Adding albumin to antibiotics reduces renal impairment and in-hospital mortality."
+        },
+        {
+          "row": 18,
+          "short": "When an organism is found, it is most commonly Gram-negative, such as Escherichia coli or Klebsiella pneumoniae."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Peritonitis",
+          "url": "https://www.nhs.uk/conditions/peritonitis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Abdominal rigidity suggests peritonitis.",
+    "Secondary peritonitis needs antibiotics and control of the source.",
+    "Someone with ascites who becomes confused or feverish needs an ascitic tap."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which antibiotics local guidelines recommend"
+    },
+    {
+      "t": "The ascitic neutrophil count that confirms spontaneous bacterial peritonitis"
+    },
+    {
+      "t": "How peritoneal dialysis peritonitis is treated"
+    }
+  ]
+}

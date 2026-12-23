@@ -1,0 +1,32 @@
+# Brain abscess: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-brain-abscess, nhs-brain-abscess-treatment, pmc13428759, pmc9671137, pmc11080074.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | usually | core | nhs-brain-abscess | b1.s1-s2 | A brain abscess | is a swelling full of pus in the brain that usually occurs when | bacteria or fungi enter the brain after an infection or severe head injury.
+2,4 | pathophysiology | usually | core | nhs-brain-abscess | b20.s1+b21+b22+b23 | A brain abscess | mainly develops through | direct spread from an ear, sinus or dental infection, spread through the blood from elsewhere in the body, or a skull injury that lets germs in.
+2 | pathophysiology | sometimes | extension | nhs-brain-abscess | b20.h+b24 | The source of infection in a brain abscess | is sometimes | unknown.
+2 | pathophysiology | most | extension | pmc13428759 | b6.s1-s2 | In community-acquired brain abscess in England, the dominant bacteria | are | the Streptococcus anginosus group.
+4 | pathophysiology | usually | extension | pmc9671137 | b13.s1+b13.s10 | From an ear infection, temporal lobe abscesses | typically follow | direct spread through the bony roof of the middle ear, the tegmen tympani.
+3 | pathophysiology | usually | extension | pmc9671137 | b14.s3-s6 | As a brain abscess develops, symptoms of early invasion | may be followed by | a stage with no symptoms while a capsule forms, before it enlarges with surrounding oedema.
+5 | risk factors | often | core | nhs-brain-abscess | b39+b40 | A brain abscess | is more likely to come back in | people with a weakened immune system or cyanotic heart disease.
+6 | clinical features | may | core | nhs-brain-abscess | b3+b4+b5+b6+b7+b8 | Symptoms of a brain abscess | may develop quickly or slowly and can include | severe headache in one part of the head, confusion or irritability, weakness or slurred speech, fever and seizures.
+6 | clinical features | may | core | nhs-brain-abscess | b3+b9+b10+b11+b12 | A brain abscess | can also cause | nausea, vomiting, a stiff neck and changes in vision.
+6 | management | must | core | nhs-brain-abscess | b2+b13.s1 | Symptoms suggesting a brain or nervous system problem, as in brain abscess, | should be treated as | a medical emergency.
+7 | clinical features | usually | extension | pmc9671137 | b14.s2 | Cerebellar abscesses | are characterised by | muscular incoordination with ataxia and occasionally coarse spontaneous nystagmus.
+9 | clinical features | may | core | pmc11080074 | b2.s1-s2+b6.s3 | An older patient with multiple brain abscesses | may present with | confusion and drowsiness, and normal observations and inflammatory markers.
+10 | investigations | should | core | nhs-brain-abscess | b26+b27 | When a brain abscess is suspected, assessment | looks at | symptoms, medical history, recent infection or a weakened immune system, and can include blood tests for infection.
+10 | investigations | should | core | nhs-brain-abscess | b27.h+b28+b29+b30 | Hospital tests for a suspected brain abscess | include | a CT or MRI scan of the head.
+8,10 | investigations | usually | core | pmc9671137 | b15.s3-s4 | On CT, brain abscesses | typically show | a smooth, thin wall with ring enhancement around a dark centre.
+10 | investigations | usually | core | pmc9671137 | b15.s5 | MRI | gives more information than CT | about a brain abscess.
+8,10 | investigations | may | core | pmc11080074 | b2.s2 | On contrast MRI, rim-enhancing lesions with restricted diffusion in the centre | suggest | pyogenic brain abscesses.
+11 | investigations | may | core | nhs-brain-abscess | b31.s1 | When a brain abscess is found, CT-guided aspiration | may be used | to take a sample of pus for testing.
+11 | investigations | may | extension | pmc11080074 | b2.s3+b15.s1 | In brain abscess, blood cultures taken early | can identify | the causative organism and guide antibiotics.
+12 | management | often | core | nhs-brain-abscess | b37 | In suspected brain abscess, antibiotic treatment | often starts before | the diagnosis is confirmed, to reduce the risk of complications.
+12 | management | usually | core | pmc13428759 | b60.s1+b49.s1+b6.s1 | At UK neurosurgical centres, first antibiotics for brain abscess | are | an intravenous third-generation cephalosporin, most often ceftriaxone, mostly with metronidazole.
+13 | management | usually | core | nhs-brain-abscess-treatment | b1+b12.s1-s2 | When a brain abscess is large, it | is usually necessary to | drain the pus, and patients still need antibiotics after surgery.
+13 | management | should | core | nhs-brain-abscess-treatment | b1.h+b5+b6+b7+b8+b9+b10 | For brain abscess, medicines are recommended over surgery for patients with | several abscesses, a small or deep abscess, | meningitis or hydrocephalus as well.
+13 | management | usually | core | pmc13428759 | b59.s3+b6.s1 | At UK neurosurgical centres, the preferred operation for brain abscess | is | aspiration through a burr hole.
+14 | management | may | core | nhs-brain-abscess-treatment | b1.h+b19 | For a brain abscess, a craniotomy | may be recommended when | the abscess does not respond to aspiration or comes back later.
+15 | management | may | extension | pmc13428759 | b60.s6+b1 | Steroid use in brain abscess | is disputed | in UK neurosurgical practice, and some specialists use it for significant oedema while others avoid it.
+16,18 | complications | may | core | nhs-brain-abscess | b32.s2-s3+b32.h | Swelling from a brain abscess | can disrupt | the brain's blood and oxygen supply, and the abscess may burst.
+16 | complications | may | core | nhs-brain-abscess | b39+b40+b41+b42+b43 | Complications of a brain abscess | can include | recurrence, brain damage, epilepsy and meningitis.
