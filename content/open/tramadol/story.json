@@ -1,0 +1,129 @@
+{
+  "topic": "Tramadol",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how tramadol works on opioid receptors and on serotonin, its uses, seizures and low sodium, its interactions with warfarin and other medicines, and how to stop.",
+  "not_covered": "The gaps list doses and the enzyme that activates tramadol.",
+  "idea": "Tramadol is an opioid that also raises serotonin and noradrenaline signalling, which explains its unusual interactions.",
+  "idea_rows": [
+    3,
+    15
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Tramadol is an opioid with a second action.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It is a weak agonist at mu opioid receptors, and it modestly inhibits the reuptake of noradrenaline and serotonin."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Tramadol is used for moderate to severe pain.",
+      "pts": [
+        {
+          "row": 19,
+          "short": "It can safely be taken with paracetamol or ibuprofen."
+        },
+        {
+          "row": 16,
+          "short": "Medicines containing codeine should not be taken with it, because side effects are more likely."
+        }
+      ]
+    },
+    {
+      "h": "Side effects",
+      "bridge": "Common side effects of tramadol include headache, sleepiness, nausea, constipation and sweating.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Less common, serious side effects include seizures, hallucinations, confusion and shallow breathing."
+        },
+        {
+          "row": 7,
+          "short": "It may cause or worsen hyponatraemia."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Tramadol has several important interactions.",
+      "pts": [
+        {
+          "row": 12,
+          "short": "With warfarin, it can raise the INR, with a risk of life-threatening bleeding."
+        },
+        {
+          "row": 14,
+          "short": "It should not be taken with monoamine oxidase inhibitors."
+        },
+        {
+          "row": 15,
+          "short": "With MDMA, cocaine, amphetamines or LSD, it can cause serotonin syndrome."
+        },
+        {
+          "row": 9,
+          "short": "It may not be suitable for people with a seizure disorder, a head injury or breathing difficulties."
+        },
+        {
+          "row": 11,
+          "short": "Slow-release forms should not be crushed or chewed, because the whole dose may enter the body at once."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and stopping",
+      "bridge": "When tramadol is started, some patients need extra blood tests.",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Consider extra INR monitoring in a patient taking warfarin."
+        },
+        {
+          "row": 20,
+          "short": "Stopping suddenly after long-term use can cause agitation, shaking and sweating."
+        },
+        {
+          "row": 21,
+          "short": "The dose is usually reduced gradually."
+        },
+        {
+          "row": 23,
+          "short": "Some people become more sensitive to pain with long-term use."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Tramadol",
+          "url": "https://www.nhs.uk/medicines/tramadol/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "With warfarin, watch the INR.",
+    "Avoid monoamine oxidase inhibitors.",
+    "It can cause seizures and low sodium."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "How liver enzymes activate tramadol"
+    },
+    {
+      "t": "How to manage serotonin syndrome"
+    }
+  ]
+}

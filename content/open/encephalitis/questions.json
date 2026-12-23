@@ -1,0 +1,269 @@
+{
+ "topic": "Encephalitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "encephalitis-sba-aciclovir",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat before the cause is known",
+   "stem": "A 58-year-old man has had a fever and headache for 2 days. Today he is confused, cannot find his words and has had one seizure, now over. His temperature is 38.6°C and his GCS is 13. Blood glucose is normal. A CT head is booked for later this evening.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Give intravenous aciclovir now",
+     "role": "key",
+     "rows": [
+      22,
+      23
+     ]
+    },
+    {
+     "t": "Give aciclovir after the CT head",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Aciclovir should not be delayed for imaging."
+    },
+    {
+     "t": "Give aciclovir once PCR is positive",
+     "role": "do not",
+     "rows": [
+      23,
+      17
+     ],
+     "why": "Treatment starts on suspicion, and an early PCR may be negative."
+    },
+    {
+     "t": "Give oral aciclovir now",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "The route for suspected encephalitis is intravenous."
+    },
+    {
+     "t": "Give intravenous dexamethasone alone",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      24
+     ],
+     "why": "It does not treat herpes simplex, the common cause with high mortality."
+    }
+   ],
+   "idea": "Suspected encephalitis should be treated with intravenous aciclovir straight away, before imaging or lumbar puncture."
+  },
+  {
+   "id": "encephalitis-sba-negative",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Find the cause",
+   "stem": "A 45-year-old woman has had fever, odd behaviour and aphasia for 1 day. She is on intravenous aciclovir. Cerebrospinal fluid on admission has a normal white cell count, and PCR for herpes simplex is negative. MRI shows changes in the medial temporal lobes.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Continue aciclovir and repeat the lumbar puncture",
+     "role": "key",
+     "rows": [
+      16,
+      17,
+      21
+     ]
+    },
+    {
+     "t": "Stop aciclovir, as the PCR is negative",
+     "role": "do not",
+     "rows": [
+      17,
+      26
+     ],
+     "why": "The first PCR may be negative, and her MRI is abnormal."
+    },
+    {
+     "t": "Stop aciclovir, as the white cells are normal",
+     "role": "do not",
+     "rows": [
+      18,
+      26
+     ],
+     "why": "The white cell count can be normal at first."
+    },
+    {
+     "t": "Stop aciclovir and refer to psychiatry",
+     "role": "do not",
+     "rows": [
+      26,
+      21
+     ],
+     "why": "Odd behaviour is a symptom of encephalitis, and her MRI supports it."
+    },
+    {
+     "t": "Change to a preventive antiseizure medicine",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This is not advised without seizures, and it does not treat the infection."
+    }
+   ],
+   "idea": "An early negative PCR does not exclude herpes simplex encephalitis, so treatment continues and the lumbar puncture is repeated."
+  },
+  {
+   "id": "encephalitis-sba-diagnosis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Fever, then the brain",
+   "stem": "A 67-year-old woman is brought in by her son. For 3 days she has had a fever and headache. Since yesterday she has been agitated, accused him of stealing and struggled to name objects. She has no psychiatric history. Her neck is not stiff and urine dipstick is normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Encephalitis",
+     "role": "key",
+     "rows": [
+      9,
+      10
+     ]
+    },
+    {
+     "t": "Bacterial meningitis",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Fever and headache overlap, but early aphasia and changed behaviour with no neck stiffness point to the brain itself."
+    },
+    {
+     "t": "Late-onset psychosis",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      9
+     ],
+     "why": "Fever and trouble naming objects point to an organic cause."
+    },
+    {
+     "t": "Ischaemic stroke",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "It can cause aphasia, but not days of fever before it."
+    },
+    {
+     "t": "Alzheimer's disease",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "It develops over months to years, not over days with a fever."
+    }
+   ],
+   "idea": "Fever with new changes in behaviour and speech suggests encephalitis."
+  },
+  {
+   "id": "encephalitis-sba-image",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Find the cause",
+   "stem": "A 39-year-old man with suspected encephalitis has already had intravenous aciclovir. He has a new left-sided weakness, and his optic discs are swollen. His GCS is 12 and his clotting is normal.",
+   "task": "What should happen before a lumbar puncture?",
+   "options": [
+    {
+     "t": "Urgent brain imaging",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "EEG",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This helps when seizures or a psychiatric cause are in question; it does not show brain shift."
+    },
+    {
+     "t": "A full course of aciclovir",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Lumbar puncture should be done as soon as it is safe, not after treatment ends."
+    },
+    {
+     "t": "Herpes simplex PCR on blood",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "The key sample is cerebrospinal fluid, and blood PCR does not make the procedure safe."
+    },
+    {
+     "t": "Nothing; proceed straight away",
+     "role": "do not",
+     "rows": [
+      19,
+      14
+     ],
+     "why": "Signs of raised intracranial pressure with possible brain shift need a scan first."
+    }
+   ],
+   "idea": "Signs of raised intracranial pressure and possible brain shift need brain imaging before lumbar puncture."
+  },
+  {
+   "id": "encephalitis-sba-relapse",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When it is severe, and afterwards",
+   "stem": "A 31-year-old woman finished treatment for herpes simplex encephalitis 5 weeks ago and was recovering well. She now has new agitation, abnormal mouth movements and insomnia. Repeat PCR for herpes simplex on cerebrospinal fluid is negative.",
+   "task": "Which test is most likely to show the cause?",
+   "options": [
+    {
+     "t": "Anti-NMDA receptor antibodies in CSF",
+     "role": "key",
+     "rows": [
+      30
+     ]
+    },
+    {
+     "t": "Tests for aciclovir resistance",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      17
+     ],
+     "why": "Her PCR is now negative, so ongoing virus is unlikely."
+    },
+    {
+     "t": "Blood cultures",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "She has no sign of bacterial infection."
+    },
+    {
+     "t": "CT head without contrast",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "It may exclude a bleed, but would not show an immune cause."
+    },
+    {
+     "t": "Measles antibodies in CSF",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Measles can cause encephalitis, but nothing in her history suggests it."
+    }
+   ],
+   "idea": "Worsening after recent herpes simplex encephalitis should prompt testing for anti-NMDA receptor antibodies."
+  }
+ ]
+}

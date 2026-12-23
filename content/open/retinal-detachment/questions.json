@@ -1,0 +1,441 @@
+{
+ "topic": "Retinal detachment",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "rd-urgent",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Warning signs",
+   "stem": "A 60-year-old woman has had a sudden shower of new floaters and light flashes in one eye since this morning. Now a dark shadow is moving across part of her vision.",
+   "task": "What is the best next step?",
+   "options": [
+    {
+     "t": "Get urgent help today from NHS 111 or an optician",
+     "role": "key",
+     "rows": [
+      4,
+      15
+     ]
+    },
+    {
+     "t": "Wait a few weeks to see if the floaters settle",
+     "role": "do not",
+     "rows": [
+      4,
+      15
+     ],
+     "why": "Sudden new floaters, flashes and a moving dark shadow need urgent help, because they may signal a problem that could affect vision permanently."
+    },
+    {
+     "t": "Book a routine eye test for next month",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "These symptoms need urgent help from an optician or NHS 111, not a routine appointment."
+    }
+   ],
+   "idea": "Sudden floaters, light flashes, a dark curtain or shadow moving across vision, or sudden blurred eyesight need urgent help, because detachment needs rapid treatment."
+  },
+  {
+   "id": "rd-harmless-floaters",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Harmless floaters",
+   "stem": "A 70-year-old man has had the same few floaters for years. They are not getting worse and his vision is unchanged.",
+   "task": "Which statement fits best?",
+   "options": [
+    {
+     "t": "Longstanding, stable floaters are usually harmless",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Any floater means the retina is coming loose",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "Floaters are common and usually come from harmless changes in the eye gel; only sometimes do they come from retinal detachment."
+    },
+    {
+     "t": "Floaters like his need surgery to remove them",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Treatment is usually only needed if the problem could affect vision."
+    }
+   ],
+   "idea": "Floaters and flashes are common and usually harmless, especially when longstanding, not worsening and not affecting vision."
+  },
+  {
+   "id": "rd-after-surgery",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Surgery",
+   "stem": "Three days after surgery to reattach his retina, a man's eye is becoming more painful and red, and his vision is more blurred.",
+   "task": "What should he do?",
+   "options": [
+    {
+     "t": "Call the hospital or go to A&E",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Wait for his routine follow-up appointment",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Worsening pain, redness or blurring after surgery warrants calling the hospital or going to A&E, because further treatment may be needed."
+    },
+    {
+     "t": "Take paracetamol and carry on as normal",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Symptoms that are getting worse after surgery need the hospital or A&E."
+    }
+   ],
+   "idea": "Worsening pain, redness or blurring after retinal surgery means calling the hospital or going to A&E, because further treatment may be needed."
+  },
+  {
+   "id": "rd-sba-mechanism",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The retina comes loose",
+   "stem": "A 67-year-old man has had flashes and new floaters in his right eye for a week, and now has a shadow in the lower part of its sight. Examination shows a horseshoe-shaped tear in the upper retina. The retina around it has lifted, with fluid behind it. There is no bleeding, scar tissue or inflammation.",
+   "task": "Which mechanism best explains the fluid?",
+   "options": [
+    {
+     "t": "Passage of liquefied vitreous",
+     "role": "key",
+     "rows": [
+      18,
+      20,
+      21
+     ]
+    },
+    {
+     "t": "Leakage from inflamed retinal vessels",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      18
+     ],
+     "why": "Fluid can collect without a break in exudative detachment, but he has a full-thickness tear and no inflammation."
+    },
+    {
+     "t": "Contraction of scar tissue on the retina",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      18
+     ],
+     "why": "This would suggest a tractional detachment; he has a tear and no scar tissue."
+    },
+    {
+     "t": "Overproduction of fluid at the front of the eye",
+     "role": "do not",
+     "rows": [
+      18,
+      2
+     ],
+     "why": "The fluid comes from the vitreous gel, which becomes liquid and passes through the tear."
+    },
+    {
+     "t": "Swelling caused by infection inside the eye",
+     "role": "do not",
+     "rows": [
+      18,
+      21
+     ],
+     "why": "There are no signs of infection, and the tear itself explains the fluid."
+    }
+   ],
+   "idea": "In rhegmatogenous detachment, a full-thickness break lets liquefied vitreous collect beneath the retina."
+  },
+  {
+   "id": "rd-sba-macula",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Warning signs",
+   "stem": "A 59-year-old woman noticed flashes in her left eye yesterday and a shadow at the edge of its sight this morning. She can still read the smallest line on the chart with that eye. A specialist finds a retinal detachment that has not reached the macula. She is otherwise well.",
+   "task": "How should her repair be timed?",
+   "options": [
+    {
+     "t": "As an emergency",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Once her central sight begins to blur",
+     "role": "do not",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "By then the macula may be involved, and visual function is likely to be worse."
+    },
+    {
+     "t": "At the next routine surgical appointment",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Good central sight makes repair more urgent, because the macula can still be saved."
+    },
+    {
+     "t": "After six weeks, if the shadow is still there",
+     "role": "do not",
+     "rows": [
+      24,
+      2
+     ],
+     "why": "Delay risks further detachment, proliferative vitreoretinopathy and blindness of the eye."
+    },
+    {
+     "t": "Only if the other eye develops symptoms",
+     "role": "do not",
+     "rows": [
+      24,
+      5
+     ],
+     "why": "Surgery usually prevents further loss of sight in the affected eye, so it should not wait for the other."
+    }
+   ],
+   "idea": "A recent retinal detachment that has spared the macula is a surgical emergency."
+  },
+  {
+   "id": "rd-sba-young",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Surgery",
+   "stem": "A 23-year-old man with short sight has a shadow in the upper part of his left eye's sight. Examination shows a retinal detachment with one small tear at the lower edge of the retina. His vitreous is clear and has not separated from the retina. He has his natural lenses, and they are clear.",
+   "task": "Which operation is most suitable?",
+   "options": [
+    {
+     "t": "Scleral buckling",
+     "role": "key",
+     "rows": [
+      27,
+      28
+     ]
+    },
+    {
+     "t": "Vitrectomy",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      33
+     ],
+     "why": "This is favoured when the vitreous has almost completely separated, and it is more often linked to cataract in a natural lens."
+    },
+    {
+     "t": "Pneumatic retinopexy",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "This does better with breaks in the upper retina; his is in the lower retina."
+    },
+    {
+     "t": "Laser treatment alone",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      5
+     ],
+     "why": "Laser can seal a tear, but his retina has already detached and needs to be reattached."
+    },
+    {
+     "t": "Lens replacement surgery",
+     "role": "do not",
+     "rows": [
+      7,
+      33
+     ],
+     "why": "His lenses are clear, and replacing one would not reattach the retina."
+    }
+   ],
+   "idea": "Scleral buckling suits a young patient with a natural lens, one peripheral tear and no complete vitreous separation."
+  },
+  {
+   "id": "rd-sba-pseudophakic",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Surgery",
+   "stem": "A 72-year-old woman had cataract surgery on both eyes two years ago. She now has a dark curtain over her right eye's sight. Examination shows a retinal detachment with four tears spread widely around the retina. The vitreous has completely separated from the retina and contains dense clumps of old blood.",
+   "task": "Which operation is most suitable?",
+   "options": [
+    {
+     "t": "Vitrectomy",
+     "role": "key",
+     "rows": [
+      26,
+      29
+     ]
+    },
+    {
+     "t": "Scleral buckling",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      29
+     ],
+     "why": "This suits younger eyes with one peripheral tear; widely spread tears and a cloudy vitreous count against it."
+    },
+    {
+     "t": "Pneumatic retinopexy",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "This does better with a natural lens and a single break, or breaks that are close together."
+    },
+    {
+     "t": "Freezing treatment alone",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      5
+     ],
+     "why": "Freezing can seal a tear, but her retina has already detached and needs to be reattached."
+    },
+    {
+     "t": "Laser to the lens capsule",
+     "role": "do not",
+     "rows": [
+      7,
+      26
+     ],
+     "why": "This does not treat a retinal detachment."
+    }
+   ],
+   "idea": "Vitrectomy is favoured when the vitreous has almost completely separated, especially in an eye with an artificial lens."
+  },
+  {
+   "id": "rd-sba-latecloud",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Surgery",
+   "stem": "A 61-year-old man had a vitrectomy for a retinal detachment in his right eye 14 months ago and recovered good sight. Over the past five months, that eye has become steadily mistier, with glare from headlights. It is painless and white. The pressure is normal, the retina is flat and the red reflex is dull. He has never had any other eye surgery.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Cataract",
+     "role": "key",
+     "rows": [
+      33
+     ]
+    },
+    {
+     "t": "Recurrent retinal detachment",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      3
+     ],
+     "why": "Detachment can recur, but his retina is flat and he has no curtain or shadow."
+    },
+    {
+     "t": "Raised pressure in the eye",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "Vitrectomy can raise the pressure, but his is normal."
+    },
+    {
+     "t": "Normal recovery from surgery",
+     "role": "do not",
+     "rows": [
+      33
+     ],
+     "why": "He had already recovered good sight, and it is now getting steadily worse."
+    },
+    {
+     "t": "Posterior vitreous detachment",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      12
+     ],
+     "why": "This usually causes floaters and flashes, not slow misting with glare."
+    }
+   ],
+   "idea": "Cataract is a recognised complication of vitrectomy in an eye that still has its natural lens."
+  },
+  {
+   "id": "rd-sba-again",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Warning signs",
+   "stem": "A 64-year-old woman had a retinal detachment repaired in her left eye seven months ago and went back to work with good sight. She phones her GP surgery because new floaters appeared in that eye last night, and there is now a grey shadow at one side. The eye is not red or painful.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Have the eye examined today",
+     "role": "key",
+     "rows": [
+      13,
+      4,
+      24
+     ]
+    },
+    {
+     "t": "Wait, because eyes often stay blurred after repair",
+     "role": "do not",
+     "rows": [
+      13,
+      3
+     ],
+     "why": "She had recovered; a new shadow with floaters suggests that the retina has detached again."
+    },
+    {
+     "t": "Go to hospital only if the eye becomes painful",
+     "role": "do not",
+     "rows": [
+      11,
+      13
+     ],
+     "why": "Pain after surgery needs help too, but her returning symptoms need prompt care without it."
+    },
+    {
+     "t": "Rest lying flat for a week, then test her sight",
+     "role": "do not",
+     "rows": [
+      13,
+      24
+     ],
+     "why": "Rest does not replace assessment, and delay risks further detachment and blindness of the eye."
+    },
+    {
+     "t": "Book a routine sight test for new glasses",
+     "role": "do not",
+     "rows": [
+      4,
+      13
+     ],
+     "why": "New floaters with a shadow need urgent help, not a change of glasses."
+    }
+   ],
+   "idea": "Retinal detachment can recur, so returning symptoms need medical help as soon as possible."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+# Lyme disease: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: gov-lyme-signs, nhs-lyme-disease, pmc12584707, pmc7390863, pmc8399315.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | gov-lyme-signs | b1+b5 | Lyme disease | is | an infection with Borrelia burgdorferi bacteria, passed on by the bite of an infected tick.
+1,13p | risk factors | usually | core | gov-lyme-signs | b1+b9 | The chance of Lyme disease from an infected tick | rises with | the time the tick stays attached.
+2 | mechanism | may | core | pmc7390863 | b1.s1+b5.s2 | In Lyme disease, the bacteria | can grow in | several tissues, including skin, the nervous system and joints, and less often the heart and eyes.
+3 | risk factors | may | core | nhs-lyme-disease | b24 | Ticks that may cause Lyme disease | are found | all over the UK, with higher risk in grassy and wooded areas of southern England and the Scottish Highlands.
+4p | clinical features | often | core | gov-lyme-signs | b18+b19 | Many people with early Lyme disease | develop | erythema migrans, a round red rash usually at the site of the bite, often likened to a bull's-eye.
+4p | clinical features | usually | core | nhs-lyme-disease | b1.s1+b4 | The rash of Lyme disease | may spread gradually, and is | not usually hot or itchy.
+4p,17p | clinical features | sometimes | core | nhs-lyme-disease | b1.s1+b5.s2 | On brown and black skin, the rash of Lyme disease | can be | harder to see, and may look like a bruise.
+5 | clinical features | may | core | gov-lyme-signs | b22+b23 | Early Lyme disease | may cause | a flu-like illness with fever, headache, fatigue, and joint or muscle pain, with or without a rash.
+6p | clinical features | may | core | gov-lyme-signs | b22+b24+b25 | Early Lyme disease | may cause | facial palsy, usually on one side, and shooting or prickling nerve pain.
+6p | clinical features | often | extension | pmc12584707 | b133+b135.s2 | In adults with early Lyme disease of the nervous system, nerve root pain | is typically | worse at night.
+6p | clinical features | most | extension | pmc12584707 | b144.s1 | In children in Europe, Lyme disease of the nervous system | most often presents as | lymphocytic meningitis, with or without facial palsy.
+7p,15p | complications | may | core | gov-lyme-signs | b26+b27+b28 | Late or untreated Lyme disease | can cause | inflammatory arthritis, numbness, limb pain and memory problems.
+7p | complications | rarely | core | gov-lyme-signs | b26+b30+b33 | Lyme disease | rarely affects | the heart, causing myocarditis, pericarditis or heart block.
+8 | differential | often | core | gov-lyme-signs | b1+b16.s1 | A small red patch at a tick bite, unlike the rash of Lyme disease, | is | a common reaction that fades in time.
+9 | differential | sometimes | extension | pmc12584707 | b138.s3 | Facial palsy on one side in Lyme disease | can be difficult to tell from | facial palsy with no known cause; an earlier rash or nerve root pain helps.
+10 | investigations | always | core | pmc7390863 | b10.s6 | Erythema migrans | should be treated | straight away, because it is diagnostic of Lyme disease and needs no blood test.
+11p,17p | investigations | may | core | gov-lyme-signs | b38.s1+b39 | Suspected Lyme disease without the typical rash | can be tested with | blood tests for antibodies against borrelia.
+11p | investigations | always | core | pmc12584707 | b186.s1 | Antibody testing for borrelia infection | has | two steps: an enzyme immunoassay to screen, then an immunoblot to confirm.
+18 | investigations | may | core | gov-lyme-signs | b38.s1+b40+b41 | Blood tests in early Lyme disease | can be negative, because | antibodies take time to rise, so testing may need repeating.
+19 | investigations | never | core | pmc12584707 | b184+b185.s2 | Antibody tests | are not suitable for | following treatment of Lyme disease, because antibodies may stay raised for years.
+12p | management | always | core | nhs-lyme-disease | b54+b55 | Suspected Lyme disease | is treated with | a course of antibiotics, which works better when started early.
+12p | management | most | core | pmc8399315 | b1.s8 | In guidelines for Lyme borreliosis, first-line treatment | is mostly | doxycycline.
+12p | management | should | extension | pmc12584707 | b35 | Early Lyme neuroborreliosis | should be treated with | doxycycline, ceftriaxone, cefotaxime or penicillin G.
+9 | management | do not | extension | pmc12584707 | b17 | In facial palsy from probable or confirmed Lyme neuroborreliosis, steroids | should not be given | with the antibiotics.
+13p | management | should | core | gov-lyme-signs | b1+b11+b12+b13+b14 | To lower the risk of Lyme disease, a tick | should be | removed as soon as possible with fine tweezers or a tick tool, held close to the skin and pulled slowly upwards.
+13p | management | do not | core | pmc12584707 | b114.s1+b114.s3+b120 | In Europe, oral doxycycline | is not recommended to | prevent Lyme borreliosis after a tick bite.
+14 | management | may | core | nhs-lyme-disease | b57+b59 | People with severe or lasting symptoms of Lyme disease | may be | referred to a hospital specialist.
+15p | prognosis | sometimes | core | nhs-lyme-disease | b62+b64 | A few people treated for Lyme disease | have | tiredness and aches for years, with no agreed treatment.
+16 | prevention | may | core | nhs-lyme-disease | b30+b40+b41+b42+b43 | The risk of Lyme disease | can be reduced by | covering the skin, using insect repellent and staying on clear paths.

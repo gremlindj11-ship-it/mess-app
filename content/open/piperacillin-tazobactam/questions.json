@@ -1,0 +1,224 @@
+{
+ "topic": "Piperacillin-tazobactam",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "piptazo-sba-allergy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Allergy and other harms",
+   "stem": "A 63-year-old woman develops pneumonia 6 days after a hip operation. A junior doctor plans to give piperacillin-tazobactam. Her notes say that a dose of amoxicillin five years ago caused a widespread itchy rash, throat swelling and collapse.",
+   "task": "What is the main reason to choose a different drug?",
+   "options": [
+    {
+     "t": "It contains a penicillin",
+     "role": "key",
+     "rows": [
+      2,
+      12
+     ]
+    },
+    {
+     "t": "It does not cover Pseudomonas aeruginosa",
+     "role": "do not",
+     "rows": [
+      2,
+      12
+     ],
+     "why": "It is effective against Pseudomonas aeruginosa; her allergy is the problem."
+    },
+    {
+     "t": "It is unsuitable for respiratory infection",
+     "role": "do not",
+     "rows": [
+      9,
+      12
+     ],
+     "why": "It is useful against a variety of respiratory infections."
+    },
+    {
+     "t": "It is too narrow for hospital-acquired infection",
+     "role": "do not",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "It is one of the broadest-spectrum antimicrobials."
+    },
+    {
+     "t": "It is inactivated by beta-lactamases",
+     "role": "do not",
+     "rows": [
+      4,
+      12
+     ],
+     "why": "Tazobactam is there to inactivate these enzymes."
+    }
+   ],
+   "idea": "Piperacillin-tazobactam contains a penicillin, and hypersensitivity, including anaphylaxis, is the main problem with penicillins."
+  },
+  {
+   "id": "piptazo-sba-vanc",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "The kidneys",
+   "stem": "A 76-year-old man on day 4 of vancomycin and piperacillin-tazobactam for hospital-acquired sepsis has a creatinine that has risen from 88 to 171 micromol/L. He still needs cover for MRSA and Pseudomonas. He has no drug allergies.",
+   "task": "Which change best lowers the risk of further kidney injury?",
+   "options": [
+    {
+     "t": "Replace piperacillin-tazobactam with meropenem",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Give piperacillin-tazobactam by extended infusion",
+     "role": "do not",
+     "rows": [
+      8,
+      14
+     ],
+     "why": "A longer infusion may improve target levels, but it does not remove toxicity risk."
+    },
+    {
+     "t": "Add an aminoglycoside for wider cover",
+     "role": "do not",
+     "rows": [
+      20,
+      14
+     ],
+     "why": "Aminoglycosides are nephrotoxic and can worsen the kidney toxicity."
+    },
+    {
+     "t": "Add ibuprofen to bring down his fever",
+     "role": "do not",
+     "rows": [
+      20,
+      14
+     ],
+     "why": "NSAIDs are nephrotoxic and can worsen the kidney toxicity."
+    },
+    {
+     "t": "Keep both drugs and leave the doses unchanged",
+     "role": "do not",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "Timely dose changes matter in kidney impairment, because the drugs build up."
+    }
+   ],
+   "idea": "Vancomycin with piperacillin-tazobactam carries a higher risk of acute kidney injury than vancomycin with meropenem."
+  },
+  {
+   "id": "piptazo-sba-narrow",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Reviewing treatment",
+   "stem": "A 58-year-old woman was started on piperacillin-tazobactam for sepsis with abdominal pain. After 48 hours she is afebrile and eating. Blood cultures grow Escherichia coli that is sensitive to amoxicillin and most other antibiotics tested. She has no allergies and her kidney function is normal.",
+   "task": "What is the best next step in her antibiotic treatment?",
+   "options": [
+    {
+     "t": "Change to a narrower drug guided by sensitivities",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "Continue the same drug because she is improving",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "She no longer needs such broad cover, and unnecessary use promotes resistance."
+    },
+    {
+     "t": "Add vancomycin to broaden the cover",
+     "role": "do not",
+     "rows": [
+      14,
+      21
+     ],
+     "why": "The bacterium is known, and this combination raises the risk of acute kidney injury."
+    },
+    {
+     "t": "Switch to a continuous infusion of the same drug",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      21
+     ],
+     "why": "Longer infusions help reach target levels, but a narrower drug will now do."
+    },
+    {
+     "t": "Change to meropenem for its broader cover",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      21
+     ],
+     "why": "This matters for ceftriaxone-resistant E. coli; hers is sensitive to narrower drugs."
+    }
+   ],
+   "idea": "Culture and sensitivity reports are essential for narrowing antibiotic treatment, which is safe and effective."
+  },
+  {
+   "id": "piptazo-sba-infusion",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 49-year-old man in intensive care has severe pneumonia. The pharmacist suggests giving each dose of piperacillin-tazobactam over several hours rather than over 30 minutes. The total daily dose stays the same.",
+   "task": "What best explains this advice?",
+   "options": [
+    {
+     "t": "Killing depends on time above the inhibitory concentration",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Killing depends on the highest peak concentration",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Beta-lactams show time-dependent killing, so a high, brief peak is not the aim."
+    },
+    {
+     "t": "Slow infusion removes the risk of toxicity",
+     "role": "do not",
+     "rows": [
+      8,
+      7
+     ],
+     "why": "Extended infusion does not eliminate toxicity risk."
+    },
+    {
+     "t": "Slow infusion lets tazobactam act on the ribosome",
+     "role": "do not",
+     "rows": [
+      4,
+      7
+     ],
+     "why": "Tazobactam inactivates beta-lactamases; it does not act on the ribosome."
+    },
+    {
+     "t": "Slow infusion makes penicillin allergy less likely",
+     "role": "do not",
+     "rows": [
+      12,
+      7
+     ],
+     "why": "Hypersensitivity remains the main problem, however the drug is given."
+    }
+   ],
+   "idea": "Piperacillin-tazobactam shows time-dependent killing, so a longer infusion improves the chance of reaching the target."
+  }
+ ]
+}

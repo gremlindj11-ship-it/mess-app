@@ -1,0 +1,270 @@
+{
+ "topic": "Carotid artery dissection",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cadis-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Local signs come first",
+   "stem": "A 39-year-old man has had a dull ache in the right side of his neck for three days. It began after he strained while lifting furniture and paracetamol has not helped. His right upper eyelid droops slightly and his right pupil is smaller than the left. His limbs, speech and vision are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Internal carotid artery dissection",
+     "role": "key",
+     "rows": [
+      11,
+      12,
+      10
+     ]
+    },
+    {
+     "t": "Subarachnoid haemorrhage",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This usually causes a sudden, extremely painful headache, not days of neck ache."
+    },
+    {
+     "t": "Migraine with aura",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Migraine can mimic a dissection, but a drooping lid and small pupil with neck pain point to the carotid artery."
+    },
+    {
+     "t": "Vertebral artery dissection",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      11
+     ],
+     "why": "This also causes neck pain, but Horner's syndrome on the painful side is a common sign of internal carotid dissection."
+    },
+    {
+     "t": "Tension-type headache",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      10
+     ],
+     "why": "This would not explain the change in his eyelid and pupil."
+    }
+   ],
+   "idea": "Neck pain with Horner's syndrome on the same side points to internal carotid artery dissection."
+  },
+  {
+   "id": "cadis-sba-scan",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Imaging",
+   "stem": "A 42-year-old woman has left-sided neck pain and new Horner's syndrome on the left. She has no limb weakness or speech problem. An ultrasound of her neck arteries is reported as normal. MRI is available in the hospital today.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Magnetic resonance imaging of the neck arteries",
+     "role": "key",
+     "rows": [
+      19,
+      11
+     ]
+    },
+    {
+     "t": "Reassurance because the ultrasound excludes dissection",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Ultrasound may miss a dissection, especially near the base of the skull."
+    },
+    {
+     "t": "Digital subtraction angiography of the neck arteries",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "This is invasive, does not show the vessel wall and is no longer recommended for diagnosis."
+    },
+    {
+     "t": "A repeat ultrasound of the neck arteries next week",
+     "role": "do not",
+     "rows": [
+      19,
+      16
+     ],
+     "why": "This delays the diagnosis and may miss the same lesion again."
+    },
+    {
+     "t": "Migraine treatment with review if symptoms persist",
+     "role": "do not",
+     "rows": [
+      22,
+      16
+     ],
+     "why": "A dissection can look like migraine, and a stroke may follow the local signs."
+    }
+   ],
+   "idea": "Ultrasound may miss a dissection near the base of the skull, so MRI should be used if it is available."
+  },
+  {
+   "id": "cadis-sba-lysis",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 44-year-old woman develops sudden left arm weakness and slurred speech in the emergency department. She has had right-sided neck pain for two days. CT of the head shows no bleeding, and CT angiography shows a right internal carotid dissection with no large vessel occlusion. She meets every licensed criterion for thrombolysis.",
+   "task": "What is the most appropriate immediate treatment?",
+   "options": [
+    {
+     "t": "Intravenous thrombolysis",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Antiplatelet treatment alone",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is used to prevent further stroke, but she can have thrombolysis for this one."
+    },
+    {
+     "t": "Anticoagulant treatment alone",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "This is one of the options for later prevention, not for reopening the vessel now."
+    },
+    {
+     "t": "Observation without thrombolysis",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "A dissection is not a reason to withhold thrombolysis from a patient who meets its criteria."
+    },
+    {
+     "t": "Endovascular treatment alone",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is an option when there is a large vessel occlusion, which she does not have."
+    }
+   ],
+   "idea": "Thrombolysis should not be withheld because an ischaemic stroke was caused by a dissection."
+  },
+  {
+   "id": "cadis-sba-anti",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 47-year-old man has a confirmed internal carotid dissection with no stroke. He takes no regular medicines. He had a major bleed from a stomach ulcer last year. The team is choosing between an antiplatelet and an anticoagulant.",
+   "task": "Which point most favours an antiplatelet for him?",
+   "options": [
+    {
+     "t": "Anticoagulation is linked to more major bleeding",
+     "role": "key",
+     "rows": [
+      28,
+      27
+     ]
+    },
+    {
+     "t": "Anticoagulation is linked to more ischaemic strokes",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "The pooled analysis found the reverse, with fewer ischaemic strokes on anticoagulation."
+    },
+    {
+     "t": "Antiplatelets are clearly better at preventing strokes",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "No clear winner has been shown, and the pooled analysis leaned the other way."
+    },
+    {
+     "t": "Antiplatelets remove the need to manage blood pressure",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Managing vascular risk factors remains essential."
+    },
+    {
+     "t": "Anticoagulation is unsuitable after any dissection",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Both are used, and the choice should be tailored to the person."
+    }
+   ],
+   "idea": "The choice is tailored to the person, and anticoagulation carries more major bleeding."
+  },
+  {
+   "id": "cadis-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What tears",
+   "stem": "A 36-year-old man has a small ischaemic stroke. Imaging shows an internal carotid dissection, but the artery is still open and blood flow to the brain is good. He asks how a problem in his neck can have damaged his brain.",
+   "task": "What is the most likely mechanism of his stroke?",
+   "options": [
+    {
+     "t": "Embolism from the torn artery",
+     "role": "key",
+     "rows": [
+      8,
+      6
+     ]
+    },
+    {
+     "t": "Low blood flow through a blocked artery",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      6
+     ],
+     "why": "This is a less frequent mechanism, and his artery is open."
+    },
+    {
+     "t": "Rupture of an aneurysm within the brain",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This would cause bleeding with an abrupt headache, not an ischaemic stroke."
+    },
+    {
+     "t": "Pressure on nerves at the skull base",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This explains cranial nerve palsies, not damage to the brain."
+    },
+    {
+     "t": "Spasm of small vessels during migraine",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      8
+     ],
+     "why": "Migraine can look similar, but the dissection explains the stroke."
+    }
+   ],
+   "idea": "Cerebral ischaemia from a dissection usually has an embolic pattern."
+  }
+ ]
+}

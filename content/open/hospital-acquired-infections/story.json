@@ -1,0 +1,170 @@
+{
+  "topic": "Hospital-acquired infections",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what counts as hospital-acquired, the main organisms and sites, C. difficile and MRSA, over-diagnosis of urinary infection, and prevention.",
+  "not_covered": "The gaps list antibiotic choice, wound infection after surgery, line infections and ward outbreak rules.",
+  "idea": "Hospital-acquired infections mostly follow devices, surgery or antibiotics, and clean hands and fewer devices prevent them.",
+  "idea_rows": [
+    2,
+    4,
+    28
+  ],
+  "steps": [
+    {
+      "h": "What makes hospitals risky",
+      "bridge": "Hospitals bring ill people, devices and resistant bacteria together.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "These are infections that occur while a patient is receiving care in a hospital or other healthcare facility."
+        },
+        {
+          "row": 3,
+          "short": "Common bacteria include Staphylococcus aureus, including MRSA, Escherichia coli and enterococci."
+        },
+        {
+          "row": 4,
+          "short": "The most common causes include catheters, surgical procedures and mechanical ventilation."
+        },
+        {
+          "row": 5,
+          "short": "Organisms shed by patients or staff settle on sites in the hospital, where they survive for days."
+        }
+      ]
+    },
+    {
+      "h": "Where infection shows up",
+      "bridge": "The site often matches the device or treatment.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Catheter-associated urinary tract infection is the most common healthcare-associated infection."
+        },
+        {
+          "row": 7,
+          "short": "New confusion, a change in behaviour or worse incontinence may suggest a urinary tract infection."
+        },
+        {
+          "row": 10,
+          "short": "An endotracheal tube is a significant risk factor for ventilator-associated pneumonia."
+        },
+        {
+          "row": 13,
+          "short": "C. difficile infection commonly causes diarrhoea, a high temperature and stomach ache."
+        },
+        {
+          "row": 12,
+          "short": "It is more likely with older age, recent antibiotics, a long stay or a proton pump inhibitor."
+        },
+        {
+          "row": 15,
+          "short": "If MRSA spreads to the blood or lungs, symptoms may include shivering, difficulty breathing and confusion."
+        }
+      ]
+    },
+    {
+      "h": "Proving it",
+      "bridge": "Bacteria in a sample do not always mean infection.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Many older adults with catheters may have bacteria in the urine without an infection."
+        },
+        {
+          "row": 19,
+          "short": "Unnecessary urine samples often lead to antibiotics that the person did not need."
+        },
+        {
+          "row": 17,
+          "short": "For ventilator-associated pneumonia, cultures from the lower respiratory tract are a cornerstone of diagnosis."
+        },
+        {
+          "row": 20,
+          "short": "Norovirus also causes diarrhoea and vomiting, and is highly infectious."
+        }
+      ]
+    },
+    {
+      "h": "Treatment",
+      "bridge": "Treat the infection, then narrow or stop the antibiotics.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Hospital-acquired pneumonia is first treated with intravenous antibiotics, chosen by severity and the risk of resistance."
+        },
+        {
+          "row": 22,
+          "short": "In critically ill patients, antibiotics should be changed to match cultures, and stopped when no organisms are found."
+        },
+        {
+          "row": 23,
+          "short": "For C. difficile, other antibiotics are stopped if possible, and one that treats it is given."
+        },
+        {
+          "row": 24,
+          "short": "People with C. difficile infection should not take loperamide unless a healthcare professional advises it."
+        },
+        {
+          "row": 25,
+          "short": "Removing an infected catheter, with its biofilm, may prevent recurrence."
+        }
+      ]
+    },
+    {
+      "h": "Stopping the spread",
+      "bridge": "Most prevention is simple and done at the bedside.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Hands are cleaned before touching a patient or an aseptic procedure, and after contact with a patient or their surroundings."
+        },
+        {
+          "row": 28,
+          "short": "Soap and water are necessary to remove C. difficile spores."
+        },
+        {
+          "row": 29,
+          "short": "People due to have surgery may be offered a screening test for MRSA."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Clostridioides difficile (C. diff) infection",
+          "url": "https://www.nhs.uk/conditions/c-difficile/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Ask every day whether a catheter or line is still needed.",
+    "New diarrhoea after antibiotics may be C. difficile infection.",
+    "Use soap and water, not gel, after contact with C. difficile."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which antibiotics are used for hospital-acquired pneumonia in the UK"
+    },
+    {
+      "t": "How surgical wound infection is treated"
+    },
+    {
+      "t": "How infections from drips and central lines are managed"
+    },
+    {
+      "t": "What a ward does in an outbreak"
+    }
+  ]
+}

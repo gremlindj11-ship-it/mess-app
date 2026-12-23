@@ -1,0 +1,50 @@
+# B12 deficiency: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-b12-folate-causes, nhs-b12-folate-symptoms, nhs-b12-folate-treatment, nhs-vitamin-b12-or-folate-deficiency-anaemia, nhs-hydroxocobalamin-questions, pmc9030741, pmc11050313.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | pathophysiology | most | core | nhs-b12-folate-causes | b2.s2-s3 | Most people with vitamin B12 or folate deficiency anaemia | have | underdeveloped red cells that are larger than normal, called megaloblastic anaemia.
+2p | mechanism | always | core | nhs-b12-folate-causes | b7 | Vitamin B12 | combines with | intrinsic factor in the stomach, and the pair is absorbed in the distal ileum.
+3p | pathophysiology | always | core | nhs-b12-folate-causes | b8 | Pernicious anaemia | makes | the immune system attack the stomach cells that produce intrinsic factor, so vitamin B12 cannot be absorbed.
+3p | risk factors | most | core | nhs-b12-folate-causes | b4 | In the UK, vitamin B12 deficiency | is most often caused by | pernicious anaemia.
+3p | pathophysiology | always | extension | pmc9030741 | b3 | Pernicious anaemia | is | a later stage of autoimmune gastritis, when lack of intrinsic factor leads to vitamin B12 deficiency.
+4p | mechanism | always | core | pmc9030741 | b40.s2-s3+b40.s5-s6 | In vitamin B12 deficiency, the large red cells | result from | disrupted DNA synthesis, because too little of the usable form of folate is available.
+5p | risk factors | may | core | nhs-b12-folate-causes | b10+b12 | A vegan diet without B12 supplements or fortified foods | puts people at risk of | vitamin B12 deficiency.
+28 | mechanism | often | core | pmc9030741 | b31.s2 | Vitamin B12 deficiency | generally takes | years to develop and show itself, because a large amount is stored in the liver.
+6p | risk factors | always | core | nhs-b12-folate-causes | b15 | Gastrectomy | increases the risk of | vitamin B12 deficiency.
+6p | risk factors | sometimes | core | nhs-b12-folate-causes | b16+b17 | Crohn's disease | can sometimes cause | vitamin B12 deficiency, because it affects absorption in the intestine.
+7p | risk factors | may | core | nhs-b12-folate-causes | b18+b19+b20+b21+b22 | Medicines that can lower vitamin B12 | include | proton pump inhibitors, metformin and nitrous oxide.
+7p | monitoring | may | core | pmc11050313 | b25.s6 | Periodic serum vitamin B12 measurement | can help to | identify people at risk of deficiency, such as those on long-term metformin.
+7p | investigations | should | core | pmc11050313 | b27.s2 | In vitamin B12 deficiency, doctors | need to ask about | a diet low in animal foods, disease history and regular use of certain medicines.
+8p | risk factors | often | core | nhs-b12-folate-causes | b9 | Pernicious anaemia | is more common in | women, people with a family history and people with another autoimmune condition such as Addison's disease or vitiligo.
+9p | clinical features | often | core | nhs-b12-folate-symptoms | b3+b4+b8+b10+b12 | Vitamin B12 deficiency anaemia | can cause | tiredness, breathlessness, palpitations and a sore or red tongue, sometimes with mouth ulcers.
+10p | clinical features | may | core | nhs-b12-folate-symptoms | b15+b16+b17+b18+b19+b20+b21 | Neurological symptoms of vitamin B12 deficiency | include | numbness, pins and needles, muscle weakness, problems with balance and coordination, incontinence, and low mood, confusion or dementia.
+10p | clinical features | most | core | pmc9030741 | b18.s2-s3 | The most common first neurological manifestation of vitamin B12 deficiency | is | tingling or numbness, typically starting in the hands or in both hands and feet.
+11p | complications | always | core | pmc9030741 | b18.s1 | Subacute combined degeneration in vitamin B12 deficiency | is caused by | demyelination of the posterior and lateral columns of the spinal cord.
+11p | clinical features | always | core | pmc9030741 | b18.s1 | Subacute combined degeneration in vitamin B12 deficiency | causes | spasticity, impaired vibration sense and proprioception with ataxia, and extensor plantar responses.
+25 | clinical features | sometimes | core | nhs-b12-folate-symptoms | b13+b14 | Some symptoms of vitamin B12 deficiency, including cognitive changes, | can occur | in people who have not developed anaemia.
+12p | investigations | always | core | pmc9030741 | b17.s2-s3 | The hallmark of pernicious anaemia | is | macrocytic anaemia.
+12p | investigations | always | core | pmc9030741 | b40.s2+b40.s7 | In vitamin B12 deficiency, the blood | can show | hypersegmented neutrophils as well as large red cells.
+26 | investigations | sometimes | core | pmc9030741 | b17.s4-s5 | Pernicious anaemia without macrocytosis | typically occurs when | iron deficiency or another cause of small red cells is also present.
+13p | investigations | often | core | pmc11050313 | b1.s7 | Serum vitamin B12 | is useful as | a screening marker, and methylmalonic acid or homocysteine can support the diagnosis of deficiency.
+13p | investigations | sometimes | core | pmc11050313 | b16.s4 | People with neurological or blood symptoms of vitamin B12 deficiency | may have | a normal serum vitamin B12 concentration.
+14p | investigations | always | core | pmc9030741 | b41.s7 | Raised homocysteine and methylmalonic acid | point to | vitamin B12 deficiency, but homocysteine is also affected by folate deficiency and by kidney and thyroid function.
+14p | investigations | always | extension | pmc9030741 | b41.s8 | The most sensitive and specific single test for vitamin B12 deficiency | is | methylmalonic acid.
+15p | investigations | always | core | pmc9030741 | b13.s2 | Pernicious anaemia | is typically associated with | autoantibodies against intrinsic factor and against parietal cells.
+15p,22p | investigations | should | extension | pmc9030741 | b43.s1 | People diagnosed with pernicious anaemia | should have | gastroscopy with biopsies to look for autoimmune gastritis, given their higher risk of gastric cancer.
+16p | management | usually | core | nhs-b12-folate-treatment | b2+b3.s1 | Vitamin B12 deficiency anaemia | is usually treated with | hydroxocobalamin injections, given every other day at first.
+16p | management | always | core | nhs-b12-folate-treatment | b20 | For vitamin B12 injections in the UK, hydroxocobalamin | is preferred to | cyanocobalamin, because it stays in the body for longer.
+17p | management | may | core | nhs-b12-folate-treatment | b6+b7 | Vitamin B12 deficiency caused by diet | may be treated with | daily vitamin B12 tablets between meals, or occasional hydroxocobalamin injections.
+17p | management | usually | core | nhs-b12-folate-treatment | b17 | Vitamin B12 deficiency that is not caused by diet | usually needs | regular hydroxocobalamin injections for life.
+18p | management | must | core | nhs-b12-folate-treatment | b18 | People with neurological symptoms from vitamin B12 deficiency | are referred to | a haematologist and may need more frequent injections.
+18p | management | must | core | pmc11050313 | b36.s1-s2 | In clinically suspected severe vitamin B12 deficiency, treatment | must not | be delayed; blood for B12 markers should be taken first.
+19p | side effects | may | core | nhs-hydroxocobalamin-questions | b11+b12+b13+b14+b15+b16+b17 | Side effects of hydroxocobalamin | include | pain or itching at the injection site, nausea, diarrhoea, headache, dizziness and hot flushes.
+19p | cautions | may | core | nhs-hydroxocobalamin-questions | b31+b32+b33 | Hydroxocobalamin | may not be suitable for | people allergic to cobalt or with a previous allergic reaction to it.
+20p | monitoring | often | core | nhs-b12-folate-treatment | b1+b34+b35+b36 | After starting treatment for vitamin B12 deficiency anaemia, an early blood test | often checks | haemoglobin and reticulocytes, to see whether treatment is working.
+21p | prognosis | may | core | nhs-b12-folate-symptoms | b24+b25+b26 | The longer vitamin B12 deficiency anaemia goes untreated, | the higher | the chance of permanent damage.
+21p | complications | may | core | nhs-vitamin-b12-or-folate-deficiency-anaemia | b34+b35+b36+b37+b38+b39 | Vitamin B12 deficiency, with or without anaemia, | can lead to | nervous system problems, temporary infertility, heart conditions and pregnancy complications.
+22p | complications | always | core | pmc9030741 | b49.s1 | The most severe long-term gastrointestinal risk of pernicious anaemia | is | gastric cancer.
+23p,27 | cautions | must | core | nhs-b12-folate-treatment | b31+b32+b33 | Vitamin B12 levels | must be checked before | starting folic acid, because folic acid can improve symptoms so much that it masks vitamin B12 deficiency, which could go on to affect the nervous system.
+23p | differential | may | core | nhs-b12-folate-causes | b30.h+b32+b33+b40 | Folate deficiency | can be caused by | a poor diet, alcohol misuse, coeliac disease, and medicines such as some anticonvulsants and methotrexate.
+24p | differential | should | extension | pmc9030741 | b21.s3 | Copper deficiency | can mimic | vitamin B12 deficiency, and should be excluded, particularly when B12 treatment does not work.
+24p | differential | sometimes | extension | pmc9030741 | b17.s8 | Vitamin B12 deficiency | can cause | marrow failure with low counts of all blood cells, which can be hard to tell from other causes.
+29 | risk factors | may | extension | pmc11050313 | b41.s6 | In some parts of the world, vitamin B12 deficiency | could be | endemic for economic, cultural, or dietary and religious reasons. | @LMIC

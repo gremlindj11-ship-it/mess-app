@@ -1,0 +1,26 @@
+# Sertraline: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc8395812, nhs-sertraline-about, mhra-antidepressants-2026, pmc9402708, pmc6944154, mhra-ssri-postpartum.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | mechanism | always | core | pmc8395812 | b1.s4-s5 | Sertraline and other SSRIs | block | the reuptake of serotonin into the nerve ending, so there is more serotonin in the synapse.
+2 | indications | always | core | nhs-sertraline-about | b2+b3+b4+b5+b6+b7 | Sertraline | can be used to treat | depression, obsessive compulsive disorder, panic disorder, post-traumatic stress disorder and social anxiety disorder.
+13 | prognosis | usually | extension | pmc8395812 | b6.s4 | The full benefit of an SSRI | takes | weeks to appear, even though serotonin levels change at once.
+3 | side effects | often | core | nhs-sertraline-about | b28+b29+b30+b31+b32+b33+b34 | Common side effects of sertraline | include | nausea, diarrhoea, headache, dry mouth, dizziness and problems sleeping.
+3p | side effects | may | core | nhs-sertraline-about | b28+b35 | Sexual problems, such as low sex drive, | are | a common side effect of sertraline and may continue after it is stopped.
+4 | side effects | should | core | mhra-antidepressants-2026 | b2 | People starting an antidepressant or changing its dose | should be told | about the risk of suicidal thoughts, and to seek urgent help for new or worsening ones.
+5,16 | mechanism | may | core | pmc9402708 | b41.s1-s2 | SSRIs | may | make bleeding more likely because platelets can no longer take up serotonin.
+9 | interactions | may | core | pmc9402708 | b44.s1 | Adding an SSRI to an NSAID | increases | the risk of upper gastrointestinal bleeding.
+5p,9p | management | consider | core | pmc9402708 | b43.s1 | If an SSRI and an NSAID must be taken together, | clinicians should consider | adding a proton pump inhibitor.
+9p | interactions | may | core | nhs-sertraline-about | b71+b72+b73+b75 | Anticoagulants, such as warfarin and apixaban, and MAOIs | may not | mix well with sertraline.
+9p | interactions | do not | core | nhs-sertraline-about | b76 | St John's wort | should not be | used with sertraline.
+6,15 | side effects | may | core | pmc8395812 | b37.s1+b37.s3 | Of all antidepressants, SSRIs | carry | the highest risk of a low sodium level, mostly in older people and early in treatment.
+6p | mechanism | may | extension | pmc8395812 | b37.s2 | SSRIs | may lower sodium because | serotonin may increase antidiuretic hormone, although the mechanism is not certain.
+7 | risk factors | usually | core | pmc6944154 | b20.s1+b20.s3 | Most severe cases of serotonin syndrome | occur when | two or more medicines that enhance serotonin interact.
+7p | clinical features | usually | core | pmc6944154 | b20.s1 | Serotonin syndrome | causes | a triad of altered mental state, neuromuscular irritability and autonomic instability.
+8 | management | should | core | pmc6944154 | b28.s2 | Management of serotonin syndrome | includes | stopping all serotonergic medicines, supportive care and sedation with a benzodiazepine.
+14 | differential | usually | core | pmc6944154 | b21.s4+b21.s6+b21.s9 | Neuroleptic malignant syndrome | follows | dopamine blockade, develops gradually and causes lead-pipe rigidity; serotonin syndrome starts abruptly and causes myoclonus and tremor.
+10 | cautions | may | core | nhs-sertraline-about | b54+b55+b56+b57+b58+b59+b60 | Sertraline | may not be suitable for | people who have diabetes, epilepsy, heart disease, glaucoma or a bleeding disorder, or have ever had mania.
+10p | side effects | rarely | core | nhs-sertraline-about | b41+b42+b45 | Mania | is | a possible serious side effect of sertraline.
+11 | cautions | may | core | nhs-sertraline-about | b67+b63 | Sertraline | can be used | during pregnancy if needed, and often while breastfeeding, after weighing risks and benefits.
+11p | complications | may | core | mhra-ssri-postpartum | b1 | Taking an SSRI in the last month before delivery | may increase | the risk of postpartum haemorrhage.
+12 | cautions | do not | core | nhs-sertraline-about | b24+b25.s1 | Sertraline | should not be stopped | suddenly, because this may cause withdrawal symptoms; the dose is reduced gradually.

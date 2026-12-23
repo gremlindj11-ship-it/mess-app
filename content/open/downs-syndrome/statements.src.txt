@@ -1,0 +1,38 @@
+# Down's syndrome: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: govuk-trisomy-screening, nhs-downs-medical, nhs-downs-what, nhs-trisomy-screening, pmc10741860, pmc11036865, pmc7918365, pmc9462651.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | pmc10741860 | b2.s2 | Down's syndrome | is | a genetic disorder with an extra copy of chromosome 21.
+2 | pathophysiology | always | core | pmc10741860 | b1.s1 | The extra chromosome in Down's syndrome | arises from | non-disjunction, when chromosomes fail to separate as eggs or sperm form.
+2 | pathophysiology | most | core | pmc10741860 | b2.s3-s4 | Most people with Down's syndrome | have the trisomy 21 type, with | an extra copy of chromosome 21 in every cell.
+2 | pathophysiology | sometimes | core | pmc10741860 | b2.s3+b2.s5 | In translocation Down's syndrome, the extra copy of chromosome 21 | is | attached to another chromosome.
+2 | pathophysiology | rarely | extension | pmc10741860 | b2.s3+b2.s6 | Mosaicism, the least common type of Down's syndrome, | is | a mixture of cells with two and three copies of chromosome 21.
+3 | risk factors | always | core | nhs-downs-what | b6 | The chance of having a baby with Down's syndrome | increases with | the mother's age, but anyone can have a baby with the condition.
+4,16p | clinical features | often | core | pmc10741860 | b4.s2 | Common features that suggest Down's syndrome | include | low muscle tone, a flat nasal bridge, epicanthal folds, upward-slanting eyes, small ears and excess skin at the back of the neck.
+4 | clinical features | often | core | pmc10741860 | b4.s2 | Hand and foot features that suggest Down's syndrome | include | a single transverse palmar crease, a short curved fifth finger and a wide gap between the first and second toes.
+5 | clinical features | usually | core | nhs-downs-what | b3 | People with Down's syndrome | are likely to have | some level of learning disability, with a wide range of abilities.
+6 | investigations | always | core | nhs-trisomy-screening | b9+b6 | Screening for Down's, Edwards' and Patau's syndromes | is offered to | everyone who is pregnant, and having it is their choice.
+6 | investigations | always | core | nhs-trisomy-screening | b11+b12+b13+b14 | The combined test, the first screening test for Down's syndrome, | uses | a blood test and an ultrasound measurement of the fluid at the back of the baby's neck.
+6 | investigations | always | core | govuk-trisomy-screening | b8+b10.s1 | The quadruple test for Down's syndrome (T21) | is offered if | the nuchal translucency cannot be measured or the baby is too large for the combined test.
+6 | investigations | always | core | nhs-trisomy-screening | b17.s2 | The quadruple test for Down's syndrome | is | not as accurate as the combined test.
+7 | investigations | most | core | nhs-trisomy-screening | b45+b46.s1-s2 | After a higher-chance screening result for Down's, Edwards' or Patau's syndrome, | most people | have a baby without any of the conditions.
+7 | investigations | may | core | nhs-trisomy-screening | b51+b52+b53+b45 | After a higher-chance result for Down's syndrome, a choice | is | the non-invasive prenatal test (NIPT), a more accurate screening blood test.
+7 | investigations | may | core | nhs-trisomy-screening | b52+b54+b45 | After a higher-chance result for Down's syndrome, a choice that gives a definite answer | is | chorionic villus sampling or amniocentesis.
+15 | differential | always | core | nhs-trisomy-screening | b2+b3+b4+b5 | Down's syndrome is trisomy 21, | whereas | Edwards' syndrome is trisomy 18 and Patau's syndrome is trisomy 13.
+8 | management | always | core | nhs-downs-medical | b9+b10 | A baby with Down's syndrome | has | the heart checked by doctors soon after birth.
+20 | mechanism | often | core | nhs-downs-medical | b9+b10 | The heart is checked soon after birth in Down's syndrome | because | about half of children with the condition are born with a heart condition.
+8,20p | complications | often | core | pmc10741860 | b21.s3-s4 | Heart defects in Down's syndrome | include | atrioventricular septal defect and ventricular septal defect, which may need surgery.
+9 | monitoring | should | core | nhs-downs-medical | b2 | A person with Down's syndrome | should see | a GP once a year for a check-up.
+9 | management | may | core | nhs-downs-medical | b1+b4+b5+b6+b7+b8 | A child with Down's syndrome | could be helped by | speech and language therapy, physiotherapy, occupational therapy, and vision and hearing specialists.
+13 | monitoring | always | core | nhs-downs-medical | b18+b19+b20+b21+b22 | People with Down's syndrome | need | regular sight and hearing checks, and may need glasses, a hearing aid or help for glue ear.
+13 | complications | may | core | pmc9462651 | b3.s1+b3.s4 | Down's syndrome | may be associated with | sleep apnoea, congenital cataracts, seizures, leukaemia and Hirschsprung's disease.
+12 | complications | often | core | pmc7918365 | b1.s4 | Autoimmune diseases that are commoner in Down's syndrome | include | coeliac disease, type 1 diabetes and thyroid disease.
+12 | complications | always | core | pmc10741860 | b21.s1-s2 | Coeliac disease, hypothyroidism, leukaemia, heart defects and diabetes | are | more frequent in people with Down's syndrome.
+10 | monitoring | always | core | pmc10741860 | b21.s8-s9 | Routine monitoring of thyroid function | is very important in Down's syndrome because | hypothyroidism is more prevalent.
+17,16 | cautions | often | core | pmc11036865 | b1.s1+b41 | Hypothyroidism in children with Down's syndrome | is more often found by routine blood tests than by signs, because | low muscle tone and weight gain are common in the syndrome anyway.
+11,18 | complications | may | core | nhs-downs-medical | b24+b25 | People with Down's syndrome are more likely to have a weakened immune system, and | can become | seriously unwell with an infection like pneumonia or flu.
+11 | prevention | should | core | nhs-downs-medical | b24+b25+b26 | People with Down's syndrome | should have | all the recommended NHS vaccinations, because infections can make them seriously unwell.
+14 | monitoring | should | core | nhs-downs-medical | b36+b37 | Adults with Down's syndrome | should have | regular checks for signs of dementia, because they can develop it at a younger age.
+19 | mechanism | may | core | pmc9462651 | b3.s1+b4.s1 | Early Alzheimer's disease in Down's syndrome | may result from | increased production of amyloid precursor protein, whose gene is on chromosome 21.
+14 | prognosis | always | extension | pmc11036865 | b4 | Life expectancy in Down's syndrome | has increased dramatically with | better care of children, adolescents and adults.
+21 | monitoring | should | extension | pmc11036865 | b1.s1+b37.s2 | The American Academy of Pediatrics | recommends in Down's syndrome | repeated thyroid function tests in infancy and then a test every year. | @US

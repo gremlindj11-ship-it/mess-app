@@ -1,0 +1,33 @@
+# Neonatal jaundice: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-newborn-jaundice, pmc10995653, pmc12433269, pmc12996779, pmc8418802.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | usually | core | nhs-newborn-jaundice | b1 | Newborn jaundice | is | a common yellowing of a baby's skin and eyes that is usually harmless and gets better without treatment.
+2 | mechanism | often | core | pmc10995653 | b2.s4-s6 | In neonatal hyperbilirubinaemia, newborns | often have | delayed maturation of liver function, which reduces the conjugation and excretion of bilirubin, a breakdown product of haemoglobin.
+3p | pathophysiology | always | core | pmc12433269 | b8+b9 | Common causes of pathological jaundice in newborns | include | haemolysis from ABO or Rh incompatibility, polycythaemia, intracranial haemorrhage and Crigler-Najjar syndrome.
+3p | pathophysiology | always | core | nhs-newborn-jaundice | b28+b30+b32 | Other causes of newborn jaundice | include | infections and problems with how the baby's liver works.
+13p | differential | always | core | pmc12433269 | b6.s1-s2+b7.s2 | In newborns, conjugated hyperbilirubinaemia | is always considered | pathological, whereas unconjugated hyperbilirubinaemia may be physiological or pathological.
+4 | risk factors | always | core | pmc8418802 | b60.s4 | Preterm neonates | are more prone to hyperbilirubinaemia because of | an immature conjugating system, more enterohepatic circulation, lower calorie intake and more haemolysis.
+5p | clinical features | usually | core | pmc12433269 | b10.s1 | Physiological jaundice in newborns | typically | appears on the second day of life, peaks around days 3 to 5 and resolves by the second or third week.
+5p,13p | differential | always | core | pmc12433269 | b11.s5 | Physiological jaundice | is | a diagnosis of exclusion, so thorough clinical assessment is crucial.
+6p,13p | differential | always | core | pmc12433269 | b8 | Neonatal jaundice | is considered pathological when | it presents within the first 24 hours of life.
+6p,13p | differential | always | core | pmc12433269 | b8 | Neonatal jaundice that appears very soon after birth, or is prolonged in a term baby, | is considered | pathological.
+6p | management | must | core | nhs-newborn-jaundice | b16+b23 | A baby with jaundice who is less than 24 hours old | needs | 999 or A&E.
+6p | management | must | core | nhs-newborn-jaundice | b16+b17+b18+b19+b21 | A baby with jaundice | needs 999 or A&E if | very sleepy or hard to wake, not feeding, floppy or stiff, jerking or twitching, or producing no wet nappies.
+15 | clinical features | may | core | nhs-newborn-jaundice | b8+b9.s1 | The yellow colour of jaundice in babies | can be | harder to see on black or brown skin.
+16 | clinical features | must | core | nhs-newborn-jaundice | b12+b15+b16 | In a jaundiced baby, dark yellow or brown urine or pale creamy stools | need | an urgent assessment.
+13p,16 | differential | should | core | pmc12996779 | b35.s1-s2 | When biliary atresia is possible, persistent jaundice with pale stools or conjugated hyperbilirubinaemia | warrants | prompt assessment.
+8p,16 | investigations | always | core | pmc12996779 | b16.s6 | In a jaundiced newborn, the most reliable signs for suspecting biliary atresia | are | the doctor's own look at the stools and a direct bilirubin level.
+13p | management | always | core | pmc12996779 | b47.s1 | In biliary atresia, early Kasai portoenterostomy | is the single most important determinant of | survival with the baby's own liver.
+14 | differential | often | core | pmc12433269 | b10.s3 | Breastfeeding jaundice in newborns | is often due to | suboptimal feeding.
+14 | differential | always | core | pmc12433269 | b10.s3-s4 | Breast milk jaundice | has a later onset than breastfeeding jaundice and is a common cause of | prolonged physiological jaundice in exclusively breastfed newborns.
+7 | investigations | always | core | nhs-newborn-jaundice | b34+b35 | In babies who show signs of jaundice, bilirubin | is measured by | a blood test or by pressing a special light on the skin.
+8p | investigations | should | core | pmc12433269 | b11.s5+b11.s8 | Recommended blood tests in newborn jaundice | include | total and direct bilirubin, blood groups of mother and baby, a direct Coombs test, a full blood count and a reticulocyte count.
+9 | management | may | core | nhs-newborn-jaundice | b42.s1 | In babies with jaundice, encouraging regular feeding | can help | them get better more quickly.
+10p | management | usually | core | nhs-newborn-jaundice | b44 | If a baby with jaundice needs treatment, | this is usually | phototherapy.
+10p,17 | mechanism | always | core | pmc10995653 | b13.s1-s3 | In neonatal hyperbilirubinaemia, phototherapy | works by | turning unconjugated bilirubin in the skin into water-soluble isomers that are excreted in bile or urine.
+10p | side effects | always | core | pmc10995653 | b61.s1-s2 | Short-term adverse effects of phototherapy for neonatal hyperbilirubinaemia | include | skin rashes, dehydration and electrolyte disturbance.
+11 | management | always | core | pmc12433269 | b11.s9+b11.s11 | In exaggerated neonatal hyperbilirubinaemia, exchange transfusion | is reserved for | babies at high risk of neuronal toxicity.
+12p | complications | always | core | pmc12433269 | b6.s2+b7.s3-s4 | Clinical features of acute bilirubin encephalopathy in newborns | include | lethargy, poor feeding, vomiting, hypotonia and seizures.
+12p | complications | may | core | pmc8418802 | b10.s6-s7 | In neonatal jaundice, very high levels of unconjugated bilirubin | may cause | permanent brain damage, called kernicterus.
+18 | pathophysiology | always | extension | pmc8418802 | b59.s4-s5 | In low-income and middle-income countries, significant causes of severe neonatal hyperbilirubinaemia | include | Rh-negative pregnancy, septicaemia, malaria and G6PD deficiency. | @LMIC
