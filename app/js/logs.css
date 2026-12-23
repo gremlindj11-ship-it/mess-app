@@ -1,0 +1,19 @@
+/* Quick logging on Placement (js/logs.js). Loaded with it. */
+.logbox{padding:14px 12px;border-bottom:1px solid var(--line);display:grid;gap:10px}
+.lhead{display:flex;justify-content:space-between;align-items:center;gap:10px}.lhead label{font:600 17px 'Bricolage Grotesque',system-ui,sans-serif}
+.logbox>p{margin:0}
+.logbox textarea.f{width:100%;min-height:64px;padding:10px 12px;font-size:16px;line-height:1.4;resize:vertical;field-sizing:content;max-height:40vh;border-radius:var(--r-ctl)}
+#logmore{display:grid;gap:10px}#logmore:empty{display:none}
+.qrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.lchip{display:inline-flex;align-items:center;min-height:38px;padding:0 13px;border:0;border-radius:99px;background:var(--tint);color:var(--text);font:500 14px Geist,system-ui,sans-serif;cursor:pointer;text-align:left}
+.lchip.on{background:var(--acc);color:var(--on)}
+.lchip:focus-visible,.lday:focus-within{outline:2px solid var(--acc);outline-offset:2px}
+.lday{position:relative;overflow:hidden}.lday input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
+.lday input::-webkit-calendar-picker-indicator{position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
+.logbox .f.lfold,.logmeta .f.lfold{width:auto;min-height:38px;max-width:100%;flex:0 1 auto}
+.lsave{min-height:42px;padding:0 22px}
+.ldone{display:grid;gap:4px;padding:12px;border-radius:var(--r-card);background:var(--tint)}.ldone .qrow{margin-top:6px}.ldone .btn{background:var(--surface);text-align:left;height:auto}
+.lfilt{padding:10px 12px 0}.lgoals{padding:8px 12px}.lgoals p{margin:6px 0}
+.lgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.lgrid label{display:grid;gap:3px;font-size:13px}.lgrid input{min-height:40px;width:100%}
+.lwarn{margin:10px 12px}.lwarn p{margin:0 0 8px}
+.logmeta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 6px}

@@ -1,0 +1,329 @@
+{
+ "topic": "Menopause",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "menopause-sba-sequential",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Choosing HRT",
+   "stem": "A 50-year-old woman has had frequent hot flushes and night sweats for six months. Her periods now come every five to seven weeks; the last was two weeks ago. She has not had a hysterectomy. She has no history of cancer, blood clots or stroke, and wants to start HRT.",
+   "task": "Which regimen is most appropriate?",
+   "options": [
+    {
+     "t": "Sequential combined HRT",
+     "role": "key",
+     "rows": [
+      29,
+      27
+     ]
+    },
+    {
+     "t": "Continuous combined HRT",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      29
+     ],
+     "why": "This is usually recommended after menopause; she still has periods."
+    },
+    {
+     "t": "Oestrogen-only HRT",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "This is recommended after hysterectomy; she needs progestogen to help protect against womb cancer."
+    },
+    {
+     "t": "Low-dose vaginal oestrogen",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "This helps vaginal symptoms, but does not help hot flushes."
+    },
+    {
+     "t": "Progestogen-only tablets",
+     "role": "do not",
+     "rows": [
+      27,
+      29
+     ],
+     "why": "HRT for a woman with a womb needs both oestrogen and progestogen."
+    }
+   ],
+   "idea": "A woman with menopause symptoms who still has periods is usually recommended sequential combined HRT."
+  },
+  {
+   "id": "menopause-sba-clot",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Risks of HRT",
+   "stem": "A 54-year-old woman has severe hot flushes that disturb her sleep. She had a hysterectomy with removal of both ovaries at 49. Her body mass index is 37 kg/m² and she had a deep vein thrombosis after a long flight eight years ago. After specialist advice, she decides to start HRT.",
+   "task": "Which preparation is most suitable?",
+   "options": [
+    {
+     "t": "Oestrogen-only patch",
+     "role": "key",
+     "rows": [
+      32,
+      28,
+      31
+     ]
+    },
+    {
+     "t": "Oestrogen-only tablet",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      32
+     ],
+     "why": "Tablets can increase the risk of blood clots; patches do not."
+    },
+    {
+     "t": "Combined patch",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "Progestogen is added to help protect against womb cancer; her womb has been removed."
+    },
+    {
+     "t": "Combined tablet",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      28
+     ],
+     "why": "Tablets can increase the risk of clots, and she does not need progestogen."
+    },
+    {
+     "t": "Low-dose vaginal oestrogen ring",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "This helps vaginal symptoms, but does not help hot flushes."
+    }
+   ],
+   "idea": "A woman at risk of blood clots who needs HRT is usually advised to use patches, spray or gel rather than tablets."
+  },
+  {
+   "id": "menopause-sba-tests",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A 51-year-old woman has had irregular periods, hot flushes and poor sleep for eight months. She is otherwise healthy, takes no medicines and uses no hormonal contraception. Examination is normal. She asks which blood test will confirm that she is in perimenopause.",
+   "task": "What is the most appropriate hormone testing?",
+   "options": [
+    {
+     "t": "None; diagnose from the clinical picture",
+     "role": "key",
+     "rows": [
+      14,
+      16
+     ]
+    },
+    {
+     "t": "Anti-Mullerian hormone level",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is a marker of ovarian reserve and should not be used alone to diagnose perimenopause at her age."
+    },
+    {
+     "t": "Single hormone level with a fixed cut-off",
+     "role": "do not",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "Levels fluctuate substantially, so fixed thresholds should be interpreted cautiously."
+    },
+    {
+     "t": "Repeated hormone levels over a month",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      16
+     ],
+     "why": "Testing is more relevant in younger women; routine tests are not needed for typical symptoms at her age."
+    },
+    {
+     "t": "Hormone levels before and after HRT",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Routine blood tests are not needed to manage typical perimenopause either."
+    }
+   ],
+   "idea": "In women of typical menopausal age, routine blood tests are not needed to diagnose typical perimenopause or menopause."
+  },
+  {
+   "id": "menopause-sba-tamoxifen",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Other treatments and staying well",
+   "stem": "A 53-year-old woman taking tamoxifen after breast cancer treatment has distressing hot flushes. A course of cognitive behavioural therapy has not helped. Her blood pressure is 134/82 mmHg and she has no other illness.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Clonidine",
+     "role": "key",
+     "rows": [
+      40,
+      36,
+      41
+     ]
+    },
+    {
+     "t": "Paroxetine",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "This is generally avoided with tamoxifen because it can reduce the formation of its active metabolite."
+    },
+    {
+     "t": "Fluoxetine",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "This is generally avoided with tamoxifen because it can reduce the formation of its active metabolite."
+    },
+    {
+     "t": "Transdermal HRT",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      32
+     ],
+     "why": "This avoids the clot risk of tablets, but a woman who has had breast cancer is usually advised not to take HRT."
+    },
+    {
+     "t": "Black cohosh",
+     "role": "do not",
+     "rows": [
+      42
+     ],
+     "why": "There is very little evidence that this works or is safe."
+    }
+   ],
+   "idea": "When HRT cannot be used and cognitive behavioural therapy has not helped, clonidine or an antidepressant may be tried; paroxetine and fluoxetine are generally avoided with tamoxifen."
+  },
+  {
+   "id": "menopause-sba-progestogen",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Choosing HRT",
+   "stem": "A 55-year-old woman with no periods for three years starts continuous combined HRT for hot flushes. She has read that her sister, who had a hysterectomy, takes oestrogen alone, and asks why she needs the second hormone.",
+   "task": "Why is progestogen included in her treatment?",
+   "options": [
+    {
+     "t": "To help protect against womb cancer",
+     "role": "key",
+     "rows": [
+      27,
+      28
+     ]
+    },
+    {
+     "t": "To lower the risk of breast cancer",
+     "role": "do not",
+     "rows": [
+      34,
+      35
+     ],
+     "why": "Oestrogen-only HRT causes little or no increase in breast cancer risk; progestogen is not added to lower it."
+    },
+    {
+     "t": "To lower the risk of blood clots",
+     "role": "do not",
+     "rows": [
+      31,
+      32
+     ],
+     "why": "Clot risk is reduced by using a patch, spray or gel, not by adding progestogen."
+    },
+    {
+     "t": "To provide reliable contraception",
+     "role": "do not",
+     "rows": [
+      43
+     ],
+     "why": "Menopausal hormone therapy is not contraceptive."
+    },
+    {
+     "t": "To prevent heart disease and dementia",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "HRT should not be prescribed for primary prevention of either."
+    }
+   ],
+   "idea": "A woman who still has her womb needs both oestrogen and progestogen, because taking both helps to protect against womb cancer."
+  },
+  {
+   "id": "menopause-sba-early",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Bleeding after menopause and early menopause",
+   "stem": "A 36-year-old woman's periods stopped a year ago after chemotherapy for lymphoma, and tests confirm premature menopause. She has mild vaginal dryness but no hot flushes. Her lymphoma is in remission, and she has never had breast cancer or a blood clot. She asks if she needs treatment.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Hormone replacement to protect her bones and heart",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "Hormone replacement only if hot flushes develop",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "The missing hormones matter for bones and heart, whether or not she has flushes."
+    },
+    {
+     "t": "Vaginal oestrogen as the only treatment for her",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      21
+     ],
+     "why": "This may help dryness, but it does not replace the hormones missing from the rest of the body."
+    },
+    {
+     "t": "Clonidine to replace the effect of her hormones",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      21
+     ],
+     "why": "This may help hot flushes when HRT cannot be used; it does not replace hormones."
+    },
+    {
+     "t": "Cognitive behavioural therapy with yearly review",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      21
+     ],
+     "why": "This may help hot flushes, but leaves her at higher risk of bone and heart problems."
+    }
+   ],
+   "idea": "In early or premature menopause, it is important to replace the missing hormones because there is a higher chance of bone and heart problems."
+  }
+ ]
+}

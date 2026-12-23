@@ -1,0 +1,29 @@
+# Allopurinol: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc10383968, nhs-allopurinol-questions, nhs-gout-treatment, pmc9498246, pmc12263481, nhs-colchicine-questions.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+18 | mechanism | always | core | pmc10383968 | b92 | Allopurinol, a xanthine oxidase inhibitor, | blocks | the change of hypoxanthine to xanthine and the final step that makes uric acid.
+1 | mechanism | always | core | nhs-allopurinol-questions | b2 | Allopurinol | lowers | the amount of uric acid, a waste product, in the body.
+1p | mechanism | always | core | nhs-gout-treatment | b25 | Too much uric acid in the blood | causes gout because | it can lead to painful crystals around the joints.
+2 | indications | always | core | nhs-allopurinol-questions | b1.s1+b3+b4 | Allopurinol | is mainly used to | prevent gout attacks.
+2p | indications | may | core | nhs-gout-treatment | b21 | People with frequent gout attacks or high uric acid levels | may need | a uric acid-lowering medicine.
+3 | indications | sometimes | core | nhs-allopurinol-questions | b3+b5 | Allopurinol | can be used to prevent | some types of kidney stones.
+4 | indications | sometimes | core | nhs-allopurinol-questions | b3+b6 | Allopurinol | can be used to prevent | problems from a build-up of uric acid during some types of cancer treatment.
+4p | indications | usually | core | pmc9498246 | b7.s4 | Most people with acute myeloid leukaemia | should receive | preventive allopurinol and intravenous fluids, to prevent kidney complications of tumour lysis syndrome.
+5 | management | may | core | nhs-allopurinol-questions | b9.s2 | Allopurinol for gout or kidney stones | may be needed | long term.
+5p | management | should | core | nhs-allopurinol-questions | b10+b13+b14 | People taking allopurinol | should | drink plenty of fluids, and are best taking it with food.
+6 | side effects | may | core | nhs-allopurinol-questions | b27+b28+b29+b30 | Side effects of allopurinol | include | rash or other skin reactions, nausea, vomiting and diarrhoea.
+17 | side effects | must | core | nhs-allopurinol-questions | b28 | A person who develops a rash while taking allopurinol | should | stop it and speak to a doctor straight away.
+7 | side effects | rarely | core | nhs-allopurinol-questions | b34+b35+b36+b37+b38+b39 | Serious side effects of allopurinol, most of them rare, | include | anaphylaxis, Stevens-Johnson syndrome, meningitis and a serious problem with white blood cells.
+8 | cautions | may | core | nhs-allopurinol-questions | b46+b49 | Allopurinol | may not be suitable for | people with thyroid, kidney or liver problems.
+9 | cautions | may | core | nhs-allopurinol-questions | b48 | People of Han Chinese, Thai, Korean, African or Indian ethnic origin | may be more likely to have | a severe reaction to allopurinol.
+10 | cautions | usually | core | nhs-allopurinol-questions | b56.s1 | Allopurinol | is not usually used in | pregnancy, because it may affect how the baby develops.
+10p | cautions | may | core | nhs-allopurinol-questions | b52 | Allopurinol | can pass into | breast milk; it is not known to be harmful to the baby, but evidence is limited.
+11 | interactions | do not | core | pmc12263481 | b50.s1-s3 | Azathioprine | should not be combined with allopurinol because | allopurinol increases its toxic effect on the bone marrow.
+12 | interactions | may | core | nhs-allopurinol-questions | b58+b59+b60+b61+b62+b63+b64 | Medicines that may not mix well with allopurinol | include | warfarin, aspirin, theophylline, ACE inhibitors, diuretics, amoxicillin and azathioprine.
+13 | management | do not | core | nhs-allopurinol-questions | b17 | Patients | should not | stop allopurinol unless their doctor tells them to.
+13p | management | do not | core | nhs-allopurinol-questions | b18+b19+b20 | A missed dose of allopurinol | should be | taken when remembered unless the next is nearly due, when it is skipped; two doses should not be taken to make up for it.
+16 | complications | may | core | nhs-allopurinol-questions | b16.s1 | Gout attacks | may be more likely | when a person first starts allopurinol.
+16p | management | may | core | nhs-colchicine-questions | b2+b3+b5 | Colchicine | can be used for a short time to prevent | the attacks that may follow the start of other gout medicines.
+14 | differential | always | core | nhs-colchicine-questions | b2+b3+b4 | Colchicine | relieves | a gout attack by reducing pain and joint inflammation.
+15 | differential | usually | core | nhs-gout-treatment | b18 | Gout attacks | are usually treated with | an NSAID such as ibuprofen.

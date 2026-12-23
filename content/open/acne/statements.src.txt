@@ -1,0 +1,32 @@
+# Acne: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-acne, nhs-isotretinoin-capsules, mhra-isotretinoin-2026, pmc11121268.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | clinical features | usually | core | nhs-acne | b1+b2 | Acne | is | a common skin condition ranging from a few spots to deep, painful lumps, which usually affects the face, chest and back.
+2 | clinical features | always | core | pmc11121268 | b2.s4-s7 | In acne vulgaris, non-inflammatory lesions | are | open comedones (blackheads) and closed comedones (whiteheads), whereas inflammatory lesions include papules, pustules, nodules and cysts.
+3 | mechanism | always | core | pmc11121268 | b3.s1 | The pathogenesis of acne | involves | sebaceous gland overactivity, follicular hyperkeratinisation, colonisation particularly by Cutibacterium acnes, and an inflammatory response.
+4 | mechanism | always | core | pmc11121268 | b8.s1-s2 | In acne, androgens | stimulate | sebocyte proliferation and hyperkeratinisation of the follicle, which increases sebum production and acne severity.
+5 | complications | may | core | nhs-acne | b9 | Acne | can affect | mental health, causing anxiety, depression and low self-esteem.
+5,7 | complications | do not | core | nhs-acne | b18+b19+b20 | People with acne | should not | pick or squeeze spots, because this can cause scars, or scrub the skin, which can make acne worse.
+6,15 | investigations | may | core | pmc11121268 | b12.s2-s3 | In adult acne, irregular menstrual cycles, hirsutism, clitoral enlargement, female-pattern hair loss and sudden-onset or resistant acne | may indicate | raised androgen levels throughout the body, and an underlying endocrine disorder often needs to be looked for.
+6 | investigations | should | extension | pmc11121268 | b12.s2+b12.s6 | In adult acne with signs of a hormonal disorder, evaluation | should include | free and total testosterone, DHEA-S, androstenedione, sex hormone-binding globulin, prolactin and cortisol, taken early in the menstrual cycle.
+8 | management | always | core | pmc11121268 | b156.s1 | In mild to moderate acne, benzoyl peroxide combined with a topical retinoid | is | highly effective, as it addresses abnormal keratinisation and microbial colonisation.
+8 | management | always | core | pmc11121268 | b156 | In mild to moderate acne, topical clindamycin combined with benzoyl peroxide | is | a recommended treatment.
+8 | mechanism | always | core | pmc11121268 | b23.s6-s7 | In acne, topical retinoids | are | comedolytic and anti-inflammatory, and increase skin cell turnover.
+8 | side effects | often | core | pmc11121268 | b33.s1+b33.s4-s5 | In acne, topical retinoids | commonly cause | dryness, irritation, burning and increased sun sensitivity; acne may flare at first, and the full benefit can take months.
+8p | side effects | may | core | pmc11121268 | b37.s1+b39.s1+b39.s4 | Benzoyl peroxide for acne | can cause | dryness, scaling and redness, and can bleach fabrics.
+16 | cautions | do not | core | pmc11121268 | b41.s1+b45.s1-s2 | In acne, topical antibiotics used alone | are generally discouraged because | bacterial resistance can develop.
+17 | mechanism | always | core | pmc11121268 | b40.s1-s2 | In acne, benzoyl peroxide | helps reduce | bacterial resistance when combined with antibiotics, because it kills antibiotic-resistant C. acnes.
+9 | management | should | core | pmc11121268 | b157.s1+b86.s2 | In moderate to severe inflammatory acne, an oral antibiotic | is advised alongside | a topical retinoid and benzoyl peroxide; lymecycline and doxycycline are the recommended first-line oral antibiotics.
+9,16 | cautions | should | core | pmc11121268 | b89.s1 | Oral antibiotics for acne | should be | limited in duration to curb antibiotic resistance, with topical treatment continued to maintain remission.
+9p | side effects | always | core | pmc11121268 | b85.s1+b87.s1-s2 | Doxycycline for acne | causes | photosensitivity, and tetracyclines should be taken with enough water without lying down straight afterwards, to lower the risk of pill oesophagitis.
+10 | management | may | core | pmc11121268 | b90.s1+b91.s1-s2+b91.s7 | Combined oral contraceptives | treat acne by | suppressing ovarian androgen production and lowering free testosterone, but must be weighed against risks, especially in patients prone to thromboembolism.
+10 | cautions | may | core | pmc11121268 | b95.s1 | Progestogen-only contraceptives and implants | may | worsen acne.
+11 | indications | should | core | mhra-isotretinoin-2026 | b19 | Isotretinoin | should be used for | acne that is severe or at risk of causing permanent scarring, when other appropriate treatments have not been effective.
+11 | cautions | must | core | mhra-isotretinoin-2026 | b14 | The lead prescriber who starts isotretinoin for severe acne | must have | expertise in systemic retinoids and a full understanding of the risks and monitoring requirements.
+11 | mechanism | always | core | pmc11121268 | b97.s1-s2 | In acne, isotretinoin | works by | reducing sebum production, inflammation, blocked pores and C. acnes.
+12 | cautions | must | core | mhra-isotretinoin-2026 | b27.s1 | Patients taking isotretinoin who may be able to get pregnant | are entered into | a Pregnancy Prevention Programme, because isotretinoin can seriously harm an unborn baby.
+12 | cautions | must | core | nhs-isotretinoin-capsules | b1+b19 | Contraception with isotretinoin, which is used for severe acne, | must start | at least 1 month before treatment and continue for at least 1 month after it stops.
+13 | monitoring | should | core | mhra-isotretinoin-2026 | b12+b13 | With isotretinoin, prescribers | should assess | mental health and ask about sexual function before prescribing, and monitor for side effects of both at each follow-up.
+13p | side effects | often | core | pmc11121268 | b97.s1+b98.s3 | Isotretinoin for acne | commonly causes | dry skin, cheilitis, dry eyes and muscle aches, which are reversible and dose-dependent.
+14 | cautions | do not | core | pmc11121268 | b33.s5+b34.s1-s2 | In acne, topical retinoids | are generally not recommended in | pregnancy; better-studied options are azelaic acid or topical clindamycin.

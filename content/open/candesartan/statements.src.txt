@@ -1,0 +1,27 @@
+# Candesartan: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-candesartan-about, pmc9985459, pmc8321897, gov-hyperkalaemia-spironolactone, pmc13764195, pmc10722273, gov-ace-arb-pregnancy, gov-ace-arb-clarification.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | mechanism | always | core | nhs-candesartan-about | b2 | Candesartan | is | an angiotensin receptor blocker (ARB).
+1p | mechanism | always | core | pmc9985459 | b107.s4 | Candesartan | prevents | activation of the AT1 receptor in vascular smooth muscle, which decreases vasoconstriction.
+2 | indications | always | core | nhs-candesartan-about | b3 | Candesartan | helps manage | high blood pressure and heart failure.
+3p | indications | sometimes | core | nhs-candesartan-about | b4 | Candesartan | may be prescribed to help prevent | migraine, although it is not approved for this.
+3p | indications | should | extension | pmc8321897 | b176 | Candesartan, topiramate and beta blockers (atenolol, bisoprolol, metoprolol or propranolol) | are recommended as | first-line medicines for preventing migraine.
+4 | side effects | some | core | nhs-candesartan-about | b25+b26+b27+b28+b29 | Common side effects of candesartan | include | headaches, more frequent infections such as chest infections, tingling hands and feet, and low blood pressure that can cause dizziness and tiredness.
+5p | side effects | some | core | gov-hyperkalaemia-spironolactone | b9.s3 | Recognised side effects of an ACE inhibitor or ARB | include | renal dysfunction and an increase in serum potassium.
+5p,17 | mechanism | may | core | pmc13764195 | b52.s3 | ACE inhibitors, ARBs and mineralocorticoid receptor antagonists | may cause | hyperkalaemia by reducing aldosterone synthesis or action.
+6 | side effects | rarely | core | nhs-candesartan-about | b38+b39+b40+b41+b42+b43 | Possible serious side effects of candesartan | include | anaphylaxis, changes in the blood cells, hepatitis and kidney problems, but they are rare.
+15 | differential | usually | extension | pmc10722273 | b22.s2 | ARBs | are believed to have | minimal impact on bradykinin levels, unlike ACE inhibitors.
+15p | mechanism | may | extension | pmc10722273 | b8.s1-s2+b8.s4 | Raised bradykinin from an ACE inhibitor | may contribute to | cough, although the exact mechanism remains unclear.
+7 | cautions | may | core | nhs-candesartan-about | b49+b50+b51+b52 | Candesartan | may not be suitable for people with | a past allergic reaction to an ARB, a condition affecting the kidneys or liver, or diabetes.
+8p | cautions | never | core | nhs-candesartan-about | b58 | Candesartan | is not used | in pregnancy, because it can affect how the baby develops in the womb and cause premature birth.
+8p,16 | cautions | never | core | pmc8321897 | b186.s4 | Topiramate, candesartan and sodium valproate for migraine prevention | are contraindicated | in pregnancy, and topiramate and candesartan are associated with adverse effects on the fetus.
+8p | cautions | should | core | gov-ace-arb-pregnancy | b19 | Women planning pregnancy | should be switched from | an ACE inhibitor or ARB to an antihypertensive with an established safety profile in pregnancy, unless continued treatment is considered essential.
+9 | cautions | usually | core | gov-ace-arb-clarification | b3.s1 | ACE inhibitors and ARBs | are generally not recommended | during breastfeeding, although they are not absolutely contraindicated.
+10p | interactions | should | core | gov-hyperkalaemia-spironolactone | b2 | Spironolactone with an ACE inhibitor or ARB | increases the risk of | severe hyperkalaemia, particularly in marked renal impairment, and should be used with caution.
+10p,13p | monitoring | should | core | gov-hyperkalaemia-spironolactone | b2+b4+b5 | When spironolactone is taken with an ACE inhibitor or ARB, | serum potassium and renal function should be monitored regularly, | and treatment should be interrupted or stopped if hyperkalaemia occurs.
+10p | interactions | may | core | nhs-candesartan-about | b61+b62+b65 | Supplements and salt substitutes that contain potassium | may not mix well with | candesartan.
+11p | interactions | do not | core | gov-hyperkalaemia-spironolactone | b16.s2 | An ACE inhibitor with an ARB | is not recommended | because of an increased risk of hyperkalaemia, hypotension and impaired renal function.
+12,11p | interactions | may | core | nhs-candesartan-about | b61+b62+b63+b66+b67+b68 | Aliskiren, beta blockers, ACE inhibitors, lithium, NSAIDs and heparin | may not mix well with | candesartan.
+13p | monitoring | always | core | nhs-candesartan-about | b12 | Blood tests and blood pressure checks during candesartan treatment | check | how it is affecting blood pressure, the kidneys and the liver.
+14 | management | do not | core | nhs-candesartan-about | b22+b23 | Candesartan | should not be stopped without | talking to a doctor, because the condition may get worse, and the dose is reduced gradually if it is to stop.

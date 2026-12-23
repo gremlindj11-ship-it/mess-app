@@ -1,0 +1,274 @@
+{
+ "topic": "Haemochromatosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hc-sba-dx",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Iron tests, then the gene",
+   "stem": "A 49-year-old man of Irish descent has had fatigue and painful knuckles for a year. He has lost interest in sex and looks tanned in winter. Transferrin saturation and ferritin are both markedly raised. C-reactive protein is normal, and he drinks little alcohol.",
+   "task": "Which test should be arranged next?",
+   "options": [
+    {
+     "t": "HFE gene testing",
+     "role": "key",
+     "rows": [
+      17,
+      3
+     ]
+    },
+    {
+     "t": "Liver biopsy",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "Scans and other tests look for organ damage after the diagnosis; the gene test comes next."
+    },
+    {
+     "t": "Rheumatoid factor",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      16
+     ],
+     "why": "The knuckle pain fits the joint disease of haemochromatosis, and his iron tests are raised."
+    },
+    {
+     "t": "Bone marrow examination",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "When blood tests suggest this diagnosis, DNA testing is the next step."
+    },
+    {
+     "t": "Repeat ferritin in a year",
+     "role": "do not",
+     "rows": [
+      17,
+      26
+     ],
+     "why": "Delay risks organ damage, and the blood tests already point to the diagnosis."
+    }
+   ],
+   "idea": "When iron tests suggest haemochromatosis, the next test is a DNA test for the gene linked to it."
+  },
+  {
+   "id": "hc-sba-mx",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Take the iron out",
+   "stem": "A 52-year-old woman has haemochromatosis confirmed on genetic testing. Ferritin is markedly raised. Haemoglobin is 141 g/L, liver scan is normal, and she has good veins.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Regular venesection",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "Oral deferasirox",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Chelation may be used when it is difficult to remove blood regularly; her veins are good."
+    },
+    {
+     "t": "A strict iron-free diet",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "People having treatment need no big change in diet."
+    },
+    {
+     "t": "Vitamin C supplements",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Vitamin C supplements are among the things to avoid."
+    },
+    {
+     "t": "Monitoring until symptoms start",
+     "role": "do not",
+     "rows": [
+      29,
+      26
+     ],
+     "why": "Early treatment protects life expectancy, and advanced disease can damage organs."
+    }
+   ],
+   "idea": "Venesection is the most commonly used treatment: frequent at first, then less often, usually for life."
+  },
+  {
+   "id": "hc-sba-fam",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Take the iron out",
+   "stem": "A 41-year-old man has just been diagnosed with haemochromatosis. His 38-year-old brother feels completely well and asks whether he needs to do anything.",
+   "task": "What is the most appropriate advice for the brother?",
+   "options": [
+    {
+     "t": "See his GP for tests now",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Wait until he feels tired or aches",
+     "role": "do not",
+     "rows": [
+      25,
+      14
+     ],
+     "why": "Testing is advised even without symptoms, because the disease can be present without them."
+    },
+    {
+     "t": "Begin preventive venesection",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      25
+     ],
+     "why": "Tests come first; only a small number with the faulty genes ever develop the disease."
+    },
+    {
+     "t": "Cut out all foods containing iron",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "Big changes in diet are not needed even during treatment; tests show whether he is at risk."
+    },
+    {
+     "t": "Be reassured, as it is not inherited",
+     "role": "do not",
+     "rows": [
+      2,
+      6
+     ],
+     "why": "It is an inherited condition, passed on by both parents."
+    }
+   ],
+   "idea": "Anyone with a parent or sibling with haemochromatosis should see a GP, even without symptoms."
+  },
+  {
+   "id": "hc-sba-ferr",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Iron tests, then the gene",
+   "stem": "A 57-year-old man with obesity drinks heavily every day. Ferritin is moderately raised on routine blood tests. Transferrin saturation is normal. He has no joint pain and no family history of note.",
+   "task": "What is the most likely explanation for the raised ferritin?",
+   "options": [
+    {
+     "t": "Alcohol excess and metabolic syndrome",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Hereditary haemochromatosis",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      19
+     ],
+     "why": "A high blood iron level would show as a raised transferrin saturation; his is normal."
+    },
+    {
+     "t": "Frequent blood transfusion",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This is a cause of high iron, but he has had no transfusions recorded."
+    },
+    {
+     "t": "Excess dietary iron supplements",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      16
+     ],
+     "why": "Excess iron intake causes high iron, but his transferrin saturation is normal."
+    },
+    {
+     "t": "Early iron deficiency anaemia",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Ferritin reflects stored iron, and his is raised."
+    }
+   ],
+   "idea": "Ferritin may be raised by inflammation, metabolic syndrome, alcohol excess and cancer as well as by haemochromatosis."
+  },
+  {
+   "id": "hc-sba-comp",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What the iron can damage",
+   "stem": "A 60-year-old man with untreated haemochromatosis has had thirst and passed large volumes of urine for two months. Random glucose is 19 mmol/L. His skin is bronzed and his liver is enlarged.",
+   "task": "What best explains his new symptoms?",
+   "options": [
+    {
+     "t": "Iron damage to the pancreas",
+     "role": "key",
+     "rows": [
+      28,
+      26
+     ]
+    },
+    {
+     "t": "Iron deposits in the pituitary",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      28
+     ],
+     "why": "Pituitary iron causes hypogonadism; his high glucose points to the pancreas."
+    },
+    {
+     "t": "Loss of iron in the urine",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      2
+     ],
+     "why": "In this condition iron builds up in the body."
+    },
+    {
+     "t": "Cirrhosis with fluid overload",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      28
+     ],
+     "why": "Cirrhosis is a complication, but it would leave the high glucose unexplained."
+    },
+    {
+     "t": "Overactive hepcidin release",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      28
+     ],
+     "why": "The mutations cause a lack of hepcidin."
+    }
+   ],
+   "idea": "Diabetes can develop in haemochromatosis when high iron levels damage the pancreas."
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+  "topic": "Calcium gluconate",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how intravenous calcium protects the heart in hyperkalaemia, what must follow it, its use in low calcium and magnesium toxicity, and how to give it safely.",
+  "not_covered": "The gaps list its use in calcium channel blocker overdose, long-term calcium replacement and how to treat a leak into the skin.",
+  "idea": "In hyperkalaemia, calcium protects the heart but does not lower potassium, so other treatment must follow.",
+  "idea_rows": [
+    2,
+    7,
+    8
+  ],
+  "steps": [
+    {
+      "h": "How it protects the heart",
+      "bridge": "Intravenous calcium antagonises the effect of potassium on the cardiac membrane.",
+      "pts": [
+        {
+          "row": 2,
+          "short": "In hyperkalaemia it works within minutes, without lowering serum potassium."
+        }
+      ]
+    },
+    {
+      "h": "High potassium",
+      "bridge": "In hyperkalaemia, intravenous calcium is indicated whenever ECG changes are present.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Conduction abnormalities or bradyarrhythmias on the ECG identify patients who need immediate membrane stabilisation and continuous monitoring."
+        },
+        {
+          "row": 5,
+          "short": "A normal ECG does not exclude dangerous hyperkalaemia."
+        },
+        {
+          "row": 6,
+          "short": "Calcium is repeated if the ECG changes persist."
+        },
+        {
+          "row": 7,
+          "short": "Next, potassium is shifted into cells, mainly with intravenous insulin and glucose, alone or with nebulised salbutamol."
+        },
+        {
+          "row": 8,
+          "short": "Last, potassium is removed with loop diuretics, potassium binders, or dialysis if severe hyperkalaemia persists."
+        }
+      ]
+    },
+    {
+      "h": "Low calcium",
+      "bridge": "Symptomatic or severe hypocalcaemia is treated with intravenous calcium gluconate.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Low calcium causes tingling around the mouth and in the hands and feet, then carpopedal spasm, tetany, laryngospasm and seizures."
+        },
+        {
+          "row": 11,
+          "short": "On the ECG, it prolongs the ST segment and the QT interval."
+        },
+        {
+          "row": 9,
+          "short": "The ECG is monitored during treatment; an infusion follows if symptoms recur or calcium stays low."
+        },
+        {
+          "row": 13,
+          "short": "Low magnesium must be corrected at the same time, because low calcium does not respond to calcium alone."
+        }
+      ]
+    },
+    {
+      "h": "Other uses",
+      "bridge": "Calcium gluconate can also be an antidote.",
+      "pts": [
+        {
+          "row": 14,
+          "short": "It can be given for magnesium toxicity during magnesium sulfate treatment."
+        },
+        {
+          "row": 21,
+          "short": "Calcium is no longer recommended during cardiopulmonary resuscitation, outside special circumstances such as hypocalcaemia and hyperkalaemia."
+        }
+      ]
+    },
+    {
+      "h": "Giving it safely",
+      "bridge": "Intravenous calcium needs care.",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Calcium gluconate is preferred to calcium chloride for peripheral use, because calcium chloride causes tissue injury if it leaks out."
+        },
+        {
+          "row": 16,
+          "short": "In hyperkalaemia, calcium chloride should preferably be given through a large or central vein."
+        },
+        {
+          "row": 17,
+          "short": "Caution is needed in patients taking digoxin."
+        },
+        {
+          "row": 18,
+          "short": "Caution is also needed in kidney failure with high phosphate, because of the risk of calcium-phosphate precipitation."
+        },
+        {
+          "row": 19,
+          "short": "Ceftriaxone is absolutely contraindicated in newborns having calcium-containing intravenous solutions; the combination has been linked with fatal events."
+        },
+        {
+          "row": 20,
+          "short": "Calcium, preferably ionised, should be rechecked regularly when treating low calcium."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "Open review: electrolyte emergencies (Europe PMC)",
+          "url": "https://europepmc.org/article/PMC/PMC13858569"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Intravenous calcium protects the heart in hyperkalaemia but does not lower potassium.",
+    "Low magnesium must be corrected at the same time as low calcium.",
+    "Calcium gluconate is preferred to calcium chloride for peripheral use."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Its use in calcium channel blocker overdose"
+    },
+    {
+      "t": "How to treat a leak into the skin"
+    },
+    {
+      "t": "Long-term calcium replacement"
+    },
+    {
+      "t": "Why digoxin calls for caution"
+    }
+  ]
+}

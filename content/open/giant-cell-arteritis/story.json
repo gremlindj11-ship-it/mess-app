@@ -1,0 +1,252 @@
+{
+  "topic": "Giant cell arteritis",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and two open-access review articles (CC BY 4.0)",
+  "covers": "It covers what giant cell arteritis is, its main symptoms, why it is urgent, why steroids start before it is confirmed, what the tests can miss, and staying on steroids.",
+  "not_covered": "The gaps list the age it usually starts and steroid doses.",
+  "idea": "Giant cell arteritis is inflammation of arteries. Vessels narrow and clot, causing jaw claudication and eye problems, and without quick treatment it can lead to stroke and blindness.",
+  "idea_rows": [
+    2,
+    18,
+    6
+  ],
+  "predict": {
+    "q": "You suspect giant cell arteritis, but nothing has confirmed it yet. When should high-dose steroids start?",
+    "opts": [
+      "Once it is suspected",
+      "Once a biopsy confirms it",
+      "Once a blood test confirms it"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "They start before the diagnosis is confirmed because of the risk of vision loss if it is not treated quickly.",
+    "rows": [
+      10,
+      27
+    ]
+  },
+  "explain": {
+    "q": "Why do steroids start before giant cell arteritis is confirmed?",
+    "check": [
+      "Without quick treatment it can lead to stroke and blindness",
+      "Lost vision has little chance of recovery",
+      "A blood test can't settle it, and a biopsy can be falsely negative"
+    ],
+    "rows": [
+      6,
+      10,
+      31,
+      23,
+      24
+    ]
+  },
+  "steps": [
+    {
+      "h": "What is inflamed?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2
+        },
+        {
+          "row": 18
+        }
+      ],
+      "more": [
+        {
+          "row": 16
+        },
+        {
+          "row": 19
+        }
+      ]
+    },
+    {
+      "h": "How does it show?",
+      "section": "Presentation",
+      "bridge": "Narrowing and clotting explain the jaw claudication and the eye problems. What else shows depends on which arteries are affected.",
+      "pts": [
+        {
+          "row": 33,
+          "short": "Main symptoms, depending on the arteries affected: frequent, severe headaches; temple or scalp pain or tenderness; jaw pain while eating or talking; double vision or loss of vision."
+        },
+        {
+          "row": 4
+        },
+        {
+          "row": 5
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "Large vessel disease can cause limb claudication or absent pulses, and chest or back pain if the aorta is involved."
+        },
+        {
+          "row": 20,
+          "short": "Visual symptoms include amaurosis fugax, double vision and devastating visual loss (eye findings listed in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Why can't it wait?",
+      "section": "Complications",
+      "bridge": "The symptoms are only part of it. What makes this urgent is what it can lead to.",
+      "pts": [
+        {
+          "row": 6
+        },
+        {
+          "row": 31
+        },
+        {
+          "row": 9
+        }
+      ]
+    },
+    {
+      "h": "Treat before you're sure",
+      "section": "Management",
+      "bridge": "Lost vision has little chance of recovery, so treatment does not wait for proof.",
+      "pts": [
+        {
+          "row": 10
+        },
+        {
+          "row": 27
+        }
+      ],
+      "flow": {
+        "cap": "Suspected giant cell arteritis",
+        "claims": [
+          6,
+          9,
+          10,
+          7
+        ],
+        "steps": [
+          {
+            "t": "Urgent GP appointment or NHS 111"
+          },
+          {
+            "ask": "Any vision problems?",
+            "paths": [
+              {
+                "if": "Yes",
+                "then": "Same-day hospital eye appointment"
+              },
+              {
+                "if": "No",
+                "then": "Blood tests and specialist referral"
+              }
+            ]
+          },
+          {
+            "t": "Steroids started before the diagnosis is confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "h": "Then look for proof",
+      "section": "Investigations",
+      "bridge": "Steroids have started, but the diagnosis is still not confirmed. No single blood test will settle it.",
+      "pts": [
+        {
+          "row": 7
+        },
+        {
+          "row": 8
+        },
+        {
+          "row": 23,
+          "short": "No routine blood marker definitively diagnoses it: CRP, ESR or plasma viscosity, and platelets are not specific, but with the clinical findings, imaging or biopsy they may add certainty."
+        },
+        {
+          "row": 24
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "Typical ultrasound finding: a dilated superficial temporal artery with a dark, non-compressible halo in its wall, though the halo is not unique to it."
+        }
+      ]
+    },
+    {
+      "h": "Staying safe on steroids",
+      "section": "Management",
+      "bridge": "The start is urgent, but the course can last years. So the steroids need looking after too.",
+      "pts": [
+        {
+          "row": 27
+        },
+        {
+          "row": 13,
+          "learn": "link",
+          "hook": "addisons-disease#14"
+        },
+        {
+          "row": 12
+        },
+        {
+          "row": 8
+        },
+        {
+          "row": 7
+        },
+        {
+          "row": 34,
+          "short": "Sources differ on aspirin: a review finds not good enough evidence to consider it as an add-on, and its bleeding risk matters, especially with steroids."
+        }
+      ],
+      "more": [
+        {
+          "row": 29
+        },
+        {
+          "row": 30
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Vision problems need a same-day hospital eye appointment.",
+    "Start high-dose steroids once giant cell arteritis is suspected, before it is confirmed.",
+    "Do not stop the steroids suddenly unless a doctor says so."
+  ],
+  "remember_rows": [
+    [
+      9
+    ],
+    [
+      10,
+      27
+    ],
+    [
+      13
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "schema",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The age it usually starts (written, but waiting for a second source)"
+    },
+    {
+      "t": "Steroid doses"
+    },
+    {
+      "t": "Whether blood tests are taken before the first steroid dose"
+    }
+  ]
+}

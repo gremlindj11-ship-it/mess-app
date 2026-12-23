@@ -1,0 +1,142 @@
+{
+  "topic": "Colchicine",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how colchicine calms inflammation, its use in gout and pericarditis, how toxicity shows itself, and the drugs that raise its level.",
+  "not_covered": "The gaps list doses, course lengths, dose changes in kidney disease, and the details of poisoning care, which belongs to specialists.",
+  "idea": "Colchicine stops cells building microtubules: this calms inflammation, but with a small excess it harms the gut, marrow and other organs.",
+  "idea_rows": [
+    2,
+    3,
+    11,
+    14
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Colchicine reduces inflammation by stopping microtubules forming inside cells.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "The same action impairs cell division and neutrophils, which adds to its toxicity."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Colchicine is used for a short time to treat the pain and inflammation of a gout attack.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "It can also prevent attacks when a person first starts other gout medicines."
+        },
+        {
+          "row": 24,
+          "short": "Allopurinol is different: it prevents attacks by lowering uric acid."
+        },
+        {
+          "row": 25,
+          "short": "An NSAID such as ibuprofen is the usual treatment for a gout attack."
+        },
+        {
+          "row": 6,
+          "short": "With an NSAID, it is the first-line treatment for acute pericarditis."
+        },
+        {
+          "row": 8,
+          "short": "It is also used to prevent symptoms of familial Mediterranean fever."
+        }
+      ]
+    },
+    {
+      "h": "Toxicity",
+      "bridge": "Colchicine has a very narrow safety margin, so even a slight overdose can be severe.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Stomach pain, vomiting and diarrhoea may be the first signs of toxicity."
+        },
+        {
+          "row": 12,
+          "short": "Multiorgan dysfunction and bone marrow suppression can follow."
+        },
+        {
+          "row": 14,
+          "short": "Tissues whose cells divide quickly, such as gut lining and marrow, are hit hardest."
+        },
+        {
+          "row": 13,
+          "short": "It can get worse over days, even when early symptoms seem mild."
+        },
+        {
+          "row": 16,
+          "short": "There is no established antidote, so care is mainly supportive."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Colchicine may not be suitable for people with kidney, liver or heart problems.",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Clarithromycin, verapamil, ciclosporin and some protease inhibitors can raise its level enough to cause fatal toxicity."
+        },
+        {
+          "row": 20,
+          "short": "This is because it is cleared by a liver enzyme and carried by a transporter that these drugs block."
+        },
+        {
+          "row": 21,
+          "short": "Statins may not mix well with it."
+        },
+        {
+          "row": 18,
+          "short": "It can be used in pregnancy if needed."
+        }
+      ]
+    },
+    {
+      "h": "What to tell a patient",
+      "bridge": "Colchicine doses should not be taken closer together than prescribed.",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Grapefruit juice should not be drunk with it, because it can raise the amount of the drug in the blood."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Colchicine",
+          "url": "https://www.nhs.uk/medicines/colchicine/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Vomiting and diarrhoea on colchicine may be early toxicity.",
+    "Clarithromycin can raise colchicine to a fatal level.",
+    "Colchicine treats the attack; allopurinol prevents attacks."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and course lengths"
+    },
+    {
+      "t": "How the dose changes in kidney disease"
+    },
+    {
+      "t": "How to choose between an NSAID, colchicine and a steroid in gout"
+    },
+    {
+      "t": "Specialist steps in poisoning"
+    }
+  ]
+}

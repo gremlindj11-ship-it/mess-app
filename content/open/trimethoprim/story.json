@@ -1,0 +1,148 @@
+{
+  "topic": "Trimethoprim",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how trimethoprim works, when it is used, its effects on potassium and creatinine, folate, pregnancy, interactions and monitoring.",
+  "not_covered": "The gaps list doses, course lengths, and how warfarin interacts with it.",
+  "idea": "Trimethoprim blocks bacterial folate, and two effects in the patient follow it: it can lower folate, and it acts on the kidney like a potassium-sparing diuretic.",
+  "idea_rows": [
+    2,
+    10,
+    17
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Trimethoprim kills bacteria by stopping them making folic acid.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It selectively inhibits bacterial dihydrofolate reductase, which turns dihydrofolate into tetrahydrofolate."
+        },
+        {
+          "row": 4,
+          "short": "Resistance almost always comes from plasmid genes for a form of the enzyme that the drug cannot block well."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Trimethoprim is used to treat and prevent urinary tract infections, such as cystitis.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Occasionally it is used for other infections, such as chest infections and acne."
+        }
+      ]
+    },
+    {
+      "h": "Potassium and creatinine",
+      "bridge": "Trimethoprim has a potassium-sparing effect, like amiloride, on the distal nephron.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "It blocks the epithelial sodium channel, so less potassium and more sodium are lost in urine."
+        },
+        {
+          "row": 9,
+          "short": "Muscle weakness, an abnormal heartbeat or chest pain can be signs of high potassium."
+        },
+        {
+          "row": 16,
+          "short": "It can also raise creatinine by blocking tubular secretion, without a true fall in glomerular filtration rate."
+        }
+      ]
+    },
+    {
+      "h": "Other side effects",
+      "bridge": "Itching or a skin rash are usually mild and do not last long.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "It can sometimes cause thrush."
+        },
+        {
+          "row": 17,
+          "short": "It can sometimes cause low folic acid levels over time."
+        },
+        {
+          "row": 18,
+          "short": "Unexplained bruising, sore throat, mouth ulcers or a high temperature can be signs of a blood problem."
+        },
+        {
+          "row": 19,
+          "short": "Rarely, it can cause serious skin reactions and anaphylaxis."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Trimethoprim may not be suitable for people with kidney or liver problems, low folate or a blood disorder.",
+      "pts": [
+        {
+          "row": 21,
+          "short": "It is not usually recommended early in pregnancy, because it may lower folic acid."
+        },
+        {
+          "row": 24,
+          "short": "Methotrexate inhibits the same enzyme, so together they interfere with folate metabolism."
+        },
+        {
+          "row": 13,
+          "short": "In older adults, the extra risk of hyperkalaemia appeared greater with renin-angiotensin system inhibitors or spironolactone."
+        },
+        {
+          "row": 26,
+          "short": "Warfarin, digoxin and phenytoin should also be checked with a pharmacist or doctor."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and stopping",
+      "bridge": "In older adults, trimethoprim was associated with a higher risk of hyperkalaemia than amoxicillin.",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Someone on an ACE inhibitor with hyperkalaemia a few days after an antibiotic should be asked about trimethoprim."
+        },
+        {
+          "row": 15,
+          "short": "It should not be assumed to be the only cause: kidney injury, NSAIDs and potassium supplements should be looked for."
+        },
+        {
+          "row": 27,
+          "short": "Doses are usually lower for children, older people and those with kidney problems."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Trimethoprim",
+          "url": "https://www.nhs.uk/medicines/trimethoprim/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Trimethoprim can raise potassium, especially in older people who also take an ACE inhibitor or spironolactone.",
+    "It can raise creatinine without a true fall in kidney function.",
+    "Trimethoprim and methotrexate both inhibit dihydrofolate reductase, so together they interfere with folate metabolism."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and course lengths"
+    },
+    {
+      "t": "How it interacts with warfarin, digoxin and phenytoin"
+    },
+    {
+      "t": "When to check potassium during a course"
+    }
+  ]
+}

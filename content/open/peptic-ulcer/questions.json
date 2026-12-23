@@ -1,0 +1,432 @@
+{
+ "topic": "Peptic ulcer",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "pu-999",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Urgent or emergency",
+   "stem": "A 66-year-old man who takes ibuprofen most days vomits material that looks like ground coffee.",
+   "task": "What should happen now?",
+   "options": [
+    {
+     "t": "Call 999 or go to A&E",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Book a GP appointment for this week",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Vomit that looks like ground coffee needs 999 or A&E."
+    },
+    {
+     "t": "Take an antacid and see how he feels",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Vomiting blood or vomit like ground coffee needs 999 or A&E straight away."
+    }
+   ],
+   "idea": "Vomiting bright red blood or vomit like ground coffee, or passing black, sticky stools, needs 999 or A&E."
+  },
+  {
+   "id": "pu-causes",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Two main causes",
+   "stem": "A woman has a stomach ulcer. Her GP wants to find out what caused it.",
+   "task": "Which two causes matter most?",
+   "options": [
+    {
+     "t": "H pylori infection and NSAIDs such as ibuprofen",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "Spicy food and a stressful job",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "The main causes are Helicobacter pylori infection and regular use of NSAIDs such as ibuprofen."
+    },
+    {
+     "t": "A low-fibre diet and drinking coffee",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "The main causes are H pylori infection and regular use of anti-inflammatory painkillers."
+    }
+   ],
+   "idea": "The main causes of stomach ulcers are Helicobacter pylori infection and regular use of NSAIDs such as ibuprofen."
+  },
+  {
+   "id": "pu-urgent",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Urgent or emergency",
+   "stem": "A man with ulcer-type tummy pain has lost weight without trying and finds swallowing difficult.",
+   "task": "What is the most fitting next step?",
+   "options": [
+    {
+     "t": "Urgent GP appointment or NHS 111",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Routine GP visit in a few weeks",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Weight loss without trying or difficult swallowing needs an urgent GP appointment or NHS 111."
+    },
+    {
+     "t": "Buy indigestion tablets from a pharmacy",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "These symptoms need an urgent GP appointment or NHS 111."
+    }
+   ],
+   "idea": "With stomach ulcer symptoms, weight loss without trying, difficult or painful swallowing, a lump or repeated vomiting need an urgent GP appointment or NHS 111."
+  },
+  {
+   "id": "pu-sba-ct",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Urgent or emergency",
+   "stem": "A 59-year-old woman who takes naproxen for knee pain has had sudden severe upper abdominal pain for four hours. Her pulse is 112 beats a minute and blood pressure 118/74 mmHg. Her abdomen is rigid and tender throughout. An erect chest X-ray shows no free gas. Serum amylase is normal. She has had intravenous fluids, antibiotics and morphine.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Computed tomography of the abdomen",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Urgent upper gastrointestinal endoscopy",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      18
+     ],
+     "why": "Endoscopy comes first for a bleeding ulcer; a suspected perforation needs CT."
+    },
+    {
+     "t": "Repeat erect chest X-ray in six hours",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      21
+     ],
+     "why": "X-ray is for when CT is not promptly available, and waiting delays an operation."
+    },
+    {
+     "t": "Helicobacter pylori breath test",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      18
+     ],
+     "why": "This looks for a cause of ulcers; it does not show a perforation."
+    },
+    {
+     "t": "Catheter angiography of the coeliac axis",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      18
+     ],
+     "why": "Angiography is for ulcer bleeding that endoscopy cannot control."
+    }
+   ],
+   "idea": "In an acute abdomen from suspected perforated peptic ulcer, a CT scan is recommended."
+  },
+  {
+   "id": "pu-sba-perf",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Urgent or emergency",
+   "stem": "A 63-year-old man has had severe abdominal pain for ten hours. He has a rigid abdomen, a temperature of 38.3 °C and a pulse of 118 beats a minute. CT shows a large amount of free gas and fluid, with contrast leaking from the first part of the duodenum. He has had intravenous fluids, antibiotics and a proton pump inhibitor.",
+   "task": "What is the most appropriate definitive management?",
+   "options": [
+    {
+     "t": "Emergency surgical repair of the ulcer",
+     "role": "key",
+     "rows": [
+      20,
+      21
+     ]
+    },
+    {
+     "t": "Antibiotics and nasogastric drainage alone",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      20
+     ],
+     "why": "Non-operative care is only for extremely selected cases in which the perforation has sealed; his is leaking."
+    },
+    {
+     "t": "Endoscopic closure of the ulcer with clips",
+     "role": "do not",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "Endoscopic treatment should be avoided in a perforated peptic ulcer."
+    },
+    {
+     "t": "Embolisation of the gastroduodenal artery",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      20
+     ],
+     "why": "Embolisation is for bleeding that endoscopy fails to stop, not for a perforation."
+    },
+    {
+     "t": "Helicobacter pylori eradication as an outpatient",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      20
+     ],
+     "why": "Eradication treats a cause, but free gas and peritonitis need an operation first."
+    }
+   ],
+   "idea": "A perforated peptic ulcer with free gas, leaking contrast or peritonitis needs an operation as soon as possible."
+  },
+  {
+   "id": "pu-sba-rebleed",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Urgent or emergency",
+   "stem": "A 70-year-old man had a bleeding duodenal ulcer treated by endoscopy yesterday. This morning he passes fresh melaena and his haemoglobin has fallen from 96 to 78 g/L. After fluids and one unit of blood his pulse is 88 beats a minute and blood pressure 126/70 mmHg. He is taking a proton pump inhibitor.",
+   "task": "What is the most appropriate next step to stop the bleeding?",
+   "options": [
+    {
+     "t": "Repeat endoscopic treatment",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Embolisation by interventional radiology",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "This is suggested when repeated endoscopic treatment fails or is not feasible; he has had one attempt."
+    },
+    {
+     "t": "Open surgery to oversew the ulcer",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      26
+     ],
+     "why": "Surgery is for unstable patients whose bleeding does not respond to endoscopy or embolisation."
+    },
+    {
+     "t": "Helicobacter pylori eradication therapy",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      26
+     ],
+     "why": "Eradication reduces later bleeding in people who test positive; it does not stop active bleeding."
+    },
+    {
+     "t": "Computed tomography of the abdomen",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      26
+     ],
+     "why": "CT is recommended for a suspected perforation; he has signs of rebleeding."
+    }
+   ],
+   "idea": "Endoscopy is the first-line treatment for recurrent bleeding from a peptic ulcer."
+  },
+  {
+   "id": "pu-sba-embolise",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Urgent or emergency",
+   "stem": "A 78-year-old woman with severe chronic obstructive pulmonary disease has a bleeding duodenal ulcer. Endoscopic treatment has failed to control it on two occasions. She is still passing melaena but, with transfusion, her blood pressure is steady at 122/68 mmHg. The hospital has an interventional radiology team on site.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Angiography with embolisation",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "A third attempt at endoscopy",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "Endoscopy is first-line for rebleeding, but after two failures in a stable patient embolisation is suggested."
+    },
+    {
+     "t": "Immediate open surgery",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "This is suggested for unstable patients; she is stable and embolisation is available."
+    },
+    {
+     "t": "High-dose proton pump inhibitor alone",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      27
+     ],
+     "why": "Acid suppression supports healing after endoscopic treatment; it does not control bleeding that has failed two attempts."
+    },
+    {
+     "t": "Computed tomography with oral contrast",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      27
+     ],
+     "why": "CT is recommended for a suspected perforation, not for treating a known bleeding ulcer."
+    }
+   ],
+   "idea": "In a stable patient whose ulcer bleeding is not controlled by repeated endoscopic treatment, embolisation is suggested."
+  },
+  {
+   "id": "pu-sba-nsaid",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Two main causes",
+   "stem": "A 67-year-old woman has taken ibuprofen every day for a year for osteoarthritis. She now has burning upper abdominal pain. Endoscopy shows a shallow ulcer in the gastric antrum. Biopsies show no cancer and no Helicobacter pylori. She does not smoke or drink alcohol.",
+   "task": "Which mechanism best explains how her medicine contributed to the ulcer?",
+   "options": [
+    {
+     "t": "Loss of the protection COX-1 gives the stomach lining",
+     "role": "key",
+     "rows": [
+      16,
+      15
+     ]
+    },
+    {
+     "t": "Selective suppression of COX-2 in the stomach lining",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Ibuprofen suppresses both enzymes; it is the loss of COX-1 activity that removes protection."
+    },
+    {
+     "t": "Direct stimulation of acid secretion by parietal cells",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "Acid does the damage, but ibuprofen acts by weakening the lining's protection."
+    },
+    {
+     "t": "Greater susceptibility to Helicobacter pylori infection",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      16
+     ],
+     "why": "This infection is the other main cause of ulcers, and her biopsies show none."
+    },
+    {
+     "t": "Fibrosis that slows emptying of the stomach contents",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Obstruction from chronic fibrosis is a rare complication of ulcers, not how the medicine causes them."
+    }
+   ],
+   "idea": "Ibuprofen interferes with the protective action of COX-1 in the stomach lining, which raises the risk of ulcers."
+  },
+  {
+   "id": "pu-sba-retest",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Find the cause, treat the cause",
+   "stem": "A 54-year-old man had a bleeding duodenal ulcer two months ago. A Helicobacter pylori test was positive and he finished a course of eradication therapy. He then completed his proton pump inhibitor, which he stopped a month ago. He has never taken NSAIDs or aspirin. He feels well.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Repeat Helicobacter pylori testing",
+     "role": "key",
+     "rows": [
+      30,
+      12
+     ]
+    },
+    {
+     "t": "Lifelong proton pump inhibitor",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      30
+     ],
+     "why": "Long-term use is not recommended after a bleeding ulcer unless NSAID use is ongoing."
+    },
+    {
+     "t": "A second course of eradication therapy",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "Renewed treatment is for people in whom eradication is shown to have failed."
+    },
+    {
+     "t": "Discharge without any further tests",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "Success of eradication should be assessed, because persistent infection risks another bleed."
+    },
+    {
+     "t": "Computed tomography of the abdomen",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "CT is recommended for a suspected perforation; he feels well."
+    }
+   ],
+   "idea": "After Helicobacter pylori eradication for a bleeding ulcer, the effect of treatment should be assessed."
+  }
+ ]
+}
