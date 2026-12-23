@@ -1,0 +1,328 @@
+{
+ "topic": "Hyperosmolar state",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hhs-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Fluids first",
+   "stem": "A 76-year-old woman with type 2 diabetes is brought in with ten days of thirst, passing a lot of urine and worsening confusion. She has a chest infection. Her mouth is dry and blood pressure is 96/58 mmHg. Glucose is 46 mmol/L, serum osmolality is 352 mOsm/kg, blood ketones are 0.6 mmol/L and pH is 7.38.",
+   "task": "What is the most appropriate initial treatment?",
+   "options": [
+    {
+     "t": "Intravenous saline",
+     "role": "key",
+     "rows": [
+      30,
+      31
+     ]
+    },
+    {
+     "t": "Fixed-rate intravenous insulin",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      34
+     ],
+     "why": "In HHS this starts once glucose stops falling with fluids; fluid alone lowers glucose first."
+    },
+    {
+     "t": "Intravenous sodium bicarbonate",
+     "role": "do not",
+     "rows": [
+      43
+     ],
+     "why": "This is rarely needed in HHS, because there is no significant ketoacidosis."
+    },
+    {
+     "t": "Intravenous hypotonic saline",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      31
+     ],
+     "why": "This is kept for when osmolality does not fall enough with the first fluids."
+    },
+    {
+     "t": "Subcutaneous insulin",
+     "role": "do not",
+     "rows": [
+      36,
+      30
+     ],
+     "why": "Fluid resuscitation comes first, and the insulin used later is an intravenous infusion."
+    }
+   ],
+   "idea": "Initial management of HHS is fluid resuscitation, and UK guidelines start with intravenous saline."
+  },
+  {
+   "id": "hhs-sba-insulin",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Insulin and potassium",
+   "stem": "A 72-year-old man with hyperosmolar hyperglycaemic state has been treated with intravenous saline for several hours. His blood pressure and urine output have improved and his osmolality is falling steadily. Glucose fell from 48 to 27 mmol/L but has been unchanged on the last three readings. Blood ketones are 0.4 mmol/L, pH is 7.37 and potassium is normal.",
+   "task": "What is the most appropriate change to his treatment?",
+   "options": [
+    {
+     "t": "Start fixed-rate intravenous insulin",
+     "role": "key",
+     "rows": [
+      36
+     ]
+    },
+    {
+     "t": "Continue saline and withhold insulin",
+     "role": "do not",
+     "rows": [
+      36,
+      34
+     ],
+     "why": "Fluids alone have done their part: insulin is started once glucose stops falling with them."
+    },
+    {
+     "t": "Switch to a hypotonic saline infusion",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "This is for when the fall in osmolality is not adequate; his is falling steadily."
+    },
+    {
+     "t": "Start intravenous sodium bicarbonate",
+     "role": "do not",
+     "rows": [
+      43
+     ],
+     "why": "This is rarely needed in HHS, because there is no significant ketoacidosis."
+    },
+    {
+     "t": "Increase fluids to clear osmolality faster",
+     "role": "do not",
+     "rows": [
+      39,
+      38
+     ],
+     "why": "Correction should be gradual, to prevent cerebral oedema."
+    }
+   ],
+   "idea": "In HHS, insulin is started once glucose stops falling with fluid resuscitation."
+  },
+  {
+   "id": "hhs-sba-dka",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 68-year-old man with type 2 diabetes has been increasingly drowsy for a week. He is very dehydrated. Capillary glucose reads 'HI'. The team is deciding between hyperosmolar hyperglycaemic state and diabetic ketoacidosis while blood results are awaited.",
+   "task": "Which result would best support hyperosmolar hyperglycaemic state?",
+   "options": [
+    {
+     "t": "Low blood ketones",
+     "role": "key",
+     "rows": [
+      21,
+      17
+     ]
+    },
+    {
+     "t": "Low serum potassium",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      44
+     ],
+     "why": "Potassium stores are depleted in both conditions, and potassium can fall in both once insulin starts."
+    },
+    {
+     "t": "Raised serum creatinine",
+     "role": "elsewhere",
+     "rows": [
+      45,
+      26
+     ],
+     "why": "Both conditions can cause acute kidney injury, so this does not separate them."
+    },
+    {
+     "t": "Low serum sodium",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Hyperglycaemia itself can make sodium look low, whichever condition is present."
+    },
+    {
+     "t": "Low blood pH",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      25
+     ],
+     "why": "HHS is diagnosed when there is no acidosis; a low pH points towards ketoacidosis."
+    }
+   ],
+   "idea": "The factor that distinguishes HHS from DKA is absent ketones or low ketone production."
+  },
+  {
+   "id": "hhs-sba-ketones",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why there is sugar but no ketones",
+   "stem": "An 80-year-old man with type 2 diabetes is admitted with pneumonia, severe dehydration and drowsiness. Glucose is 51 mmol/L and serum osmolality is 360 mOsm/kg. The medical student expected marked ketosis, but blood ketones are 0.5 mmol/L.",
+   "task": "What best explains his ketone level?",
+   "options": [
+    {
+     "t": "Enough insulin remains to inhibit lipolysis",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Insulin resistance limits glucose entry to muscle",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "This explains the high glucose, not the low ketones."
+    },
+    {
+     "t": "Osmotic diuresis leads to severe dehydration",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      6
+     ],
+     "why": "This explains the fluid loss and high osmolality, not the low ketones."
+    },
+    {
+     "t": "Stress hormones such as cortisol are raised",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      6
+     ],
+     "why": "These raise glucose and are increased in ketoacidosis as well."
+    },
+    {
+     "t": "Water moves out of cells and dilutes the blood",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      6
+     ],
+     "why": "This explains a falsely low sodium, not the low ketones."
+    }
+   ],
+   "idea": "In HHS, the insulin that remains is enough to inhibit lipolysis, so uncontrolled ketone production does not occur."
+  },
+  {
+   "id": "hhs-sba-fast",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Fluids first",
+   "stem": "An 82-year-old woman with hyperosmolar hyperglycaemic state is receiving intravenous fluids. Insulin has not been started. The latest blood tests show that her serum osmolality is falling much faster than planned.",
+   "task": "Which complication does this rapid fall put her at risk of?",
+   "options": [
+    {
+     "t": "Cerebral oedema",
+     "role": "key",
+     "rows": [
+      39,
+      38
+     ]
+    },
+    {
+     "t": "Pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      46
+     ],
+     "why": "The clot risk in HHS comes from increased blood viscosity, not from osmolality falling quickly."
+    },
+    {
+     "t": "Acute kidney injury",
+     "role": "elsewhere",
+     "rows": [
+      45
+     ],
+     "why": "This follows hypovolaemia and shock, which the fluids are correcting."
+    },
+    {
+     "t": "Severe hypokalaemia",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      44
+     ],
+     "why": "This is mainly a risk of insulin, which she has not yet had."
+    },
+    {
+     "t": "Diabetic ketoacidosis",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "The two can exist together, but a fast fall in osmolality does not produce ketones."
+    }
+   ],
+   "idea": "In HHS, gradual correction of hyperosmolarity is critical to prevent cerebral oedema, particularly in older patients."
+  },
+  {
+   "id": "hhs-sba-clot",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What goes wrong",
+   "stem": "A 74-year-old man is being treated for hyperosmolar hyperglycaemic state. On the second day he develops sudden breathlessness and pain on breathing in. CT pulmonary angiography shows a pulmonary embolism. He has no history of cancer or recent surgery.",
+   "task": "Which feature of his illness best explains this complication?",
+   "options": [
+    {
+     "t": "Increased blood viscosity",
+     "role": "key",
+     "rows": [
+      46
+     ]
+    },
+    {
+     "t": "Depleted potassium stores",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      46
+     ],
+     "why": "This happens in HHS, but it is not what drives the clot risk."
+    },
+    {
+     "t": "Low ketone production",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      46
+     ],
+     "why": "This separates HHS from DKA; it does not cause clots."
+    },
+    {
+     "t": "Reduced renal perfusion",
+     "role": "elsewhere",
+     "rows": [
+      45,
+      30
+     ],
+     "why": "This explains kidney injury and improves with fluids; it does not explain the clot."
+    },
+    {
+     "t": "Raised stress hormones",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      46
+     ],
+     "why": "These help to raise glucose; the clot risk comes from thicker blood."
+    }
+   ],
+   "idea": "HHS carries a high risk of thromboembolic events, because blood viscosity is increased."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "about": "Which open models read which folders in the local-check trial (.github/workflows/local-check.yml).",
+ "jobs": [
+  {
+   "name": "qwen4-35b-a3b",
+   "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+   "pick": "UD-IQ2_XXS.*gguf$",
+   "folders": "content/open/lung-cancer content/open/angina",
+   "batch": "4"
+  }
+ ]
+}

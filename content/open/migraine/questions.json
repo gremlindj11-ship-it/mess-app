@@ -1,0 +1,336 @@
+{
+ "topic": "Migraine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "migraine-sba-aura",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What it is mistaken for",
+   "stem": "A 32-year-old woman describes four episodes in a year. Zigzag lines spread slowly across her vision, then tingling creeps from her right hand to her face as the lines fade. A throbbing headache follows. Each time she recovers fully. Neurological examination is normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Migraine with aura",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Transient ischaemic attack",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "TIA symptoms have a sudden, simultaneous onset; hers spread gradually and follow one another."
+    },
+    {
+     "t": "Cluster headache",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      18
+     ],
+     "why": "This causes severe one-sided pain with a runny nose or watering eye on the same side."
+    },
+    {
+     "t": "Tension-type headache",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      18
+     ],
+     "why": "This lacks the symptoms that accompany migraine and usually has a pressing or tightening quality."
+    },
+    {
+     "t": "Medication-overuse headache",
+     "role": "elsewhere",
+     "rows": [
+      46,
+      18
+     ],
+     "why": "This develops from regular overuse of acute headache medicine, and she has only a few attacks a year."
+    }
+   ],
+   "idea": "Migraine aura symptoms often spread gradually and occur in succession, whereas TIA symptoms have a sudden, simultaneous onset."
+  },
+  {
+   "id": "migraine-sba-coc",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When treatment causes trouble",
+   "stem": "A 27-year-old woman has migraine about once a month. Before most attacks she sees shimmering zigzags for 20 minutes. She takes several medicines. Her blood pressure is 118/72 mmHg, she does not smoke, and she is not pregnant.",
+   "task": "Which of her medicines is contraindicated?",
+   "options": [
+    {
+     "t": "Combined pill",
+     "role": "key",
+     "rows": [
+      45
+     ]
+    },
+    {
+     "t": "Ibuprofen",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      45
+     ],
+     "why": "This is a first-line choice for acute attacks when a woman is not pregnant."
+    },
+    {
+     "t": "Sumatriptan",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      45
+     ],
+     "why": "A triptan should be offered when over-the-counter painkillers do not give enough relief."
+    },
+    {
+     "t": "Metoclopramide",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      45
+     ],
+     "why": "This is a useful addition for nausea or vomiting during an attack."
+    },
+    {
+     "t": "Propranolol",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      45
+     ],
+     "why": "This is a first-line medicine for preventing migraine."
+    }
+   ],
+   "idea": "Combined hormonal contraceptives are contraindicated in women with migraine with aura because of an increased risk of stroke."
+  },
+  {
+   "id": "migraine-sba-triptan",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating an attack",
+   "stem": "A 35-year-old man has migraine without aura about once a month. He takes a full dose of ibuprofen as soon as the pain starts, but still misses a day of work each time. He is well between attacks and has no heart disease. Blood pressure is 122/76 mmHg.",
+   "task": "Which medicine is most appropriate to offer for his attacks?",
+   "options": [
+    {
+     "t": "Sumatriptan",
+     "role": "key",
+     "rows": [
+      32,
+      33
+     ]
+    },
+    {
+     "t": "Codeine",
+     "role": "do not",
+     "rows": [
+      36,
+      32
+     ],
+     "why": "Opioids should be avoided: their benefit is questionable, and they carry adverse effects and a risk of dependency."
+    },
+    {
+     "t": "Ergotamine",
+     "role": "do not",
+     "rows": [
+      36,
+      32
+     ],
+     "why": "Oral ergot alkaloids are poorly effective and potentially toxic, so they do not replace a triptan."
+    },
+    {
+     "t": "Propranolol",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      39,
+      32
+     ],
+     "why": "This prevents attacks. Acute treatment has not yet been optimised."
+    },
+    {
+     "t": "Topiramate",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      39,
+      32
+     ],
+     "why": "This prevents attacks. Acute treatment has not yet been optimised."
+    }
+   ],
+   "idea": "People whose over-the-counter painkillers do not give enough relief should be offered a triptan."
+  },
+  {
+   "id": "migraine-sba-prevent",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Preventing attacks",
+   "stem": "A 30-year-old woman has six disabling migraines a month despite naproxen and a triptan taken early. She has no other illnesses. She and her partner hope to have a baby in the next year, so she is not using contraception. A pregnancy test today is negative.",
+   "task": "Which medicine is most appropriate to start for prevention?",
+   "options": [
+    {
+     "t": "Propranolol",
+     "role": "key",
+     "rows": [
+      39,
+      38
+     ]
+    },
+    {
+     "t": "Topiramate",
+     "role": "do not",
+     "rows": [
+      41,
+      42
+     ],
+     "why": "She does not meet the Pregnancy Prevention Programme conditions, which include highly effective contraception."
+    },
+    {
+     "t": "Daily sumatriptan",
+     "role": "do not",
+     "rows": [
+      46,
+      39
+     ],
+     "why": "Regular use of acute medicine risks medication-overuse headache."
+    },
+    {
+     "t": "Erenumab",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      39
+     ],
+     "why": "This is for people in whom other preventive medicines have failed or are contraindicated."
+    },
+    {
+     "t": "Daily ibuprofen",
+     "role": "do not",
+     "rows": [
+      46,
+      39
+     ],
+     "why": "Regular use of acute medicine risks medication-overuse headache."
+    }
+   ],
+   "idea": "Beta blockers are first-line for prevention; topiramate should not be used unless the Pregnancy Prevention Programme conditions are met."
+  },
+  {
+   "id": "migraine-sba-moh",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When treatment causes trouble",
+   "stem": "A 41-year-old woman has had migraine for years. For five months she has had a headache on most days and has taken sumatriptan on about 20 days a month. She takes no opioids. Neurological examination is normal and there are no red flags.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Stop sumatriptan abruptly",
+     "role": "key",
+     "rows": [
+      47,
+      46
+     ]
+    },
+    {
+     "t": "Reduce sumatriptan slowly",
+     "role": "elsewhere",
+     "rows": [
+      47
+     ],
+     "why": "Slow withdrawal is preferred for opioids; for other medicines abrupt withdrawal is preferred."
+    },
+    {
+     "t": "Swap sumatriptan for codeine",
+     "role": "do not",
+     "rows": [
+      36,
+      47
+     ],
+     "why": "Opioids should be avoided in migraine, and the overused medicine needs to be withdrawn."
+    },
+    {
+     "t": "Try a different triptan",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      47
+     ],
+     "why": "This may help when one triptan does not work in an attack; here the problem is overuse."
+    },
+    {
+     "t": "Arrange an MRI of the brain",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      47
+     ],
+     "why": "Neuroimaging is for suspected secondary causes with red flags, and she has none."
+    }
+   ],
+   "idea": "Medication-overuse headache needs withdrawal of the overused medicine, preferably abruptly except for opioids."
+  },
+  {
+   "id": "migraine-sba-scan",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A 24-year-old man has had one-sided throbbing headaches every few weeks since he was 15. They last most of a day, with nausea and dislike of light, and are worse on climbing stairs. His mother has the same. Examination, including the optic discs, is normal.",
+   "task": "What is needed to make the diagnosis?",
+   "options": [
+    {
+     "t": "No further investigation",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "MRI scan of the brain",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "Neuroimaging is for secondary causes suspected from red flags, and he has none."
+    },
+    {
+     "t": "CT scan of the head",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "Neuroimaging is for secondary causes suspected from red flags, and he has none."
+    },
+    {
+     "t": "Lumbar puncture",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "This may be used when red flags suggest a secondary cause; his history is typical of migraine."
+    },
+    {
+     "t": "Routine blood tests",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "These may be used when red flags suggest a secondary cause; his history is typical of migraine."
+    }
+   ],
+   "idea": "The medical history is the mainstay of migraine diagnosis, and neuroimaging is rarely necessary without red flags."
+  }
+ ]
+}

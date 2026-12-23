@@ -1,0 +1,332 @@
+{
+ "topic": "Transient ischaemic attack",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "tia-sba-aspirin",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Act straight away",
+   "stem": "A 68-year-old man sees his GP after his right arm went weak and his speech slurred for 15 minutes this morning. He is now well and neurological examination is normal. His pulse is regular. He takes amlodipine and has no allergies or history of bleeding.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Aspirin now and specialist referral",
+     "role": "key",
+     "rows": [
+      8,
+      10
+     ]
+    },
+    {
+     "t": "Aspirin once an MRI has been done",
+     "role": "do not",
+     "rows": [
+      8,
+      26
+     ],
+     "why": "Aspirin is given immediately when a TIA is suspected, and brain scans are not always needed."
+    },
+    {
+     "t": "Apixaban now and specialist referral",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      8
+     ],
+     "why": "Anticoagulants are usually offered when the clot came from the heart; his pulse is regular and no such source is known."
+    },
+    {
+     "t": "Statin now and review in six weeks",
+     "role": "do not",
+     "rows": [
+      10,
+      8
+     ],
+     "why": "Stroke risk is highest in the days and weeks after a TIA, so he needs aspirin and referral now."
+    },
+    {
+     "t": "Reassurance, as the signs have gone",
+     "role": "do not",
+     "rows": [
+      10,
+      25
+     ],
+     "why": "Symptoms settle on their own, but treatment is needed to help prevent a stroke."
+    }
+   ],
+   "idea": "If a TIA is suspected, aspirin is given immediately unless a medical reason prevents it, with referral for specialist testing."
+  },
+  {
+   "id": "tia-sba-dvla",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Driving afterwards",
+   "stem": "A 57-year-old bus driver is seen in the TIA clinic. Yesterday she had 20 minutes of left facial droop and arm weakness. She has recovered fully and the team confirms a TIA. She holds car and bus licences and asks about work.",
+   "task": "What is the most appropriate advice about driving?",
+   "options": [
+    {
+     "t": "Stop all driving and contact the DVLA",
+     "role": "key",
+     "rows": [
+      41,
+      43
+     ]
+    },
+    {
+     "t": "Stop all driving; the DVLA need not know",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      41
+     ],
+     "why": "This would suit someone with only a car licence; a bus licence holder needs to contact the DVLA."
+    },
+    {
+     "t": "Stop bus driving but keep using her car",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "Driving must stop immediately after a TIA, and that includes a car."
+    },
+    {
+     "t": "Keep driving, as she has fully recovered",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "Driving must stop immediately even when the symptoms have gone."
+    },
+    {
+     "t": "Keep driving once she has started aspirin",
+     "role": "do not",
+     "rows": [
+      41,
+      8
+     ],
+     "why": "Aspirin lowers early stroke risk, but driving must still stop immediately."
+    }
+   ],
+   "idea": "After a TIA driving must stop immediately, and people who hold a bus or lorry licence need to contact the DVLA."
+  },
+  {
+   "id": "tia-sba-tga",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What else it could be",
+   "stem": "A 63-year-old woman is brought in after three hours of asking the same questions again and again. She knows who she is, is fully alert and recognises her husband, but cannot retain anything new. Speech, power, sensation, vision and coordination are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Transient global amnesia",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Transient ischaemic attack",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      22,
+      24
+     ],
+     "why": "This is focal dysfunction such as facial palsy, weakness, dysarthria or sensory loss, none of which she has."
+    },
+    {
+     "t": "Migraine",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      24
+     ],
+     "why": "Migraine is the most common mimic of a TIA, but isolated loss of new memories fits transient global amnesia."
+    },
+    {
+     "t": "Epileptic seizure",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      24
+     ],
+     "why": "Epilepsy is a frequent mimic, but she is alert and self-aware with isolated memory loss."
+    },
+    {
+     "t": "Ischaemic stroke",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      24
+     ],
+     "why": "Nothing suggests acute tissue injury: she has isolated anterograde memory loss and no focal signs."
+    }
+   ],
+   "idea": "Transient global amnesia is a sudden-onset anterograde memory loss with no change of consciousness or loss of self-awareness."
+  },
+  {
+   "id": "tia-sba-af",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why it happens",
+   "stem": "A 74-year-old woman had 30 minutes of word-finding difficulty and right arm weakness, now resolved. Her pulse is irregularly irregular and ECG confirms atrial fibrillation. Carotid ultrasound shows no narrowing.",
+   "task": "Which mechanism best explains her symptoms?",
+   "options": [
+    {
+     "t": "A clot that travelled from the heart",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "A clot formed on a carotid plaque",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "Clots can form where arteries are narrowed by plaque, but her carotid scan shows no narrowing."
+    },
+    {
+     "t": "A small bleed within the brain",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "This causes a TIA only in very rare cases; she has a common cause on her ECG."
+    },
+    {
+     "t": "An air bubble in a brain artery",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      17
+     ],
+     "why": "Air can block a vessel, but most blockages are clots and she has atrial fibrillation."
+    },
+    {
+     "t": "A focal epileptic seizure",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      17
+     ],
+     "why": "Epilepsy is a frequent mimic, but weakness and speech loss with atrial fibrillation point to a TIA from a heart clot."
+    }
+   ],
+   "idea": "Atrial fibrillation can cause a TIA because clots can escape from the heart and lodge in the vessels supplying the brain."
+  },
+  {
+   "id": "tia-sba-carotid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Preventing a stroke",
+   "stem": "A 71-year-old man had 10 minutes of right hand weakness and slurred speech two days ago. ECG and prolonged monitoring show sinus rhythm. CT angiography shows severe narrowing of the left internal carotid artery. He is fit, and takes an antiplatelet, a statin and ramipril.",
+   "task": "What is the most appropriate addition to his treatment?",
+   "options": [
+    {
+     "t": "Carotid endarterectomy as soon as practical",
+     "role": "key",
+     "rows": [
+      12,
+      40
+     ]
+    },
+    {
+     "t": "Carotid endarterectomy if he has another TIA",
+     "role": "do not",
+     "rows": [
+      40,
+      10
+     ],
+     "why": "The operation should be done as soon as practical; stroke risk is highest in the first days and weeks."
+    },
+    {
+     "t": "Apixaban in place of his antiplatelet",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      40
+     ],
+     "why": "Anticoagulants are usually for clots from the heart, and he is in sinus rhythm."
+    },
+    {
+     "t": "Aspirin with clopidogrel for the long term",
+     "role": "do not",
+     "rows": [
+      35
+     ],
+     "why": "This combination is not recommended for long-term stroke prevention."
+    },
+    {
+     "t": "Implantable loop recorder",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      40
+     ],
+     "why": "This helps find hidden atrial fibrillation when an event is unexplained; his is explained by the carotid narrowing."
+    }
+   ],
+   "idea": "After a TIA due to carotid stenosis on the matching side, endarterectomy or stenting should be carried out as soon as practical."
+  },
+  {
+   "id": "tia-sba-statin",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Preventing a stroke",
+   "stem": "A 66-year-old woman had a confirmed TIA last week and has started an antiplatelet. She does not smoke. Blood pressure, blood glucose and ECG are normal, and her cholesterol is not raised. She asks if any other medicine could lower her risk of a stroke.",
+   "task": "Which medicine is most appropriate to offer?",
+   "options": [
+    {
+     "t": "Atorvastatin",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Ramipril",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      38
+     ],
+     "why": "Antihypertensives are offered to people with high blood pressure, and hers is normal."
+    },
+    {
+     "t": "Warfarin",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      38
+     ],
+     "why": "Anticoagulants are usually offered when the clot came from the heart; her ECG is normal."
+    },
+    {
+     "t": "Edoxaban",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      38
+     ],
+     "why": "Anticoagulants are usually offered when the clot came from the heart; her ECG is normal."
+    },
+    {
+     "t": "Dipyridamole and warfarin",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      38
+     ],
+     "why": "The warfarin part is usually for a clot from the heart, and her ECG is normal."
+    }
+   ],
+   "idea": "After a TIA, a statin may be offered even if cholesterol is not particularly high, because it may still reduce stroke risk."
+  }
+ ]
+}
