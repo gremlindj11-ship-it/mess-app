@@ -22,7 +22,9 @@
     "why": "A changing troponin shows acute heart muscle injury. Ischaemic symptoms, ischaemic ECG signs or a new regional wall-motion abnormality make it a heart attack.",
     "rows": [
       8,
-      9
+      9,
+      13,
+      59
     ]
   },
   "explain": {
@@ -115,7 +117,7 @@
       ]
     },
     {
-      "h": "What has blocked the artery?",
+      "h": "Is it always a clot?",
       "section": "Pathophysiology",
       "bridge": "A heart attack is usually caused by a blood clot, but type 2 myocardial infarction happens without atherothrombosis.",
       "pts": [
@@ -130,10 +132,13 @@
         },
         {
           "row": 7,
-          "short": "Type 2 myocardial infarction is a supply-demand imbalance without atherothrombosis. Hypoxaemia, anaemia or hypotension may reduce supply; tachyarrhythmia or severe hypertension may increase demand (full list in the full wording)."
+          "short": "Type 2 myocardial infarction is an acute oxygen supply-demand imbalance without atherothrombosis. Hypoxaemia, anaemia or hypotension may reduce supply; tachyarrhythmia or severe hypertension may increase demand (full list in the full wording)."
         }
       ],
       "more": [
+        {
+          "row": 5
+        },
         {
           "row": 51
         },
@@ -154,7 +159,7 @@
           "row": 14
         },
         {
-          "row": 36
+          "row": 12
         },
         {
           "row": 8,
@@ -165,7 +170,8 @@
           "short": "In acute myocardial injury, acute myocardial infarction is diagnosed when there are ischaemic symptoms, ischaemic ECG signs (such as ST changes or pathological Q waves) or a new regional wall-motion abnormality."
         },
         {
-          "row": 12
+          "row": 59,
+          "short": "Troponin changes must be interpreted in clinical context, because they may also reflect type 2 myocardial infarction or non-ischaemic myocardial injury, which need different management."
         },
         {
           "row": 13,
@@ -174,7 +180,14 @@
       ],
       "more": [
         {
-          "row": 59
+          "row": 35
+        },
+        {
+          "row": 36
+        },
+        {
+          "row": 60,
+          "short": "In suspected non-ST-elevation acute coronary syndrome, the European Society of Cardiology recommends coronary CT angiography when the diagnosis remains uncertain after biomarkers and ECG."
         },
         {
           "row": 23
@@ -196,7 +209,7 @@
         },
         {
           "row": 64,
-          "short": "In acute coronary syndrome treated with PCI, aspirin plus prasugrel or ticagrelor remains the default. Clopidogrel is reserved for intolerance or where those are unsuitable."
+          "short": "In acute coronary syndrome treated with PCI, aspirin plus prasugrel or ticagrelor remains the default, with prasugrel preferred in invasive pathways. Clopidogrel is reserved for intolerance or where those are unsuitable."
         }
       ],
       "more": [
@@ -208,6 +221,14 @@
         },
         {
           "row": 76
+        },
+        {
+          "row": 55,
+          "short": "Spontaneous coronary artery dissection in a haemodynamically stable patient is managed conservatively as the prevailing approach, given high rates of spontaneous healing and the hazards of passing a wire."
+        },
+        {
+          "row": 58,
+          "short": "Treatment of vasomotor causes differs: calcium-channel blockers and nitrates for spasm, and tailored anti-anginal and risk-factor therapy for coronary microvascular dysfunction."
         }
       ]
     },
@@ -225,7 +246,7 @@
         },
         {
           "row": 73,
-          "short": "Smoking cessation is imperative. Every tobacco user should be offered evidence-based medicines: a nicotine patch plus a rapid-acting form, or varenicline, which is among the most effective single treatments."
+          "short": "Smoking cessation is imperative. Every tobacco user should be offered evidence-based medicines, such as a nicotine patch plus a rapid-acting form, or varenicline."
         },
         {
           "row": 72
@@ -247,8 +268,8 @@
   ],
   "remember": [
     "A possible heart attack with emergency warning signs calls for 999. Do not drive yourself to A&E.",
-    "In myocardial injury, troponin that changes on serial measurements marks acute injury; stable levels mark chronic injury.",
-    "After a heart attack, long-term medicines help reduce the risk of another."
+    "In myocardial injury, troponin that changes on serial measurements marks acute injury; stable or minimally changing levels mark chronic injury.",
+    "In acute myocardial injury, evidence of ischaemia makes the diagnosis acute myocardial infarction."
   ],
   "remember_rows": [
     [
@@ -258,7 +279,7 @@
       8
     ],
     [
-      19
+      9
     ]
   ],
   "moves": [
@@ -273,7 +294,13 @@
   ],
   "gaps": [
     {
-      "t": "How unstable angina, NSTEMI and STEMI are each treated"
+      "t": "The full treatment pathways for unstable angina, NSTEMI and STEMI"
+    },
+    {
+      "t": "First aid while waiting for the ambulance, including aspirin"
+    },
+    {
+      "t": "How long dual antiplatelet treatment lasts"
     },
     {
       "t": "Serial troponin cut-offs and timing, detailed ECG criteria and risk scoring"
