@@ -1,0 +1,281 @@
+{
+ "topic": "Cow's milk allergy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cma-sba-formula",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Feed the baby",
+   "stem": "A 4-month-old formula-fed boy has had persistent loose stools with streaks of blood, vomiting and widespread eczema since changing from breast milk to standard formula. He is alert, afebrile and gaining weight slowly. Cow's milk allergy is suspected, and he is to start a milk-free trial.",
+   "task": "Which feed is most appropriate for the trial?",
+   "options": [
+    {
+     "t": "Extensively hydrolysed formula",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Lactose-free cow's milk formula",
+     "role": "do not",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "It still contains cow's milk protein, which is the cause of the reaction."
+    },
+    {
+     "t": "Partly fermented cow's milk formula",
+     "role": "do not",
+     "rows": [
+      25,
+      2
+     ],
+     "why": "Cow's milk protein should be avoided strictly, so another cow's milk formula does not test the diagnosis."
+    },
+    {
+     "t": "Thickened cow's milk formula",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      25
+     ],
+     "why": "This is aimed at reflux, which the allergy can mimic; it still contains cow's milk protein."
+    },
+    {
+     "t": "Standard formula in smaller feeds",
+     "role": "do not",
+     "rows": [
+      25,
+      19
+     ],
+     "why": "The trial depends on strict avoidance of cow's milk."
+    }
+   ],
+   "idea": "For formula-fed infants with cow's milk allergy, the preferred approach is an extensively hydrolysed formula with strict avoidance of cow's milk."
+  },
+  {
+   "id": "cma-sba-breast",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Feed the baby",
+   "stem": "A 10-week-old girl who has only ever been breastfed has worsening eczema, vomiting and mucousy stools with flecks of blood. She is otherwise well. The history suggests non-IgE-mediated cow's milk allergy. Her mother wants to continue breastfeeding.",
+   "task": "What is the most appropriate first step?",
+   "options": [
+    {
+     "t": "Remove cow's milk from the mother's diet",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Change to an amino acid formula",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "Specialist formula is for formula-fed infants; this mother should be supported to continue breastfeeding."
+    },
+    {
+     "t": "Change to a lactose-free formula",
+     "role": "do not",
+     "rows": [
+      27,
+      24
+     ],
+     "why": "Lactose is usually well tolerated in this allergy, and breastfeeding should continue."
+    },
+    {
+     "t": "Request a skin prick test for cow's milk",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "This can help when IgE-mediated allergy is suspected; there is no biomarker for the other type."
+    },
+    {
+     "t": "Stop breastfeeding until the rash clears",
+     "role": "do not",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "Mothers should be encouraged to continue breastfeeding."
+    }
+   ],
+   "idea": "For breastfed infants with cow's milk allergy, the first step should be strict elimination of cow's milk protein from the mother's diet."
+  },
+  {
+   "id": "cma-sba-rechallenge",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Prove it",
+   "stem": "A 5-month-old boy with colic, loose stools and mild eczema was thought to have mild non-IgE-mediated cow's milk allergy. After 4 weeks on an extensively hydrolysed formula his symptoms have gone. He has never had an immediate reaction to milk.",
+   "task": "What is the most appropriate next step to confirm the diagnosis?",
+   "options": [
+    {
+     "t": "Reintroduce cow's milk at home",
+     "role": "key",
+     "rows": [
+      21,
+      22,
+      19
+     ]
+    },
+    {
+     "t": "Measure milk-specific IgE",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "This can help when an IgE-mediated allergy is suspected; there is no biomarker for the non-IgE-mediated type."
+    },
+    {
+     "t": "Record the diagnosis as confirmed",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "His symptoms may have settled by themselves, so the diagnosis is still presumptive."
+    },
+    {
+     "t": "Arrange a supervised hospital challenge",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Supervision is needed for IgE-mediated allergy and more severe non-IgE-mediated forms."
+    },
+    {
+     "t": "Change to an amino acid formula",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      21
+     ],
+     "why": "He has responded to his present formula, and a further change would not confirm the diagnosis."
+    }
+   ],
+   "idea": "Without re-challenge after a milk-free trial, cow's milk allergy is only a presumptive diagnosis."
+  },
+  {
+   "id": "cma-sba-tell",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Protein, not sugar",
+   "stem": "A 13-month-old boy has had watery stools, bloating and a sore bottom since a bout of rotavirus gastroenteritis 2 weeks ago. He drank cow's milk without any problem before the illness. He has no rash, wheeze or blood in his stools. His symptoms settle on lactose-free cow's milk.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Secondary lactase deficiency",
+     "role": "key",
+     "rows": [
+      28,
+      27
+     ]
+    },
+    {
+     "t": "Acute-onset cow's milk allergy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      9,
+      4
+     ],
+     "why": "This has an acute onset after milk protein; he tolerates a feed that still contains the protein."
+    },
+    {
+     "t": "Delayed-onset cow's milk allergy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      19,
+      4
+     ],
+     "why": "This would continue on lactose-free cow's milk, which still contains the protein."
+    },
+    {
+     "t": "Food protein-induced enterocolitis syndrome",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      28
+     ],
+     "why": "This is a more severe non-IgE-mediated allergy to protein, which he is still drinking without symptoms."
+    },
+    {
+     "t": "Eosinophilic oesophagitis",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "This can be mimicked by milk allergy, but it does not explain diarrhoea that stops without lactose."
+    }
+   ],
+   "idea": "Lactose intolerance is a non-immune enzyme problem with a carbohydrate, while cow's milk allergy is an immune reaction to a protein."
+  },
+  {
+   "id": "cma-sba-emergency",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What it looks like",
+   "stem": "An 11-month-old girl with eczema is given yoghurt for the first time at nursery. Ten minutes later she has widespread urticaria, a swollen tongue, noisy breathing and is becoming drowsy. An ambulance has been called. She has a prescribed adrenaline auto-injector for a known egg allergy.",
+   "task": "What should be done while waiting for the ambulance?",
+   "options": [
+    {
+     "t": "Give the adrenaline auto-injector",
+     "role": "key",
+     "rows": [
+      15,
+      11
+     ]
+    },
+    {
+     "t": "Give an oral antihistamine and observe",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      9
+     ],
+     "why": "This may suit a skin reaction alone; her airway and alertness are affected."
+    },
+    {
+     "t": "Give the auto-injector if she collapses",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "Swelling of the tongue and difficulty breathing already need treatment at once."
+    },
+    {
+     "t": "Give an extensively hydrolysed formula",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      15
+     ],
+     "why": "This is a feed for later management and does not treat an acute reaction."
+    },
+    {
+     "t": "Withhold it, as it was issued for egg",
+     "role": "do not",
+     "rows": [
+      15,
+      11
+     ],
+     "why": "Milk allergy can also cause anaphylaxis, and the emergency treatment is the same."
+    }
+   ],
+   "idea": "Sudden swelling of the tongue or difficulty breathing in food allergy needs a 999 call and adrenaline at once if the person has it."
+  }
+ ]
+}

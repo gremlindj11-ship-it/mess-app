@@ -1,0 +1,283 @@
+{
+ "topic": "Placenta praevia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "praevia-sba-exam",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it bleeds",
+   "stem": "A 33-year-old woman who is 31 weeks pregnant comes to the maternity unit with fresh red bleeding that began an hour ago. She has no pain. Her placenta was noted to be low on an earlier scan. Pulse 88 beats per minute, blood pressure 118/72 mmHg. The fetal heart rate is normal.",
+   "task": "Which part of the assessment should be avoided?",
+   "options": [
+    {
+     "t": "Digital vaginal examination",
+     "role": "key",
+     "rows": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "Sterile speculum examination",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      17
+     ],
+     "why": "This helps to assess the amount and source of the bleeding."
+    },
+    {
+     "t": "Transvaginal ultrasound scan",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "This is particularly valuable for diagnosing placenta praevia."
+    },
+    {
+     "t": "Monitoring of the fetal heart",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      17
+     ],
+     "why": "The baby's well-being is one of the two priorities when placenta praevia bleeds."
+    },
+    {
+     "t": "Repeated blood pressure checks",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      17
+     ],
+     "why": "The mother's haemodynamic stability is a priority, so observations continue."
+    }
+   ],
+   "idea": "The management of placenta praevia typically involves avoiding digital vaginal examination."
+  },
+  {
+   "id": "praevia-sba-admit",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it bleeds",
+   "stem": "A 36-year-old woman with known placenta praevia, who is 33 weeks pregnant, attends the maternity unit after a small painless bleed. The bleeding has now stopped. Her observations are normal and the fetal heart trace is reassuring. She feels well and asks to go home.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Admit her for close monitoring",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Discharge with a scan next week",
+     "role": "do not",
+     "rows": [
+      18,
+      9
+     ],
+     "why": "New bleeding with placenta praevia needs prompt admission; it can become life-threatening for mother and baby."
+    },
+    {
+     "t": "Arrange an outpatient pelvic MRI",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      18
+     ],
+     "why": "MRI may help if ultrasound is inconclusive or accreta is suspected; it does not replace admission for bleeding."
+    },
+    {
+     "t": "Offer admission near the due date",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      18
+     ],
+     "why": "This may be advised when the placenta is still low; new bleeding needs admission now."
+    },
+    {
+     "t": "Reassure her that this is a show",
+     "role": "do not",
+     "rows": [
+      12,
+      18
+     ],
+     "why": "A show can cause bleeding, but new bleeding with known placenta praevia needs prompt admission."
+    }
+   ],
+   "idea": "Any patient with placenta praevia and new vaginal bleeding should be promptly admitted to hospital for close monitoring."
+  },
+  {
+   "id": "praevia-sba-scan",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding it on a scan",
+   "stem": "A 29-year-old woman has her 20-week screening scan. The baby is growing normally. The lower edge of the placenta reaches the cervix. She has had no bleeding and feels well. This is her first pregnancy.",
+   "task": "What is the most appropriate plan for the placenta?",
+   "options": [
+    {
+     "t": "Repeat ultrasound scan later on",
+     "role": "key",
+     "rows": [
+      7,
+      6
+     ]
+    },
+    {
+     "t": "Book a caesarean section straight away",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      6
+     ],
+     "why": "This is recommended if the placenta is still near or covering the cervix for the birth; most have moved up by the later scan."
+    },
+    {
+     "t": "Arrange an MRI of the pelvis",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      7
+     ],
+     "why": "MRI is not routine; it may be used if ultrasound is inconclusive or accreta is strongly suspected."
+    },
+    {
+     "t": "Admit her for close monitoring",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      7
+     ],
+     "why": "Prompt admission is for new vaginal bleeding, which she has not had."
+    },
+    {
+     "t": "Give a course of corticosteroids",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      7
+     ],
+     "why": "Steroids are for when preterm birth is expected."
+    }
+   ],
+   "idea": "A significantly low placenta at the screening scan means another ultrasound later in pregnancy, because most have moved up by then."
+  },
+  {
+   "id": "praevia-sba-abruption",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows",
+   "stem": "A 38-year-old woman who is 34 weeks pregnant has two hours of bright red vaginal bleeding. She has had two previous caesarean sections. She has no abdominal pain and no contractions.",
+   "task": "Which diagnosis best fits this presentation?",
+   "options": [
+    {
+     "t": "Placenta praevia",
+     "role": "key",
+     "rows": [
+      9,
+      10,
+      4
+     ]
+    },
+    {
+     "t": "Placental abruption",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      10
+     ],
+     "why": "Abruption can cause stomach pain and frequent contractions along with bleeding; she has neither."
+    },
+    {
+     "t": "Miscarriage",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      9
+     ],
+     "why": "This can cause bleeding in pregnancy, but painless bleeding this late points to placenta praevia."
+    },
+    {
+     "t": "Ectopic pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      9
+     ],
+     "why": "This can cause bleeding in pregnancy, but painless bleeding in the third trimester points to placenta praevia."
+    },
+    {
+     "t": "Labour with a show",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      10
+     ],
+     "why": "A show can mean labour is starting, but she has no contractions and has been bleeding for two hours."
+    }
+   ],
+   "idea": "Placenta praevia is a primary cause of third-trimester haemorrhage and shows as painless bleeding."
+  },
+  {
+   "id": "praevia-sba-accreta",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "When it grows too deep",
+   "stem": "A 37-year-old woman has placenta praevia lying over the scar of a previous caesarean section. Ultrasound shows blood vessels crossing from the placenta into the wall of the womb. At a planned caesarean section the placenta does not separate and she bleeds heavily when it is pulled.",
+   "task": "What is the best explanation for the retained placenta?",
+   "options": [
+    {
+     "t": "Trophoblast invasion into the myometrium",
+     "role": "key",
+     "rows": [
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "t": "Bleeding behind a placenta coming away",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      25
+     ],
+     "why": "This is placental abruption, where the placenta comes away too early rather than failing to separate."
+    },
+    {
+     "t": "Upward stretch of the lower womb",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      25
+     ],
+     "why": "This usually carries a low placenta away from the cervix; it does not anchor it."
+    },
+    {
+     "t": "Changes to blood vessels in the cervix",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      25
+     ],
+     "why": "These can cause bleeding in pregnancy but do not hold the placenta in place."
+    },
+    {
+     "t": "Infection of the womb and membranes",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      25
+     ],
+     "why": "Infection can cause bleeding in pregnancy; the scar and vessels crossing into the womb wall point to accreta."
+    }
+   ],
+   "idea": "Placenta accreta spectrum is abnormal invasion of trophoblast into the myometrium; previous caesarean delivery and placenta praevia are risk factors."
+  }
+ ]
+}

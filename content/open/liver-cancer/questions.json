@@ -1,0 +1,277 @@
+{
+ "topic": "Liver cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "livca-sba-surv",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Watch the cirrhotic liver",
+   "stem": "A 57-year-old man has compensated cirrhosis from hepatitis C, which has been cured with antiviral treatment. He feels well and has stopped drinking. Liver blood tests are normal. He asks how his doctors will look for liver cancer.",
+   "task": "What is the most appropriate surveillance for him?",
+   "options": [
+    {
+     "t": "Regular abdominal ultrasound",
+     "role": "key",
+     "rows": [
+      16,
+      4
+     ]
+    },
+    {
+     "t": "Regular liver biopsy",
+     "role": "do not",
+     "rows": [
+      22,
+      16
+     ],
+     "why": "Biopsy carries risks of bleeding and tumour seeding, and is not a surveillance test."
+    },
+    {
+     "t": "Regular liver blood tests alone",
+     "role": "do not",
+     "rows": [
+      16,
+      10
+     ],
+     "why": "Early cancer may cause no symptoms; ultrasound is the recommended test."
+    },
+    {
+     "t": "No surveillance now that his virus is cured",
+     "role": "do not",
+     "rows": [
+      4,
+      16
+     ],
+     "why": "He still has cirrhosis, which is why surveillance is recommended."
+    },
+    {
+     "t": "Regular PET scans",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      16
+     ],
+     "why": "This may be used when a previous cancer might have spread to the liver."
+    }
+   ],
+   "idea": "Abdominal ultrasound, with or without alpha-fetoprotein, is recommended for people with cirrhosis."
+  },
+  {
+   "id": "livca-sba-ct",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Confirm it",
+   "stem": "A 63-year-old woman with cirrhosis has a new 2.5 cm lesion in the right lobe of the liver on surveillance ultrasound. She has no symptoms. Alpha-fetoprotein is normal. Kidney function is normal.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Contrast-enhanced CT of the liver",
+     "role": "key",
+     "rows": [
+      20,
+      19
+     ]
+    },
+    {
+     "t": "Repeat ultrasound at the next routine visit",
+     "role": "do not",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "The new lesion needs a better test now, because early cancer may be curable."
+    },
+    {
+     "t": "No further test, as alpha-fetoprotein is normal",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "A normal level does not exclude cancer, because its sensitivity is limited."
+    },
+    {
+     "t": "Upper gastrointestinal endoscopy",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This looks for varices in cirrhosis but does not show what the liver lesion is."
+    },
+    {
+     "t": "Endoscopic retrograde cholangiography",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      20
+     ],
+     "why": "This examines the bile ducts; she has a liver lesion and no jaundice."
+    }
+   ],
+   "idea": "Contrast-enhanced CT and MRI detect hepatocellular carcinoma better and have traditionally been able to make the diagnosis."
+  },
+  {
+   "id": "livca-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Quiet, then jaundice and weight loss",
+   "stem": "A 66-year-old man with haemochromatosis and cirrhosis has had 2 months of weight loss and right upper abdominal pain. His cirrhosis had been stable for years. He now has ascites and a hard, irregular liver edge. Alpha-fetoprotein is 2,400 kU/L (normal below 10).",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Hepatocellular carcinoma",
+     "role": "key",
+     "rows": [
+      4,
+      11,
+      12
+     ]
+    },
+    {
+     "t": "Cancer of the head of pancreas",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      20
+     ],
+     "why": "This can cause weight loss, but not such a high alpha-fetoprotein in a man with cirrhosis."
+    },
+    {
+     "t": "Pyogenic liver abscess",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      20
+     ],
+     "why": "This can cause pain in the same place, but usually with fever."
+    },
+    {
+     "t": "Acute viral hepatitis",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      11
+     ],
+     "why": "This can cause a flu-like illness and jaundice, but not a hard, irregular mass."
+    },
+    {
+     "t": "Gallstone disease",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      12
+     ],
+     "why": "This can cause right upper abdominal pain, but not this alpha-fetoprotein or a hard liver."
+    }
+   ],
+   "idea": "Hepatocellular carcinoma typically follows cirrhosis and can cause weight loss, right upper abdominal pain and swelling."
+  },
+  {
+   "id": "livca-sba-tx",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Match treatment to tumour and liver",
+   "stem": "A 54-year-old man has decompensated cirrhosis with ascites and a single small hepatocellular carcinoma. The team offers assessment for liver transplantation and not resection.",
+   "task": "What best explains why transplantation suits him better?",
+   "options": [
+    {
+     "t": "It treats the tumour and the cirrhosis",
+     "role": "key",
+     "rows": [
+      25,
+      24
+     ]
+    },
+    {
+     "t": "It avoids any need for a donor organ",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Transplantation depends on a donor liver."
+    },
+    {
+     "t": "It is best for cancer that has spread",
+     "role": "do not",
+     "rows": [
+      28,
+      25
+     ],
+     "why": "Cancer that has spread is treated with targeted medicines or immunotherapy."
+    },
+    {
+     "t": "It treats secondary cancers in the liver",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      25
+     ],
+     "why": "His tumour started in his liver."
+    },
+    {
+     "t": "It preserves most of his own liver tissue",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "That is the aim of resection, which needs well-compensated cirrhosis."
+    }
+   ],
+   "idea": "Liver transplantation removes both the tumour and the diseased liver in which tumours form."
+  },
+  {
+   "id": "livca-sba-tace",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Match treatment to tumour and liver",
+   "stem": "A 70-year-old woman has several hepatocellular carcinomas confined to both lobes of the liver. She is active, has well-compensated cirrhosis and has no spread or invasion of blood vessels. The multidisciplinary team agrees that surgery cannot remove the cancer and that the tumours are too large for ablation.",
+   "task": "Which treatment is most likely to be offered next?",
+   "options": [
+    {
+     "t": "Chemoembolisation through the liver arteries",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Resection of both lobes of the affected liver",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Resection is generally limited to a single tumour with enough liver left afterwards."
+    },
+    {
+     "t": "Palliative care and no cancer treatment",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "She is well and has a treatment that can shrink or control the cancer."
+    },
+    {
+     "t": "Endoscopic stenting of the common bile duct",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      27
+     ],
+     "why": "This relieves obstruction of a bile duct, which she does not have."
+    },
+    {
+     "t": "Chemotherapy by mouth after resection",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Chemotherapy is usually given into the blood vessels of the cancer, and she cannot have resection."
+    }
+   ],
+   "idea": "Chemotherapy for liver cancer is usually given into the blood vessels of the cancer to shrink it or control symptoms when surgery is not possible."
+  }
+ ]
+}

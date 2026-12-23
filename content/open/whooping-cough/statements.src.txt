@@ -1,0 +1,33 @@
+# Whooping cough: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: gov-notifiable-diseases, gov-pertussis-factsheet, nhs-whooping-cough, pmc11634942, pmc6669598, pmc6868560.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | pathophysiology | always | core | pmc11634942 | b5.s1 | Whooping cough (pertussis) | is | a highly transmissible respiratory disease caused by Bordetella pertussis.
+1p | risk factors | always | core | gov-pertussis-factsheet | b4 | Whooping cough | passes from person to person through | coughing, sneezing or close face-to-face contact.
+2 | mechanism | always | core | pmc6868560 | b37 | In pertussis, the bacteria | do not invade | tissues or the bloodstream; adhesins and toxins damage the airways.
+3,19 | mechanism | may | core | pmc6669598 | b9.s3-s4 | In pertussis, pertussis toxin | may raise the white cell count by | trapping lymphocytes in the blood vessels, so that they do not move into lymph nodes effectively.
+4 | risk factors | most | core | gov-pertussis-factsheet | b2 | Whooping cough | is most dangerous for | babies, especially the youngest, because they can struggle to breathe.
+5 | clinical features | always | core | gov-pertussis-factsheet | b6+b7+b8+b9+b10 | Early whooping cough | looks like | a common cold, with a runny or blocked nose, sore throat, mild cough and little or no fever.
+6p | clinical features | always | core | gov-pertussis-factsheet | b11+b12+b13+b14+b15 | Later whooping cough | causes | strong coughing fits that are worse at night, sometimes with a whoop on breathing in, and vomiting after coughing.
+6p | clinical features | usually | core | pmc11634942 | b16 | Between coughing episodes, children with a pertussis-like cough | have | no significant abnormalities.
+6p | prognosis | may | core | nhs-whooping-cough | b1.s1+b9 | The cough of whooping cough | may last for | several weeks or months.
+7p | clinical features | may | core | gov-pertussis-factsheet | b1.s1+b17+b18+b19+b20+b21 | Babies with whooping cough | may | pause in breathing, turn blue or grey around the lips, or have seizures, which is an emergency.
+7p,17 | clinical features | may | core | nhs-whooping-cough | b2+b5 | Young babies and some adults with whooping cough | may not | make the whoop sound.
+8 | clinical features | often | core | pmc11634942 | b9.s1-s2 | Pertussis in older children, adolescents and adults | often | is atypical, and may lack coughing bouts, the whoop and vomiting after coughing.
+9p | differential | sometimes | core | pmc11634942 | b42.s1+b42.s3 | Pertussis with a chronic cough | must be told apart from | cough-variant asthma, an inhaled foreign body and gastro-oesophageal reflux.
+9p | differential | usually | core | pmc11634942 | b42.s1+b42.s6 | An inhaled foreign body, unlike pertussis, | usually has | a history of inhaling an object, with an irritating cough.
+10p | investigations | often | core | pmc11634942 | b13.s1-s2 | PCR for pertussis | is often used to | detect the bacteria in samples such as throat or nasopharyngeal swabs.
+10p | investigations | always | core | pmc6868560 | b43 | Culture of nasopharyngeal secretions for B. pertussis | is | highly specific but less sensitive than PCR.
+11p | investigations | should | core | pmc11634942 | b14.s1+b14.s2 | IgG antibody testing against pertussis toxin | is advised | later in the illness, because antibody levels rise during recovery.
+11p,18p | investigations | may | core | pmc6868560 | b42.s2+b42.s4 | A raised lymphocyte count | may be absent in | pertussis in partly immunised patients, so a normal count does not exclude it.
+18p | investigations | never | core | pmc11634942 | b40.s4 | A negative culture or PCR on its own | is not enough to | rule out pertussis.
+12p | management | should | core | pmc6868560 | b65.s1 | Patients with suspected pertussis | should receive | antibiotics before the diagnosis is confirmed.
+12p | management | may | core | nhs-whooping-cough | b33+b34 | Antibiotics for whooping cough found early | are given to | help stop spread to other people, and may not reduce symptoms.
+12p | management | most | core | pmc6868560 | b3.s2+b3.s4 | In pertussis, macrolides | remain | the antibiotics of choice, while cough suppressants do not work.
+13 | management | usually | core | nhs-whooping-cough | b32 | Hospital treatment for whooping cough | is usually needed for | severe illness, or a baby under 6 months old.
+13 | management | should | core | pmc11634942 | b43.s1+b43.s4 | Patients with pertussis and hypoxia | should be given | oxygen promptly.
+14p | management | must | core | gov-notifiable-diseases | b5+b6+b49 | Suspected whooping cough | must be reported | without waiting for the laboratory, urgently if it is in the acute phase.
+14p | management | should | core | nhs-whooping-cough | b40+b41.s1 | People with whooping cough | should stay off | school, work or nursery until 48 hours after starting antibiotics, or 3 weeks after the cough began if untreated.
+15p | complications | most | core | pmc11634942 | b10.s1-s2 | The most common complication of pertussis | is | pneumonia.
+15p | complications | sometimes | core | pmc11634942 | b10.s7 | Severe pertussis | can cause | encephalopathy, pulmonary hypertension, respiratory failure and sudden death.
+16 | prevention | should | core | gov-pertussis-factsheet | b27.s1+b30.s1-s2 | Whooping cough vaccine | should be given in | pregnancy, to protect the baby from birth until old enough for the baby's own vaccinations.

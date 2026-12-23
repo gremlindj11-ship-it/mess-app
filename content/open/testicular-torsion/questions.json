@@ -1,0 +1,285 @@
+{
+ "topic": "Testicular torsion",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "tors-sba-explore",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Surgery without delay",
+   "stem": "A 14-year-old boy was woken three hours ago by severe left scrotal pain. He has vomited twice. He has no urinary symptoms or fever. The left testis is hard, swollen and high-riding, and stroking the inner thigh produces no movement on that side.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent surgical exploration",
+     "role": "key",
+     "rows": [
+      16,
+      18,
+      24
+     ]
+    },
+    {
+     "t": "Doppler ultrasound scan first",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "His score is high risk, so ultrasound would delay treatment; it suits intermediate-risk cases."
+    },
+    {
+     "t": "Antibiotics and scrotal support",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      39
+     ],
+     "why": "Antibiotics usually treat epididymitis; mistaking torsion for it is a common cause of delay."
+    },
+    {
+     "t": "Manual detorsion and discharge",
+     "role": "do not",
+     "rows": [
+      28,
+      24
+     ],
+     "why": "Manual detorsion may give temporary relief, but surgical fixation should follow."
+    },
+    {
+     "t": "Observation until pain settles",
+     "role": "do not",
+     "rows": [
+      29,
+      31
+     ],
+     "why": "Symptom duration is the main predictor of losing the testis, so waiting causes harm."
+    }
+   ],
+   "idea": "High-risk TWIST scores correlate strongly with torsion and justify urgent surgery, without ultrasound."
+  },
+  {
+   "id": "tors-sba-inconclusive",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Surgery without delay",
+   "stem": "A 13-year-old boy has had mild right scrotal discomfort since this morning. He has no fever or urinary symptoms. The right testis is slightly swollen and mildly tender, and both cremasteric reflexes are present. Urine dipstick is normal. Doppler ultrasound cannot show clearly whether the right testis has normal blood flow.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Immediate exploratory surgery",
+     "role": "key",
+     "rows": [
+      21,
+      10,
+      11
+     ]
+    },
+    {
+     "t": "Repeat ultrasound next morning",
+     "role": "do not",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "An inconclusive scan with torsion still possible should lead to immediate exploration."
+    },
+    {
+     "t": "Oral antibiotics and review",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      21
+     ],
+     "why": "This suits epididymitis; torsion has not been excluded here."
+    },
+    {
+     "t": "Reassurance and discharge home",
+     "role": "do not",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "Mild pain and a normal cremasteric reflex do not rule out torsion."
+    },
+    {
+     "t": "Outpatient urology referral",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "Suspected torsion is an emergency that needs urgent advice, not a clinic appointment."
+    }
+   ],
+   "idea": "When the diagnosis of torsion is in doubt and ultrasound is inconclusive, immediate exploratory surgery should be performed."
+  },
+  {
+   "id": "tors-sba-epididymitis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Look-alikes",
+   "stem": "A 24-year-old man has had right testicular pain that has built up over four days. He has yellow discharge from his penis and stinging when he passes urine. His temperature is 38.1°C. The right side of the scrotum is warm, and the tenderness is mainly behind the testis. Both cremasteric reflexes are present.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Epididymitis",
+     "role": "key",
+     "rows": [
+      37,
+      38
+     ]
+    },
+    {
+     "t": "Testicular torsion",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      37
+     ],
+     "why": "Typical pain is sudden and severe; gradual pain with penile discharge fits epididymitis better."
+    },
+    {
+     "t": "Testicular tumour",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      37
+     ],
+     "why": "A tumour can cause scrotal swelling, but discharge from the penis points to epididymitis."
+    },
+    {
+     "t": "Strangulated hernia",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      37
+     ],
+     "why": "A hernia can cause scrotal swelling, but discharge from the penis points to epididymitis."
+    },
+    {
+     "t": "Infected varicocele",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      37
+     ],
+     "why": "A varicocele can cause scrotal swelling, but discharge from the penis points to epididymitis."
+    }
+   ],
+   "idea": "Epididymitis may cause gradual testicular pain, a tender, warm, swollen scrotum and discharge from the penis."
+  },
+  {
+   "id": "tors-sba-otherside",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Surgery without delay",
+   "stem": "A 15-year-old boy is in theatre for left testicular torsion. The left testis turns pink after it is untwisted and is stitched in place. The surgeon notes that the tunica vaginalis completely encloses the testis and lower cord. The right testis has never caused symptoms.",
+   "task": "What best explains why the surgeon also operates on the right testis?",
+   "options": [
+    {
+     "t": "The same anatomical variant is usually present there",
+     "role": "key",
+     "rows": [
+      27,
+      26,
+      5
+     ]
+    },
+    {
+     "t": "It has probably been twisting without pain already",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      26
+     ],
+     "why": "Torsion can occur without severe pain, but the reason to fix the other side is its shared predisposition."
+    },
+    {
+     "t": "It will otherwise enlarge to make up for the loss",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "The left testis was saved, and enlargement is not the reason; the bell-clapper anomaly is usually bilateral."
+    },
+    {
+     "t": "It needs a biopsy to exclude a hidden tumour",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      27
+     ],
+     "why": "Tumour is a separate cause of scrotal swelling; it is not why the other testis is fixed."
+    },
+    {
+     "t": "It is damaged by inflammation spreading across",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      26
+     ],
+     "why": "Inflammation follows restored blood flow in the twisted testis; fixation is done because of predisposition."
+    }
+   ],
+   "idea": "The bell-clapper anomaly is usually bilateral, so the other testis is generally fixed during the same operation."
+  },
+  {
+   "id": "tors-sba-atrophy",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "After surgery",
+   "stem": "A 16-year-old boy had surgery for right testicular torsion five hours after his pain began. The testis looked healthy once untwisted and was fixed in place. Six months later he has had no further pain, but the right testis is clearly smaller than the left. There is no lump.",
+   "task": "Which process best explains this change?",
+   "options": [
+    {
+     "t": "Reperfusion injury",
+     "role": "key",
+     "rows": [
+      33,
+      32
+     ]
+    },
+    {
+     "t": "Recurrent torsion",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      33
+     ],
+     "why": "Recurrence is rare and causes the same symptoms as a first torsion; he has had no further pain."
+    },
+    {
+     "t": "Chronic epididymitis",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      33
+     ],
+     "why": "Epididymitis causes pain and swelling, not painless shrinkage after torsion."
+    },
+    {
+     "t": "Testicular tumour",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      33
+     ],
+     "why": "A tumour is a cause of scrotal swelling; his testis has shrunk and has no lump."
+    },
+    {
+     "t": "Failure of descent",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      33
+     ],
+     "why": "An undescended testis raises the risk of torsion; his was in the scrotum and shrank afterwards."
+    }
+   ],
+   "idea": "Restoring blood flow triggers oxidative stress, inflammation and germ cell death, so a substantial proportion of saved testes still shrink."
+  }
+ ]
+}

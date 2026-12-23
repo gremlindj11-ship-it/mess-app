@@ -1,0 +1,26 @@
+# Insulin: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc7503727, pmc12308096, nhs-insulin, gov-insulin-amyloidosis, pmc10887081, gov-insulin-high-strength.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | mechanism | always | core | pmc7503727 | b43.s4-s5 | Insulin binding to its receptor in muscle cells | moves | GLUT4 glucose transporters to the cell membrane, so glucose enters the cell and blood glucose falls.
+17p | mechanism | always | core | pmc7503727 | b46.s1 | In adipose tissue, insulin | stimulates | glucose uptake and triglyceride synthesis, and suppresses the breakdown of triglyceride.
+2 | mechanism | always | core | pmc12308096 | b66.s4 | Insulin | stimulates | the sodium-potassium pump in the cell membrane, so potassium is given with a glucose and insulin infusion to prevent hypokalaemia.
+3p | mechanism | always | core | pmc12308096 | b39.s2 | Insulin types | include | rapid-acting analogues (such as aspart and lispro), short-acting soluble insulin, intermediate-acting insulin (such as isophane) and long-acting analogues (such as glargine and degludec).
+3p | mechanism | always | core | pmc12308096 | b41.s1-s2 | Mixed (biphasic) insulins | combine | an intermediate-acting insulin with a rapid-acting analogue or soluble human insulin.
+4 | indications | may | core | nhs-insulin | b6.s1-s2 | Insulin | is needed | for life in type 1 diabetes, and may be needed long term in type 2 diabetes when other medicines have not worked.
+5p | indications | always | core | pmc12308096 | b46.s4 | A basal-bolus insulin regimen for type 1 diabetes | combines | a rapid-acting insulin at mealtimes with a longer-acting basal insulin.
+6p,12p | side effects | may | core | nhs-insulin | b48.s1+b68 | Taking too much insulin | can cause | hypoglycaemia, which when severe can cause confusion, seizures and loss of consciousness.
+7p | side effects | may | core | nhs-insulin | b58+b59+b60+b61+b62 | Insulin | may cause | leg swelling (oedema), weight gain, reactions where it is injected, and fatty lumps under the skin.
+7p | side effects | may | core | gov-insulin-amyloidosis | b1+b2 | Injecting any type of insulin | can lead to | deposits of amyloid protein under the skin at the injection site, which interfere with insulin absorption.
+7p,11p | prevention | should | core | gov-insulin-amyloidosis | b19.s1-s2 | People injecting insulin | should be advised to | rotate injection sites within the same body region.
+16 | cautions | should | core | gov-insulin-amyloidosis | b6+b7 | A person injecting insulin into a lumpy area | should contact | their doctor before changing site, because a sudden change may cause hypoglycaemia; glucose needs careful monitoring afterwards.
+8p | cautions | may | core | pmc10887081 | b13.s3-s4 | In renal failure, reduced insulin clearance and less glucose made by the kidney | could lead to | severe hypoglycaemia.
+9p | cautions | may | core | nhs-insulin | b80.s1+b84.s1 | Insulin | can be used | while breastfeeding, and the dose may need to change in pregnancy.
+10 | interactions | may | core | nhs-insulin | b87+b89+b90+b91+b92+b93+b94 | Medicines that may not mix well with insulin | include | other diabetes medicines, some antibiotics such as clarithromycin, beta blockers, oral contraception, some blood pressure medicines such as ramipril, and anabolic steroids.
+8p,13 | cautions | do not | core | nhs-insulin | b24.s1-s2+b25+b26.s1 | Insulin | should not be stopped | unless a doctor says so, even during vomiting or diarrhoea, because glucose can rise and ketones can build up; the dose may need adjusting when unwell.
+17p | mechanism | may | core | pmc12308096 | b71 | A gap in insulin when a variable rate intravenous insulin infusion is started or stopped | may precipitate | fat breakdown and ketone production, so a modified dose of basal insulin is often given alongside it.
+14p | monitoring | always | core | pmc12308096 | b69 | A variable rate intravenous insulin infusion | needs | meticulous, repeated capillary glucose checks and rate changes, otherwise dangerous hypoglycaemia may result.
+14p | differential | do not | core | pmc12308096 | b72.s1-s2 | Sliding scale insulin, meaning subcutaneous soluble insulin given only when glucose is found to be high, | does not provide | good glycaemic control, because it only reacts to raised glucose.
+15 | cautions | must | core | gov-insulin-high-strength | b2+b15 | Some insulin products | have | a higher strength than standard insulin, so staff and patients need to understand the strength to avoid giving the wrong dose.
+11p | monitoring | should | core | nhs-insulin | b63.s2 | Someone using insulin who gets hypo symptoms while driving | should | stop driving.
+12p | management | should | core | nhs-insulin | b71.h+b71+b72 | A suspected severe hypo in someone taking insulin | needs | a 999 call.

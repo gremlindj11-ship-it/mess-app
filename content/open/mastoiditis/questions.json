@@ -1,0 +1,278 @@
+{
+ "topic": "Mastoiditis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mast-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Hospital treatment",
+   "stem": "A 2-year-old boy has had a cold and right ear pain for 5 days. Today his right ear sticks out. Temperature is 38.9°C. The skin behind the ear is red, swollen and tender. The right eardrum is red and bulging. He is alert, with no neck stiffness. He is seen at his GP surgery.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Same-day referral to ENT in hospital",
+     "role": "key",
+     "rows": [
+      14,
+      15,
+      10
+     ]
+    },
+    {
+     "t": "Oral amoxicillin and review later this week",
+     "role": "do not",
+     "rows": [
+      15,
+      20
+     ],
+     "why": "Mastoiditis is treated in hospital, and the main treatment is intravenous antibiotics."
+    },
+    {
+     "t": "Paracetamol and advice to return if worse",
+     "role": "do not",
+     "rows": [
+      26,
+      15
+     ],
+     "why": "Delay can lead to permanent hearing loss or meningitis."
+    },
+    {
+     "t": "Routine referral to the ENT clinic",
+     "role": "do not",
+     "rows": [
+      14,
+      26
+     ],
+     "why": "The hospital is right, but the infection needs quick treatment, so a routine clinic is too slow."
+    },
+    {
+     "t": "Antibiotic ear drops for otitis externa",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      13
+     ],
+     "why": "Otitis externa has a swollen canal and a normal eardrum; his eardrum is red and bulging."
+    }
+   ],
+   "idea": "If a GP thinks someone has mastoiditis, they refer to an ENT specialist at a hospital for further tests."
+  },
+  {
+   "id": "mast-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Look at the eardrum",
+   "stem": "A 9-year-old girl who swims has had severe left ear pain for 3 days. The skin behind the ear is red and tender. Pressing on the tragus is very painful. The ear canal is swollen, with discharge. After gentle suction the eardrum is seen and is normal. Temperature is 37.6°C.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Otitis externa with spreading cellulitis",
+     "role": "key",
+     "rows": [
+      29,
+      13
+     ]
+    },
+    {
+     "t": "Acute mastoiditis",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      10
+     ],
+     "why": "This also causes redness behind the ear, but it comes with signs of acute otitis media; her eardrum is normal."
+    },
+    {
+     "t": "Subperiosteal abscess",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This might show as a fluctuant swelling over the mastoid; hers is not described."
+    },
+    {
+     "t": "Acute otitis media",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      3
+     ],
+     "why": "The eardrum would be abnormal; hers is normal."
+    },
+    {
+     "t": "Cerebral venous sinus thrombosis",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is a rare complication of acute mastoiditis, and she has no sign of that infection."
+    }
+   ],
+   "idea": "Cellulitis around the ear from otitis externa can mimic acute mastoiditis; clues are severe pain over the tragus and pinna, a swollen canal and canal discharge."
+  },
+  {
+   "id": "mast-sba-treat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Hospital treatment",
+   "stem": "A 4-year-old girl is admitted with acute mastoiditis after an ear infection. She has a temperature of 38.6°C, and her left ear is pushed forward. There is no fluctuant swelling. She is alert, with normal neurology. ENT have reviewed her and a cannula is in place.",
+   "task": "What is the most appropriate initial treatment?",
+   "options": [
+    {
+     "t": "Intravenous ceftriaxone and myringotomy",
+     "role": "key",
+     "rows": [
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "t": "Oral antibiotics at home with daily review",
+     "role": "do not",
+     "rows": [
+      20,
+      15
+     ],
+     "why": "Treatment is given in hospital and into a vein at first."
+    },
+    {
+     "t": "Immediate mastoidectomy without antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Mastoidectomy may be needed if antibiotics do not work or the infection gets worse."
+    },
+    {
+     "t": "Antipseudomonal ear drops and analgesia",
+     "role": "do not",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "Pseudomonas often just colonises the outer ear, and drops do not treat the mastoid."
+    },
+    {
+     "t": "Urgent craniotomy and drainage",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Neurosurgery is for intracranial complications; her neurology is normal."
+    }
+   ],
+   "idea": "The main treatment for mastoiditis is intravenous antibiotics; myringotomy should be part of initial treatment in uncomplicated disease."
+  },
+  {
+   "id": "mast-sba-scan",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it spreads",
+   "stem": "A 3-year-old boy is on day 3 of intravenous antibiotics for acute mastoiditis. He still has a temperature of 39.1°C. He is now drowsy, is vomiting and cannot move his right eye outwards. The swelling behind his right ear has not changed.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent contrast brain imaging",
+     "role": "key",
+     "rows": [
+      17,
+      18,
+      27
+     ]
+    },
+    {
+     "t": "Lumbar puncture before any imaging",
+     "role": "do not",
+     "rows": [
+      25,
+      17
+     ],
+     "why": "Meningitis is possible, but an abscess or venous thrombosis must be looked for first."
+    },
+    {
+     "t": "Change to oral antibiotics and discharge",
+     "role": "do not",
+     "rows": [
+      23,
+      25
+     ],
+     "why": "He is getting worse, so he needs a search for complications."
+    },
+    {
+     "t": "Repeat ear swab and wait for results",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Ear swabs can be falsely positive, and waiting delays finding a complication."
+    },
+    {
+     "t": "Continue the same treatment and observe",
+     "role": "do not",
+     "rows": [
+      23,
+      27
+     ],
+     "why": "New neurological signs suggest spread and should not be watched."
+    }
+   ],
+   "idea": "In acute mastoiditis, imaging should be used to look for possible complications and not to confirm the diagnosis."
+  },
+  {
+   "id": "mast-sba-swab",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Look at the eardrum",
+   "stem": "A 5-year-old boy with acute mastoiditis is improving on intravenous ceftriaxone. A swab from his outer ear canal, taken on admission, has grown Pseudomonas aeruginosa. Pus from the middle ear has grown Streptococcus pneumoniae.",
+   "task": "What best explains the result from the ear canal?",
+   "options": [
+    {
+     "t": "Colonisation of the outer ear",
+     "role": "key",
+     "rows": [
+      19,
+      6
+     ]
+    },
+    {
+     "t": "Pseudomonas spread from the mastoid",
+     "role": "do not",
+     "rows": [
+      19,
+      6
+     ],
+     "why": "The middle ear sample shows the cause, which is Streptococcus pneumoniae."
+    },
+    {
+     "t": "Failure of ceftriaxone treatment",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "He is improving, and the swab was taken before treatment."
+    },
+    {
+     "t": "A subperiosteal abscess forming",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This might cause a fluctuant swelling, not a different result from the ear canal."
+    },
+    {
+     "t": "Untreated cellulitis of the outer ear",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This would give a swollen canal with severe pain over the tragus and pinna."
+    }
+   ],
+   "idea": "In acute mastoiditis, organisms should be identified from mastoid or middle ear samples, because Pseudomonas colonises the outer ear and can make ear swabs falsely positive."
+  }
+ ]
+}

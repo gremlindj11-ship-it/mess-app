@@ -1,0 +1,31 @@
+# Myositis: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc9398208, pmc12285909, pmc13548042, nhs-myositis.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | most | core | nhs-myositis | b1.s1+b25 | Myositis | is | a group of rare conditions that cause weak muscles, and most types are autoimmune.
+2,19 | mechanism | always | core | pmc12285909 | b13.s1-s2+b1.s1 | In dermatomyositis, complement damage to muscle capillaries | leads to | poor blood supply and fibre necrosis, seen as symmetrical, subacute weakness.
+3 | clinical features | always | core | nhs-myositis | b2+b3+b4+b5+b6+b7 | The main symptom of myositis | is | muscle weakness, often gradual, with difficulty rising from a chair, climbing stairs, lifting or combing hair.
+3p | clinical features | always | core | pmc12285909 | b3.s1 | Dermatomyositis | combines | subacute proximal muscle weakness with distinctive skin lesions.
+4 | clinical features | always | core | pmc12285909 | b28 | Gottron's papules, violaceous plaques over the knuckles, elbows and knees, and the heliotrope sign, a violaceous upper eyelid rash, | are | highly specific for dermatomyositis.
+4p | clinical features | may | extension | pmc12285909 | b4.s1 | Skin signs of dermatomyositis | may | come before, with or without muscle disease.
+5 | clinical features | may | core | pmc12285909 | b34.s2+b1.s1 | Dysphagia in dermatomyositis | comes from | weak throat and upper oesophageal muscles, and is a risk factor for aspiration pneumonia and malnutrition.
+6 | investigations | always | core | pmc12285909 | b35.s2+b1.s1 | In dermatomyositis, creatine kinase | is | the most sensitive marker of muscle damage and typically rises well above normal in active disease.
+17 | investigations | sometimes | core | pmc12285909 | b35.s4+b1.s1 | A normal or slightly raised creatine kinase | does not exclude | significant weakness in dermatomyositis.
+7 | investigations | should | core | pmc9398208 | b71+b72 | Patients with idiopathic inflammatory myopathy | should be tested for | myositis autoantibodies, which can help with diagnosis and prognosis but do not monitor disease activity.
+7,14 | clinical features | may | core | pmc12285909 | b22.s1-s2 | Anti-synthetase antibodies such as anti-Jo-1 | suggest | a raised risk of interstitial lung disease, non-erosive arthritis, Raynaud's phenomenon and mechanic's hands.
+8 | investigations | always | core | pmc12285909 | b72.s2-s4+b1.s1 | In dermatomyositis, MRI | is the imaging of choice for | muscle involvement, and it guides biopsy to actively inflamed muscle.
+8 | investigations | always | core | pmc12285909 | b74.s1-s3 | Biopsy | is the gold standard in | doubtful dermatomyositis; infiltrate around vessels favours it, whereas polymyositis has infiltrate within the endomysium.
+8p | investigations | may | extension | nhs-myositis | b18+b19+b20+b21+b22+b23 | Specialist tests for myositis | may include | blood tests, MRI, electromyography and muscle biopsy.
+9 | management | should | core | pmc9398208 | b17+b3.s1 | In idiopathic inflammatory myopathy, active muscle inflammation | should be treated at induction with | high-dose glucocorticoids.
+10 | management | should | core | pmc9398208 | b22+b3.s1 | In idiopathic inflammatory myopathy, disease-modifying drugs | should be used to | reduce muscle inflammation, achieve remission and reduce steroid use.
+10p | management | should | extension | pmc9398208 | b24+b25 | In juvenile-onset myositis, high-dose glucocorticoid with methotrexate | should be | first-line treatment in most cases.
+11 | management | should | core | pmc9398208 | b29 | Management of idiopathic inflammatory myopathy | should include | a safe exercise programme led by a specialist physiotherapist or occupational therapist.
+11p | prevention | consider | extension | pmc9398208 | b44+b49.s1 | In dermatomyositis, sun avoidance and regular high-factor sun cream | should be considered | to make flares less likely.
+11p | management | should | core | pmc9398208 | b61+b62.s1 | Adults with idiopathic inflammatory myopathy | should have | a bone health assessment, whether or not they take glucocorticoids.
+12 | management | consider | core | pmc9398208 | b28 | Intravenous immunoglobulin | should be considered for | severe or refractory muscle inflammation.
+5p | management | consider | core | pmc9398208 | b99+b101.s1 | In idiopathic inflammatory myopathy with dysphagia, swallowing assessment with speech and language therapy or gastroenterology | should be | considered.
+13 | complications | should | core | pmc9398208 | b73+b74+b84.s1 | Adult-onset idiopathic inflammatory myopathy is associated with cancer, so the risk | should be considered | in all adults; routine screening is not needed in juvenile-onset disease.
+13 | risk factors | always | core | pmc9398208 | b74.s2+b75+b77+b78+b80+b81 | Older age at onset, dysphagia, skin necrosis, rapid onset and anti-TIF1-gamma antibodies | are | among the risk factors for cancer in adult inflammatory myopathy that call for screening.
+14 | complications | should | core | pmc9398208 | b51+b59.s2-s3 | Interstitial lung disease | should be screened for in | high-risk adults with inflammatory myopathy, using chest X-ray, lung function tests and, where indicated, high-resolution CT.
+15,18 | investigations | should | core | pmc9398208 | b95+b97.s3 | In adults with inflammatory myopathy, cardiac troponin I | should be used | to look for heart involvement, because regenerating skeletal muscle can release troponin T.
+16 | differential | always | core | pmc13548042 | b58.s2 | Complete relief within days of starting a steroid | supports | polymyalgia rheumatica, whereas a delayed or partial response should prompt thought of polymyositis.

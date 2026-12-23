@@ -1,0 +1,335 @@
+{
+ "topic": "Eczema",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "eczema-sba-herpeticum",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When eczema gets infected",
+   "stem": "A 5-year-old girl with atopic eczema has had a fever and a painful rash for two days. It began on her cheeks and has spread quickly to her neck and arms. There are clusters of umbilicated blisters, some now crusted and eroded. Her temperature is 38.9°C.",
+   "task": "What is the most appropriate treatment to start now?",
+   "options": [
+    {
+     "t": "Aciclovir",
+     "role": "key",
+     "rows": [
+      46,
+      44
+     ]
+    },
+    {
+     "t": "A more potent topical steroid",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      44
+     ],
+     "why": "Topical steroids are first-line for eczema itself; this rash suggests herpes simplex infection, which needs an antiviral."
+    },
+    {
+     "t": "Topical tacrolimus",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      44
+     ],
+     "why": "This suits problems such as steroid atrophy or sensitive sites, not a spreading herpes simplex infection."
+    },
+    {
+     "t": "Wet wraps with emollient",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      44
+     ],
+     "why": "Wet wraps may ease a flare; they do not treat herpes simplex infection."
+    },
+    {
+     "t": "A sedating antihistamine",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      46
+     ],
+     "why": "This may help itch and trouble sleeping, but it does not treat the infection and would delay aciclovir."
+    }
+   ],
+   "idea": "In eczema herpeticum, aciclovir is the treatment of choice and should be started promptly."
+  },
+  {
+   "id": "eczema-sba-withdrawal",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When first-line treatment is not enough",
+   "stem": "A 34-year-old woman with atopic eczema of the forearms used a potent steroid cream daily for two years. One week after she stopped it, her arms became intensely red with stinging and burning, and this has spread to her chest, which she never treated. She has no blisters, crusts or pus, and her temperature is normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Topical steroid withdrawal reaction",
+     "role": "key",
+     "rows": [
+      35
+     ]
+    },
+    {
+     "t": "Eczema herpeticum",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      35
+     ],
+     "why": "This typically presents with clusters of umbilicated blisters and fever, which she does not have."
+    },
+    {
+     "t": "Bacterial infection of her eczema",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      35
+     ],
+     "why": "Crusts, leaking fluid, pus or a high temperature would point to infection; she has none of these."
+    },
+    {
+     "t": "Cushing's syndrome from absorbed steroid",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      35
+     ],
+     "why": "This is a very rare effect of using topical steroids; burning redness that follows stopping them fits withdrawal."
+    },
+    {
+     "t": "Varicose eczema",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      35
+     ],
+     "why": "Varicose eczema affects the lower legs."
+    }
+   ],
+   "idea": "After long-term use of moderate or stronger potency topical steroids, withdrawal reactions can include intense redness, stinging and burning that spreads beyond the area first treated."
+  },
+  {
+   "id": "eczema-sba-diagnosis",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A 3-year-old boy has had itchy, dry skin in the creases of his elbows and knees for a year, with flare-ups and better spells. His mother has asthma. He is well, and there are patches of dry, scaly, scratched skin in both elbow creases. His parents ask how the diagnosis will be confirmed.",
+   "task": "What is needed to make the diagnosis?",
+   "options": [
+    {
+     "t": "History and examination alone",
+     "role": "key",
+     "rows": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "Total serum IgE level",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      17
+     ],
+     "why": "IgE is raised in one type of atopic dermatitis but typically normal in the other, and no laboratory test is conclusive."
+    },
+    {
+     "t": "Skin biopsy",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      17
+     ],
+     "why": "A biopsy may be needed in atypical cases to rule out similar conditions; this picture is typical."
+    },
+    {
+     "t": "Filaggrin gene testing",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      17
+     ],
+     "why": "A filaggrin mutation is a major risk factor, but the diagnosis is clinical."
+    },
+    {
+     "t": "Viral PCR from the skin",
+     "role": "elsewhere",
+     "rows": [
+      45,
+      17
+     ],
+     "why": "PCR helps when eczema herpeticum is uncertain; he has no blisters or fever."
+    }
+   ],
+   "idea": "Atopic dermatitis is a clinical diagnosis, with no conclusive laboratory test."
+  },
+  {
+   "id": "eczema-sba-tacrolimus",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When first-line treatment is not enough",
+   "stem": "A 27-year-old man has moderate atopic eczema limited to his face and the folds of his neck. He uses a fragrance-free emollient every day. After many months of topical steroids to these areas the skin is thin, but the eczema comes back whenever he stops.",
+   "task": "Which treatment is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Topical tacrolimus",
+     "role": "key",
+     "rows": [
+      36
+     ]
+    },
+    {
+     "t": "Topical clobetasol",
+     "role": "do not",
+     "rows": [
+      32,
+      33,
+      34
+     ],
+     "why": "Clobetasol is very potent; low-potency steroids are recommended for the face and neck, and his skin is already thin."
+    },
+    {
+     "t": "Oral ciclosporin",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      36
+     ],
+     "why": "Systemic immunosuppressants are for treatment-resistant or severe disease when standard treatments fail; his is moderate and limited."
+    },
+    {
+     "t": "Ultraviolet B phototherapy",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      36
+     ],
+     "why": "This is recommended for severe disease that does not respond to topical steroids; his is moderate and limited."
+    },
+    {
+     "t": "Aqueous cream",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Aqueous cream can irritate the skin and make eczema worse."
+    }
+   ],
+   "idea": "Topical calcineurin inhibitors such as tacrolimus are recommended for prolonged steroid use, steroid atrophy and sensitive areas such as the face and skin folds."
+  },
+  {
+   "id": "eczema-sba-infection",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A leaky skin barrier",
+   "stem": "A 7-year-old boy with atopic eczema has had several bacterial skin infections this year. He uses emollients regularly and a mild topical steroid for flares. He is otherwise healthy and growing well. A student asks why children with atopic eczema are prone to skin infections.",
+   "task": "Which mechanism best explains this?",
+   "options": [
+    {
+     "t": "Reduced antimicrobial peptides in the skin",
+     "role": "key",
+     "rows": [
+      10,
+      8
+     ]
+    },
+    {
+     "t": "Adrenal suppression from topical steroids",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      10
+     ],
+     "why": "This is a rare effect linked to amount, potency and duration of use; he uses a mild steroid for flares and is well."
+    },
+    {
+     "t": "Increased pressure in the skin's veins",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      10
+     ],
+     "why": "Raised pressure in the leg veins usually causes varicose eczema of the lower legs."
+    },
+    {
+     "t": "Mast cell activation by allergens",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "Mast cell activation leads to itch and other acute symptoms, rather than loss of defence against bacteria."
+    },
+    {
+     "t": "Regular use of emollients",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      8
+     ],
+     "why": "Emollients help maintain skin moisture and reduce severity; the weakened barrier lets bacteria in."
+    }
+   ],
+   "idea": "In atopic dermatitis, IL-4 and IL-13 reduce antimicrobial peptide expression and skin barrier function, which predisposes to skin infections."
+  },
+  {
+   "id": "eczema-sba-contact",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A 24-year-old trainee hairdresser has a three-month history of itchy, dry, cracked skin on both hands. It gets worse within a day of each shift and clears when she is on holiday. She had no skin problems as a child, and nobody in her family has eczema, asthma or hay fever. The rest of her skin is normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Contact dermatitis",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Atopic eczema",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      16,
+      23
+     ],
+     "why": "This usually starts in babies and young children and is more likely with a family history of atopy; the link with work points to a contact cause."
+    },
+    {
+     "t": "Eczema herpeticum",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      23
+     ],
+     "why": "This typically presents with clusters of umbilicated blisters, fever and rapid progression."
+    },
+    {
+     "t": "Varicose eczema",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "This affects the lower legs, not the hands."
+    },
+    {
+     "t": "Impetigo",
+     "role": "elsewhere",
+     "rows": [
+      48,
+      23
+     ],
+     "why": "Impetigo is marked by honey-coloured crusts."
+    }
+   ],
+   "idea": "Contact dermatitis is triggered by contact with a particular substance, usually appears within a few hours or days of exposure, and most commonly affects the hands and face."
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+  "topic": "Insulin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how insulin lowers glucose and potassium, the types and regimens, hypoglycaemia and injection site problems, interactions, and why insulin is not stopped in illness.",
+  "not_covered": "The gaps list doses, treating a mild hypo, timing around meals and blood glucose targets.",
+  "idea": "Insulin moves glucose into cells and holds back fat breakdown: too much causes hypoglycaemia, and going without it lets glucose and ketones build up.",
+  "idea_rows": [
+    2,
+    3,
+    9,
+    17
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Insulin moves glucose from the blood into cells.",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Binding to its receptor in muscle cells moves glucose transporters to the cell membrane, so glucose enters and blood glucose falls."
+        },
+        {
+          "row": 3,
+          "short": "In fat tissue, it stimulates glucose uptake and triglyceride synthesis, and suppresses the breakdown of triglyceride."
+        },
+        {
+          "row": 4,
+          "short": "It stimulates the sodium-potassium pump, so potassium is given with a glucose and insulin infusion to prevent hypokalaemia."
+        }
+      ]
+    },
+    {
+      "h": "Types and uses",
+      "bridge": "Type 1 diabetes needs insulin for life.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "In type 2 diabetes, it may be needed long term when other medicines have not worked."
+        },
+        {
+          "row": 5,
+          "short": "Types include rapid-acting analogues (aspart, lispro), short-acting soluble, intermediate-acting (isophane) and long-acting analogues (glargine, degludec)."
+        },
+        {
+          "row": 6,
+          "short": "Mixed insulins combine an intermediate-acting insulin with a rapid-acting analogue or soluble human insulin."
+        },
+        {
+          "row": 8,
+          "short": "A basal-bolus regimen combines rapid-acting insulin at mealtimes with a longer-acting basal insulin."
+        }
+      ]
+    },
+    {
+      "h": "Side effects and why",
+      "bridge": "Too much insulin can cause hypoglycaemia.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Severe hypoglycaemia can cause confusion, seizures and loss of consciousness."
+        },
+        {
+          "row": 23,
+          "short": "A suspected severe hypo needs emergency help."
+        },
+        {
+          "row": 10,
+          "short": "Other possible effects: leg swelling, weight gain, injection site reactions and fatty lumps under the skin."
+        },
+        {
+          "row": 11,
+          "short": "Any type of insulin can lead to amyloid deposits at the injection site, which interfere with absorption."
+        },
+        {
+          "row": 12,
+          "short": "People injecting insulin should be advised to rotate sites within the same body region."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Some changes make the same insulin dose act more strongly.",
+      "pts": [
+        {
+          "row": 13,
+          "short": "A sudden move away from a lumpy injection site may cause hypoglycaemia, so the doctor should be contacted first and glucose monitored carefully afterwards."
+        },
+        {
+          "row": 14,
+          "short": "In renal failure, reduced insulin clearance and less glucose made by the kidney could lead to severe hypoglycaemia."
+        },
+        {
+          "row": 16,
+          "short": "May not mix well with other diabetes medicines, some antibiotics, beta blockers, oral contraception, some blood pressure medicines and anabolic steroids."
+        },
+        {
+          "row": 15,
+          "short": "It can be used while breastfeeding, and the dose may need to change in pregnancy."
+        },
+        {
+          "row": 21,
+          "short": "Some products have a higher strength than standard insulin, so staff and patients need to understand the strength to avoid a wrong dose."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and stopping",
+      "bridge": "Insulin should not be stopped unless a doctor says so.",
+      "pts": [
+        {
+          "row": 17,
+          "short": "This applies even with vomiting or diarrhoea: glucose can rise and ketones can build up. The dose may need adjusting in illness."
+        },
+        {
+          "row": 18,
+          "short": "A gap in insulin around a variable rate infusion may precipitate ketone production, so a modified basal dose is often given alongside."
+        },
+        {
+          "row": 19,
+          "short": "A variable rate infusion needs meticulous, repeated capillary glucose checks, otherwise dangerous hypoglycaemia may result."
+        },
+        {
+          "row": 20,
+          "short": "Sliding scale insulin, given only when glucose is found to be high, does not provide good control."
+        },
+        {
+          "row": 22,
+          "short": "Someone who gets hypo symptoms while driving should stop driving."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Insulin",
+          "url": "https://www.nhs.uk/medicines/insulin/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Insulin should not be stopped during vomiting or diarrhoea unless a doctor says so.",
+    "A sudden move away from a lumpy injection site may cause hypoglycaemia.",
+    "Potassium is given with a glucose and insulin infusion to prevent hypokalaemia."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Insulin doses and blood glucose targets"
+    },
+    {
+      "t": "How to treat a mild hypo"
+    },
+    {
+      "t": "How long before a meal each insulin is given"
+    },
+    {
+      "t": "How to adjust doses for exercise"
+    }
+  ]
+}

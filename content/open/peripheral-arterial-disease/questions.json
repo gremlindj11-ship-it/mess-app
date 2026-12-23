@@ -1,0 +1,692 @@
+{
+ "topic": "Peripheral arterial disease",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "pad-fatty-deposits",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why blood flow falls",
+   "stem": "A person with peripheral arterial disease is told they have fatty deposits in their arteries.",
+   "task": "How can the deposits affect blood flow to the legs?",
+   "options": [
+    {
+     "t": "They narrow or block arteries and restrict flow",
+     "role": "key",
+     "rows": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "They widen arteries and increase flow to the legs",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Atherosclerotic deposits narrow or block arteries and can restrict blood flow to the legs."
+    },
+    {
+     "t": "They narrow arteries but leave flow to the legs unchanged",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Narrowing or blockage caused by fatty deposits restricts blood flow to the legs."
+    }
+   ],
+   "idea": "Atherosclerosis is the build-up of fatty deposits that narrow or block arteries and restrict blood flow to the legs."
+  },
+  {
+   "id": "pad-claudication-pattern",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How leg symptoms differ",
+   "stem": "A woman has leg pain when walking. It goes away a few minutes after she stops to rest.",
+   "task": "Which presentation fits this pattern?",
+   "options": [
+    {
+     "t": "Intermittent claudication",
+     "role": "key",
+     "rows": [
+      4,
+      5,
+      10
+     ]
+    },
+    {
+     "t": "Chronic limb-threatening ischaemia",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      10
+     ],
+     "why": "Chronic limb-threatening ischaemia refers to rest pain, ulceration or necrosis. This pain goes away with rest."
+    },
+    {
+     "t": "Asymptomatic peripheral arterial disease",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      5,
+      10
+     ],
+     "why": "Peripheral arterial disease can be asymptomatic, but this patient has leg pain on walking that improves with rest."
+    }
+   ],
+   "idea": "Exercise-related leg pain in intermittent claudication reflects insufficient oxygen supply to the muscles. The pain improves with rest."
+  },
+  {
+   "id": "pad-rest-pain-and-ulcer",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How leg symptoms differ",
+   "stem": "A patient with peripheral arterial disease now has leg pain at rest and a non-healing foot ulcer.",
+   "task": "Which category fits these findings?",
+   "options": [
+    {
+     "t": "Chronic limb-threatening ischaemia",
+     "role": "key",
+     "rows": [
+      7,
+      10
+     ]
+    },
+    {
+     "t": "Intermittent claudication",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      10
+     ],
+     "why": "Intermittent claudication causes pain on walking that eases with rest. Rest pain and ulceration fit chronic limb-threatening ischaemia."
+    },
+    {
+     "t": "Asymptomatic peripheral arterial disease",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      10
+     ],
+     "why": "Asymptomatic disease has no symptoms. Rest pain and ulceration fit chronic limb-threatening ischaemia."
+    }
+   ],
+   "idea": "Chronic limb-threatening ischaemia is the term for peripheral arterial disease with rest pain, ulceration or necrosis."
+  },
+  {
+   "id": "pad-abpi-purpose",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How PAD is assessed",
+   "stem": "A GP suspects peripheral arterial disease in someone with leg pain on walking. The GP wants to compare pressures in the arms and ankles.",
+   "task": "Which test is used for this purpose?",
+   "options": [
+    {
+     "t": "An ankle brachial pressure index test",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "A blood test as part of the assessment",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Blood tests may be arranged during assessment. The ankle brachial pressure index test assesses blood pressure and flow in the arms and ankles."
+    },
+    {
+     "t": "An examination of the legs alone",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Examining the legs is part of assessment. Comparing arm and ankle pressures is the role of the ankle brachial pressure index test."
+    }
+   ],
+   "idea": "The ankle brachial pressure index test may be used to assess pressure and blood flow in the arms and ankles when peripheral arterial disease is suspected."
+  },
+  {
+   "id": "pad-smoking-advice",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What treatment can involve",
+   "stem": "A man with peripheral arterial disease smokes and asks what this means for his leg symptoms.",
+   "task": "Which advice applies to him?",
+   "options": [
+    {
+     "t": "Avoid smoking because it can worsen the symptoms",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Continue smoking because it leaves leg symptoms unchanged",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Smoking can worsen symptoms in people with peripheral arterial disease."
+    },
+    {
+     "t": "Avoid smoking only once the pain starts to occur at rest",
+     "role": "do not",
+     "rows": [
+      6,
+      11
+     ],
+     "why": "Rest pain may develop if the disease worsens. The advice to avoid smoking already applies after diagnosis, without waiting for rest pain."
+    }
+   ],
+   "idea": "Smoking can worsen peripheral arterial disease symptoms. People with a diagnosis should avoid smoking."
+  },
+  {
+   "id": "pad-exercise-programme",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What treatment can involve",
+   "stem": "A person with peripheral arterial disease discusses an exercise programme with the care team.",
+   "task": "How might the programme be carried out?",
+   "options": [
+    {
+     "t": "With professional help or on their own, where possible",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Only with professional supervision",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "An exercise programme can be done with professional help, but it may also be possible to do it independently."
+    },
+    {
+     "t": "Independently, with no role for professional help",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "A healthcare professional can help with an exercise programme. Some people may be able to do it on their own."
+    }
+   ],
+   "idea": "An exercise programme may be part of treatment. It can be done with help from a healthcare professional or, where possible, independently."
+  },
+  {
+   "id": "pad-surgery-purpose",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What treatment can involve",
+   "stem": "A specialist discusses an operation to widen a narrowed artery in a person with peripheral arterial disease.",
+   "task": "What is the aim of this procedure?",
+   "options": [
+    {
+     "t": "Improve blood flow to the affected leg",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Remove the affected leg to address severe pain",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Amputation may be needed for severe pain when other treatments have not helped. Widening or unblocking an artery aims to improve blood flow."
+    },
+    {
+     "t": "Address the higher risk of heart attack and stroke directly",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      16
+     ],
+     "why": "Peripheral arterial disease carries a higher risk of heart attack and stroke. The operation described here aims to improve blood flow to the leg."
+    }
+   ],
+   "idea": "Surgery that widens or unblocks arteries may be offered to improve blood flow to the legs."
+  },
+  {
+   "id": "pad-gangrene-complication",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What treatment can involve",
+   "stem": "A patient with peripheral arterial disease asks which development might mean a leg needs to be amputated.",
+   "task": "Which finding can have this consequence?",
+   "options": [
+    {
+     "t": "Gangrene in the affected leg",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Walking pain that settles with rest",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      14,
+      15
+     ],
+     "why": "Pain on walking that settles with rest is intermittent claudication. Gangrene may mean the leg needs amputation."
+    },
+    {
+     "t": "Peripheral arterial disease without symptoms",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      14,
+      15
+     ],
+     "why": "Peripheral arterial disease can have no symptoms. Gangrene, as a complication in the leg, can lead to amputation."
+    }
+   ],
+   "idea": "Ulceration and gangrene are possible complications of peripheral arterial disease and may mean the affected leg needs amputation."
+  },
+  {
+   "id": "pad-asymptomatic-systemic-risk",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Why risks extend beyond leg pain",
+   "stem": "A person with peripheral arterial disease has no leg symptoms and asks about their future risks.",
+   "task": "Which explanation should they receive?",
+   "options": [
+    {
+     "t": "Risk is higher for leg ischaemia as well as heart attack and stroke",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Risk is higher for leg ischaemia but unchanged for heart attack and stroke",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Even without symptoms, peripheral arterial disease carries increased local and systemic risks, including heart attack and stroke."
+    },
+    {
+     "t": "Risk of local and systemic events increases only once symptoms appear",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Increased risk of local ischaemic events and systemic complications is also reported in people with asymptomatic disease."
+    }
+   ],
+   "idea": "Even in asymptomatic peripheral arterial disease, local ischaemic events, heart attack, stroke and increased mortality are reported risks."
+  },
+  {
+   "id": "pad-diabetes-amputation-risk",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Why risks extend beyond leg pain",
+   "stem": "A clinician considers UK findings in patients with peripheral arterial disease, comparing people with and without diabetes who have similar histories of smoking, ischaemic heart disease and high cholesterol.",
+   "task": "How did amputation risk compare in the group with diabetes?",
+   "options": [
+    {
+     "t": "It was higher",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "It was similar",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "The group with diabetes had five times the risk of amputation compared with the group without diabetes."
+    },
+    {
+     "t": "It was lower",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Amputation risk was found to be higher in the group with diabetes."
+    }
+   ],
+   "idea": "In the UK comparison, patients with diabetes had five times the amputation risk of those without diabetes who had similar histories of smoking, ischaemic heart disease and high cholesterol."
+  },
+  {
+   "id": "pad-sba-toepressure",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How PAD is assessed",
+   "stem": "A 69-year-old man with type 2 diabetes for 24 years and chronic kidney disease has right calf pain on walking 100 metres that settles with rest. His foot pulses are not palpable and the foot is cool. The skin is intact. The ankle brachial pressure index is 1.45 on the right.",
+   "task": "Which measurement would best show whether his leg blood supply is reduced?",
+   "options": [
+    {
+     "t": "Absolute toe pressure",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Repeat ankle pressure at rest",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      8
+     ],
+     "why": "His arteries are likely to be calcified, so a repeat ankle pressure would be falsely high again."
+    },
+    {
+     "t": "Capillary blood glucose",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      20
+     ],
+     "why": "Diabetes is a risk factor, but his glucose does not show how well the foot is supplied with blood."
+    },
+    {
+     "t": "Plain X-ray of the foot",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      20
+     ],
+     "why": "This is used when deep infection is suspected. His skin is intact and he has no sign of infection."
+    },
+    {
+     "t": "Blood pressure in both arms",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      20
+     ],
+     "why": "Arm pressure is part of the ankle brachial index. It would not correct a falsely high ankle reading."
+    }
+   ],
+   "idea": "In diabetes or chronic kidney disease, calcified arteries can make ankle pressures falsely high, so toe pressure is preferable."
+  },
+  {
+   "id": "pad-sba-antiplatelet",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Why risks extend beyond leg pain",
+   "stem": "A 66-year-old woman has had calf pain on walking for six months. Her ankle brachial pressure index is 0.7. She has stopped smoking, takes ramipril for hypertension and is joining a supervised exercise programme. She is in sinus rhythm. Her bleeding risk is judged to be raised and her risk of further ischaemic events low.",
+   "task": "Which medicines should be added to reduce her cardiovascular risk?",
+   "options": [
+    {
+     "t": "Clopidogrel and atorvastatin",
+     "role": "key",
+     "rows": [
+      22,
+      24
+     ]
+    },
+    {
+     "t": "Aspirin, rivaroxaban and atorvastatin",
+     "role": "do not",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "Low-dose rivaroxaban with aspirin is considered when bleeding risk is lower and ischaemic risk is higher. Hers are the other way round."
+    },
+    {
+     "t": "Apixaban and atorvastatin",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      22
+     ],
+     "why": "Full-dose anticoagulation is offered to people with atrial fibrillation and embolism. She is in sinus rhythm."
+    },
+    {
+     "t": "Clopidogrel without a statin",
+     "role": "do not",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "The antiplatelet is right, but a statin is recommended for everyone with peripheral artery disease."
+    },
+    {
+     "t": "Atorvastatin without an antiplatelet",
+     "role": "do not",
+     "rows": [
+      22,
+      24
+     ],
+     "why": "The statin is right, but her disease is symptomatic, so single-agent clopidogrel is also recommended."
+    }
+   ],
+   "idea": "Symptomatic peripheral artery disease is treated with clopidogrel as first-line antithrombotic and a statin."
+  },
+  {
+   "id": "pad-sba-acutelimb",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How leg symptoms differ",
+   "stem": "A 77-year-old woman sees her GP with severe pain in her left leg that began suddenly three hours ago. Her pulse is irregularly irregular. The leg is pale and cold below the knee with no palpable pulses. She cannot feel light touch on the foot or move her toes. The right leg is normal.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Refer to vascular surgery immediately",
+     "role": "key",
+     "rows": [
+      35,
+      33
+     ]
+    },
+    {
+     "t": "Arrange a duplex scan for tomorrow",
+     "role": "do not",
+     "rows": [
+      35,
+      33
+     ],
+     "why": "Waiting for imaging delays treatment and could lead to loss of the limb."
+    },
+    {
+     "t": "Start clopidogrel and review next week",
+     "role": "do not",
+     "rows": [
+      22,
+      33
+     ],
+     "why": "Clopidogrel is long-term treatment for symptomatic disease. Lost sensation and movement mean the limb needs revascularisation now."
+    },
+    {
+     "t": "Refer for a supervised exercise programme",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      32
+     ],
+     "why": "Exercise helps intermittent claudication. This is a sudden loss of blood supply."
+    },
+    {
+     "t": "Assess for a deep vein thrombosis first",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      33
+     ],
+     "why": "A thrombosis can cause similar symptoms, but sudden pain with absent pulses, pallor and loss of movement points to arterial occlusion."
+    }
+   ],
+   "idea": "A GP who diagnoses acute limb ischaemia must refer to a vascular surgeon immediately, without arranging imaging first."
+  },
+  {
+   "id": "pad-sba-embolus",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why blood flow falls",
+   "stem": "A 71-year-old man has sudden severe pain in his right leg, which is cold and pale. The femoral pulse is present but the popliteal and foot pulses are absent. All pulses in the left leg are normal. He has never had pain on walking. His pulse is 112 beats per minute and irregularly irregular.",
+   "task": "Which process is the most likely cause?",
+   "options": [
+    {
+     "t": "Embolism from the heart",
+     "role": "key",
+     "rows": [
+      36,
+      32
+     ]
+    },
+    {
+     "t": "Steady growth of a fatty plaque",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      5
+     ],
+     "why": "This usually causes pain on walking first. He had no earlier symptoms and the other leg has normal pulses."
+    },
+    {
+     "t": "Calcification below the knee",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      30
+     ],
+     "why": "This is linked with diabetes and affects pressure readings. It does not suddenly stop blood flow."
+    },
+    {
+     "t": "Thrombosis in the deep veins",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      32
+     ],
+     "why": "This can resemble acute limb ischaemia, but it does not explain absent popliteal and foot pulses."
+    },
+    {
+     "t": "Compression of a spinal nerve",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      32
+     ],
+     "why": "Neurological problems can cause similar symptoms, but do not make a leg cold, pale and pulseless."
+    }
+   ],
+   "idea": "Atrial fibrillation is the most common cause of peripheral arterial embolism, which can cause acute limb ischaemia."
+  },
+  {
+   "id": "pad-sba-clti",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What treatment can involve",
+   "stem": "A 74-year-old man with diabetes has had burning pain in his left foot every night for five weeks. He hangs the foot out of bed for relief. There is a dry black patch on the tip of his second toe and the foot pulses are absent. The toe pressure is very low. He takes clopidogrel and atorvastatin and remains active.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent revascularisation assessment",
+     "role": "key",
+     "rows": [
+      28,
+      29
+     ]
+    },
+    {
+     "t": "Supervised exercise programme",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      28
+     ],
+     "why": "Exercise helps claudication, but has no role in chronic limb-threatening ischaemia until after revascularisation."
+    },
+    {
+     "t": "Stronger pain relief and routine review",
+     "role": "do not",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "Pain relief is needed, but delay may lead to a worse outcome, including major amputation."
+    },
+    {
+     "t": "Major amputation below the knee",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      28
+     ],
+     "why": "This may be needed if other treatment fails. Revascularisation should be considered first."
+    },
+    {
+     "t": "Low-dose rivaroxaban with aspirin",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      28
+     ],
+     "why": "This may reduce later ischaemic events in some people. It does not restore the blood supply he needs now."
+    }
+   ],
+   "idea": "Everyone with chronic limb-threatening ischaemia should be considered for surgical or endovascular revascularisation, and delay risks amputation."
+  },
+  {
+   "id": "pad-sba-claudication",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "What treatment can involve",
+   "stem": "A 63-year-old postman has had left calf pain on walking for 14 months. He stopped smoking a year ago and takes clopidogrel and atorvastatin. He completed a supervised exercise programme, but still has to stop every 80 metres and cannot do his round. He has no pain at rest and no skin changes.",
+   "task": "What now makes it reasonable to consider revascularisation?",
+   "options": [
+    {
+     "t": "Limiting symptoms despite full treatment",
+     "role": "key",
+     "rows": [
+      27,
+      25
+     ]
+    },
+    {
+     "t": "Presence of calf pain that settles with rest",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      27
+     ],
+     "why": "This is typical claudication. Exercise and medical treatment come before revascularisation is considered."
+    },
+    {
+     "t": "Raised risk of heart attack and stroke",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      24
+     ],
+     "why": "This risk is treated with medicines such as statins. It is not the reason to open the leg arteries."
+    },
+    {
+     "t": "Past smoking as a major risk factor",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      27
+     ],
+     "why": "Smoking is a risk factor for the disease. It does not decide when to intervene."
+    },
+    {
+     "t": "Likely progression to loss of the limb",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "Threat to the limb is shown by rest pain or tissue loss, and he has neither."
+    }
+   ],
+   "idea": "Revascularisation may be considered for claudication that limits life and has not improved with medical and exercise treatment."
+  }
+ ]
+}

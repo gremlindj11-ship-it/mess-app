@@ -1,0 +1,212 @@
+{
+ "topic": "Insulin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "insulin-sba-lump",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 58-year-old man with type 2 diabetes has injected insulin into the same area of his abdomen for years. The skin there is lumpy, and his dose has been raised several times. Last week he began using his thigh instead, with the same pen and dose. He now has repeated hypoglycaemia. His kidney function is normal.",
+   "task": "What best explains the hypoglycaemia?",
+   "options": [
+    {
+     "t": "Better absorption from the new site",
+     "role": "key",
+     "rows": [
+      13,
+      11
+     ]
+    },
+    {
+     "t": "Slower clearance by the kidneys",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This can cause severe hypoglycaemia in renal failure, but his kidney function is normal."
+    },
+    {
+     "t": "A stronger insulin product",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Higher strength products can cause dose errors, but he is using the same pen."
+    },
+    {
+     "t": "Amyloid deposits in the thigh",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Deposits interfere with absorption, so they would not make the same dose act more strongly."
+    },
+    {
+     "t": "Missed doses of basal insulin",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Going without insulin lets glucose rise; it does not lower it."
+    }
+   ],
+   "idea": "A sudden change from a lumpy injection site to a healthy one may cause hypoglycaemia."
+  },
+  {
+   "id": "insulin-sba-sick",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 24-year-old woman with type 1 diabetes phones for advice. She has been vomiting since last night and is eating very little. She takes long-acting insulin at night and rapid-acting insulin with meals, and wonders whether to miss her insulin until she is better.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Continue insulin, with help to adjust the dose",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Stop insulin until she is eating again",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Without insulin, glucose can rise and ketones can build up, even when little is eaten."
+    },
+    {
+     "t": "Stop the long-acting insulin only",
+     "role": "do not",
+     "rows": [
+      17,
+      7
+     ],
+     "why": "Type 1 diabetes needs insulin for life; stopping it in illness risks high glucose and ketones."
+    },
+    {
+     "t": "Inject only when her glucose is high",
+     "role": "do not",
+     "rows": [
+      20,
+      17
+     ],
+     "why": "Giving insulin only in reaction to high glucose does not provide good control."
+    },
+    {
+     "t": "Continue insulin and stop checking glucose",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "The dose may need adjusting when unwell, which cannot be done safely without checks."
+    }
+   ],
+   "idea": "Insulin should not be stopped during vomiting unless a doctor says so, because glucose can rise and ketones can build up."
+  },
+  {
+   "id": "insulin-sba-potassium",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 45-year-old man with type 1 diabetes is fasting for surgery. He is given intravenous soluble insulin and glucose, but potassium is left out of the fluid by mistake. By evening his potassium has fallen from 4.2 to 2.9 mmol/L (normal 3.5 to 5.3). He has not vomited.",
+   "task": "Which action of insulin best explains the fall in potassium?",
+   "options": [
+    {
+     "t": "Stimulating the Na+/K+-ATPase",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Moving GLUT4 to the cell membrane",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "This moves glucose into muscle cells; it is not how potassium enters cells."
+    },
+    {
+     "t": "Suppressing triglyceride breakdown",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This is an action of insulin in fat tissue and does not explain a low potassium."
+    },
+    {
+     "t": "Increasing triglyceride synthesis",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This is an action of insulin in fat tissue and does not explain a low potassium."
+    },
+    {
+     "t": "Increasing glucose uptake by fat",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This helps lower glucose; potassium falls because of the Na+/K+-ATPase."
+    }
+   ],
+   "idea": "Insulin stimulates the sodium-potassium pump, so potassium is given with an insulin and glucose infusion to prevent hypokalaemia."
+  },
+  {
+   "id": "insulin-sba-sliding",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 36-year-old woman with type 1 diabetes is recovering on a surgical ward and is now eating normal meals. Her chart shows subcutaneous soluble insulin prescribed only when her glucose is found to be high. Her readings swing widely and are often raised. She is not ketotic.",
+   "task": "What is the most appropriate insulin plan?",
+   "options": [
+    {
+     "t": "Basal insulin plus rapid-acting insulin at meals",
+     "role": "key",
+     "rows": [
+      8,
+      20
+     ]
+    },
+    {
+     "t": "Larger soluble doses when glucose is high",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "This still only reacts to raised glucose, so it does not provide good control."
+    },
+    {
+     "t": "Soluble insulin only when ketones appear",
+     "role": "do not",
+     "rows": [
+      17,
+      20
+     ],
+     "why": "Leaving type 1 diabetes without insulin lets glucose and ketones build up."
+    },
+    {
+     "t": "Long-acting insulin at every meal",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "The mealtime dose is the rapid-acting one; long-acting insulin is the basal part."
+    },
+    {
+     "t": "Rapid-acting insulin at bedtime only",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Rapid-acting insulin is given at mealtimes, and a longer-acting insulin covers the background."
+    }
+   ],
+   "idea": "Sliding scale insulin only reacts to raised glucose; a basal-bolus regimen combines mealtime rapid-acting insulin with a longer-acting basal insulin."
+  }
+ ]
+}
