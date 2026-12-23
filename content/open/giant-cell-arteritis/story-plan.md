@@ -18,4 +18,4 @@ Rewritten by Claude on 23 Dec 2026 as the pilot for "One question runs through t
 
 **Hook:** row 13 hooks onto Addison's disease row 14, the other place Mess teaches that steroids are not stopped suddenly.
 
-**Statements not used:** 3 and 17 (held), 22, 26, 28 and 32.
+**Statements not used:** 3 and 17 (held), 22, 26 (the second reader wanted its figure) and 32.
