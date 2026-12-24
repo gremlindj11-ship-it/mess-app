@@ -1,0 +1,242 @@
+{
+  "topic": "Meniere's disease",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the typical attack, audiometry, MRI, acute treatment, betahistine, injections, support, driving and look-alikes.",
+  "not_covered": "The gaps list doses, diuretics, diet and which operation to choose.",
+  "idea": "Vertigo, a full ear, tinnitus and hearing that dips, all in attacks. Each attack passes, but over time the hearing may slowly go.",
+  "idea_rows": [
+    6,
+    9
+  ],
+  "predict": {
+    "q": "An attack of Ménière's vertigo has settled. Should they carry on with the vestibular suppressant?",
+    "opts": [
+      "No, not for long",
+      "Yes, to prevent the next attack",
+      "Yes, until the hearing is back to normal"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "Vestibular suppressants should not be continued for long after an attack, because they can delay the brain's compensation.",
+    "rows": [
+      17
+    ]
+  },
+  "explain": {
+    "q": "How do you treat an attack of Ménière's, and what do you do afterwards?",
+    "check": [
+      "A vestibular suppressant, such as an antihistamine, and an antiemetic",
+      "Stop them soon, because they can delay the brain's compensation"
+    ],
+    "rows": [
+      16,
+      17
+    ]
+  },
+  "steps": [
+    {
+      "h": "What is an attack like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Vertigo from nowhere, with tinnitus, a full ear and hearing loss that comes and goes, usually in one ear."
+        },
+        {
+          "row": 7,
+          "short": "It can bring nausea, vomiting, loss of balance, and pressure or pain deep in the ear."
+        },
+        {
+          "row": 8,
+          "short": "A definite diagnosis needs repeated attacks, each lasting from minutes to hours."
+        },
+        {
+          "row": 9,
+          "short": "Over time the hearing may slowly get worse, and the tinnitus may become constant."
+        },
+        {
+          "row": 10,
+          "short": "Both ears at the start is rare, but the second can follow."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "Onset is typically between the third and fifth decades of life, with a slight female predominance."
+        }
+      ]
+    },
+    {
+      "h": "What else could it be?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Vestibular migraine is the main alternative. It doesn't usually cause low-frequency hearing loss."
+        },
+        {
+          "row": 30,
+          "short": "Vestibular neuritis or labyrinthitis has an acute onset, with a single episode lasting several days."
+        },
+        {
+          "row": 28,
+          "short": "Vertigo with a drooping face, weak arms or slurred speech needs emergency care: think stroke."
+        },
+        {
+          "row": 14,
+          "short": "Hearing loss on one side: MRI, to exclude a vestibular schwannoma."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Mainly from the history: there is no gold-standard test."
+        },
+        {
+          "row": 12,
+          "short": "For a definite diagnosis, audiometry must show low- to mid-frequency sensorineural loss."
+        },
+        {
+          "row": 13,
+          "short": "Repeat the audiometry, to catch the hearing going up and down."
+        },
+        {
+          "row": 15,
+          "short": "If a GP suspects it, they should refer to a specialist."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat an attack?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 16,
+          "short": "A vestibular suppressant, such as an antihistamine, and an antiemetic."
+        },
+        {
+          "row": 17,
+          "short": "They should not be continued for long: they can delay the brain's compensation."
+        }
+      ]
+    },
+    {
+      "h": "How do you prevent the next one?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Betahistine may be used, although the evidence is limited."
+        },
+        {
+          "row": 20,
+          "short": "Less salt and caffeine is commonly advised, but good studies are lacking."
+        },
+        {
+          "row": 21,
+          "short": "Next come injections into the middle ear: a steroid or gentamicin."
+        },
+        {
+          "row": 23,
+          "short": "Gentamicin controls vertigo better, but is more likely to cost hearing."
+        },
+        {
+          "row": 22,
+          "short": "So it is kept for resistant disease, when that risk is acceptable."
+        },
+        {
+          "row": 24,
+          "short": "Surgery is rarely offered."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "In Europe, the first-line tablet for Ménière's disease is betahistine."
+        }
+      ]
+    },
+    {
+      "h": "How do they live with it?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 27,
+          "short": "They must tell the DVLA about sudden or frequent dizziness, and not drive if they feel dizzy."
+        },
+        {
+          "row": 25,
+          "short": "Hearing aids, help with tinnitus and balance training can all help."
+        },
+        {
+          "row": 26,
+          "short": "It can wear people down. Counselling and relaxation can help."
+        },
+        {
+          "row": 2,
+          "short": "There is no cure, but the symptoms can be treated."
+        }
+      ]
+    },
+    {
+      "h": "What is going wrong in the ear?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "The hallmark is too much fluid in the inner ear (endolymphatic hydrops). Whether it is cause or result is debated."
+        },
+        {
+          "row": 4,
+          "short": "It isn't enough to explain the disease by itself."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Ménière's disease",
+          "url": "https://www.nhs.uk/conditions/menieres-disease/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Do not continue vestibular suppressants for long after an attack.",
+    "There is no gold-standard test for Ménière's disease.",
+    "Vestibular migraine does not usually cause low-frequency hearing loss."
+  ],
+  "remember_rows": [
+    [
+      17
+    ],
+    [
+      11
+    ],
+    [
+      29
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses of betahistine and how long to try it"
+    },
+    {
+      "t": "Whether diuretics or diet changes help"
+    },
+    {
+      "t": "Which operation to choose for resistant disease"
+    }
+  ],
+  "trim": true
+}

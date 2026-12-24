@@ -1,0 +1,151 @@
+{
+  "topic": "Explaining a diagnosis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "open-access articles and GOV.UK",
+  "covers": "It covers why explanations fail, how to give one, and how to check it with teach-back.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "What you say and what the patient takes away are not the same thing. The only way to know the difference is to ask, and teach-back is a way of asking.",
+  "idea_rows": [
+    2,
+    5,
+    11
+  ],
+  "predict": {
+    "q": "You have explained a diagnosis clearly. How much of it will the patient probably remember accurately?",
+    "opts": [
+      "Nearly all of it",
+      "About three quarters",
+      "Less than half"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "Patients accurately recall less than half of the information they are given about medication and diet.",
+    "rows": [
+      5
+    ]
+  },
+  "explain": {
+    "q": "Why ask a patient to repeat an explanation in their own words?",
+    "check": [
+      "Patients accurately recall less than half of what they are told about medication and diet",
+      "In one survey, far more surgeons than patients thought that communication was good",
+      "Teach-back shows what the patient understands, and separates correct from incorrect information"
+    ],
+    "rows": [
+      5,
+      6,
+      11
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why does it go wrong?",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Patients accurately recall less than half of the information they are given about medication and diet."
+        },
+        {
+          "row": 6,
+          "short": "In one survey, 75% of surgeons believed they communicated well, but only 21% of their patients reported satisfactory communication."
+        },
+        {
+          "row": 12,
+          "short": "Reasons include jargon, low health literacy, lack of time, and professionals overestimating how well they communicate."
+        },
+        {
+          "row": 15,
+          "short": "In England, 42% of working-age adults (16 to 65) are unable to understand or make use of everyday health information."
+        },
+        {
+          "row": 4,
+          "short": "Being able to understand and use health information is part of health literacy, which is consistently linked to health outcomes."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "Doctors using medical terms is a frequently observed barrier to patients understanding."
+        }
+      ]
+    },
+    {
+      "h": "Give it well",
+      "bridge": "If so much is lost, start from what they know and give less at a time.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Before explaining a serious diagnosis, the SPIKES protocol uses open questions to find out what the patient already knows."
+        },
+        {
+          "row": 10,
+          "short": "One teach-back checklist includes breaking information down into chunks, so it is easier to understand."
+        },
+        {
+          "row": 14,
+          "short": "Written information in plain English (simple and short, ideally without jargon) has a positive effect."
+        }
+      ]
+    },
+    {
+      "h": "Check it: teach-back",
+      "bridge": "Even a good explanation is a guess until you hear it back.",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Ask them to say in their own words what they have been told, clear up any misunderstanding, and check again until they recall it correctly."
+        },
+        {
+          "row": 11,
+          "short": "Teach-back lets you assess what the patient understands, and tell correct from incorrect information."
+        },
+        {
+          "row": 7,
+          "short": "It was effective in 19 of 20 studies, with outcomes from remembering information to hospital readmissions and quality of life."
+        },
+        {
+          "row": 13,
+          "short": "In one hospital study, a written summary with spoken instructions and teach-back improved understanding of needs after discharge."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "Teach-back is recommended by bodies including the Australian Commission on Safety and Quality, the American Heart Association and the American Diabetes Association."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Patients recall less than half accurately.",
+    "Find out what they already know first.",
+    "Ask them to say it back in their own words."
+  ],
+  "remember_rows": [
+    [
+      5
+    ],
+    [
+      9
+    ],
+    [
+      2
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Words to use instead of common medical terms"
+    },
+    {
+      "t": "Explaining to children, or with an interpreter (see Communication needs)"
+    }
+  ]
+}

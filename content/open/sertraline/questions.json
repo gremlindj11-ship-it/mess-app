@@ -1,0 +1,215 @@
+{
+ "topic": "Sertraline",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "sert-sba-confusion",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Bleeding and low sodium",
+   "stem": "An 82-year-old woman started sertraline for depression two weeks ago. Her daughter says she has become confused, tired and unsteady. Temperature, heart rate and blood pressure are normal. She has no tremor, clonus or rigidity. Urine dipstick is normal.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "A low sodium level",
+     "role": "key",
+     "rows": [
+      13,
+      14
+     ]
+    },
+    {
+     "t": "Serotonin syndrome",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This causes neuromuscular irritability and autonomic instability, which she does not have."
+    },
+    {
+     "t": "Neuroleptic malignant syndrome",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This follows dopamine blockade and causes rigidity."
+    },
+    {
+     "t": "Mania caused by sertraline",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This would not present with tiredness and unsteadiness."
+    },
+    {
+     "t": "Withdrawal symptoms",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "These follow sudden stopping, and she is still taking it."
+    }
+   ],
+   "idea": "SSRIs carry the highest risk of low sodium of all antidepressants, mostly in older people and early in treatment."
+  },
+  {
+   "id": "sert-sba-nsaid",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Bleeding and low sodium",
+   "stem": "A 71-year-old man takes naproxen for ankylosing spondylitis and cannot manage without it. He is about to start sertraline for depression. He has no history of ulcers.",
+   "task": "What should be considered to reduce the main added risk?",
+   "options": [
+    {
+     "t": "A proton pump inhibitor",
+     "role": "key",
+     "rows": [
+      10,
+      9
+     ]
+    },
+    {
+     "t": "St John's wort in place of naproxen",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "St John's wort should not be used with sertraline and does not treat arthritis."
+    },
+    {
+     "t": "A monoamine oxidase inhibitor in place of sertraline",
+     "role": "do not",
+     "rows": [
+      11,
+      24
+     ],
+     "why": "This does not address the bleeding risk, and an MAOI near an SSRI can cause severe serotonin syndrome."
+    },
+    {
+     "t": "A benzodiazepine at night",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is used for sedation in serotonin syndrome, not to prevent bleeding."
+    },
+    {
+     "t": "Extra salt in his diet",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Low sodium is a separate risk, and salt does not prevent bleeding."
+    }
+   ],
+   "idea": "An SSRI with an NSAID increases the risk of upper gastrointestinal bleeding, so a proton pump inhibitor should be considered."
+  },
+  {
+   "id": "sert-sba-tox",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Serotonin syndrome",
+   "stem": "A 34-year-old woman takes sertraline. Tramadol was added yesterday for back pain. She is now agitated, sweating and shivering, with a fast heart rate, brisk reflexes and clonus at both ankles.",
+   "task": "What is the most appropriate first step in treatment?",
+   "options": [
+    {
+     "t": "Stop sertraline and tramadol",
+     "role": "key",
+     "rows": [
+      17,
+      15
+     ]
+    },
+    {
+     "t": "Give haloperidol for the agitation",
+     "role": "do not",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "This is a dopamine blocker, and a benzodiazepine is the sedative used here."
+    },
+    {
+     "t": "Increase the sertraline dose",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "All serotonergic medicines should be stopped."
+    },
+    {
+     "t": "Add an MAOI for the agitation",
+     "role": "do not",
+     "rows": [
+      11,
+      15
+     ],
+     "why": "This would add another medicine that enhances serotonin."
+    },
+    {
+     "t": "Reduce sertraline over weeks",
+     "role": "do not",
+     "rows": [
+      23,
+      17
+     ],
+     "why": "Slow reduction suits planned stopping, not serotonin syndrome."
+    }
+   ],
+   "idea": "Management of serotonin syndrome includes stopping all serotonergic medicines, supportive care and sedation with a benzodiazepine."
+  },
+  {
+   "id": "sert-sba-start",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Starting treatment",
+   "stem": "A 23-year-old man with moderate depression agrees to start sertraline. He has no thoughts of harming himself, and takes no other medicines. He asks what he should look out for in the first few weeks.",
+   "task": "Which advice is most important to give?",
+   "options": [
+    {
+     "t": "Seek urgent help if suicidal thoughts appear or get worse",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Expect full benefit within a day or two",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "The full benefit takes weeks to appear."
+    },
+    {
+     "t": "Stop the tablets at once when he feels better",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Sudden stopping may cause withdrawal symptoms."
+    },
+    {
+     "t": "Add St John's wort if his mood stays low",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "It should not be used with sertraline."
+    },
+    {
+     "t": "Expect sexual side effects to end as soon as he stops",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "They may continue after sertraline is stopped."
+    }
+   ],
+   "idea": "People starting an antidepressant should be told about the risk of suicidal thoughts and to seek urgent help."
+  }
+ ]
+}

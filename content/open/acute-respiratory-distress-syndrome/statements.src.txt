@@ -1,0 +1,32 @@
+# Acute respiratory distress syndrome: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-ards, pmc10177247, pmc13447641, pmc9967510, pmc6658637, pmc9855693.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | pmc10177247 | b3.s4 | Acute respiratory distress syndrome (ARDS) | is | a rapidly progressive form of respiratory failure that occurs as a result of excessive inflammation.
+2 | risk factors | may | core | nhs-ards | b3+b4+b5+b6+b7+b8+b9+b10+b11+b12 | Causes of ARDS | can include | sepsis, pneumonia, acute pancreatitis, inhaling vomit or food, drowning, smoke inhalation, severe injuries, blood transfusion and lung transplant.
+2 | risk factors | most | core | pmc13447641 | b11.s1 | Infection, both in the lungs and elsewhere, | is the most common cause of | ARDS.
+2 | risk factors | usually | core | pmc13447641 | b10.s5-s6 | In ARDS, direct lung injury | mainly includes | pneumonia and inhalation injury; indirect injury includes sepsis, pancreatitis, trauma and transfusion.
+3 | pathophysiology | always | core | pmc10177247 | b13.s1 | ARDS | is characterised by | dysregulated systemic inflammation, more permeable endothelium and epithelium, and diffuse alveolar damage, leading to alveolar oedema, fibrosis, necrosis and proteinosis.
+3 | pathophysiology | usually | core | pmc13447641 | b15.s1-s2 | In ARDS, injury to the alveolar epithelium, particularly type II cells, | reduces | surfactant production.
+4 | pathophysiology | most | core | pmc9855693 | b5.s1+b6.s3 | In ARDS, the main cause of arterial hypoxaemia | is | blood flowing through poorly ventilated or non-ventilated lung (shunt).
+5 | pathophysiology | some | core | pmc10177247 | b16.s1+b16.s4 | The fibrotic stage of acute respiratory distress syndrome (ARDS) | takes place in | only some patients, and what leads to it has yet to be understood; however, if the proliferative phase is prolonged or impaired, growth factors can be present in excess, leading to the deposition of fibrotic tissue, ultimately resulting in lung fibrosis.
+6 | clinical features | usually | core | nhs-ards | b13+b14+b15 | Symptoms of ARDS | include | shortness of breath and short, fast breaths.
+6 | clinical features | often | core | pmc13447641 | b37.s2 | Common features in the first description of ARDS | were | tachypnoea, hypoxaemia and reduced lung compliance.
+7 | investigations | always | core | pmc13447641 | b36.s1 | ARDS | is defined by | clinical, pathophysiological and imaging criteria rather than by a single specific diagnostic test.
+8 | investigations | must | core | pmc10177247 | b4.s1-s2+b6 | For acute respiratory distress syndrome (ARDS), the chest imaging (X-ray or computed tomography) criterion of the 2012 Berlin definition | is | bilateral opacities not fully explained by effusions, lobar/lung collapse, or nodules.
+9 | differential | must | core | pmc10177247 | b4.s1-s2+b7 | In ARDS, respiratory failure is not fully explained by cardiac failure or fluid overload; if no risk factor is present, | objective assessment such as echocardiography | is needed to exclude hydrostatic oedema.
+8 | investigations | may | extension | pmc13447641 | b43.s1 | The new global definition of ARDS | includes | lung ultrasound as an alternative imaging method.
+10 | management | usually | core | nhs-ards | b24 | ARDS | is treated in hospital, | usually in an intensive care unit.
+10 | management | always | core | pmc10177247 | b29.s3 | Management of ARDS | focuses on | treating the underlying lung injury, with mechanical ventilation that minimises ventilator-induced lung injury, and managing refractory hypoxaemia when present.
+11 | management | should | core | pmc9967510 | b5.s1+b10.s1 | In ARDS, lung-protective ventilation, targeting low tidal volume and plateau pressure, | should start | in the emergency department.
+11,18 | mechanism | usually | core | pmc10177247 | b30.s1-s2 | Low tidal volume ventilation in ARDS | is thought to | reduce ventilator-induced lung injury by preventing overinflation of the lung with each breath.
+11 | mechanism | usually | core | pmc10177247 | b29.s3+b31.s1 | In lung-protective ventilation for ARDS, positive end-expiratory pressure | is given to | improve hypoxaemia and limit repeated collapse of lung units (cyclic atelectasis).
+16 | side effects | may | core | pmc6658637 | b2.s1-s2 | Lung-protective ventilation in ARDS | may come at the price of | hypercapnia and hypercapnic acidosis.
+10 | management | may | core | pmc13447641 | b81.s1 | In ARDS, non-invasive respiratory support | may be used | initially.
+12 | management | should | core | pmc13447641 | b83.s4 | In moderate-to-severe ARDS, | prone positioning | is recommended by American and European guidelines.
+12 | mechanism | may | core | pmc9967510 | b23.s1 | In ARDS, prone positioning | improves oxygenation | by making lung aeration more even, potentially reducing ventilator-induced lung injury.
+13 | management | should | core | pmc13447641 | b86.s1+b86.s3 | In ARDS, a conservative fluid strategy | improves clinical outcomes, | but renal function must be assessed and adverse effects of fluid restriction monitored.
+14 | management | should | core | pmc13447641 | b82.s1+b82.s5 | In severe ARDS, veno-venous ECMO is recommended, | but only after | simpler measures such as lung-protective ventilation and prone positioning have been thoroughly explored and proven ineffective.
+15 | management | may | core | pmc13447641 | b89.s1+b89.s3 | In ARDS, corticosteroids | may reduce | mortality and time on a ventilator, but benefit varies substantially with the patient and the treatment protocol.
+15 | management | do not | extension | pmc9967510 | b58.s1+b58.s3 | In ARDS, salbutamol | did not improve | outcomes when compared with placebo in a trial.
+17 | complications | may | core | nhs-ards | b31+b32+b33+b34 | ARDS | can have | long-term effects such as shortness of breath, muscle weakness and pain.

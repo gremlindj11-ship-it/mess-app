@@ -1,0 +1,262 @@
+{
+ "topic": "Burns",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "burn-sba-airway",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Protect the airway",
+   "stem": "A 39-year-old man is rescued from a house fire. He has burns to his face and neck, a hoarse voice and soot in his mouth. He is talking, his oxygen saturation is normal on oxygen, and there is no stridor. Large-volume intravenous fluids are about to start.",
+   "task": "What is the most important next step?",
+   "options": [
+    {
+     "t": "Early senior review for intubation",
+     "role": "key",
+     "rows": [
+      20,
+      8,
+      21
+     ]
+    },
+    {
+     "t": "Observation until stridor develops",
+     "role": "do not",
+     "rows": [
+      9,
+      21
+     ],
+     "why": "Stridor is a sign of advanced injury, and waiting makes intubation harder."
+    },
+    {
+     "t": "Chest X-ray before any decision",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      20
+     ],
+     "why": "Imaging is part of the work-up, but the airway may swell rapidly once fluids start."
+    },
+    {
+     "t": "Withholding of all intravenous fluid",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Extensive burns need fluid; the answer is to secure the airway."
+    },
+    {
+     "t": "Immediate skin grafting of the face",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Grafting may follow for deep burns; the airway comes first."
+    }
+   ],
+   "idea": "Suspected airway burns call for early consideration of intubation, because swelling can develop rapidly."
+  },
+  {
+   "id": "burn-sba-escharotomy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Dangers to watch for",
+   "stem": "A 52-year-old woman has a full-thickness burn that goes right round her forearm. Over the past hour her hand has become cool and numb. The radial pulse is now hard to feel and the oximeter on her finger has lost its signal. She is otherwise stable.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Escharotomy",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Skin grafting",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Grafting treats deep burns later; it does not relieve the tight burn now."
+    },
+    {
+     "t": "Oral antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Systemic antibiotics are for active infection."
+    },
+    {
+     "t": "Tight compression bandage",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Extra pressure would worsen the blood supply."
+    },
+    {
+     "t": "Further observation",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Pulse change, a lost oximetry signal and a nerve deficit are already indications to act."
+    }
+   ],
+   "idea": "Loss of pulse, oximetry signal or nerve function beyond a circumferential full-thickness burn is an indication for escharotomy."
+  },
+  {
+   "id": "burn-sba-firstaid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First aid",
+   "stem": "A 30-year-old man has just spilled boiling water over his forearm at home. The skin is red with small blisters. He has taken off his watch and sleeve. The scald is small, and he feels well. He asks what to do now.",
+   "task": "What is the best immediate advice?",
+   "options": [
+    {
+     "t": "Hold it under cool running water",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Apply butter to the area",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Creams, oils and butter should not be put on burns."
+    },
+    {
+     "t": "Burst the blisters and dry them",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Blisters should not be burst."
+    },
+    {
+     "t": "Cover it with a sticky plaster",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Sticky dressings should not be used on burns."
+    },
+    {
+     "t": "Wrap cling film tightly round it",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Cling film is laid over the burn once it has cooled, not wrapped round."
+    }
+   ],
+   "idea": "Burns and scalds should be held under cool running water as soon as possible."
+  },
+  {
+   "id": "burn-sba-depth",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How deep and how big?",
+   "stem": "A 61-year-old man has fallen against a radiator while drunk and lain there for an hour. The burn on his thigh is white, dry and leathery. He feels no pain when it is touched with a needle. The skin around it is red and sore.",
+   "task": "How deep is the central burn?",
+   "options": [
+    {
+     "t": "All of the dermis",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Epidermis only",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "This affects only the epidermis, leaving red, dry, mildly painful skin."
+    },
+    {
+     "t": "Upper dermis only",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This gives painful, weeping blisters."
+    },
+    {
+     "t": "Into the deeper dermis",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Pain is reduced but not usually lost, because receptors are only partly destroyed."
+    },
+    {
+     "t": "Into muscle and bone",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Painless, leathery skin fits loss of the whole dermis; no muscle or bone is exposed."
+    }
+   ],
+   "idea": "A full-thickness burn often does not hurt, because the nerve endings are destroyed."
+  },
+  {
+   "id": "burn-sba-co",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Hospital treatment",
+   "stem": "A 47-year-old woman is brought in from a smoky flat fire with small burns to her hands. She has a headache and is confused. Her pulse oximeter reads 98%. Blood gas analysis shows a raised carboxyhaemoglobin. Her airway is clear and there are no facial burns.",
+   "task": "What is the most important immediate treatment?",
+   "options": [
+    {
+     "t": "High-flow oxygen by face mask",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Room air with close observation",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Carbon monoxide poisoning needs oxygen quickly, even if the saturation reads normal."
+    },
+    {
+     "t": "Oral antibiotics for her hand burns",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Systemic antibiotics are for active infection."
+    },
+    {
+     "t": "Bronchoscopy before any treatment",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      24
+     ],
+     "why": "Bronchoscopy diagnoses inhalation injury, but oxygen should not wait."
+    },
+    {
+     "t": "Escharotomy of both her hands",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is for tight, full-thickness burns with a failing blood supply."
+    }
+   ],
+   "idea": "First-line treatment for carbon monoxide poisoning is pure oxygen by a high-flow non-rebreather mask."
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+  "topic": "Retinal vein occlusion",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers branch and central types, how a stiff artery blocks a vein, risk factors, the look of the retina, routine tests, injections for macular oedema, and laser for new vessels.",
+  "not_covered": "The gaps list how the loss of vision usually starts, how often injections are given and how long to follow up.",
+  "idea": "A clot blocks a vein in the retina, so blood and fluid back up behind it. The eye is what they notice, but the rest of the blood vessels need checking as well.",
+  "idea_rows": [
+    2,
+    12,
+    17,
+    30
+  ],
+  "predict": {
+    "q": "Someone has a retinal vein occlusion. Besides the eye, what are you most worried about soon after?",
+    "opts": [
+      "A stroke",
+      "Liver failure",
+      "Losing hearing"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "The risk of ischaemic or haemorrhagic stroke is highest early on, so preventing stroke is crucial then.",
+    "rows": [
+      30
+    ]
+  },
+  "explain": {
+    "q": "What do you check outside the eye after a retinal vein occlusion, and why?",
+    "check": [
+      "Blood pressure, glucose, lipids and a full blood count",
+      "The risk of stroke is highest early on",
+      "Thrombophilia tests if the common ones are negative, particularly in the young"
+    ],
+    "rows": [
+      17,
+      18,
+      30
+    ]
+  },
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Sudden loss of sight in one or both eyes needs emergency care."
+        },
+        {
+          "row": 12,
+          "short": "In the retina: twisted veins, haemorrhages, swelling and cotton wool spots."
+        },
+        {
+          "row": 13,
+          "short": "In a central occlusion, haemorrhages spread out like brush strokes."
+        },
+        {
+          "row": 14,
+          "short": "The ischaemic type is worse: more cotton wool spots, poor vision and an afferent pupil defect."
+        },
+        {
+          "row": 29,
+          "short": "An artery occlusion looks different: a pale retina with a cherry-red spot."
+        },
+        {
+          "row": 15,
+          "short": "A milder central occlusion can turn ischaemic quickly."
+        }
+      ]
+    },
+    {
+      "h": "What do you check?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Everyone: blood pressure, full blood count, glucose, lipids and the pressure in the eye."
+        },
+        {
+          "row": 18,
+          "short": "If those are normal, test for thrombophilia, particularly in the young."
+        },
+        {
+          "row": 30,
+          "short": "The risk of stroke is highest early on, so work on preventing one."
+        }
+      ]
+    },
+    {
+      "h": "Why did the vein block?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 8,
+          "short": "In a branch occlusion, a stiff artery presses on the vein where they cross."
+        },
+        {
+          "row": 9,
+          "short": "In a central one, it happens near the back of the optic nerve head."
+        },
+        {
+          "row": 5,
+          "short": "High blood pressure, diabetes, high cholesterol, smoking and clotting problems raise the risk."
+        },
+        {
+          "row": 6,
+          "short": "So do glaucoma, a high eye pressure and a short eye."
+        },
+        {
+          "row": 3,
+          "short": "It is named for where it blocks: branch or central."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "In retinal vein occlusion, a thrombus forms in the retinal veins and obstructs the return of blood from the retina."
+        },
+        {
+          "row": 4,
+          "short": "Retinal vein occlusion is the second most common retinal vascular disorder, after diabetic retinopathy."
+        },
+        {
+          "row": 7,
+          "short": "The prevalence of retinal vein occlusion rises with advancing age and does not differ significantly between the sexes."
+        },
+        {
+          "row": 10,
+          "short": "A review proposes that ischaemia and haemorrhage raise VEGF, which disrupts the blood-retina barrier and leads to macular oedema."
+        }
+      ]
+    },
+    {
+      "h": "How do you save the sight?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Most of the vision loss comes from macular oedema."
+        },
+        {
+          "row": 19,
+          "short": "Anti-VEGF injections into the eye treat it."
+        },
+        {
+          "row": 20,
+          "short": "In a branch occlusion they generally work if used early."
+        },
+        {
+          "row": 22,
+          "short": "If they don't work, a steroid injected into the eye can."
+        },
+        {
+          "row": 21,
+          "short": "In some people the swelling keeps coming back."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Laser photocoagulation for macular oedema in branch retinal vein occlusion did not achieve satisfactory outcomes."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong later?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Worsening ischaemia can lead to neovascular glaucoma, which takes sight quickly."
+        },
+        {
+          "row": 25,
+          "short": "New vessels on the iris are usually treated promptly with laser."
+        },
+        {
+          "row": 24,
+          "short": "Anti-VEGF only delays them. It does not lower the risk."
+        },
+        {
+          "row": 27,
+          "short": "Neovascular glaucoma ends in a painful eye and lost sight."
+        },
+        {
+          "row": 28,
+          "short": "Central occlusions generally do worse than branch ones."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Vision loss",
+          "url": "https://www.nhs.uk/conditions/vision-loss/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Check blood pressure, blood count, glucose, lipids and eye pressure in everyone.",
+    "The risk of stroke is highest early on.",
+    "Macular oedema is the main cause of lost vision."
+  ],
+  "remember_rows": [
+    [
+      17
+    ],
+    [
+      30
+    ],
+    [
+      11
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How the loss of vision usually starts and feels"
+    },
+    {
+      "t": "How often injections are given"
+    },
+    {
+      "t": "How long to watch for new vessels"
+    }
+  ],
+  "trim": true
+}

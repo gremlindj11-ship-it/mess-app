@@ -1,0 +1,208 @@
+{
+  "topic": "Polycystic ovary syndrome",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0",
+  "covers": "It covers the new name (PMOS), symptoms, the hormones involved, tests, treatment by problem, fertility and long-term risks.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Polyendocrine metabolic ovarian syndrome (PMOS), formerly called polycystic ovary syndrome (PCOS), is a hormone condition that can affect hair growth, periods, fertility and mood.",
+  "idea_rows": [
+    2
+  ],
+  "predict": {
+    "q": "Irregular periods and thick dark patches on the neck. Which hormones may link them?",
+    "opts": [
+      "Insulin and testosterone",
+      "Thyroid hormone",
+      "Cortisol"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "The cause of PMOS is unknown but may relate to hormones such as insulin and testosterone not working properly. Dark patches (acanthosis nigricans) and irregular periods are both main symptoms.",
+    "rows": [
+      5,
+      6,
+      15
+    ]
+  },
+  "explain": {
+    "q": "How do the skin, the periods and later health connect in this condition?",
+    "check": [
+      "The cause may relate to insulin and testosterone not working properly",
+      "Symptoms include irregular periods, excess hair growth and dark patches of skin",
+      "It can raise the risk of type 2 diabetes and womb cancer"
+    ],
+    "rows": [
+      5,
+      6,
+      15,
+      16
+    ]
+  },
+  "steps": [
+    {
+      "h": "Could skin be the first clue?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 5,
+          "short": "The main symptoms include irregular periods or long gaps between them, excessive hair growth (hirsutism) or hair loss, weight gain, and difficulty getting pregnant (more in the full wording)."
+        },
+        {
+          "row": 6,
+          "short": "They also include depression or anxiety, oily skin and acne, great tiredness, and thick dark patches of skin on the neck or armpits (acanthosis nigricans)."
+        },
+        {
+          "row": 4
+        }
+      ]
+    },
+    {
+      "h": "What links the skin and the periods?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 15,
+          "short": "The cause is unknown but may relate to hormones such as insulin and testosterone not working properly. It may be more likely with a close relative who has it or an Asian background."
+        },
+        {
+          "row": 12
+        }
+      ]
+    },
+    {
+      "h": "What else could it be?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 7
+        },
+        {
+          "row": 8,
+          "short": "Tests may include blood tests for hormone levels and insulin resistance, and an ultrasound scan of the ovaries, arranged with a gynaecologist or endocrinologist."
+        },
+        {
+          "row": 22
+        },
+        {
+          "row": 23,
+          "short": "Features used: irregular or absent periods; raised androgens, clinically (hirsutism, acne, male-pattern hair loss) or on bloods; and polycystic or enlarged ovaries, or a raised anti-Müllerian hormone."
+        },
+        {
+          "row": 24
+        }
+      ]
+    },
+    {
+      "h": "Which problem are you treating?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Advice includes healthy eating, regular exercise and trying to lose weight if overweight (more in the full wording)."
+        },
+        {
+          "row": 21
+        },
+        {
+          "row": 20
+        }
+      ],
+      "table": {
+        "cap": "Treatment by problem",
+        "head": [
+          "Problem",
+          "Sometimes treated with"
+        ],
+        "rows": [
+          [
+            "Irregular periods",
+            "Combined pill, progestogen-only pill or an IUS"
+          ],
+          [
+            "Fertility",
+            "Clomifene"
+          ],
+          [
+            "Facial and body hair",
+            "Spironolactone or eflornithine"
+          ]
+        ],
+        "claims": [
+          10
+        ],
+        "rule": "Choose the treatment by the problem that matters most to the person."
+      },
+      "more": [
+        {
+          "row": 13,
+          "short": "If other treatments or lifestyle changes have not worked, laparoscopic ovarian drilling may help release more eggs, sometimes raising the chance of pregnancy (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "What should you watch for later?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 16
+        },
+        {
+          "row": 18,
+          "short": "The hormones raise the risk of endometrial hyperplasia and cancer, particularly without treatment to induce ovulation or a progestogen to counteract oestrogen."
+        },
+        {
+          "row": 19
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Polycystic ovary syndrome",
+          "url": "https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/"
+        }
+      ],
+      "more": [
+        {
+          "row": 17
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "PMOS (formerly called PCOS) may relate to hormones such as insulin and testosterone not working properly.",
+    "Trouble getting pregnant in PMOS is usually because the ovaries do not release an egg each month.",
+    "PMOS can sometimes raise the risk of type 2 diabetes, cardiovascular disease and womb cancer."
+  ],
+  "remember_rows": [
+    [
+      15
+    ],
+    [
+      12
+    ],
+    [
+      16
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The criteria used for diagnosis"
+    },
+    {
+      "t": "Protecting the womb lining"
+    },
+    {
+      "t": "Metformin and what it is for"
+    },
+    {
+      "t": "Contraception with spironolactone"
+    }
+  ],
+  "trim": true
+}

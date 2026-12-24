@@ -1,0 +1,272 @@
+{
+ "topic": "Hepatitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hep-sba-vaccine",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Hepatitis B blood tests",
+   "stem": "A 24-year-old student nurse has a routine occupational health check. They feel well. Blood tests show HBsAg negative, anti-HBs positive and anti-HBc negative.",
+   "task": "What best explains these results?",
+   "options": [
+    {
+     "t": "Previous vaccination",
+     "role": "key",
+     "rows": [
+      20,
+      23
+     ]
+    },
+    {
+     "t": "Recovered infection",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Recovery also gives positive anti-HBs, but anti-HBc would be present."
+    },
+    {
+     "t": "Early acute infection",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      21
+     ],
+     "why": "HBsAg marks infection, and IgM anti-HBc is the first antibody to appear."
+    },
+    {
+     "t": "Chronic infection",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Persistent HBsAg is the key marker of chronic infection."
+    },
+    {
+     "t": "Hepatitis D superinfection",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      10
+     ],
+     "why": "This occurs only in someone who already has hepatitis B."
+    }
+   ],
+   "idea": "A positive anti-HBs with a negative HBsAg can be seen after hepatitis B vaccination, whereas recovery from infection also leaves anti-HBc."
+  },
+  {
+   "id": "hep-sba-rna",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests for hepatitis C, D and E",
+   "stem": "A 46-year-old man asks for a check-up because he shared injecting equipment in his twenties. He feels well and is not immunosuppressed. His hepatitis C antibody test is positive. HBsAg is negative.",
+   "task": "What is the most appropriate next test?",
+   "options": [
+    {
+     "t": "HCV RNA",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Repeat HCV antibody",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Antibodies can still be found after a limited infection, so repeating them does not show current infection."
+    },
+    {
+     "t": "HDV RNA",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      10
+     ],
+     "why": "This looks for active hepatitis D, which needs hepatitis B; his HBsAg is negative."
+    },
+    {
+     "t": "HBeAg",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This shows replication and infectivity in an HBsAg-positive carrier."
+    },
+    {
+     "t": "Anti-HEV IgM",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "This is used to diagnose acute hepatitis E."
+    }
+   ],
+   "idea": "A positive hepatitis C antibody test should be followed by HCV RNA testing, because antibodies can still be found after a limited infection."
+  },
+  {
+   "id": "hep-sba-superinfection",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Tests for hepatitis C, D and E",
+   "stem": "A 38-year-old man has had chronic hepatitis B for ten years with stable blood tests. He now has severe acute hepatitis with deep jaundice. HBsAg is positive, IgM anti-HBc is negative, and HDV RNA is detected.",
+   "task": "Which diagnosis best fits?",
+   "options": [
+    {
+     "t": "Hepatitis D superinfection",
+     "role": "key",
+     "rows": [
+      29,
+      30
+     ]
+    },
+    {
+     "t": "Hepatitis B and D coinfection",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "In coinfection IgM anti-HBc is found, and the illness is usually self-limited."
+    },
+    {
+     "t": "New acute hepatitis B",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      18
+     ],
+     "why": "IgM anti-HBc would be detected, and he has had HBsAg for years."
+    },
+    {
+     "t": "Past exposure to hepatitis D",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Antibodies show past exposure; detectable HDV RNA shows active infection."
+    },
+    {
+     "t": "Acute hepatitis E",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "This would be diagnosed by anti-HEV antibodies."
+    }
+   ],
+   "idea": "IgM anti-HBc is found in acute hepatitis B and D coinfection, but remains negative in hepatitis D superinfection."
+  },
+  {
+   "id": "hep-sba-daa",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment and prevention",
+   "stem": "A 52-year-old woman with chronic hepatitis C is about to start direct-acting antiviral tablets. HCV RNA is detected. She has never been tested for other hepatitis viruses.",
+   "task": "Which infection must be tested for first, because treatment could make it flare?",
+   "options": [
+    {
+     "t": "Hepatitis B",
+     "role": "key",
+     "rows": [
+      37
+     ]
+    },
+    {
+     "t": "Hepatitis A",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      37
+     ],
+     "why": "This usually gets better without treatment; the reported reactivation is of hepatitis B."
+    },
+    {
+     "t": "Hepatitis E",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      37
+     ],
+     "why": "This usually gets better without treatment; the reported reactivation is of hepatitis B."
+    },
+    {
+     "t": "Glandular fever",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      37
+     ],
+     "why": "This can cause hepatitis, but it is not the infection tested for before these tablets."
+    },
+    {
+     "t": "Cytomegalovirus",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      37
+     ],
+     "why": "This can cause hepatitis, but it is not the infection tested for before these tablets."
+    }
+   ],
+   "idea": "Before direct-acting antiviral treatment for hepatitis C, all patients should be tested for hepatitis B, because reactivation has been reported."
+  },
+  {
+   "id": "hep-sba-transplant",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Chronic infection and complications",
+   "stem": "A 57-year-old man had a kidney transplant three years ago and takes tacrolimus. His liver enzymes have been raised for eight months. He often eats undercooked pork in the UK. HBsAg and HCV RNA are negative, and he drinks no alcohol.",
+   "task": "Which virus is the most likely cause?",
+   "options": [
+    {
+     "t": "Hepatitis E virus",
+     "role": "key",
+     "rows": [
+      46,
+      6,
+      7
+     ]
+    },
+    {
+     "t": "Hepatitis A virus",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      32
+     ],
+     "why": "This spreads in faeces and usually gets better; pork is not its typical source."
+    },
+    {
+     "t": "Hepatitis B virus",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "HBsAg is the key marker of acute and chronic infection, and his is negative."
+    },
+    {
+     "t": "Hepatitis C virus",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "HCV RNA would be detected in current infection, and his is negative."
+    },
+    {
+     "t": "Hepatitis D virus",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Only people who have hepatitis B can get it, and his HBsAg is negative."
+    }
+   ],
+   "idea": "Most hepatitis E infections are acute, but they can become chronic in immunocompromised patients, such as solid organ transplant patients."
+  }
+ ]
+}

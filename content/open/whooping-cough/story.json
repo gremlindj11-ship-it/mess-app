@@ -1,0 +1,247 @@
+{
+  "topic": "Whooping cough",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how pertussis damages the airways, the stages of cough, danger signs in babies, atypical illness, tests, antibiotics, reporting and vaccination.",
+  "not_covered": "The gaps list antibiotic choice by age and in pregnancy, protection for contacts, and advanced care for severe illness in babies.",
+  "idea": "The bacteria stay in the airways, but their toxins do the damage. The cough can last for months.",
+  "idea_rows": [
+    4,
+    10
+  ],
+  "predict": {
+    "q": "An adult has coughed for weeks without a whoop. A swab is negative. Is whooping cough ruled out?",
+    "opts": [
+      "Yes, the swab rules it out",
+      "Yes, there has to be a whoop",
+      "No, both can happen in whooping cough"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "Pertussis in older children and adults is often atypical and may lack the whoop. A negative culture or PCR on its own is not enough to rule it out.",
+    "rows": [
+      13,
+      20
+    ]
+  },
+  "explain": {
+    "q": "Why is whooping cough easy to miss in teenagers and adults?",
+    "check": [
+      "Early on it looks like a cold",
+      "Older children and adults may not have coughing bouts, the whoop or vomiting",
+      "A negative culture or PCR doesn't rule it out"
+    ],
+    "rows": [
+      7,
+      13,
+      20
+    ]
+  },
+  "steps": [
+    {
+      "h": "What does it look like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "It starts like a cold: runny nose, sore throat, mild cough, little or no fever."
+        },
+        {
+          "row": 8,
+          "short": "After about a week come long coughing fits, worse at night, a whoop on breathing in, and vomiting afterwards."
+        },
+        {
+          "row": 9,
+          "short": "Between fits the child can look perfectly well."
+        },
+        {
+          "row": 13,
+          "short": "Older children and adults may have none of that, just a cough."
+        },
+        {
+          "row": 10,
+          "short": "The cough may drag on for a very long time."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "Illnesses that may look similar include cough-variant asthma, tracheobronchial foreign bodies and gastro-oesophageal reflux."
+        },
+        {
+          "row": 15,
+          "short": "Patients with tracheobronchial foreign bodies typically have a history of inhaling a foreign object, with an irritating cough."
+        }
+      ]
+    },
+    {
+      "h": "Which patient worries you?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Babies, most of all the youngest, because they can struggle to breathe."
+        },
+        {
+          "row": 11,
+          "short": "A baby may pause in breathing, turn blue or grey, or have a seizure: an emergency."
+        },
+        {
+          "row": 12,
+          "short": "Young babies may never whoop."
+        }
+      ]
+    },
+    {
+      "h": "Why does the cough last so long?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "The bacteria do not invade the tissues. Their toxins damage the airways."
+        },
+        {
+          "row": 5,
+          "short": "The toxin may trap lymphocytes in the blood, which raises the white cell count."
+        },
+        {
+          "row": 3,
+          "short": "It spreads by coughs, sneezes and close face-to-face contact."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Whooping cough (pertussis) is a highly transmissible respiratory disease caused by Bordetella pertussis."
+        }
+      ]
+    },
+    {
+      "h": "How do you test for it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 16,
+          "short": "PCR on a throat or nasopharyngeal swab is often used."
+        },
+        {
+          "row": 20,
+          "short": "A negative culture or PCR does not rule it out."
+        },
+        {
+          "row": 19,
+          "short": "A normal lymphocyte count doesn't either."
+        },
+        {
+          "row": 18,
+          "short": "Later in the illness, a blood test for antibodies is advised."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Culture is the gold standard due to its high specificity, but its sensitivity varies (12-28%); RT-PCR allowed greater sensitivity (up to 72%)."
+        }
+      ]
+    },
+    {
+      "h": "What do you do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Antibiotics should start before the diagnosis is confirmed."
+        },
+        {
+          "row": 24,
+          "short": "Hospital treatment is usually needed for severe illness, or for a young baby."
+        },
+        {
+          "row": 23,
+          "short": "A macrolide is the first choice. Cough suppressants do not work."
+        },
+        {
+          "row": 22,
+          "short": "Antibiotics help stop the spread, but may not ease the cough."
+        },
+        {
+          "row": 25,
+          "short": "If oxygen is low, give oxygen promptly."
+        }
+      ]
+    },
+    {
+      "h": "How do you protect everyone else?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Suspected cases must be reported without waiting for the lab."
+        },
+        {
+          "row": 27,
+          "short": "They should stay off school, work or nursery until they have been on antibiotics for a set time, or longer if untreated."
+        },
+        {
+          "row": 30,
+          "short": "The vaccine should be given in pregnancy, to protect the baby from birth."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 28,
+          "short": "Pneumonia is the most common complication."
+        },
+        {
+          "row": 29,
+          "short": "Severe disease can cause encephalopathy, pulmonary hypertension, respiratory failure and sudden death."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Whooping cough",
+          "url": "https://www.nhs.uk/conditions/whooping-cough/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A negative culture or PCR on its own does not rule out whooping cough.",
+    "Macrolides are the antibiotics of choice, and cough suppressants do not work.",
+    "Vaccination in pregnancy protects the baby from birth."
+  ],
+  "remember_rows": [
+    [
+      20
+    ],
+    [
+      23
+    ],
+    [
+      30
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which macrolide suits each age and pregnancy"
+    },
+    {
+      "t": "Which contacts need antibiotics or a vaccine"
+    },
+    {
+      "t": "Advanced care for severe illness in babies"
+    }
+  ],
+  "trim": true
+}

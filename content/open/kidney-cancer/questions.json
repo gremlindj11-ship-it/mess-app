@@ -1,0 +1,281 @@
+{
+ "topic": "Kidney cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "kc-sba-refer",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 63-year-old man who smokes has passed visible blood in his urine three times this month. He has no pain, fever or burning. He has lost 4 kg without trying. Urine dipstick shows blood only, and culture shows no growth. His blood pressure is 158/94 mmHg.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent referral for specialist tests",
+     "role": "key",
+     "rows": [
+      14,
+      9,
+      10
+     ]
+    },
+    {
+     "t": "Antibiotics for a suspected kidney infection",
+     "role": "do not",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "Symptoms can overlap, but he has no fever and his culture shows no growth."
+    },
+    {
+     "t": "Repeat urine culture in six weeks",
+     "role": "do not",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "Infection has been looked for; visible blood and weight loss need urgent tests."
+    },
+    {
+     "t": "Referral for partial nephrectomy",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      16
+     ],
+     "why": "Surgery follows scans that show a small tumour, and he has had no imaging."
+    },
+    {
+     "t": "Blood pressure treatment and routine review",
+     "role": "do not",
+     "rows": [
+      5,
+      14
+     ],
+     "why": "High blood pressure is a risk factor, and treating it does not explain the bleeding or weight loss."
+    }
+   ],
+   "idea": "When symptoms could be kidney cancer, the GP may arrange an urgent referral for more tests or to a hospital specialist."
+  },
+  {
+   "id": "kc-sba-partial",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Disease in the kidney",
+   "stem": "A 56-year-old woman has a CT scan after a car accident. It shows a solid 3 cm mass at the edge of her left kidney, which a biopsy confirms is clear cell carcinoma. Staging scans show no spread. She is fit and well, with normal kidney function, and wants treatment aimed at cure.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Partial nephrectomy",
+     "role": "key",
+     "rows": [
+      19,
+      18
+     ]
+    },
+    {
+     "t": "Radical nephrectomy",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "This is typical for larger tumours; partial surgery aims to preserve kidney function in small ones."
+    },
+    {
+     "t": "Cryotherapy",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      19
+     ],
+     "why": "This may be used for small cancers in people not well enough for surgery, and she is fit."
+    },
+    {
+     "t": "Arterial embolism",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      19
+     ],
+     "why": "This may shrink a cancer and control symptoms in people not well enough for surgery."
+    },
+    {
+     "t": "Combined immunotherapy",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      19
+     ],
+     "why": "This is for metastatic disease, and her scans show no spread."
+    }
+   ],
+   "idea": "For small localised renal cell carcinomas, partial nephrectomy is preferred because it aims to control the cancer while preserving kidney function."
+  },
+  {
+   "id": "kc-sba-ablate",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Disease in the kidney",
+   "stem": "An 81-year-old man has a 2 cm renal cell carcinoma in his right kidney, confirmed by biopsy. There is no spread. He has severe COPD and heart failure, and the anaesthetic team advises that he is not well enough for an operation. The tumour has grown on repeat scans, and he would like treatment.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Cryotherapy",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Partial nephrectomy",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      21
+     ],
+     "why": "This is preferred for small tumours, but he is not well enough for surgery."
+    },
+    {
+     "t": "Radical nephrectomy",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "This is typical for larger tumours in people who can have surgery."
+    },
+    {
+     "t": "Chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      21
+     ],
+     "why": "This is not often used for kidney cancer."
+    },
+    {
+     "t": "Combined immunotherapy",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "This is for metastatic disease that needs systemic therapy, and he has no spread."
+    }
+   ],
+   "idea": "Cryotherapy or radiofrequency ablation may be used for small kidney cancers in people not well enough for surgery."
+  },
+  {
+   "id": "kc-sba-calcium",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it shows",
+   "stem": "A 67-year-old man has two months of thirst, constipation and weight loss. His adjusted calcium is 3.1 mmol/L. CT shows an 8 cm solid mass in his left kidney and several lung nodules. A bone scan is normal.",
+   "task": "Which substance from the tumour is most likely to explain his calcium level?",
+   "options": [
+    {
+     "t": "Parathyroid hormone-related peptide",
+     "role": "key",
+     "rows": [
+      13,
+      12
+     ]
+    },
+    {
+     "t": "Hypoxia-inducible factor",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      13
+     ],
+     "why": "This increases new vessel formation in clear cell cancer; a raised PTHrP explains the calcium."
+    },
+    {
+     "t": "Vascular endothelial growth factor",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      13
+     ],
+     "why": "This drives new vessel growth, which targeted medicines inhibit."
+    },
+    {
+     "t": "Active vitamin D (calcitriol)",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This would not explain it as well: a raised PTHrP is the pattern described in metastatic renal cell carcinoma."
+    },
+    {
+     "t": "Programmed cell death protein 1",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      13
+     ],
+     "why": "This is the target of PD-1 inhibitors, and does not explain a raised calcium."
+    }
+   ],
+   "idea": "In hypercalcaemia caused by PTHrP from renal cell carcinoma, PTHrP is raised and parathyroid hormone is suppressed."
+  },
+  {
+   "id": "kc-sba-mets",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Disease that has spread",
+   "stem": "A 60-year-old woman has clear cell renal cell carcinoma that has spread to her lungs, liver and lymph nodes. She is breathless on exertion but otherwise independent. The metastases are growing on repeat scans. She has no autoimmune disease and wants active treatment.",
+   "task": "What is the most appropriate first-line systemic treatment?",
+   "options": [
+    {
+     "t": "A PD-1 inhibitor with a VEGF inhibitor",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Cytotoxic chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "This is not often used for kidney cancer."
+    },
+    {
+     "t": "Radiotherapy to both lungs",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "Radiotherapy is sometimes used to control symptoms and is not a systemic treatment."
+    },
+    {
+     "t": "Active surveillance with regular scans",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      24
+     ],
+     "why": "This may suit selected patients with disease confined to the kidney; hers is spreading and growing."
+    },
+    {
+     "t": "Radiofrequency ablation of the kidney",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      24
+     ],
+     "why": "This suits small cancers in people not well enough for surgery."
+    }
+   ],
+   "idea": "Most patients with metastatic renal cell carcinoma who need systemic therapy start with a PD-1 inhibitor plus a CTLA-4 or VEGF inhibitor."
+  }
+ ]
+}

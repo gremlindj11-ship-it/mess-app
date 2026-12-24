@@ -1,0 +1,199 @@
+{
+  "topic": "Raised intracranial pressure",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "open-access articles (CC BY)",
+  "covers": "It covers why the pressure rises, how it shows, what to do first, when a scan must come before a lumbar puncture, and why hyperventilation is only a bridge. Several lines are about people with a brain tumour or a head injury and say so.",
+  "not_covered": "The gaps list what no open source covered.",
+  "idea": "The skull can't stretch. Once brain, blood and fluid have no room left to trade, a little more swelling sends the pressure up fast, and blood flow to the brain falls.",
+  "idea_rows": [
+    4,
+    5,
+    6
+  ],
+  "predict": {
+    "q": "Someone with a brain tumour has a worsening headache and is getting drowsy. Do you wait for the CT before you treat?",
+    "opts": [
+      "No, treat now and scan urgently",
+      "Yes, the scan comes first",
+      "Yes, unless a pupil is fixed and dilated"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "A CT head is urgent, but it should not delay treatment of suspected herniation. A fixed dilated pupil is a late sign, so do not wait for it.",
+    "rows": [
+      21,
+      9
+    ]
+  },
+  "explain": {
+    "q": "Why don't you wait for a scan or a fixed pupil when intracranial pressure may be rising?",
+    "check": [
+      "A fixed dilated pupil, posturing and the Cushing response are late signs",
+      "CT is urgent but should not delay treatment",
+      "Small rises in volume can send the pressure up fast and lead to herniation"
+    ],
+    "rows": [
+      9,
+      21,
+      6
+    ]
+  },
+  "steps": [
+    {
+      "h": "What makes you suspect it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "In someone with a brain tumour: worsening headache or vomiting, falling consciousness, or a new focal deficit."
+        },
+        {
+          "row": 8,
+          "short": "If there is papilloedema, expect headache, nausea, vomiting and visual symptoms."
+        },
+        {
+          "row": 9,
+          "short": "A fixed dilated pupil, posturing and the Cushing response are late. Don't wait for them."
+        },
+        {
+          "row": 2,
+          "short": "The Cushing triad: slow heart rate, irregular breathing and high blood pressure."
+        }
+      ]
+    },
+    {
+      "h": "What do you do first, if there is a tumour?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Head up, neck straight, airway safe. Avoid low oxygen and low blood pressure."
+        },
+        {
+          "row": 21,
+          "short": "Get an urgent CT head, but don't let it delay treatment."
+        },
+        {
+          "row": 17,
+          "short": "With a tumour, call neurosurgery immediately. Steroids and osmotherapy only buy time."
+        },
+        {
+          "row": 19,
+          "short": "Only for swelling around a tumour: dexamethasone is the mainstay."
+        }
+      ],
+      "bridge": "These steps come from guidance on people with a brain tumour."
+    },
+    {
+      "h": "What else brings it down?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 14,
+          "short": "After a head injury: boluses of mannitol or hypertonic saline, guided by the measured pressure."
+        },
+        {
+          "row": 15,
+          "short": "Brief hyperventilation is only a bridge when herniation is about to happen. Too long risks cerebral ischaemia."
+        },
+        {
+          "row": 16,
+          "short": "Low carbon dioxide narrows brain vessels, so hyperventilation lowers pressure, but it also cuts blood flow."
+        },
+        {
+          "row": 18,
+          "short": "If nothing else works, part of the skull can be removed."
+        },
+        {
+          "row": 3,
+          "short": "Treat it step by step, or remove any haematoma, while keeping cerebral perfusion pressure in its target range."
+        },
+        {
+          "row": 12,
+          "short": "Raising the head helps blood and spinal fluid drain from the brain."
+        }
+      ]
+    },
+    {
+      "h": "Why does the pressure climb so fast?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "The skull holds a fixed volume. If one part grows, another has to shrink."
+        },
+        {
+          "row": 6,
+          "short": "Once that runs out, a small rise in volume sends the pressure up fast, and the brain may herniate."
+        },
+        {
+          "row": 5,
+          "short": "Blood flow is driven by mean arterial pressure minus intracranial pressure, so it falls as the pressure rises."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "Changes in intracranial pressure depend on factors such as an expanding volume inside the skull, how it is shared between brain, blood, cerebrospinal fluid, lesions and oedema, how elastic these are, and whether there are lesions."
+        },
+        {
+          "row": 20,
+          "short": "After traumatic brain injury, raised pressure left untreated can end in cerebral herniation in the worst case."
+        },
+        {
+          "row": 22,
+          "short": "The reference range now used for normal pressure is 7 to 15 mmHg, though few direct measurements in healthy people support it."
+        },
+        {
+          "row": 23,
+          "short": "In a systematic review, the reference range was 0.9 to 16.3 mmHg lying on the back and minus 5.9 to 8.3 mmHg upright."
+        }
+      ]
+    },
+    {
+      "h": "When is a lumbar puncture dangerous?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 11,
+          "short": "If you suspect idiopathic intracranial hypertension, scan first: a mass or hydrocephalus risks herniation."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A fixed dilated pupil and the Cushing response are late signs.",
+    "CT is urgent, but should not delay treatment of suspected herniation.",
+    "Hyperventilation is only a short-term bridge."
+  ],
+  "remember_rows": [
+    [
+      9
+    ],
+    [
+      21
+    ],
+    [
+      15
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Whether steroids have a place after a head injury"
+    },
+    {
+      "t": "A plain list of causes"
+    },
+    {
+      "t": "UK doses of mannitol, hypertonic saline and dexamethasone"
+    }
+  ],
+  "trim": true
+}

@@ -1,0 +1,269 @@
+{
+ "topic": "Central retinal artery occlusion",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "crao-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Looking at the eye",
+   "stem": "A 72-year-old man with hypertension lost the sight in his right eye over a few seconds this morning. There is no pain, and he has had no floaters or flashes. Acuity is hand movements, with a right relative afferent pupillary defect. The retina is pale, with a red spot at the macula and narrowed arteries.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Central retinal artery occlusion",
+     "role": "key",
+     "rows": [
+      11,
+      13
+     ]
+    },
+    {
+     "t": "Central retinal vein occlusion",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This may show retinal haemorrhages, twisted vessels and cotton wool spots; his retina is pale."
+    },
+    {
+     "t": "Branch retinal artery occlusion",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This causes milder loss with local field defects; he has lost nearly all sight in the eye."
+    },
+    {
+     "t": "Retinal detachment",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This gives floaters, flashes or a curtain in the vision; he has none of these."
+    },
+    {
+     "t": "Occlusion with cilioretinal sparing",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Central vision is preserved in this; his acuity is hand movements."
+    }
+   ],
+   "idea": "Central retinal artery occlusion typically presents with sudden, painless loss of vision in one eye, with a cherry-red spot and retinal opacity."
+  },
+  {
+   "id": "crao-sba-gca",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Emergency treatment",
+   "stem": "A 78-year-old woman has sudden, painless loss of vision in her left eye. For 3 weeks she has had a new temporal headache, scalp tenderness and jaw pain on chewing. The retina is pale with a cherry-red spot. ESR and CRP have been sent.",
+   "task": "Which treatment should be given now?",
+   "options": [
+    {
+     "t": "High-dose glucocorticoids",
+     "role": "key",
+     "rows": [
+      22,
+      8
+     ]
+    },
+    {
+     "t": "Glucocorticoids once blood results are back",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "The drug is right, but it should be started as soon as giant cell arteritis is suspected."
+    },
+    {
+     "t": "Antiplatelet therapy as the main treatment",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      8
+     ],
+     "why": "This suits late presentation of non-arteritic disease; her symptoms suggest giant cell arteritis."
+    },
+    {
+     "t": "Ocular massage and pressure-lowering drugs",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "These do not change the clinical outcome and leave arteritis untreated."
+    },
+    {
+     "t": "Pan-retinal photocoagulation",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is considered if new vessels develop later; it does not treat arteritis."
+    }
+   ],
+   "idea": "High-dose glucocorticoids should be started as soon as giant cell arteritis is suspected."
+  },
+  {
+   "id": "crao-sba-early",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Emergency treatment",
+   "stem": "A 66-year-old man phones his optometrist and is seen at once. He lost the vision in his left eye 1 hour ago, without pain. He has no headache, jaw pain or limb weakness. The optometrist sees a cherry-red spot and narrowed retinal arteries.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency transfer to hospital for stroke and eye assessment",
+     "role": "key",
+     "rows": [
+      19,
+      20,
+      7
+     ]
+    },
+    {
+     "t": "Ocular massage, then eye clinic review next day",
+     "role": "do not",
+     "rows": [
+      21,
+      7
+     ],
+     "why": "Massage does not change the outcome, and time is critical."
+    },
+    {
+     "t": "Referral to stroke clinic after starting an antiplatelet",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This suits people who present too late for thrombolysis; he has been seen within an hour."
+    },
+    {
+     "t": "Urgent laser treatment to the retina",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Pan-retinal photocoagulation is for new vessels that develop later."
+    },
+    {
+     "t": "Blood tests for lipids and HbA1c first",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      7
+     ],
+     "why": "These belong to the workup, but they should not delay emergency assessment."
+    }
+   ],
+   "idea": "Someone with central retinal artery occlusion should be reviewed promptly so that thrombolysis can be considered."
+  },
+  {
+   "id": "crao-sba-late",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 70-year-old woman who smokes comes to the eye department 4 days after sudden, painless loss of vision in her right eye. Central retinal artery occlusion is confirmed. She has no symptoms of giant cell arteritis, inflammatory markers are normal, the pulse is regular and there are no new vessels in the eye. She takes no medicines.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Antiplatelet therapy and stroke clinic referral",
+     "role": "key",
+     "rows": [
+      23,
+      26
+     ]
+    },
+    {
+     "t": "Intravenous thrombolysis today",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      23
+     ],
+     "why": "Thrombolysis is considered only within a time window; she has presented too late."
+    },
+    {
+     "t": "Paracentesis and pressure-lowering drugs",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "These treatments do not change the clinical outcome."
+    },
+    {
+     "t": "High-dose glucocorticoids",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      8
+     ],
+     "why": "These treat suspected giant cell arteritis; she has no symptoms and normal inflammatory markers."
+    },
+    {
+     "t": "Pan-retinal photocoagulation",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is considered if new vessels develop; she has none."
+    }
+   ],
+   "idea": "People who present too late for thrombolysis can start antiplatelet therapy and be referred to a stroke clinic for workup and secondary prevention."
+  },
+  {
+   "id": "crao-sba-cilio",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it presents",
+   "stem": "A 68-year-old man has a confirmed central retinal artery occlusion in his left eye. He has lost most of his side vision, but he can still read small print with that eye. The retina is pale except for a patch at the macula.",
+   "task": "What best explains his preserved reading vision?",
+   "options": [
+    {
+     "t": "Macular supply from a cilioretinal artery",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Occlusion of a branch artery only",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Branch occlusion causes local field defects, but a central occlusion has been confirmed."
+    },
+    {
+     "t": "New vessels growing across the macula",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "New vessels are a later complication of ischaemia, not a source of preserved sight."
+    },
+    {
+     "t": "Spontaneous reopening of the central artery",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      6
+     ],
+     "why": "Spontaneous recovery is unlikely, and the surrounding retina is still pale."
+    },
+    {
+     "t": "Arteritic disease that spares the inner retina",
+     "role": "do not",
+     "rows": [
+      9,
+      6
+     ],
+     "why": "Arteritis blocks the artery lumen and causes ischaemia; it does not spare central vision."
+    }
+   ],
+   "idea": "With cilioretinal sparing, central vision is preserved because the macula is still supplied by the cilioretinal artery."
+  }
+ ]
+}

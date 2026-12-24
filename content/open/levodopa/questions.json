@@ -1,0 +1,211 @@
+{
+ "topic": "Levodopa",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ldopa-sba-nbm",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "In hospital",
+   "stem": "A 76-year-old man with Parkinson's disease is admitted with a swallowing problem after a stroke. He is nil by mouth, and has missed two doses of co-careldopa. He is becoming stiff. A nasogastric tube is in place and its position is confirmed.",
+   "task": "What is the most appropriate next step for his Parkinson's treatment?",
+   "options": [
+    {
+     "t": "Give his levodopa through the nasogastric tube",
+     "role": "key",
+     "rows": [
+      24,
+      23
+     ]
+    },
+    {
+     "t": "Withhold levodopa until he can swallow safely",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Long gaps can lead to parkinsonism-hyperpyrexia syndrome."
+    },
+    {
+     "t": "Start haloperidol for the stiffness",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Haloperidol can worsen parkinsonism."
+    },
+    {
+     "t": "Give metoclopramide before each feed",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Metoclopramide can worsen parkinsonism."
+    },
+    {
+     "t": "Stop levodopa for good, as it has not slowed the disease",
+     "role": "do not",
+     "rows": [
+      6,
+      22
+     ],
+     "why": "It treats symptoms, and sudden stopping can cause serious withdrawal symptoms."
+    }
+   ],
+   "idea": "Parkinson's medicines should not be withheld, and levodopa can be given through a nasogastric tube."
+  },
+  {
+   "id": "ldopa-sba-fluct",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Wearing off and dyskinesia",
+   "stem": "A 66-year-old woman has taken co-beneldopa for seven years. Each dose helps, but in the last hour before the next one she becomes slow and stiff again. She improves after taking it. She has no twisting or writhing movements.",
+   "task": "What best explains her symptoms?",
+   "options": [
+    {
+     "t": "Wearing off",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Peak-dose dyskinesia",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is extra involuntary movement at the peak of the response, not stiffness before the next dose."
+    },
+    {
+     "t": "Impulse control disorder",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This shows as compulsive gambling, shopping, eating or hypersexuality."
+    },
+    {
+     "t": "Parkinsonism-hyperpyrexia syndrome",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "This follows withdrawal of treatment and causes fever, stiffness and confusion."
+    },
+    {
+     "t": "Drug-induced parkinsonism",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This follows medicines such as metoclopramide or haloperidol, and would not track each dose."
+    }
+   ],
+   "idea": "A gradual return of symptoms before the next dose is due is called wearing off."
+  },
+  {
+   "id": "ldopa-sba-antiemetic",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Medicines and food",
+   "stem": "A 70-year-old man with Parkinson's disease takes co-careldopa. He is due to have a hernia repair and was very sick after his last anaesthetic. The team is planning what to prescribe for nausea.",
+   "task": "Which medicine should be avoided because it can worsen his movement symptoms?",
+   "options": [
+    {
+     "t": "Metoclopramide",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Entacapone",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This can be added to levodopa when the effect is wearing off."
+    },
+    {
+     "t": "Benserazide",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This blocks conversion of levodopa outside the brain and does not enter the brain."
+    },
+    {
+     "t": "Carbidopa",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This is already in co-careldopa and does not enter the brain."
+    },
+    {
+     "t": "Opicapone",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This can be added to levodopa when the effect is wearing off."
+    }
+   ],
+   "idea": "Metoclopramide can bring on or worsen parkinsonism, so it should be withheld before surgery."
+  },
+  {
+   "id": "ldopa-sba-carbidopa",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 63-year-old man has just been diagnosed with Parkinson's disease and is about to start co-careldopa. He asks why his tablet contains two medicines rather than levodopa alone.",
+   "task": "What is the main role of the second medicine, carbidopa?",
+   "options": [
+    {
+     "t": "It blocks conversion of levodopa to dopamine outside the brain",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "It crosses into the brain and acts directly on dopamine receptors",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      2
+     ],
+     "why": "Carbidopa does not cross the blood–brain barrier."
+    },
+    {
+     "t": "It slows the loss of dopamine neurons",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Levodopa treatment does not affect progression."
+    },
+    {
+     "t": "It helps the gut absorb protein",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Protein can reduce levodopa absorption; carbidopa does not act on this."
+    },
+    {
+     "t": "It prevents impulse control disorders",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "These can still occur with levodopa."
+    }
+   ],
+   "idea": "Carbidopa reduces peripheral effects such as nausea and leaves more levodopa to reach the brain."
+  }
+ ]
+}

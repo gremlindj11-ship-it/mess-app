@@ -1,0 +1,327 @@
+{
+ "topic": "Hyperparathyroidism",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hyperpt-sba-next",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Proving it is primary",
+   "stem": "A 62-year-old woman feels tired and constipated. Adjusted calcium is 2.78 mmol/L and is 2.80 mmol/L when repeated two weeks later. Parathyroid hormone is above the reference range and renal function is normal. She takes no regular medicines. Her urinary calcium has not been measured.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Calcium/creatinine clearance ratio",
+     "role": "key",
+     "rows": [
+      21,
+      19
+     ]
+    },
+    {
+     "t": "Sestamibi scan of the parathyroid glands",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Localisation is only for planning surgery, after the decision to operate."
+    },
+    {
+     "t": "High-resolution ultrasound scan of the neck",
+     "role": "do not",
+     "rows": [
+      26,
+      29
+     ],
+     "why": "Ultrasound localises a gland before surgery; it does not confirm the diagnosis."
+    },
+    {
+     "t": "Skull and hand X-rays for bone resorption",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "These changes belong to severe disease and are now rare where calcium is routinely screened."
+    },
+    {
+     "t": "Genetic testing for endocrine neoplasia type 1",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      21
+     ],
+     "why": "That syndrome comes with early onset and several glands; she is 62, and the look-alike must be excluded first."
+    }
+   ],
+   "idea": "Familial hypocalciuric hypercalcaemia mimics primary hyperparathyroidism and must be excluded with the calcium/creatinine clearance ratio."
+  },
+  {
+   "id": "hyperpt-sba-secondary",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Three kinds of overactivity",
+   "stem": "A 58-year-old man with long-standing chronic kidney disease has bone pain. Adjusted calcium is just below the reference range, phosphate is raised and parathyroid hormone is markedly raised. He has not had a kidney transplant.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Secondary hyperparathyroidism",
+     "role": "key",
+     "rows": [
+      4,
+      5
+     ]
+    },
+    {
+     "t": "Primary hyperparathyroidism",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      5
+     ],
+     "why": "Primary disease raises calcium; his is low."
+    },
+    {
+     "t": "Tertiary hyperparathyroidism",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "This also follows chronic kidney disease, but with persistent hypercalcaemia."
+    },
+    {
+     "t": "Familial hypocalciuric hypercalcaemia",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      5
+     ],
+     "why": "This is a benign condition that mimics primary disease, with a raised calcium."
+    },
+    {
+     "t": "Normocalcaemic hyperparathyroidism",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "This is diagnosed only when secondary causes such as renal insufficiency have been excluded."
+    }
+   ],
+   "idea": "In secondary hyperparathyroidism, parathyroid hormone is raised in response to a low calcium or high phosphate, so calcium is low or normal."
+  },
+  {
+   "id": "hyperpt-sba-negativescan",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Surgery and its alternatives",
+   "stem": "A 55-year-old woman has primary hyperparathyroidism with recurrent kidney stones. Familial hypocalciuric hypercalcaemia has been excluded and she has agreed to surgery. Neck ultrasound and sestamibi scans show no abnormal gland.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Go ahead with parathyroidectomy, expecting disease of several glands",
+     "role": "key",
+     "rows": [
+      27,
+      30
+     ]
+    },
+    {
+     "t": "Withdraw the diagnosis, as neither scan shows an adenoma",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Imaging neither confirms nor excludes the diagnosis."
+    },
+    {
+     "t": "Repeat both of the localisation scans before deciding on surgery",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Repeating negative tests adds little information and delays surgery."
+    },
+    {
+     "t": "Start a low calcium diet and review her calcium after a year",
+     "role": "do not",
+     "rows": [
+      35
+     ],
+     "why": "Restricting calcium may stimulate more parathyroid hormone."
+    },
+    {
+     "t": "Start alendronate to bring her calcium level down before any surgery",
+     "role": "do not",
+     "rows": [
+      34
+     ],
+     "why": "Bisphosphonates increase bone density but do not reduce calcium."
+    }
+   ],
+   "idea": "A negative scan suggests disease of several glands; it does not remove the reason to operate."
+  },
+  {
+   "id": "hyperpt-sba-haematoma",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "After the operation",
+   "stem": "Four hours after parathyroidectomy, a 60-year-old man on the ward has a tense, rapidly enlarging swelling under his neck wound and is struggling to breathe. The operating theatre is ten minutes away.",
+   "task": "What is the most appropriate immediate action?",
+   "options": [
+    {
+     "t": "Open the wound at the bedside to relieve the pressure",
+     "role": "key",
+     "rows": [
+      41,
+      39
+     ]
+    },
+    {
+     "t": "Transfer him to theatre before the wound is touched",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "Evacuation in theatre follows; decompression at the bedside comes first."
+    },
+    {
+     "t": "Give intravenous calcium gluconate and check his calcium",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      39
+     ],
+     "why": "This treats symptomatic hypocalcaemia, which causes tingling and cramps, not an expanding swelling."
+    },
+    {
+     "t": "Arrange an urgent ultrasound scan of the neck swelling",
+     "role": "do not",
+     "rows": [
+      41,
+      29
+     ],
+     "why": "A rapidly expanding haematoma needs immediate decompression, so a scan would cost time."
+    },
+    {
+     "t": "Measure parathyroid hormone to look for remaining disease",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      41
+     ],
+     "why": "Biochemical cure is a later question; the swelling is the emergency."
+    }
+   ],
+   "idea": "A rapidly expanding neck haematoma after parathyroidectomy needs immediate bedside decompression, then evacuation in theatre."
+  },
+  {
+   "id": "hyperpt-sba-hungry",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "After the operation",
+   "stem": "Two days after removal of a large parathyroid adenoma, a 49-year-old woman with severe bone disease has muscle cramps and tingling around the mouth. Calcium and phosphate are both low.",
+   "task": "What best explains these results?",
+   "options": [
+    {
+     "t": "Rapid uptake of minerals by newly forming bone",
+     "role": "key",
+     "rows": [
+      42,
+      43
+     ]
+    },
+    {
+     "t": "Continued hormone release from a missed adenoma",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      43
+     ],
+     "why": "Excess parathyroid hormone would raise calcium, not lower it."
+    },
+    {
+     "t": "Phosphate retention because of reduced kidney function",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      43
+     ],
+     "why": "High phosphate goes with chronic kidney disease; hers is low."
+    },
+    {
+     "t": "Bone resorption driven by loss of parathyroid tissue",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      17
+     ],
+     "why": "Excess hormone drives resorption; losing it shifts bone towards formation."
+    },
+    {
+     "t": "Low urinary calcium loss from an inherited condition",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      43
+     ],
+     "why": "Familial hypocalciuric hypercalcaemia has a raised calcium."
+    }
+   ],
+   "idea": "In hungry bone syndrome, the sudden loss of parathyroid hormone shifts bone towards formation, and it takes up calcium and phosphate."
+  },
+  {
+   "id": "hyperpt-sba-cinacalcet",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Surgery and its alternatives",
+   "stem": "An 84-year-old woman with severe heart failure has primary hyperparathyroidism. She has troublesome thirst and constipation, and her calcium remains high. The surgical team and the patient agree that an operation is not suitable. Her bone density is normal.",
+   "task": "Which medicine is most appropriate to treat her raised calcium?",
+   "options": [
+    {
+     "t": "Cinacalcet",
+     "role": "key",
+     "rows": [
+      33,
+      32
+     ]
+    },
+    {
+     "t": "Alendronate",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "Bisphosphonates increase bone density but do not reduce calcium."
+    },
+    {
+     "t": "Calcium carbonate",
+     "role": "elsewhere",
+     "rows": [
+      40
+     ],
+     "why": "This follows intravenous calcium when hypocalcaemia occurs after surgery."
+    },
+    {
+     "t": "Vitamin D",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      37
+     ],
+     "why": "This is given cautiously in primary disease because it may worsen hypercalcaemia."
+    },
+    {
+     "t": "Lithium",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Long-term lithium may itself cause hypercalcaemia with a raised parathyroid hormone."
+    }
+   ],
+   "idea": "Cinacalcet lowers calcium and parathyroid hormone, and medicine may be offered when surgery is not suitable."
+  }
+ ]
+}

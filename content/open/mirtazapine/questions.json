@@ -1,0 +1,212 @@
+{
+ "topic": "Mirtazapine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mirt-sba-fever",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Less common harms",
+   "stem": "A 52-year-old man has taken mirtazapine for five weeks. He now has a temperature of 38.6°C, a very sore throat and several mouth ulcers. He has no cough or rash.",
+   "task": "Which test is most important now?",
+   "options": [
+    {
+     "t": "Full blood count",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Serum sodium",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Low sodium is a rare effect, but does not cause fever and mouth ulcers."
+    },
+    {
+     "t": "Serum lipids",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Weight gain is common, but lipids would not explain this illness."
+    },
+    {
+     "t": "Thyroid function",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This would not detect a problem with the blood cells."
+    },
+    {
+     "t": "Creatine kinase",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This looks for muscle breakdown, which would not explain mouth ulcers."
+    }
+   ],
+   "idea": "Fever, sore throat and mouth ulcers in someone taking mirtazapine could be due to a problem with the blood cells."
+  },
+  {
+   "id": "mirt-sba-sodium",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Less common harms",
+   "stem": "A 79-year-old woman became confused three weeks after starting citalopram. Serum sodium was 121 mmol/L. Citalopram was stopped and her sodium is now normal. She still has moderate depression, with poor sleep and a poor appetite.",
+   "task": "Which antidepressant is the most suitable alternative?",
+   "options": [
+    {
+     "t": "Mirtazapine",
+     "role": "key",
+     "rows": [
+      15,
+      14
+     ]
+    },
+    {
+     "t": "Sertraline",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "This is another SSRI, and low sodium is more common with SSRIs."
+    },
+    {
+     "t": "Fluoxetine",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "This is another SSRI, and low sodium is more common with SSRIs."
+    },
+    {
+     "t": "Paroxetine",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "This is another SSRI, and low sodium is more common with SSRIs."
+    },
+    {
+     "t": "St John's wort",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "This is not a suitable substitute, and it should not be used with mirtazapine."
+    }
+   ],
+   "idea": "Mirtazapine should be considered when a person who needs an antidepressant has risk factors for low sodium."
+  },
+  {
+   "id": "mirt-sba-weight",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Sleep, appetite and weight",
+   "stem": "A 41-year-old woman has taken mirtazapine for three months. Her mood and sleep are much better, but she is hungry all the time and has gained 5 kg. Thyroid function is normal.",
+   "task": "Which action of the medicine best explains her weight gain?",
+   "options": [
+    {
+     "t": "Blockade of H1 and 5-HT2C receptors",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Blockade of alpha-2 receptors",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "This increases the release of serotonin and noradrenaline."
+    },
+    {
+     "t": "Blockade of serotonin reuptake",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      3
+     ],
+     "why": "This is how SSRIs work, not mirtazapine."
+    },
+    {
+     "t": "Blockade of 5-HT3 receptors",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      10
+     ],
+     "why": "Mirtazapine does this, but it is not the action linked to food intake."
+    },
+    {
+     "t": "Blockade of monoamine oxidase",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      2
+     ],
+     "why": "This is how MAOIs work, not mirtazapine."
+    }
+   ],
+   "idea": "Weight gain is thought to come from blockade of H1 and 5-HT2C receptors, which can increase food intake."
+  },
+  {
+   "id": "mirt-sba-sedation",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Sleep, appetite and weight",
+   "stem": "A 60-year-old man starts mirtazapine at night. He takes no other medicines. Next morning he feels sleepy for several hours. He asks what he should avoid while his body gets used to it.",
+   "task": "Which of these would be most likely to make his sleepiness worse?",
+   "options": [
+    {
+     "t": "Drinking alcohol",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Taking paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This is not one of the medicines that adds to sedation."
+    },
+    {
+     "t": "Eating before the dose",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Mirtazapine is timed for bedtime because it causes sleepiness, not because of food."
+    },
+    {
+     "t": "Taking the dose earlier",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      4
+     ],
+     "why": "This tends to move the sedation into the night."
+    },
+    {
+     "t": "Drinking coffee at breakfast",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Sedation comes from histamine H1 blockade, which caffeine does not add to."
+    }
+   ],
+   "idea": "Alcohol with mirtazapine can make people very drowsy."
+  }
+ ]
+}

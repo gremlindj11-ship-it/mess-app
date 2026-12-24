@@ -1,0 +1,212 @@
+{
+ "topic": "GTN",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "gtn-sba-sildenafil",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who should not have it",
+   "stem": "A 59-year-old man has had chest tightness for 20 minutes. Blood pressure is 126/78 mmHg and pulse is 84 beats/min. He takes amlodipine and atorvastatin. His partner says that he also took sildenafil two hours ago. A nurse has GTN spray ready.",
+   "task": "Why should the GTN spray be withheld?",
+   "options": [
+    {
+     "t": "Together they can cause severe hypotension",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Its use with amlodipine can cause muscle damage",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Blood pressure medicines may add to a fall in blood pressure, but not to muscle damage."
+    },
+    {
+     "t": "Atorvastatin turns it into a harmful substance",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "The dangerous partners of nitrates are phosphodiesterase-5 inhibitors and riociguat, not atorvastatin."
+    },
+    {
+     "t": "Angina attacks should be treated with a patch",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Patches are used to prevent attacks, not to treat them."
+    },
+    {
+     "t": "Chest pain is a reason to avoid nitrates",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "GTN spray is used to treat angina when chest pain starts."
+    }
+   ],
+   "idea": "Phosphodiesterase-5 inhibitors such as sildenafil are contraindicated with nitrates, because of the risk of hypotension and shock."
+  },
+  {
+   "id": "gtn-sba-tolerance",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Tolerance and stopping",
+   "stem": "A 68-year-old woman wears a GTN patch to prevent angina. It worked well at first, but her angina has returned over the past month. She changes the patch every morning and is never without one. Blood pressure and ECG are unchanged.",
+   "task": "What best explains the loss of effect?",
+   "options": [
+    {
+     "t": "Tolerance from continuous nitrate use",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Failure of the skin to absorb the medicine",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      7
+     ],
+     "why": "The patch worked at first; constant wear without a break points to tolerance."
+    },
+    {
+     "t": "Reflex tachycardia from low blood pressure",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Her blood pressure is unchanged, and this would not develop slowly over a month."
+    },
+    {
+     "t": "Methaemoglobinaemia from high doses",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This is very rare and does not explain a gradual return of angina."
+    },
+    {
+     "t": "Sudden withdrawal of the patch",
+     "role": "do not",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "She has never been without a patch."
+    }
+   ],
+   "idea": "Nitrates lose their effect with continuous use, so a nitrate-free interval is required."
+  },
+  {
+   "id": "gtn-sba-rvinfarct",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who should not have it",
+   "stem": "A 64-year-old man has crushing chest pain and an inferior ST-elevation myocardial infarction. Right-sided ECG leads show right ventricular infarction. Blood pressure is 98/60 mmHg, the jugular venous pressure is raised and the lungs are clear.",
+   "task": "Which treatment should be avoided?",
+   "options": [
+    {
+     "t": "GTN",
+     "role": "key",
+     "rows": [
+      15,
+      3
+     ]
+    },
+    {
+     "t": "Aspirin",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Aspirin does not lower preload; nitrates are the contraindicated treatment here."
+    },
+    {
+     "t": "Oxygen if hypoxic",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Oxygen does not lower preload and is suitable if he is hypoxic."
+    },
+    {
+     "t": "Urgent angiography",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "The warning in right ventricular infarction concerns nitrates."
+    },
+    {
+     "t": "Heart rhythm monitoring",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Monitoring carries no risk to preload."
+    }
+   ],
+   "idea": "Nitrates reduce venous return, and they are contraindicated in acute right ventricular infarction."
+  },
+  {
+   "id": "gtn-sba-spray",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating and preventing angina",
+   "stem": "A 70-year-old woman with stable angina is given her first GTN spray. She asks how to use it when chest pain comes on while she is shopping. She takes no other medicines apart from aspirin.",
+   "task": "What is the most important advice for the first use?",
+   "options": [
+    {
+     "t": "Sit down, then spray under the tongue",
+     "role": "key",
+     "rows": [
+      8,
+      5
+     ]
+    },
+    {
+     "t": "Keep walking, then spray under the tongue",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Patients should be sitting down, because GTN can cause syncope."
+    },
+    {
+     "t": "Lie flat, then spray onto the chest",
+     "role": "do not",
+     "rows": [
+      5,
+      8
+     ],
+     "why": "The spray goes under the tongue, and sitting down is advised."
+    },
+    {
+     "t": "Sit down, then swallow the spray with water",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "The spray is used under the tongue, not swallowed."
+    },
+    {
+     "t": "Wait an hour, then spray if pain continues",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "It is used when chest pain starts."
+    }
+   ],
+   "idea": "GTN works quickly and can cause syncope, so patients sit down and spray under the tongue."
+  }
+ ]
+}

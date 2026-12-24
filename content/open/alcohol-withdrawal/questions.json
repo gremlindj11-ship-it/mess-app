@@ -1,0 +1,281 @@
+{
+ "topic": "Alcohol withdrawal",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "alcwd-sba-dt",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Benzodiazepines",
+   "stem": "A 52-year-old man was admitted with a wrist fracture 3 days ago. He is now shaking, sweating and shouting at insects he sees on the wall. Temperature is 38.1°C and pulse 128. His wife says he drinks a bottle of vodka daily. Head CT, chest X-ray, glucose and oxygen level are normal.",
+   "task": "What is the most appropriate first drug treatment for his agitation?",
+   "options": [
+    {
+     "t": "Diazepam",
+     "role": "key",
+     "rows": [
+      26,
+      21,
+      10
+     ]
+    },
+    {
+     "t": "Haloperidol",
+     "role": "do not",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "It should not be given alone in delirium tremens and can lower the seizure threshold."
+    },
+    {
+     "t": "Thiamine",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      26
+     ],
+     "why": "It is given to prevent Wernicke's encephalopathy, but it does not treat the agitation of delirium tremens."
+    },
+    {
+     "t": "Phenytoin",
+     "role": "do not",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "An anticonvulsant is not the treatment; benzodiazepines come first in delirium tremens."
+    },
+    {
+     "t": "Lactulose",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      26
+     ],
+     "why": "This is for hepatic encephalopathy, a different cause of delirium."
+    }
+   ],
+   "idea": "In delirium tremens, benzodiazepines in adequate doses should come first, before an antipsychotic is considered."
+  },
+  {
+   "id": "alcwd-sba-thiamine",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Thiamine",
+   "stem": "A 47-year-old woman with alcohol dependence is admitted with pneumonia. She has lost weight and eats one meal a day. She is alert and orientated, with normal eye movements and gait. Chlordiazepoxide has been started for withdrawal. She has no allergies.",
+   "task": "What is the most appropriate way to prevent Wernicke's encephalopathy?",
+   "options": [
+    {
+     "t": "Thiamine by injection",
+     "role": "key",
+     "rows": [
+      32,
+      30,
+      31
+     ]
+    },
+    {
+     "t": "Thiamine by mouth",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      32
+     ],
+     "why": "Little may be absorbed in malnutrition; her weight loss, poor diet and acute illness put her at high risk."
+    },
+    {
+     "t": "Thiamine only if confusion develops",
+     "role": "do not",
+     "rows": [
+      30,
+      32
+     ],
+     "why": "The aim is prevention, so it is given before signs appear."
+    },
+    {
+     "t": "Folic acid by mouth",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "Wernicke's encephalopathy results from lack of thiamine."
+    },
+    {
+     "t": "A higher dose of chlordiazepoxide",
+     "role": "do not",
+     "rows": [
+      20,
+      30
+     ],
+     "why": "This treats withdrawal but does not correct thiamine deficiency."
+    }
+   ],
+   "idea": "People at high risk of Wernicke's encephalopathy should be offered thiamine by injection."
+  },
+  {
+   "id": "alcwd-sba-wernicke",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Signs not to miss",
+   "stem": "A 55-year-old man with alcohol use disorder has become unsteady over two days. He walks with a wide base and has nystagmus, but is orientated and has no tremor. He has no weakness or speech disturbance. Glucose, head CT and MRI for stroke are normal.",
+   "task": "What is the most appropriate treatment to start now?",
+   "options": [
+    {
+     "t": "Thiamine, given intravenously",
+     "role": "key",
+     "rows": [
+      35,
+      34,
+      33
+     ]
+    },
+    {
+     "t": "Thiamine, given by mouth",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      31
+     ],
+     "why": "Wernicke's encephalopathy needs treatment by injection; little oral thiamine may be absorbed."
+    },
+    {
+     "t": "Diazepam, given by mouth",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      34
+     ],
+     "why": "This treats withdrawal; he has no tremor, and his signs suggest Wernicke's encephalopathy."
+    },
+    {
+     "t": "Haloperidol, given by injection",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "This is not a treatment for Wernicke's encephalopathy."
+    },
+    {
+     "t": "No treatment until confusion appears",
+     "role": "do not",
+     "rows": [
+      33,
+      34
+     ],
+     "why": "The three main signs are not always all present, and even one should raise suspicion."
+    }
+   ],
+   "idea": "Even one of the main signs could mean Wernicke's encephalopathy, which is treated with thiamine by injection, preferably intravenous."
+  },
+  {
+   "id": "alcwd-sba-advice",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Why stopping is dangerous",
+   "stem": "A 44-year-old man tells his GP that he drinks a litre of spirits a day and shakes each morning until his first drink. He had a withdrawal seizure last year. He plans to stop completely tonight, on his own at home. He feels well now and is not in withdrawal.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Keep drinking steadily until help is arranged",
+     "role": "key",
+     "rows": [
+      18,
+      17
+     ]
+    },
+    {
+     "t": "Stop tonight and take thiamine tablets",
+     "role": "do not",
+     "rows": [
+      17,
+      30
+     ],
+     "why": "Thiamine does not prevent seizures; stopping suddenly can lead to dangerous acute withdrawal."
+    },
+    {
+     "t": "Stop tonight and return if he has a seizure",
+     "role": "do not",
+     "rows": [
+      17,
+      8
+     ],
+     "why": "Stopping suddenly can lead to dangerous withdrawal, and he has had a seizure before."
+    },
+    {
+     "t": "Stop tonight with a week of phenytoin tablets",
+     "role": "do not",
+     "rows": [
+      25,
+      17
+     ],
+     "why": "An extra anticonvulsant should not be started to prevent withdrawal seizures."
+    },
+    {
+     "t": "Stop tonight with a friend staying overnight",
+     "role": "do not",
+     "rows": [
+      17,
+      19
+     ],
+     "why": "His previous seizure makes sudden, unsupervised withdrawal dangerous."
+    }
+   ],
+   "idea": "Someone dependent on alcohol may need to keep drinking at a steady pace until assisted withdrawal, because stopping suddenly can be dangerous."
+  },
+  {
+   "id": "alcwd-sba-liver",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Benzodiazepines",
+   "stem": "A 63-year-old man with decompensated cirrhosis is admitted with sweating, tremor and vomiting 14 hours after his last drink. He is alert, orientated and has no signs of encephalopathy. The team wants to lower the risk that sedation builds up during treatment.",
+   "task": "Which medicine is the most appropriate choice for his withdrawal symptoms?",
+   "options": [
+    {
+     "t": "Oxazepam",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Diazepam",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "It is often used, but one with a shorter half-life can be chosen in extensive liver disease to avoid over-sedation."
+    },
+    {
+     "t": "Chlordiazepoxide",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "It is often used, but one with a shorter half-life can be chosen in extensive liver disease to avoid over-sedation."
+    },
+    {
+     "t": "Haloperidol",
+     "role": "do not",
+     "rows": [
+      27,
+      20
+     ],
+     "why": "The standard treatment for withdrawal is a benzodiazepine."
+    },
+    {
+     "t": "Carbamazepine",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "The standard treatment for withdrawal is a benzodiazepine."
+    }
+   ],
+   "idea": "In extensive liver disease, a benzodiazepine with a shorter half-life, such as oxazepam, can be chosen to avoid gradual over-sedation."
+  }
+ ]
+}

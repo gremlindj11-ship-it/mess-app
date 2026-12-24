@@ -1,0 +1,219 @@
+{
+ "topic": "Alendronic acid",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "alen-sba-swallow",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 71-year-old woman started alendronic acid for osteoporosis six weeks ago. For three days she has had burning behind the breastbone and pain when she swallows. She takes it correctly and has never had reflux before. She has no weight loss or vomiting. Heart rate, blood pressure and ECG are normal.",
+   "task": "What is the most appropriate management of her alendronic acid?",
+   "options": [
+    {
+     "t": "Stop it and review her promptly",
+     "role": "key",
+     "rows": [
+      16,
+      15
+     ]
+    },
+    {
+     "t": "Continue it and add an antacid",
+     "role": "do not",
+     "rows": [
+      16,
+      12
+     ],
+     "why": "An antacid may hide symptoms of an ulcer, and can interfere with the medicine."
+    },
+    {
+     "t": "Continue it and take it with food",
+     "role": "do not",
+     "rows": [
+      7,
+      16
+     ],
+     "why": "Food reduces absorption, and the medicine could still injure the oesophagus."
+    },
+    {
+     "t": "Change the time to bedtime",
+     "role": "do not",
+     "rows": [
+      9,
+      8
+     ],
+     "why": "Lying down soon afterwards makes oesophageal irritation more likely."
+    },
+    {
+     "t": "Switch it to another oral bisphosphonate",
+     "role": "do not",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "The oesophagus needs assessing first, and other oral bisphosphonates can irritate it too."
+    }
+   ],
+   "idea": "People taking alendronic acid should stop it and get medical advice straight away for new or worse heartburn, or for difficulty or pain on swallowing."
+  },
+  {
+   "id": "alen-sba-achalasia",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 68-year-old woman has osteoporosis after a wrist fracture. She has achalasia and food often sticks behind her breastbone. Kidney function, calcium and vitamin D are normal, and she can sit upright. Her dentist found no problems last month. She asks whether she can have alendronic acid tablets.",
+   "task": "Which factor makes the tablets unsuitable?",
+   "options": [
+    {
+     "t": "Slow emptying of her oesophagus",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Previous break in her wrist",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "This is a reason for bone treatment, not a reason to avoid it."
+    },
+    {
+     "t": "Recent check of her teeth",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Regular dental check-ups are encouraged during treatment."
+    },
+    {
+     "t": "Amount of calcium in her blood",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Low calcium would be a problem, but hers is normal."
+    },
+    {
+     "t": "Filtration rate of her kidneys",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Severe renal impairment would matter, but hers is normal."
+    }
+   ],
+   "idea": "Oral bisphosphonates are contraindicated in people who have oesophageal problems that delay emptying, such as stricture or achalasia."
+  },
+  {
+   "id": "alen-sba-absorb",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "When it is used and how to take it",
+   "stem": "A 75-year-old man has taken alendronic acid for two years. His bone density has fallen and he has a new vertebral fracture. He takes each tablet when he gets up, with his calcium supplement and a mug of milky tea, and then sits upright to read. Vitamin D and kidney function are normal.",
+   "task": "What is the most likely reason for the poor response?",
+   "options": [
+    {
+     "t": "Reduced absorption of the tablets",
+     "role": "key",
+     "rows": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "t": "Faster clearance by the kidneys",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "His kidney function is normal, and poor function would slow clearance."
+    },
+    {
+     "t": "Resistance of his osteoclasts",
+     "role": "do not",
+     "rows": [
+      3,
+      10
+     ],
+     "why": "The way he takes the tablets is a more likely explanation."
+    },
+    {
+     "t": "Irritation of his oesophagus",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      8
+     ],
+     "why": "He sits upright and has no symptoms, and this would not explain bone loss."
+    },
+    {
+     "t": "Suppression of his vitamin D",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "His vitamin D is normal, and this is not how the medicine acts."
+    }
+   ],
+   "idea": "Alendronic acid should not be taken with mineral water, tea, coffee, juice or milk, because they reduce how much is absorbed."
+  },
+  {
+   "id": "alen-sba-bilateral",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 76-year-old woman has taken alendronic acid for nine years. She stepped off a kerb and broke the shaft of her right femur, without falling. X-ray shows a transverse fracture with thickening of the outer cortex. She had right thigh pain for a month beforehand. The fracture is being fixed today.",
+   "task": "What else should be arranged?",
+   "options": [
+    {
+     "t": "Imaging of the left femur",
+     "role": "key",
+     "rows": [
+      22,
+      20
+     ]
+    },
+    {
+     "t": "Imaging of the lumbar spine",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Vertebral fractures are common in osteoporosis, but this fracture pattern points to the other femur."
+    },
+    {
+     "t": "Imaging of the pelvis for cancer",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      22
+     ],
+     "why": "Cancer can cause fractures, but these features fit an atypical femoral fracture."
+    },
+    {
+     "t": "Biopsy of the jawbone",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Jaw damage is a separate rare effect, and she has no mouth symptoms."
+    },
+    {
+     "t": "A higher dose of alendronic acid",
+     "role": "do not",
+     "rows": [
+      20,
+      27
+     ],
+     "why": "Long treatment is linked to this fracture, so its continued use needs review."
+    }
+   ],
+   "idea": "After a femoral shaft fracture in someone taking a bisphosphonate, the other femur should be examined, because atypical fractures are often bilateral."
+  }
+ ]
+}

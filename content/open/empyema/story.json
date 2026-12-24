@@ -1,0 +1,183 @@
+{
+  "topic": "Empyema",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how a pleural space becomes infected, how people present, pleural fluid testing, antibiotics, chest drainage, and what to do when drainage fails.",
+  "not_covered": "The gaps list pleural fluid cut-offs, antibiotic choice and course length, drain size and when to choose early surgery.",
+  "idea": "Empyema is pus in the pleural space: suspect it when pneumonia does not respond, sample the fluid, start antibiotics and drain pus at once.",
+  "idea_rows": [
+    2,
+    14,
+    18,
+    25,
+    27
+  ],
+  "steps": [
+    {
+      "h": "From effusion to pus",
+      "bridge": "Parapneumonic effusions usually arise as a consequence of pneumonia.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Pleural infection is a spectrum that includes complicated parapneumonic effusion and empyema."
+        },
+        {
+          "row": 2,
+          "short": "Empyema means purulent material within the pleural cavity."
+        },
+        {
+          "row": 7,
+          "short": "Progression has three phases: exudative, fibrinopurulent and organising."
+        },
+        {
+          "row": 8,
+          "short": "In the fibrinopurulent phase, neutrophils increase in the fluid and fibrin is laid down."
+        },
+        {
+          "row": 5,
+          "short": "Pleural infection can occur without radiological features of pneumonia."
+        }
+      ]
+    },
+    {
+      "h": "Pneumonia that does not settle",
+      "bridge": "The symptoms of pleural infection closely resemble those of pneumonia.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Young people with few comorbidities often have an acute febrile illness with pleuritic chest pain, breathlessness and cough."
+        },
+        {
+          "row": 12,
+          "short": "People who are frail, immunocompromised or have other illnesses frequently have an insidious onset, with anorexia, malaise and weight loss."
+        },
+        {
+          "row": 14,
+          "short": "Failure of presumed simple pneumonia to respond to appropriate antibiotics should prompt a search for pleural effusion."
+        }
+      ]
+    },
+    {
+      "h": "Sample the fluid",
+      "bridge": "Diagnostic thoracocentesis confirms pleural infection.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Chest X-ray is first line, but may miss a significant parapneumonic effusion, particularly with basal pneumonia."
+        },
+        {
+          "row": 16,
+          "short": "Thoracic ultrasound is more sensitive and specific for pleural effusion."
+        },
+        {
+          "row": 18,
+          "short": "Aspirating pus confirms empyema. Positive cultures or organisms on Gram stain give a microscopic diagnosis."
+        },
+        {
+          "row": 19,
+          "short": "Pleural fluid pH is the biochemical test with the highest diagnostic accuracy in parapneumonic effusions."
+        },
+        {
+          "row": 21,
+          "short": "Read a low pH in context: rheumatoid and malignant effusions can also cause it."
+        },
+        {
+          "row": 23,
+          "short": "Send fluid in blood culture bottles as well as universal containers."
+        }
+      ]
+    },
+    {
+      "h": "Antibiotics and a drain",
+      "bridge": "Pleural infection needs early antibiotics and drainage.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Start broad-spectrum antibiotics, almost always with anaerobic cover, before culture results are available."
+        },
+        {
+          "row": 26,
+          "short": "In hospital-acquired infection, consider cover for Gram-negative organisms and MRSA."
+        },
+        {
+          "row": 27,
+          "short": "If the aspirate is purulent, proceed immediately to chest drain insertion."
+        },
+        {
+          "row": 28,
+          "short": "Uncomplicated parapneumonic effusions may resolve with antibiotics alone."
+        }
+      ]
+    },
+    {
+      "h": "When the drain is not enough",
+      "bridge": "Pleural sepsis can continue despite a chest drain and antibiotics.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Contrast-enhanced CT is recommended, and sooner in complex or concerning cases."
+        },
+        {
+          "row": 29,
+          "short": "Intrapleural tPA with DNase is recommended when drainage has ceased and a concerning collection persists."
+        },
+        {
+          "row": 30,
+          "short": "There is a small increase in the risk of bleeding, particularly with therapeutic anticoagulation."
+        },
+        {
+          "row": 31,
+          "short": "Surgery should be explored if sepsis persists despite drainage and antibiotics."
+        }
+      ]
+    },
+    {
+      "h": "If it is left",
+      "bridge": "Untreated effusions progressing to empyema can scar.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Fibrin becomes a thick, non-elastic pleural peel, which traps the lung and restricts breathing."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Pneumonia",
+          "url": "https://www.nhs.uk/conditions/pneumonia/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Pneumonia that does not respond to antibiotics should prompt investigation for a pleural effusion.",
+    "Pus on aspiration confirms empyema and needs a chest drain immediately.",
+    "Antibiotics should start before culture results are available."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Pleural fluid cut-offs that call for drainage"
+    },
+    {
+      "t": "Antibiotic choice and course length"
+    },
+    {
+      "t": "Which size of drain to use"
+    },
+    {
+      "t": "When early surgery is better than enzyme therapy"
+    }
+  ]
+}

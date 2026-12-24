@@ -1,0 +1,181 @@
+{
+  "topic": "Gastric cancer",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how chronic gastritis becomes cancer, risk factors, symptoms that need gastroscopy, staging, endoscopic and surgical treatment, chemotherapy, HER2, and care after gastrectomy.",
+  "not_covered": "The gaps list exact referral criteria, survival by stage, follow-up scans, and immunotherapy choices.",
+  "idea": "Gastric cancer is mostly adenocarcinoma linked to Helicobacter pylori; gastroscopy with biopsy finds it, and staging decides between cure and symptom control.",
+  "idea_rows": [
+    2,
+    7,
+    16
+  ],
+  "steps": [
+    {
+      "h": "From gastritis to cancer",
+      "bridge": "The dominant risk factor for gastric adenocarcinoma is Helicobacter pylori infection.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Intestinal subtype: hyperproliferative epithelium, glandular atrophy and intestinal metaplasia, dysplasia, then carcinoma."
+        },
+        {
+          "row": 8,
+          "short": "Might be more likely over the age of 50, in men, or with past H. pylori, severe acid reflux, gastritis, pernicious anaemia or family history."
+        },
+        {
+          "row": 9,
+          "short": "Smoking increases the chance of it."
+        },
+        {
+          "row": 10,
+          "short": "Obesity and reflux disease are only associated with increased risk at the oesophagogastric junction."
+        }
+      ]
+    },
+    {
+      "h": "Two patterns",
+      "bridge": "Most gastric cancers are adenocarcinomas, of intestinal or diffuse type.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Intestinal: mainly older people, mostly men, with a better outlook overall than the diffuse type."
+        },
+        {
+          "row": 5,
+          "short": "Diffuse: signet-ring cells; it can cause linitis plastica, a rigid, thickened stomach."
+        }
+      ]
+    },
+    {
+      "h": "Symptoms that are easy to explain away",
+      "bridge": "Symptoms of stomach cancer might be hard to spot.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Indigestion, heartburn, early fullness, dysphagia, vomiting, weight loss, upper abdominal pain or lump, tiredness and darker stool."
+        },
+        {
+          "row": 12,
+          "short": "More advanced disease may cause anaemia, bleeding, vomiting, weight loss or dysphagia."
+        },
+        {
+          "row": 14,
+          "short": "Reflux disease can cause similar symptoms: a change in them, or worsening, should be checked."
+        }
+      ]
+    },
+    {
+      "h": "See it, sample it, stage it",
+      "bridge": "The test used to look for stomach cancer is gastroscopy.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Symptoms that could be stomach cancer may need an urgent referral."
+        },
+        {
+          "row": 16,
+          "short": "Biopsies can be taken during gastroscopy and checked for cancer."
+        },
+        {
+          "row": 17,
+          "short": "If suspicion stays high after repeated negative biopsies, endoscopic or surgical resection should be considered."
+        },
+        {
+          "row": 18,
+          "short": "CT of the chest and abdomen must follow diagnosis, for staging."
+        },
+        {
+          "row": 19,
+          "short": "Endoscopic ultrasound may show depth of invasion and abnormal regional nodes."
+        },
+        {
+          "row": 20,
+          "short": "Laparoscopy is highly sensitive for peritoneal metastases; positive fluid cytology means metastatic disease."
+        }
+      ]
+    },
+    {
+      "h": "Treat by stage",
+      "bridge": "Treatment depends on whether the cancer can be removed.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Early tumours limited to the mucosa or submucosa: curative endoscopic treatment is possible, as most have not spread to nodes."
+        },
+        {
+          "row": 22,
+          "short": "No distant spread: consider gastrectomy, generally with removal of lymph nodes."
+        },
+        {
+          "row": 23,
+          "short": "Chemotherapy before and after surgery is standard for resectable localised disease."
+        },
+        {
+          "row": 25,
+          "short": "Metastatic or unresectable HER2-positive cancer: trastuzumab with chemotherapy is a first-line option."
+        },
+        {
+          "row": 26,
+          "short": "Metastatic disease: palliative chemotherapy if well enough; best supportive care if it fails or the patient is in poor condition."
+        }
+      ]
+    },
+    {
+      "h": "Living with it, and after surgery",
+      "bridge": "Some treatment aims to improve symptoms rather than cure.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Surgery may relieve a blockage so that food passes more easily."
+        },
+        {
+          "row": 28,
+          "short": "Gastrectomy increases the risk of vitamin B12 deficiency."
+        },
+        {
+          "row": 13,
+          "short": "Rare paraneoplastic features include acanthosis nigricans and Trousseau syndrome."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Stomach cancer",
+          "url": "https://www.nhs.uk/conditions/stomach-cancer/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Helicobacter pylori infection is the dominant risk factor for gastric adenocarcinoma.",
+    "Gastroscopy with biopsy looks for the cancer; CT of the chest and abdomen then stages it.",
+    "Gastrectomy increases the risk of vitamin B12 deficiency."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Exact criteria for urgent referral"
+    },
+    {
+      "t": "Survival at each stage"
+    },
+    {
+      "t": "How patients are followed up after surgery"
+    },
+    {
+      "t": "Which patients should have immunotherapy"
+    }
+  ]
+}

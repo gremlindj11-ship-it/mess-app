@@ -1,0 +1,262 @@
+{
+  "topic": "Scarlet fever",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the cause, spread, rash and tongue, clinical diagnosis, look-alikes, antibiotics, staying away from school, notification, and complications.",
+  "not_covered": "The gaps list which antibiotic to use in penicillin allergy and how outbreaks are managed.",
+  "idea": "A throat infection with group A strep sets off a rash that feels like sandpaper. Most cases can be diagnosed from the symptoms alone.",
+  "idea_rows": [
+    2,
+    10,
+    17
+  ],
+  "predict": {
+    "q": "You suspect scarlet fever in a child. When do you report it?",
+    "opts": [
+      "When the throat swab is positive",
+      "You don't, it isn't notifiable",
+      "Now, on suspicion"
+    ],
+    "a": 2,
+    "step": 3,
+    "why": "Scarlet fever is a notifiable disease. Doctors must report any suspected case without waiting for laboratory confirmation.",
+    "rows": [
+      27
+    ]
+  },
+  "explain": {
+    "q": "What do you do when you suspect scarlet fever?",
+    "check": [
+      "Diagnose it from the symptoms in most cases",
+      "Prescribe antibiotics",
+      "Report it without waiting for the lab"
+    ],
+    "rows": [
+      17,
+      21,
+      27
+    ]
+  },
+  "steps": [
+    {
+      "h": "What does it look like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "It starts like flu: fever, sore throat and swollen neck glands."
+        },
+        {
+          "row": 10,
+          "short": "Then small raised bumps on the chest and tummy, spreading, and rough like sandpaper."
+        },
+        {
+          "row": 12,
+          "short": "On brown or black skin the colour may be hard to see, so feel for it."
+        },
+        {
+          "row": 15,
+          "short": "The face is flushed but pale around the mouth."
+        },
+        {
+          "row": 13,
+          "short": "The tongue is coated white, then peels to a bumpy red strawberry tongue."
+        },
+        {
+          "row": 16,
+          "short": "As it fades, the fingertips, toes and groin can peel."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "Early symptoms often include fever, headache, sore throat, nausea and vomiting."
+        },
+        {
+          "row": 11,
+          "short": "The sandpaper-like rash of scarlet fever develops 12 to 48 hours after the first symptoms."
+        },
+        {
+          "row": 14,
+          "short": "The scarlet fever rash does not appear on the face, but the cheeks can look red."
+        }
+      ]
+    },
+    {
+      "h": "Is it something else?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 18,
+          "short": "It can be confused with measles."
+        },
+        {
+          "row": 19,
+          "short": "In measles the rash usually starts on the face and neck, with Koplik spots in the mouth."
+        },
+        {
+          "row": 20,
+          "short": "A rash and strawberry tongue with bloodshot eyes and cracked lips: think of Kawasaki disease."
+        }
+      ]
+    },
+    {
+      "h": "Do you need a swab?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Usually not: the symptoms are enough. A throat swab can confirm it."
+        }
+      ]
+    },
+    {
+      "h": "What do you do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 33,
+          "short": "Prescribe penicillin V immediately if the picture is typical."
+        },
+        {
+          "row": 21,
+          "short": "Antibiotics speed recovery, cut serious illness and make it less likely to spread."
+        },
+        {
+          "row": 27,
+          "short": "Report any suspected case without waiting for the lab."
+        },
+        {
+          "row": 23,
+          "short": "They should finish the course, even though the fever settles early."
+        },
+        {
+          "row": 25,
+          "short": "They should stay off nursery, school or work until they have been on antibiotics for a set time."
+        },
+        {
+          "row": 32,
+          "short": "Children should not be given aspirin."
+        }
+      ],
+      "more": [
+        {
+          "row": 34,
+          "short": "For scarlet fever, phenoxymethylpenicillin should be prescribed for ten days."
+        },
+        {
+          "row": 22,
+          "short": "Scarlet fever is usually treated with antibiotics for 10 days."
+        },
+        {
+          "row": 24,
+          "short": "People with scarlet fever should stay away from the setting, such as school or nursery, or communal areas in residential settings, until 24 hours after starting antibiotics."
+        },
+        {
+          "row": 26,
+          "short": "People who are not being treated with antibiotics should stay away until their symptoms are gone."
+        },
+        {
+          "row": 28,
+          "short": "Scarlet fever and chickenpox together can be more serious; linked cases need the local health protection team."
+        },
+        {
+          "row": 31,
+          "short": "While taking antibiotics for scarlet fever, painkillers such as paracetamol can help to bring down a high temperature, but aspirin must not be given to children under 16."
+        },
+        {
+          "row": 35,
+          "short": "Children should not return to nursery or school, and adults to work, until a minimum of 24 hours after starting antibiotic treatment."
+        }
+      ]
+    },
+    {
+      "h": "What causes the rash?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Streptococcus pyogenes, also called group A strep."
+        },
+        {
+          "row": 3,
+          "short": "Its toxins set off the rash, the red tongue and the flushed cheeks."
+        },
+        {
+          "row": 4,
+          "short": "The rash is now understood as a delayed hypersensitivity reaction, not direct damage from the toxin."
+        },
+        {
+          "row": 7,
+          "short": "It spreads by coughs, sneezes, close contact, shared surfaces and broken skin."
+        },
+        {
+          "row": 5,
+          "short": "It is mostly young children, but anyone can get it."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "Scarlet fever is most common between the ages of 2 and 8 years."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Rarely: ear infection, throat abscess, pneumonia, meningitis or rheumatic fever."
+        },
+        {
+          "row": 30,
+          "short": "Kidney or heart damage can rarely follow, so new symptoms in the weeks after need immediate help."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Scarlet fever",
+          "url": "https://www.nhs.uk/conditions/scarlet-fever/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Report suspected scarlet fever without waiting for the lab.",
+    "The rash feels like sandpaper, and on darker skin you may need to feel for it.",
+    "Bloodshot eyes and cracked lips suggest Kawasaki disease instead."
+  ],
+  "remember_rows": [
+    [
+      27
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      20
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which antibiotic is used in penicillin allergy"
+    },
+    {
+      "t": "How an outbreak in a school is managed"
+    },
+    {
+      "t": "How rheumatic fever is recognised after scarlet fever"
+    }
+  ],
+  "trim": true
+}

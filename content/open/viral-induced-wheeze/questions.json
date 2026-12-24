@@ -1,0 +1,272 @@
+{
+ "topic": "Viral-induced wheeze",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "viw-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating an attack",
+   "stem": "A 3-year-old boy has had a runny nose for 2 days and wheeze since last night. He has mild recession, talks in sentences and has an oxygen saturation of 96% in air. He has wheezed twice before, each time with a cold, and is well in between. He has no eczema.",
+   "task": "What is the most appropriate first treatment?",
+   "options": [
+    {
+     "t": "Salbutamol by inhaler and spacer",
+     "role": "key",
+     "rows": [
+      20,
+      21
+     ]
+    },
+    {
+     "t": "Oral prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Steroids are not routine; they can be considered in a severe attack."
+    },
+    {
+     "t": "Nebulised salbutamol with oxygen",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This should be reserved for severe attacks, and his is mild."
+    },
+    {
+     "t": "Amoxicillin by mouth",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      5
+     ],
+     "why": "Antibiotics are not recommended; a virus is the usual trigger."
+    },
+    {
+     "t": "Montelukast by mouth",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Leukotriene receptor antagonists are not recommended in attacks."
+    }
+   ],
+   "idea": "In a mild-to-moderate preschool wheeze attack, a short-acting beta agonist is given by inhaler and spacer."
+  },
+  {
+   "id": "viw-sba-steroid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating an attack",
+   "stem": "A 2-year-old girl is seen in A&E with viral-induced wheeze. After salbutamol by spacer she is playing, feeding well and has an oxygen saturation of 97% in air. Her father asks for the steroid course his older child has for asthma.",
+   "task": "What is the best advice about oral steroids?",
+   "options": [
+    {
+     "t": "They are not routinely given for this kind of attack",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "They should be given once a day for a week",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Oral steroids are not routinely recommended in preschool wheeze."
+    },
+    {
+     "t": "They prevent asthma if started early",
+     "role": "do not",
+     "rows": [
+      24,
+      29
+     ],
+     "why": "Steroids are considered to treat a severe attack, and not all children who wheeze develop asthma."
+    },
+    {
+     "t": "They should be kept at home for the next cold",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "They can be considered when a severe attack needs hospital care."
+    },
+    {
+     "t": "They can be replaced by oral antibiotics",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Antibiotics are not recommended in attacks of preschool wheezing."
+    }
+   ],
+   "idea": "In preschool wheeze attacks oral corticosteroids are not routinely recommended, but can be considered in a severe attack."
+  },
+  {
+   "id": "viw-sba-mtw",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it behaves",
+   "stem": "A 4-year-old boy has wheezed with colds for 2 years. His nursery now reports wheeze when he runs, laughs or cries, even when he has no cold. He has eczema and his mother has asthma.",
+   "task": "Which description best fits his wheeze?",
+   "options": [
+    {
+     "t": "Multiple-trigger wheeze",
+     "role": "key",
+     "rows": [
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "t": "Episodic viral wheeze",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      13
+     ],
+     "why": "This has few or no symptoms between colds; his pattern has changed."
+    },
+    {
+     "t": "Bronchiolitis",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      2
+     ],
+     "why": "This is a first illness of infancy and does not cause wheeze with laughing."
+    },
+    {
+     "t": "Inhaled foreign body",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This is a cause of wheeze, but his triggers and atopy point elsewhere."
+    },
+    {
+     "t": "Acute viral pneumonia",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      11
+     ],
+     "why": "A lower respiratory infection would not give wheeze with play over months."
+    }
+   ],
+   "idea": "In multiple-trigger wheeze the child also wheezes between infections and with activity, crying or laughing."
+  },
+  {
+   "id": "viw-sba-prev",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Afterwards",
+   "stem": "A 3-year-old girl has had four hospital visits with wheeze in 8 months. She also coughs at night and wheezes when running. Salbutamol by spacer helps each time, and her technique is good.",
+   "task": "What is the most appropriate change to her treatment?",
+   "options": [
+    {
+     "t": "Start a daily inhaled corticosteroid",
+     "role": "key",
+     "rows": [
+      27,
+      12
+     ]
+    },
+    {
+     "t": "Start a daily oral corticosteroid",
+     "role": "do not",
+     "rows": [
+      24,
+      27
+     ],
+     "why": "Oral steroids can be considered in severe attacks; inhaled steroids are the preventer."
+    },
+    {
+     "t": "Switch salbutamol to a home nebuliser",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "Nebulisers are for severe attacks; the spacer works well for her."
+    },
+    {
+     "t": "Start a preventive antibiotic",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Antibiotics are not recommended for preschool wheeze attacks."
+    },
+    {
+     "t": "Wait for spirometry at school age",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      27
+     ],
+     "why": "Lung function tests are hard at this age, and her recurrent symptoms need treatment now."
+    }
+   ],
+   "idea": "In preschool children with recurrent wheezing, or severe attacks, a trial of daily inhaled corticosteroids is recommended."
+  },
+  {
+   "id": "viw-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A 5-month-old baby with bronchiolitis has wheeze and crackles. Inhaled salbutamol makes no difference. His 3-year-old sister's viral-induced wheeze settles with the same drug.",
+   "task": "What best explains the baby's lack of response?",
+   "options": [
+    {
+     "t": "Mucus and swelling block his bronchioles",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "His infection is caused by bacteria",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      18
+     ],
+     "why": "Bronchiolitis is viral; the response depends on what narrows the airway."
+    },
+    {
+     "t": "His airways are blocked at the larynx",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      18
+     ],
+     "why": "Wheeze comes from the lower airways, not the larynx."
+    },
+    {
+     "t": "His airway muscle is too tight to relax",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Tight airway muscle is what salbutamol treats; it is not the main problem in bronchiolitis."
+    },
+    {
+     "t": "Inhaled drugs cannot reach a baby's lungs",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      18
+     ],
+     "why": "A spacer improves uptake even with poor technique; the airway problem is different."
+    }
+   ],
+   "idea": "Bronchiolitis does not respond to short-acting beta agonists because it is caused by mucus and swelling in the bronchioles."
+  }
+ ]
+}
