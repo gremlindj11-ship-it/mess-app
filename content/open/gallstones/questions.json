@@ -1,0 +1,324 @@
+{
+ "topic": "Gallstones",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "gs-sba-colic",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating the stones",
+   "stem": "A 44-year-old woman has had four attacks of right upper abdominal pain with vomiting in three months. Each settled fully. She is well today with no fever or jaundice. Ultrasound shows several gallbladder stones, a thin gallbladder wall and a bile duct of normal width. Liver blood tests are normal.",
+   "task": "What is the most appropriate definitive treatment?",
+   "options": [
+    {
+     "t": "Laparoscopic cholecystectomy",
+     "role": "key",
+     "rows": [
+      6,
+      38
+     ]
+    },
+    {
+     "t": "ERCP with stone clearance",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      28
+     ],
+     "why": "ERCP clears stones from the common bile duct; her duct and liver tests are normal, and it has multiple complications."
+    },
+    {
+     "t": "Percutaneous cholecystostomy",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "This controls infection in acute cholecystitis when surgery is unsuitable."
+    },
+    {
+     "t": "Observation without treatment",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This suits stones that cause no symptoms; hers cause repeated pain."
+    },
+    {
+     "t": "Long-term low-fat diet",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "A low-fat diet may be advised while awaiting surgery; it is not the main treatment."
+    }
+   ],
+   "idea": "Gallstones that cause symptoms may need treatment, mainly surgical removal of the gallbladder."
+  },
+  {
+   "id": "gs-sba-chole",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A blocked gallbladder",
+   "stem": "A 53-year-old man has had constant right upper quadrant pain for 14 hours, spreading to his right shoulder. Temperature is 38.2 °C. He stops breathing in when the right upper quadrant is pressed. White cells and CRP are raised; bilirubin and ALP are normal. Ultrasound shows gallstones, a thickened layered gallbladder wall and a normal bile duct.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Acute cholecystitis",
+     "role": "key",
+     "rows": [
+      18,
+      23
+     ]
+    },
+    {
+     "t": "Biliary colic",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      22
+     ],
+     "why": "Colic is pain from a stone blocking a duct; fever, raised CRP and a thickened wall show inflammation."
+    },
+    {
+     "t": "Acute cholangitis",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This goes with jaundice and common bile duct stones; his bilirubin and duct are normal."
+    },
+    {
+     "t": "Choledocholithiasis",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "Stones in the common bile duct raise bilirubin and ALP and dilate the duct."
+    },
+    {
+     "t": "Mirizzi syndrome",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "This obstructs the common hepatic duct, which would not fit normal bilirubin and ALP."
+    }
+   ],
+   "idea": "Acute cholecystitis should be suspected with right upper quadrant pain and fever, and a positive Murphy sign is very suggestive."
+  },
+  {
+   "id": "gs-sba-courvoisier",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A stone in the bile duct",
+   "stem": "A 71-year-old woman has become jaundiced over three weeks. She has dark urine, pale stools and has lost weight. She has had no pain or fever. A smooth, non-tender mass that moves with breathing is felt under the right ribs. An old scan mentions a few small gallbladder stones.",
+   "task": "Which cause should be of most concern?",
+   "options": [
+    {
+     "t": "Cancer obstructing the bile duct",
+     "role": "key",
+     "rows": [
+      35
+     ]
+    },
+    {
+     "t": "Stone in the common bile duct",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      24
+     ],
+     "why": "Bile duct stones can cause jaundice, but a palpable gallbladder in a jaundiced patient is seldom due to stones."
+    },
+    {
+     "t": "Acute inflammation of the gallbladder",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      20
+     ],
+     "why": "This presents with right upper quadrant pain, and jaundice is not typical."
+    },
+    {
+     "t": "Stone impacted in the cystic duct",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      35
+     ],
+     "why": "Mirizzi syndrome can cause jaundice, but a palpable gallbladder raises concern for malignancy first."
+    },
+    {
+     "t": "Haemolysis with pigment stones",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      35
+     ],
+     "why": "Haemolysis is linked with black pigment stones; it does not explain a palpable gallbladder."
+    }
+   ],
+   "idea": "A palpable gallbladder in a jaundiced patient is seldom due to gallstones, and raises concern for malignancy."
+  },
+  {
+   "id": "gs-sba-drain",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating the stones",
+   "stem": "An 84-year-old man with severe heart failure and advanced lung disease has acute cholecystitis. After two days of fasting, intravenous fluids and antibiotics he still has fever and a tender right upper quadrant. The surgeon and anaesthetist agree that he is not fit for an operation. His bile duct is normal on ultrasound.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Percutaneous cholecystostomy",
+     "role": "key",
+     "rows": [
+      33
+     ]
+    },
+    {
+     "t": "Early laparoscopic cholecystectomy",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      33
+     ],
+     "why": "This is the best treatment in general, but he is not suitable for surgery."
+    },
+    {
+     "t": "ERCP with stone clearance",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      28
+     ],
+     "why": "ERCP clears common bile duct stones; his duct is normal and the infection is in the gallbladder."
+    },
+    {
+     "t": "Discharge with a low-fat diet",
+     "role": "do not",
+     "rows": [
+      8,
+      34
+     ],
+     "why": "Diet advice suits people waiting for planned surgery; untreated cholecystitis can progress to gangrene or perforation."
+    },
+    {
+     "t": "Fluids and antibiotics alone",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      33
+     ],
+     "why": "These are the medical treatment before surgery; the infection is not controlled, so drainage is the alternative."
+    }
+   ],
+   "idea": "When a patient with acute cholecystitis is not suitable for surgery, percutaneous cholecystostomy is a valid alternative for controlling the infection."
+  },
+  {
+   "id": "gs-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A blocked gallbladder",
+   "stem": "A 39-year-old woman with known gallstones develops constant right upper quadrant pain and fever overnight. Ultrasound shows a tense gallbladder with a thickened wall and a stone fixed in its neck. The common bile duct is normal. Her scan last year showed a thin wall.",
+   "task": "What event best explains the inflammation?",
+   "options": [
+    {
+     "t": "Blockage of the cystic duct",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Blockage of the common bile duct",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This dilates the bile duct; hers is normal."
+    },
+    {
+     "t": "Blockage of the common hepatic duct",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "This is Mirizzi syndrome, from outside pressure by an impacted stone; it causes bile duct obstruction rather than wall inflammation."
+    },
+    {
+     "t": "Fistula from gallbladder to bowel",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      34
+     ],
+     "why": "A fistula is a later complication, and can lead to gallstone ileus."
+    },
+    {
+     "t": "Supersaturation of bile with cholesterol",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This explains why stones form, not why the gallbladder has become inflamed now."
+    }
+   ],
+   "idea": "Stones or sludge block the cystic duct, and the raised pressure inside the gallbladder generates acute inflammation of its wall."
+  },
+  {
+   "id": "gs-sba-mrcp",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding the stones",
+   "stem": "A 58-year-old woman has had two attacks of right upper abdominal pain. She is now well, with no fever. Bilirubin is 34 µmol/L and ALP is raised. Ultrasound shows gallbladder stones and a dilated common bile duct, but its lower end is hidden by bowel gas.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "MRCP",
+     "role": "key",
+     "rows": [
+      27,
+      26
+     ]
+    },
+    {
+     "t": "ERCP",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "ERCP can diagnose and treat, but it is invasive with multiple complications; a duct stone has not been shown yet."
+    },
+    {
+     "t": "Repeat ultrasound",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Ultrasound is poor at showing stones in the lower duct, which are hidden by gas."
+    },
+    {
+     "t": "Repeat liver blood tests only",
+     "role": "do not",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "Raised bilirubin and ALP with a dilated duct already point to obstruction; the duct needs to be seen."
+    },
+    {
+     "t": "Percutaneous gallbladder drainage",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "This treats infection in acute cholecystitis; she has none and it is not a test for duct stones."
+    }
+   ],
+   "idea": "Ultrasound is poor at showing stones in the lower duct; MRCP is useful for evaluating choledocholithiasis."
+  }
+ ]
+}

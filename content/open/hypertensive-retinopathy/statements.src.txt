@@ -1,0 +1,34 @@
+# Hypertensive retinopathy: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc13164244, pmc9392986, bihs-2023-hypertensive-crisis, nhs-high-blood-pressure, nhs-vision-loss, gov-des-grading, pmc6166610.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | pmc13164244 | b2.s1 | Hypertensive retinopathy | is | an eye disorder caused by a long-term or sudden rise in blood pressure.
+1p | pathophysiology | always | extension | pmc13164244 | b4 | The mechanisms that lead to hypertensive retinopathy | include | oxidative stress, low-grade inflammation, vessel spasm, damage to the vessel lining and platelet activation.
+2p | pathophysiology | always | core | pmc9392986 | b17.s1+b26.h+b27.s3 | In malignant hypertension, cotton wool spots | are caused by | focal ischaemia of the nerve fibre layer of the retina.
+2p | pathophysiology | always | core | pmc9392986 | b17.s1+b27.s3 | In malignant hypertension, breakdown of the blood-retinal barrier | results in | haemorrhages, exudates and macular oedema.
+3 | risk factors | may | core | bihs-2023-hypertensive-crisis | b17.s2 | Secondary causes of hypertension, such as kidney disease, renovascular disease, drugs, stopping medication and phaeochromocytoma, | can lead to | hypertensive crisis more often than essential hypertension does.
+4p | clinical features | may | core | pmc13164244 | b6.s4 | In the early and moderate stages of hypertensive retinopathy, people | may have | no symptoms.
+4p | clinical features | may | core | pmc13164244 | b6.s1 | Untreated hypertensive retinopathy | may cause | disturbed vision or, more rarely, loss of vision.
+4p | clinical features | usually | core | nhs-high-blood-pressure | b18+b20+b21+b22 | High blood pressure | does not usually cause | symptoms, but rarely it can cause headaches or blurred vision.
+5 | investigations | always | core | pmc13164244 | b5.s4 | In the Mitchell and Wong classification of hypertensive retinopathy, the mild stage | has | arterial narrowing, arteriovenous nipping and opaque arteriolar walls (silver wire).
+6p | investigations | always | core | pmc13164244 | b5.s4 | In the Mitchell and Wong classification of hypertensive retinopathy, the moderate stage | has | haemorrhages, microaneurysms, cotton wool spots and exudates.
+6p | investigations | always | core | pmc13164244 | b5.s4 | In the Mitchell and Wong classification of hypertensive retinopathy, the malignant stage | has | the moderate changes with swelling of the optic disc.
+7 | investigations | always | core | bihs-2023-hypertensive-crisis | b9.s1+b9.s3 | The clinical diagnosis of malignant hypertension | requires | advanced hypertensive retinopathy in both eyes, with haemorrhages, cotton wool spots and exudates, or papilloedema.
+7p | pathophysiology | usually | extension | bihs-2023-hypertensive-crisis | b13.s1 | Untreated malignant hypertension | typically causes | widespread damage to blood vessels, leading to acute kidney failure, haemolytic anaemia and hypertensive encephalopathy.
+8 | clinical features | must | core | nhs-vision-loss | b20.h+b20 | Someone who suddenly cannot see from one or both eyes | needs | immediate action: go to A&E or call 999.
+9,16 | investigations | should | core | bihs-2023-hypertensive-crisis | b23.s6 | Fundoscopy | should be done in | all patients presenting with severely raised blood pressure, because retinal changes are key to diagnosing malignant hypertension.
+16p | investigations | may | core | bihs-2023-hypertensive-crisis | b10.s2 | In the emergency department, a lack of equipment, dilating drops or a dark room | probably means that | many patients with severe hypertension have no eye examination.
+9p | investigations | may | core | bihs-2023-hypertensive-crisis | b11.s7+b11.s1 | In an acute hypertensive crisis, there | may be | no eye changes, even when the kidney, brain or blood vessels show damage.
+10 | investigations | should | core | bihs-2023-hypertensive-crisis | b23.s8+b22.h | In a hypertensive crisis, a bedside urine dipstick for blood and protein | is | important, especially if kidney disease may be the cause or a result of the hypertension.
+10p | investigations | may | core | pmc9392986 | b35.s1+b33.s1 | In malignant hypertension with atypical eye findings, tests for other organ damage, such as an ECG, blood count and creatinine, | can be added to | fundoscopy.
+11 | differential | always | core | gov-des-grading | b5.h+b5+b6+b8+b9 | Background diabetic retinopathy | is graded when there is | any microaneurysm or haemorrhage, or exudates or cotton wool spots with other features of retinopathy.
+12 | differential | must | core | pmc6166610 | b66.h+b67 | In papilloedema, blood pressure | must be measured to | exclude malignant hypertension.
+12p | investigations | should | extension | bihs-2023-hypertensive-crisis | b13.s3 | In some patients with malignant hypertension, imaging of the brain | should be done to | rule out other causes of papilloedema.
+13p,14p | management | always | core | bihs-2023-hypertensive-crisis | b59.s1 | In uncomplicated malignant hypertension, oral treatment | is | by far safer than intravenous treatment, unless there is an emergency condition or damage to several organs.
+13p | management | should | core | bihs-2023-hypertensive-crisis | b33.s1 | In severe hypertension without life-threatening organ damage, blood pressure | should be reduced | over days to weeks rather than hours.
+14p | management | do not | core | bihs-2023-hypertensive-crisis | b61.s3+b59.s1 | In malignant hypertension, short-acting nifedipine | must not be | used.
+17 | management | may | core | bihs-2023-hypertensive-crisis | b71.s1 | In a hypertensive crisis, rapid lowering of blood pressure | can be more damaging than | no change at all.
+15p | prognosis | usually | core | bihs-2023-hypertensive-crisis | b14.s4+b14.s3 | In malignant hypertension, the eye changes | usually regress | with treatment.
+15p | complications | usually | core | pmc9392986 | b32.s5+b32.s2 | In people with hypertensive retinopathy, the risk of white matter damage in the brain and of stroke | is | higher.
+7 | investigations | should | core | pmc9392986 | b4.s2 | In hypertensive emergency without the typical picture of advanced retinopathy in both eyes, the diagnosis | should not | be missed.
+13p | management | usually | core | bihs-2023-hypertensive-crisis | b59.s1+b59.s3 | In uncomplicated malignant hypertension, for which oral therapy is by far the safest, a period of observation with blood pressure monitoring | is usually beneficial | to ensure an adequate but not excessive initial fall.

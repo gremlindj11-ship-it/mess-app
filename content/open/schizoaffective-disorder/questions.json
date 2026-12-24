@@ -1,0 +1,274 @@
+{
+ "topic": "Schizoaffective disorder",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "schaff-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "The timeline decides",
+   "stem": "A 27-year-old man is reviewed after three years of illness. For most of that time he has had low mood, early waking and guilt, and has heard voices commenting on him. Twice, for about a month, his mood was normal but the voices and a belief that he was being filmed continued. He takes no drugs.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Schizoaffective disorder",
+     "role": "key",
+     "rows": [
+      14,
+      11,
+      12
+     ]
+    },
+    {
+     "t": "Depression with psychosis",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "His voices and delusion continued for a month at a time when his mood was normal."
+    },
+    {
+     "t": "Paranoid schizophrenia",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      2
+     ],
+     "why": "A major mood episode has been present for most of his illness."
+    },
+    {
+     "t": "Delusional disorder",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      2
+     ],
+     "why": "He has prominent voices and long mood episodes as well as a delusion."
+    },
+    {
+     "t": "Drug-induced psychosis",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "He takes no drugs, and the illness has lasted for years."
+    }
+   ],
+   "idea": "Mood episodes for most of the illness, plus a period of psychosis without a mood episode, fit schizoaffective disorder."
+  },
+  {
+   "id": "schaff-sba-bipolar",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What else could it be?",
+   "stem": "A 31-year-old woman has had three admissions in six years. Each time she slept little, spoke rapidly, spent heavily and believed that she was a royal heir. The belief faded as her mood settled. Between admissions she works as a chef and has no psychotic symptoms. Urine drug screen is negative.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Bipolar disorder with psychosis",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Schizoaffective disorder, bipolar type",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "She has never had psychotic symptoms without a mood episode."
+    },
+    {
+     "t": "Schizophrenia with relapses",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "Her psychosis appears only in manic episodes, and she is well between them."
+    },
+    {
+     "t": "Delusional disorder, grandiose type",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Her belief fades when her mood settles, so it is tied to mania."
+    },
+    {
+     "t": "Substance-induced psychosis",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Her drug screen is negative, and the episodes follow a manic pattern."
+    }
+   ],
+   "idea": "When psychotic symptoms are present only during mood episodes, bipolar disorder with psychotic features is more likely."
+  },
+  {
+   "id": "schaff-sba-tx",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Starting treatment",
+   "stem": "A 35-year-old woman has a new diagnosis of schizoaffective disorder, bipolar type. She is irritable and overactive, sleeps three hours a night and hears voices when her mood is high and when it is normal. She takes no medicines and is not pregnant. ECG and blood tests are normal.",
+   "task": "Which treatment is most appropriate to start?",
+   "options": [
+    {
+     "t": "Antipsychotic plus mood stabiliser",
+     "role": "key",
+     "rows": [
+      21,
+      24
+     ]
+    },
+    {
+     "t": "Antipsychotic plus an antidepressant",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "This suits the depressive type; for the bipolar type a mood stabiliser may be used instead."
+    },
+    {
+     "t": "Mood stabiliser with an antidepressant",
+     "role": "do not",
+     "rows": [
+      21,
+      24
+     ],
+     "why": "This leaves out an antipsychotic, the usual first treatment for psychosis."
+    },
+    {
+     "t": "Antidepressant plus talking therapy",
+     "role": "do not",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "This leaves both her voices and her overactive mood untreated."
+    },
+    {
+     "t": "Benzodiazepine plus talking therapy",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      25
+     ],
+     "why": "This may calm her for a short time, but an antipsychotic is the usual first treatment for psychosis."
+    }
+   ],
+   "idea": "An antipsychotic treats the psychosis, and for the bipolar type a mood stabiliser may be used with it."
+  },
+  {
+   "id": "schaff-sba-stop",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Staying well",
+   "stem": "A 42-year-old man with schizoaffective disorder has been well on olanzapine for two years. He has gained weight and tells his GP that he plans to throw his tablets away tonight. He has no psychotic symptoms, his mood is stable and he has no thoughts of self-harm.",
+   "task": "What is the best advice?",
+   "options": [
+    {
+     "t": "Continue it and arrange a medication review",
+     "role": "key",
+     "rows": [
+      27,
+      28
+     ]
+    },
+    {
+     "t": "Stop it tonight and return if voices come back",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "A sudden stop could bring his symptoms back."
+    },
+    {
+     "t": "Halve it himself and see the GP in a year",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Withdrawal is gradual and planned with the team, and he needs a much earlier review."
+    },
+    {
+     "t": "Take it only on days when he feels stressed",
+     "role": "do not",
+     "rows": [
+      27,
+      21
+     ],
+     "why": "Irregular doses leave him at risk of relapse."
+    },
+    {
+     "t": "Swap it for an antidepressant from tomorrow",
+     "role": "do not",
+     "rows": [
+      23,
+      27
+     ],
+     "why": "This stops his antipsychotic suddenly and leaves psychosis untreated."
+    }
+   ],
+   "idea": "Antipsychotics should not be stopped suddenly, because symptoms could return; side effects are a reason to review the medicine."
+  },
+  {
+   "id": "schaff-sba-lai",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Staying well",
+   "stem": "A 38-year-old woman with schizoaffective disorder has relapsed three times in two years. Each relapse followed weeks of missed tablets, which she says she forgets. Tablets work well when she takes them, with few side effects. She is now well and wants to avoid another admission.",
+   "task": "Which change to her treatment is most suitable?",
+   "options": [
+    {
+     "t": "A long-acting antipsychotic injection",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "A higher dose of the same daily tablet",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "The tablets work when taken; the problem is missed doses."
+    },
+    {
+     "t": "Clozapine tablets with blood monitoring",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Her illness responds to treatment, and this would still depend on daily tablets."
+    },
+    {
+     "t": "A switch from tablets to family therapy",
+     "role": "do not",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "Family intervention is effective, but it is combined with an antipsychotic, not used in its place."
+    },
+    {
+     "t": "Diazepam tablets for early warning signs",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      21
+     ],
+     "why": "This would not replace the missed antipsychotic."
+    }
+   ],
+   "idea": "Long-acting injections can help people who find daily tablets difficult to keep taking."
+  }
+ ]
+}

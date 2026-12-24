@@ -1,0 +1,683 @@
+{
+ "topic": "Atrial flutter",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "flutter-isthmus-circuit",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the circuits differ",
+   "stem": "A patient has atrial flutter. Electrophysiology mapping shows that the circuit depends on conduction through the cavotricuspid isthmus.",
+   "task": "Which diagnosis fits the circuit?",
+   "options": [
+    {
+     "t": "Typical atrial flutter",
+     "role": "key",
+     "rows": [
+      6,
+      8
+     ]
+    },
+    {
+     "t": "Atypical right atrial flutter",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "An atypical circuit can be in the right atrium. It does not depend on the cavotricuspid isthmus."
+    },
+    {
+     "t": "Atypical left atrial flutter",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "An atypical circuit can be in the left atrium. Dependence on the cavotricuspid isthmus characterises typical flutter."
+    }
+   ],
+   "idea": "Typical flutter depends on the cavotricuspid isthmus. Atypical flutter is independent of that structure and can occur in either atrium."
+  },
+  {
+   "id": "flutter-reverse-direction",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the circuits differ",
+   "stem": "Mapping shows clockwise typical atrial flutter in a patient.",
+   "task": "How does the wavefront move along the right atrial walls?",
+   "options": [
+    {
+     "t": "It descends the septal wall and ascends the anterolateral wall",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "It ascends the septal wall and descends the anterolateral wall",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Ascent along the septal wall and descent along the anterolateral wall describe counterclockwise typical flutter."
+    },
+    {
+     "t": "It ascends both the septal and the anterolateral walls",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "The wavefront travels in opposite directions on these two walls. Clockwise flutter reverses the counterclockwise pattern."
+    }
+   ],
+   "idea": "Clockwise typical flutter is the less common direction. Its wavefront travels in the reverse direction to counterclockwise flutter."
+  },
+  {
+   "id": "flutter-slow-conduction",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What keeps the rhythm going",
+   "stem": "Mapping during typical atrial flutter identifies a slow-conduction zone that is particularly vulnerable to interval-dependent block.",
+   "task": "Which structure has this role?",
+   "options": [
+    {
+     "t": "The cavotricuspid isthmus",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "The crista terminalis",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "The crista terminalis and its continuation with the Eustachian valve form a posterior barrier. The cavotricuspid isthmus is the slow-conduction zone."
+    },
+    {
+     "t": "The tricuspid annulus",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "The tricuspid annulus forms an anterior barrier. The cavotricuspid isthmus is the slow-conduction zone."
+    }
+   ],
+   "idea": "The cavotricuspid isthmus is the slow-conduction zone in the typical atrial flutter circuit, making it vulnerable to interval-dependent conduction block."
+  },
+  {
+   "id": "flutter-excitable-gap",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What keeps the rhythm going",
+   "stem": "In a reentrant flutter circuit, a wavefront travels through slow-conducting tissue. The atrial tissue it first activates regains excitability.",
+   "task": "What is the part that can be depolarised again called?",
+   "options": [
+    {
+     "t": "The excitable gap",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "The slow-conduction zone",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Slow conduction gives the first-activated atrial tissue time to recover. The recovered tissue is the excitable gap."
+    },
+    {
+     "t": "The posterior barrier",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      14
+     ],
+     "why": "The crista terminalis and its continuation with the Eustachian valve make up the posterior barrier. The excitable gap is tissue that has recovered."
+    }
+   ],
+   "idea": "Slow conduction gives the initially activated tissue time to regain excitability. Its reactivation allows the impulse to keep propagating."
+  },
+  {
+   "id": "flutter-without-structural-disease",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who develops atrial flutter",
+   "stem": "A patient has atrial flutter with no apparent structural heart disease.",
+   "task": "How should the absence of structural disease be interpreted?",
+   "options": [
+    {
+     "t": "This is possible even though structural disease usually accompanies flutter",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "This excludes atrial flutter because structural disease is required",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "A minority of cases occur without apparent structural heart disease."
+    },
+    {
+     "t": "This is usual because flutter mostly occurs without structural disease",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Atrial flutter usually arises with some structural heart disease."
+    }
+   ],
+   "idea": "Atrial flutter usually arises with some structural heart disease, but it can occur without apparent structural disease."
+  },
+  {
+   "id": "flutter-after-surgery",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who develops atrial flutter",
+   "stem": "A patient is preparing for cardiac surgery and asks about the possibility of atrial flutter.",
+   "task": "What should the clinician say about when it can appear?",
+   "options": [
+    {
+     "t": "Around the time of surgery or as a late complication",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Around the time of surgery, with the risk confined to that period",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Atrial flutter can also appear as a late complication."
+    },
+    {
+     "t": "As a late complication, with the risk confined to that period",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Atrial flutter can also appear during the perioperative period."
+    }
+   ],
+   "idea": "Atrial flutter can appear during the perioperative period of cardiac surgery or as a late complication."
+  },
+  {
+   "id": "flutter-symptom-mechanism",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it shows and how the ECG helps",
+   "stem": "A person with atrial flutter reports palpitations, breathlessness and weakness.",
+   "task": "What typically accounts for these symptoms?",
+   "options": [
+    {
+     "t": "An increased ventricular response",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Prolongation of the ECG P wave",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      19
+     ],
+     "why": "A long P wave is among the findings thought to reflect atrial remodelling. These symptoms typically result from the increased ventricular response."
+    },
+    {
+     "t": "Formation of a surgical scar",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      19
+     ],
+     "why": "An atypical circuit can activate around a surgical scar. The increased ventricular response typically explains the symptoms."
+    }
+   ],
+   "idea": "Palpitations, breathlessness and weakness are the main symptoms associated with atrial flutter and typically result from an increased ventricular response."
+  },
+  {
+   "id": "flutter-atrial-ecg-activity",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows and how the ECG helps",
+   "stem": "An ECG shows an irregular ventricular response in a patient. The team suspects flutter.",
+   "task": "Which feature should be used to identify the rhythm?",
+   "options": [
+    {
+     "t": "The pattern of atrial activity",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "The average ventricular rate",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Different degrees of atrioventricular block can affect the ventricular rate. Diagnosis should be based on atrial activity."
+    },
+    {
+     "t": "The regularity of the ventricular rhythm",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Different degrees of atrioventricular block can give an irregular ventricular rate. Diagnosis should be based on atrial activity."
+    }
+   ],
+   "idea": "Use atrial ECG activity to identify atrial flutter. Different degrees of atrioventricular block can make the ventricular rate irregular."
+  },
+  {
+   "id": "flutter-atypical-delay",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows and how the ECG helps",
+   "stem": "An ECG is reviewed in a patient with atypical atrial flutter and significantly delayed conduction.",
+   "task": "Which pattern of atrial activity may occur with this delay?",
+   "options": [
+    {
+     "t": "Uniform flutter waves with an isoelectric line",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Uniform flutter waves preceded by normal P waves",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "The ECG in atypical atrial flutter has uniform flutter waves and absent P waves."
+    },
+    {
+     "t": "Normal P waves without any flutter waves",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Atypical atrial flutter shows flutter waves and absent P waves. An isoelectric line may appear if conduction is significantly delayed."
+    }
+   ],
+   "idea": "An isoelectric line can appear in atypical atrial flutter if conduction is significantly delayed. Flutter waves are uniform and P waves are absent."
+  },
+  {
+   "id": "flutter-adverse-event-rate",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can follow atrial flutter",
+   "stem": "A person with atrial flutter asks how adverse-event rates in studies compare with atrial fibrillation and with healthy people without an arrhythmia.",
+   "task": "What did previous studies find?",
+   "options": [
+    {
+     "t": "Lower rates than in atrial fibrillation but higher than in healthy people",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Lower rates than in both atrial fibrillation and healthy people",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Reported rates were lower than with atrial fibrillation but higher than in healthy people without a cardiac arrhythmia."
+    },
+    {
+     "t": "Higher rates than in both atrial fibrillation and healthy people",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Reported rates were higher than in healthy people without a cardiac arrhythmia but lower than with atrial fibrillation."
+    }
+   ],
+   "idea": "In previous studies, adverse-event rates in atrial flutter were lower than in atrial fibrillation but higher than in healthy people without cardiac arrhythmias."
+  },
+  {
+   "id": "flutter-sba-adenosine",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it shows and how the ECG helps",
+   "stem": "A 67-year-old man has a regular narrow-complex tachycardia at 150 beats per minute. He is comfortable, with a blood pressure of 128/76 mmHg. Intravenous adenosine slows the ventricular rate for a few seconds and a sawtooth baseline appears in leads II, III and aVF. The rate then returns to 150 beats per minute.",
+   "task": "What best explains this response to adenosine?",
+   "options": [
+    {
+     "t": "Brief block in the atrioventricular node",
+     "role": "key",
+     "rows": [
+      27,
+      6
+     ]
+    },
+    {
+     "t": "Brief block in the cavotricuspid isthmus",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      27
+     ],
+     "why": "The isthmus is the slow-conduction zone of the circuit. Block there would stop the flutter, but the sawtooth waves continued."
+    },
+    {
+     "t": "Early depolarisation of the excitable gap",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      27
+     ],
+     "why": "Rapid atrial pacing can enter the excitable gap and terminate flutter. Here the circuit carried on."
+    },
+    {
+     "t": "Slower conduction through atrial tissue",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "This is how flecainide and propafenone act. Adenosine made the waves visible by increasing atrioventricular block."
+    },
+    {
+     "t": "Loss of the block between the venae cavae",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      27
+     ],
+     "why": "Without this line the rhythm is thought to be atrial fibrillation or sinus rhythm. His flutter waves persisted."
+    }
+   ],
+   "idea": "Adenosine increases atrioventricular block, which makes flutter waves easier to see on the ECG."
+  },
+  {
+   "id": "flutter-sba-unstable",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How it shows and how the ECG helps",
+   "stem": "A 72-year-old woman has had palpitations for three hours. She is drowsy and clammy. Her pulse is 150 beats per minute, blood pressure 74/40 mmHg and oxygen saturation 95% on air. The ECG shows typical atrial flutter with two-to-one conduction.",
+   "task": "What is the most appropriate immediate treatment?",
+   "options": [
+    {
+     "t": "Synchronised cardioversion",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Intravenous diltiazem",
+     "role": "do not",
+     "rows": [
+      34,
+      26
+     ],
+     "why": "This can slow the rate, but needs caution in hypotension. She is unstable and needs cardioversion."
+    },
+    {
+     "t": "Intravenous beta-blocker",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      26
+     ],
+     "why": "This can be used for acute rate control, but high doses are usually needed. She is unstable because of the rapid rate."
+    },
+    {
+     "t": "Transoesophageal echocardiography",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "This excludes left atrial thrombus before planned cardioversion of a longer-lasting episode. Three hours of flutter with shock should not wait for it."
+    },
+    {
+     "t": "Urgent radiofrequency ablation",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      26
+     ],
+     "why": "This is the treatment of choice for longer-term rhythm control, not for restoring the circulation now."
+    }
+   ],
+   "idea": "Synchronised cardioversion is the preferred technique in atrial flutter with haemodynamic instability due to a rapid ventricular response."
+  },
+  {
+   "id": "flutter-sba-classic",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How the circuits differ",
+   "stem": "A 55-year-old man with paroxysmal atrial fibrillation and a structurally normal heart started regular flecainide two weeks ago as his only medicine. He now has sudden palpitations and nearly faints. The ECG shows a regular tachycardia at 220 beats per minute, later confirmed to be atrial flutter with one-to-one conduction.",
+   "task": "Which addition to flecainide would have lowered the risk of this event?",
+   "options": [
+    {
+     "t": "An atrioventricular nodal blocking drug",
+     "role": "key",
+     "rows": [
+      30
+     ]
+    },
+    {
+     "t": "A second class IC antiarrhythmic drug",
+     "role": "do not",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "Propafenone also promotes typical flutter and one-to-one conduction, so this would add to the risk."
+    },
+    {
+     "t": "A direct oral anticoagulant drug",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      30
+     ],
+     "why": "Anticoagulation prevents thromboembolism, as in atrial fibrillation. It does not slow conduction to the ventricles."
+    },
+    {
+     "t": "A higher maintenance dose of flecainide",
+     "role": "do not",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "Flecainide slows atrial conduction and is what allowed organised flutter with one-to-one conduction."
+    },
+    {
+     "t": "A course of overdrive atrial pacing",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      30
+     ],
+     "why": "This is an option for ending flutter in people who already have pacing wires or an atrial pacing device."
+    }
+   ],
+   "idea": "An atrioventricular nodal blocking drug is usually recommended with a class IC drug, because class IC flutter can conduct one-to-one."
+  },
+  {
+   "id": "flutter-sba-toe",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What can follow atrial flutter",
+   "stem": "A 63-year-old woman with hypertension has had fluttering in her chest and reduced exercise tolerance for three weeks. Her pulse is 98 beats per minute and blood pressure 134/80 mmHg. The ECG shows typical atrial flutter. She takes only amlodipine. The team would like to restore sinus rhythm tomorrow.",
+   "task": "What is needed before cardioversion can go ahead tomorrow?",
+   "options": [
+    {
+     "t": "Transoesophageal echocardiogram",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Transthoracic echocardiogram",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      25
+     ],
+     "why": "This can show atrial enlargement, but the test named for ruling out left atrial thrombus is the transoesophageal one."
+    },
+    {
+     "t": "Trial of intravenous adenosine",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      25
+     ],
+     "why": "This helps when flutter waves are hard to see. Her ECG is already diagnostic."
+    },
+    {
+     "t": "Trial of rate-control medicines",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      25
+     ],
+     "why": "These slow the ventricular rate. They do not make cardioversion safe from embolism after three weeks of flutter."
+    },
+    {
+     "t": "Electrophysiological study",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      31
+     ],
+     "why": "This is relevant to ablation. It does not deal with the possibility of left atrial thrombus."
+    }
+   ],
+   "idea": "Before cardioversion of a longer-lasting episode of atrial flutter, either anticoagulate in advance or rule out left atrial thrombus with transoesophageal echocardiography."
+  },
+  {
+   "id": "flutter-sba-ablation",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What can follow atrial flutter",
+   "stem": "A 59-year-old man has had two symptomatic episodes of typical atrial flutter in six months. Each needed electrical cardioversion. He is now in sinus rhythm. Thyroid function and echocardiography are normal, he has no other illness, and he is keen to avoid further attacks.",
+   "task": "What is the most appropriate long-term rhythm treatment?",
+   "options": [
+    {
+     "t": "Cavotricuspid isthmus ablation",
+     "role": "key",
+     "rows": [
+      31,
+      6
+     ]
+    },
+    {
+     "t": "Atrioventricular node ablation",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      31
+     ],
+     "why": "With a pacemaker, this is reserved for people whose medical treatment has failed and who are not candidates for isthmus ablation."
+    },
+    {
+     "t": "Long-term bisoprolol",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      31
+     ],
+     "why": "Long-term rate control is for people with recurrent flutter who are not eligible for isthmus ablation."
+    },
+    {
+     "t": "Long-term flecainide",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "Flecainide slows atrial conduction, which can promote typical flutter and one-to-one conduction."
+    },
+    {
+     "t": "Overdrive atrial pacing",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      31
+     ],
+     "why": "This can end an episode in people who have epicardial wires after surgery or an atrial pacing device."
+    }
+   ],
+   "idea": "Radiofrequency ablation is the treatment of choice for rhythm control in atrial flutter and should be considered after the first symptomatic episode."
+  },
+  {
+   "id": "flutter-sba-trigger",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Who develops atrial flutter",
+   "stem": "A 41-year-old woman has a first episode of typical atrial flutter. She has lost 6 kg in two months and has a tremor and a smooth goitre. Thyroid-stimulating hormone is undetectable and free thyroxine is markedly raised. Her blood pressure is 126/70 mmHg, her ventricular rate has been controlled, and echocardiography is normal.",
+   "task": "Which approach to her longer-term rhythm control is most appropriate?",
+   "options": [
+    {
+     "t": "Treat the thyrotoxicosis first",
+     "role": "key",
+     "rows": [
+      32,
+      33
+     ]
+    },
+    {
+     "t": "Refer now for isthmus ablation",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      32
+     ],
+     "why": "Ablation is usually considered after a first symptomatic episode, but flutter triggered by a reversible condition is an exception."
+    },
+    {
+     "t": "Refer now for node ablation and pacing",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      32
+     ],
+     "why": "This is strictly reserved for people whose medical treatment has failed and who cannot have isthmus ablation."
+    },
+    {
+     "t": "Start long-term flecainide",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "Flecainide can promote typical flutter and one-to-one conduction, and leaves the trigger untreated."
+    },
+    {
+     "t": "Insert an atrial pacing device",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      32
+     ],
+     "why": "Overdrive pacing is an option for people who already have a pacing device or wires after surgery."
+    }
+   ],
+   "idea": "Flutter triggered by a reversible condition such as hyperthyroidism is an exception to considering ablation after the first symptomatic episode."
+  }
+ ]
+}

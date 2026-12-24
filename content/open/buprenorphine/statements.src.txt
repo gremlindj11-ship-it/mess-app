@@ -1,0 +1,25 @@
+# Buprenorphine: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-buprenorphine-about, pmc13304529, pmc10144480.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1,5 | indications | always | core | nhs-buprenorphine-about | b2+b3 | Buprenorphine patches | are | a strong opioid painkiller for pain, such as from injury or cancer, when other painkillers have not worked.
+6 | indications | sometimes | core | nhs-buprenorphine-about | b4 | Other forms of buprenorphine | are sometimes used for | treating addiction to opioids such as heroin.
+2 | mechanism | always | core | pmc13304529 | b5.s5 | Buprenorphine, unlike most opioids, | is | a partial agonist at the mu receptor and an antagonist at the kappa and delta receptors.
+3 | mechanism | always | core | pmc13304529 | b1.s3 | Buprenorphine | has | a ceiling effect on both respiratory depression and euphoria.
+3p | mechanism | always | extension | pmc13304529 | b7.s2+b7.s4 | The ceiling from partial agonism | applies to | respiratory depression and euphoria but not to pain relief, where complete relief is still possible.
+4,18 | mechanism | always | core | pmc13304529 | b36.s1 | Buprenorphine | binds | mu receptors with high affinity, so it can displace other opioids and stay on the receptor for a long time.
+16 | complications | may | core | pmc13304529 | b118.s5 | Starting treatment for opioid dependence with buprenorphine | may precipitate | withdrawal if fentanyl or another strong full agonist is still on the receptors.
+7 | side effects | may | core | nhs-buprenorphine-about | b30+b31+b32+b33+b34+b35 | Common side effects of buprenorphine | include | headache, dizziness, sleepiness, weakness, constipation or diarrhoea, nausea or vomiting, and itchy skin or a rash.
+8p | side effects | rarely | core | nhs-buprenorphine-about | b39+b40+b41+b42+b43+b44 | Serious side effects of buprenorphine, most of them rare, | include | anaphylaxis, slowed breathing, palpitations and low blood pressure.
+17,8p | complications | may | core | pmc13304529 | b1.s8+b1.s11 | The ceiling effect of buprenorphine | does not remove | the risk of a fatal overdose, although that risk is lower than with other opioids.
+17p,9p | risk factors | may | core | pmc13304529 | b1.s10 | Buprenorphine | is less safe in | people not used to opioids, children and patients whose breathing is already compromised.
+9p | cautions | may | core | nhs-buprenorphine-about | b51+b52+b53+b54+b55+b56+b57 | Buprenorphine | may not be suitable for | people with a past serious reaction to an opioid, severe liver or kidney problems, a past addiction, lung or breathing problems, sleep apnoea, a brain tumour or a head injury.
+9p | cautions | may | extension | pmc10144480 | b40.h+b40.s6 | In kidney disease, one review | suggests | buprenorphine, hydromorphone, fentanyl and methadone, because their metabolites are inactive and little is excreted by the kidney.
+10 | cautions | may | core | nhs-buprenorphine-about | b14 | Fever or getting very hot | can release | too much buprenorphine from a patch, causing side effects and sometimes an overdose.
+10p | prevention | do not | core | nhs-buprenorphine-about | b15 | People wearing a buprenorphine patch | should avoid | saunas, sunbathing and very hot baths, and should keep the patch away from hot objects such as hot water bottles.
+11 | cautions | should | core | nhs-buprenorphine-about | b60.s1+b61.s1 | Buprenorphine | is used while breastfeeding only if | the benefits outweigh the risks, because breastfed babies can get side effects.
+12 | interactions | may | core | pmc13304529 | b93.s2 | Other central nervous system depressants, such as benzodiazepines, Z-drugs or alcohol, | can overcome | the ceiling effect of buprenorphine and cause life-threatening respiratory depression.
+12p | interactions | may | core | pmc13304529 | b92.s1 | Gabapentinoids, benzodiazepines and Z-drugs | may intensify | the respiratory depression caused by buprenorphine.
+13 | monitoring | should | core | pmc13304529 | b51.s6 | Patients taking buprenorphine | should be monitored | if they also take a CYP3A4 inhibitor such as ketoconazole or an inducer such as rifampicin, because CYP3A4 is its main route of metabolism.
+14 | management | may | core | pmc13304529 | b111.s4-s6 | After a buprenorphine overdose, naloxone and airway support are given, but naloxone | in severe cases may only partly reverse | the slow breathing, because buprenorphine binds the receptors so tightly.
+15 | management | do not | core | nhs-buprenorphine-about | b25+b26.s1 | Buprenorphine | should not be stopped | suddenly, because of withdrawal symptoms such as agitation. The dose is reduced gradually over weeks or months.

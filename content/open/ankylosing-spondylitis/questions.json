@@ -1,0 +1,328 @@
+{
+ "topic": "Ankylosing spondylitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ankspond-sba-mri",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "X-ray first, then MRI",
+   "stem": "A 24-year-old man has had low back pain for ten months. It came on gradually, wakes him before dawn and eases when he exercises. He had painful red eye two years ago, diagnosed as uveitis. A pelvic X-ray shows normal sacroiliac joints. The rheumatologist still suspects axial spondyloarthritis.",
+   "task": "Which investigation is most appropriate next?",
+   "options": [
+    {
+     "t": "MRI of the pelvis",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "CT of the pelvis",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "MRI can detect active inflammatory lesions; CT cannot do so in the same way."
+    },
+    {
+     "t": "HLA-B27 blood test alone",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "A positive result is not diagnostic on its own and a negative one does not exclude the disease."
+    },
+    {
+     "t": "C-reactive protein alone",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "It has low diagnostic value: many patients have normal markers at first and other conditions raise it."
+    },
+    {
+     "t": "X-ray of the hands",
+     "role": "do not",
+     "rows": [
+      4,
+      24
+     ],
+     "why": "The disease mainly inflames the sacroiliac joints, spine and entheses, so the sacroiliac joints are the place to look."
+    }
+   ],
+   "idea": "If the pelvic X-ray is normal but axial spondyloarthritis is still suspected, an MRI of the pelvis should be considered."
+  },
+  {
+   "id": "ankspond-sba-firstline",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment steps",
+   "stem": "A 22-year-old student is newly diagnosed with ankylosing spondylitis after an X-ray showed sacroiliitis. He has back pain and stiffness each morning. He has never had treatment for it. He has no stomach, kidney or heart problems and no eye, skin or bowel symptoms.",
+   "task": "What is the most appropriate initial treatment?",
+   "options": [
+    {
+     "t": "An NSAID with physiotherapy",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Adalimumab with physiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      28
+     ],
+     "why": "A biological drug is considered when standard NSAID treatment has failed and inflammation is active."
+    },
+    {
+     "t": "Long-term prednisolone with exercise",
+     "role": "do not",
+     "rows": [
+      36,
+      28
+     ],
+     "why": "Long-term glucocorticoids should generally be avoided because of toxicity."
+    },
+    {
+     "t": "Sulfasalazine with home exercises",
+     "role": "do not",
+     "rows": [
+      37,
+      28
+     ],
+     "why": "Conventional disease-modifying drugs do not appear to be effective in axial disease."
+    },
+    {
+     "t": "Surgery with early rehabilitation",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      28
+     ],
+     "why": "Surgery is uncommon and kept for badly damaged joints or severe bends in the spine."
+    }
+   ],
+   "idea": "The two main treatments for ankylosing spondylitis are physiotherapy and NSAIDs."
+  },
+  {
+   "id": "ankspond-sba-uveitis",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment steps",
+   "stem": "A 31-year-old man with ankylosing spondylitis still has severe back pain and stiffness despite physiotherapy and two different NSAIDs. His C-reactive protein is raised and MRI shows active sacroiliitis. He has had three attacks of uveitis in two years. Screening tests for infection are clear.",
+   "task": "Which medicine is most appropriate to start?",
+   "options": [
+    {
+     "t": "Adalimumab",
+     "role": "key",
+     "rows": [
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "t": "Etanercept",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      34
+     ],
+     "why": "This also blocks tumour necrosis factor, but monoclonal antibodies have been linked with a lower risk of uveitis."
+    },
+    {
+     "t": "Secukinumab",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      34
+     ],
+     "why": "This is a second-line option, but monoclonal antibodies against tumour necrosis factor have been linked with a lower risk of uveitis."
+    },
+    {
+     "t": "Hydroxychloroquine",
+     "role": "do not",
+     "rows": [
+      37
+     ],
+     "why": "It does not appear to be effective in axial disease."
+    },
+    {
+     "t": "Prednisolone",
+     "role": "do not",
+     "rows": [
+      36
+     ],
+     "why": "Long-term glucocorticoids should generally be avoided because of toxicity."
+    }
+   ],
+   "idea": "Monoclonal antibodies against tumour necrosis factor have been linked with a lower risk of uveitis than etanercept or secukinumab."
+  },
+  {
+   "id": "ankspond-sba-hla",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "X-ray first, then MRI",
+   "stem": "A 35-year-old woman strained her back lifting a box two weeks ago. The pain is worse when she moves and settles when she lies down. She has never had joint, eye, skin or bowel problems. She paid for a private blood panel, which shows that she carries HLA-B27.",
+   "task": "What is the best interpretation of this result?",
+   "options": [
+    {
+     "t": "It does not on its own mean she has the disease",
+     "role": "key",
+     "rows": [
+      18,
+      8
+     ]
+    },
+    {
+     "t": "It confirms early ankylosing spondylitis",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "A positive HLA-B27 test on its own is not diagnostic."
+    },
+    {
+     "t": "It shows that she will develop it later",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Not everyone with HLA-B27 develops ankylosing spondylitis."
+    },
+    {
+     "t": "It means her back pain is inflammatory",
+     "role": "do not",
+     "rows": [
+      13,
+      18
+     ],
+     "why": "Inflammatory back pain is gradual and eases with exercise; hers followed a strain and eases with rest."
+    },
+    {
+     "t": "It shows her sacroiliac joints are inflamed",
+     "role": "do not",
+     "rows": [
+      25,
+      18
+     ],
+     "why": "Imaging, not a gene test, shows sacroiliitis."
+    }
+   ],
+   "idea": "A positive HLA-B27 test on its own is not diagnostic of axial spondyloarthritis."
+  },
+  {
+   "id": "ankspond-sba-dish",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Back pain that eases with exercise",
+   "stem": "A 67-year-old man with obesity and type 2 diabetes has a chest X-ray before surgery. It shows flowing new bone joining the front of six neighbouring thoracic vertebrae. He has no back pain and no morning stiffness, and has never had uveitis. X-ray of his sacroiliac joints shows no erosions.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Diffuse idiopathic skeletal hyperostosis",
+     "role": "key",
+     "rows": [
+      45
+     ]
+    },
+    {
+     "t": "Long-standing ankylosing spondylitis",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      20
+     ],
+     "why": "This is mostly diagnosed in young people and its hallmark is sacroiliitis on X-ray."
+    },
+    {
+     "t": "Non-radiographic axial spondyloarthritis",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      45
+     ],
+     "why": "In this form, spinal changes cannot be seen on X-ray."
+    },
+    {
+     "t": "Fibromyalgia with stiffness",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      45
+     ],
+     "why": "This gives widespread pain; he has no pain."
+    },
+    {
+     "t": "Healing osteoporotic spinal fracture",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      45
+     ],
+     "why": "Fracture is a complication of ankylosing spondylitis; his X-ray shows extra bone and not a broken vertebra."
+    }
+   ],
+   "idea": "Diffuse idiopathic skeletal hyperostosis is flowing extra bone along adjacent vertebral bodies, and most patients have no symptoms."
+  },
+  {
+   "id": "ankspond-sba-woman",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who gets it",
+   "stem": "A 33-year-old woman has had low back and heel pain for four years. It crept on slowly, wakes her at night and is easier after her morning swim. Naproxen helps a lot. She has been told she has fibromyalgia. She is tender where the Achilles tendon joins the heel, and at no other point.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Axial spondyloarthritis",
+     "role": "key",
+     "rows": [
+      13,
+      14,
+      46
+     ]
+    },
+    {
+     "t": "Fibromyalgia",
+     "role": "elsewhere",
+     "rows": [
+      44
+     ],
+     "why": "This usually gives widespread, mechanical pain with little or no relief from NSAIDs."
+    },
+    {
+     "t": "Spinal degenerative change",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      13
+     ],
+     "why": "This is common in young adults, but it does not explain pain at night, relief with exercise and heel enthesitis."
+    },
+    {
+     "t": "Osteoporotic fracture",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      13
+     ],
+     "why": "This can complicate ankylosing spondylitis, but it does not explain slow onset, relief with exercise and heel enthesitis."
+    },
+    {
+     "t": "Psychosomatic pain",
+     "role": "do not",
+     "rows": [
+      46
+     ],
+     "why": "Women with axial spondyloarthritis may be misdiagnosed this way."
+    }
+   ],
+   "idea": "Women with axial spondyloarthritis have longer delays in diagnosis and may be misdiagnosed with fibromyalgia."
+  }
+ ]
+}

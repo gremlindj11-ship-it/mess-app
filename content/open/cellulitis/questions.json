@@ -1,0 +1,110 @@
+{
+ "topic": "Cellulitis",
+ "writer": "claude",
+ "written": "2026-12-19",
+ "questions": [
+  {
+   "id": "cell-sba-emergency",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it is an emergency",
+   "stem": "A 71-year-old man with diabetes started antibiotics for cellulitis of his left leg yesterday. His daughter finds him confused, breathing fast and shivering, with cold, clammy skin and purple patches on the leg.",
+   "task": "What is the most appropriate action now?",
+   "options": [
+    {
+     "t": "Call 999 or go to A&E",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "An urgent GP appointment",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      14
+     ],
+     "why": "An urgent GP appointment or NHS 111 is for painful, hot, swollen skin; confusion, fast breathing and purple patches need 999 or A&E."
+    },
+    {
+     "t": "Raise the leg and take paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      14
+     ],
+     "why": "These help recovery alongside antibiotics, but his signs may indicate life-threatening complications."
+    },
+    {
+     "t": "Put on a compression stocking",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Compression stockings should be avoided until recovered."
+    },
+    {
+     "t": "Long-term low-dose antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      14
+     ],
+     "why": "Longer-term low-dose antibiotics may reduce recurrent cellulitis; his signs need emergency help now."
+    }
+   ],
+   "idea": "Cellulitis with a very high temperature or shivering, rapid heartbeat or breathing, purple patches, confusion or cold clammy skin needs 999 or A&E, as these may indicate life-threatening complications."
+  },
+  {
+   "id": "cell-sba-selfcare",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Antibiotics early",
+   "stem": "A 45-year-old woman is starting antibiotic tablets for cellulitis of her right lower leg after a scratch from gardening. Her leg is painful and swollen. She asks what she can do herself to help it recover.",
+   "task": "Which advice is most appropriate?",
+   "options": [
+    {
+     "t": "Raise the leg on a pillow or chair",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Wear a compression stocking",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Compression stockings should be avoided until she has recovered."
+    },
+    {
+     "t": "Keep her ankle as still as possible",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "She should move the nearby joint, such as the ankle, regularly to avoid stiffness."
+    },
+    {
+     "t": "Drink less to reduce the swelling",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "She should drink enough to prevent dehydration."
+    },
+    {
+     "t": "Keep away from her family",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Cellulitis does not spread from person to person because it affects deeper skin layers."
+    }
+   ],
+   "idea": "Alongside antibiotics, raising the affected part on a pillow or chair helps reduce swelling."
+  }
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "topic": "Otitis externa",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "oe-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Drops first",
+   "stem": "A 28-year-old man who swims daily has had an itchy right ear for 3 days, and now it hurts. He is well, with no diabetes. Temperature is 36.8°C. Pulling the pinna is painful. The ear canal is red and slightly swollen, with a little debris, but most of the eardrum can be seen and is normal.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Antibiotic and steroid ear drops",
+     "role": "key",
+     "rows": [
+      15,
+      16,
+      14
+     ]
+    },
+    {
+     "t": "Oral amoxicillin for a week",
+     "role": "do not",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "It is inactive against Pseudomonas aeruginosa, a main cause, and mild disease should be treated with drops."
+    },
+    {
+     "t": "Oral ciprofloxacin with ear drops",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Oral antibiotics are for spread outside the canal, diabetes, weak immunity or when drops cannot be used."
+    },
+    {
+     "t": "Intravenous antipseudomonal antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      23
+     ],
+     "why": "These treat necrotising disease, which is usual in older, diabetic or immunocompromised people."
+    },
+    {
+     "t": "Antifungal ear drops",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Fungi are a rare cause and are more common in chronic disease or after antibiotics."
+    }
+   ],
+   "idea": "For uncomplicated acute otitis externa, the most effective treatment is topical antibiotics."
+  },
+  {
+   "id": "oe-sba-nec",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Necrotising disease",
+   "stem": "A 79-year-old woman with type 2 diabetes has had right ear pain for 5 weeks. It now wakes her at night. Two courses of ear drops have not helped. The ear canal has a small area of granulation tissue. The eardrum is intact. CRP is 4 mg/L (normal <5).",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Necrotising otitis externa",
+     "role": "key",
+     "rows": [
+      23,
+      24,
+      26
+     ]
+    },
+    {
+     "t": "Uncomplicated acute otitis externa",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      24
+     ],
+     "why": "This usually responds to drops; hers has persisted and there is granulation tissue."
+    },
+    {
+     "t": "Fungal otitis externa after antibiotic drops",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      24
+     ],
+     "why": "Fungi are more common after antibiotics, but severe pain and granulation tissue point to deeper disease."
+    },
+    {
+     "t": "Contact reaction to a hearing aid",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Devices can cause otitis externa, but this does not explain severe night pain and granulation tissue."
+    },
+    {
+     "t": "Otitis externa caused by eczema",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      8
+     ],
+     "why": "Skin disease leads to an itchy canal, but not to deep pain with granulation tissue."
+    }
+   ],
+   "idea": "Necrotising otitis externa was typically diagnosed when otitis externa did not respond to treatment and there was granulation tissue in the ear canal."
+  },
+  {
+   "id": "oe-sba-wick",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Drops first",
+   "stem": "A 41-year-old woman has had left ear pain for 6 days. She has used antibiotic and steroid ear drops as directed for 4 days, but they run straight out. She is well, with no diabetes. The canal is swollen almost shut and full of debris. The pinna and the skin around the ear look normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "ENT clinic for microsuction and a wick",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "A second bottle of the same ear drops",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Debris and swelling stop the drops from reaching the skin, so more of them will not help."
+    },
+    {
+     "t": "Oral co-amoxiclav from the GP",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "It is inactive against Pseudomonas aeruginosa, one of the main causes of otitis externa."
+    },
+    {
+     "t": "CT scan for necrotising disease",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      23
+     ],
+     "why": "This suits an older, diabetic or immunocompromised person with severe, persistent disease."
+    },
+    {
+     "t": "Home ear syringing to clear debris",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Ear syringing is itself a factor that leads to otitis externa."
+    }
+   ],
+   "idea": "When debris or canal swelling stops drops from reaching the skin in otitis externa, early ENT care may be needed for microsuction or insertion of a wick."
+  },
+  {
+   "id": "oe-sba-ct",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Necrotising disease",
+   "stem": "An 83-year-old man taking long-term prednisolone has severe left ear pain and discharge 4 weeks after ear syringing. Ear drops have not helped. There is granulation tissue in the canal. ENT admit him and take a swab. Facial movements are normal.",
+   "task": "Which imaging is most appropriate to start with?",
+   "options": [
+    {
+     "t": "CT of the temporal bones",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "No imaging if CRP is normal",
+     "role": "do not",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "Normal inflammatory markers cannot exclude necrotising otitis externa, and imaging is important."
+    },
+    {
+     "t": "Imaging only if cranial nerves fail",
+     "role": "do not",
+     "rows": [
+      25,
+      28
+     ],
+     "why": "Imaging is an important part of diagnosis and should not wait for complications."
+    },
+    {
+     "t": "Otoscopy alone, repeated weekly",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      24
+     ],
+     "why": "Otoscopy shows the canal, but it cannot show infection in the bone."
+    },
+    {
+     "t": "Hearing tests before any scan",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      25
+     ],
+     "why": "Hearing may be impaired, but a hearing test does not look for bone disease."
+    }
+   ],
+   "idea": "In suspected necrotising otitis externa, imaging is important, and it is reasonable to start with CT."
+  },
+  {
+   "id": "oe-sba-amox",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "When oral antibiotics are needed",
+   "stem": "A 35-year-old man was given oral amoxicillin at a walk-in centre for ear pain. After 4 days he is no better. His ear canal is red and swollen, and moving the tragus is painful. The eardrum is normal. A swab grows Pseudomonas aeruginosa.",
+   "task": "What best explains the lack of response to amoxicillin?",
+   "options": [
+    {
+     "t": "Pseudomonas is not susceptible to amoxicillin",
+     "role": "key",
+     "rows": [
+      20,
+      5
+     ]
+    },
+    {
+     "t": "Pseudomonas is just a harmless skin organism",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "It is one of the most common causes of acute otitis externa."
+    },
+    {
+     "t": "Amoxicillin works well but only after a week",
+     "role": "do not",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "The drug is inactive against this organism, however long it is taken."
+    },
+    {
+     "t": "Fungal infection is the usual cause of this illness",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Fungi rarely cause it, and his swab grew Pseudomonas."
+    },
+    {
+     "t": "The infection has already spread to the skull base",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      23
+     ],
+     "why": "This follows untreated necrotising disease, usually in older or immunocompromised people."
+    }
+   ],
+   "idea": "Amoxicillin and co-amoxiclav are inactive against Pseudomonas aeruginosa, one of the main causes of acute otitis externa."
+  }
+ ]
+}
