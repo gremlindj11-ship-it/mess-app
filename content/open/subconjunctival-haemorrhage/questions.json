@@ -1,0 +1,273 @@
+{
+ "topic": "Subconjunctival haemorrhage",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "sch-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A flat, painless red patch",
+   "stem": "A 64-year-old woman noticed a bright red patch on the white of her left eye when she looked in the mirror this morning. There is no discharge, and light does not bother her. Acuity is normal and the pupils are equal. The patch is flat with a sharp edge.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Subconjunctival haemorrhage",
+     "role": "key",
+     "rows": [
+      14,
+      17,
+      16
+     ]
+    },
+    {
+     "t": "Acute haemorrhagic conjunctivitis",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This can cause such haemorrhages, but with watery discharge and conjunctival injection."
+    },
+    {
+     "t": "Contact lens-related eye infection",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is a concern when someone who wears lenses has a red eye; nothing suggests infection here."
+    },
+    {
+     "t": "Conjunctival tumour with bleeding",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      7
+     ],
+     "why": "A tumour can cause bleeding, but most cases are spontaneous and she has no lump."
+    },
+    {
+     "t": "Penetrating injury to the eye",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This would follow an injury; she has had none and her sight is normal."
+    }
+   ],
+   "idea": "Subconjunctival haemorrhage typically causes sudden but painless redness of the eye, and is flat with sharply defined edges."
+  },
+  {
+   "id": "sch-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Blood pressure and bleeding",
+   "stem": "A 58-year-old man has a first subconjunctival haemorrhage. It appeared without any injury. There is no pain, and his acuity is normal. He takes no medicines and has not seen a doctor for 10 years. He has no bruising or nosebleeds.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Blood pressure measurement",
+     "role": "key",
+     "rows": [
+      23,
+      11
+     ]
+    },
+    {
+     "t": "Same-day referral to an eye specialist",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      28
+     ],
+     "why": "This suits a red eye with pain or a change in sight; his has neither."
+    },
+    {
+     "t": "Clotting tests and a haematology referral",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Clotting tests are for a spontaneous haemorrhage that soon recurs; this is his first."
+    },
+    {
+     "t": "Troponin and an electrocardiogram",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Subconjunctival haemorrhage was not significantly associated with acute coronary syndrome."
+    },
+    {
+     "t": "Topical antibiotic drops",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "It normally needs no treatment, and nothing suggests infection."
+    }
+   ],
+   "idea": "In non-traumatic subconjunctival haemorrhage, the assessment should look for unnoticed hypertension and bleeding disorders."
+  },
+  {
+   "id": "sch-sba-recur",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Blood pressure and bleeding",
+   "stem": "A 45-year-old woman has a second spontaneous subconjunctival haemorrhage, 3 weeks after the first. She has not injured her eye, takes no medicines and does not wear contact lenses. Acuity is normal and her blood pressure is 122/76 mmHg. She has noticed more bruises than usual on her legs.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Platelet count and clotting tests",
+     "role": "key",
+     "rows": [
+      24,
+      23,
+      13
+     ]
+    },
+    {
+     "t": "Reassurance without further tests",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      28,
+      23
+     ],
+     "why": "This suits a single episode; hers has recurred and she bruises easily."
+    },
+    {
+     "t": "Repeat blood pressure in a year",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Hypertension should be looked for, but it is normal and bleeding disorders have not been checked."
+    },
+    {
+     "t": "Urgent review for contact lens infection",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This applies to people who wear contact lenses; she does not."
+    },
+    {
+     "t": "Viral swab for haemorrhagic conjunctivitis",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "That infection comes with watery discharge and conjunctival injection."
+    }
+   ],
+   "idea": "If a spontaneous subconjunctival haemorrhage soon recurs, the doctor should check clotting tests, to look for a bleeding disorder."
+  },
+  {
+   "id": "sch-sba-injury",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Is it another red eye?",
+   "stem": "A 31-year-old man was hammering metal without goggles when something hit his right eye. He now has a dark red patch on the white of the eye. He says it is only slightly sore. Acuity is slightly reduced on that side.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Immediate assessment in the emergency department",
+     "role": "key",
+     "rows": [
+      21,
+      19
+     ]
+    },
+    {
+     "t": "Reassurance that it will clear without treatment",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      21
+     ],
+     "why": "This suits spontaneous haemorrhage; he has had an eye injury and his sight has changed."
+    },
+    {
+     "t": "Routine optician review if it lasts a week",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "He has an eye injury and a change in sight, so he should not wait."
+    },
+    {
+     "t": "Blood pressure check and clotting tests",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "These look for causes of non-traumatic haemorrhage; his followed an injury."
+    },
+    {
+     "t": "Lubricating drops and advice to rest the eye",
+     "role": "do not",
+     "rows": [
+      21,
+      25
+     ],
+     "why": "Drops do not address a possible object in the eye, which needs emergency care."
+    }
+   ],
+   "idea": "A red eye after an eye injury, including something stuck in the eye, needs immediate action."
+  },
+  {
+   "id": "sch-sba-drug",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Blood pressure and bleeding",
+   "stem": "A 76-year-old woman who takes apixaban for atrial fibrillation has a painless red patch on her right eye. It is flat with a sharp edge. Acuity is normal, her blood pressure is 128/74 mmHg and there is no other bleeding. She asks whether to stop her tablets.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Keep taking apixaban while its prescriber is consulted",
+     "role": "key",
+     "rows": [
+      26,
+      25
+     ]
+    },
+    {
+     "t": "Stop apixaban until the redness has cleared",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Whether to change the drug should be discussed with the prescriber; it should not simply be stopped."
+    },
+    {
+     "t": "Switch from apixaban to aspirin today",
+     "role": "do not",
+     "rows": [
+      11,
+      26
+     ],
+     "why": "Aspirin is itself a major risk factor, and a change needs the prescriber."
+    },
+    {
+     "t": "Go to hospital today to have the blood drained",
+     "role": "do not",
+     "rows": [
+      25,
+      28
+     ],
+     "why": "It normally needs no treatment and clears by itself."
+    },
+    {
+     "t": "Halve the apixaban dose for the next month",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "The prescriber should be consulted before any change in dose."
+    }
+   ],
+   "idea": "When someone taking aspirin or an anticoagulant has a non-traumatic subconjunctival haemorrhage, the prescriber should be consulted about whether the drug or its dose needs to change."
+  }
+ ]
+}

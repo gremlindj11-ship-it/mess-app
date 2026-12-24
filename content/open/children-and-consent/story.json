@@ -1,0 +1,207 @@
+{
+  "topic": "Children and consent",
+  "shape": "comparison",
+  "writer": "claude",
+  "from": "NHS website and GOV.UK and UK legislation",
+  "covers": "It covers consent at 16 and 17, Gillick competence under 16, parents who disagree, refusal, and emergencies.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Age sets the starting point for who can consent. After that, it depends on the young person in front of you and on what is being decided.",
+  "idea_rows": [
+    2,
+    6,
+    7
+  ],
+  "predict": {
+    "q": "A 14-year-old wants a treatment. Can they ever consent to it themselves?",
+    "opts": [
+      "No, a parent must always consent",
+      "Yes, if they fully understand what is involved",
+      "Yes, but only from their 16th birthday"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "A child under 16 who is believed to fully appreciate what is involved can consent. This is being Gillick competent.",
+    "rows": [
+      6
+    ]
+  },
+  "explain": {
+    "q": "Why can one child under 16 consent when another of the same age cannot?",
+    "check": [
+      "Under 16, it rests on whether the child is believed to have enough intelligence, competence and understanding",
+      "If they are not Gillick competent, someone with parental responsibility can consent for them"
+    ],
+    "rows": [
+      6,
+      7
+    ]
+  },
+  "steps": [
+    {
+      "h": "Aged 16 or 17",
+      "pts": [
+        {
+          "row": 2,
+          "short": "People aged 16 or over are entitled to consent to their own treatment. Only exceptional circumstances can overrule this."
+        },
+        {
+          "row": 3,
+          "short": "At 16 or 17, a person is presumed to have sufficient capacity to decide, unless there is significant evidence to suggest otherwise."
+        },
+        {
+          "row": 4,
+          "short": "In England and Wales, once a 16 or 17 year old has given effective consent, it is not necessary to get a parent's consent as well."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "The right of 16 and 17 year olds to consent includes procedures done for diagnosis, and procedures that go with a treatment, such as an anaesthetic."
+        },
+        {
+          "row": 13,
+          "short": "When a young person aged 16 or 17 consents to vaccination, a parent cannot override that consent."
+        },
+        {
+          "row": 16,
+          "short": "In guidance on consent to vaccination, an adult is someone aged 18 or over, or 16 or over in Scotland."
+        }
+      ]
+    },
+    {
+      "h": "Under 16",
+      "bridge": "Below 16 nothing is presumed, so it has to be judged for each child.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "A child under 16 can consent if believed to have enough intelligence, competence and understanding to fully appreciate what is involved: Gillick competence."
+        },
+        {
+          "row": 7,
+          "short": "If a child under 16 is not Gillick competent, someone with parental responsibility can consent for them."
+        },
+        {
+          "row": 8,
+          "short": "To consent for a child, a person with parental responsibility must have capacity themselves."
+        }
+      ],
+      "table": {
+        "cap": "Who can consent?",
+        "head": [
+          "Age",
+          "Starting point",
+          "Who consents"
+        ],
+        "rows": [
+          [
+            "16 or 17",
+            "Presumed to have capacity",
+            "The young person"
+          ],
+          [
+            "Under 16, Gillick competent",
+            "Understanding is judged",
+            "The child"
+          ],
+          [
+            "Under 16, not competent",
+            "Understanding is judged",
+            "Someone with parental responsibility"
+          ]
+        ],
+        "claims": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "rule": "From 16 capacity is presumed. Under 16 it has to be shown."
+      }
+    },
+    {
+      "h": "When parents disagree",
+      "bridge": "When it does fall to a parent, there may be two of them.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "By law, only one person with parental responsibility needs to consent before a child is treated."
+        },
+        {
+          "row": 10,
+          "short": "If one parent disagrees, doctors will try to gain agreement. If it cannot be reached, the courts can make a decision."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Children may be brought for immunisation by a person without parental responsibility, for example a grandparent or childminder."
+        }
+      ]
+    },
+    {
+      "h": "When someone refuses",
+      "bridge": "Saying yes and saying no are not treated in quite the same way.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "If a young person's refusal may lead to death or severe permanent injury, the Court of Protection can overrule it."
+        },
+        {
+          "row": 14,
+          "short": "If a parent refuses a treatment for their child, the courts can overrule them if it is thought to be in the child's best interests."
+        },
+        {
+          "row": 12,
+          "short": "For vaccination, a young person aged 16 or 17 who refuses should have that refusal accepted."
+        }
+      ]
+    },
+    {
+      "h": "When there is no time",
+      "bridge": "All of this assumes there is time to ask.",
+      "pts": [
+        {
+          "row": 15,
+          "short": "When a child needs vital emergency treatment and waiting for a parent's consent would put them at risk, treatment can go ahead without it."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "From 16, capacity to decide on treatment is presumed.",
+    "Under 16, ask whether they fully understand what is involved.",
+    "In a vital emergency, do not wait for a parent."
+  ],
+  "remember_rows": [
+    [
+      3
+    ],
+    [
+      6
+    ],
+    [
+      15
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Fraser guidelines, for contraception under 16"
+    },
+    {
+      "t": "Who has parental responsibility"
+    },
+    {
+      "t": "What to do when a Gillick competent child refuses"
+    },
+    {
+      "t": "The law in Scotland and Northern Ireland"
+    }
+  ]
+}

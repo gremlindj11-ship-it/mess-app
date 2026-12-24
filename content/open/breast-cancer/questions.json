@@ -1,0 +1,334 @@
+{
+ "topic": "Breast cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "breast-sba-biopsy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Triple assessment",
+   "stem": "A 58-year-old woman attends a breast clinic with a painless lump in her left breast that she noticed 4 weeks ago. There is a firm 2 cm lump in the upper outer quadrant. Mammography and ultrasound both show a suspicious mass.",
+   "task": "Which test should she have next to confirm the diagnosis and guide treatment?",
+   "options": [
+    {
+     "t": "Core needle biopsy",
+     "role": "key",
+     "rows": [
+      27,
+      26
+     ]
+    },
+    {
+     "t": "Fine needle aspiration",
+     "role": "do not",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "It cannot tell invasive from pre-invasive cancer or show HER2 status, so it would not guide treatment."
+    },
+    {
+     "t": "Magnetic resonance imaging of the breast",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "MRI adds to mammography in dense breasts or high-risk screening; it does not give a tissue diagnosis."
+    },
+    {
+     "t": "Positron emission tomography",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      27
+     ],
+     "why": "PET may be used after the diagnosis to look for spread."
+    },
+    {
+     "t": "Sentinel lymph node biopsy",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      27
+     ],
+     "why": "This looks for spread once early breast cancer is known; the lump itself has not been sampled."
+    }
+   ],
+   "idea": "In suspected breast cancer, core needle biopsy is the diagnostic gold standard and gives the histology, grade and receptor status."
+  },
+  {
+   "id": "breast-sba-discordant",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Triple assessment",
+   "stem": "A 49-year-old woman has a hard, irregular breast lump with skin tethering. Mammography is highly suspicious of cancer. Core needle biopsy is reported as normal breast tissue.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Repeat the biopsy",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Discharge with advice on self-checks",
+     "role": "do not",
+     "rows": [
+      29,
+      26
+     ],
+     "why": "The benign result does not fit the examination and imaging, so it cannot be relied on."
+    },
+    {
+     "t": "Repeat the mammogram at her next screening",
+     "role": "do not",
+     "rows": [
+      29,
+      24
+     ],
+     "why": "Screening is for cancers too small to see or feel; this lump is suspicious now."
+    },
+    {
+     "t": "Start chemotherapy to shrink the lump",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      27
+     ],
+     "why": "Chemotherapy may be given before surgery, but only once tissue has confirmed the cancer."
+    },
+    {
+     "t": "Send her for sentinel node biopsy",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      29
+     ],
+     "why": "This looks for spread in early breast cancer that has been diagnosed."
+    }
+   ],
+   "idea": "A repeat biopsy is recommended when the pathology does not fit the clinical or imaging findings."
+  },
+  {
+   "id": "breast-sba-nipple",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Symptoms and changes",
+   "stem": "A 63-year-old woman has had an itchy, scaly red rash on her right nipple for 3 months. The other nipple is normal. She has no skin disease elsewhere. No lump can be felt.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer her to a breast clinic",
+     "role": "key",
+     "rows": [
+      18,
+      52
+     ]
+    },
+    {
+     "t": "Treat as eczema and review later",
+     "role": "do not",
+     "rows": [
+      18,
+      52
+     ],
+     "why": "A nipple rash that looks like eczema can be a sign of breast cancer, so it needs investigating first."
+    },
+    {
+     "t": "Reassure her because no lump is felt",
+     "role": "do not",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "Breast cancer can cause nipple changes as well as a lump."
+    },
+    {
+     "t": "Wait for her next screening mammogram",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      52
+     ],
+     "why": "Screening is for people without symptoms; she has a symptom that needs investigating."
+    },
+    {
+     "t": "Start an aromatase inhibitor",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      26
+     ],
+     "why": "This treats hormone receptor-positive cancer after diagnosis; nothing has been diagnosed yet."
+    }
+   ],
+   "idea": "Breast cancer may cause a nipple rash that looks like eczema, and symptoms that need investigating are referred to a breast clinic."
+  },
+  {
+   "id": "breast-sba-tamoxifen",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating early disease",
+   "stem": "A 41-year-old woman has had breast-conserving surgery for a small, slowly growing invasive ductal carcinoma. It is oestrogen receptor-positive and HER2-negative, and the lymph nodes are clear. She has regular periods and has had no ovarian suppression.",
+   "task": "Which systemic treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Tamoxifen",
+     "role": "key",
+     "rows": [
+      42,
+      41,
+      31
+     ]
+    },
+    {
+     "t": "Letrozole",
+     "role": "elsewhere",
+     "rows": [
+      43
+     ],
+     "why": "Aromatase inhibitors are given only to postmenopausal women, or after ovarian suppression."
+    },
+    {
+     "t": "Trastuzumab",
+     "role": "elsewhere",
+     "rows": [
+      46
+     ],
+     "why": "This is for HER2-positive cancer; hers is HER2-negative."
+    },
+    {
+     "t": "Chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      31
+     ],
+     "why": "This may follow surgery when cancer is in the lymph nodes or growing quickly; hers is neither."
+    },
+    {
+     "t": "Combined HRT",
+     "role": "do not",
+     "rows": [
+      9,
+      15
+     ],
+     "why": "Breast cancer is considered hormone-dependent, and HRT slightly increases the risk."
+    }
+   ],
+   "idea": "Tamoxifen can be given to premenopausal patients with hormone receptor-positive breast cancer, while aromatase inhibitors are only for postmenopausal women."
+  },
+  {
+   "id": "breast-sba-her2",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating early disease",
+   "stem": "A 55-year-old woman has had surgery for invasive breast cancer. Two armpit lymph nodes contain cancer. The tumour is HER2-positive and has no oestrogen or progesterone receptors. Her heart function is normal.",
+   "task": "Which drug treatment should she be offered?",
+   "options": [
+    {
+     "t": "Trastuzumab with chemotherapy",
+     "role": "key",
+     "rows": [
+      46,
+      39
+     ]
+    },
+    {
+     "t": "Tamoxifen with chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      46
+     ],
+     "why": "Tamoxifen works at the oestrogen receptor, which her tumour lacks."
+    },
+    {
+     "t": "Letrozole with chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      46
+     ],
+     "why": "Aromatase inhibitors are for hormone receptor-positive cancer."
+    },
+    {
+     "t": "Chemotherapy with no other drug",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      46
+     ],
+     "why": "This was the mainstay for triple-negative cancer; hers has HER2 to target."
+    },
+    {
+     "t": "Tamoxifen with no other drug",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      46
+     ],
+     "why": "Tamoxifen is for hormone receptor-positive cancer, and it would leave HER2 untreated."
+    }
+   ],
+   "idea": "Patients with HER2-positive breast cancer should receive trastuzumab combined with chemotherapy."
+  },
+  {
+   "id": "breast-sba-brca",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What raises the risk",
+   "stem": "A 36-year-old woman has triple-negative breast cancer. Her mother had ovarian cancer at 45 and her aunt had breast cancer at 39. Genetic testing finds an inherited fault in BRCA1.",
+   "task": "Which process does this fault impair?",
+   "options": [
+    {
+     "t": "Repair of double-strand DNA breaks",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Adhesion between cells by E-cadherin",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      10
+     ],
+     "why": "Loss of E-cadherin explains the single-file pattern of invasive lobular carcinoma."
+    },
+    {
+     "t": "Conversion of androgens by aromatase",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      10
+     ],
+     "why": "Aromatase is part of oestrogen synthesis and is the target of aromatase inhibitors."
+    },
+    {
+     "t": "Binding of oestrogen to its receptor",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      10
+     ],
+     "why": "This is what tamoxifen competes with; her tumour has no oestrogen receptors."
+    },
+    {
+     "t": "Growth signalling through HER2",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      10
+     ],
+     "why": "HER2 is an oncogene that mutations can activate, and her tumour lacks it."
+    }
+   ],
+   "idea": "BRCA1 and BRCA2 encode proteins involved in repairing double-strand DNA breaks by homologous recombination."
+  }
+ ]
+}

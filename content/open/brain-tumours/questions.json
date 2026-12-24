@@ -1,0 +1,274 @@
+{
+ "topic": "Brain tumours",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "brain-sba-dex",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Swelling, seizures and driving",
+   "stem": "A 64-year-old man has had three weeks of worsening headache, vomiting and right arm weakness. MRI shows a single ring-enhancing left frontal mass with central necrosis and marked surrounding oedema. He is awake and talking, and has never had a seizure. Neurosurgical review is arranged for tomorrow.",
+   "task": "Which drug should be started to relieve his symptoms while he waits?",
+   "options": [
+    {
+     "t": "Dexamethasone",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Levetiracetam",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Preventive antiepileptic medicine is generally not recommended when there has never been a seizure."
+    },
+    {
+     "t": "Temozolomide",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      21
+     ],
+     "why": "This is part of standard treatment alongside radiotherapy, after tissue has confirmed the diagnosis."
+    },
+    {
+     "t": "Lamotrigine",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "This is an antiepileptic medicine, and he has never had a seizure."
+    },
+    {
+     "t": "Codeine",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      12
+     ],
+     "why": "His headache fits pressure from oedema; a corticosteroid treats that swelling."
+    }
+   ],
+   "idea": "In glioblastoma, corticosteroids, particularly dexamethasone, are commonly used to reduce oedema around the tumour and relieve headache."
+  },
+  {
+   "id": "brain-sba-incidental",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating the tumour",
+   "stem": "A 71-year-old woman has an MRI after a fall. She has made a full recovery and has no headache, weakness, seizures or change in vision. The scan shows a small, evenly enhancing mass on the dura with a dural tail, reported as a meningioma.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Repeat MRI scans over time",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Surgical resection of the mass",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "Surgery is for meningiomas that cause symptoms, fail observation, or are large and expected to cause symptoms soon."
+    },
+    {
+     "t": "Radiotherapy with temozolomide",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "This is standard treatment for glioblastoma, with maximal safe resection."
+    },
+    {
+     "t": "Long-term dexamethasone",
+     "role": "do not",
+     "rows": [
+      24,
+      27
+     ],
+     "why": "She has no symptoms to relieve, and long-term steroids can cause weakness, hyperglycaemia and osteoporosis."
+    },
+    {
+     "t": "Preventive levetiracetam",
+     "role": "do not",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "She has never had a seizure, and a small meningioma without symptoms is commonly just observed."
+    }
+   ],
+   "idea": "Small incidental meningiomas that cause no symptoms are commonly observed with MRI scans."
+  },
+  {
+   "id": "brain-sba-scan",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Scan, then tissue",
+   "stem": "A 60-year-old man has had progressive left-sided weakness and headache for six weeks. MRI shows a right-sided mass within the brain with irregular borders, a dark necrotic centre, an enhancing rim and surrounding oedema.",
+   "task": "Which diagnosis is most likely?",
+   "options": [
+    {
+     "t": "Glioblastoma",
+     "role": "key",
+     "rows": [
+      19,
+      4
+     ]
+    },
+    {
+     "t": "Meningioma",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "A meningioma usually enhances strongly and evenly, often with a dural tail."
+    },
+    {
+     "t": "Low-grade glioma",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      19
+     ],
+     "why": "Low-grade tumours grow slowly; irregular borders with central necrosis are typical of glioblastoma."
+    },
+    {
+     "t": "Acoustic neuroma",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      9
+     ],
+     "why": "A mass within the brain with a necrotic centre is typical of glioblastoma, and weakness fits the part of the brain affected."
+    },
+    {
+     "t": "Pituitary adenoma",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      9
+     ],
+     "why": "Progressive one-sided weakness reflects the part of the brain affected, and this scan is typical of glioblastoma."
+    }
+   ],
+   "idea": "Glioblastoma typically appears as a ring-enhancing mass with irregular borders, central necrosis and surrounding oedema."
+  },
+  {
+   "id": "brain-sba-tissue",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Scan, then tissue",
+   "stem": "A 57-year-old woman has new word-finding difficulty. MRI shows an enhancing mass with a necrotic centre in the left temporal lobe. The neurosurgical team thinks glioblastoma is likely. Dexamethasone has been started and her headache has settled.",
+   "task": "What is needed to confirm the diagnosis?",
+   "options": [
+    {
+     "t": "Examination of tumour tissue",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Repeat MRI after steroid treatment",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      21
+     ],
+     "why": "MRI is the main first test, but a definitive diagnosis requires tissue."
+    },
+    {
+     "t": "Response to dexamethasone",
+     "role": "do not",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "Steroids reduce oedema and relieve headache; they do not identify the tumour."
+    },
+    {
+     "t": "Response to temozolomide",
+     "role": "do not",
+     "rows": [
+      26,
+      21
+     ],
+     "why": "Temozolomide is part of treatment; a definitive diagnosis requires tissue."
+    },
+    {
+     "t": "Follow-up MRI showing growth",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      21
+     ],
+     "why": "Watching with MRI suits small meningiomas without symptoms."
+    }
+   ],
+   "idea": "A definitive diagnosis of glioblastoma requires histopathological examination of tumour tissue."
+  },
+  {
+   "id": "brain-sba-drive",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Swelling, seizures and driving",
+   "stem": "A 48-year-old teacher has just been told that MRI shows a meningioma. It was found after months of headache, and she has never had a seizure. She feels well, is waiting for surgery, and drives to work each day.",
+   "task": "What should she be told about driving?",
+   "options": [
+    {
+     "t": "She must tell the DVLA about the tumour",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "She need tell the DVLA if a seizure occurs",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "The duty applies to people with a brain tumour, whether or not they have had a seizure."
+    },
+    {
+     "t": "She can drive because the tumour is benign",
+     "role": "do not",
+     "rows": [
+      29,
+      6
+     ],
+     "why": "Meningiomas are usually benign, but people with a brain tumour must still tell the DVLA."
+    },
+    {
+     "t": "She can drive until the day of her surgery",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "She may not be allowed to drive until after the tumour has been treated."
+    },
+    {
+     "t": "She should wait for the histology before telling the DVLA",
+     "role": "do not",
+     "rows": [
+      29,
+      21
+     ],
+     "why": "Tissue confirms the type, but the duty to tell the DVLA applies to a brain tumour of any type."
+    }
+   ],
+   "idea": "People with a brain tumour must tell the DVLA, and may not be allowed to drive until after treatment."
+  }
+ ]
+}

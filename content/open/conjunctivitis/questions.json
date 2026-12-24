@@ -1,0 +1,286 @@
+{
+ "topic": "Conjunctivitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "conj-sba-lens",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it is not simple",
+   "stem": "A 23-year-old woman who wears soft contact lenses has a red, gritty right eye with sticky discharge since yesterday. She slept in her lenses two nights ago. The eye is sore and bright light bothers her.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Same-day eye assessment with a slit lamp",
+     "role": "key",
+     "rows": [
+      15,
+      11
+     ]
+    },
+    {
+     "t": "Pharmacy chloramphenicol and review in a week",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      11,
+      15
+     ],
+     "why": "This can suit simple conjunctivitis; pain, light sensitivity and lens wear need urgent assessment."
+    },
+    {
+     "t": "Cool compresses and artificial tears",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      11,
+      15
+     ],
+     "why": "This suits viral conjunctivitis; her features could mean a corneal ulcer."
+    },
+    {
+     "t": "Topical antihistamine drops",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      11,
+      15
+     ],
+     "why": "This suits mild allergic conjunctivitis, in which itching is the key feature."
+    },
+    {
+     "t": "Topical steroid drops",
+     "role": "do not",
+     "rows": [
+      31,
+      11
+     ],
+     "why": "These are harmful if the cause is herpes simplex, and she needs a slit lamp examination first."
+    }
+   ],
+   "idea": "Contact lens wearers with conjunctivitis should be referred for a slit lamp examination to rule out a corneal ulcer."
+  },
+  {
+   "id": "conj-sba-viral",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment by cause",
+   "stem": "A 28-year-old man has had red, gritty eyes for two days, first the left and then the right. The discharge is watery. He has a sore throat and a tender lump in front of his left ear. His vision is normal and he has no pain. He does not wear contact lenses.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Cool compresses and artificial tears",
+     "role": "key",
+     "rows": [
+      27,
+      8
+     ]
+    },
+    {
+     "t": "Chloramphenicol eye drops",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "These treat bacterial infection; antibiotics do not work for a virus."
+    },
+    {
+     "t": "Aciclovir eye ointment",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      29,
+      7
+     ],
+     "why": "This would be for herpes simplex; he has no vesicles, and adenovirus is the usual cause."
+    },
+    {
+     "t": "Dexamethasone eye drops",
+     "role": "do not",
+     "rows": [
+      31,
+      27
+     ],
+     "why": "Treatment is symptomatic, and steroids are harmful if the virus is herpes simplex."
+    },
+    {
+     "t": "Antihistamine eye drops",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      9
+     ],
+     "why": "These suit allergic conjunctivitis, in which itching is the key feature."
+    }
+   ],
+   "idea": "Viral conjunctivitis is treated symptomatically with cool compresses and lubricating artificial tears."
+  },
+  {
+   "id": "conj-sba-neonate",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Newborn babies and other traps",
+   "stem": "A 3-day-old boy has swollen eyelids and thick yellow discharge that fills both eyes again soon after wiping. He is feeding. His mother had no antenatal infection screening. Gram stain of the discharge shows Gram-negative diplococci.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Ceftriaxone",
+     "role": "key",
+     "rows": [
+      20,
+      19
+     ]
+    },
+    {
+     "t": "Aciclovir",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      20
+     ],
+     "why": "This is for herpes simplex; the Gram stain shows gonococcus."
+    },
+    {
+     "t": "Chloramphenicol drops",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      20
+     ],
+     "why": "These suit simple bacterial conjunctivitis; gonococcal disease needs a cephalosporin."
+    },
+    {
+     "t": "Lubricating drops",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      20
+     ],
+     "why": "These relieve viral conjunctivitis; this is a severe bacterial infection."
+    },
+    {
+     "t": "Lid cleaning alone",
+     "role": "do not",
+     "rows": [
+      21,
+      17,
+      20
+     ],
+     "why": "Cleaning helps simple conjunctivitis; this infection needs a cephalosporin."
+    }
+   ],
+   "idea": "Gonococcal conjunctivitis in a newborn is treated with a cephalosporin, such as ceftriaxone."
+  },
+  {
+   "id": "conj-sba-allergic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Sticky, watery or itchy",
+   "stem": "A 14-year-old girl has had red, watery eyes each June for three years. Both eyes are affected and she rubs them constantly. She also sneezes. There is no pain, and her vision is normal.",
+   "task": "Which feature best supports an allergic cause?",
+   "options": [
+    {
+     "t": "Prominent itching",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Watery discharge",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "This also occurs in viral conjunctivitis."
+    },
+    {
+     "t": "Redness of the eyes",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      9
+     ],
+     "why": "This occurs in all types."
+    },
+    {
+     "t": "Normal vision",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      9
+     ],
+     "why": "Changed vision suggests a more serious problem; normal vision does not separate the types."
+    },
+    {
+     "t": "Absence of pain",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      9
+     ],
+     "why": "Pain suggests a more serious problem; its absence does not separate the types."
+    }
+   ],
+   "idea": "Allergic conjunctivitis is typically bilateral with watery discharge, and itching is the key distinguishing feature."
+  },
+  {
+   "id": "conj-sba-hsv",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Newborn babies and other traps",
+   "stem": "A 35-year-old man has a red, watery left eye and small vesicles on the same eyelid. Fluorescein shows a branching pattern of staining on the cornea.",
+   "task": "Which topical treatment should be avoided?",
+   "options": [
+    {
+     "t": "Corticosteroid",
+     "role": "key",
+     "rows": [
+      31,
+      29
+     ]
+    },
+    {
+     "t": "Aciclovir",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "This acts against herpes simplex, the likely cause."
+    },
+    {
+     "t": "Artificial tears",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      31
+     ],
+     "why": "Lubricants relieve symptoms and do not potentiate the virus."
+    },
+    {
+     "t": "Chloramphenicol",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      31
+     ],
+     "why": "It does not work against a virus, but it does not potentiate one."
+    },
+    {
+     "t": "Antihistamine",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      31
+     ],
+     "why": "It suits allergic conjunctivitis; it does not potentiate the virus."
+    }
+   ],
+   "idea": "In herpes simplex conjunctivitis, topical corticosteroids should be avoided because they potentiate the virus and may cause harm."
+  }
+ ]
+}

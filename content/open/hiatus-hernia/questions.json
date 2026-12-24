@@ -1,0 +1,274 @@
+{
+ "topic": "Hiatus hernia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hia-sba-ppi",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the symptoms first",
+   "stem": "A 58-year-old woman has had heartburn after meals and on lying down for a year. She has no weight loss, vomiting or difficulty swallowing. Endoscopy shows a small sliding hiatus hernia and nothing else. She has stopped eating late and takes alginates most days with partial relief.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Oral proton pump inhibitor",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Laparoscopic fundoplication",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "Referral for surgery usually follows only when other treatments have failed and very bad symptoms persist."
+    },
+    {
+     "t": "Continued regular alginates alone",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "These ease symptoms in the short term and should not be taken regularly for long periods."
+    },
+    {
+     "t": "CT of the chest and abdomen",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This may help show complications such as volvulus; she has a simple sliding hernia."
+    },
+    {
+     "t": "Emergency reduction of the hernia",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      23
+     ],
+     "why": "Urgent treatment is for incarceration, strangulation or symptomatic type II to IV hernias."
+    }
+   ],
+   "idea": "Reflux from a type I, sliding, hiatus hernia may be managed with an oral proton pump inhibitor."
+  },
+  {
+   "id": "hia-sba-cameron",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Bleeding and twisting",
+   "stem": "A 74-year-old woman is tired. Haemoglobin is 88 g/L with a low ferritin. She feels full after small meals but has seen no bleeding. Colonoscopy and coeliac serology are normal. Endoscopy shows a large para-oesophageal hernia with linear ulcers where the stomach crosses the diaphragm.",
+   "task": "What is the most likely cause of her anaemia?",
+   "options": [
+    {
+     "t": "Cameron lesions",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Reflux oesophagitis",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      3
+     ],
+     "why": "Reflux is typical of a sliding hernia; the ulcers here are in the stomach at the diaphragm."
+    },
+    {
+     "t": "Gastric volvulus",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "This is a rare, life-threatening complication; ulcers at the diaphragm explain her hidden bleeding."
+    },
+    {
+     "t": "Strangulated hernia",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This would call for surgery; she is stable with gradual tiredness."
+    },
+    {
+     "t": "Oesophageal compression",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Pressure explains her fullness after meals, not her iron deficiency."
+    }
+   ],
+   "idea": "In para-oesophageal hernia, Cameron lesions can bleed unseen and explain iron deficiency anaemia."
+  },
+  {
+   "id": "hia-sba-volvulus",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Bleeding and twisting",
+   "stem": "An 81-year-old man known to have a large type III hiatus hernia has had severe epigastric pain and repeated retching for four hours. Pulse is 118 beats/min and blood pressure 98/60 mmHg. ECG and troponin are normal. A chest X-ray shows an air-fluid level behind the heart.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent CT and surgical review",
+     "role": "key",
+     "rows": [
+      29,
+      19,
+      28
+     ]
+    },
+    {
+     "t": "Oral proton pump inhibitor and discharge",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      29
+     ],
+     "why": "This may suit reflux from a sliding hernia; his symptoms warrant immediate evaluation."
+    },
+    {
+     "t": "Outpatient barium swallow",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      29
+     ],
+     "why": "This can show a hernia, but waiting is unsafe with a type III hernia and new severe symptoms."
+    },
+    {
+     "t": "Observation until symptoms worsen",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      29
+     ],
+     "why": "This is an option for a large hernia with minimal symptoms."
+    },
+    {
+     "t": "Antacid dose and diet advice",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      29
+     ],
+     "why": "These ease reflux symptoms in the short term and do not address a possible volvulus."
+    }
+   ],
+   "idea": "Symptoms of a type II to IV hiatus hernia warrant immediate evaluation and intervention because of the risk of complications such as gastric volvulus."
+  },
+  {
+   "id": "hia-sba-type",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Reflux or pressure",
+   "stem": "A 49-year-old man with obesity has worsening heartburn and regurgitation, especially after meals. Barium swallow shows the gastro-oesophageal junction and a pouch of stomach lying above the diaphragm.",
+   "task": "How does this hernia make his symptoms worse?",
+   "options": [
+    {
+     "t": "It weakens the barrier and holds a pool of refluxed contents",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "It pinches the stomach wall and causes ulcers at the hiatus",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      10
+     ],
+     "why": "Cameron lesions are described in para-oesophageal hernias and cause bleeding."
+    },
+    {
+     "t": "It twists the stomach and blocks its outlet above the diaphragm",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      10
+     ],
+     "why": "Volvulus is a rare emergency of para-oesophageal hernias."
+    },
+    {
+     "t": "It carries the colon into the chest and compresses the lung",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      10
+     ],
+     "why": "Other organs move up in a type IV hernia, not in this one."
+    },
+    {
+     "t": "It lets the fundus roll up beside a junction that stays in place",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      10
+     ],
+     "why": "This describes a type II hernia; his junction has moved up."
+    }
+   ],
+   "idea": "A hiatus hernia weakens the antireflux barrier and acts as a reservoir for refluxed material."
+  },
+  {
+   "id": "hia-sba-observe",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the symptoms first",
+   "stem": "A 79-year-old woman with COPD has a CT scan for a lung nodule, which turns out to be benign. It also shows a large hiatus hernia containing a third of the stomach. She eats normally and has only occasional mild heartburn. Her blood count is normal.",
+   "task": "What is the most appropriate management of the hernia?",
+   "options": [
+    {
+     "t": "Observation, with surgery if symptoms worsen",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Emergency laparoscopic repair",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      25
+     ],
+     "why": "This is for incarceration or strangulation, which she does not have."
+    },
+    {
+     "t": "Fundoplication for reflux control",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "This is considered when other treatments have failed and very bad symptoms persist."
+    },
+    {
+     "t": "Nasogastric tube and fasting",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      25
+     ],
+     "why": "She has no features of gastric volvulus."
+    },
+    {
+     "t": "Lifelong regular antacids",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Antacids should not be taken regularly for long periods."
+    }
+   ],
+   "idea": "Patients with a large hiatus hernia but minimal symptoms may be observed, with surgery only when symptoms worsen."
+  }
+ ]
+}

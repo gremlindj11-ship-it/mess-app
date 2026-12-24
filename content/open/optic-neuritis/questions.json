@@ -1,0 +1,339 @@
+{
+ "topic": "Optic neuritis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "on-sba-typical",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What the patient notices",
+   "stem": "A 29-year-old woman has had blurred vision in her right eye for three days, with an ache behind it when she looks to the side. Reds look washed out. The eye is not red. There is a right relative afferent pupillary defect, and both optic discs look normal. She takes no medicines.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Typical optic neuritis",
+     "role": "key",
+     "rows": [
+      11,
+      15,
+      16
+     ]
+    },
+    {
+     "t": "Acute glaucoma",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      16
+     ],
+     "why": "Glaucoma that develops suddenly can cause intense eye pain and a red eye; her eye is not red."
+    },
+    {
+     "t": "Giant cell arteritis",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      16
+     ],
+     "why": "This causes visual loss with severe headaches, scalp tenderness and jaw pain, none of which she has."
+    },
+    {
+     "t": "Toxic optic neuropathy",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      16
+     ],
+     "why": "This is caused by a medicine, and she takes none."
+    },
+    {
+     "t": "NMOSD-associated optic neuritis",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "This more often affects both eyes together or in rapid succession."
+    }
+   ],
+   "idea": "Acute loss of vision in one eye with painful eye movement suggests typical optic neuritis, and disc swelling is infrequent."
+  },
+  {
+   "id": "on-sba-steroid",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 31-year-old man has typical optic neuritis in his left eye. His acuity is much reduced and he needs good sight for work. The neurologist offers a short course of high-dose intravenous methylprednisolone. He asks what difference it will make.",
+   "task": "What is the main expected benefit?",
+   "options": [
+    {
+     "t": "Faster recovery of vision",
+     "role": "key",
+     "rows": [
+      26,
+      25
+     ]
+    },
+    {
+     "t": "Better vision in the long term",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "High-dose steroids speed up recovery but do not alter long-term visual outcome."
+    },
+    {
+     "t": "Regrowth of lost nerve fibres",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      26
+     ],
+     "why": "Loss of axons is part of the disease; steroids are given to speed up recovery."
+    },
+    {
+     "t": "Removal of harmful antibodies",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      26
+     ],
+     "why": "Plasma exchange is an added treatment in NMOSD; it is not the purpose of steroids in typical disease."
+    },
+    {
+     "t": "Proof of the underlying cause",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      26
+     ],
+     "why": "MRI and cerebrospinal fluid help assess the cause; giving steroids does not prove it."
+    }
+   ],
+   "idea": "High-dose intravenous corticosteroids speed up visual recovery but do not alter long-term visual outcome."
+  },
+  {
+   "id": "on-sba-lowdose",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 26-year-old woman has a first episode of typical optic neuritis with mild loss of vision in one eye. She is otherwise well and has no other neurological symptoms. The team is discussing how to manage her, and she is happy to follow their advice.",
+   "task": "Which option should be avoided?",
+   "options": [
+    {
+     "t": "Low-dose oral prednisolone",
+     "role": "key",
+     "rows": [
+      27,
+      28
+     ]
+    },
+    {
+     "t": "Observation without steroids",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      33
+     ],
+     "why": "No treatment is an accepted standard in mild cases, and vision usually recovers."
+    },
+    {
+     "t": "High-dose intravenous steroids",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "This is an accepted option to speed up recovery."
+    },
+    {
+     "t": "High-dose oral steroids",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "These are reported to be bioequivalent to high-dose intravenous methylprednisolone."
+    },
+    {
+     "t": "MRI of the brain and orbits",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "MRI is important for assessing the risk of multiple sclerosis."
+    }
+   ],
+   "idea": "Low-dose oral prednisone has no role in typical optic neuritis and was associated with an increased risk of relapse."
+  },
+  {
+   "id": "on-sba-antibody",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 38-year-old woman loses vision in one eye, then the other, within four days. Acuity is counting fingers in both. Three days of intravenous methylprednisolone have made little difference. MRI shows long lesions of both optic nerves reaching the chiasm. Brain imaging is otherwise normal.",
+   "task": "Which test is most likely to identify the cause?",
+   "options": [
+    {
+     "t": "Aquaporin-4 and MOG antibodies",
+     "role": "key",
+     "rows": [
+      24,
+      3,
+      17
+     ]
+    },
+    {
+     "t": "Visual evoked potentials",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      24
+     ],
+     "why": "These show slowed conduction in the visual pathway in most causes, so they do not name this one."
+    },
+    {
+     "t": "Optical coherence tomography",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "This measures retinal cell loss and axonal damage, not the underlying cause."
+    },
+    {
+     "t": "Fundus photography",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      24
+     ],
+     "why": "This can show disc swelling but does not identify the cause."
+    },
+    {
+     "t": "Formal visual field testing",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      24
+     ],
+     "why": "Fields show the pattern of loss but do not identify the cause."
+    }
+   ],
+   "idea": "In atypical optic neuritis, telling aquaporin-4 from MOG antibodies helps to diagnose NMOSD or MOGAD."
+  },
+  {
+   "id": "on-sba-ms",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 27-year-old man is recovering from a first episode of typical optic neuritis. He has had no other neurological symptoms, and examination is now normal apart from slightly reduced colour vision. He has read about multiple sclerosis and asks how likely he is to develop it.",
+   "task": "Which investigation best helps to answer his question?",
+   "options": [
+    {
+     "t": "MRI of the brain",
+     "role": "key",
+     "rows": [
+      19,
+      18
+     ]
+    },
+    {
+     "t": "Optical coherence tomography",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      19
+     ],
+     "why": "This measures retinal cell loss and axonal damage in the eye."
+    },
+    {
+     "t": "Repeat visual acuity testing",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      19
+     ],
+     "why": "This follows recovery, which is usual in typical optic neuritis, but does not assess the risk."
+    },
+    {
+     "t": "Visual field testing",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      19
+     ],
+     "why": "This shows the pattern of visual loss. MRI and cerebrospinal fluid assess the risk."
+    },
+    {
+     "t": "Fundus photography",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      19
+     ],
+     "why": "Disc swelling is infrequent in typical optic neuritis, and the disc does not assess the risk."
+    }
+   ],
+   "idea": "In typical optic neuritis, MRI and cerebrospinal fluid analysis are important for assessing the risk of multiple sclerosis."
+  },
+  {
+   "id": "on-sba-gca",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Typical or atypical",
+   "stem": "A 74-year-old woman suddenly loses the sight in her left eye. For three weeks she has had bad headaches, a sore scalp when brushing her hair and an aching jaw when she chews. Moving the eye does not hurt, and the eye is not red.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Giant cell arteritis",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Typical optic neuritis",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      16,
+      38
+     ],
+     "why": "This usually affects young adults and typically causes pain on eye movement."
+    },
+    {
+     "t": "Acute glaucoma",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      38
+     ],
+     "why": "Glaucoma that develops suddenly can cause intense eye pain and a red eye."
+    },
+    {
+     "t": "Multiple sclerosis",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      40,
+      38
+     ],
+     "why": "This is linked with optic neuritis; it would not explain her scalp and jaw symptoms."
+    },
+    {
+     "t": "MOG antibody disease",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      3,
+      38
+     ],
+     "why": "This can cause atypical optic neuritis, but it would not explain her scalp and jaw symptoms."
+    }
+   ],
+   "idea": "Giant cell arteritis can cause loss of vision with severe headaches, scalp tenderness and jaw pain, and needs urgent treatment."
+  }
+ ]
+}

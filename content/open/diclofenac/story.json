@@ -1,0 +1,142 @@
+{
+  "topic": "Diclofenac",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how diclofenac works, its uses, its risks to the heart, stomach and kidneys, who should not have it, and harmful interactions.",
+  "not_covered": "The gaps list doses, treatment of overdose and which painkiller should replace it.",
+  "idea": "Diclofenac blocks the making of prostaglandins, and its arterial risk rules it out in established cardiovascular disease.",
+  "idea_rows": [
+    3,
+    6,
+    7
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Diclofenac is a non-steroidal anti-inflammatory drug (NSAID).",
+      "pts": [
+        {
+          "row": 3,
+          "short": "NSAIDs suppress cyclo-oxygenase, the enzyme that helps make prostaglandins, which promote inflammation, pain and fever."
+        },
+        {
+          "row": 22,
+          "short": "Traditional NSAIDs also block the prostaglandins that are essential for protecting the stomach and gut."
+        },
+        {
+          "row": 17,
+          "short": "Blocking prostaglandins also constricts the kidney's afferent arterioles, which lowers its filtration rate."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Diclofenac is used for pain and inflammation.",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Uses include osteoarthritis, rheumatoid arthritis, migraine, joint and muscle pain, and pain after dental or minor surgery."
+        },
+        {
+          "row": 12,
+          "short": "Prescribe the lowest effective dose of any NSAID for the shortest time, with periodic review."
+        }
+      ]
+    },
+    {
+      "h": "Heart, stomach and kidneys",
+      "bridge": "Serious side effects of diclofenac are mostly rare.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "They include stomach ulcers or bleeding, anaphylaxis, heart attack, heart failure, stroke and kidney problems."
+        },
+        {
+          "row": 6,
+          "short": "Its risk of arterial thrombosis is similar to that of the selective coxibs, a type of NSAID."
+        },
+        {
+          "row": 11,
+          "short": "Naproxen and low-dose ibuprofen are considered to have the most favourable thrombotic cardiovascular safety of the non-selective NSAIDs."
+        },
+        {
+          "row": 13,
+          "short": "Proton pump inhibitors reduce the gastrointestinal risks of NSAIDs."
+        }
+      ]
+    },
+    {
+      "h": "Who should not have it",
+      "bridge": "Systemic diclofenac is contraindicated in established cardiovascular disease.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "This means ischaemic heart disease, peripheral arterial disease, cerebrovascular disease and congestive heart failure (NYHA class II-IV)."
+        },
+        {
+          "row": 8,
+          "short": "Patients with these conditions should be switched to an alternative."
+        },
+        {
+          "row": 9,
+          "short": "With hypertension, hyperlipidaemia, diabetes or smoking, it should be started only after careful consideration."
+        },
+        {
+          "row": 10,
+          "short": "This advice covers tablets, capsules, suppositories and injections, and not gel or cream."
+        },
+        {
+          "row": 15,
+          "short": "Systemic NSAIDs are contraindicated in the last trimester of pregnancy."
+        }
+      ]
+    },
+    {
+      "h": "Interactions",
+      "bridge": "Patients should take only one NSAID at a time.",
+      "pts": [
+        {
+          "row": 18,
+          "short": "With a renin-angiotensin-aldosterone system inhibitor and a diuretic, an NSAID can cause acute kidney injury and then hyperkalaemia."
+        },
+        {
+          "row": 19,
+          "short": "It may not mix well with methotrexate, steroids, antiplatelets, anticoagulants, some antidepressants and some diabetes medicines."
+        },
+        {
+          "row": 20,
+          "short": "Problems from using it with other medicines are less likely with the gel."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Diclofenac",
+          "url": "https://www.nhs.uk/medicines/diclofenac/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Systemic diclofenac is contraindicated in ischaemic heart, peripheral arterial and cerebrovascular disease.",
+    "The cardiovascular advice does not apply to gel or cream.",
+    "Patients should take only one NSAID at a time."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "Which painkiller to use instead"
+    },
+    {
+      "t": "What to do after an overdose"
+    }
+  ]
+}

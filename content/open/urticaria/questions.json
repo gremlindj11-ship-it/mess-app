@@ -1,0 +1,280 @@
+{
+ "topic": "Urticaria",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "urt-sba-stepup",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it persists",
+   "stem": "A 34-year-old woman has had itchy wheals on most days for four months. No trigger has been found. She has taken cetirizine at the standard dose every day for four weeks, with little relief. She has no swelling of her face and no other symptoms.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Increase the cetirizine dose",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Start a food elimination diet",
+     "role": "do not",
+     "rows": [
+      9,
+      25
+     ],
+     "why": "An external trigger usually cannot be identified in chronic spontaneous urticaria, and her antihistamine dose can still be raised."
+    },
+    {
+     "t": "Start omalizumab injections",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "This is added when increased antihistamine doses have failed."
+    },
+    {
+     "t": "Start long-term prednisolone",
+     "role": "do not",
+     "rows": [
+      27,
+      25
+     ],
+     "why": "Long-term corticosteroid treatment should be avoided."
+    },
+    {
+     "t": "Take cetirizine only when it itches",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Antihistamines work best when taken daily rather than as needed."
+    }
+   ],
+   "idea": "In chronic spontaneous urticaria not controlled by a standard antihistamine dose, it is common practice to increase the dose."
+  },
+  {
+   "id": "urt-sba-ace",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "History, tests and mimics",
+   "stem": "A 66-year-old man has had three episodes of lip and tongue swelling in two months. He has had no wheals or itch. He takes ramipril, amlodipine and atorvastatin. Today the swelling has settled and his breathing is normal.",
+   "task": "What is the most important change to his treatment?",
+   "options": [
+    {
+     "t": "Stop the ramipril",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Start daily cetirizine",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      30,
+      29
+     ],
+     "why": "This is the mainstay for urticaria, but ACE inhibitor angioedema is mediated by bradykinin, not histamine."
+    },
+    {
+     "t": "Start oral prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      29
+     ],
+     "why": "A short course can be used in severe acute urticaria; he has angioedema without wheals."
+    },
+    {
+     "t": "Stop the amlodipine",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "The drug to suspect is the ACE inhibitor."
+    },
+    {
+     "t": "Start omalizumab",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      29
+     ],
+     "why": "This is for chronic spontaneous urticaria that antihistamines have not controlled."
+    }
+   ],
+   "idea": "ACE inhibitor-induced angioedema should be suspected in anyone taking one who has angioedema without urticaria, and the drug should be stopped."
+  },
+  {
+   "id": "urt-sba-vasculitis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "History, tests and mimics",
+   "stem": "A 45-year-old woman has raised red patches on her legs. Each one burns and is tender rather than itchy, lasts for several days and leaves a brown mark. Antihistamines have not helped.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Urticarial vasculitis",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Chronic spontaneous urticaria",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      3,
+      21
+     ],
+     "why": "Its wheals are itchy and often resolve quickly, without a mark."
+    },
+    {
+     "t": "Cholinergic urticaria",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      21
+     ],
+     "why": "This follows a rise in body temperature after exertion or heat."
+    },
+    {
+     "t": "Dermatographism",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      21
+     ],
+     "why": "This follows stroking or scratching the skin."
+    },
+    {
+     "t": "Acute allergic urticaria",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      2,
+      21
+     ],
+     "why": "This causes itchy wheals after a trigger such as a food or medicine."
+    }
+   ],
+   "idea": "In urticarial vasculitis the lesions are usually painful rather than itchy, last longer and leave bruises or discoloration."
+  },
+  {
+   "id": "urt-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Antihistamines first",
+   "stem": "A 27-year-old bus driver has had widespread itchy wheals since yesterday, during a cold. He has no facial swelling, wheeze or dizziness. He needs to stay alert at work and takes no other medicines.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Loratadine",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Chlorphenamine",
+     "role": "do not",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "This is a first-generation antihistamine, which sedates and impairs cognition."
+    },
+    {
+     "t": "Prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      22
+     ],
+     "why": "A short course can be used in severe disease; an antihistamine is the mainstay."
+    },
+    {
+     "t": "Omalizumab",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      22
+     ],
+     "why": "This is an add-on for chronic spontaneous urticaria that antihistamines have not controlled."
+    },
+    {
+     "t": "Ibuprofen",
+     "role": "do not",
+     "rows": [
+      8,
+      28,
+      22
+     ],
+     "why": "NSAIDs commonly cause urticaria and can worsen it."
+    }
+   ],
+   "idea": "Second-generation, non-sedating antihistamines such as loratadine are the mainstay of treatment for urticaria."
+  },
+  {
+   "id": "urt-sba-mast",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Mast cells and wheals",
+   "stem": "A 19-year-old man develops itchy wheals on his arms minutes after swimming in cold water. They fade within the hour.",
+   "task": "Which process best explains the swelling of his skin?",
+   "options": [
+    {
+     "t": "Histamine release from mast cells",
+     "role": "key",
+     "rows": [
+      13,
+      10
+     ]
+    },
+    {
+     "t": "Bradykinin build-up from reduced breakdown",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      13
+     ],
+     "why": "Bradykinin mediates hereditary, acquired and ACE inhibitor angioedema, without itch from histamine."
+    },
+    {
+     "t": "Inflammation of small blood vessels",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      13
+     ],
+     "why": "Vasculitic lesions are usually painful, last longer and leave discoloration."
+    },
+    {
+     "t": "Rise in body temperature after exertion",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      10
+     ],
+     "why": "This brings on cholinergic urticaria; his wheals follow cold."
+    },
+    {
+     "t": "IgG autoantibodies against IgE receptors",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      10
+     ],
+     "why": "These are found in some patients with chronic spontaneous urticaria; his wheals follow cold."
+    }
+   ],
+   "idea": "In urticaria, mast cells degranulate and release histamine and other mediators, which cause vasodilation and leakage of plasma."
+  }
+ ]
+}

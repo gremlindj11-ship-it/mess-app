@@ -1,0 +1,191 @@
+{
+  "trim": true,
+  "topic": "Bronchiectasis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the vicious cycle, causes, typical picture, CT diagnosis, tests for the cause, airway clearance, exacerbations, Pseudomonas, long-term antibiotics, macrolide safety and haemoptysis.",
+  "not_covered": "The gaps list antibiotic choices and course lengths, clubbing, vaccination and surgery.",
+  "idea": "Widened airways cannot clear mucus, so infection and inflammation keep damaging them; clearance and well-aimed antibiotics interrupt the cycle.",
+  "idea_rows": [
+    3,
+    4,
+    14,
+    19
+  ],
+  "steps": [
+    {
+      "h": "The vicious cycle",
+      "bridge": "The bronchi are widened, usually irreversibly.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Dilated bronchi have difficulty clearing bacteria and mucus."
+        },
+        {
+          "row": 3,
+          "short": "A vicious cycle links poor clearance, recurrent infection, inflammation and further dilatation."
+        },
+        {
+          "row": 5,
+          "short": "Causes include severe infection, immune problems, rheumatoid arthritis and inflammatory bowel disease."
+        }
+      ]
+    },
+    {
+      "h": "How it shows",
+      "bridge": "It is easily taken for other airway diseases.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "The typical picture is a chronic productive cough with mucopurulent sputum and recurrent chest infections."
+        },
+        {
+          "row": 7,
+          "short": "There can also be wheeze, breathlessness, crackles, haemoptysis and chest pain."
+        },
+        {
+          "row": 8,
+          "short": "Misdiagnosis as asthma, COPD or bronchitis is common, because symptoms overlap."
+        },
+        {
+          "row": 9,
+          "short": "Frequent exacerbations or purulent sputum despite optimal asthma or COPD treatment: a key group to look out for in primary care."
+        }
+      ]
+    },
+    {
+      "h": "Tests",
+      "bridge": "First confirm it, then look for a cause.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 10,
+          "short": "High-resolution CT of the chest makes the diagnosis by showing dilated bronchi."
+        },
+        {
+          "row": 12,
+          "short": "Spirometry may be normal, restrictive, obstructive or mixed."
+        },
+        {
+          "row": 11,
+          "short": "All confirmed patients should have blood count, immunoglobulins, electrophoresis, aspergillosis serology and sputum culture."
+        },
+        {
+          "row": 13,
+          "short": "Non-tuberculous mycobacteria are missed unless sputum is specifically sent for mycobacterial culture."
+        }
+      ]
+    },
+    {
+      "h": "Everyday treatment",
+      "bridge": "Clearing the chest comes first.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Every patient should be taught airway clearance techniques."
+        },
+        {
+          "row": 15,
+          "short": "Mucoactive treatment may be offered where airway clearance has failed to control symptoms."
+        },
+        {
+          "row": 16,
+          "short": "Those with breathlessness or impaired exercise capacity should be offered pulmonary rehabilitation."
+        },
+        {
+          "row": 17,
+          "short": "Long-term inhaled corticosteroids are not suggested without coexisting COPD or asthma."
+        }
+      ]
+    },
+    {
+      "h": "Exacerbations and prevention",
+      "bridge": "An exacerbation is a worsening beyond day-to-day variation that needs a change in management.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Sputum should ideally be sent before antibiotics are started."
+        },
+        {
+          "row": 20,
+          "short": "A positive culture alone, without a deterioration in symptoms, should not prompt antibiotics."
+        },
+        {
+          "row": 25,
+          "short": "Long-term macrolides should be offered when the risk of exacerbations stays high despite standard care."
+        },
+        {
+          "row": 24,
+          "short": "Long-term inhaled antibiotics should be offered for chronic Pseudomonas infection with a high risk of exacerbations."
+        },
+        {
+          "row": 26,
+          "short": "Sputum should be sent for mycobacterial culture before long-term macrolides."
+        },
+        {
+          "row": 27,
+          "short": "Macrolides can prolong the QT interval, so patients routinely have an ECG before starting."
+        }
+      ]
+    },
+    {
+      "h": "Danger signs",
+      "bridge": "Some findings change the outlook.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Isolation of Pseudomonas predicts poor outcomes."
+        },
+        {
+          "row": 22,
+          "short": "Any isolation of Pseudomonas should prompt a repeat culture and immediate discussion with secondary care."
+        },
+        {
+          "row": 28,
+          "short": "New haemoptysis is a red flag that should prompt further investigation, such as a chest X-ray, and discussion with secondary care."
+        },
+        {
+          "row": 29,
+          "short": "More than a few spots or streaks of blood could mean serious bleeding and needs emergency care."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Bronchiectasis",
+          "url": "https://www.nhs.uk/conditions/bronchiectasis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "High-resolution CT makes the diagnosis; spirometry can be normal.",
+    "A new Pseudomonas isolate is never just watched.",
+    "Steroids are for coexisting asthma or COPD, not for bronchiectasis alone."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Antibiotic choices and course lengths"
+    },
+    {
+      "t": "Clubbing as a sign"
+    },
+    {
+      "t": "Vaccination"
+    },
+    {
+      "t": "When surgery or transplant is considered"
+    }
+  ]
+}

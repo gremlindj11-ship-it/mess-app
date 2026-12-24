@@ -1,0 +1,321 @@
+{
+ "topic": "Acute pancreatitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ap-sba-chole",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the cause, watch for trouble",
+   "stem": "A 46-year-old woman was admitted three days ago with acute pancreatitis. Ultrasound showed gallbladder stones and a bile duct of normal width. She has had no organ failure. Her pain has gone, she is eating, and her liver blood tests and CRP are normal.",
+   "task": "What is the most appropriate plan for her gallstones?",
+   "options": [
+    {
+     "t": "Cholecystectomy during this admission",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Cholecystectomy once collections resolve",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      41
+     ],
+     "why": "This suits moderate to severe disease; hers is mild with no local complications."
+    },
+    {
+     "t": "ERCP during this admission",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "Routine ERCP is not beneficial; it helps when there is cholangitis or biliary obstruction."
+    },
+    {
+     "t": "Dietary advice without surgery",
+     "role": "do not",
+     "rows": [
+      45
+     ],
+     "why": "Cholecystectomy is the most effective way to prevent another biliary attack."
+    },
+    {
+     "t": "A course of antibiotics, then review",
+     "role": "do not",
+     "rows": [
+      35
+     ],
+     "why": "Prophylactic antibiotics conferred no benefit in acute pancreatitis."
+    }
+   ],
+   "idea": "After mild biliary pancreatitis, laparoscopic cholecystectomy is advised during the same admission."
+  },
+  {
+   "id": "ap-sba-us",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A 63-year-old man has had severe epigastric pain radiating to his back for eight hours. He rarely drinks alcohol. Pulse is 96 beats/min, blood pressure 134/82 mmHg and oxygen saturation 97% on air. Lipase is 14 times the upper limit of normal. Fluids and morphine have been started.",
+   "task": "Which investigation should be done soon after admission?",
+   "options": [
+    {
+     "t": "Transabdominal ultrasound",
+     "role": "key",
+     "rows": [
+      23,
+      21
+     ]
+    },
+    {
+     "t": "CT of the abdomen",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      39,
+      40
+     ],
+     "why": "Pain and lipase already make the diagnosis; CT is for suspected local complications or severe disease, and is better delayed."
+    },
+    {
+     "t": "ERCP",
+     "role": "do not",
+     "rows": [
+      36
+     ],
+     "why": "Routine ERCP is not beneficial; it is for cholangitis or biliary obstruction."
+    },
+    {
+     "t": "Daily serum lipase",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "The enzyme level does not reflect severity and cannot precisely predict the course."
+    },
+    {
+     "t": "MRI of the pancreas",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      39
+     ],
+     "why": "Imaging is not needed to confirm the diagnosis, and there is no sign of local complications."
+    }
+   ],
+   "idea": "In acute pancreatitis, transabdominal ultrasound is done shortly after presentation to detect a biliary cause."
+  },
+  {
+   "id": "ap-sba-severity",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "How severe is it?",
+   "stem": "Five patients on a surgical ward were admitted four days ago with acute pancreatitis. The consultant asks the team to grade each one using the revised Atlanta classification.",
+   "task": "Which finding places a patient in the severe group?",
+   "options": [
+    {
+     "t": "Kidney failure present since admission",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Breathing failure that cleared overnight",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Transient organ failure makes the disease moderately severe."
+    },
+    {
+     "t": "Fluid collection beside the pancreas",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      41
+     ],
+     "why": "A local complication without persistent organ failure makes it moderately severe."
+    },
+    {
+     "t": "Lipase many times the normal limit",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      19
+     ],
+     "why": "The enzyme level helps with diagnosis but does not reflect severity."
+    },
+    {
+     "t": "Pain that needs regular morphine",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "Opiates are the preferred pain relief at any grade; pain is not a grading criterion."
+    }
+   ],
+   "idea": "In the revised Atlanta classification, severe acute pancreatitis means persistent organ failure."
+  },
+  {
+   "id": "ap-sba-necrosis",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the cause, watch for trouble",
+   "stem": "A 57-year-old man is in hospital 19 days after the start of severe acute pancreatitis. He had been improving but now has a temperature of 38.8 °C and a rising CRP. Blood pressure is 122/74 mmHg. Chest X-ray and urine are normal. CT shows gas within a necrotic pancreatic collection.",
+   "task": "What is the most appropriate first treatment?",
+   "options": [
+    {
+     "t": "Antibiotics, with a drain if he deteriorates",
+     "role": "key",
+     "rows": [
+      44,
+      42
+     ]
+    },
+    {
+     "t": "Surgical removal of the dead tissue",
+     "role": "elsewhere",
+     "rows": [
+      44
+     ],
+     "why": "Necrosectomy is only for when antibiotics and drainage are unsuccessful."
+    },
+    {
+     "t": "Supportive care without intervention",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      42
+     ],
+     "why": "This suits necrosis alone; gas with fever points to infection."
+    },
+    {
+     "t": "Urgent ERCP to clear the bile duct",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      36
+     ],
+     "why": "ERCP is for cholangitis or biliary obstruction; nothing here suggests either."
+    },
+    {
+     "t": "Cholecystectomy during this admission",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "This is for mild biliary disease; in severe disease it waits until complications have resolved."
+    }
+   ],
+   "idea": "Infected pancreatic necrosis should be treated in steps: antibiotics first, then a drain if the patient deteriorates, and necrosectomy only if these are unsuccessful."
+  },
+  {
+   "id": "ap-sba-fluid",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "First days: fluid, pain relief, food",
+   "stem": "A 59-year-old woman with severe acute pancreatitis was given large volumes of intravenous fluid quickly. On her second day she is no longer dehydrated. She now needs more oxygen, her abdomen is tense, and the pressure measured inside it is high. She has no fever or jaundice.",
+   "task": "What is the most likely contributor to these new problems?",
+   "options": [
+    {
+     "t": "Excess intravenous fluid",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Infection of necrotic tissue",
+     "role": "elsewhere",
+     "rows": [
+      42
+     ],
+     "why": "This usually presents weeks into the illness, with fever."
+    },
+    {
+     "t": "A mature pancreatic pseudocyst",
+     "role": "elsewhere",
+     "rows": [
+      41
+     ],
+     "why": "Pseudocysts mature from collections that persist, so they are a later problem."
+    },
+    {
+     "t": "Untreated bile duct infection",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "Cholangitis with pancreatitis needs urgent ERCP, but she has no fever or jaundice."
+    },
+    {
+     "t": "A failure to give antibiotics",
+     "role": "do not",
+     "rows": [
+      35
+     ],
+     "why": "Prophylactic antibiotics conferred no benefit in acute pancreatitis."
+    }
+   ],
+   "idea": "In acute severe pancreatitis, giving too much intravenous fluid is associated with acute lung injury and abdominal compartment syndrome."
+  },
+  {
+   "id": "ap-sba-cholangitis",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treat the cause, watch for trouble",
+   "stem": "A 70-year-old woman has acute pancreatitis. She is also jaundiced and has rigors with a temperature of 39.2 °C. Bilirubin is 104 µmol/L. Ultrasound shows gallstones and a dilated common bile duct. She has been given fluids, morphine and antibiotics.",
+   "task": "What should be arranged next?",
+   "options": [
+    {
+     "t": "Urgent ERCP",
+     "role": "key",
+     "rows": [
+      37,
+      36
+     ]
+    },
+    {
+     "t": "Same-admission cholecystectomy alone",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      36
+     ],
+     "why": "This removes the source of stones after mild disease, but does not relieve her infected, blocked duct now."
+    },
+    {
+     "t": "CT to look for local complications",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      40
+     ],
+     "why": "This is better delayed for a few days and does not treat the blocked duct."
+    },
+    {
+     "t": "Conservative care with repeat bloods",
+     "role": "do not",
+     "rows": [
+      37
+     ],
+     "why": "Acute pancreatitis with acute cholangitis needs urgent ERCP."
+    },
+    {
+     "t": "Drainage of a pancreatic collection",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      41
+     ],
+     "why": "Drains are for infected necrosis that gets worse on antibiotics; no collection has been found."
+    }
+   ],
+   "idea": "Patients with acute pancreatitis and acute cholangitis together should have urgent ERCP."
+  }
+ ]
+}

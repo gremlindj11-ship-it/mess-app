@@ -1,0 +1,208 @@
+{
+  "topic": "FGM",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "NHS website and GOV.UK and UK legislation",
+  "covers": "It covers what FGM is, the harm it causes, the duty to report in England and Wales, and care for women who have had it.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "FGM harms the body for no medical reason. In the UK it is a crime, and the law also asks something of the person who finds it.",
+  "idea_rows": [
+    2,
+    11,
+    12
+  ],
+  "predict": {
+    "q": "In clinic, a girl under 18 tells you that she has had FGM. What must you do in England and Wales?",
+    "opts": [
+      "Ask her parents first",
+      "Notify the police yourself",
+      "Ask your consultant to decide"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "A healthcare professional who discovers it must notify the police. The duty is personal and cannot be transferred.",
+    "rows": [
+      12,
+      17
+    ]
+  },
+  "explain": {
+    "q": "Which cases of FGM must be reported to the police, and which go through safeguarding?",
+    "check": [
+      "The duty covers girls under 18 who say it was done to them, or who have physical signs that appear to show it",
+      "It does not cover suspected or at-risk cases, or women over 18: follow local safeguarding procedures"
+    ],
+    "rows": [
+      12,
+      13,
+      18
+    ]
+  },
+  "steps": [
+    {
+      "h": "What is it?",
+      "pts": [
+        {
+          "row": 2,
+          "short": "In FGM the female genitals are deliberately cut, injured or changed for no medical reason."
+        },
+        {
+          "row": 4,
+          "short": "Type 1 FGM (clitoridectomy) is removal of part or all of the clitoris."
+        },
+        {
+          "row": 5,
+          "short": "Type 2 FGM (excision) removes part or all of the clitoris and the inner labia, with or without the outer labia."
+        },
+        {
+          "row": 6,
+          "short": "Type 3 FGM (infibulation) narrows the vaginal opening with a seal, made by cutting and repositioning the labia."
+        },
+        {
+          "row": 3,
+          "short": "Girls who have FGM are usually aged between infancy and 15 when it is done."
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "FGM often happens in many parts of Africa, the Middle East and Asia, though it may be done anywhere."
+        }
+      ]
+    },
+    {
+      "h": "What harm does it do?",
+      "bridge": "It has no medical purpose, and it can do serious harm.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Some girls die from blood loss or infection as a direct result of FGM."
+        },
+        {
+          "row": 8,
+          "short": "FGM can cause constant pain, pain during sex, incontinence, and repeated infections that can lead to infertility."
+        },
+        {
+          "row": 9,
+          "short": "FGM can cause problems in labour and childbirth that can be life-threatening for mother and baby."
+        }
+      ]
+    },
+    {
+      "h": "Must you report it?",
+      "bridge": "Harm this serious to a child is a crime, and the law asks the person who finds it to act.",
+      "pts": [
+        {
+          "row": 12,
+          "short": "In England and Wales, a healthcare professional who discovers that FGM appears to have been done to a girl under 18 must notify the police."
+        },
+        {
+          "row": 13,
+          "short": "A known case is one where the girl says it was done to her, or a professional sees physical signs that appear to show it."
+        },
+        {
+          "row": 17,
+          "short": "The duty to report FGM belongs to the professional who becomes aware of the case. It cannot be transferred."
+        },
+        {
+          "row": 14,
+          "short": "Report as soon as possible. Best practice is by the close of the next working day."
+        },
+        {
+          "row": 16,
+          "short": "If there is a risk to life or likely serious immediate harm to a girl, report it immediately to police, by 999 if appropriate."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "In England and Wales, the recommended way to make a mandatory FGM report is orally, by calling 101."
+        },
+        {
+          "row": 22,
+          "short": "In England and Wales, information given in a mandatory FGM notification does not breach any obligation of confidence."
+        },
+        {
+          "row": 11,
+          "short": "FGM is illegal in the UK, and it is an offence to perform it, to take a child abroad for it, or to fail to protect a girl you are responsible for from it."
+        }
+      ]
+    },
+    {
+      "h": "When the duty does not apply",
+      "bridge": "The duty is narrow. Outside it, you still have to act, by another route.",
+      "pts": [
+        {
+          "row": 18,
+          "short": "The mandatory duty does not cover suspected or at-risk cases, or women over 18. Follow local safeguarding procedures."
+        },
+        {
+          "row": 20,
+          "short": "If a parent or sibling tells you about a girl, a police report is not mandatory, but handle it as a safeguarding concern."
+        },
+        {
+          "row": 21,
+          "short": "Do not discuss a report with the family if that may put anyone at risk of serious harm, or lead them to flee the country."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "In England and Wales, the duty to report FGM does not apply when a woman aged 18 or over says she had FGM as a child."
+        }
+      ]
+    },
+    {
+      "h": "Caring for women",
+      "bridge": "You may also meet women who had it done as children.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "At a pregnant woman's first antenatal (booking) appointment, the midwife should ask whether she has had FGM."
+        },
+        {
+          "row": 23,
+          "short": "Surgery to open the vagina (deinfibulation) may be recommended if sex or passing urine is difficult, or for pregnant women at risk in labour."
+        },
+        {
+          "row": 24,
+          "short": "Deinfibulation should be done before pregnancy if possible, or ideally by 20 weeks of pregnancy."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Known FGM in a girl under 18: you must notify the police.",
+    "The duty is yours, and you cannot pass it on.",
+    "At risk, suspected or an adult: follow safeguarding procedures."
+  ],
+  "remember_rows": [
+    [
+      12
+    ],
+    [
+      17
+    ],
+    [
+      18
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Type 4 FGM"
+    },
+    {
+      "t": "The law in Scotland and Northern Ireland"
+    },
+    {
+      "t": "How to ask about FGM sensitively"
+    }
+  ]
+}

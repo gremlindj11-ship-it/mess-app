@@ -1,0 +1,272 @@
+{
+ "topic": "Rhabdomyolysis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "rh-sba-fluid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 78-year-old woman is found on her kitchen floor after lying there for about 18 hours. Her right thigh is swollen and tender, but her foot is warm with strong pulses and normal feeling. Her creatine kinase is 42,000 IU/L, potassium 5.4 mmol/L and creatinine 168 µmol/L. Her blood pressure is 104/62 mmHg and she has passed a little dark urine.",
+   "task": "What is the most appropriate first treatment?",
+   "options": [
+    {
+     "t": "Intravenous isotonic crystalloid",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Intravenous mannitol to force a diuresis",
+     "role": "do not",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "This has not been shown to prevent acute kidney injury, and she needs fluid."
+    },
+    {
+     "t": "Intravenous sodium bicarbonate infusion",
+     "role": "do not",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "Making the urine alkaline has not been shown to prevent acute kidney injury."
+    },
+    {
+     "t": "Haemodialysis to clear the creatine kinase",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Dialysis follows the usual reasons, such as severe persistent hyperkalaemia, not the creatine kinase level."
+    },
+    {
+     "t": "Ibuprofen for the painful thigh",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Medicines that are toxic to the kidneys should be avoided."
+    }
+   ],
+   "idea": "Early and aggressive fluid resuscitation is crucial in rhabdomyolysis, and a potassium-free isotonic solution is a reasonable first choice."
+  },
+  {
+   "id": "rh-sba-dip",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 26-year-old man has painful, swollen thighs and cola-coloured urine two days after his first spinning class. Urine dipstick is strongly positive for blood, but microscopy shows no red blood cells and no casts. His blood pressure is 122/76 mmHg.",
+   "task": "What best explains the dipstick result?",
+   "options": [
+    {
+     "t": "Myoglobin in the urine",
+     "role": "key",
+     "rows": [
+      16,
+      12
+     ]
+    },
+    {
+     "t": "Bleeding from the kidney",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "True bleeding would show red blood cells under the microscope."
+    },
+    {
+     "t": "Uric acid in the urine",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "Uric acid can be raised in the blood, but it is myoglobin that makes the dipstick falsely positive for blood."
+    },
+    {
+     "t": "Calcium phosphate crystals",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "Calcium phosphate collects in injured muscle and does not explain this dipstick result."
+    },
+    {
+     "t": "Creatine kinase in the urine",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      16
+     ],
+     "why": "Creatine kinase is measured in the blood; myoglobin explains this result."
+    }
+   ],
+   "idea": "Myoglobin can cause a false-positive dipstick for blood, with no red blood cells under the microscope."
+  },
+  {
+   "id": "rh-sba-drug",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Medicines to check",
+   "stem": "A 71-year-old man takes atorvastatin after a heart attack. He has osteomyelitis, and the specialist team decides that he must have a long course of oral fusidic acid. He feels well otherwise, with normal kidney function and creatine kinase.",
+   "task": "What should happen to his atorvastatin?",
+   "options": [
+    {
+     "t": "Stop it for the whole course",
+     "role": "key",
+     "rows": [
+      14,
+      5
+     ]
+    },
+    {
+     "t": "Continue it and check creatine kinase weekly",
+     "role": "do not",
+     "rows": [
+      5,
+      13
+     ],
+     "why": "The two should not be given together; monitoring does not remove the risk."
+    },
+    {
+     "t": "Continue it at half the usual dose",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "The advice is not to give them together, whatever the dose."
+    },
+    {
+     "t": "Change it to simvastatin at night",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Simvastatin is also a statin, so the risk remains."
+    },
+    {
+     "t": "Continue it and drink more fluid each day",
+     "role": "do not",
+     "rows": [
+      5,
+      24
+     ],
+     "why": "Fluids treat rhabdomyolysis; they do not make the combination safe."
+    }
+   ],
+   "idea": "Systemic fusidic acid should not be given with statins, because of a risk of potentially fatal rhabdomyolysis."
+  },
+  {
+   "id": "rh-sba-monitor",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Why the kidneys and heart suffer",
+   "stem": "A 34-year-old man has severe rhabdomyolysis after a prolonged seizure. He is receiving intravenous fluid. Six hours later he feels better and his limbs are soft with normal pulses. His last blood test showed potassium 5.9 mmol/L and it is rising.",
+   "task": "Which complication is the most urgent threat to him now?",
+   "options": [
+    {
+     "t": "Ventricular arrhythmia",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Rebound hypercalcaemia",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      21
+     ],
+     "why": "Low calcium is the common early change; his rising potassium threatens his heart."
+    },
+    {
+     "t": "Compartment syndrome",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "This causes pain, pallor and reduced pulses, and his limbs are soft with normal pulses."
+    },
+    {
+     "t": "Tubular obstruction by myoglobin",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      21
+     ],
+     "why": "This contributes to kidney injury, but a rising potassium can be fatal sooner."
+    },
+    {
+     "t": "Intravascular coagulation",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "This is a main complication, but nothing here suggests it, and his potassium is rising."
+    }
+   ],
+   "idea": "Hyperkalaemia in rhabdomyolysis can lead to fatal heart block and ventricular arrhythmias, often without earlier symptoms."
+  },
+  {
+   "id": "rh-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why the kidneys and heart suffer",
+   "stem": "A 45-year-old man is trapped under a collapsed wall for four hours. The next day his creatine kinase is 65,000 IU/L, his urine is dark brown, and his creatinine has risen from 80 to 310 µmol/L. An ultrasound scan of his kidneys and bladder shows no blockage.",
+   "task": "Which process has most likely contributed to his kidney injury?",
+   "options": [
+    {
+     "t": "Myoglobin casts in the tubules",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Immune deposits in the glomeruli",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "His kidney injury follows crushed muscle, which acts through low blood flow, casts and tubular damage."
+    },
+    {
+     "t": "Bacterial infection of the kidney",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Nothing suggests infection; muscle breakdown explains the dark urine and high creatine kinase."
+    },
+    {
+     "t": "Red cell casts from the glomeruli",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      19
+     ],
+     "why": "His dark urine is explained by myoglobin, not by red blood cells."
+    },
+    {
+     "t": "Compression of both ureters",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "The scan shows no blockage; the obstruction is within the tubules."
+    }
+   ],
+   "idea": "Rhabdomyolysis injures the kidney through reduced renal blood flow, myoglobin casts that block the tubules, and direct tubular damage."
+  }
+ ]
+}

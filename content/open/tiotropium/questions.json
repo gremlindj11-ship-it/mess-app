@@ -1,0 +1,216 @@
+{
+ "topic": "Tiotropium",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "tio-sba-reliever",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What it is not",
+   "stem": "A 67-year-old man with COPD has two inhalers. He is well most days, and leaves his tiotropium in a drawer until he feels short of breath. Then he takes it several times in an hour. He uses his salbutamol inhaler every morning, whether or not he has symptoms.",
+   "task": "Which advice is best?",
+   "options": [
+    {
+     "t": "Use tiotropium daily and salbutamol for symptoms",
+     "role": "key",
+     "rows": [
+      9,
+      22
+     ]
+    },
+    {
+     "t": "Use tiotropium for symptoms and salbutamol daily",
+     "role": "do not",
+     "rows": [
+      9,
+      22
+     ],
+     "why": "This is what he does now; tiotropium is the preventer and salbutamol the reliever."
+    },
+    {
+     "t": "Use both only when he is short of breath",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "A preventer should be used every day to help stop symptoms."
+    },
+    {
+     "t": "Use tiotropium several times each morning",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "Patients should not take more than the recommended once-daily dose."
+    },
+    {
+     "t": "Use tiotropium daily and discard salbutamol",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "He still needs a reliever for when symptoms come on."
+    }
+   ],
+   "idea": "Tiotropium is a preventer to be used every day; salbutamol is the reliever."
+  },
+  {
+   "id": "tio-sba-retention",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 73-year-old man with COPD and an enlarged prostate cannot pass urine and has a tender, swollen lower abdomen. Three weeks ago his inhalers were changed. He takes no tablets, his urine shows no infection, and he has had no recent surgery.",
+   "task": "Which newly started inhaler is the most likely cause?",
+   "options": [
+    {
+     "t": "Tiotropium",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Salbutamol",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      14
+     ],
+     "why": "This is a reliever that does not block muscarinic receptors."
+    },
+    {
+     "t": "Salmeterol",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      14
+     ],
+     "why": "This is a LABA and does not block muscarinic receptors."
+    },
+    {
+     "t": "Beclometasone",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This is an inhaled steroid and does not block muscarinic receptors."
+    },
+    {
+     "t": "Budesonide",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This is an inhaled steroid and does not block muscarinic receptors."
+    }
+   ],
+   "idea": "Antimuscarinic bronchodilators such as tiotropium can cause or worsen urinary retention, especially with an enlarged prostate."
+  },
+  {
+   "id": "tio-sba-heart",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cautions",
+   "stem": "A 70-year-old woman with COPD is to start tiotropium. She was admitted with heart failure four months ago and is now stable on treatment. She has no glaucoma and passes urine normally. Her breathlessness on hills has not improved with a short-acting inhaler alone.",
+   "task": "Which advice should she be given with the new inhaler?",
+   "options": [
+    {
+     "t": "Report any worsening of heart symptoms",
+     "role": "key",
+     "rows": [
+      17,
+      16
+     ]
+    },
+    {
+     "t": "Take an extra puff if her ankles swell",
+     "role": "do not",
+     "rows": [
+      10,
+      17
+     ],
+     "why": "She should not exceed the once-daily dose, and ankle swelling should be reported."
+    },
+    {
+     "t": "Stop her heart failure tablets first",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "The heart risk calls for care and reporting, not for stopping her other treatment."
+    },
+    {
+     "t": "Use it only on days with breathlessness",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "This is a preventer, which should be used every day."
+    },
+    {
+     "t": "Expect it to slow the loss of lung function",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "In a large trial it did not significantly slow the decline in lung function."
+    }
+   ],
+   "idea": "People with recent serious heart problems should report any worsening of heart symptoms after starting tiotropium."
+  },
+  {
+   "id": "tio-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 64-year-old woman with COPD used ipratropium several times a day. She now takes tiotropium once each morning and stays less breathless all day. She asks how one dose can last so much longer when both drugs block the same receptors.",
+   "task": "Which explanation is best?",
+   "options": [
+    {
+     "t": "It leaves the receptors far more slowly",
+     "role": "key",
+     "rows": [
+      5,
+      20
+     ]
+    },
+    {
+     "t": "It stimulates the receptors more strongly",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "It blocks these receptors and does not stimulate them."
+    },
+    {
+     "t": "It is absorbed into the blood more fully",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "It is poorly absorbed, which is why effects outside the lungs are mostly mild."
+    },
+    {
+     "t": "It reduces inflammation as a steroid does",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "It is a muscarinic antagonist, not a steroid."
+    },
+    {
+     "t": "It acts on the same receptors as salbutamol",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      22
+     ],
+     "why": "It blocks muscarinic receptors; salbutamol is a different type of drug."
+    }
+   ],
+   "idea": "Tiotropium leaves M1 and M3 receptors far more slowly than ipratropium does."
+  }
+ ]
+}

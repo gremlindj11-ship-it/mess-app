@@ -1,0 +1,133 @@
+{
+  "topic": "Acetylcysteine",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how acetylcysteine protects the liver after a paracetamol overdose, who needs it, reactions during the infusion, and how errors are avoided.",
+  "not_covered": "The gaps list doses, infusion times and other uses.",
+  "idea": "Acetylcysteine refills the liver's glutathione, so it works best early and is worth giving even after a past reaction.",
+  "idea_rows": [
+    3,
+    12
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Intravenous acetylcysteine is the antidote for paracetamol overdose.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "The liver oxidises a smaller amount of paracetamol to NAPQI, a highly toxic metabolite."
+        },
+        {
+          "row": 6,
+          "short": "In overdose, NAPQI overwhelms the liver's glutathione, and liver cells die."
+        },
+        {
+          "row": 3,
+          "short": "Acetylcysteine provides cysteine and restores glutathione, which allows NAPQI to be detoxified."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "The time to treatment helps decide how severe the toxicity will be.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "All patients with a timed level on or above the single treatment line should receive acetylcysteine, regardless of risk factors."
+        },
+        {
+          "row": 8,
+          "short": "If the timing is in doubt or the overdose was staggered, it should be given without delay, without using the nomogram."
+        },
+        {
+          "row": 9,
+          "short": "Pregnant women should be treated as early as possible."
+        }
+      ]
+    },
+    {
+      "h": "Side effects",
+      "bridge": "Side effects of acetylcysteine are mainly in the skin and not severe.",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Most common dose-related reactions occur early in the initial infusion."
+        },
+        {
+          "row": 15,
+          "short": "Angioedema or bronchospasm can also occur, often with a fast heart rate or low blood pressure."
+        },
+        {
+          "row": 17,
+          "short": "In studies, reactions were managed with steroids, antihistamines and bronchodilators."
+        }
+      ]
+    },
+    {
+      "h": "Cautions",
+      "bridge": "A past reaction to acetylcysteine is not a reason to withhold it.",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Patients who have reacted before should still receive it, because the benefits outweigh the risks."
+        },
+        {
+          "row": 18,
+          "short": "Reactions are likely to be anaphylactoid, not immune-mediated, so they may not happen again."
+        },
+        {
+          "row": 19,
+          "short": "Risk factors for a reaction include female sex and a family history of allergy and asthma."
+        }
+      ]
+    },
+    {
+      "h": "Giving and monitoring",
+      "bridge": "Acetylcysteine needs care when it is given.",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Weight-based dosage tables were introduced to reduce those errors."
+        },
+        {
+          "row": 21,
+          "short": "The initial infusion should be given slowly to reduce common reactions."
+        },
+        {
+          "row": 23,
+          "short": "If the liver keeps deteriorating despite treatment, transplantation is the definitive treatment."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Poisoning",
+          "url": "https://www.nhs.uk/conditions/poisoning/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Do not wait when the timing is in doubt.",
+    "A past reaction does not rule it out.",
+    "Most common reactions come early in the first infusion."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and infusion times"
+    },
+    {
+      "t": "The numbers on the treatment line"
+    },
+    {
+      "t": "Other uses of acetylcysteine"
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "topic": "Complications of fractures",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access articles (CC BY)",
+  "covers": "It covers compartment syndrome, infected fractures, non-union, loss of blood supply to the femoral head, and complex regional pain syndrome.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "After a fracture, rising pressure in a muscle, infection and an interrupted blood supply can each do lasting damage.",
+  "idea_rows": [
+    2,
+    10,
+    12,
+    14
+  ],
+  "predict": {
+    "q": "After a tibial fracture is put in plaster, the pain becomes severe and is worse when the muscle is stretched. What does this need?",
+    "opts": [
+      "Rest until it settles",
+      "Slow assessment over the next few weeks",
+      "Urgent surgery to relieve the pressure"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "Compartment syndrome that happens suddenly needs a fasciotomy as soon as possible.",
+    "rows": [
+      7,
+      3,
+      4
+    ]
+  },
+  "explain": {
+    "q": "Why can't sudden compartment syndrome wait?",
+    "check": [
+      "Pressure inside the muscle restricts blood flow",
+      "Missed or delayed treatment can cause long-term morbidity, renal failure and even death"
+    ],
+    "rows": [
+      2,
+      9
+    ]
+  },
+  "steps": [
+    {
+      "h": "The one that can't wait",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 2,
+          "short": "In compartment syndrome, pressure inside a muscle rises and restricts blood flow, causing pain."
+        },
+        {
+          "row": 3,
+          "short": "Look for severe muscle pain, which may be worse on stretching, with swelling, numbness, weakness or pins and needles, and tightness or difficulty moving."
+        },
+        {
+          "row": 4,
+          "short": "The acute form can start suddenly after an injury, or if a bandage or plaster cast is too tight."
+        },
+        {
+          "row": 6,
+          "short": "A fracture of the shaft of the tibia is the single most common injury to bring it on."
+        },
+        {
+          "row": 21,
+          "short": "Pallor, pulselessness, paralysis and pins and needles are mostly late signs."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "The chronic form comes on gradually after exercising and goes away with rest."
+        },
+        {
+          "row": 11,
+          "short": "It is not always linked to trauma and fractures, and those cases are diagnosed late more often."
+        }
+      ]
+    },
+    {
+      "h": "Relieve the pressure",
+      "section": "Management",
+      "bridge": "Rising pressure is restricting the blood flow, so treatment relieves the pressure.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Sudden compartment syndrome needs surgery as soon as possible: a fasciotomy, with cuts around the muscle to relieve the pressure."
+        },
+        {
+          "row": 8,
+          "short": "Delta pressure, the diastolic blood pressure minus the compartment pressure, is the threshold most often used (figure in the full wording)."
+        },
+        {
+          "row": 9,
+          "short": "If it is missed or treated late, it can cause long-term morbidity, renal failure, multiorgan failure and even death."
+        },
+        {
+          "row": 10,
+          "short": "In the forearm, complications include tissue and nerve damage, Volkmann's contracture, gangrene and amputation."
+        },
+        {
+          "row": 22,
+          "short": "When there is a risk of it, simple measures such as splitting a cast or unwinding a compression dressing can make a huge difference."
+        }
+      ]
+    },
+    {
+      "h": "Breathless, confused, with a rash",
+      "section": "Complications",
+      "bridge": "Fat can also get into the circulation after a long bone fracture.",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Fat embolism syndrome is a triad: petechiae in the skin, respiratory distress and neurological disturbance. Only a few patients with fat emboli develop it."
+        },
+        {
+          "row": 24,
+          "short": "Treatment is mainly supportive, as there is no specific curative treatment."
+        },
+        {
+          "row": 25,
+          "short": "Early stabilisation of long bone fractures is thought to reduce how often it happens."
+        }
+      ]
+    },
+    {
+      "h": "Why won't it heal?",
+      "section": "Complications",
+      "bridge": "Infection, smoking and a lost blood supply can each affect how the bone heals.",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Bacteria that invade a fracture site can lead to delayed union and non-union."
+        },
+        {
+          "row": 13,
+          "short": "An implant gives bacteria a surface to colonise and form a biofilm, so infection is harder to treat with systemic antibiotics."
+        },
+        {
+          "row": 15,
+          "short": "Smoking increases non-union rates in fracture healing across limbs, whatever the treatment."
+        },
+        {
+          "row": 14,
+          "short": "In a femoral neck fracture, displacement goes with an interrupted blood supply, so the Garden classification relates to the risk of femoral head necrosis."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "In osteoporosis, a distal radius fracture in a cast alone can have a higher risk of malunion and loss of reduction."
+        }
+      ]
+    },
+    {
+      "h": "Pain that doesn't fit",
+      "section": "Presentation",
+      "bridge": "Burning pain after a fracture can be complex regional pain syndrome.",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Complex regional pain syndrome type I can result from many injuries, from minor tissue trauma to fractures and surgery."
+        },
+        {
+          "row": 17,
+          "short": "It is marked by burning pain, hyperalgesia and allodynia, often with changes in skin temperature, sweating and colour."
+        },
+        {
+          "row": 18,
+          "short": "It is diagnosed mainly by clinical evaluation, with criteria such as the Budapest Criteria, and tests to rule out other causes."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "Type II, unlike type I, comes with documented nerve damage."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Severe muscle pain that is worse on stretching, after an injury or under a tight cast: think compartment syndrome.",
+    "Sudden compartment syndrome needs a fasciotomy as soon as possible.",
+    "Displaced femoral neck fractures lose blood supply, which puts the femoral head at risk of necrosis."
+  ],
+  "remember_rows": [
+    [
+      3,
+      4
+    ],
+    [
+      7
+    ],
+    [
+      14
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "sequence",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "What delayed union, non-union and malunion mean"
+    },
+    {
+      "t": "Fat embolism after a fracture"
+    },
+    {
+      "t": "UK treatment of complex regional pain syndrome"
+    }
+  ]
+}

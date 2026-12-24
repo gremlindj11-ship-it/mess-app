@@ -1,0 +1,333 @@
+{
+ "topic": "Bladder cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bladder-sba-cystoscopy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Looking inside",
+   "stem": "A 66-year-old man who smokes has had two episodes of painless red urine in the past month. His urine culture is negative. CT urography shows normal kidneys and ureters, and no mass in the bladder.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Cystoscopy",
+     "role": "key",
+     "rows": [
+      22,
+      24,
+      20
+     ]
+    },
+    {
+     "t": "Reassurance and discharge",
+     "role": "do not",
+     "rows": [
+      24,
+      16
+     ],
+     "why": "CT urography can miss bladder cancer, including carcinoma in situ, so a normal scan is not enough."
+    },
+    {
+     "t": "Repeat CT urography later",
+     "role": "do not",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "This would delay looking inside the bladder and could miss the same disease again."
+    },
+    {
+     "t": "Transurethral resection",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This confirms and stages a tumour; no tumour has been seen yet."
+    },
+    {
+     "t": "A course of antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "A GP may give antibiotics for suspected infection, but his culture is negative."
+    }
+   ],
+   "idea": "Visible haematuria should be investigated with CT urography and cystoscopy, because CT can miss bladder cancer."
+  },
+  {
+   "id": "bladder-sba-muscle",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Looking inside",
+   "stem": "A 71-year-old woman has a bladder tumour removed through the urethra. The report describes high-grade urothelial carcinoma invading the connective tissue under the lining. It states that no muscle is present in the sample. She has no metastases on imaging.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Repeat the operation to resample the area",
+     "role": "key",
+     "rows": [
+      26,
+      31
+     ]
+    },
+    {
+     "t": "Start BCG into the bladder",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      26
+     ],
+     "why": "BCG is for high-risk non-muscle-invasive disease, but muscle invasion has not yet been excluded."
+    },
+    {
+     "t": "Start cisplatin-based chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      26
+     ],
+     "why": "This is part of treatment for muscle-invasive cancer, which has not been shown."
+    },
+    {
+     "t": "Give one dose of mitomycin C and discharge",
+     "role": "do not",
+     "rows": [
+      32,
+      30
+     ],
+     "why": "Mitomycin C is more often offered for lower-grade tumours, and patients need cystoscopic monitoring."
+    },
+    {
+     "t": "Arrange radical cystectomy",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      26
+     ],
+     "why": "This follows chemotherapy in muscle-invasive disease; the depth of this tumour is not known."
+    }
+   ],
+   "idea": "A resection sample is adequate only if it contains muscle, so that muscle invasion can be determined."
+  },
+  {
+   "id": "bladder-sba-invasive",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Muscle-invasive disease",
+   "stem": "A 63-year-old man has urothelial carcinoma growing into the muscle layer of the bladder. Scans show several tumours in the bladder and swelling of the left kidney from a blocked ureter, but no metastases. He is fit, with normal kidney function, and accepts major surgery.",
+   "task": "What is the standard treatment for him?",
+   "options": [
+    {
+     "t": "Cisplatin-based chemotherapy, then radical cystectomy",
+     "role": "key",
+     "rows": [
+      36,
+      39
+     ]
+    },
+    {
+     "t": "Transurethral resection, then regular cystoscopy",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      36
+     ],
+     "why": "This is treatment for non-muscle-invasive disease."
+    },
+    {
+     "t": "Transurethral resection, then BCG into the bladder",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      36
+     ],
+     "why": "BCG is for high-risk non-muscle-invasive disease."
+    },
+    {
+     "t": "Transurethral resection, then chemoradiation",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      39
+     ],
+     "why": "This can preserve the bladder, but the ideal candidate has one small tumour and no hydronephrosis."
+    },
+    {
+     "t": "Transurethral resection, then one dose of mitomycin C",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      36
+     ],
+     "why": "This is more often offered for lower-grade, non-muscle-invasive tumours."
+    }
+   ],
+   "idea": "The standard treatment for muscle-invasive bladder cancer is cisplatin-based chemotherapy, then radical cystectomy and lymph node dissection."
+  },
+  {
+   "id": "bladder-sba-bcg",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Non-muscle-invasive disease",
+   "stem": "A 69-year-old man has high-grade bladder cancer with carcinoma in situ. A repeat resection contains muscle, which is free of cancer, and no visible tumour is left. He chooses to keep his bladder.",
+   "task": "Which treatment is recommended next?",
+   "options": [
+    {
+     "t": "BCG given into the bladder",
+     "role": "key",
+     "rows": [
+      33,
+      31
+     ]
+    },
+    {
+     "t": "One dose of mitomycin C into the bladder",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      33
+     ],
+     "why": "This is more often offered for lower-grade tumours; his disease is high risk."
+    },
+    {
+     "t": "Cisplatin-based chemotherapy into a vein",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      33
+     ],
+     "why": "This comes before cystectomy in muscle-invasive disease; his muscle is free of cancer."
+    },
+    {
+     "t": "Chemoradiation to the bladder",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      33
+     ],
+     "why": "This is part of bladder-sparing treatment for muscle-invasive disease."
+    },
+    {
+     "t": "Cystoscopy checks with no other treatment",
+     "role": "do not",
+     "rows": [
+      30,
+      33
+     ],
+     "why": "He does need cystoscopies, but high-risk disease should also have BCG."
+    }
+   ],
+   "idea": "Induction and maintenance BCG into the bladder is recommended for high-risk non-muscle-invasive bladder cancer."
+  },
+  {
+   "id": "bladder-sba-amines",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What sets it off",
+   "stem": "A 68-year-old woman is diagnosed with urothelial carcinoma of the bladder. She has never smoked. She spent 25 years mixing dyes in a textile factory. She has had no other cancers, takes no regular medicines and has never lived abroad.",
+   "task": "Which exposure is the most likely contributor?",
+   "options": [
+    {
+     "t": "Aromatic amines",
+     "role": "key",
+     "rows": [
+      8,
+      9
+     ]
+    },
+    {
+     "t": "Cyclophosphamide",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      8
+     ],
+     "why": "This is a risk factor, but she has not had cancer treatment and takes no regular medicines."
+    },
+    {
+     "t": "Pelvic radiation",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      8
+     ],
+     "why": "This is a risk factor, but she has had no other cancer that would have needed radiotherapy."
+    },
+    {
+     "t": "Schistosomiasis",
+     "role": "elsewhere",
+     "rows": [
+      45,
+      44
+     ],
+     "why": "This is linked with bladder cancer where the infection is endemic; she has never lived abroad."
+    },
+    {
+     "t": "Tobacco smoke",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      8
+     ],
+     "why": "This causes about half of bladder cancers, but she has never smoked."
+    }
+   ],
+   "idea": "Occupational exposure to carcinogens, particularly aromatic amines, is an important risk factor for bladder cancer."
+  },
+  {
+   "id": "bladder-sba-bcgcystitis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Living with it",
+   "stem": "A 72-year-old man had his third weekly treatment with BCG into the bladder yesterday, after complete resection of a high-risk tumour. He now has burning on passing urine, frequency and slightly pink urine. His temperature, pulse and blood pressure are normal, and he feels otherwise well.",
+   "task": "What is the most likely cause of his symptoms?",
+   "options": [
+    {
+     "t": "Bladder irritation from BCG",
+     "role": "key",
+     "rows": [
+      35
+     ]
+    },
+    {
+     "t": "Disseminated mycobacterial infection",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "This is a rare and serious effect of BCG; he is well with normal observations."
+    },
+    {
+     "t": "Regrowth of his bladder tumour",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      35
+     ],
+     "why": "Recurrence is frequent, but his tumour was fully removed and symptoms began a day after BCG."
+    },
+    {
+     "t": "Spread into the bladder muscle",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      35
+     ],
+     "why": "Nothing suggests progression, and the timing fits treatment."
+    },
+    {
+     "t": "Sepsis after bladder treatment",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "Sepsis has been reported after BCG, but he is well with normal observations."
+    }
+   ],
+   "idea": "BCG treatment often causes cystitis, painful urination and haematuria."
+  }
+ ]
+}

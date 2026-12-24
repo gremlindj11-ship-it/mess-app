@@ -1,0 +1,336 @@
+{
+ "topic": "Hyperkalaemia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hyperk-sba-calcium",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Emergency treatment",
+   "stem": "A 74-year-old woman with chronic kidney disease has had two days of vomiting and worsening weakness. She takes ramipril. Her pulse is 38/min and blood pressure 102/60 mmHg. Potassium is 7.3 mmol/L. Her ECG shows absent P waves and a broad QRS.",
+   "task": "Which treatment should be given first?",
+   "options": [
+    {
+     "t": "Intravenous calcium gluconate",
+     "role": "key",
+     "rows": [
+      35,
+      34,
+      25
+     ]
+    },
+    {
+     "t": "Intravenous insulin with glucose",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      35
+     ],
+     "why": "This is the second step: it shifts potassium into cells. These ECG changes need membrane stabilisation first."
+    },
+    {
+     "t": "Nebulised salbutamol",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      35
+     ],
+     "why": "This helps to shift potassium in the second step; it does not stabilise the cardiac membrane."
+    },
+    {
+     "t": "Oral potassium binder",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      35
+     ],
+     "why": "Binders belong to the third step, which removes potassium from the body."
+    },
+    {
+     "t": "Urgent haemodialysis",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      35
+     ],
+     "why": "Dialysis is for severe hyperkalaemia that persists despite medical therapy, which has not yet been given."
+    }
+   ],
+   "idea": "In hyperkalaemia, intravenous calcium is indicated whenever ECG changes are present."
+  },
+  {
+   "id": "hyperk-sba-normal-ecg",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Emergency treatment",
+   "stem": "A 68-year-old man with advanced chronic kidney disease feels tired. He takes losartan. Potassium is 6.9 mmol/L, and a second non-haemolysed sample gives the same result. His 12-lead ECG is normal and he is on a cardiac monitor.",
+   "task": "What is the most appropriate treatment now?",
+   "options": [
+    {
+     "t": "Intravenous insulin with glucose",
+     "role": "key",
+     "rows": [
+      37,
+      33
+     ]
+    },
+    {
+     "t": "Intravenous calcium gluconate",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      34
+     ],
+     "why": "Calcium is indicated when ECG changes are present; it does not lower serum potassium."
+    },
+    {
+     "t": "Cardiac monitoring without medicines",
+     "role": "do not",
+     "rows": [
+      33,
+      24
+     ],
+     "why": "Severe hyperkalaemia requires emergency treatment even when the ECG is normal."
+    },
+    {
+     "t": "Review of losartan in clinic",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      33
+     ],
+     "why": "The medicine does need reviewing, but only once the emergency has been treated."
+    },
+    {
+     "t": "Immediate haemodialysis",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      37
+     ],
+     "why": "Dialysis is for severe hyperkalaemia that persists despite medical therapy."
+    }
+   ],
+   "idea": "Severe hyperkalaemia requires emergency treatment even when the ECG is normal, mainly with insulin and glucose to shift potassium into cells."
+  },
+  {
+   "id": "hyperk-sba-haemolysed",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Checking the result is real",
+   "stem": "A 29-year-old man has blood tests before a hernia repair. He is well and takes no medicines. Potassium is 6.0 mmol/L with normal renal function, bicarbonate and glucose. The laboratory reports haemolysis. His ECG is normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Repeat the blood sample",
+     "role": "key",
+     "rows": [
+      29,
+      27
+     ]
+    },
+    {
+     "t": "Give intravenous calcium",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      29
+     ],
+     "why": "Calcium is for hyperkalaemia with ECG changes; his ECG is normal and the result may be false."
+    },
+    {
+     "t": "Give insulin with glucose",
+     "role": "do not",
+     "rows": [
+      38,
+      29
+     ],
+     "why": "This risks hypoglycaemia for a result that may be false in a stable patient without risk factors."
+    },
+    {
+     "t": "Start a potassium binder",
+     "role": "elsewhere",
+     "rows": [
+      45,
+      29
+     ],
+     "why": "Binders have a place in chronic hyperkalaemia, which has not been shown here."
+    },
+    {
+     "t": "Arrange a kidney ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      29
+     ],
+     "why": "This looks for obstruction behind kidney injury; his renal function is normal."
+    }
+   ],
+   "idea": "Haemolysis is the most frequent cause of a falsely raised potassium, so a repeat sample is reasonable in a stable patient without risk factors."
+  },
+  {
+   "id": "hyperk-sba-rebound",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Watching afterwards",
+   "stem": "A 70-year-old man with acute kidney injury had calcium gluconate, insulin and glucose for a potassium of 7.0 mmol/L. An hour later it was 5.8 mmol/L. Six hours after treatment it is 6.7 mmol/L on a non-haemolysed arterial sample. Creatine kinase is normal.",
+   "task": "What best explains the latest potassium result?",
+   "options": [
+    {
+     "t": "Wearing off of the insulin effect",
+     "role": "key",
+     "rows": [
+      39,
+      40
+     ]
+    },
+    {
+     "t": "Wearing off of the calcium effect",
+     "role": "do not",
+     "rows": [
+      34,
+      39
+     ],
+     "why": "Calcium protects the cardiac membrane without lowering serum potassium, so its loss would not raise the level."
+    },
+    {
+     "t": "Red cell breakdown in the sample",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      39
+     ],
+     "why": "This is a frequent cause of a false result, but this sample was not haemolysed."
+    },
+    {
+     "t": "Fist clenching during sampling",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      39
+     ],
+     "why": "This can falsely raise potassium when blood is drawn from an arm vein; this was an arterial sample."
+    },
+    {
+     "t": "Breakdown of muscle tissue",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      39
+     ],
+     "why": "Tissue breakdown releases potassium from cells, but the normal creatine kinase makes this unlikely."
+    }
+   ],
+   "idea": "Insulin only redistributes potassium, so its effect wanes and rebound hyperkalaemia can follow."
+  },
+  {
+   "id": "hyperk-sba-glucose",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Watching afterwards",
+   "stem": "A 66-year-old woman without diabetes is being treated for hyperkalaemia. Two hours after intravenous insulin she becomes sweaty, shaky and confused. Her pulse is 108/min and blood pressure 134/78 mmHg. The cardiac monitor shows sinus tachycardia with narrow complexes.",
+   "task": "Which test should be done first?",
+   "options": [
+    {
+     "t": "Capillary glucose",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Serum potassium",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      38
+     ],
+     "why": "This should be repeated to detect rebound, but it would not explain sweating, shaking and confusion after insulin."
+    },
+    {
+     "t": "Kidney ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      38
+     ],
+     "why": "This looks for hydronephrosis as a reversible cause; it does not explain sudden symptoms."
+    },
+    {
+     "t": "Arterial blood gas",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      38
+     ],
+     "why": "Acid-base status is part of looking for the cause of a potassium disorder, not the first test here."
+    },
+    {
+     "t": "Creatinine level",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      38
+     ],
+     "why": "Renal function is part of looking for the cause; it will not explain this sudden change."
+    }
+   ],
+   "idea": "Hypoglycaemia is the main risk when insulin and glucose are given for hyperkalaemia."
+  },
+  {
+   "id": "hyperk-sba-dialysis",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Emergency treatment",
+   "stem": "A 59-year-old man with acute kidney injury has passed no urine for 14 hours. Potassium was 7.4 mmol/L with a broad QRS. After calcium gluconate, insulin with glucose and nebulised salbutamol, each given twice, it is 7.2 mmol/L.",
+   "task": "Which treatment should be arranged now?",
+   "options": [
+    {
+     "t": "Haemodialysis",
+     "role": "key",
+     "rows": [
+      43
+     ]
+    },
+    {
+     "t": "Intravenous furosemide",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      43
+     ],
+     "why": "Loop diuretics are an option in patients with preserved urine output; he is passing none."
+    },
+    {
+     "t": "Oral potassium binder",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      43
+     ],
+     "why": "Binders can help remove potassium, but severe hyperkalaemia that persists without urine output needs dialysis."
+    },
+    {
+     "t": "Further nebulised salbutamol",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      43
+     ],
+     "why": "This only redistributes potassium, and it has already failed."
+    },
+    {
+     "t": "Further intravenous calcium",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      34
+     ],
+     "why": "Calcium is repeated when ECG changes persist, but it does not lower potassium."
+    }
+   ],
+   "idea": "Dialysis is indicated when severe hyperkalaemia persists despite medical therapy, particularly with little or no urine output."
+  }
+ ]
+}

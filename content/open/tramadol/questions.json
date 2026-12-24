@@ -1,0 +1,209 @@
+{
+ "topic": "Tramadol",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "tram-sba-warf",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 76-year-old man with atrial fibrillation has taken warfarin for years with stable blood results. Ten days after starting a new painkiller for a rib fracture he has large bruises and a nosebleed. His INR is 7.1. He eats normally and takes no antibiotics.",
+   "task": "Which painkiller is the most likely cause?",
+   "options": [
+    {
+     "t": "Tramadol",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Morphine",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "Tramadol, a different opioid, is the one with an MHRA warning about warfarin."
+    },
+    {
+     "t": "Pregabalin",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "The MHRA warning about warfarin is for tramadol."
+    },
+    {
+     "t": "Buprenorphine",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This may weaken tramadol, but the warning about warfarin is for tramadol."
+    },
+    {
+     "t": "Gabapentin",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "The MHRA warning about warfarin is for tramadol."
+    }
+   ],
+   "idea": "Tramadol taken with warfarin can raise the INR and cause major bleeding."
+  },
+  {
+   "id": "tram-sba-moa",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 33-year-old man taking tramadol after shoulder surgery uses MDMA at a party. Two hours later he is agitated and sweating, with a temperature of 40.2°C. He then has a seizure. His blood glucose and sodium are normal.",
+   "task": "Which action of tramadol best explains this reaction?",
+   "options": [
+    {
+     "t": "Blocking serotonin reuptake",
+     "role": "key",
+     "rows": [
+      3,
+      15
+     ]
+    },
+    {
+     "t": "Activating mu opioid receptors",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This gives pain relief. It does not explain a serotonin reaction."
+    },
+    {
+     "t": "Lowering blood sodium",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Tramadol may do this, but his sodium is normal."
+    },
+    {
+     "t": "Lowering blood glucose",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "One study linked this with tramadol in diabetes, but his glucose is normal."
+    },
+    {
+     "t": "Raising the INR",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This happens with warfarin and causes bleeding."
+    }
+   ],
+   "idea": "Tramadol inhibits serotonin reuptake, so with MDMA it can cause serotonin syndrome."
+  },
+  {
+   "id": "tram-sba-epil",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 29-year-old woman has severe pain after a wrist fracture. She has epilepsy, and her last seizure was four months ago. Paracetamol and ibuprofen have not been enough. A junior doctor plans to prescribe tramadol. Her kidney and liver tests are normal.",
+   "task": "What is the best response to this plan?",
+   "options": [
+    {
+     "t": "Choose a different painkiller",
+     "role": "key",
+     "rows": [
+      9,
+      6
+     ]
+    },
+    {
+     "t": "Prescribe it with codeine",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Codeine should not be taken with tramadol, because side effects are more likely."
+    },
+    {
+     "t": "Prescribe it with carbamazepine",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This may weaken tramadol, and it does not make tramadol suitable."
+    },
+    {
+     "t": "Prescribe it with diazepam",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "This adds to the risk of sedation and respiratory depression."
+    },
+    {
+     "t": "Crush the slow-release tablets",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "The whole dose may then enter the body at once."
+    }
+   ],
+   "idea": "Tramadol can cause seizures and may not be suitable for people with a seizure disorder."
+  },
+  {
+   "id": "tram-sba-na",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "An 82-year-old woman is confused and unsteady one week after starting tramadol for hip pain. She takes no other medicines. She is afebrile, breathing normally and has normal pupils. Her blood glucose and urine test are normal.",
+   "task": "Which blood test is most likely to show the cause?",
+   "options": [
+    {
+     "t": "Sodium",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "INR",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Tramadol raises this in people taking warfarin, and she takes no other medicines."
+    },
+    {
+     "t": "Creatinine",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Advanced kidney disease is a reason to avoid tramadol, but nothing here suggests it."
+    },
+    {
+     "t": "Liver enzymes",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Liver problems are a reason for care, but new confusion after starting tramadol suggests a sodium problem."
+    },
+    {
+     "t": "Carbon dioxide",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Shallow breathing is a serious side effect, but she is breathing normally."
+    }
+   ],
+   "idea": "Tramadol may cause or worsen hyponatraemia, so sodium is monitored closely in older adults."
+  }
+ ]
+}

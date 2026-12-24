@@ -1,0 +1,212 @@
+{
+ "topic": "Ticagrelor",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "tica-sba-breathless",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Breathlessness and slow heart rhythm",
+   "stem": "A 64-year-old man started aspirin and ticagrelor three days ago after a heart attack treated with a stent. He now feels short of breath at rest. His chest is clear, his ECG, chest X-ray and troponin trend are reassuring, and his haemoglobin is normal.",
+   "task": "Which is the most likely explanation?",
+   "options": [
+    {
+     "t": "A side effect of ticagrelor",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Clotting of his new stent",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Early stopping predicts this; he is taking his medicines and his ECG and troponin are reassuring."
+    },
+    {
+     "t": "Blood loss from the gut",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Ticagrelor is linked with gastrointestinal bleeding, but his haemoglobin is normal."
+    },
+    {
+     "t": "Heartbeat pauses from ticagrelor",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "Pauses can occur early, but his ECG is reassuring and pauses rarely cause important symptoms."
+    },
+    {
+     "t": "Failure to activate ticagrelor",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Ticagrelor works without needing to be activated."
+    }
+   ],
+   "idea": "Breathlessness is a reported side effect of ticagrelor."
+  },
+  {
+   "id": "tica-sba-syncope",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Breathlessness and slow heart rhythm",
+   "stem": "A 59-year-old woman faints a few hours after her first dose of ticagrelor, given after a coronary stent. Her heart monitor shows long pauses. A repeat angiogram shows that the stent is open. She takes no medicines that slow the heart.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Change ticagrelor to another antiplatelet",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Stop ticagrelor and give no replacement",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Stopping the P2Y12 inhibitor early after a stent strongly predicts stent thrombosis."
+    },
+    {
+     "t": "Continue ticagrelor and stop aspirin",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      15
+     ],
+     "why": "This may reduce bleeding later on, but would not deal with the pauses."
+    },
+    {
+     "t": "Continue ticagrelor and add clarithromycin",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Clarithromycin does not mix well with ticagrelor."
+    },
+    {
+     "t": "Continue ticagrelor, as it cannot affect rhythm",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "Ticagrelor can cause slow heart rhythms and pauses."
+    }
+   ],
+   "idea": "Clinicians should consider ticagrelor as a possible cause and change to another antiplatelet if needed."
+  },
+  {
+   "id": "tica-sba-variant",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 55-year-old man had a clot in his coronary stent while taking clopidogrel reliably. Tests show that his body activates clopidogrel poorly. His cardiologist changes him to ticagrelor.",
+   "task": "Why is ticagrelor likely to work better for him?",
+   "options": [
+    {
+     "t": "It does not need to be activated first",
+     "role": "key",
+     "rows": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "It binds the P2Y12 receptor permanently",
+     "role": "do not",
+     "rows": [
+      2
+     ],
+     "why": "Ticagrelor binds reversibly."
+    },
+    {
+     "t": "It is taken less often than clopidogrel",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Ticagrelor is taken twice a day; clopidogrel is usually taken once a day."
+    },
+    {
+     "t": "It carries a lower risk of bleeding",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Ticagrelor has a higher risk of bleeding than clopidogrel."
+    },
+    {
+     "t": "It removes the need to take aspirin",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "In acute coronary syndrome, it is recommended in addition to aspirin."
+    }
+   ],
+   "idea": "Ticagrelor works without needing to be activated, and genetic variation does not change how well it works in patients."
+  },
+  {
+   "id": "tica-sba-anticoag",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Interactions and stopping",
+   "stem": "A 72-year-old woman with atrial fibrillation takes apixaban. She has a heart attack and has a coronary stent placed. The team plans a short period of apixaban with two antiplatelet medicines.",
+   "task": "Which medicine should be used with aspirin and apixaban?",
+   "options": [
+    {
+     "t": "Clopidogrel",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Ticagrelor",
+     "role": "do not",
+     "rows": [
+      20,
+      6
+     ],
+     "why": "Clopidogrel should be chosen instead; ticagrelor has a higher risk of bleeding."
+    },
+    {
+     "t": "Prasugrel",
+     "role": "do not",
+     "rows": [
+      20,
+      6
+     ],
+     "why": "Clopidogrel should be chosen instead; prasugrel has a higher risk of bleeding."
+    },
+    {
+     "t": "Clarithromycin",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This is an antibiotic that does not mix well with ticagrelor; it does not block platelets."
+    },
+    {
+     "t": "No P2Y12 inhibitor at all",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Leaving out the P2Y12 inhibitor early after a stent strongly predicts stent thrombosis."
+    }
+   ],
+   "idea": "When an oral anticoagulant is needed with dual antiplatelet therapy, clopidogrel should be the P2Y12 inhibitor chosen."
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+  "topic": "Metformin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how metformin lowers glucose, its uses, gut effects, vitamin B12 deficiency, lactic acidosis, cautions, interactions and monitoring.",
+  "not_covered": "The gaps list doses, kidney function cut-offs, contrast scans and its place beside newer diabetes medicines.",
+  "idea": "Metformin lowers glucose mainly by making the liver release less, and it leaves the body through the kidneys, so acute illness can let it build up.",
+  "idea_rows": [
+    3,
+    16,
+    15
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Metformin is a biguanide that lowers blood sugar.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It works mainly by inhibiting gluconeogenesis in the liver, so the liver releases less glucose."
+        },
+        {
+          "row": 4,
+          "short": "Its second effect is better insulin signalling, which increases glucose uptake by skeletal muscle."
+        },
+        {
+          "row": 5,
+          "short": "Hypoglycaemia is rarely seen; one proposed reason is that the liver can still make glucose from other substances, such as amino acids."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Metformin is used on its own or with other diabetes medicines.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Used for type 2 diabetes, gestational diabetes, symptoms of polycystic ovary syndrome (now called PMOS), and type 1 diabetes with insulin."
+        },
+        {
+          "row": 8,
+          "short": "Tablets should be taken with or after a meal, to avoid side effects affecting digestion."
+        }
+      ]
+    },
+    {
+      "h": "Side effects and why",
+      "bridge": "Stomach and bowel side effects are common with metformin.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Common: nausea, vomiting, diarrhoea, tummy pain, loss of appetite and a change in taste."
+        },
+        {
+          "row": 9,
+          "short": "It can commonly reduce vitamin B12 levels, which may lead to deficiency."
+        },
+        {
+          "row": 10,
+          "short": "The risk of low vitamin B12 rises with a higher dose, longer treatment and other risk factors for deficiency."
+        },
+        {
+          "row": 14,
+          "short": "Possible serious side effects, most of them rare, include lactic acidosis: vomiting, stomach pain, muscle cramps, breathing problems and severe tiredness."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Metformin is cleared almost entirely by the kidneys.",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Even short-term kidney dysfunction can markedly increase plasma concentrations."
+        },
+        {
+          "row": 15,
+          "short": "Lactic acidosis occurs almost exclusively when it is continued during acute illnesses, such as sepsis, dehydration, vomiting or diarrhoea."
+        },
+        {
+          "row": 26,
+          "short": "With vomiting, diarrhoea or a high temperature there is a risk of dehydration: talk to a pharmacist or doctor, or follow advice already given."
+        },
+        {
+          "row": 17,
+          "short": "May not suit people with a past serious reaction to it, liver and kidney problems, a severe infection, heart failure or heavy alcohol use."
+        },
+        {
+          "row": 19,
+          "short": "May not mix well with diuretics, NSAIDs and some blood pressure medicines."
+        },
+        {
+          "row": 18,
+          "short": "It can be taken in pregnancy, and usually while breastfeeding, but check with a doctor first."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and stopping",
+      "bridge": "Kidney function is checked in everyone taking metformin.",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Kidneys are checked at least once a year, and maybe more often in an older person or if the kidneys are not working normally."
+        },
+        {
+          "row": 11,
+          "short": "The advice is to test vitamin B12 levels in those presenting with anaemia or neuropathy."
+        },
+        {
+          "row": 12,
+          "short": "Periodic vitamin B12 monitoring should be considered in patients with risk factors for deficiency."
+        },
+        {
+          "row": 13,
+          "short": "In vitamin B12 deficiency, give corrective treatment and continue metformin while it is tolerated and not contraindicated."
+        },
+        {
+          "row": 23,
+          "short": "In severe metformin-associated lactic acidosis, continuous renal replacement therapy is the treatment of choice."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Metformin",
+          "url": "https://www.nhs.uk/medicines/metformin/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Vitamin B12 should be tested in people taking metformin who present with anaemia or neuropathy.",
+    "Metformin-associated lactic acidosis occurs almost only when metformin is continued during an acute illness.",
+    "Hypoglycaemia is rarely seen in people taking metformin."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Metformin doses and the kidney function cut-offs for changing them"
+    },
+    {
+      "t": "What to do around scans with iodinated contrast"
+    },
+    {
+      "t": "Where it sits beside newer diabetes medicines"
+    },
+    {
+      "t": "How long to pause it in acute illness"
+    }
+  ]
+}

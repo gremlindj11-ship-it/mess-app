@@ -1,0 +1,266 @@
+{
+  "topic": "Confidentiality",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "GOV.UK",
+  "covers": "It covers the duty itself, sharing for care, the law, the public interest, and patients who are young, lack capacity or have died.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "What patients tell you in confidence stays private. Outside their care, sharing it needs a reason: their consent, the law, or a strong public interest.",
+  "idea_rows": [
+    2,
+    3
+  ],
+  "predict": {
+    "q": "A patient is unfit to drive. You have encouraged them to stop, and they still drive. What can you do?",
+    "opts": [
+      "Nothing, because it was told in confidence",
+      "Inform the DVLA",
+      "Tell their family first"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "Informing the DVLA is justifiable in the public interest when an unfit patient persists in driving.",
+    "rows": [
+      15
+    ]
+  },
+  "explain": {
+    "q": "Why can you tell the DVLA about a patient who keeps driving when unfit?",
+    "check": [
+      "Confidential information can be used for purposes other than healthcare where there is a robust public interest",
+      "An unfit patient who keeps driving after being encouraged to stop is one example",
+      "The patient should be told that you intend to report it"
+    ],
+    "rows": [
+      3,
+      15,
+      16
+    ]
+  },
+  "steps": [
+    {
+      "h": "The duty",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Information given in confidence should not be used or disclosed in a form that might identify a patient without the patient's consent."
+        },
+        {
+          "row": 3,
+          "short": "It must not be used for purposes other than healthcare without the patient's explicit consent, some other legal basis, or a robust public interest or legal justification."
+        },
+        {
+          "row": 4,
+          "short": "Caldicott principles: when confidential information has to be used, only the minimum amount necessary should be included."
+        },
+        {
+          "row": 5,
+          "short": "Caldicott principles: only those who need access to confidential information should have it, and only to the items they need to see."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "Students helping within the NHS are also under obligations of confidentiality, and must sign an agreement showing they understand them."
+        },
+        {
+          "row": 7,
+          "short": "When a new or difficult decision about confidential information is needed, it is advisable to involve a Caldicott Guardian."
+        }
+      ]
+    },
+    {
+      "h": "Sharing for care",
+      "bridge": "For direct care, sharing matters as much as protecting.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "The duty to share information for individual care is as important as the duty to protect patient confidentiality."
+        },
+        {
+          "row": 8,
+          "short": "Once patients have been informed, their understanding checked and any objections honoured, you need not seek explicit consent each time you share for their care."
+        },
+        {
+          "row": 9,
+          "short": "If a competent patient chooses not to have information shared, and the consequences have been fully explained, that should be respected."
+        },
+        {
+          "row": 23,
+          "short": "If a patient names someone to involve if they become incapacitated, it should be made clear that limited information will be shared, if the patient does not object."
+        }
+      ]
+    },
+    {
+      "h": "When the law requires it",
+      "bridge": "Sometimes the choice is not yours or the patient's.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "A disclosure required by statute or ordered by a court must be complied with, but should be limited to what is required."
+        }
+      ]
+    },
+    {
+      "h": "In the public interest",
+      "bridge": "With no consent and no legal order, one reason is left.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Confidential patient information can be disclosed in the public interest where it can be used to prevent, detect or prosecute a serious crime."
+        },
+        {
+          "row": 12,
+          "short": "Serious crime is not clearly defined in law. It includes murder, manslaughter, rape, kidnapping, and child abuse or neglect causing significant harm."
+        },
+        {
+          "row": 14,
+          "short": "First ask the patient to consent, unless that is impractical or contacting them would undermine the purpose of the disclosure."
+        },
+        {
+          "row": 15,
+          "short": "If a patient is unfit to drive and keeps driving after being encouraged to stop, informing the DVLA is justifiable in the public interest."
+        },
+        {
+          "row": 16,
+          "short": "Before reporting a patient who rejects advice not to drive, health professionals should tell the patient that they intend to."
+        },
+        {
+          "row": 25,
+          "short": "A disclosure in the public interest should go to the appropriate person, and be limited to what is necessary for its purpose."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "Theft, fraud or damage to property where the loss or damage is not substantial is less likely to count as a serious crime, so it may not justify breaking confidentiality."
+        },
+        {
+          "row": 26,
+          "short": "When weighing up a disclosure without consent, consider the risk of a breakdown in trust with the patient, and of the public losing confidence in the NHS keeping secrets."
+        }
+      ],
+      "flow": {
+        "cap": "Can I share this outside the patient's care?",
+        "claims": [
+          3,
+          10,
+          11,
+          14
+        ],
+        "steps": [
+          {
+            "ask": "Has the patient given explicit consent?",
+            "paths": [
+              {
+                "if": "Yes",
+                "then": "Share only the minimum necessary"
+              },
+              {
+                "if": "No",
+                "then": "Go on"
+              }
+            ]
+          },
+          {
+            "ask": "Is it required by statute or ordered by a court?",
+            "paths": [
+              {
+                "if": "Yes",
+                "then": "Comply, limited to what is required"
+              },
+              {
+                "if": "No",
+                "then": "Go on"
+              }
+            ]
+          },
+          {
+            "ask": "Is there a robust public interest, such as preventing a serious crime?",
+            "paths": [
+              {
+                "if": "Yes",
+                "then": "Ask the patient to consent first, unless that is impractical or would undermine the purpose"
+              },
+              {
+                "if": "No",
+                "then": "Do not share it"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "h": "Special cases",
+      "bridge": "The duty holds even when the patient cannot speak for themselves.",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Young people aged 16 or 17 are entitled to the same duty of confidentiality as adults."
+        },
+        {
+          "row": 18,
+          "short": "Under 16s who understand enough to decide about their own treatment can also decide about information they have given in confidence."
+        },
+        {
+          "row": 19,
+          "short": "If a patient lacks capacity and cannot consent, disclose only in their best interests, and only as much as is needed to support their care."
+        },
+        {
+          "row": 20,
+          "short": "After death there are no clear legal obligations of confidentiality, but there is an ethical basis for continuing to apply them."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "Anonymised information does not identify anyone. It requires removing the name, address, full postcode and any other detail that might."
+        },
+        {
+          "row": 22,
+          "short": "Pseudonymised information differs from truly anonymised information in that it allows information about the same person to be linked."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Consent, the law, or the public interest: one of them must apply.",
+    "Share the minimum, with those who need it.",
+    "Ask first, and tell the patient if you report their driving."
+  ],
+  "remember_rows": [
+    [
+      3
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      14,
+      16
+    ]
+  ],
+  "moves": [
+    {
+      "move": "schema",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "When to tell a sexual partner about an infection"
+    },
+    {
+      "t": "Gunshot and knife wounds"
+    },
+    {
+      "t": "Data protection law"
+    },
+    {
+      "t": "Social media and messaging apps"
+    }
+  ]
+}

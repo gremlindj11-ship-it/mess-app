@@ -1,0 +1,275 @@
+{
+ "topic": "Paraphimosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "paraph-sba-red",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Reduce it now",
+   "stem": "An 81-year-old man is in hospital with pneumonia. He had a urinary catheter placed yesterday. He now has penile pain. The glans is swollen and pink, and there is a tight band of oedematous foreskin behind it. The catheter is draining clear urine.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Reduction by hand under analgesia",
+     "role": "key",
+     "rows": [
+      25,
+      23,
+      7
+     ]
+    },
+    {
+     "t": "CT scan of the pelvis",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "The diagnosis is made by examination; a scan would delay treatment."
+    },
+    {
+     "t": "Oral flucloxacillin and elevation",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This treats cellulitis, but his swelling comes from a trapped foreskin."
+    },
+    {
+     "t": "Ibuprofen and review tomorrow",
+     "role": "do not",
+     "rows": [
+      23,
+      6
+     ],
+     "why": "Waiting lets oedema grow, so reduction becomes harder."
+    },
+    {
+     "t": "Clotrimazole cream to the glans",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      23
+     ],
+     "why": "This treats candidal balanitis, which would not leave a tight band behind the glans."
+    }
+   ],
+   "idea": "Paraphimosis is an emergency, and first-line conservative treatment is reduction by hand."
+  },
+  {
+   "id": "paraph-sba-slit",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Reduce it now",
+   "stem": "A 26-year-old man has had a painful, swollen glans since last night. His foreskin is stuck behind the glans. Two attempts at manual reduction with good pain relief have failed. The glans is becoming dusky.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency dorsal slit",
+     "role": "key",
+     "rows": [
+      26,
+      5
+     ]
+    },
+    {
+     "t": "Topical clobetasol for a month",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      23
+     ],
+     "why": "A steroid ointment can treat phimosis, but is too slow for this emergency."
+    },
+    {
+     "t": "Doppler ultrasound of the penis",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      5
+     ],
+     "why": "Imaging would delay the release of the tight ring."
+    },
+    {
+     "t": "Aspiration of the corpora cavernosa",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      26
+     ],
+     "why": "This treats ischaemic priapism, which is a prolonged, painful erection."
+    },
+    {
+     "t": "Routine circumcision clinic referral",
+     "role": "do not",
+     "rows": [
+      26,
+      23
+     ],
+     "why": "Circumcision usually follows, but the ring must be released now."
+    }
+   ],
+   "idea": "If manipulation does not work in paraphimosis, a dorsal slit should be done, usually followed by circumcision."
+  },
+  {
+   "id": "paraph-sba-boy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Phimosis takes longer",
+   "stem": "A 3-year-old boy is brought by his father, who is worried that his foreskin does not pull back. The tip balloons when he passes urine. He has no pain, infections or bleeding. The foreskin is soft, with no scarring.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Reassure without treatment",
+     "role": "key",
+     "rows": [
+      14,
+      29
+     ]
+    },
+    {
+     "t": "Refer for a circumcision",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      14
+     ],
+     "why": "This is usually offered only when other treatments fail or it is the only option."
+    },
+    {
+     "t": "Retract it firmly each day",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Forcing the foreskin back may be painful and cause damage."
+    },
+    {
+     "t": "Send him to A&E today",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      14
+     ],
+     "why": "A foreskin stuck behind the glans is an emergency; this one is forward."
+    },
+    {
+     "t": "Arrange a renal ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      14
+     ],
+     "why": "A tight foreskin at this age is normal, and he has no infections."
+    }
+   ],
+   "idea": "A tight foreskin in young boys is normal, usually loosens with age and often needs no treatment."
+  },
+  {
+   "id": "paraph-sba-tell",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Stuck back or stuck forward",
+   "stem": "A 45-year-old man with type 2 diabetes has penile pain for 6 hours after sex. The foreskin forms a tight, swollen ring behind the glans and cannot be pulled forward. The glans is swollen. He has no discharge, and the penile shaft is soft.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Paraphimosis",
+     "role": "key",
+     "rows": [
+      2,
+      10
+     ]
+    },
+    {
+     "t": "Phimosis",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "In this condition, the foreskin cannot be pulled back; his is stuck back."
+    },
+    {
+     "t": "Balanitis",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This causes a sore, itchy glans, but does not trap the foreskin behind it."
+    },
+    {
+     "t": "Priapism",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "This is a prolonged erection, but his penile shaft is soft."
+    },
+    {
+     "t": "Penile fracture",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "This causes a sudden pop, bruising and shaft swelling during sex."
+    }
+   ],
+   "idea": "In paraphimosis, a foreskin that has been pulled back cannot be returned to its normal position."
+  },
+  {
+   "id": "paraph-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A tightening ring",
+   "stem": "A 70-year-old man has had a foreskin trapped behind the glans for 10 hours. A nurse found it easy to move at first, but a doctor now cannot return it. The glans is much more swollen than before.",
+   "task": "What best explains why reduction has become harder?",
+   "options": [
+    {
+     "t": "Vascular compromise with oedema",
+     "role": "key",
+     "rows": [
+      6,
+      5
+     ]
+    },
+    {
+     "t": "Scarring from chronic inflammation",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      6
+     ],
+     "why": "This causes phimosis over a longer time, not a change within hours."
+    },
+    {
+     "t": "Persistent filling of erectile tissue",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This is priapism, in which the shaft stays rigid."
+    },
+    {
+     "t": "Bacterial infection of the foreskin",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      6
+     ],
+     "why": "Infection can cause swelling, but the tight ring explains this change."
+    },
+    {
+     "t": "Normal adhesion to the glans",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This is seen in young boys, and stops the foreskin being pulled back."
+    }
+   ],
+   "idea": "In paraphimosis, falling blood supply and growing oedema make the foreskin harder to reduce."
+  }
+ ]
+}

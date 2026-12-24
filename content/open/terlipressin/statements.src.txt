@@ -1,0 +1,25 @@
+# Terlipressin: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: mhra-terlipressin, pmc12971040, pmc8955888, pmc8330394.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | mechanism | always | core | mhra-terlipressin | b19.s1+b20 | Terlipressin | is | a synthetic pituitary hormone that acts as a vasopressin analogue.
+2 | mechanism | always | core | pmc12971040 | b3.s1-s2 | Terlipressin | acts on | V1 receptors to narrow the blood vessels of the gut, which reduces blood flow into the portal vein and bleeding from varices.
+3 | mechanism | always | core | pmc8955888 | b93.s7-s8 | Terlipressin narrows gut blood vessels, and this | increases | blood flow to the kidneys, which helps in hepatorenal syndrome.
+1p | mechanism | always | extension | pmc8955888 | b93.s1-s2 | Terlipressin | is | a prodrug, converted in the body to its active metabolite, lysine vasopressin.
+4,5 | indications | always | core | mhra-terlipressin | b19.s2 | Terlipressin | is authorised in the UK for | bleeding oesophageal varices and for emergency treatment of type 1 hepatorenal syndrome.
+5p | clinical features | always | core | mhra-terlipressin | b19.s2 | Type 1 hepatorenal syndrome, which terlipressin treats, | is | rapidly progressive kidney failure in patients with cirrhosis and ascites.
+6 | side effects | may | core | pmc8955888 | b95.s10 | Patients treated with terlipressin | may have | abdominal pain, diarrhoea, foot pain or a slow heart rate.
+7 | side effects | rarely | core | pmc12971040 | b72.s1 | Terlipressin | can rarely cause | serious ischaemia of the heart, skin, limbs or gut.
+6p,7p | side effects | may | core | mhra-terlipressin | b9 | Terlipressin | may induce | myocardial ischaemia and pulmonary vascular congestion, especially in people who already have heart or lung disease.
+8,15p | side effects | may | core | mhra-terlipressin | b2+b3 | In a trial in type 1 hepatorenal syndrome, terlipressin | reversed the syndrome but was linked with | more deaths, more serious respiratory events and more sepsis than placebo.
+8p,16 | side effects | most | core | mhra-terlipressin | b24.s1 | In that trial, the most common respiratory side effects of terlipressin | were | respiratory failure, breathlessness and pulmonary oedema.
+9,17 | mechanism | may | core | pmc8330394 | b46.s2+b46.s6 | Terlipressin | also acts on | another type of vasopressin receptor, which leads to water retention and low sodium.
+10 | cautions | do not | core | mhra-terlipressin | b4+b5 | In type 1 hepatorenal syndrome, terlipressin | should be avoided in | advanced kidney dysfunction or severe liver disease, unless the benefit is judged to outweigh the risks.
+11 | management | must | core | mhra-terlipressin | b6 | In type 1 hepatorenal syndrome, new or worsening breathing problems | should be stabilised | before terlipressin is given, with close monitoring during treatment.
+11p,14 | management | should | core | mhra-terlipressin | b7 | If respiratory failure or fluid overload develops during terlipressin treatment, | consider | reducing the albumin dose, and stop terlipressin if symptoms are severe or do not resolve.
+13 | monitoring | should | core | mhra-terlipressin | b9 | During terlipressin treatment, monitoring | should include | blood pressure, heart rate, oxygen saturation, sodium, potassium and fluid balance.
+13p,8p | monitoring | should | core | mhra-terlipressin | b1+b8 | Patients having terlipressin for type 1 hepatorenal syndrome | should be monitored | daily for signs and symptoms of infection.
+12 | management | may | core | mhra-terlipressin | b10 | In type 1 hepatorenal syndrome, terlipressin | can be given | by continuous intravenous infusion instead of bolus injection, which may cause fewer severe adverse events.
+12p | management | always | core | pmc8330394 | b46.s1 | In hepatorenal syndrome, terlipressin and other vasoconstrictors | are used with | albumin infusion.
+15 | cautions | always | core | mhra-terlipressin | b1+b12 | The MHRA advice on breathing failure and sepsis with terlipressin | applies to | type 1 hepatorenal syndrome, not to bleeding oesophageal varices.
+14p | management | should | core | pmc12971040 | b1.s1+b75.s1 | If terlipressin causes severe lactic acidosis from widespread vasospasm, a rare complication, | treatment involves | stopping it at once, supporting the circulation and considering another drug, such as octreotide, for varices.

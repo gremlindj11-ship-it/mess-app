@@ -1,0 +1,338 @@
+{
+ "topic": "Motor neurone disease",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mnd-sba-mixed",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Two sets of signs together",
+   "stem": "A 63-year-old man has had eight months of painless weakness in his right hand, and he now trips over his left foot. There is wasting of the small muscles of the right hand and fasciculation in both thighs. Knee reflexes are brisk and the left plantar is upgoing. Sensation, eye movements and bladder function are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Amyotrophic lateral sclerosis",
+     "role": "key",
+     "rows": [
+      14,
+      15,
+      16,
+      22
+     ]
+    },
+    {
+     "t": "Progressive muscular atrophy",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      15
+     ],
+     "why": "This is mainly a lower motor neurone disorder; brisk reflexes and an upgoing plantar point to both."
+    },
+    {
+     "t": "Multifocal motor neuropathy",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      15
+     ],
+     "why": "This is considered when only lower motor neurone features are present."
+    },
+    {
+     "t": "Primary lateral sclerosis",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      16
+     ],
+     "why": "This is mainly an upper motor neurone disorder; wasting and fasciculation point to both."
+    },
+    {
+     "t": "Myasthenia gravis",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      16
+     ],
+     "why": "This is an important mimic of bulbar disease, but it does not explain wasting with brisk reflexes."
+    }
+   ],
+   "idea": "The key characteristic of ALS is upper and lower motor neurone signs together, with sensation usually normal."
+  },
+  {
+   "id": "mnd-sba-night",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Breathing at night",
+   "stem": "A 59-year-old woman with ALS uses a wheelchair. For a month she has woken with headaches and slept badly, and she dozes off during the day. She says she is not breathless. Her chest is clear. Oxygen saturation is 95% on air, and forced vital capacity is slightly below her last result.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Test her inspiratory muscle strength",
+     "role": "key",
+     "rows": [
+      36,
+      26,
+      27
+     ]
+    },
+    {
+     "t": "Reassure her, as she is not breathless",
+     "role": "do not",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "Breathlessness is often a poor indicator when limb weakness limits exertion."
+    },
+    {
+     "t": "Start a sleeping tablet at night",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Poor sleep with morning headaches suggests hypoventilation at night, which needs assessing."
+    },
+    {
+     "t": "Repeat nerve conduction studies",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      34
+     ],
+     "why": "These help at diagnosis; they do not assess her breathing muscles."
+    },
+    {
+     "t": "Increase the dose of riluzole",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      26
+     ],
+     "why": "This can help slow progression, but does not address symptoms of hypoventilation."
+    }
+   ],
+   "idea": "Morning headaches, unrefreshing sleep and daytime sleepiness suggest respiratory muscle weakness, and inspiratory pressures may show it better than vital capacity."
+  },
+  {
+   "id": "mnd-sba-niv",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Slow it and support",
+   "stem": "A 66-year-old man with limb-onset ALS has morning headaches, orthopnoea and daytime sleepiness. Tests confirm respiratory muscle weakness with hypoventilation overnight. His speech and swallowing are normal and his weight is steady. He already takes riluzole and wants treatment that could help him live longer.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Non-invasive ventilation",
+     "role": "key",
+     "rows": [
+      40,
+      41,
+      26
+     ]
+    },
+    {
+     "t": "Percutaneous gastrostomy",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      43
+     ],
+     "why": "This also prolongs survival in ALS, but his swallowing and weight are normal."
+    },
+    {
+     "t": "Medicine for breathlessness",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      40
+     ],
+     "why": "Medicines may ease breathlessness, but ventilation is what improves survival here."
+    },
+    {
+     "t": "A communication aid",
+     "role": "elsewhere",
+     "rows": [
+      43
+     ],
+     "why": "Communication support matters as speech changes, but his problem now is breathing."
+    },
+    {
+     "t": "Chest physiotherapy alone",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      40
+     ],
+     "why": "Physiotherapy helps weakness and stiffness, but does not treat hypoventilation."
+    }
+   ],
+   "idea": "Non-invasive ventilation can improve survival and quality of life in motor neurone disease."
+  },
+  {
+   "id": "mnd-sba-bulbar",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Rule out the mimics",
+   "stem": "A 71-year-old woman has had slurred speech and choking on drinks for five months. It is there all day and does not vary. Her tongue is wasted and flickers at rest, and her jaw jerk is brisk. Eye movements and eyelids are normal. Sensation is normal. MRI of the brain and neck shows no cause.",
+   "task": "Which investigation would best demonstrate loss of motor units?",
+   "options": [
+    {
+     "t": "Electromyography",
+     "role": "key",
+     "rows": [
+      33,
+      34
+     ]
+    },
+    {
+     "t": "Sensory nerve conduction studies",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "These are normal at the onset of ALS; EMG detects the lower motor neurone lesion."
+    },
+    {
+     "t": "Repeat MRI with contrast",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      33
+     ],
+     "why": "MRI helps rule out other conditions; it does not demonstrate loss of motor units."
+    },
+    {
+     "t": "Creatine kinase blood test",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      33
+     ],
+     "why": "Blood tests are part of the work-up, but do not demonstrate loss of motor units."
+    },
+    {
+     "t": "Sniff nasal inspiratory pressure",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      33
+     ],
+     "why": "This assesses the breathing muscles, not loss of motor units."
+    }
+   ],
+   "idea": "In ALS, EMG and nerve conduction studies identify mimics and demonstrate the loss of motor units."
+  },
+  {
+   "id": "mnd-sba-riluzole",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Slow it and support",
+   "stem": "A 57-year-old man is newly diagnosed with ALS. He has weakness in both hands and brisk reflexes, with normal speech and breathing. His neurologist recommends riluzole. He asks how the tablet is meant to affect the disease.",
+   "task": "Which mechanism is riluzole intended to work through?",
+   "options": [
+    {
+     "t": "Less glutamate at synapses",
+     "role": "key",
+     "rows": [
+      39,
+      38
+     ]
+    },
+    {
+     "t": "More acetylcholine at synapses",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      30
+     ],
+     "why": "Riluzole targets glutamate; neuromuscular transmission is the problem in myasthenia, not here."
+    },
+    {
+     "t": "Fewer antibodies in the blood",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      7
+     ],
+     "why": "Riluzole does not act on the immune system; it targets glutamate."
+    },
+    {
+     "t": "Repair of the C9ORF72 gene",
+     "role": "do not",
+     "rows": [
+      12,
+      39
+     ],
+     "why": "This is a major genetic factor in ALS, but riluzole does not change genes."
+    },
+    {
+     "t": "Regrowth of lost motor neurones",
+     "role": "do not",
+     "rows": [
+      37,
+      38
+     ],
+     "why": "There is no cure; riluzole can help slow progression, not restore nerve cells."
+    }
+   ],
+   "idea": "Riluzole is intended to reduce glutamate excitotoxicity by decreasing glutamate release and increasing its reuptake."
+  },
+  {
+   "id": "mnd-sba-myelopathy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Rule out the mimics",
+   "stem": "A 68-year-old man has had stiff, clumsy legs for six months. Tone and reflexes are increased in both legs, and both plantars are upgoing. There is no wasting or fasciculation. He has neck pain and numb fingertips. He is worried that he has motor neurone disease, because his uncle had it.",
+   "task": "What is the most appropriate investigation?",
+   "options": [
+    {
+     "t": "MRI of the cervical spine",
+     "role": "key",
+     "rows": [
+      28,
+      31,
+      22
+     ]
+    },
+    {
+     "t": "Genetic testing for C9ORF72",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      28
+     ],
+     "why": "This is a genetic factor in ALS, but numbness and upper motor neurone signs need a cord cause excluded."
+    },
+    {
+     "t": "Electromyography of the limbs",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      34
+     ],
+     "why": "This detects lower motor neurone lesions, and he has only upper motor neurone signs."
+    },
+    {
+     "t": "Sniff nasal inspiratory pressure",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "This assesses breathing muscles once motor neurone disease is known."
+    },
+    {
+     "t": "Trial of riluzole",
+     "role": "do not",
+     "rows": [
+      38,
+      28
+     ],
+     "why": "This is for people with ALS; mimics must be excluded first."
+    }
+   ],
+   "idea": "When upper motor neurone signs predominate, cervical spondylotic myelopathy should be excluded, and sensation is usually normal in ALS."
+  }
+ ]
+}

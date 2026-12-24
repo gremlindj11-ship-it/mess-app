@@ -1,0 +1,325 @@
+{
+ "writer": "claude",
+ "id": "joint2",
+ "title": "Painful joint",
+ "n": 2,
+ "who": {
+  "sprite": "syn",
+  "name": "M. Synergy",
+  "dob": "9 May 1972",
+  "age": 54,
+  "job": "hospital manager"
+ },
+ "door": "You are a foundation doctor in an urgent GP clinic. M. Synergy, 54, has come in with a painful joint.",
+ "first": "My right knee is extremely painful and I can't walk on it.",
+ "hold": "Don't mention the shivering or the knee operation unless they ask about fever, feeling unwell, or past surgery.",
+ "hx": [
+  [
+   "The joint",
+   [
+    [
+     "site",
+     "Which joint?",
+     "My right knee, the whole of it."
+    ],
+    [
+     "when",
+     "When did it start?",
+     "Two days ago. It has got worse every few hours.",
+     "An infected joint usually develops quickly, over a few days.",
+     "septic-arthritis 4"
+    ],
+    [
+     "char",
+     "What is it like?",
+     "A deep, constant, throbbing pain."
+    ],
+    [
+     "score",
+     "How bad is it?",
+     "9 out of 10."
+    ],
+    [
+     "move",
+     "Can you bend it?",
+     "No. Moving it even slightly is agony.",
+     "Being unable to move the joint or put weight on it points towards infection.",
+     "septic-arthritis 3"
+    ],
+    [
+     "walk",
+     "Can you stand on it?",
+     "No. My wife brought me in a wheelchair.",
+     "Being unable to put weight on the joint points towards infection.",
+     "septic-arthritis 3"
+    ],
+    [
+     "skin",
+     "Swelling, colour, heat?",
+     "Very swollen, red and hot.",
+     "Hot, swollen, red skin over a joint can be an infected joint.",
+     "septic-arthritis 3"
+    ],
+    [
+     "other",
+     "Any other joints?",
+     "No, just the knee."
+    ],
+    [
+     "inj",
+     "Any injury?",
+     "No falls or knocks."
+    ]
+   ]
+  ],
+  [
+   "Is it infected?",
+   [
+    [
+     "fever",
+     "Fever or shivering?",
+     "Yes, since last night. I was 38.9 and shaking.",
+     "A high temperature supports an infected joint, though not everyone has one.",
+     "septic-arthritis 3"
+    ],
+    [
+     "gen",
+     "Do you feel unwell?",
+     "Yes. I feel awful, I've not eaten today and I've been sick once.",
+     "Being sick or unable to eat with a painful joint can mean infection.",
+     "gout 5"
+    ],
+    [
+     "proc",
+     "Surgery or injections to a joint?",
+     "Keyhole surgery on this knee three weeks ago, for a torn cartilage. The wounds looked fine until this week. One is weeping.",
+     "Recent joint surgery raises the risk.",
+     "septic-arthritis 12"
+    ],
+    [
+     "source",
+     "Any other infections?",
+     "No. No skin sores, cough or urine symptoms.",
+     "Germs can reach a joint through the blood from somewhere else.",
+     "septic-arthritis 11"
+    ],
+    [
+     "sti",
+     "New partners, or discharge?",
+     "No, neither.",
+     "Gonorrhoea raises the risk.",
+     "septic-arthritis 12"
+    ],
+    [
+     "ivdu",
+     "Ever injected drugs?",
+     "No, never.",
+     "Injecting drugs raises the risk.",
+     "septic-arthritis 12"
+    ]
+   ]
+  ],
+  [
+   "Clot check",
+   [
+    [
+     "calf",
+     "Calf pain or swelling?",
+     "My calf is fine.",
+     "Surgery raises the risk of a clot too.",
+     "deep-vein-thrombosis 11; pulmonary-embolism 16"
+    ],
+    [
+     "sob",
+     "Breathlessness or chest pain?",
+     "No."
+    ]
+   ]
+  ],
+  [
+   "Past medical history",
+   [
+    [
+     "dm",
+     "Diabetes?",
+     "Yes, type 2 for eight years.",
+     "Diabetes raises the risk of an infected joint.",
+     "septic-arthritis 12"
+    ],
+    [
+     "prev",
+     "Gout or arthritis?",
+     "I had gout in my big toe in April. No rheumatoid arthritis.",
+     "Gout can affect the knee too, so it is still on the list.",
+     "gout 3"
+    ],
+    [
+     "metal",
+     "Any artificial joints?",
+     "No.",
+     "An artificial joint raises the risk, and may have to be removed if infected.",
+     "septic-arthritis 10; septic-arthritis 12"
+    ],
+    [
+     "pmh",
+     "Anything else?",
+     "High blood pressure."
+    ]
+   ]
+  ],
+  [
+   "Medicines and allergies",
+   [
+    [
+     "dh",
+     "Regular medicines?",
+     "Metformin 1 g twice a day and ramipril 5 mg once a day."
+    ],
+    [
+     "imm",
+     "Steroids, or anything affecting immunity?",
+     "No, nothing like that.",
+     "A weakened immune system raises the risk.",
+     "septic-arthritis 12"
+    ],
+    [
+     "otc",
+     "Anything over the counter?",
+     "Two 500 mg paracetamol tablets four hours ago. No antibiotics since the operation.",
+     "Antibiotics before a joint sample can hide the result.",
+     "septic-arthritis 18"
+    ],
+    [
+     "all",
+     "Allergies?",
+     "None that I know of.",
+     "He is about to need antibiotics.",
+     "septic-arthritis 6"
+    ]
+   ]
+  ],
+  [
+   "Family history",
+   [
+    [
+     "fh",
+     "Joint problems in the family?",
+     "My dad had gout."
+    ]
+   ]
+  ],
+  [
+   "Social history",
+   [
+    [
+     "etoh",
+     "Alcohol?",
+     "About three pints, five nights a week. Nothing since the operation."
+    ],
+    [
+     "smoke",
+     "Smoking?",
+     "Never."
+    ],
+    [
+     "home",
+     "Home and work?",
+     "I live with my wife. There are stairs. I was walking normally a week ago."
+    ],
+    [
+     "eat",
+     "When did you last eat or drink?",
+     "Last night. I had some water an hour ago.",
+     "He may need keyhole surgery to wash out the joint.",
+     "septic-arthritis 28"
+    ]
+   ]
+  ],
+  [
+   "Ideas, concerns, expectations",
+   [
+    [
+     "idea",
+     "What do you think it is?",
+     "I assumed the gout had moved."
+    ],
+    [
+     "conc",
+     "What worries you most?",
+     "That the operation has gone wrong."
+    ],
+    [
+     "exp",
+     "What were you hoping for?",
+     "Strong painkillers, and someone to look at it today."
+    ]
+   ]
+  ]
+ ],
+ "asks": "Can I just have the gout tablets?",
+ "dx": "An infected joint (septic arthritis)",
+ "present": "M. Synergy is a 54-year-old man with type 2 diabetes who had keyhole surgery on his right knee three weeks ago. He has two days of rapidly worsening pain in that knee. It is hot, red and swollen, and he cannot move it or stand on it. Since last night he has had a temperature of 38.9 with shaking, has been sick once and has not eaten. One surgical wound is weeping. He has had gout in his toe before. He has no allergies, and no calf pain or breathlessness. This is septic arthritis until proven otherwise.",
+ "ddx": [
+  [
+   "Septic arthritis",
+   "Hot, swollen knee he cannot move, fever, recent surgery, diabetes",
+   "Nothing here rules it out",
+   "septic-arthritis 3; septic-arthritis 12"
+  ],
+  [
+   "Gout",
+   "Previous gout, and it can affect the knee",
+   "Fever, shaking and recent surgery make infection the one to act on",
+   "gout 3; gout 5; septic-arthritis 12"
+  ]
+ ],
+ "qs": [
+  [
+   "What would you do now?",
+   [
+    [
+     "Send him to hospital straight away. It needs checking the same day.",
+     "septic-arthritis 4"
+    ],
+    [
+     "Do a set of observations straight away. Any infection can lead to sepsis.",
+     "sepsis 17; sepsis 30"
+    ],
+    [
+     "Do not treat it as gout and send him home.",
+     "gout 5"
+    ]
+   ]
+  ],
+  [
+   "What will happen in hospital?",
+   [
+    [
+     "A sample of fluid from the joint before antibiotics, unless he has sepsis. Then antibiotics must not wait.",
+     "septic-arthritis 18; septic-arthritis 19"
+    ],
+    [
+     "Antibiotics into a vein, and the joint drained.",
+     "septic-arthritis 6"
+    ],
+    [
+     "Antibiotic tablets for several weeks after going home.",
+     "septic-arthritis 6"
+    ]
+   ]
+  ],
+  [
+   "What put him at risk?",
+   [
+    [
+     "Recent joint surgery and diabetes.",
+     "septic-arthritis 12"
+    ]
+   ]
+  ]
+ ],
+ "act": [
+  "He is still trying to run a meeting, but he is clearly ill.",
+  "On the fever: \"I assumed the heating. I cut the heating.\""
+ ]
+}

@@ -1,0 +1,446 @@
+{
+ "topic": "Diabetic ketoacidosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "dka-sba-dipstick",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Checking glucose and ketones",
+   "stem": "A 24-year-old woman with type 1 diabetes has had two days of vomiting and abdominal pain and has missed several insulin doses. Her breathing is deep and fast. Capillary glucose is 26 mmol/L. A urine dipstick is negative for ketones.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Measure her blood beta-hydroxybutyrate",
+     "role": "key",
+     "rows": [
+      34,
+      36
+     ]
+    },
+    {
+     "t": "Repeat the urine dipstick in a few hours",
+     "role": "do not",
+     "rows": [
+      34,
+      36
+     ],
+     "why": "Urine sticks do not measure beta-hydroxybutyrate, the predominant ketone, so a repeat could mislead again."
+    },
+    {
+     "t": "Rule out ketoacidosis and treat as gastroenteritis",
+     "role": "do not",
+     "rows": [
+      34,
+      31
+     ],
+     "why": "A negative dipstick does not exclude ketoacidosis when suspicion is high, and vomiting and abdominal pain are common in it."
+    },
+    {
+     "t": "Rule out ketoacidosis if her breath is not fruity",
+     "role": "do not",
+     "rows": [
+      30,
+      34
+     ],
+     "why": "The absence of a fruity smell does not rule out diabetic ketoacidosis."
+    },
+    {
+     "t": "Advise extra insulin at home and a clinic review",
+     "role": "do not",
+     "rows": [
+      11,
+      34
+     ],
+     "why": "Diabetic ketoacidosis requires urgent hospital admission, and it has not been excluded."
+    }
+   ],
+   "idea": "A negative urine dipstick does not exclude DKA, because it does not measure beta-hydroxybutyrate; measure blood ketones."
+  },
+  {
+   "id": "dka-sba-slow-ketones",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Checking glucose and ketones",
+   "stem": "A 31-year-old man is being treated for diabetic ketoacidosis. After several hours he feels much better, and his venous pH and blood beta-hydroxybutyrate are both improving. His urine dipstick still shows strongly positive ketones.",
+   "task": "What best explains the urine result?",
+   "options": [
+    {
+     "t": "Beta-hydroxybutyrate is being oxidised to acetoacetate",
+     "role": "key",
+     "rows": [
+      35,
+      34
+     ]
+    },
+    {
+     "t": "The dipstick is detecting leftover beta-hydroxybutyrate",
+     "role": "do not",
+     "rows": [
+      34,
+      35
+     ],
+     "why": "Urine ketone sticks do not measure beta-hydroxybutyrate."
+    },
+    {
+     "t": "His ketoacidosis is not responding to the insulin",
+     "role": "do not",
+     "rows": [
+      35
+     ],
+     "why": "Relying only on the urine dipstick can give the false impression that the condition is not improving."
+    },
+    {
+     "t": "He has developed a lactic acidosis from hypoperfusion",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      35
+     ],
+     "why": "Lactic acidosis can add to the acidosis, but his pH is improving and lactate does not explain urine ketones."
+    },
+    {
+     "t": "He has started to develop starvation ketoacidosis",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      35
+     ],
+     "why": "This is a differential at presentation; his falling blood ketones and improving pH show the episode is resolving."
+    }
+   ],
+   "idea": "As DKA resolves, beta-hydroxybutyrate is oxidised to acetoacetate, so a urine dipstick can wrongly suggest no improvement."
+  },
+  {
+   "id": "dka-sba-potassium",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Watch the potassium and the glucose",
+   "stem": "A 19-year-old man with diabetic ketoacidosis has a serum potassium of 4.6 mmol/L before treatment. Intravenous fluids are running and an insulin infusion is about to start.",
+   "task": "What should the team expect to happen to his potassium?",
+   "options": [
+    {
+     "t": "It will fall, with a risk of severe hypokalaemia",
+     "role": "key",
+     "rows": [
+      47,
+      48
+     ]
+    },
+    {
+     "t": "It will stay normal, because it is normal now",
+     "role": "do not",
+     "rows": [
+      48,
+      47
+     ],
+     "why": "A normal potassium before treatment is no reassurance; severe hypokalaemia can follow once insulin starts."
+    },
+    {
+     "t": "It will rise, because insulin raises potassium",
+     "role": "do not",
+     "rows": [
+      47
+     ],
+     "why": "Insulin therapy decreases the serum potassium level."
+    },
+    {
+     "t": "It will rise, as it does with a lack of insulin",
+     "role": "elsewhere",
+     "rows": [
+      46,
+      47
+     ],
+     "why": "Acidosis and insulin depletion raise potassium before treatment; giving insulin lowers it."
+    },
+    {
+     "t": "It will change only if he becomes hypoglycaemic",
+     "role": "do not",
+     "rows": [
+      49,
+      47
+     ],
+     "why": "Hypoglycaemia is a separate risk of insulin; insulin lowers potassium whether or not it occurs."
+    }
+   ],
+   "idea": "Insulin lowers serum potassium, so a normal level before DKA treatment can become severe hypokalaemia."
+  },
+  {
+   "id": "dka-sba-ketone-source",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "No insulin, so fat becomes ketones",
+   "stem": "A 16-year-old girl presents with new type 1 diabetes and diabetic ketoacidosis. A student asks where her ketones have come from.",
+   "task": "Which process is the direct source of her ketones?",
+   "options": [
+    {
+     "t": "Oxidation of free fatty acids in the liver",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Breakdown of glycogen into glucose",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      27
+     ],
+     "why": "Glycogenolysis adds to the high glucose; ketones form from free fatty acids."
+    },
+    {
+     "t": "Production of new glucose by the kidneys",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      27
+     ],
+     "why": "Gluconeogenesis adds to the high glucose; ketones form from free fatty acids."
+    },
+    {
+     "t": "Production of lactate in underperfused tissue",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      27
+     ],
+     "why": "Lactic acidosis adds to the acidosis but does not produce ketones."
+    },
+    {
+     "t": "Loss of water and electrolytes in the urine",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      27
+     ],
+     "why": "Osmotic diuresis is a result of high glucose and ketones, not their source."
+    }
+   ],
+   "idea": "Without insulin, fat breakdown floods the blood with free fatty acids, which liver mitochondria oxidise into ketones."
+  },
+  {
+   "id": "dka-sba-venous",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Checking glucose and ketones",
+   "stem": "A 28-year-old man with type 1 diabetes has suspected diabetic ketoacidosis. Capillary glucose is 24 mmol/L and blood ketones are high. He is alert, his oxygen saturation is 99% on air and he has no lung disease.",
+   "task": "What is the most practical way to assess his acidosis?",
+   "options": [
+    {
+     "t": "Venous blood gas",
+     "role": "key",
+     "rows": [
+      37,
+      38
+     ]
+    },
+    {
+     "t": "Arterial blood gas",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      38
+     ],
+     "why": "This is considered the most reliable test, but a venous pH is probably sufficient unless respiratory function must also be evaluated."
+    },
+    {
+     "t": "Urine ketone dipstick",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      38
+     ],
+     "why": "This looks for some ketones and misses beta-hydroxybutyrate; it does not measure pH."
+    },
+    {
+     "t": "Pattern of his breathing",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      38
+     ],
+     "why": "Kussmaul respirations may be present in response to acidosis, but they do not measure it."
+    },
+    {
+     "t": "Capillary glucose trend",
+     "role": "elsewhere",
+     "rows": [
+      52,
+      38
+     ],
+     "why": "Raised glucose, or known diabetes, is one part of the diagnosis; metabolic acidosis is a separate part."
+    }
+   ],
+   "idea": "In DKA a venous pH is a practical alternative to an arterial gas unless respiratory function must also be assessed."
+  },
+  {
+   "id": "dka-sba-first-treatment",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A 35-year-old woman with type 1 diabetes has confirmed diabetic ketoacidosis. She has dry mucous membranes and a postural drop in blood pressure. Her serum potassium result is not back yet.",
+   "task": "What is the most appropriate first treatment?",
+   "options": [
+    {
+     "t": "Intravenous fluid while the potassium is awaited",
+     "role": "key",
+     "rows": [
+      43,
+      44,
+      48
+     ]
+    },
+    {
+     "t": "An intravenous insulin infusion before any fluid",
+     "role": "do not",
+     "rows": [
+      44,
+      47,
+      48
+     ],
+     "why": "Giving fluid before insulin allows time to obtain the potassium, which insulin will lower."
+    },
+    {
+     "t": "Subcutaneous insulin and oral fluids on the ward",
+     "role": "do not",
+     "rows": [
+      45,
+      11
+     ],
+     "why": "Insulin is best given by continuous intravenous infusion, and she needs intravenous fluids."
+    },
+    {
+     "t": "A meal and her usual insulin, then discharge home",
+     "role": "do not",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Diabetic ketoacidosis needs admission; people go home once ketones are safe and they can eat and drink normally."
+    },
+    {
+     "t": "Observation until the potassium result is available",
+     "role": "do not",
+     "rows": [
+      43,
+      44
+     ],
+     "why": "Fluid should not wait: it restores intravascular volume and gives time to obtain the potassium."
+    }
+   ],
+   "idea": "In DKA, start fluid before insulin: it restores volume and gives time to get the potassium."
+  },
+  {
+   "id": "dka-sba-euglycaemic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Checking glucose and ketones",
+   "stem": "A 29-year-old woman with type 1 diabetes is 26 weeks pregnant. She has vomited for three days and eaten almost nothing, but has kept taking some insulin. Capillary glucose is 8.9 mmol/L. Blood ketones are high and venous pH is 7.18. Lactate, urea and lipase are normal. She does not drink alcohol.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Euglycaemic diabetic ketoacidosis",
+     "role": "key",
+     "rows": [
+      39,
+      21
+     ]
+    },
+    {
+     "t": "Hyperosmolar hyperglycaemic syndrome",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      39
+     ],
+     "why": "This is a differential for ketoacidosis, but her glucose is not raised."
+    },
+    {
+     "t": "Lactic acidosis",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      18
+     ],
+     "why": "This is a differential and can add to ketoacidosis, but her lactate is normal."
+    },
+    {
+     "t": "Alcoholic ketoacidosis",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      39
+     ],
+     "why": "This is a differential, but she does not drink alcohol."
+    },
+    {
+     "t": "Acute pancreatitis",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      39
+     ],
+     "why": "This is a differential, but her lipase is normal and she has high ketones with acidosis."
+    }
+   ],
+   "idea": "DKA without hyperglycaemia is reported chiefly in pregnancy and in prolonged vomiting or starvation."
+  },
+  {
+   "id": "dka-sba-abdomen",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A 44-year-old man is treated for diabetic ketoacidosis. On arrival he had generalised abdominal tenderness. Twelve hours later his ketones and pH are normal, but his abdomen is still tender, now mainly in the right lower quadrant.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Look for a second acute process",
+     "role": "key",
+     "rows": [
+      32,
+      26
+     ]
+    },
+    {
+     "t": "Reassure him that ketoacidosis explains it",
+     "role": "do not",
+     "rows": [
+      32
+     ],
+     "why": "Tenderness from ketoacidosis may resolve with treatment; his has not, so an acute abdominal process may have precipitated it."
+    },
+    {
+     "t": "Treat it as delayed gastric emptying",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      32
+     ],
+     "why": "This may contribute to pain in ketoacidosis, but persistent tenderness after recovery needs another explanation."
+    },
+    {
+     "t": "Increase the rate of his insulin infusion",
+     "role": "do not",
+     "rows": [
+      49,
+      32
+     ],
+     "why": "His ketoacidosis has resolved; more insulin adds a risk of hypoglycaemia and does not explain the tenderness."
+    },
+    {
+     "t": "Discharge him, as his ketones are normal",
+     "role": "do not",
+     "rows": [
+      12,
+      32,
+      26
+     ],
+     "why": "Safe ketones are only part of being ready for home; the cause of the episode still needs to be found and treated."
+    }
+   ],
+   "idea": "Abdominal tenderness that persists after DKA is treated may be the acute abdominal process that precipitated it."
+  }
+ ]
+}

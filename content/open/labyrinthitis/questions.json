@@ -1,0 +1,275 @@
+{
+ "topic": "Labyrinthitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "laby-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Vertigo with hearing loss",
+   "stem": "A 42-year-old woman has had constant spinning and vomiting since yesterday. She had a cold last week. Her right ear sounds muffled and is ringing. The head impulse test is abnormal to the right. Nystagmus beats to the left only, and there is no skew. Weber's test is louder in the left ear. Both eardrums are normal. Speech and limb coordination are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Labyrinthitis",
+     "role": "key",
+     "rows": [
+      5,
+      9,
+      10,
+      8
+     ]
+    },
+    {
+     "t": "Vestibular neuritis",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      8
+     ],
+     "why": "This is very similar, but it does not cause hearing loss or tinnitus."
+    },
+    {
+     "t": "Meniere's disease",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This also affects balance and hearing, but it comes in episodes; hers is one constant attack."
+    },
+    {
+     "t": "Cerebellar stroke",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      12
+     ],
+     "why": "This is suggested by a normal head impulse, skew or other neurological signs; she has none."
+    },
+    {
+     "t": "Ramsay Hunt syndrome",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This typically gives a blistering rash on the ear or in the mouth."
+    }
+   ],
+   "idea": "Labyrinthitis typically presents with sudden vertigo, nausea, sensorineural hearing loss and tinnitus."
+  },
+  {
+   "id": "laby-sba-stroke",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Is it a stroke?",
+   "stem": "A 67-year-old man with atrial fibrillation has had constant vertigo and vomiting for 5 hours. His hearing seems normal. The head impulse test is normal on both sides. Nystagmus beats to the right on right gaze and to the left on left gaze. He cannot sit up without support.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency stroke assessment",
+     "role": "key",
+     "rows": [
+      15,
+      13,
+      12
+     ]
+    },
+    {
+     "t": "Prochlorperazine and GP review tomorrow",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      15
+     ],
+     "why": "A short course suits a peripheral cause; his signs point to the brain."
+    },
+    {
+     "t": "Vestibular rehabilitation exercises",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "These help balance problems that last after an inner ear illness."
+    },
+    {
+     "t": "Urgent hearing test in the ENT clinic",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This helps in labyrinthitis, but his hearing seems normal and his signs are central."
+    },
+    {
+     "t": "Discharge if early MRI is normal",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Early MRI can be falsely negative in stroke, so it cannot be used alone to send him home."
+    }
+   ],
+   "idea": "In acute vertigo with nystagmus, a normal head impulse test, direction-changing nystagmus or skew deviation points to a central cause."
+  },
+  {
+   "id": "laby-sba-drug",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 38-year-old man was diagnosed with viral labyrinthitis 2 weeks ago. The vomiting stopped after 2 days, but he has kept taking prochlorperazine three times a day because he still feels unsteady. Hearing is back to normal. Neurological examination is normal.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Stop prochlorperazine and keep moving",
+     "role": "key",
+     "rows": [
+      19,
+      22
+     ]
+    },
+    {
+     "t": "Continue prochlorperazine until fully steady",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Longer use of these medicines can slow recovery."
+    },
+    {
+     "t": "Change to a different sedating antihistamine",
+     "role": "do not",
+     "rows": [
+      19,
+      18
+     ],
+     "why": "This has the same problem: such medicines are for a short course only."
+    },
+    {
+     "t": "Start a course of oral corticosteroids",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Routine use in viral labyrinthitis is not supported by strong evidence."
+    },
+    {
+     "t": "Rest in bed until the unsteadiness goes",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Early mobilisation is recommended, because it helps the balance system adapt."
+    }
+   ],
+   "idea": "In labyrinthitis, anti-sickness medicines should be stopped after the first few days, because longer use can slow recovery."
+  },
+  {
+   "id": "laby-sba-rehab",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Recovery",
+   "stem": "A 55-year-old woman had labyrinthitis 4 months ago. She still feels unsteady in crowds and when she turns quickly, and is anxious about going out. She has no new hearing loss, headache or weakness. Neurological examination is normal. She takes no medicines.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Supervised vestibular rehabilitation",
+     "role": "key",
+     "rows": [
+      23,
+      28
+     ]
+    },
+    {
+     "t": "Repeat course of cyclizine",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "A short course helps early sickness; now it could slow recovery."
+    },
+    {
+     "t": "Oral aciclovir for a week",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Routine antivirals are not supported by strong evidence, and the infection is long past."
+    },
+    {
+     "t": "Oral amoxicillin for a week",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      3
+     ],
+     "why": "Antibiotics are for infection thought to be bacterial; she has no sign of infection."
+    },
+    {
+     "t": "Reassurance and no further action",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      28
+     ],
+     "why": "Most people recover within weeks, but her balance problems have lasted for months and exercises can help."
+    }
+   ],
+   "idea": "If balance problems last after labyrinthitis, vestibular rehabilitation exercises can help balance, dizziness, nausea and anxiety."
+  },
+  {
+   "id": "laby-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The labyrinth",
+   "stem": "Two patients have sudden, constant vertigo after a cold. One also has hearing loss and tinnitus in the left ear. The other hears normally. Neither has any sign of a stroke. Hearing tests confirm the difference between them.",
+   "task": "What best explains why only the first patient has lost hearing?",
+   "options": [
+    {
+     "t": "Inflammation involves the labyrinth",
+     "role": "key",
+     "rows": [
+      8,
+      2
+     ]
+    },
+    {
+     "t": "Inflammation involves the vestibular nerve",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      7
+     ],
+     "why": "This causes vertigo but does not affect hearing."
+    },
+    {
+     "t": "The infection is bacterial, not viral",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      3
+     ],
+     "why": "Bacterial infection is a less usual cause, and the type of germ is not what separates them."
+    },
+    {
+     "t": "The illness is a first episode of Meniere's disease",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Its symptoms come in episodes; this vertigo has been constant."
+    },
+    {
+     "t": "The brainstem has been damaged",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "A stroke would usually give other neurological signs; neither patient has any."
+    }
+   ],
+   "idea": "If hearing is affected, labyrinthitis is the cause, because hearing is affected by inflammation of the labyrinth but not by inflammation of the vestibular nerve."
+  }
+ ]
+}

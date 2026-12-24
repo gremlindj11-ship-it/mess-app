@@ -1,0 +1,335 @@
+{
+ "topic": "Pyloric stenosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "pyloric-sba-fluids",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Correct the fluids first",
+   "stem": "A 5-week-old boy has had projectile, non-bilious vomiting for six days. He has dry mucous membranes and a sunken fontanelle. Ultrasound confirms pyloric stenosis. A blood gas shows a metabolic alkalosis with low chloride and low potassium.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Correct fluids and electrolytes",
+     "role": "key",
+     "rows": [
+      23,
+      28
+     ]
+    },
+    {
+     "t": "Immediate open pyloromyotomy",
+     "role": "do not",
+     "rows": [
+      23,
+      26
+     ],
+     "why": "Surgery is the mainstay, but any fluid, electrolyte or acid-base imbalance must be corrected first."
+    },
+    {
+     "t": "Immediate laparoscopic surgery",
+     "role": "do not",
+     "rows": [
+      23,
+      30
+     ],
+     "why": "The approach is acceptable, but not before the imbalance has been corrected."
+    },
+    {
+     "t": "Upper gastrointestinal contrast study",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      18
+     ],
+     "why": "Ultrasound has already confirmed the diagnosis, and this study adds radiation and delay."
+    },
+    {
+     "t": "Reassurance and feeding advice",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      14
+     ],
+     "why": "This suits a happy, thriving baby with reflux, not one with dehydration and pyloric stenosis."
+    }
+   ],
+   "idea": "In infantile hypertrophic pyloric stenosis, any fluid, electrolyte or acid-base imbalance must be corrected before surgery."
+  },
+  {
+   "id": "pyloric-sba-gas",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Why the blood becomes alkaline",
+   "stem": "A 4-week-old girl has had forceful, milky, non-bilious vomiting after every feed for five days. She is hungry straight afterwards. She is lethargic with poor skin turgor. Ultrasound shows a thickened, elongated pylorus.",
+   "task": "Which blood picture is most likely?",
+   "options": [
+    {
+     "t": "Hypochloraemic, hypokalaemic metabolic alkalosis",
+     "role": "key",
+     "rows": [
+      15,
+      16
+     ]
+    },
+    {
+     "t": "Hyperchloraemic, hypokalaemic metabolic acidosis",
+     "role": "do not",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "Loss of hydrochloric acid lowers chloride and causes alkalosis, not acidosis."
+    },
+    {
+     "t": "Hypochloraemic, hyperkalaemic metabolic acidosis",
+     "role": "do not",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "Chloride is low, but potassium is also low and the loss of acid causes alkalosis."
+    },
+    {
+     "t": "Hyperchloraemic, hyperkalaemic metabolic alkalosis",
+     "role": "do not",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "Alkalosis is right, but chloride and potassium are both low."
+    },
+    {
+     "t": "Hypochloraemic, hypokalaemic respiratory alkalosis",
+     "role": "do not",
+     "rows": [
+      15,
+      27
+     ],
+     "why": "The alkalosis is metabolic, and the respiratory response is a raised carbon dioxide."
+    }
+   ],
+   "idea": "The electrolyte disturbance seen in infantile hypertrophic pyloric stenosis is hypochloraemic, hypokalaemic metabolic alkalosis."
+  },
+  {
+   "id": "pyloric-sba-ultrasound",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 6-week-old boy has had worsening projectile vomiting for four days. The vomit is milk without bile. He feeds eagerly and has lost weight. Abdominal examination is normal, with no mass and no visible peristalsis. Blood tests have been sent.",
+   "task": "Which investigation is most appropriate to confirm the diagnosis?",
+   "options": [
+    {
+     "t": "Ultrasound of the pylorus",
+     "role": "key",
+     "rows": [
+      18,
+      20
+     ]
+    },
+    {
+     "t": "Upper gastrointestinal contrast study",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      18
+     ],
+     "why": "This may show a string sign, but it is less favoured because it takes time and exposes the infant to radiation."
+    },
+    {
+     "t": "Repeat palpation for an olive mass",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      18
+     ],
+     "why": "The mass is less commonly found when ultrasound is done early; imaging is the test of choice."
+    },
+    {
+     "t": "Capillary blood gas measurement",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      18
+     ],
+     "why": "This can show a metabolic alkalosis but does not show the thickened pylorus."
+    },
+    {
+     "t": "Observation for a peristaltic wave",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      18
+     ],
+     "why": "A wave can be seen in thin patients, but its absence does not settle the diagnosis."
+    }
+   ],
+   "idea": "The imaging test of choice for infantile hypertrophic pyloric stenosis is ultrasound, because of its high accuracy."
+  },
+  {
+   "id": "pyloric-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why the blood becomes alkaline",
+   "stem": "A 5-week-old girl with pyloric stenosis has vomited after every feed for a week. The vomit contains only milk. Her blood gas shows a raised pH and raised bicarbonate, and her chloride is low.",
+   "task": "What is the main cause of her acid-base disturbance?",
+   "options": [
+    {
+     "t": "Loss of hydrochloric acid",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Loss of lower bowel secretions",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      9
+     ],
+     "why": "The vomit is stomach contents only, because the obstruction is at the gastric outlet."
+    },
+    {
+     "t": "Retention of carbon dioxide",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      16
+     ],
+     "why": "Hypercapnia is the compensation for the alkalosis, not its cause."
+    },
+    {
+     "t": "Excess chloride in the blood",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      16
+     ],
+     "why": "Extra chloride from sodium chloride solution corrects the alkalosis; her chloride is low."
+    },
+    {
+     "t": "Failure of pyloric relaxation",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      16
+     ],
+     "why": "This is thought to contribute to the muscle thickening, not directly to the alkalosis."
+    }
+   ],
+   "idea": "In pyloric stenosis, vomiting stomach contents alone causes metabolic alkalosis because hydrochloric acid made by the gastric mucosa is lost."
+  },
+  {
+   "id": "pyloric-sba-postop",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Surgery and after",
+   "stem": "A 6-week-old boy had a pyloromyotomy yesterday. He has vomited small amounts of milk after two of his feeds today. He is alert and hungry. His abdomen is soft, his observations are normal and his electrolytes are normal.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Continue feeding and observe",
+     "role": "key",
+     "rows": [
+      31
+     ]
+    },
+    {
+     "t": "Return to theatre for repeat surgery",
+     "role": "do not",
+     "rows": [
+      31,
+      33
+     ],
+     "why": "Vomiting is common in the first few days and usually resolves; recurrence is rare."
+    },
+    {
+     "t": "Arrange an upper gastrointestinal contrast study",
+     "role": "do not",
+     "rows": [
+      22,
+      31
+     ],
+     "why": "Early vomiting is expected, and this study exposes him to radiation."
+    },
+    {
+     "t": "Arrange an ultrasound of the pylorus",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      31
+     ],
+     "why": "Ultrasound is for making the diagnosis; vomiting in the first few days usually resolves."
+    },
+    {
+     "t": "Start extra intravenous sodium chloride",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      31
+     ],
+     "why": "This corrects alkalosis before surgery; his electrolytes are normal."
+    }
+   ],
+   "idea": "After pyloromyotomy, vomiting is the most common complication in the first few days and usually resolves as feeding continues."
+  },
+  {
+   "id": "pyloric-sba-breathing",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Correct the fluids first",
+   "stem": "A 4-week-old boy with pyloric stenosis is listed for pyloromyotomy this afternoon. His repeat blood gas still shows a marked metabolic alkalosis. The anaesthetist asks for the operation to be delayed until this is corrected.",
+   "task": "Which risk does this delay mainly reduce?",
+   "options": [
+    {
+     "t": "Respiratory depression",
+     "role": "key",
+     "rows": [
+      26,
+      27
+     ]
+    },
+    {
+     "t": "Mucosal perforation",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      26
+     ],
+     "why": "This is a surgical complication, with a higher risk in laparoscopic surgery."
+    },
+    {
+     "t": "Incomplete pyloromyotomy",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      26
+     ],
+     "why": "This relates to the operation itself, not to the blood gas."
+    },
+    {
+     "t": "Recurrent stenosis",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      26
+     ],
+     "why": "Recurrence after successful surgery is rare and is not the reason for the delay."
+    },
+    {
+     "t": "Gastric outlet obstruction",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      26
+     ],
+     "why": "The thickened pylorus causes this, and surgery relieves it."
+    }
+   ],
+   "idea": "Uncorrected alkalosis in an infant with hypertrophic pyloric stenosis can impair breathing around the time of surgery."
+  }
+ ]
+}

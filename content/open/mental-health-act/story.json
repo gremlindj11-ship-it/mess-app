@@ -1,0 +1,223 @@
+{
+  "topic": "Mental Health Act",
+  "shape": "comparison",
+  "writer": "claude",
+  "from": "UK legislation",
+  "covers": "It covers sections 2, 3, 4, 5, 135, 136, 17 and 117 of the 1983 Act as it stands now, in England and Wales.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Each section answers the same questions: who can hold this person, on what grounds, and for how long. Sections 2 and 3, the longest here, need two doctors to recommend them.",
+  "idea_rows": [
+    3,
+    8,
+    12
+  ],
+  "predict": {
+    "q": "Staff think a patient on a ward needs to be detained, and no doctor can come straight away. Can a nurse stop the patient leaving?",
+    "opts": [
+      "No, only a doctor can",
+      "Yes, for a short time",
+      "Yes, for as long as needed"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "Under section 5(4), a nurse of the prescribed class can hold an in-patient being treated for mental disorder for up to six hours.",
+    "rows": [
+      12
+    ]
+  },
+  "explain": {
+    "q": "Why is a nurse's holding power so much shorter than a section 2?",
+    "check": [
+      "Section 5(4) ends after six hours, or when a doctor or clinician able to make the section 5(2) report arrives",
+      "Section 2 needs written recommendations from two registered medical practitioners"
+    ],
+    "rows": [
+      12,
+      3
+    ]
+  },
+  "steps": [
+    {
+      "h": "Planned detention",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Section 2 grounds: a mental disorder that warrants detention in hospital for assessment, and detention for the person's own health or safety or to protect others."
+        },
+        {
+          "row": 5,
+          "short": "Section 3 grounds: the disorder makes hospital treatment appropriate, and the treatment is necessary, available, and cannot be given without detention (more in the full wording)."
+        },
+        {
+          "row": 3,
+          "short": "Section 2 needs written recommendations from two registered medical practitioners."
+        },
+        {
+          "row": 6,
+          "short": "Section 3 also needs written recommendations from two registered medical practitioners."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "Section 2 of the Mental Health Act 1983 allows admission for assessment, for up to 28 days."
+        },
+        {
+          "row": 7,
+          "short": "Section 3 lasts up to six months. It can be renewed for a further six months, and then for a year at a time."
+        }
+      ],
+      "table": {
+        "cap": "Section 2 and section 3",
+        "head": [
+          "",
+          "Section 2",
+          "Section 3"
+        ],
+        "rows": [
+          [
+            "What for?",
+            "Assessment",
+            "Treatment"
+          ],
+          [
+            "Lasts up to",
+            "28 days",
+            "Six months, and can be renewed"
+          ]
+        ],
+        "claims": [
+          4,
+          5,
+          7
+        ],
+        "rule": "Section 2 is for assessment. Section 3 is for treatment that needs detention."
+      }
+    },
+    {
+      "h": "Already on a ward",
+      "bridge": "Two medical recommendations take time, and a patient may be walking out now.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Section 5(2): the doctor or approved clinician in charge can hold an in-patient for 72 hours, by a written report that an application ought to be made."
+        },
+        {
+          "row": 12,
+          "short": "Section 5(4): a nurse of the prescribed class can hold an in-patient being treated for mental disorder for six hours, or until someone who can make the 5(2) report arrives."
+        },
+        {
+          "row": 11,
+          "short": "The clinician in charge may name one person, and only one, to use section 5(2) in their absence."
+        }
+      ]
+    },
+    {
+      "h": "In an emergency outside",
+      "bridge": "The same problem of time comes up for someone who is not in hospital.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Section 4: in a case of urgent necessity, emergency admission for assessment can go ahead on one medical recommendation."
+        },
+        {
+          "row": 9,
+          "short": "Section 4 ends after 72 hours, unless the second medical recommendation for section 2 is given and received in that time."
+        }
+      ]
+    },
+    {
+      "h": "When the police are involved",
+      "bridge": "Some people first come to notice in the street or behind a locked door.",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Section 136: a constable may take someone who appears to have a mental disorder, and to need immediate care or control, to a place of safety, or keep them there."
+        },
+        {
+          "row": 14,
+          "short": "Section 136 cannot be used in a house, flat or room where that person or anyone else lives."
+        },
+        {
+          "row": 17,
+          "short": "Section 135: a justice of the peace may issue a warrant to enter premises, by force if needed, and take the person to a place of safety."
+        },
+        {
+          "row": 16,
+          "short": "Section 136 lasts 24 hours unless extended, so that a doctor can examine the person and an approved mental health professional can interview them."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "Before using section 136, the constable must, if practicable, consult a doctor, a nurse or an approved mental health professional (one more in the full wording)."
+        },
+        {
+          "row": 18,
+          "short": "When a section 135(1) warrant is used, the constable is accompanied by an approved mental health professional and a doctor."
+        }
+      ]
+    },
+    {
+      "h": "Safeguards and leaving",
+      "bridge": "Taking away freedom comes with ways to challenge it, and duties afterwards.",
+      "pts": [
+        {
+          "row": 19,
+          "short": "A detained patient can apply to a tribunal: within 14 days of admission for assessment, or six months of admission for treatment."
+        },
+        {
+          "row": 20,
+          "short": "The responsible clinician, the hospital managers or the nearest relative can discharge a patient detained for assessment or treatment."
+        },
+        {
+          "row": 21,
+          "short": "Section 17: the responsible clinician may grant a detained patient leave, with any conditions they consider necessary."
+        },
+        {
+          "row": 22,
+          "short": "Section 117: health and social services have a duty to arrange after-care for people who were detained under section 3 and have left hospital, until they no longer need it."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Section 2 is for assessment, section 3 for treatment.",
+    "Section 5 holds someone who is already an in-patient.",
+    "Section 136 cannot be used in someone's home."
+  ],
+  "remember_rows": [
+    [
+      4,
+      5
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      14
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The Mental Health Act 2025: most of it is not in force yet, and it will change the grounds for detention"
+    },
+    {
+      "t": "Which treatments can be given without consent"
+    },
+    {
+      "t": "Choosing between this Act and the Mental Capacity Act"
+    },
+    {
+      "t": "Community treatment orders, Scotland and Northern Ireland"
+    }
+  ]
+}

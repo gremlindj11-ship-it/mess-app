@@ -1,0 +1,222 @@
+{
+ "topic": "Ferrous sulfate",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ferr-sba-levodopa",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 73-year-old man with Parkinson's disease was well controlled on co-beneldopa. Three weeks after starting ferrous sulfate he is slower and stiffer. He takes both together at breakfast. He has no infection or constipation, and has missed no doses.",
+   "task": "What best explains the change?",
+   "options": [
+    {
+     "t": "Ferrous sulfate is reducing his levodopa level",
+     "role": "key",
+     "rows": [
+      20,
+      19
+     ]
+    },
+    {
+     "t": "Ferrous sulfate is damaging his dopamine cells",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      20
+     ],
+     "why": "Iron is toxic inside cells in poisoning; here the timing points to an interaction."
+    },
+    {
+     "t": "His iron deficiency has become worse",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      20
+     ],
+     "why": "Ferrous sulfate raises iron levels, and stiffness is not explained by low iron."
+    },
+    {
+     "t": "Raised hepcidin is blocking his levodopa",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      20
+     ],
+     "why": "Hepcidin controls the release of iron into the plasma, not levodopa."
+    },
+    {
+     "t": "Co-beneldopa is reducing his iron level",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "The two may not mix well, but it is levodopa levels that fall and explain his stiffness."
+    }
+   ],
+   "idea": "Ferrous sulfate taken at the same time markedly reduces levels of levodopa."
+  },
+  {
+   "id": "ferr-sba-tea",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Taking it and follow-up",
+   "stem": "A 35-year-old woman with heavy periods has taken ferrous sulfate every morning for a month. Her haemoglobin has hardly changed. She has missed no doses and has no gut symptoms. Coeliac serology is negative. She swallows the tablet with a mug of milky tea.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Take it with water, away from tea and milk",
+     "role": "key",
+     "rows": [
+      18,
+      12
+     ]
+    },
+    {
+     "t": "Take it with an antacid to help absorption",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Antacids may not mix well with ferrous sulfate."
+    },
+    {
+     "t": "Change to the same dose of iron as ferrous fumarate",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      18
+     ],
+     "why": "Another salt works about as well at the same dose; the tea and milk would still be a problem."
+    },
+    {
+     "t": "Take it with a calcium supplement instead",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Calcium supplements may not mix well with ferrous sulfate."
+    },
+    {
+     "t": "Start intravenous iron in hospital now",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      18
+     ],
+     "why": "Injections can be used if tablets do not help, but she has not yet taken the tablets correctly."
+    }
+   ],
+   "idea": "Ferrous sulfate should not be taken at the same time as tea, coffee, milk, dairy products or eggs."
+  },
+  {
+   "id": "ferr-sba-poison",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Overdose",
+   "stem": "A 3-year-old boy was found with his mother's empty ferrous sulfate packet. He has vomited repeatedly and has diarrhoea. He is drowsy, with a heart rate of 170/min and cool peripheries. Venous gas shows a metabolic acidosis. Fluid resuscitation has started.",
+   "task": "Which specific treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Desferrioxamine",
+     "role": "key",
+     "rows": [
+      28,
+      27
+     ]
+    },
+    {
+     "t": "Folinic acid",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This treats methotrexate toxicity; it does not bind iron."
+    },
+    {
+     "t": "Penicillamine",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      28
+     ],
+     "why": "This appears here as a drug whose level falls with iron; the iron poisoning antidote is another drug."
+    },
+    {
+     "t": "Calcium carbonate",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      28
+     ],
+     "why": "Calcium may interfere with iron tablets, but it does not remove iron that is already in the blood."
+    },
+    {
+     "t": "Acetylcysteine",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This is used for paracetamol poisoning; it does not bind iron."
+    }
+   ],
+   "idea": "Desferrioxamine treats acute iron poisoning by binding serum iron into a compound that the kidneys excrete."
+  },
+  {
+   "id": "ferr-sba-ibd",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 29-year-old man with active Crohn's disease has iron deficiency anaemia. After two months of ferrous sulfate taken correctly, his haemoglobin has not risen and he has more abdominal pain. His CRP is raised. He takes no other medicines.",
+   "task": "Which mechanism best explains the poor response?",
+   "options": [
+    {
+     "t": "Raised hepcidin reducing iron absorption",
+     "role": "key",
+     "rows": [
+      6,
+      5
+     ]
+    },
+    {
+     "t": "Low hepcidin increasing iron loss",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "Hepcidin is raised in chronic inflammation, and it reduces release of iron into the plasma."
+    },
+    {
+     "t": "Failure to reduce ferric iron from the tablets",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "The tablets contain ferrous iron, so this step is not needed."
+    },
+    {
+     "t": "Iron toxicity in the mitochondria",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      6
+     ],
+     "why": "This explains harm in poisoning, not a poor response to treatment."
+    },
+    {
+     "t": "Rapid excretion of iron by the kidneys",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      6
+     ],
+     "why": "This follows treatment with desferrioxamine, which he has not had."
+    }
+   ],
+   "idea": "In chronic inflammatory conditions such as inflammatory bowel disease, raised hepcidin may reduce absorption of oral iron."
+  }
+ ]
+}

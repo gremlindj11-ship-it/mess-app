@@ -1,0 +1,330 @@
+{
+ "topic": "Polymyalgia rheumatica",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "polymyal-sba-start",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Prednisolone",
+   "stem": "A 74-year-old woman has had aching and stiffness in both shoulders and hips for four weeks. She struggles to turn over in bed, and it takes over an hour each morning to loosen up. She has no headache, jaw pain or visual change. ESR and CRP are raised. Rheumatoid factor, anti-CCP antibodies and thyroid function are normal, and there is no sign of infection or cancer.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Moderate-dose prednisolone",
+     "role": "key",
+     "rows": [
+      8,
+      29
+     ]
+    },
+    {
+     "t": "High-dose prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      37
+     ],
+     "why": "This is the first stage for giant cell arteritis; she has no features of it."
+    },
+    {
+     "t": "Weekly methotrexate alone",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      8
+     ],
+     "why": "This may help with frequent relapses or no response to steroids; she has had no treatment yet."
+    },
+    {
+     "t": "Levothyroxine",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      8
+     ],
+     "why": "An underactive thyroid can cause muscle pain, but her thyroid function is normal."
+    },
+    {
+     "t": "Intravenous antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      8
+     ],
+     "why": "Infection can mimic this condition, but there is no sign of it."
+    }
+   ],
+   "idea": "The main treatment for polymyalgia rheumatica is prednisolone, often starting at a moderate dose that is gradually reduced."
+  },
+  {
+   "id": "polymyal-sba-gca",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Giant cell arteritis: the emergency",
+   "stem": "A 76-year-old man has taken low-dose prednisolone for polymyalgia rheumatica for five months. For three days he has had a new headache over his right temple, and his jaw aches when he chews. This morning the vision in his right eye went dim for ten minutes and then returned.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "High-dose steroid now and same-day eye review",
+     "role": "key",
+     "rows": [
+      39,
+      40,
+      41
+     ]
+    },
+    {
+     "t": "High-dose steroid once a biopsy confirms it",
+     "role": "do not",
+     "rows": [
+      39
+     ],
+     "why": "Treatment is started before confirmation because of the risk of vision loss."
+    },
+    {
+     "t": "Temporal artery ultrasound in two weeks",
+     "role": "do not",
+     "rows": [
+      37,
+      12
+     ],
+     "why": "Ultrasound can help to confirm it, but waiting risks stroke or blindness."
+    },
+    {
+     "t": "Methotrexate added to his current dose",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      39
+     ],
+     "why": "This may help frequent relapses of polymyalgia rheumatica; it does not replace urgent steroids here."
+    },
+    {
+     "t": "Routine eye clinic referral this month",
+     "role": "do not",
+     "rows": [
+      40
+     ],
+     "why": "Suspected temporal arteritis with vision problems needs a same-day eye appointment."
+    }
+   ],
+   "idea": "Steroids for giant cell arteritis are started before it is confirmed, and vision problems need a same-day appointment with an eye specialist."
+  },
+  {
+   "id": "polymyal-sba-stopping",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Taking steroids safely",
+   "stem": "A 70-year-old woman has taken prednisolone for polymyalgia rheumatica for eight months. She has no pain or stiffness, and her ESR and CRP are normal. She has gained weight and tells her GP she plans to throw the tablets away tonight.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Reduce the dose gradually",
+     "role": "key",
+     "rows": [
+      29,
+      31
+     ]
+    },
+    {
+     "t": "Stop, because she has no symptoms",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "Stopping steroids suddenly can make a person very unwell."
+    },
+    {
+     "t": "Stop, because her ESR is normal",
+     "role": "do not",
+     "rows": [
+      31,
+      21
+     ],
+     "why": "Normal markers do not make it safe to stop steroids suddenly."
+    },
+    {
+     "t": "Change to methotrexate tonight",
+     "role": "do not",
+     "rows": [
+      31,
+      36
+     ],
+     "why": "This may help frequent relapses, and a sudden switch would still stop the steroid at once."
+    },
+    {
+     "t": "Stay on the same dose for life",
+     "role": "do not",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "The dose is usually reduced gradually when symptoms are well controlled."
+    }
+   ],
+   "idea": "Prednisolone should be reduced gradually and not stopped suddenly unless a doctor says it is safe."
+  },
+  {
+   "id": "polymyal-sba-ra",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Blood tests and mimics",
+   "stem": "A 72-year-old woman has had stiff, painful shoulders for ten weeks. Over the last month her wrists and knuckles have also become swollen on both sides. ESR and CRP are raised. Thyroid function and blood cultures are normal. Anti-CCP antibodies are strongly positive. She has no headache or visual symptoms.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Late-onset rheumatoid arthritis",
+     "role": "key",
+     "rows": [
+      24,
+      26
+     ]
+    },
+    {
+     "t": "Polymyalgia rheumatica",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      24
+     ],
+     "why": "This gives shoulder, neck and hip stiffness; positive anti-CCP antibodies point to rheumatoid arthritis, which must be ruled out first."
+    },
+    {
+     "t": "Giant cell arteritis",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "This is suspected with headache, scalp tenderness, jaw claudication or visual disturbance; she has none."
+    },
+    {
+     "t": "Underactive thyroid gland",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This can cause muscle pain, but her thyroid function is normal."
+    },
+    {
+     "t": "Bloodstream infection",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "Infection can mimic polymyalgia rheumatica, but her blood cultures are normal."
+    }
+   ],
+   "idea": "Late-onset rheumatoid arthritis can mimic polymyalgia rheumatica, and anti-CCP antibodies may be checked to rule it out."
+  },
+  {
+   "id": "polymyal-sba-esr",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Blood tests and mimics",
+   "stem": "A 69-year-old man has had pain and stiffness in both shoulders and hips for three weeks, worst on waking and easier by late morning. Examination shows painful shoulder movement on both sides. CRP is 48 mg/L (normal below 5) and ESR is within the normal range.",
+   "task": "What is the best interpretation of his blood tests?",
+   "options": [
+    {
+     "t": "They still fit polymyalgia rheumatica",
+     "role": "key",
+     "rows": [
+      22,
+      18
+     ]
+    },
+    {
+     "t": "The ESR excludes polymyalgia rheumatica",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "The diagnosis is unlikely when both are normal; ESR alone may be normal while CRP is raised."
+    },
+    {
+     "t": "The CRP proves polymyalgia rheumatica",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Inflammation is a feature of many conditions, so a high level does not prove it."
+    },
+    {
+     "t": "The CRP confirms giant cell arteritis",
+     "role": "do not",
+     "rows": [
+      37,
+      23
+     ],
+     "why": "This is suspected from head, jaw or visual symptoms and confirmed by biopsy or ultrasound."
+    },
+    {
+     "t": "The ESR excludes any inflammatory disease",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "His raised CRP shows inflammation despite the normal ESR."
+    }
+   ],
+   "idea": "ESR may be normal while CRP is raised in polymyalgia rheumatica, which is why both are usually done together."
+  },
+  {
+   "id": "polymyal-sba-relapse",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Prednisolone",
+   "stem": "A 71-year-old woman with polymyalgia rheumatica has had her third relapse in a year. Each time her shoulder and hip stiffness returns when the prednisolone dose is lowered. She now has high blood pressure and has gained 8 kg. She has no headache, jaw pain or visual change, and thyroid function and tests for rheumatoid arthritis are normal.",
+   "task": "Which change to treatment is most appropriate to consider?",
+   "options": [
+    {
+     "t": "Adding methotrexate",
+     "role": "key",
+     "rows": [
+      36
+     ]
+    },
+    {
+     "t": "Stopping prednisolone today",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "Stopping steroids suddenly can make a person very unwell."
+    },
+    {
+     "t": "Long-term high-dose prednisolone",
+     "role": "do not",
+     "rows": [
+      32,
+      41
+     ],
+     "why": "A high dose is used first in giant cell arteritis; she already has steroid side effects."
+    },
+    {
+     "t": "Adding levothyroxine",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      36
+     ],
+     "why": "Thyroid disease can cause muscle pain, but her thyroid function is normal."
+    },
+    {
+     "t": "Waiting for it to settle untreated",
+     "role": "do not",
+     "rows": [
+      30,
+      36
+     ],
+     "why": "It often improves after a long course of treatment, but she has active symptoms and frequent relapses."
+    }
+   ],
+   "idea": "An immunosuppressant such as methotrexate may help people with polymyalgia rheumatica who have frequent relapses."
+  }
+ ]
+}

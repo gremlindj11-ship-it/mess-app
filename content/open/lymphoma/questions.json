@@ -1,0 +1,321 @@
+{
+ "topic": "Lymphoma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "lymph-sba-biopsy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Getting tissue and staging",
+   "stem": "A 62-year-old man has had a painless lump in his right groin for two months, with drenching night sweats. A 3 cm rubbery lymph node is palpable. Fine needle aspiration shows atypical lymphocytes, and non-Hodgkin lymphoma is suspected.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Excision biopsy of the node",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Repeat fine needle aspiration",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Aspirate cytology cannot be the first-choice method, because classification needs tissue structure."
+    },
+    {
+     "t": "PET scan of the whole body",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Scans show how far lymphoma has spread, once tissue has made the diagnosis."
+    },
+    {
+     "t": "Bone marrow biopsy",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is part of staging after the diagnosis."
+    },
+    {
+     "t": "Blood tests with review in a month",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Blood tests can add information after diagnosis; they do not replace tissue."
+    }
+   ],
+   "idea": "In non-Hodgkin lymphoma, an incisional or excisional biopsy is always recommended."
+  },
+  {
+   "id": "lymph-sba-type",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Two families of lymphoma",
+   "stem": "A 23-year-old woman has a firm, rubbery lump in her neck, itching and night sweats. A chest X-ray shows a mediastinal mass. A lymph node biopsy shows scattered giant, multinucleated cells that are positive for CD30, surrounded by many inflammatory cells.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Classical Hodgkin lymphoma",
+     "role": "key",
+     "rows": [
+      5,
+      6
+     ]
+    },
+    {
+     "t": "Nodular lymphocyte predominant Hodgkin lymphoma",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Its malignant popcorn cells carry CD20 and lack CD30."
+    },
+    {
+     "t": "Follicular lymphoma",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      10
+     ],
+     "why": "This is an indolent lymphoma of germinal centre B cells, without Reed-Sternberg cells as its hallmark."
+    },
+    {
+     "t": "Burkitt lymphoma",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This has a \"starry sky\" pattern and frequent MYC translocations."
+    },
+    {
+     "t": "Diffuse large B-cell lymphoma",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      5
+     ],
+     "why": "This is the most common non-Hodgkin subtype; giant multinucleated cells among inflammation point to Hodgkin lymphoma."
+    }
+   ],
+   "idea": "Hodgkin lymphoma is characterised by Hodgkin cells and giant, multinucleated Reed-Sternberg cells surrounded by inflammation."
+  },
+  {
+   "id": "lymph-sba-tls",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Emergencies and late effects",
+   "stem": "A 19-year-old man with Burkitt lymphoma and a bulky abdominal mass is due to start chemotherapy tomorrow. His uric acid and lactate dehydrogenase are raised and his kidney function is normal. The team judges that he is at high risk of tumour lysis syndrome.",
+   "task": "What is the most appropriate prevention?",
+   "options": [
+    {
+     "t": "Intravenous hydration with rasburicase",
+     "role": "key",
+     "rows": [
+      40,
+      37
+     ]
+    },
+    {
+     "t": "Intravenous hydration with allopurinol",
+     "role": "elsewhere",
+     "rows": [
+      40
+     ],
+     "why": "Allopurinol is for patients at low to medium risk."
+    },
+    {
+     "t": "Rasburicase without extra hydration",
+     "role": "do not",
+     "rows": [
+      40
+     ],
+     "why": "High-volume intravenous hydration is part of prevention and starts before therapy."
+    },
+    {
+     "t": "Allopurinol without extra hydration",
+     "role": "do not",
+     "rows": [
+      40
+     ],
+     "why": "He is at high risk, and hydration is also needed."
+    },
+    {
+     "t": "Hydration once uric acid has crystallised",
+     "role": "do not",
+     "rows": [
+      39,
+      40
+     ],
+     "why": "Crystals in the tubules can block them; hydration starts before therapy to prevent this."
+    }
+   ],
+   "idea": "Prevention of tumour lysis syndrome is high-volume intravenous hydration, with rasburicase in patients at high risk."
+  },
+  {
+   "id": "lymph-sba-mediast",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Emergencies and late effects",
+   "stem": "A 21-year-old man with suspected Hodgkin lymphoma has a large mediastinal mass. He sleeps upright because he is breathless lying flat, and his face is swollen in the mornings. A node biopsy under sedation is planned for today.",
+   "task": "Which risk is of most immediate concern?",
+   "options": [
+    {
+     "t": "Rapid respiratory compromise",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Tumour lysis syndrome",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      40
+     ],
+     "why": "This is mostly linked to aggressive non-Hodgkin lymphoma and acute leukaemia, usually around chemotherapy."
+    },
+    {
+     "t": "Pulmonary toxicity from bleomycin",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "Bleomycin can harm the lungs, but he has not started treatment."
+    },
+    {
+     "t": "Loss of fertility",
+     "role": "elsewhere",
+     "rows": [
+      46
+     ],
+     "why": "Some treatments affect fertility; this is discussed before treatment, but it is not the danger of sedation."
+    },
+    {
+     "t": "A second cancer",
+     "role": "elsewhere",
+     "rows": [
+      42
+     ],
+     "why": "This is a risk in long-term survivors after treatment."
+    }
+   ],
+   "idea": "People with Hodgkin lymphoma and a mediastinal mass are at risk of rapid respiratory compromise, particularly if sedated."
+  },
+  {
+   "id": "lymph-sba-watch",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating non-Hodgkin lymphoma",
+   "stem": "A 67-year-old woman has a small painless lump in her armpit. Excision biopsy shows low grade follicular lymphoma. Staging shows several small nodes above and below the diaphragm. She feels well and her blood count is normal.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Regular monitoring with treatment delayed",
+     "role": "key",
+     "rows": [
+      35,
+      7
+     ]
+    },
+    {
+     "t": "Prompt R-CHOP chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      33
+     ],
+     "why": "This is a first-line option in fit patients with diffuse large B-cell lymphoma, which is aggressive."
+    },
+    {
+     "t": "Prompt ABVD chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "ABVD is used for Hodgkin lymphoma."
+    },
+    {
+     "t": "Stem cell transplant",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "This is an option when lymphoma comes back after treatment."
+    },
+    {
+     "t": "Intravenous hydration and rasburicase",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      37
+     ],
+     "why": "This prevents tumour lysis in patients at high risk before treatment of aggressive disease."
+    }
+   ],
+   "idea": "In slow-growing non-Hodgkin lymphoma, treatment can sometimes be delayed if there are no symptoms."
+  },
+  {
+   "id": "lymph-sba-bleo",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treating Hodgkin lymphoma",
+   "stem": "A 34-year-old man with stage III Hodgkin lymphoma has had two cycles of ABVD. His interval PET scan shows a good response. He has mild asthma, and the team wants to lower his risk of lung damage from the remaining cycles.",
+   "task": "Which medicine is most appropriate to leave out?",
+   "options": [
+    {
+     "t": "Bleomycin",
+     "role": "key",
+     "rows": [
+      31,
+      29
+     ]
+    },
+    {
+     "t": "Doxorubicin",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      31
+     ],
+     "why": "This is part of the treatment that continued in patients with a good interval scan."
+    },
+    {
+     "t": "Vinblastine",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      31
+     ],
+     "why": "This is part of the treatment that continued in patients with a good interval scan."
+    },
+    {
+     "t": "Dacarbazine",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      31
+     ],
+     "why": "This is part of the treatment that continued in patients with a good interval scan."
+    },
+    {
+     "t": "Rituximab",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      29
+     ],
+     "why": "This is part of R-CHOP for diffuse large B-cell lymphoma; it is not in ABVD."
+    }
+   ],
+   "idea": "In advanced Hodgkin lymphoma with a good interval PET scan, removing bleomycin markedly reduced pulmonary toxicity."
+  }
+ ]
+}

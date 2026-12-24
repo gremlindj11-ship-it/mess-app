@@ -1,0 +1,333 @@
+{
+ "topic": "Pre-eclampsia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "preecl-sba-asthma",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Lowering blood pressure",
+   "stem": "A 31-year-old woman who is 34 weeks pregnant has a headache. Her blood pressure is 168/112 mmHg on repeated readings and a urine dipstick shows protein +++. Her booking blood pressure was normal. She has asthma, with two hospital admissions in the past year.",
+   "task": "What is the most appropriate medicine to lower her blood pressure?",
+   "options": [
+    {
+     "t": "Nifedipine",
+     "role": "key",
+     "rows": [
+      30,
+      32,
+      33
+     ]
+    },
+    {
+     "t": "Labetalol",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      30
+     ],
+     "why": "It is considered safe in pregnancy, but other medicines should be considered when the patient has asthma."
+    },
+    {
+     "t": "Ramipril",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "ACE inhibitors are contraindicated because they may be toxic to the fetus."
+    },
+    {
+     "t": "Losartan",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "Angiotensin receptor antagonists are contraindicated because they may be toxic to the fetus."
+    },
+    {
+     "t": "Magnesium sulfate",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      33
+     ],
+     "why": "It is used to prevent seizures; severe hypertension needs an antihypertensive medicine."
+    }
+   ],
+   "idea": "In pre-eclampsia with asthma, medicines other than labetalol should be considered; nifedipine is among those considered safe in pregnancy."
+  },
+  {
+   "id": "preecl-sba-magtox",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Seizures and timing of birth",
+   "stem": "A 28-year-old woman with severe pre-eclampsia is receiving an intravenous infusion to prevent seizures. Four hours later she is drowsy, her knee reflexes have gone and her respiratory rate is 8 breaths per minute. Urine output has fallen. The infusion is stopped.",
+   "task": "Which medicine should be given now?",
+   "options": [
+    {
+     "t": "Calcium gluconate",
+     "role": "key",
+     "rows": [
+      37,
+      36
+     ]
+    },
+    {
+     "t": "Diazepam",
+     "role": "do not",
+     "rows": [
+      35,
+      36
+     ],
+     "why": "This is an anticonvulsant; the picture is magnesium toxicity, not a seizure."
+    },
+    {
+     "t": "Phenytoin",
+     "role": "do not",
+     "rows": [
+      35,
+      36
+     ],
+     "why": "This is an anticonvulsant that is less effective than magnesium and does not reverse its toxicity."
+    },
+    {
+     "t": "Labetalol",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      36
+     ],
+     "why": "This lowers blood pressure; lost reflexes and slow breathing point to magnesium toxicity."
+    },
+    {
+     "t": "Methyldopa",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      36
+     ],
+     "why": "This lowers blood pressure; it is not an antidote to magnesium."
+    }
+   ],
+   "idea": "Calcium gluconate can be given as the antidote to magnesium toxicity, which causes loss of the patellar reflex and then respiratory depression."
+  },
+  {
+   "id": "preecl-sba-gesthtn",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A 26-year-old woman in her first pregnancy attends a routine appointment at 31 weeks. Her blood pressure is 146/94 mmHg, and similar when repeated later that day. It was 112/70 mmHg at booking. She feels well and has mild ankle swelling. Urine shows no protein. Platelets, kidney and liver tests are normal, and fetal growth is normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Gestational hypertension",
+     "role": "key",
+     "rows": [
+      16,
+      17
+     ]
+    },
+    {
+     "t": "Pre-eclampsia",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      16,
+      17
+     ],
+     "why": "This needs proteinuria, organ dysfunction or uteroplacental dysfunction as well; swelling is not essential to it and is often normal."
+    },
+    {
+     "t": "Eclampsia",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is a seizure in a woman with pre-eclampsia, and she has had none."
+    },
+    {
+     "t": "HELLP syndrome",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This means haemolysis, elevated liver enzymes and low platelets; her blood tests are normal."
+    },
+    {
+     "t": "Normal pregnancy change",
+     "role": "do not",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "The swelling may be normal, but newly raised blood pressure is not explained by normal pregnancy."
+    }
+   ],
+   "idea": "New high blood pressure alone, in a pregnant woman whose pressure was normal before, is gestational hypertension."
+  },
+  {
+   "id": "preecl-sba-eclampsia",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Seizures and timing of birth",
+   "stem": "A 35-year-old woman has a generalised seizure at home five days after giving birth. She had complained of a headache and flashing lights that morning. In hospital her blood pressure is 172/110 mmHg and her urine contains protein. She has no history of epilepsy. Brain imaging and blood glucose are normal.",
+   "task": "Which medicine is most appropriate to prevent another seizure?",
+   "options": [
+    {
+     "t": "Magnesium sulfate",
+     "role": "key",
+     "rows": [
+      35,
+      25,
+      6
+     ]
+    },
+    {
+     "t": "Diazepam",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "Magnesium sulfate has proved more effective in eclampsia, with fewer side effects."
+    },
+    {
+     "t": "Phenytoin",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "Magnesium sulfate has proved more effective in eclampsia, with fewer side effects."
+    },
+    {
+     "t": "Nifedipine",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      35
+     ],
+     "why": "This treats high blood pressure; it is not the medicine used to prevent eclamptic seizures."
+    },
+    {
+     "t": "Calcium gluconate",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      35
+     ],
+     "why": "This is the antidote if magnesium causes toxicity; it does not prevent seizures."
+    }
+   ],
+   "idea": "Magnesium sulfate prevents recurrent seizures in eclampsia and is more effective than phenytoin and diazepam."
+  },
+  {
+   "id": "preecl-sba-growth",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "It starts in the placenta",
+   "stem": "A 33-year-old woman at 30 weeks has new high blood pressure and proteinuria. Ultrasound shows a baby that is small for its age, with evidence of poor blood flow through the placenta.",
+   "task": "Which change best explains the baby's poor growth?",
+   "options": [
+    {
+     "t": "Failed remodelling of the spiral arteries",
+     "role": "key",
+     "rows": [
+      19,
+      23
+     ]
+    },
+    {
+     "t": "Excessive widening of the spiral arteries",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "The spiral arteries stay narrow and high resistance; widening is what should happen in normal placental development."
+    },
+    {
+     "t": "Deep trophoblast invasion of the arteries",
+     "role": "do not",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "Trophoblast invasion is too shallow in pre-eclampsia, not too deep."
+    },
+    {
+     "t": "Raised free placental growth factor",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "sFlt-1 binds placental growth factor, so less of it reaches its receptors."
+    },
+    {
+     "t": "Overactive vasodilatory pathways",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Vasodilatory pathways are inhibited in pre-eclampsia."
+    }
+   ],
+   "idea": "In pre-eclampsia, the spiral arteries fail to remodel, and the poor uteroplacental circulation can result in fetal growth restriction."
+  },
+  {
+   "id": "preecl-sba-aspirin",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Who is at risk",
+   "stem": "A 34-year-old woman is seen at 9 weeks of pregnancy. She has type 1 diabetes, and her last pregnancy ended with birth at 32 weeks because of severe pre-eclampsia. Her blood pressure today is 118/72 mmHg and her urine is clear.",
+   "task": "What is the most appropriate treatment to lower her risk in this pregnancy?",
+   "options": [
+    {
+     "t": "Daily low-dose aspirin",
+     "role": "key",
+     "rows": [
+      28,
+      13,
+      29
+     ]
+    },
+    {
+     "t": "Daily oral labetalol",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      28
+     ],
+     "why": "This treats hypertension in pregnancy; her blood pressure is normal."
+    },
+    {
+     "t": "Daily oral methyldopa",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      28
+     ],
+     "why": "This treats hypertension in pregnancy; her blood pressure is normal."
+    },
+    {
+     "t": "Magnesium sulfate infusion",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      28
+     ],
+     "why": "This prevents seizures once pre-eclampsia is present; it is not used to prevent the disease."
+    },
+    {
+     "t": "An ACE inhibitor",
+     "role": "do not",
+     "rows": [
+      31,
+      28
+     ],
+     "why": "This is contraindicated in pregnancy because it may be toxic to the fetus."
+    }
+   ],
+   "idea": "In women seen as at high risk of pre-eclampsia, daily low-dose aspirin from early pregnancy is the most effective way to prevent it."
+  }
+ ]
+}
