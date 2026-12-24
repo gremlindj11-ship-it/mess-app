@@ -1,0 +1,137 @@
+{
+  "topic": "Nimodipine",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how nimodipine acts, its use after subarachnoid haemorrhage, routes, low blood pressure, CYP3A4 interactions, monitoring and wrong-route errors.",
+  "not_covered": "The gaps list the conditions that rule it out, the blood pressure at which a dose is held, and dose changes in liver disease.",
+  "idea": "Nimodipine helps prevent delayed cerebral ischaemia after subarachnoid haemorrhage; low blood pressure is its most important adverse effect.",
+  "idea_rows": [
+    5,
+    12
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Nimodipine is a dihydropyridine calcium channel blocker.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It was developed as a vasodilator with specificity for the blood vessels of the brain."
+        },
+        {
+          "row": 4,
+          "short": "Its action is likely to be more complex, and includes neuroprotection and fewer microthrombi."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Nimodipine is used after subarachnoid haemorrhage.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "It is recommended to prevent delayed cerebral ischaemia."
+        },
+        {
+          "row": 7,
+          "short": "Delayed ischaemia is one of the most important causes of a poor long-term outcome."
+        },
+        {
+          "row": 8,
+          "short": "Nimodipine should be given from the beginning."
+        },
+        {
+          "row": 9,
+          "short": "It should be given orally; the intravenous route can be used if the enteral route is impossible."
+        }
+      ]
+    },
+    {
+      "h": "Low blood pressure and why it matters",
+      "bridge": "Low blood pressure is a risk to the injured brain.",
+      "pts": [
+        {
+          "row": 12,
+          "short": "It is the most important adverse effect of nimodipine."
+        },
+        {
+          "row": 13,
+          "short": "Profound hypotension is associated with reduced brain perfusion and may contribute to brain ischaemia."
+        },
+        {
+          "row": 18,
+          "short": "Reducing the dose is also associated with a higher risk of delayed cerebral ischaemia."
+        },
+        {
+          "row": 22,
+          "short": "One intravenous preparation contains ethanol, which irritates blood vessels and is potentially harmful to the liver."
+        }
+      ]
+    },
+    {
+      "h": "Interactions and errors",
+      "bridge": "The level of nimodipine in the blood varies widely.",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Medicines that induce or inhibit the enzyme that breaks it down can lower or raise its concentration."
+        },
+        {
+          "row": 20,
+          "short": "Oral bioavailability is low and variable, and feeding interferes with absorption."
+        },
+        {
+          "row": 23,
+          "short": "Deaths have followed injection of the liquid from oral capsules into a vein."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and response",
+      "bridge": "Blood pressure is the main thing to watch.",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Continuous monitoring is recommended in patients with poor-grade haemorrhage."
+        },
+        {
+          "row": 16,
+          "short": "Low blood pressure may need vasopressors, fluids or a lower dose."
+        },
+        {
+          "row": 17,
+          "short": "If hypotension persists despite catecholamines, nimodipine should be reduced or paused."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Subarachnoid haemorrhage",
+          "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Nimodipine is given to prevent delayed cerebral ischaemia.",
+    "Low blood pressure is its most important adverse effect.",
+    "Liquid from oral capsules has caused deaths when injected into a vein."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which conditions rule nimodipine out"
+    },
+    {
+      "t": "The blood pressure at which a dose is held"
+    },
+    {
+      "t": "Dose changes in liver disease"
+    }
+  ]
+}

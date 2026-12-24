@@ -1,0 +1,274 @@
+{
+ "topic": "Immune thrombocytopenia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "itp-sba-child",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Who needs treatment",
+   "stem": "A 4-year-old boy has had bruises and a petechial rash on his legs for two days. He had a cold two weeks ago. He is playing happily, with no nosebleeds or other bleeding. There is no lymphadenopathy or organomegaly. Platelets are 14 × 10⁹/L; haemoglobin, white cells and blood film are otherwise normal.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Watching and waiting",
+     "role": "key",
+     "rows": [
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "t": "Intravenous immunoglobulin",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      21
+     ],
+     "why": "This is chosen mainly for severe bleeding, and his is limited to the skin."
+    },
+    {
+     "t": "Platelet transfusion",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      21
+     ],
+     "why": "This is part of treatment for life-threatening bleeding; a low count alone is not a reason to treat."
+    },
+    {
+     "t": "Prednisolone for three months",
+     "role": "do not",
+     "rows": [
+      16,
+      19
+     ],
+     "why": "Most children do not need treatment, and prolonged courses are not recommended."
+    },
+    {
+     "t": "Referral for splenectomy",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "This is for disease that resists or relapses after corticosteroids; in children ITP usually settles."
+    }
+   ],
+   "idea": "Children with ITP and mild bleeding may be managed by watching and waiting; a low platelet count alone is not a reason to treat."
+  },
+  {
+   "id": "itp-sba-adult",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating adults",
+   "stem": "A 38-year-old woman has had gum bleeding and widespread bruising for a week. She takes no medicines. Examination shows petechiae and no splenomegaly. Platelets are 11 × 10⁹/L, with normal haemoglobin, white cells and blood film. HIV and hepatitis serology are negative. She is haemodynamically stable.",
+   "task": "What is the most appropriate first treatment?",
+   "options": [
+    {
+     "t": "Prednisolone",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Eltrombopag",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      15
+     ],
+     "why": "This is an option when initial treatment fails."
+    },
+    {
+     "t": "Rituximab",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      15
+     ],
+     "why": "This is an option when initial treatment fails."
+    },
+    {
+     "t": "Splenectomy",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      15
+     ],
+     "why": "This is for disease that resists or relapses after corticosteroids, and most guidelines advise delaying it."
+    },
+    {
+     "t": "Platelet transfusion alone",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      15
+     ],
+     "why": "Platelets are given with immunoglobulin and corticosteroids when bleeding is life-threatening."
+    }
+   ],
+   "idea": "Corticosteroids are the cornerstone of initial treatment for adults with ITP."
+  },
+  {
+   "id": "itp-sba-emerg",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treating adults",
+   "stem": "A 61-year-old man with known ITP is brought to the emergency department after a sudden severe headache. He is drowsy. CT shows intracranial haemorrhage. Platelets are 6 × 10⁹/L. He takes no anticoagulants.",
+   "task": "Alongside supportive care, which treatment should be given?",
+   "options": [
+    {
+     "t": "Immunoglobulin, corticosteroids and platelets",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Oral prednisolone with early review",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      18
+     ],
+     "why": "Corticosteroids are first line in stable adults; life-threatening bleeding needs combined intravenous treatment."
+    },
+    {
+     "t": "Immunoglobulin infusion on its own",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "It raises platelets rapidly, but life-threatening bleeding calls for combination treatment."
+    },
+    {
+     "t": "Rituximab with eltrombopag tablets",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      18
+     ],
+     "why": "These are options when initial treatment has failed, not the recommended emergency combination."
+    },
+    {
+     "t": "Splenectomy before any medicines",
+     "role": "do not",
+     "rows": [
+      24,
+      18
+     ],
+     "why": "The recommended emergency treatment is immunoglobulin, corticosteroids and platelets."
+    }
+   ],
+   "idea": "For life-threatening bleeding in ITP, intravenous immunoglobulin, intravenous corticosteroids and platelet transfusion are given together."
+  },
+  {
+   "id": "itp-sba-flag",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A diagnosis of exclusion",
+   "stem": "A 55-year-old man is referred with suspected immune thrombocytopenia after a platelet count of 34 × 10⁹/L was found when he reported easy bruising.",
+   "task": "Which additional finding should most prompt a search for another disease?",
+   "options": [
+    {
+     "t": "A palpable spleen",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Petechiae on both shins",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Petechiae are a common way for ITP to show."
+    },
+    {
+     "t": "Bleeding from the gums",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Mild bleeding of mucous membranes is common in ITP."
+    },
+    {
+     "t": "A normal haemoglobin",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "ITP causes isolated thrombocytopenia, so a normal haemoglobin fits."
+    },
+    {
+     "t": "Normal white cells on the film",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      9
+     ],
+     "why": "ITP causes isolated thrombocytopenia, so normal white cells fit."
+    }
+   ],
+   "idea": "Splenomegaly is unusual in ITP and should be investigated to exclude another disease."
+  },
+  {
+   "id": "itp-sba-splen",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Relapse and splenectomy",
+   "stem": "A 45-year-old woman has had ITP for three years. It relapsed after corticosteroids, rituximab and romiplostim. After discussion she chooses splenectomy, which is planned for next month.",
+   "task": "What should be arranged before the operation?",
+   "options": [
+    {
+     "t": "Vaccines against encapsulated bacteria",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "A further long course of prednisolone",
+     "role": "do not",
+     "rows": [
+      16,
+      25
+     ],
+     "why": "Prolonged corticosteroid courses are not recommended because of adverse effects."
+    },
+    {
+     "t": "Watchful waiting for another year",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Delay is advised early on because some patients recover; hers has relapsed for three years."
+    },
+    {
+     "t": "Repeat rituximab infusions",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Her disease has already relapsed after rituximab."
+    },
+    {
+     "t": "Heparin until the day of surgery",
+     "role": "do not",
+     "rows": [
+      14,
+      5
+     ],
+     "why": "Anticoagulants increase bleeding risk in ITP, and heparin can itself cause low platelets."
+    }
+   ],
+   "idea": "Before splenectomy for ITP, vaccines against Streptococcus pneumoniae, Neisseria meningitidis and Haemophilus influenzae should be given."
+  }
+ ]
+}

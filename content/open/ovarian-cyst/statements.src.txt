@@ -1,0 +1,30 @@
+# Ovarian cyst: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-ovarian-cyst, nhs-ovarian-cyst-causes, nhs-ovarian-cyst-treatment, pmc10309218, pmc10377960, pmc13890391, pmc12419912.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | nhs-ovarian-cyst | b1.s1 | An ovarian cyst | is | a sac of fluid that grows on an ovary.
+2 | mechanism | sometimes | core | nhs-ovarian-cyst-causes | b9+b6.s1 | A functional ovarian cyst | forms when | a follicle does not release its egg, or does not empty and shrink afterwards, and swells instead.
+3 | mechanism | always | core | nhs-ovarian-cyst-causes | b12 | Pathological ovarian cysts | come from | abnormal cell growth, not the menstrual cycle, and can develop before or after the menopause.
+2p,3p | pathophysiology | most | core | nhs-ovarian-cyst | b23+b24+b25 | Functional ovarian cysts | are | the most common type and are usually harmless and short-lived; pathological cysts are much less common.
+4 | pathophysiology | always | core | pmc10377960 | b12.s1-s2 | Endometriomas | are | ovarian or other cysts caused by endometriosis, filled with thick, dark brown fluid ("chocolate cysts").
+4p | pathophysiology | always | core | pmc10377960 | b23.s1-s2 | A mature teratoma, or dermoid cyst, | is | one of the most frequent ovarian tumours and is made only of mature tissues.
+5 | risk factors | usually | core | nhs-ovarian-cyst | b27+b28 | Most ovarian cysts | are benign, but | the few that are cancerous are more common after the menopause.
+6 | clinical features | usually | core | nhs-ovarian-cyst | b1 | Ovarian cysts | are very common and | do not usually cause symptoms.
+7 | clinical features | usually | core | nhs-ovarian-cyst | b8 | An ovarian cyst | usually causes symptoms only if | it ruptures, is very large or twists and blocks the ovary's blood supply.
+7p | clinical features | may | core | nhs-ovarian-cyst | b8+b10+b11+b12+b13+b15 | An ovarian cyst that causes symptoms | may cause | pelvic pain, pain during sex, difficulty emptying the bowels, frequent urination or bloating.
+8,16 | complications | must | core | pmc12419912 | b1.s1-s2 | Ovarian torsion, which is linked with ovaries enlarged by cysts or masses, | is | a gynaecological emergency that can lead to ovarian necrosis if untreated.
+8p | clinical features | most | core | pmc10377960 | b15.s1-s2 | Ovarian torsion | can mimic | urinary or bowel conditions; most young patients have sudden, severe pain low on one side of the abdomen, with a palpable mass or nausea and vomiting.
+8p | risk factors | often | core | pmc10309218 | b80.s6 | Among ovarian cysts and other benign masses, dermoid cysts | are | more associated with torsion.
+9,14 | differential | may | core | pmc13890391 | b24 | Bleeding into a functional ovarian cyst | can cause | sudden pelvic pain, which can mimic ectopic pregnancy or adnexal torsion.
+9p | management | always | core | pmc13890391 | b27+b23.h | In a bleeding ovarian cyst, urgency | depends on | haemodynamic status, falling haemoglobin, the volume of blood in the abdomen and active bleeding, not the cyst's appearance alone.
+10 | investigations | usually | core | nhs-ovarian-cyst | b30 | A suspected ovarian cyst | is usually investigated with | a transvaginal ultrasound scan.
+11 | investigations | usually | core | nhs-ovarian-cyst | b32 | If an ovarian cyst might be cancerous, the doctor | will also arrange | blood tests for ovarian cancer markers.
+11p,17 | investigations | may | core | nhs-ovarian-cyst | b33+b34+b35+b36+b37+b32 | Raised ovarian cancer markers | can also be caused by | endometriosis, pelvic infection, fibroids or a period.
+11p | investigations | always | core | pmc10309218 | b18.s2 | The risk of malignancy index for an ovarian mass | combines | CA-125, menopausal status and an ultrasound score.
+12 | management | usually | core | nhs-ovarian-cyst-treatment | b6+b7+b1 | Watchful waiting | is recommended for most ovarian cysts, and | a scan weeks or months later may check that the cyst has gone.
+12p | management | do not | core | pmc10309218 | b51.s1 | Oral contraceptives | do not affect whether | functional ovarian cysts resolve, although they are widely prescribed for this.
+12p | monitoring | usually | core | nhs-ovarian-cyst | b43 | After the menopause, an ovarian cyst | is usually monitored with | regular ultrasound scans and blood tests, because the risk of ovarian cancer is slightly higher.
+13 | management | may | core | nhs-ovarian-cyst | b44 | Surgery for an ovarian cyst | may be needed if | it is large, causing symptoms or potentially cancerous.
+13p | management | usually | core | nhs-ovarian-cyst-treatment | b19.s1+b16.s1+b20+b1.h | Laparoscopy | is preferred for ovarian cyst removal, but | laparotomy may be recommended for a particularly large or possibly cancerous cyst.
+13p | management | should | core | pmc10309218 | b41+b4 | Adnexal masses with a high risk of malignancy | should ideally be treated in | specialised centres with a multidisciplinary team.
+15 | complications | may | core | pmc10309218 | b4.s1+b4.s5 | Surgery on adnexal masses | can reduce | the ovarian reserve, especially with endometriomas.

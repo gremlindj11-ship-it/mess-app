@@ -1,0 +1,279 @@
+{
+ "topic": "ADHD",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "adhd-sba-before",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Safety",
+   "stem": "A 10-year-old boy has ADHD that still causes serious problems at school and home despite parent training and classroom support. A specialist plans to start methylphenidate. He takes no medicines and his family has no history of heart disease or mental illness.",
+   "task": "Which assessment is most important before the first dose?",
+   "options": [
+    {
+     "t": "Pulse and blood pressure",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Thyroid antibodies",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      28
+     ],
+     "why": "An overactive thyroid may make the drug unsuitable, but nothing suggests thyroid disease; the heart is always assessed."
+    },
+    {
+     "t": "Electroencephalography",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      28
+     ],
+     "why": "Epilepsy is linked to ADHD, but he has no history of seizures."
+    },
+    {
+     "t": "Intraocular pressure",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      28
+     ],
+     "why": "Glaucoma may make the drug unsuitable, but he has no eye symptoms; the heart is always assessed."
+    },
+    {
+     "t": "Liver ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Methylphenidate raises heart rate and blood pressure; the assessment needed is cardiovascular."
+    }
+   ],
+   "idea": "Methylphenidate can raise heart rate and blood pressure, so a cardiovascular assessment is needed before treatment."
+  },
+  {
+   "id": "adhd-sba-girl",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who gets missed",
+   "stem": "A 13-year-old girl has fallen behind since starting secondary school. She daydreams, loses her homework and rarely finishes tasks at home or in class. Teachers have described the same pattern since she was 6. She sits quietly, is sociable, enjoys varied hobbies, sleeps well and has a normal mood.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "ADHD, mainly inattentive",
+     "role": "key",
+     "rows": [
+      13,
+      7,
+      3
+     ]
+    },
+    {
+     "t": "Autism",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      7
+     ],
+     "why": "Autism could be considered, but she is sociable with varied interests and has lifelong inattention."
+    },
+    {
+     "t": "Generalised anxiety disorder",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      34
+     ],
+     "why": "Anxiety can cause similar symptoms, but she has no worry and the pattern dates from early childhood."
+    },
+    {
+     "t": "Depression",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      13
+     ],
+     "why": "ADHD can be mistaken for depression, but her mood is normal and she still enjoys her hobbies."
+    },
+    {
+     "t": "Tourette's syndrome",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      7
+     ],
+     "why": "This can be considered when assessing ADHD, but she has no tics."
+    }
+   ],
+   "idea": "Girls with ADHD more commonly have inattentive symptoms, which can be harder to recognise."
+  },
+  {
+   "id": "adhd-sba-gp",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Support and medicines",
+   "stem": "A 26-year-old man asks his GP to prescribe methylphenidate. He has always been restless and disorganised, struggled at school, and has just lost his third job. He has never been assessed for ADHD. He has a normal mood, drinks little alcohol and takes no medicines.",
+   "task": "What is the most appropriate next step for the GP?",
+   "options": [
+    {
+     "t": "Refer him for specialist ADHD assessment",
+     "role": "key",
+     "rows": [
+      24,
+      19
+     ]
+    },
+    {
+     "t": "Start methylphenidate and review in a month",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "ADHD medicines must be started and monitored by an ADHD specialist."
+    },
+    {
+     "t": "Start atomoxetine and review in a month",
+     "role": "do not",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "It is also an ADHD medicine, so a specialist must start it."
+    },
+    {
+     "t": "Take over prescribing through shared care",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Shared care applies once a specialist has made the diagnosis and started treatment."
+    },
+    {
+     "t": "Start sertraline as a trial of treatment",
+     "role": "do not",
+     "rows": [
+      34,
+      33
+     ],
+     "why": "Adults with ADHD are often first treated for depression, but his mood is normal."
+    }
+   ],
+   "idea": "ADHD medicines must be started and monitored by a specialist, so a GP refers for assessment."
+  },
+  {
+   "id": "adhd-sba-eating",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Safety",
+   "stem": "A 17-year-old girl with ADHD attends a specialist clinic. Behavioural support has not helped enough and a stimulant is being discussed. She was treated for anorexia nervosa two years ago and her weight has only recently recovered. Her heart rate and blood pressure are normal.",
+   "task": "Which effect of methylphenidate is of most concern for her?",
+   "options": [
+    {
+     "t": "Reduced appetite",
+     "role": "key",
+     "rows": [
+      30,
+      31
+     ]
+    },
+    {
+     "t": "Persistent dry mouth",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "This is a common side effect, but her past eating disorder makes loss of appetite the main concern."
+    },
+    {
+     "t": "Headache",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "This is a common side effect, but her past eating disorder makes loss of appetite the main concern."
+    },
+    {
+     "t": "Nervousness",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "This is a common side effect, but her past eating disorder makes loss of appetite the main concern."
+    },
+    {
+     "t": "Insomnia",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "This is a common side effect, but her past eating disorder makes loss of appetite the main concern."
+    }
+   ],
+   "idea": "Decreased appetite is a common side effect of methylphenidate, which may not be suitable after an eating disorder."
+  },
+  {
+   "id": "adhd-sba-young",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Support and medicines",
+   "stem": "A 7-year-old boy has just been diagnosed with ADHD by a paediatrician. He is restless and distracted in class and at home, but is keeping up with his work and has friends. Nothing has been put in place yet. His parents ask what should happen first.",
+   "task": "What is the most appropriate initial management?",
+   "options": [
+    {
+     "t": "Adjustments at home and school",
+     "role": "key",
+     "rows": [
+      20,
+      23,
+      21
+     ]
+    },
+    {
+     "t": "Methylphenidate from a specialist",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "This is usually only recommended when other treatments have not worked, and none has been tried."
+    },
+    {
+     "t": "Atomoxetine from a specialist",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      23
+     ],
+     "why": "This may be used especially when stimulants are unsuitable or have not worked."
+    },
+    {
+     "t": "Methylphenidate from his GP",
+     "role": "do not",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "ADHD medicines must be started by a specialist, and other treatment has not been tried."
+    },
+    {
+     "t": "No help unless he falls behind",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Support at home and school can help a child with ADHD now."
+    }
+   ],
+   "idea": "Support at home and school comes before methylphenidate, which is usually only recommended when other treatments have not worked."
+  }
+ ]
+}

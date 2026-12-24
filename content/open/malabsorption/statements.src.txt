@@ -1,0 +1,32 @@
+# Malabsorption: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc12188380, pmc6854889, nhs-coeliac-disease-symptoms, nhs-coeliac-disease-diagnosis, nhs-lactose-intolerance, nhs-irritable-bowel-syndrome-ibs, pmc11945612.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | pmc12188380 | b1.s1 | Malabsorption | is | the faulty passage of nutrients into the blood and lymph.
+2 | pathophysiology | may | core | pmc12188380 | b1.s2 | Malabsorption | may be caused by | coeliac disease, exocrine pancreatic insufficiency, Crohn's disease, lactase deficiency, small intestinal bacterial overgrowth, autoimmune gastritis or bowel surgery.
+2p | pathophysiology | may | core | pmc12188380 | b21.s5+b44.s1 | Exocrine pancreatic insufficiency (EPI) | can be caused by | chronic pancreatitis, pancreatic cancer, smoking, severe acute pancreatitis or pancreatic surgery.
+3p | pathophysiology | may | core | pmc6854889 | b1.s1 | Bile acid malabsorption | is | an under-recognised cause of chronic diarrhoea.
+3p | pathophysiology | may | extension | pmc6854889 | b7.s2 | One type of bile acid malabsorption | is due to | disease of the ileum, such as Crohn's disease, surgical removal or radiation damage.
+3p | investigations | always | extension | pmc6854889 | b4.s1 | The SeHCAT scan | has | the highest diagnostic accuracy for bile acid malabsorption in a systematic review.
+4p | risk factors | always | core | pmc12188380 | b67.s1 | Overt malabsorption | should not be | put down to normal ageing.
+4p | risk factors | may | core | pmc12188380 | b67.s4 | In older people, medicines and surgery that can cause malabsorption | are | more common.
+5 | clinical features | may | core | nhs-coeliac-disease-symptoms | b4.s2+b5 | Malabsorption | can lead to | stools with abnormally high levels of fat (steatorrhoea), which may be foul-smelling, greasy, frothy and hard to flush away.
+5p | clinical features | may | core | pmc12188380 | b21.s1+b20 | Chronic diarrhoea, weight loss and steatorrhoea | may depend on | how severe exocrine pancreatic insufficiency is.
+6 | clinical features | may | core | pmc12188380 | b93.s1-s2 | People with malabsorption | may develop | micronutrient deficiencies, which depend on the mechanism and the part of the gut affected.
+6p | clinical features | may | core | pmc12188380 | b100 | Folate, which is absorbed in the duodenum and jejunum, | can become deficient in | intestinal malabsorption, for example in coeliac disease, inflammatory bowel disease or after bariatric surgery.
+18p | clinical features | usually | core | pmc12188380 | b104.s1 | Conditions with fat malabsorption, such as coeliac disease, cystic fibrosis and chronic pancreatitis, | are among the most common causes of | vitamin K deficiency.
+18p | pathophysiology | always | core | pmc12188380 | b102.s1+b102.s3 | Fat-soluble vitamins, including vitamin A, | follow | the absorption of lipids in the gut, so supplements may be considered in conditions that cause fat malabsorption.
+7 | clinical features | usually | core | pmc12188380 | b27.s4 | Classic symptoms of malabsorption in children | include | failure to thrive, weight loss and chronic diarrhoea.
+16p,7p | complications | may | core | pmc12188380 | b25.s1 | Sustained malabsorption in a child or adolescent | can have | long-lasting effects on height, head growth and, in severe cases, cognitive skills or immune function.
+8 | investigations | should | core | pmc12188380 | b79.s1 | The first assessment of suspected malabsorption | should include | a detailed history, examination, screening blood tests and, in selected patients, abdominal ultrasound.
+9 | investigations | should | core | pmc12188380 | b1.s6 | In malabsorption with no other obvious explanation, coeliac disease | should always be | looked for.
+9p | investigations | should | core | pmc12188380 | b26.s1 | In children and adolescents with signs of malabsorption, the first test for coeliac disease | is | anti-tissue transglutaminase IgA with total serum IgA.
+17,9p | investigations | must | core | nhs-coeliac-disease-diagnosis | b13 | People being tested for coeliac disease | need to | keep eating foods containing gluten, and should not start a gluten-free diet until a specialist confirms the diagnosis.
+10 | investigations | may | core | pmc12188380 | b44.s3-s4 | For exocrine pancreatic insufficiency (EPI), measuring faecal elastase | is | simple and non-invasive, but it may be falsely positive in watery stools.
+11 | differential | always | core | nhs-lactose-intolerance | b1.s1+b3+b4+b5+b6+b8 | Lactose intolerance | is | having symptoms, such as tummy pain, bloating, wind or diarrhoea, after eating food containing lactose.
+12 | differential | may | core | nhs-irritable-bowel-syndrome-ibs | b1.s1-s2 | Irritable bowel syndrome (IBS) | can cause | stomach cramps, bloating and diarrhoea.
+13 | management | should | core | pmc12188380 | b25.s3 | Treatment of malabsorption | aims to | treat the underlying cause, help the remaining gut to adapt, and replace and monitor missing energy and nutrients.
+14 | management | should | core | pmc12188380 | b88.s1+b88.s3 | People with malabsorption and malnutrition | need | dietetic advice, and oral nutritional supplements are the first step when medical nutrition is needed.
+14p,16p | management | should | core | pmc12188380 | b88.s3+b88.s5 | In malabsorption, parenteral nutrition | should be kept for | patients with intestinal failure.
+16p | complications | may | core | pmc12188380 | b83 | Some people with malabsorption | may develop | intestinal failure, in which the gut cannot meet the body's minimum needs and intravenous supplementation is required.
+15p | management | should | core | pmc11945612 | b1.s2+b9.s1+b10.s6 | In chronic pancreatitis with confirmed exocrine insufficiency, pancreatic enzyme replacement | is indicated and | works best when taken with meals or shortly after them.

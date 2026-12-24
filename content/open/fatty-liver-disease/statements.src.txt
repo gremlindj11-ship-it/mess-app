@@ -1,0 +1,33 @@
+# Fatty liver disease: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-nafld, pmc12306519, pmc11353634.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | nhs-nafld | b1.s1+b2 | Non-alcoholic fatty liver disease, also called metabolic dysfunction-associated steatotic liver disease (MASLD), | is | a common condition in which fat builds up in the liver.
+3 | pathophysiology | may | core | pmc12306519 | b1.s1+b3.s1 | MASLD | can progress from | simple steatosis to steatohepatitis, fibrosis, cirrhosis and hepatocellular carcinoma.
+3 | prognosis | most | core | nhs-nafld | b27+b28 | Most people with non-alcoholic fatty liver disease | have only | the first stage, which does not usually cause problems; a small number progress, and lifestyle changes can help prevent this.
+2 | mechanism | always | core | pmc12306519 | b3.s1-s2 | Key mechanisms in MASLD | include | insulin resistance, an imbalance of hormones from fat tissue, a disturbed gut-liver axis and genetic variants.
+2 | pathophysiology | sometimes | core | pmc12306519 | b15.s1+b15.s3 | Some patients with MASLD | progress to | steatohepatitis (MASH), with lobular inflammation, ballooned hepatocytes and varying fibrosis.
+4 | risk factors | always | core | nhs-nafld | b10+b11+b12+b13+b14+b15+b16 | Non-alcoholic fatty liver disease | is more likely with | excess weight, especially around the waist, poor diet or inactivity, type 2 diabetes, polycystic ovary syndrome, high blood pressure or cholesterol, and older age.
+4 | risk factors | always | core | pmc11353634 | b33.s4 | Obesity and type 2 diabetes | are believed to have | the greatest impact on the development of MASLD.
+5 | clinical features | usually | core | nhs-nafld | b3+b4 | Non-alcoholic fatty liver disease | does not usually cause | symptoms and is usually found when tests are done for another reason.
+5p | clinical features | sometimes | core | nhs-nafld | b4.s1+b5+b6+b7+b8+b9 | Some people with non-alcoholic fatty liver disease | have | marked tiredness, a general unwell feeling, or pain or discomfort under the right ribs.
+6,14 | investigations | should | core | nhs-nafld | b21 | When non-alcoholic fatty liver disease is suspected, alcohol intake | is asked about to | rule out alcohol-related liver disease.
+6 | investigations | usually | core | pmc12306519 | b46.s1-s3 | In MASLD, abdominal ultrasound | is typically | the first scan; it can detect moderate to severe steatosis but is less sensitive for mild fat.
+7,15 | investigations | usually | core | pmc12306519 | b41.s2 | ALT and AST | are typically raised in | MASLD, but alone they lack sensitivity and specificity.
+7 | investigations | should | core | pmc11353634 | b32+b34+b35.s3 | In people at high risk of MASLD, the FIB-4 score | should be used in | primary care to assess the degree of liver fibrosis.
+7p | investigations | always | core | pmc12306519 | b41.s3+b42.s1 | In MASLD, FIB-4, which uses age, AST, ALT and platelet count, | helps separate | patients at low risk of fibrosis from those at high risk.
+7 | investigations | should | core | pmc11353634 | b36+b37.s3 | In people with MASLD, transient elastography | is recommended to | assess fibrosis; liver stiffness cannot stage it precisely but helps rule out advanced fibrosis or cirrhosis.
+8 | investigations | usually | core | pmc12306519 | b50.s1-s2+b51.s1-s2 | In MASLD, liver biopsy, the gold standard for steatohepatitis and staging fibrosis, | is generally reserved for | diagnostic uncertainty, suspected advanced fibrosis or clinical trials.
+17 | prognosis | always | core | pmc12306519 | b18.s1+b18.s4 | Fibrosis stage | is | the strongest histological predictor of liver-related events and death from any cause in MASLD.
+9 | management | always | core | pmc12306519 | b56.s1-s2 | Lifestyle change | is | the cornerstone of MASLD management; weight loss through diet and physical activity reduces steatosis, inflammation and fibrosis.
+9p | management | always | core | pmc12306519 | b56.s1+b57.s1 | In MASLD, exercise, even without weight loss, | reduces | liver fat and improves insulin sensitivity.
+9 | management | should | core | pmc11353634 | b48 | In MASLD, primary care | should offer | support for weight loss, stopping smoking and limiting alcohol.
+9p,11 | management | usually | core | nhs-nafld | b40 | In non-alcoholic fatty liver disease, no treatment beyond lifestyle change | is needed unless | it has progressed and damaged the liver.
+10 | management | should | core | pmc12306519 | b68.s5 | In MASLD, high blood lipids | should be | treated, and statins are considered safe and effective for reducing cardiovascular events.
+10 | complications | always | core | pmc11353634 | b39.s1 | People with MASLD | have | a higher risk of cardiovascular disease, so management should follow a risk assessment.
+10p | monitoring | should | core | pmc12306519 | b69.s2 | In MASLD, regular checks for chronic kidney disease with estimated glomerular filtration rate and urine albumin | are | essential.
+11 | management | should | core | pmc11353634 | b41.s1+b43 | People with MASLD at high risk of advanced disease on FIB-4 or elastography | should be | referred to a specialist for further assessment and treatment.
+11 | management | may | extension | nhs-nafld | b43+b44 | Specialist treatment of non-alcoholic fatty liver disease | may include | pioglitazone or vitamin E, weight-loss medicines or surgery for people with obesity, and a liver transplant in very severe cases.
+12 | monitoring | should | core | nhs-nafld | b41 | People with non-alcoholic fatty liver disease | should have | at least yearly check-ups, with tests every few years.
+13,16 | complications | may | core | pmc12306519 | b36.s1-s2 | Cirrhosis can lead to decompensation, variceal bleeding and hepatocellular carcinoma, but MASLD-related hepatocellular carcinoma | can also arise in | a liver without cirrhosis.
+7,15 | investigations | often | core | pmc6801530 | b39.s2 | Liver function tests | are often normal in | patients with fatty liver, because they are only a crude indicator of abnormal liver function.

@@ -1,0 +1,888 @@
+{
+ "id": "pmc11210496",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC11210496",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11210496/fullTextXML",
+ "doi": "10.3389/fpsyt.2024.1422939",
+ "title": "Omics approaches open new horizons in major depressive disorder: from biomarkers to precision medicine",
+ "authors": "Stolfi F, Abreu H, Sinella R et al",
+ "journal": "Frontiers in Psychiatry",
+ "year": "2024",
+ "updated": "2024-06-13",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribu",
+ "credit": "Stolfi F, Abreu H, Sinella R et al. Omics approaches open new horizons in major depressive disorder: from biomarkers to precision medicine. Frontiers in Psychiatry. 2024. https://doi.org/10.3389/fpsyt.2024.1422939. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-23",
+ "sha256": "8cfa101c37b8b1ddde3feb2c0e2ae44d426660e508444f831e38af48265387f1",
+ "sentences": 334,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Major depressive disorder (MDD) is a recurrent episodic mood disorder that represents the third leading cause of disability worldwide.",
+    "In MDD, several factors can simultaneously contribute to its development, which complicates its diagnosis.",
+    "According to practical guidelines, antidepressants are the first-line treatment for moderate to severe major depressive episodes.",
+    "Traditional treatment strategies often follow a one-size-fits-all approach, resulting in suboptimal outcomes for many patients who fail to experience a response or recovery and develop the so-called “therapy-resistant depression”.",
+    "The high biological and clinical inter-variability within patients and the lack of robust biomarkers hinder the finding of specific therapeutic targets, contributing to the high treatment failure rates.",
+    "In this frame, precision medicine, a paradigm that tailors medical interventions to individual characteristics, would help allocate the most adequate and effective treatment for each patient while minimizing its side effects.",
+    "In particular, multi-omic studies may unveil the intricate interplays between genetic predispositions and exposure to environmental factors through the study of epigenomics, transcriptomics, proteomics, metabolomics, gut microbiomics, and immunomics.",
+    "The integration of the flow of multi-omic information into molecular pathways may produce better outcomes than the current psychopharmacological approach, which targets singular molecular factors mainly related to the monoamine systems, disregarding the complex network of our organism.",
+    "The concept of system biomedicine involves the integration and analysis of enormous datasets generated with different technologies, creating a “patient fingerprint”, which defines the underlying biological mechanisms of every patient.",
+    "This review, centered on precision medicine, explores the integration of multi-omic approaches as clinical tools for prediction in MDD at a single-patient level.",
+    "It investigates how combining the existing technologies used for diagnostic, stratification, prognostic, and treatment-response biomarkers discovery with artificial intelligence can improve the assessment and treatment of MDD."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "Major depressive disorder",
+   "kind": "p",
+   "s": [
+    "Major depressive disorder (MDD) is a common, heterogenous, episodic, and disabling psychopathological condition characterized by a combination of signs and symptoms that negatively impact patients’ productivity and well-being, including cognitive dysfunction, emotional regulation, motor activity, motivation, and possible suicidal ideation (,).",
+    "MDD is the most prevalent psychiatric condition, represents approximately 30% of mental disorders, and affects more than 300 million people worldwide, with 5–17% of the world population suffering from the disorder at least once in their lifetime ().",
+    "In 2019, MDD was the third cause of years lived with disability in the world’s adult population and the World Health Organization (WHO, Geneva, Switzerland) estimates that, by 2030, depression will have become the leading cause of disability worldwide (–).",
+    "Moreover, MDD is associated with high levels of morbidity and mortality: patients often develop comorbid mental conditions, including posttraumatic stress disorder, anxiety disorders, obsessive-compulsive disorder, substance use disorders, and a lifetime risk of a suicide attempt of 31% (,).",
+    "The disorder is also associated with non-psychiatric chronic illnesses, including cardiovascular and cerebrovascular diseases, metabolic disorders like type 2 diabetes mellitus and obesity, and cancer ().",
+    "In relation to the abovementioned comorbidities, patients’ life expectancy is reduced by 7–13 years ().",
+    "In addition to the impact on the people affected, there are economic and social implications, such as the reduction in productivity, higher healthcare costs, and costs incurred by unpaid caregivers (,)."
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "Major depressive disorder",
+   "kind": "p",
+   "s": [
+    "The diagnosis of MDD is based on the assessment of symptoms by the clinician, the self-assessed disease features, and the patient’s lifetime history ().",
+    "The International Classification of Diseases (ICD) (from the 6th to the 11th edition) and the Diagnostic and Statistical Manual (DSM) (from I to V edition) provide a set of criteria for diagnosing a major depressive episode (MDE).",
+    "According to the DSM-5 (), the simultaneous manifestation of at least five of the nine following groups of symptoms over a two-week period is needed: depressed mood; markedly diminished interest or pleasure in activities; reduced ability to think or concentrate, or indecisiveness; feelings of worthlessness, or excessive or inappropriate guilt; recurrent thoughts of death, or suicidal ideation, or suicide attempts or plans; insomnia or hypersomnia; significant change in appetite or weight; psychomotor agitation or retardation; and fatigue or loss of energy ().",
+    "Of these five symptoms, one of the first two must be present ().",
+    "A diagnosis of MDD can be made if an MDE is present or occurred in the patient’s history and is not explained by a concomitant primary psychosis or by a known bipolar disorder ().",
+    "Indeed, the main differential diagnosis to evaluate is bipolar disorder (BD), with approximately 40% of patients with BD initially misdiagnosed with MDD ().",
+    "Therefore, all patients showing symptoms of depression should be screened for BD ()."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "Major depressive disorder",
+   "kind": "p",
+   "s": [
+    "The binary approach proposed in the DSM and ICD defines MDD as absent or present.",
+    "This dichotomic classification has some limitations as it represents a post-hoc construct that reduces information, precision, validity, and reliability of the MDD diagnosis ().",
+    "Further characterization of the disorder is needed to overcome the problem of binary diagnosis.",
+    "This should include an assessment of the current depressive symptoms and suicidal behavior as well as a detailed history of the disorder, including the number, duration, and severity of relapses, and the response to treatments coupled with a good knowledge of the patient’s life history, useful to differentiate between physiological and pathological human stress-related responses (,).",
+    "The severity of symptoms can be measured with standardized psychometric scales () such as the Hamilton Depression Rating Scale (), Montgomery-Asberg Depression Rating Scale (), and Beck Depression Inventory ().",
+    "Suicidality, in terms of suicidal ideation and attempts, is among the stronger predictors of suicide () and should be assessed with validated scales like the Columbia-Suicide Severity Rating Scale ()."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "Major depressive disorder",
+   "kind": "p",
+   "s": [
+    "The clinical characterization of MDD is needed not only for diagnostic purposes but also to develop a personalized management plan at a single-patient level ().",
+    "This profiling consists of assessing various clinical domains, including clinical subtypes, neurocognition, clinical staging, and functioning and quality of life.",
+    "MDD is considered a heterogeneous disorder, and many clinical subtypes with specific associations of signs and symptoms were described, including melancholic, atypical, anhedonic, inflammatory, suicidal, anxious, somatic-traits, reactive, psychotic, pseudo-demented, and seasonal subtypes (,).",
+    "A worse prognosis and a specific treatment indication consisting of antidepressants and antipsychotics were supported by sufficient evidence only for the psychotic subtype that includes delusions and/or hallucinations in the clinical context of a severe MDE (), suggesting that this specific subtype may be studied as a partial autonomous nosological entity."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "Major depressive disorder",
+   "kind": "p",
+   "s": [
+    "Neurocognitive impairment is present in 85–94% of cases during an MDE and 39–44% of cases during remissions.",
+    "It mainly involves attention, short-term memory, and executive function and accounts for a disproportionately high percentage of patients who have not completely reached the psychosocial functioning they used to have before the onset of the MDE (–).",
+    "A better identification and characterization of patients with MDD with neurocognitive dysfunction might promote the development of new and personalized treatments ()."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "Major depressive disorder",
+   "kind": "p",
+   "s": [
+    "Clinical staging refers to two main classifications: the first one is related to the course of the disorder and the second one to the response to treatment (,).",
+    "The former defines the following five stages: (i) a prodromal phase with (a) non-specific significant or (b) subthreshold depressive symptoms; (ii) a second stage corresponding to the first MDE; (iii) a residual phase characterized by (a) non-specific, (b) residual depressive, or (c) mild chronic depressive (dysthymia) symptoms; (iv) a fourth stage corresponding to (a) a recurrent MDE in a patient that fully recovered from a previous depressive episode or (b) double depression, i.e., an MDE superimposed on dysthymia; and (v) a persistent MDE lasting at least two years without interruption ().",
+    "The second classification also defines five stages: (0) no history of treatment failure; (1) failure of one adequate treatment, i.e., 6–8 weeks for antidepressants or 36–52 weeks for psychotherapy; (2) failure of two adequate treatments (12–16 weeks for antidepressants or 36–52 weeks for psychotherapy); (3) failure of three adequate treatments; (4) failure of three or more adequate treatments with at least one involving augmentation or combination strategies ().",
+    "Stage 2 corresponds to the most common definition of treatment-resistant depression (TRD) and stage 4 to refractory depression ()."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "Major depressive disorder",
+   "kind": "p",
+   "s": [
+    "According to the DSM-5 and ICD-11, an MDE results in a significant impairment in personal, family, social, educational, occupational, or other important areas of functioning ().",
+    "In parallel, patients report an important reduction in their self-rated quality of life and satisfaction with life and expect from treatments a restoration of positive emotions, functioning, and meaningfulness of life rather than merely symptom relief (,).",
+    "The routine assessment of functioning, quality of life, and life satisfaction with standardized instruments like the recovery index promotes a patient-centered perspective, shifting the focus from a symptomatic remission to a functional and personal recovery from MDD (,)."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "Major depressive disorder",
+   "kind": "p",
+   "s": [
+    "An in-depth clinical characterization can help clinicians in treatment planning and potentially identify more homogenous phenotypes of MDD that may be related to specific biological processes, thus partly overcoming the obstacle of the clinical and biological extreme heterogeneity of this psychopathological condition."
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "Major depressive disorder",
+   "kind": "p",
+   "s": [
+    "About pathogenesis, it is known that MDD emerges as a result of a complex and mostly obscure interplay between genetic vulnerabilities and environmental factors.",
+    "There is evidence that female sex, family history, childhood maltreatment, as well as more recent stressors, are risk factors for the development of the disorder.",
+    "However, a clear understanding of how genetic information interacts with early and recent environmental exposure through epigenomic mechanisms is not available ().",
+    "At a genetic level, no single variation was found to be solely responsible for an increased risk of MDD development (); instead, a combination of variations in over 100 gene loci confer a genetic susceptibility towards disease incidence.",
+    "Even though MDD hereditability traits can range between 30–50%, social and environmental factors, such as stress and the occurrence of traumatic events, can greatly impact mental health and drive disease pathogenesis ().",
+    "As an example, the recent COVID-19 pandemic has led to an increased prevalence of MDD, not only in COVID-19 patients but also in relatives and significant persons, such as close friends ().",
+    "Other hypotheses that justify the diversified etiology of MDD have identified dysregulated biochemical pathways, including hormone dysregulation and glucocorticoid increase, monoamine neurotransmitter deficiency (serotonin, dopamine, and norepinephrine), exacerbated neuroinflammation and scarcity of glial cells in the brain (–).",
+    "Postmortem studies of patients with MDD have reported a neuroprogression associated with the disorder consisting of changes in the density and size of neurons and glia in several brain regions combined with a reduced expression of synaptic genes ()."
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "Major depressive disorder",
+   "kind": "p",
+   "s": [
+    "Despite a wide range of effective treatments, including antidepressants, evidence-based psychotherapies, nonpharmacological somatic treatments, and numerous augmentation strategies, about half of patients remain nonresponsive or poorly responsive to available treatments, thus failing to reach symptomatic remission and functional and personal recovery (,)."
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "Major depressive disorder",
+   "kind": "p",
+   "s": [
+    "Precision medicine, which integrates clinical and biological parameters specific to each individual to stratify treatment groups, may represent a solution to the current standard trial-and-error approach to treatment, moving to a more tailored method that might improve the prognosis of MDD through the allocation of the best treatment while minimizing side effects."
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "Precision medicine: a patient-tailored approach",
+   "kind": "p",
+   "s": [
+    "The multifactorial etiology of MDD, as well as the numerous available treatments, mostly administered on a trial-and-error basis, portray MDD as an interesting target for the application of precision medicine ().",
+    "Also described as personalized medicine, this approach aims to combine biologic high-throughput data generated through omic approaches and environmental and lifestyle factors to identify specific individual features predictive of disease susceptibility, prognosis, and treatment response ().",
+    "The idea of applying a personalized treatment in psychiatry has been present for more than half a century (), but only in recent years it became possible to generate and interpret very large datasets, called “big data”, and obtain complete individual profiling able to provide patient-specific details that can be used as diagnostic, prognostic, and treatment response biomarkers or therapeutic targets ().",
+    "In fact, constant technological advances led to the shift from basic blotting techniques (Northern, Southern and Western blotting) () to advanced genome-wide associating studies (GWAS) (), single-cell transcriptomics () and imaging mass cytometry (), generating larger amounts of data, which can be nowadays analyzed through artificial intelligence (AI) and machine learning techniques ()."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "Precision medicine: a patient-tailored approach",
+   "kind": "p",
+   "s": [
+    "This opposes the classical approach or “imprecision medicine”, as labeled by Schork, that has led to a huge economic burden associated with MDD: in 2015, the fifth highest-grossing drug in the United States was duloxetine, a serotonin and norepinephrine reuptake inhibitor used to treat depression (), which was only able to help one in every nine patients ().",
+    "Indeed, MDD response heterogeneity remains a critical problem for developing algorithms for implementing recovery rates in clinical practice ().",
+    "Inevitably, this represents a significant economic weight for patients and national health systems, incentivizing public and private investment in precision medicine ()."
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "Precision medicine: a patient-tailored approach",
+   "kind": "p",
+   "s": [
+    "Various techniques including magnetic resonance imaging (MRI), positron emission tomography (PET) scans and electroencephalography (EEG), have been adopted in the context of MDD, as reviewed in (); also, as previously introduced, several omic approaches, most commonly genomic (), transcriptomic (), proteomic (), and metabolomic () studies have been explored, but a definitive standardized and efficient strategy to accurately categorize patients and apply the appropriate therapy remains elusive."
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "Precision medicine: a patient-tailored approach",
+   "kind": "p",
+   "s": [
+    "Genomics aims to find genetic variants associated with disease, response to treatment, or patient prognosis.",
+    "In this regard, the principal technologies used are whole-genome or whole-exome sequencing, targeted next-generation sequencing (NGS), genotyping and GWAS, which allow for the identification of thousands of genetic variants associated with complex diseases (,)."
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "Precision medicine: a patient-tailored approach",
+   "kind": "p",
+   "s": [
+    "Epigenomics examines reversible modifications of DNA or DNA-associated proteins, such as DNA methylation or histone acetylation, that can be influenced by both genetic and environmental factors (,).",
+    "These modifications are frequently detected in pathological conditions, including MDD ().",
+    "The technologies used to evaluate epigenetic modifications encompass bisulfite treatment of DNA before routine NGS to evaluate DNA methylation, immunoprecipitation and NGS-based analysis to assess the protein-DNA interaction, and ATAC-seq (Assay for Transposase-Accessible Chromatin using sequencing) to estimate genome-wide chromatin accessibility (,)."
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "Precision medicine: a patient-tailored approach",
+   "kind": "p",
+   "s": [
+    "Transcriptomics focuses on RNA transcripts analyzing expression levels of both quantity and quality of the transcripts, including messenger RNA (mRNA) and non-coding RNA (ncRNA).",
+    "Transcriptomics can be performed using both bulk and single-cell methods.",
+    "Common techniques used in bulk transcriptomics are microarrays and RNA sequencing (RNA-seq); among single cell analysis the gold standards are targeted single-cell transcriptomics (using for example, BD Rhapsody) and scRNA-seq (Smart-Seq2) (,)."
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "Precision medicine: a patient-tailored approach",
+   "kind": "p",
+   "s": [
+    "Proteomics, on the other hand, focuses on the study of peptide abundance, modification, and interactions.",
+    "The main technologies used are mass spectrometry (MS)-based, which ensure high-throughput analyses of thousands of proteins in cells or body fluids.",
+    "Additionally, flow cytometry, including advanced technologies such as FACS (Fluorescence-Activated Cell Sorting) and CyTOF (Cytometry by Time of Flight), and fluorescence imaging techniques are used to evaluate extra- or intracellular proteins, providing information for a large number of cells at a relatively low cost (,)."
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "Precision medicine: a patient-tailored approach",
+   "kind": "p",
+   "s": [
+    "Metabolomics quantifies various types of small molecules that reflect metabolic functions, in order to measure the response to perturbations like those connected to disease, as well as to observe the intricate relationship between physiology and external events ().",
+    "Techniques like liquid chromatography-MS (LC-MS) are appropriate for human cohort discovery investigations since they can accurately monitor tens to hundreds of metabolites simultaneously ()."
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "Precision medicine: a patient-tailored approach",
+   "kind": "p",
+   "s": [
+    "Microbiomics involves the study of an entire microbial community, identifying and quantifying the molecules that contribute to its structure, dynamics, and function (,).",
+    "In particular, metagenomics is the comprehensive analysis of uncultured microorganisms and hosts’ genetic material that applies genomic technologies, like metagenomic NGS (mNGS), in patients’ samples.",
+    "It represents a significant upgrade from classical molecular assays that target only a restricted number of microbes and give a limited description of the pathogens through the diversity of one gene, using for instance the 16S ribosomal RNA (rRNA) gene.",
+    "The study of RNA and proteins from microbiota can also be implemented through metatranscriptomics or metaproteomics (,)."
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "Precision medicine: a patient-tailored approach",
+   "kind": "p",
+   "s": [
+    "In the specific case of brain disorders, connectomics utilizes neuroimaging techniques, mainly MRI, to provide an exhaustive map of the whole neural connections, representing the study of functional and structural brain connectivity (,).",
+    "These techniques can improve the identification of personalized targets for neuromodulatory treatments ()."
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "Precision medicine: a patient-tailored approach",
+   "kind": "p",
+   "s": [
+    "All the above-mentioned omic technologies may help to identify new depression-specific biomarkers, even though this may rely on the lack of integration of such big data by system biomedicine approaches (,).",
+    "Overall, understanding the complex interplay of genetic, environmental, and physiological factors in MDD is crucial for improving prevention and treatment strategies for this debilitating condition.",
+    "For that, an integrated multi- omic approach, which not only combines data from the single different omics but also considers the interactions between them, is gaining importance as an innovative strategy for biomarker discovery and validation in MDD ()."
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "Precision medicine: a patient-tailored approach",
+   "kind": "p",
+   "s": [
+    "In particular, cytomics is a multi- omic strategy used to determine the molecular phenotype of single cells that links various aforementioned omics sciences with cell and tissue dynamics and function, considering also its modulation by external factors.",
+    "Naturally, it takes advantage of techniques that are transversal to other omic sciences, such as flow cytometry and fluorescence microscopy, to generate a wide array of data from each single cell of interest ()."
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "Precision medicine: a patient-tailored approach",
+   "kind": "p",
+   "s": [
+    "Lastly, immunomics integrates molecular immunology, genomics, proteomics, transcriptomics, cytomics and bioinformatics by studying antigens or epitopes that interact with the host’s immune system with a multi-layer omic approach (,).",
+    "There has been increasing evidence that MDD is linked to a systemic immunological activation over the last two decades (), affecting inflammatory markers, immune cell counts, and antibody titers (,)."
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "Precision medicine: a patient-tailored approach",
+   "kind": "p",
+   "s": [
+    "In this review, the promising role of precision medicine-based approaches as diagnostic, prognostic and therapeutic tools for MDD will be explored, focusing particularly on the potential of biomarkers associated with the immune system as well as the current state of AI and machine learning approaches applied to the psychiatric field (Figure 1)."
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "Precision medicine: a patient-tailored approach",
+   "kind": "caption",
+   "s": [
+    "Figure 1 Multi- omic approach in MDD.",
+    "The heterogeneity of MDD and its diverse etiology hinders the accurate patient stratification and appropriate treatment choice.",
+    "The integration of high-throughput data generated by single omic technologies, such as genomics, transcriptomics and proteomics, into a multi- omic system permits the identification of specific individual features able to predict disease susceptibility, prognosis, and treatment response, leading to a more effective personalized care.",
+    "Created with BioRender.com."
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "Application of precision medicine in MDD",
+   "kind": "p",
+   "s": [
+    "Given the challenges in accurately diagnosing and treating MDD, which has a misdiagnosis rate of approximately 66% () and a treatment-resistant prevalence of 31% (), finding more effective alternative approaches has become essential.",
+    "By integrating both biological and non-biological characteristics of individuals, precision medicine facilitates the clustering of patients, thereby enabling more tailored and effective treatment strategies to improve diagnosis, treatment, and prevention efficacy (,)."
+   ]
+  },
+  {
+   "at": "b29",
+   "path": "Application of precision medicine in MDD",
+   "kind": "p",
+   "s": [
+    "Precision medicine, with its multi- omic profiling that integrates genetic and epigenetic data, biomarkers, clinical characterization, and environmental exposures, holds revolutionary potential in psychiatry, aiming to enhance psychiatric diagnoses and treatment efficacy (,).",
+    "Through the analysis of multi- omic signatures, researchers can gain a deeper understanding of the complex interplay between genetic predispositions, metabolic pathways, and environmental influences in the onset and progression of depression, ultimately leading to more effective personalized treatment strategies for MDD (,,).",
+    "Also, another perceived challenge to adopt the biomarker approach in depression and other psychiatric disorders has been the difficulty in accessing tissue samples, a hurdle that has been surmounted in diseases like cancer, where most advances in precision medicine have occurred ().",
+    "However, the recent use of circulating cancer biomarkers, such as microRNAs (miRNAs), to detect early metastatic spread has validated the potential of liquid biopsy.",
+    "This is highly relevant to molecular studies in MDD, where changes in circulating miRNAs, regulatory enzymes, and inflammatory cytokines have been linked to treatment outcomes ()."
+   ]
+  },
+  {
+   "at": "b30",
+   "path": "Application of precision medicine in MDD",
+   "kind": "p",
+   "s": [
+    "Biomarkers are defined as “indicators of normal biological processes, pathogenic processes or pharmacological responses to a therapeutic intervention that can be measured and evaluated objectively” ().",
+    "In clinical practice they can be distinguished in: i) diagnostic biomarkers, if they are able to discriminate between the presence or absence of a specific disease, for example supporting the differential diagnosis between MDD and BD in patients with a first MDE; ii) predictive biomarkers, if they can predict the disease onset; iii) treatment biomarkers, if they can predict optimal treatment options and iv) treatment-response biomarkers, if they can measure the effectiveness of the treatment ()."
+   ]
+  },
+  {
+   "at": "b31",
+   "path": "Application of precision medicine in MDD",
+   "kind": "p",
+   "s": [
+    "Given that MDD is linked not only with changes in brain structure and function, but also with gastrointestinal factors, the immune system, the endocrine system, neurotrophic factors, hormones, and oxidative stress, there are a plethora of biomarkers associated with these domains.",
+    "Unfortunately, due to the heterogeneity of the disease, no specific biomarker has been found for MDD yet ()."
+   ]
+  },
+  {
+   "at": "b32",
+   "path": "Application of precision medicine in MDD > Soluble biomarkers – proteomics and metabolomics in MDD",
+   "kind": "p",
+   "s": [
+    "Currently, a wide range of soluble biomarkers are used in the context of MDD, including endocrine hormones, monoamine neurotransmitters, neuropeptides, immune and inflammatory products, growth factors, and metabolic substances (such as adipokines and lipidemic factors).",
+    "Among them, those linked to the enhanced activity of the Hypothalamic–pituitary–adrenal (HPA) axis, such as cortisol, serotonin, and brain-derived neurotrophic factor (BDNF), are the most studied for MDD ().",
+    "However, finding a more specific biomarker or a panel of biomarkers able to reflect the patients’ neuroinflammatory state and response to therapy has become a pressing need.",
+    "In this context, immune and inflammatory markers such as cytokines and oxidative stress elements have been extensively studied in association with depression.",
+    "Indeed, several studies and meta-analyses highlighted a strong association between inflammation and MDD, revealing elevated concentrations of C-reactive protein (CRP), interleukin-6 (IL-6), IL-12, tumor necrosis factor-α (TNF-α), and IL-1β in the serum of MDD patients (,).",
+    "Interestingly, the increased levels of some of these cytokines (i.e. IL-6, TNF-α, CRP and IL-1β) have been reported to correlate with lower response to pharmacological treatment ().",
+    "These findings are in line with a recent work by Xu et al., showing that specific sets of peripheral cytokines reached a good accuracy in discriminating non-responders from responders with sensitivity and specificity over 80%, revealing them as promising biomarkers for MDD diagnosis and antidepressant response ().",
+    "Along with inflammation, a recent study by Ait Tayeb et al. suggests that also oxidative stress, measured on various matrices such as serum, plasma, or erythrocytes, has a critical role in MDD according to disease stage and clinical features ()."
+   ]
+  },
+  {
+   "at": "b33",
+   "path": "Application of precision medicine in MDD > Soluble biomarkers – proteomics and metabolomics in MDD",
+   "kind": "p",
+   "s": [
+    "In recent years, approaches that integrate multi- omic platforms have been explored with the purpose of accelerating clinical biomarker discovery and deeply investigating the pathophysiological mechanisms in psychiatric disorders.",
+    "Among them, MS-based proteomic techniques can analyze the whole proteome of an individual in an unbiased manner, overcoming the limitations encountered with more traditional methods such as western blotting or enzyme-linked immunosorbent assay (ELISA), allowing for the discovery of novel disease biomarkers.",
+    "In a work by Silva-Costa et al., an untargeted MS proteomic approach unveiled a first potential biomolecular signature for late life depression and the biological pathways related to this condition, which could be suitable targets for the development of novel strategies for its prevention, early diagnosis, and treatment ().",
+    "In another work by Schubert and colleagues, a workflow was developed starting from the phenotype of cognitive impairment in remitted MDD to illustrate an application of systems biology approach; using a weighted gene co-expression network analysis (WGCNA) in the discovery phase, followed by a targeted proteomic analysis of the results, the authors were able to identify cellular mechanisms and candidate biomarkers for cognitive dysfunction in MDD ()."
+   ]
+  },
+  {
+   "at": "b34",
+   "path": "Application of precision medicine in MDD > Soluble biomarkers – proteomics and metabolomics in MDD",
+   "kind": "p",
+   "s": [
+    "On the other hand, metabolomics can provide a functional readout of the inner cell state and help identify biochemical signatures or biomarkers specific to different disorders, including MDD ().",
+    "In particular, MS-based analytical metabolomic approaches can be used in the study of psychiatric conditions due to their high-throughput capacity and ability to resolve a large number of metabolites with little to no need for purification ().",
+    "In a work conducted by Pan et al., using a GC-MS coupled with LC-MS/MS-based targeted metabolomics approach in the early stage of MDD, the authors identified a plasma neuro-metabolite signature able to discriminate first-episode, antidepressant drug-naïve depressed patients from healthy controls with high accuracy.",
+    "Notably, their results indicate that the identified biomarker panel – composed by gamma-aminobutyric acid (GABA), dopamine, tyramine and kynurenine – was able to accurately diagnose blinded samples with both high sensitivity and high specificity ().",
+    "MacDonald et al. consider metabolomics a cost-effective and non-invasive technique to screen MDD individuals, monitoring their response to treatment and guiding their management.",
+    "Additionally, combined with the screening of online drug registries, metabolomics can be a helpful tool to accelerate the discovery of novel druggable targets ()."
+   ]
+  },
+  {
+   "at": "b35",
+   "path": "Application of precision medicine in MDD > Genetic biomarkers – genomics and transcriptomics in MDD",
+   "kind": "p",
+   "s": [
+    "Genomics, by finding genes that contribute in predicting MDD susceptibility and therapy response, has played a significant role in precision medicine for MDD, expanding the field of pharmacogenetics and increasing clinical outcomes through an accurate diagnosis (–).",
+    "Genetic predisposition in MDD relies on a polygenic trait: approximately 40% to 70% of MDD patients have susceptibility loci mainly located in genes involved in the serotonergic system and in the HPA axis, such as polymorphisms in 5-hydroxytryptamine (5HT; serotonin) transporter (5-HTT) and in tryptophan hydroxylase (TPH) genes (TPH1 and TPH2) ().",
+    "However, other genes have been studied in association with antidepressant response and thus they could be considered as treatment-response genetic biomarkers for MDD.",
+    "This group includes catechol-O-methyltransferase (COMT) which plays a central role in noradrenaline degradation (,), monoamino oxydase A (MAOA), that contributes to monoamines degradation (–), multi-drug resistance 1 (MDR1/ABCB1) genes encoding P-glycoprotein (–), glutamate receptor ionotropic kainate 4 (GRIK4) (,), Potassium Two Pore Domain Channel Subfamily K Member 2 (KCNK2/TREK1), which encodes a neuronal potassium channel, Phosphodiesterase 2A (PDE2A) encoding for the enzyme which metabolizes cyclic AMP, transcription factor cyclic adenosine monophosphate response element binding protein (CREB1), BCL2 and many other candidate genes (,)."
+   ]
+  },
+  {
+   "at": "b36",
+   "path": "Application of precision medicine in MDD > Genetic biomarkers – genomics and transcriptomics in MDD",
+   "kind": "p",
+   "s": [
+    "In order to advance the understanding of the complex genetic architecture of depression and provide new tools for further investigating the disease etiology, several studies of genome-wide meta-analysis have been performed.",
+    "Among them, a large-scale genome-wide association study conducted by Howard and colleagues identified 102 independent variants, 269 genes, and 15 gene sets associated with depression, including both genes and gene pathways linked to synaptic structure and neurotransmission ().",
+    "Interestingly, among the identified genes, the ones implicated in immune dysregulation have been extensively discussed in ().",
+    "In particular, Tubbs and coworkers grouped these 34 immune-related genes in 5 main categories based on their functions.",
+    "Into the first category falls the majority of these genes, which contributes to general lymphoid development, implicating multiple white blood cell types.",
+    "In contrast, other genes exhibit cell-type specific functions, for instance, some genes are involved in T-cell activation and development, other are crucial regulators of B cells, some of them have been associated to antigen presentation or are cytokine-related genes.",
+    "Finally, some played a role in neuroinflammation, highlighting again the close link between immune system and brain functions ()."
+   ]
+  },
+  {
+   "at": "b37",
+   "path": "Application of precision medicine in MDD > Genetic biomarkers – genomics and transcriptomics in MDD",
+   "kind": "p",
+   "s": [
+    "Of note, among the predictive markers of treatment-response, in the context of personalized medicine, one of the most interesting categories is represented by the drug-metabolizer enzymes belonging to cytochrome P450 (CYP) family, which comprise more than 200 isoenzymes responsible for antidepressant drugs’ metabolism ().",
+    "Indeed, several single nucleotide polymorphisms (SNPs) in CYP family genes may significantly impact the metabolism of these drugs, resulting in different categories of patient metabolizers: poor metabolizers, intermediate metabolizers, extensive metabolizers, and ultra-rapid metabolizers.",
+    "This is crucial when considering the potential for adverse effects or therapy inefficacy (–).",
+    "However, the CYP genotyping is still not used in clinical application to predict MDD treatment response.",
+    "Thus, integrating pharmacogenetic testing for CYP enzymes into MDD clinical management could allow healthcare providers to establish a personalized antidepressant treatment, which would minimize the risk of adverse drug reactions and improve the effectiveness of pharmacotherapy for depression (–)."
+   ]
+  },
+  {
+   "at": "b38",
+   "path": "Application of precision medicine in MDD > Genetic biomarkers – genomics and transcriptomics in MDD",
+   "kind": "p",
+   "s": [
+    "In recent years, also miRNAs have emerged as attractive clinical biomarkers for diagnosing depression and other psychiatric disorders.",
+    "Indeed, miRNA levels have been found impaired in schizophrenia, bipolar disorder, and depression ().",
+    "In particular, it has been demonstrated that polymorphisms in the let7 miRNA family and a variant of the miR-30 family (specifically miR-30e) lead to increased MDD susceptibility (,).",
+    "More specifically, let-7c and let-7b miRNA expression have been found significantly lower in treatment-resistant patients ().",
+    "Interestingly, a bioinformatic analysis revealed that those miRNAs are involved in the regulation of PI3K-AKT-mTOR signaling pathway, which has been previously reported to be dysfunctional in depression ().",
+    "Circulating miR-134 is another example of biomarker for neuropsychiatric disorders, reaching 79% sensitivity and 84% specificity in MDD patients.",
+    "Furthermore, reduced levels of miR-200 have been found in depressed individuals, while the miR-144 and miR-146a have an inverse relationship with depressive symptoms ().",
+    "However, the interpretation of differential gene expression in brain tissue homogenates remains challenging due to the heterogeneous cellular composition of the sample.",
+    "Thus, in the last years, there has been a rising interest in using single-cell sequencing approaches, which have revealed that gene expression patterns in the brain are cell-type specific.",
+    "A work by Nagy et al. uses a single-nucleus transcriptomic technique in cells from the dorsolateral prefrontal cortex of patients with MDD that committed suicide, revealing the dysregulation of gene expression in almost 60% of the cell types identified, with a total of 96 differentially expressed genes.",
+    "Given the complexity of psychiatric disorders such as MDD, investigating the role of each cell subtype in the brain could be relevant and requires single-cell resolution techniques ().",
+    "A similar approach has been used in non-human primates to integrate single-nucleus RNA-sequencing (snRNA-seq) and spatial transcriptomics: the snRNA-seq data resulted in the identification of six enriched gene modules linked to depressive-like behaviors, which were resolved by spatial transcriptomics.",
+    "Findings indicate cell-type and cortical layer-specific gene expression changes and identify one microglia subpopulation associated with depressive-like behaviors in female non-human primates ().",
+    "This evidence indicates that combining these two approaches of snRNA-seq and spatial transcriptomics allows to improve spatial resolution of depression traits, highlighting the role of microglia in stress-inflammation."
+   ]
+  },
+  {
+   "at": "b39",
+   "path": "Application of precision medicine in MDD > Immune system – cytomics and immunomics in MDD",
+   "kind": "p",
+   "s": [
+    "There has been increasing evidence that MDD is linked to a systemic immunological activation over the last two decades (), affecting inflammatory markers, immune cell counts, and antibody titers (,).",
+    "Therefore, inflammation is a crucial factor to consider when studying MDD (): it has already been reported that inflammatory diseases, e.g. rheumatoid arthritis, can increase the risk of developing depressive symptoms (); not only that, levels of pro-inflammatory molecules are often augmented in MDD patients (), and the administration of antidepressants together with anti-inflammatory drugs, such as celecoxib, are able to counteract more quickly depressive episodes ().",
+    "However, this strategy should be considered with caution, considering that anti-inflammatory treatment is highly unspecific and only half of MDD patients have a notable inflammatory profile ()."
+   ]
+  },
+  {
+   "at": "b40",
+   "path": "Application of precision medicine in MDD > Immune system – cytomics and immunomics in MDD",
+   "kind": "p",
+   "s": [
+    "The immune dysregulation extends beyond peripheral organs, also impacting the brain ().",
+    "Interestingly, similar immune system changes have been found in other mental health conditions like bipolar disorder and schizophrenia.",
+    "This suggests that there might be common pathways in all these conditions ().",
+    "For example, after persistent inflammatory stimuli, many cell types of the brain undergo morphological, functional, and quantitative changes, in particular microglia and astrocytes ().",
+    "Unexpectedly, evidence also shows the opposite: some patients are affected not only by immune activation but also by immune suppression ().",
+    "This further complicates the immunological picture of MDD, which may thus reflect the effects of an infection, an autoimmune disorder, or genetic sensitivity that can exacerbate the innate and adaptive immune systems’ response to stress.",
+    "For instance, autoimmune disorders and infections can influence CD4 + T helper (Th) cell function, cytokine, and antibody production ()."
+   ]
+  },
+  {
+   "at": "b41",
+   "path": "Application of precision medicine in MDD > Immune system – cytomics and immunomics in MDD",
+   "kind": "p",
+   "s": [
+    "In the central nervous system (CNS), cytokines are produced and released by immune (such as microglia), endothelial or neuronal cells, being key regulators of inflammation and cellular activities, and playing a crucial role in MDD pathology ().",
+    "There are primarily two types of cytokines: pro-inflammatory cytokines, which promote inflammation, and anti-inflammatory cytokines, which mitigate it ().",
+    "In the brain, cytokines are involved in organ development, influencing neuronal integrity, neurogenesis, and synaptic remodeling ().",
+    "However, psychological and physical stressors may prolong the activation of pro-inflammatory cytokines to a pathological level, disturbing multiple neuronal functions, like neurotransmitter impairment, apoptosis, and reduced neurogenesis (,), thus supporting MDD-related neuroprogression ()."
+   ]
+  },
+  {
+   "at": "b42",
+   "path": "Application of precision medicine in MDD > Immune system – cytomics and immunomics in MDD",
+   "kind": "p",
+   "s": [
+    "Circulatory cytokines, instead, can impact brain inflammation through various pathways, including humoral (through leaky regions of the blood-brain barrier (BBB)), neural (through signals via afferent nerve fibers, in particular vagus nerve), and cellular routes (through stimulation of microglia in order to attract monocytes in the brain), crossing the BBB (,).",
+    "In particular, several pathways can lead to immune/cytokine dysfunction that contribute to the pathogenesis of depression: first, an activation of HPA due to environmental stress, as well as elevated systemic pro-inflammatory cytokines, leads to an increase of cortisol production.",
+    "Even though cortisol is typically immunosuppressive, emerging theories suggest that elevated levels may lead to glucocorticoid resistance in immune cells, interrupting the inhibitory feedback mechanism.",
+    "Additionally, cortisol is proposed to have a pro-inflammatory activity during stress by stimulating the extrahepatic enzyme 2,3-indolinime dioxygenase (IDO), which it is found in different types of cells including brain and immune cells (,), leading to serotonin depletion.",
+    "Specifically, IDO breaks tryptophan, a precursor of serotonin, into kynurenine, leading again to a serotonin depletion ().",
+    "Kynurenic acid, then, is not neurotoxic itself, but when it is metabolized to quinolinic acid () it modulates the synthesis of IL-1β and IL-6.",
+    "These cytokines inhibit the glutamate re-uptake, therefore impairing the production of trophic factors while decreasing the brain plasticity and increasing the oxidative stress damage ().",
+    "Consequently, significant tissue damage occurs in many brain regions implicated in mood regulation () which further triggers the inflammatory response ().",
+    "This explains the detection of neuroactive substances such as quinolinic acid in the plasma and cerebrospinal fluid of patients with MDD ()."
+   ]
+  },
+  {
+   "at": "b43",
+   "path": "Application of precision medicine in MDD > Immune system – cytomics and immunomics in MDD",
+   "kind": "p",
+   "s": [
+    "The inflammatory process in MDD is influenced by stress-induced danger/damage-associated molecular patterns (DAMPs, also known as alarmins) involving nuclear factor kappa B (NF-κB) and the inflammasome pathway ().",
+    "It is important to distinguish between inflammation and para-inflammation, as both conditions coexist in MDD.",
+    "The former is triggered by pathogens via pathogen-associated molecular patterns (PAMPs), while the latter is induced by psychological stress or DAMPs, and therefore it is defined as “sterile inflammation”.",
+    "DAMPs, produced in response to stress, activate innate immune cells via the toll-like receptor (TLR) pathway, in particular TLR4, stimulating pro-inflammatory cytokine production, such as IL-1β, TNF-α, and IL-18.",
+    "These cytokines have been found with a higher expression in patients with MDD, suggesting their involvement in the disease (,).",
+    "Notably, as evidence of the significance of TLR4 involvement in MDD, its blood level decreases in patients following a successful treatment ()."
+   ]
+  },
+  {
+   "at": "b44",
+   "path": "Application of precision medicine in MDD > Immune system – cytomics and immunomics in MDD",
+   "kind": "p",
+   "s": [
+    "Given the relevance of inflammation and the abundance of pro-inflammatory biomarkers in MDD, understanding the role of immune cells becomes of paramount importance, as these are able to produce but also get modulated by cytokines ().",
+    "In a physiological state, an effective network of mononuclear phagocytes is present in the CNS.",
+    "The most prevalent cells in this network, around 10% of cells in the brain, are called microglia and they are considered the CNS’s innate immune system.",
+    "They are produced as early myeloid progenitors in the embryonic yolk sac and move to populate the entire parenchyma ().",
+    "Peripheral immune cells, on the other hand, cannot enter the parenchyma, being only present in the meningeal borders of the CNS, as the presence of adaptive immunity within the brain parenchyma is symptomatic of chronic brain infection, inflammation or autoimmunity (,)."
+   ]
+  },
+  {
+   "at": "b45",
+   "path": "Application of precision medicine in MDD > Immune system – cytomics and immunomics in MDD",
+   "kind": "p",
+   "s": [
+    "The high interaction between microglia and neurons plays a fundamental role in shaping brain circuits by influencing the intensity of synaptic transmissions and modelling neuronal synapses.",
+    "These interactions have additional tasks, such as phagocytosing and removing bacteria, dead cells, protein aggregates, and other particulate and soluble antigens that could harm the CNS after injury (,).",
+    "They contribute to various aspects of immune responses and tissue repair in the CNS, comprising the secretion of soluble factors, such as cytokines or neurotropic factors ().",
+    "Microglia continuously monitor their surrounding with motile multiple branches and processes to survey any disturbance.",
+    "When they become amoeboid-shaped it indicates a highly activated state linked to pro-inflammatory processes, mirroring their reaction to a wide range of stimuli ()."
+   ]
+  },
+  {
+   "at": "b46",
+   "path": "Application of precision medicine in MDD > Immune system – cytomics and immunomics in MDD",
+   "kind": "p",
+   "s": [
+    "Their activation is categorized as classical (M1) or alternative (M2).",
+    "M1 activation leads to a pro-inflammatory and neurotoxic state; M2 activation, on the contrary, promotes the release of anti-inflammatory cytokines ().",
+    "Disrupting the balance between these two activation states through neuroinflammation can lead to impaired microglial functions, which in turn have the potential to promote acute or chronic pathologic processes in the CNS ().",
+    "For example, abnormal activation of microglial cells was noticed in patients with MDD, along with a decrease in neurogenesis and an increase in glutamate toxicity (–)."
+   ]
+  },
+  {
+   "at": "b47",
+   "path": "Application of precision medicine in MDD > Immune system – cytomics and immunomics in MDD",
+   "kind": "p",
+   "s": [
+    "Several studies have evaluated the immunophenotypic changes in peripheral blood immune cells, recently summarized and meta-analyzed in two systematic reviews (,).",
+    "Although in both cases the authors conclude that immune cell alterations can be found in MDD patients when compared to controls, representing possible biomarkers of the disease, their outcomes do not provide a clear answer on which cell subset(s) drive depression.",
+    "Sørensen et al. described twelve populations upregulated in MDD patients, compared to healthy controls: these include total leukocyte, granulocyte, basophil, neutrophil and monocyte absolute counts, but also more specific subsets such as natural killer (NK) cells, B cells, intermediate monocytes, both naïve and memory CD4 + Th cells, immature double positive T cells and CD25 + and HLA-DR + activated T cells.",
+    "Additionally, the ratios between CD4 + /CD8 + cells, neutrophils/lymphocytes and Th17/T regulatory (Tregs) cells were also higher in MDD patients than in controls.",
+    "On the other hand, a downregulation of CD16 + NK cells and NK T cells (NKT) was observed in MDD ().",
+    "On the opposite, Foley et al., showed that percentages of lymphocytes and both Th1 and Th2 subsets were downregulated in MDD patients, while total CD4 + Th cell counts were increased, compared with healthy controls ().",
+    "The discrepancies between these two studies might be due to the methodology, the inclusion criteria, and consequently the number of records included in the meta-analysis (104 vs 27).",
+    "Of note, not all original research articles converge in the same conclusion: the results hereby reported refer to the pooled standardized mean difference found between MDD patients and healthy controls, in which for the same specific subset each article may report divergent data, which are then grouped and given a different weight, based on sample size.",
+    "Also, regarding the chosen methodology, while Sørensen et al. used both random- and fixed-effect models, Foley et al. opted only for the fixed-effect meta-analysis, which can contribute to their inconclusive results (,)."
+   ]
+  },
+  {
+   "at": "b48",
+   "path": "Application of precision medicine in MDD > Immune system – cytomics and immunomics in MDD",
+   "kind": "p",
+   "s": [
+    "Due to the heterogeneity of MDD, a general immune profiling of the disease might not be relevant for treatment choice.",
+    "As previously introduced, not all MDD patients exhibit a strong immune dysregulation.",
+    "Interestingly, the culprit subsets can vary even among subjects that demonstrate an exacerbated inflammatory profile.",
+    "Initially, Lynall et al. showed that a combined analysis of the absolute counts of CD4 + Th cells, neutrophils, and eosinophils can accurately distinguish MDD patients from controls; subsequently, within the MDD group, a simultaneous assessment of neutrophils with NKT, and B cells seemed to be the most reliable predictor of disease severity ().",
+    "Attempting to categorize the data in an unbiased manner, the authors applied a Gaussian finite multivariate mixture model with a consensus clustering algorithm: this approach revealed four distinct subgroups of patients according to their differential frequency of immune cell populations.",
+    "While one of the subgroups represented the already described “uninflamed MDD” (58 out of 206 patients), exhibiting low immune cell counts and pro-inflammatory cytokines expression (CRP and IL-6), the other three subgroups represent different inflammatory phenotypes.",
+    "The rarest profile (10 patients) was enriched in non-classical and intermediate monocytes, eosinophils, B cells, and CD16 high NK cells; in contrast, the most common phenotype (100 patients) showed increased counts of lymphoid cells, particularly CD4 + and CD8 + T lymphocytes and B cells; lastly, the third subgroup (38 patients) displays higher counts of granulocytes and myeloid cells, with the exception of non-classical monocytes ().",
+    "Although the authors could not find a correlation between the subgroups and clinical/demographic features, it is clear how important the immune system is in MDD.",
+    "Therefore, an integrative immunological approach could provide a crucial immunomics overview.",
+    "This approach utilizes immunophenotyping through flow cytometry, combined with other immunological techniques such as MHC tetramers, ELISpot assay, and HLA-binding assay, to aid in the diagnosis, stratification, and treatment choice for MDD (Figure 2) (,,)."
+   ]
+  },
+  {
+   "at": "b49",
+   "path": "Application of precision medicine in MDD > Immune system – cytomics and immunomics in MDD",
+   "kind": "caption",
+   "s": [
+    "Figure 2 Immunomics approach in MDD.",
+    "Various immunological techniques provide an overview of the involvement of the immune system in MDD.",
+    "Immunophenotyping through flow cytometry, MHC tetramers, HLA-binding assays, and ELISpot assays are used to study neuro- and systemic inflammation, immunosuppression, blood-brain barrier (BBB) leakage, and cytokine production in MDD patients.",
+    "Created with BioRender.com."
+   ]
+  },
+  {
+   "at": "b50",
+   "path": "Application of precision medicine in MDD > Microbiota and gut-brain axis - metagenomics in MDD",
+   "kind": "p",
+   "s": [
+    "The connection between the gastrointestinal tract, including gut-associated lymphoid tissue (GALT), the activation of a low-grade inflammatory response, an increased intestinal permeability, and psychiatric symptoms has become more and more clear in recent years ().",
+    "The gastrointestinal tract is the interaction site of the immune system with an extensive number of intestinal microbiota, so it may be seen as the “immune gate” of many pathological conditions, including mental disorders like MDD ()."
+   ]
+  },
+  {
+   "at": "b51",
+   "path": "Application of precision medicine in MDD > Microbiota and gut-brain axis - metagenomics in MDD",
+   "kind": "p",
+   "s": [
+    "Gut and brain are able to cross-regulate each other: gut affects brain function, particularly in regions related to stress regulation.",
+    "In turn, the brain controls motor, sensory, and secretory modalities of the gastrointestinal tract ().",
+    "This mutual cross-talk is the so-called gut-brain axis (GBA).",
+    "The permeability of the gut may be compromised by the diet, antibiotic treatment, stress, or infections (), allowing antigenic material, such as food-derived antigens or lipopolysaccharides (LPS), to cross to the periphery.",
+    "This can trigger immune-inflammatory responses, including neuroinflammation through TLRs, which increase the production of pro-inflammatory cytokines like IL-6, IFN-γ, CRP, and TNF-α ().",
+    "For example, LPS has been linked to cytokine-mediated illness behavior (described as the coordinated set of behavioral alterations as a result of an infection, caused by pro-inflammatory cytokines () and partly superimposable with MDE symptoms), microglial activation, neuronal cell death, and cognitive decline ().",
+    "A theory has been proposed defending that exposure to stress through stress hormones, inflammation and autonomic changes () modifies brain function by altering the gut microbiome, which in turn alters NLR Family Pyrin Domain Containing 3 (NLRP3) and IL-1β-driven pathways ().",
+    "In this vision, microbiome modifications can happen early in the disease and may even be a factor in the initiation of MDD, creating a pathological vicious cycle in which pathogenic changes in MDD over time further contribute to dysbiosis ()."
+   ]
+  },
+  {
+   "at": "b52",
+   "path": "Application of precision medicine in MDD > Microbiota and gut-brain axis - metagenomics in MDD",
+   "kind": "p",
+   "s": [
+    "The interconnection between microbiota and brain can affect MDD patients primarily through the HPA axis, tryptophan metabolites, and microbial products, such as short-chain fatty acids (SCFAs) (like acetate, butyrate, and propionate), indoles (tryptophan metabolites) or through neurotransmitters.",
+    "Microbiota disbalance increases HPA axis activity in response to stress (,).",
+    "It can influence serotoninergic, dopaminergic, glutaminergic, noradrenergic, and GABA neurotransmission or, in some cases, bacteria can produce these neurotransmitters by themselves ().",
+    "In particular, Streptococcus, Escherichia, and Enterococcus produce serotonin; Escherichia, Bacillus and Saccharomyces produce norepinephrine/dopamine; Lactobacillus and Bifidobacterium secrete GABA ().",
+    "Even if it is unlikely that neurotransmitters produced by microbiota can reach the brain, with the exception of GABA, they can indirectly influence the brain activity through the enteric nervous system ().",
+    "Also, tryptophan metabolism pathway can be controlled by products generated by some bacteria, for example Bifidobacterium infantis (,).",
+    "Specifically, SCFAs are not only involved in the BBB integrity, but they can also increase the tryptophan conversion rate into serotonin, indirectly influencing its amount in the brain (); indeed, SCFAs resulted in being depleted in patients with MDD ().",
+    "Moreover, products of tryptophan called indole have been described as neuroactive signaling molecules able to regulate emotional behavior.",
+    "Indeed, increased tryptophan catabolism into indoles is associated with reduced serotonin availability and increased neuroinflammation.",
+    "Moreover, several pathways may include the direct effects of indole on central receptors or the activation of the vagus nerve through the influence of gut bacteria stimulating the neuroinflammatory state ()."
+   ]
+  },
+  {
+   "at": "b53",
+   "path": "Application of precision medicine in MDD > Microbiota and gut-brain axis - metagenomics in MDD",
+   "kind": "p",
+   "s": [
+    "In addition, the gut microbiota can modulate distinct subsets of CD4 + Th cells through the stimulation of immunological signaling pathways.",
+    "For example, different studies showed that Tregs and CD4 + Th effector cells were decreased in animals receiving long-acting antibiotic treatment.",
+    "Foxp3 + Tregs are defective in germ-free mice, and SFCAs can induce their proliferation instead.",
+    "Furthermore, Bacteroides fragilis stimulate Th1 cell growth ().",
+    "Also, segmented filamentous bacteria have been shown to enhance depression susceptibility through the induction of Th17 cells releasing IL-17A (,)."
+   ]
+  },
+  {
+   "at": "b54",
+   "path": "Application of precision medicine in MDD > Microbiota and gut-brain axis - metagenomics in MDD",
+   "kind": "p",
+   "s": [
+    "Given all of that, it is becoming evident that it is fundamental to learn more about the landscapes of altered bacteria, bacteriophages, and fecal metabolites as well as their reciprocal interaction in the gut ecosystem of MDD patients, in order to better understand the pathophysiology/pathogenesis and to identify diagnostic and prognostic markers for clinical applications.",
+    "Combination of metagenomic and metabolomic analyses is the ultimate strategy to explore the taxonomic and functional features of the microbiome ()."
+   ]
+  },
+  {
+   "at": "b55",
+   "path": "Application of precision medicine in MDD > Microbiota and gut-brain axis - metagenomics in MDD",
+   "kind": "p",
+   "s": [
+    "Several studies have shown that patients with depression display abundance in some bacterial species and deficiency in others, compared to healthy individuals (,).",
+    "Some of them have focused on identifying differential bacteria with a phylogenetic resolution to the genus or family level.",
+    "Results showed that the majority of the upregulated species in MDD belonged to the phylum Bacteroidetes and Proteobacteria, whereas the major downregulated species belonged to the phylum Firmicutes (,).",
+    "Bacteroides species are particularly important in the interactions with the immune system since they can induce the production of cytokines.",
+    "On the other hand, beneficial anti-inflammatory effects can be mediated by Blautia species, decreased in MDD patients ()."
+   ]
+  },
+  {
+   "at": "b56",
+   "path": "Application of precision medicine in MDD > Microbiota and gut-brain axis - metagenomics in MDD",
+   "kind": "p",
+   "s": [
+    "Furthermore, Zheng and colleagues discovered a unique microbe-based panel that was capable of differentiating between unipolar and bipolar depression, suggesting a specific alteration of the Bacteroidaceae family in patients with MDD as compared to those with BD ()."
+   ]
+  },
+  {
+   "at": "b57",
+   "path": "Application of precision medicine in MDD > Microbiota and gut-brain axis - metagenomics in MDD",
+   "kind": "p",
+   "s": [
+    "In addition to metagenomics, also metabolomics plays an important role in the MDD interaction with the microbiota.",
+    "The altered metabolites involved in MDD are mainly implicated in amino acid, nucleotide, carbohydrate, and lipid metabolism.",
+    "In fact, MDD has been linked to significant disruptions in the metabolism of amino acid neurotransmitters, including dopamine, glutamate, and GABA.",
+    "Moreover, Bacteroides and Blautia species were found to be altered at genus levels and correlated with amino acid and lipid metabolism ()."
+   ]
+  },
+  {
+   "at": "b58",
+   "path": "Application of precision medicine in MDD > Microbiota and gut-brain axis - metagenomics in MDD",
+   "kind": "p",
+   "s": [
+    "As already mentioned, all these processes lead to depressive- and anxiety-like behavior ().",
+    "For this reason, the use of probiotics (living non-pathogenic organisms beneficial for the host), prebiotics (fibers that feed probiotics), and symbiotic (probiotics and prebiotics together) could exhibit beneficial effects in the regulation of depression pathogenesis.",
+    "A meta-analysis of six trials about the use of probiotics with MDD patients shows a beneficial effect associated with its use in combination with antidepressants ().",
+    "In particular, the action of probiotics seems to promote the downregulation of HPA axis, which is overactive in MDD patients (); in parallel, probiotic administration increases the biosynthesis of GABA (), as well as upregulates tryptophan production and consequently serotonin availability ().",
+    "Some research also indicates that fecal transplantation of microbiota may reduce depressive symptoms and improve quality of life in different clinical samples, including patients with MDD (–)."
+   ]
+  },
+  {
+   "at": "b59",
+   "path": "Application of precision medicine in MDD > Microbiota and gut-brain axis - metagenomics in MDD",
+   "kind": "p",
+   "s": [
+    "Due to the strength of these techniques, it is highly relevant to link metagenomics and metabolomics with other multi- omic techniques, to obtain a complete overview of multifactorial diseases, as is the case of MDD ()."
+   ]
+  },
+  {
+   "at": "b60",
+   "path": "Application of precision medicine in MDD > Neuroimaging biomarkers – image-transcriptome analysis in MDD",
+   "kind": "p",
+   "s": [
+    "Neuroimaging biomarkers are non-invasive intuitive tools that permit the visualization of brain structures and functions in vivo, allowing for a better understanding of psychiatric disorders and their treatment response.",
+    "Moreover, neuroimaging techniques have the advantage of allowing the structural and functional study of the CNS in vivo, overcoming the limitation of the post-mortem studies.",
+    "Various neuroimaging methods used to investigate MDD features include functional MRI (fMRI), magnetic resonance spectroscopy (MRS), PET scan, single photon emission computed tomography (SPECT), EEG, and near-infrared spectroscopy (NIRS) (,).",
+    "Among these techniques, fMRI is commonly used in both classical neuroimaging and neuroimaging genetics, thus representing an essential tool in personalized medicine in psychiatry ().",
+    "By linking genetic variations with protein function, brain structure, structural and functional brain connectivity, and mental manifestations, neuroimaging genetics aims to integrate genetics, psychiatry, and neuroscience.",
+    "This is achieved by using neuroimaging techniques to quantify biological properties (,,).",
+    "Interestingly, among the neuroimaging techniques, MRS can also be a very reliable and robust metabolomic approach.",
+    "Under a high magnetic field, nuclei in different chemical groups resonate at slightly different frequencies.",
+    "This “chemical shift” allows the identification and quantification of the metabolites in different brain areas in vivo ()."
+   ]
+  },
+  {
+   "at": "b61",
+   "path": "Application of precision medicine in MDD > Neuroimaging biomarkers – image-transcriptome analysis in MDD",
+   "kind": "p",
+   "s": [
+    "Recently, the idea of integrating neuroimaging data with transcriptomic measures has provided unprecedented opportunities for investigating the molecular features that correlate with the organization of brain structures.",
+    "This image-transcriptome analysis requires three steps: i) processing transcriptional map data, ii) linking expression measurement to neuroimaging phenotypes, and iii) evaluating gene specificity and enrichment () and it has been explored to understand structural and functional brain modifications associated with major psychiatric disorders, including MDD ()."
+   ]
+  },
+  {
+   "at": "b62",
+   "path": "Application of precision medicine in MDD > Neuroimaging biomarkers – image-transcriptome analysis in MDD",
+   "kind": "p",
+   "s": [
+    "For instance, Sun et al. conducted a combined neuroimaging-transcriptome to explore the genetic mechanisms underlying the cerebral blood flow (CBF) changes in MDD.",
+    "Their findings highlighted a set of genes expressed in brain tissue, immune cells, and neurons showing correlation with CBF changes in MDD ().",
+    "Another example of transcriptome-neuroimaging analysis is provided by a study from Zhu et al, where the authors link macroscopic brain functional changes in MDD patients to specific molecular pathways, which could represent potential targets for antidepressant treatment ().",
+    "Furthermore, a recent study by Oh et al. integrates whole exome sequencing (WES) technique and neuroimaging analysis to identify a set of MDD-related genes and recurrent regions of copy number variation, providing insights into the genetic basis of the disease and its neuro-structural alterations ()."
+   ]
+  },
+  {
+   "at": "b63",
+   "path": "Application of precision medicine in MDD > Neuroimaging biomarkers – image-transcriptome analysis in MDD",
+   "kind": "p",
+   "s": [
+    "Moreover, recent advancements in neuroimaging and connectome models seem to suggest that multidimensional depression symptoms are linked to alterations of neural network connectivity and organization in different brain areas ().",
+    "In this context, functional connectomics based on fMRI could be a promising tool for a more complete understanding of neurobiological mechanisms underlying human brain disorders, and thus a more symptoms-specific personalized treatments."
+   ]
+  },
+  {
+   "at": "b64",
+   "path": "Application of precision medicine in MDD > Neuroimaging biomarkers – image-transcriptome analysis in MDD",
+   "kind": "p",
+   "s": [
+    "Overall, these studies integrate analysis from micro to macro level, using multi-scale and multi- omics approaches, and combining genetic and neuroimaging information in order to deeply explore the causal relationship between genes, phenotypes, and the environment.",
+    "This innovative approach represents a promising strategy to elucidate the basis of the pathogenesis of complex diseases, develop targeted therapies, and ultimately improve disease prediction, diagnosis and precision treatment."
+   ]
+  },
+  {
+   "at": "b65",
+   "path": "From current standards to system biomedicine",
+   "kind": "p",
+   "s": [
+    "Currently, the established characterization of diseases by clinicians is based on a correlation between pathological analysis and clinical syndromes.",
+    "The main limitation of this method is that it heavily relies on the available clinical tools and the clinician’s observational skills.",
+    "This methodology brings several issues such as lack of sensitivity and specificity in identifying and defining disease ().",
+    "In response to these shortcomings, a new branch of thought, namely system biology, aims at getting rid of the simplistic line of thought, by which a phenotype is a direct consequence of the proteins transcribed by the organisms’ genome, replacing it with the concept of a dynamic network between all the different compartments that compose it ().",
+    "The idea that system biology lives upon is that biological systems such as living beings, or even cells themselves, are complex entities that, as such, contract complex diseases (i.e. multifactorial and degenerative ones) which, in order to get treated properly, require complex therapies.",
+    "This approach may possibly obtain better results than the current method, which focuses on single targets overlooking the remaining components of the network introducing the concept of system biomedicine (SB) ()."
+   ]
+  },
+  {
+   "at": "b66",
+   "path": "From current standards to system biomedicine",
+   "kind": "p",
+   "s": [
+    "SB aims at translating the data and knowledge derived from the application of system biology into clinical application, with the ultimate goal of improving patients’ quality of life by attributing the most suitable treatment based on their biological background ().",
+    "To achieve this goal, there is a need to produce what we could define as a patient fingerprint.",
+    "It is the result of the integration and analysis of very large datasets coming from different advanced technologies capable of representing all of the underlying biological mechanisms of the patients ().",
+    "It is directly clear that to obtain this kind of opportunity, there are some fundamental needs that must be taken into consideration: the availability of the data and their dimensionality, methods capable of being adapted to a wide spectrum of applications taking advantage of different quantitative approaches and, in the end, highly characterized systems under physiological conditions so that they can be compared under different circumstances ().",
+    "For a better understanding of the complex hierarchy within the different systems, multi- omic approaches are required to produce adequate data ()."
+   ]
+  },
+  {
+   "at": "b67",
+   "path": "From current standards to system biomedicine",
+   "kind": "p",
+   "s": [
+    "A common problem caused by the current level of our technologies comes with the analysis, integration, and understanding of these datasets derived from different omics.",
+    "Considerable amounts of data are being produced compared to our capacity to process them due to the high pace of testing and development of new technologies ().",
+    "Many groups have developed tools that attempt to reduce these gaps to answer the need for instruments capable of analyzing and sorting the data.",
+    "For example, Singh et al. introduced DIABLO, which is a method that relies on the Sparse Generalized Canonical Correlation Analysis technique, capable of selecting correlated variables between different datasets, and on a Projection to Latent Structures technique for effective visualization of the results ().",
+    "Another example is the xMWAS tool, which can integrate data from biochemical and phenotypic assays and those deriving from different omics platforms, demonstrating its potential to aid the understanding of the interaction between different systems (Figure 3) ()."
+   ]
+  },
+  {
+   "at": "b68",
+   "path": "From current standards to system biomedicine",
+   "kind": "caption",
+   "s": [
+    "Figure 3 Network for resolving heterogeneity in MDD.",
+    "On a biological level, our bodies consist of numerous interconnected networks that communicate across various scales (organ, cell, gene and metabolite).",
+    "Artificial intelligence and machine learning-based bioinformatic tools analyze the role of each single network component through the integration of high-throughput biological data, originated from multi- omic techniques.",
+    "Created with BioRender.com."
+   ]
+  },
+  {
+   "at": "b69",
+   "path": "From current standards to system biomedicine > System Biomedicine in MDD",
+   "kind": "p",
+   "s": [
+    "Due to the high biological inter-variability within patients of the same groups, concepts such as TRD and Multiple-TRD have been introduced referring to those cases, which account for almost 30% of MDD patients, that fail to achieve clinically significant improvements after different courses of antidepressants (–).",
+    "Through an SB approach, the pathophysiological processes underlying MDD need to be deeply characterized by exploiting high throughput multi- omic techniques capable of obtaining complete data from different compartments for good quality analysis to be related with an in-depth clinical characterization of the disorder ()."
+   ]
+  },
+  {
+   "at": "b70",
+   "path": "From current standards to system biomedicine > System Biomedicine in MDD",
+   "kind": "p",
+   "s": [
+    "To address this problem, various AI-based techniques, such as deep learning algorithms, are being studied for the analysis of very large datasets with the goal of improving patients’ stratification based on their underlying biological features ().",
+    "AI is a comprehensive term that includes many different learning models such as Machine Learning (ML), Deep Learning (DL), Natural Language Processing (NLP), and Large Language models (LLM), and all can be adapted to the users need ().",
+    "After proper training, their capacity for the analysis of large datasets and pattern recognition can be exploited for them to be used for tasks that range from day-to-day medical diagnostics to much more complex analysis like modern-day omics ().",
+    "In particular, DL showed a good performance in analyzing multi- omics data without the need to reduce the dimensionality of the dataset.",
+    "This method builds models based on raw data to make predictions or decisions without being explicitly programmed.",
+    "DL can be unsupervised, for example, for pathway analysis, or supervised, requiring labels for model training to perform classification or regression tasks like patient stratification and treatment response prediction.",
+    "Supervised DL methods include multilayer perceptron (MLP), convolutional neural network (CNN), and recurrent neural network (RNN) and represent promising tools for multi- omics integration in system and precision biomedicine ()."
+   ]
+  },
+  {
+   "at": "b71",
+   "path": "From current standards to system biomedicine > System Biomedicine in MDD",
+   "kind": "p",
+   "s": [
+    "The main application for the integration of multi- omic datasets were performed in oncology mainly in breast and lung cancer to classify tumor subtypes, prognosis, and treatment outcome ().",
+    "However, AI introduction in psychiatry may bring a large set of benefits in the choice of the correct therapy and in the guidance of the operator towards the correct diagnosis, which has always been a difficult task, given the overlapping symptoms between different diseases (–).",
+    "This has already been documented showing interesting results in many instances.",
+    "In the case of schizophrenia, DL, especially in combination with principles from Bayesian statistics, showed good performance in classification and prediction tasks in many neuroimaging studies ()."
+   ]
+  },
+  {
+   "at": "b72",
+   "path": "From current standards to system biomedicine > System Biomedicine in MDD",
+   "kind": "p",
+   "s": [
+    "In the particular case of MDD, Kleinerman et al. tested the application of latent profile analysis for depression, which allows the subgrouping and clustering of patients’ data coming from different neuroimaging databases according to their underlying condition, to try and predict the outcome of their treatments and to pinpoint the most effective course out of all the available ones.",
+    "With this strategy, the authors achieved a remission rate of 35.5% over random treatment allocation, achieving better results when compared to the existing state-of-the-art method (i.e. CFRnet, Vulcan, case-based recommender (CBR)) ()."
+   ]
+  },
+  {
+   "at": "b73",
+   "path": "From current standards to system biomedicine > System Biomedicine in MDD",
+   "kind": "p",
+   "s": [
+    "An example for the integration of heterogeneous data derived from different omic and classical approaches could be seen in the work by Li and colleagues ().",
+    "The authors analyzed and integrated the data deriving from fecal metagenomic, serum metabolomic, and neuroimaging techniques, from both healthy controls and unmedicated patients with bipolar depression, obtaining a detailed overview of the network concerning the GBA.",
+    "The results have been analyzed through a random forest technique highlighting the presence of bipolar depression-typical features of brain functionality influenced by neuroactive microbes and metabolites ().",
+    "Overall, it is becoming evident how the routes of system biology and SB are promising for the characterization and treatment of these diseases for which traditional methods do not function efficiently."
+   ]
+  },
+  {
+   "at": "b74",
+   "path": "Future directions",
+   "kind": "p",
+   "s": [
+    "MDD is a highly prevalent condition often misdiagnosed and with therapy courses that show suboptimal results.",
+    "As such, the interest in finding a reliable system to address these problems has been constantly increasing, in order to deliver an objective method capable of identifying and treating the disorder ().",
+    "The lack of precise algorithms helping clinicians in choosing the appropriate therapy for each patient, leads at the moment to a “trial and error” approach that represents a heavy individual and socio-economic burden ().",
+    "Although AI is a technology that is not yet completely reliable for these purposes, some glimpses of it can be seen with the introduction of Woebot, which is an AI-powered automated conversational agent, designed to deliver a cognitive-behavioral therapy comparable to those delivered by therapists.",
+    "A study regarding the use of Woebot proved that the software has been able to diminish the depressive symptomatology registering, on the other hand, a dropout rate of 17% ().",
+    "Other current emerging technologies aim at remotely monitoring different parameters like circadian rhythm, heart rate variations, change in blood pressure, skin temperature and electrodermal activity with the objective of tracking patient’s symptoms through wearable devices, minimizing invasivity while also predicting relapses and treatment response (–)."
+   ]
+  },
+  {
+   "at": "b75",
+   "path": "Future directions",
+   "kind": "p",
+   "s": [
+    "One of the main concerns that come with the introduction and application of AI in medicine is, given the increasing amount of big data, the necessity for robust data protection legislations for individual privacy, along with one for the regulation of its application, which becomes critical when data from AI applications directly impact clinical decision-making.",
+    "To safeguard principles of medical ethics in the context of AI technology implementation, both the European Union and the United States have already introduced sets of laws: in particular, the General Data Protection Regulation (GDPR) along with the Artificial Intelligence Act (AIA) have been put in effect in the former, while for the latter, the Health Insurance Portability and Accountability Act (HIPAA) has already been established (–).",
+    "Thus, addressing these concerns and improving ethical awareness are first steps towards a responsible and transparent implementation of AI into healthcare practice ()."
+   ]
+  },
+  {
+   "at": "b76",
+   "path": "Conclusions",
+   "kind": "p",
+   "s": [
+    "The multifactorial etiology of MDD, involving genetic, environmental, and biological factors, renders its diagnosis, prognosis and treatment quite challenging.",
+    "We believe that the identification of specific biomarkers for MDD that allow for the selection of the best antidepressant drug for each individual patient and prediction of therapy response represents the most promising approach in order to obtain an objective diagnosis and accurate treatment.",
+    "Although the use of the currently proposed biomarkers in general clinical practice shows various limitations, the rapid advancements in both omics and neuroimaging methodologies, but most of all their possible integration with AI, could lead to a more defined characterization of MDD and to the development of an individualized psychiatric care model.",
+    "For that, in this review, we have highlighted the potential of applying multi- omics as standard clinical practice to develop a more effective diagnostic and therapeutic strategy able to reduce the burden associated with MDD and improve patients’ quality of life, satisfaction, and well-being."
+   ]
+  }
+ ]
+}

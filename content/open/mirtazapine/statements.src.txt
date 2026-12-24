@@ -1,0 +1,27 @@
+# Mirtazapine: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc8467729, nhs-mirtazapine-about, pmc12028769, pmc12121960, pmc8800172, mhra-antidepressants-2026.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | mechanism | always | core | pmc8467729 | b21.s2 | Mirtazapine | blocks | alpha-2 receptors in the brain, which increases the release of serotonin and noradrenaline.
+1p | mechanism | always | core | pmc8467729 | b21.s1 | Mirtazapine | blocks | 5-HT2 and 5-HT3 receptors, so serotonin acts mainly through 5-HT1A receptors.
+2,16p | mechanism | always | core | pmc8467729 | b21.s4 | Mirtazapine | is sedating | because it blocks histamine H1 receptors.
+3 | indications | always | core | nhs-mirtazapine-about | b2 | Mirtazapine | is | a medicine for depression.
+3p,14 | indications | usually | core | pmc12028769 | b79.s2+b79.s4 | Mirtazapine | is | a second-line medicine for depression, mainly because of side effects such as sedation and weight gain.
+12 | management | usually | core | nhs-mirtazapine-about | b9 | Mirtazapine | is taken | once a day before bedtime, as it can make people sleepy.
+12p | prognosis | usually | core | nhs-mirtazapine-about | b12 | Mirtazapine | starts working | after a week or two; people who do not feel better after a few weeks should tell their doctor.
+4 | side effects | often | core | nhs-mirtazapine-about | b29+b30+b32+b33+b34 | Common side effects of mirtazapine | include | sleepiness, dry mouth, dizziness, increased appetite and weight gain.
+4,16 | mechanism | usually | core | pmc12121960 | b35.s3-s4 | Weight gain with mirtazapine | is thought to come from | blockade of H1 and 5-HT2C receptors, which can increase food intake.
+4p,14p | side effects | usually | core | pmc12121960 | b1.s5 | Weight gain | is greater with | mirtazapine, tricyclic antidepressants and MAOIs than with SSRIs, which tend to cause it only after long use.
+14p | side effects | usually | extension | pmc8467729 | b19.s2 | Mirtazapine | has | almost no anticholinergic side effects.
+5,15 | side effects | rarely | core | nhs-mirtazapine-about | b40+b41+b46 | A high temperature, sore throat and mouth ulcers in someone taking mirtazapine | could be due to | a problem with the blood cells.
+6 | side effects | rarely | core | pmc8800172 | b12.s2+b12.s4 | Low sodium | is | a rare side effect of mirtazapine, and is more common with SSRIs.
+6p,14p | management | consider | core | pmc8800172 | b4 | Mirtazapine | should be considered | as an alternative when a person who needs an antidepressant has risk factors for low sodium.
+7 | side effects | should | core | mhra-antidepressants-2026 | b2 | People starting an antidepressant or changing its dose | should be told | about the risk of suicidal thoughts, and to seek urgent help for new or worsening ones.
+7p | side effects | rarely | core | nhs-mirtazapine-about | b40+b41+b44 | Mania | is | a possible serious side effect of mirtazapine.
+8 | cautions | may | core | nhs-mirtazapine-about | b54+b56+b57+b58+b59 | Mirtazapine | may not be suitable for | people with liver, kidney or heart disease, epilepsy, diabetes or schizophrenia.
+9 | interactions | may | core | nhs-mirtazapine-about | b69+b70+b72+b75+b79 | Opioids, benzodiazepines and alcohol | may not | mix well with mirtazapine; alcohol can make people very drowsy.
+10 | interactions | may | core | nhs-mirtazapine-about | b69+b70+b71 | SSRIs and MAOIs | may not | mix well with mirtazapine.
+10p | interactions | do not | extension | nhs-mirtazapine-about | b76 | St John's wort | should not be | used with mirtazapine.
+11 | cautions | may | core | nhs-mirtazapine-about | b66+b62.s1 | Mirtazapine | can be used | during pregnancy if needed, and sometimes while breastfeeding, after weighing risks and benefits.
+13 | cautions | do not | core | nhs-mirtazapine-about | b25.s1+b26.s1 | Mirtazapine | should not be stopped | suddenly, because this can cause withdrawal symptoms; the dose is reduced gradually.
+10 | interactions | must | core | pmc12028769 | b84.s5 | When switching from an MAOI to another antidepressant, patients | should wait | before starting the new treatment, to prevent drug interactions.
