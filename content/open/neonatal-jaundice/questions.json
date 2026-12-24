@@ -1,0 +1,283 @@
+{
+ "topic": "Neonatal jaundice",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "nj-sba-day1",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A midwife is worried about a boy born at term 16 hours ago. His mother is blood group O and this is her first baby. He is breastfeeding and alert. His face, chest and sclerae are yellow.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Bilirubin level, blood groups and direct Coombs test",
+     "role": "key",
+     "rows": [
+      11,
+      21,
+      22,
+      4
+     ]
+    },
+    {
+     "t": "Extra breastfeeds with a check in two days",
+     "role": "do not",
+     "rows": [
+      11,
+      23
+     ],
+     "why": "Feeding helps, but jaundice this early is pathological and needs emergency assessment."
+    },
+    {
+     "t": "Liver ultrasound and a review of stool colour",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      16,
+      17
+     ],
+     "why": "This suits persistent jaundice with pale stools; haemolysis is the concern this early."
+    },
+    {
+     "t": "Immediate exchange transfusion",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      21
+     ],
+     "why": "This is reserved for babies at high risk of neuronal toxicity; no level has been measured."
+    },
+    {
+     "t": "Changing from breast milk to formula",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      11
+     ],
+     "why": "Suboptimal feeding can cause jaundice, but jaundice this early needs a pathological cause sought."
+    }
+   ],
+   "idea": "Neonatal jaundice is considered pathological when it appears very soon after birth."
+  },
+  {
+   "id": "nj-sba-pale",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Danger signs",
+   "stem": "A 4-week-old girl born at term is still jaundiced. She is exclusively breastfed and gaining weight. Her mother says the nappies hold dark yellow urine and cream-coloured stools. The liver edge is firm.",
+   "task": "Which test is most useful now?",
+   "options": [
+    {
+     "t": "Direct bilirubin level",
+     "role": "key",
+     "rows": [
+      17,
+      16,
+      6
+     ]
+    },
+    {
+     "t": "Direct Coombs test",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      16
+     ],
+     "why": "This looks for immune haemolysis, which would not explain pale stools."
+    },
+    {
+     "t": "Bilirubin by skin light meter",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      17
+     ],
+     "why": "This measures jaundice, but here the direct fraction is needed."
+    },
+    {
+     "t": "Mother's blood group",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      16
+     ],
+     "why": "Blood group incompatibility causes haemolysis, not pale stools."
+    },
+    {
+     "t": "Reticulocyte count",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      16
+     ],
+     "why": "This helps to look for haemolysis; pale stools point to blocked bile flow."
+    }
+   ],
+   "idea": "Persistent jaundice with pale stools or conjugated hyperbilirubinaemia warrants prompt assessment for biliary atresia."
+  },
+  {
+   "id": "nj-sba-photo",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 3-day-old boy born at 38 weeks is jaundiced to the abdomen. He is alert, feeding well and has normal tone. His unconjugated bilirubin is just above the lower treatment line on the hospital chart, and well below the upper line used for babies at risk of brain damage. His direct Coombs test is negative.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Phototherapy",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Exchange transfusion",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is reserved for babies at high risk of neuronal toxicity; his level is well below that line."
+    },
+    {
+     "t": "Kasai portoenterostomy",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      6
+     ],
+     "why": "This treats biliary atresia, which causes conjugated hyperbilirubinaemia."
+    },
+    {
+     "t": "Stopping breast milk",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Regular feeding helps jaundiced babies recover and he is feeding well."
+    },
+    {
+     "t": "Placing the cot in sunlight",
+     "role": "do not",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "He needs controlled phototherapy; sunlight at home is not the treatment used."
+    }
+   ],
+   "idea": "If a baby with jaundice needs treatment, this is usually phototherapy."
+  },
+  {
+   "id": "nj-sba-abe",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "A 5-day-old girl with Rh haemolytic disease is receiving phototherapy. Her unconjugated bilirubin is still rising and is now far above the treatment line on the hospital chart. She is lethargic and floppy, feeds poorly and has just had a seizure.",
+   "task": "What is the most appropriate treatment for her jaundice?",
+   "options": [
+    {
+     "t": "Exchange transfusion",
+     "role": "key",
+     "rows": [
+      27,
+      28
+     ]
+    },
+    {
+     "t": "Extra tube feeds alone",
+     "role": "do not",
+     "rows": [
+      23,
+      28
+     ],
+     "why": "Regular feeding can speed recovery, but she has signs of bilirubin encephalopathy."
+    },
+    {
+     "t": "Phototherapy at home",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      13
+     ],
+     "why": "Phototherapy treats most babies who need treatment, but hers is failing and she has danger signs."
+    },
+    {
+     "t": "Kasai portoenterostomy",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      4
+     ],
+     "why": "This is an operation for biliary atresia; her jaundice comes from haemolysis."
+    },
+    {
+     "t": "Stopping light treatment and observing",
+     "role": "do not",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "Very high unconjugated bilirubin may cause permanent brain damage."
+    }
+   ],
+   "idea": "Exchange transfusion is reserved for babies at high risk of neuronal toxicity."
+  },
+  {
+   "id": "nj-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 2-day-old baby with unconjugated hyperbilirubinaemia is placed under blue light. The parents ask how light on the skin can lower the level in the blood.",
+   "task": "Which explanation is correct?",
+   "options": [
+    {
+     "t": "Bilirubin in the skin becomes water-soluble and is excreted",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Liver cells mature and conjugate more bilirubin",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      25
+     ],
+     "why": "Slow liver maturation is a cause of the jaundice; the light acts on bilirubin in the skin."
+    },
+    {
+     "t": "Fewer red cells break down, so less bilirubin forms",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "Red cell breakdown is a source of bilirubin; light does not act on it."
+    },
+    {
+     "t": "Less bilirubin is reabsorbed because the gut slows down",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      25
+     ],
+     "why": "Enterohepatic circulation adds to jaundice in preterm babies, but light acts in the skin."
+    },
+    {
+     "t": "Maternal antibodies in the baby's blood are broken down",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      25
+     ],
+     "why": "Blood group antibodies can cause haemolysis; light changes bilirubin instead."
+    }
+   ],
+   "idea": "Phototherapy turns unconjugated bilirubin in the skin into water-soluble isomers that are excreted in bile or urine."
+  }
+ ]
+}

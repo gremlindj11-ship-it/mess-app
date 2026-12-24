@@ -1,0 +1,32 @@
+# Lipoma: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-lipoma, nhs-skin-cyst, nhs-skin-abscess, nhs-soft-tissue-sarcoma, pmc13198520, pmc13304308, pmc13512176, pmc11820641.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | nhs-lipoma | b1.s1 | Lipomas | are | soft, fatty lumps that grow under the skin.
+1p,15p | pathophysiology | always | core | pmc13198520 | b8.s1 | Lipomas | are | benign tumours of fat tissue and the most common tumour under the skin.
+2 | risk factors | most | core | pmc13198520 | b8.s2 | Lipomas | most often appear | in adults in middle and later life (the fifth and sixth decades), although they can occur at any age.
+3 | pathophysiology | most | core | pmc13198520 | b8.s5 | Most lipomas | have | a thin fibrous capsule, but some have none.
+3p,16p | pathophysiology | always | core | pmc13198520 | b8.s4 | Lipomas | are classed as | superficial or deep according to whether they lie above or below the fascia that covers the deep muscles.
+3p | pathophysiology | may | core | pmc11820641 | b6.s2-s3 | A lipoma inside a muscle | can be | poorly defined and infiltrating, much like a well-differentiated liposarcoma.
+4 | clinical features | usually | core | nhs-lipoma | b2+b3+b4+b6+b7+b8 | A lipoma | typically feels | soft and squashy, may move slightly under the skin when pressed, grows slowly and is not usually painful.
+4p | clinical features | always | core | nhs-lipoma | b2+b3+b5+b9 | Lipomas | can appear | anywhere on the body and range from the size of a pea to a few centimetres across.
+5 | clinical features | often | core | pmc13198520 | b20.s1+b20.s3-s4 | Angiolipomas, benign fatty lumps containing small blood vessels, | often present as | several small, tender nodules in teenagers and young adults, particularly on the forearm.
+6 | differential | sometimes | core | nhs-skin-cyst | b2+b3+b4+b5 | Skin cysts | are | round lumps just under the skin that often contain fluid or pus and sometimes have a small dark spot in the middle.
+6p | differential | may | core | nhs-skin-abscess | b1.s1+b3.s1-s2 | A skin abscess | is | a lump containing pus, which may feel painful and warm with a soft centre.
+7 | differential | always | core | pmc13512176 | b2.s4-s5+b1.s1 | Atypical lipomatous tumours, unlike lipomas, | are | intermediate tumours that can recur or change into a more aggressive form.
+7p | differential | always | core | nhs-soft-tissue-sarcoma | b1 | Soft tissue sarcoma | is | a rare cancer that starts in soft tissue such as muscle and fat.
+7p,16p | differential | usually | core | pmc13304308 | b27.s2-s3+b2.s3 | A well-differentiated liposarcoma (atypical lipomatous tumour) | presents as | a painless, slow-growing mass, mainly in the limbs beneath the deep fascia or behind the peritoneum.
+8 | clinical features | should | core | nhs-lipoma | b13+b14+b15+b12.h+b16 | A lump under the skin | should be seen by a GP | if it is painful, red or hot, is hard and does not move, or gets bigger.
+8p | clinical features | should | core | pmc11820641 | b32.s1+b31 | A lump thought to be a lipoma | needs further assessment | if it is larger than usual, has recently changed in size or consistency, is firm or nodular, or is fixed to deeper structures.
+9 | investigations | usually | core | nhs-lipoma | b16+b17 | A GP | can usually tell | from the examination that a lump is a lipoma, and may refer for a scan if there is any doubt.
+9p,10p | investigations | should | core | pmc11820641 | b32.s1-s2+b31 | When a suspected lipoma has warning features, the first imaging | should be | ultrasound, MRI or both.
+10 | investigations | usually | core | pmc13198520 | b8.s3 | On MRI, a lipoma | is typically | a well-defined mass of uniform fat, sometimes with thin septa.
+10p | investigations | usually | core | pmc11820641 | b34.s1-s2 | On MRI, atypical lipomatous tumours | have | thick, irregular septa that often enhance with contrast, unlike the thin, even septa of a benign lipoma.
+16 | investigations | always | core | pmc13512176 | b27.s1-s3 | In one imaging study, all atypical lipomatous tumours lay below the deep fascia, | whereas | lesions in the fat under the skin were all lipomas.
+11 | investigations | always | core | pmc13512176 | b4.s1+b3.s1 | Histology | is | the gold standard for telling an atypical lipomatous tumour from a lipoma.
+11p | investigations | always | extension | pmc13304308 | b45.s2+b42.s1 | On laboratory testing, MDM2 | is | negative in a lipoma but amplified in an atypical lipomatous tumour.
+12 | management | usually | core | nhs-lipoma | b1.s2+b19.s1 | Lipomas | are | harmless and do not usually need treatment or removal.
+13 | management | sometimes | core | nhs-lipoma | b19.s1-s2 | On the NHS, a lipoma | is removed only | if it is growing or its position causes symptoms.
+13p | management | may | core | nhs-lipoma | b20+b20.h | A lipoma that has been removed | may be sent | to a laboratory to confirm the diagnosis.
+14 | management | should | core | pmc13198520 | b11.s3-s4+b11.h | European guidelines advise that a deep fatty mass of the trunk or limbs | is referred | to a specialist sarcoma centre for review and image-guided biopsy.
+14p | management | should | core | pmc13198520 | b9.s3+b9.h | European guidelines also advise sarcoma centre referral | for | a uniform superficial fatty lump more than 10 cm across.

@@ -1,0 +1,212 @@
+{
+ "topic": "Olanzapine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "olz-sba-smoking",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Smoking and other medicines",
+   "stem": "A 46-year-old man has taken the same dose of olanzapine for schizophrenia for years. He stopped smoking three weeks ago. Since then he has been very sleepy and dizzy. He takes no other medicines.",
+   "task": "What best explains his new symptoms?",
+   "options": [
+    {
+     "t": "Slower breakdown of olanzapine",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Withdrawal from olanzapine",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "He is still taking the same dose."
+    },
+    {
+     "t": "Neuroleptic malignant syndrome",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This causes a high temperature, muscle stiffness and sweating."
+    },
+    {
+     "t": "A low white blood cell count",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This would show as infections, not sleepiness."
+    },
+    {
+     "t": "Diabetes caused by olanzapine",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Raised blood sugar would not usually appear in step with stopping smoking."
+    }
+   ],
+   "idea": "Tobacco smoke induces CYP1A2, so when someone stops smoking the level can rise and the dose may need to be reduced."
+  },
+  {
+   "id": "olz-sba-dementia",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who should avoid it",
+   "stem": "An 84-year-old woman with Alzheimer's disease shouts and resists washing. She has no pain or infection. A colleague suggests a regular low dose of olanzapine to settle her behaviour.",
+   "task": "What is the main concern with this suggestion?",
+   "options": [
+    {
+     "t": "A higher risk of stroke",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "A higher risk of lithium toxicity",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "She takes no lithium, and this is not a reason to avoid olanzapine here."
+    },
+    {
+     "t": "A certain worsening of glaucoma",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Glaucoma needs care, but she is not known to have it."
+    },
+    {
+     "t": "A loss of appetite",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Olanzapine tends to increase appetite."
+    },
+    {
+     "t": "A delay in its breakdown by tobacco smoke",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Smoke speeds up its breakdown."
+    }
+   ],
+   "idea": "Olanzapine clearly increases the risk of stroke in older people with dementia, and this outweighs any likely benefit for behaviour."
+  },
+  {
+   "id": "olz-sba-baseline",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 27-year-old woman with a first episode of psychosis is about to start olanzapine. She is otherwise well. Pregnancy test is negative. Weight and blood pressure have been recorded.",
+   "task": "Which blood tests should be done before treatment starts?",
+   "options": [
+    {
+     "t": "Fasting glucose and lipids",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Serum lithium and calcium",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "These are not among the metabolic checks for olanzapine."
+    },
+    {
+     "t": "Creatine kinase and troponin",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      21
+     ],
+     "why": "These are not baseline checks; creatine kinase is a test for suspected muscle breakdown."
+    },
+    {
+     "t": "Amylase and clotting screen",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      14
+     ],
+     "why": "These are not among the baseline checks, even though blood clots are a rare harm."
+    },
+    {
+     "t": "HbA1c only once she gains weight",
+     "role": "do not",
+     "rows": [
+      21,
+      4
+     ],
+     "why": "Metabolic checks should start before treatment, so that change can be seen."
+    }
+   ],
+   "idea": "Before starting olanzapine, weight, body mass index, blood pressure, fasting blood sugar and fasting lipids should be checked."
+  },
+  {
+   "id": "olz-sba-nms",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Other side effects",
+   "stem": "A 39-year-old man takes olanzapine. Over four days he has become confused, sweaty and feverish, with a temperature of 39.4°C. His arms and legs are severely rigid. He has no tremor or clonus, and takes no other medicines.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Neuroleptic malignant syndrome",
+     "role": "key",
+     "rows": [
+      12,
+      13
+     ]
+    },
+    {
+     "t": "Serotonin syndrome",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This starts abruptly and causes myoclonus and tremor."
+    },
+    {
+     "t": "Drug-induced parkinsonism",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This causes shuffling and trembling, but not fever and confusion."
+    },
+    {
+     "t": "Withdrawal from olanzapine",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "He is still taking it."
+    },
+    {
+     "t": "Pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This causes chest pain or breathlessness, not severe rigidity."
+    }
+   ],
+   "idea": "Fever, sweating and lead-pipe rigidity that develop gradually after dopamine blockade suggest neuroleptic malignant syndrome."
+  }
+ ]
+}

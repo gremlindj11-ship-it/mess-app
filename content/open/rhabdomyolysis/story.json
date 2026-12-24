@@ -1,0 +1,189 @@
+{
+  "topic": "Rhabdomyolysis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how muscle breaks down, common causes and medicines, the classic triad, creatine kinase, urine findings, kidney injury, hyperkalaemia, fluids and other complications.",
+  "not_covered": "The gaps list fluid volumes and urine output targets, timing of surgery for compartment syndrome and when a statin can be restarted.",
+  "idea": "Dying muscle releases potassium and myoglobin; early fluids protect the kidneys, and potassium is the early threat to the heart.",
+  "idea_rows": [
+    2,
+    24,
+    21
+  ],
+  "steps": [
+    {
+      "h": "What goes wrong",
+      "bridge": "Skeletal muscle dies and releases its contents into the blood.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Muscle cells run out of energy and fill with calcium, so they swell and die."
+        },
+        {
+          "row": 4,
+          "short": "Where a cause is found, the most common is crushing from trauma, prolonged immobility or both."
+        },
+        {
+          "row": 8,
+          "short": "Excessive muscle activity in status epilepticus, tetanus or delirium tremens can cause it."
+        },
+        {
+          "row": 7,
+          "short": "People on statins with mild muscle disease, athletes with heat illness and users of illegal drugs are at risk."
+        }
+      ]
+    },
+    {
+      "h": "Medicines to check",
+      "bridge": "Several medicines can trigger it.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Systemic fusidic acid should not be given with a statin: the muscle breakdown can be fatal."
+        },
+        {
+          "row": 14,
+          "short": "If fusidic acid is essential, the statin should be stopped for the whole course and not restarted straight after the last dose."
+        },
+        {
+          "row": 6,
+          "short": "Muscle breakdown from medicines is more common with drugs that slow the liver's breakdown of other medicines, such as clarithromycin or verapamil."
+        },
+        {
+          "row": 9,
+          "short": "Hypokalaemia, hypophosphataemia, diabetic ketoacidosis and Hashimoto thyroiditis can also cause it."
+        }
+      ]
+    },
+    {
+      "h": "How it shows",
+      "bridge": "It may go unnoticed, especially in unconscious patients or after surgery.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "The classic triad is pain, weakness and dark urine, but only a small minority have all three."
+        },
+        {
+          "row": 12,
+          "short": "It is crucial to look for weak or swollen muscle groups, dark urine and abnormal muscle enzymes."
+        },
+        {
+          "row": 30,
+          "short": "Compartment syndrome starts with a swollen, tense muscle and pain on passive stretching. Lost pulses and paralysis are rare or late."
+        }
+      ]
+    },
+    {
+      "h": "Tests",
+      "bridge": "A raised creatine kinase most commonly defines it.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "A heart attack, a stroke or a chronic muscle disorder can also raise creatine kinase."
+        },
+        {
+          "row": 16,
+          "short": "The dipstick can be falsely positive for blood, with no red cells under the microscope."
+        },
+        {
+          "row": 17,
+          "short": "Potassium, phosphate, uric acid and transaminases are also raised."
+        },
+        {
+          "row": 18,
+          "short": "Low calcium is common, because it moves into injured muscle."
+        },
+        {
+          "row": 31,
+          "short": "Replacing calcium is controversial, because low calcium at first is followed by high calcium."
+        }
+      ]
+    },
+    {
+      "h": "Why the kidneys and heart suffer",
+      "bridge": "Kidney injury has more than one cause.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Renal blood flow falls, myoglobin casts block the tubules, and the tubules are damaged directly."
+        },
+        {
+          "row": 21,
+          "short": "Hyperkalaemia can cause fatal arrhythmias, often without symptoms until the heart is affected."
+        },
+        {
+          "row": 20,
+          "short": "Compartment syndrome and disseminated intravascular coagulation are other main complications."
+        }
+      ]
+    },
+    {
+      "h": "Treatment",
+      "bridge": "The cause is controlled, fluids are given and complications are managed.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Early and aggressive fluids are crucial: they improve kidney blood flow and dilute and clear myoglobin."
+        },
+        {
+          "row": 25,
+          "short": "A potassium-free isotonic fluid is a reasonable first choice."
+        },
+        {
+          "row": 26,
+          "short": "Mannitol and bicarbonate have not been shown to prevent kidney injury."
+        },
+        {
+          "row": 27,
+          "short": "Hyperkalaemia: intravenous calcium if the ECG has changed, insulin with glucose or nebulised beta agonists, then removal of potassium."
+        },
+        {
+          "row": 28,
+          "short": "Medicines that are toxic to the kidneys should be avoided."
+        },
+        {
+          "row": 29,
+          "short": "Kidney replacement therapy should follow the usual reasons, not the creatine kinase level alone."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Acute kidney injury",
+          "url": "https://www.nhs.uk/conditions/acute-kidney-injury/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A dipstick positive for blood with no red cells suggests myoglobin.",
+    "Early fluids are the main way to protect the kidneys.",
+    "Hyperkalaemia can be fatal before it causes symptoms."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Fluid volumes and urine output targets"
+    },
+    {
+      "t": "When compartment syndrome needs surgery"
+    },
+    {
+      "t": "When a statin can be restarted"
+    },
+    {
+      "t": "How long to monitor creatine kinase"
+    }
+  ]
+}

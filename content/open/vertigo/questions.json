@@ -1,0 +1,429 @@
+{
+ "topic": "Vertigo",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "vert-999",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Warning signs",
+   "stem": "A 58-year-old man has sudden vertigo. His speech is slurred and his left arm feels numb.",
+   "task": "What should happen now?",
+   "options": [
+    {
+     "t": "Call 999 or go to A&E",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Book a GP appointment for next week",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Vertigo with trouble speaking or numbness in an arm needs 999 or A&E."
+    },
+    {
+     "t": "Rest and try balance exercises at home",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "These symptoms with vertigo need 999 or A&E straight away."
+    }
+   ],
+   "idea": "Vertigo with double vision or vision loss, hearing loss, trouble speaking, or weakness, numbness or tingling in an arm or leg needs 999 or A&E."
+  },
+  {
+   "id": "vert-urgent-gp",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Warning signs",
+   "stem": "A woman has vertigo, a very high temperature and keeps vomiting. She has no weakness and her speech is normal.",
+   "task": "What is the most fitting next step?",
+   "options": [
+    {
+     "t": "Ask for an urgent GP appointment or call NHS 111",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Wait a month, since vertigo usually settles",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Vertigo with vomiting or a very high temperature needs an urgent GP appointment or NHS 111."
+    },
+    {
+     "t": "Tell the DVLA and wait for their advice",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Drivers with vertigo must tell the DVLA, but her symptoms need an urgent GP appointment or NHS 111."
+    }
+   ],
+   "idea": "Vertigo with a severe headache, vomiting or feeling very sick, or a very high temperature needs an urgent GP appointment or NHS 111."
+  },
+  {
+   "id": "vert-bppv",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Mostly the inner ear",
+   "stem": "A man gets brief attacks of vertigo only when he turns his head in certain ways, such as rolling over in bed.",
+   "task": "Which cause of vertigo fits best?",
+   "options": [
+    {
+     "t": "Benign paroxysmal positional vertigo (BPPV)",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Labyrinthitis from a cold or flu virus",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Labyrinthitis is an inner ear infection; BPPV is the cause where specific head movements bring on vertigo."
+    },
+    {
+     "t": "A side effect of a medicine he takes",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Some medicines can cause vertigo, but vertigo set off by specific head movements fits BPPV."
+    }
+   ],
+   "idea": "In benign paroxysmal positional vertigo (BPPV), specific head movements cause vertigo; most common causes are inner ear problems."
+  },
+  {
+   "id": "vert-sba-scan",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Warning signs",
+   "stem": "A 71-year-old man with hypertension and atrial fibrillation has had constant vertigo and vomiting for seven hours. He cannot sit upright without support. His nystagmus changes direction when he looks from side to side, and there is vertical skew of the eyes. A CT scan of the head is reported as normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Brain MRI and neck vessel imaging",
+     "role": "key",
+     "rows": [
+      22,
+      20,
+      17
+     ]
+    },
+    {
+     "t": "Epley manoeuvre at the bedside",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      17
+     ],
+     "why": "This treats benign positional vertigo, which is brief and triggered by movement; his signs point to a central cause."
+    },
+    {
+     "t": "Referral for vestibular rehabilitation",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      17
+     ],
+     "why": "This is for vestibular loss such as neuritis; his eye signs and unstable trunk point to a stroke."
+    },
+    {
+     "t": "Discharge, as the CT excludes stroke",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "CT has very low sensitivity for posterior fossa stroke, so a normal scan does not exclude it."
+    },
+    {
+     "t": "Audiogram in the ENT clinic",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      17
+     ],
+     "why": "This helps with recurrent attacks and hearing loss in Ménière's disease; he needs urgent stroke imaging."
+    }
+   ],
+   "idea": "Imaging that includes the extracranial vessels is indicated in all patients with suspected posterior circulation stroke; CT is of little use in the posterior fossa."
+  },
+  {
+   "id": "vert-sba-neuritis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Mostly the inner ear",
+   "stem": "A 38-year-old woman has had constant spinning and vomiting since yesterday morning, two weeks after a cold. Her hearing is normal and she has no tinnitus. She walks unsteadily but without help. She has horizontal nystagmus that always beats to the left. The head impulse test is positive to the right, and there is no skew.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Right vestibular neuritis",
+     "role": "key",
+     "rows": [
+      16,
+      15,
+      19
+     ]
+    },
+    {
+     "t": "Cerebellar stroke",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      19
+     ],
+     "why": "This is suggested by nystagmus that changes direction, skew or being unable to stand; she has none of these."
+    },
+    {
+     "t": "Benign positional vertigo",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      24
+     ],
+     "why": "This gives brief attacks when the head moves; her vertigo is constant."
+    },
+    {
+     "t": "Ménière's disease",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This gives attacks with tinnitus, ear fullness and hearing loss, which she does not have."
+    },
+    {
+     "t": "Right labyrinthitis",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      15
+     ],
+     "why": "Labyrinthitis affects hearing as well; her hearing is normal."
+    }
+   ],
+   "idea": "In vestibular neuritis, horizontal nystagmus beats away from the affected ear and the head impulse test is positive towards the affected side."
+  },
+  {
+   "id": "vert-sba-epley",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Assessment and treatment",
+   "stem": "A 63-year-old woman has had two weeks of spinning that lasts under a minute when she rolls over in bed or looks up. She is well between attacks. On the Dix-Hallpike test with her head to the right, she develops vertigo and brief upbeating torsional nystagmus. Neurological examination and hearing are normal.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Epley manoeuvre",
+     "role": "key",
+     "rows": [
+      26,
+      25
+     ]
+    },
+    {
+     "t": "Regular antihistamine",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      26
+     ],
+     "why": "Antihistamines are sometimes used for vertigo symptoms, but a repositioning manoeuvre treats the cause here."
+    },
+    {
+     "t": "Course of antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Antibiotics are for vertigo caused by infection; she has no sign of this."
+    },
+    {
+     "t": "Migraine prevention",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This would suit vestibular migraine; she has no sensitivity to light or sound and her attacks are positional."
+    },
+    {
+     "t": "Antiplatelet treatment",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      28
+     ],
+     "why": "This is for a vascular cause; she has no neurological signs and a typical positional test."
+    }
+   ],
+   "idea": "Typical posterior canal benign positional vertigo can usually be treated effectively and immediately with an Epley or a Semont manoeuvre."
+  },
+  {
+   "id": "vert-sba-hearing",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Warning signs",
+   "stem": "A 66-year-old man with diabetes has had constant vertigo and vomiting since waking three hours ago. He has horizontal nystagmus that beats to the right only and a positive head impulse test to the left. There is no skew. He can stand unaided. He has also been unable to hear with his left ear since waking.",
+   "task": "Which finding most suggests a vascular cause rather than vestibular neuritis?",
+   "options": [
+    {
+     "t": "New hearing loss in one ear",
+     "role": "key",
+     "rows": [
+      18,
+      15
+     ]
+    },
+    {
+     "t": "Positive head impulse test",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "A positive test towards the affected side is typical of vestibular neuritis."
+    },
+    {
+     "t": "Nystagmus in one direction",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "This is typical of vestibular neuritis; nystagmus that changes direction would suggest a central cause."
+    },
+    {
+     "t": "Severe nausea and vomiting",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Nausea and vomiting are typical of vestibular neuritis."
+    },
+    {
+     "t": "Sudden start of the vertigo",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Vestibular neuritis also starts suddenly, so this does not separate the two."
+    }
+   ],
+   "idea": "Hearing loss or tinnitus with acute vertigo is a red flag for a vascular event."
+  },
+  {
+   "id": "vert-sba-meniere",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Mostly the inner ear",
+   "stem": "A 45-year-old man has had five attacks of spinning and vomiting in eight months, each lasting two to three hours. During attacks his right ear feels full and roars. Audiometry shows a low-frequency sensorineural hearing loss on the right that was not present two months ago. He has no headaches and his eardrums are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Ménière's disease",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Vestibular migraine",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "Sensitivity to light, sound or motion points to migraine; he has no headaches and has hearing loss that comes and goes."
+    },
+    {
+     "t": "Vestibular neuritis",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This is a sudden illness without hearing symptoms, not repeated attacks with hearing loss."
+    },
+    {
+     "t": "Labyrinthitis",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      27
+     ],
+     "why": "This is an inner ear infection, often after a cold, not repeated attacks over eight months."
+    },
+    {
+     "t": "Benign positional vertigo",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      24
+     ],
+     "why": "This is set off by certain head movements and does not cause hearing loss."
+    }
+   ],
+   "idea": "Ménière's disease gives vertigo attacks with tinnitus and fullness in one ear and a fluctuating low-frequency sensorineural hearing loss."
+  },
+  {
+   "id": "vert-sba-otoconia",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Mostly the inner ear",
+   "stem": "A 58-year-old man has had short bursts of spinning when he lies down or turns over in bed since a minor head injury three weeks ago. Hearing is normal. The Dix-Hallpike test brings on his symptoms with nystagmus that fades within 30 seconds.",
+   "task": "Which mechanism best explains his attacks?",
+   "options": [
+    {
+     "t": "Loose otoconia moving in a semicircular canal",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Inflammation of the vestibular nerve",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      15
+     ],
+     "why": "This is vestibular neuritis, which causes sudden, lasting vertigo rather than brief positional attacks."
+    },
+    {
+     "t": "Infection of the inner ear after a viral cold",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This is labyrinthitis, which is not set off only by certain positions."
+    },
+    {
+     "t": "Reduced blood flow to the cerebellum",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      28
+     ],
+     "why": "This would cause central signs, such as nystagmus that changes direction, double vision or dysarthria."
+    },
+    {
+     "t": "Tear in the wall of a vertebral artery",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Dissection causes head or neck pain with sudden vertigo, not brief positional attacks."
+    }
+   ],
+   "idea": "Benign paroxysmal positional vertigo is caused by dislodged otoconia that move under gravity within a semicircular canal."
+  }
+ ]
+}

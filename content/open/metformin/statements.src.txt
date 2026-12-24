@@ -1,0 +1,29 @@
+# Metformin: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: mhra-par-metformin, pmc7915435, pmc7846086, nhs-metformin-questions, gov-metformin-b12, pmc12845219.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | mechanism | always | core | mhra-par-metformin | b4.s1-s3 | Metformin | is | a biguanide that lowers the amount of sugar in the blood.
+1p | mechanism | always | core | pmc7915435 | b10.s4-s5 | Metformin | lowers glucose mainly by | inhibiting gluconeogenesis in the liver, so the liver releases less glucose.
+2 | mechanism | always | core | pmc7915435 | b10.s6 | Metformin's second important effect | is | better insulin signalling, which increases glucose uptake by skeletal muscle.
+16 | mechanism | rarely | core | pmc7846086 | b97.s4 | Hypoglycaemia | is rarely seen in | people taking metformin; one proposed reason is that the liver can still make glucose from other substances, such as amino acids.
+3p | indications | may | core | nhs-metformin-questions | b2+b3+b4+b5+b6 | Metformin | is used for | type 2 diabetes (alone or with other diabetes medicines), gestational diabetes, symptoms of polycystic ovary syndrome (now called PMOS), and type 1 diabetes combined with insulin.
+4 | side effects | often | core | nhs-metformin-questions | b31+b32+b33+b34+b35+b36 | Common side effects of metformin | include | nausea, vomiting, diarrhoea, tummy pain, loss of appetite and a change in taste.
+11 | management | should | core | mhra-par-metformin | b7.s3-s4 | Metformin tablets | should be taken | with or after a meal, to avoid side effects affecting digestion.
+5p | side effects | often | core | gov-metformin-b12 | b1 | Metformin | can commonly reduce | vitamin B12 levels, which may lead to vitamin B12 deficiency.
+5p | risk factors | always | core | gov-metformin-b12 | b2 | The risk of low vitamin B12 with metformin | increases with | a higher dose, longer treatment and other risk factors for vitamin B12 deficiency.
+5p,10p | monitoring | should | core | gov-metformin-b12 | b18.s1 | Vitamin B12 levels | should be tested in | people taking metformin who present with anaemia or neuropathy.
+10p | monitoring | consider | core | gov-metformin-b12 | b4+b18.s1 | Periodic vitamin B12 monitoring | should be considered in | people taking metformin who have risk factors for vitamin B12 deficiency.
+5p,13p | management | should | core | gov-metformin-b12 | b5 | When metformin has caused vitamin B12 deficiency, | give | corrective treatment and continue metformin for as long as it is tolerated and not contraindicated.
+6p | side effects | rarely | core | nhs-metformin-questions | b41+b42+b43 | Metformin | can rarely cause | lactic acidosis, with vomiting, stomach pain, muscle cramps, breathing problems and severe tiredness.
+6p,15 | risk factors | usually | core | pmc12845219 | b43.s4 | Metformin-associated lactic acidosis | occurs almost only when | metformin is continued during an acute illness, such as sepsis, dehydration, vomiting or diarrhoea, that reduces clearance by the kidneys and lets the drug build up.
+17 | mechanism | always | core | pmc12845219 | b43.s5 | Metformin | is cleared | almost entirely by the kidneys, so even a short spell of poor kidney function can markedly raise its level.
+7p | cautions | may | core | nhs-metformin-questions | b52+b53+b54+b55+b56+b57 | Metformin | may not be suitable for | people with a past allergic or serious reaction to it, liver and kidney problems, a severe infection, heart failure, or heavy alcohol use.
+8p | cautions | may | core | nhs-metformin-questions | b58.s2-s3+b61 | Metformin | can be taken | in pregnancy, and usually while breastfeeding, but a doctor should be asked first.
+9p | interactions | may | core | nhs-metformin-questions | b64+b65+b66+b67+b68 | Metformin | may not mix well with | diuretics, NSAIDs such as ibuprofen, and some blood pressure medicines.
+9p | interactions | should | core | nhs-metformin-questions | b71 | People taking metformin | should limit | alcohol, because it can increase the risk of serious side effects.
+10p | monitoring | should | core | mhra-par-metformin | b7.s1-s2 | Kidney function | is checked | in everyone taking metformin, and may need checking more often in older people or if the kidneys are not working normally.
+10p | monitoring | should | core | mhra-par-metformin | b7.s1 | Kidney function | should be checked | at least once a year in people taking metformin.
+12 | management | always | core | pmc12845219 | b43.s4+b43.s6 | In severe metformin-associated lactic acidosis, the treatment of choice | is | continuous renal replacement therapy.
+13p | cautions | should | core | nhs-metformin-questions | b20.s1-s2 | People taking metformin | should keep | taking it, because blood sugar may start to rise again if they stop.
+14 | side effects | may | core | nhs-metformin-questions | b30 | The risk of side effects | may be higher when | metformin is taken with another glucose-lowering medicine, such as insulin.
+15 | cautions | should | core | nhs-metformin-questions | b18+b19 | People taking metformin who get vomiting, diarrhoea or a fever | should ask | a pharmacist or doctor for advice, or follow the advice already given, because they may become dehydrated.
