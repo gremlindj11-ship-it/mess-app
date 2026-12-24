@@ -1,0 +1,32 @@
+# Retinoblastoma: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-retinoblastoma-symptoms, nhs-retinoblastoma-causes, nhs-retinoblastoma-tests, nhs-retinoblastoma-treatment, nhs-retinoblastoma, pmc8037190, pmc8204763, pmc7465685, pmc9670800.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | pathophysiology | always | core | nhs-retinoblastoma | b1.s1-s2 | Retinoblastoma | is | a rare cancer of the retina that can affect young children.
+1p | pathophysiology | most | extension | pmc9670800 | b1.s1 | Retinoblastoma | is | the most frequent malignant tumour inside the eye in childhood.
+2 | mechanism | always | core | pmc8204763 | b3.s2 | Retinoblastoma | occurs when | both copies of the RB1 tumour suppressor gene are mutated.
+3p | pathophysiology | always | core | pmc8037190 | b2.s1+b4.s1 | Almost all retinoblastomas come from loss of the RB1 gene, | through either | two mutations in the tumour cells, or one inherited or germline mutation followed by a second in the eye.
+3p,17p | mechanism | always | core | pmc8204763 | b10.s1 | Bilateral retinoblastoma | is always due to | a germline mutation.
+3p | cautions | do not | core | pmc8204763 | b27.s2 | In retinoblastoma of one eye, | it should not be assumed | that the mutation is confined to the tumour.
+3p | pathophysiology | usually | extension | pmc8204763 | b3.s1+b3.s4 | Most germline cases of retinoblastoma | come from | a new mutation, with no family history.
+4 | clinical features | most | core | nhs-retinoblastoma-symptoms | b2 | The main symptom of retinoblastoma | is | a white glow or white reflection in the pupil.
+4p | clinical features | may | core | nhs-retinoblastoma-symptoms | b2+b3 | In retinoblastoma, the white reflection | may be seen | by just looking at the eye, in low light or in flash photographs.
+5p | clinical features | often | core | pmc9670800 | b11.s5 | Strabismus (squint) | is | the second most common early sign of retinoblastoma.
+5p | clinical features | may | core | nhs-retinoblastoma-symptoms | b5+b7+b8+b9+b10+b11 | Other symptoms of retinoblastoma | can include | a change in iris colour, swelling around the eye, uncontrolled eye movements, vision problems and pain in one or both eyes.
+6 | clinical features | may | core | nhs-retinoblastoma-symptoms | b11.h+b12 | A child with retinoblastoma | may otherwise | seem well.
+7p,16p | clinical features | often | core | pmc9670800 | b11.s1+b11.s3-s4 | Retinoblastoma first changes the red reflex, | but this often | goes unnoticed, so diagnosis is usually made late, with a worse prognosis.
+7p | management | must | core | nhs-retinoblastoma-symptoms | b13+b14+b15+b16+b17+b18 | Signs of retinoblastoma such as a white reflection in the pupil, a swollen or painful eye, vision problems or uncontrolled eye movements | need | an urgent GP or optician appointment.
+8p | investigations | may | core | nhs-retinoblastoma-tests | b2+b3+b4+b5+b6+b7 | Tests for retinoblastoma | may include | a red reflex test, an ultrasound scan of the eye, a blood test for gene changes, a vision test and an MRI scan.
+8p | investigations | may | core | nhs-retinoblastoma-tests | b1+b8.s1-s2 | Very young children having tests for retinoblastoma | may need | sedation or a general anaesthetic, so that the eyes can be examined closely.
+9 | investigations | do not | core | pmc8037190 | b2.s1-s2 | In retinoblastoma, a tumour biopsy | is not performed, | because of the risk of spreading the tumour.
+10p | management | always | core | pmc7465685 | b26.s1 | Treatment of retinoblastoma | aims | first to save the child's life, then the eye and the sight.
+10p | management | may | core | nhs-retinoblastoma-treatment | b15 | In retinoblastoma, laser treatment | may be used | when the tumour is small and at the back of the eye.
+10p | management | may | core | nhs-retinoblastoma-treatment | b18+b19+b20 | In retinoblastoma, cryotherapy | may be used | when the tumour is small or on the outer edge of the retina.
+11p | management | may | core | nhs-retinoblastoma-treatment | b22+b23+b24 | Chemotherapy for retinoblastoma | may be used | to shrink the tumour before another treatment, or when cancer is in both eyes or has spread.
+12 | management | sometimes | core | nhs-retinoblastoma-treatment | b1+b27+b28+b29+b30 | In retinoblastoma, surgery to remove the eye (enucleation) | may be needed | when the cancer is spreading to other parts of the eye or other treatments have not worked.
+13p | prognosis | usually | core | nhs-retinoblastoma-treatment | b1+b2 | Retinoblastoma can usually be treated successfully if found early, | but there is a high chance | of losing some or all of the sight in the affected eye.
+13p | prognosis | always | core | pmc7465685 | b3.s1-s2 | Untreated retinoblastoma | is fatal, | and delay in treatment brings a risk of metastasis.
+13p | complications | may | core | pmc8037190 | b4.s1-s2 | People with a constitutional RB1 mutation | are at risk of | retinoblastoma in both eyes and, later in life, of other cancers such as osteosarcoma and soft-tissue sarcoma.
+14p | prevention | should | core | nhs-retinoblastoma-causes | b4+b5 | A child with a close relative who has had retinoblastoma | should be considered for | screening tests, which can be done from birth and can find it early.
+15p | differential | may | core | pmc9670800 | b35.s1 | The differential diagnosis of retinoblastoma | includes | Coats disease, persistent hyperplastic primary vitreous, cataract, vitreous haemorrhage, ocular toxocariasis and retinal detachment.
+18 | prognosis | often | extension | pmc8204763 | b26.s2-s3 | In less developed countries, retinoblastoma | is often diagnosed later, | with more advanced disease and worse outcomes. | @LMIC

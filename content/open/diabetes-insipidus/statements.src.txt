@@ -1,0 +1,33 @@
+# Diabetes insipidus: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-diabetes-insipidus, nhs-diabetes-insipidus-causes, nhs-diabetes-insipidus-diagnosis, nhs-diabetes-insipidus-treatment, nhs-diabetes-insipidus-symptoms, pmc11750692, pmc9759163.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | pmc11750692 | b3.s1-s2 | Diabetes insipidus | is | a rare disease in which the kidney cannot concentrate urine, through lack of antidiuretic hormone or inability to respond to it, so excess dilute urine is passed.
+2,14p | pathophysiology | always | core | pmc9759163 | b1.s2 | Central diabetes insipidus and nephrogenic diabetes insipidus | have a proposed name change | to arginine vasopressin (AVP) deficiency and AVP resistance, respectively.
+2p | pathophysiology | most | core | nhs-diabetes-insipidus | b23+b34 | In AVP deficiency, the most common type of diabetes insipidus, | too little AVP is made, so | the kidneys cannot make enough concentrated urine and too much water is passed.
+2p | pathophysiology | rarely | core | nhs-diabetes-insipidus | b24+b37 | In AVP resistance, a rarer form of diabetes insipidus, | there is enough AVP, but | the kidneys do not respond to it.
+3 | mechanism | always | core | pmc11750692 | b4.s1-s3+b6 | Antidiuretic hormone | normally binds | its vasopressin receptor in the kidney tubule and activates aquaporin channels; without this, as in diabetes insipidus, urine cannot be concentrated.
+4 | risk factors | most | core | nhs-diabetes-insipidus-causes | b11+b12+b13+b14 | The most common causes of AVP deficiency | are | a brain tumour or severe head injury that damages the hypothalamus or pituitary gland, and complications of brain or pituitary surgery.
+5 | risk factors | most | core | nhs-diabetes-insipidus-causes | b36+b38 | Lithium | is the most common cause of | acquired AVP resistance; long-term use can damage kidney cells so they no longer respond to AVP.
+5 | risk factors | may | core | nhs-diabetes-insipidus-causes | b43+b44+b45+b46+b47 | Other causes of acquired AVP resistance | include | hypercalcaemia, hypokalaemia, pyelonephritis and ureteral obstruction.
+6 | clinical features | most | core | pmc11750692 | b28.s1 | Polyuria, polydipsia and nocturia | are | the most common presenting symptoms of diabetes insipidus.
+6 | clinical features | may | core | nhs-diabetes-insipidus-symptoms | b9+b10+b11+b12+b13+b14 | In children too young to say they are thirsty, diabetes insipidus | may show as | excessive crying, irritability, slow growth, high body temperature and unexplained weight loss.
+14,15 | differential | always | core | pmc11750692 | b29.s1 | The differential diagnosis of polyuria and polydipsia | includes | diabetes insipidus, primary polydipsia, solute diuresis (such as uncontrolled diabetes mellitus) and an appropriate diuretic response.
+14 | differential | may | core | nhs-diabetes-insipidus-diagnosis | b11 | A large amount of sugar in the urine | may be a sign of | type 1 or type 2 diabetes rather than diabetes insipidus.
+7,15p | investigations | always | core | pmc11750692 | b30.s4-s5 | In a patient with hypotonic polyuria, a high serum sodium | points to | diabetes insipidus, while a low serum sodium points to primary polydipsia.
+7p | investigations | most | core | pmc11750692 | b30.s6 | Most patients with diabetes insipidus | have | a serum sodium in the normal range, because they drink to thirst, so need further tests.
+8 | investigations | always | core | pmc11750692 | b31.s1+b31.s3 | The gold standard test for diabetes insipidus | is | an indirect water deprivation test, in which the kidneys remain unable to concentrate urine.
+8p,15 | investigations | should | core | pmc11750692 | b31.s3+b31.s7 | In a water deprivation test, urine osmolality | should rise | in primary polydipsia or normal renal function, but stays low in diabetes insipidus.
+8,17 | investigations | always | core | pmc11750692 | b32.s1-s3 | After desmopressin following water deprivation, urine osmolality | rises clearly in | complete central diabetes insipidus, and shows no or minimal rise in complete nephrogenic diabetes insipidus.
+9 | investigations | may | core | nhs-diabetes-insipidus-diagnosis | b19 | An MRI scan | may be needed when | cranial diabetes insipidus from damage to the hypothalamus or pituitary gland is suspected.
+10 | management | most | core | pmc11750692 | b38.s1-s2 | Desmopressin, a synthetic vasopressin, | is | the main treatment for central diabetes insipidus.
+10p | management | may | core | nhs-diabetes-insipidus-treatment | b3+b5 | Mild AVP deficiency | may need | no medical treatment, and drinking more water may ease symptoms.
+11p,12p | management | always | core | pmc11750692 | b37.s1-s2 | Adequate access to water, drinking to thirst, | is | a mainstay of treatment for both central and nephrogenic diabetes insipidus.
+11 | management | should | core | pmc11750692 | b52.s1 | Acquired nephrogenic diabetes insipidus | should be treated by | reversing the underlying cause, if possible.
+11,17p | management | usually | core | nhs-diabetes-insipidus-treatment | b37 | AVP resistance | usually cannot be treated with | desmopressin, because the kidneys do not respond to AVP.
+11 | management | may | core | nhs-diabetes-insipidus-treatment | b44 | More severe AVP resistance | may be treated with | a thiazide diuretic and a non-steroidal anti-inflammatory drug together, to reduce urine volume.
+12 | management | always | core | pmc11750692 | b61.s1+b61.s8 | In diabetes insipidus with hypernatraemic dehydration from inadequate fluid intake, | hospital admission is indicated and, | in the absence of hypovolaemic shock, hypotonic intravenous fluids are needed.
+12 | cautions | should | core | pmc11750692 | b63.s1-s2+b61.s1 | In chronic hypernatraemia from diabetes insipidus, rapid correction | should be avoided because | it can lead to cerebral oedema.
+13 | side effects | often | core | pmc11750692 | b46.s1-s3 | Hyponatraemia | is a common complication when | starting desmopressin, because water drunk beyond need is no longer lost through the kidneys.
+16 | cautions | sometimes | core | pmc9759163 | b6.s5 | Withholding desmopressin | has caused | serious harm, including death, in several patients with central diabetes insipidus.
+11p | cautions | may | core | nhs-lithium-about | b66+b67+b68+b69 | Non-steroidal anti-inflammatory drugs and diuretics | may not mix well with | lithium.

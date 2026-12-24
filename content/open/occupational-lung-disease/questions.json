@@ -1,0 +1,285 @@
+{
+ "topic": "Occupational lung disease",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "occ-sba-pef",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Prove the link",
+   "stem": "A 34-year-old man has worked in a bakery for 3 years. For 6 months he has had wheeze and chest tightness, worse by the end of each shift. He was well during a 2-week holiday. He also has sneezing and itchy eyes at work. Spirometry in clinic today is normal.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Peak flow at work and off work",
+     "role": "key",
+     "rows": [
+      12,
+      11,
+      7
+     ]
+    },
+    {
+     "t": "High-resolution CT of the chest",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      7
+     ],
+     "why": "This is for suspected pneumoconiosis; he has a pattern of occupational asthma."
+    },
+    {
+     "t": "Peak flow after a month off sick",
+     "role": "do not",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Tests should be done while he is still in the job, so that the two can be compared."
+    },
+    {
+     "t": "Interferon gamma release assay",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      7
+     ],
+     "why": "This tests for tuberculosis infection, which does not improve on holiday."
+    },
+    {
+     "t": "No test, as spirometry is normal",
+     "role": "do not",
+     "rows": [
+      11,
+      10
+     ],
+     "why": "Asthma varies, so one normal result does not exclude it; objective tests are needed."
+    }
+   ],
+   "idea": "Monitoring peak flow at work and off work increases the likelihood of a correct diagnosis of occupational asthma."
+  },
+  {
+   "id": "occ-sba-stop",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Remove the cause",
+   "stem": "A 41-year-old car spray painter has occupational asthma caused by diisocyanates, confirmed by a specialist centre. He uses an inhaled corticosteroid with a long-acting bronchodilator correctly, but still wheezes at work. He asks what gives him the best chance of recovery.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Move to work without this exposure",
+     "role": "key",
+     "rows": [
+      14,
+      16
+     ]
+    },
+    {
+     "t": "Do the same work for fewer hours",
+     "role": "do not",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "Complete avoidance works better than partial reduction."
+    },
+    {
+     "t": "Take a higher inhaler dose and stay",
+     "role": "do not",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "Even aggressive drug treatment is not a reasonable alternative to removing the cause."
+    },
+    {
+     "t": "Take oral prednisolone before shifts",
+     "role": "do not",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "This leaves the exposure in place and adds the harms of steroids."
+    },
+    {
+     "t": "Wait until spirometry has worsened",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Early removal is linked with a better outcome."
+    }
+   ],
+   "idea": "People with sensitiser-induced occupational asthma should be strongly advised to stop exposure, ideally by complete relocation."
+  },
+  {
+   "id": "occ-sba-asb",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Better on holiday, or breathless years later",
+   "stem": "A 73-year-old retired demolition worker has had slowly worsening breathlessness and a dry cough for 6 years. He stopped work 15 years ago and has never smoked. He has finger clubbing and fine crackles at both bases. High-resolution CT shows basal fibrosis with subpleural lines and pleural thickening.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Asbestosis",
+     "role": "key",
+     "rows": [
+      17,
+      18,
+      28
+     ]
+    },
+    {
+     "t": "Silicosis",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21,
+      17
+     ],
+     "why": "He may have met both dusts, but basal fibrosis with pleural disease suggests asbestos."
+    },
+    {
+     "t": "Occupational asthma",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      18
+     ],
+     "why": "This varies with work and does not cause clubbing or fibrosis."
+    },
+    {
+     "t": "COPD",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      18
+     ],
+     "why": "This would not explain clubbing, crackles and fibrosis in someone who has never smoked."
+    },
+    {
+     "t": "Mesothelioma",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      18
+     ],
+     "why": "Asbestos also causes this cancer, but CT shows lung fibrosis and no pleural mass."
+    }
+   ],
+   "idea": "Asbestosis can cause breathlessness, cough and finger clubbing decades after work with asbestos, such as in demolition."
+  },
+  {
+   "id": "occ-sba-tb",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Later risks",
+   "stem": "A 47-year-old kitchen worktop fitter with known silicosis has had 6 weeks of cough with blood-stained sputum, night sweats and 5 kg of weight loss. Chest X-ray shows a new cavity in the right upper lobe as well as his known nodules.",
+   "task": "Which investigation is most likely to confirm the cause of his new symptoms?",
+   "options": [
+    {
+     "t": "Mycobacterial microscopy and culture",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Spirometry with bronchodilator reversibility",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "This assesses lung function but would not explain a new cavity."
+    },
+    {
+     "t": "Peak flow at work and off work",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      24
+     ],
+     "why": "This is for suspected occupational asthma."
+    },
+    {
+     "t": "Specific inhalation challenge with silica",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      21
+     ],
+     "why": "Inhalation challenge is for occupational asthma; silica causes fibrosis."
+    },
+    {
+     "t": "Echocardiogram and brain natriuretic peptide",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "Heart failure can complicate silicosis, but does not cause a cavity."
+    }
+   ],
+   "idea": "Silicosis can increase the risk of tuberculosis, so a test for it may be recommended."
+  },
+  {
+   "id": "occ-sba-lat",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What was breathed in at work",
+   "stem": "A 29-year-old woman has worked with laboratory mice for 2 years without symptoms. She now wheezes within minutes of handling them. Skin prick testing to mouse urine protein is positive.",
+   "task": "What best explains the delay before her symptoms began?",
+   "options": [
+    {
+     "t": "Sensitisation during a latency period",
+     "role": "key",
+     "rows": [
+      3,
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Gradual build-up of lung fibrosis",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      3
+     ],
+     "why": "This explains silicosis, which causes persistent breathlessness, not wheeze on contact."
+    },
+    {
+     "t": "High exposure to an irritant gas",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      2
+     ],
+     "why": "Irritant-induced asthma can occur without a latency period."
+    },
+    {
+     "t": "Pre-existing asthma made worse by dust",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      3
+     ],
+     "why": "She had no asthma before, and her skin test shows a specific allergy."
+    },
+    {
+     "t": "Slow clearance of fibres from the pleura",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      3
+     ],
+     "why": "Asbestos disease can be delayed, but does not cause wheeze on contact with animals."
+    }
+   ],
+   "idea": "Sensitiser-induced occupational asthma follows a latency period."
+  }
+ ]
+}

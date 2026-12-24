@@ -1,0 +1,344 @@
+{
+ "topic": "Subdural haematoma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "sdh-sba-chronic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What it looks like",
+   "stem": "An 82-year-old man has become slowly more confused and unsteady over four weeks, with a dull daily headache. He takes apixaban for atrial fibrillation. He remembers no injury. He is drowsy, with mild left arm weakness. He is afebrile and his glucose is normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Chronic subdural haematoma",
+     "role": "key",
+     "rows": [
+      13,
+      14,
+      7
+     ]
+    },
+    {
+     "t": "Acute subdural haematoma",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      10,
+      13
+     ],
+     "why": "This follows a traumatic brain injury; a course developing over weeks fits a chronic collection."
+    },
+    {
+     "t": "Extradural haematoma",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25,
+      13
+     ],
+     "why": "This commonly follows a temporal bone fracture, and he has a slow course with no known injury."
+    },
+    {
+     "t": "Lewy body dementia",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      7
+     ],
+     "why": "New headache, drowsiness and arm weakness over weeks on an anticoagulant fit a chronic subdural haematoma better."
+    },
+    {
+     "t": "Acute ischaemic stroke",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      10
+     ],
+     "why": "His weakness is mild and part of a picture that has built up over four weeks, not a sudden loss of function."
+    }
+   ],
+   "idea": "Chronic subdural haematoma often develops insidiously over weeks, with headache, confusion and gait disturbance, and many patients recall no injury."
+  },
+  {
+   "id": "sdh-sba-ct",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Reading the scan",
+   "stem": "A 34-year-old woman is brought in after coming off a motorbike. Her Glasgow Coma Scale score is 9. Non-contrast CT shows a uniformly bright, crescent-shaped collection over the left hemisphere that extends past the coronal suture, with midline shift.",
+   "task": "What is the source of bleeding most likely to be?",
+   "options": [
+    {
+     "t": "Bridging veins",
+     "role": "key",
+     "rows": [
+      2,
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Middle meningeal artery",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      26,
+      18
+     ],
+     "why": "This is a common source of an extradural haematoma, which is lens-shaped and confined at the sutures."
+    },
+    {
+     "t": "Middle meningeal vein",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      26,
+      18
+     ],
+     "why": "Rupture of this vein causes an extradural haematoma, which is lens-shaped and confined at the sutures."
+    },
+    {
+     "t": "New capillaries in a membrane",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      20,
+      19
+     ],
+     "why": "These bleed in a chronic subdural haematoma, which is typically hypodense rather than bright."
+    },
+    {
+     "t": "Capillaries of the brain itself",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      18
+     ],
+     "why": "A crescent-shaped collection crossing sutures lies in the subdural space, not within the brain."
+    }
+   ],
+   "idea": "Acute subdural haematoma follows rupture of bridging veins and appears as a crescent that is not confined by the skull sutures."
+  },
+  {
+   "id": "sdh-sba-burr",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Watch or operate",
+   "stem": "A 79-year-old woman has had two weeks of headache, confusion and worsening right leg weakness. CT shows a large left hypodense, crescent-shaped collection without septations, and marked mass effect. She was independent before this and is fit for an operation.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Burr-hole evacuation with a drain",
+     "role": "key",
+     "rows": [
+      34,
+      29
+     ]
+    },
+    {
+     "t": "Burr-hole evacuation without a drain",
+     "role": "do not",
+     "rows": [
+      34
+     ],
+     "why": "A closed subdural drain reduces recurrence and mortality compared with no drain."
+    },
+    {
+     "t": "Craniotomy with membrane removal",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      34
+     ],
+     "why": "This is reserved for organised or loculated haematomas, or repeated recurrence after less invasive surgery."
+    },
+    {
+     "t": "Close observation with repeat imaging",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "This may suit people with no symptoms or mild ones; she has weakness and marked mass effect."
+    },
+    {
+     "t": "Dexamethasone for several weeks",
+     "role": "do not",
+     "rows": [
+      36,
+      34
+     ],
+     "why": "Routine steroids are no longer recommended: functional outcomes were worse, with more serious adverse events."
+    }
+   ],
+   "idea": "For symptomatic chronic subdural haematoma with mass effect, burr-hole evacuation with a closed subdural drain is first-line."
+  },
+  {
+   "id": "sdh-sba-lucid",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Reading the scan",
+   "stem": "A 19-year-old man is hit on the side of the head during a rugby match. He is knocked out for a minute, then recovers and talks normally. Two hours later he becomes increasingly drowsy and vomits. CT shows a temporal bone fracture and a bright, lens-shaped collection.",
+   "task": "Where is the blood collecting?",
+   "options": [
+    {
+     "t": "Between the skull and the dura",
+     "role": "key",
+     "rows": [
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "t": "Between the dura and the arachnoid",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      18,
+      26
+     ],
+     "why": "This is a subdural haematoma, which is crescent-shaped and not confined by the sutures."
+    },
+    {
+     "t": "Between membranes under the dura",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      20
+     ],
+     "why": "This describes a chronic subdural collection, typically hypodense and developing over weeks."
+    },
+    {
+     "t": "Between the arachnoid and the pia",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      26
+     ],
+     "why": "A lens shape comes from dural attachments at the sutures, so the blood lies outside the dura."
+    },
+    {
+     "t": "Between the lobes of the brain",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      26
+     ],
+     "why": "A lens shape comes from dural attachments at the sutures, so the blood lies outside the dura."
+    }
+   ],
+   "idea": "An extradural haematoma lies between the skull and the dura, is lens-shaped, and may present with a lucid interval."
+  },
+  {
+   "id": "sdh-sba-steroid",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Watch or operate",
+   "stem": "A 77-year-old man has a small chronic subdural haematoma with no mass effect. He has a mild headache and a normal neurological examination. He has severe heart failure. His family asks if a course of dexamethasone would shrink the haematoma and avoid an operation.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Close observation without steroids",
+     "role": "key",
+     "rows": [
+      28,
+      36
+     ]
+    },
+    {
+     "t": "Dexamethasone with close observation",
+     "role": "do not",
+     "rows": [
+      36,
+      28
+     ],
+     "why": "Routine steroids are no longer recommended: functional outcomes were worse, with more serious adverse events."
+    },
+    {
+     "t": "Burr-hole evacuation with a drain",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      28
+     ],
+     "why": "This is first-line when there are symptoms with mass effect; he has mild symptoms and a high surgical risk."
+    },
+    {
+     "t": "Craniotomy with membrane removal",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      28
+     ],
+     "why": "This is reserved for organised or loculated haematomas, or repeated recurrence."
+    },
+    {
+     "t": "Dexamethasone after burr-hole surgery",
+     "role": "do not",
+     "rows": [
+      36,
+      28
+     ],
+     "why": "Routine steroids are not recommended, and he does not have the mass effect that calls for surgery."
+    }
+   ],
+   "idea": "Mildly symptomatic chronic subdural haematoma may be observed closely, and routine corticosteroids are no longer recommended."
+  },
+  {
+   "id": "sdh-sba-recur",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Coming back and recovering",
+   "stem": "A 74-year-old man had burr-hole evacuation of a chronic subdural haematoma five weeks ago. The scan after surgery showed that it had drained well. His headache and confusion have now returned, and CT shows a new collection on the same side. He has had no further falls.",
+   "task": "What best explains the recurrence?",
+   "options": [
+    {
+     "t": "Repeated bleeding from fragile membrane vessels",
+     "role": "key",
+     "rows": [
+      39,
+      6
+     ]
+    },
+    {
+     "t": "Incomplete drainage at the first operation",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "His scan showed good drainage, and recurrence is thought to come from the membranes rather than inadequate evacuation."
+    },
+    {
+     "t": "Rupture of the middle meningeal artery",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      39
+     ],
+     "why": "This is a common source of an extradural haematoma after a temporal bone fracture."
+    },
+    {
+     "t": "Fresh tearing of cortical bridging veins",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      39
+     ],
+     "why": "This happens in an acute traumatic subdural haematoma; he has had no new injury."
+    },
+    {
+     "t": "Leakage of cerebrospinal fluid into the space",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      39
+     ],
+     "why": "A fluid collection such as a hygroma can look similar, but recurrence is thought to be driven by the membranes."
+    }
+   ],
+   "idea": "Recurrence is thought to be driven by persistent inflammation, new vessel growth and tiny repeated bleeds in the membranes."
+  }
+ ]
+}

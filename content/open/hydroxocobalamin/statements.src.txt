@@ -1,0 +1,29 @@
+# Hydroxocobalamin: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-hydroxocobalamin-questions, pmc8471716, nhs-b12-folate-treatment, nhs-b12-folate-causes, pmc12961199, pmc12767669.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | mechanism | always | core | nhs-hydroxocobalamin-questions | b2.s1+b3.s1 | Hydroxocobalamin | is | a man-made version of vitamin B12, which the body needs to make red blood cells.
+1p | mechanism | always | core | pmc8471716 | b9.s5 | Lack of vitamin B12 or folic acid | causes | megaloblastic anaemia through impaired DNA synthesis, because both are needed to make red blood cells.
+2 | indications | usually | core | nhs-b12-folate-treatment | b2 | Vitamin B12 deficiency anaemia | is usually treated with | injections of hydroxocobalamin.
+3 | indications | usually | core | nhs-b12-folate-treatment | b17 | Vitamin B12 deficiency that is not caused by diet | usually needs | injections of hydroxocobalamin for the rest of the person's life.
+16 | mechanism | always | core | nhs-b12-folate-causes | b7+b8 | In pernicious anaemia, vitamin B12 | cannot be absorbed because | the immune system attacks the stomach cells that make intrinsic factor.
+3p | indications | often | core | nhs-b12-folate-causes | b4 | Vitamin B12 deficiency in the UK | is most often caused by | pernicious anaemia.
+5 | management | usually | core | nhs-hydroxocobalamin-questions | b5.s1+b6 | Hydroxocobalamin | is given as | an injection, a few times a week at first and then less often as symptoms get better.
+5p | management | may | core | nhs-b12-folate-treatment | b6+b7 | Vitamin B12 deficiency caused by diet | may be treated with | daily vitamin B12 tablets or occasional injections of hydroxocobalamin.
+4 | indications | may | core | pmc12961199 | b5.s1-s2 | Hydroxocobalamin | is given intravenously for | suspected cyanide poisoning, for example from smoke inhalation in a fire.
+17 | mechanism | always | core | pmc12961199 | b5.s2 | Hydroxocobalamin | binds | cyanide to form cyanocobalamin, which is passed in the urine.
+17p | mechanism | always | core | pmc12961199 | b5.s2 | Hydroxocobalamin, unlike older cyanide antidotes, | does not cause | methaemoglobinaemia, so the blood keeps its capacity to carry oxygen.
+6 | side effects | may | core | nhs-hydroxocobalamin-questions | b11+b12+b13+b14+b15+b16+b17 | Side effects of hydroxocobalamin | include | pain, swelling or itching at the injection site, nausea, diarrhoea, headaches, dizziness and hot flushes.
+6p | side effects | may | core | pmc12961199 | b81.s2 | Hydroxocobalamin for cyanide poisoning | can cause | skin discolouration, coloured urine and a mild rise in blood pressure, which are generally short-lived and harmless.
+7 | side effects | rarely | core | nhs-hydroxocobalamin-questions | b20+b21+b22+b23+b24 | Serious side effects of hydroxocobalamin, most of them rare, | include | anaphylaxis, arrhythmia and blistering skin reactions.
+8 | cautions | may | core | nhs-hydroxocobalamin-questions | b31+b32+b33 | Hydroxocobalamin | may not be suitable for | people who are allergic to cobalt, or who have had a serious reaction to it before.
+9 | cautions | usually | core | nhs-hydroxocobalamin-questions | b35+b37 | Hydroxocobalamin | can usually be given | in pregnancy, and may be possible while breastfeeding, after checking with a pharmacist or doctor.
+10 | interactions | may | core | nhs-hydroxocobalamin-questions | b39 | Oral contraceptives | may not mix well with | hydroxocobalamin.
+10p | interactions | may | core | pmc12767669 | b45.s1 | Hydroxocobalamin given as a cyanide antidote | can interfere with | pulse oximetry and serum creatinine measurements.
+11 | management | may | core | nhs-hydroxocobalamin-questions | b8 | Missing an injection of hydroxocobalamin | may | let the vitamin B12 level fall further and make symptoms worse.
+12 | differential | always | core | nhs-b12-folate-treatment | b20 | Hydroxocobalamin | is preferred to cyanocobalamin for injections in the UK because | it stays in the body for longer.
+13 | differential | usually | core | nhs-b12-folate-treatment | b21 | Folate deficiency anaemia | is usually treated with | daily folic acid tablets.
+14 | cautions | must | core | nhs-b12-folate-treatment | b31+b32+b33 | Vitamin B12 level | should be checked before | folic acid is started, because folic acid can mask a vitamin B12 deficiency that could then harm the nervous system.
+15 | management | should | core | nhs-b12-folate-treatment | b18 | People with nerve symptoms from vitamin B12 deficiency, such as numbness or tingling in the hands and feet, | should be | referred to a haematologist and may need more frequent injections.
+15p | clinical features | may | core | pmc8471716 | b17.s2 | Nerve damage from vitamin B12 deficiency | can occur | without anaemia or large red blood cells.
+15 | management | should | core | gov-metformin-b12 | b13.s3 | Neuropathy caused by vitamin B12 deficiency | should be | diagnosed and treated as soon as possible, to avoid permanent symptoms.

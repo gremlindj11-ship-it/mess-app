@@ -1,0 +1,33 @@
+# Varicose veins: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-varicose-veins, nhs-varicose-eczema, nhs-leg-ulcer-causes, pmc8348673, pmc10853729.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | usually | core | nhs-varicose-veins | b1.s1+b2 | Varicose veins | are | widened veins that look swollen and twisted under the skin, may feel lumpy, and are usually on the legs.
+2 | mechanism | always | core | nhs-varicose-veins | b70 | Varicose veins | happen when | the valves that control blood flow in a vein do not work properly, so blood builds up and puts pressure on the vein, which makes it swell and twist.
+2 | mechanism | always | core | pmc10853729 | b10.s4+b7 | Valves in the leg veins | prevent | backward flow of blood when the muscles relax; varicose veins develop in this system.
+3 | risk factors | may | core | nhs-varicose-veins | b71+b72+b73+b74+b75+b76+b77 | Varicose veins | are more likely in people who | are women, are older, are overweight, are pregnant, spend a lot of time standing or sitting, or have family members with varicose veins.
+4 | risk factors | may | core | nhs-varicose-veins | b71+b78 | Varicose veins | are more likely in people who | have had a deep vein thrombosis.
+4 | risk factors | most | core | pmc8348673 | b22+b23.s1 | The most common cause of secondary intravenous chronic venous disease, in which the vein wall and valves are damaged by an earlier event, | is | a previous acute deep vein thrombosis.
+5 | clinical features | sometimes | core | nhs-varicose-veins | b2.s1+b6+b7+b8+b9 | Varicose veins | sometimes cause | pain, aching or heaviness in the legs, skin changes such as itching, colour changes or dry, scaly skin, and swollen ankles or legs.
+5 | clinical features | may | core | nhs-varicose-veins | b2.s1+b10 | Leg symptoms of varicose veins | may be worse | after standing for a long time and may get better on resting with the legs up.
+6 | clinical features | may | core | pmc10853729 | b3.s7-s8 | Untreated chronic venous insufficiency | may progress to | oedema, persistent skin discolouration, eczema, lipodermatosclerosis and venous ulcers.
+6 | mechanism | usually | extension | pmc8348673 | b15.s2 | Pigmentation in chronic venous insufficiency | appears to be caused mainly by | haemosiderin deposits.
+6 | clinical features | always | extension | pmc8348673 | b15.s2 | Lipodermatosclerosis | is | a chronic fibrosing panniculitis related to chronic venous insufficiency.
+7p | differential | usually | core | nhs-varicose-veins | b12 | Spider or thread veins | differ from varicose veins: they are | small red, blue or purple veins that are usually harmless.
+7p | differential | should | core | pmc8348673 | b14.s4-s5 | In ankle oedema thought to be from chronic venous insufficiency, the differential diagnosis | should exclude | other causes, such as cardiac failure, hypoalbuminaemia or hypothyroidism.
+9 | investigations | usually | core | nhs-varicose-veins | b28 | Duplex ultrasound, a scan that checks blood flow, | is usually used by specialists to | confirm varicose veins and plan treatment.
+8,10 | investigations | should | core | pmc8348673 | b91.s6-s7 | Before compression therapy for venous disease, the ankle brachial pressure index | should be | measured to rule out arterial disease, because compression might worsen the blood flow to the leg.
+11 | management | may | core | nhs-varicose-veins | b24+b25+b26 | People with varicose veins | may be referred to a specialist if they have | symptoms such as pain, heaviness, swollen legs, itching or skin changes, or complications such as leg ulcers.
+11 | management | usually | core | nhs-varicose-veins | b27.s1 | Treatment only to improve how varicose veins look | is not usually available | on the NHS if they are not causing other problems.
+12 | management | usually | core | nhs-varicose-veins | b34+b35 | Endothermal ablation, which blocks blood flow in the vein, | is usually | the first choice of treatment for varicose veins.
+12 | management | always | core | nhs-varicose-veins | b34.h+b34+b35.s1+b39 | Endothermal ablation for varicose veins | uses | energy from radio waves or a laser to heat the vein and close it off.
+13p | management | usually | core | nhs-varicose-veins | b43+b44+b35.s1 | Foam sclerotherapy for varicose veins | is usually offered if | endothermal ablation is not suitable.
+13p | management | may | core | nhs-varicose-veins | b52 | Surgery to remove varicose veins (ligation and stripping) | may be offered if | simpler procedures are not suitable.
+13p | cautions | never | extension | pmc10853729 | b1.s8+b22.s2 | Absolute contraindications to sclerotherapy for varicose veins | include | known hypersensitivity to the sclerosant, acute venous thromboembolism, local or severe systemic infection and, especially for foam, a symptomatic right-to-left shunt.
+14 | management | should | core | nhs-varicose-veins | b64+b65.s1 | Compression stockings for varicose veins | are offered only if | procedures or surgery are not suitable or no other treatment is needed, and they are not suitable for people with arterial blood flow problems.
+14 | management | should | core | nhs-varicose-veins | b13+b14.h+b14+b15+b16 | Self-care for symptoms of varicose veins | includes | keeping to a healthy weight, raising the legs, avoiding long periods of standing or sitting, and not smoking.
+15 | management | usually | core | nhs-varicose-veins | b68+b69 | For varicose veins in pregnancy, compression stockings may be used, but procedures or surgery | are not usually recommended, and | the veins often get better or go away after the birth.
+16 | complications | sometimes | core | nhs-varicose-veins | b79+b80+b81+b82+b83+b84 | Varicose veins | can sometimes cause | bleeding, varicose eczema, venous leg ulcers, superficial vein thrombosis and deep vein thrombosis.
+16,17 | mechanism | may | core | nhs-leg-ulcer-causes | b36 | Venous leg ulcers | can happen when | high pressure in the leg veins damages the skin and causes wounds.
+14,16 | management | may | core | nhs-leg-ulcer-causes | b26+b27+b28+b29 | Venous leg ulcers | are usually cleaned and dressed, and | compression bandages or stockings may be given to improve blood flow, reduce swelling and help healing.
+8,10 | investigations | may | core | nhs-varicose-eczema | b27+b28 | An ankle brachial pressure index in varicose eczema | may be done to see if compression stockings are suitable, because | a significant difference between ankle and arm readings suggests an arterial problem, in which case compression may not be safe.

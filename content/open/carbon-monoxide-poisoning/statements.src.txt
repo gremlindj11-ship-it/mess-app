@@ -1,0 +1,33 @@
+# Carbon monoxide poisoning: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-carbon-monoxide-poisoning, gov-carbon-monoxide-general, pmc11899572, pmc10245497.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | gov-carbon-monoxide-general | b1.s1 | Carbon monoxide | is | a colourless, tasteless and odourless gas produced when fuels burn without enough oxygen.
+2 | mechanism | always | core | gov-carbon-monoxide-general | b10.s1-s2 | Inhaled carbon monoxide attaches to haemoglobin in the blood, which | reduces | the amount of oxygen that can be carried round the body.
+2,18 | mechanism | always | extension | pmc11899572 | b13.s4-s5 | Carboxyhaemoglobin holds oxygen more tightly at its other binding sites, which | makes it harder for | oxygen to reach the tissues.
+3 | risk factors | may | core | nhs-carbon-monoxide-poisoning | b14+b15 | Household heating and cooking appliances | can produce carbon monoxide if they are | badly installed, faulty or poorly maintained.
+3 | risk factors | may | core | nhs-carbon-monoxide-poisoning | b22 | Using a barbecue or camping stove indoors, or running an engine in an enclosed space, | can cause | carbon monoxide to build up.
+4 | risk factors | often | core | gov-carbon-monoxide-general | b14+b15.s1 | Children, pregnant women, older people, and people with coronary heart disease, asthma or anaemia | are more at risk of | harm from carbon monoxide.
+4 | risk factors | often | core | pmc11899572 | b30.s1 | In carbon monoxide poisoning, a fetus is more vulnerable because its tissues are more sensitive to hypoxia and its haemoglobin | binds carbon monoxide | more strongly than adult haemoglobin.
+5 | clinical features | may | core | nhs-carbon-monoxide-poisoning | b3+b4+b5+b6+b7+b8+b9+b10+b11+b12 | Symptoms of carbon monoxide poisoning | include | headache, dizziness, nausea or vomiting, weakness, tiredness, confusion, chest and muscle pain, breathlessness, flushing and loss of vision.
+5 | clinical features | most | core | pmc11899572 | b26.s1-s3 | Headache is the most common presenting symptom of carbon monoxide poisoning, but its intensity | does not reflect | the carboxyhaemoglobin level.
+6 | clinical features | may | core | pmc11899572 | b5.s3-s4 | Severe carbon monoxide exposure | can cause | loss of consciousness, arrhythmias, seizures and death.
+7 | clinical features | may | core | nhs-carbon-monoxide-poisoning | b3+b13 | Symptoms of carbon monoxide poisoning may come and go: they | may get worse in | an affected building and better outside.
+7 | clinical features | should | core | pmc11899572 | b33.s1+b33.s5 | Carbon monoxide poisoning needs a high level of suspicion, especially when | several people in the same place | have the same symptoms.
+5 | clinical features | rarely | core | pmc11899572 | b31.s2 | Cherry-red skin | is rarely seen in | carbon monoxide poisoning.
+8 | differential | sometimes | core | pmc11899572 | b49.s1 | Early symptoms of carbon monoxide poisoning | are sometimes confused with | flu, other viral infections or food poisoning.
+9 | clinical features | may | core | gov-carbon-monoxide-general | b12.s1 | Long exposure to small amounts of carbon monoxide | may cause | flu-like symptoms, tiredness, headaches, nausea, dizziness, personality changes, memory problems, loss of vision and dementia.
+11,18 | investigations | do not | core | pmc11899572 | b40.s1+b50.s2 | Standard pulse oximeters cannot tell carboxyhaemoglobin from oxyhaemoglobin, so oxygen saturation | can be falsely normal or high in | carbon monoxide poisoning.
+10 | investigations | should | core | pmc11899572 | b45.s1+b37.s1+b37.s3 | In suspected carbon monoxide poisoning, blood gas analysis | is the gold standard for | measuring carboxyhaemoglobin.
+10 | investigations | may | core | pmc10245497 | b52.s1+b52.s3 | A venous blood sample | is enough to measure carboxyhaemoglobin because | carbon monoxide spreads quickly between arterial and venous blood.
+10 | cautions | do not | core | pmc10245497 | b3.s3-s4 | In acute carbon monoxide poisoning, the carboxyhaemoglobin level does not match severity well, and it | may be affected by | time since exposure or oxygen given before the test.
+12 | management | must | core | pmc11899572 | b70.s1 | The first step in treating carbon monoxide poisoning | is to | remove the patient from the contaminated place.
+13 | management | should | core | pmc11899572 | b75+b71.s1 | First-line treatment for carbon monoxide poisoning | is | high-concentration oxygen by non-rebreather mask, or by intubation if needed.
+13 | mechanism | always | core | pmc11899572 | b71.s1-s2 | In carbon monoxide poisoning, high-concentration oxygen helps to | displace carbon monoxide from haemoglobin quickly, which | returns oxygen-carrying capacity.
+14 | management | may | extension | pmc11899572 | b71.s1+b71.s5 | Hyperbaric oxygen | may be advised for | severe carbon monoxide poisoning, such as in patients who have lost consciousness or have critical symptoms.
+14 | monitoring | must | core | pmc11899572 | b74+b76.s1 | In carbon monoxide poisoning, vital signs, oxygen saturation and heart rhythm | must be | monitored continuously.
+15 | complications | must | core | pmc10245497 | b56.s1 | In patients who have inhaled combustion fumes, such as in a house fire, | doctors must suspect | cyanide poisoning as well as carbon monoxide poisoning.
+16 | complications | may | core | pmc11899572 | b27.s3 | Delayed effects of carbon monoxide poisoning | can appear | days or months later, from mild cognitive problems to severe dementia, movement problems or incontinence.
+16 | complications | may | core | pmc11899572 | b29.s1+b29.s3 | In carbon monoxide poisoning, even low carboxyhaemoglobin levels | can worsen | myocardial ischaemia.
+17 | prevention | should | core | gov-carbon-monoxide-general | b28+b29.s1 | An audible carbon monoxide alarm | helps to protect against high levels, but | should not replace regular servicing of appliances.
+14p | monitoring | must | core | pmc11899572 | b40.s1+b74+b76.s1 | In carbon monoxide poisoning, vital signs and heart rhythm | must be | monitored continuously, but standard pulse oximeters can show falsely normal or high oxygen saturation.
