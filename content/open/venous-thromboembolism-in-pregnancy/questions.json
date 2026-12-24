@@ -1,0 +1,274 @@
+{
+ "topic": "Venous thromboembolism in pregnancy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "vtepreg-sba-start",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Heparin first",
+   "stem": "A 33-year-old woman at 30 weeks of pregnancy has had sudden breathlessness and sharp chest pain on breathing in since this morning. She had a deep vein thrombosis at age 27. Her pulse is 118/min, blood pressure 116/72 mmHg, respiratory rate 24/min and oxygen saturation 93% on air. Her legs are not swollen or tender. A leg ultrasound and chest imaging have been requested and will take a few hours.",
+   "task": "What is the most appropriate treatment to start now?",
+   "options": [
+    {
+     "t": "Low-molecular-weight heparin",
+     "role": "key",
+     "rows": [
+      19,
+      20
+     ]
+    },
+    {
+     "t": "Apixaban",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Direct oral anticoagulants should not be used in pregnancy."
+    },
+    {
+     "t": "Warfarin",
+     "role": "do not",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "It can cross the placenta and cause stillbirth and excessive bleeding; heparin is the first choice."
+    },
+    {
+     "t": "Thrombolysis",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      19
+     ],
+     "why": "This is for haemodynamic instability; her blood pressure is normal."
+    },
+    {
+     "t": "Elastic compression stockings",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Suspicion is high, so anticoagulation should start without delay."
+    }
+   ],
+   "idea": "When the probability of pulmonary embolism in pregnancy is high or intermediate, heparin should be started without delay, before imaging."
+  },
+  {
+   "id": "vtepreg-sba-duplex",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Leg scan, then chest",
+   "stem": "A 29-year-old woman at 34 weeks of pregnancy has had pain and swelling of her whole left leg for 2 days. The left thigh is 5 cm larger than the right and is tender. She has no chest pain or breathlessness. Pulse is 88/min and oxygen saturation 98% on air. Heparin has been started.",
+   "task": "Which investigation is most appropriate?",
+   "options": [
+    {
+     "t": "Doppler ultrasound of the leg",
+     "role": "key",
+     "rows": [
+      15,
+      7
+     ]
+    },
+    {
+     "t": "D-dimer",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      15
+     ],
+     "why": "Levels rise in normal pregnancy, so a raised result would not help."
+    },
+    {
+     "t": "CT angiography of the lung arteries",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      15
+     ],
+     "why": "This is for a suspected lung clot; she has no chest symptoms."
+    },
+    {
+     "t": "Ventilation/perfusion scan",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      15
+     ],
+     "why": "This looks for a lung clot, and she has no chest symptoms."
+    },
+    {
+     "t": "Bedside echocardiography",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This comes first when a lung clot is suspected with haemodynamic instability."
+    }
+   ],
+   "idea": "Doppler ultrasound is the first-line test for symptomatic deep vein thrombosis in pregnancy."
+  },
+  {
+   "id": "vtepreg-sba-bf",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Heparin first",
+   "stem": "A 31-year-old woman was treated for a deep vein thrombosis from 28 weeks of pregnancy. She gave birth 10 days ago and is breastfeeding. She dislikes the daily injections and asks to change to a tablet for the rest of her treatment. Her kidney function is normal, and she is not bleeding.",
+   "task": "Which tablet is most suitable?",
+   "options": [
+    {
+     "t": "Warfarin",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Apixaban",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Direct oral anticoagulants should not be used during breastfeeding."
+    },
+    {
+     "t": "Rivaroxaban",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Direct oral anticoagulants should not be used during breastfeeding."
+    },
+    {
+     "t": "Edoxaban",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Direct oral anticoagulants should not be used during breastfeeding."
+    },
+    {
+     "t": "Dabigatran",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Direct oral anticoagulants should not be used during breastfeeding."
+    }
+   ],
+   "idea": "After birth, warfarin can be used during breastfeeding, but direct oral anticoagulants should not."
+  },
+  {
+   "id": "vtepreg-sba-collapse",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Collapse, and prevention",
+   "stem": "A 35-year-old woman at 32 weeks of pregnancy collapses on the ward, where she is recovering from pneumonia. Her pulse is 136/min, blood pressure 74/40 mmHg and oxygen saturation 84% on high-flow oxygen. Bedside echocardiography shows a dilated, poorly contracting right ventricle. She has been given unfractionated heparin. Fluids and vasopressors have not raised her blood pressure.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Consider immediate thrombolysis",
+     "role": "key",
+     "rows": [
+      26,
+      25
+     ]
+    },
+    {
+     "t": "Arrange CT pulmonary angiography",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      17
+     ],
+     "why": "With instability and a failing right ventricle, reperfusion starts without further imaging."
+    },
+    {
+     "t": "Change to low-molecular-weight heparin",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      26
+     ],
+     "why": "This suits stable women; it does not reopen the vessel quickly."
+    },
+    {
+     "t": "Request a D-dimer level",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      25
+     ],
+     "why": "This has limited value in pregnancy and would delay treatment."
+    },
+    {
+     "t": "Scan the legs for a clot",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      25
+     ],
+     "why": "This is the first test for leg symptoms; she needs reperfusion now."
+    }
+   ],
+   "idea": "Thrombolysis must be considered in pregnant women with acute pulmonary embolism and haemodynamic instability, although pregnancy is a relative contraindication."
+  },
+  {
+   "id": "vtepreg-sba-left",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Clues in the leg",
+   "stem": "A 27-year-old woman at 35 weeks of pregnancy has a clot in her left common iliac vein, confirmed on ultrasound. Her thrombophilia tests are normal, and she has had no injury, surgery or long journey. She asks why the left leg is affected.",
+   "task": "What best explains the side of the clot?",
+   "options": [
+    {
+     "t": "Compression of an iliac vein by the uterus",
+     "role": "key",
+     "rows": [
+      7,
+      4
+     ]
+    },
+    {
+     "t": "Lower levels of protein S in the left leg",
+     "role": "do not",
+     "rows": [
+      5,
+      7
+     ],
+     "why": "Protein S falls throughout the circulation, not on one side."
+    },
+    {
+     "t": "Rupture of a cyst behind the left knee",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      7
+     ],
+     "why": "A Baker's cyst can look like a clot, but the scan shows a clot in the pelvis."
+    },
+    {
+     "t": "Injury to the vein wall as the baby's head engages",
+     "role": "do not",
+     "rows": [
+      3,
+      7
+     ],
+     "why": "She has had no injury, and the usual explanation is compression of the vein."
+    },
+    {
+     "t": "Extra clotting factors made by the placenta",
+     "role": "do not",
+     "rows": [
+      5,
+      7
+     ],
+     "why": "Clotting factors rise throughout the circulation, so they do not explain the side."
+    }
+   ],
+   "idea": "In pregnancy, clots are more common in the left leg, possibly because the right iliac artery and the uterus compress the left iliac vein."
+  }
+ ]
+}

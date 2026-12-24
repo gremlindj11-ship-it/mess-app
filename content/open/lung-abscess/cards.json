@@ -1,0 +1,89 @@
+{
+ "topic": "Lung abscess",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "cards": [
+  {
+   "id": "lunabs-cxr",
+   "kind": "recall",
+   "front": "What does a chest X-ray usually show in lung abscess?",
+   "back": "A cavity with an air-fluid level.",
+   "rows": [
+    17
+   ],
+   "story_step": "Look for a fluid level"
+  },
+  {
+   "id": "lunabs-prim",
+   "kind": "recall",
+   "front": "What puts a person at risk of a primary lung abscess?",
+   "back": "Aspiration.",
+   "rows": [
+    3
+   ],
+   "story_step": "Aspiration, infection, cavity"
+  },
+  {
+   "id": "lunabs-mouth",
+   "kind": "recall",
+   "front": "Which finding in the mouth may be present in lung abscess?",
+   "back": "Poor dentition.",
+   "rows": [
+    13,
+    5
+   ],
+   "story_step": "Weeks of fever and sweats"
+  },
+  {
+   "id": "lunabs-ct",
+   "kind": "why",
+   "front": "Why is CT useful when a chest X-ray suggests a lung abscess?",
+   "back": "It helps to tell an abscess from malignancy and empyema.",
+   "rows": [
+    18
+   ],
+   "story_step": "Look for a fluid level"
+  },
+  {
+   "id": "lunabs-np",
+   "kind": "trap",
+   "front": "How does the onset of necrotising pneumonia differ from that of lung abscess?",
+   "back": "It is rapid, often with sepsis; an abscess usually develops over weeks.",
+   "rows": [
+    12
+   ],
+   "story_step": "Weeks of fever and sweats"
+  },
+  {
+   "id": "lunabs-first",
+   "kind": "recall",
+   "front": "What is the recommended initial treatment for lung abscess in children?",
+   "back": "Intravenous antibiotics alone.",
+   "rows": [
+    22
+   ],
+   "story_step": "Antibiotics first"
+  },
+  {
+   "id": "lunabs-next",
+   "kind": "recall",
+   "front": "Which procedure is advisable next if antibiotics fail in a child's lung abscess?",
+   "back": "Percutaneous aspiration.",
+   "rows": [
+    25
+   ],
+   "story_step": "If antibiotics fail"
+  },
+  {
+   "id": "lunabs-under",
+   "kind": "trap",
+   "front": "What should be suspected when a child's lung abscess responds poorly to initial treatment?",
+   "back": "An underlying cause, such as a lung malformation.",
+   "rows": [
+    21,
+    6
+   ],
+   "story_step": "Antibiotics first"
+  }
+ ]
+}

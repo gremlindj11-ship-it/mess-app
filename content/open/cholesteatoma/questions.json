@@ -1,0 +1,272 @@
+{
+ "topic": "Cholesteatoma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "chol-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A smelly, discharging ear",
+   "stem": "A 34-year-old man has had smelly discharge from his right ear on and off for a year. His hearing on that side is slowly getting worse. Antibiotic drops help for a few days each time. Otoscopy shows a pearly white mass in the attic and some moist debris. The ear canal is not swollen and the tragus is not tender.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Cholesteatoma",
+     "role": "key",
+     "rows": [
+      13,
+      15,
+      14
+     ]
+    },
+    {
+     "t": "Paraganglioma",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This is a rare cause of middle ear soft tissue; it does not explain pearly debris and smelly discharge."
+    },
+    {
+     "t": "Repeated simple ear infection",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      8
+     ],
+     "why": "Infections do keep coming back, but the pearly mass in the attic explains why."
+    },
+    {
+     "t": "Facial nerve schwannoma",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This can cause a middle ear mass with bone erosion, but not repeated smelly discharge."
+    },
+    {
+     "t": "Squamous cell carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This is a rarer cause of a mass; the pearly white look in the attic is typical of cholesteatoma."
+    }
+   ],
+   "idea": "Cholesteatoma commonly causes watery, smelly discharge and gradual hearing loss; on otoscopy it classically looks like a cluster of pearly white structures in the attic."
+  },
+  {
+   "id": "chol-sba-refer",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Referral and scans",
+   "stem": "A 26-year-old woman sees her GP for the fourth time in 8 months with smelly discharge from her left ear. Each course of drops has worked for only a few days. Hearing is reduced on that side. There is a crusted pocket in the attic with white debris. She has no vertigo, headache or facial weakness.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Referral to an ENT specialist",
+     "role": "key",
+     "rows": [
+      22,
+      15,
+      14
+     ]
+    },
+    {
+     "t": "A longer course of the same ear drops",
+     "role": "do not",
+     "rows": [
+      8,
+      23
+     ],
+     "why": "Drops may treat infection, but biofilms over the debris resist treatment and the pocket remains."
+    },
+    {
+     "t": "Emergency admission for surgery today",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Emergency surgery is for complicated cases, such as facial nerve damage or intracranial infection."
+    },
+    {
+     "t": "Hearing aid fitting and yearly review",
+     "role": "do not",
+     "rows": [
+      26,
+      10
+     ],
+     "why": "This would leave a lesion that can erode bone and needs surgery."
+    },
+    {
+     "t": "Oral antibiotics and review when dry",
+     "role": "do not",
+     "rows": [
+      8,
+      22
+     ],
+     "why": "Infection keeps coming back, and the attic debris needs specialist assessment."
+    }
+   ],
+   "idea": "When someone has symptoms of cholesteatoma, a GP examines the inside of the ear and may refer them to an ENT specialist for more tests, including a CT scan."
+  },
+  {
+   "id": "chol-sba-vii",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it erodes",
+   "stem": "A 45-year-old man is waiting for surgery for a left cholesteatoma. For 2 days the left side of his face has been weak, and he cannot close his left eye or raise his left eyebrow. The ear is discharging. There is no limb weakness, and his speech is clear.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Same-day ENT assessment for urgent surgery",
+     "role": "key",
+     "rows": [
+      27,
+      18
+     ]
+    },
+    {
+     "t": "Prednisolone for Bell's palsy and GP review",
+     "role": "do not",
+     "rows": [
+      18,
+      27
+     ],
+     "why": "The palsy is likely to come from the cholesteatoma, which can erode the facial nerve canal."
+    },
+    {
+     "t": "Ear drops while he waits for planned surgery",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      27
+     ],
+     "why": "Drops may treat infection, but facial nerve damage is a reason for emergency surgery."
+    },
+    {
+     "t": "Diffusion-weighted MRI at the next clinic",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "This is especially useful after surgery, and waiting for clinic delays treatment."
+    },
+    {
+     "t": "Physiotherapy referral for facial exercises",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "This does not treat the cause of the nerve damage."
+    }
+   ],
+   "idea": "Emergency surgery for cholesteatoma is for complicated cases, such as facial nerve damage and intracranial infection."
+  },
+  {
+   "id": "chol-sba-follow",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Surgery and follow-up",
+   "stem": "A 19-year-old woman had a cholesteatoma removed from her right ear 1 year ago. She feels well. The rebuilt eardrum is intact, so the middle ear cannot be seen. Her surgeon wants to look for residual disease without another operation.",
+   "task": "Which test is most appropriate?",
+   "options": [
+    {
+     "t": "Diffusion-weighted MRI",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "High-resolution CT",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "CT is advised before surgery, but it may not show residual or recurrent disease afterwards."
+    },
+    {
+     "t": "Otoscopy alone",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "The eardrum is intact and rebuilt, so disease behind it would be hidden."
+    },
+    {
+     "t": "Pure tone audiometry",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This measures hearing, which may stay reduced after surgery whether or not disease remains."
+    },
+    {
+     "t": "Ear swab for culture",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "A swab looks for infection, not for keratin behind the eardrum."
+    }
+   ],
+   "idea": "Diffusion-weighted MRI is especially useful after cholesteatoma surgery for finding residual or recurrent disease that CT may not show."
+  },
+  {
+   "id": "chol-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Skin in the wrong place",
+   "stem": "A 40-year-old man has an acquired cholesteatoma in his left ear. He has had a blocked feeling in the ear since childhood, but no injury or ear surgery. Otoscopy shows a deep pocket in the pars flaccida, filled with white debris.",
+   "task": "Which process best explains how his cholesteatoma formed?",
+   "options": [
+    {
+     "t": "Negative middle ear pressure pulling in the eardrum",
+     "role": "key",
+     "rows": [
+      6,
+      7
+     ]
+    },
+    {
+     "t": "Skin cells trapped in the middle ear before birth",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "This describes congenital disease, which lies behind an intact eardrum."
+    },
+    {
+     "t": "Fluid pressure pushing the eardrum outwards",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "The eardrum is pulled in by negative pressure, not pushed out."
+    },
+    {
+     "t": "Skin carried inwards by an injury to the eardrum",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Eardrum damage can cause cholesteatoma, but he has had no injury or surgery."
+    },
+    {
+     "t": "Enzymes breaking down the nearby ear bones",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This explains the damage a cholesteatoma does, not how it forms."
+    }
+   ],
+   "idea": "In the most widely accepted theory, long-standing Eustachian tube dysfunction causes negative pressure in the middle ear, which pulls in the weakest part of the eardrum."
+  }
+ ]
+}

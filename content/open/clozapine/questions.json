@@ -1,0 +1,216 @@
+{
+ "topic": "Clozapine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cloz-sba-fever",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Blood and heart",
+   "stem": "A 33-year-old man started clozapine nine weeks ago. He has a sore throat and a temperature of 38.9°C. His neutrophil count is 0.3 × 10⁹/L. Last month it was normal.",
+   "task": "What should be done about his clozapine?",
+   "options": [
+    {
+     "t": "Stop it immediately",
+     "role": "key",
+     "rows": [
+      7,
+      6
+     ]
+    },
+    {
+     "t": "Halve the dose and repeat the count in a week",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Agranulocytosis means that clozapine must be stopped, not reduced."
+    },
+    {
+     "t": "Continue it and check a clozapine level",
+     "role": "do not",
+     "rows": [
+      22,
+      7
+     ],
+     "why": "A level does not replace blood counts, and clozapine must be stopped."
+    },
+    {
+     "t": "Continue it and give antibiotics",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "He needs treatment for infection, but clozapine must also be stopped."
+    },
+    {
+     "t": "Continue it until a specialist clinic next month",
+     "role": "do not",
+     "rows": [
+      7,
+      21
+     ],
+     "why": "This would leave him at risk of severe infection."
+    }
+   ],
+   "idea": "If agranulocytosis develops, clozapine must be stopped immediately."
+  },
+  {
+   "id": "cloz-sba-bowel",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "The bowel",
+   "stem": "A 58-year-old woman takes clozapine. She has not opened her bowels for six days. She now has abdominal pain and distension, and has vomited twice. Bowel sounds are absent. She has had no previous abdominal surgery.",
+   "task": "Which effect of clozapine is most likely to be responsible?",
+   "options": [
+    {
+     "t": "Impaired peristalsis",
+     "role": "key",
+     "rows": [
+      11,
+      10
+     ]
+    },
+    {
+     "t": "Lowered seizure threshold",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This causes seizures, not a silent, distended abdomen."
+    },
+    {
+     "t": "Inflammation of the heart muscle",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Myocarditis would not explain absent bowel sounds and distension."
+    },
+    {
+     "t": "Loss of neutrophils",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This leads to infection and does not explain days of constipation."
+    },
+    {
+     "t": "Raised blood sugar",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "High blood sugar can occur, but constipation leading to obstruction fits better."
+    }
+   ],
+   "idea": "Clozapine can impair peristalsis through its anticholinergic properties, and this can progress to paralytic ileus."
+  },
+  {
+   "id": "cloz-sba-restart",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Missed doses",
+   "stem": "A 41-year-old man has taken a stable dose of clozapine for years. He was away from home and took none for five days. He is well, and his neutrophil count is normal. He asks to go back to his usual dose tonight.",
+   "task": "How should clozapine be restarted?",
+   "options": [
+    {
+     "t": "From a low dose, built up again",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "At his usual full dose",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Restarting at the full dose risks acute intoxication."
+    },
+    {
+     "t": "At double dose for one night",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "This would raise the risk of intoxication further."
+    },
+    {
+     "t": "At his usual dose if he is smoking",
+     "role": "do not",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "Smoking lowers the level, but does not make a full restart safe."
+    },
+    {
+     "t": "At his usual dose with a laxative",
+     "role": "do not",
+     "rows": [
+      23,
+      12
+     ],
+     "why": "A laxative helps constipation, not the risk of intoxication."
+    }
+   ],
+   "idea": "Clozapine that has been interrupted should be restarted at a low dose, to avoid acute intoxication."
+  },
+  {
+   "id": "cloz-sba-indication",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When clozapine is used",
+   "stem": "A 29-year-old woman has schizophrenia. She has taken risperidone and then olanzapine, each at a full dose for long enough, with good adherence. She still hears distressing voices every day. She does not use drugs or alcohol.",
+   "task": "Which medicine is most appropriate to offer next?",
+   "options": [
+    {
+     "t": "Clozapine",
+     "role": "key",
+     "rows": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "Haloperidol",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      5
+     ],
+     "why": "Clozapine is the gold standard option in treatment-resistant schizophrenia, and first-generation medicines cause more movement disorders."
+    },
+    {
+     "t": "Quetiapine",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "After two antipsychotics have not worked, clozapine is recommended."
+    },
+    {
+     "t": "Lithium",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This is not the recommended treatment for schizophrenia that has not responded to two antipsychotics."
+    },
+    {
+     "t": "Sertraline",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This is an antidepressant and would not treat resistant psychosis."
+    }
+   ],
+   "idea": "Clozapine is recommended for schizophrenia that has not responded to two or more antipsychotics."
+  }
+ ]
+}

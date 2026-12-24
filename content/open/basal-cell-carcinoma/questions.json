@@ -1,0 +1,286 @@
+{
+ "topic": "Basal cell carcinoma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bcc-sba-nodular",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it looks",
+   "stem": "A 74-year-old retired gardener has a lump beside his nose that has grown slowly over 18 months. It sometimes bleeds but does not hurt. There is a pearly papule with a rolled edge, fine telangiectasias over it and a small central ulcer. There are no palpable lymph nodes.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Nodular basal cell carcinoma",
+     "role": "key",
+     "rows": [
+      9,
+      10
+     ]
+    },
+    {
+     "t": "Superficial basal cell carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      9
+     ],
+     "why": "This is a flat or slightly raised pink or red patch, mostly on the trunk, shoulders or upper arms."
+    },
+    {
+     "t": "Infiltrating basal cell carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      13,
+      9
+     ],
+     "why": "This is usually ill defined and irregular, and can look like a scar."
+    },
+    {
+     "t": "Squamous cell carcinoma of the skin",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      9,
+      10
+     ],
+     "why": "It is less common, and a pearly papule with a rolled edge and telangiectasias is typical of nodular basal cell carcinoma."
+    },
+    {
+     "t": "Melanoma arising in a mole",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      9
+     ],
+     "why": "A new or changing mole suggests melanoma; this pearly papule with telangiectasias does not."
+    }
+   ],
+   "idea": "Nodular basal cell carcinoma typically presents as a pearly papule or nodule with raised, rolled borders, telangiectasias and often a central ulcer."
+  },
+  {
+   "id": "bcc-sba-mohs",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Removing it",
+   "stem": "A 68-year-old woman has an ill-defined, scar-like plaque at the inner corner of her left eye. Biopsy shows infiltrating basal cell carcinoma. She is otherwise well and wants the treatment least likely to need repeating.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Mohs micrographic surgery",
+     "role": "key",
+     "rows": [
+      21,
+      22,
+      14
+     ]
+    },
+    {
+     "t": "Topical imiquimod cream",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23,
+      14
+     ],
+     "why": "This is an option for low-risk tumours; an infiltrating tumour near the eye is high risk."
+    },
+    {
+     "t": "Cryotherapy to the plaque",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      14
+     ],
+     "why": "This is typically used for small, low-risk tumours and leaves nothing for histology."
+    },
+    {
+     "t": "Oral vismodegib capsules",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      21
+     ],
+     "why": "This is for advanced disease; this tumour can be removed."
+    },
+    {
+     "t": "Primary radiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      21
+     ],
+     "why": "This is considered when a patient is not a candidate for surgery or surgery would cause substantial morbidity."
+    }
+   ],
+   "idea": "Mohs micrographic surgery is more suitable for higher-risk basal cell carcinomas in higher-risk sites, with lower recurrence than standard excision."
+  },
+  {
+   "id": "bcc-sba-excise",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Removing it",
+   "stem": "A 70-year-old man has a well-defined, pearly nodule on his upper back, 8 mm across. Biopsy confirms a low-risk nodular basal cell carcinoma. He takes no regular medicines, is fit for a procedure and asks for the option with the best chance of cure.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Surgical excision with a rim of healthy skin",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "CT of the chest, abdomen and pelvis",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "Tests for spread are only needed when the tumour is very large."
+    },
+    {
+     "t": "Topical imiquimod to the nodule",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      24,
+      20
+     ],
+     "why": "Topical therapy is an option in low-risk disease, but cure rates are lower than with surgery."
+    },
+    {
+     "t": "Primary radiotherapy to the back",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      20
+     ],
+     "why": "This is considered when the patient is not a candidate for surgery or surgery would cause substantial morbidity."
+    },
+    {
+     "t": "Oral vismodegib as sole treatment",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      20
+     ],
+     "why": "This is for advanced disease, not a small tumour that can be removed."
+    }
+   ],
+   "idea": "Surgical excision with a rim of healthy tissue is the primary treatment for basal cell carcinoma."
+  },
+  {
+   "id": "bcc-sba-rt",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When surgery is not the answer",
+   "stem": "A 45-year-old woman with basal cell naevus syndrome has another basal cell carcinoma, on her shoulder. She is tired of operations and asks whether it could be treated without one.",
+   "task": "Which treatment should generally be avoided because of her syndrome?",
+   "options": [
+    {
+     "t": "Radiotherapy",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Topical imiquimod",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      29
+     ],
+     "why": "This is an acceptable treatment for low-risk tumours; her syndrome is a reason to avoid radiation."
+    },
+    {
+     "t": "Cryotherapy",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      29
+     ],
+     "why": "This is typically used for small, low-risk tumours; its main drawback is the loss of histology."
+    },
+    {
+     "t": "Vismodegib",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      7,
+      29
+     ],
+     "why": "This blocks the pathway that is overactive in her syndrome and is effective for advanced disease."
+    },
+    {
+     "t": "Mohs surgery",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      29
+     ],
+     "why": "This suits higher-risk tumours in higher-risk sites; it does not expose her to radiation."
+    }
+   ],
+   "idea": "Radiotherapy is generally not used in people with a syndromic predisposition to cancer, such as basal cell naevus syndrome."
+  },
+  {
+   "id": "bcc-sba-smo",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "When surgery is not the answer",
+   "stem": "A 79-year-old man has a locally advanced basal cell carcinoma of the scalp that cannot be removed or irradiated. The skin cancer team offers him vismodegib.",
+   "task": "How does this medicine act on the tumour?",
+   "options": [
+    {
+     "t": "It inhibits Smoothened in the Hedgehog pathway",
+     "role": "key",
+     "rows": [
+      30,
+      6
+     ]
+    },
+    {
+     "t": "It restores the function of the Patched receptor",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      30
+     ],
+     "why": "Loss of Patched switches the pathway on, but the drug acts on Smoothened."
+    },
+    {
+     "t": "It activates GLI transcription factors",
+     "role": "do not",
+     "rows": [
+      7,
+      30
+     ],
+     "why": "These drive cell growth; the drug works against this signal."
+    },
+    {
+     "t": "It forms ice crystals within the cells",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      30
+     ],
+     "why": "This is how cryotherapy damages the tumour."
+    },
+    {
+     "t": "It stimulates the immune system",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      30
+     ],
+     "why": "This is how topical imiquimod works."
+    }
+   ],
+   "idea": "Vismodegib is a small molecule inhibitor of Smoothened, part of the Hedgehog pathway."
+  }
+ ]
+}

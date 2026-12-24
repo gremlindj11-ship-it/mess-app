@@ -1,0 +1,110 @@
+// Content from open sources: saving a source, setting aside what a model may not read, copying quotes by address,
+// and checking every quote word for word. No network. Run by tests/run.mjs, or: node tests/open-sources.test.js
+const { spawnSync } = require('node:child_process');
+const { mkdtempSync, cpSync, readFileSync, writeFileSync, rmSync } = require('node:fs');
+const { tmpdir } = require('node:os');
+const { join } = require('node:path');
+
+(async () => {
+  const root = process.cwd(), errs = [], ok = (name, cond, got) => { if (!cond) errs.push(name + (got !== undefined ? ': ' + JSON.stringify(got).slice(0, 220) : '')); };
+  const F = await import('file://' + join(root, 'tools', 'fetch-open.mjs'));
+
+  // Sentences: short forms don't split; lettered footnotes under a figure do.
+  const s = F.sentences('Use a cuff, e.g. a large one. Then rest. See Fig. 2 for details. Done (yes). 3 readings follow.');
+  ok('sentences', s.length === 5 && s[0] === 'Use a cuff, e.g. a large one.' && s[2] === 'See Fig. 2 for details.', s);
+  const n = F.number([{ text: 'Fig. 1 A pathway. a Consider lifestyle first. b Check for postural hypotension.', kind: 'caption' }, { text: 'BIHS recommends treatment. NICE recommends something else in NG136. The BNF lists doses. Signs of GOLD standard care are nice.', kind: 'p' }, { text: F.SET_ASIDE_ART, kind: 'aside' }]);
+  ok('footnotes split', n.blocks[0].s.length === 3 && n.blocks[0].s[1] === 'Consider lifestyle first.', n.blocks[0].s);
+  ok('restricted sentences set aside', n.blocks[1].s.join('|') === ['BIHS recommends treatment.', F.SET_ASIDE, F.SET_ASIDE, 'Signs of GOLD standard care are nice.'].join('|') && n.set_aside === 3 && n.kept === 5, [n.blocks[1].s, n.set_aside, n.kept]);
+  for (const t of ['NICE says so', 'see NG136', 'SIGN 158', 'the British National Formulary', 'BTS guideline', 'GOLD 2026 report', 'the 2023 GOLD recommends', 'GOLD suggests', 'CKS topic']) ok('restricted: ' + t, F.RESTRICTED.test(t));
+  for (const t of ['a nice result', 'signs of disease', 'the gold standard', 'a SIGN of improvement', 'ESC/ESH guidelines', 'the MHRA']) ok('not restricted: ' + t, !F.RESTRICTED.test(t));
+
+  // An article's own licence decides. Anything non-commercial or no-derivatives is not open.
+  const lic = (t) => F.jatsLicence(`<license>${t}</license>`).id;
+  ok('CC BY by words', lic('<license-p>This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use.</license-p>') === 'CC-BY-4.0');
+  ok('a data waiver is not the licence', lic('<license-p>This article is licensed under a Creative Commons Attribution 4.0 International License. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article.</license-p>') === 'CC-BY-4.0');
+  ok('CC0 by link alone', lic('<ali:license_ref>https://creativecommons.org/publicdomain/zero/1.0/</ali:license_ref>') === 'CC0-1.0');
+  ok('CC BY by link', lic('<ali:license_ref>https://creativecommons.org/licenses/by/4.0/</ali:license_ref>') === 'CC-BY-4.0');
+  ok('NC by link', lic('<ali:license_ref>https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref>') === 'CC-BY-NC-ND-4.0');
+  ok('NC by words', /NC/.test(lic('<license-p>Creative Commons Attribution-NonCommercial 4.0 International License</license-p>')), lic('<license-p>Creative Commons Attribution-NonCommercial 4.0 International License</license-p>'));
+  ok('no licence', lic('<license-p>All rights reserved.</license-p>') === '');
+
+  // An article: references, declarations and citation marks go; a figure credited to someone else is set aside whole.
+  const xml = `<article><front><abstract><p>Short summary.</p></abstract></front><body><sec><title>Intro</title><p>Blood pressure matters <xref ref-type="bibr" rid="r1">1</xref>. It is common.</p><sec><title>Detail</title><p>Second level.</p></sec></sec><sec><title>Tables</title><table-wrap><label>Table 1</label><caption><p>Our own table.</p></caption><table><tr><th>A</th><th>B</th></tr><tr><td>1</td><td>2</td></tr></table></table-wrap><fig><label>Fig. 1</label><caption><p>Algorithm reproduced with permission from someone else.</p></caption></fig></sec><sec><title>References</title><p>1. A paper.</p></sec><sec><title>Competing interests</title><p>None.</p></sec></body></article>`;
+  const under = F.number([{ path: 'Management > BTS guidelines (2010)', text: 'Observe small ones. Drain large ones.' }]);
+  if (under.kept || /Observe|Drain/.test(JSON.stringify(under)) || F.RESTRICTED.test(JSON.stringify(under))) errs.push('text under a heading that names restricted guidance was kept: ' + JSON.stringify(under));
+  // authors: Cureus files put the journal's editors in the first <contrib-group> (22 Dec 2026: 27 papers were credited to them)
+  const who = (x) => F.jatsAuthors(`<article-meta>${x}</article-meta>`).join(', '), ed = '<contrib-group><contrib contrib-type="editor"><name><surname>Editor</surname><given-names>Ed</given-names></name></contrib></contrib-group>', au = '<contrib-group><contrib contrib-type="author"><name><surname>Writer</surname><given-names>Ann B</given-names></name></contrib></contrib-group>';
+  if (who(ed + au) !== 'Writer AB') errs.push('a paper is credited to its editors: ' + who(ed + au));
+  if (who(au + ed.replace(' contrib-type="editor"', '')) !== 'Writer AB') errs.push('an editor with no type of their own is taken for an author');
+  if (who('<contrib-group><contrib contrib-type="author"><collab>The Made-up Group<contrib-group><contrib contrib-type="author"><name><surname>Member</surname><given-names>A</given-names></name></contrib></contrib-group></collab></contrib></contrib-group>') !== 'The Made-up Group') errs.push('a paper written by a group has no author');
+  const jb = F.jatsBlocks(xml), text = jb.map(b => b.text).join(' || ');
+  ok('article blocks', /Short summary\./.test(text) && /Blood pressure matters\. It is common\./.test(text) && !/A paper|None\./.test(text) && jb.some(b => b.path === 'Intro > Detail') && jb.some(b => b.kind === 'row' && b.text === '1 | 2'), jb);
+  ok('article body with an id', F.jatsBlocks(xml.replace('<body>', '<body id="b1">')).length === jb.length, 'a <body id> article must save more than its abstract');
+  ok('credited figure set aside', jb.some(b => b.kind === 'aside' && b.text === F.SET_ASIDE_ART) && !/Algorithm/.test(text), text);
+  const hb = F.htmlBlocks('<main><h1>High blood pressure</h1><nav><li>skip</li></nav><h2>Symptoms</h2><p>Usually none.</p><ul><li>headaches</li></ul><script>x()</script></main>');
+  ok('html blocks', hb.length === 2 && hb[1].path === 'High blood pressure > Symptoms' && hb[1].kind === 'li' && hb[1].text === 'headaches', hb);
+
+  // Wikipedia: one fixed version with its history link; footnote marks, tables and the sections after the article go; a sentence
+  // marked [citation needed] or naming restricted guidance is set aside; any licence but CC BY-SA 4.0 is refused.
+  const wq = (url) => ({ rightsinfo: { url, text: 'Creative Commons Attribution-ShareAlike 4.0' }, pages: [{ revisions: [{ revid: 123, timestamp: '2026-11-30T10:00:00Z' }] }] });
+  const whtml = '<table class="infobox"><tr><th>Specialty</th><td>Cardiology</td></tr></table><p><b>Pericarditis</b> is inflammation of the pericardium.<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup> About 5% of chest pain is this.<sup class="noprint Inline-Template Template-Fact">[<i>citation needed</i>]</sup> It is treated with NSAIDs. NICE recommends colchicine.</p><ul><li>lead list</li></ul><h2>Contents</h2><ul><li>1 Signs and symptoms</li></ul><blockquote><p>Words of someone else.</p></blockquote><div class="mw-heading mw-heading2"><h2 id="Signs">Signs and symptoms</h2></div><p>Pain eases on sitting forward.</p><ul><li>fever</li></ul><h2>References</h2><ol class="references"><li>Ref one. 2020.</li></ol><h2>External links</h2><ul><li>a link</li></ul>';
+  const wd = F.wikiDoc({ parse: { title: 'Pericarditis', revid: 123, text: whtml }, query: wq('https://creativecommons.org/licenses/by-sa/4.0/deed.en'), register: { id: 'wikipedia' }, api: 'x' });
+  ok('wikipedia version pinned', wd.id === 'wikipedia-pericarditis' && wd.url === 'https://en.wikipedia.org/w/index.php?title=Pericarditis&oldid=123' && /action=history/.test(wd.history) && wd.updated === '2026-11-30' && wd.licence === 'CC-BY-SA-4.0' && wd.credit.includes(wd.url) && wd.credit.includes(wd.history) && /CC BY-SA 4\.0/.test(wd.credit), wd);
+  ok('wikipedia text', wd.blocks.length === 3 && wd.blocks[0].s.join('|') === ['Pericarditis is inflammation of the pericardium.', F.SET_ASIDE_UNSOURCED, 'It is treated with NSAIDs.', F.SET_ASIDE].join('|') && wd.blocks[1].path === 'Pericarditis > Signs and symptoms' && wd.blocks[2].s[0] === 'fever', wd.blocks);
+  for (const [name, f] of [['another licence', () => F.wikiDoc({ parse: { title: 'P', revid: 123, text: 'x' }, query: wq('https://creativecommons.org/licenses/by-nc-sa/4.0/'), register: { id: 'wikipedia' } })], ['no version date', () => F.wikiDoc({ parse: { title: 'P', revid: 5, text: 'x' }, query: wq('https://creativecommons.org/licenses/by-sa/4.0/'), register: { id: 'wikipedia' } })]]) { let said = ''; try { f(); } catch (e) { said = e.message; } ok('wikipedia refused: ' + name, /^not saved/.test(said), said); }
+  { let said = ''; try { await F.fetchOpen('https://en.wikipedia.org/w/index.php?title=X&oldid=abc'); } catch (e) { said = e.message; } ok('wikipedia address', /not a Wikipedia article address/.test(said), said); }
+
+  // An MHRA Public Assessment Report: only the lay summary is kept; the scientific discussion and the company's product information never are.
+  const par = ['Public Assessment Report', 'National Procedure', 'Gliclazide Noumed 80mg Tablets', '(gliclazide)', 'PL 44041/0022', '', 'PAR Gliclazide Noumed 80mg Tablets PL 44041/0022', '1', '\f', 'LAY SUMMARY', 'Gliclazide Noumed 80mg Tablets', '', 'This is a summary of the Public Assessment Report (PAR) for Gliclazide Noumed 80mg Tablets.', 'It explains how the product was assessed.', '', 'What are Gliclazide Tablets and what are they used for?', 'This medicine is used in adults with', 'diabetes.', 'How do Gliclazide Tablets work?', 'This medicine contains the active substance gliclazide which is one of a group of medicines called sulfonylureas.', 'PAR Gliclazide Noumed 80mg Tablets PL 44041/0022', '2', '\f', 'What are the possible side effects from', 'Gliclazide Tablets?', 'The most common are:', '• low blood sugar', '• stomach pain', '', 'This summary was last updated in December 2016.', '', 'TABLE OF CONTENTS', 'I Introduction', 'PAR Gliclazide Noumed 80mg Tablets PL 44041/0022', 'The company says take 80mg daily.', 'Summary of Product Characteristics', 'Each tablet contains 80 mg.'].join('\n');
+  const pd = F.parDoc(par), ptext = pd.blocks.map(b => b.path + ' :: ' + b.text).join(' || ');
+  ok('PAR lay summary', pd.product === 'Gliclazide Tablets' && pd.pl === 'PL 44041/0022' && pd.updated === '2016-12' && /Lay summary > How do Gliclazide Tablets work\? :: This medicine contains the active substance gliclazide which is one of a group of medicines called sulfonylureas\./.test(ptext) && /What are the possible side effects from Gliclazide Tablets\? :: The most common are:/.test(ptext) && pd.blocks.some(b => b.kind === 'li' && b.text === 'low blood sugar') && /used in adults with diabetes\./.test(ptext), ptext);
+  ok('PAR drops the rest', !/80mg daily|Each tablet|PAR Gliclazide Noumed/.test(ptext), ptext);
+  for (const [name, t] of [['not a report', 'Summary of Product Characteristics\nLAY SUMMARY\nWhat is it?\nText.'], ['no lay summary', 'Public Assessment Report\nSCIENTIFIC DISCUSSION\nText.'], ['only a contents line', 'Public Assessment Report\nLay Summary\nTable of Contents\nI Introduction\nWhat is it?']]) { let said = ''; try { F.parDoc(t); } catch (e) { said = e.message; } ok('PAR refused: ' + name, /^not saved/.test(said), said); }
+  { let said = ''; try { await F.fetchOpen('https://mhraproducts4853.blob.core.windows.net/docs/59208d4d7e16ccc5bf705d1c1553b8d38501a526'); } catch (e) { said = e.message; } ok('PAR needs a name', /--id mhra-par-/.test(said), said); }
+
+  // A law: one block a subsection, its paragraphs kept with it; notes and repealed text go; what is not in force yet says so.
+  const lawXml = '<Legislation><ukm:Metadata><dc:title>Test Capacity Act 2005</dc:title><dct:valid>2026-01-02</dct:valid><ukm:UnappliedEffects><ukm:UnappliedEffect Id="a"/></ukm:UnappliedEffects></ukm:Metadata><Primary><Body><Part RestrictExtent="E+W"><Number>Part 1</Number><Title>People who lack capacity</Title><P1group><Title>The principles</Title><P1 id="section-1"><Pnumber>1</Pnumber><P1para><P2><Pnumber>1</Pnumber><P2para><Text>These principles apply if a person<CommentaryRef Ref="c1"/>—</Text><P3><Pnumber>a</Pnumber><P3para><Text>is 16 or over, <Emphasis>and</Emphasis></Text></P3para></P3><P3><Pnumber>b</Pnumber><P3para><Text>is present &amp; well.</Text></P3para></P3></P2para></P2><P2><Pnumber>2</Pnumber><P2para><Text>. . . . . .</Text></P2para></P2></P1para></P1></P1group><P1group Status="Prospective"><Title>Later</Title><P1><Pnumber>2</Pnumber><P1para><Text>A later rule.</Text></P1para></P1></P1group><P1group Status="Repealed"><Title>Old</Title><P1><Pnumber>3</Pnumber><P1para><Text>An old rule.</Text></P1para></P1></P1group><P1group><Title>Change to another Act</Title><P1><Pnumber>4</Pnumber><P1para><Text>After section 2 insert—</Text><BlockAmendment><P1group><Title>New heading</Title><P1><Pnumber>2A</Pnumber><P1para><Text>New words.</Text></P1para></P1></P1group></BlockAmendment></P1para></P1></P1group></Part></Body></Primary><Commentaries><Commentary><Para><Text>A note.</Text></Para></Commentary></Commentaries></Legislation>';
+  const lw = F.lawDoc(lawXml, { register: { id: 'legislation-gov-uk', licence: 'OGL-UK-3.0' }, url: 'https://www.legislation.gov.uk/ukpga/2005/9/section/1', api: 'x' }), lt = lw.blocks.map(b => b.path + ' :: ' + b.s.join(' '));
+  ok('law subsection', lt[0] === 'Part 1: People who lack capacity > The principles > Section 1 :: (1) These principles apply if a person— (a) is 16 or over, and (b) is present & well.', lt[0]);
+  ok('law not in force yet', lt[1] === 'Not in force yet > Part 1: People who lack capacity > Later > Section 2 :: A later rule.', lt[1]);
+  ok('law amending another', lt.length === 3 && /^Part 1: [^>]+ > Change to another Act > Section 4 :: After section 2 insert— “ ?New heading \(2A\) New words\. ?”$/.test(lt[2]), lt.slice(2));
+  ok('law facts', lw.id === 'law-ukpga-2005-9-section-1' && lw.title === 'Test Capacity Act 2005, section 1' && lw.outstanding_changes === 1 && lw.updated === '2026-01-02' && lw.extent[0] === 'E+W', lw);
+  for (const [u, re] of [['https://www.legislation.gov.uk/ukdsi/2014/9780111117613/regulation/20', /is a draft/], ['https://www.legislation.gov.uk/search?title=x', /not the address of an Act/], ['https://assets.publishing.service.gov.uk/media/1/a.pdf', /--id govuk-/]]) { let said = ''; try { await F.fetchOpen(u); } catch (e) { said = e.message; } ok('refused: ' + u, re.test(said), said); }
+
+  // A GOV.UK PDF: its own licence words decide; headings, bullets, page headers and credited passages.
+  const gp = F.govPdfDoc('Code of Practice\n\nChapter 2\n\n2.1 Everyone has the right to make\ntheir own decisions.\n2.2 A second rule applies:\n\n• first point\n• second point that\nruns on\n\n12\n\n\fAdapted from a table by Someone Else.\n\n© Crown copyright 2020. You may re-use this under the terms of the Open Government Licence v3.0.\n'), gt = gp.blocks.map(b => b.path + ' :: ' + b.kind + ' :: ' + b.text);
+  ok('GOV.UK PDF', gt[0] === 'Chapter 2 :: p :: 2.1 Everyone has the right to make their own decisions.' && gt[1] === 'Chapter 2 :: p :: 2.2 A second rule applies:' && gt[3] === 'Chapter 2 :: li :: second point that runs on' && gp.blocks[4].kind === 'aside' && /Open Government Licence/.test(gp.evidence), gt);
+  ok('GOV.UK PDF number on its own line', F.govPdfDoc('7.16\n\nThe of\ufb01ce decides.\n\nCrown copyright').blocks[0].text === '7.16 The office decides.');
+  ok('Green Book named in the register', /rights register names/.test(F.govPdfDoc('Chapter 2\n\nConsent is needed.', { greenBook: true }).evidence));
+  for (const [name, t] of [['another owner', '© Crown copyright. Tables © Royal College of Things 2020.'], ['another licence', 'Crown copyright. Non-Commercial Government Licence.'], ['no owner', 'Just words.'], ['apply first', 'Crown copyright 2015. Applications for reproduction should be made in writing to The National Archives.']]) { let said = ''; try { F.govPdfDoc(t); } catch (e) { said = e.message; } ok('GOV.UK PDF refused: ' + name, /^not saved/.test(said), said); }
+
+  // Quotes are fetched by address.
+  const doc = { blocks: [{ at: 'b1', path: 'Top > Indications to screen', s: ['One.', 'Two.', 'Three.'] }, { at: 'b2', path: 'Top > NICE guidance', s: ['Four.'] }] };
+  ok('quoteAt', F.quoteAt(doc, 'b1.s2') === 'Two.' && F.quoteAt(doc, 'b1.s2-s3') === 'Two. Three.' && F.quoteAt(doc, 'b1') === 'One. Two. Three.' && F.quoteAt(doc, 'b1.s1+b2') === 'One. Four.' && F.quoteAt(doc, 'b1.h+b1.s1') === 'Indications to screen One.', [F.quoteAt(doc, 'b1.h+b1.s1')]);
+  ok('quoteAt refuses', F.quoteAt(doc, 'b1.s4') === null && F.quoteAt(doc, 'b9') === null && F.quoteAt(doc, 'b2.h') === null && F.quoteAt(doc, 'b1.s1+b9') === null);
+
+  // The fetcher asks the rights register before anything else.
+  for (const u of ['https://www.nice.org.uk/guidance/ng136', 'https://geekymedics.com/hypertension/', 'https://example.org/x']) { let said = ''; try { await F.fetchOpen(u); } catch (e) { said = e.message; } ok('fetch refused: ' + u, /rights register/.test(said), said); }
+
+  // The statements in the repo pass, and a changed quote, a restricted name or a claimed status is caught.
+  const run = (dir) => { const r = spawnSync(process.execPath, [join(root, 'tools', 'check-open.mjs'), dir], { cwd: root, encoding: 'utf8' }); return { code: r.status, out: (r.stdout || '') + (r.stderr || '') }; };
+  const real = join(root, 'content', 'open', 'hypertension'), r0 = run(real);
+  ok('repo statements pass', r0.code === 0 && /word for word/.test(r0.out), r0.out.slice(-300));
+  const tmp = mkdtempSync(join(tmpdir(), 'mess-open-'));
+  try {
+    const breakIt = (name, change, say) => { const d = join(tmp, name); cpSync(real, d, { recursive: true }); const f = join(d, 'statements.csv'); writeFileSync(f, change(readFileSync(f, 'utf8'))); const r = run(d); ok(name, r.code !== 0 && say.test(r.out), r.out.slice(-260)); };
+    // A topic name with an apostrophe or a hyphen is read whole, and checklist numbers split by ";" count like ",".
+    { const d = join(tmp, 'parkinsons-disease'); cpSync(join(root, 'content', 'open', 'parkinsons-disease'), d, { recursive: true });
+      spawnSync(process.execPath, [join(root, 'tools', 'check-open.mjs'), d, '--fill'], { cwd: root, encoding: 'utf8' });
+      const t = readFileSync(join(d, 'statements.csv'), 'utf8').split('\n')[1]; ok('topic name with an apostrophe', t.startsWith('"Parkinson\'s disease",'), t.slice(0, 60)); }
+    { const d = join(tmp, 'tuberculosis'); cpSync(join(root, 'content', 'open', 'tuberculosis'), d, { recursive: true }); run(d);
+      const md = readFileSync(join(d, 'coverage.md'), 'utf8'); ok('checklist numbers split by ;', /\| 18 \| Often missed \| Extrapulmonary presentation \| (written, not agreed|agreed) \|/.test(md), md.split('\n').find(l => /^\| 18 /.test(l))); }
+    breakIt('changed quote', t => t.replace('140/90 or higher when checked', '150/95 or higher when checked'), /not, word for word/);
+    breakIt('claimed status', t => t.replace('"draft"', '"checked by a doctor"'), /status must be draft/);
+    breakIt('restricted name in a statement', t => t.replace('"High blood pressure","is usually considered', '"High blood pressure (NICE NG136)","is usually considered'), /may not read/);
+    breakIt('wrong address', t => t.replace('"b42+b43+b44"', '"b41"'), /not, word for word/);
+  } finally { rmSync(tmp, { recursive: true, force: true }); }
+
+  console.log('ERRS', errs);
+  if (errs.length) process.exit(1);
+})();
