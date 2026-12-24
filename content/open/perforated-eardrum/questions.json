@@ -1,0 +1,275 @@
+{
+ "topic": "Perforated eardrum",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "pear-sba-trauma",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Let it heal, keep it dry",
+   "stem": "A 23-year-old man was slapped on the left ear in a football match yesterday. He had sudden pain and now has mild hearing loss. Otoscopy shows a small central hole in the eardrum with clean edges and no discharge. He has no vertigo and is afebrile.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Keep the ear dry and review healing",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Combined steroid and antibiotic drops",
+     "role": "do not",
+     "rows": [
+      23,
+      19
+     ],
+     "why": "Combined drops may be ototoxic with a perforation, and he has no infection."
+    },
+    {
+     "t": "Urgent myringoplasty in the next week",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      18
+     ],
+     "why": "Repair is for perforations that have not healed by themselves."
+    },
+    {
+     "t": "Regular ear syringing to clear any debris",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "The ear should not get wet until the eardrum heals."
+    },
+    {
+     "t": "CT scan of the temporal bones",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      18
+     ],
+     "why": "CT is used when disease such as cholesteatoma is suspected; he has a simple small injury."
+    }
+   ],
+   "idea": "The first treatment for a traumatic perforation is conservative, and the ear is kept dry until it heals."
+  },
+  {
+   "id": "pear-sba-swim",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Let it heal, keep it dry",
+   "stem": "A 9-year-old boy had severe earache that eased suddenly when yellow fluid ran from his right ear. Otoscopy shows a small perforation. He is well, and is taking oral antibiotics from his GP. He has a swimming lesson and a flight to Spain next week.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Miss the swimming, but he can fly",
+     "role": "key",
+     "rows": [
+      19,
+      25
+     ]
+    },
+    {
+     "t": "Miss the flight, but he can swim",
+     "role": "do not",
+     "rows": [
+      19,
+      25
+     ],
+     "why": "It is the other way round: swimming should wait, while flying is safe."
+    },
+    {
+     "t": "Go ahead with both as planned",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "He should not swim or get the ear wet until the eardrum heals."
+    },
+    {
+     "t": "Swim with a cotton bud in the ear",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Nothing should be put in the ear, and it should stay dry."
+    },
+    {
+     "t": "Miss both until he has had surgery",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "Flying waits after a repair operation; he has not had one and may not need it."
+    }
+   ],
+   "idea": "With a perforated eardrum, swimming should wait until it heals, but flying is safe."
+  },
+  {
+   "id": "pear-sba-chol",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Is there more to find?",
+   "stem": "A 41-year-old woman has had watery, foul-smelling discharge from her left ear for 8 months. Three courses of antibiotics have not cleared it. Her hearing on that side has slowly worsened. She recalls no injury or sudden pain. Her right ear is normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Cholesteatoma",
+     "role": "key",
+     "rows": [
+      12,
+      13
+     ]
+    },
+    {
+     "t": "Traumatic perforation",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      12
+     ],
+     "why": "This starts suddenly after an injury, and she recalls none."
+    },
+    {
+     "t": "Acute otitis media",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      12
+     ],
+     "why": "This is a short illness with ear pain, not months of smelly discharge and slow hearing loss."
+    },
+    {
+     "t": "Noise-induced hearing loss",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      12
+     ],
+     "why": "Noise damages the cochlea and does not cause smelly discharge."
+    },
+    {
+     "t": "Pressure injury from flying",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      12
+     ],
+     "why": "A sudden pressure change causes sudden symptoms, not a slow decline."
+    }
+   ],
+   "idea": "Cholesteatoma usually affects one ear and commonly causes a watery, smelly discharge with gradual hearing loss."
+  },
+  {
+   "id": "pear-sba-tymp",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Checking the ear",
+   "stem": "A 35-year-old woman has reduced hearing in her right ear since a scuba dive 3 days ago. Wax makes the eardrum hard to see fully. Tympanometry on the right gives a flat trace with a much larger ear canal volume than on the left.",
+   "task": "What does this result indicate?",
+   "options": [
+    {
+     "t": "Perforation of the eardrum",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Fluid in the middle ear",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Fluid also gives a flat trace, but the ear canal volume is not enlarged."
+    },
+    {
+     "t": "Damage to the cochlea",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "Cochlear damage causes sensorineural loss; it does not enlarge the measured volume."
+    },
+    {
+     "t": "Wax blocking the ear canal",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Blockage would make the measured volume small, not large."
+    },
+    {
+     "t": "A normal middle ear",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "A flat trace with a large volume is abnormal."
+    }
+   ],
+   "idea": "A large ear canal volume with a flat trace on tympanometry shows a perforated tympanic membrane."
+  },
+  {
+   "id": "pear-sba-large",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "If the hole stays",
+   "stem": "A 29-year-old woman was injured in an explosion at work 3 months ago. Otoscopy shows a large perforation reaching the margin of the right eardrum. It has not become smaller. She has had two episodes of ear discharge and has conductive hearing loss.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer to discuss surgical repair",
+     "role": "key",
+     "rows": [
+      24,
+      29,
+      26
+     ]
+    },
+    {
+     "t": "Wait and see for another year",
+     "role": "do not",
+     "rows": [
+      26,
+      29
+     ],
+     "why": "A long-standing perforation raises the risk of infection and cholesteatoma."
+    },
+    {
+     "t": "Start long-term combined ear drops",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Combined drops may be ototoxic with a perforation and do not close it."
+    },
+    {
+     "t": "Fit a hearing aid and discharge her",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      24
+     ],
+     "why": "This may help hearing, but it leaves the hole and the risk of infection."
+    },
+    {
+     "t": "Advise regular saline ear washes",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "The ear should be kept dry until the eardrum heals."
+    }
+   ],
+   "idea": "Surgery may be needed when a perforation is not healing, and large or marginal holes are less likely to close by themselves."
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "topic": "Empyema",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "empy-sba-drain",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Antibiotics and a drain",
+   "stem": "A 58-year-old man has had 5 days of intravenous antibiotics for right lower lobe pneumonia. He still has a temperature of 38.9 °C and pleuritic chest pain. Ultrasound shows a moderate right pleural effusion. Diagnostic aspiration yields thick yellow pus.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Insertion of a chest drain",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Pleural fluid pH, then a decision on drainage",
+     "role": "do not",
+     "rows": [
+      27,
+      19
+     ],
+     "why": "This is the best biochemical test when fluid is not purulent; pus needs drainage without waiting."
+    },
+    {
+     "t": "Longer course of the same antibiotics alone",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "This may be enough for an uncomplicated effusion, but not for pus."
+    },
+    {
+     "t": "Intrapleural tPA with DNase",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "This is recommended after initial chest drainage has ceased and a collection persists."
+    },
+    {
+     "t": "Surgical removal of the pleural peel",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      27
+     ],
+     "why": "Surgery is explored if sepsis persists despite drainage and antibiotics."
+    }
+   ],
+   "idea": "When the pleural aspirate is purulent, the clinician should proceed immediately to chest drain insertion."
+  },
+  {
+   "id": "empy-sba-fail",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Pneumonia that does not settle",
+   "stem": "A 71-year-old woman has been treated in hospital for left basal pneumonia for 4 days. The organism is sensitive to her antibiotics, but her fever and C-reactive protein have not improved. She has reduced breath sounds at the left base. A repeat chest X-ray shows only the known consolidation.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Thoracic ultrasound",
+     "role": "key",
+     "rows": [
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "t": "Another chest X-ray in a few days",
+     "role": "do not",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "X-ray may miss an effusion beside a basal pneumonia, and waiting delays diagnosis."
+    },
+    {
+     "t": "Sputum cytology",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "This looks for malignant cells; failed treatment should prompt a search for pleural fluid."
+    },
+    {
+     "t": "CT pulmonary angiogram",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      11
+     ],
+     "why": "This is for suspected pulmonary embolism; continuing fever and raised C-reactive protein suggest infected fluid."
+    },
+    {
+     "t": "Lung function tests",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      14
+     ],
+     "why": "These could show restriction later, but do not find fluid now."
+    }
+   ],
+   "idea": "Pneumonia that fails to respond to appropriate antibiotics should prompt investigation for a pleural effusion."
+  },
+  {
+   "id": "empy-sba-iet",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When the drain is not enough",
+   "stem": "A 49-year-old man with empyema has had a chest drain and appropriate antibiotics for 3 days. The drain is patent and well placed, but has stopped draining. He is still febrile. CT shows a large residual loculated collection. He takes no regular medicines and is not bleeding.",
+   "task": "What is the most appropriate next treatment?",
+   "options": [
+    {
+     "t": "Intrapleural tPA with DNase",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Removal of the drain and oral antibiotics",
+     "role": "do not",
+     "rows": [
+      29,
+      31
+     ],
+     "why": "He is still septic, with a large collection that needs drainage."
+    },
+    {
+     "t": "Intravenous thrombolysis",
+     "role": "do not",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "The enzymes are given into the pleural space, not into a vein."
+    },
+    {
+     "t": "Intrapleural DNase alone",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "The recommended treatment is the combination with tPA."
+    },
+    {
+     "t": "Intravenous furosemide",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      29
+     ],
+     "why": "This treats fluid overload, not infected, loculated pus."
+    }
+   ],
+   "idea": "Intrapleural tPA with DNase is recommended when initial drainage has ceased and a concerning pleural collection persists."
+  },
+  {
+   "id": "empy-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Pneumonia that does not settle",
+   "stem": "An 82-year-old care home resident has had 3 weeks of malaise, poor appetite and weight loss. She had a cough last month. Her temperature is 37.9 °C. The right base is stony dull to percussion. C-reactive protein is 210 mg/L and albumin is 22 g/L. Pleural fluid is cloudy, with a very low pH and Gram-positive cocci.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Pleural infection",
+     "role": "key",
+     "rows": [
+      12,
+      18
+     ]
+    },
+    {
+     "t": "Malignant pleural effusion",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      12,
+      18
+     ],
+     "why": "This can lower the pH and cause weight loss, but organisms on Gram stain confirm infection."
+    },
+    {
+     "t": "Heart failure with effusion",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      12
+     ],
+     "why": "This would not explain organisms in the fluid."
+    },
+    {
+     "t": "Rheumatoid pleural effusion",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      18
+     ],
+     "why": "This can also cause a low pH, but not organisms on Gram stain."
+    },
+    {
+     "t": "Uncomplicated parapneumonic effusion",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      18
+     ],
+     "why": "Organisms in the fluid mean that the pleural space is infected."
+    }
+   ],
+   "idea": "Frail people with pleural infection frequently have an insidious illness, and organisms on Gram stain of the fluid confirm it."
+  },
+  {
+   "id": "empy-sba-ph",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Sample the fluid",
+   "stem": "A 64-year-old man has pneumonia and a small, clear pleural effusion. The doctor injects lidocaine, then uses the same syringe to collect fluid for pH. The pH is low, but pleural fluid glucose is normal, Gram stain is negative and he is improving on antibiotics.",
+   "task": "What best explains the low pH?",
+   "options": [
+    {
+     "t": "Local anaesthetic in the sample",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Frank pus in the pleural space",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      22
+     ],
+     "why": "The fluid is clear and he is improving."
+    },
+    {
+     "t": "Trapped lung under a pleural peel",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      22
+     ],
+     "why": "This follows an untreated, organising effusion and would not cause an isolated low pH."
+    },
+    {
+     "t": "Anaerobic infection of the pleura",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      18,
+      22
+     ],
+     "why": "The Gram stain is negative, glucose is normal and he is improving."
+    },
+    {
+     "t": "Use of a blood culture bottle",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "These bottles are for culture; the pH came from the syringe."
+    }
+   ],
+   "idea": "Local anaesthetic or heparin in the sample can artificially lower pleural fluid pH."
+  }
+ ]
+}

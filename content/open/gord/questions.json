@@ -1,0 +1,326 @@
+{
+ "topic": "GORD",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "gord-sba-alarm",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Simple reflux or an alarm symptom?",
+   "stem": "A 62-year-old man has had heartburn for many years and buys antacids. For six weeks, solid food has been sticking behind his breastbone, and he has lost 5 kg without trying. Examination is normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent endoscopy",
+     "role": "key",
+     "rows": [
+      20,
+      21
+     ]
+    },
+    {
+     "t": "A trial of a PPI",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "Treating on symptoms suits uncomplicated reflux; he has dysphagia and weight loss."
+    },
+    {
+     "t": "Ambulatory pH monitoring",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      20
+     ],
+     "why": "This is for when endoscopy shows nothing."
+    },
+    {
+     "t": "High-resolution manometry",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      20
+     ],
+     "why": "This assesses motility, mostly before a procedure; endoscopy comes first here."
+    },
+    {
+     "t": "A change to alginates",
+     "role": "do not",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "These relieve symptoms briefly; food sticking and weight loss need assessment."
+    }
+   ],
+   "idea": "In suspected GORD, dysphagia or weight loss means endoscopy should be prioritised as the first test."
+  },
+  {
+   "id": "gord-sba-ph",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Proving it is reflux",
+   "stem": "A 38-year-old woman has had heartburn and sour regurgitation for a year. They have barely improved on a PPI taken correctly. She has no trouble swallowing and her weight is steady. Endoscopy is normal. She would like to know for certain what is causing her symptoms.",
+   "task": "Which test would best answer her question?",
+   "options": [
+    {
+     "t": "Reflux monitoring off her PPI",
+     "role": "key",
+     "rows": [
+      24,
+      33
+     ]
+    },
+    {
+     "t": "High-resolution manometry",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This assesses motility and cannot confirm reflux disease on its own."
+    },
+    {
+     "t": "Repeat endoscopy with biopsies",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      42
+     ],
+     "why": "Most patients with typical symptoms have a normal endoscopy; targeted biopsies are for suspected Barrett's oesophagus."
+    },
+    {
+     "t": "A trial of antacids after meals",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "These relieve symptoms briefly and do not show the cause."
+    },
+    {
+     "t": "No test, as endoscopy was normal",
+     "role": "do not",
+     "rows": [
+      22,
+      33
+     ],
+     "why": "A normal endoscopy does not rule out reflux disease."
+    }
+   ],
+   "idea": "When endoscopy shows nothing, ambulatory reflux monitoring off PPI therapy can confirm GORD."
+  },
+  {
+   "id": "gord-sba-barrett",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What long-standing reflux can do",
+   "stem": "A 59-year-old man with a 15-year history of heartburn has an endoscopy. The lining just above his stomach is salmon-pink. Biopsies show that intestinal-type columnar cells have replaced the squamous epithelium. The cells and glands look regular, and there are no mucosal breaks.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Barrett's oesophagus",
+     "role": "key",
+     "rows": [
+      38,
+      42
+     ]
+    },
+    {
+     "t": "Oesophageal adenocarcinoma",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      38
+     ],
+     "why": "This is the end of a sequence that passes through dysplasia; his cells look regular."
+    },
+    {
+     "t": "Erosive oesophagitis",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "This is erosion of the mucosa, and he has no mucosal breaks."
+    },
+    {
+     "t": "Non-erosive reflux disease",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      22
+     ],
+     "why": "The oesophagus looks normal in this condition."
+    },
+    {
+     "t": "Reflux hypersensitivity",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "The oesophagus looks normal in this condition."
+    }
+   ],
+   "idea": "In Barrett's oesophagus, a complication of long-standing GORD, intestinal metaplasia replaces the normal squamous epithelium."
+  },
+  {
+   "id": "gord-sba-manometry",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When medicines are not enough",
+   "stem": "A 45-year-old woman wants anti-reflux surgery because she does not wish to take a PPI for life. Reflux monitoring has shown abnormal acid exposure, and endoscopy shows a small hiatus hernia. She sometimes finds that liquids are slow to go down.",
+   "task": "What should be done before a decision on fundoplication?",
+   "options": [
+    {
+     "t": "High-resolution manometry",
+     "role": "key",
+     "rows": [
+      25,
+      36
+     ]
+    },
+    {
+     "t": "Repeat reflux monitoring on her PPI",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "Abnormal acid exposure has already been shown, which is conclusive evidence of reflux disease."
+    },
+    {
+     "t": "Six months of regular alginates",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "These should not be used regularly for long periods."
+    },
+    {
+     "t": "Surveillance for Barrett's oesophagus",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      42
+     ],
+     "why": "Barrett's oesophagus has not been found at her endoscopy."
+    },
+    {
+     "t": "Nothing more, as reflux is proven",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Achalasia can mimic reflux and should be screened for before a procedure."
+    }
+   ],
+   "idea": "Before an anti-reflux procedure for GORD, manometry should ideally be done, particularly to screen for achalasia."
+  },
+  {
+   "id": "gord-sba-ppi",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "When medicines are not enough",
+   "stem": "A GP practice is reviewing patients who take a PPI every day. Five patients had reflux symptoms that settled with treatment. None takes any other regular medicine.",
+   "task": "Which patient has the strongest reason to stay on long-term PPI therapy?",
+   "options": [
+    {
+     "t": "One with severe erosive oesophagitis",
+     "role": "key",
+     "rows": [
+      31
+     ]
+    },
+    {
+     "t": "One with a normal endoscopy",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      22
+     ],
+     "why": "Most patients do not need long-term treatment once symptoms have been treated effectively."
+    },
+    {
+     "t": "One with past heartburn in pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      4
+     ],
+     "why": "Pregnancy can cause heartburn, but the symptoms have settled and there is no listed exception."
+    },
+    {
+     "t": "One with dental erosions years ago",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      31
+     ],
+     "why": "Dental erosions are an atypical feature, not one of the listed exceptions."
+    },
+    {
+     "t": "One with heartburn after spicy food",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      31
+     ],
+     "why": "Avoiding trigger foods is recommended, and most patients do not need long-term treatment."
+    }
+   ],
+   "idea": "After effective GORD treatment most patients do not need long-term PPI therapy; exceptions include severe erosive oesophagitis and Barrett's oesophagus."
+  },
+  {
+   "id": "gord-sba-weight",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The barrier fails",
+   "stem": "A 50-year-old man has developed heartburn and regurgitation as his weight has risen by 18 kg, mostly around his waist. He has never smoked. Endoscopy shows no hiatus hernia and a normal oesophagus. Manometry shows normal oesophageal contractions.",
+   "task": "Which mechanism best explains how his weight gain has contributed?",
+   "options": [
+    {
+     "t": "Raised pressure inside the stomach",
+     "role": "key",
+     "rows": [
+      14,
+      27
+     ]
+    },
+    {
+     "t": "Poor clearance of refluxed acid",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This comes from motility disorders, and his contractions are normal."
+    },
+    {
+     "t": "Acid pooling in a hernia sac",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "A hiatus hernia acts as a reservoir, but he does not have one."
+    },
+    {
+     "t": "Nicotine relaxing the sphincter",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This applies to smokers, and he has never smoked."
+    },
+    {
+     "t": "A stricture in the lower oesophagus",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "This complicates severe erosive oesophagitis, and his oesophagus looks normal."
+    }
+   ],
+   "idea": "In GORD, central obesity raises the pressure inside the stomach and makes the lower oesophageal sphincter relax more often."
+  }
+ ]
+}

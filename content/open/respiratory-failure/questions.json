@@ -1,0 +1,614 @@
+{
+ "topic": "Respiratory failure",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "respiratory-failure-01",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What gas exchange fails to do",
+   "stem": "A patient develops de novo acute hypoxaemic respiratory failure.",
+   "task": "Which underlying condition is its main cause?",
+   "options": [
+    {
+     "t": "Pneumonia",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "Cardiogenic pulmonary oedema",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Hypoxaemia due to cardiogenic pulmonary oedema is excluded from this definition."
+    },
+    {
+     "t": "Exacerbation of chronic lung disease",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Hypoxaemia due to chronic lung disease exacerbation is excluded."
+    }
+   ],
+   "idea": "Pneumonia is the main cause within this definition, which excludes cardiogenic pulmonary oedema and exacerbations of chronic lung disease."
+  },
+  {
+   "id": "respiratory-failure-02",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What gas exchange fails to do",
+   "stem": "A clinician describes a patient’s acute respiratory failure as type 1.",
+   "task": "Which function specifically fails in this type?",
+   "options": [
+    {
+     "t": "Oxygenation during gas exchange",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "Carbon dioxide removal specifically",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      2
+     ],
+     "why": "Carbon dioxide removal is part of gas exchange, but type 1 specifically denotes oxygenation failure."
+    },
+    {
+     "t": "Gas exchange remains intact",
+     "role": "do not",
+     "rows": [
+      2,
+      3
+     ],
+     "why": "Type 1 is a gas exchange failure that specifically affects oxygenation."
+    }
+   ],
+   "idea": "Acute hypoxaemic respiratory failure specifically denotes oxygenation failure."
+  },
+  {
+   "id": "respiratory-failure-03",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How oxygen measurements can vary",
+   "stem": "A patient on conventional oxygen through a face mask has no measured inspired oxygen fraction.",
+   "task": "Which information can be used to estimate it?",
+   "options": [
+    {
+     "t": "The oxygen flow rate",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "The pulse oximeter reading",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      6
+     ],
+     "why": "The oximeter estimates saturation. The formula for inspired oxygen fraction uses oxygen flow."
+    },
+    {
+     "t": "The arterial oxygen saturation",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      6
+     ],
+     "why": "Arterial saturation is compared with the oximeter reading, while the estimate uses oxygen flow."
+    }
+   ],
+   "idea": "When the inspired oxygen fraction is unmeasured with conventional oxygen, it can be estimated from the oxygen flow rate."
+  },
+  {
+   "id": "respiratory-failure-04",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How oxygen measurements can vary",
+   "stem": "In a patient with low peripheral blood flow, pulse oximetry and an arterial sample give different results.",
+   "task": "Which explanation is supported?",
+   "options": [
+    {
+     "t": "The low peripheral flow can bias saturation estimates",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "The low peripheral flow makes readings more accurate",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Low peripheral flow can compromise accuracy."
+    },
+    {
+     "t": "The device is unaffected by peripheral flow",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Low peripheral flow is a recognised source of bias."
+    }
+   ],
+   "idea": "Low peripheral blood flow can significantly compromise pulse oximetry accuracy."
+  },
+  {
+   "id": "respiratory-failure-05",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What oxygen is used for",
+   "stem": "A breathless patient is assessed and has no hypoxaemia.",
+   "task": "What effect does supplemental oxygen have on the breathlessness?",
+   "options": [
+    {
+     "t": "It does not improve breathlessness",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "It improves breathlessness directly",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Supplemental oxygen does not improve breathlessness in someone without hypoxaemia."
+    },
+    {
+     "t": "It improves breathlessness by treating hypoxaemia",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "The patient has no hypoxaemia to treat."
+    }
+   ],
+   "idea": "Supplemental oxygen treats hypoxaemia and does not improve breathlessness in people without it."
+  },
+  {
+   "id": "respiratory-failure-06",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What oxygen is used for",
+   "stem": "A student reads animal studies of exposure to high inspired oxygen.",
+   "task": "Which claim retains the uncertainty described in those studies?",
+   "options": [
+    {
+     "t": "Specific lesions from oxygen toxicity remain hypothetical",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Specific lesions from oxygen toxicity are established",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "The specific lesions remain hypothetical."
+    },
+    {
+     "t": "Ventilator-induced lung injury remains hypothetical",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Ventilator-induced lung injury is established."
+    }
+   ],
+   "idea": "Respiratory failure and early death have been shown in animals. Specific oxygen-toxic lung lesions remain hypothetical."
+  },
+  {
+   "id": "respiratory-failure-07",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What effort can do during support",
+   "stem": "A patient generates large tidal volumes through strong inspiratory efforts during non-invasive ventilation.",
+   "task": "How can this worsen lung injury?",
+   "options": [
+    {
+     "t": "By increasing transpulmonary pressure",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "By decreasing transpulmonary pressure",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "The described mechanism is a rise in transpulmonary pressure."
+    },
+    {
+     "t": "By keeping transpulmonary pressure unchanged",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "Large tidal volumes can increase this pressure."
+    }
+   ],
+   "idea": "Large tidal volumes generated during strong efforts can raise transpulmonary pressure and may worsen injury."
+  },
+  {
+   "id": "respiratory-failure-08",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What effort can do during support",
+   "stem": "A patient switches from conventional oxygen to high-flow nasal oxygen and still makes strong inspiratory efforts.",
+   "task": "How should the risk of lung injury be interpreted?",
+   "options": [
+    {
+     "t": "Injury remains possible despite the switch",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Injury becomes impossible after the switch",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Strong efforts can still injure the lungs under non-invasive support."
+    },
+    {
+     "t": "Injury requires tidal volumes to rise after switching",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Tidal volumes do not rise on switching, yet injury remains possible with strong effort."
+    }
+   ],
+   "idea": "Tidal volumes do not increase on switching, but strong inspiratory efforts could cause injury under any non-invasive support."
+  },
+  {
+   "id": "respiratory-failure-09",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What raised carbon dioxide can change",
+   "stem": "A spontaneously breathing patient develops hypercapnic acidosis.",
+   "task": "Which muscle is impaired?",
+   "options": [
+    {
+     "t": "The diaphragm",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Small bronchial smooth muscle",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      22
+     ],
+     "why": "Alveolar hypercapnia is described as relaxing small-bronchial smooth muscle. The stated effect of hypercapnic acidosis here is on the diaphragm."
+    },
+    {
+     "t": "The heart muscle",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      22
+     ],
+     "why": "Hypercapnia can increase contractility through sympathoadrenal mechanisms. Hypercapnic acidosis impairs diaphragm function in the scenario."
+    }
+   ],
+   "idea": "Hypercapnic acidosis impairs diaphragm function in spontaneously breathing patients."
+  },
+  {
+   "id": "respiratory-failure-10",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What raised carbon dioxide can change",
+   "stem": "A clinician reviews how an increase in carbon dioxide affects alveolar oxygen tension.",
+   "task": "What change is expected from the carbon dioxide rise?",
+   "options": [
+    {
+     "t": "Alveolar oxygen tension decreases",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Alveolar oxygen tension increases",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "The effect described is a decrease."
+    },
+    {
+     "t": "Alveolar oxygen tension stays the same",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Hypercapnia lowers alveolar oxygen tension."
+    }
+   ],
+   "idea": "Hypercapnia lowers alveolar oxygen tension."
+  },
+  {
+   "id": "resp-sba-opioid",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How oxygen measurements can vary",
+   "stem": "A 63-year-old man is given morphine after a hip operation. One hour later he is hard to rouse, with a respiratory rate of 6 breaths per minute. He is on oxygen at 4 litres per minute and his oxygen saturation is 97%. Arterial blood gas shows PaCO2 9.2 kPa (raised).",
+   "task": "Which statement best explains why his oxygen saturation is normal?",
+   "options": [
+    {
+     "t": "Added oxygen is masking his hypoventilation",
+     "role": "key",
+     "rows": [
+      33
+     ]
+    },
+    {
+     "t": "His alveolar ventilation is still adequate",
+     "role": "do not",
+     "rows": [
+      33,
+      26
+     ],
+     "why": "Oxygen saturation does not measure ventilation; his slow breathing and raised PaCO2 show hypoventilation."
+    },
+    {
+     "t": "Morphine has raised his response to carbon dioxide",
+     "role": "do not",
+     "rows": [
+      34
+     ],
+     "why": "Opioids reduce the central response to carbon dioxide."
+    },
+    {
+     "t": "Raised carbon dioxide has increased his alveolar oxygen",
+     "role": "do not",
+     "rows": [
+      24,
+      33
+     ],
+     "why": "Carbon dioxide has built up because his alveoli are poorly ventilated; the added oxygen keeps the saturation up."
+    },
+    {
+     "t": "Vasoconstriction is diverting blood to ventilated lung",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      21
+     ],
+     "why": "This helps when part of the lung is poorly ventilated; his problem is reduced breathing overall."
+    }
+   ],
+   "idea": "Supplemental oxygen can preserve oxygen saturation while ventilation falls and arterial carbon dioxide rises."
+  },
+  {
+   "id": "resp-sba-gbs",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How oxygen measurements can vary",
+   "stem": "A 34-year-old woman has had weakness spreading up from her feet for five days. Her knee and ankle reflexes are absent. She now struggles to lift her head off the pillow and speaks in short phrases. Her oxygen saturation is 98% on air.",
+   "task": "Which measurement would best show whether her breathing muscles are failing?",
+   "options": [
+    {
+     "t": "Forced vital capacity",
+     "role": "key",
+     "rows": [
+      35
+     ]
+    },
+    {
+     "t": "Continuous oxygen saturation",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "Desaturation typically occurs late when breathing muscles are weak, so a normal reading is falsely reassuring."
+    },
+    {
+     "t": "Arterial oxygen pressure",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      24
+     ],
+     "why": "Muscle weakness causes hypoventilation, and oxygen levels fall late."
+    },
+    {
+     "t": "Serum bicarbonate",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "Bicarbonate rises when carbon dioxide has been retained for a long time; her illness is five days old."
+    },
+    {
+     "t": "Shunt fraction",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Shunt comes from perfusion of collapsed or consolidated lung, as in ARDS, not from muscle weakness."
+    }
+   ],
+   "idea": "In Guillain-Barré syndrome, desaturation occurs late, so forced vital capacity and head lift are used to assess patients."
+  },
+  {
+   "id": "resp-sba-compensated",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What raised carbon dioxide can change",
+   "stem": "A 56-year-old man with a BMI of 47 has had daytime sleepiness and morning headaches for two years. He is well enough to walk into clinic. Blood gas on air: pH 7.37, PaCO2 7.6 kPa (raised), bicarbonate 34 mmol/L (raised), PaO2 8.4 kPa (low).",
+   "task": "What do these results show?",
+   "options": [
+    {
+     "t": "Chronic hypercapnia with renal compensation",
+     "role": "key",
+     "rows": [
+      37,
+      36
+     ]
+    },
+    {
+     "t": "Acute hypercapnia with uncompensated acidosis",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "In acute failure, rising carbon dioxide outpaces bicarbonate and causes acidaemia; his pH is normal and bicarbonate is raised."
+    },
+    {
+     "t": "Hypoxaemia with normal alveolar ventilation",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      24
+     ],
+     "why": "This is the pattern of type 1 failure; his raised PaCO2 shows that alveolar ventilation is reduced."
+    },
+    {
+     "t": "Hypoxaemia from intrapulmonary shunt",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This follows collapsed or consolidated lung, as in ARDS; his raised PaCO2 and bicarbonate point to long-standing hypoventilation."
+    },
+    {
+     "t": "Hypercapnia caused by oxygen therapy",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "High-concentration oxygen can raise carbon dioxide, but he is breathing air."
+    }
+   ],
+   "idea": "In obesity hypoventilation syndrome, the kidneys clear less bicarbonate, giving chronic hypercapnia with compensated respiratory acidosis."
+  },
+  {
+   "id": "resp-sba-oxygenco2",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What raised carbon dioxide can change",
+   "stem": "A 70-year-old woman with a flare-up of chronic obstructive pulmonary disease (COPD) is given high-concentration oxygen. Over 30 minutes her PaCO2 rises from 7.1 to 9.3 kPa. Her respiratory rate and depth of breathing have not changed. She has no fever.",
+   "task": "Which mechanism best explains the rise in carbon dioxide?",
+   "options": [
+    {
+     "t": "Loss of hypoxic pulmonary vasoconstriction",
+     "role": "key",
+     "rows": [
+      31
+     ]
+    },
+    {
+     "t": "Stronger hypoxic pulmonary vasoconstriction",
+     "role": "do not",
+     "rows": [
+      28,
+      31
+     ],
+     "why": "Low oxygen triggers this response; added oxygen releases it, so blood returns to poorly ventilated lung."
+    },
+    {
+     "t": "Greater carbon dioxide production",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "High metabolic demand can add to carbon dioxide, but she has no fever and the rise followed oxygen."
+    },
+    {
+     "t": "New respiratory muscle weakness",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      35
+     ],
+     "why": "Muscle weakness causes hypercapnia through less ventilation, and her breathing has not changed."
+    },
+    {
+     "t": "Lower central response to carbon dioxide",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "This is how opioids depress breathing; she has had none and her breathing has not changed."
+    }
+   ],
+   "idea": "Oxygen can raise carbon dioxide by releasing hypoxic pulmonary vasoconstriction, which worsens ventilation-perfusion mismatch and adds dead space."
+  },
+  {
+   "id": "resp-sba-shunt",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What gas exchange fails to do",
+   "stem": "A 48-year-old man is in intensive care with severe pneumonia that has led to acute respiratory distress syndrome (ARDS). CT shows collapsed and consolidated lung at both bases, with no pulmonary embolism. Blood gas shows marked hypoxaemia with a low PaCO2.",
+   "task": "What is the main cause of his hypoxaemia?",
+   "options": [
+    {
+     "t": "Blood flow through unventilated lung",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Ventilation of lung without blood flow",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is dead space, which mainly makes it harder to clear carbon dioxide."
+    },
+    {
+     "t": "Reduced ventilation of the whole lung",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "Alveolar hypoventilation causes hypercapnia, but his PaCO2 is low."
+    },
+    {
+     "t": "Reduced central drive to breathe",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      24
+     ],
+     "why": "This would cause hypoventilation and a raised PaCO2, as with opioids."
+    },
+    {
+     "t": "Fluid from a failing left heart",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      27
+     ],
+     "why": "Cardiogenic pulmonary oedema is a separate cause; he has severe pneumonia with ARDS."
+    }
+   ],
+   "idea": "In ARDS, perfusion of collapsed or consolidated lung causes intrapulmonary shunting and arterial hypoxaemia."
+  }
+ ]
+}

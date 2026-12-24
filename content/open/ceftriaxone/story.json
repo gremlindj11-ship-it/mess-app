@@ -1,0 +1,160 @@
+{
+  "topic": "Ceftriaxone",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how ceftriaxone works, when it is used, its biliary and bowel side effects, newborn babies, calcium-containing fluids and allergy.",
+  "not_covered": "The gaps list doses, use in pregnancy, and interactions with warfarin.",
+  "idea": "Ceftriaxone is an injected cephalosporin for severe infections, and most of its special hazards come from excretion in bile, binding to calcium and competition with bilirubin.",
+  "idea_rows": [
+    4,
+    6,
+    11,
+    20
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Ceftriaxone is a broad-spectrum cephalosporin given by injection or infusion.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Cephalosporins are beta-lactams: they block the last step in making peptidoglycan, a part of the bacterial cell wall that eukaryotes do not have."
+        },
+        {
+          "row": 4,
+          "short": "Compared with cefotaxime, it has higher protein binding, a longer half-life and more excretion in bile."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Cefotaxime and ceftriaxone are commonly used for severe bacterial infections, including meningitis and sepsis.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "It penetrates well into the cerebrospinal fluid, even when the meninges are not inflamed."
+        },
+        {
+          "row": 8,
+          "short": "Its use in meningitis does not extend to Listeria monocytogenes or enterococci."
+        },
+        {
+          "row": 9,
+          "short": "As a single drug, it is a recommended first-line treatment for gonorrhoea."
+        }
+      ]
+    },
+    {
+      "h": "Side effects",
+      "bridge": "Much of the drug is excreted in bile, which explains two of its side effects.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Common side effects are diarrhoea, rash, itching and reactions at the injection site."
+        },
+        {
+          "row": 11,
+          "short": "Ceftriaxone-calcium complexes can precipitate in the biliary system and form sludge or stones, particularly in children."
+        },
+        {
+          "row": 14,
+          "short": "It is linked to a higher risk of C. difficile infection, because it disturbs protective gut bacteria."
+        },
+        {
+          "row": 15,
+          "short": "It can also cause haemolytic anaemia."
+        }
+      ]
+    },
+    {
+      "h": "Newborn babies",
+      "bridge": "Ceftriaxone competes with bilirubin for binding sites on albumin.",
+      "pts": [
+        {
+          "row": 20,
+          "short": "This raises the risk of bilirubin encephalopathy in jaundiced newborn babies."
+        },
+        {
+          "row": 19,
+          "short": "It is contraindicated in premature newborns, and in full-term newborns with jaundice, low albumin or acidosis."
+        },
+        {
+          "row": 21,
+          "short": "Cefotaxime is preferred when a newborn baby needs an injected third-generation cephalosporin."
+        }
+      ]
+    },
+    {
+      "h": "Calcium and allergy",
+      "bridge": "Ceftriaxone and calcium can form a precipitate.",
+      "pts": [
+        {
+          "row": 24,
+          "short": "It must not be mixed or given at the same time as calcium-containing intravenous solutions, in any patient, even through a different line."
+        },
+        {
+          "row": 27,
+          "short": "Beyond the newborn period, the two may be given one after the other if the line is flushed between them or different lines at different sites are used."
+        },
+        {
+          "row": 25,
+          "short": "Calcium-containing solutions include Hartmann's, Ringer's and some total parenteral nutrition solutions."
+        },
+        {
+          "row": 22,
+          "short": "Some people have an allergic reaction to penicillins or cephalosporins, and in very rare cases this leads to anaphylaxis."
+        }
+      ]
+    },
+    {
+      "h": "Watching and stopping",
+      "bridge": "Liver function matters, because the drug is cleared by both the liver and the kidneys.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "It might be preferred in people with renal dysfunction, but should be used cautiously in hepatic impairment."
+        },
+        {
+          "row": 13,
+          "short": "Gallbladder sludge or stones are more likely with high daily doses, prolonged treatment and impaired gallbladder emptying."
+        },
+        {
+          "row": 12,
+          "short": "Gallstones caused by ceftriaxone are reversible and dissolve spontaneously after the drug is stopped."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Antibiotics",
+          "url": "https://www.nhs.uk/medicines/antibiotics/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Ceftriaxone must not be given at the same time as calcium-containing intravenous solutions.",
+    "It is contraindicated in jaundiced newborn babies, because it competes with bilirubin for albumin.",
+    "Gallstones caused by ceftriaxone dissolve after the drug is stopped."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "Use in pregnancy and breastfeeding"
+    },
+    {
+      "t": "Interaction with warfarin"
+    },
+    {
+      "t": "What to give when there is a severe penicillin allergy"
+    }
+  ]
+}

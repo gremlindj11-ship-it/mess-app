@@ -1,0 +1,214 @@
+{
+ "topic": "Nimodipine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "nimodipine-sba-purpose",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 51-year-old woman has a sudden, severe headache. CT shows subarachnoid blood, and a ruptured aneurysm is coiled the same day. She is alert, and blood pressure is 142/84 mmHg. Oral nimodipine is prescribed. She asks what it is for.",
+   "task": "What is the main purpose of nimodipine here?",
+   "options": [
+    {
+     "t": "Prevent delayed cerebral ischaemia",
+     "role": "key",
+     "rows": [
+      5,
+      6
+     ]
+    },
+    {
+     "t": "Prevent another bleed from the aneurysm",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Coiling treats the aneurysm; nimodipine is given for delayed cerebral ischaemia."
+    },
+    {
+     "t": "Treat long-term high blood pressure",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      12
+     ],
+     "why": "Low blood pressure is an unwanted effect, not the aim."
+    },
+    {
+     "t": "Prevent seizures after the bleed",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Nimodipine is recommended to prevent delayed ischaemia, not seizures."
+    },
+    {
+     "t": "Relieve the headache from the bleed",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Headache is treated with analgesia."
+    }
+   ],
+   "idea": "Nimodipine is recommended to prevent delayed cerebral ischaemia after subarachnoid haemorrhage."
+  },
+  {
+   "id": "nimodipine-sba-hypotension",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and response",
+   "stem": "A 60-year-old man is in intensive care after a subarachnoid haemorrhage. Forty minutes after his oral nimodipine, blood pressure falls from 138/80 to 96/54 mmHg. He has had fluids and noradrenaline is running at an increasing rate, but blood pressure stays at 94/52 mmHg. There is no bleeding or sepsis.",
+   "task": "What should be done about nimodipine?",
+   "options": [
+    {
+     "t": "Reduce or pause it",
+     "role": "key",
+     "rows": [
+      17,
+      16
+     ]
+    },
+    {
+     "t": "Give the next dose early",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "This would add to the low blood pressure."
+    },
+    {
+     "t": "Change it to a rapid injection",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Falls in blood pressure were more frequent with intravenous nimodipine."
+    },
+    {
+     "t": "Continue it at the full dose",
+     "role": "do not",
+     "rows": [
+      17,
+      13
+     ],
+     "why": "Hypotension that persists despite catecholamines calls for a lower dose or a pause."
+    },
+    {
+     "t": "Replace it with amlodipine",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Nimodipine is the only medicine recommended to prevent delayed cerebral ischaemia."
+    }
+   ],
+   "idea": "If hypotension persists despite catecholamines, the nimodipine dose should be reduced or paused."
+  },
+  {
+   "id": "nimodipine-sba-clarithromycin",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Interactions and errors",
+   "stem": "A 67-year-old woman takes oral nimodipine after a subarachnoid haemorrhage. Blood pressure has been steady for five days. Yesterday she started clarithromycin, a strong CYP3A4 inhibitor, for a chest infection. Since then blood pressure has fallen after every nimodipine dose. She has no fever now, and lactate is normal.",
+   "task": "What best explains the change?",
+   "options": [
+    {
+     "t": "Raised nimodipine concentration",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Lowered nimodipine concentration",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Inhibiting CYP3A4 raises the concentration; an inducer would lower it."
+    },
+    {
+     "t": "Lost absorption of nimodipine",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "Poor absorption would weaken its effect on blood pressure."
+    },
+    {
+     "t": "Delayed cerebral ischaemia",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      19
+     ],
+     "why": "This causes neurological decline; it does not explain a fall after each dose."
+    },
+    {
+     "t": "Ethanol in the oral medicine",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "The ethanol is in an intravenous preparation."
+    }
+   ],
+   "idea": "CYP3A4 inhibitors can raise the concentration of nimodipine, which can cause hypotension."
+  },
+  {
+   "id": "nimodipine-sba-route",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Interactions and errors",
+   "stem": "A 58-year-old man with a subarachnoid haemorrhage cannot swallow. A nurse draws the liquid out of an oral nimodipine capsule into a syringe so that it can go down his nasogastric tube. He also has a central venous line.",
+   "task": "Which error is the most dangerous in this situation?",
+   "options": [
+    {
+     "t": "Injecting the liquid into a vein",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Giving the liquid down the nasogastric tube",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "This route is possible, although less effective."
+    },
+    {
+     "t": "Giving the liquid soon after a feed",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Feeding interferes with absorption, but this is less dangerous than injecting it."
+    },
+    {
+     "t": "Giving the liquid without a blood pressure check",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      15
+     ],
+     "why": "Blood pressure does need monitoring, but injecting the liquid has caused deaths."
+    },
+    {
+     "t": "Giving the liquid before aneurysm treatment",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Nimodipine should be given from the beginning."
+    }
+   ],
+   "idea": "Deaths have followed the injection of liquid from oral nimodipine capsules into a vein."
+  }
+ ]
+}

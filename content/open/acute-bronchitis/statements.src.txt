@@ -1,0 +1,31 @@
+# Acute bronchitis: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc5082923, pmc8111021, nhs-bronchitis, nhs-chest-infection, pmc6868560, pmc7845084, pmc7045376.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | usually | core | pmc5082923 | b5.s1 | Acute bronchitis | is | inflammation of the large airways, characterised by a cough, sputum or both, that usually lasts for weeks.
+2p | pathophysiology | most | core | pmc8111021 | b2.s3 | Acute bronchitis | is | a self-limited condition that is caused by a virus in most cases, in which antibiotics have no role in treatment.
+2p | pathophysiology | some | extension | pmc5082923 | b6.s1+b6.s6 | In acute bronchitis, traditionally put down mainly to viruses, | some patients had | mixed infections with both viruses and bacteria.
+3p | risk factors | may | core | nhs-bronchitis | b15 | People with a health issue such as diabetes | may be | more vulnerable to bronchitis, and should get medical advice.
+4 | clinical features | may | core | nhs-bronchitis | b3+b4+b5+b6+b7+b8+b9+b10 | Symptoms of bronchitis, which can be similar to a cold or flu, | include | a cough that may bring up mucus, chest pain when coughing, shortness of breath, a sore throat, a runny nose and a high temperature.
+5p | prognosis | usually | core | nhs-bronchitis | b32.s1 | Bronchitis | usually clears up | without treatment, over a few weeks.
+5p | prognosis | usually | core | pmc8111021 | b2.s7 | Symptoms of acute bronchitis, such as acute cough and sputum, | generally last for | 2 to 3 weeks.
+6 | clinical features | must | core | nhs-bronchitis | b26.h+b26+b27+b28+b32.h | In a person with bronchitis, struggling to breathe, pale, blue or grey lips or skin, or sudden confusion | needs | an immediate 999 call.
+7p | clinical features | should | core | nhs-bronchitis | b17.h+b17+b18+b22+b24+b32.h | In a person with bronchitis, coughing up blood, chest pain when breathing or coughing, shortness of breath or a weakened immune system | needs | an urgent GP appointment.
+7p,3p | clinical features | should | core | nhs-bronchitis | b17.h+b20+b21+b32.h | People with bronchitis who are pregnant or have a long-term condition, such as diabetes or a heart, lung or kidney condition, | should have | an urgent GP appointment.
+8 | investigations | always | core | pmc5082923 | b9.s2-s3 | Acute bronchitis | is | a clinical diagnosis, so a wrong diagnosis is possible, because almost any respiratory illness can cause a cough.
+9 | investigations | may | core | pmc5082923 | b8.s1+b9.s10 | In a study of acute bronchitis, chest X-rays | were done | in some cases to rule out pneumonia.
+10p | differential | may | core | nhs-chest-infection | b30.h+b30+b32+b34 | A person with a chest infection whose symptoms are severe, for example shortness of breath with yellow or green mucus, | may have | pneumonia.
+10p,14p | management | do not | core | nhs-chest-infection | b44+b45+b46+b47 | Antibiotics | are used only to treat | bacterial chest infections such as pneumonia, not viral ones such as flu or viral bronchitis.
+11p | differential | usually | core | pmc5082923 | b9.s5+b9.s7+b9.s2 | An upper respiratory infection, unlike acute bronchitis, | typically has as its key symptoms | sore throat and nasal symptoms, with cough.
+11p | differential | always | core | pmc5082923 | b9.s8+b9.s2 | An influenza-like illness, which can be mistaken for acute bronchitis, | is defined as | an abrupt onset of fever with a non-productive cough or sore throat.
+11p,16p | differential | may | core | pmc6868560 | b39.s1+b1.s1 | In adults and adolescents with waning immunity, whooping cough | may cause | only a prolonged dry cough, which can be confused with bronchitis.
+12 | differential | always | core | nhs-bronchitis | b2 | Chronic bronchitis | is | long-term inflammation of the airways, known as chronic obstructive pulmonary disease (COPD).
+13p | management | should | core | nhs-bronchitis | b12+b13.h+b13 | To ease the symptoms of bronchitis and reduce spread, people | should | get plenty of rest, try to stay at home, and not smoke.
+13p | management | do not | core | pmc7845084 | b8.s4+b7.s4 | In adults with a cough from acute bronchitis or a similar infection, expectorants, mucolytics and antihistamine-decongestant combinations | have not been shown to have | consistent benefit.
+14p | management | do not | core | pmc7045376 | b6.s5 | Antibiotics | are not effective for | acute bronchitis, which is usually viral, and long-standing guidelines recommend against them in uncomplicated cases.
+14p | side effects | always | core | pmc8111021 | b2.s5-s6 | Unnecessary antibiotics for acute bronchitis | give | no clinical improvement, and they increase antibiotic resistance.
+14p | side effects | always | core | pmc7845084 | b7.s4 | In acute bronchitis, nausea, rash and diarrhoea | were more common | with antibiotics than with placebo.
+14p | management | may | core | nhs-bronchitis | b33 | In bronchitis, antibiotics | may be offered | if it is caused by a more serious infection.
+15 | management | always | core | pmc7845084 | b7.s5+b8.s2 | For coughs such as acute bronchitis, a delayed antibiotic prescription, to be taken only if there is no improvement after a certain time, | reduces | antibiotic use while maintaining patient satisfaction.
+17,16p | clinical features | may | core | pmc5082923 | b178.s1+b178.s6 | After acute bronchitis, a post-infectious cough or upper-airway cough syndrome | might persist | even if a bacterial infection was treated with antibiotics.
+16p | management | should | core | nhs-bronchitis | b16.h+b16 | A person with bronchitis whose cough has lasted more than 3 weeks and is not getting better | should have | an urgent GP appointment.

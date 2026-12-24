@@ -1,0 +1,26 @@
+# Sumatriptan: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc9830470, nhs-sumatriptan-about, pmc9985459, pmc8567924, pmc10605322.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | mechanism | always | core | pmc9830470 | b7.s1 | Triptans, such as sumatriptan, | activate | 5-HT1B and 5-HT1D serotonin receptors.
+1p,16p | mechanism | always | core | pmc9830470 | b8.s2 | Triptans | reduce | the release of vasoactive peptides, narrow blood vessels, and inhibit pain pathways in the brain stem.
+2 | indications | always | core | nhs-sumatriptan-about | b1.s1+b3.s1 | Sumatriptan | treats | migraine and cluster headache; it relieves headache, nausea, and sensitivity to light and sound.
+3,14 | indications | never | core | nhs-sumatriptan-about | b3 | Sumatriptan | does not prevent | migraines from starting.
+4 | management | should | core | nhs-sumatriptan-about | b5+b6 | Sumatriptan | should be taken | as soon as possible after the start of a migraine.
+4p | management | usually | core | pmc9985459 | b88.s17 | In migraine with aura, triptans | are thought to work best | when taken at the start of the pain, not the start of the aura.
+5 | management | may | core | nhs-sumatriptan-about | b10.s1-s3 | If migraine symptoms start to come back after sumatriptan, | a second dose | can be taken after a set interval.
+5p,12p | management | do not | core | nhs-sumatriptan-about | b11 | If the first dose of sumatriptan did not help, | a second dose | should not be taken.
+6 | management | may | core | pmc8567924 | b33 | A triptan as a nasal spray or injection | is preferred, when possible, | for people with nausea or vomiting.
+7 | side effects | often | core | nhs-sumatriptan-about | b20+b21+b22+b23+b24+b26 | Common side effects of sumatriptan | include | flushing, tiredness, weakness, nausea, dizziness and muscle pain.
+8 | complications | rarely | core | nhs-sumatriptan-about | b30+b31+b33 | Heart attack, with severe pain or tightness in the chest, | is | a possible serious side effect of sumatriptan.
+9,16 | cautions | never | core | pmc9830470 | b10 | Triptans | are contraindicated in | people with ischaemic heart disease, stroke, peripheral vascular disease, uncontrolled hypertension or hemiplegic migraine, because they narrow blood vessels.
+9p | cautions | may | core | nhs-sumatriptan-about | b41+b43+b44+b45 | Sumatriptan | may not be suitable for | people who have a liver or kidney condition, or who have ever had a TIA or a seizure.
+9p,12p | management | may | extension | pmc9830470 | b2.s2 | Gepants | are an option for | people with moderate to severe migraine who cannot use triptans because of cardiovascular disease.
+10 | interactions | may | core | nhs-sumatriptan-about | b55+b56+b57 | Ergotamine and other triptans | may not | mix well with sumatriptan.
+10p | interactions | may | core | nhs-sumatriptan-about | b55+b56+b58+b59+b60 | SSRIs, SNRIs, lithium and St John's wort | may not | mix well with sumatriptan.
+11,15 | complications | may | core | nhs-sumatriptan-about | b14 | Taking sumatriptan too often | can make | headaches worse.
+11p | risk factors | always | core | pmc8567924 | b21.s5 | Overuse of triptans | means | use on 10 or more days a month.
+11p | management | should | core | pmc10605322 | b25.s3 | Treatment of medication overuse headache | should begin with | education and stopping the overused medicine in the outpatient setting, and starting short- or long-term preventive therapy.
+12 | management | may | core | pmc8567924 | b29.s6 | People who do not respond to one oral triptan | can be switched | to a different one, which may work.
+12p | management | may | core | pmc9985459 | b24.s7 | An NSAID with a triptan | works better than | either drug class by itself in migraine.
+13 | cautions | may | core | nhs-sumatriptan-about | b53+b49 | Sumatriptan | can be used | during pregnancy if needed, after weighing risks and benefits, and usually while breastfeeding, after checking with a pharmacist or doctor.

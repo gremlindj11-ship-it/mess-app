@@ -1,0 +1,32 @@
+# Rhesus disease: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-rhesus-disease, pmc9824959, pmc10583489, pmc6375191, pmc7006196, pmc8418802, nhs-miscarriage, nhs-ectopic-pregnancy-treatment.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | nhs-rhesus-disease | b1 | Rhesus disease, or haemolytic disease of the fetus and newborn, | is | a rare disorder in which the mother's immune system attacks the baby's blood cells.
+2 | mechanism | may | core | pmc6375191 | b7.s2-s3 | Sensitisation to the rhesus D (RhD) antigen | is | an RhD-negative mother making anti-D antibodies after RhD-positive fetal cells enter her blood.
+3 | mechanism | may | core | pmc9824959 | b5.s2-s3 | In haemolytic disease of the fetus and newborn, maternal IgG antibodies | cross | the placenta and can cause haemolysis and anaemia in the fetus.
+2p | mechanism | usually | core | pmc6375191 | b8 | Sensitisation to RhD | does not usually affect | the pregnancy in which it happens; the danger is to a later RhD-positive fetus.
+4 | risk factors | most | core | pmc6375191 | b7.s2-s3 | Sensitisation of an RhD-negative woman | can happen at any time in pregnancy, but is | most common in the third trimester and at birth.
+4p | risk factors | may | core | nhs-rhesus-disease | b3+b4+b5+b6 | Antibodies that cause rhesus disease | may form after | contact with D-positive blood, for example through a transfusion or an earlier pregnancy.
+5 | complications | usually | core | pmc9824959 | b5.s4+b5.s2 | Untreated, worsening fetal anaemia in haemolytic disease of the fetus and newborn | leads to | hydrops fetalis and then death of the fetus.
+6 | complications | usually | core | pmc9824959 | b5.s5+b5.s2 | After birth, continuing haemolysis in haemolytic disease of the newborn | causes | anaemia and hyperbilirubinaemia, which untreated can end in kernicterus.
+7 | clinical features | may | core | nhs-rhesus-disease | b16+b17+b18+b20 | A baby with haemolytic disease | may have | yellow skin or eyes, sleepiness and poor feeding from jaundice.
+7p | clinical features | may | core | nhs-rhesus-disease | b16+b21+b22+b23+b24 | A baby with haemolytic disease | may have | pallor, fast breathing, sleepiness and poor feeding from anaemia.
+7p,17 | clinical features | usually | core | nhs-rhesus-disease | b17+b18+b16 | On brown or black skin, jaundice from haemolytic disease | is easier to see on | the palms of the hands or soles of the feet.
+8 | investigations | always | core | nhs-rhesus-disease | b7.s1-s2+b8+b10 | Screening for haemolytic disease of the fetus and newborn | starts with | a blood test at the first antenatal appointment; if the mother is D negative, the baby's blood type is tested from her blood.
+9 | investigations | always | core | pmc6375191 | b12.s1 | Non-invasive prenatal testing for fetal RhD status | detects | cell-free fetal DNA in the mother's plasma.
+9p | investigations | never | core | nhs-rhesus-disease | b9+b10+b11+b12+b1.h | If mother and baby are both D negative, | there is | no risk of rhesus disease due to the D antigen.
+13 | differential | may | core | pmc8418802 | b67.s2+b67.s5 | Haemolytic disease of the newborn | can occur | in babies of RhD-positive mothers, because ABO incompatibility and other antibodies can also cause it.
+10 | prevention | should | core | nhs-rhesus-disease | b11+b13 | A D-negative woman carrying a D-positive baby | should be offered | an anti-D injection to stop her making antibodies.
+10p | prevention | should | core | pmc6375191 | b11.s2+b10.s1 | In RhD-negative women without antibodies, anti-D immunoglobulin | is recommended | routinely and after events that could cause sensitisation.
+10p | prevention | may | core | nhs-miscarriage | b39+b40 | After some miscarriages, depending on the stage of pregnancy, a D-negative woman | may be offered | anti-D to help prevent haemolytic disease in later pregnancies.
+10p | prevention | always | core | nhs-ectopic-pregnancy-treatment | b42 | After surgery for ectopic pregnancy, an RhD-negative woman | is given | anti-D prophylaxis.
+11 | prevention | usually | core | pmc7006196 | b8.s1 | After birth, anti-D | reduced sensitisation in trials when | it was given within 72 hours.
+11p | prevention | do not | core | pmc7006196 | b8.s2+b7.s1 | Anti-D given only after birth | does not prevent | sensitisation during the pregnancy.
+11p,16 | prevention | never | core | nhs-rhesus-disease | b14 | Anti-D injections | do not work once | the mother already has antibodies; a D-positive baby is then at risk of haemolytic disease.
+12 | monitoring | should | core | nhs-rhesus-disease | b14+b15 | If the mother has antibodies and the baby is D positive, | extra scans and blood tests | are offered to monitor the baby.
+14 | management | usually | core | pmc9824959 | b6.s6+b6.s1 | Treatment of haemolytic disease before birth | still relies mainly on | intrauterine transfusion, which is often repeated and carries risks for mother and fetus.
+14p | management | may | core | nhs-rhesus-disease | b29+b27.s1 | If the baby becomes anaemic late in a pregnancy with haemolytic disease, | delivery by caesarean section | may be needed before the due date.
+15 | management | usually | core | pmc10583489 | b7.s1-s2 | In newborns with haemolytic disease, intensive phototherapy and exchange transfusion | prevent | permanent harm from severe hyperbilirubinaemia, such as bilirubin encephalopathy.
+15p | monitoring | may | core | pmc10583489 | b7.s3+b7.s1 | After haemolytic disease, later anaemia in the baby | may be | monitored with haemoglobin and reticulocyte counts, and treated with red cell transfusion if needed.
+13p | investigations | do not | core | pmc8418802 | b8.s4+b67.s3 | A negative direct antiglobulin test | does not rule out | haemolytic disease of the newborn, particularly with ABO incompatibility.

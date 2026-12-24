@@ -1,0 +1,277 @@
+{
+ "topic": "Soft tissue injury",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "soft-sba-sprain",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Protect, then move",
+   "stem": "A 21-year-old netball player rolls her ankle inwards. Three hours later the outer side is swollen and bruised, with diffuse tenderness in front of and below the lateral malleolus. There is no bony tenderness, and she walks into the clinic with a limp.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Support, ice and early movement",
+     "role": "key",
+     "rows": [
+      24,
+      23,
+      21,
+      18
+     ]
+    },
+    {
+     "t": "X-rays of the ankle and the foot",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "She has no bony tenderness and can bear weight, so X-rays are not needed."
+    },
+    {
+     "t": "A below-knee plaster cast with crutches",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Functional treatment gives better results than immobilisation for lateral ankle ligament injury."
+    },
+    {
+     "t": "Deep massage and heat packs from today",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Heat and massage should be avoided early on to help prevent swelling."
+    },
+    {
+     "t": "Bed rest until the bruising has cleared",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "The part should be kept moving once pain allows, to prevent stiffness."
+    }
+   ],
+   "idea": "Early protection, ice and elevation are followed by movement, and functional treatment gives better results than immobilisation."
+  },
+  {
+   "id": "soft-sba-achilles",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "The injuries that get missed",
+   "stem": "A 42-year-old man feels a sudden blow to the back of his left leg while pushing off in a squash match, but nobody touched him. He can walk with a limp and can weakly point his foot down. Squeezing the left calf does not move the foot.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Achilles tendon rupture",
+     "role": "key",
+     "rows": [
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "t": "Calf muscle strain",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      13
+     ],
+     "why": "A strain gives diffuse muscle tenderness, but the foot should still move when the calf is squeezed."
+    },
+    {
+     "t": "Lateral ankle sprain",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      13
+     ],
+     "why": "This follows inward rolling of the ankle, with pain on the outer side."
+    },
+    {
+     "t": "Calcaneal fracture",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      11
+     ],
+     "why": "This gives tenderness over the heel bone, often after a fall from height, and does not explain the calf squeeze result."
+    },
+    {
+     "t": "Acute compartment syndrome",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      13
+     ],
+     "why": "This causes severe, increasing muscle pain with swelling and numbness."
+    }
+   ],
+   "idea": "Achilles rupture feels like being kicked from behind, and absent plantarflexion on squeezing the calf is highly specific for it."
+  },
+  {
+   "id": "soft-sba-scaphoid",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who needs an X-ray?",
+   "stem": "A 23-year-old cyclist falls on his outstretched right hand. He has pain on the thumb side of the wrist and tenderness in the anatomical snuffbox. Grip is painful. Sensation and pulses are normal. Wrist X-rays, including scaphoid views, are reported as normal.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Splint the wrist and arrange repeat imaging",
+     "role": "key",
+     "rows": [
+      17,
+      16
+     ]
+    },
+    {
+     "t": "Reassure him and advise early wrist exercise",
+     "role": "do not",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "A normal first X-ray does not exclude a scaphoid fracture."
+    },
+    {
+     "t": "Diagnose a sprain and offer topical ibuprofen",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Snuffbox tenderness is treated as a scaphoid fracture until proven otherwise."
+    },
+    {
+     "t": "Refer to physiotherapy if pain lasts a month",
+     "role": "do not",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "This delays care for a possible fracture that is often invisible at first."
+    },
+    {
+     "t": "Arrange urgent surgical fixation of the wrist",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "A fracture has not been confirmed, so an operation is not the next step."
+    }
+   ],
+   "idea": "Snuffbox tenderness after a fall on an outstretched hand is treated as a scaphoid fracture until proven otherwise."
+  },
+  {
+   "id": "soft-sba-ottawa",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Who needs an X-ray?",
+   "stem": "Four people attend a minor injuries unit after twisting an ankle within the past few hours. All have pain around the malleoli and some swelling. Sensation is normal, and none has another injury. The nurse uses the Ottawa Ankle Rules.",
+   "task": "Which finding means that an ankle X-ray is needed?",
+   "options": [
+    {
+     "t": "Tenderness at the tip of the fibula",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Swelling in front of the lateral malleolus",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      18
+     ],
+     "why": "Swelling is common in a sprain and is not one of the criteria."
+    },
+    {
+     "t": "Bruising that spreads down to the toes",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      18
+     ],
+     "why": "Bruising occurs in sprains and is not one of the criteria."
+    },
+    {
+     "t": "Pain when the foot is turned inwards",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      18
+     ],
+     "why": "This stretches the lateral ligaments and fits a sprain."
+    },
+    {
+     "t": "A limp while walking into the unit",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      18
+     ],
+     "why": "The rule concerns being unable to bear weight, and a person with a limp is bearing weight."
+    }
+   ],
+   "idea": "Tenderness at the posterior edge or tip of either malleolus is an Ottawa criterion for an ankle X-ray."
+  },
+  {
+   "id": "soft-sba-compartment",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Danger signs and after-effects",
+   "stem": "A 26-year-old footballer was kicked in the shin 5 hours ago and had the leg tightly bandaged. The pain is now severe despite codeine. The calf is tense, his toes tingle, and gently bending his foot up makes the pain much worse. X-ray shows no fracture.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Acute compartment syndrome",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Deep vein thrombosis",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This may cause calf swelling, but severe pain on stretching with tingling soon after injury fits raised pressure."
+    },
+    {
+     "t": "Deep bruising of the calf muscle",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      27
+     ],
+     "why": "Bruising hurts, but it does not cause severe increasing pain with tingling."
+    },
+    {
+     "t": "Achilles tendon rupture",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      27
+     ],
+     "why": "This gives a sudden pain at the back of the ankle on push-off."
+    },
+    {
+     "t": "Syndesmotic ankle sprain",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      27
+     ],
+     "why": "This is a ligament injury at the ankle, not a tense calf with tingling toes."
+    }
+   ],
+   "idea": "Severe muscle pain that is worse on stretching, with swelling and pins and needles after injury, suggests acute compartment syndrome."
+  }
+ ]
+}

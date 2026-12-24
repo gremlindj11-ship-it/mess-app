@@ -1,0 +1,226 @@
+{
+ "topic": "Amoxicillin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "amox-sba-allergy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who needs care",
+   "stem": "A 34-year-old woman has a cough with green sputum and a fever. Her GP decides she needs an oral antibiotic for a chest infection. At age 20 she developed facial swelling, wheeze and collapse minutes after a penicillin tablet.",
+   "task": "Which antibiotic is the most suitable?",
+   "options": [
+    {
+     "t": "Clarithromycin",
+     "role": "key",
+     "rows": [
+      23,
+      13
+     ]
+    },
+    {
+     "t": "Amoxicillin",
+     "role": "do not",
+     "rows": [
+      13,
+      23
+     ],
+     "why": "This is a penicillin, and she has had a severe allergic reaction to penicillin."
+    },
+    {
+     "t": "Co-amoxiclav",
+     "role": "do not",
+     "rows": [
+      5,
+      13
+     ],
+     "why": "This is amoxicillin with clavulanic acid, so it still contains a penicillin."
+    },
+    {
+     "t": "Flucloxacillin",
+     "role": "do not",
+     "rows": [
+      24,
+      13
+     ],
+     "why": "This is also a penicillin, so it does not avoid her allergy."
+    },
+    {
+     "t": "Phenoxymethylpenicillin",
+     "role": "do not",
+     "rows": [
+      24,
+      13
+     ],
+     "why": "This is also a penicillin, so it does not avoid her allergy."
+    }
+   ],
+   "idea": "Clarithromycin is sometimes used by people who are allergic to penicillin and similar antibiotics, such as amoxicillin."
+  },
+  {
+   "id": "amox-sba-colitis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 72-year-old man is on day 6 of amoxicillin for pneumonia. His cough is better, but since yesterday he has had severe diarrhoea with blood and mucus, and cramping abdominal pain. His temperature is 38.6°C. He has no rash, jaundice or breathlessness.",
+   "task": "Which adverse effect of amoxicillin best explains this?",
+   "options": [
+    {
+     "t": "Colitis",
+     "role": "key",
+     "rows": [
+      12,
+      9
+     ]
+    },
+    {
+     "t": "Simple antibiotic diarrhoea",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      12
+     ],
+     "why": "Diarrhoea is a common side effect, but blood, mucus, cramps and fever suggest an inflamed colon."
+    },
+    {
+     "t": "Anaphylaxis",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      12
+     ],
+     "why": "This is a rare serious effect, but he has no rash, swelling or breathing difficulty."
+    },
+    {
+     "t": "Drug-induced liver injury",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "This would show as dark pee, pale poo, itch or jaundice."
+    },
+    {
+     "t": "Severe skin reaction",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      12
+     ],
+     "why": "This is another rare serious effect, but his skin is clear."
+    }
+   ],
+   "idea": "Severe diarrhoea with blood or mucus, stomach pain and cramps, and a high temperature suggest colitis caused by amoxicillin."
+  },
+  {
+   "id": "amox-sba-glandular",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who needs care",
+   "stem": "A 19-year-old student has had a sore throat, fever and marked tiredness for 10 days. She has enlarged tonsils, swollen glands on both sides of her neck and a palpable spleen. She takes the combined pill, is breastfeeding her baby and had thrush last year. A colleague suggests amoxicillin.",
+   "task": "Which feature argues most strongly against giving it?",
+   "options": [
+    {
+     "t": "Suspected glandular fever",
+     "role": "key",
+     "rows": [
+      14,
+      15
+     ]
+    },
+    {
+     "t": "Breastfeeding",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      14
+     ],
+     "why": "Amoxicillin can usually be taken while breastfeeding, after checking with a professional."
+    },
+    {
+     "t": "Combined pill use",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      14
+     ],
+     "why": "Amoxicillin does not stop contraception working; vomiting or severe diarrhoea is the concern."
+    },
+    {
+     "t": "Her sore throat",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      14
+     ],
+     "why": "Amoxicillin is used for some throat infections, so this alone does not rule it out."
+    },
+    {
+     "t": "Swollen neck glands",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      14
+     ],
+     "why": "Swollen glands alone are not a reason to avoid it; here they point towards glandular fever."
+    }
+   ],
+   "idea": "Amoxicillin may not be suitable for people with glandular fever, in whom rashes on aminopenicillins are particularly frequent."
+  },
+  {
+   "id": "amox-sba-lactamase",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 58-year-old man has a chest infection that has not improved on amoxicillin, which he has taken as prescribed. Sputum culture grows Haemophilus influenzae that produces beta-lactamase. The team switches him to co-amoxiclav and he recovers.",
+   "task": "What best explains why the new drug worked?",
+   "options": [
+    {
+     "t": "Its second ingredient binds the enzyme that inactivates amoxicillin",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Its second ingredient blocks bacterial protein synthesis at the ribosome",
+     "role": "do not",
+     "rows": [
+      5,
+      3
+     ],
+     "why": "Clavulanic acid acts on beta-lactamases; amoxicillin itself acts on the cell wall."
+    },
+    {
+     "t": "Its amoxicillin is changed so that it no longer needs to bind its target",
+     "role": "do not",
+     "rows": [
+      3,
+      5
+     ],
+     "why": "The amoxicillin is the same drug and still binds penicillin-binding proteins."
+    },
+    {
+     "t": "Its amoxicillin acts on human cells to strengthen the immune response",
+     "role": "do not",
+     "rows": [
+      4,
+      5
+     ],
+     "why": "Penicillins act on peptidoglycan, which human cells do not have."
+    },
+    {
+     "t": "Its second ingredient prevents hypersensitivity, so treatment can be longer",
+     "role": "do not",
+     "rows": [
+      4,
+      5
+     ],
+     "why": "Hypersensitivity remains the main problem with penicillins; clavulanic acid protects the drug from enzymes."
+    }
+   ],
+   "idea": "Clavulanic acid binds beta-lactamases and prevents them from inactivating amoxicillin."
+  }
+ ]
+}
