@@ -1,0 +1,280 @@
+{
+ "topic": "Delusional disorder",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "delu-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A life that looks intact",
+   "stem": "A 58-year-old accountant has been certain for 14 months that a neighbour is tampering with her water supply. She has installed cameras and written to the police. She works full time and dresses smartly. Her speech is clear, her mood is normal and she hears no voices.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Delusional disorder",
+     "role": "key",
+     "rows": [
+      2,
+      3,
+      8
+     ]
+    },
+    {
+     "t": "Paranoid schizophrenia",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      3
+     ],
+     "why": "Schizophrenia can bring hallucinations, muddled thinking and withdrawal, and she has none of these."
+    },
+    {
+     "t": "Obsessive-compulsive disorder",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      7
+     ],
+     "why": "Her belief is a fixed conviction, not an intrusive thought that she recognises as her own and tries to resist."
+    },
+    {
+     "t": "Bipolar disorder with mania",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      2
+     ],
+     "why": "Her mood is normal, with no signs of a manic episode."
+    },
+    {
+     "t": "Alzheimer's disease",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      8
+     ],
+     "why": "Dementia can cause psychosis, but she works full time with clear thinking."
+    }
+   ],
+   "idea": "A fixed belief with intact functioning, and no prominent hallucinations, mood symptoms or thought disorder, suggests delusional disorder."
+  },
+  {
+   "id": "delu-sba-talk",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Trust before treatment",
+   "stem": "A 63-year-old man is convinced that insects live under his skin. Skin examination and blood tests are normal. At a first psychiatry visit he is wary and asks the doctor directly, 'Do you believe me?'",
+   "task": "What is the best response?",
+   "options": [
+    {
+     "t": "Acknowledge his distress and listen",
+     "role": "key",
+     "rows": [
+      22,
+      23,
+      29
+     ]
+    },
+    {
+     "t": "Show him the normal results as proof",
+     "role": "do not",
+     "rows": [
+      23,
+      7
+     ],
+     "why": "Persuasion and proof do not remove a delusion, and arguing about its truth is futile."
+    },
+    {
+     "t": "Agree that insects may be present",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Pretending to agree with the delusion is not advised."
+    },
+    {
+     "t": "Change the subject to his medicines",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Trust should come first, and avoiding his concern is unlikely to build it."
+    },
+    {
+     "t": "Tell him that he has a mental illness",
+     "role": "do not",
+     "rows": [
+      22,
+      19
+     ],
+     "why": "Many people with the condition do not think of themselves as ill, and trust has not been built yet."
+    }
+   ],
+   "idea": "Building trust with active listening comes first; arguing about the delusion is futile, and pretending to agree is not advised."
+  },
+  {
+   "id": "delu-sba-jealous",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "The assessment",
+   "stem": "A 49-year-old man has believed for a year that his wife is having an affair, despite no evidence. He follows her to work and checks her phone each night. Yesterday he said he would 'deal with' a male colleague of hers. He refuses to see a psychiatrist.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent assessment of risk to others",
+     "role": "key",
+     "rows": [
+      21,
+      12
+     ]
+    },
+    {
+     "t": "Couple therapy with his wife present",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This may have a later role, but the threat to the colleague needs attention first."
+    },
+    {
+     "t": "Advice to his wife to prove her fidelity",
+     "role": "do not",
+     "rows": [
+      23,
+      7
+     ],
+     "why": "Evidence does not remove a delusion, and this leaves her and the colleague at risk."
+    },
+    {
+     "t": "Routine clinic review in eight weeks",
+     "role": "do not",
+     "rows": [
+      21,
+      12
+     ],
+     "why": "A delay is unsafe because jealous delusions can endanger the partner and an imagined rival."
+    },
+    {
+     "t": "Written information about psychosis",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      21
+     ],
+     "why": "He does not see himself as ill, and this would not deal with the threat."
+    }
+   ],
+   "idea": "Jealous delusions can endanger the partner and an imagined rival, so the potential for violence must be assessed carefully."
+  },
+  {
+   "id": "delu-sba-drug",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medicines and therapy",
+   "stem": "A 71-year-old woman with delusional disorder has agreed to try medicine. She has lost sleep over a belief that a former employer is spying on her. She has no dementia. ECG, renal function and glucose are normal. She is worried about side effects.",
+   "task": "What is the most appropriate treatment plan?",
+   "options": [
+    {
+     "t": "A low-dose antipsychotic",
+     "role": "key",
+     "rows": [
+      24,
+      25,
+      27
+     ]
+    },
+    {
+     "t": "A long-term benzodiazepine",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "An antipsychotic is the usual first treatment recommended for psychosis."
+    },
+    {
+     "t": "Pimozide at a full dose",
+     "role": "do not",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "Pimozide is now rarely used because of heart toxicity, and doses need to be kept low."
+    },
+    {
+     "t": "Donepezil at bedtime",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      24
+     ],
+     "why": "This is a treatment for dementia, which she does not have."
+    },
+    {
+     "t": "Lithium with blood tests",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      24
+     ],
+     "why": "This is a mood stabiliser, and she has no mood disorder."
+    }
+   ],
+   "idea": "Antipsychotics are usually the first treatment recommended, with doses kept low in delusional disorder."
+  },
+  {
+   "id": "delu-sba-shared",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A life that looks intact",
+   "stem": "A woman aged 66 and her sister aged 61 live alone together and rarely go out. Both insist that the council is poisoning their food. The older sister has held the belief for years. The younger took it up later, and it fades when she stays with a cousin for a month.",
+   "task": "What best explains the younger sister's belief?",
+   "options": [
+    {
+     "t": "Shared psychotic disorder",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Early Alzheimer's disease",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      15
+     ],
+     "why": "Her belief fades when she is away from her sister, which does not fit dementia."
+    },
+    {
+     "t": "Schizophrenia of late onset",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "She has no hallucinations or muddled thinking, and the belief fades on separation."
+    },
+    {
+     "t": "Persecutory delusional disorder",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      15
+     ],
+     "why": "Her sister has the primary delusion; hers was taken on from a dominant person."
+    },
+    {
+     "t": "Side effect of her medicines",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      15
+     ],
+     "why": "Nothing in the history points to a drug, and the belief follows contact with her sister."
+    }
+   ],
+   "idea": "In a shared delusion, a dominant person has the primary delusion and a second person takes it on; treatment usually includes separation."
+  }
+ ]
+}

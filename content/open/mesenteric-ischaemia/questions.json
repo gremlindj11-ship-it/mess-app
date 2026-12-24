@@ -1,0 +1,283 @@
+{
+ "topic": "Mesenteric ischaemia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mes-sba-cta",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Scan at once",
+   "stem": "A 78-year-old woman with atrial fibrillation, who stopped her apixaban last month, has had severe constant abdominal pain for three hours. She is distressed, but her abdomen is soft with minimal tenderness. Creatinine is 168 µmol/L, up from 85. Lactate is 1.8 mmol/L and an abdominal X-ray is unremarkable.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Immediate CT angiography",
+     "role": "key",
+     "rows": [
+      14,
+      15,
+      8
+     ]
+    },
+    {
+     "t": "Repeat lactate in four hours",
+     "role": "do not",
+     "rows": [
+      17,
+      14
+     ],
+     "why": "No blood test can exclude ischaemic bowel, and the scan should not wait."
+    },
+    {
+     "t": "Fluids until creatinine recovers, then CT",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "The scan should go ahead despite acute kidney injury, because delay does more harm."
+    },
+    {
+     "t": "Observation with a repeat X-ray",
+     "role": "do not",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "A negative plain film does not exclude mesenteric ischaemia."
+    },
+    {
+     "t": "Immediate exploratory laparotomy",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      14
+     ],
+     "why": "This is for overt peritonitis; her abdomen is soft."
+    }
+   ],
+   "idea": "CT angiography should be performed without delay in suspected acute mesenteric ischaemia, even with acute kidney injury."
+  },
+  {
+   "id": "mes-sba-peritonitis",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Restore flow, remove dead bowel",
+   "stem": "An 82-year-old man with a recent anterior myocardial infarction has had severe abdominal pain for 14 hours. His abdomen is rigid with rebound tenderness. CT angiography shows occlusion of the superior mesenteric artery and thickened, non-enhancing small bowel. Fluids, antibiotics and heparin have been given.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency laparotomy",
+     "role": "key",
+     "rows": [
+      24,
+      11,
+      26
+     ]
+    },
+    {
+     "t": "Endovascular stenting alone",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "This is the primary option for arterial occlusion, but overt peritonitis means dead bowel must be found and removed."
+    },
+    {
+     "t": "Heparin and non-operative care",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      24
+     ],
+     "why": "This suits mesenteric venous thrombosis without peritonitis."
+    },
+    {
+     "t": "Stopping vasoconstrictors and observing",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      24
+     ],
+     "why": "Correcting the cause is central to non-occlusive ischaemia; his artery is blocked."
+    },
+    {
+     "t": "Repeat CT angiography tomorrow",
+     "role": "do not",
+     "rows": [
+      24,
+      11
+     ],
+     "why": "Peritonitis suggests necrosis, and surgery should not be delayed."
+    }
+   ],
+   "idea": "In acute mesenteric ischaemia with overt peritonitis, prompt laparotomy is needed without delay."
+  },
+  {
+   "id": "mes-sba-chronic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Pain out of proportion",
+   "stem": "A 69-year-old woman who smokes and has peripheral arterial disease has had cramping central abdominal pain after most meals for eight months. She now eats very little for fear of the pain and has lost 11 kg. Gastroscopy, colonoscopy and abdominal ultrasound are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Chronic mesenteric ischaemia",
+     "role": "key",
+     "rows": [
+      12,
+      5
+     ]
+    },
+    {
+     "t": "Ischaemic colitis",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      12
+     ],
+     "why": "This usually causes diffuse pain with prominent diarrhoea."
+    },
+    {
+     "t": "Mesenteric venous thrombosis",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      12
+     ],
+     "why": "This may follow pancreatitis, surgery or a clotting tendency; it does not explain pain with each meal."
+    },
+    {
+     "t": "Non-occlusive mesenteric ischaemia",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      20
+     ],
+     "why": "This affects critically ill patients with low splanchnic blood flow."
+    },
+    {
+     "t": "Superior mesenteric artery embolism",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      12
+     ],
+     "why": "Emboli from the heart cause acute ischaemia; her pain after meals and fear of food are the chronic pattern."
+    }
+   ],
+   "idea": "The classic symptoms of chronic mesenteric ischaemia are pain after meals, weight loss and fear of food."
+  },
+  {
+   "id": "mes-sba-venous",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Restore flow, remove dead bowel",
+   "stem": "A 36-year-old man with factor V Leiden has had colicky abdominal pain and nausea for six days. He is haemodynamically stable. His abdomen is mildly tender without guarding. CT shows thrombus in the superior mesenteric vein with normal bowel wall enhancement.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Intravenous unfractionated heparin",
+     "role": "key",
+     "rows": [
+      27,
+      23,
+      7
+     ]
+    },
+    {
+     "t": "Emergency bowel resection",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      27
+     ],
+     "why": "Surgery is for peritonitis or necrotic bowel; he has neither."
+    },
+    {
+     "t": "Endovascular arterial stenting",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "This is an option for arterial occlusion; his clot is venous."
+    },
+    {
+     "t": "Fluids and antibiotics alone",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      27
+     ],
+     "why": "These are started in acute mesenteric ischaemia, but venous thrombosis needs anticoagulation."
+    },
+    {
+     "t": "Diagnostic laparoscopy",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      27
+     ],
+     "why": "This is for overt peritonitis, which he does not have."
+    }
+   ],
+   "idea": "In mesenteric venous thrombosis without peritonitis, first-line treatment is anticoagulation."
+  },
+  {
+   "id": "mes-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Pain out of proportion",
+   "stem": "A 74-year-old man with atrial fibrillation has had excruciating abdominal pain for two hours. His abdomen is soft and not distended, and bowel sounds are present. CT angiography confirms an embolus in the superior mesenteric artery.",
+   "task": "Why does his examination show so little?",
+   "options": [
+    {
+     "t": "Ischaemia has not yet reached the serosa",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Long-standing narrowing has let the bowel adapt",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      9
+     ],
+     "why": "Chronic narrowing is linked with arterial thrombosis; his cause is an embolus."
+    },
+    {
+     "t": "Vasoconstriction has spared the small bowel",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      9
+     ],
+     "why": "Vasoconstriction is the mechanism of non-occlusive ischaemia."
+    },
+    {
+     "t": "The blocked vessel is a mesenteric vein",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      4
+     ],
+     "why": "Venous thrombosis is a separate cause; his embolus is arterial."
+    },
+    {
+     "t": "The bowel has already become necrotic",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      9
+     ],
+     "why": "Necrosis is likely once there are signs of peritonitis, which he lacks."
+    }
+   ],
+   "idea": "Early in acute mesenteric ischaemia, pain outstrips the signs because ischaemia starts in the mucosa and moves towards the serosa."
+  }
+ ]
+}

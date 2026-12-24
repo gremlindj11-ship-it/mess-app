@@ -1,0 +1,271 @@
+{
+ "topic": "Retinoblastoma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "retbl-sba-refer",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Look and refer",
+   "stem": "An 18-month-old girl is brought by her father. In flash photographs from the past month, one pupil looks red and the other looks white. She is well, walks and points at things. Her eyes are straight, and there is no redness or swelling. With an ophthalmoscope, the red reflex is present on the right and absent on the left.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent referral to an eye specialist",
+     "role": "key",
+     "rows": [
+      15,
+      14
+     ]
+    },
+    {
+     "t": "Reassurance, as she is otherwise well",
+     "role": "do not",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "A child with retinoblastoma may otherwise seem well."
+    },
+    {
+     "t": "Routine vision test before starting school",
+     "role": "do not",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "A white reflection needs urgent assessment; late diagnosis has a worse prognosis."
+    },
+    {
+     "t": "New photographs taken without a flash",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "The white reflection is a sign in itself, and flash photographs are one way to see it."
+    },
+    {
+     "t": "Antibiotic eye drops for a week",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "There is no sign of infection, and a white pupil is the main symptom of retinoblastoma."
+    }
+   ],
+   "idea": "A white reflection in a child's pupil is the main symptom of retinoblastoma and needs urgent assessment, even in a well child."
+  },
+  {
+   "id": "retbl-sba-biopsy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Tests without a biopsy",
+   "stem": "A 2-year-old boy has a white pupil on the left. Under general anaesthetic, a specialist sees a raised, white retinal mass. Ultrasound shows a solid mass containing calcium. His parents ask how the team can be sure that it is cancer and what will happen next. He has no family history of eye disease.",
+   "task": "Which test should be avoided?",
+   "options": [
+    {
+     "t": "Needle biopsy of the mass",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "MRI scan of the head and eyes",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This may be one of the tests for retinoblastoma."
+    },
+    {
+     "t": "Blood test for a gene change",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      7
+     ],
+     "why": "This may be done, because disease in one eye does not rule out a germline mutation."
+    },
+    {
+     "t": "Examination of the other eye",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      6
+     ],
+     "why": "Retinoblastoma can affect both eyes, so close examination is part of the assessment."
+    },
+    {
+     "t": "Red reflex test in both eyes",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This is one of the tests for retinoblastoma."
+    }
+   ],
+   "idea": "In retinoblastoma, a biopsy is not performed because of the risk of spreading the tumour."
+  },
+  {
+   "id": "retbl-sba-squint",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "The white pupil",
+   "stem": "A 14-month-old boy has had a constant inward turn of the right eye for 6 weeks. He is well and growing normally, and was born at term. His grandmother wore glasses as a child. The pupil looks grey-white when light falls on it from the side. There is no pain, redness or discharge.",
+   "task": "Which diagnosis is most important to rule out?",
+   "options": [
+    {
+     "t": "Retinoblastoma",
+     "role": "key",
+     "rows": [
+      11,
+      9,
+      13
+     ]
+    },
+    {
+     "t": "Conjunctivitis",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "This does not explain the squint and the white pupil."
+    },
+    {
+     "t": "Long-sightedness",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "This may run with a squint, but it does not explain a white pupil."
+    },
+    {
+     "t": "Retinopathy of prematurity",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "He was born at term, so this does not fit."
+    },
+    {
+     "t": "Normal variation in infancy",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "A white reflection needs urgent assessment."
+    }
+   ],
+   "idea": "A white pupil and a squint are the two most common signs of retinoblastoma, and the child may otherwise seem well."
+  },
+  {
+   "id": "retbl-sba-family",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "After treatment, and the family",
+   "stem": "A 29-year-old woman is 30 weeks pregnant. She had an eye removed at age 2 for retinoblastoma and was later told that she carries a change in the RB1 gene. She is well, and her other eye is healthy. She asks when her baby's eyes should be checked. Scans in pregnancy have been normal.",
+   "task": "What is the most appropriate plan for the baby?",
+   "options": [
+    {
+     "t": "Specialist screening from birth",
+     "role": "key",
+     "rows": [
+      27,
+      5
+     ]
+    },
+    {
+     "t": "Eye test only if a white pupil appears",
+     "role": "do not",
+     "rows": [
+      27,
+      14
+     ],
+     "why": "Screening can find it early; waiting for signs risks late diagnosis."
+    },
+    {
+     "t": "Vision test when the child starts school",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Screening tests can be done from birth."
+    },
+    {
+     "t": "No tests, as only one of her eyes was affected",
+     "role": "do not",
+     "rows": [
+      7,
+      26
+     ],
+     "why": "She carries the gene change, which can be passed on, and one-sided disease does not rule that out."
+    },
+    {
+     "t": "Preventive laser treatment after birth",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Laser treatment is for a small tumour that is present."
+    }
+   ],
+   "idea": "A child with a close relative who has had retinoblastoma should be considered for screening, which can be done from birth."
+  },
+  {
+   "id": "retbl-sba-later",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "After treatment, and the family",
+   "stem": "A 16-year-old boy has had pain in his thigh for 2 months, worse at night, and now has a firm swelling above the knee. As a baby he was treated for tumours in both eyes. He has no fever, and he remembers no injury. X-ray shows a destructive lesion of the lower femur.",
+   "task": "What best links the two illnesses?",
+   "options": [
+    {
+     "t": "A germline mutation in the RB1 gene",
+     "role": "key",
+     "rows": [
+      26,
+      6
+     ]
+    },
+    {
+     "t": "Spread of the eye tumour to bone many years later",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "Delay in treatment brings a risk of spread, but a new cancer is typical years later."
+    },
+    {
+     "t": "Bone infection caused by lowered immunity",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "He has no fever, and the gene change raises the risk of osteosarcoma."
+    },
+    {
+     "t": "Weak bones caused by poor eyesight",
+     "role": "do not",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "Loss of sight is common, but it does not cause a destructive bone lesion."
+    },
+    {
+     "t": "Two mutations confined to cells in the eye",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "This causes tumours in one eye; tumours in both eyes mean a germline mutation."
+    }
+   ],
+   "idea": "People with a constitutional RB1 mutation are at risk of bilateral retinoblastoma and later of cancers such as osteosarcoma."
+  }
+ ]
+}

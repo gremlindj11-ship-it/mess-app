@@ -1,0 +1,34 @@
+# Cerebral venous sinus thrombosis: how much of the topic has an agreed statement
+
+Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
+
+- Statements written: 28. Checked by at least one checker: 28. **Agreed by two: 13.**
+- Checklist items: 19. **With an agreed statement: 11.** Partly: 0. Written but not agreed: 6. Nothing found in the sources: 2.
+
+| Source | Statements | Agreed |
+|---|---|---|
+| pmc9491445 | 8 | 5 |
+| pmc9410175 | 17 | 8 |
+| pmc11546735 | 3 | 0 |
+
+| # | Area | Item | State | Statement rows |
+|---|---|---|---|---|
+| 1 | Definition | What cerebral venous sinus thrombosis is | agreed | 2 |
+| 2 | Pathophysiology | Raised intracranial pressure | agreed | 4, 5 |
+| 3 | Pathophysiology | Venous infarct and haemorrhage | agreed | 6, 7 |
+| 4 | Risk factors | Hormones, pregnancy and clotting tendency | agreed | 3, 8 |
+| 5 | Risk factors | Local infection | written, not agreed | 9 |
+| 6 | Presentation | Headache, papilloedema and seizures | agreed | 10, 11, 13, 14 |
+| 7 | Presentation | Focal deficits and altered consciousness | nothing found |  |
+| 8 | Confused with | Subarachnoid haemorrhage and arterial stroke | written, not agreed | 7, 12 |
+| 9 | Confused with | A small lateral sinus on imaging | agreed | 21 |
+| 10 | Often missed | A normal plain CT | written, not agreed | 15, 16 |
+| 11 | Investigations | CT and MR venography | agreed | 17, 18 |
+| 12 | Investigations | Empty delta sign and dense clot | agreed | 19, 20 |
+| 13 | Investigations | Looking for a cause | written, not agreed | 9, 22 |
+| 14 | Management | Heparin, then oral anticoagulation | agreed | 23, 24, 26, 27 |
+| 15 | Management | Anticoagulation despite haemorrhage | agreed | 25 |
+| 16 | Management | Decompressive craniectomy | agreed | 28 |
+| 17 | Complications | Herniation and recurrence | written, not agreed | 29 |
+| 18 | Why | Why lesions cross arterial territories | written, not agreed | 7 |
+| 19 | Elsewhere in the world | Infective causes where infection is common | nothing found |  |

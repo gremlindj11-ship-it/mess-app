@@ -1,0 +1,324 @@
+{
+ "topic": "Hyperthyroidism",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hyperth-sba-agranulo",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Tablets first",
+   "stem": "A 34-year-old woman started carbimazole for Graves disease five weeks ago. She rings the surgery with a sore throat, mouth ulcers and a temperature of 38.6°C. Her palpitations have settled.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Stop carbimazole and have an urgent white blood cell count",
+     "role": "key",
+     "rows": [
+      14,
+      37
+     ]
+    },
+    {
+     "t": "Continue carbimazole and take paracetamol until the fever settles",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "She should stop the drug, as these can be signs of a low white cell count."
+    },
+    {
+     "t": "Halve the carbimazole dose and attend for thyroid function tests",
+     "role": "do not",
+     "rows": [
+      14,
+      37
+     ],
+     "why": "The worry is agranulocytosis, which needs the drug stopped and a white cell count."
+    },
+    {
+     "t": "Add a beta blocker and book a routine review in two weeks",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      37
+     ],
+     "why": "A beta blocker relieves thyroid symptoms; it does nothing for a possible serious infection."
+    },
+    {
+     "t": "Stop carbimazole and arrange radioiodine as an emergency",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      37
+     ],
+     "why": "Radioiodine may be proposed when drugs cause significant side effects, but the white cell count comes first."
+    }
+   ],
+   "idea": "Fever, sore throat or mouth ulcers in a patient on carbimazole can mean agranulocytosis."
+  },
+  {
+   "id": "hyperth-sba-af",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Complications",
+   "stem": "A 71-year-old woman has new palpitations. ECG shows atrial fibrillation at 118/min. She has lost weight and feels tired but has no goitre, tremor or eye signs. There is no history of heart disease and her full blood count is normal.",
+   "task": "Which blood test is most likely to show the underlying cause?",
+   "options": [
+    {
+     "t": "Thyroid stimulating hormone",
+     "role": "key",
+     "rows": [
+      27,
+      29
+     ]
+    },
+    {
+     "t": "Thyroid peroxidase antibodies",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "These do not make the diagnosis; thyroid function comes first."
+    },
+    {
+     "t": "White blood cell count",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "This is for suspected agranulocytosis on antithyroid drugs."
+    },
+    {
+     "t": "Human chorionic gonadotrophin",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "High levels in early or molar pregnancy can cause an overactive thyroid; she is 71."
+    },
+    {
+     "t": "TSH receptor antibodies",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      7
+     ],
+     "why": "These point to Graves disease once thyroid function tests have shown overactivity."
+    }
+   ],
+   "idea": "Atrial fibrillation can be the only sign of thyrotoxicosis, and older people may lack the typical picture."
+  },
+  {
+   "id": "hyperth-sba-subclinical",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 67-year-old man feels well. Blood tests taken for another reason and repeated three months later show a suppressed TSH, with T3 and free T4 both within their reference ranges. He takes no medicines.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Subclinical hyperthyroidism",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Thyroid storm",
+     "role": "elsewhere",
+     "rows": [
+      40
+     ],
+     "why": "This is severe thyrotoxicosis with an altered mental state."
+    },
+    {
+     "t": "Overt Graves disease",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      15
+     ],
+     "why": "Overactivity that is overt gives a high T3, T4 or both."
+    },
+    {
+     "t": "TSH-secreting pituitary adenoma",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      24
+     ],
+     "why": "An adenoma that drives the thyroid would raise the hormone levels; his are normal."
+    },
+    {
+     "t": "Amiodarone-induced thyrotoxicosis",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      24
+     ],
+     "why": "He takes no medicines, and thyrotoxicosis means raised hormone levels."
+    }
+   ],
+   "idea": "In subclinical hyperthyroidism, TSH is suppressed but T3 and free T4 stay inside their reference ranges."
+  },
+  {
+   "id": "hyperth-sba-radioiodine",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When tablets are not enough",
+   "stem": "A 41-year-old woman has relapsed after two courses of carbimazole for Graves disease. She has a large goitre and severe active eye disease with double vision. She does not want to take antithyroid drugs for life. She is not pregnant.",
+   "task": "What is the most appropriate definitive treatment?",
+   "options": [
+    {
+     "t": "Total thyroidectomy",
+     "role": "key",
+     "rows": [
+      12,
+      35
+     ]
+    },
+    {
+     "t": "Radioactive iodine",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "This is unsuitable when there are severe thyroid-related eye problems."
+    },
+    {
+     "t": "A third course of carbimazole",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      35
+     ],
+     "why": "Relapse is common after drug treatment, and she wants a definitive answer."
+    },
+    {
+     "t": "Long-term beta blocker alone",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "A beta blocker relieves symptoms while other treatment takes effect."
+    },
+    {
+     "t": "Elective cardioversion",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This is for persistent atrial fibrillation once hormone levels are normal."
+    }
+   ],
+   "idea": "Surgery suits a large goitre, severe eye disease and recurrence after other treatment."
+  },
+  {
+   "id": "hyperth-sba-pancreatitis",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Tablets first",
+   "stem": "A 52-year-old man started treatment for Graves disease with carbimazole two months ago. He now has severe upper abdominal pain spreading to his back, with a markedly raised serum lipase. He drinks no alcohol, and ultrasound shows no gallstones. His white blood cell count is normal.",
+   "task": "What should happen to his thyroid treatment?",
+   "options": [
+    {
+     "t": "Stop the drug now and do not use it again",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Stop the drug now and restart it once he recovers",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "It must not be used again, because re-exposure can bring the attack back."
+    },
+    {
+     "t": "Carry on, as his white blood cell count is normal",
+     "role": "do not",
+     "rows": [
+      38,
+      37
+     ],
+     "why": "The count helps with suspected agranulocytosis; this is acute pancreatitis."
+    },
+    {
+     "t": "Halve the dose until his abdominal pain has settled",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "The drug is stopped immediately, not reduced."
+    },
+    {
+     "t": "Carry on and add a beta blocker for his symptoms",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      38
+     ],
+     "why": "A beta blocker relieves thyroid symptoms; it does not make the drug safe."
+    }
+   ],
+   "idea": "Acute pancreatitis during carbimazole treatment means stopping the drug at once and not using it again."
+  },
+  {
+   "id": "hyperth-sba-mechanism",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why the gland overacts",
+   "stem": "A 29-year-old woman has weight loss, tremor and a diffuse goitre. Her eyes look prominent and she sees double when she looks up. TSH is suppressed and free T4 is raised.",
+   "task": "What is the mechanism of her raised hormone level?",
+   "options": [
+    {
+     "t": "Antibodies that stimulate the TSH receptor",
+     "role": "key",
+     "rows": [
+      15,
+      21
+     ]
+    },
+    {
+     "t": "Leakage of stored hormone from an inflamed gland",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      30
+     ],
+     "why": "Thyroiditis can raise hormone levels, but it does not explain her eye disease."
+    },
+    {
+     "t": "Hormone production by a benign thyroid nodule",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      20
+     ],
+     "why": "A scan may look for nodules, but orbitopathy points to Graves disease."
+    },
+    {
+     "t": "A pituitary adenoma driving the thyroid gland",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      7
+     ],
+     "why": "Her TSH is suppressed, which fits an overactive gland and not a pituitary drive."
+    },
+    {
+     "t": "Blockage of the enzyme that converts T4 to T3",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "This is an action of propylthiouracil, used as treatment."
+    }
+   ],
+   "idea": "In Graves disease, antibodies to the TSH receptor stimulate the gland, and eye disease is one of its signs outside the thyroid."
+  }
+ ]
+}

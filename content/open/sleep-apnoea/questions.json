@@ -1,0 +1,330 @@
+{
+ "topic": "Sleep apnoea",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "osa-sba-driving",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Driving and long-term risks",
+   "stem": "A 52-year-old man drives to work each day. He has fallen asleep in meetings and twice nearly dozed off at traffic lights. His wife says he stops breathing in his sleep. A home sleep study confirms severe obstructive sleep apnoea. CPAP will start next week.",
+   "task": "What is the most appropriate advice about driving?",
+   "options": [
+    {
+     "t": "Stop driving until symptoms are controlled and tell the DVLA",
+     "role": "key",
+     "rows": [
+      34,
+      35
+     ]
+    },
+    {
+     "t": "Keep driving short distances while CPAP is started",
+     "role": "do not",
+     "rows": [
+      34
+     ],
+     "why": "He must not drive at all until symptoms such as marked tiredness are under control."
+    },
+    {
+     "t": "Stop driving until the first night of CPAP is complete",
+     "role": "do not",
+     "rows": [
+      34,
+      26
+     ],
+     "why": "The test is control of symptoms, not the start of treatment. CPAP works best when used every night."
+    },
+    {
+     "t": "Tell the DVLA only if CPAP fails to help",
+     "role": "do not",
+     "rows": [
+      35
+     ],
+     "why": "Confirmed severe disease with excessive sleepiness must be reported whatever happens with treatment."
+    },
+    {
+     "t": "Take a short nap before each journey to work",
+     "role": "do not",
+     "rows": [
+      34,
+      35
+     ],
+     "why": "This does not control the condition or meet the duty to stop driving and tell the DVLA."
+    }
+   ],
+   "idea": "If sleep apnoea with excessive sleepiness has been confirmed, the person must not drive until symptoms are under control, and must tell the DVLA if disease is moderate or severe."
+  },
+  {
+   "id": "osa-sba-central",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Central or obstructive",
+   "stem": "A 73-year-old man with heart failure wakes often at night and is tired by day. He has a normal body mass index and does not snore. A sleep study shows cycles of deepening then fading breaths, followed by pauses with no airflow and no chest or abdominal movement.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Central sleep apnoea",
+     "role": "key",
+     "rows": [
+      39,
+      41
+     ]
+    },
+    {
+     "t": "Obstructive sleep apnoea",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      39
+     ],
+     "why": "Here airflow stops despite ongoing respiratory effort; this man makes no effort in the pauses."
+    },
+    {
+     "t": "Obesity hypoventilation syndrome",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      39
+     ],
+     "why": "This needs obesity and daytime hypercapnia; his body mass index is normal."
+    },
+    {
+     "t": "Adenotonsillar hypertrophy",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      39
+     ],
+     "why": "This narrows the airway and is a common structural cause in children."
+    },
+    {
+     "t": "Mandibular retrusion",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      40
+     ],
+     "why": "Jaw defects narrow the airway and cause obstruction, with effort continuing."
+    }
+   ],
+   "idea": "Central sleep apnoea is characterised by absent or severely reduced respiratory effort, and Cheyne-Stokes respiration is seen classically in heart failure."
+  },
+  {
+   "id": "osa-sba-bp",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The airway closes during sleep",
+   "stem": "A 56-year-old woman has blood pressure of 164/98 mmHg despite taking three antihypertensives at full dose. She snores loudly, wakes with headaches and is sleepy by day. Kidney function, potassium and aldosterone-to-renin ratio are normal. A sleep study confirms obstructive sleep apnoea.",
+   "task": "Which mechanism best links her sleep disorder to her blood pressure?",
+   "options": [
+    {
+     "t": "Persistent sympathetic nervous activation",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Fat deposition around the pharynx",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "This narrows the airway; it explains the obstruction rather than the raised systemic pressure."
+    },
+    {
+     "t": "Reduced tone in the pharyngeal dilators",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      8
+     ],
+     "why": "This helps the airway collapse; it is an earlier step, not the link to blood pressure."
+    },
+    {
+     "t": "Constriction of the pulmonary vessels",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      8
+     ],
+     "why": "This raises right ventricular afterload, not systemic blood pressure."
+    },
+    {
+     "t": "Absent respiratory effort during sleep",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      8
+     ],
+     "why": "This is the feature of central sleep apnoea."
+    }
+   ],
+   "idea": "In obstructive sleep apnoea, arousals, chemoreflex activation and inflammation contribute to persistent sympathetic activation, which contributes to resistant hypertension."
+  },
+  {
+   "id": "osa-sba-cpap",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 49-year-old man has severe obstructive sleep apnoea on a home sleep study. He is very sleepy by day. His body mass index is 36 kg/m² and his blood pressure is 152/94 mmHg. He has started a weight-loss programme. His tonsils are small.",
+   "task": "What is the most appropriate treatment to start now?",
+   "options": [
+    {
+     "t": "Continuous positive airway pressure",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Mandibular advancement device",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      24
+     ],
+     "why": "This is typically for mild to moderate disease or people who cannot tolerate CPAP."
+    },
+    {
+     "t": "Weight loss with no other treatment",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      24
+     ],
+     "why": "Lifestyle measures alone may be enough in mild disease; his is severe."
+    },
+    {
+     "t": "Hypoglossal nerve stimulation",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      24
+     ],
+     "why": "This suits people who cannot tolerate CPAP and are not markedly obese."
+    },
+    {
+     "t": "A short course of sleeping tablets",
+     "role": "do not",
+     "rows": [
+      37
+     ],
+     "why": "Sleeping pills can make sleep apnoea worse."
+    }
+   ],
+   "idea": "First-line therapy for obstructive sleep apnoea is CPAP."
+  },
+  {
+   "id": "osa-sba-mad",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 44-year-old woman with moderate obstructive sleep apnoea has tried CPAP for six months. Despite three different masks, a humidifier and support from the sleep clinic, she takes it off every night and does not want to continue. Her body mass index is 26 kg/m². Her tonsils are small and she has healthy teeth.",
+   "task": "What is the most appropriate alternative?",
+   "options": [
+    {
+     "t": "Mandibular advancement device",
+     "role": "key",
+     "rows": [
+      30,
+      29
+     ]
+    },
+    {
+     "t": "Removal of the tonsils",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      30
+     ],
+     "why": "Surgery is sometimes used, for example for large tonsils; hers are small."
+    },
+    {
+     "t": "Weight loss as the only treatment",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      30
+     ],
+     "why": "Lifestyle measures alone may be enough in mild disease; hers is moderate."
+    },
+    {
+     "t": "Prescribed sleeping tablets",
+     "role": "do not",
+     "rows": [
+      37
+     ],
+     "why": "Sleeping pills can make sleep apnoea worse."
+    },
+    {
+     "t": "No treatment, with review if she worsens",
+     "role": "do not",
+     "rows": [
+      36
+     ],
+     "why": "Untreated sleep apnoea can lead to high blood pressure, stroke and accidents."
+    }
+   ],
+   "idea": "Mandibular advancement devices are typically indicated for mild to moderate obstructive sleep apnoea or for people who cannot tolerate CPAP."
+  },
+  {
+   "id": "osa-sba-epworth",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Sleep studies",
+   "stem": "A 58-year-old man snores loudly. His partner has seen him stop breathing and then gasp several times a night. He wakes with headaches and has a neck circumference of 45 cm. He denies sleepiness, and his Epworth score is 5, which is normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer him for an overnight sleep study",
+     "role": "key",
+     "rows": [
+      16,
+      15,
+      18
+     ]
+    },
+    {
+     "t": "Reassure him that sleep apnoea is excluded",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "The Epworth scale has low sensitivity for obstructive sleep apnoea, so a normal score does not exclude it."
+    },
+    {
+     "t": "Repeat the Epworth score in six months",
+     "role": "do not",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "The same insensitive questionnaire would not settle the diagnosis."
+    },
+    {
+     "t": "Start a trial of a sleeping tablet",
+     "role": "do not",
+     "rows": [
+      37
+     ],
+     "why": "Sleeping pills can make sleep apnoea worse."
+    },
+    {
+     "t": "Fit a mandibular advancement device",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      18
+     ],
+     "why": "This is a treatment for some people once obstructive sleep apnoea has been confirmed."
+    }
+   ],
+   "idea": "The Epworth sleepiness scale has low sensitivity for obstructive sleep apnoea, so suspected cases may be referred for overnight testing."
+  }
+ ]
+}

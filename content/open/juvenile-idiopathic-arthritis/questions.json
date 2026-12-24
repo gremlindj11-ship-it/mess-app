@@ -1,0 +1,272 @@
+{
+ "topic": "Juvenile idiopathic arthritis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "jia-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Stiff joints, and which ones",
+   "stem": "A 3-year-old girl has had a swollen left knee for ten weeks. She limps each morning and improves by midday, and rarely complains of pain. She is well, with no fever. Full blood count and blood film are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Oligoarticular juvenile idiopathic arthritis",
+     "role": "key",
+     "rows": [
+      6,
+      5,
+      2
+     ]
+    },
+    {
+     "t": "Septic arthritis of the knee",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This would bring fever and malaise, and would not leave her well for ten weeks."
+    },
+    {
+     "t": "Acute lymphoblastic leukaemia",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      30
+     ],
+     "why": "This can cause joint swelling, but her blood count and film are normal."
+    },
+    {
+     "t": "Systemic juvenile idiopathic arthritis",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This type causes fever along with arthritis, and she has none."
+    },
+    {
+     "t": "Polyarticular juvenile idiopathic arthritis",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "This type affects more joints, and she has a single swollen knee."
+    }
+   ],
+   "idea": "Lasting swelling of a large joint with morning stiffness in a well child suggests oligoarticular disease."
+  },
+  {
+   "id": "jia-sba-eyes",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Check eyes that feel fine",
+   "stem": "A 4-year-old girl has newly diagnosed oligoarticular juvenile idiopathic arthritis. Antinuclear antibodies are positive. Her eyes are white, she has no eye pain and her parents have noticed no change in vision.",
+   "task": "What is the most appropriate plan for her eyes?",
+   "options": [
+    {
+     "t": "Refer now for regular uveitis examinations",
+     "role": "key",
+     "rows": [
+      25,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Refer if redness or pain develops",
+     "role": "do not",
+     "rows": [
+      22,
+      25
+     ],
+     "why": "Her uveitis could cause no redness or pain, so waiting risks lost sight."
+    },
+    {
+     "t": "Start steroid eye drops now",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "These treat uveitis, which has not been found."
+    },
+    {
+     "t": "Repeat the antibody test in six months",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "She is already known to be at raised risk, so a repeat changes nothing."
+    },
+    {
+     "t": "Ask her school to test her vision yearly",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "This may detect loss only once damage is done."
+    }
+   ],
+   "idea": "Uveitis in juvenile idiopathic arthritis may be silent, so children need regular eye examinations without waiting for symptoms."
+  },
+  {
+   "id": "jia-sba-hot",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Rule out infection and cancer first",
+   "stem": "A 6-year-old boy with oligoarticular juvenile idiopathic arthritis has a hot, very painful right knee since yesterday. He cannot bear weight. Temperature is 39.2°C and he looks unwell. His other joints are comfortable.",
+   "task": "What is the most important next investigation?",
+   "options": [
+    {
+     "t": "Joint aspiration for culture",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Rheumatoid factor level",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      12
+     ],
+     "why": "This is not specific and would not explain a new hot joint."
+    },
+    {
+     "t": "Antinuclear antibody level",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      12
+     ],
+     "why": "This helps to judge eye risk, not a sudden hot joint."
+    },
+    {
+     "t": "HLA-B27 blood test",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This helps to identify the type of arthritis, which is not the urgent question."
+    },
+    {
+     "t": "MRI of both knees",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Imaging can show inflammation but does not grow an organism."
+    }
+   ],
+   "idea": "A new hot joint with fever in a child with arthritis may be infected, so the joint fluid needs culture."
+  },
+  {
+   "id": "jia-sba-mtx",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "From anti-inflammatories to biologicals",
+   "stem": "A 9-year-old girl has polyarticular juvenile idiopathic arthritis affecting her knees, wrists and fingers. Three months of naproxen and two steroid joint injections have not controlled it. Blood count, liver and kidney function are normal. Eye examination is normal.",
+   "task": "Which treatment is most appropriate to add next?",
+   "options": [
+    {
+     "t": "Methotrexate",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Adalimumab",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This is usually added when methotrexate has not worked, and she has not tried it."
+    },
+    {
+     "t": "Long-term prednisolone",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "This risks poor growth and weak bones without changing the long-term outcome."
+    },
+    {
+     "t": "Tocilizumab",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      19
+     ],
+     "why": "This has a place in systemic disease or after other drugs have failed."
+    },
+    {
+     "t": "Higher-dose ibuprofen",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      18
+     ],
+     "why": "Another anti-inflammatory drug will not control disease that has already outrun this step."
+    }
+   ],
+   "idea": "Methotrexate is the first-choice disease-modifying drug when anti-inflammatory drugs and joint injections are not enough."
+  },
+  {
+   "id": "jia-sba-mas",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When a feverish child gets sicker",
+   "stem": "A 7-year-old boy with systemic juvenile idiopathic arthritis has had constant fever for four days, with drowsiness and bleeding gums. Haemoglobin, white cells and platelets have all fallen since last week. Ferritin is very high and fibrinogen is low. Blood cultures are negative.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Macrophage activation syndrome",
+     "role": "key",
+     "rows": [
+      28,
+      27
+     ]
+    },
+    {
+     "t": "Simple flare of systemic arthritis",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      28
+     ],
+     "why": "A flare causes fever, but falling counts and low fibrinogen point to something more dangerous."
+    },
+    {
+     "t": "Septic arthritis with bacteraemia",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "No joint is described as hot, and blood cultures are negative."
+    },
+    {
+     "t": "Prolonged steroid side effects",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "These include poor growth and weak bones, not falling counts with bleeding."
+    },
+    {
+     "t": "Immune thrombocytopenia",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This lowers platelets alone, without low white cells or high ferritin."
+    }
+   ],
+   "idea": "Constant fever, bleeding, falling counts and high ferritin in systemic disease suggest macrophage activation syndrome."
+  }
+ ]
+}

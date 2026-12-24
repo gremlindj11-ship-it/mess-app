@@ -1,0 +1,266 @@
+{
+ "topic": "Liver failure",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "lvf-sba-refer",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Call the transplant centre early",
+   "stem": "A 24-year-old woman took a large paracetamol overdose three days ago. Acetylcysteine is running. She is now drowsy with a flapping tremor. INR is 5.8, creatinine 212 and glucose 5.4. Hepatitis serology and an ultrasound report are awaited, and there is no bleeding.",
+   "task": "What is the most important next step?",
+   "options": [
+    {
+     "t": "Discuss transfer with a liver transplant centre now",
+     "role": "key",
+     "rows": [
+      19,
+      20
+     ]
+    },
+    {
+     "t": "Give fresh frozen plasma to correct the INR",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Routine plasma is not supported by evidence and may do harm."
+    },
+    {
+     "t": "Wait for the serology and ultrasound results",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Referral should not be delayed by waiting for test results."
+    },
+    {
+     "t": "Arrange a percutaneous liver biopsy",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Routine biopsy is not recommended, and a transjugular route is preferred if one is needed."
+    },
+    {
+     "t": "Give lorazepam to reduce her distress",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Benzodiazepines should be avoided in acute liver failure."
+    }
+   ],
+   "idea": "In acute liver failure, early referral to a transplant centre should not wait for test results."
+  },
+  {
+   "id": "lvf-sba-hepatitis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "The brain is the clue",
+   "stem": "A 29-year-old man returns from travelling with a week of nausea and dark urine. He is jaundiced, alert and fully orientated, with no asterixis. ALT is 2900, bilirubin 140 and INR 1.7. IgM to HAV is positive, and he has no past liver disease.",
+   "task": "Which description best fits his condition now?",
+   "options": [
+    {
+     "t": "Severe acute hepatitis",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Acute liver failure",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      17
+     ],
+     "why": "This needs hepatic encephalopathy as well as poor clotting."
+    },
+    {
+     "t": "Acute-on-chronic liver failure",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This is sudden dysfunction in people with chronic liver disease."
+    },
+    {
+     "t": "Paracetamol-induced liver injury",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This usually causes extremely high transaminases with normal or slightly raised bilirubin."
+    },
+    {
+     "t": "Acute presentation of Wilson disease",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "This presents with Coombs-negative haemolytic anaemia, mostly in young people."
+    }
+   ],
+   "idea": "Hepatic encephalopathy is what mainly separates acute liver failure from severe acute hepatitis."
+  },
+  {
+   "id": "lvf-sba-inr",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Call the transplant centre early",
+   "stem": "A 45-year-old man with acute liver failure caused by isoniazid is in intensive care. He has mild encephalopathy. INR is 4.1 and platelets are 96. There is no bleeding, and no procedure is planned. A colleague suggests correcting the clotting.",
+   "task": "What is the most appropriate approach to his clotting?",
+   "options": [
+    {
+     "t": "Watch for bleeding, and give no routine products",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Give fresh frozen plasma until the INR is normal",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Routine plasma is not supported by evidence and may do harm."
+    },
+    {
+     "t": "Send him for a liver biopsy to explain the INR",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Routine biopsy is not recommended in acute liver failure."
+    },
+    {
+     "t": "Take the raised INR as proof of high bleeding risk",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "A raised INR does not necessarily mean a higher bleeding risk."
+    },
+    {
+     "t": "Start acetylcysteine because it corrects clotting",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "The clearest benefit is in paracetamol-related acute liver failure."
+    }
+   ],
+   "idea": "In acute liver failure, a raised INR does not necessarily mean a higher bleeding risk, and routine plasma is not supported."
+  },
+  {
+   "id": "lvf-sba-glucose",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Read the blood tests with care",
+   "stem": "A 33-year-old woman with acute liver failure was mildly confused this morning. Over ten minutes she has become sweaty and hard to rouse. Pulse is 118, BP 116/70 and oxygen saturation 98% on air. Her pupils are equal and reactive. She has had no sedatives.",
+   "task": "Which test should be done first?",
+   "options": [
+    {
+     "t": "Capillary blood glucose",
+     "role": "key",
+     "rows": [
+      14,
+      10
+     ]
+    },
+    {
+     "t": "Arterial ammonia level",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      25
+     ],
+     "why": "Ammonia is often raised, but a treatable low glucose must be excluded."
+    },
+    {
+     "t": "Transjugular liver biopsy",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This is only for when no cause of the liver failure has been found."
+    },
+    {
+     "t": "Doppler ultrasound of the liver",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This looks for causes such as Budd-Chiari syndrome."
+    },
+    {
+     "t": "Repeat aminotransferases",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "A change may mean recovery or worsening and does not explain sudden drowsiness."
+    }
+   ],
+   "idea": "Low glucose is common in acute liver failure and must be excluded before blaming encephalopathy."
+  },
+  {
+   "id": "lvf-sba-oedema",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Brain, kidneys and infection",
+   "stem": "A 19-year-old man develops acute liver failure four days after a paracetamol overdose. Within hours he goes from confused to comatose.. CT shows loss of the sulci, with no haemorrhage.",
+   "task": "What best explains the swelling of his brain?",
+   "options": [
+    {
+     "t": "Astrocytes turn ammonia into glutamine",
+     "role": "key",
+     "rows": [
+      25,
+      26
+     ]
+    },
+    {
+     "t": "Poor clotting causes slow bleeding",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      25
+     ],
+     "why": "A raised INR does not necessarily mean a higher bleeding risk, and CT shows no blood."
+    },
+    {
+     "t": "Copper builds up in the basal ganglia",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      25
+     ],
+     "why": "Wilson disease presents mostly with haemolytic anaemia and high bilirubin; his cause is paracetamol."
+    },
+    {
+     "t": "Paracetamol acts directly on nerve cells",
+     "role": "do not",
+     "rows": [
+      3,
+      25
+     ],
+     "why": "Paracetamol causes the liver failure; ammonia is linked with the swelling."
+    },
+    {
+     "t": "Low phosphate draws water out of cells",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      25
+     ],
+     "why": "Phosphate is often low, but ammonia is what is linked with brain swelling."
+    }
+   ],
+   "idea": "In acute liver failure, astrocytes convert ammonia to glutamine and swell, which is linked with cerebral oedema."
+  }
+ ]
+}

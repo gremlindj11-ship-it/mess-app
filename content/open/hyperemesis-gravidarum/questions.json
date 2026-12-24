@@ -1,0 +1,283 @@
+{
+ "topic": "Hyperemesis gravidarum",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hg-sba-thiamine",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Medicines and protection",
+   "stem": "A 28-year-old woman who is 10 weeks pregnant is admitted after three weeks of vomiting many times a day. She has lost weight. Intravenous sodium chloride with potassium, an antiemetic and low-molecular-weight heparin have been prescribed. She has no confusion and her eye movements are normal.",
+   "task": "Which additional treatment should be prescribed now?",
+   "options": [
+    {
+     "t": "Thiamine",
+     "role": "key",
+     "rows": [
+      20,
+      24
+     ]
+    },
+    {
+     "t": "Prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "Corticosteroids are reserved for refractory cases; her antiemetic treatment has only just started."
+    },
+    {
+     "t": "Parenteral nutrition",
+     "role": "do not",
+     "rows": [
+      22,
+      20
+     ],
+     "why": "The aim is to get her tolerating oral nutrition; thiamine is what everyone admitted with prolonged vomiting needs."
+    },
+    {
+     "t": "Carbimazole",
+     "role": "do not",
+     "rows": [
+      7,
+      20
+     ],
+     "why": "Hyperthyroidism in this condition is often temporary, and nothing here suggests thyroid treatment."
+    },
+    {
+     "t": "Doxylamine",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "This is part of first-line antiemetic treatment, and she already has an antiemetic; it does not prevent Wernicke's encephalopathy."
+    }
+   ],
+   "idea": "Everyone admitted with prolonged vomiting in hyperemesis gravidarum should be given thiamine to prevent Wernicke's encephalopathy."
+  },
+  {
+   "id": "hg-sba-admit",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Home or hospital",
+   "stem": "A 24-year-old woman who is 9 weeks pregnant has vomited all fluids for two days despite oral antiemetics. She is dizzy and has passed urine once today. Her pulse is 112 beats per minute and her blood pressure is 96/60 mmHg. Potassium is 3.0 mmol/L.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Hospital admission for intravenous treatment",
+     "role": "key",
+     "rows": [
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "t": "Community care with oral rehydration",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "This suits people who are not dehydrated; she is dehydrated and cannot keep fluids down."
+    },
+    {
+     "t": "Outpatient fluids without blood monitoring",
+     "role": "do not",
+     "rows": [
+      16,
+      17,
+      25
+     ],
+     "why": "Outpatient fluids can work, but her low potassium needs correcting because arrhythmias have been reported."
+    },
+    {
+     "t": "A second oral antiemetic and home review",
+     "role": "do not",
+     "rows": [
+      15,
+      22
+     ],
+     "why": "She cannot tolerate oral treatment, so the medicine may need to go into a vein or muscle."
+    },
+    {
+     "t": "Reassurance that sickness is common",
+     "role": "do not",
+     "rows": [
+      3,
+      10
+     ],
+     "why": "Ordinary sickness is common, but this is much worse, with dehydration and hypokalaemia."
+    }
+   ],
+   "idea": "When nausea and vomiting in hyperemesis gravidarum cannot be controlled, admission may be needed for intravenous fluids and antiemetics."
+  },
+  {
+   "id": "hg-sba-refractory",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medicines and protection",
+   "stem": "A 32-year-old woman has been in hospital for a week with hyperemesis gravidarum at 11 weeks of pregnancy. She is still vomiting several times a day despite doxylamine with pyridoxine, then metoclopramide, then ondansetron given into a vein. Fluids, potassium, thiamine and heparin are up to date.",
+   "task": "Which medicine is the most appropriate next option?",
+   "options": [
+    {
+     "t": "A corticosteroid",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Pyridoxine alone",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "She has already had it combined with doxylamine, which is the first-line treatment."
+    },
+    {
+     "t": "Higher-dose thiamine",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "Thiamine prevents Wernicke's encephalopathy; it is not an antiemetic."
+    },
+    {
+     "t": "Oral antiemetics at home",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      22
+     ],
+     "why": "She should go home only once she tolerates oral nutrition, hydration and antiemetics."
+    },
+    {
+     "t": "Extra potassium chloride",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17,
+      19
+     ],
+     "why": "This corrects fluid and electrolyte loss; hers is up to date and it does not stop the vomiting."
+    }
+   ],
+   "idea": "In hyperemesis gravidarum, corticosteroids are reserved for refractory cases."
+  },
+  {
+   "id": "hg-sba-thyroid",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why it happens",
+   "stem": "A 30-year-old woman with hyperemesis gravidarum at 9 weeks of pregnancy has a raised free thyroxine and a low thyroid-stimulating hormone. She had no symptoms before pregnancy. She has no goitre, tremor or eye signs. Ultrasound shows a single live pregnancy.",
+   "task": "What is the most likely cause of the thyroid results?",
+   "options": [
+    {
+     "t": "Thyroid stimulation by hCG",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Placental GDF15 production",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "GDF15 is thought to drive the nausea; it does not explain raised thyroid hormone."
+    },
+    {
+     "t": "A molar pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      7
+     ],
+     "why": "This is a risk factor, but the scan shows a single live pregnancy."
+    },
+    {
+     "t": "Loss of potassium by vomiting",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      7
+     ],
+     "why": "Hypokalaemia is linked with arrhythmias, not with raised thyroid hormone."
+    },
+    {
+     "t": "A long-standing thyroid disorder",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      7
+     ],
+     "why": "Hyperthyroid disorders are a risk factor, but she had no symptoms before and has no goitre or eye signs."
+    }
+   ],
+   "idea": "Raised hCG may stimulate thyroid hormone production, contributing to temporary hyperthyroidism in hyperemesis gravidarum."
+  },
+  {
+   "id": "hg-sba-community",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Home or hospital",
+   "stem": "A 26-year-old woman who is 8 weeks pregnant vomits three or four times a day. She keeps down water and small meals, passes pale urine regularly and has not lost weight. Pulse 76 beats per minute, blood pressure 118/74 mmHg. She is finding work hard and is worried.",
+   "task": "Which management is most appropriate?",
+   "options": [
+    {
+     "t": "Oral antiemetic, diet advice and support at home",
+     "role": "key",
+     "rows": [
+      14,
+      18
+     ]
+    },
+    {
+     "t": "Admission with intravenous fluids",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "This is for sickness that cannot be controlled; she is hydrated and keeping food down."
+    },
+    {
+     "t": "Low-molecular-weight heparin at home",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      14
+     ],
+     "why": "This is offered to people admitted with hyperemesis gravidarum, whose clot risk is raised."
+    },
+    {
+     "t": "A course of oral corticosteroid",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      14
+     ],
+     "why": "Corticosteroids are reserved for refractory cases."
+    },
+    {
+     "t": "Review only if she begins to lose weight",
+     "role": "do not",
+     "rows": [
+      14,
+      28
+     ],
+     "why": "She has symptoms that affect her life, so treatment and support are offered now."
+    }
+   ],
+   "idea": "People with nausea and vomiting in pregnancy who are not dehydrated can be cared for in the community."
+  }
+ ]
+}

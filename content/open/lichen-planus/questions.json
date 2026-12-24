@@ -1,0 +1,265 @@
+{
+ "topic": "Lichen planus",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "lichenp-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "On the skin",
+   "stem": "A 47-year-old woman has had very itchy wrists and shins for six weeks. There are clusters of shiny, flat-topped, purple bumps with fine white lines on the surface. She also has painless lacy white lines inside both cheeks. She takes no medicines.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Lichen planus",
+     "role": "key",
+     "rows": [
+      8,
+      12
+     ]
+    },
+    {
+     "t": "Psoriasis",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Psoriasis is suggested by red, flaky, crusty patches, often on the elbows or knees."
+    },
+    {
+     "t": "Lichen sclerosus",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This is suggested by itching with white patches on the vulva."
+    },
+    {
+     "t": "Drug-induced lichenoid reaction",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This needs a culprit medicine, and she takes none."
+    },
+    {
+     "t": "Oral squamous cell carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      12
+     ],
+     "why": "This can develop in oral lichen planus; lacy lines on both cheeks with a skin rash fit lichen planus itself."
+    }
+   ],
+   "idea": "Shiny purple-red raised blotches with fine white lines, and lacy lines in the mouth, are typical of lichen planus."
+  },
+  {
+   "id": "lichenp-sba-drug",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 63-year-old man has sore white, lacy patches in his mouth that began two months after he started ramipril for hypertension. He has no skin rash. Biopsy is reported as a lichenoid reaction. His blood pressure is well controlled.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Stop ramipril and use another class",
+     "role": "key",
+     "rows": [
+      7,
+      6
+     ]
+    },
+    {
+     "t": "Switch ramipril to bisoprolol",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Beta-blockers are also commonly associated with lichenoid reactions."
+    },
+    {
+     "t": "Start oral prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Steroid tablets can help severe disease or when topical treatment does not work."
+    },
+    {
+     "t": "Arrange light therapy",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This can help lichen planus that is severe or not controlled by creams."
+    },
+    {
+     "t": "Continue ramipril and avoid spicy food",
+     "role": "do not",
+     "rows": [
+      24,
+      7
+     ],
+     "why": "Food advice may ease soreness but leaves the likely cause in place."
+    }
+   ],
+   "idea": "Stopping the culprit medicine can lead to improvement or resolution of a drug-induced lichenoid reaction."
+  },
+  {
+   "id": "lichenp-sba-biopsy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Confirming it",
+   "stem": "A 58-year-old man who smokes has a single sore, red and white patch on the side of his tongue. There are no lacy lines, no matching patch on the other side and no skin rash. He has been told it is probably lichen planus. Six weeks of steroid mouthwash have not helped.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Biopsy of the patch",
+     "role": "key",
+     "rows": [
+      16,
+      28
+     ]
+    },
+    {
+     "t": "A longer course of steroid mouthwash",
+     "role": "do not",
+     "rows": [
+      25,
+      16
+     ],
+     "why": "The presentation is atypical and unconfirmed; long steroid use can also thin the lining and raise the risk of candidiasis."
+    },
+    {
+     "t": "A trial of light therapy",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Light therapy can help severe lichen planus once the diagnosis is secure."
+    },
+    {
+     "t": "Reassurance that it will clear",
+     "role": "do not",
+     "rows": [
+      26,
+      28
+     ],
+     "why": "Mouth disease can last for years and can develop into cancer."
+    },
+    {
+     "t": "An alcohol-free mouthwash",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This may ease soreness, but it does not establish the diagnosis."
+    }
+   ],
+   "idea": "Biopsy confirmation of lichen planus is recommended, particularly when the presentation is atypical."
+  },
+  {
+   "id": "lichenp-sba-smoking",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Outlook and cancer risk",
+   "stem": "A 55-year-old woman has biopsy-confirmed erosive oral lichen planus. She smokes 20 cigarettes a day. The skin rash she had last year has cleared. Her mouth is less sore on treatment. She asks what matters most for her long-term health.",
+   "task": "Which advice is most important?",
+   "options": [
+    {
+     "t": "Stop smoking, as it raises cancer risk",
+     "role": "key",
+     "rows": [
+      29,
+      28
+     ]
+    },
+    {
+     "t": "Mouth disease carries no cancer risk",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Oral lichen planus is considered potentially malignant."
+    },
+    {
+     "t": "Mouth disease clears as fast as skin disease",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Skin disease usually clears on its own, but mouth disease can last for several years."
+    },
+    {
+     "t": "The mouth condition can be passed to family",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Lichen planus cannot be caught."
+    },
+    {
+     "t": "The skin rash is the main cancer concern",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "The described cancer risk is in the mouth."
+    }
+   ],
+   "idea": "People who smoke and have oral lichen planus show a higher rate of malignant change."
+  },
+  {
+   "id": "lichenp-sba-candida",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 60-year-old woman has used a strong topical steroid for erosive oral lichen planus every day for five months. The ulcers have healed, but she now has a sore mouth with creamy white patches that wipe off, leaving a red base.",
+   "task": "What best explains the new patches?",
+   "options": [
+    {
+     "t": "Oral candidiasis",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Reticular lichen planus",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This gives lacy white lines, typically on both sides of the mouth."
+    },
+    {
+     "t": "Oral squamous cell carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This can develop in oral lichen planus, but wipeable patches after long steroid use point to candidiasis."
+    },
+    {
+     "t": "Lichenoid reaction to a dental filling",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Dental materials such as amalgam can influence oral lichen planus, but do not explain wipeable patches."
+    },
+    {
+     "t": "Return of erosive disease",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This causes painful ulcers, erosions and red areas."
+    }
+   ],
+   "idea": "Extended use of topical corticosteroids in oral lichen planus can raise the risk of candidiasis."
+  }
+ ]
+}

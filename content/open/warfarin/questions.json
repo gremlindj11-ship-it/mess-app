@@ -1,0 +1,221 @@
+{
+ "topic": "Warfarin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "warf-sba-miconazole",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 74-year-old woman takes warfarin for a mechanical heart valve. Her INR has been stable for a year. Ten days ago she bought miconazole oral gel for thrush under her dentures. She now has widespread bruising, and her INR is well above her target range.",
+   "task": "What best explains the change in her INR?",
+   "options": [
+    {
+     "t": "Miconazole inhibits CYP2C9",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Miconazole inhibits VKOR",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      11
+     ],
+     "why": "That is how warfarin itself works; miconazole acts on P450 enzymes."
+    },
+    {
+     "t": "Miconazole supplies vitamin K",
+     "role": "do not",
+     "rows": [
+      2,
+      11
+     ],
+     "why": "Warfarin works by causing a lack of active vitamin K, so extra vitamin K would oppose it."
+    },
+    {
+     "t": "Miconazole displaces factor X",
+     "role": "do not",
+     "rows": [
+      3,
+      11
+     ],
+     "why": "Factor X needs vitamin K to work; miconazole raises the INR by inhibiting P450 enzymes."
+    },
+    {
+     "t": "Miconazole blocks carboxylation",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      3,
+      11
+     ],
+     "why": "Poor carboxylation of clotting factors follows from warfarin's effect on vitamin K, not from miconazole."
+    }
+   ],
+   "idea": "Miconazole inhibits P450 enzymes including CYP2C9, which can heighten the effect of warfarin and raise the INR."
+  },
+  {
+   "id": "warf-sba-reversal",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "INR and reversal",
+   "stem": "A 69-year-old man on warfarin for atrial fibrillation has a sudden severe headache and becomes drowsy. CT shows a large intracerebral haemorrhage and his INR is raised. All blood products are in stock.",
+   "task": "Alongside stopping warfarin, which treatment should he have now?",
+   "options": [
+    {
+     "t": "Vitamin K with prothrombin complex concentrate",
+     "role": "key",
+     "rows": [
+      21,
+      20
+     ]
+    },
+    {
+     "t": "Vitamin K as the only reversal treatment",
+     "role": "do not",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "Vitamin K does not act rapidly, so in life-threatening bleeding it must be accompanied by clotting factors."
+    },
+    {
+     "t": "Vitamin K with plasma as the first choice",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Plasma is the alternative when prothrombin complex concentrate is not available."
+    },
+    {
+     "t": "Daily INR tests until the level has fallen",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      21
+     ],
+     "why": "INR tests guide dosing; life-threatening bleeding needs reversal now."
+    },
+    {
+     "t": "A direct oral anticoagulant in its place",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "Switching is for planned treatment; another anticoagulant would add to the risk of bleeding."
+    }
+   ],
+   "idea": "In life-threatening bleeding on a vitamin K antagonist, vitamin K must be accompanied by four-factor prothrombin complex concentrate."
+  },
+  {
+   "id": "warf-sba-aps",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 38-year-old woman takes rivaroxaban after two deep vein thromboses. Tests done twice are positive for lupus anticoagulant, anticardiolipin and anti-beta 2 glycoprotein I antibodies, and antiphospholipid syndrome is diagnosed. She is not pregnant and has no plans for pregnancy.",
+   "task": "What is the most appropriate change to her treatment?",
+   "options": [
+    {
+     "t": "Stop rivaroxaban, then start warfarin",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Stop rivaroxaban, then start apixaban",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Apixaban is also a DOAC; the switch to consider is to a vitamin K antagonist."
+    },
+    {
+     "t": "Stay on rivaroxaban and test the INR",
+     "role": "do not",
+     "rows": [
+      6,
+      23
+     ],
+     "why": "INR monitoring is for vitamin K antagonists and does not deal with the choice of drug."
+    },
+    {
+     "t": "Stay on rivaroxaban and add warfarin",
+     "role": "do not",
+     "rows": [
+      6,
+      22
+     ],
+     "why": "The switch is from one to the other; taking both long term risks over-anticoagulation and bleeding."
+    },
+    {
+     "t": "Stay on rivaroxaban and add vitamin K",
+     "role": "do not",
+     "rows": [
+      2,
+      6
+     ],
+     "why": "Vitamin K opposes warfarin; it does not make a DOAC suitable in this syndrome."
+    }
+   ],
+   "idea": "In high-risk antiphospholipid syndrome treated with a DOAC, consider switching to a vitamin K antagonist such as warfarin."
+  },
+  {
+   "id": "warf-sba-advice",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 61-year-old man is starting warfarin for a pulmonary embolism. He eats spinach or broccoli most days, takes no other medicines and asks whether his diet matters.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Keep eating them and ask the warfarin clinic for advice",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Cut out all green vegetables while he takes warfarin",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "These foods can affect warfarin, but people can still eat them with advice from the clinic."
+    },
+    {
+     "t": "Take a vitamin K supplement on days without greens",
+     "role": "do not",
+     "rows": [
+      14,
+      16
+     ],
+     "why": "People taking warfarin should not take vitamin K supplements."
+    },
+    {
+     "t": "Swap the vegetables for a daily glass of cranberry juice",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "Cranberry juice and cranberry products should be avoided with warfarin."
+    },
+    {
+     "t": "Skip warfarin on the days that he eats these vegetables",
+     "role": "do not",
+     "rows": [
+      16,
+      18
+     ],
+     "why": "Dose changes follow INR tests, not single meals."
+    }
+   ],
+   "idea": "Foods high in vitamin K can affect how warfarin works; people can still eat them but should ask their warfarin clinic for advice."
+  }
+ ]
+}

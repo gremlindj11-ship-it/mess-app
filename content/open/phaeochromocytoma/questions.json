@@ -1,0 +1,273 @@
+{
+ "topic": "Phaeochromocytoma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ph-sba-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Prove it, then find it",
+   "stem": "A 36-year-old woman has had six episodes of pounding headache, drenching sweats and a racing heart in two months. Between episodes she is well. During one, a paramedic recorded a blood pressure of 214/118 mmHg. Thyroid function is normal.",
+   "task": "What is the most appropriate first investigation?",
+   "options": [
+    {
+     "t": "Plasma metanephrines",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "CT of the adrenal glands",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Imaging comes after biochemical proof of excess catecholamines."
+    },
+    {
+     "t": "Serum catecholamines",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Metanephrines are more sensitive and specific than catecholamines."
+    },
+    {
+     "t": "Genetic testing",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This may be recommended once the diagnosis has been made."
+    },
+    {
+     "t": "Adrenal biopsy",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      17
+     ],
+     "why": "The first step is biochemical, followed by imaging to find the tumour."
+    }
+   ],
+   "idea": "The first step in suspected phaeochromocytoma is to measure plasma or urinary metanephrines."
+  },
+  {
+   "id": "ph-sba-alpha",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Alpha before beta, then surgery",
+   "stem": "A 44-year-old man has a left adrenal mass and markedly raised plasma metanephrines. His blood pressure is 178/104 mmHg and his heart rate is 104 beats per minute. Laparoscopic removal is planned.",
+   "task": "Which medicine should be started first?",
+   "options": [
+    {
+     "t": "Phenoxybenzamine",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "Propranolol",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "A beta blocker must never be given before adequate alpha blockade."
+    },
+    {
+     "t": "Bisoprolol",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Beta blockers come only after adequate alpha blockade, whatever the heart rate."
+    },
+    {
+     "t": "Metoclopramide",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "This is one of the drugs that can bring on an attack."
+    },
+    {
+     "t": "Glucagon",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "This is one of the drugs that can bring on an attack."
+    }
+   ],
+   "idea": "Alpha blockers are given before surgery for phaeochromocytoma; phenoxybenzamine and doxazosin are both effective."
+  },
+  {
+   "id": "ph-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Alpha before beta, then surgery",
+   "stem": "A 51-year-old woman with attacks of palpitations is started on propranolol for presumed anxiety. An hour after the first dose she has a severe headache and her blood pressure is 246/132 mmHg. Plasma metanephrines are later found to be markedly raised.",
+   "task": "What best explains the rise in blood pressure?",
+   "options": [
+    {
+     "t": "Unopposed vasoconstriction",
+     "role": "key",
+     "rows": [
+      24,
+      23
+     ]
+    },
+    {
+     "t": "Rebound thyroid overactivity",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      24
+     ],
+     "why": "Thyrotoxicosis can resemble her tumour; the timing after a beta blocker points to loss of beta receptor effects."
+    },
+    {
+     "t": "Rapid expansion of blood volume",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Blood volume is low in this condition."
+    },
+    {
+     "t": "Spread of the tumour",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "Spread alters treatment; the sudden rise followed blockade of beta receptors."
+    },
+    {
+     "t": "Low blood glucose",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      24
+     ],
+     "why": "Hypoglycaemia can resemble the tumour, but the rise followed blockade of beta receptors."
+    }
+   ],
+   "idea": "Beta blockade before alpha blockade leaves catecholamine-driven vasoconstriction unopposed and can cause a hypertensive crisis."
+  },
+  {
+   "id": "ph-sba-inc",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Who should be tested",
+   "stem": "A 63-year-old man has a CT scan for suspected kidney stones. It shows no stones but a 3 cm right adrenal mass. He feels well and his blood pressure is 136/82 mmHg.",
+   "task": "What should be done about the mass?",
+   "options": [
+    {
+     "t": "Measure plasma metanephrines",
+     "role": "key",
+     "rows": [
+      14,
+      15
+     ]
+    },
+    {
+     "t": "Arrange a biopsy of the mass",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Biochemical screening is needed for an adrenal tumour found by chance."
+    },
+    {
+     "t": "Reassure him, as he has no symptoms",
+     "role": "do not",
+     "rows": [
+      9,
+      14
+     ],
+     "why": "Some people with a phaeochromocytoma have no symptoms."
+    },
+    {
+     "t": "Refer for immediate surgical removal",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      14
+     ],
+     "why": "Unprepared surgery may be lethal, so screening comes first."
+    },
+    {
+     "t": "Start a beta blocker while waiting",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "A beta blocker must never be given alone if this could be a phaeochromocytoma."
+    }
+   ],
+   "idea": "Adrenal tumours found by chance need biochemical screening because some are phaeochromocytomas."
+  },
+  {
+   "id": "ph-sba-men",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A tumour that releases catecholamines",
+   "stem": "A 29-year-old man has a phaeochromocytoma. He also has a neck lump, which proves to be medullary thyroid carcinoma. Serum calcium and parathyroid hormone are both raised. His father died suddenly during an operation at 40.",
+   "task": "Which inherited syndrome is most likely?",
+   "options": [
+    {
+     "t": "Multiple endocrine neoplasia type 2A",
+     "role": "key",
+     "rows": [
+      12,
+      11
+     ]
+    },
+    {
+     "t": "Von Hippel-Lindau disease",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "This is linked to phaeochromocytoma; medullary thyroid carcinoma with hyperparathyroidism points elsewhere."
+    },
+    {
+     "t": "Neurofibromatosis type 1",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "This is linked to phaeochromocytoma; medullary thyroid carcinoma with hyperparathyroidism points elsewhere."
+    },
+    {
+     "t": "Familial paraganglioma syndrome",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      3
+     ],
+     "why": "Paragangliomas arise from chromaffin cells outside the adrenal gland, which he does not have."
+    },
+    {
+     "t": "Sporadic phaeochromocytoma",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Most tumours are sporadic, but his thyroid cancer and raised calcium form a syndrome."
+    }
+   ],
+   "idea": "MEN type 2A brings together medullary thyroid carcinoma, phaeochromocytoma and primary hyperparathyroidism."
+  }
+ ]
+}

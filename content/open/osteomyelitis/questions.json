@@ -1,0 +1,268 @@
+{
+ "topic": "Osteomyelitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "osteomyelitis-sba-mri",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Prove it",
+   "stem": "A 9-year-old boy has had pain above his left knee and a fever for 3 days. He will not bear weight. There is tenderness over the distal femur, but the knee bends freely. His CRP is raised and blood cultures have been taken. An X-ray of the femur is normal.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "MRI of the femur",
+     "role": "key",
+     "rows": [
+      19,
+      18
+     ]
+    },
+    {
+     "t": "Repeat the X-ray later",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "Bone loss takes time to show, but waiting delays treatment; MRI can show infection now."
+    },
+    {
+     "t": "No more imaging, as the X-ray is normal",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "A normal early X-ray does not exclude osteomyelitis."
+    },
+    {
+     "t": "Aspiration of the knee",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is needed for suspected septic arthritis, but his knee bends freely."
+    },
+    {
+     "t": "Serum uric acid",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Gout can look similar in adults, but it is very unlikely in a child."
+    }
+   ],
+   "idea": "A normal early X-ray does not exclude osteomyelitis, and MRI is the most sensitive and specific imaging."
+  },
+  {
+   "id": "osteomyelitis-sba-chronic",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Surgery and chronic infection",
+   "stem": "A 46-year-old man had an open tibial fracture fixed 2 years ago. He has a sinus over the shin that has drained pus for 5 months despite three courses of oral flucloxacillin. He feels well and has no fever. MRI shows a sequestrum. Bone samples grow Staphylococcus aureus.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Surgical debridement with targeted antibiotics",
+     "role": "key",
+     "rows": [
+      27,
+      6,
+      26
+     ]
+    },
+    {
+     "t": "A longer course of the same antibiotic",
+     "role": "do not",
+     "rows": [
+      27,
+      6
+     ],
+     "why": "Antibiotics cannot reach dead bone, and chronic infection responds poorly without surgery."
+    },
+    {
+     "t": "Antibiotic cream and dressings",
+     "role": "do not",
+     "rows": [
+      12,
+      27
+     ],
+     "why": "The sinus comes from infected bone, so treating the skin will not cure it."
+    },
+    {
+     "t": "Observation, as he feels well",
+     "role": "do not",
+     "rows": [
+      12,
+      28
+     ],
+     "why": "Chronic infection rarely causes general illness, but it can damage bone permanently."
+    },
+    {
+     "t": "Joint aspiration and washout",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is treatment for septic arthritis; his infection is in the shaft of the bone."
+    }
+   ],
+   "idea": "Chronic osteomyelitis with dead bone responds poorly to treatment without surgery."
+  },
+  {
+   "id": "osteomyelitis-sba-spine",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Pain, and quieter forms",
+   "stem": "A 63-year-old woman has had worsening pain in her lower back for 3 weeks, at rest and at night. She was treated for Staphylococcus aureus bacteraemia 6 weeks ago. Her temperature is 38.1°C and she is tender over L3. Power, sensation and bladder function are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Vertebral osteomyelitis",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Mechanical back pain",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "It eases with rest and does not cause fever."
+    },
+    {
+     "t": "Osteoporotic vertebral fracture",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      11
+     ],
+     "why": "It can cause local tenderness, but usually starts suddenly and without fever."
+    },
+    {
+     "t": "Acute pyelonephritis",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "It causes fever and loin pain, but not weeks of tenderness over a vertebra."
+    },
+    {
+     "t": "Lumbar disc prolapse",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "It usually causes leg pain, and does not cause fever."
+    }
+   ],
+   "idea": "In adults, osteomyelitis spread through the blood more often involves the vertebrae, with back pain, tenderness and fever."
+  },
+  {
+   "id": "osteomyelitis-sba-culture",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Prove it",
+   "stem": "A 58-year-old man with type 2 diabetes has a deep ulcer under his big toe. MRI shows osteomyelitis of the bone below. He is well, with no fever and normal blood pressure. Blood cultures are negative, and he has not yet had antibiotics.",
+   "task": "Which test will best confirm the organism?",
+   "options": [
+    {
+     "t": "Culture of a bone biopsy",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "CRP and ESR",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "These support the diagnosis but do not show the organism."
+    },
+    {
+     "t": "Repeat X-ray of the foot",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "An X-ray can show bone changes, but not the organism."
+    },
+    {
+     "t": "Probe-to-bone test",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This helps to judge whether bone is involved, not which organism is present."
+    },
+    {
+     "t": "Swab of the ulcer surface",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      5
+     ],
+     "why": "A surface swab may grow skin bacteria that are not in the bone."
+    }
+   ],
+   "idea": "A definite diagnosis of osteomyelitis depends on a positive culture from a biopsy of the affected bone."
+  },
+  {
+   "id": "osteomyelitis-sba-sequestrum",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How bacteria reach bone",
+   "stem": "A 51-year-old woman has chronic osteomyelitis of the tibia. CT shows a separate piece of dead bone in the shaft. Her infection returns each time antibiotics stop, although the organism is sensitive to them.",
+   "task": "What best explains why the infection keeps returning?",
+   "options": [
+    {
+     "t": "Antibiotics cannot reach the sequestrum",
+     "role": "key",
+     "rows": [
+      6,
+      27
+     ]
+    },
+    {
+     "t": "The bacteria have become resistant",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Resistance does occur, but her organism is still sensitive."
+    },
+    {
+     "t": "The antibiotics have damaged her immune system",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Immune cells cannot reach dead bone either, but antibiotics are not the reason."
+    },
+    {
+     "t": "New bacteria arrive from the bowel",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      4
+     ],
+     "why": "Spread can occur through blood or nearby tissue, but the dead bone explains repeated relapse."
+    },
+    {
+     "t": "The fracture has damaged a nerve",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "A fracture is a risk factor, but nerve damage does not make infection return."
+    }
+   ],
+   "idea": "Dead bone has no blood supply, so antibiotics and immune cells cannot reach the bacteria on it."
+  }
+ ]
+}

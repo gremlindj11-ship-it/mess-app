@@ -1,0 +1,161 @@
+{
+  "topic": "Thyroid nodules",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "open-access articles (CC BY)",
+  "covers": "It covers how common nodules are, what raises the risk of cancer, and the first tests.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Thyroid nodules are common and most are benign. The history, the examination and the first tests pick out the ones more likely to be cancer.",
+  "idea_rows": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "predict": {
+    "q": "Someone has a thyroid nodule and normal thyroid blood tests. Does that rule out cancer?",
+    "opts": [
+      "No, most people with thyroid cancer have normal function",
+      "Yes, cancer changes thyroid function",
+      "Yes, unless they have symptoms"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "Most cancerous nodules cause no symptoms, and the great majority of these patients have normal thyroid function.",
+    "rows": [
+      6
+    ]
+  },
+  "explain": {
+    "q": "Why do normal thyroid blood tests not settle a thyroid nodule?",
+    "check": [
+      "The great majority of people with a cancerous nodule have normal thyroid function",
+      "Most cancerous nodules cause no symptoms",
+      "Assessment includes ultrasound of the nodule and neck nodes"
+    ],
+    "rows": [
+      6,
+      7
+    ]
+  },
+  "steps": [
+    {
+      "h": "How worried should you be?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 2,
+          "short": "They can be found in up to 10% of healthy people by feeling the neck, and in up to 68% on ultrasound."
+        },
+        {
+          "row": 3,
+          "short": "Most are benign. The risk of cancer depends on size, scan findings and the patient."
+        },
+        {
+          "row": 6,
+          "short": "Most cancerous nodules cause no symptoms, and the great majority of these patients have normal thyroid function."
+        }
+      ]
+    },
+    {
+      "h": "What raises the risk?",
+      "section": "Presentation",
+      "bridge": "Symptoms are often missing, so the history and the feel of the lump matter.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "History: fast growth, radiotherapy to the head and neck (especially in childhood), whole-body irradiation, and a family history of thyroid cancer or its syndromes."
+        },
+        {
+          "row": 5,
+          "short": "Examination: a fixed, firm nodule, enlarged neck nodes, obstructive symptoms, a changed voice and vocal cord paralysis (size limit in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Which tests?",
+      "section": "Investigations",
+      "bridge": "After the history and examination come a TSH and an ultrasound.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Start with TSH and ultrasound of the nodule and neck nodes; add an isotope scan if TSH is low or low-normal, and a needle sample if the scans point to one."
+        },
+        {
+          "row": 8,
+          "short": "Most suspicious on ultrasound: solid and hypoechoic, taller than wide, with irregular borders and microcalcifications."
+        },
+        {
+          "row": 9,
+          "short": "With a low TSH, an isotope scan looks for a nodule making its own hormone, which is exceedingly rarely cancer."
+        }
+      ],
+      "flow": {
+        "cap": "First tests for a thyroid nodule",
+        "claims": [
+          7,
+          9
+        ],
+        "steps": [
+          {
+            "t": "History, examination, TSH, and ultrasound of the nodule and neck nodes"
+          },
+          {
+            "ask": "Is TSH low or low-normal?",
+            "paths": [
+              {
+                "if": "Yes",
+                "then": "Isotope scan, to look for a nodule making its own hormone"
+              },
+              {
+                "if": "No",
+                "then": "No isotope scan at this point"
+              }
+            ]
+          },
+          {
+            "t": "A needle sample if the scans point to one"
+          }
+        ]
+      }
+    }
+  ],
+  "remember": [
+    "Most thyroid nodules are benign.",
+    "Normal thyroid function does not rule out cancer in a nodule.",
+    "A fixed, firm nodule, enlarged neck nodes or a changed voice raise the risk."
+  ],
+  "remember_rows": [
+    [
+      3
+    ],
+    [
+      6
+    ],
+    [
+      5
+    ]
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 2
+    },
+    {
+      "move": "schema",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "UK ultrasound grading, who has a needle sample and when to refer"
+    },
+    {
+      "t": "Telling a thyroid lump from other lumps in the neck"
+    },
+    {
+      "t": "Treatment"
+    }
+  ]
+}

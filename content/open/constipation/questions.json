@@ -1,0 +1,275 @@
+{
+ "topic": "Constipation",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "con-sba-opioid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When an opioid is the cause",
+   "stem": "A 66-year-old man with metastatic prostate cancer has had no bowel movement for five days since starting modified-release morphine. He is passing flatus. His abdomen is soft and the rectum is empty. His pain is well controlled.",
+   "task": "What is the most appropriate treatment for his constipation?",
+   "options": [
+    {
+     "t": "A macrogol",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Ispaghula husk",
+     "role": "do not",
+     "rows": [
+      24,
+      19
+     ],
+     "why": "This bulk-forming laxative is usual first in other constipation, but it is generally contraindicated in opioid-induced constipation."
+    },
+    {
+     "t": "Biofeedback therapy",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      23
+     ],
+     "why": "This is especially effective in defecatory disorders."
+    },
+    {
+     "t": "Diagnostic colonoscopy",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      6
+     ],
+     "why": "This is recommended when constipation has alarm signs; opiates are a recognised cause."
+    },
+    {
+     "t": "Manual removal of stool",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      23
+     ],
+     "why": "This may be needed for faecal impaction; laxatives come first here."
+    }
+   ],
+   "idea": "In opioid-induced constipation, an osmotic laxative, in particular a macrogol, is the preferred first-line treatment."
+  },
+  {
+   "id": "con-sba-ladder",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Diet, then laxatives in order",
+   "stem": "A 34-year-old woman has passed hard, lumpy stool twice a week for two months. She has already increased her fibre, fluids and walking, with little change. She has no bleeding, weight loss or pain and takes no medicines. Rectal examination is normal.",
+   "task": "What is the most appropriate next treatment?",
+   "options": [
+    {
+     "t": "Ispaghula husk",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Senna",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This stimulant laxative is used only if bulk-forming and osmotic laxatives are ineffective."
+    },
+    {
+     "t": "Bisacodyl",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This stimulant laxative is used only if bulk-forming and osmotic laxatives are ineffective."
+    },
+    {
+     "t": "A mini enema",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This may be used for faecal impaction."
+    },
+    {
+     "t": "Biofeedback",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is especially effective in defecatory disorders, after simpler measures."
+    }
+   ],
+   "idea": "When constipation continues despite diet and lifestyle changes, a bulk-forming laxative is usually used first."
+  },
+  {
+   "id": "con-sba-overflow",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When stool gets stuck",
+   "stem": "An 84-year-old woman with dementia in a care home has been soiling her pads with watery stool for three days and is more confused than usual. Before this she had not opened her bowels for ten days. She is afebrile, and no other resident is unwell.",
+   "task": "What is the most likely cause of the soiling?",
+   "options": [
+    {
+     "t": "Faecal impaction with overflow",
+     "role": "key",
+     "rows": [
+      27,
+      4
+     ]
+    },
+    {
+     "t": "Side effect of excess dietary fibre",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      27
+     ],
+     "why": "Too little fibre is a common cause of constipation; ten days without stool points to impaction."
+    },
+    {
+     "t": "Dyssynergic defecation alone",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      27
+     ],
+     "why": "Poor muscle coordination can cause constipation, but leakage of liquid stool is the main symptom of impaction."
+    },
+    {
+     "t": "Constipation-predominant irritable bowel syndrome",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      27
+     ],
+     "why": "This is a type of primary constipation; it does not explain new leakage."
+    },
+    {
+     "t": "Slow transit from hypothyroidism",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      27
+     ],
+     "why": "Thyroid tests may show a cause of constipation, but the leakage itself comes from impacted stool."
+    }
+   ],
+   "idea": "Long-term constipation can lead to faecal impaction, and its main symptom is diarrhoea leaking past solid stool."
+  },
+  {
+   "id": "con-sba-alarm",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Examine before testing",
+   "stem": "A 63-year-old man has been constipated for six weeks, which is new for him. He feels tired all the time and has lost 5 kg without trying. Rectal examination is normal. A laxative has helped a little.",
+   "task": "What is the most appropriate investigation?",
+   "options": [
+    {
+     "t": "Colonoscopy",
+     "role": "key",
+     "rows": [
+      14,
+      16
+     ]
+    },
+    {
+     "t": "Thyroid function tests alone",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "These may show a metabolic cause, but alarm signs need the colon to be examined."
+    },
+    {
+     "t": "No test, as laxatives are helping",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "This applies when constipation improves and there are no alarm signs."
+    },
+    {
+     "t": "Routine review in six months",
+     "role": "do not",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "Weight loss, tiredness and a change in bowel habit should not wait."
+    },
+    {
+     "t": "Trial of biofeedback therapy",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      14
+     ],
+     "why": "This treats defecatory disorders; it does not look for a colonic cause."
+    }
+   ],
+   "idea": "In constipation with alarm signs, colonoscopy is recommended."
+  },
+  {
+   "id": "con-sba-osmotic",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Diet, then laxatives in order",
+   "stem": "A 45-year-old man takes ispaghula husk for constipation but still passes hard stool. A macrogol is added. He asks how it differs from the senna his mother takes.",
+   "task": "How does a macrogol relieve constipation?",
+   "options": [
+    {
+     "t": "It draws more water into the bowel lumen",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "It stimulates muscles in the gut lining",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "This is how a stimulant laxative such as senna works."
+    },
+    {
+     "t": "It retrains the anal sphincter to relax",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      21
+     ],
+     "why": "Correcting muscle coordination is the aim of biofeedback."
+    },
+    {
+     "t": "It adds fermentable fibre to the diet",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      21
+     ],
+     "why": "Fibre is part of first-line diet advice; a macrogol is an osmotic laxative."
+    },
+    {
+     "t": "It blocks opioid effects on transit",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "A macrogol is preferred in opioid-induced constipation, but its action is osmotic."
+    }
+   ],
+   "idea": "Osmotic laxatives change the osmotic gradient in the intestine, so more water is secreted and stool softens."
+  }
+ ]
+}

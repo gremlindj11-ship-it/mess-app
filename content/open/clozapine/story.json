@@ -1,0 +1,171 @@
+{
+  "topic": "Clozapine",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers when clozapine is used, agranulocytosis, myocarditis, constipation, other side effects, blood counts, clozapine levels, smoking and missed doses.",
+  "not_covered": "The gaps list doses, blood count schedules and treating excess saliva.",
+  "idea": "Clozapine works when other antipsychotics have not, but it can harm the blood, the heart and the bowel, so it needs close monitoring.",
+  "idea_rows": [
+    4,
+    6,
+    10
+  ],
+  "steps": [
+    {
+      "h": "When clozapine is used",
+      "bridge": "Clozapine is a newer antipsychotic with its own rules.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Recommended for schizophrenia that has not responded to at least two antipsychotics."
+        },
+        {
+          "row": 4,
+          "short": "It is a first-line, gold standard option for treatment-resistant schizophrenia."
+        },
+        {
+          "row": 2,
+          "short": "It has weak effects on most dopamine receptors, but blocks many other receptors."
+        },
+        {
+          "row": 5,
+          "short": "It is much less likely than first-generation antipsychotics to cause movement disorders."
+        }
+      ]
+    },
+    {
+      "h": "Blood and heart",
+      "bridge": "Two rare harms can be fatal.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Agranulocytosis typically occurs in the first 18 weeks of clozapine therapy, although cases beyond 6 months have been reported."
+        },
+        {
+          "row": 21,
+          "short": "Close monitoring of absolute neutrophil count is mandatory because of this risk."
+        },
+        {
+          "row": 7,
+          "short": "If agranulocytosis develops, clozapine must be stopped immediately."
+        },
+        {
+          "row": 8,
+          "short": "Half of clozapine myocarditis cases occur in the first weeks of therapy."
+        },
+        {
+          "row": 9,
+          "short": "If myocarditis occurs, clozapine must be stopped."
+        }
+      ]
+    },
+    {
+      "h": "The bowel",
+      "bridge": "Constipation is common and can become dangerous.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Its anticholinergic properties are thought to impair peristalsis."
+        },
+        {
+          "row": 10,
+          "short": "Constipation is very common; obstruction, faecal impaction and paralytic ileus are very rare, but a few cases have been fatal."
+        },
+        {
+          "row": 13,
+          "short": "Take particular care in patients aged 60 years and older, after lower abdominal surgery and with other drugs known to cause constipation."
+        },
+        {
+          "row": 12,
+          "short": "Constipation must be reported at once, recognised early and actively treated."
+        },
+        {
+          "row": 14,
+          "short": "Paralytic ileus is a contraindication."
+        }
+      ]
+    },
+    {
+      "h": "Other side effects",
+      "bridge": "Other effects come from its many receptors.",
+      "pts": [
+        {
+          "row": 15,
+          "short": "It can cause generalised seizures, because it lowers the seizure threshold."
+        },
+        {
+          "row": 16,
+          "short": "Excess saliva is frequent, and often fades with time."
+        },
+        {
+          "row": 17,
+          "short": "It can cause orthostatic hypotension and syncope."
+        },
+        {
+          "row": 18,
+          "short": "It can cause weight gain, and high blood sugar even in people without risk factors."
+        }
+      ]
+    },
+    {
+      "h": "Smoking and levels",
+      "bridge": "Smoking changes the clozapine level.",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Tobacco smoke speeds up its breakdown by inducing a liver enzyme."
+        },
+        {
+          "row": 19,
+          "short": "Levels should be checked when someone stops smoking or switches to an e-cigarette."
+        },
+        {
+          "row": 22,
+          "short": "Blood levels are advised in serious infection, suspected toxicity or when a patient stops smoking, in addition to the required blood tests."
+        }
+      ]
+    },
+    {
+      "h": "Missed doses",
+      "bridge": "Restarting at the old dose can be dangerous.",
+      "pts": [
+        {
+          "row": 23,
+          "short": "After an interruption, it should be restarted at a low dose, to avoid acute intoxication."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "MHRA: Clozapine and constipation",
+          "url": "https://www.gov.uk/drug-safety-update/clozapine-reminder-of-potentially-fatal-risk-of-intestinal-obstruction-faecal-impaction-and-paralytic-ileus"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Constipation with clozapine must be recognised early and actively treated.",
+    "Clozapine must be stopped if agranulocytosis develops.",
+    "Clozapine levels should be checked when someone stops smoking."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and how to build them up"
+    },
+    {
+      "t": "The UK blood count schedule and cut-offs"
+    },
+    {
+      "t": "Treating excess saliva"
+    },
+    {
+      "t": "Trying clozapine again after a serious harm"
+    }
+  ]
+}
