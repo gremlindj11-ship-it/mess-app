@@ -1,0 +1,280 @@
+{
+ "topic": "Diabetic retinopathy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "dre-sba-prolif",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "From control to laser",
+   "stem": "A 46-year-old woman with type 1 diabetes has retinal screening photographs. They show several microaneurysms and fine new vessels on the left optic disc. She has noticed no change in her vision.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent hospital eye referral",
+     "role": "key",
+     "rows": [
+      14,
+      13
+     ]
+    },
+    {
+     "t": "Routine hospital eye referral",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      14
+     ],
+     "why": "This suits higher-risk pre-proliferative disease; new vessels need urgent referral."
+    },
+    {
+     "t": "Repeat photographs in one year",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      14
+     ],
+     "why": "This suits background disease; she has proliferative disease."
+    },
+    {
+     "t": "Optician review within a month",
+     "role": "do not",
+     "rows": [
+      20,
+      14
+     ],
+     "why": "An optician eye test does not replace hospital assessment of new vessels."
+    },
+    {
+     "t": "Glucose control and review later",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      14
+     ],
+     "why": "Better control matters, but new vessels need eye treatment."
+    }
+   ],
+   "idea": "New vessels on the disc mean active proliferative disease, which should be referred to hospital eye services as urgent."
+  },
+  {
+   "id": "dre-sba-back",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "From control to laser",
+   "stem": "A 58-year-old man with type 2 diabetes has a few microaneurysms in each eye on screening photographs. There are no changes near the macula. His vision is normal, and his HbA1c is 74 mmol/mol.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Better diabetes control and continued screening",
+     "role": "key",
+     "rows": [
+      23,
+      22,
+      10
+     ]
+    },
+    {
+     "t": "Panretinal photocoagulation of both eyes",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "Laser is used for proliferative disease; his disease is background."
+    },
+    {
+     "t": "Monthly anti-VEGF injections into both eyes",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23,
+      27
+     ],
+     "why": "Injections treat sight-threatening disease and carry risks."
+    },
+    {
+     "t": "Vitrectomy of the more affected eye",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      23
+     ],
+     "why": "This is reserved for severe cases, such as dense vitreous haemorrhage."
+    },
+    {
+     "t": "Discharge from screening while vision is good",
+     "role": "do not",
+     "rows": [
+      8,
+      23
+     ],
+     "why": "Good vision does not exclude progression, so screening continues."
+    }
+   ],
+   "idea": "Background retinopathy does not need eye treatment, but it is monitored at screening, and good diabetes control reduces the risk."
+  },
+  {
+   "id": "dre-sba-vit",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Reading the photograph",
+   "stem": "A 52-year-old man with long-standing type 1 diabetes suddenly sees a shower of dark floaters in his right eye, and then his vision becomes hazy. There is no pain. The retina is hard to see through the blood in the vitreous.",
+   "task": "What is the most likely underlying cause?",
+   "options": [
+    {
+     "t": "Proliferative diabetic retinopathy",
+     "role": "key",
+     "rows": [
+      13,
+      9
+     ]
+    },
+    {
+     "t": "Background diabetic retinopathy",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      13
+     ],
+     "why": "This causes microaneurysms and small haemorrhages within the retina, not vitreous bleeding."
+    },
+    {
+     "t": "Dry macular degeneration",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This causes slow loss of central vision."
+    },
+    {
+     "t": "Age-related cataract",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This clouds the lens slowly."
+    },
+    {
+     "t": "Acute angle-closure glaucoma",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This causes a painful red eye."
+    }
+   ],
+   "idea": "New vitreous haemorrhage is a feature of active proliferative diabetic retinopathy."
+  },
+  {
+   "id": "dre-sba-mac",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Reading the photograph",
+   "stem": "A 63-year-old woman with type 2 diabetes attends eye screening. Photographs of her right eye show microaneurysms, and a ring of hard exudate very close to the centre of the fovea. There are no new vessels.",
+   "task": "Which diagnosis best explains why she needs referral?",
+   "options": [
+    {
+     "t": "Diabetic maculopathy",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Proliferative retinopathy",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      15
+     ],
+     "why": "This needs new vessels or their complications, which are absent."
+    },
+    {
+     "t": "Hypertensive retinopathy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      15
+     ],
+     "why": "This can cause exudates, but her diabetes and microaneurysms fit diabetic disease."
+    },
+    {
+     "t": "Retinal vein occlusion",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      15
+     ],
+     "why": "This causes widespread haemorrhages in the area that the vein drains."
+    },
+    {
+     "t": "Background retinopathy alone",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      15
+     ],
+     "why": "She has background changes, but exudate near the fovea needs referral."
+    }
+   ],
+   "idea": "Exudate within one disc diameter of the centre of the fovea is referable diabetic maculopathy."
+  },
+  {
+   "id": "dre-sba-laser",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "From control to laser",
+   "stem": "A 49-year-old man with proliferative diabetic retinopathy is offered panretinal photocoagulation. He asks how burning parts of a healthy-looking retina can protect his sight.",
+   "task": "Which explanation is most accurate?",
+   "options": [
+    {
+     "t": "It improves oxygenation of the remaining retina",
+     "role": "key",
+     "rows": [
+      25,
+      7
+     ]
+    },
+    {
+     "t": "It repairs the capillary walls that have ballooned",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      25
+     ],
+     "why": "Laser does not restore pericytes or capillary walls."
+    },
+    {
+     "t": "It lowers the glucose level inside the eye",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      25
+     ],
+     "why": "Laser has no effect on glucose; diabetes control does."
+    },
+    {
+     "t": "It clears blood that has leaked into the vitreous",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "Vitrectomy removes vitreous blood."
+    },
+    {
+     "t": "It restores central vision that has been lost",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      25
+     ],
+     "why": "Sight that has been lost cannot be cured."
+    }
+   ],
+   "idea": "Panretinal photocoagulation burns the peripheral retina, which improves retinal oxygenation."
+  }
+ ]
+}

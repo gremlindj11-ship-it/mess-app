@@ -1,0 +1,156 @@
+{
+  "topic": "Nitrofurantoin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how nitrofurantoin works, when it is and is not used, lung and liver reactions, kidney function, pregnancy, interactions and monitoring.",
+  "not_covered": "The gaps list doses, nerve damage and G6PD deficiency.",
+  "idea": "Nitrofurantoin works because it concentrates in the urine, so it suits cystitis, fails when the kidneys are poor, and cannot treat infection in the tissues.",
+  "idea_rows": [
+    5,
+    6,
+    8,
+    19
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Nitrofurantoin is an antibiotic for urinary tract infections such as cystitis.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Bacterial enzymes convert it to active metabolites that interfere with DNA, RNA, protein and cell wall synthesis."
+        },
+        {
+          "row": 4,
+          "short": "Resistance is uncommon because these metabolites disrupt bacterial cells at several points, although rare mutations do cause it."
+        },
+        {
+          "row": 5,
+          "short": "It reaches a high concentration in urine but low concentrations in serum and tissues."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Nitrofurantoin treats urinary tract infections, and may be prescribed to help prevent them.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "It cannot treat pyelonephritis or urosepsis and should not be given for pyelonephritis; only the urine has enough."
+        },
+        {
+          "row": 7,
+          "short": "It should not be used for sepsis from a urinary tract infection or a suspected upper urinary tract infection."
+        }
+      ]
+    },
+    {
+      "h": "Side effects",
+      "bridge": "Side effects of nitrofurantoin can include feeling sick.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Others are diarrhoea, loss of appetite and headaches."
+        },
+        {
+          "row": 10,
+          "short": "It can turn urine a dark yellow or brownish colour."
+        },
+        {
+          "row": 29,
+          "short": "It is best taken with food or a glass of milk, which makes it easier for the medicine to work."
+        }
+      ]
+    },
+    {
+      "h": "Lung and liver reactions",
+      "bridge": "Lung reactions to nitrofurantoin may occur with short-term or long-term use.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Acute reactions usually cause fever, chills, cough, chest pain, breathlessness, X-ray changes and eosinophilia."
+        },
+        {
+          "row": 15,
+          "short": "It can rarely cause liver reactions, including cholestatic jaundice, hepatitis and hepatic necrosis."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Less of the drug is secreted into the urine in renal impairment.",
+      "pts": [
+        {
+          "row": 19,
+          "short": "This may cause treatment failure and more side effects."
+        },
+        {
+          "row": 22,
+          "short": "Checking kidney function should be considered before choosing it, especially in elderly people."
+        },
+        {
+          "row": 23,
+          "short": "It should be used with caution in lung disease or liver dysfunction, which may mask the signs of a reaction."
+        },
+        {
+          "row": 25,
+          "short": "It may not be recommended late in pregnancy, because it can affect the baby's red blood cells."
+        },
+        {
+          "row": 28,
+          "short": "Antacids, quinolones, acetazolamide and pharmacy cystitis remedies may not mix well with it."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and stopping",
+      "bridge": "People taking long-term nitrofurantoin should be closely monitored for new or worsening respiratory symptoms.",
+      "pts": [
+        {
+          "row": 17,
+          "short": "They also need periodic liver blood tests, because hepatitis may start gradually without obvious symptoms."
+        },
+        {
+          "row": 14,
+          "short": "If symptoms of lung damage occur, it should be stopped immediately and the symptoms promptly investigated."
+        },
+        {
+          "row": 16,
+          "short": "It should be stopped immediately if hepatitis occurs."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Nitrofurantoin",
+          "url": "https://www.nhs.uk/medicines/nitrofurantoin/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Nitrofurantoin should not be used for a suspected upper urinary tract infection.",
+    "A new cough or breathlessness on nitrofurantoin may be a lung reaction.",
+    "Kidney function matters, because the drug has to reach the urine to work."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and course lengths"
+    },
+    {
+      "t": "Nerve damage (peripheral neuropathy)"
+    },
+    {
+      "t": "G6PD deficiency"
+    },
+    {
+      "t": "How often to repeat liver tests on long-term treatment"
+    }
+  ]
+}

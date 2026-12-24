@@ -1,0 +1,146 @@
+{
+  "topic": "Ramipril",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how ACE inhibitors work, when ramipril is used, cough and angioedema, high potassium, pregnancy, interactions, blood tests and what to do on days of illness.",
+  "not_covered": "The gaps list how far creatinine may rise before treatment changes, dose steps, and how ACE inhibitor angioedema is treated.",
+  "idea": "Ramipril is an ACE inhibitor: it widens blood vessels and lowers blood pressure, but it can raise potassium and affect the kidneys, so blood tests are needed.",
+  "idea_rows": [
+    2,
+    9,
+    19
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Ramipril is an angiotensin-converting enzyme (ACE) inhibitor.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "ACE inhibitors prevent the conversion of angiotensin I into the potent vasoconstrictor angiotensin II."
+        },
+        {
+          "row": 2,
+          "short": "Ramipril relaxes and widens blood vessels, which lowers blood pressure and makes it easier for the heart to pump."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Ramipril is widely used for high blood pressure and heart failure.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "It treats high blood pressure and heart failure, and is also prescribed after a heart attack."
+        },
+        {
+          "row": 21,
+          "short": "The first dose may be taken before bedtime, because it can cause dizziness."
+        }
+      ]
+    },
+    {
+      "h": "Side effects and why",
+      "bridge": "A dry, persistent cough is a common side effect of ramipril.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Common: dry, persistent cough, dizziness (especially on standing), headaches, diarrhoea, vomiting and a mild rash."
+        },
+        {
+          "row": 6,
+          "short": "The exact mechanism of the cough is unclear; the prevailing suggestion is that mediators like bradykinin and substance P potentially contribute."
+        },
+        {
+          "row": 7,
+          "short": "If a dry cough means an ACE inhibitor cannot be taken, the switch is usually to an angiotensin receptor blocker such as candesartan or losartan."
+        },
+        {
+          "row": 8,
+          "short": "Angioedema is infrequent but life-threatening: swelling of the face, lips, tongue and skin layers that can suffocate in severe cases."
+        },
+        {
+          "row": 9,
+          "short": "ACE inhibitors can also impair kidney function and raise serum potassium."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Ramipril is not suitable for some people.",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Not recommended in pregnancy: it can affect the baby's kidneys, especially in the second and third trimesters."
+        },
+        {
+          "row": 13,
+          "short": "When pregnancy is diagnosed, an ACE inhibitor should be stopped as soon as possible, with an alternative started if appropriate."
+        },
+        {
+          "row": 14,
+          "short": "Spironolactone with an ACE inhibitor increases the risk of severe hyperkalaemia, particularly with marked renal impairment."
+        },
+        {
+          "row": 15,
+          "short": "Combining an ACE inhibitor with an angiotensin receptor blocker is not recommended: more hyperkalaemia, hypotension and impaired renal function."
+        },
+        {
+          "row": 16,
+          "short": "NSAIDs for pain relief may affect the way ramipril works; daily low-dose aspirin of 75mg is safe to take with it."
+        },
+        {
+          "row": 18,
+          "short": "People taking ramipril should not use salt substitutes such as Lo-Salt, because they are high in potassium."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and stopping",
+      "bridge": "Blood tests check the kidneys and potassium.",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Kidney function and potassium are checked before ramipril is started and when the dose changes."
+        },
+        {
+          "row": 20,
+          "short": "With a high temperature, vomiting or severe diarrhoea, patients should contact their doctor, who may advise stopping it until they are eating and drinking normally."
+        },
+        {
+          "row": 22,
+          "short": "Stopping ramipril may cause blood pressure to rise, which may increase the risk of heart attack, stroke or worsening kidney damage."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Ramipril",
+          "url": "https://www.nhs.uk/medicines/ramipril/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Blood tests check the kidneys and potassium before ramipril is started and when the dose changes.",
+    "If a dry cough means an ACE inhibitor cannot be taken, the switch is usually to an angiotensin receptor blocker.",
+    "When pregnancy is diagnosed, an ACE inhibitor should be stopped as soon as possible."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How far creatinine may rise before treatment is changed"
+    },
+    {
+      "t": "Dose steps for each use"
+    },
+    {
+      "t": "How ACE inhibitor angioedema is treated"
+    }
+  ]
+}

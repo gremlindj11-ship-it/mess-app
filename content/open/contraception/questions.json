@@ -1,0 +1,280 @@
+{
+ "topic": "Contraception",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "con-sba-aura",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who should avoid oestrogen",
+   "stem": "A 23-year-old woman asks for the combined pill because a friend likes it. She has monthly headaches that start after zigzag lights spread across her vision for 20 minutes. Her blood pressure is 114/70 mmHg and she does not smoke. She wants a method that does not involve a device in the uterus.",
+   "task": "Which method is most suitable?",
+   "options": [
+    {
+     "t": "Progestogen-only pill",
+     "role": "key",
+     "rows": [
+      12,
+      20
+     ]
+    },
+    {
+     "t": "Combined pill",
+     "role": "do not",
+     "rows": [
+      12,
+      20
+     ],
+     "why": "She has migraine with aura, so oestrogen should be avoided because of the risk of stroke."
+    },
+    {
+     "t": "Contraceptive patch",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      11
+     ],
+     "why": "This is also a combined method, so it contains oestrogen, which should be avoided in migraine with aura."
+    },
+    {
+     "t": "Levonorgestrel intrauterine system",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      7
+     ],
+     "why": "This contains no oestrogen, but she does not want a device in the uterus."
+    },
+    {
+     "t": "Copper intrauterine device",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      12
+     ],
+     "why": "This contains no hormones, but she does not want a device in the uterus."
+    }
+   ],
+   "idea": "Women who have migraine with aura should avoid oestrogen-containing contraceptives because of an increased risk of stroke."
+  },
+  {
+   "id": "con-sba-ec",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Emergency contraception",
+   "stem": "A 26-year-old woman had unprotected sex yesterday. She takes carbamazepine for epilepsy and does not want to become pregnant. She has no symptoms of infection and is happy with any method, including one that lasts for years.",
+   "task": "What is the most appropriate emergency contraception?",
+   "options": [
+    {
+     "t": "Copper intrauterine device",
+     "role": "key",
+     "rows": [
+      24,
+      28
+     ]
+    },
+    {
+     "t": "Levonorgestrel tablet",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      28
+     ],
+     "why": "People taking medicine for epilepsy may be advised to have an IUD instead of the emergency pill."
+    },
+    {
+     "t": "Ulipristal acetate tablet",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      28
+     ],
+     "why": "Medicines for epilepsy can affect emergency pills, and an IUD is the most effective type."
+    },
+    {
+     "t": "Start the combined pill today",
+     "role": "do not",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "This is not one of the types of emergency contraception, and carbamazepine reduces its effectiveness."
+    },
+    {
+     "t": "Wait for a pregnancy test",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Emergency contraception is usually more effective the sooner it is used."
+    }
+   ],
+   "idea": "The copper coil is the most effective type of emergency contraception, and may be advised instead of the pill for people who take medicines for epilepsy."
+  },
+  {
+   "id": "con-sba-breast",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Choosing instead, and what it costs",
+   "stem": "A 38-year-old woman was treated for hormone-sensitive breast cancer two years ago. She has two children and wants reliable, long-acting contraception.",
+   "task": "Which method is most suitable?",
+   "options": [
+    {
+     "t": "Copper intrauterine device",
+     "role": "key",
+     "rows": [
+      15,
+      6
+     ]
+    },
+    {
+     "t": "Levonorgestrel intrauterine system",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      7
+     ],
+     "why": "It works mainly locally but still contains a hormone; non-hormonal methods are recommended after this cancer."
+    },
+    {
+     "t": "Progestogen-only implant",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      5
+     ],
+     "why": "This releases progestogen, and hormonal methods are generally contraindicated after this cancer."
+    },
+    {
+     "t": "Contraceptive injection",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      20
+     ],
+     "why": "This is an option when only oestrogen is unsafe; here hormones in general are contraindicated."
+    },
+    {
+     "t": "Combined vaginal ring",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      11
+     ],
+     "why": "This is a combined hormonal method, and hormonal methods are generally contraindicated after this cancer."
+    }
+   ],
+   "idea": "In women who have or have had a hormone-sensitive cancer such as breast cancer, non-hormonal methods are recommended."
+  },
+  {
+   "id": "con-sba-heavy",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Choosing instead, and what it costs",
+   "stem": "A 33-year-old woman has heavy, painful periods and wants long-acting contraception. She had a deep vein thrombosis after a leg fracture four years ago. Her blood pressure is 122/76 mmHg.",
+   "task": "Which method best meets both of her needs?",
+   "options": [
+    {
+     "t": "Levonorgestrel intrauterine system",
+     "role": "key",
+     "rows": [
+      8,
+      20,
+      11
+     ]
+    },
+    {
+     "t": "Copper intrauterine device",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "This has no oestrogen, but it is the hormonal coil that makes periods lighter."
+    },
+    {
+     "t": "Combined contraceptive patch",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Combined methods are generally contraindicated after a thromboembolic event."
+    },
+    {
+     "t": "Condoms",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "These are less reliable with typical use, are not long-acting and do not change periods."
+    },
+    {
+     "t": "Combined contraceptive pill",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      2
+     ],
+     "why": "This contains oestrogen, which is generally contraindicated after a deep vein thrombosis."
+    }
+   ],
+   "idea": "The hormonal coil can make periods lighter, shorter and less painful, and can be an effective treatment for heavy periods."
+  },
+  {
+   "id": "con-sba-clot",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Who should avoid oestrogen",
+   "stem": "A 31-year-old woman develops a pulmonary embolism four months after starting the combined pill. She has no family history of clots and has not travelled or had surgery. The team stops the pill and treats her.",
+   "task": "What best explains how the pill contributed?",
+   "options": [
+    {
+     "t": "Resistance to activated protein C",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Suppression of the mid-cycle LH surge",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      16
+     ],
+     "why": "This is how progestogens prevent ovulation; it does not cause clots."
+    },
+    {
+     "t": "Inflammation inside the uterus",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      16
+     ],
+     "why": "This is how the copper intrauterine device works."
+    },
+    {
+     "t": "Thickening of the cervical mucus",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      16
+     ],
+     "why": "This is another way that hormones prevent pregnancy; it does not affect clotting."
+    },
+    {
+     "t": "Loss of bone mineral density",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      16
+     ],
+     "why": "Weaker bones are linked to long-term use of the injection."
+    }
+   ],
+   "idea": "The oestrogen in contraceptives raises the risk of venous thromboembolism by altering the synthesis of clotting factors and promoting resistance to activated protein C."
+  }
+ ]
+}

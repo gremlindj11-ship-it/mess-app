@@ -1,0 +1,210 @@
+{
+ "topic": "Senna",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "senn-sba-lowk",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 70-year-old woman has bought senna every week for two years and passes loose stools most days. She now has weak legs, tiredness and palpitations. Her blood pressure is 118/70 mmHg, and she takes no other medicines. Her thyroid tests are normal.",
+   "task": "Which result would best explain her symptoms?",
+   "options": [
+    {
+     "t": "Low potassium",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Raised white cell count",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "She has no fever, pain or bleeding to suggest another bowel illness."
+    },
+    {
+     "t": "Raised bilirubin",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Senna can darken the urine harmlessly. It does not mean jaundice."
+    },
+    {
+     "t": "Raised tryptase",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This would suggest anaphylaxis, with swelling, rash and difficulty breathing."
+    },
+    {
+     "t": "Low stool water",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "She has frequent diarrhoea."
+    }
+   ],
+   "idea": "Frequent diarrhoea from long-term senna can cause low potassium, with weakness and heart rhythm problems."
+  },
+  {
+   "id": "senn-sba-ladder",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 44-year-old man has hard stools every few days. He has increased his fibre, fluids and exercise for a month, and has tried ispaghula husk, without enough effect. He takes no medicines. He has no weight loss, bleeding or abdominal pain.",
+   "task": "What is the most appropriate treatment to try next?",
+   "options": [
+    {
+     "t": "Macrogol",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Senna",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "A stimulant is used only if bulk-forming and osmotic laxatives do not work."
+    },
+    {
+     "t": "Bisacodyl",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "This is a stimulant too, so it comes after an osmotic laxative."
+    },
+    {
+     "t": "Sodium picosulfate",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "This is a stimulant too, so it comes after an osmotic laxative."
+    },
+    {
+     "t": "Codeine",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Opioids cause constipation."
+    }
+   ],
+   "idea": "Stimulant laxatives such as senna are used only if bulk-forming and osmotic laxatives do not work."
+  },
+  {
+   "id": "senn-sba-urine",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 38-year-old woman started senna three days ago for constipation after surgery. Her urine has turned red-brown. She has no pain, fever or bruising. A urine dipstick is negative for blood, and her kidney function is normal.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "A harmless effect of senna",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Muscle breakdown from senna",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Muscle spasms are a rare side effect, but the dipstick would usually be positive for blood."
+    },
+    {
+     "t": "Low potassium from senna",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This needs frequent diarrhoea over a long time."
+    },
+    {
+     "t": "Dehydration from senna",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Overuse can disturb fluids. Three days of treatment is unlikely to do this."
+    },
+    {
+     "t": "Anaphylaxis to senna",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This causes swelling, rash and difficulty breathing."
+    }
+   ],
+   "idea": "Senna may turn urine yellow-brown or red-brown, which is harmless and stops after treatment."
+  },
+  {
+   "id": "senn-sba-weight",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 19-year-old student asks a pharmacist for several large packs of senna. She says it keeps her weight down. She looks thin, and is often dizzy when she stands. She takes no other medicines and has not seen her GP for a year.",
+   "task": "What is the most appropriate response?",
+   "options": [
+    {
+     "t": "Explain the harm and offer a GP review",
+     "role": "key",
+     "rows": [
+      16,
+      15,
+      11
+     ]
+    },
+    {
+     "t": "Supply the packs with more fluids",
+     "role": "do not",
+     "rows": [
+      16,
+      11
+     ],
+     "why": "Overuse can disturb fluids and electrolytes, and the medicine does not help with weight."
+    },
+    {
+     "t": "Suggest macrogol for the same purpose",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "She needs help for possible misuse, not another laxative."
+    },
+    {
+     "t": "Suggest a diuretic instead",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Diuretics may not mix well with senna, and they do not address the misuse."
+    },
+    {
+     "t": "Refuse the sale and say nothing more",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "Misuse is often linked with an eating disorder, so support matters."
+    }
+   ],
+   "idea": "Stimulant laxatives do not help with weight loss, and misuse is often linked with eating disorders."
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "topic": "Rectal prolapse",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "recpro-sba-child",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The child is different",
+   "stem": "A 3-year-old girl has had a red, ring-shaped lump at her anus twice this week after straining. Each time it went back by itself. She opens her bowels every 4 or 5 days, and her stools are large and hard. She is growing well, has no cough, and had normal newborn screening. Her anus looks normal today.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "A bowel programme with a laxative",
+     "role": "key",
+     "rows": [
+      25,
+      8
+     ]
+    },
+    {
+     "t": "Laparoscopic ventral rectopexy",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      25
+     ],
+     "why": "This is the operation of choice in adults; children start with treatment of the bowel habit."
+    },
+    {
+     "t": "Perineal proctosigmoidectomy",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      25
+     ],
+     "why": "This is traditionally reserved for adults who are unfit for abdominal surgery."
+    },
+    {
+     "t": "Emergency reduction with sugar",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "This is for a prolapse that will not go back; hers went back by itself."
+    },
+    {
+     "t": "Endoscopy with biopsy of the rectum",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This is for a lump whose nature is in doubt."
+    }
+   ],
+   "idea": "Rectal prolapse in children is usually due to another condition, most often constipation, so the bowel habit is treated first."
+  },
+  {
+   "id": "recpro-sba-tell",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Look while they strain",
+   "stem": "A 72-year-old woman has a lump that comes out when she opens her bowels and has to be pushed back. She leaks mucus and sometimes stool. She has had four vaginal births. When she strains on a commode, a red mass 6 cm long comes out, with rings of folds around it. There is no groove between the mass and the anal skin.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Complete rectal prolapse",
+     "role": "key",
+     "rows": [
+      15,
+      10,
+      12
+     ]
+    },
+    {
+     "t": "Prolapsed haemorrhoids",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "These have radial folds, not rings."
+    },
+    {
+     "t": "Mucosal rectal prolapse",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      15
+     ],
+     "why": "Only mucosa comes out, and its folds are not concentric."
+    },
+    {
+     "t": "Internal rectal prolapse",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "The rectum folds into itself above the sphincters and does not come out."
+    },
+    {
+     "t": "Anal cancer",
+     "role": "do not",
+     "rows": [
+      15,
+      18
+     ],
+     "why": "Biopsy is needed when a lump is in doubt, but concentric folds point to complete prolapse."
+    }
+   ],
+   "idea": "Concentric folds, with no groove between the bowel and the anal skin, tell complete rectal prolapse from haemorrhoids and mucosal prolapse."
+  },
+  {
+   "id": "recpro-sba-stuck",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it will not go back",
+   "stem": "An 80-year-old man has had a rectal prolapse for years and always pushes it back himself. Since this morning it has stayed out. It is swollen, dark purple and cold, with a grey patch at the tip. His pulse is 112/min and blood pressure 104/62 mmHg. Reduction under sedation, after sugar was applied, has failed.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent surgery",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "More sugar, then retry",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "Sugar helps with swelling, but reduction has failed and the bowel looks dead."
+    },
+    {
+     "t": "Dressing and review",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Signs of ischaemia or necrosis need urgent surgery, not delay."
+    },
+    {
+     "t": "Elective rectopexy",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      27
+     ],
+     "why": "This is the planned operation of choice, not an emergency treatment."
+    },
+    {
+     "t": "Laxatives and fluids",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      27
+     ],
+     "why": "Conservative treatment does not correct the defect and would delay surgery."
+    }
+   ],
+   "idea": "An irreducible complete rectal prolapse needs urgent surgery if reduction fails or there are signs of ischaemia or necrosis."
+  },
+  {
+   "id": "recpro-sba-fit",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Repair in adults",
+   "stem": "A 58-year-old woman has a full-thickness rectal prolapse that comes out on most days. She has leaked stool for a year. She runs a shop, walks for an hour daily and has no other illness. Colonoscopy is normal. Pelvic floor exercises and a fibre supplement for 6 months have made her stools softer, but the prolapse is unchanged.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Laparoscopic ventral rectopexy",
+     "role": "key",
+     "rows": [
+      22,
+      19,
+      21
+     ]
+    },
+    {
+     "t": "Longer use of the fibre supplement",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Conservative treatment may ease symptoms but does not correct the defect."
+    },
+    {
+     "t": "Delorme's operation through the perineum",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This is traditionally reserved for people unsuitable for abdominal surgery; she is fit."
+    },
+    {
+     "t": "Rubber band ligation in the clinic",
+     "role": "do not",
+     "rows": [
+      19,
+      16
+     ],
+     "why": "This is used for haemorrhoids; a full-thickness prolapse needs surgical repair."
+    },
+    {
+     "t": "An anal ring to hold the rectum in",
+     "role": "do not",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "She is fit for surgery that fixes the rectum."
+    }
+   ],
+   "idea": "Surgery is the only definitive treatment of a full-thickness rectal prolapse, and laparoscopic ventral rectopexy is now the operation of choice."
+  },
+  {
+   "id": "recpro-sba-internal",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Look while they strain",
+   "stem": "A 49-year-old woman strains for up to 30 minutes to pass stool and feels blocked. She has had three vaginal births. Nothing comes out of the anus, even when she strains on a commode. She has no bleeding or weight loss, and a recent colonoscopy was normal. Laxatives have helped little.",
+   "task": "Which investigation is most likely to show the cause?",
+   "options": [
+    {
+     "t": "MR defecography",
+     "role": "key",
+     "rows": [
+      17,
+      4
+     ]
+    },
+    {
+     "t": "Repeat colonoscopy",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "The recent test was normal; internal prolapse is better shown while the bowel empties."
+    },
+    {
+     "t": "Looking at the anus during straining",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      4
+     ],
+     "why": "This shows a complete prolapse; an internal prolapse stays above the sphincters."
+    },
+    {
+     "t": "Biopsy of the rectal mucosa",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This is for a lump whose nature is in doubt."
+    },
+    {
+     "t": "A plain X-ray of the abdomen",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "This does not show the rectum folding into itself."
+    }
+   ],
+   "idea": "Most patients with internal rectal prolapse have constipation or obstructed defecation, and defecography may help to show it."
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "topic": "Penile cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "penile-sba-biopsy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Prove it",
+   "stem": "A 64-year-old man has had a red, raised sore on the glans for 3 months. He has used an antifungal cream and then a mild steroid cream, with no change. He smokes, has had one partner for 30 years and has no discharge. The sore is 1 cm wide and bleeds when touched. No groin nodes can be felt.",
+   "task": "Which investigation is most appropriate to make the diagnosis?",
+   "options": [
+    {
+     "t": "Biopsy of the sore",
+     "role": "key",
+     "rows": [
+      15,
+      12
+     ]
+    },
+    {
+     "t": "MRI of the penis",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      15
+     ],
+     "why": "Scans help with staging after the diagnosis is made."
+    },
+    {
+     "t": "Swab for herpes simplex virus",
+     "role": "do not",
+     "rows": [
+      12,
+      15
+     ],
+     "why": "A sore that does not heal needs tissue to look for cancer."
+    },
+    {
+     "t": "Sentinel node sampling",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This looks for spread once cancer is confirmed."
+    },
+    {
+     "t": "HPV test on a blood sample",
+     "role": "do not",
+     "rows": [
+      5,
+      15
+     ],
+     "why": "Most people affected by HPV do not get penile cancer, so this would not make the diagnosis."
+    }
+   ],
+   "idea": "Biopsy is the main test to diagnose penile cancer."
+  },
+  {
+   "id": "penile-sba-nodes",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Follow it to the groin",
+   "stem": "A 59-year-old man has a squamous cell carcinoma of the foreskin, confirmed on biopsy. The surface is infected, and he has started antibiotics. In the left groin there is a firm, mobile lymph node 2 cm across. He feels well, and his temperature is 36.8°C.",
+   "task": "What is the most appropriate management of the groin node?",
+   "options": [
+    {
+     "t": "CT and ultrasound-guided needle sampling now",
+     "role": "key",
+     "rows": [
+      16,
+      17
+     ]
+    },
+    {
+     "t": "Review after the antibiotics to see if it shrinks",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "This used to be done, but it can cause a critical delay in treatment."
+    },
+    {
+     "t": "Dynamic sentinel lymph node sampling",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "This is for spread to nodes that cannot be felt."
+    },
+    {
+     "t": "Radical dissection of both groins without tests",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      16
+     ],
+     "why": "Dissection is needed for many patients, but a palpable node is investigated first."
+    },
+    {
+     "t": "No action, as spread to the liver comes first",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "The inguinal nodes are the first place that penile cancer spreads to."
+    }
+   ],
+   "idea": "Palpable groin nodes in penile cancer are investigated rapidly with CT and ultrasound-guided needle sampling."
+  },
+  {
+   "id": "penile-sba-early",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat it and spare the penis",
+   "stem": "A 55-year-old man has a flat red patch on the glans. Biopsy shows a very early, superficial squamous cell carcinoma. No groin nodes can be felt, and scans show no spread. He is anxious about losing his penis and asks what treatment is likely to involve.",
+   "task": "Which treatment is most appropriate to discuss first?",
+   "options": [
+    {
+     "t": "Fluorouracil cream",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "Total removal of the penis",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is offered only if no other treatment is possible."
+    },
+    {
+     "t": "Platinum-based chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "Chemotherapy may be used when the cancer is found later."
+    },
+    {
+     "t": "Radiotherapy to the pelvis",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "Radiotherapy may be used when the cancer is found later."
+    },
+    {
+     "t": "Steroid cream",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Cancer has been confirmed, so it needs treatment that acts on cancer cells."
+    }
+   ],
+   "idea": "Treatment for early penile cancer often involves non-surgical treatments, such as fluorouracil cream or laser therapy."
+  },
+  {
+   "id": "penile-sba-sentinel",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Follow it to the groin",
+   "stem": "A 61-year-old man has an invasive squamous cell carcinoma of the glans and is about to have surgery to remove it. Both groins feel normal, and ultrasound shows no enlarged nodes. The team wants to find out if there is hidden spread and to spare him unnecessary surgery.",
+   "task": "Which procedure is most suitable?",
+   "options": [
+    {
+     "t": "Dynamic sentinel lymph node sampling",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Radical dissection of both groins",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      26
+     ],
+     "why": "Sampling lets surgeons avoid the harm of dissection in certain patients."
+    },
+    {
+     "t": "Needle sampling of a palpable node",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This is for nodes that can be felt; his groins feel normal."
+    },
+    {
+     "t": "Repeated examination without sampling",
+     "role": "do not",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "Waiting could delay treatment, and hidden spread cannot be felt."
+    },
+    {
+     "t": "Biopsy of the pelvic lymph nodes",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "The inguinal nodes are the first place that it spreads to."
+    }
+   ],
+   "idea": "Dynamic sentinel lymph node sampling is used to find spread to groin nodes that cannot be felt."
+  },
+  {
+   "id": "penile-sba-path",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Two routes to one cancer",
+   "stem": "A 70-year-old man has a squamous cell carcinoma of the foreskin. He has had white, scarred skin on the glans and a tightening foreskin for 15 years. The cancer cells show no sign of HPV. He has never smoked, his immune system is normal, and he has never had light treatment.",
+   "task": "Which condition most likely led to the cancer?",
+   "options": [
+    {
+     "t": "Lichen sclerosus",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "Genital warts",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Warts come from HPV, and his cancer shows no sign of it."
+    },
+    {
+     "t": "Psoriasis treated with PUVA",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This may raise the risk, but he has never had light treatment."
+    },
+    {
+     "t": "HIV infection",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "A weakened immune system may raise the risk, but his is normal."
+    },
+    {
+     "t": "Persistent HPV infection",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "This is the other main pathway, but the cells show no sign of HPV."
+    }
+   ],
+   "idea": "Penile cancer is proposed to have two main pathways: one caused by HPV and one through lichen sclerosus."
+  }
+ ]
+}

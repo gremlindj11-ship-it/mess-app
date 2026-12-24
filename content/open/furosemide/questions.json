@@ -1,0 +1,213 @@
+{
+ "topic": "Furosemide",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "furosemide-sba-potassium",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 74-year-old woman is having high-dose intravenous furosemide for heart failure. On day three her legs feel weak and she has frequent ventricular ectopic beats. Potassium is 2.8 mmol/L (normal 3.5 to 5.3) and sodium is 137 mmol/L. She is eating normally and has no diarrhoea.",
+   "task": "What best explains this blood result?",
+   "options": [
+    {
+     "t": "More sodium reaching the collecting tubule",
+     "role": "key",
+     "rows": [
+      9,
+      10
+     ]
+    },
+    {
+     "t": "More sodium reabsorbed in the loop of Henle",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Furosemide does the opposite: less sodium is reabsorbed there."
+    },
+    {
+     "t": "More urate reabsorbed in the proximal tubule",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This explains gout with loop diuretics, not low potassium."
+    },
+    {
+     "t": "Less water excreted by the distal tubule",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      14
+     ],
+     "why": "Loop diuretics reduce water reabsorption; this would not lower potassium."
+    },
+    {
+     "t": "Less furosemide absorbed from a swollen gut",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Gut oedema limits tablets; she is having the injection, and it is working."
+    }
+   ],
+   "idea": "Loop diuretics deliver more sodium to the collecting tubule, which promotes potassium loss in the urine."
+  },
+  {
+   "id": "furosemide-sba-iv",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 78-year-old man with heart failure takes furosemide tablets every day. Over five days he has become breathless at rest, with crackles to both mid-zones, swelling to the thighs and an 8 kg weight gain. He has not missed a dose. Oxygen saturation is 90% on air and blood pressure is 138/82 mmHg.",
+   "task": "What is the most appropriate change to his diuretic treatment?",
+   "options": [
+    {
+     "t": "Give furosemide intravenously",
+     "role": "key",
+     "rows": [
+      6,
+      5
+     ]
+    },
+    {
+     "t": "Double the furosemide tablets at home",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Gut oedema slows absorption in severe congestion, so tablets are less reliable."
+    },
+    {
+     "t": "Move the furosemide tablets to bedtime",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "A single daily dose is ideally taken in the morning, and timing is not the problem."
+    },
+    {
+     "t": "Replace furosemide with an oral thiazide",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      3
+     ],
+     "why": "Loop diuretics are the most potent and are first-line for congestion."
+    },
+    {
+     "t": "Withhold furosemide until he is less breathless",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Congestion is causing his symptoms and needs a loop diuretic."
+    }
+   ],
+   "idea": "In acute decompensated heart failure with severe congestion, loop diuretics often need to be given intravenously."
+  },
+  {
+   "id": "furosemide-sba-hearing",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 69-year-old woman in hospital has gentamicin for a severe urine infection and high-dose intravenous furosemide for fluid overload. She also has acute kidney injury. This morning she reports ringing in both ears and trouble following conversation. Her ear canals are clear.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Additive ototoxicity from two medicines",
+     "role": "key",
+     "rows": [
+      13,
+      12
+     ]
+    },
+    {
+     "t": "Hypomagnesaemia from high-dose furosemide",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This causes paraesthesia, weakness and arrhythmia, not hearing loss."
+    },
+    {
+     "t": "Dehydration from excessive fluid removal",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      21
+     ],
+     "why": "Dehydration causes thirst and dizziness; it does not explain hearing loss with tinnitus."
+    },
+    {
+     "t": "Hyperuricaemia from high-dose furosemide",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Raised urate leads to gout, not hearing symptoms."
+    },
+    {
+     "t": "Orthostatic hypotension from hypovolaemia",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This causes dizziness on standing and falls, not tinnitus."
+    }
+   ],
+   "idea": "Loop diuretics can cause hearing loss and tinnitus, more so with acute kidney injury or an aminoglycoside."
+  },
+  {
+   "id": "furosemide-sba-gout",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 70-year-old man with heart failure takes furosemide. He wakes with severe pain in his right big toe. The joint at its base is red, hot and swollen. He is well otherwise, with a temperature of 36.9°C. Serum urate is raised and joint fluid shows urate crystals.",
+   "task": "Which effect of furosemide best explains how it contributed?",
+   "options": [
+    {
+     "t": "More urate reabsorbed in the proximal tubule",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Less urate reabsorbed in the proximal tubule",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Less reabsorption would lower the urate level; loop diuretics promote reabsorption."
+    },
+    {
+     "t": "More potassium secreted in the collecting tubule",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This explains low potassium, not a raised urate."
+    },
+    {
+     "t": "Less sodium reabsorbed in the loop of Henle",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This is how the drug clears fluid; the link with gout is through urate reabsorption."
+    },
+    {
+     "t": "Slower drug absorption from a swollen gut",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Gut oedema makes tablets less reliable; it does not raise urate."
+    }
+   ],
+   "idea": "Loop diuretics promote urate reabsorption in the proximal tubule, which causes hyperuricaemia and predisposes to gout."
+  }
+ ]
+}

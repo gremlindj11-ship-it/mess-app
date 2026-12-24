@@ -1,0 +1,32 @@
+# Nitrofurantoin: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-nitrofurantoin-questions, pmc13472370, gov-dsu-nitrofurantoin-egfr, gov-dsu-nitrofurantoin-lung-liver, pmc13509295.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | mechanism | always | core | nhs-nitrofurantoin-questions | b1.s1 | Nitrofurantoin | is | an antibiotic used to treat urinary tract infections such as cystitis.
+1p,18p | mechanism | always | core | pmc13472370 | b3.s3 | Bacterial nitroreductases | convert nitrofurantoin to | active metabolites that interfere with DNA, RNA, protein and cell wall synthesis, which makes it bactericidal in the lower urinary tract.
+18p | mechanism | rarely | core | pmc13472370 | b3.s4 | Resistance to nitrofurantoin | is uncommon because | its active metabolites disrupt bacterial cells at several points, although rare mutations in nitroreductase genes in Escherichia coli do cause resistance.
+2 | mechanism | always | core | pmc13472370 | b1.s2 | Nitrofurantoin | reaches | a high concentration in urine but low concentrations in serum and tissues.
+3 | indications | may | core | nhs-nitrofurantoin-questions | b2+b3 | Nitrofurantoin | is used to treat | urinary tract infections such as cystitis, and may also be prescribed to help prevent them.
+4 | cautions | should | core | gov-dsu-nitrofurantoin-egfr | b7 | Nitrofurantoin | should not be used to treat | sepsis caused by a urinary tract infection, or a suspected upper urinary tract infection.
+4 | mechanism | always | core | pmc13472370 | b7.s2-s3 | Nitrofurantoin | cannot treat | pyelonephritis or urosepsis, and should not be given for pyelonephritis, because it is cleared rapidly from serum and does not build up enough in any tissue; only the urine has enough.
+5 | side effects | may | core | nhs-nitrofurantoin-questions | b24+b25+b26+b27+b28 | Side effects of nitrofurantoin | can include | feeling sick, diarrhoea, loss of appetite and headaches.
+14 | side effects | may | core | nhs-nitrofurantoin-questions | b24+b29 | Nitrofurantoin | can turn | urine a dark yellow or brownish colour.
+6p,15 | side effects | usually | core | gov-dsu-nitrofurantoin-lung-liver | b17.s3 | Acute lung reactions to nitrofurantoin | usually cause | fever, chills, cough, chest pain, breathlessness, consolidation or pleural effusion on chest X-ray, and eosinophilia.
+6p | side effects | may | core | gov-dsu-nitrofurantoin-lung-liver | b2 | Lung reactions to nitrofurantoin | may occur with | short-term or long-term use.
+6p | monitoring | always | extension | gov-dsu-nitrofurantoin-lung-liver | b2 | Extra vigilance for acute lung reactions to nitrofurantoin | is needed in | the first week of treatment.
+6p,16 | management | should | core | gov-dsu-nitrofurantoin-lung-liver | b1+b4 | If new or worsening symptoms of lung damage occur, nitrofurantoin | should be | stopped immediately and the symptoms promptly investigated.
+7p | side effects | rarely | core | gov-dsu-nitrofurantoin-lung-liver | b22.s1 | Nitrofurantoin | can rarely cause | liver reactions, including cholestatic jaundice, chronic active hepatitis, autoimmune hepatitis and hepatic necrosis.
+7p | management | should | core | gov-dsu-nitrofurantoin-lung-liver | b22.s3 | Nitrofurantoin | should be stopped | immediately if hepatitis occurs.
+12p | monitoring | must | core | gov-dsu-nitrofurantoin-lung-liver | b23.s1-s2 | People taking nitrofurantoin, especially long term, | need | periodic monitoring of liver blood tests and symptoms, because hepatitis may start gradually without obvious symptoms.
+12p,16 | monitoring | should | core | gov-dsu-nitrofurantoin-lung-liver | b3 | People taking long-term nitrofurantoin, for example for recurrent urinary tract infections, | should be | closely monitored for new or worsening respiratory symptoms, especially if they are elderly.
+8p,17 | mechanism | may | core | gov-dsu-nitrofurantoin-egfr | b2.s2-s4 | Nitrofurantoin | works less well in | renal impairment, because less of the drug is secreted into the urine; this may cause treatment failure and more side effects.
+8p | cautions | do not | core | gov-dsu-nitrofurantoin-egfr | b6 | Nitrofurantoin | is contraindicated when | the estimated glomerular filtration rate is less than 45 ml/min/1.73 m2.
+8p | cautions | may | extension | gov-dsu-nitrofurantoin-egfr | b8 | A short course (3 to 7 days) of nitrofurantoin | may be used with caution when | the estimated glomerular filtration rate is 30 to 44 ml/min/1.73 m2, only for lower urinary tract infection with a suspected or proven multidrug-resistant organism, when the benefits outweigh the risks.
+8p | investigations | consider | core | gov-dsu-nitrofurantoin-egfr | b9 | Checking kidney function | should be considered | before choosing nitrofurantoin, especially in elderly people.
+9p | cautions | should | core | gov-dsu-nitrofurantoin-lung-liver | b6 | Nitrofurantoin | should be used with caution in | people with lung disease or liver dysfunction, which may mask the signs of an adverse reaction.
+9p | cautions | may | core | nhs-nitrofurantoin-questions | b47+b50+b51+b52+b53 | Nitrofurantoin | may not be suitable for | people with severe kidney problems, diabetes, anaemia, vitamin B deficiency or porphyria.
+10p | cautions | may | core | nhs-nitrofurantoin-questions | b58 | Nitrofurantoin | may not be recommended late in pregnancy because | it can affect the baby's red blood cells; the benefits and risks should be discussed.
+10p | cautions | may | extension | nhs-nitrofurantoin-questions | b57+b58 | The point in pregnancy after which nitrofurantoin may not be recommended | is | 28 weeks, though a doctor will talk through the benefits and risks.
+10p | cautions | do not | core | pmc13509295 | b33 | Nitrofurantoin | is contraindicated in | babies younger than 1 month, because their immature red cell enzymes put them at risk of haemolytic anaemia.
+11 | interactions | may | core | nhs-nitrofurantoin-questions | b61+b62+b63+b64+b65+b66 | Some medicines | may not mix well with | nitrofurantoin, including antacids, quinolones, acetazolamide and cystitis remedies bought from a pharmacy.
+13 | management | may | core | nhs-nitrofurantoin-questions | b12+b68.s2 | Nitrofurantoin | is best taken | with food or a glass of milk, which makes it easier for the medicine to work.

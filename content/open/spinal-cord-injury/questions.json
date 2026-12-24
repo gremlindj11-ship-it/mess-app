@@ -1,0 +1,274 @@
+{
+ "topic": "Spinal cord injury",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "scin-sba-dysreflexia",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Life after injury",
+   "stem": "A 34-year-old man with a complete spinal cord injury at T4 from 2 years ago suddenly develops a pounding headache. His face is flushed and sweating, and his legs are pale and cool. Blood pressure is 210/115 mmHg and pulse is 48 beats per minute. He has been sat upright. His urinary catheter has not drained for 5 hours.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Check and unblock or change the catheter",
+     "role": "key",
+     "rows": [
+      28,
+      27
+     ]
+    },
+    {
+     "t": "Lay him flat and raise both legs",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "He should stay upright; lying flat can raise the pressure in his head further."
+    },
+    {
+     "t": "Request an urgent CT scan of the head",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "A haemorrhage can follow this, but the blocked catheter should be dealt with first."
+    },
+    {
+     "t": "Give atropine for the slow pulse",
+     "role": "do not",
+     "rows": [
+      26,
+      28
+     ],
+     "why": "The slow pulse is a response to high blood pressure; removing the trigger treats the cause."
+    },
+    {
+     "t": "Give a rapid infusion of intravenous saline",
+     "role": "do not",
+     "rows": [
+      26,
+      28
+     ],
+     "why": "He is severely hypertensive; the trigger needs removing."
+    }
+   ],
+   "idea": "In autonomic dysreflexia after spinal cord injury, find and remove the trigger, most often an overfull bladder."
+  },
+  {
+   "id": "scin-sba-neurogenic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Two kinds of shock",
+   "stem": "A 27-year-old woman is thrown from a horse. She cannot move her arms or legs. Blood pressure is 82/44 mmHg, pulse is 50 beats per minute, and her skin is warm and dry. Whole-body CT shows a fracture dislocation at C6, with no bleeding in the chest, abdomen or pelvis.",
+   "task": "What is the most likely cause of her low blood pressure?",
+   "options": [
+    {
+     "t": "Neurogenic shock",
+     "role": "key",
+     "rows": [
+      9,
+      10
+     ]
+    },
+    {
+     "t": "Haemorrhagic shock",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This usually causes a fast pulse and cool skin, and CT shows no bleeding."
+    },
+    {
+     "t": "Spinal shock",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      7
+     ],
+     "why": "This is loss of reflexes, tone and sensation below the injury, not a true shock state."
+    },
+    {
+     "t": "Cardiac tamponade",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This usually causes a fast pulse and distended neck veins."
+    },
+    {
+     "t": "Tension pneumothorax",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This usually causes a fast pulse and breathlessness, and CT would show it."
+    }
+   ],
+   "idea": "Neurogenic shock should be suspected in spinal cord injury above T6 with a slow heart rate and low blood pressure."
+  },
+  {
+   "id": "scin-sba-mri",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Assess, then scan",
+   "stem": "A 71-year-old man falls down six stairs. His neck is immobilised. He has weakness and reduced sensation in both arms, and normal power in his legs. Airway, breathing and circulation are stable. CT of the cervical spine shows degenerative change but no fracture.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Emergency MRI of the spine",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Flexion and extension X-rays",
+     "role": "do not",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "These move an injured neck and do not show the cord."
+    },
+    {
+     "t": "Repeat CT in one week",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "He has a neurological deficit now, and MRI shows cord, disc and ligament injury."
+    },
+    {
+     "t": "Nerve conduction studies",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "These assess peripheral nerves; he needs his spinal cord imaged now."
+    },
+    {
+     "t": "No further imaging",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "A CT without a fracture does not explain or exclude a cord injury."
+    }
+   ],
+   "idea": "In suspected traumatic spinal cord injury with a neurological deficit, emergency MRI is indicated."
+  },
+  {
+   "id": "scin-sba-airway",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Can the patient breathe?",
+   "stem": "A 22-year-old man dives into shallow water. He cannot move his limbs and has no sensation below his shoulders. His neck is immobilised. He is alert, but his breathing is shallow, his cough is weak, and he can speak only two words at a time. PaCO2 is 7.8 kPa. CT shows a C4 fracture.",
+   "task": "What is the most appropriate immediate management?",
+   "options": [
+    {
+     "t": "Intubation with in-line stabilisation of the neck",
+     "role": "key",
+     "rows": [
+      12,
+      11,
+      14
+     ]
+    },
+    {
+     "t": "Non-invasive ventilation with a tight-fitting face mask",
+     "role": "do not",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "He cannot clear secretions, and an injury at this level is likely to need intubation."
+    },
+    {
+     "t": "Oxygen by mask and review in one hour",
+     "role": "do not",
+     "rows": [
+      12,
+      11
+     ],
+     "why": "Oxygen does not treat his failing breathing muscles."
+    },
+    {
+     "t": "Transfer for surgical decompression",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      12
+     ],
+     "why": "He may benefit from early surgery, but his breathing must be secured first."
+    },
+    {
+     "t": "Intravenous high-dose methylprednisolone",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Steroids are not recommended for traumatic spinal cord injury."
+    }
+   ],
+   "idea": "Patients with a cervical lesion at or above C5 are likely to need immediate intubation."
+  },
+  {
+   "id": "scin-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Two injuries, not one",
+   "stem": "A 40-year-old motorcyclist has a T3 spinal cord injury. In the emergency department, his mean arterial pressure is kept up with noradrenaline, and his oxygen saturation is watched closely.",
+   "task": "What is the main reason for this?",
+   "options": [
+    {
+     "t": "To limit secondary injury to the cord",
+     "role": "key",
+     "rows": [
+      4,
+      19
+     ]
+    },
+    {
+     "t": "To reverse the primary injury to the cord",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "Primary injury happens at the time of trauma and is usually irreversible."
+    },
+    {
+     "t": "To bring back spinal reflexes sooner",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      4
+     ],
+     "why": "Loss of reflexes in spinal shock is temporary and is not the target of this treatment."
+    },
+    {
+     "t": "To prevent autonomic dysreflexia",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      4
+     ],
+     "why": "This is triggered by a stimulus such as an overfull bladder."
+    },
+    {
+     "t": "To prevent pressure ulcers on his heels",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      4
+     ],
+     "why": "He is at high risk of these, but that is not the main reason to maintain his blood pressure."
+    }
+   ],
+   "idea": "Low blood flow and low oxygen worsen secondary injury after spinal cord injury."
+  }
+ ]
+}

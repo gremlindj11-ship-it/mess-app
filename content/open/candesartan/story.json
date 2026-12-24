@@ -1,0 +1,177 @@
+{
+  "trim": true,
+  "topic": "Candesartan",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how candesartan works, its use in high blood pressure, heart failure and migraine prevention, potassium and kidney effects, pregnancy, interactions and stopping.",
+  "not_covered": "The gaps list the potassium result that means stopping, how much creatinine may rise, and what to do during an illness with dehydration.",
+  "idea": "Candesartan stops angiotensin II constricting blood vessels; it can raise potassium, and it is not used in pregnancy, even for migraine.",
+  "idea_rows": [
+    3,
+    8,
+    15
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Candesartan is an angiotensin receptor blocker (ARB).",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It prevents activation of the angiotensin receptor in vascular smooth muscle, so there is less vasoconstriction."
+        },
+        {
+          "row": 9,
+          "short": "ARBs may also raise potassium, by reducing aldosterone synthesis or action."
+        },
+        {
+          "row": 11,
+          "short": "ARBs are believed to have minimal impact on bradykinin."
+        },
+        {
+          "row": 12,
+          "short": "ACE inhibitors raise bradykinin, which may contribute to their cough."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Candesartan has two main uses and one that is not approved.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "It helps manage high blood pressure and heart failure."
+        },
+        {
+          "row": 5,
+          "short": "It is sometimes prescribed to help prevent migraine, although it is not approved for this."
+        }
+      ]
+    },
+    {
+      "h": "Side effects and why",
+      "bridge": "Low blood pressure can cause dizziness and tiredness.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Headaches, more frequent infections and tingling hands and feet are also common."
+        },
+        {
+          "row": 8,
+          "short": "Recognised effects of the class include renal dysfunction and raised potassium."
+        },
+        {
+          "row": 10,
+          "short": "Anaphylaxis, blood cell changes, hepatitis and kidney problems are rare."
+        }
+      ]
+    },
+    {
+      "h": "Pregnancy and other cautions",
+      "bridge": "Pregnancy matters whatever the reason for treatment.",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Candesartan is not used in pregnancy, because it can affect the baby's development and cause premature birth."
+        },
+        {
+          "row": 15,
+          "short": "It should not be used in pregnancy, including to prevent migraine."
+        },
+        {
+          "row": 16,
+          "short": "Women planning pregnancy should be switched to an antihypertensive with an established safety profile, unless treatment is essential."
+        },
+        {
+          "row": 17,
+          "short": "ARBs are generally not recommended during breastfeeding, although they are not absolutely contraindicated."
+        },
+        {
+          "row": 13,
+          "short": "It may not be suitable for everyone with a kidney or liver condition, or diabetes."
+        },
+        {
+          "row": 25,
+          "short": "But ACE inhibitors or ARBs are the preferred blood pressure medicines in diabetic kidney disease, particularly with albuminuria."
+        }
+      ]
+    },
+    {
+      "h": "Interactions",
+      "bridge": "Some combinations raise potassium further.",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Spironolactone with an ACE inhibitor or ARB increases the risk of severe hyperkalaemia and should be used with caution."
+        },
+        {
+          "row": 21,
+          "short": "An ACE inhibitor with an ARB is not recommended."
+        },
+        {
+          "row": 20,
+          "short": "Potassium supplements and some salt substitutes may not mix well with it."
+        },
+        {
+          "row": 22,
+          "short": "Lithium, NSAIDs, heparin and aliskiren may not mix well with it."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and stopping",
+      "bridge": "Regular checks continue during treatment.",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Measure potassium and creatinine before starting an ACE inhibitor or ARB, and 1 to 2 weeks after."
+        },
+        {
+          "row": 27,
+          "short": "In older adults, potassium and creatinine checks are also suggested after dose changes and during intercurrent illness."
+        },
+        {
+          "row": 23,
+          "short": "Blood tests and blood pressure checks show its effect on blood pressure, the kidneys and the liver."
+        },
+        {
+          "row": 19,
+          "short": "With spironolactone, potassium and renal function should be monitored regularly."
+        },
+        {
+          "row": 24,
+          "short": "It should not be stopped without talking to a doctor, and the dose is reduced gradually."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Candesartan",
+          "url": "https://www.nhs.uk/medicines/candesartan/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Candesartan is not used in pregnancy.",
+    "Spironolactone with an ACE inhibitor or ARB increases the risk of severe hyperkalaemia.",
+    "An ACE inhibitor with an ARB is not recommended."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The potassium result that means stopping"
+    },
+    {
+      "t": "How much creatinine may rise before treatment is changed"
+    },
+    {
+      "t": "What to do during vomiting or diarrhoea"
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "topic": "Shingles",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers reactivation of varicella-zoster virus, the one-sided rash, eye, ear and disseminated disease, diagnosis, antiviral treatment, post-herpetic neuralgia and passing on chickenpox.",
+  "not_covered": "The gaps list the exact time limits for treatment, antiviral doses, who is offered the vaccine and tests for hidden immune disease.",
+  "idea": "Chickenpox never fully leaves. The virus sleeps in a nerve root, and when immunity drops it travels back down that one nerve to the skin.",
+  "idea_rows": [
+    3,
+    4
+  ],
+  "predict": {
+    "q": "Someone has shingles on the forehead, close to the eye. What do they need?",
+    "opts": [
+      "Emergency eye review",
+      "Antivirals only, with no eye review",
+      "Painkillers and time"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "Shingles of the ophthalmic nerve is an ophthalmic emergency with a risk of losing sight. A rash on both sides is unlikely to be shingles.",
+    "rows": [
+      10,
+      8
+    ]
+  },
+  "explain": {
+    "q": "Why is shingles around the eye an emergency?",
+    "check": [
+      "It involves the ophthalmic branch of the trigeminal nerve",
+      "It carries a risk of losing vision"
+    ],
+    "rows": [
+      10
+    ]
+  },
+  "steps": [
+    {
+      "h": "What does it look like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Tingling, pain, a headache or feeling unwell first. The rash usually comes a little later."
+        },
+        {
+          "row": 7,
+          "short": "A painful, blistering rash on one side, within one dermatome."
+        },
+        {
+          "row": 8,
+          "short": "A rash on both sides is unlikely to be shingles."
+        },
+        {
+          "row": 14,
+          "short": "Herpes simplex is the important look-alike."
+        },
+        {
+          "row": 5,
+          "short": "Common triggers are older age, stress, other infections and a weak immune system."
+        }
+      ]
+    },
+    {
+      "h": "When is it dangerous?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Near the eye: an ophthalmic emergency that can cost sight."
+        },
+        {
+          "row": 9,
+          "short": "It often causes conjunctivitis, keratitis or uveitis."
+        },
+        {
+          "row": 11,
+          "short": "With a facial palsy, ear pain and blisters in the ear, think Ramsay Hunt syndrome."
+        },
+        {
+          "row": 12,
+          "short": "That may bring dizziness, tinnitus or hearing loss too."
+        },
+        {
+          "row": 13,
+          "short": "With a weak immune system it may spread widely, or reach the lungs or brain."
+        },
+        {
+          "row": 28,
+          "short": "It may cause a stroke, by damaging blood vessels."
+        }
+      ]
+    },
+    {
+      "h": "What do you do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Start antivirals early: it can cut the severity, the length and the pain."
+        },
+        {
+          "row": 22,
+          "short": "If the eye is involved, always give antivirals and refer to an ophthalmologist. Spots on the nose are a warning."
+        },
+        {
+          "row": 18,
+          "short": "Uncomplicated shingles: oral aciclovir or valaciclovir, started soon after symptoms begin."
+        },
+        {
+          "row": 21,
+          "short": "Complicated, or immunocompromised: it's still worth treating late, starting with intravenous aciclovir."
+        },
+        {
+          "row": 23,
+          "short": "Ramsay Hunt syndrome: oral valaciclovir with prednisolone."
+        },
+        {
+          "row": 24,
+          "short": "Painkillers, steroids or medicines for nerve pain can help as well."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "In uncomplicated shingles, oral antivirals are recommended to start within 72 hours of clinical symptoms."
+        }
+      ]
+    },
+    {
+      "h": "Do you need a test?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "It is a clinical diagnosis, though it may look unusual with a weak immune system."
+        },
+        {
+          "row": 16,
+          "short": "If you need one, send a PCR swab from a blister."
+        },
+        {
+          "row": 17,
+          "short": "PCR can also help when there is pain but no rash."
+        }
+      ]
+    },
+    {
+      "h": "Why one strip of skin?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "The virus travels down one nerve to its dermatome, where it causes inflammation and blisters. The inflamed nerve is what hurts."
+        },
+        {
+          "row": 3,
+          "short": "Cell-mediated immunity keeps it asleep. It is thought to wake when that control is lost."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Herpes zoster, or shingles, is caused by the varicella-zoster virus (VZV), also known as human herpes virus 3 (HHV 3), and represents the reactivation of latent varicella infection within the sensory ganglia."
+        }
+      ]
+    },
+    {
+      "h": "What comes after?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Post-herpetic neuralgia is nerve pain that outlasts the rash."
+        },
+        {
+          "row": 27,
+          "short": "Severe pain early on makes it more likely."
+        },
+        {
+          "row": 26,
+          "short": "Amitriptyline, gabapentin or pregabalin can help."
+        },
+        {
+          "row": 29,
+          "short": "People with shingles can't give anyone shingles, but someone who isn't immune could catch chickenpox."
+        },
+        {
+          "row": 30,
+          "short": "So they should try to avoid newborns, anyone with weak immunity, and pregnant women who haven't had chickenpox."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Shingles",
+          "url": "https://www.nhs.uk/conditions/shingles/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Shingles near the eye is an emergency, with a risk of losing sight.",
+    "A rash on both sides of the body is unlikely to be shingles.",
+    "Severe pain early on is a risk factor for post-herpetic neuralgia."
+  ],
+  "remember_rows": [
+    [
+      10
+    ],
+    [
+      8
+    ],
+    [
+      27
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The exact time limit for starting treatment"
+    },
+    {
+      "t": "Antiviral doses"
+    },
+    {
+      "t": "Who is offered the shingles vaccine"
+    },
+    {
+      "t": "When to look for a hidden immune problem"
+    }
+  ],
+  "trim": true
+}

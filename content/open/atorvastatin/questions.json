@@ -1,0 +1,220 @@
+{
+ "topic": "Atorvastatin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "atorvastatin-sba-rhabdomyolysis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 71-year-old man has had severe aching and weakness in both thighs for three days, and his urine is dark brown. He has taken atorvastatin for two years without trouble. Ten days ago he started clarithromycin for a chest infection. He has no rash, jaundice or fever.",
+   "task": "What is the most likely cause of his symptoms?",
+   "options": [
+    {
+     "t": "Muscle damage from atorvastatin",
+     "role": "key",
+     "rows": [
+      7,
+      16,
+      17
+     ]
+    },
+    {
+     "t": "Myasthenia gravis linked to atorvastatin",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      7
+     ],
+     "why": "This has been reported very infrequently and does not turn the urine brown."
+    },
+    {
+     "t": "Hepatitis linked to atorvastatin",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      7
+     ],
+     "why": "Hepatitis can cause jaundice, which he does not have, and it does not explain severe thigh pain and weakness."
+    },
+    {
+     "t": "Myalgia without muscle damage",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "Mild myalgia does not explain weakness and brown urine."
+    },
+    {
+     "t": "New diabetes linked to atorvastatin",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      7
+     ],
+     "why": "This would not cause severe thigh pain or brown urine."
+    }
+   ],
+   "idea": "Severe muscle pain, weakness and brown urine suggest statin muscle damage, and clarithromycin raises the risk."
+  },
+  {
+   "id": "atorvastatin-sba-fusidic",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 66-year-old woman takes atorvastatin after a heart attack. She has osteomyelitis, and the infection team says that a long course of oral fusidic acid is essential. Creatinine and liver tests are normal, and she has no muscle symptoms.",
+   "task": "What should happen to her atorvastatin?",
+   "options": [
+    {
+     "t": "Stop it until the antibiotic course is over",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Continue it and ask her to report muscle pain",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "The two should not be taken together, as rhabdomyolysis can be fatal."
+    },
+    {
+     "t": "Change it to pravastatin during the course",
+     "role": "do not",
+     "rows": [
+      18,
+      24
+     ],
+     "why": "The warning covers statins as a group, although pravastatin depends less on CYP3A4."
+    },
+    {
+     "t": "Continue it but avoid grapefruit juice",
+     "role": "do not",
+     "rows": [
+      18,
+      20
+     ],
+     "why": "Avoiding grapefruit juice does not remove the risk from fusidic acid."
+    },
+    {
+     "t": "Stop it permanently and accept a higher cholesterol",
+     "role": "do not",
+     "rows": [
+      18,
+      23
+     ],
+     "why": "It is stopped for the course only; cholesterol may rise again without it."
+    }
+   ],
+   "idea": "Systemic fusidic acid should not be given with a statin, so the statin is stopped for the whole course."
+  },
+  {
+   "id": "atorvastatin-sba-pregnancy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions",
+   "stem": "A 34-year-old woman with familial hypercholesterolaemia takes atorvastatin. She tells her GP that she would like to have a baby and plans to stop contraception next year. She feels well, and her liver tests are normal.",
+   "task": "What is the best advice about atorvastatin?",
+   "options": [
+    {
+     "t": "Stop it before trying to conceive",
+     "role": "key",
+     "rows": [
+      13,
+      12
+     ]
+    },
+    {
+     "t": "Stop it at the first positive pregnancy test",
+     "role": "do not",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "It should be stopped in advance, because it can affect how the baby develops."
+    },
+    {
+     "t": "Continue it because she has an inherited condition",
+     "role": "do not",
+     "rows": [
+      12,
+      4
+     ],
+     "why": "Familial hypercholesterolaemia is a reason to take it, but it is not recommended in pregnancy."
+    },
+    {
+     "t": "Continue it until the baby is born",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "It is not recommended during pregnancy."
+    },
+    {
+     "t": "Change it to simvastatin before trying to conceive",
+     "role": "do not",
+     "rows": [
+      24,
+      13
+     ],
+     "why": "Simvastatin is another statin; the advice is to stop before trying to conceive."
+    }
+   ],
+   "idea": "Atorvastatin can affect the baby's development, so it is stopped in advance, before trying to conceive."
+  },
+  {
+   "id": "atorvastatin-sba-mechanism",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 57-year-old man is offered atorvastatin after a stroke. His LDL cholesterol is 4.1 mmol/L. He asks how a tablet that acts in the liver can remove cholesterol from his blood.",
+   "task": "Which explanation is correct?",
+   "options": [
+    {
+     "t": "The liver makes less cholesterol and has more LDL receptors",
+     "role": "key",
+     "rows": [
+      2
+     ]
+    },
+    {
+     "t": "The liver makes less cholesterol and has fewer LDL receptors",
+     "role": "do not",
+     "rows": [
+      2
+     ],
+     "why": "LDL receptors increase, which removes LDL from the blood."
+    },
+    {
+     "t": "The liver breaks LDL down faster through the enzyme CYP3A4",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "CYP3A4 breaks down atorvastatin itself, not LDL."
+    },
+    {
+     "t": "The liver stops making clotting factors that carry cholesterol",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Statins may affect anticoagulation with warfarin, but this is not how they lower cholesterol."
+    },
+    {
+     "t": "The liver makes more HMG-CoA reductase activity available",
+     "role": "do not",
+     "rows": [
+      2
+     ],
+     "why": "Atorvastatin inhibits this enzyme."
+    }
+   ],
+   "idea": "Blocking HMG-CoA reductase reduces cholesterol synthesis in the liver and increases LDL receptors."
+  }
+ ]
+}

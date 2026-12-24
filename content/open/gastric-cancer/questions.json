@@ -1,0 +1,279 @@
+{
+ "topic": "Gastric cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "gca-sba-ogd",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "See it, sample it, stage it",
+   "stem": "A 67-year-old man has had indigestion for three months, feels full after a few mouthfuls and has lost 7 kg. He has taken antacids for reflux for ten years, but these symptoms feel different. Haemoglobin is 98 g/L with a low ferritin. His abdomen is soft with no mass.",
+   "task": "What is the most appropriate investigation?",
+   "options": [
+    {
+     "t": "Urgent gastroscopy with biopsy",
+     "role": "key",
+     "rows": [
+      16,
+      15,
+      12
+     ]
+    },
+    {
+     "t": "Endoscopic ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      16
+     ],
+     "why": "This assesses depth and nodes once a cancer has been found."
+    },
+    {
+     "t": "CT of the chest and abdomen",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "This stages gastric cancer after the diagnosis is made."
+    },
+    {
+     "t": "Staging laparoscopy",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      16
+     ],
+     "why": "This looks for peritoneal spread in a known cancer."
+    },
+    {
+     "t": "Symptom review after more antacids",
+     "role": "do not",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "A change in long-standing reflux symptoms should be checked, not watched."
+    }
+   ],
+   "idea": "Symptoms that could be gastric cancer need gastroscopy, during which biopsies can be taken."
+  },
+  {
+   "id": "gca-sba-resect",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat by stage",
+   "stem": "A 61-year-old woman has a gastric adenocarcinoma that invades the muscle layer. CT of the chest and abdomen and laparoscopy with fluid cytology show no distant spread. She has no other illnesses and walks 5 km a day.",
+   "task": "What is the most appropriate treatment plan?",
+   "options": [
+    {
+     "t": "Chemotherapy before and after gastrectomy",
+     "role": "key",
+     "rows": [
+      23,
+      22,
+      24
+     ]
+    },
+    {
+     "t": "Endoscopic resection of the tumour",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "This suits early tumours limited to the mucosa or submucosa."
+    },
+    {
+     "t": "Trastuzumab with palliative chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      23
+     ],
+     "why": "This is for metastatic or unresectable HER2-positive cancer."
+    },
+    {
+     "t": "Bypass surgery for symptom relief",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      22
+     ],
+     "why": "This relieves a blockage when a cancer cannot be removed."
+    },
+    {
+     "t": "Eradication of Helicobacter pylori alone",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      22
+     ],
+     "why": "Infection is the main cause, but her established cancer needs resection."
+    }
+   ],
+   "idea": "In resectable localised gastric cancer, perioperative chemotherapy with gastrectomy is standard treatment."
+  },
+  {
+   "id": "gca-sba-cytology",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "See it, sample it, stage it",
+   "stem": "A 58-year-old man has newly diagnosed gastric adenocarcinoma. CT shows thickening of the stomach wall and no distant disease. At laparoscopy the peritoneum looks normal. Cytology of the peritoneal fluid shows adenocarcinoma cells.",
+   "task": "How should his disease be classified?",
+   "options": [
+    {
+     "t": "Metastatic disease",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Early gastric cancer",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "Early tumours are limited to the mucosa or submucosa."
+    },
+    {
+     "t": "Localised resectable disease",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "Clear scans suggest this, but positive cytology changes the stage."
+    },
+    {
+     "t": "Regional nodal disease",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "Endoscopic ultrasound assesses regional nodes; cancer cells in peritoneal fluid mean metastasis."
+    },
+    {
+     "t": "Paraneoplastic disease",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      20
+     ],
+     "why": "This means rare effects such as acanthosis nigricans, not cancer cells in the peritoneum."
+    }
+   ],
+   "idea": "In gastric cancer, positive peritoneal cytology means metastatic disease even without visible implants."
+  },
+  {
+   "id": "gca-sba-her2",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat by stage",
+   "stem": "A 64-year-old man has gastric adenocarcinoma with several liver metastases. He is active and eating well. The tumour is HER2-positive and heart function is normal. He wants active treatment.",
+   "task": "What is the most appropriate first-line treatment?",
+   "options": [
+    {
+     "t": "Trastuzumab with chemotherapy",
+     "role": "key",
+     "rows": [
+      25,
+      26
+     ]
+    },
+    {
+     "t": "FLOT before and after gastrectomy",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "This perioperative regimen is for resectable localised cancer."
+    },
+    {
+     "t": "Best supportive care without chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is for patients in poor condition or after chemotherapy has failed."
+    },
+    {
+     "t": "Endoscopic resection of the stomach tumour",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This suits early tumours limited to the mucosa or submucosa."
+    },
+    {
+     "t": "Bypass surgery to relieve a blockage",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This helps symptoms when food cannot pass; he is eating well."
+    }
+   ],
+   "idea": "In metastatic HER2-positive gastric cancer, trastuzumab is authorised as first-line treatment combined with chemotherapy."
+  },
+  {
+   "id": "gca-sba-diffuse",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Two patterns",
+   "stem": "A 39-year-old woman has early fullness and weight loss. At gastroscopy the stomach does not distend with air and its folds look thick, but no ulcer is seen. Biopsies show signet-ring cells.",
+   "task": "What best explains the appearance of her stomach?",
+   "options": [
+    {
+     "t": "Extensive diffuse cancer has made the wall rigid",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Intestinal metaplasia has thinned the mucosa",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "Metaplasia is a step towards the intestinal type, not a cause of a rigid stomach."
+    },
+    {
+     "t": "A junction tumour has blocked the oesophagus",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      5
+     ],
+     "why": "Junction cancers are linked with obesity and reflux; her whole stomach is stiff."
+    },
+    {
+     "t": "An early tumour is confined to the mucosa",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      5
+     ],
+     "why": "Early tumours are limited to the mucosa or submucosa."
+    },
+    {
+     "t": "An intestinal-type tumour has caused obstruction",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      5
+     ],
+     "why": "This type is found mainly in older people, and signet-ring cells mark the diffuse type."
+    }
+   ],
+   "idea": "Extensive diffuse gastric cancer, with signet-ring cells, can cause linitis plastica: a rigid, thickened stomach."
+  }
+ ]
+}

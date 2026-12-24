@@ -1,0 +1,246 @@
+{
+  "topic": "Neonatal jaundice",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers why newborns become jaundiced, which jaundice is not physiological, danger signs, bilirubin tests, phototherapy, exchange transfusion and brain damage.",
+  "not_covered": "The gaps list the UK treatment threshold charts, repeat bilirubin timing, follow-up and hearing tests, and immunoglobulin.",
+  "idea": "A newborn's liver is slow to clear bilirubin, so many babies go yellow and come to no harm. The job is to find the few whose bilirubin could damage the brain, or whose bile can't drain.",
+  "idea_rows": [
+    2,
+    3,
+    29,
+    16
+  ],
+  "predict": {
+    "q": "A jaundiced baby is feeding well, but the stools are pale. What are you most worried about?",
+    "opts": [
+      "Breast milk jaundice",
+      "Physiological jaundice",
+      "Biliary atresia"
+    ],
+    "a": 2,
+    "step": 3,
+    "why": "Persistent jaundice with pale stools warrants prompt assessment for biliary atresia. Physiological jaundice is a diagnosis of exclusion.",
+    "rows": [
+      16,
+      9
+    ]
+  },
+  "explain": {
+    "q": "Why do you always look at a jaundiced baby's stools yourself?",
+    "check": [
+      "Pale stools suggest cholestasis and possible biliary atresia",
+      "Looking yourself and a direct bilirubin are the most reliable signs",
+      "Early surgery is the most important factor in keeping the baby's own liver"
+    ],
+    "rows": [
+      17,
+      16,
+      18
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why do newborns go yellow?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "The liver matures late, so it is slow to conjugate and clear bilirubin."
+        },
+        {
+          "row": 7,
+          "short": "Preterm babies are more prone: an immature liver, more bilirubin reabsorbed, less milk and more haemolysis."
+        },
+        {
+          "row": 19,
+          "short": "Early on, breastfeeding jaundice often means the baby isn't getting enough milk."
+        },
+        {
+          "row": 20,
+          "short": "Breast milk jaundice comes later, and is a common reason for it to last."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Newborn jaundice is a common yellowing of a baby's skin and eyes that is usually harmless and gets better without treatment."
+        },
+        {
+          "row": 8,
+          "short": "Physiological jaundice in newborns typically appears on the second day of life, peaks around days 3 to 5 and resolves by the second or third week."
+        }
+      ]
+    },
+    {
+      "h": "When is it not normal?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 12,
+          "short": "In the first day of life, jaundice needs emergency assessment."
+        },
+        {
+          "row": 10,
+          "short": "Neonatal jaundice is considered pathological when it presents within the first 24 hours of life."
+        },
+        {
+          "row": 6,
+          "short": "A raised conjugated bilirubin is always abnormal."
+        },
+        {
+          "row": 4,
+          "short": "Causes include ABO or rhesus haemolysis, polycythaemia, bleeding in the head and inherited enzyme problems."
+        },
+        {
+          "row": 5,
+          "short": "Infection and liver problems cause it too."
+        },
+        {
+          "row": 9,
+          "short": "Physiological jaundice is what you call it once the rest is excluded."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "Jaundice within the first 24 hours of life, or lasting more than two weeks in a term infant, is considered pathological."
+        },
+        {
+          "row": 30,
+          "short": "In low-income and middle-income countries, significant causes of severe neonatal hyperbilirubinaemia include Rh-negative pregnancy, septicaemia, malaria and G6PD deficiency."
+        }
+      ]
+    },
+    {
+      "h": "Which baby needs help immediately?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 13,
+          "short": "One who is very sleepy, not feeding, floppy or stiff, jerking, or has no wet nappies."
+        },
+        {
+          "row": 28,
+          "short": "Lethargy, poor feeding, vomiting, floppiness and seizures can mean bilirubin is affecting the brain."
+        },
+        {
+          "row": 15,
+          "short": "Dark urine or pale, creamy stools need urgent review."
+        },
+        {
+          "row": 14,
+          "short": "The colour can be harder to see on black or brown skin."
+        }
+      ]
+    },
+    {
+      "h": "What do you test?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Measure bilirubin with a blood test, or a light held to the skin."
+        },
+        {
+          "row": 22,
+          "short": "Send total and direct bilirubin, blood groups of mother and baby, a Coombs test, FBC, reticulocytes and albumin."
+        },
+        {
+          "row": 16,
+          "short": "Lasting jaundice with pale stools or a raised conjugated bilirubin: assess promptly for biliary atresia."
+        },
+        {
+          "row": 17,
+          "short": "Look at the stools yourself."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "If treatment is needed, it is usually phototherapy."
+        },
+        {
+          "row": 25,
+          "short": "Light turns bilirubin in the skin into a form that dissolves in water, so it leaves in bile and urine."
+        },
+        {
+          "row": 26,
+          "short": "It can cause rashes, dehydration and electrolyte disturbance."
+        },
+        {
+          "row": 27,
+          "short": "Exchange transfusion is kept for babies at high risk of damage to the brain."
+        },
+        {
+          "row": 18,
+          "short": "In biliary atresia, an early Kasai operation matters most for keeping the baby's own liver."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Encouraging regular feeding, around 8 to 12 times a day, can help babies get better more quickly."
+        }
+      ]
+    },
+    {
+      "h": "What are you trying to prevent?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Kernicterus: very high unconjugated bilirubin may cause permanent brain damage."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Jaundice in babies",
+          "url": "https://www.nhs.uk/conditions/jaundice-newborn/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A jaundiced baby who is very sleepy, floppy, stiff, jerking or not feeding needs emergency care.",
+    "Persistent jaundice with pale stools: assess promptly for biliary atresia.",
+    "Physiological jaundice is a diagnosis of exclusion."
+  ],
+  "remember_rows": [
+    [
+      13
+    ],
+    [
+      16
+    ],
+    [
+      9
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "UK bilirubin treatment threshold charts"
+    },
+    {
+      "t": "When to repeat a bilirubin level"
+    },
+    {
+      "t": "Hearing tests and follow-up after severe jaundice"
+    },
+    {
+      "t": "When immunoglobulin is used in haemolytic disease"
+    }
+  ],
+  "trim": true
+}

@@ -1,0 +1,237 @@
+{
+  "topic": "Measles",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how measles spreads and weakens immune memory, early signs, the rash, oral fluid testing, urgent reporting, supportive care, immunosuppressed people and complications.",
+  "not_covered": "The gaps list exact infectious periods, which contacts need vaccine or immunoglobulin, vitamin A and treatment of measles encephalitis.",
+  "idea": "Measles is one of the most infectious diseases there is, and it wipes out some of the immune memory you already had. Act on suspicion, not on the lab.",
+  "idea_rows": [
+    2,
+    5,
+    14
+  ],
+  "predict": {
+    "q": "Someone with suspected measles walks into the GP surgery. What should happen first?",
+    "opts": [
+      "Seat them in the waiting room until called",
+      "Give antibiotics to prevent complications",
+      "Isolate them promptly"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "A patient with suspected measles who arrives at a GP surgery should be isolated promptly on arrival. Antibiotics are not recommended to prevent complications.",
+    "rows": [
+      16,
+      19
+    ]
+  },
+  "explain": {
+    "q": "Why don't you wait for the lab result when you suspect measles?",
+    "check": [
+      "It is one of the most highly communicable diseases",
+      "It spreads by coughs, sneezes and close contact",
+      "Management often has to rest on a clinical and epidemiological risk assessment"
+    ],
+    "rows": [
+      2,
+      3,
+      14
+    ]
+  },
+  "steps": [
+    {
+      "h": "What makes you suspect it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "High fever, runny nose, cough and red, watery eyes come first."
+        },
+        {
+          "row": 8,
+          "short": "Koplik spots, white spots inside the cheek, can show the diagnosis before the rash."
+        },
+        {
+          "row": 9,
+          "short": "The rash usually starts on the face and upper neck, then spreads to the hands and feet."
+        },
+        {
+          "row": 10,
+          "short": "With weak cellular immunity, such as in HIV, the rash may be late or never come."
+        },
+        {
+          "row": 11,
+          "short": "Scarlet fever can sometimes look similar."
+        },
+        {
+          "row": 28,
+          "short": "It is very unlikely in someone fully immunised, or who has had it before."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "Modified measles is a milder form in people who have had measles or a vaccine before."
+        }
+      ]
+    },
+    {
+      "h": "What do you do on suspicion?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Isolate them promptly on arrival."
+        },
+        {
+          "row": 29,
+          "short": "Measles is an urgent notifiable disease. Phone the health protection team for a suspected case, without waiting for the lab."
+        },
+        {
+          "row": 13,
+          "short": "Confirm it with oral fluid or serum, sent to the reference lab."
+        },
+        {
+          "row": 14,
+          "short": "You often have to act on the story and the risk, before any result."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "A patient with measles should avoid contact with unvaccinated young children, susceptible pregnant women and immunocompromised people until 4 days after the rash starts."
+        },
+        {
+          "row": 15,
+          "short": "Measles is an urgent notifiable disease; by law, any suspicion of a notifiable disease must be reported, and a suspected case of an urgent notifiable disease must be reported by telephone to the local UKHSA health protection team within 24 hours, without waiting for laboratory confirmation of the disease."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 18,
+          "short": "No antiviral. Rest, fluids and something for the fever, and most recover."
+        },
+        {
+          "row": 19,
+          "short": "Antibiotics are not recommended to prevent complications, only for a secondary bacterial infection."
+        },
+        {
+          "row": 20,
+          "short": "Anyone immunosuppressed should be assessed urgently: they may need intravenous immunoglobulin."
+        },
+        {
+          "row": 21,
+          "short": "Protect their contacts too, above all infants and pregnant women."
+        }
+      ]
+    },
+    {
+      "h": "What can it do?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Most common: ear infection, pneumonia, and severe diarrhoea with dehydration."
+        },
+        {
+          "row": 23,
+          "short": "Less common: convulsions and encephalitis."
+        },
+        {
+          "row": 26,
+          "short": "In pregnancy: miscarriage, stillbirth, premature birth or a small baby."
+        },
+        {
+          "row": 24,
+          "short": "SSPE is progressive and relatively rare. It typically appears long after measles, and is almost always fatal."
+        },
+        {
+          "row": 5,
+          "short": "It replaces some immune memory, so they may be more susceptible to germs they have met before."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "Higher risk: a weak immune system, children under 12 months, and pregnant women who are not fully vaccinated or have never had measles."
+        }
+      ]
+    },
+    {
+      "h": "How do you prevent it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 27,
+          "short": "By vaccine: in the UK, MMRV is offered to all young children."
+        },
+        {
+          "row": 25,
+          "short": "Vaccination is the only way to prevent SSPE."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "It spreads through coughs and sneezes, close personal contact, or direct contact with nose or throat secretions."
+        },
+        {
+          "row": 4,
+          "short": "The virus first infects the respiratory tract, then lymphoid tissue, and infected cells carry it into the bloodstream."
+        },
+        {
+          "row": 2,
+          "short": "Measles, a morbillivirus of the paramyxovirus family, is one of the most highly communicable infectious diseases."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Measles",
+          "url": "https://www.nhs.uk/conditions/measles/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Isolate anyone with suspected measles promptly on arrival.",
+    "Ear infection, pneumonia and severe diarrhoea are its most common complications.",
+    "Antibiotics are not recommended to prevent complications."
+  ],
+  "remember_rows": [
+    [
+      16
+    ],
+    [
+      22
+    ],
+    [
+      19
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Exact infectious periods"
+    },
+    {
+      "t": "Which contacts need vaccine and which need immunoglobulin"
+    },
+    {
+      "t": "When vitamin A is given"
+    },
+    {
+      "t": "Treatment of measles encephalitis"
+    }
+  ],
+  "trim": true
+}

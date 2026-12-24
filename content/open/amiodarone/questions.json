@@ -1,0 +1,220 @@
+{
+ "topic": "Amiodarone",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "amio-sba-lung",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 73-year-old man has taken amiodarone for three years for ventricular tachycardia. He has had a dry cough, worsening breathlessness and weight loss for six weeks. He has no fever or leg swelling. An echocardiogram is unchanged, and his chest X-ray shows new shadowing in both lungs.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Withdraw amiodarone and arrange a chest CT",
+     "role": "key",
+     "rows": [
+      10,
+      25,
+      9
+     ]
+    },
+    {
+     "t": "Continue amiodarone and repeat the X-ray later",
+     "role": "do not",
+     "rows": [
+      8,
+      10
+     ],
+     "why": "Pneumonitis can progress to fibrosis; it is usually reversible when the drug is withdrawn early."
+    },
+    {
+     "t": "Continue amiodarone and check thyroid function",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      9
+     ],
+     "why": "Thyroid tests are part of routine checks, but a new cough and breathlessness point to the lungs."
+    },
+    {
+     "t": "Add corticosteroids and continue amiodarone",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "Recovery follows early withdrawal of the drug, with or without corticosteroids."
+    },
+    {
+     "t": "Add a beta-blocker and continue amiodarone",
+     "role": "do not",
+     "rows": [
+      22,
+      10
+     ],
+     "why": "This may cause bradycardia or heart block and leaves the likely cause in place."
+    }
+   ],
+   "idea": "If amiodarone lung toxicity is suspected, CT should be considered and early withdrawal of the drug usually allows recovery."
+  },
+  {
+   "id": "amio-sba-warfarin",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 70-year-old woman takes warfarin for a mechanical heart valve, and her INR has been stable. Her cardiologist starts amiodarone for atrial fibrillation.",
+   "task": "What is the most appropriate plan for her warfarin?",
+   "options": [
+    {
+     "t": "Check INR more often and expect a lower dose",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Check INR more often and expect a higher dose",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "The risk with amiodarone is too much anticoagulation, so the warfarin dose is expected to fall."
+    },
+    {
+     "t": "Keep the same dose and usual INR checks",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Starting amiodarone calls for closer INR monitoring to limit avoidable bleeding."
+    },
+    {
+     "t": "Swap warfarin for apixaban at the usual dose",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Amiodarone can increase DOAC levels too, so this does not avoid the interaction."
+    },
+    {
+     "t": "Stop INR checks once amiodarone has been stopped",
+     "role": "do not",
+     "rows": [
+      4,
+      18
+     ],
+     "why": "The effects of amiodarone are prolonged after it stops, so the interaction can continue."
+    }
+   ],
+   "idea": "Starting amiodarone in someone who takes warfarin should be accompanied by closer INR monitoring and an expected reduction in the warfarin dose."
+  },
+  {
+   "id": "amio-sba-type2",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Lungs and thyroid",
+   "stem": "A 59-year-old man taking amiodarone has two weeks of tremor, sweating and weight loss. TSH is suppressed and free T4 is high. He has never had thyroid disease, his gland feels normal, and investigations show an inflamed thyroid with damaged follicles.",
+   "task": "Which mechanism best explains his thyroid results?",
+   "options": [
+    {
+     "t": "Release of preformed hormone",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Excess synthesis driven by iodine",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "This is type I, commonly in an already abnormal thyroid gland."
+    },
+    {
+     "t": "Reduced synthesis of hormone",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      14
+     ],
+     "why": "Amiodarone can cause hypothyroidism, but his T4 is high."
+    },
+    {
+     "t": "A symptom-free liver reaction",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "Transaminases often rise with amiodarone, but this does not explain a high T4."
+    },
+    {
+     "t": "Reduced clearance by CYP3A4",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      14
+     ],
+     "why": "Amiodarone inhibits CYP3A4 and so raises some drug levels; it does not explain an inflamed gland."
+    }
+   ],
+   "idea": "Type II amiodarone-induced thyrotoxicosis results from thyroiditis that releases preformed hormone."
+  },
+  {
+   "id": "amio-sba-halflife",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 77-year-old woman stopped amiodarone two weeks ago. Today she started bisoprolol, and by evening she is light-headed with a sinus bradycardia of 38 beats per minute. Thyroid function and electrolytes are normal.",
+   "task": "What best explains how amiodarone has contributed?",
+   "options": [
+    {
+     "t": "It has a long half-life and is still acting",
+     "role": "key",
+     "rows": [
+      4,
+      22
+     ]
+    },
+    {
+     "t": "Its withdrawal causes rebound bradycardia",
+     "role": "do not",
+     "rows": [
+      4,
+      15
+     ],
+     "why": "Sinus bradycardia is an effect of the drug itself, which persists after it is stopped."
+    },
+    {
+     "t": "Its iodine content has caused hypothyroidism",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Amiodarone can do this, but her thyroid function is normal."
+    },
+    {
+     "t": "Its lung toxicity has slowed the heart",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Lung toxicity causes cough and breathlessness, which she does not have."
+    },
+    {
+     "t": "Its corneal deposits have caused syncope",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Corneal deposits usually cause no symptoms and do not affect the heart rate."
+    }
+   ],
+   "idea": "Amiodarone has a long half-life, so its effects, including interactions with beta-blockers, continue after it is stopped."
+  }
+ ]
+}

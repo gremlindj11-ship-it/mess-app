@@ -1,0 +1,268 @@
+{
+ "topic": "Perianal abscess",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "paa-sba-drain",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Drain it",
+   "stem": "A 31-year-old man has had worsening pain beside the anus for three days. He is fit and takes no medicines. Temperature is 37.6 °C, pulse 84, BP 130/78 and glucose is 5.1. There is a hot, red, fluctuant 4 cm swelling at the anal verge, with no spreading redness.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Incision and drainage",
+     "role": "key",
+     "rows": [
+      17,
+      20
+     ]
+    },
+    {
+     "t": "Needle aspiration",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "In a randomised study, recurrence was more common after this."
+    },
+    {
+     "t": "Oral antibiotics alone",
+     "role": "do not",
+     "rows": [
+      17,
+      22
+     ],
+     "why": "The abscess needs drainage; antibiotics are added for certain patients."
+    },
+    {
+     "t": "Fistulotomy",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is for an obvious low fistula found during drainage."
+    },
+    {
+     "t": "Loose seton insertion",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is for an obvious fistula that involves sphincter muscle."
+    }
+   ],
+   "idea": "A perianal abscess should be treated with incision and drainage, ideally within a day if there are no high-risk features."
+  },
+  {
+   "id": "paa-sba-diabetic",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Drain it",
+   "stem": "A 66-year-old woman with type 2 diabetes has two days of mild perianal discomfort. Temperature is 37.4 °C, pulse 96 and BP 124/70. There is a small tender swelling beside the anus with only slight redness. Glucose is 19 and ketones are normal.",
+   "task": "What is the best timing for drainage?",
+   "options": [
+    {
+     "t": "As an emergency, without waiting",
+     "role": "key",
+     "rows": [
+      19,
+      8
+     ]
+    },
+    {
+     "t": "Within two weeks, as redness is slight",
+     "role": "do not",
+     "rows": [
+      8,
+      20
+     ],
+     "why": "Symptoms are often absent or reduced in diabetes."
+    },
+    {
+     "t": "After a course of antibiotics has failed",
+     "role": "do not",
+     "rows": [
+      17,
+      22
+     ],
+     "why": "Drainage is the treatment; antibiotics are used after it in some patients."
+    },
+    {
+     "t": "As an outpatient, as the swelling is small",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This can be considered in fit, immunocompetent people."
+    },
+    {
+     "t": "After outpatient MRI shows its full extent",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      19
+     ],
+     "why": "Scans are suggested for atypical or complex disease and she needs emergency drainage."
+    }
+   ],
+   "idea": "In anorectal abscess, diabetes should prompt emergency drainage, and signs are often reduced."
+  },
+  {
+   "id": "paa-sba-seton",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "If there is a fistula",
+   "stem": "A 38-year-old man is having a perianal abscess drained under general anaesthetic. After the pus is released, the surgeon sees an obvious fistula opening. The tract passes through part of the external sphincter. He is continent, and has had no surgery before.",
+   "task": "What should be done about the fistula during this operation?",
+   "options": [
+    {
+     "t": "Place a loose draining seton",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Lay the whole tract open",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "Fistulotomy is suggested only when no sphincter muscle is involved."
+    },
+    {
+     "t": "Leave it, and tell him it will not affect recurrence",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "A fistula increases the risk of abscess recurrence."
+    },
+    {
+     "t": "Probe the cavity for further tracts",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Probing to search for a fistula that is not obvious is not advised."
+    },
+    {
+     "t": "Pack the wound to close the tract",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Packing after drainage is common but its role is unproven."
+    }
+   ],
+   "idea": "In an anorectal abscess with a fistula involving any sphincter muscle, a loose draining seton is suggested."
+  },
+  {
+   "id": "paa-sba-thrombosed",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Pain, swelling and fever",
+   "stem": "A 42-year-old man has two days of constant pain beside the anus, worse on sitting. Temperature is 38.3 °C. There is a warm, tender, fluctuant swelling with redness that fades into the surrounding skin. No blue lump is seen.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Perianal abscess",
+     "role": "key",
+     "rows": [
+      9,
+      6
+     ]
+    },
+    {
+     "t": "Thrombosed external haemorrhoid",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This does not cause fluctuance, diffuse redness, local heat and fever."
+    },
+    {
+     "t": "Anal cancer",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      6
+     ],
+     "why": "This is in the differential, but pain, swelling and fever are typical of an abscess."
+    },
+    {
+     "t": "Supralevator abscess",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      3
+     ],
+     "why": "This is a less common, deeper site; his swelling is at the skin."
+    },
+    {
+     "t": "Fournier's gangrene",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This is a rapidly spreading infection with dead tissue, which he does not have."
+    }
+   ],
+   "idea": "Fluctuance, diffuse redness, local heat and fever point to a perianal abscess, not a thrombosed external haemorrhoid."
+  },
+  {
+   "id": "paa-sba-mri",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Examine, then ask what else",
+   "stem": "A 45-year-old man has four days of deep buttock and lower back pain with fever. He cannot pass urine. The perianal skin looks normal. Digital rectal examination finds a tender, firm area high in the rectum. BP is 126/76 and lactate is normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "CT or MRI of the pelvis",
+     "role": "key",
+     "rows": [
+      14,
+      7
+     ]
+    },
+    {
+     "t": "Needle aspiration through the perianal skin",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This was studied in simple perianal abscess, with more recurrence."
+    },
+    {
+     "t": "Reassurance, as the skin looks normal",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Deeper abscesses may cause pain in the back or buttocks."
+    },
+    {
+     "t": "Outpatient drainage under local anaesthetic",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Outpatient care is considered for a small perianal abscess without systemic signs."
+    },
+    {
+     "t": "Examination for a thrombosed haemorrhoid",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Fever is not a sign of a thrombosed external haemorrhoid."
+    }
+   ],
+   "idea": "When an anorectal abscess presents atypically or a supralevator abscess is suspected, MRI, CT or endosonography is suggested."
+  }
+ ]
+}

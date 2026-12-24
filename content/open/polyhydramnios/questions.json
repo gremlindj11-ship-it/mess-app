@@ -1,0 +1,278 @@
+{
+ "topic": "Polyhydramnios",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "polyh-sba-gdm",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Find the cause, then treat",
+   "stem": "A 34-year-old woman at 30 weeks of pregnancy has a uterus that is larger than expected for dates. Her BMI is 33 kg/m². Ultrasound shows one baby, polyhydramnios and an abdominal circumference above the 95th centile. The fetal anatomy, including the stomach, looks normal. Her blood group is A positive, with no antibodies. She has not been screened for diabetes in this pregnancy.",
+   "task": "Which investigation is most appropriate next?",
+   "options": [
+    {
+     "t": "Oral glucose tolerance test",
+     "role": "key",
+     "rows": [
+      19,
+      7
+     ]
+    },
+    {
+     "t": "Search for ACE inhibitor use",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      19
+     ],
+     "why": "ACE inhibitors can cause too little fluid, not too much."
+    },
+    {
+     "t": "Test for ruptured membranes",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      9
+     ],
+     "why": "This helps when there is too little fluid."
+    },
+    {
+     "t": "Repeat Rh antibody screen",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "She is Rh positive with no antibodies, so another cause is more likely."
+    },
+    {
+     "t": "Fetal renal tract scan",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      10
+     ],
+     "why": "This is the focus when there is too little fluid."
+    }
+   ],
+   "idea": "When polyhydramnios has been diagnosed, screening for gestational diabetes is recommended if it has not already been done."
+  },
+  {
+   "id": "polyh-sba-atresia",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Why there is too much",
+   "stem": "A 28-year-old woman at 32 weeks of pregnancy has marked polyhydramnios. Her glucose tolerance test is normal, and she has no red cell antibodies. The scan shows one baby of normal size with a normal heart, no fluid collections and normal blood flow velocity in the brain. The fetal stomach cannot be seen on repeated scans.",
+   "task": "Which fetal condition is most likely?",
+   "options": [
+    {
+     "t": "Oesophageal atresia",
+     "role": "key",
+     "rows": [
+      5,
+      6
+     ]
+    },
+    {
+     "t": "Renal agenesis",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      4
+     ],
+     "why": "Without kidneys, little urine is made, so there is too little fluid."
+    },
+    {
+     "t": "Severe anaemia",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      20
+     ],
+     "why": "This raises cardiac output, but the heart and brain blood flow are normal and there are no antibodies."
+    },
+    {
+     "t": "Urinary tract obstruction",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      4
+     ],
+     "why": "This stops urine reaching the amniotic sac, so there is too little fluid."
+    },
+    {
+     "t": "Placental insufficiency",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      3
+     ],
+     "why": "This lowers urine production and restricts growth; this baby is of normal size."
+    }
+   ],
+   "idea": "Polyhydramnios can follow impaired fetal swallowing, as in oesophageal atresia."
+  },
+  {
+   "id": "polyh-sba-oligo",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Find the cause, then treat",
+   "stem": "A 30-year-old woman at 29 weeks of pregnancy is found to have oligohydramnios. The baby's kidneys and bladder look normal, and its growth is on the 50th centile. For three days she has noticed that her underwear is damp. She feels well. Her temperature is 36.8°C and blood pressure 112/70 mmHg. She takes no medicines.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Assess for ruptured membranes",
+     "role": "key",
+     "rows": [
+      22,
+      9
+     ]
+    },
+    {
+     "t": "Arrange an amnioreduction",
+     "role": "do not",
+     "rows": [
+      24,
+      3
+     ],
+     "why": "This drains fluid in severe polyhydramnios; she already has too little."
+    },
+    {
+     "t": "Screen for gestational diabetes",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      7
+     ],
+     "why": "This looks for a cause of too much fluid."
+    },
+    {
+     "t": "Reassure and review at term",
+     "role": "do not",
+     "rows": [
+      26,
+      22
+     ],
+     "why": "Oligohydramnios is managed by its cause, and a damp feeling points to one that needs treatment."
+    },
+    {
+     "t": "Review the Coombs test",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      5
+     ],
+     "why": "This looks for fetal anaemia, a cause of too much fluid."
+    }
+   ],
+   "idea": "After oligohydramnios is diagnosed, assessment includes evaluation for rupture of membranes."
+  },
+  {
+   "id": "polyh-sba-ace",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Why there is too little",
+   "stem": "A 37-year-old woman attends for a scan at 24 weeks of pregnancy, having booked late. She has long-standing hypertension and takes ramipril, prescribed before the pregnancy. Blood pressure is 134/82 mmHg, and there is no protein in her urine. The scan shows oligohydramnios. The fetal kidneys and bladder are present, growth is normal, and there is no sign of ruptured membranes.",
+   "task": "What is the most likely cause of the low fluid?",
+   "options": [
+    {
+     "t": "Blood pressure medicine",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Pre-eclampsia",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      11
+     ],
+     "why": "This can cause oligohydramnios, but her blood pressure is controlled and there is no protein in her urine."
+    },
+    {
+     "t": "Fetal growth restriction",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      11
+     ],
+     "why": "This lowers urine production, but the baby's growth is normal."
+    },
+    {
+     "t": "Renal agenesis",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "The fetal kidneys can be seen."
+    },
+    {
+     "t": "Gestational diabetes",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      6
+     ],
+     "why": "This is linked with too much fluid."
+    }
+   ],
+   "idea": "Oligohydramnios can result from maternal use of ACE inhibitors, so a history of these medicines should be sought."
+  },
+  {
+   "id": "polyh-sba-mild",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Birth and complications",
+   "stem": "A 27-year-old woman is 37 weeks pregnant with one baby. Mild polyhydramnios was found at 34 weeks. A detailed scan shows normal anatomy and growth, and her glucose tolerance test is normal. She feels well, and the baby is moving normally and lying head down. She asks how the extra fluid will affect the timing of birth.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Await spontaneous labour at term",
+     "role": "key",
+     "rows": [
+      25,
+      23
+     ]
+    },
+    {
+     "t": "Arrange induction of labour this week",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Mild isolated polyhydramnios should not be considered an indication for induction."
+    },
+    {
+     "t": "Drain the fluid before labour starts",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This is only for significant breathing difficulty and discomfort in severe cases."
+    },
+    {
+     "t": "Plan a caesarean section this week",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Delivery should be allowed to happen spontaneously when the polyhydramnios is mild and isolated."
+    },
+    {
+     "t": "Treat her for gestational diabetes",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      19
+     ],
+     "why": "A cause is treated when one is found; her glucose tolerance test is normal."
+    }
+   ],
+   "idea": "Mild isolated polyhydramnios should not be considered an indication for induction of labour."
+  }
+ ]
+}

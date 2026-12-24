@@ -1,0 +1,227 @@
+{
+ "topic": "Ceftriaxone",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ceft-sba-calcium",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Calcium and allergy",
+   "stem": "A 58-year-old man with severe pneumonia is receiving intravenous Hartmann's solution through his only cannula. The team prescribes intravenous ceftriaxone. He has no drug allergies.",
+   "task": "What is the safest way to give the first dose?",
+   "options": [
+    {
+     "t": "Stop the fluid and flush the line first",
+     "role": "key",
+     "rows": [
+      24,
+      25,
+      27
+     ]
+    },
+    {
+     "t": "Run both through a Y-connector",
+     "role": "do not",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "Hartmann's contains calcium, so the two could precipitate in the line."
+    },
+    {
+     "t": "Add the drug to the bag of fluid",
+     "role": "do not",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "Ceftriaxone must not be mixed with calcium-containing solutions."
+    },
+    {
+     "t": "Run both together through separate cannulas",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "They must not be given at the same time, even through different lines."
+    },
+    {
+     "t": "Change the fluid to Ringer's solution",
+     "role": "do not",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "Ringer's also contains calcium."
+    }
+   ],
+   "idea": "Hartmann's contains calcium, which can precipitate with ceftriaxone, so the two are given one after the other with a flush between them."
+  },
+  {
+   "id": "ceft-sba-neonate",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Newborn babies",
+   "stem": "A 5-day-old baby born at term has suspected Gram-negative meningitis. He is clearly jaundiced. The team wants an injected third-generation cephalosporin.",
+   "task": "Why is cefotaxime preferred to ceftriaxone for him?",
+   "options": [
+    {
+     "t": "Ceftriaxone displaces bilirubin from albumin",
+     "role": "key",
+     "rows": [
+      20,
+      19,
+      21
+     ]
+    },
+    {
+     "t": "Ceftriaxone does not enter the cerebrospinal fluid",
+     "role": "do not",
+     "rows": [
+      7,
+      20
+     ],
+     "why": "It penetrates the cerebrospinal fluid well."
+    },
+    {
+     "t": "Ceftriaxone is cleared only by the kidneys",
+     "role": "do not",
+     "rows": [
+      5,
+      20
+     ],
+     "why": "It is cleared by both the liver and the kidneys."
+    },
+    {
+     "t": "Ceftriaxone has a shorter half-life",
+     "role": "do not",
+     "rows": [
+      4,
+      20
+     ],
+     "why": "Its half-life is longer than that of cefotaxime."
+    },
+    {
+     "t": "Ceftriaxone is inactive against Gram-negative bacteria",
+     "role": "do not",
+     "rows": [
+      6,
+      2
+     ],
+     "why": "It is a broad-spectrum drug used for severe infections, including meningitis."
+    }
+   ],
+   "idea": "By competing with bilirubin for albumin, ceftriaxone raises the risk of bilirubin encephalopathy in jaundiced newborn babies."
+  },
+  {
+   "id": "ceft-sba-biliary",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 9-year-old girl is on day 8 of high-dose intravenous ceftriaxone for a brain abscess. She has new pain in the right upper abdomen and nausea. She has no fever or jaundice. Ultrasound shows new echogenic material in the gallbladder; a scan on admission was normal.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Precipitation of drug with calcium in bile",
+     "role": "key",
+     "rows": [
+      11,
+      13
+     ]
+    },
+    {
+     "t": "Pigment stones from haemolytic anaemia",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      11
+     ],
+     "why": "Haemolysis can happen with ceftriaxone, but she has no jaundice, and drug sludge is the more likely cause of new material within days."
+    },
+    {
+     "t": "Inflammation of the bowel from C. difficile",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      11
+     ],
+     "why": "This causes diarrhoea, not echogenic material in the gallbladder."
+    },
+    {
+     "t": "Allergic reaction to a beta-lactam",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      11
+     ],
+     "why": "This would cause a rash, swelling or wheeze."
+    },
+    {
+     "t": "Spread of the infection to the gallbladder",
+     "role": "do not",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "She has no fever, and the scan fits reversible drug sludge."
+    }
+   ],
+   "idea": "Ceftriaxone-calcium complexes can precipitate in the biliary system, particularly in children having high doses or prolonged treatment."
+  },
+  {
+   "id": "ceft-sba-listeria",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 74-year-old woman with bacterial meningitis is being treated with ceftriaxone alone. The laboratory reports the organism grown from her cerebrospinal fluid.",
+   "task": "Which organism would mean that she needs a different antibiotic?",
+   "options": [
+    {
+     "t": "Listeria monocytogenes",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Streptococcus pneumoniae",
+     "role": "do not",
+     "rows": [
+      7,
+      8
+     ],
+     "why": "Ceftriaxone is commonly used for meningitis; the named gaps are Listeria and enterococci."
+    },
+    {
+     "t": "Neisseria meningitidis",
+     "role": "do not",
+     "rows": [
+      7,
+      8
+     ],
+     "why": "Ceftriaxone is commonly used for meningitis; the named gaps are Listeria and enterococci."
+    },
+    {
+     "t": "Haemophilus influenzae",
+     "role": "do not",
+     "rows": [
+      7,
+      8
+     ],
+     "why": "Ceftriaxone is commonly used for meningitis; the named gaps are Listeria and enterococci."
+    },
+    {
+     "t": "Escherichia coli",
+     "role": "do not",
+     "rows": [
+      2,
+      8
+     ],
+     "why": "Ceftriaxone is a broad-spectrum drug; the named gaps are Listeria and enterococci."
+    }
+   ],
+   "idea": "Ceftriaxone is used in meningitis caused by organisms other than Listeria monocytogenes and enterococci."
+  }
+ ]
+}

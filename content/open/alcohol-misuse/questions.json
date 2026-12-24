@@ -1,0 +1,319 @@
+{
+ "topic": "Alcohol misuse",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "alcohol-sba-dt",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating delirium tremens",
+   "stem": "A 56-year-old man is agitated and disoriented on the third day after admission with a broken wrist. He drinks a bottle of spirits a day. He is sweating, has a coarse tremor and says there are insects on the wall. His temperature is 38.1°C, pulse 128 beats/min and blood pressure 172/98 mmHg. Tests find no other cause of delirium.",
+   "task": "Which medicine is the most appropriate first-line treatment?",
+   "options": [
+    {
+     "t": "Chlordiazepoxide",
+     "role": "key",
+     "rows": [
+      27,
+      16
+     ]
+    },
+    {
+     "t": "Haloperidol",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "It should only be added if adequate benzodiazepine doses fail, and it can lower the seizure threshold."
+    },
+    {
+     "t": "Acamprosate",
+     "role": "elsewhere",
+     "rows": [
+      46
+     ],
+     "why": "This helps prevent relapse after withdrawal; it does not treat delirium tremens."
+    },
+    {
+     "t": "Naltrexone",
+     "role": "elsewhere",
+     "rows": [
+      46,
+      47
+     ],
+     "why": "This helps prevent relapse after withdrawal; it does not treat delirium tremens."
+    },
+    {
+     "t": "Disulfiram",
+     "role": "elsewhere",
+     "rows": [
+      48
+     ],
+     "why": "This deters drinking once withdrawal has been completed."
+    }
+   ],
+   "idea": "In delirium tremens, benzodiazepines in adequate doses should be the first-line treatment, before antipsychotics are considered."
+  },
+  {
+   "id": "alcohol-sba-wernicke",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Wernicke's encephalopathy",
+   "stem": "A 48-year-old woman is brought to the emergency department after two days of increasing confusion. She has alcohol dependence, has eaten little for weeks and is still drinking. She walks with a broad-based, unsteady gait and has abnormal eye movements. She has no tremor or sweating. Blood glucose is normal.",
+   "task": "Which treatment should be given immediately?",
+   "options": [
+    {
+     "t": "Intravenous thiamine",
+     "role": "key",
+     "rows": [
+      36,
+      37
+     ]
+    },
+    {
+     "t": "Oral thiamine",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      42
+     ],
+     "why": "Tablets have a place in prevention, but absorption can be negligible in alcohol dependence with malnutrition."
+    },
+    {
+     "t": "Intravenous magnesium",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "A low level should be corrected so that thiamine can work, but it does not replace thiamine."
+    },
+    {
+     "t": "Oral chlordiazepoxide",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This treats alcohol withdrawal, which she shows no signs of."
+    },
+    {
+     "t": "Oral haloperidol",
+     "role": "do not",
+     "rows": [
+      28,
+      36
+     ],
+     "why": "This is only an add-on in delirium tremens and would not treat thiamine deficiency."
+    }
+   ],
+   "idea": "Wernicke's encephalopathy should be treated as an emergency with immediate intravenous thiamine."
+  },
+  {
+   "id": "alcohol-sba-he",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Other causes of the confusion",
+   "stem": "A 61-year-old man with alcohol-related cirrhosis has become confused over two days. He last drank alcohol two weeks ago. He is jaundiced and has ascites. His speech is slow and slurred, and his outstretched hands flap. Eye movements and gait are normal. He has had no falls or head injury.",
+   "task": "What is the most likely cause of his confusion?",
+   "options": [
+    {
+     "t": "Hepatic encephalopathy",
+     "role": "key",
+     "rows": [
+      31
+     ]
+    },
+    {
+     "t": "Delirium tremens",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      31
+     ],
+     "why": "This is marked by agitation, fever and tachycardia; flapping tremor with jaundice and ascites suggests the liver."
+    },
+    {
+     "t": "Wernicke's encephalopathy",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      31
+     ],
+     "why": "Confusion alone can be Wernicke's, so it must be thought of, but it does not explain a flapping tremor."
+    },
+    {
+     "t": "Korsakoff's syndrome",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      31
+     ],
+     "why": "This is a chronic memory disorder, not two days of confusion with liver signs."
+    },
+    {
+     "t": "Subdural haematoma",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "It should be looked for in delirium, but flapping tremor with liver signs points elsewhere."
+    }
+   ],
+   "idea": "Hepatic encephalopathy can mimic delirium tremens; flapping tremor, slow slurred speech, jaundice and ascites point to it."
+  },
+  {
+   "id": "alcohol-sba-relapse",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "After withdrawal",
+   "stem": "A 52-year-old woman has just completed assisted alcohol withdrawal and wants a medicine to help her stay sober. She has severe alcohol dependence. She takes modified-release morphine every day for pain from a spinal injury. Her kidney and liver function are normal.",
+   "task": "Which medicine is the most appropriate first choice?",
+   "options": [
+    {
+     "t": "Acamprosate",
+     "role": "key",
+     "rows": [
+      46,
+      47
+     ]
+    },
+    {
+     "t": "Naltrexone",
+     "role": "do not",
+     "rows": [
+      47
+     ],
+     "why": "It is also first line, but it blocks opioid receptors and should not be prescribed for people who take opioids."
+    },
+    {
+     "t": "Disulfiram",
+     "role": "elsewhere",
+     "rows": [
+      48
+     ],
+     "why": "This is usually second line."
+    },
+    {
+     "t": "Chlordiazepoxide",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This treats withdrawal, which she has already completed."
+    },
+    {
+     "t": "Haloperidol",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This is only an add-on for disturbed behaviour in delirium tremens."
+    }
+   ],
+   "idea": "Acamprosate and naltrexone are first line for preventing relapse, but naltrexone should not be prescribed for people who take opioids."
+  },
+  {
+   "id": "alcohol-sba-magnesium",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Wernicke's encephalopathy",
+   "stem": "A 50-year-old man with alcohol dependence and long-standing diarrhoea has Wernicke's encephalopathy. After several days of high-dose intravenous thiamine he is still confused, with abnormal eye movements and ataxia. Repeat brain imaging and infection screens show no other cause.",
+   "task": "What best explains the poor response?",
+   "options": [
+    {
+     "t": "Low magnesium",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Low potassium",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is a risk factor for delirium tremens."
+    },
+    {
+     "t": "Poor gut absorption",
+     "role": "elsewhere",
+     "rows": [
+      42
+     ],
+     "why": "This explains why tablets may fail, but his thiamine goes straight into a vein."
+    },
+    {
+     "t": "Excess glutamate",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "This explains the overexcitation of alcohol withdrawal."
+    },
+    {
+     "t": "Blocked aldehyde dehydrogenase",
+     "role": "elsewhere",
+     "rows": [
+      48
+     ],
+     "why": "This is how disulfiram causes a reaction with alcohol."
+    }
+   ],
+   "idea": "Magnesium deficiency can stop thiamine working properly, so people with Wernicke's encephalopathy may not respond until it is corrected."
+  },
+  {
+   "id": "alcohol-sba-setting",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treating withdrawal",
+   "stem": "A 44-year-old man asks his GP for help to stop drinking. He has severe alcohol dependence and drank this morning. The last time he had medical help to stop, he developed delirium tremens. He lives with his supportive partner and has no other illnesses.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Specialist inpatient assisted withdrawal",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Fixed-dose withdrawal at home",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      14
+     ],
+     "why": "This suits many people in the community, but past delirium tremens means inpatient care should be considered."
+    },
+    {
+     "t": "Stopping drinking today with partner support",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "Stopping suddenly can be very dangerous for someone who is dependent on alcohol."
+    },
+    {
+     "t": "Acamprosate now and no withdrawal regimen",
+     "role": "elsewhere",
+     "rows": [
+      46,
+      15
+     ],
+     "why": "Acamprosate helps prevent relapse after withdrawal; benzodiazepines are the standard treatment for withdrawal."
+    },
+    {
+     "t": "Disulfiram now while he is still drinking",
+     "role": "do not",
+     "rows": [
+      48
+     ],
+     "why": "It is for people who have completed withdrawal, and causes a reaction if they drink."
+    }
+   ],
+   "idea": "Specialist inpatient withdrawal should be considered for people who had delirium tremens during a past assisted withdrawal."
+  }
+ ]
+}
