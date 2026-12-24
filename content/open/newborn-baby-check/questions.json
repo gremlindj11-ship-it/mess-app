@@ -1,0 +1,339 @@
+{
+ "topic": "Newborn baby check",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "newborn-check-sba-redreflex",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Eyes",
+   "stem": "A 1-day-old girl has her newborn examination. She was born at term and is feeding well. With an ophthalmoscope, the right pupil glows red. The left pupil shows a dull, partly white reflection. The rest of the examination is normal.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Urgent ophthalmology referral",
+     "role": "key",
+     "rows": [
+      15,
+      12,
+      9
+     ]
+    },
+    {
+     "t": "Repeat eye check by the GP",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      15
+     ],
+     "why": "The GP repeats the examination for all babies, but an abnormal red reflex needs urgent referral now."
+    },
+    {
+     "t": "Reassurance as a normal variant",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "The normal reflex varies with ethnicity, but a white reflex that differs between the eyes is abnormal."
+    },
+    {
+     "t": "Routine eye clinic appointment",
+     "role": "do not",
+     "rows": [
+      9,
+      15
+     ],
+     "why": "Congenital cataract needs rapid referral to prevent lifelong visual impairment."
+    },
+    {
+     "t": "Review by a neonatal consultant",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      15
+     ],
+     "why": "This is the route for a suspected serious heart condition."
+    }
+   ],
+   "idea": "An abnormal red reflex on the NIPE newborn examination needs urgent referral to an ophthalmologist."
+  },
+  {
+   "id": "newborn-check-sba-pulses",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Heart",
+   "stem": "A 2-day-old boy has his newborn examination before going home. He is breathing quickly at rest. His heart sounds are normal with no murmur. The brachial pulses are strong, but the femoral pulses cannot be felt on either side.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Escalate urgently to a paediatric consultant",
+     "role": "key",
+     "rows": [
+      22,
+      16,
+      21
+     ]
+    },
+    {
+     "t": "Discharge him because he has no murmur",
+     "role": "do not",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "Critical congenital heart disease does not always present with a murmur."
+    },
+    {
+     "t": "Arrange a pulse check with the GP",
+     "role": "do not",
+     "rows": [
+      22,
+      5
+     ],
+     "why": "A suspected major heart condition needs urgent escalation, not a later repeat examination."
+    },
+    {
+     "t": "Refer him to a routine cardiology clinic",
+     "role": "do not",
+     "rows": [
+      22,
+      16
+     ],
+     "why": "Absent femoral pulses may suggest coarctation of the aorta, which needs urgent escalation."
+    },
+    {
+     "t": "Discharge him if pulse oximetry is normal",
+     "role": "do not",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "Oximetry is one part of a full diagnostic assessment and does not replace escalation."
+    }
+   ],
+   "idea": "A suspected major or critical heart condition found on the NIPE newborn examination should be urgently escalated to a paediatric or neonatal consultant."
+  },
+  {
+   "id": "newborn-check-sba-breech",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Hips: the examination",
+   "stem": "A 1-day-old girl was in the breech position until 38 weeks, when she was successfully turned. She was then born head first. Her leg lengths are equal, hip abduction is full, and the Barlow and Ortolani manoeuvres are normal.",
+   "task": "What should be arranged for her hips?",
+   "options": [
+    {
+     "t": "Hip ultrasound",
+     "role": "key",
+     "rows": [
+      34,
+      32,
+      27
+     ]
+    },
+    {
+     "t": "Pavlik harness",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      32
+     ],
+     "why": "This is a treatment for hip dysplasia, which has not been shown."
+    },
+    {
+     "t": "GP review alone",
+     "role": "do not",
+     "rows": [
+      32,
+      34
+     ],
+     "why": "A risk factor on its own makes the result screen positive, so she needs a scan."
+    },
+    {
+     "t": "Surgical opinion",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      34
+     ],
+     "why": "Complex surgery may be needed when an unstable hip is missed; none has been found."
+    },
+    {
+     "t": "No further checks",
+     "role": "do not",
+     "rows": [
+      27,
+      32
+     ],
+     "why": "Breech presentation late in pregnancy counts as a risk factor whatever the position at birth."
+    }
+   ],
+   "idea": "A screen positive hip result means an abnormal clinical hip examination, NIPE hip risk factors, or both, and babies with one should have a hip ultrasound."
+  },
+  {
+   "id": "newborn-check-sba-testes",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Testes",
+   "stem": "A term newborn has male-appearing genitalia. On the newborn examination no testis can be felt in the scrotum or groin on either side. The baby is feeding and has normal observations. The parents have been told they have a boy.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Immediate paediatric investigation",
+     "role": "key",
+     "rows": [
+      43
+     ]
+    },
+    {
+     "t": "Review at the infant examination",
+     "role": "elsewhere",
+     "rows": [
+      45,
+      43
+     ],
+     "why": "This suits testes that can be felt but are not in the scrotum, with no hypospadias."
+    },
+    {
+     "t": "Reassurance about natural descent",
+     "role": "elsewhere",
+     "rows": [
+      46,
+      43
+     ],
+     "why": "Testes often descend on their own, but both being impalpable may point to a disorder of sex development."
+    },
+    {
+     "t": "Routine referral for orchidopexy",
+     "role": "elsewhere",
+     "rows": [
+      48,
+      43
+     ],
+     "why": "Surgery may be needed later for undescended testes; the urgent question is the underlying cause."
+    },
+    {
+     "t": "Follow-up for future fertility",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      43
+     ],
+     "why": "Reduced fertility is a later association; a possible disorder of sex development needs immediate investigation."
+    }
+   ],
+   "idea": "Both testes impalpable in a newborn may be associated with a disorder of sex development, including congenital adrenal hyperplasia, which needs immediate investigation and treatment."
+  },
+  {
+   "id": "newborn-check-sba-click",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Hips: the examination",
+   "stem": "A 2-day-old boy has a soft click felt in the left hip during his newborn examination. There is no clunk. Hip abduction is full, leg lengths are equal and his knees are level. He was head down throughout pregnancy, and no relatives have had hip problems. His thigh creases look uneven.",
+   "task": "What is the most appropriate management of his hips?",
+   "options": [
+    {
+     "t": "No hip ultrasound referral",
+     "role": "key",
+     "rows": [
+      36,
+      37,
+      32
+     ]
+    },
+    {
+     "t": "Referral for a hip ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      36
+     ],
+     "why": "This is for a screen positive result; an isolated click does not count as one."
+    },
+    {
+     "t": "Treatment with a Pavlik harness",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      36
+     ],
+     "why": "This treats hip dysplasia, and he has no finding that suggests it."
+    },
+    {
+     "t": "Urgent review for a dislocated hip",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      36
+     ],
+     "why": "A dislocated hip is felt clunking into place on the Ortolani manoeuvre."
+    },
+    {
+     "t": "Referral because of uneven creases",
+     "role": "do not",
+     "rows": [
+      37,
+      36
+     ],
+     "why": "Checking skin creases is not part of the NIPE hip screen and is no longer a screen positive finding."
+    }
+   ],
+   "idea": "Isolated hip clicks with no other relevant findings are not a screen positive result in the NIPE programme and do not need referral for hip ultrasound."
+  },
+  {
+   "id": "newborn-check-sba-murmur",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Murmurs",
+   "stem": "A 2-day-old girl is found to have a heart murmur at her newborn examination. She is pink and feeding well. The examiner listens carefully to decide whether the murmur is likely to be significant.",
+   "task": "Which feature most suggests a significant murmur?",
+   "options": [
+    {
+     "t": "Harsh sound over a wide area",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Soft sound with a short duration",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "Benign murmurs are typically short and soft."
+    },
+    {
+     "t": "Timing confined to systole",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "Benign murmurs are typically systolic."
+    },
+    {
+     "t": "Location at the left sternal border",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "Benign murmurs are typically localised to the left sternal border."
+    },
+    {
+     "t": "Absence of any added sounds",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "Benign murmurs have no added sounds; extra heart sounds are a warning sign."
+    }
+   ],
+   "idea": "Significant murmurs in a newborn are usually loud, heard over a wide area and harsh rather than soft."
+  }
+ ]
+}

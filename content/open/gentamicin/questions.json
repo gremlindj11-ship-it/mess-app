@@ -1,0 +1,230 @@
+{
+ "topic": "Gentamicin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "gent-sba-vestib",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Hearing and balance",
+   "stem": "A 64-year-old woman had 3 weeks of intravenous gentamicin and a beta-lactam for a serious infection. Since going home she has been unsteady, worst in the dark, and her surroundings seem to bounce when she walks. Her hearing is normal. She has no spinning attacks, headache or limb weakness. Head impulse tests are abnormal on both sides.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Vestibular toxicity from gentamicin",
+     "role": "key",
+     "rows": [
+      14,
+      15,
+      17
+     ]
+    },
+    {
+     "t": "Cochlear toxicity from gentamicin",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "This would affect hearing, starting with high frequencies; hers is normal."
+    },
+    {
+     "t": "Neuromuscular blockade from gentamicin",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      14
+     ],
+     "why": "This causes weakness, which she does not have, and she stopped the drug some time ago."
+    },
+    {
+     "t": "Worsening of myasthenia gravis",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      14
+     ],
+     "why": "This would cause muscle weakness that tires with use, not abnormal head impulse tests."
+    },
+    {
+     "t": "Kidney injury from gentamicin",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      14
+     ],
+     "why": "This is a well-known effect, but it does not make the surroundings bounce."
+    }
+   ],
+   "idea": "Gentamicin mainly causes vestibular damage, with balance disturbance and relative sparing of the cochlea."
+  },
+  {
+   "id": "gent-sba-aki",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Kidney damage",
+   "stem": "A 70-year-old man is on day 6 of gentamicin for Gram-negative sepsis. He feels better, his blood pressure has been normal throughout and he is passing plenty of urine. His creatinine has risen from 82 to 190 micromol/L, and his gentamicin level is high. A renal tract ultrasound is normal.",
+   "task": "What best explains the rise in creatinine?",
+   "options": [
+    {
+     "t": "Gentamicin building up in proximal tubular cells",
+     "role": "key",
+     "rows": [
+      11,
+      12
+     ]
+    },
+    {
+     "t": "Gentamicin crystals blocking the collecting ducts",
+     "role": "do not",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Gentamicin injures the tubular cells it builds up in; crystals are not how it harms the kidney."
+    },
+    {
+     "t": "Gentamicin being cleared too quickly by filtration",
+     "role": "do not",
+     "rows": [
+      10,
+      13
+     ],
+     "why": "His clearance is reduced, which is why the level is high."
+    },
+    {
+     "t": "Gentamicin preventing red cells from regenerating",
+     "role": "do not",
+     "rows": [
+      17,
+      11
+     ],
+     "why": "It is inner ear hair cells that cannot regenerate, and this does not affect creatinine."
+    },
+    {
+     "t": "Gentamicin weakening the bladder muscle",
+     "role": "do not",
+     "rows": [
+      18,
+      12
+     ],
+     "why": "Neuromuscular blockade is a separate toxic effect; he is passing plenty of urine and his scan is normal."
+    }
+   ],
+   "idea": "Gentamicin builds up in proximal tubular cells and typically causes non-oliguric renal failure a few days after treatment starts."
+  },
+  {
+   "id": "gent-sba-mito",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who is at risk",
+   "stem": "A 23-year-old woman with cystic fibrosis is being planned for repeated courses of an intravenous aminoglycoside. She is currently well. Her mother and maternal uncle both became deaf in their twenties after antibiotic injections. Her kidney function and hearing are normal.",
+   "task": "What is the most appropriate step before the first planned course?",
+   "options": [
+    {
+     "t": "Arrange testing for a mitochondrial mutation",
+     "role": "key",
+     "rows": [
+      21,
+      20,
+      22
+     ]
+    },
+    {
+     "t": "Rely on blood levels staying within range",
+     "role": "do not",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "Ototoxicity has been reported in people with these mutations even when levels are in range."
+    },
+    {
+     "t": "Rely on her normal hearing test result",
+     "role": "do not",
+     "rows": [
+      20,
+      17
+     ],
+     "why": "Normal hearing now does not remove an inherited risk, and the damage is irreversible."
+    },
+    {
+     "t": "Give the drug with a loop diuretic",
+     "role": "do not",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "Loop diuretics increase the ototoxicity of aminoglycosides."
+    },
+    {
+     "t": "Give the drug in several small daily doses",
+     "role": "do not",
+     "rows": [
+      26,
+      21
+     ],
+     "why": "Once-daily dosing is linked with less nephrotoxicity, and dose timing does not address inherited risk."
+    }
+   ],
+   "idea": "Genetic testing should be considered, particularly in people who need recurrent or long-term aminoglycosides, as long as it does not delay urgent treatment."
+  },
+  {
+   "id": "gent-sba-monitor",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring",
+   "stem": "A 75-year-old woman with a urinary source of sepsis is on day 3 of gentamicin and needs further doses. She is improving. She has mild chronic kidney disease and a normal hearing check.",
+   "task": "Which blood tests are most important for giving further doses safely?",
+   "options": [
+    {
+     "t": "Serum drug level and creatinine",
+     "role": "key",
+     "rows": [
+      24,
+      25,
+      10
+     ]
+    },
+    {
+     "t": "Bilirubin and INR",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      25
+     ],
+     "why": "Hepatic impairment adds to toxicity, but gentamicin is cleared by the kidneys and has a narrow therapeutic window."
+    },
+    {
+     "t": "Full blood count and CRP",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      24
+     ],
+     "why": "These help track the infection but do not show whether the drug is building up."
+    },
+    {
+     "t": "Creatine kinase and calcium",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      24
+     ],
+     "why": "Neuromuscular blockade is a toxic effect, but these tests do not guide dosing."
+    },
+    {
+     "t": "Lactate and glucose",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      24
+     ],
+     "why": "These help assess sepsis, not the safety of the next dose."
+    }
+   ],
+   "idea": "Blood levels and kidney function should be monitored during treatment with aminoglycosides."
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "topic": "Overdose",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "od-sba-stagger",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating paracetamol overdose",
+   "stem": "A 44-year-old woman has had severe toothache for three days. She has been taking two different products that both contain paracetamol, well above the recommended daily amount, and cannot say when she took each one. She feels sick but is alert. Blood tests, including a paracetamol level, have been sent.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Start intravenous acetylcysteine now",
+     "role": "key",
+     "rows": [
+      33,
+      28
+     ]
+    },
+    {
+     "t": "Plot her paracetamol level on the nomogram",
+     "role": "do not",
+     "rows": [
+      33
+     ],
+     "why": "The nomogram should not be used when timing is in doubt or the overdose was staggered."
+    },
+    {
+     "t": "Start acetylcysteine if transaminases rise",
+     "role": "do not",
+     "rows": [
+      24,
+      29
+     ],
+     "why": "Transaminases are usually normal at first, and waiting would lose the best window for treatment."
+    },
+    {
+     "t": "Give oral activated charcoal and observe",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      33
+     ],
+     "why": "Charcoal limits absorption from the gut; it does not treat paracetamol taken over several days."
+    },
+    {
+     "t": "Arrange dental review and send her home",
+     "role": "do not",
+     "rows": [
+      20,
+      33
+     ],
+     "why": "Paracetamol overdose can cause fatal liver damage, so she needs treatment first."
+    }
+   ],
+   "idea": "When a paracetamol overdose was staggered, acetylcysteine should be given without delay, and the nomogram should not be used."
+  },
+  {
+   "id": "od-sba-naloxone",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Opioids",
+   "stem": "A 73-year-old man takes modified-release morphine for cancer pain and started pregabalin last week. He is brought in very drowsy with small pupils. Respiratory rate is 6/min and oxygen saturation is 84% on air. Glucose is normal. His airway is open and he is being ventilated with a bag and mask.",
+   "task": "What is the most appropriate medicine to give next?",
+   "options": [
+    {
+     "t": "Naloxone in titrated intravenous doses",
+     "role": "key",
+     "rows": [
+      41,
+      39
+     ]
+    },
+    {
+     "t": "Naloxone as one large dose to wake him fully",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "The aim is to reverse the overdose while keeping acute withdrawal symptoms to a minimum."
+    },
+    {
+     "t": "Flumazenil in titrated intravenous doses",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      38
+     ],
+     "why": "Flumazenil does not reverse opioids, and it can provoke seizures in some mixed overdoses."
+    },
+    {
+     "t": "Activated charcoal by nasogastric tube",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "It is not given to a patient with a reduced conscious level who is not intubated."
+    },
+    {
+     "t": "Acetylcysteine by intravenous infusion",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      38
+     ],
+     "why": "This is the antidote for paracetamol; his small pupils and slow breathing point to an opioid."
+    }
+   ],
+   "idea": "In the emergency department, intravenous naloxone is titrated to reverse the overdose while keeping acute withdrawal symptoms to a minimum."
+  },
+  {
+   "id": "od-sba-resedate",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Opioids",
+   "stem": "A 35-year-old man was found unconscious after using heroin. He woke within minutes of naloxone and was talking normally. An hour and a half later, with no further drug use, he is hard to rouse, his pupils are pinpoint and his respiratory rate is 7/min. Glucose is normal.",
+   "task": "What best explains the change?",
+   "options": [
+    {
+     "t": "The effect of naloxone has worn off",
+     "role": "key",
+     "rows": [
+      54,
+      40
+     ]
+    },
+    {
+     "t": "He is having acute opioid withdrawal",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      38
+     ],
+     "why": "Withdrawal can follow naloxone, but pinpoint pupils and slow breathing are signs of opioid effect."
+    },
+    {
+     "t": "He has had a delayed reaction to naloxone",
+     "role": "do not",
+     "rows": [
+      40,
+      54
+     ],
+     "why": "Naloxone blocks opioid receptors and reverses sedation; it does not cause this picture."
+    },
+    {
+     "t": "He has developed a metabolic acidosis",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      38
+     ],
+     "why": "Acidosis is a feature of salicylate toxicity, and it would not explain pinpoint pupils."
+    },
+    {
+     "t": "He has cerebral depression from cocaine",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      38
+     ],
+     "why": "Cocaine is linked with dilated pupils; his are pinpoint."
+    }
+   ],
+   "idea": "After naloxone, a patient may wake and then fall back into respiratory depression, because naloxone has a short half-life."
+  },
+  {
+   "id": "od-sba-salicylate",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Salicylates",
+   "stem": "A 29-year-old woman attends after an overdose but does not want to say what she took. She is vomiting, sweating and restless, and reports ringing in her ears. Respiratory rate is 32/min and her pupils are normal. A blood gas shows a raised anion gap metabolic acidosis with a low carbon dioxide and a pH of 7.44.",
+   "task": "Which substance is the most likely cause?",
+   "options": [
+    {
+     "t": "Salicylate",
+     "role": "key",
+     "rows": [
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "t": "Paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "Early symptoms are non-specific; ringing in the ears and fast breathing are not typical."
+    },
+    {
+     "t": "Codeine",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "Opioids cause small pupils and slow or shallow breathing."
+    },
+    {
+     "t": "Digoxin",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "The recognised clue is a long PR interval, not a mixed acid-base picture."
+    },
+    {
+     "t": "Amphetamine",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This is linked with dilated pupils, and it does not explain ringing in the ears."
+    }
+   ],
+   "idea": "Salicylate toxicity classically produces a mixed anion gap metabolic acidosis with respiratory alkalosis."
+  },
+  {
+   "id": "od-sba-reaction",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treating paracetamol overdose",
+   "stem": "A 24-year-old man presents six hours after a paracetamol overdose. His timed plasma level is above the treatment line. His notes say that he had flushing and wheeze during an acetylcysteine infusion two years ago, which settled when the infusion was paused. He is well and has no asthma.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Give acetylcysteine and monitor him closely",
+     "role": "key",
+     "rows": [
+      34,
+      35,
+      31
+     ]
+    },
+    {
+     "t": "Withhold acetylcysteine and repeat the level",
+     "role": "do not",
+     "rows": [
+      34,
+      29
+     ],
+     "why": "The benefits outweigh the risks, and the antidote works best when given early."
+    },
+    {
+     "t": "Give activated charcoal instead of acetylcysteine",
+     "role": "do not",
+     "rows": [
+      12,
+      34
+     ],
+     "why": "Charcoal limits absorption; it does not replace the antidote."
+    },
+    {
+     "t": "Wait and treat only if liver tests become raised",
+     "role": "do not",
+     "rows": [
+      24,
+      29
+     ],
+     "why": "Transaminases are usually normal at first, so waiting would delay treatment."
+    },
+    {
+     "t": "Refer him now for a liver transplant assessment",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is for liver injury that keeps getting worse despite acetylcysteine."
+    }
+   ],
+   "idea": "A patient who has reacted to acetylcysteine before should still receive it, because the benefits outweigh the risks."
+  },
+  {
+   "id": "od-sba-ecg",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Clues to the cause",
+   "stem": "A 52-year-old woman is found drowsy at home beside several empty medicine packets that cannot be read. In the emergency department she has a short seizure. Her pupils are widely dilated and pulse is 128/min. The ECG monitor shows a widened QRS complex with a normal PR interval.",
+   "task": "Which type of medicine is most likely to be responsible?",
+   "options": [
+    {
+     "t": "Antidepressant",
+     "role": "key",
+     "rows": [
+      16,
+      8
+     ]
+    },
+    {
+     "t": "Cardiac glycoside",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Digoxin overdose is linked with a long PR interval; hers is normal."
+    },
+    {
+     "t": "Strong opioid",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      38
+     ],
+     "why": "Opioids cause small pupils and slow or shallow breathing."
+    },
+    {
+     "t": "Simple analgesic",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Paracetamol causes non-specific symptoms at first, not a widened QRS complex."
+    },
+    {
+     "t": "Organophosphate",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This is linked with pinpoint pupils; hers are dilated."
+    }
+   ],
+   "idea": "In significant poisoning, continuous ECG monitoring can show a widened QRS complex in antidepressant overdose."
+  }
+ ]
+}

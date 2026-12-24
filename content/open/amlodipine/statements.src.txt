@@ -1,0 +1,24 @@
+# Amlodipine: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-amlodipine-about, pmc10722273, pmc11665365.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | mechanism | always | core | nhs-amlodipine-about | b5+b6 | Amlodipine, a calcium channel blocker, | relaxes and widens | blood vessels, which makes it easier for blood to pump around the body.
+2p,14p | mechanism | always | core | pmc10722273 | b72.s1 | Calcium channel blockers | are grouped into | dihydropyridines, such as amlodipine, and non-dihydropyridines, which are verapamil and diltiazem.
+1p,2p,14p | mechanism | always | core | pmc10722273 | b72.s3-s4 | By blocking L-type calcium channels, calcium channel blockers reduce calcium entry into cells; dihydropyridines | mainly cause | vessel relaxation and vasodilation, whereas non-dihydropyridines slow cardiac conduction and contraction.
+3 | indications | always | core | nhs-amlodipine-about | b2+b3+b4 | Amlodipine | is used to | lower high blood pressure, reducing the risk of heart attacks and stroke, and to prevent angina attacks in people with angina.
+4 | side effects | some | core | nhs-amlodipine-about | b20+b21+b22+b23+b24+b25+b26+b27 | Common side effects of amlodipine | include | swelling of the ankles, feet and legs, headaches, dizziness, sleepiness, a fast heartbeat or palpitations, flushing, abdominal pain, nausea, constipation or diarrhoea, and fatigue.
+4p,16 | side effects | may | core | pmc10722273 | b72.s5 | Dihydropyridine calcium channel blockers | are generally well tolerated but may cause | flushing, excessive hypotension, peripheral oedema and reflex tachycardia.
+10 | side effects | some | core | nhs-amlodipine-about | b19 | Some side effects of amlodipine | should ease | after a week or so as the body gets used to it, but others can last longer.
+5 | side effects | rarely | core | nhs-amlodipine-about | b31+b32+b33+b34+b35 | Serious side effects of amlodipine | are rare but include | anaphylaxis, acute pancreatitis with sudden, severe abdominal pain, and Stevens-Johnson syndrome.
+6 | cautions | may | core | nhs-amlodipine-about | b41+b42+b43+b44+b45+b46+b47 | Amlodipine | may not be suitable for people with | a past allergic reaction or serious side effect from it or a similar medicine, low blood pressure, heart failure, a recent heart attack, or heart valve disease such as narrowed valves.
+7p | cautions | usually | core | nhs-amlodipine-about | b51+b52.s1 | Amlodipine | is not usually recommended during | pregnancy because similar, safer medicines exist, but it may be used if they do not work and treatment is important.
+7p | cautions | usually | core | nhs-amlodipine-about | b49.s2 | Amlodipine | is not usually used | during breastfeeding.
+8p | interactions | may | core | nhs-amlodipine-about | b54+b55+b56 | Simvastatin, a type of statin, | may not mix well with | amlodipine.
+8p | interactions | may | core | nhs-amlodipine-about | b54+b55+b57+b58+b59+b60+b61 | Medicines that may not mix well with amlodipine | include | some antibiotics, such as rifampicin; other blood pressure medicines; some medicines to treat fungal infections, such as fluconazole; some medicines to treat HIV; and medicines that change how the immune system works (immunosuppressants), such as ciclosporin or tacrolimus.
+9p,15 | interactions | do not | core | nhs-amlodipine-about | b64 | People taking amlodipine | should not have | grapefruit or grapefruit juice, because it can increase the chance of side effects.
+9p | interactions | may | core | nhs-amlodipine-about | b65 | Alcohol | can increase | the risk of low blood pressure in a person taking amlodipine, so intake should be limited.
+11p | management | usually | core | nhs-amlodipine-about | b8 | Amlodipine | is usually taken | at the same time every day, before or after eating or drinking.
+11p | cautions | do not | core | nhs-amlodipine-about | b28 | People who feel dizzy or sleepy after taking amlodipine | should not | drive, ride a bike or use machinery until these symptoms have gone.
+12 | side effects | may | core | nhs-amlodipine-about | b14 | An extra dose of amlodipine | can be | dangerous.
+13 | management | do not | core | nhs-amlodipine-about | b11 | Amlodipine | should not be stopped | unless a doctor advises it, because stopping suddenly can be dangerous.
+10p | side effects | usually | extension | pmc11665365 | b35.s2+b35.s4 | Calcium channel blockers, ACE inhibitors and angiotensin receptor blockers | were not associated with | an increased risk of orthostatic hypotension in a systematic review and meta-analysis of drug-induced orthostatic hypotension.

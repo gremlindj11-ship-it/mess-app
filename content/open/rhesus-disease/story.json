@@ -1,0 +1,175 @@
+{
+  "topic": "Rhesus disease",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers sensitisation, harm to the fetus and newborn, blood group and fetal testing, anti-D prophylaxis, and treatment before and after birth.",
+  "not_covered": "The gaps list anti-D doses, antibody levels that prompt referral and bilirubin treatment lines.",
+  "idea": "An RhD-negative mother can become sensitised by an RhD-positive baby, so anti-D is given before antibodies form; it does not work afterwards.",
+  "idea_rows": [
+    3,
+    17,
+    23
+  ],
+  "steps": [
+    {
+      "h": "Primed the first time",
+      "bridge": "Rhesus disease starts when a mother makes antibodies against her baby's red cells.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Fetal RhD-positive cells in the maternal circulation can cause an RhD-negative mother to produce anti-D antibodies."
+        },
+        {
+          "row": 6,
+          "short": "This can happen at any time during the pregnancy, but is most common in the third trimester and during childbirth."
+        },
+        {
+          "row": 5,
+          "short": "It does not usually affect that pregnancy, but in a later pregnancy with an RhD-positive fetus, anti-D antibodies may cross the placenta."
+        },
+        {
+          "row": 7,
+          "short": "She might have antibodies if she has come into contact with D positive blood before, for example during a blood transfusion."
+        }
+      ]
+    },
+    {
+      "h": "Harm to the next baby",
+      "bridge": "In rhesus disease, the mother's antibodies attack the baby's red cells.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 4,
+          "short": "IgG antibodies are actively transported across the placenta and can cause fetal haemolysis and anaemia."
+        },
+        {
+          "row": 8,
+          "short": "When untreated, progressive fetal anaemia results in hydrops fetalis and ultimately fetal demise."
+        },
+        {
+          "row": 9,
+          "short": "Persistent haemolysis causes neonatal anaemia and hyperbilirubinaemia, which, when untreated, ultimately leads to kernicterus."
+        },
+        {
+          "row": 11,
+          "short": "Symptoms of anaemia include pale skin, breathing more quickly than usual, being sleepy and not feeding as well as usual."
+        },
+        {
+          "row": 12,
+          "short": "On brown or black skin, jaundice is easier to see on the palms of the hands or soles of the feet."
+        }
+      ]
+    },
+    {
+      "h": "Find the risk early",
+      "bridge": "Haemolytic disease is screened for in every pregnancy.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 13,
+          "short": "A blood test is offered at the first antenatal appointment. If the mother is D negative, the baby's type is tested from her blood."
+        },
+        {
+          "row": 14,
+          "short": "This test detects cell-free fetal DNA in the mother's plasma."
+        },
+        {
+          "row": 15,
+          "short": "If mother and baby are both D negative, there is no risk of haemolytic disease of the fetus and newborn."
+        },
+        {
+          "row": 16,
+          "short": "Rh haemolytic disease can be detected in Rh D-positive mothers; ABO incompatibility and other non-D antibodies are significant causes."
+        }
+      ]
+    },
+    {
+      "h": "Stop her being primed",
+      "bridge": "Anti-D stops an RhD-negative woman from making antibodies.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Offer it to a D-negative woman carrying a D-positive baby."
+        },
+        {
+          "row": 18,
+          "short": "It is recommended routinely, and after events that could cause sensitisation."
+        },
+        {
+          "row": 20,
+          "short": "An RhD-negative woman is given it after surgery for ectopic pregnancy."
+        },
+        {
+          "row": 22,
+          "short": "Postnatal prophylaxis does not prevent antenatal sensitisation."
+        },
+        {
+          "row": 23,
+          "short": "Anti-D injections will not work if she already has antibodies and her baby is D positive."
+        }
+      ]
+    },
+    {
+      "h": "When antibodies are there",
+      "bridge": "A sensitised mother with a D-positive baby needs closer care.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Extra scans and blood tests will be offered to help monitor the baby."
+        },
+        {
+          "row": 25,
+          "short": "Before birth, treatment still relies mainly on intrauterine transfusion, often repeated, with risks for mother and fetus."
+        },
+        {
+          "row": 26,
+          "short": "If the baby develops anaemia later on in the pregnancy, a C-section may be needed before the due date."
+        },
+        {
+          "row": 27,
+          "short": "After birth, intensive phototherapy and exchange transfusion prevent permanent harm from severe hyperbilirubinaemia."
+        },
+        {
+          "row": 29,
+          "short": "A negative DAT does not rule out haemolytic disease; DAT alone is not a reliable marker, particularly with ABO incompatibility."
+        },
+        {
+          "row": 28,
+          "short": "Haemoglobin and reticulocytes may be monitored throughout the first 3 months of life, and anaemia may be treated with transfusion if needed."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Haemolytic disease of the fetus and newborn",
+          "url": "https://www.nhs.uk/conditions/rhesus-disease/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Sensitisation harms a later RhD-positive baby more than the present one.",
+    "Anti-D prevents antibodies from forming but does not work once they are there.",
+    "Untreated haemolysis can cause hydrops before birth and kernicterus after it."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The dose of anti-D and how the size of a bleed is measured"
+    },
+    {
+      "t": "The antibody level that prompts referral to fetal medicine"
+    },
+    {
+      "t": "The bilirubin levels at which phototherapy or exchange transfusion starts"
+    }
+  ]
+}

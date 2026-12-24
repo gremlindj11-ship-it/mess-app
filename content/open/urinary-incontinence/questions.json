@@ -1,0 +1,280 @@
+{
+ "topic": "Urinary incontinence",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ui-sba-stress",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First treatment",
+   "stem": "A 44-year-old woman leaks urine when she runs, laughs or lifts her toddler. She has no urgency and does not get up at night to pass urine. She has had two vaginal births. Leaking is seen when she coughs during examination, and there is no prolapse. Urine dipstick is normal. She has not tried any treatment.",
+   "task": "What is the most appropriate first treatment?",
+   "options": [
+    {
+     "t": "Pelvic floor training",
+     "role": "key",
+     "rows": [
+      17,
+      2
+     ]
+    },
+    {
+     "t": "Oxybutynin tablets",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      3
+     ],
+     "why": "This may be prescribed for urge incontinence when bladder training does not work, and she has no urgency."
+    },
+    {
+     "t": "Duloxetine tablets",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      17
+     ],
+     "why": "This may help people who are unsuitable for surgery or want to avoid it, after conservative treatment."
+    },
+    {
+     "t": "Sling surgery",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      17
+     ],
+     "why": "Surgery is usually considered when lifestyle changes and exercises have not helped enough."
+    },
+    {
+     "t": "Intermittent catheters",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      5
+     ],
+     "why": "These manage overflow incontinence, and she has no signs of a bladder that cannot empty."
+    }
+   ],
+   "idea": "Conservative treatments, including pelvic floor muscle training, are tried first in urinary incontinence."
+  },
+  {
+   "id": "ui-sba-older",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Medicines for urge",
+   "stem": "An 82-year-old woman with mild Alzheimer's disease often has a sudden need to urinate and leaks before she reaches the toilet. Bladder training has not helped. Urine dipstick and residual volume are normal. Her blood pressure is 128/74 mmHg. She has chronic constipation. Her daughter asks about medicines.",
+   "task": "What is the most appropriate medicine to offer?",
+   "options": [
+    {
+     "t": "Mirabegron",
+     "role": "key",
+     "rows": [
+      26,
+      25
+     ]
+    },
+    {
+     "t": "Oxybutynin",
+     "role": "do not",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "Antimuscarinics may cause neurological side effects, especially in older people, and can cause constipation."
+    },
+    {
+     "t": "Tolterodine",
+     "role": "do not",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "This is also an antimuscarinic, and can cause constipation."
+    },
+    {
+     "t": "Duloxetine",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      3
+     ],
+     "why": "This is an option in stress incontinence, and her leaks follow urgency."
+    },
+    {
+     "t": "Furosemide",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Diuretics are among the medicines that can cause incontinence."
+    }
+   ],
+   "idea": "In overactive bladder, beta-3 agonists such as mirabegron are preferred for people at risk of cognitive side effects from anticholinergics."
+  },
+  {
+   "id": "ui-sba-overflow",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First tests",
+   "stem": "A 76-year-old man has leaked small amounts of urine day and night for two months. He passes trickles often and never feels empty. He has no pain or burning. His legs feel strong and his sensation is normal. Rectal examination shows a smooth, enlarged prostate, and urine dipstick is clear.",
+   "task": "Which investigation should be done first?",
+   "options": [
+    {
+     "t": "Bladder ultrasound after he urinates",
+     "role": "key",
+     "rows": [
+      15,
+      5
+     ]
+    },
+    {
+     "t": "Bladder pressure and flow testing",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "These tests may follow if the cause stays unclear; suspected overflow is checked with a residual urine test."
+    },
+    {
+     "t": "Cough test during examination",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      5
+     ],
+     "why": "Leaking on coughing points to stress incontinence, not a bladder that cannot empty."
+    },
+    {
+     "t": "Urine culture for bacteria",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      5
+     ],
+     "why": "This is for suspected infection; he has no pain or burning and a clear dipstick."
+    },
+    {
+     "t": "A bladder diary for several weeks",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      15
+     ],
+     "why": "A diary may help, but it does not show how much urine is left in his bladder."
+    }
+   ],
+   "idea": "When overflow incontinence is suspected, residual urine may be measured, usually with an ultrasound scan of the bladder after urinating."
+  },
+  {
+   "id": "ui-sba-urge",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medicines for urge",
+   "stem": "A 58-year-old woman has had urgency for a year and often leaks on the way to the toilet. She has cut out caffeine and completed a supervised bladder training course, with little benefit. Examination, urine dipstick and residual volume are normal. She has no memory problems, glaucoma or constipation. Her blood pressure is 186/112 mmHg, and she takes no medicines.",
+   "task": "What is the most appropriate medicine to add for her bladder symptoms?",
+   "options": [
+    {
+     "t": "Tolterodine",
+     "role": "key",
+     "rows": [
+      22,
+      28
+     ]
+    },
+    {
+     "t": "Mirabegron",
+     "role": "do not",
+     "rows": [
+      28,
+      25
+     ],
+     "why": "This is contraindicated in severe uncontrolled hypertension."
+    },
+    {
+     "t": "Duloxetine",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      3
+     ],
+     "why": "This may help in stress incontinence, and her leaks follow urgency."
+    },
+    {
+     "t": "Ramipril",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "This may be needed for her blood pressure, but ACE inhibitors can add to incontinence and do not treat it."
+    },
+    {
+     "t": "Botulinum toxin A",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      22
+     ],
+     "why": "Bladder injections are a procedure, and she has not yet tried a medicine by mouth."
+    }
+   ],
+   "idea": "If bladder training does not work for urge incontinence, a GP may prescribe an antimuscarinic such as tolterodine."
+  },
+  {
+   "id": "ui-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Types and causes",
+   "stem": "A 63-year-old woman gets a sudden, intense need to urinate when she hears running water, and leaks within seconds. She does not leak when she coughs or lifts. She has no pain and no neurological disease. Urine dipstick is clear and her residual volume is low.",
+   "task": "Which process best explains her symptoms?",
+   "options": [
+    {
+     "t": "Overactivity of the detrusor muscle",
+     "role": "key",
+     "rows": [
+      7,
+      3
+     ]
+    },
+    {
+     "t": "Weakness of the urethral sphincter",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      2
+     ],
+     "why": "This usually causes stress incontinence, with leaks on coughing or lifting."
+    },
+    {
+     "t": "Damage to the pelvic floor muscles",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      2
+     ],
+     "why": "This usually causes stress incontinence, with leaks on coughing or lifting."
+    },
+    {
+     "t": "Blockage of the bladder outlet",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      5
+     ],
+     "why": "This causes overflow, with a bladder that does not empty fully."
+    },
+    {
+     "t": "A fistula between bladder and vagina",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      3
+     ],
+     "why": "This may cause total incontinence, not leaks that follow sudden urgency."
+    }
+   ],
+   "idea": "Urge incontinence is usually caused by overactivity of the detrusor muscles."
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+# Measles: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: gov-measles-case-management, gov-measles-factsheet, gov-notifiable-diseases, gov-schools-a-to-z, nhs-measles, pmc11808179, pmc9147347.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | pathophysiology | always | core | gov-measles-factsheet | b1+b3.s1 | Measles, a morbillivirus of the paramyxovirus family, | is | one of the most highly communicable infectious diseases.
+1p | risk factors | always | core | gov-measles-factsheet | b2 | Measles | spreads through | coughs and sneezes, close personal contact, or direct contact with infected nose or throat secretions.
+2 | mechanism | always | core | pmc9147347 | b14.s2-s3 | The measles virus | first infects | the respiratory tract (lung macrophages, lymphocytes and dendritic cells), then moves to lymphoid tissue and is spread into the bloodstream by infected lymphocytes, endothelial cells and epithelial cells.
+3p,20 | mechanism | may | core | pmc9147347 | b29.s3-s4 | Measles infection | causes immune amnesia by | replacing existing memory cells with measles-specific lymphocytes, which may make a person more susceptible to germs met before.
+4 | risk factors | may | core | gov-schools-a-to-z | b473+b474+b475+b476 | People at higher risk of complications from measles | include | people with a weak immune system (immunocompromised people), pregnant women who have not been fully vaccinated against measles or who have never had measles, and children under 12 months.
+5p | clinical features | always | core | gov-measles-factsheet | b6+b7+b8+b9+b10+b11 | The earliest signs of measles | include | high fever, runny nose, cough, red watery eyes and Koplik spots inside the mouth.
+5p | clinical features | may | core | pmc9147347 | b34.s1+b34.s3 | In measles, Koplik spots (white lesions on the buccal mucosa) | can show the diagnosis | before the rash appears.
+6p | clinical features | usually | core | gov-measles-factsheet | b6+b12.s1-s2 | The measles rash | appears after several days, usually on | the face and upper neck, and spreads to reach the hands and feet.
+6p,19 | clinical features | may | core | pmc9147347 | b34.s7 | In people with weak cellular immunity, such as in HIV, measles | may cause | no rash or a delayed rash.
+7 | differential | sometimes | core | gov-schools-a-to-z | b738.s1 | The rash of scarlet fever | can sometimes be confused with | the rash of measles.
+8 | differential | always | core | pmc9147347 | b16.s1 | Modified measles | is | a milder form seen in people who have had measles or a measles vaccine before.
+9 | investigations | always | core | gov-measles-factsheet | b13 | Measles | is confirmed by | testing oral fluid (saliva) or serum at the reference laboratory, and viral RNA can also be found in samples in acute cases.
+9p,10p | management | often | core | gov-measles-factsheet | b17.s2 | Suspected measles should be confirmed by testing, ideally of oral fluid, but management | often has to rest on | a clinical and epidemiological risk assessment.
+10p,18 | management | must | core | gov-notifiable-diseases | b3.s1+b5+b6+b33 | Any suspected case of measles, an urgent notifiable disease, | must be reported | by telephone to the local UKHSA health protection team within 24 hours, by law, without waiting for laboratory confirmation of the disease.
+10p | management | should | core | gov-measles-case-management | b18+b19 | A patient with suspected measles who arrives at a GP surgery | should be | isolated promptly on arrival.
+10p | management | should | core | gov-measles-factsheet | b15 | A patient with measles | should avoid contact with unvaccinated young children, susceptible pregnant women and immunocompromised people | until 4 days after the rash starts.
+11p | management | most | core | gov-measles-factsheet | b16 | Uncomplicated measles | has | no specific antiviral treatment, and most patients recover with rest, fluids and antipyretics.
+11p | management | should | core | pmc9147347 | b38.s1-s2 | In measles, antibiotics | are not recommended to | prevent complications, but can be given for secondary bacterial infection.
+12 | management | should | core | gov-measles-factsheet | b18.s1 | Immunosuppressed people with measles | should be | assessed urgently, as they may need admission for intravenous immunoglobulin.
+13 | management | may | core | gov-measles-factsheet | b18 | In measles, immunosuppressed individuals should be urgently assessed and may require admission to hospital for intravenous immunoglobulin; active measures | may also be required to protect | other vulnerable contacts, such as infants and pregnant women.
+14 | complications | most | core | gov-measles-factsheet | b14.s1 | The most common complications of measles | are | otitis media, pneumonia, and severe diarrhoea with dehydration.
+15p | complications | sometimes | core | gov-measles-factsheet | b14.s1-s2 | Less common complications of measles | include | convulsions and encephalitis.
+15p | complications | rarely | core | pmc11808179 | b1.s1-s2+b3.s3-s5 | Subacute sclerosing panencephalitis (SSPE) | is | a progressive and relatively rare neurological complication of measles, a chronic disease of the central nervous system that causes encephalitis, leading to demyelination of neurons in the brain; it typically presents 10 years following exposure to measles, has four stages ranging from general personality changes to coma, and almost always results in a vegetative state followed by death.
+15p,17p | prevention | always | core | pmc11808179 | b1.s1+b4.s1 | The only prevention for subacute sclerosing panencephalitis after measles | is | vaccination.
+16 | complications | may | core | nhs-measles | b54+b55+b56+b57+b58 | Measles in pregnancy | can cause | miscarriage, stillbirth, premature birth or a low birthweight.
+17p | prevention | always | core | nhs-measles | b70.s1+b71.s1 | The MMRV and MMR vaccines | can prevent | measles, and the MMRV vaccine is offered to all young children in the UK.
+17p | differential | rarely | core | gov-measles-case-management | b7 | Measles | is very unlikely in | people who are fully immunised or have had it before.
