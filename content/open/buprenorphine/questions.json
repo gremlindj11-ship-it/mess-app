@@ -1,0 +1,211 @@
+{
+ "topic": "Buprenorphine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bupr-sba-patch",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 79-year-old woman has worn the same strength of buprenorphine patch for a year for spinal pain. She has had pneumonia and a temperature of 39.4°C since yesterday. Today she is very drowsy, with small pupils and slow breathing. Her medicines have not changed.",
+   "task": "What best explains her drowsiness?",
+   "options": [
+    {
+     "t": "More drug released from the patch",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Withdrawal from the patch",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Withdrawal causes agitation and anxiety after stopping, not drowsiness."
+    },
+    {
+     "t": "Displacement of another opioid",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "She takes no other opioid for buprenorphine to displace."
+    },
+    {
+     "t": "Faster breakdown by the liver",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "An inducer such as rifampicin might do this, and it would lower the effect."
+    },
+    {
+     "t": "Anaphylaxis to the patch",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This causes swelling, rash and difficulty breathing, not small pupils."
+    }
+   ],
+   "idea": "Fever can release too much buprenorphine from a patch, which can cause an overdose."
+  },
+  {
+   "id": "bupr-sba-precip",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 38-year-old man who uses fentanyl daily asks for treatment for his dependence. He is given a first sublingual tablet three hours after his last use. Within an hour he is sweating, vomiting and restless, with large pupils. He is breathing normally.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Precipitated opioid withdrawal",
+     "role": "key",
+     "rows": [
+      8,
+      7
+     ]
+    },
+    {
+     "t": "Buprenorphine overdose",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      10
+     ],
+     "why": "This would slow his breathing."
+    },
+    {
+     "t": "Additive effect with fentanyl",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Buprenorphine displaces other opioids from the receptor."
+    },
+    {
+     "t": "Low blood pressure",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This gives dizziness and tiredness, and does not cause large pupils."
+    },
+    {
+     "t": "The ceiling effect",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This limits respiratory depression and euphoria. It does not cause these symptoms."
+    }
+   ],
+   "idea": "Buprenorphine binds tightly and displaces full agonists, which may precipitate withdrawal."
+  },
+  {
+   "id": "bupr-sba-naloxone",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 44-year-old man is found drowsy with a respiratory rate of 6 after taking buprenorphine tablets with alcohol. His airway is supported and he is given repeated naloxone. His breathing improves only slightly. His blood glucose is normal.",
+   "task": "Which property of the opioid best explains the poor response?",
+   "options": [
+    {
+     "t": "Tight binding to the mu receptor",
+     "role": "key",
+     "rows": [
+      21,
+      7
+     ]
+    },
+    {
+     "t": "Blockade of the kappa receptor",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Buprenorphine does this, but it does not stop naloxone working."
+    },
+    {
+     "t": "The ceiling on euphoria",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This limits its effect. It does not affect the response to naloxone."
+    },
+    {
+     "t": "Breakdown by CYP3A4",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This is its main route of metabolism, and it does not explain resistance to naloxone."
+    },
+    {
+     "t": "Little excretion by the kidney",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This matters in kidney disease, not for reversal by naloxone."
+    }
+   ],
+   "idea": "Buprenorphine binds receptors so tightly that naloxone may only partly reverse slow breathing."
+  },
+  {
+   "id": "bupr-sba-zopi",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 61-year-old woman uses a buprenorphine patch for cancer pain, with good relief. She asks for zopiclone to help her sleep. Her partner has read that buprenorphine has a ceiling effect, so breathing problems cannot happen. She has no lung disease.",
+   "task": "What is the best reply about the ceiling effect?",
+   "options": [
+    {
+     "t": "Sedatives can overcome it",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "It protects her from sedatives",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Z-drugs, benzodiazepines and alcohol can cause life-threatening respiratory depression."
+    },
+    {
+     "t": "It limits her pain relief",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "The ceiling does not apply to pain relief."
+    },
+    {
+     "t": "It removes the risk of overdose",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "The risk of a fatal overdose is lower, but not removed."
+    },
+    {
+     "t": "It applies only with patches",
+     "role": "do not",
+     "rows": [
+      4,
+      5
+     ],
+     "why": "It comes from partial agonism at the mu receptor, whatever the form."
+    }
+   ],
+   "idea": "Z-drugs, benzodiazepines and alcohol can overcome the ceiling effect of buprenorphine."
+  }
+ ]
+}

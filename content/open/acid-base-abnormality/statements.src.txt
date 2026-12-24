@@ -1,0 +1,48 @@
+# Acid-base abnormality: statements written from open sources only. Writer: Claude (gaps chat, 24 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc11121226, pmc11343900, pmc11678678, pmc12067511, pmc12491073, pmc12746054, pmc6518237, pmc6695455, pmc7896805, pmc8159343.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | investigations | always | core | pmc7896805 | b3.s1 | Normal arterial blood pH | is | 7.35 to 7.45.
+1p | investigations | always | core | pmc7896805 | b3.s5 | A blood pH above 7.45 | defines | alkalaemia; a high serum bicarbonate means it is due to metabolic alkalosis, and a low arterial carbon dioxide pressure means it is due to respiratory alkalosis.
+1p,2p | pathophysiology | case | core | pmc6695455 | b52.s1-s2 | Acidosis, which may lower blood pH (acidaemia), | may be caused by | a fall in plasma bicarbonate, which defines metabolic acidosis, or a rise in PaCO2, which defines respiratory acidosis.
+2p | pathophysiology | always | core | pmc7896805 | b3.s7 | Metabolic alkalosis | results from | a gain of alkali or a loss of acid.
+3 | pathophysiology | always | core | pmc7896805 | b3.s9 | A simple acid-base disorder | is due to | a change in either PaCO2 or serum bicarbonate, with appropriate metabolic or respiratory compensation, respectively.
+3p | investigations | case | extension | pmc7896805 | b42.s20 | In respiratory acidosis, serum bicarbonate | goes up by | 1 mmol/L for each 10 mmHg rise in PaCO2 if acute, and 4 mmol/L for each 10 mmHg rise if chronic.
+4,14 | investigations | always | core | pmc7896805 | b3.s14-s15 | In simple acid-base disorders, serum bicarbonate and PaCO2 | move in | the same direction: both up in metabolic alkalosis and respiratory acidosis, both down in metabolic acidosis and respiratory alkalosis. If they move in opposite directions, the disorder is mixed.
+14p | pathophysiology | always | core | pmc7896805 | b3.s10 | Two or three acid-base disorders happening together | make up | a mixed acid-base disorder.
+5 | investigations | always | core | pmc11343900 | b34.s2 | To work out the anion gap, | take | chloride and bicarbonate (the major measured anions) away from sodium (the major measured cation).
+6p | clinical features | most | core | pmc11343900 | b34.s1+b34.s3 | Most people with diabetic ketoacidosis | present with | a high anion gap metabolic acidosis; an anion gap above 12 mmol/L indicates one consistent with diabetic ketoacidosis.
+6p | risk factors | case | core | pmc11121226 | b2.s4 | Diarrhoea, toxic alcohol ingestion, lactic acidosis and ketoacidosis | are settings where | acute metabolic acidosis can be seen.
+7 | differential | always | core | pmc8159343 | b21.s2 | The causes of normal anion gap metabolic acidosis | include | renal tubular acidosis, severe diarrhoea and complications of urinary diversions.
+8p | risk factors | usually | core | pmc7896805 | b42.s1 | Typical causes of metabolic alkalosis with a contracted extracellular fluid volume | are | vomiting and nasogastric suction.
+8p | risk factors | may | core | pmc7896805 | b42.s14 | Thiazide and loop diuretics | can result in | metabolic alkalosis with extracellular fluid volume contraction and hypokalaemia.
+8p | risk factors | usually | core | pmc7896805 | b42.s28 | Primary aldosteronism | is a typical cause of | metabolic alkalosis when extracellular fluid volume is expanded.
+8p | investigations | usually | core | pmc7896805 | b3.s11 | Metabolic alkalosis | is usually accompanied by | low potassium and low chloride.
+9p | clinical features | case | core | pmc6518237 | b8.s1 | In people with asthma, a high carbon dioxide level and respiratory acidosis | occur in | exacerbations with severe airway obstruction.
+10p | clinical features | usually | core | pmc6518237 | b5.s1 | An acute asthma attack | is usually accompanied by | overbreathing and a low carbon dioxide level with respiratory alkalosis.
+11 | management | case | extension | pmc7896805 | b51.s4 | Metabolic alkalosis with volume depletion | is treated with | isotonic saline and potassium replacement; with volume expansion it is treated with potassium replacement and by dealing with the underlying cause.
+12p | management | do not | extension | pmc6695455 | b44 | In diabetic ketoacidosis, sodium bicarbonate | should probably not be | given.
+3p,14p | clinical features | case | core | pmc11343900 | b46.s4 | In diabetic ketoacidosis, the respiratory compensation for metabolic acidosis | shows as | Kussmaul breathing, which consists of deep breaths.
+13 | management | should | core | pmc6695455 | b33.s1 | A raised lactate in a person with metabolic acidosis, whatever its value, | should be considered | a marker of severity in initial treatment.
+4p | investigations | consider | extension | pmc6695455 | b20 | In a person with a low plasma bicarbonate, experts | suggest | an arterial blood gas to rule out respiratory alkalosis, confirm metabolic acidosis and test for mixed acidosis.
+16 | investigations | always | core | pmc6695455 | b66.s6-s7 | A low albumin | reduces | the anion gap, so a build-up of an anion such as lactate or acetoacetate may be missed because the anion gap is falsely normal.
+16p | investigations | should | extension | pmc6695455 | b22 | To tell acid load from base deficit as the cause of an acidosis, the anion gap corrected for albumin | should probably be used | rather than the uncorrected anion gap.
+17 | clinical features | always | core | pmc6695455 | b71.s5 | Aspirin (acetylsalicylic acid) poisoning | combines | an initial respiratory alkalosis with a metabolic acidosis that raises the anion gap.
+17p | mechanism | always | core | pmc12491073 | b9.s4 | The respiratory alkalosis of salicylate poisoning | is caused by | direct effects of salicylates on the brainstem and arterial chemoreceptors, which cause fast breathing and a larger tidal volume.
+15p,18 | mechanism | always | core | pmc7896805 | b42.s4 | Vomiting or nasogastric suction | causes | metabolic alkalosis because gastric acid is lost and bicarbonate is added to the extracellular fluid rather than secreted into the small bowel.
+15p | clinical features | usually | core | pmc7896805 | b42.s10 | Diarrhoea | usually results in | a non-anion gap metabolic acidosis.
+19 | mechanism | always | extension | pmc12491073 | b9.s5 | As salicylate poisoning progresses, | there is | low potassium and metabolic acidosis, which lets more salicylate enter the central nervous system and other cells.
+20 | investigations | may | extension | pmc11343900 | b34.s6 | In diabetic ketoacidosis, the anion gap | may still have some use | where ketones cannot be measured, although it is not recommended as a first-line test for diagnosis or resolution. | @global
+14p | clinical features | usually | extension | pmc11678678 | b11.s5 | Acute respiratory acidosis | usually brings | fast neurological problems and may bring lethargy and coma, while people with severe acute metabolic acidosis can still be awake and alert.
+3 | pathophysiology | case | core | pmc12746054 | b23.s6 | In respiratory acidosis, the kidneys | compensate by | raising bicarbonate over time.
+3 | investigations | case | core | pmc12067511 | b88+b89 | In respiratory acidosis, a normal bicarbonate | suggests | an acute problem with no time for the kidneys to compensate, and a raised bicarbonate indicates a chronic one.
+4 | investigations | case | core | pmc12067511 | b87.s1 | When the pH is below 7.35, an arterial carbon dioxide above 45 mmHg | suggests | a primary respiratory acidosis.
+4 | investigations | case | core | pmc12067511 | b104 | When the pH is below 7.35, a bicarbonate below 22 mmol/L | suggests | a primary metabolic acidosis.
+4 | investigations | case | core | pmc12067511 | b108 | When the pH is above 7.45, an arterial carbon dioxide below 35 mmHg | suggests | a primary respiratory alkalosis.
+4 | investigations | case | core | pmc12067511 | b112 | When the pH is above 7.45, a bicarbonate above 26 mmol/L | suggests | a primary metabolic alkalosis.
+4p | investigations | always | core | pmc12067511 | b12 | The normal arterial carbon dioxide | is | 35 to 45 mmHg (4.7 to 6.0 kPa).
+4p | investigations | always | core | pmc12067511 | b11 | The normal arterial oxygen | is | 80 to 100 mmHg (10.6 to 13.3 kPa).
+6 | clinical features | case | core | pmc12067511 | b131 | Causes of a high anion gap metabolic acidosis with a normal osmolar gap | include | uraemia, ketoacidosis, lactic acidosis, salicylates and isoniazid.
+9 | clinical features | often | core | pmc12746054 | b23.s5 | Respiratory acidosis | is often due to | COPD or respiratory depression.
+10 | clinical features | usually | core | pmc12746054 | b23.s7 | Respiratory alkalosis | is usually caused by | anxiety, sepsis or hypoxia.
+10p | clinical features | case | core | pmc12746054 | b23.s9 | Symptoms of respiratory alkalosis | include | dizziness, pins and needles and palpitations.

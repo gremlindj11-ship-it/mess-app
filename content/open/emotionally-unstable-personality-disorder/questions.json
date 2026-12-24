@@ -1,0 +1,276 @@
+{
+ "topic": "Emotionally unstable personality disorder",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "eupd-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 25-year-old woman has just been diagnosed with emotionally unstable personality disorder by the community mental health team. She has self-harmed several times over the past year but has no plans to end her life now. She has no depression, psychosis or substance misuse and takes no medicines.",
+   "task": "What is the most appropriate treatment to offer?",
+   "options": [
+    {
+     "t": "Dialectical behaviour therapy",
+     "role": "key",
+     "rows": [
+      23,
+      24,
+      21
+     ]
+    },
+    {
+     "t": "Lithium with blood monitoring",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "Mood stabilisers have limited evidence for this condition and none is licensed for it."
+    },
+    {
+     "t": "Quetiapine at a low dose",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "Antipsychotics have limited evidence for this condition and none is licensed for it."
+    },
+    {
+     "t": "Fluoxetine for six months",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "Antidepressants have limited evidence here; medicine may be used for another condition such as depression, which she does not have."
+    },
+    {
+     "t": "Crisis resolution team care",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "This supports people in an acute severe crisis, and she is not in crisis now."
+    }
+   ],
+   "idea": "Dialectical behaviour therapy was designed for this condition and has been particularly effective in women with a history of self-harm."
+  },
+  {
+   "id": "eupd-sba-bipolar",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Telling it apart",
+   "stem": "A 22-year-old woman is referred for possible bipolar disorder. Her mood can move from despair to feeling well within an afternoon, usually after an argument with her partner. She has felt empty since her early teens and fears being left. She has never had days of high energy with little sleep.",
+   "task": "Which diagnosis best explains her symptoms?",
+   "options": [
+    {
+     "t": "Emotionally unstable personality disorder",
+     "role": "key",
+     "rows": [
+      11,
+      14,
+      10
+     ]
+    },
+    {
+     "t": "Bipolar disorder",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      11
+     ],
+     "why": "Moods in bipolar disorder usually last days or weeks at a time; hers change within hours."
+    },
+    {
+     "t": "Depression without other features",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      11
+     ],
+     "why": "Depression should be ruled out, but her mood returns to normal within hours."
+    },
+    {
+     "t": "Post-traumatic stress disorder with avoidance",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This requires a severe trauma, which she does not describe."
+    },
+    {
+     "t": "Generalised anxiety disorder with panic",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      14
+     ],
+     "why": "This may occur alongside, but it does not explain long-term emptiness and rapid mood swings."
+    }
+   ],
+   "idea": "In emotionally unstable personality disorder, mood often changes within hours, in unpredictable ways."
+  },
+  {
+   "id": "eupd-sba-poly",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 34-year-old man with emotionally unstable personality disorder takes quetiapine, sertraline and sodium valproate. Each was added by a different team during a crisis over the past four years. He has no other mental health condition, feels sedated and has noticed no benefit. He is not in crisis now.",
+   "task": "What is the most appropriate next step for his medicines?",
+   "options": [
+    {
+     "t": "Review whether each is still needed",
+     "role": "key",
+     "rows": [
+      29,
+      27
+     ]
+    },
+    {
+     "t": "Add lithium to improve mood control",
+     "role": "do not",
+     "rows": [
+      27,
+      29
+     ],
+     "why": "Mood stabilisers have limited evidence here, and adding medicines at each crisis is how they build up."
+    },
+    {
+     "t": "Increase quetiapine to improve control",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Antipsychotics have limited evidence for improving symptoms, and he already feels sedated."
+    },
+    {
+     "t": "Stop all of them together today",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "The build-up calls for a review, not a sudden stop of everything without one."
+    },
+    {
+     "t": "Continue them all without any change",
+     "role": "do not",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "Medicines build up when they are not regularly reviewed."
+    }
+   ],
+   "idea": "Medicines added in crises build up when they are not regularly reviewed, and evidence for them here is limited."
+  },
+  {
+   "id": "eupd-sba-gp",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Assessment",
+   "stem": "A 20-year-old woman tells her GP about years of unstable relationships, emptiness and sudden rage. She self-harmed last month. The GP suspects emotionally unstable personality disorder. She is calm, has no physical injury and wants help.",
+   "task": "What should the GP establish first?",
+   "options": [
+    {
+     "t": "Whether there is an immediate risk to her",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Whether relatives have a similar illness",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      18
+     ],
+     "why": "Genetic factors play a part, but immediate risk to her is dealt with first."
+    },
+    {
+     "t": "Whether she was neglected in childhood",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      18
+     ],
+     "why": "Many people have experienced trauma or neglect, but immediate risk comes first."
+    },
+    {
+     "t": "Whether she prefers group therapy",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      18
+     ],
+     "why": "Therapy may be given in a group, but only after risk and diagnosis are assessed."
+    },
+    {
+     "t": "Whether a mood stabiliser suits her",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      18
+     ],
+     "why": "These have limited evidence for this condition, and immediate risk comes first."
+    }
+   ],
+   "idea": "A GP makes sure there is no immediate risk and rules out more common conditions such as depression."
+  },
+  {
+   "id": "eupd-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 29-year-old man with emotionally unstable personality disorder is starting mentalisation-based therapy. During rows he feels certain that he knows what his partner is thinking and acts on it at once. He asks how the therapy is meant to help.",
+   "task": "What is the main aim of this therapy?",
+   "options": [
+    {
+     "t": "To recognise and examine mental states",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "To relive and process a past trauma",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      17
+     ],
+     "why": "That fits treatment of a trauma disorder; this therapy works on recognising mental states."
+    },
+    {
+     "t": "To raise serotonin levels in the brain",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "Medicines act on brain chemicals; this is a talking therapy."
+    },
+    {
+     "t": "To face feared objects step by step",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "That fits treatment of fears; this therapy works on recognising mental states."
+    },
+    {
+     "t": "To balance energy with rest and sleep",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This therapy works on recognising one's own and others' mental states."
+    }
+   ],
+   "idea": "Mentalisation-based therapy aims to improve the ability to recognise one's own and others' mental states and examine them."
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+  "topic": "Depression",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0",
+  "covers": "It covers recognising depression, telling it from grief and bipolar disorder, treatment by severity, harms of SSRIs and other antidepressants, and what to do when treatment fails.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Depression is low mood that lasts for weeks or months and affects daily life. Symptoms can vary widely, and can be physical and social as well as emotional.",
+  "idea_rows": [
+    2,
+    4,
+    5,
+    6
+  ],
+  "predict": {
+    "q": "An older person has just started an SSRI. Which blood result should be on your mind?",
+    "opts": [
+      "Low sodium",
+      "High potassium",
+      "Low calcium"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "Among all antidepressants, SSRIs carry the highest risk of hyponatraemia, especially in the initial weeks of treatment. It mostly involves elderly patients.",
+    "rows": [
+      19,
+      21
+    ]
+  },
+  "explain": {
+    "q": "Why think about sodium after starting an SSRI?",
+    "check": [
+      "SSRIs carry the highest risk of hyponatraemia among antidepressants",
+      "The risk is greatest in the initial weeks, mostly in elderly patients",
+      "Serotonin may increase antidiuretic hormone"
+    ],
+    "rows": [
+      19,
+      20,
+      21
+    ]
+  },
+  "steps": [
+    {
+      "h": "Would you spot it in a clinic for something else?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 4
+        },
+        {
+          "row": 5,
+          "short": "Physical symptoms include slower movement or speech, appetite or weight changes, constipation, unexplained aches and pains, low energy, low libido, and difficulty falling asleep or waking very early."
+        },
+        {
+          "row": 41,
+          "short": "At medical visits, patients at risk of suicide often talk about their physical problems without discussing suicidal thoughts and plans unless asked directly."
+        },
+        {
+          "row": 36
+        },
+        {
+          "row": 3
+        }
+      ],
+      "more": [
+        {
+          "row": 6
+        },
+        {
+          "row": 10
+        }
+      ]
+    },
+    {
+      "h": "Is it depression at all?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Bipolar disorder involves episodes of depression and episodes of excessively high mood (mania) that can involve harmful behaviour, such as gambling or spending sprees."
+        },
+        {
+          "row": 39
+        }
+      ],
+      "table": {
+        "cap": "Look-alikes",
+        "head": [
+          "",
+          "What it is"
+        ],
+        "rows": [
+          [
+            "Depression",
+            "Low mood that lasts for weeks or months and affects daily life"
+          ],
+          [
+            "Grief",
+            "A natural response to loss, whose symptoms usually improve with time. Depression can develop after bereavement in some people"
+          ],
+          [
+            "Bipolar disorder",
+            "Episodes of depression, and episodes of excessively high mood (mania)"
+          ]
+        ],
+        "claims": [
+          2,
+          8,
+          9
+        ],
+        "rule": "Mania is what separates bipolar disorder from depression."
+      }
+    },
+    {
+      "h": "Talk, tablets or both?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 7,
+          "short": "In adults, depression is classed as less severe (mild) or more severe (moderate or severe). This is based on the symptoms, their frequency, intensity and duration, and the effect on daily life."
+        },
+        {
+          "row": 12
+        },
+        {
+          "row": 16
+        },
+        {
+          "row": 13
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "In severe depression, a mental health team may offer intensive specialist talking treatments as well as prescribed medicine."
+        }
+      ]
+    },
+    {
+      "h": "What can an SSRI do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19
+        },
+        {
+          "row": 21,
+          "short": "Hyponatraemia due to SSRIs mostly involves elderly patients. Other risk factors include other drugs that cause it, low body weight, female gender, low serum sodium and severe illness."
+        },
+        {
+          "row": 20
+        },
+        {
+          "row": 22
+        },
+        {
+          "row": 24,
+          "short": "Serotonin syndrome is potentially fatal. Most cases involve a combination of serotonergic drugs, though an SSRI alone may also cause it."
+        },
+        {
+          "row": 15
+        }
+      ],
+      "more": [
+        {
+          "row": 18
+        },
+        {
+          "row": 23
+        },
+        {
+          "row": 26
+        },
+        {
+          "row": 17,
+          "short": "SSRIs change serotonin straight away, but their full effect takes four to six weeks. One theory: serotonin transporters are down-regulated in some brain areas and up-regulated in others."
+        },
+        {
+          "row": 25
+        }
+      ]
+    },
+    {
+      "h": "Which other tablets need care?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Before a tricyclic, screen for cardiac conditions, including a prolonged QTc interval, heart disease and a family history of arrhythmias, because tricyclics cause atrioventricular block."
+        },
+        {
+          "row": 27
+        },
+        {
+          "row": 28,
+          "short": "Mirtazapine is second-line mainly because of side effects, including more drowsiness, increased appetite and weight gain than SSRIs, SNRIs and dopamine reuptake inhibitors (more in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "On a tricyclic, a baseline ECG and periodic ECGs are essential, especially with cardiac disease or other cardiac risk factors. Blood levels may also need monitoring."
+        }
+      ]
+    },
+    {
+      "h": "What if it does not work?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31,
+          "short": "If an initial antidepressant does not help enough, clinicians usually consider optimising the dose, switching, or combining agents that work in complementary ways."
+        },
+        {
+          "row": 32,
+          "short": "In treatment-resistant depression, augmentation is commonly considered before more specialised interventions. It often uses lithium, quetiapine or aripiprazole, or thyroid hormone."
+        },
+        {
+          "row": 33,
+          "short": "Electroconvulsive therapy is one of the most effective treatments for severe and refractory depression, often reserved for advanced or urgent cases such as psychotic depression or catatonia (more in the full wording)."
+        }
+      ],
+      "more": [
+        {
+          "row": 34
+        },
+        {
+          "row": 35,
+          "short": "Memory impairment, particularly around the time of treatment, is one of the most commonly cited barriers to ECT. Cognitive effects are often transient but should be discussed openly."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Depression in adults",
+          "url": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Among all antidepressants, SSRIs carry the highest risk of hyponatraemia, especially in the initial weeks.",
+    "Patients at risk of suicide often talk about physical problems without discussing suicidal thoughts unless asked directly.",
+    "Antidepressant doses are reduced gradually when stopping, to help avoid withdrawal symptoms."
+  ],
+  "remember_rows": [
+    [
+      19
+    ],
+    [
+      41
+    ],
+    [
+      15
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The criteria used to diagnose depression"
+    },
+    {
+      "t": "How long antidepressants take to work and how long to continue"
+    },
+    {
+      "t": "Assessing suicide risk in full"
+    },
+    {
+      "t": "Antidepressants in pregnancy and in under-18s"
+    },
+    {
+      "t": "Bleeding with SSRIs"
+    }
+  ],
+  "trim": true
+}

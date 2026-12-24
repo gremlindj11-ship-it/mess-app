@@ -1,0 +1,278 @@
+{
+ "topic": "Peripheral nerve injury",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "pni-sba-radial",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Arm nerves",
+   "stem": "A 29-year-old man wakes on a sofa with his right arm hanging over its back after a night out. He cannot lift his right wrist or straighten his fingers and thumb. Feeling is reduced over the back of the hand near the thumb. Shoulder abduction and elbow extension are strong, and his grip is better when the wrist is supported. His face and speech are normal.",
+   "task": "Which nerve is most likely to be injured?",
+   "options": [
+    {
+     "t": "Radial nerve",
+     "role": "key",
+     "rows": [
+      10,
+      9
+     ]
+    },
+    {
+     "t": "Ulnar nerve",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      10
+     ],
+     "why": "This affects the ring and little fingers and weakens spreading of the fingers."
+    },
+    {
+     "t": "Median nerve",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      10
+     ],
+     "why": "This affects the thumb, index and middle fingers, with weakness mostly in the thumb."
+    },
+    {
+     "t": "Axillary nerve",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      10
+     ],
+     "why": "This weakens shoulder abduction, with altered feeling over the outer upper arm."
+    },
+    {
+     "t": "Brachial plexus",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      10
+     ],
+     "why": "This would usually affect more of the arm, and his shoulder and elbow are strong."
+    }
+   ],
+   "idea": "Radial nerve injury at the humerus can cause wrist drop, weak finger extension and altered feeling over the back of the hand."
+  },
+  {
+   "id": "pni-sba-footdrop",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Leg nerves",
+   "stem": "A 48-year-old woman has tripped over her left foot since her below-knee plaster cast was removed last week. She cannot lift the foot or turn it outwards. Turning it inwards is strong. Feeling is reduced over the top of the foot. Ankle reflexes are normal. She has no back pain, and raising the straight leg does not hurt.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Common peroneal nerve injury",
+     "role": "key",
+     "rows": [
+      13,
+      14,
+      17
+     ]
+    },
+    {
+     "t": "L5 nerve root compression",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This also causes foot drop, but it usually weakens inversion too, and she has no back or leg pain."
+    },
+    {
+     "t": "High sciatic nerve injury",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      13
+     ],
+     "why": "This would affect more muscles below the knee, and her inversion and ankle reflexes are normal."
+    },
+    {
+     "t": "Proximal femoral nerve injury",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This weakens the quadriceps and causes numbness over the front of the thigh."
+    },
+    {
+     "t": "Motor neurone disease",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This does not cause loss of feeling, and hers followed pressure from a cast."
+    }
+   ],
+   "idea": "Foot drop with preserved ankle inversion supports common peroneal nerve injury, often at the head of the fibula."
+  },
+  {
+   "id": "pni-sba-shoulder",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Repair, wait or splint",
+   "stem": "A 23-year-old rugby player has a dislocated right shoulder. Before any treatment, he has altered feeling over the outer upper arm and cannot tense his deltoid. The hand is warm, and the radial pulse and capillary refill are normal. X-ray shows an anterior dislocation with no fracture. He has been given pain relief.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Prompt closed reduction",
+     "role": "key",
+     "rows": [
+      25,
+      16,
+      21
+     ]
+    },
+    {
+     "t": "Urgent nerve conduction studies",
+     "role": "do not",
+     "rows": [
+      23,
+      25
+     ],
+     "why": "These may look normal soon after injury and would delay reduction."
+    },
+    {
+     "t": "Immediate axillary nerve exploration",
+     "role": "do not",
+     "rows": [
+      28,
+      25
+     ],
+     "why": "This is a closed injury, so the shoulder is reduced first and the nerve is given time to recover."
+    },
+    {
+     "t": "Broad arm sling for a week",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Leaving the shoulder out of joint continues the traction on the nerve."
+    },
+    {
+     "t": "Emergency CT angiography",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      25
+     ],
+     "why": "This is for signs of blood vessel injury, and his hand is warm with normal pulses and refill."
+    }
+   ],
+   "idea": "A dislocated shoulder with a nerve deficit needs prompt reduction, because continuing traction may make the injury worse."
+  },
+  {
+   "id": "pni-sba-laceration",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Repair, wait or splint",
+   "stem": "A 35-year-old chef cuts the front of his right wrist deeply with a knife. Bleeding stops with pressure, and the hand is pink with normal capillary refill. He has no feeling in the thumb, index and middle fingers and cannot move the thumb away from the palm. X-ray shows no fracture or foreign body. He has been given tetanus cover.",
+   "task": "What is the most appropriate management of the nerve injury?",
+   "options": [
+    {
+     "t": "Urgent surgical exploration and repair",
+     "role": "key",
+     "rows": [
+      27,
+      4,
+      12
+     ]
+    },
+    {
+     "t": "Wait for signs of spontaneous recovery",
+     "role": "do not",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "Waiting is for closed injuries with the nerve still in continuity, and here it is likely to be cut."
+    },
+    {
+     "t": "Skin closure with outpatient review",
+     "role": "do not",
+     "rows": [
+      27,
+      6
+     ],
+     "why": "Delay lets muscle waste and scar, so an open nerve injury is treated surgically as quickly as possible."
+    },
+    {
+     "t": "Splinting in the neutral position alone",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "A splint may protect the hand but does not repair a cut nerve."
+    },
+    {
+     "t": "Nerve conduction studies before surgery",
+     "role": "do not",
+     "rows": [
+      23,
+      27
+     ],
+     "why": "Early tests may look normal and would delay repair."
+    }
+   ],
+   "idea": "Open injuries that cut a nerve must be treated surgically as quickly as possible."
+  },
+  {
+   "id": "pni-sba-ncs",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Test at the right time",
+   "stem": "A 51-year-old man wakes from a long operation with a new left foot drop. Two days later, nerve conduction studies of the leg are normal. The foot is still weak, and feeling is reduced over the outer shin. There is no swelling, back pain or bladder problem. The team wonders whether the nerve is uninjured.",
+   "task": "What best explains the test result?",
+   "options": [
+    {
+     "t": "Axon degeneration is not yet complete",
+     "role": "key",
+     "rows": [
+      23,
+      22
+     ]
+    },
+    {
+     "t": "The weakness must come from the brain",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      13
+     ],
+     "why": "He has loss of feeling in the area of one nerve and no facial droop or speech disturbance."
+    },
+    {
+     "t": "The nerve has already healed itself",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "He is still weak and has reduced feeling, so the nerve has not recovered."
+    },
+    {
+     "t": "Nerve tests cannot assess leg nerves",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "These tests help to confirm the site of a nerve injury, including in the leg."
+    },
+    {
+     "t": "The muscle has been damaged directly",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      23
+     ],
+     "why": "Muscle damage would not explain loss of feeling over the outer shin."
+    }
+   ],
+   "idea": "Nerve conduction studies done too early may look normal, because signs of axon loss develop as Wallerian degeneration progresses."
+  }
+ ]
+}

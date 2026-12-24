@@ -1,0 +1,230 @@
+{
+  "topic": "Peripheral neuropathy",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers common causes, the usual symptoms and pattern, how Guillain-Barré syndrome differs, examination, nerve conduction studies, vitamin B12, neuropathic pain and foot complications.",
+  "not_covered": "The gaps list screening intervals in diabetes, inherited and inflammatory neuropathies, and leprosy.",
+  "idea": "The longest nerves often suffer first, so it starts in the feet. Diabetes is the most common cause, and the danger is the wound nobody feels.",
+  "idea_rows": [
+    3,
+    8,
+    24
+  ],
+  "predict": {
+    "q": "Someone with a sore, burning neuropathy asks for ibuprofen. Will it help?",
+    "opts": [
+      "Yes, it is the first choice",
+      "Yes, with paracetamol",
+      "Usually not"
+    ],
+    "a": 2,
+    "step": 3,
+    "why": "Neuropathic pain cannot usually be treated with painkillers such as paracetamol and ibuprofen.",
+    "rows": [
+      21
+    ]
+  },
+  "explain": {
+    "q": "How is the pain of neuropathy treated differently?",
+    "check": [
+      "Paracetamol and ibuprofen don't usually work",
+      "Tramadol is sometimes used for short periods if other treatments fail",
+      "Treat the cause as well, to stop more damage"
+    ],
+    "rows": [
+      21,
+      23,
+      20
+    ]
+  },
+  "steps": [
+    {
+      "h": "What does it feel like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Numb or tingling hands and feet, shooting or burning pain, poor balance and weakness."
+        },
+        {
+          "row": 8,
+          "short": "From alcohol: slow, legs more than arms, mostly sensory."
+        },
+        {
+          "row": 11,
+          "short": "Tingling feet followed by weakness: think of Guillain-Barré syndrome, which needs hospital urgently."
+        },
+        {
+          "row": 10,
+          "short": "Sudden symptoms, or a wound that is not getting better or has pus or hot, swollen or red skin around it: get an urgent GP appointment or help from 111."
+        }
+      ]
+    },
+    {
+      "h": "What do you examine and test?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Look at the feet. Test vibration, ankle reflexes, and touch with a monofilament."
+        },
+        {
+          "row": 12,
+          "short": "In diabetes, the diagnosis is mainly clinical."
+        },
+        {
+          "row": 17,
+          "short": "If only small fibres are affected, nerve conduction studies are normal."
+        },
+        {
+          "row": 19,
+          "short": "Check B12 before giving folic acid, which can mask a deficiency."
+        },
+        {
+          "row": 18,
+          "short": "In patients on metformin presenting with neuropathy or anaemia, the advice is to test vitamin B12."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "In suspected diabetic peripheral neuropathy (DPN), the history, together with screening scores and neurological physical examination of the lower limbs, could exclude other types/causes of peripheral neuropathy (e.g. alcoholic, vasculitic, nutritional and drug-induced/toxic neuropathies, tarsal tunnel) and identify the typical characteristics of DPN."
+        },
+        {
+          "row": 15,
+          "short": "Nerve conduction studies and skin biopsies could be necessary when typical features are missing or many confounding comorbidities are present."
+        },
+        {
+          "row": 16,
+          "short": "Nerve conduction studies evaluate the large fibres; they cannot identify the function of the small fibres."
+        },
+        {
+          "row": 28,
+          "short": "It is necessary to exclude other causes, including vitamin B12 deficiency, alcohol abuse, hypothyroidism, renal disease, vasculitis and malignancies."
+        }
+      ]
+    },
+    {
+      "h": "What caused it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Diabetes most often. Commonly, no cause is found."
+        },
+        {
+          "row": 4,
+          "short": "Look for low B12, alcohol, shingles, HIV, coeliac disease and kidney disease (more in the full wording)."
+        },
+        {
+          "row": 7,
+          "short": "In diabetes it is usually symmetrical, with sensory and motor nerves both affected."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Peripheral neuropathy is a type of nerve damage that often affects the hands and feet but can affect other parts of the body too."
+        },
+        {
+          "row": 5,
+          "short": "In diabetes, it seems that hyperglycaemia and reduced oxygen delivery through the vasa nervorum can determine inflammatory damage."
+        },
+        {
+          "row": 9,
+          "short": "It is primarily axonal and length-dependent."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Treat the cause, to stop more damage, and the symptoms."
+        },
+        {
+          "row": 22,
+          "short": "For pain: amitriptyline, gabapentin, pregabalin or duloxetine, or capsaicin cream."
+        },
+        {
+          "row": 21,
+          "short": "Paracetamol and ibuprofen don't usually work."
+        },
+        {
+          "row": 23,
+          "short": "Tramadol is sometimes used for a short time. A pain clinic may help."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "In a small study of patients with alcohol-related neuropathy who stopped drinking and ate normally, symptoms and strength improved, but the neuropathy did not resolve completely."
+        }
+      ]
+    },
+    {
+      "h": "What do you protect them from?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Foot wounds they can't feel, which can get infected and lead to sepsis or gangrene."
+        },
+        {
+          "row": 26,
+          "short": "In diabetes, it is the main risk factor for leg ulcers and amputation."
+        },
+        {
+          "row": 25,
+          "short": "Falls may be more likely, and advice will be given to help prevent falling; physiotherapy is for muscle weakness and balance."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Peripheral neuropathy",
+          "url": "https://www.nhs.uk/conditions/peripheral-neuropathy/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Tingling feet then weakness could be Guillain-Barré syndrome.",
+    "Check vitamin B12 before starting folic acid.",
+    "Wounds may not be felt, and can lead to sepsis or gangrene."
+  ],
+  "remember_rows": [
+    [
+      11
+    ],
+    [
+      19
+    ],
+    [
+      24
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How often to check the feet in diabetes"
+    },
+    {
+      "t": "Inherited neuropathies"
+    },
+    {
+      "t": "Chronic inflammatory demyelinating neuropathy"
+    },
+    {
+      "t": "Leprosy as a cause"
+    }
+  ],
+  "trim": true
+}

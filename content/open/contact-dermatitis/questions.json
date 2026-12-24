@@ -1,0 +1,268 @@
+{
+ "topic": "Contact dermatitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "contderm-sba-patch",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding the allergen",
+   "stem": "A 29-year-old hairdresser has had intensely itchy, blistered hands for four months. The rash spreads past her wrists with a blurred edge. It clears on holiday and returns within days of colouring hair. Emollients and a topical steroid have helped only briefly. Her back is clear.",
+   "task": "What is the most appropriate investigation?",
+   "options": [
+    {
+     "t": "Patch testing",
+     "role": "key",
+     "rows": [
+      18,
+      14
+     ]
+    },
+    {
+     "t": "Skin test under ultraviolet light",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "This is for a suspected photoallergic reaction on sun-exposed skin."
+    },
+    {
+     "t": "Trial of steroid tablets",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Steroid tablets are a rarely needed treatment for severe, widespread episodes; they do not find the allergen."
+    },
+    {
+     "t": "Trial of phototherapy",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Phototherapy is a specialist treatment when symptoms are not controlled, not a test."
+    },
+    {
+     "t": "Trial of avoiding all water",
+     "role": "do not",
+     "rows": [
+      3,
+      14
+     ],
+     "why": "Water is an irritant; an ill-defined, spreading, itchy rash linked to hair dye points to an allergen."
+    }
+   ],
+   "idea": "The patch test is the gold standard for diagnosing allergic contact dermatitis."
+  },
+  {
+   "id": "contderm-sba-irritant",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Irritant or allergic?",
+   "stem": "A 46-year-old hospital cleaner has had sore, burning hands for six weeks. The skin over the finger webs and backs of the hands is dry, red and cracked, with a sharp edge at the wrist where his gloves end. Itch is slight. He washes his hands many times each shift.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Irritant contact dermatitis",
+     "role": "key",
+     "rows": [
+      14,
+      15,
+      7
+     ]
+    },
+    {
+     "t": "Allergic contact dermatitis",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "The allergic type typically has an ill-defined edge that spreads beyond the contact site, with itch as the main symptom."
+    },
+    {
+     "t": "Photocontact dermatitis",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This affects sun-exposed skin and needs ultraviolet radiation to trigger it."
+    },
+    {
+     "t": "Airborne contact dermatitis",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Airborne disease can involve areas such as behind the ears and under the jaw."
+    },
+    {
+     "t": "Infected contact dermatitis",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Infection is suggested by rapid worsening, discharge, increasing pain or feeling unwell."
+    }
+   ],
+   "idea": "Irritant contact dermatitis usually has a well-defined edge, and burning and pain are typical."
+  },
+  {
+   "id": "contderm-sba-sensitised",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Two ways skin reacts",
+   "stem": "A 19-year-old woman has worn the same brand of cheap earrings since having her ears pierced. For the first months she had no problem. Now each time she wears them her earlobes become itchy, red and blistered about a day later.",
+   "task": "What best explains the symptom-free early months?",
+   "options": [
+    {
+     "t": "She was becoming sensitised to nickel",
+     "role": "key",
+     "rows": [
+      6,
+      11,
+      5
+     ]
+    },
+    {
+     "t": "Nickel was slowly damaging her outer skin",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      6
+     ],
+     "why": "Direct damage to the outer layer is how irritants act; itch and blisters on re-exposure suggest allergy."
+    },
+    {
+     "t": "Sunlight was needed to trigger the reaction",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Ultraviolet radiation is needed in photoallergic disease, which affects sun-exposed skin."
+    },
+    {
+     "t": "Her skin had to become lichenified first",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Lichenification is a late change when an allergen is not removed."
+    },
+    {
+     "t": "Bacterial infection had to develop first",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Infection can complicate dermatitis; it is not needed for an allergic reaction."
+    }
+   ],
+   "idea": "The first contact with an allergen sensitises without a reaction; the immune system reacts on later exposure."
+  },
+  {
+   "id": "contderm-sba-prepatch",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Finding the allergen",
+   "stem": "A 38-year-old metal worker is referred for patch testing for suspected allergic contact dermatitis of the hands. At his appointment the hand rash is mild. He mentions that he has been putting a potent topical steroid on an itchy patch on his upper back, most recently this morning.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Postpone the test until his back is clear",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Apply the patches to the upper back today",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Recent topical steroid and dermatitis of the upper back both contraindicate the test."
+    },
+    {
+     "t": "Start prednisolone and test him next week",
+     "role": "do not",
+     "rows": [
+      20,
+      26
+     ],
+     "why": "Systemic immunosuppressive treatment is itself a reason not to patch test."
+    },
+    {
+     "t": "Treat his back with ultraviolet before testing",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Recent ultraviolet exposure of the test area is a contraindication."
+    },
+    {
+     "t": "Rely on a single early reading instead",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Most allergic reactions take days to develop, so one early reading can miss them."
+    }
+   ],
+   "idea": "Recent topical steroid on the test area and dermatitis of the upper back both contraindicate patch testing."
+  },
+  {
+   "id": "contderm-sba-palm",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 52-year-old caterer has irritant contact dermatitis of both palms. He now wears gloves for wet work and uses an emollient through the day, but the palms are still sore, thickened and inflamed. There is no discharge and he feels well.",
+   "task": "What is the most appropriate next treatment?",
+   "options": [
+    {
+     "t": "A stronger topical corticosteroid",
+     "role": "key",
+     "rows": [
+      25,
+      24
+     ]
+    },
+    {
+     "t": "A weaker topical corticosteroid",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "A weaker cream suits thin skin such as the face or neck; palms are thick."
+    },
+    {
+     "t": "A course of corticosteroid tablets",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Tablets are rarely needed, and are for severe episodes over a large area."
+    },
+    {
+     "t": "A course of oral antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Antibiotics may be needed if there are signs of infection; he has none."
+    },
+    {
+     "t": "An oral immunosuppressant",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is a specialist option when GP treatment has not controlled symptoms."
+    }
+   ],
+   "idea": "In contact dermatitis, a stronger topical corticosteroid may be prescribed for the palms."
+  }
+ ]
+}

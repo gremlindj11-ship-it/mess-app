@@ -1,0 +1,272 @@
+{
+ "topic": "IgA vasculitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "igav-sba-follow",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Watching the kidneys",
+   "stem": "A 6-year-old boy had purpura on his legs and buttocks with ankle pain 10 days ago, after a cold. IgA vasculitis was diagnosed. He is now well and the rash is fading. His urine and blood pressure were normal at diagnosis. His mother asks if he still needs any checks.",
+   "task": "What is the most appropriate follow-up?",
+   "options": [
+    {
+     "t": "Repeated urinalysis and blood pressure",
+     "role": "key",
+     "rows": [
+      16,
+      13
+     ]
+    },
+    {
+     "t": "Kidney biopsy once the rash has gone",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "This diagnoses nephritis, and he has no sign of kidney disease."
+    },
+    {
+     "t": "Discharge because the first tests were normal",
+     "role": "do not",
+     "rows": [
+      16,
+      13
+     ],
+     "why": "Kidney involvement typically appears weeks after the first symptoms."
+    },
+    {
+     "t": "Repeated platelet count and clotting screen",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      16
+     ],
+     "why": "The purpura is not caused by low platelets, and the later risk is to the kidneys."
+    },
+    {
+     "t": "Serial X-rays of the ankles",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "The arthritis is non-deforming and heals without chronic damage."
+    }
+   ],
+   "idea": "In IgA vasculitis, regular blood pressure and urine checks are proposed even if the first ones are normal."
+  },
+  {
+   "id": "igav-sba-platelets",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Rash, joints and gut",
+   "stem": "A 5-year-old girl has had raised purple spots on her buttocks and the backs of her legs for 2 days. They do not fade under a glass. Her knees ache and she has colicky abdominal pain. She is playing and afebrile, with no neck stiffness.",
+   "task": "Which test result would best fit the likely diagnosis?",
+   "options": [
+    {
+     "t": "Normal platelet count",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Low platelet count",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "The purpura of IgA vasculitis occurs without a low platelet count."
+    },
+    {
+     "t": "Bacteria in the cerebrospinal fluid",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Meningitis is a concern in a very unwell child; she is playing and afebrile."
+    },
+    {
+     "t": "Erosions on knee X-ray",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "The arthritis is non-deforming and heals without chronic damage."
+    },
+    {
+     "t": "Positive blood culture",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      4
+     ],
+     "why": "Serious infection is a concern when a child is very unwell; this illness is driven by immune complexes."
+    }
+   ],
+   "idea": "The characteristic sign of IgA vasculitis is purpura, mainly on the lower limbs, without a low platelet count."
+  },
+  {
+   "id": "igav-sba-abdo",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "A 7-year-old boy with IgA vasculitis diagnosed 5 days ago comes to A&E. Since this morning he has had severe waves of abdominal pain, with vomiting and blood in his stool. His abdomen is tender. The urine dipstick is negative.",
+   "task": "What is the most important next step?",
+   "options": [
+    {
+     "t": "Urgent assessment for intussusception",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Rest at home with paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      26
+     ],
+     "why": "This suits uncomplicated illness; he has signs of a serious gut complication."
+    },
+    {
+     "t": "Ibuprofen and review by the GP",
+     "role": "do not",
+     "rows": [
+      22,
+      26
+     ],
+     "why": "Ibuprofen could harm the kidneys, and he may have a surgical emergency."
+    },
+    {
+     "t": "ACE inhibitor treatment",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is for persistent proteinuria in nephritis; his urine is clear."
+    },
+    {
+     "t": "Urgent kidney biopsy",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      14
+     ],
+     "why": "This diagnoses nephritis, and he has no blood or protein in the urine."
+    }
+   ],
+   "idea": "The most serious gut complications of IgA vasculitis are bleeding, intussusception and bowel perforation."
+  },
+  {
+   "id": "igav-sba-mild",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 4-year-old girl has IgA vasculitis with purpura on her legs and mild ankle pain. She is eating and drinking. Her abdomen is soft, and her blood pressure and urine dipstick are normal.",
+   "task": "What is the most appropriate management alongside monitoring?",
+   "options": [
+    {
+     "t": "Rest and paracetamol",
+     "role": "key",
+     "rows": [
+      20,
+      21
+     ]
+    },
+    {
+     "t": "Prednisolone to protect the kidneys",
+     "role": "do not",
+     "rows": [
+      24,
+      20
+     ],
+     "why": "Glucocorticoids should not be used to prevent nephritis."
+    },
+    {
+     "t": "Regular ibuprofen for the ankles",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "It could harm the kidneys."
+    },
+    {
+     "t": "Ramipril to protect the kidneys",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This manages persistent proteinuria; her urine is normal."
+    },
+    {
+     "t": "Prednisolone for possible gut bleeding",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This is considered for severe abdominal pain or gut haemorrhage, which she does not have."
+    }
+   ],
+   "idea": "In the vast majority of children with IgA vasculitis specific treatment is not required."
+  },
+  {
+   "id": "igav-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "IgA in small vessels",
+   "stem": "A 6-year-old boy develops palpable purpura on his legs, joint pain and microscopic haematuria 2 weeks after a sore throat. His platelet count is normal.",
+   "task": "Which process best explains the haematuria?",
+   "options": [
+    {
+     "t": "Immune complexes in the glomerular mesangium",
+     "role": "key",
+     "rows": [
+      5,
+      4,
+      14
+     ]
+    },
+    {
+     "t": "Bacteria spreading to the kidney",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      4
+     ],
+     "why": "Infection may act as a trigger, but the damage comes from immune complexes."
+    },
+    {
+     "t": "Bleeding caused by a lack of platelets",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "The purpura occurs without a low platelet count, and his is normal."
+    },
+    {
+     "t": "Kidney damage from a painkiller",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      5
+     ],
+     "why": "Ibuprofen could harm the kidneys, but he has not taken any and has active vasculitis."
+    },
+    {
+     "t": "Loss of blood supply from a bowel complication",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      5
+     ],
+     "why": "Bowel complications occur in this illness but do not explain blood in the urine."
+    }
+   ],
+   "idea": "In IgA vasculitis, immune complexes in the glomerular mesangium cause mesangial proliferation, cytokine release and complement activation."
+  }
+ ]
+}

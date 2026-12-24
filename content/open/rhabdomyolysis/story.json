@@ -1,0 +1,243 @@
+{
+  "topic": "Rhabdomyolysis",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how muscle breaks down, common causes and medicines, the classic triad, creatine kinase, urine findings, kidney injury, hyperkalaemia, fluids and other complications.",
+  "not_covered": "The gaps list fluid volumes and urine output targets, timing of surgery for compartment syndrome and when a statin can be restarted.",
+  "idea": "Muscle dies and spills what was inside it into the blood. The potassium threatens the heart, often silently, and the myoglobin threatens the kidneys.",
+  "idea_rows": [
+    2,
+    21,
+    24
+  ],
+  "predict": {
+    "q": "The urine dipstick is positive for blood, but there are no red cells under the microscope. What is it?",
+    "opts": [
+      "A bladder bleed",
+      "A kidney stone",
+      "Myoglobin"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "Myoglobin in the urine can cause a false-positive dipstick for blood. Unlike true haematuria, there are no red blood cells under the microscope.",
+    "rows": [
+      16
+    ]
+  },
+  "explain": {
+    "q": "Why can a dipstick be positive for blood in rhabdomyolysis, and what does early fluid do?",
+    "check": [
+      "Myoglobin sets off the test, without red cells",
+      "Fluids improve blood flow to the kidneys",
+      "They dilute myoglobin and help clear it"
+    ],
+    "rows": [
+      16,
+      24
+    ]
+  },
+  "steps": [
+    {
+      "h": "When do you suspect it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 4,
+          "short": "After a crush, or lying still for a long time."
+        },
+        {
+          "row": 11,
+          "short": "It can go unnoticed in someone unconscious or after surgery, until the kidneys fail."
+        },
+        {
+          "row": 10,
+          "short": "Pain, weakness and dark urine is the classic triad, but only a small minority have it."
+        },
+        {
+          "row": 12,
+          "short": "Look for weak or swollen muscles and dark urine."
+        },
+        {
+          "row": 30,
+          "short": "A swollen, tense muscle that hurts when stretched: think compartment syndrome. Lost pulses come late, if at all."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "In rhabdomyolysis, compartment syndrome can cause pain, pallor, reduced or absent pulses, and loss of feeling or power."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 13,
+          "short": "A raised creatine kinase or myoglobin."
+        },
+        {
+          "row": 16,
+          "short": "A dipstick positive for blood with no red cells is myoglobin."
+        },
+        {
+          "row": 15,
+          "short": "A heart attack, a stroke or a long-term muscle disorder can raise creatine kinase too."
+        },
+        {
+          "row": 17,
+          "short": "Potassium, phosphate and uric acid go up."
+        },
+        {
+          "row": 18,
+          "short": "Calcium often goes down, because it moves into the injured muscle."
+        }
+      ]
+    },
+    {
+      "h": "What do you do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Start fluids early and aggressively, to protect the kidneys."
+        },
+        {
+          "row": 25,
+          "short": "A potassium-free isotonic fluid is a reasonable first choice."
+        },
+        {
+          "row": 21,
+          "short": "Check the potassium and the heart: it can cause fatal arrhythmias with no warning symptoms."
+        },
+        {
+          "row": 27,
+          "short": "Potassium changes on the ECG: intravenous calcium, then insulin and glucose or a nebulised beta agonist."
+        },
+        {
+          "row": 31,
+          "short": "Think before replacing calcium. It is low at first, then goes high."
+        },
+        {
+          "row": 26,
+          "short": "Mannitol and bicarbonate have not been shown to protect the kidneys."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Treatment of rhabdomyolysis rests on controlling the cause, giving fluids, and managing electrolyte problems and other complications."
+        },
+        {
+          "row": 28,
+          "short": "Nephrotoxic medications should be avoided to prevent further renal injury."
+        },
+        {
+          "row": 29,
+          "short": "The decision to start kidney replacement therapy should be guided by usual indications, rather than creatine kinase or myoglobin levels alone."
+        }
+      ]
+    },
+    {
+      "h": "What set it off?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Systemic fusidic acid should not be given with a statin: it can be fatal."
+        },
+        {
+          "row": 7,
+          "short": "Others at risk: statin users with a hidden muscle disease, athletes with heat illness, and people using illegal drugs."
+        },
+        {
+          "row": 8,
+          "short": "Overworked muscle: status epilepticus, tetanus, dystonia or delirium tremens."
+        },
+        {
+          "row": 9,
+          "short": "Low potassium, low phosphate and diabetic ketoacidosis can do it as well."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "Muscle breakdown from medicines is more common with drugs that slow the liver's breakdown of other medicines, such as clarithromycin or verapamil."
+        },
+        {
+          "row": 14,
+          "short": "If systemic fusidic acid is essential, the statin should be stopped throughout treatment and may be reintroduced 7 days after the last dose."
+        }
+      ]
+    },
+    {
+      "h": "Why do the kidneys fail?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Muscle cells run out of energy, fill with calcium, swell and die."
+        },
+        {
+          "row": 19,
+          "short": "Less blood reaches the kidney, myoglobin blocks the tubules, and it is toxic to them as well."
+        },
+        {
+          "row": 20,
+          "short": "Other complications are arrhythmias, compartment syndrome and widespread clotting."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Rhabdomyolysis is acute necrosis of skeletal muscle, which releases its contents into the circulation."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Acute kidney injury",
+          "url": "https://www.nhs.uk/conditions/acute-kidney-injury/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Dipstick positive for blood, no red cells: think myoglobin.",
+    "Hyperkalaemia can cause fatal arrhythmias without earlier symptoms.",
+    "Systemic fusidic acid should not be given with statins."
+  ],
+  "remember_rows": [
+    [
+      16
+    ],
+    [
+      21
+    ],
+    [
+      5
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Fluid volumes and urine output targets"
+    },
+    {
+      "t": "When compartment syndrome needs surgery"
+    },
+    {
+      "t": "When a statin can be restarted"
+    },
+    {
+      "t": "How long to monitor creatine kinase"
+    }
+  ],
+  "trim": true
+}

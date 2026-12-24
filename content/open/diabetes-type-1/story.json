@@ -1,0 +1,165 @@
+{
+  "topic": "Diabetes type 1",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers why insulin is lost, the 4 Ts, warning signs of ketoacidosis, how type 1 is told apart from type 2 using antibodies and C-peptide, insulin treatment and check-ups.",
+  "not_covered": "The gaps list treatment of ketoacidosis, insulin types and doses, glucose targets and hypo treatment steps.",
+  "idea": "In type 1 diabetes the beta cells are destroyed, so the body cannot make insulin and insulin is the main treatment.",
+  "idea_rows": [
+    2,
+    11,
+    26
+  ],
+  "steps": [
+    {
+      "h": "Beta cells are lost",
+      "bridge": "In type 1 diabetes the body cannot make insulin, so blood glucose gets too high.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Autoimmune destruction of beta cells usually leads to absolute insulin deficiency; severe deficiency without evidence of autoimmunity is called idiopathic."
+        },
+        {
+          "row": 17,
+          "short": "Islet autoantibodies are not thought to cause the damage directly."
+        },
+        {
+          "row": 13,
+          "short": "It occurs at any age; over half of cases occur in adulthood."
+        }
+      ]
+    },
+    {
+      "h": "Symptoms",
+      "bridge": "The symptoms of type 1 diabetes develop quickly, over days or weeks.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 3,
+          "short": "The 4 Ts: toilet, thirsty, tired, thinner. Children may wet the bed or have heavier nappies."
+        },
+        {
+          "row": 4,
+          "short": "Also: blurred sight, sweet or fruity breath, slow healing, and infections that recur or persist, such as thrush."
+        },
+        {
+          "row": 24,
+          "short": "Suspected type 1 diabetes: urgent GP appointment or NHS 111."
+        }
+      ]
+    },
+    {
+      "h": "When it is an emergency",
+      "bridge": "Untreated type 1 diabetes can lead to diabetic ketoacidosis.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Peeing more, very thirsty and tired, plus any of these means 999 or A&E: rapid worsening, stomach pain, diarrhoea, nausea or vomiting, sleepiness or confusion, or faster, deeper breathing."
+        }
+      ]
+    },
+    {
+      "h": "Is it really type 1?",
+      "bridge": "No single clinical feature confirms type 1 diabetes.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 6,
+          "short": "A GP checks for high glucose with a finger prick; if type 1 is likely, hospital specialist review is usually the same day."
+        },
+        {
+          "row": 15,
+          "short": "Ketoacidosis occurs in apparent type 2 diabetes too, and type 2 at low body weight is not uncommon in adults."
+        },
+        {
+          "row": 16,
+          "short": "Islet autoantibodies are strongly associated with type 1 but are also detected in other forms of diabetes and in people without diabetes."
+        },
+        {
+          "row": 19,
+          "short": "Negative antibodies close to diagnosis in an adult strongly suggest a non-autoimmune type, such as type 2 diabetes or MODY."
+        },
+        {
+          "row": 20,
+          "short": "C-peptide is most useful in long-standing diabetes, because insulin can still be made at diagnosis."
+        },
+        {
+          "row": 22,
+          "short": "In an adult first diagnosed with type 2, a rapid need for insulin is a key clue to misdiagnosed type 1."
+        }
+      ]
+    },
+    {
+      "h": "Insulin for life",
+      "bridge": "Insulin is the main treatment for type 1 diabetes.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 27,
+          "short": "People are taught to check glucose regularly and adjust their insulin to stay in a target range."
+        },
+        {
+          "row": 28,
+          "short": "The care plan includes matching insulin to food and drink (carbohydrate counting)."
+        },
+        {
+          "row": 8,
+          "short": "It is injected several times a day or given by pump; too much insulin causes hypoglycaemia."
+        },
+        {
+          "row": 29,
+          "short": "A pump gives tiny amounts day and night and can reduce hypos and improve glucose compared with injections."
+        },
+        {
+          "row": 23,
+          "short": "In an adult thought to have type 1, always test C-peptide before considering stopping insulin."
+        }
+      ]
+    },
+    {
+      "h": "Check-ups",
+      "bridge": "People with type 1 diabetes have regular check-ups.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31,
+          "short": "HbA1c, weight, BMI, cholesterol, blood pressure, kidneys, thyroid and wellbeing, with eye screening and foot check-ups also offered."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Type 1 diabetes",
+          "url": "https://www.nhs.uk/conditions/type-1-diabetes/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "The 4 Ts are toilet, thirsty, tired and thinner.",
+    "More than half of type 1 diabetes begins in adulthood.",
+    "Always test C-peptide before considering stopping insulin in an adult thought to have type 1 diabetes."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How ketoacidosis is treated"
+    },
+    {
+      "t": "Insulin types and doses"
+    },
+    {
+      "t": "Glucose targets"
+    },
+    {
+      "t": "How to treat a hypo"
+    }
+  ]
+}

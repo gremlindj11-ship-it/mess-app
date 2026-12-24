@@ -1,0 +1,277 @@
+{
+ "topic": "Toxoplasmosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "toxo-sba-brain",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Who is treated",
+   "stem": "A 41-year-old man with untreated HIV has had headaches and increasing weakness of his right arm for ten days. He is orientated and his temperature is 37.9°C. MRI shows three ring-enhancing lesions in the basal ganglia and frontal lobe, with mild surrounding oedema and no midline shift. Toxoplasma IgG is positive. His CD4 count is 38 cells/mm³.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Pyrimethamine with sulfadiazine",
+     "role": "key",
+     "rows": [
+      22,
+      17,
+      9
+     ]
+    },
+    {
+     "t": "Dexamethasone with observation",
+     "role": "do not",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "Steroids are only for significant mass effect or massive swelling, and they do not treat the parasite."
+    },
+    {
+     "t": "Spiramycin as single treatment",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "Spiramycin is used early in pregnancy to reduce spread to the fetus."
+    },
+    {
+     "t": "Whole-brain radiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      22
+     ],
+     "why": "This is a treatment for tumours; several ring-enhancing lesions make toxoplasmosis more likely."
+    },
+    {
+     "t": "Intravenous aciclovir",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "This treats herpes simplex encephalitis, not a parasite."
+    }
+   ],
+   "idea": "In cerebral toxoplasmosis, pyrimethamine plus sulfadiazine improves symptoms and scans in most patients."
+  },
+  {
+   "id": "toxo-sba-lymphoma",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Finding it",
+   "stem": "A 36-year-old woman with advanced HIV has had two weeks of confusion and unsteadiness. Contrast MRI shows one lesion next to the left lateral ventricle, which enhances evenly and spreads along the ventricular lining. Toxoplasma IgG is negative.",
+   "task": "Which diagnosis do these findings favour?",
+   "options": [
+    {
+     "t": "Primary CNS lymphoma",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Toxoplasmic encephalitis",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      19
+     ],
+     "why": "This more often gives several ring-enhancing lesions, and her antibody test is negative."
+    },
+    {
+     "t": "Bacterial brain abscess",
+     "role": "do not",
+     "rows": [
+      19,
+      17
+     ],
+     "why": "This usually enhances as a ring around a core of pus."
+    },
+    {
+     "t": "Herpes simplex encephalitis",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "This typically affects the temporal lobes and does not form a mass."
+    },
+    {
+     "t": "Multiple sclerosis",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "This gives several white matter plaques, not one evenly enhancing mass in advanced HIV."
+    }
+   ],
+   "idea": "A single or periventricular lesion that enhances evenly favours primary CNS lymphoma over toxoplasmic encephalitis."
+  },
+  {
+   "id": "toxo-sba-preg",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Pregnancy",
+   "stem": "A 27-year-old woman had negative toxoplasma antibodies at eight weeks of pregnancy. She then had a week of fever and swollen neck glands. At 13 weeks, IgM and IgG are both positive, and the reference laboratory confirms new infection. Ultrasound of the fetus is normal.",
+   "task": "Which medicine is most appropriate to reduce spread to the fetus?",
+   "options": [
+    {
+     "t": "Spiramycin",
+     "role": "key",
+     "rows": [
+      24,
+      21
+     ]
+    },
+    {
+     "t": "Pyrimethamine with sulfadiazine",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "This is for fetal infection later in pregnancy; it may cause birth defects if used early."
+    },
+    {
+     "t": "Benzylpenicillin",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "This treats bacteria such as Treponema pallidum, not toxoplasma."
+    },
+    {
+     "t": "Aciclovir",
+     "role": "do not",
+     "rows": [
+      24,
+      2
+     ],
+     "why": "This is for herpes viruses; toxoplasma is a parasite."
+    },
+    {
+     "t": "Prednisolone",
+     "role": "do not",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "A steroid alone does not treat the infection."
+    }
+   ],
+   "idea": "For toxoplasmosis first caught early in pregnancy, spiramycin is recommended to reduce spread to the fetus."
+  },
+  {
+   "id": "toxo-sba-eye",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Silent, or serious",
+   "stem": "A 24-year-old man has had floaters and blurred vision in his right eye for five days. The eye is not painful. Fundoscopy through hazy vitreous shows a fluffy yellowish-white patch on the retina beside an old pigmented scar. The left eye is normal. He is well, with a normal blood pressure and glucose.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Ocular toxoplasmosis",
+     "role": "key",
+     "rows": [
+      12,
+      13,
+      4
+     ]
+    },
+    {
+     "t": "Diabetic retinopathy",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "His glucose is normal, and this causes haemorrhages and exudates, usually in both eyes."
+    },
+    {
+     "t": "Retinal detachment",
+     "role": "do not",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "This can start with floaters, but it does not cause a white inflamed patch beside an old scar."
+    },
+    {
+     "t": "Central retinal artery occlusion",
+     "role": "do not",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "This causes sudden severe loss of vision with a pale retina."
+    },
+    {
+     "t": "Acute angle-closure glaucoma",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "This causes a painful red eye with high pressure."
+    }
+   ],
+   "idea": "Ocular toxoplasmosis mainly causes retinochoroiditis, with yellowish-white retinal lesions and reduced vision."
+  },
+  {
+   "id": "toxo-sba-csf",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Finding it",
+   "stem": "A 45-year-old man with newly diagnosed HIV has several ring-enhancing brain lesions and a positive toxoplasma IgG. Lumbar puncture was judged safe. Toxoplasma PCR on the cerebrospinal fluid is negative. Treatment for cerebral toxoplasmosis began yesterday.",
+   "task": "How should the PCR result affect his care?",
+   "options": [
+    {
+     "t": "Continue treatment, as infection is not excluded",
+     "role": "key",
+     "rows": [
+      18,
+      17,
+      22
+     ]
+    },
+    {
+     "t": "Stop treatment, as infection is excluded",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "A negative result does not exclude cerebral toxoplasmosis."
+    },
+    {
+     "t": "Change to spiramycin, as it reaches the brain",
+     "role": "do not",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "Spiramycin is used early in pregnancy; pyrimethamine with sulfadiazine is the treatment here."
+    },
+    {
+     "t": "Add dexamethasone, as swelling is now likely",
+     "role": "do not",
+     "rows": [
+      23,
+      18
+     ],
+     "why": "The PCR says nothing about swelling, and steroids are only for mass effect or massive oedema."
+    },
+    {
+     "t": "Start radiotherapy, as lymphoma is confirmed",
+     "role": "do not",
+     "rows": [
+      19,
+      18
+     ],
+     "why": "A negative PCR does not confirm lymphoma, and several ring-enhancing lesions still fit toxoplasmosis."
+    }
+   ],
+   "idea": "A negative toxoplasma PCR in cerebrospinal fluid does not exclude cerebral toxoplasmosis."
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "topic": "Labetalol",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "labetalol-sba-asthma",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who should not have it",
+   "stem": "A 33-year-old woman is 30 weeks pregnant. Her blood pressure is 152/98 mmHg on two readings, and she has no protein in her urine. She uses two inhalers for asthma and was admitted with an attack last winter. Oral treatment for high blood pressure is needed.",
+   "task": "Which medicine is most suitable?",
+   "options": [
+    {
+     "t": "Oral nifedipine",
+     "role": "key",
+     "rows": [
+      6,
+      12
+     ]
+    },
+    {
+     "t": "Oral labetalol",
+     "role": "do not",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "It is not recommended in asthma because of the risk of bronchospasm."
+    },
+    {
+     "t": "Oral propranolol",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Beta blockers may not be suitable for people with asthma."
+    },
+    {
+     "t": "Oral ramipril",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "ACE inhibitors should be stopped, not started, in pregnancy."
+    },
+    {
+     "t": "Oral losartan",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "ARBs should be stopped, not started, in pregnancy."
+    }
+   ],
+   "idea": "Labetalol is not recommended in asthma, and modified-release nifedipine is another first-line option in pregnancy."
+  },
+  {
+   "id": "labetalol-sba-newborn",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Mother and baby",
+   "stem": "A baby is born at 38 weeks and weighs 2.7 kg. The mother took labetalol for high blood pressure until delivery. She does not have diabetes. The baby is pink, breathing normally and has started to feed.",
+   "task": "Which check does the baby need because of the labetalol?",
+   "options": [
+    {
+     "t": "Blood glucose",
+     "role": "key",
+     "rows": [
+      18,
+      16
+     ]
+    },
+    {
+     "t": "Serum calcium",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "The recognised concern is hypoglycaemia, not low calcium."
+    },
+    {
+     "t": "Serum bilirubin",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "Jaundice is common in newborns, but monitoring after labetalol is for hypoglycaemia."
+    },
+    {
+     "t": "Chest X-ray",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "The baby is breathing normally, and the concern is hypoglycaemia."
+    },
+    {
+     "t": "Kidney ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      22
+     ],
+     "why": "Harm to the baby's kidneys is a concern with ACE inhibitors and ARBs."
+    }
+   ],
+   "idea": "UK guidelines recommend monitoring for hypoglycaemia in infants exposed to labetalol."
+  },
+  {
+   "id": "labetalol-sba-switch",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Changing treatment",
+   "stem": "A 28-year-old woman is 26 weeks pregnant and has high blood pressure. She started labetalol two weeks ago. She now has vivid nightmares and tiredness, and she wants to stop it. Blood pressure is 138/86 mmHg. She has no headache and no protein in her urine.",
+   "task": "What is the best next step?",
+   "options": [
+    {
+     "t": "Change labetalol to nifedipine",
+     "role": "key",
+     "rows": [
+      20,
+      6
+     ]
+    },
+    {
+     "t": "Change labetalol to atenolol",
+     "role": "do not",
+     "rows": [
+      20,
+      15
+     ],
+     "why": "A different class should be offered, and atenolol raises concern about the baby's growth."
+    },
+    {
+     "t": "Change labetalol to candesartan",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "ARBs should be stopped when pregnancy is diagnosed."
+    },
+    {
+     "t": "Stop labetalol and give no treatment",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "She should be offered a first-line medicine from another class."
+    },
+    {
+     "t": "Continue labetalol until the birth",
+     "role": "do not",
+     "rows": [
+      20,
+      9
+     ],
+     "why": "She does not tolerate it, so a different class should be offered."
+    }
+   ],
+   "idea": "When an antihypertensive is not tolerated in pregnancy, a first-line medicine from a different class should be offered."
+  },
+  {
+   "id": "labetalol-sba-mechanism",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 36-year-old woman started labetalol for high blood pressure in pregnancy last week. When she stands up quickly she feels faint. Blood pressure is 134/82 mmHg lying and 104/66 mmHg after standing. Pulse is 76 beats/min, and she is not bleeding.",
+   "task": "What best explains these findings?",
+   "options": [
+    {
+     "t": "Reduced sympathetic response to standing",
+     "role": "key",
+     "rows": [
+      10,
+      2
+     ]
+    },
+    {
+     "t": "Increased peripheral vascular resistance",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Labetalol decreases peripheral vascular resistance."
+    },
+    {
+     "t": "Increased cardiac output on standing",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "Labetalol has a minimal effect on cardiac output."
+    },
+    {
+     "t": "Complete block of the heart's conduction",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "A conduction defect would be expected to slow the pulse, which is normal here."
+    },
+    {
+     "t": "Low glucose caused by labetalol",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "The recognised concern is low glucose in the baby; it would not explain a fall on standing."
+    }
+   ],
+   "idea": "Alpha and beta blockers interfere with sympathetic compensation, so blood pressure can fall on standing."
+  }
+ ]
+}

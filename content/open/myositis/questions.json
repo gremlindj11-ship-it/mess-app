@@ -1,0 +1,272 @@
+{
+ "topic": "Myositis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "myo-sba-cancer",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cancer, lungs and heart",
+   "stem": "A 67-year-old man has new dermatomyositis with skin ulcers, dysphagia and anti-TIF1-gamma antibodies. Weakness came on over five weeks. High-dose prednisolone has been started. Chest X-ray and lung function are normal.",
+   "task": "Which further investigation is most important?",
+   "options": [
+    {
+     "t": "CT of the chest, abdomen and pelvis",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Repeat muscle biopsy",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This is for doubtful cases, and his diagnosis is clear."
+    },
+    {
+     "t": "Weekly antibody titres",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Titres should not be used to follow disease activity."
+    },
+    {
+     "t": "Bronchoscopy with lavage",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "His lung tests are normal, so there is no lung disease to explain."
+    },
+    {
+     "t": "Nerve conduction studies",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      3
+     ],
+     "why": "These look for nerve disease, and his weakness comes from muscle."
+    }
+   ],
+   "idea": "Adults with inflammatory myopathy and risk factors such as anti-TIF1-gamma need cancer screening."
+  },
+  {
+   "id": "myo-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Weak shoulders and hips, and a telling rash",
+   "stem": "A 54-year-old woman has struggled for ten weeks to climb stairs and wash her hair. She has a violet rash on her upper eyelids and scaly plaques over her knuckles. Reflexes and sensation are normal. Creatine kinase is 3,800 U/L.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Dermatomyositis",
+     "role": "key",
+     "rows": [
+      5,
+      6,
+      9
+     ]
+    },
+    {
+     "t": "Systemic lupus erythematosus",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This can cause a facial rash, but knuckle plaques and eyelid colour are specific for something else."
+    },
+    {
+     "t": "Polymyalgia rheumatica",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      9
+     ],
+     "why": "This causes pain and stiffness rather than weakness, with a normal creatine kinase."
+    },
+    {
+     "t": "Polymyositis",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      6
+     ],
+     "why": "This also causes proximal weakness, but without these skin signs."
+    },
+    {
+     "t": "Myasthenia gravis",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      6
+     ],
+     "why": "This causes weakness that tires with use, without a rash or raised creatine kinase."
+    }
+   ],
+   "idea": "Proximal weakness with Gottron's papules and a heliotrope rash is dermatomyositis."
+  },
+  {
+   "id": "myo-sba-treat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Steroid plus a sparing drug",
+   "stem": "A 45-year-old woman has polymyositis on muscle biopsy, with marked hip weakness and a creatine kinase of 5,200 U/L. Swallowing, lung function and echocardiogram are normal. She has no cancer on screening, and no infection.",
+   "task": "What is the most appropriate initial treatment?",
+   "options": [
+    {
+     "t": "Prednisolone with methotrexate",
+     "role": "key",
+     "rows": [
+      16,
+      17
+     ]
+    },
+    {
+     "t": "Exercise programme alone",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      16
+     ],
+     "why": "Exercise is part of care, but active inflammation needs drug treatment."
+    },
+    {
+     "t": "Intravenous immunoglobulin alone",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is for severe or refractory disease."
+    },
+    {
+     "t": "Ibuprofen with bed rest",
+     "role": "do not",
+     "rows": [
+      16,
+      19
+     ],
+     "why": "This does not control the immune damage, and safe exercise is encouraged."
+    },
+    {
+     "t": "Hydroxychloroquine alone",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "This is too weak for active muscle inflammation."
+    }
+   ],
+   "idea": "Active myositis is treated with high-dose glucocorticoid, plus a disease-modifying drug to reduce steroid use."
+  },
+  {
+   "id": "myo-sba-troponin",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Cancer, lungs and heart",
+   "stem": "A 59-year-old man with active polymyositis is well, with no chest pain or breathlessness. Creatine kinase is 4,100 U/L. Troponin T is raised and unchanged after three hours. ECG is normal.",
+   "task": "Which test should be used next to look for heart involvement?",
+   "options": [
+    {
+     "t": "Troponin I",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Repeat troponin T",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Healing skeletal muscle can release this form, so repeating it will not settle the question."
+    },
+    {
+     "t": "Creatine kinase again",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This shows skeletal muscle damage and is already known to be high."
+    },
+    {
+     "t": "Aspartate aminotransferase",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      27
+     ],
+     "why": "This can also come from damaged skeletal muscle."
+    },
+    {
+     "t": "Coronary angiography",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This looks for narrowed arteries, and he has no symptoms or ECG change."
+    }
+   ],
+   "idea": "Troponin I is the preferred marker, because regenerating skeletal muscle can release troponin T."
+  },
+  {
+   "id": "myo-sba-lung",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cancer, lungs and heart",
+   "stem": "A 50-year-old woman with myositis has anti-Jo-1 antibodies, cracked skin on her fingers and joint pain. She has become breathless over two months. Chest X-ray shows faint shadowing at both bases. She has no fever, and echocardiogram is normal.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "High-resolution CT with lung function tests",
+     "role": "key",
+     "rows": [
+      26,
+      12
+     ]
+    },
+    {
+     "t": "CT pulmonary angiogram with leg ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      26
+     ],
+     "why": "This is for suspected clots; two months of worsening with basal shadowing points elsewhere."
+    },
+    {
+     "t": "Sputum culture and oral antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      26
+     ],
+     "why": "Aspiration pneumonia can occur, but she has no fever and the course is slow."
+    },
+    {
+     "t": "Electromyography of the diaphragm",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Weak breathing muscles can cause breathlessness, but not basal shadowing."
+    },
+    {
+     "t": "Repeat chest X-ray in three months",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Her antibody carries a high risk of lung disease, so waiting is unsafe."
+    }
+   ],
+   "idea": "Anti-synthetase antibodies carry a raised risk of interstitial lung disease, which needs lung function tests and high-resolution CT."
+  }
+ ]
+}

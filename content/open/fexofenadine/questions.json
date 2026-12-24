@@ -1,0 +1,219 @@
+{
+ "topic": "Fexofenadine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "fexo-sba-juice",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 29-year-old man takes fexofenadine each morning for hay fever. It worked well last year but has hardly helped this month. He has started a new breakfast routine: porridge, a banana, a glass of orange juice, and black coffee. He takes no other medicines.",
+   "task": "Which change is most likely to improve his symptoms?",
+   "options": [
+    {
+     "t": "Stop drinking orange juice with it",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Take it with an antacid for absorption",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Antacids can weaken the effects of fexofenadine."
+    },
+    {
+     "t": "Add chlorphenamine every morning",
+     "role": "do not",
+     "rows": [
+      17,
+      6
+     ],
+     "why": "Other antihistamines may not mix well with it, and chlorphenamine is sedating."
+    },
+    {
+     "t": "Take a double dose after each missed one",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Two doses should not be taken to make up for a missed one, and he has missed none."
+    },
+    {
+     "t": "Swap the coffee for apple juice",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Apple juice can also weaken the effects of fexofenadine."
+    }
+   ],
+   "idea": "Grapefruit, orange and apple juice should be avoided with fexofenadine because they can weaken its effects."
+  },
+  {
+   "id": "fexo-sba-indigestion",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 41-year-old woman takes fexofenadine for chronic hives, with good control until last week. Since then she has had more weals. A pharmacist reviews what she has started recently: an antacid after meals, paracetamol for headaches, a steroid nasal spray and a lubricant eye drop.",
+   "task": "Which new product is most likely to have reduced the effect of fexofenadine?",
+   "options": [
+    {
+     "t": "The antacid",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "The paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "Paracetamol is not among the products that may not mix well with fexofenadine."
+    },
+    {
+     "t": "The steroid nasal spray",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "A nasal steroid is not among the products that may not mix well with fexofenadine."
+    },
+    {
+     "t": "The lubricant eye drop",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "An eye drop is not among the products that may not mix well with fexofenadine."
+    },
+    {
+     "t": "None, as tolerance is usual",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      14
+     ],
+     "why": "Long-term use is unlikely to do harm, and the timing points to the antacid."
+    }
+   ],
+   "idea": "Antacids can weaken the effects of fexofenadine."
+  },
+  {
+   "id": "fexo-sba-driver",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 38-year-old taxi driver has hay fever with sneezing and itchy eyes. Chlorphenamine made him sleepy at the wheel, and cetirizine made him slightly drowsy. He has no other illness and wants an antihistamine tablet for daytime use.",
+   "task": "Which is the most suitable choice?",
+   "options": [
+    {
+     "t": "Fexofenadine",
+     "role": "key",
+     "rows": [
+      22,
+      6
+     ]
+    },
+    {
+     "t": "Diphenhydramine",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      22
+     ],
+     "why": "This is an older antihistamine; first-generation drugs pass through the blood-brain barrier."
+    },
+    {
+     "t": "Chlorphenamine at a lower dose",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This is a sedating antihistamine that has already made him sleepy at work."
+    },
+    {
+     "t": "Cetirizine twice a day",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This already makes him drowsy, and fexofenadine seems less likely to do so."
+    },
+    {
+     "t": "Fexofenadine with chlorphenamine",
+     "role": "do not",
+     "rows": [
+      17,
+      6
+     ],
+     "why": "Two antihistamines may not mix well, and chlorphenamine is sedating."
+    }
+   ],
+   "idea": "Fexofenadine seems less likely to cause sleepiness than other non-drowsy antihistamines."
+  },
+  {
+   "id": "fexo-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 33-year-old woman takes part in a comparison of two antihistamines. On diphenhydramine her reaction time slows and her mouth is dry. On fexofenadine her weals fade just as well, but her reaction time and mouth are unchanged.",
+   "task": "What best explains the difference in reaction time?",
+   "options": [
+    {
+     "t": "Fexofenadine does not cross the blood-brain barrier",
+     "role": "key",
+     "rows": [
+      4,
+      5
+     ]
+    },
+    {
+     "t": "Fexofenadine does not bind to H1 receptors",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "It does bind the H1 receptor, in its inactive form, which is why her weals fade."
+    },
+    {
+     "t": "Diphenhydramine binds only peripheral receptors",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      4
+     ],
+     "why": "This describes fexofenadine; first-generation drugs bind many receptors and enter the brain."
+    },
+    {
+     "t": "Fexofenadine stops histamine being released",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      2
+     ],
+     "why": "It blocks the effects of histamine at its receptor."
+    },
+    {
+     "t": "Diphenhydramine has a weaker effect on allergy",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "The weals faded on both; the difference is side effects from entry into the brain."
+    }
+   ],
+   "idea": "The lack of sedation with fexofenadine might be explained by its inability to cross the blood-brain barrier and its selectivity for peripheral H1 receptors."
+  }
+ ]
+}

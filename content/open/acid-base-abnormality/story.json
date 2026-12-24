@@ -1,0 +1,331 @@
+{
+  "topic": "Acid-base abnormality",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "open-access articles (CC BY)",
+  "covers": "It covers what counts as normal, the four simple disorders, compensation, the anion gap, common causes, and what a low albumin hides.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Every acid-base problem starts with a change in either carbon dioxide or bicarbonate, and the other shifts to compensate. Read which one changed, and which way, and you can name the disorder.",
+  "idea_rows": [
+    6,
+    8
+  ],
+  "predict": {
+    "q": "Someone has been vomiting for days. What does that do to their acid-base balance?",
+    "opts": [
+      "Metabolic alkalosis",
+      "Metabolic acidosis",
+      "Respiratory acidosis"
+    ],
+    "a": 0,
+    "step": 5,
+    "why": "Vomiting loses gastric acid, and bicarbonate is added to the extracellular fluid.",
+    "rows": [
+      29
+    ]
+  },
+  "explain": {
+    "q": "Why does vomiting cause metabolic alkalosis?",
+    "check": [
+      "Gastric acid is lost",
+      "Bicarbonate is added to the extracellular fluid rather than secreted into the small bowel"
+    ],
+    "rows": [
+      29
+    ]
+  },
+  "steps": [
+    {
+      "h": "What is normal, and what are the four names?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Normal arterial blood pH is 7.35 to 7.45."
+        },
+        {
+          "row": 40,
+          "short": "Normal arterial carbon dioxide is 35 to 45 mmHg (4.7 to 6.0 kPa)."
+        },
+        {
+          "row": 3,
+          "short": "Above 7.45 is alkalaemia: from metabolic alkalosis if serum bicarbonate is high, or respiratory alkalosis if arterial carbon dioxide is low."
+        },
+        {
+          "row": 4,
+          "short": "Acidosis may come from a fall in plasma bicarbonate (metabolic acidosis) or a rise in arterial carbon dioxide (respiratory acidosis)."
+        },
+        {
+          "row": 5,
+          "short": "Metabolic alkalosis comes from a gain of alkali or a loss of acid."
+        }
+      ],
+      "more": [
+        {
+          "row": 41,
+          "short": "Normal arterial oxygen is 80 to 100 mmHg (10.6 to 13.3 kPa)."
+        }
+      ]
+    },
+    {
+      "h": "How do you read the pair?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 36,
+          "short": "pH low, carbon dioxide high (cut-offs in the full wording): that suggests a primary respiratory acidosis."
+        },
+        {
+          "row": 37,
+          "short": "pH low, bicarbonate low: that suggests a primary metabolic acidosis."
+        },
+        {
+          "row": 38,
+          "short": "pH high, carbon dioxide low: that suggests a primary respiratory alkalosis."
+        },
+        {
+          "row": 39,
+          "short": "pH high, bicarbonate high: that suggests a primary metabolic alkalosis."
+        }
+      ]
+    },
+    {
+      "h": "Is it compensated, or mixed?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 6,
+          "short": "A simple disorder is a change in either arterial carbon dioxide or serum bicarbonate, with the matching compensation: metabolic or respiratory."
+        },
+        {
+          "row": 8,
+          "short": "In simple disorders, bicarbonate and arterial carbon dioxide move the same way. If they move in opposite directions, the disorder is mixed."
+        },
+        {
+          "row": 9,
+          "short": "Two or three acid-base disorders together make a mixed disorder."
+        },
+        {
+          "row": 22,
+          "short": "In diabetic ketoacidosis, the lungs compensate for the metabolic acidosis: Kussmaul breathing, which consists of deep breaths."
+        },
+        {
+          "row": 34,
+          "short": "In respiratory acidosis, the kidneys compensate by raising bicarbonate over time."
+        },
+        {
+          "row": 35,
+          "short": "In respiratory acidosis, a normal bicarbonate suggests an acute problem, with no time for the kidneys to compensate. A raised one indicates a chronic problem."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "In respiratory acidosis, bicarbonate rises 1 mmol/L for each 10 mmHg rise in PaCO2 if acute, and 4 mmol/L if chronic."
+        }
+      ],
+      "table": {
+        "cap": "Simple disorders: which way bicarbonate and PaCO2 move",
+        "head": [
+          "Disorder",
+          "Bicarbonate",
+          "PaCO2"
+        ],
+        "rows": [
+          [
+            "Metabolic acidosis",
+            "Down",
+            "Down"
+          ],
+          [
+            "Metabolic alkalosis",
+            "Up",
+            "Up"
+          ],
+          [
+            "Respiratory acidosis",
+            "Up",
+            "Up"
+          ],
+          [
+            "Respiratory alkalosis",
+            "Down",
+            "Down"
+          ]
+        ],
+        "claims": [
+          8
+        ],
+        "rule": "If the two move in opposite directions, think of a mixed disorder."
+      }
+    },
+    {
+      "h": "It's a metabolic acidosis. Is the gap high?",
+      "section": "Investigations",
+      "bridge": "A fall in bicarbonate defines metabolic acidosis, and working out the anion gap helps sort the causes.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Anion gap: take chloride and bicarbonate away from sodium."
+        },
+        {
+          "row": 11,
+          "short": "Most people with diabetic ketoacidosis have a high anion gap metabolic acidosis; a gap above 12 mmol/L is consistent with it."
+        },
+        {
+          "row": 13,
+          "short": "Causes with a normal gap include renal tubular acidosis, severe diarrhoea and complications of urinary diversions."
+        },
+        {
+          "row": 42,
+          "short": "Causes with a high gap (and a normal osmolar gap) include uraemia, ketoacidosis, lactic acidosis, salicylates and isoniazid."
+        },
+        {
+          "row": 23,
+          "short": "In metabolic acidosis a raised lactate, whatever its value, should be considered a marker of severity in initial treatment."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "Acute metabolic acidosis is seen with diarrhoea, toxic alcohols, lactic acidosis and ketoacidosis."
+        }
+      ]
+    },
+    {
+      "h": "Which cause fits the patient?",
+      "section": "Presentation",
+      "bridge": "The same pattern has several causes, such as diarrhoea, asthma attacks and diuretics.",
+      "pts": [
+        {
+          "row": 43,
+          "short": "Respiratory acidosis is often due to COPD or respiratory depression."
+        },
+        {
+          "row": 44,
+          "short": "Respiratory alkalosis is usually caused by anxiety, sepsis or hypoxia."
+        },
+        {
+          "row": 30,
+          "short": "Diarrhoea usually gives a non-anion gap metabolic acidosis."
+        },
+        {
+          "row": 15,
+          "short": "Thiazide and loop diuretics can cause metabolic alkalosis with low extracellular fluid volume and low potassium."
+        },
+        {
+          "row": 16,
+          "short": "Primary aldosteronism is a typical cause of metabolic alkalosis when extracellular fluid volume is expanded."
+        },
+        {
+          "row": 33,
+          "short": "Acute respiratory acidosis usually brings fast neurological problems, and may bring lethargy and coma."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "An acute asthma attack usually comes with overbreathing, a low carbon dioxide level and respiratory alkalosis."
+        },
+        {
+          "row": 18,
+          "short": "In asthma, a high carbon dioxide level and respiratory acidosis occur in exacerbations with severe airway obstruction."
+        },
+        {
+          "row": 45,
+          "short": "Symptoms of respiratory alkalosis include dizziness, pins and needles and palpitations."
+        }
+      ]
+    },
+    {
+      "h": "Why does vomiting go the other way?",
+      "section": "Pathophysiology",
+      "bridge": "Diarrhoea usually gives an acidosis, but vomiting causes an alkalosis.",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Vomiting or nasogastric suction loses gastric acid, and bicarbonate goes into the extracellular fluid instead of the small bowel, so metabolic alkalosis follows."
+        },
+        {
+          "row": 14,
+          "short": "Vomiting and nasogastric suction are typical causes of metabolic alkalosis with a contracted extracellular fluid volume."
+        },
+        {
+          "row": 17,
+          "short": "Metabolic alkalosis usually comes with low potassium and low chloride."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Treatment: isotonic saline and potassium if volume is depleted; potassium and treating the cause if volume is expanded."
+        }
+      ]
+    },
+    {
+      "h": "What can fool you?",
+      "section": "Investigations",
+      "bridge": "The anion gap can be falsely normal, and aspirin poisoning gives two disorders.",
+      "pts": [
+        {
+          "row": 25,
+          "short": "A low albumin lowers the anion gap, so extra lactate or acetoacetate may be missed because the gap looks falsely normal."
+        },
+        {
+          "row": 27,
+          "short": "Aspirin poisoning combines an initial respiratory alkalosis with a high anion gap metabolic acidosis."
+        },
+        {
+          "row": 28,
+          "short": "The respiratory alkalosis comes from salicylates acting directly on the brainstem and arterial chemoreceptors, causing fast, deeper breathing."
+        }
+      ],
+      "more": [
+        {
+          "row": 31,
+          "short": "As salicylate poisoning progresses, low potassium and metabolic acidosis let more salicylate into the central nervous system and other cells."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Bicarbonate and arterial carbon dioxide moving in opposite directions means a mixed disorder.",
+    "Vomiting causes metabolic alkalosis; diarrhoea usually causes a non-anion gap metabolic acidosis.",
+    "A low albumin can hide a raised anion gap."
+  ],
+  "remember_rows": [
+    [
+      8
+    ],
+    [
+      29,
+      30
+    ],
+    [
+      25
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "sequence",
+      "step": 2
+    },
+    {
+      "move": "tell apart",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Pulmonary embolism and altitude as causes of respiratory alkalosis"
+    },
+    {
+      "t": "When bicarbonate is given in the UK"
+    }
+  ]
+}

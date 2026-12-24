@@ -1,0 +1,278 @@
+{
+ "topic": "Liver abscess",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "livabs-sba-drain",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Antibiotics and drainage",
+   "stem": "A 68-year-old woman with type 2 diabetes has had 8 days of fever, rigors and right upper abdominal pain. CT shows a single 7 cm, partly liquefied abscess in the right lobe of the liver. The bile ducts are normal. Blood cultures have been taken and intravenous piperacillin-tazobactam has been started. Clotting is normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Image-guided percutaneous drainage",
+     "role": "key",
+     "rows": [
+      22,
+      24,
+      18
+     ]
+    },
+    {
+     "t": "Oral antibiotics and clinic review",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Intravenous broad-spectrum antibiotics are the gold standard for pyogenic abscess."
+    },
+    {
+     "t": "Resection of the right lobe of the liver",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "Percutaneous treatment is considered first; open drainage is another option if needed."
+    },
+    {
+     "t": "Endoscopic removal of bile duct stones",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      22
+     ],
+     "why": "Biliary disease can cause an abscess, but her ducts are normal."
+    },
+    {
+     "t": "Antibiotics alone, then a repeat scan",
+     "role": "do not",
+     "rows": [
+      22,
+      29
+     ],
+     "why": "Antibiotics should be combined with drainage; delay makes complications more likely."
+    }
+   ],
+   "idea": "Antibiotics with image-guided percutaneous treatment should be considered as first-line treatment for pyogenic liver abscess."
+  },
+  {
+   "id": "livabs-sba-amoeb",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Amoebic abscess is different",
+   "stem": "A 32-year-old man returned 5 weeks ago from 3 months in rural India. He has had fever and right upper abdominal pain for 9 days. He had bloody diarrhoea while abroad. Ultrasound shows one 5 cm lesion in the right lobe of the liver. Blood cultures are negative and amoebic serology is strongly positive.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Metronidazole, then a luminal drug",
+     "role": "key",
+     "rows": [
+      26,
+      25
+     ]
+    },
+    {
+     "t": "Metronidazole and surgical drainage",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "Drainage is generally not required for amoebic abscess."
+    },
+    {
+     "t": "A luminal drug as the only treatment",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "This clears the bowel; a tissue-active drug is needed for the liver."
+    },
+    {
+     "t": "A long course of co-amoxiclav",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      2
+     ],
+     "why": "This is for bacterial infection, but his serology points to Entamoeba histolytica."
+    },
+    {
+     "t": "Praziquantel as a single dose",
+     "role": "do not",
+     "rows": [
+      2,
+      26
+     ],
+     "why": "This treats flukes and tapeworms, not Entamoeba histolytica."
+    }
+   ],
+   "idea": "Drug treatment for amoebic liver abscess includes metronidazole, with a luminal drug such as paromomycin to clear the bowel."
+  },
+  {
+   "id": "livabs-sba-source",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Find the source, watch for spread",
+   "stem": "A 66-year-old man is recovering from a pyogenic liver abscess that grew Streptococcus milleri. It was treated with drainage and antibiotics. CT showed no biliary disease, appendicitis or diverticulitis. He has no bowel symptoms.",
+   "task": "What is the most appropriate investigation to look for an underlying cause?",
+   "options": [
+    {
+     "t": "Colonoscopy",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Bone marrow biopsy",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This would be for a blood disorder, which his illness does not suggest."
+    },
+    {
+     "t": "Liver biopsy",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      18
+     ],
+     "why": "The abscess has already been sampled; the missing step is to look for the source."
+    },
+    {
+     "t": "Amoebic serology",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      7
+     ],
+     "why": "Culture has already grown bacteria."
+    },
+    {
+     "t": "No test, as CT was normal",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Gastrointestinal cancer can easily be missed on initial imaging."
+    }
+   ],
+   "idea": "In pyogenic liver abscess with no obvious source, luminal imaging or colonoscopy should be seriously considered."
+  },
+  {
+   "id": "livabs-sba-eye",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Find the source, watch for spread",
+   "stem": "A 51-year-old man is on day 3 of intravenous antibiotics for a Klebsiella liver abscess, which has been drained. This morning he has pain and blurred vision in his right eye. The eye is red and he can only count fingers with it.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Emergency ophthalmology assessment",
+     "role": "key",
+     "rows": [
+      28,
+      29
+     ]
+    },
+    {
+     "t": "Chloramphenicol eye drops and review",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Drops treat conjunctivitis, which does not cause this loss of vision."
+    },
+    {
+     "t": "Routine optician appointment on discharge",
+     "role": "do not",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "Spread to the eye can happen with this organism, so delay is unsafe."
+    },
+    {
+     "t": "Change of antibiotic for a drug side effect",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      28
+     ],
+     "why": "Resistance may need a change, but painful loss of vision suggests spread to the eye."
+    },
+    {
+     "t": "Repeat CT of the liver to look for more pus",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "More drainage might be needed, but his sight is at immediate risk."
+    }
+   ],
+   "idea": "Hypervirulent Klebsiella liver abscess can spread through the blood to cause endophthalmitis."
+  },
+  {
+   "id": "livabs-sba-asp",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Scan it, then sample it",
+   "stem": "A 74-year-old man has a pyogenic liver abscess that is too small for a drain. He is stable, but still has a fever after 4 days of co-amoxiclav. Two sets of blood cultures are negative. Clotting is normal.",
+   "task": "What is the most appropriate way to guide the choice of antibiotic?",
+   "options": [
+    {
+     "t": "Culture of fluid aspirated from the abscess",
+     "role": "key",
+     "rows": [
+      18,
+      19,
+      23
+     ]
+    },
+    {
+     "t": "Appearance of the abscess on contrast-enhanced CT",
+     "role": "do not",
+     "rows": [
+      14,
+      18
+     ],
+     "why": "Radiological features cannot identify the cause; culture of the fluid can."
+    },
+    {
+     "t": "Level of C-reactive protein and white cell count",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      18
+     ],
+     "why": "These show inflammation, not which organism is present."
+    },
+    {
+     "t": "Third set of blood cultures and no other sample",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      18
+     ],
+     "why": "Blood culture gives a diagnosis less often than aspirate culture."
+    },
+    {
+     "t": "Stool culture for the usual bowel pathogens",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      7
+     ],
+     "why": "This looks for causes of gastroenteritis, not the organism in the liver."
+    }
+   ],
+   "idea": "In liver abscess, a microbiological diagnosis is most effectively obtained by culture of aspirated fluid."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "about": "Which open models read which folders (folder:rows) in the local-check trial (.github/workflows/local-check.yml).",
+ "jobs": [
+  {
+   "name": "qwen3.6-35b-a3b-v1",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "chickenpox:2,3,4,5,7,8,10 depression:46,47,48 pneumonia:54",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-v2",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "febrile-seizure:2,6,7,8,9,10,11 acute-kidney-injury:42,51 obstetric-cholestasis:30 overdose:56",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-v3",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "hydronephrosis:5,7,9,10,11,12,13 sumatriptan:14,29 optic-neuritis:41 polymyalgia-rheumatica:51",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-v4",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "retinal-vein-occlusion:2,3,4,5,6,7,9 sickle-cell-disease:35,37 atrial-fibrillation:33 tonsillitis:40",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-v5",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "chickenpox:15,16,17,19,20,23 testicular-torsion:42,43,44 hiv:29 deep-vein-thrombosis:45",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-v6",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "febrile-seizure:12,13,14,15,16,17 cataracts:38,39,40 urinary-tract-infection:24 mirtazapine:27",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-v7",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "hydronephrosis:14,15,17,19,20 kidney-stones:42,43,44,45 pregabalin:10 tamsulosin:24",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-v8",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "retinal-vein-occlusion:10,11,12,13,15 osteoporosis:3,6,12 gonorrhoea:40,41",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-v9",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "gastric-cancer:14,15,16,17 pericarditis:56,57,58,59 hypothyroidism:22 obsessive-compulsive-disorder:37",
+   "batch": "4"
+  }
+ ]
+}
