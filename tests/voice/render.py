@@ -1,10 +1,10 @@
 # Read-aloud recordings, step 2: renders each live story with Kokoro-82M (Apache-2.0), voice bf_emma (Sofia's pick, 15 Dec 2026),
-# into one small MP3 per story plus cue times per line, in app/assets/voice/. Only stories whose lines changed are rendered again.
+# into one small MP3 per story plus cue times per line, in app/assets/voice/. Only stories with new or reworded lines are rendered again.
 # Model files: kokoro-v1.0.onnx + voices-v1.0.bin from github.com/thewh1teagle/kokoro-onnx releases (model-files-v1.0).
-# Run: python3 tests/voice/render.py /tmp/voice-lines.json <model dir>   (pip install kokoro-onnx soundfile; needs ffmpeg)
+# Run both steps with: sh tests/voice/refresh.sh. This one alone: python3 tests/voice/render.py /tmp/voice-lines.json <model dir> [story names]
+# (pip install kokoro-onnx soundfile; needs ffmpeg), or --drop in place of the model dir to take out-of-date recordings away.
 import json, os, re, subprocess, sys, tempfile
-import numpy as np, soundfile as sf
-from kokoro_onnx import Kokoro
+import numpy as np
 
 VOICE, SR = 'bf_emma', 24000
 GAP, GAP_H = 0.40, 0.70  # seconds of quiet after a line, after a heading
@@ -23,7 +23,8 @@ def trim(a, th=0.004):
     if not len(idx): return a[:0]
     return a[max(0, idx[0] - int(.03 * SR)): idx[-1] + int(.06 * SR)]
 
-def main(lines_path, model_dir):
+def main(lines_path, model_dir, *only):
+    drop = model_dir == '--drop'
     lines = json.load(open(lines_path))
     os.makedirs(ROOT, exist_ok=True)
     mp = os.path.join(ROOT, 'voice.json')
@@ -38,6 +39,16 @@ def main(lines_path, model_dir):
         f = f'{slug(n)}-{h}.mp3'
         if old['s'].get(n, {}).get('f') == f and os.path.exists(os.path.join(ROOT, f)):
             out['s'][n] = old['s'][n]; continue
+        had = [c[0] for c in old['s'].get(n, {}).get('c', [])]; it = iter(had)
+        if had and all(l['k'] in it for l in L) and os.path.exists(os.path.join(ROOT, old['s'][n]['f'])):
+            out['s'][n] = old['s'][n]; continue  # lines were only taken away: the app plays line by line, so the recording still fits
+        if drop or (only and n not in only):
+            if n in old['s'] and not (drop and {l['k'] for l in L} - {c[0] for c in old['s'][n]['c']}): out['s'][n] = old['s'][n]
+            elif n in old['s']: print(f'{n}: recording taken away')
+            continue
+        if not k:
+            import soundfile as sf
+            from kokoro_onnx import Kokoro
         k = k or Kokoro(os.path.join(model_dir, 'kokoro-v1.0.onnx'), os.path.join(model_dir, 'voices-v1.0.bin'))
         parts, cues, t = [], [], 0.0
         for l in L:
@@ -59,4 +70,4 @@ def main(lines_path, model_dir):
     for x in os.listdir(ROOT):
         if x not in keep: os.remove(os.path.join(ROOT, x))
 
-if __name__ == '__main__': main(*sys.argv[1:3])
+if __name__ == '__main__': main(*sys.argv[1:])

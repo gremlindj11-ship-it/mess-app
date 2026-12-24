@@ -11,6 +11,7 @@ import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import vm from 'node:vm';
 import { objs, stamp } from './rights.mjs';
+import { heldRows } from './audit-holds.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname, OPEN = join(ROOT, 'content', 'open');
 const args = process.argv.slice(2), ROWQ = args.includes('--row') ? args.slice(args.indexOf('--row') + 1, args.indexOf('--row') + 3) : null;
@@ -26,7 +27,7 @@ const add = (folder, row, thing, id, status) => out.push({ folder, row: Number(r
 const folders = readdirSync(OPEN, { withFileTypes: true }).filter(e => e.isDirectory() && existsSync(join(OPEN, e.name, 'statements.csv'))).map(e => e.name).sort();
 const rowInfo = {};
 for (const f of folders) {
-  const held = new Set(read(join(OPEN, f, 'numbers.csv')).filter(r => r.result === 'held').map(r => Number(r.row)));
+  const held = new Set(read(join(OPEN, f, 'numbers.csv')).filter(r => r.result === 'held').map(r => Number(r.row)).concat(heldRows(f)));
   read(join(OPEN, f, 'statements.csv')).forEach((s, i) => { rowInfo[f + '|' + (i + 2)] = { stamp: stamp(s), state: held.has(i + 2) ? 'held (numbers)' : live.has(idOf(s)) ? 'agreed, in the app' : 'not agreed' }; });
   const st = json(join(OPEN, f, 'story.json'));
   if (st) {

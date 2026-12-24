@@ -2,14 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 18. Checked by at least one checker: 18. **Agreed by two: 11.**
-- Checklist items: 33. **With an agreed statement: 5.** Partly: 9. Written but not agreed: 7. Nothing found in the sources: 12.
+- Statements written: 24. Checked by at least one checker: 18. **Agreed by two: 11.**
+- Checklist items: 35. **With an agreed statement: 5.** Partly: 9. Written but not agreed: 9. Nothing found in the sources: 12.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc9605578 | 14 | 7 |
 | pmc9602170 | 3 | 3 |
 | pmc8627055 | 1 | 1 |
+| bihs-2023-hypertensive-crisis | 4 | 0 |
+| pmc13517984 | 1 | 0 |
+| pmc12916025 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -46,3 +49,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 31 | Why | How coronary involvement causes ischaemia | nothing found |  |
 | 32 | Why | How the dissection causes aortic regurgitation | nothing found |  |
 | 33 | Elsewhere in the world | Presentation and access to urgent imaging where resources are short | nothing found |  |
+| 34 | Must know | Emergency treatment | written, not agreed | 20, 21, 22, 23 |
+| 35 | Must know | What to avoid giving when it is suspected | written, not agreed | 24, 25 |

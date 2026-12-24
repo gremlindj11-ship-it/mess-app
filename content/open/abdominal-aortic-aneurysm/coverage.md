@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 35. Checked by at least one checker: 17. **Agreed by two: 11.**
-- Checklist items: 32. **With an agreed statement: 4.** Partly: 10. Written but not agreed: 14. Nothing found in the sources: 4.
+- Statements written: 36. Checked by at least one checker: 17. **Agreed by two: 11.**
+- Checklist items: 33. **With an agreed statement: 4.** Partly: 10. Written but not agreed: 15. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-abdominal-aortic-aneurysm | 14 | 10 |
+| nhs-abdominal-aortic-aneurysm | 15 | 10 |
 | pmc9506302 | 2 | 0 |
 | pmc10749949 | 5 | 1 |
 | pmc8773452 | 14 | 0 |
@@ -46,3 +46,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 30 | Why | How aneurysm diameter relates to rupture risk | written, not agreed | 19 |
 | 31 | Why | How rupture leads to shock | written, not agreed | 22, 26, 27 |
 | 32 | Elsewhere in the world | Screening and access to repair where resources are short | nothing found |  |
+| 33 | Must know | New pain in someone with a known aneurysm | written, not agreed | 37 |

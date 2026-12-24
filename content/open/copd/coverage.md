@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 19. **Agreed by two: 18.**
-- Checklist items: 37. **With an agreed statement: 9.** Partly: 13. Written but not agreed: 7. Nothing found in the sources: 8.
+- Statements written: 37. Checked by at least one checker: 19. **Agreed by two: 18.**
+- Checklist items: 38. **With an agreed statement: 9.** Partly: 13. Written but not agreed: 8. Nothing found in the sources: 8.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-copd | 12 | 11 |
 | pmc8539950 | 7 | 7 |
-| pmc9087316 | 7 | 0 |
+| pmc9087316 | 8 | 0 |
 | pmc10366209 | 5 | 0 |
 | pmc6315392 | 1 | 0 |
 | pmc11546100 | 2 | 0 |
@@ -55,3 +55,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 35 | Why | Why emphysema restricts airflow | agreed | 5 |
 | 36 | Why | Why hyperinflation causes breathlessness | partly | 6, 7, 32 |
 | 37 | Elsewhere in the world | Household air pollution and COPD where clean fuels are scarce | partly | 20 |
+| 38 | Must know | Who needs home oxygen | written, not agreed | 38 |

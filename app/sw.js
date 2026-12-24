@@ -58,6 +58,7 @@ const F=[
 'js/game/shelf.js',
 'js/game/ward.js',
 'js/exam.js',
+'js/candle.js',
 'js/exam.css',
 'js/game/bedside.js',
 'js/game/game.css',

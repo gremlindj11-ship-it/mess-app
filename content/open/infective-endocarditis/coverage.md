@@ -2,14 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 25. Checked by at least one checker: 25. **Agreed by two: 17.**
-- Checklist items: 43. **With an agreed statement: 14.** Partly: 10. Written but not agreed: 12. Nothing found in the sources: 7.
+- Statements written: 27. Checked by at least one checker: 25. **Agreed by two: 17.**
+- Checklist items: 44. **With an agreed statement: 14.** Partly: 10. Written but not agreed: 13. Nothing found in the sources: 7.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc7937698 | 8 | 3 |
 | nhs-endocarditis | 13 | 12 |
 | pmc9329978 | 4 | 2 |
+| pmc12702090 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -56,3 +57,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 41 | Why | How endocarditis can cause glomerulonephritis | nothing found |  |
 | 42 | Elsewhere in the world | Rheumatic valve disease as a substrate for endocarditis in endemic settings | agreed | 26 |
 | 43 | Elsewhere in the world | Recognising endocarditis where blood cultures or echocardiography are hard to access | nothing found |  |
+| 44 | Must know | Stroke in endocarditis: what is different | written, not agreed | 27, 28 |

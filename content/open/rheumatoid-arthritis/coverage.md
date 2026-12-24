@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 14. Checked by at least one checker: 14. **Agreed by two: 11.**
-- Checklist items: 22. **With an agreed statement: 15.** Partly: 3. Written but not agreed: 2. Nothing found in the sources: 2.
+- Statements written: 20. Checked by at least one checker: 14. **Agreed by two: 11.**
+- Checklist items: 24. **With an agreed statement: 15.** Partly: 3. Written but not agreed: 4. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -12,6 +12,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-rheumatoid-arthritis-symptoms | 3 | 2 |
 | nhs-rheumatoid-arthritis-diagnosis | 3 | 2 |
 | nhs-rheumatoid-arthritis-treatment | 3 | 3 |
+| mhra-methotrexate-weekly | 1 | 0 |
+| nhs-methotrexate-questions | 3 | 0 |
+| pmc7797010 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -37,3 +40,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 20 | Why | Why early treatment matters | agreed | 8, 14 |
 | 21 | Elsewhere in the world | Regional burden | nothing found |  |
 | 22 | Elsewhere in the world | Access to assessment or treatment | nothing found |  |
+| 23 | Must know | Taking methotrexate safely, and when to stop it | written, not agreed | 16, 17, 18, 19 |
+| 24 | Must know | One hot joint: ruling out infection | written, not agreed | 20, 21 |

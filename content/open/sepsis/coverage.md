@@ -2,14 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 54. Checked by at least one checker: 51. **Agreed by two: 37.**
-- Checklist items: 25. **With an agreed statement: 12.** Partly: 4. Written but not agreed: 5. Nothing found in the sources: 4.
+- Statements written: 55. Checked by at least one checker: 51. **Agreed by two: 37.**
+- Checklist items: 26. **With an agreed statement: 12.** Partly: 4. Written but not agreed: 6. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-sepsis | 18 | 10 |
 | pmc10179263 | 32 | 26 |
 | pmc11348270 | 4 | 1 |
+| pmc10380792 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -38,3 +39,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 23 | Why | Why lactate can rise | partly | 33 |
 | 24 | Elsewhere in the world | Global burden and mortality | written, not agreed | 21 |
 | 25 | Elsewhere in the world | Regional variation | written, not agreed | 19 |
+| 26 | Must know | What the team does in the first hour | written, not agreed | 56 |

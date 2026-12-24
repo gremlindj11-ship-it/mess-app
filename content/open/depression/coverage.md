@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 34. Checked by at least one checker: 14. **Agreed by two: 11.**
-- Checklist items: 22. **With an agreed statement: 8.** Partly: 4. Written but not agreed: 4. Nothing found in the sources: 6.
+- Statements written: 36. Checked by at least one checker: 14. **Agreed by two: 11.**
+- Checklist items: 23. **With an agreed statement: 8.** Partly: 4. Written but not agreed: 5. Nothing found in the sources: 6.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -14,6 +14,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc8395812 | 12 | 0 |
 | pmc12028769 | 3 | 0 |
 | pmc13186301 | 5 | 0 |
+| pmc8036742 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -39,3 +40,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 20 | Why | Why antidepressants should be tapered | written, not agreed | 15, 26 |
 | 21 | Elsewhere in the world | Regional burden | nothing found |  |
 | 22 | Elsewhere in the world | Access to assessment or treatment | nothing found |  |
+| 23 | Must know | Asking about suicide, and what to do about risk | written, not agreed | 36, 37 |

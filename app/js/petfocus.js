@@ -24,7 +24,17 @@ function pfStart(len, brk) {
   ui.pfSay = brk ? 'Stretch, drink something, look out of a window.' : 'Candle is lit. I will be quiet.'; ui.pfBreak = false; ui.pfDone = 0;
   clearInterval(pfT); pfT = setInterval(pfTick, 500); pfPaint(); pfCorner();
 }
-function pfEnd(say, offerBreak) { pfWax(PF); PF = null; clearInterval(pfT); pfT = 0; ui.pfSay = say; ui.pfBreak = !!offerBreak; ui.pfMissed = document.hidden && !document.getElementById('pfbox'); /* it ended while they were away: say it again when they are back */ if (!document.getElementById('pfbox')) pfFloat(say); /* a floating note: the page's own note can be scrolled out of sight */ pfPaint(); pfCorner(); }
+function pfEnd(say, offerBreak) { pfWax(PF); pfOut = Date.now(); pfOutH = Math.max(2, Math.round((PF_TALL[PF.len] || 8) * pfFrac())); PF = null; clearInterval(pfT); pfT = 0; ui.pfSay = say; ui.pfBreak = !!offerBreak; ui.pfMissed = document.hidden && !document.getElementById('pfbox'); /* it ended while they were away: say it again when they are back */ if (!document.getElementById('pfbox')) pfFloat(say); /* a floating note: the page's own note can be scrolled out of sight */ pfPaint(); pfCorner(); }
+// Both settings work while it is lit (Sofia, 23 Dec 2026: tapping "Keep going" did nothing, because More lights the candle before
+// the box opens and every choice in it was locked). A new length keeps the time already done. One you have already passed is
+// not taken: the candle would go out on the spot.
+function pfRelen(l) {
+  if (PF.brk) return 'That is for the next candle. This one is your break.';
+  const done = PF.up ? PF.sec : PF.total - PF.sec, was = PF.len; if (l === was) return 'It is already that long.';
+  if (l && done >= l * 60) { pfSave({ len: was }); return 'You have already done more than ' + l + ' minutes.'; }
+  PF.len = l; PF.up = l === 0; PF.total = l * 60 || 3600; PF.sec = l ? PF.total - done : done;
+  return l ? 'Now a ' + l + ' minute candle. What you have done still counts.' : 'Now an open candle. It counts up until you blow it out.';
+}
 // The wax pile on More (tools.js): minutes, candles and the longest candle per day, for the last two weeks. Breaks don't count.
 function pfWax(f) { if (!f || f.brk) return; const m = Math.round((f.up ? f.sec : f.len * 60 - Math.max(0, f.sec)) / 60); if (m < 1) return; const log = Object.assign({}, pfSet0().log), k = todayKey(), d = log[k] || [0, 0, 0]; log[k] = [d[0] + m, d[1] + 1, Math.max(d[2], m)]; const keep = Object.keys(log).sort().slice(-14); pfSave({ log: Object.fromEntries(keep.map(x => [x, log[x]])) }); }
 function pfTick() {
@@ -45,7 +55,7 @@ function pfAway(gone) {
 }
 document.addEventListener('visibilitychange', () => pfAway(document.hidden));
 // The scene, drawn small. glow: the soft light round the flame (left out in the corner, where it would sit on top of the page).
-function pfScene(x, glow) {
+function pfScene(x, glow) { // the small desk in the corner; the timer's own picture is candle.js
   x.clearRect(0, 0, PF_W, PF_H); const still = petStill();
   const set = pfSet(), lit = !!PF && !(PF.away && PF.leave === 'pause'), full = PF_FULL[PF ? PF.len : set.len] || 6 /* the five-minute break: a stub of a candle */, h = Math.max(2, Math.round(full * pfFrac())), ct = 40 - h, fl = still ? 0 : pfFl, done = ui.pfDone > Date.now();
   if (lit && glow) { x.fillStyle = '#FFF6DD'; for (let j = 0; j < PF_H; j++) for (let i = 0; i < PF_W; i++) { const d = Math.hypot(i - 64, j - (ct - 4)); if (d < 24 - fl && (d < 15 || (i + j) % 2 === 0)) x.fillRect(i, j, 1, 1); } }
@@ -59,13 +69,31 @@ function pfScene(x, glow) {
   if (lit) { x.fillStyle = '#FF8A3D'; x.fillRect(63, ct - 7 + fl, 3, 5 - fl); x.fillStyle = '#FFC93C'; x.fillRect(64, ct - 6 + fl, 1, 3 - fl); x.fillRect(63, ct - 4, 3, 1); }
   return { h, lit };
 }
+// The room behind the timer (candle.js), drawn five times a second while its box is open and the page is in view.
+const PF_TALL = { 15: 11, 25: 16, 45: 22, 60: 27, 0: 27 };
+let pfLoading = null, pfRoomT = 0, pfStep = 0, pfOut = 0;
+function pfLoad() { return pfLoading = pfLoading || loadScript('js/candle.js', () => typeof candleScene === 'function').then(() => { pfRoom(); pfMore(); }).catch(() => { pfLoading = null; }); }
+const pfPet = (mood) => { const key = db.pet.kind + mood + petAccSafe(); let im = pfImgs[key]; if (!im) { im = pfImgs[key] = new Image(); im.onload = pfDraw; im.src = petArt(db.pet.kind, mood, petAccSafe()); } return im.complete && im.naturalWidth ? im : null; };
+function pfRoom() {
+  const c = document.getElementById('pfcanvas'); if (!c || !petOn()) return; const lit = !!PF && !(PF.away && PF.leave === 'pause'), h = Math.max(2, Math.round((PF_TALL[PF ? PF.len : pfSet().len] || 8) * pfFrac()));
+  c.dataset.candle = h; c.dataset.lit = lit ? '1' : ''; if (typeof candleScene !== 'function') return;
+  const off = pfImgs.room || (pfImgs.room = Object.assign(document.createElement('canvas'), { width: CS_W, height: CS_H })), done = ui.pfDone > Date.now(), smoke = PF || petStill() ? 0 : Math.max(0, 1 - (Date.now() - pfOut) / 4000);
+  candleScene(off.getContext('2d'), { h: !PF && smoke ? pfOutH : h, lit, still: petStill(), t: pfStep, smoke, pet: pfPet(PF && PF.away ? 'sleep' : done ? 'cheer' : 'idle') });
+  const w = Math.max(CS_W, Math.ceil(c.clientWidth * (devicePixelRatio || 1) / CS_W) * CS_W); if (c.width !== w) { c.width = w; c.height = w / CS_W * CS_H; } const o = c.getContext('2d'); o.imageSmoothingEnabled = false; o.drawImage(off, 0, 0, c.width, c.height); /* whole-number scale; the browser only ever shrinks it a little */
+}
+function pfRoomTick() { if (!document.getElementById('pfcanvas')) { clearInterval(pfRoomT); pfRoomT = 0; return; } if (document.hidden || petStill()) return; pfStep++; pfRoom(); }
+let pfOutH = 0;
+// The little picture on More: the same candle, cut out of the same room.
+function pfMore() {
+  const c = document.getElementById('pfmore'); if (!c || typeof candleScene !== 'function') return; const off = Object.assign(document.createElement('canvas'), { width: CS_W, height: CS_H });
+  candleScene(off.getContext('2d'), { h: 24, lit: true, still: true, t: 0, pet: null }); c.width = 192; c.height = 232; const o = c.getContext('2d'); o.imageSmoothingEnabled = false; o.drawImage(off, 76, 30, 48, 58, 0, 0, 192, 232);
+}
 function pfDraw() {
-  if (!petOn()) return; const c = document.getElementById('pfcanvas'), mini = document.querySelector('.ask.askdesk canvas.pfmini'); if (!c && !mini) return;
+  if (!petOn()) return; pfRoom(); const mini = document.querySelector('.ask.askdesk canvas.pfmini'); if (!mini) return;
   const off = pfImgs.off || (pfImgs.off = Object.assign(document.createElement('canvas'), { width: PF_W, height: PF_H })), x = off.getContext('2d'), dpr = Math.max(1, Math.round(devicePixelRatio || 1));
   if (PF && !(PF.away && PF.leave === 'pause') && !petStill() && pfFl) pfPage ^= 1;
   const put = (cv, w, glow) => { if (cv.width !== w) { cv.width = w; cv.height = w / PF_W * PF_H; } const st = pfScene(x, glow), o = cv.getContext('2d'); o.imageSmoothingEnabled = false; o.clearRect(0, 0, cv.width, cv.height); o.drawImage(off, 0, 0, PF_W, PF_H, 0, 0, cv.width, cv.height); cv.dataset.candle = st.h; cv.dataset.lit = st.lit ? '1' : ''; };
-  if (c) { const s = Math.max(2, Math.min(4, Math.floor(c.parentElement.clientWidth / PF_W))); c.style.width = PF_W * s + 'px'; c.style.height = PF_H * s + 'px'; put(c, PF_W * s * dpr, true); }
-  if (mini) put(mini, PF_W * 2 * dpr, false);
+  put(mini, PF_W * 2 * dpr, false);
 }
 // ---------- the corner while the candle is lit (Sofia, 9 Dec 2026): the buddy moves to its desk and studies with the student
 // on every page, so the candle can be seen burning down, and going out, without the timer being open.
@@ -84,17 +112,14 @@ function pfCorner() {
 }
 const petAccSafe = () => typeof petAcc === 'function' ? petAcc() : '';
 function pfHTML() {
-  const s = pfSet(), on = !!PF, chip = (a, v, label, cur) => `<button class="btn sm" data-a="${a}" data-v="${v}" aria-pressed="${cur}"${on ? ' aria-disabled="true"' : ''}>${label}</button>`;
-  return `<div class="mbox pfbox"><div class="ihead"><h2 id="pfhd">Focus timer</h2><button class="ib" data-a="pfclose" aria-label="Close">×</button></div>
-  <div class="pfwrap"><canvas id="pfcanvas" role="img" aria-label="${esc(petName())} at a desk with a candle. The candle is the timer."></canvas></div>
-  <p class="s m pfline" id="pfsay" role="status">${esc(ui.pfSay || 'The candle is the timer. It burns down as the time passes.')}</p>
-  <div class="row pfrow"><button class="btn sm" data-a="pfpeek">${on && PF.up ? 'How long so far?' : 'How long is left?'}</button><span class="s" id="pfbub" role="status" hidden></span></div>
+  const s = pfSet(), on = !!PF, cur = on && !PF.brk ? PF.len : s.len, chip = (a, v, label, now) => `<button data-a="${a}" data-v="${v}" aria-pressed="${now}">${label}</button>`;
+  return `<div class="mbox pfbox"><h2 id="pfhd" class="twvh">Focus timer</h2><canvas id="pfcanvas" role="img" aria-label="${esc(petName())} at a desk by a window at night, with a candle. The candle is the timer."></canvas><button class="ib pfx" style="border-radius:50%;background:#1b1838b3;color:#fff" data-a="pfclose" aria-label="Close">×</button><div class="pfbody">
+  <div class="pftop"><p class="pfline" id="pfsay" role="status">${esc(ui.pfSay || 'It burns down as you work.')}</p><button class="tlink s" data-a="pfpeek">${on && PF.up ? 'How long so far?' : 'How long is left?'}</button></div><p class="s" id="pfbub" role="status" hidden></p>
   ${s.nums ? `<p class="pfnum" id="pfnum">${on ? pfText() : pfFmt(s.len * 60)}</p>` : ''}
-  <h3 class="lh" id="pflenh">Length</h3><div class="row pfchips" role="group" aria-labelledby="pflenh">${PF_LENS.map(l => chip('pflen', l, pfLenName(l), (on ? PF.len : s.len) === l)).join('')}</div>
-  <h3 class="lh" id="pfleaveh">If I leave Mess</h3><div class="row pfchips" role="group" aria-labelledby="pfleaveh">${chip('pfleave', 'pause', 'Pause', s.leave === 'pause')}${chip('pfleave', 'keep', 'Keep going', s.leave === 'keep')}</div>
+  <h3 class="s m" id="pflenh">Minutes</h3><div class="pfseg" role="group" aria-labelledby="pflenh">${PF_LENS.map(l => chip('pflen', l, l ? l + '<span class="twvh"> min</span>' : 'Open', cur === l)).join('')}</div>
+  <h3 class="s m" id="pfleaveh">If I leave Mess</h3><div class="pfseg" role="group" aria-labelledby="pfleaveh">${chip('pfleave', 'pause', 'Pause', s.leave === 'pause')}${chip('pfleave', 'keep', 'Keep going', s.leave === 'keep')}</div>
   <label class="s pfnums"><input type="checkbox" data-pfnums ${s.nums ? 'checked' : ''}> Show the numbers too</label>
-  <div class="row" style="margin-top:12px;gap:8px">${on ? '<button class="btn" data-a="pfstop">Blow it out</button>' : `<button class="btn pri" data-a="pfgo">Light the candle</button>${ui.pfBreak ? '<button class="btn" data-a="pfbreak">5 minute break</button>' : ''}`}</div>
-  <p class="s m" style="margin:10px 0 0">Closing this leaves the candle as it is. Nothing is kept but these settings.</p></div>`;
+  <div class="pfgo">${on ? '<button class="btn" data-a="pfstop">Blow it out</button>' : `<button class="btn pri" data-a="pfgo">Light the candle</button>${ui.pfBreak ? '<button class="btn" data-a="pfbreak">5 minute break</button>' : ''}`}</div></div></div>`;
 }
 function pfPaint(focusSel) {
   const m = document.getElementById('pfbox'); if (!m) return; const a = document.activeElement, sel = focusSel || (a && m.contains(a) && a.dataset && a.dataset.a ? `[data-a="${a.dataset.a}"]${a.dataset.v !== undefined ? `[data-v="${a.dataset.v}"]` : ''}` : a && a.matches && a.matches('[data-pfnums]') ? '[data-pfnums]' : '');
@@ -104,7 +129,7 @@ function pfOpen() {
   if (!petOn() || document.getElementById('pfbox')) return; ui.askOpen = false; render();
   const m = document.createElement('div'); m.id = 'pfbox'; m.className = 'overlay'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); m.setAttribute('aria-labelledby', 'pfhd'); document.body.appendChild(m);
   m.addEventListener('change', (e) => { if (e.target.matches('[data-pfnums]')) { pfSave({ nums: e.target.checked }); pfPaint('[data-pfnums]'); } });
-  pfPaint('[data-a="pfgo"], [data-a="pfstop"]'); if (PF && !pfT) pfT = setInterval(pfTick, 500);
+  pfPaint('[data-a="pfgo"], [data-a="pfstop"]'); pfLoad(); if (!pfRoomT) pfRoomT = setInterval(pfRoomTick, 200); if (PF && !pfT) pfT = setInterval(pfTick, 500);
 }
 function pfClose() { const m = document.getElementById('pfbox'); if (!m) return; m.remove(); const b = document.querySelector('.ask'); if (b) try { b.focus({ preventScroll: true }); } catch (e) { } }
 document.addEventListener('keydown', (e) => {
@@ -114,8 +139,8 @@ document.addEventListener('keydown', (e) => {
 }, true);
 Object.assign(act, {
   petfocus: () => pfOpen(), pfclose: () => pfClose(),
-  pflen: (v) => { if (PF) { ui.pfSay = 'Blow it out first to change the length.'; return pfPaint(); } const l = +v; if (!PF_LENS.includes(l)) return; pfSave({ len: l }); ui.pfBreak = false; ui.pfSay = l ? 'A ' + l + ' minute candle.' : 'An open candle. It counts up until you blow it out.'; pfPaint(); },
-  pfleave: (v) => { if (PF) { ui.pfSay = 'Blow it out first to change that.'; return pfPaint(); } pfSave({ leave: v === 'keep' ? 'keep' : 'pause' }); ui.pfSay = v === 'keep' ? 'If you leave, the candle keeps burning.' : 'If you leave, the candle waits for you.'; pfPaint(); },
+  pflen: (v) => { const l = +v; if (!PF_LENS.includes(l)) return; pfSave({ len: l }); ui.pfBreak = false; if (PF) { ui.pfSay = pfRelen(l); return pfPaint(); } ui.pfSay = l ? 'A ' + l + ' minute candle.' : 'An open candle. It counts up until you blow it out.'; pfPaint(); },
+  pfleave: (v) => { pfSave({ leave: v === 'keep' ? 'keep' : 'pause' }); if (PF) PF.leave = v === 'keep' ? 'keep' : 'pause'; ui.pfSay = v === 'keep' ? 'If you leave, the candle keeps burning.' : 'If you leave, the candle waits for you.'; pfPaint(); },
   pfgo: () => { pfStart(pfSet().len, false); pfPaint('[data-a="pfstop"]'); },
   pfbreak: () => { pfStart(5, true); pfPaint('[data-a="pfstop"]'); },
   pfstop: () => { if (!PF) return; pfEnd('Blown out. Every minute counts.', false); pfPaint('[data-a="pfgo"]'); },
@@ -124,4 +149,4 @@ Object.assign(act, {
 
 // After each redraw the corner button is new: paint the desk into it. Called from boot.js's render chain, which is the
 // one that survives (boot.js rebuilds render from renderBase, so a wrapper made here would be dropped).
-function pfAfterRender() { if (PF) pfDraw(); }
+function pfAfterRender() { if (PF) pfDraw(); if (document.getElementById('pfmore')) pfLoad().then(pfMore); }

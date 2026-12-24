@@ -64,12 +64,12 @@ function petGameOpen(from) {
   if (PG || !petOn()) return;
   const img = {}; ['idle', 'cheer', 'sleep'].forEach(m => { const i = new Image(); i.onload = () => pgDraw(); i.src = petArt(db.pet.kind, m, petAcc()); img[m] = i; });
   const off = document.createElement('canvas'); off.width = PG_W; off.height = PG_H;
-  PG = { from: from || '', img, off, foot: 45, raf: 0, ready: false }; pgNew();
+  PG = { from: from || '', waited: !!(from && PET_WAITS[from]), img, off, foot: 45, raf: 0, ready: false }; pgNew();
   const m = document.createElement('div'); m.id = 'pgbox'; m.className = 'overlay'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); m.setAttribute('aria-labelledby', 'pghd');
   m.innerHTML = `<div class="mbox pgbox"><div class="ihead"><h2 id="pghd">Beat runner</h2><button class="ib" data-a="petgameclose" aria-label="Close the game">×</button></div><div class="pgwrap"><canvas id="pgcanvas" tabindex="0" role="img" aria-label="Beat runner: your buddy running along a heartbeat trace"></canvas></div><p class="s m" id="pghelp" role="status"></p><p class="s m">Nothing is saved, not even the score.</p><div class="row pgready" id="pgready" role="status" hidden></div><div class="row"><button class="btn sm" data-a="petgameclose">Stop playing</button></div></div>`;
   document.body.appendChild(m); pgSay(); pgDraw();
   const c = document.getElementById('pgcanvas'); c.addEventListener('pointerdown', (e) => { e.preventDefault(); pgJump(); }); try { c.focus({ preventScroll: true }); } catch (e) { }
-  PG.watch = setInterval(() => { if (PG && PG.from && !PET_WAITS[PG.from]) pgReady(); }, 300);
+  PG.watch = setInterval(() => { if (PG && PG.waited && !PET_WAITS[PG.from]) pgReady(); }, 300); // opened from the Toolbox, nothing was being waited for
 }
 document.addEventListener('keydown', (e) => {
   if (!PG) return;

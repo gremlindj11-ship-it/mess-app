@@ -17,6 +17,7 @@ import { allowSend } from './rights.mjs';
 import { join } from 'node:path';
 import { seat, blocked } from './checkers.mjs';
 import { createHash } from 'node:crypto';
+import { heldRows, heldItemIds } from './audit-holds.mjs';
 
 const args = process.argv.slice(2), dir = args[0], opt = (k) => { const i = args.indexOf(k); return i > 0 ? args[i + 1] : ''; }, has = (k) => args.includes(k);
 if (!dir || !existsSync(join(dir, 'cards.json'))) { console.log('✗ give a folder that has a cards.json'); process.exit(1); }
@@ -36,6 +37,7 @@ const CF = ['claims.csv', 'statements.csv'].find(f => existsSync(join(dir, f))) 
 const cons = existsSync(join(dir, 'consensus.csv')) ? Object.fromEntries(objs(join(dir, 'consensus.csv')).map(r => [r.row, r.status])) : {};
 // numbers.csv decides holds too, so a stale consensus.csv can't let a held row through
 if (existsSync(join(dir, 'numbers.csv'))) for (const n of objs(join(dir, 'numbers.csv'))) if (n.result === 'held') cons[n.row] = 'held';
+for (const n of heldRows(dir)) cons[n] = 'held'; // taken off the site by hand (tools/audit-holds.mjs)
 const claim = (n) => claims[n - 2], sentence = (c) => `${c.subject} ${c.relation} ${c.object}`.replace(/\s+/g, ' ').trim();
 const nums = (s) => (String(s).replace(/(\d),(\d{3})/g, '$1$2').match(/\d+(\.\d+)?/g) || []);
 const wc = (s) => String(s || '').trim().split(/\s+/).filter(Boolean).length;
@@ -44,7 +46,7 @@ const steps = existsSync(join(dir, 'story.json')) ? (JSON.parse(readFileSync(joi
 const stamp = (c) => sha(JSON.stringify([c.front, c.back, c.rows, c.kind])).slice(0, 12);
 
 // ---- The flaw check ----
-const KINDS = ['recall', 'why', 'trap'], fail = [], warn = [], seen = new Set(), fronts = new Set(), heldItems = new Set(); // heldItems: rest on a row the numbers check holds; left out, not a fault
+const KINDS = ['recall', 'why', 'trap'], fail = [], warn = [], seen = new Set(), fronts = new Set(), heldItems = heldItemIds(dir); // heldItems: rest on a row the numbers check holds; left out, not a fault
 for (const c of CS) {
   const F = (m) => fail.push(`${c.id || '(no id)'}: ${m}`), W = (m) => warn.push(`${c.id}: ${m}`);
   if (!/^[a-z0-9-]{3,60}$/.test(c.id || '') || seen.has(c.id)) F('needs its own id (lowercase letters, numbers, dashes)'); seen.add(c.id);

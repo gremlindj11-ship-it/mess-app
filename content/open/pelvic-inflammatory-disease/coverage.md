@@ -2,19 +2,22 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 18. Checked by at least one checker: 0. **Agreed by two: 0.**
-- Checklist items: 7. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 7. Nothing found in the sources: 0.
+- Statements written: 22. Checked by at least one checker: 18. **Agreed by two: 16.**
+- Checklist items: 9. **With an agreed statement: 7.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-pelvic-inflammatory-disease-pid | 18 | 0 |
+| nhs-pelvic-inflammatory-disease-pid | 19 | 16 |
+| pmc8344968 | 3 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What PID is | written, not agreed | 2 |
-| 2 | Causes | STIs and other causes and risks | written, not agreed | 11, 12 |
-| 3 | Presentation | Symptoms | written, not agreed | 3, 4, 5 |
-| 4 | Escalation | Urgent and emergency signs | written, not agreed | 6, 7 |
-| 5 | Investigations | History examination and tests | written, not agreed | 8, 9, 10 |
-| 6 | Management | Antibiotics partners and sex | written, not agreed | 13, 14, 15, 16, 17 |
-| 7 | Complications | Complications if not treated early | written, not agreed | 18, 19 |
+| 1 | Definition | What PID is | agreed | 2 |
+| 2 | Causes | STIs and other causes and risks | agreed | 11, 12 |
+| 3 | Presentation | Symptoms | agreed | 3, 4, 5 |
+| 4 | Escalation | Urgent and emergency signs | agreed | 6, 7 |
+| 5 | Investigations | History examination and tests | agreed | 8, 9, 10 |
+| 6 | Management | Antibiotics partners and sex | agreed | 13, 14, 15, 16, 17 |
+| 7 | Complications | Complications if not treated early | agreed | 18, 19 |
+| 8 | Must know | Ruling out an ectopic pregnancy | written, not agreed | 20, 21 |
+| 9 | Must know | Antibiotics, and when to start them | written, not agreed | 22, 23 |

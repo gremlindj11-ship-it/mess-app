@@ -79,7 +79,7 @@ function pickUp() {
 // Find a topic from Home: type, then tap a result. Results are drawn in place so the box keeps its focus.
 function homeFind() {
   if (ui.todayEdit || SAMPLE) return '';
-  return `<div class="homefind"><label class="s m" for="hfind">Find a topic</label><input class="f" id="hfind" data-hfind type="search" autocomplete="off" placeholder="A condition or drug, like AF or apixaban" data-enter="hfindfirst" value="${esc(ui.hfindQ || '')}"><div id="hfindout" class="hfindout" aria-live="polite">${hfindOut(ui.hfindQ)}</div></div>`;
+  return `<div class="homefind"><label class="s m" for="hfind">${gameList().length ? 'Find a topic or a game' : 'Find a topic'}</label><input class="f" id="hfind" data-hfind type="search" autocomplete="off" placeholder="A condition or drug, like AF or apixaban" data-enter="hfindfirst" value="${esc(ui.hfindQ || '')}"><div id="hfindout" class="hfindout" aria-live="polite">${hfindOut(ui.hfindQ)}</div></div>`;
 }
 function homeFindHits(q) {
   q = String(q || '').trim().toLowerCase(); if (q.length < 2) return [];
@@ -91,8 +91,8 @@ document.addEventListener('input', (e) => {
   ui.hfindQ = t.value; out.innerHTML = hfindOut(t.value);
 });
 function hfindOut(v) {
-  v = String(v || ''); const hits = homeFindHits(v);
-  return hits.length ? hits.map(h => `<button class="hfindhit" data-a="hfindgo" data-v="${esc(h.name)}"><b>${esc(h.name)}</b><span class="s m">${esc(h.kind === 'd' ? 'Drug' : h.area)}</span></button>`).join('') : v.trim().length >= 2 ? '<p class="s m" style="margin:8px 0 0">No topic by that name. <button class="tlink" data-a="go" data-v="Topics">See all topics</button></p>' : '';
+  v = String(v || ''); const hits = homeFindHits(v), places = placeRows(v);
+  return hits.length || places ? hits.map(h => `<button class="hfindhit" data-a="hfindgo" data-v="${esc(h.name)}"><b>${esc(h.name)}</b><span class="s m">${esc(h.kind === 'd' ? 'Drug' : h.area)}</span></button>`).join('') + places : v.trim().length >= 2 ? '<p class="s m" style="margin:8px 0 0">No topic by that name. <button class="tlink" data-a="go" data-v="Topics">See all topics</button></p>' : '';
 }
 // Notes the topic you're on (called after each draw) and, as you read a story, the step you've reached.
 // The topic you open is noted, unless you're partway through a story: then only reading another story (scrolling it) moves
@@ -214,7 +214,7 @@ function customPanel() {
 }
 Object.assign(act, {
   hfindgo: (v) => { if (!TOPICS.has(v)) return; ui.hfindQ = ''; go('Topics'); act.topicopen(v); },
-  hfindfirst: () => { const el = document.getElementById('hfind'), h = el ? homeFindHits(el.value)[0] : null; if (h) act.hfindgo(h.name); },
+  hfindfirst: () => { const el = document.getElementById('hfind'), h = el ? homeFindHits(el.value)[0] : null, p = el ? placeFind(el.value)[0] : null; if (h) act.hfindgo(h.name); else if (p) act.placego(p[2]); },
   pickup: () => { const r = db.resume; if (!r || !TOPICS.has(r.n)) return; const k = r.step || 0; act.topicopen(r.n); if (k > 0) setTimeout(() => { const el = document.getElementById('sstep' + k); if (el) el.scrollIntoView({ block: 'start' }); }, 80); },
   dayadd: () => { const raw = val('dayin'); if (!raw) return; const p = parseDay(raw); if (!p) { const n = $('#daynote'); if (n) n.textContent = 'Add a time and what it is, like 2pm teaching.'; return; } if (p.label) p.label = p.label.charAt(0).toUpperCase() + p.label.slice(1); db.day.push({ ...p, date: todayKey() }); db.dayUsed = true; ui.dayOpen = null; save(); render(); },
   secon: (k) => { db.todayOn[k] = true; save(); render(); },

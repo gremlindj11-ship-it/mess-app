@@ -150,6 +150,7 @@ function gates(t, Q, stIn) {
     const r = node([join(TOOLS, 'build-story.mjs'), join('content', 'open', t.folder), '--check', '--ship', '--out', out]);
     const bad = r.out.split('\n').filter(l => /^✗/.test(l) && !/is out of date for \d+ stor/.test(l));
     if (/stays out of the app|has not read|not in the app yet/.test(r.out)) return { ok: false, why: 'story: not every summary is confirmed by a model that did not write it, or some need fixing', who: /\d+ to fix|disputed/.test(r.out) ? 'writer' : 'checkers' };
+    if (/waits for the student read/.test(r.out)) return { ok: false, why: 'story: nobody has read it for what a student would take away, or something unsafe is open (tools/takeaway.mjs)', who: 'checkers' };
     if (bad.length) return { ok: false, why: 'story: ' + bad[0].slice(2, 160), who: 'writer' };
     return r.code === 0 || /is out of date for \d+ stor/.test(r.out) ? { ok: true } : { ok: false, why: 'story: build-story.mjs failed', who: 'writer' };
   });

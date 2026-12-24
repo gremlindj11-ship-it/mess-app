@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 38. Checked by at least one checker: 20. **Agreed by two: 17.**
-- Checklist items: 39. **With an agreed statement: 4.** Partly: 18. Written but not agreed: 5. Nothing found in the sources: 12.
+- Statements written: 43. Checked by at least one checker: 20. **Agreed by two: 17.**
+- Checklist items: 41. **With an agreed statement: 4.** Partly: 18. Written but not agreed: 7. Nothing found in the sources: 12.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -13,6 +13,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc9995188 | 8 | 0 |
 | pmc12733500 | 4 | 0 |
 | pmc11200696 | 2 | 0 |
+| nhs-blood-in-urine | 1 | 0 |
+| nhs-bladder-cancer-symptoms | 1 | 0 |
+| pmc12267776 | 3 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -55,3 +58,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 37 | Why | Why progression and risk differ between people | nothing found |  |
 | 38 | Elsewhere in the world | Kidney disease of unknown cause in endemic farming communities | partly | 19, 20 |
 | 39 | Elsewhere in the world | Access to diagnosis and care where resources are limited | partly | 19 |
+| 40 | Must know | Blood in the urine: ruling out other causes | written, not agreed | 40, 41 |
+| 41 | Must know | Slowing progression, medicines to stop, and when dialysis is urgent | written, not agreed | 42, 43, 44 |

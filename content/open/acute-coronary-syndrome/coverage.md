@@ -2,26 +2,29 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 76. Checked by at least one checker: 76. **Agreed by two: 40.**
-- Checklist items: 38. **With an agreed statement: 20.** Partly: 10. Written but not agreed: 7. Nothing found in the sources: 1.
+- Statements written: 80. Checked by at least one checker: 76. **Agreed by two: 61.**
+- Checklist items: 40. **With an agreed statement: 20.** Partly: 15. Written but not agreed: 4. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-heart-attack | 16 | 11 |
+| nhs-heart-attack | 16 | 15 |
 | pmc6855329 | 11 | 9 |
-| nhs-angina | 6 | 0 |
-| nhs-coronary-heart-disease | 1 | 0 |
-| pmc9683083 | 6 | 0 |
-| nhs-pericarditis | 2 | 0 |
-| pmc7408729 | 1 | 0 |
-| pmc12787086 | 31 | 20 |
-| pmc5329082 | 2 | 0 |
+| nhs-angina | 6 | 5 |
+| nhs-coronary-heart-disease | 1 | 1 |
+| pmc9683083 | 6 | 5 |
+| nhs-pericarditis | 2 | 2 |
+| pmc7408729 | 1 | 1 |
+| pmc12787086 | 31 | 21 |
+| pmc5329082 | 2 | 2 |
+| pmc11366986 | 1 | 0 |
+| pmc8467899 | 2 | 0 |
+| pmc5967999 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition and measurement | Meaning and spectrum of acute coronary syndrome | written, not agreed | 44 |
+| 1 | Definition and measurement | Meaning and spectrum of acute coronary syndrome | partly | 44 |
 | 2 | Definition and measurement | ST-elevation and non-ST-elevation presentations | partly | 12, 35 |
-| 3 | Definition and measurement | Unstable angina and myocardial infarction | written, not agreed | 44 |
+| 3 | Definition and measurement | Unstable angina and myocardial infarction | partly | 44 |
 | 4 | Definition and measurement | Biomarker evidence of myocardial injury | partly | 9, 47 |
 | 5 | Causes and risk factors | Coronary atherosclerosis and acute plaque change | agreed | 6, 30, 50, 51 |
 | 6 | Causes and risk factors | Coronary thrombosis and interrupted blood supply | agreed | 4, 50 |
@@ -46,8 +49,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 25 | Emergencies and referral | Emergency action for suspected acute coronary syndrome | partly | 2, 16, 17, 26, 34 |
 | 26 | Emergencies and referral | Immediate complications needing resuscitation | agreed | 17, 33, 46, 75, 76 |
 | 27 | Outcomes | Complications prognosis and recurrent events | partly | 22, 29, 31, 32, 75 |
-| 28 | Confused with | Acute coronary syndrome compared with stable angina | written, not agreed | 24, 25, 26, 27, 28 |
-| 29 | Confused with | Acute coronary syndrome compared with other life-threatening chest-pain causes | written, not agreed | 33, 37, 38, 39 |
+| 28 | Confused with | Acute coronary syndrome compared with stable angina | partly | 24, 25, 26, 27, 28 |
+| 29 | Confused with | Acute coronary syndrome compared with other life-threatening chest-pain causes | partly | 33, 37, 38, 39 |
 | 30 | Confused with | Myocardial injury compared with myocardial infarction | agreed | 8, 9, 13, 23, 47, 59 |
 | 31 | Often missed | Patients without typical chest pain | agreed | 10, 11, 40, 77 |
 | 32 | Often missed | Early nondiagnostic ECG or biomarker results | partly | 12 |
@@ -55,5 +58,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 34 | Why | Why a coronary event causes myocardial ischaemia | agreed | 4, 5, 28 |
 | 35 | Why | Why ECG and biomarker findings can differ | partly | 8, 12, 13, 23, 37, 47 |
 | 36 | Why | Why early restoration of blood flow matters | partly | 41, 76 |
-| 37 | Elsewhere in the world | Regional burden and presentation of acute coronary syndrome | written, not agreed | 43 |
+| 37 | Elsewhere in the world | Regional burden and presentation of acute coronary syndrome | partly | 43 |
 | 38 | Elsewhere in the world | Recognition and access to care for acute coronary syndrome where resources are limited | nothing found |  |
+| 39 | Must know | How fast the ECG is done, and what happens next in STEMI | written, not agreed | 78 |
+| 40 | Must know | Aspirin and opening the artery | written, not agreed | 79, 80, 81 |

@@ -11,6 +11,7 @@
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import vm from 'node:vm';
+import { heldRows } from './audit-holds.mjs';
 
 export const ROOT = new URL('../', import.meta.url);
 const read = (p) => readFileSync(new URL(p, ROOT), 'utf8'), has = (p) => existsSync(new URL(p, ROOT));
@@ -42,7 +43,7 @@ export function draftOf(dir, live = LIVE) {
   // a verdict counts only against the wording it read
   if (checks.some(f => load(base + f).some(v => v.verdict && v.verdict !== 'confirmed' && texts.has(v.text)))) return { topic: st.topic, off: 'a checker disputed a line' };
   const claims = load(base + 'statements.csv'), rows = (n) => claims[n - 2];
-  const bad = new Set([...load(base + 'numbers.csv').filter(r => r.result === 'held').map(r => +r.row), ...load(base + 'consensus.csv').filter(r => ['held', 'unresolved', 'disputed'].includes(r.status)).map(r => +r.row)]);
+  const bad = new Set([...load(base + 'numbers.csv').filter(r => r.result === 'held').map(r => +r.row), ...load(base + 'consensus.csv').filter(r => ['held', 'unresolved', 'disputed'].includes(r.status)).map(r => +r.row), ...heldRows(base)]);
   const files = new Map(), src = (c) => { if (!files.has(c.source_id)) files.set(c.source_id, JSON.parse(read(`content/open-sources/${c.source_id}.json`))); return files.get(c.source_id); };
   const name = (j) => j.kind === 'article' ? `${(j.authors || '').split(',')[0].replace(/ et al$/, '').replace(/ [A-Z]{1,4}$/, '')} ${j.year}` : j.kind === 'nhs' ? 'NHS' : j.kind === 'govuk' ? 'GOV.UK' : j.title;
   const used = new Set(), out = [], drop = (x) => hasFigure(x) || HOLDS.has(`${st.topic}|${x}`);

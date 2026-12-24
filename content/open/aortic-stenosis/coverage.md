@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 79. Checked by at least one checker: 79. **Agreed by two: 57.**
-- Checklist items: 41. **With an agreed statement: 27.** Partly: 6. Written but not agreed: 2. Nothing found in the sources: 6.
+- Statements written: 80. Checked by at least one checker: 79. **Agreed by two: 57.**
+- Checklist items: 42. **With an agreed statement: 27.** Partly: 6. Written but not agreed: 3. Nothing found in the sources: 6.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-heart-valve-disease | 7 | 6 |
-| pmc8486019 | 32 | 26 |
+| pmc8486019 | 33 | 26 |
 | pmc10417789 | 37 | 22 |
 | pmc8878614 | 3 | 3 |
 
@@ -55,3 +55,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 39 | Why | Why the second heart sound becomes soft | nothing found |  |
 | 40 | Elsewhere in the world | Rheumatic aortic valve disease where rheumatic fever is common | partly | 11, 12, 78 |
 | 41 | Elsewhere in the world | Access to valve replacement where resources are short | agreed | 78, 79, 80 |
+| 42 | Must know | When someone with symptoms is referred for a new valve | written, not agreed | 81 |

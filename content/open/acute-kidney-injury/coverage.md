@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 18. **Agreed by two: 17.**
-- Checklist items: 24. **With an agreed statement: 8.** Partly: 10. Written but not agreed: 3. Nothing found in the sources: 3.
+- Statements written: 42. Checked by at least one checker: 18. **Agreed by two: 17.**
+- Checklist items: 25. **With an agreed statement: 8.** Partly: 10. Written but not agreed: 4. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -12,6 +12,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc9408949 | 1 | 1 |
 | pmc9821234 | 12 | 0 |
 | pmc11084889 | 5 | 0 |
+| pmc13858569 | 5 | 0 |
+| pmc6588653 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -39,3 +41,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 22 | Why | Why obstruction reduces function | written, not agreed | 32 |
 | 23 | Elsewhere in the world | Burden across regions | nothing found |  |
 | 24 | Elsewhere in the world | Access to kidney support | nothing found |  |
+| 25 | Must know | High potassium: spotting it and treating it | written, not agreed | 38, 39, 40, 41, 42, 43 |

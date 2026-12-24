@@ -2,16 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 28. Checked by at least one checker: 25. **Agreed by two: 25.**
-- Checklist items: 43. **With an agreed statement: 13.** Partly: 18. Written but not agreed: 1. Nothing found in the sources: 11.
+- Statements written: 30. Checked by at least one checker: 25. **Agreed by two: 25.**
+- Checklist items: 44. **With an agreed statement: 13.** Partly: 18. Written but not agreed: 2. Nothing found in the sources: 11.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc10036770 | 14 | 14 |
+| pmc10036770 | 15 | 14 |
 | pmc11396481 | 4 | 4 |
 | nhs-mitral-valve-problems | 8 | 6 |
 | pmc8878614 | 1 | 1 |
-| pmc13540021 | 1 | 0 |
+| pmc13540021 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -58,3 +58,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 41 | Why | Why ejection fraction can look preserved despite reduced forward flow | agreed | 2 |
 | 42 | Elsewhere in the world | Mitral regurgitation in populations where rheumatic heart disease is common | agreed | 7 |
 | 43 | Elsewhere in the world | Access to diagnosis and valve care in rheumatic-endemic settings | partly | 26 |
+| 44 | Must know | Sudden severe regurgitation: emergency care | written, not agreed | 30, 31 |

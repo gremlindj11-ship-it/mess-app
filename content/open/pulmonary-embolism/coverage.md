@@ -2,16 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 64. Checked by at least one checker: 61. **Agreed by two: 40.**
-- Checklist items: 39. **With an agreed statement: 14.** Partly: 14. Written but not agreed: 3. Nothing found in the sources: 8.
+- Statements written: 66. Checked by at least one checker: 64. **Agreed by two: 42.**
+- Checklist items: 40. **With an agreed statement: 14.** Partly: 14. Written but not agreed: 4. Nothing found in the sources: 8.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-pulmonary-embolism | 12 | 10 |
-| pmc9104204 | 13 | 8 |
-| pmc9504600 | 17 | 13 |
+| pmc9104204 | 13 | 9 |
+| pmc9504600 | 17 | 14 |
 | pmc9964264 | 12 | 6 |
 | pmc6375098 | 10 | 3 |
+| pmc13190918 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -54,3 +55,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 37 | Why | Why the heart rate rises and oxygen falls | partly | 25, 27, 38 |
 | 38 | Why | Why anticoagulants do not dissolve the clot but stop it growing | partly | 44 |
 | 39 | Elsewhere in the world | Clots and their diagnosis where scanning and blood tests are scarce | nothing found |  |
+| 40 | Must know | Who should not have thrombolysis | written, not agreed | 66, 67 |

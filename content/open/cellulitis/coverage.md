@@ -2,12 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 16. Checked by at least one checker: 16. **Agreed by two: 11.**
-- Checklist items: 22. **With an agreed statement: 9.** Partly: 3. Written but not agreed: 4. Nothing found in the sources: 6.
+- Statements written: 20. Checked by at least one checker: 16. **Agreed by two: 11.**
+- Checklist items: 23. **With an agreed statement: 9.** Partly: 3. Written but not agreed: 5. Nothing found in the sources: 6.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-cellulitis | 16 | 11 |
+| nhs-necrotising-fasciitis | 3 | 0 |
+| pmc8016375 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -33,3 +35,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 20 | Why | Why swelling may persist | nothing found |  |
 | 21 | Elsewhere in the world | Regional burden | nothing found |  |
 | 22 | Elsewhere in the world | Access to care | nothing found |  |
+| 23 | Must know | Necrotising fasciitis: the signs not to miss | written, not agreed | 18, 19, 20, 21 |

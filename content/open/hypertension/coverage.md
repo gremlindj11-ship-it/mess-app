@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 95. Checked by at least one checker: 95. **Agreed by two: 59.**
-- Checklist items: 49. **With an agreed statement: 37.** Partly: 3. Written but not agreed: 6. Nothing found in the sources: 3.
+- Statements written: 102. Checked by at least one checker: 95. **Agreed by two: 59.**
+- Checklist items: 52. **With an agreed statement: 37.** Partly: 3. Written but not agreed: 9. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -14,6 +14,10 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | bihs-2024-referral-management | 7 | 5 |
 | clinmed-2026-secondary-hypertension | 7 | 3 |
 | bihs-2023-hypertensive-crisis | 10 | 7 |
+| gov-ace-arb-pregnancy | 3 | 0 |
+| pmc11881908 | 1 | 0 |
+| pmc11389756 | 1 | 0 |
+| gov-hyperkalaemia-spironolactone | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -66,3 +70,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 47 | Outcomes | Complications | agreed | 94, 95 |
 | 48 | Outcomes | What treatment achieves | agreed | 95, 96 |
 | 49 | Telling it apart | White coat effect, pain and anxiety, measurement error | agreed | 8 |
+| 50 | Must know | Stopping ACE inhibitors and ARBs in pregnancy | written, not agreed | 97, 98, 99 |
+| 51 | Must know | Who should not have labetalol | written, not agreed | 100, 101 |
+| 52 | Must know | Checking potassium before a fourth drug | written, not agreed | 102, 103 |

@@ -93,20 +93,20 @@ function ocToWard() {
 function ocStart() {
   const p = ocPrefs(), all = ocTopics(), size = OC_SIZES.find(s => s[0] === p.size), have = p.topics.flatMap(n => itemsOf(n).qs).length, beds = Math.min(size[2], have);
   return `<div class="oc ocstart"><h1 style="font:600 24px/1.25 Geist,sans-serif;letter-spacing:0;margin:8px 0 12px" tabindex="-1" id="octop">On call</h1><p class="m" style="margin:0 0 14px">A short shift on a ward. Each bed is one decision. No score and no clock.</p>
-${OC_PIC}${ocFixes()}
 <h3 class="lh" id="ocsizeh">Shift</h3><div class="row occhips" role="group" aria-labelledby="ocsizeh">${OC_SIZES.map(([k, l, , d]) => `<button class="btn sm ocsize" data-a="ocsize" data-v="${k}" aria-pressed="${p.size === k}"><span>${l}</span><small>${d}</small></button>`).join('')}</div>
-<h3 class="lh" id="octopich">Topics</h3><div class="row occhips" role="group" aria-labelledby="octopich">${all.map(n => `<button class="btn sm" data-a="octopic" data-v="${esc(n)}" aria-pressed="${p.topics.includes(n)}">${esc(n)}</button>`).join('')}</div>
+<div class="row" style="margin-top:14px"><button class="btn pri" data-a="ocgo">Start the shift</button></div>
+${OC_PIC}${ocFixes()}
+<details class="dd octops" id="octops"${ui.ocTops ? ' open' : ''}><summary class="tlink" id="octopich">Topics: ${p.topics.length === all.length ? 'all' : p.topics.length} ▾</summary><div class="row occhips" role="group" aria-labelledby="octopich">${all.map(n => `<button class="btn sm" data-a="octopic" data-v="${esc(n)}" aria-pressed="${p.topics.includes(n)}">${esc(n)}</button>`).join('')}</div></details>
 <h3 class="lh" id="ocevh">What can happen</h3><div class="row occhips" role="group" aria-labelledby="ocevh">${OC_EVENTS.filter(([k]) => k !== 'call' || ocOther(p.topics).length).map(([k, l, d]) => `<button class="btn sm ocsize" data-a="ocev" data-v="${k}" aria-pressed="${!!p[k]}"><span>${l}</span><small>${d}</small></button>`).join('')}</div>
-<p class="s m" id="ocnote" role="status" style="margin:10px 0 14px">${beds < size[2] ? `${plural(beds, 'bed', 'beds')} this time: that is every checked question in what you picked. ` : ''}A missed decision comes back once. Only topics with checked questions are here.</p>
-<div class="row"><button class="btn pri" data-a="ocgo">Start the shift</button></div></div>`;
+<p class="s m" id="ocnote" role="status" style="margin:10px 0 14px">${beds < size[2] ? `${plural(beds, 'bed', 'beds')} this time: that is every checked question in what you picked. ` : ''}A missed decision comes back once. Only topics with checked questions are here.</p></div>`;
 }
 const ocTitle = (b, i) => b.call ? 'Phone · Ward 7' : `Bed ${i + 1}${b.name ? ' · ' + esc(b.name) : ''}`;
 function ocWard() {
   const O = ui.oc, pts = ocPts(O), left = pts.filter(b => b.state !== 'done').length, name = OC_SIZES.find(s => s[0] === O.size)[1];
-  const bed = (b, i) => { const inner = `<canvas class="ocbedpic" data-ocbed="${i}" width="27" height="9" aria-hidden="true"></canvas><b>${ocTitle(b, i)}</b>${O.news === i ? '<span class="s ocnew">Just admitted</span>' : ''}<span class="tag">${esc(b.q.n)}</span><span class="s ocst">${OC_STATE[b.state]}</span>`; return ocReady(b) ? `<button class="ocbed ${b.state}" data-a="ocbed" data-v="${i}">${inner}</button>` : `<div class="ocbed ${b.state}">${inner}</div>`; };
+  const bed = (b, i) => { const inner = `<canvas class="ocbedpic" data-ocbed="${i}" width="27" height="9" aria-hidden="true"></canvas><b>${ocTitle(b, i)}</b>${O.news === i ? '<span class="s ocnew">Just admitted</span>' : ''}${b.log.length ? `<span class="tag">${esc(b.q.n)}</span>` : ''}<span class="s ocst">${OC_STATE[b.state]}</span>`; return ocReady(b) ? `<button class="ocbed ${b.state}" data-a="ocbed" data-v="${i}">${inner}</button>` : `<div class="ocbed ${b.state}">${inner}</div>`; };
   return `<div class="oc ocward${O.size === 'night' ? ' ocnight' : ''}"><h1 style="font:600 24px/1.25 Geist,sans-serif;letter-spacing:0;margin:8px 0 12px" tabindex="-1" id="octop">${name} shift</h1><p class="m" style="margin:0 0 12px">${left} of ${pts.length} patients still with you. See anyone who is waiting or back.</p>
 ${ocPet(O.rang >= 0 ? 'ask' : 'idle', O.rang >= 0 ? ocLine('bell', O.rang + 1) : ocLine('start'))}
-${O.ring ? `<div class="card ocring" id="ocring" role="status"><p style="margin:0 0 8px"><b>The phone.</b> Ward 7 would like a second opinion. <span class="tag">${esc(O.ring.q.n)}</span></p><div class="row" style="gap:8px"><button class="btn sm pri" data-a="ocanswer">Answer it</button><button class="btn sm" data-a="ocletring">Let it ring</button></div></div>` : ''}
+${O.ring ? `<div class="card ocring" id="ocring" role="status"><p style="margin:0 0 8px"><b>The phone.</b> Ward 7 would like a second opinion.</p><div class="row" style="gap:8px"><button class="btn sm pri" data-a="ocanswer">Answer it</button><button class="btn sm" data-a="ocletring">Let it ring</button></div></div>` : ''}
 ${OC_PIC}
 <div class="ocbeds">${O.beds.map(bed).join('')}</div>
 <div class="row" style="margin-top:16px"><button class="btn sm" data-a="ocend">End shift now</button></div></div>`;
@@ -114,7 +114,7 @@ ${OC_PIC}
 function ocBedHTML() {
   const O = ui.oc, b = O.beds[O.cur], x = b.q, ans = O.pick !== null, hide = x.first && !O.shown && !ans, k = stepOf(x.n, x.step);
   const more = ans && k >= 0 ? `<details class="dd ddinline ocmore"><summary class="tlink">Learn more about this</summary><p class="s m" style="margin:8px 0">${esc(x.n)} › ${esc(x.step)}</p>${stepBodyHTML(x.n, k)}</details>` : '';
-  return `<div class="oc ocbedview"><div class="row ochead"><h1 style="font:600 24px/1.25 Geist,sans-serif;letter-spacing:0;margin:0" tabindex="-1" id="octop">${ocTitle(b, O.cur)}</h1><span class="tag">${esc(x.n)}</span>${O.look ? '<span class="s m">Another look</span>' : ''}${typeof sugBtn === 'function' ? sugBtn(x.n, 'q.' + x.id, 'question') : ''}</div>
+  return `<div class="oc ocbedview"><div class="row ochead"><h1 style="font:600 24px/1.25 Geist,sans-serif;letter-spacing:0;margin:0" tabindex="-1" id="octop">${ocTitle(b, O.cur)}</h1>${ans ? `<span class="tag">${esc(x.n)}</span>` : ''}${O.look ? '<span class="s m">Another look</span>' : ''}${typeof sugBtn === 'function' ? sugBtn(x.n, 'q.' + x.id, 'question') : ''}</div>
 <div class="occard" id="occard"><p class="stfront">${esc(x.stem)}${x.task ? ' <b>' + esc(x.task) + '</b>' : ''}</p>${hide ? `<p class="s m" style="margin:0 0 8px">Answer it in your head first.</p><div class="row"><button class="btn sm pri" data-a="ocshow">Show the options</button></div>` : x.opts.map((o, i) => `<button class="opt ${ans && i === x.a ? 'ok' : ''} ${ans && i === O.pick && i !== x.a ? 'no' : ''}" data-a="ocpick" data-v="${i}"${ans ? ' aria-disabled="true"' : ''}>${'ABCDE'[i]}. ${esc(o)}</button>`).join('')}
 ${ans ? `<div class="card" id="ocfb" role="status" tabindex="-1" style="margin-top:8px">${esc(x.idea)}${O.pick !== x.a && x.why[O.pick] ? `<p class="s" style="margin:8px 0 0"><b>Why not ${'ABCDE'[O.pick]}:</b> ${esc(x.why[O.pick])}</p>` : ''}</div><p class="s m stchk">${STEP_CHECKED}</p>` : ''}</div>
 ${more}${ans ? `<div class="row" style="margin-top:12px"><button class="btn pri" data-a="ocback">Back to the ward</button></div>` : `<div class="row" style="margin-top:12px"><button class="btn sm" data-a="ocback">Back to the ward</button></div>`}</div>`;
@@ -152,7 +152,7 @@ const ocShow = (sel) => { render(); window.scrollTo(0, 0); ocFocus(sel); };
 
 Object.assign(act, {
   ocsize: (v) => { if (!OC_SIZES.some(s => s[0] === v)) return; ocSave({ size: v }); render(); ocFocus(`[data-a="ocsize"][data-v="${v}"]`); },
-  octopic: (v) => { const all = ocTopics(); if (!all.includes(v)) return; const p = ocPrefs(), t = p.topics.includes(v) ? p.topics.filter(n => n !== v) : [...p.topics, v]; if (!t.length) { toast('Keep at least one topic.'); return; } ocSave({ topics: all.filter(n => t.includes(n)) }); render(); const b = [...document.querySelectorAll('[data-a="octopic"]')].find(x => x.dataset.v === v); if (b) try { b.focus({ preventScroll: true }); } catch (e) { } },
+  octopic: (v) => { const all = ocTopics(); if (!all.includes(v)) return; const p = ocPrefs(), t = p.topics.includes(v) ? p.topics.filter(n => n !== v) : [...p.topics, v]; if (!t.length) { toast('Keep at least one topic.'); return; } ocSave({ topics: all.filter(n => t.includes(n)) }); ui.ocTops = true; render(); const b = [...document.querySelectorAll('[data-a="octopic"]')].find(x => x.dataset.v === v); if (b) try { b.focus({ preventScroll: true }); } catch (e) { } },
   ocgo: () => { const p = ocPrefs(), beds = ocDeal(p.topics, OC_SIZES.find(s => s[0] === p.size)[2]); if (!beds.length) { toast('No checked questions in those topics yet.'); return; } ocSave({}); const k0 = window.MESS_OC_FIXED ? 0 : Math.floor(Math.random() * OC_NAMES.length); beds.forEach((b, i) => { b.name = ocName(b.q.stem, window.MESS_OC_FIXED ? i : k0 + i * 3); }); ui.oc = { k0, admit: p.admit, call: p.call && ocOther(p.topics).length > 0, news: -1, ring: null, key: KEY, stage: 'ward', size: p.size, topics: p.topics, beds, tick: 0, cur: -1, pick: null, shown: false, rang: -1 }; ocShow(); },
   ocbed: (v) => { const O = ui.oc, i = +v; if (!O || !O.beds[i] || !ocReady(O.beds[i])) return; O.cur = i; O.pick = null; O.shown = false; O.look = O.beds[i].again; O.stage = 'bed'; ocShow(); },
   ocshow: () => { const O = ui.oc; if (!O || O.stage !== 'bed') return; O.shown = true; render(); ocFocus('#occard .opt'); },
@@ -160,7 +160,7 @@ Object.assign(act, {
     const O = ui.oc; if (!O || O.stage !== 'bed' || O.pick !== null) return; const b = O.beds[O.cur], i = +v; if (!(i >= 0 && i < b.q.opts.length)) return;
     const ok = i === b.q.a; O.pick = i; b.log.push({ ok }); O.tick++; itemLogged(b.q.n, b.q.id, ok);
     if (ok || b.again) b.state = 'done'; else { b.again = true; b.state = 'away'; b.readyAt = O.tick + 2; }
-    render(); ocFocus('#ocfb');
+    render(); ocFocus('#ocfb'); { const f = document.getElementById('ocfb'); if (f && f.getBoundingClientRect().bottom > innerHeight - 70) f.scrollIntoView({ block: 'center' }); } // only when it would be off the screen
   },
   ocev: (v) => { if (!OC_EVENTS.some(e => e[0] === v)) return; ocSave({ [v]: !ocPrefs()[v] }); render(); ocFocus(`[data-a="ocev"][data-v="${v}"]`); },
   ocanswer: () => { const O = ui.oc; if (!O || O.stage !== 'ward' || !O.ring) return; O.beds.push({ q: O.ring.q, state: 'new', again: false, readyAt: 0, log: [], call: true, name: 'Ward 7' }); O.ring = null; act.ocbed(O.beds.length - 1); },

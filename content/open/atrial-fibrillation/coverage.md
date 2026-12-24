@@ -2,16 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 25. Checked by at least one checker: 23. **Agreed by two: 20.**
-- Checklist items: 38. **With an agreed statement: 5.** Partly: 20. Written but not agreed: 4. Nothing found in the sources: 9.
+- Statements written: 31. Checked by at least one checker: 23. **Agreed by two: 20.**
+- Checklist items: 41. **With an agreed statement: 5.** Partly: 20. Written but not agreed: 7. Nothing found in the sources: 9.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-atrial-fibrillation | 17 | 13 |
 | pmc8744894 | 4 | 4 |
-| pmc11666470 | 2 | 1 |
+| pmc11666470 | 5 | 1 |
 | pmc8878614 | 1 | 1 |
 | pmc7218776 | 1 | 1 |
+| pmc9225082 | 2 | 0 |
+| pmc8348761 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -53,3 +55,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 36 | Why | Why altering rate or rhythm can affect symptoms | nothing found |  |
 | 37 | Elsewhere in the world | Atrial fibrillation in rheumatic heart disease in endemic settings | partly | 23 |
 | 38 | Elsewhere in the world | Atrial fibrillation in Chagas heart disease in endemic settings | partly | 24 |
+| 39 | Must know | Anticoagulation before cardioversion | written, not agreed | 27, 28 |
+| 40 | Must know | What to do when someone is unstable | written, not agreed | 29 |
+| 41 | Must know | Who is offered an anticoagulant | written, not agreed | 30, 31, 32 |

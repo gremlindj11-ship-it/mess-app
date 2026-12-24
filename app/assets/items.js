@@ -8,75 +8,6 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
-    "id": "abdominal-aortic-aneurysm-04",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "How it is found",
-    "stem": "An abdominal aortic aneurysm is found on a test arranged for another condition. The patient feels well.",
-    "task": "How does this presentation fit the usual pattern?",
-    "options": [
-     {
-      "t": "An incidental, asymptomatic finding is typical",
-      "role": "key",
-      "rows": [
-       5
-      ]
-     },
-     {
-      "t": "An incidental finding usually causes back pain",
-      "role": "do not",
-      "rows": [
-       5,
-       6
-      ],
-      "why": "Pain can sometimes occur with growth. Aneurysms often cause no symptoms."
-     },
-     {
-      "t": "An incidental finding is unusual without symptoms",
-      "role": "do not",
-      "rows": [
-       5
-      ],
-      "why": "Aneurysms are usually found at screening or during other tests and often cause no symptoms."
-     }
-    ],
-    "idea": "Abdominal aortic aneurysms often cause no symptoms and are usually found through screening or other tests."
-   },
-   {
-    "id": "abdominal-aortic-aneurysm-05",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "How it is found",
-    "stem": "A patient with a growing abdominal aortic aneurysm notices a new sensation in the abdomen.",
-    "task": "Which sensation is described with aneurysm growth?",
-    "options": [
-     {
-      "t": "A pulsing feeling",
-      "role": "key",
-      "rows": [
-       6
-      ]
-     },
-     {
-      "t": "A change in palm colour",
-      "role": "elsewhere",
-      "rows": [
-       7
-      ],
-      "why": "Pale or grey skin is described among signs of possible rupture. The sensation linked with growth is abdominal pulsing."
-     },
-     {
-      "t": "Pain in the back",
-      "role": "elsewhere",
-      "rows": [
-       6
-      ],
-      "why": "Back pain can occur with growth. The abdominal sensation described is pulsing."
-     }
-    ],
-    "idea": "A growing aneurysm can sometimes cause a pulsing feeling in the abdomen."
-   },
-   {
     "id": "abdominal-aortic-aneurysm-07",
     "kind": "next step",
     "answer_first": true,
@@ -235,26 +166,6 @@ const ITEMS = {
     "story_step": "How it is found"
    },
    {
-    "id": "abdominal-aortic-aneurysm-12",
-    "kind": "recall",
-    "front": "What type of abdominal sensation may sometimes occur as an abdominal aortic aneurysm grows?",
-    "back": "A pulsing feeling in the abdomen.",
-    "rows": [
-     6
-    ],
-    "story_step": "How it is found"
-   },
-   {
-    "id": "abdominal-aortic-aneurysm-13",
-    "kind": "recall",
-    "front": "Where may a growing abdominal aortic aneurysm sometimes cause pain?",
-    "back": "The abdomen or back.",
-    "rows": [
-     6
-    ],
-    "story_step": "How it is found"
-   },
-   {
     "id": "abdominal-aortic-aneurysm-14",
     "kind": "recall",
     "front": "What is the main test for finding out whether an abdominal aortic aneurysm is present?",
@@ -343,7 +254,7 @@ const ITEMS = {
     "id": "acs-sba-type2",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How infarction happens",
+    "story_step": "Is it always a clot?",
     "stem": "A 79-year-old woman is admitted with melaena and a haemoglobin of 61 g/L. Two hours later she develops central chest tightness and breathlessness. Her ECG shows new ST depression and serial troponins rise. Coronary angiography after transfusion shows stable narrowing of the coronary arteries with no plaque rupture or thrombus.",
     "task": "What is the most likely diagnosis?",
     "options": [
@@ -387,7 +298,7 @@ const ITEMS = {
     "id": "acs-sba-chronic",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "How tests distinguish injury",
+    "story_step": "Is a raised troponin enough?",
     "stem": "A 66-year-old man on haemodialysis for kidney failure has a raised high-sensitivity troponin on routine pre-operative bloods. He has no chest pain or breathlessness, and his ECG is unchanged from last year apart from left ventricular hypertrophy. Repeat troponins three and six hours later are almost the same as the first.",
     "task": "What is the most likely explanation for the raised troponin?",
     "options": [
@@ -432,7 +343,7 @@ const ITEMS = {
     "id": "acs-sba-spasm",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "What hospital care and recovery can involve",
+    "story_step": "How is blood flow restored?",
     "stem": "A 47-year-old man has severe chest pain at rest with a small troponin rise. Angiography shows no plaque disruption. During the test one artery narrows tightly, reproducing his pain, and then opens fully again.",
     "task": "Which treatment is most appropriate for the cause of his pain?",
     "options": [
@@ -487,7 +398,7 @@ const ITEMS = {
     "id": "acs-sba-antiplatelet",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "What hospital care and recovery can involve",
+    "story_step": "How is blood flow restored?",
     "stem": "A 59-year-old man has just had a stent placed for a non-ST-elevation myocardial infarction. He has no history of bleeding or stroke, takes no anticoagulant and has no drug intolerances.",
     "task": "Which antiplatelet treatment is the usual default?",
     "options": [
@@ -537,7 +448,7 @@ const ITEMS = {
     "id": "acs-sba-ppi",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "What hospital care and recovery can involve",
+    "story_step": "How is blood flow restored?",
     "stem": "A 78-year-old woman is going home after a stent for a myocardial infarction. She takes aspirin and ticagrelor. She has had a bleeding gastric ulcer in the past and has mild anaemia.",
     "task": "What is the most appropriate step to reduce her risk of gastrointestinal bleeding?",
     "options": [
@@ -590,7 +501,7 @@ const ITEMS = {
     "id": "acs-sba-multivessel",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "What hospital care and recovery can involve",
+    "story_step": "How is blood flow restored?",
     "stem": "A 67-year-old man has an ST-elevation myocardial infarction. Angiography shows a blocked right coronary artery, which is the culprit, and tight narrowings in two other arteries. He is breathless with crackles at both lung bases.",
     "task": "What is the most appropriate plan for his coronary arteries?",
     "options": [
@@ -642,7 +553,7 @@ const ITEMS = {
     "id": "acs-sba-shock",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "What hospital care and recovery can involve",
+    "story_step": "How is blood flow restored?",
     "stem": "A 71-year-old woman is having an acute myocardial infarction. She is drowsy with cold hands, pulse 116/min and blood pressure 76/50 mmHg. Echocardiography shows a poorly contracting left ventricle. She is recognised as being in cardiogenic shock.",
     "task": "What is the central part of her treatment?",
     "options": [
@@ -695,7 +606,7 @@ const ITEMS = {
     "id": "acs-sba-ctca",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "How tests distinguish injury",
+    "story_step": "Is a raised troponin enough?",
     "stem": "A 45-year-old woman has had an episode of chest pain. Her ECG and serial troponins have not settled whether this is an acute coronary syndrome. She is now pain-free and stable, and her pre-test probability of coronary disease is low to intermediate.",
     "task": "Which investigation is most appropriate next?",
     "options": [
@@ -748,7 +659,7 @@ const ITEMS = {
     "id": "acs-sba-smoking",
     "kind": "next step",
     "answer_first": true,
-    "story_step": "What hospital care and recovery can involve",
+    "story_step": "What stops the next one?",
     "stem": "A 53-year-old man is recovering from a myocardial infarction. He smokes 20 cigarettes a day and wants to stop. He would like to use nicotine replacement and asks which form works best.",
     "task": "What is the most appropriate advice?",
     "options": [
@@ -805,7 +716,7 @@ const ITEMS = {
     "rows": [
      2
     ],
-    "story_step": "How infarction happens"
+    "story_step": "Do you wait and see?"
    },
    {
     "id": "acute-coronary-syndrome-02",
@@ -815,7 +726,7 @@ const ITEMS = {
     "rows": [
      4
     ],
-    "story_step": "How infarction happens"
+    "story_step": "Is it always a clot?"
    },
    {
     "id": "acute-coronary-syndrome-03",
@@ -825,7 +736,7 @@ const ITEMS = {
     "rows": [
      5
     ],
-    "story_step": "How infarction happens"
+    "story_step": "Is it always a clot?"
    },
    {
     "id": "acute-coronary-syndrome-04",
@@ -835,7 +746,7 @@ const ITEMS = {
     "rows": [
      6
     ],
-    "story_step": "How infarction happens"
+    "story_step": "Is it always a clot?"
    },
    {
     "id": "acute-coronary-syndrome-05",
@@ -845,7 +756,7 @@ const ITEMS = {
     "rows": [
      7
     ],
-    "story_step": "How infarction happens"
+    "story_step": "Is it always a clot?"
    },
    {
     "id": "acute-coronary-syndrome-06",
@@ -855,7 +766,7 @@ const ITEMS = {
     "rows": [
      7
     ],
-    "story_step": "How infarction happens"
+    "story_step": "Is it always a clot?"
    },
    {
     "id": "acute-coronary-syndrome-08",
@@ -865,7 +776,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "How it can present"
+    "story_step": "What does it look like?"
    },
    {
     "id": "acute-coronary-syndrome-09",
@@ -875,7 +786,7 @@ const ITEMS = {
     "rows": [
      3
     ],
-    "story_step": "How it can present"
+    "story_step": "What does it look like?"
    },
    {
     "id": "acute-coronary-syndrome-10",
@@ -885,7 +796,7 @@ const ITEMS = {
     "rows": [
      10
     ],
-    "story_step": "How it can present"
+    "story_step": "What does it look like?"
    },
    {
     "id": "acute-coronary-syndrome-12",
@@ -895,7 +806,7 @@ const ITEMS = {
     "rows": [
      16
     ],
-    "story_step": "When to get emergency help"
+    "story_step": "Do you wait and see?"
    },
    {
     "id": "acute-coronary-syndrome-13",
@@ -905,7 +816,7 @@ const ITEMS = {
     "rows": [
      16
     ],
-    "story_step": "When to get emergency help"
+    "story_step": "Do you wait and see?"
    },
    {
     "id": "acute-coronary-syndrome-14",
@@ -915,7 +826,7 @@ const ITEMS = {
     "rows": [
      16
     ],
-    "story_step": "When to get emergency help"
+    "story_step": "Do you wait and see?"
    },
    {
     "id": "acute-coronary-syndrome-16",
@@ -925,7 +836,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "How tests distinguish injury"
+    "story_step": "Is a raised troponin enough?"
    },
    {
     "id": "acute-coronary-syndrome-17",
@@ -935,7 +846,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "How tests distinguish injury"
+    "story_step": "Is a raised troponin enough?"
    },
    {
     "id": "acute-coronary-syndrome-19",
@@ -945,7 +856,7 @@ const ITEMS = {
     "rows": [
      12
     ],
-    "story_step": "How tests distinguish injury"
+    "story_step": "Is a raised troponin enough?"
    },
    {
     "id": "acute-coronary-syndrome-20",
@@ -955,7 +866,7 @@ const ITEMS = {
     "rows": [
      13
     ],
-    "story_step": "How tests distinguish injury"
+    "story_step": "Is a raised troponin enough?"
    },
    {
     "id": "acute-coronary-syndrome-22",
@@ -965,7 +876,7 @@ const ITEMS = {
     "rows": [
      15
     ],
-    "story_step": "What hospital care and recovery can involve"
+    "story_step": "How is blood flow restored?"
    },
    {
     "id": "acute-coronary-syndrome-23",
@@ -975,7 +886,7 @@ const ITEMS = {
     "rows": [
      19
     ],
-    "story_step": "What hospital care and recovery can involve"
+    "story_step": "What stops the next one?"
    },
    {
     "id": "acute-coronary-syndrome-24",
@@ -985,7 +896,7 @@ const ITEMS = {
     "rows": [
      20
     ],
-    "story_step": "What hospital care and recovery can involve"
+    "story_step": "What stops the next one?"
    }
   ]
  },
@@ -1437,77 +1348,6 @@ const ITEMS = {
     "idea": "Vasospastic angina involves transient, reversible coronary vasoconstriction and myocardial ischaemia. Its variable pattern includes non-exertional episodes at night or early in the morning that respond to nitrates."
    },
    {
-    "id": "angina-persistent-chest-pain",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "When chest symptoms need help",
-    "stem": "A man with diagnosed angina has chest pain that continues after a few minutes of rest and his angina medicine.",
-    "task": "What should he do now?",
-    "options": [
-     {
-      "t": "Call NHS 111 for advice",
-      "role": "elsewhere",
-      "rows": [
-       8,
-       9
-      ],
-      "why": "NHS 111 is advised for symptoms that come and go or for diagnosed angina that is worsening, more frequent, longer-lasting or starts at rest. Ongoing pain after rest or medicine needs 999."
-     },
-     {
-      "t": "Drive himself to A&E",
-      "role": "do not",
-      "rows": [
-       8
-      ],
-      "why": "The advice is to call 999 and follow the call-handler's instructions. He should not drive himself to A&E."
-     },
-     {
-      "t": "Call 999 immediately",
-      "role": "key",
-      "rows": [
-       8
-      ]
-     }
-    ],
-    "idea": "Chest pain that persists after a few minutes of rest or angina medicine in someone with diagnosed angina could be a heart attack. Call 999 immediately and do not drive yourself to A&E."
-   },
-   {
-    "id": "angina-more-frequent-episodes",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "When chest symptoms need help",
-    "stem": "A woman with diagnosed angina has more frequent episodes. Her discomfort has settled and she has no chest pain now.",
-    "task": "How should she seek help for the change?",
-    "options": [
-     {
-      "t": "Call 999 for an ambulance now",
-      "role": "elsewhere",
-      "rows": [
-       8,
-       9
-      ],
-      "why": "Call 999 for ongoing chest pain after rest or angina medicine, or other emergency features. Her current concern is an increase in frequency."
-     },
-     {
-      "t": "Call NHS 111 or use 111 online",
-      "role": "key",
-      "rows": [
-       9
-      ]
-     },
-     {
-      "t": "Arrange a routine cardiology visit",
-      "role": "elsewhere",
-      "rows": [
-       9,
-       10
-      ],
-      "why": "A GP refers someone with suspected angina to a cardiologist. NHS 111 is advised for more frequent episodes in someone with diagnosed angina."
-     }
-    ],
-    "idea": "Get help from NHS 111 if diagnosed angina becomes more frequent, worse, longer-lasting or occurs at rest."
-   },
-   {
     "id": "angina-ecg-purpose",
     "kind": "tell apart",
     "answer_first": true,
@@ -1783,16 +1623,6 @@ const ITEMS = {
     "story_step": "When chest symptoms need help"
    },
    {
-    "id": "angina-intermittent-symptoms",
-    "kind": "recall",
-    "front": "How should someone get help if chest pain or other angina symptoms come and go?",
-    "back": "Call NHS 111 or use NHS 111 online.",
-    "rows": [
-     9
-    ],
-    "story_step": "When chest symptoms need help"
-   },
-   {
     "id": "angina-referral",
     "kind": "recall",
     "front": "Which specialist will a GP refer someone to if they think that person may have angina?",
@@ -1887,59 +1717,6 @@ const ITEMS = {
  "Anxiety": {
   "order": "students",
   "questions": [
-   {
-    "id": "gad-sba-first",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Talking therapy first",
-    "stem": "A 31-year-old accountant sees her GP. For the past year she has worried most days about her work, her health and her family, and finds the worry hard to control. She sleeps poorly, feels tense and has missed work. The GP diagnoses generalised anxiety disorder. She has had no treatment before.",
-    "task": "What is the most appropriate first treatment to offer?",
-    "options": [
-     {
-      "t": "Cognitive behavioural therapy",
-      "role": "key",
-      "rows": [
-       8,
-       9
-      ]
-     },
-     {
-      "t": "An SSRI antidepressant",
-      "role": "elsewhere",
-      "rows": [
-       8,
-       10
-      ],
-      "why": "An SSRI is the usual medicine for GAD, but a GP will usually advise trying talking therapies before prescribing medicine."
-     },
-     {
-      "t": "A glass of wine to help her relax",
-      "role": "do not",
-      "rows": [
-       13
-      ],
-      "why": "Alcohol should not be used to relieve anxiety, as it contributes to it."
-     },
-     {
-      "t": "Avoiding situations that worry her",
-      "role": "do not",
-      "rows": [
-       14
-      ],
-      "why": "People with GAD are advised not to avoid situations that make them anxious, but to build up time in them slowly."
-     },
-     {
-      "t": "Community mental health referral",
-      "role": "elsewhere",
-      "rows": [
-       8,
-       11
-      ],
-      "why": "A community mental health team can help plan treatment, but a GP usually advises talking therapies before referring to a specialist."
-     }
-    ],
-    "idea": "For GAD, a GP will usually advise trying talking therapies, usually CBT, before prescribing medicine or referring to a specialist."
-   },
    {
     "id": "gad-sba-selfhelp",
     "kind": "next step",
@@ -2782,108 +2559,6 @@ const ITEMS = {
     "idea": "In calcific aortic stenosis, statins and LDL lowering do not slow progression, even at early stages; only valve repair or replacement is effective late on."
    },
    {
-    "id": "as-sba-bicuspid",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "What narrows the valve",
-    "stem": "A 44-year-old man has an ejection systolic murmur. Echocardiography shows calcific aortic stenosis with fixed obstruction at the valve. There is no commissural fusion, and the left ventricular outflow tract is normal.",
-    "task": "What is the most likely underlying valve anatomy or cause?",
-    "options": [
-     {
-      "t": "Dynamic obstruction from hypertrophic cardiomyopathy",
-      "role": "elsewhere",
-      "rows": [
-       50
-      ],
-      "why": "Dynamic subvalvular obstruction changes during the cardiac cycle; this obstruction is fixed and at the valve."
-     },
-     {
-      "t": "A bicuspid aortic valve",
-      "role": "key",
-      "rows": [
-       9
-      ]
-     },
-     {
-      "t": "Congenital stenosis first found in adulthood",
-      "role": "elsewhere",
-      "rows": [
-       13
-      ],
-      "why": "Congenital aortic stenosis is rarely diagnosed in adults; it is usually found in newborns or young children."
-     },
-     {
-      "t": "Rheumatic heart disease",
-      "role": "elsewhere",
-      "rows": [
-       11
-      ],
-      "why": "Rheumatic aortic stenosis is suggested by commissural fusion with a triangular systolic orifice."
-     },
-     {
-      "t": "A tricuspid valve with age-related calcification",
-      "role": "elsewhere",
-      "rows": [
-       9,
-       14
-      ],
-      "why": "Age-related calcification of a tricuspid valve is typical of older patients; bicuspid valves are much more frequent in younger patients."
-     }
-    ],
-    "idea": "In calcific aortic stenosis, a bicuspid valve is much more frequent in younger patients, and a tricuspid valve in older ones."
-   },
-   {
-    "id": "as-sba-heyde",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Complications and access",
-    "stem": "An 81-year-old woman has had three admissions in a year with gastrointestinal bleeding needing transfusion. Upper and lower endoscopy show no ulcer or tumour. She has an ejection systolic murmur, and echocardiography shows severe calcific aortic stenosis. She is otherwise well and keen for treatment.",
-    "task": "Which treatment is most likely to stop the bleeding in the long term?",
-    "options": [
-     {
-      "t": "Lifelong oral anticoagulation",
-      "role": "do not",
-      "rows": [
-       63
-      ],
-      "why": "Anticoagulants increase the risk of bleeding."
-     },
-     {
-      "t": "Aortic valve replacement",
-      "role": "key",
-      "rows": [
-       73,
-       55
-      ]
-     },
-     {
-      "t": "Native aortic valve repair",
-      "role": "elsewhere",
-      "rows": [
-       68
-      ],
-      "why": "Valve repair has limited durability, often needs reoperation and has largely fallen out of favour."
-     },
-     {
-      "t": "Balloon aortic valvuloplasty",
-      "role": "elsewhere",
-      "rows": [
-       66
-      ],
-      "why": "Valvuloplasty gives no long-term improvement because the valve can narrow again; it is a temporary bridge."
-     },
-     {
-      "t": "High-intensity statin therapy",
-      "role": "do not",
-      "rows": [
-       52
-      ],
-      "why": "Statins do not slow the progression of aortic valve calcification."
-     }
-    ],
-    "idea": "Aortic stenosis can cause gastrointestinal bleeding through acquired von Willebrand syndrome (Heyde's syndrome) from turbulent flow, and this is often relieved once the valve is replaced."
-   },
-   {
     "id": "as-sba-dynamic",
     "kind": "tell apart",
     "answer_first": true,
@@ -3180,16 +2855,6 @@ const ITEMS = {
     "story_step": "How the procedures differ"
    },
    {
-    "id": "as-mechanical-anticoagulation",
-    "kind": "recall",
-    "front": "Which type of replacement heart valve needs lifelong anticoagulants to prevent thrombosis and thromboembolism?",
-    "back": "A mechanical heart valve.",
-    "rows": [
-     63
-    ],
-    "story_step": "How the procedures differ"
-   },
-   {
     "id": "as-heyde-mechanism",
     "kind": "why",
     "front": "What feature of blood flow in aortic stenosis gives rise to acquired von Willebrand syndrome in Heyde's syndrome?",
@@ -3320,41 +2985,6 @@ const ITEMS = {
      }
     ],
     "idea": "Cold air can trigger asthma symptoms. Allergy in the person or their relatives may make asthma more likely."
-   },
-   {
-    "id": "asthma-home-monitor",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "How asthma is assessed",
-    "stem": "A GP investigates suspected asthma in a woman. They want her to measure how well her lungs work at home for a few weeks.",
-    "task": "Which equipment might she be given for this purpose?",
-    "options": [
-     {
-      "t": "A handheld peak flow meter",
-      "role": "key",
-      "rows": [
-       13
-      ]
-     },
-     {
-      "t": "A nebuliser for inhaled treatment",
-      "role": "elsewhere",
-      "rows": [
-       13,
-       22
-      ],
-      "why": "A nebuliser can deliver medicine during hospital treatment for a severe attack. A handheld peak flow meter can be used to measure lung function at home."
-     },
-     {
-      "t": "A kit for a blood test",
-      "role": "elsewhere",
-      "rows": [
-       13
-      ],
-      "why": "A blood test is sometimes used to check for signs of asthma. The handheld peak flow meter is what can be given to use at home for a few weeks."
-     }
-    ],
-    "idea": "To look for signs of asthma, a person may be given a handheld peak flow meter to use at home for a few weeks to check how well their lungs work."
    },
    {
     "id": "asthma-diagnosis-takes-time",
@@ -3533,42 +3163,6 @@ const ITEMS = {
      }
     ],
     "idea": "Call 999 during an asthma attack if the person has no inhaler, gets worse at any time, or does not improve after the maximum reliever dose."
-   },
-   {
-    "id": "asthma-hospital-treatment",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "When an attack needs emergency help",
-    "stem": "A patient has a severe asthma attack that does not get better. The hospital team starts treatment.",
-    "task": "Which intervention may be part of treatment in hospital?",
-    "options": [
-     {
-      "t": "Oxygen delivered through a mask",
-      "role": "key",
-      "rows": [
-       22
-      ]
-     },
-     {
-      "t": "Home peak flow monitoring for a few weeks",
-      "role": "elsewhere",
-      "rows": [
-       13,
-       22
-      ],
-      "why": "Home peak flow monitoring can check for signs of asthma. Oxygen through a mask may be used to treat a severe attack that does not improve."
-     },
-     {
-      "t": "A scheduled check of usual inhaler technique",
-      "role": "elsewhere",
-      "rows": [
-       15,
-       22
-      ],
-      "why": "Checking inhaler use is part of regular asthma follow-up. Hospital treatment of a severe, non-improving attack may include oxygen through a mask."
-     }
-    ],
-    "idea": "Severe attacks that do not improve may need hospital treatment, which may include oxygen through a mask, high-dose medicines through a nebuliser, or steroids as tablets or injections."
    }
   ],
   "cards": [
@@ -3721,26 +3315,6 @@ const ITEMS = {
      24
     ],
     "story_step": "How daily care is planned"
-   },
-   {
-    "id": "asthma-hospital",
-    "kind": "recall",
-    "front": "When may someone with a severe asthma attack need hospital treatment?",
-    "back": "When the attack does not get better.",
-    "rows": [
-     22
-    ],
-    "story_step": "When an attack needs emergency help"
-   },
-   {
-    "id": "asthma-nebuliser",
-    "kind": "recall",
-    "front": "What device may deliver high doses of medicine in hospital after a severe asthma attack that does not get better?",
-    "back": "A nebuliser.",
-    "rows": [
-     22
-    ],
-    "story_step": "When an attack needs emergency help"
    }
   ]
  },
@@ -3780,40 +3354,6 @@ const ITEMS = {
      }
     ],
     "idea": "A fast or irregular heartbeat with chest pain, breathlessness, fainting, one-sided weakness, sight loss, confusion or difficulty speaking needs a 999 call; do not drive yourself to A&E."
-   },
-   {
-    "id": "af-which-pattern",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "How it shows",
-    "stem": "A woman has episodes of a racing, fluttering heartbeat that start and stop on their own without any treatment.",
-    "task": "Which pattern of atrial fibrillation does this describe?",
-    "options": [
-     {
-      "t": "Persistent atrial fibrillation",
-      "role": "elsewhere",
-      "rows": [
-       5
-      ],
-      "why": "In persistent AF, symptoms stop after treatment."
-     },
-     {
-      "t": "Permanent atrial fibrillation",
-      "role": "elsewhere",
-      "rows": [
-       5
-      ],
-      "why": "In permanent AF, symptoms may be present all the time."
-     },
-     {
-      "t": "Paroxysmal atrial fibrillation",
-      "role": "key",
-      "rows": [
-       5
-      ]
-     }
-    ],
-    "idea": "Paroxysmal AF starts and stops on its own; persistent AF stops after treatment; permanent AF may give symptoms all the time."
    },
    {
     "id": "af-treat-the-cause",
@@ -3998,36 +3538,6 @@ const ITEMS = {
     "back": "At a routine check-up or during tests for something else.",
     "rows": [
      4
-    ],
-    "story_step": "How it shows"
-   },
-   {
-    "id": "af-paroxysmal",
-    "kind": "recall",
-    "front": "Paroxysmal atrial fibrillation: how do the symptoms behave?",
-    "back": "They start and stop on their own.",
-    "rows": [
-     5
-    ],
-    "story_step": "How it shows"
-   },
-   {
-    "id": "af-persistent",
-    "kind": "recall",
-    "front": "In which pattern of atrial fibrillation do symptoms stop after treatment?",
-    "back": "Persistent atrial fibrillation.",
-    "rows": [
-     5
-    ],
-    "story_step": "How it shows"
-   },
-   {
-    "id": "af-permanent",
-    "kind": "recall",
-    "front": "Permanent atrial fibrillation: how do the symptoms behave?",
-    "back": "They may be present all the time.",
-    "rows": [
-     5
     ],
     "story_step": "How it shows"
    },
@@ -4667,59 +4177,6 @@ const ITEMS = {
      }
     ],
     "idea": "Medicines that help a person pee, such as tamsulosin, are used for moderate or severe symptoms of an enlarged prostate."
-   },
-   {
-    "id": "bph-sba-red-flag",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "Get it checked",
-    "stem": "A 72-year-old man with known prostate enlargement and a weak stream calls because since this morning he has not been able to pass urine at all.",
-    "task": "What is the most appropriate advice?",
-    "options": [
-     {
-      "t": "Try lifestyle changes first",
-      "role": "elsewhere",
-      "rows": [
-       6,
-       10
-      ],
-      "why": "Lifestyle changes are for symptoms that cause few problems; not passing urine at all needs urgent help."
-     },
-     {
-      "t": "A routine GP review next month",
-      "role": "do not",
-      "rows": [
-       6
-      ],
-      "why": "Being unable to pass urine at all needs an urgent GP appointment or NHS 111."
-     },
-     {
-      "t": "Begin bladder training",
-      "role": "elsewhere",
-      "rows": [
-       6,
-       13
-      ],
-      "why": "Bladder training is support for living with an enlarged prostate; not passing urine at all needs urgent help."
-     },
-     {
-      "t": "Start finasteride tablets",
-      "role": "elsewhere",
-      "rows": [
-       6,
-       11
-      ],
-      "why": "Finasteride helps stop the prostate growing; not passing urine at all needs urgent help."
-     },
-     {
-      "t": "Urgent GP or NHS 111 help now",
-      "role": "key",
-      "rows": [
-       6
-      ]
-     }
-    ],
-    "idea": "A person with symptoms of an enlarged prostate who cannot pass urine at all should ask for an urgent GP appointment or get help from NHS 111."
    }
   ],
   "cards": [
@@ -4793,41 +4250,6 @@ const ITEMS = {
     "idea": "In bipolar disorder, medicine is not stopped unless a doctor says so, even when the person feels better."
    },
    {
-    "id": "bp-hypomania",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "High mood",
-    "stem": "A woman with bipolar disorder describes a few days of a mild high: more energy, less need for sleep and racing thoughts, without hallucinations.",
-    "task": "What is this mild high mood called?",
-    "options": [
-     {
-      "t": "Mania",
-      "role": "elsewhere",
-      "rows": [
-       5
-      ],
-      "why": "Mania is the name for a severe high mood; a mild high is hypomania."
-     },
-     {
-      "t": "Hypomania",
-      "role": "key",
-      "rows": [
-       5
-      ]
-     },
-     {
-      "t": "A stable time",
-      "role": "elsewhere",
-      "rows": [
-       4,
-       6
-      ],
-      "why": "Stable times are times without symptoms; more energy, less need for sleep and racing thoughts are high mood symptoms."
-     }
-    ],
-    "idea": "A high mood in bipolar disorder is called mania when severe and hypomania when mild."
-   },
-   {
     "id": "bp-pregnancy",
     "kind": "safety",
     "answer_first": true,
@@ -4865,16 +4287,6 @@ const ITEMS = {
   ],
   "cards": [
    {
-    "id": "bp-episode-length",
-    "kind": "recall",
-    "front": "In bipolar disorder, how long do high or low moods usually last at a time?",
-    "back": "A few days or weeks.",
-    "rows": [
-     4
-    ],
-    "story_step": "Highs, lows and stable times"
-   },
-   {
     "id": "bp-mania-name",
     "kind": "recall",
     "front": "In bipolar disorder, what is a severe high mood called?",
@@ -4893,16 +4305,6 @@ const ITEMS = {
      11
     ],
     "story_step": "Getting a diagnosis"
-   },
-   {
-    "id": "bp-parasite",
-    "kind": "recall",
-    "front": "Which parasite can raise the chance of bipolar disorder?",
-    "back": "Toxoplasma gondii.",
-    "rows": [
-     21
-    ],
-    "story_step": "What raises the chance"
    },
    {
     "id": "bp-crisis",
@@ -5034,40 +4436,6 @@ const ITEMS = {
  "Cataracts": {
   "order": "students",
   "questions": [
-   {
-    "id": "cat-dvla",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "Driving",
-    "stem": "A man with cataracts in both eyes drives to work. At his eye test his vision now fails the minimum driving standards.",
-    "task": "What must he do about driving?",
-    "options": [
-     {
-      "t": "Tell the DVLA about his vision",
-      "role": "key",
-      "rows": [
-       9
-      ]
-     },
-     {
-      "t": "Keep driving, as cataracts are very common",
-      "role": "do not",
-      "rows": [
-       9
-      ],
-      "why": "People with cataracts must tell the DVLA if their vision fails the minimum driving standards."
-     },
-     {
-      "t": "Keep driving until his cataract surgery",
-      "role": "do not",
-      "rows": [
-       9
-      ],
-      "why": "If vision fails the minimum driving standards, the person must tell the DVLA."
-     }
-    ],
-    "idea": "People with cataracts may still drive if their vision is good enough, but must tell the DVLA if it fails the minimum driving standards."
-   },
    {
     "id": "cat-awake",
     "kind": "tell apart",
@@ -5337,40 +4705,6 @@ const ITEMS = {
      }
     ],
     "idea": "Most people with chlamydia have no symptoms, and people without symptoms can still be tested."
-   },
-   {
-    "id": "chl-partners",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "Test, treat, test again",
-    "stem": "A woman has just tested positive for chlamydia and started antibiotics. She has a regular partner.",
-    "task": "What is the best advice about sex?",
-    "options": [
-     {
-      "t": "Her partner needs no test if well",
-      "role": "do not",
-      "rows": [
-       13
-      ],
-      "why": "Current and recent sexual partners need testing."
-     },
-     {
-      "t": "Sex is fine after her first tablet",
-      "role": "do not",
-      "rows": [
-       14
-      ],
-      "why": "She should avoid sex until she and any partner have finished treatment and tests show the infection has gone."
-     },
-     {
-      "t": "No sex until both are treated and clear",
-      "role": "key",
-      "rows": [
-       14
-      ]
-     }
-    ],
-    "idea": "People with chlamydia should avoid sex until they and any partner have finished treatment and tests show the infection has gone."
    },
    {
     "id": "chl-untreated",
@@ -5744,78 +5078,6 @@ const ITEMS = {
     "idea": "Long-term regular use of certain medicines, including NSAIDs and lithium, can cause CKD."
    },
    {
-    "id": "ckd-early-detection",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "How it is found",
-    "stem": "A patient feels well. Tests performed for another reason suggest a kidney problem.",
-    "task": "What does feeling well mean in this setting?",
-    "options": [
-     {
-      "t": "Early kidney disease can be found before symptoms occur",
-      "role": "key",
-      "rows": [
-       3,
-       5
-      ]
-     },
-     {
-      "t": "Blood in the urine is needed before kidney disease is possible",
-      "role": "do not",
-      "rows": [
-       3,
-       4
-      ],
-      "why": "Blood in the urine can occur in more advanced kidney disease. Early kidney disease may be found on blood or urine tests without symptoms."
-     },
-     {
-      "t": "Early kidney disease usually causes swelling before it is found",
-      "role": "do not",
-      "rows": [
-       3,
-       4
-      ],
-      "why": "Early kidney disease usually has no symptoms. Swelling can occur in more advanced kidney disease."
-     }
-    ],
-    "idea": "Early kidney disease usually has no symptoms. A blood or urine test done for another reason may be how a possible kidney problem is first found."
-   },
-   {
-    "id": "ckd-persistent-symptoms",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "How it is found",
-    "stem": "A woman with persistent tiredness and swollen ankles thinks her symptoms might be due to kidney disease.",
-    "task": "What action is advised?",
-    "options": [
-     {
-      "t": "See a GP to discuss the symptoms",
-      "role": "key",
-      "rows": [
-       4
-      ]
-     },
-     {
-      "t": "Wait until she also notices blood in her urine",
-      "role": "do not",
-      "rows": [
-       4
-      ],
-      "why": "Blood in the urine is one possible symptom. Persistent symptoms thought to be caused by kidney disease are a reason to see a GP."
-     },
-     {
-      "t": "Dismiss them because early kidney disease often has no symptoms",
-      "role": "do not",
-      "rows": [
-       3,
-       4
-      ],
-      "why": "Early kidney disease often has no symptoms. Persistent or worrying symptoms that might be due to kidney disease should be discussed with a GP."
-     }
-    ],
-    "idea": "More advanced kidney disease can cause tiredness and swollen ankles, feet or hands. People should see a GP about persistent or worrying symptoms they think could be due to kidney disease."
-   },
-   {
     "id": "ckd-anaemia-erythropoietin",
     "kind": "why",
     "answer_first": true,
@@ -5973,26 +5235,6 @@ const ITEMS = {
     "back": "Blood or urine tests done for another reason may suggest a kidney problem.",
     "rows": [
      3
-    ],
-    "story_step": "How it is found"
-   },
-   {
-    "id": "ckd-advanced-swelling",
-    "kind": "recall",
-    "front": "Which parts of the limbs can swell in more advanced kidney disease?",
-    "back": "The ankles, feet or hands.",
-    "rows": [
-     4
-    ],
-    "story_step": "How it is found"
-   },
-   {
-    "id": "ckd-when-to-see-gp",
-    "kind": "recall",
-    "front": "When should someone see a GP for symptoms they think could be due to kidney disease?",
-    "back": "If the symptoms are persistent or worrying.",
-    "rows": [
-     4
     ],
     "story_step": "How it is found"
    },
@@ -6251,215 +5493,9 @@ const ITEMS = {
      }
     ],
     "idea": "A COPD flare-up is a period when symptoms may worsen. Chest infection is one possible trigger."
-   },
-   {
-    "id": "copd-more-breathless-help",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "What treatment and urgent help can involve",
-    "stem": "A woman with COPD becomes more short of breath than usual and asks what to do.",
-    "task": "Which action is advised?",
-    "options": [
-     {
-      "t": "Use a chest-infection rescue pack without seeking help",
-      "role": "elsewhere",
-      "rows": [
-       16,
-       19
-      ],
-      "why": "A rescue pack may be provided for a chest infection. Worsened breathlessness is a reason to seek urgent help."
-     },
-     {
-      "t": "Ask for an urgent GP appointment or get help from NHS 111",
-      "role": "key",
-      "rows": [
-       19
-      ]
-     },
-     {
-      "t": "Wait to discuss it at the next routine GP appointment",
-      "role": "do not",
-      "rows": [
-       19
-      ],
-      "why": "Being more short of breath than usual with COPD is a reason for an urgent GP appointment or NHS 111 help."
-     }
-    ],
-    "idea": "A person with COPD who is more short of breath than usual should ask for an urgent GP appointment or get help from NHS 111."
    }
   ],
-  "cards": [
-   {
-    "id": "copd-bronchitis-site",
-    "kind": "recall",
-    "front": "What part of the respiratory system is inflamed in chronic bronchitis associated with COPD?",
-    "back": "The main breathing tubes.",
-    "rows": [
-     2
-    ],
-    "story_step": "How the airways and lungs change"
-   },
-   {
-    "id": "copd-emphysema-site",
-    "kind": "recall",
-    "front": "What lung structures are damaged in emphysema?",
-    "back": "The tiny air sacs in the lungs.",
-    "rows": [
-     2
-    ],
-    "story_step": "How the airways and lungs change"
-   },
-   {
-    "id": "copd-airflow-reversibility",
-    "kind": "trap",
-    "front": "How reversible is the airflow limitation that characterises COPD?",
-    "back": "It is not fully reversible.",
-    "rows": [
-     3
-    ],
-    "story_step": "How the airways and lungs change"
-   },
-   {
-    "id": "copd-mucus-airflow",
-    "kind": "why",
-    "front": "How does increased mucus production in COPD-related bronchitis affect the airways and airflow?",
-    "back": "It narrows the airways and reduces airflow.",
-    "rows": [
-     4
-    ],
-    "story_step": "How the airways and lungs change"
-   },
-   {
-    "id": "copd-alveolar-wall-gas-exchange",
-    "kind": "why",
-    "front": "How does destruction of alveolar walls in emphysema affect gas exchange?",
-    "back": "It reduces gas exchange.",
-    "rows": [
-     5
-    ],
-    "story_step": "How the airways and lungs change"
-   },
-   {
-    "id": "copd-emphysema-elasticity",
-    "kind": "recall",
-    "front": "What happens to elastic recoil when alveolar walls are destroyed in emphysema?",
-    "back": "Elastic recoil is lost.",
-    "rows": [
-     5
-    ],
-    "story_step": "Why breathing takes more effort"
-   },
-   {
-    "id": "copd-diaphragm",
-    "kind": "why",
-    "front": "How does dynamic hyperinflation contribute to diaphragm dysfunction in COPD?",
-    "back": "It puts the diaphragm at a mechanical disadvantage.",
-    "rows": [
-     7
-    ],
-    "story_step": "Why breathing takes more effort"
-   },
-   {
-    "id": "copd-cough",
-    "kind": "recall",
-    "front": "What kind of cough can be a symptom of COPD?",
-    "back": "A persistent cough with mucus or phlegm.",
-    "rows": [
-     9
-    ],
-    "story_step": "How symptoms and flare-ups show"
-   },
-   {
-    "id": "copd-symptom-time-course",
-    "kind": "recall",
-    "front": "What is the usual time course for the onset and progression of COPD symptoms?",
-    "back": "They usually start gradually and get worse over time.",
-    "rows": [
-     10
-    ],
-    "story_step": "How symptoms and flare-ups show"
-   },
-   {
-    "id": "copd-advanced-breathlessness",
-    "kind": "trap",
-    "front": "How persistent can breathlessness become in advanced COPD?",
-    "back": "A person may be short of breath all the time.",
-    "rows": [
-     10
-    ],
-    "story_step": "How symptoms and flare-ups show"
-   },
-   {
-    "id": "copd-strong-smell-trigger",
-    "kind": "recall",
-    "front": "What feature of some cleaning products, hairspray or perfume can trigger a COPD flare-up?",
-    "back": "A strong smell.",
-    "rows": [
-     11
-    ],
-    "story_step": "How symptoms and flare-ups show"
-   },
-   {
-    "id": "copd-childhood-risk",
-    "kind": "trap",
-    "front": "Which childhood lung condition is an example of a factor that can make COPD more likely later?",
-    "back": "Asthma.",
-    "rows": [
-     8
-    ],
-    "story_step": "How COPD is assessed"
-   },
-   {
-    "id": "copd-biomass-risk",
-    "kind": "recall",
-    "front": "In developing countries, what exposure unrelated to smoking can be a risk factor for COPD?",
-    "back": "Biomass exposure.",
-    "rows": [
-     20
-    ],
-    "story_step": "How COPD is assessed"
-   },
-   {
-    "id": "copd-history",
-    "kind": "recall",
-    "front": "Besides smoking, what part of a person's history will a GP ask about when they suspect COPD?",
-    "back": "What sort of job the person does.",
-    "rows": [
-     12
-    ],
-    "story_step": "How COPD is assessed"
-   },
-   {
-    "id": "copd-other-tests",
-    "kind": "recall",
-    "front": "Alongside spirometry, which tests may be used to assess someone for COPD?",
-    "back": "A chest X-ray and blood tests.",
-    "rows": [
-     13
-    ],
-    "story_step": "How COPD is assessed"
-   },
-   {
-    "id": "copd-bronchodilators",
-    "kind": "why",
-    "front": "What do bronchodilators in inhalers for COPD symptoms do to the airways?",
-    "back": "They help widen the airways.",
-    "rows": [
-     15
-    ],
-    "story_step": "What treatment and urgent help can involve"
-   },
-   {
-    "id": "copd-rescue-pack",
-    "kind": "recall",
-    "front": "In COPD, when is a rescue pack of antibiotics and steroids kept at home meant to be used?",
-    "back": "If they have a chest infection.",
-    "rows": [
-     16
-    ],
-    "story_step": "What treatment and urgent help can involve"
-   }
-  ]
+  "cards": []
  },
  "Cushing's syndrome": {
   "order": "students",
@@ -6517,57 +5553,6 @@ const ITEMS = {
      }
     ],
     "idea": "Treatment for Cushing's syndrome depends on the cause, and includes gradually cutting down steroid medicine when steroids are the cause."
-   },
-   {
-    "id": "cush-sba-test",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Checking cortisol",
-    "stem": "A 42-year-old woman sees her GP with weight gain on her tummy and upper back, stretch marks under her arms, weakness at the tops of her legs and irregular periods. She takes no steroid medicine. The GP suspects Cushing's syndrome.",
-    "task": "What is the most appropriate first investigation?",
-    "options": [
-     {
-      "t": "A cortisol level in blood or urine",
-      "role": "key",
-      "rows": [
-       11
-      ]
-     },
-     {
-      "t": "Referral for adrenal surgery",
-      "role": "elsewhere",
-      "rows": [
-       14,
-       11
-      ],
-      "why": "Surgery treats a growth in the adrenal glands; first the GP checks the cortisol level."
-     },
-     {
-      "t": "A scan of the brain",
-      "role": "elsewhere",
-      "rows": [
-       12
-      ],
-      "why": "Brain scans are among the further tests an endocrinologist may arrange after high cortisol is found."
-     },
-     {
-      "t": "A scan of the kidneys",
-      "role": "elsewhere",
-      "rows": [
-       12
-      ],
-      "why": "Kidney scans are among the further tests an endocrinologist may arrange after high cortisol is found."
-     },
-     {
-      "t": "Same-day hospital admission",
-      "role": "elsewhere",
-      "rows": [
-       10
-      ],
-      "why": "People with symptoms of Cushing's syndrome should see a GP, which is non-urgent; the GP first checks cortisol."
-     }
-    ],
-    "idea": "A GP who suspects Cushing's syndrome can arrange a check of the cortisol level in a blood, urine or saliva sample."
    }
   ],
   "cards": [
@@ -7224,58 +6209,6 @@ const ITEMS = {
     "idea": "People needing medicine for type 2 diabetes with no other serious conditions are usually offered metformin together with an SGLT2 inhibitor."
    },
    {
-    "id": "t2d-sba-sideeffects",
-    "kind": "next step",
-    "story_step": "Medicines",
-    "stem": "A 61-year-old woman started metformin with a second glucose-lowering tablet for type 2 diabetes. She has had to stop the metformin because of side effects. She has no other serious health conditions.",
-    "task": "What is the most appropriate treatment now?",
-    "options": [
-     {
-      "t": "Restart metformin at the same dose",
-      "role": "do not",
-      "rows": [
-       19
-      ],
-      "why": "People with side effects from metformin may be advised to take an SGLT2 inhibitor alone."
-     },
-     {
-      "t": "A GLP1 agonist alone",
-      "role": "elsewhere",
-      "rows": [
-       20,
-       19
-      ],
-      "why": "GLP1 agonists are for people with obesity when other treatments cannot lower glucose."
-     },
-     {
-      "t": "Stop all diabetes medicines",
-      "role": "do not",
-      "rows": [
-       19,
-       14
-      ],
-      "why": "She still needs treatment; an SGLT2 inhibitor alone is the usual option."
-     },
-     {
-      "t": "An SGLT2 inhibitor alone",
-      "role": "key",
-      "rows": [
-       19
-      ]
-     },
-     {
-      "t": "Insulin straight away",
-      "role": "elsewhere",
-      "rows": [
-       21,
-       19
-      ],
-      "why": "Insulin is for diabetes that does not improve with metformin or other medicines; she can take an SGLT2 inhibitor alone."
-     }
-    ],
-    "idea": "People who have side effects from metformin may be advised to take an SGLT2 inhibitor alone."
-   },
-   {
     "id": "t2d-sba-prediabetes",
     "kind": "tell apart",
     "story_step": "Diagnosis and prediabetes",
@@ -7552,16 +6485,6 @@ const ITEMS = {
     "story_step": "Tests and treatment"
    },
    {
-    "id": "div-antibiotics",
-    "kind": "recall",
-    "front": "When is diverticulitis treated with antibiotics?",
-    "back": "When it is caused by infection.",
-    "rows": [
-     9
-    ],
-    "story_step": "Tests and treatment"
-   },
-   {
     "id": "div-fistula",
     "kind": "recall",
     "front": "In diverticulitis, which organ can a fistula connect the bowel to?",
@@ -7637,57 +6560,6 @@ const ITEMS = {
      }
     ],
     "idea": "ARFID is avoiding certain foods or limiting intake, not driven by beliefs about weight or shape; reasons include an upsetting past experience such as choking."
-   },
-   {
-    "id": "ed-bulimia",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "The main types",
-    "stem": "A 19-year-old university student sees her GP with tiredness and dizziness. She admits that several times a week she loses control over how much she eats, and afterwards makes herself sick because she is frightened of gaining weight.",
-    "task": "What is the most likely diagnosis?",
-    "options": [
-     {
-      "t": "Anorexia nervosa",
-      "role": "elsewhere",
-      "rows": [
-       4
-      ],
-      "why": "Anorexia is controlling weight by eating too little or over-exercising; she loses control over how much she eats, then acts to avoid weight gain."
-     },
-     {
-      "t": "Binge eating disorder",
-      "role": "elsewhere",
-      "rows": [
-       4
-      ],
-      "why": "Binge eating disorder is eating large amounts until uncomfortably full; drastic action to avoid weight gain afterwards points to bulimia."
-     },
-     {
-      "t": "OSFED",
-      "role": "elsewhere",
-      "rows": [
-       4,
-       5
-      ],
-      "why": "OSFED is for symptoms that do not exactly fit a specific eating disorder; losing control then acting to avoid weight gain fits bulimia."
-     },
-     {
-      "t": "Bulimia",
-      "role": "key",
-      "rows": [
-       4
-      ]
-     },
-     {
-      "t": "ARFID",
-      "role": "elsewhere",
-      "rows": [
-       6
-      ],
-      "why": "ARFID is avoiding foods or limiting intake, not driven by beliefs about weight or shape; her fear of gaining weight drives her actions."
-     }
-    ],
-    "idea": "Bulimia is losing control over how much is eaten, then taking drastic action to avoid weight gain."
    }
   ],
   "cards": [
@@ -8047,59 +6919,6 @@ const ITEMS = {
     "idea": "A prolonged seizure, or several seizures without recovery between them, is status epilepticus and needs urgent treatment to prevent brain damage."
    },
    {
-    "id": "ep-sba-valproate",
-    "kind": "safety",
-    "story_step": "Pregnancy and valproate",
-    "stem": "A 17-year-old girl has newly diagnosed epilepsy. Her specialist is considering valproate. She is not pregnant and is not planning a pregnancy.",
-    "task": "What must happen before valproate can be prescribed for her?",
-    "options": [
-     {
-      "t": "The Pregnancy Prevention Programme conditions are followed",
-      "role": "key",
-      "rows": [
-       24
-      ]
-     },
-     {
-      "t": "A trial of a specialist ketogenic diet has failed",
-      "role": "elsewhere",
-      "rows": [
-       16,
-       24
-      ],
-      "why": "A ketogenic diet is rarely needed; the condition for valproate is the Pregnancy Prevention Programme."
-     },
-     {
-      "t": "Vagus nerve stimulation has been tried first",
-      "role": "elsewhere",
-      "rows": [
-       16,
-       24
-      ],
-      "why": "Vagus nerve stimulation is rarely needed; the condition for valproate is the Pregnancy Prevention Programme."
-     },
-     {
-      "t": "Genetic testing shows the cause of her epilepsy",
-      "role": "elsewhere",
-      "rows": [
-       10,
-       24
-      ],
-      "why": "Genetic tests can be part of seizure investigation, but valproate needs the Pregnancy Prevention Programme conditions to be followed."
-     },
-     {
-      "t": "An MRI scan of her brain is reported as normal",
-      "role": "elsewhere",
-      "rows": [
-       10,
-       24
-      ],
-      "why": "Brain imaging can be part of seizure investigation, but it is not the condition for prescribing valproate."
-     }
-    ],
-    "idea": "Women or girls able to have children must not be prescribed valproate unless the Pregnancy Prevention Programme conditions are followed."
-   },
-   {
     "id": "ep-sba-absence",
     "kind": "tell apart",
     "story_step": "What a seizure looks like",
@@ -8218,7 +7037,7 @@ const ITEMS = {
    {
     "id": "fs-sba-cooling",
     "kind": "safety",
-    "story_step": "What to do",
+    "story_step": "What do you do right now?",
     "stem": "An 18-month-old boy with a cold and a high temperature suddenly goes stiff and starts jerking all four limbs at home. His father has called for help and asks what he should do while waiting.",
     "task": "What is the most appropriate advice?",
     "options": [
@@ -8267,7 +7086,7 @@ const ITEMS = {
    {
     "id": "fs-sba-epilepsy",
     "kind": "why",
-    "story_step": "Afterwards",
+    "story_step": "What will the parents ask?",
     "stem": "A 2-year-old girl had her first febrile seizure during a chest infection. She has recovered fully. Her mother asks whether this means her daughter has epilepsy.",
     "task": "What is the most accurate explanation?",
     "options": [
@@ -8318,7 +7137,7 @@ const ITEMS = {
    {
     "id": "fs-sba-first",
     "kind": "next step",
-    "story_step": "In hospital",
+    "story_step": "What happens in hospital?",
     "stem": "A 14-month-old girl had a seizure lasting about a minute at home while she had a fever. She is now awake, a little sleepy and irritable. Her parents have brought her to the emergency department. This is her first seizure.",
     "task": "What is the most appropriate next step?",
     "options": [
@@ -8377,7 +7196,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "In hospital"
+    "story_step": "What happens in hospital?"
    },
    {
     "id": "fs-threshold",
@@ -8387,7 +7206,7 @@ const ITEMS = {
     "rows": [
      14
     ],
-    "story_step": "Fever and a lower threshold"
+    "story_step": "Why did it happen?"
    }
   ]
  },
@@ -8642,16 +7461,6 @@ const ITEMS = {
     "story_step": "What is inflamed?"
    },
    {
-    "id": "gca-pmr",
-    "kind": "recall",
-    "front": "Which condition, with pain and stiffness around the shoulders, neck and hips, also develops in some people with temporal arteritis?",
-    "back": "Polymyalgia rheumatica.",
-    "rows": [
-     5
-    ],
-    "story_step": "How does it show?"
-   },
-   {
     "id": "gca-risks",
     "kind": "why",
     "front": "Without quick treatment, which two serious problems can temporal arteritis lead to?",
@@ -8706,74 +7515,6 @@ const ITEMS = {
  "Gonorrhoea": {
   "order": "students",
   "questions": [
-   {
-    "id": "gon-urgent",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "Symptoms depend on where it is",
-    "stem": "A man who may have gonorrhoea now has a fever, a swollen painful knee and a blotchy rash.",
-    "task": "What should he do?",
-    "options": [
-     {
-      "t": "Urgent GP appointment or NHS 111",
-      "role": "key",
-      "rows": [
-       7
-      ]
-     },
-     {
-      "t": "Take ibuprofen and rest the knee",
-      "role": "do not",
-      "rows": [
-       7
-      ],
-      "why": "These symptoms with possible gonorrhoea need urgent help."
-     },
-     {
-      "t": "Wait for his routine sexual health appointment",
-      "role": "do not",
-      "rows": [
-       7
-      ],
-      "why": "Fever, joint pain or swelling, or a rash can signal a more serious infection and need an urgent GP appointment or NHS 111."
-     }
-    ],
-    "idea": "With possible gonorrhoea, eye symptoms, fever, joint pain or swelling, or a rash need an urgent GP appointment or NHS 111, as they can signal a more serious infection."
-   },
-   {
-    "id": "gon-retest",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "Test, treat, test again",
-    "stem": "A woman had a single dose of antibiotics for gonorrhoea today. She feels better already.",
-    "task": "What should happen next?",
-    "options": [
-     {
-      "t": "No more tests are needed after one dose",
-      "role": "do not",
-      "rows": [
-       11
-      ],
-      "why": "She needs to return about a week later to check the infection has gone."
-     },
-     {
-      "t": "Return about a week later to be tested again",
-      "role": "key",
-      "rows": [
-       11
-      ]
-     },
-     {
-      "t": "Repeat the antibiotics every day for a month",
-      "role": "elsewhere",
-      "rows": [
-       10
-      ],
-      "why": "Gonorrhoea is treated with a single dose of antibiotics."
-     }
-    ],
-    "idea": "After treatment for gonorrhoea, a person needs to return about a week later to be tested again to check the infection has gone."
-   },
    {
     "id": "gon-partners",
     "kind": "why",
@@ -8856,58 +7597,6 @@ const ITEMS = {
  "Gout": {
   "order": "students",
   "questions": [
-   {
-    "id": "gout-sba-flare",
-    "kind": "next step",
-    "story_step": "Treatment and prevention",
-    "stem": "A 58-year-old man wakes with sudden severe pain in his right big toe. The joint is hot, swollen and red. He has no fever, feels otherwise well and can eat normally. He has had a similar episode before.",
-    "task": "What is the most appropriate first treatment for this flare?",
-    "options": [
-     {
-      "t": "Wait until the pain settles before treating",
-      "role": "do not",
-      "rows": [
-       13
-      ],
-      "why": "Treatment should be sought immediately as a flare starts."
-     },
-     {
-      "t": "Start uric acid-lowering medication alone",
-      "role": "elsewhere",
-      "rows": [
-       9,
-       8
-      ],
-      "why": "Uric acid-lowering medication is for frequent attacks or high uric acid, not to treat a flare."
-     },
-     {
-      "t": "Avoid sugary snacks alone",
-      "role": "elsewhere",
-      "rows": [
-       14,
-       8
-      ],
-      "why": "Healthy choices may reduce later attacks, but the flare itself is treated with an NSAID."
-     },
-     {
-      "t": "Steroid tablets straight away",
-      "role": "elsewhere",
-      "rows": [
-       8
-      ],
-      "why": "Steroid tablets or an injection are offered if pain and swelling do not improve with an NSAID."
-     },
-     {
-      "t": "An NSAID such as ibuprofen",
-      "role": "key",
-      "rows": [
-       8,
-       3
-      ]
-     }
-    ],
-    "idea": "Gout flares are usually treated with an NSAID such as ibuprofen; steroid tablets or an injection may be offered if pain and swelling do not improve."
-   },
    {
     "id": "gout-sba-ult",
     "kind": "safety",
@@ -9200,74 +7889,6 @@ const ITEMS = {
  "Heart failure": {
   "order": "students",
   "questions": [
-   {
-    "id": "hf-call-999",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "When to get help",
-    "stem": "A man with heart failure is at home. He is gasping for breath, cannot speak in sentences and his lips look blue-grey.",
-    "task": "What should happen now?",
-    "options": [
-     {
-      "t": "Call 999 for an ambulance",
-      "role": "key",
-      "rows": [
-       16
-      ]
-     },
-     {
-      "t": "Drive himself to A&E straight away",
-      "role": "do not",
-      "rows": [
-       16
-      ],
-      "why": "The NHS emergency advice is to call 999 and not to drive yourself to A&E."
-     },
-     {
-      "t": "Ask for an urgent GP appointment or contact NHS 111",
-      "role": "elsewhere",
-      "rows": [
-       15
-      ],
-      "why": "NHS 111 or an urgent GP appointment is for breathlessness lying down or on everyday activity, pink frothy phlegm or sudden weight gain, not severe breathing difficulty with blue or grey lips."
-     }
-    ],
-    "idea": "Severe breathing difficulty, blue, grey or pale lips or skin, or passing out are emergencies in heart failure: call 999, and do not drive yourself to A&E."
-   },
-   {
-    "id": "hf-urgent-111",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "When to get help",
-    "stem": "A woman with heart failure has become breathless when lying flat and her weight has gone up suddenly over a few days. She is talking normally and her lips are a normal colour.",
-    "task": "What does the NHS advise she do?",
-    "options": [
-     {
-      "t": "Wait and raise it at a cardiac rehabilitation class",
-      "role": "elsewhere",
-      "rows": [
-       14
-      ],
-      "why": "Cardiac rehabilitation is offered to everyone with heart failure, but new breathlessness lying down and sudden weight gain need urgent advice."
-     },
-     {
-      "t": "Ask for an urgent GP appointment or contact NHS 111",
-      "role": "key",
-      "rows": [
-       15
-      ]
-     },
-     {
-      "t": "Call 999 for an ambulance",
-      "role": "elsewhere",
-      "rows": [
-       16
-      ],
-      "why": "999 is for severe breathing difficulty (gasping, choking or being unable to speak), pale, blue or grey lips or skin, or passing out."
-     }
-    ],
-    "idea": "Breathlessness lying down or on everyday activity, frothy pink phlegm or sudden weight gain in heart failure need an urgent GP appointment or NHS 111."
-   },
    {
     "id": "hf-reduced-or-preserved",
     "kind": "tell apart",
@@ -9794,16 +8415,6 @@ const ITEMS = {
     "story_step": "Living with it"
    },
    {
-    "id": "hf-urgent",
-    "kind": "recall",
-    "front": "In heart failure, what kind of coughed-up phlegm needs an urgent GP appointment or NHS 111?",
-    "back": "Frothy pink phlegm.",
-    "rows": [
-     15
-    ],
-    "story_step": "When to get help"
-   },
-   {
     "id": "hf-emergency",
     "kind": "recall",
     "front": "Someone with heart failure is gasping and cannot speak. Which number should be called?",
@@ -9828,60 +8439,6 @@ const ITEMS = {
  "Hernia": {
   "order": "students",
   "questions": [
-   {
-    "id": "hernia-sba-strangulation",
-    "kind": "safety",
-    "story_step": "When to get help",
-    "stem": "A 64-year-old man has had a small lump in his groin for months that goes away when he lies down. Since this morning the lump has become painful, his tummy is bloated and he has vomited twice.",
-    "task": "What is the most appropriate advice?",
-    "options": [
-     {
-      "t": "Get urgent help from NHS 111",
-      "role": "key",
-      "rows": [
-       11,
-       8
-      ]
-     },
-     {
-      "t": "Book a routine GP appointment",
-      "role": "do not",
-      "rows": [
-       10,
-       11
-      ],
-      "why": "A routine GP visit suits an uncomplicated hernia; pain, bloating and vomiting need urgent help."
-     },
-     {
-      "t": "Wait, as hernias can improve on their own",
-      "role": "do not",
-      "rows": [
-       3,
-       11
-      ],
-      "why": "Some hernias improve, but pain, bloating and vomiting need urgent help."
-     },
-     {
-      "t": "Take indigestion medicine",
-      "role": "elsewhere",
-      "rows": [
-       12,
-       11
-      ],
-      "why": "Indigestion medicine is for hiatus hernia; his symptoms suggest strangulation."
-     },
-     {
-      "t": "Try to lose weight before surgery",
-      "role": "do not",
-      "rows": [
-       12,
-       11
-      ],
-      "why": "Weight loss is part of hernia treatment, but these symptoms need urgent help."
-     }
-    ],
-    "idea": "Pain in or around a hernia can be a sign of strangulation; pain, a bloated tummy, nausea or vomiting need urgent help from NHS 111."
-   },
    {
     "id": "hernia-sba-type",
     "kind": "tell apart",
@@ -10376,42 +8933,6 @@ const ITEMS = {
     "idea": "A statin may be offered to someone who already has cardiovascular disease to reduce the risk of a heart attack or stroke."
    },
    {
-    "id": "lipids-muscle-pain-review",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "Using statins safely",
-    "stem": "A woman taking a statin develops muscle pain and thinks it may be a side effect.",
-    "task": "What should she do?",
-    "options": [
-     {
-      "t": "Speak to a doctor about the symptoms",
-      "role": "key",
-      "rows": [
-       58,
-       59
-      ]
-     },
-     {
-      "t": "Stop taking the statin before seeking advice",
-      "role": "do not",
-      "rows": [
-       59,
-       85
-      ],
-      "why": "Stopping may affect cholesterol levels. The advice is to speak to a doctor or pharmacist first."
-     },
-     {
-      "t": "Keep taking it without discussing the symptoms",
-      "role": "do not",
-      "rows": [
-       59
-      ],
-      "why": "Someone who suspects a side effect should talk to a doctor. The doctor can investigate and may change the dose or prescribe another statin."
-     }
-    ],
-    "idea": "Suspected side effects should prompt a discussion with a doctor, who can check the cause and may change the dose or the statin."
-   },
-   {
     "id": "lipids-atorvastatin-grapefruit",
     "kind": "safety",
     "answer_first": true,
@@ -10629,60 +9150,6 @@ const ITEMS = {
      }
     ],
     "idea": "Statins should not be taken by people who are pregnant or trying to get pregnant, or of childbearing age and not using contraception."
-   },
-   {
-    "id": "hl-sba-second-line",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "How other medicines work",
-    "stem": "A 58-year-old man with type 2 diabetes and no history of cardiovascular disease has taken atorvastatin for a year for primary prevention. He takes it every day without side effects and has made the diet and exercise changes advised. His LDL cholesterol is still above the level his GP is aiming for.",
-    "task": "Which medicine should be added next?",
-    "options": [
-     {
-      "t": "Inclisiran",
-      "role": "elsewhere",
-      "rows": [
-       66,
-       74
-      ],
-      "why": "Inclisiran is an injection used if statins do not work or cannot be taken; ezetimibe with the statin comes first."
-     },
-     {
-      "t": "An apoC-III inhibitor",
-      "role": "elsewhere",
-      "rows": [
-       77
-      ],
-      "why": "ApoC-III drugs are a new class aimed at lowering triglycerides in hypertriglyceridaemia."
-     },
-     {
-      "t": "Evolocumab",
-      "role": "elsewhere",
-      "rows": [
-       76,
-       73
-      ],
-      "why": "PCSK9 inhibitors come next when a statin plus ezetimibe is not enough; cost limits their wider use."
-     },
-     {
-      "t": "Ezetimibe",
-      "role": "key",
-      "rows": [
-       76,
-       67
-      ]
-     },
-     {
-      "t": "Bempedoic acid",
-      "role": "elsewhere",
-      "rows": [
-       66,
-       70
-      ],
-      "why": "Bempedoic acid is used, sometimes with ezetimibe, if statins do not work or cannot be taken."
-     }
-    ],
-    "idea": "Ezetimibe is the second-line treatment in combination with a statin; PCSK9 inhibitors come next if statin plus ezetimibe is not enough or risk is high."
    },
    {
     "id": "hl-sba-muscle",
@@ -11793,58 +10260,6 @@ const ITEMS = {
     "idea": "Overt hypothyroidism has a TSH above the reference range and a low free T4; subclinical disease has a high TSH and normal free T4."
    },
    {
-    "id": "hypo-sba-pregnant",
-    "kind": "next step",
-    "story_step": "Pregnancy and complications",
-    "stem": "A 30-year-old woman takes levothyroxine for hypothyroidism. Her TSH has been normal for two years. She has just found out she is pregnant.",
-    "task": "What is the most appropriate next step?",
-    "options": [
-     {
-      "t": "Keep the same dose and test after the birth",
-      "role": "do not",
-      "rows": [
-       14
-      ],
-      "why": "Further tests are needed during pregnancy, and the dose will likely change."
-     },
-     {
-      "t": "Start a calcium carbonate supplement",
-      "role": "do not",
-      "rows": [
-       17,
-       14
-      ],
-      "why": "Calcium carbonate can lower levothyroxine absorption."
-     },
-     {
-      "t": "Refer for emergency hospital treatment",
-      "role": "elsewhere",
-      "rows": [
-       13,
-       14
-      ],
-      "why": "Emergency treatment is for myxoedema coma; she needs GP tests and a dose review."
-     },
-     {
-      "t": "Tell her GP for tests, as her dose will likely change",
-      "role": "key",
-      "rows": [
-       14
-      ]
-     },
-     {
-      "t": "Stop levothyroxine for the pregnancy",
-      "role": "do not",
-      "rows": [
-       14,
-       7
-      ],
-      "why": "Untreated hypothyroidism raises risks in pregnancy; her dose will likely change, not stop."
-     }
-    ],
-    "idea": "People with hypothyroidism who are pregnant should tell their GP; further tests are needed and the levothyroxine dose will likely change."
-   },
-   {
     "id": "hypo-sba-calcium",
     "kind": "why",
     "story_step": "Replacing the hormone",
@@ -12456,40 +10871,6 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
-    "id": "ibd-urgent",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "Flares and remissions",
-    "stem": "A 20-year-old with Crohn's disease has had bloody diarrhoea since yesterday.",
-    "task": "What is the most fitting next step?",
-    "options": [
-     {
-      "t": "Wait for his next clinic review",
-      "role": "do not",
-      "rows": [
-       5
-      ],
-      "why": "Black or dark red stool or bloody diarrhoea needs urgent GP or NHS 111 help."
-     },
-     {
-      "t": "Stop all his medicines today",
-      "role": "do not",
-      "rows": [
-       5
-      ],
-      "why": "Bloody diarrhoea needs urgent GP or NHS 111 help."
-     },
-     {
-      "t": "Urgent GP appointment or NHS 111",
-      "role": "key",
-      "rows": [
-       5
-      ]
-     }
-    ],
-    "idea": "In Crohn's disease, black or dark red stool or bloody diarrhoea needs urgent GP or NHS 111 help."
-   },
-   {
     "id": "ibd-uc-site",
     "kind": "tell apart",
     "answer_first": true,
@@ -12573,7 +10954,7 @@ const ITEMS = {
    {
     "id": "ida-sba-cause",
     "kind": "next step",
-    "story_step": "Blood tests",
+    "story_step": "What is causing it?",
     "stem": "A 72-year-old man sees his GP with tiredness and breathlessness on exertion. He takes ibuprofen most days for knee pain. His full blood count and iron studies confirm iron deficiency anaemia. His diet is varied and includes meat and green vegetables.",
     "task": "What is the most appropriate next test to look for the cause?",
     "options": [
@@ -12627,7 +11008,7 @@ const ITEMS = {
    {
     "id": "ida-sba-tablets",
     "kind": "next step",
-    "story_step": "Treatment",
+    "story_step": "How do you put it back?",
     "stem": "A 31-year-old woman was started on iron tablets for iron deficiency anaemia caused by heavy periods. Two weeks later she calls the surgery because the tablets make her feel sick and her stools have become darker. She has no abdominal pain and feels otherwise well.",
     "task": "What is the most appropriate advice?",
     "options": [
@@ -12674,58 +11055,6 @@ const ITEMS = {
      }
     ],
     "idea": "Iron tablets can cause nausea or darker stools; taking them with or soon after food can reduce side effects, and the NHS advises continuing them."
-   },
-   {
-    "id": "ida-sba-pregnancy",
-    "kind": "tell apart",
-    "story_step": "Where the iron goes",
-    "stem": "A 28-year-old woman who is 24 weeks pregnant feels tired and breathless. Her blood tests show iron deficiency anaemia. She takes no regular medicines and has no bowel symptoms.",
-    "task": "What is the most likely cause of her anaemia?",
-    "options": [
-     {
-      "t": "Heavy periods",
-      "role": "elsewhere",
-      "rows": [
-       13
-      ],
-      "why": "Heavy periods are a common cause, but she is pregnant; anaemia in pregnancy most often results from insufficient dietary iron."
-     },
-     {
-      "t": "Bleeding from bowel cancer",
-      "role": "elsewhere",
-      "rows": [
-       14,
-       13
-      ],
-      "why": "Bowel cancer is a less common cause, and in pregnancy diet is the most likely cause."
-     },
-     {
-      "t": "Bleeding from a gastric ulcer",
-      "role": "elsewhere",
-      "rows": [
-       14,
-       13
-      ],
-      "why": "Ulcers can cause iron deficiency through blood loss, but she has no symptoms, and in pregnancy diet is the commonest cause."
-     },
-     {
-      "t": "Not enough iron in her diet",
-      "role": "key",
-      "rows": [
-       13
-      ]
-     },
-     {
-      "t": "Bleeding caused by NSAIDs",
-      "role": "elsewhere",
-      "rows": [
-       14,
-       13
-      ],
-      "why": "She takes no medicines; in pregnancy the anaemia most often results from insufficient dietary iron."
-     }
-    ],
-    "idea": "In pregnancy, iron deficiency anaemia most often results from insufficient dietary iron."
    }
   ],
   "cards": [
@@ -12737,7 +11066,7 @@ const ITEMS = {
     "rows": [
      16
     ],
-    "story_step": "Blood tests"
+    "story_step": "Can you trust the ferritin?"
    },
    {
     "id": "ida-tsat",
@@ -12747,7 +11076,7 @@ const ITEMS = {
     "rows": [
      17
     ],
-    "story_step": "Blood tests"
+    "story_step": "Can you trust the ferritin?"
    },
    {
     "id": "ida-food",
@@ -12757,7 +11086,7 @@ const ITEMS = {
     "rows": [
      8
     ],
-    "story_step": "Treatment"
+    "story_step": "How do you put it back?"
    },
    {
     "id": "ida-children",
@@ -12767,7 +11096,7 @@ const ITEMS = {
     "rows": [
      10
     ],
-    "story_step": "Treatment"
+    "story_step": "How do you put it back?"
    }
   ]
  },
@@ -13172,40 +11501,6 @@ const ITEMS = {
     "idea": "If transthoracic quantification is suboptimal or inconclusive, transoesophageal echocardiography helps grade severity and assess lesions and mechanisms in detail, especially for surgical planning."
    },
    {
-    "id": "mr-repairable-valve",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "How care is planned",
-    "stem": "A patient has severe mitral regurgitation. The specialist finds that the valve is not seriously damaged.",
-    "task": "Which surgical option fits these findings?",
-    "options": [
-     {
-      "t": "Replace it with an artificial valve",
-      "role": "elsewhere",
-      "rows": [
-       20
-      ],
-      "why": "An artificial valve is an option when the original valve cannot be repaired."
-     },
-     {
-      "t": "Replace it with a tissue valve",
-      "role": "elsewhere",
-      "rows": [
-       20
-      ],
-      "why": "A valve made of human or animal tissue is a replacement option for a valve that cannot be repaired."
-     },
-     {
-      "t": "Repair the valve",
-      "role": "key",
-      "rows": [
-       20
-      ]
-     }
-    ],
-    "idea": "Severe heart valve disease usually needs surgery. A valve that is not seriously damaged can be repaired. Replacement is used when repair is not possible."
-   },
-   {
     "id": "mr-pregnancy-advice",
     "kind": "next step",
     "answer_first": true,
@@ -13532,58 +11827,6 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
-    "id": "ms-sba-relapses",
-    "kind": "next step",
-    "story_step": "Medicines",
-    "stem": "A 32-year-old woman with relapsing remitting multiple sclerosis has had three relapses in the past year, each with blurred vision or numbness that slowly improved. Between relapses she works full time. Her neurologist wants to reduce how many relapses she has and how serious they are.",
-    "task": "Which treatment is most appropriate?",
-    "options": [
-     {
-      "t": "A biological medicine as first choice",
-      "role": "elsewhere",
-      "rows": [
-       14
-      ],
-      "why": "Biological medicines are used if disease-modifying therapies have not worked."
-     },
-     {
-      "t": "A medicine to help improve walking",
-      "role": "elsewhere",
-      "rows": [
-       15,
-       14
-      ],
-      "why": "This eases a symptom; disease-modifying therapies reduce relapses."
-     },
-     {
-      "t": "A disease-modifying therapy",
-      "role": "key",
-      "rows": [
-       14
-      ]
-     },
-     {
-      "t": "A muscle relaxant",
-      "role": "elsewhere",
-      "rows": [
-       15,
-       14
-      ],
-      "why": "Muscle relaxants treat spasms, cramps or stiffness, not the number of relapses."
-     },
-     {
-      "t": "Cognitive behavioural therapy",
-      "role": "elsewhere",
-      "rows": [
-       17,
-       14
-      ],
-      "why": "CBT helps anxiety, depression and fatigue, not relapse frequency."
-     }
-    ],
-    "idea": "Disease-modifying therapies reduce how many relapses there are and how serious they are; biological medicines do the same if they have not worked."
-   },
-   {
     "id": "ms-sba-type",
     "kind": "tell apart",
     "story_step": "Symptoms that come and go",
@@ -13687,70 +11930,9 @@ const ITEMS = {
      }
     ],
     "idea": "There is no single test for MS; a neurologist uses the history and tests such as examination, blood tests, MRI, lumbar puncture and evoked-response tests."
-   },
-   {
-    "id": "ms-sba-fatigue",
-    "kind": "next step",
-    "story_step": "Support and the future",
-    "stem": "A 41-year-old man with multiple sclerosis says his biggest problem is extreme tiredness that stops him getting through the working day, along with low mood. He has had no recent relapse.",
-    "task": "Which support is most appropriate for these symptoms?",
-    "options": [
-     {
-      "t": "A course of steroids",
-      "role": "elsewhere",
-      "rows": [
-       14,
-       17
-      ],
-      "why": "Steroids reduce swelling in a relapse; he has had no recent relapse."
-     },
-     {
-      "t": "Fatigue advice and CBT",
-      "role": "key",
-      "rows": [
-       17
-      ]
-     },
-     {
-      "t": "A muscle relaxant",
-      "role": "elsewhere",
-      "rows": [
-       15,
-       17
-      ],
-      "why": "Muscle relaxants treat spasms and stiffness, not fatigue and low mood."
-     },
-     {
-      "t": "Home adaptations",
-      "role": "elsewhere",
-      "rows": [
-       17
-      ],
-      "why": "Home adaptations help movement problems; his problems are fatigue and mood."
-     },
-     {
-      "t": "Mobility equipment",
-      "role": "elsewhere",
-      "rows": [
-       17
-      ],
-      "why": "Mobility equipment helps movement problems; his problems are fatigue and mood."
-     }
-    ],
-    "idea": "Support for MS symptoms includes advice on managing fatigue and CBT for anxiety, depression and fatigue."
    }
   ],
   "cards": [
-   {
-    "id": "ms-dmt",
-    "kind": "recall",
-    "front": "What do disease-modifying therapies do in MS?",
-    "back": "Reduce how many relapses there are and how serious they are.",
-    "rows": [
-     14
-    ],
-    "story_step": "Medicines"
-   },
    {
     "id": "ms-pp",
     "kind": "recall",
@@ -13771,16 +11953,6 @@ const ITEMS = {
      10
     ],
     "story_step": "Diagnosis"
-   },
-   {
-    "id": "ms-biologic",
-    "kind": "recall",
-    "front": "When are biological medicines used in MS?",
-    "back": "If disease-modifying therapies have not worked.",
-    "rows": [
-     14
-    ],
-    "story_step": "Medicines"
    }
   ]
  },
@@ -13947,59 +12119,6 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
-    "id": "pid-sba-emergency",
-    "kind": "safety",
-    "story_step": "Symptoms",
-    "stem": "A 23-year-old woman has had lower tummy pain and unusual vaginal discharge for three days. Today the pain has become sudden and intense, and she has pain under her right ribs and in her right shoulder. She feels faint.",
-    "task": "What is the most appropriate advice?",
-    "options": [
-     {
-      "t": "See her GP in the next few days",
-      "role": "do not",
-      "rows": [
-       8,
-       7
-      ],
-      "why": "GP assessment suits mild symptoms; hers need 999 or A&E now."
-     },
-     {
-      "t": "Take ibuprofen and rest at home",
-      "role": "do not",
-      "rows": [
-       15,
-       7
-      ],
-      "why": "Painkillers ease PID pain, but her symptoms need emergency care."
-     },
-     {
-      "t": "Book a routine sexual health clinic visit",
-      "role": "do not",
-      "rows": [
-       16,
-       7
-      ],
-      "why": "Sexual health referral suits stable PID; sudden intense pain, right shoulder pain and faintness need 999 or A&E."
-     },
-     {
-      "t": "Call 999 or go straight to A&E",
-      "role": "key",
-      "rows": [
-       7
-      ]
-     },
-     {
-      "t": "Wait for her partner to be tested first",
-      "role": "do not",
-      "rows": [
-       16,
-       7
-      ],
-      "why": "Partner testing is part of STI care, not a reason to delay emergency care."
-     }
-    ],
-    "idea": "Someone with possible PID should call 999 or go to A&E for severe or worsening pelvic pain, sudden intense lower tummy pain, pain under the right ribs and shoulder, or faintness."
-   },
-   {
     "id": "pid-sba-cause",
     "kind": "tell apart",
     "story_step": "An infection that climbs",
@@ -14051,56 +12170,6 @@ const ITEMS = {
      }
     ],
     "idea": "PID is usually caused by sexually transmitted infections such as chlamydia and gonorrhoea, but can also be caused by common vaginal bacteria."
-   },
-   {
-    "id": "pid-sba-sex",
-    "kind": "safety",
-    "story_step": "Treatment",
-    "stem": "A 26-year-old woman has started antibiotics for PID thought to come from an STI. She asks when she can have sex with her regular partner again.",
-    "task": "What is the most appropriate advice?",
-    "options": [
-     {
-      "t": "As soon as her pain has gone away",
-      "role": "do not",
-      "rows": [
-       17
-      ],
-      "why": "She should wait until both have finished antibiotics, symptoms have gone and tests show the infection has gone."
-     },
-     {
-      "t": "Once her own antibiotics are finished",
-      "role": "do not",
-      "rows": [
-       17
-      ],
-      "why": "Her partner also needs to finish antibiotics, and tests must show the infection has gone."
-     },
-     {
-      "t": "After her next period has ended",
-      "role": "do not",
-      "rows": [
-       17
-      ],
-      "why": "Timing depends on finishing antibiotics, symptoms going and clear tests, not her periods."
-     },
-     {
-      "t": "Straight away if they use a condom",
-      "role": "do not",
-      "rows": [
-       17
-      ],
-      "why": "She is advised to stop having sex until treatment is complete; condoms are advised if she does have sex."
-     },
-     {
-      "t": "When both are treated and tests are clear",
-      "role": "key",
-      "rows": [
-       17,
-       16
-      ]
-     }
-    ],
-    "idea": "People treated for PID should stop having sex until they and their partners have finished antibiotics, symptoms have gone and tests show the infection has gone."
    }
   ],
   "cards": [
@@ -14417,75 +12486,6 @@ const ITEMS = {
     "idea": "In the acute phase both T2-STIR signal and late gadolinium enhancement are typically increased on cardiac magnetic resonance imaging."
    },
    {
-    "id": "peri-colchicine-after-painkillers",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "How treatment changes with the cause and response",
-    "stem": "A patient has pericarditis. Anti-inflammatory painkillers have not helped, and no bacterial cause is identified.",
-    "task": "Which medicine may the GP prescribe at this stage?",
-    "options": [
-     {
-      "t": "Steroids",
-      "role": "elsewhere",
-      "rows": [
-       14
-      ],
-      "why": "Steroids may be prescribed if colchicine is ineffective. Colchicine may be prescribed when anti-inflammatory painkillers have not worked."
-     },
-     {
-      "t": "Colchicine",
-      "role": "key",
-      "rows": [
-       14
-      ]
-     },
-     {
-      "t": "Antibiotics",
-      "role": "elsewhere",
-      "rows": [
-       14
-      ],
-      "why": "Antibiotics may be prescribed if bacterial infection is the cause. Colchicine may be used when anti-inflammatory painkillers are ineffective."
-     }
-    ],
-    "idea": "A GP may prescribe colchicine when anti-inflammatory painkillers do not help or pericarditis keeps recurring."
-   },
-   {
-    "id": "peri-bacterial-treatment",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "How treatment changes with the cause and response",
-    "stem": "A patient with pericarditis is found to have a bacterial cause. The clinician considers treatment directed at that cause.",
-    "task": "Which class of medicine may be used for this purpose?",
-    "options": [
-     {
-      "t": "An anti-inflammatory painkiller",
-      "role": "elsewhere",
-      "rows": [
-       13,
-       14
-      ],
-      "why": "Anti-inflammatory painkillers may ease symptoms such as pain. Antibiotics may be prescribed for a bacterial cause."
-     },
-     {
-      "t": "A steroid",
-      "role": "elsewhere",
-      "rows": [
-       14
-      ],
-      "why": "Steroids may be used if colchicine is ineffective. Antibiotics may be prescribed if bacterial infection causes the pericarditis."
-     },
-     {
-      "t": "An antibiotic",
-      "role": "key",
-      "rows": [
-       14
-      ]
-     }
-    ],
-    "idea": "Treatment depends on the cause. Antibiotics may be prescribed if bacterial infection causes pericarditis."
-   },
-   {
     "id": "peri-constriction-pressure",
     "kind": "why",
     "answer_first": true,
@@ -14620,36 +12620,6 @@ const ITEMS = {
      12
     ],
     "story_step": "How tests help"
-   },
-   {
-    "id": "pericarditis-colchicine",
-    "kind": "recall",
-    "front": "Which medicine may a GP prescribe for pericarditis if anti-inflammatory painkillers are ineffective?",
-    "back": "Colchicine.",
-    "rows": [
-     14
-    ],
-    "story_step": "How treatment changes with the cause and response"
-   },
-   {
-    "id": "pericarditis-steroids",
-    "kind": "recall",
-    "front": "What might a GP prescribe for pericarditis if colchicine is ineffective?",
-    "back": "Steroids.",
-    "rows": [
-     14
-    ],
-    "story_step": "How treatment changes with the cause and response"
-   },
-   {
-    "id": "pericarditis-antibiotics",
-    "kind": "trap",
-    "front": "When might a GP prescribe antibiotics for pericarditis?",
-    "back": "If a bacterial infection is the cause.",
-    "rows": [
-     14
-    ],
-    "story_step": "How treatment changes with the cause and response"
    },
    {
     "id": "pericarditis-fluid-leak",
@@ -15347,95 +13317,6 @@ const ITEMS = {
      }
     ],
     "idea": "A lymphocyte-predominant exudate with raised ADA is highly suggestive of tuberculosis in high-prevalence settings; cultures from pleural fluid have a low yield."
-   },
-   {
-    "id": "pl-sba-next-step",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "What thoracoscopy can add",
-    "stem": "A 68-year-old man who worked for many years as a shipyard fitter with asbestos exposure has a unilateral pleural effusion. He has lived in the UK all his life. Aspiration shows an exudate without lymphocyte predominance, adenosine deaminase is not raised and cytology shows no malignant cells. He is being seen in a well-resourced UK hospital.",
-    "task": "What is the most appropriate next step to reach a diagnosis?",
-    "options": [
-     {
-      "t": "Repeat ultrasound-guided thoracentesis",
-      "role": "elsewhere",
-      "rows": [
-       43
-      ],
-      "why": "Repeating thoracentesis is a reasonable alternative where thoracoscopy is not easily accessible."
-     },
-     {
-      "t": "Calculation of a LENT score",
-      "role": "elsewhere",
-      "rows": [
-       19
-      ],
-      "why": "The LENT score estimates mortality risk in malignant pleural effusion; it does not make the diagnosis."
-     },
-     {
-      "t": "Empirical anti-tuberculous treatment",
-      "role": "do not",
-      "rows": [
-       35
-      ],
-      "why": "In a low-prevalence region, no lymphocyte predominance and no raised ADA make tuberculosis unlikely."
-     },
-     {
-      "t": "Thoracoscopy with biopsy",
-      "role": "key",
-      "rows": [
-       43,
-       35,
-       24
-      ]
-     }
-    ],
-    "idea": "Medical thoracoscopy gives the highest diagnostic yield for pleural malignancy and tuberculosis; negative cytology does not exclude malignancy because few malignant cells may reach the fluid."
-   },
-   {
-    "id": "pl-sba-thoracoscopy",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "What thoracoscopy can add",
-    "stem": "A 31-year-old woman from a region with a high prevalence of tuberculosis has a unilateral exudative pleural effusion. At medical thoracoscopy the pleura shows diffuse pale micronodules on a hyperaemic background, with nodules resembling sago pearls.",
-    "task": "What is the most likely cause of the effusion?",
-    "options": [
-     {
-      "t": "Organising pleural infection",
-      "role": "elsewhere",
-      "rows": [
-       23
-      ],
-      "why": "The organising stage of pleural infection forms a pleural peel."
-     },
-     {
-      "t": "Metastatic adenocarcinoma",
-      "role": "elsewhere",
-      "rows": [
-       2,
-       15
-      ],
-      "why": "Malignant effusion is common, but this thoracoscopic pattern is considered highly specific for tuberculosis."
-     },
-     {
-      "t": "Tuberculous pleurisy",
-      "role": "key",
-      "rows": [
-       41,
-       26
-      ]
-     },
-     {
-      "t": "Malignant pleural mesothelioma",
-      "role": "elsewhere",
-      "rows": [
-       15,
-       24
-      ],
-      "why": "Mesothelioma is suspected after asbestos exposure; the strawberry-like and sago-like pattern is highly specific for tuberculosis."
-     }
-    ],
-    "idea": "Diffuse pale micronodules on a hyperaemic background (strawberry-like pleura) and sago-like nodules are highly specific for tuberculous pleurisy, though atypical patterns can mimic malignancy."
    }
   ],
   "cards": [
@@ -15468,16 +13349,6 @@ const ITEMS = {
      6
     ],
     "story_step": "How malignant effusion shows"
-   },
-   {
-    "id": "pleural-05",
-    "kind": "recall",
-    "front": "What is currently the most common form of extrapulmonary tuberculosis?",
-    "back": "Tuberculous pleural effusion.",
-    "rows": [
-     26
-    ],
-    "story_step": "How tuberculous effusion differs"
    },
    {
     "id": "pleural-06",
@@ -15614,105 +13485,6 @@ const ITEMS = {
  "Polycystic ovary syndrome": {
   "order": "students",
   "questions": [
-   {
-    "id": "pcos-sba-fertility",
-    "kind": "next step",
-    "story_step": "Treatment and lifestyle",
-    "stem": "A 29-year-old woman with polyendocrine metabolic ovarian syndrome (PMOS, formerly PCOS) has been trying to get pregnant for over a year. Her periods are irregular with long gaps. She has a healthy weight and exercises regularly.",
-    "task": "Which medicine is used to improve her fertility?",
-    "options": [
-     {
-      "t": "The combined pill",
-      "role": "elsewhere",
-      "rows": [
-       10
-      ],
-      "why": "The combined pill treats irregular periods and is not used while trying to conceive."
-     },
-     {
-      "t": "Clomifene",
-      "role": "key",
-      "rows": [
-       10,
-       12
-      ]
-     },
-     {
-      "t": "Spironolactone",
-      "role": "elsewhere",
-      "rows": [
-       10
-      ],
-      "why": "Spironolactone reduces facial and body hair growth, not fertility."
-     },
-     {
-      "t": "Eflornithine",
-      "role": "elsewhere",
-      "rows": [
-       10
-      ],
-      "why": "Eflornithine reduces facial hair growth, not fertility."
-     },
-     {
-      "t": "A weight loss medicine",
-      "role": "elsewhere",
-      "rows": [
-       11
-      ],
-      "why": "Weight loss medicines are for people who are overweight; she has a healthy weight."
-     }
-    ],
-    "idea": "In PMOS, problems getting pregnant are usually because the ovaries do not release an egg each month, and clomifene may be used to improve fertility."
-   },
-   {
-    "id": "pcos-sba-hair",
-    "kind": "next step",
-    "story_step": "Treatment and lifestyle",
-    "stem": "A 24-year-old woman with polyendocrine metabolic ovarian syndrome (PMOS, formerly PCOS) is distressed by hair growth on her chin and upper lip. She is not trying to get pregnant.",
-    "task": "Which medicine is most appropriate for this symptom?",
-    "options": [
-     {
-      "t": "Metformin",
-      "role": "elsewhere",
-      "rows": [
-       11
-      ],
-      "why": "Metformin is used for tiredness and weight problems in PMOS."
-     },
-     {
-      "t": "Clomifene",
-      "role": "elsewhere",
-      "rows": [
-       10
-      ],
-      "why": "Clomifene improves fertility; it does not reduce hair growth."
-     },
-     {
-      "t": "The progestogen-only pill",
-      "role": "elsewhere",
-      "rows": [
-       10
-      ],
-      "why": "The progestogen-only pill is used for irregular periods."
-     },
-     {
-      "t": "Eflornithine",
-      "role": "key",
-      "rows": [
-       10
-      ]
-     },
-     {
-      "t": "An IUS",
-      "role": "elsewhere",
-      "rows": [
-       10
-      ],
-      "why": "An IUS is used for irregular periods."
-     }
-    ],
-    "idea": "Spironolactone or eflornithine may be used to reduce facial and body hair growth in PMOS."
-   },
    {
     "id": "pcos-sba-drilling",
     "kind": "next step",
@@ -16157,60 +13929,6 @@ const ITEMS = {
      }
     ],
     "idea": "Right ventricular dilatation and wall hypertrophy increase oxygen demand in chronic thromboembolic pulmonary hypertension. Coronary blood flow cannot meet it, resulting in right ventricular wall ischaemia."
-   },
-   {
-    "id": "pe-sba-shock",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "How risk changes treatment",
-    "stem": "A 68-year-old man on the orthopaedic ward, 3 days after a hip replacement, suddenly becomes breathless. He is cold and clammy, pulse 128/min, blood pressure 78/50 mmHg despite fluids. A bedside echocardiogram shows a dilated right ventricle, and CT pulmonary angiography confirms a large pulmonary embolism.",
-    "task": "What is the most appropriate next step in management?",
-    "options": [
-     {
-      "t": "Organ support and prompt reperfusion with thrombolysis",
-      "role": "key",
-      "rows": [
-       42,
-       34
-      ]
-     },
-     {
-      "t": "Insertion of an inferior vena cava filter",
-      "role": "elsewhere",
-      "rows": [
-       52
-      ],
-      "why": "IVC filters are considered for recurrent PE despite anticoagulation, limited cardiopulmonary reserve, or contraindications to anticoagulation, not as reperfusion."
-     },
-     {
-      "t": "Repeat CT pulmonary angiography later",
-      "role": "do not",
-      "rows": [
-       3,
-       42
-      ],
-      "why": "PE can be life-threatening if not treated quickly; high-risk PE needs prompt reperfusion, not delay."
-     },
-     {
-      "t": "Subcutaneous low-molecular-weight heparin on the ward",
-      "role": "elsewhere",
-      "rows": [
-       42,
-       43
-      ],
-      "why": "Anticoagulation is the main treatment for intermediate-risk PE; a high-risk PE in shock needs organ support and prompt reperfusion."
-     },
-     {
-      "t": "A direct oral anticoagulant with early discharge",
-      "role": "do not",
-      "rows": [
-       55,
-       34
-      ],
-      "why": "Outpatient treatment is only for low-risk PE without right ventricular dysfunction; patients at high risk of early mortality need immediate reperfusion."
-     }
-    ],
-    "idea": "High-risk (shocked) PE is managed with organ support and prompt reperfusion, such as thrombolysis or thrombectomy."
    },
    {
     "id": "pe-sba-intermediate",
@@ -16690,76 +14408,6 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
-    "id": "respiratory-failure-01",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "What gas exchange fails to do",
-    "stem": "A patient develops de novo acute hypoxaemic respiratory failure.",
-    "task": "Which underlying condition is its main cause?",
-    "options": [
-     {
-      "t": "Exacerbation of chronic lung disease",
-      "role": "do not",
-      "rows": [
-       3
-      ],
-      "why": "Hypoxaemia due to chronic lung disease exacerbation is excluded."
-     },
-     {
-      "t": "Pneumonia",
-      "role": "key",
-      "rows": [
-       3
-      ]
-     },
-     {
-      "t": "Cardiogenic pulmonary oedema",
-      "role": "do not",
-      "rows": [
-       3
-      ],
-      "why": "Hypoxaemia due to cardiogenic pulmonary oedema is excluded from this definition."
-     }
-    ],
-    "idea": "Pneumonia is the main cause within this definition, which excludes cardiogenic pulmonary oedema and exacerbations of chronic lung disease."
-   },
-   {
-    "id": "respiratory-failure-02",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "What gas exchange fails to do",
-    "stem": "A clinician describes a patient’s acute respiratory failure as type 1.",
-    "task": "Which function specifically fails in this type?",
-    "options": [
-     {
-      "t": "Carbon dioxide removal specifically",
-      "role": "elsewhere",
-      "rows": [
-       3,
-       2
-      ],
-      "why": "Carbon dioxide removal is part of gas exchange, but type 1 specifically denotes oxygenation failure."
-     },
-     {
-      "t": "Oxygenation during gas exchange",
-      "role": "key",
-      "rows": [
-       3
-      ]
-     },
-     {
-      "t": "Gas exchange remains intact",
-      "role": "do not",
-      "rows": [
-       2,
-       3
-      ],
-      "why": "Type 1 is a gas exchange failure that specifically affects oxygenation."
-     }
-    ],
-    "idea": "Acute hypoxaemic respiratory failure specifically denotes oxygenation failure."
-   },
-   {
     "id": "respiratory-failure-05",
     "kind": "tell apart",
     "answer_first": true,
@@ -16792,40 +14440,6 @@ const ITEMS = {
      }
     ],
     "idea": "Supplemental oxygen treats hypoxaemia and does not improve breathlessness in people without it."
-   },
-   {
-    "id": "respiratory-failure-06",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "What oxygen is used for",
-    "stem": "A student reads animal studies of exposure to high inspired oxygen.",
-    "task": "Which claim retains the uncertainty described in those studies?",
-    "options": [
-     {
-      "t": "Ventilator-induced lung injury remains hypothetical",
-      "role": "do not",
-      "rows": [
-       11
-      ],
-      "why": "Ventilator-induced lung injury is established."
-     },
-     {
-      "t": "Specific lesions from oxygen toxicity are established",
-      "role": "do not",
-      "rows": [
-       11
-      ],
-      "why": "The specific lesions remain hypothetical."
-     },
-     {
-      "t": "Specific lesions from oxygen toxicity remain hypothetical",
-      "role": "key",
-      "rows": [
-       11
-      ]
-     }
-    ],
-    "idea": "Respiratory failure and early death have been shown in animals. Specific oxygen-toxic lung lesions remain hypothetical."
    },
    {
     "id": "respiratory-failure-07",
@@ -16954,26 +14568,6 @@ const ITEMS = {
     "story_step": "What gas exchange fails to do"
    },
    {
-    "id": "respiratory-failure-03",
-    "kind": "recall",
-    "front": "Which function specifically fails in de novo acute type 1 hypoxaemic respiratory failure?",
-    "back": "Oxygenation.",
-    "rows": [
-     3
-    ],
-    "story_step": "What gas exchange fails to do"
-   },
-   {
-    "id": "respiratory-failure-04",
-    "kind": "recall",
-    "front": "What is the main cause of de novo acute hypoxaemic respiratory failure in the stated definition?",
-    "back": "Pneumonia.",
-    "rows": [
-     3
-    ],
-    "story_step": "What gas exchange fails to do"
-   },
-   {
     "id": "respiratory-failure-06",
     "kind": "recall",
     "front": "Which carbon dioxide disturbance may follow gas exchange derangement in acute respiratory failure?",
@@ -17000,16 +14594,6 @@ const ITEMS = {
     "back": "It does not improve the breathlessness.",
     "rows": [
      13
-    ],
-    "story_step": "What oxygen is used for"
-   },
-   {
-    "id": "respiratory-failure-14",
-    "kind": "recall",
-    "front": "What severe outcomes can high inspired oxygen cause in animal studies?",
-    "back": "Respiratory failure and early death.",
-    "rows": [
-     11
     ],
     "story_step": "What oxygen is used for"
    },
@@ -17280,56 +14864,6 @@ const ITEMS = {
  "Rheumatoid arthritis": {
   "order": "students",
   "questions": [
-   {
-    "id": "ra-sba-first-dmard",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "DMARDs slow the damage",
-    "stem": "A 46-year-old woman has had painful, swollen joints in both hands and wrists for three months, with stiffness that is worst in the morning. A rheumatologist confirms rheumatoid arthritis and plans to start treatment that slows progression.",
-    "task": "Which medicine is usually started first?",
-    "options": [
-     {
-      "t": "Co-codamol",
-      "role": "elsewhere",
-      "rows": [
-       13
-      ],
-      "why": "Co-codamol treats pain without treating inflammation and does not slow progression."
-     },
-     {
-      "t": "Methotrexate",
-      "role": "key",
-      "rows": [
-       11
-      ]
-     },
-     {
-      "t": "A biologic",
-      "role": "elsewhere",
-      "rows": [
-       11
-      ],
-      "why": "Biologics may be added, but methotrexate is usually started first."
-     },
-     {
-      "t": "Naproxen",
-      "role": "elsewhere",
-      "rows": [
-       13
-      ],
-      "why": "NSAIDs such as naproxen ease pain and inflammation but do not stop progression."
-     },
-     {
-      "t": "Hydroxychloroquine",
-      "role": "elsewhere",
-      "rows": [
-       11
-      ],
-      "why": "Hydroxychloroquine is a DMARD, but methotrexate is usually started first, often with another DMARD."
-     }
-    ],
-    "idea": "Initial treatment for rheumatoid arthritis usually includes a combination of DMARD tablets, with methotrexate usually started first."
-   },
    {
     "id": "ra-sba-mtx-monitor",
     "kind": "safety",
@@ -17609,144 +15143,6 @@ const ITEMS = {
      }
     ],
     "idea": "An initial high dose may be used briefly, followed by a low dose for months or years. The condition is monitored to see how well treatment is working."
-   },
-   {
-    "id": "sarcoid-bone-supplements",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "What to watch during treatment",
-    "stem": "A man taking long-term steroid tablets for sarcoidosis asks about calcium and vitamin D to help protect his bones.",
-    "task": "How should he approach these supplements?",
-    "options": [
-     {
-      "t": "Avoid them regardless of a doctor's advice",
-      "role": "do not",
-      "rows": [
-       30
-      ],
-      "why": "A doctor may advise them in some cases to help reduce osteoporosis risk from long-term steroids."
-     },
-     {
-      "t": "Take them only if a doctor advises it",
-      "role": "key",
-      "rows": [
-       30
-      ]
-     },
-     {
-      "t": "Start them now without asking the doctor",
-      "role": "do not",
-      "rows": [
-       30
-      ],
-      "why": "Supplements may help reduce osteoporosis risk in some cases, but they should be taken only if a doctor advises them."
-     }
-    ],
-    "idea": "Calcium or vitamin D may reduce osteoporosis risk in some people taking long-term steroids for sarcoidosis. Take supplements only if advised by a doctor."
-   },
-   {
-    "id": "sarcoid-sba-watch",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "When treatment is needed",
-    "stem": "A 34-year-old woman had a chest X-ray for a pre-employment check. It showed changes, and after further tests she was diagnosed with pulmonary sarcoidosis. She has no symptoms and works full time. At review six months later her X-ray changes are smaller than before.",
-    "task": "What is the most appropriate management?",
-    "options": [
-     {
-      "t": "An immunosuppressant medicine",
-      "role": "elsewhere",
-      "rows": [
-       32
-      ],
-      "why": "An immunosuppressant may be used if steroids are not enough or there are concerns about their side effects; she is not on treatment and needs none."
-     },
-     {
-      "t": "A course of steroid tablets",
-      "role": "elsewhere",
-      "rows": [
-       24,
-       28
-      ],
-      "why": "Steroids are only used when necessary because of their side effects, and her condition is going away on its own without treatment."
-     },
-     {
-      "t": "Calcium and vitamin D tablets",
-      "role": "elsewhere",
-      "rows": [
-       30
-      ],
-      "why": "These help reduce osteoporosis risk from long-term steroid use, and only if advised by a doctor; she is not taking steroids."
-     },
-     {
-      "t": "Monitoring without treatment",
-      "role": "key",
-      "rows": [
-       24,
-       26
-      ]
-     },
-     {
-      "t": "Isolation from her colleagues",
-      "role": "do not",
-      "rows": [
-       7
-      ],
-      "why": "Sarcoidosis is not infectious, so it cannot be passed from person to person."
-     }
-    ],
-    "idea": "Many people with sarcoidosis do not need treatment, as it often goes away on its own; doctors monitor those not having treatment to check whether it is getting better or worse."
-   },
-   {
-    "id": "sarcoid-sba-steroid-sparing",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "When treatment is needed",
-    "stem": "A 51-year-old man has chronic pulmonary sarcoidosis with breathlessness that has slowly worsened over two years. He has taken steroid tablets for most of that time. His symptoms are still not controlled, and he has gained weight and had mood swings on higher doses.",
-    "task": "Which medicine might now be recommended?",
-    "options": [
-     {
-      "t": "Calcium and vitamin D tablets",
-      "role": "elsewhere",
-      "rows": [
-       30
-      ],
-      "why": "These may reduce osteoporosis risk from long-term steroids; they do not improve his sarcoidosis symptoms."
-     },
-     {
-      "t": "A higher dose of steroid tablets",
-      "role": "do not",
-      "rows": [
-       28,
-       32
-      ],
-      "why": "High-dose steroids cause weight gain and mood swings, and he already has both; with side-effect concerns an immunosuppressant may be recommended instead."
-     },
-     {
-      "t": "Paracetamol or ibuprofen alone",
-      "role": "elsewhere",
-      "rows": [
-       25
-      ],
-      "why": "Over-the-counter painkillers control flare-up pain when sarcoidosis is going away on its own; his disease is getting worse."
-     },
-     {
-      "t": "Stopping treatment to monitor",
-      "role": "elsewhere",
-      "rows": [
-       19,
-       26
-      ],
-      "why": "Monitoring without treatment is for people whose condition is going away on its own; his is slowly getting worse with risk of organ damage."
-     },
-     {
-      "t": "An immunosuppressant drug",
-      "role": "key",
-      "rows": [
-       32
-      ]
-     }
-    ],
-    "idea": "If steroids are not enough or there are concerns about their side effects, an immunosuppressant might be recommended to improve symptoms by reducing immune system activity."
    }
   ],
   "cards": [
@@ -19200,74 +16596,6 @@ const ITEMS = {
     "idea": "A suspected stroke can be investigated with blood tests and scans to check in and around the brain. An ECG may be used to check the heart."
    },
    {
-    "id": "stroke-essential-services",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "How the stroke type is assessed",
-    "stem": "A stroke service has access to CT and physicians and can potentially provide acute thrombolysis. Stroke expertise may be limited.",
-    "task": "Which level of care does this describe?",
-    "options": [
-     {
-      "t": "Essential stroke services",
-      "role": "key",
-      "rows": [
-       25
-      ]
-     },
-     {
-      "t": "Minimal-resource stroke care",
-      "role": "elsewhere",
-      "rows": [
-       25
-      ],
-      "why": "Minimal-resource care is based in a local clinic staffed mainly by non-physicians, with scarce laboratory and diagnostic studies."
-     },
-     {
-      "t": "Advanced stroke services",
-      "role": "elsewhere",
-      "rows": [
-       25
-      ],
-      "why": "Advanced services provide multidisciplinary stroke expertise, multimodal imaging and comprehensive therapies including endovascular thrombectomy."
-     }
-    ],
-    "idea": "Essential stroke services have access to CT, physicians and potential acute thrombolysis, although their stroke expertise may be limited."
-   },
-   {
-    "id": "stroke-anticoagulant-purpose",
-    "kind": "why",
-    "answer_first": true,
-    "story_step": "How recovery and prevention fit together",
-    "stem": "The treatment plan for a person who has had a stroke includes an anticoagulant.",
-    "task": "What is the purpose of this medicine?",
-    "options": [
-     {
-      "t": "To lower blood pressure",
-      "role": "elsewhere",
-      "rows": [
-       19
-      ],
-      "why": "Some medicines lower blood pressure. An anticoagulant is used to stop blood clots forming."
-     },
-     {
-      "t": "To lower cholesterol levels",
-      "role": "elsewhere",
-      "rows": [
-       19
-      ],
-      "why": "Statins lower cholesterol. An anticoagulant is used to stop blood clots forming."
-     },
-     {
-      "t": "To stop blood clots forming",
-      "role": "key",
-      "rows": [
-       19
-      ]
-     }
-    ],
-    "idea": "Medicines used after a stroke can have different aims. Anticoagulants are used to prevent blood clots from forming."
-   },
-   {
     "id": "stroke-cognitive-rehabilitation",
     "kind": "next step",
     "answer_first": true,
@@ -19496,26 +16824,6 @@ const ITEMS = {
      14
     ],
     "story_step": "How the stroke type is assessed"
-   },
-   {
-    "id": "stroke-anticoagulants",
-    "kind": "recall",
-    "front": "After a stroke, what are anticoagulant medicines given to do?",
-    "back": "Stop blood clots forming.",
-    "rows": [
-     19
-    ],
-    "story_step": "How recovery and prevention fit together"
-   },
-   {
-    "id": "stroke-statins",
-    "kind": "recall",
-    "front": "Which class of medicine can be given after stroke to lower cholesterol?",
-    "back": "Statins.",
-    "rows": [
-     19
-    ],
-    "story_step": "How recovery and prevention fit together"
    },
    {
     "id": "stroke-recurrence-after-tia",
@@ -20159,41 +17467,6 @@ const ITEMS = {
      }
     ],
     "idea": "A severe sore throat that quickly gets worse, with trouble swallowing, speaking, breathing or opening the mouth, may be quinsy and needs 999 or A&E."
-   },
-   {
-    "id": "to-antibiotics",
-    "kind": "next step",
-    "answer_first": true,
-    "story_step": "Treatment",
-    "stem": "A GP sees a teenager with tonsillitis and takes a throat swab to check for bacteria.",
-    "task": "When is the GP likely to prescribe antibiotics?",
-    "options": [
-     {
-      "t": "Usually after the results show bacterial tonsillitis",
-      "role": "key",
-      "rows": [
-       13
-      ]
-     },
-     {
-      "t": "Straight away, for every case of tonsillitis",
-      "role": "elsewhere",
-      "rows": [
-       13
-      ],
-      "why": "Most tonsillitis is viral and clears up on its own; antibiotics are for bacterial tonsillitis, usually after test results."
-     },
-     {
-      "t": "Only once the tonsils have been removed",
-      "role": "elsewhere",
-      "rows": [
-       13,
-       14
-      ],
-      "why": "A GP may prescribe antibiotics for bacterial tonsillitis, and removal of the tonsils is very rarely needed."
-     }
-    ],
-    "idea": "Most tonsillitis is viral and clears up on its own; a GP may prescribe antibiotics for bacterial tonsillitis, usually after test results."
    }
   ],
   "cards": [
@@ -20435,40 +17708,6 @@ const ITEMS = {
      }
     ],
     "idea": "Vertigo with double vision or vision loss, hearing loss, trouble speaking, or weakness, numbness or tingling in an arm or leg needs 999 or A&E."
-   },
-   {
-    "id": "vert-urgent-gp",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "Warning signs",
-    "stem": "A woman has vertigo, a very high temperature and keeps vomiting. She has no weakness and her speech is normal.",
-    "task": "What is the most fitting next step?",
-    "options": [
-     {
-      "t": "Ask for an urgent GP appointment or call NHS 111",
-      "role": "key",
-      "rows": [
-       6
-      ]
-     },
-     {
-      "t": "Wait a month, since vertigo usually settles",
-      "role": "do not",
-      "rows": [
-       6
-      ],
-      "why": "Vertigo with vomiting or a very high temperature needs an urgent GP appointment or NHS 111."
-     },
-     {
-      "t": "Tell the DVLA and wait for their advice",
-      "role": "elsewhere",
-      "rows": [
-       10
-      ],
-      "why": "Drivers with vertigo must tell the DVLA, but her symptoms need an urgent GP appointment or NHS 111."
-     }
-    ],
-    "idea": "Vertigo with a severe headache, vomiting or feeling very sick, or a very high temperature needs an urgent GP appointment or NHS 111."
    },
    {
     "id": "vert-bppv",

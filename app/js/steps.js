@@ -124,9 +124,12 @@ Object.assign(act, {
 function itemQs() {
   return Object.keys(ITEM_SRC()).flatMap(n => itemsOf(n).qs.map(x => ({ id: 'it-' + n + '-' + x.id, kind: 'SBA', topic: typeof areaOf === 'function' ? areaOf(n) : '', tp: n, stem: x.stem + (x.task ? ' ' + x.task : ''), opts: x.opts, a: x.a, why: x.idea, optWhy: x.why, item: { n, id: x.id, step: x.step } })));
 }
+// Which topic a question is on can be the answer, so it shows once you've answered, or if every question in the set is on that one
+// topic, because then you picked it (23 Dec 2026).
+const qTopicShows = () => { const q = ui.q; return (q.pick !== null && q.pick !== undefined) || (!!q.flip && (pool()[q.i] || {}).kind === 'CARD') || new Set(pool().map(x => x.item ? x.item.n : x.tp || x.topic)).size === 1; };
 function itemWhere(Q) {
-  const it = Q && Q.item; if (!it) return ''; const k = stepOf(it.n, it.step), t = typeof TOPICS === 'object' && TOPICS.get ? TOPICS.get(it.n) : null;
-  if (k < 0) return '';
+  const it = Q && Q.item; if (!it || !qTopicShows()) return ''; const k = stepOf(it.n, it.step), t = typeof TOPICS === 'object' && TOPICS.get ? TOPICS.get(it.n) : null;
+  if (k < 0) return `<p class="s m itwhere">${esc(t && t.name || it.n)}</p>`;
   return `<p class="row s m itwhere"><span>${esc(t && t.name || it.n)} › ${esc(it.step)}</span><button class="btn sm" data-a="stepopen" aria-haspopup="dialog">Open in topic</button></p>`;
 }
 function stepBodyHTML(n, k) {
@@ -157,3 +160,65 @@ document.addEventListener('keydown', (e) => {
     if (!inside || (e.shiftKey && document.activeElement === first)) { e.preventDefault(); (e.shiftKey ? last : first).focus(); } else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); } }
 }, true);
 addEventListener('popstate', () => { if (ui.stepAt) { ui.stepAt = null; ui.stepFrom = null; stepPaint(); } });
+
+// ---------- beside the story: where you are, how each step went, and your own note on it (Sofia, 23 Dec 2026: "loads of space on the
+// right side.. maybe notes or something useful", then "more thought"). On a wide screen it stays in view and follows the step being
+// read. On a phone the list folds into one line at the top, and the note opens inside its step.
+// Notes are kept by the step's heading, not its number, because stories get rewritten: a note whose step has gone still shows.
+const stepNotes = (n) => { const m = db.stepNotes && typeof db.stepNotes === 'object' && !Array.isArray(db.stepNotes) ? db.stepNotes[n] : null; return m && typeof m === 'object' ? m : {}; };
+const STEP_NOTE_MAX = 2000;
+function stepNoteSet(n, h, text) {
+  if (!db.stepNotes || typeof db.stepNotes !== 'object' || Array.isArray(db.stepNotes)) db.stepNotes = {};
+  const m = db.stepNotes[n] = { ...stepNotes(n) }; if (text.trim()) m[h] = text.slice(0, STEP_NOTE_MAX); else delete m[h]; if (!Object.keys(m).length) delete db.stepNotes[n];
+}
+const sideSteps = (n) => { const s = storyGet(n); return s ? storySteps(s) : []; };
+function stepMark(n, k) {
+  const { qs, cards } = stepItems(n, k), all = [...cards, ...qs]; if (!all.length) return ''; const bad = stepWrong(n, k).length;
+  return bad ? `<span class="smark redo">${bad} to redo</span>` : all.every(x => { const l = itemLast(n, x.id); return l && l.ok; }) ? '<span class="smark" role="img" aria-label="all right last time">✓</span>' : '';
+}
+const noteBox = (n, k, where) => { const st = sideSteps(n)[k], v = st ? stepNotes(n)[st.h] || '' : ''; return st ? `<textarea class="f snote" id="snote-${where}${k}" data-k="${k}" rows="3" maxlength="${STEP_NOTE_MAX}" aria-label="Your note on step ${k + 1}" placeholder="Your own way to remember this step">${esc(v)}</textarea><div class="snotefoot"${v ? '' : ' hidden'}><span class="s m">Saved on this device</span><button class="tlink s" data-a="snotecard" data-v="${k}">Make it a card</button></div>` : ''; };
+const sideAt = (n) => ui.side && ui.side.n === n ? ui.side.k : 0;
+// Beside the step: the topics it touches, each opened to its own big idea, the ones you have answered questions on first (Sofia,
+// 23 Dec 2026, on the right side: "maybe thats where we can have the link to.. hook on"). Mess's own checked words, once per story.
+const hookMem = {};
+function stepHooks(n, k) {
+  const st = sideSteps(n); if (!st[k]) return []; const seen = new Set();
+  const all = hookMem[n] = hookMem[n] || st.map(s => { const d = document.createElement('div'); d.innerHTML = storyText([...s.pts, ...(s.more || [])].flatMap(p => [ptT(p), ptFull(p)]).concat(s.table && Array.isArray(s.table.rows) ? s.table.rows.flat() : []).filter(Boolean).map(noSrc).join(' '), n, seen); return [...d.querySelectorAll('.slink')].map(a => a.dataset.v).filter(x => STORY[x] && STORY[x].idea); });
+  return all[k].map(x => { let ok = 0, of = 0; sideSteps(x).forEach((s, i) => { const { qs, cards } = stepItems(x, i); [...cards, ...qs].forEach(q => { const l = itemLast(x, q.id); if (l) { of++; if (l.ok) ok++; } }); }); return { n: x, ok, of }; }).sort((a, b) => !!b.of - !!a.of);
+}
+const hookRow = (h) => `<div class="shook"><button class="tlink" data-a="topicopen" data-v="${esc(h.n)}">${esc(h.n)}</button>${h.of ? `<span class="s m">${h.ok} of ${h.of} right</span>` : ''}<p>${esc(noSrc(STORY[h.n].idea))}</p></div>`;
+const stepHooksHTML = (n, k) => { const h = stepHooks(n, k); return h.length ? `<h3>Hook step ${k + 1} onto</h3>${h.slice(0, 2).map(hookRow).join('')}${h.length > 2 ? `<p class="s m">Also ${h.slice(2).map(x => `<button class="tlink s" data-a="topicopen" data-v="${esc(x.n)}">${esc(x.n)}</button>`).join(' ')}</p>` : ''}` : ''; };
+function sideNoteHTML(n, k) {
+  const hs = sideSteps(n).map(s => s.h), lost = Object.entries(stepNotes(n)).filter(([h, v]) => !hs.includes(h) && typeof v === 'string');
+  return `${stepHooksHTML(n, k)}<h3>Your note on step ${k + 1}</h3>${noteBox(n, k, 's')}${lost.length ? `<div class="slost"><h3>From before this story was rewritten</h3>${lost.map(([h, v]) => `<p class="s"><b>${esc(h)}</b><br>${esc(v)}</p>`).join('')}</div>` : ''}`;
+}
+function storySide(n) {
+  const st = sideSteps(n), k = Math.min(sideAt(n), st.length - 1); if (st.length < 2) return '<div class="sside"></div>';
+  return `<div class="sside" data-n="${esc(n)}"><nav aria-label="Steps in this story" class="${ui.sideOpen ? 'open' : ''}"><h3>On this page</h3><button class="tlink s ssopen" data-a="sideopen" aria-expanded="${!!ui.sideOpen}">${st.length} steps ▾</button><ol class="smap">${st.map((s, i) => `<li><button data-a="storyjump" data-v="${i}"${i === k ? ' aria-current="step"' : ''}><span class="smapn">${i + 1}</span><span>${esc(s.h)}</span>${stepMark(n, i)}</button></li>`).join('')}</ol></nav><div class="ssnote" id="ssnote">${sideNoteHTML(n, k)}</div></div>`;
+}
+// On a phone: a small Note button in the step, and the box under it.
+const stepNoteHTML = (n, k) => { const st = sideSteps(n)[k]; if (!st) return ''; const on = ui.noteK === n + '|' + k || !!stepNotes(n)[st.h]; const h = stepHooks(n, k); return `<div class="stepnote">${h.length ? `<details class="dd"><summary class="tlink s">Hook it onto ${esc(h[0].n)}${h.length > 1 ? ' and ' + (h.length - 1) + ' more' : ''} ▾</summary>${h.map(hookRow).join('')}</details>` : ''}<div class="stepnb">${on ? noteBox(n, k, 'p') : `<button class="tlink s" data-a="snoteopen" data-v="${k}">Add a note</button>`}</div></div>`; };
+// A short screen or a long list of steps: hooks fold to their names, last first, until the note fits on the screen too.
+function sideFit() { const b = document.querySelector('.sside[data-n]'); if (!b || getComputedStyle(b).position !== 'sticky') return; const ps = [...b.querySelectorAll('.shook p')]; ps.forEach(p => { p.hidden = false; }); while (ps.length && b.offsetHeight > innerHeight - 40) ps.pop().hidden = true; }
+function sideFollow() {
+  const box = document.querySelector('.sside[data-n]'); if (!box || ui.page !== 'Topics') return; const n = box.dataset.n, all = [...document.querySelectorAll('.story .sstep')]; if (!all.length) return;
+  let k = 0; all.forEach((el, i) => { if (el.getBoundingClientRect().top < innerHeight * 0.4) k = i; });
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4 && scrollY > 4) k = Math.max(k, sideAt(n));
+  if (k === sideAt(n)) return; if (document.activeElement && document.activeElement.classList.contains('snote')) return; // never swap the box being typed in
+  ui.side = { n, k }; box.querySelectorAll('.smap button').forEach((b, i) => { if (i === k) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
+  const nb = document.getElementById('ssnote'); if (nb) { nb.innerHTML = sideNoteHTML(n, k); sideFit(); }
+}
+{ let f = 0; document.addEventListener('scroll', () => { if (!f) f = requestAnimationFrame(() => { f = 0; sideFollow(); }); }, { passive: true, capture: true }); }
+document.addEventListener('focusout', (e) => { if (e.target.classList && e.target.classList.contains('snote')) setTimeout(sideFollow, 0); });
+{ let t; document.addEventListener('input', (e) => {
+  const a = e.target; if (!a.classList || !a.classList.contains('snote') || !ui.topic) return; const st = sideSteps(ui.topic)[+a.dataset.k]; if (!st) return;
+  stepNoteSet(ui.topic, st.h, a.value); const ft = a.nextElementSibling; if (ft) ft.hidden = !a.value.trim();
+  document.querySelectorAll('.snote').forEach(o => { if (o !== a && o.dataset.k === a.dataset.k) { o.value = a.value; if (o.nextElementSibling) o.nextElementSibling.hidden = !a.value.trim(); } });
+  clearTimeout(t); t = setTimeout(save, 300);
+}); }
+{ const g = act.topicopen; act.topicopen = (v) => { if (v !== ui.topic) { ui.side = null; ui.sideOpen = false; ui.noteK = null; } return g(v); }; }
+Object.assign(act, {
+  sideopen: () => { ui.sideOpen = !ui.sideOpen; const v = document.querySelector('.sside nav'); if (v) { v.classList.toggle('open', ui.sideOpen); v.querySelector('.ssopen').setAttribute('aria-expanded', String(ui.sideOpen)); } },
+  snoteopen: (v) => { ui.noteK = ui.topic + '|' + v; const b = document.querySelector(`#sstep${+v} .stepnb`); if (b) { b.innerHTML = noteBox(ui.topic, +v, 'p'); const a = b.querySelector('textarea'); if (a) a.focus({ preventScroll: true }); } },
+  snotecard: (v) => { const n = ui.topic, st = sideSteps(n)[+v], t = st && stepNotes(n)[st.h]; if (!t) return; toast(addCard(`${n}: ${st.h}`, t, n, n) ? 'Added to your flashcards.' : 'There is already a card for this step.'); }
+});

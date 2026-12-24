@@ -55,20 +55,29 @@ function storyTable(tb, n, seen) {
 function storyFlow(f, n, seen) {
   if (!f || !Array.isArray(f.steps)) return '';
   const steps = f.steps.filter(x => x && (typeof x.t === 'string' || (typeof x.ask === 'string' && Array.isArray(x.paths)))).slice(0, 8); if (steps.length < 2) return '';
-  const box = (x) => typeof x.t === 'string' ? `<div class="sfbox">${storyText(x.t, n, seen)}</div>` : `<div class="sfbox sfask">${storyText(x.ask, n, seen)}</div><ul class="sfpaths">${x.paths.filter(p => p && typeof p.if === 'string').slice(0, 4).map(p => `<li><span class="sfif">${esc(p.if)}</span>${typeof p.then === 'string' && p.then ? `<span class="sfthen">${storyText(p.then, n, seen)}</span>` : '<span class="sfon" aria-label="carry on">↓</span>'}</li>`).join('')}</ul>`;
-  return `<figure class="sflow">${f.cap ? `<figcaption>${esc(String(f.cap))}</figcaption>` : ''}${steps.map((x, i) => (i ? '<div class="sfarrow" aria-hidden="true">↓</div>' : '') + box(x)).join('')}</figure>`;
+  // One line runs down the page; a question is a diamond on it (Sofia, 23 Dec 2026: "the flow chart thing messy"). Answers with the
+  // same result share it. An answer with nowhere of its own to go says so, instead of an arrow pointing at nothing.
+  const ask = (x) => {
+    const groups = []; x.paths.filter(p => p && typeof p.if === 'string').slice(0, 4).forEach(p => { const then = typeof p.then === 'string' ? p.then : '', g = then && groups.find(y => y.then === then); if (g) g.ifs.push(p.if); else groups.push({ ifs: [p.if], then }); });
+    const wide = groups.some(g => g.ifs.length > 1 || g.ifs[0].length > 14);
+    return `<div class="sfq">${storyText(x.ask, n, seen)}</div><div class="sfpaths${wide ? ' wide' : ''}">${groups.map(g => `<div class="sfpath">${g.ifs.length > 1 ? `<ul class="sfif">${g.ifs.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : `<b class="sfif">${esc(g.ifs[0])}</b>`}${g.then ? `<span class="sfthen">${storyText(g.then, n, seen)}</span>` : '<span class="sfon">Carry on down</span>'}</div>`).join('')}</div>`;
+  };
+  return `<figure class="sflow">${f.cap ? `<figcaption>${esc(String(f.cap))}</figcaption>` : ''}<ol>${steps.map(x => typeof x.t === 'string' ? `<li class="sfstep">${storyText(x.t, n, seen)}</li>` : `<li class="sfstep sfask">${ask(x)}</li>`).join('')}</ol></figure>`;
 }
 // Understand / link / memorise (Sofia, 12 Dec 2026; strip A picked 11:59): a story point can carry learn = { k: 'u' | 'l' | 'm' }.
 // u: it can be worked out, and `why` is the reason, in an agreed row's own words. l: it hooks onto something else, `hook`.
-// m: nothing to hang it on. Each tagged point gets a small pixel icon in a shade of the look's colour; tapping it opens
-// the reason or the hook. The strip at the top of the story counts the three. Stories with no tags show neither.
-const LEARN = { u: ['Work it out', 'M5 0h2v2h-2zM5 10h2v2h-2zM0 5h2v2h-2zM10 5h2v2h-2zM2 2h2v1h-1v1h-1zM8 2h2v2h-1v-1h-1zM2 8h1v1h1v1h-2zM9 8h1v2h-2v-1h1zM4 3h4v1h1v4h-1v1h-4v-1h-1v-4h1zM5 5v2h2v-2z', 'Why'], l: ['Hook it on', 'M2 2h4v1h-4zM1 3h1v3h-1zM6 3h1v1h-1zM2 6h2v1h-2zM8 5h2v1h-2zM10 6h1v3h-1zM5 8h1v1h-1zM6 9h4v1h-4zM4 4h1v1h1v1h1v1h1v1h-1v-1h-1v-1h-1v-1h-1z', 'Hooks onto'], m: ['Just remember', 'M5 0h2v3h-2zM5 9h2v3h-2zM0 5h3v2h-3zM9 5h3v2h-3zM4 4h4v4h-4zM2 2h1v1h-1zM9 2h1v1h-1zM2 9h1v1h-1zM9 9h1v1h-1z', ''] };
+// m: nothing to hang it on, unless a checked trick helps. The help sits open right under its own point (Sofia, 23 Dec 2026: "can
+// barely see this as useful when doing the story"): two lines, a plus for the rest. No words to show, nothing shown; no count
+// bar at the top. The same words show once in a story.
+const LEARN = { u: ['Why this makes sense', 'M5 0h2v2h-2zM5 10h2v2h-2zM0 5h2v2h-2zM10 5h2v2h-2zM2 2h2v1h-1v1h-1zM8 2h2v2h-1v-1h-1zM2 8h1v1h1v1h-2zM9 8h1v2h-2v-1h1zM4 3h4v1h1v4h-1v1h-4v-1h-1v-4h1zM5 5v2h2v-2z'], l: ['Hook it onto something you know', 'M2 2h4v1h-4zM1 3h1v3h-1zM6 3h1v1h-1zM2 6h2v1h-2zM8 5h2v1h-2zM10 6h1v3h-1zM5 8h1v1h-1zM6 9h4v1h-4zM4 4h1v1h1v1h1v1h1v1h-1v-1h-1v-1h-1v-1h-1z'], m: ['A way to remember it', 'M5 0h2v3h-2zM5 9h2v3h-2zM0 5h3v2h-3zM9 5h3v2h-3zM4 4h4v4h-4zM2 2h1v1h-1zM9 2h1v1h-1zM2 9h1v1h-1zM9 9h1v1h-1z'] };
 const ptLearn = (p) => p && typeof p === 'object' && p.learn && typeof p.learn === 'object' && LEARN[p.learn.k] ? p.learn : null;
 const learnIco = (k, sz) => `<svg class="lpx" viewBox="0 0 12 12" width="${sz || 16}" height="${sz || 16}" shape-rendering="crispEdges" aria-hidden="true"><path fill="var(--k)" d="${LEARN[k][1]}"/></svg>`;
+const AID_LONG = 130; // about two lines of a story
 function learnTag(p, n, seen) {
-  const l = ptLearn(p); if (!l) return ''; const [name, , lab] = LEARN[l.k], txt = l.k === 'u' ? l.why : l.k === 'l' ? l.hook : '', has = typeof txt === 'string' && txt.trim();
-  const trick = learnTrick(p), at = has ? learnWhere(txt, n, p) : null, see = at ? ` <button class="tlink s lsee" data-a="learnsee" data-v="${at[1]}|${at[2]}|${esc(at[0])}">${at[0] === n ? 'Show me where' : 'Show me in ' + esc(at[0])}</button>` : '';
-  return `<details class="ltag k-${l.k}"><summary aria-label="${name}" title="${name}">${learnIco(l.k)}</summary><span class="lfold"><b>${name}.</b> ${has ? `<span class="llab">${lab}:</span> ${storyText(txt, n, seen)}${see}` : trick ? `<span class="llab">Trick:</span> ${esc(trick.text)}` : 'There is no reason to hang this one on. It is one to learn by heart.'}</span></details>`;
+  const l = ptLearn(p); if (!l) return ''; const trick = learnTrick(p), own = l.k === 'u' ? l.why : l.k === 'l' ? l.hook : '', txt = trick ? trick.text : typeof own === 'string' ? own.trim() : '';
+  if (!txt || seen.has('aid:' + txt)) return ''; seen.add('aid:' + txt);
+  const at = trick ? null : learnWhere(txt, n, p), see = at ? `<button class="tlink s lsee" data-a="learnsee" data-v="${at[1]}|${at[2]}|${esc(at[0])}">${at[0] === n ? 'Show me where' : 'Show me in ' + esc(at[0])}</button>` : '';
+  return `<div class="saido k-${l.k} rdignore">${learnIco(l.k, 26)}<div class="saidt"><b>${LEARN[l.k][0]}</b><span class="saidw">${trick ? esc(txt) : storyText(txt, n, seen)}</span></div>${see || txt.length > AID_LONG ? `<details class="dd saidm">${plusSum('Show all of it')}${see}</details>` : ''}</div>`;
 }
 // "Show me where" (Sofia, 15 Dec 2026): a reason or a hook is another point's own words, in this story or another one. So the
 // tag can take you to that sentence and light it up. Points are matched by their words (letters and digits only), because the
@@ -109,15 +118,10 @@ act.learnsee = (v) => {
   el.classList.add('lhit'); clearTimeout(ui.lhitT); ui.lhitT = setTimeout(() => el.classList.remove('lhit'), window.MESS_LHIT_MS || 9000); el.tabIndex = -1; el.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' }); try { el.focus({ preventScroll: true }); } catch (e) { }
   if (!moved && from && from !== el && from.isConnected) { const b = document.createElement('button'); b.className = 'tlink s lback'; b.type = 'button'; b.textContent = 'Back to where you were'; b.onclick = () => { b.remove(); el.classList.remove('lhit'); from.tabIndex = -1; from.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' }); try { from.focus({ preventScroll: true }); } catch (e) { } }; el.appendChild(b); }
 };
-function learnStrip(steps) {
-  const c = { u: 0, l: 0, m: 0 }; for (const st of steps) for (const p of [...st.pts, ...(st.more || [])]) { const l = ptLearn(p); if (l) c[l.k]++; }
-  const tot = c.u + c.l + c.m; if (!tot) return '';
-  return `<div class="lstrip" role="group" aria-label="How to learn this story"><div class="lbar" aria-hidden="true">${['u', 'l', 'm'].map(k => c[k] ? `<i class="k-${k}" style="flex:${c[k]}"></i>` : '').join('')}</div><div class="lkey">${['u', 'l', 'm'].map(k => c[k] ? `<span class="k-${k}">${learnIco(k, 18)}<b>${c[k]}</b> ${LEARN[k][0].toLowerCase()}</span>` : '').join('')}</div></div>`;
-}
 // A fold inside the story opens from a small plus, no words (Sofia, 23 Dec 2026: "just have it as a plus or arrow maybe? not as
 // distracting less words"). The words are its label for a screen reader and on hover.
 const plusSum = (label) => `<summary class="xp" aria-label="${label}" title="${label}"></summary>`;
-const ptHTML = (p, n, seen) => `<li data-pk="${learnKey(ptT(p))}">${learnMark(storyText(ptT(p), n, seen), p)}${learnTag(p, n, seen)}${ptFull(p) ? `<details class="dd ddinline sfull">${plusSum('Full wording')}<span class="sfulltext">${storyText(ptFull(p), n, seen)}</span></details>` : ''}${ptWhy(p) && whyOn() ? `<span class="swhy"><b>Why it matters:</b> ${storyText(ptWhy(p), n, seen)}</span>` : ''}</li>`;
+const ptHTML = (p, n, seen) => `<li data-pk="${learnKey(ptT(p))}">${learnMark(storyText(ptT(p), n, seen), p)}${ptFull(p) ? `<details class="dd ddinline sfull">${plusSum('Full wording')}<span class="sfulltext">${storyText(ptFull(p), n, seen)}</span></details>` : ''}${ptWhy(p) && whyOn() ? `<span class="swhy"><b>Why it matters:</b> ${storyText(ptWhy(p), n, seen)}</span>` : ''}${learnTag(p, n, seen)}</li>`;
 // Stories built from open sources (content/open/<topic>/) say what no open source covered, with where to read it,
 // and list every source with the credit its licence asks for. Mess's own stories only: a pack can't add links here.
 const httpsOk = (u) => typeof u === 'string' && /^https:\/\/[^\s"'<>]+$/.test(u);
@@ -127,6 +131,8 @@ function storyGaps(n, s) {
   if (!gs.length) return null;
   return { n: gs.length, html: `<p class="s m" style="margin:0 0 6px">Mess only writes from sources that allow it. Read these in the guidance your course uses${one ? `: <a class="rlink" href="${esc(one)}" target="_blank" rel="noopener">where to read them ↗</a>` : ''}.</p><ul>${gs.map(g => `<li>${esc(String(g.t))}${!one && linkOk(g.url) ? ` <a class="rlink" href="${esc(g.url)}" target="_blank" rel="noopener">Where to read it ↗</a>` : ''}</li>`).join('')}</ul>` };
 }
+// What a student could be unsafe without and this story does not teach yet (23 Dec 2026): named at the top, not at the end.
+const storyMust = (n, s) => STORY[n] && Array.isArray(s.must) && s.must.length ? `<div class="smust s"><b>Not in here yet, and you need it</b><ul>${s.must.map(t => `<li>${esc(String(t))}</li>`).join('')}</ul><p>Look these up in the guidance your course uses.</p></div>` : '';
 function storySources(n, s) {
   const own = !!STORY[n]; // a pack's story lists its labels too, but can't add credit lines or links here
   // Every label in the story, in reading order, with the point it belongs to.
@@ -166,10 +172,10 @@ function storyHTML(t) {
   const n = t.name, s = storyGet(n), seen = new Set(), steps = (s.steps || []).filter(x => x && x.h && Array.isArray(x.pts)).map(x => ({ ...x, pts: x.pts.filter(ptT), more: (x.more || []).filter(ptT) }));
   const testAt = (t.kind === 'd' ? TEACH_D : TEACH_C).findIndex(x => x[0] === 'Test me');
   return `<div class="story" data-n="${esc(n)}">
-    ${typeof rdBtn === 'function' ? `<div class="srd">${typeof aaBtn === 'function' ? aaBtn() : ''}${rdBtn()}</div>` : ''}${predTop(n, s)}<p class="sidea">${storyText(s.idea || '', n, seen)}</p>${learnStrip(steps)}${steps.some(st => [...st.pts, ...(st.more || [])].some(ptWhy)) ? `<p class="s" style="margin:-6px 0 14px"><button class="tlink" data-a="whytoggle" aria-pressed="${whyOn()}">${whyOn() ? 'Hide why each point matters' : 'Show why each point matters'}</button></p>` : ''}
-    ${storyBack(n, steps)}<ol class="ssteps">${steps.map((st, k) => `${k && st.bridge ? `<li class="sbridge" aria-hidden="true"><span>↓</span> ${esc(st.bridge)}</li>` : k ? '<li class="sbridge" aria-hidden="true"><span>↓</span></li>' : ''}<li class="sstep${fixHere(n, k) ? ' sfix' : ''}" id="sstep${k}">${fixHere(n, k) ? fixNoteHTML(n, k) : fixPast(n, k)}<h2><span class="snum">${k + 1}</span>${esc(st.h)}${typeof sugBtn === 'function' ? sugBtn(n, 'story.' + (k + 1), 'step') : ''}</h2><ul class="nlist">${st.pts.map(p => ptHTML(p, n, seen)).join('')}</ul>${storyFlow(st.flow, n, seen)}${storyTable(st.table, n, seen)}${predReveal(n, s, k)}${(st.more || []).length ? `<details class="dd ddinline smore">${plusSum('Go deeper')}<ul class="nlist">${st.more.map(p => ptHTML(p, n, seen)).join('')}</ul></details>` : ''}${readMoreHTML(st)}${typeof stepQuickHTML === 'function' ? stepQuickHTML(n, k) : ''}${typeof stepItemsHTML === 'function' ? stepItemsHTML(n, k) : ''}</li>`).join('')}</ol>
+    ${typeof rdBtn === 'function' ? `<div class="srd">${typeof aaBtn === 'function' ? aaBtn() : ''}${rdBtn()}</div>` : ''}${predTop(n, s)}<p class="sidea">${storyText(s.idea || '', n, seen)}</p>${steps.some(st => [...st.pts, ...(st.more || [])].some(ptWhy)) ? `<p class="s" style="margin:-6px 0 14px"><button class="tlink" data-a="whytoggle" aria-pressed="${whyOn()}">${whyOn() ? 'Hide why each point matters' : 'Show why each point matters'}</button></p>` : ''}
+    ${storyBack(n, steps)}<ol class="ssteps">${steps.map((st, k) => `${k && st.bridge ? `<li class="sbridge" aria-hidden="true"><span>↓</span> ${esc(st.bridge)}</li>` : k ? '<li class="sbridge" aria-hidden="true"><span>↓</span></li>' : ''}<li class="sstep${fixHere(n, k) ? ' sfix' : ''}" id="sstep${k}">${fixHere(n, k) ? fixNoteHTML(n, k) : fixPast(n, k)}<h2><span class="snum">${k + 1}</span>${esc(st.h)}${typeof sugBtn === 'function' ? sugBtn(n, 'story.' + (k + 1), 'step') : ''}</h2><ul class="nlist">${st.pts.map(p => ptHTML(p, n, seen)).join('')}</ul>${storyFlow(st.flow, n, seen)}${storyTable(st.table, n, seen)}${predReveal(n, s, k)}${(st.more || []).length ? `<details class="dd ddinline smore">${plusSum('Go deeper')}<ul class="nlist">${st.more.map(p => ptHTML(p, n, seen)).join('')}</ul></details>` : ''}${readMoreHTML(st)}${typeof stepQuickHTML === 'function' ? stepQuickHTML(n, k) : ''}${typeof stepItemsHTML === 'function' ? stepItemsHTML(n, k) : ''}${typeof stepNoteHTML === 'function' ? stepNoteHTML(n, k) : ''}</li>`).join('')}</ol>
     ${(s.remember || []).length ? `<div class="sremember"><h3>If you remember nothing else</h3><ol>${s.remember.map(r => `<li>${storyText(r, n, seen)}</li>`).join('')}</ol></div>` : ''}${typeof storyEndHTML === 'function' ? storyEndHTML(n) : ''}
-    <div class="row" style="margin-top:18px">${testAt >= 0 ? `<button class="btn" data-a="tteach" data-v="${testAt}">✦ Test me${teachHere() ? '' : ' ↗'}</button>` : ''}<button class="btn" data-a="tview">Reference headings</button></div>
+    <div class="row" style="margin-top:18px">${testAt >= 0 ? `<button class="btn" data-a="tteach" data-v="${testAt}">✦ Test me${teachHere() ? '' : ' ↗'}</button>` : ''}<button class="btn" data-a="tview">Reference headings</button></div>${storyMust(n, s)}
     ${s.status ? `<p class="s m" style="margin:14px 0 0">${esc(s.status)}</p>` : ''}${storyFoot(n, s)}${topicChat(n)}
   </div>`;
 }
@@ -190,7 +196,10 @@ act.storyjump = (v) => { ui.noPlace = null; const el = document.getElementById('
   const html = base(t); if (!t || ui.tfedit === t.name || !storyHas(t.name)) return html;
   const a = html.indexOf('<div class="tgrid"><div style="min-width:0">'), b = html.indexOf('<aside class="tside">'); if (a < 0 || b < 0) return html;
   if (!storyOn(t.name)) return html.slice(0, a) + '<p class="s" style="margin:-4px 0 12px"><button class="tlink" data-a="tview">✦ Read it as a story</button></p>' + html.slice(a);
-  return html.slice(0, a) + '<div class="tgrid"><div style="min-width:0">' + storyHTML(t) + topicAdd(t.name) + '</div>\n  ' + html.slice(b);
+  // Beside the story: where you are in it and your note on that step (storyside in steps.js). What was there (related topics, your
+  // cases, cards) comes after the story instead, where it is what to do next.
+  const e = html.indexOf('</aside>', b) + 8; if (e < 8 || typeof storySide !== 'function') return html.slice(0, a) + '<div class="tgrid"><div style="min-width:0">' + storyHTML(t) + topicAdd(t.name) + '</div>\n  ' + html.slice(b);
+  return html.slice(0, a) + '<div class="tgrid sgrid">' + storySide(t.name) + '<div style="min-width:0">' + storyHTML(t) + topicAdd(t.name) + html.slice(b, e).replace('class="tside"', 'class="tside tafter"') + '</div>\n  ' + html.slice(e);
 }; }
 Object.assign(act, {
   whytoggle: () => { db.whyOn = !whyOn(); save(); render(); },

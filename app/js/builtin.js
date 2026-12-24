@@ -10,6 +10,9 @@
 // Test hooks: route /api/ask and the Turnstile script; MESS_TURNSTILE_WAIT (ms).
 const BUILTIN_SITE = '0x4AAAAAAGnpez0zfcl8NCrq'; // Turnstile's public site key; the secret half is a Worker secret, never here
 const BUILTIN_Q = 1500, BUILTIN_USER = 14000, BUILTIN_NAME = "Mess's free AI";
+// Sofia, 23 Dec 2026: Mess doesn't name the company behind its free AI on answers or in the app. Help's privacy section does,
+// because students have a right to know where a question goes. Answers saved before then carry the name, so it is dropped here.
+const aiShown = (s) => String(s || '').replace(/^(Mess's free AI) \(.*\)$/, '$1');
 const builtinCan = () => !aiReady() && /^https?:$/.test(location.protocol) && !(typeof SAMPLE !== 'undefined' && SAMPLE) && !(db.builtin && db.builtin.ok === false);
 const builtinOk = () => builtinCan() && !!(db.builtin && db.builtin.ok === true);
 const builtinLs = (k, v) => { try { if (v === undefined) return localStorage.getItem(k) || ''; localStorage.setItem(k, v); } catch (e) { } return v || ''; };
@@ -41,20 +44,20 @@ async function builtinAsk(kind, q, user) {
     const pass = builtinLs('mess-ask-pass'); if (pass) { res = await post({ pass }); await read(); }
     if (!res || (res.status === 403 && j.why === 'human')) { const token = await builtinToken(); res = await post({ token }); await read(); }
   } catch (e) { if (e && e.builtin) throw e; throw builtinErr('fail'); }
-  if (res.ok && j && j.ok && typeof j.text === 'string' && j.text.trim()) return { text: j.text, by: j.by === 'Cloudflare' ? 'Cloudflare' : 'Groq' };
+  if (res.ok && j && j.ok && typeof j.text === 'string' && j.text.trim()) return { text: j.text };
   throw builtinErr((j && j.why) || 'fail');
 }
 // What the chat says when Mess's own AI has no answer. Always followed by the question as a prompt for the student's own AI.
 const builtinMiss = (e) => (e.builtin === 'you' ? "That's today's free answers. There are more tomorrow." : e.builtin === 'site' ? "Mess's free answers are used up for today, for everyone. There are more tomorrow." : e.builtin === 'long' ? "That's too long for Mess's own AI." : e.builtin === 'human' ? "Mess couldn't check that you're a person, so it can't answer this itself just now." : "Mess's own AI didn't answer just now.") + ' Your question is ready for your own AI:';
 // The one-time question before the first built-in answer.
-const BUILTIN_GATE = "Mess can answer this itself: free, no key, a few answers a day. Your question goes to Groq (in the US) or Cloudflare to write the answer. It isn't used to train AI and isn't linked to you. Don't type patient details.";
+const BUILTIN_GATE = "Mess can answer this itself: free, no key, a few answers a day. Your question goes to an outside AI service, which may be in the US, to write the answer. It isn't used to train AI and isn't linked to you. Don't type patient details.";
 const builtinGateMsg = (q, topic) => ({ me: false, plain: false, gate: true, text: BUILTIN_GATE, q, topic: topic || null });
 // After yes or no the question goes back to where it came from: a topic ask (a starter, a typed question, with the story
 // step it was about) is a topic ask again, not a new search of the glossary.
 const builtinResume = (m) => { if (m.then && act[m.then]) { ui.askOpen = false; render(); return act[m.then](); } /* asked from a button outside the chat (Why was I wrong?): go back and do that */ return builtinResumeAsk(m); };
 const builtinResumeAsk = (m) => m.topic && typeof askTopic === 'function' && askTopicNow() ? askTopic(m.q, m.topic) : ask(m.q);
 function builtinGateHTML(m, i) {
-  return `<div class="msg them bgate"><span class="who">Mess</span>${esc(m.text)}<label class="s b18"><input type="checkbox" id="b18_${i}"> I'm 18 or over</label><div class="row" style="gap:8px;margin-top:8px"><button class="btn sm pri" data-a="builtinyes" data-v="${i}">Answer it</button><button class="btn sm" data-a="builtinno" data-v="${i}">Not now</button></div></div>`;
+  return `<div class="msg them bgate"><span class="who">Mess</span>${esc(m.text)} <a class="tlink s" href="../help.html#leaves" target="_blank" rel="noopener">What is sent, and who to</a><label class="s b18"><input type="checkbox" id="b18_${i}"> I'm 18 or over</label><div class="row" style="gap:8px;margin-top:8px"><button class="btn sm pri" data-a="builtinyes" data-v="${i}">Answer it</button><button class="btn sm" data-a="builtinno" data-v="${i}">Not now</button></div></div>`;
 }
 // The student typed their answer to the 18+ question instead of ticking. "I am 18", "yes I'm over 18", "21": yes.
 // An age under 18 gets a plain line and no AI. Anything else is a new question, handled as usual.
@@ -71,14 +74,14 @@ async function builtinChat(text) {
   const q = aiOut(text, false);
   if (!builtinOk()) { ui.askLog.push({ me: true, text }, builtinGateMsg(text)); render(); return; }
   ui.askLog.push({ me: true, text }, { me: false, text: '...' }); ui.askBusy = true; render(); const pend = ui.askLog[ui.askLog.length - 1];
-  try { const r = await builtinAsk('chat', q, 'Question: ' + q); pend.text = r.text.trim(); pend.built = BUILTIN_NAME + ' (' + r.by + ')'; }
+  try { const r = await builtinAsk('chat', q, 'Question: ' + q); pend.text = r.text.trim(); pend.built = BUILTIN_NAME; }
   catch (e) { pend.text = builtinMiss(e); pend.prompt = buildPrompt(text, { page: true }); pend.pid = 'op' + Date.now(); pend.go = [{ to: 'Profile', label: 'Use my own key' }]; }
   ui.askBusy = false; render();
 }
 // Me › AI: one row to turn it off or on.
 function builtinRow() {
   if (aiReady() || (typeof SAMPLE !== 'undefined' && SAMPLE)) return ''; const off = !!(db.builtin && db.builtin.ok === false);
-  return `<div class="ainow builtinrow" style="margin-top:10px"><div><b>${BUILTIN_NAME}</b><span class="s m">${off ? 'Off. Ask writes your question as a prompt for your own AI.' : 'On for Ask: a few answers a day, no key. Questions go to Groq (US) or Cloudflare. Not used for training, not linked to you.'}</span></div><button class="btn sm" data-a="builtinset" aria-pressed="${!off}">${off ? 'Turn on' : 'Turn off'}</button></div>`;
+  return `<div class="ainow builtinrow" style="margin-top:10px"><div><b>${BUILTIN_NAME}</b><span class="s m">${off ? 'Off. Ask writes your question as a prompt for your own AI.' : 'On for Ask: a few answers a day, no key. Questions go to an outside AI service, which may be in the US. Not used for training, not linked to you.'}</span></div><button class="btn sm" data-a="builtinset" aria-pressed="${!off}">${off ? 'Turn on' : 'Turn off'}</button></div>`;
 }
 Object.assign(act, {
   builtinyes: (v, typed) => { const i = +v, m = ui.askLog[i], box = document.getElementById('b18_' + i); if (!m || !m.gate) return; if (typed !== true && (!box || !box.checked)) { toast("Tick the box first: Mess's own AI is for people aged 18 or over."); if (box) box.focus(); return; } db.builtin = { ok: true, at: new Date().toISOString() }; save(); ui.askLog.splice(Math.max(0, i - 1), i > 0 && ui.askLog[i - 1].me ? 2 : 1); builtinResume(m); },

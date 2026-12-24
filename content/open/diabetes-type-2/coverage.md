@@ -1,9 +1,9 @@
-# Type 2 diabetes: how much of the topic has an agreed statement
+# Diabetes type 2: how much of the topic has an agreed statement
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 26. Checked by at least one checker: 26. **Agreed by two: 17.**
-- Checklist items: 26. **With an agreed statement: 10.** Partly: 6. Written but not agreed: 9. Nothing found in the sources: 1.
+- Statements written: 37. Checked by at least one checker: 26. **Agreed by two: 17.**
+- Checklist items: 30. **With an agreed statement: 10.** Partly: 6. Written but not agreed: 13. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -13,6 +13,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-type-2-diabetes-symptoms | 8 | 6 |
 | nhs-type-2-diabetes-understanding-medication | 11 | 7 |
 | pmc7098994 | 2 | 0 |
+| nhs-low-blood-sugar-hypoglycaemia | 4 | 0 |
+| pmc11343900 | 3 | 0 |
+| gov-sglt2-ketones | 2 | 0 |
+| pmc10628058 | 1 | 0 |
+| nhs-type-1-diabetes-symptoms | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -42,3 +47,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 24 | Why | How medicines lower glucose | agreed | 18 |
 | 25 | Elsewhere in the world | Access to diabetes diagnosis and treatment | written, not agreed | 26 |
 | 26 | Elsewhere in the world | Burden or control in lower-resource settings | written, not agreed | 27 |
+| 27 | Must know | A hypo: spotting it and treating it | written, not agreed | 28, 29, 30, 31 |
+| 28 | Must know | Hyperosmolar hyperglycaemic state | written, not agreed | 32, 33, 34 |
+| 29 | Must know | Ketoacidosis with SGLT2 inhibitors | written, not agreed | 35, 36 |
+| 30 | Must know | Telling it from new type 1 diabetes | written, not agreed | 37, 38 |

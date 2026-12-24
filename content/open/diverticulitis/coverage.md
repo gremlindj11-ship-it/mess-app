@@ -2,15 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 13. **Agreed by two: 13.**
-- Checklist items: 13. **With an agreed statement: 10.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 0.
+- Statements written: 34. Checked by at least one checker: 13. **Agreed by two: 13.**
+- Checklist items: 15. **With an agreed statement: 10.** Partly: 0. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-diverticular-disease-and-diverticulitis | 13 | 13 |
-| pmc13073761 | 3 | 0 |
+| pmc13073761 | 4 | 0 |
 | pmc12182447 | 2 | 0 |
 | pmc7206757 | 12 | 0 |
+| nhs-bowel-cancer-symptoms | 1 | 0 |
+| pmc9605603 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -27,3 +29,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 11 | Classification | Uncomplicated and complicated diverticulitis | written, not agreed | 15, 18, 22 |
 | 12 | Management | Abscess and peritonitis | written, not agreed | 27, 28, 29, 30, 31 |
 | 13 | Confused with | Diverticular bleeding | written, not agreed | 18, 19 |
+| 14 | Must know | Ruling out bowel cancer | written, not agreed | 32, 35 |
+| 15 | Must know | When colonoscopy is safe | written, not agreed | 33, 34 |

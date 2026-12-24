@@ -41,7 +41,7 @@ function curTopics(cur) {
   if (topicView() !== 'c') return html.slice(0, at) + cov + html.slice(at);
   const phone = isPhone(), groups = v.areaNames.map((a, i) => { const l = v.listFor(a); return l.length ? topicGroup('cur-' + a, a, l.join(''), l.length, i, phone, l.filter(x => x.ready).length) : ''; }).join('');
   const left = v.st.all - v.st.done - (v.st.part || 0), more = left > 0 ? `<button class="tlink s curall" data-a="curall" aria-pressed="${!!ui.curAll}">${ui.curAll ? 'Show only what Mess has written' : `Also show the ${left} on the ${esc(cur.short)} with no page yet`}</button>` : '';
-  return html.slice(0, at) + cov + more + `<div class="tall${phone ? ' tphone' : ''}" id="tpanel" role="tabpanel" aria-labelledby="tv-c">${groups}</div><p class="s m" style="margin:8px 0 0">${esc(cur.licence)}</p>`;
+  return html.slice(0, at) + (phone ? '' : cov + more) + `<div class="tall${phone ? ' tphone' : ''}" id="tpanel" role="tabpanel" aria-labelledby="tv-c">${groups}</div>${phone ? topicKey() + cov + more : ''}<p class="s m" style="margin:8px 0 0">${esc(cur.licence)}</p>`;
 }; }
 Object.assign(act, {
   curall: () => { ui.curAll = !ui.curAll; render(); const b = document.querySelector('[data-a=curall]'); if (b) b.focus({ preventScroll: true }); },

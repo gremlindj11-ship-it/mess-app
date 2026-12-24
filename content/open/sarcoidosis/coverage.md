@@ -2,12 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 31. **Agreed by two: 29.**
-- Checklist items: 43. **With an agreed statement: 7.** Partly: 23. Written but not agreed: 0. Nothing found in the sources: 13.
+- Statements written: 35. Checked by at least one checker: 31. **Agreed by two: 29.**
+- Checklist items: 45. **With an agreed statement: 7.** Partly: 23. Written but not agreed: 2. Nothing found in the sources: 13.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-sarcoidosis | 31 | 29 |
+| pmc8066110 | 4 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -54,3 +55,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 41 | Why | Why calcium is raised (granulomas activate vitamin D) | nothing found |  |
 | 42 | Why | Why serum ACE is raised and why it is not a reliable test | nothing found |  |
 | 43 | Why | Why steroids work and why untreated inflammation leads to fibrosis | partly | 27 |
+| 44 | Must know | Ruling out tuberculosis and lymphoma | written, not agreed | 33, 34 |
+| 45 | Must know | High calcium, and who should not take supplements | written, not agreed | 35, 36 |

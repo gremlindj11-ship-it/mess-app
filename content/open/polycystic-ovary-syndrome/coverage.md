@@ -2,12 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 16. Checked by at least one checker: 16. **Agreed by two: 14.**
-- Checklist items: 8. **With an agreed statement: 8.** Partly: 0. Written but not agreed: 0. Nothing found in the sources: 0.
+- Statements written: 19. Checked by at least one checker: 16. **Agreed by two: 14.**
+- Checklist items: 10. **With an agreed statement: 8.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-polycystic-ovary-syndrome-pcos | 16 | 14 |
+| pmc11593242 | 2 | 0 |
+| pmc11121268 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -19,3 +21,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 6 | Self-care | Lifestyle | agreed | 14 |
 | 7 | Causes | Possible causes and risk factors | agreed | 15 |
 | 8 | Complications | Long-term risks and check-ups | agreed | 16, 17 |
+| 9 | Must know | Protecting the womb lining when periods are rare | written, not agreed | 18, 19 |
+| 10 | Must know | Contraception with spironolactone | written, not agreed | 20 |

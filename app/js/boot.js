@@ -101,7 +101,7 @@ document.addEventListener('paste', (e) => { if (!e.target.closest || !e.target.c
 
 // Section tabs on a phone scroll sideways: keep the current one in view, and fade the edge only while there's more.
 const ttabsFit = () => { const tt = document.querySelector('.ttabs'); if (!tt) return; const on = tt.querySelector('.on'); if (on && tt.scrollWidth > tt.clientWidth) tt.scrollLeft = Math.max(0, on.offsetLeft - tt.offsetLeft - 24); tt.classList.toggle('atend', tt.scrollLeft + tt.clientWidth >= tt.scrollWidth - 4); };
-{ const draw = render; render = function () { const r = draw.apply(this, arguments); try { ttabsFit(); } catch (e) { } try { markFrom(); } catch (e) { } try { routeSync(); } catch (e) { } return r; }; }
+{ const draw = render; render = function () { const r = draw.apply(this, arguments); try { ttabsFit(); } catch (e) { } try { sideFit(); } catch (e) { } try { markFrom(); } catch (e) { } try { routeSync(); } catch (e) { } return r; }; }
 document.addEventListener('toggle', (e) => { const d = e.target; if (d && d.classList && d.classList.contains('sentfold')) { ui.sentOpen = ui.sentOpen || {}; ui.sentOpen[d.dataset.at] = d.open; } }, true);
 // The "Being built" line's height, so the split pages' panes still fit the screen under it.
 let wipRO = null, wipEl = null;
@@ -187,3 +187,5 @@ const storyFoldKeys = (root) => { const seen = {}; return [...root.querySelector
   const now = id && document.getElementById(id); if (now) { const dy = now.getBoundingClientRect().top - y; if (Math.abs(dy) > 1) window.scrollBy({ top: dy, behavior: 'instant' }); }
   return r;
 }; }
+// The optional locker is off for almost everyone, so its code comes in once Mess is open, not before (23 Dec 2026).
+addEventListener('load', () => { const s = document.createElement('script'); s.src = 'js/locker.js'; document.head.append(s); });

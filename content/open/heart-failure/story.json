@@ -43,6 +43,7 @@
    "section": "Presentation",
    "bridge": "A heart that cannot keep up shows as breathlessness, tiredness and fluid building up.",
    "pts": [
+        { "row": 16, "short": "Call 999: severe breathing difficulty, pale, blue or grey lips or skin, or someone who has passed out and is not responding normally. Do not drive yourself to A&E" },
     { "row": 3, "short": "Breathless with everyday activity or lying down, weak, very tired or light-headed, swollen feet, ankles, legs or tummy, sudden weight gain, a cough at night, and frothy pink phlegm" },
     { "row": 23, "short": "In older adults, less exercise tolerance may be ageing or another cause, other conditions can mimic heart failure, and preserved-ejection-fraction heart failure may present subtly" },
     { "row": 26, "short": "It can be hard to diagnose early: low awareness, limited access to echocardiography, and breathlessness overlapping with chronic obstructive pulmonary disease, kidney disease, anaemia, diabetes" }
@@ -83,10 +84,8 @@
   {
    "h": "When to get help",
    "section": "Management",
-   "bridge": "Some signs need an urgent GP appointment or NHS 111, and some need 999.",
    "pts": [
-    { "row": 15, "short": "Urgent GP appointment or NHS 111: breathless lying down or with everyday activity, coughing up frothy pink phlegm, or sudden weight gain" },
-    { "row": 16, "short": "Call 999: severe breathing difficulty, pale, blue or grey lips or skin, or someone who has passed out and is not responding normally. Do not drive yourself to A&E" }
+    { "row": 15, "short": "Urgent GP appointment or NHS 111: breathless lying down or with everyday activity, coughing up frothy pink phlegm, or sudden weight gain" }
    ],
    "flow": {
     "cap": "Urgent or emergency",
@@ -109,9 +108,9 @@
  ],
  "remember": [
   "Heart failure means the heart cannot pump blood properly, not that it has stopped.",
-  "Reduced ejection fraction is mainly systolic dysfunction; preserved ejection fraction is mainly diastolic.",
-  "Breathless lying down, frothy pink phlegm or sudden weight gain: urgent GP appointment or NHS 111. Severe breathing difficulty or blue lips: call 999."
+  "Reduced ejection fraction is mainly systolic dysfunction; preserved ejection fraction is mainly diastolic."
  ],
+ "remember_rows": [[2], [20, 19]],
  "predict": {
   "q": "Someone is told they have heart failure. What does that mean?",
   "opts": ["Their heart has stopped for a moment", "Their heart is about to stop", "Their heart cannot pump blood properly", "They have had a heart attack"],

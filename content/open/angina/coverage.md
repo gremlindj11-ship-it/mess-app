@@ -2,14 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 40. Checked by at least one checker: 24. **Agreed by two: 21.**
-- Checklist items: 38. **With an agreed statement: 14.** Partly: 16. Written but not agreed: 3. Nothing found in the sources: 5.
+- Statements written: 43. Checked by at least one checker: 24. **Agreed by two: 21.**
+- Checklist items: 40. **With an agreed statement: 14.** Partly: 16. Written but not agreed: 5. Nothing found in the sources: 5.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-angina | 17 | 14 |
 | pmc7035719 | 14 | 2 |
 | pmc9409871 | 9 | 5 |
+| pmc8310704 | 2 | 0 |
+| pmc11881908 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -51,3 +53,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 36 | Why | Why apparently normal large arteries do not exclude ischaemia | agreed | 19, 21, 23, 35, 36, 38, 39 |
 | 37 | Elsewhere in the world | Regional burden and presentation of angina | nothing found |  |
 | 38 | Elsewhere in the world | Recognition and access to assessment for angina where resources are limited | nothing found |  |
+| 39 | Must know | Medicines that must not be mixed with nitrates | written, not agreed | 42, 43 |
+| 40 | Must know | When beta blockers are the wrong choice | written, not agreed | 44 |

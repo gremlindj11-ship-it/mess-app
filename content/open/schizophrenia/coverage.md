@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 35. Checked by at least one checker: 12. **Agreed by two: 12.**
-- Checklist items: 7. **With an agreed statement: 7.** Partly: 0. Written but not agreed: 0. Nothing found in the sources: 0.
+- Statements written: 38. Checked by at least one checker: 12. **Agreed by two: 12.**
+- Checklist items: 8. **With an agreed statement: 7.** Partly: 0. Written but not agreed: 1. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -12,6 +12,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc12859896 | 8 | 0 |
 | pmc9317288 | 7 | 0 |
 | pmc13570673 | 6 | 0 |
+| pmc6681260 | 3 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -22,3 +23,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 5 | Causes | Genetic and environmental factors and triggers | agreed | 9, 14, 15 |
 | 6 | Management | Medicine therapy and community team | agreed | 10, 11, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36 |
 | 7 | Prognosis | Recovery relapse and self-management | agreed | 12, 13 |
+| 8 | Must know | Suicide risk, and when someone is in danger | written, not agreed | 37, 38, 39 |

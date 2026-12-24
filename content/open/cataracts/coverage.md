@@ -2,18 +2,20 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 32. Checked by at least one checker: 16. **Agreed by two: 12.**
-- Checklist items: 26. **With an agreed statement: 13.** Partly: 5. Written but not agreed: 3. Nothing found in the sources: 5.
+- Statements written: 35. Checked by at least one checker: 16. **Agreed by two: 12.**
+- Checklist items: 28. **With an agreed statement: 13.** Partly: 5. Written but not agreed: 5. Nothing found in the sources: 5.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-cataracts | 8 | 7 |
+| nhs-cataracts | 9 | 7 |
 | nhs-cataract-surgery | 8 | 5 |
 | pmc12193184 | 5 | 0 |
 | pmc6572121 | 2 | 0 |
 | pmc7784951 | 4 | 0 |
 | pmc13694961 | 2 | 0 |
 | pmc9643356 | 3 | 0 |
+| pmc7465685 | 1 | 0 |
+| nhs-retinoblastoma-symptoms | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -43,3 +45,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 24 | Why | Why lens replacement helps | agreed | 10 |
 | 25 | Elsewhere in the world | Regional burden | nothing found |  |
 | 26 | Elsewhere in the world | Access to cataract surgery | nothing found |  |
+| 27 | Must know | A white pupil in a child | written, not agreed | 34, 35 |
+| 28 | Must know | Stopping driving when sight falls below the standard | written, not agreed | 36 |

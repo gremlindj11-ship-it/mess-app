@@ -163,9 +163,9 @@ const BU_IC = { back: 'M3 5h6v1h-6zM2 4h1v3h-1zM3 3h1v1h-1zM3 7h1v1h-1zM4 2h1v1h
 const buIco = (o) => o.why === 'layer' && typeof learnIco === 'function' && LEARN[o.learn] ? learnIco(o.learn, 14) : `<svg class="lpx" viewBox="0 0 12 12" width="14" height="14" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="${BU_IC[o.why] || BU_IC.mix}"/></svg>`;
 const buName = (n) => { const t = typeof TOPICS === 'object' && TOPICS.get ? TOPICS.get(n) : null; return t && t.name || n; };
 function buChip(o) {
-  if (!o) return ''; const s = `step ${o.idx + 1} of ${o.of}`;
-  if (o.idx < 0) return o.n ? `<span class="buchip bu-mix k-u" title="Why this one is next">${buIco(o)}<span>${esc('Mixed in · ' + buName(o.n))}</span></span>` : '';
-  const t = o.why === 'back' ? `Back to ${s} · ${o.h}` : o.why === 'new' ? `New ground · ${buName(o.n)}` : o.why === 'mix' ? `Mixed in · ${buName(o.n)}` : `Next layer · ${s} · ${o.h}`;
+  // The same words before and after answering, so nothing above the question moves; its topic is under the answers (itemWhere).
+  if (!o) return ''; const t = BU_WHY[o.why] || BU_WHY.mix;
+  if (o.idx < 0) return `<span class="buchip bu-mix k-u" title="Why this one is next">${buIco(o)}<span>${esc(t)}</span></span>`;
   return `<button class="buchip bu-${o.why} k-${o.learn || 'u'}" data-a="buwhy" aria-haspopup="dialog" title="Why this one is next">${buIco(o)}<span>${esc(t)}</span></button>`;
 }
 const BU_OFFICIAL = '<p class="s m">Official practice papers: <a href="https://www.medschools.ac.uk/for-students/medical-licensing-assessment/practice-exam-for-the-ms-akt/" target="_blank" rel="noopener">the MS AKT practice exam, from the Medical Schools Council ↗</a></p>';
@@ -182,7 +182,7 @@ function buMissBox(Q) {
 }
 function buCardHTML(Q) {
   const q = ui.q, list = pool(), o = buOn() && q.bu.at[qKey(Q)], shown = q.pick !== null && q.pick !== undefined, flip = shown || q.flip === q.i;
-  return `<button class="m s" style="background:none;border:0;min-height:40px" data-a="qstage" data-v="start">← Change topic</button>${buStrip()}<div class="cols"><section class="c3" data-rd="b${esc(Q.id)}${flip ? '|b' : ''}" style="max-width:760px"><div class="row mono s m" style="justify-content:space-between"><span>${q.i + 1} OF ${list.length} · CARD</span>${buChip(o)}<span class="row" style="gap:8px;align-items:center">${rdTools()}${typeof sugBtn === 'function' ? sugBtn(Q.item.n, 'card.' + String(Q.item.id).replace(/^card:/, ''), 'card') : ''}<span>SCORE ${q.score}</span></span></div>${typeof itemWhere === 'function' ? itemWhere(Q) : ''}<div class="card bucard rdable"><p class="bufront"${flip ? '' : ' data-rdl=""'}>${esc(Q.front)}</p>${flip ? `<p class="buback" data-rdl="">${esc(Q.back)}</p>` : ''}</div>${!flip ? `<p class="s m">Say it in your head first.</p><div class="row" style="gap:8px"><button class="btn pri" data-a="buflip">Show the answer</button></div>` : !shown ? `<div class="row" style="gap:8px;margin-top:12px"><button class="btn" data-a="bucard" data-v="0">Not yet</button><button class="btn pri" data-a="bucard" data-v="1">Got it</button></div>` : `${q.pick ? '' : buMissBox(Q)}<div class="row" style="margin-top:12px;gap:8px"><button class="btn pri" data-a="qnext">${q.i >= list.length - 1 ? 'Finish' : 'Next question'}</button></div>`}</section></div>`;
+  return `${qTop(typeof sugBtn === 'function' ? sugBtn(Q.item.n, 'card.' + String(Q.item.id).replace(/^card:/, ''), 'card') : '')}${buStrip()}<div class="cols"><section class="c3" data-rd="b${esc(Q.id)}${flip ? '|b' : ''}" style="max-width:760px"><div class="row mono s m" style="justify-content:space-between"><span>${q.i + 1} OF ${list.length} · CARD · SCORE ${q.score}</span>${buChip(o)}</div><div class="card bucard rdable"><p class="bufront"${flip ? '' : ' data-rdl=""'}>${esc(Q.front)}</p>${flip ? `<p class="buback" data-rdl="">${esc(Q.back)}</p>` : ''}</div>${typeof itemWhere === 'function' ? itemWhere(Q) : ''}${!flip ? `<p class="s m">Say it in your head first.</p><div class="row" style="gap:8px"><button class="btn pri" data-a="buflip">Show the answer</button></div>` : !shown ? `<div class="row" style="gap:8px;margin-top:12px"><button class="btn" data-a="bucard" data-v="0">Not yet</button><button class="btn pri" data-a="bucard" data-v="1">Got it</button></div>` : `${q.pick ? '' : buMissBox(Q)}<div class="row qnextr"><button class="btn pri" data-a="qnext">${q.i >= list.length - 1 ? 'Finish' : 'Next question'}</button></div>`}</section></div>`;
 }
 // "On Asthma, then COPD and 2 more": the topics in the set, in the order they come.
 function buOnLine(s) { const ns = [...new Set(s.map(o => o.n).filter(Boolean))].map(buName); return ns.length ? 'On ' + ns[0] + (ns.length === 2 ? ' and ' + ns[1] : ns.length === 3 ? ', ' + ns[1] + ' and ' + ns[2] : ns.length > 3 ? ', ' + ns[1] + ' and ' + (ns.length - 2) + ' more' : '') : ''; }
@@ -210,7 +210,7 @@ function buStartHTML(base) {
     h = h.replace('<div class="cols">', buStrip() + '<div class="cols">');
     if (o) h = h.replace(/(<div class="row mono s m" style="justify-content:space-between"><span>QUESTION [^<]*<\/span>)/, '$1' + buChip(o));
     const ans = q.pick !== null && q.pick !== undefined;
-    if (ans && Q && q.pick !== Q.a) { const m = buMissBox(Q); h = h.includes('<div class="autofix"') ? h.replace('<div class="autofix"', m + '<div class="autofix"') : h.replace('<div class="row" style="margin-top:12px;gap:8px">', m + '<div class="row" style="margin-top:12px;gap:8px">'); }
+    if (ans && Q && q.pick !== Q.a) { const m = buMissBox(Q); h = h.includes('<div class="autofix"') ? h.replace('<div class="autofix"', m + '<div class="autofix"') : h.replace('<div class="row qnextr">', m + '<div class="row qnextr">'); }
     return h;
   };
 }

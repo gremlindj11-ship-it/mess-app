@@ -10,6 +10,6 @@ Written by Claude on 19 Dec 2026. Claude wrote the story, so Claude cannot check
 6. **Arbitrary lists.** DMARD examples (11) and complications (15) stay lists.
 7. **Pictures or tables.** None.
 8. **Not told by the agreed rows.** Rheumatoid factor and anti-CCP (10 held), the osteoarthritis comparison (6 held), biologic choices, surgery and therapy support (14 unresolved).
-9. **Which teaching moves, and why?** Sequence in step 5: methotrexate first, often with another DMARD and a short steroid course, and biologics may be added (11).
+9. **Which teaching moves, and why?** Illness script in step 3: small joints, worse in the morning, is the picture to recognise. The treatment sequence in step 5 came out on 23 Dec 2026, because row 11 says treatment starts with a combination of tablets and UK practice starts with one. Bring it back once a checked source gives the order.
 
 **Statements not used:** 6 and 10 (held), 14 (unresolved).

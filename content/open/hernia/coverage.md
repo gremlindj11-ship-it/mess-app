@@ -2,18 +2,23 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 12. Checked by at least one checker: 0. **Agreed by two: 0.**
-- Checklist items: 6. **With an agreed statement: 0.** Partly: 0. Written but not agreed: 6. Nothing found in the sources: 0.
+- Statements written: 17. Checked by at least one checker: 12. **Agreed by two: 11.**
+- Checklist items: 8. **With an agreed statement: 5.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-hernia | 12 | 0 |
+| nhs-hernia | 14 | 11 |
+| pmc11186979 | 1 | 0 |
+| nhs-inguinal-hernia-repair | 1 | 0 |
+| pmc8881429 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition | What a hernia is | written, not agreed | 2 |
-| 2 | Types | Where hernias happen | written, not agreed | 3, 4, 5 |
-| 3 | Presentation | Symptoms and strangulation pain | written, not agreed | 6, 7, 8, 9 |
-| 4 | Escalation | When to see a GP or get urgent help | written, not agreed | 10, 11 |
-| 5 | Management | Treatment options | written, not agreed | 12 |
+| 1 | Definition | What a hernia is | agreed | 2 |
+| 2 | Types | Where hernias happen | agreed | 3, 4, 5 |
+| 3 | Presentation | Symptoms and strangulation pain | agreed | 6, 7, 8, 9 |
+| 4 | Escalation | When to see a GP or get urgent help | agreed | 10, 11 |
+| 5 | Management | Treatment options | agreed | 12 |
 | 6 | Prevention | Lowering the chance | written, not agreed | 13 |
+| 7 | Must know | Strangulation and obstruction: emergency care | written, not agreed | 14, 15, 16, 17 |
+| 8 | Must know | Hernias that need urgent referral even without symptoms | written, not agreed | 18 |

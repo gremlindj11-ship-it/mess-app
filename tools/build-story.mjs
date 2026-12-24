@@ -44,6 +44,8 @@ import { join } from 'node:path';
 import { rowsFile, sourceFor, byId, maySecond, mayWrite } from './rights.mjs';
 // The two story readers every story needs: the same two seats as every claim, gemini and qwen, or a stand-in for one (tools/checkers.mjs)
 import { seat, emptySeats, blocked } from './checkers.mjs';
+import { heldRows, mustKnow } from './audit-holds.mjs';
+import { takeawayState } from './takeaway.mjs';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 const TOOLS = new URL('.', import.meta.url).pathname;
@@ -79,6 +81,7 @@ function build(dir) {
   const claims = objs(join(dir, rf)), cons = new Map(objs(join(dir, 'consensus.csv')).map(c => [Number(c.row), c.status]));
   // numbers.csv decides holds too, so a consensus.csv written before the latest numbers check can't let a held row through
   if (existsSync(join(dir, 'numbers.csv'))) for (const n of objs(join(dir, 'numbers.csv'))) if (n.result === 'held') cons.set(Number(n.row), 'held');
+  for (const n of heldRows(dir)) cons.set(n, 'held'); // taken off the site by hand (tools/audit-holds.mjs)
   const claim = (row, where) => { const c = claims[row - 2]; if (!Number.isInteger(row) || !c) { E(`${where}: there is no claim row ${row}`); return null; } if (!c.source_quote) { E(`${where}: row ${row} has no quote`); return null; } if (cons.get(row) !== 'agreed') E(`${where}: row ${row} is not agreed by two checkers (${cons.get(row) || 'not checked'}), so it can't be in a story`); return c; };
   // Open sources: each statement names its saved source (content/open-sources/<id>.json), which carries the credit line.
   const srcs = new Map(), srcFile = (id) => { if (!srcs.has(id)) { const f = new URL(`../content/open-sources/${id}.json`, import.meta.url); srcs.set(id, existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : null); } return srcs.get(id); };
@@ -107,6 +110,8 @@ function build(dir) {
     if (st.predict) st.predict = { ...st.predict, step: idx[st.predict.step] };
     // teaching moves follow their step through the renumbering; a move whose step was dropped goes with it (#265 review)
     if (Array.isArray(st.moves)) st.moves = st.moves.filter(m => !(m && Number.isInteger(m.step) && idx[m.step - 1] < 0)).map(m => m && Number.isInteger(m.step) && idx[m.step - 1] >= 0 ? { ...m, step: idx[m.step - 1] + 1 } : m);
+    // without its rows a closing line can carry a held fact and nothing notices (two did, 23 Dec)
+    if (heldRows(dir).length && (st.remember || []).some((r, i) => !((st.remember_rows || [])[i] || []).length)) E('this topic has rows held by hand, so "remember_rows" must name the rows behind each closing line');
     (st.remember_rows || []).forEach((rs, i) => { if ((rs || []).some(isHeld)) E(`closing line ${i + 1} rests on held row(s) ${rs.filter(isHeld).join(', ')}: rewrite it on rows that are not held`); });
     if ((st.idea_rows || []).some(isHeld)) E(`the big idea rests on held row(s) ${(st.idea_rows || []).filter(isHeld).join(', ')}: rewrite it on rows that are not held`);
     if (heldUsed.length) L(`${[...new Set(heldUsed)].length} held row(s) left out of the story (numbers check): ${[...new Set(heldUsed)].sort((a, b) => a - b).join(', ')}`); }
@@ -190,7 +195,7 @@ function build(dir) {
     if (s.flow) { visuals++; const f = s.flow; if (!f.cap || !Array.isArray(f.steps) || f.steps.length < 2 || f.steps.length > 8 || !Array.isArray(f.claims) || !f.claims.length || f.steps.some(x => !(x.t || (x.ask && Array.isArray(x.paths) && x.paths.length >= 1 && x.paths.length <= 4 && x.paths.every(p => p.if))))) E(`${where}: the diagram needs "cap", "claims", and 2 to 8 "steps", each a box { "t" } or a question { "ask", "paths": [{ "if", "then" }] }`); else { cellCheck(f.steps.flatMap(x => x.t ? [x.t] : [x.ask, ...x.paths.flatMap(p => [p.if, p.then || ''])]), f.claims, where + ' diagram'); o.flow = { cap: f.cap, steps: f.steps.map(x => x.t ? { t: x.t } : { ask: x.ask, paths: x.paths.map(p => ({ if: p.if, ...(p.then ? { then: p.then } : {}) })) }), src: srcOf(f.claims) }; item('diagram, read top to bottom', `${f.cap}. ` + f.steps.map(x => x.t ? `Box: ${x.t}` : `Question: ${x.ask} ` + x.paths.map(p => `If ${p.if}: ${p.then || 'carry on to the next step'}`).join('; ')).join('. '), f.claims); } }
     // A linking line joins two steps, so its readers see the points of both: the step it leaves and the step it leads to
     // (Sofia, 23 Dec 2026). Before, they saw only the next step, so a line that looked back was disputed as unsupported.
-    if (s.bridge) { item('linking line between two steps', s.bridge, [...(k ? st.steps[k - 1].pts || [] : []), ...s.pts].map(p => p.row).filter(r => claims[r - 2]));
+    if (s.bridge) { item('linking line between two steps', s.bridge, [...new Set([k ? st.steps[k - 1] : {}, s].flatMap(x => [...(x.pts || []).map(p => p.row), ...(x.table?.claims || []), ...(x.flow?.claims || [])]))].filter(r => claims[r - 2]));
       const again = s.pts.find(p => claims[p.row - 2] && repeats(s.bridge, sentence(claims[p.row - 2]) + ' ' + (p.short || '')));
       if (again) L(`${where}: the linking line only repeats row ${again.row}. Say what the last step leaves open and why this one follows`); }
     // The rows a step rests on, so the app can join a step to the cards and questions that rest on the same rows.
@@ -255,6 +260,7 @@ function build(dir) {
       return { t: name + (j.kind === 'article' ? credit : `${j.title}, ${new URL(j.url).hostname} (updated ${j.updated}). ${credit}`), url: j.doi ? `https://doi.org/${j.doi}` : j.url }; });
     if (!Array.isArray(st.gaps)) E('"gaps" must list what no open source covered (an empty list if nothing is missing), so the page is honest about it');
     else { story.gaps = st.gaps.map((g, i) => { if (!g || !g.t) { E(`gap ${i + 1} has no "t"`); return null; } if (g.url && !/^https:\/\//.test(g.url)) E(`gap ${i + 1}: the link must start https://`); return g.url ? { t: g.t, url: g.url } : { t: g.t }; }).filter(Boolean); }
+    const must = mustKnow(dir); if (must.length) story.must = must; // shown at the top of the story: a safety gap must not hide at the end
   }
   const left = claims.map((_, i) => i + 2).filter(r => cons.get(r) === 'agreed' && !used.has(r));
   return { dir, topic: st.topic, story, errs, looks, items, writer: st.writer, clean, occupied: verdicts.filter(v => v.dis > 0 || !v.unread).map(v => v.name) /* a seat is held by a reader who read the whole story as it stands, or disputes any of it; an old partial confirmation does not hold it */, stats: `${used.size} of ${claims.length} claims used, ${steps.length} steps, ${visuals} table(s) or diagram(s), ${wrongs} often got wrong, ${aids} memory aid(s), ${items.length} summaries${clean.length ? ` all confirmed by ${clean.join(' and ')}` : ''}${left.length ? `; agreed but not used: rows ${left.join(', ')}` : ''}` };
@@ -273,6 +279,7 @@ export const entry = (topic, s) => `  // built:${topic}:start (by tools/build-st
   (s.predict ? `,\n    predict: { q: ${q(s.predict.q)}, opts: [${s.predict.opts.map(q).join(', ')}], a: ${s.predict.a}, step: ${s.predict.step}${s.predict.why ? `, why: ${q(s.predict.why)}` : ''}${s.predict.rows ? `, rows: [${s.predict.rows.join(', ')}]` : ''} }` : '') +
   (s.explain ? `,\n    explain: { q: ${q(s.explain.q)}, check: [${s.explain.check.map(q).join(', ')}]${s.explain.rows ? `, rows: [${s.explain.rows.join(', ')}]` : ''} }` : '') +
   (s.sources ? `,\n    sources: [\n      ${s.sources.map(x => `{ t: ${q(x.t)}, url: ${q(x.url)} }`).join(',\n      ')}\n    ]` : '') +
+  (s.must ? `,\n    must: [${s.must.map(q).join(', ')}]` : '') +
   (s.gaps ? `,\n    gaps: [\n      ${s.gaps.map(x => `{ t: ${q(x.t)}${x.url ? `, url: ${q(x.url)}` : ''} }`).join(',\n      ')}\n    ]` : '') +
   `\n  },\n  // built:${topic}:end\n`;
 
@@ -306,6 +313,11 @@ for (const dir of find(root)) { const r = build(dir);
     const nq = existsSync(join(dir, 'questions.json')) ? agreed('check-questions.mjs') : 0, nc = nq && existsSync(join(dir, 'cards.json')) ? agreed('check-cards.mjs') : 0;
     if (!nq || !nc) { console.log(`… ${dir}: story passes both readers, but it waits for ${!nq ? 'agreed questions' : 'agreed cards'} so the topic goes live complete (${r.stats})`); continue; }
   }
+  // The third read (tools/takeaway.mjs): what would a student take away? New topics wait for it, and once a topic has had
+  // one, its new wording waits too. The topics live on 23 Dec 2026 were read the same way by hand, and what that found
+  // unsafe is in content/open/audit-holds.csv.
+  const ta = existsSync(join(dir, 'statements.csv')) && !args.includes('--draft') && (!inApp || readdirSync(dir).some(f => /^takeaway\..+\.csv$/.test(f))) ? takeawayState(dir) : null;
+  if (ta && (ta.unread.length || ta.unsafe.length)) { console.log(`… ${dir}: story passes both readers, but it waits for the student read: ${ta.unread.length} line(s) not read as they stand, ${ta.unsafe.length} unsafe still open (${r.stats}). Run: node tools/takeaway.mjs ${dir} --packet <file>`); continue; }
   const e = entry(r.topic, r.story), a = js.indexOf(`  // built:${r.topic}:start`), endMark = `  // built:${r.topic}:end\n`, b = js.indexOf(endMark);
   const next = a >= 0 && b > a ? js.slice(0, a) + e + js.slice(b + endMark.length) : js.replace('const STORIES = {\n', 'const STORIES = {\n' + e);
   if (a < 0 && new RegExp(`^  ${q(r.topic).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}: \\{`, 'm').test(js)) { bad++; console.log(`✗ ${dir}: ${out} already has a hand-written ${r.topic} story. Remove it first, so there is one source`); continue; }

@@ -161,4 +161,5 @@ Object.assign(act, {
 });
 document.addEventListener('change', (e) => { const d = e.target && e.target.dataset; if (!d) return; if ('lkkept' in d) { LK.kept = e.target.checked; const b = document.querySelector('#lkbox [data-a="lkkept"]'); if (b) b.disabled = !LK.kept; } if ('lkcases' in d) { const me = lkGet(); if (me) { lkSet({ ...me, cases: e.target.checked, sum: '' }); lkSync({ quiet: false }); } } });
 document.addEventListener('keydown', (e) => { const m = document.getElementById('lkbox'); if (!m) return; if (e.key === 'Escape') { e.stopPropagation(); act.lkshut(); } else if (e.key === 'Tab') { const f = [...m.querySelectorAll('button:not([disabled]),input,a[href]')]; if (!f.length) return; const i = f.indexOf(document.activeElement); if (e.shiftKey ? i <= 0 : i === f.length - 1) { e.preventDefault(); f[e.shiftKey ? f.length - 1 : 0].focus(); } } }, true);
-if (lkGet() && lkCan()) addEventListener('load', lkWatch);
+if (lkGet() && lkCan()) lkWatch(); // this file comes in after the page has loaded (boot.js)
+if (ui.page === 'Profile') render();

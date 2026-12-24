@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 32. Checked by at least one checker: 15. **Agreed by two: 12.**
-- Checklist items: 12. **With an agreed statement: 7.** Partly: 1. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 33. Checked by at least one checker: 15. **Agreed by two: 12.**
+- Checklist items: 13. **With an agreed statement: 7.** Partly: 1. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -15,6 +15,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc11642394 | 1 | 0 |
 | nhs-glandular-fever | 3 | 0 |
 | pmc13612055 | 1 | 0 |
+| pmc11980012 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -30,3 +31,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Management | Who gets antibiotics and which one | written, not agreed | 21, 22, 23, 24 |
 | 11 | Complications | Quinsy: signs, drainage and spread | written, not agreed | 26, 27, 28, 29 |
 | 12 | Confused with | Glandular fever | written, not agreed | 30, 31, 32, 33 |
+| 13 | Must know | A sore throat in someone whose white cells may be low | written, not agreed | 34 |

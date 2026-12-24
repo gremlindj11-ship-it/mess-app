@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 56. Checked by at least one checker: 43. **Agreed by two: 20.**
-- Checklist items: 38. **With an agreed statement: 13.** Partly: 4. Written but not agreed: 13. Nothing found in the sources: 8.
+- Statements written: 58. Checked by at least one checker: 43. **Agreed by two: 20.**
+- Checklist items: 39. **With an agreed statement: 13.** Partly: 4. Written but not agreed: 14. Nothing found in the sources: 8.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -13,6 +13,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc7761906 | 11 | 0 |
 | pmc11481422 | 1 | 0 |
 | pmc11130797 | 1 | 0 |
+| pmc11899816 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -54,3 +55,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 35 | Elsewhere in the world | Diagnosis where thoracoscopy is not available | agreed | 25, 43 |
 | 37 | Confused with | Heart failure effusion misread as an exudate | written, not agreed | 49, 50 |
 | 38 | Investigations | When fluid sampling is not needed | written, not agreed | 51 |
+| 39 | Must know | Suspected pleural infection: antibiotics and when to drain | written, not agreed | 58, 59 |

@@ -10,6 +10,7 @@ import { seat, blocked } from './checkers.mjs';
 import { allowSend } from './rights.mjs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
+import { heldRows, heldItemIds } from './audit-holds.mjs';
 
 const args = process.argv.slice(2), dir = args[0], opt = (k) => { const i = args.indexOf(k); return i > 0 ? args[i + 1] : ''; }, has = (k) => args.includes(k);
 if (!dir || !existsSync(join(dir, 'questions.json'))) { console.log('✗ give a folder that has a questions.json'); process.exit(1); }
@@ -26,6 +27,7 @@ const cdir = file.claims || dir, CF = ['claims.csv', 'statements.csv'].find(f =>
 const cons = existsSync(join(cdir, 'consensus.csv')) ? Object.fromEntries(objs(join(cdir, 'consensus.csv')).map(r => [r.row, r.status])) : {};
 // numbers.csv decides holds too, so a stale consensus.csv can't let a held row through
 if (existsSync(join(cdir, 'numbers.csv'))) for (const n of objs(join(cdir, 'numbers.csv'))) if (n.result === 'held') cons[n.row] = 'held';
+for (const n of heldRows(cdir)) cons[n] = 'held'; // taken off the site by hand (tools/audit-holds.mjs)
 const claim = (n) => claims[n - 2], sentence = (c) => `${c.subject} ${c.relation} ${c.object}`.replace(/\s+/g, ' ').trim();
 const nums = (s) => (String(s).replace(/(\d),(\d{3})/g, '$1$2').match(/\d+(\.\d+)?/g) || []);
 const isCalc = (q) => q.kind === 'calculation';
@@ -44,7 +46,7 @@ const calc = (q) => { if (!/^[\w\s+\-*/().]+$/.test(q.expr || '')) return NaN; c
 
 // ---- The flaw check ----
 const ROLES = ['key', 'elsewhere', 'do not', 'misconception'], KINDS = ['next step', 'threshold', 'safety', 'tell apart', 'why', 'calculation'];
-const fail = [], warn = [], seen = new Set(), heldItems = new Set(); // heldItems: rest on a row the numbers check holds; left out, not a fault
+const fail = [], warn = [], seen = new Set(), heldItems = heldItemIds(dir); // heldItems: rest on a row the numbers check holds; left out, not a fault
 const rowsOk = (q, rows, what) => { const F = (m) => fail.push(`${q.id}: ${m}`);
   if (!Array.isArray(rows) || !rows.length) return F(`${what} points to no claim`);
   for (const n of rows) { if (!claim(n)) F(`${what} points to row ${n}, which isn't in ${cdir}/${CF}`); else if (cons[n] === 'held') heldItems.add(q.id); else if (cons[n] !== 'agreed') F(`${what} rests on row ${n}, which is not agreed`); } };

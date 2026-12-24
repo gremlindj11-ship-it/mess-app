@@ -149,6 +149,8 @@ ${pts.map((p, i) => (i + 1) + '. ' + p.text).join('\n')}` : `My study app has no
 }
 // What Mess checks itself, in code, before an answer is shown.
 const askFlat = (s) => String(s == null ? '' : s).replace(/[‐-―−]/g, '-').replace(/\s+/g, ' ').trim();
+const askPlain = (s) => askFlat(s).replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"');
+const askBare = (s) => askPlain(s).replace(/^["'\s]+|["'\s.,;:]+$/g, '').toLowerCase();
 const ASK_DOSE = /\d+(?:[.,]\d+)?\s?(?:mg|mcg|micrograms?|g|ml|mmol|units?)\b|\d\s?%|%/i;
 // Sentences that hold a dose pattern are taken out. Returns [what is left, how many went].
 function askNoDose(text) {
@@ -169,10 +171,12 @@ function parseAsk(raw, points) {
   const strip = (t) => { const [left, k] = askNoDose(t); removed += k; return left; };
   const steps = (Array.isArray(o.steps) ? o.steps : []).slice(0, 8).map(s => {
     let body = S(s && s.text); if (!body) return null;
-    const ids = [...new Set((s && Array.isArray(s.ids) ? s.ids : []).filter(x => typeof x === 'string' && byId.has(x)))];
-    const quote = S(s && s.quote), q = askFlat(quote);
-    // the quote has to be real words from a point it cites: at least 12 characters, word for word
-    const from = q.length >= 12 ? ids.find(id => askFlat(byId.get(id).text).includes(q)) : null;
+    const ids = [...new Set((s && Array.isArray(s.ids) ? s.ids : []).map(x => typeof x === 'string' ? x.replace(/^[\s[]+|[\s\]]+$/g, '') : '').filter(x => byId.has(x)))];
+    let quote = S(s && s.quote); const q = askBare(quote);
+    // the quote has to be real words from a point it cites: at least 12 characters, word for word. A capital, the marks round it
+    // or a full stop at the end can differ; the student then sees the point's own words, not the AI's copy.
+    const from = q.length >= 12 ? ids.find(id => askBare(byId.get(id).text).includes(q)) : null;
+    if (from && !askFlat(byId.get(from).text).includes(askFlat(quote))) { const t = askPlain(byId.get(from).text), at = t.toLowerCase().indexOf(q); quote = t.slice(at, at + q.length); }
     let ok = !!from;
     if (ok) { const cited = ids.map(id => byId.get(id)), allowed = new Set(groundingNumbers(cited.map(p => [p.text, p.numbers, p.population].join(' ')).join(' '))); if (groundingNumbers(body).some(k => !allowed.has(k))) ok = false; }
     if (!ok) { body = strip(body); if (!body) return null; }

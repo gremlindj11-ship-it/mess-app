@@ -2,14 +2,16 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 13. **Agreed by two: 13.**
-- Checklist items: 12. **With an agreed statement: 8.** Partly: 0. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 33. Checked by at least one checker: 13. **Agreed by two: 13.**
+- Checklist items: 14. **With an agreed statement: 8.** Partly: 0. Written but not agreed: 6. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-stomach-ulcer | 13 | 13 |
 | pmc6947898 | 17 | 0 |
 | pmc10888557 | 1 | 0 |
+| pmc8005399 | 1 | 0 |
+| pmc11055769 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -25,3 +27,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Complications | Perforation | written, not agreed | 18, 19, 20, 21, 22, 23, 24 |
 | 11 | Complications | Bleeding and rebleeding | written, not agreed | 25, 26, 27, 28, 31 |
 | 12 | Confused with | Gastric cancer | written, not agreed | 32 |
+| 13 | Must know | Stopping NSAIDs | written, not agreed | 33 |
+| 14 | Must know | Repeat endoscopy for a stomach ulcer | written, not agreed | 34 |

@@ -12,6 +12,10 @@
 // - Every jar is a real button with its name in words; the whole level works from the keyboard. With reduced motion nothing
 //   slides. Sounds follow the Pharmacy's switch. State is in db.game.pharm.shelf; a finished round also counts as a round
 //   worked in the room (db.game.pharm.shifts).
+// OFF since 23 Dec 2026. A slip pairs any medicine with any heading, and nobody had compared those pairs with the real pages:
+// Sofia was sent to look for clarithromycin's Contra-indications, a section its page does not have. It stays hidden until every
+// slip is one Sofia has confirmed on her own BNF. window.MESS_SHELF_TEST = 1 opens it for the tests only.
+const shelfOn = () => window.MESS_SHELF_TEST === 1;
 const SHELF = (() => {
   // kind: [the heading as the BNF prints it, the ask in plain words ({d} is the medicine), a short name for the result]
   const KIND = {
@@ -76,6 +80,7 @@ const shSecs = (ms) => (Math.round(ms / 100) / 10).toFixed(1) + ' s';
 const shDrugs = () => (typeof RX_OPTS !== 'undefined' && Array.isArray(RX_OPTS.drug) ? RX_OPTS.drug : []).filter(d => typeof d === 'string' && /^[A-Za-z][A-Za-z -]{2,30}$/.test(d));
 // The level's part of the Pharmacy room screen.
 function shelfCard() {
+  if (!shelfOn()) return '';
   const c = shView(), d = SHELF.day(c.shifts), all = c.shifts >= SHELF.DAYS.length, names = (a) => a.map(k => SHELF.KIND[k][0]).join(', '), last = c.last.filter(r => ['first', 'second', 'shown', 'none', 'left'].includes(r)), best = Object.entries(c.best).filter(([k, v]) => SHELF.KIND[k] && Number(v) > 0).sort((a, b) => a[1] - b[1]);
   return `<section class="phlevel" id="shlevel"><h2>Shelf run</h2><p class="m">Six look-ups. A slip asks for one thing about a medicine. Find it in your own BNF, then tap the heading you found it under. Mess holds the headings, never what the page says.</p>
 <div class="row phgo"><button class="btn pri" data-a="shelfplay" data-v="calm"><span>Calm</span><small>No clock</small></button><button class="btn" data-a="shelfplay" data-v="busy"><span>Busy</span><small>Stopwatch</small></button></div>
@@ -84,6 +89,7 @@ ${best.length ? `<p class="s m shbest" id="shbest"><b>Quickest finds:</b> ${best
 ${c.shifts ? `<p class="s m phlast"><span class="gstamps sm" role="img" aria-label="Last round: ${last.filter(r => r === 'first').length} first go, ${last.filter(r => r === 'second').length} on the way back, ${last.filter(r => r === 'shown').length} shown, ${last.filter(r => r === 'none').length} not on the page">${last.map(r => `<span class="gst ${r}"></span>`).join('')}</span><span>${c.shifts} round${c.shifts === 1 ? '' : 's'} done</span></p>` : ''}</section>`;
 }
 function shelfPlay(mode) {
+  if (!shelfOn()) return;
   if (SHG) shelfClose(true); if (typeof CHG !== 'undefined' && CHG) chartClose(true); if (typeof PHG !== 'undefined' && PHG) pharmClose(); if (SCN) sceneEnd();
   const still = phStill(), box = document.createElement('div'), k = phPet();
   box.id = 'gov'; box.className = 'gov shov' + (still ? ' rm' : ''); box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', 'Shelf run');

@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 39. Checked by at least one checker: 20. **Agreed by two: 15.**
-- Checklist items: 43. **With an agreed statement: 11.** Partly: 10. Written but not agreed: 12. Nothing found in the sources: 10.
+- Statements written: 40. Checked by at least one checker: 20. **Agreed by two: 15.**
+- Checklist items: 44. **With an agreed statement: 11.** Partly: 10. Written but not agreed: 13. Nothing found in the sources: 10.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -12,6 +12,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc9683083 | 7 | 2 |
 | pmc11264016 | 3 | 0 |
 | pmc11266805 | 4 | 0 |
+| pmc11270445 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -58,3 +59,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 41 | Why | Why ECG changes can be widespread | nothing found |  |
 | 42 | Elsewhere in the world | Tuberculous pericarditis in settings where tuberculosis is common | nothing found |  |
 | 43 | Elsewhere in the world | Recognising tuberculous pericarditis where advanced tests are hard to access | nothing found |  |
+| 44 | Must know | Bacterial pericarditis: hospital care | written, not agreed | 41 |

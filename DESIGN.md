@@ -4,7 +4,7 @@ Every screen should feel like the same calm, careful app. `tests/ui-audit.test.j
 
 ## Principles
 1. **The most useful thing goes at the top.** One primary action per screen (`btn pri`); everything else is secondary.
-2. **Fold away anything not needed,** behind a labelled fold ("More ▾"). Inside a story the fold is a small plus with no words (`plusSum` in story.js): the words are its screen reader label (Sofia, 23 Dec 2026). Never show extras all at once.
+2. **Fold away anything not needed,** behind a labelled fold ("More ▾"). Inside a story the fold is a small plus with no words (`plusSum` in story.js): the words are its screen reader label (Sofia, 23 Dec 2026). A help for remembering a point (`learnTag`) is the exception: it sits open right under its own point, two lines with a plus for the rest, and is never a count or a bar at the top (Sofia, 23 Dec 2026). Never show extras all at once.
 3. **It must be obvious where things are:** labelled buttons, never a bare icon unless it has an aria-label and a title. ✓
 4. **Everything shown works.** If it can't, remove it. ✓ (every `data-a` has an action; no buttons without an action)
 5. **Say it plainly.** Labels say what happens: "Bring in your notes", not "Submit", "OK" or "Click here". ✓

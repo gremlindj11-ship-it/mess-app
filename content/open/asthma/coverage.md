@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 40. Checked by at least one checker: 24. **Agreed by two: 23.**
-- Checklist items: 43. **With an agreed statement: 17.** Partly: 11. Written but not agreed: 9. Nothing found in the sources: 6.
+- Statements written: 46. Checked by at least one checker: 24. **Agreed by two: 23.**
+- Checklist items: 45. **With an agreed statement: 17.** Partly: 11. Written but not agreed: 11. Nothing found in the sources: 6.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -12,6 +12,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc6591438 | 1 | 1 |
 | pmc10649630 | 4 | 0 |
 | pmc10856115 | 11 | 0 |
+| pmc6780340 | 4 | 0 |
+| pmc6787133 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -58,3 +60,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 41 | Emergencies and referral | Ipratropium, magnesium and ventilation in a severe attack | written, not agreed | 32, 33, 34, 38, 39 |
 | 42 | Drug treatment | Side effects of beta-2 agonists | written, not agreed | 37 |
 | 43 | Causes and risk factors | Medicines that can trigger asthma | written, not agreed | 41 |
+| 44 | Must know | Grading an attack, including the life-threatening signs | written, not agreed | 42, 43, 44, 45, 47 |
+| 45 | Must know | Treating an acute attack in hospital | written, not agreed | 46 |

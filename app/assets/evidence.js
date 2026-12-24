@@ -15,19 +15,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-72f8b3be139e9363",
-      "topic": "Abdominal aortic aneurysm",
-      "step": "clinical features",
-      "text": "If an aneurysm grows, you might sometimes notice abdominal or back pain or a pulsing feeling in the abdomen.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Abdominal aortic aneurysm. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-616376a37bc77053",
       "topic": "Abdominal aortic aneurysm",
       "step": "investigations",
@@ -147,6 +134,19 @@ const EVIDENCE = {
   ],
   "Acute coronary syndrome": [
     {
+      "id": "open-3ccede2e7087c86f",
+      "topic": "Acute coronary syndrome",
+      "step": "clinical features",
+      "text": "Pericarditis is inflammation of the lining around the heart that causes chest pain, which usually feels sharp or stabbing, spreads to the shoulders, arms or tummy, gets worse on breathing in deeply, swallowing, coughing or lying down (especially on the left side) and gets better when leaning forward; it is not usually serious but can sometimes cause serious health problems.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Pericarditis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/pericarditis/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-60458ab0de351e4c",
       "topic": "Acute coronary syndrome",
       "step": "clinical features",
@@ -164,6 +164,45 @@ const EVIDENCE = {
       "topic": "Acute coronary syndrome",
       "step": "clinical features",
       "text": "Heart attack symptoms may include crushing or squeezing chest pain that may spread to the arm, neck or jaw; breathlessness; nausea or vomiting; indigestion with chest burning or feeling full or bloated; sweating; and pale, blue or grey skin, which may be easier to see on the palms in black or brown skin.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart attack. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/heart-attack/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-b64a591df3345986",
+      "topic": "Acute coronary syndrome",
+      "step": "clinical features",
+      "text": "The main symptom of angina is sudden pain in the chest, neck, shoulders, jaw or arms, which may feel like tightness, squeezing or pressure, or like a dull ache, and may make the person feel sick, breathless, dizzy or sweaty.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/angina/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-da4b728118f281de",
+      "topic": "Acute coronary syndrome",
+      "step": "clinical features",
+      "text": "Besides chest pain, pericarditis may also cause a high temperature or feeling hot, cold or shivery, a cough, or painful joints, and it often follows a viral infection like a cold or flu.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Pericarditis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/pericarditis/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-eaa5ee0e689bf272",
+      "topic": "Acute coronary syndrome",
+      "step": "clinical features",
+      "text": "Cardiac arrest is when the heart stops suddenly and causes loss of consciousness; it is life-threatening but different to a heart attack, and needs different treatment.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart attack. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -212,6 +251,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-81bcfd5baaa69319",
+      "topic": "Acute coronary syndrome",
+      "step": "investigations",
+      "text": "Acute myocardial infarction is of two kinds: non-ST-segment elevation myocardial infarction (NSTEMI) and ST-segment elevation myocardial infarction (STEMI), in which ST-segment elevation is seen on the ECG.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9683083",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-9d2104816b2f218b",
       "topic": "Acute coronary syndrome",
       "step": "investigations",
@@ -220,6 +272,45 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Article: DeFilippis AP, Chapman AR, Mills NL et al. Assessment and Treatment of Patients With Type 2 Myocardial Infarction and Acute Nonischemic Myocardial Injury. Circulation 2019",
       "source_url": "https://europepmc.org/article/PMC/PMC6855329",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-adfbac25faa60104",
+      "topic": "Acute coronary syndrome",
+      "step": "investigations",
+      "text": "Acute pericarditis and ST-elevation myocardial infarction share comparable ECG features, so telling them apart is often challenging; pericarditis, early repolarisation syndrome and takotsubo cardiomyopathy are well documented to resemble ST-elevation myocardial infarction.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9683083",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-b2ea6634cc157221",
+      "topic": "Acute coronary syndrome",
+      "step": "investigations",
+      "text": "Rapid rule-in and rule-out strategies for chest pain in the emergency department help clinicians risk stratify patients and allow those judged to be at very low risk to be discharged.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Garg P, Morris P, Fazlanie AL et al. Cardiac biomarkers of acute coronary syndrome: from history to high-sensitivity cardiac troponin. Internal and Emergency Medicine 2017",
+      "source_url": "https://europepmc.org/article/PMC/PMC5329082",
+      "checked_on": "2026-12-06",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-bdff1b52b29601fa",
+      "topic": "Acute coronary syndrome",
+      "step": "investigations",
+      "text": "The 12-lead ECG remains the mainstay of early STEMI diagnosis and the key indicator of which patients with ST-elevation myocardial infarction need emergency reperfusion treatment.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9683083",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -299,6 +390,19 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-233879ec342bad5c",
+      "topic": "Acute coronary syndrome",
+      "step": "management",
+      "text": "Dual antiplatelet therapy, which inhibits platelet function, is the cornerstone of treatment of acute coronary syndrome; while it prevents ischaemic recurrences, it is clearly associated with an increased bleeding risk, a feared complication that may lead to significant morbidity and mortality.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Tersalvi G, Biasco L, Cioffi GM et al. Acute Coronary Syndrome, Antiplatelet Therapy, and Bleeding: A Clinical Perspective. Journal of Clinical Medicine 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7408729",
+      "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -407,6 +511,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-573da49845a7c19a",
+      "topic": "Acute coronary syndrome",
+      "step": "management",
+      "text": "Someone diagnosed with angina whose chest pain does not stop after resting for a few minutes or after taking their angina medicine could be having a heart attack: NHS advice is to call 999 straight away because they need immediate treatment in hospital, and not to drive themselves to A&E.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/angina/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-702f8a5b56749242",
+      "topic": "Acute coronary syndrome",
+      "step": "management",
+      "text": "NHS advice on the angina page is to call 999 straight away, because it could be a heart attack, for chest pain in diagnosed angina that does not stop after resting for a few minutes or after angina medicine, sudden chest pain or discomfort that does not go away (squeezing, pressure, burning or like indigestion), pain spreading to the left or right arm, neck, jaw, shoulder, stomach or back, or chest pain with sweating, feeling sick, light-headedness or breathlessness; for chest pain or other angina symptoms that come and go, or diagnosed angina that feels worse than before, happens more often, lasts longer or happens at rest, the advice is to call 111 or get help from 111 online.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/angina/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-944bd89cd24b2cbe",
       "topic": "Acute coronary syndrome",
       "step": "management",
@@ -446,6 +576,32 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-bf1a1a9b71211f19",
+      "topic": "Acute coronary syndrome",
+      "step": "management",
+      "text": "Rapid invasive coronary angiography followed by interventional or surgical revascularisation is associated with low death rates in high-risk patients with non-ST-elevation acute coronary syndrome.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9683083",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-cf1fcfeaac98d0ea",
+      "topic": "Acute coronary syndrome",
+      "step": "management",
+      "text": "NHS advice on the heart attack page is to call 999 for tight or squeezing chest pain, pain spreading to the arms, neck or jaw, severe breathing difficulty with gasping, choking or being unable to speak, pale, blue or grey lips or skin (easier to see on the palms in brown or black skin), or someone who has passed out and is not responding normally; and to call NHS 111 for suddenly being more short of breath than usual, chest pain with feeling sick or being sick, or chest pain with a feeling that the heart is racing, going too slowly, skipping a beat or fluttering.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart attack. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/heart-attack/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-d876cbd8e7a6cc43",
       "topic": "Acute coronary syndrome",
       "step": "management",
@@ -455,6 +611,19 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-dad1c387a6d7eaeb",
+      "topic": "Acute coronary syndrome",
+      "step": "management",
+      "text": "After a heart attack, people may feel anxious or worried about getting back to usual tasks or going back to work; they should talk to their GP if they feel anxious or have low mood, and the GP can help them get support.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart attack. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/heart-attack/",
+      "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -550,6 +719,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-2af49616de8a59d5",
+      "topic": "Acute coronary syndrome",
+      "step": "pathophysiology",
+      "text": "A steep release of troponins is caused by acute injury to heart muscle cells, as in acute myocardial infarction, shock, myocarditis, pulmonary embolus and Tako-tsubo (stress-induced) cardiomyopathy.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Garg P, Morris P, Fazlanie AL et al. Cardiac biomarkers of acute coronary syndrome: from history to high-sensitivity cardiac troponin. Internal and Emergency Medicine 2017",
+      "source_url": "https://europepmc.org/article/PMC/PMC5329082",
+      "checked_on": "2026-12-06",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-780e38d420a9f024",
       "topic": "Acute coronary syndrome",
       "step": "pathophysiology",
@@ -573,6 +755,32 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC6855329",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-b2279caa83ddfe66",
+      "topic": "Acute coronary syndrome",
+      "step": "pathophysiology",
+      "text": "Angina happens when the heart does not get enough blood, usually because of coronary heart disease, where the blood vessels supplying the heart become narrowed or blocked by fatty deposits; it can also be caused by the heart's blood vessels tightening when they should not (vasospastic angina or microvascular angina).",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/angina/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-b96e7c0560dbed0a",
+      "topic": "Acute coronary syndrome",
+      "step": "pathophysiology",
+      "text": "Approximately seven million people worldwide are identified with acute coronary syndrome every year.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Sarda AK, Thute P. Importance of ECG in the Diagnosis of Acute Pericarditis and Myocardial Infarction: A Review Article. Cureus 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9683083",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "global",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -615,6 +823,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-e6aad489d4e095dd",
+      "topic": "Acute coronary syndrome",
+      "step": "pathophysiology",
+      "text": "Acute coronary syndrome covers a spectrum that runs from unstable angina through non-ST-elevation myocardial infarction (NSTEMI) to ST-elevation myocardial infarction (STEMI).",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12787086",
+      "checked_on": "2026-12-06",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-579a76108483b815",
       "topic": "Acute coronary syndrome",
       "step": "prevention",
@@ -624,6 +845,32 @@ const EVIDENCE = {
       "source": "Article: Yuan X, Nienaber S, Akin I et al. Acute Coronary Syndromes: State-of-the-Art Diagnosis, Management, and Secondary Prevention. Journal of Clinical Medicine 2025",
       "source_url": "https://europepmc.org/article/PMC/PMC12787086",
       "checked_on": "2026-12-06",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-0f1884d8cdc98d20",
+      "topic": "Acute coronary syndrome",
+      "step": "prognosis",
+      "text": "Having angina means a higher risk of having a heart attack or stroke, so it is important to treat it and make healthy lifestyle changes to reduce this risk.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/angina/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-831b94c74e5404ee",
+      "topic": "Acute coronary syndrome",
+      "step": "prognosis",
+      "text": "Recovery from a heart attack varies: for some people it may take several weeks with little impact on their life, for others recovery can take months or years; most people can continue with their normal activities once they have recovered.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart attack. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/heart-attack/",
+      "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -649,6 +896,19 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart attack. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/heart-attack/",
+      "checked_on": "2026-11-25",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-3d3c7c328e4b225b",
+      "topic": "Acute coronary syndrome",
+      "step": "risk factors",
+      "text": "Coronary heart disease describes the heart's blood supply being blocked or interrupted by a build-up of fatty substances in the coronary arteries: over time artery walls can become furred up with fatty deposits called atheroma, a process known as atherosclerosis, which can be caused by lifestyle factors such as smoking and regularly drinking excessive amounts of alcohol, and is more likely in people with high cholesterol, high blood pressure or diabetes.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 251126 (25 November 2026): Overview - Coronary heart disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/coronary-heart-disease/",
       "checked_on": "2026-11-25",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -1396,19 +1656,6 @@ const EVIDENCE = {
       "topic": "Angina",
       "step": "management",
       "text": "People with angina may receive medicines to treat an attack with glyceryl trinitrate, reduce the chance of an attack with medicines such as beta blockers, or reduce stroke or heart-attack risk with medicines such as low-dose aspirin or statins.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/angina/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-eab2689deeac8b9b",
-      "topic": "Angina",
-      "step": "management",
-      "text": "People with chest pain or other angina symptoms that come and go, or diagnosed angina that is worse, more frequent, longer-lasting or occurs at rest, should get help from NHS 111 by calling 111 or using 111 online.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Angina. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -2243,19 +2490,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-b612c3cc9e2cd0e4",
-      "topic": "Aortic stenosis",
-      "step": "management",
-      "text": "Patients with mechanical heart valves need lifelong anticoagulants to prevent thrombosis and thromboembolism, but these drugs increase the risk of bleeding, stroke, systemic embolism, cardiac tamponade and death.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Zebhi B, Lazkani M, Bark D. Calcific Aortic Stenosis—A Review on Acquired Mechanisms of the Disease and Treatments. Frontiers in Cardiovascular Medicine 2021",
-      "source_url": "https://europepmc.org/article/PMC/PMC8486019",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-b71756079d1bf405",
       "topic": "Aortic stenosis",
       "step": "management",
@@ -2806,19 +3040,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-d2eaad4e2f57c8da",
-      "topic": "Asthma",
-      "step": "management",
-      "text": "A severe asthma attack that does not get better may need hospital treatment, which may include oxygen through a mask, high doses of medicine via a nebuliser, or steroid tablets or injections.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 271126 (27 November 2026): Asthma. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/asthma/",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-d7e392da984f26f6",
       "topic": "Asthma",
       "step": "management",
@@ -2968,19 +3189,6 @@ const EVIDENCE = {
       "topic": "Atrial fibrillation",
       "step": "cautions",
       "text": "People with atrial fibrillation should be able to continue most usual activities, including exercise, but should avoid intense exercise, try not to exercise while having atrial fibrillation symptoms and check with their doctor if unsure what exercise they can do.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Atrial fibrillation. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/atrial-fibrillation/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-1884ff8bfcdda4a9",
-      "topic": "Atrial fibrillation",
-      "step": "clinical features",
-      "text": "Symptoms of atrial fibrillation may start and stop on their own in paroxysmal atrial fibrillation or stop after treatment in persistent atrial fibrillation; over time, symptoms may always be present in permanent atrial fibrillation.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Atrial fibrillation. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -3579,19 +3787,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-7b1476d8fa651cb7",
-      "topic": "Benign prostatic hyperplasia",
-      "step": "management",
-      "text": "A person with symptoms of an enlarged prostate should ask for an urgent GP appointment or get help from NHS 111 if they have blood in their urine (pink, red or brown), pain when passing urine, or cannot pass urine at all.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 091226 (9 December 2026): Enlarged prostate. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/prostate-enlargement/",
-      "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-bf9ba180a20e54b3",
       "topic": "Benign prostatic hyperplasia",
       "step": "management",
@@ -3637,19 +3832,6 @@ const EVIDENCE = {
       "topic": "Bipolar disorder",
       "step": "cautions",
       "text": "Some medicines for bipolar disorder are not safe in pregnancy, so anyone pregnant or planning a pregnancy should talk to their doctor.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 091226 (9 December 2026): Bipolar disorder. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/bipolar-disorder/",
-      "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-26764c50b276bb71",
-      "topic": "Bipolar disorder",
-      "step": "clinical features",
-      "text": "In bipolar disorder, high or low moods usually last a few days or weeks at a time, and there are usually stable times without symptoms that can last weeks, months or years.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Bipolar disorder. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -3767,19 +3949,6 @@ const EVIDENCE = {
       "topic": "Bipolar disorder",
       "step": "management",
       "text": "When doctors are worried that a person with bipolar disorder is at risk of self-harm, suicide or harming someone else, the person may need a hospital stay or support at home from a crisis team.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 091226 (9 December 2026): Bipolar disorder. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/bipolar-disorder/",
-      "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-5ccc2d88ac252f29",
-      "topic": "Bipolar disorder",
-      "step": "management",
-      "text": "A person should see a GP (non-urgent) if they have extreme mood changes that last a long time or affect everyday life, or if they have been diagnosed with bipolar disorder and treatments are not helping (or speak to their mental health specialist if they have one); someone worried about another person should encourage them to see their GP.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Bipolar disorder. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -4499,19 +4668,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-2e38f7109d23262a",
-      "topic": "Chlamydia",
-      "step": "management",
-      "text": "People with chlamydia should avoid vaginal, anal or oral sex until they and any partner have finished treatment and tests show the infection has gone.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 091226 (9 December 2026): Chlamydia. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/chlamydia/",
-      "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-7ba66cb9f8000880",
       "topic": "Chlamydia",
       "step": "management",
@@ -4760,19 +4916,6 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC11677577",
       "checked_on": "2026-11-30",
       "jurisdiction": "global",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-ae6b8fa9daf148c2",
-      "topic": "Chronic kidney disease",
-      "step": "clinical features",
-      "text": "In more advanced kidney disease, symptoms can include tiredness, swollen ankles, feet or hands, shortness of breath, feeling sick and blood in the urine; people should see a GP for persistent or worrying symptoms they think could be caused by kidney disease.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 301126 (30 November 2026): Overview - Chronic kidney disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/kidney-disease/",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
     {
@@ -5189,32 +5332,6 @@ const EVIDENCE = {
       "topic": "COPD",
       "step": "investigations",
       "text": "When a GP suspects COPD, they will ask about smoking and what sort of job you have.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 271126 (27 November 2026): Chronic obstructive pulmonary disease (COPD). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-17e8af515eb8d687",
-      "topic": "COPD",
-      "step": "management",
-      "text": "If you have COPD and are more short of breath than usual, ask for an urgent GP appointment or get help from NHS 111.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 271126 (27 November 2026): Chronic obstructive pulmonary disease (COPD). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-2002c7022bb1c459",
-      "topic": "COPD",
-      "step": "management",
-      "text": "In COPD, home oxygen therapy may be offered if other treatments do not help. It involves breathing air with more oxygen than usual through a mask or tube connected to a device at home.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 271126 (27 November 2026): Chronic obstructive pulmonary disease (COPD). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -6826,19 +6943,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-0d8b859097244c53",
-      "topic": "Diverticulitis",
-      "step": "management",
-      "text": "Diverticulitis is treated with antibiotics if it is caused by infection, and painkillers such as paracetamol.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 091226 (9 December 2026): Diverticular disease and diverticulitis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/",
-      "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-10987a441ab0b2e7",
       "topic": "Diverticulitis",
       "step": "management",
@@ -8437,6 +8541,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-a1e537086f0c654f",
+      "topic": "Febrile seizure",
+      "step": "management",
+      "text": "The reasons to call 999 or go to A&E for a child with a febrile seizure include having a seizure for the first time and having difficulty breathing.",
+      "population": "",
+      "numbers": "",
+      "source": "Information from the NHS website, as at 301126 (30 November 2026): Febrile seizures. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.nhs.uk/conditions/febrile-seizures/",
+      "checked_on": "2026-11-30",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-b33fc2a564f16a03",
       "topic": "Febrile seizure",
       "step": "management",
@@ -8798,19 +8915,6 @@ const EVIDENCE = {
       "topic": "Giant cell arteritis",
       "step": "cautions",
       "text": "A prescribed course of steroids for temporal arteritis should not be stopped suddenly unless a doctor says so, because stopping could make the person very ill.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 091226 (9 December 2026): Temporal arteritis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/giant-cell-arteritis/",
-      "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-3e48fe6efa5b12b7",
-      "topic": "Giant cell arteritis",
-      "step": "clinical features",
-      "text": "Some people with temporal arteritis also develop polymyalgia rheumatica, with pain, stiffness and inflammation in the muscles around the shoulders, neck and hips.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Temporal arteritis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -9303,49 +9407,10 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-6931a92f25b4f664",
-      "topic": "Gonorrhoea",
-      "step": "management",
-      "text": "After treatment for gonorrhoea, a person needs to return about a week later to be tested again to check the infection has gone.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 091226 (9 December 2026): Gonorrhoea. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/gonorrhoea/",
-      "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-6b3abe9c96916782",
       "topic": "Gonorrhoea",
       "step": "management",
       "text": "Gonorrhoea is treated with a single dose of antibiotics, by injection or tablets, which can start before test results are back.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 091226 (9 December 2026): Gonorrhoea. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/gonorrhoea/",
-      "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-bf0e7c190907dc3a",
-      "topic": "Gonorrhoea",
-      "step": "management",
-      "text": "People with gonorrhoea should avoid vaginal, anal or oral sex until they and any sexual partner have completed treatment and tests show the infection has gone.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 091226 (9 December 2026): Gonorrhoea. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/gonorrhoea/",
-      "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-d6edcb8ac6b04180",
-      "topic": "Gonorrhoea",
-      "step": "management",
-      "text": "Someone with possible gonorrhoea needs an urgent GP appointment or NHS 111 if they have red, itchy or painful eyes or pus on the eyelashes, a fever, joint pain or swelling, or a bumpy, spotty or blotchy rash, which can signal a more serious infection.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Gonorrhoea. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -9480,19 +9545,6 @@ const EVIDENCE = {
       "topic": "Gout",
       "step": "investigations",
       "text": "A GP assessing gout may measure blood uric acid, which can form crystals around joints and cause pain.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 071226 (7 December 2026): Gout. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/gout/",
-      "checked_on": "2026-12-07",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-f530895395573863",
-      "topic": "Gout",
-      "step": "investigations",
-      "text": "If testing is inconclusive, a GP may refer to a rheumatologist and arrange further tests, which can include drawing fluid from the affected joint with a thin needle. A scan is arranged when sampling cannot be done or the diagnosis remains unclear.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 071226 (7 December 2026): Gout. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -9935,19 +9987,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-89d9b9133215ca82",
-      "topic": "Heart failure",
-      "step": "management",
-      "text": "The NHS urgent advice in heart failure is to request an urgent GP appointment or help from NHS 111 if breathlessness occurs lying down or during everyday activity, frothy pink phlegm is coughed up, or weight has suddenly increased; NHS 111 can be contacted by phone or online.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Heart failure. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/heart-failure/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-e047ea200f99868d",
       "topic": "Heart failure",
       "step": "management",
@@ -10162,19 +10201,6 @@ const EVIDENCE = {
       "topic": "Hernia",
       "step": "management",
       "text": "Anyone who thinks they have a hernia should see a GP (non-urgent), who may refer them for tests or treatment if needed.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 091226 (9 December 2026): Hernia. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/hernia/",
-      "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-9278dc06e88b4c95",
-      "topic": "Hernia",
-      "step": "management",
-      "text": "A person with a hernia should get help from NHS 111 urgently if they have pain in or around it, a bloated tummy, nausea or vomiting, vomit with blood or looking like coffee grounds, constipation, a high temperature or feeling hot, cold or shivery, or sudden confusion.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Hernia. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -12958,32 +12984,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-67887635c3c071a6",
-      "topic": "Inflammatory bowel disease",
-      "step": "management",
-      "text": "Ulcerative colitis surgery may be recommended with major impact on life, severe bowel damage, recurring symptoms or failed treatment, and may be urgent in severe flares. Colectomy removes part or all of the large bowel and prevents recurrence but requires a different route for stool, by ileostomy into bags or an internal ileoanal pouch that allows defecation through the anus.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 071226 (7 December 2026): Ulcerative colitis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/ulcerative-colitis/",
-      "checked_on": "2026-12-07",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-b5df585360e8e677",
-      "topic": "Inflammatory bowel disease",
-      "step": "management",
-      "text": "People with ulcerative colitis symptoms should seek urgent GP or NHS 111 help for very severe or bloody diarrhoea, fever or feeling hot, cold or shivery, fast heartbeat, inability to pass wind or stool, or concern about symptoms. People diagnosed with ulcerative colitis can also contact their care team for a severe flare.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 071226 (7 December 2026): Ulcerative colitis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/ulcerative-colitis/",
-      "checked_on": "2026-12-07",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-cef68d28548f2394",
       "topic": "Inflammatory bowel disease",
       "step": "management",
@@ -13345,19 +13345,6 @@ const EVIDENCE = {
       "topic": "Kidney stones",
       "step": "clinical features",
       "text": "Kidney stone pain usually starts in the side of the abdomen or lower back, may spread to the groin, testicles or area around the vaginal opening, and may fluctuate between severe and milder pain or no pain.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 071226 (7 December 2026): Kidney stones. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/kidney-stones/",
-      "checked_on": "2026-12-07",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-eab3bb79f615ff6d",
-      "topic": "Kidney stones",
-      "step": "clinical features",
-      "text": "A person with kidney stones may also experience symptoms such as a high temperature or feeling hot, cold or shivery, nausea or vomiting, frequent urination or cloudy urine.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 071226 (7 December 2026): Kidney stones. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -14274,19 +14261,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-e6278249dd1b9409",
-      "topic": "Multiple sclerosis",
-      "step": "management",
-      "text": "Medicines for MS may include steroids to reduce swelling and help nerves work better, disease-modifying therapies to reduce how many relapses there are and how serious, and biological medicines for the same purpose if disease-modifying therapies have not worked.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 091226 (9 December 2026): Multiple sclerosis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/multiple-sclerosis/",
-      "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-39b39a93a5b4ec70",
       "topic": "Multiple sclerosis",
       "step": "pathophysiology",
@@ -15014,19 +14988,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-92af2be5031f0e19",
-      "topic": "Pelvic inflammatory disease",
-      "step": "management",
-      "text": "People treated for PID are advised to stop having sex until they and their sexual partners have finished antibiotics, their symptoms have gone and tests show the infection has gone, and to use a condom if they do have sex.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 091226 (9 December 2026): Pelvic inflammatory disease. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/pelvic-inflammatory-disease-pid/",
-      "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-fc2f70074663a24a",
       "topic": "Pelvic inflammatory disease",
       "step": "management",
@@ -15334,19 +15295,6 @@ const EVIDENCE = {
       "topic": "Pericarditis",
       "step": "management",
       "text": "Treatment for pericarditis depends on the cause. Anti-inflammatory painkillers such as ibuprofen may be given to ease symptoms such as pain.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Pericarditis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/pericarditis/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-bf9aafbcb95244d5",
-      "topic": "Pericarditis",
-      "step": "management",
-      "text": "People with pericarditis may need additional treatment. A GP may prescribe colchicine if anti-inflammatory painkillers are ineffective or pericarditis keeps recurring, steroids if colchicine is ineffective, or antibiotics if a bacterial infection is the cause.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 251126 (25 November 2026): Pericarditis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -15867,19 +15815,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-594d3800d6946b84",
-      "topic": "Pleural effusion",
-      "step": "risk factors",
-      "text": "Tuberculous pleural effusion (TPE) is currently the most common form of extrapulmonary tuberculosis, and is more often seen in endemic areas, especially in people co-infected with HIV, consistent with the higher risk of tuberculosis in immunocompromised patients.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Inchingolo R, Carriera L, Ielo S et al. Tuberculous pleural effusion: integrating thoracic ultrasound and medical thoracoscopy in the diagnosis and management: a pictorial narrative review and an algorithm proposal. Journal of Ultrasound 2025",
-      "source_url": "https://europepmc.org/article/PMC/PMC13000056",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "global",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-770c2ff32018eb7f",
       "topic": "Pleural effusion",
       "step": "risk factors",
@@ -16239,19 +16174,6 @@ const EVIDENCE = {
       "topic": "Polycystic ovary syndrome",
       "step": "management",
       "text": "People with PMOS are advised to eat a healthy, balanced diet, exercise regularly, try to lose weight if overweight, try talking therapy if symptoms are causing depression or anxiety, and try removing unwanted hair by shaving, waxing or hair removal creams, or with permanent electrolysis or laser treatments.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 091226 (9 December 2026): Polyendocrine metabolic ovarian syndrome (PMOS). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/",
-      "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-da5d5a0d88518544",
-      "topic": "Polycystic ovary syndrome",
-      "step": "management",
-      "text": "Other PMOS treatments sometimes include weight loss medicines for people who are overweight, metformin (a type 2 diabetes medicine) for tiredness and weight problems, and skin creams or tablets for acne.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Polyendocrine metabolic ovarian syndrome (PMOS). Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
@@ -17088,19 +17010,6 @@ const EVIDENCE = {
   ],
   "Respiratory failure": [
     {
-      "id": "open-8495d8b3c88ce44c",
-      "topic": "Respiratory failure",
-      "step": "complications",
-      "text": "Animal studies have consistently shown that exposure to a high FiO2 can cause respiratory failure and early death; but whereas ventilator-induced lung injury is well established, specific lung lesions caused by oxygen toxicity remain hypothetical.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11486880",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-1af11aaebd0c46af",
       "topic": "Respiratory failure",
       "step": "mechanism",
@@ -17196,19 +17105,6 @@ const EVIDENCE = {
       "topic": "Respiratory failure",
       "step": "pathophysiology",
       "text": "Respiratory failure is when the respiratory system fails to carry out its gas exchange functions, which include oxygenation and removing carbon dioxide.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
-      "source_url": "https://europepmc.org/article/PMC/PMC11486880",
-      "checked_on": "2026-11-27",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-4b607ea217e57c38",
-      "topic": "Respiratory failure",
-      "step": "pathophysiology",
-      "text": "Acute hypoxaemic respiratory failure, also called type 1, specifically denotes oxygenation failure and refers to de novo respiratory failure, that is, excluding hypoxaemia caused by cardiogenic pulmonary oedema and exacerbations of chronic lung disease; the main cause of such de novo respiratory failure is pneumonia.",
       "population": "",
       "numbers": "",
       "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
@@ -17561,19 +17457,6 @@ const EVIDENCE = {
     }
   ],
   "Sarcoidosis": [
-    {
-      "id": "open-45ae9a437af0d08a",
-      "topic": "Sarcoidosis",
-      "step": "cautions",
-      "text": "In some cases of sarcoidosis treated with steroids, calcium or vitamin D supplements can help reduce the risk of osteoporosis caused by long-term use of steroid medicine, but they should be taken only if advised by a doctor.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 251126 (25 November 2026): Sarcoidosis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/sarcoidosis/",
-      "checked_on": "2026-11-25",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
     {
       "id": "open-08b6520a0a2c8375",
       "topic": "Sarcoidosis",
@@ -19004,19 +18887,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-4fdf849b012b2369",
-      "topic": "Stroke",
-      "step": "clinical features",
-      "text": "The global stroke service-delivery model distinguishes minimal-resource care based in a local clinic staffed mainly by non-physicians, with scarce laboratory and diagnostic studies and emphasis on bedside clinical skills, teaching and prevention; essential services with access to CT, physicians and potential acute thrombolytic therapy but possibly limited stroke expertise; and advanced services with multidisciplinary stroke expertise, multimodal imaging and comprehensive therapies including endovascular thrombectomy.",
-      "population": "",
-      "numbers": "",
-      "source": "Article: Mead GE, Sposato LA, Sampaio Silva G et al. A systematic review and synthesis of global stroke guidelines on behalf of the World Stroke Organization. International Journal of Stroke 2023",
-      "source_url": "https://europepmc.org/article/PMC/PMC10196933",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "global",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-62a2e88c4afa9497",
       "topic": "Stroke",
       "step": "clinical features",
@@ -19064,19 +18934,6 @@ const EVIDENCE = {
       "numbers": "",
       "source": "Information from the NHS website, as at 301126 (30 November 2026): Recovering from a stroke. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
       "source_url": "https://www.nhs.uk/conditions/stroke/recovery/",
-      "checked_on": "2026-11-30",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-339b43bf3d5216d9",
-      "topic": "Stroke",
-      "step": "management",
-      "text": "Medicines for a stroke, often given long term, include anticoagulants to stop blood clots forming, medicines to lower blood pressure and statins to lower cholesterol.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 301126 (30 November 2026): Treatment for a stroke. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/stroke/treatment/",
       "checked_on": "2026-11-30",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
@@ -19686,19 +19543,6 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
-      "id": "open-a2f174119036ea8c",
-      "topic": "Tonsillitis",
-      "step": "management",
-      "text": "Most tonsillitis is viral and clears up on its own, while a GP may prescribe antibiotics for bacterial tonsillitis, usually after waiting for test results to tell which type it is.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 091226 (9 December 2026): Tonsillitis. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/tonsillitis/",
-      "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
       "id": "open-a6528874404e82b6",
       "topic": "Tonsillitis",
       "step": "management",
@@ -20166,19 +20010,6 @@ const EVIDENCE = {
       "topic": "Vertigo",
       "step": "management",
       "text": "Most people with vertigo get better without treatment; otherwise treatment depends on the cause, and may include antibiotics for an infection, balance exercises, or sometimes antihistamines.",
-      "population": "",
-      "numbers": "",
-      "source": "Information from the NHS website, as at 091226 (9 December 2026): Vertigo. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
-      "source_url": "https://www.nhs.uk/conditions/vertigo/",
-      "checked_on": "2026-12-09",
-      "jurisdiction": "UK",
-      "status": "checked against its source by two AI models that did not write it"
-    },
-    {
-      "id": "open-a0e91251038bca1f",
-      "topic": "Vertigo",
-      "step": "management",
-      "text": "A person with vertigo should ask for an urgent GP appointment or get help from NHS 111 if they also have a severe headache, are vomiting or feel very sick, or have a very high temperature or feel hot, cold or shivery.",
       "population": "",
       "numbers": "",
       "source": "Information from the NHS website, as at 091226 (9 December 2026): Vertigo. Mess's wording contains public sector information licensed under the Open Government Licence v3.0.",
