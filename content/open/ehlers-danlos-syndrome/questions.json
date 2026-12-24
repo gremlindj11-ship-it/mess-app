@@ -1,0 +1,285 @@
+{
+ "topic": "Ehlers-Danlos syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "eds-sba-vascular",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Clues to the vascular type",
+   "stem": "A 21-year-old man has emergency surgery for a perforated sigmoid colon. The surgeon finds no diverticula, inflammation or tumour. He has bruised easily since childhood and had a pneumothorax at 17. He has a thin nose, prominent eyes, and veins visible through the skin of his chest. His finger joints are loose, but his large joints are not.",
+   "task": "What is the most likely underlying condition?",
+   "options": [
+    {
+     "t": "Vascular Ehlers-Danlos syndrome",
+     "role": "key",
+     "rows": [
+      13,
+      12,
+      11,
+      14
+     ]
+    },
+    {
+     "t": "Hypermobile Ehlers-Danlos syndrome",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      20,
+      13
+     ],
+     "why": "This is the most common type, but it does not explain a perforated sigmoid colon with translucent skin."
+    },
+    {
+     "t": "Classical Ehlers-Danlos syndrome",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10,
+      13
+     ],
+     "why": "This causes stretchy skin with atrophic scars and generalised hypermobility, not bowel perforation as a main feature."
+    },
+    {
+     "t": "Marfan syndrome",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      13
+     ],
+     "why": "This also causes fragile blood vessels, but the bowel perforation and translucent skin fit vascular Ehlers-Danlos syndrome."
+    },
+    {
+     "t": "Von Willebrand disease",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      13
+     ],
+     "why": "A clotting disorder can cause easy bruising, but not a perforated bowel or pneumothorax."
+    }
+   ],
+   "idea": "Vascular Ehlers-Danlos syndrome can cause sigmoid perforation without other bowel disease, with easy bruising and thin, translucent skin."
+  },
+  {
+   "id": "eds-sba-gene",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Naming the type",
+   "stem": "A 26-year-old woman recovers after a spontaneous perforation of her colon. Histology shows no inflammation, diverticula or cancer. She has always bruised easily. Her father died suddenly at 41 from a ruptured artery. She has two young children. She is now eating normally and is ready to go home.",
+   "task": "Which test should be arranged to confirm the cause?",
+   "options": [
+    {
+     "t": "COL3A1 genetic testing",
+     "role": "key",
+     "rows": [
+      15,
+      21,
+      5
+     ]
+    },
+    {
+     "t": "Diagnostic colonoscopy",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Colonoscopy should be avoided where possible, because the bowel can perforate again."
+    },
+    {
+     "t": "Beighton scoring",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      21
+     ],
+     "why": "This defines generalised joint hypermobility and cannot confirm the vascular type."
+    },
+    {
+     "t": "Muscle biopsy",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      15
+     ],
+     "why": "Genetic testing confirms the diagnosis; a muscle sample would not."
+    },
+    {
+     "t": "Fibrillin gene testing",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      15
+     ],
+     "why": "This gene is linked to Marfan syndrome, which does not fit a spontaneous bowel perforation."
+    }
+   ],
+   "idea": "Spontaneous bowel perforation should prompt genetic testing for vascular Ehlers-Danlos syndrome."
+  },
+  {
+   "id": "eds-sba-hyper",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Living with loose joints",
+   "stem": "A 19-year-old student with hypermobile Ehlers-Danlos syndrome has had knee and shoulder pain for a year, and her right shoulder has slipped out of place twice this term. She finds writing and carrying bags difficult. There is no swelling or redness. Inflammatory markers are normal, and she wants to stay active.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Physiotherapy to strengthen her joints",
+     "role": "key",
+     "rows": [
+      22,
+      23
+     ]
+    },
+    {
+     "t": "Weightlifting to build her muscles",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Heavy lifting is more likely to cause serious injury and make pain worse."
+    },
+    {
+     "t": "Methotrexate to control joint inflammation",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      8
+     ],
+     "why": "Her joints are loose, not inflamed, so a drug for inflammatory arthritis would not help."
+    },
+    {
+     "t": "Rest from exercise in shoulder slings",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "Exercises to strengthen the joints are part of care; prolonged rest does not strengthen them."
+    },
+    {
+     "t": "Celiprolol to protect her blood vessels",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      7
+     ],
+     "why": "This is used in the vascular type, not the hypermobile type."
+    }
+   ],
+   "idea": "In hypermobile Ehlers-Danlos syndrome, physiotherapy helps to strengthen joints, avoid injuries and manage pain."
+  },
+  {
+   "id": "eds-sba-procedure",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Safety in the vascular type",
+   "stem": "A 33-year-old man with genetically confirmed vascular Ehlers-Danlos syndrome sees his GP because his older sister, who has a different father, had a bowel polyp removed. He has no bowel symptoms, weight loss or anaemia. A faecal immunochemical test is negative. He asks whether he should have a colonoscopy to be safe.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Avoid colonoscopy: his bowel can perforate",
+     "role": "key",
+     "rows": [
+      28,
+      27
+     ]
+    },
+    {
+     "t": "Have colonoscopy with sedation this month",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Sedation does not reduce the risk of perforation, and he has no symptoms that need the test."
+    },
+    {
+     "t": "Have colonoscopy every year from now on",
+     "role": "do not",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "Repeated invasive procedures add risk; regular imaging of the blood vessels is what is recommended."
+    },
+    {
+     "t": "Have planned removal of the sigmoid colon",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Conservative management is advised over invasive procedures unless they are unavoidable."
+    },
+    {
+     "t": "Stop his blood pressure tablets instead",
+     "role": "do not",
+     "rows": [
+      25,
+      28
+     ],
+     "why": "Drugs that lower blood pressure are part of treatment, and stopping them does not make the bowel safer."
+    }
+   ],
+   "idea": "In vascular Ehlers-Danlos syndrome, colonoscopy should be avoided where possible because the bowel can perforate."
+  },
+  {
+   "id": "eds-sba-classical",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Joints and skin",
+   "stem": "A 7-year-old boy is reviewed after a cut on his shin split open for the third time following a minor fall. He has wide, thin, wrinkled scars on both knees and his forehead. The skin at his elbows stretches easily and springs back. His joints are very flexible. Clotting tests and platelet count are normal, and his mother has similar scars.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Classical Ehlers-Danlos syndrome",
+     "role": "key",
+     "rows": [
+      9,
+      10
+     ]
+    },
+    {
+     "t": "Vascular Ehlers-Danlos syndrome",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      13,
+      9
+     ],
+     "why": "This causes thin, translucent skin and rupture of arteries or bowel, not stretchy skin with wide scars."
+    },
+    {
+     "t": "Hypermobile Ehlers-Danlos syndrome",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      6,
+      9
+     ],
+     "why": "This causes loose joints, but splitting skin with atrophic scars fits the classical type."
+    },
+    {
+     "t": "Non-accidental injury",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      10
+     ],
+     "why": "This must be considered in a child with repeated injuries, but stretchy skin, loose joints and an affected mother point to a genetic cause."
+    },
+    {
+     "t": "Mild haemophilia",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      10
+     ],
+     "why": "A clotting disorder is a cause of easy bruising, but his clotting tests are normal."
+    }
+   ],
+   "idea": "Classical Ehlers-Danlos syndrome causes generalised hypermobility with stretchy skin and atrophic scars."
+  }
+ ]
+}

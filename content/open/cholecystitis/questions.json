@@ -1,0 +1,434 @@
+{
+ "topic": "Cholecystitis",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "chole-999",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How fast to get help",
+   "stem": "A 50-year-old woman has sudden severe upper right tummy pain spreading to her right shoulder, and she keeps vomiting.",
+   "task": "What should happen now?",
+   "options": [
+    {
+     "t": "Call 999 or go to A&E",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Book a routine GP appointment",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Sudden severe tummy pain spreading to the back or right shoulder, or with vomiting, needs 999 or A&E."
+    },
+    {
+     "t": "Try a low-fat diet for a week",
+     "role": "do not",
+     "rows": [
+      6,
+      12
+     ],
+     "why": "These symptoms need 999 or A&E; a low-fat diet may not help."
+    }
+   ],
+   "idea": "Sudden severe tummy pain spreading to the back or right shoulder, or with vomiting or yellow skin or eyes, needs 999 or A&E."
+  },
+  {
+   "id": "chole-cause",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A blocked gallbladder",
+   "stem": "A student asks what most often causes acute cholecystitis.",
+   "task": "Which answer is most accurate?",
+   "options": [
+    {
+     "t": "Gallstones blocking its opening",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "A virus infecting the liver",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "The most common cause is gallstones completely blocking the gallbladder opening, trapping bile."
+    },
+    {
+     "t": "One large fatty meal",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "The most common cause is gallstones blocking the gallbladder opening; a low-fat diet may not help prevent it."
+    }
+   ],
+   "idea": "The most common cause of acute cholecystitis is gallstones completely blocking the gallbladder opening, trapping bile and causing inflammation."
+  },
+  {
+   "id": "chole-acalculous",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A blocked gallbladder",
+   "stem": "A man has gallbladder inflammation, but his scan shows no gallstones.",
+   "task": "Which term fits best?",
+   "options": [
+    {
+     "t": "Acalculous cholecystitis",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Gallbladder rupture",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "A rupture of the gallbladder wall is a complication; inflammation without gallstones is acalculous cholecystitis."
+    },
+    {
+     "t": "A gallbladder abscess",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "An abscess is a complication; inflammation without gallstones is acalculous cholecystitis."
+    }
+   ],
+   "idea": "Gallbladder inflammation without gallstones is called acalculous cholecystitis."
+  },
+  {
+   "id": "chole-sba-timing",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treated in hospital",
+   "stem": "A 44-year-old woman was admitted yesterday with 24 hours of constant right upper quadrant pain and fever. Murphy sign is positive. Ultrasound shows gallstones and a thick-walled gallbladder; the common bile duct is normal and so is her bilirubin. She has improved on intravenous fluids and antibiotics, and she has no other illnesses.",
+   "task": "What is the most appropriate definitive management?",
+   "options": [
+    {
+     "t": "Laparoscopic cholecystectomy during this admission",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "Discharge now and offer surgery only if pain recurs",
+     "role": "do not",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "Laparoscopic cholecystectomy is the first-line treatment and should be done as soon as possible, not kept for a recurrence."
+    },
+    {
+     "t": "Percutaneous gallbladder drainage before discharge",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "Drainage is for severe disease when cholecystectomy is contraindicated; she is fit for surgery."
+    },
+    {
+     "t": "Endoscopic retrograde cholangiopancreatography",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      21
+     ],
+     "why": "This is for common bile duct stones seen on imaging; her duct and bilirubin are normal."
+    },
+    {
+     "t": "Low-fat diet and review in the clinic in three months",
+     "role": "do not",
+     "rows": [
+      12,
+      22
+     ],
+     "why": "A low-fat diet may not help, and surgery should be done as soon as possible."
+    }
+   ],
+   "idea": "Early laparoscopic cholecystectomy is recommended as soon as possible in acute cholecystitis."
+  },
+  {
+   "id": "chole-sba-duct",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What it feels like",
+   "stem": "A 58-year-old man has two days of right upper quadrant pain. He is mildly jaundiced and haemodynamically stable. Bilirubin is 52 µmol/L and alkaline phosphatase is raised. Ultrasound shows an inflamed gallbladder with stones and a dilated common bile duct, but no stone is seen in the duct.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Magnetic resonance cholangiopancreatography",
+     "role": "key",
+     "rows": [
+      28,
+      27,
+      26
+     ]
+    },
+    {
+     "t": "Endoscopic retrograde cholangiopancreatography",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Going straight to this is for duct stones already seen on ultrasound; a less invasive test first avoids its complications."
+    },
+    {
+     "t": "Repeat liver function tests in one week",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Raised liver tests alone should not be used to identify duct stones; further diagnostic tests are recommended."
+    },
+    {
+     "t": "Computed tomography to look for gas",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "CT is the technique of choice for emphysematous cholecystitis; the question here is whether there is a duct stone."
+    },
+    {
+     "t": "No further test before cholecystectomy",
+     "role": "do not",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "With a dilated duct and raised bilirubin, second-level tests for duct stones are recommended."
+    }
+   ],
+   "idea": "In acute cholecystitis with a dilated duct and raised bilirubin but no duct stone seen, MRCP or endoscopic ultrasound should come before ERCP."
+  },
+  {
+   "id": "chole-sba-icu",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A blocked gallbladder",
+   "stem": "A 63-year-old man has been in intensive care for three weeks with major burns. He has needed vasopressors and total parenteral nutrition. He develops a new fever and right upper quadrant tenderness. Ultrasound shows a distended, thick-walled gallbladder with surrounding fluid, no stones and a normal common bile duct.",
+   "task": "Which mechanism best explains the gallbladder findings?",
+   "options": [
+    {
+     "t": "Stasis and ischaemia of the gallbladder wall",
+     "role": "key",
+     "rows": [
+      14,
+      15
+     ]
+    },
+    {
+     "t": "A stone impacted in the cystic duct",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      10
+     ],
+     "why": "This is the key event in calculous cholecystitis; no stones are seen, and his illness favours the acalculous form."
+    },
+    {
+     "t": "External compression of the common hepatic duct",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This is Mirizzi syndrome, caused by an impacted stone, and it leads to cholestasis."
+    },
+    {
+     "t": "A fistula between the gallbladder and bowel",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      29
+     ],
+     "why": "This is a complication of cholecystitis and can let a stone reach the bowel; it does not start the inflammation."
+    },
+    {
+     "t": "A stone lodged in the common bile duct",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This may be suggested by jaundice with cholecystitis; his duct is normal and no stones are seen."
+    }
+   ],
+   "idea": "Acalculous cholecystitis usually results from stasis and ischaemia of the gallbladder wall, typically in critically ill patients."
+  },
+  {
+   "id": "chole-sba-drain",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Treated in hospital",
+   "stem": "An 84-year-old man with severe heart failure has acute calculous cholecystitis. Despite intravenous antibiotics and fluids he is in septic shock on noradrenaline, with new kidney injury. Ultrasound confirms the diagnosis and shows a normal common bile duct. The anaesthetist judges that he cannot have a general anaesthetic.",
+   "task": "What is the most appropriate way to control the source of infection?",
+   "options": [
+    {
+     "t": "Percutaneous gallbladder drainage",
+     "role": "key",
+     "rows": [
+      24,
+      23
+     ]
+    },
+    {
+     "t": "Emergency laparoscopic cholecystectomy",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "This is first-line for most patients, but should be avoided in septic shock or with absolute anaesthetic contraindications."
+    },
+    {
+     "t": "Endoscopic retrograde cholangiopancreatography",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This is for common bile duct stones; his duct is normal and the infection is in the gallbladder."
+    },
+    {
+     "t": "Laparoscopic cholecystectomy in six weeks",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "Surgery later does not deal with sepsis now; drainage should be performed when cholecystectomy is contraindicated."
+    },
+    {
+     "t": "Continued antibiotics without a procedure",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "In severe cholecystitis when surgery is contraindicated, drainage should be performed."
+    }
+   ],
+   "idea": "When cholecystectomy is contraindicated in severe acute cholecystitis, gallbladder drainage should be performed."
+  },
+  {
+   "id": "chole-sba-gas",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Complications and prevention",
+   "stem": "A 71-year-old man with type 2 diabetes has severe right upper quadrant pain and a temperature of 39.2 °C. Ultrasound is hard to interpret: the gallbladder wall contains bright echoes with dirty shadowing. The surgeon suspects gas in the gallbladder wall.",
+   "task": "Which investigation is best to confirm this complication?",
+   "options": [
+    {
+     "t": "Computed tomography of the abdomen",
+     "role": "key",
+     "rows": [
+      19,
+      20
+     ]
+    },
+    {
+     "t": "Magnetic resonance cholangiopancreatography",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      19
+     ],
+     "why": "This is useful for suspected common bile duct stones; CT is the technique of choice for detecting gas bubbles."
+    },
+    {
+     "t": "Endoscopic ultrasound of the bile duct",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      19
+     ],
+     "why": "This helps when duct stones are suspected; it is not the technique of choice for emphysematous cholecystitis."
+    },
+    {
+     "t": "Repeat abdominal ultrasound the next day",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "Ultrasound is the usual first test, but suspected complications call for second-level imaging."
+    },
+    {
+     "t": "Endoscopic retrograde cholangiopancreatography",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      19
+     ],
+     "why": "This is for duct stones seen on ultrasound, not for finding gas in the gallbladder wall."
+    }
+   ],
+   "idea": "CT is the technique of choice for diagnosing emphysematous cholecystitis because it can detect minute gas bubbles."
+  },
+  {
+   "id": "chole-sba-ileus",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Complications and prevention",
+   "stem": "A 79-year-old woman had acute cholecystitis three months ago that was treated with antibiotics alone. She now has two days of vomiting, colicky abdominal pain and distension, and has not passed wind. She has no hernias and has never had abdominal surgery. CT shows dilated small bowel and gas in the biliary tree.",
+   "task": "What is the most likely cause of her obstruction?",
+   "options": [
+    {
+     "t": "A gallstone impacted at the ileocaecal valve",
+     "role": "key",
+     "rows": [
+      29,
+      9
+     ]
+    },
+    {
+     "t": "A stone compressing the common hepatic duct",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This is Mirizzi syndrome, which causes cholestasis rather than bowel obstruction."
+    },
+    {
+     "t": "An abscess surrounding the gallbladder",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      29
+     ],
+     "why": "This is a local complication of cholecystitis; it does not explain gas in the biliary tree with small bowel obstruction."
+    },
+    {
+     "t": "Gas-forming infection of the gallbladder wall",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      29
+     ],
+     "why": "Emphysematous cholecystitis puts gas in the gallbladder lumen or wall and does not cause mechanical bowel obstruction."
+    },
+    {
+     "t": "Rupture of the gallbladder wall",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      29
+     ],
+     "why": "A tear is a complication of cholecystitis, but the obstruction and biliary gas point to a stone passing through a fistula."
+    }
+   ],
+   "idea": "In gallstone ileus, a large gallstone passes through a fistula and impacts in the terminal ileum, obstructing the bowel."
+  }
+ ]
+}

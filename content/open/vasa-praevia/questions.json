@@ -1,0 +1,279 @@
+{
+ "topic": "Vasa praevia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "vasa-sba-rupture",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Blood when the waters break",
+   "stem": "A 33-year-old woman at 39 weeks of pregnancy is in early labour. Her membranes rupture, and fresh vaginal bleeding starts at the same moment. She has no pain between contractions, and her uterus is soft. Her pulse is 78/min and blood pressure 118/74 mmHg. The fetal heart rate, normal until then, falls to 70/min and does not recover. A scan at 32 weeks showed the placenta well clear of the cervix. This is an IVF pregnancy.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Vasa praevia",
+     "role": "key",
+     "rows": [
+      11,
+      10,
+      6
+     ]
+    },
+    {
+     "t": "Placental abruption",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "This can cause stomach pain and frequent contractions; her uterus is soft and she has no pain between contractions."
+    },
+    {
+     "t": "Placenta praevia",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "The placenta covers the cervix in this condition; hers is well clear of it."
+    },
+    {
+     "t": "Velamentous cord insertion alone",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      6
+     ],
+     "why": "This may be present, but bleeding needs a vessel to rupture, and vessels over the cervix are the ones at risk."
+    },
+    {
+     "t": "Twin pregnancy complication",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Multiple pregnancy is a risk factor, not a cause of this bleeding."
+    }
+   ],
+   "idea": "Rupture of the membranes followed by bleeding and an abnormal fetal heart tracing should raise suspicion of vasa praevia."
+  },
+  {
+   "id": "vasa-sba-emergency",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Deliver by caesarean",
+   "stem": "A 29-year-old woman at 38 weeks of pregnancy has fresh vaginal bleeding as her membranes rupture. The cardiotocograph shows a fetal heart rate of 60/min that has not recovered after 3 minutes. Her cervix is 3 cm dilated. Her pulse is 82/min and blood pressure 122/76 mmHg. The obstetrician suspects vasa praevia.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Category 1 caesarean section",
+     "role": "key",
+     "rows": [
+      21,
+      6
+     ]
+    },
+    {
+     "t": "Transvaginal colour Doppler scan",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      6
+     ],
+     "why": "This makes the diagnosis before labour; now it would delay birth while the baby may be losing blood."
+    },
+    {
+     "t": "Maternal blood transfusion",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      22
+     ],
+     "why": "The blood lost comes from fetal vessels, and she is stable; it is the baby who may need blood."
+    },
+    {
+     "t": "Steroids, then birth in two days",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      6
+     ],
+     "why": "Steroids are considered in planned care much earlier in pregnancy; this baby cannot wait."
+    },
+    {
+     "t": "Oxytocin to speed up labour",
+     "role": "do not",
+     "rows": [
+      18,
+      6
+     ],
+     "why": "Birth by the vaginal route takes longer and keeps pressure on the vessels."
+    }
+   ],
+   "idea": "When vasa praevia bleeds in labour, the baby can bleed to death rapidly, so the usual route is an immediate caesarean section."
+  },
+  {
+   "id": "vasa-sba-plan",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Deliver by caesarean",
+   "stem": "A 36-year-old woman had vessels over the cervix on a scan at 22 weeks. At 32 weeks, transvaginal colour Doppler ultrasound confirms fetal vessels crossing the internal cervical os. The placenta is not low. She has had no bleeding or contractions, and the baby is growing well. She hopes for a vaginal birth.",
+   "task": "What is the most appropriate plan for the birth?",
+   "options": [
+    {
+     "t": "Caesarean section before labour starts",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Induction of labour near term",
+     "role": "do not",
+     "rows": [
+      18,
+      6
+     ],
+     "why": "Labour can rupture the vessels, and the baby can bleed to death rapidly."
+    },
+    {
+     "t": "Vaginal birth with continuous monitoring",
+     "role": "do not",
+     "rows": [
+      18,
+      6
+     ],
+     "why": "Monitoring shows distress only once the vessels are damaged."
+    },
+    {
+     "t": "Caesarean section once contractions start",
+     "role": "do not",
+     "rows": [
+      18,
+      6
+     ],
+     "why": "The operation is planned before labour to avoid rupture of the vessels."
+    },
+    {
+     "t": "Artificial rupture of the membranes",
+     "role": "do not",
+     "rows": [
+      10,
+      6
+     ],
+     "why": "The vessels run through the membranes, so this could tear them."
+    }
+   ],
+   "idea": "A suspicion of vasa praevia before labour usually leads to caesarean section before labour, avoiding the chance of the vessels rupturing."
+  },
+  {
+   "id": "vasa-sba-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Find it before labour",
+   "stem": "A 38-year-old woman is 31 weeks pregnant after IVF. At 20 weeks her placenta was low, with a separate smaller lobe on the other side of the cervix. Today's transabdominal scan shows that the main placenta has moved up. She has had no bleeding. The team wants to know if fetal vessels cross the cervix.",
+   "task": "Which investigation is most appropriate?",
+   "options": [
+    {
+     "t": "Transvaginal colour Doppler scan",
+     "role": "key",
+     "rows": [
+      14,
+      16
+     ]
+    },
+    {
+     "t": "Digital examination of the cervix",
+     "role": "do not",
+     "rows": [
+      12,
+      14
+     ],
+     "why": "Vessels are felt only in rare situations, so this is not how it is diagnosed."
+    },
+    {
+     "t": "Repeat transabdominal scan at term",
+     "role": "do not",
+     "rows": [
+      14,
+      18
+     ],
+     "why": "Birth is planned before labour, so waiting until term is too late, and guidelines agree on a transvaginal scan."
+    },
+    {
+     "t": "Cardiotocograph twice a week",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      11
+     ],
+     "why": "This shows the baby's heart rate, not where the vessels lie."
+    },
+    {
+     "t": "Placental examination after birth",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      14
+     ],
+     "why": "This can show an accessory lobe later, but the plan for birth is needed now."
+    }
+   ],
+   "idea": "Guidelines agree that vasa praevia is diagnosed with transvaginal colour and pulsed Doppler ultrasound, with confirmation in the third trimester."
+  },
+  {
+   "id": "vasa-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why the baby is in danger",
+   "stem": "A baby is born by emergency caesarean section minutes after the mother's membranes ruptured with bleeding of about 150 mL. The mother's pulse and blood pressure are normal. The baby is very pale and floppy, with a fast heart rate and a low haemoglobin. The cord is attached to the membranes, and one of its vessels is torn.",
+   "task": "What best explains the baby's condition?",
+   "options": [
+    {
+     "t": "Loss of fetal blood from a torn vessel",
+     "role": "key",
+     "rows": [
+      6,
+      4
+     ]
+    },
+    {
+     "t": "Loss of maternal blood from the placental bed",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      6
+     ],
+     "why": "This happens in abruption; the mother is stable and a fetal vessel is torn."
+    },
+    {
+     "t": "Pressure on the cord from low amniotic fluid",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Compression can starve the baby of oxygen, but it does not lower the haemoglobin."
+    },
+    {
+     "t": "Transfusion between twins on one placenta",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      6
+     ],
+     "why": "There is one baby, and a torn vessel explains the anaemia."
+    },
+    {
+     "t": "Separation of a placenta that covers the cervix",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      4
+     ],
+     "why": "The finding is a cord attached to the membranes, not a placenta over the cervix."
+    }
+   ],
+   "idea": "In vasa praevia, rupture of the vessels can lead to rapid loss of fetal blood."
+  }
+ ]
+}

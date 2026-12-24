@@ -1,0 +1,79 @@
+name: Local model check (trial)
+# 22 Dec 2026, a trial: open models run on the runner itself with llama.cpp, so a check needs no key and has no daily limit.
+# Saved as factcheck.local-<family>.csv, which fills no checker seat (tools/checkers.mjs). Runs on a push to a check/local-* branch
+# of the public copy; tools/local-check.json on that branch says which folders (folder:rows) and which models.
+on:
+  push:
+    branches: ['check/local-*']
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      jobs: ${{ steps.p.outputs.jobs }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: echo "jobs=$(jq -c .jobs tools/local-check.json)" >> "$GITHUB_OUTPUT"
+  check:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        job: ${{ fromJson(needs.plan.outputs.jobs) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Get llama.cpp and the model
+        env:
+          REPO: ${{ matrix.job.repo }}
+          PICK: ${{ matrix.job.pick }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          nproc; free -g | head -2; df -h / | tail -1
+          mkdir -p /tmp/ll /tmp/m; cd /tmp/ll
+          for tag in $(gh api "repos/ggml-org/llama.cpp/releases?per_page=8" --jq '.[].tag_name'); do gh api "repos/ggml-org/llama.cpp/releases/tags/$tag" --jq '.assets[].browser_download_url' > urls || true; U=$(grep -iE "(ubuntu|linux)" urls | grep -iE "x64|x86_64|amd64" | grep -viE "vulkan|cuda|rocm|sycl|openvino|hip|kompute|cudart" | grep -E "(tar\.gz|tar\.xz|tgz|zip)$" | head -1); [ -n "$U" ] && break; done; [ -n "$U" ] || { cat urls; exit 1; }; echo "$U"
+          curl -sSfL "$U" -o l; case "$U" in *.zip) unzip -q l;; *) tar xaf l 2>/dev/null || tar xzf l;; esac
+          curl -sSf "https://huggingface.co/api/models/$REPO/tree/main?recursive=true" -o tree.json
+          jq -r '.[]|select(.path|test("gguf$"))|"\(.size) \(.path)"' tree.json | sort -n | head -40
+          F=$(jq -r --arg p "$PICK" '[.[]|select(.path|test($p))]|sort_by(.path)|.[].path' tree.json); echo "picked: $F"; [ -n "$F" ]
+          for f in $F; do curl -sSfL "https://huggingface.co/$REPO/resolve/main/$f" -o "/tmp/m/$(basename "$f")"; done; sha256sum /tmp/m/*; ls -la /tmp/m
+      - name: Check
+        env:
+          FOLDERS: ${{ matrix.job.folders }}
+          NAME: ${{ matrix.job.name }}
+          BATCH: ${{ matrix.job.batch }}
+          MESS_ASK_MS: 290000
+          PROVIDER: self-run (llama.cpp on a GitHub runner)
+          MODEL: ${{ matrix.job.name }}
+          CONDITION: ${{ matrix.job.folders }}
+          CHECK_RECORDS_JOB: ${{ strategy.job-index }}
+          # The private record of every check (tools/check-record.mjs): off until the repository variable CHECK_RECORDS is "on". This repository is public, so
+          # what the checkers answered goes only to the private one, with a key that opens nothing else.
+          CHECK_RECORDS: ${{ vars.CHECK_RECORDS }}
+          CHECK_RECORDS_REPO: ${{ vars.CHECK_RECORDS_REPO || format('{0}/mess-check-records', github.repository_owner) }}
+          CHECK_RECORDS_TOKEN: ${{ vars.CHECK_RECORDS == 'on' && secrets.CHECK_RECORDS_TOKEN || '' }}
+          CHECK_RECORDS_DIR: ${{ runner.temp }}/check-records
+        run: |
+          # only the two save commands see the key to the private repository; a check doesn't start unless the private save works
+          RECORD_KEY="$CHECK_RECORDS_TOKEN"; unset CHECK_RECORDS_TOKEN
+          CHECK_RECORDS_TOKEN="$RECORD_KEY" node tools/check-record.mjs test
+          S=$(find /tmp/ll -name llama-server -type f | head -1); chmod +x "$S"; M=$(ls /tmp/m/*.gguf | sort | head -1)
+          export MODEL_FILE_SHA256=$(sha256sum /tmp/m/*.gguf | cut -d' ' -f1 | paste -sd,)
+          LD_LIBRARY_PATH=$(dirname "$S") nohup "$S" -m "$M" -c 8192 -np 1 -t "$(nproc)" --jinja --port 8080 > /tmp/server.log 2>&1 &
+          for i in $(seq 120); do curl -sf http://127.0.0.1:8080/health >/dev/null && break; sleep 5; done; curl -sf http://127.0.0.1:8080/health || { tail -40 /tmp/server.log; exit 1; }
+          git config user.name "Mess local check"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rc=0; for x in $FOLDERS; do d="content/open/${x%%:*}"; r="${x#*:}"; s=$(date +%s); set -- "$d" --provider local --model "$NAME" --batch "${BATCH:-4}"; [ "$r" = "$x" ] || set -- "$@" --rows "$r"
+            node tools/ai-factcheck.mjs "$@" || { echo "again: $x"; node tools/ai-factcheck.mjs "$@" || { echo "FAILED $x"; rc=1; }; }
+            # the record goes first: if it can't be saved, this folder's verdicts are thrown away and the job stops
+            if ! CHECK_RECORDS_TOKEN="$RECORD_KEY" node tools/check-record.mjs save "$(basename "$d")-claims"; then git checkout -q -- content; git clean -fdq content; rc=1; break; fi
+            echo "took $(( $(date +%s) - s )) s for $x"; git add "$d"/factcheck.local-*.csv 2>/dev/null || continue
+            # each folder is saved as soon as it is read, so a job that is cut off loses one folder at most
+            git commit -q -m "Local check: $d" && { ok=0; for i in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && ok=1 && break; sleep $((RANDOM % 20 + 3)); done; [ $ok = 1 ] || { echo "NOT SAVED $x"; rc=1; }; }
+          done; free -g | head -2; exit $rc

@@ -1,0 +1,222 @@
+{
+ "topic": "Budesonide",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bude-sba-ritonavir",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 44-year-old man with HIV has asthma and hay fever. Six weeks after starting a budesonide inhaler he has a rounder face and easy bruising. He also takes ritonavir-boosted antiretroviral treatment, cetirizine, salbutamol as needed and ramipril.",
+   "task": "Which of his medicines is most likely to have interacted with budesonide?",
+   "options": [
+    {
+     "t": "Ritonavir",
+     "role": "key",
+     "rows": [
+      21,
+      16
+     ]
+    },
+    {
+     "t": "Cetirizine",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Other steroids, some oral antifungals and HIV antivirals are the ones that may not mix well."
+    },
+    {
+     "t": "Salbutamol",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      21
+     ],
+     "why": "A reliever has a different job from a preventer and is not a listed interaction."
+    },
+    {
+     "t": "Ramipril",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Other steroids, some oral antifungals and HIV antivirals are the ones that may not mix well."
+    },
+    {
+     "t": "None of them",
+     "role": "do not",
+     "rows": [
+      4,
+      16
+     ],
+     "why": "Some inhaled steroid does reach the rest of the body, and corticosteroids can have systemic effects."
+    }
+   ],
+   "idea": "Antiviral medicines for HIV, such as ritonavir or cobicistat, may not mix well with budesonide inhalers."
+  },
+  {
+   "id": "bude-sba-first-pass",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 36-year-old woman needs a high-dose inhaled steroid for asthma and is worried about effects on the rest of her body. Her specialist chooses budesonide over beclometasone, and says less of the swallowed drug will reach her circulation.",
+   "task": "What best explains this difference?",
+   "options": [
+    {
+     "t": "Greater first-pass metabolism in the liver",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Weaker binding to steroid receptors",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "Corticosteroids act by binding these receptors; the difference here is breakdown in the liver."
+    },
+    {
+     "t": "Lower activity of the enzyme HDAC2",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      4
+     ],
+     "why": "Reduced HDAC2 activity explains a poor response in COPD and in smokers, not systemic effects."
+    },
+    {
+     "t": "Less drug landing in the mouth",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      23
+     ],
+     "why": "Both can land in the mouth and be swallowed; the liver then breaks down more of the budesonide."
+    },
+    {
+     "t": "Weaker effect on the adrenal axis",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      4
+     ],
+     "why": "Corticosteroids as a class may suppress this axis; the difference is how much swallowed drug survives."
+    }
+   ],
+   "idea": "Budesonide has greater first-pass metabolism in the liver than beclometasone, so it is less likely to produce systemic effects."
+  },
+  {
+   "id": "bude-sba-smart",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 28-year-old man with asthma has had two severe exacerbations this year. He uses salbutamol most days and often forgets his separate steroid inhaler. His technique is good. His doctor wants one inhaler that treats inflammation each time he needs relief.",
+   "task": "Which inhaler best fits this aim?",
+   "options": [
+    {
+     "t": "Budesonide with formoterol",
+     "role": "key",
+     "rows": [
+      9,
+      8
+     ]
+    },
+    {
+     "t": "Salbutamol through a spacer",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      7
+     ],
+     "why": "This is still a short-acting reliever, which gives poorer control than budesonide with formoterol."
+    },
+    {
+     "t": "Terbutaline alone",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This is another short-acting beta-2 agonist and has no steroid in it."
+    },
+    {
+     "t": "Budesonide alone",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      6
+     ],
+     "why": "This is a preventer; it is different from the reliever used during an attack."
+    },
+    {
+     "t": "Beclometasone alone",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      7
+     ],
+     "why": "This is also a steroid preventer, not a reliever."
+    }
+   ],
+   "idea": "Budesonide combined with formoterol and used as a reliever gives better asthma control than a short-acting beta-2 agonist."
+  },
+  {
+   "id": "bude-sba-copd",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 74-year-old man with COPD changed eight months ago from two long-acting bronchodilators to an inhaler that also contains budesonide. He now has three days of fever, green sputum and pleuritic pain. There are crackles at the right base, and his chest X-ray shows consolidation.",
+   "task": "Which adverse effect of the change is most relevant?",
+   "options": [
+    {
+     "t": "Higher risk of pneumonia",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Sudden airway narrowing",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      11
+     ],
+     "why": "This rare effect causes sudden breathing difficulty, not fever with consolidation."
+    },
+    {
+     "t": "Adrenal insufficiency",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      11
+     ],
+     "why": "This can cause vomiting, weakness, weight loss and faintness, not focal chest signs."
+    },
+    {
+     "t": "Laryngeal muscle myopathy",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      11
+     ],
+     "why": "This may explain a hoarse voice from inhaled steroids, not consolidation."
+    },
+    {
+     "t": "Oral thrush",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      11
+     ],
+     "why": "This is a common local effect in the mouth, not an infection in the lung."
+    }
+   ],
+   "idea": "In COPD, treatment that contains an inhaled corticosteroid has a higher risk of pneumonia than long-acting bronchodilators alone."
+  }
+ ]
+}

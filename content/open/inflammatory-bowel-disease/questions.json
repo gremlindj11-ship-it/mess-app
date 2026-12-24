@@ -1,0 +1,401 @@
+{
+ "topic": "Inflammatory bowel disease",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "ibd-urgent",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Flares and remissions",
+   "stem": "A 20-year-old with Crohn's disease has had bloody diarrhoea since yesterday.",
+   "task": "What is the most fitting next step?",
+   "options": [
+    {
+     "t": "Urgent GP appointment or NHS 111",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Wait for his next clinic review",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Black or dark red stool or bloody diarrhoea needs urgent GP or NHS 111 help."
+    },
+    {
+     "t": "Stop all his medicines today",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Bloody diarrhoea needs urgent GP or NHS 111 help."
+    }
+   ],
+   "idea": "In Crohn's disease, black or dark red stool or bloody diarrhoea needs urgent GP or NHS 111 help."
+  },
+  {
+   "id": "ibd-uc-site",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Crohn's or ulcerative colitis?",
+   "stem": "A man has inflammation limited to his colon and rectum, with diarrhoea containing blood and mucus.",
+   "task": "Which condition fits best?",
+   "options": [
+    {
+     "t": "Ulcerative colitis",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Crohn's disease of the mouth",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Crohn's can affect sites such as the mouth; inflammation of the colon and rectum with bloody diarrhoea fits ulcerative colitis."
+    },
+    {
+     "t": "Irritable bowel syndrome",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "IBS differs from inflammatory bowel disease."
+    }
+   ],
+   "idea": "Ulcerative colitis involves inflammation of parts of the colon and rectum, with diarrhoea that may contain blood, mucus or pus."
+  },
+  {
+   "id": "ibd-sba-steroid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medicines, then surgery",
+   "stem": "A 28-year-old woman with known ulcerative colitis is admitted with nine bloody stools a day and cramping pain. Her pulse is 112 beats a minute, temperature 38.1 °C and haemoglobin 98 g/L. Her abdomen is soft. Sigmoidoscopy shows severe continuous inflammation. Stool cultures and a C. difficile toxin test have been sent.",
+   "task": "What is the most appropriate treatment to start now?",
+   "options": [
+    {
+     "t": "Intravenous hydrocortisone",
+     "role": "key",
+     "rows": [
+      20,
+      21,
+      18
+     ]
+    },
+    {
+     "t": "Intravenous ceftriaxone and metronidazole",
+     "role": "do not",
+     "rows": [
+      28,
+      21
+     ],
+     "why": "Antibiotics are not routine in acute severe ulcerative colitis; they are for when infection is considered or just before surgery."
+    },
+    {
+     "t": "Oral loperamide",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Anti-diarrhoeal drugs can precipitate colonic dilatation in acute severe ulcerative colitis."
+    },
+    {
+     "t": "Intravenous infliximab",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      30,
+      20
+     ],
+     "why": "This is rescue therapy for patients who do not respond to intravenous corticosteroids."
+    },
+    {
+     "t": "Oral mesalazine",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      20
+     ],
+     "why": "This can ease flares of ulcerative colitis, but a severe attack with systemic toxicity needs intravenous corticosteroids."
+    }
+   ],
+   "idea": "Corticosteroids should promptly follow findings of acute severe colitis, regardless of stool results."
+  },
+  {
+   "id": "ibd-sba-vte",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Complications",
+   "stem": "A 45-year-old man is admitted with acute severe ulcerative colitis and starts intravenous hydrocortisone. He passes fresh blood with each of his eight stools a day. His haemoglobin is stable and his platelet count and renal function are normal. He takes no anticoagulants.",
+   "task": "Which approach to preventing venous thromboembolism is most appropriate?",
+   "options": [
+    {
+     "t": "Low molecular weight heparin and compression stockings now",
+     "role": "key",
+     "rows": [
+      27,
+      26
+     ]
+    },
+    {
+     "t": "Compression stockings alone until the bleeding stops",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Rectal bleeding is not a contraindication to low molecular weight heparin, so both are advised."
+    },
+    {
+     "t": "Low molecular weight heparin once the steroids are stopped",
+     "role": "do not",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "The risk rises further in a flare and in hospital on steroids, so waiting leaves him unprotected."
+    },
+    {
+     "t": "Early walking alone while his platelet count is normal",
+     "role": "do not",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "Inflammatory bowel disease itself raises the risk, so drug and mechanical prophylaxis are advised."
+    },
+    {
+     "t": "Heparin only if a leg becomes swollen or painful",
+     "role": "do not",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "Prophylaxis is advised in advance because the risk is already raised."
+    }
+   ],
+   "idea": "Rectal bleeding is not a contraindication to low molecular weight heparin in a flare of inflammatory bowel disease."
+  },
+  {
+   "id": "ibd-sba-rescue",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Medicines, then surgery",
+   "stem": "A 36-year-old man with ulcerative colitis has had three days of intravenous hydrocortisone for an acute severe attack. He still passes ten bloody stools a day and his C-reactive protein is 68 mg/L. The attack began despite a year of azathioprine at full dose. Abdominal X-ray shows no dilatation. Tuberculosis and viral screens are negative.",
+   "task": "What is the most appropriate next treatment?",
+   "options": [
+    {
+     "t": "Infliximab",
+     "role": "key",
+     "rows": [
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "t": "Ciclosporin",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      32
+     ],
+     "why": "It is as effective in general, but should not be used for rescue after an inadequate response to a thiopurine such as azathioprine."
+    },
+    {
+     "t": "Metronidazole",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Antibiotics are not routinely recommended in acute severe ulcerative colitis."
+    },
+    {
+     "t": "Mesalazine",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      29
+     ],
+     "why": "It is an option for easing flares, but he needs rescue therapy after intravenous steroids have failed."
+    },
+    {
+     "t": "Codeine",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Opioid drugs can precipitate colonic dilatation in acute severe ulcerative colitis."
+    }
+   ],
+   "idea": "After steroids fail in acute severe ulcerative colitis, ciclosporin should not be the rescue therapy if a thiopurine had already failed."
+  },
+  {
+   "id": "ibd-sba-megacolon",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medicines, then surgery",
+   "stem": "A 52-year-old woman is on day two of intravenous hydrocortisone for acute severe ulcerative colitis. She becomes confused, with a pulse of 128 beats a minute, a temperature of 39.0 °C and a distended, tender abdomen. X-ray shows a transverse colon 8 cm wide. She is given intravenous fluids and antibiotics.",
+   "task": "What is the most appropriate definitive management?",
+   "options": [
+    {
+     "t": "Subtotal colectomy with end ileostomy",
+     "role": "key",
+     "rows": [
+      23,
+      33,
+      34
+     ]
+    },
+    {
+     "t": "Infliximab infusion on the ward",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      31,
+      23
+     ],
+     "why": "This is rescue therapy for steroid failure, and active sepsis is a contraindication; toxic megacolon usually needs immediate surgery."
+    },
+    {
+     "t": "Ciclosporin infusion on the ward",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      23
+     ],
+     "why": "This is an option when steroids fail without such a complication; toxic megacolon usually needs immediate surgery."
+    },
+    {
+     "t": "Complete colonoscopy to assess extent",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Complete colonoscopy raises the risk of perforation in acute severe ulcerative colitis."
+    },
+    {
+     "t": "Higher-dose steroids with daily X-rays",
+     "role": "do not",
+     "rows": [
+      23,
+      33
+     ],
+     "why": "Toxic megacolon is life-threatening and in most cases requires immediate surgery, not more medical treatment."
+    }
+   ],
+   "idea": "Toxic megacolon in acute severe ulcerative colitis requires immediate surgery in the majority of cases."
+  },
+  {
+   "id": "ibd-sba-scope",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 24-year-old man is admitted with ten days of bloody diarrhoea, a pulse of 104 beats a minute and a C-reactive protein of 90 mg/L. Acute severe ulcerative colitis is suspected. Stool samples have been sent and an abdominal X-ray shows no dilatation or free gas.",
+   "task": "Which investigation is most appropriate to confirm the diagnosis and assess severity?",
+   "options": [
+    {
+     "t": "Flexible sigmoidoscopy without bowel preparation",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Complete colonoscopy after bowel preparation",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      22
+     ],
+     "why": "It is used in suspected inflammatory bowel disease, but in an acute severe attack it raises the risk of perforation and adds no useful information."
+    },
+    {
+     "t": "Gastroscopy with duodenal biopsies",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      16
+     ],
+     "why": "This may help in suspected Crohn's disease; ulcerative colitis affects the colon, starting from the rectum."
+    },
+    {
+     "t": "Magnetic resonance enterography of the small bowel",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      16
+     ],
+     "why": "This may help in suspected Crohn's disease; ulcerative colitis affects the colon, where a scope allows biopsy."
+    },
+    {
+     "t": "Capsule endoscopy of the small bowel",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      16
+     ],
+     "why": "Camera tests can help in Crohn's disease of the small bowel; ulcerative colitis affects the colon, starting from the rectum."
+    }
+   ],
+   "idea": "In acute severe ulcerative colitis, unprepared flexible sigmoidoscopy confirms the diagnosis; complete colonoscopy is not advised."
+  },
+  {
+   "id": "ibd-sba-dilate",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Medicines, then surgery",
+   "stem": "A 31-year-old woman on day two of treatment for acute severe ulcerative colitis has a potassium of 2.9 mmol/L, a pulse of 104 beats a minute and streaks of fresh blood in every stool. Her drug chart lists hydrocortisone, dalteparin, codeine for cramps, sodium chloride infusion and potassium chloride infusion. Her abdomen is mildly distended.",
+   "task": "Which item on the chart should be stopped?",
+   "options": [
+    {
+     "t": "Codeine",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Dalteparin",
+     "role": "do not",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "Rectal bleeding is not a contraindication to low molecular weight heparin, and her risk of venous thromboembolism is raised."
+    },
+    {
+     "t": "Hydrocortisone",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Intravenous corticosteroids are the cornerstone of treatment for acute severe ulcerative colitis."
+    },
+    {
+     "t": "Potassium chloride",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Hypokalaemia can precipitate colonic dilatation, so leaving it uncorrected adds to the danger."
+    },
+    {
+     "t": "Sodium chloride",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Patients with acute severe ulcerative colitis tend to be hypovolaemic because of colonic losses."
+    }
+   ],
+   "idea": "Opioid drugs should be withdrawn in acute severe ulcerative colitis because they can precipitate colonic dilatation."
+  }
+ ]
+}

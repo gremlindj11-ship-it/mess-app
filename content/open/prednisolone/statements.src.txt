@@ -1,0 +1,31 @@
+# Prednisolone: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-prednisolone-about, pmc8209469, pmc10943326, pmc8979902, gov-steroids-csc, pmc8072923.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | mechanism | always | core | nhs-prednisolone-about | b2+b3.s1 | Prednisolone | is | a steroid, a type of medicine that helps reduce swelling and inflammation.
+1 | mechanism | always | core | pmc8209469 | b4.s6+b4.s8 | Glucocorticoids | bind | a receptor that moves to the nucleus and controls the expression of many genes, such as those for proinflammatory mediators.
+2 | indications | may | core | nhs-prednisolone-about | b4+b5+b6+b7+b8 | Prednisolone | can help with | inflammatory and autoimmune conditions, including asthma, COPD, allergies, lupus, rheumatoid arthritis, inflammatory bowel disease and atopic eczema.
+2p | indications | may | core | nhs-prednisolone-about | b9 | Prednisolone | can be used | to prevent rejection of a transplanted organ, or to help manage Addison's disease (primary adrenal insufficiency).
+3 | side effects | often | core | nhs-prednisolone-about | b28+b29+b30+b31+b32+b33+b34 | Common side effects of prednisolone | include | anxiety, irritability, a bigger appetite, weight gain, insomnia, headaches, nausea and indigestion.
+4 | side effects | sometimes | core | nhs-prednisolone-about | b39+b41 | Possible serious side effects of prednisolone | include | low mood, suicidal thoughts, and high moods (mania or hypomania).
+5p | side effects | may | core | pmc10943326 | b3.s3 | Chronic systemic corticosteroid therapy | can cause | weight gain, diabetes, adrenal suppression, osteoporosis, skin changes, cardiovascular complications, cataracts, glaucoma, peptic ulcer, myopathy and a greater tendency to infections.
+5p | side effects | may | core | nhs-prednisolone-about | b39+b42 | Prednisolone | can cause | Cushing's syndrome, with weight gain, a puffy face, muscle weakness, dizziness, and excessive hair growth or hair loss.
+6 | mechanism | always | core | pmc10943326 | b7.s2-s4 | Glucocorticoids | cause | high blood glucose, by inhibiting insulin secretion, increasing insulin resistance in peripheral tissues and stimulating gluconeogenesis in the liver.
+7p | mechanism | always | core | pmc10943326 | b37.s2-s4 | Glucocorticoids in excess | reduce | bone mass, by inhibiting bone formation, increasing bone resorption and reducing intestinal calcium absorption.
+7p | prevention | should | core | pmc8979902 | b229.s2 | Bone-protective treatment | should be started | at the same time as oral glucocorticoids, without waiting for bone density assessment, in anyone with a prior fragility fracture.
+7p | management | usually | core | pmc8979902 | b233.s1 | First-line drug options for bone protection during oral glucocorticoid therapy | are | oral bisphosphonates (alendronate or risedronate) or intravenous zoledronate.
+8 | side effects | often | core | pmc10943326 | b66.s1-s2 | Glaucoma and cataracts | are | the most frequent eye changes with chronic glucocorticoid use.
+8p,13p | monitoring | should | core | gov-steroids-csc | b1+b2 | People taking corticosteroids | should report | any blurred vision or other visual disturbance, and referral to an ophthalmologist should be considered.
+9 | cautions | may | core | nhs-prednisolone-about | b51.s1-s2+b52+b53+b54+b55+b56+b57 | Prednisolone | may not be suitable for | people with an untreated infection, heart failure, a recent heart attack, diabetes, epilepsy, past mental health problems or an allergy to a steroid.
+10p | cautions | may | core | nhs-prednisolone-about | b62.s1-s2 | Prednisolone | can be used in | pregnancy if needed, though it has occasionally been linked to problems in early pregnancy and may affect the baby's growth.
+10p | cautions | may | extension | nhs-prednisolone-about | b59 | Prednisolone | can be taken | while breastfeeding, after checking with a doctor first.
+11p | interactions | always | core | pmc10943326 | b64 | Glucocorticoids taken with non-steroidal anti-inflammatory drugs (NSAIDs) | increase | the risk of gastrointestinal ulcers and bleeding considerably.
+11p | prevention | should | core | pmc10943326 | b65.s1 | Everyone taking a glucocorticoid with an NSAID | should have | stomach protection, preferably with a proton pump inhibitor.
+12p | interactions | may | core | nhs-prednisolone-about | b65+b66+b67+b68+b69+b70 | Medicines that may not mix well with prednisolone | include | ibuprofen, aspirin, erythromycin, rifampicin, insulin, metformin and warfarin.
+12p | interactions | do not | extension | nhs-prednisolone-about | b72 | People taking prednisolone | should not eat | real liquorice, as it can increase the amount of the medicine in the body and the risk of side effects.
+13p | monitoring | must | core | pmc10943326 | b9.s1-s2 | People taking glucocorticoids | need | blood glucose monitoring and advice about the symptoms of diabetes, such as polyuria and polydipsia.
+18,14p | mechanism | always | core | pmc10943326 | b24.s2-s3 | Glucocorticoids in excess | suppress | corticotropin-releasing hormone and adrenocorticotropic hormone (ACTH), so the adrenal cortex atrophies and releases less cortisol.
+14p | cautions | do not | core | nhs-prednisolone-about | b26.s1-s2 | Prednisolone | should not be stopped | without talking to a doctor first, as stopping suddenly can cause withdrawal symptoms or make the condition worse.
+14p,16p | complications | may | core | pmc10943326 | b25.s2 | Abrupt glucocorticoid withdrawal or rapid tapering | may cause | symptoms of adrenal insufficiency: weakness (asthenia), fatigue, nausea, vomiting, diarrhoea, abdominal pain, fever, joint and muscle pain, and weight loss.
+15,16p | complications | may | core | pmc10943326 | b25.s2-s3 | Adrenal crisis after abrupt glucocorticoid withdrawal | may cause | hypotension, lethargy, a reduced level of consciousness, seizures, hypoglycaemia and coma.
+17 | management | should | core | pmc8072923 | b31.s1-s2 | People with glucocorticoid-induced adrenal insufficiency | should increase | their glucocorticoid dose during illness, and be given it by injection if vomiting persists.

@@ -1,0 +1,267 @@
+{
+ "topic": "Malaria",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "malaria-sba-negfilm",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Blood films",
+   "stem": "A 34-year-old man has had fevers, sweats and headache for 3 days. He came back from visiting family in Ghana 2 weeks ago and took no tablets. He is alert, with a temperature of 38.9°C and no rash. The first blood film shows no parasites.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Repeat the blood films and look for other causes",
+     "role": "key",
+     "rows": [
+      20,
+      17,
+      15
+     ]
+    },
+    {
+     "t": "Rule out malaria and treat as influenza",
+     "role": "do not",
+     "rows": [
+      20,
+      15
+     ],
+     "why": "A single negative film does not exclude malaria."
+    },
+    {
+     "t": "Take the next film at his next fever spike",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Waiting for a fever spike is unnecessary and delays the diagnosis."
+    },
+    {
+     "t": "Use a rapid test in place of further films",
+     "role": "do not",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "Rapid tests are used alongside films; they do not replace microscopy."
+    },
+    {
+     "t": "Start primaquine and review him in clinic",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "Primaquine prevents relapse of vivax and ovale malaria once diagnosed, and needs a G6PD test first."
+    }
+   ],
+   "idea": "One negative blood film does not exclude malaria, so films should be repeated while other diagnoses are considered."
+  },
+  {
+   "id": "malaria-sba-severe",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 52-year-old woman is brought to the emergency department 10 days after a trip to Nigeria. She is confused and jaundiced, and has passed little urine today. Blood pressure is 104/62 mmHg. The blood film shows Plasmodium falciparum.",
+   "task": "What is the most appropriate treatment to start now?",
+   "options": [
+    {
+     "t": "Artesunate",
+     "role": "key",
+     "rows": [
+      24,
+      13
+     ]
+    },
+    {
+     "t": "Aciclovir",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This treats herpes encephalitis, a main alternative in coma; here the film confirms severe malaria."
+    },
+    {
+     "t": "Primaquine",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Primaquine is used to prevent relapse of vivax and ovale malaria, not to treat severe falciparum malaria."
+    },
+    {
+     "t": "Artemether with lumefantrine",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      13
+     ],
+     "why": "Artemisinin-based combinations are for uncomplicated malaria; confusion and renal impairment make this severe."
+    },
+    {
+     "t": "Rapid high-volume saline",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Aggressive fluid management has proved harmful in severe malaria."
+    }
+   ],
+   "idea": "When malaria is severe, artesunate should start as soon as possible."
+  },
+  {
+   "id": "malaria-sba-g6pd",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Relapse and prevention",
+   "stem": "A 28-year-old man has recovered from an acute attack of Plasmodium vivax malaria caught in India. The team plans a course of primaquine so that the infection does not come back. He takes no other medicines.",
+   "task": "Which test should be done before he starts primaquine?",
+   "options": [
+    {
+     "t": "G6PD activity",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Blood glucose",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Glucose is watched closely during severe malaria; it does not make primaquine safe."
+    },
+    {
+     "t": "Creatinine clearance",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Renal impairment is a feature of severe falciparum malaria; the known danger of primaquine is haemolysis."
+    },
+    {
+     "t": "Rapid malaria antigen",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This helps diagnose malaria alongside films; it does not predict harm from primaquine."
+    },
+    {
+     "t": "Haemoglobin electrophoresis",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "The known danger is haemolysis in G6PD deficiency, an enzyme problem that this test does not measure."
+    }
+   ],
+   "idea": "Primaquine causes haemolysis in people with G6PD deficiency, so this must be tested for first."
+  },
+  {
+   "id": "malaria-sba-count",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why falciparum can kill",
+   "stem": "A 45-year-old man with Plasmodium falciparum malaria is deeply unconscious with a high lactate. The parasite count on his blood film is lower than the team expected for someone so ill.",
+   "task": "What best explains the low count?",
+   "options": [
+    {
+     "t": "Infected cells are held in small vessels",
+     "role": "key",
+     "rows": [
+      10,
+      9
+     ]
+    },
+    {
+     "t": "Parasites are dormant in the liver",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Dormant liver forms cause relapses of vivax and ovale malaria, not falciparum coma."
+    },
+    {
+     "t": "Parasites are held in the placenta",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This can hide malaria in pregnancy; it does not apply to this patient."
+    },
+    {
+     "t": "Immunity from childhood exposure",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Immunity is lost after leaving a high-risk country, and he is severely ill."
+    },
+    {
+     "t": "Blood was taken between fever spikes",
+     "role": "do not",
+     "rows": [
+      19,
+      10
+     ],
+     "why": "The timing of fever does not matter for the film; sequestration does."
+    }
+   ],
+   "idea": "In falciparum malaria, films show only circulating parasites and underestimate the total because infected cells are sequestered."
+  },
+  {
+   "id": "malaria-sba-glucose",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 39-year-old woman with severe falciparum malaria was improving on intravenous artesunate. Four hours later she becomes sweaty, agitated and then drowsy. Her temperature is 37.4°C, blood pressure 118/70 mmHg and oxygen saturation 97% on air.",
+   "task": "Which bedside test is most urgent?",
+   "options": [
+    {
+     "t": "Blood glucose",
+     "role": "key",
+     "rows": [
+      25,
+      13
+     ]
+    },
+    {
+     "t": "Rapid malaria test",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This helps make the diagnosis alongside films; it would not explain a sudden change."
+    },
+    {
+     "t": "Urine dipstick for blood",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Haemoglobinuria can occur in severe malaria, but it would not explain sudden sweating and drowsiness."
+    },
+    {
+     "t": "Capillary haemoglobin",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Low haemoglobin is a feature of severe malaria, but it does not fit this sudden picture as well."
+    },
+    {
+     "t": "G6PD screen",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This is needed before primaquine; it does not explain her sudden change."
+    }
+   ],
+   "idea": "In severe malaria, blood glucose should be tested frequently and hypoglycaemia treated promptly."
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "topic": "Lyme disease",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "lyme-disease-sba-rash",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When to test, and when not to",
+   "stem": "A 42-year-old woman has a round red rash on her thigh that has grown over 9 days and is now 12 cm across, with a paler centre. It is not itchy. She went camping in the New Forest 3 weeks ago and does not remember a bite. She is well and is not pregnant.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Start doxycycline now",
+     "role": "key",
+     "rows": [
+      17,
+      23,
+      6
+     ]
+    },
+    {
+     "t": "Test for borrelia antibodies first",
+     "role": "do not",
+     "rows": [
+      17,
+      20
+     ],
+     "why": "This rash needs no blood test, and an early test can be negative."
+    },
+    {
+     "t": "Start clotrimazole cream",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      6
+     ],
+     "why": "This treats ringworm, which is usually scaly and itchy and grows more slowly."
+    },
+    {
+     "t": "Reassure her, as she had no bite",
+     "role": "do not",
+     "rows": [
+      6,
+      17
+     ],
+     "why": "The rash is diagnostic even when no bite is remembered."
+    },
+    {
+     "t": "Wait to see if the rash fades",
+     "role": "do not",
+     "rows": [
+      15,
+      22
+     ],
+     "why": "A bite reaction fades in time, but this rash is spreading, and early treatment works better."
+    }
+   ],
+   "idea": "Erythema migrans is diagnostic of Lyme disease and should be treated straight away without a blood test."
+  },
+  {
+   "id": "lyme-disease-sba-bite",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat, and remove ticks early",
+   "stem": "A 35-year-old man finds a tick on his calf after a walk in the Scottish Highlands this afternoon. He removes it whole with a tick tool. The skin shows a 5 mm red mark. He feels well and asks if he needs treatment.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Advice to return if a rash spreads",
+     "role": "key",
+     "rows": [
+      15,
+      27
+     ]
+    },
+    {
+     "t": "A single dose of doxycycline",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "In Europe, doxycycline is not recommended to prevent infection after a bite."
+    },
+    {
+     "t": "A full course of amoxicillin",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      15
+     ],
+     "why": "Antibiotics treat Lyme disease; a small mark on the first day is a common bite reaction."
+    },
+    {
+     "t": "Borrelia antibody test today",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Antibodies take time to rise, so a test today cannot show infection."
+    },
+    {
+     "t": "Laboratory testing of the tick",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "A tick can carry the bacteria without passing them on, so the result would not guide care."
+    }
+   ],
+   "idea": "After a tick bite in a well person, the tick is removed and antibiotics are kept for signs of Lyme disease."
+  },
+  {
+   "id": "lyme-disease-sba-negative",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to test, and when not to",
+   "stem": "A 50-year-old forester has had fever, headache and aching joints for 12 days. He has often removed ticks from his legs this month but has seen no rash. A borrelia antibody test taken today is negative. Tests for other infections are normal.",
+   "task": "How should the antibody result be interpreted?",
+   "options": [
+    {
+     "t": "Lyme disease is still possible",
+     "role": "key",
+     "rows": [
+      20,
+      9
+     ]
+    },
+    {
+     "t": "Lyme disease is excluded",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Antibodies take time to rise, so an early test can be negative."
+    },
+    {
+     "t": "The lack of a rash rules it out",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Early Lyme disease may cause a flu-like illness without a rash."
+    },
+    {
+     "t": "He has had Lyme disease and is cured",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Antibodies may stay raised for years after infection, and they cannot show cure."
+    },
+    {
+     "t": "An immunoblot is needed to confirm it",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "The immunoblot confirms a positive screening test, not a negative one."
+    }
+   ],
+   "idea": "An early negative antibody test does not exclude Lyme disease and may need repeating."
+  },
+  {
+   "id": "lyme-disease-sba-palsy",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When there is no rash",
+   "stem": "A 38-year-old woman cannot close her right eye or raise her right eyebrow since yesterday. For 2 weeks she has had burning pain between her shoulder blades that wakes her at night. Six weeks ago she had a spreading round rash on her back after a walking holiday. Her ears are normal.",
+   "task": "What is the most likely cause of her facial weakness?",
+   "options": [
+    {
+     "t": "Lyme disease",
+     "role": "key",
+     "rows": [
+      10,
+      16,
+      11
+     ]
+    },
+    {
+     "t": "Bell's palsy of no known cause",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "It looks the same, but the earlier rash and night-time nerve root pain point to Lyme disease."
+    },
+    {
+     "t": "Ramsay Hunt syndrome",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "It causes facial palsy with ear pain and blisters, and her ears are normal."
+    },
+    {
+     "t": "Ischaemic stroke",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "It usually spares the forehead, and does not explain the rash."
+    },
+    {
+     "t": "Parotid tumour",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "It causes slowly worsening weakness, usually with a lump."
+    }
+   ],
+   "idea": "Facial palsy after a spreading round rash, with nerve root pain, suggests Lyme disease."
+  },
+  {
+   "id": "lyme-disease-sba-cure",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "When to test, and when not to",
+   "stem": "A 47-year-old man had erythema migrans treated with doxycycline 8 months ago. The rash cleared and he feels well. At a private clinic his borrelia IgG test is positive, and he is worried that treatment has failed.",
+   "task": "Which explanation is correct?",
+   "options": [
+    {
+     "t": "Antibodies may stay raised for years after cure",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "The bacteria have become resistant to doxycycline",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "He is well, and a positive antibody test does not show resistance."
+    },
+    {
+     "t": "The bacteria are now growing in his joints",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      4
+     ],
+     "why": "This can happen in untreated disease, but he has no joint symptoms."
+    },
+    {
+     "t": "He must have been bitten again since treatment",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This is possible, but he has no new rash or symptoms, and antibodies often persist."
+    },
+    {
+     "t": "The first course of treatment was too short",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "Antibody tests are not suitable for judging treatment."
+    }
+   ],
+   "idea": "Antibody tests are not suitable for following treatment, because antibodies may stay raised for years."
+  }
+ ]
+}
