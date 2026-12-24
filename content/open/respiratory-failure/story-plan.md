@@ -10,7 +10,7 @@ Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilo
 4. **Mixed up with.** Failure of oxygenation and failure to clear carbon dioxide (26, 27).
 5. **Often got wrong.** No source says what students get wrong. Oximetry used alone delaying a diagnosis (38) is the nearest.
 6. **Arbitrary lists.** The patients whose carbon dioxide rises on high-concentration oxygen (30).
-7. **Pictures or tables.** The effort and injury table (15), kept from the first version.
+7. **Pictures or tables.** The table on large tidal volumes (15), reworded from the first version.
 8. **Not told by the agreed rows.** Blood gas cut-offs, saturation targets, when to use ventilatory support, signs (39 and 44) and opioids (33, 34, 42, 43).
 9. **Which teaching moves, and why?** Cause first in step 1: two jobs explain why one test cannot cover both (2).
 
