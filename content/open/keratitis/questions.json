@@ -1,0 +1,278 @@
+{
+ "topic": "Keratitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "kerat-sba-empirical",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First treatment",
+   "stem": "A 24-year-old student who sleeps in contact lenses has had a painful, red right eye with blurred vision since yesterday. The cornea has a white infiltrate with an overlying epithelial defect that stains in a round patch. An ophthalmologist has taken corneal scrapes; no organism is known yet.",
+   "task": "What is the most appropriate initial treatment?",
+   "options": [
+    {
+     "t": "Fluoroquinolone eye drops",
+     "role": "key",
+     "rows": [
+      24,
+      23,
+      5
+     ]
+    },
+    {
+     "t": "Corticosteroid eye drops",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Steroids are not recommended while the cause is unknown, because of the risk of atypical organisms."
+    },
+    {
+     "t": "Chlorhexidine and propamidine eye drops",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      3
+     ],
+     "why": "This is for Acanthamoeba keratitis; bacteria are the most common cause and need covering first."
+    },
+    {
+     "t": "Topical anaesthetic eye drops",
+     "role": "do not",
+     "rows": [
+      17,
+      11
+     ],
+     "why": "Pain relief from anaesthetic drops helps the examination; it does not treat the infection."
+    },
+    {
+     "t": "Oral antiviral tablets",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      12
+     ],
+     "why": "Oral antivirals are used in viral keratitis; a round infiltrate without branching staining suggests a bacterial cause."
+    }
+   ],
+   "idea": "For microbial keratitis, many UK trusts choose a fluoroquinolone alone because of its broad-spectrum cover."
+  },
+  {
+   "id": "kerat-sba-scrape",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Samples",
+   "stem": "A 35-year-old woman who wears contact lenses has a painful red eye, photophobia and a central corneal ulcer with an infiltrate. She has used no drops. She has not been swimming, and the staining does not branch.",
+   "task": "Which test is most appropriate before treatment starts?",
+   "options": [
+    {
+     "t": "Corneal scrape for smear and culture",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Culture of the contact lens case alone",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      18
+     ],
+     "why": "The lens, case and solution are worth culturing, but as well as the corneal scrape, not in its place."
+    },
+    {
+     "t": "Confocal microscopy of the cornea",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      18
+     ],
+     "why": "This helps to find atypical organisms in keratitis that is getting worse; this is a new presentation."
+    },
+    {
+     "t": "Viral PCR on a corneal sample",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      12
+     ],
+     "why": "PCR suits suspected viral or Acanthamoeba disease; there is no branching staining or water exposure."
+    },
+    {
+     "t": "Repeat examination after an anaesthetic drop",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "Relief with anaesthetic only hints at a superficial source; it does not identify the organism."
+    }
+   ],
+   "idea": "Corneal scraping for smears and cultures remains the gold standard for diagnosing infectious keratitis."
+  },
+  {
+   "id": "kerat-sba-acanth",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Why contact lenses matter",
+   "stem": "A 29-year-old man who swims and showers in his contact lenses has had increasing pain, redness and photophobia in one eye for 3 weeks. Levofloxacin drops for 10 days have not helped. Bacterial and fungal cultures of a corneal scrape are negative, and staining does not branch.",
+   "task": "Which organism is the most likely cause?",
+   "options": [
+    {
+     "t": "Acanthamoeba",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Pseudomonas aeruginosa",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      24
+     ],
+     "why": "This is the leading cause in contact lens wearers, but it is expected to grow on culture and respond to a fluoroquinolone."
+    },
+    {
+     "t": "Herpes simplex virus",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "This can cause keratitis, but a branching pattern on staining is the clue, and he has none."
+    },
+    {
+     "t": "A filamentous fungus",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      3
+     ],
+     "why": "Fungi predominate in developing countries; his fungal culture is negative and water exposure points elsewhere."
+    },
+    {
+     "t": "A Staphylococcus species",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      24
+     ],
+     "why": "These are commonly reported causes, but his bacterial culture is negative and a broad-spectrum fluoroquinolone has not helped."
+    }
+   ],
+   "idea": "Exposing contact lenses to water while showering or swimming increases the risk of Acanthamoeba keratitis."
+  },
+  {
+   "id": "kerat-sba-dendrite",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Steroids and what can go wrong",
+   "stem": "A 41-year-old man has a sore, watery, red left eye with mild photophobia. He does not wear contact lenses. Fluorescein staining shows a branching epithelial defect. The surgery has steroid drops, antibiotic drops and anaesthetic drops available.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Refer to ophthalmology and withhold steroid drops",
+     "role": "key",
+     "rows": [
+      12,
+      27
+     ]
+    },
+    {
+     "t": "Start steroid drops and refer if no better",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Topical steroids are contraindicated in the initial management of epithelial viral keratitis."
+    },
+    {
+     "t": "Start fluoroquinolone drops and discharge",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      12
+     ],
+     "why": "This is for bacterial keratitis; branching staining raises concern for herpetic disease and warrants referral."
+    },
+    {
+     "t": "Start chlorhexidine and propamidine drops",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      12
+     ],
+     "why": "This treats Acanthamoeba keratitis; he has no contact lens or water exposure."
+    },
+    {
+     "t": "Supply anaesthetic drops and discharge",
+     "role": "do not",
+     "rows": [
+      17,
+      12
+     ],
+     "why": "Relief from an anaesthetic drop does not treat the cause, and this pattern warrants referral."
+    }
+   ],
+   "idea": "A branching pattern on fluorescein staining raises concern for herpetic disease and warrants referral; steroid drops are contraindicated at first in epithelial viral keratitis."
+  },
+  {
+   "id": "kerat-sba-negculture",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Samples",
+   "stem": "A 50-year-old woman with a contact lens-related corneal ulcer was given antibiotic drops by an out-of-hours service. Two days later, an eye unit takes a scrape. The smear shows Gram-negative rods, but nothing grows on culture.",
+   "task": "What best explains the negative culture?",
+   "options": [
+    {
+     "t": "Treatment started before sampling",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Infection with a filamentous fungus",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      3
+     ],
+     "why": "Fungi can cause keratitis, but the smear shows Gram-negative rods."
+    },
+    {
+     "t": "Infection with Acanthamoeba",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      20
+     ],
+     "why": "Acanthamoeba is linked to water exposure and is not a Gram-negative rod."
+    },
+    {
+     "t": "Infection with herpes simplex virus",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "Herpes simplex can cause keratitis, but it would not appear as Gram-negative rods."
+    },
+    {
+     "t": "An abrasion with no infection present",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      11
+     ],
+     "why": "An uncomplicated abrasion has no infiltrate; she has an ulcer with bacteria on the smear."
+    }
+   ],
+   "idea": "Topical antimicrobial treatment before corneal cultures are taken is a likely reason for a low culture-positive rate."
+  }
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "topic": "Necrotising enterocolitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "nec-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A baby born at 27 weeks is now 3 weeks old and on increasing formula feeds. Today she has large milky aspirates, a swollen abdomen and blood in her stool. She is tachycardic with a normal blood pressure. X-ray shows gas within the bowel wall and no free gas. Cultures have been taken.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Stop feeds, decompress the stomach and give antibiotics",
+     "role": "key",
+     "rows": [
+      19,
+      20,
+      16
+     ]
+    },
+    {
+     "t": "Change to a cow's milk-free formula and observe",
+     "role": "do not",
+     "rows": [
+      19,
+      6
+     ],
+     "why": "Her signs and X-ray show necrotising enterocolitis, so the bowel needs rest."
+    },
+    {
+     "t": "Urgent laparotomy to remove dead bowel",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "Surgery is mainly for perforation, and there is no free gas."
+    },
+    {
+     "t": "Halve the feed volume and give an acid suppressant",
+     "role": "do not",
+     "rows": [
+      19,
+      10
+     ],
+     "why": "Feeds should stop, and acid-suppressing drugs are linked with more disease."
+    },
+    {
+     "t": "Give antenatal-type steroids to mature the bowel",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Corticosteroids before birth lower the risk; they do not treat the disease."
+    }
+   ],
+   "idea": "Management of necrotising enterocolitis is largely bowel rest, stomach decompression, broad-spectrum antibiotics and watching for free gas in the abdomen."
+  },
+  {
+   "id": "nec-sba-perf",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 2-week-old boy born at 26 weeks is being treated for necrotising enterocolitis with bowel rest, gastric drainage and antibiotics. His abdomen is now tense and discoloured and his blood pressure is falling. A repeat X-ray shows free gas under the diaphragm.",
+   "task": "What is the most appropriate next step alongside resuscitation?",
+   "options": [
+    {
+     "t": "Urgent surgical review for operation",
+     "role": "key",
+     "rows": [
+      21,
+      22,
+      15
+     ]
+    },
+    {
+     "t": "A broader antibiotic and repeat X-ray in a day",
+     "role": "do not",
+     "rows": [
+      21,
+      19
+     ],
+     "why": "Free gas means perforation, which is the most accepted reason for surgery."
+    },
+    {
+     "t": "Contrast enema to find the leak",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "The X-ray already shows free gas, and this would delay surgery."
+    },
+    {
+     "t": "Restart small feeds of donor milk",
+     "role": "do not",
+     "rows": [
+      25,
+      19
+     ],
+     "why": "Donor milk helps prevention; a perforated bowel needs rest and surgery."
+    },
+    {
+     "t": "Lumbar puncture for neonatal sepsis",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      11
+     ],
+     "why": "Sepsis signs are part of the disease, and the perforation needs treatment first."
+    }
+   ],
+   "idea": "The most accepted reason for surgery in necrotising enterocolitis is free gas in the abdomen from bowel perforation."
+  },
+  {
+   "id": "nec-sba-xray",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "X-ray and blood tests",
+   "stem": "A 10-day-old girl born at 29 weeks stops tolerating feeds. Her abdomen is distended and there is blood in her stool. Her platelet count is low.",
+   "task": "Which abdominal X-ray finding would be most characteristic of the likely diagnosis?",
+   "options": [
+    {
+     "t": "Gas within the bowel wall",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Double bubble of gas",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      11
+     ],
+     "why": "This suggests duodenal blockage, which would not explain blood and new feed intolerance."
+    },
+    {
+     "t": "Target sign over the liver",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This suggests intussusception, not disease of the preterm bowel."
+    },
+    {
+     "t": "Absent gas in the rectum",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This suggests a blockage lower down, and it is not the characteristic finding."
+    },
+    {
+     "t": "Calcified specks in the abdomen",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      5
+     ],
+     "why": "This suggests a perforation before birth; she became ill after starting feeds."
+    }
+   ],
+   "idea": "The characteristic X-ray finding of necrotising enterocolitis is pneumatosis intestinalis, gas within the bowel wall."
+  },
+  {
+   "id": "nec-sba-prev",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Preventing it",
+   "stem": "A boy is born at 28 weeks. His mother is very unwell in intensive care and cannot express milk. He is stable and ready to start milk feeds.",
+   "task": "Which feed would best lower his risk of necrotising enterocolitis?",
+   "options": [
+    {
+     "t": "Pasteurised donor human milk",
+     "role": "key",
+     "rows": [
+      25,
+      24
+     ]
+    },
+    {
+     "t": "Preterm formula",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      25
+     ],
+     "why": "Formula feeding is a major factor in this disease."
+    },
+    {
+     "t": "Soya-based formula",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      25
+     ],
+     "why": "This is still formula and lacks the protection of human milk."
+    },
+    {
+     "t": "Hydrolysed formula",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      24
+     ],
+     "why": "Donor human milk should be used when mother's own milk is unavailable."
+    },
+    {
+     "t": "Glucose water by tube",
+     "role": "do not",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "Human milk is the protective feed, and this would not nourish him."
+    }
+   ],
+   "idea": "If mother's own milk is unavailable, preterm infants should have donor human milk, which reduces the risk compared with formula."
+  },
+  {
+   "id": "nec-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "An immature bowel is injured",
+   "stem": "A baby born at 25 weeks develops necrotising enterocolitis after starting feeds. His twin brother is well. The parents ask why very early babies are at risk.",
+   "task": "Which feature of the preterm bowel best explains this risk?",
+   "options": [
+    {
+     "t": "It is highly permeable and moves poorly",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "It secretes too much gastric acid",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      10
+     ],
+     "why": "The preterm gut has low acid secretion."
+    },
+    {
+     "t": "It has an overactive peristaltic reflex",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Peristalsis is poor in the preterm bowel."
+    },
+    {
+     "t": "It makes excess digestive enzymes",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Secretion of digestive enzymes is low."
+    },
+    {
+     "t": "It lacks nerve cells in the lower part",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "This is a different bowel disease, not a feature of prematurity."
+    }
+   ],
+   "idea": "In necrotising enterocolitis the preterm bowel is vulnerable because it has poor peristalsis, high permeability and low secretion of gastric acid and digestive enzymes."
+  }
+ ]
+}

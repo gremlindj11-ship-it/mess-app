@@ -1,0 +1,210 @@
+{
+ "topic": "Clopidogrel",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "clop-sba-ppi",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 63-year-old man takes aspirin and clopidogrel after a recent coronary stent. He has started taking omeprazole, bought from a pharmacy, for heartburn. He needs a medicine to protect his stomach.",
+   "task": "What is the most appropriate change?",
+   "options": [
+    {
+     "t": "Change omeprazole to another suitable proton pump inhibitor",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Change omeprazole to esomeprazole",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Esomeprazole with clopidogrel is discouraged too."
+    },
+    {
+     "t": "Take omeprazole at night and clopidogrel in the morning",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Separating the doses does not prevent the reduced effect on platelets."
+    },
+    {
+     "t": "Stop clopidogrel and continue omeprazole",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Stopping early after a recent stent is the strongest predictor of stent thrombosis."
+    },
+    {
+     "t": "Take ibuprofen in place of aspirin",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Clopidogrel may not mix well with NSAIDs such as ibuprofen."
+    }
+   ],
+   "idea": "Omeprazole and esomeprazole are discouraged with clopidogrel unless essential; other proton pump inhibitors should be considered."
+  },
+  {
+   "id": "clop-sba-variant",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 58-year-old woman has a clot in her coronary stent three weeks after it was placed. She has taken aspirin and clopidogrel every day. She takes no other medicines and does not drink grapefruit juice.",
+   "task": "Which of these best explains why clopidogrel protected her poorly?",
+   "options": [
+    {
+     "t": "A loss-of-function CYP2C19 variant",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Omeprazole blocking CYP2C19",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This can weaken clopidogrel, but she takes no other medicines."
+    },
+    {
+     "t": "Grapefruit juice reducing its effect",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This can happen, but she does not drink it."
+    },
+    {
+     "t": "Stopping clopidogrel too early",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This strongly predicts stent thrombosis, but she has taken it every day."
+    },
+    {
+     "t": "Clopidogrel binding only briefly to platelets",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Once activated, clopidogrel binds irreversibly to the P2Y12 receptor."
+    }
+   ],
+   "idea": "CYP2C19 is the main enzyme that activates clopidogrel; loss-of-function variants raise the risk of stent thrombosis."
+  },
+  {
+   "id": "clop-sba-dental",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Stopping safely",
+   "stem": "A 70-year-old woman had a coronary stent six weeks ago and takes aspirin and clopidogrel. She has booked a tooth extraction and is worried about bleeding. She telephones her GP surgery for advice.",
+   "task": "What is the best advice about clopidogrel?",
+   "options": [
+    {
+     "t": "Keep taking it unless her doctor or dentist advises a pause",
+     "role": "key",
+     "rows": [
+      21,
+      23
+     ]
+    },
+    {
+     "t": "Stop it herself a few days before the extraction",
+     "role": "do not",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "It may need to be paused, but only on the advice of a doctor or dentist."
+    },
+    {
+     "t": "Stop it for good, as the stent is now in place",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Stopping early after a recent stent strongly predicts stent thrombosis."
+    },
+    {
+     "t": "Swap it for ibuprofen until the gum has healed",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "NSAIDs may not mix well with clopidogrel and do not replace it."
+    },
+    {
+     "t": "Drink grapefruit juice to weaken it before the extraction",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Grapefruit juice should not be drunk with clopidogrel."
+    }
+   ],
+   "idea": "People should not stop clopidogrel without advice, because the risk of heart attack or stroke may rise."
+  },
+  {
+   "id": "clop-sba-stroke",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 66-year-old man had an ischaemic stroke four months ago. He does not have atrial fibrillation and has no bleeding history. He feels well and asks which antiplatelet treatment he should stay on.",
+   "task": "Which is the most suitable long-term treatment?",
+   "options": [
+    {
+     "t": "Clopidogrel alone",
+     "role": "key",
+     "rows": [
+      5,
+      6
+     ]
+    },
+    {
+     "t": "Ticagrelor alone",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Ticagrelor is not approved for preventing further strokes."
+    },
+    {
+     "t": "Aspirin with clopidogrel",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "This combination is for short-term treatment, not long-term stroke prevention."
+    },
+    {
+     "t": "Clopidogrel with regular ibuprofen",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Clopidogrel may not mix well with NSAIDs."
+    },
+    {
+     "t": "No treatment, because he feels well",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Clopidogrel should not be stopped without medical advice, even if he feels well."
+    }
+   ],
+   "idea": "Clopidogrel may be used to help prevent clots after a stroke."
+  }
+ ]
+}

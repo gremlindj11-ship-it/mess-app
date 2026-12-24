@@ -1,0 +1,274 @@
+{
+ "topic": "Acromegaly",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "acro-sba-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "IGF-I first",
+   "stem": "A 47-year-old man has needed larger shoes and had his wedding ring cut off in the past three years. He has sweating, headaches and snoring. His jaw is prominent and his tongue is large. Blood pressure is 158/94 mmHg.",
+   "task": "What is the most appropriate first blood test?",
+   "options": [
+    {
+     "t": "Insulin-like growth factor I",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Random growth hormone",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This is not required for diagnosis, although it may help to predict outcome."
+    },
+    {
+     "t": "Oral glucose tolerance test",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This might help when the first results are equivocal."
+    },
+    {
+     "t": "Fasting plasma glucose",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      13
+     ],
+     "why": "This looks for diabetes, a complication, and does not confirm the diagnosis."
+    },
+    {
+     "t": "Thyroid function tests",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      7
+     ],
+     "why": "With his typical features, another hormone test confirms the diagnosis."
+    }
+   ],
+   "idea": "With typical features of acromegaly, an IGF-I clearly above the normal range for age confirms the diagnosis."
+  },
+  {
+   "id": "acro-sba-mx",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Operate, then medicines or radiotherapy",
+   "stem": "A 39-year-old woman has acromegaly with a raised IGF-I. MRI shows a 9 mm pituitary adenoma confined to the sella. Visual fields are full, and she is otherwise fit for an anaesthetic.",
+   "task": "What is the most appropriate first-line treatment?",
+   "options": [
+    {
+     "t": "Transsphenoidal surgery",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Pituitary radiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      18,
+      23
+     ],
+     "why": "This can lower growth hormone, but surgery comes first for an operable tumour."
+    },
+    {
+     "t": "Long-acting octreotide",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      18
+     ],
+     "why": "This is a first-line medicine, but surgery comes first for an operable tumour."
+    },
+    {
+     "t": "Pegvisomant injections",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      18
+     ],
+     "why": "This can normalise IGF-I, but surgery comes first for an operable tumour."
+    },
+    {
+     "t": "Observation with yearly scans",
+     "role": "do not",
+     "rows": [
+      29,
+      18
+     ],
+     "why": "Complications are fewer when the disease is controlled, so it should be treated."
+    }
+   ],
+   "idea": "Surgery should be the first-line treatment for acromegaly when the tumour is operable."
+  },
+  {
+   "id": "acro-sba-eq",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "IGF-I first",
+   "stem": "A 56-year-old man has slowly enlarging hands and new joint pain. His IGF-I is borderline for his age, and a repeat with the same assay is also borderline.",
+   "task": "Which test might help to clarify the diagnosis?",
+   "options": [
+    {
+     "t": "Growth hormone during a glucose load",
+     "role": "key",
+     "rows": [
+      15,
+      16
+     ]
+    },
+    {
+     "t": "Growth hormone at a random time",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "A random level is not required for diagnosis."
+    },
+    {
+     "t": "Colonoscopy with biopsies",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This looks for bowel polyps, a complication, once the disease is known."
+    },
+    {
+     "t": "Overnight sleep study",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This looks for sleep apnoea, which is common in active disease."
+    },
+    {
+     "t": "Pituitary biopsy through the nose",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      15
+     ],
+     "why": "The route through the nose is for removing the adenoma; the diagnosis is still in doubt."
+    }
+   ],
+   "idea": "When IGF-I is equivocal, an oral glucose tolerance test might help: in acromegaly, growth hormone fails to suppress."
+  },
+  {
+   "id": "acro-sba-dm",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The complications to look for",
+   "stem": "A 50-year-old woman with newly diagnosed acromegaly has an HbA1c of 61 mmol/mol. Her body mass index is 24 kg/m². She has no family history of diabetes.",
+   "task": "What best explains her raised blood glucose?",
+   "options": [
+    {
+     "t": "Increased insulin resistance",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Pituitary pressure on the brain",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      25
+     ],
+     "why": "Pressure from the tumour may cause headache and visual impairment."
+    },
+    {
+     "t": "Loss of insulin-producing cells",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "The main mechanism is a poor response to insulin."
+    },
+    {
+     "t": "Reduced breakdown of body fat",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Breakdown of fat is excessive in this condition."
+    },
+    {
+     "t": "Low growth hormone levels",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "Growth hormone is produced in excess."
+    }
+   ],
+   "idea": "Diabetes in acromegaly results mainly from increased insulin resistance."
+  },
+  {
+   "id": "acro-sba-col",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The complications to look for",
+   "stem": "A 53-year-old man had successful pituitary surgery for acromegaly last year. He feels well and his blood pressure is controlled. He asks whether he needs any checks on other parts of his body.",
+   "task": "Which investigation should be part of his health checks?",
+   "options": [
+    {
+     "t": "Colonoscopy",
+     "role": "key",
+     "rows": [
+      28,
+      24
+     ]
+    },
+    {
+     "t": "CT of the kidneys",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      28
+     ],
+     "why": "The conditions to check for are diabetes, hypertension, heart disease and bowel polyps."
+    },
+    {
+     "t": "Bone marrow biopsy",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      28
+     ],
+     "why": "The conditions to check for are diabetes, hypertension, heart disease and bowel polyps."
+    },
+    {
+     "t": "Upper GI endoscopy",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      28
+     ],
+     "why": "The polyps linked to this condition are in the bowel."
+    },
+    {
+     "t": "Lung function tests",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      28
+     ],
+     "why": "The conditions to check for are diabetes, hypertension, heart disease and bowel polyps."
+    }
+   ],
+   "idea": "People with acromegaly have regular health checks, including colonoscopy to look for bowel polyps."
+  }
+ ]
+}

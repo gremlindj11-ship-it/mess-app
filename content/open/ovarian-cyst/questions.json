@@ -1,0 +1,272 @@
+{
+ "topic": "Ovarian cyst",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ovc-sba-wait",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Wait, or operate",
+   "stem": "A 26-year-old woman has a pelvic scan for mild, intermittent bloating. It shows a 3.5 cm thin-walled cyst with clear contents on the right ovary, with no solid areas or free fluid. Her periods are regular and she is pain-free today. A pregnancy test is negative.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Watchful waiting with a repeat scan if needed",
+     "role": "key",
+     "rows": [
+      21,
+      3,
+      5
+     ]
+    },
+    {
+     "t": "A combined oral contraceptive to shrink the cyst",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "This does not affect whether functional cysts resolve."
+    },
+    {
+     "t": "Laparoscopic removal of the cyst and the ovary",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "This is for cysts that are large, causing significant symptoms or potentially cancerous."
+    },
+    {
+     "t": "Serum CA-125 testing before any further decision",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19,
+      20
+     ],
+     "why": "This is added when a cyst might be cancerous, and it can be raised by benign causes."
+    },
+    {
+     "t": "Urgent referral to a cancer multidisciplinary team",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is for masses with a high risk of malignancy."
+    }
+   ],
+   "idea": "Watchful waiting is recommended for most ovarian cysts, because most disappear without treatment."
+  },
+  {
+   "id": "ovc-sba-torsion",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "The emergencies",
+   "stem": "A 24-year-old woman with a known 7 cm dermoid cyst has had sudden, severe right-sided pelvic pain for 3 hours and has vomited four times. Her temperature is 37.4°C, pulse 112 beats per minute and blood pressure 124/76 mmHg. She has guarding in the right iliac fossa. A pregnancy test is negative.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Immediate gynaecology referral for likely surgery",
+     "role": "key",
+     "rows": [
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "t": "Strong pain relief and an outpatient scan next week",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "Untreated torsion can lead to ovarian necrosis."
+    },
+    {
+     "t": "Watchful waiting for the cyst to resolve by itself",
+     "role": "do not",
+     "rows": [
+      21,
+      12
+     ],
+     "why": "This suits most cysts, but her pain suggests that the cyst has twisted."
+    },
+    {
+     "t": "Oral antibiotics for likely pelvic infection",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Sudden, one-sided pain and vomiting with a known dermoid cyst fit torsion better."
+    },
+    {
+     "t": "CA-125 testing and the risk of malignancy index",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      18
+     ],
+     "why": "This assesses cancer risk and must not delay care for a twisted ovary."
+    }
+   ],
+   "idea": "Ovarian torsion is an emergency that can lead to ovarian necrosis, and dermoid cysts are more associated with it."
+  },
+  {
+   "id": "ovc-sba-post",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Benign or not?",
+   "stem": "A 63-year-old woman has a 6 cm cyst on her left ovary, found on a transvaginal scan for bloating. It has several compartments and a solid area, and there is a small amount of fluid in the pelvis. She went through the menopause at 51. She has lost no weight.",
+   "task": "Which additional information is needed to calculate her risk of malignancy index?",
+   "options": [
+    {
+     "t": "Serum CA-125",
+     "role": "key",
+     "rows": [
+      20,
+      18
+     ]
+    },
+    {
+     "t": "Serum FSH",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Her menopausal status is already known from the history."
+    },
+    {
+     "t": "Serum CEA",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This marker is not part of the index."
+    },
+    {
+     "t": "Cyst fluid cytology",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "The index uses a blood marker, menopausal status and an ultrasound score."
+    },
+    {
+     "t": "CT scan of the abdomen",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      17
+     ],
+     "why": "The index uses the ultrasound score, which she already has."
+    }
+   ],
+   "idea": "The risk of malignancy index combines CA125, menopausal status and an ultrasound score."
+  },
+  {
+   "id": "ovc-sba-haem",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "The emergencies",
+   "stem": "A 28-year-old woman has sudden left-sided pelvic pain that began during sex, on day 22 of a regular cycle. She has not vomited, and the pain is easing. Her pulse is 84 beats per minute and blood pressure 118/72 mmHg. A pregnancy test is negative. Ultrasound shows a normally placed ovary with a cyst containing lace-like strands, and a little free fluid.",
+   "task": "What is the most likely cause of her pain?",
+   "options": [
+    {
+     "t": "Bleeding into a corpus luteum cyst",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Twisting of an enlarged ovary",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "This usually causes severe pain with vomiting and an enlarged, displaced ovary."
+    },
+    {
+     "t": "Rupture of a tubal ectopic pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This can look the same, but her pregnancy test is negative."
+    },
+    {
+     "t": "Leakage from a dermoid cyst",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "This cyst contains mature tissues such as fat, not lace-like strands."
+    },
+    {
+     "t": "An abscess of the tube and ovary",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This causes fever and a complex mass, not pain that starts during sex and eases."
+    }
+   ],
+   "idea": "Bleeding into a functional ovarian cyst can cause sudden pelvic pain and can mimic ectopic pregnancy or torsion."
+  },
+  {
+   "id": "ovc-sba-marker",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Benign or not?",
+   "stem": "A 34-year-old woman has very painful periods and pain during sex. A scan shows a 4 cm ovarian cyst with uniform, ground-glass contents and no solid parts. Her CA-125 is mildly raised. She has no weight loss or ascites, and her mother is well at the age of 60.",
+   "task": "What is the most likely explanation for these findings?",
+   "options": [
+    {
+     "t": "An endometrioma",
+     "role": "key",
+     "rows": [
+      6,
+      19
+     ]
+    },
+    {
+     "t": "A follicular cyst",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      5
+     ],
+     "why": "This holds clear fluid and does not explain her painful periods."
+    },
+    {
+     "t": "A dermoid cyst",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "This contains mature tissues, so its contents look mixed on a scan."
+    },
+    {
+     "t": "An ovarian carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      19
+     ],
+     "why": "This is more common after the menopause, and the cyst has no solid parts."
+    },
+    {
+     "t": "A corpus luteum cyst",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This may cause sudden pain, not long-standing painful periods."
+    }
+   ],
+   "idea": "Endometriomas are cysts caused by endometriosis, which can also raise ovarian cancer markers."
+  }
+ ]
+}

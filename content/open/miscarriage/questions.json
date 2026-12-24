@@ -1,0 +1,324 @@
+{
+ "topic": "Miscarriage",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "miscarr-sba-threatened",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Types and symptoms",
+   "stem": "A 27-year-old woman who is 9 weeks pregnant has had light vaginal bleeding and mild period-like cramps since last night. Her observations are normal. On speculum examination the cervical os is closed. Transvaginal ultrasound shows a pregnancy in the uterus with a heartbeat.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Threatened miscarriage",
+     "role": "key",
+     "rows": [
+      22,
+      23
+     ]
+    },
+    {
+     "t": "Missed miscarriage",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This often causes no symptoms and is found when a scan shows the loss; this scan shows a heartbeat."
+    },
+    {
+     "t": "Ectopic pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "Pain and bleeding can indicate this, but the scan shows the pregnancy in the uterus."
+    },
+    {
+     "t": "Molar pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is another cause of bleeding, but the scan shows a pregnancy with a heartbeat."
+    },
+    {
+     "t": "Cervical insufficiency",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "This is a cause of second-trimester loss with painless dilatation of the cervix; her os is closed."
+    }
+   ],
+   "idea": "Threatened miscarriage is vaginal bleeding in early pregnancy with a positive pregnancy test and a closed cervical os."
+  },
+  {
+   "id": "miscarr-sba-cervix",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When it keeps happening",
+   "stem": "A 33-year-old woman is seen after losing two pregnancies, at 18 and 20 weeks. Each time she felt pressure but no pain, and was found to have an open cervix before any bleeding or contractions. Both babies had normal chromosomes.",
+   "task": "What is the most likely cause of her losses?",
+   "options": [
+    {
+     "t": "Cervical insufficiency",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Embryonic aneuploidy",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "This is the most common fetal genetic cause, especially early on, but both babies had normal chromosomes."
+    },
+    {
+     "t": "Antiphospholipid syndrome",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "This impairs trophoblast invasion; it does not explain painless opening of the cervix."
+    },
+    {
+     "t": "Hereditary thrombophilia",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "Recurrent loss alone is not a reason to suspect or screen for this."
+    },
+    {
+     "t": "Parental chromosome abnormality",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      30
+     ],
+     "why": "This is found by testing the parents' chromosomes; the babies' chromosomes were normal and the cervix opened early."
+    }
+   ],
+   "idea": "Cervical insufficiency is diagnosed mainly from second-trimester loss that followed painless dilatation of the cervix or rupture of the membranes."
+  },
+  {
+   "id": "miscarr-sba-aps",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it keeps happening",
+   "stem": "A 30-year-old woman has had three miscarriages. Tests between pregnancies found lupus anticoagulant and anticardiolipin antibodies, and these were still present when repeated. She has just had a positive pregnancy test and feels well.",
+   "task": "Which treatment should be considered to help prevent another loss?",
+   "options": [
+    {
+     "t": "Low-dose aspirin plus heparin",
+     "role": "key",
+     "rows": [
+      34,
+      32
+     ]
+    },
+    {
+     "t": "Supportive care without medication",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      34
+     ],
+     "why": "This suits unexplained recurrent loss; she has a treatable cause."
+    },
+    {
+     "t": "Anti-D immunoglobulin",
+     "role": "elsewhere",
+     "rows": [
+      46,
+      34
+     ],
+     "why": "This helps prevent haemolytic disease in later pregnancies of D-negative women; it does not treat antiphospholipid syndrome."
+    },
+    {
+     "t": "Referral to a clinical geneticist",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      34
+     ],
+     "why": "This follows an abnormal parental karyotype, which has not been found."
+    },
+    {
+     "t": "Medicine to help pass the pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      34
+     ],
+     "why": "This is an option once a miscarriage is confirmed; her pregnancy is continuing."
+    }
+   ],
+   "idea": "Pregnant women with antiphospholipid syndrome should be considered for low-dose aspirin plus heparin to prevent pregnancy loss."
+  },
+  {
+   "id": "miscarr-sba-scan",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Confirming it",
+   "stem": "A 29-year-old woman who is about 8 weeks pregnant attends with light bleeding. Abdominal imaging shows a fetus in the uterus, but the operator cannot detect a heartbeat. She is stable and has no pain.",
+   "task": "What should be done next?",
+   "options": [
+    {
+     "t": "Transvaginal ultrasound",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Medicine to help pass the pregnancy",
+     "role": "do not",
+     "rows": [
+      44,
+      28
+     ],
+     "why": "This is an option once the loss is confirmed; an abdominal scan alone should not be used to diagnose it."
+    },
+    {
+     "t": "Suction procedure to empty the womb",
+     "role": "do not",
+     "rows": [
+      44,
+      28
+     ],
+     "why": "This is an option once the loss is confirmed; an abdominal scan alone should not be used to diagnose it."
+    },
+    {
+     "t": "Chromosome analysis of pregnancy tissue",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      28
+     ],
+     "why": "This looks for a reason after a loss, which has not been diagnosed."
+    },
+    {
+     "t": "Discharge to wait for the tissue to pass",
+     "role": "do not",
+     "rows": [
+      44,
+      28
+     ],
+     "why": "Waiting is an option for a confirmed miscarriage; the pregnancy may still be viable."
+    }
+   ],
+   "idea": "If a fetus is seen on an abdominal scan but no heartbeat is detected, a transvaginal scan should be done before the loss is diagnosed."
+  },
+  {
+   "id": "miscarr-sba-aneuploidy",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why it happens",
+   "stem": "A 42-year-old woman has a first miscarriage at 7 weeks. She has two healthy children, no medical conditions and does not smoke. Her partner is well. She asks what is most likely to have caused it.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "A new chromosome error in the embryo",
+     "role": "key",
+     "rows": [
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "t": "A chromosome abnormality inherited from a parent",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      20
+     ],
+     "why": "This can cause repeated losses, but most aneuploidies are new errors."
+    },
+    {
+     "t": "Antibodies that target the trophoblast",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "Antiphospholipid syndrome is a treatable cause of recurrent loss; this is her first."
+    },
+    {
+     "t": "A septum that divides the uterus",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "This is the most common uterine anomaly causing miscarriage, but chromosome errors are far more common causes overall."
+    },
+    {
+     "t": "Early painless opening of the cervix",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "Cervical insufficiency typically causes loss in the second trimester."
+    }
+   ],
+   "idea": "Most one-off pregnancy losses are caused by fetal chromosomal abnormalities that come from new errors, and the risk rises with the mother's age."
+  },
+  {
+   "id": "miscarr-sba-antid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Managing it",
+   "stem": "A 31-year-old woman has a miscarriage at 15 weeks. Her bleeding has settled and she is well. Her blood group is A, D-negative. She hopes to become pregnant again next year.",
+   "task": "What should she be offered to protect a future baby?",
+   "options": [
+    {
+     "t": "Anti-D injection",
+     "role": "key",
+     "rows": [
+      46
+     ]
+    },
+    {
+     "t": "Low-dose aspirin plus heparin",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "This is considered in pregnant women with antiphospholipid syndrome."
+    },
+    {
+     "t": "Hereditary thrombophilia screen",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "This is not done because of pregnancy loss alone; it needs other risk factors for clotting."
+    },
+    {
+     "t": "Parental karyotype testing",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "This looks for a chromosomal cause of loss; it does not address her blood group."
+    },
+    {
+     "t": "Suction to empty the womb",
+     "role": "elsewhere",
+     "rows": [
+      44
+     ],
+     "why": "This is an option for managing an early miscarriage; it does not prevent haemolytic disease."
+    }
+   ],
+   "idea": "An anti-D injection after a miscarriage can help prevent haemolytic disease of the fetus and newborn in future pregnancies of a D-negative woman."
+  }
+ ]
+}

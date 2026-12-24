@@ -1,0 +1,27 @@
+# Clozapine: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc9317288, pmc8191852, pmc10813979, mhra-clozapine-constipation, pmc8378287, mhra-clozapine-levels, mhra-smoking-interactions, pmc11738859.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | mechanism | always | core | pmc9317288 | b4.s2+b4.s4 | Clozapine | has | weak blocking activity at D1, D2, D3 and D5 dopamine receptors, but strongly blocks D4; it also has potent anti-adrenergic, anticholinergic, antihistaminic, antiserotoninergic and anti-GABAergic properties.
+2 | indications | usually | core | pmc8191852 | b1.s1 | Clozapine | is recommended | for schizophrenia that has not responded to two or more antipsychotics.
+2p,14p | indications | always | core | pmc9317288 | b3.s3 | Clozapine | is proven superior to | all other antipsychotics for multi-episode schizophrenia, and is a first-line, gold standard option for treatment-resistant schizophrenia.
+14 | side effects | usually | core | pmc10813979 | b137 | Clozapine | is much less likely than | first-generation antipsychotics to cause movement disorders.
+3 | complications | sometimes | core | pmc10813979 | b140.s2 | Clozapine agranulocytosis | typically occurs in | the first 18 weeks of therapy, although cases occurring beyond 6 months have been reported.
+3p | management | must | core | pmc10813979 | b140.s8 | If agranulocytosis develops, | clozapine | must be stopped immediately.
+4 | complications | rarely | core | pmc10813979 | b133.s1-s2 | Myocarditis, a life-threatening adverse effect of clozapine, | ranges in frequency from | 0.015% to 1.3%, with 50% of cases occurring in the first weeks of therapy and an average time of onset of 2 weeks.
+4p | management | must | core | pmc10813979 | b133.s5 | If myocarditis occurs, | clozapine | must be stopped.
+5 | side effects | often | core | mhra-clozapine-constipation | b6.s1+b6.s3-s4 | Clozapine | has been associated with | varying degrees of impairment of intestinal peristalsis, ranging from constipation, which is very common, to intestinal obstruction, faecal impaction and paralytic ileus, which are very rare; on a few occasions, cases have been fatal.
+16 | mechanism | usually | core | mhra-clozapine-constipation | b6.s1-s2 | The effect of clozapine on the bowel | is thought to come from | its anticholinergic properties, which impair peristalsis.
+15 | management | must | core | mhra-clozapine-constipation | b4+b5+b15 | Constipation with clozapine | must be | reported at once, recognised early and actively treated.
+5p,15p | risk factors | should | core | mhra-clozapine-constipation | b2 | With clozapine, particular care | is needed in | patients receiving other drugs known to cause constipation (especially those with anticholinergic properties), patients with a history of colonic disease or lower abdominal surgery, and patients aged 60 years and older.
+13 | cautions | never | core | mhra-clozapine-constipation | b3 | Paralytic ileus | is | a contraindication to clozapine.
+6 | side effects | may | core | pmc10813979 | b138.s1 | An important central adverse effect of clozapine, fatal in 5% of cases, | is | the onset of generalised epileptic seizures, due to the reduction of the epileptic threshold caused by clozapine.
+7 | side effects | often | core | pmc10813979 | b142.s4 | Excess saliva | is | a frequent side effect of clozapine, and it often fades with time.
+7p | side effects | may | core | pmc8378287 | b23.s2 | Clozapine | can cause | orthostatic hypotension and syncope.
+8 | side effects | often | core | pmc10813979 | b143.s1+b143.s4 | Clozapine | can cause | weight gain, and high blood sugar even in people without risk factors for diabetes.
+9 | interactions | should | core | mhra-clozapine-levels | b1 | Clozapine levels | should be | checked when someone stops smoking or switches to an e-cigarette.
+9p | mechanism | always | core | mhra-smoking-interactions | b2.s1-s3+b3.s1 | Tobacco smoke | speeds up | the breakdown of clozapine, because it induces the liver enzyme CYP1A2.
+10 | monitoring | must | core | pmc8191852 | b5.s1 | A well-known adverse effect of clozapine | is | agranulocytosis, requiring mandatory close monitoring of absolute neutrophil count.
+11 | monitoring | should | core | mhra-clozapine-levels | b1+b2+b3+b5+b6 | Monitoring blood clozapine levels for toxicity | is advised | when a patient stops smoking or switches to an e-cigarette, when concomitant medicines may interact to increase blood clozapine levels, when a patient has pneumonia or other serious infection, or when toxicity is suspected; this should be in addition to the required blood tests to manage the risk of agranulocytosis.
+12 | management | should | core | pmc8378287 | b25.s4 | Clozapine that has been interrupted | should be | restarted at a low dose, to avoid acute intoxication.
+12p | management | should | core | pmc11738859 | b2.s2-s3 | Some patients taking clozapine | have needed prompts | about the need for re-titration if a dose is missed for 48 hours.

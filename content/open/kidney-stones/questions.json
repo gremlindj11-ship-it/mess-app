@@ -1,0 +1,429 @@
+{
+ "topic": "Kidney stones",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "ks-water",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Hard lumps from urine chemicals",
+   "stem": "A man who has had a kidney stone asks what he can do to make another less likely.",
+   "task": "Which advice is best supported?",
+   "options": [
+    {
+     "t": "Drink enough water to stay hydrated",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Eat a high-protein, low-fibre diet",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Stones are more likely to keep recurring in people who eat a high-protein, low-fibre diet."
+    },
+    {
+     "t": "Rest in bed as much as possible",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Being inactive or bed-bound makes stones more likely to keep recurring."
+    }
+   ],
+   "idea": "People who do not drink enough water are more likely to develop kidney stones, and stones recur more with a high-protein, low-fibre diet or inactivity."
+  },
+  {
+   "id": "ks-pain",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "The pain",
+   "stem": "A 40-year-old has pain in his side and lower back that spreads to his groin and comes and goes between severe and mild.",
+   "task": "Which condition fits best?",
+   "options": [
+    {
+     "t": "Kidney stones",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Acute cholecystitis",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Kidney stone pain usually starts in the side or lower back and may spread to the groin, fluctuating in severity."
+    },
+    {
+     "t": "Diverticulitis",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Pain in the side or lower back spreading to the groin and fluctuating fits kidney stones."
+    }
+   ],
+   "idea": "Kidney stone pain usually starts in the side of the abdomen or lower back, may spread to the groin, and may fluctuate between severe and milder pain."
+  },
+  {
+   "id": "ks-large",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment, and when it is urgent",
+   "stem": "A woman has a large kidney stone that has not passed on its own.",
+   "task": "What is most likely to be needed?",
+   "options": [
+    {
+     "t": "A hospital procedure or surgery",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "More fluids and painkillers alone",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Larger stones may require a hospital procedure or surgery to break them up or remove them."
+    },
+    {
+     "t": "Antibiotics to dissolve the stone",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Larger stones may need a procedure or surgery to break them up or remove them."
+    }
+   ],
+   "idea": "Larger kidney stones may require a hospital procedure or surgery to break them up or remove them."
+  },
+  {
+   "id": "ks-sba-infected",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment, and when it is urgent",
+   "stem": "A 52-year-old woman has had right loin pain for a day and is now shivering. Her temperature is 39.2°C, pulse 122 beats per minute and blood pressure 92/56 mmHg. CT shows a stone blocking the right ureter with hydronephrosis. Blood and urine cultures have been taken. Intravenous antibiotics and fluids have been started.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent nephrostomy or ureteric stent",
+     "role": "key",
+     "rows": [
+      22,
+      21
+     ]
+    },
+    {
+     "t": "Urgent ureteroscopy to remove the stone",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Definitive stone treatment should wait until the sepsis has resolved. Drainage comes first."
+    },
+    {
+     "t": "Shock wave lithotripsy once pain settles",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      25
+     ],
+     "why": "This can remove stones in stable people. She needs infected urine drained now."
+    },
+    {
+     "t": "Tamsulosin and observation at home",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "This suits a distal stone without complications. She has sepsis."
+    },
+    {
+     "t": "Antibiotics alone until cultures return",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Antibiotics should not be delayed, but the infected system is still blocked."
+    }
+   ],
+   "idea": "In sepsis from an infected system obstructed by a stone, urgent decompression comes before definitive stone treatment."
+  },
+  {
+   "id": "ks-sba-nohaematuria",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The pain",
+   "stem": "A 41-year-old man has had severe left flank pain for three hours, coming in waves and spreading to his groin. He is restless and has vomited. His temperature is 36.8°C and his blood pressure is 138/82 mmHg. His abdomen is soft with no mass. Urine dipstick is negative for blood. Diclofenac has eased the pain.",
+   "task": "Which investigation is most appropriate now?",
+   "options": [
+    {
+     "t": "Non-contrast CT",
+     "role": "key",
+     "rows": [
+      14,
+      15,
+      18
+     ]
+    },
+    {
+     "t": "Plain abdominal X-ray",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      14
+     ],
+     "why": "X-ray can miss radiolucent stones and does not assess other causes well."
+    },
+    {
+     "t": "Repeat urine dipstick",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Absence of blood does not exclude a stone, so a repeat would not settle the diagnosis."
+    },
+    {
+     "t": "MRI of the abdomen",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "MRI is used in pregnancy when ultrasound does not give the answer."
+    },
+    {
+     "t": "Urine culture",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Fever and chills would suggest infection. He has neither, and a culture would not show a stone."
+    }
+   ],
+   "idea": "Non-contrast CT is the gold-standard test for kidney stones, and absence of blood in the urine does not exclude them."
+  },
+  {
+   "id": "ks-sba-painrelief",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The pain",
+   "stem": "A 36-year-old man with a small ureteric stone has severe colicky loin pain. He has no kidney disease, asthma or stomach ulcer and takes no regular medicines. His observations are normal apart from a pulse of 104 beats per minute. He is given rectal diclofenac and is much more comfortable within an hour.",
+   "task": "How does this medicine best relieve his pain?",
+   "options": [
+    {
+     "t": "Blocking prostaglandins",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Relaxing the bladder outlet",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      20
+     ],
+     "why": "Alpha-blockers relax smooth muscle to help stones pass. Diclofenac is an NSAID."
+    },
+    {
+     "t": "Dissolving the ureteric stone",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      20
+     ],
+     "why": "Uric acid stones can be dissolved by alkaline urine. This takes much longer than an hour."
+    },
+    {
+     "t": "Activating opioid receptors",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "This is how opioids work. NSAIDs can relieve renal colic better than opioids."
+    },
+    {
+     "t": "Reducing calcium in the urine",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      20
+     ],
+     "why": "This could affect stone formation, but would not ease acute pain."
+    }
+   ],
+   "idea": "Renal colic comes from ureter stretch and prostaglandin release, so NSAIDs relieve it by blocking prostaglandin production."
+  },
+  {
+   "id": "ks-sba-struvite",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Hard lumps from urine chemicals",
+   "stem": "A 58-year-old woman with a long-term urinary catheter after a spinal injury has had four urine infections this year. The latest culture grew Proteus. She has a dull ache in her left loin. Her urine is strongly alkaline. CT shows a large branching stone filling the collecting system of the left kidney.",
+   "task": "What is the most likely type of stone?",
+   "options": [
+    {
+     "t": "Struvite",
+     "role": "key",
+     "rows": [
+      28,
+      29
+     ]
+    },
+    {
+     "t": "Uric acid",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      27
+     ],
+     "why": "These dissolve in alkaline urine, so her alkaline urine makes them unlikely."
+    },
+    {
+     "t": "Calcium oxalate",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "Diet, salt and low fluid intake favour these. Infection and a branching shape suggest struvite."
+    },
+    {
+     "t": "Cystine",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      28
+     ],
+     "why": "These come from an inherited disorder, usually with a family history or stones when young."
+    },
+    {
+     "t": "Indinavir",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Medicines cause only a small share of stones, and she has not been taking this one."
+    }
+   ],
+   "idea": "Struvite stones form when bacteria produce urease and make the urine alkaline, and can grow to fill the collecting system."
+  },
+  {
+   "id": "ks-sba-calcium",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Coming back",
+   "stem": "A 39-year-old man has passed his second calcium oxalate stone in three years. His blood calcium, uric acid and kidney function are normal. He drinks about a litre of fluid a day and eats processed meat most days. He has read that calcium causes stones and plans to stop eating all dairy foods.",
+   "task": "Which advice about his diet is most appropriate?",
+   "options": [
+    {
+     "t": "Continue dairy, but cut down on salt",
+     "role": "key",
+     "rows": [
+      31,
+      30
+     ]
+    },
+    {
+     "t": "Stop dairy and take no calcium at all",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "Calcium binds oxalate in the gut. Without it, more oxalate reaches the urine."
+    },
+    {
+     "t": "Replace dairy with spinach, nuts and beans",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "These are high in oxalate, which is a risk factor for stones."
+    },
+    {
+     "t": "Eat more meat protein in place of dairy",
+     "role": "do not",
+     "rows": [
+      30,
+      13
+     ],
+     "why": "A lot of animal protein raises the risk of stones."
+    },
+    {
+     "t": "Keep the same diet, as food has no effect",
+     "role": "do not",
+     "rows": [
+      30,
+      12
+     ],
+     "why": "Low fluid intake, salt and animal protein are all risk factors he can change."
+    }
+   ],
+   "idea": "Calcium in food binds oxalate in the gut, while high salt and animal protein intake are risk factors for kidney stones."
+  },
+  {
+   "id": "ks-sba-expectant",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Treatment, and when it is urgent",
+   "stem": "A 33-year-old man has a 5 mm stone in the lower part of his left ureter on CT, with minimal hydronephrosis. His pain is controlled with diclofenac. His temperature, urine culture and creatinine are normal. He has two working kidneys, no other illness, and can return quickly if things change.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Alpha-blocker and planned review",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Ureteroscopy during this admission",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "Removal is warranted if the stone is unlikely to pass, pain continues or kidney function falls. None applies."
+    },
+    {
+     "t": "Percutaneous nephrolithotomy",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is for most large kidney stones, not a small stone low in the ureter."
+    },
+    {
+     "t": "Emergency nephrostomy",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This drains an infected, obstructed system. He has no sign of infection."
+    },
+    {
+     "t": "Discharge with no follow-up",
+     "role": "do not",
+     "rows": [
+      24,
+      3
+     ],
+     "why": "Many small stones pass, but observation needs regular review."
+    }
+   ],
+   "idea": "An uncomplicated stone in the distal ureter can be observed with regular review, with an alpha-blocker to help it pass."
+  }
+ ]
+}
