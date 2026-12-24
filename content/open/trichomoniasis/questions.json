@@ -1,0 +1,280 @@
+{
+ "topic": "Trichomoniasis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "trich-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Is it trichomoniasis?",
+   "stem": "A 25-year-old woman has had two weeks of frothy yellow-green vaginal discharge with marked vulval soreness and pain on passing urine. She has a new partner. On speculum examination the vulva is red, and there are small red spots on the cervix. The discharge has a fishy odour and its pH is raised.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Trichomoniasis",
+     "role": "key",
+     "rows": [
+      6,
+      11,
+      27
+     ]
+    },
+    {
+     "t": "Bacterial vaginosis",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      27
+     ],
+     "why": "This also raises the pH and smells fishy, but marked soreness and red spots on the cervix point away from it."
+    },
+    {
+     "t": "Vaginal candidiasis",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      6
+     ],
+     "why": "This usually gives thick white discharge without a fishy odour."
+    },
+    {
+     "t": "Atrophic vaginitis",
+     "role": "do not",
+     "rows": [
+      6,
+      27
+     ],
+     "why": "This follows low oestrogen, usually after the menopause."
+    },
+    {
+     "t": "Physiological discharge",
+     "role": "do not",
+     "rows": [
+      6,
+      11
+     ],
+     "why": "This does not cause soreness, redness or red spots on the cervix."
+    }
+   ],
+   "idea": "Frothy yellow-green discharge, vulval irritation and punctate lesions on the cervix suggest trichomoniasis."
+  },
+  {
+   "id": "trich-sba-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Is it trichomoniasis?",
+   "stem": "A 31-year-old woman has offensive vaginal discharge and vulval itching. Wet mount microscopy at the clinic, read an hour after the swab was taken, shows no moving organisms. The clinician still suspects trichomoniasis.",
+   "task": "Which test is most appropriate now?",
+   "options": [
+    {
+     "t": "NAAT on a vaginal swab",
+     "role": "key",
+     "rows": [
+      14,
+      15
+     ]
+    },
+    {
+     "t": "Repeat measurement of vaginal pH",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This is raised in both trichomoniasis and bacterial vaginosis, so it does not settle the question."
+    },
+    {
+     "t": "Whiff test with potassium hydroxide",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      14
+     ],
+     "why": "A fishy odour occurs in bacterial vaginosis too."
+    },
+    {
+     "t": "Serology for parasite antibodies",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Diagnosis rests on finding the parasite in a genital or urine sample."
+    },
+    {
+     "t": "Pelvic ultrasound scan",
+     "role": "do not",
+     "rows": [
+      14,
+      25
+     ],
+     "why": "This may show complications of pelvic infection but does not identify the parasite."
+    }
+   ],
+   "idea": "Molecular testing has become the preferred way to diagnose Trichomonas vaginalis; microscopy misses many infections."
+  },
+  {
+   "id": "trich-sba-partner",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating the patient and partners",
+   "stem": "A 28-year-old woman has trichomoniasis confirmed on a vaginal swab and has started metronidazole. Tests for other sexually transmitted infections are negative. Her only partner in the past year is a man who has no symptoms.",
+   "task": "What is the most appropriate management of her partner?",
+   "options": [
+    {
+     "t": "Treat him with metronidazole",
+     "role": "key",
+     "rows": [
+      19,
+      17,
+      8
+     ]
+    },
+    {
+     "t": "Reassure him unless symptoms develop",
+     "role": "do not",
+     "rows": [
+      8,
+      19
+     ],
+     "why": "Most infected men have no symptoms, and he can pass it back to her."
+    },
+    {
+     "t": "Treat him with doxycycline",
+     "role": "do not",
+     "rows": [
+      17,
+      19
+     ],
+     "why": "This treats chlamydia; trichomoniasis is usually treated with metronidazole."
+    },
+    {
+     "t": "Advise condoms without any treatment",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      19
+     ],
+     "why": "Condoms lower the risk of spread but do not clear infection."
+    },
+    {
+     "t": "Treat him with fluconazole",
+     "role": "do not",
+     "rows": [
+      17,
+      19
+     ],
+     "why": "This is an antifungal for candidiasis."
+    }
+   ],
+   "idea": "In trichomoniasis, current and recent sexual partners also need treatment."
+  },
+  {
+   "id": "trich-sba-recur",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treating the patient and partners",
+   "stem": "A 34-year-old woman took a full course of metronidazole for trichomoniasis six weeks ago and her symptoms cleared. The same discharge has now returned, and a NAAT is positive again. She took every tablet. Since treatment, she has had sex with the same regular partner, who was never contacted.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Reinfection from her partner",
+     "role": "key",
+     "rows": [
+      22,
+      19,
+      23
+     ]
+    },
+    {
+     "t": "Resistance to metronidazole",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is possible, but reinfection from an untreated partner has to be considered first; her symptoms had cleared."
+    },
+    {
+     "t": "Failure to absorb metronidazole",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "Her symptoms cleared after treatment, so the drug worked."
+    },
+    {
+     "t": "New bacterial vaginosis",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      24
+     ],
+     "why": "This can cause similar discharge, but the test shows trichomonas."
+    },
+    {
+     "t": "False positive from the first infection",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "Discharge has returned six weeks after treatment, and she can catch the infection again."
+    }
+   ],
+   "idea": "Persistent infection from drug resistance should be distinguished from reinfection by an untreated partner."
+  },
+  {
+   "id": "trich-sba-drug",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating the patient and partners",
+   "stem": "A 22-year-old man has mild discharge from his penis and pain on passing urine. NAATs on his urine are negative for chlamydia and gonorrhoea and positive for Trichomonas vaginalis. He has no drug allergies and takes no regular medicines.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Metronidazole",
+     "role": "key",
+     "rows": [
+      17,
+      7
+     ]
+    },
+    {
+     "t": "Ceftriaxone",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "This treats gonorrhoea, for which his test is negative."
+    },
+    {
+     "t": "Doxycycline",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "This treats chlamydia, for which his test is negative."
+    },
+    {
+     "t": "Aciclovir",
+     "role": "do not",
+     "rows": [
+      17,
+      2
+     ],
+     "why": "This treats genital herpes; trichomonas is a protozoan."
+    },
+    {
+     "t": "Clotrimazole",
+     "role": "do not",
+     "rows": [
+      17,
+      2
+     ],
+     "why": "This treats candidal infection, not a protozoan one."
+    }
+   ],
+   "idea": "Trichomoniasis is usually treated with metronidazole."
+  }
+ ]
+}

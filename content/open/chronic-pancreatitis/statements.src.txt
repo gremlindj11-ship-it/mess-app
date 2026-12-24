@@ -1,0 +1,32 @@
+# Chronic pancreatitis: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-chronic-pancreatitis, pmc8684888, pmc11945612, pmc7356684.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | pmc8684888 | b39.s1 | Chronic pancreatitis | is | long-standing inflammation of the pancreas causing permanent fibrosis and duct strictures, with irreversible loss of exocrine and endocrine function.
+2 | pathophysiology | always | core | pmc11945612 | b13.s1+b15.s1-s2 | In chronic pancreatitis, activated pancreatic stellate cells | cause | fibrosis, which leads to loss of acinar tissue and impairs exocrine and endocrine function.
+3 | risk factors | most | core | nhs-chronic-pancreatitis | b53 | Alcohol | is | the most common cause of chronic pancreatitis.
+3 | risk factors | may | core | nhs-chronic-pancreatitis | b56+b57+b58+b59+b60+b61 | Chronic pancreatitis | can also be linked to | smoking, genes (including the cystic fibrosis gene, the most common cause in children), autoimmunity, abnormal development of the pancreas and some medicines.
+3p | risk factors | always | core | pmc8684888 | b39.s1+b39.s4 | Alcohol and smoking | each raise the risk of | chronic pancreatitis in a dose-dependent way, and probably act together.
+4 | clinical features | may | core | nhs-chronic-pancreatitis | b4+b5+b6+b7+b8+b9+b10 | The main symptom of chronic pancreatitis is abdominal pain, which | may be | constant or intermittent, worse after eating, and better when sitting down and leaning forward.
+15 | clinical features | sometimes | core | pmc8684888 | b39.s1+b41.s8 | Some people with chronic pancreatitis | have | no pain and present only with malabsorption.
+5 | clinical features | always | core | pmc8684888 | b39.s1+b41.s1-s2 | When protease and lipase output falls very low in chronic pancreatitis, | the result is | malabsorption, with steatorrhoea, malnutrition and weight loss.
+5 | clinical features | usually | core | pmc8684888 | b39.s1+b41.s3 | In chronic pancreatitis, glucose intolerance can develop at any time, but diabetes that needs insulin | usually occurs | late.
+14 | differential | always | core | nhs-chronic-pancreatitis | b1.s1+b3 | Acute pancreatitis | differs from chronic pancreatitis in that | the pancreas becomes suddenly inflamed, rather than inflamed and scarred over a long time.
+14 | differential | may | core | nhs-chronic-pancreatitis | b19 | Chronic pancreatitis | can cause symptoms like those of | irritable bowel syndrome or gallstones.
+6,7 | investigations | must | core | pmc11945612 | b4.s1 | A definite diagnosis of chronic pancreatitis | needs | a combination of history, imaging and functional testing, not one test alone.
+6 | investigations | usually | core | pmc11945612 | b4.s1-s2 | Advanced chronic pancreatitis | typically shows | a dilated pancreatic duct, atrophy and calcification on CT, MRI or endoscopic ultrasound.
+6p | investigations | do not | core | pmc11945612 | b5.s1-s2 | ERCP | is no longer used to | diagnose chronic pancreatitis and is now mainly kept for treatment.
+7 | investigations | always | core | pmc8684888 | b43.s1+b43.s11-s12 | In chronic pancreatitis, low faecal elastase | suggests | pancreatic insufficiency; stool tests are convenient and non-invasive but less accurate early in the disease.
+8 | management | do not | core | nhs-chronic-pancreatitis | b48+b49+b50 | People with chronic pancreatitis | should not drink alcohol, which can | damage the pancreas further even if alcohol was not the cause; giving up smoking can help slow the damage.
+8 | management | should | core | pmc11945612 | b3.s1+b8.s1+b8.s4 | In chronic pancreatitis, a balanced diet without fat restriction | is recommended, with | low to moderate fibre, because high fibre can make enzyme treatment less effective.
+9 | management | should | core | pmc11945612 | b13.s1+b13.s3-s5+b13.s9 | Pain relief in chronic pancreatitis | should follow | the analgesic ladder, with paracetamol as the preferred first medicine and weak opioids if first-line medicines fail.
+9p | management | may | extension | pmc11945612 | b13.s14-s15 | In chronic pancreatitis, pregabalin | can be used as | an add-on for pain; it reduced pain compared with placebo in a randomised trial.
+10 | management | should | core | pmc11945612 | b1.s2+b9.s1+b10.s6 | In chronic pancreatitis with confirmed exocrine insufficiency, pancreatic enzyme replacement | is indicated and | works best when taken with meals or shortly after them.
+10 | management | should | core | pmc11945612 | b3.s1+b12.s1-s2+b12.s4 | People with chronic pancreatitis | absorb fat poorly and are likely to lack | fat-soluble vitamins (A, D, E and K), so screening for deficiencies is important at diagnosis and yearly.
+11,16 | complications | often | core | pmc11945612 | b14.s1-s3 | Chronic pancreatitis | is the most common cause of | type 3c diabetes, which is often misdiagnosed as type 2 diabetes.
+11,17 | cautions | should | core | pmc11945612 | b14.s2+b14.s6-s7 | In type 3c diabetes, most often caused by chronic pancreatitis, insulin | should be used | with caution, because glucagon function is impaired and hypoglycaemia is a risk.
+11 | management | may | core | nhs-chronic-pancreatitis | b47 | Steroids | can help | when chronic pancreatitis is caused by the immune system attacking the pancreas.
+12 | management | may | core | nhs-chronic-pancreatitis | b42+b46 | In chronic pancreatitis, surgery | may be needed to | remove cysts or unblock the pancreas or bile ducts.
+12p | management | usually | extension | pmc8684888 | b54.s2 | In chronic pancreatitis with a dilated duct, no inflammatory mass and abstinence from alcohol for more than one year, longitudinal pancreaticojejunostomy (the Puestow procedure) | is | the operation of choice.
+13 | complications | may | core | pmc8684888 | b39.s1+b41.s5 | Complications of chronic pancreatitis | include | pseudocysts, bile duct or duodenal obstruction, ascites or pleural effusion from duct disruption, splenic vein thrombosis, which can cause gastric varices, pseudoaneurysms of nearby arteries, and an increased risk of pancreatic adenocarcinoma.
+13 | complications | always | core | nhs-chronic-pancreatitis | b39 | People with chronic pancreatitis | have | a higher risk of pancreatic cancer.

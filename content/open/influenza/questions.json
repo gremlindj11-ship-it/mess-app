@@ -1,0 +1,268 @@
+{
+ "topic": "Influenza",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "flu-sba-pregnant",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 27-year-old woman who is 30 weeks pregnant has had sudden fever, muscle aches and a dry cough since yesterday. Influenza is circulating locally. Temperature is 38.6°C, respiratory rate 16/min and oxygen saturation 98% on air. Her chest is clear.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Oral oseltamivir",
+     "role": "key",
+     "rows": [
+      22,
+      18
+     ]
+    },
+    {
+     "t": "Paracetamol and fluids alone",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      22
+     ],
+     "why": "No antiviral is right for previously healthy people, but pregnant women are the exception."
+    },
+    {
+     "t": "Oral amoxicillin",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Antibiotics do not treat influenza, and there are no signs of bacterial pneumonia."
+    },
+    {
+     "t": "Oral prednisolone",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Corticosteroids are not routinely recommended and may delay clearance of the virus."
+    },
+    {
+     "t": "Influenza vaccine today",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "The vaccine prevents influenza; it does not treat an illness that has started."
+    }
+   ],
+   "idea": "Antivirals are recommended for influenza in pregnancy, and oseltamivir is first line."
+  },
+  {
+   "id": "flu-sba-severe",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 63-year-old man with COPD is admitted in January with 2 days of fever, muscle pain and worsening breathlessness. Oxygen saturation is 86% on air. The chest X-ray shows bilateral shadowing. A PCR swab for influenza has been sent and will be reported tomorrow.",
+   "task": "When should oseltamivir be started?",
+   "options": [
+    {
+     "t": "Now, while the swab is awaited",
+     "role": "key",
+     "rows": [
+      15,
+      20
+     ]
+    },
+    {
+     "t": "Tomorrow, if the swab is positive",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "Testing should not delay antiviral treatment in suspected severe influenza."
+    },
+    {
+     "t": "Only if he needs intensive care",
+     "role": "do not",
+     "rows": [
+      19,
+      15
+     ],
+     "why": "He already has severe influenza with pneumonia, so treatment is due now."
+    },
+    {
+     "t": "Only if antibiotics do not help",
+     "role": "do not",
+     "rows": [
+      23,
+      15
+     ],
+     "why": "Antibiotics do not treat the virus, and waiting delays effective treatment."
+    },
+    {
+     "t": "Only if zanamivir has failed",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Oseltamivir is the first-line antiviral, not a later choice."
+    }
+   ],
+   "idea": "In suspected severe influenza, antiviral treatment should start promptly, without waiting for test results."
+  },
+  {
+   "id": "flu-sba-relapse",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Better, then worse",
+   "stem": "A 70-year-old woman had 5 days of fever and muscle aches from confirmed influenza, and then felt much better. Three days later she has a new fever, green sputum and breathlessness. There are coarse crackles at the right base.",
+   "task": "What is the most likely cause of her new symptoms?",
+   "options": [
+    {
+     "t": "Secondary bacterial pneumonia",
+     "role": "key",
+     "rows": [
+      25,
+      26
+     ]
+    },
+    {
+     "t": "Primary viral pneumonia",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This develops soon after the first illness, without a clear period of recovery."
+    },
+    {
+     "t": "Influenza myocarditis",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This is rare and does not explain green sputum with crackles on one side."
+    },
+    {
+     "t": "Resistance to oseltamivir",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      25
+     ],
+     "why": "Resistance would not explain clear improvement followed by a new productive cough."
+    },
+    {
+     "t": "A new cold",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "A cold is milder than influenza and does not cause crackles at one base."
+    }
+   ],
+   "idea": "Improvement and then relapse with new fever and productive cough suggests secondary bacterial pneumonia after influenza."
+  },
+  {
+   "id": "flu-sba-well",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 24-year-old man has had fever, aching muscles, a headache and a dry cough for a day. He is previously healthy and takes no medicines. Temperature is 38.8°C, respiratory rate 15/min and oxygen saturation 99% on air. Influenza is common in the area.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Symptom relief, with advice on warning signs",
+     "role": "key",
+     "rows": [
+      16,
+      13
+     ]
+    },
+    {
+     "t": "Oseltamivir started today",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "This is for people at risk of severe disease; he is healthy with a non-severe illness."
+    },
+    {
+     "t": "PCR swab, then decide on treatment",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Testing is for atypical illness, people in hospital or those with high-risk comorbidities."
+    },
+    {
+     "t": "Doxycycline for five days",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Antibiotics do not work against influenza."
+    },
+    {
+     "t": "Chest X-ray before any treatment",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      19
+     ],
+     "why": "The diagnosis is clinical, and he has no sign of pneumonia or other severe disease."
+    }
+   ],
+   "idea": "A previously healthy person with non-severe influenza usually needs no antiviral treatment."
+  },
+  {
+   "id": "flu-sba-pandemic",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The virus and how it changes",
+   "stem": "A new influenza A subtype appears in several countries. It spreads fast in all age groups, and very few people have immunity. Sequencing shows whole gene segments from a bird strain mixed with those of a human strain.",
+   "task": "Which process best explains this?",
+   "options": [
+    {
+     "t": "Antigenic shift",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Antigenic drift",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Drift is a gradual build-up of point mutations that leads to seasonal outbreaks."
+    },
+    {
+     "t": "Neuraminidase inhibition",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "This is how oseltamivir works, not how new subtypes arise."
+    },
+    {
+     "t": "Vaccine mismatch",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      5
+     ],
+     "why": "A poor match can follow gradual change, but it does not mix whole gene segments."
+    },
+    {
+     "t": "Latent reactivation",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "Influenza is caught through respiratory droplets; it does not return from a latent store."
+    }
+   ],
+   "idea": "Antigenic shift is major reassortment between animal and human strains that can trigger a pandemic."
+  }
+ ]
+}

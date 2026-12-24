@@ -1,0 +1,265 @@
+{
+ "topic": "Chickenpox",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "chickenpox-sba-contact",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Contact in someone at risk",
+   "stem": "A 29-year-old woman who is 14 weeks pregnant spent yesterday afternoon with a nephew who came out in chickenpox that evening. She feels well. She grew up abroad and does not know whether she has had chickenpox or a vaccine against it.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Test her blood for varicella antibodies",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Reassure her that no action is needed",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This is right only if she has had chickenpox or a full vaccine course; her history is unknown."
+    },
+    {
+     "t": "Start aciclovir today without testing",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      18
+     ],
+     "why": "Aciclovir is for women who are not immune, so immunity should be checked first."
+    },
+    {
+     "t": "Admit her for intravenous aciclovir",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is for severe chickenpox in pregnancy; she is well."
+    },
+    {
+     "t": "Give her the varicella vaccine",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      18
+     ],
+     "why": "Vaccination is for prevention in children here; she needs her immunity checked."
+    }
+   ],
+   "idea": "A pregnant woman exposed to chickenpox with an unknown history should be tested for varicella antibodies."
+  },
+  {
+   "id": "chickenpox-sba-pregsevere",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Infection in pregnancy and newborns",
+   "stem": "A 31-year-old woman who is 26 weeks pregnant has had a widespread blistering rash for 3 days, caught from her son. She is now breathless with a dry cough. Respiratory rate is 28/min and oxygen saturation 91% on air.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Admit for intravenous aciclovir",
+     "role": "key",
+     "rows": [
+      25,
+      26
+     ]
+    },
+    {
+     "t": "Oral valaciclovir at home",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Oral treatment suits a rash without severe disease; her breathing is affected."
+    },
+    {
+     "t": "Urgent varicella antibody test",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This is for contacts without symptoms; she already has the disease."
+    },
+    {
+     "t": "Paracetamol and calamine lotion",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Symptom relief alone suits uncomplicated chickenpox."
+    },
+    {
+     "t": "Oral amoxicillin and review",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      12
+     ],
+     "why": "The likely cause is varicella pneumonia, so she needs antiviral treatment in hospital."
+    }
+   ],
+   "idea": "Severe chickenpox in pregnancy needs hospital admission and intravenous aciclovir."
+  },
+  {
+   "id": "chickenpox-sba-child",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "A well child",
+   "stem": "A 4-year-old boy has an itchy rash that began yesterday, with spots, blisters and a few scabs. His temperature is 38.4°C. He is drinking, playing and has no other illness. His father asks what to give him.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Paracetamol",
+     "role": "key",
+     "rows": [
+      15,
+      14
+     ]
+    },
+    {
+     "t": "Ibuprofen",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "It may cause serious skin infections in chickenpox, so it is avoided unless a doctor advises it."
+    },
+    {
+     "t": "Aspirin",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Aspirin should not be given to a child of this age."
+    },
+    {
+     "t": "Aciclovir",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      14
+     ],
+     "why": "Antivirals are used for people at risk of severe disease; he is a well child."
+    },
+    {
+     "t": "Flucloxacillin",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This would treat a bacterial skin infection, and nothing here suggests one."
+    }
+   ],
+   "idea": "Uncomplicated chickenpox in a child is treated with symptom relief, such as paracetamol for fever."
+  },
+  {
+   "id": "chickenpox-sba-skin",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Complications",
+   "stem": "A 3-year-old girl had chickenpox that was getting better. On day 5 her fever returns, and the skin around several scabs on her thigh is red, hot, swollen and very tender. She is miserable but alert.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Streptococcal skin infection",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Eczema herpeticum",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This is on the list for a blistering rash, but hot, tender spreading redness suggests bacteria."
+    },
+    {
+     "t": "Contact dermatitis from calamine",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      15
+     ],
+     "why": "Contact dermatitis can mimic the rash, but it does not explain a returning fever."
+    },
+    {
+     "t": "A normal new crop of spots",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "New spots can appear beside old ones, but not as hot, swollen, tender skin."
+    },
+    {
+     "t": "Reactivation as shingles",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Shingles comes from latent virus later on, not in the first week of chickenpox."
+    }
+   ],
+   "idea": "Bacterial infection of the skin lesions, often streptococcal or staphylococcal, was the most common complication in children in hospital with chickenpox."
+  },
+  {
+   "id": "chickenpox-sba-newborn",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Infection in pregnancy and newborns",
+   "stem": "A mother develops a chickenpox rash the day before giving birth at term. The baby looks well at birth. The neonatal team starts treatment at once.",
+   "task": "Why is this baby at high risk of severe disease?",
+   "options": [
+    {
+     "t": "The baby has no protective maternal antibody",
+     "role": "key",
+     "rows": [
+      28,
+      29
+     ]
+    },
+    {
+     "t": "The baby has fetal varicella syndrome",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "That follows infection in early or mid-pregnancy, not at term."
+    },
+    {
+     "t": "The virus is latent in the baby's ganglia",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Latency follows a first infection and leads to shingles, not to severe newborn disease."
+    },
+    {
+     "t": "Aciclovir does not work in newborns",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Aciclovir is part of the recommended treatment for this baby."
+    },
+    {
+     "t": "The mother's lesions have crusted over",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Crusted lesions mark the end of spread; hers have only just appeared."
+    }
+   ],
+   "idea": "A newborn exposed around birth may develop fulminant infection because it lacks protective antibodies from the mother."
+  }
+ ]
+}
