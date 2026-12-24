@@ -1,0 +1,278 @@
+{
+ "topic": "Infertility",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "infert-sba-semen",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Test both partners",
+   "stem": "A 31-year-old woman and her 33-year-old husband have been trying to conceive for 14 months, with regular unprotected sex. Her periods come every 28 days, and her blood progesterone, taken at the right time in her cycle, shows that she is ovulating. Chlamydia tests are negative in both partners. She has had no pelvic infection or surgery. He has had no tests of his own fertility.",
+   "task": "Which investigation is most appropriate next?",
+   "options": [
+    {
+     "t": "Semen analysis",
+     "role": "key",
+     "rows": [
+      19,
+      16
+     ]
+    },
+    {
+     "t": "Laparoscopy with dye",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      19
+     ],
+     "why": "This is usually only used when a tubal or pelvic problem is likely, and she has no history to suggest one."
+    },
+    {
+     "t": "Serum gonadotrophins",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "This is offered to women with irregular periods; hers are regular and she is ovulating."
+    },
+    {
+     "t": "Repeat serum progesterone",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This checks for ovulation, which has already been shown."
+    },
+    {
+     "t": "Thyroid function tests",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      17
+     ],
+     "why": "Thyroid disease can prevent ovulation, but she is ovulating."
+    }
+   ],
+   "idea": "Tests to find the cause of infertility in men include semen analysis, and both partners should be assessed."
+  },
+  {
+   "id": "infert-sba-clomifene",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the cause",
+   "stem": "A 29-year-old woman has been trying to conceive for 2 years. She has periods only every 2 to 3 months, acne and excess facial hair. Ultrasound shows many small follicles in both ovaries, and tests show that she is not ovulating. Her thyroid function is normal, her fallopian tubes are open, and her partner's semen analysis is normal.",
+   "task": "Which treatment acts directly on the cause of her infertility?",
+   "options": [
+    {
+     "t": "Clomifene",
+     "role": "key",
+     "rows": [
+      23,
+      5
+     ]
+    },
+    {
+     "t": "Tubal surgery",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is for blocked or scarred tubes; hers are open."
+    },
+    {
+     "t": "In vitro fertilisation",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      23
+     ],
+     "why": "This may be recommended when other treatments have not worked; she has not yet had medicine to help her ovulate."
+    },
+    {
+     "t": "Antibiotics for chlamydia",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      5
+     ],
+     "why": "Chlamydia can affect fertility, but her tubes are open and her problem is failed ovulation."
+    },
+    {
+     "t": "High-dose ibuprofen",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "High doses of NSAIDs can make it more difficult to conceive."
+    }
+   ],
+   "idea": "Clomifene encourages the monthly release of an egg in women who do not ovulate regularly."
+  },
+  {
+   "id": "infert-sba-unexplained",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treat the cause",
+   "stem": "A 32-year-old woman and her partner have been trying to conceive for 2 years. She ovulates regularly, her tubes are open, and his semen analysis is normal. No cause has been found in either partner. She has read about clomifene and asks for a prescription.",
+   "task": "What is the best explanation to give her about clomifene?",
+   "options": [
+    {
+     "t": "It is unlikely to help her get pregnant",
+     "role": "key",
+     "rows": [
+      25,
+      9
+     ]
+    },
+    {
+     "t": "It is reserved for women with blocked tubes",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      26
+     ],
+     "why": "Blocked tubes may need surgery; clomifene is for women who do not ovulate regularly."
+    },
+    {
+     "t": "It works mainly by improving sperm movement",
+     "role": "do not",
+     "rows": [
+      23,
+      19
+     ],
+     "why": "Clomifene acts by encouraging the release of an egg."
+    },
+    {
+     "t": "It should follow a course of metformin",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      9
+     ],
+     "why": "Metformin mainly helps women with PMOS, and she ovulates regularly."
+    },
+    {
+     "t": "It is used only after IVF has failed",
+     "role": "do not",
+     "rows": [
+      27,
+      25
+     ],
+     "why": "IVF may be recommended when other treatments have not worked, not before them."
+    }
+   ],
+   "idea": "Medicine that stimulates the ovaries is not recommended for unexplained infertility, because it has not been found to increase the chance of pregnancy."
+  },
+  {
+   "id": "infert-sba-tubal",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Check the tubes",
+   "stem": "A 30-year-old woman has been trying to conceive for 18 months. She was treated for pelvic inflammatory disease twice in her early twenties. Her periods are regular, and a blood test shows that she is ovulating. Pelvic examination is normal. Her partner has a normal semen analysis.",
+   "task": "What is the most likely cause of the infertility?",
+   "options": [
+    {
+     "t": "Scarred fallopian tubes",
+     "role": "key",
+     "rows": [
+      6,
+      22
+     ]
+    },
+    {
+     "t": "Polyendocrine metabolic ovarian syndrome",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      17
+     ],
+     "why": "This causes problems with ovulation, but she is ovulating."
+    },
+    {
+     "t": "Undescended testicles",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      19
+     ],
+     "why": "These can harm semen quality, but his semen analysis is normal."
+    },
+    {
+     "t": "Underactive thyroid gland",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      17
+     ],
+     "why": "This can prevent ovulation, but she is ovulating."
+    },
+    {
+     "t": "Poor sperm movement",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      19
+     ],
+     "why": "This is a common cause in men, but his semen analysis is normal."
+    }
+   ],
+   "idea": "Pelvic inflammatory disease can damage and scar the fallopian tubes, making it virtually impossible for an egg to reach the womb."
+  },
+  {
+   "id": "infert-sba-ohss",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "IVF and its risks",
+   "stem": "A 34-year-old woman is having IVF. She has been injecting medicine to increase her egg supply. She now has abdominal pain and bloating. She has no fever or vaginal bleeding, and no embryo has been transferred yet. Ultrasound shows that both ovaries are very large, with many follicles.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Ovarian hyperstimulation syndrome",
+     "role": "key",
+     "rows": [
+      30
+     ]
+    },
+    {
+     "t": "Ectopic pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "The risk is slightly higher after IVF, but no embryo has been transferred."
+    },
+    {
+     "t": "Pelvic inflammatory disease",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      30
+     ],
+     "why": "She has no fever, and this would not make both ovaries very large with many follicles."
+    },
+    {
+     "t": "Polyendocrine metabolic ovarian syndrome",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      30
+     ],
+     "why": "This causes ovulation problems over months to years, not sudden painful enlargement during stimulation."
+    },
+    {
+     "t": "Multiple pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "This can follow transfer of more than one embryo; none has been transferred."
+    }
+   ],
+   "idea": "Medicine that stimulates ovulation carries a small chance of ovarian hyperstimulation syndrome, in which the ovaries become large and painful."
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "topic": "Superior vena cava obstruction",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "svco-sba-ct",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Image, then get tissue",
+   "stem": "A 64-year-old man with a 40 pack-year history has had facial swelling, breathlessness and a feeling of fullness in his head for 3 weeks. He has distended veins over his neck and chest. He is alert, with no stridor. A chest X-ray shows a widened mediastinum.",
+   "task": "Which investigation is most helpful next?",
+   "options": [
+    {
+     "t": "Contrast-enhanced CT of the chest",
+     "role": "key",
+     "rows": [
+      17,
+      16
+     ]
+    },
+    {
+     "t": "Duplex ultrasound of the neck veins",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "This can find a clot in the jugular veins, but cannot show the superior vena cava adequately."
+    },
+    {
+     "t": "Echocardiography of the right heart",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      17
+     ],
+     "why": "This would suit suspected heart failure; his swelling is limited to the upper body, from a blocked vein."
+    },
+    {
+     "t": "Biopsy after a course of radiotherapy",
+     "role": "do not",
+     "rows": [
+      19,
+      17
+     ],
+     "why": "Radiotherapy first can make the later biopsy unable to give a diagnosis."
+    },
+    {
+     "t": "Repeat chest X-ray after diuretics",
+     "role": "do not",
+     "rows": [
+      22,
+      16
+     ],
+     "why": "The problem is obstruction rather than fluid overload, and a chest X-ray shows only indirect signs."
+    }
+   ],
+   "idea": "Contrast-enhanced CT is the most helpful imaging in superior vena cava obstruction, showing its extent and cause."
+  },
+  {
+   "id": "svco-sba-stridor",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First measures",
+   "stem": "A 58-year-old woman with known non-small cell lung cancer has a swollen face and arms. Over 2 hours, she has developed stridor and become confused. Oxygen saturation is 88% on air. CT last week showed compression of the superior vena cava.",
+   "task": "After her airway and breathing are supported, what is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Urgent endovascular stenting",
+     "role": "key",
+     "rows": [
+      23,
+      25,
+      24
+     ]
+    },
+    {
+     "t": "Urgent radiotherapy to the chest",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      23
+     ],
+     "why": "This takes longer to relieve symptoms, and she needs the vein reopened urgently."
+    },
+    {
+     "t": "Intravenous loop diuretic",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "The problem is obstruction, not fluid overload, and there is no clear evidence of benefit."
+    },
+    {
+     "t": "Systemic chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      23
+     ],
+     "why": "This can relieve symptoms in sensitive cancers when the obstruction is not life-threatening."
+    },
+    {
+     "t": "Anticoagulation alone",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      23
+     ],
+     "why": "This suits mild symptoms from thrombosis; hers is severe and caused by compression."
+    }
+   ],
+   "idea": "In life-threatening superior vena cava obstruction, stabilise airway, breathing and circulation, and urgently reopen the vein."
+  },
+  {
+   "id": "svco-sba-lymphoma",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Reopen the vein, treat the cause",
+   "stem": "A 24-year-old man has facial swelling and distended neck veins. He is comfortable, with normal oxygen saturation and no stridor or confusion. CT shows a large anterior mediastinal mass compressing the superior vena cava. Biopsy confirms high-grade non-Hodgkin lymphoma.",
+   "task": "What is the most appropriate treatment to relieve the obstruction?",
+   "options": [
+    {
+     "t": "Systemic chemotherapy",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Surgical bypass of the vein",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "The vein can be relieved without surgery; this cancer is sensitive to chemotherapy."
+    },
+    {
+     "t": "Catheter-directed thrombectomy",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "This is for highly symptomatic thrombosis; his vein is compressed by a tumour."
+    },
+    {
+     "t": "Emergency superior vena cava stent",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      26
+     ],
+     "why": "This is for life-threatening features or poor response; he is stable with a chemotherapy-sensitive cancer."
+    },
+    {
+     "t": "Loop diuretic and fluid restriction",
+     "role": "do not",
+     "rows": [
+      22,
+      26
+     ],
+     "why": "The problem is obstruction rather than fluid overload."
+    }
+   ],
+   "idea": "When superior vena cava obstruction is not life-threatening, systemic chemotherapy can effectively relieve symptoms in chemotherapy-sensitive cancers."
+  },
+  {
+   "id": "svco-sba-line",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What blocks it",
+   "stem": "A 45-year-old woman has short bowel syndrome and is fed through a long-term tunnelled central venous catheter. Over 10 days, her face and both arms have become swollen and her chest wall veins are prominent. CT shows no mass in the chest.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Thrombosis in the vein",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Small cell carcinoma of the lung",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      11
+     ],
+     "why": "This is a classic cause, but CT shows no mass and she has a central venous catheter."
+    },
+    {
+     "t": "Non-Hodgkin lymphoma",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      11
+     ],
+     "why": "This is a common malignant cause, but CT shows no mass in the chest."
+    },
+    {
+     "t": "Fluid overload from feeds",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      15
+     ],
+     "why": "Overload does not explain swelling limited to the upper body with prominent chest wall veins."
+    },
+    {
+     "t": "Compression by thymoma",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      11
+     ],
+     "why": "Thymoma can obstruct the vein, but a mass would be seen on CT."
+    }
+   ],
+   "idea": "Non-malignant superior vena cava obstruction now often arises from thrombosis around devices such as catheters and pacemakers."
+  },
+  {
+   "id": "svco-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Swollen face, full veins",
+   "stem": "A 67-year-old man with a right hilar mass has a puffy face that is worst on waking. His neck veins are distended and do not collapse when he sits up. His legs are not swollen.",
+   "task": "What is the main reason for his facial swelling?",
+   "options": [
+    {
+     "t": "Raised venous pressure in the upper body",
+     "role": "key",
+     "rows": [
+      15,
+      2
+     ]
+    },
+    {
+     "t": "Raised pressure throughout the venous system",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      22
+     ],
+     "why": "Obstruction of the superior vena cava raises pressure in the upper body, and his legs are not swollen."
+    },
+    {
+     "t": "Low protein levels in the blood",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      5
+     ],
+     "why": "This would cause general oedema, not swelling with distended neck veins alone."
+    },
+    {
+     "t": "Salt and water retention by the kidneys",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      15
+     ],
+     "why": "The problem in superior vena cava obstruction is blocked flow, not fluid overload."
+    },
+    {
+     "t": "Tumour blocking the lymphatics of the face",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      15
+     ],
+     "why": "Tumour can block the vein from inside or outside; distended neck veins point to a venous cause."
+    }
+   ],
+   "idea": "The features of superior vena cava obstruction are determined by raised venous pressure in the upper body."
+  }
+ ]
+}

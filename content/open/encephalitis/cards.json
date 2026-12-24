@@ -1,0 +1,88 @@
+{
+ "topic": "Encephalitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "cards": [
+  {
+   "id": "encephalitis-cause",
+   "kind": "recall",
+   "front": "What is the most common cause of encephalitis?",
+   "back": "Herpes simplex virus.",
+   "rows": [
+    3
+   ],
+   "story_step": "Inflammation of the brain"
+  },
+  {
+   "id": "encephalitis-drug",
+   "kind": "recall",
+   "front": "Which drug is started as soon as encephalitis is suspected?",
+   "back": "Intravenous aciclovir.",
+   "rows": [
+    22
+   ],
+   "story_step": "Treat before the cause is known"
+  },
+  {
+   "id": "encephalitis-delay",
+   "kind": "trap",
+   "front": "Which two tests must not delay aciclovir in suspected encephalitis?",
+   "back": "Brain imaging and lumbar puncture.",
+   "rows": [
+    23
+   ],
+   "story_step": "Treat before the cause is known"
+  },
+  {
+   "id": "encephalitis-why",
+   "kind": "why",
+   "front": "Why is aciclovir given before the cause of encephalitis is known?",
+   "back": "Herpes simplex is common and often fatal, and early treatment helps.",
+   "rows": [
+    24
+   ],
+   "story_step": "Treat before the cause is known"
+  },
+  {
+   "id": "encephalitis-kidney",
+   "kind": "recall",
+   "front": "Which organ needs monitoring during aciclovir for encephalitis?",
+   "back": "The kidneys.",
+   "rows": [
+    25
+   ],
+   "story_step": "Treat before the cause is known"
+  },
+  {
+   "id": "encephalitis-mri",
+   "kind": "recall",
+   "front": "Where does MRI typically show changes in herpes simplex encephalitis?",
+   "back": "The medial temporal lobes.",
+   "rows": [
+    21
+   ],
+   "story_step": "Find the cause"
+  },
+  {
+   "id": "encephalitis-pcr",
+   "kind": "trap",
+   "front": "Why is an early lumbar puncture repeated in suspected encephalitis?",
+   "back": "The first PCR may be negative.",
+   "rows": [
+    17,
+    16
+   ],
+   "story_step": "Find the cause"
+  },
+  {
+   "id": "encephalitis-relapse",
+   "kind": "recall",
+   "front": "Which antibodies are tested for when symptoms return after herpes simplex encephalitis?",
+   "back": "Anti-NMDA receptor antibodies.",
+   "rows": [
+    30
+   ],
+   "story_step": "When it is severe, and afterwards"
+  }
+ ]
+}

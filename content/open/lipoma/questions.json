@@ -1,0 +1,278 @@
+{
+ "topic": "Lipoma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "lipo-sba-leave",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Leave it or remove it",
+   "stem": "A 52-year-old woman has had a lump on her upper back for 6 years. It is 2 cm across, soft and painless, and slips slightly under the skin when pressed. The overlying skin is normal. It has not changed, and she can lie on it comfortably.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Explain that it can be left alone",
+     "role": "key",
+     "rows": [
+      25,
+      8,
+      26
+     ]
+    },
+    {
+     "t": "Refer for MRI of the upper back",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "Scans are for doubt or warning features, and this lump has neither."
+    },
+    {
+     "t": "Refer her to a sarcoma centre",
+     "role": "do not",
+     "rows": [
+      28,
+      17
+     ],
+     "why": "This is for a deep or very large fatty mass; hers is small, soft and unchanged."
+    },
+    {
+     "t": "Excise the lump on the NHS",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Removal is for a lipoma that is growing or causing symptoms because of its position."
+    },
+    {
+     "t": "Aspirate it and send fluid to the laboratory",
+     "role": "do not",
+     "rows": [
+      11,
+      25
+     ],
+     "why": "A lipoma is solid fat, not a fluid-filled cyst."
+    }
+   ],
+   "idea": "Lipomas are harmless and do not usually need treatment or removal."
+  },
+  {
+   "id": "lipo-sba-deep",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to scan",
+   "stem": "A 61-year-old man has noticed a painless lump in his right thigh. It has doubled in size over 5 months. On examination it is firm, about 9 cm across, and becomes fixed when he tenses the thigh. The skin looks normal and he feels well.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent imaging of the thigh",
+     "role": "key",
+     "rows": [
+      17,
+      19,
+      15
+     ]
+    },
+    {
+     "t": "Reassurance and review in a year",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "A firm, fixed, growing lump needs further assessment without delay."
+    },
+    {
+     "t": "Excision under local anaesthetic",
+     "role": "do not",
+     "rows": [
+      17,
+      23
+     ],
+     "why": "A possible sarcoma needs imaging and tissue diagnosis before any planned removal."
+    },
+    {
+     "t": "A course of oral flucloxacillin",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Antibiotics are for infection, and he has no pain, warmth or redness."
+    },
+    {
+     "t": "Duplex scan for a venous clot",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      17
+     ],
+     "why": "A clot does not cause a firm lump that has grown for months."
+    }
+   ],
+   "idea": "A lump that is firm, fixed or has recently grown should have imaging first, by ultrasound, MRI or both."
+  },
+  {
+   "id": "lipo-sba-cyst",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Other lumps",
+   "stem": "A 38-year-old man has a round lump on his neck that has grown slowly over 2 years. It is 1 cm across, smooth and attached to the skin. There is a small dark spot at its centre. It is not red or tender.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Skin cyst",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Lipoma",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      11
+     ],
+     "why": "A lipoma lies under the skin, is soft, and has no central dark spot."
+    },
+    {
+     "t": "Skin abscess",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      11
+     ],
+     "why": "An abscess may feel painful and warm, and his lump is neither."
+    },
+    {
+     "t": "Angiolipoma",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "This is usually a tender nodule, often one of several, on the forearm."
+    },
+    {
+     "t": "Liposarcoma",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      11
+     ],
+     "why": "This is usually a deep mass in a limb or behind the peritoneum."
+    }
+   ],
+   "idea": "A skin cyst is a round lump just under the skin that sometimes has a small dark spot in the middle."
+  },
+  {
+   "id": "lipo-sba-mri",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When to scan",
+   "stem": "A 58-year-old woman has MRI for a large fatty lump deep in the calf. The report describes thick, irregular septa that enhance with contrast, and small nodules that are not fat. There is no bone involvement. She has no pain.",
+   "task": "Which diagnosis do these findings suggest?",
+   "options": [
+    {
+     "t": "Atypical lipomatous tumour",
+     "role": "key",
+     "rows": [
+      21,
+      13
+     ]
+    },
+    {
+     "t": "Simple intramuscular lipoma",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "A lipoma is typically uniform fat with thin, even septa."
+    },
+    {
+     "t": "Ruptured epidermoid cyst",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      21
+     ],
+     "why": "A cyst lies just under the skin and contains fluid or pus, not a large mass of fat."
+    },
+    {
+     "t": "Deep muscle abscess",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      21
+     ],
+     "why": "An abscess contains pus and is painful; this mass is mostly fat."
+    },
+    {
+     "t": "Superficial angiolipoma",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      21
+     ],
+     "why": "These are small tender nodules under the skin, often on the forearm."
+    }
+   ],
+   "idea": "Thick, irregular septa that enhance with contrast point to an atypical lipomatous tumour rather than a lipoma."
+  },
+  {
+   "id": "lipo-sba-remove",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Leave it or remove it",
+   "stem": "A 45-year-old decorator has a soft, mobile 4 cm lump over the front of his shoulder. It has been there for 3 years. Ultrasound shows a superficial lipoma. The strap of his work harness now rubs on it every day, causing pain that stops him working.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Surgical removal with histology",
+     "role": "key",
+     "rows": [
+      26,
+      27
+     ]
+    },
+    {
+     "t": "Reassurance and no treatment",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "Most lipomas are left alone, but the position of this one is causing symptoms."
+    },
+    {
+     "t": "Image-guided biopsy at a sarcoma centre",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This is for deep or very large fatty masses; his is superficial and typical."
+    },
+    {
+     "t": "Antibiotics and incision for drainage",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This treats an abscess, and his lump is solid fat without infection."
+    },
+    {
+     "t": "Yearly ultrasound to watch for change",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      26
+     ],
+     "why": "A scan has already confirmed the diagnosis, and this would not help his symptoms."
+    }
+   ],
+   "idea": "A lipoma may be removed if it is growing or causing symptoms because of where it is, and it may be sent to a laboratory."
+  }
+ ]
+}

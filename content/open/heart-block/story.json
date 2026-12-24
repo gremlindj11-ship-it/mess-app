@@ -1,0 +1,192 @@
+{
+  "trim": true,
+  "topic": "Heart block",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the degrees of block, causes including reversible ones, symptoms, ECG, vagal mimics, when to treat, atropine, pacing, digoxin with beta-blockers, and driving.",
+  "not_covered": "The gaps list PR interval limits, drug doses, bundle branch block and congenital block.",
+  "idea": "The pattern of dropped beats shows where conduction fails; block below the node is dangerous and usually needs a pacemaker, once reversible causes are excluded.",
+  "idea_rows": [
+    5,
+    6,
+    9,
+    13,
+    25
+  ],
+  "steps": [
+    {
+      "h": "Reading the pattern",
+      "bridge": "Impulses from the atria are delayed or blocked on the way to the ventricles.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "First-degree: the PR interval is prolonged."
+        },
+        {
+          "row": 4,
+          "short": "Mobitz type I (Wenckebach): the PR interval lengthens until a QRS complex is dropped."
+        },
+        {
+          "row": 5,
+          "short": "Mobitz type II: the PR interval does not visibly change before and after a dropped beat."
+        },
+        {
+          "row": 9,
+          "short": "Complete: atrial and ventricular activation are fully dissociated."
+        },
+        {
+          "row": 10,
+          "short": "The ventricles then rely on an escape rhythm from the His bundle or ventricular muscle."
+        }
+      ]
+    },
+    {
+      "h": "Finding the cause",
+      "bridge": "Some causes are reversible.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Heart conditions such as coronary heart disease or a heart attack are common causes."
+        },
+        {
+          "row": 12,
+          "short": "Inferior infarction may damage the atrioventricular node."
+        },
+        {
+          "row": 7,
+          "short": "Age-related fibrosis is the most common cause of Mobitz type II block."
+        },
+        {
+          "row": 13,
+          "short": "Reversible causes include hypothyroidism, medicines, ischaemia, Lyme disease and electrolyte disturbance."
+        },
+        {
+          "row": 27,
+          "short": "With digoxin and a beta-blocker, toxicity must be considered if the patient is bradycardic or hypotensive."
+        }
+      ]
+    },
+    {
+      "h": "How it shows",
+      "bridge": "Some people have no symptoms.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Symptoms may include dizziness, fainting, chest pain, tiredness and breathlessness."
+        },
+        {
+          "row": 17,
+          "short": "Third-degree block may cause hypotension, syncope, angina and heart failure, and can be fatal."
+        },
+        {
+          "row": 15,
+          "short": "Lyme disease of the heart most commonly presents as atrioventricular block."
+        }
+      ]
+    },
+    {
+      "h": "Confirming it",
+      "bridge": "A tracing is the key test.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 18,
+          "short": "An ECG is the main diagnostic test."
+        },
+        {
+          "row": 19,
+          "short": "A benign vagal surge can resemble Mobitz type II, but the sinus rate slows too."
+        }
+      ]
+    },
+    {
+      "h": "Treatment",
+      "bridge": "Treatment depends on the type, the symptoms and the cause.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "First-degree block does not usually need treatment."
+        },
+        {
+          "row": 6,
+          "short": "Mobitz type II is an indication for a pacemaker."
+        },
+        {
+          "row": 8,
+          "short": "It may progress to complete heart block."
+        },
+        {
+          "row": 22,
+          "short": "Intravenous atropine comes first for slow rhythms, then adrenaline or isoprenaline and transcutaneous pacing."
+        },
+        {
+          "row": 23,
+          "short": "Atropine carries more risk when the block is at the His-Purkinje level."
+        },
+        {
+          "row": 25,
+          "short": "Complete block with no reversible cause often needs a permanent pacemaker."
+        }
+      ]
+    },
+    {
+      "h": "Pacing and driving",
+      "bridge": "Pacing may be temporary or permanent.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Transcutaneous pacing must be confirmed by both electrical and mechanical capture."
+        },
+        {
+          "row": 26,
+          "short": "In inferior STEMI, conduction improves in some patients after reperfusion, while temporary pacing may be required if significant bradycardia persists."
+        },
+        {
+          "row": 28,
+          "short": "In drug toxicity, pacing alone is not enough without treating the cause."
+        },
+        {
+          "row": 29,
+          "short": "Anyone with a pacemaker must tell the DVLA."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Heart block",
+          "url": "https://www.nhs.uk/conditions/heart-block/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Lengthening PR, then a dropped beat: Wenckebach. Constant PR, then a dropped beat: Mobitz type II.",
+    "Mobitz type II is an indication for a pacemaker even without symptoms.",
+    "Look for drugs, potassium and ischaemia before a permanent pacemaker."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "PR interval limits"
+    },
+    {
+      "t": "Atropine and isoprenaline doses"
+    },
+    {
+      "t": "Bundle branch block"
+    },
+    {
+      "t": "Congenital heart block and maternal lupus"
+    }
+  ]
+}

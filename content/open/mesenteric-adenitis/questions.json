@@ -1,0 +1,269 @@
+{
+ "topic": "Mesenteric adenitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mesad-sba-support",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Surgeons first, then support",
+   "stem": "A 9-year-old boy has had pain in the right lower abdomen for 2 days, after a cold last week. He has vomited once and has eaten breakfast. His temperature is 37.9°C and his abdomen is soft, with mild tenderness that moves when he turns onto his side. Ultrasound shows a normal appendix and a cluster of enlarged mesenteric nodes. The surgical team has seen him.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Fluids and paracetamol, with explanation",
+     "role": "key",
+     "rows": [
+      20,
+      21
+     ]
+    },
+    {
+     "t": "Appendicectomy, to stop the pain returning",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "There is no reason to believe that this changes the course of the disease."
+    },
+    {
+     "t": "Biopsy of an enlarged mesenteric node",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "Patients recover without lasting effects; explanation and reassurance are needed."
+    },
+    {
+     "t": "Stool culture for Yersinia before going home",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is advised only when there is diarrhoea, especially bloody diarrhoea."
+    },
+    {
+     "t": "Colonoscopy for inflammatory bowel disease",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This can cause secondary nodes, but nothing here suggests it."
+    }
+   ],
+   "idea": "Once mesenteric adenitis is definitely diagnosed, care is supportive: fluids, pain relief and a clear explanation."
+  },
+  {
+   "id": "mesad-sba-surgeon",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Surgeons first, then support",
+   "stem": "An 11-year-old girl has had abdominal pain for 18 hours. It began around the umbilicus and is now fixed in the right iliac fossa. She had a sore throat a week ago. She has not eaten, has vomited 3 times and lies very still. Her temperature is 38.4°C and her abdomen is rigid on the right. Ultrasound will not be available until tomorrow.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent surgical review",
+     "role": "key",
+     "rows": [
+      19,
+      12,
+      13
+     ]
+    },
+    {
+     "t": "Oral ibuprofen and review by the family doctor",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "Supportive care follows only once mesenteric adenitis is definitely diagnosed."
+    },
+    {
+     "t": "Wait for the ultrasound before calling anyone",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Patients who need surgery must be identified quickly."
+    },
+    {
+     "t": "Blood test for glandular fever",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This is advised for signs such as swollen neck nodes; it would not explain a rigid abdomen."
+    },
+    {
+     "t": "Reassurance that swollen nodes will settle",
+     "role": "do not",
+     "rows": [
+      13,
+      19
+     ],
+     "why": "True rigidity is usually absent in mesenteric adenitis."
+    }
+   ],
+   "idea": "The first aim is to identify quickly any patient who needs surgery; true rigidity is usually absent in mesenteric adenitis."
+  },
+  {
+   "id": "mesad-sba-us",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 7-year-old boy is in the emergency department with right-sided abdominal pain and a temperature of 38.1°C. He had a runny nose 5 days ago. White cell count is 13.2 × 10⁹/L, C-reactive protein is 28 mg/L, and his urine is clear. He is tender on the right, and the surgeon is unsure if this is appendicitis.",
+   "task": "Which investigation is most useful now?",
+   "options": [
+    {
+     "t": "Ultrasound",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Repeat C-reactive protein",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "It is of very limited use in telling who has mesenteric adenitis."
+    },
+    {
+     "t": "Stool culture for Salmonella",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is advised only when there is diarrhoea."
+    },
+    {
+     "t": "Epstein-Barr virus antibodies",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "These are advised when signs suggest glandular fever."
+    },
+    {
+     "t": "Repeat white cell count",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "It is often raised, but is of very limited use in telling who has it."
+    }
+   ],
+   "idea": "Ultrasound is the main test for mesenteric adenitis: it can show the enlarged nodes and look at the appendix."
+  },
+  {
+   "id": "mesad-sba-tell",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Clues on examination",
+   "stem": "A 10-year-old girl has pain in the right lower abdomen for 1 day. She has had a cough and sore throat for 4 days. Her temperature is 38.2°C. She is hungry, walks to the couch and chats during the examination. Tenderness is deep and mild, reaches up towards the epigastrium, and moves to the left when she lies on her left side. There is no rigidity.",
+   "task": "Which diagnosis is most likely?",
+   "options": [
+    {
+     "t": "Mesenteric adenitis",
+     "role": "key",
+     "rows": [
+      12,
+      11,
+      10,
+      7
+     ]
+    },
+    {
+     "t": "Acute appendicitis",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      26
+     ],
+     "why": "Tenderness is more fixed in appendicitis, and loss of appetite is more common."
+    },
+    {
+     "t": "Intussusception",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is also considered, but the recent cold and shifting tenderness fit mesenteric adenitis."
+    },
+    {
+     "t": "Ovarian torsion",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This can look similar, but it does not explain the cold or the shifting tenderness."
+    },
+    {
+     "t": "Urinary tract infection",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      15
+     ],
+     "why": "This can look similar, so urinalysis may help, but the shifting tenderness fits adenitis."
+    }
+   ],
+   "idea": "In mesenteric adenitis, the painful area tends to shift when the child is moved, and the child does not usually look very unwell."
+  },
+  {
+   "id": "mesad-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What it is",
+   "stem": "A 12-year-old boy has abdominal pain, fever and loose stools without blood. Ultrasound shows several enlarged mesenteric nodes, slight thickening of the end of the small bowel and a normal appendix. He was well before, his growth is normal, and nobody at home is ill.",
+   "task": "What is the most likely cause of the enlarged nodes?",
+   "options": [
+    {
+     "t": "A viral infection of the terminal ileum",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Tuberculosis of the mesenteric nodes",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "In most cases the cause is thought to be viral."
+    },
+    {
+     "t": "Early appendicitis not yet seen on the scan",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      16
+     ],
+     "why": "Appendicitis can cause secondary nodes, but his appendix looks normal."
+    },
+    {
+     "t": "Sarcoidosis affecting the bowel",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This is one of the rarer causes of secondary mesenteric adenitis."
+    },
+    {
+     "t": "Salmonella infection of the bloodstream",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Salmonella is seen with it at times, but most cases are thought to be viral."
+    }
+   ],
+   "idea": "In most cases, mesenteric adenitis is thought to be caused by a viral infection of the terminal ileum."
+  }
+ ]
+}

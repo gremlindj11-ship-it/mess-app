@@ -1,0 +1,189 @@
+{
+  "trim": true,
+  "topic": "Cardiomyopathy",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the main types, inheritance, outflow obstruction, symptoms, ECG, imaging, family testing, treatment by type, stroke prevention, defibrillators, peripartum disease and takotsubo.",
+  "not_covered": "The gaps list wall-thickness and ejection-fraction cut-offs, murmurs, mavacamten and amyloid treatment.",
+  "idea": "The wall may be stretched, thickened, stiff or scarred; that pattern explains the symptoms and guides treatment.",
+  "idea_rows": [
+    2,
+    4,
+    7,
+    13,
+    14
+  ],
+  "steps": [
+    {
+      "h": "Four patterns",
+      "bridge": "The walls of the heart chambers become stretched, thickened, stiff or scarred.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Dilated: enlarged ventricles with poor systolic function, not explained by loading or coronary disease."
+        },
+        {
+          "row": 7,
+          "short": "Hypertrophic: a thickened left ventricle without hypertension or aortic stenosis to explain it."
+        },
+        {
+          "row": 13,
+          "short": "Restrictive: a stiff myocardium that fills poorly, with near-normal systolic function early on."
+        },
+        {
+          "row": 14,
+          "short": "Arrhythmogenic: muscle replaced by fatty and fibrous scar, usually with rhythm problems."
+        },
+        {
+          "row": 3,
+          "short": "Most types are inherited, but some are acquired or unexplained."
+        },
+        {
+          "row": 8,
+          "short": "Hypertrophic disease is autosomal dominant, with variable penetrance."
+        }
+      ]
+    },
+    {
+      "h": "When the outflow is blocked",
+      "bridge": "In hypertrophic disease, shape matters.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 9,
+          "short": "The thick septum favours the anterior mitral leaflet moving towards it in systole, narrowing the outflow tract."
+        },
+        {
+          "row": 22,
+          "short": "Dehydration and excessive alcohol reduce preload, worsen obstruction and should be avoided."
+        },
+        {
+          "row": 21,
+          "short": "Diuretics should be used cautiously for the same reason."
+        }
+      ]
+    },
+    {
+      "h": "How it shows",
+      "bridge": "Each type has its own picture.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Dilated disease usually brings progressive breathlessness, ankle swelling and orthopnoea."
+        },
+        {
+          "row": 11,
+          "short": "Most patients with hypertrophic disease have no symptoms, but should be monitored regularly."
+        },
+        {
+          "row": 10,
+          "short": "Others have dizziness, chest pain, breathlessness or temporary loss of consciousness."
+        },
+        {
+          "row": 12,
+          "short": "It is the most common cause of sudden unexpected death in childhood and in young athletes."
+        },
+        {
+          "row": 28,
+          "short": "Peripartum disease is often diagnosed late, because it mimics normal pregnancy."
+        },
+        {
+          "row": 29,
+          "short": "Takotsubo follows stress and resembles a heart attack, but is temporary and reversible."
+        }
+      ]
+    },
+    {
+      "h": "Tests",
+      "bridge": "Imaging defines the type.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Hypertrophic disease commonly shows high voltages, prominent inferolateral Q waves and T-wave inversion."
+        },
+        {
+          "row": 16,
+          "short": "Transthoracic echocardiography is the first-line imaging in hypertrophic disease."
+        },
+        {
+          "row": 17,
+          "short": "Contrast-enhanced cardiac MRI is recommended for everyone at first assessment and in follow-up."
+        },
+        {
+          "row": 27,
+          "short": "Coronary angiography should be considered when ischaemic disease mimics dilated cardiomyopathy."
+        },
+        {
+          "row": 18,
+          "short": "Genetic testing is recommended, with cascade testing of relatives when a causal variant is found."
+        }
+      ]
+    },
+    {
+      "h": "Treatment",
+      "bridge": "Treatment follows the type.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Non-vasodilating beta-blockers are first-line for symptomatic hypertrophic disease."
+        },
+        {
+          "row": 20,
+          "short": "Verapamil or diltiazem can help if beta-blockers are unsuitable or ineffective."
+        },
+        {
+          "row": 23,
+          "short": "Septal reduction is for obstruction with symptoms despite optimal medical therapy."
+        },
+        {
+          "row": 24,
+          "short": "Dilated disease with reduced ejection fraction is treated as heart failure."
+        },
+        {
+          "row": 25,
+          "short": "Hypertrophic disease with atrial fibrillation should be anticoagulated in all patients."
+        },
+        {
+          "row": 26,
+          "short": "An implantable defibrillator is recommended for secondary prevention, whatever the type."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Cardiomyopathy",
+          "url": "https://www.nhs.uk/conditions/cardiomyopathy/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Fainting or chest pain in a young person with a thick septum raises hypertrophic cardiomyopathy.",
+    "Lowering preload can worsen outflow obstruction.",
+    "Atrial fibrillation in hypertrophic cardiomyopathy means anticoagulation."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Wall-thickness, gradient and ejection-fraction cut-offs"
+    },
+    {
+      "t": "Murmurs and other bedside signs"
+    },
+    {
+      "t": "Mavacamten"
+    },
+    {
+      "t": "Treatment of cardiac amyloidosis"
+    }
+  ]
+}

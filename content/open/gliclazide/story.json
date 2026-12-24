@@ -1,0 +1,158 @@
+{
+  "trim": true,
+  "topic": "Gliclazide",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how gliclazide makes beta cells release insulin, hypoglycaemia and weight gain, medicines that slow its breakdown, who needs care, and treating toxicity.",
+  "not_covered": "The gaps list doses, glucose monitoring and its place beside newer diabetes medicines.",
+  "idea": "Gliclazide makes beta cells release insulin whatever the blood glucose level, so hypoglycaemia is the main risk.",
+  "idea_rows": [
+    2,
+    5,
+    7
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Gliclazide is a sulfonylurea.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Sulfonylureas are capable of dampening ATP-sensitive potassium channels in pancreatic β cells."
+        },
+        {
+          "row": 4,
+          "short": "The beta cell depolarises, voltage-dependent calcium channels open, and calcium entry stimulates insulin release."
+        },
+        {
+          "row": 5,
+          "short": "Insulin is released whatever the blood glucose level, which creates a risk of hypoglycaemia."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Gliclazide is used to treat type 2 diabetes.",
+      "pts": [
+        {
+          "row": 18,
+          "short": "To lower the risk of low blood sugar, people should follow advice about diet, which may include not skipping or delaying meals."
+        },
+        {
+          "row": 12,
+          "short": "It is not usually used in pregnancy or while breastfeeding."
+        }
+      ]
+    },
+    {
+      "h": "Side effects and why",
+      "bridge": "Hypoglycaemia is the most common side effect of sulfonylureas.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "It can happen with all of them, especially long-acting ones such as glibenclamide. They can also cause weight gain."
+        },
+        {
+          "row": 19,
+          "short": "Someone who gets symptoms of a hypo should eat or drink something sugary."
+        },
+        {
+          "row": 20,
+          "short": "People who feel sleepy or dizzy after taking gliclazide should not drive until the symptoms have gone."
+        },
+        {
+          "row": 8,
+          "short": "Stomach pain and diarrhoea are common."
+        },
+        {
+          "row": 9,
+          "short": "Serious effects are mostly rare: anaphylaxis, blood cell problems and liver problems."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Medicines that slow the breakdown of sulfonylureas can cause toxicity.",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Sulfonylureas are broken down by the liver enzyme CYP2C9, which fluconazole and voriconazole inhibit."
+        },
+        {
+          "row": 15,
+          "short": "In older people taking sulfonylureas, admission with hypoglycaemia was linked to recent co-trimoxazole, another inhibitor."
+        },
+        {
+          "row": 16,
+          "short": "Gliclazide may not mix well with insulin, semaglutide, some antibiotics such as clarithromycin, and some blood pressure or heart failure medicines."
+        },
+        {
+          "row": 17,
+          "short": "People taking gliclazide are best advised not to drink alcohol, because it can affect blood sugar."
+        },
+        {
+          "row": 11,
+          "short": "The starting dose is reduced in older people and people with liver or kidney problems."
+        },
+        {
+          "row": 10,
+          "short": "It may not suit people with severe kidney or liver disease or acute porphyria."
+        }
+      ]
+    },
+    {
+      "h": "Toxicity and stopping",
+      "bridge": "The first episode of hypoglycaemia in sulfonylurea toxicity needs an intravenous glucose bolus, then complex carbohydrates.",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Intravenous dextrose is used judiciously; ongoing use should be avoided, as glucose stimulates insulin release and perpetuates recurrent hypoglycaemia."
+        },
+        {
+          "row": 23,
+          "short": "Octreotide is recommended to prevent repeated hypoglycaemia, because it stops insulin secretion."
+        },
+        {
+          "row": 25,
+          "short": "Accidental or factitious sulfonylurea hypoglycaemia may look identical to insulinoma; exclude it by showing no drug in blood or urine at the time."
+        },
+        {
+          "row": 24,
+          "short": "Gliclazide is usually taken long term, and people should not stop taking it unless their doctor tells them to."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Gliclazide",
+          "url": "https://www.nhs.uk/medicines/gliclazide/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Sulfonylureas stimulate insulin release whatever the blood glucose level.",
+    "Fluconazole can cause sulfonylurea toxicity by slowing its breakdown.",
+    "Octreotide is recommended to prevent repeated hypoglycaemia in sulfonylurea toxicity."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "How often to check blood glucose"
+    },
+    {
+      "t": "Its place beside newer diabetes medicines"
+    },
+    {
+      "t": "How long to observe someone after toxicity"
+    }
+  ]
+}

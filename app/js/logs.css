@@ -1,0 +1,40 @@
+/* Quick logging on Placement (js/logs.js). Loaded with it. */
+.logbox{padding:14px 12px;border-bottom:1px solid var(--line);display:grid;gap:10px}.logbox>p{margin:0}
+.lbox{border:1px solid var(--line);border-radius:var(--r-card);background:var(--surface)}
+.lbox:focus-within{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.lbox textarea{display:block;width:100%;min-height:62px;padding:12px 14px 4px;border:0;outline:0;background:none;color:var(--text);font:inherit;font-size:17px;line-height:1.4;resize:none;field-sizing:content;max-height:40vh}
+.lbox textarea::placeholder{color:var(--muted);opacity:1}
+.ltools{display:flex;align-items:center;gap:8px;padding:4px 6px 6px;min-height:54px}#logsay{flex:1;line-height:1.3}
+.lmic{flex:none;width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:50%;background:none;color:var(--text);cursor:pointer}
+.lmic:hover{background:var(--tint)}.lmic.on{background:var(--acc);color:var(--on)}
+.lsave{min-height:42px;padding:0 22px;flex:none}.lsave[hidden]{display:none}
+#logmore{display:grid;gap:8px}#logmore:empty{display:none}
+.lagain{margin:0;display:flex;flex-wrap:wrap;gap:0 12px;align-items:center;min-height:36px}.lagain .tlink{min-height:36px}.lsend{margin:0}.lagain .tlink{flex:none;max-width:none;margin:0;color:var(--text)}
+.lsum{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:44px;padding:0 2px;border:0;background:none;color:var(--muted);font:inherit;font-size:15px;text-align:left;cursor:pointer}
+.lsum b{font-weight:600;color:var(--text);text-decoration:underline;text-underline-offset:3px}
+.lopts{display:grid}
+.lopt{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;font-size:15px}
+.lopts .lopt{border-top:1px solid var(--line)}
+.lopt .f{width:auto;max-width:62%;min-height:40px;border-color:transparent;background-color:transparent;text-align:right;text-align-last:right;font-weight:600}
+.lopt input[type=checkbox]{width:22px;height:22px;accent-color:var(--acc);margin-right:10px}
+.lopt.ltick{justify-content:flex-start;gap:4px}
+.lsaved{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:38px}.lsaved .tlink{max-width:none;margin:0}
+.ldone .lsaved{color:var(--text)}
+.lnext{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:46px;padding:0;border:0;border-top:1px solid var(--line);background:none;color:var(--text);font:inherit;text-align:left;cursor:pointer}.lnext span{color:var(--muted);font-size:20px}
+.lprog{margin:0;list-style:none;padding:10px 12px 12px;display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;border-bottom:1px solid var(--line)}
+.lprog li{display:grid;grid-template-columns:1fr auto;gap:5px 8px;font-size:14px}.lprog span{color:var(--muted)}.lprog b{font-weight:600}
+.lprog i{grid-column:1/-1;height:4px;border-radius:2px;background:linear-gradient(var(--acc),var(--acc)) 0/calc(var(--p)*100%) 100% no-repeat var(--tint)}
+.lgoals{padding:10px 12px;border-bottom:1px solid var(--line)}.lgoals p{margin:0 0 8px}
+.lgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.lgrid label{display:grid;gap:3px;font-size:13px}.lgrid input{min-height:40px;width:100%}
+.lwarn{margin:10px 12px}.lwarn p{margin:0 0 8px}.lwarn .qrow{display:flex;flex-wrap:wrap;gap:6px}
+.logmeta{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin:4px 0 6px}.logmeta .lfold{width:auto;min-height:38px;max-width:100%;flex:0 1 auto}.logmeta .lopt{justify-content:flex-start;gap:0;min-height:38px}
+.lmic:focus-visible,.lsum:focus-visible,.lnext:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#logsug{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);height:44px;margin:4px 8px 0;border-top:1px solid var(--line)}#logsug[hidden]{display:none}
+#logsug button{border:0;background:none;color:var(--text);font:inherit;font-size:15px;padding:0 8px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}#logsug button+button{box-shadow:inset 1px 0 0 var(--line)}#logsug button:hover{background:var(--tint)}
+#logsug .lhead{color:var(--muted)}#logsug kbd{margin-left:6px;font:500 11px/1 inherit;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 4px}
+.lsecs{display:grid}.lsec{display:grid;grid-template-columns:128px 1fr;gap:0 10px;align-items:start;border-top:1px solid var(--line);padding:2px 0}
+.lsec select{appearance:none;width:100%;min-height:40px;border:0;background:none;color:var(--muted);font:inherit;font-size:14px;padding:0 2px;cursor:pointer;text-overflow:ellipsis;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+.lsec p{margin:0;padding:9px 0;font-size:15px;line-height:1.4;white-space:pre-line;overflow-wrap:anywhere}
+.lkinds{border:0;border-top:1px solid var(--line);margin:0;padding:8px 0 10px;display:grid;grid-template-columns:repeat(auto-fill,minmax(106px,1fr));gap:0 8px}.lkinds legend{float:left;grid-column:1/-1;padding:0;font-size:15px}.lkinds label{display:flex;align-items:center;gap:8px;min-height:40px;font-size:15px}.lkinds input{width:20px;height:20px;accent-color:var(--acc);margin:0;flex:none}
+.lkdd .lkinds{border:0;min-width:270px}
+.lsec select:focus-visible,#logsug button:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}

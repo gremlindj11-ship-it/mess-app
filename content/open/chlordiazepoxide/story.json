@@ -1,0 +1,154 @@
+{
+  "trim": true,
+  "topic": "Chlordiazepoxide",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how chlordiazepoxide replaces lost GABA effect in alcohol withdrawal, regimens, delirium tremens, oversedation, liver disease, pregnancy, opioids, monitoring and stopping.",
+  "not_covered": "The gaps list doses, how withdrawal is scored, driving and what to do about an overdose.",
+  "idea": "Sudden loss of alcohol leaves too little GABA activity and too much glutamate activity; chlordiazepoxide strengthens the response to GABA while withdrawal settles.",
+  "idea_rows": [
+    3,
+    2,
+    4
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Chlordiazepoxide is a longer-acting benzodiazepine.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Stopping alcohol suddenly after regular use lowers GABA activity and raises glutamate activity, which leads to withdrawal."
+        },
+        {
+          "row": 2,
+          "short": "Benzodiazepines make the GABA A chloride channel more likely to open in response to GABA."
+        },
+        {
+          "row": 7,
+          "short": "Chlordiazepoxide has active metabolites, which can prolong its action and increase the risk of sedation."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Benzodiazepine reducing regimens are the standard medicine treatment for alcohol withdrawal.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Chlordiazepoxide or diazepam are the most commonly used in the UK."
+        },
+        {
+          "row": 6,
+          "short": "Longer-acting ones are preferred for mild to moderate withdrawal, because they need less frequent dosing."
+        },
+        {
+          "row": 8,
+          "short": "A regimen can be fixed-dose, with a planned reduction, or symptom-triggered."
+        },
+        {
+          "row": 9,
+          "short": "Without suitably trained staff, a fixed-dose regimen with daily review is more appropriate."
+        },
+        {
+          "row": 22,
+          "short": "Thiamine should be given too, to prevent Wernicke's encephalopathy."
+        }
+      ]
+    },
+    {
+      "h": "Severe withdrawal",
+      "bridge": "Seizures and delirium tremens need adequate doses of a benzodiazepine.",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Alcohol withdrawal seizures should be managed with adequate doses of benzodiazepines."
+        },
+        {
+          "row": 10,
+          "short": "In delirium tremens, a benzodiazepine should be first-line, before an antipsychotic is considered."
+        },
+        {
+          "row": 11,
+          "short": "Haloperidol should not be given first or alone; it can lower the seizure threshold."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Chlordiazepoxide can build up and oversedate.",
+      "pts": [
+        {
+          "row": 16,
+          "short": "With significantly compromised liver function, a shorter-acting benzodiazepine, such as oxazepam or lorazepam, can be considered."
+        },
+        {
+          "row": 17,
+          "short": "Chlordiazepoxide can still be used in these patients; skilled monitoring matters more than the choice of medicine."
+        },
+        {
+          "row": 19,
+          "short": "It should not be used during pregnancy unless the woman's condition requires it."
+        },
+        {
+          "row": 21,
+          "short": "With opioids, the risk of respiratory depression, coma and death rises."
+        },
+        {
+          "row": 14,
+          "short": "Benzodiazepines are associated with more falls, particularly in older adults."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and stopping",
+      "bridge": "High doses of a benzodiazepine carry a risk of respiratory depression.",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Frequent monitoring is essential, including oxygen saturations and respiratory rate."
+        },
+        {
+          "row": 18,
+          "short": "If hepatic encephalopathy worsens, the benzodiazepine should be stopped, and restarted at a lower dose if needed."
+        },
+        {
+          "row": 23,
+          "short": "After withdrawal, benzodiazepines should not be continued to prevent relapse."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "GOV.UK: Medicines for alcohol treatment",
+          "url": "https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment/10-pharmacological-interventions"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Benzodiazepine reducing regimens are the standard treatment for alcohol withdrawal.",
+    "Haloperidol should not be given first or alone for delirium tremens.",
+    "Benzodiazepines should not be continued after withdrawal to prevent relapse."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and how withdrawal is scored"
+    },
+    {
+      "t": "Driving while taking it"
+    },
+    {
+      "t": "What to do about an overdose"
+    },
+    {
+      "t": "How long its metabolites last"
+    }
+  ]
+}
