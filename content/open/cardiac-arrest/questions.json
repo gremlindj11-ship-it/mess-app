@@ -1,0 +1,327 @@
+{
+ "topic": "Cardiac arrest",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "arrest-sba-pea",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Non-shockable rhythms and medicines",
+   "stem": "A 79-year-old woman on a medical ward becomes unresponsive and has no pulse. High-quality chest compressions are under way and she has intravenous access. The monitor shows organised narrow complexes at 60 a minute, and there is still no pulse at the rhythm check.",
+   "task": "What is the most appropriate medicine to give now?",
+   "options": [
+    {
+     "t": "Intravenous adrenaline",
+     "role": "key",
+     "rows": [
+      19,
+      14
+     ]
+    },
+    {
+     "t": "Intravenous amiodarone",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      14
+     ],
+     "why": "This is for shockable rhythms after defibrillation; pulseless electrical activity is non-shockable."
+    },
+    {
+     "t": "Intravenous calcium chloride",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "This is kept for special circumstances such as hyperkalaemia, not routine use."
+    },
+    {
+     "t": "Intravenous magnesium sulfate",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "This is not recommended in routine CPR; it has shown no benefit."
+    },
+    {
+     "t": "Intravenous sodium bicarbonate",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "This is not recommended in routine CPR and may even be harmful."
+    }
+   ],
+   "idea": "In cardiac arrest with a non-shockable rhythm, adrenaline should be given as early as possible."
+  },
+  {
+   "id": "arrest-sba-vf",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Shockable rhythms",
+   "stem": "A 58-year-old man with chest pain collapses in the emergency department. He is unresponsive with no pulse, and a nurse starts chest compressions at once. The defibrillator pads are on and the monitor shows a chaotic, irregular trace with no recognisable complexes.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Deliver a defibrillation shock",
+     "role": "key",
+     "rows": [
+      16,
+      15
+     ]
+    },
+    {
+     "t": "Give adrenaline before any shock",
+     "role": "do not",
+     "rows": [
+      20,
+      16
+     ],
+     "why": "In a shockable rhythm, adrenaline should not delay defibrillation."
+    },
+    {
+     "t": "Give amiodarone before any shock",
+     "role": "do not",
+     "rows": [
+      25,
+      16
+     ],
+     "why": "Amiodarone is for shockable rhythms after defibrillation, not before it."
+    },
+    {
+     "t": "Pause CPR to intubate the trachea",
+     "role": "do not",
+     "rows": [
+      10,
+      28
+     ],
+     "why": "Interruptions should be kept to a minimum, and airway care starts with basic measures."
+    },
+    {
+     "t": "Arrange immediate coronary angiography",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      16
+     ],
+     "why": "This is for after circulation returns; the rhythm needs a shock first."
+    }
+   ],
+   "idea": "Early defibrillation is crucial for cardiac arrest patients with a shockable rhythm such as ventricular fibrillation."
+  },
+  {
+   "id": "arrest-sba-tube",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Airway and reversible causes",
+   "stem": "A 66-year-old man is being resuscitated after a cardiac arrest at home. Chest compressions are continuing with good technique. A tracheal tube has just been placed. The waveform capnography trace is completely flat, and the monitor and tubing have been checked and are working.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Take the tube out",
+     "role": "key",
+     "rows": [
+      30
+     ]
+    },
+    {
+     "t": "Listen over both lungs first",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "With no carbon dioxide detected, the tube is taken to be in the oesophagus and must come out."
+    },
+    {
+     "t": "Accept the trace as low cardiac output",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "Carbon dioxide is still detected during CPR if the tube is in the airway, so a flat trace means it is misplaced."
+    },
+    {
+     "t": "Scan the heart with ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      30
+     ],
+     "why": "Ultrasound can look for treatable causes, but it does not deal with a misplaced tube."
+    },
+    {
+     "t": "Secure the tube and ventilate faster",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "Ventilating through a tube in the oesophagus gives no oxygen to the lungs."
+    }
+   ],
+   "idea": "If waveform capnography detects no carbon dioxide during cardiac arrest, the tube is in the oesophagus and must be removed."
+  },
+  {
+   "id": "arrest-sba-cath",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "After circulation returns",
+   "stem": "A 61-year-old man had a ventricular fibrillation arrest at a railway station. Circulation returned after three shocks. In the resuscitation room he is intubated and sedated, with a blood pressure of 112/70 mmHg. A 12-lead ECG shows ST elevation in the anterior leads.",
+   "task": "What is the most appropriate next investigation or treatment?",
+   "options": [
+    {
+     "t": "Emergency cardiac catheterisation",
+     "role": "key",
+     "rows": [
+      38,
+      37
+     ]
+    },
+    {
+     "t": "Electroencephalogram for prognosis",
+     "role": "elsewhere",
+     "rows": [
+      52,
+      37
+     ],
+     "why": "Judging the neurological outlook is delayed, and he is still sedated."
+    },
+    {
+     "t": "Preventive intravenous levetiracetam",
+     "role": "do not",
+     "rows": [
+      43,
+      42
+     ],
+     "why": "This treats seizures after an arrest; preventive use is not supported by evidence."
+    },
+    {
+     "t": "Routine intravenous antibiotics",
+     "role": "do not",
+     "rows": [
+      44
+     ],
+     "why": "Routine antibiotics are not supported once circulation has returned."
+    },
+    {
+     "t": "Extracorporeal life support",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "Extracorporeal CPR is considered when conventional CPR is failing; his circulation has returned."
+    }
+   ],
+   "idea": "Patients with ST elevation after return of circulation from an out-of-hospital cardiac arrest should have emergency cardiac catheterisation."
+  },
+  {
+   "id": "arrest-sba-prog",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "After circulation returns",
+   "stem": "A 70-year-old woman is in intensive care the morning after a cardiac arrest. She is receiving propofol and a neuromuscular blocker and does not respond to pain. One blood marker of nerve cell injury has come back raised. Her family asks what her brain function will be.",
+   "task": "What is the most appropriate approach to her neurological outlook?",
+   "options": [
+    {
+     "t": "Delay it until sedation and paralysis have cleared",
+     "role": "key",
+     "rows": [
+      52,
+      46
+     ]
+    },
+    {
+     "t": "Use the raised blood marker to predict a poor outcome",
+     "role": "do not",
+     "rows": [
+      46
+     ],
+     "why": "A single biomarker cannot safely identify who will have a poor outcome."
+    },
+    {
+     "t": "Use her lack of response to predict a poor outcome",
+     "role": "do not",
+     "rows": [
+      52
+     ],
+     "why": "Sedation and neuromuscular block are confounders that must be excluded first."
+    },
+    {
+     "t": "Base it on the rhythm found at the time of the arrest",
+     "role": "elsewhere",
+     "rows": [
+      49,
+      52
+     ],
+     "why": "The rhythm is linked with survival across groups; it does not settle her neurological outlook."
+    },
+    {
+     "t": "Base it on how quickly CPR was started by bystanders",
+     "role": "elsewhere",
+     "rows": [
+      48,
+      52
+     ],
+     "why": "Bystander CPR raises survival, but her own assessment has to wait until confounders are gone."
+    }
+   ],
+   "idea": "After cardiac arrest, judging the neurological outlook should be delayed and confounders such as sedation and neuromuscular block excluded first."
+  },
+  {
+   "id": "arrest-sba-trauma",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Airway and reversible causes",
+   "stem": "A 27-year-old motorcyclist loses his pulse in the emergency department after a high-speed crash. He has multiple rib fractures, reduced air entry on the left and right, and distended neck veins. He has no known medical problems. The team is ready to treat several problems at once.",
+   "task": "Which immediate treatment best fits the likely cause of this type of arrest?",
+   "options": [
+    {
+     "t": "Bilateral chest decompression",
+     "role": "key",
+     "rows": [
+      36,
+      35
+     ]
+    },
+    {
+     "t": "Emergency coronary angiography",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      35
+     ],
+     "why": "This suits a cardiac cause with ST elevation once circulation returns; trauma arrests are usually due to shock."
+    },
+    {
+     "t": "Intravenous amiodarone after a shock",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      35
+     ],
+     "why": "This is for shockable rhythms; trauma arrests are typically hypovolaemic, obstructive or neurogenic."
+    },
+    {
+     "t": "Active cooling to prevent a fever",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      36
+     ],
+     "why": "Preventing fever is part of care after circulation returns."
+    },
+    {
+     "t": "Early intravenous magnesium sulfate",
+     "role": "do not",
+     "rows": [
+      26,
+      36
+     ],
+     "why": "Magnesium is not recommended in routine CPR; the focus is on reversible causes."
+    }
+   ],
+   "idea": "In traumatic cardiac arrest, the focus is on treating reversible causes at once, including chest decompression where indicated."
+  }
+ ]
+}

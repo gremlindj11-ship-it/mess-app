@@ -1,0 +1,280 @@
+{
+ "topic": "Cord prolapse",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cord-sba-exam",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When to suspect it",
+   "stem": "A 32-year-old woman is in labour with her fourth baby. The fetal heart trace has been normal. Her waters break with a large gush, and within a minute the fetal heart rate falls to 70 beats per minute and stays there. She has had no epidural. Her observations are normal and there is no bleeding.",
+   "task": "What is the most appropriate immediate action?",
+   "options": [
+    {
+     "t": "Vaginal examination",
+     "role": "key",
+     "rows": [
+      14,
+      15,
+      12
+     ]
+    },
+    {
+     "t": "Blood pressure recheck",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      14
+     ],
+     "why": "Hypotension after an epidural can slow the fetal heart, but she has had no epidural and her observations are normal."
+    },
+    {
+     "t": "Transabdominal ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      15
+     ],
+     "why": "Ultrasound may show a cord presentation, but examination is the gold standard for diagnosing cord prolapse."
+    },
+    {
+     "t": "Trace review after ten minutes",
+     "role": "do not",
+     "rows": [
+      14,
+      28
+     ],
+     "why": "A persistent deceleration after the membranes rupture needs an urgent check; late diagnosis is linked with perinatal death."
+    },
+    {
+     "t": "Transcervical balloon catheter",
+     "role": "do not",
+     "rows": [
+      9,
+      14
+     ],
+     "why": "This is used for induction of labour and is itself a risk factor for cord prolapse."
+    }
+   ],
+   "idea": "A persistent deceleration in labour after the membranes rupture must prompt an urgent check for cord prolapse, by vaginal examination."
+  },
+  {
+   "id": "cord-sba-relieve",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Take the pressure off",
+   "stem": "A 29-year-old woman is 4 cm dilated when her waters break. A midwife examines her and feels a pulsating loop of cord beside the fetal head in the vagina. The fetal heart rate is 80 beats per minute. Help has been called and the operating theatre is being prepared.",
+   "task": "What should the midwife do while waiting for theatre?",
+   "options": [
+    {
+     "t": "Push the fetal head up by hand",
+     "role": "key",
+     "rows": [
+      20,
+      11
+     ]
+    },
+    {
+     "t": "Push the loop back above the head",
+     "role": "do not",
+     "rows": [
+      22,
+      20
+     ],
+     "why": "Hospital protocol avoids trying to replace the cord; the presenting part is lifted instead."
+    },
+    {
+     "t": "Ask the mother to push hard",
+     "role": "do not",
+     "rows": [
+      10,
+      20
+     ],
+     "why": "She is only 4 cm dilated, and driving the head down would add to compression of the cord."
+    },
+    {
+     "t": "Empty the bladder with a catheter",
+     "role": "do not",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "A full bladder pushes up the presenting part, so the bladder is filled, not emptied."
+    },
+    {
+     "t": "Sit the mother upright in bed",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Positions that use gravity to lift the presenting part, such as knee-chest, are used instead."
+    }
+   ],
+   "idea": "While preparing for delivery in cord prolapse, the presenting part is pushed up by hand through the vagina to relieve the cord."
+  },
+  {
+   "id": "cord-sba-deliver",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Get the baby born",
+   "stem": "A 35-year-old woman who is 38 weeks pregnant has a cord prolapse at 5 cm dilatation. A doctor is holding the fetal head off the cord, and the bladder has been filled. The fetal heart rate has recovered to 130 beats per minute.",
+   "task": "What is the most appropriate definitive management?",
+   "options": [
+    {
+     "t": "Emergency caesarean section",
+     "role": "key",
+     "rows": [
+      18,
+      23
+     ]
+    },
+    {
+     "t": "Continued labour with monitoring",
+     "role": "do not",
+     "rows": [
+      18,
+      13
+     ],
+     "why": "Emergency delivery is indicated once cord prolapse is diagnosed, and a normal trace does not remove the risk."
+    },
+    {
+     "t": "Conservative care on the ward",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      18
+     ],
+     "why": "This has been described in extremely preterm pregnancies and is considered exceptional."
+    },
+    {
+     "t": "External cephalic version",
+     "role": "do not",
+     "rows": [
+      9,
+      18
+     ],
+     "why": "This is a risk factor for cord prolapse when the membranes rupture, not a treatment."
+    },
+    {
+     "t": "Replacement of the cord",
+     "role": "do not",
+     "rows": [
+      22,
+      18
+     ],
+     "why": "Staff avoid trying to put the cord back above the presenting part."
+    }
+   ],
+   "idea": "When cord prolapse is diagnosed, emergency delivery is indicated to prevent fetal death."
+  },
+  {
+   "id": "cord-sba-presentation",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the cord slips down",
+   "stem": "A 30-year-old woman who is 37 weeks pregnant with a breech baby has an ultrasound scan. Loops of umbilical cord lie between the baby's bottom and the cervix. Her membranes are intact, she is not in labour and the fetal heart rate is normal.",
+   "task": "Which term best describes this finding?",
+   "options": [
+    {
+     "t": "Cord presentation",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "Overt cord prolapse",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      3
+     ],
+     "why": "This needs ruptured membranes, with the cord coming down through the cervix."
+    },
+    {
+     "t": "Placental abruption",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      3
+     ],
+     "why": "This is one of the other causes of a sudden slow fetal heart; it is not a position of the cord."
+    },
+    {
+     "t": "Umbilical artery spasm",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      3
+     ],
+     "why": "Spasm may follow cord prolapse and cause hypoxia; it is not what the scan shows."
+    },
+    {
+     "t": "Unstable lie",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      3
+     ],
+     "why": "This risk factor describes the baby's changing position, not the position of the cord."
+    }
+   ],
+   "idea": "In cord presentation the cord lies ahead of the presenting part while the membranes are intact."
+  },
+  {
+   "id": "cord-sba-arm",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How the cord slips down",
+   "stem": "A 26-year-old woman who is 39 weeks pregnant is being induced. The plan is to rupture her membranes artificially. She is well and the fetal heart trace is normal. The midwife examines her first.",
+   "task": "Which finding would most increase the risk of cord prolapse from this procedure?",
+   "options": [
+    {
+     "t": "A high, mobile fetal head",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "A cervix that is already dilated",
+     "role": "do not",
+     "rows": [
+      9,
+      2
+     ],
+     "why": "The danger comes from space around a high or mobile presenting part, not from a dilated cervix."
+    },
+    {
+     "t": "A first pregnancy with no births",
+     "role": "do not",
+     "rows": [
+      7,
+      9
+     ],
+     "why": "Multiparity, rather than a first birth, is associated with cord prolapse."
+    },
+    {
+     "t": "A baby lying head down",
+     "role": "do not",
+     "rows": [
+      7,
+      9
+     ],
+     "why": "Malpresentation raises the risk; a head-down baby does not."
+    },
+    {
+     "t": "A pregnancy that has reached term",
+     "role": "do not",
+     "rows": [
+      7,
+      9
+     ],
+     "why": "Preterm delivery, rather than term, is associated with cord prolapse."
+    }
+   ],
+   "idea": "Artificial rupture of the membranes is a risk factor for cord prolapse when the presenting part is mobile or high."
+  }
+ ]
+}

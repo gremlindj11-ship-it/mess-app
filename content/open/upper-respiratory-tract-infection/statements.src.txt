@@ -1,0 +1,34 @@
+# Upper respiratory tract infection: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-respiratory-tract-infection, nhs-common-cold, nhs-sore-throat, nhs-tonsillitis, pmc12148406, pmc9447300, nhs-sinusitis, pmc12906715, pmc11844117.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | nhs-respiratory-tract-infection | b55+b56+b57+b58+b59 | Upper respiratory tract infections (upper RTIs) affect the sinuses and throat | and include | the common cold, sinusitis, tonsillitis and laryngitis.
+1p,8 | differential | always | core | nhs-respiratory-tract-infection | b60+b61+b62+b63+b64 | Lower respiratory tract infections | affect | the airways and lungs, and include bronchitis, bronchiolitis, chest infection and pneumonia.
+7p,8p | differential | may | core | nhs-respiratory-tract-infection | b65 | Flu and COVID-19 | can each be | an upper or a lower respiratory tract infection (RTI).
+2 | pathophysiology | always | core | nhs-common-cold | b54 | Colds | are caused by | viruses and spread easily to other people.
+2p | pathophysiology | usually | core | nhs-sore-throat | b49 | Sore throats | are usually caused by | viruses or smoking.
+3 | pathophysiology | always | core | nhs-common-cold | b56.s1 | Colds spread through | germs from | coughs and sneezes, which can survive on hands and surfaces for 24 hours.
+3p | pathophysiology | usually | core | nhs-common-cold | b61 | A person with a cold | can spread it | from a few days before the symptoms begin until they have finished.
+4 | clinical features | usually | core | nhs-common-cold | b3+b3.h+b4+b5+b6+b7+b8+b9 | The main symptoms of a cold | are | a blocked or runny nose, sneezing, sore throat, hoarse voice, cough, and feeling tired and unwell.
+4p | clinical features | may | core | nhs-common-cold | b10+b10.h+b11+b12+b13+b14 | A cold | may also cause | a high temperature, aching muscles, loss of taste and smell, and pressure in the ears and face.
+5 | clinical features | usually | core | pmc12148406 | b18.s1 | Acute viral rhinosinusitis (the common cold) | follows | a pattern of intense symptoms in the first few days, then gradual improvement that usually takes several more days but can last for weeks.
+5p,15p | clinical features | do not | core | pmc12148406 | b18.s2+b18.h | In viral rhinosinusitis, very intense symptoms early in the illness | do not indicate | a bacterial infection and should not be a reason to prescribe antibiotics.
+6 | clinical features | may | core | nhs-common-cold | b15 | In young children, a cold can last longer, | and they | may be irritable, feed and sleep poorly, breathe through the mouth and be sick after coughing.
+7 | differential | usually | core | nhs-common-cold | b17+b16 | Flu has symptoms similar to those of a cold, | but it | tends to be more severe.
+9 | differential | most | core | pmc12906715 | b19.s1+b19.s3 | Epiglottitis, unlike a simple sore throat, | commonly brings | a toxic appearance, respiratory distress, high fever, difficulty swallowing, a muffled voice, drooling and stridor.
+9p,16p | management | must | core | nhs-sore-throat | b34+b35+b36+b37+b38+b1.s1 | A person with a sore throat | needs emergency care for | difficulty breathing, inability to swallow, drooling, stridor, or severe symptoms that are quickly getting worse.
+10 | complications | may | core | pmc12148406 | b21 | Acute bacterial rhinosinusitis | should be suspected when | symptoms get significantly worse after improving at first, a pattern called double worsening.
+11 | investigations | do not | core | pmc12148406 | b50.s4+b50.s2 | Respiratory virus panels | have no formal role as | a routine test, because most of these viral illnesses other than influenza and COVID-19 settle by themselves and have no specific treatment.
+11p | investigations | do not | core | pmc12148406 | b54.s1+b55.s2 | Imaging | is not part of | diagnosing uncomplicated acute rhinosinusitis, because most people with a common cold also have opaque sinuses.
+12 | investigations | always | core | pmc9447300 | b9.s2+b1.s1 | In sore throat, the Centor score | gives a point for | each of enlarged cervical lymph nodes, fever, tonsillar exudate and absence of cough.
+12p | investigations | do not | core | pmc9447300 | b7.s2-s3 | In sore throat in UK primary care, neither FeverPAIN nor Centor | performs well | at ruling streptococcal infection in or out when it is uncommon.
+13 | management | usually | core | nhs-common-cold | b22+b24.h+b36 | A cold | can usually be treated at home | with rest, fluids and medicines such as paracetamol or ibuprofen for aches or a raised temperature.
+13p | cautions | do not | core | nhs-respiratory-tract-infection | b14+b2.h | Aspirin | should not be given to | children under 16 with a respiratory tract infection.
+14 | cautions | should | core | mhra-roundup-may-2026 | b6.s1-s2+b10 | Decongestant nasal sprays containing xylometazoline or oxymetazoline | should be used only for | a short time, because longer use than recommended can cause rebound congestion.
+14p | cautions | do not | core | nhs-common-cold | b37+b1.s1 | Decongestants for a cold | should not be used by | children under 6.
+15,19 | management | do not | core | nhs-common-cold | b52+b53 | Antibiotics | are not recommended for | colds, which are viral, because they do not relieve symptoms or speed recovery.
+15p,10p | management | do not | core | pmc12148406 | b66+b66.h | In viral rhinosinusitis, antibiotics | have no benefit | even when the nasal discharge is purulent, for symptoms or for preventing sinus complications.
+17 | complications | sometimes | core | nhs-tonsillitis | b58+b57 | Tonsillitis | is sometimes complicated by | quinsy: an abscess between the tonsil and the wall of the throat.
+18 | prevention | always | core | nhs-common-cold | b62+b63+b64+b65 | The best ways to avoid catching a cold | include | washing hands with soap and warm water, not sharing towels or household items, and not touching the eyes or nose.
+2p | pathophysiology | sometimes | core | pmc10597714 | b5.s1 | Group A streptococcus | causes | some sore throats, more often in children than in adults.
+12p | investigations | always | core | pmc11640177 | b3.s3-s4+b4.s1 | Clinical prediction rules for sore throat, such as FeverPAIN and Centor, | are more accurate than | clinical assessment alone, and group patients by how likely streptococci are.

@@ -1,0 +1,280 @@
+{
+ "topic": "Periorbital cellulitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "poc-sba-orbital",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tablets or admission",
+   "stem": "A 6-year-old girl has had a blocked nose for ten days. Since yesterday her left eyelid has been red and swollen. Her temperature is 38.9°C. The left eye bulges forward, and looking to the side is painful.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Admission for intravenous antibiotics",
+     "role": "key",
+     "rows": [
+      19,
+      11,
+      23
+     ]
+    },
+    {
+     "t": "Oral antibiotics and review tomorrow",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19,
+      11
+     ],
+     "why": "This can suit preseptal cellulitis; proptosis implies infection behind the septum."
+    },
+    {
+     "t": "Oral antihistamine and cool compresses",
+     "role": "do not",
+     "rows": [
+      11,
+      19
+     ],
+     "why": "These suit allergic swelling; she has fever, proptosis and painful eye movement."
+    },
+    {
+     "t": "Chloramphenicol ointment to the eye",
+     "role": "do not",
+     "rows": [
+      11,
+      19
+     ],
+     "why": "Topical treatment does not reach infection in the orbit."
+    },
+    {
+     "t": "Nasal steroid spray and review in a week",
+     "role": "do not",
+     "rows": [
+      19,
+      25
+     ],
+     "why": "Delay puts her sight at risk."
+    }
+   ],
+   "idea": "Orbital cellulitis requires hospital admission and intravenous antibiotics."
+  },
+  {
+   "id": "poc-sba-ct",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Eye first, then scan",
+   "stem": "A 9-year-old boy is admitted with fever, swelling around the right eye, proptosis and limited eye movement. Intravenous antibiotics have been started. The team needs to know whether there is an abscess.",
+   "task": "Which investigation is most appropriate?",
+   "options": [
+    {
+     "t": "Contrast-enhanced CT of the orbits and sinuses",
+     "role": "key",
+     "rows": [
+      16,
+      11
+     ]
+    },
+    {
+     "t": "Plain radiograph of the facial bones",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This does not show soft tissue infection in the orbit well."
+    },
+    {
+     "t": "Swab of the conjunctival discharge",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This does not show whether there is an abscess."
+    },
+    {
+     "t": "Fluorescein staining of the cornea",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This looks for a corneal ulcer or abrasion."
+    },
+    {
+     "t": "Ultrasound scan of the carotid arteries",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This does not image the orbit."
+    }
+   ],
+   "idea": "CT is the preferred imaging, and contrast helps to show an abscess and to tell preseptal from postseptal disease."
+  },
+  {
+   "id": "poc-sba-sign",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A red, swollen eyelid",
+   "stem": "A 4-year-old boy has a red, swollen right upper eyelid and a temperature of 38.2°C. He had an insect bite near the eye two days ago. The doctor gently opens the eyelid to examine the eye.",
+   "task": "Which finding would most strongly suggest orbital rather than preseptal cellulitis?",
+   "options": [
+    {
+     "t": "Limited eye movement",
+     "role": "key",
+     "rows": [
+      11,
+      27
+     ]
+    },
+    {
+     "t": "Tenderness of the eyelid",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      11
+     ],
+     "why": "This occurs in preseptal cellulitis."
+    },
+    {
+     "t": "Warmth of the eyelid skin",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      11
+     ],
+     "why": "This occurs in preseptal cellulitis."
+    },
+    {
+     "t": "Raised temperature",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Fever can occur in both."
+    },
+    {
+     "t": "Swelling that closes the eye",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      28,
+      11
+     ],
+     "why": "Lid swelling occurs in both and can hide the signs that matter."
+    }
+   ],
+   "idea": "Proptosis, chemosis, ophthalmoplegia or reduced visual acuity raises suspicion of orbital cellulitis."
+  },
+  {
+   "id": "poc-sba-surgery",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tablets or admission",
+   "stem": "A 10-year-old girl has orbital cellulitis. After two days of intravenous antibiotics, her proptosis has increased and her visual acuity has fallen. CT shows a large orbital abscess.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent surgical drainage",
+     "role": "key",
+     "rows": [
+      22,
+      19,
+      25
+     ]
+    },
+    {
+     "t": "Change to oral antibiotics",
+     "role": "do not",
+     "rows": [
+      19,
+      22
+     ],
+     "why": "She is getting worse, and orbital infection needs intravenous treatment."
+    },
+    {
+     "t": "Repeat CT in one week",
+     "role": "do not",
+     "rows": [
+      22,
+      25
+     ],
+     "why": "Delay risks permanent sight loss."
+    },
+    {
+     "t": "Lumbar puncture",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      22
+     ],
+     "why": "This is considered for meningitis; it does not treat the abscess."
+    },
+    {
+     "t": "Topical steroid drops",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "These do not treat an abscess in the orbit."
+    }
+   ],
+   "idea": "In orbital abscess, surgery is indicated for worsening symptoms, a large abscess or intracranial extension."
+  },
+  {
+   "id": "poc-sba-source",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How infection gets there",
+   "stem": "A 5-year-old boy develops orbital cellulitis after a heavy cold with facial pain. There is no skin wound.",
+   "task": "Infection has most likely spread from which site?",
+   "options": [
+    {
+     "t": "Ethmoid sinus",
+     "role": "key",
+     "rows": [
+      5,
+      4,
+      8
+     ]
+    },
+    {
+     "t": "Sphenoid sinus",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This is rarely the source."
+    },
+    {
+     "t": "Lacrimal gland",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      4
+     ],
+     "why": "Infection here causes local swelling; sinusitis is the usual source of orbital spread."
+    },
+    {
+     "t": "Middle ear",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      4
+     ],
+     "why": "Its usual local complication is mastoiditis, not orbital infection."
+    },
+    {
+     "t": "Parotid gland",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      4
+     ],
+     "why": "This does not lie next to the orbit."
+    }
+   ],
+   "idea": "Ethmoid sinusitis is linked to a higher risk of orbital involvement, because the air cells are so close to the orbit."
+  }
+ ]
+}

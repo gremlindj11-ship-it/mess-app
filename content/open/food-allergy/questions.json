@@ -1,0 +1,277 @@
+{
+ "topic": "Food allergy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "food-sba-adrenaline",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treating a severe reaction",
+   "stem": "A 19-year-old woman with a known peanut allergy develops lip swelling, a hoarse voice and wheeze 10 minutes after eating a biscuit at a friend's house. She is pale and light-headed. She has two adrenaline auto-injectors and cetirizine tablets in her bag.",
+   "task": "What should be done first?",
+   "options": [
+    {
+     "t": "Use one of her auto-injectors",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Give cetirizine and watch for an hour",
+     "role": "do not",
+     "rows": [
+      25,
+      22
+     ],
+     "why": "Antihistamines are for mild reactions; hoarseness, wheeze and light-headedness make this severe."
+    },
+    {
+     "t": "Walk her outside for some fresh air",
+     "role": "do not",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "In anaphylaxis, the person should lie down and not stand or walk."
+    },
+    {
+     "t": "Take her to a pharmacy for advice",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "She needs adrenaline immediately, and this would delay it and make her walk."
+    },
+    {
+     "t": "Ring 999 and wait for the paramedics",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "The call is needed, but it follows the adrenaline and should not delay it."
+    }
+   ],
+   "idea": "In a serious allergic reaction to food, adrenaline is used immediately, followed by a 999 call."
+  },
+  {
+   "id": "food-sba-second",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating a severe reaction",
+   "stem": "A 27-year-old man collapses with facial swelling and stridor after eating prawns. His partner gives his adrenaline auto-injector and calls an ambulance. He is lying flat with his legs raised. Six minutes later he is still wheezing and faint, and the ambulance has not arrived.",
+   "task": "What should his partner do next?",
+   "options": [
+    {
+     "t": "Give a second auto-injector",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Give an antihistamine tablet by mouth",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      23
+     ],
+     "why": "Antihistamines are for mild reactions, and his is severe and continuing."
+    },
+    {
+     "t": "Help him to stand and walk about",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "A person with anaphylaxis should not stand or walk."
+    },
+    {
+     "t": "Drive him to the emergency department",
+     "role": "do not",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "He should stay lying down while help comes, and more adrenaline is due."
+    },
+    {
+     "t": "Wait for the ambulance to arrive",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "He has not improved minutes after the first dose, so waiting delays further treatment."
+    }
+   ],
+   "idea": "If symptoms of anaphylaxis have not improved minutes after the first, a second auto-injector is used."
+  },
+  {
+   "id": "food-sba-positive",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "History, then tests",
+   "stem": "A 9-year-old boy with hay fever has allergy blood tests arranged privately. Specific IgE to peanut is mildly raised. He eats peanut butter most weeks and has had no symptoms after it. Examination is normal.",
+   "task": "What is the most appropriate interpretation of his result?",
+   "options": [
+    {
+     "t": "Sensitised, but not shown to be allergic",
+     "role": "key",
+     "rows": [
+      16,
+      2,
+      14
+     ]
+    },
+    {
+     "t": "Peanut allergy, so he needs strict avoidance",
+     "role": "do not",
+     "rows": [
+      16,
+      26,
+      2
+     ],
+     "why": "Food allergy means a reproducible reaction on eating the food, and he eats it without symptoms."
+    },
+    {
+     "t": "Peanut intolerance, so he should limit portions",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      16
+     ],
+     "why": "Intolerance causes symptoms such as bloating after the food, and he has none."
+    },
+    {
+     "t": "High risk of a severe reaction to peanut",
+     "role": "do not",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "A test result shows sensitivity; it does not show how severe a reaction would be."
+    },
+    {
+     "t": "False result caused by antihistamine use",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "Antihistamines can make a skin prick test falsely negative, not a blood test positive."
+    }
+   ],
+   "idea": "A positive specific IgE result shows sensitivity to the allergen and has to be interpreted with the history."
+  },
+  {
+   "id": "food-sba-oral",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Allergy or something else?",
+   "stem": "A 22-year-old woman with birch pollen allergy gets an itchy mouth and throat within minutes of eating raw apple. It settles in half an hour. She has no rash, vomiting, wheeze or faintness. She eats apple crumble without symptoms.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Oral allergy syndrome",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Anaphylaxis to apple",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      13
+     ],
+     "why": "Anaphylaxis brings airway, breathing or circulation problems, which she does not have."
+    },
+    {
+     "t": "Fructose intolerance",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      13
+     ],
+     "why": "Intolerance usually causes bloating and tummy pain some hours later."
+    },
+    {
+     "t": "Exercise-induced anaphylaxis",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      13
+     ],
+     "why": "This needs a cofactor such as exercise and gives a systemic reaction."
+    },
+    {
+     "t": "Chronic urticaria",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      13
+     ],
+     "why": "Urticaria is a raised itchy rash, and she has no rash."
+    }
+   ],
+   "idea": "Oral allergy syndrome gives an itchy mouth and throat after raw fruit, vegetables or nuts, and cooking them well helps."
+  },
+  {
+   "id": "food-sba-challenge",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "History, then tests",
+   "stem": "A 6-year-old girl had hives after eating cashew two years ago. Skin prick and specific IgE results are now equivocal. Her parents want to know for certain whether she is still allergic, and offer to try a cashew at home.",
+   "task": "What is the most appropriate way to settle the diagnosis?",
+   "options": [
+    {
+     "t": "A supervised food challenge in hospital",
+     "role": "key",
+     "rows": [
+      19,
+      20
+     ]
+    },
+    {
+     "t": "A gradual food challenge at home by parents",
+     "role": "do not",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "A challenge can cause a severe reaction, so it needs staff and equipment to treat one."
+    },
+    {
+     "t": "Hair analysis through a private laboratory",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Hair analysis is not recommended for diagnosing food allergy."
+    },
+    {
+     "t": "Blood testing for IgG4 against cashew",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "IgG4 testing is not recommended for diagnosing food allergy."
+    },
+    {
+     "t": "A repeat history with a symptom diary",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      19
+     ],
+     "why": "History comes first, but it is not enough by itself and has already been taken."
+    }
+   ],
+   "idea": "The oral food challenge is the gold standard, and it must be done where a severe reaction can be treated."
+  }
+ ]
+}

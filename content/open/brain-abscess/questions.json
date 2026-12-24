@@ -1,0 +1,279 @@
+{
+ "topic": "Brain abscess",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "babs-sba-antibiotic",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Start antibiotics early",
+   "stem": "A 42-year-old man has had a worsening headache and fever for 5 days after a course of treatment for frontal sinusitis. He is drowsy, with mild left arm weakness. MRI shows one ring-enhancing lesion with central restricted diffusion in the right frontal lobe. He has no drug allergies. Blood cultures have been taken.",
+   "task": "Which is the most appropriate initial antibiotic treatment?",
+   "options": [
+    {
+     "t": "Intravenous ceftriaxone and metronidazole",
+     "role": "key",
+     "rows": [
+      22,
+      21
+     ]
+    },
+    {
+     "t": "Oral amoxicillin and clavulanic acid",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "First treatment for a brain abscess is an intravenous third-generation cephalosporin, mostly with metronidazole."
+    },
+    {
+     "t": "Intravenous flucloxacillin and gentamicin",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      5
+     ],
+     "why": "This does not reliably cover the mix of sinus bacteria and anaerobes in a brain abscess."
+    },
+    {
+     "t": "Intravenous aciclovir and dexamethasone",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      22
+     ],
+     "why": "Aciclovir treats viral encephalitis; his scan suggests pus."
+    },
+    {
+     "t": "No antibiotics until pus is cultured",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Treatment often starts before the diagnosis is confirmed, to reduce the risk of complications."
+    }
+   ],
+   "idea": "First treatment for a brain abscess is an intravenous third-generation cephalosporin, mostly with metronidazole."
+  },
+  {
+   "id": "babs-sba-drain",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Drain or treat with medicine alone",
+   "stem": "A 35-year-old woman with chronic ear discharge has a 4 cm abscess in the left temporal lobe, close to the surface. She is on intravenous ceftriaxone and metronidazole. She is drowsy but stable, and fit for a general anaesthetic. There is no hydrocephalus.",
+   "task": "What is the most appropriate additional treatment?",
+   "options": [
+    {
+     "t": "Aspiration through a burr hole",
+     "role": "key",
+     "rows": [
+      25,
+      23
+     ]
+    },
+    {
+     "t": "Continued antibiotics without surgery",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "Medicine alone suits small, deep or multiple abscesses; hers is large, single and near the surface."
+    },
+    {
+     "t": "External ventricular drain",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "This drains fluid in hydrocephalus, which she does not have; the pus needs draining."
+    },
+    {
+     "t": "Craniotomy with excision",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "This may be recommended if the abscess does not respond to aspiration or comes back."
+    },
+    {
+     "t": "Mastoid surgery alone",
+     "role": "do not",
+     "rows": [
+      23,
+      25
+     ],
+     "why": "The ear source needs treatment, but this leaves a large abscess in the brain undrained."
+    }
+   ],
+   "idea": "A large brain abscess usually needs draining, and UK centres prefer aspiration through a burr hole."
+  },
+  {
+   "id": "babs-sba-medical",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Drain or treat with medicine alone",
+   "stem": "A 59-year-old man has four small abscesses, each less than 1.5 cm, deep in both hemispheres. Blood cultures grow Streptococcus intermedius. He is alert, with no focal deficit.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Intravenous antibiotics without surgery",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Aspiration of each abscess through burr holes",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "This is preferred for a large abscess; his are several, small and deep."
+    },
+    {
+     "t": "Craniotomy to remove the largest abscess",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "This may be used when aspiration has failed or the abscess has come back."
+    },
+    {
+     "t": "Oral antibiotics and early discharge",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "First treatment is with intravenous antibiotics in hospital."
+    },
+    {
+     "t": "High-dose dexamethasone alone",
+     "role": "do not",
+     "rows": [
+      27,
+      24
+     ],
+     "why": "Steroid use is disputed, and it does not treat the infection."
+    }
+   ],
+   "idea": "Medicines are recommended over surgery for patients with several, small or deep brain abscesses."
+  },
+  {
+   "id": "babs-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A ring on the scan",
+   "stem": "A 48-year-old woman with poorly controlled diabetes and a recent dental infection has a headache and new right-sided weakness. Temperature is 37.4°C. Contrast MRI shows a smooth, thin-walled, ring-enhancing lesion in the left frontal lobe, with restricted diffusion in its centre.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Pyogenic brain abscess",
+     "role": "key",
+     "rows": [
+      18,
+      16,
+      3
+     ]
+    },
+    {
+     "t": "Glioblastoma",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      18
+     ],
+     "why": "This can also enhance as a ring, but a smooth, thin wall and central restricted diffusion suggest pus."
+    },
+    {
+     "t": "Metastasis from lung cancer",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      3
+     ],
+     "why": "This can enhance as a ring, but central restricted diffusion after a dental infection suggests pus."
+    },
+    {
+     "t": "Viral encephalitis",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      18
+     ],
+     "why": "This does not usually form a walled lesion with a ring of enhancement."
+    },
+    {
+     "t": "Ischaemic stroke",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "Early stroke can restrict diffusion, but not inside a smooth ring-enhancing wall."
+    }
+   ],
+   "idea": "Rim-enhancing lesions with restricted diffusion in the centre suggest pyogenic brain abscesses."
+  },
+  {
+   "id": "babs-sba-route",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Infection reaches the brain",
+   "stem": "A 30-year-old man with cholesteatoma has had foul discharge from his right ear for years. He now has a headache, fever and a right temporal lobe abscess. Echocardiography and dental examination are normal.",
+   "task": "How has infection most likely reached his brain?",
+   "options": [
+    {
+     "t": "Direct spread through the roof of the middle ear",
+     "role": "key",
+     "rows": [
+      6,
+      3
+     ]
+    },
+    {
+     "t": "Spread through the blood from an infected heart valve",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      6
+     ],
+     "why": "This can cause brain abscesses, but his echocardiogram is normal and he has ear disease."
+    },
+    {
+     "t": "Spread along the olfactory nerve from the nose",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      6
+     ],
+     "why": "He has ear disease, which spreads directly to the temporal lobe."
+    },
+    {
+     "t": "Entry through an old skull fracture",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      6
+     ],
+     "why": "Skull injury can let germs in, but he has no history of trauma."
+    },
+    {
+     "t": "Spread from an infected tooth root",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      6
+     ],
+     "why": "Dental infection can spread to the brain, but his dental examination is normal."
+    }
+   ],
+   "idea": "Temporal lobe abscesses from ear infection typically follow direct spread through the bony roof of the middle ear."
+  }
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "topic": "Multiple myeloma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mm-sba-protein",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Proving it",
+   "stem": "A 72-year-old man has had back pain and tiredness for three months. Blood tests show haemoglobin 92 g/L with a normal mean cell volume, adjusted calcium 2.89 mmol/L and creatinine 188 μmol/L (previously 84). His prostate examination is normal.",
+   "task": "Which investigation is most appropriate to look for the suspected cause?",
+   "options": [
+    {
+     "t": "Serum electrophoresis with free light chains",
+     "role": "key",
+     "rows": [
+      22,
+      21,
+      18
+     ]
+    },
+    {
+     "t": "Serum beta-2 microglobulin with albumin",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "These are used for staging once myeloma is known; they do not look for a monoclonal protein."
+    },
+    {
+     "t": "Marrow chromosome tests with lactate dehydrogenase",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "These refine the stage of known myeloma; they are not how it is first looked for."
+    },
+    {
+     "t": "Plain X-rays of the spine and pelvis",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "X-rays have low sensitivity for bone lesions and are no longer the gold standard."
+    },
+    {
+     "t": "Uric acid with a urine culture",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "High uric acid and infection can add to kidney disease in myeloma, but they do not identify it."
+    }
+   ],
+   "idea": "When multiple myeloma is suspected, serum protein electrophoresis, immunofixation and the free light chain ratio should all be done."
+  },
+  {
+   "id": "mm-sba-smoulder",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "From MGUS to myeloma",
+   "stem": "A 66-year-old woman with smouldering myeloma attends a routine review. She feels well. Her monoclonal protein is still detectable. Her calcium, haemoglobin and kidney function are normal.",
+   "task": "Which new finding would indicate progression to active myeloma?",
+   "options": [
+    {
+     "t": "A lytic lesion in the pelvis",
+     "role": "key",
+     "rows": [
+      8,
+      24,
+      10
+     ]
+    },
+    {
+     "t": "A sclerotic lesion in the pelvis",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Sclerotic lesions come from new bone formation; myeloma lesions are classically lytic."
+    },
+    {
+     "t": "Persistent monoclonal protein in serum",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This is already part of smouldering myeloma."
+    },
+    {
+     "t": "Abnormal plasma cells in the marrow",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "These can be present in smouldering myeloma without any CRAB feature."
+    },
+    {
+     "t": "Low serum albumin on its own",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Albumin is used in staging; it is not one of the CRAB features."
+    }
+   ],
+   "idea": "Smouldering myeloma is the stage without high calcium, renal impairment, anaemia or lytic bone lesions."
+  },
+  {
+   "id": "mm-sba-cord",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How it presents",
+   "stem": "A 69-year-old woman with myeloma telephones her GP. Since this morning she cannot stand, both legs feel numb and she has been incontinent of urine. She has had worsening mid-back pain for two weeks. She started bortezomib last month.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Emergency transfer by 999 ambulance",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Medication review for neuropathy",
+     "role": "elsewhere",
+     "rows": [
+      45
+     ],
+     "why": "Neuropathy is common during treatment, but sudden inability to stand with incontinence could be cord compression."
+    },
+    {
+     "t": "Urgent haematology clinic referral",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This is for suspected new myeloma; possible cord compression needs treatment immediately."
+    },
+    {
+     "t": "Outpatient localised radiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      19
+     ],
+     "why": "This can relieve symptoms from lytic lesions, but she needs emergency assessment now."
+    },
+    {
+     "t": "Same-week whole-body CT",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      19
+     ],
+     "why": "This is good for finding bone lesions, but waiting days risks delay to immediate treatment."
+    }
+   ],
+   "idea": "Sudden loss of feeling, inability to stand or loss of bladder control in myeloma could be spinal cord compression, which needs a 999 call."
+  },
+  {
+   "id": "mm-sba-calcium",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Preventing harm",
+   "stem": "A 74-year-old man with newly diagnosed myeloma has low mood, constipation and abdominal pain. His adjusted calcium is 3.21 mmol/L. He takes a calcium and vitamin D tablet every day. Intravenous fluids have been started.",
+   "task": "What is the most appropriate addition to his treatment?",
+   "options": [
+    {
+     "t": "Stop the tablet and give an intravenous bisphosphonate",
+     "role": "key",
+     "rows": [
+      39
+     ]
+    },
+    {
+     "t": "Stop the tablet and give an oral bisphosphonate",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "Stopping the tablet is right, but intravenous bisphosphonates are favoured over oral ones here."
+    },
+    {
+     "t": "Continue the tablet and give an intravenous bisphosphonate",
+     "role": "do not",
+     "rows": [
+      39
+     ],
+     "why": "Calcium and vitamin D supplements should be stopped."
+    },
+    {
+     "t": "Stop the tablet and give a non-steroidal anti-inflammatory",
+     "role": "do not",
+     "rows": [
+      40
+     ],
+     "why": "Non-steroidal anti-inflammatory drugs are nephrotoxic and should be avoided in myeloma."
+    },
+    {
+     "t": "Continue the tablet and give localised radiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      39
+     ],
+     "why": "Radiotherapy can relieve symptoms from a lytic lesion; it is not the treatment for high calcium."
+    }
+   ],
+   "idea": "Management of hypercalcaemia in myeloma centres on hydration, stopping supplements, treating the myeloma and considering a bone protector."
+  },
+  {
+   "id": "mm-sba-infect",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Preventing harm",
+   "stem": "A 70-year-old man has had three chest infections in six months. He is found to have multiple myeloma and has not yet started treatment. His neutrophil count is normal.",
+   "task": "What best explains his infections?",
+   "options": [
+    {
+     "t": "Low levels of working immunoglobulins",
+     "role": "key",
+     "rows": [
+      42
+     ]
+    },
+    {
+     "t": "Activation of osteoclasts by the tumour",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This increases bone resorption and calcium release."
+    },
+    {
+     "t": "Light chains blocking the renal tubules",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This is thought to be how the kidneys are damaged."
+    },
+    {
+     "t": "Compression of nerves by plasma cells",
+     "role": "elsewhere",
+     "rows": [
+      45
+     ],
+     "why": "Direct nerve compression can cause peripheral neuropathy."
+    },
+    {
+     "t": "Clotting changes from the tumour",
+     "role": "elsewhere",
+     "rows": [
+      44
+     ],
+     "why": "The tumour adds to the risk of thrombosis, not infection."
+    }
+   ],
+   "idea": "Patients with multiple myeloma are susceptible to infection because of factors such as low immunoglobulins and few lymphocytes."
+  },
+  {
+   "id": "mm-sba-imaging",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Proving it",
+   "stem": "A 63-year-old woman has a serum monoclonal protein, anaemia and persistent rib and back pain. Plain X-rays of her ribs and spine are reported as normal. A bone marrow biopsy has been arranged.",
+   "task": "What is the most appropriate way to look for bone disease?",
+   "options": [
+    {
+     "t": "Whole-body low-dose CT",
+     "role": "key",
+     "rows": [
+      27,
+      28
+     ]
+    },
+    {
+     "t": "Repeat X-rays in six weeks",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Conventional X-ray has low sensitivity, so a repeat may miss lesions again."
+    },
+    {
+     "t": "X-ray survey of the skeleton",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "This covers more bone, but CT has a higher sensitivity for lytic lesions."
+    },
+    {
+     "t": "Serum beta-2 microglobulin",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This is used for staging and does not show bone lesions."
+    },
+    {
+     "t": "Serum lactate dehydrogenase",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This is part of the revised staging system and does not show bone lesions."
+    }
+   ],
+   "idea": "Whole-body low-dose CT is better than conventional X-rays at detecting lytic bone lesions."
+  }
+ ]
+}
