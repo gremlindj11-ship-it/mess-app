@@ -1,0 +1,62 @@
+{
+ "topic": "Peripheral neuropathy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "neurop-sba-b12",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What damages the nerves",
+   "stem": "A 56-year-old man has had burning and numbness in both feet, creeping up to his ankles over three years. He drinks a bottle of vodka most days. He had shingles on his chest two years ago, and his father has type 2 diabetes. His HbA1c, vitamin B12, thyroid and kidney tests are normal. Ankle reflexes are absent, and his strength is near normal.",
+   "task": "What is the most likely cause of his symptoms?",
+   "options": [
+    {
+     "t": "Long-term alcohol use",
+     "role": "key",
+     "rows": [
+      8,
+      4
+     ]
+    },
+    {
+     "t": "Undiagnosed diabetes",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      8
+     ],
+     "why": "This is the most common cause, but his HbA1c is normal."
+    },
+    {
+     "t": "Vitamin B12 deficiency",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      8
+     ],
+     "why": "His vitamin B12 level is normal."
+    },
+    {
+     "t": "Past shingles",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      8
+     ],
+     "why": "His shingles was on his chest, and both of his feet are affected."
+    },
+    {
+     "t": "Guillain-Barré syndrome",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      8
+     ],
+     "why": "This is usually followed by muscle weakness, and his feet have changed slowly over time."
+    }
+   ],
+   "idea": "Alcohol-related neuropathy comes on slowly, starts distally, affects the legs more than the arms and is mainly sensory."
+  }
+ ]
+}

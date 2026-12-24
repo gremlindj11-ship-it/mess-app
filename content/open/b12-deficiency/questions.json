@@ -1,0 +1,96 @@
+{
+ "topic": "B12 deficiency",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "b12-data-folate-methotrexate",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How B12 gets in, and what blocks it",
+   "stem": "A 56-year-old woman with rheumatoid arthritis has had two months of tiredness and breathlessness on hills. She takes methotrexate, omeprazole and metformin. She eats a varied diet with meat and vegetables, drinks no alcohol and has no bowel symptoms. Her coeliac antibody test is negative.",
+   "task": "What is the most likely cause of her anaemia?",
+   "options": [
+    {
+     "t": "Folate deficiency due to methotrexate",
+     "role": "key",
+     "rows": [
+      44,
+      2
+     ]
+    },
+    {
+     "t": "Folate deficiency due to coeliac disease",
+     "role": "elsewhere",
+     "rows": [
+      44
+     ],
+     "why": "Coeliac disease can cause folate deficiency through poor absorption. She has no bowel symptoms and a negative antibody test."
+    },
+    {
+     "t": "B12 deficiency due to omeprazole",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Proton pump inhibitors can lower vitamin B12. Her B12 is normal and her folate is low."
+    },
+    {
+     "t": "B12 deficiency due to metformin",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Metformin can lower vitamin B12. Her B12 is normal and her folate is low."
+    },
+    {
+     "t": "B12 deficiency due to pernicious anaemia",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "This stops vitamin B12 being absorbed. Her B12 is normal and her folate is low."
+    }
+   ],
+   "idea": "Folate deficiency can be caused by a poor diet, alcohol misuse, poor absorption as in coeliac disease, and medicines including some anticonvulsants, sulfasalazine and methotrexate.",
+   "data": [
+    {
+     "test": "Haemoglobin",
+     "value": "86",
+     "unit": "g/L",
+     "normal": "115–165",
+     "flag": "low"
+    },
+    {
+     "test": "MCV",
+     "value": "114",
+     "unit": "fL",
+     "normal": "80–100",
+     "flag": "high"
+    },
+    {
+     "test": "Serum folate",
+     "value": "below the laboratory range",
+     "unit": "",
+     "normal": "",
+     "flag": "low"
+    },
+    {
+     "test": "Serum vitamin B12",
+     "value": "within the laboratory range",
+     "unit": "",
+     "normal": "",
+     "flag": ""
+    },
+    {
+     "test": "Platelets",
+     "value": "203",
+     "unit": "×10⁹/L",
+     "normal": "150–450",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 56-year-old woman with rheumatoid arthritis has had two months of tiredness and breathlessness on hills. She takes methotrexate, omeprazole and metformin. She eats a varied diet with meat and vegetables, drinks no alcohol and has no bowel symptoms. Her coeliac antibody test is negative. RESULTS: Haemoglobin 86 g/L (normal 115–165); MCV 114 fL (normal 80–100); Serum folate below the laboratory range; Serum vitamin B12 within the laboratory range; Platelets 203 ×10⁹/L (normal 150–450)."
+  }
+ ]
+}

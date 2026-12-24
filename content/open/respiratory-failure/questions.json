@@ -1,0 +1,97 @@
+{
+ "topic": "Respiratory failure",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "resp-data-acute-hypercapnia",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Which job has failed?",
+   "stem": "A 26-year-old man with Guillain-Barré syndrome has had worsening weakness for three days. This morning he has a weak cough and shallow breathing. His oxygen saturation is 96% on oxygen through a mask. His lungs were normal before this illness. This is his arterial blood gas.",
+   "task": "What does this blood gas show?",
+   "options": [
+    {
+     "t": "Acute hypercapnic failure with acidaemia",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Chronic hypercapnia with compensation",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "In chronic retention, bicarbonate rises and compensates for the fall in pH. His pH is well below normal."
+    },
+    {
+     "t": "Failure of oxygenation only (type 1)",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Type 1 failure means that oxygenation fails. His main problem is a high carbon dioxide."
+    },
+    {
+     "t": "Shunting through collapsed lung",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Shunting causes arterial hypoxaemia. It is not what a high carbon dioxide with weak breathing shows."
+    },
+    {
+     "t": "Adequate breathing on oxygen",
+     "role": "do not",
+     "rows": [
+      35,
+      26
+     ],
+     "why": "Saturation often falls late when breathing muscles are weak. The high carbon dioxide and low pH show that ventilation is failing."
+    }
+   ],
+   "idea": "In acute hypercapnic respiratory failure, alveolar hypoventilation impairs removal of carbon dioxide, which lowers the ratio of bicarbonate to carbon dioxide and leads to acidaemia.",
+   "data": [
+    {
+     "test": "pH",
+     "value": "7.20",
+     "unit": "",
+     "normal": "7.35–7.45",
+     "flag": "low"
+    },
+    {
+     "test": "PaCO2",
+     "value": "8.9",
+     "unit": "kPa",
+     "normal": "4.7–6.0",
+     "flag": "high"
+    },
+    {
+     "test": "PaO2 (on oxygen)",
+     "value": "11.9",
+     "unit": "kPa",
+     "normal": "11.5–14.3",
+     "flag": ""
+    },
+    {
+     "test": "Bicarbonate",
+     "value": "26",
+     "unit": "mmol/L",
+     "normal": "22–26",
+     "flag": ""
+    },
+    {
+     "test": "Lactate",
+     "value": "1.1",
+     "unit": "mmol/L",
+     "normal": "0.6–2.2",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 26-year-old man with Guillain-Barré syndrome has had worsening weakness for three days. This morning he has a weak cough and shallow breathing. His oxygen saturation is 96% on oxygen through a mask. His lungs were normal before this illness. This is his arterial blood gas. RESULTS: pH 7.20 (normal 7.35–7.45); PaCO2 8.9 kPa (normal 4.7–6.0); PaO2 (on oxygen) 11.9 kPa (normal 11.5–14.3); Bicarbonate 26 mmol/L (normal 22–26); Lactate 1.1 mmol/L (normal 0.6–2.2)."
+  }
+ ],
+ "edited_by": "claude"
+}

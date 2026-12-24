@@ -1,0 +1,111 @@
+{
+ "topic": "Breast cyst",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bcyst-sba-complex",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Simple or complex",
+   "stem": "A 51-year-old woman has a firm lump in the right breast, found while washing. She has no pain, no discharge and no family history of breast cancer. Ultrasound shows a mass that contains fluid, with a thick wall and a solid nodule growing into it. The other breast is normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Biopsy of the mass",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Reassurance and discharge",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "This is for a simple cyst with classic benign features; this one has a solid part."
+    },
+    {
+     "t": "Review after her next period",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      16
+     ],
+     "why": "Simple cysts may change with the cycle, but a mass with a solid part needs a biopsy."
+    },
+    {
+     "t": "Aspiration of the fluid alone",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "A mass with solid parts usually needs a biopsy to rule out cancer."
+    },
+    {
+     "t": "Repeat scan in six months",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Complex cystic masses usually need a biopsy to rule out cancer."
+    }
+   ],
+   "idea": "Complex cystic and solid breast masses usually need a biopsy to rule out cancer."
+  },
+  {
+   "id": "bcyst-sba-us",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Do not guess",
+   "stem": "A 39-year-old woman has a tender lump in the left breast. She first felt it two months ago. It grows and hurts in the days before each period, then becomes smaller. It is smooth and mobile. She has no fever, the skin is normal, and she is not breastfeeding.",
+   "task": "Which diagnosis is most likely?",
+   "options": [
+    {
+     "t": "Breast cyst",
+     "role": "key",
+     "rows": [
+      8,
+      23
+     ]
+    },
+    {
+     "t": "Fibroadenoma",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This can feel similar, but a cyst is the one that often changes in size and may be painful."
+    },
+    {
+     "t": "Breast abscess",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This is another cause of a lump, but she has no fever or skin change."
+    },
+    {
+     "t": "Breast cancer",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      8
+     ],
+     "why": "Sometimes a lump is cancer, so tests are needed, but this pattern fits a cyst best."
+    },
+    {
+     "t": "Fat necrosis",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "A lump that grows before each period and then shrinks fits a cyst."
+    }
+   ],
+   "idea": "Breast cysts can resemble fibroadenomas but often change in size, and they may grow and become tender just before a period."
+  }
+ ]
+}

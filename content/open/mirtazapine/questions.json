@@ -1,0 +1,57 @@
+{
+ "topic": "Mirtazapine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mirt-sba-sedation",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Pregnancy and stopping",
+   "stem": "A 45-year-old woman has taken mirtazapine for a year and her mood has been good. She ran out of tablets four days ago. For two days she has felt dizzy, sick, anxious and unable to sleep. Her mood is still good. She takes no other medicines, and her temperature, pulse and reflexes are normal.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Mirtazapine withdrawal",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Relapse of depression",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Her mood is still good, and symptoms began within days of stopping."
+    },
+    {
+     "t": "Serotonin syndrome",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "She has stopped the medicine and has normal temperature and reflexes."
+    },
+    {
+     "t": "Panic disorder",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Her symptoms are new and began within days of stopping the tablets."
+    },
+    {
+     "t": "Agranulocytosis",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This causes fever, sore throat and mouth ulcers."
+    }
+   ],
+   "idea": "Mirtazapine should not be stopped suddenly, because this can cause withdrawal symptoms; the dose is reduced gradually."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "topic": "Ovarian cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ovca-sba-normal",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When a result misleads",
+   "stem": "A 62-year-old woman had a raised CA125 after several weeks of bloating. Her pelvic and abdominal ultrasound is normal. Her GP has examined her again and looked for other causes, and none is apparent. She still has the bloating, which is about the same.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Return if symptoms persist or increase",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Refer to gynaecological oncology now",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Referral follows when the blood test and scan both suggest ovarian cancer."
+    },
+    {
+     "t": "Arrange a CT scan of the abdomen",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      24
+     ],
+     "why": "This is a specialist test used to confirm cancer after an abnormal scan."
+    },
+    {
+     "t": "Have a screening blood test every year",
+     "role": "elsewhere",
+     "rows": [
+      44
+     ],
+     "why": "Screening found more early cancers but did not reduce deaths."
+    },
+    {
+     "t": "Refer for a diagnostic laparoscopy",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      24
+     ],
+     "why": "A specialist may use this to confirm cancer after an abnormal scan."
+    }
+   ],
+   "idea": "After a normal scan with no other cause found, women should be told to come back if symptoms continue or become more frequent."
+  }
+ ]
+}

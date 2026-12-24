@@ -1,0 +1,60 @@
+{
+ "topic": "Prediabetes",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "predm-sba-elig",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Lowering the risk",
+   "stem": "A GP practice nurse is choosing one more patient to refer to the NHS Diabetes Prevention Programme. All five want help with diet and exercise. None of them has prediabetes on this month's blood tests.",
+   "task": "Which patient can still be supported by the programme?",
+   "options": [
+    {
+     "t": "A woman with past gestational diabetes",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "A man with obesity and normal glucose",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      27
+     ],
+     "why": "The programme is for people with prediabetes or gestational diabetes, past or present."
+    },
+    {
+     "t": "A woman with new type 2 diabetes",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "She already has diabetes, and the programme is for prediabetes or gestational diabetes."
+    },
+    {
+     "t": "A man with diabetes caused by steroids",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      8
+     ],
+     "why": "He already has diabetes, and the programme helps to prevent it."
+    },
+    {
+     "t": "A man whose father has diabetes",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      27
+     ],
+     "why": "Family history alone, with a normal glucose, is not an entry route."
+    }
+   ],
+   "idea": "People who have, or have had, gestational diabetes can be supported by the NHS Diabetes Prevention Programme."
+  }
+ ]
+}

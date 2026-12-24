@@ -1,0 +1,111 @@
+{
+ "topic": "Dementia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "dem-sba-memantine",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the type",
+   "stem": "A 79-year-old woman with moderate Alzheimer's disease started donepezil three months ago. She has had persistent nausea and lost weight. Galantamine was tried instead, with the same result, and has been stopped. She and her daughter would still like a medicine for her symptoms.",
+   "task": "Which medicine is most appropriate?",
+   "options": [
+    {
+     "t": "Memantine",
+     "role": "key",
+     "rows": [
+      35
+     ]
+    },
+    {
+     "t": "Rivastigmine",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      34,
+      35
+     ],
+     "why": "This is another acetylcholinesterase inhibitor; two have already caused nausea and weight loss."
+    },
+    {
+     "t": "Risperidone",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      44
+     ],
+     "why": "This may be used for persistent aggression or extreme distress, which she does not have."
+    },
+    {
+     "t": "Haloperidol",
+     "role": "elsewhere",
+     "rows": [
+      43
+     ],
+     "why": "This may be used for persistent aggression or extreme distress, which she does not have."
+    },
+    {
+     "t": "Citalopram",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "Memantine is the medicine given for moderate Alzheimer's disease."
+    }
+   ],
+   "idea": "Memantine suits people with moderate or severe Alzheimer's disease who cannot take or tolerate acetylcholinesterase inhibitors."
+  },
+  {
+   "id": "dem-sba-lewyanti",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Distress and later stages",
+   "stem": "A 77-year-old man with dementia with Lewy bodies sees cats in his living room most evenings. They puzzle him but do not upset him, and he has not been aggressive. He takes no regular medicines. Examination shows mild stiffness and slowness, and there are no signs of infection or pain. His wife asks what might help.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Rivastigmine",
+     "role": "key",
+     "rows": [
+      37
+     ]
+    },
+    {
+     "t": "Haloperidol",
+     "role": "do not",
+     "rows": [
+      45
+     ],
+     "why": "Antipsychotics can cause serious side effects in Lewy body dementia and should be avoided whenever possible."
+    },
+    {
+     "t": "Risperidone",
+     "role": "do not",
+     "rows": [
+      45,
+      44
+     ],
+     "why": "Antipsychotics can cause serious side effects in Lewy body dementia, and he poses no risk of harm."
+    },
+    {
+     "t": "Quetiapine",
+     "role": "elsewhere",
+     "rows": [
+      45
+     ],
+     "why": "This may help behaviour that puts someone at risk of harm, but he is not at risk."
+    },
+    {
+     "t": "Clonazepam",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "Rivastigmine may help hallucinations in this type of dementia."
+    }
+   ],
+   "idea": "In dementia with Lewy bodies, acetylcholinesterase inhibitors may improve hallucinations, and antipsychotics should be avoided whenever possible."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "topic": "Anaphylaxis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ana-sba-asthma",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Spotting it",
+   "stem": "A 17-year-old boy with asthma and a nut allergy becomes acutely breathless in a restaurant. In the ambulance he has a tight throat, widespread wheeze, vomiting and faintness, and there is no rash. Back-to-back salbutamol nebulisers have made no difference. Blood pressure is 86/50 mmHg.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Anaphylaxis",
+     "role": "key",
+     "rows": [
+      15,
+      16,
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Acute severe asthma",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      15
+     ],
+     "why": "Anaphylaxis has been mistaken for this; vomiting, throat tightness and low blood pressure do not fit asthma alone."
+    },
+    {
+     "t": "Mild allergic reaction",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      15
+     ],
+     "why": "This may be limited to the skin; he has breathing and circulation problems."
+    },
+    {
+     "t": "Vasovagal faint",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16,
+      18,
+      19
+     ],
+     "why": "Airway, breathing and circulation symptoms together point to anaphylaxis."
+    },
+    {
+     "t": "Inhaled food",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16,
+      18,
+      19
+     ],
+     "why": "Wheeze, vomiting and low blood pressure together fit anaphylaxis from food."
+    }
+   ],
+   "idea": "Severe anaphylaxis may occur without typical skin features, and it has been misdiagnosed as severe asthma."
+  }
+ ]
+}

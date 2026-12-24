@@ -1,0 +1,59 @@
+{
+ "topic": "Croup",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "croup-sba-airway",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Diagnosis and severity",
+   "stem": "A 2-year-old boy has had a runny nose for two days and woke last night with a barking cough and a hoarse voice. He is playing and drinking well. He has no stridor at rest, no drooling and no chest recession. His temperature is 37.8°C.",
+   "task": "Which investigation is needed to confirm the diagnosis?",
+   "options": [
+    {
+     "t": "No investigation",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Neck radiograph",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      20
+     ],
+     "why": "Narrowing below the glottis is also seen in other conditions, and croup is a clinical diagnosis."
+    },
+    {
+     "t": "Chest radiograph",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "In most cases no tests are needed."
+    },
+    {
+     "t": "Viral throat swab",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      15
+     ],
+     "why": "Many viruses cause croup, and no test is needed to confirm it."
+    },
+    {
+     "t": "Full blood count",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "In most cases no tests are needed."
+    }
+   ],
+   "idea": "Croup is a clinical diagnosis, and in most cases no additional tests are needed to confirm it."
+  }
+ ]
+}

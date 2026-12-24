@@ -1,0 +1,108 @@
+{
+ "topic": "Amlodipine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "amlodipine-sba-swelling",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 61-year-old woman has had swelling of both ankles for three weeks, worse by evening, and facial flushing. She takes five medicines, all started in the past two months: amlodipine, ramipril, indapamide, bisoprolol and atorvastatin. She is not breathless. Her jugular venous pressure is not raised, and her kidney function, urine dipstick, albumin and BNP are normal.",
+   "task": "Which medicine is the most likely cause?",
+   "options": [
+    {
+     "t": "Amlodipine",
+     "role": "key",
+     "rows": [
+      6,
+      7
+     ]
+    },
+    {
+     "t": "Ramipril",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Ankle swelling with flushing is the typical pattern of a dihydropyridine calcium channel blocker."
+    },
+    {
+     "t": "Indapamide",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Flushing with ankle swelling points to the calcium channel blocker."
+    },
+    {
+     "t": "Bisoprolol",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Flushing with ankle swelling points to the calcium channel blocker."
+    },
+    {
+     "t": "Atorvastatin",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Flushing with ankle swelling points to the calcium channel blocker."
+    }
+   ],
+   "idea": "Dihydropyridine calcium channel blockers may cause flushing and peripheral oedema."
+  },
+  {
+   "id": "amlodipine-sba-counsel",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 68-year-old man is about to start amlodipine for high blood pressure. He takes simvastatin, levothyroxine, metformin, lansoprazole and paracetamol. His kidney and liver function are normal.",
+   "task": "Which of his medicines most needs review before he starts amlodipine?",
+   "options": [
+    {
+     "t": "Simvastatin",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Levothyroxine",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is not one of the listed interactions; simvastatin is."
+    },
+    {
+     "t": "Metformin",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is not one of the listed interactions; simvastatin is."
+    },
+    {
+     "t": "Lansoprazole",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is not one of the listed interactions; simvastatin is."
+    },
+    {
+     "t": "Paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is not one of the listed interactions; simvastatin is."
+    }
+   ],
+   "idea": "Simvastatin may not mix well with amlodipine."
+  }
+ ]
+}

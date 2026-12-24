@@ -1,0 +1,71 @@
+{
+ "topic": "Atrial flutter",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "atri-ecg-variable-block",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it shows and how the ECG helps",
+   "stem": "A 65-year-old man has been tired and aware of his heartbeat for a week. His pulse is irregular. His blood pressure is 134/82. This is his ECG.",
+   "task": "What best explains his irregular pulse?",
+   "options": [
+    {
+     "t": "Atrial flutter with changing AV block",
+     "role": "key",
+     "rows": [
+      22,
+      21
+     ]
+    },
+    {
+     "t": "Atrial flutter with one-to-one conduction",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      27
+     ],
+     "why": "One-to-one conduction can greatly speed up the ventricles. Here there are several flutter waves for each QRS complex."
+    },
+    {
+     "t": "Atrial flutter that keeps changing direction",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      22
+     ],
+     "why": "The direction of the circuit defines the type of typical flutter. The irregular rate comes from different degrees of AV block."
+    },
+    {
+     "t": "Atrial fibrillation replacing the flutter",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      21
+     ],
+     "why": "Many people with flutter develop fibrillation later. This ECG still shows uniform flutter waves."
+    },
+    {
+     "t": "A pause in the flutter between heartbeats",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "The uniform flutter waves carry on between the QRS complexes. It is conduction to the ventricles that varies."
+    }
+   ],
+   "idea": "The ECG diagnosis of atrial flutter should be based on atrial rather than ventricular activity, because different degrees of atrioventricular block can produce irregular ventricular rates.",
+   "image": {
+    "file": "ecg/atrial-flutter-variable-block.png",
+    "record": "PTB-XL 1773",
+    "label": "AFLT",
+    "words": "12-lead ECG, 25 mm/s, 10 mm/mV, with a 10-second lead II strip. Lead II shows uniform saw-tooth flutter waves that carry on throughout. Narrow QRS complexes come irregularly, with several flutter waves for each one, at about 55 a minute.",
+    "credit": "ECG: PTB-XL v1.0.3 (Wagner et al., PhysioNet), CC BY 4.0. Redrawn by Mess."
+   },
+   "checker_text": "A 65-year-old man has been tired and aware of his heartbeat for a week. His pulse is irregular. His blood pressure is 134/82. This is his ECG. ECG: 12-lead ECG, 25 mm/s, 10 mm/mV, with a 10-second lead II strip. Lead II shows uniform saw-tooth flutter waves that carry on throughout. Narrow QRS complexes come irregularly, with several flutter waves for each one, at about 55 a minute."
+  }
+ ],
+ "edited_by": "claude"
+}

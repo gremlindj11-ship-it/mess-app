@@ -1,0 +1,124 @@
+{
+ "topic": "Hypothyroidism",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "hypo-sba-pregnant",
+   "kind": "next step",
+   "story_step": "Pregnancy and complications",
+   "stem": "A 30-year-old woman takes levothyroxine for hypothyroidism. Her TSH has been normal for two years. She sees her GP because a test shows that she is six weeks pregnant. She feels well.",
+   "task": "What is the most appropriate management of her levothyroxine?",
+   "options": [
+    {
+     "t": "Test now and adjust the dose",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Keep the dose and test after the birth",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Further tests are needed, and the dose will likely change during pregnancy."
+    },
+    {
+     "t": "Stop it until the second trimester",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Untreated hypothyroidism increases risks in pregnancy."
+    },
+    {
+     "t": "Halve the dose to protect the baby",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Too little treatment increases risks in pregnancy."
+    },
+    {
+     "t": "Continue it unless she has symptoms",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      3
+     ],
+     "why": "Symptoms can be mild and slow; tests are needed in pregnancy."
+    }
+   ],
+   "idea": "People with hypothyroidism who are pregnant should tell their GP; further tests are needed and the levothyroxine dose will likely change."
+  },
+  {
+   "id": "hypt-data-subclinical",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Reading the blood tests",
+   "stem": "A 34-year-old woman sees her GP with mild tiredness for three months. She takes no medicines and is not pregnant. Her pulse is 72 and her neck is normal. The same result was found on a repeat test three months later.",
+   "task": "How should these results be read?",
+   "options": [
+    {
+     "t": "Subclinical hypothyroidism",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Overt hypothyroidism",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Overt disease has a high TSH with a low free T4. Her free T4 is normal."
+    },
+    {
+     "t": "Normal ageing of the thyroid",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Very mild rises in TSH may reflect normal ageing in older people. She is 34."
+    },
+    {
+     "t": "Poor levothyroxine absorption",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Calcium and iron can bind levothyroxine and raise the TSH. She takes no medicines."
+    },
+    {
+     "t": "Impending myxoedema coma",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is a very rare result of severe hypothyroidism, and is more common in older people. Her free T4 is normal."
+    }
+   ],
+   "idea": "Overt hypothyroidism has a TSH above the reference range and a low free T4, whereas subclinical disease has a high TSH and a normal free T4.",
+   "data": [
+    {
+     "test": "TSH",
+     "value": "8.1",
+     "unit": "mU/L",
+     "normal": "0.4–4.0",
+     "flag": "high"
+    },
+    {
+     "test": "Free T4",
+     "value": "15.6",
+     "unit": "pmol/L",
+     "normal": "11.0–23.3",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 34-year-old woman sees her GP with mild tiredness for three months. She takes no medicines and is not pregnant. Her pulse is 72 and her neck is normal. The same result was found on a repeat test three months later. RESULTS: TSH 8.1 mU/L (normal 0.4–4.0); Free T4 15.6 pmol/L (normal 11.0–23.3)."
+  }
+ ]
+}

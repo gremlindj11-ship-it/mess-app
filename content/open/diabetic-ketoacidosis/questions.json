@@ -1,0 +1,102 @@
+{
+ "topic": "Diabetic ketoacidosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "dka-data-high-potassium",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Watch the potassium and the glucose",
+   "stem": "A 19-year-old man with type 1 diabetes has been vomiting for a day. He ran out of insulin three days ago. He is drowsy and breathing deeply. His creatinine is normal. These are his results on arrival, before any treatment.",
+   "task": "What best explains his potassium result?",
+   "options": [
+    {
+     "t": "Acidosis and lack of insulin",
+     "role": "key",
+     "rows": [
+      46
+     ]
+    },
+    {
+     "t": "Loss of fluid in the urine",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Osmotic diuresis causes a loss of electrolytes, which does not explain a high potassium."
+    },
+    {
+     "t": "Ketones changing into acetoacetate",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "This happens as ketoacidosis resolves, and affects the urine ketone test. He has not been treated yet."
+    },
+    {
+     "t": "Insulin given too quickly",
+     "role": "elsewhere",
+     "rows": [
+      47
+     ],
+     "why": "Insulin lowers the serum potassium. He has not had any yet."
+    },
+    {
+     "t": "Fatty acids reaching the liver",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is how the ketones are made. It is not why the potassium is high."
+    }
+   ],
+   "idea": "People with diabetic ketoacidosis who have acidosis and lack insulin have mild to moderate hyperkalaemia. Insulin treatment then lowers the potassium.",
+   "data": [
+    {
+     "test": "pH (venous)",
+     "value": "7.08",
+     "unit": "",
+     "normal": "7.35–7.45",
+     "flag": "low"
+    },
+    {
+     "test": "Bicarbonate",
+     "value": "7",
+     "unit": "mmol/L",
+     "normal": "22–26",
+     "flag": "low"
+    },
+    {
+     "test": "Glucose",
+     "value": "29",
+     "unit": "mmol/L",
+     "normal": "4.0–7.0",
+     "flag": "high"
+    },
+    {
+     "test": "Blood ketones",
+     "value": "6.4",
+     "unit": "mmol/L",
+     "normal": "under 0.6",
+     "flag": "high"
+    },
+    {
+     "test": "Potassium",
+     "value": "5.9",
+     "unit": "mmol/L",
+     "normal": "3.5–5.3",
+     "flag": "high"
+    },
+    {
+     "test": "Sodium",
+     "value": "134",
+     "unit": "mmol/L",
+     "normal": "133–146",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 19-year-old man with type 1 diabetes has been vomiting for a day. He ran out of insulin three days ago. He is drowsy and breathing deeply. His creatinine is normal. These are his results on arrival, before any treatment. RESULTS: pH (venous) 7.08 (normal 7.35–7.45); Bicarbonate 7 mmol/L (normal 22–26); Glucose 29 mmol/L (normal 4.0–7.0); Blood ketones 6.4 mmol/L (normal under 0.6); Potassium 5.9 mmol/L (normal 3.5–5.3); Sodium 134 mmol/L (normal 133–146)."
+  }
+ ]
+}

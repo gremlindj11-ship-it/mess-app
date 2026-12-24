@@ -1,0 +1,115 @@
+{
+ "topic": "Ovarian torsion",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "tor-sba-black",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Untwist and keep the ovary",
+   "stem": "A 27-year-old woman has a laparoscopy for suspected ovarian torsion. The left ovary is twisted around its ligaments, and is dark and swollen. It contains a simple cyst with no features of malignancy. After untwisting, the colour begins to improve. She hopes to have children.",
+   "task": "What is the most appropriate management of the ovary?",
+   "options": [
+    {
+     "t": "Conserve it and treat the cyst",
+     "role": "key",
+     "rows": [
+      23,
+      22
+     ]
+    },
+    {
+     "t": "Remove the ovary and the tube",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "This is recommended before the menopause only if malignancy is suspected or the ovary is not viable."
+    },
+    {
+     "t": "Remove both ovaries",
+     "role": "do not",
+     "rows": [
+      22,
+      24
+     ],
+     "why": "Conservative surgery is preferred whenever possible, and the other ovary is not affected."
+    },
+    {
+     "t": "Take a biopsy before deciding",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "Untwisting that keeps the ovary is advised even when it looks dead."
+    },
+    {
+     "t": "Remove the ovary but keep the tube",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "The ovary should be kept whenever possible, even if it looks dark."
+    }
+   ],
+   "idea": "In ovarian torsion, untwisting that conserves the ovary is advocated even for ovaries that look necrotic."
+  },
+  {
+   "id": "tor-sba-postmeno",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Untwist and keep the ovary",
+   "stem": "A 66-year-old woman has a laparoscopy for sudden left-sided pelvic pain and vomiting. The left ovary contains a cyst and has twisted. After untwisting, it regains a normal colour. Her last period was 14 years ago.",
+   "task": "What is the preferred operation?",
+   "options": [
+    {
+     "t": "Salpingo-oophorectomy",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Untwisting alone",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      25
+     ],
+     "why": "Conserving the ovary is for people before the menopause."
+    },
+    {
+     "t": "Cystectomy, keeping the ovary",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      25
+     ],
+     "why": "This conserves ovarian function, which is the aim before the menopause."
+    },
+    {
+     "t": "Drainage of the cyst",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      25
+     ],
+     "why": "This is a conservative option; after the menopause the ovary and tube are removed even if viable."
+    },
+    {
+     "t": "Fixing the ovary in place",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "After the menopause the ovary and tube are removed instead."
+    }
+   ],
+   "idea": "In postmenopausal patients with ovarian torsion, salpingo-oophorectomy is the preferred approach, whether or not the ovary is viable."
+  }
+ ]
+}

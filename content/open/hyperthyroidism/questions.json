@@ -1,0 +1,108 @@
+{
+ "topic": "Hyperthyroidism",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hyperth-sba-agranulo",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Complications",
+   "stem": "A 34-year-old woman with Graves disease stopped her tablets two months ago. She now has a chest infection. Her temperature is 40.1°C and her pulse is 162 beats per minute and irregular. She is agitated and does not know where she is. She has a goitre, a fine tremor and normal muscle tone. She takes no other medicines.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Thyroid storm",
+     "role": "key",
+     "rows": [
+      40
+     ]
+    },
+    {
+     "t": "Myxoedema coma",
+     "role": "elsewhere",
+     "rows": [
+      40
+     ],
+     "why": "Graves disease with a fast pulse, tremor and confusion fits severe thyrotoxicosis."
+    },
+    {
+     "t": "Serotonin syndrome",
+     "role": "elsewhere",
+     "rows": [
+      40
+     ],
+     "why": "She takes no medicine that raises serotonin."
+    },
+    {
+     "t": "Neuroleptic malignant syndrome",
+     "role": "elsewhere",
+     "rows": [
+      40
+     ],
+     "why": "She takes no antipsychotic and has normal muscle tone."
+    },
+    {
+     "t": "Panic attack",
+     "role": "elsewhere",
+     "rows": [
+      40
+     ],
+     "why": "Thyrotoxicosis with an altered mental state is thyroid storm."
+    }
+   ],
+   "idea": "Thyroid storm is a severe form of thyrotoxicosis with an altered mental state, and delayed treatment carries a high risk of death."
+  },
+  {
+   "id": "hyperth-sba-pancreatitis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When tablets are not enough",
+   "stem": "A 41-year-old woman has a total thyroidectomy for Graves disease. The next day she has tingling around her mouth and cramps in her hands. Her voice is normal, she is breathing comfortably and there is no neck swelling.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Damage to the parathyroid glands",
+     "role": "key",
+     "rows": [
+      41
+     ]
+    },
+    {
+     "t": "Recurrent laryngeal nerve injury",
+     "role": "elsewhere",
+     "rows": [
+      41
+     ],
+     "why": "Her voice is normal; tingling and cramps fit a low calcium."
+    },
+    {
+     "t": "Bleeding into the neck",
+     "role": "elsewhere",
+     "rows": [
+      41
+     ],
+     "why": "She has no neck swelling and is breathing comfortably."
+    },
+    {
+     "t": "Thyroid hormone deficiency",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      41
+     ],
+     "why": "Tingling and cramps the next day fit a low calcium."
+    },
+    {
+     "t": "Thyroid storm",
+     "role": "elsewhere",
+     "rows": [
+      40
+     ],
+     "why": "This causes an altered mental state, not tingling and cramps."
+    }
+   ],
+   "idea": "Thyroidectomy can be complicated by hypoparathyroidism with low calcium."
+  }
+ ]
+}

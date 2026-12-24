@@ -1,0 +1,60 @@
+{
+ "topic": "Diabetic nephropathy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "dneph-sba-finerenone",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Slowing it down",
+   "stem": "A 63-year-old man with type 2 diabetes and diabetic nephropathy takes the highest dose of ramipril he can tolerate, and dapagliflozin. His blood pressure and glucose are at target and his potassium is normal. His urine albumin-creatinine ratio is still raised after six months.",
+   "task": "Which is the most appropriate change to his treatment?",
+   "options": [
+    {
+     "t": "Add finerenone and monitor potassium",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Add losartan and monitor potassium",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "An angiotensin receptor blocker should not be combined with an ACE inhibitor."
+    },
+    {
+     "t": "Stop dapagliflozin, as glucose is at target",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "SGLT2 inhibitors are recommended whatever the glucose control."
+    },
+    {
+     "t": "Make no change until his eGFR has fallen",
+     "role": "do not",
+     "rows": [
+      16,
+      23
+     ],
+     "why": "Treatment aims to reduce albuminuria, and a further option exists while it is still raised."
+    },
+    {
+     "t": "Swap ramipril for amlodipine",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      23
+     ],
+     "why": "ACE inhibitors are among the preferred blood pressure medicines for diabetic kidney disease."
+    }
+   ],
+   "idea": "Finerenone is recommended when albuminuria is still increased despite an ACE inhibitor or angiotensin receptor blocker and an SGLT2 inhibitor."
+  }
+ ]
+}

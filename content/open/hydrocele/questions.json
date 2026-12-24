@@ -1,0 +1,59 @@
+{
+ "topic": "Hydrocele",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hydro-sba-torsion",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Fluid, veins or cyst",
+   "stem": "A 24-year-old man is kicked in the scrotum during a football match. Over the next hour the right side swells. The swelling does not glow when a torch is shone through it. Ultrasound shows a normal testis with good blood flow, surrounded by cloudy fluid between the layers of the tunica vaginalis.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Haematocele",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Simple hydrocele",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      12
+     ],
+     "why": "A simple hydrocele looks black on ultrasound, not cloudy."
+    },
+    {
+     "t": "Pyocele",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This is infected fluid; his swelling came on within an hour of an injury."
+    },
+    {
+     "t": "Varicocele",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      22
+     ],
+     "why": "This is widened veins, not fluid around the testis."
+    },
+    {
+     "t": "Testicular rupture",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Ultrasound shows a normal testis."
+    }
+   ],
+   "idea": "A hydrocele containing blood is called a haematocele, and one containing infected fluid is called a pyocele."
+  }
+ ]
+}

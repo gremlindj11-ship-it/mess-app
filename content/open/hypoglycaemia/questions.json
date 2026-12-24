@@ -1,0 +1,175 @@
+{
+ "topic": "Hypoglycaemia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hypo-data-sulfonylurea",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Hypoglycaemia without diabetes",
+   "stem": "A 33-year-old woman without diabetes has had six spells of sweating and confusion in two months. She lives with her grandfather, who has type 2 diabetes. In hospital she has another spell, and it clears when she is given glucose. This blood was taken during the spell.",
+   "task": "What is the most important next step?",
+   "options": [
+    {
+     "t": "Test the sample for sulfonylureas",
+     "role": "key",
+     "rows": [
+      46
+     ]
+    },
+    {
+     "t": "Refer her for removal of an insulinoma",
+     "role": "do not",
+     "rows": [
+      46
+     ],
+     "why": "A sulfonylurea can give the same picture as an insulinoma. Showing that it is absent may prevent an unnecessary operation."
+    },
+    {
+     "t": "Look for hidden insulin injections",
+     "role": "elsewhere",
+     "rows": [
+      45
+     ],
+     "why": "Injected insulin gives a high insulin with a low C-peptide. Her C-peptide is high."
+    },
+    {
+     "t": "Repeat the glucose in a new tube",
+     "role": "elsewhere",
+     "rows": [
+      47,
+      42
+     ],
+     "why": "Delay in the tube can give a falsely low glucose. Her symptoms cleared with glucose, which fits true hypoglycaemia."
+    },
+    {
+     "t": "Tell her to eat more often",
+     "role": "do not",
+     "rows": [
+      43,
+      46
+     ],
+     "why": "The cause still has to be found. The high insulin and C-peptide need explaining first."
+    }
+   ],
+   "idea": "A sulfonylurea may give the same clinical and biochemical picture as an insulinoma, so showing that these drugs are absent from blood or urine at the time of hypoglycaemia is essential.",
+   "data": [
+    {
+     "test": "Glucose",
+     "value": "1.9",
+     "unit": "mmol/L",
+     "normal": "4.0–7.0",
+     "flag": "low"
+    },
+    {
+     "test": "Insulin",
+     "value": "high for this glucose",
+     "unit": "",
+     "normal": "",
+     "flag": "high"
+    },
+    {
+     "test": "C-peptide",
+     "value": "high for this glucose",
+     "unit": "",
+     "normal": "",
+     "flag": "high"
+    },
+    {
+     "test": "Blood ketones",
+     "value": "0.1",
+     "unit": "mmol/L",
+     "normal": "under 0.6",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 33-year-old woman without diabetes has had six spells of sweating and confusion in two months. She lives with her grandfather, who has type 2 diabetes. In hospital she has another spell, and it clears when she is given glucose. This blood was taken during the spell. RESULTS: Glucose 1.9 mmol/L (normal 4.0–7.0); Insulin high for this glucose; C-peptide high for this glucose; Blood ketones 0.1 mmol/L (normal under 0.6)."
+  },
+  {
+   "id": "hypo-data-spurious",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Hypoglycaemia without diabetes",
+   "stem": "A 68-year-old man with chronic lymphocytic leukaemia has a routine blood test at his GP. The sample reaches the laboratory seven hours later. He is phoned about the glucose result and feels completely well. A fingerprick glucose at that moment is 5.8 mmol/L. He takes no medicines.",
+   "task": "What best explains the laboratory glucose?",
+   "options": [
+    {
+     "t": "White cells using up glucose in the tube",
+     "role": "key",
+     "rows": [
+      47
+     ]
+    },
+    {
+     "t": "An insulinoma making too much insulin",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      42
+     ],
+     "why": "Insulinoma causes true hypoglycaemia, with symptoms. He feels well and his fingerprick glucose is normal."
+    },
+    {
+     "t": "Alcohol reducing glucose release",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      42
+     ],
+     "why": "Alcohol can cause true hypoglycaemia. He has no symptoms and his fingerprick glucose is normal."
+    },
+    {
+     "t": "Adrenal failure lowering his glucose",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      42
+     ],
+     "why": "Addison's disease can sometimes cause true hypoglycaemia. He has no symptoms and his fingerprick glucose is normal."
+    },
+    {
+     "t": "Loss of his hypoglycaemia warning signs",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "Reduced awareness follows repeated true hypoglycaemia. His fingerprick glucose is normal."
+    }
+   ],
+   "idea": "A falsely low glucose can come from delayed separation of plasma from blood cells, or from glucose being used up in the tube when the white cell, red cell or platelet count is very high.",
+   "data": [
+    {
+     "test": "Glucose (laboratory)",
+     "value": "2.1",
+     "unit": "mmol/L",
+     "normal": "4.0–7.0",
+     "flag": "low"
+    },
+    {
+     "test": "White cell count",
+     "value": "186",
+     "unit": "×10⁹/L",
+     "normal": "4.0–11.0",
+     "flag": "very high"
+    },
+    {
+     "test": "Haemoglobin",
+     "value": "134",
+     "unit": "g/L",
+     "normal": "130–165",
+     "flag": ""
+    },
+    {
+     "test": "Platelets",
+     "value": "171",
+     "unit": "×10⁹/L",
+     "normal": "150–450",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 68-year-old man with chronic lymphocytic leukaemia has a routine blood test at his GP. The sample reaches the laboratory seven hours later. He is phoned about the glucose result and feels completely well. A fingerprick glucose at that moment is 5.8 mmol/L. He takes no medicines. RESULTS: Glucose (laboratory) 2.1 mmol/L (normal 4.0–7.0); White cell count 186 ×10⁹/L (normal 4.0–11.0); Haemoglobin 134 g/L (normal 130–165); Platelets 171 ×10⁹/L (normal 150–450)."
+  }
+ ]
+}

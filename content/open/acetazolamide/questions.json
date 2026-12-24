@@ -1,0 +1,107 @@
+{
+ "topic": "Acetazolamide",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "aceta-sba-anuria",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cautions",
+   "stem": "A 58-year-old woman is on a ward taking acetazolamide for glaucoma. The nurse reports that she has passed no urine since yesterday, although she is drinking. Her bladder is empty on a scan, and her creatinine has doubled. Her blood pressure is normal.",
+   "task": "What should be done with her acetazolamide?",
+   "options": [
+    {
+     "t": "Stop it at once",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Change it to an intravenous dose",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Kidney failure from crystals has been reported, so the drug should stop at once."
+    },
+    {
+     "t": "Give it on alternate days",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "A sudden loss of urine means it must stop, not be given less often."
+    },
+    {
+     "t": "Continue it with extra fluids",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Sudden loss of urine output on this drug should lead to stopping it."
+    },
+    {
+     "t": "Halve it and recheck in a week",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Waiting risks further kidney damage; it should be stopped at once."
+    }
+   ],
+   "idea": "Sudden loss of urine output on acetazolamide should lead to stopping it at once, because crystals can cause acute kidney failure."
+  },
+  {
+   "id": "aceta-sba-allergy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions",
+   "stem": "A 62-year-old man needs urgent treatment for acute angle-closure glaucoma. His notes record a rash with a sulfonamide antibiotic, wheeze with aspirin, a cough with ramipril, ankle swelling with amlodipine and nausea with codeine. The team is considering acetazolamide.",
+   "task": "Which past reaction is most relevant to this drug?",
+   "options": [
+    {
+     "t": "Rash with a sulfonamide antibiotic",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Wheeze with aspirin",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "It is his past reaction to a sulfonamide antibiotic that matters."
+    },
+    {
+     "t": "Cough with ramipril",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is not a reaction to a sulfonamide."
+    },
+    {
+     "t": "Ankle swelling with amlodipine",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is not a reaction to a sulfonamide."
+    },
+    {
+     "t": "Nausea with codeine",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is not a reaction to a sulfonamide."
+    }
+   ],
+   "idea": "People with a past sulfonamide reaction should be considered at possible risk of reacting to acetazolamide, although this is unlikely."
+  }
+ ]
+}

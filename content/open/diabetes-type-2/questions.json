@@ -1,0 +1,58 @@
+{
+ "topic": "Diabetes type 2",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "t2d-sba-sideeffects",
+   "kind": "next step",
+   "story_step": "Medicines",
+   "stem": "A 61-year-old woman started metformin for type 2 diabetes two months ago. She has had constant diarrhoea, which went on with a lower dose and a slow-release tablet, so she has stopped it. She takes no other medicines. Her kidney function is normal, her BMI is 26 kg/m² and she has no heart disease.",
+   "task": "What is the most appropriate treatment now?",
+   "options": [
+    {
+     "t": "An SGLT2 inhibitor alone",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Basal insulin alone",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      19
+     ],
+     "why": "Insulin is for diabetes that does not improve with other medicines."
+    },
+    {
+     "t": "A GLP-1 agonist alone",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "This may be offered with obesity when other treatments cannot lower glucose."
+    },
+    {
+     "t": "A sulfonylurea alone",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "People with side effects from metformin may be advised to take an SGLT2 inhibitor alone."
+    },
+    {
+     "t": "Pioglitazone alone",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "People with side effects from metformin may be advised to take an SGLT2 inhibitor alone."
+    }
+   ],
+   "idea": "People who have side effects from metformin may be advised to take an SGLT2 inhibitor alone."
+  }
+ ]
+}

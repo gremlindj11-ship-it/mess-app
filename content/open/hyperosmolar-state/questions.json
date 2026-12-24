@@ -1,0 +1,107 @@
+{
+ "topic": "Hyperosmolar state",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hhs-data-overlap",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 59-year-old man with type 2 diabetes has been thirsty and unwell for a week, and is now drowsy. He stopped his insulin eight days ago. He is very dry, with a pulse of 118 and blood pressure of 98/60. He has no limb weakness.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "DKA and HHS together",
+     "role": "key",
+     "rows": [
+      24,
+      25,
+      19
+     ]
+    },
+    {
+     "t": "HHS without DKA",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      25
+     ],
+     "why": "What sets HHS apart is absent or low ketones. He has high ketones and an acidosis."
+    },
+    {
+     "t": "DKA without HHS",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      22
+     ],
+     "why": "His serum osmolality is above the 320 mOsm/kg cut-off for HHS, and his glucose is very high."
+    },
+    {
+     "t": "Stroke with a high glucose",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      13
+     ],
+     "why": "Stroke can trigger HHS, and HHS itself can cause drowsiness. He has no limb weakness, and his results show both crises."
+    },
+    {
+     "t": "Steroid-induced high glucose",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Glucocorticoids raise the risk of these crises. He takes none, and he stopped his insulin."
+    }
+   ],
+   "idea": "DKA and HHS may exist together. In HHS, acid-base monitoring helps to rule out overlapping DKA, because HHS alone has absent or low ketones.",
+   "data": [
+    {
+     "test": "Glucose",
+     "value": "54",
+     "unit": "mmol/L",
+     "normal": "4.0–7.0",
+     "flag": "very high"
+    },
+    {
+     "test": "Serum osmolality (measured)",
+     "value": "352",
+     "unit": "mOsm/kg",
+     "normal": "280–295",
+     "flag": "high"
+    },
+    {
+     "test": "Blood ketones",
+     "value": "5.8",
+     "unit": "mmol/L",
+     "normal": "under 0.6",
+     "flag": "high"
+    },
+    {
+     "test": "pH (venous)",
+     "value": "7.14",
+     "unit": "",
+     "normal": "7.35–7.45",
+     "flag": "low"
+    },
+    {
+     "test": "Bicarbonate",
+     "value": "9",
+     "unit": "mmol/L",
+     "normal": "22–26",
+     "flag": "low"
+    },
+    {
+     "test": "Lactate",
+     "value": "1.6",
+     "unit": "mmol/L",
+     "normal": "0.6–2.2",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 59-year-old man with type 2 diabetes has been thirsty and unwell for a week, and is now drowsy. He stopped his insulin eight days ago. He is very dry, with a pulse of 118 and blood pressure of 98/60. He has no limb weakness. RESULTS: Glucose 54 mmol/L (normal 4.0–7.0); Serum osmolality (measured) 352 mOsm/kg (normal 280–295); Blood ketones 5.8 mmol/L (normal under 0.6); pH (venous) 7.14 (normal 7.35–7.45); Bicarbonate 9 mmol/L (normal 22–26); Lactate 1.6 mmol/L (normal 0.6–2.2)."
+  }
+ ]
+}

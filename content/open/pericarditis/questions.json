@@ -1,0 +1,66 @@
+{
+ "topic": "Pericarditis",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "peri-ecg-reciprocal",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How tests help",
+   "stem": "A 67-year-old woman has had constant chest pain for an hour. She had a cold last week, and a colleague suggests pericarditis. Her ECG shows ST elevation in leads II, III and aVF.",
+   "task": "What do leads I and aVL on this ECG show?",
+   "options": [
+    {
+     "t": "Reciprocal changes, so infarction is more likely",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Reciprocal changes, so pericarditis is more likely",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Reciprocal changes are usually absent in acute pericarditis. They point to acute myocardial infarction."
+    },
+    {
+     "t": "T wave inversion, so pericarditis is more likely",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Inverted T waves are seen in both conditions, so they do not help to tell them apart."
+    },
+    {
+     "t": "PR depression, so pericarditis is more likely",
+     "role": "elsewhere",
+     "rows": [
+      43
+     ],
+     "why": "PR depression with ST elevation across the ECG favours pericarditis. Leads I and aVL show ST depression."
+    },
+    {
+     "t": "Diffuse ST elevation, so pericarditis is more likely",
+     "role": "elsewhere",
+     "rows": [
+      43
+     ],
+     "why": "Diffuse ST elevation favours pericarditis. Here the ST segments in leads I and aVL are depressed."
+    }
+   ],
+   "idea": "Reciprocal changes on the ECG are usually absent in acute pericarditis, but are among the most important changes for diagnosing acute myocardial infarction.",
+   "image": {
+    "file": "ecg/inferior-st-elevation.png",
+    "record": "PTB-XL 12899",
+    "label": "IMI",
+    "words": "12-lead ECG, 25 mm/s, 10 mm/mV, with a 10-second lead II strip. Sinus rhythm. ST segments are raised in leads II, III and aVF and depressed in leads I and aVL, with T wave inversion in aVL.",
+    "credit": "ECG: PTB-XL v1.0.3 (Wagner et al., PhysioNet), CC BY 4.0. Redrawn by Mess."
+   },
+   "checker_text": "A 67-year-old woman has had constant chest pain for an hour. She had a cold last week, and a colleague suggests pericarditis. Her ECG shows ST elevation in leads II, III and aVF. ECG: 12-lead ECG, 25 mm/s, 10 mm/mV, with a 10-second lead II strip. Sinus rhythm. ST segments are raised in leads II, III and aVF and depressed in leads I and aVL, with T wave inversion in aVL."
+  }
+ ],
+ "edited_by": "claude"
+}

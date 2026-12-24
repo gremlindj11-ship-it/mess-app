@@ -1,0 +1,163 @@
+{
+ "topic": "Adrenaline",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "adre-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cardiac arrest",
+   "stem": "A 71-year-old woman collapses on a medical ward. She is unresponsive and not breathing normally, and has no pulse. Chest compressions are under way. The monitor shows an organised rhythm at 40 beats per minute, but there is still no pulse. Intravenous access is in place.",
+   "task": "When should adrenaline be given?",
+   "options": [
+    {
+     "t": "As early as possible",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "After the second shock",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "This timing is for a shockable rhythm; pulseless electrical activity is not shocked."
+    },
+    {
+     "t": "Once a cause has been found",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "The search for a cause goes on alongside, but adrenaline should not wait for it."
+    },
+    {
+     "t": "Only if asystole develops",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Pulseless electrical activity is already a non-shockable rhythm."
+    },
+    {
+     "t": "After a pulse returns",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "Its key purpose is to help the pulse return."
+    }
+   ],
+   "idea": "In cardiac arrest with a non-shockable rhythm, adrenaline should be given as early as possible."
+  },
+  {
+   "id": "adre-sba-refractory",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Harm from too much",
+   "stem": "A 46-year-old man has facial swelling and wheeze after a bee sting. By mistake, he is given his adrenaline as a rapid intravenous injection. Within a minute he has crushing chest pain. His pulse is 158 beats per minute and his blood pressure is 232/124 mmHg. His wheeze has gone.",
+   "task": "What is the most likely cause of his chest pain?",
+   "options": [
+    {
+     "t": "Toxicity from intravenous adrenaline",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Worsening anaphylactic shock",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      2
+     ],
+     "why": "His wheeze has gone and his blood pressure is very high, not low."
+    },
+    {
+     "t": "Acute pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "The timing, within a minute of the injection, and the very high blood pressure point to adrenaline."
+    },
+    {
+     "t": "Tension pneumothorax",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "The very high blood pressure straight after the injection fits adrenaline."
+    },
+    {
+     "t": "Acute severe asthma",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      2
+     ],
+     "why": "His wheeze has gone."
+    }
+   ],
+   "idea": "Too much adrenaline, particularly by the intravenous route, can cause tachyarrhythmias, severe hypertension, myocardial infarction and stroke."
+  },
+  {
+   "id": "adre-sba-pen",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Using an auto-injector",
+   "stem": "A 19-year-old student with a peanut allergy uses her adrenaline auto-injector in the canteen after her lips and tongue swell and she feels faint. You are with her. Two minutes later she feels much better and is lying down.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Call 999 and keep her lying flat",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "Give cetirizine and watch her for an hour",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "999 should be called straight after the injection, even if she feels better."
+    },
+    {
+     "t": "Walk her to the campus health centre",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "She should not stand up, even if she feels better."
+    },
+    {
+     "t": "Sit her upright and offer a drink",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "She should lie flat with her legs raised unless she is struggling to breathe."
+    },
+    {
+     "t": "Book a same-day GP appointment",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "999 should be called immediately after using an auto-injector."
+    }
+   ],
+   "idea": "After using an adrenaline auto-injector, call 999 immediately, lie flat with legs raised and do not stand up."
+  }
+ ]
+}

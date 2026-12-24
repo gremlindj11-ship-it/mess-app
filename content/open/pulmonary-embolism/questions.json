@@ -1,0 +1,62 @@
+{
+ "topic": "Pulmonary embolism",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "pe-sba-shock",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How risk changes treatment",
+   "stem": "A 68-year-old man on a medical ward, recovering from pneumonia, suddenly becomes breathless. He is cold and clammy, with a pulse of 128 beats per minute and a blood pressure of 78/50 mmHg despite fluids and noradrenaline. A bedside echocardiogram shows a dilated right ventricle, and CT pulmonary angiography confirms a large pulmonary embolism. He has had no surgery, stroke or bleeding.",
+   "task": "What is the most appropriate treatment to add to heparin?",
+   "options": [
+    {
+     "t": "Systemic thrombolysis",
+     "role": "key",
+     "rows": [
+      42,
+      34
+     ]
+    },
+    {
+     "t": "An inferior vena cava filter",
+     "role": "elsewhere",
+     "rows": [
+      52,
+      42
+     ],
+     "why": "This may be considered for recurrence despite anticoagulation; it does not clear this clot."
+    },
+    {
+     "t": "A direct oral anticoagulant",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      43
+     ],
+     "why": "He has high-risk embolism and needs prompt reperfusion, not another anticoagulant."
+    },
+    {
+     "t": "Aspirin and clopidogrel",
+     "role": "elsewhere",
+     "rows": [
+      42
+     ],
+     "why": "High-risk embolism needs prompt reperfusion, such as thrombolysis."
+    },
+    {
+     "t": "Rapid intravenous fluid",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      42
+     ],
+     "why": "His right ventricle is already overloaded, and he needs prompt reperfusion."
+    }
+   ],
+   "idea": "High-risk (shocked) PE is managed with organ support and prompt reperfusion, such as thrombolysis or thrombectomy."
+  }
+ ],
+ "edited_by": "claude"
+}

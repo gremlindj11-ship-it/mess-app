@@ -1,0 +1,61 @@
+{
+ "topic": "Lorazepam",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "lor-sba-opioid",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 71-year-old woman takes modified-release morphine for cancer pain. She is very anxious and asks for lorazepam. The palliative care team has tried other measures without success and decides to prescribe it.",
+   "task": "Which plan is safest?",
+   "options": [
+    {
+     "t": "Lowest doses for the shortest time, watching her breathing",
+     "role": "key",
+     "rows": [
+      16,
+      15
+     ]
+    },
+    {
+     "t": "Usual doses with a review if she becomes confused",
+     "role": "do not",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "Low doses and planned monitoring for respiratory depression are needed from the start."
+    },
+    {
+     "t": "Usual doses, as the two act on different receptors",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "Their effects on the central nervous system are additive."
+    },
+    {
+     "t": "Usual doses, with her morphine halved on the first day",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "It is the benzodiazepine that should be at the lowest dose for the shortest time."
+    },
+    {
+     "t": "Night-time doses only, with no extra checks",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "Her breathing needs careful monitoring whenever the two are used together."
+    }
+   ],
+   "idea": "If a benzodiazepine and an opioid must be combined, use the lowest doses for the shortest time and monitor for respiratory depression."
+  }
+ ]
+}

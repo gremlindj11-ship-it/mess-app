@@ -1,0 +1,61 @@
+{
+ "topic": "Inflammatory bowel disease",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "ibd-sba-megacolon",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medicines, then surgery",
+   "stem": "A 52-year-old woman has acute severe ulcerative colitis. After three days of intravenous hydrocortisone she still passes ten bloody stools a day. Her abdomen is soft and the colon is not dilated. She has heart failure and is breathless on slight exertion (NYHA class III). She has never taken azathioprine. Her kidney function and blood pressure are normal.",
+   "task": "What is the most appropriate rescue medicine?",
+   "options": [
+    {
+     "t": "Ciclosporin",
+     "role": "key",
+     "rows": [
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "t": "Infliximab",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "This is contraindicated in NYHA class III heart failure."
+    },
+    {
+     "t": "Azathioprine",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "The medicines suggested for rescue after steroids fail are infliximab and ciclosporin."
+    },
+    {
+     "t": "Oral mesalazine",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "The medicines suggested for rescue are infliximab and ciclosporin."
+    },
+    {
+     "t": "Intravenous metronidazole",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Antibiotics are not recommended routinely."
+    }
+   ],
+   "idea": "After steroids fail, infliximab and ciclosporin work equally well, but infliximab is contraindicated in NYHA class III or IV heart failure."
+  }
+ ]
+}

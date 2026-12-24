@@ -1,0 +1,59 @@
+{
+ "topic": "Newborn baby check",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "newborn-check-sba-pulses",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Heart",
+   "stem": "A baby girl is examined at 20 hours old. She is feeding and looks pink. Her arm pulses are strong, but both femoral pulses are hard to feel. No murmur is heard, and her chest is clear.",
+   "task": "Which condition is most likely to explain this finding?",
+   "options": [
+    {
+     "t": "Coarctation of the aorta",
+     "role": "key",
+     "rows": [
+      16,
+      17
+     ]
+    },
+    {
+     "t": "Ventricular septal defect",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "No murmur is heard, and weak femoral pulses may suggest coarctation."
+    },
+    {
+     "t": "Patent ductus arteriosus",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Weak or absent femoral pulses may suggest coarctation of the aorta."
+    },
+    {
+     "t": "Tetralogy of Fallot",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "She is pink, and weak femoral pulses may suggest coarctation."
+    },
+    {
+     "t": "Innocent flow murmur",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "She has no murmur, and weak femoral pulses are not normal."
+    }
+   ],
+   "idea": "Absent or weak femoral pulses may suggest congenital heart disease, including coarctation of the aorta, and there may be no murmur."
+  }
+ ]
+}

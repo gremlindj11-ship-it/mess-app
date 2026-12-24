@@ -1,0 +1,58 @@
+{
+ "topic": "Urinary retention",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "reten-sba-alpha",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Medicines that cause it",
+   "stem": "A 69-year-old man with mild prostate enlargement cannot pass urine and has a painful, full bladder. For four days he has taken pharmacy medicines for a cold: paracetamol, pseudoephedrine, a throat lozenge, a saline nose spray and vitamin C. His regular medicine is atorvastatin.",
+   "task": "Which medicine is most likely to have caused this?",
+   "options": [
+    {
+     "t": "Pseudoephedrine",
+     "role": "key",
+     "rows": [
+      14,
+      5
+     ]
+    },
+    {
+     "t": "Paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "The likely cause is a medicine that stimulates alpha-1 receptors or the sympathetic system."
+    },
+    {
+     "t": "The throat lozenge",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "The likely cause is a medicine that stimulates alpha-1 receptors or the sympathetic system."
+    },
+    {
+     "t": "Vitamin C",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "The likely cause is a medicine that stimulates alpha-1 receptors or the sympathetic system."
+    },
+    {
+     "t": "Atorvastatin",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "The likely cause is a medicine that stimulates alpha-1 receptors or the sympathetic system."
+    }
+   ],
+   "idea": "Medicines that stimulate alpha-1 receptors may cause retention, because they contract the internal urethral sphincter."
+  }
+ ]
+}

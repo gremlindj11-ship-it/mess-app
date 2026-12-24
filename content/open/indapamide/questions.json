@@ -1,0 +1,61 @@
+{
+ "topic": "Indapamide",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "indapamide-sba-interaction",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 49-year-old woman takes lithium, levothyroxine, lansoprazole, cetirizine and paracetamol. Her blood pressure has been about 156/96 mmHg for three months. Her kidney function, sodium and potassium are normal. A GP trainee suggests indapamide.",
+   "task": "Which of her medicines is the main reason to choose a different drug?",
+   "options": [
+    {
+     "t": "Lithium",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Levothyroxine",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "This is not one of the medicines listed as interacting with indapamide."
+    },
+    {
+     "t": "Lansoprazole",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "This is not one of the medicines listed as interacting with indapamide."
+    },
+    {
+     "t": "Cetirizine",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "This is not one of the medicines listed as interacting with indapamide."
+    },
+    {
+     "t": "Paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "This is not an NSAID; NSAIDs may not mix well with indapamide."
+    }
+   ],
+   "idea": "Lithium is one of the medicines that may not mix well with indapamide."
+  }
+ ]
+}

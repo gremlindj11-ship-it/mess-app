@@ -1,0 +1,109 @@
+{
+ "topic": "Cholangitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "chol-data-lipase",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Bloods and the diagnosis",
+   "stem": "A 71-year-old woman has had two days of fever, jaundice and pain in the right upper abdomen that now goes through to her back. Her temperature is 38.9 °C, pulse 104 and blood pressure 128/76. Ultrasound shows a dilated common bile duct with a stone in it.",
+   "task": "Which second problem do these results suggest, alongside acute cholangitis?",
+   "options": [
+    {
+     "t": "Acute pancreatitis",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Acute kidney injury",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "Severe cholangitis shows signs of organ failure, but her creatinine is normal."
+    },
+    {
+     "t": "Disseminated intravascular coagulation",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "This can come with severe cholangitis, but her platelets and prothrombin time are normal."
+    },
+    {
+     "t": "Bile duct tumour",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "A tumour can block the duct and lead to cholangitis. Her scan shows a stone, and this does not explain the lipase."
+    },
+    {
+     "t": "Primary sclerosing cholangitis",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This is one of the causes of cholangitis. It does not explain the lipase, and her scan shows a stone."
+    }
+   ],
+   "idea": "In acute cholangitis, a raised lipase at the same time suggests pancreatitis.",
+   "data": [
+    {
+     "test": "Bilirubin",
+     "value": "96",
+     "unit": "µmol/L",
+     "normal": "<21",
+     "flag": "high"
+    },
+    {
+     "test": "Alkaline phosphatase",
+     "value": "412",
+     "unit": "U/L",
+     "normal": "30–130",
+     "flag": "high"
+    },
+    {
+     "test": "Lipase",
+     "value": "1,240",
+     "unit": "U/L",
+     "normal": "13–60",
+     "flag": "high"
+    },
+    {
+     "test": "White cell count",
+     "value": "17.8",
+     "unit": "×10⁹/L",
+     "normal": "4.0–11.0",
+     "flag": "high"
+    },
+    {
+     "test": "Platelets",
+     "value": "244",
+     "unit": "×10⁹/L",
+     "normal": "150–450",
+     "flag": ""
+    },
+    {
+     "test": "Prothrombin time",
+     "value": "12",
+     "unit": "seconds",
+     "normal": "9–14",
+     "flag": ""
+    },
+    {
+     "test": "Creatinine",
+     "value": "68",
+     "unit": "µmol/L",
+     "normal": "45–84",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 71-year-old woman has had two days of fever, jaundice and pain in the right upper abdomen that now goes through to her back. Her temperature is 38.9 °C, pulse 104 and blood pressure 128/76. Ultrasound shows a dilated common bile duct with a stone in it. RESULTS: Bilirubin 96 µmol/L (normal <21); Alkaline phosphatase 412 U/L (normal 30–130); Lipase 1,240 U/L (normal 13–60); White cell count 17.8 ×10⁹/L (normal 4.0–11.0); Platelets 244 ×10⁹/L (normal 150–450); Prothrombin time 12 seconds (normal 9–14); Creatinine 68 µmol/L (normal 45–84)."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "topic": "Bowel obstruction",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bobs-data-ischaemia",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When to operate",
+   "stem": "A 76-year-old woman has been in hospital for two days with adhesive small bowel obstruction, treated with a nasogastric tube and fluids. Her colicky pain has become constant and severe, and morphine does not relieve it. Her pulse is 118. These are her new venous results.",
+   "task": "What do these results most strongly suggest?",
+   "options": [
+    {
+     "t": "Intestinal ischaemia",
+     "role": "key",
+     "rows": [
+      24,
+      14
+     ]
+    },
+    {
+     "t": "Paralytic ileus",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This is impaired nerve and muscle function, often after surgery. It does not explain this acidosis and pain."
+    },
+    {
+     "t": "Simple dehydration",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "In volvulus, dehydration may give a low potassium, low chloride and alkalosis. She has an acidosis with a high lactate."
+    },
+    {
+     "t": "Acute appendicitis",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      24
+     ],
+     "why": "This can look like obstruction in older people. The low bicarbonate and high lactate point to ischaemia."
+    },
+    {
+     "t": "Resolving obstruction",
+     "role": "do not",
+     "rows": [
+      36,
+      24
+     ],
+     "why": "These results may point to ischaemia. Signs of strangulation mean that surgery becomes imperative."
+    }
+   ],
+   "idea": "In bowel obstruction, a low bicarbonate, low arterial pH, high lactate, marked leucocytosis and raised amylase may help to diagnose intestinal ischaemia.",
+   "data": [
+    {
+     "test": "pH",
+     "value": "7.21",
+     "unit": "",
+     "normal": "7.35–7.45",
+     "flag": "low"
+    },
+    {
+     "test": "Bicarbonate",
+     "value": "13",
+     "unit": "mmol/L",
+     "normal": "22–26",
+     "flag": "low"
+    },
+    {
+     "test": "Lactate",
+     "value": "6.9",
+     "unit": "mmol/L",
+     "normal": "0.6–2.2",
+     "flag": "high"
+    },
+    {
+     "test": "White cell count",
+     "value": "22.4",
+     "unit": "×10⁹/L",
+     "normal": "4.0–11.0",
+     "flag": "high"
+    },
+    {
+     "test": "Amylase",
+     "value": "318",
+     "unit": "U/L",
+     "normal": "30–110",
+     "flag": "high"
+    },
+    {
+     "test": "Potassium",
+     "value": "4.6",
+     "unit": "mmol/L",
+     "normal": "3.5–5.3",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 76-year-old woman has been in hospital for two days with adhesive small bowel obstruction, treated with a nasogastric tube and fluids. Her colicky pain has become constant and severe, and morphine does not relieve it. Her pulse is 118. These are her new venous results. RESULTS: pH 7.21 (normal 7.35–7.45); Bicarbonate 13 mmol/L (normal 22–26); Lactate 6.9 mmol/L (normal 0.6–2.2); White cell count 22.4 ×10⁹/L (normal 4.0–11.0); Amylase 318 U/L (normal 30–110); Potassium 4.6 mmol/L (normal 3.5–5.3)."
+  }
+ ]
+}

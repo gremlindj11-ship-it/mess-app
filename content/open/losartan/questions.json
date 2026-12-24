@@ -1,0 +1,57 @@
+{
+ "topic": "Losartan",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "losartan-sba-triple",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 78-year-old man takes losartan for high blood pressure. His creatinine clearance is 34 mL/min and his potassium is 5.0 mmol/L. He needs an antibiotic for an infected leg wound, and the laboratory report lists five that would work. He has no allergies.",
+   "task": "Which antibiotic calls for the most caution with his losartan?",
+   "options": [
+    {
+     "t": "Co-trimoxazole",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Flucloxacillin",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "It is co-trimoxazole that needs caution with an ARB in reduced kidney function."
+    },
+    {
+     "t": "Doxycycline",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "It is co-trimoxazole that needs caution with an ARB in reduced kidney function."
+    },
+    {
+     "t": "Cefalexin",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "It is co-trimoxazole that needs caution with an ARB in reduced kidney function."
+    },
+    {
+     "t": "Clindamycin",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "It is co-trimoxazole that needs caution with an ARB in reduced kidney function."
+    }
+   ],
+   "idea": "Co-trimoxazole should be used with caution in patients who take an ACE inhibitor or ARB and have reduced creatinine clearance."
+  }
+ ]
+}

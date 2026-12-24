@@ -1,0 +1,59 @@
+{
+ "topic": "Phenoxymethylpenicillin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "penv-sba-vomit",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 41-year-old woman with a streptococcal throat infection is being considered for phenoxymethylpenicillin tablets. She has diabetes with gastroparesis and vomits most days. She is breastfeeding and has mild asthma. She had shingles last year, and her sister is allergic to penicillin.",
+   "task": "Which part of her history argues most strongly against these tablets?",
+   "options": [
+    {
+     "t": "Vomiting most days",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Breastfeeding",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "It can usually be taken while breastfeeding."
+    },
+    {
+     "t": "Mild asthma",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "It is kidney problems and regular vomiting that may make it unsuitable."
+    },
+    {
+     "t": "Past shingles",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "It is kidney problems and regular vomiting that may make it unsuitable."
+    },
+    {
+     "t": "Her sister's allergy",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      16
+     ],
+     "why": "It is people who are allergic themselves who need another antibiotic."
+    }
+   ],
+   "idea": "Phenoxymethylpenicillin may not be suitable for people with a stomach condition that regularly makes them vomit."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "topic": "Brain tumours",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "brain-sba-drive",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Swelling, seizures and driving",
+   "stem": "A 48-year-old teacher has just been told that MRI shows a meningioma. It was found after months of headache, and she has never had a seizure. She feels well, is waiting for surgery, and drives to work each day.",
+   "task": "What should she be told about driving?",
+   "options": [
+    {
+     "t": "She must tell the DVLA about the tumour",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "She need only tell the DVLA if a seizure occurs",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "The duty applies to people with a brain tumour, whether or not they have had a seizure."
+    },
+    {
+     "t": "She can drive because the tumour is benign",
+     "role": "do not",
+     "rows": [
+      29,
+      6
+     ],
+     "why": "Meningiomas are usually benign, but people with a brain tumour must still tell the DVLA."
+    },
+    {
+     "t": "She can drive until the day of her surgery",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "She may not be allowed to drive until after the tumour has been treated."
+    },
+    {
+     "t": "She should wait for the histology before telling the DVLA",
+     "role": "do not",
+     "rows": [
+      29,
+      21
+     ],
+     "why": "Tissue confirms the type, but the duty to tell the DVLA applies to a brain tumour of any type."
+    }
+   ],
+   "idea": "People with a brain tumour must tell the DVLA, and may not be allowed to drive until after treatment."
+  }
+ ]
+}

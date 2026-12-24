@@ -1,0 +1,60 @@
+{
+ "topic": "Iron deficiency anaemia",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "ida-sba-pregnancy",
+   "kind": "tell apart",
+   "story_step": "Where has the iron gone?",
+   "stem": "A 28-year-old woman who is 24 weeks pregnant feels tired and breathless. Her haemoglobin is 92 g/L, with small red cells and a low ferritin. She takes no medicines, eats a mixed diet and has no bowel symptoms or bleeding.",
+   "task": "What is the most likely cause of her anaemia?",
+   "options": [
+    {
+     "t": "Too little iron in her diet for pregnancy",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Dilution of her blood in pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      13
+     ],
+     "why": "Her low ferritin shows that her iron stores are low."
+    },
+    {
+     "t": "Thalassaemia trait",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      13
+     ],
+     "why": "A low ferritin points to a lack of iron."
+    },
+    {
+     "t": "Folate deficiency",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      13
+     ],
+     "why": "Small red cells with a low ferritin fit a lack of iron."
+    },
+    {
+     "t": "Bleeding from a gastric ulcer",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "She has no symptoms, bleeding or NSAID use to suggest this."
+    }
+   ],
+   "idea": "In pregnancy, iron deficiency anaemia most often results from insufficient dietary iron."
+  }
+ ]
+}

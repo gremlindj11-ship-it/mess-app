@@ -1,0 +1,112 @@
+{
+ "topic": "Co-codamol",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "coco-sba-cold",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 41-year-old woman takes co-codamol regularly for back pain. She has caught a cold and asks a pharmacist which remedies are safe. She has no asthma or stomach ulcers, does not drink alcohol, and her last blood tests were normal.",
+   "task": "Which ingredient in a cold remedy matters most for her?",
+   "options": [
+    {
+     "t": "Paracetamol",
+     "role": "key",
+     "rows": [
+      13,
+      14
+     ]
+    },
+    {
+     "t": "Ibuprofen",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "This can safely be taken with co-codamol."
+    },
+    {
+     "t": "Aspirin",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "This can safely be taken with co-codamol."
+    },
+    {
+     "t": "Pseudoephedrine",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "The risk is taking paracetamol twice, and this does not contain it."
+    },
+    {
+     "t": "Guaifenesin",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "The risk is taking paracetamol twice, and this does not contain it."
+    }
+   ],
+   "idea": "Co-codamol already contains paracetamol, so another source risks a paracetamol overdose."
+  },
+  {
+   "id": "coco-sba-well",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 33-year-old woman takes co-codamol after a wisdom tooth is removed. She says that it works no better than the paracetamol she took before, and it has not made her sleepy or constipated. She has never taken opioids before and takes no other medicines.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Poor CYP2D6 metabolism",
+     "role": "key",
+     "rows": [
+      4,
+      5
+     ]
+    },
+    {
+     "t": "Ultra-rapid CYP2D6 metabolism",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      5
+     ],
+     "why": "This would make more morphine, not less."
+    },
+    {
+     "t": "Opioid tolerance",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "She has never taken opioids before."
+    },
+    {
+     "t": "Opioid-induced hyperalgesia",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "She has never taken opioids before."
+    },
+    {
+     "t": "Glutathione depletion",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Little or no pain relief fits poor conversion of codeine to morphine."
+    }
+   ],
+   "idea": "Codeine is converted to morphine by CYP2D6, so poor metabolisers have little or no pain relief from it."
+  }
+ ]
+}

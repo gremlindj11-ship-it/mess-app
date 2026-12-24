@@ -1,0 +1,88 @@
+{
+ "topic": "Nephrotic syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "neph-data-cholesterol",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Losing proteins that protect",
+   "stem": "A 5-year-old boy has had a puffy face for a week, and now his legs are swollen. He is otherwise well. His blood pressure is normal. A urine dipstick shows large amounts of protein and no blood.",
+   "task": "What best explains his cholesterol result?",
+   "options": [
+    {
+     "t": "The liver making more lipoproteins",
+     "role": "key",
+     "rows": [
+      42
+     ]
+    },
+    {
+     "t": "The kidneys holding on to salt and water",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "This adds to the swelling. It is not why the cholesterol is high."
+    },
+    {
+     "t": "Immunoglobulins being lost in the urine",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "This raises the risk of infection. It is not why the cholesterol is high."
+    },
+    {
+     "t": "Clot-preventing proteins lost in the urine",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "This makes the blood clot more easily. It is not why the cholesterol is high."
+    },
+    {
+     "t": "Plasma leaking out of the circulation",
+     "role": "elsewhere",
+     "rows": [
+      43
+     ],
+     "why": "This can reduce the circulating volume and injure the kidneys. It is not why the cholesterol is high."
+    }
+   ],
+   "idea": "In children with nephrotic syndrome, high cholesterol and triglycerides result from the liver making more lipoproteins in response to the low albumin.",
+   "data": [
+    {
+     "test": "Albumin",
+     "value": "14",
+     "unit": "g/L",
+     "normal": "35–50",
+     "flag": "low"
+    },
+    {
+     "test": "Total cholesterol",
+     "value": "11.4 mmol/L",
+     "unit": "",
+     "normal": "",
+     "flag": "high"
+    },
+    {
+     "test": "Sodium",
+     "value": "138",
+     "unit": "mmol/L",
+     "normal": "133–146",
+     "flag": ""
+    },
+    {
+     "test": "Potassium",
+     "value": "4.1",
+     "unit": "mmol/L",
+     "normal": "3.5–5.3",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 5-year-old boy has had a puffy face for a week, and now his legs are swollen. He is otherwise well. His blood pressure is normal. A urine dipstick shows large amounts of protein and no blood. RESULTS: Albumin 14 g/L (normal 35–50); Total cholesterol 11.4 mmol/L (high); Sodium 138 mmol/L (normal 133–146); Potassium 4.1 mmol/L (normal 3.5–5.3)."
+  }
+ ]
+}

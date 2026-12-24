@@ -1,0 +1,58 @@
+{
+ "topic": "Rhabdomyolysis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "rh-sba-drug",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows",
+   "stem": "A 32-year-old man is found on the floor after lying on his right arm for ten hours. His creatine kinase is 64,000 U/L. Two hours into treatment with fluids his right forearm is swollen and tense, and gently straightening his fingers causes severe pain. His radial pulse is easy to feel, and his hand is warm.",
+   "task": "What is the most likely complication?",
+   "options": [
+    {
+     "t": "Compartment syndrome",
+     "role": "key",
+     "rows": [
+      30
+     ]
+    },
+    {
+     "t": "Acute arterial occlusion",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "His pulse is easy to feel and his hand is warm."
+    },
+    {
+     "t": "Deep vein thrombosis",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "Tense muscle with pain on passive stretching is typical of compartment syndrome."
+    },
+    {
+     "t": "Cramp from low calcium",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      30
+     ],
+     "why": "A tense forearm with pain on stretching fits compartment syndrome."
+    },
+    {
+     "t": "Cellulitis of the forearm",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "Swelling and a tense muscle are the first signs of compartment syndrome."
+    }
+   ],
+   "idea": "In compartment syndrome, swelling and a tense muscle are the first signs, with pain on passive stretching; lost pulses are rare or late."
+  }
+ ]
+}

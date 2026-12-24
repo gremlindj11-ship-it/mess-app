@@ -1,0 +1,97 @@
+{
+ "topic": "Aspirin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "aspi-data-alkaline-urine",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Salicylate poisoning",
+   "stem": "A 24-year-old woman took a large number of aspirin tablets nine hours ago. She has ringing in her ears and is breathing fast, but is fully alert and has not had a seizure. A sodium bicarbonate infusion has been running for three hours, and her urine is still acidic.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Replace her potassium",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Stop the bicarbonate",
+     "role": "do not",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "The infusion corrects the acidosis and helps the urine clear salicylate. It cannot make the urine alkaline until her potassium is corrected."
+    },
+    {
+     "t": "Start haemodialysis",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Dialysis should be carried out for coma or seizures, whatever the level. She has neither, and there is a reversible reason for the acidic urine."
+    },
+    {
+     "t": "Sedate her to slow her breathing",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Her fast breathing comes from salicylate acting on the brainstem. Slowing it treats neither the poisoning nor the low potassium."
+    },
+    {
+     "t": "Repeat the salicylate level only",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      22
+     ],
+     "why": "Repeated levels are needed in acute poisoning, but this alone leaves the low potassium untreated."
+    }
+   ],
+   "idea": "In salicylate poisoning, a normal potassium must be kept, because the urine cannot be made alkaline while potassium is low.",
+   "data": [
+    {
+     "test": "pH (arterial)",
+     "value": "7.38",
+     "unit": "",
+     "normal": "7.35–7.45",
+     "flag": ""
+    },
+    {
+     "test": "PaCO2",
+     "value": "3.4",
+     "unit": "kPa",
+     "normal": "4.7–6.0",
+     "flag": "low"
+    },
+    {
+     "test": "Bicarbonate",
+     "value": "15",
+     "unit": "mmol/L",
+     "normal": "22–26",
+     "flag": "low"
+    },
+    {
+     "test": "Potassium",
+     "value": "2.6",
+     "unit": "mmol/L",
+     "normal": "3.5–5.3",
+     "flag": "low"
+    },
+    {
+     "test": "Sodium",
+     "value": "141",
+     "unit": "mmol/L",
+     "normal": "133–146",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 24-year-old woman took a large number of aspirin tablets nine hours ago. She has ringing in her ears and is breathing fast, but is fully alert and has not had a seizure. A sodium bicarbonate infusion has been running for three hours, and her urine is still acidic. RESULTS: pH (arterial) 7.38 (normal 7.35–7.45); PaCO2 3.4 kPa (normal 4.7–6.0); Bicarbonate 15 mmol/L (normal 22–26); Potassium 2.6 mmol/L (normal 3.5–5.3); Sodium 141 mmol/L (normal 133–146)."
+  }
+ ]
+}

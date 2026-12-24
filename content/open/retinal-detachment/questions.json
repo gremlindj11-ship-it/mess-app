@@ -1,0 +1,120 @@
+{
+ "topic": "Retinal detachment",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "rd-sba-macula",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Warning signs",
+   "stem": "A 59-year-old woman noticed flashes in her left eye yesterday and a shadow at the edge of its sight this morning. She can still read the smallest line on the chart with that eye. A specialist finds a retinal detachment that has not reached the macula. She is otherwise well.",
+   "task": "How should her repair be timed?",
+   "options": [
+    {
+     "t": "As an emergency",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Once her central sight begins to blur",
+     "role": "do not",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "By then the macula may be involved, and visual function is likely to be worse."
+    },
+    {
+     "t": "At the next routine surgical appointment",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Good central sight makes repair more urgent, because the macula can still be saved."
+    },
+    {
+     "t": "Within the next four weeks",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "The macula could come away before then."
+    },
+    {
+     "t": "After a week of rest lying flat",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Macula-on detachment is a surgical emergency, and delay risks her central sight."
+    }
+   ],
+   "idea": "A recent retinal detachment that has spared the macula is a surgical emergency."
+  },
+  {
+   "id": "rd-sba-again",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Warning signs",
+   "stem": "A 64-year-old woman had a retinal detachment repaired in her left eye seven months ago and went back to work with good sight. She phones her GP surgery because new floaters appeared in that eye last night, and there is now a grey shadow at one side. The eye is not red or painful.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Have the eye examined today",
+     "role": "key",
+     "rows": [
+      13,
+      4,
+      24
+     ]
+    },
+    {
+     "t": "Wait, because eyes often stay blurred after repair",
+     "role": "do not",
+     "rows": [
+      13,
+      3
+     ],
+     "why": "She had recovered; a new shadow with floaters suggests that the retina has detached again."
+    },
+    {
+     "t": "Go to hospital only if the eye becomes painful",
+     "role": "do not",
+     "rows": [
+      11,
+      13
+     ],
+     "why": "Pain after surgery needs help too, but her returning symptoms need prompt care without it."
+    },
+    {
+     "t": "Use antibiotic drops and call back in two days",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      4,
+      24
+     ],
+     "why": "There is no sign of infection, and this looks like a new detachment."
+    },
+    {
+     "t": "Book a routine optician visit this month",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      4,
+      24
+     ],
+     "why": "A new shadow needs to be seen today."
+    }
+   ],
+   "idea": "Retinal detachment can recur, so returning symptoms need medical help as soon as possible."
+  }
+ ]
+}

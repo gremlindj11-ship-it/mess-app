@@ -1,0 +1,57 @@
+{
+ "topic": "Osteoarthritis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "osteoar-sba-ppi",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Medicines",
+   "stem": "A 64-year-old man with hip osteoarthritis still has pain after trying a topical NSAID. His GP plans to prescribe naproxen tablets. He has no asthma, ulcer, heart disease or stroke, his kidney function is normal and he takes no other medicines.",
+   "task": "What should usually be prescribed with the tablets?",
+   "options": [
+    {
+     "t": "A proton pump inhibitor",
+     "role": "key",
+     "rows": [
+      36
+     ]
+    },
+    {
+     "t": "An antacid with each dose",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "It is a proton pump inhibitor that is usually prescribed with an NSAID."
+    },
+    {
+     "t": "A course of sucralfate",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "A proton pump inhibitor is the usual choice, as it reduces stomach acid."
+    },
+    {
+     "t": "Misoprostol with meals",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "A proton pump inhibitor is the usual choice, as it lowers the risk of damage."
+    },
+    {
+     "t": "A daily probiotic capsule",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "He needs a medicine that reduces stomach acid."
+    }
+   ],
+   "idea": "When a GP prescribes an oral NSAID for osteoarthritis, they usually also prescribe a proton pump inhibitor to protect the stomach lining."
+  }
+ ]
+}

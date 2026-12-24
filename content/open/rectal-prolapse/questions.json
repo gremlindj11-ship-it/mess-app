@@ -1,0 +1,113 @@
+{
+ "topic": "Rectal prolapse",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "recpro-sba-child",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The child is different",
+   "stem": "A 3-year-old girl has had a red, ring-shaped lump at her anus twice this week after straining. Each time it went back by itself. She opens her bowels every 4 or 5 days, and her stools are large and hard. She is growing well, has no cough, and had normal newborn screening. Her anus looks normal today.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "A bowel programme with a laxative",
+     "role": "key",
+     "rows": [
+      25,
+      8
+     ]
+    },
+    {
+     "t": "Injection sclerotherapy",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "When no infection or anatomical cause is found, a bowel programme is preferred."
+    },
+    {
+     "t": "Rubber band ligation",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "A bowel programme is the preferred treatment, and constipation is the cause here."
+    },
+    {
+     "t": "Sweat test before any treatment",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      8
+     ],
+     "why": "She is growing well with no cough and normal screening, and constipation explains it."
+    },
+    {
+     "t": "Endoscopy with biopsy of the rectum",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This is for a lump whose nature is in doubt."
+    }
+   ],
+   "idea": "Rectal prolapse in children is usually due to another condition, most often constipation, so the bowel habit is treated first."
+  },
+  {
+   "id": "recpro-sba-tell",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Repair in adults",
+   "stem": "An 88-year-old woman has a full-thickness rectal prolapse that comes out each time she opens her bowels. It can be pushed back. She has severe heart failure and advanced COPD, and an anaesthetist advises against abdominal surgery. She wants it treated.",
+   "task": "Which operation is most suitable?",
+   "options": [
+    {
+     "t": "Delorme's operation",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Laparoscopic ventral rectopexy",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "This is the operation of choice for people who are fit for abdominal surgery."
+    },
+    {
+     "t": "Rectopexy with sigmoid resection",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "This is abdominal surgery, suited to fitter, younger patients."
+    },
+    {
+     "t": "Rubber band ligation",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      23
+     ],
+     "why": "Full-thickness prolapse needs surgery on the prolapse itself."
+    },
+    {
+     "t": "Lateral sphincterotomy",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      19
+     ],
+     "why": "A perineal operation on the prolapse suits frail patients."
+    }
+   ],
+   "idea": "Perineal surgery, such as Delorme's operation, is traditionally reserved for people unsuitable for abdominal surgery."
+  }
+ ]
+}

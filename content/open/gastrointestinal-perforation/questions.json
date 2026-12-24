@@ -1,0 +1,57 @@
+{
+ "topic": "Gastrointestinal perforation",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "giperf-sba-colon",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Resuscitate and operate",
+   "stem": "A 66-year-old man had a large polyp removed at colonoscopy this morning. He now has severe generalised abdominal pain. His abdomen is rigid and heart rate is 121 beats per minute. CT shows free gas and fluid throughout the abdomen. Fluids and antibiotics have been started.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Immediate surgery to repair or resect",
+     "role": "key",
+     "rows": [
+      32
+     ]
+    },
+    {
+     "t": "Repeat colonoscopy to clip the defect",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "Diffuse peritonitis after a colonoscopy needs immediate surgery."
+    },
+    {
+     "t": "Bowel rest with antibiotics on the ward",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "He has diffuse peritonitis, so surgery should not wait."
+    },
+    {
+     "t": "A drain placed under scan guidance",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "Widespread peritonitis after a colonoscopy needs immediate surgery."
+    },
+    {
+     "t": "A stent placed across the hole",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "He has widespread peritonitis, which needs surgery."
+    }
+   ],
+   "idea": "People with diffuse peritonitis from a colonoscopic perforation should have immediate surgery."
+  }
+ ]
+}

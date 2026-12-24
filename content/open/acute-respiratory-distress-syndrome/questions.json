@@ -1,0 +1,57 @@
+{
+ "topic": "Acute respiratory distress syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ar-sba-fluid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Other care and outlook",
+   "stem": "A 62-year-old man has been ventilated for three days for ARDS caused by pneumonia. He is on antibiotics, with lung-protective settings and steadily improving oxygenation. He is no longer in shock and is off vasopressors. He is several litres positive, with ankle oedema. Creatinine and urine output are normal.",
+   "task": "What is the most appropriate fluid plan?",
+   "options": [
+    {
+     "t": "A conservative strategy, with renal checks",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "A liberal strategy, to protect the kidneys",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "A conservative strategy improves outcomes, with renal function assessed alongside."
+    },
+    {
+     "t": "Restriction, with no further renal checks",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Renal function must be assessed, and adverse effects of restriction monitored."
+    },
+    {
+     "t": "Standard maintenance fluid until extubated",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "He already holds several extra litres, and a conservative strategy improves outcomes."
+    },
+    {
+     "t": "Albumin infusions, to draw the fluid back",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This gives him more fluid, and a conservative strategy improves outcomes."
+    }
+   ],
+   "idea": "In ARDS a conservative fluid strategy improves outcomes, but renal function must be assessed."
+  }
+ ]
+}

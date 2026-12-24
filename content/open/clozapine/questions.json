@@ -1,0 +1,108 @@
+{
+ "topic": "Clozapine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cloz-sba-restart",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Missed doses",
+   "stem": "A 41-year-old man has taken a stable dose of clozapine for years. He was away from home and took none for five days. He is well, and his neutrophil count is normal. He asks to go back to his usual dose tonight.",
+   "task": "How should clozapine be restarted?",
+   "options": [
+    {
+     "t": "From a low dose, built up again",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "At his usual full dose",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Restarting at the full dose risks acute intoxication."
+    },
+    {
+     "t": "At half his usual dose",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "It should go back to a low dose, to avoid acute intoxication."
+    },
+    {
+     "t": "At his usual dose, split through the day",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "The total would not be low, which risks acute intoxication."
+    },
+    {
+     "t": "As a long-acting injection instead",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "After a gap it should be restarted at a low dose."
+    }
+   ],
+   "idea": "Clozapine that has been interrupted should be restarted at a low dose, to avoid acute intoxication."
+  },
+  {
+   "id": "cloz-sba-indication",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Smoking and levels",
+   "stem": "A 38-year-old man has been stable on the same dose of clozapine for three years. Two weeks ago he stopped smoking 30 cigarettes a day and switched to an e-cigarette. He is now very drowsy and drooling. He has no fever, and last week's full blood count was normal.",
+   "task": "Which test is most useful now?",
+   "options": [
+    {
+     "t": "Clozapine blood level",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Serum prolactin",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This does not explain drowsiness after stopping smoking."
+    },
+    {
+     "t": "Repeat neutrophil count",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      7
+     ],
+     "why": "He has no fever and a recent normal count; his symptoms followed the change in smoking."
+    },
+    {
+     "t": "Thyroid function tests",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "His symptoms followed the change in smoking, which calls for a clozapine level."
+    },
+    {
+     "t": "Serum creatine kinase",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "He has no fever or stiffness to suggest neuroleptic malignant syndrome."
+    }
+   ],
+   "idea": "Clozapine levels should be checked when someone stops smoking or switches to an e-cigarette."
+  }
+ ]
+}

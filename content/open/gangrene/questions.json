@@ -1,0 +1,57 @@
+{
+ "topic": "Gangrene",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "gang-sba-four",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Fournier's gangrene",
+   "stem": "A 61-year-old man with type 2 diabetes takes metformin, empagliflozin, gliclazide, amlodipine and atorvastatin. He has had severe pain and swelling of the scrotum and perineum for a day, with fever. The skin is dusky and very tender. Antibiotics are given and surgeons are called.",
+   "task": "Which of his medicines has been linked to this condition and must be stopped now?",
+   "options": [
+    {
+     "t": "Empagliflozin",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Metformin",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "It is the SGLT2 inhibitor that is linked to Fournier's gangrene."
+    },
+    {
+     "t": "Gliclazide",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "It is the SGLT2 inhibitor that is linked to Fournier's gangrene."
+    },
+    {
+     "t": "Amlodipine",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "It is the SGLT2 inhibitor that is linked to Fournier's gangrene."
+    },
+    {
+     "t": "Atorvastatin",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "It is the SGLT2 inhibitor that is linked to Fournier's gangrene."
+    }
+   ],
+   "idea": "When Fournier's gangrene is suspected, the SGLT2 inhibitor is stopped and urgent treatment is started."
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "topic": "Sarcoidosis",
+ "writer": "gpt",
+ "written": "2026-12-19",
+ "questions": [
+  {
+   "id": "sarcoid-sba-watch",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When treatment is needed",
+   "stem": "A 34-year-old woman had a chest X-ray for a pre-employment check. It showed changes, and after further tests she was diagnosed with pulmonary sarcoidosis. She has no symptoms and works full time. At review six months later her X-ray changes are smaller than before.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Monitoring without treatment",
+     "role": "key",
+     "rows": [
+      24,
+      26
+     ]
+    },
+    {
+     "t": "A course of steroid tablets",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      27
+     ],
+     "why": "Many people do not need treatment; she has no symptoms and is improving."
+    },
+    {
+     "t": "Oral methotrexate",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      24
+     ],
+     "why": "Other medicines may be used if steroids are not enough; she needs no treatment now."
+    },
+    {
+     "t": "Infliximab infusions",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      24
+     ],
+     "why": "Many people need no treatment, and hers is already improving."
+    },
+    {
+     "t": "Long-term oxygen at home",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "She has no symptoms and her X-ray is improving."
+    }
+   ],
+   "idea": "Many people with sarcoidosis do not need treatment, as it often goes away on its own; doctors monitor those not having treatment to check whether it is getting better or worse."
+  },
+  {
+   "id": "sarcoid-sba-steroid-sparing",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When treatment is needed",
+   "stem": "A 51-year-old man has chronic pulmonary sarcoidosis with breathlessness that has slowly worsened over two years. He has taken steroid tablets for most of that time. His symptoms are still not controlled, and he has gained weight and had mood swings on higher doses.",
+   "task": "Which medicine is most appropriate to add?",
+   "options": [
+    {
+     "t": "Methotrexate",
+     "role": "key",
+     "rows": [
+      32
+     ]
+    },
+    {
+     "t": "Inhaled salbutamol",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "An immunosuppressant might be recommended when steroids are not enough."
+    },
+    {
+     "t": "Naproxen",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Simple painkillers suit mild disease that is going away by itself."
+    },
+    {
+     "t": "Higher-dose prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      32
+     ],
+     "why": "Higher doses have already caused side effects without controlling his symptoms."
+    },
+    {
+     "t": "Long-term doxycycline",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "An immunosuppressant might be recommended when steroids are not enough."
+    }
+   ],
+   "idea": "If steroids are not enough or there are concerns about their side effects, an immunosuppressant might be recommended to improve symptoms by reducing immune system activity."
+  }
+ ],
+ "edited_by": "claude"
+}

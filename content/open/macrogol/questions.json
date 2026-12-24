@@ -1,0 +1,109 @@
+{
+ "topic": "Macrogol",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "macr-sba-opioid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 52-year-old woman takes lactulose for long-term constipation. Her stools are now soft and regular, but she has troublesome bloating and wind. She drinks well and eats enough fibre. Examination is normal.",
+   "task": "What is the most suitable change to her treatment?",
+   "options": [
+    {
+     "t": "Switch to macrogol",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Increase the lactulose dose",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Bloating is reported more often with lactulose, and her stools are already soft."
+    },
+    {
+     "t": "Add ispaghula husk",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      9
+     ],
+     "why": "Her stools are already soft; bloating is reported less often with macrogol."
+    },
+    {
+     "t": "Add loperamide",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Her problem is bloating, which is reported less often with macrogol."
+    },
+    {
+     "t": "Switch to senna",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "A stimulant is added if bulk-forming and osmotic laxatives are not effective."
+    }
+   ],
+   "idea": "Bloating, diarrhoea and loose stools are reported less often with macrogol than with lactulose."
+  },
+  {
+   "id": "macr-sba-potassium",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 77-year-old man with chronic kidney disease has taken macrogol daily for two weeks. He has new muscle weakness and a heart rate of 42 beats per minute. He has no vomiting. His bowels open once a day, and he drinks well.",
+   "task": "Which blood result would best explain his symptoms?",
+   "options": [
+    {
+     "t": "High potassium",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Low potassium",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      4
+     ],
+     "why": "Weakness with a slow heartbeat fits a high potassium."
+    },
+    {
+     "t": "High calcium",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "High potassium is the recognised serious effect of macrogol that causes weakness and a slow heartbeat."
+    },
+    {
+     "t": "Low sodium",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "High potassium is the listed effect that causes weakness and a slow heartbeat."
+    },
+    {
+     "t": "Low magnesium",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "High potassium is the recognised serious effect of macrogol that causes weakness and a slow heartbeat."
+    }
+   ],
+   "idea": "Macrogol can cause a high potassium, with muscle weakness and a slow heartbeat."
+  }
+ ]
+}

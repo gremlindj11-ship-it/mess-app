@@ -1,0 +1,57 @@
+{
+ "topic": "Lithium",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "lit-sba-nsaid",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What raises the level",
+   "stem": "A 57-year-old woman has taken lithium for bipolar disorder for eight years, with stable levels. She has painful osteoarthritis of the knee and paracetamol has not helped. Kidney function is normal.",
+   "task": "Which new medicine is most likely to raise her lithium level?",
+   "options": [
+    {
+     "t": "Naproxen",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Low-dose aspirin",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Aspirin does not raise lithium in the way that other NSAIDs do."
+    },
+    {
+     "t": "Omeprazole",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "It is NSAIDs that reduce lithium clearance."
+    },
+    {
+     "t": "Codeine",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "It is NSAIDs that reduce lithium clearance."
+    },
+    {
+     "t": "Topical capsaicin",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "It is NSAIDs that reduce lithium clearance."
+    }
+   ],
+   "idea": "NSAIDs decrease lithium clearance and can lead to toxicity."
+  }
+ ]
+}

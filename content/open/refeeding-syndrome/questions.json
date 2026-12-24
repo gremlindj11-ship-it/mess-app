@@ -1,0 +1,103 @@
+{
+ "topic": "Refeeding syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "refe-data-alkalosis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Watch the blood and the heart",
+   "stem": "A 22-year-old woman is in hospital after a minor operation yesterday. She has eaten normally until then and has a healthy weight. She is anxious and has been breathing very fast for an hour, with tingling fingers. Her phosphate was normal before the operation.",
+   "task": "What is the most likely cause of her low phosphate?",
+   "options": [
+    {
+     "t": "Respiratory alkalosis",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Refeeding syndrome",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      8
+     ],
+     "why": "This follows the switch from starvation to feeding, in people who are severely malnourished or metabolically stressed. She has been eating normally."
+    },
+    {
+     "t": "Severe weight loss",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This raises the risk of refeeding syndrome. She has a healthy weight."
+    },
+    {
+     "t": "Prolonged fasting",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This raises the risk of refeeding syndrome. She ate normally until yesterday."
+    },
+    {
+     "t": "Low magnesium in the blood",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This can stop a low potassium from being corrected. Her potassium is normal."
+    }
+   ],
+   "idea": "Acute respiratory alkalosis is the most common clinical situation in which a low phosphate should be expected in inpatients.",
+   "data": [
+    {
+     "test": "pH",
+     "value": "7.56",
+     "unit": "",
+     "normal": "7.35–7.45",
+     "flag": "high"
+    },
+    {
+     "test": "PaCO2",
+     "value": "2.9",
+     "unit": "kPa",
+     "normal": "4.7–6.0",
+     "flag": "low"
+    },
+    {
+     "test": "Bicarbonate",
+     "value": "19",
+     "unit": "mmol/L",
+     "normal": "22–26",
+     "flag": "low"
+    },
+    {
+     "test": "Phosphate",
+     "value": "0.41",
+     "unit": "mmol/L",
+     "normal": "0.80–1.50",
+     "flag": "low"
+    },
+    {
+     "test": "Potassium",
+     "value": "3.9",
+     "unit": "mmol/L",
+     "normal": "3.5–5.3",
+     "flag": ""
+    },
+    {
+     "test": "Magnesium",
+     "value": "0.84",
+     "unit": "mmol/L",
+     "normal": "0.70–1.00",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 22-year-old woman is in hospital after a minor operation yesterday. She has eaten normally until then and has a healthy weight. She is anxious and has been breathing very fast for an hour, with tingling fingers. Her phosphate was normal before the operation. RESULTS: pH 7.56 (normal 7.35–7.45); PaCO2 2.9 kPa (normal 4.7–6.0); Bicarbonate 19 mmol/L (normal 22–26); Phosphate 0.41 mmol/L (normal 0.80–1.50); Potassium 3.9 mmol/L (normal 3.5–5.3); Magnesium 0.84 mmol/L (normal 0.70–1.00)."
+  }
+ ]
+}

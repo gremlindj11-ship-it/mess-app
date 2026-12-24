@@ -1,0 +1,110 @@
+{
+ "topic": "Sertraline",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "sert-sba-tox",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Starting treatment",
+   "stem": "A 28-year-old man started sertraline for depression three weeks ago. For five days he has slept two hours a night but feels full of energy. He talks fast, has spent his savings and says that he has a special mission. His temperature, pulse and reflexes are normal, he has no tremor, and a drug screen is negative.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Mania linked to sertraline",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Serotonin syndrome",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      20
+     ],
+     "why": "This causes changes in muscles and vital signs, which are normal here."
+    },
+    {
+     "t": "Normal recovery from depression",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Overspending, little sleep and grand beliefs are not normal recovery."
+    },
+    {
+     "t": "Low sodium from sertraline",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      20
+     ],
+     "why": "High energy, fast talking and little sleep fit mania."
+    },
+    {
+     "t": "Sertraline withdrawal",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "He is still taking it."
+    }
+   ],
+   "idea": "Mania is a possible serious side effect of sertraline."
+  },
+  {
+   "id": "sert-sba-start",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Starting treatment",
+   "stem": "A 23-year-old man with moderate depression starts sertraline. He takes no other medicines, has no stomach problems and has never had mania. His GP arranges to see him again soon after he starts.",
+   "task": "Which risk is the main reason for an early review?",
+   "options": [
+    {
+     "t": "New or worse suicidal thoughts",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Low sodium",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is seen mostly in older people."
+    },
+    {
+     "t": "Serotonin syndrome",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Most severe cases involve two or more medicines that raise serotonin."
+    },
+    {
+     "t": "Bleeding from the stomach",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This risk rises mainly when an NSAID is taken too."
+    },
+    {
+     "t": "Withdrawal symptoms",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "These follow sudden stopping, not starting."
+    }
+   ],
+   "idea": "People starting an antidepressant should be told about the risk of suicidal thoughts and to seek urgent help."
+  }
+ ]
+}

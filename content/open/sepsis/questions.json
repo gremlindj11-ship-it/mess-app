@@ -1,0 +1,165 @@
+{
+ "topic": "Sepsis",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "sepsis-sba-fluid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A 61-year-old man with sepsis from pneumonia has a blood pressure of 86/48 mmHg and cool hands. He has no history of heart or kidney disease. He is likely to need a large volume of intravenous fluid.",
+   "task": "Which fluid is most appropriate?",
+   "options": [
+    {
+     "t": "Hartmann's solution",
+     "role": "key",
+     "rows": [
+      32,
+      33
+     ]
+    },
+    {
+     "t": "Normal saline",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "Chloride-rich solutions carry a higher risk of acidosis than balanced ones."
+    },
+    {
+     "t": "Glucose solution",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      33
+     ],
+     "why": "Balanced crystalloids are closer to the make-up of plasma."
+    },
+    {
+     "t": "Hydroxyethyl starch",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      32
+     ],
+     "why": "Colloids have been linked with an increased risk of kidney injury."
+    },
+    {
+     "t": "Human albumin alone",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      32
+     ],
+     "why": "Trials did not show better survival; crystalloids are the fluid of choice."
+    }
+   ],
+   "idea": "Balanced crystalloids are the fluid of choice in sepsis, because chloride-rich solutions risk hyperchloraemic acidosis."
+  },
+  {
+   "id": "seps-data-hyperchloraemic",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A 67-year-old man is being treated for sepsis from a urine infection. He has had six litres of 0.9% saline over 14 hours. He is now warm and alert, his blood pressure is 124/70 without vasopressors, and he is passing plenty of urine.",
+   "task": "What is the most likely cause of his acidosis?",
+   "options": [
+    {
+     "t": "The chloride-rich fluid he was given",
+     "role": "key",
+     "rows": [
+      33
+     ]
+    },
+    {
+     "t": "Poor blood flow to his tissues",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      38
+     ],
+     "why": "Loss of vessel tone and leaky vessels can do this in sepsis. His lactate and blood pressure are now normal."
+    },
+    {
+     "t": "Kidney failure from the sepsis",
+     "role": "elsewhere",
+     "rows": [
+      49,
+      50
+     ],
+     "why": "Kidney injury is common in sepsis and can cause a severe acidosis. His creatinine is normal and he is passing urine."
+    },
+    {
+     "t": "Fluid damaging the vessel lining",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "Too much fluid can harm the glycocalyx and worsen outcomes. It is not what the high chloride shows."
+    },
+    {
+     "t": "Lactate from adrenaline treatment",
+     "role": "elsewhere",
+     "rows": [
+      44
+     ],
+     "why": "Adrenaline may raise the lactate. His lactate is normal and he is not on vasopressors."
+    }
+   ],
+   "idea": "Balanced crystalloids are preferred in sepsis because chloride-rich solutions carry a high risk of hyperchloraemic acidosis, especially in large volumes.",
+   "data": [
+    {
+     "test": "pH",
+     "value": "7.27",
+     "unit": "",
+     "normal": "7.35–7.45",
+     "flag": "low"
+    },
+    {
+     "test": "PaCO2",
+     "value": "4.4",
+     "unit": "kPa",
+     "normal": "4.7–6.0",
+     "flag": "low"
+    },
+    {
+     "test": "Bicarbonate",
+     "value": "15",
+     "unit": "mmol/L",
+     "normal": "22–26",
+     "flag": "low"
+    },
+    {
+     "test": "Chloride",
+     "value": "121",
+     "unit": "mmol/L",
+     "normal": "97–110",
+     "flag": "high"
+    },
+    {
+     "test": "Sodium",
+     "value": "144",
+     "unit": "mmol/L",
+     "normal": "133–146",
+     "flag": ""
+    },
+    {
+     "test": "Lactate",
+     "value": "1.2",
+     "unit": "mmol/L",
+     "normal": "0.6–2.2",
+     "flag": ""
+    },
+    {
+     "test": "Creatinine",
+     "value": "88",
+     "unit": "µmol/L",
+     "normal": "62–106",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 67-year-old man is being treated for sepsis from a urine infection. He has had six litres of 0.9% saline over 14 hours. He is now warm and alert, his blood pressure is 124/70 without vasopressors, and he is passing plenty of urine. RESULTS: pH 7.27 (normal 7.35–7.45); PaCO2 4.4 kPa (normal 4.7–6.0); Bicarbonate 15 mmol/L (normal 22–26); Chloride 121 mmol/L (normal 97–110); Sodium 144 mmol/L (normal 133–146); Lactate 1.2 mmol/L (normal 0.6–2.2); Creatinine 88 µmol/L (normal 62–106)."
+  }
+ ]
+}

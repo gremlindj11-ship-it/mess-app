@@ -1,0 +1,74 @@
+{
+ "topic": "Cirrhosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cirr-data-saag",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Treating the cause and the ascites",
+   "stem": "A 57-year-old man has had a swelling abdomen for six weeks. He has not seen a doctor for years. He has shifting dullness and no fever or tenderness. Blood and ascitic fluid are taken on the same morning.",
+   "task": "What does the serum-ascites albumin gradient show?",
+   "options": [
+    {
+     "t": "A high gradient, so portal hypertension is likely",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "A high gradient, so portal hypertension is unlikely",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "The gradient is high, but above 1.1 g/dL (11 g/L) it points towards portal hypertension, not away from it."
+    },
+    {
+     "t": "A low gradient, so portal hypertension is likely",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "28 minus 9 is 19 g/L (1.9 g/dL), which is above 1.1 g/dL, so the gradient is high."
+    },
+    {
+     "t": "A low gradient, so portal hypertension is unlikely",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This would be right below 1.1 g/dL (11 g/L). His gradient is 19 g/L (1.9 g/dL)."
+    },
+    {
+     "t": "Nothing, because the total protein is missing",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "The gradient needs only the two albumin results: serum minus ascites."
+    }
+   ],
+   "idea": "The serum-ascites albumin gradient helps to show whether ascites is related to portal hypertension (above 1.1 g/dL) or not (below 1.1 g/dL). Here it is 28 minus 9, which is 19 g/L or 1.9 g/dL.",
+   "data": [
+    {
+     "test": "Serum albumin",
+     "value": "28",
+     "unit": "g/L",
+     "normal": "35–50",
+     "flag": "low"
+    },
+    {
+     "test": "Ascitic fluid albumin",
+     "value": "9 g/L",
+     "unit": "",
+     "normal": "",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 57-year-old man has had a swelling abdomen for six weeks. He has not seen a doctor for years. He has shifting dullness and no fever or tenderness. Blood and ascitic fluid are taken on the same morning. RESULTS: Serum albumin 28 g/L (normal 35–50); Ascitic fluid albumin 9 g/L."
+  }
+ ]
+}

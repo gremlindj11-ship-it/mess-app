@@ -1,0 +1,62 @@
+{
+ "topic": "Ramipril",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ramipril-sba-sickday",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 71-year-old woman with type 2 diabetes and chronic kidney disease takes ramipril. For two days she has had vomiting and severe watery diarrhoea and has kept little down. Her blood pressure is 98/60 mmHg. Potassium is 5.9 mmol/L (normal 3.5 to 5.3) and creatinine is well above her usual level.",
+   "task": "What is the most appropriate plan for her ramipril?",
+   "options": [
+    {
+     "t": "Pause it until she is eating and drinking normally",
+     "role": "key",
+     "rows": [
+      20,
+      10
+     ]
+    },
+    {
+     "t": "Continue it and repeat the blood tests at her next review",
+     "role": "do not",
+     "rows": [
+      20,
+      10
+     ],
+     "why": "Dehydration adds to the risk of renal dysfunction leading to hyperkalaemia, and she already has both."
+    },
+    {
+     "t": "Swap it for losartan and carry on treatment",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      7
+     ],
+     "why": "This switch is used for cough; angiotensin receptor blockers also raise potassium and affect the kidneys."
+    },
+    {
+     "t": "Move the dose to bedtime until she recovers",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "Bedtime dosing is for first-dose dizziness; she needs the medicine paused."
+    },
+    {
+     "t": "Halve the dose until the vomiting stops",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      10
+     ],
+     "why": "With vomiting or severe diarrhoea, the advice may be to stop it until the person feels better."
+    }
+   ],
+   "idea": "A person on ramipril with vomiting or severe diarrhoea may be advised to stop it until eating and drinking normally."
+  }
+ ]
+}

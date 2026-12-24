@@ -1,0 +1,57 @@
+{
+ "topic": "Clopidogrel",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "clop-sba-dental",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Stopping safely",
+   "stem": "A 70-year-old man had a drug-eluting coronary stent six weeks ago and was prescribed aspirin and clopidogrel. He stopped clopidogrel five days ago because he was booked for a tooth extraction. He now has crushing central chest pain, and his ECG shows ST elevation in the leads supplied by the stented artery.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Stent thrombosis",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "In-stent restenosis",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Stopping clopidogrel early is the strongest predictor of a clot in the stent."
+    },
+    {
+     "t": "Coronary artery spasm",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "The recent stent and stopped clopidogrel make a clot in the stent far more likely."
+    },
+    {
+     "t": "Acute pericarditis",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "The changes are limited to the stented artery's leads."
+    },
+    {
+     "t": "Aortic dissection",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "The recent stent and stopped clopidogrel make a clot in the stent far more likely."
+    }
+   ],
+   "idea": "After a recent coronary stent, stopping antiplatelet treatment early, especially the P2Y12 inhibitor, is the strongest predictor of stent thrombosis."
+  }
+ ]
+}

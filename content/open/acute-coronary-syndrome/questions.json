@@ -1,0 +1,68 @@
+{
+ "topic": "Acute coronary syndrome",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "acs-ecg-reperfusion",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How is blood flow restored?",
+   "stem": "A 67-year-old woman has had crushing central chest pain for an hour, with sweating and nausea. Her blood pressure is 126/74. This is her ECG.",
+   "task": "What does she need most urgently?",
+   "options": [
+    {
+     "t": "Emergency reperfusion treatment",
+     "role": "key",
+     "rows": [
+      36,
+      35
+     ]
+    },
+    {
+     "t": "CT coronary angiography",
+     "role": "elsewhere",
+     "rows": [
+      60
+     ],
+     "why": "This is for suspected non-ST-elevation disease when the ECG and blood tests leave doubt. Her ECG shows ST elevation."
+    },
+    {
+     "t": "A second troponin before treatment",
+     "role": "do not",
+     "rows": [
+      36,
+      59
+     ],
+     "why": "The ECG is the key indicator of who needs emergency reperfusion, so treatment should not wait for a troponin."
+    },
+    {
+     "t": "A calcium-channel blocker and nitrate",
+     "role": "elsewhere",
+     "rows": [
+      58
+     ],
+     "why": "These treat coronary spasm. ST elevation with this pain needs emergency reperfusion."
+    },
+    {
+     "t": "Discharge if she is low risk",
+     "role": "elsewhere",
+     "rows": [
+      48
+     ],
+     "why": "Rapid rule-out is for people with chest pain who are at very low risk. Her ECG shows ST elevation."
+    }
+   ],
+   "idea": "The 12-lead ECG remains the mainstay of early STEMI diagnosis and the key indicator of which patients need emergency reperfusion treatment.",
+   "image": {
+    "file": "ecg/inferior-st-elevation.png",
+    "record": "PTB-XL 12899",
+    "label": "IMI",
+    "words": "12-lead ECG, 25 mm/s, 10 mm/mV, with a 10-second lead II strip. Sinus rhythm. ST segments are raised in leads II, III and aVF and depressed in leads I and aVL, with T wave inversion in aVL.",
+    "credit": "ECG: PTB-XL v1.0.3 (Wagner et al., PhysioNet), CC BY 4.0. Redrawn by Mess."
+   },
+   "checker_text": "A 67-year-old woman has had crushing central chest pain for an hour, with sweating and nausea. Her blood pressure is 126/74. This is her ECG. ECG: 12-lead ECG, 25 mm/s, 10 mm/mV, with a 10-second lead II strip. Sinus rhythm. ST segments are raised in leads II, III and aVF and depressed in leads I and aVL, with T wave inversion in aVL."
+  }
+ ],
+ "edited_by": "claude"
+}

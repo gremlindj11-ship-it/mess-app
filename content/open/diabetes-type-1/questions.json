@@ -1,0 +1,112 @@
+{
+ "topic": "Diabetes type 1",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "t1d-sba-emergency",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is an emergency",
+   "stem": "A 9-year-old girl has had two weeks of thirst, bed-wetting and weight loss. She is alert, is not vomiting and is breathing normally. Her finger-prick glucose at the GP surgery is 19 mmol/L.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Same-day hospital assessment",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Fasting glucose tomorrow",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Suspected type 1 diabetes with a high finger-prick result needs hospital review, usually the same day."
+    },
+    {
+     "t": "HbA1c and review next week",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Waiting is not safe; she needs hospital review, usually the same day."
+    },
+    {
+     "t": "Metformin and a clinic referral",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      26
+     ],
+     "why": "The main treatment for type 1 diabetes is insulin, and she needs same-day review."
+    },
+    {
+     "t": "Autoantibodies, then review",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Further tests are arranged by the hospital; they should not delay review."
+    }
+   ],
+   "idea": "When tests suggest type 1 diabetes, hospital specialist review and treatment are needed, usually the same day."
+  },
+  {
+   "id": "t1d-sba-pump",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Insulin for life",
+   "stem": "A 26-year-old woman with type 1 diabetes injects insulin several times a day, counts carbohydrates carefully and checks her glucose often. She still has frequent hypos, and her glucose swings widely between them.",
+   "task": "Which change is most likely to reduce her hypos?",
+   "options": [
+    {
+     "t": "Switch to an insulin pump",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Change to twice-daily mixed insulin",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "A pump can reduce hypos compared with insulin injections."
+    },
+    {
+     "t": "Add metformin to her insulin",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      29
+     ],
+     "why": "A pump, not metformin, can reduce hypos compared with injections."
+    },
+    {
+     "t": "Aim for a lower glucose range",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      29
+     ],
+     "why": "Too much insulin causes hypos."
+    },
+    {
+     "t": "Take basal insulin alone",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "Insulin needs to be matched to food, and a pump can reduce hypos."
+    }
+   ],
+   "idea": "An insulin pump can reduce hypos and improve blood glucose compared with injections."
+  }
+ ]
+}

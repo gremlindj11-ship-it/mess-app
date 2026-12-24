@@ -1,0 +1,112 @@
+{
+ "topic": "Breast cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "breast-sba-discordant",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Triple assessment",
+   "stem": "A 49-year-old woman has a hard, irregular breast lump with skin tethering. Mammography is highly suspicious of cancer. Core needle biopsy is reported as normal breast tissue.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Repeat the biopsy",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Return to routine screening",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "The normal biopsy does not fit the lump or the mammogram."
+    },
+    {
+     "t": "Repeat imaging in six months",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "A biopsy that does not fit the imaging should be repeated."
+    },
+    {
+     "t": "CT of the chest and abdomen",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Cancer has not been proven; the mismatch calls for another biopsy."
+    },
+    {
+     "t": "MRI of both breasts",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "The biopsy does not fit imaging that is already highly suspicious, so it should be repeated."
+    }
+   ],
+   "idea": "A repeat biopsy is recommended when the pathology does not fit the clinical or imaging findings."
+  },
+  {
+   "id": "breast-sba-nipple",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Symptoms and changes",
+   "stem": "A 63-year-old woman has had an itchy, scaly red rash on her right nipple for 3 months. The other nipple is normal. She has no skin disease elsewhere. No lump can be felt.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer her to a breast clinic",
+     "role": "key",
+     "rows": [
+      18,
+      52
+     ]
+    },
+    {
+     "t": "Treat as eczema and review later",
+     "role": "do not",
+     "rows": [
+      18,
+      52
+     ],
+     "why": "A nipple rash that looks like eczema can be a sign of breast cancer, so it needs investigating first."
+    },
+    {
+     "t": "Reassure her because no lump is felt",
+     "role": "do not",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "Breast cancer can cause nipple changes as well as a lump."
+    },
+    {
+     "t": "Wait for her next screening mammogram",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      52
+     ],
+     "why": "Screening is for people without symptoms; she has a symptom that needs investigating."
+    },
+    {
+     "t": "Send a skin swab and wait for the result",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      52
+     ],
+     "why": "A nipple rash that looks like eczema can be a sign of breast cancer."
+    }
+   ],
+   "idea": "Breast cancer may cause a nipple rash that looks like eczema, and symptoms that need investigating are referred to a breast clinic."
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "topic": "Volvulus",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "volv-data-normal-lactate",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Untwist or resect",
+   "stem": "An 81-year-old man from a care home has a sigmoid volvulus on X-ray. Over four hours his pain has become much worse and his pulse has risen from 84 to 116. His abdomen is distended but soft. A colleague says that the lactate is reassuring.",
+   "task": "What is the best response to the colleague?",
+   "options": [
+    {
+     "t": "Ischaemia may still be present",
+     "role": "key",
+     "rows": [
+      16,
+      17
+     ]
+    },
+    {
+     "t": "Ischaemia has been ruled out",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "In sigmoid volvulus, bowel ischaemia may be present even when lactate is not raised."
+    },
+    {
+     "t": "Ischaemia would cause peritonitis",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "The absence of peritonitis does not mean the absence of bowel ischaemia."
+    },
+    {
+     "t": "The bowel must have untwisted",
+     "role": "do not",
+     "rows": [
+      16,
+      19
+     ],
+     "why": "A normal lactate does not show this. Urgent CT is indicated when ischaemia is suspected."
+    },
+    {
+     "t": "The cause must be a tumour",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Obstruction from a tumour can mimic volvulus, and imaging assesses for it. The lactate does not show it."
+    }
+   ],
+   "idea": "In sigmoid volvulus, bowel ischaemia may be present even when lactate is not raised, and the absence of peritonitis does not rule it out.",
+   "data": [
+    {
+     "test": "pH (venous)",
+     "value": "7.37",
+     "unit": "",
+     "normal": "7.35–7.45",
+     "flag": ""
+    },
+    {
+     "test": "Bicarbonate",
+     "value": "23",
+     "unit": "mmol/L",
+     "normal": "22–26",
+     "flag": ""
+    },
+    {
+     "test": "Lactate",
+     "value": "1.4",
+     "unit": "mmol/L",
+     "normal": "0.6–2.2",
+     "flag": ""
+    },
+    {
+     "test": "White cell count",
+     "value": "10.2",
+     "unit": "×10⁹/L",
+     "normal": "4.0–11.0",
+     "flag": ""
+    }
+   ],
+   "checker_text": "An 81-year-old man from a care home has a sigmoid volvulus on X-ray. Over four hours his pain has become much worse and his pulse has risen from 84 to 116. His abdomen is distended but soft. A colleague says that the lactate is reassuring. RESULTS: pH (venous) 7.37 (normal 7.35–7.45); Bicarbonate 23 mmol/L (normal 22–26); Lactate 1.4 mmol/L (normal 0.6–2.2); White cell count 10.2 ×10⁹/L (normal 4.0–11.0)."
+  }
+ ]
+}

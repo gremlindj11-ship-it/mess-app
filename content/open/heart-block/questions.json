@@ -1,0 +1,177 @@
+{
+ "topic": "Heart block",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hb-sba-tcp",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "An 81-year-old woman is brought to the emergency department after two blackouts. She is confused and clammy. Pulse is 28 and blood pressure 74/40. ECG shows complete heart block with broad escape beats. Repeated intravenous atropine has had no effect. Potassium is normal, and she takes no regular medicines. A cardiologist has been called.",
+   "task": "What is the most appropriate immediate treatment?",
+   "options": [
+    {
+     "t": "Transcutaneous pacing",
+     "role": "key",
+     "rows": [
+      24,
+      17
+     ]
+    },
+    {
+     "t": "Intravenous amiodarone",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "She needs a rapid way to maintain her blood flow, which is pacing."
+    },
+    {
+     "t": "Intravenous adenosine",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Pacing through the skin is a rapid way to maintain perfusion."
+    },
+    {
+     "t": "Intravenous digoxin",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      24
+     ],
+     "why": "Digoxin can itself be a cause of complete heart block."
+    },
+    {
+     "t": "Permanent pacemaker first",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "This is often the definitive treatment, but she needs perfusion restored now."
+    }
+   ],
+   "idea": "In symptomatic complete heart block, transcutaneous pacing is a rapid way to maintain perfusion."
+  },
+  {
+   "id": "hbl-ecg-wenckebach",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Reading the pattern",
+   "stem": "A 71-year-old man has an ECG before a cataract operation. He feels well, has never fainted and takes no medicines. His pulse is 46 with occasional pauses. Look at the rhythm strip (lead II).",
+   "task": "What does this ECG show?",
+   "options": [
+    {
+     "t": "Mobitz type I (Wenckebach) block",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Mobitz type II block",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Here the PR interval would not visibly change around the dropped beat. On this strip it lengthens first."
+    },
+    {
+     "t": "First-degree block",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "This is a long PR interval. Here some P waves are not followed by a QRS complex."
+    },
+    {
+     "t": "Complete heart block",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This is complete dissociation between atria and ventricles. Here most P waves lead to a QRS complex."
+    },
+    {
+     "t": "Atrial and sinus slowing alone",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      4
+     ],
+     "why": "A vagal surge slows the sinus rate at the same moment. Here the PR interval lengthens step by step until a beat drops."
+    }
+   ],
+   "idea": "In second-degree block of Mobitz type I (Wenckebach), the PR interval lengthens progressively until a QRS complex is dropped.",
+   "image": {
+    "file": "ecg/wenckebach.png",
+    "record": "PTB-XL 1222",
+    "label": "2AVB",
+    "words": "12-lead ECG, 25 mm/s, 10 mm/mV, with a 10-second lead II strip. In lead II the PR interval gets longer over three beats, then a P wave is not followed by a QRS complex, and the cycle starts again. Narrow QRS complexes, about 45 a minute.",
+    "credit": "ECG: PTB-XL v1.0.3 (Wagner et al., PhysioNet), CC BY 4.0. Redrawn by Mess."
+   },
+   "checker_text": "A 71-year-old man has an ECG before a cataract operation. He feels well, has never fainted and takes no medicines. His pulse is 46 with occasional pauses. Look at the rhythm strip (lead II). ECG: 12-lead ECG, 25 mm/s, 10 mm/mV, with a 10-second lead II strip. In lead II the PR interval gets longer over three beats, then a P wave is not followed by a QRS complex, and the cycle starts again. Narrow QRS complexes, about 45 a minute."
+  },
+  {
+   "id": "hbl-ecg-complete",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Reading the pattern",
+   "stem": "An 88-year-old woman is brought to hospital after fainting twice today. She is awake and tired. Her pulse is 40 and regular, and her blood pressure is 108/60. She takes no medicines. This is her ECG.",
+   "task": "What does this ECG show?",
+   "options": [
+    {
+     "t": "Complete heart block",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "First-degree block",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "This is a long but steady PR interval. Here the P waves have no fixed link to the QRS complexes."
+    },
+    {
+     "t": "Mobitz type I (Wenckebach) block",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Here the PR interval would lengthen until a QRS complex is dropped. On this ECG the QRS complexes keep their own regular rhythm."
+    },
+    {
+     "t": "Mobitz type II block",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Here the PR interval would not visibly change around a dropped beat. On this ECG no PR interval stays the same."
+    },
+    {
+     "t": "Vagal slowing of the heart",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "A vagal surge slows the sinus rate as well. Here the P waves are fast while the QRS complexes are slow."
+    }
+   ],
+   "idea": "Complete heart block is diagnosed by showing complete dissociation between atrial and ventricular activation.",
+   "image": {
+    "file": "ecg/complete-heart-block.png",
+    "record": "PTB-XL 959",
+    "label": "3AVB",
+    "words": "12-lead ECG, 25 mm/s, 10 mm/mV, with a 10-second lead II strip. Regular P waves at about 98 a minute and regular QRS complexes at about 40 a minute, with no fixed link between them.",
+    "credit": "ECG: PTB-XL v1.0.3 (Wagner et al., PhysioNet), CC BY 4.0. Redrawn by Mess."
+   },
+   "checker_text": "An 88-year-old woman is brought to hospital after fainting twice today. She is awake and tired. Her pulse is 40 and regular, and her blood pressure is 108/60. She takes no medicines. This is her ECG. ECG: 12-lead ECG, 25 mm/s, 10 mm/mV, with a 10-second lead II strip. Regular P waves at about 98 a minute and regular QRS complexes at about 40 a minute, with no fixed link between them."
+  }
+ ]
+}

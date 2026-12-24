@@ -1,0 +1,96 @@
+{
+ "topic": "Hypercalcaemia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hyca-data-suppressed-pth",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 64-year-old man has had three weeks of constipation and thirst. He has no bone pain and takes no medicines or supplements. Examination is normal. The raised calcium has been confirmed on a second sample.",
+   "task": "Which test is most useful next to find the cause?",
+   "options": [
+    {
+     "t": "PTH-related protein and vitamin D metabolites",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Urinary calcium for familial hypercalcaemia",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "The familial condition is considered when raised calcium depends on parathyroid hormone. His hormone is suppressed."
+    },
+    {
+     "t": "Bone scintigraphy for metastases",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      29
+     ],
+     "why": "This can confirm bone metastases when they are suspected. He has no bone pain, and the first tests after a suppressed hormone are blood tests."
+    },
+    {
+     "t": "Serum lithium level",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Lithium may raise calcium with a raised parathyroid hormone. His hormone is suppressed and he takes no medicines."
+    },
+    {
+     "t": "Electrocardiogram for the QT interval",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This can show an effect of the raised calcium, a short QT interval, but not its cause."
+    }
+   ],
+   "idea": "In hypercalcaemia, parathyroid hormone separates parathyroid from other causes. When it is suppressed, parathyroid hormone-related protein and vitamin D metabolites are measured.",
+   "data": [
+    {
+     "test": "Adjusted calcium",
+     "value": "3.04",
+     "unit": "mmol/L",
+     "normal": "2.20–2.60",
+     "flag": "high"
+    },
+    {
+     "test": "Parathyroid hormone",
+     "value": "3",
+     "unit": "ng/L",
+     "normal": "9–73",
+     "flag": "low"
+    },
+    {
+     "test": "Phosphate",
+     "value": "1.12",
+     "unit": "mmol/L",
+     "normal": "0.80–1.50",
+     "flag": ""
+    },
+    {
+     "test": "Alkaline phosphatase",
+     "value": "82",
+     "unit": "U/L",
+     "normal": "30–130",
+     "flag": ""
+    },
+    {
+     "test": "Creatinine",
+     "value": "96",
+     "unit": "µmol/L",
+     "normal": "62–106",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 64-year-old man has had three weeks of constipation and thirst. He has no bone pain and takes no medicines or supplements. Examination is normal. The raised calcium has been confirmed on a second sample. RESULTS: Adjusted calcium 3.04 mmol/L (normal 2.20–2.60); Parathyroid hormone 3 ng/L (normal 9–73); Phosphate 1.12 mmol/L (normal 0.80–1.50); Alkaline phosphatase 82 U/L (normal 30–130); Creatinine 96 µmol/L (normal 62–106)."
+  }
+ ]
+}

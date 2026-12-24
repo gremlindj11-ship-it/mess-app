@@ -1,0 +1,59 @@
+{
+ "topic": "Nitrofurantoin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "nitro-sba-renal",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "An 81-year-old man has dysuria and frequency. He has no fever or loin pain. He has atrial fibrillation, a past stomach ulcer and gout, and his eGFR is 24 ml/min/1.73 m2. Penicillin gave him a rash as a child. Nitrofurantoin is being considered.",
+   "task": "Which part of his history makes nitrofurantoin a poor choice?",
+   "options": [
+    {
+     "t": "Renal impairment",
+     "role": "key",
+     "rows": [
+      19,
+      24,
+      22
+     ]
+    },
+    {
+     "t": "Penicillin allergy",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This is not a listed caution; severe kidney problems are."
+    },
+    {
+     "t": "Atrial fibrillation",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Atrial fibrillation is not a listed caution; severe kidney problems are."
+    },
+    {
+     "t": "Past stomach ulcer",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "A past ulcer is not a listed caution; severe kidney problems are."
+    },
+    {
+     "t": "Previous gout",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Gout is not a listed caution; severe kidney problems are."
+    }
+   ],
+   "idea": "In renal impairment, less nitrofurantoin is secreted into the urine, which may cause treatment failure and more side effects."
+  }
+ ]
+}

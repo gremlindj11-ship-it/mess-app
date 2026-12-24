@@ -1,0 +1,61 @@
+{
+ "topic": "Falls",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "falls-sba-alpha",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Prevent the next one",
+   "stem": "A 78-year-old man has fallen twice in a month, each time after getting out of bed at night. He felt lightheaded first and remembers both falls. He started doxazosin, an alpha-blocker, for blood pressure six weeks ago. Blood pressure is 142/82 lying and 108/68 standing. ECG, gait and vision are normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Change his blood pressure medicine",
+     "role": "key",
+     "rows": [
+      19,
+      35,
+      39
+     ]
+    },
+    {
+     "t": "Start a drug to raise blood pressure",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "This is rarely needed; a medicine that may be the cause should be changed or reduced first."
+    },
+    {
+     "t": "Arrange a day-long heart recording",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      39
+     ],
+     "why": "His pressure falls on standing, and a new drug explains it."
+    },
+    {
+     "t": "Prescribe compression stockings alone",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      39
+     ],
+     "why": "The likely cause is the new drug, so that should change first."
+    },
+    {
+     "t": "Ask him to drink less in the evening",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "His new alpha-blocker is the likely cause, so that should change first."
+    }
+   ],
+   "idea": "Alpha-blockers are strongly associated with orthostatic hypotension, and fall-risk-increasing drugs should be deprescribed where possible."
+  }
+ ]
+}

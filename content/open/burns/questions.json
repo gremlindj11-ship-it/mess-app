@@ -1,0 +1,59 @@
+{
+ "topic": "Burns",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "burn-sba-firstaid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How deep and how big?",
+   "stem": "Five adults come to a minor injuries unit on the same afternoon. Each has one burn, smaller than their own palm, and feels well. Each burn has been cooled in water.",
+   "task": "Which burn most needs immediate emergency care?",
+   "options": [
+    {
+     "t": "Drain cleaner burn on the calf",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Red scald from tea on the thigh",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      4
+     ],
+     "why": "This is small and superficial, and not in a high-risk place."
+    },
+    {
+     "t": "Sunburn over one shoulder",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      4
+     ],
+     "why": "A small superficial burn does not need emergency care."
+    },
+    {
+     "t": "Oven burn on the forearm",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This is small, caused by heat, and not in a high-risk place."
+    },
+    {
+     "t": "Steam burn on the upper arm",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This is small, caused by heat, and not in a high-risk place."
+    }
+   ],
+   "idea": "Burns that are very large or deep, on the face, genitals or bottom, or caused by a chemical or electricity need immediate emergency care."
+  }
+ ]
+}

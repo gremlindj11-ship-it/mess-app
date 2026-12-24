@@ -1,0 +1,111 @@
+{
+ "topic": "Pre-eclampsia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "preecl-sba-asthma",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "A 33-year-old woman at 35 weeks of pregnancy has pain under her right ribs and feels sick. Her blood pressure is 158/104 mmHg, with protein in her urine. Her platelets are 68 x 10⁹/L, her ALT is five times normal and her blood film shows broken red cells. Her glucose and clotting tests are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "HELLP syndrome",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Acute fatty liver of pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Broken red cells, a raised ALT and low platelets with high blood pressure fit HELLP."
+    },
+    {
+     "t": "Obstetric cholestasis",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "High blood pressure with protein in the urine points to a form of pre-eclampsia."
+    },
+    {
+     "t": "Immune thrombocytopenia",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Her liver test and red cells are abnormal too."
+    },
+    {
+     "t": "Acute viral hepatitis",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This would not explain her blood pressure, urine protein and broken red cells."
+    }
+   ],
+   "idea": "HELLP syndrome (haemolysis, elevated liver enzymes and low platelets) is a variant of severe pre-eclampsia."
+  },
+  {
+   "id": "preecl-sba-magtox",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Warning symptoms",
+   "stem": "A 29-year-old woman has had a severe headache since yesterday, with flashing lights. She gave birth six days ago without an epidural. Her blood pressure was normal in pregnancy and is now 164/108 mmHg, with protein in her urine. The headache does not change with posture, and she has no weakness.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Pre-eclampsia",
+     "role": "key",
+     "rows": [
+      6,
+      5
+     ]
+    },
+    {
+     "t": "Migraine with aura",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "New high blood pressure with protein in the urine points to pre-eclampsia."
+    },
+    {
+     "t": "Post-dural puncture headache",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "She had no epidural, and the headache does not change with posture."
+    },
+    {
+     "t": "Tension-type headache",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "Severe headache with flashing lights can be a symptom of pre-eclampsia."
+    },
+    {
+     "t": "Subarachnoid haemorrhage",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "High blood pressure and protein in the urine soon after birth fit pre-eclampsia."
+    }
+   ],
+   "idea": "Pre-eclampsia sometimes develops in the days or weeks after birth."
+  }
+ ]
+}

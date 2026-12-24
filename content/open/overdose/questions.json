@@ -1,0 +1,59 @@
+{
+ "topic": "Overdose",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "od-sba-stagger",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Salicylates",
+   "stem": "A 23-year-old woman took a large number of aspirin tablets nine hours ago. She is being given intravenous sodium bicarbonate, and her potassium is normal. She becomes drowsy and has a seizure, which stops with lorazepam. Her glucose is normal, and she took nothing else.",
+   "task": "What is the most appropriate treatment to arrange now?",
+   "options": [
+    {
+     "t": "Urgent haemodialysis",
+     "role": "key",
+     "rows": [
+      49
+     ]
+    },
+    {
+     "t": "Repeat salicylate level in four hours",
+     "role": "elsewhere",
+     "rows": [
+      49,
+      46
+     ],
+     "why": "Serial levels are needed, but a seizure calls for dialysis whatever the level."
+    },
+    {
+     "t": "Intravenous acetylcysteine",
+     "role": "elsewhere",
+     "rows": [
+      49
+     ],
+     "why": "A seizure in salicylate poisoning calls for haemodialysis."
+    },
+    {
+     "t": "Regular phenytoin",
+     "role": "elsewhere",
+     "rows": [
+      49
+     ],
+     "why": "A seizure here calls for haemodialysis, whatever the blood level."
+    },
+    {
+     "t": "Intravenous naloxone",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      49
+     ],
+     "why": "This reverses opioids."
+    }
+   ],
+   "idea": "In acute salicylate toxicity, coma or seizures should prompt haemodialysis whatever the serum level."
+  }
+ ]
+}

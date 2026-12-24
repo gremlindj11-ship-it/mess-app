@@ -1,0 +1,58 @@
+{
+ "topic": "Delirium",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "delir-sba-withdrawal",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medicines are a last resort",
+   "stem": "An 84-year-old woman with a chest infection becomes confused and restless in hospital. She is given lorazepam each night to help her sleep. By day four her infection has settled, but she is more confused and drowsy by day. Her oxygen saturation, glucose, sodium and bladder scan are normal. She does not drink alcohol and took no sedatives at home.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Stop the lorazepam",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Add regular haloperidol",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "The likely cause of the longer delirium should be removed first."
+    },
+    {
+     "t": "Switch to diazepam",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This is also a benzodiazepine and can prolong delirium."
+    },
+    {
+     "t": "Restart antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      16
+     ],
+     "why": "Her infection has settled; the lorazepam is the likely cause."
+    },
+    {
+     "t": "Give lorazepam by day",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "More benzodiazepine can worsen confusion."
+    }
+   ],
+   "idea": "Benzodiazepines can worsen confusion and precipitate or prolong delirium, especially in older adults."
+  }
+ ]
+}

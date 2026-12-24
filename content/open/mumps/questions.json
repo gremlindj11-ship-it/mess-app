@@ -1,0 +1,58 @@
+{
+ "topic": "Mumps",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mumps-sba-mening",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Looking after the patient",
+   "stem": "A 20-year-old student has had a fever and painful swelling of both cheeks for two days. She has not had the MMR vaccine, and two of her housemates have the same illness. Her GP makes a clinical diagnosis of mumps and sends an oral fluid sample. She is drinking well.",
+   "task": "What else should the GP do now?",
+   "options": [
+    {
+     "t": "Report the case to health protection",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Start oral aciclovir",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Mumps has no specific antiviral treatment."
+    },
+    {
+     "t": "Start co-amoxiclav",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Mumps is viral and mostly settles by itself."
+    },
+    {
+     "t": "Give the MMR vaccine to treat her",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      17
+     ],
+     "why": "The vaccine helps to prevent mumps; it does not treat it."
+    },
+    {
+     "t": "Wait for the result before reporting",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Doctors must report suspected mumps; it is a notifiable disease."
+    }
+   ],
+   "idea": "Mumps is a notifiable disease, so doctors must report it to the UK Health Security Agency."
+  }
+ ]
+}

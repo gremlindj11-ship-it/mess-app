@@ -1,0 +1,60 @@
+{
+ "topic": "Schizoaffective disorder",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "schaff-sba-stop",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Starting treatment",
+   "stem": "A 31-year-old woman has schizoaffective disorder, depressive type. She has voices, delusions and a severe low mood that has lasted for months. She has never had mania. She is taking no medicine, is medically well and agrees to treatment.",
+   "task": "Which medicine plan is most appropriate to start?",
+   "options": [
+    {
+     "t": "An antipsychotic with an antidepressant",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "An antidepressant alone",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "Her voices and delusions need an antipsychotic."
+    },
+    {
+     "t": "Lithium alone",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "Her voices and delusions need an antipsychotic, and she has never had mania."
+    },
+    {
+     "t": "Two antipsychotics together",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Treatment for the depressive type adds an antidepressant, not a second antipsychotic."
+    },
+    {
+     "t": "A regular benzodiazepine",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "An antipsychotic with an antidepressant is an accepted first treatment."
+    }
+   ],
+   "idea": "For the depressive type of schizoaffective disorder, an antipsychotic with an antidepressant is an acceptable first treatment."
+  }
+ ]
+}

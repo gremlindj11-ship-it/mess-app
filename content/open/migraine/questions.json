@@ -1,0 +1,58 @@
+{
+ "topic": "Migraine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "migraine-sba-moh",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating an attack",
+   "stem": "A 31-year-old woman who is 32 weeks pregnant has one of her usual migraine attacks, with a throbbing one-sided headache, nausea and light sensitivity. Her blood pressure is 112/70 mmHg, her urine dipstick is normal and there are no neurological signs.",
+   "task": "Which medicine is most appropriate to offer first?",
+   "options": [
+    {
+     "t": "Paracetamol",
+     "role": "key",
+     "rows": [
+      44
+     ]
+    },
+    {
+     "t": "Ibuprofen",
+     "role": "elsewhere",
+     "rows": [
+      44
+     ],
+     "why": "NSAIDs can be used only in the second trimester."
+    },
+    {
+     "t": "Codeine",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      44
+     ],
+     "why": "Opioids should be avoided for migraine attacks."
+    },
+    {
+     "t": "Ergotamine",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "Ergot medicines should be avoided for migraine attacks."
+    },
+    {
+     "t": "Topiramate",
+     "role": "elsewhere",
+     "rows": [
+      41
+     ],
+     "why": "This prevents attacks and should not be used for migraine in pregnancy."
+    }
+   ],
+   "idea": "In pregnancy, paracetamol is the first-line medicine for acute migraine; NSAIDs can be used only in the second trimester."
+  }
+ ]
+}

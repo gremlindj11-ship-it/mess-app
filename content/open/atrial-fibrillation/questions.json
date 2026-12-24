@@ -1,0 +1,65 @@
+{
+ "topic": "Atrial fibrillation",
+ "writer": "claude",
+ "written": "2026-12-02",
+ "questions": [
+  {
+   "id": "atri-ecg-pattern",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows",
+   "stem": "A 49-year-old woman has had palpitations since this morning. She has no chest pain and is not breathless. Her pulse is fast. This is her ECG.",
+   "task": "Which description fits this ECG best?",
+   "options": [
+    {
+     "t": "Irregularly irregular, with no P waves",
+     "role": "key",
+     "rows": [
+      37
+     ]
+    },
+    {
+     "t": "Regular rhythm, with no P waves",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "The gaps between the QRS complexes keep changing with no pattern, so the rhythm is not regular."
+    },
+    {
+     "t": "Irregular, with a normal P wave each beat",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "There are no clear P waves before the QRS complexes. Absent P waves are part of the pattern of atrial fibrillation."
+    },
+    {
+     "t": "Regular, with a fixed PR interval",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "The rhythm is irregular, and in atrial fibrillation the PR interval is not fixed."
+    },
+    {
+     "t": "Regularly irregular, with P waves",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "The irregularity does not repeat in a pattern, and there are no clear P waves."
+    }
+   ],
+   "idea": "On the ECG, atrial fibrillation shows an irregularly irregular rhythm with absent P waves.",
+   "image": {
+    "file": "ecg/atrial-fibrillation.png",
+    "record": "PTB-XL 2673",
+    "label": "AFIB",
+    "words": "12-lead ECG, 25 mm/s, 10 mm/mV, with a 10-second lead II strip. Narrow QRS complexes at about 120 a minute. The gaps between them change with no repeating pattern. No P waves can be made out.",
+    "credit": "ECG: PTB-XL v1.0.3 (Wagner et al., PhysioNet), CC BY 4.0. Redrawn by Mess."
+   },
+   "checker_text": "A 49-year-old woman has had palpitations since this morning. She has no chest pain and is not breathless. Her pulse is fast. This is her ECG. ECG: 12-lead ECG, 25 mm/s, 10 mm/mV, with a 10-second lead II strip. Narrow QRS complexes at about 120 a minute. The gaps between them change with no repeating pattern. No P waves can be made out."
+  }
+ ]
+}

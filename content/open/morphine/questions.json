@@ -1,0 +1,60 @@
+{
+ "topic": "Morphine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "morp-sba-laxative",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 66-year-old woman with bone pain from breast cancer is starting regular modified-release morphine, which she is expected to need for months. She opens her bowels daily. Kidney function and calcium are normal, and she takes no other regular medicines.",
+   "task": "What should be prescribed alongside her morphine?",
+   "options": [
+    {
+     "t": "A macrogol laxative",
+     "role": "key",
+     "rows": [
+      7,
+      8
+     ]
+    },
+    {
+     "t": "A bulk-forming fibre laxative",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Bulking agents may worsen bloating and are generally contraindicated in opioid-induced constipation."
+    },
+    {
+     "t": "A laxative only once constipated",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "She will need morphine for months, so it should start at the same time."
+    },
+    {
+     "t": "Loperamide if her bowels change",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      7
+     ],
+     "why": "Opioids already slow the bowel, so she needs a laxative."
+    },
+    {
+     "t": "Extra dietary fibre alone",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      7
+     ],
+     "why": "Fibre can worsen bloating with opioids."
+    }
+   ],
+   "idea": "Laxative treatment is strongly recommended when an opioid is started for long-term use."
+  }
+ ]
+}

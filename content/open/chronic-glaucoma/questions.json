@@ -1,0 +1,110 @@
+{
+ "topic": "Chronic glaucoma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cgl-sba-acute",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Blindness and emergency",
+   "stem": "A 70-year-old woman is seen at her GP surgery at 6 pm. For two hours she has had severe pain in her right eye, which is red, with blurred vision. She sees haloes around lights and has vomited twice.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Send her to emergency eye care now",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Start latanoprost and review tomorrow",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      19
+     ],
+     "why": "This is used for long-term raised pressure; sudden glaucoma needs emergency care."
+    },
+    {
+     "t": "Start chloramphenicol drops for a week",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Sudden severe pain, blurred vision and vomiting point to an emergency, not an infection."
+    },
+    {
+     "t": "Give sumatriptan and rest in the dark",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Sudden eye pain with a red eye and vomiting is an emergency."
+    },
+    {
+     "t": "Refer for visual field testing",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Glaucoma that comes on suddenly needs emergency care, not a routine test."
+    }
+   ],
+   "idea": "Glaucoma that develops suddenly is a medical emergency that needs 999 or A&E."
+  },
+  {
+   "id": "cgl-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Lowering the pressure",
+   "stem": "A 61-year-old man with open-angle glaucoma has raised pressure in both eyes. He declines laser treatment and starts latanoprost eye drops.",
+   "task": "How does latanoprost lower the pressure in his eyes?",
+   "options": [
+    {
+     "t": "It helps aqueous humour to drain",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "It reduces aqueous humour production",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      19
+     ],
+     "why": "This is how beta blocker eye drops work."
+    },
+    {
+     "t": "It draws water out of the eye by osmosis",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Latanoprost helps fluid to drain from the eye."
+    },
+    {
+     "t": "It blocks carbonic anhydrase in the eye",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "It works by helping fluid to drain."
+    },
+    {
+     "t": "It makes a new channel through the sclera",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      19
+     ],
+     "why": "This is surgery, for more advanced glaucoma. Latanoprost helps fluid to drain."
+    }
+   ],
+   "idea": "Latanoprost is a prostaglandin eye drop that lowers pressure by helping fluid to drain from the eye."
+  }
+ ]
+}

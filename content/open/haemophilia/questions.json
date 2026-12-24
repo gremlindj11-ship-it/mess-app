@@ -1,0 +1,109 @@
+{
+ "topic": "Haemophilia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hae-sba-head",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Bleeding emergencies",
+   "stem": "A 9-year-old boy with severe haemophilia A falls off his bicycle and hits his head. He is alert, with a small graze and no vomiting. His mother has his usual factor VIII at home and telephones for advice.",
+   "task": "What should she be told to do first?",
+   "options": [
+    {
+     "t": "Give his factor VIII, then go to the emergency department",
+     "role": "key",
+     "rows": [
+      21,
+      20
+     ]
+    },
+    {
+     "t": "Watch him at home and call back if he starts to vomit",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "A head injury in haemophilia needs emergency hospital care."
+    },
+    {
+     "t": "Give his factor VIII, then watch him closely at home",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "A head injury also needs emergency hospital care."
+    },
+    {
+     "t": "Wait for a brain scan before giving any treatment",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Bleeding should, if possible, be treated straight away before going to hospital."
+    },
+    {
+     "t": "Bring him in without treatment, as he looks well",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Treatment should be given straight away, before he travels."
+    }
+   ],
+   "idea": "After a head injury in haemophilia, treat with the usual medicine if possible and then go straight to the emergency department."
+  },
+  {
+   "id": "hae-sba-pain",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Living with haemophilia",
+   "stem": "A 27-year-old man with moderate haemophilia B has knee pain from long-standing joint damage. There is no new swelling. From a supermarket he has bought ibuprofen, paracetamol, cetirizine, senna and vitamin D tablets, and he takes them all.",
+   "task": "Which should he be advised to stop?",
+   "options": [
+    {
+     "t": "Ibuprofen",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "It is aspirin and other NSAIDs that people with haemophilia should not take."
+    },
+    {
+     "t": "Cetirizine",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "It is aspirin and other NSAIDs that people with haemophilia should not take."
+    },
+    {
+     "t": "Senna",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "It is aspirin and other NSAIDs that people with haemophilia should not take."
+    },
+    {
+     "t": "Vitamin D",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "It is aspirin and other NSAIDs that people with haemophilia should not take."
+    }
+   ],
+   "idea": "People with haemophilia should not take aspirin, ibuprofen or other NSAIDs."
+  }
+ ]
+}

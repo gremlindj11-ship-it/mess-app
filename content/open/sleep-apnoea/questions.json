@@ -1,0 +1,62 @@
+{
+ "topic": "Sleep apnoea",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "osa-sba-cpap",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 49-year-old man has severe obstructive sleep apnoea on a home sleep study. He is very sleepy by day. His body mass index is 36 kg/m² and his blood pressure is 152/94 mmHg. He has started a weight-loss programme. His tonsils are small.",
+   "task": "What is the most appropriate treatment to start now?",
+   "options": [
+    {
+     "t": "Continuous positive airway pressure",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Mandibular advancement device",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      24
+     ],
+     "why": "This is typically for mild to moderate disease or people who cannot tolerate CPAP."
+    },
+    {
+     "t": "Weight loss with no other treatment",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      24
+     ],
+     "why": "Lifestyle measures alone may be enough in mild disease; his is severe."
+    },
+    {
+     "t": "Hypoglossal nerve stimulation",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      24
+     ],
+     "why": "This suits people who cannot tolerate CPAP and are not markedly obese."
+    },
+    {
+     "t": "Oxygen by nasal tube overnight",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "CPAP is first line, because it splints his airway open."
+    }
+   ],
+   "idea": "First-line therapy for obstructive sleep apnoea is CPAP."
+  }
+ ]
+}

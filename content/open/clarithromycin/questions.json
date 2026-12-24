@@ -1,0 +1,107 @@
+{
+ "topic": "Clarithromycin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "clari-sba-azithro",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 72-year-old man takes rivaroxaban for atrial fibrillation. He is given clarithromycin for a chest infection. Five days later he has nosebleeds and dark stools. His kidney function has not changed.",
+   "task": "Which effect of clarithromycin best explains the bleeding?",
+   "options": [
+    {
+     "t": "It inhibits CYP3A4 and P-glycoprotein",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "It induces CYP3A4 in the liver",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Clarithromycin inhibits this enzyme; it does not induce it."
+    },
+    {
+     "t": "It blocks vitamin K recycling",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "The interaction is a raised blood level of rivaroxaban."
+    },
+    {
+     "t": "It blocks platelet ADP receptors",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Clarithromycin acts on the enzyme and transporter that handle rivaroxaban."
+    },
+    {
+     "t": "It suppresses platelet production",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "The interaction is a raised level of rivaroxaban."
+    }
+   ],
+   "idea": "Erythromycin and clarithromycin inhibit CYP3A4 and P-glycoprotein, which can raise the peak blood concentration of rivaroxaban."
+  },
+  {
+   "id": "clari-sba-mg",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and advice",
+   "stem": "A 44-year-old woman with myasthenia gravis, stable for two years on pyridostigmine, is given clarithromycin for cellulitis of the leg. Three days later the leg is much better, but she has drooping eyelids, double vision and arm weakness that worsens through the day. She has no sweating, diarrhoea or drooling, and has not changed her pyridostigmine dose.",
+   "task": "What is the most likely cause of her new symptoms?",
+   "options": [
+    {
+     "t": "Worsening of myasthenia by clarithromycin",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Cholinergic crisis from pyridostigmine",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "She has not changed the dose and has no sweating, diarrhoea or drooling."
+    },
+    {
+     "t": "Spread of infection to the brain",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Her infection is improving, and clarithromycin can worsen the myasthenia she already has."
+    },
+    {
+     "t": "Botulism from a wound infection",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Her wound is improving, and she has known myasthenia that clarithromycin can worsen."
+    },
+    {
+     "t": "Stroke affecting the brainstem",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Clarithromycin can worsen the myasthenia she already has, and this fits the timing."
+    }
+   ],
+   "idea": "Clarithromycin can make the symptoms of myasthenia gravis worse."
+  }
+ ]
+}

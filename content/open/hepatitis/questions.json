@@ -1,0 +1,97 @@
+{
+ "topic": "Hepatitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hepa-data-hbeag",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Hepatitis B blood tests",
+   "stem": "A 38-year-old man has had chronic hepatitis B since childhood and is well. His partner is about to be vaccinated. He asks how easily he could pass the virus on.",
+   "task": "Which of his results points most strongly to high infectivity?",
+   "options": [
+    {
+     "t": "Hepatitis B e antigen",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Hepatitis B surface antigen",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      24
+     ],
+     "why": "This marks acute or chronic infection. In a carrier, it is the e antigen that points to greater infectivity."
+    },
+    {
+     "t": "Antibody to surface antigen",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This is seen after vaccination, recovery or loss of the surface antigen. His is negative."
+    },
+    {
+     "t": "IgM antibody to core antigen",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      29
+     ],
+     "why": "This falls during recovery from acute infection. His is negative and does not measure infectivity."
+    },
+    {
+     "t": "Antibody to hepatitis delta",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This would show past exposure to hepatitis D. His is negative."
+    }
+   ],
+   "idea": "Hepatitis B e antigen in the serum of someone who carries the surface antigen indicates frequent viral replication and greater infectivity.",
+   "data": [
+    {
+     "test": "Hepatitis B surface antigen (HBsAg)",
+     "value": "Positive",
+     "unit": "",
+     "normal": "",
+     "flag": ""
+    },
+    {
+     "test": "Hepatitis B e antigen (HBeAg)",
+     "value": "Positive",
+     "unit": "",
+     "normal": "",
+     "flag": ""
+    },
+    {
+     "test": "Antibody to surface antigen (anti-HBs)",
+     "value": "Negative",
+     "unit": "",
+     "normal": "",
+     "flag": ""
+    },
+    {
+     "test": "IgM antibody to core antigen (IgM anti-HBc)",
+     "value": "Negative",
+     "unit": "",
+     "normal": "",
+     "flag": ""
+    },
+    {
+     "test": "Antibody to hepatitis delta (anti-HDV)",
+     "value": "Negative",
+     "unit": "",
+     "normal": "",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 38-year-old man has had chronic hepatitis B since childhood and is well. His partner is about to be vaccinated. He asks how easily he could pass the virus on. RESULTS: Hepatitis B surface antigen (HBsAg) Positive; Hepatitis B e antigen (HBeAg) Positive; Antibody to surface antigen (anti-HBs) Negative; IgM antibody to core antigen (IgM anti-HBc) Negative; Antibody to hepatitis delta (anti-HDV) Negative."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "topic": "Melanoma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mela-sba-colitis",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it has spread",
+   "stem": "A 58-year-old woman finished ipilimumab and nivolumab for advanced melanoma four months ago. For five days she has had cramping abdominal pain and loose, bloody stools eight times a day. Stool cultures are negative. She has not travelled, and nobody at home is unwell.",
+   "task": "Which cause must be considered first?",
+   "options": [
+    {
+     "t": "Immune-related colitis",
+     "role": "key",
+     "rows": [
+      45,
+      44
+     ]
+    },
+    {
+     "t": "Ischaemic colitis",
+     "role": "elsewhere",
+     "rows": [
+      45
+     ],
+     "why": "Her recent checkpoint inhibitors make immune-related colitis more likely, and it needs prompt treatment."
+    },
+    {
+     "t": "Ulcerative colitis",
+     "role": "elsewhere",
+     "rows": [
+      45
+     ],
+     "why": "Drug-related inflammation must be considered first after checkpoint inhibitors."
+    },
+    {
+     "t": "Bacterial gastroenteritis",
+     "role": "elsewhere",
+     "rows": [
+      45
+     ],
+     "why": "Her stool cultures are negative and nobody else is unwell."
+    },
+    {
+     "t": "Adrenal insufficiency",
+     "role": "elsewhere",
+     "rows": [
+      47,
+      45
+     ],
+     "why": "This is a late side effect, but it does not cause bloody stools."
+    }
+   ],
+   "idea": "Checkpoint inhibitors used in melanoma can inflame any organ, commonly the gut, and side effects may appear months after treatment stops."
+  }
+ ]
+}

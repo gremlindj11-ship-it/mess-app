@@ -1,0 +1,97 @@
+{
+ "topic": "Leukaemia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "leuk-data-lymphocytes",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How chronic leukaemia presents",
+   "stem": "A 72-year-old man has a full blood count as part of a yearly blood pressure check. He feels well and has had no recent infection. Examination is normal. The blood film shows many small mature lymphocytes and no blasts. The count was similar four months ago.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Chronic lymphocytic leukaemia",
+     "role": "key",
+     "rows": [
+      19,
+      4
+     ]
+    },
+    {
+     "t": "Acute lymphoblastic leukaemia",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      15
+     ],
+     "why": "This usually develops quickly, with symptoms such as tiredness, bruising and infections over a few weeks. He is well."
+    },
+    {
+     "t": "Acute myeloid leukaemia",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Most people have symptoms of bone marrow failure, with low counts or circulating blasts. He has none of these."
+    },
+    {
+     "t": "Reactive white cell rise",
+     "role": "elsewhere",
+     "rows": [
+      46
+     ],
+     "why": "This is the commonest reason for a raised white cell count. He has no infection and the count has stayed high for months."
+    },
+    {
+     "t": "Lymphoblastic lymphoma",
+     "role": "elsewhere",
+     "rows": [
+      47
+     ],
+     "why": "This is only in the lymph nodes, often as a mass in the chest. His abnormality is in the blood."
+    }
+   ],
+   "idea": "Chronic lymphocytic leukaemia is often diagnosed during routine medical visits, when a full blood count shows a high lymphocyte count.",
+   "data": [
+    {
+     "test": "White cell count",
+     "value": "48.2",
+     "unit": "×10⁹/L",
+     "normal": "4.0–11.0",
+     "flag": "high"
+    },
+    {
+     "test": "Lymphocytes",
+     "value": "41.6",
+     "unit": "×10⁹/L",
+     "normal": "1.0–3.0",
+     "flag": "high"
+    },
+    {
+     "test": "Neutrophils",
+     "value": "4.9",
+     "unit": "×10⁹/L",
+     "normal": "1.80–7.50",
+     "flag": ""
+    },
+    {
+     "test": "Haemoglobin",
+     "value": "141",
+     "unit": "g/L",
+     "normal": "130–165",
+     "flag": ""
+    },
+    {
+     "test": "Platelets",
+     "value": "214",
+     "unit": "×10⁹/L",
+     "normal": "150–450",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 72-year-old man has a full blood count as part of a yearly blood pressure check. He feels well and has had no recent infection. Examination is normal. The blood film shows many small mature lymphocytes and no blasts. The count was similar four months ago. RESULTS: White cell count 48.2 ×10⁹/L (normal 4.0–11.0); Lymphocytes 41.6 ×10⁹/L (normal 1.0–3.0); Neutrophils 4.9 ×10⁹/L (normal 1.80–7.50); Haemoglobin 141 g/L (normal 130–165); Platelets 214 ×10⁹/L (normal 150–450)."
+  }
+ ]
+}

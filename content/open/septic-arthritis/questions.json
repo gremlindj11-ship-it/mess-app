@@ -1,0 +1,63 @@
+{
+ "topic": "Septic arthritis",
+ "writer": "claude",
+ "written": "2026-12-14",
+ "questions": [
+  {
+   "id": "sa-sba-crystals",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "A hot, painful joint",
+   "stem": "A 69-year-old man with known gout has had a hot, swollen knee and shaking chills since yesterday. His temperature is 38.8°C. Joint fluid is cloudy, with a very high white cell count and urate crystals. No bacteria are seen on Gram stain, and culture results are awaited.",
+   "task": "What is the most appropriate management now?",
+   "options": [
+    {
+     "t": "Treat as septic arthritis",
+     "role": "key",
+     "rows": [
+      22,
+      21,
+      17
+     ]
+    },
+    {
+     "t": "Treat as acute gout only",
+     "role": "do not",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "Crystals do not rule out septic arthritis, and untreated infection can destroy the joint."
+    },
+    {
+     "t": "Wait for the culture results",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "Empirical treatment is needed to avoid joint destruction when both conditions may be present."
+    },
+    {
+     "t": "Repeat the blood CRP tomorrow",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      22
+     ],
+     "why": "No blood test can confirm or exclude septic arthritis, and waiting risks joint damage."
+    },
+    {
+     "t": "Inject a steroid into the joint",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "Crystals do not rule out infection, so it should be treated as septic arthritis."
+    }
+   ],
+   "idea": "Crystals in the joint fluid do not rule out septic arthritis, so suspected coexisting infection needs empirical treatment."
+  }
+ ]
+}

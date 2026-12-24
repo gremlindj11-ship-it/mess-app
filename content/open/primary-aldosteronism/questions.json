@@ -1,0 +1,97 @@
+{
+ "topic": "Primary aldosteronism",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "prim-data-alkalosis",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why it is worth finding",
+   "stem": "A 41-year-old man has had high blood pressure for two years despite taking amlodipine. He has muscle cramps and no vomiting. He takes no diuretics. His blood pressure is 176/104. His aldosterone is high and his renin is suppressed.",
+   "task": "What best explains his bicarbonate result?",
+   "options": [
+    {
+     "t": "Hydrogen ions lost in the urine",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Sodium and water kept by the kidney",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This helps to raise his blood pressure. It is not why the bicarbonate is high."
+    },
+    {
+     "t": "Renin kept low by the aldosterone",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      29
+     ],
+     "why": "Suppressed renin is a hallmark of the condition. It is not why the bicarbonate is high."
+    },
+    {
+     "t": "Renin raised by his amlodipine",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This medicine may cause a false negative ratio by raising renin. It is not why the bicarbonate is high."
+    },
+    {
+     "t": "A lump that makes no hormone",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      3
+     ],
+     "why": "CT cannot always tell such a lump from a hormone-producing one. His high aldosterone shows that the hormone is in excess."
+    }
+   ],
+   "idea": "Aldosterone increases loss of potassium, and of hydrogen ions in the urine, which causes metabolic alkalosis.",
+   "data": [
+    {
+     "test": "pH (venous)",
+     "value": "7.49",
+     "unit": "",
+     "normal": "7.35–7.45",
+     "flag": "high"
+    },
+    {
+     "test": "Bicarbonate",
+     "value": "35",
+     "unit": "mmol/L",
+     "normal": "22–26",
+     "flag": "high"
+    },
+    {
+     "test": "Potassium",
+     "value": "2.7",
+     "unit": "mmol/L",
+     "normal": "3.5–5.3",
+     "flag": "low"
+    },
+    {
+     "test": "Sodium",
+     "value": "145",
+     "unit": "mmol/L",
+     "normal": "133–146",
+     "flag": ""
+    },
+    {
+     "test": "Creatinine",
+     "value": "82",
+     "unit": "µmol/L",
+     "normal": "62–106",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 41-year-old man has had high blood pressure for two years despite taking amlodipine. He has muscle cramps and no vomiting. He takes no diuretics. His blood pressure is 176/104. His aldosterone is high and his renin is suppressed. RESULTS: pH (venous) 7.49 (normal 7.35–7.45); Bicarbonate 35 mmol/L (normal 22–26); Potassium 2.7 mmol/L (normal 3.5–5.3); Sodium 145 mmol/L (normal 133–146); Creatinine 82 µmol/L (normal 62–106)."
+  }
+ ]
+}

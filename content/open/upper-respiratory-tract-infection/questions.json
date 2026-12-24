@@ -1,0 +1,113 @@
+{
+ "topic": "Upper respiratory tract infection",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "urti-sba-airway",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Danger signs and complications",
+   "stem": "A 44-year-old man has had a severe sore throat for a day and can no longer swallow. He is sitting forward and drooling, with a muffled voice and a harsh noise on breathing in. Temperature is 39.2 °C. His tonsils look almost normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency airway assessment in hospital",
+     "role": "key",
+     "rows": [
+      16,
+      15
+     ]
+    },
+    {
+     "t": "Look at his throat with a tongue depressor",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "Drooling and trouble swallowing need emergency care first."
+    },
+    {
+     "t": "Oral antibiotics with a review tomorrow",
+     "role": "do not",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "He cannot swallow tablets, and his airway may be at risk."
+    },
+    {
+     "t": "X-ray of the neck before moving him",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "He needs emergency care now, not a scan first."
+    },
+    {
+     "t": "Intravenous antibiotics in a side room",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "His drooling needs emergency airway assessment first."
+    }
+   ],
+   "idea": "Difficulty breathing, inability to swallow, drooling or stridor with a sore throat needs emergency care."
+  },
+  {
+   "id": "urti-sba-why",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Few tests needed",
+   "stem": "A 26-year-old man has a CT scan of his head after falling off his bike. There is no fracture or bleeding, but the lining of his sinuses is thick and the sinuses look opaque. He has had a runny nose, sneezing and a sore throat for three days. He has no fever or facial pain.",
+   "task": "What is the best interpretation of the sinus finding?",
+   "options": [
+    {
+     "t": "Expected with a common cold",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Acute bacterial sinusitis",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      19
+     ],
+     "why": "Most people with a cold have opaque sinuses, and he has no fever or facial pain."
+    },
+    {
+     "t": "Blood from a skull fracture",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "The scan shows no fracture."
+    },
+    {
+     "t": "Fungal sinus infection",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Opaque sinuses are found in most people with a cold."
+    },
+    {
+     "t": "A tumour of the sinuses",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Opaque sinuses are found in most people with a cold."
+    }
+   ],
+   "idea": "Most people with a common cold have opaque sinuses, so imaging is not part of diagnosing uncomplicated sinusitis."
+  }
+ ]
+}

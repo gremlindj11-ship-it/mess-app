@@ -1,0 +1,109 @@
+{
+ "topic": "Polycystic kidney disease",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "pkd-sba-nsaid",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Pain and infection",
+   "stem": "A 47-year-old man with autosomal dominant polycystic kidney disease has a dull ache in his right side. He takes ramipril. His eGFR is 42 mL/min and has been stable. He has no fever, his urine is clear of infection, and an ultrasound scan shows no stone. He has no allergies and has not tried a painkiller.",
+   "task": "What is the most appropriate first painkiller?",
+   "options": [
+    {
+     "t": "Paracetamol",
+     "role": "key",
+     "rows": [
+      21,
+      20
+     ]
+    },
+    {
+     "t": "Ibuprofen",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "NSAIDs are usually avoided because they could disrupt kidney function."
+    },
+    {
+     "t": "Diclofenac",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "NSAIDs are usually avoided because they could disrupt kidney function."
+    },
+    {
+     "t": "Naproxen",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "NSAIDs are usually avoided because they could disrupt kidney function."
+    },
+    {
+     "t": "Codeine",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Paracetamol is the painkiller to try first."
+    }
+   ],
+   "idea": "In ADPKD, paracetamol is the painkiller to try first, and NSAIDs are usually avoided."
+  },
+  {
+   "id": "pkd-sba-cyst",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Pain and infection",
+   "stem": "A 52-year-old woman with autosomal dominant polycystic kidney disease has fever and pain in her left side. She has had two weeks of intravenous antibiotics, chosen from culture results, but the fever continues. CT shows no stone or blockage, and one inflamed cyst in the left kidney. Her blood pressure is stable.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Drain the infected cyst",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Change to tablets of the same antibiotic",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "The drug is not getting into the cyst, and tablets won't change that."
+    },
+    {
+     "t": "Start tolvaptan to shrink the cyst",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      23
+     ],
+     "why": "This slows cyst growth and does not treat infection."
+    },
+    {
+     "t": "Place a stent in the left ureter",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "There is no blockage for a stent to relieve."
+    },
+    {
+     "t": "Remove both of her kidneys",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This is far more than one infected cyst needs."
+    }
+   ],
+   "idea": "Infected cysts in ADPKD are harder to cure because antibiotics penetrate them poorly, and may need to be drained if infection persists."
+  }
+ ]
+}

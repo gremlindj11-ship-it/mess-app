@@ -1,0 +1,57 @@
+{
+ "topic": "Dexamethasone",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "dexa-sba-tumour",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 59-year-old man has taken dexamethasone for swelling around brain metastases for ten weeks. He now struggles to rise from a chair and climb stairs. His arms and legs are weak near the shoulders and hips. Sensation, reflexes, bladder function and creatine kinase are normal, and he has no pain.",
+   "task": "What is the most likely cause of his weakness?",
+   "options": [
+    {
+     "t": "Steroid myopathy",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Polymyositis",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "His creatine kinase is normal."
+    },
+    {
+     "t": "Spinal cord compression",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "His sensation, reflexes and bladder function are normal, and his arms are weak too."
+    },
+    {
+     "t": "Guillain-Barré syndrome",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "His reflexes are normal and the weakness is near the shoulders and hips."
+    },
+    {
+     "t": "Growth of the metastases",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Weakness near the shoulders and hips after weeks of dexamethasone fits a drug effect."
+    }
+   ],
+   "idea": "Dexamethasone toxicity includes myopathy, and rises with cumulative dose and duration."
+  }
+ ]
+}

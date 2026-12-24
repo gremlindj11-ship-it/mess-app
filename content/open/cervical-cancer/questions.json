@@ -1,0 +1,331 @@
+{
+ "topic": "Cervical cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cervical-sba-locallyadvanced",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Beyond the cervix",
+   "stem": "A 48-year-old woman has squamous cell carcinoma of the cervix. MRI shows that it has spread into the parametrium on both sides and reaches the pelvic side wall. PET-CT shows no distant metastases. She is fit and has normal kidney function.",
+   "task": "What is the standard treatment for her?",
+   "options": [
+    {
+     "t": "Cisplatin-based chemoradiotherapy, then brachytherapy",
+     "role": "key",
+     "rows": [
+      45,
+      46
+     ]
+    },
+    {
+     "t": "Radical hysterectomy with pelvic lymph node dissection",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      45
+     ],
+     "why": "This is suitable for early-stage disease; hers is locally advanced."
+    },
+    {
+     "t": "Radical trachelectomy with pelvic lymph node assessment",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      45
+     ],
+     "why": "This is a fertility-sparing option for highly selected patients, not for locally advanced disease."
+    },
+    {
+     "t": "Immunotherapy with a targeted medicine",
+     "role": "elsewhere",
+     "rows": [
+      50,
+      45
+     ],
+     "why": "This may be used for advanced or recurrent disease, to slow it rather than cure it."
+    },
+    {
+     "t": "Pelvic radiotherapy without chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      46,
+      45
+     ],
+     "why": "Adding cisplatin-based chemotherapy improved survival, and she is fit for it."
+    }
+   ],
+   "idea": "The standard treatment for locally advanced cervical cancer is concurrent chemoradiotherapy, followed by a brachytherapy boost."
+  },
+  {
+   "id": "cervical-sba-fertility",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Early disease",
+   "stem": "A 31-year-old woman with a small, early-stage squamous cell carcinoma of the cervix hopes to have children. During a planned fertility-sparing operation, a sentinel lymph node is found to contain cancer.",
+   "task": "Which treatment does this finding make necessary?",
+   "options": [
+    {
+     "t": "Chemoradiation",
+     "role": "key",
+     "rows": [
+      43
+     ]
+    },
+    {
+     "t": "Cone resection",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      43
+     ],
+     "why": "This can spare fertility in highly selected patients, but not when lymph nodes are involved."
+    },
+    {
+     "t": "Trachelectomy",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      43
+     ],
+     "why": "This leaves the womb in place, which lymph node metastases rule out."
+    },
+    {
+     "t": "Immunotherapy",
+     "role": "elsewhere",
+     "rows": [
+      50,
+      43
+     ],
+     "why": "This may be used for advanced or recurrent disease."
+    },
+    {
+     "t": "Surveillance",
+     "role": "do not",
+     "rows": [
+      47,
+      43
+     ],
+     "why": "Positive lymph nodes mean a high risk of relapse, so she needs more treatment."
+    }
+   ],
+   "idea": "In early cervical cancer, hidden lymph node metastases rule out keeping the uterus, because chemoradiation is needed."
+  },
+  {
+   "id": "cervical-sba-bleeding",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Bleeding that is new",
+   "stem": "A 42-year-old woman with known fibroids has always had heavy periods. For two months she has also bled after sex. Her last cervical screening, four years ago, found no HPV. She was never vaccinated.",
+   "task": "What is the most appropriate next step in primary care?",
+   "options": [
+    {
+     "t": "Speculum examination of the cervix",
+     "role": "key",
+     "rows": [
+      31,
+      30,
+      27
+     ]
+    },
+    {
+     "t": "Reassurance that fibroids are the cause",
+     "role": "do not",
+     "rows": [
+      30,
+      29
+     ],
+     "why": "Fibroids can cause similar symptoms, but hers have changed and need checking."
+    },
+    {
+     "t": "Cervical screening at the next invitation",
+     "role": "do not",
+     "rows": [
+      23,
+      30
+     ],
+     "why": "Screening looks for cell changes before cancer; she has a new symptom that needs examination now."
+    },
+    {
+     "t": "HPV vaccination and routine review",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      30
+     ],
+     "why": "The vaccine helps prevent infection; it does not explain or assess new bleeding."
+    },
+    {
+     "t": "Medicine to make her periods lighter",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      27
+     ],
+     "why": "This may help heavy periods, but the cause of the new bleeding has not been assessed."
+    }
+   ],
+   "idea": "People with fibroids who have symptoms like those of cervical cancer should be checked by a GP if the symptoms change."
+  },
+  {
+   "id": "cervical-sba-e7",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "From cells to cancer",
+   "stem": "A 37-year-old woman has cervical cancer caused by high-risk HPV. Molecular tests on the tumour show that the retinoblastoma protein is functionally inactive, although its gene is normal.",
+   "task": "Which protein is most directly responsible?",
+   "options": [
+    {
+     "t": "E7",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "E2F",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This is a transcription factor in the host cell that becomes active when pRb is inhibited; it is not a viral protein."
+    },
+    {
+     "t": "E6",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "This viral protein inactivates p53."
+    },
+    {
+     "t": "p53",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "This is a host protein, and is inactivated by E6."
+    },
+    {
+     "t": "Telomerase",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This is a host enzyme; the protein that inhibits pRb in HPV-related cancer is E7."
+    }
+   ],
+   "idea": "The viral protein E7 inhibits pRb, which activates E2F and promotes the move from G1 to S phase."
+  },
+  {
+   "id": "cervical-sba-avoidboth",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Early disease",
+   "stem": "A 45-year-old woman has early-stage cervical cancer. The team reviews her cone specimen and scans. They expect that she would need radiotherapy after a hysterectomy. She has completed her family and is fit for any treatment.",
+   "task": "Why would chemoradiation with brachytherapy be preferred to surgery?",
+   "options": [
+    {
+     "t": "It avoids the combined harms of two treatments",
+     "role": "key",
+     "rows": [
+      49
+     ]
+    },
+    {
+     "t": "It preserves her ability to become pregnant",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      49
+     ],
+     "why": "An operation that leaves the womb can do this; she has completed her family."
+    },
+    {
+     "t": "It has no long-term effect on the bowel",
+     "role": "elsewhere",
+     "rows": [
+      53,
+      49
+     ],
+     "why": "Pelvic radiotherapy or brachytherapy causes long-term gastrointestinal symptoms."
+    },
+    {
+     "t": "It is the only curative option in early disease",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      49
+     ],
+     "why": "Surgery first is the mainstay of treatment for early-stage disease."
+    },
+    {
+     "t": "It removes the lymph nodes for examination",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      49
+     ],
+     "why": "Lymph node dissection is part of surgery, not radiotherapy."
+    }
+   ],
+   "idea": "When radiotherapy is likely to be needed after surgery, chemoradiation with brachytherapy should be preferred, to avoid combined harms."
+  },
+  {
+   "id": "cervical-sba-negative",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What a screening result means",
+   "stem": "A 36-year-old woman has no symptoms. Her cervical screening sample is adequate and HPV is not found. Six years ago she had abnormal cervical cells, which were treated. Her tests since then have been normal.",
+   "task": "How should this result be explained to her?",
+   "options": [
+    {
+     "t": "Very low risk; no further cell tests are needed",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Very low risk; a colposcopy is needed to confirm it",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "Colposcopy may follow when HPV is found with abnormal cells."
+    },
+    {
+     "t": "Unclear risk; cytology is needed on this sample",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "No further tests for cell changes are needed when HPV is not found."
+    },
+    {
+     "t": "Raised risk; past changes outweigh this result",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "The result is reassuring even if there have been cell changes in the past."
+    },
+    {
+     "t": "No risk; she can stop attending for screening",
+     "role": "do not",
+     "rows": [
+      21,
+      24
+     ],
+     "why": "The risk is very low rather than absent, so screening should continue."
+    }
+   ],
+   "idea": "If HPV is not found, the risk of cervical cancer is very low, and no further tests for abnormal cell changes are needed."
+  }
+ ]
+}

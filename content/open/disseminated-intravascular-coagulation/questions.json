@@ -1,0 +1,98 @@
+{
+ "topic": "Disseminated intravascular coagulation",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "dic-data-ttp",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The blood test pattern",
+   "stem": "A 36-year-old woman has had two days of fever, confusion and small purple spots on her legs. Sepsis with disseminated intravascular coagulation was suspected on arrival, and antibiotics were started. Her blood film shows broken red cells. These results have just come back.",
+   "task": "Which treatment is most important now?",
+   "options": [
+    {
+     "t": "Plasma exchange",
+     "role": "key",
+     "rows": [
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "t": "Platelet transfusion",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "This is advised for DIC with major bleeding, but it is contraindicated in thrombotic microangiopathy such as TTP."
+    },
+    {
+     "t": "Therapeutic heparin",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is for DIC in which thrombosis is the main feature. A very low ADAMTS13 points to TTP, not DIC."
+    },
+    {
+     "t": "Tranexamic acid",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This may be used early in DIC after trauma or childbirth. A very low ADAMTS13 points to TTP, not DIC."
+    },
+    {
+     "t": "Antibiotics alone",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      24
+     ],
+     "why": "Treating the infection is the focus in DIC due to sepsis. TTP needs plasma exchange early."
+    }
+   ],
+   "idea": "TTP is often first diagnosed as DIC in patients with sepsis. A markedly decreased ADAMTS13 separates them, and early plasma exchange is extremely important in TTP.",
+   "data": [
+    {
+     "test": "Haemoglobin",
+     "value": "78",
+     "unit": "g/L",
+     "normal": "115–165",
+     "flag": "low"
+    },
+    {
+     "test": "Platelets",
+     "value": "14",
+     "unit": "×10⁹/L",
+     "normal": "150–450",
+     "flag": "low"
+    },
+    {
+     "test": "Prothrombin time",
+     "value": "12",
+     "unit": "seconds",
+     "normal": "9–14",
+     "flag": ""
+    },
+    {
+     "test": "Fibrinogen",
+     "value": "3.2",
+     "unit": "g/L",
+     "normal": "1.7–4.2",
+     "flag": ""
+    },
+    {
+     "test": "ADAMTS13 activity",
+     "value": "markedly decreased",
+     "unit": "",
+     "normal": "",
+     "flag": "very low"
+    }
+   ],
+   "checker_text": "A 36-year-old woman has had two days of fever, confusion and small purple spots on her legs. Sepsis with disseminated intravascular coagulation was suspected on arrival, and antibiotics were started. Her blood film shows broken red cells. These results have just come back. RESULTS: Haemoglobin 78 g/L (normal 115–165); Platelets 14 ×10⁹/L (normal 150–450); Prothrombin time 12 seconds (normal 9–14); Fibrinogen 3.2 g/L (normal 1.7–4.2); ADAMTS13 activity markedly decreased (very low)."
+  }
+ ]
+}

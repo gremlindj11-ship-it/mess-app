@@ -1,0 +1,114 @@
+{
+ "topic": "Blepharitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bleph-sba-second",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 52-year-old man has anterior blepharitis. He has used warm compresses, massage and lid cleaning every day for 3 months, with good technique, but the lids are still sore and crusted. Vision is normal. There is no eye pain, and there are no blisters or lid lumps. He has no allergies.",
+   "task": "What is the most appropriate treatment to add?",
+   "options": [
+    {
+     "t": "Antibiotic ointment to the eyelids",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Antibiotic tablets taken by mouth",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "These may be used when blepharitis has caused other problems, such as a cyst; he has no lump."
+    },
+    {
+     "t": "Aciclovir ointment to the eye",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "He has no blisters or eye pain; an antibiotic is the usual next step when cleaning fails."
+    },
+    {
+     "t": "Cromoglicate drops to the eye",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "When lid cleaning has not worked, an antibiotic cream or ointment may be suggested."
+    },
+    {
+     "t": "Incision and drainage of the lid",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      22
+     ],
+     "why": "He has no lid lump, such as a chalazion."
+    }
+   ],
+   "idea": "If blepharitis does not clear up after regular eyelid cleaning, a GP might suggest an antibiotic cream or ointment on the eyelid."
+  },
+  {
+   "id": "bleph-sba-redflag",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Symptoms",
+   "stem": "A 60-year-old woman with long-standing blepharitis cleans her lids daily. Since yesterday her right eye has been painful and very red, and the vision in that eye is blurred. The left eye is unchanged.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Arrange urgent assessment of the eye",
+     "role": "key",
+     "rows": [
+      16,
+      28
+     ]
+    },
+    {
+     "t": "Arrange a routine optician review",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      28
+     ],
+     "why": "Pain, redness and blurred vision need urgent assessment."
+    },
+    {
+     "t": "Start antibiotic ointment to the lid margins",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      16
+     ],
+     "why": "This suits blepharitis that has not cleared with cleaning; it does not explain a painful eye with blurred vision."
+    },
+    {
+     "t": "Start steroid drops from the GP",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      28
+     ],
+     "why": "Eye pain and blurred vision can mean a more serious problem, which needs assessing first."
+    },
+    {
+     "t": "Start lubricating drops for dry eye",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      28
+     ],
+     "why": "Eye pain, blurred vision and a very red eye can mean a more serious problem."
+    }
+   ],
+   "idea": "In someone with blepharitis, eye pain, changes to vision or very red eyes can be signs of a more serious eye problem."
+  }
+ ]
+}

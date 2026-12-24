@@ -1,0 +1,58 @@
+{
+ "topic": "Meningitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mening-sba-norash",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Lumbar puncture",
+   "stem": "A 19-year-old university student has a severe headache, fever, vomiting, photophobia and neck stiffness. She is alert, has no rash and has no focal neurological signs. She has had blood cultures and her first dose of antibiotic.",
+   "task": "Which test is most likely to confirm meningitis and identify the cause?",
+   "options": [
+    {
+     "t": "Cerebrospinal fluid Gram stain and culture",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "CT scan of the head with contrast",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "The gold standard is Gram stain and culture of cerebrospinal fluid."
+    },
+    {
+     "t": "C-reactive protein and white cell count",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "It is culture of cerebrospinal fluid that identifies the bacterium."
+    },
+    {
+     "t": "Throat swab for bacterial culture",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      9
+     ],
+     "why": "Many healthy people carry these bacteria, so a growth does not confirm meningitis."
+    },
+    {
+     "t": "Electroencephalogram",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "The test that confirms it and finds the cause is on cerebrospinal fluid."
+    }
+   ],
+   "idea": "The traditional gold standard for confirming meningitis and identifying the bacterium is Gram staining and culture of cerebrospinal fluid."
+  }
+ ]
+}

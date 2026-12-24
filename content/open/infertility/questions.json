@@ -1,0 +1,61 @@
+{
+ "topic": "Infertility",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "infert-sba-tubal",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Check the tubes",
+   "stem": "A 30-year-old woman has been trying to conceive for 18 months. She was treated for pelvic inflammatory disease twice in her early twenties. Her periods are regular, and a blood test shows that she is ovulating. Pelvic examination is normal. Her partner has a normal semen analysis.",
+   "task": "What is the most likely cause of the infertility?",
+   "options": [
+    {
+     "t": "Scarred fallopian tubes",
+     "role": "key",
+     "rows": [
+      6,
+      22
+     ]
+    },
+    {
+     "t": "Polycystic ovary syndrome (PMOS)",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      24
+     ],
+     "why": "Her periods are regular and a blood test shows that she is ovulating."
+    },
+    {
+     "t": "Early ovarian failure",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Her periods are regular and a blood test shows that she is ovulating."
+    },
+    {
+     "t": "Underactive thyroid gland",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      6
+     ],
+     "why": "Her periods are regular and she is ovulating; her past infections point to the tubes."
+    },
+    {
+     "t": "Unexplained infertility",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      6
+     ],
+     "why": "This means that no cause can be found; her past infections make tubal damage likely."
+    }
+   ],
+   "idea": "Pelvic inflammatory disease can damage and scar the fallopian tubes, making it virtually impossible for an egg to reach the womb."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "topic": "Budesonide",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bude-sba-ritonavir",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 44-year-old man with HIV has asthma and hay fever. Six weeks after starting a budesonide inhaler he has a rounder face and easy bruising. He also takes ritonavir-boosted antiretroviral treatment, cetirizine, montelukast, salbutamol as needed and ramipril.",
+   "task": "Which of his medicines is most likely to have interacted with budesonide?",
+   "options": [
+    {
+     "t": "Ritonavir",
+     "role": "key",
+     "rows": [
+      21,
+      16
+     ]
+    },
+    {
+     "t": "Cetirizine",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Other steroids, some oral antifungals and HIV antivirals are the ones that may not mix well."
+    },
+    {
+     "t": "Salbutamol",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      21
+     ],
+     "why": "A reliever has a different job from a preventer and is not a listed interaction."
+    },
+    {
+     "t": "Ramipril",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Other steroids, some oral antifungals and HIV antivirals are the ones that may not mix well."
+    },
+    {
+     "t": "Montelukast",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Other steroids, some oral antifungals and HIV antivirals are the ones that may not mix well."
+    }
+   ],
+   "idea": "Antiviral medicines for HIV, such as ritonavir or cobicistat, may not mix well with budesonide inhalers."
+  }
+ ]
+}

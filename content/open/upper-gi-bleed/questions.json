@@ -1,0 +1,195 @@
+{
+ "topic": "Upper GI bleed",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ugib-sba-aspirin",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Medicines at the start",
+   "stem": "A 72-year-old man had a coronary stent after a heart attack two years ago and takes aspirin. He passes black, tarry stools. Endoscopy shows a clean-based duodenal ulcer, and he is haemodynamically stable. His ward team asks what to do about his aspirin.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Continue the aspirin",
+     "role": "key",
+     "rows": [
+      40
+     ]
+    },
+    {
+     "t": "Stop the aspirin for good",
+     "role": "do not",
+     "rows": [
+      40
+     ],
+     "why": "This applies to primary prevention; he takes it for secondary prevention."
+    },
+    {
+     "t": "Swap it for clopidogrel",
+     "role": "elsewhere",
+     "rows": [
+      40
+     ],
+     "why": "Aspirin taken after a heart attack is continued."
+    },
+    {
+     "t": "Swap it for warfarin",
+     "role": "do not",
+     "rows": [
+      5,
+      41
+     ],
+     "why": "Anticoagulants are a risk factor, and warfarin is stopped in severe bleeding."
+    },
+    {
+     "t": "Stop it until the ulcer heals",
+     "role": "do not",
+     "rows": [
+      40
+     ],
+     "why": "Aspirin for secondary prevention is continued, not paused."
+    }
+   ],
+   "idea": "In confirmed upper gastrointestinal bleeding, aspirin should be stopped if taken for primary prevention but continued for secondary prevention."
+  },
+  {
+   "id": "ugib-sba-rebleed",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "First assessment and resuscitation",
+   "stem": "A 72-year-old man feels light-headed and has had one very dark stool. He takes naproxen. His haemoglobin is 86 g/L. Other blood tests show several changes from last month, but his creatinine is unchanged.",
+   "task": "Which result most supports bleeding from the upper gut?",
+   "options": [
+    {
+     "t": "A raised urea",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "A raised C-reactive protein",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "It is urea that is often raised in gastrointestinal bleeding."
+    },
+    {
+     "t": "A low folate",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "The blood test often raised by gastrointestinal bleeding is urea."
+    },
+    {
+     "t": "A raised bilirubin",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "It is urea, not bilirubin, that points to bleeding here."
+    },
+    {
+     "t": "A raised calcium",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "A raised urea is the result that supports bleeding."
+    }
+   ],
+   "idea": "Blood urea nitrogen is often raised in gastrointestinal bleeding."
+  },
+  {
+   "id": "ugib-data-urea",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Where it comes from and why",
+   "stem": "A 74-year-old woman has felt faint for two days, with black, sticky, foul-smelling stools. She takes ibuprofen for knee pain and started iron tablets last month. Her pulse is 108 and blood pressure 102/58. Her haemoglobin was 128 g/L last month.",
+   "task": "What best explains her black stools?",
+   "options": [
+    {
+     "t": "Bleeding from the stomach or duodenum",
+     "role": "key",
+     "rows": [
+      2,
+      10,
+      22
+     ]
+    },
+    {
+     "t": "The iron tablets she started last month",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      22
+     ],
+     "why": "Iron can make stools look like bleeding. It does not explain a falling haemoglobin with a raised urea."
+    },
+    {
+     "t": "Bleeding from a colonic diverticulum",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      10
+     ],
+     "why": "This is the most common cause of lower gastrointestinal bleeding. Black stools are a typical symptom of upper bleeding."
+    },
+    {
+     "t": "Bleeding from internal haemorrhoids",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      10
+     ],
+     "why": "This is a cause of lower gastrointestinal bleeding. Black stools are a typical symptom of upper bleeding."
+    },
+    {
+     "t": "Bleeding from a rectal ulcer",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      10
+     ],
+     "why": "This is a cause of lower gastrointestinal bleeding. Black stools are a typical symptom of upper bleeding."
+    }
+   ],
+   "idea": "Melaena is one of the most common symptoms of upper gastrointestinal bleeding, and blood urea is often raised in gastrointestinal bleeding.",
+   "data": [
+    {
+     "test": "Haemoglobin",
+     "value": "82",
+     "unit": "g/L",
+     "normal": "115–165",
+     "flag": "low"
+    },
+    {
+     "test": "Urea",
+     "value": "18.6",
+     "unit": "mmol/L",
+     "normal": "2.5–7.8",
+     "flag": "high"
+    },
+    {
+     "test": "Creatinine",
+     "value": "71",
+     "unit": "µmol/L",
+     "normal": "45–84",
+     "flag": ""
+    },
+    {
+     "test": "Platelets",
+     "value": "288",
+     "unit": "×10⁹/L",
+     "normal": "150–450",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 74-year-old woman has felt faint for two days, with black, sticky, foul-smelling stools. She takes ibuprofen for knee pain and started iron tablets last month. Her pulse is 108 and blood pressure 102/58. Her haemoglobin was 128 g/L last month. RESULTS: Haemoglobin 82 g/L (normal 115–165); Urea 18.6 mmol/L (normal 2.5–7.8); Creatinine 71 µmol/L (normal 45–84); Platelets 288 ×10⁹/L (normal 150–450)."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "topic": "Hyperkalaemia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hypk-data-next-ecg-change",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Emergency treatment",
+   "stem": "A 70-year-old man with kidney failure missed his last two dialysis sessions and feels weak. His first ECG showed tall, peaked T waves. Twenty minutes later the PR interval is longer and the P waves are flatter. He has not been treated yet.",
+   "task": "Which ECG change typically comes next?",
+   "options": [
+    {
+     "t": "Widening of the QRS complex",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "A sine-wave pattern",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is typically the final stage, after the QRS complex has widened."
+    },
+    {
+     "t": "Peaking of the T waves",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is typically the first change, and he has already had it."
+    },
+    {
+     "t": "Flattening of the P waves",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This comes with the longer PR interval, and he already has it."
+    },
+    {
+     "t": "A return to normal",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "The changes may be followed by bradyarrhythmias, ventricular fibrillation or asystole, and some patients get worse abruptly."
+    }
+   ],
+   "idea": "In hyperkalaemia, ECG changes typically run from peaked T waves to PR prolongation and P wave flattening, then QRS widening, and finally a sine-wave pattern.",
+   "data": [
+    {
+     "test": "Potassium",
+     "value": "7.8",
+     "unit": "mmol/L",
+     "normal": "3.5–5.3",
+     "flag": "very high"
+    },
+    {
+     "test": "Sodium",
+     "value": "136",
+     "unit": "mmol/L",
+     "normal": "133–146",
+     "flag": ""
+    },
+    {
+     "test": "Creatinine",
+     "value": "812",
+     "unit": "µmol/L",
+     "normal": "62–106",
+     "flag": "high"
+    },
+    {
+     "test": "Bicarbonate",
+     "value": "14",
+     "unit": "mmol/L",
+     "normal": "22–26",
+     "flag": "low"
+    }
+   ],
+   "checker_text": "A 70-year-old man with kidney failure missed his last two dialysis sessions and feels weak. His first ECG showed tall, peaked T waves. Twenty minutes later the PR interval is longer and the P waves are flatter. He has not been treated yet. RESULTS: Potassium 7.8 mmol/L (normal 3.5–5.3); Sodium 136 mmol/L (normal 133–146); Creatinine 812 µmol/L (normal 62–106); Bicarbonate 14 mmol/L (normal 22–26)."
+  }
+ ]
+}

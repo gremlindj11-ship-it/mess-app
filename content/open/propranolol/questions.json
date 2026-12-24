@@ -1,0 +1,58 @@
+{
+ "topic": "Propranolol",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "propranolol-sba-stopping",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Monitoring, stopping and overdose",
+   "stem": "A 61-year-old man took propranolol for angina and high blood pressure for eight years. He stopped it three days ago because of cold hands. He now has chest tightness on slight effort, sweating and a tremor. His pulse is 118 beats per minute and irregular. His troponin, thyroid tests and haemoglobin are normal.",
+   "task": "What is the most likely cause of his symptoms?",
+   "options": [
+    {
+     "t": "Sudden withdrawal of propranolol",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Delayed propranolol toxicity",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "This slows the heart and lowers blood pressure."
+    },
+    {
+     "t": "New overactive thyroid",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "His thyroid tests are normal."
+    },
+    {
+     "t": "Panic disorder",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "New angina within days of stopping the drug points to withdrawal."
+    },
+    {
+     "t": "Hidden blood loss",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "His haemoglobin is normal."
+    }
+   ],
+   "idea": "Stopping propranolol suddenly may make the original problem worse, and after long use may cause an irregular heart rate, sweating and shaking."
+  }
+ ]
+}

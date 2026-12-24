@@ -1,0 +1,36 @@
+# Diabetic retinopathy: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-diabetic-retinopathy, nhs-diabetic-eye-screening, gov-des-grading, gov-des-standards, pmc10739189, pmc11898816, pmc11385226, nhs-amd-diagnosis.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | nhs-diabetic-retinopathy | b42 | Diabetic retinopathy | happens when | high blood glucose damages the blood vessels of the retina.
+2 | risk factors | usually | core | nhs-diabetic-retinopathy | b43 | Diabetic retinopathy | is more likely with | a long duration of diabetes, high blood pressure or high cholesterol.
+2p | risk factors | always | core | pmc10739189 | b18.s3 | A higher HbA1c | is linked to | more frequent onset and progression of diabetic retinopathy.
+3 | mechanism | always | core | pmc10739189 | b10.s6+b10.s8 | Loss of pericytes in early diabetic retinopathy | causes | localised outpouching of capillary walls, because pericytes support capillaries.
+3 | mechanism | always | core | pmc10739189 | b10.s9 | In diabetic retinopathy, endothelial cell death, basement membrane thickening and pericyte loss | impair | the blood-retina barrier.
+4 | mechanism | usually | core | pmc10739189 | b13.s1 | In diabetic retinopathy, vascular endothelial growth factor and other pro-angiogenic cytokines | are thought to be | the main drivers of new vessel growth.
+5,19 | clinical features | usually | core | nhs-diabetic-retinopathy | b2.s1-s2 | Diabetic retinopathy | does not usually cause | symptoms at first, and is usually found at diabetic eye screening.
+5 | clinical features | may | core | nhs-diabetic-retinopathy | b1.h+b3+b4+b5+b6+b7 | Late diabetic retinopathy | can cause | worsening or blurred vision, floaters and difficulty seeing in the dark.
+6 | clinical features | always | core | gov-des-grading | b5.h+b5+b6+b8+b9 | Background diabetic retinopathy | is graded when there is | any microaneurysm or haemorrhage, or exudates or cotton wool spots with other features of retinopathy.
+6p | cautions | always | extension | gov-des-grading | b3.h+b4 | Isolated cotton wool spots without microaneurysm or haemorrhage | are graded as | no diabetic retinopathy.
+7 | clinical features | always | core | gov-des-grading | b15+b16 | Higher-risk pre-proliferative diabetic retinopathy | is shown by | venous beading in two or more quadrants, and needs routine referral to hospital eye services.
+8,15p | clinical features | always | core | gov-des-grading | b24+b25+b26+b27+b28+b29 | Active proliferative diabetic retinopathy | is shown by | any new vessels on the disc or elsewhere, or new pre-retinal or vitreous haemorrhage, pre-retinal fibrosis or tractional retinal detachment, and needs urgent referral to hospital eye services.
+8 | management | should | core | gov-des-grading | b24 | Active proliferative diabetic retinopathy | should be | referred to hospital eye services as urgent.
+9 | clinical features | always | core | gov-des-grading | b33.h+b33+b35 | Referable diabetic maculopathy | includes | exudate or retinal thickening (if stereo imaging is available) within one disc diameter of the centre of the fovea.
+9 | clinical features | usually | core | nhs-diabetic-retinopathy | b29.s1-s2+b30.s1 | Diabetic maculopathy | has | no symptoms in its early stages; in a very small number of people it affects central vision.
+10 | investigations | should | core | gov-des-standards | b2+b3+b4 | The UK National Screening Committee | recommends | diabetic eye screening for people with diabetes aged 12 years and over, excluding gestational diabetes.
+10 | investigations | usually | core | nhs-diabetic-retinopathy | b19 | Diabetic eye screening | involves | photographs of the back of the eye.
+10p | investigations | usually | core | nhs-diabetic-eye-screening | b11 | Diabetic eye screening | usually takes place | at diagnosis, then every year, or every 2 years if the last 2 tests found no changes.
+10p | investigations | always | core | nhs-diabetic-eye-screening | b6.s1-s2 | Diabetic eye screening | is not | the same as a regular eye test with an optician, and regular eye tests are important to check for other conditions.
+11 | clinical features | should | core | nhs-diabetic-retinopathy | b15.h+b15+b16+b17 | A person with diabetes whose sight suddenly gets worse | needs | an urgent appointment.
+12 | prevention | should | core | nhs-diabetic-retinopathy | b44+b45+b46+b47 | The risk of diabetic retinopathy | is reduced by | good blood glucose control, lowering high blood pressure and high cholesterol, and not smoking.
+13 | management | always | core | nhs-diabetic-retinopathy | b33.s1-s2 | Background and pre-proliferative diabetic retinopathy | do not need | eye treatment, but are monitored at eye screening.
+14 | management | may | core | nhs-diabetic-retinopathy | b34+b35+b36+b37+b38+b39 | The main treatments for proliferative diabetic retinopathy | are | laser photocoagulation, anti-VEGF injections, a steroid implant and eye surgery.
+14p | mechanism | always | extension | pmc11898816 | b38.s1+b38.s3 | In diabetic retinopathy, panretinal photocoagulation | works by | burning the peripheral retina, which improves retinal oxygenation.
+14,15 | management | may | core | pmc11898816 | b45.s1 | In diabetic retinopathy, vitrectomy | is reserved for | severe cases, such as dense vitreous haemorrhage, a tractional detachment that threatens the macula, or a rhegmatogenous retinal detachment.
+18 | complications | may | core | pmc11898816 | b40.s1 | In diabetic retinopathy, potential adverse effects of anti-VEGF injections | include | raised intraocular pressure, retinal detachment, endophthalmitis, cataract and systemic absorption.
+16 | differential | may | core | pmc10739189 | b25.s4 | Hard exudates, cotton-wool patches and retinal haemorrhages similar to those observed in mild-to-moderate non-proliferative diabetic retinopathy (NPDR) | can be brought on by | hypertension.
+17 | cautions | do not | core | nhs-diabetic-eye-screening | b8 | People with gestational diabetes | are not invited for | diabetic eye screening.
+15p | prognosis | never | core | nhs-diabetic-retinopathy | b31.s1-s2 | Sight loss caused by diabetic retinopathy | cannot be | cured; treatment aims to stop vision getting worse.
+20 | risk factors | may | extension | pmc10739189 | b9.s3-s4 | Among people with diabetes, diabetic retinopathy | is reported in | 35.90% in Africa and 18.75% in Europe. | @global
+13p | management | should | core | gov-des-grading | b10+b15 | Diabetic retinopathy graded R2L | should be referred to | digital surveillance for further imaging, and higher risk diabetic retinopathy (R2H) should be referred to Hospital Eye Services as routine.
+7p | clinical features | always | core | gov-des-grading | b15+b16+b17 | Higher risk (R2H) diabetic retinopathy | is defined as | the presence of any of: venous beading in two or more quadrants, or more than 20 intraretinal haemorrhages or microaneurysms in each of the four quadrants of the retina (centred on the centre of the optic disc, with a line bisecting the disc vertically and horizontally); it should be referred to Hospital Eye Services as routine.

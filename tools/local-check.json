@@ -1,0 +1,61 @@
+{
+ "about": "Which open models read which folders (folder:rows) in the local-check trial (.github/workflows/local-check.yml).",
+ "jobs": [
+  {
+   "name": "qwen3.6-35b-a3b-s1",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "hypoglycaemia:50,51,52,53,54,55,56,57,58,59,60 diabetic-nephropathy:30,31,32,33,34 obsessive-compulsive-disorder:33,34,35,36 digoxin:26,27,28 lichen-sclerosus:38,39 pulmonary-hypertension:30",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-s2",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "tuberculosis:44,45,46,47,48,49,50,51,52,53 cervical-cancer:57,58,59,60,61 breast-cancer:53,54,55,56 osteoarthritis:44,45,46 malaria:32,33 uterine-fibroids:31 cetirizine:26",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-s3",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "back-pain:47,48,49,50,51,52,53,54,55 appendicitis:37,38,39,40,41 falls:45,46,47,48 toxic-megacolon:36,37,38 helicobacter-pylori:32,33,34 vasa-praevia:30 endometrial-cancer:50",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-s4",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "diabetic-ketoacidosis:52,53,54,55,56,57,58,59 transient-ischaemic-attack:47,48,49,50,51,52 buprenorphine:23,24,25,26 hyperparathyroidism:45,46,47 haemophilia:31,32 chorioamnionitis:28,29",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-s5",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "cirrhosis:34,35,36,37,38,39,40,41 upper-respiratory-tract-infection:32,33,34,35,36,37 anaphylaxis:40,41,42,43 adrenaline:25,26,27 levetiracetam:24,25 delusional-disorder:31,32",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-s6",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "postnatal-care:48,49,50,51,52,53,54 cardiomyopathy:30,31,32,33,34,35 osteoporosis:52,53,54,55,56 candesartan:25,26,27 dementia:47,48 uveitis:31,32",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-s7",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "heart-block:30,31,32,33,34,35,36 placental-abruption:30,31,32,33,34,35 polymyalgia-rheumatica:44,45,46,47 scarlet-fever:33,34,35 chlordiazepoxide:24,25,26 sumatriptan:24,25",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-s8",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "irritable-bowel-syndrome:46,47,48,49,50,51,52 gliclazide:26,27,28,29,30,31 morphine:24,25,26,27 alcohol-misuse:50,51,52 indapamide:24,25,26 breast-cyst:29 blepharitis:30",
+   "batch": "4"
+  }
+ ]
+}

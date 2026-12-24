@@ -1,0 +1,89 @@
+{
+ "topic": "Hyperparathyroidism",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hypa-data-tertiary",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Three kinds of overactivity",
+   "stem": "A 58-year-old man comes to the transplant clinic with constipation and aching bones. He had a kidney transplant two years ago after eleven years of dialysis, and the graft works well. He takes tacrolimus and prednisolone. The raised calcium has been confirmed on a second sample.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Tertiary hyperparathyroidism",
+     "role": "key",
+     "rows": [
+      6,
+      7
+     ]
+    },
+    {
+     "t": "Primary hyperparathyroidism",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "The blood results are nearly the same, so the history decides. Long-standing kidney disease and a transplant point to tertiary disease."
+    },
+    {
+     "t": "Secondary hyperparathyroidism",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Here the calcium is typically low or normal. His is high."
+    },
+    {
+     "t": "Lithium-associated hyperparathyroidism",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Long-term lithium can give the same blood pattern, but he does not take lithium."
+    },
+    {
+     "t": "Normocalcaemic hyperparathyroidism",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This means a raised parathyroid hormone with a persistently normal calcium. His calcium is high."
+    }
+   ],
+   "idea": "Tertiary hyperparathyroidism has nearly the same blood results as primary disease, so the two are told apart by the context, such as long-standing chronic kidney disease or a kidney transplant.",
+   "data": [
+    {
+     "test": "Adjusted calcium",
+     "value": "2.86",
+     "unit": "mmol/L",
+     "normal": "2.20–2.60",
+     "flag": "high"
+    },
+    {
+     "test": "Parathyroid hormone",
+     "value": "318",
+     "unit": "ng/L",
+     "normal": "9–73",
+     "flag": "high"
+    },
+    {
+     "test": "Phosphate",
+     "value": "0.71",
+     "unit": "mmol/L",
+     "normal": "0.80–1.50",
+     "flag": "low"
+    },
+    {
+     "test": "Creatinine",
+     "value": "98",
+     "unit": "µmol/L",
+     "normal": "62–106",
+     "flag": ""
+    }
+   ],
+   "checker_text": "A 58-year-old man comes to the transplant clinic with constipation and aching bones. He had a kidney transplant two years ago after eleven years of dialysis, and the graft works well. He takes tacrolimus and prednisolone. The raised calcium has been confirmed on a second sample. RESULTS: Adjusted calcium 2.86 mmol/L (normal 2.20–2.60); Parathyroid hormone 318 ng/L (normal 9–73); Phosphate 0.71 mmol/L (normal 0.80–1.50); Creatinine 98 µmol/L (normal 62–106)."
+  }
+ ]
+}

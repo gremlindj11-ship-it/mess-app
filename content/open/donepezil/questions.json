@@ -1,0 +1,60 @@
+{
+ "topic": "Donepezil",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "dpz-sba-alt",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 78-year-old woman with Alzheimer's disease has her donepezil dose increased. A week later she has nausea, diarrhoea and light-headedness, and her pulse is 48 beats per minute.",
+   "task": "Which effect of donepezil best explains all of these?",
+   "options": [
+    {
+     "t": "Increased parasympathetic activity",
+     "role": "key",
+     "rows": [
+      10,
+      11
+     ]
+    },
+    {
+     "t": "Increased sympathetic activity",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "The side effects come from the parasympathetic system."
+    },
+    {
+     "t": "Blocked muscarinic receptors",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Donepezil raises parasympathetic activity, which can slow the pulse."
+    },
+    {
+     "t": "Blocked glutamate receptors",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      10
+     ],
+     "why": "This is how memantine works."
+    },
+    {
+     "t": "Blocked dopamine receptors",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "The side effects come from too much parasympathetic activity."
+    }
+   ],
+   "idea": "The side effects of acetylcholinesterase inhibitors come from too much activity in the parasympathetic nervous system."
+  }
+ ]
+}

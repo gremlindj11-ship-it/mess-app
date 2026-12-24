@@ -1,0 +1,62 @@
+{
+ "topic": "Diverticulitis",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "div-sba-immuno",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Tests and treatment",
+   "stem": "A 66-year-old woman takes prednisolone and azathioprine after a kidney transplant. She has one day of left lower abdominal pain. Her temperature is 37.4 °C and pulse 84 beats a minute. CT confirms sigmoid diverticulitis with no abscess, perforation or obstruction. She asks whether she can go home with paracetamol alone, as her brother did.",
+   "task": "What is the most appropriate response?",
+   "options": [
+    {
+     "t": "Advise antibiotics now, as her immunity is low",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Agree, because her CT shows uncomplicated disease",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Leaving out antibiotics applies to people with normal immunity; she is a high-risk patient."
+    },
+    {
+     "t": "Agree, because she has no fever or fast pulse",
+     "role": "do not",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "Immunocompromised patients are high risk, and antibiotics are suggested for them even without systemic signs."
+    },
+    {
+     "t": "Advise a second scan before any treatment",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "She is at high risk of standard treatment failing, and the scan has shown the cause."
+    },
+    {
+     "t": "Advise stopping azathioprine, without antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "Low immunity is the reason that she should have antibiotics."
+    }
+   ],
+   "idea": "Immunocompromised patients with uncomplicated diverticulitis should have antibiotics because they are at high risk of treatment failure."
+  }
+ ]
+}
