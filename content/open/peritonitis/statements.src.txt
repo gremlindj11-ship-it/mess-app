@@ -1,0 +1,35 @@
+# Peritonitis: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-peritonitis, pmc5504840, pmc5929973, pmc11843904, pmc11162065, pmc12609305.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | complications | always | core | nhs-peritonitis | b1.s1-s2 | Peritonitis | is | an infection of the inner lining of the abdomen that can become life threatening if left untreated.
+1,9 | pathophysiology | always | core | pmc5504840 | b89.s2 | Primary peritonitis | is | a diffuse bacterial infection without loss of integrity of the gastrointestinal tract, in the absence of an identifiable source of infection during surgical exploration; this is rare, and mainly occurs in infancy and early childhood as well as in cirrhotic patients.
+1,2,9 | pathophysiology | most | core | pmc5504840 | b89.s3 | Secondary peritonitis, the most common form | results from | loss of integrity of the gastrointestinal tract or from infected abdominal organs.
+1 | pathophysiology | always | extension | pmc5504840 | b89.s6 | Tertiary peritonitis | is | a recurrent infection of the peritoneal cavity that follows primary or secondary peritonitis.
+2,3 | risk factors | often | core | nhs-peritonitis | b16+b17+b18+b19+b20+b21+b22+b23+b24 | Peritonitis | most often happens because of | a burst stomach ulcer or appendix, digestive problems such as Crohn's disease or diverticulitis, pancreatitis, surgery, stomach injury, pelvic inflammatory disease or cirrhosis.
+4 | risk factors | rarely | core | nhs-peritonitis | b25 | Bacteria in peritoneal dialysis equipment | can rarely cause | peritonitis.
+4 | clinical features | may | core | nhs-peritonitis | b2+b10 | In someone having dialysis, peritonitis | might make | the fluid in the collection bag cloudier than usual or cause white flecks in it.
+4 | pathophysiology | most | extension | pmc12609305 | b26.s3 | In peritoneal dialysis peritonitis, Gram-positive bacteria, often from the skin | are | the most frequent cause.
+5 | mechanism | always | core | pmc12609305 | b19.s1 | In peritonitis from a stomach or duodenal perforation, gastric acid, chyme and digestive enzymes | cause | an initial chemical injury to the peritoneum.
+5 | pathophysiology | always | extension | pmc12609305 | b24.s1 | Faecal peritonitis | comes from | gross spillage through a perforated colon or distal ileum, a ruptured appendix or a leaking colonic anastomosis.
+6,7 | clinical features | usually | core | nhs-peritonitis | b2+b3+b4+b5+b6 | Symptoms of peritonitis | include | abdominal pain, a very high temperature or feeling hot, cold or shivery, a rapid heartbeat, and passing little or no urine.
+6 | clinical features | may | core | nhs-peritonitis | b2+b7+b8+b9 | People with peritonitis | might also have | a lack of appetite, nausea or vomiting, and a swollen abdomen.
+6 | clinical features | often | core | pmc5504840 | b82.s3 | Abdominal rigidity | suggests | peritonitis.
+7 | complications | often | core | pmc5504840 | b82.s1+b82.s4 | In intra-abdominal infections, hypotension and hypoperfusion signs such as lactic acidosis, oliguria and acute alteration of mental status | are indicative of | ongoing sepsis.
+8 | pathophysiology | usually | extension | pmc12609305 | b27.s1 | Localised peritonitis | can follow | a very small bowel tear that is rapidly sealed by the omentum or nearby organs.
+3,9 | risk factors | always | core | pmc11843904 | b24.s1 | Spontaneous bacterial peritonitis | almost always occurs in | people with cirrhosis and ascites.
+9 | pathophysiology | most | core | pmc11843904 | b22.s1+b22.s3 | In spontaneous bacterial peritonitis (SBP), an acute infection of ascitic fluid in the abdomen that can occur in both children and adults, if an organism is isolated, it | is most commonly identified as | a Gram-negative enteric organism such as Escherichia coli or Klebsiella pneumoniae.
+10,13 | investigations | should | core | pmc5929973 | b3.s1 | People with cirrhosis, ascites and abdominal pain or tenderness, fever or altered mental status | should have | a diagnostic paracentesis for suspected spontaneous bacterial peritonitis.
+10 | clinical features | some | core | pmc11843904 | b24.s1+b24.s3 | Some people with spontaneous bacterial peritonitis | have | no abdominal pain.
+13 | cautions | always | core | pmc5929973 | b3.s2 | Although most patients with cirrhosis and liver dysfunction will have a prolonged prothrombin time, paracentesis, as for suspected spontaneous bacterial peritonitis, | is | not contraindicated.
+13 | mechanism | always | core | pmc5929973 | b37.s1 | Peritoneal infection | increases | the number of neutrophils in ascitic fluid.
+11 | risk factors | most | core | pmc5504840 | b207.s1-s2 | The most common cause of postoperative peritonitis | is | an anastomotic leak.
+11 | cautions | always | core | pmc5504840 | b207.s5 | Postoperative peritonitis | may be difficult to diagnose because | no clinical sign or laboratory test is absolutely specific.
+12 | investigations | usually | core | pmc11162065 | b12.s1 | In stable people with intra-abdominal infection that is not biliary, contrast-enhanced CT | is | the gold standard for diagnosis and staging.
+14 | management | usually | core | nhs-peritonitis | b26+b27 | Peritonitis | needs | hospital treatment, usually with intravenous antibiotics.
+14,15,17 | management | always | core | pmc11162065 | b7 | The cornerstones of management of intra-abdominal infections (IAIs) | encompass | timely diagnosis, adequate source control, early and appropriate antimicrobial therapy, and expeditious physiological stabilisation through intravenous fluid therapy and vasopressor agents in critically ill patients.
+15,17 | management | always | core | pmc5504840 | b91.s2 | Intervention for peritonitis | aims to | find the cause, drain fluid collections and control the origin of the sepsis.
+15 | management | may | core | nhs-peritonitis | b34 | People with peritonitis | might need | an operation to deal with the cause, such as removal of a burst appendix.
+16 | management | must | core | pmc11843904 | b107.s1 | Once spontaneous bacterial peritonitis is diagnosed, empirical antibiotics | must be started | directly to reduce complications and mortality.
+16 | management | always | core | pmc5929973 | b50.s1 | In spontaneous bacterial peritonitis, albumin plus antibiotics | reduces | renal impairment and in-hospital mortality, compared with antibiotics alone.
+18 | risk factors | usually | extension | pmc5504840 | b160.s1+b160.s3 | In low- and middle-income countries, small bowel perforation | is usually due to | typhoid fever, and causes peritonitis more often than in Western countries. | @LMIC

@@ -1,0 +1,689 @@
+{
+ "topic": "Hyperlipidaemia",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "lipids-total-cholesterol",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What the lipid result means",
+   "stem": "A patient reads the lipid results on her blood test.",
+   "task": "Which result gives the overall amount of cholesterol in the blood?",
+   "options": [
+    {
+     "t": "Total cholesterol",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Non-HDL",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Non-HDL cholesterol is the difference between total cholesterol and HDL cholesterol."
+    },
+    {
+     "t": "HDL cholesterol",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "HDL cholesterol is one of the measurements on the test. Total cholesterol gives the overall amount."
+    }
+   ],
+   "idea": "Total cholesterol gives the overall amount in the blood. Non-HDL cholesterol is the difference between that total and HDL cholesterol."
+  },
+  {
+   "id": "lipids-foam-cell",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why LDL exposure matters",
+   "stem": "LDL enters the artery lining and monocytes enter the space beneath it.",
+   "task": "Which process produces foam cells?",
+   "options": [
+    {
+     "t": "Macrophages take up modified LDL particles",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "LDL passes through dysfunctional endothelium",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "Passing through dysfunctional endothelium can cause inflammation. Foam cells form when macrophages take up modified LDL."
+    },
+    {
+     "t": "An atherosclerotic plaque ruptures",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "Plaque rupture can cause an ischaemic or thrombotic event. Foam cells form when macrophages take up modified LDL."
+    }
+   ],
+   "idea": "Macrophages that take up modified LDL become foam cells, named for their high cholesterol load."
+  },
+  {
+   "id": "lipids-primary-classification",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Causes and clues",
+   "stem": "A patient has a lipid disorder caused by a defect in a single gene.",
+   "task": "How is this disorder classified?",
+   "options": [
+    {
+     "t": "Primary dyslipidaemia",
+     "role": "key",
+     "rows": [
+      19,
+      24
+     ]
+    },
+    {
+     "t": "Secondary dyslipidaemia related to diabetes",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      24
+     ],
+     "why": "Diabetes can cause secondary dyslipidaemia. The cause identified here is a genetic defect."
+    },
+    {
+     "t": "Secondary dyslipidaemia related to thyroid disease",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      24
+     ],
+     "why": "Thyroid disease can cause secondary dyslipidaemia. The cause identified here is a genetic defect."
+    }
+   ],
+   "idea": "A genetic defect causing dyslipidaemia makes it primary. Primary dyslipidaemia can result from one gene or several."
+  },
+  {
+   "id": "lipids-how-to-estimate-risk",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How to assess risk",
+   "stem": "A GP reviews a patient's lipid results. The patient also has high blood pressure.",
+   "task": "How does the GP estimate cardiovascular disease risk?",
+   "options": [
+    {
+     "t": "Use cholesterol levels alongside clinical risk factors",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Use the cholesterol results in isolation",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "The GP combines cholesterol levels with other factors, including blood pressure."
+    },
+    {
+     "t": "Use the blood pressure reading in isolation",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "Blood pressure contributes to the estimate alongside cholesterol levels and other factors."
+    }
+   ],
+   "idea": "Cholesterol levels contribute to the estimate alongside age, blood pressure and other health conditions."
+  },
+  {
+   "id": "lipids-dietary-fat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When treatment changes",
+   "stem": "A patient with high cholesterol asks about changing the types of fat she eats.",
+   "task": "Which change is advised to reduce cholesterol?",
+   "options": [
+    {
+     "t": "Reduce saturated fat and keep foods with unsaturated fat",
+     "role": "key",
+     "rows": [
+      44
+     ]
+    },
+    {
+     "t": "Reduce unsaturated fat and keep foods with saturated fat",
+     "role": "do not",
+     "rows": [
+      44
+     ],
+     "why": "The advice is to cut down on fatty food, especially food with saturated fat. Foods with unsaturated fat can still be eaten."
+    },
+    {
+     "t": "Cut out both saturated and unsaturated fat",
+     "role": "do not",
+     "rows": [
+      44
+     ],
+     "why": "Foods with unsaturated fat can still be eaten when reducing cholesterol."
+    }
+   ],
+   "idea": "The advice is to cut down on fatty food, especially food with saturated fat. Foods with unsaturated fat can still be eaten."
+  },
+  {
+   "id": "lipids-established-cvd",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When treatment changes",
+   "stem": "A patient with established cardiovascular disease asks about starting a medicine to lower cholesterol and reduce the risk of a heart attack or stroke.",
+   "task": "Which medicine may be offered as her initial treatment?",
+   "options": [
+    {
+     "t": "Atorvastatin",
+     "role": "key",
+     "rows": [
+      54,
+      55
+     ]
+    },
+    {
+     "t": "Ezetimibe",
+     "role": "elsewhere",
+     "rows": [
+      54,
+      55,
+      66,
+      76
+     ],
+     "why": "Ezetimibe can be used if statins do not work or cannot be taken, or added to a statin as second-line treatment."
+    },
+    {
+     "t": "Evolocumab",
+     "role": "elsewhere",
+     "rows": [
+      54,
+      55,
+      66,
+      71,
+      76
+     ],
+     "why": "Evolocumab is a PCSK9 inhibitor. These follow statin plus ezetimibe if that combination is insufficient or major cardiovascular event risk is high."
+    }
+   ],
+   "idea": "A statin may be offered to someone who already has cardiovascular disease to reduce the risk of a heart attack or stroke."
+  },
+  {
+   "id": "lipids-muscle-pain-review",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Using statins safely",
+   "stem": "A woman taking a statin develops muscle pain and thinks it may be a side effect.",
+   "task": "What should she do?",
+   "options": [
+    {
+     "t": "Speak to a doctor about the symptoms",
+     "role": "key",
+     "rows": [
+      58,
+      59
+     ]
+    },
+    {
+     "t": "Stop taking the statin before seeking advice",
+     "role": "do not",
+     "rows": [
+      59,
+      85
+     ],
+     "why": "Stopping may affect cholesterol levels. The advice is to speak to a doctor or pharmacist first."
+    },
+    {
+     "t": "Keep taking it without discussing the symptoms",
+     "role": "do not",
+     "rows": [
+      59
+     ],
+     "why": "Someone who suspects a side effect should talk to a doctor. The doctor can investigate and may change the dose or prescribe another statin."
+    }
+   ],
+   "idea": "Suspected side effects should prompt a discussion with a doctor, who can check the cause and may change the dose or the statin."
+  },
+  {
+   "id": "lipids-atorvastatin-grapefruit",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Using statins safely",
+   "stem": "A patient who takes atorvastatin asks about changing their diet.",
+   "task": "Which change can increase the chance of the medicine's side effects?",
+   "options": [
+    {
+     "t": "Drinking a lot of grapefruit juice",
+     "role": "key",
+     "rows": [
+      90
+     ]
+    },
+    {
+     "t": "Eating food with unsaturated fat",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      90
+     ],
+     "why": "Foods with unsaturated fat can still be eaten when trying to reduce cholesterol. Too much grapefruit juice is the interaction identified here."
+    },
+    {
+     "t": "Eating less food with saturated fat",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      90
+     ],
+     "why": "Eating less saturated fat is advised to reduce cholesterol. Too much grapefruit juice can increase the chance of atorvastatin's side effects."
+    }
+   ],
+   "idea": "People taking atorvastatin should avoid having too much grapefruit juice, as it can increase the chance of side effects."
+  },
+  {
+   "id": "lipids-ezetimibe-absorption",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How other medicines work",
+   "stem": "A patient starts ezetimibe for high cholesterol.",
+   "task": "Which mechanism lowers cholesterol with this medicine?",
+   "options": [
+    {
+     "t": "Blocking cholesterol absorption in the small intestine",
+     "role": "key",
+     "rows": [
+      67
+     ]
+    },
+    {
+     "t": "Blocking cholesterol synthesis through HMG-CoA reductase",
+     "role": "elsewhere",
+     "rows": [
+      50,
+      67
+     ],
+     "why": "Statins inhibit HMG-CoA reductase and block the body's cholesterol synthesis pathway."
+    },
+    {
+     "t": "Blocking cholesterol synthesis through ATP citrate lyase",
+     "role": "elsewhere",
+     "rows": [
+      67,
+      70
+     ],
+     "why": "Bempedoic acid inhibits ATP citrate lyase, upstream of HMG-CoA reductase."
+    }
+   ],
+   "idea": "Ezetimibe blocks the intestinal NPC1L1 transporter. Less cholesterol reaches the liver and clearance from the blood increases."
+  },
+  {
+   "id": "lipids-inclisiran-target",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How other medicines work",
+   "stem": "A patient starts an injectable lipid-lowering medicine that reduces PCSK9 production by cutting its messenger RNA.",
+   "task": "Which medicine has this mechanism?",
+   "options": [
+    {
+     "t": "Inclisiran injection",
+     "role": "key",
+     "rows": [
+      66,
+      74
+     ]
+    },
+    {
+     "t": "Evolocumab injection",
+     "role": "elsewhere",
+     "rows": [
+      66,
+      71,
+      74
+     ],
+     "why": "Evolocumab is an antibody that blocks PCSK9 binding to liver LDL receptors."
+    },
+    {
+     "t": "Alirocumab injection",
+     "role": "elsewhere",
+     "rows": [
+      66,
+      71,
+      74
+     ],
+     "why": "Alirocumab is an antibody that blocks PCSK9 binding to liver LDL receptors."
+    }
+   ],
+   "idea": "Inclisiran cuts PCSK9 messenger RNA. This reduces PCSK9 production, increases LDL receptors and lowers circulating LDL cholesterol."
+  },
+  {
+   "id": "hl-sba-familial",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Causes and clues",
+   "stem": "A 34-year-old man has a routine blood test showing a very high LDL cholesterol. He has yellowish deposits over his Achilles tendons and a grey-white ring around each cornea. His father had a heart attack at 45. He does not drink alcohol, and his thyroid function, glucose and urine dipstick are normal.",
+   "task": "What is the most likely cause of his dyslipidaemia?",
+   "options": [
+    {
+     "t": "Primary (familial) dyslipidaemia",
+     "role": "key",
+     "rows": [
+      29,
+      30,
+      24
+     ]
+    },
+    {
+     "t": "Dyslipidaemia secondary to diabetes",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      29
+     ],
+     "why": "Diabetes causes secondary dyslipidaemia, but his glucose is normal and xanthomas with corneal arcus point to familial hypercholesterolaemia."
+    },
+    {
+     "t": "Dyslipidaemia secondary to thyroid disease",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      29
+     ],
+     "why": "Thyroid disease causes secondary dyslipidaemia, but his thyroid function is normal."
+    },
+    {
+     "t": "Excess VLDL from nephrotic syndrome",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      29
+     ],
+     "why": "Nephrotic syndrome can drive excess VLDL production, but his urine is normal and the skin and eye signs suggest a familial cause."
+    },
+    {
+     "t": "Excess VLDL from heavy alcohol use",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      29
+     ],
+     "why": "Alcohol can drive VLDL production, but he does not drink."
+    }
+   ],
+   "idea": "Very high cholesterol with xanthomas and corneal arcus, and a strong family history, points to a primary (familial) dyslipidaemia."
+  },
+  {
+   "id": "hl-sba-pregnancy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Using statins safely",
+   "stem": "A 29-year-old woman with familial hypercholesterolaemia takes atorvastatin 20 mg daily. She tells you she and her partner have started trying for a baby.",
+   "task": "What is the most appropriate advice about her statin?",
+   "options": [
+    {
+     "t": "She should not take it while trying to conceive",
+     "role": "key",
+     "rows": [
+      57
+     ]
+    },
+    {
+     "t": "Continue it, as her cardiovascular risk is high",
+     "role": "do not",
+     "rows": [
+      57
+     ],
+     "why": "Statins should not be taken by people who are pregnant or trying to get pregnant."
+    },
+    {
+     "t": "Switch to rosuvastatin for the pregnancy",
+     "role": "do not",
+     "rows": [
+      57,
+      54
+     ],
+     "why": "Rosuvastatin is also a statin, and statins should not be taken when trying to get pregnant."
+    },
+    {
+     "t": "Halve the dose until she is pregnant",
+     "role": "do not",
+     "rows": [
+      57
+     ],
+     "why": "The caution is about taking statins at all when trying to get pregnant, not about the dose."
+    },
+    {
+     "t": "Continue it but avoid grapefruit juice",
+     "role": "elsewhere",
+     "rows": [
+      65,
+      57
+     ],
+     "why": "Grapefruit can increase statin side effects, but the issue here is that statins should not be taken when trying to conceive."
+    }
+   ],
+   "idea": "Statins should not be taken by people who are pregnant or trying to get pregnant, or of childbearing age and not using contraception."
+  },
+  {
+   "id": "hl-sba-second-line",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How other medicines work",
+   "stem": "A 58-year-old man with type 2 diabetes and no history of cardiovascular disease has taken atorvastatin for a year for primary prevention. He takes it every day without side effects and has made the diet and exercise changes advised. His LDL cholesterol is still above the level his GP is aiming for.",
+   "task": "Which medicine should be added next?",
+   "options": [
+    {
+     "t": "Ezetimibe",
+     "role": "key",
+     "rows": [
+      76,
+      67
+     ]
+    },
+    {
+     "t": "Evolocumab",
+     "role": "elsewhere",
+     "rows": [
+      76,
+      73
+     ],
+     "why": "PCSK9 inhibitors come next when a statin plus ezetimibe is not enough; cost limits their wider use."
+    },
+    {
+     "t": "Inclisiran",
+     "role": "elsewhere",
+     "rows": [
+      66,
+      74
+     ],
+     "why": "Inclisiran is an injection used if statins do not work or cannot be taken; ezetimibe with the statin comes first."
+    },
+    {
+     "t": "Bempedoic acid",
+     "role": "elsewhere",
+     "rows": [
+      66,
+      70
+     ],
+     "why": "Bempedoic acid is used, sometimes with ezetimibe, if statins do not work or cannot be taken."
+    },
+    {
+     "t": "An apoC-III inhibitor",
+     "role": "elsewhere",
+     "rows": [
+      77
+     ],
+     "why": "ApoC-III drugs are a new class aimed at lowering triglycerides in hypertriglyceridaemia."
+    }
+   ],
+   "idea": "Ezetimibe is the second-line treatment in combination with a statin; PCSK9 inhibitors come next if statin plus ezetimibe is not enough or risk is high."
+  },
+  {
+   "id": "hl-sba-muscle",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Using statins safely",
+   "stem": "A 66-year-old woman had a myocardial infarction last year. She has taken atorvastatin since then and now reports mild aching in her thighs. She has no weakness, her urine is a normal colour and she wants to stop the tablets because she read that statins damage muscles.",
+   "task": "What is the most appropriate next step after checking the cause of her symptoms?",
+   "options": [
+    {
+     "t": "Use another statin or a lower dose",
+     "role": "key",
+     "rows": [
+      62,
+      59
+     ]
+    },
+    {
+     "t": "Stop statins and give no lipid-lowering",
+     "role": "do not",
+     "rows": [
+      85,
+      84
+     ],
+     "why": "Stopping statins may affect cholesterol levels; they are usually taken long term to keep heart attack and stroke risk low."
+    },
+    {
+     "t": "Stop statins and start an apoC-III drug",
+     "role": "elsewhere",
+     "rows": [
+      77
+     ],
+     "why": "ApoC-III drugs are a new class aimed at lowering triglycerides."
+    },
+    {
+     "t": "Switch straight to evolocumab injections",
+     "role": "elsewhere",
+     "rows": [
+      76
+     ],
+     "why": "PCSK9 inhibitors come after a statin plus ezetimibe is not enough."
+    },
+    {
+     "t": "Add ezetimibe and keep the same dose",
+     "role": "elsewhere",
+     "rows": [
+      76,
+      59
+     ],
+     "why": "Ezetimibe adds LDL lowering but does not address side effects; a doctor may change the statin or the dose."
+    }
+   ],
+   "idea": "True statin intolerance is rare in placebo-controlled trials, so another statin or a lower dose can be used in most people at high cardiovascular risk."
+  },
+  {
+   "id": "hl-sba-mechanism",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How other medicines work",
+   "stem": "A 61-year-old man with raised LDL cholesterol starts a new tablet. His pharmacist explains that it lowers cholesterol by blocking the NPC1L1 sterol transporter, so less cholesterol is absorbed from the small intestine and reaches the liver.",
+   "task": "Which medicine has he most likely started?",
+   "options": [
+    {
+     "t": "Ezetimibe",
+     "role": "key",
+     "rows": [
+      67
+     ]
+    },
+    {
+     "t": "Bempedoic acid",
+     "role": "elsewhere",
+     "rows": [
+      70
+     ],
+     "why": "Bempedoic acid inhibits ATP citrate lyase, upstream of HMG-CoA reductase."
+    },
+    {
+     "t": "Atorvastatin",
+     "role": "elsewhere",
+     "rows": [
+      50
+     ],
+     "why": "Statins inhibit HMG-CoA reductase and block the body's own cholesterol synthesis."
+    },
+    {
+     "t": "Inclisiran",
+     "role": "elsewhere",
+     "rows": [
+      74
+     ],
+     "why": "Inclisiran is a small interfering RNA that cuts PCSK9 messenger RNA."
+    },
+    {
+     "t": "Alirocumab",
+     "role": "elsewhere",
+     "rows": [
+      71
+     ],
+     "why": "Alirocumab is a PCSK9 monoclonal antibody that lets more LDL receptors be recycled."
+    }
+   ],
+   "idea": "Ezetimibe blocks the NPC1L1 sterol transporter in the small intestine, lowering cholesterol absorption and increasing clearance from the blood."
+  },
+  {
+   "id": "hl-sba-secondary",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Causes and clues",
+   "stem": "A 44-year-old man has two weeks of swelling around his eyes and ankles and frothy urine. Urine dipstick shows 4+ protein. His blood tests show newly raised cholesterol and triglycerides. He has no family history of high cholesterol, no xanthomas, drinks little alcohol and has a normal weight.",
+   "task": "What is the most likely cause of his dyslipidaemia?",
+   "options": [
+    {
+     "t": "Nephrotic syndrome",
+     "role": "key",
+     "rows": [
+      20,
+      19
+     ]
+    },
+    {
+     "t": "Familial hypercholesterolaemia",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "Familial disease is suggested by family history and xanthomas, which he does not have."
+    },
+    {
+     "t": "Excessive alcohol use",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Alcohol can drive VLDL production, but he drinks little."
+    },
+    {
+     "t": "Obesity",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "Obesity is a common secondary cause, but his weight is normal."
+    },
+    {
+     "t": "Thyroid disease",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Thyroid disease is a secondary cause, but heavy proteinuria with oedema points to nephrotic syndrome."
+    }
+   ],
+   "idea": "Secondary dyslipidaemias are more common than primary ones; nephrotic syndrome is one driver of excessive VLDL production by the liver."
+  }
+ ]
+}

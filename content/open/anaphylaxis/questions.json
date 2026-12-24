@@ -1,0 +1,335 @@
+{
+ "topic": "Anaphylaxis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ana-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Adrenaline first",
+   "stem": "A 26-year-old woman on a surgical ward becomes breathless a few minutes after her first dose of intravenous co-amoxiclav. She has a hoarse voice, wheeze and widespread urticaria. Pulse is 126/min, blood pressure is 82/46 mmHg and oxygen saturation is 90%. The infusion has been stopped and oxygen started.",
+   "task": "What is the most appropriate next treatment?",
+   "options": [
+    {
+     "t": "Intramuscular adrenaline",
+     "role": "key",
+     "rows": [
+      20,
+      21,
+      23
+     ]
+    },
+    {
+     "t": "Intravenous adrenaline bolus",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "The intravenous route is not recommended at first, except around surgery by people experienced in its use."
+    },
+    {
+     "t": "Intravenous hydrocortisone",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "Corticosteroids are not suggested for routine treatment of anaphylaxis."
+    },
+    {
+     "t": "Intravenous chlorphenamine",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Antihistamines have no role in treating breathing or circulation symptoms."
+    },
+    {
+     "t": "Nebulised salbutamol",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "This may help wheeze after adrenaline has been given; it does not come first."
+    }
+   ],
+   "idea": "The recommended first-line treatment for anaphylaxis is intramuscular adrenaline."
+  },
+  {
+   "id": "ana-sba-refract",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "If it does not settle",
+   "stem": "A 41-year-old man has anaphylaxis after a wasp sting. He has had two correctly dosed intramuscular adrenaline injections, high-flow oxygen and a rapid intravenous crystalloid bolus. He is still wheezy and drowsy, with a blood pressure of 74/40 mmHg.",
+   "task": "Which treatment is most appropriate now?",
+   "options": [
+    {
+     "t": "Expert help for adrenaline infusion",
+     "role": "key",
+     "rows": [
+      26,
+      14
+     ]
+    },
+    {
+     "t": "High-dose intravenous corticosteroid",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      26
+     ],
+     "why": "This may have a later role in shock, but it does not take the place of more adrenaline."
+    },
+    {
+     "t": "Intravenous salbutamol infusion",
+     "role": "do not",
+     "rows": [
+      32,
+      26
+     ],
+     "why": "Beta-2 agonists should not replace further adrenaline."
+    },
+    {
+     "t": "Intravenous antihistamine injection",
+     "role": "do not",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "Antihistamines do not treat breathing or circulation symptoms and must not delay adrenaline."
+    },
+    {
+     "t": "Urgent serum tryptase to guide therapy",
+     "role": "do not",
+     "rows": [
+      35,
+      36
+     ],
+     "why": "Tryptase does not guide acute treatment, which should not wait for the laboratory."
+    }
+   ],
+   "idea": "When features of anaphylaxis persist despite appropriate adrenaline, urgent expert help is needed to set up an intravenous adrenaline infusion."
+  },
+  {
+   "id": "ana-sba-asthma",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Spotting it",
+   "stem": "A 17-year-old boy with asthma and a nut allergy becomes acutely breathless in a restaurant. In the ambulance he has a tight throat, widespread wheeze, vomiting and faintness, and there is no rash. Back-to-back salbutamol nebulisers have made no difference. Blood pressure is 86/50 mmHg.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Anaphylaxis",
+     "role": "key",
+     "rows": [
+      15,
+      16,
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Acute severe asthma",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      15
+     ],
+     "why": "Anaphylaxis has been mistaken for this; vomiting, throat tightness and low blood pressure do not fit asthma alone."
+    },
+    {
+     "t": "Mild allergic reaction",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      15
+     ],
+     "why": "This may be limited to the skin; he has breathing and circulation problems."
+    },
+    {
+     "t": "Panic attack",
+     "role": "do not",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "Sudden breathing and circulation problems should be taken as anaphylaxis, even with no rash."
+    },
+    {
+     "t": "Food poisoning",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      15
+     ],
+     "why": "Vomiting is common when food triggers anaphylaxis, and this does not explain his wheeze."
+    }
+   ],
+   "idea": "Severe anaphylaxis may occur without typical skin features, and it has been misdiagnosed as severe asthma."
+  },
+  {
+   "id": "ana-sba-tryptase",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Spotting it",
+   "stem": "A 38-year-old woman had sudden throat swelling, wheeze and collapse after a prawn curry. She recovered fully with intramuscular adrenaline. Serum tryptase taken in the emergency department is within the normal range, and the team is deciding what to write in her discharge letter.",
+   "task": "What is the most appropriate interpretation of the tryptase result?",
+   "options": [
+    {
+     "t": "Anaphylaxis is still likely",
+     "role": "key",
+     "rows": [
+      36,
+      35,
+      15
+     ]
+    },
+    {
+     "t": "Anaphylaxis has been ruled out",
+     "role": "do not",
+     "rows": [
+      36
+     ],
+     "why": "A normal result does not exclude anaphylaxis."
+    },
+    {
+     "t": "The reaction did not involve mast cells",
+     "role": "do not",
+     "rows": [
+      35,
+      36
+     ],
+     "why": "Tryptase has limited sensitivity, so a normal result does not show this."
+    },
+    {
+     "t": "The adrenaline was given unnecessarily",
+     "role": "do not",
+     "rows": [
+      23,
+      36
+     ],
+     "why": "Adrenaline is given on clinical suspicion, without waiting for tests."
+    },
+    {
+     "t": "Allergy clinic referral is not needed",
+     "role": "do not",
+     "rows": [
+      37,
+      36
+     ],
+     "why": "Referral is recommended after an episode, to identify the trigger and confirm the diagnosis."
+    }
+   ],
+   "idea": "A normal tryptase result does not exclude anaphylaxis, which is a clinical diagnosis."
+  },
+  {
+   "id": "ana-sba-biphasic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Afterwards",
+   "stem": "A 22-year-old man was treated for anaphylaxis to peanut with one dose of adrenaline and all his symptoms cleared. Five hours later, still in the observation unit, he develops wheeze, facial swelling and light-headedness. He has had only water since arriving and has been given no new medicines.",
+   "task": "What best explains the return of his symptoms?",
+   "options": [
+    {
+     "t": "Biphasic reaction",
+     "role": "key",
+     "rows": [
+      33
+     ]
+    },
+    {
+     "t": "Fresh allergen exposure",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      33
+     ],
+     "why": "He has had only water and no new medicines since the first reaction."
+    },
+    {
+     "t": "Adrenaline side effect",
+     "role": "do not",
+     "rows": [
+      21,
+      33
+     ],
+     "why": "Adrenaline reverses bronchospasm and swelling; it does not cause them."
+    },
+    {
+     "t": "Undertreated asthma",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      33
+     ],
+     "why": "Wheeze alone might suggest this, but he also has facial swelling and light-headedness."
+    },
+    {
+     "t": "Allergy to latex tubing",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      33
+     ],
+     "why": "Nothing in the story suggests a new trigger, and the timing fits a return of the first reaction."
+    }
+   ],
+   "idea": "Anaphylaxis may resolve and then return several hours later without further contact with the allergen."
+  },
+  {
+   "id": "ana-sba-shock",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What the mediators do",
+   "stem": "A 50-year-old woman develops anaphylaxis after intravenous contrast. She is flushed and faint with a blood pressure of 70/38 mmHg. After intramuscular adrenaline she improves only slightly, and the team gives a rapid bolus of intravenous crystalloid.",
+   "task": "Which process best explains why she needs intravenous fluid?",
+   "options": [
+    {
+     "t": "Loss of venous tone with leaky vessels",
+     "role": "key",
+     "rows": [
+      14,
+      28
+     ]
+    },
+    {
+     "t": "Bronchoconstriction caused by leukotrienes",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      14
+     ],
+     "why": "This explains wheeze, not low blood pressure."
+    },
+    {
+     "t": "Heart muscle damage from the contrast medium",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      12
+     ],
+     "why": "Mediators can impair the heart, but the main fault is reduced venous return."
+    },
+    {
+     "t": "Mucosal swelling narrowing the upper airway",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      14
+     ],
+     "why": "This threatens the airway and responds to adrenaline; fluid does not treat it."
+    },
+    {
+     "t": "Fluid losses from vomiting and diarrhoea",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      14
+     ],
+     "why": "These can occur, particularly with food triggers, but she has not had them."
+    }
+   ],
+   "idea": "Anaphylactic shock comes from a profound loss of venous tone and fluid leaking from vessels, which reduce venous return."
+  }
+ ]
+}

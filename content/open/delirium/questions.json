@@ -1,0 +1,335 @@
+{
+ "topic": "Delirium",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "delir-sba-hypo",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Loud, quiet or both",
+   "stem": "An 84-year-old woman is on a surgical ward three days after a hip fracture repair. Since yesterday she has been drowsy and withdrawn, and has barely eaten. She was chatty and independent before. She loses track during the months of the year backwards. Nurses say she was brighter this morning. She has no history of low mood.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Hypoactive delirium",
+     "role": "key",
+     "rows": [
+      7,
+      2,
+      28
+     ]
+    },
+    {
+     "t": "Depression",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      2
+     ],
+     "why": "Withdrawal fits, but a change since yesterday that fluctuates, with inattention, points to delirium."
+    },
+    {
+     "t": "Alzheimer's dementia",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      11
+     ],
+     "why": "Dementia raises the risk of delirium, but a sudden onset and fluctuating course favour delirium."
+    },
+    {
+     "t": "Hyperactive delirium",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "This presents with agitation, restlessness and hallucinations, not drowsiness."
+    },
+    {
+     "t": "Postoperative fatigue",
+     "role": "do not",
+     "rows": [
+      7,
+      2
+     ],
+     "why": "Hypoactive delirium is easily mistaken for fatigue; acute, fluctuating inattention needs another explanation."
+    }
+   ],
+   "idea": "Hypoactive delirium often presents with subtle lethargy, decreased responsiveness or withdrawal, and is easily mistaken for depression or fatigue."
+  },
+  {
+   "id": "delir-sba-collateral",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Recognise it",
+   "stem": "An 81-year-old man is brought to the emergency department after a neighbour found him muddled at home. He is alert, cannot say where he is and loses his thread during questions. Observations, oxygen saturation and glucose are normal. No one on the team has met him before.",
+   "task": "Which piece of information would best separate delirium from dementia?",
+   "options": [
+    {
+     "t": "His usual mental state, from a relative",
+     "role": "key",
+     "rows": [
+      27,
+      28
+     ]
+    },
+    {
+     "t": "Whether he can name the current month",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      28
+     ],
+     "why": "Orientation is part of the 4AT, but on its own it does not show how suddenly he changed."
+    },
+    {
+     "t": "What he remembers of his past illnesses",
+     "role": "do not",
+     "rows": [
+      27,
+      24
+     ],
+     "why": "He is struggling with attention; the change from baseline needs a history from someone who knows him."
+    },
+    {
+     "t": "Whether he has ever had hallucinations",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      28
+     ],
+     "why": "Hallucinations can occur in delirium, but onset and course are what help separate it from dementia."
+    },
+    {
+     "t": "How many regular medicines he takes",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      28
+     ],
+     "why": "Polypharmacy raises the risk of delirium, but it does not show whether this is new."
+    }
+   ],
+   "idea": "Identifying an acute change from baseline is the most important step, and it requires a history from someone who knows the patient."
+  },
+  {
+   "id": "delir-sba-agitated",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Find and treat the cause",
+   "stem": "A 79-year-old man with mild dementia is being treated for pneumonia. This evening he is restless and trying to get out of bed, but he settles when his daughter talks to him. He is not a danger to himself or others. Oxygen saturation has fallen to 86% on air and glucose is 6.1 mmol/L.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Treat his hypoxia",
+     "role": "key",
+     "rows": [
+      35,
+      14,
+      34
+     ]
+    },
+    {
+     "t": "Give intramuscular haloperidol",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      34
+     ],
+     "why": "This may be indicated for severe agitation with immediate risk; he settles, and a cause needs treating first."
+    },
+    {
+     "t": "Give oral lorazepam",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      40
+     ],
+     "why": "Benzodiazepines can worsen or prolong delirium unless it is driven by alcohol or benzodiazepine withdrawal."
+    },
+    {
+     "t": "Apply bed restraints",
+     "role": "do not",
+     "rows": [
+      36
+     ],
+     "why": "Physical restraints should be avoided, as they can increase agitation and the risk of injury."
+    },
+    {
+     "t": "Arrange a memory clinic review",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      25
+     ],
+     "why": "A sudden change points to delirium, and its causes need treating as soon as possible."
+    }
+   ],
+   "idea": "Care for delirium should ensure adequate oxygenation, and potential causes should be removed before drugs are prescribed."
+  },
+  {
+   "id": "delir-sba-withdrawal",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medicines are a last resort",
+   "stem": "A 58-year-old man becomes agitated, sweaty and tremulous two days after admission with a broken ankle. He is seeing insects on the walls and does not know where he is. His wife says he drinks a bottle of vodka every day. Glucose, oxygen saturation and a CT head are normal.",
+   "task": "Which class of medicine fits the cause of his delirium?",
+   "options": [
+    {
+     "t": "A benzodiazepine",
+     "role": "key",
+     "rows": [
+      40
+     ]
+    },
+    {
+     "t": "An antipsychotic",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      38
+     ],
+     "why": "This may be used as a last resort for severe agitation with immediate risk, but does not shorten delirium."
+    },
+    {
+     "t": "An anticholinergic",
+     "role": "do not",
+     "rows": [
+      20,
+      18
+     ],
+     "why": "Anticholinergic medicines are consistently associated with causing delirium."
+    },
+    {
+     "t": "An opioid",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Opioids can alter mental status and increase the risk of delirium."
+    },
+    {
+     "t": "An antibiotic",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "Infection is a common trigger, but treating without a true infection may mean unnecessary antibiotics."
+    }
+   ],
+   "idea": "Benzodiazepines are problematic in delirium unless it is driven by alcohol or benzodiazepine withdrawal."
+  },
+  {
+   "id": "delir-sba-oxybutynin",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A vulnerable brain meets a stressor",
+   "stem": "A 77-year-old woman with urinary urgency started a new tablet last week. For two days she has been muddled, with good and bad spells, and she has seen children in her kitchen. She has no fever or pain. Examination, urine culture, blood tests and a CT head are normal. The new tablet is oxybutynin, an anticholinergic.",
+   "task": "Which mechanism best explains how this medicine led to her delirium?",
+   "options": [
+    {
+     "t": "Reduced acetylcholine activity",
+     "role": "key",
+     "rows": [
+      20,
+      18
+     ]
+    },
+    {
+     "t": "Reduced dopamine activity",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Excess dopamine, not a lack of it, contributes to hallucinations and agitation in delirium."
+    },
+    {
+     "t": "Release of inflammatory mediators",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      20
+     ],
+     "why": "This is how infection or surgery may lead to delirium; she has no sign of either."
+    },
+    {
+     "t": "Loss of normal sleep",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "Disrupted sleep lowers the threshold in older patients, but none is described here."
+    },
+    {
+     "t": "Low blood glucose",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      20
+     ],
+     "why": "Low glucose causes sudden confusion in people with diabetes; her blood tests are normal."
+    }
+   ],
+   "idea": "Acetylcholine deficiency is strongly implicated in delirium, and anticholinergic medicines are consistently associated with it."
+  },
+  {
+   "id": "delir-sba-bacteriuria",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What sets it off",
+   "stem": "An 86-year-old woman in a care home has been more confused for a day. She has no fever, urinary symptoms or abdominal pain. A urine sample sent routinely last week grew bacteria. She has not opened her bowels or drunk much for two days, and her mouth is dry. Observations and glucose are normal.",
+   "task": "What is the most appropriate response to the urine result?",
+   "options": [
+    {
+     "t": "Look for other causes, including dehydration",
+     "role": "key",
+     "rows": [
+      17,
+      14
+     ]
+    },
+    {
+     "t": "Start a course of oral antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "Urinary infection is a common trigger, but bacteria without symptoms may lead to unnecessary antibiotics."
+    },
+    {
+     "t": "Start antibiotics and a night sedative",
+     "role": "do not",
+     "rows": [
+      17,
+      19
+     ],
+     "why": "She has no sign of true infection, and sedatives such as benzodiazepines can worsen confusion."
+    },
+    {
+     "t": "Put the confusion down to dementia",
+     "role": "do not",
+     "rows": [
+      28,
+      33
+     ],
+     "why": "A sudden change should be managed as delirium until proven otherwise."
+    },
+    {
+     "t": "Repeat the culture before doing more",
+     "role": "do not",
+     "rows": [
+      25,
+      14
+     ],
+     "why": "Sudden confusion needs its cause assessed as soon as possible, and another culture would not explain it."
+    }
+   ],
+   "idea": "In delirium, be cautious about diagnosing asymptomatic bacteriuria, as treating without a true infection may mean unnecessary antibiotics."
+  }
+ ]
+}

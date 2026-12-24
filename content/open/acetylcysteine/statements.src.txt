@@ -1,0 +1,26 @@
+# Acetylcysteine: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: mhra-paracetamol-acetylcysteine, pmc12149667, pmc9399785.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | management | should | core | mhra-paracetamol-acetylcysteine | b2.s2 | Intravenous acetylcysteine | is | the antidote for paracetamol overdose.
+2 | mechanism | always | core | pmc12149667 | b7.s2 | Acetylcysteine | provides | cysteine and restores glutathione levels in the liver, which allows NAPQI to be detoxified.
+2p | mechanism | always | extension | pmc9399785 | b6.s13 | Acetylcysteine | is | a derivative of the amino acid cysteine, which can donate sulfhydryl groups.
+16 | pathophysiology | always | core | pmc12149667 | b5.s3 | A smaller amount (about 10%) of paracetamol (acetaminophen) | is oxidised by | the hepatic cytochrome CYP 2E1 to N-acetyl-para-benzo-quinone imine (NAPQI), a highly toxic metabolite.
+16 | pathophysiology | always | core | pmc12149667 | b5.s5 | In paracetamol (acetaminophen) overdose, too much NAPQI | overwhelms | the liver's glutathione, leading to oxidative stress, mitochondrial injury and liver cell death.
+3 | indications | should | core | mhra-paracetamol-acetylcysteine | b1+b9 | After paracetamol overdose, all patients with a timed plasma level on or above the single treatment line | should receive | acetylcysteine, regardless of risk factors.
+4,15 | indications | should | core | mhra-paracetamol-acetylcysteine | b1+b10 | When there is doubt about the timing of a paracetamol overdose, or it was staggered, | acetylcysteine should be given | without delay, and the nomogram should not be used.
+5 | indications | should | core | pmc9399785 | b248.s3 | Pregnant women with a paracetamol (acetaminophen) overdose | should be treated with | acetylcysteine as early as possible.
+5p | complications | may | extension | pmc9399785 | b248.s1 | In one study of pregnant women with a paracetamol (acetaminophen) overdose, | late treatment was linked with | more miscarriage and fetal death.
+6 | prognosis | always | core | mhra-paracetamol-acetylcysteine | b2.s2-s3 | Acetylcysteine for paracetamol overdose | is virtually fully effective at preventing liver damage if given | within 8 hours; after this time its effect falls substantially.
+6 | prognosis | always | core | pmc12149667 | b7.s3 | The severity of paracetamol (acetaminophen) toxicity | is determined by | the dose taken and the time from ingestion to acetylcysteine.
+6p | prognosis | always | core | pmc9399785 | b4.s1 | A review of acetylcysteine for paracetamol (acetaminophen) overdose | concluded that | it improves liver toxicity and reduces mortality.
+7 | side effects | may | core | pmc9399785 | b231.s2 | Side effects of acetylcysteine in the reviewed studies | were mainly | in the skin and not severe, such as erythema, urticaria and itching, along with anaphylactic reactions.
+7p | side effects | may | core | pmc9399785 | b231.s4+b231.s5 | Reactions to acetylcysteine, mostly intravenous, | can also include | angioedema or bronchospasm, often with a fast heart rate or low blood pressure.
+7p,12p | side effects | most | core | mhra-paracetamol-acetylcysteine | b6.s1 | Most of the common dose-related reactions to acetylcysteine | occur | early in the initial infusion.
+7p | management | always | core | pmc9399785 | b231.s6 | In the reviewed studies, reactions to acetylcysteine | were managed with | steroids, antihistamines and bronchodilators.
+8,14 | mechanism | usually | core | mhra-paracetamol-acetylcysteine | b7.s3 | Hypersensitivity-like reactions to acetylcysteine | are likely to be | anaphylactoid, meaning not immune-mediated, so they may not happen again on repeated exposure.
+9 | risk factors | may | core | pmc9399785 | b232.s1 | Risk factors for a reaction to acetylcysteine | include | female sex and a family history of allergy and asthma.
+10 | cautions | should | core | mhra-paracetamol-acetylcysteine | b7.s1-s2 | In paracetamol overdose, a patient who has reacted to intravenous acetylcysteine before | should still | receive it, because the benefits outweigh the risks.
+12 | management | should | core | mhra-paracetamol-acetylcysteine | b6.s2+b11 | The initial infusion of acetylcysteine | should be given | slowly, to reduce common dose-related reactions.
+11 | prevention | should | core | mhra-paracetamol-acetylcysteine | b5+b13 | Weight-based dosage tables for acetylcysteine | were introduced to | reduce administration errors, to which a complex dosing regimen was a major contributor.
+13 | management | should | core | pmc12149667 | b7.s1+b7.s4 | If a patient with paracetamol (acetaminophen) liver toxicity keeps deteriorating despite acetylcysteine, | the definitive treatment | is liver transplantation.

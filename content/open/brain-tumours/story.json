@@ -1,0 +1,182 @@
+{
+  "topic": "Brain tumours",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers primary and secondary tumours, glioblastoma and meningioma, symptoms by site, urgent referral, MRI and biopsy, steroids, driving and the main treatments.",
+  "not_covered": "The gaps list lumbar puncture, tumours in children, treatment of brain metastases and survival figures.",
+  "idea": "A brain tumour causes symptoms through where it sits and the pressure it adds; MRI finds it, tissue names it, and treatment depends on the type.",
+  "idea_rows": [
+    9,
+    12,
+    18,
+    21
+  ],
+  "steps": [
+    {
+      "h": "What grows, and where",
+      "bridge": "Cancerous brain tumours either start in the brain or spread into it from elsewhere.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Graded by how fast they grow and how likely they are to grow back after treatment."
+        },
+        {
+          "row": 4,
+          "short": "Glioblastoma: the most common and lethal primary malignant brain tumour in adults."
+        },
+        {
+          "row": 5,
+          "short": "Glioblastoma grows aggressively and infiltrates diffusely into the surrounding brain tissue."
+        },
+        {
+          "row": 6,
+          "short": "Meningioma: the most common primary tumour of the central nervous system; usually benign and slow growing."
+        },
+        {
+          "row": 7,
+          "short": "Most have no known cause. Risk may rise with age, past radiotherapy to the head, and genetic conditions such as neurofibromatosis and tuberous sclerosis."
+        }
+      ]
+    },
+    {
+      "h": "How it shows itself",
+      "bridge": "The symptoms of a brain tumour vary with the part of the brain affected.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Common: headaches, seizures, nausea, vomiting, drowsiness, memory or personality changes, one-sided weakness or paralysis, and vision or speech problems."
+        },
+        {
+          "row": 12,
+          "short": "In glioblastoma, headache often comes from raised intracranial pressure: tumour growth, cerebral oedema or blocked cerebrospinal fluid flow."
+        },
+        {
+          "row": 13,
+          "short": "Glioblastoma in motor, sensory or speech areas commonly causes weakness, numbness, vision changes or aphasia."
+        },
+        {
+          "row": 15,
+          "short": "A posterior fossa meningioma can block cerebrospinal fluid and present with papilloedema and early-morning headache."
+        },
+        {
+          "row": 10,
+          "short": "There may be no symptoms to begin with, or they may develop very slowly."
+        }
+      ]
+    },
+    {
+      "h": "When to act",
+      "bridge": "Headache is unusual as the only symptom of a non-cancerous brain tumour.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "With a non-cancerous tumour, a worsening or persistent headache is not usually the only symptom."
+        },
+        {
+          "row": 16,
+          "short": "Urgent GP appointment: headaches that keep coming, get worse, wake the person at night or are worse in the morning, or other symptoms that do not go away."
+        },
+        {
+          "row": 17,
+          "short": "Call 999 for a first seizure, or a headache that came on suddenly and is extremely painful."
+        }
+      ]
+    },
+    {
+      "h": "Scan, then tissue",
+      "bridge": "The main test for a brain tumour is a brain scan, usually MRI.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Glioblastoma on MRI: a contrast-enhancing mass with irregular borders, central necrosis and surrounding oedema, often called “ring-enhancing”."
+        },
+        {
+          "row": 20,
+          "short": "Meningioma on MRI: usually strong homogeneous enhancement; a dural tail can be seen in 72% but is not specific."
+        },
+        {
+          "row": 21,
+          "short": "A definitive diagnosis of glioblastoma requires tumour tissue, typically from stereotactic biopsy or resection."
+        }
+      ]
+    },
+    {
+      "h": "Swelling, seizures and driving",
+      "bridge": "Corticosteroids, particularly dexamethasone, reduce the oedema around a glioblastoma.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Dexamethasone relieves headache and improves neurological function in many patients with glioblastoma."
+        },
+        {
+          "row": 24,
+          "short": "Long-term steroids can cause muscle weakness, hyperglycaemia and osteoporosis."
+        },
+        {
+          "row": 25,
+          "short": "In glioblastoma without a history of seizures, prophylactic antiepileptic drugs are generally not recommended, but close monitoring is essential."
+        },
+        {
+          "row": 29,
+          "short": "People with a brain tumour must tell the DVLA, and may not be allowed to drive until after treatment."
+        }
+      ]
+    },
+    {
+      "h": "Treating the tumour",
+      "bridge": "Treatment depends on the type: glioblastoma and meningioma are managed very differently.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Newly diagnosed glioblastoma: typically maximal safe resection, radiotherapy and temozolomide."
+        },
+        {
+          "row": 27,
+          "short": "Small (≤3 cm), asymptomatic meningiomas found incidentally are commonly observed and followed with MRI scans."
+        },
+        {
+          "row": 28,
+          "short": "Meningiomas that cause symptoms, fail observation, or are large and expected to cause symptoms soon: surgical resection is the primary choice."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Brain tumours",
+          "url": "https://www.nhs.uk/conditions/brain-tumours/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Headache that wakes the person at night or is worse in the morning needs an urgent GP appointment.",
+    "In glioblastoma, dexamethasone treats the swelling around the tumour.",
+    "People with a brain tumour must tell the DVLA."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Whether lumbar puncture is safe"
+    },
+    {
+      "t": "Brain tumours in children"
+    },
+    {
+      "t": "Treatment of brain metastases"
+    },
+    {
+      "t": "Survival figures"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "topic": "Acetazolamide",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the enzyme acetazolamide blocks, its use in glaucoma and raised intracranial pressure, the acidosis it causes, and who should avoid it.",
+  "not_covered": "The gaps list doses, altitude advice, monitoring of blood tests, and how it compares with other treatments for raised intracranial pressure.",
+  "idea": "Acetazolamide blocks one enzyme in the eye, brain and kidney: this lowers pressure, but the loss of bicarbonate makes the blood acidic.",
+  "idea_rows": [
+    2,
+    4,
+    5,
+    10
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Acetazolamide is a carbonic anhydrase inhibitor.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "The enzyme turns carbon dioxide and water into bicarbonate and hydrogen ions, and back again."
+        },
+        {
+          "row": 4,
+          "short": "In the eye, blocking it reduces the formation of aqueous humour, which lowers the pressure."
+        },
+        {
+          "row": 5,
+          "short": "In the kidney, more bicarbonate leaves in the urine, so the urine turns alkaline and the blood acidic."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Acetazolamide is mainly used for eye diseases such as glaucoma.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "This drug group is standard treatment in many cases of acute angle-closure glaucoma, but should not be given again if a sulfonamide-related effusion is suspected."
+        },
+        {
+          "row": 9,
+          "short": "It may be used for raised intracranial pressure, although how well it works is questioned."
+        },
+        {
+          "row": 11,
+          "short": "Epilepsy and high-altitude disorders are further uses."
+        },
+        {
+          "row": 12,
+          "short": "In a trial in acute decompensated heart failure, adding it to loop diuretics was associated with a higher rate of successful decongestion at 72 h."
+        }
+      ]
+    },
+    {
+      "h": "Side effects",
+      "bridge": "The most common side effects of acetazolamide are tingling and dizziness.",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Metabolic acidosis causes most side effects, and shows as tiredness and stomach upset."
+        },
+        {
+          "row": 16,
+          "short": "This acidosis also limits its long-term use."
+        },
+        {
+          "row": 15,
+          "short": "Kidney stones are a risk."
+        }
+      ]
+    },
+    {
+      "h": "Cautions",
+      "bridge": "People with a past reaction to a sulfonamide should be considered at possible risk of a reaction to acetazolamide.",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Sudden loss of urine output should lead to stopping it at once, because crystals can block the kidneys."
+        },
+        {
+          "row": 20,
+          "short": "It is not recommended for women with epilepsy who could become pregnant."
+        },
+        {
+          "row": 21,
+          "short": "In a heart failure trial, eGFR ≤40 mL/min/1.73 m² was associated with a greater effect but also a greater risk of worsening renal function."
+        },
+        {
+          "row": 22,
+          "short": "It can increase the clearance of lithium by the kidneys."
+        }
+      ]
+    },
+    {
+      "h": "What it is not",
+      "bridge": "Dorzolamide and brinzolamide are related drugs given as eye drops, with fewer effects on the rest of the body.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "It is only a weak diuretic."
+        },
+        {
+          "row": 25,
+          "short": "Mannitol is an osmotic diuretic that is also used for high intracranial pressure or glaucoma."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Glaucoma",
+          "url": "https://www.nhs.uk/conditions/glaucoma/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Acetazolamide causes metabolic acidosis with alkaline urine.",
+    "Tingling is one of its most common side effects.",
+    "Sudden loss of urine output means stop it at once."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "Advice for travel to high altitude"
+    },
+    {
+      "t": "Which blood tests to monitor and how often"
+    },
+    {
+      "t": "How it compares with other treatments for raised intracranial pressure"
+    }
+  ]
+}

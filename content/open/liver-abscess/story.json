@@ -1,0 +1,172 @@
+{
+  "topic": "Liver abscess",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how organisms reach the liver, the usual bacteria, fever with right upper abdominal pain, imaging and aspiration, antibiotics with drainage, and amoebic abscess.",
+  "not_covered": "The gaps list antibiotic course length, size limits for drainage and the UK choice of luminal drug for amoebic abscess.",
+  "idea": "A liver abscess causes fever and right upper abdominal pain; image it, sample it, treat pyogenic abscess with intravenous antibiotics and usually drainage, and look for a source.",
+  "idea_rows": [
+    11,
+    18,
+    21,
+    22,
+    27
+  ],
+  "steps": [
+    {
+      "h": "How infection reaches the liver",
+      "bridge": "Liver abscess can be bacterial (pyogenic) or amoebic.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Most have traditionally been polymicrobial, secondary to biliary disease, appendicitis or abdominal sepsis."
+        },
+        {
+          "row": 7,
+          "short": "In a London cohort, the most common bacteria were Escherichia coli, Klebsiella and the Streptococcus milleri group."
+        },
+        {
+          "row": 6,
+          "short": "Diabetes appears to be a major risk factor for pyogenic abscess and is associated with severe disease."
+        },
+        {
+          "row": 9,
+          "short": "Hypervirulent Klebsiella can spread from the gut through the portal vein."
+        },
+        {
+          "row": 3,
+          "short": "In Europe, amoebic abscess is rare and usually imported."
+        }
+      ]
+    },
+    {
+      "h": "Fever and right upper quadrant pain",
+      "bridge": "Amoebic and pyogenic liver abscesses present similarly.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Both cause fever, right upper quadrant pain and hepatomegaly."
+        },
+        {
+          "row": 12,
+          "short": "Amoebic abscess may also cause nausea, vomiting, weakness, weight loss and shoulder pain, with or without jaundice."
+        },
+        {
+          "row": 14,
+          "short": "Clinical or radiological features cannot tell the two apart, although amoebic abscess is more common in young male patients with a history of travel."
+        }
+      ]
+    },
+    {
+      "h": "Scan it, then sample it",
+      "bridge": "Imaging finds a liver abscess, and culture names the cause.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 16,
+          "short": "In suspected amoebic abscess, a negative ultrasound should be followed by CT, which is more sensitive."
+        },
+        {
+          "row": 18,
+          "short": "Culture of aspirated fluid is the most effective way to get a microbiological diagnosis."
+        },
+        {
+          "row": 19,
+          "short": "In pyogenic abscess, aspirate culture gave a diagnosis more often than blood culture."
+        },
+        {
+          "row": 20,
+          "short": "A UK service did amoebic serology when Entamoeba histolytica was suspected."
+        },
+        {
+          "row": 13,
+          "short": "Klebsiella liver abscess frequently shows raised liver enzymes, leukocytosis, increased C-reactive protein and reduced albumin."
+        }
+      ]
+    },
+    {
+      "h": "Antibiotics and drainage",
+      "bridge": "Pyogenic liver abscess needs intravenous broad-spectrum antibiotics.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Antibiotics with image-guided percutaneous treatment should be considered first line."
+        },
+        {
+          "row": 24,
+          "short": "Options include percutaneous aspiration, percutaneous drainage and open surgical drainage."
+        },
+        {
+          "row": 23,
+          "short": "Resistance to common empirical antibiotics makes early identification of the organism important."
+        }
+      ]
+    },
+    {
+      "h": "Amoebic abscess is different",
+      "bridge": "Amoebic liver abscess generally does not need drainage.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "It can be treated with shorter antimicrobial courses than pyogenic abscess."
+        },
+        {
+          "row": 26,
+          "short": "In Sri Lanka, treatment includes metronidazole, with a luminal drug such as paromomycin to clear the bowel."
+        }
+      ]
+    },
+    {
+      "h": "Find the source, watch for spread",
+      "bridge": "Pyogenic liver abscess can be a clue to disease elsewhere.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 27,
+          "short": "If pyogenic liver abscess has no obvious source, luminal imaging or colonoscopy should be seriously considered, as malignancy can easily be missed."
+        },
+        {
+          "row": 28,
+          "short": "Hypervirulent Klebsiella can spread through the blood; endophthalmitis, meningitis and brain abscesses are among the most devastating complications."
+        },
+        {
+          "row": 29,
+          "short": "These complications are common when diagnosis or drainage is delayed."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Abscess",
+          "url": "https://www.nhs.uk/conditions/abscess/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Fever with right upper quadrant pain and hepatomegaly can be a liver abscess.",
+    "Pyogenic abscess needs intravenous antibiotics, with image-guided drainage considered first line.",
+    "An abscess with no obvious source should prompt a search for gastrointestinal cancer."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long to give antibiotics"
+    },
+    {
+      "t": "How large an abscess must be to need drainage"
+    },
+    {
+      "t": "Which luminal drug is used in the UK for amoebic abscess"
+    }
+  ]
+}

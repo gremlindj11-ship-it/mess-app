@@ -1,0 +1,437 @@
+{
+ "topic": "Haemorrhoids",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "piles-999",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to get help",
+   "stem": "A man with known piles is passing a lot of blood with large clots, and the bleeding will not stop.",
+   "task": "What should he do?",
+   "options": [
+    {
+     "t": "Go to A&E or call 999",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Book a non-urgent GP appointment",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Bleeding that will not stop, a lot of blood or large clots need A&E or 999."
+    },
+    {
+     "t": "Ask a pharmacist for a cream",
+     "role": "do not",
+     "rows": [
+      9,
+      6
+     ],
+     "why": "Creams ease pain, itching and swelling; heavy bleeding that will not stop needs A&E or 999."
+    }
+   ],
+   "idea": "With piles, bleeding that will not stop, a lot of blood or large clots, or severe pain need A&E or 999."
+  },
+  {
+   "id": "piles-ibuprofen",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Home care first",
+   "stem": "A woman with bleeding piles asks which painkiller to avoid.",
+   "task": "Which advice fits best?",
+   "options": [
+    {
+     "t": "Avoid ibuprofen while piles are bleeding",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Take ibuprofen, as it helps bleeding stop",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "People should not take ibuprofen if piles are bleeding."
+    },
+    {
+     "t": "Codeine is the best choice for piles",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Codeine can cause constipation, so people with piles should not take it."
+    }
+   ],
+   "idea": "People with piles should not take ibuprofen if piles are bleeding, or codeine, which can cause constipation."
+  },
+  {
+   "id": "piles-urgent",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to get help",
+   "stem": "A man with piles has painless bleeding from his bottom. He has no fever and the bleeding has stopped.",
+   "task": "What is the most fitting next step?",
+   "options": [
+    {
+     "t": "Urgent GP appointment or NHS 111",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Nothing, as painless bleeding is harmless",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Painless bleeding from the bottom needs an urgent GP appointment or NHS 111."
+    },
+    {
+     "t": "Call 999 straight away",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "999 or A&E is for bleeding that will not stop, a lot of blood or large clots, or severe pain."
+    }
+   ],
+   "idea": "With piles, painless bleeding from the bottom, pus leaking, or a high temperature and feeling unwell need an urgent GP appointment or NHS 111."
+  },
+  {
+   "id": "piles-sba-thrombosis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What it feels like",
+   "stem": "A 38-year-old man has had severe, constant anal pain since lifting a heavy sofa yesterday. It is worse when he sits. His temperature is 36.7 °C. At the anal margin there is a single 1.5 cm firm, tense, bluish lump under the skin. It is very tender and not fluctuant, and the skin around it looks normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Thrombosed external haemorrhoid",
+     "role": "key",
+     "rows": [
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Perianal abscess",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      23
+     ],
+     "why": "An abscess is fluctuant with spreading redness, heat and fever; he has none of these."
+    },
+    {
+     "t": "Strangulated internal haemorrhoids",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is a swollen prolapse that cannot be reduced, not a single lump under the skin at the margin."
+    },
+    {
+     "t": "Grade II internal haemorrhoid",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "This prolapses on defecation and goes back by itself, and is less pain-sensitive."
+    },
+    {
+     "t": "Complete rectal prolapse",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This shows concentric folds of bowel wall, not a firm nodule under the skin."
+    }
+   ],
+   "idea": "Sudden constant anal pain with a firm bluish nodule at the anal margin suggests external haemorrhoidal thrombosis."
+  },
+  {
+   "id": "piles-sba-banding",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Hospital treatment",
+   "stem": "A 46-year-old woman has bright red bleeding with most bowel movements. For three months she has eaten more fibre, taken a laxative and avoided straining, with little change. Colonoscopy last month showed only haemorrhoids. On proctoscopy, internal haemorrhoids come down when she strains and go back by themselves. There is no external component.",
+   "task": "What is the most appropriate next treatment?",
+   "options": [
+    {
+     "t": "Rubber band ligation",
+     "role": "key",
+     "rows": [
+      18,
+      19,
+      17
+     ]
+    },
+    {
+     "t": "Excisional haemorrhoidectomy",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "Surgery is generally for advanced, refractory or combined disease, and it brings more pain and slower recovery."
+    },
+    {
+     "t": "Stapled haemorrhoidopexy",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      20
+     ],
+     "why": "This is for large piles or those not helped by other hospital treatments."
+    },
+    {
+     "t": "Codeine and a steroid cream",
+     "role": "do not",
+     "rows": [
+      5,
+      18
+     ],
+     "why": "Codeine can cause constipation, and first-line conservative measures have already failed."
+    },
+    {
+     "t": "Incision and drainage",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This does not treat internal haemorrhoids, and she has no signs of an abscess."
+    }
+   ],
+   "idea": "Office-based procedures such as rubber band ligation are used for grade II internal haemorrhoids after conservative measures fail."
+  },
+  {
+   "id": "piles-sba-surgery",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Hospital treatment",
+   "stem": "A 57-year-old man has bleeding and a lump that he has to push back after every bowel movement. Two sessions of rubber band ligation have not helped. Examination shows large internal haemorrhoids with sizeable external components. Colonoscopy shows no other cause. He is fit and wants the treatment least likely to need repeating.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Excisional haemorrhoidectomy",
+     "role": "key",
+     "rows": [
+      20,
+      21,
+      17
+     ]
+    },
+    {
+     "t": "Infrared coagulation",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "Office-based procedures are mainly for grades I and II after conservative measures fail, and banding has already failed."
+    },
+    {
+     "t": "Injection sclerotherapy",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "This is an office-based option for milder internal disease, not refractory disease with external components."
+    },
+    {
+     "t": "Radiofrequency ablation",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This may be considered in selected internal haemorrhoids; he has combined internal and external disease."
+    },
+    {
+     "t": "Osmotic laxatives and fibre only",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      20
+     ],
+     "why": "Conservative treatment comes first at every grade, but his disease has not responded to procedures either."
+    }
+   ],
+   "idea": "Surgery is generally reserved for advanced, refractory or combined internal and external haemorrhoids."
+  },
+  {
+   "id": "piles-sba-dentate",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Swollen blood vessels",
+   "stem": "A 34-year-old woman who gave birth eight weeks ago notices bright red blood on the paper after passing stool. She has no pain at all. Proctoscopy shows two engorged internal haemorrhoids that bleed on contact. There is no fissure, and the rest of the examination is normal.",
+   "task": "What best explains why her haemorrhoids are painless?",
+   "options": [
+    {
+     "t": "They arise above the dentate line",
+     "role": "key",
+     "rows": [
+      15,
+      16
+     ]
+    },
+    {
+     "t": "They are covered by anoderm",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "Anoderm covers external haemorrhoids, which are more often painful."
+    },
+    {
+     "t": "They come from the inferior haemorrhoidal plexus",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      16
+     ],
+     "why": "This is where external haemorrhoidal thrombosis forms, and that causes severe pain."
+    },
+    {
+     "t": "They have become strangulated by the sphincter",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      16
+     ],
+     "why": "Strangulation makes internal haemorrhoids painful, and it needs a prolapse that cannot be reduced."
+    },
+    {
+     "t": "They have not yet prolapsed from the canal",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "Prolapse sets the grade; internal haemorrhoids are less pain-sensitive because of where they arise."
+    }
+   ],
+   "idea": "Internal haemorrhoids arise above the dentate line and are less pain-sensitive unless complicated."
+  },
+  {
+   "id": "piles-sba-prolapse",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When to get help",
+   "stem": "An 82-year-old woman has a mass that comes out of her anus on straining. She has leaked stool for a year. When she strains, a red tube of bowel about 7 cm long appears, with circular folds running all the way round it. It goes back with gentle pressure and is not painful.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Complete rectal prolapse",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Grade III internal haemorrhoids",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      28
+     ],
+     "why": "These need reducing by hand, but haemorrhoids show radial folds, not circular ones."
+    },
+    {
+     "t": "Strangulated internal haemorrhoids",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "These cannot be reduced and become congested, and their folds are radial."
+    },
+    {
+     "t": "Thrombosed external haemorrhoid",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "This is a firm, painful nodule at the anal margin."
+    },
+    {
+     "t": "Prolapsing rectal cancer",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "A rectal mass is a concern with a sudden new prolapse; circular folds all round point to the full bowel wall."
+    }
+   ],
+   "idea": "Concentric folds point to complete rectal prolapse, while radial folds are characteristic of haemorrhoids."
+  },
+  {
+   "id": "piles-sba-redflag",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to get help",
+   "stem": "A 69-year-old man with no previous bowel or anal problems comes to the emergency department. This morning a fleshy lump appeared at his anus for the first time after he passed stool. It is irregular, bleeds slightly and is only mildly tender. The junior doctor plans to push it back and book treatment for haemorrhoids.",
+   "task": "What should be done before any attempt at treatment?",
+   "options": [
+    {
+     "t": "Urgent rectosigmoidoscopy",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Manual reduction under sedation",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "A mass must be excluded first when a prolapse appears suddenly in someone with no history of haemorrhoids."
+    },
+    {
+     "t": "Rubber band ligation of the lump",
+     "role": "do not",
+     "rows": [
+      19,
+      29
+     ],
+     "why": "Banding is for persistent symptomatic internal haemorrhoids; the nature of this lump is not known."
+    },
+    {
+     "t": "A two-week trial of fibre and laxatives",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      29
+     ],
+     "why": "Conservative treatment is first-line for haemorrhoids, but it would delay finding a tumour here."
+    },
+    {
+     "t": "Emergency excisional haemorrhoidectomy",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      29
+     ],
+     "why": "Surgery is for advanced or refractory haemorrhoids, and rectosigmoidoscopy should come before any operation."
+    }
+   ],
+   "idea": "A sudden prolapse in someone with no history of haemorrhoids needs urgent rectosigmoidoscopy before reduction or surgery."
+  }
+ ]
+}

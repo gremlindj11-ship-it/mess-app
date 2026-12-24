@@ -1,0 +1,270 @@
+{
+ "topic": "Rhesus disease",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "rh-sba-antid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Stop her being primed",
+   "stem": "A 27-year-old woman in her first pregnancy is seen at 28 weeks. Her blood group is A RhD negative and her antibody screen is negative. Testing of fetal DNA in her blood predicts an RhD-positive baby. She has had no bleeding and feels well.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Offer anti-D immunoglobulin now",
+     "role": "key",
+     "rows": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "Offer anti-D only after the birth",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "This does not prevent sensitisation during the pregnancy."
+    },
+    {
+     "t": "Offer it only if antibodies appear",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Anti-D does not work once she has antibodies."
+    },
+    {
+     "t": "Offer it only if she has bleeding",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "It is recommended routinely as well as after possible sensitising events."
+    },
+    {
+     "t": "Arrange weekly scans for hydrops",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      8
+     ],
+     "why": "Extra monitoring is for women who already have antibodies."
+    }
+   ],
+   "idea": "A D-negative woman carrying a D-positive baby should be offered anti-D to stop her making antibodies."
+  },
+  {
+   "id": "rh-sba-sensit",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When antibodies are there",
+   "stem": "A 33-year-old woman in her third pregnancy has blood group O RhD negative. Her booking test finds anti-D antibodies, and their level is rising. Testing of fetal DNA predicts an RhD-positive baby. She did not receive anti-D after her last birth abroad.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Monitor the baby for anaemia in fetal medicine",
+     "role": "key",
+     "rows": [
+      24,
+      23
+     ]
+    },
+    {
+     "t": "Give a larger dose of anti-D immunoglobulin",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Anti-D does not work once antibodies are present, whatever the dose."
+    },
+    {
+     "t": "Give anti-D after the birth of this baby",
+     "role": "do not",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "She is already sensitised, so this would not help."
+    },
+    {
+     "t": "Repeat the fetal DNA test in the third trimester",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "The baby's type is already predicted, and this does not show whether the baby is anaemic."
+    },
+    {
+     "t": "Provide routine antenatal care until term",
+     "role": "do not",
+     "rows": [
+      24,
+      8
+     ],
+     "why": "Untreated anaemia can lead to hydrops and death of the fetus."
+    }
+   ],
+   "idea": "Anti-D does not work once the mother has antibodies; a D-positive baby then needs extra scans and blood tests."
+  },
+  {
+   "id": "rh-sba-hydrops",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When antibodies are there",
+   "stem": "A 35-year-old woman with known anti-D antibodies is 25 weeks pregnant with an RhD-positive baby. Doppler ultrasound suggests severe fetal anaemia, and there is a thin rim of fluid around the fetal liver. The baby is moving, and she is well.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Intrauterine red cell transfusion",
+     "role": "key",
+     "rows": [
+      25,
+      8
+     ]
+    },
+    {
+     "t": "Immediate caesarean section",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Early delivery is an option later in pregnancy; at this stage the baby would be extremely premature."
+    },
+    {
+     "t": "Exchange transfusion of the mother",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      25
+     ],
+     "why": "Exchange transfusion is a treatment for the newborn, and the mother is not the one who is anaemic."
+    },
+    {
+     "t": "Maternal anti-D immunoglobulin",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "This does not work once antibodies have formed."
+    },
+    {
+     "t": "Maternal iron infusion",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "The baby's anaemia is due to haemolysis by antibodies, not to a lack of iron."
+    }
+   ],
+   "idea": "Treatment of haemolytic disease before birth relies mainly on intrauterine transfusion."
+  },
+  {
+   "id": "rh-sba-abo",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When antibodies are there",
+   "stem": "A term baby girl is jaundiced at 20 hours of age, with a haemoglobin of 138 g/L and spherocytes on her blood film. She is her mother's first child. The mother is group O RhD positive with no other antibodies found, and the baby is group A RhD positive. The direct antiglobulin test is negative.",
+   "task": "What is the most likely cause of the jaundice?",
+   "options": [
+    {
+     "t": "ABO haemolytic disease",
+     "role": "key",
+     "rows": [
+      16,
+      29
+     ]
+    },
+    {
+     "t": "Rhesus D haemolytic disease",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      16
+     ],
+     "why": "The mother is RhD positive, so she does not make anti-D."
+    },
+    {
+     "t": "Physiological jaundice",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This does not start on the first day or cause haemolysis."
+    },
+    {
+     "t": "Breast milk jaundice",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This is a later and prolonged jaundice without haemolysis."
+    },
+    {
+     "t": "Biliary atresia",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This causes conjugated jaundice with pale stools, not early haemolysis."
+    }
+   ],
+   "idea": "Haemolytic disease can occur in babies of RhD-positive mothers, and a negative direct antiglobulin test does not rule it out."
+  },
+  {
+   "id": "rh-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Primed the first time",
+   "stem": "A 30-year-old woman who is RhD negative had no antenatal care in her first pregnancy, and gave birth at home to a healthy RhD-positive boy. She was not given anti-D. In her second pregnancy, the RhD-positive baby becomes severely anaemic.",
+   "task": "Which mechanism best explains why the second baby was affected?",
+   "options": [
+    {
+     "t": "Maternal IgG formed after the first birth crosses the placenta",
+     "role": "key",
+     "rows": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "t": "Fetal antibodies formed in the womb attack the baby's own cells",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      2
+     ],
+     "why": "The antibodies come from the mother, not from the fetus."
+    },
+    {
+     "t": "Maternal anti-A and anti-B are made for the first time",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "These cause ABO incompatibility, which does not depend on an earlier pregnancy."
+    },
+    {
+     "t": "Fetal red cells are destroyed by a lack of maternal vitamin K",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "The disease is an immune attack on the baby's red cells."
+    },
+    {
+     "t": "Maternal red cells cross over and are destroyed in the fetal spleen",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "Fetal cells enter the mother's blood; her antibodies then cross to the baby."
+    }
+   ],
+   "idea": "Sensitisation does not usually affect the pregnancy in which it happens, but in a later pregnancy IgG antibodies cross the placenta."
+  }
+ ]
+}
