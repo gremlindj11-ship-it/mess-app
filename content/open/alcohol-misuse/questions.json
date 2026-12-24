@@ -1,0 +1,61 @@
+{
+ "topic": "Alcohol misuse",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "alcohol-sba-he",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Seizures and delirium tremens",
+   "stem": "A 61-year-old man with alcohol-related cirrhosis has become confused over two days. He last drank alcohol two weeks ago. He is jaundiced and has ascites. His speech is slow and slurred, and his outstretched hands flap. Eye movements and gait are normal. He has had no falls or head injury.",
+   "task": "What is the most likely cause of his confusion?",
+   "options": [
+    {
+     "t": "Hepatic encephalopathy",
+     "role": "key",
+     "rows": [
+      31
+     ]
+    },
+    {
+     "t": "Delirium tremens",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      31
+     ],
+     "why": "This is marked by agitation, fever and tachycardia; flapping tremor with jaundice and ascites suggests the liver."
+    },
+    {
+     "t": "Wernicke's encephalopathy",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      31
+     ],
+     "why": "Confusion alone can be Wernicke's, so it must be thought of, but it does not explain a flapping tremor."
+    },
+    {
+     "t": "Korsakoff's syndrome",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      31
+     ],
+     "why": "This is a chronic memory disorder, not two days of confusion with liver signs."
+    },
+    {
+     "t": "Subdural haematoma",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "It should be looked for in delirium, but flapping tremor with liver signs points elsewhere."
+    }
+   ],
+   "idea": "Hepatic encephalopathy can mimic delirium tremens; flapping tremor, slow slurred speech, jaundice and ascites point to it."
+  }
+ ]
+}

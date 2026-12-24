@@ -1,0 +1,281 @@
+{
+ "topic": "Varicose veins",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "vv-sba-ablation",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The order of treatment",
+   "stem": "A 48-year-old hairdresser has aching, heavy legs with bulging veins along her left inner thigh and calf. Symptoms persist despite weight loss and leg raising. Her foot pulses are normal. Duplex ultrasound confirms reflux in the great saphenous vein, which is suitable for any treatment.",
+   "task": "What is the most appropriate treatment to offer first?",
+   "options": [
+    {
+     "t": "Endothermal ablation",
+     "role": "key",
+     "rows": [
+      19,
+      20
+     ]
+    },
+    {
+     "t": "Ultrasound-guided foam sclerotherapy",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      19
+     ],
+     "why": "This is usually offered if endothermal ablation is not suitable; hers is suitable."
+    },
+    {
+     "t": "Ligation and stripping",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      19
+     ],
+     "why": "Surgery may be offered if simpler procedures are not suitable."
+    },
+    {
+     "t": "Long-term compression stockings",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      19
+     ],
+     "why": "Stockings are for people in whom procedures are not suitable or not needed."
+    },
+    {
+     "t": "Further self-care measures alone",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      17
+     ],
+     "why": "These have not controlled her symptoms, and she has been referred for treatment."
+    }
+   ],
+   "idea": "Endothermal ablation is usually the first choice of treatment for varicose veins."
+  },
+  {
+   "id": "vv-sba-abpi",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Check the veins, and the arteries",
+   "stem": "A 72-year-old man with varicose veins, type 2 diabetes and a long smoking history has itchy, brown, scaly skin above both ankles. A nurse plans to fit compression stockings. His foot pulses are hard to feel.",
+   "task": "What should be done before compression is applied?",
+   "options": [
+    {
+     "t": "Measure his ankle brachial pressure index",
+     "role": "key",
+     "rows": [
+      16,
+      24
+     ]
+    },
+    {
+     "t": "Arrange duplex ultrasound of his leg veins",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "This confirms varicose veins and plans treatment; it is his arterial supply that decides if compression is safe."
+    },
+    {
+     "t": "Advise him to raise his legs for two weeks",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      16
+     ],
+     "why": "Raising the legs may ease symptoms but does not show whether compression is safe."
+    },
+    {
+     "t": "Treat the saphenous veins by foam sclerotherapy",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      16
+     ],
+     "why": "This treats the varicose veins and does not check the arteries."
+    },
+    {
+     "t": "Check his serum albumin and thyroid function",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      16
+     ],
+     "why": "These look for other causes of ankle oedema, not for arterial disease."
+    }
+   ],
+   "idea": "An ankle brachial pressure index checks for an arterial problem, in which case compression may not be safe."
+  },
+  {
+   "id": "vv-sba-preg",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The order of treatment",
+   "stem": "A 31-year-old woman who is 28 weeks pregnant has new varicose veins with aching at the end of the day. There is no calf tenderness, unequal swelling or skin change. She asks whether the veins can be treated now.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Compression stockings and review after the birth",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Endothermal ablation before the birth",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      26
+     ],
+     "why": "This is usually the first choice, but procedures are not usually recommended during pregnancy."
+    },
+    {
+     "t": "Foam sclerotherapy before the birth",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      26
+     ],
+     "why": "Procedures are not usually recommended during pregnancy."
+    },
+    {
+     "t": "Ligation and stripping at the time of birth",
+     "role": "do not",
+     "rows": [
+      22,
+      26
+     ],
+     "why": "Surgery is not usually recommended during pregnancy, and the veins often improve afterwards."
+    },
+    {
+     "t": "Ablation soon after the birth, whatever the symptoms",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      18
+     ],
+     "why": "The veins often get better or go away after the birth, so wait and see whether treatment is needed."
+    }
+   ],
+   "idea": "In pregnancy, compression stockings may be used, but procedures or surgery are not usually recommended and the veins often improve after the birth."
+  },
+  {
+   "id": "vv-sba-pts",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who gets them",
+   "stem": "A 57-year-old man has had a swollen, aching right leg with varicose veins and brown skin above the ankle for 3 years. It began some months after he was treated for a painful, swollen right calf that followed a long-haul flight. His left leg is normal.",
+   "task": "What is the most likely underlying cause?",
+   "options": [
+    {
+     "t": "Previous deep vein thrombosis",
+     "role": "key",
+     "rows": [
+      7,
+      6
+     ]
+    },
+    {
+     "t": "Inherited weakness of the vein wall",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      7
+     ],
+     "why": "A family history makes varicose veins more likely, but the timing after a swollen calf points to an earlier clot."
+    },
+    {
+     "t": "Cardiac failure",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      7
+     ],
+     "why": "This causes ankle oedema, but one-sided disease with varicose veins points to the veins."
+    },
+    {
+     "t": "Hypoalbuminaemia",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      7
+     ],
+     "why": "This can cause ankle oedema, but would not explain a one-sided problem that followed a swollen calf."
+    },
+    {
+     "t": "Prolonged standing at work",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      7
+     ],
+     "why": "This makes varicose veins more likely, but does not explain the sudden start in one leg."
+    }
+   ],
+   "idea": "A previous acute deep vein thrombosis is the most common cause of secondary chronic venous disease from damaged vein walls and valves."
+  },
+  {
+   "id": "vv-sba-ulcer",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "A 69-year-old woman with long-standing varicose veins has a shallow, weeping wound above her left inner ankle that has not healed for 2 months. The surrounding skin is brown and hardened. Her ankle brachial pressure index is normal.",
+   "task": "What is the main process that led to this wound?",
+   "options": [
+    {
+     "t": "High pressure in the leg veins damaging the skin",
+     "role": "key",
+     "rows": [
+      28,
+      3
+     ]
+    },
+    {
+     "t": "Poor arterial blood flow starving the skin",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      28
+     ],
+     "why": "An arterial problem would give a significant difference between ankle and arm pressures; hers is normal."
+    },
+    {
+     "t": "Fluid build-up caused by a failing heart",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      28
+     ],
+     "why": "Cardiac failure can cause ankle oedema, but the skin changes and varicose veins point to venous disease."
+    },
+    {
+     "t": "Clot in a superficial vein blocking flow in the skin",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "Superficial vein thrombosis causes hard, painful veins rather than a slow-healing wound."
+    },
+    {
+     "t": "Low thyroid hormone thickening the skin",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      28
+     ],
+     "why": "Hypothyroidism is another cause of leg oedema, but does not explain this ulcer with varicose veins."
+    }
+   ],
+   "idea": "Venous leg ulcers can happen when high pressure in the leg veins damages the skin."
+  }
+ ]
+}

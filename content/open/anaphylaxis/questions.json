@@ -1,0 +1,173 @@
+{
+ "topic": "Anaphylaxis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ana-sba-asthma",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Spotting it",
+   "stem": "A 17-year-old boy with asthma and a nut allergy becomes acutely breathless in a restaurant. In the ambulance he has a tight throat, widespread wheeze, vomiting and faintness, and there is no rash. Back-to-back salbutamol nebulisers have made no difference. Blood pressure is 86/50 mmHg.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Anaphylaxis",
+     "role": "key",
+     "rows": [
+      15,
+      16,
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Acute severe asthma",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      15
+     ],
+     "why": "Anaphylaxis has been mistaken for this; vomiting, throat tightness and low blood pressure do not fit asthma alone."
+    },
+    {
+     "t": "Mild allergic reaction",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      15
+     ],
+     "why": "This may be limited to the skin; he has breathing and circulation problems."
+    },
+    {
+     "t": "Panic attack",
+     "role": "do not",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "Sudden breathing and circulation problems should be taken as anaphylaxis, even with no rash."
+    },
+    {
+     "t": "Food poisoning",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      15
+     ],
+     "why": "Vomiting is common when food triggers anaphylaxis, and this does not explain his wheeze."
+    }
+   ],
+   "idea": "Severe anaphylaxis may occur without typical skin features, and it has been misdiagnosed as severe asthma."
+  },
+  {
+   "id": "ana-sba-biphasic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Afterwards",
+   "stem": "A 22-year-old man was treated for anaphylaxis to peanut with one dose of adrenaline and all his symptoms cleared. Five hours later, still in the observation unit, he develops wheeze, facial swelling and light-headedness. He has had only water since arriving and has been given no new medicines.",
+   "task": "What best explains the return of his symptoms?",
+   "options": [
+    {
+     "t": "Biphasic reaction",
+     "role": "key",
+     "rows": [
+      33
+     ]
+    },
+    {
+     "t": "Fresh allergen exposure",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      33
+     ],
+     "why": "He has had only water and no new medicines since the first reaction."
+    },
+    {
+     "t": "Adrenaline side effect",
+     "role": "do not",
+     "rows": [
+      21,
+      33
+     ],
+     "why": "Adrenaline reverses bronchospasm and swelling; it does not cause them."
+    },
+    {
+     "t": "Undertreated asthma",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      33
+     ],
+     "why": "Wheeze alone might suggest this, but he also has facial swelling and light-headedness."
+    },
+    {
+     "t": "Allergy to latex tubing",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      33
+     ],
+     "why": "Nothing in the story suggests a new trigger, and the timing fits a return of the first reaction."
+    }
+   ],
+   "idea": "Anaphylaxis may resolve and then return several hours later without further contact with the allergen."
+  },
+  {
+   "id": "ana-sba-shock",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What the mediators do",
+   "stem": "A 50-year-old woman develops anaphylaxis after intravenous contrast. She is flushed and faint with a blood pressure of 70/38 mmHg. After intramuscular adrenaline she improves only slightly, and the team gives a rapid bolus of intravenous crystalloid.",
+   "task": "Which process best explains why she needs intravenous fluid?",
+   "options": [
+    {
+     "t": "Loss of venous tone with leaky vessels",
+     "role": "key",
+     "rows": [
+      14,
+      28
+     ]
+    },
+    {
+     "t": "Bronchoconstriction caused by leukotrienes",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      14
+     ],
+     "why": "This explains wheeze, not low blood pressure."
+    },
+    {
+     "t": "Heart muscle damage from the contrast medium",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      12
+     ],
+     "why": "Mediators can impair the heart, but the main fault is reduced venous return."
+    },
+    {
+     "t": "Mucosal swelling narrowing the upper airway",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      14
+     ],
+     "why": "This threatens the airway and responds to adrenaline; fluid does not treat it."
+    },
+    {
+     "t": "Fluid losses from vomiting and diarrhoea",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      14
+     ],
+     "why": "These can occur, particularly with food triggers, but she has not had them."
+    }
+   ],
+   "idea": "Anaphylactic shock comes from a profound loss of venous tone and fluid leaking from vessels, which reduce venous return."
+  }
+ ]
+}

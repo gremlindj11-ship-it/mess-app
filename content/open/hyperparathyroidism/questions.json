@@ -1,0 +1,113 @@
+{
+ "topic": "Hyperparathyroidism",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hyperpt-sba-secondary",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Three kinds of overactivity",
+   "stem": "A 58-year-old man with long-standing chronic kidney disease has bone pain. Adjusted calcium is just below the reference range, phosphate is raised and parathyroid hormone is markedly raised. He has not had a kidney transplant.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Secondary hyperparathyroidism",
+     "role": "key",
+     "rows": [
+      4,
+      5
+     ]
+    },
+    {
+     "t": "Primary hyperparathyroidism",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      5
+     ],
+     "why": "Primary disease raises calcium; his is low."
+    },
+    {
+     "t": "Tertiary hyperparathyroidism",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "This also follows chronic kidney disease, but with persistent hypercalcaemia."
+    },
+    {
+     "t": "Familial hypocalciuric hypercalcaemia",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      5
+     ],
+     "why": "This is a benign condition that mimics primary disease, with a raised calcium."
+    },
+    {
+     "t": "Normocalcaemic hyperparathyroidism",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "This is diagnosed only when secondary causes such as renal insufficiency have been excluded."
+    }
+   ],
+   "idea": "In secondary hyperparathyroidism, parathyroid hormone is raised in response to a low calcium or high phosphate, so calcium is low or normal."
+  },
+  {
+   "id": "hyperpt-sba-negativescan",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Surgery and its alternatives",
+   "stem": "A 55-year-old woman has primary hyperparathyroidism with recurrent kidney stones. Familial hypocalciuric hypercalcaemia has been excluded and she has agreed to surgery. Neck ultrasound and sestamibi scans show no abnormal gland.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Go ahead with parathyroidectomy, expecting disease of several glands",
+     "role": "key",
+     "rows": [
+      27,
+      30
+     ]
+    },
+    {
+     "t": "Withdraw the diagnosis, as neither scan shows an adenoma",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Imaging neither confirms nor excludes the diagnosis."
+    },
+    {
+     "t": "Repeat both of the localisation scans before deciding on surgery",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Repeating negative tests adds little information and delays surgery."
+    },
+    {
+     "t": "Start a low calcium diet and review her calcium after a year",
+     "role": "do not",
+     "rows": [
+      35
+     ],
+     "why": "Restricting calcium may stimulate more parathyroid hormone."
+    },
+    {
+     "t": "Start alendronate to bring her calcium level down before any surgery",
+     "role": "do not",
+     "rows": [
+      34
+     ],
+     "why": "Bisphosphonates increase bone density but do not reduce calcium."
+    }
+   ],
+   "idea": "A negative scan suggests disease of several glands; it does not remove the reason to operate."
+  }
+ ]
+}

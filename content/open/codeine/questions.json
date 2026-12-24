@@ -1,0 +1,160 @@
+{
+ "topic": "Codeine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "code-sba-poor",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 34-year-old woman takes codeine as prescribed after ankle surgery. She has almost no pain relief and no drowsiness or constipation. Her sister had the same experience. She takes no other medicines, and her liver and kidney tests are normal.",
+   "task": "What best explains the lack of effect?",
+   "options": [
+    {
+     "t": "Little conversion to morphine",
+     "role": "key",
+     "rows": [
+      4,
+      5
+     ]
+    },
+    {
+     "t": "Ultra-rapid conversion by the liver",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "This gives too much morphine and more severe side effects."
+    },
+    {
+     "t": "Tolerance after long-term opioid use",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "The body gets used to codeine with long-term use, and she has only just started."
+    },
+    {
+     "t": "Withdrawal from an earlier opioid",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Withdrawal causes agitation and anxiety after stopping."
+    },
+    {
+     "t": "Interaction with a benzodiazepine",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This increases sedation, and she takes no other medicines."
+    }
+   ],
+   "idea": "Codeine is converted to morphine by CYP2D6, and poor metabolisers get little or no pain relief."
+  },
+  {
+   "id": "code-sba-toxic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 45-year-old woman began codeine two days ago after dental surgery and has taken it as prescribed. Her husband cannot wake her fully. Her pupils are pinpoint and her respiratory rate is 8. Her temperature and blood glucose are normal.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Ultra-rapid conversion to morphine",
+     "role": "key",
+     "rows": [
+      6,
+      10
+     ]
+    },
+    {
+     "t": "Poor conversion to morphine",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "This would give little or no effect."
+    },
+    {
+     "t": "Codeine withdrawal",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Withdrawal causes agitation and anxiety after stopping long-term use."
+    },
+    {
+     "t": "Anaphylaxis to codeine",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This is a possible serious side effect, but it does not cause pinpoint pupils."
+    },
+    {
+     "t": "Low blood pressure from codeine",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This causes weakness and dizziness, and would not explain pinpoint pupils and slow breathing."
+    }
+   ],
+   "idea": "Ultra-rapid metabolisers have too much morphine in the blood, with severe effects on the brain and breathing."
+  },
+  {
+   "id": "code-sba-breast",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 30-year-old woman has perineal pain five days after a vaginal birth. She is breastfeeding her healthy term baby. Paracetamol has given partial relief. She has no allergies or stomach ulcers. She asks whether codeine would be a good choice.",
+   "task": "What is the most appropriate advice about codeine?",
+   "options": [
+    {
+     "t": "Choose another painkiller instead",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Take it straight after each feed",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Codeine can pass into breast milk, and it should not be used."
+    },
+    {
+     "t": "Take it with a laxative",
+     "role": "do not",
+     "rows": [
+      11,
+      16
+     ],
+     "why": "This would help constipation, but the baby could still be harmed."
+    },
+    {
+     "t": "Take it only at bedtime",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Codeine should not be used by breastfeeding mothers at any time of day."
+    },
+    {
+     "t": "Take it with diazepam",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "This adds to sedation and the risk of respiratory depression."
+    }
+   ],
+   "idea": "Codeine should not be used by breastfeeding mothers, because it can pass into breast milk and may harm the baby."
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "topic": "Paraphimosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "paraph-sba-red",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Reduce it now",
+   "stem": "An 81-year-old man is in hospital with pneumonia. He had a urinary catheter placed yesterday. He now has penile pain. The glans is swollen and pink, and there is a tight band of oedematous foreskin behind it. The catheter is draining clear urine.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Reduction by hand under analgesia",
+     "role": "key",
+     "rows": [
+      25,
+      23,
+      7
+     ]
+    },
+    {
+     "t": "CT scan of the pelvis",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "The diagnosis is made by examination; a scan would delay treatment."
+    },
+    {
+     "t": "Oral flucloxacillin and elevation",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This treats cellulitis, but his swelling comes from a trapped foreskin."
+    },
+    {
+     "t": "Ibuprofen and review tomorrow",
+     "role": "do not",
+     "rows": [
+      23,
+      6
+     ],
+     "why": "Waiting lets oedema grow, so reduction becomes harder."
+    },
+    {
+     "t": "Clotrimazole cream to the glans",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      23
+     ],
+     "why": "This treats candidal balanitis, which would not leave a tight band behind the glans."
+    }
+   ],
+   "idea": "Paraphimosis is an emergency, and first-line conservative treatment is reduction by hand."
+  },
+  {
+   "id": "paraph-sba-tell",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Stuck back or stuck forward",
+   "stem": "A 45-year-old man with type 2 diabetes has penile pain for 6 hours after sex. The foreskin forms a tight, swollen ring behind the glans and cannot be pulled forward. The glans is swollen. He has no discharge, and the penile shaft is soft.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Paraphimosis",
+     "role": "key",
+     "rows": [
+      2,
+      10
+     ]
+    },
+    {
+     "t": "Phimosis",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "In this condition, the foreskin cannot be pulled back; his is stuck back."
+    },
+    {
+     "t": "Balanitis",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This causes a sore, itchy glans, but does not trap the foreskin behind it."
+    },
+    {
+     "t": "Priapism",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "This is a prolonged erection, but his penile shaft is soft."
+    },
+    {
+     "t": "Penile fracture",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "This causes a sudden pop, bruising and shaft swelling during sex."
+    }
+   ],
+   "idea": "In paraphimosis, a foreskin that has been pulled back cannot be returned to its normal position."
+  }
+ ]
+}

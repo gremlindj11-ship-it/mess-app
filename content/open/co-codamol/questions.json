@@ -1,0 +1,210 @@
+{
+ "topic": "Co-codamol",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "coco-sba-cold",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 41-year-old woman takes co-codamol regularly for back pain. She has caught a cold and asks a pharmacist which remedies are safe. She has no asthma or stomach ulcers, does not drink alcohol, and her last blood tests were normal.",
+   "task": "Which ingredient in a cold remedy matters most for her?",
+   "options": [
+    {
+     "t": "Paracetamol",
+     "role": "key",
+     "rows": [
+      13,
+      14
+     ]
+    },
+    {
+     "t": "Ibuprofen",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "This can safely be taken with co-codamol."
+    },
+    {
+     "t": "Aspirin",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "This can safely be taken with co-codamol."
+    },
+    {
+     "t": "Vitamin C",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "The duplicated ingredient is the danger, and co-codamol does not contain vitamin C."
+    },
+    {
+     "t": "Menthol",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "The duplicated ingredient is the danger, and co-codamol does not contain menthol."
+    }
+   ],
+   "idea": "Co-codamol already contains paracetamol, so another source risks a paracetamol overdose."
+  },
+  {
+   "id": "coco-sba-well",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 37-year-old man with severe toothache tells his GP receptionist that he took more co-codamol than recommended yesterday, by mistake. He feels well, with no nausea or drowsiness, and he asks to wait for his dental appointment next week.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent assessment today",
+     "role": "key",
+     "rows": [
+      19,
+      18
+     ]
+    },
+    {
+     "t": "Review if he becomes unwell",
+     "role": "do not",
+     "rows": [
+      19,
+      21
+     ],
+     "why": "Feeling well does not rule out harm, and the first stage of liver toxicity is nonspecific."
+    },
+    {
+     "t": "Lower dose until his appointment",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This is for people with liver problems. He first needs assessment for too much paracetamol."
+    },
+    {
+     "t": "More fibre and fluids",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This helps constipation, not liver damage."
+    },
+    {
+     "t": "A diazepam prescription",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "This adds to the risk of respiratory depression."
+    }
+   ],
+   "idea": "Anyone who takes more than the recommended dose of co-codamol needs urgent advice, even if they feel well."
+  },
+  {
+   "id": "coco-sba-hyper",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 56-year-old woman has taken co-codamol daily for two years for knee pain. Her pain has spread and light touch now hurts, although her knee has not changed. Raising the dose last month made the pain worse. She has no withdrawal symptoms between doses.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Opioid-induced hyperalgesia",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Tolerance to codeine",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Tolerance means higher doses are needed, but a higher dose would be expected to help."
+    },
+    {
+     "t": "Poor conversion to morphine",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This gives little pain relief from the start, not new sensitivity to pain."
+    },
+    {
+     "t": "Paracetamol liver toxicity",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This begins with malaise, nausea and vomiting."
+    },
+    {
+     "t": "Addiction to codeine",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is possible with long-term use, but it would not explain pain on light touch."
+    }
+   ],
+   "idea": "Some people on long-term co-codamol become more sensitive to pain, and reducing the dose gradually helps."
+  },
+  {
+   "id": "coco-sba-liver",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 48-year-old man with a bad back has been taking co-codamol together with a paracetamol-containing flu remedy for a week. He now has malaise and nausea. His ALT is very high. He drinks no alcohol, and his hepatitis tests are negative.",
+   "task": "Which process best explains his liver injury?",
+   "options": [
+    {
+     "t": "Glutathione overwhelmed by NAPQI",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Codeine converted to morphine",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "This explains pain relief and sleepiness, not liver injury."
+    },
+    {
+     "t": "Build-up of unconverted codeine",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Poor metabolisers have little pain relief. This does not injure the liver."
+    },
+    {
+     "t": "Low blood pressure from codeine",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Low blood pressure is a rare side effect, and it does not fit the history of doubled paracetamol."
+    },
+    {
+     "t": "Additive effects on the brain",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This follows opioids with benzodiazepines, and affects alertness and breathing."
+    }
+   ],
+   "idea": "Too much of the toxic metabolite of paracetamol uses up glutathione, and liver cells die."
+  }
+ ]
+}

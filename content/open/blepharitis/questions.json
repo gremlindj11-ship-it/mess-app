@@ -1,0 +1,61 @@
+{
+ "topic": "Blepharitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bleph-sba-posterior",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Signs that show the type",
+   "stem": "A 58-year-old woman has burning, gritty eyes that are worse in the morning. At the slit lamp the lash roots are clean. The openings along the posterior lid margin are capped with oil, and pressing on the lid produces thick, white, paste-like material.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Meibomian gland dysfunction",
+     "role": "key",
+     "rows": [
+      15,
+      4,
+      7
+     ]
+    },
+    {
+     "t": "Staphylococcal blepharitis",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      4
+     ],
+     "why": "This affects the lash bases, with redness and brittle scales around the lashes; her lash roots are clean."
+    },
+    {
+     "t": "Seborrhoeic blepharitis",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      4
+     ],
+     "why": "This gives greasy deposits on the anterior lid, frequently with seborrhoeic dermatitis."
+    },
+    {
+     "t": "Demodex blepharitis",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Its hallmark is collarettes at the lashes; her lash roots are clean."
+    },
+    {
+     "t": "Chalazion",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This is a localised nodule in the lid; she has changes along the whole margin and no lump."
+    }
+   ],
+   "idea": "In posterior blepharitis, the meibomian glands often appear capped with oil, with thickened secretions that sometimes look like toothpaste."
+  }
+ ]
+}

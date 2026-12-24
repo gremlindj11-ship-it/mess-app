@@ -1,0 +1,223 @@
+{
+ "topic": "Osteoporosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "osteopor-sba-zoledronate",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First-line drugs",
+   "stem": "A 76-year-old woman is recovering on the ward after surgery for a hip fracture. She tripped on a rug at home. She has achalasia with delayed oesophageal emptying. Her calcium, vitamin D and kidney function are normal. She has no vertebral fractures and is not judged to be at very high fracture risk.",
+   "task": "Which treatment is most appropriate to reduce her risk of another fracture?",
+   "options": [
+    {
+     "t": "Intravenous zoledronate",
+     "role": "key",
+     "rows": [
+      35,
+      38
+     ]
+    },
+    {
+     "t": "Weekly oral alendronate",
+     "role": "do not",
+     "rows": [
+      38,
+      34
+     ],
+     "why": "Oral bisphosphonates are contraindicated when an oesophageal abnormality such as achalasia delays emptying."
+    },
+    {
+     "t": "Weekly oral risedronate",
+     "role": "do not",
+     "rows": [
+      38,
+      34
+     ],
+     "why": "This is also an oral bisphosphonate, so achalasia rules it out."
+    },
+    {
+     "t": "Subcutaneous teriparatide",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      35
+     ],
+     "why": "This is considered first in postmenopausal women at very high risk, particularly those with vertebral fractures."
+    },
+    {
+     "t": "Oral calcium supplement alone",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      35
+     ],
+     "why": "Supplements help when dietary intake is too low; after a hip fracture zoledronate should be offered."
+    }
+   ],
+   "idea": "Intravenous zoledronate should be offered as a first-line option after a hip fracture, and oral bisphosphonates are contraindicated in achalasia."
+  },
+  {
+   "id": "osteopor-sba-steroid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Protecting bone and stopping falls",
+   "stem": "A 68-year-old woman is about to start long-term prednisolone for an inflammatory illness. Two years ago she broke her wrist after falling from standing height. She has never had a bone density scan. Her calcium is normal and she has no swallowing problems.",
+   "task": "What is the most appropriate plan for her bones?",
+   "options": [
+    {
+     "t": "Start a bisphosphonate with the prednisolone",
+     "role": "key",
+     "rows": [
+      43
+     ]
+    },
+    {
+     "t": "Arrange a DXA scan and treat if it is low",
+     "role": "do not",
+     "rows": [
+      43,
+      28
+     ],
+     "why": "After a prior fragility fracture, bone protection should not wait for bone density assessment."
+    },
+    {
+     "t": "Start a bisphosphonate if she breaks another bone",
+     "role": "do not",
+     "rows": [
+      43,
+      19
+     ],
+     "why": "Bone loss and fracture risk rise early after starting steroids, and she already has a fragility fracture."
+    },
+    {
+     "t": "Start weight-bearing exercise as the only measure",
+     "role": "elsewhere",
+     "rows": [
+      45,
+      43
+     ],
+     "why": "Exercise is recommended, but she also needs bone-protective treatment now."
+    },
+    {
+     "t": "Start a bisphosphonate when the prednisolone ends",
+     "role": "do not",
+     "rows": [
+      43
+     ],
+     "why": "It should start at the same time as the steroid because bone loss occurs early."
+    }
+   ],
+   "idea": "After a prior fragility fracture, bone-protective treatment should start at the same time as oral glucocorticoids, without waiting for a scan."
+  },
+  {
+   "id": "osteopor-sba-denosumab",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Drug safety",
+   "stem": "A 74-year-old woman with osteoporosis has had regular denosumab injections for four years. She feels well and has had no fractures since starting. She asks to stop because she finds the appointments inconvenient.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Change to an alternative bone drug",
+     "role": "key",
+     "rows": [
+      42
+     ]
+    },
+    {
+     "t": "Take a break and repeat the DXA scan",
+     "role": "do not",
+     "rows": [
+      42,
+      29
+     ],
+     "why": "Stopping without considering an alternative can increase her risk of vertebral fracture."
+    },
+    {
+     "t": "Change to calcium and vitamin D alone",
+     "role": "do not",
+     "rows": [
+      42,
+      44
+     ],
+     "why": "Adequate calcium matters, but it does not replace an alternative therapy when denosumab stops."
+    },
+    {
+     "t": "Change to weight-bearing exercise alone",
+     "role": "do not",
+     "rows": [
+      42,
+      45
+     ],
+     "why": "Exercise is recommended in osteoporosis, but it does not replace an alternative therapy."
+    },
+    {
+     "t": "Take a break unless a fracture occurs",
+     "role": "do not",
+     "rows": [
+      42
+     ],
+     "why": "The aim is to avoid the increased vertebral fracture risk that follows unplanned cessation."
+    }
+   ],
+   "idea": "Denosumab must not be stopped without considering an alternative therapy, because vertebral fracture risk can increase."
+  },
+  {
+   "id": "osteopor-sba-intermediate",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Risk score, then scan",
+   "stem": "A 63-year-old woman asks about her bones because her mother broke a hip. She smokes and went through the menopause at 51. She has never had a fracture and takes no medicines. Her FRAX result falls between the lower and upper assessment thresholds.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "DXA scan, then repeat FRAX",
+     "role": "key",
+     "rows": [
+      27,
+      28
+     ]
+    },
+    {
+     "t": "Zoledronate infusion, then DXA scan",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      27
+     ],
+     "why": "Zoledronate is a first-line option after a hip fracture; she is at intermediate risk and needs a scan first."
+    },
+    {
+     "t": "Teriparatide course, then repeat FRAX",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      27
+     ],
+     "why": "This is considered in women at very high fracture risk, particularly with vertebral fractures."
+    },
+    {
+     "t": "Spinal X-ray, then a dental review",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      40
+     ],
+     "why": "Spinal fracture is considered with acute back pain, and dental care matters during drug treatment; neither applies yet."
+    },
+    {
+     "t": "Exercise advice, then no follow-up",
+     "role": "do not",
+     "rows": [
+      45,
+      27
+     ],
+     "why": "Exercise helps, but intermediate risk should lead to bone density measurement if practical."
+    }
+   ],
+   "idea": "People at intermediate fracture risk should be referred for bone density measurement, if practical, and then have FRAX repeated."
+  }
+ ]
+}

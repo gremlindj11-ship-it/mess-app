@@ -1,0 +1,174 @@
+{
+ "topic": "Placental abruption",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "abruption-sba-concealed",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When it hides",
+   "stem": "A 34-year-old woman who is 35 weeks pregnant has had sudden, constant abdominal pain for an hour. She has high blood pressure and smokes, and has had no operations. Her pulse is 118 beats per minute and her blood pressure is 88/54 mmHg. The uterus is rigid and tender. There is no vaginal bleeding. The fetal heart rate is 80 beats per minute.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Placental abruption",
+     "role": "key",
+     "rows": [
+      10,
+      12,
+      13,
+      5
+     ]
+    },
+    {
+     "t": "Placenta praevia",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      10
+     ],
+     "why": "This shows as painless bleeding; she has pain, a rigid uterus and no visible bleeding."
+    },
+    {
+     "t": "Labour starting",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      13
+     ],
+     "why": "A show can mean labour is starting, but pain with hypotension and an abnormal fetal heart rate suggests detachment."
+    },
+    {
+     "t": "Supine hypotension syndrome",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      10
+     ],
+     "why": "Lying flat can lower blood pressure in pregnancy, but it does not explain a rigid, tender uterus."
+    },
+    {
+     "t": "Uterine rupture",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      13,
+      5
+     ],
+     "why": "This can also give an abnormal fetal heart trace, but a rigid uterus with smoking and high blood pressure fits abruption better."
+    }
+   ],
+   "idea": "Abdominal pain, hypotension and an abnormal fetal heart rate together suggest significant detachment, and blood loss may be concealed."
+  },
+  {
+   "id": "abruption-sba-firststep",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First steps and the birth",
+   "stem": "A 30-year-old woman who is 33 weeks pregnant is brought to the emergency department with severe abdominal pain and heavy vaginal bleeding. Her airway is clear and she is on oxygen. Pulse 128 beats per minute, blood pressure 84/50 mmHg. The uterus is hard and tender. She has no venous access.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Place two large-bore intravenous lines",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Arrange a formal ultrasound of the placenta",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      21
+     ],
+     "why": "Ultrasound is not sensitive for abruption, and the mother needs stabilising first."
+    },
+    {
+     "t": "Start the fetal cardiotocograph recording",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "Fetal monitoring matters, but the mother is stabilised before the fetus is assessed."
+    },
+    {
+     "t": "Wait for fibrinogen and clotting results",
+     "role": "do not",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "Fibrinogen helps to show the extent of bleeding, but waiting would delay resuscitation."
+    },
+    {
+     "t": "Admit her to the ward for observation",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      21
+     ],
+     "why": "Observation may suit a minor abruption with a very premature baby, not a mother in shock."
+    }
+   ],
+   "idea": "When placental abruption is suspected, two large-bore intravenous lines should be placed to stabilise the mother before the fetus is assessed."
+  },
+  {
+   "id": "abruption-sba-deliver",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First steps and the birth",
+   "stem": "A 31-year-old woman who is 39 weeks pregnant has sudden abdominal pain and vaginal bleeding. Placental abruption is diagnosed. After fluids her pulse is 92 beats per minute and her blood pressure is 112/70 mmHg. The fetal heart rate has now been 75 beats per minute for several minutes. The cervix is closed.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency caesarean section",
+     "role": "key",
+     "rows": [
+      25,
+      26
+     ]
+    },
+    {
+     "t": "Close observation in hospital",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "This may suit a minor abruption with a very premature baby; she is at term with fetal bradycardia."
+    },
+    {
+     "t": "Repeat ultrasound of the placenta",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      25
+     ],
+     "why": "Ultrasound is not sensitive for abruption and would delay the birth."
+    },
+    {
+     "t": "Left lateral position and review",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      25
+     ],
+     "why": "This relieves compression of the vena cava, but abruption is an irreversible cause of fetal bradycardia."
+    },
+    {
+     "t": "Blood test for Rh status first",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      25
+     ],
+     "why": "Rh status guides anti-D and should not hold up the birth."
+    }
+   ],
+   "idea": "In abruption near the due date the baby needs to be born straight away, and fetal bradycardia from an irreversible cause should speed up delivery."
+  }
+ ]
+}

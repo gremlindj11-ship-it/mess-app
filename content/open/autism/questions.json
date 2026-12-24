@@ -1,0 +1,278 @@
+{
+ "topic": "Autism",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "autism-sba-pain",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Health to watch for",
+   "stem": "An autistic 9-year-old boy who does not speak is brought to the children's assessment unit. For 4 days he has hit the side of his face and refused food and drink. He used to eat well and has never done this before. His routine, school and home life have not changed.",
+   "task": "What is the most appropriate first step?",
+   "options": [
+    {
+     "t": "Examine him for a source of pain",
+     "role": "key",
+     "rows": [
+      33,
+      20
+     ]
+    },
+    {
+     "t": "Arrange a review of his classroom support",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      33
+     ],
+     "why": "Support matters, but a sudden new behaviour with refusal of food may come from pain, so he is examined first."
+    },
+    {
+     "t": "Prescribe medicine to calm his behaviour",
+     "role": "do not",
+     "rows": [
+      28,
+      33
+     ],
+     "why": "This would treat the behaviour before looking for an illness that could be causing it."
+    },
+    {
+     "t": "Request a full panel of metabolic tests",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      33
+     ],
+     "why": "Routine metabolic testing is not recommended; findings on examination guide any tests."
+    },
+    {
+     "t": "Refer him for another autism assessment",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      33
+     ],
+     "why": "He already has a diagnosis; this is a sudden new change."
+    }
+   ],
+   "idea": "In autism, undiagnosed illness or pain can cause behaviour such as self-injury and feeding problems."
+  },
+  {
+   "id": "autism-sba-core",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Support",
+   "stem": "A 5-year-old girl has just been diagnosed as autistic. She finds playing with others hard and flaps her hands when excited. She sleeps well, eats a varied diet and has no anxiety, seizures or hyperactivity. Her parents ask which treatment should come first.",
+   "task": "What is the most appropriate management to offer?",
+   "options": [
+    {
+     "t": "Educational and behavioural support",
+     "role": "key",
+     "rows": [
+      26,
+      27
+     ]
+    },
+    {
+     "t": "An SSRI to improve social contact",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "No medicine improves the core social features."
+    },
+    {
+     "t": "A stimulant to reduce repetitive movement",
+     "role": "do not",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "No medicine improves the core repetitive features, and she has no hyperactivity."
+    },
+    {
+     "t": "Melatonin to improve her sleep pattern",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      32
+     ],
+     "why": "Medicines may help associated sleep problems, but she sleeps well."
+    },
+    {
+     "t": "An antiepileptic to prevent seizures",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      27
+     ],
+     "why": "Epilepsy is more likely in autistic people, but she has had no seizures."
+    }
+   ],
+   "idea": "Educational and behavioural support is the first approach in autism, and no medicine improves its core features."
+  },
+  {
+   "id": "autism-sba-assess",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Assessment",
+   "stem": "A 3-year-old boy uses few words, does not respond to his name and lines up his cars for hours. He does not play pretend games or look at his parents when he wants something. His hearing test, growth and examination are normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer him to the local autism team",
+     "role": "key",
+     "rows": [
+      15,
+      7
+     ]
+    },
+    {
+     "t": "Request blood tests for autism markers",
+     "role": "do not",
+     "rows": [
+      22,
+      18
+     ],
+     "why": "No specific marker is available and routine biological testing is not recommended."
+    },
+    {
+     "t": "Reassure and review when he starts school",
+     "role": "do not",
+     "rows": [
+      15,
+      7
+     ],
+     "why": "His signs already suggest autism, so assessment should be arranged now."
+    },
+    {
+     "t": "Repeat the hearing test before any referral",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "A hearing test is recommended when there is doubt about hearing; his is normal."
+    },
+    {
+     "t": "Start medicine to encourage his speech",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "No medicine improves the core social features of autism."
+    }
+   ],
+   "idea": "A child with signs of autism is referred to a local autism team for assessment."
+  },
+  {
+   "id": "autism-sba-woman",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Later signs and masking",
+   "stem": "A 27-year-old woman feels exhausted after work. Since childhood she has copied colleagues and classmates to know how to act, taken jokes literally, and followed the same daily routines. A change of desk left her distressed for days. She concentrates well, sleeps well and enjoys her work.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Autism with masking",
+     "role": "key",
+     "rows": [
+      13,
+      14,
+      12
+     ]
+    },
+    {
+     "t": "ADHD, mainly inattentive",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      12
+     ],
+     "why": "This can occur with autism, but she concentrates well, and copying others and distress at change point to autism."
+    },
+    {
+     "t": "Depression",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      13
+     ],
+     "why": "This can occur with autism, but she enjoys her work and sleeps well."
+    },
+    {
+     "t": "Generalised anxiety disorder",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      12
+     ],
+     "why": "This can occur with autism, but her distress follows change in routine and her pattern is lifelong."
+    },
+    {
+     "t": "Intellectual disability",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      12
+     ],
+     "why": "This can occur with autism, but nothing suggests lifelong difficulty with learning."
+    }
+   ],
+   "idea": "Some autistic people, more often girls and women, mask their signs, which can be exhausting."
+  },
+  {
+   "id": "autism-sba-tests",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Assessment",
+   "stem": "A 4-year-old boy is having an autism assessment. His parents have no concerns about his hearing or vision, and his hearing test at age 3 was normal. He has had no seizures or loss of skills. Growth and examination are normal. They ask what further blood tests or scans are needed.",
+   "task": "What is the most appropriate answer?",
+   "options": [
+    {
+     "t": "None, unless new clinical findings suggest one",
+     "role": "key",
+     "rows": [
+      22,
+      18
+     ]
+    },
+    {
+     "t": "A metabolic screen for all children assessed",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Routine biological testing, including metabolic tests, is not recommended."
+    },
+    {
+     "t": "A brain scan to confirm the diagnosis",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "Diagnosis relies on observation and developmental history."
+    },
+    {
+     "t": "A blood marker test to confirm the diagnosis",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "No highly specific marker is available for routine use."
+    },
+    {
+     "t": "An electroencephalogram to look for epilepsy",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      22
+     ],
+     "why": "Epilepsy is more likely in autistic people, but he has had no seizures and tests are guided by findings."
+    }
+   ],
+   "idea": "Routine biological testing is not recommended in autism; clinical findings guide any tests."
+  }
+ ]
+}

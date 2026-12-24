@@ -1,0 +1,164 @@
+{
+ "topic": "Helicobacter pylori",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hpy-sba-ppi",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Do not trust every negative",
+   "stem": "A 36-year-old woman has had burning upper abdominal pain for two months. She has no weight loss, vomiting or dysphagia. She has taken omeprazole daily for five weeks, bought from a pharmacy, with some relief. Her GP plans a urea breath test.",
+   "task": "What should be done before the test?",
+   "options": [
+    {
+     "t": "Stop omeprazole for a period",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Continue omeprazole as normal",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "The test is less accurate after a recent PPI."
+    },
+    {
+     "t": "Check antibodies in blood",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "These cannot tell current infection from past exposure."
+    },
+    {
+     "t": "Take a week of amoxicillin",
+     "role": "do not",
+     "rows": [
+      17,
+      21
+     ],
+     "why": "Recent antibiotics make the test less accurate, and one antibiotic alone leads to resistance."
+    },
+    {
+     "t": "Take biopsies for histology",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      13
+     ],
+     "why": "This is the gold standard but needs endoscopy; the breath test does not depend on it."
+    }
+   ],
+   "idea": "The urea breath test for H. pylori is less accurate after recent PPIs or antibiotics."
+  },
+  {
+   "id": "hpy-sba-treat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Clear it with a combination",
+   "stem": "A 44-year-old man has a duodenal ulcer seen at gastroscopy. It is not bleeding. The rapid urease test on his biopsy is positive. He takes no regular medicines, does not use NSAIDs and has no allergies. He has not been treated for this before.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Omeprazole, amoxicillin and clarithromycin",
+     "role": "key",
+     "rows": [
+      22,
+      21
+     ]
+    },
+    {
+     "t": "Omeprazole alone until the ulcer has healed",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "Acid suppression is only one part of treatment for this infection."
+    },
+    {
+     "t": "Amoxicillin alone at a high dose",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Resistance develops rapidly when a single antibiotic is used."
+    },
+    {
+     "t": "Omeprazole and a probiotic drink",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Standard treatment is a PPI with two antibiotics."
+    },
+    {
+     "t": "Treatment guided by culture results",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Culture is recommended when a second line of treatment has failed."
+    }
+   ],
+   "idea": "Standard triple therapy for H. pylori is a PPI and two antibiotics."
+  },
+  {
+   "id": "hpy-sba-failed",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Why clearing it matters",
+   "stem": "A 63-year-old man had a bleeding duodenal ulcer treated at endoscopy. H. pylori was found, and he completed triple therapy. Two months later he has no pain. A urea breath test, done after stopping his PPI, is positive.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Give another course of eradication treatment",
+     "role": "key",
+     "rows": [
+      27,
+      26
+     ]
+    },
+    {
+     "t": "Leave it, because he has no symptoms",
+     "role": "do not",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "Eradication is recommended to prevent more bleeding."
+    },
+    {
+     "t": "Repeat the breath test while on a PPI",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "A recent PPI makes the test less accurate."
+    },
+    {
+     "t": "Check antibodies to confirm the result",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Antibodies cannot show whether eradication worked."
+    },
+    {
+     "t": "Take a PPI alone from now on",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      27
+     ],
+     "why": "Treatment should be renewed; it combines a PPI with several antibiotics."
+    }
+   ],
+   "idea": "After a bleeding ulcer, H. pylori eradication should be checked, and treatment renewed if it has failed."
+  }
+ ]
+}

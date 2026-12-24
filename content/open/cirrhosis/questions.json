@@ -1,0 +1,165 @@
+{
+ "topic": "Cirrhosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cirr-sba-tap",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Infection and kidney failure",
+   "stem": "A 59-year-old man with alcohol-related cirrhosis and ascites has become drowsy over two days. His temperature is 38.4 C and his abdomen is mildly tender. He is not vomiting blood and his stools are brown.",
+   "task": "Which investigation is most important now?",
+   "options": [
+    {
+     "t": "Diagnostic paracentesis",
+     "role": "key",
+     "rows": [
+      16,
+      22
+     ]
+    },
+    {
+     "t": "MELD score",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      22
+     ],
+     "why": "This assesses prognosis; it does not look for infection in the ascitic fluid."
+    },
+    {
+     "t": "Liver ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      22
+     ],
+     "why": "This is the test for liver cancer screening; fever and drowsiness point to infected fluid."
+    },
+    {
+     "t": "Serum potassium",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      22
+     ],
+     "why": "This matters when monitoring spironolactone, but it would not explain his fever."
+    },
+    {
+     "t": "Plasma ammonia",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      22
+     ],
+     "why": "Ammonia builds up in advanced disease, but a high level would not show the infection."
+    }
+   ],
+   "idea": "In ascites, a diagnostic paracentesis is often necessary to identify any associated infection."
+  },
+  {
+   "id": "cirr-sba-diuretic",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating the cause and the ascites",
+   "stem": "A 63-year-old woman with cirrhosis from fatty liver disease has a swollen abdomen with shifting dullness. She has no pain, fever or confusion. A diagnostic tap shows a high serum-ascites albumin gradient and no infection. Her potassium and kidney function are normal.",
+   "task": "Which medicine is the most appropriate first choice?",
+   "options": [
+    {
+     "t": "Spironolactone",
+     "role": "key",
+     "rows": [
+      18,
+      17
+     ]
+    },
+    {
+     "t": "Lactulose",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This lowers ammonia production in hepatic encephalopathy; she is not confused."
+    },
+    {
+     "t": "Rifaximin",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This reduces gut bacteria in hepatic encephalopathy; it does not treat fluid."
+    },
+    {
+     "t": "Propranolol",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Beta blockers are used in cirrhosis to reduce bleeding, not to clear fluid."
+    },
+    {
+     "t": "Ceftriaxone",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Antibiotics are for infected ascitic fluid; her tap shows no infection."
+    }
+   ],
+   "idea": "The first choice of medicine for ascites in cirrhosis is spironolactone."
+  },
+  {
+   "id": "cirr-sba-ammonia",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Hepatic encephalopathy",
+   "stem": "A 55-year-old man with advanced cirrhosis has slept through the last three days and paced the house at night. He is now muddled and has a flapping tremor. He has no fever, and his ascitic fluid shows no infection.",
+   "task": "Which process best explains his confusion?",
+   "options": [
+    {
+     "t": "Failure to clear ammonia",
+     "role": "key",
+     "rows": [
+      27,
+      25
+     ]
+    },
+    {
+     "t": "Infection of ascitic fluid",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "This can alter mental status, but his fluid shows no infection."
+    },
+    {
+     "t": "Fluid in the peritoneal cavity",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This is ascites, which swells the abdomen."
+    },
+    {
+     "t": "Collagen in the liver matrix",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This is how scarring forms; it does not itself act on the brain."
+    },
+    {
+     "t": "High potassium from medicine",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This is a side effect of spironolactone, not the cause of this picture."
+    }
+   ],
+   "idea": "Patients with cirrhosis and advanced liver dysfunction develop hyperammonaemia because they cannot metabolise and clear ammonia."
+  }
+ ]
+}

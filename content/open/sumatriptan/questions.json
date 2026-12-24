@@ -1,0 +1,109 @@
+{
+ "topic": "Sumatriptan",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "suma-sba-angina",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Side effects and the heart",
+   "stem": "A 58-year-old man has moderate migraine attacks each month that respond poorly to naproxen. He has stable angina and takes aspirin, bisoprolol and atorvastatin. His blood pressure is 128/76 mmHg.",
+   "task": "Why should sumatriptan be avoided?",
+   "options": [
+    {
+     "t": "It narrows blood vessels",
+     "role": "key",
+     "rows": [
+      13,
+      3
+     ]
+    },
+    {
+     "t": "It raises the bisoprolol level",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "The problem is his coronary disease, not the level of his beta blocker."
+    },
+    {
+     "t": "It prevents aspirin from working",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "The problem is narrowing of blood vessels in coronary disease."
+    },
+    {
+     "t": "It causes medication overuse with any use",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Headaches worsen when it is taken too often, not with any use."
+    },
+    {
+     "t": "It works only if taken as a preventive",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "It treats attacks and does not prevent them."
+    }
+   ],
+   "idea": "Triptans are contraindicated in ischaemic heart disease because they narrow blood vessels."
+  },
+  {
+   "id": "suma-sba-switch",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "If it does not work",
+   "stem": "A 31-year-old woman takes sumatriptan tablets early in each migraine. Over five attacks they have not helped. She does not vomit. She has one attack a month, has no other illness and takes no other medicines.",
+   "task": "What is a reasonable change for her next attack?",
+   "options": [
+    {
+     "t": "Try a different oral triptan",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Take a second sumatriptan tablet if the first fails",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "A second dose should not be taken if the first did not help."
+    },
+    {
+     "t": "Take ergotamine with sumatriptan",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Ergotamine may not mix well with sumatriptan."
+    },
+    {
+     "t": "Take sumatriptan daily between attacks",
+     "role": "do not",
+     "rows": [
+      5,
+      18
+     ],
+     "why": "It does not prevent migraines, and frequent use can make headaches worse."
+    },
+    {
+     "t": "Avoid all triptans from now on",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "A poor response to one triptan does not mean that another will fail."
+    }
+   ],
+   "idea": "People who do not respond to one oral triptan can be switched to a different one, which may work."
+  }
+ ]
+}

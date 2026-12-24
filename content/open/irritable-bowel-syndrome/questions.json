@@ -1,0 +1,268 @@
+{
+ "topic": "Irritable bowel syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ibs-sba-redflag",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What does not fit",
+   "stem": "A 38-year-old man was told four years ago that he has irritable bowel syndrome. He attends because he feels more tired than usual. He still has cramps that ease after opening his bowels and flare when work is stressful. He passes mucus and needs to urinate often. His haemoglobin and ferritin are both low.",
+   "task": "Which feature should most prompt a search for another diagnosis?",
+   "options": [
+    {
+     "t": "Iron deficiency anaemia",
+     "role": "key",
+     "rows": [
+      18,
+      23
+     ]
+    },
+    {
+     "t": "Mucus in the stool",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "IBS can also cause passing mucus."
+    },
+    {
+     "t": "Frequent urination",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "IBS can also cause urinary symptoms such as frequency."
+    },
+    {
+     "t": "Cramps eased by defaecation",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Pain that is usually better after opening the bowels is a main symptom of IBS."
+    },
+    {
+     "t": "Flares at stressful times",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      8
+     ],
+     "why": "Stress is a recognised trigger of IBS flare-ups."
+    }
+   ],
+   "idea": "Anaemia is a warning sign to look for when diagnosing IBS."
+  },
+  {
+   "id": "ibs-sba-gluten",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A 31-year-old woman has six months of bloating, loose stools and crampy pain. Four weeks ago she cut out bread, pasta and cereals and feels slightly better. Full blood count and CRP are normal. She has not had any other tests, and wonders if she has irritable bowel syndrome.",
+   "task": "What is the most appropriate approach to coeliac testing?",
+   "options": [
+    {
+     "t": "Test after she returns to eating gluten",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Test now while she avoids gluten",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Testing should ideally be done while the patient is eating enough gluten."
+    },
+    {
+     "t": "Omit it, as CRP is normal",
+     "role": "do not",
+     "rows": [
+      25,
+      23
+     ],
+     "why": "CRP lowers the suspicion of inflammatory bowel disease; coeliac testing should still be obtained."
+    },
+    {
+     "t": "Replace it with faecal calprotectin",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "Calprotectin helps tell IBS from inflammatory bowel disease, not from coeliac disease."
+    },
+    {
+     "t": "Omit it, as diet has helped",
+     "role": "do not",
+     "rows": [
+      25,
+      28
+     ],
+     "why": "IBS may mimic coeliac disease, so feeling better on a changed diet does not replace the test."
+    }
+   ],
+   "idea": "Coeliac testing should be obtained, ideally while the patient is eating enough gluten, since IBS may mimic coeliac disease."
+  },
+  {
+   "id": "ibs-sba-pain",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Gut and brain out of step",
+   "stem": "A 24-year-old student with irritable bowel syndrome has painful bloating after meals. All investigations are normal. She asks why ordinary amounts of bowel gas hurt her when they do not seem to bother her friends.",
+   "task": "What best explains her pain?",
+   "options": [
+    {
+     "t": "A lower pain threshold to gut stimuli",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Chronic inflammatory bowel disease",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "Inflammatory bowel disease is one of the conditions that tests help to rule out; hers are normal."
+    },
+    {
+     "t": "Persisting bacterial gastroenteritis",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      5
+     ],
+     "why": "Gastroenteritis has been linked to the cause of IBS, but stool tests check for infection and hers are normal."
+    },
+    {
+     "t": "Undiagnosed coeliac disease",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      21
+     ],
+     "why": "IBS may mimic coeliac disease, but a blood test checks for it and hers is normal."
+    },
+    {
+     "t": "Anaemia from hidden blood loss",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      23
+     ],
+     "why": "Anaemia is a warning sign that points away from IBS, and her blood tests are normal."
+    }
+   ],
+   "idea": "Patients with IBS consistently report lower pain thresholds in response to visceral stimuli than people without it."
+  },
+  {
+   "id": "ibs-sba-constipation",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medicines for the main symptom",
+   "stem": "A 42-year-old woman with irritable bowel syndrome passes hard, pellet-like stools about twice a week and strains. She has no warning signs. She drinks plenty of water and has eaten more oats and linseeds for two months. She asks for a medicine for the constipation.",
+   "task": "Which is the most appropriate medicine to try first?",
+   "options": [
+    {
+     "t": "Osmotic laxative",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Loperamide",
+     "role": "do not",
+     "rows": [
+      36
+     ],
+     "why": "It slows gut motility and is used in diarrhoea-predominant IBS."
+    },
+    {
+     "t": "Tricyclic antidepressant",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      40
+     ],
+     "why": "It may help symptoms across subtypes, but may slow transit, which suits diarrhoea better."
+    },
+    {
+     "t": "SSRI antidepressant",
+     "role": "do not",
+     "rows": [
+      42
+     ],
+     "why": "Trials have shown limited efficacy, with potential worsening of symptoms."
+    },
+    {
+     "t": "Peppermint oil",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "This can help bloating, cramps and flatulence, not constipation."
+    }
+   ],
+   "idea": "In constipation-predominant IBS, osmotic laxatives are the first medicines to consider."
+  },
+  {
+   "id": "ibs-sba-tca",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medicines for the main symptom",
+   "stem": "A 35-year-old man with diarrhoea-predominant irritable bowel syndrome still has daily cramps and loose stools. Dietitian advice and peppermint oil have not helped. Loperamide firms his stools but the pain continues. He has no warning signs and wants another medicine.",
+   "task": "Which class of medicine is most appropriate to offer?",
+   "options": [
+    {
+     "t": "Tricyclic antidepressant",
+     "role": "key",
+     "rows": [
+      40,
+      41
+     ]
+    },
+    {
+     "t": "SSRI antidepressant",
+     "role": "do not",
+     "rows": [
+      42
+     ],
+     "why": "Trials have shown limited efficacy, with potential worsening of symptoms."
+    },
+    {
+     "t": "Osmotic laxative",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "This is for constipation-predominant IBS and does not significantly reduce abdominal pain."
+    },
+    {
+     "t": "Guanylate cyclase-C agonist",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "This is for constipation-predominant IBS; it stimulates fluid secretion and peristalsis."
+    },
+    {
+     "t": "Broad-spectrum antibiotic",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Regular antibiotic use can itself trigger flare-ups."
+    }
+   ],
+   "idea": "Tricyclic antidepressants are recommended for managing symptoms across all IBS subtypes."
+  }
+ ]
+}

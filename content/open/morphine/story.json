@@ -1,0 +1,138 @@
+{
+  "trim": true,
+  "topic": "Morphine",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how morphine works, when it is used, constipation, slow breathing and naloxone, the combination with benzodiazepines, and how to stop.",
+  "not_covered": "The gaps list doses, conversion between opioids and naloxone doses.",
+  "idea": "Morphine acts on mu receptors, which explains both its pain relief and its dangers, slow breathing and a slow gut.",
+  "idea_rows": [
+    3,
+    10
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Morphine is an opioid painkiller.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Opioids bind mu, kappa and delta receptors. Mu receptors are the main mediators of sedation, gut effects and respiratory depression."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Morphine is used for severe pain.",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Examples are pain after an operation or injury, from cancer, or during end of life care."
+        },
+        {
+          "row": 7,
+          "short": "When an opioid is prescribed for long-term use, starting a laxative at the same time is strongly recommended."
+        }
+      ]
+    },
+    {
+      "h": "Side effects",
+      "bridge": "Common side effects of morphine include constipation, nausea, sleepiness and confusion.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Opioids activate mu receptors in the gut, which slows movement, absorbs more fluid and tightens sphincters."
+        },
+        {
+          "row": 6,
+          "short": "Unlike sedation or nausea, constipation often persists."
+        },
+        {
+          "row": 8,
+          "short": "Osmotic laxatives, in particular macrogol, are the preferred first-line treatment."
+        },
+        {
+          "row": 10,
+          "short": "Respiratory depression begins with lethargy, depressed consciousness and small pupils."
+        },
+        {
+          "row": 11,
+          "short": "Treatment involves naloxone with airway management and continuous assessment of oxygenation and ventilation."
+        },
+        {
+          "row": 13,
+          "short": "Naloxone has a short half-life, so breathing may slow again and another dose may be needed."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Morphine may not be suitable for some people.",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Examples are people with asthma, a bowel obstruction, a head injury or a past addiction."
+        },
+        {
+          "row": 15,
+          "short": "One review suggests avoiding it in advanced chronic kidney disease."
+        },
+        {
+          "row": 18,
+          "short": "With benzodiazepines, the risks of sedation, respiratory depression, coma and death increase."
+        },
+        {
+          "row": 19,
+          "short": "Benzodiazepines and opioids should be prescribed together only if there is no alternative."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and stopping",
+      "bridge": "Prolonged use of opioids may lead to dependence, even at therapeutic doses.",
+      "pts": [
+        {
+          "row": 22,
+          "short": "At the end of treatment, the dose should be tapered slowly, which can take weeks or months."
+        },
+        {
+          "row": 21,
+          "short": "Withdrawal brings shivers, diarrhoea, insomnia, sweating and body aches."
+        },
+        {
+          "row": 23,
+          "short": "If sensitivity to pain increases on long-term treatment, consider hyperalgesia."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Morphine",
+          "url": "https://www.nhs.uk/medicines/morphine/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Start a laxative when an opioid is prescribed for long-term use.",
+    "Drowsiness, small pupils and slow breathing need naloxone and airway care.",
+    "Taper slowly at the end of treatment."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "Conversion between opioids"
+    },
+    {
+      "t": "Naloxone doses"
+    }
+  ]
+}

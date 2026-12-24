@@ -1,0 +1,167 @@
+{
+ "topic": "Rectal prolapse",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "recpro-sba-tell",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Look while they strain",
+   "stem": "A 72-year-old woman has a lump that comes out when she opens her bowels and has to be pushed back. She leaks mucus and sometimes stool. She has had four vaginal births. When she strains on a commode, a red mass 6 cm long comes out, with rings of folds around it. There is no groove between the mass and the anal skin.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Complete rectal prolapse",
+     "role": "key",
+     "rows": [
+      15,
+      10,
+      12
+     ]
+    },
+    {
+     "t": "Prolapsed haemorrhoids",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "These have radial folds, not rings."
+    },
+    {
+     "t": "Mucosal rectal prolapse",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      15
+     ],
+     "why": "Only mucosa comes out, and its folds are not concentric."
+    },
+    {
+     "t": "Internal rectal prolapse",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "The rectum folds into itself above the sphincters and does not come out."
+    },
+    {
+     "t": "Anal cancer",
+     "role": "do not",
+     "rows": [
+      15,
+      18
+     ],
+     "why": "Biopsy is needed when a lump is in doubt, but concentric folds point to complete prolapse."
+    }
+   ],
+   "idea": "Concentric folds, with no groove between the bowel and the anal skin, tell complete rectal prolapse from haemorrhoids and mucosal prolapse."
+  },
+  {
+   "id": "recpro-sba-fit",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Repair in adults",
+   "stem": "A 58-year-old woman has a full-thickness rectal prolapse that comes out on most days. She has leaked stool for a year. She runs a shop, walks for an hour daily and has no other illness. Colonoscopy is normal. Pelvic floor exercises and a fibre supplement for 6 months have made her stools softer, but the prolapse is unchanged.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Laparoscopic ventral rectopexy",
+     "role": "key",
+     "rows": [
+      22,
+      19,
+      21
+     ]
+    },
+    {
+     "t": "Longer use of the fibre supplement",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Conservative treatment may ease symptoms but does not correct the defect."
+    },
+    {
+     "t": "Delorme's operation through the perineum",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This is traditionally reserved for people unsuitable for abdominal surgery; she is fit."
+    },
+    {
+     "t": "Rubber band ligation in the clinic",
+     "role": "do not",
+     "rows": [
+      19,
+      16
+     ],
+     "why": "This is used for haemorrhoids; a full-thickness prolapse needs surgical repair."
+    },
+    {
+     "t": "An anal ring to hold the rectum in",
+     "role": "do not",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "She is fit for surgery that fixes the rectum."
+    }
+   ],
+   "idea": "Surgery is the only definitive treatment of a full-thickness rectal prolapse, and laparoscopic ventral rectopexy is now the operation of choice."
+  },
+  {
+   "id": "recpro-sba-internal",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Look while they strain",
+   "stem": "A 49-year-old woman strains for up to 30 minutes to pass stool and feels blocked. She has had three vaginal births. Nothing comes out of the anus, even when she strains on a commode. She has no bleeding or weight loss, and a recent colonoscopy was normal. Laxatives have helped little.",
+   "task": "Which investigation is most likely to show the cause?",
+   "options": [
+    {
+     "t": "MR defecography",
+     "role": "key",
+     "rows": [
+      17,
+      4
+     ]
+    },
+    {
+     "t": "Repeat colonoscopy",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "The recent test was normal; internal prolapse is better shown while the bowel empties."
+    },
+    {
+     "t": "Looking at the anus during straining",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      4
+     ],
+     "why": "This shows a complete prolapse; an internal prolapse stays above the sphincters."
+    },
+    {
+     "t": "Biopsy of the rectal mucosa",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This is for a lump whose nature is in doubt."
+    },
+    {
+     "t": "A plain X-ray of the abdomen",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "This does not show the rectum folding into itself."
+    }
+   ],
+   "idea": "Most patients with internal rectal prolapse have constipation or obstructed defecation, and defecography may help to show it."
+  }
+ ]
+}

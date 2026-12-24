@@ -1,0 +1,27 @@
+# Alteplase: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc9362569, pmc10196933, pmc10079392, pmc9504600, pmc9104204, pmc10453099, pmc9759151.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | mechanism | always | core | pmc9362569 | b8.s1 | Alteplase, a recombinant tissue plasminogen activator, | turns | plasminogen into plasmin, which breaks down the fibrin in a clot.
+1p,3p | mechanism | always | core | pmc9362569 | b5.s5 | In ischaemic stroke, intravenous thrombolysis | aims to | dissolve the clot and reopen the blocked vessel, so blood returns to the affected brain.
+3p,5p | indications | always | core | pmc9362569 | b6.s1+b9.s3 | Alteplase | is used for | acute ischaemic stroke, and also has uses in myocardial infarction and pulmonary embolism.
+3p | indications | should | core | pmc9362569 | b29.s3+b29.s5 | In minor ischaemic stroke, alteplase | is recommended for | symptoms that are disabling; thrombolysis is not recommended for minor symptoms that are not disabling.
+4p,15 | mechanism | always | core | pmc9362569 | b9.s5 | The benefit of alteplase in acute ischaemic stroke | falls | steeply as the delay from stroke onset to treatment grows.
+4p | indications | should | core | pmc10196933 | b41.s1 | Intravenous alteplase | is recommended for | selected patients who can be treated within 4.5 hours of ischaemic stroke onset or of when they were last known to be well.
+4p | indications | may | extension | pmc9362569 | b27.s1-s4 | In stroke noticed on waking, alteplase | may be used, with European guideline support, | if brain imaging suggests a recent onset or brain that can still be saved, and thrombectomy is not planned.
+7p | investigations | must | core | pmc10196933 | b38 | Everyone with suspected acute stroke | should have | a CT or MRI scan of the brain without delay, before any specific stroke treatment.
+7p | investigations | must | core | pmc10196933 | b44 | Blood glucose | is | the only test result that must be known before intravenous alteplase is started in every patient.
+8 | management | should | core | pmc10196933 | b45 | In acute ischaemic stroke with high blood pressure, blood pressure | should be lowered | to below a set limit before thrombolysis starts.
+12 | monitoring | should | core | pmc10196933 | b70 | After reperfusion treatment for ischaemic stroke, blood pressure | should be kept | below a set limit.
+11 | interactions | often | core | pmc10196933 | b71.s1-s2 | In acute ischaemic stroke, aspirin | is generally delayed | after intravenous thrombolysis, although it is recommended early for other patients.
+6 | management | should | core | pmc10196933 | b46 | Eligible stroke patients | should receive | intravenous thrombolysis even if thrombectomy is being considered, without waiting to see its effect before going on to thrombectomy.
+9 | side effects | may | core | pmc10079392 | b18.s2-s4 | Thrombolysis with recombinant tissue plasminogen activator for stroke | increased | symptomatic intracranial bleeding and fatal bleeding in the first positive trial.
+10p | cautions | often | core | pmc9504600 | b47.s1-s3 | With systemic thrombolysis for pulmonary embolism, the risk of bleeding, including intracranial haemorrhage, | rises | with age.
+5p | indications | may | core | pmc9104204 | b23.s2 | In high-risk pulmonary embolism, tissue plasminogen activators such as alteplase | can | dissolve the clot and improve the circulation.
+10p | cautions | do not | core | pmc10453099 | b86 | In massive pulmonary embolism with circulatory collapse, systemic thrombolysis | is indicated | unless the patient has a high risk of bleeding, when catheter thrombectomy is used instead.
+5p,16 | management | do not | core | pmc9504600 | b33.s1+b45.s3-s4 | Intermediate-risk pulmonary embolism | is managed mainly with | anticoagulation; systemic thrombolysis such as alteplase is not routine, because it has not lowered mortality.
+5p | management | should | core | pmc9504600 | b44 | If a patient with intermediate high-risk pulmonary embolism deteriorates, rescue reperfusion | is recommended | and may be systemic thrombolysis, catheter-directed thrombolysis or surgical embolectomy.
+2 | mechanism | always | core | pmc9362569 | b8.s2-s4 | Alteplase | is given as | a bolus followed by an infusion, because it stays in the blood only briefly; a gap between the two may make it less effective.
+13 | mechanism | always | extension | pmc9362569 | b10.s2-s3 | Tenecteplase, a modified form of alteplase, | has | a longer half-life and binds fibrin more strongly, so it is given as a single bolus.
+14 | cautions | may | core | pmc9759151 | b18.s2 | Giving intravenous tissue plasminogen activator to someone with a stroke mimic | adds | a risk of complications.
+8p | management | should | extension | pmc10196933 | b45 | The blood pressure limit before thrombolysis for acute ischaemic stroke | is | below 185/110 mmHg.

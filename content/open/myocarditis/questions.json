@@ -1,0 +1,274 @@
+{
+ "topic": "Myocarditis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "my-sba-angio",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 46-year-old man has had central chest pain for three hours. He had a sore throat and fever last week. He smokes. Pulse is 96 and blood pressure 128/78. ECG shows ST elevation in the inferior and lateral leads, and high-sensitivity troponin is markedly raised. Bedside echocardiography shows mild inferolateral hypokinesia.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Coronary angiography",
+     "role": "key",
+     "rows": [
+      10,
+      13
+     ]
+    },
+    {
+     "t": "Cardiac MRI",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      10
+     ],
+     "why": "This is the cornerstone of non-invasive diagnosis, but coronary disease should be promptly excluded first."
+    },
+    {
+     "t": "Endomyocardial biopsy",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This is for high-risk disease, or intermediate-risk disease that does not respond."
+    },
+    {
+     "t": "Viral serology",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Routine viral serology is not recommended in myocarditis."
+    },
+    {
+     "t": "Repeat troponin alone",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Troponin alone cannot separate ischaemic from inflammatory injury."
+    }
+   ],
+   "idea": "With acute chest pain in suspected myocarditis, acute coronary syndrome should be promptly excluded by coronary angiography."
+  },
+  {
+   "id": "my-sba-cmr",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 24-year-old man has had sharp chest pain for two days, following a week of diarrhoea. Pulse is 88 and blood pressure 122/74. ECG shows widespread T-wave inversion, and troponin is raised. CT coronary angiography shows normal arteries. Echocardiography is normal. He is comfortable, with no arrhythmia.",
+   "task": "Which investigation is most likely to confirm the diagnosis?",
+   "options": [
+    {
+     "t": "Cardiac MRI",
+     "role": "key",
+     "rows": [
+      15,
+      14
+     ]
+    },
+    {
+     "t": "Endomyocardial biopsy",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "Biopsy is for high-risk disease or intermediate-risk disease that does not respond; he is stable."
+    },
+    {
+     "t": "Repeat echocardiography",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "Echocardiography is often the first imaging, but a normal result does not exclude myocarditis."
+    },
+    {
+     "t": "Coxsackievirus serology",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Routine viral serology is not recommended."
+    },
+    {
+     "t": "Invasive coronary angiography",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Coronary disease has already been excluded by CT angiography."
+    }
+   ],
+   "idea": "Cardiac MRI is the cornerstone of non-invasive diagnosis of acute myocarditis."
+  },
+  {
+   "id": "my-sba-rest",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 22-year-old rower was admitted with acute myocarditis, confirmed on cardiac MRI. After six days his pain has gone and he feels well. Echocardiography shows normal ventricular function, and telemetry has shown no arrhythmia. Troponin and C-reactive protein remain raised. He wants to train with his team this weekend.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Rest until he is in clinical remission",
+     "role": "key",
+     "rows": [
+      20,
+      21
+     ]
+    },
+    {
+     "t": "Train now, as his heart function is normal",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Remission includes normal inflammatory markers, and his remain raised."
+    },
+    {
+     "t": "Train at a moderate level with an NSAID",
+     "role": "do not",
+     "rows": [
+      25,
+      20
+     ],
+     "why": "NSAIDs have a role in mainly pericarditic pain, and activity should be limited."
+    },
+    {
+     "t": "Start heart failure drugs before training",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      20
+     ],
+     "why": "These are generally not started routinely when systolic function is preserved."
+    },
+    {
+     "t": "Take a short steroid course before training",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      20
+     ],
+     "why": "Routine immunosuppression is not supported in most presumed viral myocarditis."
+    }
+   ],
+   "idea": "In myocarditis, physical activity should be limited until symptoms resolve and clinical remission is reached."
+  },
+  {
+   "id": "my-sba-shock",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 38-year-old woman has become rapidly breathless four days after a flu-like illness. She is pale and cold. Pulse is 124, blood pressure 82/54 and lactate 4.6 mmol/L. Echocardiography shows severe biventricular dysfunction, and CT coronary angiography is normal. She is receiving oxygen and an inotrope has just been started.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Intensive care and specialist centre referral",
+     "role": "key",
+     "rows": [
+      23,
+      9
+     ]
+    },
+    {
+     "t": "Bisoprolol to control her heart rate",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Beta-blockers should not be introduced in unstable fulminant myocarditis."
+    },
+    {
+     "t": "Ibuprofen and colchicine on a cardiac ward",
+     "role": "do not",
+     "rows": [
+      25,
+      23
+     ],
+     "why": "NSAIDs should be avoided with ventricular dysfunction, and she is unstable."
+    },
+    {
+     "t": "Cardiac MRI on the next available list",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      23
+     ],
+     "why": "MRI helps diagnosis, but unstable patients should be in intensive care."
+    },
+    {
+     "t": "Heart failure tablets and ward monitoring",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "This suits stable patients with systolic dysfunction; she is in shock."
+    }
+   ],
+   "idea": "Unstable patients with myocarditis should be managed in intensive care, with early transfer to a specialist centre considered."
+  },
+  {
+   "id": "my-sba-lyme",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Traps and later harm",
+   "stem": "A 35-year-old forestry worker has had two weeks of tiredness and one day of light-headedness. Five weeks ago he had a slowly spreading red ring on his thigh. Pulse is 42. ECG shows complete heart block with a narrow escape rhythm, and troponin is slightly raised. Echocardiography shows normal ventricular function, and he takes no medicines.",
+   "task": "What is the most likely underlying cause?",
+   "options": [
+    {
+     "t": "Lyme disease",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Giant cell myocarditis",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      18
+     ],
+     "why": "This is a finding on biopsy in fulminant disease; his rash and tick exposure point elsewhere."
+    },
+    {
+     "t": "Genetic cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      18
+     ],
+     "why": "This can cause chest pain with a troponin rise; it does not explain his rash."
+    },
+    {
+     "t": "Coxsackievirus infection",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      18
+     ],
+     "why": "Common viruses are the most frequent cause, but his spreading rash and heart block suggest Lyme disease."
+    },
+    {
+     "t": "Acute coronary syndrome",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      18
+     ],
+     "why": "This is a concern with acute chest pain, which he does not have."
+    }
+   ],
+   "idea": "Lyme disease should be considered in unexplained conduction abnormalities after tick exposure."
+  }
+ ]
+}

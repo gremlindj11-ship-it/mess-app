@@ -1,0 +1,228 @@
+{
+ "topic": "Uveitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "uve-sba-refer",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Calming the inflammation",
+   "stem": "A 31-year-old man has had a red, aching left eye since this morning. Bright light hurts and his vision is blurred. There is no discharge. He has had low back stiffness on waking for two years. He sees a GP.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency ophthalmology assessment",
+     "role": "key",
+     "rows": [
+      21,
+      14,
+      10
+     ]
+    },
+    {
+     "t": "Chloramphenicol drops and review in a week",
+     "role": "do not",
+     "rows": [
+      14,
+      28,
+      21
+     ],
+     "why": "Pain, photophobia and blurred vision do not fit simple conjunctivitis; delay risks sight."
+    },
+    {
+     "t": "Antihistamine drops from a pharmacy",
+     "role": "do not",
+     "rows": [
+      14,
+      28
+     ],
+     "why": "These suit an itchy allergic eye, not a painful eye with blurred vision."
+    },
+    {
+     "t": "Blood test for tissue type before referral",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15,
+      21
+     ],
+     "why": "This may be sent during the search for a cause; it must not delay the eye examination."
+    },
+    {
+     "t": "Rheumatology referral for his back",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      21
+     ],
+     "why": "Spondyloarthritis is possible, but the eye threatens his sight today."
+    }
+   ],
+   "idea": "Suspected uveitis should be referred to an ophthalmologist, because early treatment helps to avoid vision loss."
+  },
+  {
+   "id": "uve-sba-drops",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Calming the inflammation",
+   "stem": "A 35-year-old woman has a painful red eye. Slit lamp examination by an ophthalmologist shows flare and cells in the anterior chamber, with a normal cornea and posterior segment. There is no sign of infection. This is her first episode.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Topical steroid and cycloplegic drops",
+     "role": "key",
+     "rows": [
+      22,
+      12
+     ]
+    },
+    {
+     "t": "Oral prednisolone and methotrexate",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "Systemic treatment is for a poor response, mainly posterior disease or severe disease in both eyes."
+    },
+    {
+     "t": "Subcutaneous adalimumab injections",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "This is used in refractory non-infectious disease."
+    },
+    {
+     "t": "Topical antiviral ointment",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      22
+     ],
+     "why": "This would treat herpetic infection, of which there is no sign."
+    },
+    {
+     "t": "Intravenous methylprednisolone",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "Systemic steroid is not the initial treatment of a mild first episode at the front of the eye."
+    }
+   ],
+   "idea": "Initial treatment of anterior uveitis is topical steroid drops, usually combined with cycloplegic drops."
+  },
+  {
+   "id": "uve-sba-syph",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Calming the inflammation",
+   "stem": "A 44-year-old man has confirmed uveitis in both eyes, mainly involving the posterior segment. His ophthalmologist plans oral prednisolone and methotrexate.",
+   "task": "Which infection must be excluded before this treatment starts?",
+   "options": [
+    {
+     "t": "Syphilis",
+     "role": "key",
+     "rows": [
+      26,
+      23
+     ]
+    },
+    {
+     "t": "Rubella",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "It is linked to a particular uveitis syndrome, but it is not the infection that must be excluded before immunosuppression."
+    },
+    {
+     "t": "Adenovirus",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      26
+     ],
+     "why": "This is a common cause of conjunctivitis, not of posterior uveitis."
+    },
+    {
+     "t": "Influenza",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      26
+     ],
+     "why": "This is not one of the usual infectious causes of uveitis."
+    },
+    {
+     "t": "Chlamydia",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      6
+     ],
+     "why": "It can trigger reactive arthritis, but syphilis is the infection that must be excluded here."
+    }
+   ],
+   "idea": "Syphilis must always be excluded in confirmed uveitis before systemic immunosuppressive treatment is started."
+  },
+  {
+   "id": "uve-sba-iop",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What threatens sight",
+   "stem": "A 38-year-old woman has used frequent dexamethasone drops for acute anterior uveitis for several weeks. The inflammation has settled and her eye is comfortable.",
+   "task": "Which problem caused by this treatment should be looked for?",
+   "options": [
+    {
+     "t": "Raised intraocular pressure",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Posterior synechiae",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      22,
+      27
+     ],
+     "why": "These adhesions come from the inflammation; the drops do not cause them."
+    },
+    {
+     "t": "Retinal detachment",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      9
+     ],
+     "why": "This is not the expected harm from steroid drops."
+    },
+    {
+     "t": "Optic neuritis",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is linked to multiple sclerosis, not to steroid drops."
+    },
+    {
+     "t": "Chorioretinal scarring",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      27
+     ],
+     "why": "This results from inflammation at the back of the eye."
+    }
+   ],
+   "idea": "Topical corticosteroids can raise intraocular pressure and are associated with posterior subcapsular cataract."
+  }
+ ]
+}

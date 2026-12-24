@@ -1,0 +1,60 @@
+{
+ "topic": "Cervical cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cervical-sba-negative",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Vaccine and screening",
+   "stem": "A 36-year-old woman has no symptoms. Her cervical screening sample is adequate and HPV is not found. Six years ago she had abnormal cervical cells, which were treated. Her tests since then have been normal.",
+   "task": "How should this result be explained to her?",
+   "options": [
+    {
+     "t": "Very low risk; no further cell tests are needed",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Very low risk; a colposcopy is needed to confirm it",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "Colposcopy may follow when HPV is found with abnormal cells."
+    },
+    {
+     "t": "Unclear risk; cytology is needed on this sample",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "No further tests for cell changes are needed when HPV is not found."
+    },
+    {
+     "t": "Raised risk; past changes outweigh this result",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "The result is reassuring even if there have been cell changes in the past."
+    },
+    {
+     "t": "No risk; she can stop attending for screening",
+     "role": "do not",
+     "rows": [
+      21,
+      24
+     ],
+     "why": "The risk is very low rather than absent, so screening should continue."
+    }
+   ],
+   "idea": "If HPV is not found, the risk of cervical cancer is very low, and no further tests for abnormal cell changes are needed."
+  }
+ ]
+}

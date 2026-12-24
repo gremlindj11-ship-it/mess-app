@@ -1,0 +1,114 @@
+{
+ "topic": "Cetirizine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ceti-sba-epilepsy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 24-year-old man asks for an antihistamine for hives. He has epilepsy, controlled on lamotrigine, mild asthma and flat feet. He had glandular fever as a teenager. He drives to work and does not drink alcohol.",
+   "task": "Which part of his history calls for the most caution with cetirizine?",
+   "options": [
+    {
+     "t": "His epilepsy",
+     "role": "key",
+     "rows": [
+      10,
+      8
+     ]
+    },
+    {
+     "t": "His mild asthma",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "Asthma is not among the conditions listed for caution; kidney disease and epilepsy are."
+    },
+    {
+     "t": "His past glandular fever",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "A past infection is not among the conditions listed for caution."
+    },
+    {
+     "t": "His drive to work",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "It can cause some sleepiness, but less than older drugs; his epilepsy matters more."
+    },
+    {
+     "t": "His flat feet",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "This has no bearing on the choice of antihistamine."
+    }
+   ],
+   "idea": "Cetirizine may not be suitable for people with a condition that can cause seizures, such as epilepsy."
+  },
+  {
+   "id": "ceti-sba-sleepy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 31-year-old crane operator takes cetirizine for hay fever. His sneezing and itchy eyes have settled, but he feels slightly drowsy each morning at work. He takes nothing else and does not drink alcohol.",
+   "task": "Which is the best change to his treatment?",
+   "options": [
+    {
+     "t": "Change cetirizine to loratadine",
+     "role": "key",
+     "rows": [
+      23,
+      22
+     ]
+    },
+    {
+     "t": "Change cetirizine to chlorphenamine",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This is a sedating antihistamine and would make him sleepier."
+    },
+    {
+     "t": "Add diphenhydramine at bedtime",
+     "role": "do not",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "Two antihistamines should not be taken together unless a doctor recommends it."
+    },
+    {
+     "t": "Continue, as it cannot cause drowsiness",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "It can still make a person feel sleepy, although it is classed as non-drowsy."
+    },
+    {
+     "t": "Add betahistine to clear his head",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Betahistine may not mix well with cetirizine."
+    }
+   ],
+   "idea": "Cetirizine seems more likely to cause sleepiness than loratadine, which seems to work just as well."
+  }
+ ]
+}

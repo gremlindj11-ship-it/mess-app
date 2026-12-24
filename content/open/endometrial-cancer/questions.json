@@ -1,0 +1,115 @@
+{
+ "topic": "Endometrial cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "endoca-sba-single",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Bleeding is the clue",
+   "stem": "A 59-year-old woman mentions one episode of light vaginal spotting last week. Her last period was eight years ago. She takes no hormones and feels well. She thinks it was a one-off and would rather leave it. Abdominal and speculum examination are normal.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "She needs investigation for cancer now",
+     "role": "key",
+     "rows": [
+      17,
+      21
+     ]
+    },
+    {
+     "t": "Investigate only if it happens again",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Even a single episode of bleeding after the menopause should prompt diagnostic evaluation."
+    },
+    {
+     "t": "No action, as a normal examination excludes cancer",
+     "role": "do not",
+     "rows": [
+      17,
+      23
+     ],
+     "why": "Tests for womb cancer include a scan, hysteroscopy and biopsy; the bleeding still needs evaluation."
+    },
+    {
+     "t": "Treat as vaginal atrophy without any tests",
+     "role": "do not",
+     "rows": [
+      19,
+      17
+     ],
+     "why": "Atrophy is the most common cause, but the bleeding needs evaluation first."
+    },
+    {
+     "t": "Wait three months, since most causes are benign",
+     "role": "do not",
+     "rows": [
+      18,
+      21
+     ],
+     "why": "Most causes are benign, but the bleeding is a red flag and should be checked without waiting."
+    }
+   ],
+   "idea": "Any bleeding after the menopause may be a sign of endometrial cancer, and even a single episode should prompt diagnostic evaluation."
+  },
+  {
+   "id": "endoca-sba-type2",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Two traditional types",
+   "stem": "A 78-year-old slim woman has bleeding 26 years after her last period. Biopsy shows a high-grade serous cancer of the womb lining, and the surrounding endometrium is atrophic. Imaging suggests spread beyond the uterus. She has never taken hormones.",
+   "task": "Which description best fits her cancer?",
+   "options": [
+    {
+     "t": "Type II, oestrogen independent",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Type I, oestrogen dependent",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "Type I is low grade and arises on a background of hyperplasia."
+    },
+    {
+     "t": "Hyperplasia without atypia",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      4
+     ],
+     "why": "This is benign; she has a high-grade cancer."
+    },
+    {
+     "t": "Atypical hyperplasia",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      4
+     ],
+     "why": "This carries a high risk of cancer, but her biopsy already shows cancer."
+    },
+    {
+     "t": "Benign endometrial polyp",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      4
+     ],
+     "why": "Polyps are a benign cause of postmenopausal bleeding; her biopsy shows cancer."
+    }
+   ],
+   "idea": "Type II endometrial cancer is high grade and oestrogen independent, arises from atrophic endometrium or a precursor lesion, and is more likely to present late."
+  }
+ ]
+}

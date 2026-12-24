@@ -1,0 +1,220 @@
+{
+ "topic": "Haemophilia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hae-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Confirming the diagnosis",
+   "stem": "An 11-month-old boy who has just begun to cruise has a hot, swollen knee after a minor bump. He bruises easily. His mother's brother bled for days after a tooth extraction. Platelets and prothrombin time are normal, and the APTT is markedly prolonged.",
+   "task": "Which test is most likely to confirm the diagnosis?",
+   "options": [
+    {
+     "t": "Clotting factor assay",
+     "role": "key",
+     "rows": [
+      11,
+      10
+     ]
+    },
+    {
+     "t": "Bone marrow biopsy",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      11
+     ],
+     "why": "The problem is a lack of clotting factor, which is measured in blood."
+    },
+    {
+     "t": "Serum fibrinogen level",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "His clotting time is prolonged with normal platelets, and clotting factor is what is measured."
+    },
+    {
+     "t": "Platelet function testing",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "A prolonged APTT with a tendency to bleed fits a lack of clotting factor."
+    },
+    {
+     "t": "Autoantibody screening",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      4
+     ],
+     "why": "Acquired disease from autoantibodies is rare; his family history points to inheritance."
+    }
+   ],
+   "idea": "Haemophilia causes a prolonged APTT and is confirmed by measuring the amount of clotting factor."
+  },
+  {
+   "id": "hae-sba-head",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Bleeding emergencies",
+   "stem": "A 9-year-old boy with severe haemophilia A falls off his bicycle and hits his head. He is alert, with a small graze and no vomiting. His mother has his usual factor VIII at home and telephones for advice.",
+   "task": "What should she be told to do first?",
+   "options": [
+    {
+     "t": "Give his factor VIII, then go to the emergency department",
+     "role": "key",
+     "rows": [
+      21,
+      20
+     ]
+    },
+    {
+     "t": "Watch him at home and call back if he starts to vomit",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "A head injury in haemophilia needs emergency hospital care."
+    },
+    {
+     "t": "Give ibuprofen for pain and book a clinic review",
+     "role": "do not",
+     "rows": [
+      22,
+      20
+     ],
+     "why": "NSAIDs should not be taken, and a head injury needs emergency care."
+    },
+    {
+     "t": "Wait for a brain scan before giving any treatment",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Bleeding should, if possible, be treated straight away before going to hospital."
+    },
+    {
+     "t": "See the GP tomorrow for a factor level measurement",
+     "role": "do not",
+     "rows": [
+      20,
+      11
+     ],
+     "why": "The factor level is for diagnosis; a head injury needs emergency care now."
+    }
+   ],
+   "idea": "After a head injury in haemophilia, treat with the usual medicine if possible and then go straight to the emergency department."
+  },
+  {
+   "id": "hae-sba-pain",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Living with haemophilia",
+   "stem": "A 27-year-old man with moderate haemophilia B has knee pain from long-standing joint damage. There is no new swelling and he has been taking something he bought from a supermarket.",
+   "task": "Which medicine should he be advised to stop?",
+   "options": [
+    {
+     "t": "Ibuprofen",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "The advice is to avoid aspirin, ibuprofen and other NSAIDs; paracetamol is not one."
+    },
+    {
+     "t": "Tranexamic acid",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is one of the medicines used to treat haemophilia."
+    },
+    {
+     "t": "Factor IX concentrate",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      14
+     ],
+     "why": "This replaces the clotting factor that he lacks."
+    },
+    {
+     "t": "Desmopressin",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "This is one of the medicines used to treat haemophilia."
+    }
+   ],
+   "idea": "People with haemophilia should not take aspirin, ibuprofen or other NSAIDs."
+  },
+  {
+   "id": "hae-sba-inh",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Living with haemophilia",
+   "stem": "A 6-year-old boy with severe haemophilia A has done well on factor VIII injections since infancy. Over two months his bleeds have become more frequent and the usual dose no longer works, although his parents have given every injection.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "He has developed antibodies to factor VIII",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "He has developed a lack of factor IX as well",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      25
+     ],
+     "why": "Factor IX deficiency is haemophilia B, a separate inherited disorder."
+    },
+    {
+     "t": "His altered gene has become more active",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      25
+     ],
+     "why": "The altered gene is inherited; loss of response to treatment points to inhibitors."
+    },
+    {
+     "t": "He has developed immune platelet destruction",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      25
+     ],
+     "why": "Haemophilia is a lack of clotting factor, and inhibitors make its replacement less effective."
+    },
+    {
+     "t": "His joints have become resistant to treatment",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "Recurrent bleeds damage joints; inhibitors are what make clotting factor less effective."
+    }
+   ],
+   "idea": "Some people with haemophilia develop inhibitors, antibodies that make clotting factor treatment less effective."
+  }
+ ]
+}

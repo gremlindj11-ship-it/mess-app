@@ -1,0 +1,30 @@
+# Prediabetes: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-diabetes, pmc11445387, gov-preventing-type-2-diabetes, pmc8741660, pmc11343900, nhs-type-2-diabetes-symptoms, pmc7915435, pmc8645843.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | nhs-diabetes | b25 | Prediabetes, also known as non-diabetic hyperglycaemia, | is | a blood glucose above the normal range but not high enough to be diagnosed as diabetes.
+2p,17p | mechanism | always | core | pmc11445387 | b14.s2 | Progression to prediabetes or type 2 diabetes | happens when | beta cells can no longer secrete enough insulin to compensate for the abnormally high blood glucose.
+2p,17p | mechanism | always | core | pmc11445387 | b96.s2 | People with prediabetes | already have | a loss of pancreatic beta cells and impairment of the tissues that insulin acts on.
+13p,17p | prognosis | always | core | pmc8741660 | b7.s1+b8.s1 | People with prediabetes | have | a high risk of progressing to type 2 diabetes, which can be prevented or delayed by targeting weight, diet and inactivity.
+3p | risk factors | always | core | gov-preventing-type-2-diabetes | b20.s1+b21+b22+b23+b13.s1 | Being overweight or obese | is | the main modifiable risk factor for type 2 diabetes, while age, family history and certain ethnicities are risk factors that cannot be controlled.
+3p,10p | prevention | always | core | pmc8741660 | b8.s1 | In prediabetes, excess weight, a high-energy diet and physical inactivity | can be | targeted to prevent or delay type 2 diabetes.
+4 | side effects | may | core | pmc11343900 | b23.s2 | Glucocorticoids | may precipitate | acute and sustained hyperglycaemia by countering insulin action.
+5,15p | clinical features | most | core | nhs-type-2-diabetes-symptoms | b30.h+b30 | Most people with prediabetes | do not have | symptoms of type 2 diabetes, such as passing more urine, feeling tired and losing weight without trying.
+15p | clinical features | usually | core | nhs-type-2-diabetes-symptoms | b1+b2+b3+b4+b5 | The most common symptoms of type 2 diabetes | are | feeling very tired, passing more urine than usual, feeling thirsty all the time and losing weight without trying.
+6p,9p | investigations | always | core | gov-preventing-type-2-diabetes | b58.s1 | For the NHS Diabetes Prevention Programme, non-diabetic hyperglycaemia | is defined by | the HbA1c or the fasting plasma glucose.
+6p | investigations | should | core | gov-preventing-type-2-diabetes | b83.s1-s2 | NHS Health Checks | should include | a diabetes risk assessment, leading on to blood testing for people identified as at risk.
+6p | investigations | may | core | gov-preventing-type-2-diabetes | b82.s1+b87 | People with non-diabetic hyperglycaemia | may be identified | opportunistically during routine clinical care.
+7 | investigations | always | core | gov-preventing-type-2-diabetes | b58.s1 | For the NHS Diabetes Prevention Programme, non-diabetic hyperglycaemia | is defined as | an HbA1c of 6.0 to 6.4% or a fasting plasma glucose of 5.5 to 6.9 mmol/l.
+8 | investigations | must | core | gov-preventing-type-2-diabetes | b59.s1-s2 | A diagnosis of type 2 diabetes | requires | separate blood tests within the diabetic range.
+10p | management | always | core | nhs-diabetes | b26 | The higher risk of type 2 diabetes in people with prediabetes | can be reduced through | lifestyle changes.
+11p | management | may | core | nhs-diabetes | b27.s1-s2 | People with prediabetes | may be eligible for | the NHS Diabetes Prevention Programme, which helps people make lifestyle changes and has been shown to help prevent type 2 diabetes.
+11p,8p | management | do not | core | gov-preventing-type-2-diabetes | b59.s1 | People with blood glucose in the normal range and those already diagnosed with type 2 diabetes | are not eligible for | the NHS Diabetes Prevention Programme.
+11p | management | always | core | gov-preventing-type-2-diabetes | b53.s2+b54+b55+b56 | The core goals of the NHS Diabetes Prevention Programme | are | a healthy weight, meeting dietary recommendations and meeting physical activity recommendations.
+11p | management | always | core | gov-preventing-type-2-diabetes | b101.s1+b105 | Primary care | can support the Diabetes Prevention Programme by | keeping an up-to-date register of people with non-diabetic hyperglycaemia.
+12p | management | always | core | pmc7915435 | b31.s1 | In the Diabetes Prevention Program trial, metformin | was proven to | delay or prevent the change from prediabetes to diabetes.
+12p | side effects | always | core | pmc7915435 | b88.s1 | Metformin | lowers a raised glucose level in people with prediabetes and diabetes without | increasing the risk of hypoglycaemia or weight gain.
+14p | complications | always | core | pmc8741660 | b4.s1 | Prediabetes | is associated with a higher risk of | death from any cause, cardiovascular disease, coronary heart disease, stroke, chronic kidney disease, cancer and dementia.
+9p,14p | prognosis | always | extension | pmc8741660 | b3.s4 | The link between prediabetes and death from any cause | is stronger when | prediabetes is defined by impaired glucose tolerance than when it is defined by HbA1c.
+13p | complications | always | core | nhs-type-2-diabetes-symptoms | b29 | Prediabetes | means | a higher risk of getting diabetes in the future.
+16 | monitoring | must | core | pmc8645843 | b112.s2-s3 | Patients prescribed statins | must be monitored for | muscular symptoms, diabetes (especially with metabolic syndrome or prediabetes) and alterations in the liver profile.
+11p | management | may | core | nhs-gestational-diabetes | b56.s1 | People who have, or have had, gestational diabetes | can be supported by | the NHS Diabetes Prevention Programme.

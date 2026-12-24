@@ -1,0 +1,31 @@
+# Trimethoprim: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-trimethoprim-questions, pmc9106665, nhs-trimethoprim-about, nhs-trimethoprim-side-effects, pmc13764195, pmc13207202, pmc12495550, nhs-trimethoprim-who, nhs-trimethoprim-pregnancy, pmc12828435, nhs-trimethoprim-interactions, nhs-trimethoprim-how.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p,3p | mechanism | always | core | nhs-trimethoprim-questions | b2 | Trimethoprim | is | an antibiotic that kills bacteria by stopping them making folic acid, which they need to survive.
+1p | mechanism | always | core | pmc9106665 | b3.s2 | Trimethoprim | selectively inhibits | bacterial dihydrofolate reductase, the enzyme that turns dihydrofolate into tetrahydrofolate.
+2 | mechanism | usually | core | pmc9106665 | b4.s1 | Trimethoprim resistance in Enterobacteriaceae | arises almost always from | plasmid-borne dfr genes, which encode forms of dihydrofolate reductase that the drug cannot block well.
+3p | indications | always | core | nhs-trimethoprim-about | b2 | Trimethoprim | is used to treat and prevent | urinary tract infections, such as cystitis.
+4 | indications | sometimes | core | nhs-trimethoprim-about | b3 | Trimethoprim | is occasionally used to treat | other infections, such as chest infections and acne.
+5p | side effects | may | core | nhs-trimethoprim-about | b7 | Trimethoprim | may cause | itching or a skin rash, which are usually mild and do not last long.
+5p | side effects | sometimes | core | nhs-trimethoprim-side-effects | b14.s1 | Trimethoprim | can sometimes cause | thrush.
+6p | clinical features | may | core | nhs-trimethoprim-side-effects | b26 | Muscle weakness, an abnormal heartbeat or chest pain in someone taking trimethoprim | can be signs of | high potassium in the blood.
+17,6p | mechanism | always | core | pmc13764195 | b57.s2 | Trimethoprim | has | a potassium-sparing, amiloride-like effect on the distal nephron.
+17,6p | mechanism | always | core | pmc13207202 | b60.s2 | Trimethoprim | competitively inhibits | the epithelial sodium channel, causing hyponatraemia from salt loss through the kidneys and hyperkalaemia from reduced potassium loss in urine.
+6p,14 | side effects | may | core | pmc13764195 | b57.s3 | In older adults with a urinary tract infection, trimethoprim | was associated with | a higher risk of hyperkalaemia and of acute kidney injury than amoxicillin.
+11p | interactions | may | core | pmc13764195 | b18.s5 | In older adults treated for urinary tract infection, the extra risk of hyperkalaemia with trimethoprim | appeared greater in | people already taking renin-angiotensin system inhibitors or spironolactone.
+16p | investigations | should | core | pmc13764195 | b57.s5 | An older person taking an ACE inhibitor or a mineralocorticoid receptor antagonist who has hyperkalaemia a few days after an antibiotic | should be | asked specifically about trimethoprim or co-trimoxazole.
+16p | cautions | should | core | pmc13764195 | b57.s6 | Trimethoprim | should not be assumed to be | the only cause of hyperkalaemia: acute kidney injury, NSAIDs bought without a prescription and potassium supplements should be looked for too.
+15,14 | mechanism | may | core | pmc12495550 | b3.s3 | Trimethoprim | can raise | serum creatinine by blocking its secretion by the kidney tubules, without a true fall in glomerular filtration rate.
+7p | side effects | sometimes | core | nhs-trimethoprim-questions | b2+b3 | Trimethoprim | can sometimes cause | low folic acid levels in the blood over time.
+7p | clinical features | may | core | nhs-trimethoprim-side-effects | b23 | Unexplained bruising or bleeding, sore throat, mouth ulcers, a high temperature or tiredness in someone taking trimethoprim | can be signs of | a blood problem.
+8 | side effects | rarely | core | nhs-trimethoprim-side-effects | b18+b24+b29 | Trimethoprim | can rarely cause | serious skin reactions and anaphylaxis.
+9 | cautions | may | core | nhs-trimethoprim-who | b2+b4+b5+b6 | Trimethoprim | may not be suitable for | people with liver or kidney problems, low folate, or porphyria or another blood disorder.
+10p,18 | cautions | usually | core | nhs-trimethoprim-pregnancy | b1 | Trimethoprim | is not usually recommended | early in pregnancy, because it may lower folic acid, which is important in the early stages of the baby's development.
+10p | cautions | usually | extension | nhs-trimethoprim-pregnancy | b1.s1 | The part of pregnancy in which trimethoprim is not usually recommended | is | the first 12 weeks.
+10p | management | usually | core | nhs-trimethoprim-pregnancy | b3 | If trimethoprim is needed early in pregnancy or when trying to conceive, a doctor | will usually prescribe | a higher dose of folic acid.
+12p | interactions | may | core | pmc12828435 | b40.s2 | Methotrexate and trimethoprim | both inhibit | dihydrofolate reductase, so together they interfere with folate metabolism.
+12p | interactions | may | core | pmc12828435 | b3.s3+b5.s1 | Trimethoprim-sulfamethoxazole (co-trimoxazole) taken with methotrexate | impairs | the renal excretion of methotrexate as well as folate metabolism, and a fatal case of severe pancytopenia has been reported.
+12p,13 | interactions | should | core | nhs-trimethoprim-interactions | b2+b4+b5+b6+b8 | People taking trimethoprim | should check with | a pharmacist or doctor if they take any other medicines, including warfarin or acenocoumarol, digoxin, phenytoin or methotrexate.
+9 | management | usually | core | nhs-trimethoprim-how | b8 | Doses of trimethoprim | are usually lower for | children, older people and those with kidney problems.
+12p | interactions | do not | core | pmc6518419 | b63.s6 | Methotrexate | should not be used with | a treatment course of trimethoprim-sulfamethoxazole (co-trimoxazole), because together they may cause significant bone marrow toxicity.

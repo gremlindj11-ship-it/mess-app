@@ -1,0 +1,62 @@
+{
+ "topic": "Upper respiratory tract infection",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "urti-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treating the symptoms",
+   "stem": "A 26-year-old man with a common cold for 3 days asks for amoxicillin because a previous cold got better while he was taking it. He has a runny nose, sneezing and a sore throat. Examination of his ears, throat and chest is normal.",
+   "task": "What best explains why the drug would be ineffective?",
+   "options": [
+    {
+     "t": "His illness is caused by a virus",
+     "role": "key",
+     "rows": [
+      5,
+      26
+     ]
+    },
+    {
+     "t": "His bacteria are likely to be resistant",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      26
+     ],
+     "why": "Colds are caused by viruses, so resistance is not the reason."
+    },
+    {
+     "t": "Tablets do not reach the nasal lining",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      5
+     ],
+     "why": "The problem is the cause of the illness, not where the drug goes."
+    },
+    {
+     "t": "Amoxicillin needs to be started on day one",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      5
+     ],
+     "why": "Starting earlier would not help, because the infection is not bacterial."
+    },
+    {
+     "t": "His immune system blocks the antibiotic",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      5
+     ],
+     "why": "Antibiotics fail in a cold because it is viral."
+    }
+   ],
+   "idea": "Colds are caused by viruses, and antibiotics do not relieve symptoms or speed recovery."
+  }
+ ]
+}

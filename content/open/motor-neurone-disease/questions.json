@@ -1,0 +1,118 @@
+{
+ "topic": "Motor neurone disease",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mnd-sba-mixed",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Two sets of signs together",
+   "stem": "A 63-year-old man has had eight months of painless weakness in his right hand, and he now trips over his left foot. There is wasting of the small muscles of the right hand and fasciculation in both thighs. Knee reflexes are brisk and the left plantar is upgoing. Sensation, eye movements and bladder function are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Amyotrophic lateral sclerosis",
+     "role": "key",
+     "rows": [
+      14,
+      15,
+      16,
+      22
+     ]
+    },
+    {
+     "t": "Progressive muscular atrophy",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      15
+     ],
+     "why": "This is mainly a lower motor neurone disorder; brisk reflexes and an upgoing plantar point to both."
+    },
+    {
+     "t": "Multifocal motor neuropathy",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      15
+     ],
+     "why": "This is considered when only lower motor neurone features are present."
+    },
+    {
+     "t": "Primary lateral sclerosis",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      16
+     ],
+     "why": "This is mainly an upper motor neurone disorder; wasting and fasciculation point to both."
+    },
+    {
+     "t": "Myasthenia gravis",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      16
+     ],
+     "why": "This is an important mimic of bulbar disease, but it does not explain wasting with brisk reflexes."
+    }
+   ],
+   "idea": "The key characteristic of ALS is upper and lower motor neurone signs together, with sensation usually normal."
+  },
+  {
+   "id": "mnd-sba-bulbar",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Rule out the mimics",
+   "stem": "A 71-year-old woman has had slurred speech and choking on drinks for five months. It is there all day and does not vary. Her tongue is wasted and flickers at rest, and her jaw jerk is brisk. Eye movements and eyelids are normal. Sensation is normal. MRI of the brain and neck shows no cause.",
+   "task": "Which investigation would best demonstrate loss of motor units?",
+   "options": [
+    {
+     "t": "Electromyography",
+     "role": "key",
+     "rows": [
+      33,
+      34
+     ]
+    },
+    {
+     "t": "Sensory nerve conduction studies",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "These are normal at the onset of ALS; EMG detects the lower motor neurone lesion."
+    },
+    {
+     "t": "Repeat MRI with contrast",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      33
+     ],
+     "why": "MRI helps rule out other conditions; it does not demonstrate loss of motor units."
+    },
+    {
+     "t": "Creatine kinase blood test",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      33
+     ],
+     "why": "Blood tests are part of the work-up, but do not demonstrate loss of motor units."
+    },
+    {
+     "t": "Sniff nasal inspiratory pressure",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      33
+     ],
+     "why": "This assesses the breathing muscles, not loss of motor units."
+    }
+   ],
+   "idea": "In ALS, EMG and nerve conduction studies identify mimics and demonstrate the loss of motor units."
+  }
+ ]
+}

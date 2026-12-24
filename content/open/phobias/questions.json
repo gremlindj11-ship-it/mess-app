@@ -1,0 +1,166 @@
+{
+ "topic": "Phobias",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "phobia-sba-panic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Telling it apart",
+   "stem": "A 29-year-old woman has stopped flying. Over 6 months she has had sudden attacks of a pounding heart, choking and fear of dying, at home, at work and once in her sleep. She is not afraid that a plane will crash; she worries about having an attack where she cannot get help. Thyroid function and ECG are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Panic disorder",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Specific phobia of flying",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      15
+     ],
+     "why": "In this condition the fear is of the flight itself, and attacks do not come unexpectedly in other places."
+    },
+    {
+     "t": "Social anxiety disorder",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      12
+     ],
+     "why": "This is a fear of social situations and being judged, which she does not describe."
+    },
+    {
+     "t": "Post-traumatic stress disorder",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This follows a traumatic event, with flashbacks, and there is no such event here."
+    },
+    {
+     "t": "Obsessive-compulsive disorder",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This causes intrusive thoughts and repeated rituals, not sudden attacks of fear."
+    }
+   ],
+   "idea": "Unexpected panic attacks in many settings, with fear of the attack itself, point to panic disorder and not specific phobia."
+  },
+  {
+   "id": "phobia-sba-social",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Social anxiety and agoraphobia",
+   "stem": "A 24-year-old trainee has feared being judged by others since school. He eats lunch alone, avoids meetings and has turned down a promotion because it involves presentations. He blushes and sweats when others watch him. His mood is normal, he drinks little alcohol, and he has no thoughts of harming himself. He has had no treatment.",
+   "task": "What is the most appropriate first treatment to offer?",
+   "options": [
+    {
+     "t": "Cognitive behavioural therapy",
+     "role": "key",
+     "rows": [
+      25,
+      6
+     ]
+    },
+    {
+     "t": "Reassurance about normal shyness",
+     "role": "do not",
+     "rows": [
+      16,
+      25
+     ],
+     "why": "Social anxiety is more than shyness: his fear affects his work and daily life."
+    },
+    {
+     "t": "Regular oral benzodiazepine",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "This carries a risk of dependence; a talking therapy is generally considered the best treatment."
+    },
+    {
+     "t": "Applied muscle tension",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This is used to reduce fainting in blood and needle phobia."
+    },
+    {
+     "t": "Avoidance of social events",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Avoidance and other safety behaviours help to keep social anxiety going."
+    }
+   ],
+   "idea": "For social anxiety, cognitive behavioural therapy is generally considered the best treatment."
+  },
+  {
+   "id": "phobia-sba-agora",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What it looks like",
+   "stem": "A 41-year-old man has not used a bus or a supermarket for a year. He fears that he would not be able to get out if he felt unwell. He can walk to a nearby shop if his wife goes with him, and he feels calm at home. He enjoys having friends over for dinner. He has no low mood, delusions or compulsions.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Agoraphobia",
+     "role": "key",
+     "rows": [
+      5,
+      13
+     ]
+    },
+    {
+     "t": "Social anxiety disorder",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      12
+     ],
+     "why": "This is a fear of social situations, but he enjoys having friends over."
+    },
+    {
+     "t": "Generalised anxiety disorder",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      13
+     ],
+     "why": "This causes worry about many parts of life, while his fear is limited to places that are hard to leave."
+    },
+    {
+     "t": "Specific phobia of buses",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      13
+     ],
+     "why": "This would be a fear of one thing, but he also avoids supermarkets because escape could be difficult."
+    },
+    {
+     "t": "Depressive disorder",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      5
+     ],
+     "why": "This can make people stay at home, but his mood is not low, and he enjoys seeing friends."
+    }
+   ],
+   "idea": "Agoraphobia is a fear of being in places or situations where escape could be difficult."
+  }
+ ]
+}

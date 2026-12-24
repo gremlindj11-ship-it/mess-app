@@ -1,0 +1,169 @@
+{
+ "topic": "Diabetic nephropathy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "dneph-sba-biopsy",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When it may be something else",
+   "stem": "A 26-year-old woman has had type 1 diabetes for two years. She has new ankle swelling and fatigue. Eye screening shows no retinopathy. Urine shows heavy, persistent proteinuria and red cell casts. Her eGFR has fallen since last year.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Kidney biopsy",
+     "role": "key",
+     "rows": [
+      15,
+      14
+     ]
+    },
+    {
+     "t": "Annual albumin-creatinine ratio",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "This is for screening; she already has established kidney disease that does not fit diabetic nephropathy."
+    },
+    {
+     "t": "Repeat eye screening",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      15
+     ],
+     "why": "Retinopathy should be looked for, but it is already known to be absent, which points away from diabetic nephropathy."
+    },
+    {
+     "t": "Trial of an SGLT2 inhibitor",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      14
+     ],
+     "why": "This suits diabetic kidney disease; here another disorder that needs specific treatment has to be found."
+    },
+    {
+     "t": "Repeat urine test in a year",
+     "role": "do not",
+     "rows": [
+      11,
+      15
+     ],
+     "why": "Persistent proteinuria with red cell casts already meets the criteria for biopsy."
+    }
+   ],
+   "idea": "In diabetes, short-duration type 1 disease, absent retinopathy or red cell casts call for a kidney biopsy."
+  },
+  {
+   "id": "dneph-sba-surgery",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Safety and outlook",
+   "stem": "A 66-year-old woman with type 2 diabetes and diabetic nephropathy is admitted for a major bowel resection tomorrow. She takes ramipril and dapagliflozin. Her glucose is 9 mmol/L and she feels well.",
+   "task": "What is the most appropriate plan for the dapagliflozin?",
+   "options": [
+    {
+     "t": "Interrupt it and restart once she is stable",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Continue it, as her glucose is well controlled",
+     "role": "do not",
+     "rows": [
+      26,
+      21
+     ],
+     "why": "It should be interrupted for major surgery whatever the glucose control."
+    },
+    {
+     "t": "Stop it for good because she has nephropathy",
+     "role": "do not",
+     "rows": [
+      21,
+      26
+     ],
+     "why": "SGLT2 inhibitors are commonly recommended in diabetic kidney disease and may be restarted."
+    },
+    {
+     "t": "Continue it and stop only if she becomes unwell",
+     "role": "do not",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "It is stopped at once if ketoacidosis is suspected, but here it should be interrupted beforehand."
+    },
+    {
+     "t": "Replace it with losartan until she goes home",
+     "role": "do not",
+     "rows": [
+      20,
+      26
+     ],
+     "why": "She already takes ramipril, and the two should not be combined."
+    }
+   ],
+   "idea": "SGLT2 inhibitors should be interrupted for major surgery and may be restarted once the patient's condition has stabilised."
+  },
+  {
+   "id": "dneph-sba-finerenone",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Slowing it down",
+   "stem": "A 63-year-old man with type 2 diabetes and diabetic nephropathy takes the highest dose of ramipril he can tolerate, and dapagliflozin. His blood pressure and glucose are at target and his potassium is normal. His urine albumin-creatinine ratio is still raised after six months.",
+   "task": "Which is the most appropriate change to his treatment?",
+   "options": [
+    {
+     "t": "Add finerenone and monitor potassium",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Add losartan and monitor potassium",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "An angiotensin receptor blocker should not be combined with an ACE inhibitor."
+    },
+    {
+     "t": "Stop dapagliflozin, as glucose is at target",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "SGLT2 inhibitors are recommended whatever the glucose control."
+    },
+    {
+     "t": "Make no change until his eGFR has fallen",
+     "role": "do not",
+     "rows": [
+      16,
+      23
+     ],
+     "why": "Treatment aims to reduce albuminuria, and a further option exists while it is still raised."
+    },
+    {
+     "t": "Swap ramipril for a steroid course",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      18
+     ],
+     "why": "Specific treatment suits another kidney disorder; nothing here is atypical."
+    }
+   ],
+   "idea": "Finerenone is recommended when albuminuria is still increased despite an ACE inhibitor or angiotensin receptor blocker and an SGLT2 inhibitor."
+  }
+ ]
+}
