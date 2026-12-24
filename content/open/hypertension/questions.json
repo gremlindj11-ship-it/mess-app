@@ -7,7 +7,7 @@
    "id": "hbp-confirm-raised-reading",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "When clinic and home disagree",
+   "story_step": "Is it really high?",
    "stem": "An adult has a raised blood pressure at a first clinic visit, with no hypertensive crisis.",
    "task": "What is the next step to establish the diagnosis?",
    "options": [
@@ -42,7 +42,7 @@
    "id": "hbp-masked-pattern",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "When clinic and home disagree",
+   "story_step": "Is it really high?",
    "stem": "An adult has normal clinic blood pressure and raised readings on home monitoring.",
    "task": "Which blood pressure pattern fits best?",
    "options": [
@@ -76,7 +76,7 @@
    "id": "hbp-standing-pressure",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Groups that change the plan",
+   "story_step": "Is it really high?",
    "stem": "An adult with diabetes feels dizzy on getting out of a chair and has a seated clinic blood pressure recorded.",
    "task": "Which additional blood pressure measurements address the symptom?",
    "options": [
@@ -112,7 +112,7 @@
    "id": "hbp-aldosteronism-clue",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Looking for a cause",
+   "story_step": "Is something causing it?",
    "stem": "An adult with hypertension develops hypokalaemia on a thiazide.",
    "task": "Which secondary cause should be considered for screening?",
    "options": [
@@ -148,7 +148,7 @@
    "id": "hbp-radiofemoral-delay",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Looking for a cause",
+   "story_step": "Is something causing it?",
    "stem": "An adult with hypertension has a radio-femoral delay and lower blood pressure in the legs.",
    "task": "Which investigation best addresses the suspected secondary cause?",
    "options": [
@@ -184,7 +184,7 @@
    "id": "hbp-treatment-threshold",
    "kind": "threshold",
    "answer_first": true,
-   "story_step": "Starting a drug, and the target",
+   "story_step": "How do you bring it down?",
    "stem": "An adult follows diet and lifestyle advice and records sustained raised home blood pressure.",
    "task": "What is the BIHS minimum sustained home blood pressure threshold for starting antihypertensive drugs, whatever the cardiovascular risk?",
    "options": [
@@ -218,7 +218,7 @@
    "id": "hbp-acute-organ-damage",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Severe and emergency",
+   "story_step": "Very high: how fast should it fall?",
    "stem": "An adult presents with raised blood pressure and acute pulmonary oedema.",
    "task": "What is the appropriate referral or follow-up action?",
    "options": [
@@ -254,7 +254,7 @@
    "id": "hbp-severe-without-damage",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Severe and emergency",
+   "story_step": "Very high: how fast should it fall?",
    "stem": "Urgent assessment finds severe hypertension without life-threatening end-organ damage.",
    "task": "Which approach to lowering blood pressure is appropriate?",
    "options": [
@@ -289,7 +289,7 @@
    "id": "hbp-irregular-pulse",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Measuring it properly",
+   "story_step": "Is it really high?",
    "stem": "A man with atrial fibrillation comes for a blood pressure check. The surgery normally uses a semi-automatic monitor.",
    "task": "How should his blood pressure be measured?",
    "options": [
@@ -324,7 +324,7 @@
    "id": "hbp-which-arm",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Measuring it properly",
+   "story_step": "Is it really high?",
    "stem": "A woman's blood pressure differs markedly between her two arms at every check.",
    "task": "Which arm should be used for her readings?",
    "options": [
@@ -359,7 +359,7 @@
    "id": "hbp-white-coat-review",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "When clinic and home disagree",
+   "story_step": "Is it really high?",
    "stem": "A man has white-coat hypertension: his clinic readings are high but his home readings are normal. He is now on treatment.",
    "task": "How should his treatment be judged?",
    "options": [
@@ -394,7 +394,7 @@
    "id": "hbp-nsaid-resistant",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "When it won't come down",
+   "story_step": "Still high on treatment: why?",
    "stem": "A woman with resistant hypertension takes an anti-inflammatory painkiller most days for an old knee injury that has since settled.",
    "task": "What is the first change to make?",
    "options": [
@@ -429,7 +429,7 @@
    "id": "hbp-fundoscopy",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "What it damages, and looking for it",
+   "story_step": "What has it already damaged?",
    "stem": "A man presents with a severely raised blood pressure. His doctor is considering malignant hypertension.",
    "task": "Which examination should be done?",
    "options": [
@@ -465,7 +465,7 @@
    "id": "htn-sba-severe",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Severe and emergency",
+   "story_step": "Very high: how fast should it fall?",
    "stem": "A 58-year-old man has a clinic blood pressure of 196/118 mmHg on repeated readings. He feels well. Fundoscopy is normal, and there is no evidence of acute end-organ damage on examination, ECG or blood tests.",
    "task": "What is the most appropriate management?",
    "options": [
@@ -517,7 +517,7 @@
    "id": "htn-sba-white-coat",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "When clinic and home disagree",
+   "story_step": "Is it really high?",
    "stem": "A 46-year-old woman has clinic blood pressures of 158/96 and 162/98 mmHg on two visits. Her home blood pressure monitoring over a week averages within the normal range.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -569,7 +569,7 @@
    "id": "htn-sba-af-cuff",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Measuring it properly",
+   "story_step": "Is it really high?",
    "stem": "A 79-year-old woman with atrial fibrillation is being assessed for hypertension. Readings from the semi-automatic machine in clinic vary widely from one minute to the next.",
    "task": "How should her blood pressure be measured?",
    "options": [
@@ -619,7 +619,7 @@
    "id": "htn-sba-masked",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "When clinic and home disagree",
+   "story_step": "Is it really high?",
    "stem": "A 47-year-old man who smokes and has a body mass index of 32 kg/m2 has had normal blood pressure readings at three GP visits. A workplace health check found a raised reading, so he did a week of home monitoring, which averaged 152/96 mmHg using a validated device.",
    "task": "What is the most likely diagnosis?",
    "options": [
@@ -662,7 +662,7 @@
    "id": "htn-sba-coarctation",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "Looking for a cause",
+   "story_step": "Is something causing it?",
    "stem": "A 22-year-old man has hypertension confirmed on ambulatory monitoring. He has no symptoms and takes no medicines. On examination there is radio-femoral delay, and his blood pressure is lower in his legs than in his arms. Serum potassium is normal.",
    "task": "What is the most likely underlying cause?",
    "options": [
@@ -713,7 +713,7 @@
    "id": "htn-sba-pill",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Groups that change the plan",
+   "story_step": "Is something causing it?",
    "stem": "A 29-year-old woman has hypertension confirmed on home monitoring. She has taken a combined oral contraceptive pill for six years and wants to keep using hormonal contraception. She has no symptoms and no other medical problems.",
    "task": "What is the most appropriate change to her contraception?",
    "options": [
@@ -757,7 +757,7 @@
    "id": "htn-sba-oedema",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "Starting a drug, and the target",
+   "story_step": "How do you bring it down?",
    "stem": "A 63-year-old man started amlodipine 10 mg daily for hypertension two months ago. His home blood pressure is now at target, but he has troublesome swelling of both ankles. Heart, kidney and liver tests are normal.",
    "task": "What is the most appropriate change to his treatment?",
    "options": [

@@ -1,109 +1,164 @@
 {
   "topic": "Cholecystitis",
-  "shape": "presentation",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers what acute cholecystitis is, its usual cause, symptoms, when to get urgent help, hospital treatment, complications and prevention.",
-  "not_covered": "The gaps list Murphy's sign, ultrasound findings, the timing of surgery and ascending cholangitis.",
-  "idea": "Acute cholecystitis is inflammation of the gallbladder, most often because a gallstone completely blocks its opening and traps bile; it causes sudden, constant upper right tummy pain and is usually treated in hospital.",
+  "covers": "It covers why the gallbladder inflames, with and without stones, how it shows, imaging, what jaundice may mean, surgery and drainage, and complications.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Acute cholecystitis is inflammation of the gallbladder. The most common cause is gallstones completely blocking the gallbladder opening and trapping bile.",
   "idea_rows": [
     2,
-    3,
     10
   ],
+  "predict": {
+    "q": "Someone with suspected cholecystitis is also jaundiced. What might that suggest?",
+    "opts": [
+      "Stones in the common bile duct",
+      "Nothing extra, jaundice is typical",
+      "That the gallbladder has recovered"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "Jaundice is not typical for acute cholecystitis and may suggest severe acute cholecystitis with common bile duct stones, with or without acute cholangitis.",
+    "rows": [
+      17
+    ]
+  },
+  "explain": {
+    "q": "Why does jaundice make you look beyond the gallbladder?",
+    "check": [
+      "Jaundice is not typical for acute cholecystitis",
+      "It may suggest common bile duct stones, with or without acute cholangitis",
+      "In Mirizzi syndrome, an impacted stone presses on the common hepatic duct from outside"
+    ],
+    "rows": [
+      17,
+      30
+    ]
+  },
   "steps": [
     {
-      "h": "A blocked gallbladder",
+      "h": "What does the stone do?",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 2
-        },
-        {
-          "row": 10,
-          "short": "The most common cause is a gallstone completely blocking the gallbladder opening, trapping bile and causing inflammation and sudden tummy pain."
-        },
-        {
-          "row": 11
+          "row": 13,
+          "short": "With gallstones, the key event is obstruction of the cystic duct by stones or sludge. The rise in pressure inside the gallbladder generates acute inflammation of its wall."
         }
       ]
     },
     {
-      "h": "What it feels like",
-      "bridge": "The main symptom is sudden pain in the upper right tummy.",
-      "section": "Presentation",
+      "h": "Can it happen without a stone?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 14
+        },
+        {
+          "row": 15,
+          "short": "Risk factors for this type are sepsis, hypotension, cardiovascular disease, total parenteral nutrition, immunosuppression, major trauma or burns, typically with a long stay in intensive care."
+        }
+      ]
+    },
+    {
+      "h": "How would you spot it?",
+      "section": "Investigations",
       "pts": [
         {
           "row": 3,
-          "short": "The main symptom is sudden pain in the upper right tummy that stays for several hours and can spread to the back or right shoulder (a \"gallbladder attack\")."
+          "short": "The main symptom is pain in the upper right abdomen that starts suddenly, is constant for several hours and can spread to the back or right shoulder."
         },
         {
           "row": 4,
-          "short": "Other symptoms can include nausea and vomiting, a high temperature or shivers, and jaundice (yellow skin and whites of the eyes)."
-        }
-      ]
-    },
-    {
-      "h": "How fast to get help",
-      "bridge": "Sudden severe tummy pain needs urgent help, and some signs mean calling 999.",
-      "section": "Presentation",
-      "pts": [
+          "short": "There may also be nausea and vomiting, a high temperature or feeling hot, cold or shivery, and jaundice, which may be harder to see on black or brown skin."
+        },
         {
-          "row": 5,
-          "short": "Sudden severe tummy pain that does not go away, gets worse or keeps returning, or comes with a fever, needs an urgent GP appointment or NHS 111; a GP will refer to hospital immediately."
+          "row": 16
+        },
+        {
+          "row": 18,
+          "short": "Ultrasound is the most used first imaging. It typically shows a thickened gallbladder wall (more than 3 mm) with a layered appearance, gallstones or debris, surrounding fluid and an enlarged gallbladder."
+        },
+        {
+          "row": 19,
+          "short": "CT and MRI are for a doubtful diagnosis or suspected complications. CT is the technique of choice for emphysematous cholecystitis, because it can detect minute gas bubbles."
+        }
+      ],
+      "more": [
+        {
+          "row": 5
         },
         {
           "row": 6
         }
-      ],
-      "table": {
-        "cap": "How fast to get help",
-        "head": [
-          "Signs",
-          "Where to go"
-        ],
-        "rows": [
-          [
-            "Severe tummy pain that does not go away, gets worse or keeps returning, or comes with a fever",
-            "Urgent GP appointment or NHS 111"
-          ],
-          [
-            "Severe tummy pain spreading to the back or right shoulder, or with vomiting or yellow skin or eyes",
-            "999 or A&E"
-          ]
-        ],
-        "claims": [
-          5,
-          6
-        ]
-      }
+      ]
     },
     {
-      "h": "Treated in hospital",
-      "bridge": "Acute cholecystitis is usually treated in hospital.",
-      "section": "Management",
+      "h": "Why is this patient yellow?",
+      "section": "Investigations",
       "pts": [
         {
-          "row": 7
+          "row": 17
         },
         {
-          "row": 8,
-          "short": "Treatment may include fluids into a vein, antibiotics and painkillers, draining infected fluid from the gallbladder, and surgery to remove it (cholecystectomy)."
+          "row": 30
+        },
+        {
+          "row": 26,
+          "short": "Raised liver tests or bilirubin should not be the only method used to identify common bile duct stones. Further diagnostic tests are recommended."
+        },
+        {
+          "row": 27,
+          "short": "At moderate risk of common bile duct stones, one of these is recommended: MRCP or endoscopic ultrasound before surgery, or cholangiography or laparoscopic ultrasound during it."
+        }
+      ],
+      "more": [
+        {
+          "row": 28
         }
       ]
     },
     {
-      "h": "Complications and prevention",
-      "bridge": "If the inflammation goes on, the gallbladder itself can be damaged.",
+      "h": "When does the gallbladder come out?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21
+        },
+        {
+          "row": 22,
+          "short": "With adequate surgical expertise, early laparoscopic cholecystectomy is recommended as soon as possible, within 7 days of admission and within 10 days of the start of symptoms."
+        },
+        {
+          "row": 25
+        },
+        {
+          "row": 23
+        },
+        {
+          "row": 24,
+          "short": "In severe acute cholecystitis when cholecystectomy is contraindicated, the gallbladder should be drained. The method of choice is through the skin and liver under ultrasound guidance."
+        }
+      ],
+      "more": [
+        {
+          "row": 8
+        }
+      ]
+    },
+    {
+      "h": "What if it is missed?",
       "section": "Complications",
       "pts": [
         {
           "row": 9,
-          "short": "Complications can be serious: gallbladder tissue dying, a tear in the gallbladder wall, an abscess, a fistula to the small intestine, and sepsis."
+          "short": "Serious complications include gallbladder tissue dying from reduced blood flow, rupture, an abscess around it, a fistula to the top of the small intestine, and sepsis."
         },
         {
-          "row": 12,
-          "short": "It cannot always be prevented, and a low-fat diet may not help, but a healthy diet, exercise and a healthy weight lower the chance of gallstones."
+          "row": 20
+        },
+        {
+          "row": 29
         }
       ],
       "read_more": [
@@ -115,29 +170,40 @@
     }
   ],
   "remember": [
-    "The most common cause of acute cholecystitis is a gallstone completely blocking the gallbladder opening.",
-    "The pain is sudden, constant, upper right, and can spread to the back or right shoulder.",
-    "It is usually treated in hospital, and treatment may include surgery to remove the gallbladder."
+    "Jaundice is not typical for acute cholecystitis and may suggest common bile duct stones.",
+    "Laparoscopic cholecystectomy is recommended as the first-line treatment for acute calculous cholecystitis.",
+    "In severe acute cholecystitis when cholecystectomy is contraindicated, gallbladder drainage should be performed."
+  ],
+  "remember_rows": [
+    [
+      17
+    ],
+    [
+      21
+    ],
+    [
+      24
+    ]
   ],
   "moves": [
     {
       "move": "cause first",
       "step": 1
-    },
-    {
-      "move": "threshold ladder",
-      "step": 3
     }
   ],
   "gaps": [
     {
-      "t": "Murphy's sign and ultrasound findings"
+      "t": "Murphy sign and the ultrasound findings"
     },
     {
-      "t": "When the gallbladder is removed"
+      "t": "How soon to operate"
     },
     {
-      "t": "Ascending cholangitis"
+      "t": "Which antibiotics to use"
+    },
+    {
+      "t": "Telling it apart from biliary colic and pancreatitis"
     }
-  ]
+  ],
+  "trim": true
 }

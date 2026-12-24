@@ -1,51 +1,228 @@
 {
   "topic": "Bronchiolitis",
-  "shape": "presentation",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers what causes bronchiolitis, how it differs from bronchitis, who is at higher risk, how it starts, when to get help, treatment and prevention.",
-  "not_covered": "The gaps list who gets it, dry nappies and what not to do at home (held by the figures check).",
-  "idea": "Bronchiolitis is caused by a viral infection, usually RSV; it has no specific treatment and usually gets better on its own at home, but some children need hospital treatment.",
-  "idea_rows": [4, 11],
+  "covers": "It covers what blocks the airways, how bronchiolitis shows, warning signs, treatments that do not help, support, and prevention.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Bronchiolitis is caused by a viral infection, usually respiratory syncytial virus (RSV). It has no specific treatment and usually gets better on its own at home, but some children need hospital treatment.",
+  "idea_rows": [
+    4,
+    11
+  ],
+  "predict": {
+    "q": "A baby with bronchiolitis is wheezing. Should they have salbutamol?",
+    "opts": [
+      "No, it does not help and may cause harm",
+      "Yes, wheeze means salbutamol",
+      "Yes, but only through a nebuliser"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "Salbutamol does not improve oxygen saturation, duration of symptoms or length of hospital stay in infants with bronchiolitis, and may cause harm.",
+    "rows": [
+      25
+    ]
+  },
+  "explain": {
+    "q": "Why is salbutamol not given for the wheeze of bronchiolitis?",
+    "check": [
+      "It does not improve oxygen saturation, duration of symptoms or length of hospital stay",
+      "It may cause harm",
+      "The bronchioles are partly or fully blocked by mucus and debris"
+    ],
+    "rows": [
+      25,
+      17
+    ]
+  },
   "steps": [
     {
-      "h": "A virus, usually RSV",
+      "h": "What is blocked?",
       "section": "Pathophysiology",
-      "pts": [{ "row": 4 }, { "row": 3 }]
+      "pts": [
+        {
+          "row": 17
+        },
+        {
+          "row": 18
+        },
+        {
+          "row": 3
+        }
+      ]
     },
     {
-      "h": "Who is at higher risk",
-      "bridge": "Children at higher risk of serious illness from bronchiolitis include those born very prematurely and those with a heart or lung condition or a weakened immune system.",
-      "pts": [{ "row": 5 }]
-    },
-    {
-      "h": "Like a cold at first",
-      "bridge": "At first, bronchiolitis looks like a cold.",
+      "h": "Just a cold?",
       "section": "Presentation",
-      "pts": [{ "row": 6 }, { "row": 7 }]
+      "pts": [
+        {
+          "row": 6
+        },
+        {
+          "row": 7
+        },
+        {
+          "row": 20
+        },
+        {
+          "row": 21
+        }
+      ],
+      "more": [
+        {
+          "row": 32
+        },
+        {
+          "row": 22
+        },
+        {
+          "row": 23
+        },
+        {
+          "row": 24,
+          "short": "Identifying the virus has no demonstrated value, although RSV testing can be considered in hospital for cohorting, reducing antibiotic use and surveillance."
+        }
+      ]
     },
     {
-      "h": "When to get help",
-      "bridge": "Parents should call 999 if their child has difficulty breathing (grunting, the tummy sucking under the ribs or fast breathing), pauses in breathing, blue or grey skin, tongue or lips (on brown or black skin, easier to see on the palms, soles, lips, gums and inside the eyelids), or is floppy and will not wake or stay awake.",
+      "h": "Which babies worry you?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 5
+        },
+        {
+          "row": 19
+        },
+        {
+          "row": 8,
+          "short": "Call 999 for difficulty breathing (such as grunting), pauses in breathing, blue or grey skin, tongue or lips, or a child who is floppy and will not wake or stay awake (more in the full wording)."
+        },
+        {
+          "row": 9,
+          "short": "Ask for an urgent GP appointment or call 111 if a cold is getting worse, the child is feeding or eating much less than normal, is very tired, irritable or not themselves, or the parent is worried."
+        }
+      ],
+      "more": [
+        {
+          "row": 31
+        }
+      ]
+    },
+    {
+      "h": "Wheezing: reach for salbutamol?",
       "section": "Management",
-      "pts": [{ "row": 8, "short": "Parents should call 999 if their child has difficulty breathing (grunting, the tummy sucking under the ribs or fast breathing), pauses in breathing, blue or grey skin, tongue or lips (on brown or black skin, easier to see on the palms, soles, lips, gums and inside the eyelids), or is floppy and will not wake or stay awake." }, { "row": 9, "short": "Parents should ask for an urgent GP appointment or call 111 if a child's cold is getting worse, they are feeding or eating much less than normal, are very tired or irritable or not themselves, or the parent is worried." }, { "row": 11 }]
+      "pts": [
+        {
+          "row": 25
+        }
+      ],
+      "table": {
+        "cap": "Other treatments that are not routine",
+        "head": [
+          "Treatment",
+          "What is advised"
+        ],
+        "rows": [
+          [
+            "Corticosteroids, nebulised or systemic",
+            "Not recommended"
+          ],
+          [
+            "Antibiotics",
+            "Not recommended, except with strong suspicion or clear evidence of a secondary bacterial infection"
+          ],
+          [
+            "Chest physiotherapy",
+            "Cannot be recommended as standard for hospitalised infants"
+          ]
+        ],
+        "claims": [
+          26,
+          27,
+          28
+        ],
+        "rule": "Antibiotics have an exception for secondary bacterial infection."
+      }
     },
     {
-      "h": "Prevention",
-      "bridge": "The chance of a child getting or spreading bronchiolitis can be lowered.",
-      "pts": [{ "row": 13, "short": "To lower the chance of bronchiolitis: wash hands often, clean toys and surfaces, avoid sharing cutlery and cups, bin tissues straight away, and keep newborns away from anyone with a cold or flu, especially if premature or seriously unwell." }, { "row": 14 }, { "row": 15 }, { "row": 16 }],
-      "read_more": [{ "t": "NHS: Bronchiolitis", "url": "https://www.nhs.uk/conditions/bronchiolitis/" }]
+      "h": "So what does help?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Adequate feeding and hydration are recommended, because respiratory distress can worsen hydration. Nasogastric feeding or intravenous fluids are recommended if oral feeding is not tolerated."
+        },
+        {
+          "row": 30,
+          "short": "High-flow nasal cannula oxygen seems the most appropriate rescue therapy for hypoxaemic children not adequately supported by standard oxygen. There are not enough data to support it for all of them."
+        }
+      ]
+    },
+    {
+      "h": "Can it be prevented?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 15
+        },
+        {
+          "row": 16
+        },
+        {
+          "row": 14
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "Washing hands often, cleaning toys and surfaces, not sharing cups, binning tissues and keeping newborns away from anyone with a cold lower the chance of getting or spreading it."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Bronchiolitis",
+          "url": "https://www.nhs.uk/conditions/bronchiolitis/"
+        }
+      ]
     }
   ],
   "remember": [
-    "Bronchiolitis is caused by a viral infection, usually respiratory syncytial virus (RSV).",
-    "Bronchiolitis is different from bronchitis, which causes a cough with a lot of mucus and can affect any age.",
-    "Bronchiolitis has no specific treatment and usually gets better on its own at home, but some children need hospital treatment."
+    "Salbutamol should not be given to infants with bronchiolitis, because it does not help and may cause harm.",
+    "The diagnosis of bronchiolitis is based on the clinical history and physical examination.",
+    "In younger infants, respiratory virus infections such as bronchiolitis can be associated with prolonged pauses in breathing (apnoea)."
   ],
-  "moves": [{ "move": "cause first", "step": 1 }],
+  "remember_rows": [
+    [
+      25
+    ],
+    [
+      20
+    ],
+    [
+      19
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
   "gaps": [
-    { "t": "Who gets bronchiolitis" },
-    { "t": "Dry nappies and dehydration" },
-    { "t": "What not to do at home" }
-  ]
+    {
+      "t": "The exact age range"
+    },
+    {
+      "t": "Oxygen levels that need treatment or admission"
+    },
+    {
+      "t": "How long it lasts"
+    },
+    {
+      "t": "Telling it apart from viral wheeze, pneumonia or heart failure"
+    }
+  ],
+  "trim": true
 }

@@ -1,15 +1,21 @@
 # Haemorrhoids: story plan
 
-Written by Claude on 11 Dec 2026, write-first batch 1. Claude wrote the story, so Claude cannot check it: Gemini and Qwen read it before it goes in the app.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** Swollen blood vessels in and around the anus (2, 3).
-2. **The one idea.** Piles often settle on their own with home care; the rest can be treated in hospital (2, 5, 10).
-3. **Shape.** Presentation. What they are, symptoms, home care, when to get help, then hospital treatment.
-4. **Mixed up with.** Painless bleeding from the bottom, which needs an urgent check (8).
-5. **Often got wrong.** No misconception column is filled, so no "often thought" line is made.
-6. **Arbitrary lists.** Risk factors (13) and hospital treatments (11, 12) stay as lists.
-7. **Pictures or tables.** A three-level table of when to get help (7, 8, 9).
-8. **Not told by the agreed rows.** Internal versus external piles, grading by prolapse, thrombosed piles, why bleeding needs bowel cancer to be ruled out.
-9. **Which teaching moves, and why?** Threshold ladder in step 4: GP, urgent GP or 111, then A&E or 999 (7, 8, 9). Sequence in step 5 from banding to surgery (10, 11, 12).
+**The question that runs through it:** Something has suddenly prolapsed, but this patient has never had haemorrhoids. Push it back in? Asked first (predict), answered in step 5 (29) and asked again a week later (explain: 29). Row 29 rules out both wrong options. No source shows that students pick the wrong options.
 
-**Statements not used:** none.
+1. **What kind of thing is this?** Normal anal cushions that have become congested and slipped down (14).
+2. **The one idea.** Above or below the dentate line decides how it feels (15, 16).
+3. **Shape.** Mechanism. What they are, whether they hurt, sudden pain, what else it could be, treatment by grade.
+4. **Mixed up with.** Perianal abscess (25), rectal prolapse (28) and a rectal mass (29).
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** The four grades (17), in a table.
+7. **Pictures or tables.** One table: the grades.
+8. **Not told by the agreed rows.** What a clot looks like (23, 24), when to operate on it (26), bowel cancer symptoms (30).
+9. **Which teaching moves, and why?** Cause first in step 1.
+
+**Links students may not expect:** haemorrhoids starting as normal structures that help continence (14), and folds telling a prolapse apart (28).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 2, 3, 6, 7, 10, 11, 12, 31. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

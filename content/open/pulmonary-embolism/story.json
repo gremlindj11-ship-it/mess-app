@@ -1,136 +1,288 @@
 {
- "topic": "Pulmonary embolism",
- "shape": "emergency",
- "writer": "gpt",
- "from": "public sector information under the Open Government Licence v3.0 and open-access reviews",
- "covers": "It covers the clot and its origins, presentation, right ventricular strain, diagnostic sequence, risk and treatment, recovery and prevention.",
- "not_covered": "The gaps list specific diagnostic choices, treatment details and other decisions outside the agreed statements.",
- "idea": "Pulmonary embolism is obstruction of a pulmonary artery, mostly by clot material dislodged from the lower limbs. The obstruction can strain the right ventricle, and right ventricular dysfunction is used to assess risk.",
- "idea_rows": [5, 25, 35],
- "steps": [
-  {
-   "h": "What blocks the artery",
-   "section": "Pathophysiology",
-   "pts": [
-    { "row": 2 },
-    { "row": 5 },
-    { "row": 3 },
-    { "row": 12, "short": "Most VTE events share one or more identifiable factors that may cause or facilitate VTE. Some occur without an apparent major reason (unprovoked)." },
-    { "row": 18, "short": "Virchow's classic triad still sums up VTE: stasis, hypercoagulability, endothelial dysfunction/injury. Most commonly identified risks involve at least one." },
-    { "row": 19 }
-   ],
-   "more": [ { "row": 4 }, { "row": 20 }, { "row": 21 } ]
-  },
-  {
-   "h": "When to suspect pulmonary embolism",
-   "section": "Presentation",
-   "bridge": "A pulmonary embolism can produce effects ranging from no symptoms to a life-threatening emergency.",
-   "pts": [
-    { "row": 6 },
-    { "row": 7, "short": "People with PE may have DVT pain and swelling in leg (usually calf) or arm. Skin may look red, blue or darker (harder to see on black or brown skin)." },
-    { "row": 8, "short": "Urgent help for PE symptoms. Call 999 or go to A&E for sudden dyspnoea, chest/upper back pain, very fast heartbeat or passing out (PE or other serious illness)." },
-    { "row": 10 }
-   ]
-  },
-  {
-   "h": "How the right ventricle comes under strain",
-   "section": "Pathophysiology",
-   "bridge": "The right ventricle normally works against low resistance. Acute massive or submassive pulmonary embolism or chronic thromboembolic pulmonary hypertension can raise its afterload.",
-   "pts": [
-    { "row": 24, "short": "RV suits low-resistance afterload. Acute massive/submassive PE or CTEPH raises it and may markedly impair RV function, risking haemodynamic collapse and death." },
-    { "row": 25, "short": "PE abruptly raises PA pressure then RV afterload/tension. RV dilates, LV underfills and coronary flow falls, causing RV hypoperfusion and ischaemic dysfunction." },
-    { "row": 27, "short": "In acute PE, embolic hypoxia triggers local vasoconstriction via vasoactive mediators (e.g. serotonin, thromboxane, histamine), worsening RV afterload." }
-   ]
-  },
-  {
-   "h": "How diagnosis and risk assessment fit together",
-   "bridge": "Diagnosis often combines pre-test probability assessment, D-dimer when indicated and thoracic imaging.",
-   "section": "Investigations",
-   "pts": [
-    { "row": 11 },
-    { "row": 35, "short": "In PE, RV dysfunction seen on CT angiography or echo is linked to adverse outcomes, so both are used to stratify risk by whether RV dysfunction is present." },
-    { "row": 36, "short": "For risk stratification by RV dysfunction in PE, CT angiography and echo are used. CT angiography is more widely accessible and often the first imaging test." },
-    { "row": 39, "short": "BNP and NT-proBNP mark ventricular dysfunction and pressure overload. Many studies link high levels to clinical worsening in acute PE." },
-    { "row": 41, "short": "PESI uses 11 clinical variables to give five severity classes. Simplified PESI has six clinical variables, each scoring one point." }
-   ],
-   "flow": {
-    "cap": "The diagnostic sequence often used in suspected pulmonary embolism",
-    "claims": [11],
-    "steps": [
-     { "t": "Assess pre-test probability" },
-     { "t": "Measure D-dimer when indicated" },
-     { "t": "Thoracic imaging" }
-    ]
-   }
-  },
-  {
-   "h": "How risk changes treatment",
-   "section": "Management",
-   "bridge": "Management ranges from prompt reperfusion for high-risk acute pulmonary embolism to possible outpatient treatment in selected low-risk cases.",
-   "pts": [
-    { "row": 44, "short": "GP sends suspected PE to hospital. Anticoagulant injection may precede results. If confirmed, suitable tablets/injections stop clot growth and prevent new clots" },
-    { "row": 42 },
-    { "row": 43 },
-    { "row": 50 },
-    { "row": 55 }
-   ],
-   "table": {
-    "cap": "Management by pulmonary embolism risk",
-    "head": ["Risk", "Management"],
-    "rows": [
-     ["High-risk acute PE", "Organ support and prompt reperfusion with thrombolysis or percutaneous or surgical thrombectomy"],
-     ["Intermediate-risk PE", "Mainly systemic anticoagulation. Other options include catheter-based therapy, systemic thrombolysis and surgical embolectomy. Routine systemic thrombolysis is not recommended."],
-     ["Low-risk PE", "In selected patients, outpatient treatment appears safe when PESI, sPESI or Hestia criteria identify low risk and there is no right ventricular dysfunction"]
+  "topic": "Pulmonary embolism",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access reviews",
+  "covers": "It covers where the clot comes from, how it shows, testing, why the right ventricle fails, risk groups, treatment, and what can follow.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Pulmonary embolism (PE) is the obstruction of a pulmonary artery, mostly by clot material dislodged from the lower limbs. Its effects range from none at all to a life-threatening emergency.",
+  "idea_rows": [
+    5,
+    10
+  ],
+  "predict": {
+    "q": "A clot blocks an artery in the lung. Why can the heart be what fails?",
+    "opts": [
+      "The right ventricle has to push against a sudden rise in pressure",
+      "The left ventricle fills with too much blood",
+      "The clot moves on into the coronary arteries"
     ],
-    "claims": [42, 43, 50, 55],
-    "rule": "High-risk acute PE calls for prompt reperfusion. Intermediate-risk PE is managed mainly with systemic anticoagulation. Outpatient care appears safe in selected PE identified as low risk by PESI, sPESI or Hestia if there is no right ventricular dysfunction."
-   }
+    "a": 0,
+    "step": 3,
+    "why": "The abrupt increase in pulmonary artery pressure increases right ventricular afterload. The right ventricle dilates, the left ventricle underfills and coronary blood supply falls.",
+    "rows": [
+      25
+    ]
   },
-  {
-   "h": "Recovery and prevention",
-   "section": "Complications",
-   "bridge": "Someone whose pulmonary embolism is spotted and treated early should make a full recovery, and the risk of a pulmonary embolism can be lowered.",
-   "pts": [
-    { "row": 46 },
-    { "row": 56, "short": "CTEPH is a chronic progressive pulmonary vascular complication that severely and progressively harms the RV in 1.5 to 3.8% after one or more acute PEs." },
-    { "row": 60, "short": "PE risk can be lowered. If someone is in hospital being treated for another condition, their team should help lower their risk of DVT." },
-    { "row": 62 }
-   ],
-   "more": [ { "row": 59 } ]
-  }
- ],
- "remember": [
-  "A pulmonary embolism obstructs a pulmonary artery and mostly comes from clot material dislodged from the lower limbs.",
-  "Diagnosis often combines pre-test probability assessment, D-dimer when indicated and thoracic imaging.",
-  "High-risk acute pulmonary embolism relies on organ support and prompt reperfusion with thrombolytic therapy or percutaneous or surgical thrombectomy."
- ],
- "remember_rows": [[5], [11], [42]],
- "predict": {
-  "q": "What most often blocks a pulmonary artery in pulmonary embolism?",
-  "opts": ["Clot material dislodged from the lower limbs", "Local vasoconstriction after hypoxia", "A rise in pulmonary arterial pressure"],
-  "a": 0,
-  "step": 0,
-  "why": "Most pulmonary emboli result from clot material dislodged from the lower limbs.",
-  "rows": [5, 25, 27]
- },
- "explain": {
-  "q": "How can the sudden pressure rise in pulmonary embolism impair right ventricular perfusion?",
-  "check": ["Pulmonary arterial pressure rises abruptly, raising right ventricular afterload and tension", "The right ventricle dilates and the left ventricle underfills", "Coronary blood flow falls, lowering right ventricular perfusion and causing ischaemic dysfunction"],
-  "rows": [25]
- },
- "gaps": [
-  { "t": "What else decides whether a low-risk patient can be treated at home" },
-  { "t": "Details of clinical probability scoring, D-dimer indications and thresholds, and D-dimer sensitivity and specificity" },
-  { "t": "Choosing diagnostic thoracic imaging, including ventilation/perfusion scans, pregnancy and scarce access to scanning" },
-  { "t": "Specific ECG, chest X-ray and blood gas findings" },
-  { "t": "Differentiating pulmonary embolism from heart attack, pneumonia and pneumothorax" },
-  { "t": "Anticoagulant selection across groups and how long treatment lasts" },
-  { "t": "Recurrence, investigation for underlying cancer after an unprovoked clot, and presentation in older adults and hospital inpatients" }
- ],
- "moves": [
-  { "move": "cause first", "step": 1 },
-  { "move": "mechanism first", "step": 3 },
-  { "move": "sequence", "step": 4 },
-  { "move": "tell apart", "step": 5 }
- ]
+  "explain": {
+    "q": "How does a clot in the lung make the heart fail?",
+    "check": [
+      "Pulmonary artery pressure rises abruptly, which increases right ventricular afterload",
+      "The right ventricle dilates and the left ventricle underfills",
+      "Coronary artery blood supply falls, so the right ventricle becomes ischaemic"
+    ],
+    "rows": [
+      25
+    ]
+  },
+  "steps": [
+    {
+      "h": "Where does the clot come from?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5
+        },
+        {
+          "row": 18,
+          "short": "Virchow’s triad has historically summarised how these clots form: blood flow stasis, hypercoagulability, and endothelial dysfunction and injury. The most commonly identified risk factors play a role in at least one."
+        },
+        {
+          "row": 19
+        }
+      ],
+      "more": [
+        {
+          "row": 12
+        },
+        {
+          "row": 20
+        }
+      ]
+    },
+    {
+      "h": "Would you spot it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6
+        },
+        {
+          "row": 7,
+          "short": "There may also be pain and swelling in the leg (usually the calf) or arm, and red, blue or darker skin, which is harder to see on black or brown skin. These are symptoms of a deep vein thrombosis (DVT)."
+        },
+        {
+          "row": 69,
+          "short": "Fast heart rate and fast breathing are common signs. A raised jugular venous pressure with a loud P2 strongly suggests pulmonary hypertension and right heart strain."
+        },
+        {
+          "row": 9,
+          "short": "Presentations range widely, from an asymptomatic incidental finding to circulatory collapse and sudden death."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "Call 999 or go to A&E for sudden difficulty breathing, pain in the chest or upper back, a very fast heartbeat, or if someone has passed out, as these could be signs of a PE or another serious condition."
+        }
+      ]
+    },
+    {
+      "h": "Which test comes first?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 11
+        },
+        {
+          "row": 68
+        },
+        {
+          "row": 36,
+          "short": "CT angiography is more widely accessible than echocardiography and is often the first imaging used when assessing PE risk from right ventricular dysfunction."
+        }
+      ]
+    },
+    {
+      "h": "Why can the heart fail?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 25,
+          "short": "An abrupt rise in pulmonary artery pressure increases right ventricular afterload. The right ventricle dilates, the left ventricle underfills and coronary supply falls, so the right ventricle becomes ischaemic."
+        },
+        {
+          "row": 27,
+          "short": "Hypoxia from the emboli worsens afterload further: it causes localised vasoconstriction by stimulating release of mediators such as serotonin, thromboxane and histamine."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "The right ventricle is built for a low-resistance afterload. Rises in afterload from acute massive and submassive PE, or from chronic thromboembolic pulmonary hypertension, may lead to haemodynamic collapse and death."
+        }
+      ]
+    },
+    {
+      "h": "How dangerous is this one?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 65,
+          "short": "Haemodynamic instability makes a PE high-risk. In a stable patient, right heart strain makes it intermediate-risk, and no evidence of right heart strain makes it low-risk."
+        },
+        {
+          "row": 35,
+          "short": "Right ventricular dysfunction on CT angiogram or echocardiogram is associated with adverse clinical outcomes, so both are used to risk-stratify PE."
+        },
+        {
+          "row": 38,
+          "short": "Troponin release theoretically results from acute right ventricular pressure overload, impaired coronary flow and severe hypoxaemia. A raised troponin was associated with short-term mortality and adverse outcomes."
+        },
+        {
+          "row": 39,
+          "short": "BNP and NT-proBNP are markers of ventricular dysfunction and pressure overload. High concentrations are linked with clinical worsening in acute PE."
+        }
+      ],
+      "more": [
+        {
+          "row": 37,
+          "short": "CT signs of right ventricular dysfunction include a raised right to left ventricle diameter ratio (cut-off 0.9 or 1.0), bowing of the septum, pulmonary artery enlargement, and contrast refluxing into the vena cava."
+        }
+      ]
+    },
+    {
+      "h": "Who needs the clot cleared fast?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 44,
+          "short": "If a GP suspects a PE, the person is sent to hospital, where an anticoagulant injection may be given before any test results. If tests confirm it, anticoagulant treatment starts, as tablets or injections."
+        },
+        {
+          "row": 70
+        },
+        {
+          "row": 49,
+          "short": "Systemic thrombolysis clears thrombus rapidly, improving haemodynamics more quickly than anticoagulation alone. Patients with major PE have a lower mortality rate, but the benefit in intermediate-risk PE is unclear."
+        }
+      ],
+      "table": {
+        "cap": "Risk group and treatment",
+        "head": [
+          "Risk",
+          "What puts it there",
+          "Management"
+        ],
+        "rows": [
+          [
+            "High",
+            "Haemodynamic instability",
+            "Organ support and prompt reperfusion with thrombolytic therapies, or percutaneous or surgical thrombectomy"
+          ],
+          [
+            "Intermediate",
+            "Haemodynamically stable with right heart strain",
+            "Mainly systemic anticoagulation. Routine systemic thrombolysis is not recommended"
+          ],
+          [
+            "Low",
+            "Haemodynamically stable with no evidence of right heart strain",
+            "Outpatient treatment appears safe for low-risk people identified by PESI, sPESI or Hestia criteria and with no right ventricular dysfunction"
+          ]
+        ],
+        "claims": [
+          65,
+          42,
+          43,
+          50,
+          55
+        ],
+        "rule": "Haemodynamic instability makes it high-risk, and right heart strain in a stable patient makes it intermediate-risk."
+      },
+      "more": [
+        {
+          "row": 67
+        },
+        {
+          "row": 66
+        },
+        {
+          "row": 47,
+          "short": "In intermediate-risk PE the first choice is generally low-molecular-weight heparin or a direct oral anticoagulant. Intravenous unfractionated heparin may suit a patient on the verge of haemodynamic compromise."
+        },
+        {
+          "row": 52,
+          "short": "Inferior vena cava filters can be considered with recurrent PE despite therapeutic anticoagulation, limited cardiopulmonary reserve that could make another PE fatal, or contraindications to anticoagulation."
+        },
+        {
+          "row": 53,
+          "short": "Filters reduce the short-term risk of another PE but increase the long-run risk of deep vein thrombosis and have no impact on overall mortality. Retrieve them at the earliest when no longer necessary."
+        }
+      ]
+    },
+    {
+      "h": "What happens afterwards?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 46
+        },
+        {
+          "row": 57,
+          "short": "Chronic thromboembolic pulmonary hypertension can complicate PE. Right ventricular dilatation and wall hypertrophy raise oxygen demand beyond what coronary flow can meet, causing ischaemia, necrosis and fibrosis."
+        },
+        {
+          "row": 60,
+          "short": "If someone is staying in hospital for another condition, their medical team should help reduce their risk of deep vein thrombosis."
+        }
+      ],
+      "more": [
+        {
+          "row": 62
+        },
+        {
+          "row": 59
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "In PE, a sudden rise in pulmonary artery pressure increases right ventricular afterload, and the right ventricle dilates and becomes ischaemic.",
+    "Haemodynamic instability makes a PE high-risk. In a stable patient, right heart strain makes it intermediate-risk.",
+    "High-risk PE relies on organ support and prompt reperfusion. Intermediate-risk PE is managed mainly by systemic anticoagulation."
+  ],
+  "remember_rows": [
+    [
+      25
+    ],
+    [
+      65
+    ],
+    [
+      42,
+      43
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The blood pressure cut-offs for high-risk PE"
+    },
+    {
+      "t": "How to score PESI or the Wells score"
+    },
+    {
+      "t": "How long to give anticoagulation"
+    },
+    {
+      "t": "ECG changes in PE"
+    }
+  ],
+  "trim": true
 }

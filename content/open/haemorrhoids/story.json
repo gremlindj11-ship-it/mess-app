@@ -1,27 +1,47 @@
 {
   "topic": "Haemorrhoids",
-  "shape": "presentation",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers what piles are, symptoms, what makes them more likely, home care, when to get help, and hospital treatment.",
-  "not_covered": "The gaps list internal versus external piles, grading, and thrombosed piles.",
-  "idea": "Piles are lumps inside and around the anus that often get better on their own after a few days; they are swollen blood vessels, and piles that do not improve with home treatment may need hospital treatment.",
+  "covers": "It covers what haemorrhoids are, internal and external types, thrombosis, what else to consider, and treatment by grade.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Haemorrhoidal disease is congestion and downward displacement of the anal vascular cushions, which are normal structures that help fine continence.",
   "idea_rows": [
-    2,
-    3,
-    5,
-    10
+    14
   ],
+  "predict": {
+    "q": "Something has suddenly prolapsed, but this patient has never had haemorrhoids. Push it back in?",
+    "opts": [
+      "Not yet, look inside urgently first",
+      "Yes, that is what you do with any prolapse",
+      "Yes, then arrange surgery"
+    ],
+    "a": 0,
+    "step": 4,
+    "why": "A sudden prolapse with no history of haemorrhoids should raise the possibility of a rectal mass. Urgent rectosigmoidoscopy should come before any reduction or surgery.",
+    "rows": [
+      29
+    ]
+  },
+  "explain": {
+    "q": "Why should a first, sudden prolapse make you pause?",
+    "check": [
+      "It could be a rectal mass, such as adenocarcinoma, a large polyp or a submucosal tumour",
+      "Urgent rectosigmoidoscopy comes first",
+      "Reduction or surgery waits until after it"
+    ],
+    "rows": [
+      29
+    ]
+  },
   "steps": [
     {
-      "h": "Swollen blood vessels",
+      "h": "Why do they slip down?",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 2
-        },
-        {
-          "row": 3
+          "row": 14,
+          "short": "The anal vascular cushions become congested and displaced downwards. Loose supporting tissue, chronic congestion and repeated straining all contribute."
         },
         {
           "row": 13
@@ -29,89 +49,128 @@
       ]
     },
     {
-      "h": "What it feels like",
-      "bridge": "Symptoms include bright red blood after a bowel movement.",
+      "h": "Do they hurt?",
       "section": "Presentation",
       "pts": [
         {
           "row": 4,
-          "short": "Symptoms include bright red blood after a poo, an itchy anus, feeling you still need to go, mucus on underwear or toilet paper, lumps around the anus and pain."
-        }
-      ]
-    },
-    {
-      "h": "Home care first",
-      "bridge": "Piles can be helped at home and with treatments a pharmacist can suggest.",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 5,
-          "short": "People with piles should not ignore the urge to poo, strain too hard, take codeine (it can constipate) or ibuprofen if piles bleed, or stay on the toilet longer than needed."
+          "short": "Symptoms include bright red blood after a bowel movement, itching, lumps or pain around the anus, still needing to go after a bowel movement, and mucus on underwear or toilet paper."
         },
         {
-          "row": 6
+          "row": 15
+        },
+        {
+          "row": 16
         }
       ]
     },
     {
-      "h": "When to get help",
-      "bridge": "Some signs mean help is needed, and some mean it is needed fast.",
+      "h": "Sudden severe pain: what now?",
       "section": "Complications",
       "pts": [
         {
-          "row": 7,
-          "short": "See a GP if piles are getting worse or not improving with home treatment, keep coming back, or there is an abnormal change around the anus."
+          "row": 22,
+          "short": "External haemorrhoidal thrombosis is sudden clot formation below the dentate line, typically triggered by an abrupt rise in abdominal pressure, with severe pain out of proportion to its size."
         },
         {
+          "row": 23
+        },
+        {
+          "row": 25
+        },
+        {
+          "row": 24
+        },
+        {
+          "row": 26,
+          "short": "Surgery is recommended to be offered soon after onset, although conservative management is acceptable if the patient prefers. Conservative treatment is first-line in later presentations."
+        }
+      ],
+      "more": [
+        {
+          "row": 27
+        }
+      ]
+    },
+    {
+      "h": "Never had piles before: now what?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 29,
+          "short": "A sudden prolapse with no history of haemorrhoids should raise the possibility of a rectal mass, such as adenocarcinoma, a large polyp or a submucosal tumour. Urgent rectosigmoidoscopy comes before any reduction or surgery."
+        },
+        {
+          "row": 28
+        },
+        {
+          "row": 30,
+          "short": "Symptoms of bowel cancer may include rectal bleeding, blood in the stool, a change in bowel habit, unintentional weight loss, and tiredness or breathlessness from anaemia."
+        }
+      ],
+      "more": [
+        {
           "row": 8,
-          "short": "Get an urgent GP appointment or NHS 111 help for a very high temperature or feeling unwell, painless bleeding from the bottom, or pus leaking from the piles."
+          "short": "Get an urgent GP appointment or NHS 111 help for a very high temperature or feeling hot, cold or shivery and generally unwell, painless rectal bleeding, or pus leaking from the haemorrhoids."
         },
         {
           "row": 9
         }
-      ],
-      "table": {
-        "cap": "How fast to get help",
-        "head": [
-          "Signs",
-          "Where to go"
-        ],
-        "rows": [
-          [
-            "Getting worse, not improving, keep coming back",
-            "GP"
-          ],
-          [
-            "High temperature, painless bleeding, pus",
-            "Urgent GP appointment or NHS 111"
-          ],
-          [
-            "Bleeding that will not stop, lots of blood or clots, severe pain",
-            "A&E or 999"
-          ]
-        ],
-        "claims": [
-          7,
-          8,
-          9
-        ]
-      }
+      ]
     },
     {
-      "h": "Hospital treatment",
-      "bridge": "Piles that do not improve with home treatment may need hospital treatment.",
+      "h": "What suits which grade?",
       "section": "Management",
       "pts": [
         {
-          "row": 10
+          "row": 18,
+          "short": "Conservative treatment is recommended first at every Goligher grade. Office-based procedures are mainly for grades I and II, and selected grade III, after conservative measures fail."
         },
         {
-          "row": 11,
-          "short": "Non-surgical hospital treatments include rubber band ligation, sclerotherapy, electrotherapy and infrared coagulation, done awake and usually going home the same day."
+          "row": 20,
+          "short": "Surgery is generally reserved for advanced, refractory or combined internal and external disease, particularly grades III and IV (radiofrequency ablation is in the full wording)."
         },
         {
-          "row": 12,
-          "short": "Large piles, or piles not helped by other treatments, may need surgery such as haemorrhoidectomy, stapled haemorrhoidopexy or haemorrhoidal artery ligation."
+          "row": 21,
+          "short": "Excisional haemorrhoidectomy is one of the most effective treatments for bleeding and prolapse, with low recurrence. It can bring pain, slower recovery and other complications (listed in the full wording)."
+        }
+      ],
+      "table": {
+        "cap": "Goligher grades",
+        "head": [
+          "Grade",
+          "What it does"
+        ],
+        "rows": [
+          [
+            "I",
+            "Bleeds without prolapse"
+          ],
+          [
+            "II",
+            "Prolapses on defecation but reduces by itself"
+          ],
+          [
+            "III",
+            "Needs reducing by hand"
+          ],
+          [
+            "IV",
+            "Stays prolapsed and cannot be reduced"
+          ]
+        ],
+        "claims": [
+          17
+        ],
+        "rule": "The grades run from no prolapse to a prolapse that cannot be reduced."
+      },
+      "more": [
+        {
+          "row": 19,
+          "short": "Rubber band ligation, infrared coagulation and sclerotherapy are commonly used for persistent symptomatic internal haemorrhoids. Diet, fibre, lifestyle and bowel-habit measures usually suit milder disease."
+        },
+        {
+          "row": 5
         }
       ],
       "read_more": [
@@ -123,26 +182,40 @@
     }
   ],
   "remember": [
-    "Piles are swollen blood vessels; symptoms include bright red blood after a bowel movement.",
-    "Piles often get better on their own after a few days; people with piles should not strain too hard.",
-    "Bleeding that will not stop, lots of blood or severe pain means A&E or 999."
+    "A sudden prolapse with no history of haemorrhoids needs urgent rectosigmoidoscopy before any reduction or surgery.",
+    "Conservative treatment is recommended as first-line for haemorrhoidal disease at every Goligher grade.",
+    "A perianal abscess shows fluctuance, diffuse redness, local heat and fever, which external haemorrhoidal thrombosis does not."
+  ],
+  "remember_rows": [
+    [
+      29
+    ],
+    [
+      18
+    ],
+    [
+      25
+    ]
   ],
   "moves": [
     {
-      "move": "threshold ladder",
-      "step": 4
-    },
-    {
-      "move": "sequence",
-      "step": 5
+      "move": "cause first",
+      "step": 1
     }
   ],
   "gaps": [
     {
-      "t": "Internal and external piles, and grading"
+      "t": "How a clotted external haemorrhoid looks and when to remove it"
     },
     {
-      "t": "Thrombosed piles"
+      "t": "When rectal bleeding needs an urgent cancer referral"
+    },
+    {
+      "t": "Haemorrhoids in pregnancy"
+    },
+    {
+      "t": "Anal fissure"
     }
-  ]
+  ],
+  "trim": true
 }

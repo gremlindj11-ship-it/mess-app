@@ -1,14 +1,21 @@
 # Hypertension: story plan
 
-Written by the statements' writer (Claude) on 24 Nov 2026, from the 95 open-source statements in `statements.csv`. Only statements agreed by two checkers that are not the writer can go in the story; the builder refuses the rest.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** A long-term condition that is mostly found, not felt: the statements are about measuring, confirming, finding a cause, finding damage and bringing it down, with an acute end (emergencies).
-2. **The one idea.** Outside a hypertensive crisis, one raised reading is not a diagnosis. Once confirmed outside the clinic: look for a cause where the clues point to one, know what it damages, bring it down. A hypertensive emergency needs immediate attention, with only a partial reduction at first. (Changed 24 Nov after GPT's read: the sources do not say everyone is assessed for damage, so the story does not either.)
-3. **Shape: presentation.** It follows a person from a raised reading to treatment, in the order the decisions come up. Not mechanism: the open sources say little about how blood pressure is regulated (checklist item 15 is only partly covered). Not emergency: emergencies are one step at the end. Not comparison: the comparisons inside it (white coat against masked, severe against emergency) are tables within steps.
-4. **Mixed up with.** White coat hypertension and masked hypertension, which are mixed up with each other and with true hypertension: a table in step 3. Severe hypertension and a hypertensive emergency: a table in step 10. Pseudo-resistance and resistant hypertension: step 9.
-5. **Often got wrong.** None of the statements carries a `misconception` from its source, so there is no "often got wrong" point. The two traps the sources do name are stated as facts in their steps: a cuff over clothing overestimates blood pressure (step 2), and about half of apparent resistant hypertension is non-adherence (step 9).
-6. **Arbitrary lists.** None gets a memory aid. The secondary causes have a logic (clue, then test), so they are a table instead.
-7. **Pictures or tables.** A threshold table (clinic against home), the white coat and masked table, a secondary causes table (clue and first test), and severe against emergency.
-8. **Not told by these sources.** Stages of hypertension, which drug to start first by age, ethnicity and diabetes and the steps after it, not combining an ACE inhibitor with an ARB, drug choice in diabetes and kidney disease, and blood tests after a drug change. They are the story's `gaps`, linked to where to read them. Rows 42 (patterns of raised blood pressure in young adults) and 55 (the NHS lifestyle list) are left out because their reworded versions have not been read by two checkers; the lifestyle step stands without 55.
+**The question that runs through it:** Blood pressure is severely raised, but no organ is in life-threatening trouble. Do you bring it down within hours? Asked first (predict), answered in step 7 (84, 88) and asked again a week later (explain: 84, 88). Rows 84 and 88 rule out both wrong options. No source shows that students pick the wrong options.
 
-**Statements not used:** 7 (reworded on 24 Nov to carry its quote's cardiovascular-risk warning; it comes back once two checkers have read the new wording), 42, 55 (above), 59 (drug treatment below 160/100 at moderate to high risk, which overlaps the BIHS 2025 position in row 58 and would need explaining against it).
+1. **What kind of thing is this?** A long-term raised pressure that damages vessels and organs, usually without symptoms (44, 94).
+2. **The one idea.** The body adapts to high pressure, so a fast drop can harm (88).
+3. **Shape.** Mechanism, then proving it, finding a cause, damage, treatment, treatment that is not working, severe pressure, pregnancy.
+4. **Mixed up with.** White coat, masked and pseudo-resistant hypertension (13, 14, 76).
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** Drugs that raise blood pressure (37).
+7. **Pictures or tables.** Two tables: clinic beside home readings (13, 14), and clues to a cause (30, 33, 34).
+8. **Not told by the agreed rows.** Most numbers: diagnostic thresholds, targets, drug steps and doses.
+9. **Which teaching moves, and why?** Cause first in step 7: autoregulation explains the slow reduction. Tell apart in step 2: white coat and masked.
+
+**Links students may not expect:** liquorice and decongestants raising blood pressure (37), and a cuff over clothing giving a false diagnosis (7).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 2, 3, 4, 6, 12, 17, 18, 22, 23, 24, 25, 26, 27, 28, 29, 31, 32, 35, 36, 41, 43, 50, 51, 52, 53, 55, 57, 58, 59, 60, 61, 63, 65, 67, 68, 71, 72, 73, 74, 75, 78, 80, 81, 83, 87, 91, 92, 96, 100. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

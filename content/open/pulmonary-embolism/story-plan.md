@@ -1,15 +1,21 @@
 # Pulmonary embolism: story plan
 
-Written by GPT (Codex) on 7 Dec 2026; the statements' writer was Claude.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** A blockage in the lung circulation that can be life-threatening and can present across a wide range of severity (2, 3, 5, 10).
-2. **The one idea.** Pulmonary embolism is an obstruction of a pulmonary artery, mostly from clot material dislodged from the lower limbs. Acute pulmonary embolism can strain the right ventricle, and right ventricular dysfunction is used to assess risk (5, 25, 35).
-3. **Shape.** Emergency. Start with the blockage and how to recognise it. Follow with right ventricular strain, then show how clinicians use risk to guide treatment (2, 6, 8, 25, 35, 42, 43, 55).
-4. **Mixed up with.** The agreed rows give no rule for distinguishing pulmonary embolism from other acute causes of chest pain or breathlessness. The management table distinguishes high-risk, intermediate-risk and selected low-risk pulmonary embolism (42, 43, 50, 55).
-5. **Often got wrong.** The agreed rows have no recorded misconception. The story shows the documented range from an asymptomatic event to an emergency, and the difference between possible and routine systemic thrombolysis in intermediate-risk cases (10, 43, 50).
-6. **Arbitrary lists.** The elements of Virchow's triad belong together as mechanisms (18). No memory aid is needed.
-7. **Pictures or tables.** Show the diagnostic sequence in a diagram and compare treatment across risk groups in a table (11, 42, 43, 50, 55).
-8. **Not told by the agreed rows.** Detailed probability scoring and D-dimer thresholds, which thoracic imaging to choose for diagnosis including ventilation/perfusion scans, ECG, chest X-ray and blood gas findings, reliable distinctions from alternative diagnoses, anticoagulant selection across groups and treatment duration, and recurrence workup.
-9. **Which teaching moves, and why?** Cause first in step 1 introduces the arterial obstruction and the common origin of the clot (2, 5). Mechanism first in step 3 traces how the obstruction strains the right ventricle (24, 25, 27). Sequence in step 4 lays out pre-test probability, D-dimer when indicated and thoracic imaging (11). Tell apart in step 5 shows why different risk groups lead to different treatment approaches (42, 43, 50, 55).
+**The question that runs through it:** A clot blocks an artery in the lung. Why can the heart be what fails? Asked first (predict), answered in step 4 (25) and asked again a week later (explain: 25). Row 25 rules out the first wrong option: the left ventricle underfills. For the second, it gives reduced coronary supply from the pressure change, not a clot moving on. No source shows that students pick the wrong options.
 
-**Statements not used:** Rows 9 and 13 overlap the presentation and risk-factor points. Rows 16, 23 and 33 give more detailed risk factor and prognostic data. Rows 34, 37, 38 and 54 add risk stratification or scoring detail. Rows 47–49 and 52–53 add anticoagulant, reperfusion and filter detail beyond the treatment comparison. Row 57 extends the mechanism of long-term right ventricular injury. Rows 37, 38, 52 and 57 appear only in questions or cards. The 15 held rows were ineligible.
+1. **What kind of thing is this?** A blocked pulmonary artery, mostly by clot from the legs (5).
+2. **The one idea.** The right ventricle is what decides how dangerous it is (25, 65).
+3. **Shape.** Mechanism: where the clot comes from, spotting it, testing, the heart, risk, treatment, afterwards.
+4. **Mixed up with.** None in the agreed rows.
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** Risk factors (16), left in the fuller list.
+7. **Pictures or tables.** One table: treatment by risk group (65, 42, 43, 50, 55).
+8. **Not told by the agreed rows.** Blood pressure cut-offs, PESI scores, how long to treat, mortality figures.
+9. **Which teaching moves, and why?** Cause first in steps 1 and 4: strain on the right ventricle explains the risk groups, the blood tests and the treatment.
+
+**Links students may not expect:** troponin rising without a heart attack (38), and filters that lower the risk of another embolism but raise the risk of a leg clot (53).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 2, 3, 4, 13, 14, 15, 16, 17, 21, 22, 23, 26, 28, 29, 30, 31, 32, 33, 34, 40, 41, 45, 48, 51, 54, 56, 58, 61, 63, 64. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

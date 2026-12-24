@@ -18,4 +18,4 @@ Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilo
 
 **No hook, memory aid or linking line.** None would add something the steps do not already say.
 
-**Statements not used:** 15, 18, 19, 20, 24, 27, 28, 30, 31, 35, 41, 42, 44, 45. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
+**Statements not used:** 15, 18, 19, 20, 24, 35, 41, 42, 44, 45. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

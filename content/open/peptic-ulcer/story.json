@@ -1,27 +1,57 @@
 {
   "topic": "Peptic ulcer",
-  "shape": "presentation",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers what a stomach ulcer is, its two main causes, symptoms, when to get urgent help, tests and treatment.",
-  "not_covered": "The gaps list how NSAIDs and H. pylori damage the lining, perforation and its signs, and how long treatment lasts.",
-  "idea": "Stomach ulcers are sores in the stomach, mostly caused by H. pylori infection or anti-inflammatory painkillers (NSAIDs), so treatment depends on the cause: antibiotics for H. pylori and acid-reducing medicines such as PPIs.",
+  "covers": "It covers the two main causes, how an ulcer shows, bleeding, stopping it coming back, perforation, and when to biopsy.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Peptic ulcers are sores in the stomach or duodenum. The main causes of stomach ulcers are Helicobacter pylori infection and regular use of NSAIDs such as ibuprofen.",
   "idea_rows": [
     2,
-    3,
-    11
+    3
   ],
+  "predict": {
+    "q": "Endoscopy has stopped an ulcer bleeding. What still needs doing to stop it bleeding again?",
+    "opts": [
+      "Test for Helicobacter pylori and eradicate it if positive",
+      "Nothing, once the bleeding has stopped",
+      "Start ibuprofen for the pain"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "All patients with a bleeding peptic ulcer should be tested for Helicobacter pylori. A positive test should lead to eradication therapy to avoid recurrent bleeding.",
+    "rows": [
+      29,
+      30
+    ]
+  },
+  "explain": {
+    "q": "What stops a bleeding ulcer from bleeding again?",
+    "check": [
+      "Testing everyone for Helicobacter pylori",
+      "Eradicating it if positive, then checking that it worked",
+      "Stopping the NSAID if that caused it"
+    ],
+    "rows": [
+      29,
+      30,
+      33
+    ]
+  },
   "steps": [
     {
-      "h": "Two main causes",
+      "h": "What makes the hole?",
       "section": "Pathophysiology",
       "pts": [
         {
-          "row": 2,
-          "short": "Stomach ulcers are sores in the stomach; sores in the intestine are called duodenal ulcers. They can be serious, but most people recover with treatment."
+          "row": 3
         },
         {
-          "row": 3
+          "row": 15
+        },
+        {
+          "row": 16,
+          "short": "Ibuprofen, naproxen and diclofenac suppress both COX-1 and COX-2. This can interfere with the protective action of COX-1 in the stomach lining, raising the risk of perforation and ulcers."
         },
         {
           "row": 4
@@ -29,77 +59,127 @@
       ]
     },
     {
-      "h": "What it feels like",
-      "bridge": "The main symptom is tummy pain, usually in the upper tummy.",
+      "h": "Would you recognise one?",
       "section": "Presentation",
       "pts": [
         {
-          "row": 5
+          "row": 5,
+          "short": "The main symptom of a stomach ulcer is abdominal pain, usually in the upper abdomen, which may burn and is often worse at night."
         },
         {
           "row": 6
-        }
-      ]
-    },
-    {
-      "h": "Urgent or emergency",
-      "bridge": "Some symptoms need help fast.",
-      "section": "Complications",
-      "pts": [
-        {
-          "row": 7,
-          "short": "Get an urgent GP appointment or NHS 111 help for loss of appetite, feeling full quickly, weight loss without trying, a tummy lump, painful swallowing or repeated vomiting."
         },
-        {
-          "row": 8,
-          "short": "Call 999 or go to A&E for vomiting blood or coffee-ground vomit, bloody or black sticky stools, severe tummy pain or sudden chest pain."
-        }
-      ],
-      "table": {
-        "cap": "How fast to get help",
-        "head": [
-          "Signs",
-          "Where to go"
-        ],
-        "rows": [
-          [
-            "Losing appetite, feeling full quickly, weight loss without trying, a lump in the tummy, painful or difficult swallowing, repeated vomiting",
-            "Urgent GP appointment or NHS 111"
-          ],
-          [
-            "Vomiting bright red blood or \"coffee grounds\", bloody or black sticky stools, severe tummy pain, sudden chest pain",
-            "999 or A&E"
-          ]
-        ],
-        "claims": [
-          7,
-          8
-        ]
-      }
-    },
-    {
-      "h": "Find the cause, treat the cause",
-      "bridge": "Treatment depends on the cause, and tests may include a breath test for H pylori.",
-      "section": "Management",
-      "pts": [
         {
           "row": 9
         },
         {
           "row": 10,
-          "short": "The GP may arrange tests to find the cause and refer for a gastroscopy, a thin flexible camera tube passed through the mouth into the stomach."
+          "short": "If a GP suspects a stomach ulcer, tests may look for the cause, and the person may be referred for a gastroscopy, in which a camera tube is passed through the mouth into the stomach."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "Urgent GP appointment or NHS 111 for loss of appetite, feeling full after very little food, unintentional weight loss, an abdominal lump, painful or difficult swallowing, or repeated vomiting."
+        }
+      ]
+    },
+    {
+      "h": "It is bleeding: what first?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 17
         },
+        {
+          "row": 25
+        },
+        {
+          "row": 26
+        },
+        {
+          "row": 28
+        },
+        {
+          "row": 8,
+          "short": "Call 999 or go to A&E for vomiting bright red or coffee-ground blood, bloody or black, sticky, very smelly stools, severe abdominal pain or tenderness, or sudden chest pain."
+        }
+      ],
+      "more": [
+        {
+          "row": 27
+        }
+      ]
+    },
+    {
+      "h": "How do you stop it coming back?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29
+        },
+        {
+          "row": 30,
+          "short": "In a bleeding ulcer, a positive Helicobacter pylori test should lead to eradication therapy to avoid recurrent bleeding, then a check that it worked, and renewed treatment if it failed."
+        },
+        {
+          "row": 33
+        },
+        {
+          "row": 31
+        },
+        {
+          "row": 14
+        }
+      ],
+      "more": [
         {
           "row": 11
         },
         {
-          "row": 12
-        },
-        {
           "row": 13
+        }
+      ]
+    },
+    {
+      "h": "What if it goes right through?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 18
         },
         {
-          "row": 14
+          "row": 20
+        },
+        {
+          "row": 21
+        },
+        {
+          "row": 24
+        },
+        {
+          "row": 22,
+          "short": "Non-operative management of a perforated ulcer is not suggested as a routine. It could be considered only in extremely selected cases where a water-soluble contrast study confirms the perforation has sealed."
+        }
+      ],
+      "more": [
+        {
+          "row": 19
+        },
+        {
+          "row": 23
+        }
+      ]
+    },
+    {
+      "h": "Ulcer or cancer?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 34
+        },
+        {
+          "row": 32
         }
       ],
       "read_more": [
@@ -111,29 +191,43 @@
     }
   ],
   "remember": [
-    "The two main causes are H. pylori infection and anti-inflammatory painkillers (NSAIDs).",
-    "Vomiting blood or coffee-ground vomit, or black sticky stools, means 999 or A&E.",
-    "Treatment depends on the cause: antibiotics for H. pylori and acid-reducing medicines such as PPIs."
+    "All patients with a bleeding peptic ulcer should be tested for Helicobacter pylori.",
+    "In a peptic ulcer caused by an NSAID, stop the NSAID and give anti-ulcer medicine.",
+    "There are strong recommendations to biopsy all gastric ulcers to rule out cancer."
+  ],
+  "remember_rows": [
+    [
+      29
+    ],
+    [
+      33
+    ],
+    [
+      34
+    ]
   ],
   "moves": [
     {
       "move": "cause first",
       "step": 1
-    },
-    {
-      "move": "threshold ladder",
-      "step": 3
     }
   ],
   "gaps": [
     {
-      "t": "How H. pylori and NSAIDs damage the stomach lining"
+      "t": "How acid and NSAIDs damage the lining"
     },
     {
-      "t": "Perforation and its signs"
+      "t": "Imaging and timing of surgery for a perforated ulcer"
     },
     {
-      "t": "H. pylori eradication regimens by name"
+      "t": "How long before a breath test to stop a proton pump inhibitor"
+    },
+    {
+      "t": "Eradication drug choices and doses"
+    },
+    {
+      "t": "Scoring how severe a bleed is"
     }
-  ]
+  ],
+  "trim": true
 }
