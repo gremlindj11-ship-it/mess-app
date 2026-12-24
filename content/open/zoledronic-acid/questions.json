@@ -1,0 +1,215 @@
+{
+ "topic": "Zoledronic acid",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "zol-sba-vitd",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Before and during treatment",
+   "stem": "A 78-year-old woman is due her first zoledronic acid infusion for osteoporosis. She has had a hip fracture and rarely goes outdoors. Adjusted calcium is 2.02 mmol/L (normal 2.20 to 2.60), 25-hydroxyvitamin D is very low and parathyroid hormone is raised. Creatinine clearance is 62 mL/min.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Treat the vitamin D deficiency first",
+     "role": "key",
+     "rows": [
+      16,
+      15
+     ]
+    },
+    {
+     "t": "Give the infusion and paracetamol",
+     "role": "do not",
+     "rows": [
+      16,
+      12
+     ],
+     "why": "Paracetamol eases the flu-like reaction, but the infusion could lower her calcium further."
+    },
+    {
+     "t": "Give the infusion more slowly",
+     "role": "do not",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "A slower infusion does not stop calcium falling once bone resorption is inhibited."
+    },
+    {
+     "t": "Switch to oral alendronic acid today",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Oral bisphosphonates are also contraindicated while calcium is low."
+    },
+    {
+     "t": "Refer for removal of a parathyroid gland",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "The parathyroid hormone is raised in response to low calcium, not from an adenoma."
+    }
+   ],
+   "idea": "Before zoledronic acid, hypocalcaemia must be investigated, and treated with vitamin D if vitamin D deficiency is the cause."
+  },
+  {
+   "id": "zol-sba-fever",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 69-year-old woman had her first zoledronic acid infusion for osteoporosis yesterday. Today she has a headache and aching muscles and joints. Temperature is 37.9 °C, heart rate 84 beats per minute and blood pressure 134/78 mmHg. She has no cough, urinary symptoms, tingling or cramps. Her cannula site looks normal.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Acute phase reaction",
+     "role": "key",
+     "rows": [
+      12,
+      13
+     ]
+    },
+    {
+     "t": "Low serum calcium",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This causes tingling, cramps or spasms, which she does not have."
+    },
+    {
+     "t": "Cannula site infection",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "The site looks normal, and the timing fits the first infusion."
+    },
+    {
+     "t": "Acute kidney injury",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This is a recognised risk, but it does not usually cause fever with muscle pain."
+    },
+    {
+     "t": "Atypical femoral fracture",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This causes thigh, hip or groin pain, usually after long treatment."
+    }
+   ],
+   "idea": "The acute phase reaction to a first bisphosphonate infusion causes flu-like symptoms: headache, joint pain, muscle pain and a short-lived fever."
+  },
+  {
+   "id": "zol-sba-thigh",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Teeth, thigh and review",
+   "stem": "A 73-year-old woman has had zoledronic acid infusions for osteoporosis for six years. For two months she has had a dull ache in her left mid-thigh when walking. She has not fallen. Hip movement is full and painless, and there is tenderness over the outer thigh. She can bear weight.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "X-ray the whole femur",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "X-ray the lumbar spine",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Back problems can cause thigh pain, but bone tenderness points to the femur."
+    },
+    {
+     "t": "Start physiotherapy",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Loading the leg is unsafe until an incomplete fracture has been looked for."
+    },
+    {
+     "t": "Give the next infusion early",
+     "role": "do not",
+     "rows": [
+      27,
+      30
+     ],
+     "why": "More bisphosphonate could worsen the problem being looked for."
+    },
+    {
+     "t": "Repeat the bone density scan",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      30
+     ],
+     "why": "This helps with treatment review and does not look for a fracture line."
+    }
+   ],
+   "idea": "Thigh, hip or groin pain during bisphosphonate treatment should be reported and assessed for an incomplete femoral fracture."
+  },
+  {
+   "id": "zol-sba-calcium",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 64-year-old man with metastatic lung cancer is confused, constipated and passing a lot of urine. Adjusted calcium is 3.42 mmol/L. He is given intravenous fluids and zoledronic acid on Monday. On Tuesday his calcium is 3.21 mmol/L, his kidney function is stable and he is less dehydrated.",
+   "task": "What best explains the calcium result?",
+   "options": [
+    {
+     "t": "The bisphosphonate has not had time to work",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "The cancer is resistant to the bisphosphonate",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "This cannot be judged after one day."
+    },
+    {
+     "t": "The fluids have washed out the bisphosphonate",
+     "role": "do not",
+     "rows": [
+      4,
+      11
+     ],
+     "why": "Bisphosphonates bind to bone, and fluids are part of treatment."
+    },
+    {
+     "t": "The calcium is coming from the kidney",
+     "role": "do not",
+     "rows": [
+      3,
+      8
+     ],
+     "why": "In cancer it comes mainly from bone, where the medicine acts."
+    },
+    {
+     "t": "The infusion has raised bone resorption",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "It lowers resorption, by reducing osteoclast recruitment and survival."
+    }
+   ],
+   "idea": "In hypercalcaemia of malignancy, bisphosphonates should be given early, because they take a few days to work."
+  }
+ ]
+}

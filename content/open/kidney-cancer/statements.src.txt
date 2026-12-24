@@ -1,0 +1,32 @@
+# Kidney cancer: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-kidney-cancer-symptoms, nhs-kidney-cancer-causes, nhs-kidney-cancer-tests, nhs-kidney-cancer-treatment, pmc11352690, pmc12523738, pmc9406474, pmc10968958, pmc12055066, pmc9657046.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | most | core | pmc12523738 | b2.s1 | Renal cell carcinoma, | which arises from the renal tubular epithelium, | makes up most kidney cancers.
+1p,2p | pathophysiology | most | core | pmc12523738 | b3.s1 | The most common type of renal cell carcinoma | is | clear cell, followed by papillary; both start in the proximal tubule.
+2 | mechanism | always | core | pmc9406474 | b15.s4 | In clear cell renal cell carcinoma, VHL gene mutations | lead to | more hypoxia-inducible factor, which increases new vessel formation and helps the tumour grow.
+3 | risk factors | may | core | nhs-kidney-cancer-causes | b2+b3+b4+b5+b6+b1 | Kidney cancer | may be more likely in people who | have a close relative with it, smoke, are overweight or have high blood pressure.
+4p | risk factors | may | core | nhs-kidney-cancer-causes | b2+b7+b8+b9+b1 | Kidney cancer | may also be more likely with | certain inherited conditions such as tuberous sclerosis, long-term dialysis, or past radiotherapy near the kidneys.
+4 | risk factors | always | core | pmc9406474 | b15.s3 | Von Hippel-Lindau disease, the best-known hereditary cause of renal cell carcinoma, | raises the risk of | cancer in both kidneys in young patients.
+5 | clinical features | often | core | nhs-kidney-cancer-symptoms | b1.s1-s2 | Kidney cancer | often causes | no obvious symptoms, and is usually diagnosed when testing for something else.
+6 | clinical features | may | core | nhs-kidney-cancer-symptoms | b1.s1+b2+b3+b4+b5 | Symptoms of kidney cancer | can include | blood in the urine, a lump in the back, under the ribs or in the neck, and lasting pain between the ribs and waist.
+6 | clinical features | may | core | nhs-kidney-cancer-symptoms | b1.s1+b2+b6+b7+b8+b9 | General symptoms of kidney cancer | can include | loss of appetite, unintended weight loss, tiredness, a persistent high temperature and sweating.
+6p | clinical features | always | core | pmc12055066 | b1.s1-s2 | The classic triad of renal cell carcinoma | is | haematuria, flank pain and a palpable mass.
+7,19 | complications | may | core | pmc12055066 | b1.s1-s3 | Renal cell carcinoma | can cause | paraneoplastic hypercalcaemia, sometimes as its first sign, which points to aggressive disease.
+7p | mechanism | usually | core | pmc12055066 | b3.s1+b3.s3 | In hypercalcaemia caused by PTHrP from metastatic renal cell carcinoma, | blood tests show | a raised PTHrP and a suppressed parathyroid hormone.
+8 | management | may | core | nhs-kidney-cancer-symptoms | b10+b25+b26.s1 | When symptoms could be kidney cancer, the GP | may arrange | urine and blood tests, and an urgent referral for more tests or to a hospital specialist.
+17 | differential | may | core | nhs-kidney-cancer-symptoms | b10+b16 | Symptoms of kidney cancer | can be similar to | those of a kidney infection, which can be serious if not treated quickly.
+9 | investigations | may | core | nhs-kidney-cancer-tests | b1+b2+b3+b4+b5+b6 | Tests for suspected kidney cancer | may include | an ultrasound scan, a CT scan, a cystoscopy to look inside the bladder, and a needle biopsy of the kidney.
+10 | investigations | may | core | nhs-kidney-cancer-tests | b21+b22+b23+b24+b25 | After a diagnosis of kidney cancer, staging tests | may include | an MRI or CT scan, a chest X-ray and a bone scan.
+11 | management | may | core | pmc11352690 | b6.s1+b3.s1 | For renal cell carcinoma confined to the kidney, | curative treatment | is surgery to remove all or part of the affected kidney.
+11 | management | usually | core | pmc12523738 | b24.s1-s2 | For small localised renal cell carcinomas (T1a), partial nephrectomy | is preferred because | it aims to control the cancer while preserving kidney function.
+11p | management | usually | core | pmc12523738 | b24.s1+b24.s4 | Larger stage II renal cell carcinomas confined to the kidney | are typically treated with | radical nephrectomy.
+12 | management | may | core | nhs-kidney-cancer-treatment | b21.s1+b22+b23+b24+b26.s1+b27+b28 | Cryotherapy or radiofrequency ablation | may be used for | small kidney cancers in people not well enough for surgery.
+12p | management | may | extension | pmc11352690 | b6.s1-s2+b3.s1 | In selected patients with renal cell carcinoma confined to the kidney, active surveillance | may be | a reasonable alternative to surgery.
+12p | management | may | extension | nhs-kidney-cancer-treatment | b11+b17.s1-s2+b18 | In kidney cancer, blocking the tumour's blood supply (arterial embolism) | may be offered to | people not well enough for surgery, to shrink the cancer and control symptoms.
+13 | management | usually | core | pmc11352690 | b21.s5 | For most patients with metastatic renal cell carcinoma who need systemic therapy, | preferred first-line treatment | is a PD-1 inhibitor combined with a CTLA-4 inhibitor or a VEGF inhibitor.
+20 | mechanism | always | core | pmc11352690 | b15.s3-s4 | In metastatic renal cell carcinoma, VEGF-targeted medicines | work by | inhibiting the new vessel growth that the tumour needs.
+14 | management | sometimes | core | nhs-kidney-cancer-treatment | b38+b39+b40+b41+b43+b44 | Radiotherapy and chemotherapy | are not often used for | kidney cancer; radiotherapy is sometimes used to control symptoms when the cancer cannot be removed or has spread, and chemotherapy may be used for certain types.
+15 | management | always | core | nhs-kidney-cancer-treatment | b45.s1-s2+b46+b47 | When advanced kidney cancer cannot be cured, | treatment aims to | limit the cancer and its symptoms and help the person live longer, with referral to a palliative care or symptom control team.
+16 | complications | often | core | pmc9406474 | b15.s1 | Clear cell renal cell carcinoma | often spreads through | the bloodstream to the lungs or bone.
+18 | differential | may | extension | pmc9657046 | b37.s1 | Renal cell carcinoma | is difficult to tell apart from | polycystic kidney disease using clinical information and imaging alone.

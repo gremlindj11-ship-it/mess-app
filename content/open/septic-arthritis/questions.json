@@ -1,0 +1,438 @@
+{
+ "topic": "Septic arthritis",
+ "writer": "claude",
+ "written": "2026-12-14",
+ "questions": [
+  {
+   "id": "sa-stop-early",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Afterwards",
+   "stem": "A woman is home from hospital after septic arthritis of the knee, taking antibiotic tablets. After a week she feels well and wants to stop them.",
+   "task": "What is the right advice?",
+   "options": [
+    {
+     "t": "Take them for as long as instructed",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Stop them now, as she feels better",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Stopping antibiotic tablets too soon could let the infection come back."
+    },
+    {
+     "t": "Take them only on days the knee hurts",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "The tablets should be taken for as long as instructed, even if the person feels better."
+    }
+   ],
+   "idea": "Antibiotic tablets after septic arthritis are taken for as long as instructed, because stopping too soon could let the infection come back."
+  },
+  {
+   "id": "sa-risk",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Germs in a joint",
+   "stem": "Four adults each come in with a hot, swollen, painful knee.",
+   "task": "Whose history puts them at higher risk of septic arthritis?",
+   "options": [
+    {
+     "t": "A man with rheumatoid arthritis",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "A man who runs three times a week",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Higher risk groups include people with rheumatoid arthritis, a weakened immune system, recent joint surgery, an artificial joint, diabetes or gonorrhoea, and people who inject drugs."
+    },
+    {
+     "t": "A woman who had a cold last year",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Higher risk groups include people with rheumatoid arthritis, a weakened immune system, recent joint surgery, an artificial joint, diabetes or gonorrhoea, and people who inject drugs."
+    }
+   ],
+   "idea": "Rheumatoid arthritis, a weakened immune system, recent joint surgery, an artificial joint, diabetes, gonorrhoea and injecting drugs raise the risk of septic arthritis."
+  },
+  {
+   "id": "sa-prosthesis",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A man has septic arthritis in his hip replacement.",
+   "task": "What may need to happen to the artificial joint?",
+   "options": [
+    {
+     "t": "Removal, with a new one once the infection is treated",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Nothing, as artificial joints cannot be infected",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Septic arthritis can affect an artificial joint, which may need removing."
+    },
+    {
+     "t": "Left in, with antibiotic tablets at home only",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      10
+     ],
+     "why": "People with septic arthritis are usually admitted to hospital, and an infected artificial joint may need removing."
+    }
+   ],
+   "idea": "When septic arthritis affects an artificial joint, the joint may need removing and may be replaced once the infection has been treated."
+  },
+  {
+   "id": "sa-sba-fewdrops",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "A hot, painful joint",
+   "stem": "A 66-year-old man with diabetes has had a hot, swollen, very painful knee for two days. His temperature is 38.3°C, and his pulse and blood pressure are normal. Aspiration gives only a few drops of cloudy fluid, not enough for every test.",
+   "task": "Which test should be done first on this sample?",
+   "options": [
+    {
+     "t": "Gram stain and culture",
+     "role": "key",
+     "rows": [
+      20,
+      18
+     ]
+    },
+    {
+     "t": "White cell count",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This supports the diagnosis, but it comes second when there is too little fluid."
+    },
+    {
+     "t": "Crystal microscopy",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "Finding crystals would not rule out infection, so this comes last when there is too little fluid."
+    },
+    {
+     "t": "Glucose concentration",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "This is a less reliable marker of septic arthritis."
+    },
+    {
+     "t": "Protein concentration",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "This is a less reliable marker of septic arthritis."
+    }
+   ],
+   "idea": "If there is too little synovial fluid for every test, identifying bacteria comes first, then the white cell count, then crystals."
+  },
+  {
+   "id": "sa-sba-shock",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A 72-year-old woman has a hot, swollen shoulder that she cannot move. She is confused, with a temperature of 39.1°C, pulse 128 and blood pressure 82/46 mmHg. Fluids are running and blood cultures have been taken. The team that can aspirate her shoulder will arrive in two hours.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Start intravenous antibiotics now",
+     "role": "key",
+     "rows": [
+      19,
+      18
+     ]
+    },
+    {
+     "t": "Wait for aspiration before antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "This suits a patient without sepsis; she has signs of septic shock and needs antibiotics as soon as possible."
+    },
+    {
+     "t": "Arrange a shoulder X-ray first",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      19
+     ],
+     "why": "X-rays are not specific for septic arthritis and would delay urgent treatment."
+    },
+    {
+     "t": "Start antibiotic tablets today",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      19
+     ],
+     "why": "Changing to tablets needs a good clinical response and a falling CRP first."
+    },
+    {
+     "t": "Wait for the blood culture results",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "With sepsis or septic shock, antibiotics must be started as soon as possible, before results are known."
+    }
+   ],
+   "idea": "In suspected septic arthritis with sepsis or septic shock, antibiotics must be started as soon as possible."
+  },
+  {
+   "id": "sa-sba-crystals",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "A hot, painful joint",
+   "stem": "A 69-year-old man with known gout has had a hot, swollen knee and shaking chills since yesterday. His temperature is 38.8°C. Joint fluid is cloudy, with a very high white cell count and urate crystals. No bacteria are seen on Gram stain, and culture results are awaited.",
+   "task": "What is the most appropriate management now?",
+   "options": [
+    {
+     "t": "Treat as septic arthritis",
+     "role": "key",
+     "rows": [
+      22,
+      21,
+      17
+     ]
+    },
+    {
+     "t": "Treat as acute gout only",
+     "role": "do not",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "Crystals do not rule out septic arthritis, and untreated infection can destroy the joint."
+    },
+    {
+     "t": "Wait for the culture results",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "Empirical treatment is needed to avoid joint destruction when both conditions may be present."
+    },
+    {
+     "t": "Repeat the blood CRP tomorrow",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      22
+     ],
+     "why": "No blood test can confirm or exclude septic arthritis, and waiting risks joint damage."
+    },
+    {
+     "t": "Start joint exercises today",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      22
+     ],
+     "why": "Movement should start early, but only once the infection is under control."
+    }
+   ],
+   "idea": "Crystals in the joint fluid do not rule out septic arthritis, so suspected coexisting infection needs empirical treatment."
+  },
+  {
+   "id": "sa-sba-biologic",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "A hot, painful joint",
+   "stem": "A 58-year-old woman with rheumatoid arthritis takes methotrexate and a biologic. For two days her left knee has been very painful, warm and swollen, while her other joints feel no different. She has no fever and her CRP is only slightly raised. She asks for a steroid injection into the knee.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Aspirate the knee and test the fluid",
+     "role": "key",
+     "rows": [
+      25,
+      24
+     ]
+    },
+    {
+     "t": "Give the steroid injection today",
+     "role": "do not",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "Corticosteroids suppress the immune system and can mask infection, so infection must be looked for first."
+    },
+    {
+     "t": "Increase her methotrexate dose",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "This assumes a flare, which can be hard to tell from infection."
+    },
+    {
+     "t": "Reassure her as she has no fever",
+     "role": "do not",
+     "rows": [
+      16,
+      24
+     ],
+     "why": "Septic arthritis can occur without fever, and her treatment can mask the usual signs."
+    },
+    {
+     "t": "Use an X-ray to rule out infection",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "X-rays are not specific and should not be used to diagnose septic arthritis."
+    }
+   ],
+   "idea": "Immunosuppressive treatment can mask septic arthritis, so a newly inflamed joint needs aspiration and fluid analysis."
+  },
+  {
+   "id": "sa-sba-failure",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A 45-year-old man had an arthroscopic washout for septic arthritis of his native knee four days ago. He is taking the antibiotic that the cultured bacteria are sensitive to. His pain and swelling are increasing, his temperature is 38.5°C and his CRP has risen again. No other source of infection is found.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Repeat debridement of the knee",
+     "role": "key",
+     "rows": [
+      29,
+      28
+     ]
+    },
+    {
+     "t": "Change to antibiotic tablets",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      29
+     ],
+     "why": "This needs a good clinical response and a falling CRP, and he has neither."
+    },
+    {
+     "t": "Start intensive physiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      29
+     ],
+     "why": "Movement should start once the infection is under control, and his is not."
+    },
+    {
+     "t": "Await the end of the antibiotic course",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Increasing pain, fever and a rising CRP are signs that the first washout has not been enough."
+    },
+    {
+     "t": "Remove and replace the knee joint",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      29
+     ],
+     "why": "Joint removal may be needed when an artificial joint is infected; this is his own knee."
+    }
+   ],
+   "idea": "Increasing pain, fever and a rising CRP after the first washout for septic arthritis suggest that further debridement is needed."
+  },
+  {
+   "id": "sa-sba-negculture",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A hot, painful joint",
+   "stem": "A 52-year-old woman was given an oral antibiotic for a red, painful knee. Two days later she comes to hospital, and joint aspiration gives cloudy fluid full of neutrophils. There are no crystals. Gram stain and culture show no bacteria, but the team still strongly suspects septic arthritis.",
+   "task": "Which test on the joint fluid is most likely to identify the cause?",
+   "options": [
+    {
+     "t": "Polymerase chain reaction (PCR)",
+     "role": "key",
+     "rows": [
+      27,
+      18
+     ]
+    },
+    {
+     "t": "Repeat crystal microscopy",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      27
+     ],
+     "why": "This looks for gout or pseudogout; it cannot identify bacteria."
+    },
+    {
+     "t": "Glucose measurement",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      27
+     ],
+     "why": "This is a less reliable marker of septic arthritis and cannot name the organism."
+    },
+    {
+     "t": "Protein measurement",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      27
+     ],
+     "why": "This is a less reliable marker of septic arthritis and cannot name the organism."
+    },
+    {
+     "t": "Repeat neutrophil percentage",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      27
+     ],
+     "why": "This can support the diagnosis, but it cannot name the organism."
+    }
+   ],
+   "idea": "Antibiotics before aspiration can make culture falsely negative; PCR of the joint fluid is then recommended."
+  }
+ ]
+}

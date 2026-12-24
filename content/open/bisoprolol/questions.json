@@ -1,0 +1,218 @@
+{
+ "topic": "Bisoprolol",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bisoprolol-sba-asthma",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 54-year-old woman has high blood pressure that has stayed raised on two medicines. Her notes list migraine, atrial fibrillation, anxiety, a heart attack five weeks ago and asthma that wakes her with wheeze twice a week. Her pulse is 84 beats per minute and her blood pressure is 158/94 mmHg. Bisoprolol is being considered.",
+   "task": "Which item in her history is the main reason for caution with bisoprolol?",
+   "options": [
+    {
+     "t": "Asthma",
+     "role": "key",
+     "rows": [
+      14,
+      13
+     ]
+    },
+    {
+     "t": "Migraine",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Migraine is not on the list of reasons for caution; a breathing problem such as asthma is."
+    },
+    {
+     "t": "Atrial fibrillation",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      14
+     ],
+     "why": "Atrial fibrillation is a reason to use a beta blocker, not to avoid one."
+    },
+    {
+     "t": "Anxiety",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Anxiety is not on the list of reasons for caution; a breathing problem such as asthma is."
+    },
+    {
+     "t": "Heart attack",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      14
+     ],
+     "why": "A beta blocker may be offered after a recent heart attack."
+    }
+   ],
+   "idea": "Beta blockers may not be suitable for people with a breathing problem such as asthma."
+  },
+  {
+   "id": "bisoprolol-sba-stop",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Stopping it safely",
+   "stem": "A 67-year-old man takes bisoprolol for angina. He has had no chest pain for a year and now finds his hands and feet are often cold. He asks to come off it before his holiday next week. His pulse is 62 beats per minute and his blood pressure is 128/76 mmHg.",
+   "task": "If the decision is made to stop bisoprolol, how should this be done?",
+   "options": [
+    {
+     "t": "Reduce the dose gradually under medical supervision",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Take the last tablet the day before he travels",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "The dose is brought down gradually, because the condition may get worse."
+    },
+    {
+     "t": "Take it only on days when his chest hurts",
+     "role": "do not",
+     "rows": [
+      22,
+      5
+     ],
+     "why": "Bisoprolol treats angina as a regular medicine; this is a sudden stop on most days."
+    },
+    {
+     "t": "Swap it for clonidine from the same day",
+     "role": "do not",
+     "rows": [
+      19,
+      22
+     ],
+     "why": "Clonidine may not mix well with bisoprolol, and this still stops it suddenly."
+    },
+    {
+     "t": "Miss alternate doses until the tablets run out",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "The reduction should be planned with a doctor, not left to when the supply ends."
+    }
+   ],
+   "idea": "Bisoprolol should not be stopped without a doctor's advice, and the dose is reduced gradually."
+  },
+  {
+   "id": "bisoprolol-sba-failure",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 72-year-old man with heart failure had his bisoprolol dose increased ten days ago. Since then he has become more breathless, sleeps propped on three pillows and has gained 3 kg. He has crackles at both lung bases and no wheeze. His pulse is 58 beats per minute, blood pressure 124/74 mmHg and temperature 36.7°C.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "His heart condition worsening on bisoprolol",
+     "role": "key",
+     "rows": [
+      10,
+      14
+     ]
+    },
+    {
+     "t": "Airway narrowing caused by bisoprolol",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      13
+     ],
+     "why": "Breathing problems can occur, but he has no wheeze, and the crackles and weight gain point to fluid."
+    },
+    {
+     "t": "Low blood pressure caused by bisoprolol",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Low blood pressure is a common side effect, but his reading is normal."
+    },
+    {
+     "t": "An early side effect that needs no review",
+     "role": "do not",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "Common side effects often settle, but worsening heart failure symptoms are a serious one."
+    },
+    {
+     "t": "Anaphylaxis to the higher dose of bisoprolol",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Anaphylaxis is possible, but it would not build up over ten days with weight gain."
+    }
+   ],
+   "idea": "In people with heart failure, worsening heart symptoms are a possible serious side effect of bisoprolol."
+  },
+  {
+   "id": "bisoprolol-sba-fasting",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 59-year-old man with type 2 diabetes takes bisoprolol for angina, which is well controlled. Next month he plans to go without food and drink from dawn to sunset each day, as he did before he started the tablets. He asks if this is still all right.",
+   "task": "What is the best advice about his plan?",
+   "options": [
+    {
+     "t": "Fasting is not recommended, as his blood sugar may be affected",
+     "role": "key",
+     "rows": [
+      16,
+      13
+     ]
+    },
+    {
+     "t": "Fasting is fine, as bisoprolol acts on the heart alone",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Bisoprolol can affect blood sugar, so fasting is not recommended."
+    },
+    {
+     "t": "Fasting is fine if he stops bisoprolol for the month",
+     "role": "do not",
+     "rows": [
+      22,
+      16
+     ],
+     "why": "Stopping without a plan may make his angina worse."
+    },
+    {
+     "t": "Fasting is fine if he doubles each evening dose",
+     "role": "do not",
+     "rows": [
+      21,
+      16
+     ],
+     "why": "Taking too much bisoprolol can be dangerous."
+    },
+    {
+     "t": "Fasting is not recommended, as the tablets need food",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "The reason is the effect on blood sugar, not a need to take the tablets with food."
+    }
+   ],
+   "idea": "Fasting is not recommended for people taking bisoprolol, because it can affect blood sugar."
+  }
+ ]
+}

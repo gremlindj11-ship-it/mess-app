@@ -1,0 +1,334 @@
+{
+ "topic": "Ectopic pregnancy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ectopic-sba-rupture",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Surgery",
+   "stem": "A 29-year-old woman collapses after an hour of sudden, severe lower abdominal pain. She also has pain in her shoulder tip. She is pale, with a pulse of 132 beats per minute and a blood pressure of 78/46 mmHg. A pregnancy test is positive. Bedside ultrasound shows an empty uterus and fluid in Morison's pouch. Fluid resuscitation is under way.",
+   "task": "What is the most appropriate definitive treatment?",
+   "options": [
+    {
+     "t": "Emergency laparotomy",
+     "role": "key",
+     "rows": [
+      14,
+      38,
+      31
+     ]
+    },
+    {
+     "t": "Intramuscular methotrexate",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      37
+     ],
+     "why": "This may suit an ectopic diagnosed early; bleeding into the abdomen needs surgery."
+    },
+    {
+     "t": "Expectant management",
+     "role": "do not",
+     "rows": [
+      32
+     ],
+     "why": "This is for stable, pain-free patients with little concern about rupture."
+    },
+    {
+     "t": "Laparoscopic salpingostomy after serial hCG",
+     "role": "do not",
+     "rows": [
+      38,
+      43,
+      14
+     ],
+     "why": "Serial hCG helps when the diagnosis is unclear; waiting for it would delay emergency surgery."
+    },
+    {
+     "t": "Formal transvaginal ultrasound first",
+     "role": "do not",
+     "rows": [
+      10,
+      31
+     ],
+     "why": "This is the usual test in a stable patient, but the free fluid already suggests rupture."
+    }
+   ],
+   "idea": "A ruptured fallopian tube requires emergency surgery, and a laparotomy may be necessary when the patient is in hypovolaemic shock."
+  },
+  {
+   "id": "ectopic-sba-expectant",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Watching or methotrexate",
+   "stem": "A 32-year-old woman had light vaginal spotting last week and now has no symptoms. She is about 6 weeks pregnant. Pulse and blood pressure are normal. Transvaginal ultrasound shows a very small ectopic pregnancy in the left tube with no heartbeat and no free fluid. Her serum hCG is low and has fallen on two repeat tests. She can attend for follow-up.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Expectant management",
+     "role": "key",
+     "rows": [
+      32,
+      12
+     ]
+    },
+    {
+     "t": "Intramuscular methotrexate",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      32
+     ],
+     "why": "This may be used when active monitoring is unsuitable; she meets the criteria for monitoring."
+    },
+    {
+     "t": "Laparoscopic salpingectomy",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      39
+     ],
+     "why": "Surgery is for significant pain, a live ectopic, haemoperitoneum, high hCG or failed medical treatment."
+    },
+    {
+     "t": "Emergency laparotomy",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      14
+     ],
+     "why": "This may be necessary for rupture with hypovolaemic shock; she is stable."
+    },
+    {
+     "t": "Discharge without follow-up",
+     "role": "do not",
+     "rows": [
+      12,
+      32
+     ],
+     "why": "She may avoid treatment, but still needs close monitoring until the pregnancy resolves."
+    }
+   ],
+   "idea": "Expectant management is mainly for stable, pain-free patients with a small ectopic that has no heartbeat, a low or falling hCG and little concern about rupture."
+  },
+  {
+   "id": "ectopic-sba-pul",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Finding the pregnancy",
+   "stem": "A 25-year-old woman has had light vaginal bleeding for a day. Her last period was 5 weeks ago. She has no pain and her observations are normal. Serum hCG is positive. Transvaginal ultrasound shows no pregnancy in the uterus, no adnexal mass and no free fluid.",
+   "task": "Which description best fits these findings?",
+   "options": [
+    {
+     "t": "Pregnancy of unknown location",
+     "role": "key",
+     "rows": [
+      27,
+      28
+     ]
+    },
+    {
+     "t": "Complete miscarriage",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "This is one possible explanation, but a single scan cannot tell it from an early or ectopic pregnancy."
+    },
+    {
+     "t": "Heterotopic pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This means one embryo in the uterus and another outside it; none has been seen."
+    },
+    {
+     "t": "Molar pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "This is one possibility when the location is undetermined, but nothing on the scan confirms it."
+    },
+    {
+     "t": "Confirmed tubal ectopic pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      27
+     ],
+     "why": "The findings should raise suspicion of an ectopic, but none has been identified."
+    }
+   ],
+   "idea": "A positive serum hCG with neither a normally located nor an ectopic pregnancy on transvaginal ultrasound is a pregnancy of unknown location."
+  },
+  {
+   "id": "ectopic-sba-gastro",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Finding the pregnancy",
+   "stem": "A 23-year-old woman has had diarrhoea, vomiting and dizziness since this morning, and fainted in the waiting room. She has mild lower abdominal discomfort. Her pulse is 118 beats per minute and her blood pressure is 98/60 mmHg. She has an intrauterine device and says she cannot be pregnant.",
+   "task": "Which test should be done immediately?",
+   "options": [
+    {
+     "t": "Pregnancy test",
+     "role": "key",
+     "rows": [
+      26,
+      24,
+      3
+     ]
+    },
+    {
+     "t": "Stool culture",
+     "role": "do not",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "Treating this as gastroenteritis is how an ectopic pregnancy can be missed at first."
+    },
+    {
+     "t": "Transvaginal ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      26
+     ],
+     "why": "This usually makes the diagnosis once pregnancy is known; the immediate step is to confirm or rule out pregnancy."
+    },
+    {
+     "t": "Serial serum hCG",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      26
+     ],
+     "why": "Repeated levels help when a known pregnancy cannot be found on ultrasound."
+    },
+    {
+     "t": "Diagnostic laparoscopy",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      26
+     ],
+     "why": "Laparoscopy is a surgical approach for an ectopic; pregnancy has not yet been confirmed."
+    }
+   ],
+   "idea": "Women of reproductive age who present acutely unwell should have an immediate pregnancy test."
+  },
+  {
+   "id": "ectopic-sba-salpingostomy",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Follow-up and future pregnancy",
+   "stem": "A 34-year-old woman with a damaged right fallopian tube has surgery for an ectopic pregnancy in the left tube. The surgeon opens the tube, removes the pregnancy and leaves the tube in place. She recovers well and is told she needs repeated blood hCG tests.",
+   "task": "What is the main reason for these tests?",
+   "options": [
+    {
+     "t": "Trophoblast may persist in the tube",
+     "role": "key",
+     "rows": [
+      40
+     ]
+    },
+    {
+     "t": "The other tube may hold a second ectopic",
+     "role": "do not",
+     "rows": [
+      17,
+      40
+     ],
+     "why": "Another embryo elsewhere is not the reason; tissue left after this operation is."
+    },
+    {
+     "t": "Falling hCG shows that fertility has returned",
+     "role": "do not",
+     "rows": [
+      41,
+      40
+     ],
+     "why": "Most women can become pregnant again, but hCG is measured here to look for persistent trophoblast."
+    },
+    {
+     "t": "Rising hCG shows that the tube has healed",
+     "role": "do not",
+     "rows": [
+      40
+     ],
+     "why": "hCG that fails to fall suggests persistent trophoblast and may need methotrexate."
+    },
+    {
+     "t": "hCG decides when methotrexate has cleared",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      40
+     ],
+     "why": "She has not had methotrexate; it may be needed only if hCG does not fall."
+    }
+   ],
+   "idea": "After salpingostomy, serial hCG measurements are recommended because trophoblast can persist."
+  },
+  {
+   "id": "ectopic-sba-salpingectomy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Surgery",
+   "stem": "A 30-year-old woman has increasing left-sided pelvic pain at 7 weeks of pregnancy. Her pulse and blood pressure are normal. Transvaginal ultrasound shows a left tubal ectopic pregnancy with a heartbeat. At laparoscopy the left tube is swollen but intact and the right tube looks healthy.",
+   "task": "What is the recommended operation?",
+   "options": [
+    {
+     "t": "Left salpingectomy",
+     "role": "key",
+     "rows": [
+      39,
+      37
+     ]
+    },
+    {
+     "t": "Left salpingostomy",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      39
+     ],
+     "why": "This conserves the tube but risks persistent trophoblast; removal is recommended when the other tube is healthy."
+    },
+    {
+     "t": "Removal of both tubes",
+     "role": "do not",
+     "rows": [
+      39
+     ],
+     "why": "The right tube is healthy, and only the affected tube is removed."
+    },
+    {
+     "t": "Conversion to laparotomy",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "This may be necessary with rupture and hypovolaemic shock; she is stable and the tube is intact."
+    },
+    {
+     "t": "Washout, leaving the pregnancy in place",
+     "role": "do not",
+     "rows": [
+      37,
+      32
+     ],
+     "why": "A live, painful ectopic needs surgical treatment and does not meet the criteria for expectant management."
+    }
+   ],
+   "idea": "Salpingectomy is recommended for a tubal ectopic pregnancy when the other fallopian tube is healthy."
+  }
+ ]
+}

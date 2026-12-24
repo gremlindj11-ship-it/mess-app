@@ -1,0 +1,270 @@
+{
+ "topic": "Meniere's disease",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "men-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What else it could be",
+   "stem": "A 44-year-old woman has had five attacks of spinning in six months, each lasting about three hours. During attacks her left ear feels full, rings and hears less well. Between attacks she is well. She has no headaches or sensitivity to light. Audiometry shows a low-frequency sensorineural loss on the left.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Ménière's disease",
+     "role": "key",
+     "rows": [
+      6,
+      12
+     ]
+    },
+    {
+     "t": "Vestibular migraine",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This does not usually cause low-frequency hearing loss, and she has no migraine features."
+    },
+    {
+     "t": "Vestibular neuritis",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This causes a single episode lasting days, not repeated attacks lasting hours."
+    },
+    {
+     "t": "Labyrinthitis",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This is a single episode lasting days with hearing loss, not repeated attacks."
+    },
+    {
+     "t": "Stroke",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "She has repeated attacks with ear symptoms, and none of the warning signs of stroke."
+    }
+   ],
+   "idea": "Repeated spontaneous vertigo with changing hearing loss, tinnitus and fullness in one ear suggests Ménière's disease."
+  },
+  {
+   "id": "men-sba-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Proving it",
+   "stem": "A 39-year-old man has had several attacks of spontaneous vertigo lasting hours, with tinnitus and a blocked feeling in his right ear. He thinks his hearing dips during attacks. His ear drums and neurological examination are normal. A specialist suspects Ménière's disease.",
+   "task": "Which test result is needed for a definite diagnosis?",
+   "options": [
+    {
+     "t": "Sensorineural hearing loss on audiometry",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Raised inflammatory markers on blood tests",
+     "role": "do not",
+     "rows": [
+      12,
+      11
+     ],
+     "why": "Blood tests may be done, but the definite criteria rest on attacks and audiometry."
+    },
+    {
+     "t": "Restricted diffusion on brain MRI",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      28
+     ],
+     "why": "This would suggest a stroke, not Ménière's disease."
+    },
+    {
+     "t": "Conductive hearing loss on audiometry",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "The hearing loss needed for the diagnosis is sensorineural."
+    },
+    {
+     "t": "Bony erosion on CT of the ear",
+     "role": "do not",
+     "rows": [
+      12,
+      11
+     ],
+     "why": "This is not one of the criteria for Ménière's disease."
+    }
+   ],
+   "idea": "A definite diagnosis needs audiometry showing low- to mid-frequency sensorineural hearing loss in the affected ear."
+  },
+  {
+   "id": "men-sba-mri",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Proving it",
+   "stem": "A 52-year-old man has had tinnitus and mild unsteadiness for a year. Audiometry shows sensorineural hearing loss on the right only, and it has not varied on repeat tests. His ear drums are normal. A colleague has labelled this Ménière's disease.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Contrast MRI to look for an acoustic neuroma",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Repeat audiometry after a trial of betahistine",
+     "role": "do not",
+     "rows": [
+      14,
+      18
+     ],
+     "why": "Betahistine may prevent attacks, but asymmetric hearing needs imaging first."
+    },
+    {
+     "t": "Blood tests alone, with no imaging of any kind",
+     "role": "do not",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "Asymmetric hearing on one side needs contrast MRI."
+    },
+    {
+     "t": "Carotid ultrasound to look for narrowed arteries",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This does not show the inner ear canal, where an acoustic neuroma starts."
+    },
+    {
+     "t": "No further tests, as audiometry is already abnormal",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "One-sided hearing loss must not be put down to Ménière's disease without MRI."
+    }
+   ],
+   "idea": "One-sided symptoms with asymmetric hearing need contrast MRI to exclude an acoustic neuroma."
+  },
+  {
+   "id": "men-sba-gent",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treating and preventing attacks",
+   "stem": "A 48-year-old woman has frequent vertigo from Ménière's disease in her right ear despite betahistine. Her hearing in that ear is still good and she depends on it for her work as a musician. She and her specialist are choosing between injections through the eardrum.",
+   "task": "Why is a corticosteroid preferred to gentamicin for her?",
+   "options": [
+    {
+     "t": "Gentamicin is more likely to damage her hearing",
+     "role": "key",
+     "rows": [
+      23,
+      22
+     ]
+    },
+    {
+     "t": "Gentamicin is less effective at controlling vertigo",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Gentamicin controls vertigo better than a corticosteroid."
+    },
+    {
+     "t": "Corticosteroids are a cure for Ménière's disease",
+     "role": "do not",
+     "rows": [
+      2,
+      21
+     ],
+     "why": "There is no cure; injections aim to control symptoms."
+    },
+    {
+     "t": "Gentamicin cannot be given through the eardrum",
+     "role": "do not",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "It is given this way in resistant disease."
+    },
+    {
+     "t": "Corticosteroids work only if hearing is lost",
+     "role": "do not",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "Hearing level guides the choice, and corticosteroids are safer when hearing is good."
+    }
+   ],
+   "idea": "Gentamicin controls vertigo better but carries a higher risk of hearing loss, so it is kept for when that risk is acceptable."
+  },
+  {
+   "id": "men-sba-short",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating and preventing attacks",
+   "stem": "A 57-year-old man with Ménière's disease has taken prochlorperazine every day for four months since a bad attack. He has had no vertigo since, but he feels unsteady when walking. His neurological examination is normal and he has no signs of parkinsonism.",
+   "task": "What is the most appropriate change to his treatment?",
+   "options": [
+    {
+     "t": "Stop prochlorperazine and offer vestibular rehabilitation",
+     "role": "key",
+     "rows": [
+      17,
+      25
+     ]
+    },
+    {
+     "t": "Continue prochlorperazine and review again in six months",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Long use can delay the brain's compensation after an attack."
+    },
+    {
+     "t": "Replace prochlorperazine with a daily sedating antihistamine",
+     "role": "do not",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "This is also a vestibular suppressant, suited to attacks and not long use."
+    },
+    {
+     "t": "Stop prochlorperazine and arrange gentamicin injections",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "These are for resistant vertigo; his attacks have stopped."
+    },
+    {
+     "t": "Continue prochlorperazine and arrange inner ear surgery",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      17
+     ],
+     "why": "Surgery is rarely offered, for symptoms that are hard to manage."
+    }
+   ],
+   "idea": "Vestibular suppressants should not be continued for long, because they can delay the brain's compensation."
+  }
+ ]
+}
