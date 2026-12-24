@@ -1,0 +1,278 @@
+{
+ "topic": "Osteomalacia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "om-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Pain, weakness and fractures",
+   "stem": "A 46-year-old woman who covers fully outdoors has had aching in her ribs, pelvis and thighs for eight months and finds stairs hard. Calcium is 2.10 mmol/L, phosphate 0.70 mmol/L, alkaline phosphatase 310 U/L and ESR 9 mm/h. Creatine kinase is normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Osteomalacia",
+     "role": "key",
+     "rows": [
+      10,
+      11,
+      6,
+      7
+     ]
+    },
+    {
+     "t": "Polymyalgia rheumatica",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      6
+     ],
+     "why": "The pain can look similar, but low calcium and phosphate with a high alkaline phosphatase point to bone that does not mineralise."
+    },
+    {
+     "t": "Osteoporosis",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      11,
+      6
+     ],
+     "why": "Both cause fractures, but eight months of aching with weak muscles and these bloods fits a mineralisation defect."
+    },
+    {
+     "t": "Axial spondyloarthritis",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Generalised pain with weakness, high alkaline phosphatase and low phosphate goes against it."
+    },
+    {
+     "t": "Inflammatory myopathy",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      6
+     ],
+     "why": "This also causes weakness, but her creatine kinase is normal and her bone profile is not."
+    }
+   ],
+   "idea": "Bone pain and weak muscles with low calcium and phosphate and raised alkaline phosphatase suggest osteomalacia."
+  },
+  {
+   "id": "om-sba-denosumab",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Replace, treat the cause, prevent",
+   "stem": "A 79-year-old woman with a hip fracture is due to start denosumab. She rarely leaves her flat. Adjusted calcium is 2.02 mmol/L, vitamin D is 11 nmol/L and PTH is raised. Kidney function is normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Correct the deficiency first",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Give denosumab today",
+     "role": "do not",
+     "rows": [
+      24,
+      18
+     ],
+     "why": "Her calcium is low, and denosumab could harm bone that is not mineralised."
+    },
+    {
+     "t": "Give zoledronate instead",
+     "role": "do not",
+     "rows": [
+      25,
+      18
+     ],
+     "why": "This is also a parenteral antiresorptive, so the deficiency must be treated first."
+    },
+    {
+     "t": "Refer for parathyroidectomy",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Her raised PTH is secondary to vitamin D deficiency."
+    },
+    {
+     "t": "Request bone densitometry",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Densitometry looks similar in osteomalacia and osteoporosis and would not correct her calcium."
+    }
+   ],
+   "idea": "Hypocalcaemia due to vitamin D deficiency must be treated with vitamin D before denosumab."
+  },
+  {
+   "id": "om-sba-xray",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Bloods first, then X-ray",
+   "stem": "A 63-year-old man with long-standing coeliac disease has groin pain and a waddling gait. Alkaline phosphatase is raised and vitamin D is very low. X-ray shows a short lucent line across the medial cortex of the left femur, and a matching line on the right.",
+   "task": "What do the lines most likely represent?",
+   "options": [
+    {
+     "t": "Looser's zones",
+     "role": "key",
+     "rows": [
+      15,
+      8
+     ]
+    },
+    {
+     "t": "Bone metastases",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      6
+     ],
+     "why": "Metastases can raise alkaline phosphatase, but matching linear cortical lines with a very low vitamin D point elsewhere."
+    },
+    {
+     "t": "Osteoporotic fractures",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "Osteoporosis can look like early disease, but these linear cortical lines at a typical site are characteristic."
+    },
+    {
+     "t": "Sacroiliitis",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This affects the sacroiliac joints, not the femoral cortex."
+    },
+    {
+     "t": "Growth plate widening",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This is a finding in children with rickets, whose growth plates are still open."
+    }
+   ],
+   "idea": "Linear cortical lucencies on the medial femur are characteristic of advanced osteomalacia."
+  },
+  {
+   "id": "om-sba-bloods",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Bloods first, then X-ray",
+   "stem": "A 38-year-old man who takes long-term phenytoin has had widespread bone pain and tiredness for six months. Examination shows proximal weakness with normal reflexes and sensation.",
+   "task": "Which set of tests is most appropriate first?",
+   "options": [
+    {
+     "t": "Bone profile, vitamin D and PTH",
+     "role": "key",
+     "rows": [
+      14,
+      8
+     ]
+    },
+    {
+     "t": "Bone densitometry",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Low values would not separate osteomalacia from osteoporosis."
+    },
+    {
+     "t": "Iliac crest bone biopsy",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is the gold standard, but it is not routinely available and is not a first test."
+    },
+    {
+     "t": "MRI of the sacroiliac joints",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "His pain is generalised with muscle weakness, which goes against spondyloarthritis."
+    },
+    {
+     "t": "Serum FGF23",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      14
+     ],
+     "why": "This is for unexplained low phosphate, after the first blood results."
+    }
+   ],
+   "idea": "Calcium, phosphate, alkaline phosphatase, vitamin D and PTH are essential in suspected osteomalacia."
+  },
+  {
+   "id": "om-sba-treat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Replace, treat the cause, prevent",
+   "stem": "A 55-year-old woman has osteomalacia. Vitamin D is 9 nmol/L and calcium is slightly low. She also has new diarrhoea, weight loss and a positive tissue transglutaminase antibody.",
+   "task": "Which plan is most appropriate?",
+   "options": [
+    {
+     "t": "Give supplements, and treat her bowel disease",
+     "role": "key",
+     "rows": [
+      22,
+      23,
+      8
+     ]
+    },
+    {
+     "t": "Start alendronate, and review in a year",
+     "role": "do not",
+     "rows": [
+      18,
+      25
+     ],
+     "why": "Antiresorptive drugs can seriously harm bone in osteomalacia."
+    },
+    {
+     "t": "Advise more sunlight, with no supplements",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "She has a severe deficiency and probable malabsorption, so sunlight alone is not enough."
+    },
+    {
+     "t": "Give phosphate tablets, and look for a tumour",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      4
+     ],
+     "why": "A tumour is a rare cause; hers is explained by vitamin D deficiency."
+    },
+    {
+     "t": "Start prednisolone for polymyalgia rheumatica",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      26
+     ],
+     "why": "Pain can look similar, but the diagnosis is made, and corticosteroids can worsen it."
+    }
+   ],
+   "idea": "Treatment replaces vitamin D and calcium, and treats any condition that is the cause."
+  }
+ ]
+}

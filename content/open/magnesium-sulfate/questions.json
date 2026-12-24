@@ -1,0 +1,217 @@
+{
+ "topic": "Magnesium sulfate",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mag-sba-toxicity",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and toxicity",
+   "stem": "A 29-year-old woman with severe pre-eclampsia is having a magnesium sulfate infusion. She has passed very little urine for four hours. Her patellar reflexes are now absent, she is drowsy and her breathing is slow and shallow. The infusion is stopped and her airway is supported.",
+   "task": "Which drug should she be given?",
+   "options": [
+    {
+     "t": "Calcium gluconate",
+     "role": "key",
+     "rows": [
+      16,
+      14
+     ]
+    },
+    {
+     "t": "Diazepam",
+     "role": "do not",
+     "rows": [
+      3,
+      14
+     ],
+     "why": "This is a less effective way to prevent seizures; slow breathing with absent reflexes suggests magnesium toxicity."
+    },
+    {
+     "t": "Phenytoin",
+     "role": "do not",
+     "rows": [
+      3,
+      14
+     ],
+     "why": "This is a less effective way to prevent seizures and does not reverse magnesium."
+    },
+    {
+     "t": "Potassium chloride",
+     "role": "do not",
+     "rows": [
+      11,
+      16
+     ],
+     "why": "Replacing potassium matters when magnesium is low, not when it is high."
+    },
+    {
+     "t": "Salbutamol",
+     "role": "do not",
+     "rows": [
+      7,
+      14
+     ],
+     "why": "Her slow breathing comes from respiratory depression, not narrowed airways."
+    }
+   ],
+   "idea": "Calcium gluconate can be given as the antidote to magnesium toxicity."
+  },
+  {
+   "id": "mag-sba-reflex",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Monitoring and toxicity",
+   "stem": "A 33-year-old woman with severe pre-eclampsia starts a magnesium sulfate infusion. Her kidney function is normal. The midwife asks which bedside sign is likely to be the earliest clue to a dangerously high magnesium level.",
+   "task": "Which sign should the midwife look for?",
+   "options": [
+    {
+     "t": "Loss of the patellar reflex",
+     "role": "key",
+     "rows": [
+      14,
+      15
+     ]
+    },
+    {
+     "t": "Slow, shallow breathing",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Respiratory depression tends to come at a higher level than loss of the reflex."
+    },
+    {
+     "t": "Flushing of the skin",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is a mild effect that may occur at treatment levels."
+    },
+    {
+     "t": "Nausea and vomiting",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "These are mild effects that may occur at treatment levels."
+    },
+    {
+     "t": "Carpopedal spasm",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This would suggest low calcium, as can happen when magnesium is low."
+    }
+   ],
+   "idea": "Loss of the patellar reflex may be seen at a lower magnesium level than respiratory depression."
+  },
+  {
+   "id": "mag-sba-torsades",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 66-year-old woman taking a QT-prolonging antibiotic has repeated short collapses. The monitor shows polymorphic ventricular tachycardia with QRS complexes that twist around the baseline. She has a pulse and is alert between episodes. Her serum magnesium is normal.",
+   "task": "Which treatment should she have first?",
+   "options": [
+    {
+     "t": "Intravenous magnesium",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Oral magnesium",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      9
+     ],
+     "why": "Oral replacement suits less severe deficiency; this rhythm needs intravenous treatment."
+    },
+    {
+     "t": "Magnesium only if the level falls",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Magnesium is first line for torsades de pointes whatever the serum level."
+    },
+    {
+     "t": "Intravenous calcium gluconate",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This is the antidote to magnesium toxicity, not a treatment for torsades de pointes."
+    },
+    {
+     "t": "Intravenous phenytoin",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      9
+     ],
+     "why": "This is an anticonvulsant; magnesium is first line for this rhythm."
+    }
+   ],
+   "idea": "Intravenous magnesium is first-line treatment for torsades de pointes, regardless of the serum magnesium level."
+  },
+  {
+   "id": "mag-sba-refractory",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Low magnesium and other salts",
+   "stem": "A 71-year-old man takes furosemide and omeprazole. His potassium is 2.8 mmol/L and stays low after two days of careful potassium replacement. His kidney function is normal, and he has no vomiting or diarrhoea.",
+   "task": "What best explains his persistent low potassium?",
+   "options": [
+    {
+     "t": "Low magnesium is keeping up renal potassium loss",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "High magnesium is keeping up renal potassium loss",
+     "role": "do not",
+     "rows": [
+      11,
+      18
+     ],
+     "why": "Low magnesium does this; high magnesium is usually due to treatment or reduced kidney function."
+    },
+    {
+     "t": "Low calcium is moving potassium into the cells",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Calcium may also be low when magnesium is low, but the potassium is being lost through the kidney."
+    },
+    {
+     "t": "Low magnesium is moving potassium into the cells",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "The right ion, but low magnesium makes the kidney lose potassium."
+    },
+    {
+     "t": "High calcium is blocking potassium absorption",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Low magnesium lowers calcium, and the problem is loss through the kidney."
+    }
+   ],
+   "idea": "When magnesium is low the kidney keeps losing potassium, so hypokalaemia often does not correct until magnesium is replaced."
+  }
+ ]
+}

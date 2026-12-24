@@ -1,0 +1,283 @@
+{
+ "topic": "COVID-19",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "covid-sba-dex",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Severe disease in hospital",
+   "stem": "A 68-year-old man is admitted with COVID-19 confirmed by swab. He has had eight days of cough and fever and is now breathless. His respiratory rate is 26/min and oxygen saturation is 88% on air. Chest X-ray shows bilateral patchy shadowing. Oxygen is started and his saturation rises to 94%.",
+   "task": "Which medicine should be started now?",
+   "options": [
+    {
+     "t": "Dexamethasone",
+     "role": "key",
+     "rows": [
+      20,
+      22
+     ]
+    },
+    {
+     "t": "Molnupiravir",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      20
+     ],
+     "why": "This oral antiviral is for people at highest risk, before they are seriously ill."
+    },
+    {
+     "t": "Tocilizumab alone",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "This is for progressive disease with raised inflammatory markers; the first drug once oxygen is needed is dexamethasone."
+    },
+    {
+     "t": "Amoxicillin",
+     "role": "do not",
+     "rows": [
+      5,
+      6,
+      20
+     ],
+     "why": "The lung damage here is viral and inflammatory, and nothing points to a bacterial infection."
+    },
+    {
+     "t": "Nirmatrelvir with ritonavir",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      25
+     ],
+     "why": "This is first line in the early viral phase; he is now in the later phase and needs oxygen."
+    }
+   ],
+   "idea": "Dexamethasone is strongly recommended for patients with COVID-19 who have hypoxaemia and need oxygen."
+  },
+  {
+   "id": "covid-sba-antiviral",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Early treatment",
+   "stem": "A 54-year-old woman having chemotherapy for lymphoma has had a sore throat, cough and fever since yesterday. A lateral flow test is positive for COVID-19. Her oxygen saturation is 98% on air and her chest is clear. She takes no other regular medicines, and her kidney and liver function are normal.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Nirmatrelvir with ritonavir",
+     "role": "key",
+     "rows": [
+      15,
+      16,
+      7
+     ]
+    },
+    {
+     "t": "Dexamethasone",
+     "role": "do not",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "Steroids do not help early disease and were linked to more deaths in patients not needing oxygen."
+    },
+    {
+     "t": "Rest, fluids and paracetamol alone",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      7
+     ],
+     "why": "This suits most people, but her cancer treatment puts her at highest risk."
+    },
+    {
+     "t": "Tocilizumab",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      15
+     ],
+     "why": "This is for hospitalised adults with severe, progressive disease."
+    },
+    {
+     "t": "COVID-19 vaccine",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      15
+     ],
+     "why": "Vaccination helps to prevent serious illness; it does not treat a current infection."
+    }
+   ],
+   "idea": "In early COVID-19 in people at highest risk, first-line antiviral treatment is nirmatrelvir with ritonavir."
+  },
+  {
+   "id": "covid-sba-interaction",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Early treatment",
+   "stem": "A 47-year-old man with a kidney transplant has mild COVID-19 symptoms that began this morning and a positive lateral flow test. He takes tacrolimus and mycophenolate. His oxygen saturation is 97% on air. The transplant team wants to avoid nirmatrelvir with ritonavir.",
+   "task": "What best explains their concern?",
+   "options": [
+    {
+     "t": "Ritonavir raises levels of his anti-rejection medicine",
+     "role": "key",
+     "rows": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "Ritonavir reactivates latent viruses in transplant patients",
+     "role": "do not",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "Its role is to slow the breakdown of nirmatrelvir by liver enzymes; the known problem is interactions."
+    },
+    {
+     "t": "Nirmatrelvir only works once oxygen is needed",
+     "role": "do not",
+     "rows": [
+      15,
+      25
+     ],
+     "why": "It is an early treatment that targets the viral phase."
+    },
+    {
+     "t": "Nirmatrelvir suppresses the immune system further",
+     "role": "do not",
+     "rows": [
+      18,
+      24
+     ],
+     "why": "It blocks the virus's main protease; drugs such as tocilizumab act on inflammation."
+    },
+    {
+     "t": "Ritonavir cannot be given to people at highest risk",
+     "role": "do not",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "People at highest risk are the group these antivirals are for; interactions are the limit."
+    }
+   ],
+   "idea": "Ritonavir inhibits liver enzymes, so it can interact with anti-rejection medicines in particular."
+  },
+  {
+   "id": "covid-sba-toci",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Severe disease in hospital",
+   "stem": "A 59-year-old woman has been in hospital with COVID-19 for three days. She is taking dexamethasone and is on high-flow oxygen. Her oxygen needs have doubled since yesterday. C-reactive protein is 168 mg/L. CT pulmonary angiography shows bilateral changes and no embolism, and blood cultures are negative.",
+   "task": "Which treatment is most appropriate to add?",
+   "options": [
+    {
+     "t": "Tocilizumab",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Molnupiravir",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      25
+     ],
+     "why": "This targets the viral phase, before people are seriously ill."
+    },
+    {
+     "t": "Nirmatrelvir with ritonavir",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      25
+     ],
+     "why": "This is first line in early disease; she is in the inflammatory phase."
+    },
+    {
+     "t": "COVID-19 vaccine",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      23
+     ],
+     "why": "The vaccine helps to prevent serious illness and does not treat it."
+    },
+    {
+     "t": "Remdesivir as an outpatient course",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      23
+     ],
+     "why": "This is an option for early disease in high-risk outpatients when interactions are a problem."
+    }
+   ],
+   "idea": "Tocilizumab is recommended for hospitalised adults with progressive severe COVID-19 and raised markers of systemic inflammation."
+  },
+  {
+   "id": "covid-sba-pe",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can follow",
+   "stem": "A 61-year-old man in hospital with COVID-19 is improving on dexamethasone and low-flow oxygen. On day six he has sudden right-sided chest pain on breathing in. His pulse is 122/min and oxygen saturation falls from 95% to 86%. His temperature is normal, and a repeat chest X-ray is unchanged. His right calf is swollen.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Pulmonary embolism",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Acute respiratory distress syndrome",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "This would bring worsening changes in both lungs, but his X-ray is unchanged."
+    },
+    {
+     "t": "Drug interaction with an antiviral",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      26
+     ],
+     "why": "He is taking dexamethasone and no antiviral; interactions do not cause sudden chest pain and a swollen calf."
+    },
+    {
+     "t": "Long COVID",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "This causes lasting tiredness, breathlessness and aches, not sudden collapse in oxygen level."
+    },
+    {
+     "t": "Worsening viral pneumonia",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      26
+     ],
+     "why": "This would be expected to bring new shadowing and a gradual change."
+    }
+   ],
+   "idea": "In COVID-19, a prothrombotic state raises the risk of venous thromboembolism."
+  }
+ ]
+}

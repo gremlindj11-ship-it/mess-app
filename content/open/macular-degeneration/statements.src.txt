@@ -1,0 +1,36 @@
+# Macular degeneration: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-age-related-macular-degeneration-amd, nhs-amd-symptoms, nhs-amd-diagnosis, nhs-amd-treatment, nhs-amd-living, nhs-cataracts, pmc9595233, pmc12026614.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | always | core | nhs-amd-symptoms | b1 | Age-related macular degeneration | affects | the middle part of vision, not the edges.
+1p | pathophysiology | always | core | pmc12026614 | b5.s2 | Advanced age-related macular degeneration | is classified as | wet (exudative) or dry.
+2 | risk factors | may | core | nhs-age-related-macular-degeneration-amd | b4.s1-s2 | Age-related macular degeneration | has been linked to | ageing, smoking, high blood pressure, being overweight and a family history; the exact cause is unknown.
+2p | mechanism | always | extension | pmc12026614 | b6.s2+b6.s4 | Smoking, a risk factor for age-related macular degeneration, | increases | oxidative stress in the retina.
+3 | pathophysiology | always | core | pmc12026614 | b2.s1+b2.s3 | Age-related macular degeneration | is characterised by | drusen in the macula, which are yellow extracellular deposits rich in lipoproteins.
+3p | clinical features | usually | core | pmc9595233 | b23.s2 | Early age-related macular degeneration | is typically | asymptomatic.
+18 | mechanism | always | core | pmc12026614 | b4.s1-s2 | Cones | are concentrated in | the fovea and give the sharpest vision, so their damage in age-related macular degeneration causes significant visual impairment.
+4 | pathophysiology | always | core | pmc9595233 | b32.s1 | Wet age-related macular degeneration | is characterised by | choroidal neovascularisation, in which new vessels leak into the retina and cause distortion and fast loss of vision.
+5 | clinical features | may | core | nhs-amd-symptoms | b4+b5+b6 | Age-related macular degeneration | can make | reading, driving and recognising faces difficult, and straight lines can look wavy or crooked.
+5p | clinical features | never | core | nhs-amd-symptoms | b10 | Age-related macular degeneration | is | not painful and does not change the appearance of the eyes.
+5p | clinical features | sometimes | core | nhs-amd-symptoms | b11 | Age-related macular degeneration | is sometimes found | at a routine eye test before symptoms.
+6 | clinical features | usually | core | pmc12026614 | b5.s5-s6 | Dry age-related macular degeneration | involves | atrophy of the retinal pigment epithelium and photoreceptors, with slow, gradual vision loss; it accounts for most cases.
+6 | clinical features | usually | core | pmc9595233 | b31.s11 | Wet age-related macular degeneration | causes | an abrupt loss of vision.
+6p | complications | may | core | pmc9595233 | b31.s4-s5 | Dry age-related macular degeneration | may progress to | wet disease when new vessels develop, causing bleeding, leakage, distortion and central vision loss.
+7 | clinical features | should | core | nhs-amd-symptoms | b15.h+b15+b16+b18 | Sudden worsening of vision, or a dark curtain or shadow across it, | needs | an urgent appointment, because it can signal an eye problem that needs treatment straight away.
+8 | investigations | always | core | pmc9595233 | b33.s1 | Optical coherence tomography | is currently | the gold standard for detecting choroidal neovascularisation and exudation.
+8 | investigations | always | core | nhs-amd-diagnosis | b2+b7 | In suspected age-related macular degeneration, an optometrist | examines | the back of the eye, and a scan of the back of the eye may follow.
+9 | management | should | core | nhs-amd-diagnosis | b5.h+b5+b6 | A person referred to a specialist for suspected age-related macular degeneration | should be referred | within 1 week.
+10 | management | may | core | nhs-amd-treatment | b4+b5+b6 | Treatments for wet age-related macular degeneration | include | anti-VEGF injections into the eye and light treatment to destroy the abnormal vessels.
+10p | management | may | core | pmc9595233 | b37.s8 | In wet age-related macular degeneration, delayed treatment and poor adherence | can lead to | worse results.
+10 | mechanism | always | core | pmc12026614 | b43.s5 | Injections that neutralise vascular endothelial growth factor in age-related macular degeneration | stop | it binding to its receptor, which would otherwise trigger vessel growth.
+11 | management | never | core | nhs-amd-treatment | b7 | Dry age-related macular degeneration | has | no treatment at present, but support includes help with low vision and lifestyle changes.
+11 | management | should | core | nhs-amd-living | b1+b4+b5 | For a person with age-related macular degeneration who has difficulty with daily activities, a low-vision clinic | can offer | devices such as magnifying lenses and advice on brighter lighting.
+12 | management | should | core | nhs-amd-living | b10+b11+b12+b13+b14+b15 | People with age-related macular degeneration | are advised to | stop smoking, eat a balanced diet, exercise regularly and lose weight if overweight.
+12 | cautions | should | core | nhs-amd-living | b16+b17.s1-s2 | Some supplements | might help | stop age-related macular degeneration getting worse, but they are not suitable for everyone and should be discussed with a GP or specialist first.
+13 | monitoring | should | core | nhs-amd-living | b24+b25 | People with age-related macular degeneration whose vision gets worse | should contact | their specialist as soon as possible, ideally the same day.
+14 | complications | may | core | pmc9595233 | b33.s6 | Untreated wet age-related macular degeneration | may lead to | subretinal fibrosis and scarring.
+14 | prognosis | never | core | nhs-age-related-macular-degeneration-amd | b1.s1+b2 | Age-related macular degeneration | does not cause | total blindness.
+16 | clinical features | may | core | nhs-amd-symptoms | b5+b9 | Age-related macular degeneration | can cause | hallucinations of things that are not there.
+17 | cautions | must | core | nhs-amd-living | b19.s1+b20+b21+b22 | People with age-related macular degeneration | must tell | the DVLA if it affects both eyes, or one eye when remaining vision is below the driving standard.
+15 | differential | usually | core | nhs-cataracts | b1.s1+b3+b5+b11+b12 | Cataracts | make | the lens cloudy, with blurred vision that usually develops slowly, haloes and faded colours.
+19 | risk factors | most | extension | pmc9595233 | b11.s1 | Age-related macular degeneration | is most common in | non-Hispanic White European populations. | @global

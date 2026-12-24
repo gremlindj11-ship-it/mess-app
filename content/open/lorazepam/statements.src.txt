@@ -1,0 +1,26 @@
+# Lorazepam: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-lorazepam-about, pmc12898709, pmc9491413, pmc10805424, mhra-benzodiazepines-opioids, pmc8133860.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | mechanism | always | core | nhs-lorazepam-about | b5+b6 | Lorazepam, a benzodiazepine, | works by | increasing the effect of a calming chemical in the brain, which can make people feel more relaxed or sleepy.
+1 | mechanism | always | core | pmc12898709 | b8.s1-s3 | Benzodiazepines | bind | a regulatory site on the GABA A receptor, separate from the GABA site, and make the chloride channel more likely to open in response to GABA.
+2 | indications | always | core | nhs-lorazepam-about | b2+b3+b4 | Lorazepam | can be used | as a short-term treatment for severe anxiety or for insomnia caused by anxiety, and as a sedative before medical treatment or surgery.
+3 | indications | always | core | pmc9491413 | b1.s6+b1.s8 | Benzodiazepines | are | the initial treatment for status epilepticus, and should be given fast and at an adequate dose.
+3p | management | always | extension | pmc9491413 | b112 | In people who persist with seizures in status epilepticus, a second-line intravenous antiseizure medicine | is recommended, and | the choices are levetiracetam, valproic acid, and fosphenytoin or phenytoin.
+4,15 | cautions | may | core | pmc10805424 | b48.s9-s11 | Lorazepam and oxazepam | may be preferred in | patients with liver disease, because they are mainly glucuronidated, which liver disease affects minimally.
+4p,15p | mechanism | always | core | pmc10805424 | b48.s7-s8 | Chlordiazepoxide and diazepam | are | first oxidised by cytochrome P450, which produces active metabolites that can prolong their action and increase the risk of sedation.
+5 | side effects | may | core | nhs-lorazepam-about | b31+b32+b33+b34+b35+b36+b37+b38 | Common side effects of lorazepam | include | sleepiness, dizziness, headache, feeling anxious, irritable or low, shaking or muscle weakness, feeling cold, and memory problems.
+6 | side effects | rarely | core | nhs-lorazepam-about | b42+b43+b44+b45+b46+b47 | Possible serious side effects of lorazepam, most of them rare, | include | anaphylaxis, slow or shallow breathing, blood dyscrasia, and mental health problems such as hallucinations, delusions, low mood or thoughts of suicide.
+7p | side effects | always | core | pmc12898709 | b76.s1 | Use of benzodiazepines | is associated with | an increased risk of falls, particularly in older adults.
+7p,14 | side effects | may | core | pmc12898709 | b78 | Benzodiazepines | have been associated with | paradoxical behaviour: more anxiety, excitement, agitation, impulsivity, hostility and aggression.
+8 | cautions | may | core | nhs-lorazepam-about | b54+b56+b57+b58+b59+b60+b61 | Lorazepam | may not be suitable for | people with sleep apnoea or breathing problems, myasthenia gravis, mobility problems or a risk of falls, kidney or liver problems, past addiction, or past depression or thoughts of self-harm.
+8p | cautions | usually | core | nhs-lorazepam-about | b67 | Lorazepam | is not usually used | during pregnancy.
+9p | interactions | always | core | mhra-benzodiazepines-opioids | b1+b2 | Benzodiazepines and opioids | have | additive effects on the central nervous system that raise the risk of sedation, respiratory depression, coma and death, so they should only be prescribed together if there is no alternative.
+9p | monitoring | must | core | mhra-benzodiazepines-opioids | b3 | If a benzodiazepine and an opioid are prescribed together, | use | the lowest doses for the shortest time and monitor carefully for signs of respiratory depression.
+9p | interactions | do not | core | nhs-lorazepam-about | b78 | People taking lorazepam | should not drink | alcohol, which can increase its effects, cause breathing problems and make it very difficult to wake up.
+10p | clinical features | may | core | pmc12898709 | b83.s1-s2 | Benzodiazepine intoxication | can cause | slurred speech, incoordination, unsteady gait, nystagmus, impaired attention and memory, and stupor or coma.
+10p | management | always | core | pmc12898709 | b50.s1-s2 | Benzodiazepine overdose | may cause | respiratory depression and coma, and flumazenil is the antagonist.
+10p | cautions | may | core | pmc8133860 | b51.s4 | In overdose of several medicines, flumazenil | may provoke | seizures without recovery from coma, for example when an antipsychotic was also taken.
+11 | side effects | may | core | pmc12898709 | b50.s3+b50.s5 | Continued use of benzodiazepines | leads to | tolerance, and they can cause psychological and physical dependence even at low doses.
+12p | cautions | do not | core | nhs-lorazepam-about | b26+b27.s1 | Lorazepam | should not be stopped | suddenly, because this can cause withdrawal symptoms such as confusion or seizures; the dose is reduced gradually.
+13 | differential | often | core | pmc12898709 | b50.s5-s6 | Benzodiazepine withdrawal symptoms, such as anxiety, insomnia, tremor and palpitations, | are often difficult to distinguish from | a relapse of the original anxiety.

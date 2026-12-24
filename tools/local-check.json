@@ -1,0 +1,40 @@
+{
+ "about": "Which open models read which folders (folder:rows) in the local-check trial (.github/workflows/local-check.yml).",
+ "jobs": [
+  {
+   "name": "qwen3.6-35b-a3b-m1",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "sickle-cell-disease:20,21,22,23,25,26,27 urinary-tract-infection:23,26,27,28 diverticulitis:32,33,34,35 sepsis:57,58,59 parkinsons-disease:35 septic-arthritis:32",
+   "batch": "5"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-m2",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "chronic-kidney-disease:40,41,42,43,44,45 schizophrenia:37,39,40,41,42 tonsillitis:34,35,36,37 pericarditis:42,43,44 hypothyroidism:21,23 bronchiolitis:33",
+   "batch": "5"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-m3",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "acute-kidney-injury:38,43,44,46,48 inflammatory-bowel-disease:35,36,37,38,40 bipolar-disorder:39,40,42,43 depression:38,40,41 abdominal-aortic-aneurysm:37,38 giant-cell-arteritis:36 atrial-flutter:41",
+   "batch": "5"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-m4",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "asthma:43,44,45,47,48 atrial-fibrillation:27,28,34,36,37 chlamydia:37,38,39,40 cataracts:34,35,36 gonorrhoea:34,35 pleural-effusion:58,59",
+   "batch": "5"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-m5",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "mitral-regurgitation:32,33,34,35,36,37 peptic-ulcer:33,34,35,36,37 angina:42,44,45 haemorrhoids:30,31 peripheral-arterial-disease:38,41",
+   "batch": "5"
+  }
+ ]
+}

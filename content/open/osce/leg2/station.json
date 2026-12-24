@@ -1,0 +1,311 @@
+{
+ "writer": "claude",
+ "id": "leg2",
+ "title": "Painful leg",
+ "n": 2,
+ "who": {
+  "sprite": "mo",
+  "name": "Mo Hassan",
+  "dob": "14 March 1965",
+  "age": 61,
+  "job": "hospital porter"
+ },
+ "door": "You are a foundation doctor in an urgent GP clinic. Mo Hassan, 61, has come in with a painful left leg.",
+ "first": "My left leg's really sore and it's swollen up.",
+ "hold": "Don't mention the shivering or the scrape unless they ask about fever, feeling unwell, or an injury.",
+ "hx": [
+  [
+   "The leg",
+   [
+    [
+     "site",
+     "Where is it?",
+     "The front of my left shin, and now it's going round towards the calf."
+    ],
+    [
+     "when",
+     "When did it start?",
+     "Three days ago. It was a small sore patch and it has spread since."
+    ],
+    [
+     "char",
+     "What is it like?",
+     "Sore and burning. It hurts to touch."
+    ],
+    [
+     "score",
+     "How bad is it?",
+     "6 out of 10."
+    ],
+    [
+     "mod",
+     "Better or worse with anything?",
+     "Worse if I touch it or stand for long. A bit better with my leg up."
+    ],
+    [
+     "swell",
+     "Swelling?",
+     "Yes, the left shin and ankle. The right leg is normal."
+    ],
+    [
+     "skin",
+     "Colour, heat, broken skin?",
+     "It's red, hot and shiny, with one small blister. The red patch has spread about a hand's width since yesterday.",
+     "Painful, hot, swollen skin that may blister is typical of cellulitis. Redness is harder to see on brown or black skin.",
+     "cellulitis 4"
+    ],
+    [
+     "inj",
+     "Any injury?",
+     "I scraped my shin on a trolley five days ago. It bled a bit. I washed it but didn't cover it.",
+     "Bacteria can get in through broken skin.",
+     "cellulitis 16"
+    ],
+    [
+     "toes",
+     "Skin between your toes?",
+     "It's been cracked and itchy for months.",
+     "Cracked skin can let bacteria in, and the break can be very small.",
+     "cellulitis 16"
+    ],
+    [
+     "nerve",
+     "Numbness, or pain far worse than it looks?",
+     "No numbness. It hurts about as much as you would expect.",
+     "Pain far worse than the skin looks can mean a deeper, faster infection.",
+     "necrotising-fasciitis 11; necrotising-fasciitis 3"
+    ]
+   ]
+  ],
+  [
+   "Feeling unwell",
+   [
+    [
+     "fever",
+     "Fever or shivering?",
+     "Yes, since last night. I was shaking under two blankets for about twenty minutes. My thermometer said 38.6.",
+     "Feeling hot, cold or shivery with cellulitis needs 999 or A&E.",
+     "cellulitis 14"
+    ],
+    [
+     "gen",
+     "How are you in yourself?",
+     "Tired and achy, and I'm off my food. I've been drinking water."
+    ],
+    [
+     "conf",
+     "Confused, dizzy or faint?",
+     "A bit dizzy when I stand up. Not confused, and I haven't fainted.",
+     "Dizziness, confusion or fast breathing with cellulitis are emergency signs.",
+     "cellulitis 14"
+    ],
+    [
+     "palp",
+     "Heart racing?",
+     "Yes, when I was shivering."
+    ],
+    [
+     "node",
+     "Any lumps?",
+     "A tender lump in my left groin since yesterday."
+    ]
+   ]
+  ],
+  [
+   "Breathing, chest and clot risks",
+   [
+    [
+     "sob",
+     "Any breathlessness?",
+     "No.",
+     "A clot in the leg can look like cellulitis, so ask about the lungs too.",
+     "deep-vein-thrombosis 9"
+    ],
+    [
+     "cp",
+     "Chest pain, or coughing blood?",
+     "No, neither."
+    ],
+    [
+     "prev",
+     "Had a clot before?",
+     "No, never.",
+     "A previous DVT would make a clot more likely.",
+     "deep-vein-thrombosis 12"
+    ],
+    [
+     "immob",
+     "Surgery, bed rest, long journeys?",
+     "None. I've been at work."
+    ],
+    [
+     "ca",
+     "Any cancer?",
+     "No."
+    ]
+   ]
+  ],
+  [
+   "Past medical history",
+   [
+    [
+     "had",
+     "Had this before?",
+     "Yes, a skin infection in the same leg four years ago. A week of tablets cleared it."
+    ],
+    [
+     "dm",
+     "Diabetes?",
+     "Yes, type 2 for six years. My last blood test was \"a bit high\".",
+     "Diabetes makes cellulitis more likely.",
+     "cellulitis 17"
+    ],
+    [
+     "pmh",
+     "Anything else?",
+     "High blood pressure. No heart, kidney or circulation problems."
+    ]
+   ]
+  ],
+  [
+   "Medicines and allergies",
+   [
+    [
+     "dh",
+     "Regular medicines?",
+     "Metformin 500 mg twice a day and amlodipine 5 mg once a day. No steroids."
+    ],
+    [
+     "otc",
+     "Anything over the counter?",
+     "Paracetamol, two 500 mg tablets, last taken this morning."
+    ],
+    [
+     "all",
+     "Allergies? What happened?",
+     "Penicillin. I had an itchy rash all over as a child. No swelling and no trouble breathing.",
+     "A penicillin allergy can rule out some antibiotics, so find out exactly what happened.",
+     "flucloxacillin 22; amoxicillin 9"
+    ]
+   ]
+  ],
+  [
+   "Family history",
+   [
+    [
+     "fh",
+     "Anything in the family?",
+     "My mum had type 2 diabetes. Nobody has had clots."
+    ]
+   ]
+  ],
+  [
+   "Social history",
+   [
+    [
+     "smoke",
+     "Smoking?",
+     "I stopped at 45. Before that it was 10 a day from the age of 18."
+    ],
+    [
+     "etoh",
+     "Alcohol and drugs?",
+     "About four pints a week. I've never injected drugs."
+    ],
+    [
+     "home",
+     "Home and work?",
+     "I live alone in a first-floor flat. I work nights as a porter."
+    ]
+   ]
+  ],
+  [
+   "Ideas, concerns, expectations",
+   [
+    [
+     "idea",
+     "What do you think it is?",
+     "The scrape has gone bad."
+    ],
+    [
+     "conc",
+     "What worries you most?",
+     "Losing the leg. A man I knew with diabetes did."
+    ],
+    [
+     "exp",
+     "What were you hoping for?",
+     "Some antibiotics to take home."
+    ]
+   ]
+  ]
+ ],
+ "asks": "Can I just have the tablets I had last time?",
+ "dx": "Cellulitis, with signs that the infection is making him seriously unwell",
+ "present": "Mo is a 61-year-old porter with type 2 diabetes. He has three days of spreading pain, redness, heat and swelling over his left shin, starting two days after a scrape that broke the skin. Since last night he has had shaking, a temperature of 38.6, a racing heart and dizziness on standing. He is not confused. He has no breathlessness, chest pain or previous clot. He takes metformin and amlodipine, and had a childhood rash with penicillin. He is worried about losing his leg. I think this is cellulitis, and I am concerned about sepsis.",
+ "ddx": [
+  [
+   "Cellulitis",
+   "Hot, painful, spreading redness after broken skin, with fever",
+   "Nothing here rules it out",
+   "cellulitis 4; cellulitis 14; cellulitis 16"
+  ],
+  [
+   "DVT",
+   "One swollen, painful leg. A DVT can look like cellulitis",
+   "Broken skin, fever, and no previous clot or recent immobility",
+   "deep-vein-thrombosis 5; deep-vein-thrombosis 9; deep-vein-thrombosis 12"
+  ],
+  [
+   "Necrotising fasciitis",
+   "Diabetes, and he is unwell",
+   "Pain is in keeping with how it looks, and there is no numbness",
+   "necrotising-fasciitis 7; necrotising-fasciitis 11"
+  ]
+ ],
+ "qs": [
+  [
+   "What would you do now?",
+   [
+    [
+     "Send him to A&E now, or call 999. Shivering, a fast heartbeat and dizziness with cellulitis can be life-threatening.",
+     "cellulitis 14"
+    ],
+    [
+     "Do a set of observations straight away. Cellulitis can lead to sepsis.",
+     "sepsis 17; sepsis 30"
+    ]
+   ]
+  ],
+  [
+   "How is cellulitis treated?",
+   [
+    [
+     "Antibiotics, started early. Severe cellulitis may need hospital treatment.",
+     "cellulitis 3; cellulitis 9"
+    ],
+    [
+     "Check the penicillin reaction before choosing one.",
+     "flucloxacillin 22"
+    ],
+    [
+     "Raise the leg to bring the swelling down, and give pain relief.",
+     "cellulitis 11"
+    ]
+   ]
+  ],
+  [
+   "What can happen without treatment?",
+   [
+    [
+     "It can spread to the blood, muscles and bones.",
+     "cellulitis 13"
+    ]
+   ]
+  ]
+ ],
+ "act": [
+  "He is grey and shivery and still says he is fine.",
+  "On the scrape: \"The trolley's fine, thanks for asking.\""
+ ]
+}

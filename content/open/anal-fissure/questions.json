@@ -1,0 +1,280 @@
+{
+ "topic": "Anal fissure",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "fis-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Soften the stool first",
+   "stem": "A 28-year-old woman has had severe pain on opening her bowels for eight days, with streaks of bright red blood on the paper. Her stools are hard. There is a single superficial tear in the posterior midline with no skin tag. She takes no medicines.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "More fibre and fluids with a laxative",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Botulinum toxin injection",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      18
+     ],
+     "why": "This is second line in chronic fissure after topical drugs have failed."
+    },
+    {
+     "t": "Lateral internal sphincterotomy",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "Surgery is for chronic fissures that do not respond to medical therapy; it is suggested against in acute fissure."
+    },
+    {
+     "t": "Manual anal dilatation",
+     "role": "do not",
+     "rows": [
+      29,
+      18
+     ],
+     "why": "This was abandoned because of a high risk of incontinence."
+    },
+    {
+     "t": "MRI scan of the anal canal",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      3
+     ],
+     "why": "Imaging is suggested when an atypical fissure raises suspicion of another disease; hers is in the usual place."
+    }
+   ],
+   "idea": "In acute anal fissure, non-operative management with more fibre and water is first line, with laxatives if there is constipation."
+  },
+  {
+   "id": "fis-sba-chronic",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Relax the sphincter",
+   "stem": "A 41-year-old man has had pain on defecation for four months despite a high-fibre diet, good fluid intake and a laxative that keeps his stools soft. He has a posterior midline fissure with a sentinel tag and visible internal sphincter fibres.",
+   "task": "What is the most appropriate next treatment?",
+   "options": [
+    {
+     "t": "Topical diltiazem",
+     "role": "key",
+     "rows": [
+      21,
+      24
+     ]
+    },
+    {
+     "t": "Botulinum toxin injection",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      21
+     ],
+     "why": "This is second line, when topical drugs have failed; he has not tried one."
+    },
+    {
+     "t": "Lateral internal sphincterotomy",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      21
+     ],
+     "why": "Surgery is reserved for cases that do not respond to medical therapy."
+    },
+    {
+     "t": "Anal advancement flap",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      21
+     ],
+     "why": "This operation is for unresponsive fissures without a hypertonic sphincter."
+    },
+    {
+     "t": "Manual anal dilatation",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "It was abandoned because of a high risk of incontinence."
+    }
+   ],
+   "idea": "In chronic anal fissure, a topical calcium channel blocker or glyceryl trinitrate is first line alongside diet and lifestyle changes."
+  },
+  {
+   "id": "fis-sba-lateral",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Look, and know when to look further",
+   "stem": "A 24-year-old man has had anal pain for two months. He also has loose stools four times a day, has lost 5 kg and has mouth ulcers. Examination shows two superficial fissures, one on each side of the anal canal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Investigation for inflammatory bowel disease",
+     "role": "key",
+     "rows": [
+      14,
+      15,
+      8
+     ]
+    },
+    {
+     "t": "Topical diltiazem with routine review",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      14
+     ],
+     "why": "This is a first-line option in chronic fissure, but associated disease should be ruled out when fissures are lateral or multiple."
+    },
+    {
+     "t": "More fibre and fluids with a laxative",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      14
+     ],
+     "why": "This is first line for an acute fissure; his fissures are atypical and need a search for a cause."
+    },
+    {
+     "t": "Botulinum toxin injection to the sphincter",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      14
+     ],
+     "why": "This is second line in chronic fissure when topical drugs have failed."
+    },
+    {
+     "t": "Referral for lateral internal sphincterotomy",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      14
+     ],
+     "why": "Surgery is reserved for chronic fissures that do not respond to medical therapy."
+    }
+   ],
+   "idea": "Lateral or multiple anal fissures are atypical, and associated disease such as inflammatory bowel disease should be ruled out."
+  },
+  {
+   "id": "fis-sba-gtn",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Relax the sphincter",
+   "stem": "A 35-year-old woman with a chronic anal fissure is prescribed glyceryl trinitrate ointment. She asks how an ointment that contains no antibiotic or steroid will help the tear to heal.",
+   "task": "How does this ointment promote healing?",
+   "options": [
+    {
+     "t": "It lowers internal sphincter tone and raises blood flow",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "It blocks acetylcholine release at the nerve ending",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      22
+     ],
+     "why": "This is how botulinum toxin, the second-line injection, works."
+    },
+    {
+     "t": "It softens stool as it passes over the tear",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      22
+     ],
+     "why": "Laxatives treat constipation; this drug acts on the sphincter."
+    },
+    {
+     "t": "It divides the lowest fibres of the sphincter",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      22
+     ],
+     "why": "This is what sphincterotomy does, for unresponsive fissures."
+    },
+    {
+     "t": "It numbs the torn skin during defecation",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      22
+     ],
+     "why": "Pain control helps healing too, but this drug lowers sphincter tone directly."
+    }
+   ],
+   "idea": "Topical glyceryl trinitrate reduces internal anal sphincter tone and increases local blood flow."
+  },
+  {
+   "id": "fis-sba-eua",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Look, and know when to look further",
+   "stem": "A 38-year-old man has had worsening anal pain for five days. He now has constant throbbing between bowel movements and a temperature of 38.1°C. No fissure can be seen, and he cannot tolerate a digital rectal examination because of intense spasm.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Examination under anaesthesia",
+     "role": "key",
+     "rows": [
+      12,
+      13
+     ]
+    },
+    {
+     "t": "Topical diltiazem and routine review",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      12
+     ],
+     "why": "This suits an established chronic fissure; an abscess has not been ruled out."
+    },
+    {
+     "t": "Repeat digital examination with firmer pressure",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "High sphincter tone makes this painful; anaesthesia is needed."
+    },
+    {
+     "t": "Laxatives and more fluids at home",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      12
+     ],
+     "why": "This suits an acute fissure once the diagnosis is clear."
+    },
+    {
+     "t": "Botulinum toxin injection in clinic",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      12
+     ],
+     "why": "This is second line for a chronic fissure after topical drugs."
+    }
+   ],
+   "idea": "When high sphincter tone makes digital examination too painful, examination under anaesthesia is needed to rule out abscess or fistula."
+  }
+ ]
+}

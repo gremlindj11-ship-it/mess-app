@@ -1,0 +1,333 @@
+{
+ "topic": "Postnatal care",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "postnatal-sba-psychosis",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Postpartum psychosis",
+   "stem": "A 30-year-old woman is brought to her GP by her partner six days after giving birth. She has hardly slept for two nights, talks very fast and says the baby has been sent to save the world. She seems confused about the day and says nothing is wrong. She has no fever and her observations are normal.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Urgent same-day mental health assessment",
+     "role": "key",
+     "rows": [
+      34,
+      29,
+      31
+     ]
+    },
+    {
+     "t": "Reassurance that this is the baby blues",
+     "role": "do not",
+     "rows": [
+      21,
+      29
+     ],
+     "why": "The baby blues are brief low mood, anxiety or irritability; delusions and confusion are very different."
+    },
+    {
+     "t": "Referral for cognitive behavioural therapy",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      34
+     ],
+     "why": "This is a treatment for postnatal depression; suspected psychosis is a medical emergency."
+    },
+    {
+     "t": "Antidepressant with a review next week",
+     "role": "do not",
+     "rows": [
+      36,
+      34
+     ],
+     "why": "Antidepressants may be part of treatment later, but a week's wait is unsafe."
+    },
+    {
+     "t": "Review at the routine postnatal check",
+     "role": "do not",
+     "rows": [
+      6,
+      34
+     ],
+     "why": "The check covers mental wellbeing, but these symptoms cannot wait for it."
+    }
+   ],
+   "idea": "Postpartum psychosis is a medical emergency, and suspected cases need an urgent assessment on the same day."
+  },
+  {
+   "id": "postnatal-sba-depression",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Baby blues or depression",
+   "stem": "A 27-year-old woman sees her GP seven weeks after the birth of her first baby. For the past month she has felt low and enjoyed nothing. She lies awake while the baby sleeps, feels she is a bad mother and finds it hard to bond with her son. She has no unusual beliefs, does not hear voices and knows she needs help.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Postnatal depression",
+     "role": "key",
+     "rows": [
+      23,
+      22
+     ]
+    },
+    {
+     "t": "Baby blues",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "These usually go away after a few days; her symptoms have continued."
+    },
+    {
+     "t": "Postpartum psychosis",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "This usually starts suddenly, with hallucinations, delusions, mania or marked confusion."
+    },
+    {
+     "t": "Mania",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "This is a very high or overactive mood; hers is low."
+    },
+    {
+     "t": "Normal tiredness after birth",
+     "role": "do not",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "Poor sleep even when there is time to rest, guilt and no enjoyment go beyond tiredness."
+    }
+   ],
+   "idea": "Symptoms of postnatal depression include low mood, not enjoying things, guilt, poor sleep even when there is time to rest, and difficulty bonding with the baby."
+  },
+  {
+   "id": "postnatal-sba-mastitis",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Mastitis",
+   "stem": "A 33-year-old woman who is breastfeeding a 3-week-old baby has had a hot, painful, wedge-shaped area in her left breast for three days. She has kept feeding and used simple measures at home, but it is no better. Her temperature is 37.9°C and she does not look seriously unwell. There is no fluctuant lump.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Antibiotics while breastfeeding continues",
+     "role": "key",
+     "rows": [
+      42,
+      41
+     ]
+    },
+    {
+     "t": "Antibiotics with breastfeeding stopped today",
+     "role": "do not",
+     "rows": [
+      41,
+      42
+     ],
+     "why": "Antibiotics are appropriate, but breastfeeding should not be stopped suddenly."
+    },
+    {
+     "t": "Simple measures for another week",
+     "role": "do not",
+     "rows": [
+      42
+     ],
+     "why": "Her symptoms are not getting better, so a GP will usually prescribe antibiotics."
+    },
+    {
+     "t": "Stopping breastfeeding without medicine",
+     "role": "do not",
+     "rows": [
+      41,
+      40
+     ],
+     "why": "Mastitis can be caused by a build-up of milk, and feeding should not be stopped suddenly."
+    },
+    {
+     "t": "Review at the routine postnatal check",
+     "role": "do not",
+     "rows": [
+      43,
+      42
+     ],
+     "why": "She needs treatment now, and sooner review if she becomes very unwell or worsens quickly."
+    }
+   ],
+   "idea": "When mastitis is not getting better, a GP will usually prescribe antibiotics, and breastfeeding should not be stopped suddenly."
+  },
+  {
+   "id": "postnatal-sba-fertility",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "The body after birth",
+   "stem": "A 29-year-old woman asks about contraception five weeks after giving birth. She is fully breastfeeding, day and night, and her periods have not returned. She and her partner have started having sex again. She does not want another baby soon and has heard that breastfeeding will protect her.",
+   "task": "What is the most accurate advice?",
+   "options": [
+    {
+     "t": "She could already become pregnant",
+     "role": "key",
+     "rows": [
+      19,
+      18
+     ]
+    },
+    {
+     "t": "Her fertility returns with her first period",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Pregnancy is possible before periods start again."
+    },
+    {
+     "t": "Her fertility returns when feeding is reduced",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "Periods may wait until then, but pregnancy is possible while breastfeeding."
+    },
+    {
+     "t": "Her fertility returns after the postnatal check",
+     "role": "do not",
+     "rows": [
+      6,
+      19
+     ],
+     "why": "Contraception is discussed at the check, but pregnancy may be possible before it."
+    },
+    {
+     "t": "Her fertility returns when lochia has stopped",
+     "role": "do not",
+     "rows": [
+      12,
+      19
+     ],
+     "why": "Lochia settles over a few weeks and is not a guide to fertility."
+    }
+   ],
+   "idea": "A new pregnancy after giving birth is possible even if the woman is breastfeeding and her periods have not started again."
+  },
+  {
+   "id": "postnatal-sba-tampon",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The body after birth",
+   "stem": "A 31-year-old woman had an uncomplicated vaginal birth 12 days ago with no tears or cuts. She still has light brownish bleeding and wants to go back to using tampons. Her midwife advises pads until her postnatal check.",
+   "task": "What is the main reason for this advice?",
+   "options": [
+    {
+     "t": "The placental site is still a healing wound",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Tampons make the womb contract more strongly",
+     "role": "do not",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Breastfeeding makes the womb contract; the concern with tampons is infection."
+    },
+    {
+     "t": "Tampons slow the return of normal periods",
+     "role": "do not",
+     "rows": [
+      18,
+      14
+     ],
+     "why": "The return of periods is linked to breastfeeding, not to tampons."
+    },
+    {
+     "t": "The pelvic floor is too weak to hold one",
+     "role": "do not",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "Leaking a little urine is common, but it is not the reason to avoid tampons."
+    },
+    {
+     "t": "Brownish loss suggests an infected womb",
+     "role": "do not",
+     "rows": [
+      12,
+      46
+     ],
+     "why": "Lochia normally turns brownish; infection is suggested by a high temperature and a sore, tender tummy."
+    }
+   ],
+   "idea": "Tampons should not be used until the postnatal check because the wound where the placenta was attached makes infection more likely."
+  },
+  {
+   "id": "postnatal-sba-highrisk",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating mental illness after birth",
+   "stem": "A 34-year-old woman with bipolar disorder is 14 weeks pregnant. After her first baby she was in hospital with postpartum psychosis and recovered fully. Her mood is stable and she has no symptoms now.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Perinatal psychiatry care during pregnancy",
+     "role": "key",
+     "rows": [
+      38,
+      33
+     ]
+    },
+    {
+     "t": "Same-day assessment only if symptoms return",
+     "role": "do not",
+     "rows": [
+      34,
+      38
+     ],
+     "why": "This is right for new symptoms, but her high risk calls for specialist care before then."
+    },
+    {
+     "t": "Mood discussion at the postnatal check",
+     "role": "do not",
+     "rows": [
+      6,
+      30
+     ],
+     "why": "Postpartum psychosis usually starts soon after birth, before this check."
+    },
+    {
+     "t": "Talking therapy after the baby is born",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      38
+     ],
+     "why": "This is a treatment for postnatal depression; she needs specialist care now."
+    },
+    {
+     "t": "Mother and baby unit admission today",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "This is where postpartum psychosis is ideally treated; she is well."
+    }
+   ],
+   "idea": "A woman at high risk of postpartum psychosis should have specialist care before or during pregnancy and be seen by a perinatal psychiatrist."
+  }
+ ]
+}

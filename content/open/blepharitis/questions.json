@@ -1,0 +1,276 @@
+{
+ "topic": "Blepharitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bleph-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 46-year-old teacher has had itchy, gritty eyes for 4 months, worst on waking. Vision is normal and there is no eye pain. Both lid margins are mildly red with flakes at the lash roots, and the conjunctivae are white. No treatment has been tried.",
+   "task": "What is the most appropriate first-line treatment?",
+   "options": [
+    {
+     "t": "Warm compresses, lid massage and lid cleaning",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Antibiotic ointment to the lid margins",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      18
+     ],
+     "why": "This may be suggested if regular eyelid cleaning has not cleared it; no cleaning has been tried yet."
+    },
+    {
+     "t": "Antibiotic tablets taken by mouth",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      18
+     ],
+     "why": "Tablets may be used when blepharitis has caused other problems, such as a cyst; there is none here."
+    },
+    {
+     "t": "Referral to an ophthalmologist",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      18
+     ],
+     "why": "Referral suits severe disease or other eye symptoms; this is mild with normal vision."
+    },
+    {
+     "t": "Isolation until the eyes are clear",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Blepharitis cannot be spread to other people, so there is nothing to isolate for."
+    }
+   ],
+   "idea": "Blepharitis can often be treated by washing the eyelids every day."
+  },
+  {
+   "id": "bleph-sba-second",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 52-year-old man has anterior blepharitis. He has used warm compresses, massage and lid cleaning every day for 3 months, with good technique, but the lids are still sore and crusted. Vision is normal, there is no eye pain and there are no lid lumps.",
+   "task": "What is the most appropriate treatment to add?",
+   "options": [
+    {
+     "t": "Antibiotic ointment to the eyelids",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Antibiotic tablets taken by mouth",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "These may be used when blepharitis has caused other problems, such as a cyst; he has no lump."
+    },
+    {
+     "t": "Isotretinoin capsules taken by mouth",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Isotretinoin increases Staphylococcus aureus colonisation and can lead to anterior blepharitis."
+    },
+    {
+     "t": "Eyeliner to cover the inflamed lid edge",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Eye makeup, especially eyeliner and mascara, should not be worn while there are symptoms."
+    },
+    {
+     "t": "Contact lenses to protect the cornea",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Contact lenses should not be worn while there are symptoms."
+    }
+   ],
+   "idea": "If blepharitis does not clear up after regular eyelid cleaning, a GP might suggest an antibiotic cream or ointment on the eyelid."
+  },
+  {
+   "id": "bleph-sba-redflag",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Symptoms",
+   "stem": "A 60-year-old woman with long-standing blepharitis cleans her lids daily. Since yesterday her right eye has been painful and very red, and the vision in that eye is blurred. The left eye is unchanged.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Arrange urgent assessment of the eye",
+     "role": "key",
+     "rows": [
+      16,
+      28
+     ]
+    },
+    {
+     "t": "Continue lid cleaning and review in a month",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "Daily cleaning suits uncomplicated blepharitis; pain, redness and blurring can mean a more serious problem."
+    },
+    {
+     "t": "Start antibiotic ointment to the lid margins",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      16
+     ],
+     "why": "This suits blepharitis that has not cleared with cleaning; it does not explain a painful eye with blurred vision."
+    },
+    {
+     "t": "Reassure that this is a normal flare",
+     "role": "do not",
+     "rows": [
+      11,
+      16
+     ],
+     "why": "Blepharitis does flare, but eye pain and a change in vision can be signs of a more serious eye problem."
+    },
+    {
+     "t": "Express the oil glands with firm massage",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      16
+     ],
+     "why": "Warming and gentle massage help blocked glands; a painful eye with blurred vision needs assessment first."
+    }
+   ],
+   "idea": "In someone with blepharitis, eye pain, changes to vision or very red eyes can be signs of a more serious eye problem."
+  },
+  {
+   "id": "bleph-sba-posterior",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Signs that show the type",
+   "stem": "A 58-year-old woman has burning, gritty eyes that are worse in the morning. At the slit lamp the lash roots are clean. The openings along the posterior lid margin are capped with oil, and pressing on the lid produces thick, white, paste-like material.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Meibomian gland dysfunction",
+     "role": "key",
+     "rows": [
+      15,
+      4,
+      7
+     ]
+    },
+    {
+     "t": "Staphylococcal blepharitis",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      4
+     ],
+     "why": "This affects the lash bases, with redness and brittle scales around the lashes; her lash roots are clean."
+    },
+    {
+     "t": "Seborrhoeic blepharitis",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      4
+     ],
+     "why": "This gives greasy deposits on the anterior lid, frequently with seborrhoeic dermatitis."
+    },
+    {
+     "t": "Demodex blepharitis",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Its hallmark is collarettes at the lashes; her lash roots are clean."
+    },
+    {
+     "t": "Chalazion",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This is a localised nodule in the lid; she has changes along the whole margin and no lump."
+    }
+   ],
+   "idea": "In posterior blepharitis, the meibomian glands often appear capped with oil, with thickened secretions that sometimes look like toothpaste."
+  },
+  {
+   "id": "bleph-sba-tetra",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why the lid margin inflames",
+   "stem": "A 55-year-old man with no skin disease has posterior blepharitis that has not settled with lid hygiene. An ophthalmologist starts oral doxycycline. He asks how an antibiotic can help when his main problem is blocked oil glands.",
+   "task": "Which action best explains the benefit of doxycycline at these glands?",
+   "options": [
+    {
+     "t": "It inhibits lipases and matrix metalloproteinases",
+     "role": "key",
+     "rows": [
+      25,
+      7
+     ]
+    },
+    {
+     "t": "It warms and melts the thickened secretions",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      25
+     ],
+     "why": "Warming the eyelids is part of lid therapy; it is not how a tetracycline works."
+    },
+    {
+     "t": "It removes flakes and crusts from the lashes",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      25
+     ],
+     "why": "Wiping along the lid edge does this; it is not a drug effect."
+    },
+    {
+     "t": "It treats the skin condition behind the disease",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      25
+     ],
+     "why": "Rosacea and seborrhoeic dermatitis can be behind gland dysfunction, but he has no skin disease."
+    },
+    {
+     "t": "It raises colonisation by harmless skin bacteria",
+     "role": "do not",
+     "rows": [
+      9,
+      25
+     ],
+     "why": "Raised staphylococcal colonisation is linked with isotretinoin and leads to anterior blepharitis."
+    }
+   ],
+   "idea": "Tetracyclines inhibit local production of lipases and matrix metalloproteinases, which contribute to tear film instability and inflammation at the meibomian glands."
+  }
+ ]
+}
