@@ -1,0 +1,434 @@
+{
+ "topic": "Diverticulitis",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "div-nsaid",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Tests and treatment",
+   "stem": "A woman with diverticular disease asks if she can take ibuprofen or codeine for her tummy pain.",
+   "task": "What is the best advice?",
+   "options": [
+    {
+     "t": "Avoid both; paracetamol can be used",
+     "role": "key",
+     "rows": [
+      10,
+      8
+     ]
+    },
+    {
+     "t": "Ibuprofen is fine, but avoid codeine",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "NSAIDs such as ibuprofen can cause stomach problems and raise the risk of bowel perforation."
+    },
+    {
+     "t": "Codeine is fine, but avoid ibuprofen",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "Opioids such as codeine can cause constipation and raise the risk of bowel perforation."
+    }
+   ],
+   "idea": "People with diverticular disease should not take NSAIDs or opioids such as codeine; painkillers such as paracetamol can help."
+  },
+  {
+   "id": "div-stages",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Three names, three stages",
+   "stem": "A 70-year-old has diverticula seen on a scan done for another reason. He has never had any symptoms.",
+   "task": "Which term fits best?",
+   "options": [
+    {
+     "t": "Diverticulosis",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "Diverticulitis",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Diverticulitis is infection or inflammation of the bowel with diverticula, with symptoms such as severe pain and fever."
+    },
+    {
+     "t": "Diverticular disease",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Diverticular disease is diverticula with symptoms, such as lower left tummy pain."
+    }
+   ],
+   "idea": "Diverticulosis is having diverticula that cause no symptoms; most people get some diverticula as they get older."
+  },
+  {
+   "id": "div-sepsis",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Complications and emergencies",
+   "stem": "A man with diverticulitis becomes confused, breathes fast and has blotchy skin.",
+   "task": "What should happen now?",
+   "options": [
+    {
+     "t": "Call 999 or go to A&E",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Finish his antibiotics and rest",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Confusion, blotchy skin and fast breathing could be signs of sepsis, which needs 999 or A&E."
+    },
+    {
+     "t": "Book a GP appointment for next week",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Signs of sepsis need a 999 call or A&E."
+    }
+   ],
+   "idea": "Confusion, pale or blotchy skin, a very high or low temperature, or fast breathing could be sepsis, which needs 999 or A&E."
+  },
+  {
+   "id": "div-sba-noabx",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Tests and treatment",
+   "stem": "A 52-year-old man has two days of left lower abdominal pain. He has no other illnesses and takes no medicines. His temperature is 37.3 °C, pulse 78 beats a minute and he is drinking normally. The abdomen is tender on the left with no guarding. CT shows sigmoid diverticula with wall thickening and fat stranding, but no abscess or gas outside the bowel.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Paracetamol at home with planned review",
+     "role": "key",
+     "rows": [
+      23,
+      26,
+      9,
+      22
+     ]
+    },
+    {
+     "t": "Oral antibiotics at home with planned review",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "Antibiotics are for systemic signs of infection or high-risk patients; he is well with normal immunity."
+    },
+    {
+     "t": "Admission for intravenous antibiotics and fluids",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "He has uncomplicated disease, no other illnesses and no systemic signs, so outpatient care without antibiotics is suggested."
+    },
+    {
+     "t": "Ibuprofen and codeine at home, with planned review",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "NSAIDs and opioids should be avoided in diverticular disease; they raise the risk of perforation."
+    },
+    {
+     "t": "Referral for resection of the sigmoid colon",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      22
+     ],
+     "why": "Resection is for complications such as peritonitis; he has localised inflammation only."
+    }
+   ],
+   "idea": "A person with normal immunity and uncomplicated diverticulitis without systemic inflammation should not be prescribed antibiotics."
+  },
+  {
+   "id": "div-sba-immuno",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Tests and treatment",
+   "stem": "A 66-year-old woman takes prednisolone and azathioprine after a kidney transplant. She has one day of left lower abdominal pain. Her temperature is 37.4 °C and pulse 84 beats a minute. CT confirms sigmoid diverticulitis with no abscess, perforation or obstruction. She asks whether she can go home with paracetamol alone, as her brother did.",
+   "task": "What is the most appropriate response?",
+   "options": [
+    {
+     "t": "Advise antibiotics now, as her immunity is low",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Agree, because her CT shows uncomplicated disease",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Leaving out antibiotics applies to people with normal immunity; she is a high-risk patient."
+    },
+    {
+     "t": "Agree, because she has no fever or fast pulse",
+     "role": "do not",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "Immunocompromised patients are high risk, and antibiotics are suggested for them even without systemic signs."
+    },
+    {
+     "t": "Advise urgent resection, because she has a transplant",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      29
+     ],
+     "why": "Surgery is for complications such as peritonitis; she is at high risk of treatment failure but needs antibiotics first."
+    },
+    {
+     "t": "Advise abscess drainage, because steroids hide pus",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Drainage is for a large abscess, and her CT shows none."
+    }
+   ],
+   "idea": "Immunocompromised patients with uncomplicated diverticulitis should have antibiotics because they are at high risk of treatment failure."
+  },
+  {
+   "id": "div-sba-abscess",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Complications and emergencies",
+   "stem": "A 61-year-old man with acute diverticulitis has had two days of intravenous antibiotics. He still has a temperature of 38.6 °C and left-sided pain. His blood pressure is normal and his abdomen is soft away from the left lower quadrant. CT shows a single 7 cm pelvic abscess with a safe route for a needle and no free gas.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Percutaneous drainage with continued antibiotics",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "A longer course of antibiotics alone",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "A trial of antibiotics alone is suggested for a small abscess; his is large and can be drained."
+    },
+    {
+     "t": "Hartmann's procedure as an emergency",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "This is for diffuse peritonitis in critically ill patients; he is stable with a contained abscess."
+    },
+    {
+     "t": "Laparoscopic lavage of the peritoneum",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      28
+     ],
+     "why": "This is only for very selected patients with peritonitis, and he has none."
+    },
+    {
+     "t": "Discharge with oral antibiotics and early review",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      28
+     ],
+     "why": "Outpatient care is suggested for uncomplicated disease; an abscess makes this complicated."
+    }
+   ],
+   "idea": "A large diverticular abscess should be treated with percutaneous drainage plus antibiotics when drainage is feasible."
+  },
+  {
+   "id": "div-sba-bleed",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Three names, three stages",
+   "stem": "A 76-year-old man suddenly passes a large amount of maroon blood from the rectum, three times in two hours. He has no abdominal pain, fever or change in bowel habit. He takes aspirin. His abdomen is soft and not tender. A colonoscopy eight months ago showed many colonic diverticula, no polyps and no inflammation.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Diverticular bleeding",
+     "role": "key",
+     "rows": [
+      19,
+      18
+     ]
+    },
+    {
+     "t": "Acute diverticulitis",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      18
+     ],
+     "why": "This typically causes left lower abdominal pain, often with low-grade fever; painless bleeding points away from it."
+    },
+    {
+     "t": "Perforated diverticulum",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Perforation is a complication of diverticulitis that can cause peritonitis; his abdomen is soft and not tender."
+    },
+    {
+     "t": "Diverticular abscess",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      16
+     ],
+     "why": "An abscess is a complication of diverticulitis, and he has no pain or fever."
+    },
+    {
+     "t": "Diverticulosis without symptoms",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Diverticulosis means diverticula that cause no symptoms, and he is bleeding heavily."
+    }
+   ],
+   "idea": "Painless, large-volume rectal bleeding in someone with diverticula suggests diverticular bleeding rather than diverticulitis."
+  },
+  {
+   "id": "div-sba-fistula",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Complications and emergencies",
+   "stem": "A 69-year-old man has had three attacks of sigmoid diverticulitis. For two months he has had repeated urine infections that grow several bowel organisms. He has noticed bubbles in his urine and, twice, brown particles. He has had no catheter or urological procedure. His temperature is normal and his abdomen is soft.",
+   "task": "Which complication best explains his symptoms?",
+   "options": [
+    {
+     "t": "Fistula between colon and bladder",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Abscess beside the sigmoid colon",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      28
+     ],
+     "why": "An abscess is a complication, but alone it does not let gas and stool into the urine."
+    },
+    {
+     "t": "Perforation with peritonitis",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      29
+     ],
+     "why": "This is an emergency with a tender abdomen, not two months of urinary symptoms with a soft abdomen."
+    },
+    {
+     "t": "Obstruction of the narrowed sigmoid colon",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      13
+     ],
+     "why": "This stops stool or wind passing and causes a swollen abdomen, not gas in the urine."
+    },
+    {
+     "t": "Sepsis from the urinary tract",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Sepsis would bring signs such as confusion, fast breathing or a very high temperature."
+    }
+   ],
+   "idea": "Diverticulitis can cause a fistula to another organ, such as the bladder."
+  },
+  {
+   "id": "div-sba-hartmann",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Complications and emergencies",
+   "stem": "An 81-year-old woman with heart failure and chronic kidney disease has perforated sigmoid diverticulitis. Her abdomen is rigid throughout. She has had fluids and broad-spectrum antibiotics but remains hypotensive on noradrenaline, with a lactate of 5.1 mmol/L. CT shows widespread free gas and fluid. She wishes to have surgery.",
+   "task": "Which operation is most appropriate?",
+   "options": [
+    {
+     "t": "Sigmoid resection with an end colostomy",
+     "role": "key",
+     "rows": [
+      29,
+      12
+     ]
+    },
+    {
+     "t": "Sigmoid resection with primary anastomosis",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      29
+     ],
+     "why": "This is suggested for clinically stable patients without other illnesses; she is critically ill with several."
+    },
+    {
+     "t": "Laparoscopic peritoneal lavage and drainage",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      29
+     ],
+     "why": "This is not first-line for peritonitis and is suggested only in very selected patients."
+    },
+    {
+     "t": "Percutaneous drainage of the pelvic fluid",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "This is for a large contained abscess, not for diffuse peritonitis from a perforation."
+    },
+    {
+     "t": "Defunctioning loop ileostomy without resection",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "This leaves the perforated bowel in place; Hartmann's procedure is recommended in critically ill patients."
+    }
+   ],
+   "idea": "Hartmann's procedure is recommended for diffuse peritonitis from diverticulitis in critically ill patients."
+  }
+ ]
+}

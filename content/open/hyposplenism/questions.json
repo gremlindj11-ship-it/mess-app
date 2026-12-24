@@ -1,0 +1,284 @@
+{
+ "topic": "Hyposplenism",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hypospl-sba-fever",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Emergency treatment",
+   "stem": "A 42-year-old man comes to the emergency department with six hours of fever, rigors, headache and vomiting. His spleen was removed after a road accident nine years ago and he stopped his penicillin two years ago. His temperature is 39.4°C, pulse 128/min and blood pressure 86/48 mmHg. Two sets of blood cultures have been taken and fluids are running.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Give intravenous broad-spectrum antibiotics now",
+     "role": "key",
+     "rows": [
+      18,
+      17,
+      13
+     ]
+    },
+    {
+     "t": "Restart his oral penicillin prophylaxis",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      18
+     ],
+     "why": "Low-dose antibiotics help prevent infection; they do not treat septic shock."
+    },
+    {
+     "t": "Wait for the blood culture results",
+     "role": "do not",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "Cultures are taken first, but antimicrobials must follow immediately."
+    },
+    {
+     "t": "Give pneumococcal and meningococcal vaccines",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      18
+     ],
+     "why": "Vaccines lower future risk; they do not treat the infection he has now."
+    },
+    {
+     "t": "Treat as influenza with fluids and rest",
+     "role": "do not",
+     "rows": [
+      12,
+      18
+     ],
+     "why": "The illness can start like flu, but it rapidly worsens to septic shock."
+    }
+   ],
+   "idea": "Overwhelming post-splenectomy infection needs fluid resuscitation and immediate empirical antimicrobials."
+  },
+  {
+   "id": "hypospl-sba-elective",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Prevention for life",
+   "stem": "A 28-year-old woman with hereditary spherocytosis is listed for an elective splenectomy in two months. She is well and has had all her routine childhood vaccines. She asks how her risk of serious infection will be lowered.",
+   "task": "When should her additional vaccines be given?",
+   "options": [
+    {
+     "t": "Before the operation",
+     "role": "key",
+     "rows": [
+      19,
+      20
+     ]
+    },
+    {
+     "t": "During the anaesthetic",
+     "role": "do not",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "There is time to vaccinate her earlier, so there is no reason to leave it until surgery."
+    },
+    {
+     "t": "After a first serious infection",
+     "role": "do not",
+     "rows": [
+      15,
+      19
+     ],
+     "why": "The risk begins when the spleen is lost, so waiting for an infection is unsafe."
+    },
+    {
+     "t": "Once Howell-Jolly bodies appear",
+     "role": "do not",
+     "rows": [
+      10,
+      19
+     ],
+     "why": "The blood film shows that the spleen is not working; it does not time vaccination before surgery."
+    },
+    {
+     "t": "When prophylactic antibiotics stop",
+     "role": "do not",
+     "rows": [
+      22,
+      19
+     ],
+     "why": "Antibiotics and vaccines work together; one does not wait for the other."
+    }
+   ],
+   "idea": "Before a planned splenectomy, if there is time, certain vaccinations are advised because losing the spleen makes infection more likely."
+  },
+  {
+   "id": "hypospl-sba-film",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The clue on the blood film",
+   "stem": "A 51-year-old woman with long-standing coeliac disease has a routine blood test. She feels well. Her haemoglobin is normal and the blood film reports Howell-Jolly bodies. She has no fever, and on examination her spleen cannot be felt.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Arrange pneumococcal and meningococcal vaccines",
+     "role": "key",
+     "rows": [
+      9,
+      10,
+      20
+     ]
+    },
+    {
+     "t": "Arrange urgent intravenous antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      10
+     ],
+     "why": "This is for suspected overwhelming infection; she is well with no fever."
+    },
+    {
+     "t": "Refer for an elective splenectomy",
+     "role": "do not",
+     "rows": [
+      8,
+      10
+     ],
+     "why": "The film suggests the spleen is already not working; splenectomy is for trauma or some blood disorders."
+    },
+    {
+     "t": "Arrange blood cultures",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      10
+     ],
+     "why": "Cultures are for suspected serious infection, and she has no symptoms."
+    },
+    {
+     "t": "Arrange antimalarial tablets",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      10
+     ],
+     "why": "Antimalarial advice matters if she plans to travel to a malarial area."
+    }
+   ],
+   "idea": "Coeliac disease with splenic dysfunction needs the same additional vaccines as asplenia."
+  },
+  {
+   "id": "hypospl-sba-bite",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Prevention for life",
+   "stem": "A 35-year-old man who had a splenectomy for trauma is bitten on the hand by a dog while on holiday. The wound is small and he feels well. He has a course of antibiotics that his GP gave him to carry. He phones for advice.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Start the antibiotics and seek urgent medical advice",
+     "role": "key",
+     "rows": [
+      25,
+      24
+     ]
+    },
+    {
+     "t": "Start the antibiotics if a fever develops",
+     "role": "do not",
+     "rows": [
+      25,
+      12
+     ],
+     "why": "He should start them after the bite; infection can worsen very quickly without a spleen."
+    },
+    {
+     "t": "Clean the wound and see his GP next week",
+     "role": "do not",
+     "rows": [
+      25,
+      13
+     ],
+     "why": "Medical advice is needed urgently because infection can become overwhelming."
+    },
+    {
+     "t": "Save the antibiotics and book a flu vaccine",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      25
+     ],
+     "why": "Yearly flu vaccine is part of prevention, but it does not protect him after a dog bite."
+    },
+    {
+     "t": "Take aspirin to prevent blood clots",
+     "role": "do not",
+     "rows": [
+      28,
+      25
+     ],
+     "why": "Clots are a separate risk after splenectomy; the danger from the bite is infection."
+    }
+   ],
+   "idea": "After a dog bite, a person without a working spleen should start their antibiotic course and seek medical advice urgently."
+  },
+  {
+   "id": "hypospl-sba-organism",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What the spleen does",
+   "stem": "A 63-year-old woman with sickle cell disease and a non-functioning spleen is admitted with septic shock and disseminated intravascular coagulation. She has not travelled or been bitten by an animal. She has not had any vaccines for many years.",
+   "task": "Which organism is the most likely cause?",
+   "options": [
+    {
+     "t": "Streptococcus pneumoniae",
+     "role": "key",
+     "rows": [
+      6,
+      4
+     ]
+    },
+    {
+     "t": "Neisseria meningitidis",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      6
+     ],
+     "why": "It is an encapsulated cause as well, but pneumococcus is the most common."
+    },
+    {
+     "t": "Haemophilus influenzae type b",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      6
+     ],
+     "why": "It is an encapsulated cause as well, but pneumococcus is the most common."
+    },
+    {
+     "t": "Plasmodium falciparum",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      6
+     ],
+     "why": "Severe malaria is a risk without a spleen, but she has not travelled."
+    },
+    {
+     "t": "Influenza A virus",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      6
+     ],
+     "why": "Yearly flu vaccine is advised, but encapsulated bacteria cause most overwhelming infection."
+    }
+   ],
+   "idea": "Among the encapsulated bacteria that infect people without a spleen, Streptococcus pneumoniae is the most common."
+  }
+ ]
+}

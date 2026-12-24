@@ -1,0 +1,265 @@
+{
+ "topic": "Head and neck cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hnc-sba-node",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The neck lump",
+   "stem": "A 58-year-old man has had a painless lump in the right side of his neck for 6 weeks. He has never smoked. It is firm, 3 cm across and below the angle of the jaw. No abnormality is seen in his mouth, and nasendoscopy in the neck lump clinic is normal.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Ultrasound-guided needle sampling",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Open excision of the node",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "A node that may hold cancer is best sampled with a needle first, under ultrasound guidance."
+    },
+    {
+     "t": "Panendoscopy with bilateral tonsillectomy",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This looks for a hidden primary once squamous cell carcinoma has been confirmed in the node."
+    },
+    {
+     "t": "CT of the chest alone",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      21
+     ],
+     "why": "This is part of staging after cancer is found; it does not show what the lump is."
+    },
+    {
+     "t": "Serology for Epstein-Barr virus",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "The virus is linked to nasopharyngeal carcinoma, but a blood test does not explain the lump."
+    }
+   ],
+   "idea": "A neck node that may hold metastatic squamous cell carcinoma should be sampled, ideally by ultrasound-guided fine needle aspiration, core biopsy or both."
+  },
+  {
+   "id": "hnc-sba-npc",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Symptoms by site",
+   "stem": "A 47-year-old man born in Hong Kong has had blocked hearing in his left ear for 3 months. He has a blocked nose on the left with occasional nosebleeds. There is fluid behind the left eardrum. Two firm lumps are felt high in the left side of his neck. His voice and swallowing are normal.",
+   "task": "Which diagnosis best explains all of these findings?",
+   "options": [
+    {
+     "t": "Nasopharyngeal carcinoma",
+     "role": "key",
+     "rows": [
+      14,
+      15
+     ]
+    },
+    {
+     "t": "Laryngeal carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This usually causes a hoarse voice or trouble swallowing; his are normal."
+    },
+    {
+     "t": "Oral cavity carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This causes an ulcer, patch or lump in the mouth, not nasal and ear symptoms."
+    },
+    {
+     "t": "HPV-related tonsil carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      16
+     ],
+     "why": "This can cause a neck lump, but not a blocked nose with nosebleeds."
+    },
+    {
+     "t": "Metastasis from a primary lung carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Lung cancer may occur as well, but it does not explain the nose and ear symptoms."
+    }
+   ],
+   "idea": "The most common symptoms of nasopharyngeal carcinoma include nasal obstruction, nosebleeds, conductive hearing loss, cranial nerve palsies and neck lumps."
+  },
+  {
+   "id": "hnc-sba-hoarse",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Symptoms by site",
+   "stem": "A 66-year-old woman who smokes 20 cigarettes a day has had a hoarse voice for 7 weeks. She has mild discomfort on swallowing and left earache, but the ear looks normal. She is breathing comfortably. She has had no cold, and a course of treatment for reflux has not helped.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent referral to an ENT department",
+     "role": "key",
+     "rows": [
+      12,
+      13,
+      29
+     ]
+    },
+    {
+     "t": "Emergency admission for airway care",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is for severe difficulty breathing; she is breathing comfortably."
+    },
+    {
+     "t": "Speech therapy and review after that",
+     "role": "do not",
+     "rows": [
+      12,
+      29
+     ],
+     "why": "A hoarse voice that does not go away needs the larynx to be examined first."
+    },
+    {
+     "t": "A longer course of reflux treatment",
+     "role": "do not",
+     "rows": [
+      29,
+      12
+     ],
+     "why": "Other conditions can cause hoarseness, but hers has not gone away, and she smokes."
+    },
+    {
+     "t": "Antibiotic ear drops for the earache",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Persistent earache with a normal ear can be a symptom of laryngeal cancer."
+    }
+   ],
+   "idea": "The most common symptoms of laryngeal cancer include a hoarse voice that does not go away."
+  },
+  {
+   "id": "hnc-sba-unknown",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The neck lump",
+   "stem": "A 61-year-old man has a neck node that contains squamous cell carcinoma. Examination of the mouth, throat, larynx and skin is normal. CT of the neck and chest shows no primary tumour. He is otherwise well.",
+   "task": "Which scan should be done next?",
+   "options": [
+    {
+     "t": "PET-CT of the whole body",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Ultrasound of the thyroid",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Ultrasound guides sampling of a node; it will not find a hidden squamous primary."
+    },
+    {
+     "t": "Contrast swallow",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "This is not part of the search for an unknown primary, and he has no trouble swallowing."
+    },
+    {
+     "t": "Repeat CT of the neck next month",
+     "role": "do not",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "CT has already been done, and waiting delays the search for the primary."
+    },
+    {
+     "t": "Chest X-ray",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "CT of the chest has already looked for lung cancer in more detail."
+    }
+   ],
+   "idea": "People with squamous cell carcinoma in a neck node and no apparent primary should have PET-CT, then panendoscopy with directed biopsies and bilateral tonsillectomy."
+  },
+  {
+   "id": "hnc-sba-smoke",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Living with it",
+   "stem": "A 63-year-old man is about to start radiotherapy with cisplatin for cancer of the tongue base. He smokes 15 cigarettes a day and asks why the team keeps telling him to stop now that he already has cancer. He eats well and has no pain.",
+   "task": "Which risk of radiotherapy is greater if he keeps smoking?",
+   "options": [
+    {
+     "t": "Osteoradionecrosis of the jaw",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Loss of thyroid function",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Continued smoking is linked with bone damage and hospital care, not with thyroid failure."
+    },
+    {
+     "t": "Reactivation of Epstein-Barr virus",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "This virus is linked to the cause of nasopharyngeal carcinoma, not to side effects."
+    },
+    {
+     "t": "Otitis media with effusion",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This comes from a tumour blocking the Eustachian tube."
+    },
+    {
+     "t": "Leukoplakia of the cheeks",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This is a premalignant lesion, not a side effect of radiotherapy."
+    }
+   ],
+   "idea": "People with head and neck cancer who keep smoking during radiotherapy are more likely to develop osteoradionecrosis and to need hospital care during treatment."
+  }
+ ]
+}

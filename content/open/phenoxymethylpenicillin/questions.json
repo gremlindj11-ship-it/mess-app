@@ -1,0 +1,225 @@
+{
+ "topic": "Phenoxymethylpenicillin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "penv-sba-spleen",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 28-year-old man had his spleen removed after a car crash 6 months ago. He takes phenoxymethylpenicillin every day and feels well. He has had no side effects and has no allergies. He asks when he can stop it.",
+   "task": "What is the best explanation to give him?",
+   "options": [
+    {
+     "t": "It helps prevent infection and may be needed for life",
+     "role": "key",
+     "rows": [
+      8,
+      9
+     ]
+    },
+    {
+     "t": "It treats infection and can stop now that he feels well",
+     "role": "do not",
+     "rows": [
+      7,
+      8
+     ],
+     "why": "He takes it to prevent infection, not to treat one, so feeling well is not a reason to stop."
+    },
+    {
+     "t": "It helps prevent infection until his wound has healed",
+     "role": "do not",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "The reason for it is the missing spleen, not the surgical wound."
+    },
+    {
+     "t": "It treats infection and should be changed to amoxicillin",
+     "role": "do not",
+     "rows": [
+      2,
+      8
+     ],
+     "why": "Amoxicillin is another penicillin; there is no infection to treat and no reason to change."
+    },
+    {
+     "t": "It helps prevent infection but works only for short courses",
+     "role": "do not",
+     "rows": [
+      9,
+      8
+     ],
+     "why": "People taking it for prevention may take it for longer, sometimes for life."
+    }
+   ],
+   "idea": "Phenoxymethylpenicillin helps prevent infection after spleen removal and is sometimes taken for life."
+  },
+  {
+   "id": "penv-sba-ecoli",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 30-year-old woman has a urinary tract infection. A urine culture grows Escherichia coli, a Gram-negative bacterium. She has some phenoxymethylpenicillin left from a sore throat last year and asks if she could take that.",
+   "task": "What best explains why it is a poor choice?",
+   "options": [
+    {
+     "t": "It has a narrow spectrum that covers Gram-positive bacteria",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "It acts on the bacterial ribosome, which Gram-negative bacteria lack",
+     "role": "do not",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "It acts on the cell wall, by blocking the making of peptidoglycan."
+    },
+    {
+     "t": "It is used only to prevent infections, so it cannot treat one",
+     "role": "do not",
+     "rows": [
+      7,
+      4
+     ],
+     "why": "It is used to treat some ear, throat, chest and skin infections as well."
+    },
+    {
+     "t": "It stops working after one course because streptococci resist it",
+     "role": "do not",
+     "rows": [
+      6,
+      4
+     ],
+     "why": "Group A streptococci have no known resistance to penicillin."
+    },
+    {
+     "t": "It is unsafe for women who could become pregnant",
+     "role": "do not",
+     "rows": [
+      17,
+      4
+     ],
+     "why": "It can usually be taken in pregnancy."
+    }
+   ],
+   "idea": "Phenoxymethylpenicillin is effective against Gram-positive bacteria, with a narrow spectrum of activity."
+  },
+  {
+   "id": "penv-sba-vomit",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 41-year-old woman with a streptococcal throat infection is being considered for phenoxymethylpenicillin tablets. She has diabetes with gastroparesis and vomits most days. She is breastfeeding, had a mild fungal nail infection last year, and drinks one glass of wine a week.",
+   "task": "Which feature argues most strongly against this drug?",
+   "options": [
+    {
+     "t": "Vomiting most days",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Breastfeeding",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "It can usually be taken while breastfeeding, after checking with a professional."
+    },
+    {
+     "t": "Weekly glass of wine",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      16
+     ],
+     "why": "People are advised to limit alcohol while taking it; this small amount is a lesser concern."
+    },
+    {
+     "t": "Streptococcal infection",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "Narrow-spectrum antibiotics suit this infection, and group A streptococci have no known penicillin resistance."
+    },
+    {
+     "t": "Past fungal infection",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "A past nail infection is not an allergic reaction to a drug."
+    }
+   ],
+   "idea": "Phenoxymethylpenicillin may not be suitable for people with a stomach condition that regularly makes them vomit."
+  },
+  {
+   "id": "penv-sba-angio",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects and emergencies",
+   "stem": "A 24-year-old Black man took his second dose of phenoxymethylpenicillin an hour ago for tonsillitis. His lips and tongue are now swelling, and his speech is muffled. His blood pressure is normal. He has no wheeze, skin blisters, mouth sores or diarrhoea.",
+   "task": "Which adverse effect fits best?",
+   "options": [
+    {
+     "t": "Angioedema",
+     "role": "key",
+     "rows": [
+      12,
+      11
+     ]
+    },
+    {
+     "t": "Stevens-Johnson syndrome",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "This would show as a painful rash, blisters, or sores in the mouth, eyes or genitals."
+    },
+    {
+     "t": "Drug-induced colitis",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Severe diarrhoea with blood or mucus would suggest this; he has none."
+    },
+    {
+     "t": "Common stomach upset",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "Sickness and diarrhoea are common, but they do not cause lip and tongue swelling."
+    },
+    {
+     "t": "Worsening tonsillitis",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      12
+     ],
+     "why": "The drug is treating his throat infection; sudden lip and tongue swelling after a dose is not explained by it."
+    }
+   ],
+   "idea": "Angioedema caused by phenoxymethylpenicillin causes swelling in areas such as the lips, tongue and face."
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "topic": "Myasthenia gravis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mg-sba-antibody",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Prove it",
+   "stem": "A 31-year-old woman has had double vision and drooping of the left eyelid for six weeks, worse in the evenings. Her voice becomes nasal by the end of a long phone call. After looking up for a minute, both lids droop. Pupils, reflexes and sensation are normal.",
+   "task": "What is the most appropriate first test to confirm the diagnosis?",
+   "options": [
+    {
+     "t": "Acetylcholine receptor antibodies",
+     "role": "key",
+     "rows": [
+      21,
+      16
+     ]
+    },
+    {
+     "t": "CT of the thymus",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "This looks for thymoma once the condition is confirmed or strongly suspected; it does not confirm it."
+    },
+    {
+     "t": "Repetitive nerve stimulation",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "This is the next step if antibodies are negative."
+    },
+    {
+     "t": "Thyroid function tests",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "Thyroid eye disease is a differential, but fatigable lid and voice weakness points to myasthenia."
+    },
+    {
+     "t": "MRI of the brain",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      21
+     ],
+     "why": "Scans may be part of the work-up, but an antibody blood test is the first recommended step."
+    }
+   ],
+   "idea": "In a patient with clinical features of myasthenia gravis, acetylcholine receptor antibody testing is the first recommended step."
+  },
+  {
+   "id": "mg-sba-crisis",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Myasthenic crisis",
+   "stem": "A 64-year-old man with generalised myasthenia gravis has had a chest infection for three days. He is struggling to swallow and speaks in short phrases. Respiratory rate is 32, he is using accessory muscles, and forced vital capacity is falling. Blood gases show type 2 respiratory failure. He has not tolerated non-invasive ventilation.",
+   "task": "What is the most appropriate immediate step?",
+   "options": [
+    {
+     "t": "Intubation and intensive care",
+     "role": "key",
+     "rows": [
+      37,
+      33,
+      35
+     ]
+    },
+    {
+     "t": "Intravenous immunoglobulin on the ward",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      37
+     ],
+     "why": "This is a primary treatment for crisis, but his breathing must be supported first."
+    },
+    {
+     "t": "A larger dose of pyridostigmine",
+     "role": "do not",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "High doses can lead to cholinergic crisis and increase bronchial secretions."
+    },
+    {
+     "t": "Urgent surgical thymectomy",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "This is performed where relevant once the disease has been stabilised."
+    },
+    {
+     "t": "Another trial of the ventilation mask",
+     "role": "do not",
+     "rows": [
+      37
+     ],
+     "why": "A patient who cannot tolerate non-invasive ventilation must be intubated."
+    }
+   ],
+   "idea": "In myasthenic crisis, a patient who tires on or cannot tolerate non-invasive ventilation must be intubated and ventilated in intensive care."
+  },
+  {
+   "id": "mg-sba-cholinergic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Ease the symptoms",
+   "stem": "A 58-year-old woman with myasthenia gravis has doubled her tablets over a week because of tiredness. She now has worsening weakness, abdominal cramps, diarrhoea, sweating and pooling saliva. Pulse is 46. She has no fever or cough. She takes pyridostigmine and no other medicines.",
+   "task": "What is the most likely cause of her worsening weakness?",
+   "options": [
+    {
+     "t": "Cholinergic crisis",
+     "role": "key",
+     "rows": [
+      27,
+      26
+     ]
+    },
+    {
+     "t": "Myasthenic crisis",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      34
+     ],
+     "why": "Weakness worsens here too, but cramps, sweating and a slow pulse after extra tablets point to drug excess."
+    },
+    {
+     "t": "Paradoxical steroid effect",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This can follow high-dose corticosteroids, which she does not take."
+    },
+    {
+     "t": "Spread of ocular disease",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Spread usually happens over weeks to years and does not cause cramps, sweating or a slow pulse."
+    },
+    {
+     "t": "Growth of a thymoma",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      24
+     ],
+     "why": "This tumour is linked with the condition, but does not explain cholinergic symptoms."
+    }
+   ],
+   "idea": "High doses of pyridostigmine can lead to cholinergic crisis, in which weakness worsens because of drug excess rather than the disease."
+  },
+  {
+   "id": "mg-sba-steroid",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Calm the immune system",
+   "stem": "A 45-year-old man with generalised myasthenia gravis was started on high-dose prednisolone five days ago. His swallowing and arm strength are now worse than before treatment. He has no fever and has taken his pyridostigmine as usual. He has no cramps, sweating or salivation. Chest X-ray and white cell count are normal.",
+   "task": "What best explains his deterioration?",
+   "options": [
+    {
+     "t": "A paradoxical effect of the steroid",
+     "role": "key",
+     "rows": [
+      29,
+      34
+     ]
+    },
+    {
+     "t": "Cholinergic crisis",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "This follows high doses of pyridostigmine and brings cramps, sweating and salivation."
+    },
+    {
+     "t": "Aspiration pneumonia",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "This can trigger worsening, but his temperature and chest X-ray are normal."
+    },
+    {
+     "t": "Relapse from dose reduction",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "Relapse can occur as a steroid is reduced, but his has only just been started."
+    },
+    {
+     "t": "Loss of pyridostigmine effect",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      29
+     ],
+     "why": "He takes it as usual, and the timing fits the start of high-dose steroid."
+    }
+   ],
+   "idea": "Starting high-dose corticosteroids can cause a paradoxical worsening of myasthenia gravis."
+  },
+  {
+   "id": "mg-sba-thymoma",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Calm the immune system",
+   "stem": "A 52-year-old woman has newly confirmed generalised myasthenia gravis with positive acetylcholine receptor antibodies. CT shows a well-defined mass in the anterior mediastinum, and thymoma is diagnosed. Pyridostigmine and prednisolone have stabilised her. Breathing and swallowing are normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Surgical removal of the mass",
+     "role": "key",
+     "rows": [
+      32,
+      31
+     ]
+    },
+    {
+     "t": "Repeat imaging in twelve months",
+     "role": "do not",
+     "rows": [
+      32
+     ],
+     "why": "A thymoma occurring with myasthenia gravis should always be surgically removed."
+    },
+    {
+     "t": "Plasma exchange every month",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "This treats crisis or significant relapse; she is stable."
+    },
+    {
+     "t": "Steroid withdrawal and review",
+     "role": "do not",
+     "rows": [
+      30,
+      34
+     ],
+     "why": "Relapse can follow steroid reduction, and this would leave the thymoma in place."
+    },
+    {
+     "t": "Azathioprine in place of surgery",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      32
+     ],
+     "why": "This may be added if she relapses as steroids are reduced; it does not remove a thymoma."
+    }
+   ],
+   "idea": "A thymoma occurring with myasthenia gravis should always be surgically removed."
+  },
+  {
+   "id": "mg-sba-seroneg",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Prove it",
+   "stem": "A 38-year-old man has had three months of drooping eyelids, tiring when he chews, and weak shoulders by evening. Acetylcholine receptor and MuSK antibody tests are both negative. Reflexes, sensation and thyroid function are normal. The clinical picture still strongly suggests myasthenia gravis.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Repetitive nerve stimulation",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Repeat antibody testing in a year",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Electrodiagnostic tests are the next step when antibodies are negative."
+    },
+    {
+     "t": "Muscle biopsy of the deltoid",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      22
+     ],
+     "why": "Other muscle disorders can mimic ocular disease, but electrodiagnostic tests come next."
+    },
+    {
+     "t": "Orbital CT for thyroid eye disease",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This can mimic ocular myasthenia, but he has fatigable jaw and shoulder weakness."
+    },
+    {
+     "t": "Lumbar puncture",
+     "role": "do not",
+     "rows": [
+      22,
+      16
+     ],
+     "why": "Fatigable weakness points to the neuromuscular junction, so nerve stimulation tests come next."
+    }
+   ],
+   "idea": "In a patient with features of myasthenia but negative antibodies, electrodiagnostic tests are the next step."
+  }
+ ]
+}

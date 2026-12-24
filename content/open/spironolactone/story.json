@@ -1,0 +1,142 @@
+{
+  "topic": "Spironolactone",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how spironolactone blocks aldosterone, its uses in heart failure, ascites and high blood pressure, high potassium, breast changes, interactions and blood tests.",
+  "not_covered": "The gaps list the potassium levels at which the dose changes, the timing of blood tests, and emergency treatment of high potassium.",
+  "idea": "Spironolactone blocks aldosterone, so the kidney loses sodium and keeps potassium; hyperkalaemia is the danger, especially with poor renal function or an ACE inhibitor.",
+  "idea_rows": [
+    2,
+    6,
+    16
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Spironolactone is a competitive aldosterone antagonist.",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It increases sodium excretion and reduces potassium loss at the distal renal tubule."
+        },
+        {
+          "row": 5,
+          "short": "Its sodium-losing effect is delayed by several days."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Spironolactone is used for oedema and heart failure.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It is also used for high blood pressure if other medicines have not worked."
+        },
+        {
+          "row": 4,
+          "short": "It is the first choice for ascites in a person with cirrhosis."
+        }
+      ]
+    },
+    {
+      "h": "Side effects and why",
+      "bridge": "Hyperkalaemia can occur because spironolactone reduces potassium loss.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "The risk is greater in people with impaired renal function."
+        },
+        {
+          "row": 7,
+          "short": "Hyperkalaemia can cause muscle weakness, tiredness, numbness and arrhythmia."
+        },
+        {
+          "row": 8,
+          "short": "Spironolactone also acts on androgen and progesterone receptors, so it can cause gynaecomastia and irregular menstruation."
+        },
+        {
+          "row": 9,
+          "short": "In a meta-analysis, spironolactone but not eplerenone markedly increased gynaecomastia."
+        },
+        {
+          "row": 10,
+          "short": "Dizziness, nausea, cramps, tiredness and breast pain or enlargement are common."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Spironolactone should not be used with severe renal impairment or existing hyperkalaemia.",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Addison's disease, an inability to pass urine properly and past high potassium are other reasons it may not suit."
+        },
+        {
+          "row": 16,
+          "short": "An ACE inhibitor or angiotensin receptor blocker increases the risk of severe hyperkalaemia, so the combination should be used with caution."
+        },
+        {
+          "row": 18,
+          "short": "Trimethoprim, as in co-trimoxazole, reduces potassium excretion; co-trimoxazole is linked with hyperkalaemia admissions and cardiac arrest in older people on spironolactone."
+        },
+        {
+          "row": 19,
+          "short": "NSAIDs, digoxin, eplerenone and potassium supplements may not mix well with it."
+        },
+        {
+          "row": 20,
+          "short": "Bananas, avocados and salt substitutes such as Lo-Salt can raise potassium further."
+        },
+        {
+          "row": 14,
+          "short": "It is not usually recommended in pregnancy."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and stopping",
+      "bridge": "Serum potassium and renal function should be monitored regularly when it is combined with an ACE inhibitor or angiotensin receptor blocker.",
+      "pts": [
+        {
+          "row": 17,
+          "short": "If the combination is essential, the lowest effective doses of both should be used."
+        },
+        {
+          "row": 22,
+          "short": "If hyperkalaemia develops on the combination, treatment should be interrupted or stopped."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Spironolactone",
+          "url": "https://www.nhs.uk/medicines/spironolactone/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Spironolactone increases sodium excretion and reduces potassium loss.",
+    "It should not be used in people with severe renal impairment or pre-existing hyperkalaemia.",
+    "With an ACE inhibitor or angiotensin receptor blocker, serum potassium and renal function should be monitored regularly."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The potassium levels at which the dose is changed"
+    },
+    {
+      "t": "When blood tests are due after starting"
+    },
+    {
+      "t": "Emergency treatment of high potassium"
+    }
+  ]
+}

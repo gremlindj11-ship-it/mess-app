@@ -1,0 +1,32 @@
+# Bone cancer: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc11723950, nhs-bone-cancer-symptoms, nhs-bone-cancer-causes, nhs-bone-cancer-treatment.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | pathophysiology | most | core | pmc11723950 | b13.s1-s2+b18.s1+b21.s1+b8.s3 | Among primary malignant bone tumours (PMBT), chondrosarcoma | is | the most common overall and more common in older patients, while osteosarcoma is the second most frequent and Ewing sarcoma is the second most common in children and adolescents.
+1p | risk factors | most | core | pmc11723950 | b8.s1 | In childhood, the two major diagnoses among primary malignant bone tumours | are | osteosarcoma and Ewing sarcoma.
+2 | pathophysiology | usually | core | pmc11723950 | b20.s1 | Osteosarcoma | usually arises in | the metaphysis of the long bones of the limbs, most commonly around the knee.
+3 | mechanism | most | core | pmc11723950 | b22.s3 | Ewing sarcoma | is characterised by | a rearrangement between a FET family gene, most commonly EWSR1, and an ETS family gene, most commonly FLI1.
+4 | risk factors | always | core | pmc11723950 | b20.s3 | Risk factors for osteosarcoma | include | previous radiation therapy, Paget's disease of bone, and germ-line conditions such as Li-Fraumeni syndrome and familial retinoblastoma.
+5 | clinical features | most | core | pmc11723950 | b30.s1 | The most common symptoms of primary malignant bone tumours | are | pain and a lump or swelling, either or both.
+5 | clinical features | always | core | pmc11723950 | b42.s1-s2 | Bone pain at night, a red flag symptom for primary malignant bone tumours, | needs | investigation.
+5p | clinical features | may | core | nhs-bone-cancer-symptoms | b2+b5 | Bone cancer close to a joint | may cause | difficulty moving the joint and a limp.
+6 | clinical features | may | core | pmc11723950 | b30.s2+b30.s5 | Some patients with primary malignant bone tumours | present with | a pathological fracture, and those with spinal tumours may present with spinal cord compression or other neurological symptoms.
+10,8p | clinical features | do not | core | pmc11723950 | b30.s8 | A history of recent injury | does not exclude | a primary malignant bone tumour.
+7 | differential | most | core | pmc11723950 | b9.s1 | In adults with a tumour in bone, metastatic carcinoma (usually from bronchus, breast, thyroid, kidney or prostate) and blood cancers such as myeloma or lymphoma | considerably outnumber | primary malignant bone tumours, especially in older adults.
+7p | differential | most | extension | pmc11723950 | b8.s1-s2 | In very young children, metastatic neuroblastoma and eosinophilic granuloma in bone | are more common than | osteosarcoma and Ewing sarcoma.
+8 | differential | may | extension | pmc11723950 | b14.s1 | Low-grade chondrosarcoma | can be difficult to tell apart from | enchondroma, a benign cartilage tumour.
+11 | investigations | always | core | pmc11723950 | b43+b47 | The first investigation of choice for a suspected primary malignant bone tumour | is | a plain X-ray.
+11p | investigations | always | core | pmc11723950 | b44+b45 | X-ray features that need further investigation for a primary malignant bone tumour | include | bone destruction, new bone formation, periosteal swelling and soft tissue swelling.
+9 | investigations | may | core | pmc11723950 | b37 | A normal X-ray | does not exclude | a primary malignant bone tumour, so persistent pain or a mass needs an urgent MRI scan or referral to a bone sarcoma centre.
+11p | investigations | should | core | pmc11723950 | b50.s1 | Confirmed primary malignant bone tumours | should have | staging investigations that include a CT scan of the chest.
+11p | investigations | always | extension | pmc11723950 | b55.s1-s2 | Primary malignant bone tumours | have no | specific diagnostic blood test, although ESR, alkaline phosphatase and lactate dehydrogenase may help with prognosis.
+7p,13p | investigations | may | core | pmc11723950 | b39.s1-s2 | In an older adult with a suspicious bone lesion, metastatic carcinoma is likely, so suitable tests before referral for a primary malignant bone tumour | include | CT of the chest, abdomen and pelvis, whole skeletal imaging and a myeloma screen.
+12 | investigations | should | core | pmc11723950 | b59.s1 | Biopsy, the definitive diagnostic test for a primary malignant bone tumour, | should be performed at | a bone sarcoma centre in consultation with the surgical team.
+13,16 | management | should | core | pmc11723950 | b40.s1-s2 | Patients with a suspected primary malignant bone tumour | should be referred | urgently to a bone sarcoma centre before any biopsy, because a poorly performed biopsy can compromise treatment.
+14p | management | always | core | pmc11723950 | b133.h+b133.s1 | Curative treatment for high-grade osteosarcoma | comprises | chemotherapy before surgery, surgical resection and then more chemotherapy.
+14p | management | usually | core | pmc11723950 | b90.s2+b129 | Chondrosarcoma | is managed by | surgical excision with wide margins, with chemotherapy considered only in dedifferentiated and mesenchymal variants.
+14p | management | may | core | pmc11723950 | b98.s1-s2+b204.s1 | In Ewing sarcoma, chemotherapy is standard, and radiotherapy | can be used | as definitive treatment of the primary tumour or combined with surgery.
+14p | management | do not | core | pmc11723950 | b153+b158 | In osteosarcoma, radiotherapy after surgery | is not recommended | routinely.
+15 | management | do not | core | pmc11723950 | b102 | A pathological fracture through a suspected primary malignant bone tumour | needs | external splintage or immobilisation and pain control until the diagnosis is made; internal fixation is contraindicated.
+17p | complications | may | core | pmc11723950 | b232.s1 | Second cancers | may arise in | survivors of bone sarcoma, whether or not related to treatment.
+17p | management | may | core | pmc11723950 | b153+b161 | In osteosarcoma, removing lung metastases, if possible, | may | prolong survival.
