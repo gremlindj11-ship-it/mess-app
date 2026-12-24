@@ -1,0 +1,333 @@
+{
+ "topic": "Hypoglycaemia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hypo-sba-cpep",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Hypoglycaemia without diabetes",
+   "stem": "A 34-year-old woman without diabetes is found drowsy and sweating at work. Her laboratory glucose is 1.9 mmol/L and she recovers fully after glucose is given. Blood taken before treatment shows a very high insulin with a suppressed C-peptide. Cortisol and kidney function are normal.",
+   "task": "What is the most likely cause of the hypoglycaemia?",
+   "options": [
+    {
+     "t": "Injected insulin",
+     "role": "key",
+     "rows": [
+      45
+     ]
+    },
+    {
+     "t": "Insulinoma",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      45
+     ],
+     "why": "Insulin made by the body comes with a high C-peptide; hers is suppressed."
+    },
+    {
+     "t": "Sulfonylurea use",
+     "role": "elsewhere",
+     "rows": [
+      46,
+      44
+     ],
+     "why": "This can look identical to insulinoma, with a high C-peptide."
+    },
+    {
+     "t": "Addison's disease",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      45
+     ],
+     "why": "This can cause low blood sugar, but it does not explain a very high insulin."
+    },
+    {
+     "t": "Malnutrition",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      45
+     ],
+     "why": "This can cause low blood sugar, but it does not explain a very high insulin."
+    }
+   ],
+   "idea": "Hypoglycaemia caused by injected insulin shows inappropriately high insulin with low or suppressed C-peptide."
+  },
+  {
+   "id": "hypo-sba-su",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What goes wrong, and preventing it",
+   "stem": "An 83-year-old man with type 2 diabetes has been found confused and clammy twice this month, with a glucose of 2.6 mmol/L each time. He eats regular meals and drinks no alcohol. He takes gliclazide and metformin. His HbA1c is 45 mmol/mol.",
+   "task": "What is the most appropriate change to his treatment?",
+   "options": [
+    {
+     "t": "Stop the gliclazide",
+     "role": "key",
+     "rows": [
+      37,
+      4
+     ]
+    },
+    {
+     "t": "Stop the metformin",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      37
+     ],
+     "why": "The medicine linked with these episodes is the sulfonylurea, which should be avoided in elderly people."
+    },
+    {
+     "t": "Change gliclazide to glimepiride",
+     "role": "do not",
+     "rows": [
+      4,
+      37
+     ],
+     "why": "Glimepiride is another sulfonylurea that can push blood sugar too low."
+    },
+    {
+     "t": "Change gliclazide to insulin",
+     "role": "do not",
+     "rows": [
+      4,
+      29
+     ],
+     "why": "Low blood sugar is common with insulin, and injected insulin stays high as glucose falls."
+    },
+    {
+     "t": "Keep both and add a bedtime snack",
+     "role": "do not",
+     "rows": [
+      37,
+      5
+     ],
+     "why": "He is already eating regularly; the medicine causing the risk would still be in place."
+    }
+   ],
+   "idea": "In type 2 diabetes, sulfonylureas should be avoided in elderly people, because of the higher risk of hypoglycaemia."
+  },
+  {
+   "id": "hypo-sba-iah",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When the warnings fade",
+   "stem": "A 46-year-old woman has had type 1 diabetes for 28 years. Her partner has twice found her confused with a glucose below 2.5 mmol/L. She used to sweat and shake during hypos but now notices nothing. Her glucose records show several low readings each week.",
+   "task": "Which approach is most likely to bring back her warning symptoms?",
+   "options": [
+    {
+     "t": "Strict avoidance of low glucose",
+     "role": "key",
+     "rows": [
+      33,
+      31
+     ]
+    },
+    {
+     "t": "Tighter glucose targets overnight",
+     "role": "do not",
+     "rows": [
+      31,
+      33
+     ],
+     "why": "More low readings would blunt the hormone response further."
+    },
+    {
+     "t": "Regular glucagon injections",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      33
+     ],
+     "why": "Glucagon treats a severe hypo; it does not restore awareness."
+    },
+    {
+     "t": "Extra exercise before bed",
+     "role": "do not",
+     "rows": [
+      39,
+      31
+     ],
+     "why": "Exercise can cause overnight hypoglycaemia, which would make awareness worse."
+    },
+    {
+     "t": "Adding a sulfonylurea tablet",
+     "role": "do not",
+     "rows": [
+      29,
+      37
+     ],
+     "why": "This keeps insulin levels up and raises the risk of hypoglycaemia."
+    }
+   ],
+   "idea": "In people with impaired awareness of hypoglycaemia, strictly avoiding hypoglycaemia can restore awareness of the symptoms."
+  },
+  {
+   "id": "hypo-sba-addison",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What goes wrong, and preventing it",
+   "stem": "A 31-year-old man with type 1 diabetes has had frequent hypos for two months, although he has halved his insulin doses. He is tired, has lost 5 kg and feels faint on standing. Blood pressure is 94/60 mmHg. Creatinine is normal. He drinks no alcohol and his exercise has not changed.",
+   "task": "What is the most likely underlying cause?",
+   "options": [
+    {
+     "t": "Primary hypoadrenalism",
+     "role": "key",
+     "rows": [
+      41,
+      19
+     ]
+    },
+    {
+     "t": "Chronic kidney failure",
+     "role": "elsewhere",
+     "rows": [
+      40
+     ],
+     "why": "This reduces insulin clearance, but his creatinine is normal."
+    },
+    {
+     "t": "Insulinoma",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      19
+     ],
+     "why": "This is a rare cause in people without diabetes; it does not explain his low blood pressure."
+    },
+    {
+     "t": "Impaired hypoglycaemia awareness",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "This hides the symptoms of hypos; it does not lower insulin needs."
+    },
+    {
+     "t": "Insulin injection site problems",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      41
+     ],
+     "why": "Injection problems can cause hypos, but not weight loss and faintness on standing."
+    }
+   ],
+   "idea": "In type 1 diabetes, new hypoglycaemia and falling insulin requirements may be a presentation of Addison's disease."
+  },
+  {
+   "id": "hypo-sba-alcohol",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What drives glucose down",
+   "stem": "A 20-year-old student with type 1 diabetes is brought in by ambulance at 5 am with a glucose of 1.8 mmol/L. She had spent the evening at a bar drinking vodka and ate her usual dinner. She took her usual insulin, did no exercise and has never had a severe hypo before.",
+   "task": "Which effect of the evening best explains her hypoglycaemia?",
+   "options": [
+    {
+     "t": "Reduced release of the body's own glucose",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Raised sensitivity to insulin in muscle",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      38
+     ],
+     "why": "This follows exercise, which she did not do."
+    },
+    {
+     "t": "Reduced clearance of insulin by the kidney",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      38
+     ],
+     "why": "This happens in renal failure, not after an evening of drinking."
+    },
+    {
+     "t": "Blunted hormone response from repeated hypos",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      38
+     ],
+     "why": "This needs recurrent episodes; this is her first severe hypo."
+    },
+    {
+     "t": "Increased insulin secretion by the pancreas",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      29
+     ],
+     "why": "In type 1 diabetes the insulin is injected; extra secretion is the problem in insulinoma."
+    }
+   ],
+   "idea": "Alcohol is a risk factor for severe hypoglycaemia because it reduces the body's own glucose production and release."
+  },
+  {
+   "id": "hypo-sba-whipple",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Hypoglycaemia without diabetes",
+   "stem": "A 39-year-old man without diabetes has had several spells of confusion and odd behaviour before breakfast. He feels well in clinic and his glucose is normal. The team wants to establish whether these spells are truly hypoglycaemia before looking for a cause.",
+   "task": "Which finding during a spell would best confirm this?",
+   "options": [
+    {
+     "t": "Low laboratory glucose, with relief once raised",
+     "role": "key",
+     "rows": [
+      42
+     ]
+    },
+    {
+     "t": "Raised serum insulin, with a high C-peptide level",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      44
+     ],
+     "why": "These tests look for the cause once hypoglycaemia has been documented."
+    },
+    {
+     "t": "Sweating and hunger, with recovery after resting",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      42
+     ],
+     "why": "Symptoms alone are not enough: a low glucose and relief when it is raised are needed."
+    },
+    {
+     "t": "Low glucose in a tube left overnight before testing",
+     "role": "do not",
+     "rows": [
+      47,
+      42
+     ],
+     "why": "Delayed separation of the blood cells can make the result falsely low."
+    },
+    {
+     "t": "Low serum cortisol, with a normal blood pressure",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      42
+     ],
+     "why": "Adrenal failure is one possible cause, but this does not show that glucose was low."
+    }
+   ],
+   "idea": "In adults without diabetes, verifying hypoglycaemia needs Whipple's triad."
+  }
+ ]
+}

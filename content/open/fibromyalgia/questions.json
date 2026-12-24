@@ -1,0 +1,277 @@
+{
+ "topic": "Fibromyalgia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "fm-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Explain, move, support",
+   "stem": "A 41-year-old woman has had widespread pain, poor sleep and tiredness for ten months. She has soreness in many areas but no swollen joints. Full blood count, thyroid function, CRP and creatine kinase are normal. She fears that her joints are wearing out.",
+   "task": "What is the most appropriate first step?",
+   "options": [
+    {
+     "t": "Explain the diagnosis and plan graded activity",
+     "role": "key",
+     "rows": [
+      18,
+      19,
+      21
+     ]
+    },
+    {
+     "t": "Start regular codeine, and review in a month",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Pure opioids give a poor response here and can increase sensitivity to pain."
+    },
+    {
+     "t": "Request a whole-body MRI to look for damage",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      3
+     ],
+     "why": "There is no tissue damage to find, and no scan can confirm the diagnosis."
+    },
+    {
+     "t": "Start naproxen with a stomach-protecting drug",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This suits inflammatory pain, which she does not have."
+    },
+    {
+     "t": "Advise rest until the pain has settled",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Activity is usually built up slowly; rest gives none of the benefit of exercise."
+    }
+   ],
+   "idea": "Education is the first step in fibromyalgia, with slowly increasing exercise."
+  },
+  {
+   "id": "fm-sba-drug",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Explain, move, support",
+   "stem": "A 47-year-old man with fibromyalgia has kept up a graded swimming programme and has finished a course of CBT. His main problem is still broken sleep with aching at night. His mood is good, and his ECG is normal.",
+   "task": "Which medicine is most appropriate to discuss?",
+   "options": [
+    {
+     "t": "Amitriptyline",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Oxycodone",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Pure opioids are contraindicated because the response is poor and pain sensitivity can rise."
+    },
+    {
+     "t": "Ibuprofen",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This treats inflammatory pain, and fibromyalgia does not respond to it."
+    },
+    {
+     "t": "Duloxetine",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This is preferred when depression is prominent, but his mood is good and sleep is the problem."
+    },
+    {
+     "t": "Codeine",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "This is also a pure opioid, with a poor response and a risk of more pain sensitivity."
+    }
+   ],
+   "idea": "Amitriptyline is preferred in fibromyalgia when sleep disturbance is prominent."
+  },
+  {
+   "id": "fm-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Diagnosed from the story",
+   "stem": "A 36-year-old woman has had pain in her neck, back, arms and thighs for a year. She wakes unrefreshed and loses her train of thought at work. Light pressure over many muscles is painful. Strength and joints are normal, and ESR, creatine kinase and thyroid function are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Fibromyalgia",
+     "role": "key",
+     "rows": [
+      2,
+      12,
+      10,
+      13
+     ]
+    },
+    {
+     "t": "Polymyositis",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      15
+     ],
+     "why": "This causes true weakness with a raised creatine kinase, and hers are normal."
+    },
+    {
+     "t": "Rheumatoid arthritis",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      12
+     ],
+     "why": "This causes swollen joints, but she has no visible joint signs."
+    },
+    {
+     "t": "Hypothyroidism",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This can cause similar tiredness and aching, but her thyroid function is normal."
+    },
+    {
+     "t": "Systemic lupus erythematosus",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      12
+     ],
+     "why": "This can cause pain and tiredness, but she has no rash, joint swelling or raised ESR."
+    }
+   ],
+   "idea": "Long-term widespread pain with poor sleep, poor concentration and no visible signs fits fibromyalgia."
+  },
+  {
+   "id": "fm-sba-ra",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Diagnosed from the story",
+   "stem": "A 52-year-old woman with rheumatoid arthritis takes methotrexate. For six months she has had pain all over, poor sleep and poor concentration. She has no swollen joints, CRP is 2 mg/L and ultrasound shows no synovitis.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Assess her for fibromyalgia",
+     "role": "key",
+     "rows": [
+      17,
+      7,
+      13
+     ]
+    },
+    {
+     "t": "Add a biological drug",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      12
+     ],
+     "why": "This is for active joint inflammation, and she has none."
+    },
+    {
+     "t": "Give a course of prednisolone",
+     "role": "do not",
+     "rows": [
+      26,
+      3
+     ],
+     "why": "There is no inflammation to treat, so a steroid adds harm without benefit."
+    },
+    {
+     "t": "Stop her methotrexate",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Her arthritis is controlled, and a second diagnosis does not replace the first."
+    },
+    {
+     "t": "Arrange nerve conduction studies",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "No test confirms the likely diagnosis, and she has no signs of a nerve lesion."
+    }
+   ],
+   "idea": "Another disease does not exclude fibromyalgia, which may be more likely with autoimmune conditions."
+  },
+  {
+   "id": "fm-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Pain that is amplified",
+   "stem": "A 44-year-old woman with fibromyalgia finds that a light hug is painful. She asks how this can be when her scans and blood tests are normal.",
+   "task": "Which explanation is most accurate?",
+   "options": [
+    {
+     "t": "Pain signals are amplified in the central nervous system",
+     "role": "key",
+     "rows": [
+      4,
+      5,
+      3
+     ]
+    },
+    {
+     "t": "Low-grade inflammation is slowly damaging her muscle fibres",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      26
+     ],
+     "why": "There is no organic damage, and NSAIDs aimed at inflammation do not help."
+    },
+    {
+     "t": "Uric acid crystals are irritating the lining of her joints",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This is gout, which causes a visibly swollen, inflamed joint."
+    },
+    {
+     "t": "Loss of cartilage is exposing nerve endings within her joints",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      19
+     ],
+     "why": "This is osteoarthritis; fibromyalgia is not progressive joint wear."
+    },
+    {
+     "t": "Trapped nerves in her neck are sending pain down her arms",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      2
+     ],
+     "why": "This causes pain in one nerve's territory, not pain all over."
+    }
+   ],
+   "idea": "Central sensitisation amplifies nerve signals, causing allodynia and hyperalgesia."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+# Indapamide: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-indapamide-about, pmc10722273, pmc13764195, pmc9865833.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | mechanism | always | core | nhs-indapamide-about | b2+b3 | Indapamide | is | a diuretic, so it makes people pass more urine.
+1p | mechanism | always | core | pmc10722273 | b59.s1+b59.s3 | Thiazide and thiazide-like diuretics | inhibit | the sodium-chloride transporter in the distal convoluted tubule, which increases sodium and chloride excretion.
+2 | indications | always | core | nhs-indapamide-about | b4 | Indapamide | can lower | blood pressure in people with hypertension and help reduce the risk of heart attacks and stroke.
+3p | side effects | rarely | core | nhs-indapamide-about | b32+b33+b35 | Low blood potassium, a possible serious side effect of indapamide, | can cause | tiredness, constipation, muscle pain or cramps and arrhythmia.
+3p | mechanism | always | core | pmc13764195 | b61.s1 | Thiazide and loop diuretics | are | the main causes of drug-induced hypokalaemia, through increased distal sodium delivery and aldosterone-mediated potassium secretion.
+5 | side effects | may | core | pmc10722273 | b59.s1+b59.s4 | Thiazide and thiazide-like diuretics | can cause | hypokalaemia, hyperglycaemia, hypercalcaemia, hyperlipidaemia and hyperuricaemia.
+5p,15 | mechanism | may | extension | pmc10722273 | b66.s1-s4 | Hyperglycaemia with thiazides and thiazide-like diuretics | is linked to | hypokalaemia: low potassium keeps beta cells in the pancreas hyperpolarised, so calcium does not enter and less insulin is released.
+4p | mechanism | always | core | pmc13764195 | b37.s1-s2 | Thiazides, the single most important cause of drug-induced hyponatraemia, | impair | urinary dilution in the distal convoluted tubule, so even a modest water intake can lower serum sodium.
+4p,14 | side effects | should | core | pmc13764195 | b40.s5 | Thiazide-associated hyponatraemia | should be considered a leading possibility, while other causes are evaluated in parallel in | an older woman who presents with confusion, a fall or vomiting a few weeks after starting a thiazide.
+13 | differential | usually | core | pmc9865833 | b16.s1 | Low sodium caused by a diuretic | is more likely with | a thiazide-type diuretic than with a loop diuretic, because they act at different sites in the tubule.
+6 | side effects | some | core | nhs-indapamide-about | b24+b25+b26+b27+b28 | Common side effects of indapamide | include | a bumpy, red rash, headaches, nausea, and low blood pressure that can cause dizziness, especially on standing.
+6p,11p | side effects | may | core | nhs-indapamide-about | b29 | Indapamide | may make people | pass urine more often at first, but this should return to normal after a few weeks.
+6p | side effects | rarely | extension | nhs-indapamide-about | b32+b33+b36 | Acute pancreatitis, with sudden, severe abdominal pain, | is | a possible serious side effect of indapamide.
+7 | cautions | may | core | nhs-indapamide-about | b42+b43+b44+b45+b46+b47+b48+b49 | Indapamide | may not be suitable for people with | a past allergic reaction or serious side effect from it or a similar medicine, diabetes, kidney or liver disease, gout, a heart rhythm problem, Addison's disease, low potassium or salt levels, or high calcium.
+8 | cautions | usually | core | nhs-indapamide-about | b52+b54 | Indapamide | is not usually recommended | during pregnancy or used during breastfeeding.
+9p | interactions | may | core | nhs-indapamide-about | b55+b56+b57+b58+b59 | NSAIDs such as ibuprofen, calcium supplements and lithium | may not mix well with | indapamide.
+9p | interactions | may | core | nhs-indapamide-about | b55+b56+b60+b61+b62+b63 | Tricyclic antidepressants such as amitriptyline and nortriptyline, allopurinol, some heart rhythm medicines and other blood pressure medicines | may not mix well with | indapamide.
+10 | monitoring | may | core | nhs-indapamide-about | b11 | Regular blood tests | may be needed to check | that indapamide is not affecting potassium levels.
+11p | cautions | may | core | nhs-indapamide-about | b12+b13 | People taking indapamide who have vomiting, diarrhoea or a fever | are at risk of | dehydration and should ask a pharmacist or doctor for advice, or follow the advice already given.
+11p | management | should | core | nhs-indapamide-about | b7+b8 | Indapamide | is taken | in the morning.
+9p | interactions | may | core | nhs-indapamide-about | b65 | Alcohol | may be best avoided with | indapamide, because it can increase the risk of low blood pressure.
+12 | side effects | may | core | nhs-indapamide-about | b17 | An extra dose of indapamide is unlikely to cause problems, | but taking too much | can sometimes be dangerous, so medical advice is important.

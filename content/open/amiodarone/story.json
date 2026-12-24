@@ -1,0 +1,175 @@
+{
+  "topic": "Amiodarone",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how amiodarone works, why it lasts so long, its harm to the lungs, thyroid, liver, heart, eyes and skin, its main interactions, and what to monitor.",
+  "not_covered": "The gaps list giving it through a drip, its place in cardiac arrest, treatment of thyroid harm, and pregnancy.",
+  "idea": "Amiodarone affects many organs and stays in the body for a long time, so patients need regular checks during treatment and after it stops.",
+  "idea_rows": [
+    4,
+    7,
+    23
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Amiodarone is an antiarrhythmic, first classed as class III.",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It has properties of all four antiarrhythmic classes."
+        },
+        {
+          "row": 4,
+          "short": "It has a large volume of distribution and a long half-life, so its effects are prolonged even after it is stopped."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Amiodarone treats certain abnormal heart rhythms, including atrial fibrillation and tachyarrhythmias.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "It is generally reserved for when other treatments cannot be used or have failed."
+        }
+      ]
+    },
+    {
+      "h": "Side effects across the body",
+      "bridge": "Amiodarone can cause serious reactions in many organs.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "These can affect the eyes, heart, lungs, liver, thyroid gland, skin and peripheral nerves."
+        },
+        {
+          "row": 15,
+          "short": "Heart: sinus bradycardia, particularly in older people, and QT prolongation are common."
+        },
+        {
+          "row": 3,
+          "short": "Eyes: long-term use often leaves micro-deposits in the cornea, which usually cause no symptoms and typically clear after stopping."
+        },
+        {
+          "row": 6,
+          "short": "Skin: mainly phototoxic reactions; less often, blue-grey discoloration of the face, ears and hands."
+        },
+        {
+          "row": 16,
+          "short": "Liver: a symptom-free rise in transaminases is frequent and usually transient; hepatitis, cirrhosis and liver failure are far less common."
+        }
+      ]
+    },
+    {
+      "h": "Lungs and thyroid",
+      "bridge": "The lungs and thyroid are commonly affected.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Lungs: it can commonly cause pneumonitis, which in some cases progresses to life-threatening fibrosis."
+        },
+        {
+          "row": 9,
+          "short": "Lung toxicity can cause shortness of breath, a dry cough, fatigue, weight loss and fever."
+        },
+        {
+          "row": 11,
+          "short": "Thyroid: it can commonly lead to hypothyroidism or hyperthyroidism; it is contraindicated with a history of thyroid disorders."
+        },
+        {
+          "row": 12,
+          "short": "The thyroid effects come from both the drug itself and its iodine content."
+        },
+        {
+          "row": 13,
+          "short": "Type I thyrotoxicosis: excess iodine drives hormone synthesis and release, commonly in an abnormal gland."
+        },
+        {
+          "row": 14,
+          "short": "Type II thyrotoxicosis: thyroiditis releases preformed hormone, typically with no earlier thyroid disease."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Amiodarone interacts with many heart medicines.",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Contraindicated in severe sinus node dysfunction with marked sinus bradycardia or syncope, second- or third-degree heart block, and cardiogenic shock."
+        },
+        {
+          "row": 18,
+          "short": "Warfarin: starting amiodarone calls for closer INR monitoring and an expected reduction in the warfarin dose."
+        },
+        {
+          "row": 19,
+          "short": "DOACs: it can increase their serum levels, which may increase the risk of bleeding."
+        },
+        {
+          "row": 20,
+          "short": "Digoxin: it can raise digoxin concentrations too high, so the digoxin dose should be reduced and its level closely monitored."
+        },
+        {
+          "row": 21,
+          "short": "Simvastatin: the combination may increase the risk of rhabdomyolysis."
+        },
+        {
+          "row": 22,
+          "short": "Beta-blockers and non-dihydropyridine calcium channel blockers: sinus bradycardia or atrioventricular block may follow."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and stopping",
+      "bridge": "Liver and thyroid function should be checked before and regularly during treatment.",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Thyroid function should also be checked for several months after stopping."
+        },
+        {
+          "row": 26,
+          "short": "Consider a chest X-ray before starting. Routine imaging is not needed after that, but new or worsening breathing symptoms must be reported; consider CT if lung toxicity is suspected."
+        },
+        {
+          "row": 10,
+          "short": "Lung toxicity is usually, but not always, reversible when the drug is withdrawn early, with or without corticosteroids."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "GOV.UK: Amiodarone, risks and monitoring",
+          "url": "https://www.gov.uk/drug-safety-update/amiodarone-cordarone-x-reminder-of-risks-of-treatment-and-need-for-patient-monitoring-and-supervision"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Amiodarone has a long half-life, so its effects last after it is stopped.",
+    "Check liver and thyroid function before and regularly during amiodarone treatment.",
+    "Starting amiodarone in someone who takes warfarin calls for closer INR monitoring."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How to give it through a drip"
+    },
+    {
+      "t": "Its place in cardiac arrest"
+    },
+    {
+      "t": "How to treat amiodarone thyrotoxicosis"
+    },
+    {
+      "t": "Whether it can be used in pregnancy"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# Atorvastatin: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc13633432, nhs-atorvastatin-about, gov-dsu-statins-benefits, gov-dsu-fusidic-statins, gov-dsu-atorvastatin-interactions, gov-dsu-statins-myasthenia.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | mechanism | always | core | pmc13633432 | b2.s1 | Atorvastatin, a statin, | competitively inhibits | HMG-CoA reductase, which reduces cholesterol synthesis in the liver and increases low-density lipoprotein (LDL) receptors.
+2 | indications | always | core | nhs-atorvastatin-about | b1.s1 | Atorvastatin | is used to | treat high cholesterol and prevent heart attacks and strokes.
+2 | indications | may | core | nhs-atorvastatin-about | b7+b8+b9+b10 | Atorvastatin | may also be prescribed for people with | diabetes, kidney disease or familial hypercholesterolaemia.
+3 | side effects | some | core | nhs-atorvastatin-about | b30+b31+b32+b33+b34+b35+b36+b37 | Common side effects of atorvastatin | include | headache, dizziness, nausea, digestive problems, muscle aches, swollen joints, a blocked or runny nose, nosebleeds and sleep problems.
+4p | side effects | always | core | pmc13633432 | b4.s2 | Statin-associated muscle symptoms | range from | mild myalgia to rare but life-threatening rhabdomyolysis.
+4p | clinical features | rarely | core | nhs-atorvastatin-about | b41+b42+b45 | Muscle inflammation and damage, a possible serious side effect of atorvastatin, | can cause | muscle cramps, severe pain and weakness, and there may also be a high temperature and red or brown urine.
+4p,16 | risk factors | always | core | gov-dsu-statins-benefits | b15.s2-s3 | The risk of myopathy with statins | is dose dependent, and it also rises | when a second medicine can itself cause myopathy or raises the plasma concentration of the statin.
+5 | side effects | rarely | core | nhs-atorvastatin-about | b41+b42+b43+b44 | Possible serious side effects of atorvastatin | include | hepatitis, which can cause jaundice, and pancreatitis, which can cause severe stomach pain.
+6 | side effects | some | core | pmc13633432 | b1.s5+b54.s4 | Atorvastatin | is linked to | a small increase in new-onset diabetes, mostly in patients already near the diagnostic threshold, and the cardiovascular benefit generally remains larger.
+7 | cautions | may | core | nhs-atorvastatin-about | b53+b54+b55+b56+b57+b58 | Atorvastatin | may not be suitable for people with | a past allergic or other serious reaction to a statin, liver or kidney problems, hypothyroidism, a personal or close family history of muscle disease, a past bleed in the brain, or regular heavy alcohol use.
+8p | cautions | always | core | nhs-atorvastatin-about | b62 | Atorvastatin | is not recommended | during pregnancy, because it can affect how the baby develops.
+8p | cautions | should | core | nhs-atorvastatin-about | b63 | Women planning a pregnancy | should stop | atorvastatin in advance, before they start trying to conceive.
+8p | cautions | should | core | nhs-atorvastatin-about | b63 | Atorvastatin | should be stopped | 3 months before trying to conceive.
+8p | cautions | may | extension | nhs-atorvastatin-about | b60 | Atorvastatin | may be possible | during breastfeeding, but a pharmacist or doctor should be asked first.
+9p,16p | interactions | always | core | pmc13633432 | b35.s1-s2 | Strong CYP3A4 inhibitors, ciclosporin, some antivirals and interacting lipid-lowering drugs | can increase | the risk of myopathy with atorvastatin, which is a CYP3A4 substrate.
+9p | interactions | may | core | nhs-atorvastatin-about | b65+b66+b68+b69+b71 | Itraconazole, fluconazole, erythromycin, clarithromycin, diltiazem and verapamil | may not mix well with | atorvastatin.
+10 | interactions | must | core | gov-dsu-fusidic-statins | b6+b7 | Systemic fusidic acid | should not be given with | statins because of a risk of potentially fatal rhabdomyolysis, and if it is essential the statin should be stopped for the whole course.
+11p | interactions | should | core | gov-dsu-atorvastatin-interactions | b20.s1-s2 | Statins may affect coumarin anticoagulation and increase the risk of bleeding, so patients taking warfarin | should have | their INR checked before starting a statin and regularly throughout treatment.
+11p | interactions | should | core | nhs-atorvastatin-about | b76.s1 | Too much grapefruit juice | should be avoided with | atorvastatin, because it can increase the chance of side effects.
+12 | investigations | should | core | pmc13633432 | b27.s4 | Before muscle symptoms are attributed to atorvastatin, | the assessment should consider | the dose, interacting medicines, untreated hypothyroidism, strenuous exercise, frailty and renal impairment.
+13p | management | should | core | gov-dsu-statins-benefits | b35.s1+b35.s3 | People taking statins | should be advised to seek | prompt medical attention if they have muscle problems, and statin treatment should then be reviewed.
+13p | management | usually | core | nhs-atorvastatin-about | b20+b21 | Atorvastatin | is usually taken | for a long time, sometimes for life, and cholesterol may rise again if it is stopped.
+14 | differential | always | extension | pmc13633432 | b8.s5 | Atorvastatin and simvastatin | are susceptible to | CYP3A4-mediated interactions, whereas pravastatin, rosuvastatin and pitavastatin depend less on CYP3A4.
+15 | side effects | rarely | core | gov-dsu-statins-myasthenia | b1 | Statins | have been suspected in | very infrequent reports of new or worsening myasthenia gravis, including ocular myasthenia.

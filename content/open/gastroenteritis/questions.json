@@ -1,0 +1,320 @@
+{
+ "topic": "Gastroenteritis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "gas-sba-hus",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Complications",
+   "stem": "A 4-year-old girl had bloody diarrhoea five days after visiting a petting farm. She is now pale and passing little urine. Blood tests show anaemia with red cell fragments, a low platelet count and a raised creatinine.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Haemolytic uraemic syndrome",
+     "role": "key",
+     "rows": [
+      38,
+      9
+     ]
+    },
+    {
+     "t": "Dehydration from norovirus",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      19
+     ],
+     "why": "Norovirus gives watery diarrhoea, and dehydration would not explain red cell fragments or low platelets."
+    },
+    {
+     "t": "Toxic megacolon",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "This is a risk of anti-motility medicines in shigellosis and does not give this blood picture."
+    },
+    {
+     "t": "Guillain-Barre syndrome",
+     "role": "elsewhere",
+     "rows": [
+      43
+     ],
+     "why": "This affects peripheral nerves after Campylobacter infection."
+    },
+    {
+     "t": "Inflammatory bowel disease",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      38
+     ],
+     "why": "This can cause diarrhoea, but not this triad."
+    }
+   ],
+   "idea": "Haemolytic uraemic syndrome, which can follow STEC infection in children, is a triad of microangiopathic haemolytic anaemia, acute renal failure and thrombocytopenia."
+  },
+  {
+   "id": "gas-sba-stec",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment and prevention",
+   "stem": "A 7-year-old boy has had bloody diarrhoea and cramps for two days after eating an undercooked burger. He is drinking and is not shocked. His kidney function and platelets are normal. A stool PCR is positive for Shiga toxin-producing Escherichia coli.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Rehydration without antibiotics",
+     "role": "key",
+     "rows": [
+      36,
+      28
+     ]
+    },
+    {
+     "t": "Rehydration with ciprofloxacin",
+     "role": "do not",
+     "rows": [
+      36
+     ],
+     "why": "Antibiotics are likely to increase the risk of haemolytic uraemic syndrome in STEC infection."
+    },
+    {
+     "t": "Rehydration with loperamide",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "Medicine to stop diarrhoea should not be given to young children."
+    },
+    {
+     "t": "Fruit juice without antibiotics",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "Fruit juice can make diarrhoea worse."
+    },
+    {
+     "t": "Blood culture, then antibiotics",
+     "role": "do not",
+     "rows": [
+      27,
+      36
+     ],
+     "why": "Cultures come first when antibiotics are planned, but in STEC infection antibiotics are not recommended."
+    }
+   ],
+   "idea": "In STEC infection, antibiotics are likely to increase the risk of complications such as haemolytic uraemic syndrome."
+  },
+  {
+   "id": "gas-sba-gbs",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Complications",
+   "stem": "A 33-year-old man has two days of tingling feet and weakness that has spread up both legs. His ankle reflexes are absent. Two weeks ago he had crampy, bloody diarrhoea after a barbecue.",
+   "task": "Which organism is most likely to have caused the earlier illness?",
+   "options": [
+    {
+     "t": "Campylobacter",
+     "role": "key",
+     "rows": [
+      43,
+      16,
+      7
+     ]
+    },
+    {
+     "t": "Norovirus",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This causes watery diarrhoea with vomiting, not bloody stools."
+    },
+    {
+     "t": "Shigella",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      43
+     ],
+     "why": "This can cause bloody stools, but Campylobacter is the one linked with this nerve illness."
+    },
+    {
+     "t": "Rotavirus",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This is known for severe gastroenteritis in infants and young children."
+    },
+    {
+     "t": "Non-typhoidal Salmonella",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      43
+     ],
+     "why": "This is a foodborne cause of gastroenteritis, but Campylobacter is the one linked with this nerve illness."
+    }
+   ],
+   "idea": "Guillain-Barre syndrome can follow Campylobacter infection, because molecular mimicry creates autoantibodies that react with peripheral nerves."
+  },
+  {
+   "id": "gas-sba-norovirus",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment and prevention",
+   "stem": "A 28-year-old teacher has had sudden vomiting and watery diarrhoea since yesterday. Several pupils are ill. There is no blood in the stool. She is thirsty but keeping down small sips, with a normal pulse and blood pressure.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Oral fluids at home",
+     "role": "key",
+     "rows": [
+      28,
+      29,
+      14
+     ]
+    },
+    {
+     "t": "Oral ciprofloxacin",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Antibiotics have no benefit in acute viral diarrhoea."
+    },
+    {
+     "t": "Admission for intravenous fluids",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "Rehydration can be oral, and most people can be treated at home."
+    },
+    {
+     "t": "Fruit juice and fizzy drinks",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "These can make diarrhoea worse."
+    },
+    {
+     "t": "Emergency ambulance transfer",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is for danger signs such as blood in vomit, confusion or blotchy skin."
+    }
+   ],
+   "idea": "Diarrhoea and vomiting can usually be treated at home, and the most important thing is to have lots of fluids to avoid dehydration."
+  },
+  {
+   "id": "gas-sba-shigella",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment and prevention",
+   "stem": "A 26-year-old man has a temperature of 39 C, cramps, tenesmus and frequent small stools with blood and mucus. Stool culture grows Shigella. He asks for loperamide so that he can travel tomorrow.",
+   "task": "Which complication is the main reason to refuse?",
+   "options": [
+    {
+     "t": "Toxic megacolon",
+     "role": "key",
+     "rows": [
+      32
+     ]
+    },
+    {
+     "t": "Haemolytic uraemic syndrome",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "This is the main concern with antibiotics in STEC infection."
+    },
+    {
+     "t": "Guillain-Barre syndrome",
+     "role": "elsewhere",
+     "rows": [
+      43
+     ],
+     "why": "This can follow Campylobacter, through molecular mimicry."
+    },
+    {
+     "t": "Reactive arthritis",
+     "role": "elsewhere",
+     "rows": [
+      44
+     ],
+     "why": "This is a complication of Campylobacter infection, not of loperamide."
+    },
+    {
+     "t": "Prolonged faecal carriage",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "This is a concern with antibiotics in non-typhoidal Salmonella."
+    }
+   ],
+   "idea": "In shigellosis, anti-motility medicines are not recommended because they can worsen the condition and put patients at risk of toxic megacolon."
+  },
+  {
+   "id": "gas-sba-notify",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Complications",
+   "stem": "A 3-year-old boy with recent bloody diarrhoea is admitted with pallor, low platelets and acute kidney injury. The team suspects haemolytic uraemic syndrome. His first stool sample is negative and a second is pending.",
+   "task": "When should the health protection team be told?",
+   "options": [
+    {
+     "t": "Now, on clinical suspicion",
+     "role": "key",
+     "rows": [
+      39
+     ]
+    },
+    {
+     "t": "When a stool test is positive",
+     "role": "do not",
+     "rows": [
+      39
+     ],
+     "why": "Notification does not depend on the microbiology results."
+    },
+    {
+     "t": "When a second child falls ill",
+     "role": "do not",
+     "rows": [
+      39,
+      40
+     ],
+     "why": "One suspected case is enough."
+    },
+    {
+     "t": "When his kidneys recover",
+     "role": "do not",
+     "rows": [
+      39
+     ],
+     "why": "Notification is made on suspicion, not after recovery."
+    },
+    {
+     "t": "When dialysis is started",
+     "role": "do not",
+     "rows": [
+      39
+     ],
+     "why": "Clinical suspicion is enough; notification does not wait for treatment."
+    }
+   ],
+   "idea": "Haemolytic uraemic syndrome must be notified to the local health protection team on clinical suspicion, whatever the microbiology results."
+  }
+ ]
+}

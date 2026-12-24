@@ -1,0 +1,281 @@
+{
+ "topic": "Impetigo",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "imp-sba-topical",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cream or tablets",
+   "stem": "A 6-year-old girl has had sores on her chin for three days after grazing it. There are three small honey-coloured crusted patches. She has no fever, is playing as usual and has no other medical conditions. Her mother asks for treatment.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Hydrogen peroxide cream",
+     "role": "key",
+     "rows": [
+      16,
+      17,
+      10
+     ]
+    },
+    {
+     "t": "Oral antibiotic course",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "This is indicated for extensive or bullous disease, several body sites or systemic symptoms."
+    },
+    {
+     "t": "Intravenous antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      17
+     ],
+     "why": "Prompt systemic treatment is for scalded skin syndrome; she is well with a few lesions."
+    },
+    {
+     "t": "Nasal antiseptic ointment",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      17
+     ],
+     "why": "This may be used when impetigo keeps coming back."
+    },
+    {
+     "t": "Skin swab before any treatment",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "Swabs help when treatment fails, MRSA is suspected or it recurs."
+    }
+   ],
+   "idea": "Topical treatment is generally preferred for impetigo with a limited number of lesions, and hydrogen peroxide cream is one option."
+  },
+  {
+   "id": "imp-sba-oral",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cream or tablets",
+   "stem": "An 8-year-old boy with atopic eczema has honey-coloured crusts over his face, both arms and his trunk. They have spread over five days and he has had a fever since yesterday. He is drinking well and his skin is not peeling. He has no allergies.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Systemic antibiotics",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Hydrogen peroxide cream",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17,
+      18
+     ],
+     "why": "Topical treatment is generally for a limited number of lesions."
+    },
+    {
+     "t": "Topical antibiotic cream",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "This suits a few lesions; his are extensive and he has a fever."
+    },
+    {
+     "t": "Antiseptic body wash",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      18
+     ],
+     "why": "This may be used to clear bacteria when impetigo keeps coming back."
+    },
+    {
+     "t": "Emollient cream alone",
+     "role": "do not",
+     "rows": [
+      15,
+      18
+     ],
+     "why": "Eczema makes skin itchy and dry; honey-coloured crusts and fever point to infection that needs antibiotics."
+    }
+   ],
+   "idea": "Systemic antibiotics are indicated in impetigo with extensive lesions, several affected body sites or systemic symptoms."
+  },
+  {
+   "id": "imp-sba-ssss",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "A 3-year-old boy was given cream two days ago for blisters around his groin. He is now irritable and has a temperature of 38.9°C. His skin is red and tender over his face, neck and trunk, with wrinkled areas where the surface is peeling away.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Emergency hospital treatment with systemic antibiotics",
+     "role": "key",
+     "rows": [
+      27,
+      26
+     ]
+    },
+    {
+     "t": "Change to a different antibiotic cream",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      27
+     ],
+     "why": "Topical treatment suits a few local lesions, not widespread peeling with fever."
+    },
+    {
+     "t": "Skin and nasal swabs with review in a week",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      27
+     ],
+     "why": "Swabs may help when impetigo recurs; waiting is unsafe here."
+    },
+    {
+     "t": "Oral antibiotics with routine follow-up",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      27
+     ],
+     "why": "This can suit extensive impetigo; diffuse tender redness and peeling with fever is an emergency."
+    },
+    {
+     "t": "Antiseptic body wash and nasal ointment",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      27
+     ],
+     "why": "These may be used to clear bacteria between episodes."
+    }
+   ],
+   "idea": "Staphylococcal scalded skin syndrome, which can follow bullous impetigo, is an emergency that needs prompt systemic treatment."
+  },
+  {
+   "id": "imp-sba-kidney",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "A 5-year-old boy had honey-coloured crusts around his nose two weeks ago. He now has dark urine and puffy eyelids. His blood pressure is raised and urine dipstick shows blood +++.",
+   "task": "Which organism most likely caused the original skin infection?",
+   "options": [
+    {
+     "t": "Streptococcus pyogenes",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Exfoliative toxin-producing Staphylococcus aureus",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      24
+     ],
+     "why": "This causes bullous impetigo, which can lead to scalded skin syndrome."
+    },
+    {
+     "t": "Herpes simplex virus",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      24
+     ],
+     "why": "Cold sores are blisters on the lips or around the mouth."
+    },
+    {
+     "t": "Varicella zoster virus",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      24
+     ],
+     "why": "Chickenpox causes itchy blisters."
+    },
+    {
+     "t": "Sarcoptes scabiei",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      24
+     ],
+     "why": "Scabies raises the risk of impetigo; the kidney problem follows streptococcal infection."
+    }
+   ],
+   "idea": "Non-bullous impetigo caused by Streptococcus pyogenes can lead to post-streptococcal glomerulonephritis, with haematuria, oedema and hypertension."
+  },
+  {
+   "id": "imp-sba-desmoglein",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Bacteria in the top layer of skin",
+   "stem": "An 18-month-old girl has several flaccid blisters in her armpit. Some have burst, leaving shallow erosions with a rim of scale. She is well and afebrile. Culture of the blister fluid grows Staphylococcus aureus.",
+   "task": "What is the mechanism of blister formation?",
+   "options": [
+    {
+     "t": "Toxin cleaves desmoglein-1 in the granular layer",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Toxin spreads through the blood to distant skin",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      26
+     ],
+     "why": "This happens in scalded skin syndrome; here the blisters are local and she is well."
+    },
+    {
+     "t": "Virus infects the skin around the lips",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      5
+     ],
+     "why": "This describes cold sores; culture shows a bacterium."
+    },
+    {
+     "t": "Mites burrow into the outer layer of skin",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "Scabies raises the risk of impetigo but does not form these blisters."
+    },
+    {
+     "t": "Immune complexes lodge in the kidney",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      5
+     ],
+     "why": "Kidney inflammation can follow streptococcal impetigo; it does not cause blisters."
+    }
+   ],
+   "idea": "In bullous impetigo, locally produced exfoliative toxins cleave desmoglein-1, so keratinocytes lose their adhesion in the granular layer."
+  }
+ ]
+}
