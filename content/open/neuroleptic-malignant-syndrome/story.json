@@ -1,0 +1,173 @@
+{
+  "topic": "Neuroleptic malignant syndrome",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers dopamine blockade and withdrawal, fever, rigidity, confusion and autonomic instability, serotonin syndrome, creatine kinase, stopping the drug and supportive care.",
+  "not_covered": "The gaps list temperature and creatine kinase thresholds, cooling methods, restarting antipsychotics and drug doses.",
+  "idea": "Neuroleptic malignant syndrome is caused by a sudden loss of dopamine activity: stop the drug that blocks it, or restart the one that was withdrawn.",
+  "idea_rows": [
+    3,
+    21,
+    26
+  ],
+  "steps": [
+    {
+      "h": "Dopamine is blocked or withdrawn",
+      "bridge": "Neuroleptic malignant syndrome is a rare, life-threatening neurological emergency.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Dopamine blockade is thought to cause fever and autonomic disturbance through the hypothalamus, and rigidity through nigrostriatal pathways."
+        },
+        {
+          "row": 8,
+          "short": "It typically occurs after starting or increasing the dose of an antipsychotic, or after abruptly stopping a dopaminergic medicine."
+        },
+        {
+          "row": 5,
+          "short": "Antiemetics that block dopamine receptors, such as metoclopramide, domperidone, droperidol and prochlorperazine, are also implicated."
+        },
+        {
+          "row": 7,
+          "short": "In Parkinson's disease, suddenly stopping or reducing medicines such as levodopa may cause it."
+        }
+      ]
+    },
+    {
+      "h": "Fever, rigidity, confusion, unstable pulse",
+      "bridge": "Neuroleptic malignant syndrome is defined by fever, rigidity, changes in mental status and autonomic instability.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Altered mental status is often the first symptom and may progress from stupor to coma."
+        },
+        {
+          "row": 12,
+          "short": "Rigidity ranges from mild stiffness to severe lead-pipe rigidity."
+        },
+        {
+          "row": 13,
+          "short": "Autonomic signs include a fast heart rate, high or low blood pressure, sweating, fast breathing and arrhythmias."
+        },
+        {
+          "row": 14,
+          "short": "Fever or rigidity may be missing, and that does not exclude the diagnosis."
+        }
+      ]
+    },
+    {
+      "h": "Not serotonin syndrome",
+      "bridge": "Serotonin syndrome and neuroleptic malignant syndrome can look alike.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Reflexes are typically reduced, with normal pupils and bowel sounds; serotonin syndrome often causes the opposite."
+        },
+        {
+          "row": 19,
+          "short": "Rigidity and fever are less severe in serotonin syndrome."
+        },
+        {
+          "row": 20,
+          "short": "Malignant catatonia usually has behavioural changes for some weeks beforehand."
+        }
+      ]
+    },
+    {
+      "h": "Check creatine kinase and exclude infection",
+      "bridge": "Neuroleptic malignant syndrome is a diagnosis of exclusion.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Blood tests often show a marked rise in creatine kinase."
+        },
+        {
+          "row": 15,
+          "short": "A raised white cell count, metabolic acidosis and low serum iron also support it, though none is required."
+        },
+        {
+          "row": 17,
+          "short": "Differentials such as CNS infections, serotonin syndrome, malignant catatonia, malignant hyperthermia and heat stroke should be excluded."
+        }
+      ]
+    },
+    {
+      "h": "Stop the drug, support the patient",
+      "bridge": "Removing the causative drug is the single most important treatment.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Stop the causative drug immediately and give intensive supportive care."
+        },
+        {
+          "row": 26,
+          "short": "Stop the suspected neuroleptic and restart any withdrawn dopaminergic medication."
+        },
+        {
+          "row": 24,
+          "short": "Drug treatment includes bromocriptine, dantrolene and benzodiazepines."
+        },
+        {
+          "row": 25,
+          "short": "In refractory cases, drugs such as bromocriptine, dantrolene and amantadine, as well as electroconvulsive therapy, may be given."
+        }
+      ]
+    },
+    {
+      "h": "Protect the kidneys and lungs",
+      "bridge": "Severe neuroleptic malignant syndrome can cause organ failure.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 28,
+          "short": "Acute kidney lesions with myoglobinuria can result from rhabdomyolysis."
+        },
+        {
+          "row": 23,
+          "short": "In severe cases, mechanical ventilation and continuous renal replacement therapy may be required."
+        },
+        {
+          "row": 29,
+          "short": "Most episodes resolve in two weeks, but some persist for six months with residual motor signs."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Schizophrenia",
+          "url": "https://www.nhs.uk/mental-health/conditions/schizophrenia/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Stopping the causative drug is the single most important treatment.",
+    "Reduced reflexes and normal pupils suggest neuroleptic malignant syndrome rather than serotonin syndrome.",
+    "Stopping levodopa suddenly can also cause it."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Temperature and creatine kinase thresholds"
+    },
+    {
+      "t": "How to cool the patient"
+    },
+    {
+      "t": "When and how to restart an antipsychotic"
+    },
+    {
+      "t": "Doses of bromocriptine and dantrolene"
+    }
+  ]
+}

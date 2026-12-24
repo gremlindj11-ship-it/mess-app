@@ -1,0 +1,274 @@
+{
+ "topic": "Muscular dystrophy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "md-sba-ck",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Creatine kinase, then genes",
+   "stem": "A 3-year-old boy has blood tests after a viral illness. ALT is 240 U/L and AST 210 U/L, with normal bilirubin and GGT. He recovered fully 6 weeks ago, but repeat ALT and AST are unchanged. He walked at 19 months, falls often and climbs stairs one step at a time. His calves look large. His liver is not enlarged.",
+   "task": "Which test should be done next?",
+   "options": [
+    {
+     "t": "Serum creatine kinase",
+     "role": "key",
+     "rows": [
+      14,
+      8
+     ]
+    },
+    {
+     "t": "Percutaneous liver biopsy",
+     "role": "do not",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "Raised ALT and AST can come from muscle, and a biopsy would delay the diagnosis."
+    },
+    {
+     "t": "Hepatitis virus serology",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "His normal GGT, falls and large calves point to muscle, not liver, disease."
+    },
+    {
+     "t": "Liver ultrasound scan",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "This looks for a liver cause, but the raised enzymes are likely to come from muscle."
+    },
+    {
+     "t": "Nerve conduction studies",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      8
+     ],
+     "why": "These look for nerve disease; large calves with raised ALT and AST suggest a muscle cause."
+    }
+   ],
+   "idea": "In a boy with raised ALT and AST and a normal GGT, creatine kinase should be tested for Duchenne muscular dystrophy."
+  },
+  {
+   "id": "md-sba-myotonic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Myotonic dystrophy",
+   "stem": "A 38-year-old man has weak hands and finds it hard to let go of door handles, especially in the cold. He has early cataracts and type 2 diabetes. His father had a pacemaker and developed weakness in his sixties. He has frontal balding, thin temples and mild drooping of both eyelids. The ECG shows a long PR interval.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Myotonic dystrophy type 1",
+     "role": "key",
+     "rows": [
+      11,
+      13,
+      26
+     ]
+    },
+    {
+     "t": "Becker muscular dystrophy",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      4
+     ],
+     "why": "This is X-linked, so it cannot pass from father to son, and it does not cause myotonia."
+    },
+    {
+     "t": "Generalised myasthenia gravis",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This can cause drooping eyelids, but it does not explain myotonia, cataracts and a long PR interval."
+    },
+    {
+     "t": "Motor neurone disease",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This can cause weak hands, but not myotonia, cataracts and heart conduction defects."
+    },
+    {
+     "t": "Duchenne muscular dystrophy",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This begins in early childhood and progresses quickly."
+    }
+   ],
+   "idea": "Myotonic dystrophy type 1 causes weakness, myotonia, cataracts, diabetes and heart conduction defects, and starts earlier in successive generations."
+  },
+  {
+   "id": "md-sba-anaesthetic",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Heart, lungs and anaesthetics",
+   "stem": "A 7-year-old boy with Duchenne muscular dystrophy needs an urgent operation for appendicitis. He takes prednisolone and still walks short distances. Echocardiogram last month was normal, and potassium is 4.1 mmol/L. The anaesthetist is planning the induction and maintenance of anaesthesia.",
+   "task": "Which drug should be avoided?",
+   "options": [
+    {
+     "t": "Suxamethonium",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Propofol",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is given into a vein and is not one of the triggers of rhabdomyolysis listed in muscular dystrophy."
+    },
+    {
+     "t": "Hydrocortisone",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "He already takes a corticosteroid, so this can be needed around surgery."
+    },
+    {
+     "t": "Fentanyl",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This opioid is not one of the listed triggers of rhabdomyolysis, although his breathing must be watched."
+    },
+    {
+     "t": "Paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is not one of the listed triggers of rhabdomyolysis."
+    }
+   ],
+   "idea": "In Duchenne and Becker muscular dystrophy, suxamethonium and halogenated anaesthetic gases can trigger rhabdomyolysis."
+  },
+  {
+   "id": "md-sba-steroid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Slowing decline",
+   "stem": "A 5-year-old boy has genetically confirmed Duchenne muscular dystrophy. He can still walk and run slowly but uses Gowers' manoeuvre to stand. His echocardiogram is normal, and his vaccinations are up to date. He already has regular physiotherapy. His parents ask what medicine can slow the loss of strength.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Prednisolone",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Methotrexate",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      6
+     ],
+     "why": "This treats inflammatory muscle disease; Duchenne muscular dystrophy is caused by missing dystrophin."
+    },
+    {
+     "t": "Pyridostigmine",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      4
+     ],
+     "why": "This treats myasthenia gravis, a disorder of the junction between nerve and muscle."
+    },
+    {
+     "t": "Riluzole",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      3
+     ],
+     "why": "This is used in motor neurone disease, not in muscular dystrophy."
+    },
+    {
+     "t": "Baclofen",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      8
+     ],
+     "why": "This treats spasticity; his weakness comes from muscle breakdown."
+    }
+   ],
+   "idea": "Corticosteroids are recommended as the standard of care for Duchenne muscular dystrophy."
+  },
+  {
+   "id": "md-sba-heart",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Heart, lungs and anaesthetics",
+   "stem": "A 44-year-old woman with myotonic dystrophy type 1 comes for her yearly review. She has mild hand weakness and has felt lightheaded twice this month. Blood pressure is 118/70 mmHg lying and standing. Last year her ECG showed a slightly long PR interval. Glucose and full blood count are normal.",
+   "task": "What is the most important next investigation?",
+   "options": [
+    {
+     "t": "ECG with ambulatory monitoring",
+     "role": "key",
+     "rows": [
+      24,
+      26
+     ]
+    },
+    {
+     "t": "Repeat genetic repeat sizing",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      24
+     ],
+     "why": "Her diagnosis is known, and this would not show a rhythm problem."
+    },
+    {
+     "t": "Electromyography of the hands",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      24
+     ],
+     "why": "This tests muscle activity and would not explain her lightheadedness."
+    },
+    {
+     "t": "Serum creatine kinase level",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      24
+     ],
+     "why": "This can suggest muscle disease, but it does not detect heart block."
+    },
+    {
+     "t": "MRI scan of the leg muscles",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      11
+     ],
+     "why": "This shows muscle change, but the danger here is progression of heart block."
+    }
+   ],
+   "idea": "In myotonic dystrophy type 1, ECGs and ambulatory monitoring are essential because heart block can progress."
+  }
+ ]
+}

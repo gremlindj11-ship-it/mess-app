@@ -1,0 +1,33 @@
+/* Home on a phone (js/phonehome.js), under 760px only: index.html loads this with that media rule. Everything uses the app's own tokens. */
+.phome .sheet{padding:12px 16px calc(64px + env(safe-area-inset-bottom))}
+.phome .ask.askpet:not(.askdesk):not(.askthis):not([aria-expanded="true"]){display:none} /* the buddy is beside the greeting: one of it is enough */
+.phtop{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px}
+.phtop p{margin:0;font-size:14px;color:var(--muted)}.phtop .wiptag{margin:0 0 0 6px}.phtop [hidden]{display:none}
+.phic{flex:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.phi{flex:none;width:44px;height:44px;margin-right:-10px;display:grid;place-items:center;border:0;border-radius:50%;background:none;color:var(--text);padding:0}.phi:active{background:var(--tint2)}
+.phhi{display:flex;align-items:center;gap:14px;margin:0 0 16px}.phhi>div{flex:1;min-width:0}
+.phhi button:not(.phi){flex:none;width:52px;height:56px;padding:0;border:0;background:none;display:grid;place-items:center}.phhi img.pet{width:50px;height:56px}
+.phhi h1{margin:0 0 3px;font-size:31px;line-height:1.15}.phhi .hl{max-width:100%;overflow-wrap:anywhere}.phhi p{margin:0;color:var(--muted);font-size:16px}
+.phome .petcard .petcardimg{display:none}.phome .petcard{padding-left:16px}
+.phsr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.phfind{position:relative;margin:0 0 16px}.phfind>.phic{position:absolute;left:14px;top:13px;width:20px;height:20px;color:var(--muted);pointer-events:none}
+.phfind input{width:100%;height:46px;padding:0 14px 0 44px;border:0;border-radius:23px;background:var(--bg);color:var(--text);font:inherit;font-size:16px;-webkit-appearance:none;appearance:none}.phfind input::placeholder{color:var(--muted);opacity:1}
+.phmain.mcard{padding:16px;border-radius:18px;margin:0 0 14px}
+.phmain>div{display:flex;align-items:center;gap:14px;margin:0 0 14px}.phmain span{min-width:0}
+.phmain b{display:block;font-weight:600;font-size:21px;line-height:1.2;overflow-wrap:anywhere}.phmain small{color:var(--muted);font-size:14px}
+.phmain .cring{flex:none;width:44px;height:44px}.phmain .btn{width:100%;min-height:50px;font-size:17px}
+/* one row: what it is, and a round play button */
+.phgo1.mcard{display:flex;align-items:center;gap:12px}.phmain.phgo1>div{flex:1;min-width:0;margin:0}.phmain .phplay{flex:none;width:52px;height:52px;min-height:52px;padding:0;border-radius:50%;display:grid;place-items:center}.phplay .phic{fill:currentColor;stroke-width:1.5}
+.phtype{display:flex;align-items:center;border-bottom:1px solid var(--line)}.phtype input{flex:1;min-width:0;height:48px;padding:0;border:0;border-radius:0;background:none;color:var(--text);font:inherit;font-size:16px}.phtype input:focus{outline:none}.phtype:focus-within{border-color:var(--acc);box-shadow:0 1px 0 var(--acc)}.phtype input::placeholder{color:var(--muted);opacity:1}
+.phh{display:flex;align-items:center;justify-content:space-between}.phh h2{margin:0;font-size:18px}
+.phl{list-style:none;margin:0;padding:0}.phl li+li{border-top:1px solid var(--line)}
+.phr{display:flex;align-items:center;gap:14px;width:100%;min-height:50px;padding:6px 0;border:0;background:none;color:var(--text);font:inherit;font-size:16px;text-align:left}
+.phr .phic{color:var(--acc)}.phr .phgoes{width:18px;height:18px;color:var(--muted)}
+.phr>span{flex:1;min-width:0;overflow-wrap:anywhere}.phr small{display:block;color:var(--muted);font-size:14px;line-height:1.3}.phr time{color:var(--muted);font-size:15px}
+.phpast>span{color:var(--muted)}
+.phl .task{min-height:50px;border:0}.phl .taskb{min-height:50px;padding:6px 0;gap:16px;font-size:16px}.phl .dot{width:20px;height:20px;border-color:var(--acc);margin:0 1px}.phl .taskgo{min-height:40px}
+.phmore{min-height:44px;margin-right:18px;border:0;background:none;padding:0;font:inherit;font-size:15px;color:var(--muted)}
+.phday,.phome .starthere{margin-top:18px}.phside{display:flex;flex-direction:column;gap:14px;margin-top:18px}
+.phsheet .ihead h2{outline:none}.phsheet .f{width:100%;font-size:16px;min-height:48px}.phsheet>.f{margin:0 0 12px}.phsheet>.btn.pri,.phsheet .fixin .btn{width:100%;min-height:48px}.phsheet .fixin .btn{background:var(--acc);color:var(--on)}.phsheet #daynote:empty{display:none}
+.phsheet .phr{min-height:62px}.phsheet .daybox{margin:0;padding:0;border:0}.phsheet .daybox>.row{display:none}
+@media (max-height:650px){.phhi,.phfind{margin-bottom:11px}.phmain.mcard{padding:13px 16px;margin-bottom:8px}.phmain>div{margin-bottom:11px}}

@@ -1,0 +1,213 @@
+{
+ "topic": "Calcium gluconate",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cagl-sba-hyperk",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "High potassium",
+   "stem": "A 68-year-old man with chronic kidney disease feels weak. His potassium is 7.1 mmol/L, and the ECG shows broad QRS complexes and a heart rate of 44 beats per minute. He has a good peripheral cannula and does not take digoxin.",
+   "task": "What should be given first?",
+   "options": [
+    {
+     "t": "Intravenous calcium gluconate",
+     "role": "key",
+     "rows": [
+      3,
+      4,
+      15
+     ]
+    },
+    {
+     "t": "Intravenous insulin with glucose",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "This shifts potassium into cells and is the second step, after the membrane is stabilised."
+    },
+    {
+     "t": "Nebulised salbutamol",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "This can be added to help shift potassium into cells, after membrane stabilisation."
+    },
+    {
+     "t": "An oral potassium binder",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This removes potassium from the body, which is the third step."
+    },
+    {
+     "t": "An intravenous loop diuretic",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This removes potassium if urine output is preserved, which is the third step."
+    }
+   ],
+   "idea": "Intravenous calcium is indicated in hyperkalaemia whenever ECG changes are present."
+  },
+  {
+   "id": "cagl-sba-still-high",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it protects the heart",
+   "stem": "A 75-year-old woman with hyperkalaemia and ECG changes is given intravenous calcium gluconate. Ten minutes later her ECG looks normal, but her repeat potassium has not changed. A junior colleague worries that the drug has not worked.",
+   "task": "What best explains these findings?",
+   "options": [
+    {
+     "t": "Calcium protects the heart without lowering potassium",
+     "role": "key",
+     "rows": [
+      2
+     ]
+    },
+    {
+     "t": "Calcium lowers potassium only after several hours",
+     "role": "do not",
+     "rows": [
+      2
+     ],
+     "why": "Calcium does not lower serum potassium; it acts on the cardiac membrane within minutes."
+    },
+    {
+     "t": "Calcium shifts potassium into cells but slowly",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      2
+     ],
+     "why": "Shifting potassium into cells is the work of insulin and beta-2 agonists."
+    },
+    {
+     "t": "Calcium removes potassium only through the kidney",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      2
+     ],
+     "why": "Loop diuretics do this when urine output is preserved."
+    },
+    {
+     "t": "Calcium chloride should have been given to lower it",
+     "role": "do not",
+     "rows": [
+      2,
+      16
+     ],
+     "why": "Both salts stabilise the membrane; neither lowers potassium."
+    }
+   ],
+   "idea": "Intravenous calcium antagonises the effect of potassium on the cardiac membrane without lowering serum potassium."
+  },
+  {
+   "id": "cagl-sba-hypomag",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Low calcium",
+   "stem": "A 57-year-old woman with long-standing diarrhoea has tingling lips and carpopedal spasm. Her calcium is low. She has two courses of intravenous calcium gluconate, but her calcium and symptoms do not improve. Kidney function and phosphate are normal.",
+   "task": "Which other problem should be looked for and corrected?",
+   "options": [
+    {
+     "t": "Low magnesium",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "High magnesium",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "Calcium gluconate is an antidote for this, but it does not explain low calcium that resists treatment."
+    },
+    {
+     "t": "High potassium",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Calcium is used to protect the heart here, but potassium does not explain resistant low calcium."
+    },
+    {
+     "t": "High phosphate",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This calls for caution in kidney failure, but her phosphate is normal."
+    },
+    {
+     "t": "High digoxin level",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Digoxin calls for caution with intravenous calcium; it does not explain low calcium."
+    }
+   ],
+   "idea": "Hypocalcaemia does not respond to calcium alone while magnesium remains low."
+  },
+  {
+   "id": "cagl-sba-salt",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Giving it safely",
+   "stem": "A 49-year-old man has tetany after parathyroid surgery and needs intravenous calcium. The only access is a small cannula in the back of his hand.",
+   "task": "Why is calcium gluconate the better choice than calcium chloride here?",
+   "options": [
+    {
+     "t": "It is less likely to injure tissue if it leaks",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "It does not need the ECG to be monitored",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "The ECG is monitored when calcium gluconate is given for low calcium."
+    },
+    {
+     "t": "It does not need calcium to be rechecked",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Calcium should be rechecked regularly during treatment."
+    },
+    {
+     "t": "It is safe with digoxin at any calcium level",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Caution is needed with calcium gluconate in patients taking digoxin."
+    },
+    {
+     "t": "It corrects low magnesium at the same time",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Low magnesium has to be replaced separately."
+    }
+   ],
+   "idea": "Calcium gluconate is preferred for peripheral administration, because calcium chloride causes tissue injury if extravasated."
+  }
+ ]
+}

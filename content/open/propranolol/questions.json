@@ -1,0 +1,214 @@
+{
+ "topic": "Propranolol",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "propranolol-sba-asthma",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions",
+   "stem": "A 24-year-old woman has frequent migraine and asks for a tablet to prevent it. She uses a steroid inhaler every day for asthma and has needed oral prednisolone twice this year. Blood pressure is 118/74 mmHg and pulse is 72 beats/min. A trainee suggests propranolol.",
+   "task": "What is the main reason to choose a different medicine?",
+   "options": [
+    {
+     "t": "Risk of severe bronchospasm",
+     "role": "key",
+     "rows": [
+      11,
+      12
+     ]
+    },
+    {
+     "t": "Risk of severe hypertension",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      14
+     ],
+     "why": "Propranolol treats high blood pressure; a hypertensive crisis is a concern in phaeochromocytoma."
+    },
+    {
+     "t": "Lack of effect in migraine",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Propranolol is used to prevent migraine."
+    },
+    {
+     "t": "Interaction with inhaled steroid",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      11
+     ],
+     "why": "The danger comes from the asthma itself, not from the steroid inhaler."
+    },
+    {
+     "t": "Raised heart rate during exercise",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Propranolol slows the heart rate."
+    }
+   ],
+   "idea": "Patients with asthma should avoid non-cardioselective beta blockers such as propranolol."
+  },
+  {
+   "id": "propranolol-sba-insulin",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 45-year-old man with type 1 diabetes takes insulin. He started propranolol for tremor and palpitations while waiting for thyroid treatment. His partner has found him confused twice this month. Each time his glucose was below 3 mmol/L, but he had felt no palpitations or shaking.",
+   "task": "What best explains the missing warning symptoms?",
+   "options": [
+    {
+     "t": "Propranolol blocks the effects of adrenaline",
+     "role": "key",
+     "rows": [
+      17,
+      8
+     ]
+    },
+    {
+     "t": "Propranolol raises blood glucose slowly",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "His glucose was low; the problem is that he did not notice it."
+    },
+    {
+     "t": "Propranolol speeds up conduction in the heart",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "Beta blockers slow conduction through the atrioventricular node."
+    },
+    {
+     "t": "Propranolol stops his insulin from working",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Insulin was working, as his glucose was low."
+    },
+    {
+     "t": "Propranolol increases the release of noradrenaline",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "It blocks the effects of noradrenaline."
+    }
+   ],
+   "idea": "Propranolol blocks the effects of adrenaline, so palpitations and shaking may not warn of low blood sugar."
+  },
+  {
+   "id": "propranolol-sba-stopping",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring, stopping and overdose",
+   "stem": "A 61-year-old man has taken propranolol for angina and high blood pressure for eight years. He is tired of cold hands and plans to stop the tablets tomorrow. He has no chest pain at present. Pulse is 58 beats/min and blood pressure is 128/76 mmHg.",
+   "task": "What is the best advice?",
+   "options": [
+    {
+     "t": "Reduce the dose gradually with his doctor",
+     "role": "key",
+     "rows": [
+      22,
+      21
+     ]
+    },
+    {
+     "t": "Stop tomorrow, as his pulse is slow",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "A pulse of 58 is not a reason for sudden stopping, which may worsen his angina."
+    },
+    {
+     "t": "Stop tomorrow and restart if chest pain returns",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Sudden stopping may make his heart problem worse."
+    },
+    {
+     "t": "Keep taking it and use ibuprofen for his hands",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Ibuprofen may increase his blood pressure and does not treat cold hands."
+    },
+    {
+     "t": "Take it only on days when his hands are warm",
+     "role": "do not",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "Stopping and starting repeatedly is not a gradual reduction."
+    }
+   ],
+   "idea": "Sudden stopping may worsen angina, so the dose is usually reduced gradually."
+  },
+  {
+   "id": "propranolol-sba-overdose",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Monitoring, stopping and overdose",
+   "stem": "A 19-year-old man is brought in after swallowing an unknown number of his mother's tablets. She takes propranolol, atorvastatin and amoxicillin. He is drowsy and has had a seizure. Pulse is 38 beats/min, blood pressure is 74/40 mmHg and temperature is 36.5°C.",
+   "task": "Which finding points most strongly to propranolol as the cause?",
+   "options": [
+    {
+     "t": "Slow pulse with low blood pressure",
+     "role": "key",
+     "rows": [
+      24,
+      3
+     ]
+    },
+    {
+     "t": "Low pulse with normal temperature",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Normal temperature does not help; low blood pressure with the slow pulse does."
+    },
+    {
+     "t": "Drowsiness without any fever",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Drowsiness is not specific to one medicine."
+    },
+    {
+     "t": "Seizure in a person of his age",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Propranolol can cause seizures, but so can many other poisons and illnesses."
+    },
+    {
+     "t": "Low blood pressure in a young adult",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Low blood pressure alone has many causes; the slow pulse makes it more specific."
+    }
+   ],
+   "idea": "An overdose of propranolol can significantly slow the heart rate and lower blood pressure."
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "topic": "Acoustic neuroma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "neu-sba-wait",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Watch or treat",
+   "stem": "A 63-year-old woman had an MRI for mild hearing loss in her left ear. It shows a tiny acoustic neuroma that stays within the internal auditory canal. She has no other symptoms, and her hearing is still good enough for daily life. She has no earlier scans for comparison.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Repeat MRI scans to look for growth",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Surgical removal of the tumour within weeks",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26,
+      22
+     ],
+     "why": "Surgery is for tumours that are large or growing; hers is tiny with no known growth."
+    },
+    {
+     "t": "Stereotactic radiosurgery within weeks",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "Treatment is usually advised only if scans show growth."
+    },
+    {
+     "t": "Discharge with no further scans",
+     "role": "do not",
+     "rows": [
+      22,
+      30
+     ],
+     "why": "A small tumour is watched with regular scans because it may grow."
+    },
+    {
+     "t": "Repeat audiometry only, without scans",
+     "role": "do not",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "Hearing can change without growth, so scans are needed to follow the tumour."
+    }
+   ],
+   "idea": "A small acoustic neuroma often needs only regular MRI scans, with treatment if it grows."
+  },
+  {
+   "id": "neu-sba-mri",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding it",
+   "stem": "A 55-year-old man has noticed worsening hearing in his right ear over a year, with constant tinnitus. His ear canals and drums are normal. Audiometry shows sensorineural hearing loss on the right and normal hearing on the left. Vestibular tests are normal.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Gadolinium-enhanced MRI of the head and inner ears",
+     "role": "key",
+     "rows": [
+      15,
+      16
+     ]
+    },
+    {
+     "t": "No imaging, because his vestibular tests are normal",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Normal vestibular tests do not rule out the need for MRI."
+    },
+    {
+     "t": "Non-contrast CT of the head and temporal bones",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "CT has a limited role in diagnosis, though it can help to plan surgery."
+    },
+    {
+     "t": "Repeat audiometry in a year, with MRI if it is worse",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "Asymmetric sensorineural hearing loss already calls for MRI."
+    },
+    {
+     "t": "Carotid Doppler ultrasound of the neck arteries",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This does not show the eighth nerve; asymmetric hearing loss needs MRI."
+    }
+   ],
+   "idea": "Asymmetric sensorineural hearing loss needs MRI, and gadolinium-enhanced MRI is the gold standard for this tumour."
+  },
+  {
+   "id": "neu-sba-nf2",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who gets it",
+   "stem": "A 22-year-old man has hearing loss in both ears. MRI shows a vestibular schwannoma on each side and a small meningioma. His father had surgery for tumours in the head and became deaf in his thirties.",
+   "task": "Which condition best explains these findings?",
+   "options": [
+    {
+     "t": "Neurofibromatosis type 2",
+     "role": "key",
+     "rows": [
+      8,
+      9
+     ]
+    },
+    {
+     "t": "Neurofibromatosis type 1",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Schwannomas on both sides are associated with neurofibromatosis type 2."
+    },
+    {
+     "t": "Tuberous sclerosis complex",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This does not explain vestibular schwannomas on both sides."
+    },
+    {
+     "t": "Von Hippel-Lindau disease",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This does not explain vestibular schwannomas on both sides."
+    },
+    {
+     "t": "Sporadic vestibular schwannoma",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      8
+     ],
+     "why": "A sporadic tumour is on one side and has no family pattern."
+    }
+   ],
+   "idea": "Vestibular schwannomas on both sides are associated with neurofibromatosis type 2, an autosomal dominant condition."
+  },
+  {
+   "id": "neu-sba-large",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Watch or treat",
+   "stem": "A 47-year-old woman has right-sided hearing loss, facial numbness and an unsteady walk. MRI shows a large acoustic neuroma pressing on the brainstem. It has grown clearly since a scan last year. She is otherwise fit and well.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Surgical removal of the tumour",
+     "role": "key",
+     "rows": [
+      26,
+      25
+     ]
+    },
+    {
+     "t": "Continued monitoring with yearly MRI",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      26
+     ],
+     "why": "Monitoring suits a small tumour; hers is large, growing and pressing on the brainstem."
+    },
+    {
+     "t": "Stereotactic radiosurgery alone",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "This suits a small tumour or a piece left after surgery."
+    },
+    {
+     "t": "Vestibular rehabilitation alone",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This may help balance but does not relieve pressure on the brainstem."
+    },
+    {
+     "t": "High-dose corticosteroid tablets alone",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "These do not remove a tumour that is pressing on the brainstem."
+    }
+   ],
+   "idea": "Surgery is the preferred treatment for a large, growing tumour that presses on the brainstem."
+  },
+  {
+   "id": "neu-sba-origin",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What it is",
+   "stem": "A 58-year-old man has an acoustic neuroma in the left cerebellopontine angle. He asks his doctor which cells the tumour has grown from. A biopsy has not been taken, but the scan appearance is typical.",
+   "task": "From which cells does this tumour arise?",
+   "options": [
+    {
+     "t": "Schwann cells of the vestibular nerve",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "Schwann cells of the facial nerve",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "The tumour arises from the vestibular part of the eighth cranial nerve."
+    },
+    {
+     "t": "Hair cells of the cochlea",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      6
+     ],
+     "why": "Hearing is affected, but the tumour starts in Schwann cells of the vestibular nerve."
+    },
+    {
+     "t": "Arachnoid cells of the meninges",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      3
+     ],
+     "why": "These give rise to a meningioma, another tumour of this area."
+    },
+    {
+     "t": "Ependymal cells of the fourth ventricle",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      3
+     ],
+     "why": "These give rise to an ependymoma, which can occur in neurofibromatosis type 2."
+    }
+   ],
+   "idea": "Vestibular schwannoma arises from Schwann cells of the vestibular part of the eighth cranial nerve."
+  }
+ ]
+}

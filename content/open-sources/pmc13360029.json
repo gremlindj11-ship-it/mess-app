@@ -1,0 +1,1556 @@
+{
+ "id": "pmc13360029",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC13360029",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13360029/fullTextXML",
+ "doi": "10.3390/cancers18132081",
+ "title": "Risk Stratification in Renal Cell Carcinoma: A Narrative Review",
+ "authors": "Dixon N, Wong V, Bicer F et al",
+ "journal": "Cancers",
+ "year": "2026",
+ "updated": "2026-06-26",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license.",
+ "credit": "Dixon N, Wong V, Bicer F et al. Risk Stratification in Renal Cell Carcinoma: A Narrative Review. Cancers. 2026. https://doi.org/10.3390/cancers18132081. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-23",
+ "sha256": "aa7c70da5531e6b340bf53fc9b540580d752e8aa878fe80437dc7cfe7a88ab48",
+ "sentences": 386,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Kidney cancer, specifically renal cell carcinoma, affects about 80,000 Americans each year and causes over 14,000 deaths.",
+    "Doctors currently predict how the disease will behave using tools that look at tumor size, stage, and blood test results, but these methods do not account for the unique genetic makeup of each person’s cancer.",
+    "This research reviewed both these existing tools and promising newer approaches—such as blood tests that detect tumor DNA fragments, artificial intelligence analysis of medical images, and molecular profiling of tumor tissue.",
+    "The goal is to combine traditional clinical information with these advanced techniques to create more personalized prediction tools, helping doctors better determine which patients need aggressive treatment and which may benefit from less intensive care."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Keywords: renal cell carcinoma, metastatic renal cell carcinoma, risk stratification, localized renal cell carcinoma, risk categorization"
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Renal cell carcinoma (RCC) accounts for the majority of kidney cancers and is broken down into multiple subtypes, with clear cell being the most common .",
+    "In the United States alone, 80,000 people are diagnosed with RCC each year and the disease accounts for over 14,000 deaths annually ."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "The main prognostic factors in localized and locally advanced RCC are pathological stage, histology, and grade .",
+    "These factors are also used in a predictive manner, such as in selection for adjuvant systemic therapy following surgical resection.",
+    "In the metastatic setting, the International Metastatic Renal Cell Carcinoma Database Consortium (IMDC) criteria comprise the main risk stratification tool used for both prognostic and predictive purposes."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "1. Introduction",
+   "kind": "p",
+   "s": [
+    "Recent work in risk stratification has focused on improving models by incorporating factors beyond the traditional patient and pathologic factors, including molecular characteristics that reflect tumor biology.",
+    "Despite the expansion of these methods and more reliable ways to compare them, there are many gaps in knowledge amongst these emerging tools and no comprehensive review of current RS models.",
+    "To address this, the present review will synthesize and compare established and emerging risk stratification and prognostic models for localized, locally advanced, and metastatic RCC."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "2. C Indexes",
+   "kind": "p",
+   "s": [
+    "The performance of risk stratification models is evaluated using the concordance index (C-index) which quantifies a model’s discriminative ability by measuring the probability that, for any randomly selected pair of patients, the model correctly predicts which patient will experience the event first."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "p",
+   "s": [
+    "The American Joint Committee on Cancer (AJCC)’s Tumor, Node and Metastasis (TNM) staging system is the original risk stratification system used in RCC .",
+    "Since its first publication in 1977, it has undergone several revisions with the most recent being in 2018.",
+    "TNM staging is essential for prognosis and treatment, especially for surgical planning.",
+    "Table 1 shows comparisons of the most recent AJCC breakdown of TNM staging as it relates to RCC ."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "caption",
+   "s": [
+    "Table 1 Differences between renal cell carcinoma AJCC primary tumor staging editions."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "Category | 6th Edition (2002) | 7th Edition (2010) | 8th Edition (2017)"
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "Tx | Primary tumor cannot be assessed"
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "T0 | No evidence of primary tumor"
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "T1 | Tumor ≤ 7 cm, limited to kidney"
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "T1a | Tumor ≤ 4 cm, limited to kidney"
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "T1b | Tumor > 4 cm but ≤7 cm, limited to kidney"
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "T2 | Tumor > 7 cm, limited to kidney"
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "T2a | — | Tumor > 7 cm but ≤10 cm, limited to kidney"
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "T2b | — | Tumor > 10 cm, limited to kidney"
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "T3 | Tumor extends into major veins or invades adrenal gland or perinephric tissues, but not beyond Gerota’s fascia | Tumor extends into major veins or perinephric tissues, but not into ipsilateral adrenal gland and not beyond Gerota’s fascia"
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "T3a | Tumor directly invades adrenal gland or perirenal/renal sinus fat, not beyond Gerota’s fascia | Tumor invades renal vein or segmental branches, or perirenal/renal sinus fat, not beyond Gerota’s fascia"
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "T3b | Tumor extends into renal vein or vena cava below diaphragm | Tumor extends into vena cava below diaphragm"
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "T3c | Tumor extends into vena cava above diaphragm or invades vena cava wall | Tumor extends into vena cava above diaphragm or invades wall"
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "T4 | Tumor invades beyond Gerota’s fascia | Tumor invades beyond Gerota’s fascia (including ipsilateral adrenal gland)"
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "Nx | Regional lymph nodes cannot be assessed"
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "N0 | No regional lymph node metastasis"
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "N1 | Metastasis in a single regional lymph node | Metastasis in regional lymph node(s)"
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "N2 | Metastasis in >1 regional lymph node | — | —"
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "M0 | No distant metastasis"
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "M1 | Distant metastasis"
+   ]
+  },
+  {
+   "at": "b29",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "Stage | 6th Edition (2002) | 7th Edition (2010) | 8th Edition (2017)"
+   ]
+  },
+  {
+   "at": "b30",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "Stage I | T1 N0 M0 | Same | Same"
+   ]
+  },
+  {
+   "at": "b31",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "Stage II | T2 N0 M0 | Same | Same"
+   ]
+  },
+  {
+   "at": "b32",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "Stage III | T1–2 N1 M0; T3 N0–1 M0 | T1–2 N1 M0; T3 N0–1 M0 | Same"
+   ]
+  },
+  {
+   "at": "b33",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.1. Tumor, Node, Metastasis Staging System",
+   "kind": "row",
+   "s": [
+    "Stage IV | T4 any N M0; any T N2 M0; any T any N M1 | T4 any N M0; any T any N M1 | Same"
+   ]
+  },
+  {
+   "at": "b34",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.2. International Society of Urologic Pathology (ISUP) Grading System for RCC",
+   "kind": "p",
+   "s": [
+    "Another important tumor characteristic used to classify RCC is the International Society of Urological Pathology (ISUP) Grading System for RCC which replaced the older Fuhrman system .",
+    "This system is a 4-tier graded system recommended for ccRCC and pRCC with Grades 1–3 indicating increasingly conspicuous nucleoli and Grade 4 defined with high-grade features including sarcomatoid or rhabdoid differentiation, tumor giant cells or extreme nuclear pleomorphism ."
+   ]
+  },
+  {
+   "at": "b35",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.3. American Urologic Association (AUA) Risk Stratification for Renal Cancers",
+   "kind": "p",
+   "s": [
+    "In 2021, the AUA released guidelines stratifying kidney cancers to low, intermediate, high, or very high risk based on pathologic review using TNM staging and tumor grade following partial or radical nephrectomy (Table 2).",
+    "Patients with pT1 and Grade 1/2 are classified low risk10. pT2 and Grade 3/4, or pT2 with any grade is intermediate risk10. pT3 with any grade is high risk, and pT4 or pN1, sarcomatoid or rhabdoid differentiation, or macroscopic positive margin is very high risk (Table 2).",
+    "Recurrence rates for low-risk disease range from 6.4 to 15.4%, for intermediate-risk disease range from 20 to 32% and for high-risk disease near 50% (Table 2).",
+    "For very high-risk disease, recurrence rates are over 65% .",
+    "Specifically, sarcomatoid differentiation could have over a 70% recurrence rate (Table 2)."
+   ]
+  },
+  {
+   "at": "b36",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.3. American Urologic Association (AUA) Risk Stratification for Renal Cancers",
+   "kind": "caption",
+   "s": [
+    "Table 2 AUA RCC risk stratification and recurrence rates."
+   ]
+  },
+  {
+   "at": "b37",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.3. American Urologic Association (AUA) Risk Stratification for Renal Cancers",
+   "kind": "row",
+   "s": [
+    "Risk Category | Clinicopathologic Variables | Estimated Recurrence Rate"
+   ]
+  },
+  {
+   "at": "b38",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.3. American Urologic Association (AUA) Risk Stratification for Renal Cancers",
+   "kind": "row",
+   "s": [
+    "Low risk | pT1; Grade 1–2 | 6.4–15.4%"
+   ]
+  },
+  {
+   "at": "b39",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.3. American Urologic Association (AUA) Risk Stratification for Renal Cancers",
+   "kind": "row",
+   "s": [
+    "Intermediate risk | pT2 (any grade) | 20–32%"
+   ]
+  },
+  {
+   "at": "b40",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.3. American Urologic Association (AUA) Risk Stratification for Renal Cancers",
+   "kind": "row",
+   "s": [
+    "High risk | pT3 (any grade) | ~50%"
+   ]
+  },
+  {
+   "at": "b41",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.3. American Urologic Association (AUA) Risk Stratification for Renal Cancers",
+   "kind": "row",
+   "s": [
+    "Very high risk | pT4; pN1; sarcomatoid differentiation; rhabdoid differentiation; macroscopic positive margin | >65%"
+   ]
+  },
+  {
+   "at": "b42",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.3. American Urologic Association (AUA) Risk Stratification for Renal Cancers",
+   "kind": "p",
+   "s": [
+    "In early 2026, Garofano et al. performed a retrospective multicenter study of 5711 patients with surgically treated nonmetastatic clear cell renal cell carcinoma (ccRCC) to compare the prognostic performance of the American Urological Association (AUA) risk stratification system with the KEYNOTE-564 trial eligibility criteria .",
+    "The results demonstrated that the AUA model showed superior discrimination for recurrence-free survival (RFS) compared to KEYNOTE-564 (C-index 0.71 vs. 0.68; p = 0.03), with progressively higher recurrence risk in intermediate- (HR 2.38), high- (HR 2.92), and very high-risk groups (HR 3.68) compared to low-risk patients (all p < 0.001) .",
+    "For OS, both models showed identical discrimination (C-index 0.73; p = 0.67), while for CSS, discrimination was similar (AUA 0.79 vs. KEYNOTE-564 0.78; p = 0.65) .",
+    "The authors concluded that the AUA classification’s superior performance for RFS and improved reclassification compared to KEYNOTE-564 likely stems from its inclusion of adverse pathologic features such as sarcomatoid/rhabdoid differentiation and positive surgical margins, which were not part of the KEYNOTE-564 eligibility criteria ."
+   ]
+  },
+  {
+   "at": "b43",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.4. Mayo Clinic Validation of AUA Risk Groups",
+   "kind": "p",
+   "s": [
+    "In 2024, Zganjar et al. validated AUA risk stratification groups for RCC.",
+    "The study analyzed 3191 patients with clear cell RCC and 633 patients with papillary RCC from the Mayo Clinic Nephrectomy Registry (1980–2012) who underwent radical or partial nephrectomy for unilateral, M0 disease .",
+    "In validating the AUA risk model, the authors compared it to the Mayo institutional model.",
+    "This model is a histology-specific prognostic tool that helps predict PFS and CSS after surgical resection of metastatic disease.",
+    "For clear cell RCC, the AUA risk groups achieved C-indexes of 0.780 for progression-free survival and 0.811 for cancer-specific survival compared to 0.815 and 0.857, respectively, for the Mayo institutional model (both p < 0.001) .",
+    "For papillary RCC, the AUA system performed comparably to the Mayo model, with C-indexes of 0.775 versus 0.751 for PFS (p = 0.002) and 0.830 versus 0.803 for cancer-specific survival (CSS) (p = 0.2) .",
+    "Overall, authors concluded that AUA risk groups are practical and effective tools for categorizing RCC patients; however, there is more prognostic value for histologic-specific models, especially when considering clear cell histology."
+   ]
+  },
+  {
+   "at": "b44",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.4. Mayo Clinic Validation of AUA Risk Groups",
+   "kind": "p",
+   "s": [
+    "While the AUA risk stratification system demonstrates robust discriminatory ability with C-indexes of approximately 0.76–0.83 for PFS, RFS and CSS across different RCC subtypes , the traditional TNM staging system upon which it is partially based has inherent limitations that underscore the ongoing need for more comprehensive prognostic tools.",
+    "These limitations include: limited prognostic factors, lack of histology-specific prognostication, heterogeneity within stage groups, grouping together tumors with perirenal fat invasion, renal vein invasion, renal sinus invasion, and collecting system invasion despite potentially different prognoses , amongst others.",
+    "In 2019, Patel et al. highlighted the substantial expansion of kidney cancer therapies, contrasted with the limited progress in RCC prognostic systems, largely underscoring the need to better align stage groupings with patient outcomes in order to improve prognostic accuracy ."
+   ]
+  },
+  {
+   "at": "b45",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.4. Mayo Clinic Validation of AUA Risk Groups",
+   "kind": "p",
+   "s": [
+    "Similarly, Srivastava et al. showed that patients diagnosed with lymph node-positive RCC, pT1-3N1M0, have survival outcomes similar to those with metastatic (stage IV) RCC .",
+    "Using data from the National Cancer Database, the study compared three groups: lymph node-negative stage III (pT3N0M0), lymph node-positive stage III (pT1-3N1M0), and stage IV metastatic (pT1-3N0M1) RCC .",
+    "The results showed that 5-year survival rates for lymph node-positive stage III RCC (22.7%, 95% CI, 20.6–24.9%) were nearly identical to those for stage IV metastatic disease (15.6%, 95% CI, 11.1–23.8%) and much worse than for lymph node-negative stage III RCC (61.9%, 95% CI, 60.3–63.4%) .",
+    "The authors ultimately recommended re-classifying lymph node-positive, non-metastatic RCC as stage IV, improving prognostication, patient counseling, and selection for adjuvant therapy and clinical trials (Table 3)."
+   ]
+  },
+  {
+   "at": "b46",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.4. Mayo Clinic Validation of AUA Risk Groups",
+   "kind": "caption",
+   "s": [
+    "Table 3 Comparison of 8E AJCC prognostic groups to other proposed classification schemes."
+   ]
+  },
+  {
+   "at": "b47",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.4. Mayo Clinic Validation of AUA Risk Groups",
+   "kind": "row",
+   "s": [
+    "Stage | AJCC 8th Edition | Shao et al. Proposed Staging | Yu et al. Proposed Staging | Integrated Proposed Staging"
+   ]
+  },
+  {
+   "at": "b48",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.4. Mayo Clinic Validation of AUA Risk Groups",
+   "kind": "row",
+   "s": [
+    "I | T1 N0 M0 | Ia: T1 N0 M0; Ib: T2 N0 M0 | T1 N0 M0 | T1 N0 M0"
+   ]
+  },
+  {
+   "at": "b49",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.4. Mayo Clinic Validation of AUA Risk Groups",
+   "kind": "row",
+   "s": [
+    "II | T2 N0 M0 | T3 N0 M0 | T2 N0 M0 | T2 N0 M0"
+   ]
+  },
+  {
+   "at": "b50",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.4. Mayo Clinic Validation of AUA Risk Groups",
+   "kind": "row",
+   "s": [
+    "III | T1–2 N1 M0; T3 N0 any M0 | T1–3 N1 M0; T4 N0 M0 | T3 N0 M0 | T3 N0 M0"
+   ]
+  },
+  {
+   "at": "b51",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.4. Mayo Clinic Validation of AUA Risk Groups",
+   "kind": "row",
+   "s": [
+    "IV | T4 any N M0; any T any N M1 | T4 N1 M0; any T any N M1 | T1–3 N1 M0; T4 any N M0; any T any N M1 | IVa: T3 N1 M0; T3 N0 M1; T4 N0 M0; IVb: T4 N1 M0; T4 N0 M1; T4 N1 M1"
+   ]
+  },
+  {
+   "at": "b52",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.5. R.E.N.A.L Nephrometry Score",
+   "kind": "p",
+   "s": [
+    "The RENAL nephrometry score is another tool utilized to stratify anatomic complexity of renal masses, primarily to assist with surgical planning and help predict perioperative and oncologic outcomes .",
+    "It was first introduced in 2009 by Drs.",
+    "Kutikov and Uzzo .",
+    "It examines five objective factors: radius, exophytic vs. endophytic, nearness to the collecting system, anterior vs. posterior location, and location relative to polar lines.",
+    "Each score is summed and tumors are categorized into low, intermediate and high risk, with high scores being associated with more aggressive pathology, increased risk of complications and greater likelihood of requiring radical rather than partial nephrectomy .",
+    "Nephrometry scores provide standardized, reproducible assessment of renal masses and aid in surgical decision making.",
+    "The score used in conjunction with other risk stratification tools, such as TNM staging, contribute to overall clinical decision making in regard to treatment and surgical management .",
+    "Studies have shown concordance rates for each individual component of the RENAL (hilar) nephrometry score to be 0.96, 0.92, 0.86, 0.96, 0.89, and 0.99, respectively ."
+   ]
+  },
+  {
+   "at": "b53",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.5. R.E.N.A.L Nephrometry Score",
+   "kind": "p",
+   "s": [
+    "However, there are several limitations with the RENAL nephrometry score.",
+    "In a large external validation cohort of 1129 patients with cT1 renal masses, Koo et al. found the nomogram’s ability to predict malignancy was moderate (AUC 0.72 for cT1 tumors), but its performance for predicting high-grade RCC was poor (AUC 0.57 for cT1 tumors and 0.50 for cT1a tumors) compared to the original development cohort (AUC 0.73) .",
+    "The authors ultimately concluded that the RENAL nephrometry score nomogram had limited accuracy for predicting high-grade renal cell carcinoma (RCC) in solid, enhancing, and small renal masses, especially in small (cT1) tumors ."
+   ]
+  },
+  {
+   "at": "b54",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.6. Stage, Size, Grade and Necrosis (SSIGN) Score",
+   "kind": "p",
+   "s": [
+    "The Mayo Clinic’s tumor stage, size, grade, and necrosis (SSIGN) score provides a risk stratification tool that was originally validated with patients who underwent radical nephrectomy for ccRCC between 1970 and 1998 .",
+    "This stratification tool aimed at predicting cancer-specific survival and incorporates tumor (TNM) stage, size, nuclear grade, and presence of tumor necrosis in histopathologic examination.",
+    "Additional pathologic features examined included sarcomatoid features, cystic architecture, multifocality and status of surgical margins .",
+    "Although clinical features including age, smoking history, and ECOG status were evaluated, these ultimately were not added to the prognostic model as these were not significantly associated with death from ccRCC .They found that TNM stage, tumor size greater than 5.0 cm, nuclear grade and histological tumor necrosis were all significantly associated with ccRCC-specific mortality for use in the prognostic model (p < 0.001) ."
+   ]
+  },
+  {
+   "at": "b55",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.6. Stage, Size, Grade and Necrosis (SSIGN) Score",
+   "kind": "p",
+   "s": [
+    "A point system was given to each category and then added to form a total .",
+    "For T Stage: pT1 = 0, pT2 = 1, pT3a-c = 2, pT4 = 0.",
+    "For N staging: pNx/0 = 0 and pN1/2 = 2.",
+    "For M stage: pM0 = 0 and pM1 = 4.",
+    "For tumor size: less than 5cm = 0 and 5 cm or greater = 2.",
+    "For nuclear grade: 1/2 = 0 and for 3/4 = 3.",
+    "For necrosis: absent = 0 and present = 2.",
+    "These scores are added and the percent estimated 5-year cancer-specific survival are listed: 0–1 = 99.4% (SE 0.4), 2 = 94.8% (SE 1.5), 3 = 87.8% (SE 2.5), 4 = 79.1% (SE 3.1), 5 = 65.4% (SE 4.1), 6 = 54.0 (SE 5.6), 7 = 41.0 (SE 3.8), 8 = 23.6% (SE 4.3), 9 = 19.6% (SE 4.3), and 10 or greater 7.4 (SE 2.4) .",
+    "The SSIGN score has been validated in many studies with C-indexes ranging from 0.81 to 0.90 ."
+   ]
+  },
+  {
+   "at": "b56",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.6. Stage, Size, Grade and Necrosis (SSIGN) Score",
+   "kind": "p",
+   "s": [
+    "Despite these robust C-index values demonstrating excellent discriminatory ability, the SSIGN score has important limitations that may affect its clinical utility, particularly its exclusion of patient-specific factors, such as performance status and comorbidities, and its binary classification of tumor necrosis as simply present or absent rather than quantifying the extent of necrosis.",
+    "Additionally, the binary classification of tumor necrosis does not help to delineate whether degree of tumor necrosis correlates with better prognosis.",
+    "The inverse question is also not answered.",
+    "This further stratification could help provide additional prognostic information.",
+    "Studies such as the retrospective evaluation of 318 ccRCC cases by Syed et al. provide evidence that percentage of necrosis is associated with metastasis or recurrence with group 2 (1–10% necrosis) having adjusted odds ratio (AOR) of 8.72 (95% CI 3.62–20.98) and group 3 (>10% necrosis) having AOR of 9.48 (95% CI 3.96–22.18) as compared to group 1 (0% necrosis) ."
+   ]
+  },
+  {
+   "at": "b57",
+   "path": "3. Anatomic/Morphologic Prognostic Models > 3.7. Karakiewicz Prognostic Nomogram",
+   "kind": "p",
+   "s": [
+    "In 2007, Karakiewicz et al. demonstrated that a prognostic nomogram incorporating seven clinicopathologic variables achieves superior accuracy for predicting cancer-specific survival in renal cell carcinoma compared to conventional staging systems, with external validation showing predictive accuracies exceeding 86% across multiple time points .",
+    "The study utilized two large cohorts, a development cohort of 2530 patients and an external validation cohort of 1422 patients who underwent radical or partial nephrectomy for renal cortical tumors .",
+    "The nomogram integrated 2002 TNM stage, tumor size, Fuhrman grade, histologic subtype, presence of local symptoms, age, and sex as predictor variables identified through Cox proportional hazards regression .",
+    "External validation demonstrated exceptional predictive accuracy, with concordance indexes of 87.8%, 89.2%, 86.7%, and 88.8% at 1, 2, 5, and 10 years after nephrectomy, respectively .",
+    "When compared directly to an established staging scheme, the nomogram showed statistically significant improvements: at 2 years, the nomogram achieved 89.2% accuracy compared to 86.1% for the staging system (p = 0.006); and at 5 years, 86.7% versus 83.9% (p = 0.02) ."
+   ]
+  },
+  {
+   "at": "b58",
+   "path": "4. Integrated Clinicopathologic Prognostic Models > 4.1. University of California Los Angeles Integrated Staging System (UISS)",
+   "kind": "p",
+   "s": [
+    "In efforts to improve risk stratification models, some authors have incorporated clinical features in addition to the solely anatomic systems like TNM staging and RENAL score.",
+    "One such system, the University of California Los Angeles Integrated Staging System (UISS) incorporates the 1997 tumor–node–metastasis (TNM) stage, Fuhrman grade, and Eastern Cooperative Oncology Group (ECOG) performance status (PS) and stratifies survival for patients with RCC .",
+    "Patients are first categorized into non-metastatic and metastatic.",
+    "When the system was first described in 2001, there were five risk categories ranging from I toV.",
+    "These risk categories were then converted to risk groups, low risk (LR), intermediate risk (IR) and high risk (HR) in two categories of RCC, non-metastatic and metastatic .",
+    "The 5-year disease-specific survival in patients with non-metastatic RCC low risk was 91.1% (SE 3.6), intermediate risk was 80.4 (SE 4.0) and high risk was 54.7% (SE 5.4) .",
+    "The 5-year disease-specific survival in patients with metastatic RCC low risk was 32.0% (SE 8.7), intermediate risk was 19.5 (SE 3.2) and high risk was 0% .",
+    "One international validation study of 4202 patients showed that for non-metastatic RCC, the 5-year overall survival rates were 92%, 67%, and 44% for LR, IR, and HR, respectively (p < 0.001).",
+    "The 3-year OS was 37%, 23%, and 12% for LR, IR, and HR, respectively (p < 0.001) ."
+   ]
+  },
+  {
+   "at": "b59",
+   "path": "4. Integrated Clinicopathologic Prognostic Models > 4.1. University of California Los Angeles Integrated Staging System (UISS)",
+   "kind": "p",
+   "s": [
+    "While the original 2002 article did not report C-index values, subsequent external validations have consistently shown C-index values ranging from 0.68 to 0.86, with most studies reporting values between 0.72 and 0.84, demonstrating good to excellent discriminatory ability for predicting survival outcomes in RCC patients .",
+    "The UISS has been validated across histologic subtypes as well as in localized, advanced and metastatic RCC and cytoreductive nephrectomy populations, still with comparable C-indexes to other validated risk stratification tools.",
+    "These values confirm its utility as a reliable, clinically accessible tool for risk stratification, patient counseling, and clinical trial design."
+   ]
+  },
+  {
+   "at": "b60",
+   "path": "4. Integrated Clinicopathologic Prognostic Models > 4.2. Kattan et al. Tool for Treatment Failure Predictions",
+   "kind": "p",
+   "s": [
+    "Similar to the UISS risk tool, in 2001, Kattan et al. presented a validated statistical tool that predicted the 5-year probability of treatment failure (recurrence or death from disease) following nephrectomy for renal cell carcinoma, demonstrating good discriminatory ability with an area under the receiver operating characteristic curve of 0.74 .",
+    "They analyzed 601 patients who underwent nephrectomy and were the first to incorporate patient symptoms (incidental, local, or systemic) to their model, which also used histologic subtype (chromophobe, papillary, or conventional), tumor size, and pathological stage .",
+    "Disease recurrence occurred in 66 of 601 patients (11%), with a median follow-up of 40 months and maximum follow-up of 123 months for patients without treatment failure .",
+    "The 5-year probability of freedom from failure for the entire cohort was 86% (95% confidence interval of 82–89%) ."
+   ]
+  },
+  {
+   "at": "b61",
+   "path": "4. Integrated Clinicopathologic Prognostic Models > 4.3. Paraneoplastic and Symptomatic (PRIMAL) Score",
+   "kind": "p",
+   "s": [
+    "An emerging model, the paraneoplastic and symptomatic (PRIMAL) score is another prognostic tool used in patients with RCC that integrates clinical presentation, abnormal laboratory values, and paraneoplastic syndromes.",
+    "In 2025, Musso et al. analyzed 5256 T1-T4, N0/1, M0/1 RCC surgical patients from four institutions in a retrospective study .",
+    "Preoperative values included hematuria, visceral pain, nausea/vomiting, platelets <100 × 109/L, hypoalbuminemia (<3.5 g/dL), anemia (<11.5 mg/dL for women, <12.5 mg/dL for men), elevated De Ritis Ratio (AST/ALT > 1.25), and elevated neutrophil-to-lymphocyte-ratio (NLR > 2.27)39.",
+    "Patients were stratified into risk categories based on the number of aforementioned criteria they met.",
+    "Risk categories included low (0 variables), favorable-intermediate (1–2), unfavorable-intermediate (1–2 + anemia), and high (≥3).",
+    "They found that of the 5256 patients analyzed, 2513 (48%) patients had low, 1532 (29%) favorable-intermediate, 909 (17%) unfavorable-intermediate, and 302 (6%) high PRIMAL score with high PRIMAL score exhibiting high hazard ratios for all-cause mortality (ACM) (HR = 7.71, 95% CI = 5.98–9.93) and cancer-specific mortality (CSM) (HR = 8.54, 95% CI = 5.96–12.24) .",
+    "Five-year OS rates were 91%, 82%, 65% and 46%, while CSS rates were 95%, 90%, 76% and 60% for the low, favorable-intermediate, unfavorable-intermediate and high groups, respectively .",
+    "PRIMAL incorporates both the clinical symptoms at time of presentation as well as the laboratory values and serves as a comprehensive risk stratification tool that aids in initial assessment and guides management decisions."
+   ]
+  },
+  {
+   "at": "b62",
+   "path": "4. Integrated Clinicopathologic Prognostic Models > 4.4. Stage, Sarcomatoid, PBRM1 Expression and Necrosis (SSPN) Score",
+   "kind": "p",
+   "s": [
+    "Similarly, the SSPN score is a novel prognostic scoring system that integrates clinicopathologic factors with PBRM1 immunohistochemical expression to predict postoperative recurrence in patients with non-metastatic clear cell renal cell carcinoma.",
+    "The SSPN score stratifies patients into four distinct risk groups based on the number of adverse factors present, low risk (0 factors), intermediate risk (one factor), high risk (2–3 factors), and very high risk (four factors), with significant differences in RFS among groups (p < 0.001) .",
+    "The study retrospectively analyzed 389 non-metastatic ccRCC patients who underwent radical surgery between 2006 and 2017, with a median follow-up of 61 months during which 53 patients (13.6%) experienced recurrence .",
+    "Multivariable analysis identified four independent factors associated with shorter RFS: ≥pT3 stage (HR 3.64), sarcomatoid or rhabdoid component (HR 3.29), PBRM1 negativity (HR 3.39), and tumor necrosis (HR 3.60) (all p ≤ 0.005) .",
+    "The model demonstrated a C-index of 0.841 for 5-year RFS prediction ."
+   ]
+  },
+  {
+   "at": "b63",
+   "path": "4. Integrated Clinicopathologic Prognostic Models > 4.5. ASSURE Nomogram",
+   "kind": "p",
+   "s": [
+    "Likewise, the ASSURE nomogram is a contemporary prognostic model developed using prospective data from the ECOG-ACRIN 2805 (ASSURE) trial.",
+    "The study analyzed 1735 patients with high-risk localized and locally advanced RCC over a median follow-up of 9.6 years, during which 887 DFS events occurred.",
+    "The model incorporated five common tumor variables—histology, size, grade, tumor necrosis, and nodal involvement—with tumor histology emerging as the single most powerful predictor for each outcome.",
+    "The model predicted three clinically relevant outcomes: DFS, OS, and early disease progression (EDP).",
+    "Performance characteristics showed C-statistics of 78.4% and 81.9% at 1 year for DFS and OS, respectively, though discriminatory ability declined over time to a global C-index of 0.68 for DFS and 0.69 for OS.",
+    "The EDP model achieved a C-index of 75.1%.",
+    "Importantly, this model is histology-inclusive and incorporates TNM staging, providing added flexibility compared to traditional staging-based approaches.",
+    "The ASSURE nomogram demonstrates superior predictive accuracy compared to existing retrospective models for patients with high-risk renal cell carcinoma after nephrectomy.",
+    "The authors demonstrated that it can inform treatment protocols, clinical trial eligibility, and patient counseling for high-risk RCC patients after surgical resection ."
+   ]
+  },
+  {
+   "at": "b64",
+   "path": "5. Non-Clear Cell RCC: Anatomic and Clinicopathologic Prognostic Models > 5.1. Venous Tumor Thrombus, Nuclear Grade, Size, T and N Stage (VENUSS) Model",
+   "kind": "p",
+   "s": [
+    "One of the few histopathologically validated prognostic model specific for pRCC is the VENUSS model (VEnous tumor thrombus, NUclear grade, Size, T and N Stage) published in 2019 .",
+    "Data was collected from the multi-institutional prospective ASSURE clinical trial and 150 high-risk pRCC patients were evaluated for this model .",
+    "A score is assigned to the variables listed in the name of the model: venous tumor thrombus (absent = 0 pts, present = 2 pts), nuclear grade (G1 or G2 = 0 pts, G3 or G4 = 2 pts), tumor size (≤4 cm = 0 pts, ≥4.1 cm = 2 pts), T stage (pT1 = 0 pts, pT2 = 1 pts, pT3/pT4 = 2 pts), and N stage (pNx/pN0 = 0 pts, pN1 = 1 pts) .",
+    "Patients with 0–2 points are assigned into the low-risk group, 3–5 points into the intermediate-risk group, and ≤6 points into the high-risk group .",
+    "This study analyzed 556 patients and found the 5-year cumulative incidence of recurrence ranged from 2.9% (95% CI = 1.9–3.9%) in the low-risk group to 54.5% (95% CI = 47.3–61.8%) in the high-risk group .",
+    "Specifically, this study found the cumulative incidence of recurrence was 5.9% (95% CI = 4.9–6.9%) at 1 year, 9.0% (95% CI = 7.7–10.2%) at 2 years and 11.7% (95% CI = 10.2–13.2%) at 5 years .",
+    "Additionally, the C-index for the ASSURE trial group was found to be 0.812 (CI 0.775–0.848) ; however, there was no specific C-index reported for the development cohort, but authors mentioned superior discrimination compared to other models .",
+    "Although, a significant limitation of the ASSURE trial is the lack of external validation, making the appropriateness of extrapolating this model to independent patient populations unclear."
+   ]
+  },
+  {
+   "at": "b65",
+   "path": "5. Non-Clear Cell RCC: Anatomic and Clinicopathologic Prognostic Models > 5.2. Leibovich Prognostic Model",
+   "kind": "p",
+   "s": [
+    "For ccRCC, pRCC, and chrRCC, an important tool used to predict PFS and CSS is the 2018 Leibovich prognostic model.",
+    "To create this model, 3633 patients with RCC from a single institution were retrospectively reviewed.",
+    "A total of 2726 (75%) patients were diagnosed with ccRCC, 607 (17%) were diagnosed with pRCC and 222 (2%) were diagnosed with chrRCC .",
+    "Risk groups are divided up for PFS and CSS and by histology group.",
+    "For PFS for ccRCC, patients can be scored from 0 to >15 .",
+    "Factors included are constitutional symptoms (no = 0 pts (points), yes = 1 pt, grade (1 = 0 pts, 2 = 1 pts, 3 = 2 pts, 4 = 3 pts), coagulative necrosis (no = 0 pts, yes = 2 pts), sarcomatoid differentiation (no = 0 pts, yes = 2 pts), tumor size (cm) (≤4 = 0 pts, >4 to ≥7 = 3 pts, >7 = 4 pts), perinephric or renal sinus fat invasion (no = 0 pts, yes = 1 pts), tumor thrombus (no = 0 pts, level 0 = 1 pts, level 1–4 = 2 pts), extension beyond kidney (no = 0 pts, yes = 2 pts), and nodal involvement (no nodal dissection or no = 0 pts, yes = 2 pt) .",
+    "The 5-year PFS ranges from 98% (95% CI = 97–98%) in patients with a ccRCC score of 0, 75% (95% CI = 72–77%) in a patient with a ccRCC score of 7 and 1% (95% CI = 0–1%) in patients with a ccRCC score of >15 ."
+   ]
+  },
+  {
+   "at": "b66",
+   "path": "5. Non-Clear Cell RCC: Anatomic and Clinicopathologic Prognostic Models > 5.2. Leibovich Prognostic Model",
+   "kind": "p",
+   "s": [
+    "To evaluate CSS, four additional variables are added so the score ranges from 0 to >18.",
+    "The additional variables are age at surgery (year) (<60 = 0 pts, >60 pts = 1 pts), ECOG status (0 = 0 pts, >1 = 2 pts), adrenalectomy done (no = 0 pts, yes = 1 pts), and surgical margins (negative = 0 pts, positive = 1 pt) .",
+    "The range for CSS spans from 99% (95% CI = 99–99%) in patients with 0 points, 93% (95% CI = 92–94%) in patients with 7 points and 10% (95% CI = 7–13%) in patients with >18 points ."
+   ]
+  },
+  {
+   "at": "b67",
+   "path": "5. Non-Clear Cell RCC: Anatomic and Clinicopathologic Prognostic Models > 5.2. Leibovich Prognostic Model",
+   "kind": "p",
+   "s": [
+    "In pRCC, the variables that were independently associated with risk of progression or death from disease were grade (1–2, 3, or 4), perinephric or renal sinus fat invasion (no or yes), and tumor thrombus (no, level 0 or level 1–4) .",
+    "Risk group 1 included tumors that were grade 1–2, no fat invasion and no thrombus.",
+    "Risk group 2 included grade 3, no fat invasion and no thrombus.",
+    "Risk group 3 included grade 4 OR fat invasion OR any level thrombus.",
+    "The 5-year PFS for pRCC risk group 1 is 97% (95% CI = 96–98%), risk group 2 is 89% (95% CI = 85–92%) and risk group 3 is 60% (95% CI = 49–69%) .",
+    "The 5-year CSS for pRCC risk group 1 is 99% (95% CI = 98–100%), risk group 2 is 95% (95% CI = 91–97%) and risk group 3 is 74% (95% CI = 59–84%) ."
+   ]
+  },
+  {
+   "at": "b68",
+   "path": "5. Non-Clear Cell RCC: Anatomic and Clinicopathologic Prognostic Models > 5.2. Leibovich Prognostic Model",
+   "kind": "p",
+   "s": [
+    "In chrRCC, the variables that were independently associated with risk of progression or death from disease were sarcomatoid differentiation (no or yes), perinephric or renal sinus fat invasion (no or yes), and nodal involvement (no/no nodal dissection or yes) .",
+    "Risk group 1 included carcinoma with no fat invasion, no sarcomatoid differentiation and no nodal involvement.",
+    "Risk group 2 included fat invasion AND no sarcomatoid differentiation and no nodal involvement.",
+    "Risk group 3 included sarcomatoid differentiation OR nodal involvement with or without fat invasion.",
+    "The 5-year PFS for chrRCC risk group 1 is 94% (95% CI = 88–97%), risk group 2 is 71% (95% CI = 58–80%) and risk group 3 is 13% (95% CI = 0–28%) .",
+    "The 5-year CSS for chrRCC risk group 1 is 96% (95% CI = 95–98%), risk group 2 is 85% (95% CI = 79–89%) and risk group 3 is 49% (95% CI = 32–62%) ."
+   ]
+  },
+  {
+   "at": "b69",
+   "path": "5. Non-Clear Cell RCC: Anatomic and Clinicopathologic Prognostic Models > 5.3. GRade, Age, Nodes, and Tumors (GRANT) Risk Stratification Tool",
+   "kind": "p",
+   "s": [
+    "The GRade, Age, Nodes, and Tumors (GRANT) risk stratification tool is another tool that aimed at stratifying risk of recurrence to aid in developing a prognosis in patients who had surgically treated pRCC .",
+    "There are four parameters for risk stratification with each of these variables equaling one point: Fuhrman grade 3–4, age >60, pathological nodal status 1–2 and pathological tumor size pT3b/c-4 .",
+    "Score of 0–1 places patients in the favorable group and a score of ≥2 places patients in the unfavorable group .",
+    "A study performed by Maffezzoli et al. in March 2025 analyzed GRANT risk stratification tool .",
+    "This study included 1942 patients treated with partial or radical nephrectomy for papillary RCC (pRCC) between 1984 and 2015.",
+    "The study included only patients 18 or older with unilateral pRCC.",
+    "The study looked at data including follow-up time, death from disease, center, age at surgery, sex, pRCC subtype, T classification, and lymph node involvement.",
+    "Using these data points, they stratified patients using a three-group system (0–1 vs. two vs. 3–4 risk factors) in order to predict CSSl .",
+    "The study concluded that CSS correlated with GRANT group classification with group 1 (0–1 risk factors) having CSS of 93.2% (95% CI of 91.7–94.6%), group 2 (two risk factors) with CSS 60.8% (95% CI of 54.0–78.6%) and group 3 (3–4 risk factors) with CSS of 26.0% (95% CI of 15.7–42.9%) .",
+    "The GRANT risk stratification model demonstrated a concordance index of 0.73 in the original validation study ; however, several methodological considerations warrant acknowledgment.",
+    "The reliance on historical registry data from the SEER database may limit generalizability to contemporary patient populations, given evolving treatment paradigms and patient demographics.",
+    "Additionally, the retrospective study design introduces inherent susceptibility to selection bias, information bias, and unmeasured confounding, which may affect the model’s external validity and calibration in prospective clinical applications."
+   ]
+  },
+  {
+   "at": "b70",
+   "path": "6. Adjuvant Therapy Patient Selection",
+   "kind": "p",
+   "s": [
+    "The role of adjuvant immunotherapy in renal cell carcinoma has expanded significantly following the results of the pivotal KEYNOTE-564 trial , which demonstrated improved disease-free survival with adjuvant pembrolizumab in selected high-risk ccRCC patients after nephrectomy .",
+    "As a result, appropriate risk stratification has become essential to identify patients most likely to benefit while avoiding unnecessary toxicity in those with a low likelihood of recurrence.",
+    "Current guideline-defined high-risk categories incorporate established anatomic and pathologic criteria, primarily rooted in the AJCC TNM staging system and tumor grade.",
+    "Patients eligible for adjuvant therapy in KEYNOTE-564 include those with pT2 grade 4 or sarcomatoid differentiation, pT3 or pT4 disease of any grade, node-positive disease, or M1 with no evidence of disease (NED) status after complete metastasectomy .",
+    "All patients had clear cell histology and were ECOG 0-1.",
+    "Within the trial, these were further organized into three prespecified risk cohorts: intermediate–high risk (pT2 grade 4/sarcomatoid or pT3 N0M0), high risk (pT4 or pTany with N1 disease), and M1 NED.",
+    "These cohorts reflect distinct patterns of recurrence risk and allowed the trial to demonstrate consistent benefit across all three high-risk strata.",
+    "These groups have been historically associated with substantial recurrence risk and were the populations from which KEYNOTE-564 derived its clinical benefit ."
+   ]
+  },
+  {
+   "at": "b71",
+   "path": "6. Adjuvant Therapy Patient Selection",
+   "kind": "p",
+   "s": [
+    "In addition, the ongoing LITESPARK-022 trial, which was presented at GUASCO 2026, evaluates pembrolizumab in combination with the HIF-2α inhibitor belzutifan using nearly identical risk classifications to KEYNOTE-564, including intermediate-high risk, high-risk, and M1-NED cohorts restricted to clear cell RCC with ECOG 0-1 performance status .",
+    "Early results suggest that intensified adjuvant therapy may further improve disease-free survival in this precisely risk-enriched postoperative population .",
+    "Final publication of LITESPARK-022 is eagerly awaited and the ALLIANCE Cooperative Group’s STRIKE trial (adjuvant pembro +/− tivo) is ongoing to test the efficacy of IO+TKI in the adjuvant setting."
+   ]
+  },
+  {
+   "at": "b72",
+   "path": "6. Adjuvant Therapy Patient Selection",
+   "kind": "p",
+   "s": [
+    "Collectively, these trials demonstrate that evidence-based patient selection through rigorous risk stratification is fundamental to optimizing adjuvant therapy outcomes and identifying populations most likely to benefit from intervention.",
+    "The evolution of prognostic models that integrate standardized, biologically relevant risk parameters will advance precision oncology in the adjuvant setting and refine both patient selection criteria and endpoint interpretation in subsequent immunotherapy trials."
+   ]
+  },
+  {
+   "at": "b73",
+   "path": "7. Metastatic RCC Risk Models (Table A3) > 7.1. Memorial Sloan Kettering Cancer Center Risk Model",
+   "kind": "p",
+   "s": [
+    "The Memorial Sloan Kettering Cancer Center (MSKCC) risk model (“Motzer criteria”) aimed to predict outcomes in treatment naive patients with metastatic RCC.",
+    "The risk model stratifies patients into three risk categories: favorable (0 points), intermediate (1–2 points), and poor risk (3–5 points) .",
+    "Patients receive one point for each of the following risk factors: Karnofsky performance status <80, elevated LDH greater than 1.5 times the upper limit of normal, anemia, corrected serum calcium >10, and time from initial diagnosis to start of systemic therapy <1 year .",
+    "Motzer et al. were foundational in establishing the MSKCC risk model where their study identified the five vital prognostic factors previously stated and their ability to stratify patients into risk categories .",
+    "Their study showed that median time to death was 20 months, 10 months and 4 months, respectively, for favorable, intermediate, and poor-risk patients .",
+    "In 2005, Mekhail et al. further validated and also attempted to expand the previous “Motzer criteria” to include prior radiotherapy and presence of hepatic, lung or nodal metastasis .",
+    "However, the addition of these two prognostic factors into the official MSKCC calculator was not widely adopted, and to this day, is not included in the risk MSKCC/Motzer score for metastatic RCC."
+   ]
+  },
+  {
+   "at": "b74",
+   "path": "7. Metastatic RCC Risk Models (Table A3) > 7.2. International Metastatic Renal Cell Carcinoma Database Consortium",
+   "kind": "p",
+   "s": [
+    "The International Metastatic Renal Cell Carcinoma Database Consortium (IMDC) risk stratification tool uses six clinical and laboratory parameters to classify patients with metastatic RCC (mRCC) into favorable, intermediate, and poor-risk categories.",
+    "This risk stratification tool was developed by Heng et al. in 2013 using the previous MSKCC risk stratification tool with the addition of neutrophil and platelet count .",
+    "Heng et al. specifically looked at patients with mRCC treated with vascular endothelial growth factor (VEGF) inhibitors .",
+    "The six risk parameters include: time from diagnosis to therapy <1 year, Karnofsky performance status <80%, hemoglobin below lower limit of normal, corrected calcium above upper limit of normal, absolute neutrophil count above upper limit of normal, platelet count above upper limit of normal.",
+    "Patients are assigned to risk groups based on the number of risk factors present.",
+    "Patients are considered favorable risk if no risk factors are present, intermediate risk if 1–2 risk factors are present, and poor-risk if 3–6 risk factors are present.",
+    "The study found that favorable, intermediate and poor-risk groups had a 2-year overall survival of 75%, 53%, and 7%, respectively (log-rank p < 0.0001, C-index was 0.73) .",
+    "They also concluded that both neutrophils and platelets are above the upper limit of normal with independent adverse prognostic factors.",
+    "Inclusion of these two additional risk factors helped to further stratify patients and aids in clinical decision making regarding care and treatment of patients with mRCC ."
+   ]
+  },
+  {
+   "at": "b75",
+   "path": "7. Metastatic RCC Risk Models (Table A3) > 7.2. International Metastatic Renal Cell Carcinoma Database Consortium",
+   "kind": "p",
+   "s": [
+    "The IMDC has also since been validated in the immuno-oncology (IO) era.",
+    "Yip et al. evaluated 687 patients with mRCC who were treated with one or more lines of immunotherapy from the IMDC database .",
+    "Patients were categorized into favorable, intermediate and poor-risk groups using the IMDC data.",
+    "For patients who were treated with first-line immunotherapy, the median OS was not reached (NR) for any of the risk groups, but for patients treated with second-line immunotherapy, although, median OS was not reached for the favorable group, the median OS was 26.7 months (95% CI 20.6–48.5 months) in the intermediate-risk group and 7.4 months (95% CI 4.8–16.7) in the poor-risk group (p < 0.0001) .",
+    "For patients treated with third-line immunotherapy, median OS was reached in the favorable-risk (36.1 months, 95% CI 23.6-NR), intermediate-risk (28.2 months, 95% CI 12.0 months-NR), and poor-risk (11.1 months, 95% CI 4.5–39.1 months) groups (p = 0.016) ."
+   ]
+  },
+  {
+   "at": "b76",
+   "path": "7. Metastatic RCC Risk Models (Table A3) > 7.2. International Metastatic Renal Cell Carcinoma Database Consortium",
+   "kind": "p",
+   "s": [
+    "More recently, in a retrospective cohort study published in the JAMA Network Open, Zarba et al. provided the first combined clinical and molecular validation of a “very favorable” subgroup within the IMDC favorable-risk category in metastatic renal cell carcinoma (mRCC) .",
+    "Using the IMDC database (January 2015–September 2024), 641 patients with IMDC favorable risk mRCC were stratified into tier 1 (very favorable), defined by Karnofsky performance status ≥ 90%, time from diagnosis to systemic therapy ≥ 3 years, and absence of brain, liver, or bone metastases (n = 176; 27.5%), and tier 2 (standard favorable) (n = 465; 72.5%) .",
+    "Tier 1 patients demonstrated a significantly longer median overall survival (OS) of 79.1 months (95% CI, 73.7 to not reached) compared with 54.5 months (95% CI, 45.5–67.7) in tier 2 (p < 0.001), with this survival advantage persisting across the entire four-tier IMDC risk spectrum (log-rank p < 0.001) .",
+    "Molecular profiling leveraging whole-exome sequencing, RNA sequencing, and PD-L1 immunohistochemistry from the IMmotion151 trial revealed that tier 1 tumors harbored a distinct biological signature: high PBRM1 alteration frequency (64.7%), low BAP1 alterations (8.8%), low PD-L1 positivity (21.9%), and enrichment for angiogenic transcriptomic clusters (59.6%) with markedly fewer immunogenic clusters (8.5%) ."
+   ]
+  },
+  {
+   "at": "b77",
+   "path": "7. Metastatic RCC Risk Models (Table A3) > 7.2. International Metastatic Renal Cell Carcinoma Database Consortium",
+   "kind": "p",
+   "s": [
+    "This molecular profile translated into differential treatment responses: within the very favorable subgroup, dual immune checkpoint inhibitor therapy (IO-IO; ipilimumab plus nivolumab) was associated with significantly inferior outcomes, with a 2-year OS of only 73.1% and an ORR of 26.3%, compared with 89.1% and 63.3% for IO-VEGF combinations and 92.4% and 57.0% for VEGF-targeted therapy alone (IO-IO HR for death, 3.64; 95% CI, 1.49–9.06; p = 0.005) .",
+    "The authors conclude that this refined stratification has important implications for treatment selection and future clinical trial design in favorable-risk mRCC ."
+   ]
+  },
+  {
+   "at": "b78",
+   "path": "7. Metastatic RCC Risk Models (Table A3) > 7.3. Selection Criteria for Cytoreductive Nephrectomy Score",
+   "kind": "p",
+   "s": [
+    "Likewise, the selection criteria for cytoreductive nephrectomy (SCREEN) score was developed by Abel et al. in 2024 as a prognostic model to help improve patient selection for cytoreductive nephrectomy (CN) .",
+    "The study evaluated 914 patients with mRCC treated with upfront CN at five institutions between 2006 and 2017.",
+    "Seven variables helped determine prognostic score: three or more metastatic sites, total metastatic tumor burden ≥5 cm, bone metastasis, systemic symptoms, low serum hemoglobin, low serum albumin, and neutrophil/lymphocyte ratio ≥4 .",
+    "When compared with the IMDC risk stratification of favorable, intermediate and poor-risk categories, the SCREEN score was shown to have higher predictive accuracy for first-year mortality and may be more useful in careful patient selection for CN ."
+   ]
+  },
+  {
+   "at": "b79",
+   "path": "7. Metastatic RCC Risk Models (Table A3) > 7.3. Selection Criteria for Cytoreductive Nephrectomy Score",
+   "kind": "p",
+   "s": [
+    "Collectively, these risk models underscore the importance of integrating performance status, disease burden, and systemic inflammatory markers when stratifying patients with metastatic RCC.",
+    "While MSKCC and IMDC remain widely adopted in clinical trials and real-world practice, emerging models such as SCREEN demonstrate the field’s ongoing effort to improve prognostic accuracy and treatment selection.",
+    "Continued refinement of these tools will be essential as novel, targeted and immunotherapeutic approaches reshape the metastatic RCC landscape."
+   ]
+  },
+  {
+   "at": "b80",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "p",
+   "s": [
+    "Given the complexity of prior prognostic models, as well as lack of obvious consensus on which is most beneficial, the field is now shifting toward identifying possible biomarkers to aid in risk stratification, prognostication and guidance for targeted therapies.",
+    "In May of 2025, Wong et al. provided a comprehensive review of genomic, protein, immunologic, and radiologic biomarkers currently being investigated as potential prognostic and therapeutic indicators .",
+    "Specifically, there has been a great interest in chromosome 3p genes given its link to Von Hippel–Lindau most commonly linked with ccRCC.",
+    "Additionally, the authors highlighted specific interest in SET domain containing 2 (SETD2), given its critical role in maintaining genomic stability via homologous recombination repair, and its high mutational frequency in RCC .",
+    "Other genes have been implicated in the tumorigenesis of RCC and been studied as prognostic indicators, although few have been validated and widely used (Table 4) .",
+    "Furthermore, a number of proteins, such as CRP and secretagogin (SCGN) , as well as immune biomarkers, such as tumor-infiltrating B lymphocytes (TIBs) and neutrophil-to-lymphocyte ratio (NLR) , have been shown to have prognostic associations with cancer outcomes in RCC (Table 5 and Table A1) ."
+   ]
+  },
+  {
+   "at": "b81",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "caption",
+   "s": [
+    "Table 4 Genes involved in RCC tumorigenesis."
+   ]
+  },
+  {
+   "at": "b82",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "Gene | Chromosomal Location | Primary Function/Pathway | Associated Clinical Features/Notes"
+   ]
+  },
+  {
+   "at": "b83",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "SDHB | 1p36.13 | Mitochondrial enzyme; cellular metabolism | Associated with aggressive tumors"
+   ]
+  },
+  {
+   "at": "b84",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "FH | 1q43 | Tricarboxylic acid (TCA) cycle enzyme; metabolism | Mutation associated with hereditary leiomyomatosis and renal cell carcinoma (HLRCC)"
+   ]
+  },
+  {
+   "at": "b85",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "MITF | 3p13 | Transcription factor | Associated with translocation-related tumors"
+   ]
+  },
+  {
+   "at": "b86",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "BAP1 | 3p21.1 | SWI/SNF chromatin remodeling complex | Associated with rapid tumor growth"
+   ]
+  },
+  {
+   "at": "b87",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "VHL | 3p25.3 | VHL–HIF–VEGF pathway; angiogenesis and cellular growth | Altered in ~90% of renal cell carcinoma cases"
+   ]
+  },
+  {
+   "at": "b88",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "TFEB | 6p21.1 | Transcription factor | Associated with translocation-related tumors"
+   ]
+  },
+  {
+   "at": "b89",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "MET | 7q31.2 | Tyrosine kinase; angiogenesis and tumor growth | Associated with papillary renal cell carcinoma"
+   ]
+  },
+  {
+   "at": "b90",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "TSC1 | 9q34.13 | Hamartin protein; regulation of cell growth | Mutation associated with tuberous sclerosis complex (TSC)"
+   ]
+  },
+  {
+   "at": "b91",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "PTEN | 10q23.31 | Phosphatase; PIP3 regulation | Mutation associated with Cowden syndrome"
+   ]
+  },
+  {
+   "at": "b92",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "SDHD | 11q23.1 | Mitochondrial enzyme; cellular metabolism | Associated with aggressive tumors"
+   ]
+  },
+  {
+   "at": "b93",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "TSC2 | 16p13.3 | Tuberin protein; regulation of cell growth | Mutation associated with tuberous sclerosis complex (TSC)"
+   ]
+  },
+  {
+   "at": "b94",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "FLCN | 17p11.2 | Cellular metabolism | Mutation associated with Birt–Hogg–Dubé syndrome"
+   ]
+  },
+  {
+   "at": "b95",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "TFE3 | Xp11.23 | Transcription factor | Associated with translocation-related tumors"
+   ]
+  },
+  {
+   "at": "b96",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "caption",
+   "s": [
+    "Table 5 Summary of proteins discussed for use as biomarkers in RCC."
+   ]
+  },
+  {
+   "at": "b97",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "Biomarker | Molecular Pathway/Function | Association in RCC"
+   ]
+  },
+  {
+   "at": "b98",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "CRP | Acute-phase inflammatory protein involved in modulation of the immune response | Elevated levels are associated with worse prognosis"
+   ]
+  },
+  {
+   "at": "b99",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "PDZK1 | Scaffolding protein; inhibits platelet-derived growth factor (PDGF) signaling and cell proliferation | Increased expression is associated with enhanced sensitivity to sunitinib"
+   ]
+  },
+  {
+   "at": "b100",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "ZNF582 | Transcription factor involved in regulation of cell proliferation, apoptosis, and metabolism | Decreased expression is associated with worse prognosis"
+   ]
+  },
+  {
+   "at": "b101",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "SCGN | Calcium-binding protein involved in gene expression, cell growth, and protein synthesis | Upregulation is associated with improved prognosis"
+   ]
+  },
+  {
+   "at": "b102",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "row",
+   "s": [
+    "STAT3 | Signaling protein involved in signal transduction and gene expression | Downregulation is associated with improved prognosis"
+   ]
+  },
+  {
+   "at": "b103",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.1. SETD2 and Tumor-Infiltrating B Lymphocyte Biomarkers",
+   "kind": "note",
+   "s": [
+    "Abbreviations: PDGF, platelet-derived growth factor; ZNF582, Zinc finger protein 582; SCGN, secretagogin."
+   ]
+  },
+  {
+   "at": "b104",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.2. ARL4C, ECT2, SOD2 and STEAP3 Biomarkers",
+   "kind": "p",
+   "s": [
+    "Likewise, Kubota et al. conducted an immunohistochemical analysis of four specific biomarkers—ARL4C, ECT2, SOD2, and STEAP3—in primary RCC tissue obtained post-nephrectomy .",
+    "They further investigated the expression of these individual biomarkers in relation to cancer-specific survival .",
+    "The authors grouped the samples into high expression if tumor staining intensity was greater than or equal to that of normal proximal tubules, and lower if staining intensity was less than that of normal proximal tubules .",
+    "They found that the 5 year CSS for high- and low-ARL4C groups were 51.2% and 95.1%, respectively (p < 0.001, Chi-square value = 28.11) .",
+    "The 5-year CSS was 67.7% and 84.4% for the high- and low-ECT2 groups, respectively (p = 0.023, chi-square value = 5.18), 55.8% and 85.0% for the SOD2 groups (p = 0.005, chi-square value = 8.02) and 46.9% and 82.6% for STEAP3 (p < 0.001, chi-square value = 24.35) .",
+    "Additionally, they found that “metastasis at diagnosis (HR = 9.17, 95% CI = 1.45–57.83, p = 0.018), T3/4 (HR = 12.00, 95% CI = 1.50–96.30, p = 0.019) and high ARL4C expression (HR = 10.98, 95% CI = 1.77–68.02, p = 0.010) were significant risk factors for worse CSS” .",
+    "This study ultimately emphasized the need to further study tumor biomarkers as identification of these biomarkers are effective in predicting CSS and will aid in patient counseling, prognostication, and potential gene-targeted therapies."
+   ]
+  },
+  {
+   "at": "b105",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.3. Bio-miR Biomarkers",
+   "kind": "p",
+   "s": [
+    "Bio-miR, is the combined expression of nine microRNA used as a prognostic biomarker that Pinto-Marin et al. studied to stratify localized clear cell RCC into low- and high-risk groups .",
+    "This study characterized high- and low-risk groups in patients with localized clear cell renal cell carcinoma (ccRCC) using a nine-microRNA expression signature derived from tumor tissue.",
+    "Patients were classified as high or low risk for relapse based on the combined expression profile of these nine microRNAs, which was validated across multiple independent cohorts .",
+    "The 5-year disease-free survival (DFS) was 87.1% in the low-risk group versus 54.2% in the high-risk group (p = 0.0086; HR = 3.58; 95% CI: 1.37–8.3) .",
+    "A few various groups were used to validate this prognostic model which confirmed similar results.",
+    "A UK cohort of 75 patients had a 5-year DFS of 94% vs. 62% in low-risk vs. high-risk patients (HR = 7.14, p = 0.001) .",
+    "A total of 161 patients were analyzed in a Spanish cohort and it was found that 5-year DFS was 82.9% vs. 58.7% for low vs. high risk (HR = 2.46, p = 0.0013) .",
+    "The 5-year OS rate is 72.7% vs. 44.5% for low vs. high risk in a The Cancer Genome Atlas cohort of 147 patients (HR = 2.43, p = 0.0012) ."
+   ]
+  },
+  {
+   "at": "b106",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.4. KIM-1 Biomarker",
+   "kind": "p",
+   "s": [
+    "A newly studied glycoprotein biomarker, kidney injury molecule-1 (KIM-1) shows great promise as a prognostic guide and possible indicator for microscopic residual disease.",
+    "One study of the ASSURE trial evaluated KIM-1 levels after nephrectomy and was associated with decreased disease-free survival with a survival time ratio of 0.56 for 75th percentile of KIM-1/25th percentile of KIM-1 (95% CI 0.42–0.73, p < 0.001) .",
+    "When using the ASSURE patients, when KIM-1 was included in models such as SSIGN and UISS models, the concordance was higher, with 0.57 vs. 0.43 for SSIGN (p = 0.052) and 0.60 vs. 0.40 for UISS (p = 0.0005) .",
+    "These studies continue to arise and highlight the need for more discovery into tumor biomarkers, as these, in combination with traditional risk stratification, may be the key to unlocking better patient-specific counseling and treatments."
+   ]
+  },
+  {
+   "at": "b107",
+   "path": "8. Molecular and Genomic Biomarkers as Prognostic Tools > 8.5. Soluble MAdCAM-1 as a Biomarker",
+   "kind": "p",
+   "s": [
+    "A recent study by Alves Costa Silva et al. published in January 2026 evaluated 1051 patients across three independent cohorts: JAVELIN Renal 101 (phase III trial comparing avelumab plus axitinib versus sunitinib in treatment-naïve mRCC), SURF (sunitinib cohort), and NIVOREN (nivolumab after TKI failure) .",
+    "In the JAVELIN Renal 101 cohort (612 patients with available samples), patients with sMAdCAM-1 > 180 ng/mL had significantly superior outcomes: median PFS of 13.9 months versus 8.4 months (p < 0.01) and 18-month OS rate of 84.2% versus 68.1% (p < 0.01) .",
+    "These associations remained significant after adjusting for IMDC risk groups, and the prognostic model incorporating IMDC plus sMAdCAM-1 improved the AUC at 18 months from 0.68 to 0.72 (p = 0.01) .",
+    "Importantly, the prognostic value was independent of treatment arm, suggesting sMAdCAM-1 predicts outcomes to both ICI-based combinations and TKI monotherapy .",
+    "The prognostic value was validated in the SURF and NIVOREN cohorts for overall survival.",
+    "In the NIVOREN cohort (212 patients), low sMAdCAM-1 was associated with dramatically worse outcomes: median OS of 13.3 months versus 25.3 months (HR 2.97, p < 0.0001) and median PFS of 2.6 months versus 5.2 months (HR 1.92, p < 0.0001) .",
+    "The authors propose that sMAdCAM-1 could serve as a biomarker-guided tool to identify patients who might benefit from microbiota-targeted interventions, such as fecal microbiota transplantation, Akkermansia muciniphila supplementation, or IL-17A neutralization.",
+    "The prognostic value extends beyond RCC, as sMAdCAM-1 also predicted OS in 381 patients with metastatic lung and bladder cancer treated with ICIs ."
+   ]
+  },
+  {
+   "at": "b108",
+   "path": "9. Barriers to Biomarker Implementation",
+   "kind": "p",
+   "s": [
+    "The translation of these and other emerging biomarkers from bench to bedside faces substantial economic and logistical barriers that have impeded their uniform adoption across clinical practice.",
+    "Next-generation sequencing (NGS), the platform underlying most genomic biomarker assays, carries average costs ranging from approximately $1269 to $2058 per test in the United States, with considerable variability by region, payer, and panel size .",
+    "Coverage and reimbursement remain inconsistent; Medicare claim denials for cancer-related NGS testing have been documented, and reimbursement policies vary substantially across payers and geographies .",
+    "In Europe, access to advanced biomolecular technologies is highly heterogeneous, with the most important barriers identified as reimbursement of the test itself (59% of respondents) and availability of a suitable matched therapy (48%) ."
+   ]
+  },
+  {
+   "at": "b109",
+   "path": "9. Barriers to Biomarker Implementation",
+   "kind": "p",
+   "s": [
+    "Beyond cost, additional barriers include: the lack of prospective, multi-institutional validation for most candidate biomarkers; the absence of standardized assay protocols and reproducibility data; variable genomic literacy among treating physicians; limited access to NGS infrastructure outside academic centers; and the challenge of tissue availability, particularly for liquid biopsy approaches that remain investigational .",
+    "A recent consensus initiative from the International Kidney Cancer Symposium emphasized the need for rigorous methodology, collaborative infrastructure, prospective data collection, and a focus on clinically translatable biomarkers to advance personalized care .",
+    "Until these barriers are systematically addressed, the integration of molecular biomarkers into routine RCC risk stratification will remain aspirational rather than standard practice, and clinicians must continue to rely on validated clinical-laboratory models while remaining attuned to the rapidly evolving molecular landscape."
+   ]
+  },
+  {
+   "at": "b110",
+   "path": "10. Advances in Variant Histology",
+   "kind": "p",
+   "s": [
+    "The classification of variant histology renal cell carcinoma (VH-RCC) has undergone a paradigm shift with the publication of the 2022 World Health Organization (WHO) 5th Edition Classification of Tumors of the Urinary System and Male Genital Organs .",
+    "Most notably, the WHO 2022 classification introduced a new category of molecularly defined renal carcinomas, encompassing seven entities—TFE3rearranged, TFEB-altered, ELOC-mutated, fumarate hydratase (FH)-deficient, succinate dehydrogenase (SDH)-deficient, ALK-rearranged, and SMARCB1-deficient renal medullary carcinoma—that are now classified primarily by their underlying molecular alterations rather than morphologic appearance alone .",
+    "This molecular-integrated approach has had immediate implications for the reclassification of papillary RCC, with the elimination of the traditional type 1/type 2 subcategorization owing to considerable overlap and limited clinical utility, and the recognition that many tumors previously designated as type 2 papillary RCC represent distinct molecular entities such as FH-deficient RCC and MiTF family translocation carcinomas .",
+    "Additional morphologically defined entities, including eosinophilic solid and cystic RCC and a new category of “other oncocytic tumors” harboring TSC/mTOR pathway alterations, have further expanded the taxonomic landscape .",
+    "As the integration of genomic profiling with histopathologic assessment continues to evolve, with emerging evidence identifying subtype-specific therapeutic vulnerabilities in rare molecularly characterized tumors, the accurate classification of VH-RCC will be increasingly essential for guiding precision medicine approaches and designing appropriately stratified clinical trials."
+   ]
+  },
+  {
+   "at": "b111",
+   "path": "11. Salvage Therapy",
+   "kind": "p",
+   "s": [
+    "Risk stratification in the salvage setting for renal cell carcinoma (RCC) remains an evolving and incompletely standardized domain.",
+    "The International Metastatic Renal Cell Carcinoma Database Consortium (IMDC) model, originally developed and validated for first-line targeted therapy, has been subsequently validated in patients receiving second-line targeted therapy following progression on first-line VEGFR-directed agents .",
+    "This demonstrated superior prognostic accuracy compared with the Memorial Sloan Kettering Cancer Center (MSKCC) model in this context .",
+    "Notably, approximately 40% of patients experience a shift in IMDC prognostic category between first- and second-line therapy, and these transitions have been shown to independently predict clinical outcomes and may inform the selection of subsequent therapeutic class ."
+   ]
+  },
+  {
+   "at": "b112",
+   "path": "11. Salvage Therapy",
+   "kind": "p",
+   "s": [
+    "Additional prognostic factors identified in the salvage setting include the neutrophil-to-lymphocyte ratio, tumor burden at the time of progression, duration of first-line progression-free survival, and Karnofsky performance status .",
+    "More recently, emerging models such as the ACL (albumin, C-reactive protein, and lactate dehydrogenase) score have demonstrated comparable or superior discriminatory performance relative to the IMDC and MSKCC models in patients receiving second-line therapy after first-line immune checkpoint inhibitor combinations .",
+    "Furthermore, early tumor shrinkage on first-line therapy and patterns of progressive disease—such as the development of new lesions versus growth of existing lesions—have been proposed as dynamic prognostic indicators that may refine risk assessment at the time of salvage therapy initiation .",
+    "Despite these advances, the absence of prospectively validated, molecularly integrated prognostic tools specifically designed for the post-immunotherapy salvage setting represents a critical unmet need, particularly as the treatment landscape continues to shift toward immune checkpoint inhibitor-based first-line regimens."
+   ]
+  },
+  {
+   "at": "b113",
+   "path": "12. Conclusions",
+   "kind": "p",
+   "s": [
+    "While numerous prognostic and risk stratification models exist, these standard models do not incorporate tumor biology.",
+    "Incorporation of tumor biology is a promising area for improving model performance in the future.",
+    "The urgent need for a unified, evidence-based prognostic tool tailored to specific pathologic and histologic subtypes is clear.",
+    "The heterogeneity of RCC at the molecular level fundamentally limits the utility of clinical–pathologic models alone.",
+    "Current risk models, which rely primarily on TNM stage, grade, performance status, and laboratory parameters, do not directly reflect tumor biology and therefore cannot capture this molecular heterogeneity.",
+    "As a result, patients within the same clinical risk category may experience vastly different outcomes, undermining the precision needed for individualized treatment decisions.",
+    "Biomarkers—including circulating tumor DNA (ctDNA), methylated DNA, AI-based radiomics, and tissue-based molecular signatures such as the Bio-miR score and SSPN score—represent critical opportunities to identify high-risk patients with greater precision.",
+    "As biomarkers continue to show promise, they represent a critical opportunity to better identify high-risk patients and enable more precise, individualized care.",
+    "Some prognostic tools like IMDC and SSIGN rely on clinical and pathologic variables that act as indirect surrogates of tumor biology and do not account for molecular heterogeneity across RCC subtypes.",
+    "As a result, patients within the same risk category may have substantially different outcomes, underscoring the need for integrated molecular–clinical–pathologic prognostic models."
+   ]
+  },
+  {
+   "at": "b114",
+   "path": "13. Future Directions",
+   "kind": "p",
+   "s": [
+    "The current landscape of risk stratification in RCC is complex, with numerous prognostic tools spanning clinical-laboratory models, pathological scoring systems, and emerging genomic and molecular biomarkers—none of which has achieved universal dominance.",
+    "In the metastatic setting, the IMDC and MSKCC risk models remain the most widely utilized, while localized disease relies on integrated systems such as UISS and SSIGN, supplemented by evolving molecular signatures including somatic mutations (BAP1, PBRM1, TP53), transcriptomic panels, and circulating tumor DNA , (Table A2).",
+    "Notably, the role of risk stratification in the neoadjuvant setting remains largely unexplored, representing a significant gap in the literature and a promising avenue for future investigation.",
+    "As neoadjuvant immunotherapy and combination regimens gain traction in clinical trials, the development and validation of predictive biomarkers tailored to this treatment context will be essential for optimizing patient selection and therapeutic outcomes.",
+    "Similarly, there remains a lack of well-validated scoring systems for use in the salvage setting.",
+    "Given this heterogeneous landscape, it is important that oncologists and urologists maintain familiarity with the array of available risk stratification systems and select a few that they use routinely.",
+    "When selecting a risk schema, it is imperative to apply the appropriate tool to the appropriate patient population—organ confined vs. metastatic, clear cell vs. non-clear cell, etc.—while being mindful of each system’s limitations.",
+    "We eagerly await the ASCO Clinical Practice Guideline on perioperative systemic therapy for RCC, which is expected to be published later this year."
+   ]
+  },
+  {
+   "at": "b115",
+   "path": "Appendix A",
+   "kind": "caption",
+   "s": [
+    "Table A1 Summary of the immunologic profiles discussed for use as biomarkers in RCC."
+   ]
+  },
+  {
+   "at": "b116",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Biomarker | Study Population | Association with RCC"
+   ]
+  },
+  {
+   "at": "b117",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "TIBs | Metastatic clear cell RCC patients treated with anti-PD-1 immune checkpoint inhibitors (e.g., pembrolizumab or tislelizumab) | High TIB infiltration is associated with lower objective response rate (ORR) and poorer overall survival (OS) and progression-free survival (PFS)"
+   ]
+  },
+  {
+   "at": "b118",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "NLR | Metastatic RCC patients receiving nivolumab plus ipilimumab | Higher neutrophil-to-lymphocyte ratio is associated with worse survival outcomes"
+   ]
+  },
+  {
+   "at": "b119",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "PSMD2 | Advanced RCC patients treated with immune checkpoint inhibitor (ICI) and tyrosine kinase inhibitor (TKI) combination therapy | Increased expression is associated with reduced PFS and increased resistance to ICI/TKI combination therapy"
+   ]
+  },
+  {
+   "at": "b120",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "PD-1 Treg/CD8 + ratio | Metastatic clear cell RCC patients treated with nivolumab | Increased ratio is associated with shorter PFS and OS"
+   ]
+  },
+  {
+   "at": "b121",
+   "path": "Appendix A",
+   "kind": "note",
+   "s": [
+    "Abbreviations: TIBs, tumor-infiltrating B lymphocytes; ICI, immune checkpoint inhibitor; NLR, neutrophil-to-lymphocyte ratio; PSMD2, proteasome 26S subunit non-ATPase 2; TKI, tyrosine kinase inhibitor; Treg, regulatory T cells."
+   ]
+  },
+  {
+   "at": "b122",
+   "path": "Appendix A",
+   "kind": "caption",
+   "s": [
+    "Table A2 Summary of risk stratification tools for locally advanced renal cell carcinoma."
+   ]
+  },
+  {
+   "at": "b123",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Histology | Model | Variables | Risk Category | Definition/Score | Outcomes | C-Indexes (CSS/ DSS/OS) | Strengths | Weakness"
+   ]
+  },
+  {
+   "at": "b124",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Clear Cell RCC | 5 microRNA signature | Combined expression of five microRNAs | Low risk | — | 5-year DFS: 8li7.1–94%; 5-year OS: 72.7% | 0.70–0.80 | Potential for liquid biopsy application Therapeutic target identification Ability to substratify within existing risk groups | Not incorporated into any guidelines Extreme heterogeneity with no overlap Small cohorts No prospective trial validation Cost barriers"
+   ]
+  },
+  {
+   "at": "b125",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "High risk | — | 5-year DFS: 54.2–58.7%; 5-year OS: 44.5% | Potential to refine adjuvant therapy selection | Binary risk stratification only"
+   ]
+  },
+  {
+   "at": "b126",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "SSIGN score | TNM stage; tumor size; nuclear grade; tumor necrosis; sarcomatoid features; cystic architecture; multifocality; surgical margin status | Group 1 | Score 0–1 | 5-year CSS: 99.4% | 0.82–0.9 | Strong retrospective discriminatory performance Simplicity/accessibility Validated with routine pathology Durability overtime Granular risk stratification Recommended by major guidelines (EAU) | Restricted to clear cell RCC histologic type only Postoperative only tool No incorporation of clinical variables Significant decline in prospective validation Inability to further stratify intermediate risk patients"
+   ]
+  },
+  {
+   "at": "b127",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Group 2 | Score 2 | 5-year CSS: 94.8%"
+   ]
+  },
+  {
+   "at": "b128",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Group 3 | Score 3 | 5-year CSS: 87.8%"
+   ]
+  },
+  {
+   "at": "b129",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Group 4 | Score 4 | 5-year CSS: 79.1%"
+   ]
+  },
+  {
+   "at": "b130",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Group 5 | Score 5 | 5-year CSS: 65.4%"
+   ]
+  },
+  {
+   "at": "b131",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Group 6 | Score 6 | 5-year CSS: 54.0%"
+   ]
+  },
+  {
+   "at": "b132",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Group 7 | Score 7 | 5-year CSS: 41.0%"
+   ]
+  },
+  {
+   "at": "b133",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Group 8 | Score 8 | 5-year CSS: 23.6%"
+   ]
+  },
+  {
+   "at": "b134",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Group 9 | Score 9 | 5-year CSS: 19.6%"
+   ]
+  },
+  {
+   "at": "b135",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Group 10 | ≥10 | 5-year CSS: 7.4%"
+   ]
+  },
+  {
+   "at": "b136",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "UISS | TNM stage; Fuhrman grade; ECOG performance status | Low risk (non-metastatic) | — | 5-year DFS: 91.1% | 0.56–0.84 | Histology-agnostic capability Incorporation of clinical performance status | Poor identification of high-risk patients Less accurate in metastatic disease Reliance on Fuhrman grading"
+   ]
+  },
+  {
+   "at": "b137",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Intermediate risk | — | 5-year DFS: 80.4% | Dual applicability to localized and metastatic disease | Does not incorporate pathological variables"
+   ]
+  },
+  {
+   "at": "b138",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "High risk | — | 5-year DFS: 54.7% | Extensive multicenter validation Recommended by major guidelines (EAU)"
+   ]
+  },
+  {
+   "at": "b139",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Leibovich score | Constitutional symptoms; tumor grade; coagulative necrosis; sarcomatoid differentiation; tumor size; perinephric/sinus fat invasion; tumor thrombus; extra-renal extension; renal involvement | Group 1 | 0 points | 5-year PFS: 98%; CSS: 99% | 0.79–0.88 | High discriminatory performance for ccRCC Histology-specific models Extensive interval validation | Single institution derivation Does not incorporate clinical variables Complexity compared to simpler models Lower performance in non-clear cell histologies"
+   ]
+  },
+  {
+   "at": "b140",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Group 2 | 7 points | 5-year PFS: 75%; CSS: 93% | Validated in diverse racial populations | Does not incorporate molecular or genomic data"
+   ]
+  },
+  {
+   "at": "b141",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Group 3 | ≥15 (PFS) or >18 (CSS) | 5-year PFS: 1%; CSS: 10% | Recommended by EAU guidelines | Postoperative only tool"
+   ]
+  },
+  {
+   "at": "b142",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Papillary RCC | GRANT score | Tumor grade; age > 60 years; nodal status; tumor size | Group 1 | 0–1 risk factors | 5-year CSS: 93.2% | 0.65–0.73 | Simplicity Histology-agnostic capability | Reliance on Fuhrman grade Vulnerability to TNM staging changes"
+   ]
+  },
+  {
+   "at": "b143",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Group 2 | 2 risk factors | 5-year CSS: 60.8% | Validated in large population | Does not incorporate venous tumor thrombus/tumor necrosis"
+   ]
+  },
+  {
+   "at": "b144",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Group 3 | 3–4 risk factors | 5-year CSS: 26.0% | Incorporation of age Recommended in EAU guidelines | Does not incorporate molecular or genomic data"
+   ]
+  },
+  {
+   "at": "b145",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Leibovich score | Same variables as above | Group 1 | 0 points | 5-year PFS: 97%; CSS: 99% | 0.70–0.92 | Histology-specific design | Lowest c-indexes across pRCC risk tools"
+   ]
+  },
+  {
+   "at": "b146",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Group 2 | 7 points | 5-year PFS: 89%; CSS: 95% | Validated across diverse populations Simplicity | Markedly reduced performance in black patients"
+   ]
+  },
+  {
+   "at": "b147",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Group 3 | ≥15 (PFS) or >18 (CSS) | 5-year PFS: 60%; CSS: 74% | Recommended by EAU guidelines | Does not incorporate molecular or genomic data Does not incorporate venous tumor thrombus"
+   ]
+  },
+  {
+   "at": "b148",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Chromophobe RCC | Leibovich score | Same variables as above | Group 1 | 0 points | 5-year PFS: 94% | 0.55–0.78 | Only histology-specific model for chRCC | Does not incorporate coagulative necrosis"
+   ]
+  },
+  {
+   "at": "b149",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Group 2 | 7 points | 5-year CSS: 96%; 5-year PFS: 71% | Validated across diverse populations Captures key prognostic values | Small cohort with single institution bias Does not incorporate sarcomatoid differentiation"
+   ]
+  },
+  {
+   "at": "b150",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Group 3 | ≥15 (PFS) or >18 (CSS) | 5-year PFS: 13%; 5-year CSS: 49% | Recommended in EAU guidelines | No CSS developed due to low event/death rates"
+   ]
+  },
+  {
+   "at": "b151",
+   "path": "Appendix A",
+   "kind": "note",
+   "s": [
+    "Abbreviations: RCC, renal cell carcinoma; DFS, disease-free survival; PFS, progression-free survival; OS, overall survival; CSS, cancer-specific survival; UISS, University of California Los Angeles Integrated Staging System; ECOG, Eastern Cooperative Oncology Group."
+   ]
+  },
+  {
+   "at": "b152",
+   "path": "Appendix A",
+   "kind": "caption",
+   "s": [
+    "Table A3 Summary of risk stratification tools for metastatic renal cell carcinoma."
+   ]
+  },
+  {
+   "at": "b153",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Model | Variables | Risk Category | Definition | Outcomes"
+   ]
+  },
+  {
+   "at": "b154",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "MSKCC Risk Model | Karnofsky performance status <80%; lactate dehydrogenase >1.5× upper limit of normal; anemia; corrected serum calcium >10 mg/dL; time from diagnosis to systemic therapy <1 year | Favorable | 0 risk factors | Median OS: 20 months"
+   ]
+  },
+  {
+   "at": "b155",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Intermediate | 1–2 risk factors | Median OS: 10 months"
+   ]
+  },
+  {
+   "at": "b156",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Poor | 3–5 risk factors | Median OS: 4 months"
+   ]
+  },
+  {
+   "at": "b157",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "IMDC Risk Model | Time from diagnosis to treatment <1 year; Karnofsky performance status <80%; hemoglobin below lower limit of normal; corrected calcium above upper limit of normal; absolute neutrophil count above upper limit of normal; platelet count above upper limit of normal | Favorable | 0 risk factors | 2-year OS: 75%"
+   ]
+  },
+  {
+   "at": "b158",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Intermediate | 1–2 risk factors | 2-year OS: 53%"
+   ]
+  },
+  {
+   "at": "b159",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Poor | 3–6 risk factors | 2-year OS: 7%"
+   ]
+  },
+  {
+   "at": "b160",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "SCREEN Score | ≥3 metastatic sites; total metastatic tumor burden ≥5 cm; bone metastases; systemic symptoms; low hemoglobin; low serum albumin; neutrophil-to-lymphocyte ratio ≥4 | Favorable | 0–1 risk factors | Median OS: 120 months"
+   ]
+  },
+  {
+   "at": "b161",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Intermediate | 2–3 risk factors | Median OS: 27 months"
+   ]
+  },
+  {
+   "at": "b162",
+   "path": "Appendix A",
+   "kind": "row",
+   "s": [
+    "Poor | ≥4 risk factors | Median OS: 26 months"
+   ]
+  },
+  {
+   "at": "b163",
+   "path": "Appendix A",
+   "kind": "note",
+   "s": [
+    "Abbreviations: MSKCC—Memorial Sloan Kettering Cancer Center, IMDC—International Metastatic Renal Cell Carcinoma Database Consortium, SCREEN—selection criteria for cytoreductive nephrectomy, OS—Overall Survival."
+   ]
+  },
+  {
+   "at": "b164",
+   "path": "Funding Statement",
+   "kind": "p",
+   "s": [
+    "This work was supported by a grant from the National Cancer Institute (No. 2P30CA016058-45)."
+   ]
+  }
+ ]
+}

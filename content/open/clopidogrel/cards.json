@@ -1,0 +1,88 @@
+{
+ "topic": "Clopidogrel",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "cards": [
+  {
+   "id": "clop-receptor",
+   "kind": "recall",
+   "front": "Which platelet receptor does activated clopidogrel block?",
+   "back": "The P2Y12 receptor.",
+   "rows": [
+    3
+   ],
+   "story_step": "How it works"
+  },
+  {
+   "id": "clop-enzyme",
+   "kind": "recall",
+   "front": "Which enzyme mainly activates clopidogrel?",
+   "back": "CYP2C19.",
+   "rows": [
+    4
+   ],
+   "story_step": "How it works"
+  },
+  {
+   "id": "clop-omep",
+   "kind": "why",
+   "front": "Why is omeprazole discouraged with clopidogrel?",
+   "back": "It blocks CYP2C19, so less clopidogrel is activated.",
+   "rows": [
+    15,
+    16
+   ],
+   "story_step": "Interactions"
+  },
+  {
+   "id": "clop-esomep",
+   "kind": "trap",
+   "front": "Which proton pump inhibitor is discouraged with clopidogrel besides omeprazole?",
+   "back": "Esomeprazole.",
+   "rows": [
+    16
+   ],
+   "story_step": "Interactions"
+  },
+  {
+   "id": "clop-stent",
+   "kind": "recall",
+   "front": "What can happen if clopidogrel is stopped early after a coronary stent?",
+   "back": "Stent thrombosis.",
+   "rows": [
+    22
+   ],
+   "story_step": "Stopping safely"
+  },
+  {
+   "id": "clop-juice",
+   "kind": "recall",
+   "front": "Which fruit juice should be avoided with clopidogrel?",
+   "back": "Grapefruit juice.",
+   "rows": [
+    20
+   ],
+   "story_step": "Interactions"
+  },
+  {
+   "id": "clop-warn",
+   "kind": "recall",
+   "front": "What should someone on clopidogrel do if they have symptoms of serious bleeding?",
+   "back": "Call 999 or go to A&E straight away.",
+   "rows": [
+    13
+   ],
+   "story_step": "Side effects"
+  },
+  {
+   "id": "clop-dapt",
+   "kind": "trap",
+   "front": "How long is aspirin with clopidogrel used after a minor ischaemic stroke: short term or long term?",
+   "back": "Short term only; it is not recommended for long-term stroke prevention.",
+   "rows": [
+    9
+   ],
+   "story_step": "When it is used"
+  }
+ ]
+}

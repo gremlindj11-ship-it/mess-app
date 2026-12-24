@@ -1,0 +1,212 @@
+{
+ "topic": "Macrogol",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "macr-sba-thick",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "An 83-year-old man in a care home has dysphagia after a stroke and drinks fluids thickened with a starch-based powder. He is constipated, and macrogol sachets are prescribed. A carer plans to stir the powder into his thickened juice. His kidney function is normal.",
+   "task": "What is the main danger of this plan?",
+   "options": [
+    {
+     "t": "The drink becomes thin and he may aspirate",
+     "role": "key",
+     "rows": [
+      16,
+      17
+     ]
+    },
+    {
+     "t": "The drink sets solid and blocks his bowel",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "The mixture becomes thin and watery, not solid."
+    },
+    {
+     "t": "The laxative is absorbed and harms his liver",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "Macrogol passes through the gut without being absorbed."
+    },
+    {
+     "t": "The laxative stops working and he is impacted",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      16
+     ],
+     "why": "The known problem is loss of thickening, not loss of the laxative effect."
+    },
+    {
+     "t": "The starch raises his potassium level",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "A high potassium is a possible side effect of macrogol, not of the starch."
+    }
+   ],
+   "idea": "A macrogol laxative can thin a starch-thickened drink, which may raise the risk of aspiration in dysphagia."
+  },
+  {
+   "id": "macr-sba-opioid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 68-year-old woman takes regular morphine for cancer pain. She has not opened her bowels for five days and her stools are hard. Her abdomen is soft, and she is passing wind. Her kidney function and potassium are normal, and she takes no laxatives.",
+   "task": "Which treatment is the best first choice?",
+   "options": [
+    {
+     "t": "Macrogol",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Ispaghula husk",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Fibre-based bulking agents are generally contraindicated in opioid-induced constipation."
+    },
+    {
+     "t": "Methylcellulose",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "This is a bulking agent, and these may worsen bloating with opioids."
+    },
+    {
+     "t": "Sterculia",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "This is a bulking agent, and these may worsen bloating with opioids."
+    },
+    {
+     "t": "Loperamide",
+     "role": "do not",
+     "rows": [
+      2
+     ],
+     "why": "She needs a medicine that softens stool."
+    }
+   ],
+   "idea": "For opioid-induced constipation, osmotic laxatives, in particular macrogol, are preferred first."
+  },
+  {
+   "id": "macr-sba-potassium",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 77-year-old man with chronic kidney disease has taken macrogol daily for two weeks. He has muscle weakness and a heart rate of 42. He has no rash, swelling or vomiting. His bowels open once a day, and he drinks well.",
+   "task": "Which result would best explain his symptoms?",
+   "options": [
+    {
+     "t": "High potassium",
+     "role": "key",
+     "rows": [
+      13,
+      14
+     ]
+    },
+    {
+     "t": "Dehydration",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This is a risk when too little fluid is taken, but he drinks well."
+    },
+    {
+     "t": "Anaphylaxis",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This causes swelling, a rash and difficulty breathing."
+    },
+    {
+     "t": "Faecal impaction",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "His bowels open daily, so this is unlikely."
+    },
+    {
+     "t": "Low stool water",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Macrogol adds water to stool, and this would not slow the heart."
+    }
+   ],
+   "idea": "Macrogol can cause a high potassium, with muscle weakness and a slow heartbeat."
+  },
+  {
+   "id": "macr-sba-moa",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 29-year-old woman who is 20 weeks pregnant has hard, painful stools despite eating more fibre. Her pharmacist suggests macrogol. She is worried about it reaching her baby. She is otherwise well and takes only folic acid.",
+   "task": "Which fact about macrogol best answers her worry?",
+   "options": [
+    {
+     "t": "It passes through the gut unabsorbed",
+     "role": "key",
+     "rows": [
+      4,
+      15
+     ]
+    },
+    {
+     "t": "It is broken down by the liver",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "It is not absorbed or metabolised."
+    },
+    {
+     "t": "It stimulates the bowel muscle",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Stimulant laxatives such as senna are a different group."
+    },
+    {
+     "t": "It adds bulk like dietary fibre",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This describes a bulk-forming laxative."
+    },
+    {
+     "t": "It draws potassium into the bowel",
+     "role": "do not",
+     "rows": [
+      4,
+      13
+     ],
+     "why": "It does not cause significant absorption of electrolytes, and any problem would be a high blood potassium."
+    }
+   ],
+   "idea": "Macrogol and its bound water pass through the gut without being absorbed, and it can be taken in pregnancy."
+  }
+ ]
+}

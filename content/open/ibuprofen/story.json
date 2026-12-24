@@ -1,0 +1,149 @@
+{
+  "topic": "Ibuprofen",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how ibuprofen works, when it is used, its effects on the stomach, heart and kidneys, who should avoid it, and the interactions that cause harm.",
+  "not_covered": "The gaps list doses, what counts as a high dose, and aspirin-sensitive asthma.",
+  "idea": "Ibuprofen blocks the making of prostaglandins, which relieves pain and inflammation but can harm the stomach and kidneys.",
+  "idea_rows": [
+    3,
+    6,
+    9
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Ibuprofen is a non-steroidal anti-inflammatory drug (NSAID).",
+      "pts": [
+        {
+          "row": 3,
+          "short": "NSAIDs suppress cyclo-oxygenase, the enzyme that helps make prostaglandins, which promote inflammation, pain and fever."
+        },
+        {
+          "row": 24,
+          "short": "Traditional NSAIDs also block the prostaglandins that are essential for protecting the stomach and gut."
+        },
+        {
+          "row": 9,
+          "short": "Blocking prostaglandins also constricts the kidney's afferent arterioles, which lowers its filtration rate."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Ibuprofen helps with pain and can reduce a fever.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Paracetamol should be tried first by people who can take it, because ibuprofen can cause more side effects."
+        },
+        {
+          "row": 22,
+          "short": "Prescribe the lowest effective dose of any NSAID for the shortest time, with regular review."
+        }
+      ]
+    },
+    {
+      "h": "Stomach, heart and kidneys",
+      "bridge": "Serious side effects of ibuprofen are mostly rare.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "They include stomach ulcers or bleeding, anaphylaxis and kidney problems."
+        },
+        {
+          "row": 7,
+          "short": "Low-dose ibuprofen has the lowest gastrointestinal risk of the traditional NSAIDs."
+        },
+        {
+          "row": 8,
+          "short": "Proton pump inhibitors reduce the gastrointestinal risks of NSAIDs."
+        },
+        {
+          "row": 13,
+          "short": "Naproxen and low-dose ibuprofen are considered to have the most favourable thrombotic cardiovascular safety of all NSAIDs."
+        }
+      ]
+    },
+    {
+      "h": "Who should avoid it",
+      "bridge": "Ibuprofen is contraindicated in severe heart failure.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "High doses should be avoided in ischaemic heart, peripheral arterial or cerebrovascular disease, congestive heart failure and uncontrolled hypertension."
+        },
+        {
+          "row": 14,
+          "short": "It may not suit people with a past NSAID reaction, a stomach ulcer, asthma, chickenpox, a clotting problem, or a heart, liver or kidney condition."
+        },
+        {
+          "row": 15,
+          "short": "Systemic NSAIDs are contraindicated in the last trimester: risks include early closure of the ductus arteriosus and fetal renal dysfunction."
+        },
+        {
+          "row": 16,
+          "short": "Prolonged use from the middle of pregnancy may be linked with too little amniotic fluid, usually reversible on stopping."
+        }
+      ]
+    },
+    {
+      "h": "Interactions",
+      "bridge": "Patients may not mention NSAIDs they have bought themselves, so ask.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "With a renin-angiotensin-aldosterone system inhibitor and a diuretic, an NSAID can cause acute kidney injury and then hyperkalaemia."
+        },
+        {
+          "row": 18,
+          "short": "NSAIDs can lower lithium clearance."
+        },
+        {
+          "row": 19,
+          "short": "Long-term daily ibuprofen might reduce the heart protection from low-dose aspirin; this cannot be ruled out."
+        },
+        {
+          "row": 20,
+          "short": "It should not be taken with other NSAIDs, because the risk of stomach ulcers can rise."
+        },
+        {
+          "row": 21,
+          "short": "Warfarin, steroids, antidepressants and blood pressure medicines may not mix well with it."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Ibuprofen for adults",
+          "url": "https://www.nhs.uk/medicines/ibuprofen-for-adults/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Ibuprofen is contraindicated in severe heart failure.",
+    "An NSAID with a renin-angiotensin-aldosterone system inhibitor and a diuretic can cause acute kidney injury.",
+    "Systemic NSAIDs are contraindicated in the last trimester of pregnancy."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "The daily dose that counts as high"
+    },
+    {
+      "t": "Why NSAIDs can worsen asthma"
+    },
+    {
+      "t": "What to do after an overdose"
+    }
+  ]
+}
