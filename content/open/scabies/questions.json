@@ -1,0 +1,284 @@
+{
+ "topic": "Scabies",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "scab-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "The rash and the burrow",
+   "stem": "A 20-year-old student in university halls has had severe itching for three weeks, worst at night. There are small excoriated papules on his wrists and waist. Two thin, wavy, grey-brown lines run between his fingers. His face is clear. He has never had a rash before.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Scabies",
+     "role": "key",
+     "rows": [
+      11,
+      9,
+      10
+     ]
+    },
+    {
+     "t": "Atopic eczema",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      11
+     ],
+     "why": "Scabies can worsen eczema, but the lines between his fingers are burrows."
+    },
+    {
+     "t": "Impetigo",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      11
+     ],
+     "why": "Bacterial infection can follow scratching; the burrows show the underlying cause."
+    },
+    {
+     "t": "Psoriasis",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      11
+     ],
+     "why": "Scabies can worsen psoriasis, but the lines between his fingers are burrows."
+    },
+    {
+     "t": "Crusted scabies",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      11
+     ],
+     "why": "This has thick crusts and heavy shedding, and itching may be absent."
+    }
+   ],
+   "idea": "Burrows, which appear as thin brown-grey lines, are the pathognomonic sign of ordinary scabies."
+  },
+  {
+   "id": "scab-sba-contacts",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat everyone together",
+   "stem": "A 31-year-old teacher has scabies and is about to start permethrin cream. She lives with her husband and their 7-year-old son. Neither of them has any itch or rash.",
+   "task": "What should be arranged for her husband and son?",
+   "options": [
+    {
+     "t": "Permethrin for both at the same time as her",
+     "role": "key",
+     "rows": [
+      24,
+      21
+     ]
+    },
+    {
+     "t": "Permethrin for each only if itching starts",
+     "role": "do not",
+     "rows": [
+      24,
+      8
+     ],
+     "why": "Symptoms can take weeks to appear, so untreated contacts can pass it on."
+    },
+    {
+     "t": "Skin scrapings, with treatment if positive",
+     "role": "do not",
+     "rows": [
+      18,
+      24
+     ],
+     "why": "The test has low sensitivity, and contacts at home are treated even without symptoms."
+    },
+    {
+     "t": "Oral antihistamines for both for a week",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      24
+     ],
+     "why": "These may help itch after treatment; they do not treat scabies."
+    },
+    {
+     "t": "Mild topical steroid to their hands daily",
+     "role": "do not",
+     "rows": [
+      19,
+      24
+     ],
+     "why": "Steroids do not kill mites and may worsen unrecognised scabies."
+    }
+   ],
+   "idea": "In scabies, everyone in the home needs treatment at the same time, even without symptoms."
+  },
+  {
+   "id": "scab-sba-postitch",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Afterwards",
+   "stem": "A 24-year-old man completed two applications of permethrin for scabies ten days ago, and his partner was treated at the same time. He still itches, mainly in the evening. The papules are fading and there are no new lesions or burrows.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Emollients",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Oral ivermectin",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      27
+     ],
+     "why": "This is an option for diagnosed scabies; fading lesions without new burrows suggest the treatment has worked."
+    },
+    {
+     "t": "Oral prednisolone",
+     "role": "do not",
+     "rows": [
+      16,
+      27
+     ],
+     "why": "Corticosteroids by mouth weaken the immune response, which predisposes to crusted scabies."
+    },
+    {
+     "t": "Permethrin once more",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      27
+     ],
+     "why": "The repeat application has been done, and itch commonly lasts for weeks after treatment."
+    },
+    {
+     "t": "Oral flucloxacillin",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "Bacterial infection can follow scratching, but there are no signs of it here."
+    }
+   ],
+   "idea": "Itch commonly persists for weeks after scabies treatment and should be treated with emollients."
+  },
+  {
+   "id": "scab-sba-crusted",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Easy to miss",
+   "stem": "An 84-year-old care home resident with dementia, who takes long-term prednisolone, has thick, scaly crusts over her hands and elbows. Skin flakes cover her bedding. She does not scratch. Three carers have developed itchy wrists.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Crusted scabies",
+     "role": "key",
+     "rows": [
+      15,
+      16
+     ]
+    },
+    {
+     "t": "Ordinary scabies",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      10,
+      15
+     ],
+     "why": "This usually causes intense itching, papules and burrows rather than thick crusts."
+    },
+    {
+     "t": "Plaque psoriasis",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      15
+     ],
+     "why": "This would not explain itching in three carers."
+    },
+    {
+     "t": "Infected eczema",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      20,
+      15
+     ],
+     "why": "This would not explain itching in three carers."
+    },
+    {
+     "t": "Prednisolone skin reaction",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "Corticosteroids predispose her to crusted scabies; they do not explain itching in the carers."
+    }
+   ],
+   "idea": "Crusted scabies causes a scaly rash and thick crusts full of mites with heavy shedding, and itching may be absent."
+  },
+  {
+   "id": "scab-sba-late",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why the itch comes late",
+   "stem": "A 19-year-old woman develops an itchy rash five weeks after a holiday during which she shared a bed with a friend who was later found to have scabies. She has not had scabies before.",
+   "task": "What best explains the delay before she began to itch?",
+   "options": [
+    {
+     "t": "Sensitisation to mite antigens takes time",
+     "role": "key",
+     "rows": [
+      8,
+      7
+     ]
+    },
+    {
+     "t": "Mites burrow only after several weeks",
+     "role": "do not",
+     "rows": [
+      3,
+      8
+     ],
+     "why": "Burrowing and egg laying begin the infestation; the itch waits for the immune reaction."
+    },
+    {
+     "t": "Bacterial infection has to develop first",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      8
+     ],
+     "why": "Infection can follow scratching; it does not start the itch."
+    },
+    {
+     "t": "Mite numbers must rise into thousands",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      8
+     ],
+     "why": "Very large numbers of mites occur in crusted scabies, in which itching may be absent."
+    },
+    {
+     "t": "Poor hygiene lets the mites build up",
+     "role": "do not",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "Scabies has nothing to do with poor hygiene."
+    }
+   ],
+   "idea": "In a first scabies infestation, itching starts later because of sensitisation to mite antigens."
+  }
+ ]
+}

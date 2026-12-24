@@ -1,0 +1,334 @@
+{
+ "topic": "Shock",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "shock-sba-tension",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First treatment",
+   "stem": "A 24-year-old man is brought to the emergency department after a car crash. He is breathless and agitated. Pulse is 138/min, blood pressure is 74/40 mmHg and oxygen saturation is 86% on high-flow oxygen. His neck veins are distended and breath sounds are absent on the right. There is no external bleeding.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Needle chest decompression",
+     "role": "key",
+     "rows": [
+      38,
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Rapid intravenous crystalloid",
+     "role": "do not",
+     "rows": [
+      42,
+      41
+     ],
+     "why": "Fluid alone cannot reverse obstructive shock while pressure in the chest limits venous return."
+    },
+    {
+     "t": "Noradrenaline infusion",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      48
+     ],
+     "why": "This is first line when a vasopressor is needed, but the cause here must be relieved without delay."
+    },
+    {
+     "t": "Portable chest radiograph",
+     "role": "do not",
+     "rows": [
+      48,
+      38
+     ],
+     "why": "A rapidly fatal cause is treated immediately; waiting for imaging delays it."
+    },
+    {
+     "t": "Major transfusion protocol",
+     "role": "elsewhere",
+     "rows": [
+      50,
+      24
+     ],
+     "why": "This suits haemorrhagic shock; distended neck veins point to obstruction."
+    }
+   ],
+   "idea": "In shock, rapidly fatal causes such as tension pneumothorax are treated immediately."
+  },
+  {
+   "id": "shock-sba-pe",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Which type is it?",
+   "stem": "A 69-year-old woman collapses nine days after hip surgery. She is breathless and has a blood pressure of 82/50 mmHg and an oxygen saturation of 85% on air. Her neck veins are distended. Breath sounds are normal on both sides. Bedside ultrasound shows a dilated right ventricle and no pericardial fluid.",
+   "task": "What is the most likely cause of her shock?",
+   "options": [
+    {
+     "t": "Pulmonary embolism",
+     "role": "key",
+     "rows": [
+      28,
+      37,
+      14
+     ]
+    },
+    {
+     "t": "Cardiac tamponade",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "This would show a large pericardial effusion with collapse, not dilatation, of the right ventricle."
+    },
+    {
+     "t": "Tension pneumothorax",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "This can distend the neck veins, but breath sounds would be reduced or absent on one side."
+    },
+    {
+     "t": "Major internal bleeding",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "Hypovolaemic shock typically shows small heart chambers and a collapsible vena cava."
+    },
+    {
+     "t": "Septic shock",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      27
+     ],
+     "why": "Loss of vascular tone tends to give a wide pulse pressure rather than an obstructed right heart."
+    }
+   ],
+   "idea": "Shock due to pulmonary embolism typically shows right ventricular dilatation or failure."
+  },
+  {
+   "id": "shock-sba-comp",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it looks",
+   "stem": "A 21-year-old man has left-sided abdominal pain after falling from a horse. He is pale and restless with cool hands. Pulse is 124/min, blood pressure is 116/84 mmHg, capillary refill time is 5 seconds and lactate is 4.8 mmol/L. Neck veins are flat and his temperature is 36.4 °C.",
+   "task": "What best explains these findings?",
+   "options": [
+    {
+     "t": "Compensated haemorrhagic shock",
+     "role": "key",
+     "rows": [
+      7,
+      8,
+      23
+     ]
+    },
+    {
+     "t": "Pain with normal perfusion",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "His normal blood pressure does not exclude shock: cool hands and a slow capillary refill show poor perfusion."
+    },
+    {
+     "t": "Early distributive shock",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      27
+     ],
+     "why": "This comes from low vascular resistance, with clues such as a wide pulse pressure; his is narrow."
+    },
+    {
+     "t": "Evolving cardiogenic shock",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "This needs a primary heart problem, most often an acute coronary syndrome."
+    },
+    {
+     "t": "Obstructive shock from tamponade",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      35
+     ],
+     "why": "This should be suspected with bulging neck veins; his are flat."
+    }
+   ],
+   "idea": "After blood loss, a patient with compensated haemorrhagic shock may look deceptively stable."
+  },
+  {
+   "id": "shock-sba-norad",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First treatment",
+   "stem": "A 63-year-old woman with septic shock from pyelonephritis has had cultures, antibiotics and several fluid boluses. She is warm, flushed and drowsy. Blood pressure is still 78/36 mmHg. She now has new crackles at both lung bases, and ultrasound shows a full inferior vena cava with good left ventricular function.",
+   "task": "What is the most appropriate treatment to add?",
+   "options": [
+    {
+     "t": "Noradrenaline infusion",
+     "role": "key",
+     "rows": [
+      44,
+      17
+     ]
+    },
+    {
+     "t": "Dobutamine infusion",
+     "role": "elsewhere",
+     "rows": [
+      47,
+      52
+     ],
+     "why": "Inotropes support a failing heart and can cause vasodilatation; her ventricle is working well."
+    },
+    {
+     "t": "Further rapid crystalloid",
+     "role": "do not",
+     "rows": [
+      54,
+      41
+     ],
+     "why": "New crackles and a full vena cava suggest fluid overload, so more fluid may harm."
+    },
+    {
+     "t": "Red cell transfusion",
+     "role": "elsewhere",
+     "rows": [
+      50
+     ],
+     "why": "This suits haemorrhagic shock; nothing here suggests bleeding."
+    },
+    {
+     "t": "Intravenous thrombolysis",
+     "role": "elsewhere",
+     "rows": [
+      48,
+      17
+     ],
+     "why": "This treats a cause of obstructive shock; hers is due to loss of vascular tone."
+    }
+   ],
+   "idea": "The first-line vasopressor for most patients with shock is noradrenaline."
+  },
+  {
+   "id": "shock-sba-pci",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the cause",
+   "stem": "A 66-year-old man has had crushing chest pain for three hours. He is cold, clammy and confused, with a blood pressure of 76/52 mmHg and crackles in both lungs. An ECG shows anterior ST elevation. Ultrasound shows a dilated left ventricle that contracts poorly. A noradrenaline infusion has been started.",
+   "task": "What is the most appropriate definitive treatment?",
+   "options": [
+    {
+     "t": "Percutaneous intervention to the culprit artery",
+     "role": "key",
+     "rows": [
+      52,
+      36
+     ]
+    },
+    {
+     "t": "Percutaneous intervention to every narrowed artery",
+     "role": "do not",
+     "rows": [
+      52
+     ],
+     "why": "In cardiogenic shock, treating the culprit lesion only is favoured."
+    },
+    {
+     "t": "Pericardial drainage under ultrasound guidance",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      48
+     ],
+     "why": "This treats tamponade, which shows a large effusion rather than a poorly contracting ventricle."
+    },
+    {
+     "t": "Repeated boluses of intravenous crystalloid",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "Fluids can be harmful in cardiogenic shock, and his lungs are already congested."
+    },
+    {
+     "t": "Broad-spectrum antibiotics and source control",
+     "role": "elsewhere",
+     "rows": [
+      49,
+      16
+     ],
+     "why": "This is definitive treatment for shock from sepsis."
+    }
+   ],
+   "idea": "Established cardiogenic shock from an acute coronary syndrome should be treated with percutaneous coronary intervention, favouring the culprit lesion only."
+  },
+  {
+   "id": "shock-sba-rv",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treat the cause",
+   "stem": "A 57-year-old man with a large pulmonary embolism has a blood pressure of 88/56 mmHg. Ultrasound shows a dilated, poorly contracting right ventricle. After two litres of intravenous fluid his blood pressure falls to 70/44 mmHg. Breath sounds are equal and he has no rash or fever.",
+   "task": "What best explains his deterioration?",
+   "options": [
+    {
+     "t": "Extra volume worsened right heart failure",
+     "role": "key",
+     "rows": [
+      43,
+      14
+     ]
+    },
+    {
+     "t": "Raised chest pressure limited venous return",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      25
+     ],
+     "why": "This happens in tension pneumothorax; his breath sounds are equal."
+    },
+    {
+     "t": "Fluid lowered peripheral vascular resistance",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "Low resistance is the fault in distributive shock, not in obstructive shock."
+    },
+    {
+     "t": "Ongoing bleeding reduced circulating volume",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      50
+     ],
+     "why": "Hypovolaemia typically gives small heart chambers; his right ventricle is dilated."
+    },
+    {
+     "t": "Pericardial fluid compressed the heart",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "Tamponade shows a large effusion with collapse of the right ventricle."
+    }
+   ],
+   "idea": "In obstructive shock with right heart dysfunction, giving volume can worsen right ventricular failure."
+  }
+ ]
+}

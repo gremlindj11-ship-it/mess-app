@@ -1,0 +1,152 @@
+{
+  "topic": "Gentamicin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how gentamicin works, when it is used, kidney damage, hearing and balance damage, who is at risk, interactions and monitoring.",
+  "not_covered": "The gaps list doses, target levels, when to take blood levels, and use in pregnancy.",
+  "idea": "Gentamicin is a powerful antibiotic with a narrow therapeutic window: it can injure the kidneys and the inner ear, so levels and kidney function are monitored.",
+  "idea_rows": [
+    2,
+    8,
+    24,
+    25
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Gentamicin is an aminoglycoside, a group of broad-spectrum bactericidal antibiotics.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Aminoglycosides bind to the bacterial ribosome, causing misreading of messenger RNA and errors in protein synthesis."
+        },
+        {
+          "row": 4,
+          "short": "Their killing is concentration-dependent."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Gentamicin is widely used for life-threatening Gram-negative infections.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Aminoglycosides tend to be used only in hospital, for very serious illnesses such as sepsis, because of their serious side effects."
+        },
+        {
+          "row": 7,
+          "short": "They are often combined with beta-lactams for severe sepsis or hospital infection, because the two act together."
+        }
+      ]
+    },
+    {
+      "h": "Kidney damage",
+      "bridge": "Gentamicin builds up in the proximal tubular cells of the kidney and injures them.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Aminoglycosides are excreted unchanged by glomerular filtration, so clearance falls when kidney function is poor."
+        },
+        {
+          "row": 12,
+          "short": "Damage shows as non-oliguric renal failure with a falling glomerular filtration rate, typically a few days after treatment starts."
+        },
+        {
+          "row": 13,
+          "short": "Kidney injury then sets up a vicious circle: poor clearance raises drug levels, which make the damage worse."
+        }
+      ]
+    },
+    {
+      "h": "Hearing and balance",
+      "bridge": "Aminoglycosides can cause ototoxicity, which can lead to permanent hearing loss.",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Gentamicin mainly causes vestibular damage; amikacin, kanamycin and neomycin mainly affect the cochlea."
+        },
+        {
+          "row": 15,
+          "short": "At therapeutic doses it causes balance disturbance, with relative sparing of the cochlea."
+        },
+        {
+          "row": 17,
+          "short": "The damage is irreversible because hair cells cannot regenerate."
+        }
+      ]
+    },
+    {
+      "h": "Who is at risk",
+      "bridge": "Toxicity is related to the dose and duration, and is more likely in older people and newborn babies.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Renal or hepatic impairment makes it worse."
+        },
+        {
+          "row": 23,
+          "short": "Loop diuretics and vancomycin increase ototoxicity when given with an aminoglycoside."
+        },
+        {
+          "row": 20,
+          "short": "Some mitochondrial mutations are linked to a higher risk, even with blood levels in the recommended range."
+        },
+        {
+          "row": 21,
+          "short": "Testing for these mutations should be considered, but urgent treatment should not be delayed to test."
+        },
+        {
+          "row": 19,
+          "short": "Aminoglycosides have been associated with worsening symptoms of myasthenia gravis."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring",
+      "bridge": "Regular blood level monitoring is recommended with systemic aminoglycosides.",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Monitoring of kidney function, hearing, and liver and laboratory tests is recommended before, during and after treatment, for all patients."
+        },
+        {
+          "row": 26,
+          "short": "Once-daily dosing is linked with less nephrotoxicity than multiple daily doses."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Antibiotics",
+          "url": "https://www.nhs.uk/medicines/antibiotics/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Gentamicin mainly damages the balance organs rather than hearing.",
+    "Inner ear damage from aminoglycosides is irreversible, because hair cells cannot regenerate.",
+    "Poor kidney function raises aminoglycoside levels, and high levels damage the kidneys further."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and target blood levels"
+    },
+    {
+      "t": "When to take the blood sample"
+    },
+    {
+      "t": "Use in pregnancy"
+    },
+    {
+      "t": "How to adjust the dose after a high level"
+    }
+  ]
+}

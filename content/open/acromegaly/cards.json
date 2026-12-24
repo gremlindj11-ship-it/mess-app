@@ -1,0 +1,89 @@
+{
+ "topic": "Acromegaly",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "cards": [
+  {
+   "id": "acro-c-cause",
+   "kind": "recall",
+   "front": "What usually causes acromegaly?",
+   "back": "A pituitary adenoma that makes too much growth hormone.",
+   "rows": [
+    3
+   ],
+   "story_step": "A pituitary tumour makes too much growth hormone"
+  },
+  {
+   "id": "acro-c-test",
+   "kind": "recall",
+   "front": "Which blood test confirms acromegaly in a patient with typical features?",
+   "back": "A raised insulin-like growth factor I (IGF-I) for age.",
+   "rows": [
+    13
+   ],
+   "story_step": "IGF-I first"
+  },
+  {
+   "id": "acro-c-gh",
+   "kind": "trap",
+   "front": "What is the role of a random growth hormone level in acromegaly?",
+   "back": "It may help to predict outcome, but it is not required for diagnosis.",
+   "rows": [
+    14
+   ],
+   "story_step": "IGF-I first"
+  },
+  {
+   "id": "acro-c-ogtt",
+   "kind": "recall",
+   "front": "What does growth hormone do during a glucose tolerance test in acromegaly?",
+   "back": "It fails to suppress.",
+   "rows": [
+    16
+   ],
+   "story_step": "IGF-I first"
+  },
+  {
+   "id": "acro-c-gig",
+   "kind": "recall",
+   "front": "What is acromegaly called when it causes abnormal height growth in children?",
+   "back": "Gigantism.",
+   "rows": [
+    10
+   ],
+   "story_step": "A slow change in appearance"
+  },
+  {
+   "id": "acro-c-surg",
+   "kind": "recall",
+   "front": "What is the first-line treatment for acromegaly with an operable tumour?",
+   "back": "Surgery, most often by the transsphenoidal route.",
+   "rows": [
+    18,
+    19
+   ],
+   "story_step": "Operate, then medicines or radiotherapy"
+  },
+  {
+   "id": "acro-c-dm",
+   "kind": "why",
+   "front": "Why does acromegaly cause diabetes?",
+   "back": "It increases insulin resistance.",
+   "rows": [
+    25
+   ],
+   "story_step": "The complications to look for"
+  },
+  {
+   "id": "acro-c-col",
+   "kind": "trap",
+   "front": "Why do people with acromegaly have colonoscopy?",
+   "back": "Their risk of bowel polyps is increased.",
+   "rows": [
+    24,
+    28
+   ],
+   "story_step": "The complications to look for"
+  }
+ ]
+}

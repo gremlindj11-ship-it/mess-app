@@ -1,0 +1,275 @@
+{
+ "topic": "Phobias",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "phobia-sba-specific",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Facing the fear",
+   "stem": "A 34-year-old woman has been terrified of dogs since she was chased by one at the age of 8. She now crosses the road, avoids parks and has stopped visiting her sister, who has a dog. Her heart races and she shakes when she hears barking. Her mood is good, and she has no panic at other times.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Graded exposure therapy",
+     "role": "key",
+     "rows": [
+      20,
+      21
+     ]
+    },
+    {
+     "t": "Long-term diazepam",
+     "role": "do not",
+     "rows": [
+      28,
+      20
+     ],
+     "why": "Medicines are of limited benefit in specific phobia, and this one can cause dependence."
+    },
+    {
+     "t": "Daily propranolol",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      20
+     ],
+     "why": "This may ease a fast heartbeat, but it does not treat the fear or the avoidance."
+    },
+    {
+     "t": "Continued avoidance of dogs",
+     "role": "do not",
+     "rows": [
+      24,
+      3
+     ],
+     "why": "Repeated contact with the feared thing reduces fear; avoiding it prevents this."
+    },
+    {
+     "t": "Applied muscle tension",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      9
+     ],
+     "why": "This is used to reduce fainting in blood and needle phobia, and she does not faint."
+    }
+   ],
+   "idea": "For specific phobia, exposure-based therapy is the treatment of choice."
+  },
+  {
+   "id": "phobia-sba-needle",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Facing the fear",
+   "stem": "A 22-year-old man has fainted at each of his last four blood tests. At the sight of the needle his heart races, then he feels hot, turns pale and collapses, and recovers within a minute. He has now missed two vaccinations. He has never fainted at other times. ECG and lying and standing blood pressure are normal.",
+   "task": "What should be combined with exposure therapy to help to prevent his symptoms?",
+   "options": [
+    {
+     "t": "Applied muscle tension",
+     "role": "key",
+     "rows": [
+      23,
+      9
+     ]
+    },
+    {
+     "t": "Deep muscle relaxation",
+     "role": "do not",
+     "rows": [
+      9,
+      23
+     ],
+     "why": "His blood pressure drops suddenly, so tensing the muscles, not relaxing them, is what is used."
+    },
+    {
+     "t": "Oral beta blocker",
+     "role": "do not",
+     "rows": [
+      9,
+      28
+     ],
+     "why": "He faints when his heart rate and blood pressure drop, so this could make it worse."
+    },
+    {
+     "t": "Compression stockings",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      23
+     ],
+     "why": "These are used for postural hypotension, and his standing blood pressure is normal."
+    },
+    {
+     "t": "Cardiac pacemaker",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This treats a slow heart rhythm from heart disease; his fainting is a reflex triggered by needles."
+    }
+   ],
+   "idea": "In blood and needle phobia, applied muscle tension is often used with exposure to reduce fainting."
+  },
+  {
+   "id": "phobia-sba-panic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Telling it apart",
+   "stem": "A 29-year-old woman has stopped flying. Over 6 months she has had sudden attacks of a pounding heart, choking and fear of dying, at home, at work and once in her sleep. She is not afraid that a plane will crash; she worries about having an attack where she cannot get help. Thyroid function and ECG are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Panic disorder",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Specific phobia of flying",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      15
+     ],
+     "why": "In this condition the fear is of the flight itself, and attacks do not come unexpectedly in other places."
+    },
+    {
+     "t": "Social anxiety disorder",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      12
+     ],
+     "why": "This is a fear of social situations and being judged, which she does not describe."
+    },
+    {
+     "t": "Post-traumatic stress disorder",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This follows a traumatic event, with flashbacks, and there is no such event here."
+    },
+    {
+     "t": "Obsessive-compulsive disorder",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This causes intrusive thoughts and repeated rituals, not sudden attacks of fear."
+    }
+   ],
+   "idea": "Unexpected panic attacks in many settings, with fear of the attack itself, point to panic disorder and not specific phobia."
+  },
+  {
+   "id": "phobia-sba-social",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Social anxiety and agoraphobia",
+   "stem": "A 24-year-old trainee has feared being judged by others since school. He eats lunch alone, avoids meetings and has turned down a promotion because it involves presentations. He blushes and sweats when others watch him. His mood is normal, he drinks little alcohol, and he has no thoughts of harming himself. He has had no treatment.",
+   "task": "What is the most appropriate first treatment to offer?",
+   "options": [
+    {
+     "t": "Cognitive behavioural therapy",
+     "role": "key",
+     "rows": [
+      25,
+      6
+     ]
+    },
+    {
+     "t": "Reassurance about normal shyness",
+     "role": "do not",
+     "rows": [
+      16,
+      25
+     ],
+     "why": "Social anxiety is more than shyness: his fear affects his work and daily life."
+    },
+    {
+     "t": "Regular oral benzodiazepine",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "This carries a risk of dependence; a talking therapy is generally considered the best treatment."
+    },
+    {
+     "t": "Applied muscle tension",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This is used to reduce fainting in blood and needle phobia."
+    },
+    {
+     "t": "Avoidance of social events",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Avoidance and other safety behaviours help to keep social anxiety going."
+    }
+   ],
+   "idea": "For social anxiety, cognitive behavioural therapy is generally considered the best treatment."
+  },
+  {
+   "id": "phobia-sba-agora",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What it looks like",
+   "stem": "A 41-year-old man has not used a bus or a supermarket for a year. He fears that he would not be able to get out if he felt unwell. He can walk to a nearby shop if his wife goes with him, and he feels calm at home. He enjoys having friends over for dinner. He has no low mood, delusions or compulsions.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Agoraphobia",
+     "role": "key",
+     "rows": [
+      5,
+      13
+     ]
+    },
+    {
+     "t": "Social anxiety disorder",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      12
+     ],
+     "why": "This is a fear of social situations, but he enjoys having friends over."
+    },
+    {
+     "t": "Generalised anxiety disorder",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      13
+     ],
+     "why": "This causes worry about many parts of life, while his fear is limited to places that are hard to leave."
+    },
+    {
+     "t": "Specific phobia of buses",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      13
+     ],
+     "why": "This would be a fear of one thing, but he also avoids supermarkets because escape could be difficult."
+    },
+    {
+     "t": "Depressive disorder",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      5
+     ],
+     "why": "This can make people stay at home, but his mood is not low, and he enjoys seeing friends."
+    }
+   ],
+   "idea": "Agoraphobia is a fear of being in places or situations where escape could be difficult."
+  }
+ ]
+}

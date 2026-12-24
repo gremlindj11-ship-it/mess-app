@@ -1,0 +1,28 @@
+# Digoxin: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-digoxin, pmc10245077, pmc11508869.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | mechanism | always | core | nhs-digoxin | b2 | Digoxin | is | a cardiac glycoside that helps the heart beat more strongly and can help control its rate.
+1p | mechanism | always | core | pmc10245077 | b10.s1-s3 | Digoxin | blocks | the sodium-potassium ATPase pump, which raises sodium inside the cell, reduces calcium efflux and leaves more calcium to bind troponin C, so the heart contracts more strongly.
+2 | mechanism | always | core | pmc10245077 | b10.s5 | Digoxin | increases | vagal tone, which slows conduction through the atrioventricular node.
+5p,16 | mechanism | always | core | pmc10245077 | b10.s1+b10.s4 | The higher calcium that digoxin causes inside cardiac cells | increases | automaticity, which raises the risk of arrhythmia, more so in toxicity.
+3 | indications | always | core | nhs-digoxin | b2.s1+b3+b4+b5 | Digoxin | is used to treat | heart failure and some arrhythmias, such as atrial fibrillation and atrial flutter.
+4p,14 | clinical features | may | core | nhs-digoxin | b25+b26 | Digoxin toxicity | can cause | a fast, slow or unsteady heartbeat, nausea and vomiting, loss of appetite, confusion, dizziness, or vision problems such as things looking yellow.
+4p,5p | clinical features | may | core | pmc10245077 | b12.s1-s2 | Cardiac features of digoxin toxicity | include | atrial bradyarrhythmias or tachyarrhythmias with haemodynamic instability, which often present as presyncope or syncope.
+6p | cautions | may | core | nhs-digoxin | b37+b41+b42 | Digoxin | may not be suitable for | people with low potassium, low magnesium or high calcium in the blood, or with kidney, thyroid or severe lung problems.
+7 | cautions | may | core | nhs-digoxin | b37+b39+b40 | Digoxin | may not be suitable after | a recent heart attack, or in cardiomyopathy, myocarditis or conduction problems such as Wolff-Parkinson-White syndrome.
+6p,11p | risk factors | always | core | pmc10245077 | b11.s1+b11.s3 | Risk factors for digoxin accumulation in chronic toxicity | include | impaired renal function, hypokalaemia, hypomagnesaemia, advanced age, chronic lung disease, heart disease, other medicines and changes in dose.
+8p | interactions | may | core | pmc11508869 | b39.s4 | The P-glycoprotein inhibitors amiodarone, verapamil and quinidine | can raise | digoxin concentrations above the safe upper limit.
+9 | interactions | may | core | nhs-digoxin | b48+b49+b50+b51+b52+b53+b54 | Other medicines that may not mix well with digoxin | include | diuretics, steroids, some laxatives, some antibiotics such as clarithromycin, and some heart or blood pressure medicines such as beta-blockers.
+10p | monitoring | always | core | nhs-digoxin | b9.s2 | People taking digoxin | have | regular blood tests to see how the body is responding.
+10p | monitoring | must | core | pmc11508869 | b39.s3 | Digoxin | has | a narrow therapeutic range, so vigilant observation for signs of toxicity is essential.
+11p,15 | pathophysiology | always | core | pmc10245077 | b11.s1-s2 | Chronic digoxin toxicity | is | a gradual build-up from renal or liver dysfunction or a drug interaction, with symptoms that start insidiously over days to weeks, whereas acute toxicity typically occurs within hours.
+4p,11p | clinical features | usually | extension | pmc10245077 | b12.s4 | In chronic digoxin toxicity, gastrointestinal symptoms | are less pronounced | and neurological features are typically more common.
+12p | mechanism | always | core | pmc10245077 | b5.s4+b12.s8 | Digoxin-specific antibody fragments | work by | binding digoxin molecules, which restores ATPase activity.
+12p | indications | always | core | pmc10245077 | b5.s4+b12.s9 | Indications for digoxin-specific antibodies | include | a life-threatening arrhythmia, cardiac arrest, hyperkalaemia, end-organ dysfunction or a very high serum digoxin level.
+13p | management | should | core | pmc10245077 | b13.s1-s2 | In bradyarrhythmia from digoxin toxicity, initial management | should involve | digoxin-specific antibodies and consideration of atropine, particularly if there is haemodynamic instability.
+13p | management | must | core | pmc10245077 | b13.s5+b13.s1 | Patients with digoxin toxicity | need | careful electrolyte replacement, and any medicine that contributed should be stopped.
+13p | management | consider | extension | pmc10245077 | b13.s1+b13.s3-s4 | In bradycardia from digoxin toxicity that does not respond to digoxin-specific antibodies, isoprenaline | may be considered, but | it is generally avoided because of the risk of malignant ventricular ectopy and worse hypokalaemia.
+13p | management | do not | core | pmc10245077 | b13.s13 | Haemodialysis | has not proved effective for | removing digoxin, especially in chronic toxicity, because the drug is spread widely through the tissues.
+7p | cautions | do not | core | nhs-digoxin | b16 | People | should not stop | digoxin unless their doctor tells them to, because their condition may get worse.
+6p,11p | risk factors | may | core | pmc11856498 | b39.s2-s3 | Low potassium caused by furosemide | can worsen | the toxic effects of digoxin.

@@ -1,0 +1,29 @@
+# Gentamicin: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: gov-dsu-aminoglycosides, pmc10610175, nhs-antibiotics, pmc13086777, pmc13290607, pmc11084889, gov-dsu-statins-myasthenia.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | mechanism | always | core | gov-dsu-aminoglycosides | b9.s1-s2 | Gentamicin | is | an aminoglycoside, a group of broad-spectrum bactericidal antibiotics that also includes amikacin, tobramycin and neomycin.
+1p | mechanism | always | core | pmc10610175 | b14.s1 | Aminoglycosides | bind to | the 16S ribosomal RNA (A-site) of the 30S subunit of the bacterial ribosome, which causes misreading of messenger RNA and errors in protein synthesis.
+2 | mechanism | always | core | pmc10610175 | b13.s6 | Bacterial killing by aminoglycosides | is | concentration-dependent.
+3p | indications | usually | core | nhs-antibiotics | b54 | Aminoglycosides, such as gentamicin, | tend to be used only | in hospital for very serious illnesses such as sepsis, because they can cause serious side effects, including hearing loss and kidney damage.
+3p | indications | always | core | pmc13086777 | b11.s1 | Gentamicin | is widely used for | life-threatening Gram-negative infections, because it is a potent bactericidal drug with low resistance rates.
+4 | indications | often | core | pmc10610175 | b20.s1-s2 | Aminoglycosides | are often combined with | beta-lactams for empirical treatment of severe sepsis or hospital infection, because the two act together and the bacterium may resist more commonly used drugs.
+5p,6p | side effects | may | core | gov-dsu-aminoglycosides | b10.s1 | Aminoglycosides such as gentamicin | have | a narrow therapeutic window and can cause nephrotoxicity and ototoxicity, which can lead to permanent hearing loss.
+8 | risk factors | always | core | gov-dsu-aminoglycosides | b10.s1-s2 | Aminoglycoside toxicity | is related to | the dose and duration of treatment, is made worse by renal or hepatic impairment, and is more likely in older people and newborn babies.
+17p | mechanism | always | core | pmc10610175 | b17.s1 | Aminoglycosides | are excreted | unchanged by glomerular filtration, so their clearance falls when kidney function is poor.
+17p | mechanism | always | core | pmc13086777 | b11.s5-s6 | Gentamicin | builds up in | the proximal tubular cells of the kidney, where it stays for a long time and causes tubular injury.
+5p | side effects | often | core | pmc13086777 | b11.s4 | Gentamicin nephrotoxicity | shows as | non-oliguric renal failure with a falling glomerular filtration rate, typically a few days after treatment starts.
+5p | mechanism | always | extension | pmc13290607 | b79.s2-s3 | Acute kidney injury during aminoglycoside treatment | sets up | a vicious circle: poor clearance raises drug levels, which make the kidney damage worse.
+6p,15,16 | side effects | often | core | pmc13290607 | b17.s9 | Gentamicin | mainly causes | vestibular damage, whereas amikacin, kanamycin and neomycin mainly affect the cochlea.
+6p,16 | side effects | often | core | pmc13290607 | b50.s5 | At therapeutic doses, gentamicin | causes | balance disturbance, with relative sparing of the cochlea.
+6p | side effects | often | extension | pmc10610175 | b51.s1 | Cochlear damage from systemic aminoglycosides | begins in | the outer hair cells of the base of the cochlea, which detect high frequencies.
+18 | mechanism | always | core | pmc10610175 | b100.s1 | Ototoxicity from aminoglycosides | is irreversible because | hair cells cannot regenerate.
+7 | side effects | may | core | pmc11084889 | b65.s5 | Overdosing of aminoglycosides | can cause | nephrotoxicity, ototoxicity and neuromuscular blockade.
+7 | cautions | may | core | gov-dsu-statins-myasthenia | b16.s5 | Aminoglycosides | have been associated with | worsening symptoms of myasthenia gravis.
+9 | risk factors | may | core | gov-dsu-aminoglycosides | b1+b2 | Some mitochondrial mutations | are linked to | a higher risk of ototoxicity from aminoglycosides, and cases have been reported even with blood levels in the recommended range.
+9 | cautions | do not | core | gov-dsu-aminoglycosides | b4 | Genetic testing for mitochondrial mutations | should be considered in | people having aminoglycosides, particularly recurrent or long-term treatment, but urgent treatment should not be delayed to test.
+14 | cautions | should | core | gov-dsu-aminoglycosides | b7 | People with a known mitochondrial mutation or a family history of ototoxicity | are advised to | tell their doctor or pharmacist before they take an aminoglycoside.
+10 | interactions | always | core | pmc10610175 | b93.s1 | Some drugs, such as loop diuretics and vancomycin, | increase | the ototoxicity of aminoglycosides when given together.
+11 | monitoring | should | core | gov-dsu-aminoglycosides | b11.s1 | Regular serum concentration monitoring | is recommended with | systemic aminoglycosides, to keep levels below the toxic threshold for the cochlea and vestibular system.
+12 | monitoring | should | core | gov-dsu-aminoglycosides | b6 | Continuous monitoring of kidney function (serum creatinine and creatinine clearance), hearing, and liver and laboratory tests | is recommended | before, during and after treatment with aminoglycosides, for all patients.
+13 | management | always | core | pmc10610175 | b115.s2 | Once-daily dosing of aminoglycosides | is linked with | a significantly lower incidence of nephrotoxicity than multiple daily doses, and a small improvement in clinical outcome.

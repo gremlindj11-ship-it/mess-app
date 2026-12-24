@@ -1,0 +1,178 @@
+{
+  "topic": "Helicobacter pylori",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how H. pylori survives in the stomach, the diseases it causes, breath, stool and biopsy tests, medicines that spoil tests, eradication and checking that it worked.",
+  "not_covered": "The gaps list exact UK regimens, course length, penicillin allergy and local resistance.",
+  "idea": "H. pylori survives acid, inflames the stomach and causes ulcers and cancer; test for active infection, then clear it with a PPI and two antibiotics.",
+  "idea_rows": [
+    5,
+    9,
+    22
+  ],
+  "steps": [
+    {
+      "h": "Living in acid",
+      "bridge": "It is a Gram-negative bacterium that can colonise the stomach.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Infection is mostly acquired in childhood."
+        },
+        {
+          "row": 4,
+          "short": "It spreads mainly by the oral-oral route, which explains infection within families."
+        },
+        {
+          "row": 5,
+          "short": "Its urease turns urea into ammonia and carbon dioxide, so it can survive acid."
+        },
+        {
+          "row": 6,
+          "short": "Flagella carry it into the mucus, and adhesins hold it there."
+        }
+      ]
+    },
+    {
+      "h": "What it causes",
+      "bridge": "Disease depends partly on where the gastritis is.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "It is associated with gastritis, peptic ulcers, MALT lymphoma and gastric cancer."
+        },
+        {
+          "row": 7,
+          "short": "Antral gastritis is linked with peptic ulcer; corpus gastritis with atrophy is linked with gastric cancer."
+        },
+        {
+          "row": 12,
+          "short": "NSAIDs are the other main cause of stomach ulcers."
+        },
+        {
+          "row": 11,
+          "short": "It is also linked to unexplained iron deficiency anaemia."
+        }
+      ]
+    },
+    {
+      "h": "Test for active infection",
+      "bridge": "Breath and stool tests are non-invasive.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 13,
+          "short": "The urea breath test is the most popular non-invasive test."
+        },
+        {
+          "row": 14,
+          "short": "The stool antigen test is a sensitive and specific test for infection."
+        },
+        {
+          "row": 30,
+          "short": "The breath test is excellent for checking eradication after treatment."
+        },
+        {
+          "row": 15,
+          "short": "At endoscopy, the rapid urease test on a biopsy is quick, cheap and easy."
+        },
+        {
+          "row": 19,
+          "short": "Blood antibodies cannot tell current infection from past exposure."
+        }
+      ]
+    },
+    {
+      "h": "Do not trust every negative",
+      "bridge": "Some medicines and bleeding make tests less accurate.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 17,
+          "short": "The breath test is less accurate after recent PPIs or antibiotics, so both should be stopped for a time beforehand."
+        },
+        {
+          "row": 31,
+          "short": "PPIs and antibiotics also affect the accuracy of the stool antigen test."
+        },
+        {
+          "row": 18,
+          "short": "Upper gastrointestinal bleeding makes stool tests less sensitive."
+        }
+      ]
+    },
+    {
+      "h": "Clear it with a combination",
+      "bridge": "Resistance to a single antibiotic develops rapidly.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Acid suppression is combined with several antibiotics, which work better when acid is reduced."
+        },
+        {
+          "row": 22,
+          "short": "Standard triple therapy is a PPI and two antibiotics."
+        },
+        {
+          "row": 24,
+          "short": "Triple therapy can fail because clarithromycin resistance is increasing."
+        },
+        {
+          "row": 25,
+          "short": "If a second line of treatment fails, culture and susceptibility testing is recommended."
+        }
+      ]
+    },
+    {
+      "h": "Why clearing it matters",
+      "bridge": "Untreated infection has serious consequences.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Everyone with a bleeding peptic ulcer should be tested, and treated if positive."
+        },
+        {
+          "row": 27,
+          "short": "After a bleed, check that eradication worked and treat again if it failed."
+        },
+        {
+          "row": 28,
+          "short": "Eradication reduced gastric cancer in several studies, but some people still developed it."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Stomach ulcer",
+          "url": "https://www.nhs.uk/conditions/stomach-ulcer/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Breath and stool tests look for current infection; blood antibodies cannot prove it.",
+    "PPIs and antibiotics make breath tests less accurate.",
+    "Treatment is a PPI with at least two antibiotics."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Exact UK regimens and how long to take them"
+    },
+    {
+      "t": "What to use in penicillin allergy"
+    },
+    {
+      "t": "Local resistance to clarithromycin"
+    }
+  ]
+}

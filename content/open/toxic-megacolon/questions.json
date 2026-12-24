@@ -1,0 +1,267 @@
+{
+ "topic": "Toxic megacolon",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "toxmeg-sba-surg",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Know when to operate",
+   "stem": "A 34-year-old woman with ulcerative colitis is on day 2 of intravenous hydrocortisone for a severe flare. Overnight she has become confused. Temperature is 39.1°C, heart rate 136 beats per minute and blood pressure 82/46 mmHg despite fluids. X-ray shows a transverse colon 8 cm wide. She has been given broad-spectrum antibiotics.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency subtotal colectomy",
+     "role": "key",
+     "rows": [
+      27,
+      31,
+      28
+     ]
+    },
+    {
+     "t": "Infliximab as rescue therapy",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is for colitis not responding to steroids, not for shock with toxic megacolon."
+    },
+    {
+     "t": "Colonoscopic decompression",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "This can treat pseudo-obstruction; in toxic megacolon the inflamed colon could perforate."
+    },
+    {
+     "t": "Doubling the dose of hydrocortisone",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "More steroid would delay the surgery that she needs."
+    },
+    {
+     "t": "Neostigmine infusion",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This can treat pseudo-obstruction, not an inflamed colon in a patient with shock."
+    }
+   ],
+   "idea": "In toxic megacolon with signs of shock or clinical deterioration, surgery is mandatory."
+  },
+  {
+   "id": "toxmeg-sba-drug",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What tips the colon over",
+   "stem": "A 27-year-old man is admitted with acute severe ulcerative colitis. He passes 11 bloody stools a day. His regular medicines and new prescriptions are reviewed. Potassium is 4.1 mmol/L. Abdominal X-ray shows no dilatation.",
+   "task": "Which prescription should be stopped to reduce his risk of toxic megacolon?",
+   "options": [
+    {
+     "t": "Loperamide for his diarrhoea",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Low molecular weight heparin",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "This is advised, and rectal bleeding is not a contraindication."
+    },
+    {
+     "t": "Intravenous hydrocortisone",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This is the cornerstone of treatment."
+    },
+    {
+     "t": "Intravenous fluids with potassium",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Low potassium can promote dilatation, so replacement helps."
+    },
+    {
+     "t": "Topical mesalazine enema",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This does not slow the bowel, and can continue if tolerated."
+    }
+   ],
+   "idea": "Anticholinergic, anti-diarrhoeal and opioid drugs should be stopped because they can precipitate colonic dilatation."
+  },
+  {
+   "id": "toxmeg-sba-xray",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "See the dilated colon",
+   "stem": "A 41-year-old woman with known ulcerative colitis has had 10 bloody stools a day for 5 days. Her abdomen is distended and tender without guarding. Temperature is 38.3°C and heart rate 118 beats per minute. Bloods, stool culture and Clostridioides difficile toxin have been sent.",
+   "task": "Which investigation is most appropriate now?",
+   "options": [
+    {
+     "t": "Plain abdominal X-ray",
+     "role": "key",
+     "rows": [
+      17,
+      18,
+      3
+     ]
+    },
+    {
+     "t": "Full colonoscopy with biopsies",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Bowel preparation and full colonoscopy risk harm in a severely inflamed colon."
+    },
+    {
+     "t": "Small bowel MRI",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This maps small bowel Crohn's disease, not an acutely dilated colon."
+    },
+    {
+     "t": "Barium enema",
+     "role": "do not",
+     "rows": [
+      17,
+      19
+     ],
+     "why": "This could perforate an inflamed colon."
+    },
+    {
+     "t": "Faecal calprotectin",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This shows inflammation, which is already clear from her history."
+    }
+   ],
+   "idea": "In acute severe ulcerative colitis, a plain abdominal X-ray should be requested on admission."
+  },
+  {
+   "id": "toxmeg-sba-cdi",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat hard, together",
+   "stem": "A 79-year-old man on a care of the elderly ward has Clostridioides difficile infection, treated with oral vancomycin for 3 days. His diarrhoea has stopped but his abdomen is swollen and tender. Heart rate is 124 beats per minute and white cell count is 31 × 10⁹/L. X-ray shows a dilated colon without free gas.",
+   "task": "What is the most appropriate next step alongside medical treatment?",
+   "options": [
+    {
+     "t": "Urgent surgical review",
+     "role": "key",
+     "rows": [
+      32,
+      7
+     ]
+    },
+    {
+     "t": "Loperamide and discharge planning",
+     "role": "do not",
+     "rows": [
+      12,
+      7
+     ],
+     "why": "Less diarrhoea here is a sign of worsening, and slowing the bowel is harmful."
+    },
+    {
+     "t": "Flexible sigmoidoscopy next week",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "He is acutely unwell, and the diagnosis is known."
+    },
+    {
+     "t": "Macrogol for constipation",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "His bowel is failing because of severe infection, not simple constipation."
+    },
+    {
+     "t": "Repeat stool toxin test",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "The infection has been confirmed, and a repeat test would not change urgent care."
+    }
+   ],
+   "idea": "In fulminant Clostridioides difficile infection with toxic megacolon, early surgical consultation is essential."
+  },
+  {
+   "id": "toxmeg-sba-mask",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Know when to operate",
+   "stem": "A 58-year-old man has had intravenous hydrocortisone for toxic megacolon for 2 days. He says that his pain is a little better, and his abdomen is only mildly tender. However, heart rate has risen from 96 to 128 beats per minute, and C-reactive protein has doubled.",
+   "task": "What is the most important reason to repeat imaging today?",
+   "options": [
+    {
+     "t": "Steroids can hide the signs of perforation",
+     "role": "key",
+     "rows": [
+      22,
+      19
+     ]
+    },
+    {
+     "t": "Steroids often cause volvulus of the colon",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "This is not a recognised effect of steroids."
+    },
+    {
+     "t": "Imaging is needed before heparin is given",
+     "role": "do not",
+     "rows": [
+      34,
+      22
+     ],
+     "why": "Prophylactic heparin is advised unless contraindicated, without waiting for imaging."
+    },
+    {
+     "t": "The caecum is the usual site of concern",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "The caecum is the concern in obstruction; in toxic megacolon it is the transverse colon."
+    },
+    {
+     "t": "A normal scan would allow opioids to be given",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "Opioids can precipitate dilatation in severe colitis."
+    }
+   ],
+   "idea": "People taking corticosteroids may not show typical features of perforation."
+  }
+ ]
+}

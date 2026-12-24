@@ -1,0 +1,211 @@
+{
+ "topic": "Mesalazine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mesa-sba-throat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 32-year-old woman with ulcerative colitis has taken mesalazine for five months. She has had a sore throat and fever for two days, and new bruises on her legs. Her bowel symptoms are well controlled. She takes no other medicines.",
+   "task": "Which test is most urgent?",
+   "options": [
+    {
+     "t": "Full blood count",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Stool culture",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Diarrhoea is a common side effect, but her bowels are settled."
+    },
+    {
+     "t": "Serum lipase",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "An inflamed pancreas causes stomach or back pain and vomiting."
+    },
+    {
+     "t": "Liver function tests",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Liver problems cause jaundice and dark urine."
+    },
+    {
+     "t": "Kidney function tests",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Kidney inflammation is found this way, but it does not cause bruising."
+    }
+   ],
+   "idea": "Unexplained bruising, sore throat or fever on mesalazine can be signs of a blood problem."
+  },
+  {
+   "id": "mesa-sba-aki",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 41-year-old man with ulcerative colitis has taken mesalazine for three years and is in remission. A routine blood test shows creatinine 212 micromol/L. It was 84 last year. He feels a little tired. He takes no other medicines, and a kidney ultrasound is normal.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Stop mesalazine",
+     "role": "key",
+     "rows": [
+      12,
+      10
+     ]
+    },
+    {
+     "t": "Switch to another mesalazine brand",
+     "role": "do not",
+     "rows": [
+      12,
+      7
+     ],
+     "why": "Every brand contains the same drug, which should be stopped."
+    },
+    {
+     "t": "Add ibuprofen for his tiredness",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "NSAIDs can also harm the kidneys."
+    },
+    {
+     "t": "Repeat the test in a year",
+     "role": "do not",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Kidney injury on mesalazine needs action now."
+    },
+    {
+     "t": "Reassure him that late onset excludes it",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "Kidney inflammation typically starts months or years after treatment begins."
+    }
+   ],
+   "idea": "Mesalazine should be stopped when acute kidney injury develops, even after years of treatment."
+  },
+  {
+   "id": "mesa-sba-pain",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 26-year-old man started mesalazine for Crohn's disease four weeks ago. He now has severe upper abdominal pain that goes through to his back, with vomiting. His stools are unchanged. He drinks no alcohol, and an ultrasound shows no gallstones.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Pancreatitis from mesalazine",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Interstitial nephritis from mesalazine",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "This typically starts later, and its symptoms are nonspecific."
+    },
+    {
+     "t": "A blood disorder from mesalazine",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This causes bruising, bleeding, a sore throat or fever."
+    },
+    {
+     "t": "Indigestion from mesalazine",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This is common, but it does not usually cause severe pain through to the back."
+    },
+    {
+     "t": "Stevens-Johnson syndrome",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This is a severe skin reaction with blisters."
+    }
+   ],
+   "idea": "Mesalazine can cause an inflamed pancreas, with stomach or back pain and vomiting."
+  },
+  {
+   "id": "mesa-sba-nsaid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 47-year-old woman with ulcerative colitis takes mesalazine and is well. She twists her ankle and asks a pharmacist for a painkiller. She has no allergies, and her liver and kidney tests last month were normal.",
+   "task": "Which painkiller is the best choice?",
+   "options": [
+    {
+     "t": "Paracetamol",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Ibuprofen",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "NSAIDs can harm the kidneys and cause gut ulcers and bleeding."
+    },
+    {
+     "t": "Naproxen",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "This is an NSAID, so the same risks apply."
+    },
+    {
+     "t": "Diclofenac",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "This is an NSAID, so the same risks apply."
+    },
+    {
+     "t": "Aspirin",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "This is an NSAID, so the same risks apply."
+    }
+   ],
+   "idea": "NSAIDs should be avoided with mesalazine, and paracetamol can be taken."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+# Labetalol: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc9962022, pmc10722273, pmc10517705, pmc11881908, pmc13634295, nhs-beta-blockers, pmc11665365, pmc7825668, gov-ace-arb-pregnancy.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | mechanism | always | core | pmc9962022 | b131.s2 | Labetalol | is | a combined alpha- and beta-adrenoceptor blocker that is more potent at the beta receptor.
+1p,14 | mechanism | always | core | pmc10722273 | b76.s2+b76.s4 | Vasodilating beta blockers such as labetalol and carvedilol | reduce blood pressure while decreasing | peripheral vascular resistance, whereas older ones such as propranolol and atenolol lower it by reducing cardiac output.
+1p | mechanism | always | extension | pmc9962022 | b131.s3 | Labetalol | has | a minimal effect on heart rate and cardiac output.
+2p | indications | always | core | pmc10517705 | b54.s2 | Labetalol | is regarded as | the recommended beta blocker of choice for high blood pressure in pregnancy.
+2p | management | usually | core | pmc11881908 | b51.s3 | Oral labetalol and oral modified-release nifedipine | are specified as | first-line options in most international guidelines for high blood pressure in pregnancy.
+2p,3p | management | should | core | pmc11881908 | b70.s1 | Intravenous labetalol, oral nifedipine and intravenous hydralazine | are each | suitable first-line options for acute severe hypertension in pregnancy.
+3p | indications | some | core | pmc13634295 | b72.s4 | Labetalol, nicardipine and urapidil | are | the main intravenous medicines used for malignant hypertension.
+4 | side effects | some | core | nhs-beta-blockers | b19+b20+b21+b22+b23+b24+b25 | Common side effects of beta blockers | can include | cold hands and feet, dizziness, tiredness, insomnia, vivid dreams or nightmares, and erection problems.
+5 | side effects | always | core | pmc11665365 | b35.s2 | Alpha blockers and beta blockers, which interfere with sympathetic compensatory responses, | are more strongly associated with | orthostatic hypotension than other antihypertensive classes.
+6,8p,11p | cautions | may | core | pmc10517705 | b34.s2-s3 | Beta blockers | slow conduction through | the atrioventricular node, so they can cause serious bradyarrhythmia in people with a conduction defect, especially with digoxin or a calcium channel blocker that impairs conduction.
+7p,8p | cautions | do not | core | pmc7825668 | b77.s4 | Labetalol | is not recommended | in patients with asthma, heart failure or severe cardiac arrhythmia.
+7p | side effects | always | core | pmc10517705 | b19.s4-s5 | Labetalol and carvedilol | carry | an increased risk of bronchospasm in people with asthma, and can also cause headache, fatigue, dizziness, bradycardia and hypotension.
+7p,8p | cautions | may | core | nhs-beta-blockers | b30+b31+b32+b33+b34 | Beta blockers | may not be suitable for people with | a breathing problem such as asthma or COPD, heart block, poorly controlled heart failure or low blood pressure.
+9p | cautions | may | core | pmc11881908 | b41.s4-s5 | Observational data on beta blockers in pregnancy, particularly atenolol and labetalol, | suggest | a possible association with growth restriction, but it is uncertain whether the medicine is the cause.
+9p | side effects | some | core | pmc10517705 | b53.s1+b53.s3-s4 | Exposure to beta blockers at the time of delivery | has been associated with | hypoglycaemia and bradycardia in the newborn.
+16 | mechanism | always | extension | pmc10517705 | b57.s1-s2+b57.s8 | Beta blockers that pass into breast milk | can cause | hypoglycaemia in the baby, because glycogenolysis is blocked.
+12 | monitoring | should | core | pmc11881908 | b42.s6 | UK clinical practice guidelines | recommend | monitoring for hypoglycaemia in infants exposed to labetalol and other beta blockers.
+10 | cautions | always | core | pmc10517705 | b58.s8 | Labetalol and propranolol | are present in | low concentrations in breast milk, so they are widely prescribed to breastfeeding women.
+13 | management | should | core | pmc11881908 | b63.s2-s3 | A pregnant woman whose antihypertensive is not tolerated or does not work | should be offered | a first-line medicine from a different class, for example nifedipine instead of labetalol.
+11p | interactions | may | core | nhs-beta-blockers | b38+b39+b40+b41+b42 | Alcohol, NSAIDs, other medicines for high blood pressure and some heart rhythm medicines | may cause problems with | beta blockers.
+15 | cautions | should | core | gov-ace-arb-pregnancy | b22 | When pregnancy is diagnosed, an ACE inhibitor or ARB | should be stopped | as soon as possible and, if appropriate, alternative treatment should be started.
