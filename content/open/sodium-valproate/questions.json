@@ -1,0 +1,223 @@
+{
+ "topic": "Sodium valproate",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "valp-sba-carbapenem",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 52-year-old man with well-controlled epilepsy takes sodium valproate. He is in hospital with a resistant urinary infection and has had meropenem for three days. He now has two tonic-clonic seizures. No valproate doses have been missed. Sodium and glucose are normal.",
+   "task": "What best explains his seizures?",
+   "options": [
+    {
+     "t": "Meropenem has lowered his valproate level",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Meropenem has raised his valproate level",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Carbapenems reduce valproate concentrations."
+    },
+    {
+     "t": "Valproate has raised his ammonia level",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      8,
+      20
+     ],
+     "why": "This leads to encephalopathy; the new seizures began after a carbapenem that lowers valproate."
+    },
+    {
+     "t": "Valproate has raised his GABA level",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      20
+     ],
+     "why": "This is how valproate prevents seizures."
+    },
+    {
+     "t": "Valproate has lowered his platelet count",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      20
+     ],
+     "why": "This is usually mild and does not explain seizures."
+    }
+   ],
+   "idea": "Carbapenem antibiotics such as meropenem reduce blood valproate concentrations."
+  },
+  {
+   "id": "valp-sba-ammonia",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 41-year-old woman takes sodium valproate for epilepsy. Over four days she has become drowsy and confused and has vomited. She has no fever, abdominal pain, bruising or jaundice. Glucose, sodium, liver enzymes and CT head are normal.",
+   "task": "Which blood test is most likely to explain her confusion?",
+   "options": [
+    {
+     "t": "Ammonia",
+     "role": "key",
+     "rows": [
+      7,
+      8
+     ]
+    },
+    {
+     "t": "Amylase",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      8
+     ],
+     "why": "This helps with pancreatitis, which causes severe stomach pain as well as vomiting."
+    },
+    {
+     "t": "Platelet count",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "Low platelets cause bruising or bleeding, not confusion."
+    },
+    {
+     "t": "Bilirubin",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      8
+     ],
+     "why": "This helps with liver problems, but she has no jaundice and normal liver enzymes."
+    },
+    {
+     "t": "Vitamin D",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      8
+     ],
+     "why": "Bone loss is a long-term effect and does not cause acute confusion."
+    }
+   ],
+   "idea": "Valproate can cause hyperammonaemia with encephalopathy."
+  },
+  {
+   "id": "valp-sba-start",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Pregnancy, women and men",
+   "stem": "A 23-year-old woman has generalised epilepsy. Seizures continue despite adequate trials of two other antiseizure medicines. She has no plans for children. Her neurologist is considering sodium valproate.",
+   "task": "What must be in place before it is started?",
+   "options": [
+    {
+     "t": "Agreement of two specialists and a pregnancy prevention programme",
+     "role": "key",
+     "rows": [
+      13,
+      11
+     ]
+    },
+    {
+     "t": "Agreement of two specialists, with no pregnancy prevention programme",
+     "role": "do not",
+     "rows": [
+      11,
+      13
+     ],
+     "why": "She is able to have children, so the programme's conditions must be followed too."
+    },
+    {
+     "t": "Agreement of one specialist and a pregnancy prevention programme",
+     "role": "do not",
+     "rows": [
+      13,
+      11
+     ],
+     "why": "A new patient of her age needs two specialists to agree independently."
+    },
+    {
+     "t": "Her written statement that she does not plan to have children",
+     "role": "do not",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Her plans do not remove the need for the programme and the signed risk form."
+    },
+    {
+     "t": "A negative pregnancy test and a prescription for folic acid",
+     "role": "do not",
+     "rows": [
+      11,
+      9
+     ],
+     "why": "These alone do not meet the programme's conditions."
+    }
+   ],
+   "idea": "A woman able to have children needs two specialists to agree and the Pregnancy Prevention Programme to be followed before valproate is started."
+  },
+  {
+   "id": "valp-sba-man",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Pregnancy, women and men",
+   "stem": "A 34-year-old man has taken sodium valproate for ten years and has no seizures. He and his female partner have no plans for children at present. He asks at his regular review whether valproate affects men.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Both partners should use effective contraception",
+     "role": "key",
+     "rows": [
+      17,
+      16
+     ]
+    },
+    {
+     "t": "He should stop valproate before his next review",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Stopping without specialist advice may make his epilepsy worse."
+    },
+    {
+     "t": "He needs two specialists to agree that he can continue",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "This is not required for men who are already taking valproate."
+    },
+    {
+     "t": "Only women taking valproate need contraception",
+     "role": "do not",
+     "rows": [
+      17,
+      11
+     ],
+     "why": "Contraception is also advised, as a precaution, for men and their partners."
+    },
+    {
+     "t": "Valproate has no known effect on male fertility",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "It can potentially cause male infertility, which may be reversible."
+    }
+   ],
+   "idea": "Men taking valproate and their female partners should be advised to use effective contraception, as a precaution."
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+  "topic": "Aciclovir",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how aciclovir works, when it is used, kidney damage, new confusion on treatment, interactions and monitoring.",
+  "not_covered": "The gaps list doses, time limits for starting treatment, and what happens to dormant virus.",
+  "idea": "Aciclovir is switched on by a viral enzyme and stops viral DNA being made, but it leaves through the kidneys, where it can crystallise.",
+  "idea_rows": [
+    3,
+    4,
+    18,
+    11
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Aciclovir is activated first by viral thymidine kinase.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Enzymes in the cell then turn it into aciclovir triphosphate."
+        },
+        {
+          "row": 4,
+          "short": "This inhibits viral DNA polymerase and is built into the viral strand, which stops viral DNA synthesis."
+        },
+        {
+          "row": 5,
+          "short": "Oral aciclovir has poor bioavailability, so its use is limited to less severe infections."
+        },
+        {
+          "row": 6,
+          "short": "Valaciclovir is an oral prodrug of aciclovir with enhanced bioavailability."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Aciclovir treats infections such as cold sores, shingles, chickenpox and genital herpes.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Intravenous aciclovir is used for serious infections such as herpes encephalitis."
+        },
+        {
+          "row": 8,
+          "short": "It is the treatment of choice for eczema herpeticum and should be started promptly."
+        },
+        {
+          "row": 9,
+          "short": "It is sometimes used to prevent herpes infections in people with a weakened immune system."
+        }
+      ]
+    },
+    {
+      "h": "Side effects",
+      "bridge": "Aciclovir is relatively insoluble in urine, so it can form crystals in the kidney tubules.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "The crystals can cause nephron obstruction, resulting in kidney injury."
+        },
+        {
+          "row": 12,
+          "short": "Kidney damage is more common with intravenous treatment, and is rarely reported after oral treatment."
+        },
+        {
+          "row": 10,
+          "short": "Tablets commonly cause headache, dizziness, feeling or being sick, diarrhoea and a rash."
+        }
+      ]
+    },
+    {
+      "h": "New confusion on treatment",
+      "bridge": "Rarely, aciclovir causes neurotoxicity, which may be mistaken for viral encephalitis.",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Sudden visual hallucinations, slurred speech or myoclonus shortly after starting, with impaired renal function, strongly suggests neurotoxicity."
+        },
+        {
+          "row": 16,
+          "short": "Herpes encephalitis typically presents with a high fever, seizures and focal personality changes, which usually precede the start of medication."
+        },
+        {
+          "row": 17,
+          "short": "Toxicity improves rapidly once the drug is stopped or cleared via dialysis, while encephalitis will worsen without continued high-dose treatment."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Most of a dose of aciclovir is eliminated unchanged in the urine.",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Patients with reduced kidney function should receive an adjusted dose, as they are highly prone to toxicity."
+        },
+        {
+          "row": 25,
+          "short": "Vancomycin, aminoglycosides, NSAIDs and other nephrotoxic drugs increase the risk."
+        },
+        {
+          "row": 26,
+          "short": "Probenecid blocks its secretion in the renal tubules, resulting in elevated and potentially toxic plasma concentrations."
+        },
+        {
+          "row": 27,
+          "short": "It can usually be used in pregnancy, after checking with a pharmacist or doctor."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring and stopping",
+      "bridge": "Regular monitoring of kidney function is essential during aciclovir treatment.",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Suggested ways to prevent toxicity are a slow infusion, good hydration and the right dose."
+        },
+        {
+          "row": 28,
+          "short": "People taking tablets should start them as soon as possible and drink plenty of water, particularly with kidney problems."
+        },
+        {
+          "row": 24,
+          "short": "When toxicity occurs, it may be stopped or given at a lower dose, and some people need haemodialysis."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Aciclovir",
+          "url": "https://www.nhs.uk/medicines/aciclovir/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Aciclovir needs viral thymidine kinase for the first step of its activation.",
+    "Good hydration and a slow infusion help to prevent aciclovir toxicity.",
+    "New hallucinations or myoclonus with poor kidney function strongly suggest aciclovir neurotoxicity."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses, including dosing by weight in obesity"
+    },
+    {
+      "t": "Time limits for starting treatment in shingles and chickenpox"
+    },
+    {
+      "t": "What happens to dormant virus"
+    }
+  ]
+}

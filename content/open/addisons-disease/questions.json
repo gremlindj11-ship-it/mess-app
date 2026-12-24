@@ -1,0 +1,367 @@
+{
+ "topic": "Addison's disease",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "add-cause",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Glands that stop working",
+   "stem": "A student asks what most often causes Addison's disease.",
+   "task": "Which answer is most accurate?",
+   "options": [
+    {
+     "t": "The immune system attacking the adrenal glands",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "A tumour pressing on the adrenal glands",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      5
+     ],
+     "why": "The most common cause is the immune system mistakenly attacking and damaging the adrenal glands."
+    },
+    {
+     "t": "Taking too much steroid medicine",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "The most common cause is the immune system attacking the adrenal glands."
+    }
+   ],
+   "idea": "The most common cause of Addison's disease is the immune system mistakenly attacking and damaging the adrenal glands."
+  },
+  {
+   "id": "add-sba-crisis",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Adrenal crisis",
+   "stem": "A 33-year-old woman is brought to the emergency department after two days of vomiting and fever. She has lost weight and her skin has darkened over six months. Her blood pressure is 76/42 mmHg, sodium 121 mmol/L, potassium 6.1 mmol/L and glucose 3.4 mmol/L. Blood cultures are taken and glucose is given. She has never been investigated for these symptoms.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Take cortisol and ACTH samples, then give hydrocortisone and fluids now",
+     "role": "key",
+     "rows": [
+      31,
+      32
+     ]
+    },
+    {
+     "t": "Take cortisol and ACTH samples, then give hydrocortisone if cortisol is low",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "Treatment must not wait for results in an acutely unwell person with suspected primary adrenal insufficiency."
+    },
+    {
+     "t": "Perform a short Synacthen test, then give hydrocortisone and fluids",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "This confirms an uncertain diagnosis in a stable person; here it would delay treatment."
+    },
+    {
+     "t": "Give fludrocortisone tablets and fluids, then recheck the electrolytes",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      17
+     ],
+     "why": "Fludrocortisone is part of long-term replacement; adrenal crisis is treated with injected steroid."
+    },
+    {
+     "t": "Request a CT scan of the adrenal glands, then give hydrocortisone",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      31
+     ],
+     "why": "CT looks for the cause after the diagnosis is made, and treatment should not be delayed."
+    }
+   ],
+   "idea": "In suspected primary adrenal insufficiency with acute illness, glucocorticoids and fluids must start while results are awaited."
+  },
+  {
+   "id": "add-sba-pattern",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Testing the glands",
+   "stem": "A 41-year-old man has had tiredness, weight loss and dizziness on standing for five months. The creases of his palms, a recent scar and the lining of his mouth have become dark. He takes no medicines. His sodium is 127 mmol/L and potassium 5.8 mmol/L. A 9 am blood sample shows a very low cortisol.",
+   "task": "Which further pattern of results is most likely?",
+   "options": [
+    {
+     "t": "Raised ACTH and raised renin",
+     "role": "key",
+     "rows": [
+      22,
+      28,
+      24
+     ]
+    },
+    {
+     "t": "Raised ACTH and low renin",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      28
+     ],
+     "why": "ACTH would be raised, but low aldosterone in primary disease is linked with raised renin."
+    },
+    {
+     "t": "Low ACTH and raised aldosterone",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      28
+     ],
+     "why": "Low ACTH fits secondary disease, and primary disease usually brings low aldosterone."
+    },
+    {
+     "t": "Low ACTH and normal aldosterone",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "This fits secondary adrenal insufficiency, which does not darken the skin or usually raise potassium."
+    },
+    {
+     "t": "Normal ACTH and normal renin",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      28
+     ],
+     "why": "Feedback from low cortisol raises ACTH, and low aldosterone is linked with raised renin."
+    }
+   ],
+   "idea": "Primary adrenal insufficiency raises ACTH through feedback, and low aldosterone is linked with raised renin."
+  },
+  {
+   "id": "add-sba-insulin",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Symptoms",
+   "stem": "A 27-year-old woman with type 1 diabetes has had six hypoglycaemic episodes in a month, although she has cut her insulin dose by a third. She has lost 5 kg, feels tired and is dizzy on standing. Her thyroid function, coeliac serology and renal function are normal. She is not pregnant. Sodium is 130 mmol/L.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Paired morning cortisol and ACTH",
+     "role": "key",
+     "rows": [
+      29,
+      26
+     ]
+    },
+    {
+     "t": "Computed tomography of the adrenal glands",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      29
+     ],
+     "why": "CT looks for a cause once primary adrenal insufficiency is diagnosed and antibodies are negative."
+    },
+    {
+     "t": "Very long chain fatty acid level",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "This is for male patients with proven disease and negative antibodies."
+    },
+    {
+     "t": "Plasma renin activity alone",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "Renin helps to monitor mineralocorticoid replacement; cortisol with ACTH is the next step in diagnosis."
+    },
+    {
+     "t": "21-hydroxylase antibody level alone",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      29
+     ],
+     "why": "Antibodies show the cause after the diagnosis has been made; they do not show how well the glands work."
+    }
+   ],
+   "idea": "An unexplained fall in insulin needs can be primary adrenal insufficiency; the next step is paired cortisol and ACTH."
+  },
+  {
+   "id": "add-sba-ct",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Testing the glands",
+   "stem": "A 48-year-old man has newly diagnosed primary adrenal insufficiency, shown by a low cortisol and a very high ACTH. He has started hydrocortisone and fludrocortisone and feels better. He was treated for tuberculosis as a teenager. His 21-hydroxylase antibodies are negative and his very long chain fatty acids are normal.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "CT of the adrenal glands",
+     "role": "key",
+     "rows": [
+      34,
+      5
+     ]
+    },
+    {
+     "t": "MRI of the pituitary gland",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "This would suit secondary disease, but a very high ACTH points to a problem in the adrenal glands."
+    },
+    {
+     "t": "Repeat antibodies in a year",
+     "role": "do not",
+     "rows": [
+      34
+     ],
+     "why": "When the antibody test is negative, the next step is imaging to look for infection, haemorrhage or tumour."
+    },
+    {
+     "t": "Short Synacthen test",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This is for confirming the diagnosis when cortisol is indeterminate; his diagnosis is already clear."
+    },
+    {
+     "t": "Coeliac disease serology",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "Screening for other autoimmune disease follows a positive antibody test."
+    }
+   ],
+   "idea": "In primary adrenal insufficiency with negative autoantibodies, the next step is CT imaging of the adrenal glands."
+  },
+  {
+   "id": "add-sba-fludro",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Replace the hormones, for life",
+   "stem": "A 52-year-old woman with autoimmune Addison's disease takes hydrocortisone three times a day and never misses a dose. She is no longer tired and her weight is stable. She craves salt and is dizzy when she stands. Her blood pressure falls from 118/72 to 92/60 mmHg on standing. Potassium is 5.6 mmol/L and plasma renin is high.",
+   "task": "Which change to her treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Add fludrocortisone",
+     "role": "key",
+     "rows": [
+      36,
+      28,
+      27
+     ]
+    },
+    {
+     "t": "Double her hydrocortisone long term",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      36
+     ],
+     "why": "Extra steroid is for illness, surgery or stress; the problem here is lack of mineralocorticoid."
+    },
+    {
+     "t": "Change hydrocortisone to prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      36
+     ],
+     "why": "Another glucocorticoid does not replace the missing mineralocorticoid."
+    },
+    {
+     "t": "Stop hydrocortisone while tests are repeated",
+     "role": "do not",
+     "rows": [
+      14,
+      37
+     ],
+     "why": "Steroid medicine should not be stopped suddenly, as this may lead to an adrenal crisis."
+    },
+    {
+     "t": "Restrict salt in her diet",
+     "role": "do not",
+     "rows": [
+      27,
+      36
+     ],
+     "why": "Her raised potassium and salt craving come from low aldosterone, which needs replacing."
+    }
+   ],
+   "idea": "Patients with primary adrenal insufficiency need fludrocortisone for mineralocorticoid deficiency as well as a glucocorticoid."
+  },
+  {
+   "id": "add-sba-potassium",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Glands that stop working",
+   "stem": "A 64-year-old man took prednisolone every day for two years for polymyalgia rheumatica and ran out of tablets ten days ago. He is exhausted, nauseated and dizzy. His skin colour is unchanged. His morning cortisol and ACTH are both low. His potassium is 4.3 mmol/L.",
+   "task": "What best explains why his potassium is normal?",
+   "options": [
+    {
+     "t": "The renin-angiotensin system still drives aldosterone",
+     "role": "key",
+     "rows": [
+      23,
+      27
+     ]
+    },
+    {
+     "t": "Aldosterone release rises when ACTH falls below normal",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Aldosterone is usually intact in secondary disease; it does not rise because ACTH is low."
+    },
+    {
+     "t": "Remaining prednisolone acts as a potent mineralocorticoid",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      37
+     ],
+     "why": "Mineralocorticoid replacement needs fludrocortisone, and he stopped prednisolone ten days ago."
+    },
+    {
+     "t": "Autoimmune damage has spared part of the adrenal cortex",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      22
+     ],
+     "why": "Autoimmune disease of the glands would raise ACTH, and his is low."
+    },
+    {
+     "t": "Potassium rises only once an adrenal crisis has begun",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Raised potassium is a classic finding in primary disease, and is not limited to a crisis."
+    }
+   ],
+   "idea": "In adrenal insufficiency from lack of ACTH, aldosterone is usually intact because the renin-angiotensin system controls it."
+  }
+ ]
+}

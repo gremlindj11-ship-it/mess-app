@@ -1,0 +1,173 @@
+{
+  "topic": "Vasculitis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how inflamed vessels harm tissue, types by vessel size, signs of ANCA-associated vasculitis, ANCA and biopsy, and treatment in two phases.",
+  "not_covered": "The gaps list drug doses, plasma exchange, and details of vasculitis types that have their own topic.",
+  "idea": "Vasculitis is inflammation of blood vessels: the signs depend on the vessels affected, and ANCA-associated vasculitis can damage the lungs and kidneys.",
+  "idea_rows": [
+    2,
+    9,
+    12
+  ],
+  "steps": [
+    {
+      "h": "Inflamed vessels starve tissue",
+      "bridge": "Vasculitis is inflammation of the blood vessels, which reduces blood flow.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Inflammation of the vessel wall can cause stenosis, aneurysm or thrombosis; the main result is ischaemia of the tissue supplied."
+        },
+        {
+          "row": 4,
+          "short": "In ANCA-associated vasculitis, small vessels are affected, often with antibodies to neutrophil antigens: mainly PR3 and MPO."
+        }
+      ]
+    },
+    {
+      "h": "Types by vessel size",
+      "bridge": "Vessel size helps to sort the types.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Large vessel: giant cell arteritis and Takayasu arteritis."
+        },
+        {
+          "row": 16,
+          "short": "Takayasu arteritis primarily affects young women and involves large vessels, including the aorta and its major branches."
+        },
+        {
+          "row": 7,
+          "short": "Medium vessel: polyarteritis nodosa. New hypertension with fever, weight loss and joint pain is a clue."
+        },
+        {
+          "row": 5,
+          "short": "ANCA-associated: granulomatosis with polyangiitis, microscopic polyangiitis and eosinophilic granulomatosis with polyangiitis."
+        }
+      ]
+    },
+    {
+      "h": "What it looks like",
+      "bridge": "General symptoms come with signs from the organs affected.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Common symptoms: high temperature, sweating, tiredness, muscle or joint pain, loss of appetite and weight loss."
+        },
+        {
+          "row": 10,
+          "short": "ANCA-associated, upper respiratory tract: can cause rhinitis, sinusitis, deafness or epistaxis."
+        },
+        {
+          "row": 11,
+          "short": "ANCA-associated, lungs: alveolar haemorrhage can show as cough, haemoptysis, shortness of breath and/or hypoxaemia, typically with bilateral infiltrates."
+        },
+        {
+          "row": 12,
+          "short": "ANCA-associated, kidneys: haematuria, proteinuria and an elevated serum creatinine."
+        },
+        {
+          "row": 13,
+          "short": "ANCA-associated, nerves and skin: most commonly mononeuritis multiplex or hearing loss; often a skin rash, often with purpuric features."
+        },
+        {
+          "row": 14,
+          "short": "Eosinophilic granulomatosis with polyangiitis is associated with asthma and eosinophilia."
+        }
+      ]
+    },
+    {
+      "h": "Antibody, then tissue",
+      "bridge": "ANCA testing is routine when ANCA-associated vasculitis is suspected.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Around 75% with granulomatosis with polyangiitis have PR3-ANCA; around 60% with microscopic polyangiitis have MPO-ANCA."
+        },
+        {
+          "row": 20,
+          "short": "ANCAs can also be found in other autoimmune or infectious conditions."
+        },
+        {
+          "row": 21,
+          "short": "With kidney involvement, a kidney biopsy is preferred, when possible, to confirm the diagnosis."
+        },
+        {
+          "row": 17,
+          "short": "Differentials of alveolar haemorrhage include pulmonary oedema, pneumonia and other forms of autoimmune vasculitis."
+        }
+      ]
+    },
+    {
+      "h": "Induce, then maintain",
+      "bridge": "ANCA-associated vasculitis is treated in two phases: control the disease, then prevent relapse.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Induction: cyclophosphamide added to glucocorticoids improved rates of remission; rituximab was non-inferior to cyclophosphamide in the RAVE trial."
+        },
+        {
+          "row": 25,
+          "short": "Maintenance is typically started after remission to lower the risk of relapse, with rituximab or azathioprine."
+        },
+        {
+          "row": 28,
+          "short": "Giant cell arteritis: steroid treatment is started before the diagnosis is confirmed, because of the risk of vision loss."
+        }
+      ]
+    },
+    {
+      "h": "Harm from treatment",
+      "bridge": "The drugs that control vasculitis also bring risks.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Prophylactic trimethoprim-sulfamethoxazole should be considered in all patients: immunosuppressive medications increase the rate of infections."
+        },
+        {
+          "row": 27,
+          "short": "Prophylaxis against osteoporosis, gastric ulcer disease and candidal infections should be considered in all on high-dose or extended glucocorticoids."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Vasculitis",
+          "url": "https://www.nhs.uk/conditions/vasculitis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "The lungs and kidneys are the most common sites in ANCA-associated vasculitis.",
+    "A positive ANCA can also occur in other autoimmune or infectious conditions.",
+    "A kidney biopsy is preferred, when possible, to confirm kidney vasculitis."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses of steroids, rituximab and cyclophosphamide"
+    },
+    {
+      "t": "When plasma exchange helps"
+    },
+    {
+      "t": "Details of giant cell arteritis, IgA vasculitis and Kawasaki disease"
+    },
+    {
+      "t": "Behçet's disease and cryoglobulinaemia"
+    }
+  ]
+}

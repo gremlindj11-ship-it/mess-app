@@ -1,0 +1,272 @@
+{
+ "topic": "Shingles",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "shingles-sba-eye",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 71-year-old woman has had burning pain over her left forehead for 3 days. Today there are blisters on the left forehead and on the side and tip of her nose. Her left eye is slightly red. Visual acuity is normal.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Antivirals and ophthalmology referral",
+     "role": "key",
+     "rows": [
+      22,
+      10
+     ]
+    },
+    {
+     "t": "Antivirals and review if vision falls",
+     "role": "do not",
+     "rows": [
+      10,
+      22
+     ],
+     "why": "Eye involvement is an emergency with a risk of vision loss; referral should not wait."
+    },
+    {
+     "t": "Chloramphenicol drops and review",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "The red eye is likely to be part of shingles, which needs antiviral treatment."
+    },
+    {
+     "t": "Blister swab, then treat if positive",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "The rash is typical, so the diagnosis is clinical and treatment should not wait."
+    },
+    {
+     "t": "Prednisolone and brain imaging",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      28
+     ],
+     "why": "Prednisolone is added in Ramsay Hunt syndrome; nothing here suggests a stroke."
+    }
+   ],
+   "idea": "In herpes zoster ophthalmicus, antivirals are always recommended, with referral to an ophthalmologist."
+  },
+  {
+   "id": "shingles-sba-ramsay",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Shingles in dangerous places",
+   "stem": "A 58-year-old man wakes with drooping of the right side of his face, including his forehead. He has had severe right ear pain for 2 days and feels dizzy. There are small blisters in the right ear canal.",
+   "task": "Which nerve structure is the source of this infection?",
+   "options": [
+    {
+     "t": "Geniculate ganglion",
+     "role": "key",
+     "rows": [
+      11,
+      12
+     ]
+    },
+    {
+     "t": "Trigeminal ganglion",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This is the source in ophthalmic shingles, with a rash on the forehead."
+    },
+    {
+     "t": "Thoracic dorsal root ganglion",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      4
+     ],
+     "why": "This would cause blisters in a band on the trunk."
+    },
+    {
+     "t": "Vestibular ganglion",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "The eighth nerve may be involved as well, but the facial palsy points to the facial nerve ganglion."
+    },
+    {
+     "t": "Facial motor cortex",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "A stroke would not cause ear blisters and usually spares the forehead."
+    }
+   ],
+   "idea": "Ramsay Hunt syndrome is shingles of the geniculate ganglion and facial nerve."
+  },
+  {
+   "id": "shingles-sba-immuno",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 49-year-old woman having chemotherapy for lymphoma has a painful blistering rash on the left chest. Over 2 days, blisters have also appeared on her face, both arms and back. Her temperature is 38.1°C.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Intravenous aciclovir",
+     "role": "key",
+     "rows": [
+      21,
+      13
+     ]
+    },
+    {
+     "t": "Oral valaciclovir",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Oral antivirals suit uncomplicated shingles; she is immunocompromised with a spreading rash."
+    },
+    {
+     "t": "Oral prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Steroid tablets are added in some shingles, but on their own they do not treat the virus."
+    },
+    {
+     "t": "Topical aciclovir",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      21
+     ],
+     "why": "Shingles is treated with oral or intravenous antivirals, and she needs the intravenous route."
+    },
+    {
+     "t": "Oral pregabalin",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This treats pain that persists after the rash, not active infection."
+    }
+   ],
+   "idea": "Complicated shingles, such as a widespread rash in an immunocompromised patient, is treated first with intravenous aciclovir."
+  },
+  {
+   "id": "shingles-sba-contact",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Afterwards",
+   "stem": "A 66-year-old man has shingles on his trunk with weeping blisters. His daughter, who is pregnant, has never had chickenpox or the vaccine. She plans to stay with him this week.",
+   "task": "What is his daughter most at risk of developing?",
+   "options": [
+    {
+     "t": "Primary varicella infection",
+     "role": "key",
+     "rows": [
+      29,
+      30
+     ]
+    },
+    {
+     "t": "Shingles caught from his rash",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      2
+     ],
+     "why": "Shingles is a reactivation of a person's own latent virus, so it is not caught from someone else."
+    },
+    {
+     "t": "Herpes simplex infection",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This is a different virus that can look similar."
+    },
+    {
+     "t": "Reactivation of latent virus",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      3
+     ],
+     "why": "She has never had chickenpox, so she has no latent virus."
+    },
+    {
+     "t": "Ramsay Hunt syndrome",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This is a form of shingles, which needs a past infection with the virus."
+    }
+   ],
+   "idea": "A person with shingles can give chickenpox, but not shingles, to someone who has not had chickenpox or the vaccine."
+  },
+  {
+   "id": "shingles-sba-phn",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Afterwards",
+   "stem": "A 74-year-old man had shingles on his chest 5 months ago. The rash has healed, but he still has burning pain there and cannot bear his shirt touching the skin. Paracetamol has not helped. He has no other illnesses.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Amitriptyline",
+     "role": "key",
+     "rows": [
+      26,
+      25
+     ]
+    },
+    {
+     "t": "Valaciclovir",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      18
+     ],
+     "why": "Antivirals help early in shingles; his infection has healed."
+    },
+    {
+     "t": "Prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "Steroid tablets may be used during shingles, not for nerve pain months later."
+    },
+    {
+     "t": "Flucloxacillin",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "There is no sign of bacterial infection; this is neuropathic pain."
+    },
+    {
+     "t": "Shingles vaccine",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      2
+     ],
+     "why": "A vaccine helps to prevent shingles; it does not treat nerve pain."
+    }
+   ],
+   "idea": "Post-herpetic neuralgia can be treated with medicines for nerve pain, such as amitriptyline."
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "topic": "Prolactinoma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "prol-sba-macro",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Shrink it with a dopamine agonist",
+   "stem": "A 44-year-old man has six months of low libido and erectile dysfunction, and has clipped two parked cars. He has a bitemporal visual field defect. Prolactin is 38,000 mIU/L (normal below 450). MRI shows a 26 mm pituitary mass.",
+   "task": "What is the most appropriate first-line treatment?",
+   "options": [
+    {
+     "t": "Cabergoline tablets",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Transsphenoidal surgery",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      23
+     ],
+     "why": "Surgery has been second line, and is suggested if a dopamine agonist does not reverse visual impairment."
+    },
+    {
+     "t": "Bromocriptine tablets",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      18
+     ],
+     "why": "This is also a dopamine agonist, but cabergoline was more effective with fewer gut effects."
+    },
+    {
+     "t": "Testosterone injections",
+     "role": "do not",
+     "rows": [
+      8,
+      18
+     ],
+     "why": "His low libido comes from the prolactinoma, which needs treatment itself."
+    },
+    {
+     "t": "Observation with repeat MRI",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      18
+     ],
+     "why": "Small tumours rarely grow, but this is a large tumour affecting vision."
+    }
+   ],
+   "idea": "Dopamine agonists such as cabergoline are the primary treatment for most prolactinomas, with surgery second line."
+  },
+  {
+   "id": "prol-sba-hook",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Prove the prolactin is real",
+   "stem": "A 51-year-old man has headaches, low libido and galactorrhoea. MRI shows a 45 mm invasive pituitary mass. Prolactin on a two-site assay is only 900 mIU/L (normal below 450). He takes no regular medicines.",
+   "task": "What is the most appropriate next step to clarify the prolactin result?",
+   "options": [
+    {
+     "t": "Repeat the assay with serial dilution",
+     "role": "key",
+     "rows": [
+      13,
+      11
+     ]
+    },
+    {
+     "t": "Test the sample for macroprolactin",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "Macroprolactin makes prolactin look high; here it is lower than the tumour size suggests."
+    },
+    {
+     "t": "Repeat the sample through a cannula",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "This avoids a stress rise; here the worry is a falsely low result."
+    },
+    {
+     "t": "Stop medicines and test again",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Antipsychotics and antiemetics raise prolactin, but he takes no regular medicines."
+    },
+    {
+     "t": "Accept it as a stalk effect",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      13
+     ],
+     "why": "A non-functioning mass can do this, but a falsely low reading should be excluded first."
+    }
+   ],
+   "idea": "An extremely high prolactin may read falsely low because of the hook effect; serial dilution finds the true level."
+  },
+  {
+   "id": "prol-sba-drug",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Prove the prolactin is real",
+   "stem": "A 29-year-old woman has had no periods for four months and has milky nipple discharge. She started risperidone for schizophrenia six months ago. Her pregnancy test is negative. Prolactin is 1,400 mIU/L (normal below 500). Visual fields and pituitary MRI are normal.",
+   "task": "What is the most likely cause of her raised prolactin?",
+   "options": [
+    {
+     "t": "Antipsychotic medicine",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Hook effect in the assay",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This makes an extremely high prolactin read falsely low; it does not raise the result."
+    },
+    {
+     "t": "Stalk compression by a mass",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This needs a sellar or parasellar lesion, and her MRI is normal."
+    },
+    {
+     "t": "Early pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Pregnancy is a common physiological cause, but her test is negative."
+    },
+    {
+     "t": "Macroprolactinoma",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      10
+     ],
+     "why": "This usually gives a prolactin many times the upper limit and shows on imaging."
+    }
+   ],
+   "idea": "Antipsychotics and antiemetics are important drug causes of a high prolactin."
+  },
+  {
+   "id": "prol-sba-leak",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What to watch for on treatment",
+   "stem": "A 48-year-old man began cabergoline three weeks ago for a large, invasive macroprolactinoma. His vision is better, but clear watery fluid now drips from one nostril when he leans forward. He has no fever.",
+   "task": "What is the most likely cause of the fluid?",
+   "options": [
+    {
+     "t": "Cerebrospinal fluid leak",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Viral infection of the nose",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Clear fluid after a large, invasive tumour shrinks suggests a skull base defect."
+    },
+    {
+     "t": "Direct side effect of the tablets",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      27
+     ],
+     "why": "Recognised effects include nausea, headache and dizziness; here shrinkage has probably unplugged a defect."
+    },
+    {
+     "t": "Growth of tumour into the nose",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      27
+     ],
+     "why": "His vision is better, so the tumour is likely to be shrinking."
+    },
+    {
+     "t": "Nasal secretion driven by prolactin",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "High prolactin may cause galactorrhoea, which is milk from the breast."
+    }
+   ],
+   "idea": "When treatment shrinks an invasive macroprolactinoma, cerebrospinal fluid may leak from the nose, with a major risk of meningitis."
+  },
+  {
+   "id": "prol-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Dopamine normally holds prolactin down",
+   "stem": "A 27-year-old woman has not had a period for eight months and has been trying to conceive. Prolactin is high on two samples and MRI shows a 6 mm pituitary adenoma. She asks how the adenoma has stopped her periods.",
+   "task": "Which mechanism best explains her absent periods?",
+   "options": [
+    {
+     "t": "Suppression of gonadotrophin secretion",
+     "role": "key",
+     "rows": [
+      17,
+      7
+     ]
+    },
+    {
+     "t": "Compression of the optic chiasm",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This causes a bitemporal visual field defect, not absent periods."
+    },
+    {
+     "t": "Excess dopamine from the hypothalamus",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Dopamine inhibits prolactin, so an excess would lower it."
+    },
+    {
+     "t": "Autoimmune loss of ovarian follicles",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Her ovaries are not ovulating because the hormone signals to them are suppressed."
+    },
+    {
+     "t": "Antibody binding of prolactin",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "This forms macroprolactin, an inactive complex."
+    }
+   ],
+   "idea": "Elevated prolactin suppresses gonadotrophin secretion, leading to cycles without ovulation."
+  }
+ ]
+}
