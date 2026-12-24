@@ -1,0 +1,267 @@
+{
+ "topic": "Hidradenitis suppurativa",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hidsup-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Recognising it",
+   "stem": "A 26-year-old woman who smokes has had painful lumps in both armpits and her groin for three years. They burst, leak pus and return nearby. She has had several drained as boils. There are paired blackheads, rope-like scars and a draining channel in the left armpit. Swabs have grown no skin pathogen.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Hidradenitis suppurativa",
+     "role": "key",
+     "rows": [
+      14,
+      13,
+      11
+     ]
+    },
+    {
+     "t": "Severe acne",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      14
+     ],
+     "why": "Acne can be mistaken for this, but the armpit and groin sites with draining tracts are typical of hidradenitis."
+    },
+    {
+     "t": "Ingrown hairs",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      13
+     ],
+     "why": "Ingrown hairs can be mistaken for this, but they do not account for tracts and rope-like scars."
+    },
+    {
+     "t": "Perianal Crohn's disease",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      3
+     ],
+     "why": "Crohn's disease is linked in rare cases, particularly near the anus; her lesions are in the armpits and groin."
+    },
+    {
+     "t": "Recurrent bacterial skin infection",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      9
+     ],
+     "why": "The swabs grew no skin pathogen, and the condition is not infectious."
+    }
+   ],
+   "idea": "Typical lesions, typical locations and chronicity make the diagnosis of hidradenitis suppurativa."
+  },
+  {
+   "id": "hidsup-sba-tetracycline",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment by severity",
+   "stem": "A 31-year-old man has hidradenitis suppurativa with new painful nodules in both armpits most weeks. He has stopped smoking and uses chlorhexidine wash. Topical clindamycin has not reduced the number of new lumps. Swabs show no bacterial infection. There are no sinus tracts.",
+   "task": "What is the most appropriate next treatment?",
+   "options": [
+    {
+     "t": "Low-dose oral lymecycline",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Subcutaneous adalimumab",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This can help severe disease and is usually only prescribed by a dermatologist if other treatments do not work."
+    },
+    {
+     "t": "Oral clindamycin with rifampicin",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This combination can be effective in severe disease."
+    },
+    {
+     "t": "Oral acitretin",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Retinoids are always prescribed by dermatologists and help only some people."
+    },
+    {
+     "t": "Surgery to the armpits",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Surgery may be considered when medicine cannot control the disease."
+    }
+   ],
+   "idea": "Low-dose antibiotics such as lymecycline may be used to prevent inflammation in hidradenitis suppurativa without bacterial infection."
+  },
+  {
+   "id": "hidsup-sba-antiinflam",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment by severity",
+   "stem": "A 24-year-old woman with hidradenitis suppurativa is offered a long course of doxycycline. Two swabs have shown no bacterial infection. She asks why an antibiotic would help.",
+   "task": "What best explains the expected benefit?",
+   "options": [
+    {
+     "t": "It reduces inflammatory cytokines",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "It clears the causative skin bacteria",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      16
+     ],
+     "why": "The disease is not primarily infectious, and her swabs show no bacterial infection."
+    },
+    {
+     "t": "It unblocks the hair follicles",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      24
+     ],
+     "why": "Follicle blockage is the primary defect, but antibiotics are thought to act on the immune response."
+    },
+    {
+     "t": "It closes the sinus tracts",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      28
+     ],
+     "why": "Established tracts that medicine cannot control may need surgery."
+    },
+    {
+     "t": "It lowers skin fold friction",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Friction is one suggested effect of obesity on severity."
+    }
+   ],
+   "idea": "Antibiotics are believed to help hidradenitis suppurativa by modulating the immune response, not by clearing infection."
+  },
+  {
+   "id": "hidsup-sba-biologic",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment by severity",
+   "stem": "A 38-year-old woman has severe hidradenitis suppurativa of both groins with several sinus tracts. Oral lymecycline and then clindamycin with rifampicin have not controlled it. She has stopped smoking and lost weight. She has no current infection.",
+   "task": "Which treatment is most appropriate for a dermatologist to consider next?",
+   "options": [
+    {
+     "t": "Adalimumab",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Topical clindamycin",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This suits mild disease with discrete, sporadic lesions."
+    },
+    {
+     "t": "A second oral tetracycline",
+     "role": "do not",
+     "rows": [
+      23,
+      26
+     ],
+     "why": "A tetracycline has already failed in severe disease."
+    },
+    {
+     "t": "Chlorhexidine wash alone",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "An antiseptic wash is a general measure alongside other treatment."
+    },
+    {
+     "t": "Drainage of single lumps",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Minor surgery to single lesions suits mild, sporadic disease."
+    }
+   ],
+   "idea": "In severe hidradenitis suppurativa, adalimumab can be useful when other treatments do not work."
+  },
+  {
+   "id": "hidsup-sba-acitretin",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Living with it",
+   "stem": "A 29-year-old woman with hidradenitis suppurativa asks a dermatologist about tablets that her brother takes for the same condition. She is hoping to become pregnant this year. Her disease is not controlled by oral antibiotics.",
+   "task": "Which treatment should be avoided because of her plans?",
+   "options": [
+    {
+     "t": "Acitretin",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Antiseptic wash",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This is a general measure for people with the condition."
+    },
+    {
+     "t": "Topical clindamycin",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is a lesion-directed treatment for mild disease, and acitretin is the option that cannot be taken in pregnancy."
+    },
+    {
+     "t": "Weight loss",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This is advised for people who are overweight."
+    },
+    {
+     "t": "Minor surgery",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Deroofing or drainage is a lesion-directed option."
+    }
+   ],
+   "idea": "Retinoids such as acitretin cannot be taken during pregnancy."
+  }
+ ]
+}

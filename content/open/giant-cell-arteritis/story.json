@@ -1,0 +1,267 @@
+{
+  "topic": "Giant cell arteritis",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and two open-access review articles (CC BY 4.0)",
+  "covers": "It covers what giant cell arteritis is, its main symptoms, why it is urgent, why steroids start before it is confirmed, what the tests can miss, and staying on steroids.",
+  "not_covered": "The gaps list the age it usually starts and steroid doses.",
+  "idea": "Giant cell arteritis is inflammation of arteries. Narrowing and thrombosis of the vessels cause jaw claudication and eye problems, and without quick treatment it can lead to stroke and blindness.",
+  "idea_rows": [
+    2,
+    18,
+    6
+  ],
+  "predict": {
+    "q": "You suspect giant cell arteritis, but nothing has confirmed it yet. When should high-dose steroids start?",
+    "opts": [
+      "Once it is suspected",
+      "Once a biopsy confirms it",
+      "Once a blood test confirms it"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "They start before the diagnosis is confirmed because of the risk of vision loss if it is not treated quickly.",
+    "rows": [
+      10,
+      27
+    ]
+  },
+  "explain": {
+    "q": "Why do steroids start before giant cell arteritis is confirmed?",
+    "check": [
+      "There is a risk of vision loss if it is not treated quickly",
+      "Lost vision has little chance of recovery",
+      "So high-dose steroids start once it is suspected"
+    ],
+    "rows": [
+      10,
+      27,
+      31
+    ]
+  },
+  "steps": [
+    {
+      "h": "What is inflamed?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2
+        },
+        {
+          "row": 18
+        }
+      ],
+      "more": [
+        {
+          "row": 16
+        },
+        {
+          "row": 19
+        }
+      ]
+    },
+    {
+      "h": "How does it show?",
+      "section": "Presentation",
+      "bridge": "Narrowing and thrombosis explain the jaw claudication and the eye problems. The main symptoms depend on the arteries affected.",
+      "pts": [
+        {
+          "row": 33,
+          "short": "Main symptoms, depending on the arteries affected: frequent, severe headaches; temple or scalp pain or tenderness; jaw pain while eating or talking; double vision or loss of vision."
+        },
+        {
+          "row": 4
+        },
+        {
+          "row": 35
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "Large vessel disease can cause limb claudication or absent pulses, and chest or back pain if the aorta is involved."
+        },
+        {
+          "row": 20,
+          "short": "Visual symptoms include amaurosis fugax, double vision and devastating visual loss (eye findings listed in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Why can't it wait?",
+      "section": "Complications",
+      "bridge": "Loss of vision is one of those symptoms, and a person being assessed who has vision problems should have a same-day hospital eye appointment.",
+      "pts": [
+        {
+          "row": 6
+        },
+        {
+          "row": 31
+        },
+        {
+          "row": 9
+        },
+        {
+          "row": 32
+        }
+      ]
+    },
+    {
+      "h": "Treat before you're sure",
+      "section": "Management",
+      "bridge": "Lost vision has little chance of recovery, so treatment does not wait for proof.",
+      "pts": [
+        {
+          "row": 10
+        },
+        {
+          "row": 27
+        }
+      ],
+      "flow": {
+        "cap": "When giant cell arteritis is suspected",
+        "claims": [
+          6,
+          7,
+          9,
+          10,
+          27
+        ],
+        "steps": [
+          {
+            "t": "Urgent GP appointment or help from NHS 111"
+          },
+          {
+            "t": "High-dose steroids once it is suspected, before it is confirmed"
+          },
+          {
+            "ask": "Any vision problems?",
+            "paths": [
+              {
+                "if": "Yes",
+                "then": "Same-day hospital eye appointment as well"
+              },
+              {
+                "if": "No"
+              }
+            ]
+          },
+          {
+            "t": "Blood tests and referral to a specialist"
+          }
+        ]
+      }
+    },
+    {
+      "h": "Then look for proof",
+      "section": "Investigations",
+      "bridge": "Steroids have started, but the diagnosis is still not confirmed. No single blood test will settle it.",
+      "pts": [
+        {
+          "row": 7
+        },
+        {
+          "row": 8
+        },
+        {
+          "row": 23,
+          "short": "No routine blood marker definitively diagnoses it: CRP, ESR or plasma viscosity, and platelets are not specific, but with the clinical findings, imaging or biopsy they may add certainty."
+        },
+        {
+          "row": 24
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "Typical ultrasound finding: a dilated superficial temporal artery with a dark, non-compressible halo in its wall, though the halo is not pathognomonic."
+        }
+      ]
+    },
+    {
+      "h": "Staying safe on steroids",
+      "section": "Management",
+      "bridge": "The lower steroid dose may go on for several years, and it should not be stopped suddenly unless a doctor says so.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Steroids come in two stages: a high dose for a few weeks to control symptoms, then a lower dose for longer, possibly years; a few people need them for life."
+        },
+        {
+          "row": 13
+        },
+        {
+          "row": 28,
+          "short": "Gradual, controlled steroid reduction is imperative, to balance the risk of flare or relapse against the risk of metabolic side effects."
+        },
+        {
+          "row": 15,
+          "short": "A bisphosphonate may protect against osteoporosis on prednisolone, and immunosuppressants can let the steroid dose come down and help stop it returning."
+        },
+        {
+          "row": 14,
+          "short": "Other medicines may include low-dose aspirin to lower stroke or heart attack risk, and a PPI to protect the stomach from prednisolone."
+        },
+        {
+          "row": 34,
+          "short": "Sources differ on aspirin: a review finds not good enough evidence to consider it as an add-on, and its bleeding risk matters, especially with steroids."
+        }
+      ],
+      "more": [
+        {
+          "row": 12
+        },
+        {
+          "row": 29
+        },
+        {
+          "row": 30
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Temporal arteritis",
+          "url": "https://www.nhs.uk/conditions/temporal-arteritis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "In suspected giant cell arteritis, vision problems need a same-day hospital eye appointment.",
+    "Start high-dose steroids once giant cell arteritis is suspected, before it is confirmed.",
+    "Do not stop the steroids suddenly unless a doctor says so."
+  ],
+  "remember_rows": [
+    [
+      9
+    ],
+    [
+      10,
+      27
+    ],
+    [
+      13
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "schema",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The age it usually starts (written, but waiting for a second source)"
+    },
+    {
+      "t": "Steroid doses"
+    },
+    {
+      "t": "Whether blood tests are taken before the first steroid dose"
+    }
+  ]
+}

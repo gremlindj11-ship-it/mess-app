@@ -1,0 +1,214 @@
+{
+ "topic": "Empagliflozin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "empa-sba-surgery",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 63-year-old man with type 2 diabetes and heart failure takes empagliflozin. He is admitted for emergency bowel surgery and will be fasting. Glucose is 8.9 mmol/L and he has no acidosis. The team is writing his drug chart.",
+   "task": "What is the most appropriate plan for empagliflozin?",
+   "options": [
+    {
+     "t": "Interrupt it and monitor blood ketones",
+     "role": "key",
+     "rows": [
+      15,
+      14
+     ]
+    },
+    {
+     "t": "Interrupt it and monitor urine ketones",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "SGLT2 inhibitors may reduce ketone loss in the urine, so urine tests are less reliable."
+    },
+    {
+     "t": "Continue it and monitor blood glucose",
+     "role": "do not",
+     "rows": [
+      13,
+      15
+     ],
+     "why": "Ketoacidosis may occur without marked hyperglycaemia, and the medicine should be interrupted."
+    },
+    {
+     "t": "Continue it and monitor blood ketones",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "The right test, but the medicine should be interrupted for major surgery."
+    },
+    {
+     "t": "Interrupt it and restart on the first evening",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "It is restarted once ketones are normal and his condition has stabilised, not at a set time."
+    }
+   ],
+   "idea": "SGLT2 inhibitors should be interrupted for major surgery, with ketones monitored in blood."
+  },
+  {
+   "id": "empa-sba-fournier",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 59-year-old man taking empagliflozin for type 2 diabetes has had worsening pain between the scrotum and anus for a day. He is feverish and unwell. The skin is red, swollen and extremely tender, with dusky patches. Heart rate is 118 beats per minute and blood pressure 98/60 mmHg.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Stop empagliflozin, give antibiotics and refer for surgery now",
+     "role": "key",
+     "rows": [
+      23,
+      22
+     ]
+    },
+    {
+     "t": "Continue empagliflozin and give antifungal cream",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      23
+     ],
+     "why": "Genital fungal infection is linked to the class, but it does not cause severe pain with dusky skin and shock."
+    },
+    {
+     "t": "Continue empagliflozin and treat a urinary infection",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      23
+     ],
+     "why": "Severe urinary infection is possible, but these signs point to Fournier's gangrene and the medicine must stop."
+    },
+    {
+     "t": "Stop empagliflozin and arrange a clinic review",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "Treatment has to start urgently; this is a life-threatening infection."
+    },
+    {
+     "t": "Stop empagliflozin and wait for swab results",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Antibiotics and surgical debridement should not wait for results."
+    }
+   ],
+   "idea": "If Fournier's gangrene is suspected, stop the SGLT2 inhibitor and urgently start antibiotics and surgical debridement as needed."
+  },
+  {
+   "id": "empa-sba-egfr",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 72-year-old woman has taken empagliflozin for type 2 diabetes for several years. Her HbA1c has slowly risen. She takes every dose, her weight and diet are unchanged, and she has started no new medicines. Over the same time her eGFR has fallen from 74 to 29 mL/min/1.73 m².",
+   "task": "What best explains why empagliflozin now lowers her glucose less?",
+   "options": [
+    {
+     "t": "A smaller filtered load reaches the tubule",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Another medicine is interacting with it",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Medicines such as rifampicin may not mix well, but she has started nothing new."
+    },
+    {
+     "t": "Fewer ketones are lost in the urine",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This affects urine ketone testing, not glucose lowering."
+    },
+    {
+     "t": "More solute reaches the macula densa",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This may ease pressure in the glomeruli; it does not explain a weaker effect on glucose."
+    },
+    {
+     "t": "Alcohol is raising the risk of side effects",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Alcohol can raise the risk of ketoacidosis, but this is not why glucose lowering fades."
+    }
+   ],
+   "idea": "The glucose loss caused by SGLT2 inhibitors falls substantially as eGFR declines, because it depends on how much glucose is filtered."
+  },
+  {
+   "id": "empa-sba-restart",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 66-year-old woman was admitted with severe pneumonia and her empagliflozin was interrupted. Five days later she is off oxygen, eating normally and nearly ready to go home. The team is deciding whether to restart empagliflozin.",
+   "task": "Which result is most important before restarting it?",
+   "options": [
+    {
+     "t": "Normal blood ketones",
+     "role": "key",
+     "rows": [
+      16,
+      14
+     ]
+    },
+    {
+     "t": "Negative urine ketones",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Urine ketone tests are less reliable with SGLT2 inhibitors, so blood is preferred."
+    },
+    {
+     "t": "Normal fasting glucose",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Ketoacidosis may occur without marked hyperglycaemia, so glucose alone is not enough."
+    },
+    {
+     "t": "Sterile urine culture",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Severe urinary infection is a rare effect; a clear culture is not the condition for restarting."
+    },
+    {
+     "t": "An eGFR above its old level",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "An early dip in eGFR is expected with these medicines and does not decide this restart."
+    }
+   ],
+   "idea": "An SGLT2 inhibitor paused for acute serious illness should be restarted once ketones are normal and the condition has stabilised."
+  }
+ ]
+}

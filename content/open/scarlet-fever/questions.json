@@ -1,0 +1,279 @@
+{
+ "topic": "Scarlet fever",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "scarlet-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "From sore throat to rash",
+   "stem": "A 5-year-old girl with brown skin has had a sore throat, fever and vomiting for 2 days. Her mother noticed that her skin feels rough. There are fine raised bumps over her chest and abdomen. Her tongue has a white coating with red bumps showing through. Her eyes and lips look normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Scarlet fever",
+     "role": "key",
+     "rows": [
+      10,
+      13,
+      12,
+      9
+     ]
+    },
+    {
+     "t": "Kawasaki disease",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      10
+     ],
+     "why": "It may also cause a strawberry tongue, but bloodshot eyes and cracked lips are absent and this rash feels like sandpaper."
+    },
+    {
+     "t": "Measles",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      10
+     ],
+     "why": "The measles rash usually appears on the face and upper neck first, not as rough skin on the trunk."
+    },
+    {
+     "t": "Chickenpox",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      10
+     ],
+     "why": "It can occur with scarlet fever, but a rough rash with a strawberry tongue points to scarlet fever."
+    },
+    {
+     "t": "Acute rheumatic fever",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      10
+     ],
+     "why": "This is a rare complication that follows the infection; this is the early illness."
+    }
+   ],
+   "idea": "The rash of scarlet fever starts on the chest and tummy and feels rough, like sandpaper."
+  },
+  {
+   "id": "scarlet-sba-notify",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Stop the spread",
+   "stem": "A GP sees a 6-year-old boy with a sore throat, fever, strawberry tongue and a sandpaper-like rash. She takes a throat swab and prescribes antibiotics. She thinks scarlet fever is likely.",
+   "task": "What should she do about public health notification?",
+   "options": [
+    {
+     "t": "Notify now, on clinical suspicion",
+     "role": "key",
+     "rows": [
+      27,
+      17
+     ]
+    },
+    {
+     "t": "Notify once the swab result is positive",
+     "role": "do not",
+     "rows": [
+      27,
+      17
+     ],
+     "why": "Doctors must report suspected cases without waiting for laboratory confirmation."
+    },
+    {
+     "t": "Notify only if a second case appears",
+     "role": "do not",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "Every suspected case is reported, not just linked ones."
+    },
+    {
+     "t": "Ask the school to notify the case",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "The duty to report falls on the doctor."
+    },
+    {
+     "t": "Notify only if he is admitted",
+     "role": "do not",
+     "rows": [
+      27,
+      21
+     ],
+     "why": "Notification does not depend on severity or admission."
+    }
+   ],
+   "idea": "Scarlet fever is notifiable, and doctors must report any suspected case without waiting for laboratory confirmation."
+  },
+  {
+   "id": "scarlet-sba-course",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treat and complete the course",
+   "stem": "A 4-year-old boy was diagnosed with scarlet fever and started antibiotics 3 days ago. His fever has gone, his rash is fading and he is eating normally. His father telephones to ask whether the medicine is still needed.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Finish the whole course",
+     "role": "key",
+     "rows": [
+      23,
+      21
+     ]
+    },
+    {
+     "t": "Stop, as his fever has settled",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "The fever usually settles early, but the whole course is needed to clear the bacteria."
+    },
+    {
+     "t": "Stop when his rash has gone",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Clearing the throat of bacteria depends on the full course, not on the rash."
+    },
+    {
+     "t": "Stop if a repeat swab is negative",
+     "role": "do not",
+     "rows": [
+      23,
+      17
+     ],
+     "why": "A swab can confirm the diagnosis; it is not a reason to shorten the course."
+    },
+    {
+     "t": "Change to paracetamol only",
+     "role": "do not",
+     "rows": [
+      31,
+      23
+     ],
+     "why": "Paracetamol can bring down a high temperature; it does not clear the bacteria."
+    }
+   ],
+   "idea": "In scarlet fever the whole course of antibiotics should be taken, even though the fever usually settles early."
+  },
+  {
+   "id": "scarlet-sba-later",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Later problems",
+   "stem": "A 9-year-old girl had scarlet fever and her symptoms cleared. Three weeks later she has a new fever and painful, swollen knees and is breathless on the stairs. She has no rash and her throat is no longer sore.",
+   "task": "Which complication of scarlet fever best explains her illness?",
+   "options": [
+    {
+     "t": "Rheumatic fever",
+     "role": "key",
+     "rows": [
+      29,
+      30
+     ]
+    },
+    {
+     "t": "Throat abscess",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "This is a possible complication, but her throat is not sore."
+    },
+    {
+     "t": "Pneumonia",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "It can complicate scarlet fever, but it would not explain painful, swollen knees."
+    },
+    {
+     "t": "Meningitis",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "It can complicate scarlet fever, but swollen knees and breathlessness on exertion do not fit it."
+    },
+    {
+     "t": "Sinusitis",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "It can complicate scarlet fever, but it would not explain her joints or breathlessness."
+    }
+   ],
+   "idea": "Complications of scarlet fever are rare and can include rheumatic fever in the weeks after the infection."
+  },
+  {
+   "id": "scarlet-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A throat germ with a toxin",
+   "stem": "A 7-year-old boy with a group A streptococcal sore throat has a fine, rough red rash on his trunk. A student asks how a throat infection can cause changes in the skin.",
+   "task": "What best explains the rash?",
+   "options": [
+    {
+     "t": "Delayed hypersensitivity to streptococcal antigens",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Direct invasion of skin by streptococci",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "The rash is a delayed reaction to streptococcal antigens, not bacteria growing in the skin."
+    },
+    {
+     "t": "Swelling and inflammation of the blood vessels",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      4
+     ],
+     "why": "A rash with vessel inflammation is the pattern of Kawasaki disease."
+    },
+    {
+     "t": "An immediate allergy to the antibiotic treatment",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      4
+     ],
+     "why": "Antibiotics treat scarlet fever; the rash is a reaction to streptococcal antigens."
+    },
+    {
+     "t": "Skin damage from the high body temperature",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      4
+     ],
+     "why": "Fever is an early symptom; it is not the cause of the rash."
+    }
+   ],
+   "idea": "The rash of scarlet fever is now understood to be a delayed hypersensitivity reaction to streptococcal antigens."
+  }
+ ]
+}

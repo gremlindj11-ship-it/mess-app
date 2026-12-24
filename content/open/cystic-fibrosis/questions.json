@@ -1,0 +1,267 @@
+{
+ "topic": "Cystic fibrosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cf-sba-sweat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding it",
+   "stem": "A 3-week-old girl has a newborn blood spot result that suggests cystic fibrosis. She was born at term, is feeding well and is gaining weight. Examination is normal.",
+   "task": "What is the most appropriate next test?",
+   "options": [
+    {
+     "t": "Sweat test",
+     "role": "key",
+     "rows": [
+      16,
+      15
+     ]
+    },
+    {
+     "t": "No test, as she is well",
+     "role": "do not",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "A well baby can still have the condition, and the screening result must be followed up."
+    },
+    {
+     "t": "Sputum culture",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Cultures guide infection care once the condition is known."
+    },
+    {
+     "t": "CT of the chest",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This shows lung damage and does not confirm the diagnosis."
+    },
+    {
+     "t": "Fasting glucose",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Diabetes is a later complication and does not confirm the diagnosis."
+    }
+   ],
+   "idea": "A sweat test must be used to confirm cystic fibrosis in newborns with a positive screening test."
+  },
+  {
+   "id": "cf-sba-enz",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Food and the channel itself",
+   "stem": "A 2-year-old boy with cystic fibrosis is hungry all the time but has dropped two centiles in weight. His stools are pale, greasy and hard to flush away. His chest is clear.",
+   "task": "Which treatment is most likely to correct this problem?",
+   "options": [
+    {
+     "t": "Pancreatic enzyme replacement with meals",
+     "role": "key",
+     "rows": [
+      25,
+      24
+     ]
+    },
+    {
+     "t": "Low-fat diet with fewer calories",
+     "role": "do not",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "He needs a high-energy diet, not fewer calories."
+    },
+    {
+     "t": "Gluten-free diet",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This treats coeliac disease; his stools are explained by pancreatic insufficiency."
+    },
+    {
+     "t": "Nebulised hypertonic saline",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This helps to clear airway mucus and does not treat malabsorption."
+    },
+    {
+     "t": "Insulin before each meal",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Diabetes can occur, but greasy stools point to a lack of digestive enzymes."
+    }
+   ],
+   "idea": "Blocked pancreatic ducts cause malabsorption, which is managed with pancreatic enzyme replacement."
+  },
+  {
+   "id": "cf-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows",
+   "stem": "A 14-year-old boy who moved to the UK last year has had a wet cough for years and several chest infections. He was told he had asthma, but inhalers have not helped. He is thin, has finger clubbing and often has sinusitis. His stools are bulky and greasy.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Cystic fibrosis",
+     "role": "key",
+     "rows": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "t": "Poorly controlled asthma",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      11
+     ],
+     "why": "Asthma does not cause finger clubbing or greasy stools."
+    },
+    {
+     "t": "Coeliac disease",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      9
+     ],
+     "why": "This can cause bulky stools, but does not explain his chest and sinuses."
+    },
+    {
+     "t": "Primary ciliary dyskinesia",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "This affects the chest and sinuses, but does not cause greasy stools."
+    },
+    {
+     "t": "Bronchiectasis from a past pneumonia",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "This can cause a wet cough and clubbing, but not greasy stools."
+    }
+   ],
+   "idea": "Cystic fibrosis affects lungs, sinuses and digestion together, and can also cause finger clubbing."
+  },
+  {
+   "id": "cf-sba-pseud",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Looking after the lungs",
+   "stem": "A 7-year-old girl with cystic fibrosis is well at her routine clinic visit. Her sputum culture grows Pseudomonas aeruginosa for the first time. Her lung function is unchanged.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Start antibiotics to clear the new infection",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Repeat the culture in a year and treat if she is unwell",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Early eradication is a core part of care, even without symptoms."
+    },
+    {
+     "t": "Stop airway clearance until cultures are clear",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Airway clearance is part of the backbone of daily care."
+    },
+    {
+     "t": "Refer her for lung transplant",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "This is for people whose symptoms are not controlled by other treatments."
+    },
+    {
+     "t": "Repeat her sweat test to confirm the diagnosis",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Her diagnosis is known, and the test does not guide infection care."
+    }
+   ],
+   "idea": "Early eradication of new Pseudomonas infection is a core part of infection care in cystic fibrosis."
+  },
+  {
+   "id": "cf-sba-vas",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Complications and outlook",
+   "stem": "A 31-year-old man with cystic fibrosis and his partner have been trying for a pregnancy for two years. He has normal erections and normal testosterone. Semen analysis shows no sperm.",
+   "task": "What is the most likely reason?",
+   "options": [
+    {
+     "t": "Absence of the vas deferens on both sides",
+     "role": "key",
+     "rows": [
+      32
+     ]
+    },
+    {
+     "t": "Failure of the testes to descend at birth",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "Sperm are made, but the duct that carries them is missing."
+    },
+    {
+     "t": "Low pituitary hormone levels from malnutrition",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "His testosterone is normal."
+    },
+    {
+     "t": "Blocked blood flow to the testes in childhood",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "Nothing suggests past torsion, and a missing duct is the typical cause."
+    },
+    {
+     "t": "Damage to sperm from long-term dornase alfa",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Dornase alfa is inhaled to help clear airway mucus."
+    }
+   ],
+   "idea": "CFTR faults may lead to absence of the vas deferens on both sides, a cause of infertility."
+  }
+ ]
+}

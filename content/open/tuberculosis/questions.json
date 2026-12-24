@@ -1,0 +1,322 @@
+{
+ "topic": "Tuberculosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "tb-sba-latent",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Testing for latent infection",
+   "stem": "A 29-year-old nurse shares a flat with someone who has just been diagnosed with pulmonary tuberculosis. She feels well. She had the BCG vaccine as a baby. Her chest X-ray is normal.",
+   "task": "Which test is the most specific for latent infection in her?",
+   "options": [
+    {
+     "t": "Interferon gamma release assay",
+     "role": "key",
+     "rows": [
+      32,
+      9
+     ]
+    },
+    {
+     "t": "Tuberculin skin test",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      32
+     ],
+     "why": "It is used for latent infection, but BCG vaccination leads to false positive results."
+    },
+    {
+     "t": "Sputum smear microscopy",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      8
+     ],
+     "why": "This looks for acid-fast bacilli in the sputum of people with symptoms."
+    },
+    {
+     "t": "Sputum culture",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      8
+     ],
+     "why": "This confirms active disease in people with symptoms; she feels well."
+    },
+    {
+     "t": "Xpert MTB/RIF assay",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      6
+     ],
+     "why": "This detects the bacteria and rifampicin resistance; a well person with latent infection needs an immune test."
+    }
+   ],
+   "idea": "Interferon gamma release assays are more specific than the tuberculin skin test, because their antigens are absent from BCG."
+  },
+  {
+   "id": "tb-sba-ethambutol",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Side effects of the medicines",
+   "stem": "A 66-year-old man is taking four medicines for pulmonary tuberculosis. Over two weeks his central vision has become blurred in both eyes and reds look washed out. He has no eye pain, and his liver function tests are normal.",
+   "task": "Which medicine is the most likely cause?",
+   "options": [
+    {
+     "t": "Ethambutol",
+     "role": "key",
+     "rows": [
+      39
+     ]
+    },
+    {
+     "t": "Isoniazid",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "Its main side effects are neuropathy and hepatotoxicity."
+    },
+    {
+     "t": "Rifampicin",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "It causes drug interactions and red-orange discolouration, not this visual loss."
+    },
+    {
+     "t": "Pyrazinamide",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "Its major side effect is hepatotoxicity; others include gout attacks and rash."
+    },
+    {
+     "t": "Pyridoxine",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "This is vitamin B6, which helps prevent isoniazid side effects."
+    }
+   ],
+   "idea": "Optic neuropathy caused by ethambutol can be irreversible and is preventable with regular eye screening."
+  },
+  {
+   "id": "tb-sba-pill",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Side effects of the medicines",
+   "stem": "A 27-year-old woman started standard treatment for lymph node tuberculosis three months ago. She has taken her combined pill every day, with no vomiting or diarrhoea. Her pregnancy test is positive.",
+   "task": "What best explains the failure of her pill?",
+   "options": [
+    {
+     "t": "Rifampicin raising enzyme activity",
+     "role": "key",
+     "rows": [
+      37
+     ]
+    },
+    {
+     "t": "Isoniazid lowering vitamin B6 activity",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "This explains neuropathy, not failed contraception."
+    },
+    {
+     "t": "Pyrazinamide causing liver injury",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "Hepatotoxicity is its major side effect, but it is not what makes the pill less reliable."
+    },
+    {
+     "t": "Ethambutol damaging the optic nerve",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "This is a side effect of ethambutol that affects vision."
+    },
+    {
+     "t": "Infection of the genitourinary tract",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Tuberculosis can affect this site, but rifampicin is what makes the pill less reliable."
+    }
+   ],
+   "idea": "Rifampicin raises liver enzyme activity, which can make oral hormonal contraceptives less reliable."
+  },
+  {
+   "id": "tb-sba-culture",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Confirming active disease",
+   "stem": "A 41-year-old man has had a cough, night sweats and weight loss for two months. His chest X-ray shows a cavity in the right upper lobe. Acid-fast bacilli are seen on a sputum smear.",
+   "task": "Which test is the gold standard for confirming the diagnosis and can also guide the choice of antibiotics?",
+   "options": [
+    {
+     "t": "Mycobacterial culture",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Repeat sputum smear",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "A smear cannot tell Mycobacterium tuberculosis from other mycobacteria or show drug resistance."
+    },
+    {
+     "t": "Tuberculin skin test",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "It cannot tell latent infection from active disease and does not show drug susceptibility."
+    },
+    {
+     "t": "Interferon gamma release assay",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "This is used in testing for latent infection."
+    },
+    {
+     "t": "CT scan of the chest",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      29
+     ],
+     "why": "Imaging supports the diagnosis but does not show which organism is present or which drugs will work."
+    }
+   ],
+   "idea": "Culture remains the gold standard for diagnosing tuberculosis and can also show which antimicrobials will work."
+  },
+  {
+   "id": "tb-sba-notify",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 35-year-old woman has a painless swelling of the neck glands, fevers and weight loss. A lymph node biopsy shows caseating granulomas, and her doctor strongly suspects tuberculosis. Culture will take weeks. Her chest X-ray is clear.",
+   "task": "When should the case be notified?",
+   "options": [
+    {
+     "t": "Now, on suspicion",
+     "role": "key",
+     "rows": [
+      40
+     ]
+    },
+    {
+     "t": "When culture confirms it",
+     "role": "do not",
+     "rows": [
+      40,
+      26
+     ],
+     "why": "Suspected disease is notifiable too, and culture is slow."
+    },
+    {
+     "t": "When the lungs are involved",
+     "role": "do not",
+     "rows": [
+      40,
+      21
+     ],
+     "why": "All forms are notifiable, whatever the site of disease."
+    },
+    {
+     "t": "When treatment is completed",
+     "role": "do not",
+     "rows": [
+      40,
+      13
+     ],
+     "why": "Notification applies as soon as active disease is suspected."
+    },
+    {
+     "t": "When a contact becomes ill",
+     "role": "do not",
+     "rows": [
+      40
+     ],
+     "why": "The duty comes from her own suspected disease, not from spread to others."
+    }
+   ],
+   "idea": "All forms of suspected and confirmed active tuberculosis are statutorily notifiable, whatever the site of disease."
+  },
+  {
+   "id": "tb-sba-reactivation",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Latent infection and reactivation",
+   "stem": "A 58-year-old woman grew up in a country where tuberculosis is common and has been well for 30 years. Six months after starting a strong immunosuppressant for arthritis she develops a cough, fever and a cavitating lung lesion. A sputum PCR test finds Mycobacterium tuberculosis with no rifampicin resistance.",
+   "task": "What best explains her illness?",
+   "options": [
+    {
+     "t": "Reactivation of dormant bacilli",
+     "role": "key",
+     "rows": [
+      20,
+      46
+     ]
+    },
+    {
+     "t": "Latent infection alone",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      18
+     ],
+     "why": "Latent infection has no symptoms; she now has active disease."
+    },
+    {
+     "t": "Non-tuberculous mycobacterial disease",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "It can look the same on X-ray, but the PCR test found Mycobacterium tuberculosis."
+    },
+    {
+     "t": "False positive result after BCG",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      27
+     ],
+     "why": "BCG affects the skin test, not a PCR test on sputum."
+    },
+    {
+     "t": "Failure of rifampicin treatment",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      13
+     ],
+     "why": "She has not been treated, and no rifampicin resistance was found."
+    }
+   ],
+   "idea": "When the host is immunocompromised, dormant bacilli in the granuloma reactivate and replicate, and the granuloma cavitates."
+  }
+ ]
+}

@@ -1,0 +1,268 @@
+{
+ "topic": "Pyrexia of unknown origin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "puorig-sba-wait",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When to hold back",
+   "stem": "A 37-year-old man has had a daily temperature of up to 38.8 °C for five weeks. He is stable, with no travel and no weight loss. Examination, blood tests, cultures, chest X-ray and abdominal ultrasound have shown no cause. He asks for a course of antibiotics 'just in case'.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Look again for clues and direct the tests by them",
+     "role": "key",
+     "rows": [
+      14,
+      17,
+      22
+     ]
+    },
+    {
+     "t": "Give a broad-spectrum antibiotic for one week",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "This may hide the diagnosis and delay it, and nothing points to an infection."
+    },
+    {
+     "t": "Give prednisolone and watch the temperature",
+     "role": "do not",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "Empirical steroids are needed only in highly exceptional cases."
+    },
+    {
+     "t": "Give naproxen to separate cancer from infection",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "The response to such drugs is not a reliable way to find the cause."
+    },
+    {
+     "t": "Discharge him because the first tests are normal",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "Many people do recover, but the outlook is worse if a diagnosis is delayed."
+    }
+   ],
+   "idea": "In a stable person with prolonged fever, the search is led by clues, and blind treatment may hide the diagnosis."
+  },
+  {
+   "id": "puorig-sba-gca",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to hold back",
+   "stem": "A 76-year-old woman has had fever and weight loss for a month. She now has a new headache, a tender scalp and jaw pain when chewing. This morning the sight in her right eye went dark for a few minutes. Her inflammatory markers are very high.",
+   "task": "What is the most appropriate immediate treatment?",
+   "options": [
+    {
+     "t": "Steroids today, before the diagnosis is confirmed",
+     "role": "key",
+     "rows": [
+      21,
+      23
+     ]
+    },
+    {
+     "t": "Steroids only after a temporal artery biopsy",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Waiting for the biopsy risks loss of vision."
+    },
+    {
+     "t": "Antibiotics while blood cultures are awaited",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      7
+     ],
+     "why": "This suits suspected endocarditis, and her symptoms point to temporal arteritis."
+    },
+    {
+     "t": "Naproxen with review of her fever in a week",
+     "role": "do not",
+     "rows": [
+      26,
+      21
+     ],
+     "why": "This would not protect her sight."
+    },
+    {
+     "t": "No treatment until a PET-CT scan is reported",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "Treatment usually waits in prolonged fever, but suspected temporal arteritis is an exception."
+    }
+   ],
+   "idea": "Suspected temporal arteritis is an exception to waiting, because vision can be lost if steroids are delayed."
+  },
+  {
+   "id": "puorig-sba-mal",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Emergencies first",
+   "stem": "A 29-year-old woman has had fever, sweats and headaches for four days. She came back two weeks ago from visiting family in Ghana. She took no preventive tablets. Her temperature is 37.1 °C in the clinic and her examination is normal.",
+   "task": "Which test is needed first?",
+   "options": [
+    {
+     "t": "Blood films for parasites",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "PET-CT scan",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This may help in a long, unexplained fever, not in a new fever after travel."
+    },
+    {
+     "t": "Tuberculosis skin test",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Tuberculosis is possible later, but malaria can kill quickly and comes first."
+    },
+    {
+     "t": "Lymph node biopsy",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is for a suspected lymphoma, and she has no swollen glands."
+    },
+    {
+     "t": "Autoantibody screen",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Lupus can cause a long fever, but her illness is recent and follows travel."
+    }
+   ],
+   "idea": "In someone back from the tropics, fever should be treated as malaria until it is proven to be something else."
+  },
+  {
+   "id": "puorig-sba-lym",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Following clues",
+   "stem": "A 26-year-old man has had fevers and drenching night sweats for seven weeks. He has lost 6 kg and his skin itches. There is a firm, painless lump above his left collarbone. He has no cough and has not travelled. A chest X-ray shows a wide mediastinum with clear lungs.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Hodgkin lymphoma",
+     "role": "key",
+     "rows": [
+      13,
+      10
+     ]
+    },
+    {
+     "t": "Pulmonary tuberculosis",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This also causes sweats and weight loss, but he has no cough and his lungs are clear."
+    },
+    {
+     "t": "Infective endocarditis",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "This is a leading infectious cause, but does not explain the lump and itching."
+    },
+    {
+     "t": "Still's disease",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This inflammatory disease causes fever in younger people, but not a mediastinal mass."
+    },
+    {
+     "t": "Lupus",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This is another inflammatory cause in younger people, and is less likely with a painless lump and itching."
+    }
+   ],
+   "idea": "Fever, night sweats, itching and weight loss with a painless lump suggest Hodgkin lymphoma."
+  },
+  {
+   "id": "puorig-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "When to hold back",
+   "stem": "A 48-year-old man with six weeks of unexplained fever was given prednisolone by a private clinic. His temperature fell to normal for ten days. It has now returned, and a lymph node biopsy cannot be interpreted.",
+   "task": "What is the main reason to avoid this treatment in prolonged fever?",
+   "options": [
+    {
+     "t": "It can hide the underlying diagnosis",
+     "role": "key",
+     "rows": [
+      22,
+      24
+     ]
+    },
+    {
+     "t": "It has no effect on the temperature",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "His temperature did fall, and that is part of the problem."
+    },
+    {
+     "t": "It is needed only when cultures are positive",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Positive cultures call for treatment of the infection, not for steroids."
+    },
+    {
+     "t": "It causes fever when it is first started",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Steroids lower a fever in many diseases and so mask it."
+    },
+    {
+     "t": "It works only in patients with a cancer",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Steroids can lower fever in many illnesses, including inflammatory ones."
+    }
+   ],
+   "idea": "Empirical treatment is not recommended in prolonged fever, because it may hide the diagnosis and delay it."
+  }
+ ]
+}

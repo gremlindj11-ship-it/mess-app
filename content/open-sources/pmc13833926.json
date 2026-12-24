@@ -1,0 +1,1183 @@
+{
+ "id": "pmc13833926",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC13833926",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13833926/fullTextXML",
+ "doi": "10.1007/s11126-025-10208-9",
+ "title": "Why are we still using the PHQ-9? A Historical Review and Psychometric Evaluation of Measurement Invariance",
+ "authors": "Hlynsson JI, Skúlason S, Andersson G et al",
+ "journal": "The Psychiatric Quarterly",
+ "year": "2025",
+ "updated": "2025-09-03",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are",
+ "credit": "Hlynsson JI, Skúlason S, Andersson G et al. Why are we still using the PHQ-9? A Historical Review and Psychometric Evaluation of Measurement Invariance. The Psychiatric Quarterly. 2025. https://doi.org/10.1007/s11126-025-10208-9. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-22",
+ "sha256": "2f7d715010b562b33704a0217dadccfcf9f3ed1d9a073decc6c98c545e8c6ae8",
+ "sentences": 293,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "The Patient Health Questionnaire-9 (PHQ-9) is a widely used tool for assessing depressive symptom severity and as a screening tool in the diagnosis of major depression.",
+    "Designed as both a diagnostic instrument and a severity index, it is commonly used in primary care and research.",
+    "However, findings regarding its reliability and validity for these dual purposes have been mixed.",
+    "This study aimed to review the history of the PHQ-9, evaluate its factorial validity, and temporal measurement invariance using the dynamic fit index cutoffs framework for model fit evaluations.",
+    "In a clinical sample of 3384 participants, strong correlations were found between items 1 and 2 (i.e., anhedonia and feeling depressed), indicating a substantial overlap in their coverage.",
+    "Although a unidimensional factor structure was obtained, the model fit was suboptimal when contrasted with the sample dependent dynamic fit indices.",
+    "Furthermore, measurement invariance between different treatment groups could not be established, strongly indicating that not all respondents use the PHQ-9 in the same manner as the only differentiating factor between groups was their randomized treatment group allocation.",
+    "Moreover, temporal measurement invariance could not be convincingly established, in turn raising concerns about its comparability across time points.",
+    "This suggests that observed changes in PHQ-9 scores over treatment weeks may, at least partly, reflect shifts in how participants engage with the scale rather than true changes in depressive symptomatology.",
+    "In conclusion, our results raise questions about the validity of using the PHQ-9 to index depressive symptom severity and to monitor treatment outcomes over time."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Keywords: Patient health questionnaire-9 (PHQ-9), Measurement invariance, Dynamic fit index, Depressive symptom severity"
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Major Depressive Disorder (MDD) is a highly prevalent mental disorder with an 12-month prevalence rate estimated at 7% .",
+    "Globally, an estimated 279.6 million people currently suffer from a depressive disorder , contributing to a substantial economic burden, which increased by 37.9% between 2010 and 2018 .",
+    "Since 2018, the COVID-19 pandemic has substantially increased the global prevalence of MDD, resulting in an estimated additional 53.2 million cases, representing a 27.6% increase compared to pre-pandemic levels .",
+    "Unfortunately, however, current understanding of depression is hampered by the underdevelopment of theory-driven models to underpin treatment , a problem that is exponentiated by the heterogeneous nature of depression in general .",
+    "For instance, the nine symptoms of major depressive disorder can combine in 10,377 different ways, illustrating depression’s vast heterogeneity .",
+    "This paper aims to explore how depression symptom severity is most commonly indexed, as well as provide appropriate historical context for one of the most widely used depression instruments.",
+    "Elucidating this is particularly pertinent considering that crucial decisions such as whether someone receives an MDD diagnosis and treatment, qualifies for a clinical trial, or is considered in remission often depend on self-report measurement instruments for depression ."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "The Patient Health Questionnaire 9-item scale (PHQ-9) is a self-report questionnaire that quantifies depression severity and is one of the most widely used measure of depression .",
+    "It is among the recommended instruments to quantify depressive symptom severity according to clinical guidelines and is among the required measures in the most recent guidelines from the National Health Service (NHS) .",
+    "As such, it is important to continually evaluate the reliability and validity of the PHQ-9, not least since it is used to inform clinical decisions about whom to provide treatment to.",
+    "Each of the PHQ-9’s nine items is rated on a scale from 0 to 3, with total scores ranging from 0 to 27.",
+    "Respondents are asked to rate each item based on how bothered they have been by the corresponding item content over the last two weeks on the following rating scale: 0 = “ Not at all ”, 1 = “ Several days ”, 2 = “ More than half the days ”, and 3 = “ Nearly every day ”).",
+    "A total score is then produced by summating the rating for each item.",
+    "Conventional cutoffs indicate that a total score of 10 or higher serves as a diagnostic indicator of depression .",
+    "In practice, this means that choosing the response option “ Several days ” instead of “ Not at all ” for all nine items yields a total score that borders on qualifying for an MDD diagnosis.",
+    "The PHQ-9 measures common symptoms of emotional disorders (e.g., sleep and concentration difficulties) so it is unsurprising that its ≥ 10 cutoff overestimates depression prevalence by 11.9% compared to estimates based on formal diagnostic criteria ."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Yet troublingly, the PHQ-9’s developers emphasize that “the PHQ is the first entirely self-administered diagnostic instrument [emphasis added] designed for use in primary care” and that its “brevity coupled with its construct and criterion validity makes the PHQ-9 an attractive, dual-purpose instrument for making diagnoses [emphasis added] and assessing severity of depressive disorders” .",
+    "Stated differently, the PHQ-9’s developers have endorsed reliance on its total score since its inception.",
+    "Although they have since tried to distance themselves from these claims by noting that the PHQ-9’s use is beyond their control , their strong initial advocacy for making diagnoses based on this brief measure in early PHQ-9 papers has led to potentially negative consequences, which has affected both individuals receiving MDD diagnoses and potentially hindered our theoretical understanding of depression.",
+    "For instance, false-positive rates from brief depression screeners like the PHQ-9 often exceed 50% , a problematic statistic considering the psychological effects of labelling and potential side-effects of antidepressant treatment .",
+    "Moreover, screening for depression does not appear to improve patient treatment outcomes in cases where those whom are screened versus not screened have access to the same treatment resources (e.g., such as in primary care) ."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Before critically examining the psychometric evidence for PHQ-9, a brief overview of its origins is warranted.",
+    "Notably, the PHQ-9 originated from an idea pitched by Howard Kroplick, a former marketing leader at Pfizer, to develop a simple screening instrument for primary care physicians to identify depression in response to Pfizer’s release of the SSRI antidepressant Zoloft .",
+    "What followed was the recruitment of Robert Spitzer, Janet Williams, and Kurt Kroenke, who initially developed the PRIME-MD and then the PHQ, both of which were considered too long and included amongst other domains a brief measure of anxiety and somatoform symptoms, resulting in doctors exclusively administering the depression module from the PHQ which today is simply referred to as the PHQ-9 .",
+    "To their credit, Spitzer, Williams, and Kroenke only agreed to develop a screening instrument if its validity would be tested, but doing so was expensive and Pfizer agreed to fund the endeavor.",
+    "Although the developers of the PHQ-9 insisted that Pfizer did not interfere with the research to validate it , the questionable origins of the PHQ-9 coupled with the fact that Pfizer capitalized on its use by rewarding doctors for increasingly prescribing Zoloft raises questions about the conflict of interest inherent in the development of the scale from its inception."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Many studies have quantitatively investigated the psychometric properties of the PHQ-9 (for a recent review, see ).",
+    "For instance, previous studies suggest that the PHQ-9 has acceptable reliability in clinical settings and in the general population , as well as when administered via the internet .",
+    "Although many studies suggest that the PHQ-9 has a unidimensional factor structure , others have argued that the items are not unidimensional enough to accurately order patients on a depression severity dimension .",
+    "This in turn raises questions about the validity of using the total score to represent depressive symptom severity.",
+    "In a large clinical sample, Stochl et al. (2022) concluded that the PHQ-9 is a multidimensional instrument with highly correlated factors that correlate strongly to a general factor which accounts for 80% of the variance in unweighted total scores, in turn justifying the use of the total score.",
+    "They also found support for temporal measurement invariance across 10 treatment appointments , although their reliance on outdated criteria to evaluate model fit (i.e., Hu and Bentler’s criteria, see ) raises questions about whether their results would be equally palatable under the more stringent and appropriate dynamic fit index (DFI) framework 1."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "The results from qualitative studies suggest that respondents do not know how they should answer many of the items on the PHQ-9.",
+    "For instance, cognitive interviews with respondents suggest troubles with adhering to and responding in accordance with the referred two-week time frame that is presented in the introductory text .",
+    "The two-week reference period might pose additional problems when the PHQ-9 is administered every week.",
+    "If symptom continuity between weeks is not captured, logical inconsistencies in total scores may arise, potentially compromising the scale’s reliability, as the scale was designed to index depressive symptom severity over a two-week span .",
+    "To our knowledge, no explicit guidelines exist on how to adapt the PHQ-9 to a weekly administration period nor have the potential logical inconsistencies been empirically evaluated, despite the fact that it is often administered every week in research and during routine care ."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "The double- and multi-barreled nature of the items is also problematic.",
+    "The PHQ-9 prompts respondents to answer multiple questions in various single item questions and the respondents note that they would endorse different response options depending on which part of the question they are actually responding to .",
+    "As such, comprehension of the PHQ-9 items is thus acceptably high among respondents to confidently infer about their current mood state (for a more detailed discussion of the issues associated with each item, see a recent paper by Kristófersdóttir and colleagues ), findings that mirror the abovementioned tendency of the PHQ-9 to overdiagnose MDD .",
+    "Finally, cognitive interviews reveal that respondents find the response options ambiguous.",
+    "They report difficulty choosing option 1 (“ Not at all ”) over option 2 (“ Several days ”), and struggle to differentiate between option 2 (“ Several days ”) and option 3 (“ More than half the days ”) ."
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "In summary, although there is ample evidence that supports the reliability of the PHQ-9, its validity remains questionable.",
+    "This is in part due to the inconsistent factorial validity findings discussed above , while the qualitative evidence casts further doubt on whatever findings have already been obtained in quantitative studies .",
+    "This study aims to continue the efforts already made by previous researchers and investigate the factorial validity of the PHQ-9 as well as explore its temporal measurement invariance (i.e., consistency across repeated administrations in treatment).",
+    "Establishing temporal measurement invariance is critical for an instrument like the PHQ-9; without it, observed changes might reflect artifactual shifts in measurement rather than true clinical change.",
+    "Notably, to our knowledge, this is the first study to apply the dynamic fit index (DFI) cuttoff framework to evaluate model fit for the PHQ-9."
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Based on the abovementioned findings, we set two hypotheses: (1) the PHQ-9 will exhibit a poor fit to a unidimensional model during pre-treatment screening, indicating that its items inadequately represent a single underlying construct; and (2) the PHQ-9 will not display measurement invariance across the four weekly treatment sessions.",
+    "The model fit observed at pre-treatment screening, representing optimal measurement conditions, will serve as the baseline.",
+    "An equal or poorer fit during treatment will be interpreted as support for the hypothesis that the PHQ-9 functions differentially over time."
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "Method > Recruitment and Procedure",
+   "kind": "p",
+   "s": [
+    "The present study (ClinicalTrials.gov identifier: NCT05016843) uses a subset of data collected in an ongoing clinical trial in Sweden comparing cognitive-behavioral therapy (unified protocol [UP]; ) with psychodynamic affective phobia (AP) therapy .",
+    "Participants were recruited via social media and word of mouth through a website that described the study’s aims and components .",
+    "Participants received no monetary compensation; their only benefit came from participating in the treatment interventions.",
+    "Using a factorial design, participants were randomly assigned to one of twelve conditions based on three factors: (a) treatment type (UP, AP, or waitlist), (b) duration (8 or 16 weeks), and (c) access to a clinician-moderated forum (yes/no).",
+    "The study procedure has previously been detailed in and a comparison of the sample’s characteristics has been detailed in ."
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "Sample Characteristics",
+   "kind": "p",
+   "s": [
+    "In total, 3401 participants responded to the pre-treatment screening questionnaires.",
+    "Of these, 17 participants indicated their age was below 18 years and they were subsequently removed from the analyses.",
+    "Descriptive statistics for the remaining participants are presented in Table 1."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "Sample Characteristics",
+   "kind": "caption",
+   "s": [
+    "Table 1 Descriptive statistics for the sample at pre-treatment screening"
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Total number of participants | n = 3386"
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Treatment Group"
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Active Treatment | 1651 (48.8%)"
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Excluded | 907 (26.8%)"
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Waitlist | 826 (24.4%)"
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Age"
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Mean (SD) | 42.4 (12.6)"
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Median [Min, Max] | 42.0 [18, 86]"
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Gender"
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Female | 2791 (82.5%)"
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Male | 568 (16.8%)"
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Other | 25 (0.7%)"
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Education"
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Elementary school | 164 (4.8%)"
+   ]
+  },
+  {
+   "at": "b29",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "High school | 987 (29.2%)"
+   ]
+  },
+  {
+   "at": "b30",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "College level education < 3 years | 865 (25.6%)"
+   ]
+  },
+  {
+   "at": "b31",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "College level education > 3 years | 1368 (40.4%)"
+   ]
+  },
+  {
+   "at": "b32",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Current usage of pharmaceuticals for depression or anxiety"
+   ]
+  },
+  {
+   "at": "b33",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "No | 2355 (69.6%)"
+   ]
+  },
+  {
+   "at": "b34",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Yes | 1029 (30.4%)"
+   ]
+  },
+  {
+   "at": "b35",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Living with children under 18"
+   ]
+  },
+  {
+   "at": "b36",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Complicated/Sometimes | 67 (2.0%)"
+   ]
+  },
+  {
+   "at": "b37",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "No | 2000 (59.1%)"
+   ]
+  },
+  {
+   "at": "b38",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Yes | 1317 (38.9%)"
+   ]
+  },
+  {
+   "at": "b39",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Marital status"
+   ]
+  },
+  {
+   "at": "b40",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Live alone but in a relationship | 380 (11.2%)"
+   ]
+  },
+  {
+   "at": "b41",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Married/Live with partner | 1821 (53.8%)"
+   ]
+  },
+  {
+   "at": "b42",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Single/Live alone | 1183 (35.0%)"
+   ]
+  },
+  {
+   "at": "b43",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Occupation"
+   ]
+  },
+  {
+   "at": "b44",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Parental leave | 43 (1.3%)"
+   ]
+  },
+  {
+   "at": "b45",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Retired | 156 (4.6%)"
+   ]
+  },
+  {
+   "at": "b46",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Seeking work | 233 (6.9%)"
+   ]
+  },
+  {
+   "at": "b47",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Sick leave | 275 (8.1%)"
+   ]
+  },
+  {
+   "at": "b48",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Studying | 451 (13.3%)"
+   ]
+  },
+  {
+   "at": "b49",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Working | 2226 (65.8%)"
+   ]
+  },
+  {
+   "at": "b50",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "Proportion of participants above cutoff for depression at screening"
+   ]
+  },
+  {
+   "at": "b51",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "n (%) | 2353 (69.5%)"
+   ]
+  },
+  {
+   "at": "b52",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "My socioeconomic status is…"
+   ]
+  },
+  {
+   "at": "b53",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "about the same as others’ | 1468 (43.4%)"
+   ]
+  },
+  {
+   "at": "b54",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "better than others’ | 796 (23.5%)"
+   ]
+  },
+  {
+   "at": "b55",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "much better than others’ | 92 (2.7%)"
+   ]
+  },
+  {
+   "at": "b56",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "much worse than others’ | 235 (6.9%)"
+   ]
+  },
+  {
+   "at": "b57",
+   "path": "Sample Characteristics",
+   "kind": "row",
+   "s": [
+    "worse than others’ | 793 (23.4%)"
+   ]
+  },
+  {
+   "at": "b58",
+   "path": "Eligibility Criteria",
+   "kind": "p",
+   "s": [
+    "Eligibility criteria were assessed during pre-treatment screening.",
+    "Study eligibility required participants to: (a) be at least 18 years of age; (b) read and write in Swedish; (c) have an internet connection via their mobile phone or computer; and (d) experience at least mild anxiety symptoms (i.e., GAD-7 ≥ 5 points) and/or moderate depression symptoms (i.e., PHQ-9 ≥ 10 points).",
+    "Participants were excluded if they: (a) were currently undergoing psychotherapy; (b) had begun or adjusted psychopharmacological treatment for emotional disorders within the nearest month from screening; or (c) had severe depression (i.e., PHQ-9 ≥ 20 points) or suicidality (i.e., PHQ-9, item nine score > 2 points)."
+   ]
+  },
+  {
+   "at": "b59",
+   "path": "Measures > Patient Health Questionnaire 9-item Scale (PHQ-9)",
+   "kind": "p",
+   "s": [
+    "The characteristics of the Patient Health Questionnaire 9-item scale (PHQ-9) has been described in detail in the introduction.",
+    "In this study, the PHQ-9 exhibited tentatively acceptable internal reliability during screening, α = 0.81 [95% CI: 0.80, 0.82] and ω = 0.84 [95% CI: 0.84, 0.88] 2."
+   ]
+  },
+  {
+   "at": "b60",
+   "path": "Measures > Data Analysis",
+   "kind": "p",
+   "s": [
+    "All analyses were conducted using R .",
+    "To evaluate the internal consistency reliability of the PHQ-9, both Cronbach’s alpha and McDonald’s omega were calculated .",
+    "An alpha level of between 0.70 and 0.84 and an omega value between 0.65 and 0.80 were interpreted as tentatively acceptable reliability evidence, while alpha level of above 0.85 and an omega value over 0.80 were interpreted as tentatively strong reliability evidence ."
+   ]
+  },
+  {
+   "at": "b61",
+   "path": "Measures > Data Analysis",
+   "kind": "p",
+   "s": [
+    "Before performing factor analyses, we examined the inter-item correlations using a polychoric correlation matrix, the preferred correlation method for ordinal data .",
+    "Next, we assessed data suitability through the Kaiser-Meyer-Olkin (KMO) measure of sampling adequacy and Bartlett’s test of sphericity.",
+    "The data were deemed appropriate for factor analysis based on a KMO value of 0.80 or higher and a significant Bartlett’s test .",
+    "To further investigate the dimensionality and item fit of the PHQ-9, we examined a scree plot and conducted a parallel analysis .",
+    "The “elbow” on a scree plot indicates the point where eigenvalues plateau, whereas the parallel analysis estimates the number of factors by comparing observed eigenvalues to those expected by chance .",
+    "Findings from these analyses were then compared with previous factor analytic studies to determine whether a unidimensional factor structure was justifiable ."
+   ]
+  },
+  {
+   "at": "b62",
+   "path": "Measures > Data Analysis",
+   "kind": "p",
+   "s": [
+    "Based on this preliminary evaluation, a confirmatory factor analysis (CFA) was conducted to further examine the factor structure.",
+    "A CFA model was fit to the data using a diagonally weighted least squares (DWLS) estimator in the lavaan package (version 0.6–19; ).",
+    "The DWLS estimator was selected for its suitability for ordinal data and robustness against violations of normality .",
+    "Factor loadings were standardized on the latent variable, thereby expressing them as standard deviations of the latent factor .",
+    "To obtain a baseline index of model fit for the PHQ-9, all data from the pre-treatment screening was used in the initial analysis (i.e., both included and excluded trial participants) to circumvent a restriction of range.",
+    "Finally, CFA models were visualized using the semPlots package ."
+   ]
+  },
+  {
+   "at": "b63",
+   "path": "Measures > Data Analysis",
+   "kind": "p",
+   "s": [
+    "Model fit was assessed using both the χ² test statistic and additional fit measures to account for χ²’s tendency to flag minor, insignificant deviations from perfect model fit .",
+    "These additional measures included the Comparative Fit Index (CFI), Root Mean Square Error of Approximation (RMSEA), and Standardized Root Mean Square Residual (SRMR).",
+    "To derive meaningful cutoffs to evaluate the model fit, dynamic fit index (DFI) cutoffs were computed for the present sample using the dynamic package .",
+    "This enables an empirical exploration of misspecifications in our single-factor CFA model, standardized based on the number of model items.",
+    "The DFI cutoffs for single-factor CFAs include three levels of misspecification, with each level representing increasing severity (i.e., Level 3 indicates the most severe misspecification) 3.",
+    "Model fit was thus evaluated using the DFI cutoff framework, wherein the levels of misspecification severity were used to gauge the goodness of fit.",
+    "(For a detailed overview of how DFI cutoffs are computed, see ).",
+    "Finally, modification indices were used to evaluate potential model improvements that could enhance the χ² fit.",
+    "A modification index shows the χ² value improvement (with 1 degree of freedom) that would result from adding a path or freeing a constraint.",
+    "When a modification index exceeds 3.84, it indicates a significant improvement in the χ² statistic, corresponding to a one-sided p -value of 0.05 ."
+   ]
+  },
+  {
+   "at": "b64",
+   "path": "Measures > Data Analysis",
+   "kind": "p",
+   "s": [
+    "To assess measurement invariance across time-in-treatment, the parameters of the CFA model were successively constrained to assess configural, metric (loadings), and scalar (loadings and indicator means/intercepts) invariance factor structures across time (i.e., weeks in treatment) .",
+    "A poor model fit in any of these models was taken as an indication that the PHQ-9 operates differently across time (i.e., participant’s use the scale differently across weeks).",
+    "Measurement invariance across time in each model was determined when Δχ² p >.05, ΔCFI < 0.01, ΔRMSEA < 0.015, and ΔSRMR < 0.015 ."
+   ]
+  },
+  {
+   "at": "b65",
+   "path": "Measures > Data Analysis",
+   "kind": "p",
+   "s": [
+    "In our analyses of measurement invariance of the PHQ-9 during active treatment, only data from treatment weeks 1 through 4 were analyzed.",
+    "This four-week interval was selected for two key reasons: (1) the initiation of treatment likely alters how participants interact with the scale, and (2) the timeframe minimizes data loss from dropout while ensuring sufficient repeated measurements to rigorously test our invariance hypothesis.",
+    "Although participants received different treatment interventions, it is reasonable to assume that any differences in treatment outcomes will not confound the analyses of measurement invariance due to the randomization to different treatment intervention groups and because of the use of data pertaining to the early stages of treatment."
+   ]
+  },
+  {
+   "at": "b66",
+   "path": "Results > Descriptive Statistics",
+   "kind": "p",
+   "s": [
+    "Before subjecting the data to factor analysis, descriptive statistics for each item on the PHQ-9 were explored (see Table 2).",
+    "Most items showed a relatively normal distribution.",
+    "Items 8 and 9 were positively skewed, meaning most responses clustered on the lower end (i.e., the majority of participants reported no or minimal symptoms).",
+    "Item 4 was slightly negatively skewed, with more participants endorsing higher levels of symptoms.",
+    "Most items had a slight negative kurtosis, indicating a flat distribution with few extreme scores.",
+    "However, item 9 was heavily kurtotic; while most people reported no suicidal thoughts, a small group reported high scores, creating an extreme distribution.",
+    "See Figure S1 for a visual depiction of the item distribution at pre-treatment screening."
+   ]
+  },
+  {
+   "at": "b67",
+   "path": "Results > Descriptive Statistics",
+   "kind": "caption",
+   "s": [
+    "Table 2 Descriptive statistics for each item on the PHQ-9 at pre-treatment screening"
+   ]
+  },
+  {
+   "at": "b68",
+   "path": "Results > Descriptive Statistics",
+   "kind": "row",
+   "s": [
+    "PHQ-9 items | M | SD | Min | Max | Skewness | Kurtosis"
+   ]
+  },
+  {
+   "at": "b69",
+   "path": "Results > Descriptive Statistics",
+   "kind": "row",
+   "s": [
+    "#1: Interest | 1.66 | 0.98 | 0 | 3 | 0.05 | −1.14"
+   ]
+  },
+  {
+   "at": "b70",
+   "path": "Results > Descriptive Statistics",
+   "kind": "row",
+   "s": [
+    "#2: Mood | 1.68 | 0.94 | 0 | 3 | 0.15 | −1.12"
+   ]
+  },
+  {
+   "at": "b71",
+   "path": "Results > Descriptive Statistics",
+   "kind": "row",
+   "s": [
+    "#3: Sleep | 1.71 | 1.09 | 0 | 3 | −0.14 | −1.33"
+   ]
+  },
+  {
+   "at": "b72",
+   "path": "Results > Descriptive Statistics",
+   "kind": "row",
+   "s": [
+    "#4: Energy | 2.15 | 0.91 | 0 | 3 | −0.53 | −1.07"
+   ]
+  },
+  {
+   "at": "b73",
+   "path": "Results > Descriptive Statistics",
+   "kind": "row",
+   "s": [
+    "#5: Appetite | 1.37 | 1.10 | 0 | 3 | 0.23 | −1.27"
+   ]
+  },
+  {
+   "at": "b74",
+   "path": "Results > Descriptive Statistics",
+   "kind": "row",
+   "s": [
+    "#6: Self-worth | 1.73 | 1.05 | 0 | 3 | −0.12 | −1.27"
+   ]
+  },
+  {
+   "at": "b75",
+   "path": "Results > Descriptive Statistics",
+   "kind": "row",
+   "s": [
+    "#7: Concentration | 1.50 | 1.06 | 0 | 3 | 0.13 | −1.22"
+   ]
+  },
+  {
+   "at": "b76",
+   "path": "Results > Descriptive Statistics",
+   "kind": "row",
+   "s": [
+    "#8: Movement | 0.65 | 0.90 | 0 | 3 | 1.29 | 0.71"
+   ]
+  },
+  {
+   "at": "b77",
+   "path": "Results > Descriptive Statistics",
+   "kind": "row",
+   "s": [
+    "#9: Suicidal thoughts | 0.37 | 0.70 | 0 | 3 | 2.12 | 4.28"
+   ]
+  },
+  {
+   "at": "b78",
+   "path": "Results > Descriptive Statistics",
+   "kind": "note",
+   "s": [
+    "M and SD represent the arithmetic mean and standard deviation"
+   ]
+  },
+  {
+   "at": "b79",
+   "path": "Results > Descriptive Statistics",
+   "kind": "p",
+   "s": [
+    "A polychoric correlation matrix for every item pair on the PHQ-9 was computed (see Fig. 1) to better understand the interrelationships between the items.",
+    "A strong polychoric correlation of 0.69 was found between item 1 and item 2, indicating substantial overlap in their responses, with approximately 47% shared variance which implies that they may reflect a similar latent construct within the PHQ-9.",
+    "From a theoretical perspective, this pattern is expected, as items 1 and 2 represent the core features of MDD (i.e., anhedonia and feeling depressed).",
+    "Another notable pattern in the correlation matrix is that items 1 and 4 show a strong relationship (r =.51), measuring anhedonia and fatigue respectively, which suggests conceptual overlap between these symptoms.",
+    "This would align with prior findings that indicate that the frequent co-occurrence of fatigue and anhedonia frequently in MDD presentations might reflect shared neurobiological mechanism such as reduced dopamine function .",
+    "Finally, items 8 and 9 show weaker correlations with other items (ranges: 0.24–0.49 and 0.26–0.51, respectively).",
+    "This may reflect their more heterogeneous nature, as psychomotor disturbances and suicidality are not as universally present in all depressive presentations compared to core mood symptoms."
+   ]
+  },
+  {
+   "at": "b80",
+   "path": "Results > Descriptive Statistics",
+   "kind": "caption",
+   "s": [
+    "Fig. 1 A polychoric correlation matrix for every item pair on the PHQ-9, where darker colors indicate a larger correlation"
+   ]
+  },
+  {
+   "at": "b81",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "p",
+   "s": [
+    "The Kaiser-Meyer-Olkin’s (KMO) factor adequacy was 0.85 and Bartlett’s test of homogeneity of variances was p <.001, thereby confirming the suitability of the data for factor analysis.",
+    "Although we presuppose a single-factor solution based on previous findings (e.g., see ), a parallel analysis was performed (see Fig. 2) to garner a better understanding of the data (cf. some studies have found two-factor solutions for the PHQ-9; e.g., see ).",
+    "Although parallel analysis suggested a three-factor solution, the scree plot displayed a pronounced “elbow” after the first factor, suggesting a one-factor structure.",
+    "Moreover, only one factor satisfied the Kaiser criterion (eigenvalue > 1), further supporting a single-factor solution as the most parsimonious fit for the data.",
+    "The Kaiser criterion is based on the premise that an eigenvalue greater than one indicates that a factor explains more variance than a single observed variable, whereas factors with lower eigenvalues contribute less than an individual variable to the total variability."
+   ]
+  },
+  {
+   "at": "b82",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "caption",
+   "s": [
+    "Fig. 2 Scree plot and parallel analysis for the items on the PHQ-9"
+   ]
+  },
+  {
+   "at": "b83",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "p",
+   "s": [
+    "Given the suitability of the data for factor analysis and strong suggestions of a single-factor structure, we proceeded with a confirmatory factor analysis (CFA) using a diagonally weighted least squares (DWLS) factoring method 4.",
+    "See Table 3 for the standardized CFA factor solution."
+   ]
+  },
+  {
+   "at": "b84",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "caption",
+   "s": [
+    "Table 3 Confirmatory factor analysis for the PHQ-9 at pre-treatment screening"
+   ]
+  },
+  {
+   "at": "b85",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "row",
+   "s": [
+    "Item number | Item text | Standardized factor loadings | Explained variance (R 2)"
+   ]
+  },
+  {
+   "at": "b86",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "row",
+   "s": [
+    "Item 1 | Little interest or pleasure in doing things | 0.72 | 0.52"
+   ]
+  },
+  {
+   "at": "b87",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "row",
+   "s": [
+    "Item 2 | Feeling down, depressed, or hopeless | 0.82 | 0.67"
+   ]
+  },
+  {
+   "at": "b88",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "row",
+   "s": [
+    "Item 3 | Trouble falling or staying asleep, or sleeping too much | 0.55 | 0.31"
+   ]
+  },
+  {
+   "at": "b89",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "row",
+   "s": [
+    "Item 4 | Feeling tired or having little energy | 0.67 | 0.45"
+   ]
+  },
+  {
+   "at": "b90",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "row",
+   "s": [
+    "Item 5 | Poor appetite or overeating | 0.58 | 0.34"
+   ]
+  },
+  {
+   "at": "b91",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "row",
+   "s": [
+    "Item 6 | Feeling bad about yourself or that you are a failure or have let yourself or your family down | 0.61 | 0.37"
+   ]
+  },
+  {
+   "at": "b92",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "row",
+   "s": [
+    "Item 7 | Trouble concentrating on things, such as reading the newspaper or watching television | 0.63 | 0.40"
+   ]
+  },
+  {
+   "at": "b93",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "row",
+   "s": [
+    "Item 8 | Moving or speaking so slowly that other people could have noticed.",
+    "Or the opposite being so fidgety or restless that you have been moving around a lot more than usual | 0.51 | 0.26"
+   ]
+  },
+  {
+   "at": "b94",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "row",
+   "s": [
+    "Item 9 | Thoughts that you would be better off dead, or of hurting yourself | 0.58 | 0.34"
+   ]
+  },
+  {
+   "at": "b95",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "p",
+   "s": [
+    "Before evaluating the model fit, dynamic fit index (DFI) cutoffs were computed for the present sample .",
+    "The DFI cutoffs for single-factor CFAs include three levels of misspecification (displayed alongside the observed fit indices in Table 4), with each successive level representing increasing severity of model misfit."
+   ]
+  },
+  {
+   "at": "b96",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "caption",
+   "s": [
+    "Table 4 Observed model fit indices compared to dynamic fit index (DFI) cutoffs"
+   ]
+  },
+  {
+   "at": "b97",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "row",
+   "s": [
+    "Fit Index | Observed Value | Level 1 Cutoff | Level 2 Cutoff | Level 3 Cutoff | Interpretation"
+   ]
+  },
+  {
+   "at": "b98",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "row",
+   "s": [
+    "CFI | 0.968 | ≥ 0.978 | ≥ 0.955 | ≥ 0.913 | Between Levels 2 and 3"
+   ]
+  },
+  {
+   "at": "b99",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "row",
+   "s": [
+    "SRMR | 0.070 | ≤ 0.027 | ≤ 0.037 | ≤ 0.050 | Exceeds Level 3"
+   ]
+  },
+  {
+   "at": "b100",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "row",
+   "s": [
+    "RMSEA | 0.091 | ≤ 0.049 | ≤ 0.072 | ≤ 0.104 | Exceeds Level 3"
+   ]
+  },
+  {
+   "at": "b101",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "note",
+   "s": [
+    "CFI Comparative Fit Index, SRMR Standardized Root Mean Square Residual, RMSEA Root Mean Square Error of Approximation.",
+    "Higher CFI and lower SRMR and RMSEA values indicate better fit.",
+    "DFI levels reflect increasing severity of model misspecification, with Level 3 indicating the most severe misfit.",
+    "Observed values exceeding Level 3 cutoffs suggest substantial model misfit"
+   ]
+  },
+  {
+   "at": "b102",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "p",
+   "s": [
+    "A single-factor solution for the CFA for the PHQ-9 resulted in a suboptimal fit for the data: χ 2 (27) = 787.333, p <.001, CFI = 0.968, SRMR = 0.070, RMSEA = 0.091 [90% CI: 0.086, 0.097].",
+    "While the CFI and SRMR fell within an acceptable range according to conventional cutoffs, the RMSEA substantially exceeded the conventional cutoff for severe misfit (cf ), in turn suggesting that the PHQ-9 is not well represented by a unidimensional structure.",
+    "This is further corroborated with a comparison with the DFI cutoffs, which confirms that the model falls in the range of severe misspecification.",
+    "Specifically, while the CFI is marginally acceptable, falling between Levels 2 and 3, the SRMR and RMSEA exceed Level 3 thresholds, suggesting substantial model misfit.",
+    "See Figure S2 for a graphical representation of the CFA solution."
+   ]
+  },
+  {
+   "at": "b103",
+   "path": "Results > Confirmatory Factor Analysis",
+   "kind": "p",
+   "s": [
+    "To explore the poor fit of the single-factor CFA model, modification indices (MIs) were examined.",
+    "Several high MIs suggest that certain item pairs share variance beyond what is captured by the latent factor (see Table S1 for all significant MIs).",
+    "The largest MIs indicate strong residual correlations (MI = 349.24) between item 1 (anhedonia) and item 2 (depressed mood), which aligns with the findings from the polychoric correlation matrix discussed above.",
+    "Strong residual correlations (MI = 118.40) were also indicated between item 7 (concentration) and item 8 (psychomotor symptoms), as well as between item 6 (self worth) and item 9 (suicidal thoughts) with an MI = 92.93."
+   ]
+  },
+  {
+   "at": "b104",
+   "path": "Results > Temporal Measurement Invariance (TMI)",
+   "kind": "p",
+   "s": [
+    "The first four instances of measurement were used to investigate temporal measurement invariance (see Table S2 for descriptive statistics across these weeks).",
+    "In total, 1828 participants responded to the PHQ-9 at week one, 1628 at week two, 1448 at week three, and 1354 at week four.",
+    "On average, 36.8% of data was missing for these four measurement instances.",
+    "Thereafter, a one factor model was fit for all items on the PHQ-9 for each timepoint on weeks 1 through 4 was fit to assess whether the PHQ-9 maintains stable measurement properties across time.",
+    "Given that strict statistical criteria must be met for invariance to be assumed , we interpreted poor model fit at any level as evidence that the PHQ-9 operates differently over time."
+   ]
+  },
+  {
+   "at": "b105",
+   "path": "Results > Temporal Measurement Invariance (TMI)",
+   "kind": "p",
+   "s": [
+    "The configural model, which allowed factor loadings and intercepts to vary freely across treatment weeks while constraining only the overall factor structure, exhibited a suboptimal fit to the data: χ²(108) = 1302.684, p <.001, CFI = 0.973, SRMR = 0.072, RMSEA = 0.084 [90% CI: 0.080, 0.088].",
+    "Although the CFI and SRMR fell within an acceptable range, the RMSEA substantially exceeded the conventional cutoff acceptable model fit (cf ), suggesting considerable misfit at the configural level.",
+    "This is further supported by comparing these model fit indices to the DFI cutoffs obtained for this sample at pre-treatment screening discussed above.",
+    "Given that configural invariance is a prerequisite for higher-order invariance tests, these results already raise concerns about the stability of the PHQ-9 across repeated administrations.",
+    "However, the model fit for the configural model is isomorphic with the baseline pre-treatment screening data model and thus, despite the suboptimal fit at the configural level, we proceeded with metric invariance testing in an effort to garner a greater understanding of the stability of the PHQ-9 across time."
+   ]
+  },
+  {
+   "at": "b106",
+   "path": "Results > Temporal Measurement Invariance (TMI)",
+   "kind": "p",
+   "s": [
+    "The metric invariance model constrained factor loadings to be equal across time while allowing intercepts to vary.",
+    "Model fit remained suboptimal at the metric level, χ²(132) = 1358.139, p <.001, CFI = 0.972, SRMR = 0.073, RMSEA = 0.077 [90% CI: 0.073, 0.081], with little to no improvement from the configural model.",
+    "Critically, the chi-square difference test indicated a statistically significant deterioration in fit between the configural and metric models, Δχ²(24) = 55.455, p = < 0.001, which violates the assumption of measurement stability.",
+    "Although the incremental changes in model fit indices were relatively small between the configural and metric model (ΔCFI = −0.001; ΔSRMR = 0.001; ΔRMSEA = −0.007), the chi-square difference test rejects the assumption that factor loadings remain constant across time.",
+    "As such, these results suggest that respondents are interpreting or using the PHQ-9 differently as treatment progresses."
+   ]
+  },
+  {
+   "at": "b107",
+   "path": "Results > Temporal Measurement Invariance (TMI)",
+   "kind": "p",
+   "s": [
+    "Taken together, because configural invariance is a prerequisite for valid comparisons over time and we did not establish this prerequisite, our results undermine the validity of longitudinal PHQ-9 score interpretation in this sample.",
+    "Moreover, given that both the configural and metric models demonstrated suboptimal model fit, and the chi-square difference test indicated significant measurement instability, we did not proceed with stricter invariance tests.",
+    "An overview of the temporal measurement invariance tests performed in this study is displayed in Table 5."
+   ]
+  },
+  {
+   "at": "b108",
+   "path": "Results > Temporal Measurement Invariance (TMI)",
+   "kind": "caption",
+   "s": [
+    "Table 5 Measurement invariance across PHQ-9 timepoints"
+   ]
+  },
+  {
+   "at": "b109",
+   "path": "Results > Temporal Measurement Invariance (TMI)",
+   "kind": "row",
+   "s": [
+    "Model | χ² (df) | CFI | SRMR | RMSEA [90% CI] | Δχ² (df) | ΔCFI | ΔSRMR | ΔRMSEA | Invariance Supported?"
+   ]
+  },
+  {
+   "at": "b110",
+   "path": "Results > Temporal Measurement Invariance (TMI)",
+   "kind": "row",
+   "s": [
+    "Configural | 1302.68 (108) | 0.973 | 0.072 | 0.084 [0.080, 0.088] | – | – | – | – | No"
+   ]
+  },
+  {
+   "at": "b111",
+   "path": "Results > Temporal Measurement Invariance (TMI)",
+   "kind": "row",
+   "s": [
+    "Metric | 1358.14 (132) | 0.972 | 0.073 | 0.077 [0.073, 0.081] | 55.46 (24)** | –0.001 | + 0.001 | –0.007 | No"
+   ]
+  },
+  {
+   "at": "b112",
+   "path": "Results > Temporal Measurement Invariance (TMI)",
+   "kind": "row",
+   "s": [
+    "Scalar | – | – | – | – | – | – | – | – | Not tested"
+   ]
+  },
+  {
+   "at": "b113",
+   "path": "Results > Temporal Measurement Invariance (TMI)",
+   "kind": "note",
+   "s": [
+    "CFI Comparative Fit Index, SRMR Standardized Root Mean Square Residual, RMSEA Root Mean Square Error of Approximation Δ values reflect change from the previous model.",
+    "Configural model failure indicates that comparisons over time are not psychometrically supported ** = p <.001 for the χ² difference test between configural and metric models"
+   ]
+  },
+  {
+   "at": "b114",
+   "path": "Results > Temporal Measurement Invariance (TMI)",
+   "kind": "p",
+   "s": [
+    "An analysis of measurement invariance across treatment interventions for the pre-treatment screening data is presented in the Supplementary Material.",
+    "Briefly, tentative support for the configural invariance was found, albeit with a suboptimal model fit.",
+    "No support was found for the metric invariance model.",
+    "These results raise questions about whether participants in different treatment groups have a similar enough understanding of the items on the PHQ-9 to even make comparisons across groups meaningful."
+   ]
+  },
+  {
+   "at": "b115",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "In this study, we hypothesized that a unidimensional structure would not yield an appropriate fit to the PHQ-9 items and that the PHQ-9 would not exhibit strong measurement consistency across repeated administrations.",
+    "We found support for both these hypotheses.",
+    "Specifically, our results suggest that the assumed unidimensional structure of the PHQ-9 may be overly restrictive, potentially overlooking secondary dimensions within depression .",
+    "These findings strongly suggest that a multi-structure instrument may be better suited to capture the nuanced and heterogeneous nature of depression in general, but a multi-factor structure for the PHQ-9 has not been confidently detected in previous studies .",
+    "Some have responded to these issues by constructing multi-factor structures for the PHQ-9 , while others have even removed items from the scale to augment model fit .",
+    "In practice, our results effectively undermine the usage of the PHQ-9’s sum score to index depressive symptom severity; although preliminary analyses supported a unidimensional structure (cf. the scree plot), the severe model misfit observed in this study indicates that the sum score may not be a valid indicator of depression status (see also )."
+   ]
+  },
+  {
+   "at": "b116",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Our results also fail to both establish temporal measurement invariance and cross-sectional measurement invariance across different treatment groups.",
+    "Specifically, our findings indicate that the PHQ-9 does not exhibit strong measurement consistency across repeated administrations in treatment, raising concerns about its comparability across time points.",
+    "This suggests that observed changes in PHQ-9 scores over treatment weeks may, at least partly, reflect shifts in how participants engage with the scale rather than true changes in depressive symptomatology.",
+    "Furthermore, the failure to establish measurement invariance across participants in different treatment groups strongly indicates that not all respondents use the PHQ-9 in the same manner.",
+    "These results, in turn, question the validity of comparing different individuals on the PHQ-9 (see also ).",
+    "Given that between treatment group measurement invariance was explored for the pre-treatment screening data, these findings cannot be explained away by potential differences in the treatment interventions.",
+    "Taken together, our results raise questions about the validity of using the PHQ-9 to index depressive symptom severity and to monitor treatment outcomes over time.",
+    "In practice, these results indicate that observed changes in PHQ-9 sum scores over time and across groups do not necessarily translate to a clinically significant change in depression status."
+   ]
+  },
+  {
+   "at": "b117",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Our suboptimal model fit for the single-factor PHQ-9 model mirror some of the problems evident in previous studies.",
+    "For instance, Stochl and colleagues found a multidimensional structure in a large clinical sample but argued that the factors correlated strongly to a general factor which in turn justified the use of the total score .",
+    "Similarly, to obtain a single-factor structure, Forsström and colleagues removed item 2 (“ Feeling down, depressed, or hopeless?",
+    "“) from their analysis of the PHQ-9 .",
+    "Additionally, they collapsed the middle response options for item 9 (“ Thoughts that you would be better off dead, or thoughts of hurting yourself in some way ?“) to augment their model-fit.",
+    "This data-driven approach is questionable considering that by removing item 2, the PHQ-9 no longer inquires about depressed mood which is one of two core symptoms necessary to make a MDD diagnosis.",
+    "However, in the absence of a unified theory-driven model for depression, it is understandable that researchers aiming to validate self-report measures of depression allow themselves a few degrees of freedom.",
+    "This succinctly highlights the importance of theory-driven models and suggests that we may need to go back to the drawing board and develop a new measure for depression by starting at the individual patient level.",
+    "To do so, qualitative interviews with patients that have a confirmed diagnosis of depression should be conducted to clarify the nature of depression, its breath, and depth .",
+    "One of the problems with current measures of depression is their omission of this first crucial step in scale development."
+   ]
+  },
+  {
+   "at": "b118",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Our results suggest that participants matched on all variables (via randomization) except for their treatment group allocation do not use the PHQ-9 similarly enough to make meaningful inter-individual comparisons on the total score.",
+    "These findings quantitively mirror the claims made by respondents in qualitative studies, which indicate that comprehension of the items in insufficient, unclarity remains about the response options and how to use them, and difficulties with adhering to the two-week reference timeframe ."
+   ]
+  },
+  {
+   "at": "b119",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "This study has limitations, chiefly pertaining to missing data.",
+    "Data loss is to be expected in clinical trials and increasingly more data was missing with each successive treatment week.",
+    "However, the balancing act of appropriate data coverage and sufficient amount of measurement instances to garner convincing support in favor (or not) of temporal measurement invariance resulted in an average missing data frequency of 36.8%.",
+    "Other limitations include an overrepresentation of female participants in contrast to males, and the exclusion of severe cases (e.g., participants with high suicidality).",
+    "As such, the results should be interpreted with these limitations in mind.",
+    "The study also has significant strengths, most notably a large sample size at pre-treatment screening to evaluate the baseline single-factor model for the PHQ-9.",
+    "Additionally, this study is the first to our knowledge to use the dynamic fit index (DFI) framework to evaluate the PHQ-9 model fit.",
+    "Empirically deriving sample-dependent thresholds via the DFI framework to evaluate the severity of model misspecification is more rigorous and empirically grounded than benchmarking model fit misspecification on outdated sample-insensitive (but commonly used) norms , similar to how internal reliability estimates (e.g., Cronbach’s alpha) are sample-dependent."
+   ]
+  },
+  {
+   "at": "b120",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Future studies should critically ponder whether the use of the PHQ-9 is still justifiable.",
+    "Our results unequivocally do not support its use, and we are not the first ones to raise this issue .",
+    "It may be time to develop a new approach to measuring depression.",
+    "Qualitative interviews with patients who have lived experience and confirmed diagnoses could help clarify depression’s nature, breadth, and depth .",
+    "Given that treatment outcomes have remained unchanged for 25 years , a shift in how to conceptualize of depression is worth considering.",
+    "For instance, a review of seven common depression measures identified 52 distinct symptoms, with even the most comprehensive scale capturing only 60% of these symptoms .",
+    "Furthermore, different depression measures typically correlate with each other at only around 0.5 (often much lower), suggesting that these scales may be measuring distinct forms of depression ."
+   ]
+  },
+  {
+   "at": "b121",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Even more problematic, some studies have used multiple measures to assess depression severity, where the choice of the primary outcome measure seems driven less by theory and more by researcher flexibility in outcome selection (for example, see ).",
+    "This poses a significant problem, as crucial decisions such as whether someone receives an MDD diagnosis and treatment, qualifies for a clinical trial, or is considered in remission often depend on which measurement instrument is used .",
+    "Finally, as we note in the introduction, the involvement of vested interests (e.g., the documented origins of the PHQ-9 with Pfizer’s involvement ) underscore the need for greater transparency and independent evaluation of assessment tools, especially those widely adopted in clinical practice.",
+    "In short, maintaining the status quo in the assessment of depression risks two outcomes: at best, our theoretical understanding and treatment advances will continue to stagnate; at worst, we harm patients through inaccurate measurements, inappropriate diagnoses, and treatments with potential adverse effects."
+   ]
+  },
+  {
+   "at": "b122",
+   "path": "Declarations",
+   "kind": "p",
+   "s": [
+    "All authors have approved the final version of the manuscript and agree to be accountable for all aspects of the work."
+   ]
+  },
+  {
+   "at": "b123",
+   "path": "Declarations > Open Science",
+   "kind": "p",
+   "s": [
+    "The data that support the findings of this study are available from the corresponding author, JIH, upon reasonable request."
+   ]
+  },
+  {
+   "at": "b124",
+   "path": "Declarations > Clinical Trial Registration",
+   "kind": "p",
+   "s": [
+    "NCT05016843."
+   ]
+  }
+ ]
+}
