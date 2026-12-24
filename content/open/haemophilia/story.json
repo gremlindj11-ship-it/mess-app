@@ -1,0 +1,169 @@
+{
+  "trim": true,
+  "topic": "Haemophilia",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the types, inheritance, joint bleeds, severity, the APTT and factor assay, factor replacement, prophylaxis, other medicines, emergencies, medicines to avoid, inhibitors and joint damage.",
+  "not_covered": "The gaps list factor level cut-offs, dosing, gene therapy and care during labour.",
+  "idea": "Haemophilia is an X-linked lack of factor VIII or factor IX; bleeds go mainly into joints, so replace the factor early, before damage builds up.",
+  "idea_rows": [
+    3,
+    19
+  ],
+  "steps": [
+    {
+      "h": "A missing clotting factor",
+      "bridge": "Haemophilia is caused by a lack of clotting factor, a protein that helps blood to clot.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Haemophilia A is a lack of factor VIII and haemophilia B a lack of factor IX; both are X-linked."
+        },
+        {
+          "row": 4,
+          "short": "It is usually inherited, and men with the altered gene will have symptoms."
+        },
+        {
+          "row": 5,
+          "short": "Women who carry the gene can have symptoms, but less commonly and less severely."
+        }
+      ]
+    },
+    {
+      "h": "Bleeding into joints",
+      "bridge": "Symptoms of haemophilia usually begin in early childhood.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Look for prolonged bleeding after injury, surgery or tooth removal, easy bruising, and painful, stiff, swollen joints."
+        },
+        {
+          "row": 8,
+          "short": "Joint bleeds mostly affect the knees, ankles and elbows."
+        },
+        {
+          "row": 9,
+          "short": "The less clotting factor there is, the more severe the disease."
+        },
+        {
+          "row": 27,
+          "short": "Von Willebrand disease can cause similar symptoms."
+        }
+      ]
+    },
+    {
+      "h": "Confirming the diagnosis",
+      "bridge": "Haemophilia is diagnosed with blood tests.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 10,
+          "short": "The activated partial thromboplastin time (APTT) is significantly prolonged."
+        },
+        {
+          "row": 11,
+          "short": "A blood test measures the amount of clotting factor."
+        },
+        {
+          "row": 12,
+          "short": "Anyone diagnosed is referred to their local haemophilia centre."
+        }
+      ]
+    },
+    {
+      "h": "Replacing the factor",
+      "bridge": "Haemophilia is usually treated with injections that replace the missing clotting factor.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Prophylaxis can significantly reduce the risk of joint disease, which is more common in severe haemophilia."
+        },
+        {
+          "row": 15,
+          "short": "Mild or moderate disease usually needs treatment only once bleeding starts, but may need it before surgery or dental work."
+        },
+        {
+          "row": 30,
+          "short": "In haemophilia A, emicizumab replaces the function of factor VIII, desmopressin helps in mild disease, and tranexamic acid helps clotting in dental surgery."
+        },
+        {
+          "row": 19,
+          "short": "Treat bleeds, including those into joints or muscles, as soon as possible."
+        }
+      ]
+    },
+    {
+      "h": "Bleeding emergencies",
+      "bridge": "Some bleeds in haemophilia need emergency hospital care.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Go for a head or other serious injury, blood in stool, vomit or sputum, or a sudden bad headache with confusion or vomiting."
+        },
+        {
+          "row": 21,
+          "short": "If possible, treat the bleeding with the usual medicines before going to the emergency department."
+        }
+      ]
+    },
+    {
+      "h": "Living with haemophilia",
+      "bridge": "With treatment, people with haemophilia usually have a normal life expectancy.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Recurrent joint bleeds inflame the synovium and progressively damage the joint."
+        },
+        {
+          "row": 23,
+          "short": "Complications include joint damage, compartment syndrome and serious bleeding, especially after surgery or injury."
+        },
+        {
+          "row": 25,
+          "short": "Some people develop antibodies called inhibitors, which make clotting factor less effective."
+        },
+        {
+          "row": 22,
+          "short": "Aspirin, ibuprofen and other NSAIDs should not be taken."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Haemophilia",
+          "url": "https://www.nhs.uk/conditions/haemophilia/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Haemophilia A is a lack of factor VIII; haemophilia B is a lack of factor IX.",
+    "In haemophilia, treat a bleed with clotting factor as soon as possible.",
+    "People with haemophilia should not take aspirin, ibuprofen or other NSAIDs."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Factor level cut-offs for mild, moderate and severe disease"
+    },
+    {
+      "t": "Clotting factor doses"
+    },
+    {
+      "t": "Gene therapy"
+    },
+    {
+      "t": "Care during labour and delivery"
+    }
+  ]
+}

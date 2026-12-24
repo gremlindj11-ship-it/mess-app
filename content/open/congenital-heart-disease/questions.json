@@ -1,0 +1,282 @@
+{
+ "topic": "Congenital heart disease",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "chd-sba-duct",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Keep blood flowing, then repair",
+   "stem": "A 2-day-old boy, well at birth, is now pale, mottled and breathing fast. His femoral pulses cannot be felt. Blood pressure is low and a blood gas shows metabolic acidosis. Echocardiography shows a severe coarctation of the aorta and a closing ductus arteriosus.",
+   "task": "Which treatment should be started first?",
+   "options": [
+    {
+     "t": "Prostaglandin E1 infusion",
+     "role": "key",
+     "rows": [
+      23,
+      5
+     ]
+    },
+    {
+     "t": "Balloon atrial septostomy",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      5
+     ],
+     "why": "This improves mixing in transposition of the great arteries; his problem is loss of flow through the duct."
+    },
+    {
+     "t": "Oral digoxin and diuretics",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      23
+     ],
+     "why": "These may be used in congenital heart disease, but they do not keep the duct open."
+    },
+    {
+     "t": "Elective repair in infancy",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "This is the usual plan for many with tetralogy of Fallot; he is in shock and needs duct flow restored now."
+    },
+    {
+     "t": "Oral ACE inhibitor treatment",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      23
+     ],
+     "why": "This may help blood flow in some patients, but does not keep the duct open."
+    }
+   ],
+   "idea": "Most patients with duct-dependent congenital heart disease rely on a prostaglandin E1 infusion to keep the ductus arteriosus open."
+  },
+  {
+   "id": "chd-sba-nipe",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Finding and confirming it",
+   "stem": "A midwife examines a 20-hour-old girl. She is feeding well and is pink, with normal heart sounds and no murmur. Both femoral pulses are very difficult to feel, although the brachial pulses are strong.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Escalate urgently to a paediatric or neonatal consultant",
+     "role": "key",
+     "rows": [
+      21,
+      11
+     ]
+    },
+    {
+     "t": "Reassure the parents, because she has no murmur",
+     "role": "do not",
+     "rows": [
+      17,
+      11
+     ],
+     "why": "Critical disease does not always present with a murmur, and weak femoral pulses may suggest coarctation."
+    },
+    {
+     "t": "Continue routine care until the next infant examination",
+     "role": "do not",
+     "rows": [
+      21,
+      5
+     ],
+     "why": "A suspected major or critical heart condition needs urgent escalation; she may deteriorate as the duct closes."
+    },
+    {
+     "t": "Ask the family GP to arrange an outpatient echocardiogram",
+     "role": "do not",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "Echocardiography will be needed, but the review must be urgent and in hospital."
+    },
+    {
+     "t": "Rely on the normal pregnancy scan and discharge her home",
+     "role": "do not",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "The screening scan in pregnancy cannot find all conditions."
+    }
+   ],
+   "idea": "A suspected major or critical heart condition on the newborn examination should be urgently escalated to a paediatric or neonatal consultant."
+  },
+  {
+   "id": "chd-sba-tga",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Keep blood flowing, then repair",
+   "stem": "A term baby is deeply cyanosed soon after birth. Echocardiography confirms transposition of the great arteries with a very small opening between the atria. The ductus arteriosus is open on a prostaglandin infusion, but severe hypoxaemia continues.",
+   "task": "Which procedure is most likely to be needed now?",
+   "options": [
+    {
+     "t": "Balloon atrial septostomy",
+     "role": "key",
+     "rows": [
+      25,
+      9
+     ]
+    },
+    {
+     "t": "Surgical repair of the aortic arch",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      25
+     ],
+     "why": "Surgery is the first choice for coarctation, which narrows the aorta; the problem here is poor mixing."
+    },
+    {
+     "t": "Elective repair later in infancy",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "This is usual for many patients with tetralogy of Fallot; this baby has severe hypoxaemia now."
+    },
+    {
+     "t": "Diagnostic angiography alone",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      25
+     ],
+     "why": "This can study blood flow, but the diagnosis is made and mixing needs to improve."
+    },
+    {
+     "t": "Anti-arrhythmic treatment",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      25
+     ],
+     "why": "This controls an irregular heartbeat and does not improve mixing between the atria."
+    }
+   ],
+   "idea": "In transposition with a restrictive atrial communication, a balloon atrial septostomy is often required to improve mixing."
+  },
+  {
+   "id": "chd-sba-murmur",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Signs in a newborn",
+   "stem": "A 16-hour-old boy born at term is feeding well. He has a short, soft systolic murmur at the left sternal border. There are no added sounds. His colour, breathing, femoral pulses and oxygen saturation are normal.",
+   "task": "What is the most likely explanation for the murmur?",
+   "options": [
+    {
+     "t": "Benign murmur",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Coarctation of the aorta",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      10
+     ],
+     "why": "Weak or absent femoral pulses would be expected to raise this suspicion; his are normal."
+    },
+    {
+     "t": "Tetralogy of Fallot",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      19
+     ],
+     "why": "This is a cyanotic defect, and significant murmurs are usually loud and harsh."
+    },
+    {
+     "t": "Transposition of the great arteries",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      18
+     ],
+     "why": "Poor mixing causes low oxygen levels; his saturation is normal."
+    },
+    {
+     "t": "Hypoplastic left heart syndrome",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      16
+     ],
+     "why": "Systemic blood flow depends on the duct, and other abnormal signs would be expected."
+    }
+   ],
+   "idea": "Benign murmurs in newborns are typically short, soft, systolic and at the left sternal border, with no added sounds or other abnormalities."
+  },
+  {
+   "id": "chd-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Defects to know",
+   "stem": "A baby with tetralogy of Fallot and severe right ventricular outflow obstruction was only mildly blue at birth. At 30 hours of age, she becomes profoundly cyanosed. Her breathing is unlaboured and her chest X-ray shows reduced lung markings.",
+   "task": "Which change best explains her deterioration?",
+   "options": [
+    {
+     "t": "Closure of the ductus arteriosus",
+     "role": "key",
+     "rows": [
+      5,
+      8,
+      4
+     ]
+    },
+    {
+     "t": "Fall in pulmonary vascular resistance",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      5
+     ],
+     "why": "This normal change at birth helps blood flow to the lungs rather than reducing it."
+    },
+    {
+     "t": "Rise in left atrial pressure",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      8
+     ],
+     "why": "Obstructed pulmonary venous return is a problem in hypoplastic left heart syndrome, not tetralogy."
+    },
+    {
+     "t": "Narrowing of the aortic isthmus",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      8
+     ],
+     "why": "Coarctation commonly presents with heart failure; her problem is blood flow to the lungs."
+    },
+    {
+     "t": "Mixing of blood between the atria",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      8
+     ],
+     "why": "Mixing is what keeps babies with transposition alive; it does not explain a sudden loss of lung blood flow."
+    }
+   ],
+   "idea": "In duct-dependent disease, closure of the ductus arteriosus may cause poor pulmonary circulation and profound cyanosis."
+  }
+ ]
+}

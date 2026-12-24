@@ -1,0 +1,87 @@
+{
+ "topic": "Myocarditis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "cards": [
+  {
+   "id": "my-cause",
+   "kind": "recall",
+   "front": "What is the most frequent cause of myocarditis?",
+   "back": "Common viral infections.",
+   "rows": [
+    3
+   ],
+   "story_step": "What inflames the heart"
+  },
+  {
+   "id": "my-drug",
+   "kind": "recall",
+   "front": "Which class of cancer drug can trigger myocarditis?",
+   "back": "Immune checkpoint inhibitors.",
+   "rows": [
+    4
+   ],
+   "story_step": "What inflames the heart"
+  },
+  {
+   "id": "my-cmr",
+   "kind": "recall",
+   "front": "Which test is the cornerstone of non-invasive diagnosis in myocarditis?",
+   "back": "Cardiac MRI.",
+   "rows": [
+    15
+   ],
+   "story_step": "Tests"
+  },
+  {
+   "id": "my-echo",
+   "kind": "trap",
+   "front": "What does a normal echocardiogram mean in suspected myocarditis?",
+   "back": "Myocarditis is still possible: it is not excluded.",
+   "rows": [
+    14
+   ],
+   "story_step": "Tests"
+  },
+  {
+   "id": "my-rest",
+   "kind": "why",
+   "front": "Why is exercise restricted in active myocarditis?",
+   "back": "In experimental models it amplifies viral replication, myocardial injury and arrhythmic risk.",
+   "rows": [
+    21
+   ],
+   "story_step": "Treatment"
+  },
+  {
+   "id": "my-nsaid",
+   "kind": "trap",
+   "front": "When should NSAIDs be avoided in myocarditis?",
+   "back": "With significant myocardial involvement or ventricular dysfunction.",
+   "rows": [
+    25
+   ],
+   "story_step": "Traps and later harm"
+  },
+  {
+   "id": "my-bb",
+   "kind": "trap",
+   "front": "Why should beta-blockers not be introduced in decompensated myocarditis?",
+   "back": "They risk haemodynamic deterioration.",
+   "rows": [
+    24
+   ],
+   "story_step": "Traps and later harm"
+  },
+  {
+   "id": "my-dcm",
+   "kind": "recall",
+   "front": "Which cardiomyopathy may follow persistent myocarditis?",
+   "back": "Dilated cardiomyopathy.",
+   "rows": [
+    28
+   ],
+   "story_step": "Traps and later harm"
+  }
+ ]
+}

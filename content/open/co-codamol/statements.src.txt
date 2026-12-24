@@ -1,0 +1,28 @@
+# Co-codamol: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-co-codamol-about, mhra-codeine-children, nhs-co-codamol-side-effects, nhs-co-codamol-who, nhs-co-codamol-interactions, mhra-benzo-opioid, nhs-co-codamol-how, pmc12149667.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | mechanism | always | core | nhs-co-codamol-about | b1 | Co-codamol | combines | two painkillers in one medicine, paracetamol and codeine.
+4 | indications | may | core | nhs-co-codamol-about | b2+b3 | Co-codamol | is used for | aches and pains, such as period pain, muscle pain and toothache, when everyday painkillers such as ibuprofen, aspirin or paracetamol on its own have not worked.
+2 | mechanism | always | core | mhra-codeine-children | b3.s1 | Codeine | is converted to | morphine in the liver by the enzyme CYP2D6.
+2 | mechanism | always | core | mhra-codeine-children | b4.s1 | Poor metabolisers | convert | very little codeine into morphine, so they have little or no pain relief.
+5 | side effects | most | core | nhs-co-codamol-about | b8 | The most common side effects of co-codamol | are | constipation, nausea and sleepiness.
+6p | side effects | rarely | core | nhs-co-codamol-side-effects | b19.s1+b20+b21+b22+b23+b24+b25+b26.h+b26+b27 | Serious side effects of co-codamol | are rare but include | difficult or shallow breathing and seizures, which need 999 or A&E, and skin rash, difficulty passing urine, changes in eyesight, muscle stiffness and symptoms of low blood pressure, which need a call to a doctor or 111.
+7p | management | may | core | nhs-co-codamol-side-effects | b3.s2+b4+b5 | Constipation from co-codamol | may be helped by | more fibre and fluid in the diet, and gentle exercise.
+8 | cautions | should | core | nhs-co-codamol-who | b3+b4+b5+b6+b7+b8+b10 | People with lung or breathing problems, a head injury, adrenal gland problems, seizures, regular drinking above the recommended maximum or liver problems | should tell | their doctor before starting co-codamol.
+8p | cautions | may | core | nhs-co-codamol-who | b10 | People with liver problems | may need | a lower dose of co-codamol.
+9p | cautions | do not | core | mhra-codeine-children | b19 | Codeine | is contraindicated in | all children who have their tonsils or adenoids removed for obstructive sleep apnoea.
+9p | cautions | should | core | mhra-codeine-children | b25 | Codeine | should not be used by | breastfeeding mothers, because it can pass into breast milk and may harm the baby.
+10,15 | interactions | do not | core | nhs-co-codamol-interactions | b10 | Co-codamol | should not be taken with | paracetamol or other medicines containing it, unless a doctor advises this, because of the risk of paracetamol overdose.
+10,15 | interactions | may | core | nhs-co-codamol-interactions | b11+b12 | Some migraine, cough and cold remedies | contain | paracetamol, so labels should be checked before they are taken with co-codamol.
+11p | interactions | always | core | nhs-co-codamol-interactions | b9 | Co-codamol | can safely be taken with | ibuprofen and aspirin.
+11p | interactions | may | core | nhs-co-codamol-interactions | b1+b2+b3+b4+b5+b6+b7+b8 | Medicines that may affect co-codamol, or be affected by it, | include | benzodiazepines and other sleeping pills, some antidepressants, anti-sickness medicines, warfarin, rifampicin, ciprofloxacin and epilepsy medicines.
+11p | interactions | always | core | mhra-benzo-opioid | b1 | Benzodiazepines and opioids | have additive effects on | the central nervous system when used together, increasing the risks of sedation, respiratory depression, coma and death.
+12p | complications | may | core | nhs-co-codamol-how | b8 | Too much co-codamol | can be | very dangerous, because its paracetamol can damage the liver.
+12p,16 | management | must | core | nhs-co-codamol-how | b19+b21+b22 | Anyone who takes more than the recommended dose of co-codamol | needs | urgent advice, even if they feel well.
+3 | mechanism | always | core | pmc12149667 | b5.s5 | In paracetamol (acetaminophen) overdose, too much of its toxic metabolite, NAPQI, | overwhelms | the liver's glutathione, which leads to oxidative stress, mitochondrial injury and liver cell necrosis.
+16p | clinical features | usually | core | pmc12149667 | b6.s2-s3 | In the first stage of paracetamol (acetaminophen) liver toxicity, | there are | nonspecific symptoms like a viral illness, such as malaise, nausea and vomiting, usually with normal AST and ALT.
+13p | side effects | may | core | nhs-co-codamol-side-effects | b44+b46.s1 | With long-term use of co-codamol, people | may become | tolerant to its codeine, needing higher doses to control pain, and addiction is possible.
+14 | side effects | sometimes | core | nhs-co-codamol-side-effects | b45 | Some people taking co-codamol long term | become | more sensitive to pain (hyperalgesia), which is managed by reducing the dose gradually.
+13p | management | should | core | nhs-co-codamol-how | b17 | People who have taken co-codamol for more than a few weeks | should not stop | it without speaking to their doctor first.
+11p | interactions | do not | core | nhs-co-codamol-interactions | b9+b10 | Co-codamol | can be taken with | ibuprofen and aspirin, but not with paracetamol or other medicines that contain paracetamol unless a doctor advises it.

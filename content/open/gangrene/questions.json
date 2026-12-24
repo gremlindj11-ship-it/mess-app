@@ -1,0 +1,269 @@
+{
+ "topic": "Gangrene",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "gang-sba-gas",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Gas gangrene",
+   "stem": "A 31-year-old farm worker cut his calf on machinery two days ago. He now has severe pain in the whole calf, although the wound edge looks only slightly red. The skin around it is turning bronze and crackles when pressed. Temperature is 38.4 °C, pulse 128 and blood pressure 96/54.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Gas gangrene",
+     "role": "key",
+     "rows": [
+      14,
+      15,
+      13
+     ]
+    },
+    {
+     "t": "Cellulitis",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This spreads in the skin and does not typically involve muscle pain."
+    },
+    {
+     "t": "Chronic limb-threatening ischaemia",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This is advanced arterial disease with rest pain, ulcers or gangrene, not a wound infection."
+    },
+    {
+     "t": "Fournier's gangrene",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This affects the genitals or perineum."
+    },
+    {
+     "t": "Calf haematoma",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      13
+     ],
+     "why": "This can hurt after an injury, but would not explain gas in the tissue with bronze skin."
+    }
+   ],
+   "idea": "Pain out of proportion, bronze skin and crackling after a wound point to gas gangrene."
+  },
+  {
+   "id": "gang-sba-next",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 52-year-old woman has a contaminated thigh wound with severe muscle pain, purple skin and crepitus. Blood cultures have been taken and fluids started. The surgeon suspects gas gangrene. An MRI scan could be done in four hours.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Antibiotics and urgent surgical debridement",
+     "role": "key",
+     "rows": [
+      20,
+      23
+     ]
+    },
+    {
+     "t": "Antibiotics and debridement after the MRI",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Imaging should not delay antibiotics and removal of dead tissue."
+    },
+    {
+     "t": "Antibiotics and review again tomorrow",
+     "role": "do not",
+     "rows": [
+      20,
+      29
+     ],
+     "why": "Antibiotics alone leave dead tissue behind, and shock and organ failure may follow."
+    },
+    {
+     "t": "Angiography and vascular bypass surgery",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      3
+     ],
+     "why": "This would suit gangrene from a blocked artery, and hers follows an infected wound."
+    },
+    {
+     "t": "Skin biopsy and wait for the result",
+     "role": "do not",
+     "rows": [
+      18,
+      20
+     ],
+     "why": "A biopsy can look for infection, but waiting for it would delay treatment."
+    }
+   ],
+   "idea": "In gas gangrene, extensive tests should not delay antibiotics and surgical debridement."
+  },
+  {
+   "id": "gang-sba-four",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Fournier's gangrene",
+   "stem": "A 61-year-old man with type 2 diabetes takes metformin, empagliflozin, amlodipine and atorvastatin. He has had severe pain and swelling of the scrotum and perineum for a day, with fever. The skin is dusky and very tender. Antibiotics are given and surgeons are called.",
+   "task": "Which of his medicines has been linked to this condition and must be stopped now?",
+   "options": [
+    {
+     "t": "The SGLT2 inhibitor",
+     "role": "key",
+     "rows": [
+      17,
+      16
+     ]
+    },
+    {
+     "t": "The biguanide",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Metformin may need review in any severe illness, but the link with Fournier's gangrene is with SGLT2 inhibitors."
+    },
+    {
+     "t": "The calcium channel blocker",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Amlodipine lowers blood pressure and has no such link here."
+    },
+    {
+     "t": "The statin",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Atorvastatin lowers cholesterol and has no such link here."
+    },
+    {
+     "t": "None of them",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "The SGLT2 inhibitor must be stopped when Fournier's gangrene is suspected."
+    }
+   ],
+   "idea": "When Fournier's gangrene is suspected, the SGLT2 inhibitor is stopped and urgent treatment is started."
+  },
+  {
+   "id": "gang-sba-toe",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 73-year-old man who smokes has had pain in his left foot at night for a month. His little toe is now black, dry and numb. The foot is cold with no palpable pulses. He is well, with no fever, and has reached the emergency department.",
+   "task": "Alongside pain relief, what should he be considered for to save the foot?",
+   "options": [
+    {
+     "t": "Treatment to restore blood flow",
+     "role": "key",
+     "rows": [
+      24,
+      10
+     ]
+    },
+    {
+     "t": "Compression bandages to reduce swelling",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "Compression would reduce blood flow further in a leg with severe arterial disease."
+    },
+    {
+     "t": "Hyperbaric oxygen instead of surgery",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This may be used to help healing, but it does not open the blocked artery."
+    },
+    {
+     "t": "Supervised exercise for some months",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      9
+     ],
+     "why": "This is for intermittent claudication, not for a threatened limb."
+    },
+    {
+     "t": "Antibiotics as the only treatment",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      3
+     ],
+     "why": "These treat any infection, but his toe has died because its blood supply is blocked."
+    }
+   ],
+   "idea": "Everyone with chronic limb-threatening ischaemia should be considered for treatment to restore blood flow."
+  },
+  {
+   "id": "gang-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Two ways tissue dies",
+   "stem": "A 67-year-old woman with long-standing diabetes and peripheral arterial disease develops a black toe. There has been no injury and there is no sign of infection. Her daughter asks why the toe has died.",
+   "task": "What is the most likely reason?",
+   "options": [
+    {
+     "t": "Severely reduced blood flow to the toe",
+     "role": "key",
+     "rows": [
+      10,
+      3
+     ]
+    },
+    {
+     "t": "Toxins from bacteria deep in the muscle",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This is how gas gangrene kills tissue, and she has no sign of infection."
+    },
+    {
+     "t": "Direct damage to the skin by glucose",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "High blood sugar raises the risk, but the tissue dies because the blood supply fails."
+    },
+    {
+     "t": "Gas forming within the tissues",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This happens in gas gangrene, which follows infection."
+    },
+    {
+     "t": "Spread of infection along the fascia",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This is necrotising fasciitis, and she has no sign of infection."
+    }
+   ],
+   "idea": "In severe peripheral arterial disease, very low blood flow leads to tissue death, mainly in the toes and forefoot."
+  }
+ ]
+}

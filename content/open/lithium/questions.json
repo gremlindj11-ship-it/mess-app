@@ -1,0 +1,220 @@
+{
+ "topic": "Lithium",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "lit-sba-nsaid",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What raises the level",
+   "stem": "A 57-year-old woman has taken lithium for bipolar disorder for eight years, with stable levels. She has painful osteoarthritis of the knee and paracetamol has not helped. Kidney function is normal.",
+   "task": "Which new medicine is most likely to raise her lithium level?",
+   "options": [
+    {
+     "t": "Naproxen, an NSAID",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Aspirin",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Aspirin does not reduce lithium clearance in the way NSAIDs do."
+    },
+    {
+     "t": "Levothyroxine",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      14
+     ],
+     "why": "This treats lithium-related hypothyroidism; it does not reduce lithium clearance."
+    },
+    {
+     "t": "Furosemide",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "Loop diuretics have a lesser effect on lithium clearance."
+    },
+    {
+     "t": "Oral salt tablets",
+     "role": "do not",
+     "rows": [
+      24,
+      16
+     ],
+     "why": "A low sodium intake, not extra salt, makes the kidney hold on to lithium."
+    }
+   ],
+   "idea": "NSAIDs decrease lithium clearance and can lead to toxicity."
+  },
+  {
+   "id": "lit-sba-toxic",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Toxicity",
+   "stem": "A 68-year-old man who takes lithium has had gastroenteritis for four days. He is now drowsy, with a coarse tremor, nystagmus, slurred speech and unsteady gait. He has had one seizure. His lithium level is very high and he has an acute kidney injury.",
+   "task": "Which treatment lowers his lithium level most quickly?",
+   "options": [
+    {
+     "t": "Haemodialysis",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Oral fluids at home",
+     "role": "do not",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "Fluids are part of care, but this is severe poisoning that needs faster removal in hospital."
+    },
+    {
+     "t": "A thiazide diuretic",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "This reduces lithium clearance and would raise the level."
+    },
+    {
+     "t": "A lower lithium dose",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "Lithium should be stopped, not reduced."
+    },
+    {
+     "t": "An ACE inhibitor",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "This reduces lithium clearance and would raise the level."
+    }
+   ],
+   "idea": "In severe lithium poisoning with a high level, haemodialysis is very effective at lowering the level."
+  },
+  {
+   "id": "lit-sba-calcium",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Kidney, thyroid and calcium",
+   "stem": "A 61-year-old woman has taken lithium for 18 years. She has constipation, low mood and tiredness. Adjusted calcium is 2.84 mmol/L, phosphate is low and parathyroid hormone is raised. Thyroid function and lithium level are within range.",
+   "task": "What best explains her blood results?",
+   "options": [
+    {
+     "t": "Lithium-induced hyperparathyroidism",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Lithium-induced hypothyroidism",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      8
+     ],
+     "why": "This is common, but her thyroid function is normal and it does not raise parathyroid hormone."
+    },
+    {
+     "t": "Lithium-induced diabetes insipidus",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "This causes polyuria and thirst; it does not raise parathyroid hormone."
+    },
+    {
+     "t": "Lithium intoxication",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      8
+     ],
+     "why": "This causes vomiting and cerebellar signs, and her level is within range."
+    },
+    {
+     "t": "Relapse of bipolar depression",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      8
+     ],
+     "why": "This could explain low mood, but not a raised calcium with raised parathyroid hormone."
+    }
+   ],
+   "idea": "Lithium can increase calcium reabsorption and stimulate parathyroid hormone, which causes primary hyperparathyroidism."
+  },
+  {
+   "id": "lit-sba-monitor",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 35-year-old woman with bipolar disorder has been stable on lithium for five years. She feels well. At review her serum lithium level is in range. She asks which other blood tests she needs because of the lithium.",
+   "task": "Which tests should she have regularly?",
+   "options": [
+    {
+     "t": "Kidney function, electrolytes and thyroid function",
+     "role": "key",
+     "rows": [
+      22,
+      23
+     ]
+    },
+    {
+     "t": "Liver function, amylase and clotting",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      7
+     ],
+     "why": "Lithium mainly affects the kidneys, thyroid and calcium."
+    },
+    {
+     "t": "Full blood count, ferritin and folate",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      7
+     ],
+     "why": "Lithium mainly affects the kidneys, thyroid and calcium."
+    },
+    {
+     "t": "Cortisol, prolactin and testosterone",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      7
+     ],
+     "why": "Addison's disease is a reason for care before starting; routine tests are for kidney and thyroid function."
+    },
+    {
+     "t": "No others while the lithium level is in range",
+     "role": "do not",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "The level alone does not detect kidney or thyroid problems."
+    }
+   ],
+   "idea": "In long-term lithium treatment, urea, electrolytes, creatinine and thyroid function should be monitored regularly."
+  }
+ ]
+}

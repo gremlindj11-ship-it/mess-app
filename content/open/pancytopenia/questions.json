@@ -1,0 +1,282 @@
+{
+ "topic": "Pancytopenia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "pancyt-sba-fever",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Keeping the patient safe",
+   "stem": "A 24-year-old man is being investigated for pancytopenia. While waiting for his bone marrow result he develops rigors. His temperature is 38.8°C, pulse 112/min and blood pressure 104/62 mmHg. His neutrophil count is 0.2 × 10⁹/L. There is no obvious source of infection. Blood cultures have been taken.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Give broad-spectrum antibiotics now",
+     "role": "key",
+     "rows": [
+      22,
+      23
+     ]
+    },
+    {
+     "t": "Wait for the culture results",
+     "role": "do not",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "Cultures are taken first, but antibiotics must follow quickly rather than wait for results."
+    },
+    {
+     "t": "Give high-dose prednisolone",
+     "role": "do not",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "Steroids do not restore blood cell production and can increase the risk of infection."
+    },
+    {
+     "t": "Start anti-lymphocyte serum",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      22
+     ],
+     "why": "This treats confirmed aplastic anaemia; he has no diagnosis yet and has a febrile illness to treat first."
+    },
+    {
+     "t": "Transfuse red cells",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      22
+     ],
+     "why": "This relieves symptoms of anaemia; it does not treat a febrile neutropenic patient."
+    }
+   ],
+   "idea": "Patients with febrile neutropenia need rapid empirical broad-spectrum antibiotics once cultures have been taken."
+  },
+  {
+   "id": "pancyt-sba-aplastic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 20-year-old woman has had six weeks of tiredness, nosebleeds and bruising. She takes no medicines. She has no lymphadenopathy or splenomegaly. Haemoglobin is 71 g/L, neutrophils 0.4 × 10⁹/L, platelets 12 × 10⁹/L and reticulocytes low. Bone marrow biopsy is markedly hypocellular, with few megakaryocytes and no fibrosis, dysplasia or increase in blasts.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Aplastic anaemia",
+     "role": "key",
+     "rows": [
+      14,
+      19
+     ]
+    },
+    {
+     "t": "Acute myeloid leukaemia",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      14
+     ],
+     "why": "It can also cause marrow failure, but the marrow would show extra blasts."
+    },
+    {
+     "t": "Myelodysplastic syndrome",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      14
+     ],
+     "why": "Dysplasia with small or aberrant megakaryocytes would be expected."
+    },
+    {
+     "t": "Megaloblastic anaemia",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      7
+     ],
+     "why": "The marrow in macrocytic anaemia is hypercellular or normocellular."
+    },
+    {
+     "t": "Hypersplenism",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      4
+     ],
+     "why": "Cells are lost in the periphery, so the marrow is not empty, and she has no enlarged spleen."
+    }
+   ],
+   "idea": "Aplastic anaemia is low blood counts with a hypocellular marrow, without major dysplasia, extra blasts or fibrosis."
+  },
+  {
+   "id": "pancyt-sba-mtx",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Common causes",
+   "stem": "A 72-year-old woman with rheumatoid arthritis takes weekly methotrexate and folic acid. Two weeks after a course of treatment for a urinary infection she has mouth ulcers and bruising. Haemoglobin is 82 g/L, neutrophils 0.7 × 10⁹/L and platelets 31 × 10⁹/L. Her creatinine is slightly raised.",
+   "task": "Which medicine is most likely to have triggered this?",
+   "options": [
+    {
+     "t": "Trimethoprim",
+     "role": "key",
+     "rows": [
+      12,
+      11
+     ]
+    },
+    {
+     "t": "Ciclosporin",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      12
+     ],
+     "why": "This is used to treat aplastic anaemia; it is not a treatment for a urinary infection."
+    },
+    {
+     "t": "Folic acid",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      12
+     ],
+     "why": "Folate replaces the vitamin that methotrexate works against; it does not cause low counts."
+    },
+    {
+     "t": "Azathioprine",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "It can cause pancytopenia, but it does not treat urinary infection and she is not taking it."
+    },
+    {
+     "t": "Valproate",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "It can cause pancytopenia, but nothing in her history suggests she takes it."
+    }
+   ],
+   "idea": "Trimethoprim given with methotrexate is dangerous because both block folate metabolism and trimethoprim reduces renal excretion of methotrexate."
+  },
+  {
+   "id": "pancyt-sba-marrow",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 45-year-old man has had four weeks of breathlessness and gum bleeding. Haemoglobin is 78 g/L, white cells 1.4 × 10⁹/L and platelets 22 × 10⁹/L. Vitamin B12, folate, liver function and viral tests are normal. He takes no medicines, has no fever and his spleen is not enlarged. The blood smear confirms low counts but does not show the cause.",
+   "task": "Which investigation is most appropriate next?",
+   "options": [
+    {
+     "t": "Bone marrow aspirate and biopsy",
+     "role": "key",
+     "rows": [
+      18,
+      14,
+      20
+     ]
+    },
+    {
+     "t": "Bone marrow aspirate alone",
+     "role": "do not",
+     "rows": [
+      18,
+      14
+     ],
+     "why": "The aspirate looks for blasts and dysplasia, but a biopsy is needed as well to judge cellularity."
+    },
+    {
+     "t": "Flow cytometry for PNH clones alone",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      18
+     ],
+     "why": "This is part of the work-up of aplastic anaemia, but it does not replace marrow examination."
+    },
+    {
+     "t": "Ultrasound scan of the abdomen",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      18
+     ],
+     "why": "This helps when hypersplenism is suspected; his liver tests and spleen are normal."
+    },
+    {
+     "t": "Blood cultures",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      18
+     ],
+     "why": "These are for fever with a low neutrophil count, and he has no fever."
+    }
+   ],
+   "idea": "Bone marrow evaluation for suspected marrow failure should include both an aspirate and a biopsy."
+  },
+  {
+   "id": "pancyt-sba-transplant",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating the cause",
+   "stem": "A 17-year-old boy has severe aplastic anaemia confirmed on bone marrow biopsy. He is otherwise fit. He needs regular red cell and platelet transfusions. His sister is a full HLA match and is willing to donate.",
+   "task": "What is the most appropriate definitive treatment?",
+   "options": [
+    {
+     "t": "Stem cell transplant from his sister",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Anti-lymphocyte serum and ciclosporin",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "This is first line for older adults, or when there is no identical donor or the patient is not fit for transplant."
+    },
+    {
+     "t": "High-dose oral prednisolone",
+     "role": "do not",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "Steroids do not restore blood cell production and can increase infection risk."
+    },
+    {
+     "t": "Vitamin B12 injections",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      26
+     ],
+     "why": "These treat vitamin B12 deficiency, which is a different cause of low counts."
+    },
+    {
+     "t": "Regular red cell transfusions alone",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "Transfusion relieves symptoms; it does not restore the marrow."
+    }
+   ],
+   "idea": "In severe aplastic anaemia, a transplant from an HLA-identical family donor is the first choice in children and young adults."
+  }
+ ]
+}
