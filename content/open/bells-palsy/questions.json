@@ -1,0 +1,279 @@
+{
+ "topic": "Bell's palsy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bel-sba-stroke",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Is it a stroke?",
+   "stem": "A 70-year-old man has had sudden weakness of the left side of his face for an hour. His mouth droops on the left, but he can wrinkle both sides of his forehead and close both eyes tightly. His ears look normal. His left hand feels clumsy.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Stroke",
+     "role": "key",
+     "rows": [
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "t": "Bell's palsy",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      8
+     ],
+     "why": "This weakens the forehead and eye closure on the same side; his are normal."
+    },
+    {
+     "t": "Ramsay Hunt syndrome",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This causes blisters around the ear and a facial nerve palsy."
+    },
+    {
+     "t": "Parotid tumour",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "This damages the facial nerve gradually, so the forehead would be weak too."
+    },
+    {
+     "t": "Middle ear infection",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This affects the facial nerve, so the forehead would be weak too."
+    }
+   ],
+   "idea": "Stroke generally spares the forehead, because its part of the facial nucleus receives fibres from both hemispheres."
+  },
+  {
+   "id": "bel-sba-ster",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 41-year-old woman woke yesterday with weakness of the whole right side of her face, including her forehead. She cannot fully close her right eye, though it is not red or painful. Her ears, parotid glands and the rest of her neurological examination are normal. She has no other illnesses and takes no medicines.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Oral prednisolone with eye drops and tape at night",
+     "role": "key",
+     "rows": [
+      20,
+      25,
+      21
+     ]
+    },
+    {
+     "t": "Oral aciclovir alone with eye drops and tape at night",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      20
+     ],
+     "why": "An antiviral should not be given without a corticosteroid."
+    },
+    {
+     "t": "Eye drops and tape at night, with review in a month",
+     "role": "do not",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "Eye care is needed, but treatment works better when a corticosteroid starts early."
+    },
+    {
+     "t": "Aspirin and an urgent CT scan of the head",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      19
+     ],
+     "why": "Her forehead is weak and she has no other signs, so this is not a stroke pattern."
+    },
+    {
+     "t": "Oral prednisolone alone, with no eye treatment",
+     "role": "do not",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "An eye that does not close needs protection from drying and damage."
+    }
+   ],
+   "idea": "Bell's palsy is treated with an early corticosteroid, plus eye drops, ointment and tape to protect the eye."
+  },
+  {
+   "id": "bel-sba-rh",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Ruling out other causes",
+   "stem": "A 64-year-old woman has severe pain in her right ear and weakness of the whole right side of her face, including the forehead. There are small blisters in her ear canal and on the outer ear. Her hearing is reduced on the right and she feels dizzy.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Ramsay Hunt syndrome",
+     "role": "key",
+     "rows": [
+      14,
+      15
+     ]
+    },
+    {
+     "t": "Bell's palsy",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      14
+     ],
+     "why": "Bell's palsy is diagnosed once other causes are ruled out; blisters point to herpes zoster."
+    },
+    {
+     "t": "Lyme disease",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "This can cause facial palsy but does not explain blisters in the ear."
+    },
+    {
+     "t": "Cholesteatoma of the middle ear",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "This is a middle ear disease that can cause facial palsy, but not blisters."
+    },
+    {
+     "t": "Acoustic neuroma",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "Hearing loss needs further tests, but blisters and sudden onset point to herpes zoster."
+    }
+   ],
+   "idea": "Blisters around the ear with facial palsy suggest Ramsay Hunt syndrome, which can also cause hearing loss."
+  },
+  {
+   "id": "bel-sba-red",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Ruling out other causes",
+   "stem": "A 59-year-old man has had slowly worsening weakness of the left side of his face, including the forehead, for four months. He has a firm lump in front of his left ear. A course of prednisolone made no difference. The rest of his neurological examination is normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent referral with imaging of the parotid gland",
+     "role": "key",
+     "rows": [
+      15,
+      16,
+      19
+     ]
+    },
+    {
+     "t": "A second and longer course of prednisolone",
+     "role": "do not",
+     "rows": [
+      15,
+      20
+     ],
+     "why": "Gradual worsening with a lump needs a search for another cause."
+    },
+    {
+     "t": "Aciclovir added to another course of prednisolone",
+     "role": "do not",
+     "rows": [
+      23,
+      15
+     ],
+     "why": "This may help severe Bell's palsy, but his gradual onset suggests another cause."
+    },
+    {
+     "t": "Reassurance that full recovery can take longer",
+     "role": "do not",
+     "rows": [
+      30,
+      15
+     ],
+     "why": "Most recover from Bell's palsy, but his weakness is getting worse."
+    },
+    {
+     "t": "Facial exercises and review in three more months",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "This would delay the diagnosis of a possible tumour."
+    }
+   ],
+   "idea": "A facial palsy that worsens gradually needs further tests, and a parotid tumour can mimic Bell's palsy."
+  },
+  {
+   "id": "bel-sba-stap",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it looks",
+   "stem": "A 36-year-old man with Bell's palsy says that ordinary sounds seem painfully loud in his left ear, on the same side as his facial weakness. His hearing test and ear drum are normal.",
+   "task": "Poor function of which muscle explains this symptom?",
+   "options": [
+    {
+     "t": "Stapedius",
+     "role": "key",
+     "rows": [
+      10,
+      9
+     ]
+    },
+    {
+     "t": "Tensor tympani",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "The facial nerve palsy causes this symptom through the stapedius."
+    },
+    {
+     "t": "Orbicularis oculi",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      7
+     ],
+     "why": "Weakness here makes the eye difficult to close."
+    },
+    {
+     "t": "Buccinator",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This is a muscle of the cheek and does not affect sound."
+    },
+    {
+     "t": "Masseter",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This is a chewing muscle and does not affect sound."
+    }
+   ],
+   "idea": "In Bell's palsy, sensitivity to sound comes from weakness of the stapedius muscle."
+  }
+ ]
+}

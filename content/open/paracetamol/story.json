@@ -1,0 +1,147 @@
+{
+  "topic": "Paracetamol",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how the liver clears paracetamol, its uses, side effects, cautions and interactions, the stages of toxicity and treatment with acetylcysteine.",
+  "not_covered": "The gaps list doses, how it relieves pain and the figures on the treatment line.",
+  "idea": "Paracetamol is safe when taken correctly, but in overdose the toxic metabolite NAPQI overwhelms the liver's glutathione.",
+  "idea_rows": [
+    4,
+    5,
+    6
+  ],
+  "steps": [
+    {
+      "h": "How the liver handles it",
+      "bridge": "Most paracetamol is conjugated in the liver and leaves in the urine.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "A smaller amount is oxidised to NAPQI, a highly toxic metabolite, which is then conjugated by glutathione into non-toxic products."
+        },
+        {
+          "row": 5,
+          "short": "In overdose, excessive NAPQI surpasses the liver's glutathione detoxification capacity, resulting in hepatocellular necrosis."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Paracetamol is a painkiller that also helps with a high temperature.",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It can be used to treat headaches, toothache, sore throat, joint swelling and stiffness, and cold or flu symptoms."
+        },
+        {
+          "row": 9,
+          "short": "It is usually the best painkiller in pregnancy and breastfeeding."
+        },
+        {
+          "row": 10,
+          "short": "Pregnant patients should not swap to ibuprofen, because NSAIDs are generally not recommended in pregnancy."
+        }
+      ]
+    },
+    {
+      "h": "Side effects and cautions",
+      "bridge": "Paracetamol very rarely causes side effects if it is taken correctly.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Rare serious effects can include anaphylaxis, liver problems and a blood cell problem with symptoms such as bruising easily and nosebleeds."
+        },
+        {
+          "row": 8,
+          "short": "It may not suit people with a past allergic reaction to it, a kidney or liver condition, or alcohol dependence or binge drinking."
+        }
+      ]
+    },
+    {
+      "h": "Interactions and advice",
+      "bridge": "Some medicines may not mix well with paracetamol.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "These include metoclopramide, domperidone, warfarin, flucloxacillin and other medicines containing paracetamol."
+        },
+        {
+          "row": 12,
+          "short": "Cold and flu remedies can contain it, so taking both may mean taking too much."
+        }
+      ]
+    },
+    {
+      "h": "Toxicity",
+      "bridge": "Early paracetamol toxicity can look like a viral illness.",
+      "pts": [
+        {
+          "row": 13,
+          "short": "First stage: malaise, nausea and vomiting, usually with normal AST and ALT."
+        },
+        {
+          "row": 14,
+          "short": "Second stage: AST and ALT rise, with jaundice and a tender, enlarged liver."
+        },
+        {
+          "row": 15,
+          "short": "Third stage, when the risk of death is greatest: jaundice, encephalopathy, coagulopathy and lactic acidosis."
+        }
+      ]
+    },
+    {
+      "h": "The antidote",
+      "bridge": "Intravenous acetylcysteine is the antidote for paracetamol overdose.",
+      "pts": [
+        {
+          "row": 20,
+          "short": "It provides cysteine and replenishes glutathione levels in the liver, allowing for the detoxification of NAPQI."
+        },
+        {
+          "row": 17,
+          "short": "A timed plasma level on or above the single treatment line means acetylcysteine should be given, regardless of risk factors."
+        },
+        {
+          "row": 18,
+          "short": "If the timing is in doubt or the overdose was staggered, acetylcysteine should be given without delay and the nomogram should not be used."
+        },
+        {
+          "row": 21,
+          "short": "Severity depends on the dose taken and the time from ingestion to acetylcysteine."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Paracetamol for adults",
+          "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Paracetamol is usually the best painkiller in pregnancy and breastfeeding.",
+    "AST and ALT are usually normal in the first stage of toxicity.",
+    "For a staggered overdose, acetylcysteine is given without delay and the nomogram is not used."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "How paracetamol relieves pain"
+    },
+    {
+      "t": "The figures on the treatment line"
+    },
+    {
+      "t": "When liver transplant is considered"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "topic": "HIV",
+  "shape": "presentation",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0",
+  "covers": "It covers silent infection, how HIV spreads and does not, testing, treatment and undetectable viral load, and advanced HIV.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "HIV is a virus that weakens the immune system and raises the risk of serious illness. There is no cure yet, but with treatment most people can live a long and healthy life.",
+  "idea_rows": [
+    2
+  ],
+  "predict": {
+    "q": "Someone on effective HIV treatment has an undetectable viral load. Can they pass HIV on through sex?",
+    "opts": [
+      "No, they cannot pass it on",
+      "Yes, treatment only makes it less likely",
+      "Yes, unless they also use a condom"
+    ],
+    "a": 0,
+    "step": 4,
+    "why": "Someone on effective HIV treatment with an undetectable viral load cannot pass HIV on to anyone else.",
+    "rows": [
+      10
+    ]
+  },
+  "explain": {
+    "q": "What does an undetectable viral load mean?",
+    "check": [
+      "An extremely low level of HIV in the blood",
+      "The person cannot pass HIV on to anyone else",
+      "It is not a cure"
+    ],
+    "rows": [
+      10,
+      22
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why do so many people not know?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 5
+        },
+        {
+          "row": 28
+        },
+        {
+          "row": 26,
+          "short": "After infection, some people have a short flu-like illness: sore throat, high temperature, swollen glands, muscle aches and tiredness, or a rash. Symptoms are different for everyone."
+        },
+        {
+          "row": 31
+        }
+      ]
+    },
+    {
+      "h": "How does it spread, and how does it not?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 13
+        },
+        {
+          "row": 14
+        },
+        {
+          "row": 15
+        }
+      ],
+      "table": {
+        "cap": "Routes of HIV",
+        "head": [
+          "It can spread by",
+          "It is not caught from"
+        ],
+        "rows": [
+          [
+            "Vaginal, anal or oral sex without a condom",
+            "Kissing or hugging"
+          ],
+          [
+            "Shared needles or other injecting equipment",
+            "Shaking hands or toilet seats"
+          ],
+          [
+            "Pregnancy or birth, if the parent has a detectable viral load",
+            "Food, drinks, cups or cutlery"
+          ]
+        ],
+        "claims": [
+          7,
+          8,
+          9
+        ],
+        "rule": "HIV spreads when infected body fluids get into the bloodstream."
+      },
+      "more": [
+        {
+          "row": 11,
+          "short": "Risk may be higher with a partner with HIV, coming from a country with high rates, condomless sex between men, women whose partners have sex with men, and trans women."
+        },
+        {
+          "row": 12,
+          "short": "Others at higher risk may include people with many partners, chemsex or other sexually transmitted infections, people who inject drugs, sex workers and people who have been raped (more in the full wording)."
+        },
+        {
+          "row": 16,
+          "short": "To lower the risk, do not share needles, syringes or other drug equipment. A GP or drug counsellor should be able to advise on needle exchange programmes."
+        }
+      ]
+    },
+    {
+      "h": "Can you trust a negative test?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 20
+        },
+        {
+          "row": 21,
+          "short": "A positive test needs confirming with a clinic blood test. If that is also positive, the person is referred to an HIV clinic for more tests and to discuss treatment."
+        },
+        {
+          "row": 19
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "Tests use saliva or a finger-prick blood sample. Clinic results usually take a few days, and home kits are often ready within minutes, so use a good quality kit from a reliable source."
+        }
+      ]
+    },
+    {
+      "h": "What if it never gets treated?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 6
+        },
+        {
+          "row": 3,
+          "short": "AIDS is the name for a collection of serious illnesses caused by HIV, now often called late-stage or advanced HIV. In the UK, most people treated for HIV do not develop it."
+        }
+      ]
+    },
+    {
+      "h": "What does treatment change for everyone else?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 10
+        },
+        {
+          "row": 22
+        },
+        {
+          "row": 25
+        },
+        {
+          "row": 30,
+          "short": "Without treatment, a mother's risk of passing HIV to her newborn is about 30%. Antiretrovirals, elective caesarean at 38 weeks and avoiding breastfeeding can reduce it to less than 2%."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: HIV and AIDS",
+          "url": "https://www.nhs.uk/conditions/hiv-and-aids/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Someone on effective HIV treatment with an undetectable viral load cannot pass HIV on.",
+    "There may be no symptoms for years, so many people with HIV do not know they have it.",
+    "A negative test soon after a possible exposure may need repeating a few weeks later."
+  ],
+  "remember_rows": [
+    [
+      10
+    ],
+    [
+      5
+    ],
+    [
+      20
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Emergency medicine after exposure and medicine to prevent HIV"
+    },
+    {
+      "t": "The early illness and its timing"
+    },
+    {
+      "t": "CD4 counts and infections of advanced HIV"
+    },
+    {
+      "t": "Which medicines are used"
+    }
+  ],
+  "trim": true
+}

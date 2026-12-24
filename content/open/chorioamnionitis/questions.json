@@ -1,0 +1,272 @@
+{
+ "topic": "Chorioamnionitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cho-sba-deliver",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat and deliver",
+   "stem": "A 31-year-old woman whose waters broke 4 days ago at 32 weeks now has a tender uterus and foul-smelling fluid. Her temperature is 38.7°C, pulse 118 beats per minute and blood pressure 112/70 mmHg. The fetal heart rate is 175 beats per minute. She is having contractions and the baby is head down. Cultures have been taken.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Intravenous antibiotics and expedited delivery",
+     "role": "key",
+     "rows": [
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "t": "Intravenous antibiotics and drugs to stop labour",
+     "role": "do not",
+     "rows": [
+      22,
+      20
+     ],
+     "why": "Labour should not be stopped when the mother has an infection."
+    },
+    {
+     "t": "Oral antibiotics and daily review on the ward",
+     "role": "do not",
+     "rows": [
+      20,
+      24
+     ],
+     "why": "She has clear signs of infection, and delivery should be expedited whatever the gestation."
+    },
+    {
+     "t": "Paracetamol and repeat observations in one hour",
+     "role": "do not",
+     "rows": [
+      10,
+      19
+     ],
+     "why": "Her signs already point to infection that needs treatment now."
+    },
+    {
+     "t": "Observation until the amniotic fluid culture is back",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Antibiotics are started empirically and adjusted when culture results return."
+    }
+   ],
+   "idea": "Proven infection is treated with empirical antibiotics, and in confirmed chorioamnionitis delivery should be expedited whatever the gestational age."
+  },
+  {
+   "id": "cho-sba-mode",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat and deliver",
+   "stem": "A 28-year-old woman at 39 weeks has confirmed chorioamnionitis and has started intravenous antibiotics. Her cervix is 7 cm dilated and labour is progressing well. The baby is head down. The cardiotocograph shows a baseline of 165 beats per minute with good variability and no decelerations. Her blood pressure is 120/76 mmHg.",
+   "task": "What is the most appropriate plan for the birth?",
+   "options": [
+    {
+     "t": "Continue towards a vaginal birth",
+     "role": "key",
+     "rows": [
+      21,
+      20
+     ]
+    },
+    {
+     "t": "Immediate caesarean section",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "This is kept for the usual obstetric reasons, and she has none at present."
+    },
+    {
+     "t": "Stop labour until the fever settles",
+     "role": "do not",
+     "rows": [
+      22,
+      20
+     ],
+     "why": "Delivery should be expedited, and labour should not be stopped in infection."
+    },
+    {
+     "t": "Forceps delivery straight away",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Her cervix is not fully dilated."
+    },
+    {
+     "t": "Caesarean section after two antibiotic doses",
+     "role": "do not",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "Infection alone is not a reason for a caesarean section, and birth should not be put off."
+    }
+   ],
+   "idea": "In confirmed chorioamnionitis, vaginal delivery should be considered first unless there is an obstetric reason against it."
+  },
+  {
+   "id": "cho-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Fever and a fast fetal heart",
+   "stem": "A 26-year-old woman is 30 hours into her first labour at term. Her waters broke 28 hours ago and she has had several vaginal examinations. Her temperature is 38.5°C, pulse 114 beats per minute and the fetal heart rate is 172 beats per minute. Her uterus is tender between contractions and the fluid smells foul. Urine dipstick is negative.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Chorioamnionitis",
+     "role": "key",
+     "rows": [
+      10,
+      11,
+      7
+     ]
+    },
+    {
+     "t": "Epidural-related fever",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This does not cause foul-smelling fluid or a tender uterus."
+    },
+    {
+     "t": "Placental abruption",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This causes pain and often bleeding, not fever with foul-smelling fluid."
+    },
+    {
+     "t": "Acute pyelonephritis",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This may cause fever, but the urine is clear and the signs point to the uterus."
+    },
+    {
+     "t": "Postpartum endometritis",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This is an infection after the birth."
+    }
+   ],
+   "idea": "Clinical chorioamnionitis is suggested by maternal fever with uterine tenderness, fast maternal and fetal heart rates and foul-smelling fluid."
+  },
+  {
+   "id": "cho-sba-wcc",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Tests that mislead",
+   "stem": "A 33-year-old woman with ruptured membranes at 29 weeks was given steroid injections yesterday. She feels well. Her temperature is 36.7°C, pulse 82 beats per minute and the fetal heart rate is 140 beats per minute. Her uterus is soft and the fluid is clear. Her white cell count is 16.5 × 10⁹/L and CRP is 3 mg/L.",
+   "task": "What is the most likely explanation for her raised white cell count?",
+   "options": [
+    {
+     "t": "Recent antenatal steroids",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Clinical chorioamnionitis",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      10
+     ],
+     "why": "She has no fever, fast heart rate, tenderness or smelly fluid."
+    },
+    {
+     "t": "Maternal bacterial sepsis",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      10
+     ],
+     "why": "Her observations are normal and she feels well."
+    },
+    {
+     "t": "Established preterm labour",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      9
+     ],
+     "why": "White cells may rise in labour, but she has no contractions."
+    },
+    {
+     "t": "Fetal inflammatory response",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "This affects the baby and is not shown by the mother's white cell count."
+    }
+   ],
+   "idea": "A raised white cell count is common in chorioamnionitis but also in normal labour and after antenatal steroids."
+  },
+  {
+   "id": "cho-sba-pph",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Two patients at risk",
+   "stem": "A 34-year-old woman with chorioamnionitis has just given birth vaginally after a 20-hour labour. The placenta is complete. She has lost 900 mL of blood and is still bleeding. Her uterus is soft and lies above the umbilicus. There are no tears and her clotting tests are normal.",
+   "task": "What is the most likely cause of the bleeding?",
+   "options": [
+    {
+     "t": "Uterine atony",
+     "role": "key",
+     "rows": [
+      25,
+      23
+     ]
+    },
+    {
+     "t": "Retained placental tissue",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "The placenta was complete."
+    },
+    {
+     "t": "Disseminated coagulopathy",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Her clotting tests are normal."
+    },
+    {
+     "t": "Uterine rupture",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This usually causes severe pain and collapse during labour, not a soft uterus after it."
+    },
+    {
+     "t": "Cervical laceration",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "No tears were found, and the uterus is not contracted."
+    }
+   ],
+   "idea": "Postpartum haemorrhage after chorioamnionitis is thought to be due to inflamed uterine muscle that contracts poorly."
+  }
+ ]
+}

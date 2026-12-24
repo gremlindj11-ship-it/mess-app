@@ -1,0 +1,217 @@
+{
+ "topic": "Levetiracetam",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "levet-sba-status",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 46-year-old man with epilepsy has had a continuous tonic-clonic seizure for 20 minutes. He has had two adequate doses of intravenous lorazepam. His airway is supported, glucose is 6.2 mmol/L and his cannula is working.",
+   "task": "What is the most appropriate next treatment?",
+   "options": [
+    {
+     "t": "Intravenous levetiracetam",
+     "role": "key",
+     "rows": [
+      6,
+      5
+     ]
+    },
+    {
+     "t": "Oral levetiracetam",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "The right drug, but persisting status needs an intravenous medicine."
+    },
+    {
+     "t": "Infusion of an anaesthetic drug",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      6
+     ],
+     "why": "This is a third-line option if a second-line medicine fails."
+    },
+    {
+     "t": "A further dose of lorazepam",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "A benzodiazepine is the initial treatment; he has already had adequate doses."
+    },
+    {
+     "t": "Oral valproic acid",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Valproic acid is a second-line choice, but it should be given intravenously."
+    }
+   ],
+   "idea": "If status epilepticus persists after a benzodiazepine, a second-line intravenous medicine such as levetiracetam is recommended."
+  },
+  {
+   "id": "levet-sba-mood",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 29-year-old woman started levetiracetam three weeks ago after two focal seizures. She has had no more seizures, but her partner says she has become irritable and shouts at the children. She has no thoughts of self-harm and no past mental illness.",
+   "task": "What is the best immediate advice?",
+   "options": [
+    {
+     "t": "Keep taking it and have an early medication review",
+     "role": "key",
+     "rows": [
+      23,
+      8,
+      22
+     ]
+    },
+    {
+     "t": "Stop it today and book a routine review",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "The dose usually needs to be reduced gradually, on medical advice."
+    },
+    {
+     "t": "Keep taking it and add St John's wort",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "St John's wort should not be used with levetiracetam."
+    },
+    {
+     "t": "Take it only on days when she feels calm",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "She should keep taking it as prescribed unless advised to stop."
+    },
+    {
+     "t": "Look for another cause, as it does not alter mood",
+     "role": "do not",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "Agitation, irritability and aggression are common side effects."
+    }
+   ],
+   "idea": "Irritability is a common side effect of levetiracetam; people should seek advice and keep taking it unless advised to stop."
+  },
+  {
+   "id": "levet-sba-pregnancy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Pregnancy",
+   "stem": "A 27-year-old woman with newly diagnosed epilepsy is about to start her first antiseizure medicine. She hopes to become pregnant next year. She has no other illness and no history of depression.",
+   "task": "Which medicine has the most reassuring evidence on major congenital malformations?",
+   "options": [
+    {
+     "t": "Levetiracetam",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Topiramate",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "This is associated with an increased risk of major congenital malformations."
+    },
+    {
+     "t": "Sodium valproate",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "It must not be prescribed to a woman able to have children unless the Pregnancy Prevention Programme conditions are followed."
+    },
+    {
+     "t": "Carbamazepine",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "This is associated with an increased risk of major congenital malformations."
+    },
+    {
+     "t": "Phenytoin",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "This is associated with an increased risk of major congenital malformations."
+    }
+   ],
+   "idea": "At usual maintenance doses, data on levetiracetam do not suggest an increased risk of major congenital malformations."
+  },
+  {
+   "id": "levet-sba-fall",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Pregnancy",
+   "stem": "A 31-year-old woman has been seizure-free on levetiracetam for three years. At 32 weeks of pregnancy she has two of her typical seizures. She has missed no doses, takes no new medicines and has a normal blood pressure and urine test.",
+   "task": "What best explains the return of her seizures?",
+   "options": [
+    {
+     "t": "Lower plasma levetiracetam in pregnancy",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Higher plasma levetiracetam in pregnancy",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Plasma concentrations decrease during pregnancy."
+    },
+    {
+     "t": "Faster cytochrome P450 breakdown of levetiracetam",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      14
+     ],
+     "why": "Levetiracetam is not metabolised by hepatic cytochrome P450."
+    },
+    {
+     "t": "Displacement of levetiracetam from plasma proteins",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      14
+     ],
+     "why": "Its protein binding is minimal, so displacement matters little."
+    },
+    {
+     "t": "A direct seizure-causing effect of levetiracetam",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Its net effect appears to be less neuronal excitability."
+    }
+   ],
+   "idea": "Levetiracetam plasma concentrations decrease during pregnancy."
+  }
+ ]
+}

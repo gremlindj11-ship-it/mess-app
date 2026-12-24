@@ -1,0 +1,275 @@
+{
+ "topic": "Developmental dysplasia of the hip",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ddh-sba-breech",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Choosing the scan",
+   "stem": "A girl born at 39 weeks has her newborn examination on day 2. She was breech at 37 weeks and was turned by external cephalic version, then born head first. Both hips abduct fully, her legs are equal in length, and the Barlow and Ortolani tests are negative.",
+   "task": "What is the most appropriate plan for her hips?",
+   "options": [
+    {
+     "t": "Arrange a hip ultrasound scan",
+     "role": "key",
+     "rows": [
+      16,
+      5
+     ]
+    },
+    {
+     "t": "Arrange a hip X-ray",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      18
+     ],
+     "why": "X-rays suit older children; a newborn hip is largely cartilage."
+    },
+    {
+     "t": "Fit a Pavlik harness",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      16
+     ],
+     "why": "A harness treats DDH; she has a risk factor and needs a scan first."
+    },
+    {
+     "t": "Give routine follow-up with no imaging",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      5
+     ],
+     "why": "This suits a baby with normal hips and no risk factor; her late breech position still counts."
+    },
+    {
+     "t": "Refer for a rigid abduction brace",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "A brace may be used when a harness has not worked or the baby is older."
+    }
+   ],
+   "idea": "A baby with a national hip risk factor should have a hip ultrasound, even when the examination is normal."
+  },
+  {
+   "id": "ddh-sba-ortolani",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Testing the newborn hip",
+   "stem": "A 1-day-old girl has her newborn hip examination. With her hips flexed to 90 degrees, the examiner gently abducts the left hip while lifting the greater trochanter forwards. A definite clunk is felt. The right hip is normal.",
+   "task": "What does this finding in the left hip suggest?",
+   "options": [
+    {
+     "t": "A dislocated hip that has slipped back in",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "A hip in joint that has been pushed out",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "This is what the Barlow test shows; here the hip was abducted and lifted back."
+    },
+    {
+     "t": "A routine click of no significance",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Routinely felt clicks are insignificant, but a clunk is a positive test."
+    },
+    {
+     "t": "A stiff hip with limited abduction",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      12
+     ],
+     "why": "Limited abduction is a separate sign; this hip abducts and clunks into place."
+    },
+    {
+     "t": "A normal hip with uneven skin creases",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "Creases are no longer part of hip screening, and a clunk is abnormal."
+    }
+   ],
+   "idea": "The Ortolani test screens for a dislocated hip, which is felt clunking into place."
+  },
+  {
+   "id": "ddh-sba-harness",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 5-week-old boy has a hip ultrasound because his sister was treated for a hip problem as a baby. The scan shows a dysplastic, unstable right hip that moves back into the socket when abducted. He is feeding and growing well.",
+   "task": "What is the most appropriate initial treatment?",
+   "options": [
+    {
+     "t": "Pavlik harness",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "Open surgical reduction",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "Surgery is for severe DDH or when a harness or brace has not worked."
+    },
+    {
+     "t": "Rigid abduction brace",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "A brace may follow if the harness does not work or the baby is older."
+    },
+    {
+     "t": "Extra-wide double nappies",
+     "role": "do not",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "The hip needs to be held flexed and abducted in a fitted harness; nappies do not replace this."
+    },
+    {
+     "t": "Pelvic osteotomy",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "Surgery is rarely needed and is not the first treatment for a young baby."
+    }
+   ],
+   "idea": "The most common treatment for DDH in babies is a Pavlik harness, which holds the hip flexed and abducted."
+  },
+  {
+   "id": "ddh-sba-nerve",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "A 10-week-old girl has worn a Pavlik harness for DDH for 2 weeks. Her mother says she no longer kicks her left leg straight. The foot moves normally and the leg is warm, with no swelling or fever. She does not extend the left knee when her thigh is stroked.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Femoral nerve palsy",
+     "role": "key",
+     "rows": [
+      25,
+      26
+     ]
+    },
+    {
+     "t": "Avascular necrosis of the femoral head",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is an uncommon harness complication too, but loss of knee extension points to the nerve."
+    },
+    {
+     "t": "Skin irritation under the straps",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This can happen with a harness, but it does not stop the knee straightening."
+    },
+    {
+     "t": "Persisting dislocation of the left hip",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      25
+     ],
+     "why": "This limits hip abduction and changes leg length; it does not stop knee extension."
+    },
+    {
+     "t": "Degenerative arthritis of the hip",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This is a late result of uncorrected DDH, not a problem in infancy."
+    }
+   ],
+   "idea": "Femoral nerve palsy is an uncommon Pavlik harness complication, in which the infant stops straightening the knee."
+  },
+  {
+   "id": "ddh-sba-toddler",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Choosing the scan",
+   "stem": "A 20-month-old girl has limped since she began walking 4 months ago. She is well and has no pain. Her left leg looks shorter and the left hip abducts less than the right. She was born abroad and had no newborn hip check.",
+   "task": "What is the most appropriate first imaging test?",
+   "options": [
+    {
+     "t": "X-ray of the hips",
+     "role": "key",
+     "rows": [
+      19,
+      9
+     ]
+    },
+    {
+     "t": "Ultrasound of the hips",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "Ultrasound suits young infants, whose hips are largely cartilage."
+    },
+    {
+     "t": "Ultrasound of the lower spine",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "A short leg with limited abduction and a painless limp points to the hip."
+    },
+    {
+     "t": "X-ray of the knees",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "The signs, limited abduction and a leg length difference, point to the hip."
+    },
+    {
+     "t": "Bone scan of the legs",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Suspected hip dysplasia at this age is diagnosed on plain X-rays."
+    }
+   ],
+   "idea": "In older children, suspected hip dysplasia is diagnosed by X-ray, because older bones show up more clearly than on ultrasound."
+  }
+ ]
+}

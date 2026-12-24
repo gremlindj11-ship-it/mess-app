@@ -1,0 +1,215 @@
+{
+ "topic": "Amlodipine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "amlodipine-sba-swelling",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 61-year-old woman has had swelling of both ankles for three weeks, worse by evening. She started a new tablet for high blood pressure a month ago and also has facial flushing. She is not breathless. Her calves are soft, her jugular venous pressure is not raised, and her urine dipstick, albumin and BNP are normal.",
+   "task": "What is the most likely cause of the swelling?",
+   "options": [
+    {
+     "t": "A dihydropyridine calcium channel blocker",
+     "role": "key",
+     "rows": [
+      7,
+      6
+     ]
+    },
+    {
+     "t": "Heart failure caused by high blood pressure",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      10
+     ],
+     "why": "Heart failure matters when choosing amlodipine, but her venous pressure and BNP are normal."
+    },
+    {
+     "t": "Anaphylaxis to a new blood pressure medicine",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      7
+     ],
+     "why": "Anaphylaxis is sudden and rare; swelling of both ankles over weeks with flushing is a common effect."
+    },
+    {
+     "t": "Low blood pressure caused by a vasodilator",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Hypotension can occur, but it causes dizziness, not ankle swelling."
+    },
+    {
+     "t": "Stevens-Johnson syndrome in its early phase",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This is a rare, blistering skin reaction, which she does not have."
+    }
+   ],
+   "idea": "Dihydropyridine calcium channel blockers may cause flushing and peripheral oedema."
+  },
+  {
+   "id": "amlodipine-sba-verapamil",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 57-year-old man with high blood pressure asks why his amlodipine is not the same as the verapamil his brother takes for a fast heart rhythm. Both are calcium channel blockers. His own pulse is 78 beats per minute and regular.",
+   "task": "Which statement best explains the difference?",
+   "options": [
+    {
+     "t": "Amlodipine mainly relaxes vessels; verapamil slows cardiac conduction",
+     "role": "key",
+     "rows": [
+      4,
+      3
+     ]
+    },
+    {
+     "t": "Amlodipine mainly slows cardiac conduction; verapamil relaxes vessels",
+     "role": "do not",
+     "rows": [
+      4,
+      3
+     ],
+     "why": "This is the wrong way round."
+    },
+    {
+     "t": "Amlodipine and verapamil differ in strength but not in their action",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "They act on the same channel but with different main effects."
+    },
+    {
+     "t": "Amlodipine blocks calcium entry; verapamil blocks beta receptors",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "Both block L-type calcium channels."
+    },
+    {
+     "t": "Amlodipine is a non-dihydropyridine; verapamil is a dihydropyridine",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Amlodipine is the dihydropyridine; verapamil is not."
+    }
+   ],
+   "idea": "Dihydropyridines such as amlodipine mainly relax vessels, whereas non-dihydropyridines slow cardiac conduction and contraction."
+  },
+  {
+   "id": "amlodipine-sba-counsel",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 68-year-old man collects his first supply of amlodipine for high blood pressure. He takes no other medicines. He eats breakfast at irregular times, drinks grapefruit juice every morning and drives short distances. The pharmacist goes through the main points with him.",
+   "task": "Which advice is most appropriate?",
+   "options": [
+    {
+     "t": "Swap his breakfast juice for a different drink",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Take the tablets on an empty stomach each day",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "It can be taken before or after eating or drinking."
+    },
+    {
+     "t": "Take an extra tablet when his blood pressure is high",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "An extra dose can be dangerous."
+    },
+    {
+     "t": "Stop the tablets once his blood pressure is normal",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "It should not be stopped unless a doctor advises it."
+    },
+    {
+     "t": "Drive as usual if the tablets make him sleepy",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "He should not drive until sleepiness or dizziness has gone."
+    }
+   ],
+   "idea": "Grapefruit should be avoided with amlodipine because it can increase the chance of side effects."
+  },
+  {
+   "id": "amlodipine-sba-who",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 79-year-old woman has high blood pressure and a GP is choosing a first medicine. She has eczema and a dry cough from a past course of ramipril. An echocardiogram last month, done for a murmur, showed a narrowed aortic valve. Her pulse is 74 beats per minute and her blood pressure is 164/88 mmHg.",
+   "task": "Which finding is the main reason for caution with amlodipine?",
+   "options": [
+    {
+     "t": "Heart valve disease",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Cough with ramipril",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Ramipril is a different class; the caution is for reactions to amlodipine or a similar medicine."
+    },
+    {
+     "t": "Her history of eczema",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      9
+     ],
+     "why": "Severe skin reactions are rare, and eczema is not on the list of reasons for caution."
+    },
+    {
+     "t": "Normal pulse rate",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      4
+     ],
+     "why": "Amlodipine mainly relaxes vessels, and a normal pulse is not a reason for caution."
+    },
+    {
+     "t": "Raised systolic pressure",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      10
+     ],
+     "why": "High blood pressure is the reason to use amlodipine; low blood pressure is the caution."
+    }
+   ],
+   "idea": "Amlodipine may not be suitable for people with heart valve disease such as narrowed valves."
+  }
+ ]
+}

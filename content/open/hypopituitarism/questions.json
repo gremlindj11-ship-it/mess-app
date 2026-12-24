@@ -1,0 +1,271 @@
+{
+ "topic": "Hypopituitarism",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hypopit-sba-order",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cortisol first",
+   "stem": "A 58-year-old man has tiredness, weight loss, low libido and dizziness on standing. Free T4 is 6 pmol/L (normal 12-22), TSH 1.1 mU/L (normal 0.4-4.0), and 9 am cortisol is 45 nmol/L with a low ACTH. MRI shows a large pituitary mass.",
+   "task": "Which treatment should be started first?",
+   "options": [
+    {
+     "t": "Hydrocortisone",
+     "role": "key",
+     "rows": [
+      22,
+      19,
+      16
+     ]
+    },
+    {
+     "t": "Levothyroxine",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "This may lower his cortisol further and bring on an adrenal crisis."
+    },
+    {
+     "t": "Fludrocortisone",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "The aldosterone system still works when the fault is in the pituitary."
+    },
+    {
+     "t": "Testosterone",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      22
+     ],
+     "why": "He may need this later, but the cortisol deficiency is the danger."
+    },
+    {
+     "t": "Growth hormone",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      22
+     ],
+     "why": "He may be deficient in this, but it is not the urgent problem."
+    }
+   ],
+   "idea": "In central hypothyroidism, levothyroxine should be started only once adequate hydrocortisone is being given."
+  },
+  {
+   "id": "hypopit-sba-crisis",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cortisol first",
+   "stem": "A 46-year-old woman with known hypopituitarism has two days of vomiting and fever and has not kept her tablets down. She is drowsy. Blood pressure is 78/44 mmHg, pulse 122/min, sodium 126 mmol/L and glucose 4.2 mmol/L. Blood has been taken, including cortisol.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Intramuscular or intravenous hydrocortisone",
+     "role": "key",
+     "rows": [
+      26,
+      8
+     ]
+    },
+    {
+     "t": "Double-dose oral hydrocortisone",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      26
+     ],
+     "why": "Raising the oral dose suits minor illness; she is shocked and vomiting."
+    },
+    {
+     "t": "Intravenous levothyroxine",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "This may lower cortisol further before it has been replaced."
+    },
+    {
+     "t": "Oral fludrocortisone",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Mineralocorticoid replacement is not needed in ACTH deficiency."
+    },
+    {
+     "t": "Await the cortisol result",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Hydrocortisone is given immediately after the sample is taken."
+    }
+   ],
+   "idea": "In suspected adrenal crisis, take blood for cortisol, then give hydrocortisone at once, followed by rapid isotonic saline."
+  },
+  {
+   "id": "hypopit-sba-apo",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Two emergencies",
+   "stem": "A 61-year-old man has a sudden severe headache, vomiting and double vision. He has had low libido for a year. He has a partial third nerve palsy and bitemporal field loss. Blood pressure is 88/50 mmHg. CT shows a dense mass within an enlarged sella.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Pituitary apoplexy",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Sheehan's syndrome",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This is pituitary necrosis after postpartum haemorrhage."
+    },
+    {
+     "t": "Autoimmune inflammation of the pituitary",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      14
+     ],
+     "why": "This can cause hypopituitarism, but sudden headache with a dense mass suggests bleeding."
+    },
+    {
+     "t": "Primary adrenal insufficiency",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      14
+     ],
+     "why": "This may cause hypotension, but not eye signs or a pituitary mass."
+    },
+    {
+     "t": "Late radiation damage",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Cranial irradiation can cause hypopituitarism, but he has had none and the onset was sudden."
+    }
+   ],
+   "idea": "Pituitary apoplexy presents with sudden headache, vomiting, visual disturbance and neurological symptoms."
+  },
+  {
+   "id": "hypopit-sba-tsh",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Measure the hormone and its target",
+   "stem": "A 49-year-old woman had cranial radiotherapy eight years ago. She has fatigue, constipation and cold intolerance. Free T4 is 8 pmol/L (normal 12-22) and TSH is 2.0 mU/L (normal 0.4-4.0).",
+   "task": "How are these results best interpreted?",
+   "options": [
+    {
+     "t": "Central hypothyroidism",
+     "role": "key",
+     "rows": [
+      18,
+      5
+     ]
+    },
+    {
+     "t": "Normal thyroid function",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "A normal TSH does not exclude thyroid deficiency when free T4 is low in pituitary disease."
+    },
+    {
+     "t": "Primary hypothyroidism",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      10
+     ],
+     "why": "The failing part here is the pituitary signal, so TSH has not risen clearly."
+    },
+    {
+     "t": "Isolated ACTH deficiency",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      16
+     ],
+     "why": "This lowers cortisol; it is not what a low free T4 shows."
+    },
+    {
+     "t": "Isolated gonadotrophin deficiency",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This lowers sex hormones and affects periods and fertility."
+    }
+   ],
+   "idea": "In pituitary disease, a low free T4 with a low, normal or slightly raised TSH usually confirms central hypothyroidism."
+  },
+  {
+   "id": "hypopit-sba-k",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What goes missing in each axis",
+   "stem": "A 53-year-old man with a pituitary tumour has fatigue, weight loss, pale skin and dizziness. Sodium is 128 mmol/L and potassium is 4.3 mmol/L. Morning cortisol is very low, with a low ACTH.",
+   "task": "Why is his potassium normal?",
+   "options": [
+    {
+     "t": "His aldosterone system still works",
+     "role": "key",
+     "rows": [
+      9,
+      20
+     ]
+    },
+    {
+     "t": "His adrenal glands are destroyed",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Hyperkalaemia belongs to primary adrenal insufficiency."
+    },
+    {
+     "t": "His thyroid hormone level is high",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Pituitary disease causes thyroid deficiency, not excess."
+    },
+    {
+     "t": "His cortisol breakdown is slowed",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Cortisol breakdown depends on thyroid hormones and does not explain his potassium."
+    },
+    {
+     "t": "His vasopressin release is lost",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This affects water balance, and may be masked until cortisol is replaced."
+    }
+   ],
+   "idea": "In secondary adrenal insufficiency hyperkalaemia does not occur, because the renin-angiotensin-aldosterone system still works."
+  }
+ ]
+}

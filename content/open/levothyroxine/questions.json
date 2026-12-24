@@ -1,0 +1,214 @@
+{
+ "topic": "Levothyroxine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "levo-sba-iron",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Interactions and cautions",
+   "stem": "A 46-year-old woman has taken the same dose of levothyroxine for six years with normal blood tests. Three months ago she started ferrous sulfate for heavy periods and takes both tablets together on waking. She is now tired and constipated. TSH is 14 mU/L (normal 0.4 to 4.0) and free T4 is low. She misses no doses.",
+   "task": "What best explains her blood results?",
+   "options": [
+    {
+     "t": "Less levothyroxine absorbed from the gut",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Higher levels of binding globulin",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "Pregnancy and oestrogen treatment raise it; she has neither in this history."
+    },
+    {
+     "t": "Too high a dose of levothyroxine",
+     "role": "do not",
+     "rows": [
+      8,
+      4
+     ],
+     "why": "Overtreatment causes hyperthyroidism, so TSH would be low through negative feedback."
+    },
+    {
+     "t": "A change of levothyroxine product",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This can bring symptoms and should prompt testing, but the new factor here is the iron."
+    },
+    {
+     "t": "Interference from biotin in the assay",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Biotin can affect thyroid tests, but she takes iron and has matching symptoms."
+    }
+   ],
+   "idea": "Iron salts reduce the absorption of levothyroxine from the gut."
+  },
+  {
+   "id": "levo-sba-af",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 78-year-old woman takes levothyroxine for an underactive thyroid. She has had palpitations, poor sleep and weight loss for two months. Her pulse is irregularly irregular at 124 beats per minute and an ECG confirms atrial fibrillation. TSH is below 0.01 mU/L (normal 0.4 to 4.0) and free T4 is high.",
+   "task": "What change to levothyroxine is most appropriate?",
+   "options": [
+    {
+     "t": "Reduce the dose and repeat thyroid tests",
+     "role": "key",
+     "rows": [
+      7,
+      12
+     ]
+    },
+    {
+     "t": "Keep the dose and change the product",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "A specific product helps when symptoms persist after switching; here the dose is too high."
+    },
+    {
+     "t": "Raise the dose and repeat thyroid tests",
+     "role": "do not",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "A low TSH with a high free T4 shows overtreatment, which can cause atrial fibrillation."
+    },
+    {
+     "t": "Keep the dose and take it with breakfast",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "It should be taken on an empty stomach; food is not a safe way to correct an excess."
+    },
+    {
+     "t": "Stop it for good now that TSH is low",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Treatment is usually lifelong, to prevent symptoms returning; the dose needs correcting."
+    }
+   ],
+   "idea": "Most side effects of levothyroxine happen when the dose is too high and often improve when it is changed; older people are more prone to atrial fibrillation."
+  },
+  {
+   "id": "levo-sba-monitor",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 39-year-old man with autoimmune hypothyroidism has been taking levothyroxine since diagnosis. He takes no other medicines and feels better. He attends for a routine blood test to check whether his replacement dose is right. His pituitary function is normal.",
+   "task": "Which test is the most sensitive marker of his thyroid status?",
+   "options": [
+    {
+     "t": "TSH",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Total T3",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This hormone is formed from thyroxine in the tissues, but TSH is the more sensitive marker."
+    },
+    {
+     "t": "Free T4",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "This helps to interpret an abnormal result, but TSH is the more sensitive marker."
+    },
+    {
+     "t": "Thyroxine-binding globulin",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "This changes with oestrogen and pregnancy; it does not show whether the dose is right."
+    },
+    {
+     "t": "Resting heart rate",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Too much thyroid hormone raises heart rate, but this is not a sensitive marker of the dose."
+    }
+   ],
+   "idea": "TSH and thyroid hormones are linked by negative feedback, so TSH is the most sensitive marker of thyroid status."
+  },
+  {
+   "id": "levo-sba-switch",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and advice",
+   "stem": "A 51-year-old woman with an underactive thyroid has been well on levothyroxine for years. Five weeks ago the pharmacy supplied tablets from a different maker at the same dose. Since then she has felt tired and achy. She takes the tablets correctly and has started no other medicines.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Arrange a TSH blood test",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Stop levothyroxine for a month",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Treatment is usually lifelong, and stopping it would let symptoms return."
+    },
+    {
+     "t": "Double the dose of levothyroxine",
+     "role": "do not",
+     "rows": [
+      8,
+      24
+     ],
+     "why": "Raising the dose without a test risks overtreatment."
+    },
+    {
+     "t": "Reassure her that products do not differ",
+     "role": "do not",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "Some people report symptoms after a change of product, and testing should be considered."
+    },
+    {
+     "t": "Advise taking the tablets with food",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Levothyroxine should be taken on an empty stomach."
+    }
+   ],
+   "idea": "When symptoms appear after a change of levothyroxine product, thyroid function testing should be considered."
+  }
+ ]
+}

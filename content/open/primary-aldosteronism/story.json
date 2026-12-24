@@ -1,0 +1,250 @@
+{
+  "topic": "Primary aldosteronism",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers adrenal adenoma and bilateral hyperplasia, salt and potassium handling, who to test, the aldosterone-to-renin ratio, confirmatory tests, CT, adrenal vein sampling, surgery and mineralocorticoid antagonists.",
+  "not_covered": "The gaps list ratio cut-offs, blood pressure thresholds for testing, drug doses and when vein sampling can be skipped.",
+  "idea": "The adrenal glands make aldosterone when nobody asked for it. Salt and water stay, potassium goes, and blood pressure climbs, in a way you can often cure.",
+  "idea_rows": [
+    2,
+    29
+  ],
+  "predict": {
+    "q": "Someone has high blood pressure that three drugs haven't controlled. Their potassium is normal. Can it still be primary aldosteronism?",
+    "opts": [
+      "Yes, a normal potassium does not exclude it",
+      "No, potassium is always low",
+      "Only if they also have a headache"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "A patient with hypertension and a normal potassium should not be excluded from screening. It has no pathognomonic symptoms.",
+    "rows": [
+      11,
+      8
+    ]
+  },
+  "explain": {
+    "q": "Why should you still think of primary aldosteronism when potassium is normal?",
+    "check": [
+      "A normal potassium should not exclude anyone from screening",
+      "It is the most common curable cause of secondary hypertension",
+      "It raises the risk of heart attack, stroke and atrial fibrillation beyond the blood pressure"
+    ],
+    "rows": [
+      11,
+      2,
+      27
+    ]
+  },
+  "steps": [
+    {
+      "h": "What does too much aldosterone do?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 29,
+          "short": "Sodium and water stay, potassium is lost, blood pressure rises and renin switches off."
+        },
+        {
+          "row": 7,
+          "short": "Potassium and hydrogen ions go out in the urine, so the blood turns alkaline."
+        },
+        {
+          "row": 4,
+          "short": "The main causes are an adrenal adenoma, or overgrowth of both adrenals."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "Rare conditions related to primary aldosteronism include unilateral hypertrophy, familial hyperaldosteronism, aldosterone-producing carcinoma and ectopic aldosterone production."
+        },
+        {
+          "row": 6,
+          "short": "Aldosterone activates production of epithelial sodium channels in the distal tubes or collecting ducts, so sodium and water are reabsorbed."
+        }
+      ]
+    },
+    {
+      "h": "When should you think of it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Hypertension with a normal potassium is now the most common picture."
+        },
+        {
+          "row": 11,
+          "short": "So a normal potassium should not stop you screening."
+        },
+        {
+          "row": 31,
+          "short": "Consider it in resistant hypertension, or hypertension with low potassium, an adrenal mass or sleep apnoea."
+        },
+        {
+          "row": 13,
+          "short": "Think of it too with an affected parent, sibling or child, or a family history of early hypertension or young stroke."
+        },
+        {
+          "row": 9,
+          "short": "Low potassium can bring cramps, weakness, tiredness, and thirst with a lot of urine."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "There are no pathognomonic symptoms; hypertension is usually moderate to severe."
+        },
+        {
+          "row": 12,
+          "short": "Consider it in sustained BP > 150/100 mmHg, resistant hypertension, or hypertension with hypokalaemia, an adrenal mass or sleep apnoea."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "The first test is the aldosterone-to-renin ratio."
+        },
+        {
+          "row": 3,
+          "short": "You are looking for high aldosterone with low renin."
+        },
+        {
+          "row": 16,
+          "short": "Diuretics, ACE inhibitors, ARBs and amlodipine-type drugs may hide it, because they stimulate renin."
+        },
+        {
+          "row": 18,
+          "short": "Doxazosin and verapamil don't interfere, so they can be used during the test."
+        },
+        {
+          "row": 30,
+          "short": "If it isn't safe to stop the drugs, test anyway and allow for them when you read the result."
+        },
+        {
+          "row": 19,
+          "short": "A positive ratio generally needs a second test, to exclude a false positive."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "The aldosterone-to-renin ratio that suggests primary aldosteronism depends on the assay and units, so clinicians should know their own laboratory's thresholds."
+        },
+        {
+          "row": 17,
+          "short": "Correct hypokalaemia for a minimum of 24 h, stop any low-sodium diet a few days before, and MRAs and other diuretics at least four weeks before."
+        },
+        {
+          "row": 20,
+          "short": "The confirmatory test for primary aldosteronism is the second step in the diagnosis, following a positive result of the aldosterone-to-renin ratio (ARR): the oral sodium loading test, the saline infusion test, the fludrocortisone suppression test, or the captopril challenge test."
+        }
+      ]
+    },
+    {
+      "h": "One side or both?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Everyone should have an adrenal CT, but its accuracy is limited."
+        },
+        {
+          "row": 23,
+          "short": "It can miss small adenomas, or show a harmless lump instead."
+        },
+        {
+          "row": 21,
+          "short": "Adrenal vein sampling, alongside CT, tells one-sided from two-sided disease."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "One side: the best treatment is surgery, ideally keyhole adrenalectomy."
+        },
+        {
+          "row": 25,
+          "short": "Before surgery, blood pressure should be controlled with a mineralocorticoid antagonist, and low potassium corrected."
+        },
+        {
+          "row": 26,
+          "short": "Both sides, or no surgery possible: spironolactone or eplerenone."
+        }
+      ],
+      "more": [
+        {
+          "row": 28,
+          "short": "Hyperkalaemia may occur after surgery: stop mineralocorticoid antagonists and potassium supplements, and monitor potassium weekly for 4 weeks."
+        }
+      ]
+    },
+    {
+      "h": "Why does finding it matter?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It is the most common curable cause of secondary hypertension."
+        },
+        {
+          "row": 27,
+          "short": "Heart attack, heart failure, stroke and atrial fibrillation are more frequent, whatever the blood pressure."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: High blood pressure",
+          "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A normal potassium should not stop you screening for primary aldosteronism.",
+    "High aldosterone, low renin and hypertension are the hallmarks.",
+    "One-sided disease is best treated with surgery."
+  ],
+  "remember_rows": [
+    [
+      11
+    ],
+    [
+      3
+    ],
+    [
+      24
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Ratio cut-offs"
+    },
+    {
+      "t": "The blood pressure level that should prompt testing"
+    },
+    {
+      "t": "Doses of spironolactone and eplerenone"
+    },
+    {
+      "t": "When adrenal vein sampling can be skipped"
+    }
+  ],
+  "trim": true
+}

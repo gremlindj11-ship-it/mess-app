@@ -1,0 +1,178 @@
+{
+  "topic": "Adverse drug effects",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access articles (CC BY)",
+  "covers": "It covers the types of reaction, who is at risk, prescribing cascades and how to prevent them. Most of it comes from one review of older people.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Many adverse drug reactions can be predicted from how the drug works. Others are unrelated to its effect or its dose. In older adults, the most relevant age-related factor is polypharmacy.",
+  "idea_rows": [
+    2,
+    3,
+    5
+  ],
+  "predict": {
+    "q": "An older person on long-term antipsychotic treatment develops new movement symptoms. What should you think of first?",
+    "opts": [
+      "A new condition that needs its own drug",
+      "Nothing, this is expected with age",
+      "A side effect of the antipsychotic"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Giving anti-Parkinson drugs for movement symptoms caused by an antipsychotic is a typical prescribing cascade.",
+    "rows": [
+      10,
+      8
+    ]
+  },
+  "explain": {
+    "q": "Why can treating a new symptom make things worse?",
+    "check": [
+      "New symptoms should be considered as possible adverse drug reactions",
+      "It gets mistaken for a new condition",
+      "An extra medicine is then prescribed: a prescribing cascade"
+    ],
+    "rows": [
+      8,
+      9
+    ]
+  },
+  "steps": [
+    {
+      "h": "Two main types",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Type A reactions are pharmacologically predictable, and make up most side effects (figure in the full wording)."
+        },
+        {
+          "row": 3,
+          "short": "Type B reactions are unrelated to the drug's pharmacological effect or its dose."
+        },
+        {
+          "row": 13,
+          "short": "Type B reactions are caused by allergic or non-allergic mechanisms involving the immune system, mediators such as histamine, or both."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "The extended types: C (cumulative dose), D (timing), E (withdrawal) and F (failure of treatment)."
+        }
+      ],
+      "table": {
+        "cap": "Type A or type B?",
+        "head": [
+          "Question",
+          "Type A",
+          "Type B"
+        ],
+        "rows": [
+          [
+            "Predictable from the drug's effect?",
+            "Yes",
+            "No, unrelated to it"
+          ],
+          [
+            "How does it happen?",
+            "Through the drug's pharmacology",
+            "Allergic or non-allergic mechanisms"
+          ]
+        ],
+        "claims": [
+          2,
+          3,
+          13
+        ],
+        "rule": "Can you predict it from what the drug does? Then it is type A."
+      }
+    },
+    {
+      "h": "Who gets them?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 5,
+          "short": "In older adults, the most relevant age-related factor is polypharmacy."
+        },
+        {
+          "row": 6,
+          "short": "In a review of preventable drug-related admissions, 51% involved four groups: antiplatelets, diuretics, NSAIDs and anticoagulants."
+        },
+        {
+          "row": 7,
+          "short": "Preventable reactions were commonly linked to prescribing problems, low adherence and too little monitoring."
+        }
+      ]
+    },
+    {
+      "h": "The trap: a prescribing cascade",
+      "section": "Complications",
+      "bridge": "More medicines can follow when a reaction is mistaken for a new condition.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "A prescribing cascade: a reaction is mistaken for a new condition, and an extra medicine is prescribed for it."
+        },
+        {
+          "row": 10,
+          "short": "A typical one: anti-Parkinson drugs given for movement symptoms caused by long-term antipsychotic treatment."
+        }
+      ]
+    },
+    {
+      "h": "Stop it before it starts",
+      "section": "Management",
+      "bridge": "A medication review before prescribing looks for reactions that have already happened.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Before prescribing for an older person with many medicines, a medication review should include herbal remedies, over-the-counter drugs and possible previous reactions."
+        },
+        {
+          "row": 8,
+          "short": "In older people on many medicines, new drugs should be increased slowly, and new symptoms should be considered as possible reactions."
+        },
+        {
+          "row": 12,
+          "short": "Healthcare professionals, patients and caregivers can report suspected side effects through the Yellow Card website or app."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "In an older person on many medicines, a new symptom should be considered a possible drug reaction.",
+    "A prescribing cascade is an extra medicine given for a reaction that was mistaken for a new condition.",
+    "Type A is pharmacologically predictable; type B is unrelated to the drug's effect or its dose."
+  ],
+  "remember_rows": [
+    [
+      8
+    ],
+    [
+      9
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 1
+    },
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "What to report on a Yellow Card for new medicines, older medicines and children"
+    }
+  ]
+}

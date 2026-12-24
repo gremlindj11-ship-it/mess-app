@@ -1,0 +1,16 @@
+# Adverse drug effects: statements written from open sources only. Writer: Claude (gaps chat, 24 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: gov-carbimazole-contraception, pmc5073094, pmc6004000, pmc8149349.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1,10,13p | pathophysiology | most | core | pmc6004000 | b3.s1 | Type A adverse drug reactions | are | pharmacologically predictable, and make up about 80% of side effects.
+1p,10 | pathophysiology | always | core | pmc8149349 | b7.s5 | Type B adverse drug reactions | are unrelated to | the drug's pharmacological effect or its dose.
+2 | pathophysiology | always | extension | pmc8149349 | b7.s6 | In the extended classification of adverse drug reactions, | the added types are | C (cumulative dose), D (timing), E (withdrawal) and F (failure of treatment).
+3 | risk factors | most | core | pmc8149349 | b30.s1 | The most relevant age-related factor behind more adverse drug reactions in older adults | is | polypharmacy.
+4 | risk factors | case | core | pmc8149349 | b21.s2-s3 | In a systematic review of preventable drug-related hospital admissions, 51% | involved only | four groups of drugs: antiplatelets, diuretics, NSAIDs and anticoagulants.
+8 | prevention | often | core | pmc8149349 | b21.s4 | Preventable adverse drug reactions | were commonly linked to | prescribing problems, low adherence and too little monitoring.
+5,6,9p | management | should | core | pmc8149349 | b48.s3 | In older people taking many medicines, new drugs | should be | increased slowly, and new symptoms should be considered as possible adverse drug reactions.
+11,9p | complications | always | core | pmc8149349 | b48.s5 | A prescribing cascade | happens when | an extra medicine is prescribed for an adverse drug reaction that was mistaken for a new condition.
+11p | complications | case | core | pmc8149349 | b48.s6 | A typical prescribing cascade | is | giving anti-Parkinson drugs for movement symptoms caused by long-term antipsychotic treatment.
+12 | management | should | core | pmc8149349 | b48.s2 | Before prescribing for an older person with many medicines, a medication review | should include | herbal remedies and over-the-counter drugs, and possible previous adverse drug reactions.
+7 | management | may | core | gov-carbimazole-contraception | b16.s1 | Healthcare professionals, patients and caregivers | can report | suspected side effects through the Yellow Card website or app.
+1p,10 | mechanism | always | core | pmc5073094 | b3.s3 | Type B adverse drug reactions | are caused by | allergic or non-allergic mechanisms involving the immune system, mediators such as histamine, or both.

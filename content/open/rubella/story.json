@@ -1,0 +1,250 @@
+{
+  "topic": "Rubella",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how rubella spreads, the rash, telling it from measles, testing, what to do in pregnancy, congenital rubella syndrome and vaccination.",
+  "not_covered": "The gaps list timing of repeat blood tests in pregnancy, specialist fetal follow-up and care of an affected baby.",
+  "idea": "For most people rubella is a mild rash. For a baby in early pregnancy it can be a disaster, so the question is always who else was in the room.",
+  "idea_rows": [
+    6,
+    23,
+    26
+  ],
+  "predict": {
+    "q": "A pregnant woman has been near a child with rubella, and nobody knows if she is immune. What do you send?",
+    "opts": [
+      "Rubella IgG only",
+      "Nothing unless she gets a rash",
+      "Rubella IgM and IgG"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "Pregnant women exposed to rubella whose immunity is unknown should have both IgM and IgG measured. Some people with rubella have no rash at all.",
+    "rows": [
+      15,
+      7
+    ]
+  },
+  "explain": {
+    "q": "Why does rubella matter in pregnancy, and what do you do after a contact?",
+    "check": [
+      "It can cause miscarriage, fetal death or birth defects",
+      "The risk is highest early in pregnancy",
+      "If immunity is unknown, measure IgM and IgG"
+    ],
+    "rows": [
+      23,
+      26,
+      15
+    ]
+  },
+  "steps": [
+    {
+      "h": "What does it look like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "A spotty rash that starts on the face or behind the ears, then moves to the body."
+        },
+        {
+          "row": 10,
+          "short": "Swollen glands behind the ears or at the base of the skull. Measles doesn't do that."
+        },
+        {
+          "row": 11,
+          "short": "No Koplik spots. Those are measles."
+        },
+        {
+          "row": 9,
+          "short": "Sore finger, wrist or knee joints, especially in adults."
+        },
+        {
+          "row": 7,
+          "short": "Some have no rash at all."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "Fever, cough, runny nose, headache, sore throat and sore, red eyes can occur."
+        }
+      ]
+    },
+    {
+      "h": "What if someone pregnant is exposed?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "A new rash or close contact in pregnancy needs an urgent call to the maternity team."
+        },
+        {
+          "row": 15,
+          "short": "If her immunity is unknown, measure both IgM and IgG."
+        },
+        {
+          "row": 26,
+          "short": "The risk to the baby is highest early on."
+        },
+        {
+          "row": 30,
+          "short": "Ibuprofen should be avoided in pregnancy unless a doctor or pharmacist advises it."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "Rubella in the first half of pregnancy, in a woman who is not immune, can have serious consequences for the unborn baby."
+        },
+        {
+          "row": 27,
+          "short": "Rubella is not thought to be a risk to the baby after week 20 of pregnancy."
+        }
+      ]
+    },
+    {
+      "h": "What can it do to the baby?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Miscarriage, fetal death, or congenital rubella syndrome."
+        },
+        {
+          "row": 24,
+          "short": "The syndrome: cataracts, heart defects such as a patent ductus arteriosus, and deafness."
+        },
+        {
+          "row": 25,
+          "short": "Diabetes and thyroid disease can come too."
+        },
+        {
+          "row": 4,
+          "short": "The virus kills cells and stops them dividing."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 12,
+          "short": "PCR on a throat or nose swab or urine, or antibodies in the blood."
+        },
+        {
+          "row": 22,
+          "short": "It is notifiable, so report it."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "Serum IgM can be used to diagnose acute infection; it is typically present 4–5 days after the rash appears."
+        },
+        {
+          "row": 14,
+          "short": "IgG is typically used to assess evidence of immunity, such as during pregnancy."
+        },
+        {
+          "row": 16,
+          "short": "Positive RT-PCR samples, or rubella IgM within the first 6 months of life, indicate congenital infection."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 18,
+          "short": "No antiviral works, so treatment is supportive."
+        },
+        {
+          "row": 17,
+          "short": "It usually gets better by itself."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "The virus spreads throughout the vascular system, and infects the placenta in cases of infection early in pregnancy."
+        },
+        {
+          "row": 19,
+          "short": "Paracetamol can be taken for discomfort, or ibuprofen in people who are not pregnant."
+        },
+        {
+          "row": 21,
+          "short": "People with rubella should stay away from school, nursery or other settings until 5 days after the rash started."
+        }
+      ]
+    },
+    {
+      "h": "How do you prevent it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 28,
+          "short": "The MMRV vaccine can prevent it, and all young children are offered it."
+        },
+        {
+          "row": 29,
+          "short": "MMR is not suitable in pregnancy."
+        },
+        {
+          "row": 2,
+          "short": "It spreads by coughs, sneezes and saliva."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Rubella",
+          "url": "https://www.nhs.uk/conditions/rubella/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Exposed in pregnancy with unknown immunity: measure IgM and IgG.",
+    "MMR is not suitable in pregnancy.",
+    "Rubella in pregnancy can cause miscarriage, fetal death or birth defects."
+  ],
+  "remember_rows": [
+    [
+      15
+    ],
+    [
+      29
+    ],
+    [
+      23
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Timing of repeat blood tests in pregnancy"
+    },
+    {
+      "t": "Fetal medicine follow-up"
+    },
+    {
+      "t": "Care of a baby with congenital rubella syndrome"
+    },
+    {
+      "t": "Vaccine after the birth for a woman who isn't immune"
+    },
+    {
+      "t": "Other infections to test for after a rash in pregnancy, such as parvovirus, measles and chickenpox"
+    }
+  ],
+  "trim": true
+}

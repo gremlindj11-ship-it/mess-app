@@ -1,0 +1,239 @@
+{
+  "topic": "Human factors and patient safety",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "open-access articles",
+  "covers": "It covers why errors happen, how teams prevent them, the duty of candour, and learning from incidents.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Harm usually needs several safeguards to fail at once. That is why safety work looks at the system as well as the person who made the last mistake.",
+  "idea_rows": [
+    2,
+    3,
+    4
+  ],
+  "predict": {
+    "q": "You almost give a patient the wrong drug, but it is caught in time (a near miss). Does your professional duty of candour still apply?",
+    "opts": [
+      "No, there was no harm",
+      "Yes",
+      "Only if the patient asks"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "The professional duty of candour applies to clinicians, and includes low harm and even near misses.",
+    "rows": [
+      16
+    ]
+  },
+  "explain": {
+    "q": "How do the professional and statutory duties of candour differ?",
+    "check": [
+      "The professional duty applies to clinicians, and includes low harm and even near misses",
+      "The statutory duty applies to organisations, and not to near misses or harm below moderate"
+    ],
+    "rows": [
+      16,
+      17,
+      19
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why do errors reach patients?",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Swiss cheese model: every safeguard has weaknesses, like holes in slices of cheese. Harm happens when the holes in every layer line up for a moment."
+        },
+        {
+          "row": 4,
+          "short": "So errors come not only from individual actions, but from weaknesses in the system."
+        },
+        {
+          "row": 7,
+          "short": "In surgery, human error includes a distracted surgeon, a team not aware of a possible error, and miscommunication within the team."
+        },
+        {
+          "row": 8,
+          "short": "Working conditions such as increased workload and pressure on clinicians can make it harder to meet the standards needed for patient safety and effective teamwork."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "The human factors approach recognises that human error often results from factors in the individual surgeon together with factors in the system they work in."
+        },
+        {
+          "row": 25,
+          "short": "Crew resource management began in aviation in the late 1970s, after disasters in which poor communication and cockpit hierarchy were major factors."
+        }
+      ]
+    },
+    {
+      "h": "How do teams close the holes?",
+      "bridge": "If harm takes several failures, one person who notices can still stop it.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Situational awareness needs continuous monitoring, briefing and debriefing, anticipating, planning and staying vigilant."
+        },
+        {
+          "row": 15,
+          "short": "In a safe team, people should feel comfortable speaking up at any time, without fear of punishment, humiliation or intimidation."
+        },
+        {
+          "row": 13,
+          "short": "The WHO Surgical Safety Checklist has helped to improve teamwork, communication and patient outcomes after operations."
+        },
+        {
+          "row": 12,
+          "short": "Surgical time-outs are designed to promote situation awareness, teamwork and error prevention."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Briefing and debriefing are ways for a team to share and gather information."
+        },
+        {
+          "row": 11,
+          "short": "Two international standards aim to reduce never events in surgery: the WHO Surgical Safety Checklist, and counting all items used during an operation."
+        }
+      ]
+    },
+    {
+      "h": "Never events",
+      "bridge": "Some harms should never get through every layer.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "The NHS defines never events as fully preventable serious incidents."
+        },
+        {
+          "row": 6,
+          "short": "Major never events around surgery include operating on the wrong site and leaving a foreign item inside the patient."
+        },
+        {
+          "row": 14,
+          "short": "One study gives incomplete compliance with surgical safety standards as a reason why never events have not become less common."
+        }
+      ]
+    },
+    {
+      "h": "When something goes wrong",
+      "bridge": "The patient is owed the truth, and the duty sits in two places.",
+      "pts": [
+        {
+          "row": 16,
+          "short": "The professional duty of candour applies to clinicians, and includes low harm and even near misses."
+        },
+        {
+          "row": 17,
+          "short": "The statutory duty of candour applies to organisations, mainly NHS trusts and others regulated by the Care Quality Commission."
+        },
+        {
+          "row": 20,
+          "short": "After a notifiable safety incident, the organisation must tell and support the patient or family, be truthful, advise and apologise, then follow up in writing."
+        },
+        {
+          "row": 21,
+          "short": "Saying sorry is not an admission of liability."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "In hospital, a notifiable incident is unintended or unexpected and could cause, or appears to have caused, death, severe or moderate harm, or prolonged psychological harm."
+        },
+        {
+          "row": 19,
+          "short": "The statutory duty of candour does not apply to near misses or harm below moderate."
+        }
+      ],
+      "table": {
+        "cap": "Two duties of candour",
+        "head": [
+          "",
+          "Professional duty",
+          "Statutory duty"
+        ],
+        "rows": [
+          [
+            "Who has it?",
+            "Clinicians",
+            "Organisations"
+          ],
+          [
+            "Near misses?",
+            "Yes",
+            "No"
+          ],
+          [
+            "Low harm?",
+            "Yes",
+            "No: moderate harm or worse, or prolonged psychological harm (hospital care)"
+          ]
+        ],
+        "claims": [
+          16,
+          17,
+          18,
+          19
+        ],
+        "rule": "The professional duty is yours and is wider. The statutory duty belongs to the organisation."
+      }
+    },
+    {
+      "h": "Learn from it",
+      "bridge": "Telling the patient is not the end. The holes are still there.",
+      "pts": [
+        {
+          "row": 22,
+          "short": "The Patient Safety Incident Response Framework aims to make learning from incidents more proactive, proportionate, flexible, equitable and fair."
+        },
+        {
+          "row": 23,
+          "short": "In a review of studies from the English NHS, barriers to reporting incidents included time, a culture of blame and lack of feedback."
+        },
+        {
+          "row": 24,
+          "short": "After a patient safety incident, healthcare staff need timely and personalised support."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Look at the system, not only the person.",
+    "Your professional duty of candour includes near misses.",
+    "Saying sorry is not an admission of liability."
+  ],
+  "remember_rows": [
+    [
+      4
+    ],
+    [
+      16
+    ],
+    [
+      21
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How to report an incident where you work"
+    },
+    {
+      "t": "The current list of never events, which is under review"
+    },
+    {
+      "t": "Fatigue and handover"
+    }
+  ]
+}

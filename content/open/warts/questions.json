@@ -1,0 +1,269 @@
+{
+ "topic": "Warts",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "wart-sba-wait",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat or wait?",
+   "stem": "A 9-year-old boy has two small, rough papules on the back of his hand. They have been there for three months and do not hurt or bleed. They do not bother him. His father asks whether they need treatment. He is otherwise healthy.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "They can be left to clear by themselves",
+     "role": "key",
+     "rows": [
+      13,
+      15
+     ]
+    },
+    {
+     "t": "They should be frozen at the next clinic",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      15
+     ],
+     "why": "Freezing is an option when a wart is bothersome, painful or keeps coming back."
+    },
+    {
+     "t": "They need referral to a dermatologist",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Referral might follow failed treatment or a facial wart."
+    },
+    {
+     "t": "They need a biopsy to confirm the cause",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Warts are diagnosed mainly by looking at them."
+    },
+    {
+     "t": "They need treatment at a podiatry clinic",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "A podiatrist may see people with verrucas that affect walking."
+    }
+   ],
+   "idea": "Warts usually go away without treatment, so a wart that causes no trouble can be left."
+  },
+  {
+   "id": "wart-sba-salicylic",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat or wait?",
+   "stem": "A 24-year-old woman has a common wart on her index finger that catches on her clothes. It has been there for a year and she would like it treated. She has had no treatment so far. It has not bled or changed. She has no other skin problems.",
+   "task": "Which treatment has the best evidence as a first step?",
+   "options": [
+    {
+     "t": "Topical salicylic acid",
+     "role": "key",
+     "rows": [
+      16,
+      15
+     ]
+    },
+    {
+     "t": "Liquid nitrogen cryotherapy",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      19
+     ],
+     "why": "Cryotherapy is an option, but its evidence is less convincing than that for salicylic acid."
+    },
+    {
+     "t": "Injected immunotherapy",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "The evidence for immunotherapy is less convincing."
+    },
+    {
+     "t": "Topical hydrocortisone",
+     "role": "do not",
+     "rows": [
+      14,
+      16
+     ],
+     "why": "This would not treat the virus, and clearance depends on cell-mediated immunity."
+    },
+    {
+     "t": "Referral for surgical removal",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Referral might follow when treatment has not worked."
+    }
+   ],
+   "idea": "Topical salicylic acid has the better evidence for cutaneous warts."
+  },
+  {
+   "id": "wart-sba-callus",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Wart or callus?",
+   "stem": "A 31-year-old swimmer has a painful spot under the ball of his foot. It hurts more when pinched from the sides than when pressed. The normal skin lines stop at its edge, and paring it shows pinpoint bleeding.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Plantar wart",
+     "role": "key",
+     "rows": [
+      10,
+      6,
+      8
+     ]
+    },
+    {
+     "t": "Callus",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Callus does not interrupt the skin lines and lacks the dots of a wart."
+    },
+    {
+     "t": "Actinic keratosis",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "That is a scaly lesion of sun-exposed skin, not of the sole."
+    },
+    {
+     "t": "Contact dermatitis",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This would give an itchy rash, not a single spot with pinpoint bleeding."
+    },
+    {
+     "t": "Pressure ulcer",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "He is active, and the skin is thickened, not broken down."
+    }
+   ],
+   "idea": "Pain on pinching, lost skin lines and pinpoint bleeding point to a plantar wart."
+  },
+  {
+   "id": "wart-sba-change",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Genital warts and warning signs",
+   "stem": "A 67-year-old man has treated a wart on the back of his hand with a pharmacy product for four months. It has doubled in size, changed colour and now bleeds. He works outdoors. He asks whether he should buy a stronger product.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Have the lesion assessed by a doctor",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Continue the same product for longer",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      17
+     ],
+     "why": "These products do not always work, but bleeding and change need assessment first."
+    },
+    {
+     "t": "Switch to a pharmacy freezing spray",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      17
+     ],
+     "why": "Another product would delay the diagnosis of a changing lesion."
+    },
+    {
+     "t": "Leave it to clear by itself",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      28
+     ],
+     "why": "Waiting suits a stable wart, not one that bleeds and changes."
+    },
+    {
+     "t": "Cover it to prevent spread",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      28
+     ],
+     "why": "Limiting spread does not address a changing lesion."
+    }
+   ],
+   "idea": "A wart that bleeds or changes in appearance should be assessed."
+  },
+  {
+   "id": "wart-sba-pregnancy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Genital warts and warning signs",
+   "stem": "A 28-year-old woman who is 20 weeks pregnant has several small genital warts. They have been confirmed at a sexual health clinic. They are sore, and she would like them treated. She has no other infections and the pregnancy is going well.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Cryotherapy",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Pharmacy salicylic acid",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      16
+     ],
+     "why": "Salicylic acid is used for skin warts elsewhere; genital warts are treated at a clinic."
+    },
+    {
+     "t": "The HPV vaccine",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "The vaccine lowers the chance of infection; it is not the treatment for warts already present."
+    },
+    {
+     "t": "Biopsy of each lesion",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Genital warts are frequently diagnosed by appearance, without biopsy."
+    },
+    {
+     "t": "Referral to podiatry",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "A podiatrist treats warts on the feet."
+    }
+   ],
+   "idea": "In pregnancy with several genital warts, cryotherapy is the treatment of choice because it acts locally."
+  }
+ ]
+}

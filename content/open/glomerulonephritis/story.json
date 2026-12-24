@@ -1,0 +1,230 @@
+{
+  "topic": "Glomerulonephritis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what damages the glomeruli, the nephritic picture, IgA nephropathy, post-streptococcal and rapidly progressive disease, tests, supportive treatment and immunosuppression.",
+  "not_covered": "The gaps list treatment of anti-GBM disease and lupus nephritis, care after a streptococcal infection and drug doses.",
+  "idea": "The kidneys' filters are damaged, often by the immune system. They let blood and protein out, and hold salt and water in.",
+  "idea_rows": [
+    2,
+    5,
+    8
+  ],
+  "steps": [
+    {
+      "h": "How does it show?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Mild disease has no symptoms. It turns up on a blood or urine test."
+        },
+        {
+          "row": 8,
+          "short": "Severe: dark urine from blood, or frothy urine from protein."
+        },
+        {
+          "row": 5,
+          "short": "Salt and water are kept in, so the legs swell and blood pressure rises."
+        },
+        {
+          "row": 9,
+          "short": "Misshapen red cells, red cell casts and a rising creatinine point to nephritic rather than nephrotic syndrome."
+        },
+        {
+          "row": 28,
+          "short": "Acute tubular injury and interstitial nephritis can mimic it. The urine and the story tell them apart."
+        }
+      ]
+    },
+    {
+      "h": "Is it an emergency?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Kidney function falling fast is rapidly progressive glomerulonephritis. ANCA and anti-GBM disease almost always come on fast."
+        },
+        {
+          "row": 16,
+          "short": "Act immediately, or the kidneys may never recover."
+        },
+        {
+          "row": 18,
+          "short": "In ANCA disease: microscopic blood, some protein and a fast fall in GFR."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "Fast means over days to weeks."
+        }
+      ]
+    },
+    {
+      "h": "What sets it off?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Often the immune system attacks the glomeruli, the tiny filters."
+        },
+        {
+          "row": 4,
+          "short": "Causes include lupus, vasculitis, HIV, hepatitis B and C, endocarditis, some cancers and some medicines."
+        },
+        {
+          "row": 6,
+          "short": "The swelling comes mainly from raised pressure in the vessels: the GFR is low and renin-angiotensin-aldosterone is switched on."
+        }
+      ]
+    },
+    {
+      "h": "Which kind?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 10,
+          "short": "IgA nephropathy is the most common worldwide. IgA settles in the mesangium."
+        },
+        {
+          "row": 11,
+          "short": "In adults it is most often found as blood in the urine without symptoms."
+        },
+        {
+          "row": 12,
+          "short": "Less often, the urine is visibly bloody at the same time as a cold or gut infection."
+        },
+        {
+          "row": 13,
+          "short": "After a streptococcal infection, it is typically weeks later instead."
+        },
+        {
+          "row": 29,
+          "short": "Young, with hearing loss as well: think of Alport syndrome, even without a family history."
+        }
+      ]
+    },
+    {
+      "h": "Find the cause",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Start with creatinine, protein in the blood, and a urine test for blood and protein."
+        },
+        {
+          "row": 20,
+          "short": "C3 or C4 low: immune complexes or complement. Usually normal in IgA, ANCA and anti-GBM disease."
+        },
+        {
+          "row": 17,
+          "short": "Suspect vasculitis or a rapid fall: ANCA is essential."
+        },
+        {
+          "row": 21,
+          "short": "An ultrasound shows kidney size and blockage. A biopsy may be needed."
+        }
+      ]
+    },
+    {
+      "h": "Treat it",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "An ACE inhibitor or another blood pressure medicine helps protect the kidneys."
+        },
+        {
+          "row": 24,
+          "short": "IgA nephropathy that isn't falling fast: supportive care comes first."
+        },
+        {
+          "row": 25,
+          "short": "Keep immunosuppression for people still at high risk after that."
+        },
+        {
+          "row": 26,
+          "short": "ANCA disease: high-dose steroids with cyclophosphamide or rituximab."
+        },
+        {
+          "row": 27,
+          "short": "Later: high blood pressure, high cholesterol, clots, chronic kidney disease and kidney failure."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Glomerulonephritis",
+          "url": "https://www.nhs.uk/conditions/glomerulonephritis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Swelling, high blood pressure and blood in the urine: think of the glomeruli.",
+    "Blood in the urine without symptoms is how IgA nephropathy most often shows itself.",
+    "ANCA disease: high-dose steroids with cyclophosphamide or rituximab."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How anti-GBM disease and lupus nephritis are treated"
+    },
+    {
+      "t": "How children are followed up after post-streptococcal disease"
+    },
+    {
+      "t": "Drug doses and how long treatment lasts"
+    },
+    {
+      "t": "When dialysis is needed"
+    }
+  ],
+  "predict": {
+    "q": "Someone feels well, but a routine test finds blood in the urine and nothing else. Can glomerulonephritis be the cause?",
+    "opts": [
+      "No, it always makes the urine dark",
+      "No, it always causes swelling",
+      "Yes, IgA nephropathy most often shows up like this"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "In adults, IgA nephropathy most often presents as blood in the urine with no symptoms, with or without protein.",
+    "rows": [
+      11,
+      7
+    ]
+  },
+  "explain": {
+    "q": "How does the most common glomerulonephritis usually come to light?",
+    "check": [
+      "IgA nephropathy is the most common worldwide",
+      "It is usually blood in the urine without symptoms",
+      "Mild disease is found on tests done for another reason"
+    ],
+    "rows": [
+      10,
+      11,
+      7
+    ]
+  },
+  "remember_rows": [
+    [
+      5,
+      8
+    ],
+    [
+      11
+    ],
+    [
+      26
+    ]
+  ],
+  "trim": true
+}

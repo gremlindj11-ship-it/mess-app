@@ -1,0 +1,279 @@
+{
+  "topic": "Metabolic syndrome",
+  "writer": "claude",
+  "written": "2026-12-22",
+  "questions": [
+    {
+      "id": "mets-sba-lipid",
+      "kind": "threshold",
+      "answer_first": true,
+      "story_step": "How it is found",
+      "stem": "A 51-year-old man has a check-up. He feels well. His waist is above the limit for central obesity and his blood pressure is 146/92 mmHg on repeat readings. His fasting glucose and HDL cholesterol are normal. More of his blood results are awaited.",
+      "task": "Which further result would count towards a diagnosis of metabolic syndrome?",
+      "options": [
+        {
+          "t": "Raised triglycerides",
+          "role": "key",
+          "rows": [
+            14
+          ]
+        },
+        {
+          "t": "Raised fasting insulin",
+          "role": "elsewhere",
+          "rows": [
+            16,
+            14
+          ],
+          "why": "Insulin resistance underlies the syndrome, but blood insulin is not one of the criteria."
+        },
+        {
+          "t": "Raised C-reactive protein",
+          "role": "elsewhere",
+          "rows": [
+            8,
+            14
+          ],
+          "why": "It is seen in people with the syndrome, but it is not one of the diagnostic findings."
+        },
+        {
+          "t": "Raised urate",
+          "role": "elsewhere",
+          "rows": [
+            27,
+            14
+          ],
+          "why": "Gout may be more likely in metabolic syndrome, but urate is not a diagnostic finding."
+        },
+        {
+          "t": "Raised liver enzymes",
+          "role": "elsewhere",
+          "rows": [
+            28,
+            14
+          ],
+          "why": "Fatty liver often goes with it, but liver enzymes are not a diagnostic finding."
+        }
+      ],
+      "idea": "Three abnormal findings qualify: from raised blood pressure, raised triglycerides, lowered HDL cholesterol, raised fasting glucose and central obesity."
+    },
+    {
+      "id": "mets-sba-first",
+      "kind": "next step",
+      "answer_first": true,
+      "story_step": "Treatment",
+      "stem": "A 46-year-old woman has central obesity, slightly raised triglycerides and a fasting glucose that is raised but below the diabetes range. Her blood pressure is normal, her ten-year cardiovascular risk is low, and she takes no medicines. She asks what would do most to reverse this.",
+      "task": "Which is the most appropriate first treatment?",
+      "options": [
+        {
+          "t": "Weight loss through diet and exercise",
+          "role": "key",
+          "rows": [
+            20,
+            22
+          ]
+        },
+        {
+          "t": "Metformin with her usual diet",
+          "role": "elsewhere",
+          "rows": [
+            22,
+            21
+          ],
+          "why": "Metformin lowered new cases compared with placebo, but less than lifestyle change did."
+        },
+        {
+          "t": "A statin with yearly blood tests",
+          "role": "elsewhere",
+          "rows": [
+            21,
+            25
+          ],
+          "why": "Medicines may be offered to improve cholesterol; her cardiovascular risk is low and lifestyle change comes first."
+        },
+        {
+          "t": "An ACE inhibitor at a low dose",
+          "role": "elsewhere",
+          "rows": [
+            21,
+            14
+          ],
+          "why": "This would treat raised blood pressure, and hers is normal."
+        },
+        {
+          "t": "Monitoring until diabetes develops",
+          "role": "do not",
+          "rows": [
+            26,
+            20
+          ],
+          "why": "The syndrome already raises the risk of diabetes and cardiovascular disease, so it should be treated."
+        }
+      ],
+      "idea": "Treatment for metabolic syndrome usually involves making changes to lifestyle, which prevented more cases than metformin."
+    },
+    {
+      "id": "mets-sba-olanz",
+      "kind": "safety",
+      "answer_first": true,
+      "story_step": "The cluster",
+      "stem": "A 27-year-old man with schizophrenia has gained 9 kg in the four months since he started olanzapine. His psychosis is well controlled. He feels well and has no thirst or urinary symptoms.",
+      "task": "Which set of checks is most appropriate now?",
+      "options": [
+        {
+          "t": "Waist, blood pressure, glucose and lipids",
+          "role": "key",
+          "rows": [
+            18,
+            11,
+            12
+          ]
+        },
+        {
+          "t": "Body mass index with fasting insulin",
+          "role": "elsewhere",
+          "rows": [
+            16,
+            17
+          ],
+          "why": "Insulin is not one of the criteria, and body mass index has to be read with waist circumference."
+        },
+        {
+          "t": "C-reactive protein and interleukin-6",
+          "role": "elsewhere",
+          "rows": [
+            8,
+            14
+          ],
+          "why": "These may be raised in the syndrome but do not diagnose it."
+        },
+        {
+          "t": "Genetic tests for metabolic disorders",
+          "role": "elsewhere",
+          "rows": [
+            19,
+            11
+          ],
+          "why": "Metabolic disorders are rare genetic conditions; weight gain on olanzapine points elsewhere."
+        },
+        {
+          "t": "Glucose, if he becomes thirsty",
+          "role": "do not",
+          "rows": [
+            13,
+            12
+          ],
+          "why": "Metabolic syndrome may cause no symptoms, so waiting for them delays the diagnosis."
+        }
+      ],
+      "idea": "Olanzapine may be associated with metabolic syndrome, which is checked with waist, blood pressure, glucose and blood fats."
+    },
+    {
+      "id": "mets-sba-hdl",
+      "kind": "why",
+      "answer_first": true,
+      "story_step": "How the parts connect",
+      "stem": "A 55-year-old man with metabolic syndrome has raised triglycerides and a low HDL cholesterol. He asks why his 'good' cholesterol is low when he eats little fat.",
+      "task": "What best explains the low HDL cholesterol?",
+      "options": [
+        {
+          "t": "Triglyceride transfer speeds HDL clearance",
+          "role": "key",
+          "rows": [
+            6
+          ]
+        },
+        {
+          "t": "Inflammation stops the liver making HDL",
+          "role": "elsewhere",
+          "rows": [
+            8,
+            6
+          ],
+          "why": "There is a pro-inflammatory state, but the low HDL follows triglyceride transfer and faster clearance."
+        },
+        {
+          "t": "Insulin loses its effect on blood vessels",
+          "role": "elsewhere",
+          "rows": [
+            7
+          ],
+          "why": "This contributes to the hypertension, not to the low HDL."
+        },
+        {
+          "t": "Visceral fat takes up HDL directly",
+          "role": "elsewhere",
+          "rows": [
+            5,
+            6
+          ],
+          "why": "Visceral fat matters because it sends free fatty acids to the liver."
+        },
+        {
+          "t": "Free fatty acids fall as fat is stored",
+          "role": "do not",
+          "rows": [
+            4,
+            6
+          ],
+          "why": "Free fatty acids rise, because insulin no longer blocks lipolysis properly."
+        }
+      ],
+      "idea": "In insulin resistance, triglyceride-rich VLDL passes triglyceride to HDL, so HDL is cleared faster and its level falls."
+    },
+    {
+      "id": "mets-sba-statin",
+      "kind": "safety",
+      "answer_first": true,
+      "story_step": "Treatment",
+      "stem": "A 60-year-old woman with metabolic syndrome starts atorvastatin because her cardiovascular risk is high. Her glucose is normal. She has no muscle pain and her baseline liver tests are normal.",
+      "task": "Because of her metabolic syndrome, which new problem needs particular attention during treatment?",
+      "options": [
+        {
+          "t": "Type 2 diabetes",
+          "role": "key",
+          "rows": [
+            24,
+            25
+          ]
+        },
+        {
+          "t": "Gout",
+          "role": "elsewhere",
+          "rows": [
+            27,
+            24
+          ],
+          "why": "Metabolic syndrome may make gout more likely, but it is not the statin effect that it increases."
+        },
+        {
+          "t": "Osteoarthritis",
+          "role": "elsewhere",
+          "rows": [
+            27,
+            24
+          ],
+          "why": "It may be more likely with metabolic syndrome, but it is not a reason to monitor statin treatment."
+        },
+        {
+          "t": "Muscular symptoms",
+          "role": "elsewhere",
+          "rows": [
+            25
+          ],
+          "why": "These need monitoring in anyone on a statin, not particularly in metabolic syndrome."
+        },
+        {
+          "t": "Raised blood pressure",
+          "role": "elsewhere",
+          "rows": [
+            7,
+            25
+          ],
+          "why": "It is part of the syndrome, not something monitored for as a statin effect."
+        }
+      ],
+      "idea": "Patients on statins must be monitored for diabetes, especially if they have metabolic syndrome or prediabetes."
+    }
+  ]
+}
