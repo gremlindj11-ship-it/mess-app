@@ -1,0 +1,142 @@
+{
+  "topic": "Aspirin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how aspirin stops platelets clumping, when low-dose aspirin is used, its side effects and cautions, and how salicylate poisoning presents and is treated.",
+  "not_covered": "The gaps list doses, activated charcoal and the blood levels that guide treatment of poisoning.",
+  "idea": "Aspirin permanently stops platelets making thromboxane, which prevents clots but raises the risk of bleeding.",
+  "idea_rows": [
+    2,
+    3,
+    4,
+    9
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Aspirin irreversibly blocks cyclo-oxygenase, so less prostaglandin and thromboxane is made.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Its antithrombotic effect comes mainly from less thromboxane, which promotes platelet clumping."
+        },
+        {
+          "row": 4,
+          "short": "The effect on each platelet is permanent, and wears off only as new platelets are made."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Low-dose aspirin can lower the chance of a heart attack or stroke.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "In healthy older people without cardiovascular disease, it raised major bleeding without improving prevention."
+        },
+        {
+          "row": 7,
+          "short": "After confirmed upper gastrointestinal bleeding, aspirin taken only for primary prevention should be stopped."
+        },
+        {
+          "row": 8,
+          "short": "In pregnancy, low-dose aspirin may be recommended to prevent pre-eclampsia; higher doses for pain are not recommended."
+        },
+        {
+          "row": 15,
+          "short": "People taking it regularly should keep taking it unless advised to stop."
+        }
+      ]
+    },
+    {
+      "h": "Bleeding and other side effects",
+      "bridge": "Aspirin causes gut bleeding, because it reduces the protective effect of prostaglandins.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "The risk of serious bleeding is higher in older people; a proton pump inhibitor can markedly lower the risk of gut complications."
+        },
+        {
+          "row": 11,
+          "short": "Aspirin can trigger bronchospasm, asthma attacks and other hypersensitivity reactions."
+        }
+      ]
+    },
+    {
+      "h": "Cautions and interactions",
+      "bridge": "Aspirin does not suit everyone.",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Do not give it to children, because it can rarely cause Reye's syndrome."
+        },
+        {
+          "row": 12,
+          "short": "It may not suit people with a past NSAID reaction, a stomach ulcer, asthma, heart failure, or liver, kidney or clotting problems."
+        },
+        {
+          "row": 14,
+          "short": "It may not mix well with anticoagulants, other NSAIDs, methotrexate, some steroids and some antidepressants."
+        }
+      ]
+    },
+    {
+      "h": "Salicylate poisoning",
+      "bridge": "Salicylate poisoning can cause vomiting, tinnitus, confusion, seizures and coma.",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Respiratory alkalosis can come first; metabolic acidosis and low potassium follow as poisoning worsens."
+        },
+        {
+          "row": 20,
+          "short": "One salicylate level is often not enough; repeated levels are needed."
+        },
+        {
+          "row": 21,
+          "short": "A sodium bicarbonate infusion corrects acidosis, helps the urine clear salicylate and moves salicylate out of cells."
+        },
+        {
+          "row": 22,
+          "short": "Potassium must be kept normal, because the urine cannot be made alkaline while it is low."
+        },
+        {
+          "row": 23,
+          "short": "With coma or seizures, haemodialysis should be carried out whatever the blood level, unless there is another explanation."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Aspirin",
+          "url": "https://www.nhs.uk/medicines/low-dose-aspirin/about-low-dose-aspirin/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Aspirin's effect on each platelet is permanent.",
+    "Aspirin must not be given to children, because of Reye's syndrome.",
+    "One early salicylate level is often not enough after an overdose."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "Activated charcoal in poisoning"
+    },
+    {
+      "t": "Salicylate levels that guide treatment"
+    },
+    {
+      "t": "When to stop aspirin before surgery"
+    }
+  ]
+}

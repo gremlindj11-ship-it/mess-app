@@ -1,0 +1,279 @@
+{
+ "topic": "Typhoid",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "typhoid-sba-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Culture the blood",
+   "stem": "A 26-year-old woman returned from Pakistan ten days ago after visiting family. Over the past week her temperature has climbed a little each evening. She has a headache, dry cough and constipation. Temperature is 39.4°C and pulse 84/min. The spleen is just palpable. Three malaria tests are negative. No antibiotics have been given.",
+   "task": "Which investigation is most likely to confirm the diagnosis?",
+   "options": [
+    {
+     "t": "Blood cultures",
+     "role": "key",
+     "rows": [
+      12,
+      6
+     ]
+    },
+    {
+     "t": "Widal test",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      12
+     ],
+     "why": "This can give false positives, because other bacteria carry the same antigens."
+    },
+    {
+     "t": "Chest X-ray",
+     "role": "do not",
+     "rows": [
+      6,
+      12
+     ],
+     "why": "Cough is part of this illness, and an X-ray would not identify the organism."
+    },
+    {
+     "t": "Abdominal ultrasound",
+     "role": "do not",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "This may confirm an enlarged spleen but not its cause."
+    },
+    {
+     "t": "Urine microscopy",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "Urine is tested too, but blood culture is the test of choice."
+    }
+   ],
+   "idea": "Blood cultures are the test of choice for typhoid and are best taken before antibiotics."
+  },
+  {
+   "id": "typhoid-sba-perf",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When it goes wrong",
+   "stem": "A 33-year-old man is in hospital with culture-confirmed typhoid and has had ten days of fever. This morning he developed sudden severe abdominal pain. He is lying still, with a rigid abdomen and absent bowel sounds. Pulse is 128/min and blood pressure 92/58 mmHg. His stool is brown.",
+   "task": "What is the most likely complication?",
+   "options": [
+    {
+     "t": "Intestinal perforation",
+     "role": "key",
+     "rows": [
+      24,
+      23,
+      20
+     ]
+    },
+    {
+     "t": "Gastrointestinal bleeding",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "This can also occur, but it causes black or bloody stool and not a rigid abdomen."
+    },
+    {
+     "t": "Relapse of infection",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is a return of fever after treatment, not a sudden rigid abdomen."
+    },
+    {
+     "t": "Acute hepatitis",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This can complicate typhoid, but it causes jaundice and raised liver enzymes."
+    },
+    {
+     "t": "Paralytic ileus alone",
+     "role": "do not",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "Bowel sounds may be absent, but a rigid abdomen with shock indicates peritonitis."
+    }
+   ],
+   "idea": "Typhoid fever may progress to intestinal perforation, which causes peritonitis."
+  },
+  {
+   "id": "typhoid-sba-sens",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Antibiotics and public health",
+   "stem": "A 40-year-old man has Salmonella Typhi in blood cultures after a trip to visit relatives in Pakistan. He started oral ciprofloxacin while abroad and has taken it for five days. He still has a temperature of 39.1°C. His abdomen is soft and there is no bleeding.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Review sensitivities and discuss with microbiology",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Continue ciprofloxacin and review in one week",
+     "role": "do not",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "Drug resistance is increasingly common, and he is not improving."
+    },
+    {
+     "t": "Stop antibiotics and repeat the blood cultures",
+     "role": "do not",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "Typhoid is treated with antibiotics, and the organism is already known."
+    },
+    {
+     "t": "Give typhoid vaccine and continue ciprofloxacin",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      17
+     ],
+     "why": "The vaccine is for prevention before travel."
+    },
+    {
+     "t": "Arrange urgent removal of the gallbladder",
+     "role": "do not",
+     "rows": [
+      27,
+      17
+     ],
+     "why": "The gallbladder matters in long-term carriers, not in acute infection."
+    }
+   ],
+   "idea": "In typhoid, drug resistance is increasingly common, so sensitivity must be confirmed and treatment discussed with a specialist."
+  },
+  {
+   "id": "typhoid-sba-vaccinated",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Antibiotics and public health",
+   "stem": "A 29-year-old man telephones his GP surgery. He came back from Bangladesh two weeks ago and has had six days of worsening fever, headache and loss of appetite. He had typhoid vaccine before he left and took all his antimalarial tablets. He has no abdominal pain or bleeding.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Arrange same-day medical assessment",
+     "role": "key",
+     "rows": [
+      19,
+      29,
+      28
+     ]
+    },
+    {
+     "t": "Rest at home, as vaccination excludes typhoid",
+     "role": "do not",
+     "rows": [
+      29,
+      19
+     ],
+     "why": "Typhoid can still occur after vaccination."
+    },
+    {
+     "t": "Send a stool sample and wait for the result",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      19
+     ],
+     "why": "Stool is tested, but he needs urgent assessment, blood cultures and malaria tests first."
+    },
+    {
+     "t": "Give a booster dose of typhoid vaccine",
+     "role": "do not",
+     "rows": [
+      29,
+      19
+     ],
+     "why": "The vaccine does not treat illness."
+    },
+    {
+     "t": "Start oral antibiotics without any tests",
+     "role": "do not",
+     "rows": [
+      12,
+      19
+     ],
+     "why": "Blood cultures are best taken before antibiotics."
+    }
+   ],
+   "idea": "Anyone unwell after travel to an area with typhoid needs urgent medical advice, even if vaccinated."
+  },
+  {
+   "id": "typhoid-sba-carrier",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "When it goes wrong",
+   "stem": "Four people became ill with typhoid after eating at the same café in England. None had travelled. The only member of staff with a positive stool culture is a 67-year-old cook, who feels well. She has gallstones, and had a long fever in India 30 years ago.",
+   "task": "Where are the bacteria most likely to be persisting in the cook?",
+   "options": [
+    {
+     "t": "Gallbladder",
+     "role": "key",
+     "rows": [
+      27,
+      26
+     ]
+    },
+    {
+     "t": "Appendix",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "This is not the main site of carriage."
+    },
+    {
+     "t": "Bone marrow",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      27
+     ],
+     "why": "Bacteria reach this during acute infection, but long-term carriage is mainly elsewhere."
+    },
+    {
+     "t": "Spleen",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      27
+     ],
+     "why": "The spleen enlarges in acute infection, but it is not the main site of long-term carriage."
+    },
+    {
+     "t": "Urinary bladder",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Urine can sometimes carry the bacteria, but this is not the main site."
+    }
+   ],
+   "idea": "In chronic carriers, S. Typhi persists mainly in the gallbladder and is shed in stool from time to time."
+  }
+ ]
+}

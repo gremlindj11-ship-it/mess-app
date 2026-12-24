@@ -1,0 +1,280 @@
+{
+ "topic": "Neuroleptic malignant syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "nmsy-sba-stop",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Stop the drug, support the patient",
+   "stem": "A 26-year-old man with schizophrenia had his haloperidol dose increased 5 days ago. He is now confused and sweating, with severe generalised rigidity. Temperature is 39.6°C, pulse 128 beats per minute and blood pressure 168/102 mmHg. Creatine kinase is 14,000 U/L. Intravenous fluids and cooling have been started.",
+   "task": "What is the most important next step?",
+   "options": [
+    {
+     "t": "Stop the haloperidol",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "Halve the haloperidol dose",
+     "role": "do not",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "The causative drug should be stopped immediately, not reduced."
+    },
+    {
+     "t": "Switch to olanzapine",
+     "role": "do not",
+     "rows": [
+      4,
+      21
+     ],
+     "why": "This also blocks dopamine receptors and can cause the same syndrome."
+    },
+    {
+     "t": "Give cyproheptadine",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "This is used for serotonin syndrome; his severe rigidity after a haloperidol increase suggests otherwise."
+    },
+    {
+     "t": "Add procyclidine and continue haloperidol",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "This treats drug-induced parkinsonism or dystonia, and the causative drug must be stopped."
+    }
+   ],
+   "idea": "Removing the causative drug is the single most important treatment for neuroleptic malignant syndrome."
+  },
+  {
+   "id": "nmsy-sba-levodopa",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Stop the drug, support the patient",
+   "stem": "A 74-year-old woman with Parkinson's disease has been nil by mouth for 3 days after bowel surgery, and her co-careldopa was not given. She is drowsy and very rigid. Temperature is 39.1°C, pulse 118 beats per minute and creatine kinase 6,200 U/L. Chest X-ray, urine and blood cultures show no infection.",
+   "task": "Alongside supportive care, what is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Restart levodopa by feeding tube",
+     "role": "key",
+     "rows": [
+      26,
+      27
+     ]
+    },
+    {
+     "t": "Give haloperidol for delirium",
+     "role": "do not",
+     "rows": [
+      4,
+      26
+     ],
+     "why": "This blocks dopamine receptors and would make the problem worse."
+    },
+    {
+     "t": "Give metoclopramide for gut stasis",
+     "role": "do not",
+     "rows": [
+      5,
+      26
+     ],
+     "why": "This blocks dopamine receptors and can cause the same syndrome."
+    },
+    {
+     "t": "Wait until she can swallow tablets",
+     "role": "do not",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "Withdrawal of levodopa is the cause, so replacing it should not wait."
+    },
+    {
+     "t": "Start electroconvulsive therapy",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "This may be used in refractory cases; her withdrawn medicine should be replaced first."
+    }
+   ],
+   "idea": "When neuroleptic malignant syndrome follows withdrawal of dopaminergic medicines, levodopa may be lifesaving."
+  },
+  {
+   "id": "nmsy-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Not serotonin syndrome",
+   "stem": "A 39-year-old woman with bipolar disorder started risperidone 8 days ago. She has become mute and confused over 2 days. Temperature is 39.2°C and pulse 122 beats per minute. She has lead-pipe rigidity, reduced reflexes, no clonus, normal pupils and normal bowel sounds. Creatine kinase is 9,800 U/L.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Neuroleptic malignant syndrome",
+     "role": "key",
+     "rows": [
+      10,
+      18,
+      8
+     ]
+    },
+    {
+     "t": "Serotonin syndrome",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "This often causes brisk reflexes, dilated pupils and overactive bowels, with less severe rigidity."
+    },
+    {
+     "t": "Malignant hyperthermia",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      8
+     ],
+     "why": "This follows certain anaesthetic drugs, and she has had no anaesthetic."
+    },
+    {
+     "t": "Acute dystonic reaction to risperidone",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      10
+     ],
+     "why": "This causes sustained muscle spasms, not high fever and confusion."
+    },
+    {
+     "t": "Viral encephalitis",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      10
+     ],
+     "why": "Infection must be excluded, but severe rigidity and a very high creatine kinase after risperidone point to the drug."
+    }
+   ],
+   "idea": "Neuroleptic malignant syndrome typically causes severe rigidity with reduced reflexes and normal pupils after a dopamine-blocking drug."
+  },
+  {
+   "id": "nmsy-sba-ck",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Check creatine kinase and exclude infection",
+   "stem": "A 45-year-old man takes olanzapine and had his dose doubled last week. He is confused, stiff and sweating. Temperature is 38.7°C and pulse 116 beats per minute. A blood glucose is normal and blood cultures have been taken.",
+   "task": "Which blood test would best support the suspected drug reaction?",
+   "options": [
+    {
+     "t": "Creatine kinase",
+     "role": "key",
+     "rows": [
+      16,
+      15
+     ]
+    },
+    {
+     "t": "Serum olanzapine level",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      8
+     ],
+     "why": "This does not show whether muscle is breaking down."
+    },
+    {
+     "t": "Serum prolactin",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This can rise with any antipsychotic that blocks dopamine, and does not support this diagnosis."
+    },
+    {
+     "t": "Thyroid stimulating hormone",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      15
+     ],
+     "why": "A thyroid storm can cause fever and confusion, but not marked rigidity."
+    },
+    {
+     "t": "Serum serotonin",
+     "role": "do not",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "This is not a useful test, and his recent change was to an antipsychotic."
+    }
+   ],
+   "idea": "In neuroleptic malignant syndrome, blood tests often show a marked rise in creatine kinase."
+  },
+  {
+   "id": "nmsy-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Dopamine is blocked or withdrawn",
+   "stem": "A 31-year-old woman receives repeated doses of haloperidol for acute agitation. Two days later, she has a temperature of 40.1°C, severe rigidity and widely varying blood pressure. Septic screen is negative.",
+   "task": "What best explains her fever?",
+   "options": [
+    {
+     "t": "Dopamine blockade in the hypothalamus",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "Excess serotonin in the brainstem",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      3
+     ],
+     "why": "This is the mechanism of serotonin syndrome, not of a reaction to haloperidol."
+    },
+    {
+     "t": "Prostaglandin release from infection",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      3
+     ],
+     "why": "Her septic screen is negative, and she has severe rigidity after haloperidol."
+    },
+    {
+     "t": "Muscarinic blockade in sweat glands",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      3
+     ],
+     "why": "This causes hot, dry skin without severe rigidity."
+    },
+    {
+     "t": "Calcium release caused by an anaesthetic gas",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      3
+     ],
+     "why": "This is the mechanism of malignant hyperthermia, and she has had no anaesthetic."
+    }
+   ],
+   "idea": "In neuroleptic malignant syndrome, dopamine blockade in the hypothalamus is thought to cause fever and autonomic disturbance."
+  }
+ ]
+}

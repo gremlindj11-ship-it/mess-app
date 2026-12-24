@@ -1,0 +1,27 @@
+# Omeprazole: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-omeprazole-about, pmc12471631, mhra-ppi-magnesium, pmc13764195, mhra-ppi-fracture, pmc9821234, mhra-ppi-scle, pmc11122117.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1,3 | indications | always | core | nhs-omeprazole-about | b2+b3+b4+b5+b6+b7 | Omeprazole | is | a proton pump inhibitor (PPI) that lowers stomach acid, used to treat or prevent stomach ulcers, heartburn, gastro-oesophageal reflux disease and, with antibiotics, Helicobacter pylori infection.
+2 | mechanism | always | core | pmc12471631 | b3.s2 | PPIs | block | the hydrogen-potassium ATPase of the stomach, the final step in acid secretion, and suppress acid more strongly and for longer than histamine-2 receptor antagonists.
+2p | mechanism | always | extension | pmc12471631 | b52.s3 | PPIs | are | prodrugs that need acid to activate them in the gastric parietal cells.
+4 | indications | always | core | mhra-ppi-magnesium | b2.s2 | PPIs | are also used to | prevent and treat ulcers linked with non-steroidal anti-inflammatory drugs, and to treat Zollinger-Ellison syndrome.
+5 | side effects | may | core | nhs-omeprazole-about | b30+b31+b32+b33+b34+b35 | Common side effects of omeprazole | include | headache, stomach pain, nausea or vomiting, constipation or diarrhoea, and passing more wind.
+6p | side effects | rarely | core | mhra-ppi-magnesium | b3.s1-s2 | Severe low magnesium (hypomagnesaemia) | has been reported | infrequently in patients taking PPIs.
+6p | clinical features | may | core | mhra-ppi-magnesium | b3.s1+b3.s4 | Serious low magnesium in patients taking PPIs | can cause | fatigue, tetany, delirium, seizures, dizziness and ventricular arrhythmia, and may begin insidiously and be missed.
+6p | management | most | core | mhra-ppi-magnesium | b3.s5 | In most reported cases, low magnesium from a PPI | improved after | replacing magnesium and stopping the PPI.
+6p,18p | mechanism | always | core | pmc13764195 | b75.s2 | PPIs and diuretics | both lower magnesium, | PPIs by reducing its absorption from the gut and diuretics by effects on the kidney.
+13p,12p | monitoring | consider | core | mhra-ppi-magnesium | b4 | In patients expected to take a PPI for a long time, especially with digoxin or a diuretic, magnesium | should be considered for measurement | before starting and from time to time during treatment.
+7p,18 | mechanism | may | core | pmc12471631 | b73.s1-s2 | Long-term PPI use | may lead to | vitamin B12 and iron deficiency, because less acid means less B12 is released from protein and less iron is converted to its absorbable form.
+7p | side effects | may | core | mhra-ppi-fracture | b2.s1-s2 | PPIs | may modestly increase | the risk of hip, wrist or spine fracture, mainly in older people and especially with high doses over a long time.
+7p,10p | management | should | core | mhra-ppi-fracture | b7 | People taking PPIs who are at risk of osteoporosis | should have | an adequate intake of vitamin D and calcium and be treated as guidelines advise.
+8p | side effects | always | core | pmc12471631 | b72.s1 | PPIs | are strongly associated with | an increased risk of gut infections, particularly Clostridioides difficile.
+8p | complications | always | core | pmc9821234 | b69.s3 | PPIs | are among the most common drugs to cause | acute interstitial nephritis.
+9 | side effects | consider | core | mhra-ppi-scle | b1+b3+b4 | If a patient taking a PPI develops skin lesions, especially on sun-exposed skin, with joint pain, | consider | subacute cutaneous lupus erythematosus, and consider stopping the PPI unless it is imperative for a serious acid-related condition.
+10p | cautions | may | core | nhs-omeprazole-about | b51+b52+b53+b54 | Omeprazole | may not be suitable for | people with a past serious reaction to a PPI, a kidney or liver condition, or osteoporosis.
+11 | interactions | may | core | pmc12471631 | b82.s1 | PPIs, especially omeprazole, | may weaken | the antiplatelet effect of clopidogrel, which could increase cardiovascular events.
+12p | interactions | may | core | nhs-omeprazole-about | b62+b63+b64+b65+b66+b67+b68+b69+b70 | Medicines that may not mix well with omeprazole | include | digoxin, warfarin, clopidogrel, diazepam, phenytoin, St John's Wort, some HIV medicines and other acid-lowering medicines.
+17 | cautions | may | core | nhs-omeprazole-about | b18 | Omeprazole | can make it harder to notice | the symptoms of some serious conditions, such as stomach cancer.
+14,16 | complications | may | core | pmc11122117 | b1.s3 | Stopping a PPI after long-term use | can cause | rebound acid hypersecretion, because acid production has increased to compensate.
+13p,14p | management | should | core | pmc12471631 | b89.s2 | Once the first course of a PPI is complete, | consider | lowering the dose, using it on demand or stopping it.
+15 | cautions | do not | core | pmc12471631 | b90 | Key reasons not to stop a PPI | include | Barrett's oesophagus, severe oesophagitis, recurrent ulcers or bleeding, Zollinger-Ellison syndrome and eosinophilic oesophagitis that responds to a PPI.

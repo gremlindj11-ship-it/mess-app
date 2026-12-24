@@ -1,0 +1,335 @@
+{
+ "topic": "Guillain-Barre syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "gbs-sba-diagnosis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Weakness that climbs",
+   "stem": "A 44-year-old man has had tingling in his toes for four days, and since yesterday his legs have become weak. He can no longer climb stairs, and his grip is starting to weaken. He had bloody diarrhoea two weeks ago. Knee and ankle reflexes are absent, plantars are downgoing, and there is no sensory level.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Guillain-Barré syndrome",
+     "role": "key",
+     "rows": [
+      13,
+      14,
+      6,
+      5
+     ]
+    },
+    {
+     "t": "Transverse myelitis",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "This is in the differential, but a sharp sensory level, brisk reflexes or upgoing plantars would point to the cord."
+    },
+    {
+     "t": "Spinal cord compression",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "This is in the differential, but a sensory level and upper motor neurone signs would point to it."
+    },
+    {
+     "t": "Myasthenia gravis",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      13
+     ],
+     "why": "This is in the differential, but it does not explain tingling toes."
+    },
+    {
+     "t": "Chronic inflammatory neuropathy",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "This is a more chronic process, with repeated relapses."
+    }
+   ],
+   "idea": "Classic Guillain-Barré syndrome brings distal tingling, then weakness that starts in the legs and progresses upwards, with reduced or absent reflexes."
+  },
+  {
+   "id": "gbs-sba-breathing",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Watch the breathing",
+   "stem": "A 36-year-old woman was admitted yesterday with Guillain-Barré syndrome. Her weakness has now reached her arms and neck. She says that her breathing feels fine. Oxygen saturation is 97% on air and respiratory rate is 18. Heart rate and blood pressure are steady. She can swallow safely.",
+   "task": "Which measurement should be followed most closely?",
+   "options": [
+    {
+     "t": "Vital capacity",
+     "role": "key",
+     "rows": [
+      30,
+      31
+     ]
+    },
+    {
+     "t": "Peak expiratory flow",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "Respiratory muscle strength is what fails here; vital capacity and mouth pressures are the measures advised."
+    },
+    {
+     "t": "Reported breathlessness",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "Not all patients with respiratory insufficiency look or feel breathless."
+    },
+    {
+     "t": "Cerebrospinal fluid protein",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This supports the diagnosis; it does not track breathing."
+    },
+    {
+     "t": "Nerve conduction velocity",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      10
+     ],
+     "why": "This helps to support the diagnosis, not to spot failing breathing."
+    }
+   ],
+   "idea": "Respiratory function should be measured routinely in Guillain-Barré syndrome, as not all patients with respiratory insufficiency look breathless."
+  },
+  {
+   "id": "gbs-sba-treatment",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat early",
+   "stem": "A 61-year-old man with Guillain-Barré syndrome has needed two people to help him stand since this morning. His weakness began five days ago. Vital capacity is stable, and he is swallowing normally. He has no allergies and normal kidney function.",
+   "task": "Which treatment should be started?",
+   "options": [
+    {
+     "t": "Intravenous immunoglobulin",
+     "role": "key",
+     "rows": [
+      32,
+      34
+     ]
+    },
+    {
+     "t": "Oral prednisolone",
+     "role": "do not",
+     "rows": [
+      35
+     ],
+     "why": "Trials showed no significant benefit, and oral corticosteroids had a negative effect on outcome."
+    },
+    {
+     "t": "Intravenous ceftriaxone",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      2
+     ],
+     "why": "The infection usually comes weeks before, and the problem now is an immune attack on nerves."
+    },
+    {
+     "t": "Plasma exchange, then immunoglobulin",
+     "role": "do not",
+     "rows": [
+      36,
+      34
+     ],
+     "why": "Using both in turn is no more effective than either treatment alone."
+    },
+    {
+     "t": "Physiotherapy without immunotherapy",
+     "role": "do not",
+     "rows": [
+      32
+     ],
+     "why": "Immunomodulatory treatment should be started, as he cannot walk independently."
+    }
+   ],
+   "idea": "Immunomodulatory treatment should be started if the patient cannot walk independently, and immunoglobulin is usually the treatment of choice."
+  },
+  {
+   "id": "gbs-sba-csf",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Support the diagnosis",
+   "stem": "A 29-year-old woman has had weakness spreading from her legs to her arms over three days, after a chest infection. Reflexes are absent, and both sides of her face are weak. She cannot walk without help. Cerebrospinal fluid protein and cell count are normal. Nerve conduction studies are also normal. MRI of the spine is normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Treat as Guillain-Barré syndrome now",
+     "role": "key",
+     "rows": [
+      26,
+      28,
+      32,
+      17
+     ]
+    },
+    {
+     "t": "Await a repeat lumbar puncture",
+     "role": "do not",
+     "rows": [
+      26,
+      32
+     ],
+     "why": "Normal protein is common early and does not rule it out; she already needs treatment."
+    },
+    {
+     "t": "Await repeat nerve conduction studies",
+     "role": "do not",
+     "rows": [
+      28,
+      32
+     ],
+     "why": "These might be normal early on; she already needs treatment."
+    },
+    {
+     "t": "Look for leptomeningeal malignancy",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "A marked rise in cells would suggest this, and her cell count is normal."
+    },
+    {
+     "t": "Await antibody test results",
+     "role": "do not",
+     "rows": [
+      29,
+      32
+     ],
+     "why": "Treatment should not wait for antibody results."
+    }
+   ],
+   "idea": "Normal cerebrospinal fluid protein or nerve conduction early in the illness does not rule out Guillain-Barré syndrome."
+  },
+  {
+   "id": "gbs-sba-mimicry",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The immune system turns on nerves",
+   "stem": "A 52-year-old woman develops Guillain-Barré syndrome three weeks after a stomach upset. Stool culture grew Campylobacter jejuni. She is now afebrile, and blood cultures are negative. She asks how a gut infection could have led to weak legs.",
+   "task": "Which mechanism best explains the link?",
+   "options": [
+    {
+     "t": "Immune cross-reaction with nerve antigens",
+     "role": "key",
+     "rows": [
+      8,
+      9
+     ]
+    },
+    {
+     "t": "Spread of bacteria into the spinal cord",
+     "role": "do not",
+     "rows": [
+      2,
+      8
+     ],
+     "why": "The damage is immune-mediated and affects peripheral nerves and roots, not the cord."
+    },
+    {
+     "t": "A bacterial toxin at the muscle junction",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      8
+     ],
+     "why": "Disorders of the junction are in the differential; this disease affects nerves and roots."
+    },
+    {
+     "t": "Compression of nerve roots by an abscess",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      2
+     ],
+     "why": "Compression is in the differential, but this disease is an immune attack on nerves and roots."
+    },
+    {
+     "t": "Loss of potassium from diarrhoea",
+     "role": "do not",
+     "rows": [
+      2,
+      8
+     ],
+     "why": "This would not cause an immune-mediated disease of the nerves."
+    }
+   ],
+   "idea": "Molecular mimicry between microbial antigens and nerve structures affects gangliosides and myelin proteins, and is best documented for Campylobacter jejuni."
+  },
+  {
+   "id": "gbs-sba-millerfisher",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Weakness that climbs",
+   "stem": "A 33-year-old man has had double vision and unsteady walking for two days, one week after a sore throat. He cannot move either eye fully in any direction. His gait is ataxic and all tendon reflexes are absent. Limb power, consciousness and plantar responses are normal.",
+   "task": "Which antibody is most likely to be found?",
+   "options": [
+    {
+     "t": "Anti-GQ1b",
+     "role": "key",
+     "rows": [
+      20,
+      19
+     ]
+    },
+    {
+     "t": "Anti-acetylcholine receptor",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      19
+     ],
+     "why": "This belongs to myasthenia gravis, which does not explain ataxia with absent reflexes."
+    },
+    {
+     "t": "Anti-GM1",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      20
+     ],
+     "why": "Antibodies to other gangliosides occur in Guillain-Barré syndrome, but this picture is Miller Fisher syndrome."
+    },
+    {
+     "t": "Anti-MOG",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "Inflammation of the cord or brainstem is in the differential, but absent reflexes point to nerve disease."
+    },
+    {
+     "t": "Anti-MuSK",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      19
+     ],
+     "why": "This belongs to myasthenia gravis, which does not explain ataxia with absent reflexes."
+    }
+   ],
+   "idea": "Miller Fisher syndrome consists of ophthalmoplegia, areflexia and ataxia, and most patients have anti-GQ1b antibodies."
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+  "topic": "Enoxaparin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how enoxaparin, a low-molecular-weight heparin, prevents clots, its use in pregnancy, bleeding in kidney impairment, and heparin-induced thrombocytopenia.",
+  "not_covered": "The gaps list doses, spinal and epidural timing, and how completely protamine reverses enoxaparin.",
+  "idea": "Enoxaparin helps antithrombin block factor Xa and leaves the body mainly through the kidneys, so kidney impairment raises the risk of bleeding.",
+  "idea_rows": [
+    2,
+    6,
+    7
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Enoxaparin strengthens antithrombin, which then blocks factor Xa.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "It is injected under the skin and has no oral form."
+        },
+        {
+          "row": 5,
+          "short": "Low-molecular-weight heparin is better absorbed than unfractionated heparin, and its effect is more predictable."
+        },
+        {
+          "row": 6,
+          "short": "It is cleared mainly by the kidneys."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Low-molecular-weight heparin is used mainly to prevent and treat deep vein thrombosis and pulmonary embolism.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "In pregnancy, it is the anticoagulant of choice because it does not cross the placenta."
+        },
+        {
+          "row": 13,
+          "short": "Vitamin K antagonists and direct oral anticoagulants are avoided in pregnancy, because they cross the placenta."
+        },
+        {
+          "row": 12,
+          "short": "In pregnancy with severe kidney impairment, unfractionated heparin should be used instead."
+        },
+        {
+          "row": 15,
+          "short": "Deep vein thrombosis in pregnancy is usually treated with injections until some weeks after the birth."
+        },
+        {
+          "row": 14,
+          "short": "It is considered safe while breastfeeding."
+        }
+      ]
+    },
+    {
+      "h": "Kidneys and bleeding",
+      "bridge": "In kidney impairment, it may build up and increase the risk of bleeding.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Kidney function should be checked carefully and treatment adjusted to fit."
+        },
+        {
+          "row": 8,
+          "short": "In severe kidney impairment, anti-Xa activity may need to be measured."
+        },
+        {
+          "row": 22,
+          "short": "Signs of bleeding include blood in the urine or poo, black poo, severe bruising and long nosebleeds."
+        },
+        {
+          "row": 23,
+          "short": "In intracerebral haemorrhage related to heparin, protamine sulfate is recommended."
+        }
+      ]
+    },
+    {
+      "h": "Low platelets on heparin",
+      "bridge": "Heparin-induced thrombocytopenia lowers platelets but causes clots.",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Antibodies activate platelets and set off clotting."
+        },
+        {
+          "row": 16,
+          "short": "It is less common with low-molecular-weight heparin than with unfractionated heparin."
+        },
+        {
+          "row": 18,
+          "short": "Suspect it when platelets fall, or a clot forms, despite heparin."
+        },
+        {
+          "row": 19,
+          "short": "A low 4T score can rule it out; an intermediate or high score needs laboratory testing."
+        },
+        {
+          "row": 20,
+          "short": "Stop all heparin immediately and start a non-heparin anticoagulant."
+        }
+      ]
+    },
+    {
+      "h": "Stopping and long-term use",
+      "bridge": "Tell the team about anticoagulants before surgery or a test such as an endoscopy.",
+      "pts": [
+        {
+          "row": 24,
+          "short": "The anticoagulant may have to be stopped for a short time."
+        },
+        {
+          "row": 10,
+          "short": "In people with obesity, fixed doses may not prevent clots well enough."
+        },
+        {
+          "row": 21,
+          "short": "Long-term use may lower bone density, especially in older people."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Anticoagulant medicines",
+          "url": "https://www.nhs.uk/medicines/anticoagulants/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Enoxaparin can build up when the kidneys work poorly.",
+    "A falling platelet count on heparin can mean a high risk of clots.",
+    "In heparin-induced thrombocytopenia, stop all heparin immediately."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "Timing around spinal or epidural injections"
+    },
+    {
+      "t": "How completely protamine reverses enoxaparin"
+    },
+    {
+      "t": "High potassium with heparins"
+    }
+  ]
+}

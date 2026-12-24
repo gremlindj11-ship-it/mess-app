@@ -1,0 +1,158 @@
+{
+  "topic": "Lyme disease",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers tick bites, erythema migrans, early nerve symptoms, when no blood test is needed, false negative tests, antibiotics and late disease.",
+  "not_covered": "The gaps list antibiotic choice, dose and length by age, pregnancy, Lyme disease of the heart and lasting symptoms after treatment.",
+  "idea": "Erythema migrans is diagnostic of Lyme disease, so it should be treated without waiting for a blood test.",
+  "idea_rows": [
+    17,
+    6
+  ],
+  "steps": [
+    {
+      "h": "From tick to tissue",
+      "bridge": "Lyme disease is an infection with Borrelia burgdorferi, passed on by the bite of an infected tick.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "The risk rises with the time the tick stays attached."
+        },
+        {
+          "row": 4,
+          "short": "The bacteria can grow in skin, the nervous system and joints, and less often in the heart and eyes."
+        },
+        {
+          "row": 5,
+          "short": "Ticks are found all over the UK. Risk is higher in grassy and wooded areas."
+        }
+      ]
+    },
+    {
+      "h": "The rash that makes the diagnosis",
+      "bridge": "Many people with early Lyme disease develop erythema migrans.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "It is a round red rash, usually at the site of the bite, often likened to a bull's-eye."
+        },
+        {
+          "row": 7,
+          "short": "The rash may spread gradually, and is not usually hot or itchy."
+        },
+        {
+          "row": 8,
+          "short": "On brown and black skin it can be harder to see, and may look like a bruise."
+        },
+        {
+          "row": 15,
+          "short": "A small red patch at a tick bite is a common reaction that fades in time."
+        }
+      ]
+    },
+    {
+      "h": "When there is no rash",
+      "bridge": "Early Lyme disease may cause a flu-like illness, with or without a rash.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "It may cause facial palsy, usually on one side, and shooting or prickling nerve pain."
+        },
+        {
+          "row": 16,
+          "short": "An earlier rash or nerve root pain helps to tell it from facial palsy with no known cause."
+        },
+        {
+          "row": 13,
+          "short": "Late or untreated disease can cause inflammatory arthritis, numbness, limb pain and memory problems."
+        },
+        {
+          "row": 14,
+          "short": "Rarely it affects the heart, causing myocarditis, pericarditis or heart block."
+        }
+      ]
+    },
+    {
+      "h": "When to test, and when not to",
+      "bridge": "Erythema migrans should be treated straight away, and needs no blood test.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Without the typical rash, blood can be tested for antibodies against borrelia."
+        },
+        {
+          "row": 19,
+          "short": "Testing has two steps: an enzyme immunoassay to screen, then an immunoblot to confirm."
+        },
+        {
+          "row": 20,
+          "short": "Early tests can be negative, because antibodies take time to rise. Testing may need repeating."
+        },
+        {
+          "row": 21,
+          "short": "Antibodies may stay raised for years, so the tests are not suitable for following treatment."
+        }
+      ]
+    },
+    {
+      "h": "Treat, and remove ticks early",
+      "bridge": "Lyme disease is treated with a course of antibiotics, which works better when started early.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "In guidelines, first-line treatment is mostly doxycycline."
+        },
+        {
+          "row": 26,
+          "short": "A tick should be removed as soon as possible with fine tweezers or a tick tool."
+        },
+        {
+          "row": 27,
+          "short": "In Europe, doxycycline is not recommended to prevent infection after a tick bite."
+        },
+        {
+          "row": 28,
+          "short": "People with severe or lasting symptoms may be referred to a hospital specialist."
+        },
+        {
+          "row": 29,
+          "short": "A few people have tiredness and aches for years after treatment."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Lyme disease",
+          "url": "https://www.nhs.uk/conditions/lyme-disease/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Erythema migrans is treated without a blood test.",
+    "An early blood test can be negative.",
+    "A tick should be removed as soon as possible."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Antibiotic dose and length by age and in pregnancy"
+    },
+    {
+      "t": "Treatment of Lyme disease of the heart"
+    },
+    {
+      "t": "Care of lasting symptoms after treatment"
+    }
+  ]
+}

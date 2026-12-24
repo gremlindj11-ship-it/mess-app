@@ -1,0 +1,82 @@
+{
+ "topic": "Epilepsy",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "ep-sba-pregnant",
+   "kind": "next step",
+   "story_step": "Pregnancy and valproate",
+   "stem": "A 27-year-old woman with epilepsy has been seizure-free for two years on an anti-seizure medicine. She does a home pregnancy test because her period is late, and it is positive. She is worried the medicine could harm the baby and asks her GP what to do.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    { "t": "Keep taking the medicine and contact her specialist team straight away", "role": "key", "rows": [19, 15] },
+    { "t": "Stop the medicine now and contact her specialist team", "role": "do not", "rows": [19], "why": "She should continue her medicine while her specialist team reviews treatment, not stop it on her own." },
+    { "t": "Halve the dose of the medicine until she sees her specialist", "role": "do not", "rows": [19, 13], "why": "She should keep taking her medicine as prescribed and contact her specialist team straight away for a treatment review." },
+    { "t": "Switch to valproate, which can be started without a specialist", "role": "do not", "rows": [24, 15], "why": "Valproate must not be prescribed to women able to have children unless the Pregnancy Prevention Programme conditions are followed." },
+    { "t": "Replace the medicine with a specialist ketogenic diet", "role": "elsewhere", "rows": [16, 19], "why": "A specialist ketogenic diet is rarely needed; she should continue her medicine and have a specialist review." }
+   ],
+   "idea": "A person taking epilepsy medicine who finds out they are pregnant should continue taking their medicine and contact their specialist team straight away for a treatment review."
+  },
+  {
+   "id": "ep-sba-driving",
+   "kind": "safety",
+   "story_step": "Emergencies and driving",
+   "stem": "A 42-year-old delivery driver is brought to the emergency department after collapsing at home with stiffening and shaking of all four limbs, witnessed by his partner. He has never had a seizure before. He is now fully recovered and asks whether he can drive his van to work tomorrow.",
+   "task": "What is the most appropriate advice about driving?",
+   "options": [
+    { "t": "Stop driving and tell the DVLA", "role": "key", "rows": [17] },
+    { "t": "Keep driving until a specialist confirms epilepsy", "role": "do not", "rows": [17, 11], "why": "Anyone who has had any seizure must stop driving and tell the DVLA, whether or not epilepsy is later diagnosed." },
+    { "t": "Keep driving once an anti-seizure medicine is started", "role": "do not", "rows": [17, 13], "why": "Starting a medicine does not lift the rule: after any seizure he must stop driving and tell the DVLA." },
+    { "t": "Drive only if his EEG is normal", "role": "do not", "rows": [17, 10], "why": "A normal EEG does not change the rule; after any seizure he must stop driving and tell the DVLA." },
+    { "t": "Drive only with another adult in the van", "role": "do not", "rows": [17], "why": "After any seizure he must stop driving and tell the DVLA; a passenger does not make it safe." }
+   ],
+   "idea": "Anyone who has had any seizure must stop driving and tell the DVLA; when they can drive again depends on the seizure type and how recently it happened."
+  },
+  {
+   "id": "ep-sba-status",
+   "kind": "tell apart",
+   "story_step": "Emergencies and driving",
+   "stem": "A 19-year-old man with known epilepsy has a generalised seizure with stiffening and jerking in a shopping centre. The jerking stops, but before he wakes up a second seizure starts, followed by a third. He has not regained consciousness between them.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    { "t": "Status epilepticus", "role": "key", "rows": [18] },
+    { "t": "Absence seizure", "role": "elsewhere", "rows": [12, 18], "why": "An absence seizure is a brief loss of awareness; repeated seizures without recovery between them is status epilepticus." },
+    { "t": "Atonic seizure", "role": "elsewhere", "rows": [12, 18], "why": "An atonic seizure is a sudden loss of muscle tone with quick recovery, not repeated seizures without recovery." },
+    { "t": "Focal seizure", "role": "elsewhere", "rows": [12, 18], "why": "A focal seizure causes unusual feelings, sensations or movements; seizures without recovery between them are status epilepticus." },
+    { "t": "Febrile seizure", "role": "elsewhere", "rows": [5, 18], "why": "Febrile seizures happen in children with fever and differ from epileptic seizures." }
+   ],
+   "idea": "A prolonged seizure, or several seizures without recovery between them, is status epilepticus and needs urgent treatment to prevent brain damage."
+  },
+  {
+   "id": "ep-sba-valproate",
+   "kind": "safety",
+   "story_step": "Pregnancy and valproate",
+   "stem": "A 17-year-old girl has newly diagnosed epilepsy. Her specialist is considering valproate. She is not pregnant and is not planning a pregnancy.",
+   "task": "What must happen before valproate can be prescribed for her?",
+   "options": [
+    { "t": "Pregnancy Prevention Programme conditions are met", "role": "key", "rows": [24] },
+    { "t": "Genetic testing shows the cause of her epilepsy", "role": "elsewhere", "rows": [10, 24], "why": "Genetic tests can be part of seizure investigation, but valproate needs the Pregnancy Prevention Programme conditions to be followed." },
+    { "t": "An MRI scan of her brain is reported as normal", "role": "elsewhere", "rows": [10, 24], "why": "Brain imaging can be part of seizure investigation, but it is not the condition for prescribing valproate." },
+    { "t": "A trial of a specialist ketogenic diet has failed", "role": "elsewhere", "rows": [16, 24], "why": "A ketogenic diet is rarely needed; the condition for valproate is the Pregnancy Prevention Programme." },
+    { "t": "Vagus nerve stimulation has been tried first", "role": "elsewhere", "rows": [16, 24], "why": "Vagus nerve stimulation is rarely needed; the condition for valproate is the Pregnancy Prevention Programme." }
+   ],
+   "idea": "Women or girls able to have children must not be prescribed valproate unless the Pregnancy Prevention Programme conditions are followed."
+  },
+  {
+   "id": "ep-sba-absence",
+   "kind": "tell apart",
+   "story_step": "What a seizure looks like",
+   "stem": "An 8-year-old girl is brought to her GP because her teacher has noticed brief episodes in class when she stops talking and stares, does not respond to her name, then carries on as if nothing happened. She does not fall or shake, and she has had no fever.",
+   "task": "What is the most likely type of seizure?",
+   "options": [
+    { "t": "Absence seizure", "role": "key", "rows": [12] },
+    { "t": "Tonic-clonic seizure", "role": "elsewhere", "rows": [12], "why": "Tonic-clonic seizures cause unconsciousness with stiffness and shaking, which she does not have." },
+    { "t": "Atonic seizure", "role": "elsewhere", "rows": [12], "why": "Atonic seizures cause a sudden loss of muscle tone and possible falls, not brief staring." },
+    { "t": "Focal seizure", "role": "elsewhere", "rows": [12], "why": "Focal seizures cause unusual feelings, sensations or movements; brief loss of awareness alone fits an absence." },
+    { "t": "Febrile seizure", "role": "elsewhere", "rows": [5], "why": "Febrile seizures occur in children with fever, and she has had none." }
+   ],
+   "idea": "Absence seizures cause a brief loss of awareness."
+  }
+ ]
+}
