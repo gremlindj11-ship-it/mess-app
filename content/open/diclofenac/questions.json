@@ -1,0 +1,218 @@
+{
+ "topic": "Diclofenac",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "dicl-sba-mi",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who should not have it",
+   "stem": "A 66-year-old man had a myocardial infarction four years ago and has recovered well. At a medication review he says that diclofenac tablets, taken twice a day for hip osteoarthritis, work well. His kidney function is normal and he has never had a stomach ulcer.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Change to a different treatment",
+     "role": "key",
+     "rows": [
+      7,
+      8
+     ]
+    },
+    {
+     "t": "Add a proton pump inhibitor",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      7
+     ],
+     "why": "This lowers gut risk but does nothing about the arterial risk."
+    },
+    {
+     "t": "Change to diclofenac suppositories",
+     "role": "do not",
+     "rows": [
+      10,
+      7
+     ],
+     "why": "Suppositories are systemic, so the same contraindication applies."
+    },
+    {
+     "t": "Continue at the lowest effective dose",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      7
+     ],
+     "why": "This is good practice when the drug is suitable; here it is contraindicated."
+    },
+    {
+     "t": "Add ibuprofen to use less diclofenac",
+     "role": "do not",
+     "rows": [
+      21,
+      7
+     ],
+     "why": "Patients should take only one NSAID at a time, and diclofenac should be replaced."
+    }
+   ],
+   "idea": "Systemic diclofenac is contraindicated in established ischaemic heart disease, and patients should be switched to an alternative."
+  },
+  {
+   "id": "dicl-sba-gel",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who should not have it",
+   "stem": "A 71-year-old woman with peripheral arterial disease has painful osteoarthritis of one knee. A pharmacist reviews the prescribing advice on diclofenac and arterial disease before discussing the options with her.",
+   "task": "Which form of diclofenac falls outside the cardiovascular contraindication?",
+   "options": [
+    {
+     "t": "Gel",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Capsules",
+     "role": "do not",
+     "rows": [
+      10,
+      7
+     ],
+     "why": "Capsules are systemic, so the contraindication applies."
+    },
+    {
+     "t": "Suppositories",
+     "role": "do not",
+     "rows": [
+      10,
+      7
+     ],
+     "why": "Suppositories count as systemic, so the contraindication applies."
+    },
+    {
+     "t": "Injection",
+     "role": "do not",
+     "rows": [
+      10,
+      7
+     ],
+     "why": "Injections are systemic, so the contraindication applies."
+    },
+    {
+     "t": "Tablets",
+     "role": "do not",
+     "rows": [
+      10,
+      7
+     ],
+     "why": "Tablets are systemic, so the contraindication applies."
+    }
+   ],
+   "idea": "The cardiovascular advice for diclofenac applies to systemic forms, and not to gel or cream."
+  },
+  {
+   "id": "dicl-sba-aki",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 73-year-old woman takes lisinopril and indapamide for hypertension. Ten days after starting diclofenac tablets for shoulder pain, she feels tired. Her creatinine has risen sharply and her potassium is high. Her haemoglobin is unchanged.",
+   "task": "What best explains the blood results?",
+   "options": [
+    {
+     "t": "Loss of prostaglandin effect on the afferent arterioles",
+     "role": "key",
+     "rows": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "Blood loss from a stomach ulcer",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Diclofenac can cause this, but her haemoglobin is unchanged."
+    },
+    {
+     "t": "Arterial thrombosis like that seen with COX-2 inhibitors",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This raises the risk of heart attack and stroke; it is not the usual cause of these results."
+    },
+    {
+     "t": "Increased renin secretion caused by the NSAID",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "NSAIDs inhibit renin secretion."
+    },
+    {
+     "t": "Suppression of prostaglandins that promote fever",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This explains why the drug lowers fever, not the change in kidney function."
+    }
+   ],
+   "idea": "NSAIDs block prostaglandins and constrict the afferent arterioles, which is dangerous with a renin-angiotensin system inhibitor and a diuretic."
+  },
+  {
+   "id": "dicl-sba-pregnancy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who should not have it",
+   "stem": "A 27-year-old woman who is 34 weeks pregnant has renal colic. A junior doctor writes up diclofenac suppositories, and the pharmacist asks for it to be changed. Her kidney function is normal and the fetal heart rate is reassuring.",
+   "task": "Which effect on the pregnancy is the pharmacist trying to avoid?",
+   "options": [
+    {
+     "t": "Early closure of the ductus arteriosus",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Excess amniotic fluid",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "NSAIDs are linked with too little fluid, not too much."
+    },
+    {
+     "t": "Stronger uterine contractions",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "NSAIDs weaken contractions in labour."
+    },
+    {
+     "t": "Shorter maternal bleeding time",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "NSAIDs lengthen the bleeding time."
+    },
+    {
+     "t": "Raised fetal kidney function",
+     "role": "do not",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "NSAIDs can impair the fetal kidneys."
+    }
+   ],
+   "idea": "Systemic NSAIDs are contraindicated in the last trimester, partly because the ductus arteriosus can close early."
+  }
+ ]
+}

@@ -1,0 +1,430 @@
+{
+ "topic": "Gonorrhoea",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "gon-urgent",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Symptoms depend on where it is",
+   "stem": "A man who may have gonorrhoea now has a fever, a swollen painful knee and a blotchy rash.",
+   "task": "What should he do?",
+   "options": [
+    {
+     "t": "Urgent GP appointment or NHS 111",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Wait for his routine sexual health appointment",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Fever, joint pain or swelling, or a rash can signal a more serious infection and need an urgent GP appointment or NHS 111."
+    },
+    {
+     "t": "Take ibuprofen and rest the knee",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "These symptoms with possible gonorrhoea need urgent help."
+    }
+   ],
+   "idea": "With possible gonorrhoea, eye symptoms, fever, joint pain or swelling, or a rash need an urgent GP appointment or NHS 111, as they can signal a more serious infection."
+  },
+  {
+   "id": "gon-retest",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Test, treat, test again",
+   "stem": "A woman had a single dose of antibiotics for gonorrhoea today. She feels better already.",
+   "task": "What should happen next?",
+   "options": [
+    {
+     "t": "Return about a week later to be tested again",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "No more tests are needed after one dose",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "She needs to return about a week later to check the infection has gone."
+    },
+    {
+     "t": "Repeat the antibiotics every day for a month",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Gonorrhoea is treated with a single dose of antibiotics."
+    }
+   ],
+   "idea": "After treatment for gonorrhoea, a person needs to return about a week later to be tested again to check the infection has gone."
+  },
+  {
+   "id": "gon-partners",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Test, treat, test again",
+   "stem": "A man with gonorrhoea is worried about telling his recent partners.",
+   "task": "Which statement is most accurate?",
+   "options": [
+    {
+     "t": "A clinic can contact partners without naming him",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Partners only need testing if they have symptoms",
+     "role": "do not",
+     "rows": [
+      12,
+      3
+     ],
+     "why": "Current and recent sexual partners need testing; not everyone with gonorrhoea gets symptoms."
+    },
+    {
+     "t": "He must tell each partner himself",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "A sexual health clinic can help him contact them, or contact them itself, without naming him."
+    }
+   ],
+   "idea": "Current and recent partners need testing; a sexual health clinic can contact them without naming the patient."
+  },
+  {
+   "id": "gon-sba-disseminated",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "If it is not treated",
+   "stem": "A 24-year-old woman has had fever for three days. Pain and swelling began in her right wrist, moved to her left knee and are now in her left ankle. The tendons on the back of her hand are tender when she moves her fingers. She has a few small pustules on her palms and forearms. She has had two new sexual partners in the past two months.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Disseminated gonococcal infection",
+     "role": "key",
+     "rows": [
+      17,
+      16
+     ]
+    },
+    {
+     "t": "Reactive arthritis after chlamydia",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This can follow an STI, but pustules, tenosynovitis and pain moving between joints fit gonococcal spread."
+    },
+    {
+     "t": "Early rheumatoid arthritis",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This usually builds up over weeks in matching joints on both sides and does not cause pustules."
+    },
+    {
+     "t": "Staphylococcal septic arthritis",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This usually affects one very painful joint, without pain that moves or tenosynovitis with pustules."
+    },
+    {
+     "t": "Secondary syphilis with joint pain",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This can cause a rash on the palms, but tenosynovitis with migrating joint swelling fits gonococcal spread."
+    }
+   ],
+   "idea": "Migrating joint pain, tenosynovitis and skin lesions are the pattern of disseminated gonococcal infection."
+  },
+  {
+   "id": "gon-sba-failure",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Test, treat, test again",
+   "stem": "A 31-year-old man still has urethral discharge ten days after a ceftriaxone injection for gonorrhoea, which was confirmed by a nucleic acid amplification test (NAAT). He has not had sex since treatment. His chlamydia and Mycoplasma genitalium tests are negative. Microscopy of the discharge again shows Gram-negative diplococci.",
+   "task": "Which test should be sent now to guide his treatment?",
+   "options": [
+    {
+     "t": "Urethral swab for culture and sensitivity",
+     "role": "key",
+     "rows": [
+      27,
+      25
+     ]
+    },
+    {
+     "t": "Urethral swab for a repeat NAAT",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "NAAT can detect gonorrhoea but does not show which antibiotics will work."
+    },
+    {
+     "t": "Midstream urine for culture and sensitivity",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      8
+     ],
+     "why": "This looks for a bladder infection; the discharge comes from the urethra, so a urethral swab is needed."
+    },
+    {
+     "t": "Blood cultures from two separate sites",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      27
+     ],
+     "why": "These suit suspected spread through the bloodstream; he has only urethral symptoms."
+    },
+    {
+     "t": "Blood test for gonococcal antibodies",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "Gonorrhoea is found by NAAT or culture, and only culture shows which antibiotics will work."
+    }
+   ],
+   "idea": "When treatment for gonorrhoea may have failed, culture shows which antibiotics the bacteria are susceptible to."
+  },
+  {
+   "id": "gon-sba-microscopy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Test, treat, test again",
+   "stem": "A 22-year-old woman attends a sexual health clinic because her partner has confirmed gonorrhoea. She has had more vaginal discharge than usual for a week. She has no fever or abdominal pain. Microscopy of a swab from her cervix shows no Gram-negative diplococci. A nucleic acid amplification test (NAAT) has been sent.",
+   "task": "Which interpretation of the microscopy result is correct?",
+   "options": [
+    {
+     "t": "Gonorrhoea is still possible, so the NAAT result is needed",
+     "role": "key",
+     "rows": [
+      26,
+      24
+     ]
+    },
+    {
+     "t": "Gonorrhoea is excluded, so the NAAT can be cancelled",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Microscopy is less sensitive for infection of the cervix, so a negative result cannot exclude gonorrhoea."
+    },
+    {
+     "t": "Gonorrhoea is excluded, as she would have more severe symptoms",
+     "role": "do not",
+     "rows": [
+      3,
+      26
+     ],
+     "why": "Not everyone with gonorrhoea has symptoms, and microscopy can miss infection of the cervix."
+    },
+    {
+     "t": "Gonorrhoea is possible only if the slide is repeated and positive",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "NAAT is the gold-standard test; a repeat slide would have the same low sensitivity."
+    },
+    {
+     "t": "Gonorrhoea is now less likely than a resistant infection elsewhere",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "Microscopy does not show resistance, and the result does not point to infection elsewhere."
+    }
+   ],
+   "idea": "Microscopy is less sensitive for gonorrhoea of the cervix, so a negative slide does not exclude it."
+  },
+  {
+   "id": "gon-sba-sites",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Symptoms depend on where it is",
+   "stem": "A 28-year-old man has no symptoms. A regular male partner has just been diagnosed with gonorrhoea. They have had oral sex and receptive anal sex without condoms, most recently three weeks ago. His first-catch urine nucleic acid amplification test (NAAT) is negative for gonorrhoea and chlamydia. HIV and syphilis blood tests are negative.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Send throat and rectal swabs for NAAT",
+     "role": "key",
+     "rows": [
+      20,
+      24,
+      8
+     ]
+    },
+    {
+     "t": "Reassure him, as he has no symptoms",
+     "role": "do not",
+     "rows": [
+      20,
+      3
+     ],
+     "why": "Infection of the throat and rectum is often without symptoms, and a urine test does not sample these sites."
+    },
+    {
+     "t": "Repeat the urine NAAT in two weeks",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      24
+     ],
+     "why": "A second urine test would still miss infection of the throat or rectum."
+    },
+    {
+     "t": "Test other sites only if symptoms start",
+     "role": "do not",
+     "rows": [
+      20,
+      10
+     ],
+     "why": "People without symptoms can be tested, and infection at these sites often causes none."
+    },
+    {
+     "t": "Send a urethral swab for microscopy",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Microscopy helps in men with symptoms; he has none, and it would not sample the throat or rectum."
+    }
+   ],
+   "idea": "Gonorrhoea of the throat and rectum often causes no symptoms, so the exposed sites need testing."
+  },
+  {
+   "id": "gon-sba-throat",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Test, treat, test again",
+   "stem": "A 26-year-old man had gonorrhoea of the urethra and throat. He was treated with one ceftriaxone injection at the usual dose. At his planned retest, the urethral test is negative but the throat swab grows Neisseria gonorrhoeae. He has no symptoms. He has had no sexual contact since treatment. The laboratory reports that the bacteria are still susceptible to ceftriaxone.",
+   "task": "What best explains the persistent throat infection?",
+   "options": [
+    {
+     "t": "Standard ceftriaxone works less well in the throat",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "The positive swab shows only harmless throat bacteria",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      25
+     ],
+     "why": "Harmless Neisseria do live in the throat, but this culture identified Neisseria gonorrhoeae."
+    },
+    {
+     "t": "The throat has been reinfected from his own cleared urethra",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "The urethral test is negative, and treatment failures are mostly seen in the throat."
+    },
+    {
+     "t": "The bacteria have become fully resistant to ceftriaxone",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "The laboratory reports that they are susceptible; the failure is mainly due to how the drug behaves at this site."
+    },
+    {
+     "t": "The retest was unnecessary because he has no symptoms",
+     "role": "do not",
+     "rows": [
+      20,
+      12
+     ],
+     "why": "Throat infection often has no symptoms, and retesting after treatment checks that it has gone."
+    }
+   ],
+   "idea": "Treatment failures with standard ceftriaxone are mostly seen in gonorrhoea of the throat."
+  },
+  {
+   "id": "gon-sba-doxypep",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Test, treat, test again",
+   "stem": "A 34-year-old man who has sex with men takes doxycycline within a day of sex without a condom, on the advice of his clinic, to lower his risk of bacterial STIs. He also takes HIV pre-exposure prophylaxis. He has no symptoms. He asks whether he can stop his regular gonorrhoea tests, as he never misses a dose.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Keep testing, as doxycycline protects poorly against gonorrhoea",
+     "role": "key",
+     "rows": [
+      31,
+      10
+     ]
+    },
+    {
+     "t": "Stop testing, as doxycycline prevents most bacterial STIs",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "Tetracycline resistance is very common among gonococci, so doxycycline is scarcely effective against gonorrhoea."
+    },
+    {
+     "t": "Test only if discharge starts, as he has no symptoms at present",
+     "role": "do not",
+     "rows": [
+      3,
+      20
+     ],
+     "why": "Gonorrhoea often causes no symptoms, especially in the throat and rectum."
+    },
+    {
+     "t": "Stop testing, as HIV pre-exposure prophylaxis covers gonorrhoea",
+     "role": "do not",
+     "rows": [
+      31,
+      23
+     ],
+     "why": "HIV medicines do not prevent gonorrhoea, which itself increases the risk of acquiring HIV."
+    },
+    {
+     "t": "Take doxycycline every day, so that testing is no longer needed",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "Taking more would not overcome tetracycline resistance, which is very common among gonococci."
+    }
+   ],
+   "idea": "Doxycycline after sex is scarcely effective against gonorrhoea because tetracycline resistance is very common."
+  }
+ ]
+}

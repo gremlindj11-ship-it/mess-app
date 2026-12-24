@@ -1,0 +1,438 @@
+{
+ "topic": "Parkinson's disease",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "pd-diagnosis",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A man asks which test will prove he has Parkinson's disease.",
+   "task": "Which answer is most accurate?",
+   "options": [
+    {
+     "t": "History and examination; no test is conclusive",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "A blood test measuring his dopamine level",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "No test is conclusive; it is diagnosed using symptoms, history and detailed examination."
+    },
+    {
+     "t": "A brain scan showing the damaged cells",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "It is diagnosed using symptoms, history and examination, as no test is conclusive."
+    }
+   ],
+   "idea": "Parkinson's disease is diagnosed using symptoms, history and detailed examination, as no test is conclusive."
+  },
+  {
+   "id": "pd-drug-cause",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A woman develops tremor, rigidity and slowness after starting a new tablet for psychosis.",
+   "task": "Which explanation fits best?",
+   "options": [
+    {
+     "t": "Parkinsonism caused by the antipsychotic",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Parkinson's disease, which it unmasked",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Certain antipsychotics are a rarer cause of parkinsonism, which usually improves after stopping them."
+    },
+    {
+     "t": "A sign that the dose is too low",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Parkinsonism can be caused by medicines such as certain antipsychotics."
+    }
+   ],
+   "idea": "Parkinsonism (tremor, rigidity and slowness) can be caused by medicines such as certain antipsychotics, usually improving after stopping them."
+  },
+  {
+   "id": "pd-levodopa",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Replacing dopamine",
+   "stem": "A man with Parkinson's disease asks how levodopa helps his movement.",
+   "task": "Which answer is most accurate?",
+   "options": [
+    {
+     "t": "Nerve cells in the brain convert it to dopamine",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "It replaces lost nerve cells in the brain",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Levodopa is converted in brain nerve cells to dopamine, which transmits signals for movement."
+    },
+    {
+     "t": "It relaxes the muscles of the limbs",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Levodopa is converted to dopamine in brain nerve cells and usually improves motor problems."
+    }
+   ],
+   "idea": "Levodopa is converted in brain nerve cells to dopamine, which transmits signals for movement, and usually improves motor problems."
+  },
+  {
+   "id": "pd-sba-nbm",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Replacing dopamine",
+   "stem": "A 74-year-old man with Parkinson's disease has a bowel obstruction. He is vomiting, has a nasogastric tube on free drainage and is waiting for surgery. His next levodopa dose is due now. He is likely to be nil by mouth for several days.",
+   "task": "What is the best way to manage his Parkinson's treatment?",
+   "options": [
+    {
+     "t": "Start a rotigotine skin patch",
+     "role": "key",
+     "rows": [
+      26,
+      24
+     ]
+    },
+    {
+     "t": "Give his levodopa by mouth as usual",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      26
+     ],
+     "why": "This is his usual route, but he is vomiting with an obstructed bowel, so it would be unreliable."
+    },
+    {
+     "t": "Restart treatment once he can eat",
+     "role": "do not",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "Stopping suddenly can bring on severe rigidity and, rarely, parkinsonism-hyperpyrexia syndrome."
+    },
+    {
+     "t": "Treat his vomiting with metoclopramide",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "This dopamine antagonist may worsen his Parkinson's symptoms and does not replace his treatment."
+    },
+    {
+     "t": "Change to selegiline tablets",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      26
+     ],
+     "why": "This can help motor symptoms, but it is another tablet and would not be reliably absorbed."
+    }
+   ],
+   "idea": "A rotigotine skin patch may be particularly useful when medicines for Parkinson's disease cannot be taken by mouth."
+  },
+  {
+   "id": "pd-sba-wearingoff",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Replacing dopamine",
+   "stem": "A 68-year-old woman with Parkinson's disease takes immediate-release levodopa three times a day. Each dose works well for about four hours. She then becomes slow and stiff until an hour after her next dose. She has no involuntary movements, dizziness or hallucinations.",
+   "task": "Which change to her treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Give levodopa doses closer together",
+     "role": "key",
+     "rows": [
+      17,
+      15
+     ]
+    },
+    {
+     "t": "Reduce the size of each levodopa dose",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "This helps peak-dose dyskinesia, which she does not have, and could make her off periods worse."
+    },
+    {
+     "t": "Stop levodopa until symptoms settle",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Stopping suddenly can cause severe slowness, rigidity and prolonged off times."
+    },
+    {
+     "t": "Add amantadine to treat dyskinesia",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      15
+     ],
+     "why": "Amantadine is an option for peak-dose dyskinesia, but she has no involuntary movements."
+    },
+    {
+     "t": "Refer for deep brain stimulation now",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      17
+     ],
+     "why": "This suits some people, but simple changes to her levodopa timing come first."
+    }
+   ],
+   "idea": "End-of-dose wearing off can be managed by shortening the interval between levodopa doses."
+  },
+  {
+   "id": "pd-sba-dyskinesia",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Replacing dopamine",
+   "stem": "A 63-year-old man has taken levodopa for Parkinson's disease for eight years. About an hour after each dose, when he can walk freely, his arms and trunk make flowing, twisting movements that he cannot control. They fade before the next dose. He is alert and has no fever.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Peak-dose dyskinesia",
+     "role": "key",
+     "rows": [
+      16,
+      14
+     ]
+    },
+    {
+     "t": "End-of-dose wearing off",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "This is a return of slowness and stiffness before the next dose, not extra movement when he is at his best."
+    },
+    {
+     "t": "Parkinsonian resting tremor",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      16
+     ],
+     "why": "This is a rhythmic tremor, usually starting in a resting hand; it is not linked to the peak of a dose."
+    },
+    {
+     "t": "Parkinsonism-hyperpyrexia syndrome",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      16
+     ],
+     "why": "This follows sudden loss of treatment, with fever, rigidity and altered consciousness."
+    },
+    {
+     "t": "Painful dystonia from rigidity",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      16
+     ],
+     "why": "Rigidity may cause painful dystonia, but he moves freely, and flowing movements at the peak of a dose fit dyskinesia."
+    }
+   ],
+   "idea": "Peak-dose dyskinesia is the most common levodopa-induced dyskinesia and typically looks like chorea at the peak of the response."
+  },
+  {
+   "id": "pd-sba-psp",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A 67-year-old man has had slowness and stiffness for a year. He has fallen backwards six times, starting within months of his first symptoms. He looks permanently surprised and cannot look down when asked. Levodopa has not helped. He has no hallucinations, and his standing blood pressure is normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Progressive supranuclear palsy",
+     "role": "key",
+     "rows": [
+      30,
+      29,
+      31
+     ]
+    },
+    {
+     "t": "Parkinson's disease",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      30
+     ],
+     "why": "A response to dopaminergic treatment is typical in Parkinson's disease, and it would not explain his gaze palsy."
+    },
+    {
+     "t": "Multiple system atrophy",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      30
+     ],
+     "why": "This is typically linked to severe orthostatic hypotension; his standing blood pressure is normal."
+    },
+    {
+     "t": "Dementia with Lewy bodies",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      29
+     ],
+     "why": "This is suggested by visual hallucinations and fluctuating cognition, which he does not have."
+    },
+    {
+     "t": "Corticobasal syndrome",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      30
+     ],
+     "why": "This is suggested by apraxia; a vertical gaze palsy points to progressive supranuclear palsy."
+    }
+   ],
+   "idea": "Early falls, a surprised expression, a vertical gaze palsy and a poor levodopa response point to progressive supranuclear palsy."
+  },
+  {
+   "id": "pd-sba-impulse",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Replacing dopamine",
+   "stem": "A 54-year-old man with Parkinson's disease has lost his savings through online gambling, which he had never done before. It began two months after one of his medicines was increased. He also falls asleep suddenly in the day. He has no past mental health problems.",
+   "task": "Which of his medicines is the most likely cause?",
+   "options": [
+    {
+     "t": "Pramipexole",
+     "role": "key",
+     "rows": [
+      22,
+      23
+     ]
+    },
+    {
+     "t": "Amantadine",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      22
+     ],
+     "why": "This is an option for levodopa-induced dyskinesia; gambling and sleep attacks point to a dopamine agonist."
+    },
+    {
+     "t": "Benserazide",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      22
+     ],
+     "why": "This is combined with levodopa to reduce its breakdown in the blood before it reaches the brain."
+    },
+    {
+     "t": "Rasagiline",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "A monoamine oxidase-B inhibitor slows dopamine breakdown; this pattern is typical of a dopamine agonist."
+    },
+    {
+     "t": "Levodopa",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      22
+     ],
+     "why": "Its main long-term problems are motor fluctuations and dyskinesia; this pattern points to a dopamine agonist."
+    }
+   ],
+   "idea": "Dopamine agonists such as pramipexole can cause impulse-control disorders and sudden sleep attacks."
+  },
+  {
+   "id": "pd-sba-hyperpyrexia",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Replacing dopamine",
+   "stem": "A 77-year-old woman with Parkinson's disease was admitted after a hip fracture. Her medicines were left off the drug chart for three days. She is now rigid, drowsy and sweating, with a temperature of 39.4°C and a very high creatine kinase. She has had no antipsychotics or antiemetics.",
+   "task": "As well as supportive care, what is the most important step?",
+   "options": [
+    {
+     "t": "Restore her dopaminergic treatment",
+     "role": "key",
+     "rows": [
+      25,
+      24
+     ]
+    },
+    {
+     "t": "Give haloperidol if she becomes agitated",
+     "role": "do not",
+     "rows": [
+      28,
+      25
+     ],
+     "why": "Many antipsychotics block dopamine receptors and commonly worsen parkinsonism."
+    },
+    {
+     "t": "Withhold levodopa until her fever settles",
+     "role": "do not",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "Sudden loss of levodopa is the likely cause, and further delay carries substantial mortality."
+    },
+    {
+     "t": "Start amantadine for her movements",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      25
+     ],
+     "why": "This is an option for levodopa-induced dyskinesia; she is rigid because her treatment stopped."
+    },
+    {
+     "t": "Give metoclopramide to help absorption",
+     "role": "do not",
+     "rows": [
+      27,
+      25
+     ],
+     "why": "This dopamine antagonist may worsen her symptoms."
+    }
+   ],
+   "idea": "Parkinsonism-hyperpyrexia syndrome carries substantial mortality if dopaminergic therapy is not promptly restored."
+  }
+ ]
+}

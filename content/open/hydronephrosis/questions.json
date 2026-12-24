@@ -1,0 +1,277 @@
+{
+ "topic": "Hydronephrosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hydro-sba-sepsis",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Drain, then treat the cause",
+   "stem": "A 58-year-old woman with diabetes has two days of left flank pain and rigors. Temperature is 39.3°C, pulse 122/min and blood pressure 94/52 mmHg. CT shows a stone in the left ureter with hydronephrosis above it. Intravenous fluids and antibiotics have been started and blood cultures taken.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent drainage of the left kidney",
+     "role": "key",
+     "rows": [
+      23,
+      10
+     ]
+    },
+    {
+     "t": "Tamsulosin to help the stone pass",
+     "role": "do not",
+     "rows": [
+      23,
+      10
+     ],
+     "why": "Waiting for the stone to pass leaves infected urine trapped under pressure."
+    },
+    {
+     "t": "Shock wave treatment for the stone",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "Treating the cause follows once the kidney has been drained."
+    },
+    {
+     "t": "Antibiotics alone and repeat scan",
+     "role": "do not",
+     "rows": [
+      23,
+      10
+     ],
+     "why": "The obstructed kidney has to be drained as well; this can progress to septic shock."
+    },
+    {
+     "t": "Urethral catheter and observation",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "A bladder catheter relieves bladder outlet blockage, not a blocked ureter."
+    }
+   ],
+   "idea": "Urgent drainage is needed in obstructive nephropathy with urosepsis or pyonephrosis."
+  },
+  {
+   "id": "hydro-sba-prostate",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Drain, then treat the cause",
+   "stem": "A 76-year-old man has passed very little urine for two days. He has lower abdominal pain, and the bladder is palpable to the umbilicus. The prostate is large and smooth. Creatinine is 486 µmol/L and was 92 µmol/L last year. Ultrasound shows bilateral hydronephrosis and a full bladder. He is afebrile.",
+   "task": "What is the most appropriate first treatment?",
+   "options": [
+    {
+     "t": "Urethral catheter",
+     "role": "key",
+     "rows": [
+      22,
+      23
+     ]
+    },
+    {
+     "t": "Bilateral ureteric stents",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "These relieve upper tract blockage; his blockage is at the bladder outlet."
+    },
+    {
+     "t": "Bilateral nephrostomies",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "These are considered for upper tract blockage when a stent is not feasible."
+    },
+    {
+     "t": "Emergency haemodialysis",
+     "role": "do not",
+     "rows": [
+      20,
+      22
+     ],
+     "why": "Relieving the blockage comes first, and nothing here shows an immediate need for dialysis."
+    },
+    {
+     "t": "Oral finasteride",
+     "role": "do not",
+     "rows": [
+      22,
+      20
+     ],
+     "why": "This works over months and does not relieve an acute blockage."
+    }
+   ],
+   "idea": "In obstructive nephropathy from bladder outlet blockage, a urinary catheter should be inserted."
+  },
+  {
+   "id": "hydro-sba-diuresis",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Complications",
+   "stem": "A 71-year-old man had a catheter inserted six hours ago for chronic urinary retention with bilateral hydronephrosis. He has passed 2.4 litres of urine since then and continues to pass more than 300 mL an hour. He feels light-headed on standing. Creatinine is falling.",
+   "task": "Which is the most important part of his care now?",
+   "options": [
+    {
+     "t": "Monitoring fluid balance and electrolytes",
+     "role": "key",
+     "rows": [
+      27,
+      26
+     ]
+    },
+    {
+     "t": "Clamping the catheter until he feels better",
+     "role": "do not",
+     "rows": [
+      26,
+      20
+     ],
+     "why": "Blocking the flow again would bring back the obstruction."
+    },
+    {
+     "t": "Giving furosemide to protect his kidneys",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "A diuretic would add to his fluid and electrolyte losses."
+    },
+    {
+     "t": "Inserting bilateral ureteric stents today",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "These are for upper tract blockage; his blockage has been relieved."
+    },
+    {
+     "t": "Restricting fluids to slow his urine output",
+     "role": "do not",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "He is already light-headed, and this diuresis can cause dehydration."
+    }
+   ],
+   "idea": "After obstruction is relieved, a large diuresis can cause dehydration and electrolyte imbalance, so these should be monitored."
+  },
+  {
+   "id": "hydro-sba-pyelo",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Symptoms",
+   "stem": "A 34-year-old woman has right flank pain, rigors and a temperature of 39.0°C. Urine dipstick shows leucocytes and nitrites. She has had kidney stones before. She has not improved after 48 hours of intravenous antibiotics to which the organism is sensitive. Ultrasound shows a dilated right collecting system containing debris.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Pyonephrosis",
+     "role": "key",
+     "rows": [
+      10,
+      11,
+      28
+     ]
+    },
+    {
+     "t": "Uncomplicated pyelonephritis",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "The collecting system would not be significantly obstructed, and she should be improving."
+    },
+    {
+     "t": "Physiological hydronephrosis",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This occurs in pregnancy and does not cause fever or debris."
+    },
+    {
+     "t": "Renal vein thrombosis",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "This can cause flank pain and blood in the urine, but not a dilated, debris-filled system."
+    },
+    {
+     "t": "Perforated appendicitis",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "This would not dilate the renal collecting system."
+    }
+   ],
+   "idea": "Pyonephrosis is infected hydronephrosis with pus under pressure in an obstructed system."
+  },
+  {
+   "id": "hydro-sba-nondilated",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Imaging",
+   "stem": "A 63-year-old man with metastatic prostate cancer has passed no urine for 24 hours. His bladder is empty on catheterisation. Creatinine has risen from 104 to 742 µmol/L in a week. He is well hydrated and takes no nephrotoxic drugs. Urinalysis is bland. Ultrasound shows normal-sized kidneys without hydronephrosis.",
+   "task": "Which cause of his kidney injury still needs to be excluded?",
+   "options": [
+    {
+     "t": "Bilateral ureteric obstruction",
+     "role": "key",
+     "rows": [
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Benign prostatic hyperplasia",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      22
+     ],
+     "why": "This blocks the bladder outlet, but his bladder is empty."
+    },
+    {
+     "t": "Glomerulonephritis",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "This usually gives blood and protein in the urine; his urinalysis is bland."
+    },
+    {
+     "t": "Unilateral kidney stone",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "One blocked side would not usually do this unless he had a single kidney."
+    },
+    {
+     "t": "Pre-renal kidney injury",
+     "role": "do not",
+     "rows": [
+      17,
+      19
+     ],
+     "why": "This follows poor perfusion, and he is well hydrated."
+    }
+   ],
+   "idea": "Significant urinary obstruction can be present without hydronephrosis, and pelvic cancer is one cause."
+  }
+ ]
+}

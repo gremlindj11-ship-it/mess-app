@@ -1,0 +1,278 @@
+{
+ "topic": "Syncope",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "sy-sba-echo",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Further tests",
+   "stem": "A 71-year-old man collapsed while climbing a hill, and came round fully within a minute. He has had tightness in his chest on hills this year. Blood pressure is 118/84 lying and 116/82 standing. There is a harsh systolic murmur that nobody has recorded before. ECG shows sinus rhythm with large left ventricular voltages.",
+   "task": "Which investigation is most likely to show the cause?",
+   "options": [
+    {
+     "t": "Echocardiography",
+     "role": "key",
+     "rows": [
+      14,
+      10,
+      5
+     ]
+    },
+    {
+     "t": "Tilt-table testing",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      10
+     ],
+     "why": "This is for suspected reflex syncope; exertion and a new murmur predict a cardiac cause."
+    },
+    {
+     "t": "Electroencephalography",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "EEG is not recommended in syncope unless there is a high level of suspicion."
+    },
+    {
+     "t": "Implantable loop recorder",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      10
+     ],
+     "why": "This is for recurrent syncope of uncertain origin without high-risk features."
+    },
+    {
+     "t": "Carotid Doppler ultrasound",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Carotid Doppler is not recommended unless there is a high level of suspicion."
+    }
+   ],
+   "idea": "When structural heart disease is suspected in syncope, transthoracic echocardiography is recommended."
+  },
+  {
+   "id": "sy-sba-vv",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Benign or dangerous?",
+   "stem": "A 19-year-old student collapsed while queueing in a hot hall. She felt sick, sweaty and warm for a few minutes first. A friend saw her go pale and slump, with a few brief jerks of both arms. She knew where she was as soon as she woke, but felt tired all afternoon. Examination, blood pressure and ECG are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Vasovagal syncope",
+     "role": "key",
+     "rows": [
+      8,
+      3,
+      9
+     ]
+    },
+    {
+     "t": "Epileptic seizure",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      8
+     ],
+     "why": "Brief jerks are common in syncope, and her warning symptoms predict a vasovagal faint."
+    },
+    {
+     "t": "Cardiac arrhythmia",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      8
+     ],
+     "why": "Lack of warning and exertion predict a cardiac cause; she had a long warning."
+    },
+    {
+     "t": "Orthostatic hypotension",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      12
+     ],
+     "why": "This is a common cause, but her blood pressure is normal and she had been standing for some time."
+    },
+    {
+     "t": "Aortic stenosis",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      10
+     ],
+     "why": "This causes cardiac syncope, mostly in older people, and she has no murmur."
+    }
+   ],
+   "idea": "Nausea, sweating, warmth and a prolonged warning before a faint predict vasovagal syncope."
+  },
+  {
+   "id": "sy-sba-standing",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First tests",
+   "stem": "A 78-year-old woman has blacked out three times this month, each time soon after getting out of bed or a chair. She recovers fully within seconds. Her doctor added doxazosin to amlodipine six weeks ago. Blood pressure is 134/78 while sitting. There is no murmur, and her ECG is normal.",
+   "task": "Which assessment should come next?",
+   "options": [
+    {
+     "t": "Lying and standing measurements",
+     "role": "key",
+     "rows": [
+      12,
+      4
+     ]
+    },
+    {
+     "t": "CT scan of the head today",
+     "role": "do not",
+     "rows": [
+      19,
+      12
+     ],
+     "why": "Head CT is not recommended unless there is a high level of suspicion."
+    },
+    {
+     "t": "Carotid Doppler ultrasound scan",
+     "role": "do not",
+     "rows": [
+      19,
+      12
+     ],
+     "why": "Carotid Doppler is not recommended unless there is a high level of suspicion."
+    },
+    {
+     "t": "Referral for a loop recorder",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      12
+     ],
+     "why": "This is for syncope of uncertain origin, and her first evaluation is incomplete."
+    },
+    {
+     "t": "Referral for tilt-table testing",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      12
+     ],
+     "why": "This is for suspected reflex syncope, after the initial evaluation."
+    }
+   ],
+   "idea": "The initial evaluation of syncope includes history, lying and standing blood pressure, and an ECG."
+  },
+  {
+   "id": "sy-sba-admit",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 74-year-old man suddenly lost consciousness while sitting at breakfast, with no warning, and cut his forehead. He is now alert. He had a heart attack four years ago. Lying and standing blood pressure are equal. ECG shows sinus rhythm with bifascicular block. There are no focal neurological signs, and a head injury assessment is complete.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Admit him for continuous cardiac monitoring",
+     "role": "key",
+     "rows": [
+      17,
+      21,
+      10
+     ]
+    },
+    {
+     "t": "Discharge him with lifestyle advice",
+     "role": "do not",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "This suits reflex syncope or orthostatic hypotension; his features predict a cardiac cause."
+    },
+    {
+     "t": "Arrange tilt-table testing as an outpatient",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      21
+     ],
+     "why": "This is for suspected reflex syncope; a likely cardiac cause needs immediate evaluation."
+    },
+    {
+     "t": "Give compression garments and discharge him",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      12
+     ],
+     "why": "These are for orthostatic hypotension, and his standing blood pressure does not fall."
+    },
+    {
+     "t": "Arrange carotid Doppler and an EEG",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "These are not recommended in syncope unless there is a high level of suspicion."
+    }
+   ],
+   "idea": "In syncope with a suspected cardiac cause, continuous in-hospital monitoring is recommended."
+  },
+  {
+   "id": "sy-sba-treat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 23-year-old woman has had four vasovagal faints this year, each after long standing. She always feels hot and light-headed for a minute or two first. She drinks little during her shifts and avoids salt. Lying and standing blood pressure, ECG and echocardiography are normal. No pauses in her heart rhythm have been seen.",
+   "task": "What is the most appropriate first treatment?",
+   "options": [
+    {
+     "t": "Extra salt and fluid with physical manoeuvres",
+     "role": "key",
+     "rows": [
+      22,
+      23
+     ]
+    },
+    {
+     "t": "Permanent pacemaker with yearly checks",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Pacing is not recommended when no cardioinhibitory reflex has been documented."
+    },
+    {
+     "t": "Midodrine with blood pressure monitoring",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This may be useful for recurrent episodes not prevented by avoiding triggers."
+    },
+    {
+     "t": "Compression garments and head-up tilt sleeping",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "These are suggested for orthostatic hypotension, and her standing blood pressure is normal."
+    },
+    {
+     "t": "Implantable loop recorder before any treatment",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This is for recurrent syncope of uncertain origin, and her cause is known."
+    }
+   ],
+   "idea": "Vasovagal syncope is first treated with extra salt and fluid, and with counter-pressure manoeuvres when there is enough warning."
+  }
+ ]
+}

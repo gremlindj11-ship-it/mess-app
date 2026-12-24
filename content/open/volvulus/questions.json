@@ -1,0 +1,276 @@
+{
+ "topic": "Volvulus",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "vol-sba-decompress",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Untwist or resect",
+   "stem": "An 83-year-old man from a care home, who takes an antipsychotic, has had a swollen abdomen and has passed no stool or wind for three days. His abdomen is distended and tympanic but not tender. Lactate is 1.1 mmol/L. An abdominal X-ray shows a coffee bean-shaped loop arising from the pelvis. CT shows no ischaemia or perforation.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Urgent flexible sigmoidoscopy with a flatus tube",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "Emergency sigmoid resection with a stoma",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "This is for failed detorsion or a non-viable or perforated colon."
+    },
+    {
+     "t": "Right hemicolectomy by laparotomy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      3
+     ],
+     "why": "This treats caecal volvulus; his loop is the sigmoid."
+    },
+    {
+     "t": "Enemas and oral laxatives on the ward",
+     "role": "do not",
+     "rows": [
+      6,
+      21
+     ],
+     "why": "Constipation contributes to the twist, but the twisted loop needs urgent decompression."
+    },
+    {
+     "t": "Percutaneous endoscopic fixation of the colon",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This may be considered to prevent recurrence when surgery is too risky."
+    }
+   ],
+   "idea": "In sigmoid volvulus without suspected ischaemia or perforation, urgent flexible endoscopy should be the first-line treatment."
+  },
+  {
+   "id": "vol-sba-peritonitis",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Untwist or resect",
+   "stem": "A 77-year-old woman with Parkinson's disease has had abdominal distension for four days and severe pain since this morning. Temperature is 38.6°C, pulse 124 beats/min and blood pressure 88/52 mmHg. Her abdomen is rigid. CT shows a sigmoid volvulus with free air. Fluids and antibiotics have been started.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent colectomy",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Flexible endoscopic detorsion",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "This is first line only when ischaemia and perforation are not suspected."
+    },
+    {
+     "t": "Flatus tube insertion on the ward",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "A tube maintains reduction after successful endoscopic detorsion."
+    },
+    {
+     "t": "Endoscopic colonic fixation",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      23
+     ],
+     "why": "This may prevent recurrence in patients unfit for surgery; it does not treat perforation."
+    },
+    {
+     "t": "Observation with repeat lactate",
+     "role": "do not",
+     "rows": [
+      16,
+      23
+     ],
+     "why": "Peritonitis and shock need surgery whatever the lactate shows."
+    }
+   ],
+   "idea": "Patients with sigmoid volvulus who have perforation, peritonitis or septic shock need urgent colectomy from the start."
+  },
+  {
+   "id": "vol-sba-recur",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Stopping it coming back",
+   "stem": "A 71-year-old man had a sigmoid volvulus decompressed by flexible endoscopy two days ago. The mucosa looked healthy. He is now well, eating and passing stool. He walks 3 km a day and has well-controlled hypertension. This was his second episode in a year.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Sigmoid colectomy during this admission",
+     "role": "key",
+     "rows": [
+      26,
+      25
+     ]
+    },
+    {
+     "t": "Discharge with a high-fibre diet",
+     "role": "do not",
+     "rows": [
+      6,
+      26
+     ],
+     "why": "A high-fibre diet is one of the factors linked with volvulus, and it does not prevent recurrence."
+    },
+    {
+     "t": "Endoscopic fixation of the sigmoid",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "This may be considered when surgery is too risky; he is fit."
+    },
+    {
+     "t": "Repeat endoscopy if symptoms return",
+     "role": "do not",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "Colonic volvulus tends to recur, and each episode risks ischaemia and perforation."
+    },
+    {
+     "t": "Right hemicolectomy during this admission",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      26
+     ],
+     "why": "This is the operation for caecal volvulus."
+    }
+   ],
+   "idea": "After successful endoscopic decompression, sigmoid colectomy should be offered as early as possible to prevent recurrent volvulus."
+  },
+  {
+   "id": "vol-sba-gastric",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A swollen, empty-sided abdomen",
+   "stem": "An 80-year-old woman with a large para-oesophageal hiatus hernia has had sudden severe epigastric pain for two hours. She retches repeatedly but brings up very little. Two attempts to pass a nasogastric tube fail at the same point.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Gastric volvulus",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Sigmoid volvulus",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      9
+     ],
+     "why": "This causes distension and constipation, with vomiting as a late sign."
+    },
+    {
+     "t": "Caecal volvulus",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      13
+     ],
+     "why": "This twists part of the colon; failure to pass a nasogastric tube points to the stomach."
+    },
+    {
+     "t": "Midgut volvulus",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This mainly affects children, often with malrotation."
+    },
+    {
+     "t": "Colonic pseudo-obstruction",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This can mimic colonic volvulus rather than a twisted stomach."
+    }
+   ],
+   "idea": "Pain, retching and inability to pass a nasogastric tube make up Borchardt's triad of acute gastric volvulus."
+  },
+  {
+   "id": "vol-sba-caecal",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Untwist or resect",
+   "stem": "A 54-year-old woman has had colicky abdominal pain, distension and vomiting for 18 hours. She is haemodynamically stable with mild tenderness. CT shows a dilated, twisted caecum lying in the left upper abdomen, with no perforation.",
+   "task": "What is the most appropriate definitive treatment?",
+   "options": [
+    {
+     "t": "Right hemicolectomy",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Flexible endoscopic detorsion",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      28
+     ],
+     "why": "This is first line in uncomplicated sigmoid volvulus; it has no role in the caecum."
+    },
+    {
+     "t": "Flatus tube decompression",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      28
+     ],
+     "why": "This is left in place after endoscopic detorsion of the sigmoid colon."
+    },
+    {
+     "t": "Sigmoid colectomy",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      28
+     ],
+     "why": "This prevents recurrence of sigmoid volvulus."
+    },
+    {
+     "t": "Endoscopic colonic fixation",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "This may be considered for the sigmoid colon when surgery is too risky."
+    }
+   ],
+   "idea": "In caecal volvulus, endoscopy has no role and the treatment is right hemicolectomy."
+  }
+ ]
+}

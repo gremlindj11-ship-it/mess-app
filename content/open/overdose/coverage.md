@@ -1,0 +1,45 @@
+# Overdose: how much of the topic has an agreed statement
+
+Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
+
+- Statements written: 53. Checked by at least one checker: 53. **Agreed by two: 36.**
+- Checklist items: 25. **With an agreed statement: 7.** Partly: 12. Written but not agreed: 5. Nothing found in the sources: 1.
+
+| Source | Statements | Agreed |
+|---|---|---|
+| nhs-poisoning | 5 | 4 |
+| pmc10913156 | 11 | 8 |
+| pmc8133860 | 3 | 2 |
+| pmc11264139 | 1 | 1 |
+| mhra-paracetamol-acetylcysteine | 10 | 3 |
+| pmc12149667 | 7 | 4 |
+| pmc10933112 | 7 | 6 |
+| pmc12491073 | 9 | 8 |
+
+| # | Area | Item | State | Statement rows |
+|---|---|---|---|---|
+| 1 | Definition | What counts as poisoning and overdose | partly | 2 |
+| 2 | Recognition | Symptoms that may be delayed | partly | 3, 4 |
+| 3 | Recognition | Clues to an unknown poison | partly | 6 |
+| 4 | Management | First steps and supportive care | partly | 5, 9, 10, 11, 17 |
+| 5 | Management | Activated charcoal | agreed | 12, 13, 14, 15 |
+| 6 | Management | Antidotes and their limits | partly | 11, 18 |
+| 7 | Paracetamol | How it injures the liver | agreed | 20, 21, 22 |
+| 8 | Paracetamol | How the illness unfolds | partly | 24, 25, 26 |
+| 9 | Paracetamol | Timed level and acetylcysteine | written, not agreed | 28, 29, 30, 31, 32 |
+| 10 | Paracetamol | Reactions to acetylcysteine | partly | 34, 35, 36 |
+| 11 | Opioids | Recognition | agreed | 37, 38, 42 |
+| 12 | Opioids | Naloxone and airway care | partly | 39, 40, 41, 54 |
+| 13 | Salicylates | Symptoms and acid-base changes | partly | 43, 44, 45 |
+| 14 | Salicylates | Monitoring and treatment | partly | 46, 47, 48, 49 |
+| 15 | Antidepressants and benzodiazepines | ECG changes and cautions | partly | 16, 18, 19 |
+| 16 | After treatment | Psychosocial assessment | written, not agreed | 52 |
+| 17 | Prevention | Safer storage at home | partly | 53 |
+| 18 | Complications | Liver failure and respiratory arrest | written, not agreed | 26, 27, 54 |
+| 19 | Confused with | Other causes of a reduced conscious level | agreed | 7 |
+| 20 | Confused with | Opioid and stimulant pupils | agreed | 8 |
+| 21 | Often missed | Paracetamol taken with something else | agreed | 51 |
+| 22 | Often missed | Overdose spread over time | written, not agreed | 33 |
+| 23 | Why | Why acetylcysteine works best early | written, not agreed | 23, 29, 30 |
+| 24 | Why | Why intubation is risky in salicylate poisoning | agreed | 50 |
+| 25 | Elsewhere in the world | Which poisons are common elsewhere | nothing found |  |

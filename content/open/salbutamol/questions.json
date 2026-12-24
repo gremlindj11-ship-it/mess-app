@@ -1,0 +1,222 @@
+{
+ "topic": "Salbutamol",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "salb-sba-lactate",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 26-year-old woman with severe acute asthma has had back-to-back salbutamol nebulisers for two hours. Her wheeze is improving. She has a fine tremor. Heart rate is 118/min, blood pressure 124/76 mmHg, capillary refill 1 second and temperature 36.8°C. Lactate is 5.1 mmol/L.",
+   "task": "What is the most likely cause of the raised lactate?",
+   "options": [
+    {
+     "t": "Beta-2 agonist treatment",
+     "role": "key",
+     "rows": [
+      14,
+      10
+     ]
+    },
+    {
+     "t": "Poor tissue perfusion",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This must be ruled out first, but her blood pressure and capillary refill are normal."
+    },
+    {
+     "t": "Low blood potassium",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      14
+     ],
+     "why": "Salbutamol can lower potassium, but it is the high-dose beta-2 agonist itself that can raise lactate."
+    },
+    {
+     "t": "Raised blood glucose",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "Salbutamol can raise glucose too, but this is another effect of the drug, not the cause of the lactate."
+    },
+    {
+     "t": "Faulty inhaler technique",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      14
+     ],
+     "why": "Poor technique means less drug reaches the lungs; she has had nebulisers and shows systemic effects."
+    }
+   ],
+   "idea": "High-dose beta-2 agonist therapy can cause a type B lactic acidosis, which does not indicate poor tissue perfusion."
+  },
+  {
+   "id": "salb-sba-potassium",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 71-year-old man is in hospital with an exacerbation of COPD and is having regular salbutamol nebulisers. His potassium has fallen from 4.1 to 3.0 mmol/L. His regular medicines are amlodipine, atorvastatin, bisoprolol, furosemide and paracetamol.",
+   "task": "Which regular medicine is most likely to be adding to this fall?",
+   "options": [
+    {
+     "t": "Furosemide",
+     "role": "key",
+     "rows": [
+      17,
+      11
+     ]
+    },
+    {
+     "t": "Bisoprolol",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "Beta blockers can affect how salbutamol works; it is diuretics that may add to low potassium."
+    },
+    {
+     "t": "Amlodipine",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Diuretics, steroids and theophylline are the medicines that may add to low potassium here."
+    },
+    {
+     "t": "Atorvastatin",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Diuretics, steroids and theophylline are the medicines that may add to low potassium here."
+    },
+    {
+     "t": "Paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Diuretics, steroids and theophylline are the medicines that may add to low potassium here."
+    }
+   ],
+   "idea": "Diuretics such as furosemide may increase the risk of a low potassium level in people using salbutamol."
+  },
+  {
+   "id": "salb-sba-reliever-only",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 24-year-old man with asthma uses his salbutamol inhaler on most days for wheeze and wakes with a cough twice a week. It is his only inhaler. His technique is good and he does not smoke.",
+   "task": "What is the most appropriate change to his treatment?",
+   "options": [
+    {
+     "t": "Add a preventer inhaler",
+     "role": "key",
+     "rows": [
+      5,
+      6
+     ]
+    },
+    {
+     "t": "Change salbutamol to terbutaline",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      6
+     ],
+     "why": "Terbutaline is also a reliever and works as well as salbutamol, so he would still have no preventer."
+    },
+    {
+     "t": "Take salbutamol at set times daily",
+     "role": "do not",
+     "rows": [
+      7,
+      6
+     ],
+     "why": "High use of reliever inhalers is linked with a risk of severe exacerbations."
+    },
+    {
+     "t": "Add a spacer to his inhaler",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      6
+     ],
+     "why": "A spacer helps the drug reach the lungs, but his technique is good and he lacks a preventer."
+    },
+    {
+     "t": "Change to a salbutamol nebuliser",
+     "role": "do not",
+     "rows": [
+      6,
+      12
+     ],
+     "why": "This is still reliever treatment alone, and high nebulised doses can lower potassium."
+    }
+   ],
+   "idea": "Blue inhalers such as salbutamol should not be the only treatment used to manage asthma."
+  },
+  {
+   "id": "salb-sba-cramps",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 45-year-old woman has needed many extra doses of salbutamol during a chest infection, and has just finished a course of prednisolone. She now has muscle cramps, weak legs and an irregular heartbeat. She is breathing comfortably.",
+   "task": "Which blood test is most likely to explain her symptoms?",
+   "options": [
+    {
+     "t": "Serum potassium",
+     "role": "key",
+     "rows": [
+      13,
+      17
+     ]
+    },
+    {
+     "t": "Blood glucose",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      13
+     ],
+     "why": "Salbutamol can raise glucose, but cramps, weakness and an irregular heartbeat suggest low potassium."
+    },
+    {
+     "t": "Serum lactate",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "High doses can raise lactate, but cramps, weakness and an irregular heartbeat suggest low potassium."
+    },
+    {
+     "t": "Thyroid function",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      13
+     ],
+     "why": "An overactive thyroid needs care with salbutamol, but the pattern here suggests low potassium."
+    },
+    {
+     "t": "Inflammatory markers",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "These may be raised with her infection, but they would not explain the muscle and heart symptoms."
+    }
+   ],
+   "idea": "Muscle weakness or cramps, or an irregular heartbeat, in a person taking salbutamol can be a sign of low potassium."
+  }
+ ]
+}

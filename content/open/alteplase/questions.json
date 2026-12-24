@@ -1,0 +1,212 @@
+{
+ "topic": "Alteplase",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "alte-sba-scan",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Before it is given",
+   "stem": "A 66-year-old woman suddenly develops weakness of her right arm and leg and cannot speak. She reaches the stroke unit one hour later. Her blood glucose is 6.1 mmol/L and her blood pressure is 148/82 mmHg.",
+   "task": "What should be done next?",
+   "options": [
+    {
+     "t": "Immediate brain scan",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Intravenous alteplase",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This may follow, but brain imaging comes before any specific stroke treatment."
+    },
+    {
+     "t": "Oral aspirin",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      13
+     ],
+     "why": "Imaging comes first, and aspirin is generally delayed if thrombolysis is given."
+    },
+    {
+     "t": "Mechanical thrombectomy",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      14
+     ],
+     "why": "This may be considered, but only after imaging."
+    },
+    {
+     "t": "Other blood tests first",
+     "role": "do not",
+     "rows": [
+      10,
+      6
+     ],
+     "why": "Glucose is the only result that must be known in every patient, and delay reduces the benefit."
+    }
+   ],
+   "idea": "Everyone with suspected acute stroke should have a CT or MRI scan without delay, before any specific stroke treatment."
+  },
+  {
+   "id": "alte-sba-headache",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Bleeding and aftercare",
+   "stem": "A 71-year-old man is having an alteplase infusion for an ischaemic stroke. His weakness had begun to improve. He now has a sudden severe headache, vomits and becomes drowsy. His blood glucose is normal.",
+   "task": "Which complication is most likely?",
+   "options": [
+    {
+     "t": "Intracranial haemorrhage",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Alteplase can be used to treat this; it would not usually cause a sudden severe headache and drowsiness."
+    },
+    {
+     "t": "Low blood glucose",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Glucose is checked before alteplase, and his is normal now."
+    },
+    {
+     "t": "A stroke mimic",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "A mimic is a wrong first diagnosis; it does not explain new symptoms during the infusion."
+    },
+    {
+     "t": "Loss of effect from a gap in treatment",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "A gap between bolus and infusion may make alteplase less effective, but his weakness had improved."
+    }
+   ],
+   "idea": "Thrombolysis for stroke increases symptomatic intracranial bleeding."
+  },
+  {
+   "id": "alte-sba-pe",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Pulmonary embolism",
+   "stem": "A 48-year-old man has a pulmonary embolism. His blood pressure is 128/76 mmHg and has been stable. A scan shows strain on the right side of his heart, and his troponin is raised. He has started anticoagulation.",
+   "task": "What is the best plan for systemic thrombolysis?",
+   "options": [
+    {
+     "t": "Keep it as a rescue option if he deteriorates",
+     "role": "key",
+     "rows": [
+      19,
+      20
+     ]
+    },
+    {
+     "t": "Give it now because his heart is strained",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Thrombolysis is not routine in intermediate-risk pulmonary embolism, as it has not lowered mortality."
+    },
+    {
+     "t": "Give it now in place of anticoagulation",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Anticoagulation is the main treatment for intermediate-risk pulmonary embolism."
+    },
+    {
+     "t": "Rule it out, as it is used only for stroke",
+     "role": "do not",
+     "rows": [
+      4,
+      17
+     ],
+     "why": "Alteplase also has a use in pulmonary embolism."
+    },
+    {
+     "t": "Rule it out because of his age",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "The risk of bleeding rises with age, but age alone does not rule it out at 48."
+    }
+   ],
+   "idea": "Intermediate-risk pulmonary embolism is managed mainly with anticoagulation, with rescue reperfusion if the patient deteriorates."
+  },
+  {
+   "id": "alte-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A nurse gives a man with acute ischaemic stroke his alteplase bolus. The infusion pump is not ready, and the stroke doctor asks for it to be started without any gap.",
+   "task": "Why does the infusion need to follow the bolus straight away?",
+   "options": [
+    {
+     "t": "Alteplase stays in the blood only briefly",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Alteplase has to be activated by plasmin first",
+     "role": "do not",
+     "rows": [
+      2
+     ],
+     "why": "Alteplase makes plasmin from plasminogen; plasmin does not activate it."
+    },
+    {
+     "t": "The infusion brings down high blood pressure",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "High blood pressure should be lowered before thrombolysis starts, not by it."
+    },
+    {
+     "t": "The infusion prevents bleeding from the bolus",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "Thrombolysis increases bleeding; the infusion does not prevent it."
+    },
+    {
+     "t": "The bolus only works once thrombectomy is done",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Thrombolysis is given without waiting for thrombectomy."
+    }
+   ],
+   "idea": "Alteplase stays in the blood only briefly, so a gap between the bolus and the infusion may make it less effective."
+  }
+ ]
+}

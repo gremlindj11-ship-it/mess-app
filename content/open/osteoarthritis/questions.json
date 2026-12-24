@@ -1,0 +1,334 @@
+{
+ "topic": "Osteoarthritis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "osteoar-sba-topical",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medicines",
+   "stem": "A 66-year-old woman has had right knee pain for a year. It is worse on stairs and at the end of the day, and it is stiff for a few minutes each morning. She follows an exercise plan and has lost weight, but wants something for the pain. She has tried no medicines and has no other illnesses.",
+   "task": "Which treatment is most appropriate to add first?",
+   "options": [
+    {
+     "t": "A topical NSAID",
+     "role": "key",
+     "rows": [
+      33
+     ]
+    },
+    {
+     "t": "Regular paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      33
+     ],
+     "why": "This is only normally tried if the person cannot take other medicines."
+    },
+    {
+     "t": "Regular codeine",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      33
+     ],
+     "why": "Opioids are usually short-term only because of side effects such as drowsiness and constipation."
+    },
+    {
+     "t": "A steroid injection",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      33
+     ],
+     "why": "This may be offered when other treatments have not worked; she has tried no medicines."
+    },
+    {
+     "t": "A knee replacement",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      33
+     ],
+     "why": "This is for severe joint damage and symptoms that do not respond to other treatment."
+    }
+   ],
+   "idea": "Topical NSAIDs can be particularly effective in osteoarthritis of the knees or hands."
+  },
+  {
+   "id": "osteoar-sba-notests",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Diagnosis without tests",
+   "stem": "A 61-year-old gardener has had aching in his left knee for nine months. It is worse the more he walks and eases when he sits. It is stiff for about ten minutes on waking. The knee has bony swelling and crepitus but is not warm or red. There has been no injury. He feels well and asks which tests he needs.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Diagnose osteoarthritis without tests",
+     "role": "key",
+     "rows": [
+      24,
+      27
+     ]
+    },
+    {
+     "t": "Request an X-ray of the knee",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "X-rays are not usually necessary; one may be used if a fracture or another cause is suspected."
+    },
+    {
+     "t": "Request blood tests for rheumatoid arthritis",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "These may help when stiffness is prolonged; his wears off soon after waking."
+    },
+    {
+     "t": "Refer him for joint replacement",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      24
+     ],
+     "why": "This is for severe damage and symptoms that do not respond to other treatment."
+    },
+    {
+     "t": "Send him for urgent hospital assessment",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      29
+     ],
+     "why": "This is right for suspected septic arthritis, which gives sudden severe pain in a hot, swollen joint."
+    }
+   ],
+   "idea": "X-rays and blood tests are not usually necessary to diagnose osteoarthritis, but may be used to rule out other causes."
+  },
+  {
+   "id": "osteoar-sba-septic",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Diagnosis without tests",
+   "stem": "A 72-year-old man with long-standing osteoarthritis of both knees woke with severe pain in his left knee. He cannot put weight on it. The knee is hot, red and very swollen, and he will not let anyone bend it. His temperature is 38.6°C. His right knee feels the same as usual.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Same-day hospital assessment",
+     "role": "key",
+     "rows": [
+      30,
+      29
+     ]
+    },
+    {
+     "t": "Steroid injection into the knee",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      30
+     ],
+     "why": "This may be offered for osteoarthritis when other treatments fail; possible infection needs urgent help."
+    },
+    {
+     "t": "Topical NSAID and review in a week",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      30
+     ],
+     "why": "This suits the usual pain of knee osteoarthritis, not a sudden hot joint with fever."
+    },
+    {
+     "t": "Referral for strengthening exercises",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      30
+     ],
+     "why": "Exercise helps osteoarthritis, but these symptoms suggest septic arthritis."
+    },
+    {
+     "t": "Routine X-ray to look for progression",
+     "role": "do not",
+     "rows": [
+      27,
+      30
+     ],
+     "why": "A routine X-ray would delay urgent care for possible septic arthritis."
+    }
+   ],
+   "idea": "Sudden severe pain in a hot, swollen joint that cannot take weight suggests septic arthritis, which needs urgent medical help."
+  },
+  {
+   "id": "osteoar-sba-ra",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Diagnosis without tests",
+   "stem": "A 48-year-old teacher has had painful, swollen knuckles and wrists on both sides for two months. Her hands are stiff for about two hours every morning and loosen up by lunchtime. She feels tired. The joints at the ends of her fingers look normal. She has had no injury.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Rheumatoid arthritis",
+     "role": "key",
+     "rows": [
+      26,
+      8
+     ]
+    },
+    {
+     "t": "Osteoarthritis of the hands",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      26
+     ],
+     "why": "This often affects the fingertip joints, and morning stiffness usually wears off soon after getting up."
+    },
+    {
+     "t": "Septic arthritis",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      26
+     ],
+     "why": "This gives sudden severe pain in a joint; hers has built up over two months in several joints."
+    },
+    {
+     "t": "Osteoarthritis after joint injury",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      26
+     ],
+     "why": "Joint injury raises the risk of osteoarthritis, but she has had none."
+    },
+    {
+     "t": "Fractures of the hand bones",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "A fracture may need to be ruled out in some people, but it would not cause stiffness in both hands for months."
+    }
+   ],
+   "idea": "Morning stiffness often lasts longer in rheumatoid arthritis than in osteoarthritis."
+  },
+  {
+   "id": "osteoar-sba-ppi",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Medicines",
+   "stem": "A 64-year-old man with hip osteoarthritis still has pain after trying a topical NSAID. His GP plans to prescribe naproxen tablets. He has no asthma, ulcer, heart disease or stroke, his kidney function is normal and he takes no other medicines.",
+   "task": "What should usually be prescribed with the tablets?",
+   "options": [
+    {
+     "t": "A proton pump inhibitor",
+     "role": "key",
+     "rows": [
+      36
+     ]
+    },
+    {
+     "t": "A short course of codeine",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      36
+     ],
+     "why": "This may help severe pain for a short time, but it does not protect the stomach."
+    },
+    {
+     "t": "A course of paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      36
+     ],
+     "why": "This is only normally tried if the person cannot take other medicines."
+    },
+    {
+     "t": "A steroid injection",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      36
+     ],
+     "why": "This may be offered when other treatments have not worked."
+    },
+    {
+     "t": "A second NSAID gel",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      36
+     ],
+     "why": "Topical NSAIDs suit knees and hands best, and he has already tried one."
+    }
+   ],
+   "idea": "When a GP prescribes an oral NSAID for osteoarthritis, they usually also prescribe a proton pump inhibitor to protect the stomach lining."
+  },
+  {
+   "id": "osteoar-sba-hip",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Surgery and living with it",
+   "stem": "A 71-year-old woman has severe left hip osteoarthritis. For a year she has followed a supervised exercise plan and tried NSAIDs and a steroid injection. The pain wakes her nightly and she can no longer dress or shop without help. X-ray shows almost no joint space left. She is fit for surgery.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Referral for total hip replacement",
+     "role": "key",
+     "rows": [
+      42,
+      41
+     ]
+    },
+    {
+     "t": "Another year of supervised exercise",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      41
+     ],
+     "why": "Exercise is a key treatment, but she has severe damage and cannot manage daily living despite it."
+    },
+    {
+     "t": "Long-term daily codeine",
+     "role": "do not",
+     "rows": [
+      37,
+      41
+     ],
+     "why": "Opioids are usually prescribed only on a short-term basis because of side effects."
+    },
+    {
+     "t": "Repeated steroid injections",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      41
+     ],
+     "why": "These give temporary relief; she has already tried one without lasting benefit."
+    },
+    {
+     "t": "A walking stick and yearly review",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      41
+     ],
+     "why": "A stick may help mobility, but her symptoms have not responded and daily life is seriously affected."
+    }
+   ],
+   "idea": "Total hip arthroplasty is the most effective treatment for end-stage hip osteoarthritis."
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "topic": "Spinal cord compression",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cord-sba-bladder",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Then weakness, and bladder late",
+   "stem": "A 67-year-old man has had pain between his shoulder blades for five weeks. It wakes him every night and is worse despite regular analgesia. For three days his legs have felt weak on the stairs. He has no known cancer. He passes urine and opens his bowels normally.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Urgent MRI on today's findings",
+     "role": "key",
+     "rows": [
+      12,
+      17,
+      22
+     ]
+    },
+    {
+     "t": "MRI if bladder function changes",
+     "role": "do not",
+     "rows": [
+      17,
+      12
+     ],
+     "why": "Bladder and bowel symptoms tend to occur in advanced compression, so waiting for them loses time."
+    },
+    {
+     "t": "MRI if a primary cancer is found",
+     "role": "do not",
+     "rows": [
+      18,
+      12
+     ],
+     "why": "Pain from cord compression can be the first symptom of cancer."
+    },
+    {
+     "t": "Physiotherapy for degenerative pain",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "Degenerative disease mostly affects the lower neck and lower back; his pain is thoracic with new weakness."
+    },
+    {
+     "t": "Stronger analgesia and later review",
+     "role": "do not",
+     "rows": [
+      12,
+      20
+     ],
+     "why": "Pain that progresses despite treatment needs urgent investigation, and patients often deteriorate within days."
+    }
+   ],
+   "idea": "Progressive pain that prevents sleep should prompt urgent investigation; bladder symptoms tend to come late."
+  },
+  {
+   "id": "cord-sba-pacemaker",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Scan urgently",
+   "stem": "A 72-year-old woman with metastatic breast cancer has thoracic back pain and two days of worsening leg weakness. Reflexes are brisk in both legs. The team suspects cord compression. She has an old pacemaker that radiology confirms is not compatible with MRI.",
+   "task": "What is the most appropriate imaging?",
+   "options": [
+    {
+     "t": "CT myelography",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Contrast-enhanced MRI",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "This is the usual scan of choice, but her implant is not compatible with it."
+    },
+    {
+     "t": "Non-contrast MRI",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "MRI is contraindicated by her implant, with or without contrast."
+    },
+    {
+     "t": "CT of the bones alone",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "CT shows the bony cortex well, but the examination of choice for the cord here is CT myelography."
+    },
+    {
+     "t": "Imaging after steroids",
+     "role": "do not",
+     "rows": [
+      25,
+      20
+     ],
+     "why": "Steroids give short-term relief only, and patients often deteriorate within days."
+    }
+   ],
+   "idea": "When MRI is contraindicated, CT myelography is the examination of choice for suspected metastatic cord compression."
+  },
+  {
+   "id": "cord-sba-dcm",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "The slow kind in the neck",
+   "stem": "A 64-year-old man has had tingling in both hands for eight months. He now struggles with buttons, his handwriting has changed and he has fallen twice. He has little neck pain. Examination shows brisk reflexes, ankle clonus and a positive Hoffmann sign. He is otherwise well.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Degenerative cervical myelopathy",
+     "role": "key",
+     "rows": [
+      36,
+      37,
+      38
+     ]
+    },
+    {
+     "t": "Cauda equina syndrome",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      38
+     ],
+     "why": "This compresses the lumbosacral nerve roots, so it would not cause clumsy hands or a Hoffmann sign."
+    },
+    {
+     "t": "Metastatic thoracic cord compression",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      10,
+      36
+     ],
+     "why": "Back pain is its earliest and most common presentation, and a thoracic lesion would not affect his hands."
+    },
+    {
+     "t": "Lumbar nerve root compression",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      38
+     ],
+     "why": "This causes radicular pain, not clumsy hands with brisk reflexes and clonus."
+    },
+    {
+     "t": "Cervical spondylosis without cord damage",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      38
+     ],
+     "why": "Clonus, brisk reflexes and a Hoffmann sign show that the spinal cord is affected."
+    }
+   ],
+   "idea": "Degenerative cervical myelopathy commonly starts with limb paraesthesia and causes clumsiness, falls, hyperreflexia, clonus and a Hoffmann sign."
+  },
+  {
+   "id": "cord-sba-steroid",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treating cancer in the spine",
+   "stem": "A 59-year-old woman with lung cancer has cord compression at T7, confirmed on MRI. She can still walk with help. Dexamethasone is started while radiotherapy is arranged. She asks the junior doctor what the steroid is expected to do.",
+   "task": "Which effect best explains why it is given?",
+   "options": [
+    {
+     "t": "Reduced swelling of the cord",
+     "role": "key",
+     "rows": [
+      26,
+      25
+     ]
+    },
+    {
+     "t": "Better long-term survival",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "Steroids have very limited effect on long-term survival."
+    },
+    {
+     "t": "Better long-term walking",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      34
+     ],
+     "why": "Steroids have very limited effect on long-term mobility."
+    },
+    {
+     "t": "Stronger vertebral bone",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "High-dose steroids can cause osteoporosis, which weakens bone."
+    },
+    {
+     "t": "Fewer infections in treatment",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "High-dose steroids suppress immunity and increase the risk of infection."
+    }
+   ],
+   "idea": "Glucocorticoids reduce inflammation and oedema of the cord while definitive treatment is awaited."
+  },
+  {
+   "id": "cord-sba-surgery",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating cancer in the spine",
+   "stem": "A 61-year-old man with kidney cancer has had two days of leg weakness but can still walk. MRI shows one metastasis at T9 compressing the cord, with an unstable vertebra. The tumour type is known to respond poorly to radiation. He is fit, with no other metastases.",
+   "task": "What is the most appropriate definitive treatment?",
+   "options": [
+    {
+     "t": "Decompression surgery with radiotherapy",
+     "role": "key",
+     "rows": [
+      30,
+      32
+     ]
+    },
+    {
+     "t": "Laminectomy as the only treatment",
+     "role": "do not",
+     "rows": [
+      31,
+      30
+     ],
+     "why": "Laminectomy alone adds no benefit compared with radiotherapy alone."
+    },
+    {
+     "t": "Radiotherapy as the only treatment",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      32
+     ],
+     "why": "This is central to management, but instability, a radioresistant tumour and good fitness favour adding surgery."
+    },
+    {
+     "t": "High-dose steroids until symptoms settle",
+     "role": "do not",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "Steroids give short-term relief while definitive treatment is awaited; they do not replace it."
+    },
+    {
+     "t": "Systemic cancer treatment in place of surgery",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      32
+     ],
+     "why": "This is proposed for very sensitive cancers such as lymphoma or myeloma, not an unstable, resistant deposit."
+    }
+   ],
+   "idea": "Decompression surgery combined with radiotherapy improves walking and bladder control; instability, tumour sensitivity and fitness guide the choice."
+  },
+  {
+   "id": "cord-sba-prognosis",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treating cancer in the spine",
+   "stem": "A 70-year-old man with prostate cancer came to hospital within hours of noticing weak legs. MRI shows metastatic cord compression at T10. Power is reduced but he can get along the ward with a frame. He asks how likely he is to be on his feet after treatment.",
+   "task": "Which factor most favours a good result?",
+   "options": [
+    {
+     "t": "Being able to walk beforehand",
+     "role": "key",
+     "rows": [
+      34
+     ]
+    },
+    {
+     "t": "Having a tumour that involves bone",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      34
+     ],
+     "why": "Prostate cancer often involves bone, but this does not favour recovery."
+    },
+    {
+     "t": "Having high-dose steroids",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      34
+     ],
+     "why": "Steroids have very limited effect on long-term mobility."
+    },
+    {
+     "t": "Having a laminectomy alone",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      34
+     ],
+     "why": "Laminectomy alone adds no benefit compared with radiotherapy alone."
+    },
+    {
+     "t": "Having a long radiotherapy course",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      34
+     ],
+     "why": "Shorter courses are non-inferior to longer ones for symptom control."
+    }
+   ],
+   "idea": "Neurological status before treatment, and how long walking has been lost, are major determinants of walking again."
+  }
+ ]
+}

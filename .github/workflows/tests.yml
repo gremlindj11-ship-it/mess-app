@@ -1,0 +1,35 @@
+name: Tests
+# Minutes cost money on this private repo (budget hit again 12 Dec 2026: ~500 min that day, 45 PR runs of ~25 min since 10 Dec).
+# So CI no longer runs on every push. Every chat runs the full suite locally before a push
+#   (NODE_PATH=$(npm root -g) node tests/run.mjs), and CI runs only when asked:
+# - add the label "run-tests" to a PR (one run; remove and re-add the label to run again), or
+# - run it by hand from the Actions tab.
+on:
+  pull_request:
+    types: [labeled]
+  workflow_dispatch:
+concurrency:
+  group: tests-${{ github.event.pull_request.number || github.ref }}-${{ github.event.label.name }}
+  cancel-in-progress: true
+jobs:
+  test:
+    if: github.event_name == 'workflow_dispatch' || github.event.label.name == 'run-tests'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35 # the full suite now takes over 20 minutes on a runner (9 Dec 2026: 7 of 8 PR runs cut off at 20); was 13 on 7 Dec
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # tests/cache-version.test.js compares app/ with origin/main, which a depth-1 checkout does not have
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      # The browser download is the slowest step: keep it between runs.
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
+      - run: node tools/check-claims.mjs content

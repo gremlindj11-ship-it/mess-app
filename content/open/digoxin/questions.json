@@ -1,0 +1,215 @@
+{
+ "topic": "Digoxin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "dig-sba-antibody",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating toxicity",
+   "stem": "An 81-year-old woman takes digoxin for atrial fibrillation. After a week of poor fluid intake she is confused, nauseated and faint. Her pulse is 30 beats per minute and her blood pressure is 78/45 mmHg. Potassium is 6.4 mmol/L, creatinine is raised and the digoxin level is very high.",
+   "task": "Which specific treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Digoxin-specific antibodies",
+     "role": "key",
+     "rows": [
+      19,
+      20
+     ]
+    },
+    {
+     "t": "Haemodialysis",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "It has not proved effective for removing digoxin, which is spread widely through the tissues."
+    },
+    {
+     "t": "Isoprenaline infusion",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "It may be considered if antibodies fail, but it risks malignant ventricular ectopy."
+    },
+    {
+     "t": "Verapamil",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "This can raise digoxin concentrations further."
+    },
+    {
+     "t": "Amiodarone",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "This can raise digoxin concentrations further."
+    }
+   ],
+   "idea": "Digoxin-specific antibodies are indicated for life-threatening arrhythmia, hyperkalaemia or end-organ dysfunction from digoxin."
+  },
+  {
+   "id": "dig-sba-interaction",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 76-year-old man with atrial fibrillation has taken the same dose of digoxin for four years. Three weeks ago verapamil was added. He now has nausea, blurred yellow vision and a slow pulse. Kidney function and electrolytes are normal.",
+   "task": "What best explains his symptoms?",
+   "options": [
+    {
+     "t": "Verapamil has raised the digoxin level",
+     "role": "key",
+     "rows": [
+      12,
+      7
+     ]
+    },
+    {
+     "t": "Verapamil has lowered the digoxin level",
+     "role": "do not",
+     "rows": [
+      12,
+      7
+     ],
+     "why": "P-glycoprotein inhibitors raise digoxin concentrations, and his symptoms fit toxicity."
+    },
+    {
+     "t": "Low potassium has raised digoxin build-up",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This is a risk factor, but his electrolytes are normal."
+    },
+    {
+     "t": "Renal impairment has raised digoxin build-up",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      16
+     ],
+     "why": "This is a common reason for chronic toxicity, but his kidney function is normal."
+    },
+    {
+     "t": "Digoxin has stopped controlling his heart rate",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      7
+     ],
+     "why": "Loss of effect would not slow the pulse or turn vision yellow."
+    }
+   ],
+   "idea": "The P-glycoprotein inhibitor verapamil can raise digoxin concentrations above the safe upper limit."
+  },
+  {
+   "id": "dig-sba-electrolyte",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Toxicity",
+   "stem": "A 79-year-old woman with heart failure takes digoxin and furosemide. She feels tired and has lost her appetite. Her digoxin dose has not changed, and blood tests are sent.",
+   "task": "Which result would most increase her risk of digoxin toxicity?",
+   "options": [
+    {
+     "t": "Low potassium",
+     "role": "key",
+     "rows": [
+      11,
+      9
+     ]
+    },
+    {
+     "t": "Low calcium",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "High calcium, not low calcium, is a reason for caution with digoxin."
+    },
+    {
+     "t": "High magnesium",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      11
+     ],
+     "why": "Low magnesium, not high magnesium, is the risk factor for toxicity."
+    },
+    {
+     "t": "Low creatinine",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Impaired renal function, which raises creatinine, is the risk factor."
+    },
+    {
+     "t": "Low digoxin level",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      19
+     ],
+     "why": "Toxicity comes from build-up of digoxin, so a low level makes it less likely."
+    }
+   ],
+   "idea": "Hypokalaemia and hypomagnesaemia are risk factors for digoxin accumulation."
+  },
+  {
+   "id": "dig-sba-rate",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 74-year-old man with permanent atrial fibrillation and heart failure starts digoxin. A week later his ventricular rate at rest has fallen from 125 to 78 beats per minute, although he is still in atrial fibrillation.",
+   "task": "Which action of digoxin best explains the slower rate?",
+   "options": [
+    {
+     "t": "Increased vagal tone at the atrioventricular node",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Increased calcium binding to troponin C",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This makes the heart contract more strongly; it does not slow the rate."
+    },
+    {
+     "t": "Increased automaticity of cardiac cells",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This raises the risk of arrhythmia; it does not slow conduction."
+    },
+    {
+     "t": "Increased sodium inside cardiac cells",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This is the first step towards a stronger contraction, not slower conduction."
+    },
+    {
+     "t": "Increased calcium efflux from cardiac cells",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Digoxin reduces calcium efflux, which strengthens contraction."
+    }
+   ],
+   "idea": "Digoxin increases vagal tone, which slows conduction through the atrioventricular node."
+  }
+ ]
+}

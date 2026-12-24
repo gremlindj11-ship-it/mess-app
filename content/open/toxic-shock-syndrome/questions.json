@@ -1,0 +1,282 @@
+{
+ "topic": "Toxic shock syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "tss-sba-tampon",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Emergency treatment",
+   "stem": "A 17-year-old girl is brought to the emergency department with fever, vomiting and confusion that began this morning. She is on day three of her period. Temperature is 39.6°C, pulse 134/min and blood pressure 78/40 mmHg. She has a diffuse red rash and red conjunctivae. Oxygen, intravenous fluids and broad-spectrum antibiotics have been started.",
+   "task": "Which further step is needed immediately?",
+   "options": [
+    {
+     "t": "Vaginal examination and tampon removal",
+     "role": "key",
+     "rows": [
+      22,
+      5
+     ]
+    },
+    {
+     "t": "Exploratory surgery of the abdomen",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "Surgery is for a deep tissue or wound source; the likely source here is a tampon."
+    },
+    {
+     "t": "Lumbar puncture before other care",
+     "role": "do not",
+     "rows": [
+      21,
+      10
+     ],
+     "why": "She is in shock, so resuscitation and source control come first."
+    },
+    {
+     "t": "Stool culture and enteric isolation",
+     "role": "do not",
+     "rows": [
+      10,
+      22
+     ],
+     "why": "Vomiting is part of this illness; waiting for a stool result would leave the source in place."
+    },
+    {
+     "t": "Skin biopsy of the red rash",
+     "role": "do not",
+     "rows": [
+      18,
+      22
+     ],
+     "why": "The diagnosis is clinical at this stage, and a biopsy would delay source control."
+    }
+   ],
+   "idea": "In menstrual toxic shock syndrome, a tampon, cup or intrauterine device must be removed as soon as possible."
+  },
+  {
+   "id": "tss-sba-pain",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Recognising it",
+   "stem": "A 52-year-old man with diabetes has severe pain in his left thigh, which has worsened since yesterday despite morphine. The skin shows only faint redness. Temperature is 38.9°C, pulse 126/min and blood pressure 84/46 mmHg after two litres of fluid. Creatinine is 212 µmol/L and platelets are 74 × 10⁹/L. Intravenous antibiotics have been given.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent surgical exploration of the thigh",
+     "role": "key",
+     "rows": [
+      23,
+      13,
+      12
+     ]
+    },
+    {
+     "t": "Doppler ultrasound and anticoagulation",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "Deep vein thrombosis is a common first misdiagnosis; it does not explain fever, shock and organ failure."
+    },
+    {
+     "t": "Oral antibiotics and leg elevation",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "This would suit mild cellulitis; he is in shock."
+    },
+    {
+     "t": "Review once blood cultures are back",
+     "role": "do not",
+     "rows": [
+      23,
+      26
+     ],
+     "why": "Waiting leaves the source in place, and antibiotics alone are not enough."
+    },
+    {
+     "t": "Intravenous immunoglobulin alone",
+     "role": "do not",
+     "rows": [
+      27,
+      23
+     ],
+     "why": "Its benefit is uncertain and it cannot replace source control."
+    }
+   ],
+   "idea": "Severe pain with a nearly normal examination and shock suggests streptococcal toxic shock syndrome, which needs urgent surgery."
+  },
+  {
+   "id": "tss-sba-clinda",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Emergency treatment",
+   "stem": "A 44-year-old woman has streptococcal toxic shock syndrome from necrotising fasciitis of her arm. The organism is fully sensitive to benzylpenicillin, which she is receiving. The microbiologist advises adding clindamycin.",
+   "task": "What is the main reason for adding it?",
+   "options": [
+    {
+     "t": "To reduce production of bacterial toxin",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "To cover resistant Gram-negative bacteria",
+     "role": "do not",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "Clindamycin does not cover these; it acts on Gram-positive and anaerobic bacteria."
+    },
+    {
+     "t": "To prevent an allergic reaction to penicillin",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Clindamycin has no effect on allergy."
+    },
+    {
+     "t": "To avoid the need for surgical debridement",
+     "role": "do not",
+     "rows": [
+      26,
+      23
+     ],
+     "why": "Antibiotics alone are not enough, and dead tissue still has to be removed."
+    },
+    {
+     "t": "To neutralise toxin already in the circulation",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      25
+     ],
+     "why": "This is the idea behind immunoglobulin; clindamycin acts on bacterial protein synthesis."
+    }
+   ],
+   "idea": "Clindamycin blocks bacterial protein synthesis and so may reduce toxin production."
+  },
+  {
+   "id": "tss-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Recognising it",
+   "stem": "A 29-year-old woman had a breast reduction four days ago. She now has fever, watery diarrhoea and severe muscle aches. Her blood pressure is 82/44 mmHg and pulse 128/min. She has a widespread red rash like sunburn. The wound looks almost clean. Creatinine and bilirubin are raised. She has had no new medicines.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Staphylococcal toxic shock syndrome",
+     "role": "key",
+     "rows": [
+      7,
+      9,
+      10,
+      4
+     ]
+    },
+    {
+     "t": "Infective gastroenteritis with dehydration",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      10
+     ],
+     "why": "This is a common first misdiagnosis, but it does not explain the rash and several failing organs after surgery."
+    },
+    {
+     "t": "Stevens-Johnson syndrome",
+     "role": "do not",
+     "rows": [
+      7,
+      9
+     ],
+     "why": "This causes blistering and painful mucosal erosions, usually after a new medicine."
+    },
+    {
+     "t": "Pulmonary embolism with right heart strain",
+     "role": "do not",
+     "rows": [
+      7,
+      9
+     ],
+     "why": "This can cause shock after surgery, but not a widespread rash and diarrhoea."
+    },
+    {
+     "t": "Anaphylaxis to a skin preparation",
+     "role": "do not",
+     "rows": [
+      9,
+      7
+     ],
+     "why": "This starts within minutes to hours of exposure and would not appear with high fever four days later."
+    }
+   ],
+   "idea": "Non-menstrual staphylococcal toxic shock syndrome most often follows surgery, even a fairly simple procedure."
+  },
+  {
+   "id": "tss-sba-culture",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Looking for the source",
+   "stem": "An 18-year-old woman is in intensive care with suspected menstrual toxic shock syndrome. She is improving on fluids, noradrenaline and intravenous antibiotics. Two sets of blood cultures taken before antibiotics are negative at 48 hours. A vaginal swab result is awaited.",
+   "task": "How should the negative blood cultures be interpreted?",
+   "options": [
+    {
+     "t": "They fit with menstrual toxic shock syndrome",
+     "role": "key",
+     "rows": [
+      17,
+      15
+     ]
+    },
+    {
+     "t": "They show that a virus is the cause",
+     "role": "do not",
+     "rows": [
+      17,
+      2
+     ],
+     "why": "The illness is caused by bacterial toxin, and the bacteria may stay in the vagina."
+    },
+    {
+     "t": "They mean antibiotics can be stopped now",
+     "role": "do not",
+     "rows": [
+      24,
+      17
+     ],
+     "why": "Antibiotics are still needed to clear the bacteria that make the toxin."
+    },
+    {
+     "t": "They make streptococcal infection more likely",
+     "role": "do not",
+     "rows": [
+      12,
+      17
+     ],
+     "why": "The streptococcal form comes from severe invasive infection, in which cultures are often positive."
+    },
+    {
+     "t": "They suggest the samples were contaminated",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Contamination would give growth, not a negative result."
+    }
+   ],
+   "idea": "In published menstrual toxic shock syndrome, blood cultures have been negative."
+  }
+ ]
+}

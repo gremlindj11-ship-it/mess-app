@@ -1,0 +1,228 @@
+{
+ "topic": "Trimethoprim",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "trim-sba-potassium",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Potassium and creatinine",
+   "stem": "A 78-year-old man with heart failure takes ramipril and spironolactone. Five days after starting an antibiotic for cystitis, he feels weak. His potassium is 6.7 mmol/L; it was 4.8 mmol/L last month. His creatinine has risen slightly.",
+   "task": "How did the antibiotic most likely raise his potassium?",
+   "options": [
+    {
+     "t": "Blockade of sodium channels in the distal nephron",
+     "role": "key",
+     "rows": [
+      11,
+      10,
+      13
+     ]
+    },
+    {
+     "t": "Blockade of angiotensin-converting enzyme",
+     "role": "do not",
+     "rows": [
+      13,
+      11
+     ],
+     "why": "That is how his ramipril acts; trimethoprim adds a different effect."
+    },
+    {
+     "t": "Blockade of the aldosterone receptor",
+     "role": "do not",
+     "rows": [
+      13,
+      11
+     ],
+     "why": "That is how his spironolactone acts; trimethoprim blocks the channel itself."
+    },
+    {
+     "t": "Blockade of dihydrofolate reductase",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      11
+     ],
+     "why": "This is how trimethoprim kills bacteria, not how it raises potassium."
+    },
+    {
+     "t": "Blockade of creatinine secretion",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      11
+     ],
+     "why": "This raises creatinine without affecting potassium."
+    }
+   ],
+   "idea": "Trimethoprim acts like amiloride on the epithelial sodium channel, and the risk appears greater with a renin-angiotensin system inhibitor or spironolactone."
+  },
+  {
+   "id": "trim-sba-mtx",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 63-year-old woman has dysuria and frequency. Trimethoprim is being considered. She takes amlodipine, methotrexate with folic acid, omeprazole and paracetamol. Her kidney function is normal.",
+   "task": "Which of her medicines makes trimethoprim unsafe?",
+   "options": [
+    {
+     "t": "Methotrexate",
+     "role": "key",
+     "rows": [
+      24,
+      26,
+      25
+     ]
+    },
+    {
+     "t": "Amlodipine",
+     "role": "do not",
+     "rows": [
+      24,
+      13
+     ],
+     "why": "It has no effect on folate; the blood pressure medicines to watch are those that raise potassium."
+    },
+    {
+     "t": "Folic acid",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Folic acid is given to replace folate; it is not the hazard here."
+    },
+    {
+     "t": "Omeprazole",
+     "role": "do not",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "It does not block folate, and it is not among the interactions listed."
+    },
+    {
+     "t": "Paracetamol",
+     "role": "do not",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "It does not block folate, and it is not among the interactions listed."
+    }
+   ],
+   "idea": "Methotrexate and trimethoprim both inhibit dihydrofolate reductase, and severe pancytopenia has been reported when methotrexate was taken with co-trimoxazole."
+  },
+  {
+   "id": "trim-sba-creat",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Potassium and creatinine",
+   "stem": "A 45-year-old man is on day 4 of trimethoprim for a urinary tract infection. He feels well and is drinking and passing urine normally. His creatinine has risen from 88 to 104 micromol/L. His urea and potassium are unchanged, and his cystatin C is normal.",
+   "task": "What best explains the change in creatinine?",
+   "options": [
+    {
+     "t": "Reduced secretion by the kidney tubules",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Reduced filtration by the glomeruli",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      16
+     ],
+     "why": "Acute kidney injury can happen with trimethoprim, but his normal cystatin C and steady urea point away from it."
+    },
+    {
+     "t": "Reduced potassium loss in the distal nephron",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      16
+     ],
+     "why": "This would raise potassium, which has not changed."
+    },
+    {
+     "t": "Reduced folate in the blood",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "This affects blood cells over time, not creatinine."
+    },
+    {
+     "t": "Reduced sodium reabsorption",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      16
+     ],
+     "why": "This can lower sodium, but it does not explain a rise in creatinine alone."
+    }
+   ],
+   "idea": "Trimethoprim can raise creatinine by blocking its tubular secretion, without a true fall in glomerular filtration rate."
+  },
+  {
+   "id": "trim-sba-preg",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 27-year-old woman is 8 weeks pregnant and has cystitis. She has no fever or loin pain. She has no allergies and takes no medicines. The team wants to avoid trimethoprim if there is a suitable alternative.",
+   "task": "What is the main concern about using it now?",
+   "options": [
+    {
+     "t": "Low folate affecting early development",
+     "role": "key",
+     "rows": [
+      21,
+      23
+     ]
+    },
+    {
+     "t": "High potassium affecting the baby's heart",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      21
+     ],
+     "why": "Trimethoprim can raise potassium in the person taking it, but folate is the reason for avoiding it early in pregnancy."
+    },
+    {
+     "t": "Raised creatinine suggesting pre-eclampsia",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      21
+     ],
+     "why": "The drug can raise creatinine, but this is not why it is avoided early in pregnancy."
+    },
+    {
+     "t": "Thrush spreading to the baby",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      21
+     ],
+     "why": "Thrush can happen, but it is not why the drug is avoided early in pregnancy."
+    },
+    {
+     "t": "Failure to reach the urinary tract",
+     "role": "do not",
+     "rows": [
+      5,
+      21
+     ],
+     "why": "Trimethoprim is used to treat urinary tract infections."
+    }
+   ],
+   "idea": "Trimethoprim is not usually recommended early in pregnancy, because it may lower folic acid, which is important for early development."
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "topic": "Hernia",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "hernia-sba-strangulation",
+   "kind": "safety",
+   "story_step": "When to get help",
+   "stem": "A 64-year-old man has had a small lump in his groin for months that goes away when he lies down. Since this morning the lump has become painful, his tummy is bloated and he has vomited twice.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Get urgent help from NHS 111",
+     "role": "key",
+     "rows": [
+      11,
+      8
+     ]
+    },
+    {
+     "t": "Book a routine GP appointment",
+     "role": "do not",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "A routine GP visit suits an uncomplicated hernia; pain, bloating and vomiting need urgent help."
+    },
+    {
+     "t": "Try to lose weight before surgery",
+     "role": "do not",
+     "rows": [
+      12,
+      11
+     ],
+     "why": "Weight loss is part of hernia treatment, but these symptoms need urgent help."
+    },
+    {
+     "t": "Take indigestion medicine",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      11
+     ],
+     "why": "Indigestion medicine is for hiatus hernia; his symptoms suggest strangulation."
+    },
+    {
+     "t": "Wait, as hernias can improve on their own",
+     "role": "do not",
+     "rows": [
+      3,
+      11
+     ],
+     "why": "Some hernias improve, but pain, bloating and vomiting need urgent help."
+    }
+   ],
+   "idea": "Pain in or around a hernia can be a sign of strangulation; pain, a bloated tummy, nausea or vomiting need urgent help from NHS 111."
+  },
+  {
+   "id": "hernia-sba-type",
+   "kind": "tell apart",
+   "story_step": "A gap in the muscle",
+   "stem": "A 52-year-old woman has a lump in her upper thigh, just below the groin crease. It gets bigger when she coughs and she has a heavy, dragging feeling in her leg.",
+   "task": "What type of hernia is this most likely to be?",
+   "options": [
+    {
+     "t": "Femoral hernia",
+     "role": "key",
+     "rows": [
+      4,
+      7
+     ]
+    },
+    {
+     "t": "Hiatus hernia",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      7
+     ],
+     "why": "A hiatus hernia is in the chest and can cause heartburn or reflux."
+    },
+    {
+     "t": "Umbilical hernia",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "An umbilical hernia is under or near the belly button."
+    },
+    {
+     "t": "Lumbar hernia",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "A lumbar hernia is in or near the spine."
+    },
+    {
+     "t": "Stoma hernia",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "A stoma hernia is under or near a stoma."
+    }
+   ],
+   "idea": "A femoral hernia is in the upper thigh near the groin, and a femoral or inguinal hernia can cause a heavy, dragging feeling in the leg."
+  },
+  {
+   "id": "hernia-sba-large",
+   "kind": "why",
+   "story_step": "Symptoms",
+   "stem": "A 75-year-old man has a large bulge in his tummy that has been there for years. It looks uncomfortable, but he says it does not hurt.",
+   "task": "What best explains why his large hernia is painless?",
+   "options": [
+    {
+     "t": "The weak muscle is stretched wide",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "It is a hiatus hernia in the chest",
+     "role": "do not",
+     "rows": [
+      7,
+      9
+     ],
+     "why": "A hiatus hernia is in the chest and can cause indigestion; his is a large tummy hernia."
+    },
+    {
+     "t": "It is strangulated",
+     "role": "do not",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "Strangulation causes pain, usually in smaller hernias."
+    },
+    {
+     "t": "It has improved on its own",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      9
+     ],
+     "why": "Some hernias improve on their own, but his is still large."
+    },
+    {
+     "t": "It has been repaired with surgery",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      9
+     ],
+     "why": "Surgery repairs a hernia, but his bulge is still present."
+    }
+   ],
+   "idea": "A large hernia may not be painful, even if it looks uncomfortable, because the stretched weak muscle lets it pass through easily."
+  }
+ ]
+}

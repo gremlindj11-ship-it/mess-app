@@ -1,0 +1,278 @@
+{
+ "topic": "Serotonin syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "sero-sba-stop",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Stop the drugs and calm the muscles",
+   "stem": "A 47-year-old woman takes sertraline. Yesterday she started tramadol for back pain. She is now restless and sweating, with a tremor, brisk knee reflexes and sustained ankle clonus. Temperature is 37.9°C, pulse 112 beats per minute and blood pressure 156/92 mmHg.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Stop both drugs and give a benzodiazepine",
+     "role": "key",
+     "rows": [
+      24,
+      25,
+      7
+     ]
+    },
+    {
+     "t": "Stop tramadol and continue sertraline",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "All serotonergic drugs should be stopped, including sertraline."
+    },
+    {
+     "t": "Give metoclopramide and intravenous fluids",
+     "role": "do not",
+     "rows": [
+      4,
+      24
+     ],
+     "why": "Fluids help, but some antiemetics can cause serotonin syndrome."
+    },
+    {
+     "t": "Give haloperidol and observe her closely",
+     "role": "do not",
+     "rows": [
+      17,
+      24
+     ],
+     "why": "This does not treat the cause, and dopamine blockers can cause a similar syndrome."
+    },
+    {
+     "t": "Continue both drugs and give propranolol",
+     "role": "do not",
+     "rows": [
+      24,
+      15
+     ],
+     "why": "It can progress quickly unless the causative drugs are stopped."
+    }
+   ],
+   "idea": "The keys to managing serotonin syndrome are stopping all serotonergic drugs, supportive care and sedation with benzodiazepines."
+  },
+  {
+   "id": "sero-sba-heat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Stop the drugs and calm the muscles",
+   "stem": "A 33-year-old man has severe serotonin syndrome after two antidepressants were taken together. All serotonergic drugs have been stopped, and he is receiving intravenous fluids and a benzodiazepine. He still has marked muscle rigidity. Temperature has risen to 40.3°C.",
+   "task": "What is the most appropriate treatment for his temperature?",
+   "options": [
+    {
+     "t": "Cooling and control of muscle activity",
+     "role": "key",
+     "rows": [
+      26,
+      27
+     ]
+    },
+    {
+     "t": "Intravenous paracetamol every six hours",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "The heat comes from overactive muscle, not the hypothalamic thermostat, so antipyretics are not recommended."
+    },
+    {
+     "t": "Ibuprofen through a feeding tube",
+     "role": "do not",
+     "rows": [
+      27,
+      16
+     ],
+     "why": "Antipyretics are not recommended, and severe toxicity can injure the kidneys."
+    },
+    {
+     "t": "Broad-spectrum antibiotics alone",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      26
+     ],
+     "why": "Infection should be considered, but this does not treat heat made by rigid muscles."
+    },
+    {
+     "t": "Bromocriptine by feeding tube",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "This is used for neuroleptic malignant syndrome, not for excess serotonin activity."
+    }
+   ],
+   "idea": "In serotonin syndrome with a high temperature, cooling and reducing muscle activity are effective."
+  },
+  {
+   "id": "sero-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Similar drug reactions",
+   "stem": "A 52-year-old man with depression takes venlafaxine. Linezolid was started this morning for a resistant skin infection. By evening, he is agitated and sweating, with diarrhoea, dilated pupils, brisk reflexes and ocular clonus. Temperature is 38.2°C.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Serotonin syndrome",
+     "role": "key",
+     "rows": [
+      8,
+      18,
+      22
+     ]
+    },
+    {
+     "t": "Neuroleptic malignant syndrome",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "This tends to develop gradually after dopamine blockade, without brisk reflexes."
+    },
+    {
+     "t": "Anticholinergic toxicity",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This typically causes dry, hot skin and absent bowel sounds."
+    },
+    {
+     "t": "Antidepressant withdrawal",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "He is still taking venlafaxine, and withdrawal does not usually cause hyperthermia."
+    },
+    {
+     "t": "Worsening sepsis",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      8
+     ],
+     "why": "Sepsis can cause fever and agitation, but not ocular clonus with brisk reflexes."
+    }
+   ],
+   "idea": "Serotonin syndrome tends to start abruptly after a second serotonergic drug, with clonus and brisk reflexes."
+  },
+  {
+   "id": "sero-sba-analgesic",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Too much serotonin activity",
+   "stem": "A 60-year-old woman takes citalopram for recurrent depression, and her mood is stable. She has painful knee osteoarthritis that has not responded to topical treatment. She has normal kidney function and no history of ulcers.",
+   "task": "Which medicine would most increase her risk of serotonin syndrome?",
+   "options": [
+    {
+     "t": "Tramadol",
+     "role": "key",
+     "rows": [
+      7,
+      6
+     ]
+    },
+    {
+     "t": "Paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      7
+     ],
+     "why": "This is not a serotonergic drug."
+    },
+    {
+     "t": "Naproxen",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      7
+     ],
+     "why": "This is not serotonergic, although it adds to the bleeding risk of an SSRI."
+    },
+    {
+     "t": "Topical capsaicin",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      7
+     ],
+     "why": "This acts on pain nerves in the skin, and is not a cause of serotonin syndrome."
+    },
+    {
+     "t": "Omeprazole",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      7
+     ],
+     "why": "This is not a serotonergic drug."
+    }
+   ],
+   "idea": "Tramadol can cause serotonin syndrome when taken with other serotonergic medicines, such as SSRIs."
+  },
+  {
+   "id": "sero-sba-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Diagnose at the bedside",
+   "stem": "A 29-year-old woman had her fluoxetine dose increased 2 days ago. She is anxious and sweating, with a tremor. A doctor suspects serotonin syndrome. Blood glucose, thyroid function and full blood count are normal.",
+   "task": "What would best support the diagnosis?",
+   "options": [
+    {
+     "t": "Inducible clonus on examination",
+     "role": "key",
+     "rows": [
+      22,
+      21,
+      12
+     ]
+    },
+    {
+     "t": "Raised blood serotonin level",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "No single test confirms serotonin syndrome; it is a clinical diagnosis."
+    },
+    {
+     "t": "High fluoxetine level in the blood",
+     "role": "do not",
+     "rows": [
+      21,
+      6
+     ],
+     "why": "It can occur without an overdose, so a drug level does not confirm it."
+    },
+    {
+     "t": "Lead-pipe rigidity with slow reflexes",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This suggests neuroleptic malignant syndrome."
+    },
+    {
+     "t": "Dry skin with absent bowel sounds",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This suggests anticholinergic toxicity."
+    }
+   ],
+   "idea": "The Hunter criteria combine a serotonergic drug with signs such as inducible clonus and sweating."
+  }
+ ]
+}

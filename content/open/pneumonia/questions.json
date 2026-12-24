@@ -1,0 +1,270 @@
+{
+ "topic": "Pneumonia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "pneumonia-sba-crb",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "How severe it is",
+   "stem": "A 79-year-old woman has had a cough, green sputum and fever for three days. A GP visits her at home. She is alert, with crackles at the right base. Her respiratory rate is 26 breaths/min and her blood pressure is 118/70 mmHg. No blood tests are available.",
+   "task": "Which severity score can be worked out during this visit?",
+   "options": [
+    {
+     "t": "CRB-65",
+     "role": "key",
+     "rows": [
+      41
+     ]
+    },
+    {
+     "t": "CURB-65",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      41
+     ],
+     "why": "This includes blood urea, which cannot be measured on this visit."
+    },
+    {
+     "t": "Pneumonia severity index",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      41
+     ],
+     "why": "This also predicts short-term mortality, but the score suggested for the community is the one without blood urea."
+    },
+    {
+     "t": "Procalcitonin level",
+     "role": "elsewhere",
+     "rows": [
+      44
+     ],
+     "why": "This is a blood marker, not a severity score, and should not replace prompt antibiotics in severe disease."
+    },
+    {
+     "t": "CRP level",
+     "role": "elsewhere",
+     "rows": [
+      46
+     ],
+     "why": "This is a blood marker, not a severity score, and cannot reliably separate viral from bacterial causes."
+    }
+   ],
+   "idea": "CRB-65, a version of CURB-65 without blood urea, might be used in the community."
+  },
+  {
+   "id": "pneumonia-sba-mycoplasma",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Which germ",
+   "stem": "A 21-year-old student has had a dry cough, fever and headache for ten days. A chest X-ray shows patchy new shadowing. He has taken amoxicillin as prescribed for five days without improvement. A respiratory swab now confirms Mycoplasma pneumoniae and no other organism.",
+   "task": "What best explains the failure of amoxicillin?",
+   "options": [
+    {
+     "t": "The organism has no cell wall",
+     "role": "key",
+     "rows": [
+      35
+     ]
+    },
+    {
+     "t": "An undetected virus is also present",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "Coinfection is relatively common, but the organism found is itself resistant to amoxicillin."
+    },
+    {
+     "t": "The swab was taken after antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "This can hide a bacterial cause; here the cause has been found."
+    },
+    {
+     "t": "Pus has collected around the lung",
+     "role": "elsewhere",
+     "rows": [
+      45
+     ],
+     "why": "Empyema can explain treatment failure, but this organism is resistant from the start."
+    },
+    {
+     "t": "The antibiotic course is not yet finished",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      35
+     ],
+     "why": "Courses should be finished, but this antibiotic would not work against Mycoplasma."
+    }
+   ],
+   "idea": "Mycoplasma pneumoniae has no cell wall, so it is naturally resistant to first-line beta-lactam antibiotics."
+  },
+  {
+   "id": "pneumonia-sba-virus",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 68-year-old man was admitted yesterday with community-acquired pneumonia. He has a high fever, purulent sputum and consolidation of the right lower lobe. He is taking antibiotics and needs oxygen. Today his nasal swab is positive for influenza A by PCR.",
+   "task": "What is the most appropriate plan for his antibiotics?",
+   "options": [
+    {
+     "t": "Continue them despite the swab result",
+     "role": "key",
+     "rows": [
+      33
+     ]
+    },
+    {
+     "t": "Stop them because a virus has been found",
+     "role": "do not",
+     "rows": [
+      33
+     ],
+     "why": "Viral and bacterial coinfection is relatively common, so this result alone is not enough."
+    },
+    {
+     "t": "Stop them if his CRP is only slightly raised",
+     "role": "do not",
+     "rows": [
+      46,
+      33
+     ],
+     "why": "CRP cannot reliably separate viral from bacterial causes."
+    },
+    {
+     "t": "Pause them until procalcitonin is available",
+     "role": "do not",
+     "rows": [
+      44,
+      33
+     ],
+     "why": "Waiting for a blood marker should not interrupt treatment in someone this unwell."
+    },
+    {
+     "t": "Change them to a macrolide on its own",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "This is the first-line treatment for Mycoplasma, which has not been found."
+    }
+   ],
+   "idea": "Finding a virus by PCR does not by itself mean that antibiotics can be stopped in community-acquired pneumonia."
+  },
+  {
+   "id": "pneumonia-sba-empyema",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "A 59-year-old woman has been in hospital for five days with community-acquired pneumonia. She has had every dose of her antibiotics. Her fever has returned and there is new dullness at the left base. CRP was 240 mg/L on admission and is 255 mg/L today.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Review antibiotics and look for an empyema",
+     "role": "key",
+     "rows": [
+      45
+     ]
+    },
+    {
+     "t": "Finish the course and repeat CRP afterwards",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      45
+     ],
+     "why": "Courses are usually finished, but a CRP that stays high often means treatment is failing."
+    },
+    {
+     "t": "Ignore the CRP, as it cannot identify a virus",
+     "role": "do not",
+     "rows": [
+      46,
+      45
+     ],
+     "why": "CRP cannot separate causes, but one that stays high should prompt action."
+    },
+    {
+     "t": "Recalculate CURB-65 and keep the same drugs",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      45
+     ],
+     "why": "This score predicts mortality and need for intensive care; it does not find the cause of treatment failure."
+    },
+    {
+     "t": "Use procalcitonin to exclude Legionella",
+     "role": "do not",
+     "rows": [
+      47,
+      45
+     ],
+     "why": "Procalcitonin may not be raised in Legionella pneumonia, so it cannot exclude it."
+    }
+   ],
+   "idea": "CRP that stays high despite several days of treatment should prompt a check of the antibiotics and a search for complications such as empyema."
+  },
+  {
+   "id": "pneumonia-sba-heart",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "A 74-year-old man is on day two of hospital treatment for pneumococcal pneumonia. His cough and fever are improving. He suddenly develops heavy central chest pain and sweating that do not change with breathing. ECG shows new ST depression and troponin is rising. Repeat chest X-ray is unchanged.",
+   "task": "Which complication is most likely?",
+   "options": [
+    {
+     "t": "Acute myocardial infarction",
+     "role": "key",
+     "rows": [
+      49
+     ]
+    },
+    {
+     "t": "Acute heart failure",
+     "role": "elsewhere",
+     "rows": [
+      49,
+      51
+     ],
+     "why": "This is another heart complication, but ischaemic pain, ST depression and rising troponin point to infarction."
+    },
+    {
+     "t": "Empyema",
+     "role": "elsewhere",
+     "rows": [
+      45,
+      49
+     ],
+     "why": "This would be suspected if infection persisted; his fever is improving."
+    },
+    {
+     "t": "Respiratory failure",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      49
+     ],
+     "why": "This can complicate severe pneumonia, but does not explain the ECG and troponin."
+    },
+    {
+     "t": "Septic shock",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      48
+     ],
+     "why": "Pneumonia is a leading cause of sepsis, but his infection is improving."
+    }
+   ],
+   "idea": "Heart complications of community-acquired pneumonia include acute myocardial infarction, arrhythmias and heart failure."
+  }
+ ]
+}

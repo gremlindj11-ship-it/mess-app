@@ -1,0 +1,272 @@
+{
+ "topic": "Tricuspid regurgitation",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "trireg-sba-phys",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Seeing the leak",
+   "stem": "A 29-year-old woman has an echocardiogram because her brother has a heart muscle disease. It is normal apart from a trace of tricuspid regurgitation. Her right heart chambers and estimated pressures are normal. She has no symptoms, and her examination is normal.",
+   "task": "What is the most appropriate advice about the valve finding?",
+   "options": [
+    {
+     "t": "This small leak is common in healthy people",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "This leak needs referral for valve surgery",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Surgery is for severe disease with symptoms, not for a trace leak in a normal heart."
+    },
+    {
+     "t": "This leak needs treatment with a diuretic",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Diuretics treat fluid overload from right-sided heart failure, which she does not have."
+    },
+    {
+     "t": "This leak shows early pulmonary hypertension",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "That would enlarge the right ventricle, and her pressures and chambers are normal."
+    },
+    {
+     "t": "This leak needs a cardiac MRI to grade it",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "MRI is useful when the echocardiogram and the clinical picture do not match, and hers do."
+    }
+   ],
+   "idea": "A small physiological leak is found in most people without symptoms, so its presence alone does not mean disease."
+  },
+  {
+   "id": "trireg-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Signs of a failing right heart",
+   "stem": "A 74-year-old woman with long-standing atrial fibrillation has had swollen legs and a bloated abdomen for three months. Her neck veins are distended, her liver is enlarged and she has ascites. There is a systolic murmur. Her lungs are clear and the left ventricle works normally on echocardiography.",
+   "task": "What is the most likely valve lesion?",
+   "options": [
+    {
+     "t": "Tricuspid regurgitation",
+     "role": "key",
+     "rows": [
+      11,
+      12,
+      4
+     ]
+    },
+    {
+     "t": "Mitral regurgitation",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This is a left-sided lesion, and her signs are all on the right with clear lungs."
+    },
+    {
+     "t": "Aortic stenosis",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      11
+     ],
+     "why": "This left-sided lesion also gives a systolic murmur, but does not explain isolated right-sided congestion."
+    },
+    {
+     "t": "Pulmonary regurgitation",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Its murmur is diastolic, and hers is systolic."
+    },
+    {
+     "t": "Mitral stenosis",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      13
+     ],
+     "why": "This left-sided lesion is linked to atrial fibrillation, but her murmur is systolic and her lungs are clear."
+    }
+   ],
+   "idea": "Distended neck veins, liver congestion, ascites and a systolic murmur with atrial fibrillation fit tricuspid regurgitation."
+  },
+  {
+   "id": "trireg-sba-mx",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Medicines first",
+   "stem": "A 79-year-old man has severe secondary tricuspid regurgitation, with leg swelling up to his thighs and ascites. He takes apixaban for atrial fibrillation with a controlled rate. Blood pressure is 128/74 and kidney function is stable.",
+   "task": "Which medicine is the most appropriate to add for his symptoms?",
+   "options": [
+    {
+     "t": "A diuretic",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "An antiplatelet",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "This would add bleeding risk to apixaban and would not remove fluid."
+    },
+    {
+     "t": "A nitrate",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Nitrates treat angina and would not clear his leg swelling."
+    },
+    {
+     "t": "A statin",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This lowers cholesterol and does not treat congestion."
+    },
+    {
+     "t": "A pulmonary vasodilator",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      5
+     ],
+     "why": "This is for people whose underlying cause is raised pulmonary artery pressure, chosen by a specialist."
+    }
+   ],
+   "idea": "Diuretics may be useful in right-sided heart failure from severe tricuspid regurgitation."
+  },
+  {
+   "id": "trireg-sba-refer",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Repairing the valve",
+   "stem": "A 63-year-old man has severe primary tricuspid regurgitation from a flail leaflet. He is now breathless on hills and his ankles swell. His right ventricle still works well. A diuretic has helped the swelling a little.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer now for assessment for valve surgery",
+     "role": "key",
+     "rows": [
+      23,
+      28,
+      26
+     ]
+    },
+    {
+     "t": "Refer once the right ventricle begins to fail",
+     "role": "do not",
+     "rows": [
+      28,
+      26
+     ],
+     "why": "Waiting risks damage to the heart muscle that cannot be reversed."
+    },
+    {
+     "t": "Continue the diuretic and review in a year",
+     "role": "do not",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "Medical treatment alone has not prevented worsening right heart failure."
+    },
+    {
+     "t": "Stop the diuretic and repeat the echocardiogram",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      17
+     ],
+     "why": "The diuretic is easing his swelling, and the diagnosis is already clear."
+    },
+    {
+     "t": "Start rhythm control with an antiarrhythmic drug",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      4
+     ],
+     "why": "This treats atrial fibrillation in secondary disease, and his valve itself is damaged."
+    }
+   ],
+   "idea": "Surgery is recommended for symptoms from severe primary regurgitation, and earlier referral may improve outcomes."
+  },
+  {
+   "id": "trireg-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A valve that leaks backwards",
+   "stem": "A 70-year-old woman with pulmonary hypertension from lung disease has moderate tricuspid regurgitation. On echocardiography the valve leaflets themselves look normal, but the right ventricle is large. She asks why a normal valve should leak.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Stretching of the valve ring and leaflet tethering",
+     "role": "key",
+     "rows": [
+      7,
+      3,
+      5
+     ]
+    },
+    {
+     "t": "Infection that has made holes in the leaflets",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "This is a primary cause, and her leaflets look normal."
+    },
+    {
+     "t": "Scarring of the leaflets from rheumatic fever",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This would leave abnormal leaflets."
+    },
+    {
+     "t": "A pacemaker lead that is holding the valve open",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This can cause a leak, but she has no device."
+    },
+    {
+     "t": "A valve that was formed too low from birth",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This describes Ebstein anomaly, in which the leaflets are displaced."
+    }
+   ],
+   "idea": "In secondary tricuspid regurgitation, disease elsewhere in the heart widens the valve ring and tethers the leaflets."
+  }
+ ]
+}

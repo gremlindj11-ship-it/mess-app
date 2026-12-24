@@ -1,0 +1,277 @@
+{
+ "topic": "Marfan syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "marfan-sba-homocyst",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Syndromes that look similar",
+   "stem": "A 15-year-old boy is reviewed after a deep vein thrombosis in his left leg. He is tall with long fingers and a pectus deformity. He has had surgery for dislocated lenses and needs extra support at school for a learning disability. His aortic root is a normal size on echocardiogram.",
+   "task": "What is the most likely underlying diagnosis?",
+   "options": [
+    {
+     "t": "Homocystinuria",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Marfan syndrome",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      9,
+      16
+     ],
+     "why": "This shares the build and lens dislocation, but thrombosis with intellectual disability points to homocystinuria."
+    },
+    {
+     "t": "Loeys-Dietz syndrome",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "Lens dislocation is never present in this syndrome."
+    },
+    {
+     "t": "Ehlers-Danlos syndrome",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "This is another connective tissue syndrome, but thrombosis with lens dislocation fits homocystinuria."
+    },
+    {
+     "t": "Klinefelter syndrome",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      9
+     ],
+     "why": "This can cause tall stature, but it does not explain dislocated lenses."
+    }
+   ],
+   "idea": "Homocystinuria can look like Marfan syndrome but also causes thromboembolic events and variable intellectual disability."
+  },
+  {
+   "id": "marfan-sba-echo",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A 17-year-old girl is referred because her father has Marfan syndrome. She is tall, with a high palate, flat feet and scoliosis. She has no chest pain or breathlessness. Blood pressure is 112/70 mmHg, and a soft systolic murmur is heard at the apex. Slit-lamp examination has already been arranged.",
+   "task": "Which investigation is most important next?",
+   "options": [
+    {
+     "t": "Echocardiogram",
+     "role": "key",
+     "rows": [
+      22,
+      11,
+      12
+     ]
+    },
+    {
+     "t": "Exercise tolerance testing",
+     "role": "do not",
+     "rows": [
+      27,
+      22
+     ],
+     "why": "This raises blood pressure and heart rate before the aortic root has been measured."
+    },
+    {
+     "t": "Ambulatory ECG recording",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      11
+     ],
+     "why": "This looks for rhythm problems and does not show the size of the aortic root."
+    },
+    {
+     "t": "Lumbar spine MRI scan",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      11
+     ],
+     "why": "This can show dural ectasia, but she has no back or leg symptoms, and the aorta carries the greatest threat to life."
+    },
+    {
+     "t": "Plasma homocysteine level",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      22
+     ],
+     "why": "This tests for homocystinuria, but her father has Marfan syndrome."
+    }
+   ],
+   "idea": "In Marfan syndrome, a transthoracic echocardiogram is recommended to assess the aortic root."
+  },
+  {
+   "id": "marfan-sba-betablocker",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Protecting the aorta",
+   "stem": "A 24-year-old man with Marfan syndrome has an aortic root that has widened slightly since last year. It is still below the size at which his surgeons would operate. Blood pressure is 122/76 mmHg and heart rate 84 beats/min. He takes no medicines and has no asthma or drug allergies.",
+   "task": "Which treatment is most appropriate to slow the enlargement of his aorta?",
+   "options": [
+    {
+     "t": "Bisoprolol",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Amlodipine",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "This lowers blood pressure, but beta blockers are the usual choice, with angiotensin receptor blockers as the alternative."
+    },
+    {
+     "t": "Indapamide",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "This is used for high blood pressure and does not slow the heart rate or weaken the heartbeat."
+    },
+    {
+     "t": "Atorvastatin",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      4
+     ],
+     "why": "The aorta widens because of weak connective tissue, not raised cholesterol."
+    },
+    {
+     "t": "Apixaban",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      16
+     ],
+     "why": "He has no clot; an anticoagulant would not slow enlargement of the aorta."
+    }
+   ],
+   "idea": "Beta blockers are often prescribed in Marfan syndrome and help to slow enlargement of the aorta."
+  },
+  {
+   "id": "marfan-sba-pregnancy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Protecting the aorta",
+   "stem": "A 29-year-old woman with Marfan syndrome attends preconception clinic. She takes losartan because beta blockers caused severe fatigue several years ago. Her aortic root has been stable for 3 years and is not enlarged. Blood pressure is 118/72 mmHg. She stopped contraception last week.",
+   "task": "What is the most important change to her treatment?",
+   "options": [
+    {
+     "t": "Stop losartan and review alternatives",
+     "role": "key",
+     "rows": [
+      29,
+      25
+     ]
+    },
+    {
+     "t": "Continue losartan until the third trimester",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Angiotensin receptor blockers should be avoided during pregnancy because they may harm the fetus."
+    },
+    {
+     "t": "Switch losartan to ramipril",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "This is an ACE inhibitor, which should also be avoided in pregnancy because it may harm the fetus."
+    },
+    {
+     "t": "Switch losartan to irbesartan",
+     "role": "do not",
+     "rows": [
+      29,
+      25
+     ],
+     "why": "This is also an angiotensin receptor blocker."
+    },
+    {
+     "t": "Double losartan during pregnancy",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "A higher dose does not remove the possible harm to the fetus."
+    }
+   ],
+   "idea": "In Marfan syndrome, angiotensin receptor blockers should be avoided in pregnancy, so treatment is reviewed before conception."
+  },
+  {
+   "id": "marfan-sba-lds",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Syndromes that look similar",
+   "stem": "A 9-year-old girl is seen after her mother died of an aortic dissection. She has long fingers and scoliosis. She has widely spaced eyes and a bifid uvula, and had a cleft palate repaired as a baby. Her aortic root is dilated. Both lenses are in a normal position.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Loeys-Dietz syndrome",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Marfan syndrome",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      20
+     ],
+     "why": "This also causes aortic root dilatation, but a bifid uvula, cleft palate and widely spaced eyes point to Loeys-Dietz syndrome."
+    },
+    {
+     "t": "Homocystinuria",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "This causes lens dislocation and thromboembolic events, not a bifid uvula."
+    },
+    {
+     "t": "Turner syndrome",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This can affect the aorta, but it does not explain a bifid uvula and cleft palate."
+    },
+    {
+     "t": "Ehlers-Danlos syndrome",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      15
+     ],
+     "why": "This is another connective tissue syndrome, but a bifid uvula and widely spaced eyes point to Loeys-Dietz syndrome."
+    }
+   ],
+   "idea": "Loeys-Dietz syndrome causes aortic root aneurysm, often with a bifid uvula, cleft palate and widely spaced eyes."
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "topic": "Gliclazide",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "glic-sba-azole",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 66-year-old man with type 2 diabetes has taken gliclazide for four years without problems. Three days after starting fluconazole for a fungal infection he has two episodes of sweating and confusion, with glucose readings of 2.3 and 2.6 mmol/L. He is eating as usual, drinks no alcohol and has normal kidney function.",
+   "task": "What best explains the episodes?",
+   "options": [
+    {
+     "t": "Slower breakdown of gliclazide",
+     "role": "key",
+     "rows": [
+      13,
+      14
+     ]
+    },
+    {
+     "t": "Faster breakdown of gliclazide",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Fluconazole inhibits CYP2C9; faster breakdown would let glucose rise."
+    },
+    {
+     "t": "Missed or delayed meals",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This can lower blood sugar with gliclazide, but he is eating as usual."
+    },
+    {
+     "t": "An effect of alcohol",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Alcohol can affect blood sugar with gliclazide, but he does not drink."
+    },
+    {
+     "t": "Severe kidney disease",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "This may make gliclazide unsuitable, but his kidney function is normal."
+    }
+   ],
+   "idea": "Sulfonylureas are broken down by CYP2C9, and inhibitors such as fluconazole can cause sulfonylurea toxicity."
+  },
+  {
+   "id": "glic-sba-octreotide",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Toxicity and stopping",
+   "stem": "A 73-year-old woman who takes gliclazide is brought in unconscious with a glucose of 1.5 mmol/L. She wakes after intravenous glucose and eats a meal. Over the next few hours her glucose falls below 3 mmol/L twice more, each time after further intravenous glucose has brought it up.",
+   "task": "Which treatment is most likely to stop further episodes?",
+   "options": [
+    {
+     "t": "Subcutaneous octreotide",
+     "role": "key",
+     "rows": [
+      23,
+      22
+     ]
+    },
+    {
+     "t": "Repeated glucose boluses alone",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Glucose stimulates more insulin release here, which can keep the cycle going."
+    },
+    {
+     "t": "A sugary drink every hour",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      22
+     ],
+     "why": "This suits a mild hypo in someone awake; it does not stop the insulin release."
+    },
+    {
+     "t": "More complex carbohydrate alone",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "This follows the first bolus, but she has eaten and still has repeated episodes."
+    },
+    {
+     "t": "Oral co-trimoxazole",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "This inhibits CYP2C9 and is linked to hypoglycaemia with sulfonylureas."
+    }
+   ],
+   "idea": "Octreotide stops insulin secretion and is recommended to prevent repeated hypoglycaemia in sulfonylurea toxicity."
+  },
+  {
+   "id": "glic-sba-mechanism",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "An 80-year-old man with type 2 diabetes takes gliclazide each morning. On a day when he slept late and missed breakfast and lunch, his daughter found him sweaty and muddled. His glucose was 2.4 mmol/L and he recovered after a sugary drink. He takes no other medicines.",
+   "task": "Which action of gliclazide best explains why this happened?",
+   "options": [
+    {
+     "t": "Unregulated release of insulin",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Opening of beta cell potassium channels",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Sulfonylureas dampen these channels; they do not open them."
+    },
+    {
+     "t": "Blocked calcium entry into beta cells",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "Calcium entry rises and stimulates insulin release."
+    },
+    {
+     "t": "Inhibition of the liver enzyme CYP2C9",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This enzyme breaks down sulfonylureas; other medicines inhibit it."
+    },
+    {
+     "t": "Suppressed secretion of insulin",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This is how octreotide works; gliclazide does the opposite."
+    }
+   ],
+   "idea": "Sulfonylureas stimulate insulin release whatever the blood glucose level, which creates a risk of hypoglycaemia."
+  },
+  {
+   "id": "glic-sba-secret",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Toxicity and stopping",
+   "stem": "A 31-year-old healthcare worker without diabetes has had three episodes of confusion with low glucose. During the latest, glucose is 1.9 mmol/L with a high insulin and a high C-peptide. She says she takes no medicines. Her sister, who lives with her, has type 2 diabetes. Liver and kidney tests are normal.",
+   "task": "Which test is most appropriate before looking for a pancreatic tumour?",
+   "options": [
+    {
+     "t": "Sulfonylurea screen on the same sample",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "CT scan of the pancreas",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Insulinoma gives the same blood picture, so these medicines must be excluded first."
+    },
+    {
+     "t": "Full blood count",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This helps if blood cell problems are suspected; it does not explain high insulin and C-peptide."
+    },
+    {
+     "t": "Repeat liver function tests",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "Liver problems matter in people taking gliclazide, but these results are already normal."
+    },
+    {
+     "t": "Test for acute porphyria",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Porphyria may make gliclazide unsuitable; it is not the likely cause of this picture."
+    }
+   ],
+   "idea": "Hypoglycaemia from a sulfonylurea taken in secret may look identical to insulinoma, so the medicine must be excluded in blood or urine taken at the time."
+  }
+ ]
+}

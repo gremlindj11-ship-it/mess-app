@@ -1,0 +1,278 @@
+{
+ "topic": "Slipped upper femoral epiphysis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "sufe-sba-knee",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "X-rays",
+   "stem": "A 13-year-old boy has had pain in his left knee for 5 weeks. He limps but can walk. His BMI is above the 98th centile. The knee is normal. When the left hip is flexed it rolls outwards, and internal rotation is limited.",
+   "task": "What is the most appropriate investigation?",
+   "options": [
+    {
+     "t": "AP and frog-leg lateral hip X-rays",
+     "role": "key",
+     "rows": [
+      16,
+      12,
+      26
+     ]
+    },
+    {
+     "t": "AP hip X-ray alone",
+     "role": "do not",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "Leaving out the frog-leg view, the most sensitive one, may delay the diagnosis."
+    },
+    {
+     "t": "AP and lateral knee X-rays",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "The knee is normal, and the lost rotation points to the hip."
+    },
+    {
+     "t": "MRI of the knee",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "Pain can be referred to the knee from the hip."
+    },
+    {
+     "t": "Hip joint aspiration",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      12
+     ],
+     "why": "This is for suspected infection; he is not feverish and can walk."
+    }
+   ],
+   "idea": "The standard work-up for slipped upper femoral epiphysis includes AP and frog-leg lateral X-rays, and the frog-leg view is the most sensitive."
+  },
+  {
+   "id": "sufe-sba-fix",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 12-year-old girl has had groin pain for 4 weeks and walks with a limp. X-rays show a mild slip of the right upper femoral epiphysis.",
+   "task": "What is the most appropriate definitive treatment?",
+   "options": [
+    {
+     "t": "Fixation in place with a single screw",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Physiotherapy to regain hip rotation",
+     "role": "do not",
+     "rows": [
+      22,
+      24
+     ],
+     "why": "This does not stabilise the growth plate, so the slip may progress."
+    },
+    {
+     "t": "Total hip replacement",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      23
+     ],
+     "why": "Early, mild slips normally do well after fixation."
+    },
+    {
+     "t": "Abduction bracing until growth ends",
+     "role": "do not",
+     "rows": [
+      22,
+      24
+     ],
+     "why": "A brace does not stabilise the growth plate."
+    },
+    {
+     "t": "Observation with repeat X-rays",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Prompt stabilisation is essential to avoid further displacement."
+    }
+   ],
+   "idea": "Fixing the slip in place with a single screw is the gold standard for a stable slipped upper femoral epiphysis."
+  },
+  {
+   "id": "sufe-sba-gp",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A GP sees a 14-year-old boy with 3 weeks of thigh pain. He limps in without support. Internal rotation of the right hip is reduced. A frog-leg X-ray that morning shows a slip of the upper femoral epiphysis.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Same-day referral to orthopaedics",
+     "role": "key",
+     "rows": [
+      22,
+      28
+     ]
+    },
+    {
+     "t": "Routine orthopaedic clinic referral",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Prompt stabilisation is essential, even though he can still walk."
+    },
+    {
+     "t": "Repeat X-ray after two weeks of rest",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "The slip is already shown, and waiting risks further displacement."
+    },
+    {
+     "t": "Weight loss advice and review in a month",
+     "role": "do not",
+     "rows": [
+      6,
+      22
+     ],
+     "why": "Obesity raises the risk, but losing weight does not stabilise a slip."
+    },
+    {
+     "t": "Urgent MRI of both hips",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      16
+     ],
+     "why": "MRI can show changes before a slip; his X-ray has already shown one."
+    }
+   ],
+   "idea": "Prompt diagnosis and stabilisation are essential to avoid further displacement and ischaemic injury."
+  },
+  {
+   "id": "sufe-sba-unstable",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "A 13-year-old girl with weeks of mild groin pain slips on a step. She now has severe hip pain and cannot walk, even with crutches. X-ray shows a displaced upper femoral epiphysis.",
+   "task": "Which complication is she at particular risk of?",
+   "options": [
+    {
+     "t": "Osteonecrosis of the femoral head",
+     "role": "key",
+     "rows": [
+      14,
+      13,
+      27
+     ]
+    },
+    {
+     "t": "Septic arthritis of the hip",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      14
+     ],
+     "why": "Infection can stop a child walking, but it is not caused by a slip."
+    },
+    {
+     "t": "Growth hormone deficiency",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This is a risk factor for a slip, not a result of one."
+    },
+    {
+     "t": "Femoral nerve palsy",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      27
+     ],
+     "why": "The danger in an unstable slip is to the blood supply of the femoral head."
+    },
+    {
+     "t": "Perthes disease of the other hip",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      25
+     ],
+     "why": "This is a separate disease, not a result of a slip."
+    }
+   ],
+   "idea": "Unstable or severe slips of the upper femoral epiphysis have a high risk of osteonecrosis."
+  },
+  {
+   "id": "sufe-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why the head slips",
+   "stem": "A 12-year-old boy with obesity has a slipped upper femoral epiphysis. He is in his growth spurt and has had no injury.",
+   "task": "How does his weight contribute to the slip?",
+   "options": [
+    {
+     "t": "It raises shear stress across the growth plate",
+     "role": "key",
+     "rows": [
+      6,
+      4
+     ]
+    },
+    {
+     "t": "It kinks the vessels to the femoral head",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Kinked vessels cause avascular necrosis after a slip, not the slip itself."
+    },
+    {
+     "t": "It wears away the hip joint cartilage",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Degenerative change is a later result of severe slips."
+    },
+    {
+     "t": "It closes the growth plate too early",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      5
+     ],
+     "why": "The slip happens across a growth plate that is still open and weak."
+    },
+    {
+     "t": "It makes the hip socket too shallow",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      6
+     ],
+     "why": "The problem is at the growth plate of the femur."
+    }
+   ],
+   "idea": "Obesity is closely linked to slipped upper femoral epiphysis because it raises shear stress across the growth plate."
+  }
+ ]
+}

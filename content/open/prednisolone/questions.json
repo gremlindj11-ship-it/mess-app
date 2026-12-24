@@ -1,0 +1,217 @@
+{
+ "topic": "Prednisolone",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "pred-sba-collapse",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 63-year-old woman has taken prednisolone for a year for polymyalgia rheumatica. She ran out of tablets on holiday five days ago. She now has vomiting, abdominal pain and drowsiness. Blood pressure is 84/50 mmHg and capillary glucose is 3.1 mmol/L. Abdominal CT is normal and blood cultures are negative.",
+   "task": "Which mechanism best explains this presentation?",
+   "options": [
+    {
+     "t": "Suppressed ACTH with adrenal atrophy",
+     "role": "key",
+     "rows": [
+      24,
+      27
+     ]
+    },
+    {
+     "t": "Autoimmune damage to the adrenal cortex",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      24
+     ],
+     "why": "This is the cause in Addison's disease; a year of treatment and a sudden stop point to suppression."
+    },
+    {
+     "t": "Reduced insulin secretion by beta cells",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "Glucocorticoids do this while they are taken, and it raises blood glucose."
+    },
+    {
+     "t": "Receptor resistance to natural cortisol",
+     "role": "do not",
+     "rows": [
+      3,
+      24
+     ],
+     "why": "The receptor still works; the problem is too little cortisol to bind it."
+    },
+    {
+     "t": "Bleeding from a steroid-related ulcer",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      19
+     ],
+     "why": "An ulcer can cause low blood pressure, but it would not explain the low glucose."
+    }
+   ],
+   "idea": "Glucocorticoids in excess suppress corticotropin-releasing hormone and ACTH, so the adrenal cortex atrophies and releases less cortisol."
+  },
+  {
+   "id": "pred-sba-bone",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 74-year-old woman is starting prednisolone for giant cell arteritis and is likely to need it for many months. She broke her wrist last year after tripping on a kerb. Kidney function, calcium and vitamin D are normal, and she has no swallowing problems. She has never had a bone density scan.",
+   "task": "What is the most appropriate plan for her bones?",
+   "options": [
+    {
+     "t": "Start alendronic acid now",
+     "role": "key",
+     "rows": [
+      12,
+      13
+     ]
+    },
+    {
+     "t": "Wait for a bone density scan before deciding",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "With a prior fragility fracture, treatment starts without waiting for the scan."
+    },
+    {
+     "t": "Start alendronic acid when the steroid stops",
+     "role": "do not",
+     "rows": [
+      12,
+      11
+     ],
+     "why": "Bone is lost during treatment, so protection starts at the same time."
+    },
+    {
+     "t": "Give calcium and vitamin D on their own",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "First-line bone protection is a bisphosphonate; supplements alone are not enough here."
+    },
+    {
+     "t": "Review her bones if she breaks another",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "Her wrist fracture already shows that she needs protection."
+    }
+   ],
+   "idea": "Bone-protective treatment should be started at the same time as oral glucocorticoids, without waiting for bone density assessment, in anyone with a prior fragility fracture."
+  },
+  {
+   "id": "pred-sba-stomach",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 58-year-old man with rheumatoid arthritis takes naproxen, which he cannot manage without. He is starting a course of prednisolone for a flare. He has no indigestion and has never had an ulcer. Haemoglobin and kidney function are normal, and he takes no other medicines.",
+   "task": "What should be added while he takes both medicines?",
+   "options": [
+    {
+     "t": "A proton pump inhibitor",
+     "role": "key",
+     "rows": [
+      20,
+      19
+     ]
+    },
+    {
+     "t": "An antacid when he has symptoms",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Protection is preventive, and ulcers may bleed without warning symptoms."
+    },
+    {
+     "t": "An iron supplement",
+     "role": "do not",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "This treats the result of bleeding and does not prevent an ulcer."
+    },
+    {
+     "t": "An oral bisphosphonate",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This protects bone, not the stomach."
+    },
+    {
+     "t": "A second anti-inflammatory gel",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "This adds to the drug group that raises the risk."
+    }
+   ],
+   "idea": "Everyone taking a glucocorticoid with an NSAID should have stomach protection, preferably with a proton pump inhibitor."
+  },
+  {
+   "id": "pred-sba-vomiting",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 49-year-old man has adrenal insufficiency caused by long-term prednisolone. Since last night he has vomited every tablet he has taken. He is alert but light-headed. Temperature is 37.9 °C, blood pressure 102/64 mmHg and glucose 4.6 mmol/L. His wife also has a stomach bug.",
+   "task": "What is the most appropriate steroid plan?",
+   "options": [
+    {
+     "t": "Give a glucocorticoid by injection",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Give an antiemetic and his usual tablets",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "His need for steroid rises during illness, and he is not keeping tablets down."
+    },
+    {
+     "t": "Double the dose of his tablets",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "A higher dose suits illness without vomiting; persistent vomiting means it must be injected."
+    },
+    {
+     "t": "Pause the steroid until he is eating",
+     "role": "do not",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "Stopping suddenly could bring on an adrenal crisis."
+    },
+    {
+     "t": "Check a cortisol level before any steroid",
+     "role": "do not",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "Waiting for a result delays treatment that prevents a crisis."
+    }
+   ],
+   "idea": "People with glucocorticoid-induced adrenal insufficiency should increase their glucocorticoid dose during illness, and be given it by injection if vomiting persists."
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "topic": "Prostate cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "prostate-sba-mri",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Confirming and staging",
+   "stem": "A 67-year-old man is referred with a raised PSA found after 6 months of urinary frequency. Rectal examination shows a hard nodule in the left lobe. He has no bone pain or weight loss. A repeat PSA is still raised.",
+   "task": "Which investigation should he have next?",
+   "options": [
+    {
+     "t": "Multiparametric MRI of the prostate",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Transperineal biopsy of the prostate",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      22
+     ],
+     "why": "Biopsy confirms the diagnosis, but MRI is routinely done first."
+    },
+    {
+     "t": "Radionuclide bone scan",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      22
+     ],
+     "why": "This may be used for staging once cancer has been diagnosed."
+    },
+    {
+     "t": "PSMA PET-CT scan",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      22
+     ],
+     "why": "This is a staging test, and can also find recurrence at low PSA levels."
+    },
+    {
+     "t": "CT scan of the chest and abdomen",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      22
+     ],
+     "why": "CT may be used to look for spread after the diagnosis."
+    }
+   ],
+   "idea": "Multiparametric MRI is routinely done before biopsy in patients with a raised PSA or an abnormal rectal examination."
+  },
+  {
+   "id": "prostate-sba-finasteride",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "PSA testing",
+   "stem": "A 70-year-old man has taken finasteride, a five-alpha-reductase inhibitor, for 2 years for an enlarged prostate. He asks for a PSA test because his brother has prostate cancer. The result is within the normal range for his age.",
+   "task": "How should this result be interpreted?",
+   "options": [
+    {
+     "t": "The drug may have lowered his PSA",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "The result rules out prostate cancer",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "A PSA test cannot show whether someone has prostate cancer, and his drug can lower the level."
+    },
+    {
+     "t": "The drug may have raised his PSA",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Five-alpha-reductase inhibitors reduce PSA; they do not raise it."
+    },
+    {
+     "t": "Prostatitis may have lowered his PSA",
+     "role": "do not",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "Inflammation can raise PSA; it is not a reason for a lower one."
+    },
+    {
+     "t": "The result confirms benign enlargement",
+     "role": "do not",
+     "rows": [
+      18,
+      24
+     ],
+     "why": "PSA cannot separate the two; biopsy is the gold standard for confirming cancer."
+    }
+   ],
+   "idea": "PSA can be lowered by five-alpha-reductase inhibitors used for benign prostatic hyperplasia."
+  },
+  {
+   "id": "prostate-sba-surveillance",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 64-year-old man has a small, low-risk prostate cancer found after a routine PSA test. MRI shows no spread outside the gland. He is fit, has no symptoms and wants to avoid side effects, but would accept curative treatment if the cancer grew.",
+   "task": "What is the most appropriate management now?",
+   "options": [
+    {
+     "t": "Active surveillance",
+     "role": "key",
+     "rows": [
+      32,
+      30,
+      31
+     ]
+    },
+    {
+     "t": "Radical prostatectomy",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      35
+     ],
+     "why": "Definitive treatment is generally recommended for intermediate- or high-risk disease, and it can cause incontinence and erectile dysfunction."
+    },
+    {
+     "t": "Androgen deprivation therapy",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      38
+     ],
+     "why": "This is a keystone for metastatic or advanced disease; alone it does not cure."
+    },
+    {
+     "t": "Docetaxel chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      42
+     ],
+     "why": "This has shown efficacy in castration-resistant disease."
+    },
+    {
+     "t": "Discharge without follow-up",
+     "role": "do not",
+     "rows": [
+      32,
+      30
+     ],
+     "why": "His cancer may be left untreated for now, but it needs monitoring in case it grows."
+    }
+   ],
+   "idea": "Active surveillance may suit low- to intermediate-risk prostate cancer and lets radical treatment be deferred."
+  },
+  {
+   "id": "prostate-sba-fracture",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Bones and relapse",
+   "stem": "A 76-year-old man has had GnRH analogue injections for prostate cancer for 4 years. He breaks his hip after slipping in the kitchen. Scans show no metastases, and the fracture does not go through a tumour.",
+   "task": "What best explains why his bone broke so easily?",
+   "options": [
+    {
+     "t": "Low sex hormone levels reducing bone density",
+     "role": "key",
+     "rows": [
+      40,
+      36
+     ]
+    },
+    {
+     "t": "Tumour deposits weakening the femoral neck",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      40
+     ],
+     "why": "Bone metastases are associated with fracture, but his scans show none."
+    },
+    {
+     "t": "Androgen receptor signalling promoting growth",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      40
+     ],
+     "why": "This drives the cancer itself, and his treatment suppresses it."
+    },
+    {
+     "t": "Loss of the basal cell layer in the gland",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      40
+     ],
+     "why": "This explains why PSA leaks into the blood."
+    },
+    {
+     "t": "Resistance to treatment as the cancer adapts",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      40
+     ],
+     "why": "Castration resistance is about cancer control; it does not explain weak bone."
+    }
+   ],
+   "idea": "Androgen deprivation therapy lowers testosterone and oestradiol, which disrupts bone balance and lowers bone density with long-term use."
+  },
+  {
+   "id": "prostate-sba-recurrence",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Bones and relapse",
+   "stem": "A 68-year-old man had a radical prostatectomy 3 years ago for prostate cancer. His PSA was undetectable afterwards, but has now risen on two tests. He feels well. Examination and staging scans are normal. He has never had hormone therapy.",
+   "task": "Which term describes his condition?",
+   "options": [
+    {
+     "t": "Biochemical recurrence",
+     "role": "key",
+     "rows": [
+      44
+     ]
+    },
+    {
+     "t": "Castration-resistant cancer",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      44
+     ],
+     "why": "This is resistance after androgen deprivation, which he has never had."
+    },
+    {
+     "t": "Metastatic prostate cancer",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      44
+     ],
+     "why": "His scans show no spread."
+    },
+    {
+     "t": "Benign prostatic hyperplasia",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      44
+     ],
+     "why": "This can raise PSA, but his prostate has been removed."
+    },
+    {
+     "t": "Overdiagnosed prostate cancer",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      44
+     ],
+     "why": "This refers to slow-growing cancers found by widespread screening."
+    }
+   ],
+   "idea": "A rise in PSA after definitive treatment, with no clinical or imaging evidence of disease, is called biochemical recurrence."
+  },
+  {
+   "id": "prostate-sba-crpc",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Bones and relapse",
+   "stem": "A 73-year-old man with metastatic prostate cancer has been on a GnRH analogue for 2 years. His PSA is rising and new bone metastases are seen. His testosterone is at castrate level. He is active and has no other illness.",
+   "task": "Which change to his treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Add enzalutamide and continue the GnRH analogue",
+     "role": "key",
+     "rows": [
+      42,
+      41
+     ]
+    },
+    {
+     "t": "Start enzalutamide and stop the GnRH analogue",
+     "role": "do not",
+     "rows": [
+      42
+     ],
+     "why": "Androgen deprivation should be continued in castration-resistant disease."
+    },
+    {
+     "t": "Stop all hormone treatment and monitor his PSA",
+     "role": "do not",
+     "rows": [
+      42,
+      41
+     ],
+     "why": "His cancer is progressing, and androgen deprivation should be continued."
+    },
+    {
+     "t": "Continue the GnRH analogue with no other drug",
+     "role": "do not",
+     "rows": [
+      41,
+      42
+     ],
+     "why": "The cancer has become resistant; other drugs have shown efficacy at this stage."
+    },
+    {
+     "t": "Stop the GnRH analogue and offer prostatectomy",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      42
+     ],
+     "why": "Surgery is a definitive treatment, not one for resistant cancer in the bones."
+    }
+   ],
+   "idea": "In castration-resistant prostate cancer, enzalutamide, abiraterone and docetaxel have shown efficacy, and androgen deprivation should be continued."
+  }
+ ]
+}

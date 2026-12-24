@@ -1,0 +1,210 @@
+{
+ "topic": "Tamsulosin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "tams-sba-cataract",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "The eyes",
+   "stem": "A 74-year-old man attends a clinic before cataract surgery next week. He says he takes no eye drops. He took tamsulosin for two years for difficulty peeing and stopped it last spring. He also takes amlodipine and metformin, and had a hernia repair in his sixties.",
+   "task": "Which part of his history is most important to pass on to the surgeon?",
+   "options": [
+    {
+     "t": "His past use of tamsulosin",
+     "role": "key",
+     "rows": [
+      14,
+      13
+     ]
+    },
+    {
+     "t": "His current use of amlodipine",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "The link with floppy iris syndrome is with alpha-1 adrenoreceptor antagonists, which amlodipine is not."
+    },
+    {
+     "t": "His current use of metformin",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "The link with floppy iris syndrome is with alpha-1 adrenoreceptor antagonists, which metformin is not."
+    },
+    {
+     "t": "His previous hernia operation",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Floppy iris syndrome is linked to a class of medicine, not to a hernia repair."
+    },
+    {
+     "t": "Nothing, as tamsulosin was stopped",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Past as well as current use should be reported before cataract surgery."
+    }
+   ],
+   "idea": "People who take or have ever taken an alpha-1 adrenoreceptor antagonist should tell their cataract surgeon."
+  },
+  {
+   "id": "tams-sba-dizzy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 70-year-old man started a new medicine for a poor urinary stream two weeks ago. His stream is better, but he feels light-headed when he gets out of bed and has noticed problems with ejaculation. His pulse is regular. His other tablets, atorvastatin and omeprazole, have not changed for years.",
+   "task": "Which medicine is the most likely cause?",
+   "options": [
+    {
+     "t": "Tamsulosin",
+     "role": "key",
+     "rows": [
+      8,
+      2
+     ]
+    },
+    {
+     "t": "Finasteride",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This works by reducing hormone levels to help stop the prostate growing; it does not relax muscle to ease the stream."
+    },
+    {
+     "t": "Tolterodine",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This helps with needing to pee more often or urgently, not with a poor stream."
+    },
+    {
+     "t": "Atorvastatin",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This has not changed for years, and the symptoms fit the medicine started two weeks ago."
+    },
+    {
+     "t": "Omeprazole",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This has not changed for years, and the symptoms fit the medicine started two weeks ago."
+    }
+   ],
+   "idea": "Common side effects of tamsulosin include dizziness on standing and ejaculation problems."
+  },
+  {
+   "id": "tams-sba-retention",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 72-year-old man had a painful, full bladder last night after months of a weak stream. A catheter was placed and has drained well. He is comfortable, with a smoothly enlarged prostate, normal kidney function and no infection. A trial without catheter is planned in a few days.",
+   "task": "Which treatment should be started before the catheter is removed?",
+   "options": [
+    {
+     "t": "An alpha-blocker",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Oxybutynin",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      7
+     ],
+     "why": "This helps with needing to pee more often or more urgently, not with retention."
+    },
+    {
+     "t": "Diltiazem",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This is a blood pressure medicine that may not mix well with tamsulosin."
+    },
+    {
+     "t": "Sildenafil",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This treats erectile dysfunction and may not mix well with tamsulosin."
+    },
+    {
+     "t": "No new medicine",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Starting an alpha-blocker before the trial lowers the risk of the retention coming back."
+    }
+   ],
+   "idea": "When an enlarged prostate is the likely cause of acute retention, starting an alpha-blocker before a trial without catheter is beneficial."
+  },
+  {
+   "id": "tams-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 66-year-old man with an enlarged prostate is prescribed two medicines. He is told that the first, tamsulosin, eases his stream, and that the second, finasteride, does a different job. He asks how the first tablet helps when his prostate is no smaller.",
+   "task": "Which explanation of the first tablet is best?",
+   "options": [
+    {
+     "t": "It relaxes muscle around the prostate and bladder",
+     "role": "key",
+     "rows": [
+      2
+     ]
+    },
+    {
+     "t": "It reduces the hormones that make the prostate grow",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This describes finasteride and dutasteride."
+    },
+    {
+     "t": "It calms the bladder so that he feels less urgency",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This describes medicines such as oxybutynin and tolterodine."
+    },
+    {
+     "t": "It strengthens the squeeze of the bladder muscle wall",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "It relaxes muscle around the prostate and bladder and does not strengthen a squeeze."
+    },
+    {
+     "t": "It makes the kidneys produce a larger volume of urine",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "It acts on the muscles around the prostate and bladder."
+    }
+   ],
+   "idea": "Tamsulosin works by relaxing the muscles around the prostate and bladder."
+  }
+ ]
+}

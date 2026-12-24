@@ -1,0 +1,341 @@
+{
+ "topic": "Nephrotic syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "neph-sba-child",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating the leak and the swelling",
+   "stem": "A 4-year-old boy has had puffy eyes each morning for a week and now has swollen legs. He is otherwise well. Blood pressure, creatinine and complement levels are normal. Urine dipstick shows 4+ protein and no blood. Serum albumin is 16 g/L. He has never had this before.",
+   "task": "What is the most appropriate initial treatment?",
+   "options": [
+    {
+     "t": "Oral prednisolone",
+     "role": "key",
+     "rows": [
+      26,
+      25
+     ]
+    },
+    {
+     "t": "Oral cyclophosphamide",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "This is for children whose remission cannot be maintained with steroids or who have significant side effects."
+    },
+    {
+     "t": "Intravenous rituximab",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "This may be used when steroids fail or cause significant side effects, not at a first presentation."
+    },
+    {
+     "t": "Kidney biopsy before any treatment",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      26
+     ],
+     "why": "In children, biopsy is generally reserved for atypical, steroid-resistant or suspected secondary disease."
+    },
+    {
+     "t": "High-dose furosemide alone",
+     "role": "do not",
+     "rows": [
+      33,
+      26
+     ],
+     "why": "Aggressive loop diuretic use can cause a low circulating volume and does not treat the leak."
+    }
+   ],
+   "idea": "Children diagnosed with nephrotic syndrome for the first time are normally prescribed prednisolone."
+  },
+  {
+   "id": "neph-sba-clot",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Losing proteins that protect",
+   "stem": "A 52-year-old man with membranous nephropathy has leg oedema and a serum albumin of 14 g/L. He develops sudden breathlessness and pleuritic chest pain. A CT scan confirms a pulmonary embolism. He has not travelled, had surgery or been immobile, and has no family history of clots.",
+   "task": "Which mechanism best explains this complication?",
+   "options": [
+    {
+     "t": "Urinary loss of antithrombin III",
+     "role": "key",
+     "rows": [
+      36,
+      35
+     ]
+    },
+    {
+     "t": "Urinary loss of immunoglobulins",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      36
+     ],
+     "why": "This raises the risk of infection rather than clotting."
+    },
+    {
+     "t": "Increased hepatic lipoprotein production",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      36
+     ],
+     "why": "This explains high cholesterol and triglycerides in nephrotic syndrome."
+    },
+    {
+     "t": "Retention of salt and water by the kidney",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      36
+     ],
+     "why": "This contributes to oedema, not directly to clot formation."
+    },
+    {
+     "t": "Diffuse loss of podocyte foot processes",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      36
+     ],
+     "why": "This is the electron microscopy finding in minimal change disease."
+    }
+   ],
+   "idea": "In nephrotic syndrome the urine loses anticoagulant proteins such as antithrombin III, protein C and protein S."
+  },
+  {
+   "id": "neph-sba-nephritic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Swelling and frothy urine",
+   "stem": "A 24-year-old woman has had ankle swelling and dark urine for four days. Her blood pressure is 168/102 mmHg; it was normal last month. Creatinine has risen from 62 to 148 µmol/L. Urine microscopy shows dysmorphic red cells and red cell casts. Serum albumin is 36 g/L.",
+   "task": "Which syndrome best fits these findings?",
+   "options": [
+    {
+     "t": "Nephritic syndrome",
+     "role": "key",
+     "rows": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "Nephrotic syndrome from minimal change disease",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      9,
+      18
+     ],
+     "why": "This causes heavy proteinuria and low albumin; red cell casts and new hypertension point elsewhere."
+    },
+    {
+     "t": "Nephrotic syndrome from membranous nephropathy",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      15,
+      18
+     ],
+     "why": "This has an insidious onset, with heavy proteinuria and low albumin rather than red cell casts."
+    },
+    {
+     "t": "Acute kidney injury from renal vein thrombosis",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      18
+     ],
+     "why": "This follows loss of anticoagulant proteins in nephrotic syndrome, which she does not have."
+    },
+    {
+     "t": "Drug-induced nephrotic syndrome",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      2,
+      18
+     ],
+     "why": "No medicine is described, and she lacks the cardinal features of nephrotic syndrome."
+    }
+   ],
+   "idea": "Red cell casts, raised creatinine and new hypertension are more typical of nephritic than nephrotic syndrome."
+  },
+  {
+   "id": "neph-sba-pla2r",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Proving it and finding the cause",
+   "stem": "A 58-year-old man has had slowly increasing leg swelling for five months. Urine dipstick shows 4+ protein. Serum albumin is 21 g/L and creatinine is normal. Glucose, hepatitis and HIV tests are normal, and he takes no regular medicines. Blood tests for anti-PLA2R antibodies are strongly positive.",
+   "task": "What is the most likely cause of his nephrotic syndrome?",
+   "options": [
+    {
+     "t": "Membranous nephropathy",
+     "role": "key",
+     "rows": [
+      23,
+      10,
+      15
+     ]
+    },
+    {
+     "t": "Minimal change disease",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      15,
+      23
+     ],
+     "why": "This is the usual cause in children and typically starts rapidly."
+    },
+    {
+     "t": "Focal segmental glomerulosclerosis",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      23
+     ],
+     "why": "This typically has a rapid onset, and the antibody points to another cause."
+    },
+    {
+     "t": "Diabetic kidney disease",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      23
+     ],
+     "why": "Diabetes can cause nephrotic syndrome, but his glucose is normal."
+    },
+    {
+     "t": "Hepatitis-related kidney disease",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      23
+     ],
+     "why": "Hepatitis can cause nephrotic syndrome, but his tests are normal."
+    }
+   ],
+   "idea": "Anti-PLA2R antibodies are highly specific for membranous nephropathy, which has an insidious onset."
+  },
+  {
+   "id": "neph-sba-diuretic",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treating the leak and the swelling",
+   "stem": "A 6-year-old girl with nephrotic syndrome is in hospital with marked oedema. Her furosemide dose was increased twice yesterday and she has passed large volumes of urine. Today she is dizzy on standing, with cool hands, a fast pulse and low blood pressure. She has no fever, abdominal pain or breathlessness.",
+   "task": "What is the most likely cause of her deterioration?",
+   "options": [
+    {
+     "t": "A low circulating volume",
+     "role": "key",
+     "rows": [
+      33
+     ]
+    },
+    {
+     "t": "Spontaneous bacterial peritonitis",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      33
+     ],
+     "why": "This is a common infection in nephrotic syndrome, but she has no fever or abdominal pain."
+    },
+    {
+     "t": "Pulmonary thromboembolism",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      33
+     ],
+     "why": "Clots are common in nephrotic syndrome, but she is not breathless and has just had a large diuresis."
+    },
+    {
+     "t": "Relapse of proteinuria",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      33
+     ],
+     "why": "Relapses are common but would bring back swelling, not sudden low blood pressure after diuresis."
+    },
+    {
+     "t": "Pneumococcal pneumonia",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      33
+     ],
+     "why": "Pneumonia is a common infection, but she has no fever or breathlessness."
+    }
+   ],
+   "idea": "Aggressive use of loop diuretics can lead to a low circulating volume, low blood pressure and electrolyte imbalance."
+  },
+  {
+   "id": "neph-sba-biopsy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Proving it and finding the cause",
+   "stem": "A 7-year-old girl was diagnosed with nephrotic syndrome and took the full course of prednisolone as prescribed. Her urine still shows 4+ protein and her serum albumin remains low. She has no infection. Blood pressure and creatinine are normal.",
+   "task": "Which investigation is most appropriate now?",
+   "options": [
+    {
+     "t": "Kidney biopsy",
+     "role": "key",
+     "rows": [
+      21,
+      30
+     ]
+    },
+    {
+     "t": "Urine microscopy",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      21
+     ],
+     "why": "Red cell casts would point to nephritic syndrome, but microscopy does not show the pattern of injury behind steroid resistance."
+    },
+    {
+     "t": "Serum cholesterol",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      21
+     ],
+     "why": "This is raised as a result of low albumin and does not explain steroid resistance."
+    },
+    {
+     "t": "Repeat urine dipstick",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      21
+     ],
+     "why": "Measuring the leak again would not show why steroids have failed."
+    },
+    {
+     "t": "No further tests",
+     "role": "do not",
+     "rows": [
+      29,
+      21
+     ],
+     "why": "Relapses are common, but she has not gone into remission, so steroid resistance needs explaining."
+    }
+   ],
+   "idea": "In children, kidney biopsy is generally reserved for atypical presentations, steroid resistance or a suspected secondary cause."
+  }
+ ]
+}

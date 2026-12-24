@@ -1,0 +1,263 @@
+{
+ "topic": "Malabsorption",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "malab-sba-cd",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 33-year-old woman has had loose stools, bloating and tiredness for eight months and has lost 5 kg. She takes no medicines and has had no surgery. Ferritin and folate are low. She eats a normal mixed diet. Examination is normal.",
+   "task": "What is the most appropriate next test?",
+   "options": [
+    {
+     "t": "Coeliac antibody blood test",
+     "role": "key",
+     "rows": [
+      19,
+      21
+     ]
+    },
+    {
+     "t": "Faecal elastase measurement",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      4
+     ],
+     "why": "This tests for pancreatic insufficiency, for which she has no risk factors."
+    },
+    {
+     "t": "SeHCAT scan for bile acids",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      5
+     ],
+     "why": "Bile acid malabsorption causes diarrhoea, but coeliac disease should be looked for first and explains her deficiencies."
+    },
+    {
+     "t": "Trial of a gluten-free diet",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Stopping gluten before testing can make the result inaccurate."
+    },
+    {
+     "t": "Lactose hydrogen breath test",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "Lactose intolerance follows dairy foods and does not explain low ferritin and folate."
+    }
+   ],
+   "idea": "Coeliac disease should always be looked for in malabsorption with no other obvious explanation."
+  },
+  {
+   "id": "malab-sba-panc",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 58-year-old man who drinks heavily has had upper abdominal pain on and off for years. He now has pale, greasy stools that are hard to flush and has lost weight. Coeliac antibodies are negative with a normal total IgA. His stools are bulky but not watery.",
+   "task": "Which test best checks for the likely cause?",
+   "options": [
+    {
+     "t": "Faecal elastase",
+     "role": "key",
+     "rows": [
+      22,
+      4
+     ]
+    },
+    {
+     "t": "Faecal calprotectin",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "This looks for bowel inflammation, not for a lack of pancreatic enzymes."
+    },
+    {
+     "t": "SeHCAT scan",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      5
+     ],
+     "why": "This tests for bile acid malabsorption, which causes watery diarrhoea."
+    },
+    {
+     "t": "Hydrogen breath test",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This helps with lactose malabsorption, which does not give greasy stools."
+    },
+    {
+     "t": "Intrinsic factor antibodies",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "These help when vitamin B12 is low from autoimmune gastritis."
+    }
+   ],
+   "idea": "Long-standing pain, heavy drinking and fatty stools suggest pancreatic insufficiency, and faecal elastase is a simple test for it."
+  },
+  {
+   "id": "malab-sba-gluten",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 27-year-old man with chronic diarrhoea has read about coeliac disease. He plans to cut out gluten this week. His GP has arranged an antibody test for three weeks from now.",
+   "task": "What advice is most appropriate?",
+   "options": [
+    {
+     "t": "Keep eating gluten until testing is finished",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Stop gluten now and test only if he improves",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "This may make the test inaccurate and leave him without a diagnosis."
+    },
+    {
+     "t": "Stop gluten now and have the test as planned",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Avoiding gluten before the blood test could give an inaccurate result."
+    },
+    {
+     "t": "Stop gluten now and have a biopsy instead",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "He needs to eat gluten during all testing, and the blood test comes first."
+    },
+    {
+     "t": "Stop gluten as soon as the blood is taken",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "He should wait until a specialist has confirmed the diagnosis."
+    }
+   ],
+   "idea": "Gluten should stay in the diet while testing is done, until a specialist has confirmed the diagnosis."
+  },
+  {
+   "id": "malab-sba-feed",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating it",
+   "stem": "A 45-year-old woman with Crohn's disease has malabsorption and is losing weight despite treatment and advice from a dietitian on ordinary foods. She eats and drinks safely. Her bowel function is reduced, but she does not have intestinal failure.",
+   "task": "What is the most appropriate next step for her nutrition?",
+   "options": [
+    {
+     "t": "Oral nutritional supplements",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Parenteral nutrition",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "This should be kept for patients with intestinal failure."
+    },
+    {
+     "t": "A surgical feeding tube",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Tube feeding is considered when oral feeding is not enough, and supplements have not been tried."
+    },
+    {
+     "t": "Pancreatic enzyme capsules",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "These are for pancreatic insufficiency, which has not been shown here."
+    },
+    {
+     "t": "A strict lactose-free diet",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This helps with lactose intolerance and could reduce her intake further."
+    }
+   ],
+   "idea": "Oral nutritional supplements are the first step when medical nutrition is needed in malabsorption."
+  },
+  {
+   "id": "malab-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it shows",
+   "stem": "A 19-year-old man with cystic fibrosis has greasy stools. He bruises easily and his clotting test is prolonged. He takes no anticoagulant, and his platelet count and liver tests are normal.",
+   "task": "What is the most likely reason for his bruising?",
+   "options": [
+    {
+     "t": "Vitamin K deficiency from fat malabsorption",
+     "role": "key",
+     "rows": [
+      14,
+      15
+     ]
+    },
+    {
+     "t": "Folate deficiency from jejunal damage",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This causes anaemia rather than a prolonged clotting test."
+    },
+    {
+     "t": "Low platelets from bone marrow failure",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "His platelet count is normal."
+    },
+    {
+     "t": "Iron deficiency from coeliac disease",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This causes anaemia, not a clotting disorder."
+    },
+    {
+     "t": "Reduced clotting factors from liver failure",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "His liver tests are normal, and fatty stools give another explanation."
+    }
+   ],
+   "idea": "Conditions with fat malabsorption, such as cystic fibrosis, are among the most common causes of vitamin K deficiency."
+  }
+ ]
+}

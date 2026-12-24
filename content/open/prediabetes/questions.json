@@ -1,0 +1,278 @@
+{
+ "topic": "Prediabetes",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "predm-sba-dpp",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Lowering the risk",
+   "stem": "A 52-year-old man has blood tests after an NHS Health Check. His HbA1c is above the normal range but below the diabetes range, as it was three months ago. He feels well. His BMI is 31 kg/m2, he exercises little, and he takes no medicines.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer him to the Diabetes Prevention Programme",
+     "role": "key",
+     "rows": [
+      17,
+      16
+     ]
+    },
+    {
+     "t": "Refer him to a type 2 diabetes education course",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      2
+     ],
+     "why": "This suits someone with type 2 diabetes; his results are below that range."
+    },
+    {
+     "t": "Start gliclazide and check glucose at home",
+     "role": "do not",
+     "rows": [
+      2,
+      16
+     ],
+     "why": "He does not have diabetes, and lifestyle change can reduce his risk."
+    },
+    {
+     "t": "Start metformin without lifestyle advice",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      16
+     ],
+     "why": "Metformin can delay diabetes, but lifestyle change should not be left out."
+    },
+    {
+     "t": "Give no treatment unless symptoms develop",
+     "role": "do not",
+     "rows": [
+      9,
+      5
+     ],
+     "why": "Most people have no symptoms, but the risk of progressing to type 2 diabetes is high."
+    }
+   ],
+   "idea": "People with prediabetes may be eligible for the NHS Diabetes Prevention Programme, which has been shown to help prevent type 2 diabetes."
+  },
+  {
+   "id": "predm-sba-confirm",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Finding it",
+   "stem": "A 57-year-old woman has a routine blood test while seeing her GP about knee pain. She has no thirst, weight loss or urinary symptoms. Her HbA1c comes back just inside the diabetes range. Last year it was in the prediabetes range.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Repeat the HbA1c to confirm",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Refer to the Diabetes Prevention Programme",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "This is for people in the prediabetes range; her latest result is above it."
+    },
+    {
+     "t": "Record prediabetes and recheck next year",
+     "role": "do not",
+     "rows": [
+      2,
+      15
+     ],
+     "why": "Her result is no longer below the diabetes range, so it needs confirming now."
+    },
+    {
+     "t": "Diagnose type 2 diabetes on this result",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "The diagnosis requires separate blood tests in the diabetic range, and she has no symptoms."
+    },
+    {
+     "t": "Disregard it, as she has no symptoms",
+     "role": "do not",
+     "rows": [
+      9,
+      15
+     ],
+     "why": "Raised glucose often causes no symptoms, so their absence does not make the result wrong."
+    }
+   ],
+   "idea": "A diagnosis of type 2 diabetes requires separate blood tests within the diabetic range."
+  },
+  {
+   "id": "predm-sba-steroid",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who gets it and how it shows",
+   "stem": "A 63-year-old woman with known prediabetes started high-dose prednisolone for giant cell arteritis three weeks ago. She now has constant thirst, passes urine every hour and has lost 3 kg. Her headache has gone.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Check her blood glucose today",
+     "role": "key",
+     "rows": [
+      8,
+      10,
+      9
+     ]
+    },
+    {
+     "t": "Repeat her routine blood test later",
+     "role": "do not",
+     "rows": [
+      8,
+      10
+     ],
+     "why": "She has new symptoms of diabetes on a medicine that raises glucose, so waiting is unsafe."
+    },
+    {
+     "t": "Refer her to an exercise programme",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      10
+     ],
+     "why": "This suits prediabetes without symptoms; hers suggest that glucose is now much higher."
+    },
+    {
+     "t": "Explain that prediabetes causes thirst",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Most people with prediabetes do not have symptoms of diabetes."
+    },
+    {
+     "t": "Stop her statin and review in a month",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      8
+     ],
+     "why": "Statins call for monitoring for diabetes, but the recent steroid is the likelier cause and she needs testing now."
+    }
+   ],
+   "idea": "Glucocorticoids may precipitate hyperglycaemia, and thirst, passing more urine and weight loss are symptoms of diabetes, not prediabetes."
+  },
+  {
+   "id": "predm-sba-elig",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Lowering the risk",
+   "stem": "A GP practice nurse is choosing patients to refer to the NHS Diabetes Prevention Programme. All five have had a blood test in the last month, and all want help with diet and exercise.",
+   "task": "Which patient is eligible?",
+   "options": [
+    {
+     "t": "A man with non-diabetic hyperglycaemia",
+     "role": "key",
+     "rows": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "A man with obesity and normal glucose",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      6
+     ],
+     "why": "He has a risk factor, but people with a normal blood glucose are not eligible."
+    },
+    {
+     "t": "A woman with new type 2 diabetes",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "People already diagnosed with type 2 diabetes are not eligible."
+    },
+    {
+     "t": "A woman on metformin for type 2 diabetes",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      21
+     ],
+     "why": "She already has type 2 diabetes, so she is not eligible."
+    },
+    {
+     "t": "A man with a diabetic father and normal glucose",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      6
+     ],
+     "why": "Family history raises his risk, but his blood glucose is in the normal range."
+    }
+   ],
+   "idea": "The NHS Diabetes Prevention Programme is for prediabetes, not for normal glucose or established type 2 diabetes."
+  },
+  {
+   "id": "predm-sba-beta",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What prediabetes is",
+   "stem": "A 45-year-old man with obesity has had insulin resistance for years with normal glucose results. This year his fasting glucose is above normal, though below the diabetes range. He takes no medicines and has no symptoms.",
+   "task": "What best explains the new rise in his glucose?",
+   "options": [
+    {
+     "t": "Beta cells can no longer compensate",
+     "role": "key",
+     "rows": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "A medicine is countering insulin",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This is how glucocorticoids raise glucose, and he takes no medicines."
+    },
+    {
+     "t": "Insulin resistance has just begun",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      3
+     ],
+     "why": "He has been insulin resistant for years; what changed is that insulin secretion fell behind."
+    },
+    {
+     "t": "Glucose-lowering treatment has failed",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "He takes no medicines, so no treatment has failed."
+    },
+    {
+     "t": "Beta cells are making too much insulin",
+     "role": "do not",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "Extra insulin was compensating; glucose rises when that is no longer enough."
+    }
+   ],
+   "idea": "Progression to prediabetes happens when beta cells can no longer secrete enough insulin to compensate."
+  }
+ ]
+}

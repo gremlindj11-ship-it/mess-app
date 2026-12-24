@@ -1,0 +1,282 @@
+{
+ "topic": "Shoulder dystocia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "sd-sba-first",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The manoeuvres",
+   "stem": "A 34-year-old woman with gestational diabetes gives birth to the baby's head, which then pulls back tightly onto the perineum. The shoulders do not follow with gentle traction. She is lying in lithotomy. The emergency buzzer has been pressed, the time noted, and she has been asked not to push.",
+   "task": "Which manoeuvre should be tried first?",
+   "options": [
+    {
+     "t": "Flexing her legs hard against her abdomen",
+     "role": "key",
+     "rows": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "Pressing down firmly on the uterine fundus",
+     "role": "do not",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "This is associated with worse impaction and uterine rupture."
+    },
+    {
+     "t": "Delivering the posterior arm of the baby",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      17
+     ],
+     "why": "This is a main second-line manoeuvre, used when the first ones fail."
+    },
+    {
+     "t": "Returning the head to the pelvis for surgery",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23,
+      17
+     ],
+     "why": "This is Zavanelli's manoeuvre, a last resort."
+    },
+    {
+     "t": "Cutting an episiotomy to widen the outlet",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "The problem is bone impaction; an episiotomy may be needed only to make room for internal manoeuvres."
+    }
+   ],
+   "idea": "In lithotomy, the first specific manoeuvre suggested for shoulder dystocia is McRoberts."
+  },
+  {
+   "id": "sd-sba-second",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The manoeuvres",
+   "stem": "A 29-year-old woman has an unexpected shoulder dystocia. The team has flexed her legs fully against her abdomen, and an assistant has applied suprapubic pressure from the side of the baby's back. The shoulders remain stuck. Senior help is in the room.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Deliver the posterior arm",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Apply stronger downward traction",
+     "role": "do not",
+     "rows": [
+      14,
+      12
+     ],
+     "why": "Excessive traction stretches the brachial plexus and can worsen the impaction."
+    },
+    {
+     "t": "Divide the pubic symphysis",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      20
+     ],
+     "why": "Symphysiotomy is a last resort, after second-line and rescue manoeuvres fail."
+    },
+    {
+     "t": "Clamp and cut the cord",
+     "role": "do not",
+     "rows": [
+      15,
+      20
+     ],
+     "why": "This does not free the shoulders and further reduces the baby's oxygen."
+    },
+    {
+     "t": "Ask her to push with fundal pressure",
+     "role": "do not",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Pushing is discouraged, and fundal pressure is associated with uterine rupture."
+    }
+   ],
+   "idea": "When the first manoeuvres fail, the main second-line options are all fours, delivery of the posterior arm and internal rotation."
+  },
+  {
+   "id": "sd-sba-avoid",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "First steps and what to avoid",
+   "stem": "A 31-year-old woman has a forceps birth after a long second stage. The baby's head is born but the shoulders are stuck. Several staff arrive to help. A newly arrived assistant asks where to press.",
+   "task": "Where should the assistant press to help free the shoulder?",
+   "options": [
+    {
+     "t": "Just above the pubic bone",
+     "role": "key",
+     "rows": [
+      19,
+      17
+     ]
+    },
+    {
+     "t": "On the top of the uterus",
+     "role": "do not",
+     "rows": [
+      14,
+      19
+     ],
+     "why": "Fundal pressure is associated with worse impaction and uterine rupture."
+    },
+    {
+     "t": "Over the middle of the uterus",
+     "role": "do not",
+     "rows": [
+      14,
+      19
+     ],
+     "why": "Pushing down on the uterus does not adduct the stuck shoulder; suprapubic pressure does."
+    },
+    {
+     "t": "On the lower back at the sacrum",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "McRoberts opens the sacral hollow by flexing the legs, not by pressing on the back."
+    },
+    {
+     "t": "On the perineum below the head",
+     "role": "do not",
+     "rows": [
+      11,
+      19
+     ],
+     "why": "The head pulls back because the shoulder is stuck above; pressure here does not release it."
+    }
+   ],
+   "idea": "Suprapubic pressure is applied by an assistant on the side of the baby's back, to adduct the shoulder and help release it."
+  },
+  {
+   "id": "sd-sba-plexus",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Afterwards",
+   "stem": "A baby boy weighing 4.3 kg is examined an hour after a birth with shoulder dystocia. He is pink and alert and is feeding. His right arm hangs limp at his side with the elbow straight and the palm turned backwards, and he does not lift it. The clavicle and humerus are not tender, and X-rays are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Brachial plexus injury",
+     "role": "key",
+     "rows": [
+      27,
+      14
+     ]
+    },
+    {
+     "t": "Fracture of the clavicle",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "This can follow shoulder dystocia, but his clavicle is not tender and the X-ray is normal."
+    },
+    {
+     "t": "Fracture of the humerus",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "This can follow shoulder dystocia, but his humerus is not tender and the X-ray is normal."
+    },
+    {
+     "t": "Hypoxic-ischaemic encephalopathy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "He is alert and feeding, and only one arm is affected."
+    },
+    {
+     "t": "Pneumothorax",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "He is pink and alert; a collapsed lung does not explain one limp arm."
+    }
+   ],
+   "idea": "The most frequent complication of shoulder dystocia for the baby is brachial plexus injury."
+  },
+  {
+   "id": "sd-sba-predict",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Who is at risk",
+   "stem": "A 27-year-old woman has a shoulder dystocia. She had a normal pregnancy, no diabetes and a normal body mass index. Labour progressed well and no instruments were used. The baby weighed 3.6 kg. Afterwards she asks why nobody warned her.",
+   "task": "What is the best explanation?",
+   "options": [
+    {
+     "t": "Most cases have no warning features",
+     "role": "key",
+     "rows": [
+      8,
+      9
+     ]
+    },
+    {
+     "t": "Her pelvis should have been measured",
+     "role": "do not",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "Shoulder dystocia is often unpredictable; a normal pregnancy and labour gave no warning."
+    },
+    {
+     "t": "The baby's weight should have been a warning",
+     "role": "do not",
+     "rows": [
+      5,
+      9
+     ],
+     "why": "Macrosomia is the main risk factor, but this baby was not macrosomic, and weight predicts poorly."
+    },
+    {
+     "t": "A planned caesarean section was needed",
+     "role": "do not",
+     "rows": [
+      8,
+      5
+     ],
+     "why": "She had none of the main risk factors that would prompt this discussion."
+    },
+    {
+     "t": "Strict glucose control was missed",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      7
+     ],
+     "why": "Glucose control matters when there is diabetes, which she did not have."
+    }
+   ],
+   "idea": "Most cases of shoulder dystocia occur without risk factors, so it is often unpredictable and not preventable."
+  }
+ ]
+}

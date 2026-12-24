@@ -1,0 +1,334 @@
+{
+ "topic": "Acute angle-closure glaucoma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "aacg-sba-diagnosis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Symptoms and signs",
+   "stem": "A 68-year-old woman has had severe pain in her right eye for three hours, with a right-sided headache and vomiting. She sees coloured rings around lights. She wears glasses for long sight. The eye is red, the cornea is hazy and the pupil is mid-dilated and does not react to light.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Acute angle-closure glaucoma",
+     "role": "key",
+     "rows": [
+      16,
+      15,
+      4
+     ]
+    },
+    {
+     "t": "Acute anterior uveitis",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      16
+     ],
+     "why": "This also causes pain, redness and blurred vision, but a hazy cornea with a fixed mid-dilated pupil is typical of angle closure."
+    },
+    {
+     "t": "Bacterial conjunctivitis",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      16
+     ],
+     "why": "This usually affects both eyes, with grittiness and pus that sticks to the lashes."
+    },
+    {
+     "t": "Migraine with visual aura",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      16
+     ],
+     "why": "Headache and visual disturbance overlap, which can delay recognition; migraine does not explain her eye signs."
+    },
+    {
+     "t": "Primary open-angle glaucoma",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      16
+     ],
+     "why": "Most glaucoma develops slowly over years without symptoms."
+    }
+   ],
+   "idea": "Acute primary angle-closure glaucoma typically presents with severe eye pain, headache, blurred vision, corneal oedema and a mid-dilated fixed pupil."
+  },
+  {
+   "id": "aacg-sba-oxybutynin",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Medicines that can trigger it",
+   "stem": "A 74-year-old woman started a new tablet ten days ago. She now has sudden pain in her left eye, blurred vision and nausea. Her left eye is red with a mid-dilated pupil, and her intraocular pressure is severely raised. The anterior chamber is shallow, with iris bombe.",
+   "task": "Which newly started medicine is most likely to have triggered this?",
+   "options": [
+    {
+     "t": "Oxybutynin",
+     "role": "key",
+     "rows": [
+      11,
+      10
+     ]
+    },
+    {
+     "t": "Topiramate",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "Topiramate classically causes angle closure without iris bombe, often in both eyes."
+    },
+    {
+     "t": "Acetazolamide",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This lowers intraocular pressure; it has only rarely been implicated, in the effusion type."
+    },
+    {
+     "t": "Pilocarpine",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      11
+     ],
+     "why": "This miotic is used to treat pupillary block, although it can worsen the effusion type."
+    },
+    {
+     "t": "Prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      11
+     ],
+     "why": "Corticosteroids are part of the treatment of the effusion type."
+    }
+   ],
+   "idea": "Systemic anticholinergics such as oxybutynin can precipitate pupillary-block acute angle-closure glaucoma in anatomically predisposed eyes."
+  },
+  {
+   "id": "aacg-sba-topiramate",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 34-year-old woman started topiramate for migraine eight days ago. She has sudden blurred distance vision and pain in both eyes. Both anterior chambers are shallow without iris bombe, and pressure is raised in both eyes. She has become short-sighted. Topiramate is stopped.",
+   "task": "Which further treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Cycloplegic drops with corticosteroid",
+     "role": "key",
+     "rows": [
+      29,
+      13
+     ]
+    },
+    {
+     "t": "Pilocarpine drops to both eyes",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Miotics can worsen effusion-related angle closure."
+    },
+    {
+     "t": "Laser peripheral iridotomy to both eyes",
+     "role": "do not",
+     "rows": [
+      29,
+      25
+     ],
+     "why": "This suits pupillary block but can worsen the effusion type."
+    },
+    {
+     "t": "Lens extraction in both eyes",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      30
+     ],
+     "why": "This can widen the angle in primary angle closure; here the angle often reopens once the medicine is withdrawn."
+    },
+    {
+     "t": "Triptan and review by her GP",
+     "role": "do not",
+     "rows": [
+      10,
+      20
+     ],
+     "why": "Triptans are themselves linked with acute angle closure, and this is an emergency."
+    }
+   ],
+   "idea": "In effusion-related acute angle-closure glaucoma, the core treatment is cycloplegia, corticosteroids and prompt withdrawal of the medicine."
+  },
+  {
+   "id": "aacg-sba-definitive",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 70-year-old man had acute angle closure with pupillary block in his left eye this morning. After medical treatment, his pressure has fallen, the pain has gone and the cornea is clear. The other eye has a shallow anterior chamber.",
+   "task": "What is the most appropriate definitive treatment?",
+   "options": [
+    {
+     "t": "Laser peripheral iridotomy",
+     "role": "key",
+     "rows": [
+      25,
+      26
+     ]
+    },
+    {
+     "t": "Surgical peripheral iridectomy",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      25
+     ],
+     "why": "Urgent surgery is for pressure that stays uncontrolled when laser cannot be done safely; his cornea is clear."
+    },
+    {
+     "t": "Long-term cycloplegic drops",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      25
+     ],
+     "why": "Cycloplegia is part of treating the effusion type, not pupillary block."
+    },
+    {
+     "t": "Corticosteroid drops alone",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      25
+     ],
+     "why": "Controlling inflammation is part of initial care; it does not relieve pupillary block."
+    },
+    {
+     "t": "Yearly pressure checks",
+     "role": "do not",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "The block still needs definitive relief, and the other eye needs preventive management."
+    }
+   ],
+   "idea": "Once the cornea is clear enough, laser peripheral iridotomy is generally the preferred definitive treatment, with preventive management of the other eye."
+  },
+  {
+   "id": "aacg-sba-pilocarpine",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 66-year-old woman has acute angle-closure glaucoma with pupillary block. Her intraocular pressure is 62 mmHg. The eye registrar gives treatment to lower the pressure but asks the team to hold back pilocarpine for now.",
+   "task": "Why is pilocarpine withheld at this stage?",
+   "options": [
+    {
+     "t": "The iris sphincter is ischaemic and may not respond",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "It dilates the pupil and makes the block worse",
+     "role": "do not",
+     "rows": [
+      9,
+      29
+     ],
+     "why": "Dilating medicines are a trigger; pilocarpine is a miotic, so it constricts the pupil."
+    },
+    {
+     "t": "It causes fluid to collect behind the ciliary body",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      24
+     ],
+     "why": "This is how topiramate shuts the angle, not an effect of pilocarpine."
+    },
+    {
+     "t": "It clouds the cornea and prevents laser treatment",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "Corneal oedema comes from the attack itself and can prevent laser iridotomy."
+    },
+    {
+     "t": "It hides the symptoms of damage to the optic nerve",
+     "role": "do not",
+     "rows": [
+      24,
+      31
+     ],
+     "why": "The concern is that it may not work and may crowd the angle further, not that it hides symptoms."
+    }
+   ],
+   "idea": "In pupillary-block angle closure, pilocarpine should be withheld while pressure is markedly raised, because the ischaemic sphincter may not respond and angle crowding may worsen."
+  },
+  {
+   "id": "aacg-sba-openangle",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who is at risk",
+   "stem": "A 72-year-old man with an overactive bladder has tried bladder training without success. He has primary open-angle glaucoma, well controlled with drops. His eye clinic letter says his drainage angles are wide open. His GP is considering solifenacin.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Prescribe solifenacin and explain eye warning symptoms",
+     "role": "key",
+     "rows": [
+      36,
+      34
+     ]
+    },
+    {
+     "t": "Avoid solifenacin because he has glaucoma",
+     "role": "do not",
+     "rows": [
+      36
+     ],
+     "why": "Open-angle glaucoma without narrow angles should not stop these medicines being prescribed."
+    },
+    {
+     "t": "Arrange gonioscopy before any prescription",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      36
+     ],
+     "why": "Selective referral may suit known narrow angles or a previous attack; his angles are already known to be open."
+    },
+    {
+     "t": "Arrange laser iridotomy before any prescription",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      36
+     ],
+     "why": "This treats angle closure from pupillary block, which he has not had."
+    },
+    {
+     "t": "Prescribe solifenacin with regular pilocarpine",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      36
+     ],
+     "why": "Pilocarpine has a place in treating pupillary block; he has no narrow angles to treat."
+    }
+   ],
+   "idea": "Open-angle glaucoma without narrow angles is not associated with an increased risk of medication-induced angle closure and should not stop these medicines being prescribed."
+  }
+ ]
+}

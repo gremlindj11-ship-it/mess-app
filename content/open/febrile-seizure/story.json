@@ -1,0 +1,174 @@
+{
+  "topic": "Febrile seizure",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
+  "covers": "It covers what a febrile seizure looks like, what to do and not do, why it happens, hospital assessment and what to tell parents.",
+  "not_covered": "The gaps list topics outside the agreed statements.",
+  "idea": "A febrile seizure can occur when a child has a fever. It is usually not serious, but the child should still receive medical help.",
+  "idea_rows": [
+    2
+  ],
+  "predict": {
+    "q": "A child with a fever is having a febrile seizure. What should you do while you wait for help?",
+    "opts": [
+      "Keep them safe and avoid restraining them",
+      "Hold them still until it stops",
+      "Sponge them with cold water to bring the fever down"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "While waiting for medical help, keep the child safe. Avoid moving or restraining them, putting anything in their mouth, or cooling them by undressing or cold sponging.",
+    "rows": [
+      7
+    ]
+  },
+  "explain": {
+    "q": "What should you do, and not do, when a child has a febrile seizure?",
+    "check": [
+      "Keep the child safe",
+      "Avoid restraining them or putting anything in their mouth",
+      "Avoid cooling them by undressing them or sponging them with cold water",
+      "Call 999 for a child who is still seizing or unconscious"
+    ],
+    "rows": [
+      7,
+      6
+    ]
+  },
+  "steps": [
+    {
+      "h": "What are you seeing?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 3,
+          "short": "In a febrile seizure a child may become stiff, twitch, shake or jerk, lose consciousness, not respond, vomit or wet themselves, then be sleepy, irritable or confused for up to an hour."
+        }
+      ]
+    },
+    {
+      "h": "What do you do right now?",
+      "section": "Management",
+      "bridge": "A child who is still seizing or unconscious needs a 999 call rather than being taken to A&E.",
+      "pts": [
+        {
+          "row": 7,
+          "short": "While waiting for medical help, keep the child safe. Avoid moving or restraining them, putting anything in their mouth, or cooling them by undressing or cold sponging."
+        },
+        {
+          "row": 6,
+          "short": "A child who is still seizing or unconscious needs a 999 call rather than being taken to A&E; do not drive to A&E yourself."
+        },
+        {
+          "row": 17
+        }
+      ]
+    },
+    {
+      "h": "Why did it happen?",
+      "section": "Pathophysiology",
+      "bridge": "Although a febrile seizure may be frightening, it is usually not serious and is unlikely to cause harm or lasting effects.",
+      "pts": [
+        {
+          "row": 2,
+          "short": "A febrile seizure can occur when a child has a fever; it is usually not serious and unlikely to cause lasting effects, but the child should still receive medical help."
+        },
+        {
+          "row": 14
+        }
+      ],
+      "more": [
+        {
+          "row": 15
+        }
+      ]
+    },
+    {
+      "h": "What happens in hospital?",
+      "section": "Investigations",
+      "bridge": "After a first febrile seizure the child needs hospital assessment. Tests may include blood and urine tests or a lumbar puncture.",
+      "pts": [
+        {
+          "row": 8
+        },
+        {
+          "row": 9
+        },
+        {
+          "row": 10
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "In one study, a positive CT finding was rare in children with complex febrile seizures and a normal examination, or with no evident acute cause in their history."
+        }
+      ]
+    },
+    {
+      "h": "What will the parents ask?",
+      "section": "Management",
+      "bridge": "Febrile seizures differ from epilepsy. The chance of developing epilepsy later is slightly higher after a febrile seizure, but this remains rare.",
+      "pts": [
+        {
+          "row": 13
+        },
+        {
+          "row": 12
+        },
+        {
+          "row": 11
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Febrile seizures",
+          "url": "https://www.nhs.uk/conditions/febrile-seizures/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "During a febrile seizure, keep the child safe and avoid restraining them or putting anything in their mouth.",
+    "A child who is still seizing or unconscious needs a 999 call.",
+    "After a first febrile seizure the child needs hospital assessment and may need a brief hospital stay."
+  ],
+  "remember_rows": [
+    [
+      7
+    ],
+    [
+      6
+    ],
+    [
+      8
+    ]
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long febrile seizures last"
+    },
+    {
+      "t": "Which ages are affected"
+    },
+    {
+      "t": "The full list of reasons to call 999 or go to A&E, including the timings"
+    },
+    {
+      "t": "Simple and complex febrile seizures"
+    },
+    {
+      "t": "Signs of meningitis"
+    },
+    {
+      "t": "Rescue medicine doses"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+ "topic": "Dementia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "dem-sba-lewy",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Clues to the other types",
+   "stem": "A 74-year-old man has had a year of slowly worsening difficulty with planning and judging distances. His wife says he is clear on some mornings and muddled on others. He describes seeing children in the garden who are not there. He has fallen three times. He is slow to rise and has stiff arms. Blood tests and urine are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Dementia with Lewy bodies",
+     "role": "key",
+     "rows": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "Alzheimer's disease",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      12,
+      17
+     ],
+     "why": "This usually starts with minor memory problems; fluctuation, visual hallucinations and falls fit Lewy bodies."
+    },
+    {
+     "t": "Vascular dementia",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      16
+     ],
+     "why": "Walking difficulty can occur, but this often follows vessel disease and may worsen in steps."
+    },
+    {
+     "t": "Frontotemporal dementia",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "This tends to show early behaviour or language change rather than visual hallucinations and stiffness."
+    },
+    {
+     "t": "Mild cognitive impairment",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      17
+     ],
+     "why": "This describes minor problems that do not interfere with everyday life."
+    }
+   ],
+   "idea": "Dementia with Lewy bodies typically brings fluctuating alertness, visual hallucinations, slower movements, falls and sleep disturbance."
+  },
+  {
+   "id": "dem-sba-ftd",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Clues to the other types",
+   "stem": "A 56-year-old solicitor is brought by her husband. Over two years she has become tactless with clients, laughs when others are upset and eats whole packets of sweets at a time. She has stopped washing regularly. She sees nothing wrong. She recalls last week's news accurately. Neurological examination and blood tests are normal.",
+   "task": "Shrinkage of which part of the brain would best fit this picture?",
+   "options": [
+    {
+     "t": "Frontal and temporal lobes",
+     "role": "key",
+     "rows": [
+      11,
+      19,
+      20
+     ]
+    },
+    {
+     "t": "Hippocampus on both sides",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      20
+     ],
+     "why": "This is often affected early in Alzheimer's disease, where memory problems come early; hers is intact."
+    },
+    {
+     "t": "Occipital lobes",
+     "role": "do not",
+     "rows": [
+      19,
+      11
+     ],
+     "why": "Behaviour change with overeating and lost empathy fits frontotemporal disease, not this area."
+    },
+    {
+     "t": "Cerebellar hemispheres",
+     "role": "do not",
+     "rows": [
+      19,
+      11
+     ],
+     "why": "Behaviour change with overeating and lost empathy fits frontotemporal disease, not this area."
+    },
+    {
+     "t": "Deep white matter",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      14
+     ],
+     "why": "Small vessel damage causes vascular dementia, which can bring stroke-like symptoms or difficulty walking."
+    }
+   ],
+   "idea": "Frontotemporal dementia shrinks the frontal and temporal lobes, so behaviour and language change before memory."
+  },
+  {
+   "id": "dem-sba-memantine",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the type",
+   "stem": "A 79-year-old woman with moderate Alzheimer's disease started donepezil three months ago. She has had persistent nausea and lost weight. Galantamine was tried instead, with the same result, and has been stopped. She and her daughter would still like a medicine for her symptoms.",
+   "task": "Which medicine is most appropriate?",
+   "options": [
+    {
+     "t": "Memantine",
+     "role": "key",
+     "rows": [
+      35
+     ]
+    },
+    {
+     "t": "Rivastigmine",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      34,
+      35
+     ],
+     "why": "This is another acetylcholinesterase inhibitor; two have already caused nausea and weight loss."
+    },
+    {
+     "t": "Risperidone",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      44
+     ],
+     "why": "This may be used for persistent aggression or extreme distress, which she does not have."
+    },
+    {
+     "t": "Haloperidol",
+     "role": "elsewhere",
+     "rows": [
+      43
+     ],
+     "why": "This may be used for persistent aggression or extreme distress, which she does not have."
+    },
+    {
+     "t": "Levothyroxine",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      28
+     ],
+     "why": "Thyroid problems can cause memory symptoms, but nothing suggests one here."
+    }
+   ],
+   "idea": "Memantine suits people with moderate or severe Alzheimer's disease who cannot take or tolerate acetylcholinesterase inhibitors."
+  },
+  {
+   "id": "dem-sba-bloods",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Rule out what can be treated",
+   "stem": "A 72-year-old woman has had eight months of forgetfulness and low energy. She is independent. Her GP has taken a history from her and her sister, reviewed her medicines and found reduced scores on a cognitive test. She is alert and attentive, with no recent sudden change. Examination is normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Check thyroid function, B12 and folate",
+     "role": "key",
+     "rows": [
+      28,
+      23
+     ]
+    },
+    {
+     "t": "Start donepezil and review her scores",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      26
+     ],
+     "why": "Donepezil treats Alzheimer's disease; a cognitive test cannot diagnose it."
+    },
+    {
+     "t": "Diagnose dementia from the test scores",
+     "role": "do not",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "Cognitive tests cannot diagnose dementia; it takes a combination of assessments."
+    },
+    {
+     "t": "Reassure her this is part of ageing",
+     "role": "do not",
+     "rows": [
+      2,
+      28
+     ],
+     "why": "Dementia is not a natural part of ageing, and treatable causes need excluding."
+    },
+    {
+     "t": "Request a SPECT scan of the brain",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "Scans follow once simpler tests have ruled out other causes, and MRI is the one recommended."
+    }
+   ],
+   "idea": "Blood tests help exclude other causes of symptoms that can be confused with dementia, including thyroid, B12 and folate problems."
+  },
+  {
+   "id": "dem-sba-lewyanti",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Distress and later stages",
+   "stem": "A 77-year-old man with dementia with Lewy bodies sees cats in his living room most evenings. They puzzle him but do not upset him, and he has not been aggressive. He takes no regular medicines. Examination shows mild stiffness and slowness, and there are no signs of infection or pain. His wife asks what might help.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Rivastigmine",
+     "role": "key",
+     "rows": [
+      37
+     ]
+    },
+    {
+     "t": "Haloperidol",
+     "role": "do not",
+     "rows": [
+      45
+     ],
+     "why": "Antipsychotics can cause serious side effects in Lewy body dementia and should be avoided whenever possible."
+    },
+    {
+     "t": "Risperidone",
+     "role": "do not",
+     "rows": [
+      45,
+      44
+     ],
+     "why": "Antipsychotics can cause serious side effects in Lewy body dementia, and he poses no risk of harm."
+    },
+    {
+     "t": "Quetiapine",
+     "role": "elsewhere",
+     "rows": [
+      45
+     ],
+     "why": "This may help behaviour that puts someone at risk of harm, but he is not at risk."
+    },
+    {
+     "t": "Oral antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      17
+     ],
+     "why": "Delirium must be ruled out before dementia is assessed, but he has no sign of infection."
+    }
+   ],
+   "idea": "In dementia with Lewy bodies, acetylcholinesterase inhibitors may improve hallucinations, and antipsychotics should be avoided whenever possible."
+  },
+  {
+   "id": "dem-sba-hippo",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Alzheimer's: memory first",
+   "stem": "A 78-year-old retired teacher keeps asking the same questions and forgets conversations from the day before. The change has been gradual over two years. She can describe her first classroom in detail. Her walking, speech and social manner are normal. Alzheimer's disease is diagnosed.",
+   "task": "Which early change best explains why new information is lost first?",
+   "options": [
+    {
+     "t": "Damage to the hippocampus",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Damage to the frontal lobes",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      20
+     ],
+     "why": "This fits frontotemporal dementia, in which memory problems tend to come later."
+    },
+    {
+     "t": "Loss of small vessel blood flow",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      15
+     ],
+     "why": "This causes vascular dementia, in which early memory loss may be less obvious."
+    },
+    {
+     "t": "Lewy bodies in brain cells",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      18
+     ],
+     "why": "This fits dementia with Lewy bodies, in which memory may be less affected."
+    },
+    {
+     "t": "Loss of thyroid hormone",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      28
+     ],
+     "why": "Thyroid problems can cause mild memory symptoms, but are not the change in Alzheimer's disease."
+    }
+   ],
+   "idea": "In Alzheimer's disease the hippocampus, which lays down new memories, is often affected early on."
+  }
+ ]
+}

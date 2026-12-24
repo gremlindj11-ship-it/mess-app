@@ -1,0 +1,334 @@
+{
+ "topic": "Colorectal cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "crc-sba-tp53",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "From adenoma to carcinoma",
+   "stem": "A 62-year-old man has a 3 cm polyp removed from the sigmoid colon. Histology shows an adenoma with an area that has just become an invasive carcinoma. The pathologist explains that one gene mutation is a late event that marks this change.",
+   "task": "Which gene is most likely to have mutated at this point?",
+   "options": [
+    {
+     "t": "TP53",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "APC",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "APC mutation is an early event, before an adenoma develops."
+    },
+    {
+     "t": "MLH1",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      7
+     ],
+     "why": "Inherited MLH1 mutations cause Lynch syndrome."
+    },
+    {
+     "t": "EPCAM",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      7
+     ],
+     "why": "Inherited EPCAM mutations cause Lynch syndrome."
+    },
+    {
+     "t": "PMS2",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      7
+     ],
+     "why": "Inherited PMS2 mutations cause Lynch syndrome."
+    }
+   ],
+   "idea": "In the adenoma-carcinoma sequence, TP53 mutation is a late event that marks the change from adenoma to carcinoma."
+  },
+  {
+   "id": "crc-sba-fap",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who gets it",
+   "stem": "A 22-year-old woman has a colonoscopy after a month of rectal bleeding. The whole colon is carpeted with more than a thousand small polyps, and biopsies show adenomas. Her father had his colon removed at the age of 30 for the same condition.",
+   "task": "In which gene is a germline mutation most likely?",
+   "options": [
+    {
+     "t": "APC",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "MSH2",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "MSH2 mutations cause Lynch syndrome; up to thousands of polyps by the third decade point to familial adenomatous polyposis."
+    },
+    {
+     "t": "MLH1",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "MLH1 mutations cause Lynch syndrome, not familial adenomatous polyposis."
+    },
+    {
+     "t": "KRAS",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      14
+     ],
+     "why": "KRAS is an oncogene mutated during the development of colorectal cancer; this syndrome is related to germline APC mutations."
+    },
+    {
+     "t": "PMS2",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "PMS2 mutations cause Lynch syndrome, not familial adenomatous polyposis."
+    }
+   ],
+   "idea": "Familial adenomatous polyposis is related to germline mutations in the APC gene and causes up to thousands of polyps by the third decade of life."
+  },
+  {
+   "id": "crc-sba-lynch",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 39-year-old man has a cancer of the caecum. No other polyps are seen at colonoscopy. His mother had colorectal cancer at 44. The tumour shows high microsatellite instability.",
+   "task": "Which underlying condition does this result most suggest?",
+   "options": [
+    {
+     "t": "Lynch syndrome",
+     "role": "key",
+     "rows": [
+      27,
+      8,
+      12
+     ]
+    },
+    {
+     "t": "Familial adenomatous polyposis",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      27
+     ],
+     "why": "This causes up to thousands of polyps by the third decade of life."
+    },
+    {
+     "t": "Gardner's syndrome",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      14,
+      27
+     ],
+     "why": "This is a rare variant of familial adenomatous polyposis with features outside the bowel."
+    },
+    {
+     "t": "Turcot's syndrome",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      14,
+      27
+     ],
+     "why": "This is a rare variant of familial adenomatous polyposis associated with brain tumours."
+    },
+    {
+     "t": "Inflammatory bowel disease",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      27
+     ],
+     "why": "This makes bowel cancer more likely, but the instability result mainly helps identify Lynch syndrome."
+    }
+   ],
+   "idea": "The main role of microsatellite instability testing in colorectal cancer is to help identify patients at risk of Lynch syndrome."
+  },
+  {
+   "id": "crc-sba-kras",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 58-year-old woman has a sigmoid cancer with several liver metastases, confirmed on biopsy. She is otherwise well. Her oncologist is considering adding anti-EGFR therapy to her treatment.",
+   "task": "Which test result is most important before starting this treatment?",
+   "options": [
+    {
+     "t": "KRAS mutation status",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Microsatellite instability status",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "The main role of this test is to help identify patients at risk of Lynch syndrome."
+    },
+    {
+     "t": "Faecal immunochemical test",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      26
+     ],
+     "why": "This checks for bleeding from the bowel; the diagnosis is already confirmed."
+    },
+    {
+     "t": "Repeat colonoscopy with biopsy",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      26
+     ],
+     "why": "This is the main test for making the diagnosis, which is already confirmed."
+    },
+    {
+     "t": "MRI scan of the pelvis",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "Scans show how far the cancer has spread, not whether it will respond to anti-EGFR therapy."
+    }
+   ],
+   "idea": "KRAS testing is important in metastatic colorectal cancer because KRAS-mutated tumours do not respond to anti-EGFR therapy."
+  },
+  {
+   "id": "crc-sba-rectal-lung",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Where it spreads and why",
+   "stem": "A 66-year-old man has a cancer 4 cm from the anal verge. Staging shows two metastases in the lungs, but the liver looks normal. A student asks why the liver has been missed out.",
+   "task": "What is the best explanation?",
+   "options": [
+    {
+     "t": "The inferior rectal veins drain into the inferior vena cava",
+     "role": "key",
+     "rows": [
+      36
+     ]
+    },
+    {
+     "t": "The inferior rectal veins drain into the portal vein",
+     "role": "do not",
+     "rows": [
+      36,
+      35
+     ],
+     "why": "Portal drainage is why most colorectal cancers reach the liver first; the inferior rectal veins do not drain there."
+    },
+    {
+     "t": "The tumour has spread through the peritoneum",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      36
+     ],
+     "why": "Right-sided cancers tend to spread to the peritoneum; this does not explain metastases in the lungs."
+    },
+    {
+     "t": "The tumour arose from the embryonic midgut",
+     "role": "do not",
+     "rows": [
+      18,
+      36
+     ],
+     "why": "The rectum comes from the hindgut; the midgut gives rise to the right colon."
+    },
+    {
+     "t": "The tumour has high microsatellite instability",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      36
+     ],
+     "why": "High instability is linked to right-sided tumours found at an earlier stage."
+    }
+   ],
+   "idea": "Distal rectal cancers may spread first to the lungs because the inferior rectal veins drain directly into the inferior vena cava rather than the portal system."
+  },
+  {
+   "id": "crc-sba-positive-fit",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Screening and prevention",
+   "stem": "A 60-year-old woman with no symptoms does her NHS bowel cancer screening kit at home. The laboratory finds blood in the sample. She thinks that it came from a haemorrhoid and asks what should happen next.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Specialist appointment and colonoscopy",
+     "role": "key",
+     "rows": [
+      41,
+      43
+     ]
+    },
+    {
+     "t": "Repeat the screening kit in two years",
+     "role": "do not",
+     "rows": [
+      41
+     ],
+     "why": "This is not enough once blood has been found; it needs to be investigated, usually by colonoscopy."
+    },
+    {
+     "t": "Staging CT scan",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      41
+     ],
+     "why": "CT is one of the further tests used after a diagnosis of bowel cancer."
+    },
+    {
+     "t": "Microsatellite instability testing",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      41
+     ],
+     "why": "This is a test on a colorectal cancer, which has not been diagnosed here."
+    },
+    {
+     "t": "Referral for bowel surgery",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      43
+     ],
+     "why": "Surgery is a treatment for bowel cancer; blood on screening does not always mean cancer."
+    }
+   ],
+   "idea": "A bowel cancer screening test that finds blood usually leads to a colonoscopy."
+  }
+ ]
+}

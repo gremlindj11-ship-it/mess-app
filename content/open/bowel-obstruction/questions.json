@@ -1,0 +1,339 @@
+{
+ "topic": "Bowel obstruction",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "bowel-sba-adhesive",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "First treatment",
+   "stem": "A 58-year-old woman has had colicky central abdominal pain and repeated vomiting for 24 hours. She had an open hysterectomy ten years ago. Her abdomen is distended but soft, with no guarding and no groin lumps. Pulse is 96/min, blood pressure 118/74 mmHg and lactate normal. CT shows dilated small bowel narrowing at a band, with normal bowel wall. Intravenous fluids are running.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Nil by mouth and nasogastric suction",
+     "role": "key",
+     "rows": [
+      32,
+      30
+     ]
+    },
+    {
+     "t": "Emergency laparotomy",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      32
+     ],
+     "why": "Surgery is for strangulation, perforation or failed conservative treatment; she has none of these."
+    },
+    {
+     "t": "Endoscopic decompression",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      32
+     ],
+     "why": "Endoscopic detorsion treats sigmoid volvulus, not an adhesive band in the small bowel."
+    },
+    {
+     "t": "Right hemicolectomy",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      32
+     ],
+     "why": "This is the operation for caecal volvulus."
+    },
+    {
+     "t": "Self-expanding metal stent",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      32
+     ],
+     "why": "Stents are used for obstructing left-sided colon cancer."
+    }
+   ],
+   "idea": "Adhesive small bowel obstruction without signs of ischaemia or perforation is treated conservatively, nil by mouth with decompression."
+  },
+  {
+   "id": "bowel-sba-strangulated",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to operate",
+   "stem": "A 66-year-old man is on the ward with adhesive small bowel obstruction, treated with fluids and nasogastric suction since yesterday. His pain has become constant and severe despite morphine. Pulse is 122/min, blood pressure 96/58 mmHg and temperature 38.3°C. His abdomen is rigid. Lactate has risen from 1.2 to 5.1 mmol/L.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Emergency surgery",
+     "role": "key",
+     "rows": [
+      36,
+      15,
+      24,
+      14
+     ]
+    },
+    {
+     "t": "Water-soluble contrast by tube",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      36
+     ],
+     "why": "Contrast helps adhesive obstruction without ischaemia; he has signs of ischaemia."
+    },
+    {
+     "t": "Two more days of suction",
+     "role": "do not",
+     "rows": [
+      32,
+      36
+     ],
+     "why": "Conservative treatment only suits patients without signs of ischaemia or perforation."
+    },
+    {
+     "t": "Repeat plain abdominal film",
+     "role": "do not",
+     "rows": [
+      26,
+      36
+     ],
+     "why": "Plain films can be misleading and would not change the need to operate."
+    },
+    {
+     "t": "Flexible sigmoidoscopy",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      36
+     ],
+     "why": "Endoscopic detorsion is for sigmoid volvulus without ischaemia."
+    }
+   ],
+   "idea": "In intestinal obstruction, signs of strangulation or perforation make surgery imperative."
+  },
+  {
+   "id": "bowel-sba-volvulus",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Large bowel causes and look-alikes",
+   "stem": "An 81-year-old man with Parkinson's disease has sudden, marked abdominal distension and absolute constipation since this morning. He has mild discomfort. His abdomen is tympanic without guarding. Pulse is 84/min, blood pressure 136/78 mmHg and lactate normal. CT shows a twisted sigmoid colon with a well-perfused wall and no free gas.",
+   "task": "What is the most appropriate initial treatment?",
+   "options": [
+    {
+     "t": "Endoscopic detorsion",
+     "role": "key",
+     "rows": [
+      37
+     ]
+    },
+    {
+     "t": "Immediate sigmoid colectomy",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      37
+     ],
+     "why": "Urgent surgery is for ischaemia or failed detorsion; otherwise colectomy follows detorsion in the same admission."
+    },
+    {
+     "t": "Right hemicolectomy",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      37
+     ],
+     "why": "This treats caecal volvulus."
+    },
+    {
+     "t": "Oral water-soluble contrast",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      37
+     ],
+     "why": "This is used in adhesive small bowel obstruction."
+    },
+    {
+     "t": "Adhesiolysis by laparoscopy",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      37
+     ],
+     "why": "Adhesions mainly obstruct the small bowel; his sigmoid colon is twisted."
+    }
+   ],
+   "idea": "Sigmoid volvulus without ischaemia or perforation is best treated by endoscopic detorsion, then sigmoid colectomy during the same admission."
+  },
+  {
+   "id": "bowel-sba-hernia",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Symptoms and examination",
+   "stem": "A 79-year-old woman has had colicky abdominal pain and vomiting for a day. She has never had an operation, and her weight and bowel habit had been steady. Her abdomen is distended with tinkling bowel sounds. Abdominal X-ray shows dilated small bowel loops. The admitting doctor has examined only the abdomen.",
+   "task": "Which further examination is most likely to reveal the cause?",
+   "options": [
+    {
+     "t": "Palpation of both groins",
+     "role": "key",
+     "rows": [
+      18,
+      5,
+      19
+     ]
+    },
+    {
+     "t": "Digital rectal examination",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      5
+     ],
+     "why": "This looks for rectal bleeding or cancer, which mainly cause large bowel obstruction."
+    },
+    {
+     "t": "Percussion for shifting fluid",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      18
+     ],
+     "why": "Fluid builds up within the bowel; percussion would not identify what is blocking it."
+    },
+    {
+     "t": "Auscultation over the renal arteries",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      5
+     ],
+     "why": "Renal artery disease is not a cause of small bowel obstruction."
+    },
+    {
+     "t": "Inspection of the lower limbs",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      5
+     ],
+     "why": "The common causes are adhesions, hernias and tumours, which leg inspection would not show."
+    }
+   ],
+   "idea": "In bowel obstruction every hernia orifice should be examined, because hernias are a leading cause in the small bowel."
+  },
+  {
+   "id": "bowel-sba-fluid",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What happens above the blockage",
+   "stem": "A 70-year-old man has had complete small bowel obstruction for two days. He has vomited only twice and has not bled. His mouth is dry, pulse 118/min and blood pressure 92/60 mmHg. He has no fever and his abdomen is distended but soft. Urea and creatinine are raised; lactate is normal.",
+   "task": "Which process best explains his circulatory state?",
+   "options": [
+    {
+     "t": "Fluid sequestered in dilated bowel",
+     "role": "key",
+     "rows": [
+      9,
+      7,
+      22
+     ]
+    },
+    {
+     "t": "Sepsis from perforated bowel",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      15
+     ],
+     "why": "Septic shock follows perforation; he has no fever or signs of peritonism."
+    },
+    {
+     "t": "Infarction of a strangulated loop",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      24
+     ],
+     "why": "Ischaemia usually brings a high lactate and peritonism; he has neither."
+    },
+    {
+     "t": "Loss of propulsion in the colon",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      9
+     ],
+     "why": "This causes pseudo-obstruction; it does not explain his low blood pressure."
+    },
+    {
+     "t": "Aspiration of gastric contents",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      9
+     ],
+     "why": "Aspiration pneumonia is a risk of obstruction, but he has no chest features."
+    }
+   ],
+   "idea": "High-grade obstruction is more likely to cause severe dehydration and electrolyte imbalance, because fluid is sequestered within the bowel."
+  },
+  {
+   "id": "bowel-sba-contrast",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When to operate",
+   "stem": "A 49-year-old man with adhesive small bowel obstruction has been managed without surgery. He was given water-soluble contrast through his nasogastric tube yesterday. Today's abdominal X-ray shows that the contrast is still in dilated small bowel, with none in the colon. He is stable with a soft abdomen.",
+   "task": "What does this result most strongly suggest?",
+   "options": [
+    {
+     "t": "Conservative treatment has failed",
+     "role": "key",
+     "rows": [
+      35
+     ]
+    },
+    {
+     "t": "The obstruction is resolving",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      35
+     ],
+     "why": "Contrast is linked with faster resolution, but when resolving it should reach the colon."
+    },
+    {
+     "t": "The bowel has perforated",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      35
+     ],
+     "why": "Perforation is linked with peritonism; his abdomen is soft and he is stable."
+    },
+    {
+     "t": "The sigmoid colon has twisted",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      35
+     ],
+     "why": "Volvulus causes sudden marked distension and absolute constipation; the hold-up here is in the small bowel."
+    },
+    {
+     "t": "The diagnosis is paralytic ileus",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      35
+     ],
+     "why": "Ileus is impaired nerve and muscle function; his obstruction is known to be adhesive."
+    }
+   ],
+   "idea": "In adhesive small bowel obstruction, contrast that has not reached the colon strongly suggests that non-operative management has failed."
+  }
+ ]
+}
