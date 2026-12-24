@@ -14411,7 +14411,7 @@ const ITEMS = {
     "id": "respiratory-failure-05",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "What oxygen is used for",
+    "story_step": "What does oxygen treat?",
     "stem": "A breathless patient is assessed and has no hypoxaemia.",
     "task": "What effect does supplemental oxygen have on the breathlessness?",
     "options": [
@@ -14445,7 +14445,7 @@ const ITEMS = {
     "id": "respiratory-failure-07",
     "kind": "why",
     "answer_first": true,
-    "story_step": "What effort can do during support",
+    "story_step": "Can breathing support harm the lungs?",
     "stem": "A patient generates large tidal volumes through strong inspiratory efforts during non-invasive ventilation.",
     "task": "How can this worsen lung injury?",
     "options": [
@@ -14479,7 +14479,7 @@ const ITEMS = {
     "id": "respiratory-failure-08",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "What effort can do during support",
+    "story_step": "Can breathing support harm the lungs?",
     "stem": "A patient switches from conventional oxygen to high-flow nasal oxygen and still makes strong inspiratory efforts.",
     "task": "How should the risk of lung injury be interpreted?",
     "options": [
@@ -14513,7 +14513,7 @@ const ITEMS = {
     "id": "respiratory-failure-09",
     "kind": "why",
     "answer_first": true,
-    "story_step": "What raised carbon dioxide can change",
+    "story_step": "Why does carbon dioxide build up?",
     "stem": "A spontaneously breathing patient develops hypercapnic acidosis.",
     "task": "Which muscle is impaired?",
     "options": [
@@ -14555,7 +14555,7 @@ const ITEMS = {
     "rows": [
      2
     ],
-    "story_step": "What gas exchange fails to do"
+    "story_step": "Which job has failed?"
    },
    {
     "id": "respiratory-failure-02",
@@ -14565,7 +14565,7 @@ const ITEMS = {
     "rows": [
      2
     ],
-    "story_step": "What gas exchange fails to do"
+    "story_step": "Which job has failed?"
    },
    {
     "id": "respiratory-failure-06",
@@ -14575,7 +14575,7 @@ const ITEMS = {
     "rows": [
      17
     ],
-    "story_step": "What gas exchange fails to do"
+    "story_step": "Which job has failed?"
    },
    {
     "id": "respiratory-failure-12",
@@ -14585,7 +14585,7 @@ const ITEMS = {
     "rows": [
      13
     ],
-    "story_step": "What oxygen is used for"
+    "story_step": "What does oxygen treat?"
    },
    {
     "id": "respiratory-failure-13",
@@ -14595,7 +14595,7 @@ const ITEMS = {
     "rows": [
      13
     ],
-    "story_step": "What oxygen is used for"
+    "story_step": "What does oxygen treat?"
    },
    {
     "id": "respiratory-failure-16",
@@ -14605,7 +14605,7 @@ const ITEMS = {
     "rows": [
      15
     ],
-    "story_step": "What effort can do during support"
+    "story_step": "Can breathing support harm the lungs?"
    },
    {
     "id": "respiratory-failure-17",
@@ -14615,7 +14615,7 @@ const ITEMS = {
     "rows": [
      15
     ],
-    "story_step": "What effort can do during support"
+    "story_step": "Can breathing support harm the lungs?"
    },
    {
     "id": "respiratory-failure-18",
@@ -14625,7 +14625,7 @@ const ITEMS = {
     "rows": [
      16
     ],
-    "story_step": "What effort can do during support"
+    "story_step": "Can breathing support harm the lungs?"
    },
    {
     "id": "respiratory-failure-19",
@@ -14635,7 +14635,7 @@ const ITEMS = {
     "rows": [
      16
     ],
-    "story_step": "What effort can do during support"
+    "story_step": "Can breathing support harm the lungs?"
    },
    {
     "id": "respiratory-failure-21",
@@ -14645,7 +14645,7 @@ const ITEMS = {
     "rows": [
      21
     ],
-    "story_step": "What raised carbon dioxide can change"
+    "story_step": "Why does carbon dioxide build up?"
    },
    {
     "id": "respiratory-failure-22",
@@ -14655,7 +14655,7 @@ const ITEMS = {
     "rows": [
      21
     ],
-    "story_step": "What raised carbon dioxide can change"
+    "story_step": "Why does carbon dioxide build up?"
    },
    {
     "id": "respiratory-failure-23",
@@ -14665,7 +14665,7 @@ const ITEMS = {
     "rows": [
      22
     ],
-    "story_step": "What raised carbon dioxide can change"
+    "story_step": "Why does carbon dioxide build up?"
    }
   ]
  },

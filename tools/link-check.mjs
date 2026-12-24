@@ -19,6 +19,7 @@ import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import vm from 'node:vm';
+import { ON, say as quiet, verdictOf, clean, isFull, unread, recordByHand } from './check-record.mjs'; // saves every check in full when CHECK_RECORDS is on
 import { allowSend, stamp as rowStamp } from './rights.mjs';
 
 const args = process.argv.slice(2), has = (k) => args.includes(k), opt = (k) => has(k) ? args[args.indexOf(k) + 1] || '' : '';
@@ -122,11 +123,12 @@ const plantOf = (k, n, pool) => { const r = parseInt(sha('plant|' + k.id).slice(
     if (kind === 'lost "not" or "rarely"' && NEG.test(k.quote)) return [wordings(k, { scope: ['will always', ...k.scope.split('; ').slice(1)].join('; ') }).forward, kind];
   }
   return [wordings(k, { scope: 'will always' }).forward, 'lost qualifier']; };
+const SPEC = { checks: CHECKS, pass: 'agreed', na: false };
 const PACKET = opt('--packet'), ANSWERS = opt('--answers'), NAME = opt('--name').toLowerCase();
 // --open-only (orders BUILD 8b, 8d): only links still open, i.e. no checker has failed either wording and fewer than two have
 // agreed both; links already settled aren't sent again. The slice then counts over the open links, so once a slice is checked
 // its links are settled and the next run starts again at 1 (run "1-24" again, not "25-48").
-const settled = (k) => { const v = readdirSync(DIR).filter(f => /^linkcheck\.[a-z0-9-]+\.csv$/.test(f) && f !== 'linkcheck.testrun.csv').map(f => { const rows = objs(join(DIR, f)), g = (side) => rows.find(r => r.id === k.id && r.side === side && r.stamp === k.stamp); return [g('forward'), g('reverse')]; }).filter(([f, r]) => f && r);
+const settled = (k) => { const v = readdirSync(DIR).filter(f => /^linkcheck\.[a-z0-9-]+\.csv$/.test(f) && f !== 'linkcheck.testrun.csv').map(f => { const rows = objs(join(DIR, f)).filter(r => !unread(r)), g = (side) => rows.find(r => r.id === k.id && r.side === side && r.stamp === k.stamp); return [g('forward'), g('reverse')]; }).filter(([f, r]) => f && r);
   return v.some(([f, r]) => f.verdict !== 'agreed' || r.verdict !== 'agreed') || v.filter(([f, r]) => f.verdict === 'agreed' && r.verdict === 'agreed').length >= 2; };
 const openPool = has('--open-only') ? typed.filter(k => !settled(k)) : typed;
 if (PACKET && !ANSWERS) {
@@ -147,29 +149,32 @@ if (PACKET && !ANSWERS) {
   const plants = pick.map((k, i) => { const [t, fault] = plantOf(k, i, pool); const x = typeof t === 'string' ? it(t, k.quote, k.source, 'p' + fault) : it(t.text, t.quote, t.source, 'p' + fault); x.fault = fault; return x; });
   const controls = pick.slice(0, Math.max(2, Math.ceil(n / 2))).map(k => it(k.statement, k.quote, k.source, 'c'));
   const items = [...reals, ...plants.map(({ fault, ...x }) => x), ...controls].sort((x, y) => sha('o' + x.id) < sha('o' + y.id) ? -1 : 1);
-  writeFileSync(PACKET, JSON.stringify({ padding, instructions: PROMPT, answer_format: `A JSON array, one object per item: {"id": "...", ${CHECKS.map(c => `"${c}": "yes|no"`).join(', ')}, "verdict": "agreed" or "failed", "notes": "one sentence, specific to this item, saying why"}`, slice: `${lo}-${hi || lo}`, real: map, planted: plants.map(p => [p.id, p.fault]), controls: controls.map(c => c.id), items }, null, 1));
+  writeFileSync(PACKET, JSON.stringify({ spec: SPEC, padding, instructions: PROMPT, answer_format: `A JSON array, one object per item: {"id": "...", ${CHECKS.map(c => `"${c}": "yes|no"`).join(', ')}, "verdict": "agreed" or "failed", "notes": "one sentence, specific to this item, saying why"}`, slice: `${lo}-${hi || lo}`, real: map, planted: plants.map(p => [p.id, p.fault]), controls: controls.map(c => c.id), items }, null, 1));
   console.log(`✓ ${PACKET}: ${items.length} items to check (${part.length} links as ${reals.length} wordings, ${plants.length} planted faults, ${controls.length} controls, not marked)`); process.exit(0);
 }
 if (PACKET && ANSWERS) {
   if (!/^[a-z0-9-]+$/.test(NAME)) { console.log('✗ say who is checking: --name gemini'); process.exit(1); }
   const pk = JSON.parse(readFileSync(PACKET, 'utf8')), ans = JSON.parse(readFileSync(ANSWERS, 'utf8')), by = Object.fromEntries((Array.isArray(ans) ? ans : []).map(a => [a.id, a]));
+  if (!process.env.CHECK_RECORDED) recordByHand({ topic: 'links', kind: 'link', spec: SPEC, template: pk.instructions, key: 'id', id: (x) => ({ item: x.id, id: (pk.real[x.id] || []).join(' '), stamp: x.id, planted: pk.planted.some(p => p[0] === x.id), ...(pk.controls.includes(x.id) ? { control: true } : {}) }) }, { name: NAME, text: JSON.stringify(pk), raw: readFileSync(ANSWERS, 'utf8'), items: pk.items, answers: Object.values(by) });
   const missing = pk.items.filter(i => !by[i.id]); if (missing.length) { console.log(`✗ ${missing.length} items have no answer. Nothing was saved.`); process.exit(1); }
-  const ok = (a) => String(a.verdict).toLowerCase().trim() === 'agreed' && CHECKS.every(c => /^yes/i.test(String(a[c] || '')));
+  if (ON) for (const k of Object.keys(by)) by[k] = clean(by[k], SPEC);
+  const ok = (a) => ON ? verdictOf(a, SPEC) === 'pass' : String(a.verdict).toLowerCase().trim() === 'agreed' && CHECKS.every(c => /^yes/i.test(String(a[c] || ''))), half = (a) => ON && verdictOf(a, SPEC) === 'incomplete';
+  const open = [...pk.planted.map(p => p[0]), ...pk.controls].filter(id => half(by[id])); if (open.length) { console.log(`✗ ${NAME} left ${open.length} planted faults or controls unfinished, so this check can't be marked. Nothing was saved; ask again.`); process.exit(1); }
   const fooled = pk.planted.filter(([id]) => ok(by[id])); if (fooled.length) { console.log(`✗ ${NAME} agreed ${fooled.length} of ${pk.planted.length} planted faults (${fooled.map(f => f[1]).join(', ')}), so this check can't be trusted. Nothing was saved.`); process.exit(1); }
-  const failedC = pk.controls.filter(id => !ok(by[id])); if (failedC.length) { console.log(`✗ ${NAME} failed ${failedC.length} of ${pk.controls.length} controls (correct statements), so this check can't be trusted. Nothing was saved.`); failedC.forEach(id => console.log('  control: ' + String(by[id].notes).slice(0, 200))); process.exit(1); }
+  const failedC = pk.controls.filter(id => !ok(by[id])); if (failedC.length) { console.log(`✗ ${NAME} failed ${failedC.length} of ${pk.controls.length} controls (correct statements), so this check can't be trusted. Nothing was saved.`); failedC.forEach(id => console.log('  control: ' + quiet(String(by[id].notes).slice(0, 200)))); process.exit(1); }
   const byId = Object.fromEntries(typed.map(k => [k.id, k])), out = `linkcheck.${NAME}.csv`, f = join(DIR, out), keep = new Map(existsSync(f) ? objs(f).map(r => [r.id + '|' + r.side, r]) : []);
-  const bad = [];
+  const bad = [], blank = [];
   const pad = new Set(pk.padding || []), saving = Object.entries(pk.real).filter(([, [linkId]]) => !pad.has(linkId));
   for (const [itemId, [linkId, side]] of saving) { const k = byId[linkId]; if (!k) { console.log('✗ the links have changed since this packet was made. Nothing was saved.'); process.exit(1); }
-    const a = by[itemId]; keep.set(k.id + '|' + side, { id: k.id, side, stamp: k.stamp, verdict: ok(a) ? 'agreed' : 'failed', ...Object.fromEntries(CHECKS.map(c => [c, String(a[c] || '').toLowerCase().trim()])), notes: String(a.notes || '').replace(/\s+/g, ' ').trim() });
-    if (!ok(a)) bad.push(`${k.id} ${side}: ${String(a.notes || '').slice(0, 200)}`); }
+    const a = by[itemId], o = keep.get(k.id + '|' + side); if (half(a)) { blank.push(`${k.id} ${side}`); if (o && o.stamp === k.stamp && isFull(o, SPEC)) continue; } keep.set(k.id + '|' + side, { id: k.id, side, stamp: k.stamp, verdict: half(a) ? 'incomplete' : ok(a) ? 'agreed' : 'failed', ...Object.fromEntries(CHECKS.map(c => [c, String(a[c] || '').toLowerCase().trim()])), notes: String(a.notes || '').replace(/\s+/g, ' ').trim() });
+    if (!ok(a) && !half(a)) bad.push(`${k.id} ${side}: ${quiet(String(a.notes || '').slice(0, 200))}`); }
   write(out, ['id', 'side', 'stamp', 'verdict', ...CHECKS, 'notes'], [...keep.values()].sort((x, y) => (x.id + x.side).localeCompare(y.id + y.side)));
-  console.log(`✓ content/open/${out}: ${saving.length - bad.length} wordings agreed, ${bad.length} failed (checked by ${NAME}; caught ${pk.planted.length} of ${pk.planted.length} planted faults, passed ${pk.controls.length} of ${pk.controls.length} controls; slice ${pk.slice})`); bad.forEach(b => console.log('  failed ' + b)); process.exit(0);
+  console.log(`✓ content/open/${out}: ${saving.length - bad.length - blank.length} wordings agreed, ${bad.length} failed (checked by ${NAME}; caught ${pk.planted.length} of ${pk.planted.length} planted faults, passed ${pk.controls.length} of ${pk.controls.length} controls; slice ${pk.slice})`); bad.forEach(b => console.log('  failed ' + b)); if (blank.length) console.log(`  incomplete, so not read yet: ${blank.join(', ')}. Ask a checker from another family`); process.exit(0);
 }
 
 // ---- L4: the log, every link with its status ----
 // the test suite's own linkcheck.testrun.csv is never a checker here either
-const reads = readdirSync(DIR).filter(f => /^linkcheck\.[a-z0-9-]+\.csv$/.test(f) && f !== 'linkcheck.testrun.csv').map(f => ({ who: f.split('.')[1], rows: Object.fromEntries(objs(join(DIR, f)).map(r => [r.id + '|' + r.side, r])) }));
+const reads = readdirSync(DIR).filter(f => /^linkcheck\.[a-z0-9-]+\.csv$/.test(f) && f !== 'linkcheck.testrun.csv').map(f => ({ who: f.split('.')[1], rows: Object.fromEntries(objs(join(DIR, f)).filter(r => !unread(r)).map(r => [r.id + '|' + r.side, r])) }));
 const verdicts = (k) => reads.map(r => ({ who: r.who, f: r.rows[k.id + '|forward'], r: r.rows[k.id + '|reverse'] })).filter(v => v.f && v.r && v.f.stamp === k.stamp && v.r.stamp === k.stamp);
 for (const k of typed) { const v = verdicts(k), good = v.filter(x => x.f.verdict === 'agreed' && x.r.verdict === 'agreed').map(x => x.who), badv = v.filter(x => x.f.verdict !== 'agreed' || x.r.verdict !== 'agreed');
   k.checked_by = v.map(x => x.who).join(' ');

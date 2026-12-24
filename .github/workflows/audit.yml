@@ -22,16 +22,28 @@ jobs:
         env:
           SAMBANOVA_API_KEY: ${{ secrets.SAMBANOVA_API_KEY }}
           COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
+          # The private record of every check (tools/check-record.mjs): off until the repository variable CHECK_RECORDS is "on". This repository is public, so
+          # what the checkers answered goes only to the private one, with a key that opens nothing else.
+          CHECK_RECORDS: ${{ vars.CHECK_RECORDS }}
+          CHECK_RECORDS_REPO: ${{ vars.CHECK_RECORDS_REPO || format('{0}/mess-check-records', github.repository_owner) }}
+          CHECK_RECORDS_TOKEN: ${{ vars.CHECK_RECORDS == 'on' && secrets.CHECK_RECORDS_TOKEN || '' }}
+          CHECK_RECORDS_DIR: ${{ runner.temp }}/check-records
         run: |
+          # only the two save commands see the key to the private repository; a check doesn't start unless the private save works
+          RECORD_KEY="$CHECK_RECORDS_TOKEN"; unset CHECK_RECORDS_TOKEN
+          CHECK_RECORDS_TOKEN="$RECORD_KEY" node tools/check-record.mjs test
           node tools/audit-sample.mjs > /tmp/sample.txt; cat /tmp/sample.txt
           while read -r dir rows; do
             for p in sambanova cohere; do
               if [ "$p" = sambanova ] && [ -z "$SAMBANOVA_API_KEY" ]; then echo "no SAMBANOVA_API_KEY"; continue; fi
               if [ "$p" = cohere ] && [ -z "$COHERE_API_KEY" ]; then echo "no COHERE_API_KEY"; continue; fi
               node tools/ai-factcheck.mjs "$dir" --provider "$p" --rows "$rows" --batch 8 --audit || echo "audit by $p failed for $dir"
+              if ! CHECK_RECORDS_TOKEN="$RECORD_KEY" node tools/check-record.mjs save "$(basename "$dir")-audit-$p"; then git checkout -q -- content; git clean -fdq content; exit 1; fi
+              git add content/open/*/audit.*.csv 2>/dev/null || true
             done
           done < /tmp/sample.txt
-          grep -h -i "disputed\|unsure" content/open/*/audit.*.csv | head -40 || true
+          # with the record on, the log names no reasons: this repository is public
+          if [ "${CHECK_RECORDS,,}" != on ]; then grep -h -i "disputed\|unsure" content/open/*/audit.*.csv | head -40 || true; fi
       - name: Save
         run: |
           git config user.name "mess-audit"; git config user.email "mess-audit@users.noreply.github.com"

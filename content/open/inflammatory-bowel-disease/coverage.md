@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 14. **Agreed by two: 14.**
-- Checklist items: 22. **With an agreed statement: 17.** Partly: 2. Written but not agreed: 1. Nothing found in the sources: 2.
+- Statements written: 35. Checked by at least one checker: 14. **Agreed by two: 14.**
+- Checklist items: 23. **With an agreed statement: 17.** Partly: 2. Written but not agreed: 2. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-crohns-disease | 7 | 7 |
 | nhs-ulcerative-colitis | 6 | 6 |
 | pmc8354863 | 15 | 0 |
-| pmc12458075 | 4 | 0 |
+| pmc12458075 | 6 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -37,3 +37,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 20 | Why | Why surgery differs by disease | agreed | 8, 14, 34 |
 | 21 | Elsewhere in the world | Regional burden | nothing found |  |
 | 22 | Elsewhere in the world | Access to assessment or treatment | nothing found |  |
+| 23 | Audit | Surgery that removes ulcerative colitis | written, not agreed | 35, 36 |

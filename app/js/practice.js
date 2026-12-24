@@ -63,7 +63,7 @@ let GAME_LOAD = null;
 function gameLoad() {
   if (GAME_LOAD) return GAME_LOAD;
   const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'js/game/game.css'; document.head.append(css);
-  return GAME_LOAD = ['feel', 'scenes', 'restore', 'golden', 'pharmacy', 'chart', 'shelf', 'ward', 'bedside'].reduce((p, n) => p.then(() => new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'js/game/' + n + '.js'; s.onload = ok; s.onerror = no; document.head.append(s); })), Promise.resolve()).catch((e) => { GAME_LOAD = null; css.remove(); throw e; });
+  return GAME_LOAD = ['feel', 'scenes', 'restore', 'golden', 'pharmacy', 'chart', 'shelf', 'ward', 'bay', 'bedside'].reduce((p, n) => p.then(() => new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'js/game/' + n + '.js'; s.onload = ok; s.onerror = no; document.head.append(s); })), Promise.resolve()).catch((e) => { GAME_LOAD = null; css.remove(); throw e; });
 }
 const pharmacy = () => `<div id="pharm" class="pharm"><h1 style="font:600 24px/1.25 Geist,sans-serif;letter-spacing:0;margin:8px 0 12px">Golden Hour</h1><p class="m" id="pharmwait" role="status">Opening the hatch…</p></div>`;
 // Called after every redraw (flow.js render): fills the room once its code is here.

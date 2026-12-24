@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 37. Checked by at least one checker: 26. **Agreed by two: 17.**
-- Checklist items: 30. **With an agreed statement: 10.** Partly: 6. Written but not agreed: 13. Nothing found in the sources: 1.
+- Statements written: 41. Checked by at least one checker: 26. **Agreed by two: 17.**
+- Checklist items: 31. **With an agreed statement: 10.** Partly: 6. Written but not agreed: 15. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -18,6 +18,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | gov-sglt2-ketones | 2 | 0 |
 | pmc10628058 | 1 | 0 |
 | nhs-type-1-diabetes-symptoms | 1 | 0 |
+| pmc7947876 | 2 | 0 |
+| pmc13356581 | 1 | 0 |
+| pmc13045289 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -27,11 +30,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 4 | Clinical features | Typical symptoms | agreed | 6 |
 | 5 | Clinical features | Asymptomatic or gradual presentation | agreed | 7 |
 | 6 | Investigations | Tests for diagnosis | agreed | 11 |
-| 7 | Investigations | Diagnostic thresholds | nothing found |  |
+| 7 | Investigations | Diagnostic thresholds | written, not agreed | 39, 40 |
 | 8 | Management | Healthy diet and physical activity | partly | 14 |
 | 9 | Management | Weight management | partly | 16 |
 | 10 | Management | Medication options and indications | partly | 14, 18, 19, 20, 21 |
-| 11 | Management | Medication adverse effects | partly | 16, 19, 22 |
+| 11 | Management | Medication adverse effects | partly | 16, 19, 22, 42 |
 | 12 | Monitoring | Monitoring glucose control | written, not agreed | 23 |
 | 13 | Monitoring | Screening for complications | written, not agreed | 23, 24 |
 | 14 | Complications | Microvascular complications | written, not agreed | 25 |
@@ -51,3 +54,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 28 | Must know | Hyperosmolar hyperglycaemic state | written, not agreed | 32, 33, 34 |
 | 29 | Must know | Ketoacidosis with SGLT2 inhibitors | written, not agreed | 35, 36 |
 | 30 | Must know | Telling it from new type 1 diabetes | written, not agreed | 37, 38 |
+| 31 | Audit | Metformin and the kidneys | written, not agreed | 41 |

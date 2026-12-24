@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 19. Checked by at least one checker: 15. **Agreed by two: 11.**
-- Checklist items: 10. **With an agreed statement: 6.** Partly: 0. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 20. Checked by at least one checker: 15. **Agreed by two: 11.**
+- Checklist items: 11. **With an agreed statement: 6.** Partly: 0. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -12,6 +12,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc13226424 | 1 | 0 |
 | nhs-blood-in-urine | 1 | 0 |
 | nhs-bladder-cancer-symptoms | 1 | 0 |
+| pmc12248846 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -25,3 +26,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Must know | Not being able to pass urine at all (acute retention) | written, not agreed | 17 |
 | 9 | Must know | When oxybutynin is the wrong choice | written, not agreed | 18 |
 | 10 | Must know | Blood in the urine: when to suspect cancer | written, not agreed | 19, 20 |
+| 11 | Audit | How prostate medicines change the PSA result | written, not agreed | 21 |

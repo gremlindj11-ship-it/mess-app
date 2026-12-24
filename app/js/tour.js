@@ -43,7 +43,7 @@ function tourQuit() { const toX = ui.tour && ui.tour.setup && !db.extrasSeen; to
 function tourEnd(to) {
   ui.tour = null; db.toured = true; save(); const el = document.getElementById('tour'); if (el) el.remove();
   if (to) go(to); else render();
-  const b = $('.ask'); if (b) b.focus({ preventScroll: true });
+  const b = askEl(); if (b) b.focus({ preventScroll: true });
 }
 Object.assign(act, {
   tourstart: () => tourStart(1),

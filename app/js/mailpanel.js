@@ -8,20 +8,21 @@
 // message the link carries (the ? panel's problem report) starts the box off, for the student to read and change.
 (() => {
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const CSS = `.mailov{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(14,27,51,.45)}
-.mailbox{width:min(460px,100%);max-height:calc(100dvh - 32px);overflow:auto;background:var(--surface,#fff);color:var(--text,#0E1B33);border:1px solid var(--line,#DCE3EE);border-radius:8px;padding:20px;font:inherit;text-align:left}
-.mailbox h2{margin:0 0 12px;font-size:20px;line-height:1.3}.mailbox h2:focus{outline:none}.mailbox p{margin:0 0 12px;font-size:14.5px;line-height:1.5}
+  const CSS = `.mailov{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(14,27,51,.32)}
+.mailbox{width:min(460px,100%);max-height:calc(100dvh - 32px);overflow:auto;background:var(--surface,#fff);color:var(--text,#0E1B33);border-radius:22px;padding:0 22px 22px;box-shadow:0 18px 50px rgba(14,27,51,.18),0 2px 6px rgba(14,27,51,.06);font:inherit;text-align:left}
+.mailbox h2{margin:0 -22px 16px;padding:17px 22px 15px;font-size:19px;line-height:1.25;background-color:color-mix(in srgb,var(--acc,#12264F) 9%,var(--surface,#fff));background-image:radial-gradient(color-mix(in srgb,var(--acc,#12264F) 22%,transparent) 1.1px,transparent 1.3px);background-size:8px 8px}.mailbox h2:focus{outline:none}.mailbox p{margin:0 0 12px;font-size:15px;line-height:1.5}
 .mailbox label{display:block;margin:0 0 4px;font-size:14px;font-weight:600}.mailbox label span{font-weight:400;color:var(--muted,#4C586E)}
-.mailin{display:block;width:100%;box-sizing:border-box;margin:0 0 12px;padding:10px 12px;border:1px solid var(--line,#DCE3EE);border-radius:6px;background:var(--surface,#fff);color:inherit;font:inherit;font-size:16px}
+.mailin{display:block;width:100%;box-sizing:border-box;margin:0 0 12px;padding:10px 12px;border:1px solid var(--line,#DCE3EE);border-radius:12px;background:var(--surface,#fff);color:inherit;font:inherit;font-size:16px}
 textarea.mailin{min-height:120px;resize:vertical}
-.mailaddr,.mailmsg{display:block;margin:0 0 12px;padding:10px 12px;border:1px solid var(--line,#DCE3EE);border-radius:6px;background:var(--bg,#F7F9FC);font:500 15px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
-.mailmsg{font-size:13.5px;white-space:pre-wrap;font-weight:400;max-height:140px;overflow:auto}
+.mailaddr,.mailmsg{display:block;margin:0 0 12px;padding:10px 12px;border:1px solid var(--line,#DCE3EE);border-radius:12px;background:var(--bg,#F7F9FC);font:500 15px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
+.mailmsg{font-size:14px;white-space:pre-wrap;font-weight:400;max-height:140px;overflow:auto}
 .mailwith{margin:0 0 12px;padding:8px 12px;border-left:3px solid var(--line,#DCE3EE);font-size:14px;color:var(--muted,#4C586E)}
 .mailrow{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
-.mailbtn{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line,#DCE3EE);background:var(--surface,#fff);color:var(--text,#0E1B33);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
-.mailbtn.pri{background:var(--acc,#12264F);border-color:var(--acc,#12264F);color:var(--on,#fff)}.mailbtn[aria-disabled="true"]{opacity:.6;cursor:default}
-.mailbox p.mailnote{font-size:13.5px;color:var(--muted,#4C586E)}
-.mailbox p.mailsaid{margin:0 0 12px;font-size:14.5px;font-weight:600}.mailbox p.mailsaid:empty{margin:0}
+.mailbtn{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:0 16px;border-radius:12px;border:0;background:color-mix(in srgb,var(--acc,#12264F) 9%,var(--surface,#fff));color:var(--acc,#12264F);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.mailbtn.pri{background:var(--acc,#12264F);color:var(--on,#fff)}.mailbtn[aria-disabled="true"]{opacity:.6;cursor:default}
+.mailbox p.mailnote{font-size:14px;color:var(--muted,#4C586E)}
+.mailbox p.mailsaid{margin:0 0 12px;font-size:15px;font-weight:600}.mailbox p.mailsaid:empty{margin:0}
+@media (max-width:759px){.mailov{align-items:flex-end;padding:0}.mailbox{width:100%;max-height:86vh;max-height:86dvh;border-radius:22px 22px 0 0;padding-bottom:calc(22px + env(safe-area-inset-bottom))}}
 .mailtrap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}`;
   const WHERE = '/api/contact', MAXLEN = 4000, EMAIL_OK = /^[^\s@<>"(),;:]+@[^\s@<>"(),;:]+\.[^\s@<>"(),;:]+$/; // the same test as worker/index.js
   let from = null, st = null; // st: what the open panel is showing

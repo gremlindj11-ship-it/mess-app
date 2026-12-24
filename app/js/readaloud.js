@@ -8,7 +8,7 @@
 const RD_RATES = [0.8, 1, 1.25];
 const RD_SAY = [[/\be\.g\./gi, 'for example'], [/\bi\.e\./gi, 'that is'], [/\bvs\.?(?=\s)/gi, 'versus'], [/\s&\s/g, ' and '], [/→/g, ', leading to, '], [/↑/g, ' raised '], [/↓/g, ' lowered '], [/\s[–—]\s/g, ', '],
   // said the way people say them (15 Dec 2026, for the recorded Mess voice and device voices alike)
-  [/\band\/or\b/g, 'and or'], [/\bI\/II\b/g, 'one or two'], [/\bIII([ab])\b/g, (m, x) => 'three ' + x.toUpperCase()], [/\b(angiotensin) II\b/gi, '$1 two'], [/([A-Za-z])\/(?=[A-Za-z])/g, '$1 or '],
+  [/\bthe \+/g, 'the plus'], [/\band\/or\b/g, 'and or'], [/\bI\/II\b/g, 'one or two'], [/\bIII([ab])\b/g, (m, x) => 'three ' + x.toUpperCase()], [/\b(angiotensin) II\b/gi, '$1 two'], [/([A-Za-z])\/(?=[A-Za-z])/g, '$1 or '],
   [/\besp\.(?=\s)/g, 'especially'], [/\bmmHg\b/g, 'millimetres of mercury'], [/\bPATHWAY\b/g, 'Pathway'],
   [/\b(AS|GAD|PAD|COPD|IE|LA|PA)(s?)\b/g, (m, w, s) => w.split('').join(' ') + s]];
 let rd = null, kkP = null, kkState = '';

@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 42. Checked by at least one checker: 18. **Agreed by two: 17.**
-- Checklist items: 25. **With an agreed statement: 8.** Partly: 10. Written but not agreed: 4. Nothing found in the sources: 3.
+- Statements written: 45. Checked by at least one checker: 18. **Agreed by two: 17.**
+- Checklist items: 26. **With an agreed statement: 8.** Partly: 10. Written but not agreed: 5. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-acute-kidney-injury | 15 | 14 |
 | pmc6346585 | 3 | 2 |
 | pmc9408949 | 1 | 1 |
-| pmc9821234 | 12 | 0 |
+| pmc9821234 | 15 | 0 |
 | pmc11084889 | 5 | 0 |
 | pmc13858569 | 5 | 0 |
 | pmc6588653 | 1 | 0 |
@@ -42,3 +42,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 23 | Elsewhere in the world | Burden across regions | nothing found |  |
 | 24 | Elsewhere in the world | Access to kidney support | nothing found |  |
 | 25 | Must know | High potassium: spotting it and treating it | written, not agreed | 38, 39, 40, 41, 42, 43 |
+| 26 | Audit | How acute kidney injury is defined and grouped | written, not agreed | 44, 45, 46 |

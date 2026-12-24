@@ -38,16 +38,13 @@ function bsTick(c) {
   S.log.sort((a, b) => a.t - b.t);
 }
 const bsObs = (c) => { const o = Object.assign({}, c.obs || {}, (ui.bs && ui.bs.obs) || {}), hi = new Set([...(c.obs && c.obs.high) || [], ...Object.keys((ui.bs && ui.bs.obs) || {})]); return [['hr', 'HR'], ['bp', 'BP'], ['rr', 'RR'], ['spo2', 'SpO₂'], ['temp', 'Temp'], ['gcs', 'GCS']].filter(([k]) => o[k] != null && o[k] !== '').map(([k, n]) => `<div class="bsv${hi.has(k) ? ' hi' : ''}"><b>${esc(o[k])}</b><span>${n}</span></div>`).join(''); };
-// The bay: a small pixel room. Every spot you can tap is also a tab or a button below it.
+// The bay: the painted room (game/bay.js). Every spot you can tap is also a tab or a button below it.
+// Who is in the bed is only a picture, never a clue: hair and skin per card, or by age for a new one.
+const BS_WHO = { 'addison-tb-1': { hair: 'black', skin: 1 }, 'dissection-legs-1': { hair: 'brown' }, 'heatstroke-1': { hair: 'grey', skin: 2 }, 'pe-syncope-1': { hair: 'grey' }, 'posterior-mi-1': { hair: 'fair' }, 'sah-missed-1': { hair: 'brown' } };
+let BS_T = 0;
 function bsBayDraw() {
-  const cv = $('#bscv'); if (!cv) return; const x = cv.getContext('2d'), R = (c, a, b, w, h) => { x.fillStyle = c; x.fillRect(a, b, w, h); }, S = ui.bs || {};
-  R('#1b2a55', 0, 0, 192, 112); for (let i = 0; i < 192; i += 16) R('#203161', i, 0, 1, 70); R('#3a4a78', 0, 70, 192, 42);
-  R('#0e1838', 64, 8, 44, 22); R('#f3f0d0', 98, 12, 4, 4); R('#8a96b5', 4, 4, 40, 2); for (let i = 0; i < 5; i++) R(i % 2 ? '#f48fb1' : '#f6a5bf', 6 + i * 6, 6, 6, 54);
-  R('#5c6a93', 52, 46, 70, 6); R('#e9eef8', 52, 52, 70, 22); R('#8fc3ff', 72, 54, 50, 18); R('#6fa8ee', 72, 70, 50, 4); R('#3b476e', 54, 74, 4, 12); R('#3b476e', 116, 74, 4, 12); R('#dfe5f3', 56, 48, 22, 8);
-  R('#f0c7a4', 62, 44, 14, 13); R('#6b4a35', 61, 42, 16, 5); R('#7a5040', 65, 50, 3, 1); R('#7a5040', 71, 50, 3, 1);
-  R('#9aa6c4', 150, 18, 2, 40); R('#26304f', 140, 22, 36, 26); R('#0b1328', 142, 24, 32, 18);
-  const ph = S.ph || 0; for (let i = 0; i < 32; i++) { const t = (i + ph) % 16; R(S.worse && S.worse.length ? '#ff8aa6' : '#3ee08f', 142 + i, t === 6 ? 27 : t === 7 ? 38 : t === 8 ? 31 : 33, 1, 1); }
-  R('#2a375f', 0, 84, 40, 28); R('#16213f', 8, 80, 12, 5); R('#e8505b', 14, 81, 4, 2); R('#aab4cc', 130, 20, 1, 56); R('#dbe9ff', 126, 20, 8, 10);
+  const cv = $('#bscv'), c = bsCase(); if (!cv || !c || typeof bayScene !== 'function') return; const S = ui.bs || {}, hr = parseInt(bsHM(c, 0), 10), p = c.patient || {};
+  bayScene(cv.getContext('2d'), Object.assign({ hair: p.age >= 60 ? 'grey' : 'brown', long: p.sex === 'F' }, BS_WHO[c.id], { t: BS_T, still: bsStill(), worse: !!(S.worse && S.worse.length), day: hr >= 8 && hr < 16 }));
 }
 function bsBody(c) {
   const regs = [...new Set((c.exam || []).map(e => e.region || 'general'))].filter(r => BS_BODY[r]);
@@ -68,7 +65,7 @@ function bsNotes(c) { const L = ui.bs.log.filter(l => l.kind !== 'wait' && l.not
 function bsBay(c) {
   const S = ui.bs;
   return `<div class="bsbay"><div class="bsleft"><div class="bsscene"><canvas id="bscv" width="192" height="112" aria-hidden="true"></canvas><span class="bsclock" aria-live="polite">${bsHM(c, S.min)}<small>+${S.min} min</small></span>
-<button class="bshot" data-k="tab" data-v="ask" aria-label="Talk to ${esc(c.patient.name)}" style="left:30%;top:36%;width:30%;height:24%"></button><button class="bshot" data-k="tab" data-v="exam" aria-label="Examine ${esc(c.patient.name)}" style="left:60%;top:46%;width:16%;height:22%"></button><button class="bshot" data-k="tab" data-v="ord" aria-label="Order tests" style="left:64%;top:14%;width:9%;height:30%"></button><button class="bshot" data-k="tab" data-v="call" aria-label="Use the phone" style="left:2%;top:68%;width:14%;height:16%"></button></div>
+<button class="bshot" data-k="tab" data-v="ask" aria-label="Talk to ${esc(c.patient.name)}" style="left:28%;top:40%;width:19%;height:28%"></button><button class="bshot" data-k="tab" data-v="exam" aria-label="Examine ${esc(c.patient.name)}" style="left:48%;top:50%;width:26%;height:26%"></button><button class="bshot" data-k="tab" data-v="ord" aria-label="Order tests" style="left:76%;top:25%;width:20%;height:26%"></button><button class="bshot" data-k="tab" data-v="call" aria-label="Use the phone" style="left:80%;top:53%;width:16%;height:24%"></button></div>
 <div class="bsvit" aria-label="Observations">${bsObs(c)}</div></div>
 <div class="bsright"><div class="bstabs" role="tablist">${BS_TABS.map(([k, l]) => `<button role="tab" data-k="tab" data-v="${k}" aria-selected="${S.tab === k}">${l}</button>`).join('')}</div><div class="bspanel" role="tabpanel">${bsPanel(c)}</div>${bsNotes(c)}
 <p class="bsquit"><button class="bslink" data-k="quit">Leave the bay</button> <span class="bshint">Saved. You can come back to ${esc(c.patient.name)}.</span></p></div></div>`;
@@ -129,7 +126,7 @@ let BS_LOOP = null;
 function bsPaint(top) {
   const box = $('#bside'); if (!box) return; const c = bsCase(), S = ui.bs;
   box.innerHTML = `<h1 class="bsh">Bedside</h1>` + (!c || !S ? bsStart() : S.view === 'deb' ? bsDebrief(c) : bsBay(c));
-  if (c && S && S.view === 'bay') { bsBayDraw(); if (!BS_LOOP && !bsStill()) BS_LOOP = setInterval(() => { if (!$('#bscv') || !ui.bs) { clearInterval(BS_LOOP); BS_LOOP = null; return; } ui.bs.ph = ((ui.bs.ph || 0) + 1) % 16; bsBayDraw(); }, 120); }
+  if (c && S && S.view === 'bay') { bsBayDraw(); if (!BS_LOOP && !bsStill()) BS_LOOP = setInterval(() => { if (!$('#bscv') || !ui.bs) { clearInterval(BS_LOOP); BS_LOOP = null; return; } if (!document.hidden) { BS_T++; bsBayDraw(); } }, 120); }
   if (top) { box.scrollIntoView({ block: 'start' }); const f = box.querySelector('.bsbig, [aria-selected="true"], h2'); if (f) { f.tabIndex = -1; try { f.focus({ preventScroll: true }); } catch (e) { } } }
 }
 function bsRoom(box) {

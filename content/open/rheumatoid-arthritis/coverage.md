@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 20. Checked by at least one checker: 14. **Agreed by two: 11.**
-- Checklist items: 24. **With an agreed statement: 15.** Partly: 3. Written but not agreed: 4. Nothing found in the sources: 2.
+- Statements written: 21. Checked by at least one checker: 14. **Agreed by two: 11.**
+- Checklist items: 25. **With an agreed statement: 15.** Partly: 3. Written but not agreed: 5. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -15,6 +15,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | mhra-methotrexate-weekly | 1 | 0 |
 | nhs-methotrexate-questions | 3 | 0 |
 | pmc7797010 | 2 | 0 |
+| pmc11274354 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -42,3 +43,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 22 | Elsewhere in the world | Access to assessment or treatment | nothing found |  |
 | 23 | Must know | Taking methotrexate safely, and when to stop it | written, not agreed | 16, 17, 18, 19 |
 | 24 | Must know | One hot joint: ruling out infection | written, not agreed | 20, 21 |
+| 25 | Audit | Antibodies in rheumatoid arthritis | written, not agreed | 22 |

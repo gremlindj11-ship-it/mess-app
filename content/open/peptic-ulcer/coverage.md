@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 13. **Agreed by two: 13.**
-- Checklist items: 14. **With an agreed statement: 8.** Partly: 0. Written but not agreed: 6. Nothing found in the sources: 0.
+- Statements written: 34. Checked by at least one checker: 13. **Agreed by two: 13.**
+- Checklist items: 15. **With an agreed statement: 8.** Partly: 0. Written but not agreed: 7. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -12,6 +12,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc10888557 | 1 | 0 |
 | pmc8005399 | 1 | 0 |
 | pmc11055769 | 1 | 0 |
+| pmc13283202 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -29,3 +30,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 12 | Confused with | Gastric cancer | written, not agreed | 32 |
 | 13 | Must know | Stopping NSAIDs | written, not agreed | 33 |
 | 14 | Must know | Repeat endoscopy for a stomach ulcer | written, not agreed | 34 |
+| 15 | Audit | When the breath test misleads | written, not agreed | 35 |

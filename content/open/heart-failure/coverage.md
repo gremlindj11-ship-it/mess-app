@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 28. **Agreed by two: 25.**
-- Checklist items: 40. **With an agreed statement: 10.** Partly: 24. Written but not agreed: 3. Nothing found in the sources: 3.
+- Statements written: 34. Checked by at least one checker: 28. **Agreed by two: 25.**
+- Checklist items: 41. **With an agreed statement: 10.** Partly: 24. Written but not agreed: 4. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -15,6 +15,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc7218776 | 1 | 1 |
 | pmc8510921 | 1 | 0 |
 | pmc10604083 | 5 | 0 |
+| pmc10933980 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -58,3 +59,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 38 | Elsewhere in the world | Chagas heart disease and heart failure in endemic settings | partly | 28 |
 | 39 | Elsewhere in the world | Peripartum cardiomyopathy where it is common or resources are limited | written, not agreed | 29 |
 | 40 | Must know | Acute pulmonary oedema: spotting it and treating it | written, not agreed | 30, 31, 32, 33, 34 |
+| 41 | Audit | Ruling heart failure out | written, not agreed | 35 |

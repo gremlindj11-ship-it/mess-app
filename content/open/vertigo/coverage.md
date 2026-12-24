@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 11. **Agreed by two: 11.**
-- Checklist items: 12. **With an agreed statement: 6.** Partly: 0. Written but not agreed: 6. Nothing found in the sources: 0.
+- Statements written: 34. Checked by at least one checker: 11. **Agreed by two: 11.**
+- Checklist items: 13. **With an agreed statement: 6.** Partly: 0. Written but not agreed: 7. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -12,6 +12,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc10632253 | 3 | 0 |
 | nhs-subarachnoid-haemorrhage | 1 | 0 |
 | pmc13647463 | 2 | 0 |
+| pmc13457034 | 2 | 0 |
+| pmc9447938 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -27,3 +29,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Confused with | Ménière's disease and vestibular migraine | written, not agreed | 27, 28 |
 | 11 | Must know | Sudden severe headache with vertigo | written, not agreed | 30 |
 | 12 | Must know | Signs of a stroke at the back of the brain | written, not agreed | 31, 32 |
+| 13 | Audit | Ménière's disease and the Dix-Hallpike test | written, not agreed | 33, 34, 35 |

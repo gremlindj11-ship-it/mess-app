@@ -6,10 +6,11 @@
 // Rows not listed keep their existing lines. The key is read from the environment only; never put it in a file.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { allowSend, stamp, rowsFile } from './rights.mjs';
-import { join } from 'node:path';
+import { join, basename } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { tmpdir } from 'node:os';
+import { ON, say, needPlace, recorder, recordByHand, readAll, stopOf, verdictOf, clean, isFull } from './check-record.mjs'; // saves every check in full when CHECK_RECORDS is on; off, nothing here changes
 const args = process.argv.slice(2), opt = (k) => args.includes(k) ? args[args.indexOf(k) + 1] : '', dir = args[0], PROV = opt('--provider') || 'gemini', GROQ = PROV === 'groq', MISTRAL = PROV === 'mistral', CF = PROV === 'cloudflare', AZ = PROV === 'azure', NV = PROV === 'nvidia', ZAI = PROV === 'zai', SN = PROV === 'sambanova', CO = PROV === 'cohere', OAI = GROQ || MISTRAL || CF || AZ || NV || ZAI || SN || CO, CLAUDE = PROV === 'claude', KEY = AZ ? (process.env.AZURE_AI_ENDPOINT && process.env.AZURE_AI_KEY) : NV ? process.env.NVIDIA_API_KEY : ZAI ? process.env.ZAI_API_KEY : SN ? process.env.SAMBANOVA_API_KEY : CO ? process.env.COHERE_API_KEY : GROQ ? process.env.GROQ_API_KEY : MISTRAL ? process.env.MISTRAL_API_KEY : CF ? (process.env.CLOUDFLARE_ACCOUNT_ID && process.env.CLOUDFLARE_API_TOKEN) : CLAUDE ? process.env.ANTHROPIC_API_KEY : process.env.GEMINI_API_KEY;
 // Add --changed to a by-hand story read to cover only the summaries that reader has not already confirmed as they stand.
 // By-hand story read, for a model with no key here (ChatGPT or Codex on a subscription): --story --packet <file> writes the items to read, with planted faults mixed in; --story --answers <file> --packet <file> --name gpt marks the answers.
@@ -23,6 +24,8 @@ const AZURL = AZ ? (/\/chat\/completions/.test(process.env.AZURE_AI_ENDPOINT) ? 
 const API = AZ ? AZURL.replace(/\/chat\/completions.*$/, '') : NV ? 'https://integrate.api.nvidia.com/v1' : ZAI ? 'https://api.z.ai/api/paas/v4' : SN ? 'https://api.sambanova.ai/v1' : CO ? 'https://api.cohere.ai/compatibility/v1' : GROQ ? 'https://api.groq.com/openai/v1' : MISTRAL ? 'https://api.mistral.ai/v1' : CF ? `https://api.cloudflare.com/client/v4/accounts/${process.env.CLOUDFLARE_ACCOUNT_ID}/ai/v1` : CLAUDE ? 'https://api.anthropic.com/v1' : 'https://generativelanguage.googleapis.com/v1beta', H = AZ ? { 'api-key': process.env.AZURE_AI_KEY, 'content-type': 'application/json' } : OAI ? { authorization: 'Bearer ' + (CF ? process.env.CLOUDFLARE_API_TOKEN : KEY), 'content-type': 'application/json' } : CLAUDE ? { 'x-api-key': KEY, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' } : { 'x-goog-api-key': KEY, 'content-type': 'application/json' };
 const STORY = args.includes('--story');
 const COLS = STORY ? ['row', 'verdict', 'strength', 'numbers', 'nothing_added', 'not_misleading', 'notes'] : ['row', 'verdict', 'population', 'trigger', 'action', 'strength', 'numbers', 'alternatives', 'exceptions', 'safety', 'notes'], CHECKS = COLS.slice(2, -1);
+const WORD = { pass: 'confirmed', fail: 'disputed', incomplete: 'incomplete' }, SPEC = { checks: CHECKS, pass: 'confirmed' };
+if (ON && (!HAND || ANSWERS)) needPlace();
 const csv = (t) => { const rows = []; let row = [], f = '', q = false; t = t.replace(/^﻿/, ''); for (let i = 0; i < t.length; i++) { const c = t[i]; if (q) { if (c === '"' && t[i + 1] === '"') { f += '"'; i++; } else if (c === '"') q = false; else f += c; } else if (c === '"') q = true; else if (c === ',') { row.push(f); f = ''; } else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; row.push(f); rows.push(row); row = []; f = ''; } else f += c; } if (f || row.length) { row.push(f); rows.push(row); } return rows.filter(r => r.some(x => x.trim())); };
 const objs = (p) => { const [h, ...rs] = csv(readFileSync(p, 'utf8')); return rs.map(r => Object.fromEntries(h.map((k, i) => [k.trim().toLowerCase(), (r[i] || '').trim()]))); };
 const q = (s) => '"' + String(s ?? '').replace(/"/g, '""') + '"';
@@ -123,6 +126,10 @@ function addUse(j, model, reserved = 0) {
 // GEMINI_THINKING=low|high (orders BUILD 8f): a test setting only; it is kept only if every planted fault is still caught
 const THINK = /^(minimal|low|medium|high)$/.test(process.env.GEMINI_THINKING || '') ? process.env.GEMINI_THINKING : '';
 let GROQ_PAUSE = 61000;
+let REC = null; // the recorder for this run's kind of check (tools/check-record.mjs); null unless CHECK_RECORDS is on
+// An answer cut off at the length limit counts for nothing. It is asked again in smaller batches, never as the same question.
+// `lone`: when a single item is still cut off (or blocked), that item alone stays unread; the rest of the topic goes on.
+const cutOff = () => Object.assign(new Error('the answer was cut off at the length limit'), { lone: true });
 async function ask(model, items, prompt) {
   const text = (prompt || (STORY ? STORY_PROMPT : PROMPT)) + (OAI ? '\nWrap the array in an object: {"items": [...]}.' : '') + '\n\nItems:\n' + JSON.stringify(items);
   const url = AZ ? AZURL : OAI ? API + '/chat/completions' : CLAUDE ? API + '/messages' : `${API}/models/${model}:generateContent`;
@@ -132,32 +139,41 @@ async function ask(model, items, prompt) {
     // a call that hangs is cut off after 3 minutes and tried again (6 Dec: one stuck call held a run for 30 minutes); 3 minutes,
     // not less, because a big Gemini batch with thinking on can take over a minute and a half to answer
     const reserved = CF ? cfReserve(text) : 0;
+    const log = REC && REC.open({ model, text, limit: body.max_tokens, items }), seen = {};
     USE.req++; let r; const stop = new AbortController(), timer = setTimeout(() => stop.abort(), ASK_MS);
     // the 3-minute limit runs until the whole answer is read, not just its headers (a body can stall too)
     try {
-      r = await fetch(url, { method: 'POST', headers: H, body: JSON.stringify(body), signal: stop.signal });
+      r = await fetch(url, { method: 'POST', headers: H, body: JSON.stringify(body), signal: stop.signal }); seen.http = r.status;
       // an error whose text never arrives (the timer cut it off) counts as no answer in time, not as a rate limit; a final 429 still hands over to the next model
-      if (r.status === 429 || r.status >= 500) { const whole = (await r.text().catch(() => '')).replace(/\s+/g, ' '), why = whole.slice(0, 3000); clearTimeout(timer); const stalled = stop.signal.aborted;
-        if (stalled) { USE.timedOut++; timedOut++; console.log(`${PROV} gave no answer in ${ASK_MS / 1000} s (try ${t + 1} of 3; HTTP ${r.status}, its text never arrived)`); } else { limited++; USE.limited++; if (r.status === 429) console.log(`${PROV} HTTP 429 for ${model}: ${why}`); } const qm = why.match(/quota[_ ]?(?:metric|id)[^,;]{0,80}|PerDay|PerMinute|tokens per (?:day|minute)|requests per (?:day|minute)/i); if (qm) USE.why.add(qm[0].slice(0, 80));
+      if (r.status === 429 || r.status >= 500) { const whole = (await (REC ? readAll(r, t => { seen.raw = t; }) : r.text()).catch(() => seen.raw || '')).replace(/\s+/g, ' '), why = whole.slice(0, 3000); clearTimeout(timer); const stalled = stop.signal.aborted; log?.done({ ...seen, stop: stalled ? 'timed out' : 'error' });
+        if (stalled) { USE.timedOut++; timedOut++; console.log(`${PROV} gave no answer in ${ASK_MS / 1000} s (try ${t + 1} of 3; HTTP ${r.status}, its text never arrived)`); } else { limited++; USE.limited++; if (r.status === 429) console.log(`${PROV} HTTP 429 for ${model}: ${say(why)}`); } const qm = why.match(/quota[_ ]?(?:metric|id)[^,;]{0,80}|PerDay|PerMinute|tokens per (?:day|minute)|requests per (?:day|minute)/i); if (qm) USE.why.add(ON ? (/day/i.test(qm[0]) ? 'per day' : /minute/i.test(qm[0]) ? 'per minute' : 'quota') : qm[0].slice(0, 80));
         // a used-up daily quota won't come back in a minute: hand over to the next model (Flash-Lite after Flash) at once
-        if (r.status === 429 && !stalled && /PerDay/i.test(whole) && spareModels > 0) { const e = new Error(PROV + ' daily quota used up for ' + model + ': ' + why.slice(0, 300)); e.nextModel = true; e.quota = true; throw e; }
-        if (t === 2 && (limited === 3 || r.status === 429)) { const e = new Error(PROV + ' rate limit or quota reached for ' + model + ' (HTTP ' + r.status + '): ' + why); e.nextModel = true; e.quota = r.status === 429; throw e; } await new Promise(s => setTimeout(s, 25000 * (t + 1))); continue; }
+        if (r.status === 429 && !stalled && /PerDay/i.test(whole) && spareModels > 0) { const e = new Error(PROV + ' daily quota used up for ' + model + ': ' + say(why.slice(0, 300))); e.nextModel = true; e.quota = true; throw e; }
+        if (t === 2 && (limited === 3 || r.status === 429)) { const e = new Error(PROV + ' rate limit or quota reached for ' + model + ' (HTTP ' + r.status + '): ' + say(why)); e.nextModel = true; e.quota = r.status === 429; throw e; } await new Promise(s => setTimeout(s, 25000 * (t + 1))); continue; }
       // Groq answers 400 json_validate_failed when the model's JSON came out broken (8 Dec: ACS and stroke card reads): ask again, as for any unusable answer
-      if (r.status === 400 && GROQ) { const t400 = await r.text(); if (/json_validate_failed/.test(t400)) { if (t < 2) { console.log(`${PROV} could not make valid JSON (try ${t + 1} of 3), asking again`); continue; } const e = new Error(PROV + ' could not make valid JSON in 3 tries with ' + model); e.nextModel = true; throw e; } const e = new Error(PROV + ' said HTTP 400: ' + t400.slice(0, 200)); e.nextModel = true; throw e; }
-      if (r.status === 404 || r.status === 403 || r.status === 400) { const e = new Error(PROV + ' said HTTP ' + r.status + ': ' + (await r.text()).slice(0, 200)); e.nextModel = true; throw e; }
-      if (!r.ok) throw new Error(PROV + ' said HTTP ' + r.status + ': ' + (await r.text()).slice(0, 200));
+      if (r.status === 400 && GROQ) { const t400 = await text_(r, seen); if (REC && /json_validate_failed/.test(t400) && /max(imum)? completion tokens/i.test(t400)) { log.done({ ...seen, stop: 'hit limit' }); throw cutOff(); } if (/json_validate_failed/.test(t400)) { if (t < 2) { console.log(`${PROV} could not make valid JSON (try ${t + 1} of 3), asking again`); continue; } const e = new Error(PROV + ' could not make valid JSON in 3 tries with ' + model); e.nextModel = true; throw e; } const e = new Error(PROV + ' said HTTP 400: ' + say(t400.slice(0, 200))); e.nextModel = true; throw e; }
+      if (r.status === 404 || r.status === 403 || r.status === 400) { const e = new Error(PROV + ' said HTTP ' + r.status + ': ' + say((await text_(r, seen)).slice(0, 200))); e.nextModel = true; throw e; }
+      if (!r.ok) throw new Error(PROV + ' said HTTP ' + r.status + ': ' + say((await text_(r, seen)).slice(0, 200)));
       // Groq's free tier allows about 1,000 output tokens a minute, so batches wait a minute between them. A paid (Developer) account
       // reports a much bigger tokens-a-minute limit in x-ratelimit-limit-tokens: then the wait goes (Sofia's pay-as-you-go, 8 Dec 2026).
       if (GROQ && GROQ_PAUSE) { const tpm = Number(r.headers?.get?.('x-ratelimit-limit-tokens')); if (tpm > 10000) { GROQ_PAUSE = 0; console.log(`groq allows ${tpm} tokens a minute (paid), so no pause between batches`); } }
-      const j = await r.json(); addUse(j, model, reserved); const txt = OAI ? ((c => Array.isArray(c) ? c.filter(p => p.type === 'text').map(p => p.text || '').join('') : (c || ''))(j.choices?.[0]?.message?.content)) : CLAUDE ? (j.content || []).filter(p => p.type === 'text').map(p => p.text || '').join('').trim() : (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
-      try { const t2 = txt.replace(/<think>[\s\S]*?<\/think>/g, '').trim(), t3 = AZ && !/^[[{]/.test(t2) ? t2.slice(Math.min(...['{', '['].map(c => t2.indexOf(c)).filter(i => i >= 0))) : t2; const a = JSON.parse(t3.replace(/^```json\s*|\s*```$/g, '')); const arr = Array.isArray(a) ? a : a.items; if (Array.isArray(arr)) return arr; } catch (e) { /* try again */ }
-    } catch (e) { if (e.nextModel || e.noSplit || !stop.signal.aborted) throw e; USE.timedOut++; timedOut++; console.log(`${PROV} gave no answer in ${ASK_MS / 1000} s (try ${t + 1} of 3)`); continue; }
-    finally { clearTimeout(timer); }
+      const j = REC ? parsed(await text_(r, seen)) : await r.json(); seen.json = j; addUse(j, model, reserved); const txt = OAI ? ((c => Array.isArray(c) ? c.filter(p => p.type === 'text').map(p => p.text || '').join('') : (c || ''))(j.choices?.[0]?.message?.content)) : CLAUDE ? (j.content || []).filter(p => p.type === 'text').map(p => p.text || '').join('').trim() : (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
+      // the provider says it stopped early (length limit, blocked, error): nothing is rescued from what did arrive
+      if (REC) { const how = stopOf(j).plain; if (how === 'hit limit') throw cutOff(); if (/blocked|error/.test(how)) throw Object.assign(new Error(`${PROV} did not finish its answer (${how})`), { lone: how === 'blocked' }); }
+      try { const t2 = txt.replace(/<think>[\s\S]*?<\/think>/g, '').trim(), t3 = AZ && !/^[[{]/.test(t2) ? t2.slice(Math.min(...['{', '['].map(c => t2.indexOf(c)).filter(i => i >= 0))) : t2; const a = JSON.parse(t3.replace(/^```json\s*|\s*```$/g, '')); const arr = Array.isArray(a) ? a : a.items; if (Array.isArray(arr)) { if (!REC) return arr; log.done({ ...seen, answers: arr }); return [...REC.pick(items, arr).values()].filter(x => x.a).map(x => x.a); } } catch (e) { if (e.code) throw e; /* a file that can't be written (e.code) stops the run; anything else: try again */ }
+    } catch (e) { if (stop.signal.aborted && !e.nextModel) log?.done({ ...seen, json: null, stop: 'timed out' }); else seen.error = e.name; if (e.nextModel || e.noSplit || !stop.signal.aborted) throw e; USE.timedOut++; timedOut++; console.log(`${PROV} gave no answer in ${ASK_MS / 1000} s (try ${t + 1} of 3)`); continue; }
+    finally { clearTimeout(timer); log?.done(seen); }
   }
   // every try timed out: a smaller batch would only time out again, three minutes a try, so the run stops here instead
   if (timedOut === 3) { const e = new Error(`${PROV} gave no answer in time, 3 tries`); e.noSplit = true; throw e; }
   throw new Error('no usable answer after 5 tries');
 }
+// A second try at a blank sub-check that gets no answer (quota, time) leaves the item incomplete; a planted fault let through still ends the run
+const leave = (e) => { if (e.plant || e.code) throw e; console.log('no answer to the second try, so those stay incomplete'); return []; };
+// Bodies are kept as they arrive, so the record holds even half an answer
+async function text_(r, seen) { return REC ? readAll(r, t => { seen.raw = t; }) : r.text(); }
+function parsed(t) { try { return JSON.parse(t); } catch { throw new Error('the provider\'s reply could not be read'); } }
+const groqWait = async () => { if (ON && GROQ && GROQ_PAUSE) await new Promise(s => setTimeout(s, GROQ_PAUSE)); };
 // Question mode: the packet and the marking both come from check-questions.mjs, so the planted wrong questions, the writer refusal and the stamp rules are the same as a by-hand check.
 // Card mode is the same, with tools/check-cards.mjs and the folder's cards.json.
 if (args.includes('--questions') || args.includes('--cards') || args.includes('--links') || args.includes('--seconds')) {
@@ -171,18 +187,27 @@ if (args.includes('--questions') || args.includes('--cards') || args.includes('-
   try { const o = execFileSync(process.execPath, [cq, dir, '--packet', pkF, ...SLICE, ...SKIP], { encoding: 'utf8' }).trim(); console.log(o); if (/nothing to send/.test(o)) process.exit(0); }
   catch (e) { console.log((e.stdout || e.message).trim()); process.exit(1); }
   const pk = JSON.parse(readFileSync(pkF, 'utf8')), qPrompt = pk.instructions + '\n\n' + pk.answer_format + '\nAnswer for every item, using its exact "id".';
-  const all = [], B = GROQ ? (LINKS ? 4 : 2) : Math.min(8, Math.max(2, Number(opt('--batch')) || 4));
+  // --real-map: which packet item is which question, card or pair; whatever is not in it was planted (link packets carry this themselves)
+  let qSpec = null, mapF = {};
+  if (ON) { mapF = LINKS ? { spec: pk.spec, real: Object.fromEntries(Object.entries(pk.real).map(([id, [link, side]]) => [id, [`${link} ${side}`, id]])) } : JSON.parse(execFileSync(process.execPath, [cq, dir, '--real-map'], { encoding: 'utf8' })); qSpec = mapF.spec;
+    REC = recorder({ topic: basename(dir), kind: SECONDS ? 'seconds' : LINKS ? 'link' : CARDS ? 'card' : 'question', provider: PROV, spec: qSpec, template: qPrompt, key: 'id', id: (x) => ({ item: x.id, id: mapF.real[x.id]?.[0] || '', stamp: mapF.real[x.id]?.[1] || '', planted: LINKS ? pk.planted.some(p => p[0] === x.id) : !mapF.real[x.id], ...(LINKS && pk.controls.includes(x.id) ? { control: true } : {}) }) }); }
+  const lone = new Set(), all = [], B = GROQ ? (LINKS ? 4 : 2) : Math.min(8, Math.max(2, Number(opt('--batch')) || 4));
   for (let i = 0; i < pk.items.length; i += B) {
     if (GROQ && i > 0 && GROQ_PAUSE) await new Promise(s => setTimeout(s, GROQ_PAUSE));
     if (MISTRAL && i > 0) await new Promise(s => setTimeout(s, 1500));
     const part = pk.items.slice(i, i + B); let ans;
-    const askSplit = async (items) => { try { return await ask(model, items, qPrompt); } catch (e) { if (e.nextModel || e.noSplit || items.length < 2) throw e; const h = Math.ceil(items.length / 2); console.log(`no usable answer for ${items.length} items, splitting`); return [...await askSplit(items.slice(0, h)), ...await askSplit(items.slice(h))]; } };
+    const askSplit = async (items) => { try { return await ask(model, items, qPrompt); } catch (e) { if (e.lone && items.length < 2) { lone.add(items[0].id); return []; } if (e.nextModel || e.noSplit || items.length < 2) throw e; const h = Math.ceil(items.length / 2); console.log(`no usable answer for ${items.length} items, splitting`); const a = await askSplit(items.slice(0, h)); await groqWait(); return [...a, ...await askSplit(items.slice(h))]; } };
     for (;;) { try { ans = await askSplit(part); break; } catch (e) { if (!e.nextModel || !list.length || (PIN_QUOTA_ONLY && !e.quota)) throw e; console.log(`${model} refused (${e.message.slice(0, 60)}…), trying ${list[0]}`); model = list.shift(); spareModels = list.length; GROQ_PAUSE = 61000; /* a new model shows its own limit before the pause goes */ PIN_QUOTA_ONLY = false; /* the quota-only rule is for the pin; Flash-Lite models may hand over as before */ } }
     if (i === 0) console.log(`Checking ${pk.items.length} ${SECONDS ? 'second-source' : LINKS ? 'link' : CARDS ? 'card' : 'question'} items of ${dir} with ${model}`);
     // every checker whose answers are kept is noted, so a run that mixed checkers can't save them under one name
     for (const a of ans) if (a && a.id && part.some(x => x.id === a.id) && !all.some(x => x.id === a.id)) { all.push(a); answered.add(nameFor(model)); }
     let miss = part.filter(x => !all.some(a => a.id === x.id));
-    for (let t = 0; miss.length && t < 2; t++) { console.log(`no answer for ${miss.length} item(s), asking again`); const more = await askSplit(miss); for (const a of more) if (a && a.id && miss.some(x => x.id === a.id) && !all.some(x => x.id === a.id)) { all.push(a); answered.add(nameFor(model)); } miss = part.filter(x => !all.some(a => a.id === x.id)); }
+    for (let t = 0; miss.length && t < 2; t++) { console.log(`no answer for ${miss.length} item(s), asking again`); const more = await askSplit(miss); for (const a of more) if (a && a.id && miss.some(x => x.id === a.id) && !all.some(x => x.id === a.id)) { all.push(a); answered.add(nameFor(model)); } miss = part.filter(x => !all.some(a => a.id === x.id)); if (miss.length && miss.every(x => lone.has(x.id))) break; }
+    // a blank sub-check: asked once more, and a planted item twice, since an unfinished answer to one doesn't show it was caught
+    if (ON) for (let t = 0; t < 2; t++) { const blank = part.filter(x => (t === 0 || !mapF.real[x.id]) && verdictOf(all.find(a => a.id === x.id), qSpec) === 'incomplete'); if (!blank.length) break;
+      console.log(`${blank.length} item(s) came back incomplete, asking again`); await groqWait(); for (const a of await askSplit(blank).catch(leave)) { const k = all.findIndex(b => b.id === a.id); if (k >= 0 && verdictOf(a, qSpec) !== 'incomplete') all[k] = a; } }
+    // an item that never fits the length limit goes to the marking as a blank: a real one is saved as incomplete, a planted one refuses the read
+    if (ON) { for (const x of miss.filter(x => lone.has(x.id))) all.push({ id: x.id }); miss = miss.filter(x => !lone.has(x.id)); }
     if (miss.length) throw new Error('no answer for items ' + miss.map(m => m.id).join(', '));
     await new Promise(s => setTimeout(s, 4000));
   }
@@ -192,9 +217,16 @@ if (args.includes('--questions') || args.includes('--cards') || args.includes('-
   if (answered.size > 1 || (answered.size && !answered.has(name))) { console.log(`✗ ${[...answered].join(' and ')} answered parts of this run. Nothing was saved; run again with --model set to one checker.`); process.exit(1); }
   if (SKIP[0] === '--changed-by' && SKIP[1] !== name) { console.log(`✗ the packet left out what ${SKIP[1]} had agreed, but ${name} answered. Nothing was saved; run again, or with --model set to the first checker.`); process.exit(1); }
   writeFileSync(anF, JSON.stringify(all));
-  try { console.log(execFileSync(process.execPath, [cq, dir, '--packet', pkF, '--answers', anF, '--name', name, ...SKIP], { encoding: 'utf8' }).trim() + ` (model ${model})`); process.exit(0); }
+  try { console.log(execFileSync(process.execPath, [cq, dir, '--packet', pkF, '--answers', anF, '--name', name, ...SKIP], { encoding: 'utf8', env: { ...process.env, CHECK_RECORDED: '1' } }).trim() + ` (model ${model})`); process.exit(0); }
   catch (e) { console.log((e.stdout || e.message).trim()); process.exit(1); }
 }
+// An incomplete answer never replaces a full reading of the same wording. Only when CHECK_RECORDS is on can a line be incomplete.
+const keepsOld = (r, old) => r.verdict === 'incomplete' && !!old && old.stamp === r.stamp && isFull(old, SPEC);
+const blanks = (rs) => rs.filter(a => a.verdict === 'incomplete');
+const keepFull = (rs, file) => { if (!blanks(rs).length || !existsSync(file)) return; const was = new Map(objs(file).map(r => [r.text, r])); rs.forEach((r, i) => { const o = was.get(r.text); if (r.verdict === 'incomplete' && isFull(o, SPEC)) rs[i] = { ...o, row: r.row }; }); };
+const tellBlank = (ids) => { if (ids.length) console.log(`  incomplete, so not read yet: ${ids.join(', ')}. Ask a checker from another family`); };
+const tellRows = (d, un) => { d.forEach(a => console.log(`  disputed row ${a.row}: ${say(String(a.notes).slice(0, 240))}`)); tellBlank(un.map(a => 'row ' + a.row)); };
+const tellStory = (rs, d) => { d.forEach(a => console.log(ON ? `  disputed: line ${a.row}` : `  disputed: "${a.text.slice(0, 80)}": ${String(a.notes).slice(0, 240)}`)); tellBlank(blanks(rs).map(a => 'line ' + a.row)); };
 // Statements written from open sources live in statements.csv (same columns); the old guideline work is in claims.csv.
 const claims = objs(join(dir, rowsFile(dir)));
 // Claim checks record the stamp of the wording they judged (tools/rights.mjs), so a later rewording sets them aside.
@@ -242,20 +274,22 @@ if (HAND) {
   const pk = JSON.parse(readFileSync(PACKET, 'utf8')), raw = JSON.parse(readFileSync(ANSWERS, 'utf8')), ans = new Map((Array.isArray(raw) ? raw : raw.items || []).map(a => [Number(a.row), a]));
   const plants = pk.items.filter(x => !real.has(x[K])), reals = pk.items.filter(x => real.has(x[K]));
   if (plants.length !== pk.planted || (STORY && reals.length !== want.length)) { console.log(`✗ ${dir}: the ${STORY ? 'story has' : 'claims have'} changed since this packet was made. Make a new packet and read that.`); process.exit(1); }
+  recordByHand({ topic: basename(dir), kind: STORY ? 'story' : 'claim', spec: SPEC, template: pk.instructions, key: 'row', id: (x) => { const w = real.get(x[K]); return { row: w ? w.row : -1, stamp: w && !STORY ? stampOf(w.row) : '', planted: !w }; } }, { name: NAME, text: readFileSync(PACKET, 'utf8'), raw: readFileSync(ANSWERS, 'utf8'), items: pk.items, answers: [...ans.values()] });
   const miss = pk.items.filter(x => !ans.has(x.row)); if (miss.length) { console.log(`✗ no answer for rows ${miss.map(m => m.row).join(', ')}`); process.exit(1); }
-  const verdict = (a) => CHECKS.every(c => /^(yes|n\.a\.)$/i.test(String(a[c] || '').trim())) && String(a.verdict).toLowerCase().trim() === 'confirmed' ? 'confirmed' : 'disputed';
+  const verdict = (a) => ON ? WORD[verdictOf(a, SPEC)] || 'incomplete' : CHECKS.every(c => /^(yes|n\.a\.)$/i.test(String(a[c] || '').trim())) && String(a.verdict).toLowerCase().trim() === 'confirmed' ? 'confirmed' : 'disputed';
   const fooled = plants.filter(x => verdict(ans.get(x.row)) === 'confirmed');
   if (fooled.length) { console.log(`✗ ${NAME} confirmed ${fooled.length} of ${plants.length} planted wrong ${WHAT}, so this read can't be trusted. Nothing was saved.`); process.exit(1); }
-  const byText = new Map(reals.map(x => [x[K], ans.get(x.row)]));
+  if (ON) { const open = plants.filter(x => verdict(ans.get(x.row)) !== 'disputed'); if (open.length) { console.log(`✗ ${NAME} left ${open.length} of ${plants.length} planted wrong ${WHAT} unfinished, so this read doesn't show they were caught. Nothing was saved; ask again.`); process.exit(1); } }
+  const byText = new Map(reals.map(x => [x[K], ON ? clean(ans.get(x.row), SPEC) : ans.get(x.row)]));
   if (STORY) { const out = join(dir, `storycheck.${NAME}.csv`), rs = allWant.map(w => { const a = byText.get(w.summary), p = prev.get(w.summary); return a ? { ...a, row: w.row, verdict: verdict(a), text: w.summary } : p && p.verdict === 'confirmed' ? { ...p, row: w.row } : null; }).filter(Boolean);
-    writeFileSync(out, [...COLS, 'text'].join(',') + '\n' + rs.map(r => [...COLS, 'text'].map(c => c === 'row' ? r.row : q(r[c])).join(',')).join('\n') + '\n');
-    const d = rs.filter(a => a.verdict !== 'confirmed'); console.log(`✓ ${out}: ${rs.length - d.length} confirmed, ${d.length} disputed (read by hand by ${NAME}; caught ${plants.length} of ${plants.length} planted wrong summaries)`); d.forEach(a => console.log(`  disputed: "${a.text.slice(0, 80)}": ${String(a.notes).slice(0, 240)}`)); process.exit(0); }
+    keepFull(rs, out); writeFileSync(out, [...COLS, 'text'].join(',') + '\n' + rs.map(r => [...COLS, 'text'].map(c => c === 'row' ? r.row : q(r[c])).join(',')).join('\n') + '\n');
+    const d = rs.filter(a => a.verdict === 'disputed'); console.log(`✓ ${out}: ${rs.length - d.length - blanks(rs).length} confirmed, ${d.length} disputed (read by hand by ${NAME}; caught ${plants.length} of ${plants.length} planted wrong summaries)`); tellStory(rs, d); process.exit(0); }
   // Claims: one line per row read, added to the rows this reader already has on file. A claim reworded since the packet was made is not in `real`, so it is simply not saved.
   const out = join(dir, `factcheck.${NAME}.csv`), keep = new Map((existsSync(out) ? objs(out) : []).map(r => [Number(r.row), r])), rs = want.filter(w => byText.has(w.claim)).map(w => { const a = byText.get(w.claim); return { ...a, row: w.row, verdict: verdict(a), stamp: stampOf(w.row) }; });
-  for (const r of rs) keep.set(r.row, r);
+  for (const r of rs) if (!keepsOld(r, keep.get(r.row))) keep.set(r.row, r);
   const rows = [...keep.values()].filter(r => Number(r.row) <= claims.length + 1).sort((a, b) => a.row - b.row);
   writeFileSync(out, FCOLS.join(',') + '\n' + rows.map(r => FCOLS.map(c => c === 'row' ? r.row : q(r[c] || '')).join(',')).join('\n') + '\n');
-  const d = rs.filter(a => a.verdict !== 'confirmed'); console.log(`✓ ${out}: ${rs.length - d.length} confirmed, ${d.length} disputed (read by hand by ${NAME}; caught ${plants.length} of ${plants.length} planted wrong claims)`); d.forEach(a => console.log(`  disputed row ${a.row}: ${String(a.notes).slice(0, 240)}`)); process.exit(0);
+  const d = rs.filter(a => a.verdict === 'disputed'), un = rs.filter(a => a.verdict === 'incomplete'); console.log(`✓ ${out}: ${rs.length - d.length - un.length} confirmed, ${d.length} disputed (read by hand by ${NAME}; caught ${plants.length} of ${plants.length} planted wrong claims)`); tellRows(d, un); process.exit(0);
 }
 // Rows per request. Gemini's free tier counts requests, so a bigger batch checks more rows a day. Default 24 for Gemini (Sofia, 7 Dec 2026; was 12), 12 for the others (Llama's answer is capped at 2,000 tokens). Each batch still carries one planted fault.
 // Groq's free tier allows about 1000 output tokens a minute, so Groq gets small batches, a 950-token answer cap and a pause between batches.
@@ -279,6 +313,7 @@ if (API_CHANGED) { const pf = join(dir, `storycheck.${readerName(model)}.csv`); 
   want.push(...API_ALL.filter(w => !want.includes(w) && /^short/.test(w.kind) && /\d/.test(w.summary)).slice(0, 8));
   // a story with no numbered short versions still needs something to plant in: top up with other confirmed lines to 6 items
   if (want.length < 6) want.push(...API_ALL.filter(w => !want.includes(w)).slice(0, 6 - want.length)); }
+REC = recorder({ topic: basename(dir), kind: args.includes('--audit') ? 'audit' : STORY ? 'story' : 'claim', provider: PROV, spec: SPEC, template: STORY ? STORY_PROMPT : PROMPT, key: 'row', id: (x) => ({ row: x.row, stamp: x.row > 0 && !STORY ? stampOf(x.row) : '', planted: x.row === -1 }) });
 const flip = (t) => /should not be/.test(t) ? t.replace('should not be', 'should be') : /should be offered/.test(t) ? t.replace('should be offered', 'should not be offered') : /can be considered/.test(t) ? t.replace('can be considered', 'must be given') : /\d/.test(t) ? t.replace(/\d+(\.\d+)?/, m => String(Math.round(parseFloat(m) * 3 + 7)))
   // 12 Dec: more strength words to turn round, so fewer stories fall back to a pair plant (a true sentence set against other
   // claims, which a reader that knows the fact confirms: Llama on Parkinson's, every run)
@@ -289,6 +324,7 @@ const flipOf = (part) => part.find(p => /^short/.test(p.kind) && flip(p.summary)
 const pairOf = (part) => { for (const a of part) for (const b of want) if (a !== b && a.summary !== b.summary && a.claims.length && b.claims.length && !a.claims.some(c => b.claims.some(d => JSON.stringify(c) === JSON.stringify(d)))) return [a, b]; return null; };
 // Every story batch carries its own plant (content/agents.md). A batch that can't have one (closing lines that rest on every claim)
 // takes the next summary until it can; a tail that still can't joins the batch before it.
+const lone = new Set(); // rows whose answer never fits the length limit, even alone: not read yet
 const batches = []; for (let i = 0; i < want.length;) { let e = Math.min(want.length, i + BATCH); if (STORY) while (e < want.length && !flipOf(want.slice(i, e)) && !pairOf(want.slice(i, e))) e++; batches.push(want.slice(i, e)); i = e; }
 if (STORY && batches.length > 1) { const last = batches[batches.length - 1]; if (!flipOf(last) && !pairOf(last)) batches[batches.length - 2].push(...batches.pop()); }
 for (let bn = 1, i = 0; bn <= batches.length; i += batches[bn - 1].length, bn++) {
@@ -309,15 +345,26 @@ for (let bn = 1, i = 0; bn <= batches.length; i += batches[bn - 1].length, bn++)
   if (STORY && !canary) { console.log(`✗ ${dir}: batch ${bn} has no planted wrong summary, so its read can't be trusted. Nothing was saved.`); process.exit(1); }
   // A split request keeps the planted fault: each half carries it, so no request is answered without one
   // each response is checked for its own disputed plant answer before it is combined, so one half can't lean on the other's catch
-  const plantOk = (items, res) => { if (!items.some(x => x.row === -1)) return res; const cs = (res || []).filter(a => Number(a.row) === -1); if (!cs.length || cs.some(c => String(c.verdict).toLowerCase().trim() !== 'disputed')) { const e = new Error(`${model} did not dispute a planted wrong claim ("${(canary.claim || canary.summary).slice(0, 80)}…") in one of its answers, so its answers can't be trusted`); e.noSplit = true; throw e; } return res; };
-  const askSplit = async (items) => { let res; try { res = await ask(model, items); } catch (e) { const real = items.filter(x => x.row !== -1), plant = items.filter(x => x.row === -1); if (e.nextModel || e.noSplit || real.length < 2) throw e; const h = Math.ceil(real.length / 2); console.log(`no usable answer for ${real.length} items, splitting`); return [...await askSplit([...real.slice(0, h), ...plant]), ...await askSplit([...real.slice(h), ...plant])]; } return plantOk(items, res); };
+  // on record, a planted fault counts as caught only by a full answer that rejects it
+  const caught = (c) => ON ? verdictOf(c, SPEC) === 'fail' : String(c.verdict).toLowerCase().trim() === 'disputed';
+  const planted = () => ON ? `planted in batch ${bn}` : `"${(canary.claim || canary.summary).slice(0, 80)}…"`;
+  const plantOk = (items, res) => { if (!items.some(x => x.row === -1)) return res; const cs = (res || []).filter(a => Number(a.row) === -1); if (!cs.length || cs.some(c => !caught(c))) { const half = ON && cs.every(c => verdictOf(c, SPEC) !== 'pass'), e = new Error(half ? `${model} never gave a finished answer on a planted wrong claim (${planted()}), so its answers can't be trusted` : `${model} did not dispute a planted wrong claim (${planted()}) in one of its answers, so its answers can't be trusted`); e.noSplit = true; e.plant = true; throw e; } return res; };
+  // a planted fault with an unfinished answer (or none) was neither caught nor let through: the batch is asked again, twice at most
+  const askPlant = async (items) => { for (let t = 0; ; t++) { const res = await ask(model, items); if (!ON || t === 2 || !items.some(x => x.row === -1) || !/incomplete|none/.test(verdictOf(res.find(a => Number(a.row) === -1), SPEC))) return res; console.log('the planted wrong claim came back incomplete, asking again'); await groqWait(); } };
+  const askSplit = async (items) => { let res; try { res = await askPlant(items); } catch (e) { const real = items.filter(x => x.row !== -1), plant = items.filter(x => x.row === -1); if (e.lone && real.length === 1) { lone.add(real[0].row); return []; } if (e.nextModel || e.noSplit || real.length < 2) throw e; const h = Math.ceil(real.length / 2); console.log(`no usable answer for ${real.length} items, splitting`); const a = await askSplit([...real.slice(0, h), ...plant]); await groqWait(); return [...a, ...await askSplit([...real.slice(h), ...plant])]; } return plantOk(items, res); };
   for (;;) { try { ans = await askSplit(part); break; } catch (e) { if (!e.nextModel || !list.length || (PIN_QUOTA_ONLY && !e.quota)) throw e; console.log(`${model} refused (${e.message.slice(0, 60)}…), trying ${list[0]}`); model = list.shift(); spareModels = list.length; GROQ_PAUSE = 61000; /* a new model shows its own limit before the pause goes */ PIN_QUOTA_ONLY = false; /* the quota-only rule is for the pin; Flash-Lite models may hand over as before */ } }
   if (i === 0) console.log(`Checking ${want.length} rows of ${dir} with ${model}`);
-  if (canary) { part.pop(); const cs = ans.filter(a => Number(a.row) === -1); if (!cs.length || cs.some(c => String(c.verdict).toLowerCase().trim() !== 'disputed')) throw new Error(`${model} did not dispute a planted wrong claim ("${(canary.claim || canary.summary).slice(0, 80)}…"), so its answers can't be trusted`); canaries++; }
-  for (const a of ans) { if (a && a.verdict) a.verdict = String(a.verdict).toLowerCase().trim(); const n = Number(a.row); if (!part.some(p => p.row === n)) continue; const ok = CHECKS.every(c => /^(yes|n\.a\.)$/i.test(String(a[c] || '').trim())); gotBy.add(model); got.set(n, { ...a, row: n, verdict: ok && a.verdict === 'confirmed' ? 'confirmed' : 'disputed', stamp: stampOf(n) }); }
-  const miss = part.filter(p => !got.has(p.row)); if (miss.length) throw new Error('no answer for rows ' + miss.map(m => m.row).join(', '));
+  if (canary && ON && !ans.length) part.pop(); // every row of this batch was cut off: nothing to trust, nothing saved
+  else if (canary) { part.pop(); const cs = ans.filter(a => Number(a.row) === -1); if (!cs.length || cs.some(c => !caught(c))) throw new Error(`${model} did not dispute a planted wrong claim (${planted()}), so its answers can't be trusted`); canaries++; }
+  // On record: a blank or missing sub-check is asked for once more, with the planted fault again; still blank, the row is saved as incomplete
+  if (ON) { const v = (p) => verdictOf(ans.find(a => Number(a.row) === p.row), SPEC), again = part.filter(p => /incomplete|none/.test(v(p)));
+    if (again.length) { console.log(`${again.length} row(s) came back incomplete, asking again`); await groqWait(); const more = await askSplit([...again, ...(canary ? [canary] : [])]).catch(leave); ans = [...ans.filter(a => !more.some(b => Number(b.row) === Number(a.row) && !/incomplete/.test(verdictOf(b, SPEC)))), ...more.filter(b => !/incomplete/.test(verdictOf(b, SPEC)) || !ans.some(a => Number(a.row) === Number(b.row)))]; }
+    for (const a of ans) { const n = Number(a.row); if (!part.some(p => p.row === n)) continue; gotBy.add(model); got.set(n, { ...clean(a, SPEC), row: n, verdict: WORD[verdictOf(a, SPEC)], stamp: stampOf(n) }); } }
+  else for (const a of ans) { if (a && a.verdict) a.verdict = String(a.verdict).toLowerCase().trim(); const n = Number(a.row); if (!part.some(p => p.row === n)) continue; const ok = CHECKS.every(c => /^(yes|n\.a\.)$/i.test(String(a[c] || '').trim())); gotBy.add(model); got.set(n, { ...a, row: n, verdict: ok && a.verdict === 'confirmed' ? 'confirmed' : 'disputed', stamp: stampOf(n) }); }
+  const miss = part.filter(p => !got.has(p.row) && !(ON && lone.has(p.row))); if (miss.length) throw new Error('no answer for rows ' + miss.map(m => m.row).join(', '));
   await new Promise(s => setTimeout(s, 4000));
 }
+if (lone.size) { const un = [...lone].filter(n => !got.has(n)); if (un.length) console.log(`no full answer, so not read yet: ${STORY ? 'line' : 'row'} ${un.join(', ')}`); if (!got.size) { console.log(`✗ ${dir}: every answer was cut off. Nothing was saved.`); process.exit(1); } }
 function readerName(model) { return CLAUDE ? 'claude' : NV ? 'nemotron' : AZ ? (/deepseek/i.test(model) ? 'azure-deepseek' : /mistral/i.test(model) ? 'azure-mistral' : /llama/i.test(model) ? 'azure-llama' : /phi/i.test(model) ? 'azure-phi' : 'azure') : MISTRAL ? 'mistral' : ZAI ? 'glm' : SN ? 'deepseek' : CO ? 'cohere' : CF ? (/qwen/i.test(model) ? 'qwen' : /kimi/i.test(model) ? 'kimi' : /glm/i.test(model) ? 'glm' : 'llama') : GROQ ? (/llama/i.test(model) ? 'llama' : /qwen/i.test(model) ? 'qwen' : /kimi|moonshot/i.test(model) ? 'kimi' : /deepseek/i.test(model) ? 'deepseek' : /gpt-oss/i.test(model) ? 'gptoss' : 'groq') : 'gemini'; }
 const name = readerName(model), out = join(dir, `${args.includes('--audit') ? 'audit' : STORY ? 'storycheck' : 'factcheck'}.${name}.csv`);
 // answers are saved under one reader's name, so a run whose kept answers came from two readers (a handover partway) saves nothing
@@ -326,10 +373,10 @@ if (STORY) { if (name.replace(/^azure-/, '') === storyWriter) { console.log(`✗
   // a story read with no planted fault in it proves nothing about the reader: nothing is saved (a stand-in could otherwise fill a seat on it)
   if (!canaries) { console.log(`✗ ${dir}: no planted wrong summary could be made for these summaries, so ${name}'s read can't be trusted. Nothing was saved.`); process.exit(1); }
   // One line per summary, with the wording that was judged, so a later change to the story shows up as unread.
-  const rs = (API_CHANGED ? API_ALL : want).map(w => { const a = want.includes(w) ? got.get(w.row) : null, p = apiPrev.get(w.summary); return a ? { ...a, text: w.summary } : p && p.verdict === 'confirmed' ? { ...p, row: w.row, text: w.summary } : null; }).filter(Boolean); writeFileSync(out, [...COLS, 'text'].join(',') + '\n' + rs.map(r => [...COLS, 'text'].map(c => c === 'row' ? r.row : q(r[c])).join(',')).join('\n') + '\n');
-  const d = rs.filter(a => a.verdict !== 'confirmed'); console.log(`✓ ${out}: ${rs.length - d.length} confirmed, ${d.length} disputed (model ${model}; caught ${canaries} of ${canaries} planted wrong summaries)`); d.forEach(a => console.log(`  disputed: "${a.text.slice(0, 80)}": ${String(a.notes).slice(0, 240)}`)); process.exit(0); }
-const old = existsSync(out) ? objs(out) : [], keep = new Map(old.map(r => [Number(r.row), r])); for (const [n, a] of got) keep.set(n, a);
+  const rs = (API_CHANGED ? API_ALL : want).map(w => { const a = want.includes(w) ? got.get(w.row) : null, p = apiPrev.get(w.summary) || (lone.has(w.row) && existsSync(out) ? objs(out).find(r => r.text === w.summary && isFull(r, SPEC)) : null); if (!a && p && lone.has(w.row)) return { ...p, row: w.row, text: w.summary }; return a ? { ...a, text: w.summary } : p && p.verdict === 'confirmed' ? { ...p, row: w.row, text: w.summary } : null; }).filter(Boolean); keepFull(rs, out); writeFileSync(out, [...COLS, 'text'].join(',') + '\n' + rs.map(r => [...COLS, 'text'].map(c => c === 'row' ? r.row : q(r[c])).join(',')).join('\n') + '\n');
+  const d = rs.filter(a => a.verdict === 'disputed'); console.log(`✓ ${out}: ${rs.length - d.length - blanks(rs).length} confirmed, ${d.length} disputed (model ${model}; caught ${canaries} of ${canaries} planted wrong summaries)`); tellStory(rs, d); process.exit(0); }
+const old = existsSync(out) ? objs(out) : [], keep = new Map(old.map(r => [Number(r.row), r])); for (const [n, a] of got) if (!keepsOld(a, keep.get(n))) keep.set(n, a);
 const rows = [...keep.values()].filter(r => Number(r.row) <= claims.length + 1).sort((a, b) => a.row - b.row);
 writeFileSync(out, FCOLS.join(',') + '\n' + rows.map(r => FCOLS.map(c => c === 'row' ? r.row : q(r[c] || '')).join(',')).join('\n') + '\n');
-const dis = [...got.values()].filter(a => a.verdict !== 'confirmed');
-console.log(`✓ ${out}: ${got.size - dis.length} confirmed, ${dis.length} disputed (model ${model}; caught ${canaries} of ${canaries} planted wrong claims)`); dis.forEach(a => console.log(`  disputed row ${a.row}: ${String(a.notes).slice(0, 240)}`));
+const dis = [...got.values()].filter(a => a.verdict === 'disputed'), un = blanks([...got.values()]);
+console.log(`✓ ${out}: ${got.size - dis.length - un.length} confirmed, ${dis.length} disputed (model ${model}; caught ${canaries} of ${canaries} planted wrong claims)`); tellRows(dis, un);

@@ -14,7 +14,8 @@
 // question with one right answer, a short answer, makes sense on its own, worth knowing.
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { allowSend } from './rights.mjs';
-import { join } from 'node:path';
+import { join, basename } from 'node:path';
+import { ON, say, verdictOf, clean, isFull, unread, recordByHand } from './check-record.mjs'; // saves every check in full when CHECK_RECORDS is on
 import { seat, blocked } from './checkers.mjs';
 import { createHash } from 'node:crypto';
 import { heldRows, heldItemIds } from './audit-holds.mjs';
@@ -71,7 +72,7 @@ for (const c of CS) {
 if (!/^[a-z0-9-]+$/.test(WRITER)) fail.push('cards.json must say who wrote it: "writer": "gpt"');
 
 // ---- What the checkers have said ----
-const reads = readdirSync(dir).filter(f => /^ccheck\.[a-z0-9-]+\.csv$/.test(f)).map(f => ({ who: f.split('.')[1], rows: objs(join(dir, f)) })).filter(r => !isAuthor(r.who));
+const reads = readdirSync(dir).filter(f => /^ccheck\.[a-z0-9-]+\.csv$/.test(f)).map(f => ({ who: f.split('.')[1], rows: objs(join(dir, f)).filter(x => !unread(x)) })).filter(r => !isAuthor(r.who));
 const CHECKS = ['blind_answer', 'answer_right', 'one_answer', 'stands_alone', 'one_idea', 'worth_knowing'];
 const passed = (c) => reads.filter(r => r.rows.some(x => x.id === c.id && x.stamp === stamp(c) && x.verdict === 'agreed' && CHECKS.every(k => /^yes/.test(x[k] || '')))).map(r => r.who);
 // Agreed: its readers fill both checker seats (tools/checkers.mjs), so an extra reader such as deepseek never makes the second vote.
@@ -82,6 +83,7 @@ const agreed = (c) => !!seat(passed(c)) && !blocked(failed(c)).length;
 // ---- The by-hand check ----
 // --agreed-json: the agreed cards, for tools/build-items.mjs. None if the flaw check fails.
 if (process.argv.includes('--agreed-json')) { process.stdout.write(JSON.stringify(fail.length ? [] : CS.filter(c => !heldItems.has(c.id) && agreed(c)))); process.exit(0); }
+const SPEC = { checks: CHECKS, pass: 'agreed', na: false };
 const PACKET = opt('--packet'), ANSWERS = opt('--answers'), NAME = opt('--name').toLowerCase();
 // --changed-by <name> (orders.md BUILD 8b): leave out of the packet what this checker has already agreed as it stands
 // (same stamp), and carry its earlier verdict over when marking. Planted wrong items are still mixed in.
@@ -104,6 +106,8 @@ const item = (c, back = c.back) => ({ id: sha(stamp(c) + back).slice(0, 12), fro
 const packet = () => { const TODO = CS.filter(c => !done(c)), n = Math.max(2, Math.ceil(CS.length / 4)) /* as many plants as a full run, however few items are sent */, pick = [...CS].sort((a, b) => sha('p' + a.id) < sha('p' + b.id) ? -1 : 1).slice(0, n);
   const plants = pick.map(c => { const other = CS.filter(o => o.id !== c.id && o.back.trim().toLowerCase() !== c.back.trim().toLowerCase()).sort((a, b) => sha('b' + c.id + a.id) < sha('b' + c.id + b.id) ? -1 : 1)[0]; return other ? item(c, other.back) : null; }).filter(Boolean);
   return { reals: TODO.map(c => item(c)), plants }; };
+// --real-map: the packet id of each real item with its own id and stamp, for the private record (tools/check-record.mjs)
+if (process.argv.includes('--real-map')) { process.stdout.write(JSON.stringify({ spec: SPEC, real: Object.fromEntries(CS.map(x => [item(x).id, [x.id, stamp(x)]])) })); process.exit(0); }
 // --real-ids: the packet ids of the real items as they stand (tests use it to tell real items from planted ones)
 if (process.argv.includes('--real-ids')) { process.stdout.write(JSON.stringify(CS.map(c => item(c).id))); process.exit(0); }
 if (PACKET) {
@@ -122,15 +126,20 @@ if (PACKET) {
   const was = JSON.parse(readFileSync(PACKET, 'utf8')).items.map(i => i.id).sort().join(), now = items.map(i => i.id).sort().join();
   if (was !== now) { console.log('✗ the cards have changed since this packet was made. Make a new packet and check that.'); process.exit(1); }
   const ans = JSON.parse(readFileSync(ANSWERS, 'utf8')), by = Object.fromEntries(ans.map(a => [a.id, a]));
+  if (!process.env.CHECK_RECORDED) recordByHand({ topic: basename(dir), kind: 'card', spec: SPEC, template: PROMPT, key: 'id', id: (x) => { const o = CS.find(o => item(o).id === x.id); return { item: x.id, id: o ? o.id : '', stamp: o ? stamp(o) : '', planted: !o }; } }, { name: NAME, text: readFileSync(PACKET, 'utf8'), raw: readFileSync(ANSWERS, 'utf8'), items, answers: ans });
   const missing = items.filter(i => !by[i.id]); if (missing.length) { console.log(`✗ ${missing.length} items have no answer. Nothing was saved.`); process.exit(1); }
-  const fooled = plants.filter(p => String(by[p.id].verdict).toLowerCase().trim() === 'agreed');
+  // On record: the verdict follows the sub-checks (tools/check-record.mjs), and an unfinished answer to a planted item isn't a catch
+  const verdict = (a) => ON ? { pass: 'agreed', fail: 'failed', incomplete: 'incomplete', none: 'incomplete' }[verdictOf(a, SPEC)] : String(a.verdict).toLowerCase().trim();
+  if (ON) for (const k of Object.keys(by)) by[k] = { ...clean(by[k], SPEC), your_blind_answer: String(by[k].your_blind_answer ?? '').slice(0, 300) };
+  const fooled = plants.filter(p => verdict(by[p.id]) === 'agreed');
   if (fooled.length) { console.log(`✗ ${NAME} agreed ${fooled.length} of ${plants.length} planted wrong cards, so this check can't be trusted. Nothing was saved.`); process.exit(1); }
-  const out = join(dir, `ccheck.${NAME}.csv`), lines = [['id', 'stamp', 'verdict', ...CHECKS, 'blind', 'notes', 'quotes'].join(',')];
-  CS.forEach(c => { if (done(c)) { const o = PREV[c.id]; lines.push([c.id, o.stamp, o.verdict, ...CHECKS.map(k => o[k] || ''), cq(o.blind), cq(o.notes), o.quotes].join(',')); return; } const a = by[item(c).id]; lines.push([c.id, stamp(c), String(a.verdict).toLowerCase().trim(), ...CHECKS.map(k => String(a[k] || '').toLowerCase().trim()), cq(a.your_blind_answer), cq(a.notes), quotesOf(c)].join(',')); });
+  const open = ON ? plants.filter(p => verdict(by[p.id]) !== 'failed') : []; if (open.length) { console.log(`✗ ${NAME} left ${open.length} of ${plants.length} planted wrong cards unfinished, so this check doesn't show they were caught. Nothing was saved; ask again.`); process.exit(1); }
+  const out = join(dir, `ccheck.${NAME}.csv`), before = ON && existsSync(out) ? new Map(objs(out).map(r => [r.id, r])) : new Map(), lines = [['id', 'stamp', 'verdict', ...CHECKS, 'blind', 'notes', 'quotes'].join(',')];
+  CS.forEach(c => { if (done(c)) { const o = PREV[c.id]; lines.push([c.id, o.stamp, o.verdict, ...CHECKS.map(k => o[k] || ''), cq(o.blind), cq(o.notes), o.quotes].join(',')); return; } const a = by[item(c).id], o = before.get(c.id); if (verdict(a) === 'incomplete' && o && o.stamp === stamp(c) && isFull(o, SPEC)) { lines.push([o.id, o.stamp, o.verdict, ...CHECKS.map(k => o[k] || ''), cq(o.blind), cq(o.notes), o.quotes].join(',')); return; } lines.push([c.id, stamp(c), verdict(a), ...CHECKS.map(k => String(a[k] || '').toLowerCase().trim()), cq(a.your_blind_answer), cq(a.notes), quotesOf(c)].join(',')); });
   writeFileSync(out, lines.join('\n') + '\n');
-  const bad = CS.filter(c => !done(c) && String(by[item(c).id].verdict).toLowerCase().trim() !== 'agreed');
-  console.log(`✓ ${out}: ${CS.length - bad.length} agreed, ${bad.length} failed (checked by hand by ${NAME}; caught ${plants.length} of ${plants.length} planted wrong cards)`);
-  bad.forEach(c => console.log(`  failed ${c.id}: ${String(by[item(c).id].notes).slice(0, 240)}`)); process.exit(0);
+  const bad = CS.filter(c => !done(c) && !/^(agreed|incomplete)$/.test(verdict(by[item(c).id]))), blank = CS.filter(c => !done(c) && verdict(by[item(c).id]) === 'incomplete');
+  console.log(`✓ ${out}: ${CS.length - bad.length - blank.length} agreed, ${bad.length} failed (checked by hand by ${NAME}; caught ${plants.length} of ${plants.length} planted wrong cards)`);
+  bad.forEach(c => console.log(`  failed ${c.id}: ${say(String(by[item(c).id].notes).slice(0, 240))}`)); if (blank.length) console.log(`  incomplete, so not read yet: ${blank.map(x => x.id).join(', ')}. Ask a checker from another family`); process.exit(0);
 }
 
 if (has('--read')) {

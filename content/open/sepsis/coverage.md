@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 55. Checked by at least one checker: 51. **Agreed by two: 37.**
-- Checklist items: 26. **With an agreed statement: 12.** Partly: 4. Written but not agreed: 6. Nothing found in the sources: 4.
+- Statements written: 56. Checked by at least one checker: 51. **Agreed by two: 37.**
+- Checklist items: 27. **With an agreed statement: 12.** Partly: 4. Written but not agreed: 7. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -11,6 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc10179263 | 32 | 26 |
 | pmc11348270 | 4 | 1 |
 | pmc10380792 | 1 | 0 |
+| pmc13361782 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -40,3 +41,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 24 | Elsewhere in the world | Global burden and mortality | written, not agreed | 21 |
 | 25 | Elsewhere in the world | Regional variation | written, not agreed | 19 |
 | 26 | Must know | What the team does in the first hour | written, not agreed | 56 |
+| 27 | Audit | What makes it septic shock | written, not agreed | 57 |

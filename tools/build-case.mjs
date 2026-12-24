@@ -8,6 +8,7 @@
 // Usage: node tools/build-case.mjs [content/open/cases/<id> ...]   (default: every case folder)
 //        --check: change nothing; exit 1 if app/assets/cases.js is out of date (a card still being checked is listed, not an error)
 //        --items <file>: write the lines to read ({writer, items}) for one folder, even before it is agreed
+import { unread } from './check-record.mjs'; // an "incomplete" verdict is no reading yet
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { seat, blocked } from './checkers.mjs';
@@ -61,7 +62,7 @@ export function build(dir) {
   out.real = { text: re.text, q: (re.rows || []).map(quote) };
   out.learn = cd.learn || [];
   // Who has read the card's lines, as they stand now (storycheck.<reader>.csv from ai-factcheck --story).
-  const readers = readdirSync(dir).filter(f => /^storycheck\.[a-z0-9-]+\.csv$/.test(f)).map(f => ({ name: f.split('.')[1], by: new Map(objs(join(dir, f)).map(r => [r.text, r])) }));
+  const readers = readdirSync(dir).filter(f => /^storycheck\.[a-z0-9-]+\.csv$/.test(f)).map(f => ({ name: f.split('.')[1], by: new Map(objs(join(dir, f)).filter(r => !unread(r)).map(r => [r.text, r])) }));
   const conf = [], dis = [];
   for (const { name, by } of readers) { if (name === cd.writer) { E(`storycheck.${name}.csv: the writer of a card can't be its checker`); continue; }
     const bad = items.filter(x => by.has(x.summary) && by.get(x.summary).verdict !== 'confirmed');

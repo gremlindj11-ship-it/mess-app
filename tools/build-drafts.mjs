@@ -8,6 +8,7 @@
 //   - any point resting on a statement that is held for its figure, or that a checker disputed;
 //   - any whole story a checker has disputed a line of, until it is fixed and read again;
 //   - questions, cards, tables and links: they wait for their checks.
+import { unread } from './check-record.mjs'; // an "incomplete" verdict is no reading yet
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import vm from 'node:vm';
@@ -41,7 +42,7 @@ export function draftOf(dir, live = LIVE) {
   const checks = readdirSync(new URL(base, ROOT)).filter(f => /^storycheck\..+\.csv$/.test(f));
   const texts = new Set([st.idea, ...(st.remember || []), ...st.steps.flatMap(s => [s.bridge, ...s.pts.map(p => p.short)])]);
   // a verdict counts only against the wording it read
-  if (checks.some(f => load(base + f).some(v => v.verdict && v.verdict !== 'confirmed' && texts.has(v.text)))) return { topic: st.topic, off: 'a checker disputed a line' };
+  if (checks.some(f => load(base + f).some(v => v.verdict && !unread(v) && v.verdict !== 'confirmed' && texts.has(v.text)))) return { topic: st.topic, off: 'a checker disputed a line' };
   const claims = load(base + 'statements.csv'), rows = (n) => claims[n - 2];
   const bad = new Set([...load(base + 'numbers.csv').filter(r => r.result === 'held').map(r => +r.row), ...load(base + 'consensus.csv').filter(r => ['held', 'unresolved', 'disputed'].includes(r.status)).map(r => +r.row), ...heldRows(base)]);
   const files = new Map(), src = (c) => { if (!files.has(c.source_id)) files.set(c.source_id, JSON.parse(read(`content/open-sources/${c.source_id}.json`))); return files.get(c.source_id); };

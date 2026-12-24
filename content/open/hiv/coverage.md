@@ -2,13 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 26. Checked by at least one checker: 24. **Agreed by two: 19.**
-- Checklist items: 9. **With an agreed statement: 8.** Partly: 0. Written but not agreed: 1. Nothing found in the sources: 0.
+- Statements written: 28. Checked by at least one checker: 24. **Agreed by two: 19.**
+- Checklist items: 10. **With an agreed statement: 8.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-hiv-and-aids | 25 | 19 |
 | pmc8344968 | 1 | 0 |
+| pmc11209220 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -21,3 +22,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Management | Antiretrovirals and undetectable viral load | agreed | 22, 23 |
 | 8 | Living with HIV | Outlook counselling and telling partners | agreed | 24, 25 |
 | 9 | Must know | Breastfeeding with HIV | written, not agreed | 27 |
+| 10 | Audit | Early HIV illness | written, not agreed | 28, 29 |

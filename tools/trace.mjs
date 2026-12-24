@@ -12,6 +12,7 @@
 // as labels: they are not facts a reader checked, and the report counts them so a fact can't hide there unnoticed.
 //   node tools/trace.mjs            check and write content/open/trace.csv (exit 1 if any line is untraced)
 //   node tools/trace.mjs --check    also fail when trace.csv is out of date
+import { unread } from './check-record.mjs'; // an "incomplete" verdict is no reading yet
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
@@ -38,7 +39,7 @@ export function trace({ stories = load('app/assets/stories.js', 'STORIES'), evid
     // reads: text as judged → readers who confirmed it, readers who disputed it
     const conf = new Map(), disp = new Map();
     for (const f of readdirSync(D)) { const m = /^storycheck\.([a-z0-9-]+)\.csv$/.exec(f); if (!m) continue;
-      for (const r of objs(readFileSync(join(D, f), 'utf8'))) { const t = norm(r.text), to = r.verdict === 'confirmed' ? conf : disp; to.set(t, [...(to.get(t) || []), m[1]]); } }
+      for (const r of objs(readFileSync(join(D, f), 'utf8')).filter(r => !unread(r))) { const t = norm(r.text), to = r.verdict === 'confirmed' ? conf : disp; to.set(t, [...(to.get(t) || []), m[1]]); } }
     const add = (path, text, kind, extra = {}) => lines.push({ id: id12([topic, path, text].join('\u001f')), topic, folder: dir, path, kind, text, ...extra });
     const agreed = (path, text) => { const e = ev.get(norm(text).toLowerCase()), r = rowOf(text);
       if (!e) { bad.push(`${topic} ${path}: "${text.slice(0, 90)}" is given word for word but is not an agreed row of ${topic}`); return; }

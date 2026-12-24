@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 30. **Agreed by two: 21.**
-- Checklist items: 28. **With an agreed statement: 10.** Partly: 11. Written but not agreed: 6. Nothing found in the sources: 1.
+- Statements written: 38. Checked by at least one checker: 30. **Agreed by two: 21.**
+- Checklist items: 30. **With an agreed statement: 10.** Partly: 11. Written but not agreed: 8. Nothing found in the sources: 1.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -18,6 +18,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc13588522 | 1 | 0 |
 | pmc9491413 | 4 | 0 |
 | mhra-valproate-two-specialists | 2 | 0 |
+| pmc8836209 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -49,3 +50,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 26 | Elsewhere in the world | Neurocysticercosis presentation | nothing found |  |
 | 27 | Must know | Status epilepticus: when to treat and with what | written, not agreed | 32, 33, 34, 35 |
 | 28 | Must know | The current UK rules on valproate for people under 55 | written, not agreed | 36, 37 |
+| 29 | Audit | Valproate and birth defects | written, not agreed | 38 |
+| 30 | Audit | Folic acid before pregnancy | written, not agreed | 39 |

@@ -26,6 +26,7 @@ export function parse(log, run, date) {
     let m, plants = '', missed = '', result = '';
     if ((m = /caught (\d+) of (\d+) planted/.exec(body))) { plants = m[2]; missed = String(m[2] - m[1]); result = 'passed'; }
     else if ((m = /(?:accepted|agreed|confirmed) (\d+) of (\d+) planted/.exec(body))) { plants = m[2]; missed = m[1]; result = 'thrown out'; }
+    else if (/Error: .*never gave a finished answer on a planted/.test(body)) result = 'failed (other)'; // unfinished, so neither caught nor let through
     else if (/did not dispute a planted/.test(body)) { plants = '1'; missed = '1'; result = 'thrown out'; }
     else if (/quota|HTTP 429|rate limit|spend alert|blocked API access/i.test(body)) result = 'no answer (quota)';
     else if (/✗|Error/.test(body)) result = 'failed (other)';

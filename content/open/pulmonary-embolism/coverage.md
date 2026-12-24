@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 66. Checked by at least one checker: 64. **Agreed by two: 42.**
-- Checklist items: 40. **With an agreed statement: 14.** Partly: 14. Written but not agreed: 4. Nothing found in the sources: 8.
+- Statements written: 69. Checked by at least one checker: 64. **Agreed by two: 42.**
+- Checklist items: 43. **With an agreed statement: 14.** Partly: 14. Written but not agreed: 7. Nothing found in the sources: 8.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -13,6 +13,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc9964264 | 12 | 6 |
 | pmc6375098 | 10 | 3 |
 | pmc13190918 | 2 | 0 |
+| pmc12841358 | 1 | 0 |
+| pmc13081045 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -56,3 +58,6 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 38 | Why | Why anticoagulants do not dissolve the clot but stop it growing | partly | 44 |
 | 39 | Elsewhere in the world | Clots and their diagnosis where scanning and blood tests are scarce | nothing found |  |
 | 40 | Must know | Who should not have thrombolysis | written, not agreed | 66, 67 |
+| 41 | Audit | What a normal D-dimer means | written, not agreed | 68 |
+| 42 | Audit | Signs on examination | written, not agreed | 69 |
+| 43 | Audit | Anticoagulants | written, not agreed | 70 |

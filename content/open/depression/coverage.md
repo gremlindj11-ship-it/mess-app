@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 14. **Agreed by two: 11.**
-- Checklist items: 23. **With an agreed statement: 8.** Partly: 4. Written but not agreed: 5. Nothing found in the sources: 6.
+- Statements written: 39. Checked by at least one checker: 14. **Agreed by two: 11.**
+- Checklist items: 23. **With an agreed statement: 8.** Partly: 4. Written but not agreed: 6. Nothing found in the sources: 5.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -15,6 +15,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc12028769 | 3 | 0 |
 | pmc13186301 | 5 | 0 |
 | pmc8036742 | 2 | 0 |
+| pmc11210496 | 2 | 0 |
+| pmc7815511 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -23,7 +25,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 3 | Presentation | Psychological symptoms | partly | 4 |
 | 4 | Presentation | Physical symptoms | agreed | 5 |
 | 5 | Presentation | Social and functional symptoms | agreed | 6 |
-| 6 | Assessment | Duration and severity | agreed | 7 |
+| 6 | Assessment | Duration and severity | agreed | 7, 39 |
 | 7 | Assessment | Urgent safety assessment | nothing found |  |
 | 8 | Investigations | Excluding physical causes | nothing found |  |
 | 9 | Management | Support and self-help | written, not agreed | 11 |
@@ -31,8 +33,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 11 | Management | Medication | written, not agreed | 13, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31 |
 | 12 | Management | Specialist care | partly | 14, 31, 32, 33, 34, 35 |
 | 13 | Monitoring | Follow-up | written, not agreed | 11, 17, 19, 21, 29, 30 |
-| 14 | Prevention | Relapse prevention | nothing found |  |
-| 15 | Confused with | Bipolar disorder | agreed | 8 |
+| 14 | Prevention | Relapse prevention | written, not agreed | 40 |
+| 15 | Confused with | Bipolar disorder | agreed | 8, 38 |
 | 16 | Confused with | Bereavement | agreed | 9 |
 | 17 | Often missed | Depression with physical complaints | agreed | 5 |
 | 18 | Often missed | Depression after childbirth | agreed | 10 |

@@ -72,6 +72,10 @@ try {
   { const itemsFile = join(tmp, 'items.json'), rb = (change) => { const s = good(); change(s); return run(s, ['--draft', '--items', itemsFile]).stdout; };
     if (rb(() => {}).includes('only repeats')) throw new Error('a good linking line was called a repeat');
     if (!rb(s => { s.steps[2].bridge = 'For people with a score of 1, drug A can be considered.'; }).includes('the linking line only repeats row 4')) throw new Error('a linking line that repeats a point was not pointed out');
+    { const left = JSON.parse(require('node:fs').readFileSync(itemsFile, 'utf8')).items.filter(x => /linking line/.test(x.kind)), made = new Function(require('node:fs').readFileSync(out, 'utf8') + '; return STORIES')()['Test topic'].steps;
+      if (left.length !== 1 || made[2].bridge || !made[1].bridge) throw new Error('a linking line that repeats a point reached the page or the readers, or a good one did not'); }
+    if (/no "bridge"/.test(rb(s => { delete s.steps[2].bridge; }))) throw new Error('a step could not leave its linking line out');
+    rb(() => {});
     const link = JSON.parse(require('node:fs').readFileSync(itemsFile, 'utf8')).items.filter(x => /linking line/.test(x.kind))[1];
     if (link.claims.length !== 3 || !link.claims.some(c => /solely for prevention/.test(c.claim))) throw new Error('the readers of a linking line do not see the step before: ' + JSON.stringify(link));
     const predict = { q: 'Who should be offered drug A?', opts: ['A score of 2 or above', 'A score of 1'], a: 0, step: 0, rows: [2] }, explain = { q: 'Why?', check: ['A score of 2 or above', 'Bleeding risk'], rows: [2] };

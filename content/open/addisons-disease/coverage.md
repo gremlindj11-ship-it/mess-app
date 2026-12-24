@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 38. Checked by at least one checker: 20. **Agreed by two: 20.**
-- Checklist items: 13. **With an agreed statement: 9.** Partly: 0. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 39. Checked by at least one checker: 20. **Agreed by two: 20.**
+- Checklist items: 14. **With an agreed statement: 9.** Partly: 0. Written but not agreed: 5. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -12,6 +12,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc10667925 | 6 | 0 |
 | pmc8072923 | 1 | 0 |
 | pmc8429826 | 1 | 0 |
+| pmc13835603 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -28,3 +29,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 11 | Why | Feedback and aldosterone control | written, not agreed | 22, 23 |
 | 12 | Often missed | Falling insulin needs and hypoglycaemia | written, not agreed | 26 |
 | 13 | Must know | Hospital treatment of an adrenal crisis | written, not agreed | 38, 39 |
+| 14 | Audit | Thyroid hormone and the adrenals | written, not agreed | 40 |

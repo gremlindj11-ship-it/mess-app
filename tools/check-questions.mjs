@@ -6,9 +6,10 @@
 //   node tools/check-questions.mjs <folder> --packet <file> --answers <file> --name gpt    marks it and writes qcheck.<name>.csv
 // A question is agreed when two checkers that aren't its writer pass the wording as it stands. Calculations: the answer is worked out again by the script.
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
+import { ON, say, verdictOf, clean, isFull, unread, recordByHand } from './check-record.mjs'; // saves every check in full when CHECK_RECORDS is on
 import { seat, blocked } from './checkers.mjs';
 import { allowSend } from './rights.mjs';
-import { join } from 'node:path';
+import { join, basename } from 'node:path';
 import { createHash } from 'node:crypto';
 import { heldRows, heldItemIds } from './audit-holds.mjs';
 
@@ -95,7 +96,7 @@ for (const q of QS) {
 if (!/^[a-z0-9-]+$/.test(WRITER)) fail.push('questions.json must say who wrote it: "writer": "claude"');
 
 // ---- What the checkers have said ----
-const reads = readdirSync(dir).filter(f => /^qcheck\.[a-z0-9-]+\.csv$/.test(f)).map(f => ({ who: f.split('.')[1], rows: objs(join(dir, f)) })).filter(r => fam(r.who) !== fam(WRITER));
+const reads = readdirSync(dir).filter(f => /^qcheck\.[a-z0-9-]+\.csv$/.test(f)).map(f => ({ who: f.split('.')[1], rows: objs(join(dir, f)).filter(x => !unread(x)) })).filter(r => fam(r.who) !== fam(WRITER));
 const CHECKS = ['blind_answer', 'key_right', 'wrong_options_wrong', 'one_best_answer', 'no_flaws', 'right_level', 'feedback_right'];
 const passed = (q) => reads.filter(r => r.rows.some(x => x.id === q.id && x.stamp === stamp(q) && x.verdict === 'agreed' && CHECKS.every(c => /^(yes|n\.a\.)/.test(x[c] || '')))).map(r => r.who);
 // Agreed: its readers fill both checker seats (tools/checkers.mjs), so an extra reader such as deepseek never makes the second vote.
@@ -109,6 +110,7 @@ const agreed = (q) => !!seat(passed(q)) && !blocked(failed(q)).length;
 // waiting for its facts used to take the topic's agreed, live questions down with it.)
 const FLAWED = new Set(), ofOne = (f) => { const q = QS.filter(q => f.startsWith(q.id + ':')); q.forEach(q => FLAWED.add(q.id)); return q.length > 0; }, SETWIDE = fail.filter(f => !ofOne(f));
 if (process.argv.includes('--agreed-json')) { process.stdout.write(JSON.stringify(SETWIDE.length ? [] : QS.filter(q => !FLAWED.has(q.id) && !isCalc(q) && !heldItems.has(q.id) && agreed(q)).map(q => ({ ...q, options: order(q).map(i => q.options[i]) })))); process.exit(0); }
+const SPEC = { checks: CHECKS, pass: 'agreed' };
 const PACKET = opt('--packet'), ANSWERS = opt('--answers'), NAME = opt('--name').toLowerCase();
 // --changed-by <name> (orders.md BUILD 8b): leave out of the packet what this checker has already agreed as it stands
 // (same stamp), and carry its earlier verdict over when marking. Planted wrong items are still mixed in.
@@ -134,6 +136,8 @@ const item = (q, keyAt = 0) => isCalc(q)
 const packet = () => { const TODO = QS.filter(q => !done(q)), n = Math.max(2, Math.ceil(QS.length / 4)) /* as many plants as a full run, however few items are sent */, pick = [...QS].sort((a, b) => sha('p' + a.id) < sha('p' + b.id) ? -1 : 1).slice(0, n);
   const plants = pick.map(q => item(q, isCalc(q) ? 1 : 1 + parseInt(sha('k' + q.id).slice(0, 6), 16) % (q.options.length - 1)));
   return { reals: TODO.map(q => item(q)), plants }; };
+// --real-map: the packet id of each real item with its own id and stamp, for the private record (tools/check-record.mjs)
+if (process.argv.includes('--real-map')) { process.stdout.write(JSON.stringify({ spec: SPEC, real: Object.fromEntries(QS.map(x => [item(x).id, [x.id, stamp(x)]])) })); process.exit(0); }
 // --real-ids: the packet ids of the real items as they stand (tests use it to tell real items from planted ones)
 if (process.argv.includes('--real-ids')) { process.stdout.write(JSON.stringify(QS.map(q => item(q).id))); process.exit(0); }
 if (PACKET) {
@@ -152,15 +156,20 @@ if (PACKET) {
   const was = JSON.parse(readFileSync(PACKET, 'utf8')).items.map(i => i.id).sort().join(), now = items.map(i => i.id).sort().join();
   if (was !== now) { console.log('✗ the questions have changed since this packet was made. Make a new packet and check that.'); process.exit(1); }
   const ans = JSON.parse(readFileSync(ANSWERS, 'utf8')), by = Object.fromEntries(ans.map(a => [a.id, a]));
+  if (!process.env.CHECK_RECORDED) recordByHand({ topic: basename(dir), kind: 'question', spec: SPEC, template: PROMPT, key: 'id', id: (x) => { const o = QS.find(o => item(o).id === x.id); return { item: x.id, id: o ? o.id : '', stamp: o ? stamp(o) : '', planted: !o }; } }, { name: NAME, text: readFileSync(PACKET, 'utf8'), raw: readFileSync(ANSWERS, 'utf8'), items, answers: ans });
   const missing = items.filter(i => !by[i.id]); if (missing.length) { console.log(`✗ ${missing.length} items have no answer. Nothing was saved.`); process.exit(1); }
-  const fooled = plants.filter(p => String(by[p.id].verdict).toLowerCase().trim() === 'agreed');
+  // On record: the verdict follows the sub-checks (tools/check-record.mjs), and an unfinished answer to a planted item isn't a catch
+  const verdict = (a) => ON ? { pass: 'agreed', fail: 'failed', incomplete: 'incomplete', none: 'incomplete' }[verdictOf(a, SPEC)] : String(a.verdict).toLowerCase().trim();
+  if (ON) for (const k of Object.keys(by)) by[k] = { ...clean(by[k], SPEC), your_blind_answer: String(by[k].your_blind_answer ?? '').slice(0, 300) };
+  const fooled = plants.filter(p => verdict(by[p.id]) === 'agreed');
   if (fooled.length) { console.log(`✗ ${NAME} agreed ${fooled.length} of ${plants.length} planted wrong questions, so this check can't be trusted. Nothing was saved.`); process.exit(1); }
-  const out = join(dir, `qcheck.${NAME}.csv`), lines = [['id', 'stamp', 'verdict', ...CHECKS, 'blind', 'notes', 'quotes'].join(',')];
-  QS.forEach(q => { if (done(q)) { const o = PREV[q.id]; lines.push([q.id, o.stamp, o.verdict, ...CHECKS.map(k => o[k] || ''), cq(o.blind), cq(o.notes), o.quotes].join(',')); return; } const a = by[item(q).id]; lines.push([q.id, stamp(q), String(a.verdict).toLowerCase().trim(), ...CHECKS.map(c => String(a[c] || '').toLowerCase().trim()), cq(a.your_blind_answer), cq(a.notes), quotesOf(q)].join(',')); });
+  const open = ON ? plants.filter(p => verdict(by[p.id]) !== 'failed') : []; if (open.length) { console.log(`✗ ${NAME} left ${open.length} of ${plants.length} planted wrong questions unfinished, so this check doesn't show they were caught. Nothing was saved; ask again.`); process.exit(1); }
+  const out = join(dir, `qcheck.${NAME}.csv`), before = ON && existsSync(out) ? new Map(objs(out).map(r => [r.id, r])) : new Map(), lines = [['id', 'stamp', 'verdict', ...CHECKS, 'blind', 'notes', 'quotes'].join(',')];
+  QS.forEach(q => { if (done(q)) { const o = PREV[q.id]; lines.push([q.id, o.stamp, o.verdict, ...CHECKS.map(k => o[k] || ''), cq(o.blind), cq(o.notes), o.quotes].join(',')); return; } const a = by[item(q).id], o = before.get(q.id); if (verdict(a) === 'incomplete' && o && o.stamp === stamp(q) && isFull(o, SPEC)) { lines.push([o.id, o.stamp, o.verdict, ...CHECKS.map(k => o[k] || ''), cq(o.blind), cq(o.notes), o.quotes].join(',')); return; } lines.push([q.id, stamp(q), verdict(a), ...CHECKS.map(c => String(a[c] || '').toLowerCase().trim()), cq(a.your_blind_answer), cq(a.notes), quotesOf(q)].join(',')); });
   writeFileSync(out, lines.join('\n') + '\n');
-  const bad = QS.filter(q => !done(q) && String(by[item(q).id].verdict).toLowerCase().trim() !== 'agreed');
-  console.log(`✓ ${out}: ${QS.length - bad.length} agreed, ${bad.length} failed (checked by hand by ${NAME}; caught ${plants.length} of ${plants.length} planted wrong questions)`);
-  bad.forEach(q => console.log(`  failed ${q.id}: ${String(by[item(q).id].notes).slice(0, 240)}`)); process.exit(0);
+  const bad = QS.filter(q => !done(q) && !/^(agreed|incomplete)$/.test(verdict(by[item(q).id]))), blank = QS.filter(q => !done(q) && verdict(by[item(q).id]) === 'incomplete');
+  console.log(`✓ ${out}: ${QS.length - bad.length - blank.length} agreed, ${bad.length} failed (checked by hand by ${NAME}; caught ${plants.length} of ${plants.length} planted wrong questions)`);
+  bad.forEach(q => console.log(`  failed ${q.id}: ${say(String(by[item(q).id].notes).slice(0, 240))}`)); if (blank.length) console.log(`  incomplete, so not read yet: ${blank.map(x => x.id).join(', ')}. Ask a checker from another family`); process.exit(0);
 }
 
 if (has('--read')) {

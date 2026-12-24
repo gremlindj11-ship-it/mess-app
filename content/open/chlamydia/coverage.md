@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 38. Checked by at least one checker: 17. **Agreed by two: 17.**
-- Checklist items: 13. **With an agreed statement: 8.** Partly: 0. Written but not agreed: 5. Nothing found in the sources: 0.
+- Statements written: 41. Checked by at least one checker: 17. **Agreed by two: 17.**
+- Checklist items: 15. **With an agreed statement: 8.** Partly: 0. Written but not agreed: 7. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -13,7 +13,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc9686482 | 3 | 0 |
 | nhs-testicle-pain | 1 | 0 |
 | pmc12213417 | 1 | 0 |
-| pmc8344968 | 1 | 0 |
+| pmc8344968 | 4 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -30,3 +30,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 11 | Complications | Chlamydia in newborn babies | written, not agreed | 28, 29 |
 | 12 | Must know | Sudden testicular pain: ruling out torsion | written, not agreed | 37, 38 |
 | 13 | Must know | How long to wait before sex after treatment | written, not agreed | 39 |
+| 14 | Audit | Which antibiotic and for how long | written, not agreed | 40 |
+| 15 | Audit | When a test of cure is needed | written, not agreed | 41, 42 |

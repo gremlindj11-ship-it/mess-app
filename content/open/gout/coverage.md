@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 18. Checked by at least one checker: 14. **Agreed by two: 12.**
-- Checklist items: 28. **With an agreed statement: 16.** Partly: 5. Written but not agreed: 3. Nothing found in the sources: 4.
+- Statements written: 19. Checked by at least one checker: 14. **Agreed by two: 12.**
+- Checklist items: 29. **With an agreed statement: 16.** Partly: 5. Written but not agreed: 4. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-gout | 14 | 12 |
-| pmc12226355 | 4 | 0 |
+| pmc12226355 | 5 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -40,3 +40,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 26 | Elsewhere in the world | Access to diagnosis and treatment | nothing found |  |
 | 27 | Must know | Ruling out an infected joint | written, not agreed | 16 |
 | 28 | Must know | Who should not have an NSAID, and the alternatives | written, not agreed | 17, 18, 19 |
+| 29 | Audit | Crystals under the microscope | written, not agreed | 20 |

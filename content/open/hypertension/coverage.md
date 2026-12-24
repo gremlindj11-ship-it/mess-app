@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 102. Checked by at least one checker: 95. **Agreed by two: 59.**
-- Checklist items: 52. **With an agreed statement: 37.** Partly: 3. Written but not agreed: 9. Nothing found in the sources: 3.
+- Statements written: 103. Checked by at least one checker: 95. **Agreed by two: 59.**
+- Checklist items: 53. **With an agreed statement: 37.** Partly: 3. Written but not agreed: 10. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -15,7 +15,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | clinmed-2026-secondary-hypertension | 7 | 3 |
 | bihs-2023-hypertensive-crisis | 10 | 7 |
 | gov-ace-arb-pregnancy | 3 | 0 |
-| pmc11881908 | 1 | 0 |
+| pmc11881908 | 2 | 0 |
 | pmc11389756 | 1 | 0 |
 | gov-hyperkalaemia-spironolactone | 2 | 0 |
 
@@ -73,3 +73,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 50 | Must know | Stopping ACE inhibitors and ARBs in pregnancy | written, not agreed | 97, 98, 99 |
 | 51 | Must know | Who should not have labetalol | written, not agreed | 100, 101 |
 | 52 | Must know | Checking potassium before a fourth drug | written, not agreed | 102, 103 |
+| 53 | Audit | How fast to lower blood pressure in an emergency | written, not agreed | 104 |

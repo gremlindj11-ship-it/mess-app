@@ -19,7 +19,7 @@ document.addEventListener('click', (e) => { document.querySelectorAll('details.d
 document.addEventListener('change', (e) => { if (e.target.dataset && 'ownai' in e.target.dataset) { db.ownAI = e.target.value; save(); return; } const k = e.target.dataset && e.target.dataset.lookpick; if (k) lookApply(k, e.target.value); });
 document.addEventListener('change', async (e) => { const t = e.target; if (!t.dataset || !('packfile' in t.dataset)) return; const f = t.files[0]; t.value = ''; if (!f) return; if (f.size > PACK_LIMITS.bytes) return packDone({ err: 'That pack is too big.' }); try { packDone(packInstall(JSON.parse(intakeIn(await f.text())))); } catch (e2) { packDone({ err: "That file isn't a Mess pack." }); } });
 { const base = syncMyTopics; syncMyTopics = (list) => base([...(list || []), ...packList().flatMap(p => p.topics)]); syncMyTopics(db.myTopics); }
- render = function () { renderBase(); paintMailDot(); drawMermaid(); };
+ render = function () { renderBase(); phAfter(); paintMailDot(); drawMermaid(); };
 document.addEventListener('selectionchange', showNBar);
 { let due = false; addEventListener('scroll', () => { if (!ui.askOpen || due) return; due = true; requestAnimationFrame(() => { due = false; askWhere(); }); }, { passive: true }); } // the ? names the step you have scrolled to
  libLoad();
@@ -127,7 +127,7 @@ function askFocusFix(before) {
   if (!f && !before.open && ui.askOpen) f = 'open';
   if (!f && before.open && !ui.askOpen && before.page === ui.page) f = 'closed';
   const go = (el) => { if (el) try { el.focus({ preventScroll: true }); } catch (e) { } };
-  if (f === 'closed') return go($('.ask'));
+  if (f === 'closed') return go(askEl());
   if (!ui.askOpen) return;
   const panel = $('.panel'); if (!panel) return;
   const touch = matchMedia && matchMedia('(pointer: coarse)').matches, home = () => touch ? panel : $('#askin') || panel;

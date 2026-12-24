@@ -2,14 +2,14 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 31. Checked by at least one checker: 15. **Agreed by two: 12.**
-- Checklist items: 16. **With an agreed statement: 9.** Partly: 0. Written but not agreed: 7. Nothing found in the sources: 0.
+- Statements written: 32. Checked by at least one checker: 15. **Agreed by two: 12.**
+- Checklist items: 17. **With an agreed statement: 9.** Partly: 0. Written but not agreed: 8. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-bronchiolitis | 16 | 12 |
 | pmc7909574 | 4 | 0 |
-| pmc9912214 | 11 | 0 |
+| pmc9912214 | 12 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -29,3 +29,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 14 | Management | Treatments that do not work | written, not agreed | 25, 26, 27, 28 |
 | 15 | Management | Feeding and fluids | written, not agreed | 29 |
 | 16 | Management | High-flow oxygen and intensive care | written, not agreed | 30, 31 |
+| 17 | Audit | No antibiotics for bronchiolitis | written, not agreed | 33 |

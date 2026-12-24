@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 39. Checked by at least one checker: 20. **Agreed by two: 20.**
-- Checklist items: 10. **With an agreed statement: 9.** Partly: 0. Written but not agreed: 1. Nothing found in the sources: 0.
+- Statements written: 40. Checked by at least one checker: 20. **Agreed by two: 20.**
+- Checklist items: 11. **With an agreed statement: 9.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -12,6 +12,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc7221175 | 9 | 0 |
 | mhra-valproate-reproductive-risks | 1 | 0 |
 | mhra-valproate-two-specialists | 1 | 0 |
+| pmc13051542 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -25,3 +26,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 8 | Self-care | Keeping moods stable | agreed | 18, 19 |
 | 9 | Causes | Family history and triggers | agreed | 20, 21 |
 | 10 | Must know | Valproate and pregnancy | written, not agreed | 39, 40 |
+| 11 | Audit | Bipolar I and bipolar II | written, not agreed | 41 |

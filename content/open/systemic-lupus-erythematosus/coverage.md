@@ -2,13 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 21. Checked by at least one checker: 20. **Agreed by two: 20.**
-- Checklist items: 48. **With an agreed statement: 5.** Partly: 23. Written but not agreed: 1. Nothing found in the sources: 19.
+- Statements written: 24. Checked by at least one checker: 20. **Agreed by two: 20.**
+- Checklist items: 50. **With an agreed statement: 5.** Partly: 23. Written but not agreed: 3. Nothing found in the sources: 19.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-lupus | 20 | 20 |
 | pmc7916202 | 1 | 0 |
+| pmc13495420 | 1 | 0 |
+| pmc10505685 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -60,3 +62,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 46 | Why | Why sunlight triggers rashes and flares | nothing found |  |
 | 47 | Why | Why CRP can stay normal in a flare while ESR rises | nothing found |  |
 | 48 | Must know | Kidney involvement: how serious it is, and medicines to avoid | written, not agreed | 22 |
+| 49 | Audit | Lupus medicines and pregnancy | written, not agreed | 23, 24 |
+| 50 | Audit | Antiphospholipid syndrome | written, not agreed | 25 |

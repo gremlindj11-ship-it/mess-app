@@ -27,8 +27,10 @@ function storyLinkRe() {
   return STORY_RE;
 }
 const SRC_TAIL = /\s*\[([^\]]{2,120})\]\s*$/, srcOf = (t) => (String(t || '').match(SRC_TAIL) || [])[1] || '', noSrc = (t) => String(t || '').replace(SRC_TAIL, '');
+// Points were written when the button said "Full wording"; it is now a small plus (Sofia, 23 Dec 2026), so the words follow it here.
+const PLUS_WORDS = [/\bin (?:the )?full wording\b/g, 'under the +'];
 function storyText(t, self, seen) {
-  let h = esc(t);
+  let h = esc(t).replace(...PLUS_WORDS);
   // The source label at the end of a point ("[NHS]") stays in the data but is not drawn after the point: the page
   // reads clean, and every label is listed in the one Sources fold at the bottom (storySources). Sofia, 25 Nov 2026.
   const src = h.match(SRC_TAIL); if (src) h = h.slice(0, src.index);
@@ -366,10 +368,13 @@ function fixPattern() {
   return w ? { label: w[1], k, of: done.length, tip: w[2].replace(/^(Your knowledge was fine, so no card\. |No card\. )/, '') } : null;
 }
 function fixBox() {
+  return `<section aria-label="Got something wrong?" class="tsec fixbox"><button class="xsec" data-a="secoff" data-v="fix" aria-label="Remove this section">×</button><h2>Got something wrong today?</h2>${fixForm()}</section>`;
+}
+function fixForm() { // also in the + sheet on a phone's Home (phonehome.js)
   const from = ui.fixFrom || 'q';
-  return `<section aria-label="Got something wrong?" class="tsec fixbox"><button class="xsec" data-a="secoff" data-v="fix" aria-label="Remove this section">×</button><h2>Got something wrong today?</h2><p class="s m" style="margin:-4px 0 10px">Mess opens the step that explains it and makes you a flashcard for tomorrow.</p>
+  return `<p class="s m" style="margin:-4px 0 10px">Mess opens the step that explains it and makes you a flashcard for tomorrow.</p>
   <div class="ssrange fixfrom" role="group" aria-label="Where was it?">${FIX_FROM.map(([v, l]) => `<button class="seg ${from === v ? 'on' : ''}" aria-pressed="${from === v}" data-a="fixfrom" data-v="${v}">${l}</button>`).join('')}</div>
-  <div class="fixin"><input class="f" id="fixin" maxlength="3000" aria-label="${from === 'q' ? 'What tripped you up? You can paste the question' : 'What did you get wrong or see?'}" placeholder="${from === 'q' ? 'What tripped you up? Or paste the question' : from === 'ward' ? 'e.g. gave high-flow oxygen to a COPD patient' : 'e.g. didn’t know why spirometry ratio matters'}" data-enter="fixgo">${from === 'q' ? '<input class="f" id="fixright" maxlength="400" aria-label="What was the right answer? (optional)" placeholder="The right answer (optional)" data-enter="fixgo">' : ''}<button class="btn" data-a="fixgo">Explain it</button></div></section>`;
+  <div class="fixin"><input class="f" id="fixin" maxlength="3000" aria-label="${from === 'q' ? 'What tripped you up? You can paste the question' : 'What did you get wrong or see?'}" placeholder="${from === 'q' ? 'What tripped you up? Or paste the question' : from === 'ward' ? 'e.g. gave high-flow oxygen to a COPD patient' : 'e.g. didn’t know why spirometry ratio matters'}" data-enter="fixgo">${from === 'q' ? '<input class="f" id="fixright" maxlength="400" aria-label="What was the right answer? (optional)" placeholder="The right answer (optional)" data-enter="fixgo">' : ''}<button class="btn" data-a="fixgo">Explain it</button></div>`;
 }
 const fixStep = (e) => { const s = storyGet(e.n); return s && e.k >= 0 ? storySteps(s)[e.k] : null; };
 function fixCardText(e) {
@@ -424,7 +429,7 @@ Object.assign(act, {
   afauto: () => { db.autoCard = !db.autoCard; const q = ui.q, e = q && q.fix && missLog().find(x => x.id === q.fix.id); if (db.autoCard && e && !e.card) { fixCard(e); if (e.card) q.carded = q.i; } save(); render(); toast(db.autoCard ? 'From now on, a wrong answer makes its flashcard by itself. Tap again to stop.' : 'Cards won’t be made by themselves. The step is still found.'); },
   afundo: () => { const q = ui.q, e = q && q.fix && missLog().find(x => x.id === q.fix.id); if (!e) return; fixDropCard(e); if (q.carded === q.i) q.carded = -1; save(); render(); toast('Card removed.'); },
   fixgo: () => {
-    const raw = val('fixin'), rawR = val('fixright') || ''; if (!raw && !rawR) return;
+    const raw = val('fixin'), rawR = val('fixright') || ''; if (!raw && !rawR) return needText('fixin', 'Type or paste what you got wrong first.');
     const text = intakeIn(raw || rawR, 3000).replace(/\s+/g, ' ').trim(), right = raw && rawR ? intakeIn(rawR, 400).replace(/\s+/g, ' ').trim() : '', from = ui.fixFrom || 'q'; if (!text) return;
     db.missed = [fixShort(right || text), ...(db.missed || []).filter(x => x !== fixShort(right || text))].slice(0, 30);
     const f = fixFind(text, right);

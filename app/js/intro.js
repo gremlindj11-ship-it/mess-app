@@ -42,8 +42,14 @@ function setup() {
 function sbGlimpse() { clearTimeout(sbGlimpseT); if (ui.page === 'setup' && SETUP[ui.step] === 'glimpse') sbGlimpseT = setTimeout(() => { if (ui.page === 'setup' && SETUP[ui.step] === 'glimpse') act.adv(''); }, Number(window.MESS_GLIMPSE) || 2800); }
 // Open setup at the extras (after the tour's map, the first time).
 function sbExtras() { ui.page = 'setup'; ui.step = SETUP.indexOf('extras'); db.extrasSeen = true; save(); render(); scrollTo(0, 0); }
+// The first-run cutscene (messintro.js) plays once in a lifetime, so it is fetched while the welcome page is read, not for every visit.
+let MC_LOAD = null;
+const mcWanted = () => !db.setupDone && !db.introSeen && !petStill() && !window.MESS_NO_CUTSCENE;
+const mcLoad = () => MC_LOAD = MC_LOAD || loadScript('js/messintro.js', () => typeof mcOpen === 'function').catch((e) => { MC_LOAD = null; throw e; });
+addEventListener('load', () => { if (mcWanted()) mcLoad().catch(() => {}); });
 Object.assign(act, {
-  startsetup: () => { ui.page = 'setup'; ui.step = 0; ui.note = ''; ui.petPick = db.pet && db.pet.on && petMine().includes(db.pet.kind) ? db.pet.kind : undefined; render(); if (typeof mcWanted === 'function' && mcWanted()) mcOpen(); },
+  messintro: () => mcLoad().then(() => mcOpen(true), () => toast('The intro could not load. Check your connection and try again.')),
+  startsetup: () => { ui.page = 'setup'; ui.step = 0; ui.note = ''; ui.petPick = db.pet && db.pet.on && petMine().includes(db.pet.kind) ? db.pet.kind : undefined; render(); if (!mcWanted()) return; if (typeof mcOpen === 'function') mcOpen(); else mcLoad().then(() => { if (mcWanted() && ui.page === 'setup' && ui.step === 0) mcOpen(); }, () => {}); /* no connection: setup simply opens */ },
   skipintro: () => { db.setupDone = true; save(); go('Today'); },
   seeintro: () => { ui.page = 'intro'; render(); },
   finish: () => { const skipped = ui.sbSkipped && petOn(); ui.sbSkipped = false; db.setupDone = true; save(); go('Today'); if (typeof petWake === 'function') petWake(); if (skipped) toast(PET_VOICE[db.pet.kind] ? PET_VOICE[db.pet.kind].skip : 'Tap me any time if you get lost.'); },

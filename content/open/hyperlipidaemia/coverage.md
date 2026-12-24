@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 91. Checked by at least one checker: 90. **Agreed by two: 70.**
-- Checklist items: 36. **With an agreed statement: 27.** Partly: 4. Written but not agreed: 1. Nothing found in the sources: 4.
+- Statements written: 95. Checked by at least one checker: 90. **Agreed by two: 70.**
+- Checklist items: 38. **With an agreed statement: 27.** Partly: 4. Written but not agreed: 4. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -17,6 +17,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-statins | 12 | 11 |
 | nhs-atorvastatin-questions | 2 | 1 |
 | nhs-simvastatin-questions | 1 | 0 |
+| gov-dsu-atorvastatin-interactions | 1 | 0 |
+| pmc13633432 | 2 | 0 |
+| pmc11816589 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -42,7 +45,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 20 | Management | Targets and follow-up blood tests after starting treatment | nothing found |  |
 | 21 | Management | Treating high triglycerides | partly | 77 |
 | 22 | Complications | Complications: coronary heart disease, stroke, peripheral arterial disease | agreed | 78, 79 |
-| 23 | Complications | Very high triglycerides and pancreatitis | nothing found |  |
+| 23 | Complications | Very high triglycerides and pancreatitis | written, not agreed | 96 |
 | 24 | Special groups | Children and young people with familial hypercholesterolaemia | nothing found |  |
 | 25 | Special groups | Pregnancy and statins | agreed | 57 |
 | 26 | Confused with | Raised cholesterol from another disease (secondary) versus primary hyperlipidaemia | agreed | 80 |
@@ -56,3 +59,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 34 | Elsewhere in the world | How common high cholesterol and familial hypercholesterolaemia are around the world | agreed | 86, 87, 88 |
 | 35 | Elsewhere in the world | Access to lipid testing and lipid-lowering drugs where resources are short | agreed | 89 |
 | 36 | Must know | Severe muscle pain or dark urine on a statin | written, not agreed | 92 |
+| 37 | Audit | Macrolide antibiotics with a statin | written, not agreed | 93 |
+| 38 | Audit | Muscle symptoms on a statin | written, not agreed | 94, 95 |

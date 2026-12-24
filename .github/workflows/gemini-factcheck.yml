@@ -65,9 +65,18 @@ jobs:
           ROWS: ${{ inputs.rows }}
           WHAT: ${{ inputs.what }}
           MODEL: ${{ inputs.model }}
+          # The private record of every check (tools/check-record.mjs): off until the repository variable CHECK_RECORDS is "on". This repository is public, so
+          # what the checkers answered goes only to the private one, with a key that opens nothing else.
+          CHECK_RECORDS: ${{ vars.CHECK_RECORDS }}
+          CHECK_RECORDS_REPO: ${{ vars.CHECK_RECORDS_REPO || format('{0}/mess-check-records', github.repository_owner) }}
+          CHECK_RECORDS_TOKEN: ${{ vars.CHECK_RECORDS == 'on' && secrets.CHECK_RECORDS_TOKEN || '' }}
+          CHECK_RECORDS_DIR: ${{ runner.temp }}/check-records
         run: |
           git config user.name "Mess fact check"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # only the two save commands see the key to the private repository; a check doesn't start unless the private save works
+          RECORD_KEY="$CHECK_RECORDS_TOKEN"; unset CHECK_RECORDS_TOKEN
+          CHECK_RECORDS_TOKEN="$RECORD_KEY" node tools/check-record.mjs test
           ALL="$CONDITION"; KINDS="${WHAT:-claims}"; failed=""; n=0; links_done=""
           for CONDITION in $ALL; do
            for WHAT in $KINDS; do
@@ -97,6 +106,8 @@ jobs:
             )
             rc=$?; set -e
             if [ $rc -ne 0 ]; then failed="$failed $CONDITION:$WHAT"; fi
+            # the record goes first: if it can't be saved, this topic's verdicts are thrown away and the run stops
+            if ! CHECK_RECORDS_TOKEN="$RECORD_KEY" node tools/check-record.mjs save "$(basename "$CONDITION")-$WHAT"; then git checkout -q -- content; git clean -fdq content; failed="$failed record:$CONDITION:$WHAT"; echo "::endgroup::"; break 2; fi
             echo "::endgroup::"
             case "$CONDITION" in content/*) ;; *) continue;; esac
             git add "$CONDITION"/factcheck.*.csv 2>/dev/null || true

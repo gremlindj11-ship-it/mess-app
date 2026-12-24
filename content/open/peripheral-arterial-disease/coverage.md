@@ -2,18 +2,19 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 18. **Agreed by two: 16.**
-- Checklist items: 33. **With an agreed statement: 15.** Partly: 4. Written but not agreed: 10. Nothing found in the sources: 4.
+- Statements written: 38. Checked by at least one checker: 18. **Agreed by two: 16.**
+- Checklist items: 35. **With an agreed statement: 15.** Partly: 4. Written but not agreed: 12. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-peripheral-arterial-disease-pad | 12 | 12 |
-| pmc8645843 | 2 | 2 |
+| pmc8645843 | 3 | 2 |
 | pmc9320565 | 3 | 1 |
 | pmc10284269 | 1 | 1 |
 | pmc11178507 | 12 | 0 |
 | pmc10254060 | 4 | 0 |
 | pmc8733381 | 2 | 0 |
+| pmc11047884 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -50,3 +51,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 31 | Why | Why claudication settles with rest | agreed | 4 |
 | 32 | Why | How arterial calcification affects pressure measurements | written, not agreed | 20 |
 | 33 | Elsewhere in the world | Burden and detection where resources are short | written, not agreed | 19 |
+| 34 | Audit | When the limb is at risk | written, not agreed | 38 |
+| 35 | Audit | What the ankle-brachial index means | written, not agreed | 39 |

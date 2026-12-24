@@ -39,6 +39,7 @@
 // "writer" is the model that wrote story.json. It never checks its own story (tools/ai-factcheck.mjs --story).
 //
 // "tag" and "tags" are only for sources without NICE-style numbers: the source tag shown is "<tag> <tags[row]>".
+import { unread as notRead } from './check-record.mjs'; // an "incomplete" verdict is no reading yet
 import { readFileSync, writeFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { rowsFile, sourceFor, byId, maySecond, mayWrite } from './rights.mjs';
@@ -97,7 +98,7 @@ function build(dir) {
   const topicName = (od, folder) => { try { return JSON.parse(readFileSync(join(od, 'story.json'), 'utf8')).topic || folder; } catch { return folder; } };
   let tf = null; try { tf = existsSync(join(dir, 'tricks.json')) ? JSON.parse(readFileSync(join(dir, 'tricks.json'), 'utf8')) : null; } catch { E('tricks.json will not parse'); }
   const tricks = Array.isArray(tf?.tricks) ? tf.tricks : [], trickStamp = (t) => createHash('sha256').update(JSON.stringify([t.trick, t.fact, t.rows])).digest('hex').slice(0, 12);
-  const trickReads = readdirSync(dir).filter(f => /^trickcheck\.[a-z0-9-]+\.csv$/.test(f)).map(f => ({ who: f.split('.')[1], rows: objs(join(dir, f)) }));
+  const trickReads = readdirSync(dir).filter(f => /^trickcheck\.[a-z0-9-]+\.csv$/.test(f)).map(f => ({ who: f.split('.')[1], rows: objs(join(dir, f)).filter(r => !notRead(r)) }));
   const trickAgreed = (t) => { const mine = trickReads.map(r => ({ who: r.who, v: r.rows.filter(x => x.id === t.id && x.stamp === trickStamp(t)).map(x => x.verdict) })).filter(r => r.v.length && r.who !== tf.writer);
     return !!seat(mine.filter(r => r.v.every(v => v === 'agreed')).map(r => r.who), [tf.writer].filter(Boolean)) && !blocked(mine.filter(r => r.v.some(v => v !== 'agreed')).map(r => r.who), [tf.writer].filter(Boolean)).length; };
   { const keep = (p) => { if (p && isHeld(p.row)) { heldUsed.push(p.row); return false; } return true; }; const map = [];
@@ -186,7 +187,10 @@ function build(dir) {
   const srcOf = (rows) => { const cs = rows.map(r => claims[r - 2]).filter(Boolean); if (open) return [...new Set(cs.map(shortOf))].join('; '); if (st.tag) { const refs = [...new Set(rows.map(r => (st.tags || {})[r]).filter(Boolean))]; return st.tag + (refs.length ? ' ' + refs.join(', ') : ''); } const parts = cs.map(c => c.source.replace(/\s*\+heading\s*$/i, '')), pre = (parts[0] || '').replace(/\s+\S+$/, ''); return parts.every(x => x.startsWith(pre + ' ')) ? pre + ' ' + parts.map(x => x.slice(pre.length + 1)).join(', ') : parts.join('; '); };
 
   const steps = st.steps.map((s, k) => { const where = `step ${k + 1} "${s.h || '?'}"`, o = {};
-    if (!s.h) E(`${where}: no heading`); o.h = s.h; if (k && !s.bridge) E(`${where}: no "bridge" saying how it follows from the step before`); if (s.bridge) o.bridge = s.bridge;
+    if (!s.h) E(`${where}: no heading`); o.h = s.h;
+    // A linking line that only repeats a point showing in its step is left out: the page draws the arrow alone (Sofia, 24 Dec 2026).
+    const said = s.bridge && (s.pts || []).find(p => p && claims[p.row - 2] && repeats(s.bridge, p.short || sentence(claims[p.row - 2])));
+    if (s.bridge && !said) o.bridge = s.bridge; if (said) L(`${where}: the linking line only repeats row ${said.row}, so the page shows the arrow alone. Say what the last step leaves open, or leave the line out`);
     if (!Array.isArray(s.pts) || !s.pts.length) { E(`${where}: no points`); return o; }
     if (s.pts.length > MAX_PTS) E(`${where}: ${s.pts.length} points showing. At most ${MAX_PTS}: move the rest under "more" or split the step`);
     o.pts = s.pts.map(p => point(p, where, true)).filter(Boolean); if (Array.isArray(s.more) && s.more.length) o.more = s.more.map(p => point(p, where + ' (more)', false)).filter(Boolean);
@@ -195,9 +199,9 @@ function build(dir) {
     if (s.flow) { visuals++; const f = s.flow; if (!f.cap || !Array.isArray(f.steps) || f.steps.length < 2 || f.steps.length > 8 || !Array.isArray(f.claims) || !f.claims.length || f.steps.some(x => !(x.t || (x.ask && Array.isArray(x.paths) && x.paths.length >= 1 && x.paths.length <= 4 && x.paths.every(p => p.if))))) E(`${where}: the diagram needs "cap", "claims", and 2 to 8 "steps", each a box { "t" } or a question { "ask", "paths": [{ "if", "then" }] }`); else { cellCheck(f.steps.flatMap(x => x.t ? [x.t] : [x.ask, ...x.paths.flatMap(p => [p.if, p.then || ''])]), f.claims, where + ' diagram'); o.flow = { cap: f.cap, steps: f.steps.map(x => x.t ? { t: x.t } : { ask: x.ask, paths: x.paths.map(p => ({ if: p.if, ...(p.then ? { then: p.then } : {}) })) }), src: srcOf(f.claims) }; item('diagram, read top to bottom', `${f.cap}. ` + f.steps.map(x => x.t ? `Box: ${x.t}` : `Question: ${x.ask} ` + x.paths.map(p => `If ${p.if}: ${p.then || 'carry on to the next step'}`).join('; ')).join('. '), f.claims); } }
     // A linking line joins two steps, so its readers see the points of both: the step it leaves and the step it leads to
     // (Sofia, 23 Dec 2026). Before, they saw only the next step, so a line that looked back was disputed as unsupported.
-    if (s.bridge) { item('linking line between two steps', s.bridge, [...new Set([k ? st.steps[k - 1] : {}, s].flatMap(x => [...(x.pts || []).map(p => p.row), ...(x.table?.claims || []), ...(x.flow?.claims || [])]))].filter(r => claims[r - 2]));
+    if (o.bridge) { item('linking line between two steps', s.bridge, [...new Set([k ? st.steps[k - 1] : {}, s].flatMap(x => [...(x.pts || []).map(p => p.row), ...(x.table?.claims || []), ...(x.flow?.claims || [])]))].filter(r => claims[r - 2]));
       const again = s.pts.find(p => claims[p.row - 2] && repeats(s.bridge, sentence(claims[p.row - 2]) + ' ' + (p.short || '')));
-      if (again) L(`${where}: the linking line only repeats row ${again.row}. Say what the last step leaves open and why this one follows`); }
+      if (again) L(`${where}: the linking line repeats the full wording of row ${again.row}. Say what the last step leaves open and why this one follows`); }
     // The rows a step rests on, so the app can join a step to the cards and questions that rest on the same rows.
     o.rows = [...new Set([...(s.pts || []), ...(s.more || [])].map(p => p && p.row).concat((s.table || {}).claims || [], (s.flow || {}).claims || []))].filter(r => Number.isInteger(r) && claims[r - 2]).sort((x, y) => x - y);
     // An optional tag with the heading students expect, so steps can be found and filtered by it. The story's own heading stays.
@@ -234,7 +238,7 @@ function build(dir) {
   (st.remember || []).forEach((r, i) => item('one of the closing lines to remember', r, (st.remember_rows || [])[i] || mainRows));
   // Who has read the summaries. A line counts only if it is about the wording as it stands now.
   const readers = existsSync(dir) ? readdirSync(dir).filter(f => /^storycheck\.[a-z0-9-]+\.csv$/.test(f)) : [], verdicts = [];
-  for (const f of readers) { const name = f.split('.')[1], rs = objs(join(dir, f)), by = new Map(rs.map(r => [r.text, r.verdict])); if (name === st.writer) { E(`${f}: the writer of a story can't be its checker`); continue; }
+  for (const f of readers) { const name = f.split('.')[1], rs = objs(join(dir, f)).filter(r => !notRead(r)), by = new Map(rs.map(r => [r.text, r.verdict])); if (name === st.writer) { E(`${f}: the writer of a story can't be its checker`); continue; }
     const dis = items.filter(x => by.has(x.summary) && by.get(x.summary) !== 'confirmed') /* a blank or unknown verdict is not a confirmation */, unread = items.filter(x => !by.has(x.summary)); verdicts.push({ name, dis: dis.length, unread: unread.length });
     for (const x of dis) L(`${name} disputes this ${x.kind}: "${x.summary.slice(0, 90)}" (${(rs.find(r => r.text === x.summary) || {}).notes || ''})`); if (unread.length) L(`${name} has not read ${unread.length} of the ${items.length} summaries as they stand now`); }
   const clean = verdicts.filter(v => !v.dis && !v.unread).map(v => v.name);

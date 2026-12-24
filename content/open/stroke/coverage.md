@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 35. Checked by at least one checker: 24. **Agreed by two: 19.**
-- Checklist items: 42. **With an agreed statement: 3.** Partly: 22. Written but not agreed: 8. Nothing found in the sources: 9.
+- Statements written: 36. Checked by at least one checker: 24. **Agreed by two: 19.**
+- Checklist items: 43. **With an agreed statement: 3.** Partly: 22. Written but not agreed: 9. Nothing found in the sources: 9.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -17,6 +17,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc10196933 | 7 | 2 |
 | nhs-transient-ischaemic-attack-tia-treatment | 4 | 0 |
 | nhs-transient-ischaemic-attack-tia | 2 | 0 |
+| pmc8713735 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -62,3 +63,4 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 40 | Must know | Emergency treatment, including clot-busting and clot removal | written, not agreed | 26, 27, 28, 29 |
 | 41 | Must know | Preventing another stroke: which medicine and why | written, not agreed | 30, 31, 32 |
 | 42 | Must know | Symptoms that go away (TIA) | written, not agreed | 33, 34, 35, 36 |
+| 43 | Audit | Checking swallowing | written, not agreed | 37 |

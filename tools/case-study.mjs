@@ -10,6 +10,7 @@
 //   content/open/checker-study.md             the readable summary
 // Only open-source topics (content/open) are read. Claude writes the content, so it is never in this study as a checker.
 //   node tools/case-study.mjs [content/open]
+import { unread } from './check-record.mjs'; // an "incomplete" verdict is no reading yet
 import { readFileSync, writeFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { objs } from './rights.mjs';
@@ -39,7 +40,7 @@ export function collect(base) {
   for (const t of readdirSync(base).sort()) { const dir = join(base, t); if (!statSync(dir).isDirectory()) continue;
     for (const f of readdirSync(dir)) for (const k of KINDS) { const m = k.re.exec(f); if (!m || m[1] === 'filter') continue; /* the NLI pre-filter is a script, not a checker */ const fam = family(m[1]);
       let rows; try { rows = objs(readFileSync(join(dir, f), 'utf8')); } catch { continue; }
-      for (const r of rows) if (r.verdict) reads.push({ kind: k.kind, topic: t, fam, key: k.key(r), item: r.id || (r.row ? `row ${r.row}` : '') + (r.figure ? ` ${r.figure}` : ''), verdict: r.verdict.toLowerCase(), notes: r.notes || '' }); } }
+      for (const r of rows) if (r.verdict && !unread(r)) reads.push({ kind: k.kind, topic: t, fam, key: k.key(r), item: r.id || (r.row ? `row ${r.row}` : '') + (r.figure ? ` ${r.figure}` : ''), verdict: r.verdict.toLowerCase(), notes: r.notes || '' }); } }
   return reads;
 }
 

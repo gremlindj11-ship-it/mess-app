@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 33. Checked by at least one checker: 12. **Agreed by two: 11.**
+- Statements written: 34. Checked by at least one checker: 12. **Agreed by two: 11.**
 - Checklist items: 22. **With an agreed statement: 18.** Partly: 0. Written but not agreed: 1. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
@@ -15,6 +15,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | pmc7851275 | 10 | 0 |
 | pmc13680828 | 5 | 0 |
 | pmc10199882 | 6 | 0 |
+| pmc11561004 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -30,7 +31,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 10 | Management | Other medicine classes | agreed | 10, 21, 22, 23, 26, 27 |
 | 11 | Management | Therapies and support | agreed | 11 |
 | 12 | Management | Advanced interventions | agreed | 11, 12 |
-| 13 | Complications | Disease and treatment complications | agreed | 9, 13, 14, 15, 16, 17, 18, 19, 20, 22, 24, 25, 26 |
+| 13 | Complications | Disease and treatment complications | agreed | 9, 13, 14, 15, 16, 17, 18, 19, 20, 22, 24, 25, 26, 35 |
 | 14 | Monitoring | Review and prognosis | agreed | 11, 13, 17 |
 | 15 | Confused with | Essential tremor | nothing found |  |
 | 16 | Confused with | Other causes of parkinsonism | agreed | 8, 27, 28, 29, 30, 31, 32, 33, 34 |

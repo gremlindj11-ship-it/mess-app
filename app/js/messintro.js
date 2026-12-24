@@ -1,4 +1,5 @@
 // Mess · messintro.js · The first-run cutscene: the doctors' mess (Sofia, 10 Dec 2026 19:46-21:33; mock build-app/intro-mess/).
+// Loaded only when it is about to play (intro.js mcLoad).
 // Plays once, the first time setup opens, before "Choose your study buddy". Skip from the first second, Escape too.
 // Never with reduced motion or "Hold still" (petStill), never once setup is done, never twice (db.introSeen).
 // The last shot is the sofa: tap a buddy there (or its name) and setup opens with that buddy picked; "No thanks" is No buddy.
@@ -9,7 +10,6 @@ const MC_ROOM = () => `<defs><pattern id="carpet" width="6" height="6" patternUn
 const MC_SHOT = { corr: [-70, 52, 86], sign: [-66, 38, 48], coats: [22, 52, 74], board: [68, 32, 48], board2: [100, 32, 48], tv: [180, 40, 60], kitchen: [246, 46, 58], wide: [160, 60, 120], sofa: [166, 62, 78] };
 const MC_SAY = { corr: '11pm. Three corridors from anywhere useful.', sign: 'Every hospital has one.', coats: 'One of these coats has been here since August.', kitchen: 'The toaster has not been off since 2009.' };
 let mc = null;
-const mcWanted = () => !db.setupDone && !db.introSeen && !petStill() && !window.MESS_NO_CUTSCENE;
 function mcOpen(replay) {
   if (mc) return; const el = document.createElement('div'); el.className = 'mcut'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-label', "Intro: the doctors' mess");
   const starters = petMine().slice(0, 3);
@@ -58,4 +58,3 @@ function mcAct(a, v) {
   else render();
   const h = $('main h1, main .sbsay p'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
 }
-Object.assign(act, { messintro: () => mcOpen(true) });

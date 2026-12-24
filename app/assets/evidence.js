@@ -17010,6 +17010,45 @@ const EVIDENCE = {
   ],
   "Respiratory failure": [
     {
+      "id": "open-5e559e6acf3f5e63",
+      "topic": "Respiratory failure",
+      "step": "investigations",
+      "text": "The diagnosis of obesity hypoventilation syndrome is often delayed because pulse oximetry is used alone, which neglects possible hypercapnia at onset, even without hypoxaemia.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Orozco González BN, Rodriguez Plascencia N, Palma Zapata JA et al. Obesity hypoventilation syndrome, literature review. Sleep Advances: A Journal of the Sleep Research Society 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11223067",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-86ebd0791eec94cd",
+      "topic": "Respiratory failure",
+      "step": "investigations",
+      "text": "In Guillain-Barré syndrome, where respiratory muscle weakness can lead to respiratory failure, pulse oximetry is rarely useful, because desaturation typically occurs late; the ability to lift the head and forced vital capacity are commonly used to assess patients.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Weiss N, Marois C, Le Guennec L et al. Critical insights for intensivists on Guillain-Barré syndrome. Annals of Intensive Care 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12092332",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-1abcc4b4d204eef4",
+      "topic": "Respiratory failure",
+      "step": "mechanism",
+      "text": "High-concentration oxygen therapy increases arterial carbon dioxide in patients with COPD, asthma, pneumonia, obesity and acute lung injury.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Pilcher J, Thayabaran D, Ebmeier S et al. The effect of 50% oxygen on PtCO 2 in patients with stable COPD, bronchiectasis, and neuromuscular disease or kyphoscoliosis: randomised cross-over trials. BMC Pulmonary Medicine 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7203892",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-1af11aaebd0c46af",
       "topic": "Respiratory failure",
       "step": "mechanism",
@@ -17032,6 +17071,19 @@ const EVIDENCE = {
       "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11486880",
       "checked_on": "2026-11-27",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-27b269845d00753c",
+      "topic": "Respiratory failure",
+      "step": "mechanism",
+      "text": "In acute hypercapnic respiratory failure, progressive carbon dioxide retention is due to both reduced alveolar ventilation and increased production from high metabolic demand.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Pintaudi G, Cutuli SL, Rosà T et al. High-Flow Nasal Oxygen in Patients with Acute Hypercapnic Respiratory Failure: A Narrative Review of the Physiological Rationale and Clinical Evidence. Journal of Clinical Medicine 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11546100",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -17062,6 +17114,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-8b47c1afe7ddfb99",
+      "topic": "Respiratory failure",
+      "step": "mechanism",
+      "text": "In obesity hypoventilation syndrome, chronic retention of carbon dioxide leads to less bicarbonate clearance by the kidneys, which compensates for the fall in pH and gives chronic hypercapnia with compensated respiratory acidosis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Orozco González BN, Rodriguez Plascencia N, Palma Zapata JA et al. Obesity hypoventilation syndrome, literature review. Sleep Advances: A Journal of the Sleep Research Society 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11223067",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-8db3e532cb034e8c",
       "topic": "Respiratory failure",
       "step": "mechanism",
@@ -17071,6 +17136,19 @@ const EVIDENCE = {
       "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11486880",
       "checked_on": "2026-11-27",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-9959bd26e307a9a0",
+      "topic": "Respiratory failure",
+      "step": "mechanism",
+      "text": "In acute hypercapnic respiratory failure, alveolar hypoventilation impairs removal of carbon dioxide, causing hypercapnia, which decreases the ratio of bicarbonate to arterial carbon dioxide and leads to acidaemia.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Trethewey SP, Edgar RG, Turner AM et al. Ward-Based Non-Invasive Ventilation in Acute Exacerbations of COPD: A Narrative Review of Current Practice and Outcomes in the UK. Healthcare 2018",
+      "source_url": "https://europepmc.org/article/PMC/PMC6315392",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -17088,6 +17166,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-d2c3c82d5ee55573",
+      "topic": "Respiratory failure",
+      "step": "mechanism",
+      "text": "Low oxygen in the alveoli or mixed venous blood normally triggers hypoxic pulmonary vasoconstriction, which redirects blood towards ventilated lung and reduces shunting; this response is impaired in lung injury.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Slobod D, Damia A, Leali M et al. Pathophysiology and Clinical Meaning of Ventilation-Perfusion Mismatch in the Acute Respiratory Distress Syndrome. Biology 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9855693",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-f27262a078d1b0eb",
       "topic": "Respiratory failure",
       "step": "mechanism",
@@ -17101,6 +17192,45 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-f520b8fc305943be",
+      "topic": "Respiratory failure",
+      "step": "mechanism",
+      "text": "In acute respiratory distress syndrome (ARDS), mismatch of ventilation and perfusion is a hallmark: perfusion of collapsed or consolidated lung causes intrapulmonary shunting and arterial hypoxaemia, while ventilation of non-perfused lung increases dead space, which may need more ventilation to avoid hypercapnia.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Slobod D, Damia A, Leali M et al. Pathophysiology and Clinical Meaning of Ventilation-Perfusion Mismatch in the Acute Respiratory Distress Syndrome. Biology 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9855693",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f645ea2c1c2d5bd7",
+      "topic": "Respiratory failure",
+      "step": "mechanism",
+      "text": "The proposed mechanisms by which oxygen therapy raises arterial carbon dioxide include less hypoxic drive to breathe, which decreases ventilation, and release of hypoxic pulmonary vasoconstriction, which worsens ventilation-perfusion mismatch and increases alveolar dead space.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Pilcher J, Thayabaran D, Ebmeier S et al. The effect of 50% oxygen on PtCO 2 in patients with stable COPD, bronchiectasis, and neuromuscular disease or kyphoscoliosis: randomised cross-over trials. BMC Pulmonary Medicine 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7203892",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-f6f7b2093d5f7e99",
+      "topic": "Respiratory failure",
+      "step": "mechanism",
+      "text": "In ARDS, ventilation with a high inspired oxygen fraction can worsen shunt by washing out alveolar nitrogen and promoting atelectasis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Slobod D, Damia A, Leali M et al. Pathophysiology and Clinical Meaning of Ventilation-Perfusion Mismatch in the Acute Respiratory Distress Syndrome. Biology 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9855693",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-19d4918ae19211f5",
       "topic": "Respiratory failure",
       "step": "pathophysiology",
@@ -17110,6 +17240,19 @@ const EVIDENCE = {
       "source": "Article: Thille AW, Balen F, Carteaux G et al. Oxygen therapy and noninvasive respiratory supports in acute hypoxemic respiratory failure: a narrative review. Annals of Intensive Care 2024",
       "source_url": "https://europepmc.org/article/PMC/PMC11486880",
       "checked_on": "2026-11-27",
+      "jurisdiction": "UK",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-6cace6c97955055f",
+      "topic": "Respiratory failure",
+      "step": "pathophysiology",
+      "text": "Obesity hypoventilation syndrome is defined as obesity with chronic alveolar hypoventilation, leading to daytime hypercapnia and hypoxia, and sleep-disordered breathing.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Orozco González BN, Rodriguez Plascencia N, Palma Zapata JA et al. Obesity hypoventilation syndrome, literature review. Sleep Advances: A Journal of the Sleep Research Society 2024",
+      "source_url": "https://europepmc.org/article/PMC/PMC11223067",
+      "checked_on": "2026-12-22",
       "jurisdiction": "UK",
       "status": "checked against its source by two AI models that did not write it"
     },

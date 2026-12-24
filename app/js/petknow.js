@@ -114,14 +114,15 @@ function petHome() {
   if (ui.todayEdit || (typeof dayOne === 'function' && dayOne())) return '';
   ui.petDone = ui.petDone || {};
   if (ui.petScene === 'exam' && !petExamDay()) { ui.petScene = ''; ui.petPlanOpen = false; ui.petTook = {}; } // the exam was forgotten or removed with half the plan still showing
-  const showing = ui.petScene && !ui.petDone[ui.petScene] ? ui.petScene : '';
+  const ph = phHome(); // a phone's Home says the exam plan in the line under its greeting (phLine), so there is no card for it
+  const showing = ui.petScene && !ui.petDone[ui.petScene] && !(ph && ui.petScene === 'exam') ? ui.petScene : '';
   // A reminder the student set comes first, even over a card already showing, and is said even on Quiet (they asked for it);
   // × or the tour still stops it. Whether it has been said today is prDue()'s business (a saved date), not this visit's.
   const rem = typeof prDue === 'function' && !ui.tour && !ui.petAway && !ui.petHush && prDue().length > 0;
   if (showing === 'remind' && !rem) { ui.petScene = ui.petHeld || ''; ui.petHeld = ''; return petHome(); }
   if (rem && showing && showing !== 'remind') ui.petHeld = showing; // an unfinished card (the exam plan) waits behind the reminder
   if (!showing && !rem && !petMaySpeak()) return '';
-  const scene = rem ? 'remind' : showing || (ui.petBack && !ui.petDone.back ? 'back' : petExamOn() && !ui.petDone.exam ? 'exam' : '');
+  const scene = rem ? 'remind' : showing || (ui.petBack && !ui.petDone.back ? 'back' : !ph && petExamOn() && !ui.petDone.exam ? 'exam' : '');
   if (!scene || !petOn() || (petChat() === 'quiet' && scene !== 'remind')) return '';
   ui.petScene = scene; ui.petSpoke = true;
   if (scene === 'remind') return prCard();

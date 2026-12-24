@@ -3,6 +3,7 @@
 // A row is "agreed" only if its readers fill both checker seats (tools/checkers.mjs: gemini and qwen, or a stand-in) and at least MIN
 // different models checked it, and every one says confirmed. An extra reader (deepseek, claude, gpt) can block a row but never fills a seat. Anything else is "unresolved" and stays out of stories.
 // Run: node tools/consensus.mjs content/<area>/<condition> [--min 2]   → writes consensus.csv, prints what's unresolved.
+import { unread, say } from './check-record.mjs'; // an "incomplete" verdict is no reading yet
 import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { stamp, rowsFile } from './rights.mjs';
@@ -33,7 +34,7 @@ const own = [];
 const held = new Set(existsSync(join(dir, 'numbers.csv')) ? objs(join(dir, 'numbers.csv')).filter(r => r.result === 'held').map(r => r.row) : []);
 claims.forEach((c, i) => {
   const n = String(i + 2), seen = [], yes = [], why = [];
-  by.forEach((m, k) => { const r = m[n]; if (!r || !r.verdict) return;
+  by.forEach((m, k) => { const r = m[n]; if (!r || !r.verdict || unread(r)) return;
     // A verdict with a stamp counts only for the wording it judged. One without (written before stamps) counts as before.
     if (wroteIt(models[k], i + 2)) { own.push(`row ${n}: ${models[k]} wrote it, so its verdict does not count`); return; }
     if (r.stamp && r.stamp !== stamp(c)) { stale.push(`row ${n}: ${models[k]} read an earlier wording`); return; } seen.push(models[k]);
@@ -42,7 +43,7 @@ claims.forEach((c, i) => {
   // A row held by the numbers check (a dose, threshold or time window with no second source) is not agreed, whatever the checkers said
   const seated = !!seat(seen);
   const status = seated && seen.length >= MIN && yes.length === seen.length ? (held.has(n) ? 'held' : 'agreed') : 'unresolved';
-  if (status === 'unresolved') unresolved.push(`row ${n}: ${seen.length < MIN ? `only ${seen.length} of ${MIN} checkers` : !seated ? `no check by ${emptySeats(seen).join(' or ')}` : why.join(' | ')}`);
+  if (status === 'unresolved') unresolved.push(`row ${n}: ${seen.length < MIN ? `only ${seen.length} of ${MIN} checkers` : !seated ? `no check by ${emptySeats(seen).join(' or ')}` : say(why.join(' | '))}`);
   out.push([n, status, q(seen.join(' ')), q(yes.join(' ')), q(why.join(' | '))].join(','));
 });
 writeFileSync(join(dir, 'consensus.csv'), out.join('\n') + '\n');

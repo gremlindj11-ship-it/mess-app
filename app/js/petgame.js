@@ -57,7 +57,7 @@ function pgSay() { const h = document.getElementById('pghelp'); if (!h || !PG) r
 function pgReady() { const r = document.getElementById('pgready'); if (!PG || !r || PG.ready) return; PG.ready = true; r.innerHTML = `<span>The wait is over. Over to you.</span><button class="btn sm pri" data-a="petgameclose">Back to it</button>`; r.hidden = false; }
 function petGameClose() {
   if (!PG) return; if (PG.raf) cancelAnimationFrame(PG.raf); clearInterval(PG.watch); const from = PG.from; PG = null; const m = document.getElementById('pgbox'); if (m) m.remove();
-  const b = document.querySelector('.petwait[data-petwait="' + from + '"] [data-a="petgame"]') || document.querySelector('#lecbox [data-a="lecclose"]') || document.querySelector('#packbox button, #packbox [href]') || (ui.askOpen && document.getElementById('askin')) || document.querySelector('.ask'); // the wait may have ended while playing: go back to what it was for
+  const b = document.querySelector('.petwait[data-petwait="' + from + '"] [data-a="petgame"]') || document.querySelector('#lecbox [data-a="lecclose"]') || document.querySelector('#packbox button, #packbox [href]') || (ui.askOpen && document.getElementById('askin')) || askEl(); // the wait may have ended while playing: go back to what it was for
   if (b) try { b.focus({ preventScroll: true }); } catch (e) { }
 }
 function petGameOpen(from) {

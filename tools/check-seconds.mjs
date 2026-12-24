@@ -16,6 +16,7 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { checkTopic, figures } from './check-numbers.mjs';
 import { byId, maySave, maySecond, objs, allowSend } from './rights.mjs';
+import { ON, say, verdictOf, clean, isFull, unread, recordByHand } from './check-record.mjs'; // saves every check in full when CHECK_RECORDS is on
 import { seat } from './checkers.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), SRC = join(ROOT, 'content', 'open-sources'), OPEN = join(ROOT, 'content', 'open');
@@ -53,7 +54,7 @@ export function pairs(dir) {
 }
 const verdictsBy = (dir, name) => { const f = join(dir, `numbers-review.${name}.csv`); return existsSync(f) ? new Map(objs(readFileSync(f, 'utf8')).map(r => [key(r), r])) : new Map(); };
 // who has judged a pair as it stands (same statement, figure and sentence)
-export function judged(dir, p) { const acc = [], rej = []; for (const n of readersIn(dir)) { const v = verdictsBy(dir, n).get(key(p)); if (v && v.stamp === p.stamp) (v.verdict === 'accepted' ? acc : rej).push(n); } return { acc, rej }; }
+export function judged(dir, p) { const acc = [], rej = []; for (const n of readersIn(dir)) { const v = verdictsBy(dir, n).get(key(p)); if (v && !unread(v) && v.stamp === p.stamp) (v.verdict === 'accepted' ? acc : rej).push(n); } return { acc, rej }; }
 
 // Planted false pairs: a real pair with the figure in its sentence changed, and a statement set against another pair's sentence
 const flipNum = (s, fig) => { const n = (String(fig).match(/\d+(?:\.\d+)?/) || [])[0]; if (!n) return ''; const re = new RegExp(`(?<![\\d.])${n.replace('.', '\\.')}(?![\\d.])`); const t = String(s).replace(re, String(Math.round(parseFloat(n) * 3 + 7))); return t !== s ? t : ''; };
@@ -97,6 +98,9 @@ if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   // pairs the pre-filter (tools/seconds-filter.mjs) rejected as they stand are not sent: they stay held, as a judge rejection leaves them
   const ps = PACKET ? all.filter(p => !judged(dir, p).rej.includes('filter')) : all;
   if (PACKET && all.length > ps.length) console.log(`  ${all.length - ps.length} of ${all.length} pairs left out: the pre-filter rejected them`);
+  const SPEC = { checks: CHECKS, pass: 'accepted', na: false };
+  // --real-map: the packet id of each real pair with its own name and stamp, for the private record (tools/check-record.mjs)
+  if (args.includes('--real-map')) { process.stdout.write(JSON.stringify({ spec: SPEC, real: Object.fromEntries(all.map(p => [item(p).id, [key(p), p.stamp]])) })); process.exit(0); }
   if (!PACKET) { for (const p of ps) { const j = judged(dir, p); console.log(`  row ${p.row} ${p.figure} (${p.where}, ${p.from}): ${j.acc.length ? 'accepted by ' + j.acc.join(', ') : ''}${j.rej.length ? ' rejected by ' + j.rej.join(', ') : ''}${!j.acc.length && !j.rej.length ? 'not judged' : ''}`); } console.log(`${basename(dir)}: ${ps.length} pairs for the judge`); process.exit(0); }
   allowSend(objs(readFileSync(join(dir, 'statements.csv'), 'utf8')), 'make or mark a second-source packet for a model');
   if (!ps.length) { console.log(`✓ ${dir}: no figure pairs to judge; nothing to send`); process.exit(0); }
@@ -107,16 +111,20 @@ if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   if (writersOf(dir).includes(NAME.replace(/^azure-/, ''))) { console.log(`✗ ${NAME} wrote rows of this topic, so it can't judge their figures`); process.exit(1); }
   const was = JSON.parse(readFileSync(PACKET, 'utf8')).items.map(i => i.id).sort().join(); if (was !== items.map(i => i.id).sort().join()) { console.log('✗ the pairs have changed since this packet was made. Make a new packet.'); process.exit(1); }
   const raw = JSON.parse(readFileSync(ANSWERS, 'utf8')), by = Object.fromEntries((Array.isArray(raw) ? raw : raw.items || []).map(a => [a.id, a]));
+  if (!process.env.CHECK_RECORDED) recordByHand({ topic: basename(dir), kind: 'seconds', spec: SPEC, template: PROMPT, key: 'id', id: (x) => { const o = ps.find(p => item(p).id === x.id); return { item: x.id, id: o ? key(o) : '', stamp: o ? o.stamp : '', planted: !o }; } }, { name: NAME, text: readFileSync(PACKET, 'utf8'), raw: readFileSync(ANSWERS, 'utf8'), items, answers: Object.values(by) });
   const missing = items.filter(i => !by[i.id]); if (missing.length) { console.log(`✗ ${missing.length} items have no answer. Nothing was saved.`); process.exit(1); }
-  const verdict = (a) => String(a.verdict).toLowerCase().trim() === 'accepted' && CHECKS.every(k => /^yes/i.test(String(a[k] || '').trim())) ? 'accepted' : 'rejected';
+  if (ON) for (const k of Object.keys(by)) by[k] = clean(by[k], SPEC);
+  const verdict = (a) => ON ? { pass: 'accepted', fail: 'rejected', incomplete: 'incomplete', none: 'incomplete' }[verdictOf(a, SPEC)] : String(a.verdict).toLowerCase().trim() === 'accepted' && CHECKS.every(k => /^yes/i.test(String(a[k] || '').trim())) ? 'accepted' : 'rejected';
   const fooled = plants.filter(p => verdict(by[p.id]) === 'accepted');
   if (fooled.length) { console.log(`✗ ${NAME} accepted ${fooled.length} of ${plants.length} planted false pairs, so this read can't be trusted. Nothing was saved.`); fooled.forEach(p => console.log(`  accepted plant: ${p.figure} in "${p.statement.slice(0, 70)}…" against "${p.source_sentence.slice(0, 120)}…"`)); process.exit(1); }
+  const open = ON ? plants.filter(p => verdict(by[p.id]) !== 'rejected') : []; if (open.length) { console.log(`✗ ${NAME} left ${open.length} of ${plants.length} planted false pairs unfinished, so this read doesn't show they were caught. Nothing was saved; ask again.`); process.exit(1); }
   const out = join(dir, `numbers-review.${NAME}.csv`), keep = verdictsBy(dir, NAME);
-  for (const p of ps) { const a = by[item(p).id]; keep.set(key(p), { row: p.row, figure: p.figure, where: p.where, verdict: verdict(a), stamp: p.stamp, ...Object.fromEntries(CHECKS.map(k => [k, String(a[k] || '').toLowerCase().trim()])), notes: a.notes || '' }); }
+  for (const p of ps) { const a = by[item(p).id], o = keep.get(key(p)); if (verdict(a) === 'incomplete' && o && o.stamp === p.stamp && isFull(o, SPEC)) continue; keep.set(key(p), { row: p.row, figure: p.figure, where: p.where, verdict: verdict(a), stamp: p.stamp, ...Object.fromEntries(CHECKS.map(k => [k, String(a[k] || '').toLowerCase().trim()])), notes: a.notes || '' }); }
   const C = ['row', 'figure', 'where', 'verdict', 'stamp', ...CHECKS, 'notes'];
   writeFileSync(out, C.join(',') + '\n' + [...keep.values()].map(r => C.map(c => cq(r[c])).join(',')).join('\n') + '\n');
-  const c = consensus(dir), bad = ps.filter(p => verdict(by[item(p).id]) !== 'accepted');
-  console.log(`✓ ${out}: ${ps.length - bad.length} accepted, ${bad.length} rejected (judged by ${NAME}; caught ${plants.length} of ${plants.length} planted false pairs). numbers-review.csv: ${c.accepted} pairs now accepted by two checkers, ${c.rejected} newly rejected.`);
-  bad.forEach(p => console.log(`  rejected row ${p.row} ${p.figure} (${p.where}): ${String(by[item(p).id].notes).slice(0, 200)}`));
+  const c = consensus(dir), bad = ps.filter(p => verdict(by[item(p).id]) === 'rejected'), blank = ps.filter(p => verdict(by[item(p).id]) === 'incomplete');
+  console.log(`✓ ${out}: ${ps.length - bad.length - blank.length} accepted, ${bad.length} rejected (judged by ${NAME}; caught ${plants.length} of ${plants.length} planted false pairs). numbers-review.csv: ${c.accepted} pairs now accepted by two checkers, ${c.rejected} newly rejected.`);
+  bad.forEach(p => console.log(`  rejected row ${p.row} ${p.figure} (${p.where}): ${say(String(by[item(p).id].notes).slice(0, 200))}`));
+  if (blank.length) console.log(`  incomplete, so not read yet: ${blank.map(p => `row ${p.row} ${p.figure}`).join(', ')}. Ask a checker from another family`);
   process.exit(0);
 }

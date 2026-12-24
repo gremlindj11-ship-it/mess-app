@@ -10,8 +10,9 @@
 // every accepted pair, and every rejection names its score so it can be audited.
 //
 //   node tools/seconds-filter.mjs content/open/<topic> [more folders]   needs @huggingface/transformers (the workflow installs it)
+import { ON, needPlace, recordOther } from './check-record.mjs'; // saves every score when CHECK_RECORDS is on
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { join } from 'node:path';
+import { join, basename } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { objs } from './rights.mjs';
 
@@ -29,6 +30,7 @@ export async function filterTopic(dir, score, { pairs, judged }) {
     const old = keep.get(key(p)); if (old && old.stamp === p.stamp) continue;                  // already scored as it stands
     const j = judged(dir, p); if (j.acc.length || j.rej.some(n => n !== NAME)) continue;       // a judge has already read it as it stands
     const s = await score(p.sentence, p.statement); scored++;
+    if (ON) recordOther({ kind: 'seconds filter', topic: basename(dir), id: key(p), stamp: p.stamp, attempt: 1, provider: 'run here', model_asked: MODEL, model_answered: MODEL, length_limit: 'not set', tokens: 'not reported', stop: 'not reported', planted: false, sent: { sentence: p.sentence, statement: p.statement }, raw: s, verdict: s < THRESHOLD ? 'fail' : 'none' });
     if (s < THRESHOLD) { keep.set(key(p), { row: p.row, figure: p.figure, where: p.where, verdict: 'rejected', stamp: p.stamp, notes: `filter (${MODEL}): support score ${s.toFixed(3)}, below ${THRESHOLD}; not sent to the judge` }); dropped++; }
     else { keep.delete(key(p)); passed++; }
   }
@@ -65,6 +67,7 @@ export async function selfTest(score) {
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   const dirs = process.argv.slice(2).filter(d => existsSync(join(d, 'statements.csv')));
   if (!dirs.length) { console.log('Usage: node tools/seconds-filter.mjs content/open/<topic> [more]'); process.exit(1); }
+  needPlace();
   const { pairs, judged, consensus } = await import('./check-seconds.mjs');
   let pipeline; try { ({ pipeline } = await import('@huggingface/transformers')); } catch { console.log('… filter skipped: @huggingface/transformers is not installed; the judge reads every pair'); process.exit(0); }
   const nli = await pipeline('zero-shot-classification', MODEL);
@@ -72,12 +75,14 @@ if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   const bad = await selfTest(score); if (bad) { console.log(`… filter skipped: ${bad}; the judge reads every pair`); process.exit(0); }
   for (const d of dirs) { const r = await filterTopic(d, score, { pairs, judged }); consensus(d); console.log(`✓ ${d}: filter scored ${r.scored} of ${r.total} pairs; ${r.dropped} below ${THRESHOLD} marked rejected (not sent to the judge), ${r.passed} go to the judge`); }
   // The reranker runs only with Cloudflare credentials (the workflow passes them to the seconds step), and stops at its cap.
-  const acct = process.env.CLOUDFLARE_ACCOUNT_ID, tok = process.env.CF_RERANK_TOKEN || process.env.CLOUDFLARE_API_TOKEN; let neurons = 0;
+  const acct = process.env.CLOUDFLARE_ACCOUNT_ID, tok = process.env.CF_RERANK_TOKEN || process.env.CLOUDFLARE_API_TOKEN; let neurons = 0, now = '';
   if (acct && tok) {
     const rank = async (query, texts) => { if (neurons > RERANK_CAP) throw new Error('rerank cap reached');
-      const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${acct}/ai/run/${RERANK}`, { method: 'POST', headers: { authorization: 'Bearer ' + tok, 'content-type': 'application/json' }, body: JSON.stringify({ query, contexts: texts.map(text => ({ text })) }), signal: AbortSignal.timeout(60000) });
-      if (!r.ok) throw new Error('rerank HTTP ' + r.status); const j = await r.json(); neurons += (query.length + texts.join(' ').length) / 4 * 0.000283;
+      let r = null, raw = ''; const log = () => { if (ON) recordOther({ kind: 'seconds reranker', topic: basename(now), attempt: 1, provider: 'cloudflare', model_asked: RERANK, model_answered: RERANK, length_limit: 'not set', tokens: 'not reported', stop: r ? 'not reported' : 'error', http: r ? r.status : 'not reported', planted: false, sent: { query, texts }, raw, verdict: 'none' }); };
+      try { r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${acct}/ai/run/${RERANK}`, { method: 'POST', headers: { authorization: 'Bearer ' + tok, 'content-type': 'application/json' }, body: JSON.stringify({ query, contexts: texts.map(text => ({ text })) }), signal: AbortSignal.timeout(60000) });
+      if (ON) raw = await r.text(); } finally { log(); }
+      if (!r.ok) throw new Error('rerank HTTP ' + r.status); const j = ON ? JSON.parse(raw) : await r.json(); neurons += (query.length + texts.join(' ').length) / 4 * 0.000283;
       const out = new Array(texts.length).fill(0); for (const x of (j.result?.response || [])) out[x.id] = x.score; return out; };
-    for (const d of dirs) { try { const r = await rerankTopic(d, rank, { pairs, judged }); if (r.dropped) consensus(d); console.log(`✓ ${d}: reranker kept the top ${TOP} pairs per figure row; ${r.dropped} more marked rejected this round`); } catch (e) { console.log(`… ${d}: reranker skipped (${e.message}); the judge reads every pair the filter let through`); } }
+    for (const d of dirs) { now = d; try { const r = await rerankTopic(d, rank, { pairs, judged }); if (r.dropped) consensus(d); console.log(`✓ ${d}: reranker kept the top ${TOP} pairs per figure row; ${r.dropped} more marked rejected this round`); } catch (e) { console.log(`… ${d}: reranker skipped (${ON ? 'see the private record' : e.message}); the judge reads every pair the filter let through`); } }
   } else console.log('… reranker skipped: no Cloudflare credentials');
 }

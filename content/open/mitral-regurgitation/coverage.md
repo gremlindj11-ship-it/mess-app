@@ -2,8 +2,8 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 25. **Agreed by two: 25.**
-- Checklist items: 44. **With an agreed statement: 13.** Partly: 18. Written but not agreed: 2. Nothing found in the sources: 11.
+- Statements written: 34. Checked by at least one checker: 25. **Agreed by two: 25.**
+- Checklist items: 46. **With an agreed statement: 13.** Partly: 18. Written but not agreed: 5. Nothing found in the sources: 10.
 
 | Source | Statements | Agreed |
 |---|---|---|
@@ -12,6 +12,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-mitral-valve-problems | 8 | 6 |
 | pmc8878614 | 1 | 1 |
 | pmc13540021 | 2 | 0 |
+| pmc13201851 | 2 | 0 |
+| pmc12693287 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -39,8 +41,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 22 | Drug treatment | What medicines can achieve in mitral regurgitation | partly | 19 |
 | 23 | Drug treatment | Heart failure treatment in secondary mitral regurgitation | nothing found |  |
 | 24 | Valve repair or replacement | When valve intervention is considered | partly | 20 |
-| 25 | Valve repair or replacement | Surgical repair and replacement | partly | 20 |
-| 26 | Valve repair or replacement | Catheter-based edge-to-edge repair | nothing found |  |
+| 25 | Valve repair or replacement | Surgical repair and replacement | partly | 20, 34 |
+| 26 | Valve repair or replacement | Catheter-based edge-to-edge repair | written, not agreed | 35 |
 | 27 | Emergencies and referral | When acute mitral regurgitation needs urgent assessment | partly | 21 |
 | 28 | Emergencies and referral | When to refer for specialist valve assessment | partly | 22 |
 | 29 | Special groups | Assessing severe primary regurgitation without symptoms | partly | 23 |
@@ -59,3 +61,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 42 | Elsewhere in the world | Mitral regurgitation in populations where rheumatic heart disease is common | agreed | 7 |
 | 43 | Elsewhere in the world | Access to diagnosis and valve care in rheumatic-endemic settings | partly | 26 |
 | 44 | Must know | Sudden severe regurgitation: emergency care | written, not agreed | 30, 31 |
+| 45 | Audit | When surgery is needed without symptoms | written, not agreed | 32 |
+| 46 | Audit | When surgery is needed with symptoms | written, not agreed | 33 |

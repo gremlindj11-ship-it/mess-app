@@ -131,7 +131,7 @@ function pfOpen() {
   m.addEventListener('change', (e) => { if (e.target.matches('[data-pfnums]')) { pfSave({ nums: e.target.checked }); pfPaint('[data-pfnums]'); } });
   pfPaint('[data-a="pfgo"], [data-a="pfstop"]'); pfLoad(); if (!pfRoomT) pfRoomT = setInterval(pfRoomTick, 200); if (PF && !pfT) pfT = setInterval(pfTick, 500);
 }
-function pfClose() { const m = document.getElementById('pfbox'); if (!m) return; m.remove(); const b = document.querySelector('.ask'); if (b) try { b.focus({ preventScroll: true }); } catch (e) { } }
+function pfClose() { const m = document.getElementById('pfbox'); if (!m) return; m.remove(); const b = askEl(); if (b) try { b.focus({ preventScroll: true }); } catch (e) { } }
 document.addEventListener('keydown', (e) => {
   const m = document.getElementById('pfbox'); if (!m) return;
   if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); pfClose(); return; }
