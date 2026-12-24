@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 103. Checked by at least one checker: 95. **Agreed by two: 59.**
-- Checklist items: 53. **With an agreed statement: 37.** Partly: 3. Written but not agreed: 10. Nothing found in the sources: 3.
+- Statements written: 103. Checked by at least one checker: 103. **Agreed by two: 51.**
+- Checklist items: 53. **With an agreed statement: 33.** Partly: 3. Written but not agreed: 14. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-high-blood-pressure | 7 | 7 |
-| bihs-2025-resistant | 37 | 21 |
-| bihs-2024-young-onset | 21 | 13 |
-| bihs-2025-thresholds-targets | 6 | 3 |
+| nhs-high-blood-pressure | 7 | 5 |
+| bihs-2025-resistant | 37 | 18 |
+| bihs-2024-young-onset | 21 | 11 |
+| bihs-2025-thresholds-targets | 6 | 2 |
 | bihs-2024-referral-management | 7 | 5 |
 | clinmed-2026-secondary-hypertension | 7 | 3 |
 | bihs-2023-hypertensive-crisis | 10 | 7 |
@@ -21,8 +21,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
-| 1 | Definition and measurement | The clinic blood pressure that counts as high | agreed | 2 |
-| 2 | Definition and measurement | The home or ambulatory blood pressure that counts as high | agreed | 2, 74 |
+| 1 | Definition and measurement | The clinic blood pressure that counts as high | written, not agreed | 2 |
+| 2 | Definition and measurement | The home or ambulatory blood pressure that counts as high | written, not agreed | 2, 74 |
 | 3 | Definition and measurement | Stages or grades of hypertension | nothing found |  |
 | 4 | Definition and measurement | How to measure blood pressure properly | agreed | 3, 4, 5, 6, 7, 8, 9 |
 | 5 | Definition and measurement | Confirming the diagnosis with ambulatory or home monitoring | agreed | 10, 11, 12 |
@@ -47,7 +47,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 24 | Lifestyle | Salt | agreed | 51, 52, 54, 55 |
 | 25 | Lifestyle | Weight and exercise | agreed | 53, 54 |
 | 26 | Lifestyle | Alcohol, smoking, caffeine and diet | agreed | 54, 55, 56, 57 |
-| 27 | Drug treatment | When to start drug treatment | agreed | 58, 59, 60, 61 |
+| 27 | Drug treatment | When to start drug treatment | written, not agreed | 58, 59, 60, 61 |
 | 28 | Drug treatment | First drug: which class, by age, ethnicity and diabetes | partly | 62, 63 |
 | 29 | Drug treatment | Steps 2 and 3: combinations | partly | 64, 65, 74 |
 | 30 | Drug treatment | Step 4: spironolactone, then alpha or beta blocker | agreed | 66, 67, 68 |
@@ -56,7 +56,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 33 | Drug treatment | Side effects and cautions of the main classes | agreed | 68, 69, 70 |
 | 34 | Drug treatment | Blood tests after starting or changing drugs | written, not agreed | 67 |
 | 35 | Drug treatment | Adherence and review | agreed | 64, 73 |
-| 36 | Resistant hypertension | What resistant hypertension is | agreed | 74, 75 |
+| 36 | Resistant hypertension | What resistant hypertension is | written, not agreed | 74, 75 |
 | 37 | Resistant hypertension | Pseudo-resistance | agreed | 73, 76 |
 | 38 | Emergencies and referral | Severe hypertension: the threshold and what to do | agreed | 83, 84 |
 | 39 | Emergencies and referral | Hypertensive emergency and malignant (accelerated) hypertension | agreed | 49, 85, 86 |

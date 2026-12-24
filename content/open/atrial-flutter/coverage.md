@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 39. Checked by at least one checker: 23. **Agreed by two: 20.**
-- Checklist items: 38. **With an agreed statement: 7.** Partly: 11. Written but not agreed: 8. Nothing found in the sources: 12.
+- Statements written: 40. Checked by at least one checker: 36. **Agreed by two: 33.**
+- Checklist items: 38. **With an agreed statement: 10.** Partly: 16. Written but not agreed: 0. Nothing found in the sources: 12.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| pmc11262378 | 39 | 20 |
+| pmc11262378 | 40 | 33 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -28,24 +28,24 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 15 | Assessment | ECG recognition of flutter | partly | 20, 21, 22, 27 |
 | 16 | Assessment | Monitoring when the rhythm is intermittent | nothing found |  |
 | 17 | Assessment | Echocardiography and associated disease | partly | 16 |
-| 18 | Assessment | Blood tests and reversible contributors | written, not agreed | 32 |
+| 18 | Assessment | Blood tests and reversible contributors | partly | 32 |
 | 19 | Assessment | Stroke-risk assessment | nothing found |  |
 | 20 | Lifestyle | Physical activity and cardiovascular health | nothing found |  |
 | 21 | Lifestyle | Avoiding relevant triggers | nothing found |  |
-| 22 | Drug treatment | Rate-control options and limitations | written, not agreed | 30, 34, 35, 36, 37 |
-| 23 | Drug treatment | Rhythm conversion and cardioversion | written, not agreed | 25, 26, 39 |
-| 24 | Drug treatment | Catheter ablation and its role | written, not agreed | 31, 32, 36 |
-| 25 | Emergencies and referral | Recognising an unstable presentation | written, not agreed | 26 |
-| 26 | Emergencies and referral | Stroke prevention and urgent specialist assessment | written, not agreed | 25, 38 |
+| 22 | Drug treatment | Rate-control options and limitations | partly | 30, 34, 35, 36, 37, 41 |
+| 23 | Drug treatment | Rhythm conversion and cardioversion | partly | 25, 26, 39 |
+| 24 | Drug treatment | Catheter ablation and its role | agreed | 31, 32, 36 |
+| 25 | Emergencies and referral | Recognising an unstable presentation | partly | 26 |
+| 26 | Emergencies and referral | Stroke prevention and urgent specialist assessment | partly | 25, 38 |
 | 27 | Outcomes | Complications recurrence and subsequent arrhythmias | partly | 4, 5, 23 |
 | 28 | Confused with | Flutter compared with atrial fibrillation | nothing found |  |
 | 29 | Confused with | Flutter compared with other supraventricular tachycardias | nothing found |  |
 | 30 | Confused with | Flutter compared with sinus or focal atrial tachycardia | nothing found |  |
-| 31 | Often missed | Flutter waves hidden with two-to-one conduction | written, not agreed | 27 |
-| 32 | Often missed | Coexisting or subsequent atrial fibrillation | partly | 3, 15, 38, 40 |
+| 31 | Often missed | Flutter waves hidden with two-to-one conduction | agreed | 27 |
+| 32 | Often missed | Coexisting or subsequent atrial fibrillation | agreed | 3, 15, 38, 40 |
 | 33 | Often missed | Clinically important flutter with few symptoms | nothing found |  |
 | 34 | Why | Why an organised atrial circuit causes rapid activation | agreed | 7, 12, 13, 14 |
 | 35 | Why | Why ventricular rate differs from atrial rate | agreed | 19, 22, 28 |
-| 36 | Why | Why rate control can be difficult | written, not agreed | 30, 35 |
+| 36 | Why | Why rate control can be difficult | partly | 30, 35, 41 |
 | 37 | Elsewhere in the world | Regional burden and presentation of atrial flutter | nothing found |  |
 | 38 | Elsewhere in the world | Detection and care of atrial flutter where resources are limited | nothing found |  |

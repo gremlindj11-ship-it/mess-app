@@ -1,145 +1,228 @@
 {
- "topic": "Stroke",
- "shape": "emergency",
- "writer": "gpt",
- "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
- "covers": "It covers emergency recognition, stroke types, risk factors, assessment, recovery and prevention.",
- "not_covered": "The gaps list the diagnostic and treatment decisions outside the agreed statements.",
- "idea": "A stroke happens when blood stops flowing to part of the brain and needs urgent hospital medical help. In acute ischaemic stroke, “time is brain” refers to saving the penumbra, brain tissue that is ischaemic and still viable.",
- "idea_rows": [2, 23],
- "steps": [
-  {
-   "h": "How to recognise a stroke",
-   "section": "Presentation",
-   "pts": [
-    { "row": 2, "short": "In stroke, blood stops reaching part of the brain. It can affect speech/movement and recovery can be long. Urgent hospital care is needed as it can be fatal." }
-   ],
-   "flow": {
-    "cap": "FAST for the main symptoms, which can begin suddenly",
-    "claims": [3],
-    "steps": [
-     { "t": "Face. One side of the face may droop, making it hard to smile." },
-     { "t": "Arms. One arm may be weak or numb so the person cannot lift both arms fully and keep them raised." },
-     { "t": "Speech. Speech may be slurred or sound confused." },
-     { "t": "Time to call 999." }
+  "topic": "Stroke",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
+  "covers": "It covers what happens in the brain, recognising a stroke, TIA, clot beside bleed and what each needs first, who is at risk, and preventing another.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "A stroke happens when blood stops flowing to part of the brain. An ischaemic stroke is caused by a blood clot and is the most common type. A haemorrhagic stroke occurs when a blood vessel bursts.",
+  "idea_rows": [
+    2,
+    15,
+    16
+  ],
+  "predict": {
+    "q": "Someone's face drooped and their speech slurred, but it has all gone back to normal. Is the danger over?",
+    "opts": [
+      "No, it is a warning sign of an increased risk of a full stroke",
+      "Yes, once the symptoms have gone the risk has passed",
+      "Yes, unless the same symptoms come back"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "A transient ischaemic attack (TIA) is a warning sign of an increased risk of a full stroke in the near future, with the highest risk in the days and weeks after it.",
+    "rows": [
+      35
     ]
-   },
-   "table": {
-    "cap": "Other signs of stroke",
-    "head": ["Where it shows", "What it can look like"],
-    "rows": [
-     ["Movement and sensation", "Weakness or numbness down one side of the body"],
-     ["Sight", "Blurred vision or loss of sight in one or both eyes"],
-     ["Language and thinking", "Difficulty speaking or thinking of words, confusion or memory loss"],
-     ["Other symptoms", "Dizziness or falling over, a severe headache, or feeling or being sick"]
-    ],
-    "claims": [4]
-   }
   },
-  {
-   "h": "What interrupts blood flow",
-   "section": "Pathophysiology",
-   "bridge": "The type of stroke depends on what happens to the blood vessel.",
-   "pts": [
-    { "row": 15 },
-    { "row": 16 },
-    { "row": 23 }
-   ],
-   "table": {
-    "cap": "Ischaemic and haemorrhagic stroke",
-    "head": ["Type", "What happens"],
-    "rows": [
-     ["Ischaemic", "A blood clot blocks blood flow to the brain. This is the most common type."],
-     ["Haemorrhagic", "A blood vessel bursts."]
+  "explain": {
+    "q": "Stroke symptoms have fully gone. Why does it still matter?",
+    "check": [
+      "A TIA is a warning sign of an increased risk of a full stroke",
+      "The risk is highest in the days and weeks after it",
+      "Aspirin will probably be given straight after a TIA"
     ],
-    "claims": [15, 16],
-    "rule": "A clot that blocks blood flow causes an ischaemic stroke. A burst blood vessel causes a haemorrhagic stroke."
-   }
-  },
-  {
-   "h": "Who is at higher risk",
-   "section": "Pathophysiology",
-   "bridge": "Stroke can happen at any age, and some conditions increase risk.",
-   "pts": [
-    { "row": 10, "short": "CVD, esp. hypertension/AF, is a leading ischaemic stroke cause. Cardiologists help other specialists on acute admission and traditionally focus on prevention." },
-    { "row": 12 },
-    { "row": 13 },
-    { "row": 7 },
-    { "row": 8 },
-    { "row": 9 }
-   ],
-   "more": [ { "row": 11 } ]
-  },
-  {
-   "h": "How the stroke type is assessed",
-   "section": "Investigations",
-   "bridge": "Tests after a suspected stroke can show what type of stroke it was.",
-   "pts": [
-    { "row": 14, "short": "Suspected stroke prompts tests e.g. blood tests, CT/MRI/ultrasound in and around the brain, and ECG to check the heart. Tests can show the stroke type." },
-    { "row": 24, "short": "A review of global stroke guidance found most recommendations from high-income countries. Most omitted comorbidity, resource implications or implementation." }
-   ],
-   "table": {
-    "cap": "Stroke care with different levels of resources",
-    "head": ["Service level", "Resources and care"],
     "rows": [
-     ["Minimal", "Local clinic staffed mainly by non-physicians, with scarce laboratory and diagnostic studies. Emphasis on bedside clinical skills, teaching and prevention."],
-     ["Essential", "Access to CT, physicians and possible acute thrombolytic therapy, with potentially limited stroke expertise."],
-     ["Advanced", "Multidisciplinary stroke expertise, multimodal imaging and comprehensive treatments including endovascular thrombectomy."]
-    ],
-    "claims": [25]
-   }
+      35,
+      36
+    ]
   },
-  {
-   "h": "How recovery and prevention fit together",
-   "section": "Management",
-   "bridge": "Some stroke medicines are given long term.",
-   "pts": [
-    { "row": 19 },
-    { "row": 20, "short": "After a stroke or TIA, changes such as stopping smoking, a balanced diet, exercise and less alcohol can help reduce the chance of another stroke." }
-   ],
-   "table": {
-    "cap": "What a home recovery plan after discharge may include",
-    "head": ["Area", "Support"],
-    "rows": [
-     ["Movement and one-sided numbness", "Physiotherapy and exercises"],
-     ["Anxiety, depression and tiredness", "Cognitive behavioural therapy (CBT)"],
-     ["Memory, concentration, thinking and mood", "Cognitive rehabilitation"],
-     ["Speech, swallowing or vision", "Exercises"],
-     ["Bowel or bladder problems", "Advice, exercises and medicines"]
+  "steps": [
+    {
+      "h": "What is happening in the brain?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "A stroke happens when blood stops flowing to part of the brain. It can affect speech and movement, can be life-threatening and needs urgent hospital medical help."
+        },
+        {
+          "row": 23
+        }
+      ]
+    },
+    {
+      "h": "Would you recognise it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 3,
+          "short": "The main symptoms can begin suddenly: facial weakness, with one side drooping; being unable to lift both arms and keep them raised; and slurred or confused speech. FAST: face, arms, speech, time to call 999."
+        },
+        {
+          "row": 4,
+          "short": "Other signs include weakness or numbness down one side, blurred vision or loss of sight, difficulty speaking or thinking of words, confusion and memory loss, dizziness or falling, a severe headache, and feeling or being sick."
+        }
+      ]
+    },
+    {
+      "h": "The symptoms have gone. Is it over?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 35
+        },
+        {
+          "row": 36
+        }
+      ]
+    },
+    {
+      "h": "Clot or bleed: why does it matter?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 14,
+          "short": "If a stroke is suspected, tests include blood tests, CT, MRI and ultrasound scans in and around the brain, and an ECG. These tests can show the stroke type."
+        },
+        {
+          "row": 27
+        }
+      ],
+      "table": {
+        "cap": "The two types of stroke",
+        "head": [
+          "Type",
+          "What happens",
+          "An early treatment decision"
+        ],
+        "rows": [
+          [
+            "Ischaemic",
+            "A blood clot blocks blood flow to the brain",
+            "Eligible patients should receive intravenous thrombolysis, even if mechanical thrombectomy is being considered"
+          ],
+          [
+            "Haemorrhagic",
+            "A blood vessel bursts",
+            "If a spontaneous intracerebral haemorrhage is associated with an anticoagulant, stop it immediately and reverse its effect as soon as possible"
+          ]
+        ],
+        "claims": [
+          15,
+          16,
+          27,
+          29
+        ],
+        "rule": "A clot blocks the vessel in one and the vessel bursts in the other."
+      },
+      "more": [
+        {
+          "row": 25,
+          "short": "Stroke services range from minimal-resource clinics staffed mainly by non-physicians, to essential services with CT and possible thrombolysis, to advanced services with multidisciplinary expertise and endovascular thrombectomy."
+        },
+        {
+          "row": 24,
+          "short": "In a review of stroke guidelines worldwide, most recommendations came from high-income countries, and most did not consider comorbidity, resource implications or implementation."
+        }
+      ]
+    },
+    {
+      "h": "Who is at higher risk?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Cardiovascular diseases, especially hypertension and atrial fibrillation, are among the most frequent causes of ischaemic stroke."
+        },
+        {
+          "row": 12
+        },
+        {
+          "row": 13
+        }
+      ],
+      "more": [
+        {
+          "row": 9
+        },
+        {
+          "row": 7
+        },
+        {
+          "row": 8
+        }
+      ]
+    },
+    {
+      "h": "What stops the next one?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19
+        },
+        {
+          "row": 31,
+          "short": "Anticoagulants, which help to prevent blood clots, are usually offered to people whose TIA was caused by a blood clot in the heart, often due to atrial fibrillation."
+        },
+        {
+          "row": 32,
+          "short": "After a TIA, a statin may be offered even if cholesterol is not particularly high, because statins may also help to reduce the risk of stroke whatever the cholesterol level."
+        },
+        {
+          "row": 20,
+          "short": "After a stroke or TIA, people are at higher risk of another stroke. They can lower the risk by quitting smoking, eating a balanced diet, exercising, cutting down alcohol and taking medicines for underlying conditions."
+        },
+        {
+          "row": 37
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "After discharge, a home recovery plan may include physiotherapy, CBT for anxiety, depression and tiredness, cognitive rehabilitation, exercises for speech, swallowing and vision, and help with bowel or bladder problems."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A TIA is a warning sign of an increased risk of a full stroke, highest in the days and weeks after it.",
+    "In acute ischaemic stroke, eligible patients should receive intravenous thrombolysis even if mechanical thrombectomy is being considered.",
+    "If a spontaneous intracerebral haemorrhage is associated with an anticoagulant, stop the anticoagulant immediately and reverse its effect as soon as possible."
+  ],
+  "remember_rows": [
+    [
+      35
     ],
-    "claims": [21]
-   }
-  }
- ],
- "remember": [
-  "FAST is face, arms, speech and time to call 999.",
-  "An ischaemic stroke involves a blood clot blocking blood flow to the brain. A haemorrhagic stroke happens when a blood vessel bursts.",
-  "After a stroke or TIA, changes such as stopping smoking, a balanced diet, exercise and less alcohol can help reduce the chance of another stroke."
- ],
- "remember_rows": [[3], [15, 16], [20]],
- "predict": {
-  "q": "What does “time is brain” refer to in acute ischaemic stroke?",
-  "opts": ["Saving affected brain tissue that is still viable", "Reducing the chance of a later stroke during recovery"],
-  "a": 0,
-  "step": 1,
-  "why": "The penumbra is ischaemic brain tissue that is still viable in acute ischaemic stroke.",
-  "rows": [20, 23]
- },
- "explain": {
-  "q": "What do the letters in FAST prompt you to notice or do?",
-  "check": ["Face weakness or drooping and difficulty smiling", "Arm weakness or numbness that prevents lifting and keeping both arms raised", "Slurred or confused-sounding speech", "Time to call 999"],
-  "rows": [3]
- },
- "gaps": [
-  { "t": "Distinguishing stroke from TIA, seizure, migraine and other mimics, and emergency action after symptoms resolve" },
-  { "t": "Localising brain injury, the effect of lesion site, and scoring severity" },
-  { "t": "Interpreting imaging and assessment for deterioration, swallowing difficulties and acute complications" },
-  { "t": "Specific acute treatments, eligibility and treatment windows" },
-  { "t": "Individualised prevention regimens, rehabilitation pathways and long-term follow-up" }
- ],
- "moves": [
-  { "move": "illness script", "step": 1 },
-  { "move": "sequence", "step": 1 },
-  { "move": "tell apart", "step": 2 }
- ]
+    [
+      27
+    ],
+    [
+      29
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "tell apart",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Time windows and doses for thrombolysis, and who can have thrombectomy"
+    },
+    {
+      "t": "Antiplatelet medicine after an ischaemic stroke"
+    },
+    {
+      "t": "What else can look like a stroke, such as a seizure or migraine"
+    },
+    {
+      "t": "Working out which part of the brain is affected, and scoring severity"
+    }
+  ]
 }

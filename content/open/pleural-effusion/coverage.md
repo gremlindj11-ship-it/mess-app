@@ -2,24 +2,24 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 58. Checked by at least one checker: 43. **Agreed by two: 20.**
-- Checklist items: 39. **With an agreed statement: 13.** Partly: 4. Written but not agreed: 14. Nothing found in the sources: 8.
+- Statements written: 58. Checked by at least one checker: 55. **Agreed by two: 25.**
+- Checklist items: 39. **With an agreed statement: 16.** Partly: 4. Written but not agreed: 11. Nothing found in the sources: 8.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | pmc7695997 | 19 | 8 |
 | pmc9601808 | 5 | 2 |
-| pmc13000056 | 19 | 10 |
-| pmc7761906 | 11 | 0 |
-| pmc11481422 | 1 | 0 |
+| pmc13000056 | 19 | 11 |
+| pmc7761906 | 11 | 3 |
+| pmc11481422 | 1 | 1 |
 | pmc11130797 | 1 | 0 |
 | pmc11899816 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
 | 1 | Definition | What a pleural effusion is (fluid in the pleural space) | written, not agreed | 45 |
-| 2 | Definition | Transudate versus exudate | written, not agreed | 46 |
-| 3 | Causes and who gets it | Common causes: heart failure, pneumonia, cancer, tuberculosis, pulmonary embolism | partly | 2, 26, 27, 47, 52 |
+| 2 | Definition | Transudate versus exudate | agreed | 46 |
+| 3 | Causes and who gets it | Common causes: heart failure, pneumonia, cancer, tuberculosis, pulmonary embolism | agreed | 2, 26, 27, 47, 52 |
 | 4 | Causes and who gets it | Malignant pleural effusion: how common, which cancers | agreed | 2, 3, 5, 9, 21 |
 | 5 | Pathophysiology | Why fluid collects (more made than is drained) | partly | 29, 45, 46, 57 |
 | 6 | Presentation | Breathlessness and what drives it | agreed | 6, 37 |
@@ -28,7 +28,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 9 | Investigations | Chest X-ray and how much fluid it shows | written, not agreed | 8, 9 |
 | 10 | Investigations | Thoracic ultrasound | written, not agreed | 10, 11 |
 | 11 | Investigations | CT | written, not agreed | 12 |
-| 12 | Investigations | Pleural fluid analysis: appearance, cells, protein, LDH, pH, glucose | written, not agreed | 31, 32, 33, 51, 53, 54, 55, 56 |
+| 12 | Investigations | Pleural fluid analysis: appearance, cells, protein, LDH, pH, glucose | partly | 31, 32, 33, 51, 53, 54, 55, 56 |
 | 13 | Investigations | Light's criteria | written, not agreed | 48, 49, 50 |
 | 14 | Investigations | Pleural fluid cytology and its yield | written, not agreed | 13, 22 |
 | 15 | Investigations | Pleural biopsy and thoracoscopy | written, not agreed | 16, 17, 21, 40 |
@@ -54,5 +54,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 34 | Elsewhere in the world | Tuberculosis as a leading cause where it is common, and HIV | agreed | 26, 44 |
 | 35 | Elsewhere in the world | Diagnosis where thoracoscopy is not available | agreed | 25, 43 |
 | 37 | Confused with | Heart failure effusion misread as an exudate | written, not agreed | 49, 50 |
-| 38 | Investigations | When fluid sampling is not needed | written, not agreed | 51 |
+| 38 | Investigations | When fluid sampling is not needed | agreed | 51 |
 | 39 | Must know | Suspected pleural infection: antibiotics and when to drain | written, not agreed | 58, 59 |

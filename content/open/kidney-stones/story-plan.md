@@ -1,15 +1,21 @@
 # Kidney stones: story plan
 
-Written by Claude on 11 Dec 2026, write-first batch 1. Claude wrote the story, so Claude cannot check it: Gemini and Qwen read it before it goes in the app.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** Hard lumps that form in the kidneys (2).
-2. **The one idea.** A build-up of chemicals in urine forms stones; small ones pass, larger ones hurt and may need hospital treatment (3, 4, 10, 11).
-3. **Shape.** Presentation. How they form, the pain, treatment and recurrence.
-4. **Mixed up with.** Other causes of side or back pain; the rows do not compare them.
-5. **Often got wrong.** No misconception column is filled, so no "often thought" line is made.
-6. **Arbitrary lists.** Recurrence risk list (13) stays a list.
+**The question that runs through it:** A stone is blocking the kidney and the patient has sepsis. Do you take the stone out straight away? Asked first (predict), answered in step 3 (22) and asked again a week later (explain: 22). Row 22 rules out both wrong options. No source shows that students pick the wrong options.
+
+1. **What kind of thing is this?** Hard lumps formed from chemicals in urine (2, 11).
+2. **The one idea.** The trouble comes from blocked urine flow (20).
+3. **Shape.** Mechanism. Why they form, why they hurt, the infected blocked kidney, removing a stone, stopping the next.
+4. **Mixed up with.** None in the agreed rows.
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** Reasons for recurrence (13).
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Stone types, CT versus ultrasound (row 8 is held), home treatment and tests (rows 7 and 9 are not yet agreed), size cut-offs for passing.
-9. **Which teaching moves, and why?** Illness script in step 2: the pain pattern is how stones are recognised (4, 5).
+8. **Not told by the agreed rows.** Imaging (8, 14 to 17), pain relief order (19), blood in the urine (18) and alpha-blockers (24): waiting for a second checker or disputed.
+9. **Which teaching moves, and why?** Cause first in steps 1 and 2: the ureter wall and prostaglandins explain the pain and the drug.
 
-**Statements not used:** rows 7 and 9 (not yet agreed by both checkers) and row 8 (held by the figures check).
+**Links students may not expect:** calcium in food lowering the oxalate that reaches the urine (31), and bacteria that build stones (28).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 7, 8, 9, 14, 15, 16, 17, 18, 19, 23, 24, 27, 30. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

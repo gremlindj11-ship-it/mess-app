@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 36. Checked by at least one checker: 24. **Agreed by two: 19.**
+- Statements written: 38. Checked by at least one checker: 24. **Agreed by two: 19.**
 - Checklist items: 43. **With an agreed statement: 3.** Partly: 22. Written but not agreed: 9. Nothing found in the sources: 9.
 
 | Source | Statements | Agreed |
@@ -14,7 +14,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-stroke-diagnosis | 4 | 3 |
 | nhs-stroke-treatment | 2 | 1 |
 | nhs-stroke-recovery | 2 | 1 |
-| pmc10196933 | 7 | 2 |
+| pmc10196933 | 9 | 2 |
 | nhs-transient-ischaemic-attack-tia-treatment | 4 | 0 |
 | nhs-transient-ischaemic-attack-tia | 2 | 0 |
 | pmc8713735 | 1 | 0 |
@@ -60,7 +60,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 37 | Why | Why a stroke may affect swallowing or communication | nothing found |  |
 | 38 | Elsewhere in the world | Stroke burden and presentation in different world regions | nothing found |  |
 | 39 | Elsewhere in the world | Diagnosis treatment and rehabilitation where resources are limited | partly | 24, 25 |
-| 40 | Must know | Emergency treatment, including clot-busting and clot removal | written, not agreed | 26, 27, 28, 29 |
-| 41 | Must know | Preventing another stroke: which medicine and why | written, not agreed | 30, 31, 32 |
+| 40 | Must know | Emergency treatment, including clot-busting and clot removal | written, not agreed | 26, 27, 28, 29, 38 |
+| 41 | Must know | Preventing another stroke: which medicine and why | written, not agreed | 30, 31, 32, 39 |
 | 42 | Must know | Symptoms that go away (TIA) | written, not agreed | 33, 34, 35, 36 |
 | 43 | Audit | Checking swallowing | written, not agreed | 37 |

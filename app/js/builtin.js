@@ -75,7 +75,7 @@ async function builtinChat(text) {
   if (!builtinOk()) { ui.askLog.push({ me: true, text }, builtinGateMsg(text)); render(); return; }
   ui.askLog.push({ me: true, text }, { me: false, text: '...' }); ui.askBusy = true; render(); const pend = ui.askLog[ui.askLog.length - 1];
   try { const r = await builtinAsk('chat', q, 'Question: ' + q); pend.text = r.text.trim(); pend.built = BUILTIN_NAME; }
-  catch (e) { pend.text = builtinMiss(e); pend.prompt = buildPrompt(text, { page: true }); pend.pid = 'op' + Date.now(); pend.go = [{ to: 'Profile', label: 'Use my own key' }]; }
+  catch (e) { pend.text = builtinMiss(e); pend.prompt = buildPrompt(text, { page: true }); pend.pid = 'op' + Date.now(); pend.go = [{ to: 'Profile/ai', label: 'Use my own key' }]; }
   ui.askBusy = false; render();
 }
 // Me › AI: one row to turn it off or on.

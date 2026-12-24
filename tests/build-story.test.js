@@ -74,6 +74,8 @@ try {
     if (!rb(s => { s.steps[2].bridge = 'For people with a score of 1, drug A can be considered.'; }).includes('the linking line only repeats row 4')) throw new Error('a linking line that repeats a point was not pointed out');
     { const left = JSON.parse(require('node:fs').readFileSync(itemsFile, 'utf8')).items.filter(x => /linking line/.test(x.kind)), made = new Function(require('node:fs').readFileSync(out, 'utf8') + '; return STORIES')()['Test topic'].steps;
       if (left.length !== 1 || made[2].bridge || !made[1].bridge) throw new Error('a linking line that repeats a point reached the page or the readers, or a good one did not'); }
+    { const { repeats } = require('../tools/repeats.mjs'); // a line is only dropped when nothing in it could turn the meaning
+      if (!repeats('Symptoms usually come and go.', 'Asthma symptoms usually come and go and vary in how bad they are') || repeats('Beta blockers are not used in acute asthma.', 'Beta blockers are used in acute asthma') || repeats('Treatment is needed within 24 hours in children.', 'Treatment is needed within hours in children') || repeats('Many people recover fully, but not all.', 'Many people recover fully within weeks')) throw new Error('the repeat rule drops a line that says something else'); }
     if (/no "bridge"/.test(rb(s => { delete s.steps[2].bridge; }))) throw new Error('a step could not leave its linking line out');
     rb(() => {});
     const link = JSON.parse(require('node:fs').readFileSync(itemsFile, 'utf8')).items.filter(x => /linking line/.test(x.kind))[1];

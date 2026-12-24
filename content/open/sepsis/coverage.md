@@ -2,15 +2,15 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 56. Checked by at least one checker: 51. **Agreed by two: 37.**
+- Statements written: 58. Checked by at least one checker: 54. **Agreed by two: 37.**
 - Checklist items: 27. **With an agreed statement: 12.** Partly: 4. Written but not agreed: 7. Nothing found in the sources: 4.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-sepsis | 18 | 10 |
+| nhs-sepsis | 19 | 10 |
 | pmc10179263 | 32 | 26 |
 | pmc11348270 | 4 | 1 |
-| pmc10380792 | 1 | 0 |
+| pmc10380792 | 2 | 0 |
 | pmc13361782 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |
@@ -19,9 +19,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 2 | Definition | Septic shock | partly | 4, 5 |
 | 3 | Causes | Infections and source sites | agreed | 17, 29 |
 | 4 | Risk factors | Groups at increased risk | written, not agreed | 18 |
-| 5 | Presentation | Adult warning signs | written, not agreed | 6, 53, 54, 55 |
+| 5 | Presentation | Adult warning signs | written, not agreed | 6, 53, 54, 55, 58 |
 | 6 | Presentation | Child warning signs | written, not agreed | 7 |
-| 7 | Presentation | Signs of organ dysfunction | partly | 3, 4, 6, 7, 30, 53, 54, 55 |
+| 7 | Presentation | Signs of organ dysfunction | partly | 3, 4, 6, 7, 30, 53, 54, 55, 58 |
 | 8 | Assessment | Emergency help and escalation | agreed | 2, 8, 10, 11 |
 | 9 | Assessment | Clinical assessment and severity tools | nothing found |  |
 | 10 | Investigations | Lactate and blood tests | nothing found |  |
@@ -40,5 +40,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 23 | Why | Why lactate can rise | partly | 33 |
 | 24 | Elsewhere in the world | Global burden and mortality | written, not agreed | 21 |
 | 25 | Elsewhere in the world | Regional variation | written, not agreed | 19 |
-| 26 | Must know | What the team does in the first hour | written, not agreed | 56 |
+| 26 | Must know | What the team does in the first hour | written, not agreed | 56, 59 |
 | 27 | Audit | What makes it septic shock | written, not agreed | 57 |

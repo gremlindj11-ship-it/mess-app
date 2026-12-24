@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 32. Checked by at least one checker: 13. **Agreed by two: 13.**
-- Checklist items: 11. **With an agreed statement: 7.** Partly: 0. Written but not agreed: 4. Nothing found in the sources: 0.
+- Statements written: 34. Checked by at least one checker: 30. **Agreed by two: 19.**
+- Checklist items: 11. **With an agreed statement: 8.** Partly: 0. Written but not agreed: 3. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-gonorrhoea | 13 | 13 |
-| pmc11947511 | 5 | 0 |
-| pmc10744250 | 7 | 0 |
+| pmc11947511 | 5 | 3 |
+| pmc10744250 | 7 | 3 |
 | pmc11124187 | 3 | 0 |
 | pmc13845761 | 2 | 0 |
-| pmc8344968 | 1 | 0 |
-| pmc12784215 | 1 | 0 |
+| pmc8344968 | 2 | 0 |
+| pmc12784215 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 5 | Management | Single-dose antibiotics and retest | agreed | 10, 11, 28, 29 |
 | 6 | Management | Partners and abstaining | agreed | 12, 13 |
 | 7 | Complications | PID conjunctivitis prostatitis | agreed | 14, 21, 22, 23 |
-| 8 | Often missed | Disseminated gonococcal infection | written, not agreed | 16, 17, 18, 19 |
+| 8 | Often missed | Disseminated gonococcal infection | agreed | 16, 17, 18, 19 |
 | 9 | Why | Antibiotic resistance and treatment failure | written, not agreed | 25, 27, 28, 29, 30, 31 |
-| 10 | Must know | How long to wait before sex after treatment | written, not agreed | 32 |
-| 11 | Audit | First-line treatment | written, not agreed | 33 |
+| 10 | Must know | How long to wait before sex after treatment | written, not agreed | 32, 34 |
+| 11 | Audit | First-line treatment | written, not agreed | 33, 35 |

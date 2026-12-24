@@ -47,14 +47,13 @@ import { rowsFile, sourceFor, byId, maySecond, mayWrite } from './rights.mjs';
 import { seat, emptySeats, blocked } from './checkers.mjs';
 import { heldRows, mustKnow } from './audit-holds.mjs';
 import { takeawayState } from './takeaway.mjs';
+import { repeats } from './repeats.mjs';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 const TOOLS = new URL('.', import.meta.url).pathname;
 
 const csv = (t) => { const rows = []; let row = [], f = '', q = false; t = t.replace(/^﻿/, ''); for (let i = 0; i < t.length; i++) { const c = t[i]; if (q) { if (c === '"' && t[i + 1] === '"') { f += '"'; i++; } else if (c === '"') q = false; else f += c; } else if (c === '"') q = true; else if (c === ',') { row.push(f); f = ''; } else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; row.push(f); rows.push(row); row = []; f = ''; } else f += c; } if (f || row.length) { row.push(f); rows.push(row); } return rows.filter(r => r.some(x => x.trim())); };
 const objs = (p) => { const [h, ...rs] = csv(readFileSync(p, 'utf8')); return rs.map(r => Object.fromEntries(h.map((k, i) => [k.trim().toLowerCase(), (r[i] || '').trim()]))); };
-// Does a linking line only repeat a point? True when nearly all its words of 4 letters or more are already in that point.
-const repeats = (line, pointText) => { const ws = (t) => (t.toLowerCase().match(/[a-z]{4,}/g) || []), have = new Set(ws(pointText)), w = [...new Set(ws(line))]; return w.length > 2 && w.filter(x => have.has(x)).length / w.length >= 0.8; };
 const SHAPES = ['mechanism', 'presentation', 'comparison', 'emergency', 'drug'];
 const LONG = 190;        // a point longer than this needs a short version (Sofia, 17 Nov 2026: short points, detail one tap away)
 // visuals the numbers check removed, kept by the builder (never read from story.json): a move that needed one is only a look
@@ -91,7 +90,14 @@ function build(dir) {
   // Rows held by the numbers check (a dose, threshold or time window with no second source; consensus.csv says "held") come
   // out of the story by themselves: their points go, and so does any table, flow, guess-first or explain item resting on one,
   // and any step left with no points. The big idea and the closing lines cannot lose a row quietly: they must be rewritten.
-  const isHeld = (r) => cons.get(r) === 'held', heldUsed = [];
+  // "trim": true in story.json (24 Dec 2026): a story written before its facts were checked goes ahead on the agreed ones. A row two
+  // checkers have not agreed is left out the same way as a held one, and comes back by itself once it is agreed (then the story is read again).
+  // "wait_rows": [n] in story.json: an agreed row whose story line two checkers have not read yet. It stays out of a live story until they have; then take it off the list.
+  const isHeld = (r) => cons.get(r) === 'held' || (st.wait_rows || []).includes(r) || (st.trim === true && cons.has(r) && cons.get(r) !== 'agreed'), heldUsed = [];
+  if (st.trim === true) { // a closing line that names no row but mostly repeats a left-out one goes with it
+    const words = (t) => new Set((String(t || '').toLowerCase().match(/[a-z]{4,}/g) || []).map(w => w.replace(/(ies|es|s|ed|ing)$/, ''))), out = claims.filter((c, i) => isHeld(i + 2)).map(c => words([c.subject, c.relation, c.object].join(' ')));
+    const gone = (st.remember || []).map((t, i) => ((st.remember_rows || [])[i] || []).some(isHeld) || (w => w.length > 2 && out.some(b => w.filter(x => b.has(x)).length >= w.length * 0.75))([...words(t)]));
+    if (gone.some(Boolean)) { st.remember = st.remember.filter((t, i) => !gone[i]); if (st.remember_rows) st.remember_rows = st.remember_rows.filter((t, i) => !gone[i]); } }
   // "Show me where" (Sofia, 15 Dec): a reason or hook names the topic and row it points to, and every point in a learn story
   // carries its row, so the app jumps by row rather than by matching text. A memorise point shows its trick only once the trick
   // has passed two checker families (trickcheck.<name>.csv, read against the trick as it stands) and none of them disputes it.

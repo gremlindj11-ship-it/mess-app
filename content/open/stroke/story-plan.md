@@ -1,15 +1,21 @@
 # Stroke: story plan
 
-Written by GPT (Codex) on 7 Dec 2026; the statements' writer was GPT (through Codex).
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** An emergency involving loss of blood flow to part of the brain. Stroke can affect speech and movement, and recovery can be slow (2).
-2. **The one idea.** Stroke needs urgent hospital help. In acute ischaemic stroke, “time is brain” refers to saving the affected brain tissue that is still viable (2, 23).
-3. **Shape.** Emergency. Begin with recognition and the emergency call, then explain the types, risk factors, assessment, recovery and prevention (2–4, 7–16, 19–21, 23).
-4. **Mixed up with.** The agreed rows distinguish an ischaemic stroke caused by a clot from a haemorrhagic stroke caused by a burst vessel. They do not give a way to distinguish a stroke from its clinical mimics (15, 16).
-5. **Often got wrong.** No agreed row records a misconception. The story includes possible warning signs outside the FAST mnemonic (3, 4).
-6. **Arbitrary lists.** The source already provides FAST for core warning signs. Additional symptoms are grouped by what the person experiences (3, 4).
-7. **Pictures or tables.** A diagram shows FAST and a table groups other symptoms. Tables compare stroke types, show what assessment can look like in different settings and group possible support after discharge (3, 4, 15, 16, 21, 25).
-8. **Not told by the agreed rows.** Reliable distinctions from mimics or transient ischaemic attacks, emergency pathways for symptoms that resolve, localisation, imaging interpretation, eligibility and timing for acute treatment, and a detailed secondary prevention or follow-up pathway.
-9. **Which teaching moves, and why?** Illness script and sequence in step 1 group recognisable signs and connect FAST to calling 999 (2–4). Tell apart in step 2 distinguishes clot blockage from a burst blood vessel (15, 16).
+**The question that runs through it:** Someone's face drooped and their speech slurred, but it has all gone back to normal. Is the danger over? Asked first (predict), answered in step 3 (35) and asked again a week later (explain: 35, 36). Row 35 rules out both wrong options. No source shows that students pick the wrong options.
 
-**Statements not used:** None of the 19 agreed rows. The five held rows were ineligible.
+1. **What kind of thing is this?** Blood stops flowing to part of the brain (2).
+2. **The one idea.** A clot or a burst vessel, and the type decides the treatment (15, 16, 27, 29).
+3. **Shape.** Emergency. What happens, spotting it, a TIA, clot or bleed, who is at risk, preventing the next one.
+4. **Mixed up with.** TIA, and the two stroke types with each other.
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** Signs (3, 4) and risk factors (7 to 13).
+7. **Pictures or tables.** One table: clot beside bleed (15, 16, 27, 29).
+8. **Not told by the agreed rows.** The thrombolysis dose and time window (26), thrombectomy window (28, 38), when to call 999 after symptoms stop (5, 34).
+9. **Which teaching moves, and why?** Cause first in step 1. Tell apart in step 4: the two types side by side.
+
+**Links students may not expect:** swallowing problems and pneumonia (37), and a statin even when cholesterol is not high (32).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 5, 6, 11, 17, 18, 22, 26, 28, 30, 33, 34, 38, 39. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

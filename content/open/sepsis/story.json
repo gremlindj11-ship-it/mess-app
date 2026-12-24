@@ -3,297 +3,61 @@
   "shape": "emergency",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
-  "covers": "It covers what sepsis is, the signs, screening scores, cultures and antimicrobials, why blood pressure falls, fluids and vasopressors, source control, complications and recovery.",
-  "not_covered": "The gaps list what the agreed statements leave out, including timings and doses held by the figures check.",
+  "covers": "It covers what sepsis is, the infections that cause it, how fast it develops, why it is easy to miss, getting help, hospital treatment and source control, and recovery.",
+  "not_covered": "The gaps list the signs in adults and in children, who is at higher risk and how long post-sepsis syndrome lasts (held by the figures check).",
   "idea": "Sepsis means life-threatening organ dysfunction resulting from a dysregulated response of the host to infection; it typically develops within a few hours, so anyone suspecting it needs medical help straight away.",
-  "idea_rows": [
-    3,
-    5,
-    10
-  ],
-  "predict": {
-    "q": "You suspect sepsis. What comes first: cultures or antibiotics?",
-    "opts": [
-      "Cultures, then prompt antibiotics without waiting for the results",
-      "Antibiotics, with cultures once the patient is stable",
-      "Cultures, then antibiotics once the results are back"
-    ],
-    "a": 0,
-    "step": 2,
-    "why": "In sepsis, appropriate cultures are required before antibiotic therapy is started. Prompt empirical antimicrobials then follow, given when sepsis is identified and after the cultures have been collected.",
-    "rows": [
-      23,
-      24
-    ]
-  },
-  "explain": {
-    "q": "In suspected sepsis, how do cultures and antibiotics fit together?",
-    "check": [
-      "Appropriate cultures are required before antibiotic therapy is started",
-      "Prompt empirical antimicrobials are a crucial step once the cultures are collected",
-      "Treatment is re-evaluated daily, aiming to de-escalate as soon as culture results are available"
-    ],
-    "rows": [
-      23,
-      24,
-      28
-    ]
-  },
+  "idea_rows": [3, 5, 10],
   "steps": [
     {
-      "h": "How does an infection damage organs?",
+      "h": "The body's response to infection goes wrong",
       "section": "Pathophysiology",
       "pts": [
-        {
-          "row": 3
-        },
-        {
-          "row": 16
-        },
-        {
-          "row": 17,
-          "short": "Any infection can lead to sepsis, but bacteria are the most frequent cause, including pneumonia, UTIs, abdominal infections and skin infections."
-        }
-      ],
-      "more": [
-        {
-          "row": 29,
-          "short": "Most frequently isolated Gram-positive pathogens in sepsis or septic shock: Staphylococcus aureus and Streptococcus pneumoniae. Most commonly identified Gram-negative bacteria: Escherichia coli, Klebsiella and Pseudomonas species."
-        }
+        { "row": 3 },
+        { "row": 16 },
+        { "row": 17, "short": "Any infection can lead to sepsis, but bacteria are the most frequent cause, including pneumonia, UTIs, abdominal infections and skin infections." }
       ]
     },
     {
-      "h": "Would you spot it?",
+      "h": "Fast and easy to miss",
+      "bridge": "Sepsis typically develops within a few hours and, without treatment, can progress to potentially fatal septic shock.",
       "section": "Presentation",
-      "pts": [
-        {
-          "row": 53,
-          "short": "Common symptoms in adults include confusion or slurred speech, uncontrollable shivering, muscle pain, difficulty breathing, blue, pale, grey or blotchy skin, lips or tongue (may be easier to see on the palms or soles on black or brown skin), and a high or low temperature. A high temperature is less common in older adults."
-        },
-        {
-          "row": 9
-        },
-        {
-          "row": 8
-        },
-        {
-          "row": 5
-        },
-        {
-          "row": 30,
-          "short": "Sepsis guidelines discourage using qSOFA as the only screening tool. They recommend the National Early Warning Score (NEWS) or the SIRS score instead, which have better sensitivity than qSOFA in predicting outcome."
-        }
-      ],
-      "more": [
-        {
-          "row": 55,
-          "short": "Symptoms in babies and children include difficulty breathing or very fast breathing, a seizure, a high or low temperature, blue, grey, pale or blotchy skin, lips or tongue, a rash that does not fade when pressed (rare in sepsis, may be meningitis), and being sleepier than normal or difficult to wake."
-        },
-        {
-          "row": 11,
-          "short": "For suspected sepsis, have someone else drive you to A&E or call 999 for an ambulance rather than driving yourself, and bring any medicines you take."
-        }
-      ]
+      "pts": [{ "row": 5 }, { "row": 9 }, { "row": 8 }]
     },
     {
-      "h": "Cultures or antibiotics first?",
+      "h": "Getting help",
+      "bridge": "Anyone suspecting sepsis in themselves or their child needs medical help straight away.",
       "section": "Management",
       "pts": [
-        {
-          "row": 23
-        },
-        {
-          "row": 24
-        },
-        {
-          "row": 22,
-          "short": "Assess microbiological samples as soon as possible on admission to the emergency department. Include blood, and fluid or tissue from other sites judged appropriate on clinical evaluation, such as urine or cerebrospinal fluid."
-        },
-        {
-          "row": 27,
-          "short": "The choice of empirical antimicrobial is based on clinical criteria (site of infection, previous antibiotic use, immunosuppression and risk factors for resistant organisms) and epidemiological criteria."
-        },
-        {
-          "row": 28
-        },
-        {
-          "row": 12,
-          "short": "Sepsis is treated in hospital with antibiotics, general at first and narrowed once the cause is confirmed, oxygen and intravenous fluids; some need a specialist unit."
-        }
-      ],
-      "more": [
-        {
-          "row": 31,
-          "short": "For deciding when to start antimicrobials in sepsis, procalcitonin combined with clinical evaluation was less effective than clinical evaluation alone, according to the Surviving Sepsis Campaign guidelines."
-        }
+        { "row": 10 },
+        { "row": 11, "short": "For suspected sepsis, have someone else drive you to A&E or call 999 for an ambulance rather than driving yourself, and bring any medicines you take." }
       ]
     },
     {
-      "h": "Why does the blood pressure fall?",
-      "section": "Pathophysiology",
-      "pts": [
-        {
-          "row": 37
-        },
-        {
-          "row": 38,
-          "short": "In sepsis, shedding of the endothelial glycocalyx leads to increased vascular permeability with oedema. This raises interstitial pressure and worsens tissue perfusion."
-        },
-        {
-          "row": 36
-        }
-      ]
-    },
-    {
-      "h": "Which fluid, and what if it is not enough?",
+      "h": "Treatment in hospital",
+      "bridge": "Sepsis is treated in hospital, with care depending in part on age and severity.",
       "section": "Management",
       "pts": [
-        {
-          "row": 32,
-          "short": "In sepsis or septic shock, crystalloids should be considered the fluids of choice. Of the two main categories, chloride-rich solutions and balanced crystalloids, balanced crystalloids are the fluid of choice."
-        },
-        {
-          "row": 41,
-          "short": "Norepinephrine (noradrenaline) acts mainly on the vessels, enhancing vascular filling pressure and redistributing blood flow through venoconstriction."
-        },
-        {
-          "row": 42
-        },
-        {
-          "row": 43
-        },
-        {
-          "row": 45
-        }
-      ],
-      "more": [
-        {
-          "row": 44
-        }
-      ],
-      "table": {
-        "cap": "Fluids in sepsis",
-        "head": [
-          "Fluid",
-          "What the evidence says"
-        ],
-        "rows": [
-          [
-            "Balanced crystalloids",
-            "Preferable for fluid resuscitation: electrolyte composition closer to that of plasma"
-          ],
-          [
-            "Chloride-rich solutions",
-            "High risk of hyperchloraemic acidosis, especially in large volumes"
-          ],
-          [
-            "Colloids",
-            "Linked in different studies to an increased risk of tubular necrosis and acute kidney injury"
-          ],
-          [
-            "Albumin",
-            "Did not improve short- or long-term mortality in multiple randomised trials and meta-analyses"
-          ]
-        ],
-        "claims": [
-          33,
-          34,
-          35
-        ]
-      }
-    },
-    {
-      "h": "What else is easy to forget?",
-      "section": "Management",
-      "pts": [
-        {
-          "row": 20,
-          "short": "In sepsis from infections such as intra-abdominal or soft-tissue infections, source control is essential and can include surgical debridement or abscess drainage."
-        },
-        {
-          "row": 48,
-          "short": "Give patients with sepsis or septic shock venous thromboembolism prophylaxis, preferably low-molecular-weight heparin rather than unfractionated heparin. Mechanical prophylaxis may be advised if there are absolute contraindications to heparin."
-        },
-        {
-          "row": 51,
-          "short": "Sepsis or septic shock might induce disseminated intravascular coagulation, a life-threatening complication which often leads to multiple organ failure."
-        },
-        {
-          "row": 49
-        },
-        {
-          "row": 52
-        }
-      ],
-      "more": [
-        {
-          "row": 50,
-          "short": "Renal replacement therapy is commonly required in septic acute kidney injury with other absolute indications for dialysis, such as severe metabolic acidosis, refractory fluid overload, electrolyte imbalance or uraemic complications."
-        }
+        { "row": 12, "short": "Sepsis is treated in hospital with antibiotics, general at first and narrowed once the cause is confirmed, oxygen and intravenous fluids; some need a specialist unit." },
+        { "row": 20, "short": "In sepsis from infections such as intra-abdominal or soft-tissue infections, source control is essential and can include surgical debridement or abscess drainage." }
       ]
     },
     {
-      "h": "What happens after sepsis?",
-      "pts": [
-        {
-          "row": 13
-        },
-        {
-          "row": 15
-        }
-      ],
-      "read_more": [
-        {
-          "t": "NHS: Sepsis",
-          "url": "https://www.nhs.uk/conditions/sepsis/"
-        }
-      ]
+      "h": "Recovery",
+      "bridge": "Recovery from sepsis can take weeks or months because sepsis is a serious illness.",
+      "pts": [{ "row": 13 }, { "row": 15 }],
+      "read_more": [{ "t": "NHS: Sepsis", "url": "https://www.nhs.uk/conditions/sepsis/" }]
     }
   ],
   "remember": [
     "Sepsis means life-threatening organ dysfunction resulting from a dysregulated response of the host to infection.",
-    "In sepsis, collect the appropriate cultures, then give prompt empirical antimicrobials.",
-    "Loss of vasomotor tone is closely related to septic shock, with systemic vasodilation and hypotension."
+    "Signs of sepsis can be harder to recognise in babies, young children and people with dementia, learning disabilities or difficulty communicating.",
+    "Anyone suspecting sepsis in themselves or their child needs medical help straight away."
   ],
-  "remember_rows": [
-    [
-      3
-    ],
-    [
-      23,
-      24
-    ],
-    [
-      37
-    ]
-  ],
-  "moves": [
-    {
-      "move": "cause first",
-      "step": 1
-    }
-  ],
+  "moves": [{ "move": "cause first", "step": 1 }],
   "gaps": [
-    {
-      "t": "How soon to give antibiotics, and doses"
-    },
-    {
-      "t": "How much fluid, and the blood pressure target"
-    },
-    {
-      "t": "Lactate and the first-hour bundle"
-    },
-    {
-      "t": "Oxygen targets"
-    },
-    {
-      "t": "Passing little or no urine, a common sign in adults"
-    },
-    {
-      "t": "Who is at higher risk"
-    },
-    {
-      "t": "How long post-sepsis syndrome lasts"
-    }
+    { "t": "Signs of sepsis in adults" },
+    { "t": "Signs of sepsis in babies and children" },
+    { "t": "Who is at higher risk" },
+    { "t": "How long post-sepsis syndrome lasts" }
   ]
 }

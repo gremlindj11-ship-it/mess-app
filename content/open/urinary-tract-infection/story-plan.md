@@ -1,15 +1,21 @@
 # Urinary tract infection: story plan
 
-Written by Claude on 14 Dec 2026, overnight batch. Claude wrote the story, so Claude cannot check it: Gemini and a second reader (Qwen, or Llama standing in) read it before it goes in the app.
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** A bacterial infection of the bladder, urethra or kidneys (2).
-2. **The one idea.** Bacteria from faeces travel up the urethra (14, 2).
-3. **Shape.** Mechanism. Route in, who and which bacteria, easy-to-miss signs, serious signs, testing and self-care.
-4. **Mixed up with.** Dark or smelly urine alone, which may be low water intake (4).
-5. **Often got wrong.** Frail older people may show delirium rather than urinary symptoms (6); a urine test is not always needed (10).
-6. **Arbitrary lists.** Risk factors (16) and organisms (18) stay as lists.
+**The question that runs through it:** A urine test grows bacteria, but the person has no symptoms. Do you give antibiotics? Asked first (predict), answered in step 5 (23, 27) and asked again a week later (explain: 23, 27). Rows 23 and 27 rule out both wrong options. No source shows that students pick the wrong options.
+
+1. **What kind of thing is this?** A bacterial infection of the bladder, urethra or kidneys (2, 14).
+2. **The one idea.** Bacteria get in through the urethra and can climb (14, 15).
+3. **Shape.** Mechanism. How they get in, how it shows, kidney involvement, antibiotics, no symptoms, recurrence.
+4. **Mixed up with.** Asymptomatic bacteriuria (23, 27), and dark urine from not drinking enough (4).
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** Risk factors (16) and first-line antibiotics (26).
 7. **Pictures or tables.** None.
-8. **Not told by the agreed rows.** Main symptoms (3), urgent help (7), antibiotics or a 48-hour wait (11), recurrent UTI (12), asymptomatic bacteriuria (19): all held by the figures check.
-9. **Which teaching moves, and why?** Cause first in step 1: an ascending route explains why a shorter urethra, wiping back to front and catheters raise risk (14, 15, 16).
+8. **Not told by the agreed rows.** Antibiotic courses and waiting (11), when to get urgent help (7), recurrence plans (12).
+9. **Which teaching moves, and why?** Cause first in step 1: the short urethra and biofilms explain who gets it and why it returns (15, 20).
 
-**Statements not used:** rows 3, 7, 11, 12, 19 (held by the figures check).
+**Links students may not expect:** cranberry products and warfarin (17), and delirium as a sign (6).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 3, 7, 8, 11, 12, 19, 22, 24, 25. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

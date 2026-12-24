@@ -49,8 +49,10 @@ function rdVoices() { const all = window.speechSynthesis ? speechSynthesis.getVo
 function rdDeviceVoice() { const vs = rdVoices(); return vs.find(v => v.name === db.rdVoice) || vs[0] || null; }
 const rdKey = (t) => { let h = 5381; for (let i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; return h.toString(36); }; // the line's name in app/assets/voice/voice.json (tests/voice/render.py makes the same)
 const rdClean = (t) => RD_SAY.reduce((s, [re, w]) => s.replace(re, w), String(t || '')).replace(/\s+/g, ' ').trim();
+// A topic name inside a sentence is a button too (.slink) and must be read: until 24 Dec 2026 it was skipped, so a point was heard as
+// "in patients with , , obesity".
 function rdLines(root) {
-  const out = [], add = (el) => { if (!el) return; const c = el.cloneNode(true); c.querySelectorAll('details, button, .sfull, .predq, .rdignore').forEach(x => x.remove()); const t = rdClean(c.textContent); if (t) out.push({ el, t }); };
+  const out = [], add = (el) => { if (!el) return; const c = el.cloneNode(true); c.querySelectorAll('details, button:not(.slink), .sfull, .predq, .rdignore').forEach(x => x.remove()); const t = rdClean(c.textContent); if (t) out.push({ el, t }); };
   add(root.querySelector('.sidea'));
   root.querySelectorAll('.ssteps > .sstep').forEach(st => { add(st.querySelector(':scope > h2')); st.querySelectorAll(':scope > ul.nlist > li').forEach(add); });
   (root.querySelectorAll('.sremember li') || []).forEach(add);

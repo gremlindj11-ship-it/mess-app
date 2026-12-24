@@ -2,17 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 37. Checked by at least one checker: 19. **Agreed by two: 18.**
-- Checklist items: 38. **With an agreed statement: 9.** Partly: 13. Written but not agreed: 8. Nothing found in the sources: 8.
+- Statements written: 37. Checked by at least one checker: 35. **Agreed by two: 23.**
+- Checklist items: 38. **With an agreed statement: 12.** Partly: 14. Written but not agreed: 4. Nothing found in the sources: 8.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-copd | 12 | 11 |
 | pmc8539950 | 7 | 7 |
-| pmc9087316 | 8 | 0 |
-| pmc10366209 | 5 | 0 |
+| pmc9087316 | 8 | 1 |
+| pmc10366209 | 5 | 2 |
 | pmc6315392 | 1 | 0 |
-| pmc11546100 | 2 | 0 |
+| pmc11546100 | 2 | 2 |
 | pmc10179263 | 1 | 0 |
 | pmc11816589 | 1 | 0 |
 
@@ -38,17 +38,17 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 18 | Lifestyle | Pulmonary rehabilitation | written, not agreed | 18, 35 |
 | 19 | Lifestyle | Vaccination | nothing found |  |
 | 20 | Drug treatment | Bronchodilator inhalers | agreed | 15, 22, 36, 37 |
-| 21 | Drug treatment | When to add inhaled corticosteroids | written, not agreed | 23, 24, 25, 26 |
+| 21 | Drug treatment | When to add inhaled corticosteroids | agreed | 23, 24, 25, 26 |
 | 22 | Drug treatment | Inhaler technique | nothing found |  |
-| 23 | Drug treatment | Long-term oxygen | partly | 17, 29 |
+| 23 | Drug treatment | Long-term oxygen | agreed | 17, 29 |
 | 24 | Emergencies and referral | Recognising an exacerbation | agreed | 11, 19 |
 | 25 | Emergencies and referral | Steroids and antibiotics in exacerbations | partly | 16, 28 |
-| 26 | Emergencies and referral | Controlled oxygen and non-invasive ventilation | written, not agreed | 30, 31, 33, 34 |
+| 26 | Emergencies and referral | Controlled oxygen and non-invasive ventilation | partly | 30, 31, 33, 34 |
 | 27 | Special groups | Early-onset disease | nothing found |  |
 | 28 | Special groups | Never-smokers | partly | 20 |
 | 29 | Outcomes | Progression and prognosis | partly | 3, 10 |
-| 30 | Outcomes | Respiratory failure | written, not agreed | 32 |
-| 31 | Confused with | Asthma | written, not agreed | 25, 27 |
+| 30 | Outcomes | Respiratory failure | agreed | 32 |
+| 31 | Confused with | Asthma | partly | 25, 27 |
 | 32 | Confused with | Heart failure | nothing found |  |
 | 33 | Often missed | Early symptoms attributed to ageing | nothing found |  |
 | 34 | Often missed | Diagnosis before advanced disease | partly | 14 |

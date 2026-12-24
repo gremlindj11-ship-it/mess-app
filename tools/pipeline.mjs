@@ -15,7 +15,7 @@
 // status and next change nothing: the tools that write files (check-open.mjs, consensus.mjs) run on a throwaway copy.
 // The runner only runs tools and moves stages. Statements, checklists and stories come from the writer, never from here.
 import { readFileSync, writeFileSync, existsSync, readdirSync, mkdirSync, mkdtempSync, cpSync, rmSync } from 'node:fs';
-import { join, dirname } from 'node:path';
+import { join, dirname, basename } from 'node:path';
 import { tmpdir } from 'node:os';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -26,7 +26,7 @@ const { checklistProblems } = await import(pathToFileURL(join(TOOLS, 'checklist.
 
 export const STAGES = ['pick', 'sources', 'checklist', 'statements', 'quote check', 'numbers', 'two checkers', 'coverage', 'story', 'PR'];
 // The two checkers that count, and who may stand in for one whose free quota is out (tools/checkers.mjs); any other check file is an extra reader
-const { COUNTING, SEATABLE, seat, emptySeats } = await import(pathToFileURL(join(TOOLS, 'checkers.mjs')));
+const { COUNTING, SEATABLE, seat, emptySeats, familyOf } = await import(pathToFileURL(join(TOOLS, 'checkers.mjs')));
 const MAX_ROUNDS = 2;
 const read = (p) => existsSync(p) ? readFileSync(p, 'utf8') : null;
 const rows = (p) => { const t = read(p); return t === null ? null : objs(t); };
@@ -34,7 +34,7 @@ const node = (args, cwd = ROOT) => { const r = spawnSync(process.execPath, args,
 const same = (a, b) => a !== null && b !== null && a.replace(/\r/g, '').trim() === b.replace(/\r/g, '').trim();
 const tmp = []; process.on('exit', () => tmp.forEach(d => rmSync(d, { recursive: true, force: true })));
 // A throwaway copy of a topic folder, for the tools that write into it.
-const scratch = (dir) => { const t = mkdtempSync(join(tmpdir(), 'mess-pipe-')); tmp.push(t); const d = join(t, 'topic'); cpSync(dir, d, { recursive: true }); return d; };
+const scratch = (dir) => { const t = mkdtempSync(join(tmpdir(), 'mess-pipe-')); tmp.push(t); const d = join(t, basename(dir)) /* the real name: consensus.mjs looks it up in local-seat.json */; cpSync(dir, d, { recursive: true }); return d; };
 
 // ---- queue.md: the topics in order, their saved sources, and which "Elsewhere in the world" sources serve them ----
 function queue() {
@@ -185,7 +185,7 @@ function checkersGate(dir, writers, st) {
   const cr = node([join(TOOLS, 'consensus.mjs'), d]), con = cr.code === 0 ? rows(join(d, 'consensus.csv')) : null;
   if (!con) return { ok: false, why: 'consensus.mjs could not rebuild consensus.csv: ' + (cr.out.trim().split('\n').pop() || '?').slice(0, 120), who: 'builder' };
   const held = new Set((rows(join(dir, 'numbers.csv')) || []).filter(x => x.result === 'held').map(x => String(x.row)));
-  const names = (v) => String(v || '').toLowerCase().split(' ').filter(Boolean);
+  const names = (v) => String(v || '').toLowerCase().split(' ').filter(Boolean).map(familyOf);
   const open = con.filter(x => x.status !== 'agreed' && !held.has(String(x.row)));
   // Both seats must be filled for every row: gemini and qwen, or a stand-in in a seat whose own checker has not read the row.
   // A seat is taken by whoever read the row (checked_by), so a stand-in never replaces a checker that read it, whatever it said.

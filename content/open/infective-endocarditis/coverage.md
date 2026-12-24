@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 30. Checked by at least one checker: 25. **Agreed by two: 17.**
+- Statements written: 31. Checked by at least one checker: 25. **Agreed by two: 17.**
 - Checklist items: 46. **With an agreed statement: 14.** Partly: 10. Written but not agreed: 15. Nothing found in the sources: 7.
 
 | Source | Statements | Agreed |
@@ -11,7 +11,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-endocarditis | 13 | 12 |
 | pmc9329978 | 4 | 2 |
 | pmc12702090 | 2 | 0 |
-| pmc13514560 | 3 | 0 |
+| pmc13514560 | 4 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -59,5 +59,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 42 | Elsewhere in the world | Rheumatic valve disease as a substrate for endocarditis in endemic settings | agreed | 26 |
 | 43 | Elsewhere in the world | Recognising endocarditis where blood cultures or echocardiography are hard to access | nothing found |  |
 | 44 | Must know | Stroke in endocarditis: what is different | written, not agreed | 27, 28 |
-| 45 | Audit | Blood cultures before antibiotics | written, not agreed | 29 |
+| 45 | Audit | Blood cultures before antibiotics | written, not agreed | 29, 32 |
 | 46 | Audit | When endocarditis needs surgery | written, not agreed | 30, 31 |

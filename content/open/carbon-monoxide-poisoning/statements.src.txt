@@ -2,12 +2,12 @@
 # One line each: covers | step | how sure | level | source | where | subject | relation | object.
 # Sources: nhs-carbon-monoxide-poisoning, gov-carbon-monoxide-general, pmc11899572, pmc10245497.
 # Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
-1 | pathophysiology | always | core | gov-carbon-monoxide-general | b1.s1 | Carbon monoxide | is | a colourless, tasteless and odourless gas produced when fuels burn without enough oxygen.
+1 | pathophysiology | always | core | gov-carbon-monoxide-general | b1.s1 | Carbon monoxide | is | a colourless, tasteless and odourless, non-irritating gas produced by incomplete combustion of fuels when there is not enough oxygen.
 2 | mechanism | always | core | gov-carbon-monoxide-general | b10.s1-s2 | Inhaled carbon monoxide attaches to haemoglobin in the blood, which | reduces | the amount of oxygen that can be carried round the body.
 2,18 | mechanism | always | extension | pmc11899572 | b13.s4-s5 | Carboxyhaemoglobin holds oxygen more tightly at its other binding sites, which | makes it harder for | oxygen to reach the tissues.
 3 | risk factors | may | core | nhs-carbon-monoxide-poisoning | b14+b15 | Household heating and cooking appliances | can produce carbon monoxide if they are | badly installed, faulty or poorly maintained.
 3 | risk factors | may | core | nhs-carbon-monoxide-poisoning | b22 | Using a barbecue or camping stove indoors, or running an engine in an enclosed space, | can cause | carbon monoxide to build up.
-4 | risk factors | often | core | gov-carbon-monoxide-general | b14+b15.s1 | Children, pregnant women, older people, and people with coronary heart disease, asthma or anaemia | are more at risk of | harm from carbon monoxide.
+4 | risk factors | often | core | gov-carbon-monoxide-general | b14+b15.s1 | Children, pregnant women, older people, and people with coronary heart disease, angina, asthma or anaemia | are more at risk of | harm from carbon monoxide.
 4 | risk factors | often | core | pmc11899572 | b30.s1 | In carbon monoxide poisoning, a fetus is more vulnerable because its tissues are more sensitive to hypoxia and its haemoglobin | binds carbon monoxide | more strongly than adult haemoglobin.
 5 | clinical features | may | core | nhs-carbon-monoxide-poisoning | b3+b4+b5+b6+b7+b8+b9+b10+b11+b12 | Symptoms of carbon monoxide poisoning | include | headache, dizziness, nausea or vomiting, weakness, tiredness, confusion, chest and muscle pain, breathlessness, flushing and loss of vision.
 5 | clinical features | most | core | pmc11899572 | b26.s1-s3 | Headache is the most common presenting symptom of carbon monoxide poisoning, but its intensity | does not reflect | the carboxyhaemoglobin level.
@@ -27,7 +27,7 @@
 14 | management | may | extension | pmc11899572 | b71.s1+b71.s5 | Hyperbaric oxygen | may be advised for | severe carbon monoxide poisoning, such as in patients who have lost consciousness or have critical symptoms.
 14 | monitoring | must | core | pmc11899572 | b74+b76.s1 | In carbon monoxide poisoning, vital signs, oxygen saturation and heart rhythm | must be | monitored continuously.
 15 | complications | must | core | pmc10245497 | b56.s1 | In patients who have inhaled combustion fumes, such as in a house fire, | doctors must suspect | cyanide poisoning as well as carbon monoxide poisoning.
-16 | complications | may | core | pmc11899572 | b27.s3 | Delayed effects of carbon monoxide poisoning | can appear | days or months later, from mild cognitive problems to severe dementia, movement problems or incontinence.
+16 | complications | may | core | pmc11899572 | b27.s3 | Delayed effects of carbon monoxide poisoning | can appear | days or months later, from mild cognitive problems to severe dementia, hallucinations, movement problems or incontinence.
 16 | complications | may | core | pmc11899572 | b29.s1+b29.s3 | In carbon monoxide poisoning, even low carboxyhaemoglobin levels | can worsen | myocardial ischaemia.
-17 | prevention | should | core | gov-carbon-monoxide-general | b28+b29.s1 | An audible carbon monoxide alarm | helps to protect against high levels, but | should not replace regular servicing of appliances.
+17 | prevention | should | core | gov-carbon-monoxide-general | b28+b29.s1 | An audible carbon monoxide alarm | helps to protect against high levels, but | should not replace regular servicing of appliances, as it will not go off at lower levels.
 14p | monitoring | must | core | pmc11899572 | b40.s1+b74+b76.s1 | In carbon monoxide poisoning, vital signs and heart rhythm | must be | monitored continuously, but standard pulse oximeters can show falsely normal or high oxygen saturation.

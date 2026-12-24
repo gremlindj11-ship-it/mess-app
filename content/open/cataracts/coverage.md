@@ -2,18 +2,18 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 35. Checked by at least one checker: 16. **Agreed by two: 12.**
-- Checklist items: 28. **With an agreed statement: 13.** Partly: 5. Written but not agreed: 5. Nothing found in the sources: 5.
+- Statements written: 35. Checked by at least one checker: 32. **Agreed by two: 28.**
+- Checklist items: 28. **With an agreed statement: 14.** Partly: 7. Written but not agreed: 2. Nothing found in the sources: 5.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-cataracts | 9 | 7 |
-| nhs-cataract-surgery | 8 | 5 |
-| pmc12193184 | 5 | 0 |
-| pmc6572121 | 2 | 0 |
-| pmc7784951 | 4 | 0 |
-| pmc13694961 | 2 | 0 |
-| pmc9643356 | 3 | 0 |
+| nhs-cataract-surgery | 8 | 6 |
+| pmc12193184 | 5 | 5 |
+| pmc6572121 | 2 | 2 |
+| pmc7784951 | 4 | 3 |
+| pmc13694961 | 2 | 2 |
+| pmc9643356 | 3 | 3 |
 | pmc7465685 | 1 | 0 |
 | nhs-retinoblastoma-symptoms | 1 | 0 |
 
@@ -21,7 +21,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 |---|---|---|---|---|
 | 1 | Definition | Meaning of cataract | agreed | 2 |
 | 2 | Classification | Age-related and other cataracts | agreed | 10, 18, 19, 20, 21, 24 |
-| 3 | Risk factors | Age and underlying risks | written, not agreed | 5, 21, 22 |
+| 3 | Risk factors | Age and underlying risks | partly | 5, 21, 22 |
 | 4 | Presentation | Gradual visual change | agreed | 3 |
 | 5 | Presentation | Glare and colours | agreed | 3 |
 | 6 | Presentation | Effect on daily activities | agreed | 3, 6 |
@@ -34,11 +34,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Recovery | Aftercare and restrictions | partly | 13, 14 |
 | 14 | Recovery | Expected visual recovery | agreed | 14 |
 | 15 | Complications | Surgical complications | agreed | 15, 16, 27, 28, 29, 30, 32, 33 |
-| 16 | Complications | Warning signs following surgery | written, not agreed | 17, 30, 31, 32 |
+| 16 | Complications | Warning signs following surgery | agreed | 17, 30, 31, 32 |
 | 17 | Prognosis | Long-term outlook | agreed | 8, 24 |
 | 18 | Prevention | Reducing risk | nothing found |  |
 | 19 | Confused with | Refractive error | partly | 14 |
-| 20 | Confused with | Retinal causes of reduced vision | written, not agreed | 17 |
+| 20 | Confused with | Retinal causes of reduced vision | partly | 17 |
 | 21 | Often missed | Driving or reading problems | partly | 3, 9 |
 | 22 | Often missed | Other eye disease limiting improvement | nothing found |  |
 | 23 | Why | Why the image blurs | agreed | 2, 23 |

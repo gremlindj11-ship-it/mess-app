@@ -2,12 +2,12 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 26. Checked by at least one checker: 19. **Agreed by two: 14.**
+- Statements written: 27. Checked by at least one checker: 21. **Agreed by two: 14.**
 - Checklist items: 27. **With an agreed statement: 7.** Partly: 10. Written but not agreed: 8. Nothing found in the sources: 2.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-urinary-tract-infections-utis | 20 | 12 |
+| nhs-urinary-tract-infections-utis | 21 | 12 |
 | pmc10145414 | 5 | 2 |
 | gov-dsu-nitrofurantoin-egfr | 1 | 0 |
 
@@ -38,5 +38,5 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 23 | Elsewhere in the world | Regional burden | nothing found |  |
 | 24 | Elsewhere in the world | Access and antimicrobial resistance | nothing found |  |
 | 25 | Must know | UTI in pregnancy | written, not agreed | 23, 25 |
-| 26 | Must know | Signs of a kidney infection | written, not agreed | 24 |
+| 26 | Must know | Signs of a kidney infection | written, not agreed | 24, 28 |
 | 27 | Must know | Which antibiotic and for how long | written, not agreed | 26 |

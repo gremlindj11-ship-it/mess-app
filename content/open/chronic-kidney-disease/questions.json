@@ -7,7 +7,7 @@
    "id": "ckd-meaning",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What chronic kidney disease means",
+   "story_step": "When is dialysis needed?",
    "stem": "Someone is told their test results show chronic kidney disease.",
    "task": "What does this diagnosis mean?",
    "options": [
@@ -40,46 +40,10 @@
    "idea": "Chronic kidney disease means the kidneys do not work as well as they should over the long term. It covers more than kidney failure."
   },
   {
-   "id": "ckd-blood-pressure-mechanism",
-   "kind": "why",
-   "answer_first": true,
-   "story_step": "What can damage the kidneys",
-   "stem": "A man with long-standing high blood pressure develops chronic kidney disease.",
-   "task": "How can the high blood pressure damage his kidneys?",
-   "options": [
-    {
-     "t": "By putting strain over time on small kidney blood vessels",
-     "role": "key",
-     "rows": [
-      6
-     ]
-    },
-    {
-     "t": "By exposing the kidney filters to excess glucose",
-     "role": "elsewhere",
-     "rows": [
-      6,
-      7
-     ],
-     "why": "Excess blood glucose can damage the filters in diabetes. High blood pressure can strain the kidneys' small blood vessels over time."
-    },
-    {
-     "t": "By depositing fat in the vessels supplying the kidneys",
-     "role": "elsewhere",
-     "rows": [
-      6,
-      8
-     ],
-     "why": "Fatty deposits are a mechanism linked to high cholesterol. High blood pressure puts strain on small vessels within the kidneys."
-    }
-   ],
-   "idea": "High blood pressure can contribute to CKD by putting strain on the kidneys' small vessels over time and preventing the kidneys from working properly."
-  },
-  {
    "id": "ckd-blocked-flow",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What can damage the kidneys",
+   "story_step": "What damages the kidneys?",
    "stem": "A patient has chronic kidney disease due to repeated blockage of urine flow.",
    "task": "Which finding in the history could account for that blockage?",
    "options": [
@@ -115,7 +79,7 @@
    "id": "ckd-medicine-cause",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What can damage the kidneys",
+   "story_step": "What damages the kidneys?",
    "stem": "A clinician reviews a patient's long-term medication history when chronic kidney disease is found.",
    "task": "Which exposure can contribute to the kidney disease?",
    "options": [
@@ -151,7 +115,7 @@
    "id": "ckd-early-detection",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How it is found",
+   "story_step": "Why is it found late?",
    "stem": "A patient feels well. Tests performed for another reason suggest a kidney problem.",
    "task": "What does feeling well mean in this setting?",
    "options": [
@@ -188,7 +152,7 @@
    "id": "ckd-persistent-symptoms",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How it is found",
+   "story_step": "Why is it found late?",
    "stem": "A woman with persistent tiredness and swollen ankles thinks her symptoms might be due to kidney disease.",
    "task": "What action is advised?",
    "options": [
@@ -223,7 +187,7 @@
    "id": "ckd-anaemia-erythropoietin",
    "kind": "why",
    "answer_first": true,
-   "story_step": "What else kidney disease affects",
+   "story_step": "What do failing kidneys stop doing?",
    "stem": "A patient with chronic kidney disease develops anaemia. The team considers the role of the failing kidneys.",
    "task": "Which change in hormone production can contribute to the anaemia?",
    "options": [
@@ -258,7 +222,7 @@
    "id": "ckd-mineral-bone-manifestations",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What else kidney disease affects",
+   "story_step": "What do failing kidneys stop doing?",
    "stem": "A patient with chronic kidney disease has abnormalities of phosphate metabolism and bone mineralisation as well as vascular calcification.",
    "task": "Which complication accounts for this combination?",
    "options": [
@@ -294,7 +258,7 @@
    "id": "ckd-dialysis-purpose",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How care changes with severity",
+   "story_step": "When is dialysis needed?",
    "stem": "A clinician discusses treatment options with a person who has advanced chronic kidney disease.",
    "task": "Which treatment replicates some kidney functions?",
    "options": [
@@ -328,7 +292,7 @@
    "id": "ckd-progression",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "How care changes with severity",
+   "story_step": "When is dialysis needed?",
    "stem": "A patient who has recently learnt they have chronic kidney disease asks if they are likely to progress to kidney failure.",
    "task": "What should the clinician say?",
    "options": [
@@ -363,7 +327,7 @@
    "id": "ckd-sba-protect",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How care changes with severity",
+   "story_step": "What do failing kidneys stop doing?",
    "stem": "A 58-year-old man with IgA nephropathy attends for review. He feels well and does not have diabetes. He takes the highest dose of ramipril he can tolerate. His blood pressure is 126/76 mmHg and his potassium is normal. His eGFR has fallen from 58 to 47 mL/min/1.73 m² in two years, and his urine albumin remains raised.",
    "task": "Which medicine is most appropriate to add?",
    "options": [
@@ -415,7 +379,7 @@
    "id": "ckd-sba-potassium",
    "kind": "safety",
    "answer_first": true,
-   "story_step": "How care changes with severity",
+   "story_step": "High potassium: just stop the tablet?",
    "stem": "A 69-year-old woman with CKD and albumin in her urine has routine blood tests. She feels well. She has taken ramipril for three years with stable results. Two weeks ago she began buying ibuprofen for knee pain. Her potassium is 5.7 mmol/L, having been 4.8 mmol/L. Her eGFR is unchanged and her ECG is normal.",
    "task": "What is the most appropriate change to her medicines?",
    "options": [
@@ -469,7 +433,7 @@
    "id": "ckd-sba-iron",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What else kidney disease affects",
+   "story_step": "What do failing kidneys stop doing?",
    "stem": "A 63-year-old man on haemodialysis for CKD has become more tired. He has been treated with an erythropoiesis-stimulating agent for six months. His haemoglobin rose at first but has now fallen despite larger doses. His transferrin saturation is low and his ferritin is raised. His C-reactive protein, vitamin B12 and folate are normal. He has had no bleeding.",
    "task": "What best explains his falling haemoglobin?",
    "options": [
@@ -520,7 +484,7 @@
    "id": "ckd-sba-parathyroid",
    "kind": "why",
    "answer_first": true,
-   "story_step": "What else kidney disease affects",
+   "story_step": "What do failing kidneys stop doing?",
    "stem": "A 54-year-old woman with advanced CKD has aching bones. Blood tests show low calcium, high phosphate and raised parathyroid hormone. She takes no supplements. Her neck is normal on examination, and she has had no neck surgery. She eats a varied diet.",
    "task": "What is the main reason for her low calcium?",
    "options": [
@@ -572,7 +536,7 @@
    "id": "ckd-sba-diabetic",
    "kind": "tell apart",
    "answer_first": true,
-   "story_step": "What can damage the kidneys",
+   "story_step": "What damages the kidneys?",
    "stem": "A 59-year-old woman has had type 2 diabetes for 14 years. Her eGFR has fallen slowly over three years. Urine albumin has been raised in three samples this year, with no blood or infection. Retinal screening shows microaneurysms and small haemorrhages. Ultrasound shows two smooth kidneys of normal size with no dilatation. She takes no regular painkillers.",
    "task": "What is the most likely cause of her kidney disease?",
    "options": [
@@ -627,7 +591,7 @@
    "id": "ckd-sba-albumin",
    "kind": "next step",
    "answer_first": true,
-   "story_step": "How it is found",
+   "story_step": "Why is it found late?",
    "stem": "A 67-year-old man with high blood pressure has had a reduced eGFR on two blood tests five months apart. He feels well and passes urine normally. He has no diabetes and no family history of kidney disease. Urine dipstick shows no blood. No other kidney tests have been done.",
    "task": "Which test should be done next to help judge his prognosis?",
    "options": [

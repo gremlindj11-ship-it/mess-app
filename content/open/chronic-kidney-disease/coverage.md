@@ -2,17 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 44. Checked by at least one checker: 20. **Agreed by two: 17.**
-- Checklist items: 42. **With an agreed statement: 4.** Partly: 18. Written but not agreed: 8. Nothing found in the sources: 12.
+- Statements written: 44. Checked by at least one checker: 38. **Agreed by two: 29.**
+- Checklist items: 42. **With an agreed statement: 7.** Partly: 17. Written but not agreed: 6. Nothing found in the sources: 12.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-kidney-disease | 14 | 13 |
-| pmc10478756 | 8 | 3 |
+| pmc10478756 | 8 | 7 |
 | pmc11677577 | 2 | 1 |
-| pmc9995188 | 8 | 0 |
-| pmc12733500 | 4 | 0 |
-| pmc11200696 | 2 | 0 |
+| pmc9995188 | 8 | 5 |
+| pmc12733500 | 4 | 2 |
+| pmc11200696 | 2 | 1 |
 | nhs-blood-in-urine | 1 | 0 |
 | nhs-bladder-cancer-symptoms | 1 | 0 |
 | pmc12267776 | 3 | 0 |
@@ -27,7 +27,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 5 | Causes and risk factors | Inherited and structural kidney disorders | partly | 11, 12 |
 | 6 | Causes and risk factors | Other medical and exposure-related causes | partly | 13 |
 | 7 | Causes and risk factors | People at risk and when to look for kidney disease | nothing found |  |
-| 8 | Pathophysiology | Loss of kidney function over time | written, not agreed | 25 |
+| 8 | Pathophysiology | Loss of kidney function over time | partly | 25 |
 | 9 | Pathophysiology | Disturbance of fluid electrolyte and waste handling | written, not agreed | 30, 31 |
 | 10 | Pathophysiology | Hormonal and metabolic consequences | partly | 16, 21, 34, 36, 37 |
 | 11 | Presentation | Presentation without symptoms | agreed | 3 |
@@ -35,13 +35,13 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 13 | Presentation | Findings from examination or associated disease | nothing found |  |
 | 14 | Presentation | Progression and acute deterioration | written, not agreed | 18 |
 | 15 | Assessment | Blood tests and estimates of kidney function | partly | 5 |
-| 16 | Assessment | Urine tests for kidney damage | partly | 5, 22 |
-| 17 | Assessment | Imaging and identifying a cause | written, not agreed | 23, 24 |
+| 16 | Assessment | Urine tests for kidney damage | agreed | 5, 22 |
+| 17 | Assessment | Imaging and identifying a cause | agreed | 23, 24 |
 | 18 | Assessment | Monitoring progression and complications | partly | 17, 22, 37 |
 | 19 | Assessment | Specialist assessment and referral | nothing found |  |
 | 20 | Lifestyle | Lifestyle and general health | partly | 17 |
 | 21 | Lifestyle | Living with chronic kidney disease | nothing found |  |
-| 22 | Drug treatment | Medicines to protect kidneys and manage associated conditions | partly | 17, 25, 26, 27, 28, 29 |
+| 22 | Drug treatment | Medicines to protect kidneys and manage associated conditions | agreed | 17, 25, 26, 27, 28, 29 |
 | 23 | Drug treatment | Treating complications and monitoring treatment | partly | 17, 30, 32, 33, 35, 38 |
 | 24 | Drug treatment | Kidney replacement therapy and supportive care | partly | 17 |
 | 25 | Emergencies and referral | Warning symptoms and urgent assessment | partly | 4 |

@@ -2,17 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 21. Checked by at least one checker: 16. **Agreed by two: 14.**
-- Checklist items: 26. **With an agreed statement: 13.** Partly: 8. Written but not agreed: 2. Nothing found in the sources: 3.
+- Statements written: 22. Checked by at least one checker: 18. **Agreed by two: 16.**
+- Checklist items: 26. **With an agreed statement: 15.** Partly: 6. Written but not agreed: 2. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
 |---|---|---|
-| nhs-underactive-thyroid-hypothyroidism | 15 | 11 |
+| nhs-underactive-thyroid-hypothyroidism | 15 | 13 |
 | pmc6367787 | 2 | 2 |
 | pmc8528480 | 1 | 1 |
 | pmc8006441 | 1 | 0 |
 | pmc5680379 | 1 | 0 |
-| pmc13871086 | 1 | 0 |
+| pmc13871086 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 3 | Causes | Autoimmune thyroid disease | agreed | 9 |
 | 4 | Causes | Iatrogenic and other causes | agreed | 11 |
 | 5 | Risk factors | Higher-risk people | partly | 5, 10 |
-| 6 | Presentation | Typical symptoms | partly | 2, 3, 18, 19 |
+| 6 | Presentation | Typical symptoms | agreed | 2, 3, 18, 19 |
 | 7 | Presentation | Examination signs | partly | 5 |
 | 8 | Investigations | Thyroid function tests | agreed | 6, 15 |
 | 9 | Investigations | Antibodies and other tests | partly | 6 |
@@ -34,11 +34,11 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 16 | Management | When to seek advice | agreed | 4, 8 |
 | 17 | Confused with | Subclinical hypothyroidism | agreed | 15, 16 |
 | 18 | Confused with | Non-thyroidal illness | nothing found |  |
-| 19 | Often missed | Gradual and nonspecific presentation | partly | 3, 4 |
+| 19 | Often missed | Gradual and nonspecific presentation | agreed | 3, 4 |
 | 20 | Often missed | Medication interference | agreed | 17 |
 | 21 | Why | Why TSH rises in primary disease | agreed | 15 |
 | 22 | Why | Why symptoms may persist on replacement | partly | 17 |
 | 23 | Elsewhere in the world | Regional causes and burden | nothing found |  |
 | 24 | Elsewhere in the world | Access to diagnosis and replacement | nothing found |  |
 | 25 | Must know | Starting doses in older people and people with heart disease | written, not agreed | 20 |
-| 26 | Audit | How to take levothyroxine | written, not agreed | 21, 22 |
+| 26 | Audit | How to take levothyroxine | written, not agreed | 21, 22, 23 |

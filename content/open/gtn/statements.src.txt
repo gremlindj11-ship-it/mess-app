@@ -2,18 +2,18 @@
 # One line each: covers | step | how sure | level | source | where | subject | relation | object.
 # Sources: pmc9737178, nhs-gtn-about.
 # Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
-1 | mechanism | always | core | pmc9737178 | b32.s1-s3 | Organic nitrates | are | prodrugs that release nitric oxide, which raises cyclic GMP in smooth muscle cells, so the muscle relaxes and blood vessels widen.
+1 | mechanism | always | core | pmc9737178 | b32.s1-s3 | Organic nitrates | are | prodrugs that release nitric oxide, which raises cyclic GMP in smooth muscle cells, so the muscle relaxes and blood vessels widen and platelet aggregation is inhibited.
 2 | mechanism | always | core | pmc9737178 | b33.s1-s3 | Low doses of nitroglycerin (GTN) | act mainly on | veins, which reduces venous return and ventricular preload, and so lowers wall stress and the heart's demand for oxygen.
 3p | indications | always | core | nhs-gtn-about | b2+b3 | GTN | is used to | treat and prevent angina, by widening blood vessels and increasing blood flow.
 3p,16p | indications | always | core | nhs-gtn-about | b8 | GTN spray | is used under the tongue to | treat an angina attack when chest pain starts.
 3p | indications | may | core | pmc9737178 | b37.s3 | GTN | may also be used | before physical activity, to increase effort tolerance.
 4,16p | indications | always | core | nhs-gtn-about | b16 | GTN patches | are for | the prevention of angina attacks.
 12p | management | should | core | pmc9737178 | b37.s1-s2 | Short-acting nitrates such as sublingual and spray GTN | have | a very rapid onset, and patients should be sitting down when they use them, to avoid syncope.
-12p | management | must | core | nhs-gtn-about | b13 | An ambulance | must be called if | chest pain continues after a second dose of GTN.
+12p | management | must | core | nhs-gtn-about | b13 | An ambulance | must be called if | chest pain is still there a few minutes after a second dose of GTN.
 12p | management | must | core | nhs-gtn-about | b13 | The wait after the second dose of GTN | is | 5 minutes, and an ambulance must be called if chest pain is still present.
 5p | side effects | some | core | nhs-gtn-about | b32+b33+b34+b35+b36+b37 | Side effects of GTN | include | headache, dizziness, flushing, nausea and sleepiness.
 5p | mechanism | may | core | pmc9737178 | b42.s1 | Headache, a common side effect of nitrates, | may be provoked by | the effect of nitric oxide on the temporal artery.
-5p,6p | side effects | usually | core | pmc9737178 | b42.s2 | Orthostatic hypotension, weakness and light-headedness with nitrates | are reported usually with | higher doses, while syncope is uncommon because reflex tachycardia usually counterbalances the hypotension.
+5p,6p | side effects | usually | core | pmc9737178 | b42.s2 | Orthostatic hypotension, pallor, weakness and light-headedness with nitrates | are reported usually with | higher doses, while syncope is uncommon because reflex tachycardia usually counterbalances the hypotension.
 6p | side effects | rarely | extension | pmc9737178 | b42.s3 | Methaemoglobinaemia with nitrates | is very rare, but | should be promptly recognised and treated.
 7,17 | cautions | must | core | pmc9737178 | b43.s1 | Nitrates | are contraindicated in | acute right ventricular infarction and in hypertrophic cardiomyopathy with left ventricular outflow tract obstruction, and need extreme caution in volume depletion and aortic stenosis.
 8 | cautions | may | core | nhs-gtn-about | b53+b54+b55+b56+b57+b58+b59+b60 | GTN | may not be suitable for people with | a past serious reaction to a nitrate, a recent heart attack, a heart or lung condition, low blood pressure, hypothyroidism, glaucoma or a family history of it, or raised pressure on the brain.
@@ -21,8 +21,8 @@
 10p | interactions | may | core | nhs-gtn-about | b66+b67+b68 | Sildenafil and tadalafil, used for erection problems, | may not mix well with | GTN.
 11p | interactions | may | core | nhs-gtn-about | b66+b67+b70+b71+b72+b73 | Medicines for high blood pressure, diuretics, some antidepressants such as amitriptyline and some antipsychotics such as aripiprazole | may not mix well with | GTN.
 11p | interactions | do not | core | nhs-gtn-about | b75 | Alcohol | should not be taken with | GTN, because it can increase the risk of side effects.
-13p,18 | mechanism | always | core | pmc9737178 | b40+b41 | Tolerance to nitrates, with loss of efficacy, | requires | nitrate-free intervals, in which angina may recur.
+13p,18 | mechanism | always | core | pmc9737178 | b40+b41 | Tolerance to nitrates, with loss of efficacy, | requires | nitrate-free intervals, in which angina may recur, so abrupt withdrawal is not recommended and the dose should be tapered.
 13p | management | must | core | nhs-gtn-about | b19 | A GTN patch | must be removed for | at least 8 to 12 hours each day, usually overnight, to help the medicine work properly.
 14 | management | do not | core | nhs-gtn-about | b30 | GTN patches | should not be stopped suddenly, | because angina may get worse and the risk of a heart attack may increase.
 15 | side effects | may | core | nhs-gtn-about | b25 | Extra doses of any type of GTN | can be | dangerous.
-9 | cautions | may | extension | nhs-gtn-about | b62.s2+b63+b64+b65 | GTN | is not usually used during breastfeeding, but a doctor may recommend it in pregnancy or breastfeeding | if the benefits outweigh the risks.
+9 | cautions | may | extension | nhs-gtn-about | b62.s2+b63+b64+b65 | GTN | is not usually used during breastfeeding, but a doctor may recommend it in pregnancy or breastfeeding | if the benefits outweigh the risks, or suggest a different medicine.

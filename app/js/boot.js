@@ -157,7 +157,7 @@ function askDodge() {
   if (typeof petDrag !== 'undefined' && petDrag && petDrag.on) return; // being dragged: it stays under the finger
   const apply = () => { const p = askPos(); b.style.transform = p ? p.match(/transform:([^;"]*)/)[1] : ''; };
   b.style.transition = 'none'; b.style.transform = ''; const r = b.getBoundingClientRect(); apply(); b.offsetWidth; b.style.transition = '';
-  if (!r.width) return;
+  if (!r.width) { ui.askD = [0, 0]; ui.askKey = ''; return; } // hidden here (a phone's own pages): the same as none
   const pressable = (x, y) => document.elementsFromPoint(x, y).some(el => !el.closest('.ask, .rail, .bbar, #ftoast') && el.closest('button, a[href], input, select, textarea, summary, [data-a]') && el !== document.body);
   const covers = (dx, dy) => { const pts = [[.5, .5], [.15, .5], [.85, .5], [.5, .12], [.5, .88]]; return pts.some(([fx, fy]) => { const x = r.left - dx + r.width * fx, y = r.top - dy + r.height * fy; return y < 8 || x < 0 || pressable(x, y); }); };
   // up the right-hand side first, then the same on the left (past the side rail on a computer)

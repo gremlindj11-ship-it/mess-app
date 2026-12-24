@@ -1,123 +1,228 @@
 {
- "topic": "Chronic kidney disease",
- "shape": "presentation",
- "writer": "gpt",
- "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
- "covers": "It covers causes, detection, effects beyond the kidneys, treatment and monitoring.",
- "not_covered": "The gaps list specific diagnostic criteria, treatment selection and referral decisions outside the agreed statements.",
- "idea": "Chronic kidney disease is a long-term condition in which the kidneys do not work as well as they should, and early disease usually causes no symptoms. Blood and urine tests can help diagnose it, and treatment is guided by severity.",
- "idea_rows": [2, 3, 5, 17],
- "steps": [
-  {
-   "h": "What chronic kidney disease means",
-   "section": "Pathophysiology",
-   "pts": [
-    { "row": 2 }
-   ],
-   "table": {
-    "cap": "Chronic kidney disease of unknown cause (CKDu)",
-    "head": ["Aspect", "What the source describes"],
-    "rows": [
-     ["Cause", "The precise causes are still debated."],
-     ["Course", "Associated with progressive loss of kidney function without initial symptoms until end-stage kidney failure, and ultimately death."],
-     ["Public health", "A worldwide hidden threat. Silent progression to end-stage kidney disease is often fatal where few patients can afford kidney replacement therapy."]
+  "topic": "Chronic kidney disease",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access papers",
+  "covers": "It covers what damages the kidneys, how CKD is found, anaemia and bone disease, slowing it down, high potassium, and dialysis.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Chronic kidney disease (CKD) is a long-term condition in which the kidneys do not work as well as they should. Early on it usually has no symptoms, so it may only be found by tests done for another reason.",
+  "idea_rows": [
+    2,
+    3
+  ],
+  "predict": {
+    "q": "Someone with CKD has high potassium on an ACE inhibitor. Is stopping it free of harm?",
+    "opts": [
+      "No, stopping is associated with worse outcomes, so other steps are considered",
+      "Yes, it can be stopped with nothing lost",
+      "Yes, because it only treats blood pressure"
     ],
-    "claims": [19]
-   }
-  },
-  {
-   "h": "What can damage the kidneys",
-   "section": "Pathophysiology",
-   "bridge": "Conditions such as high blood pressure and diabetes can damage the kidneys through different mechanisms.",
-   "pts": [
-    { "row": 6 },
-    { "row": 7 },
-    { "row": 8 },
-    { "row": 11 },
-    { "row": 12 },
-    { "row": 13 }
-   ],
-   "more": [ { "row": 9 }, { "row": 10 } ]
-  },
-  {
-   "h": "How it is found",
-   "section": "Investigations",
-   "bridge": "A blood or urine test for another reason can reveal a possible kidney problem before symptoms appear.",
-   "pts": [
-    { "row": 3 },
-    { "row": 4, "short": "More advanced CKD can cause fatigue, ankle/foot/hand swelling, dyspnoea, nausea or haematuria. See a GP for persistent/worrying symptoms thought kidney-related." },
-    { "row": 5 }
-   ]
-  },
-  {
-   "h": "What else kidney disease affects",
-   "section": "Complications",
-   "bridge": "Chronic kidney disease carries a high risk of heart problems and can contribute to anaemia.",
-   "pts": [
-    { "row": 14 },
-    { "row": 15 },
-    { "row": 21, "short": "In CKD, inappropriately low erythropoietin synthesis by failing kidneys, uraemic toxin build-up, iron deficiency and inflammation all contribute to anaemia." }
-   ],
-   "table": {
-    "cap": "CKD-mineral bone disorder is a systemic disorder caused by CKD. It can involve one or a combination of these abnormalities.",
-    "head": ["Area", "Possible changes"],
+    "a": 0,
+    "step": 4,
+    "why": "Reducing or stopping medicines that block the renin-angiotensin-aldosterone system is associated with worse outcomes. Other steps can help so that kidney-protective medicines can continue.",
     "rows": [
-     ["Mineral metabolism", "Abnormalities of calcium, phosphate, parathyroid hormone or vitamin D metabolism"],
-     ["Bone", "Abnormalities of turnover, mineralisation, volume, linear growth or strength"],
-     ["Blood vessels and other soft tissues", "Calcification"]
-    ],
-    "claims": [16]
-   }
+      32,
+      33
+    ]
   },
-  {
-   "h": "How care changes with severity",
-   "section": "Management",
-   "bridge": "Most people can control chronic kidney disease with medicine and regular check-ups.",
-   "pts": [
-    { "row": 18 }
-   ],
-   "table": {
-    "cap": "Chronic kidney disease has no cure, and treatment depends on severity.",
-    "head": ["Part of care", "What it can involve"],
-    "rows": [
-     ["Treatment aims", "Relieve symptoms and prevent worsening"],
-     ["Staying healthy", "Lifestyle changes"],
-     ["Medicines", "Medicines for associated problems such as high blood pressure and high cholesterol, and medicines that prolong kidney function"],
-     ["Advanced disease", "Dialysis or a kidney transplant may be needed. Dialysis replicates some kidney functions."],
-     ["Monitoring", "Regular check-ups to monitor the condition"]
+  "explain": {
+    "q": "Why do doctors try to keep a kidney-protective medicine going when potassium is high in CKD?",
+    "check": [
+      "Reducing or stopping it is associated with cardiovascular events, faster progression and death",
+      "Other medicines are reviewed and dietary potassium is moderated",
+      "Considering potassium binders, bicarbonate for acidosis or diuretics for fluid overload can help"
     ],
-    "claims": [17]
-   }
-  }
- ],
- "remember": [
-  "Early kidney disease usually causes no symptoms. It may be diagnosed after blood or urine tests for another reason.",
-  "Chronic kidney disease brings a high risk of coronary artery disease, heart failure, arrhythmias and sudden cardiac death."
- ],
- "remember_rows": [[3], [14]],
- "predict": {
-  "q": "Which pattern is usual in early kidney disease?",
-  "opts": ["No symptoms", "Shortness of breath and swollen ankles"],
-  "a": 0,
-  "step": 2,
-  "why": "Early kidney disease usually has no symptoms. Breathlessness and swollen ankles can occur in more advanced disease.",
-  "rows": [3, 4]
- },
- "explain": {
-  "q": "How can high blood pressure and diabetes contribute to chronic kidney disease?",
-  "check": ["High blood pressure strains small kidney blood vessels over time", "Too much glucose in the blood can damage the kidneys' tiny filters"],
-  "rows": [6, 7]
- },
- "gaps": [
-  { "t": "Duration criteria, specific blood and urine tests, severity staging and how to assess progression" },
-  { "t": "Imaging, examination findings and how to distinguish chronic kidney disease from acute kidney injury or other causes of swelling and fatigue" },
-  { "t": "Screening and referral criteria and how to recognise or prevent acute deterioration" },
-  { "t": "Choice, timing and monitoring of specific therapies, kidney replacement and supportive care" },
-  { "t": "Management in pregnancy, childhood and other groups who need individual assessment" }
- ],
- "moves": [
-  { "move": "cause first", "step": 2 },
-  { "move": "illness script", "step": 3 },
-  { "move": "mechanism first", "step": 4 }
- ]
+    "rows": [
+      32,
+      33
+    ]
+  },
+  "steps": [
+    {
+      "h": "What damages the kidneys?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 6
+        },
+        {
+          "row": 7
+        },
+        {
+          "row": 8
+        },
+        {
+          "row": 13
+        },
+        {
+          "row": 12
+        }
+      ],
+      "more": [
+        {
+          "row": 9
+        },
+        {
+          "row": 10
+        },
+        {
+          "row": 11
+        }
+      ]
+    },
+    {
+      "h": "Why is it found late?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 3
+        },
+        {
+          "row": 4,
+          "short": "More advanced kidney disease can cause tiredness, swollen ankles, feet or hands, shortness of breath, feeling sick and blood in the urine. People should see a GP for persistent or worrying symptoms they think it could be causing."
+        },
+        {
+          "row": 22
+        },
+        {
+          "row": 23
+        },
+        {
+          "row": 40
+        }
+      ],
+      "more": [
+        {
+          "row": 5
+        }
+      ]
+    },
+    {
+      "h": "What do failing kidneys stop doing?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 37
+        }
+      ],
+      "table": {
+        "cap": "Two effects of CKD away from the kidney",
+        "head": [
+          "Effect",
+          "How it happens"
+        ],
+        "rows": [
+          [
+            "Anaemia",
+            "Inappropriately low erythropoietin synthesis, uraemic toxins, iron deficiency and inflammation all take part. Inflammation promotes hepcidin, which reduces iron absorption and iron release"
+          ],
+          [
+            "Low calcium and raised parathyroid hormone",
+            "Rising fibroblast growth factor 23 inhibits production of active vitamin D, which lowers calcium absorption from the gut"
+          ]
+        ],
+        "claims": [
+          21,
+          34,
+          36
+        ],
+        "rule": "Anaemia involves low erythropoietin and iron, while low calcium follows from less active vitamin D."
+      },
+      "more": [
+        {
+          "row": 16,
+          "short": "CKD-mineral bone disorder is a systemic disorder of mineral and bone metabolism caused by CKD. It can affect blood chemistry, bone, and vascular or other soft-tissue calcification (listed in the full wording)."
+        },
+        {
+          "row": 38,
+          "short": "High phosphate can be lowered with phosphate binders and less phosphate in the diet, and with more removal by dialysis if it persists in people on dialysis."
+        }
+      ]
+    },
+    {
+      "h": "Can you slow it down?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25
+        },
+        {
+          "row": 26
+        },
+        {
+          "row": 29
+        },
+        {
+          "row": 39
+        }
+      ],
+      "more": [
+        {
+          "row": 14
+        }
+      ]
+    },
+    {
+      "h": "High potassium: just stop the tablet?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 32
+        },
+        {
+          "row": 33,
+          "short": "High potassium is managed by reviewing other medicines, moderating dietary potassium and considering bicarbonate for acidosis, diuretics for fluid overload or potassium binders, so kidney-protective medicines can continue."
+        }
+      ]
+    },
+    {
+      "h": "When is dialysis needed?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 43
+        },
+        {
+          "row": 17,
+          "short": "CKD has no cure. Treatment depends on severity and includes lifestyle changes, medicines for associated problems, medicines that prolong kidney function, and dialysis or transplant in advanced CKD (more in the full wording)."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Early kidney disease usually has no symptoms and may only be diagnosed when blood or urine tests for another reason show a possible kidney problem.",
+    "Blood pressure control with an ACE inhibitor or an angiotensin receptor blocker is the standard CKD treatment supported by the best evidence.",
+    "Severe effects of uraemia, namely encephalopathy, bleeding and pericarditis, justify starting renal replacement therapy such as dialysis."
+  ],
+  "remember_rows": [
+    [
+      3
+    ],
+    [
+      26
+    ],
+    [
+      43
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The eGFR and albumin numbers used to define and stage CKD"
+    },
+    {
+      "t": "SGLT2 inhibitors"
+    },
+    {
+      "t": "The potassium level that needs emergency treatment, or that means a medicine must be stopped"
+    },
+    {
+      "t": "Changing drug doses when kidney function is low"
+    }
+  ]
 }

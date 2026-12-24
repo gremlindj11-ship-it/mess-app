@@ -1,15 +1,21 @@
 # Deep vein thrombosis: story plan
 
-Written by GPT (Codex) on 7 Dec 2026; the statements' writer was GPT (through Codex).
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** A venous clot, usually in the leg, which can cause pulmonary embolism (2, 13).
-2. **The one idea.** A proximal clot is far more likely to embolise than a clot confined to the distal calf veins (3).
-3. **Shape.** Presentation. Start with the clot and its risk factors, then recognise symptoms, urgency and consequences (2–6, 13, 16–17).
-4. **Mixed up with.** Erythema can make DVT resemble cellulitis. The agreed rows do not give a diagnostic rule to separate them (9).
-5. **Often got wrong.** A rare pelvic clot can sometimes cause lower abdominal pain as its only symptom (8).
-6. **Arbitrary lists.** Virchow’s triad groups mechanisms and needs no extra mnemonic (4).
-7. **Pictures or tables.** The table compares urgent and emergency help-seeking (16, 17).
-8. **Not told by the agreed rows.** Probability scoring, D-dimer and follow-up scan pathways, anticoagulation regimens, and prevention or treatment of post-thrombotic syndrome are outside the agreed rows.
-9. **Which teaching moves, and why?** Illness script in step 2 groups recognised symptoms (5, 6, 8, 9). Tell apart in step 3 compares two help-seeking situations (16, 17). Cause first in step 5 connects clot travel and pulmonary embolism (13).
+**The question that runs through it:** An older person with cancer has a raised D-dimer. Does that prove a DVT? Asked first (predict), answered in step 3 (25) and asked again a week later (explain: 24, 25, 26). Row 25 rules out both wrong options: a raised result often happens without a clot. No source shows that students pick the wrong options.
 
-**Statements not used:** Row 7 repeats the leg findings and additionally describes the same findings in an affected arm. It appears in questions or cards only. Seven other rows were ineligible.
+1. **What kind of thing is this?** A blood clot in a vein, usually in the leg (2).
+2. **The one idea.** The clot matters most when it can travel to the lungs (13), and proximal clots are far more likely to (3).
+3. **Shape.** Mechanism, then finding it, treating it, pregnancy, and what follows.
+4. **Mixed up with.** Cellulitis (9) and an old clot (38).
+5. **Often got wrong.** No source says what students get wrong.
+6. **Arbitrary lists.** Risk factors (12).
+7. **Pictures or tables.** One table: proximal beside distal (3, 29, 30).
+8. **Not told by the agreed rows.** How long to treat, travel advice and some risk factors (10, 11, 15, 18 to 21).
+9. **Which teaching moves, and why?** Cause first in step 1 (Virchow). Tell apart in step 4: where the clot is decides treatment.
+
+**Links students may not expect:** a hidden cancer showing itself first as a clot (40), and pelvic vein thrombosis with only lower abdominal pain (8).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 7, 10, 11, 15, 18, 19, 20, 21, 23, 27, 28, 32, 37. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

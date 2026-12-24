@@ -1,15 +1,21 @@
 # Aortic dissection: story plan
 
-Written by GPT (Codex) on 7 Dec 2026; the statements' writer was GPT (through Codex).
+Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilot. Claude wrote the story, so two other model families read it before it goes in the app.
 
-1. **What kind of thing is this?** An emergency involving separation of the aortic wall layers after an intimal tear (2, 19).
-2. **The one idea.** The tear produces two lumens, and ascending aortic involvement determines Stanford type A (3, 4, 19).
-3. **Shape.** Emergency. Move from the anatomical change to recognition and limitations of common tests (2, 9, 14).
-4. **Mixed up with.** Stanford A and B differ by ascending involvement. Chest pain can also arise in acute coronary syndrome or acute pulmonary embolism (4, 17).
-5. **Often got wrong.** A normal chest X-ray or echocardiogram can occur in dissection (14).
-6. **Arbitrary lists.** The sites to examine for malperfusion stay together (13).
-7. **Pictures or tables.** A table compares Stanford type, distribution and DeBakey classification (4).
-8. **Not told by the agreed rows.** The agreed rows do not describe first-line imaging, treatment or follow-up.
-9. **Which teaching moves, and why?** Cause first in step 1 introduces the intimal tear (2, 19). Tell apart in step 2 compares anatomical types (4). Illness script in step 4 groups presentation and signs of malperfusion (9, 10, 13).
+**The question that runs through it:** Chest pain is labelled a heart attack, but it is a type A aortic dissection. What could dual antiplatelets do? Asked first (predict), answered in step 4 (25) and asked again a week later (explain: 25). Row 25 rules out both wrong options. No source shows that students pick the wrong options.
 
-**Statements not used:** Row 7 adds cohort detail about identifiable risk factors in pregnancy. Row 11 adds demographics and symptom frequencies for painless dissection. Both are used only in questions or cards and omitted from the story to keep the main presentation and risk steps focused. Three other rows were ineligible.
+1. **What kind of thing is this?** A tear in the inner layer of the aorta that lets blood split the wall (2, 19).
+2. **The one idea.** Where the split is decides the treatment (4, 22).
+3. **Shape.** Mechanism, then recognising it, the heart attack trap, treating it, who is at risk.
+4. **Mixed up with.** Acute coronary syndrome (17, 25).
+5. **Often got wrong.** Labelling it acute coronary syndrome: a mistake clinicians make (25), not a student study.
+6. **Arbitrary lists.** None.
+7. **Pictures or tables.** One table: type A beside type B (4, 10, 22).
+8. **Not told by the agreed rows.** How often each sign appears (11, 12, 18), test accuracy (14, 16), target heart rate (20) and time to surgery (23). CT (15) is disputed.
+9. **Which teaching moves, and why?** Cause first in step 1. Tell apart in step 3: dissection and acute coronary syndrome.
+
+**Links students may not expect:** a high D-dimer pointing away from a heart attack (17), and pregnancy as a risk (8).
+
+**No hook, memory aid or linking line.** None would add something the steps do not already say.
+
+**Statements not used:** 5, 11, 12, 14, 15, 16, 18, 20, 23. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.

@@ -4,8 +4,9 @@
 // It is a file of its own so that nothing that reads STORIES (Practice, cards, links, search) can take a draft for checked content.
 // Left out, so an unchecked line can do less harm:
 //   - any point, linking line or closing line with a figure in it (doses, cut-offs, percentages, time windows);
+//   - a linking or closing line that mostly repeats such a statement;
 //   - any line on the by-hand list, content/open/draft-holds.csv;
-//   - any point resting on a statement that is held for its figure, or that a checker disputed;
+//   - any point, and the big idea, resting on a statement that is held for its figure, or that a checker disputed;
 //   - any whole story a checker has disputed a line of, until it is fixed and read again;
 //   - questions, cards, tables and links: they wait for their checks.
 import { unread } from './check-record.mjs'; // an "incomplete" verdict is no reading yet
@@ -13,6 +14,7 @@ import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import vm from 'node:vm';
 import { heldRows } from './audit-holds.mjs';
+import { repeats } from './repeats.mjs';
 
 export const ROOT = new URL('../', import.meta.url);
 const read = (p) => readFileSync(new URL(p, ROOT), 'utf8'), has = (p) => existsSync(new URL(p, ROOT));
@@ -44,17 +46,23 @@ export function draftOf(dir, live = LIVE) {
   // a verdict counts only against the wording it read
   if (checks.some(f => load(base + f).some(v => v.verdict && !unread(v) && v.verdict !== 'confirmed' && texts.has(v.text)))) return { topic: st.topic, off: 'a checker disputed a line' };
   const claims = load(base + 'statements.csv'), rows = (n) => claims[n - 2];
-  const bad = new Set([...load(base + 'numbers.csv').filter(r => r.result === 'held').map(r => +r.row), ...load(base + 'consensus.csv').filter(r => ['held', 'unresolved', 'disputed'].includes(r.status)).map(r => +r.row), ...heldRows(base)]);
+  const bad = new Set([...load(base + 'numbers.csv').filter(r => r.result === 'held').map(r => +r.row), ...load(base + 'consensus.csv').filter(r => r.status === 'held' || r.disagreement /* a row still waiting for a second reader is not a disputed one */).map(r => +r.row), ...heldRows(base)]);
   const files = new Map(), src = (c) => { if (!files.has(c.source_id)) files.set(c.source_id, JSON.parse(read(`content/open-sources/${c.source_id}.json`))); return files.get(c.source_id); };
   const name = (j) => j.kind === 'article' ? `${(j.authors || '').split(',')[0].replace(/ et al$/, '').replace(/ [A-Z]{1,4}$/, '')} ${j.year}` : j.kind === 'nhs' ? 'NHS' : j.kind === 'govuk' ? 'GOV.UK' : j.title;
+  // A linking or closing line names no row, so one that mostly repeats a held or disputed statement is found by its words.
+  const words = (t) => new Set((String(t || '').toLowerCase().match(/[a-z]{4,}/g) || []).map(w => w.replace(/(ies|es|s|ed|ing)$/, '')));
+  const badWords = [...bad].map(rows).filter(Boolean).map(c => words([c.subject, c.relation, c.object].join(' ')));
+  const saysBad = (t) => { const w = [...words(t)]; return w.length > 2 && badWords.some(b => w.filter(x => b.has(x)).length >= w.length * 0.75); };
   const used = new Set(), out = [], drop = (x) => hasFigure(x) || HOLDS.has(`${st.topic}|${x}`);
-  if (drop(st.idea) || (st.idea_rows || []).some(r => bad.has(r))) return { topic: st.topic, off: 'the big idea has a figure or rests on a held statement' };
+  if (drop(st.idea)) return { topic: st.topic, off: 'the big idea has a figure or is held by hand' };
+  // a big idea that rests on a held or disputed statement is left out by itself, like any other line; the rest of the draft stays
+  const idea = (st.idea_rows || []).some(r => bad.has(r)) ? {} : { idea: st.idea };
   for (const s of st.steps) {
     const pts = s.pts.filter(p => p.short && !drop(p.short) && !bad.has(p.row) && rows(p.row)).map(p => { const c = rows(p.row); used.add(c.source_id); return { t: p.short, src: name(src(c)) }; });
-    if (pts.length) out.push({ h: s.h, ...(drop(s.bridge) ? {} : { bridge: s.bridge }), ...(s.section ? { section: s.section } : {}), pts });
+    if (pts.length) out.push({ h: s.h, ...(!s.bridge || drop(s.bridge) || saysBad(s.bridge) || pts.some(p => repeats(s.bridge, p.t)) ? {} : { bridge: s.bridge }), ...(s.section ? { section: s.section } : {}), pts });
   }
   if (out.length < 3) return { topic: st.topic, off: 'fewer than three steps left' };
-  return { topic: st.topic, draft: { status: 'unchecked', written: '22 Dec 2026', idea: st.idea, steps: out, remember: (st.remember || []).filter(t => !drop(t)), gaps: (st.gaps || []).map(g => g.t), sources: [...used].map(id => files.get(id).credit || claims.find(c => c.source_id === id).source) } };
+  return { topic: st.topic, draft: { status: 'unchecked', written: '22 Dec 2026', ...idea, steps: out, remember: (st.remember || []).filter(t => !drop(t) && !saysBad(t)), gaps: (st.gaps || []).map(g => g.t), sources: [...used].map(id => files.get(id).credit || claims.find(c => c.source_id === id).source) } };
 }
 
 export function build() {

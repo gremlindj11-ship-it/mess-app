@@ -5,8 +5,8 @@
 .phtop p{margin:0;font-size:14px;color:var(--muted)}.phtop .wiptag{margin:0 0 0 6px}.phtop [hidden]{display:none}
 .phic{flex:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
 .phi{flex:none;width:44px;height:44px;margin-right:-10px;display:grid;place-items:center;border:0;border-radius:50%;background:none;color:var(--text);padding:0}.phi:active{background:var(--tint2)}
-.phhi{display:flex;align-items:center;gap:14px;margin:0 0 16px}.phhi>div{min-width:0}
-.phhi button{flex:none;width:52px;height:56px;padding:0;border:0;background:none;display:grid;place-items:center}.phhi img.pet{width:50px;height:56px}
+.phhi{display:flex;align-items:center;gap:14px;margin:0 0 16px}.phhi>div{flex:1;min-width:0}
+.phhi button:not(.phi){flex:none;width:52px;height:56px;padding:0;border:0;background:none;display:grid;place-items:center}.phhi img.pet{width:50px;height:56px}
 .phhi h1{margin:0 0 3px;font-size:31px;line-height:1.15}.phhi .hl{max-width:100%;overflow-wrap:anywhere}.phhi p{margin:0;color:var(--muted);font-size:16px}
 .phome .petcard .petcardimg{display:none}.phome .petcard{padding-left:16px}
 .phsr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -16,8 +16,11 @@
 .phmain>div{display:flex;align-items:center;gap:14px;margin:0 0 14px}.phmain span{min-width:0}
 .phmain b{display:block;font-weight:600;font-size:21px;line-height:1.2;overflow-wrap:anywhere}.phmain small{color:var(--muted);font-size:14px}
 .phmain .cring{flex:none;width:44px;height:44px}.phmain .btn{width:100%;min-height:50px;font-size:17px}
+/* one row: what it is, and a round play button */
+.phgo1.mcard{display:flex;align-items:center;gap:12px}.phmain.phgo1>div{flex:1;min-width:0;margin:0}.phmain .phplay{flex:none;width:52px;height:52px;min-height:52px;padding:0;border-radius:50%;display:grid;place-items:center}.phplay .phic{fill:currentColor;stroke-width:1.5}
+.phtype{display:flex;align-items:center;border-bottom:1px solid var(--line)}.phtype input{flex:1;min-width:0;height:48px;padding:0;border:0;border-radius:0;background:none;color:var(--text);font:inherit;font-size:16px}.phtype input:focus{outline:none}.phtype:focus-within{border-color:var(--acc);box-shadow:0 1px 0 var(--acc)}.phtype input::placeholder{color:var(--muted);opacity:1}
 .phh{display:flex;align-items:center;justify-content:space-between}.phh h2{margin:0;font-size:18px}
-.phnone{margin:0 0 10px}.phl{list-style:none;margin:0;padding:0}.phl li+li{border-top:1px solid var(--line)}
+.phl{list-style:none;margin:0;padding:0}.phl li+li{border-top:1px solid var(--line)}
 .phr{display:flex;align-items:center;gap:14px;width:100%;min-height:50px;padding:6px 0;border:0;background:none;color:var(--text);font:inherit;font-size:16px;text-align:left}
 .phr .phic{color:var(--acc)}.phr .phgoes{width:18px;height:18px;color:var(--muted)}
 .phr>span{flex:1;min-width:0;overflow-wrap:anywhere}.phr small{display:block;color:var(--muted);font-size:14px;line-height:1.3}.phr time{color:var(--muted);font-size:15px}

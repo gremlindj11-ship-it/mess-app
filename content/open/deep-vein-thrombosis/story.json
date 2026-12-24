@@ -1,151 +1,228 @@
 {
- "topic": "Deep vein thrombosis",
- "shape": "presentation",
- "writer": "gpt",
- "from": "the agreed open-source statements",
- "covers": "It covers aetiology, symptoms, help-seeking, ultrasound and complications.",
- "not_covered": "The gaps list topics outside the agreed statements.",
- "idea": "A deep vein thrombosis is a clot in a vein, usually in the leg. Proximal clots are far more likely to embolise than clots confined to distal calf veins.",
- "idea_rows": [
-  2,
-  3
- ],
- "steps": [
-  {
-   "h": "How a clot can form",
-   "section": "Pathophysiology",
-   "pts": [
-    {
-     "row": 2
-    },
-    {
-     "row": 4
-    },
-    {
-     "row": 12,
-     "short": "DVT is more likely after prior DVT, with HRT, combined pill or oestrogen contraception (e.g. patch/ring), or with cancer or heart failure."
-    }
-   ]
+  "topic": "Deep vein thrombosis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "the agreed open-source statements",
+  "covers": "It covers why clots form, how DVT shows, D-dimer and ultrasound, treating proximal and distal DVT, pregnancy, and what can follow.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Deep vein thrombosis (DVT) means a blood clot in a vein, usually in the leg. It can be very serious because blood clots can travel to the lungs, which is called a pulmonary embolism.",
+  "idea_rows": [
+    2,
+    13
+  ],
+  "predict": {
+    "q": "An older person with cancer has a raised D-dimer. Does that prove a DVT?",
+    "opts": [
+      "No, false-positive results are common in this group",
+      "Yes, a raised D-dimer confirms a clot",
+      "Yes, as long as the leg is also painful"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "D-dimer testing for venous thromboembolism often gives false-positive results in people with advanced age, cancer or inflammation, because its specificity is poor.",
+    "rows": [
+      25
+    ]
   },
-  {
-   "h": "How it can show",
-   "section": "Presentation",
-   "bridge": "A clot in the leg can cause pain and swelling.",
-   "pts": [
-    {
-     "row": 5
-    },
-    {
-     "row": 6,
-     "short": "Leg DVT can cause swollen veins and red, blue or darker skin around the painful area, which may be harder to see on brown or black skin."
-    },
-    {
-     "row": 8
-    },
-    {
-     "row": 9
-    }
-   ]
-  },
-  {
-   "h": "When to get help",
-   "section": "Management",
-   "bridge": "Chest pain or shortness of breath changes the urgency in someone with DVT symptoms.",
-   "pts": [
-    {
-     "row": 16
-    },
-    {
-     "row": 17
-    }
-   ],
-   "table": {
-    "cap": "When to seek help",
-    "head": [
-     "Situation",
-     "Action"
+  "explain": {
+    "q": "What can a D-dimer tell you about a DVT, and what can it not?",
+    "check": [
+      "A negative result effectively excludes DVT when the pretest probability is low or moderate",
+      "False positives are common with advanced age, cancer or inflammation",
+      "Compression ultrasound is the imaging test used most often"
     ],
     "rows": [
-     [
-      "Suspected DVT",
-      "Urgent GP appointment or NHS 111"
-     ],
-     [
-      "DVT symptoms with chest pain or shortness of breath",
-      "Call 999 or go to A&E"
-     ]
-    ],
-    "claims": [
-     16,
-     17
-    ],
-    "rule": "Chest pain or shortness of breath with DVT symptoms calls for emergency help."
-   }
+      24,
+      25,
+      26
+    ]
   },
-  {
-   "h": "How ultrasound looks for a clot",
-   "section": "Investigations",
-   "bridge": "Complete duplex ultrasound is the preferred venous ultrasound protocol for diagnosing acute DVT.",
-   "pts": [
+  "steps": [
     {
-     "row": 14,
-     "short": "Preferred in acute DVT: complete duplex US. Deep vein compression inguinal ligament to ankle; common femoral/popliteal Doppler. Pooled sens 94%, spec 97.3%."
-    }
-   ]
-  },
-  {
-   "h": "What can follow a DVT",
-   "section": "Complications",
-   "bridge": "A DVT can be serious because a clot can travel to the lungs.",
-   "pts": [
-    {
-     "row": 13
+      "h": "Why does a clot form?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4
+        },
+        {
+          "row": 12,
+          "short": "DVT is more likely with a previous DVT, cancer or heart failure, or when taking HRT, the combined contraceptive pill or using contraception that contains oestrogen such as the patch or vaginal ring."
+        }
+      ]
     },
     {
-     "row": 3,
-     "short": "Popliteal/femoral/iliac DVT embolises far more often than isolated below-knee calf DVT (peroneal, posterior/anterior tibial and muscular veins)."
+      "h": "Which leg would worry you?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 5
+        },
+        {
+          "row": 6
+        },
+        {
+          "row": 9
+        },
+        {
+          "row": 17
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "Lower abdominal pain can sometimes be the only symptom of pelvic vein thrombosis, which is rare."
+        },
+        {
+          "row": 16
+        }
+      ]
     },
     {
-     "row": 22
+      "h": "Can a blood test settle it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 25
+        },
+        {
+          "row": 24
+        },
+        {
+          "row": 26
+        },
+        {
+          "row": 38
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "Complete duplex ultrasound, the preferred protocol, compresses deep veins from the inguinal ligament to the ankle and assesses Doppler waveforms. Pooled sensitivity is 94% and specificity 97.3%."
+        }
+      ]
+    },
+    {
+      "h": "Does it matter where the clot is?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31
+        },
+        {
+          "row": 36,
+          "short": "Catheter-directed thrombolysis is recommended for extensive iliofemoral DVT, particularly with phlegmasia cerulea dolens. Some, such as ASH guidance, recommend it for younger patients with a low bleeding risk."
+        }
+      ],
+      "table": {
+        "cap": "Proximal and distal DVT",
+        "head": [
+          "",
+          "Proximal",
+          "Isolated distal"
+        ],
+        "rows": [
+          [
+            "Where",
+            "Popliteal, femoral or iliac veins",
+            "Calf veins below the knee, without a proximal component"
+          ],
+          [
+            "Risk of embolism",
+            "Far more likely to embolise",
+            "Less likely"
+          ],
+          [
+            "Anticoagulation",
+            "All patients unless there is a contraindication",
+            "Recommended over observation for higher-risk people, such as those with active cancer, extensive thrombus or previous venous thromboembolism, and hospital inpatients"
+          ]
+        ],
+        "claims": [
+          3,
+          29,
+          30
+        ],
+        "rule": "A proximal DVT is far more likely to embolise than an isolated distal DVT."
+      },
+      "more": [
+        {
+          "row": 35,
+          "short": "In cancer-associated clots, low-molecular-weight heparin is favoured for people at risk of poor absorption of oral drugs, at high risk of bleeding, or at risk of significant drug interactions (examples in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "What changes in pregnancy?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 34
+        },
+        {
+          "row": 41,
+          "short": "Low-molecular-weight heparin is the anticoagulant of choice, except with heparin-induced thrombocytopenia or severe renal dysfunction, because it has an established safety profile and does not cross the placenta."
+        },
+        {
+          "row": 33,
+          "short": "Vitamin K antagonists and direct oral anticoagulants are avoided when treating venous thromboembolism in pregnancy because they cross the placenta and may harm the developing fetus."
+        }
+      ]
+    },
+    {
+      "h": "What can follow a DVT?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 22
+        },
+        {
+          "row": 39
+        },
+        {
+          "row": 40
+        }
+      ]
     }
-   ]
-  }
- ],
- "remember": [
-  "Throbbing calf or thigh pain and swelling typically affect one leg.",
-  "With DVT symptoms and chest pain or shortness of breath, the advice is to call 999 or go to A&E."
- ],
- "remember_rows": [
-  [
-   5
   ],
-  [
-   17
+  "remember": [
+    "A negative D-dimer effectively excludes DVT when the pretest probability is low or moderate.",
+    "Proximal DVT is treated with anticoagulation in all patients unless there is a contraindication.",
+    "In pregnancy, vitamin K antagonists and direct oral anticoagulants are avoided because they cross the placenta and may harm the developing fetus."
+  ],
+  "remember_rows": [
+    [
+      24
+    ],
+    [
+      30
+    ],
+    [
+      33
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "tell apart",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long to give anticoagulation"
+    },
+    {
+      "t": "How to work out the pretest probability, such as with the Wells score"
+    },
+    {
+      "t": "Clots after surgery, bed rest or a long journey, and how to prevent them"
+    },
+    {
+      "t": "What to do after a first negative scan of the proximal veins"
+    }
   ]
- ],
- "gaps": [
-  {
-   "t": "Clinical probability scoring, D-dimer thresholds and repeat ultrasound pathways"
-  },
-  {
-   "t": "Anticoagulant choice, dose and duration"
-  },
-  {
-   "t": "Prevention and management of post-thrombotic syndrome"
-  }
- ],
- "moves": [
-  {
-   "move": "illness script",
-   "step": 2
-  },
-  {
-   "move": "tell apart",
-   "step": 3
-  },
-  {
-   "move": "cause first",
-   "step": 5
-  }
- ]
 }

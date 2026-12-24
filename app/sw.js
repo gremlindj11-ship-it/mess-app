@@ -27,6 +27,8 @@ const F=[
 'js/today.js',
 'js/phonehome.js',
 'js/phonehome.css',
+'js/phonerest.js',
+'js/phonerest.css',
 'js/offline.js',
 'js/install.js',
 'js/nextup.js',

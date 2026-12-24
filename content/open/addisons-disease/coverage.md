@@ -2,17 +2,17 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 39. Checked by at least one checker: 20. **Agreed by two: 20.**
-- Checklist items: 14. **With an agreed statement: 9.** Partly: 0. Written but not agreed: 5. Nothing found in the sources: 0.
+- Statements written: 40. Checked by at least one checker: 36. **Agreed by two: 34.**
+- Checklist items: 14. **With an agreed statement: 12.** Partly: 0. Written but not agreed: 2. Nothing found in the sources: 0.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-addisons-disease | 20 | 20 |
-| pmc10217071 | 10 | 0 |
-| pmc10667925 | 6 | 0 |
-| pmc8072923 | 1 | 0 |
+| pmc10217071 | 10 | 7 |
+| pmc10667925 | 6 | 6 |
+| pmc8072923 | 1 | 1 |
 | pmc8429826 | 1 | 0 |
-| pmc13835603 | 1 | 0 |
+| pmc13835603 | 2 | 0 |
 
 | # | Area | Item | State | Statement rows |
 |---|---|---|---|---|
@@ -25,8 +25,8 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 7 | Complications | Adrenal crisis | agreed | 15, 16, 17, 31, 32 |
 | 8 | Escalation | When to call 999 | agreed | 18, 19 |
 | 9 | Prognosis | Living with it and pregnancy | agreed | 20, 21 |
-| 10 | Confused with | Secondary and steroid-induced adrenal insufficiency | written, not agreed | 23, 24, 27, 37 |
-| 11 | Why | Feedback and aldosterone control | written, not agreed | 22, 23 |
-| 12 | Often missed | Falling insulin needs and hypoglycaemia | written, not agreed | 26 |
+| 10 | Confused with | Secondary and steroid-induced adrenal insufficiency | agreed | 23, 24, 27, 37 |
+| 11 | Why | Feedback and aldosterone control | agreed | 22, 23 |
+| 12 | Often missed | Falling insulin needs and hypoglycaemia | agreed | 26 |
 | 13 | Must know | Hospital treatment of an adrenal crisis | written, not agreed | 38, 39 |
-| 14 | Audit | Thyroid hormone and the adrenals | written, not agreed | 40 |
+| 14 | Audit | Thyroid hormone and the adrenals | written, not agreed | 40, 41 |

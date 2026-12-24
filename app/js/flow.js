@@ -58,7 +58,7 @@ const WIP_LINE = 'Mess is being built. Content is being rewritten from open sour
 // With no signal, the same line says so: what still works is in Profile and help.html (offline.js).
 const wipLine = () => `<p class="wipline" role="note"><span class="wiptag">Being built</span> <span class="wipfull">${esc(WIP_LINE)}</span><span class="wipshort">Some topics are empty for now.</span>${navigator.onLine === false ? ' <span class="wiptag wipoff">Offline</span> Your work is saved here; online AI and other sites need a signal.' : ''}</p>`;
 function shell(body) {
-  return `<div class="frame"><nav class="rail" aria-label="Main"><button class="mark" data-a="go" data-v="Today" aria-label="Mess, go to Home"><span class="full">Mess</span><span class="short">M</span></button><div class="railmain">${navTabs().map(([t, l]) => navBtn(t, l, 'railb')).join('')}</div><div class="railend">${installRail()}${navBtn('More', 'More', 'railb railmore')}</div></nav><div class="work">${phHome() ? '' : wipLine() /* a phone's Home has no room for it (Sofia, 23 Dec 2026); every other page keeps it */}${sessBar()}${ui.toolsOpen ? tools() : ''}${winsHTML()}${studyNav()}<main class="sheet ${['Placement', 'Practice', 'Links'].includes(ui.page) ? 'split' : ''}">${body}</main></div></div>${askUI()}${isPhone() ? bbarHTML() : ''}`;
+  return `<div class="frame"><nav class="rail" aria-label="Main"><button class="mark" data-a="go" data-v="Today" aria-label="Mess, go to Home"><span class="full">Mess</span><span class="short">M</span></button><div class="railmain">${navTabs().map(([t, l]) => navBtn(t, l, 'railb')).join('')}</div><div class="railend">${installRail()}${navBtn('More', 'More', 'railb railmore')}</div></nav><div class="work">${phHome() || PH_ON ? '' : wipLine() /* a phone's own pages (phonehome.js, phonerest.js) have no room for it (Sofia, 23 Dec 2026); every other page keeps it */}${sessBar()}${ui.toolsOpen ? tools() : ''}${winsHTML()}${studyNav()}<main class="sheet ${['Placement', 'Practice', 'Links'].includes(ui.page) ? 'split' : ''}">${body}</main></div></div>${askUI()}${isPhone() ? bbarHTML() : ''}${PH_ON ? phSheets() : ''}`;
 }
 // On a phone the side rail becomes a bottom bar: the four tabs, and More (a page: focus, play, imports, tools; tools.js more()).
 // Where the keyboard shrinks the page (some Android browsers and apps), the bottom bar would ride up on top of it: it steps aside
@@ -109,11 +109,12 @@ function context(quiet) {
 const askBlind = () => ui.page === 'Topics' && !!ui.topic && TOPICS.has(ui.topic) && !(typeof pageBundle === 'function' && pageBundle()) && !noteOwn(ui.topic, ui.tsec || 0);
 async function copyText(t) { try { await navigator.clipboard.writeText(t); return true; } catch (e) { const a = document.createElement('textarea'); a.value = t; a.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(a); a.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e2) { } a.remove(); return ok; } }
 async function saveFile(name, text) { if (window.claude) { try { const dl = await claude.use('downloads'); if (dl) { await dl.save({ filename: name, data: text }); toast('Saved. In your downloads.'); return; } } catch (e) { if (!e || e.code !== 'declined') toast("Couldn't save that here. Try again."); return; } } const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: 'text/plain' })); a.download = name; a.click(); toast('Downloaded.'); }
-// The ? or the buddy that opens the chat, wherever this page shows it: the corner, or beside the greeting on a phone's Home.
-const askEl = () => [...document.querySelectorAll('.ask, .phhi [data-a="ask"]')].find(e => e.getClientRects().length);
+// The ? or the buddy that opens the chat, wherever this page shows it: the corner, or at the top of a phone's own pages.
+const askEl = () => [...document.querySelectorAll('.ask, .phhi [data-a="ask"], .phask')].find(e => e.getClientRects().length);
 const loadScript = (src, test) => new Promise((ok, no) => { if (test()) return ok(); const sc = document.createElement('script'); sc.src = src; sc.onload = ok; sc.onerror = no; document.head.appendChild(sc); });
 // ---------- render
 function render() {
+  PH_ON = 0;
   const pages = { Today: today, Practice: practice, Gaps: gaps, Topics: topics, Placement: placement, Links: links, Profile: profile, More: more, Games: typeof games === 'function' ? games : more };
   document.body.classList.toggle('editpage', ui.page === 'Profile');
   const sx = window.scrollY, fa = document.activeElement, fid = fa && fa.id && /^(INPUT|TEXTAREA)$/.test(fa.tagName) ? fa.id : null, fv = fid ? fa.value : '', fp = fid && fa.type !== 'number' && fa.type !== 'time' ? fa.selectionStart : null;
@@ -165,7 +166,7 @@ const HOWTO = [
 ];
 const howTo = (t) => { const l = String(t).toLowerCase(); if (/\b(patient|drug|dose|treat|diagnos|symptom)/.test(l)) return null; for (const [re, f] of HOWTO) if (typeof re === 'function' ? re(l) : re.test(l)) { const r = f(); if (r) return r; } return null; };
 const isNav = (t) => /where|how (do|can) i|find|go to|take me|open|add|change|upload|show me|get to|need/i.test(t);
-function goTo(v) { const [p, sub] = v.split('/'); if (p === 'Tools') { ui.askOpen = false; ui.toolsOpen = true; render(); return; } if (p === 'Practice' && sub) ui.mode = sub; go(p); }
+function goTo(v) { const [p, sub] = v.split('/'); if (p === 'Tools') { ui.askOpen = false; ui.toolsOpen = true; render(); return; } if (p === 'Practice' && sub) ui.mode = sub; if (p === 'Profile' && sub) phOpen('Profile', sub); go(p); if (p === 'Profile' && sub === 'ai') { const n = document.getElementById('aisec'); if (n) n.scrollIntoView({ block: 'start' }); } }
 // No signal, or the AI couldn't be reached for that reason: say so, and give the question as a prompt to keep (job 4).
 const OFFLINE_MSG = "You're offline, so your AI can't answer right now. Here's your question as a prompt: copy it, or send it once you have a signal.";
 const NONET_MSG = (e) => e.message + " Here's your question as a prompt: copy it into your AI, or send it again later.";
@@ -184,7 +185,7 @@ async function ask(text, o = {}) {
   const dest = routeFor(text), nav = dest && isNav(text);
   // A question on a topic page gets a step-by-step answer card (askai.js), not the short reply.
   const onTopic = !o.plain && !nav && typeof askTopic === 'function' && !!askTopicNow();
-  if (!aiReady()) { const known = explainLocal(text), hasDef = !/Claude isn't reachable/.test(known); if (onTopic && !hasDef) return askTopic(text, o); if (!nav && !dest && !hasDef && typeof builtinCan === 'function' && builtinCan() && navigator.onLine !== false) return builtinChat(text); /* no key: Mess's own free AI answers (builtin.js) */ ui.askLog.push({ me: true, text }, nav || (dest && !hasDef) ? { me: false, text: "That's here:", go: [dest] } : hasDef ? { me: false, text: known } : { me: false, text: "Mess has no AI switched on, so it can't answer that itself. Your question is ready as a prompt. Pick your AI:", prompt: buildPrompt(text, { page: true }), pid: 'op' + Date.now(), go: [{ to: 'Profile', label: 'AI settings' }] }); render(); return; }
+  if (!aiReady()) { const known = explainLocal(text), hasDef = !/Claude isn't reachable/.test(known); if (onTopic && !hasDef) return askTopic(text, o); if (!nav && !dest && !hasDef && typeof builtinCan === 'function' && builtinCan() && navigator.onLine !== false) return builtinChat(text); /* no key: Mess's own free AI answers (builtin.js) */ ui.askLog.push({ me: true, text }, nav || (dest && !hasDef) ? { me: false, text: "That's here:", go: [dest] } : hasDef ? { me: false, text: known } : { me: false, text: "Mess has no AI switched on, so it can't answer that itself. Your question is ready as a prompt. Pick your AI:", prompt: buildPrompt(text, { page: true }), pid: 'op' + Date.now(), go: [{ to: 'Profile/ai', label: 'AI settings' }] }); render(); return; }
   if (onTopic) return askTopic(text, o);
   if (aiOffline()) { ui.askLog.push({ me: true, text }, { me: false, text: OFFLINE_MSG, prompt: buildPrompt(text, { page: true }), pid: 'op' + Date.now(), go: nav ? [dest] : [] }); render(); return; } // no signal: say so, and give the prompt to keep
   const bundle = typeof pageBundle === 'function' ? pageBundle() : null; // read before the page is redrawn

@@ -340,6 +340,62 @@ const ITEMS = {
     "idea": "Chronic myocardial injury is persistently raised troponin without a dynamic rise or fall; left ventricular hypertrophy and chronic kidney disease may contribute."
    },
    {
+    "id": "acs-sba-scad",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "How is blood flow restored?",
+    "stem": "A 34-year-old woman has chest pain two weeks after giving birth. Troponin is raised. Coronary angiography shows a spontaneous dissection of a distal coronary artery with good flow beyond it. Her pain has settled and her pulse and blood pressure are normal.",
+    "task": "What is the most appropriate approach?",
+    "options": [
+     {
+      "t": "Stenting of the dissected segment",
+      "role": "do not",
+      "rows": [
+       55,
+       56
+      ],
+      "why": "Healing is common and passing a wire into a dissected segment is hazardous; invasive treatment is reserved for ongoing ischaemia or critical flow limitation."
+     },
+     {
+      "t": "Conservative management",
+      "role": "key",
+      "rows": [
+       55,
+       54
+      ]
+     },
+     {
+      "t": "Coronary artery bypass surgery",
+      "role": "elsewhere",
+      "rows": [
+       56,
+       55,
+       18
+      ],
+      "why": "Bypass surgery is a treatment for some heart attacks, but in this condition invasive treatment is reserved for ongoing ischaemia or critical flow limitation."
+     },
+     {
+      "t": "Staged stenting of non-culprit lesions",
+      "role": "elsewhere",
+      "rows": [
+       63,
+       53
+      ],
+      "why": "This is for ST-elevation infarction with multivessel disease; a spontaneous dissection is non-atherosclerotic."
+     },
+     {
+      "t": "Calcium-channel blocker and nitrate for spasm",
+      "role": "elsewhere",
+      "rows": [
+       58,
+       55
+      ],
+      "why": "These treat coronary spasm, not a dissection."
+     }
+    ],
+    "idea": "Stable spontaneous coronary artery dissection is usually managed conservatively, because most heal and wiring the segment is hazardous."
+   },
+   {
     "id": "acs-sba-spasm",
     "kind": "next step",
     "answer_first": true,
@@ -955,57 +1011,74 @@ const ITEMS = {
       "why": "Dialysis helps clean the blood, usually for days or weeks until the kidneys recover."
      },
      {
+      "t": "Usually days or weeks, till recovery",
+      "role": "key",
+      "rows": [
+       13
+      ]
+     },
+     {
       "t": "Yes, dialysis is lifelong once started",
       "role": "elsewhere",
       "rows": [
        13
       ],
       "why": "Dialysis for severe AKI is usually for just days or weeks until the kidneys recover."
-     },
-     {
-      "t": "Usually days or weeks, till recovery",
-      "role": "key",
-      "rows": [
-       13
-      ]
      }
     ],
     "idea": "Severe acute kidney injury may require dialysis, usually for just days or weeks until the kidneys recover."
    },
    {
-    "id": "aki-urgent",
+    "id": "aki-sba-medicines",
     "kind": "safety",
     "answer_first": true,
-    "story_step": "Often silent",
-    "stem": "A man is passing much less urine than usual, is very thirsty and his ankles are swollen.",
-    "task": "What should he do?",
+    "story_step": "Treat the cause",
+    "stem": "A 74-year-old woman with high blood pressure has had vomiting and diarrhoea for three days. She takes ramipril, furosemide, atorvastatin and paracetamol. Her mouth is dry, pulse 104 beats per minute and blood pressure 94/58 mmHg. Her creatinine is 212 µmol/L, having been 88 µmol/L. Urine dipstick is normal and ultrasound shows no obstruction. Intravenous fluid is started.",
+    "task": "Which change to her medicines is most appropriate?",
     "options": [
      {
-      "t": "Wait a fortnight and see if it passes",
+      "t": "Replace ramipril with candesartan",
       "role": "do not",
       "rows": [
-       7
+       21
       ],
-      "why": "Possible AKI symptoms need an urgent GP appointment or NHS 111."
+      "why": "Angiotensin receptor blockers can reduce filtration in the same way."
      },
      {
-      "t": "Urgent GP appointment or NHS 111",
+      "t": "Pause atorvastatin and paracetamol",
+      "role": "elsewhere",
+      "rows": [
+       21
+      ],
+      "why": "These are not the medicines reducing her circulating volume and kidney blood flow."
+     },
+     {
+      "t": "Pause ramipril and furosemide",
       "role": "key",
       "rows": [
-       7,
-       6
+       21,
+       12
       ]
      },
      {
-      "t": "Drink less to rest the kidneys",
+      "t": "Double furosemide until urine output rises",
       "role": "do not",
       "rows": [
-       7
+       24
       ],
-      "why": "Someone who may have acute kidney injury symptoms should seek an urgent GP appointment or NHS 111."
+      "why": "Diuretics should not be used for low urine output without overload, and she is dehydrated."
+     },
+     {
+      "t": "Add ibuprofen for abdominal cramps",
+      "role": "do not",
+      "rows": [
+       3,
+       28
+      ],
+      "why": "NSAIDs are a recognised cause of acute kidney injury."
      }
     ],
-    "idea": "A person who may have acute kidney injury symptoms, such as much less urine, marked thirst or swollen feet, should seek an urgent GP appointment or NHS 111."
+    "idea": "Diuretics and ACE inhibitors can reduce circulating volume, kidney blood flow and filtration, so they add to prerenal injury."
    }
   ],
   "cards": [
@@ -1065,75 +1138,6 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
-    "id": "add-crisis-999",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "Adrenal crisis",
-    "stem": "A woman with Addison's disease has vomiting, severe tummy pain and feels very dizzy when she stands. She has just given herself her emergency steroid injection.",
-    "task": "What should happen now?",
-    "options": [
-     {
-      "t": "Book a GP appointment for tomorrow",
-      "role": "do not",
-      "rows": [
-       18
-      ],
-      "why": "Sudden worsening, very dizzy on standing or severe tummy pain need a 999 call."
-     },
-     {
-      "t": "Call 999 as well",
-      "role": "key",
-      "rows": [
-       18,
-       19
-      ]
-     },
-     {
-      "t": "Wait an hour to see if the injection works",
-      "role": "do not",
-      "rows": [
-       19
-      ],
-      "why": "She should still call 999 even after giving herself an emergency steroid injection."
-     }
-    ],
-    "idea": "With possible adrenal crisis, call 999, even after giving an emergency steroid injection."
-   },
-   {
-    "id": "add-sick-day",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "Replace the hormones, for life",
-    "stem": "A man with Addison's disease has flu and a fever. He takes hydrocortisone every day.",
-    "task": "What is the best advice about his medicine?",
-    "options": [
-     {
-      "t": "Stop it until the flu has passed",
-      "role": "do not",
-      "rows": [
-       14
-      ],
-      "why": "Steroid medicine for Addison's should not be stopped suddenly."
-     },
-     {
-      "t": "Keep the same dose; illness makes no difference",
-      "role": "do not",
-      "rows": [
-       13
-      ],
-      "why": "People with Addison's may need extra medicine when unwell."
-     },
-     {
-      "t": "He may need extra medicine while unwell",
-      "role": "key",
-      "rows": [
-       13
-      ]
-     }
-    ],
-    "idea": "People with Addison's disease may need extra medicine when unwell, before surgery or during stressful periods, and must not stop steroids suddenly."
-   },
-   {
     "id": "add-cause",
     "kind": "why",
     "answer_first": true,
@@ -1167,6 +1171,116 @@ const ITEMS = {
      }
     ],
     "idea": "The most common cause of Addison's disease is the immune system mistakenly attacking and damaging the adrenal glands."
+   },
+   {
+    "id": "add-sba-insulin",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "Symptoms",
+    "stem": "A 27-year-old woman with type 1 diabetes has had six hypoglycaemic episodes in a month, although she has cut her insulin dose by a third. She has lost 5 kg, feels tired and is dizzy on standing. Her thyroid function, coeliac serology and renal function are normal. She is not pregnant. Sodium is 130 mmol/L.",
+    "task": "What is the most appropriate next investigation?",
+    "options": [
+     {
+      "t": "21-hydroxylase antibody level alone",
+      "role": "elsewhere",
+      "rows": [
+       33,
+       29
+      ],
+      "why": "Antibodies show the cause after the diagnosis has been made; they do not show how well the glands work."
+     },
+     {
+      "t": "Plasma renin activity alone",
+      "role": "elsewhere",
+      "rows": [
+       28,
+       29
+      ],
+      "why": "Renin helps to monitor mineralocorticoid replacement; cortisol with ACTH is the next step in diagnosis."
+     },
+     {
+      "t": "Paired morning cortisol and ACTH",
+      "role": "key",
+      "rows": [
+       29,
+       26
+      ]
+     },
+     {
+      "t": "Very long chain fatty acid level",
+      "role": "elsewhere",
+      "rows": [
+       35
+      ],
+      "why": "This is for male patients with proven disease and negative antibodies."
+     },
+     {
+      "t": "Computed tomography of the adrenal glands",
+      "role": "elsewhere",
+      "rows": [
+       34,
+       29
+      ],
+      "why": "CT looks for a cause once primary adrenal insufficiency is diagnosed and antibodies are negative."
+     }
+    ],
+    "idea": "An unexplained fall in insulin needs can be primary adrenal insufficiency; the next step is paired cortisol and ACTH."
+   },
+   {
+    "id": "add-sba-fludro",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "Replace the hormones, for life",
+    "stem": "A 52-year-old woman with autoimmune Addison's disease takes hydrocortisone three times a day and never misses a dose. She is no longer tired and her weight is stable. She craves salt and is dizzy when she stands. Her blood pressure falls from 118/72 to 92/60 mmHg on standing. Potassium is 5.6 mmol/L and plasma renin is high.",
+    "task": "Which change to her treatment is most appropriate?",
+    "options": [
+     {
+      "t": "Change hydrocortisone to prednisolone",
+      "role": "elsewhere",
+      "rows": [
+       11,
+       36
+      ],
+      "why": "Another glucocorticoid does not replace the missing mineralocorticoid."
+     },
+     {
+      "t": "Add fludrocortisone",
+      "role": "key",
+      "rows": [
+       36,
+       28,
+       27
+      ]
+     },
+     {
+      "t": "Double her hydrocortisone long term",
+      "role": "elsewhere",
+      "rows": [
+       13,
+       36
+      ],
+      "why": "Extra steroid is for illness, surgery or stress; the problem here is lack of mineralocorticoid."
+     },
+     {
+      "t": "Restrict salt in her diet",
+      "role": "do not",
+      "rows": [
+       27,
+       36
+      ],
+      "why": "Her raised potassium and salt craving come from low aldosterone, which needs replacing."
+     },
+     {
+      "t": "Stop hydrocortisone while tests are repeated",
+      "role": "do not",
+      "rows": [
+       14,
+       37
+      ],
+      "why": "Steroid medicine should not be stopped suddenly, as this may lead to an adrenal crisis."
+     }
+    ],
+    "idea": "Patients with primary adrenal insufficiency need fludrocortisone for mineralocorticoid deficiency as well as a glucocorticoid."
    }
   ],
   "cards": [
@@ -1272,82 +1386,6 @@ const ITEMS = {
     "idea": "Exercise, stress, emotion and cold temperatures often trigger angina. Sometimes there is no obvious trigger."
    },
    {
-    "id": "angina-oxygen-supply",
-    "kind": "why",
-    "answer_first": true,
-    "story_step": "Why blood supply falls short",
-    "stem": "A woman develops her usual angina during physical activity.",
-    "task": "What is the typical mechanism behind this episode?",
-    "options": [
-     {
-      "t": "Too little oxygen reaches the heart muscle for its needs",
-      "role": "key",
-      "rows": [
-       12,
-       20
-      ]
-     },
-     {
-      "t": "More blood reaches the heart muscle than it needs",
-      "role": "do not",
-      "rows": [
-       12,
-       20
-      ],
-      "why": "In angina the heart does not receive enough blood. During activity, oxygen supply can fall short of the heart muscle's needs."
-     },
-     {
-      "t": "A decrease in the heart muscle's need for oxygen",
-      "role": "do not",
-      "rows": [
-       20
-      ],
-      "why": "In angina the oxygen supplied to the heart muscle falls short of its needs. A fall in demand is not the shortfall described."
-     }
-    ],
-    "idea": "Angina typically follows activity or physiological stress, when myocardial oxygen supply is relatively deficient and ischaemia results."
-   },
-   {
-    "id": "angina-coronary-spasm",
-    "kind": "why",
-    "answer_first": true,
-    "story_step": "Why blood supply falls short",
-    "stem": "A patient has angina at rest during the night. The episodes are short and respond to a nitrate.",
-    "task": "Which mechanism best accounts for this pattern?",
-    "options": [
-     {
-      "t": "Coronary narrowing due only to build-up of fatty deposits",
-      "role": "elsewhere",
-      "rows": [
-       12,
-       21,
-       22,
-       24
-      ],
-      "why": "Coronary heart disease can narrow the vessels with fatty deposits. Vasospastic angina is characterised by transient vasoconstriction and can occur with or without atherosclerosis."
-     },
-     {
-      "t": "An increase in blood flow through the coronary arteries",
-      "role": "elsewhere",
-      "rows": [
-       15,
-       21,
-       24
-      ],
-      "why": "Improving blood flow is an aim of procedures such as angioplasty. In vasospastic angina, reversible coronary vasoconstriction instead leads to ischaemia."
-     },
-     {
-      "t": "Transient, reversible narrowing from coronary vasoconstriction",
-      "role": "key",
-      "rows": [
-       21,
-       24
-      ]
-     }
-    ],
-    "idea": "Vasospastic angina involves transient, reversible coronary vasoconstriction and myocardial ischaemia. Its variable pattern includes non-exertional episodes at night or early in the morning that respond to nitrates."
-   },
-   {
     "id": "angina-ecg-purpose",
     "kind": "tell apart",
     "answer_first": true,
@@ -1355,13 +1393,6 @@ const ITEMS = {
     "stem": "A cardiologist assesses a patient for suspected angina and wants to check the heart's electrical activity.",
     "task": "Which investigation serves this purpose?",
     "options": [
-     {
-      "t": "An electrocardiogram",
-      "role": "key",
-      "rows": [
-       11
-      ]
-     },
      {
       "t": "A cardiac MRI scan",
       "role": "elsewhere",
@@ -1377,6 +1408,13 @@ const ITEMS = {
        11
       ],
       "why": "Blood oxygen may be measured when investigating suspected angina. An ECG checks electrical activity."
+     },
+     {
+      "t": "An electrocardiogram",
+      "role": "key",
+      "rows": [
+       11
+      ]
      }
     ],
     "idea": "An ECG checks the heart's electrical activity. It is one of the tests that may be used in investigating angina."
@@ -1390,19 +1428,19 @@ const ITEMS = {
     "task": "Which medicine is used to relieve an attack?",
     "options": [
      {
-      "t": "Glyceryl trinitrate",
-      "role": "key",
-      "rows": [
-       14
-      ]
-     },
-     {
       "t": "Low-dose aspirin",
       "role": "elsewhere",
       "rows": [
        14
       ],
       "why": "Low-dose aspirin may reduce the risk of heart attack or stroke. Glyceryl trinitrate is used to treat an angina attack."
+     },
+     {
+      "t": "Glyceryl trinitrate",
+      "role": "key",
+      "rows": [
+       14
+      ]
      },
      {
       "t": "A beta blocker",
@@ -1432,20 +1470,20 @@ const ITEMS = {
       "why": "Glyceryl trinitrate is used for an attack. A statin may be used to reduce heart attack or stroke risk."
      },
      {
-      "t": "Reduce the chance of an angina attack",
-      "role": "elsewhere",
-      "rows": [
-       14
-      ],
-      "why": "Medicines such as beta blockers may be used to reduce the chance of an attack. A statin may reduce the risk of heart attack or stroke."
-     },
-     {
       "t": "Reduce the risk of a heart attack or stroke",
       "role": "key",
       "rows": [
        14,
        16
       ]
+     },
+     {
+      "t": "Reduce the chance of an angina attack",
+      "role": "elsewhere",
+      "rows": [
+       14
+      ],
+      "why": "Medicines such as beta blockers may be used to reduce the chance of an attack. A statin may reduce the risk of heart attack or stroke."
      }
     ],
     "idea": "Angina means a higher risk of heart attack or stroke. A statin is one medicine that may be used to reduce that risk."
@@ -1459,6 +1497,13 @@ const ITEMS = {
     "task": "Which procedure has this aim?",
     "options": [
      {
+      "t": "Coronary artery bypass",
+      "role": "key",
+      "rows": [
+       15
+      ]
+     },
+     {
       "t": "Magnetic resonance imaging",
       "role": "elsewhere",
       "rows": [
@@ -1466,13 +1511,6 @@ const ITEMS = {
        15
       ],
       "why": "MRI is one investigation that may be used for angina. Coronary artery bypass is one procedure that may improve blood flow."
-     },
-     {
-      "t": "Coronary artery bypass",
-      "role": "key",
-      "rows": [
-       15
-      ]
      },
      {
       "t": "A diagnostic angiogram",
@@ -1519,6 +1557,115 @@ const ITEMS = {
      }
     ],
     "idea": "When angina symptoms are well controlled, most activities, including exercise and sex, can usually continue."
+   },
+   {
+    "id": "angina-sba-anaemia",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Why blood supply falls short",
+    "stem": "A 71-year-old woman has six weeks of chest tightness on walking, with fatigue and breathlessness. She takes naproxen for osteoarthritis. She has pale conjunctivae, a regular pulse of 96 beats per minute and no murmurs. Haemoglobin is 74 g/L, oxygen saturation 98% and troponin normal. CT coronary angiography shows no obstructive disease.",
+    "task": "What best explains her chest tightness?",
+    "options": [
+     {
+      "t": "Reduced oxygen supply due to anaemia",
+      "role": "key",
+      "rows": [
+       38,
+       20
+      ]
+     },
+     {
+      "t": "Reduced flow from aortic stenosis",
+      "role": "elsewhere",
+      "rows": [
+       39,
+       38
+      ],
+      "why": "This can cause angina with unobstructed arteries, but she has no murmur."
+     },
+     {
+      "t": "Low blood oxygen from lung disease",
+      "role": "elsewhere",
+      "rows": [
+       38,
+       20
+      ],
+      "why": "Hypoxaemia can also reduce oxygen supply to the heart, but her oxygen saturation is normal."
+     },
+     {
+      "t": "Fixed narrowing of a coronary artery",
+      "role": "elsewhere",
+      "rows": [
+       12,
+       38
+      ],
+      "why": "This is the usual cause of angina, but CT coronary angiography shows no obstructive disease."
+     },
+     {
+      "t": "Transient spasm of a coronary artery",
+      "role": "elsewhere",
+      "rows": [
+       21,
+       24
+      ],
+      "why": "Vasospastic angina is typically non-exertional and tends to come on at night or early in the morning."
+     }
+    ],
+    "idea": "When there are symptoms of ischaemia but no obstructive coronary disease, reduced oxygen supply from anaemia or hypoxaemia should always be considered."
+   },
+   {
+    "id": "angina-sba-allergic",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "Why blood supply falls short",
+    "stem": "A 38-year-old man develops widespread itchy wheals and facial flushing ten minutes after a wasp sting. He then has severe central chest tightness. His ECG shows inferior ST elevation, which resolves as the reaction is treated. Coronary angiography later that day shows normal arteries. He has no previous chest symptoms.",
+    "task": "Which mechanism best explains his chest pain?",
+    "options": [
+     {
+      "t": "Low oxygen supply because of anaemia",
+      "role": "elsewhere",
+      "rows": [
+       38,
+       34
+      ],
+      "why": "This should be considered when arteries are unobstructed, but nothing here suggests blood loss and the timing fits the sting."
+     },
+     {
+      "t": "Haemodynamic effects of aortic stenosis",
+      "role": "elsewhere",
+      "rows": [
+       39,
+       34
+      ],
+      "why": "This causes angina without coronary obstruction, but would not appear and resolve with an allergic reaction."
+     },
+     {
+      "t": "Coronary spasm during hypersensitivity",
+      "role": "key",
+      "rows": [
+       34
+      ]
+     },
+     {
+      "t": "Vasoconstriction caused by a beta-blocker",
+      "role": "elsewhere",
+      "rows": [
+       30,
+       34
+      ],
+      "why": "Beta-blockers are relatively contraindicated in vasospastic angina, but he is not described as taking one."
+     },
+     {
+      "t": "Fatty narrowing of the coronary arteries",
+      "role": "elsewhere",
+      "rows": [
+       12,
+       34
+      ],
+      "why": "This is the usual cause of angina, but his arteries are normal and the pain came with an allergic reaction."
+     }
+    ],
+    "idea": "Kounis syndrome, or allergic angina, is coronary spasm occurring at the same time as a hypersensitivity reaction."
    }
   ],
   "cards": [
@@ -2880,77 +3027,6 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
-    "id": "asthma-variable-flow",
-    "kind": "why",
-    "answer_first": true,
-    "story_step": "Why the airways narrow",
-    "stem": "A patient with asthma has variable airflow limitation.",
-    "task": "Which mechanism explains this variation?",
-    "options": [
-     {
-      "t": "Bronchoconstriction with swelling, mucus and other airway changes",
-      "role": "key",
-      "rows": [
-       3,
-       4
-      ]
-     },
-     {
-      "t": "Fixed obstruction as the usual starting point for asthma",
-      "role": "do not",
-      "rows": [
-       3,
-       4
-      ],
-      "why": "Airflow limitation in asthma is variable. It can progress to persistent limitation or fixed obstruction in a subset of patients."
-     },
-     {
-      "t": "Bronchoconstriction in isolation from other airway changes",
-      "role": "do not",
-      "rows": [
-       3
-      ],
-      "why": "Bronchoconstriction acts alongside airway oedema, mucus secretion, hyper-responsiveness and remodelling."
-     }
-    ],
-    "idea": "Bronchoconstriction, airway oedema, mucus secretion, airway hyper-responsiveness and airway remodelling combine to produce variable airflow limitation."
-   },
-   {
-    "id": "asthma-night-symptoms",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "How symptoms vary",
-    "stem": "A child has episodes of wheezing and chest tightness. The clinician considers asthma.",
-    "task": "Which timing pattern would fit asthma?",
-    "options": [
-     {
-      "t": "Symptoms come and go and can be worse at night",
-      "role": "key",
-      "rows": [
-       7,
-       8
-      ]
-     },
-     {
-      "t": "Symptoms reliably improve at night and in the early morning",
-      "role": "do not",
-      "rows": [
-       8
-      ],
-      "why": "Asthma symptoms may be worse at night and in the early morning."
-     },
-     {
-      "t": "Symptoms remain steady at the same intensity every day",
-      "role": "do not",
-      "rows": [
-       8
-      ],
-      "why": "Asthma symptoms usually come and go, and their severity can vary."
-     }
-    ],
-    "idea": "Wheezing and chest tightness can occur in asthma. Symptoms usually come and go and may worsen at night or in the early morning."
-   },
-   {
     "id": "asthma-cold-trigger",
     "kind": "tell apart",
     "answer_first": true,
@@ -2959,6 +3035,13 @@ const ITEMS = {
     "task": "Which detail could trigger this episode?",
     "options": [
      {
+      "t": "Exposure to cold air",
+      "role": "key",
+      "rows": [
+       9
+      ]
+     },
+     {
       "t": "His history of eczema",
       "role": "elsewhere",
       "rows": [
@@ -2966,13 +3049,6 @@ const ITEMS = {
        10
       ],
       "why": "A history of eczema can make asthma more likely. Cold air is a possible immediate trigger for symptoms."
-     },
-     {
-      "t": "Exposure to cold air",
-      "role": "key",
-      "rows": [
-       9
-      ]
      },
      {
       "t": "Hay fever in relatives",
@@ -2985,42 +3061,6 @@ const ITEMS = {
      }
     ],
     "idea": "Cold air can trigger asthma symptoms. Allergy in the person or their relatives may make asthma more likely."
-   },
-   {
-    "id": "asthma-diagnosis-takes-time",
-    "kind": "why",
-    "answer_first": true,
-    "story_step": "How asthma is assessed",
-    "stem": "A patient with breathing problems asks why the diagnosis of suspected asthma can take time.",
-    "task": "Which explanation should the clinician give?",
-    "options": [
-     {
-      "t": "Breathing problems have only one cause when asthma is suspected",
-      "role": "do not",
-      "rows": [
-       14
-      ],
-      "why": "Breathing problems can have different causes, which can add to the time needed to diagnose asthma."
-     },
-     {
-      "t": "Asthma symptoms are constant from one consultation to the next",
-      "role": "do not",
-      "rows": [
-       8,
-       14
-      ],
-      "why": "Asthma symptoms usually come and go. Variation over time is one reason diagnosis can take time."
-     },
-     {
-      "t": "Symptoms can vary over time and have more than one possible cause",
-      "role": "key",
-      "rows": [
-       8,
-       14
-      ]
-     }
-    ],
-    "idea": "Diagnosis can take time because asthma symptoms often vary and breathing problems can have different causes."
    },
    {
     "id": "asthma-annual-review",
@@ -3040,13 +3080,6 @@ const ITEMS = {
       "why": "Home peak flow readings can help check for signs of asthma. Regular reviews also check how well treatment works, inhaler use and the action plan."
      },
      {
-      "t": "Inhaler use and whether the action plan is current",
-      "role": "key",
-      "rows": [
-       15
-      ]
-     },
-     {
       "t": "Review of a blood test as the sole check",
       "role": "elsewhere",
       "rows": [
@@ -3054,6 +3087,13 @@ const ITEMS = {
        15
       ],
       "why": "Blood tests may sometimes be used to check for signs of asthma. Regular reviews check treatment response, inhaler use and the action plan."
+     },
+     {
+      "t": "Inhaler use and whether the action plan is current",
+      "role": "key",
+      "rows": [
+       15
+      ]
      }
     ],
     "idea": "Asthma should be reviewed at least yearly to check how well treatment is working, including inhaler use and whether the asthma action plan is up to date."
@@ -3075,19 +3115,19 @@ const ITEMS = {
       "why": "An anti-inflammatory reliever can be offered for use when symptoms occur. The inhaler used for both daily prevention and symptom relief is MART."
      },
      {
+      "t": "Maintenance and reliever therapy (MART)",
+      "role": "key",
+      "rows": [
+       17
+      ]
+     },
+     {
       "t": "A daily preventer with a separate blue reliever",
       "role": "elsewhere",
       "rows": [
        17
       ],
       "why": "A separate daily preventer and blue reliever may be offered. They are two inhalers with distinct roles."
-     },
-     {
-      "t": "Maintenance and reliever therapy (MART)",
-      "role": "key",
-      "rows": [
-       17
-      ]
      }
     ],
     "idea": "A MART inhaler can provide daily prevention and symptom relief. Which regimen is offered depends on symptom severity."
@@ -3101,6 +3141,13 @@ const ITEMS = {
     "task": "What should she do about her asthma at this point?",
     "options": [
      {
+      "t": "Tell her doctor or midwife that she has asthma",
+      "role": "key",
+      "rows": [
+       24
+      ]
+     },
+     {
       "t": "Wait to mention it at her next yearly asthma review",
       "role": "elsewhere",
       "rows": [
@@ -3108,13 +3155,6 @@ const ITEMS = {
        24
       ],
       "why": "People with asthma should have check-ups at least yearly. Pregnancy is a reason to tell the doctor or midwife that she has asthma."
-     },
-     {
-      "t": "Tell her doctor or midwife that she has asthma",
-      "role": "key",
-      "rows": [
-       24
-      ]
      },
      {
       "t": "Wait until she has difficulty breathing before telling her maternity team",
@@ -3144,6 +3184,14 @@ const ITEMS = {
       "why": "Having an asthma attack with no inhaler is a reason to call 999."
      },
      {
+      "t": "Call 999 for emergency help",
+      "role": "key",
+      "rows": [
+       19,
+       21
+      ]
+     },
+     {
       "t": "Arrange a routine asthma review",
       "role": "elsewhere",
       "rows": [
@@ -3152,17 +3200,169 @@ const ITEMS = {
        21
       ],
       "why": "At-least-yearly review is part of regular asthma care. An asthma attack without an inhaler needs emergency help."
-     },
-     {
-      "t": "Call 999 for emergency help",
-      "role": "key",
-      "rows": [
-       19,
-       21
-      ]
      }
     ],
     "idea": "Call 999 during an asthma attack if the person has no inhaler, gets worse at any time, or does not improve after the maximum reliever dose."
+   },
+   {
+    "id": "asthma-sba-feno",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How asthma is assessed",
+    "stem": "A 24-year-old man has had episodes of wheeze and chest tightness for four months, often in the early morning. He has eczema and his sister has asthma. He feels well today and his chest is clear. Spirometry and fractional exhaled nitric oxide (FeNO) are both normal.",
+    "task": "How should the normal FeNO result be interpreted?",
+    "options": [
+     {
+      "t": "Neutrophilic asthma is now confirmed",
+      "role": "do not",
+      "rows": [
+       6,
+       27
+      ],
+      "why": "Neutrophilic asthma is one pattern in adults, but FeNO is a surrogate for eosinophilic inflammation and a normal result does not name the pattern."
+     },
+     {
+      "t": "Asthma remains a likely diagnosis",
+      "role": "key",
+      "rows": [
+       26,
+       14,
+       8
+      ]
+     },
+     {
+      "t": "The optimal steroid dose is reached",
+      "role": "elsewhere",
+      "rows": [
+       27,
+       26
+      ],
+      "why": "FeNO can help set the dose in people already treated for asthma; he has no diagnosis or treatment yet."
+     },
+     {
+      "t": "Asthma has been reliably excluded",
+      "role": "do not",
+      "rows": [
+       26
+      ],
+      "why": "FeNO has a greater role in confirming asthma than in excluding it, because its sensitivity is lower than its specificity."
+     },
+     {
+      "t": "Fixed airway obstruction is present",
+      "role": "do not",
+      "rows": [
+       4,
+       26
+      ],
+      "why": "Fixed obstruction develops in a subset of people with asthma; FeNO reflects airway inflammation, and his spirometry is normal."
+     }
+    ],
+    "idea": "FeNO is more useful for confirming asthma than for excluding it, because its specificity is higher than its sensitivity."
+   },
+   {
+    "id": "asthma-sba-cough",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How symptoms vary",
+    "stem": "A 33-year-old woman has had a dry cough for three months. She has no wheeze, breathlessness or sputum. She works in an office and has never smoked. Her chest is clear and spirometry is normal. A bronchial provocation test is positive, and the cough stops when she uses a bronchodilator.",
+    "task": "What is the most likely diagnosis?",
+    "options": [
+     {
+      "t": "Dynamic hyperinflation",
+      "role": "elsewhere",
+      "rows": [
+       30,
+       28
+      ],
+      "why": "This is air trapping during an acute exacerbation; she has no breathlessness or attack."
+     },
+     {
+      "t": "Asthma from workplace chemicals",
+      "role": "elsewhere",
+      "rows": [
+       11,
+       28
+      ],
+      "why": "Breathing in certain chemicals at work can cause asthma, but she works in an office and nothing links the cough to it."
+     },
+     {
+      "t": "Cough variant asthma",
+      "role": "key",
+      "rows": [
+       28
+      ]
+     },
+     {
+      "t": "Chronic obstructive pulmonary disease",
+      "role": "elsewhere",
+      "rows": [
+       4,
+       28
+      ],
+      "why": "Persistent airflow limitation would be expected; her spirometry is normal and a bronchodilator prevents the cough."
+     },
+     {
+      "t": "Asthma with fixed obstruction",
+      "role": "elsewhere",
+      "rows": [
+       4,
+       28
+      ],
+      "why": "This develops in a subset of people with asthma; her spirometry is normal."
+     }
+    ],
+    "idea": "Cough variant asthma causes a dry cough without wheeze or breathlessness; a positive provocation test and a cough prevented by bronchodilators are the key criteria."
+   },
+   {
+    "id": "asthma-sba-lactate",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "When an attack needs emergency help",
+    "stem": "A 28-year-old woman with acute severe asthma has had repeated high-dose nebulised salbutamol. Her wheeze and work of breathing are improving. She has warm hands, blood pressure 124/76 mmHg and a normal urine output. She has no fever. Blood gas: pH 7.36, PaCO2 normal, lactate 4.6 mmol/L (raised).",
+    "task": "What is the most likely cause of the raised lactate?",
+    "options": [
+     {
+      "t": "Low cardiac output from air trapping",
+      "role": "elsewhere",
+      "rows": [
+       31
+      ],
+      "why": "Severe hyperinflation can lower cardiac output, but she is improving and her circulation is normal."
+     },
+     {
+      "t": "Exhaustion of respiratory muscles",
+      "role": "elsewhere",
+      "rows": [
+       38
+      ],
+      "why": "Exhaustion shows as progressive fatigue and worsening respiratory acidosis; her work of breathing is easing and PaCO2 is normal."
+     },
+     {
+      "t": "Metabolic effect of the beta-2 agonist",
+      "role": "key",
+      "rows": [
+       37
+      ]
+     },
+     {
+      "t": "Muscarinic blockade by ipratropium",
+      "role": "elsewhere",
+      "rows": [
+       33,
+       37
+      ],
+      "why": "Ipratropium is given with salbutamol in exacerbations; the lactic acidosis is an effect of high-dose beta-2 agonists."
+     },
+     {
+      "t": "Tissue hypoperfusion from shock",
+      "role": "elsewhere",
+      "rows": [
+       37
+      ],
+      "why": "This must be considered first, but her warm hands, normal blood pressure and urine output make it unlikely."
+     }
+    ],
+    "idea": "High-dose beta-2 agonists can cause a lactic acidosis without tissue hypoperfusion, which should be ruled out first."
    }
   ],
   "cards": [
@@ -4216,40 +4416,6 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
-    "id": "bp-stop-meds",
-    "kind": "safety",
-    "answer_first": true,
-    "story_step": "Treatment and staying well",
-    "stem": "A man with bipolar disorder has felt well for three months on a medicine he takes every day. He asks if he can stop it now.",
-    "task": "What is the right advice?",
-    "options": [
-     {
-      "t": "Halve the dose by himself each week until it is gone",
-      "role": "do not",
-      "rows": [
-       16
-      ],
-      "why": "Medicine should not be stopped unless a doctor says so, even when feeling better."
-     },
-     {
-      "t": "Stop now, as the mood episode is over",
-      "role": "do not",
-      "rows": [
-       16
-      ],
-      "why": "People with bipolar disorder should not stop their medicine unless a doctor says so, even if they feel better."
-     },
-     {
-      "t": "Keep taking it unless a doctor says to stop",
-      "role": "key",
-      "rows": [
-       16
-      ]
-     }
-    ],
-    "idea": "In bipolar disorder, medicine is not stopped unless a doctor says so, even when the person feels better."
-   },
-   {
     "id": "bp-pregnancy",
     "kind": "safety",
     "answer_first": true,
@@ -4257,13 +4423,6 @@ const ITEMS = {
     "stem": "A woman with bipolar disorder on long-term medicine tells you she is planning a pregnancy next year.",
     "task": "What should she do?",
     "options": [
-     {
-      "t": "Talk to her doctor about her medicines",
-      "role": "key",
-      "rows": [
-       17
-      ]
-     },
      {
       "t": "Carry on as usual and raise it once pregnant",
       "role": "do not",
@@ -4280,9 +4439,72 @@ const ITEMS = {
        17
       ],
       "why": "Medicine should not be stopped unless a doctor says so; she should talk to her doctor because some medicines are not safe in pregnancy."
+     },
+     {
+      "t": "Talk to her doctor about her medicines",
+      "role": "key",
+      "rows": [
+       17
+      ]
      }
     ],
     "idea": "Some bipolar medicines are not safe in pregnancy, so anyone pregnant or planning a pregnancy should talk to their doctor."
+   },
+   {
+    "id": "bp-sba-lowmood",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "Getting a diagnosis",
+    "stem": "A 26-year-old man has had low mood, poor sleep and no interest in his hobbies for six weeks. He has no thoughts of harming himself. Last year he had ten days of unusual energy, slept two hours a night, talked non-stop and spent his savings. He has never been treated.",
+    "task": "What is the most appropriate next step in general practice?",
+    "options": [
+     {
+      "t": "Start sertraline and review in a few weeks",
+      "role": "do not",
+      "rows": [
+       37,
+       11
+      ],
+      "why": "His past high mood suggests bipolar disorder, where an antidepressant may increase the risk of switching mood."
+     },
+     {
+      "t": "Arrange a hospital stay under a crisis team",
+      "role": "elsewhere",
+      "rows": [
+       15,
+       11
+      ],
+      "why": "This is for people at risk of harming themselves or others; he has no such risk described."
+     },
+     {
+      "t": "Advise regular sleep and less caffeine only",
+      "role": "elsewhere",
+      "rows": [
+       19,
+       11
+      ],
+      "why": "These can help keep moods stable, but on their own they leave a possible bipolar disorder unassessed."
+     },
+     {
+      "t": "Start lithium and monitor his blood levels",
+      "role": "elsewhere",
+      "rows": [
+       22,
+       11
+      ],
+      "why": "Lithium is the first choice for prevention, but a specialist should assess him and agree the plan first."
+     },
+     {
+      "t": "Refer him to a mental health specialist",
+      "role": "key",
+      "rows": [
+       11,
+       12,
+       6
+      ]
+     }
+    ],
+    "idea": "Low mood with a past spell of high mood suggests bipolar disorder, which needs assessment by a mental health specialist."
    }
   ],
   "cards": [
@@ -4322,72 +4544,160 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
-    "id": "br-999",
-    "kind": "safety",
+    "id": "br-sba-tests",
+    "kind": "next step",
     "answer_first": true,
-    "story_step": "When to get help",
-    "stem": "A 6-month-old with bronchiolitis is grunting, and his tummy sucks in under his ribs with each breath.",
-    "task": "What should his parents do?",
+    "story_step": "Like a cold at first",
+    "stem": "A 5-month-old boy has had a runny nose for three days and now has a cough and fast breathing. He is alert, with a temperature of 37.9°C, mild recession and scattered crackles and wheeze on both sides. His oxygen saturation is 96% and he takes most of his feeds.",
+    "task": "What is the most appropriate investigation plan?",
     "options": [
      {
-      "t": "Book a routine GP check next week",
-      "role": "do not",
+      "t": "Blood count and culture",
+      "role": "elsewhere",
       "rows": [
-       8
+       23
       ],
-      "why": "Difficulty breathing, such as grunting or the tummy sucking under the ribs, needs a 999 call."
+      "why": "Bacterial co-infection is rare; these are for clinical evidence or strong suspicion of sepsis."
      },
      {
-      "t": "Keep caring for him at home",
-      "role": "do not",
+      "t": "Nasopharyngeal viral swab",
+      "role": "elsewhere",
       "rows": [
-       8
+       24
       ],
-      "why": "Grunting or the tummy sucking under the ribs is difficulty breathing, and parents should call 999."
+      "why": "This can help hospitals to group patients; naming the virus has no demonstrated value for his care."
      },
      {
-      "t": "Call 999 now",
+      "t": "Capillary blood gas",
+      "role": "elsewhere",
+      "rows": [
+       22
+      ],
+      "why": "This is for severe respiratory distress or respiratory failure, and his distress is mild."
+     },
+     {
+      "t": "Chest X-ray",
+      "role": "do not",
+      "rows": [
+       21
+      ],
+      "why": "Radiological exams are not usually indicated; the diagnosis is made from the history and examination."
+     },
+     {
+      "t": "No routine investigations",
       "role": "key",
       "rows": [
-       8
+       21,
+       20
       ]
      }
     ],
-    "idea": "In bronchiolitis, difficulty breathing such as grunting or the tummy sucking under the ribs means calling 999."
+    "idea": "Bronchiolitis is diagnosed from the history and examination; laboratory tests and X-rays are not usually indicated."
    },
    {
-    "id": "br-high-risk",
-    "kind": "tell apart",
+    "id": "br-sba-salbutamol",
+    "kind": "next step",
     "answer_first": true,
-    "story_step": "Who is at higher risk",
-    "stem": "Four babies on a ward round all have bronchiolitis.",
-    "task": "Which one is at higher risk of serious illness?",
+    "story_step": "Like a cold at first",
+    "stem": "A 7-month-old girl in hospital has bronchiolitis with widespread wheeze and crackles. Her father has asthma. She is alert, with mild recession, an oxygen saturation of 95% and near-normal feeding. She has had a low fever for two days and does not look septic.",
+    "task": "What is the most appropriate treatment?",
     "options": [
      {
-      "t": "A baby born very prematurely",
+      "t": "Supportive care and observation",
       "role": "key",
       "rows": [
-       5
+       11,
+       25
       ]
      },
      {
-      "t": "A baby born at term with no other conditions",
-      "role": "elsewhere",
+      "t": "Nebulised salbutamol",
+      "role": "do not",
       "rows": [
-       5
+       25
       ],
-      "why": "Higher risk groups include babies born very prematurely and those with a heart or lung condition or a weakened immune system."
+      "why": "In infants with bronchiolitis it does not improve oxygen saturation, symptom duration or length of stay, and may cause harm."
      },
      {
-      "t": "A baby whose older sibling had a cold",
+      "t": "Chest physiotherapy",
+      "role": "do not",
+      "rows": [
+       28
+      ],
+      "why": "This cannot be recommended as standard practice for infants in hospital with bronchiolitis."
+     },
+     {
+      "t": "Three-day oral prednisolone course",
+      "role": "do not",
+      "rows": [
+       26
+      ],
+      "why": "Corticosteroids are not recommended for acute bronchiolitis, whatever the family history."
+     },
+     {
+      "t": "Oral amoxicillin",
       "role": "elsewhere",
       "rows": [
-       5
+       27
       ],
-      "why": "Higher risk groups are babies born very prematurely and those with a heart or lung condition or a weakened immune system."
+      "why": "Antibiotics are for a strong suspicion or clear evidence of secondary bacterial infection."
      }
     ],
-    "idea": "Children born very prematurely, or with a heart or lung condition or a weakened immune system, are at higher risk of serious bronchiolitis."
+    "idea": "Bronchiolitis has no specific treatment; salbutamol does not help infants with bronchiolitis and may cause harm."
+   },
+   {
+    "id": "br-sba-apnoea",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "A virus, usually RSV",
+    "stem": "A 5-week-old boy with bronchiolitis due to respiratory syncytial virus (RSV) has several pauses in breathing. During each pause his chest and abdomen do not move at all, and his airway is clear. Between pauses his breathing is only mildly laboured.",
+    "task": "Which mechanism best explains these pauses?",
+    "options": [
+     {
+      "t": "High resistance in the airways",
+      "role": "elsewhere",
+      "rows": [
+       18,
+       19
+      ],
+      "why": "Raised airway resistance increases the work of breathing; between pauses his breathing is only mildly laboured."
+     },
+     {
+      "t": "Central autonomic dysfunction",
+      "role": "key",
+      "rows": [
+       19
+      ]
+     },
+     {
+      "t": "Bacterial co-infection with sepsis",
+      "role": "elsewhere",
+      "rows": [
+       23,
+       19
+      ],
+      "why": "Bacterial co-infection is rare in bronchiolitis, and nothing here suggests sepsis."
+     },
+     {
+      "t": "Bronchitis with heavy mucus",
+      "role": "elsewhere",
+      "rows": [
+       3,
+       19
+      ],
+      "why": "Bronchitis is a different condition that causes a cough with a lot of mucus."
+     },
+     {
+      "t": "Mucus blocking the bronchioles",
+      "role": "elsewhere",
+      "rows": [
+       17,
+       19
+      ],
+      "why": "Blocked bronchioles cause air trapping and atelectasis, with effort still present; he makes no breathing effort."
+     }
+    ],
+    "idea": "In young infants, respiratory virus infection can cause profound central autonomic dysfunction, which leads to prolonged pauses in breathing."
    }
   ],
   "cards": [
@@ -4437,72 +4747,225 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
-    "id": "cat-awake",
+    "id": "cat-sba-steroid",
     "kind": "tell apart",
     "answer_first": true,
-    "story_step": "The operation and after",
-    "stem": "A 76-year-old woman is booked for cataract surgery. She asks whether she will be put to sleep and how long she will stay in hospital.",
-    "task": "What is the usual answer?",
+    "story_step": "A cloudy lens",
+    "stem": "A 46-year-old man has taken prednisolone for eight years for a kidney transplant. Over four months, bright light has become very dazzling and both his reading and distance vision have worsened. He does not have diabetes. His eyes are white and painless, and his retinas look normal.",
+    "task": "Which type of lens opacity is most likely?",
     "options": [
      {
-      "t": "Local anaesthetic and a week on the ward",
+      "t": "Cortical cataract",
       "role": "elsewhere",
       "rows": [
-       7
+       19,
+       20
       ],
-      "why": "After cataract surgery the patient should go home the same day."
+      "why": "This often progresses more slowly, is frequently linked to diabetes and may affect sight little at first."
      },
      {
-      "t": "General anaesthetic and an overnight stay",
-      "role": "elsewhere",
-      "rows": [
-       7
-      ],
-      "why": "Cataract surgery uses local anaesthesia so the patient is awake, and the patient should go home the same day."
-     },
-     {
-      "t": "Local anaesthetic and home the same day",
+      "t": "Posterior subcapsular cataract",
       "role": "key",
       "rows": [
-       7
+       21,
+       20
       ]
-     }
-    ],
-    "idea": "Cataract surgery uses local anaesthesia, so the patient is awake and feels no pain, and should go home the same day."
-   },
-   {
-    "id": "cat-late-cloud",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "Complications",
-    "stem": "A man had cataract surgery two years ago and his vision improved. Over recent months his vision in that eye has slowly become cloudy again.",
-    "task": "What is a possible cause?",
-    "options": [
+     },
      {
-      "t": "The removed cloudy lens growing back",
+      "t": "Nuclear cataract",
       "role": "elsewhere",
       "rows": [
-       7
+       18,
+       21
       ],
-      "why": "In cataract surgery an artificial lens replaces the cloudy one."
+      "why": "This is typical of ageing and may improve near vision at first, but his reading vision has worsened."
+     },
+     {
+      "t": "Congenital cataract",
+      "role": "elsewhere",
+      "rows": [
+       24,
+       21
+      ],
+      "why": "A dense cataract from birth causes amblyopia; his sight has changed over four months in middle age."
      },
      {
       "t": "Posterior capsule opacification",
+      "role": "elsewhere",
+      "rows": [
+       16,
+       28
+      ],
+      "why": "This follows cataract surgery, which he has not had."
+     }
+    ],
+    "idea": "Posterior subcapsular cataracts are linked to prolonged steroid use and affect both near and distance vision early."
+   },
+   {
+    "id": "cat-sba-secondsight",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "A cloudy lens",
+    "stem": "A 76-year-old woman is pleased that she can now read without the glasses she has needed for 20 years. Over the same year, road signs and faces across the room have become blurred, and colours look faded. She has no pain, floaters or flashes. She does not have diabetes and takes no regular medicines.",
+    "task": "What is the most likely cause?",
+    "options": [
+     {
+      "t": "Retinal detachment",
+      "role": "elsewhere",
+      "rows": [
+       15,
+       18
+      ],
+      "why": "This can cause dark shadows in the sight, often after eye surgery; it does not improve near vision."
+     },
+     {
+      "t": "Cystoid macular oedema",
+      "role": "elsewhere",
+      "rows": [
+       33,
+       18
+      ],
+      "why": "This is a complication after cataract surgery, which she has not had."
+     },
+     {
+      "t": "Nuclear cataract",
       "role": "key",
       "rows": [
+       18,
+       3
+      ]
+     },
+     {
+      "t": "Posterior subcapsular cataract",
+      "role": "elsewhere",
+      "rows": [
+       20,
+       18
+      ],
+      "why": "This tends to affect both near and distance vision early, but her near vision has improved."
+     },
+     {
+      "t": "Cortical cataract",
+      "role": "elsewhere",
+      "rows": [
+       19,
+       18
+      ],
+      "why": "These wedge-shaped opacities may affect sight little at first, and do not explain better near vision."
+     }
+    ],
+    "idea": "Nuclear cataract is typically linked to ageing and may improve near vision at first, before vision becomes blurred."
+   },
+   {
+    "id": "cat-sba-endophthalmitis",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "Complications",
+    "stem": "A 79-year-old woman had cataract surgery on her right eye four days ago. Her sight was improving, but since last night the eye has become very painful and red. She can now only see hand movements with it. There is a white level of cells at the bottom of the anterior chamber.",
+    "task": "What is the most appropriate management?",
+    "options": [
+     {
+      "t": "Usual eye drops and review at her next visit",
+      "role": "do not",
+      "rows": [
+       30,
+       14
+      ],
+      "why": "Mild pain is expected for a few days, but severe pain with falling vision suggests endophthalmitis."
+     },
+     {
+      "t": "A new glasses prescription in a few weeks",
+      "role": "elsewhere",
+      "rows": [
+       14,
+       31
+      ],
+      "why": "A changed prescription is common after surgery, but it does not explain a painful red eye."
+     },
+     {
+      "t": "Painkillers and a dark room until it settles",
+      "role": "do not",
+      "rows": [
+       30,
+       31
+      ],
+      "why": "Endophthalmitis mostly causes loss of vision if it is not diagnosed and treated in time."
+     },
+     {
+      "t": "Emergency intravitreal antibiotics",
+      "role": "key",
+      "rows": [
+       32,
+       30,
+       31
+      ]
+     },
+     {
+      "t": "Laser treatment to the posterior lens capsule",
+      "role": "elsewhere",
+      "rows": [
+       29,
+       30
+      ],
+      "why": "This treats clouding of the capsule, which does not cause sudden pain and redness."
+     }
+    ],
+    "idea": "Pain, redness and falling vision soon after cataract surgery suggest endophthalmitis, which needs antibiotics injected into the vitreous."
+   },
+   {
+    "id": "cat-sba-capsule",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "Complications",
+    "stem": "A 73-year-old man had successful cataract surgery on his left eye three years ago. Over six months, sight in that eye has slowly become misty, with glare from headlights. The eye is white and painless. His artificial lens is well placed, but the membrane behind it is hazy. His retina is normal.",
+    "task": "What is the most appropriate treatment?",
+    "options": [
+     {
+      "t": "Nd:YAG laser",
+      "role": "key",
+      "rows": [
+       29,
        16
       ]
      },
      {
-      "t": "The dilating drops from the operation",
+      "t": "Intravitreal antibiotics",
       "role": "elsewhere",
       "rows": [
-       14
+       32,
+       31
       ],
-      "why": "Dilating drops cause only a few hours of blurred vision after surgery."
+      "why": "These treat endophthalmitis, which causes pain and redness."
+     },
+     {
+      "t": "Vitrectomy",
+      "role": "elsewhere",
+      "rows": [
+       32,
+       29
+      ],
+      "why": "This is used with intravitreal antibiotics for endophthalmitis; his eye is white and painless."
+     },
+     {
+      "t": "Stronger reading glasses",
+      "role": "elsewhere",
+      "rows": [
+       8,
+       29
+      ],
+      "why": "Stronger glasses may help an untreated cataract for a time; they do not clear a cloudy capsule."
+     },
+     {
+      "t": "Replacement of the artificial lens",
+      "role": "elsewhere",
+      "rows": [
+       15,
+       29
+      ],
+      "why": "The lens can become displaced after surgery, but his is well placed; the capsule behind it is cloudy."
      }
     ],
-    "idea": "Most cataract surgery complications happen soon after surgery, but vision sometimes clouds months or years later from posterior capsule opacification."
+    "idea": "Clouding of the lens capsule after cataract surgery is mainly treated with Nd:YAG laser."
    }
   ],
   "cards": [
@@ -4672,74 +5135,160 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
-    "id": "chl-no-symptoms",
-    "kind": "why",
-    "answer_first": true,
-    "story_step": "A silent STI",
-    "stem": "A 22-year-old man had sex without a condom with a new partner last month. He feels completely well and asks if he needs a chlamydia test.",
-    "task": "Which answer is most accurate?",
-    "options": [
-     {
-      "t": "No: only people with symptoms can be tested",
-      "role": "elsewhere",
-      "rows": [
-       10
-      ],
-      "why": "People without symptoms can still be tested, including with a home self-test kit."
-     },
-     {
-      "t": "Yes: most people with chlamydia have no symptoms",
-      "role": "key",
-      "rows": [
-       5,
-       10
-      ]
-     },
-     {
-      "t": "No: chlamydia causes obvious discharge",
-      "role": "elsewhere",
-      "rows": [
-       5
-      ],
-      "why": "Most people with chlamydia have no symptoms, so feeling well does not rule it out."
-     }
-    ],
-    "idea": "Most people with chlamydia have no symptoms, and people without symptoms can still be tested."
-   },
-   {
-    "id": "chl-untreated",
-    "kind": "why",
+    "id": "chl-sba-liver",
+    "kind": "tell apart",
     "answer_first": true,
     "story_step": "If it is not treated",
-    "stem": "A student asks why it matters to treat chlamydia in someone with a womb, even when there are no symptoms.",
-    "task": "Which answer is most accurate?",
+    "stem": "A 21-year-old woman has had lower abdominal pain and vaginal discharge for two weeks. For two days she has also had sharp pain under her right ribs that is worse when she breathes in. She has a low fever and tenderness when her cervix is moved. Liver blood tests, chest X-ray and gallbladder ultrasound are normal. A pregnancy test is negative. Her chlamydia test is positive.",
+    "task": "What best explains the pain under her ribs?",
     "options": [
      {
-      "t": "It can lead to pelvic inflammatory disease and infertility",
+      "t": "Ruptured ectopic pregnancy",
+      "role": "elsewhere",
+      "rows": [
+       15,
+       21
+      ],
+      "why": "Chlamydia can lead to ectopic pregnancy, but her pregnancy test is negative."
+     },
+     {
+      "t": "Acute cholecystitis",
+      "role": "elsewhere",
+      "rows": [
+       21
+      ],
+      "why": "The normal gallbladder ultrasound and her pelvic infection make inflammation around the liver more likely."
+     },
+     {
+      "t": "Acute viral hepatitis",
+      "role": "elsewhere",
+      "rows": [
+       21
+      ],
+      "why": "Normal liver blood tests make this unlikely; perihepatitis inflames the surface of the liver."
+     },
+     {
+      "t": "Right-sided lobar pneumonia",
+      "role": "elsewhere",
+      "rows": [
+       21
+      ],
+      "why": "This can cause sharp pain on breathing, but her chest X-ray is normal and she has pelvic infection."
+     },
+     {
+      "t": "Fitz-Hugh-Curtis syndrome",
       "role": "key",
       "rows": [
-       15
+       21,
+       20
+      ]
+     }
+    ],
+    "idea": "Pelvic inflammatory disease from chlamydia can inflame the surface of the liver, causing right upper abdominal or pleuritic pain."
+   },
+   {
+    "id": "chl-sba-pregnancy",
+    "kind": "safety",
+    "answer_first": true,
+    "story_step": "Test, treat, test again",
+    "stem": "A 25-year-old woman is 14 weeks pregnant. A vaginal swab taken because of bleeding after sex is positive for chlamydia. She has no abdominal pain or fever, and an ultrasound scan of her pregnancy is normal. She has no allergies and takes only folic acid. Her partner is being tested and treated.",
+    "task": "What is the most appropriate treatment for her?",
+    "options": [
+     {
+      "t": "Doxycycline after the birth",
+      "role": "do not",
+      "rows": [
+       35,
+       4
+      ],
+      "why": "Chlamydia can pass to the baby during birth, so she needs a suitable antibiotic now."
+     },
+     {
+      "t": "Levofloxacin now",
+      "role": "do not",
+      "rows": [
+       35
+      ],
+      "why": "Levofloxacin is contraindicated in pregnancy; azithromycin is suggested instead."
+     },
+     {
+      "t": "Doxycycline now",
+      "role": "do not",
+      "rows": [
+       35,
+       34
+      ],
+      "why": "Doxycycline is first-line for uncomplicated infection in other adults but is contraindicated in pregnancy."
+     },
+     {
+      "t": "Azithromycin now",
+      "role": "key",
+      "rows": [
+       35
       ]
      },
      {
-      "t": "It clears up on its own within weeks",
-      "role": "elsewhere",
+      "t": "No treatment unless pain starts",
+      "role": "do not",
       "rows": [
-       2,
-       15
+       11,
+       4
       ],
-      "why": "Untreated chlamydia can cause serious health problems, including pelvic inflammatory disease."
-     },
-     {
-      "t": "It mainly causes long-term high blood pressure",
-      "role": "elsewhere",
-      "rows": [
-       15
-      ],
-      "why": "Untreated chlamydia can lead to pelvic inflammatory disease, which can cause infertility or ectopic pregnancy."
+      "why": "Chlamydia is treated with antibiotics even without pain, and it can pass to the baby during birth."
      }
     ],
-    "idea": "Untreated chlamydia can lead to pelvic inflammatory disease, which can cause infertility or ectopic pregnancy."
+    "idea": "Doxycycline is contraindicated in pregnancy; azithromycin is suggested for pregnant women with chlamydia."
+   },
+   {
+    "id": "chl-sba-joints",
+    "kind": "next step",
+    "answer_first": true,
+    "story_step": "If it is not treated",
+    "stem": "A 27-year-old man has a swollen left knee and right ankle, a swollen second toe and pain in his right heel. These began a week ago. Three weeks ago he had burning on passing urine, which settled, and he had a new sexual partner before that. He has no fever, rash or bowel symptoms. Fluid from his knee contains white cells but no crystals, and culture shows no growth.",
+    "task": "Which test is most likely to identify the underlying cause?",
+    "options": [
+     {
+      "t": "Urine NAAT for chlamydia",
+      "role": "key",
+      "rows": [
+       24,
+       31
+      ]
+     },
+     {
+      "t": "Serum uric acid concentration",
+      "role": "elsewhere",
+      "rows": [
+       24
+      ],
+      "why": "This looks for gout; no crystals were seen, and recent urethritis with heel pain suggests reactive arthritis."
+     },
+     {
+      "t": "Stool culture for Salmonella",
+      "role": "elsewhere",
+      "rows": [
+       24
+      ],
+      "why": "Bowel infection can also cause reactive arthritis, but he had urethritis and no bowel symptoms."
+     },
+     {
+      "t": "Repeat culture of the knee fluid",
+      "role": "elsewhere",
+      "rows": [
+       24
+      ],
+      "why": "The joints are inflamed after an infection elsewhere, and the first culture shows no growth."
+     },
+     {
+      "t": "Anti-CCP antibody level",
+      "role": "elsewhere",
+      "rows": [
+       24
+      ],
+      "why": "This looks for rheumatoid arthritis, which would not explain recent urethritis with a few joints in the legs."
+     }
+    ],
+    "idea": "Reactive arthritis can follow chlamydia, so a man with recent urethritis needs a urine NAAT."
    }
   ],
   "cards": [
@@ -4970,42 +5519,6 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
-    "id": "ckd-blood-pressure-mechanism",
-    "kind": "why",
-    "answer_first": true,
-    "story_step": "What can damage the kidneys",
-    "stem": "A man with long-standing high blood pressure develops chronic kidney disease.",
-    "task": "How can the high blood pressure damage his kidneys?",
-    "options": [
-     {
-      "t": "By exposing the kidney filters to excess glucose",
-      "role": "elsewhere",
-      "rows": [
-       6,
-       7
-      ],
-      "why": "Excess blood glucose can damage the filters in diabetes. High blood pressure can strain the kidneys' small blood vessels over time."
-     },
-     {
-      "t": "By putting strain over time on small kidney blood vessels",
-      "role": "key",
-      "rows": [
-       6
-      ]
-     },
-     {
-      "t": "By depositing fat in the vessels supplying the kidneys",
-      "role": "elsewhere",
-      "rows": [
-       6,
-       8
-      ],
-      "why": "Fatty deposits are a mechanism linked to high cholesterol. High blood pressure puts strain on small vessels within the kidneys."
-     }
-    ],
-    "idea": "High blood pressure can contribute to CKD by putting strain on the kidneys' small vessels over time and preventing the kidneys from working properly."
-   },
-   {
     "id": "ckd-blocked-flow",
     "kind": "tell apart",
     "answer_first": true,
@@ -5023,6 +5536,13 @@ const ITEMS = {
       "why": "Kidney infection is a possible cause of CKD. Recurrent stones are specifically listed as a cause of a blockage of urine flow."
      },
      {
+      "t": "Kidney stones that keep coming back",
+      "role": "key",
+      "rows": [
+       12
+      ]
+     },
+     {
       "t": "An inherited cystic kidney condition",
       "role": "elsewhere",
       "rows": [
@@ -5030,13 +5550,6 @@ const ITEMS = {
        12
       ],
       "why": "An inherited polycystic kidney condition can cause CKD. Recurrent kidney stones are a possible explanation for the blockage in this case."
-     },
-     {
-      "t": "Kidney stones that keep coming back",
-      "role": "key",
-      "rows": [
-       12
-      ]
      }
     ],
     "idea": "Blockages of urine flow can lead to CKD. Repeated kidney stones or an enlarged prostate can account for this type of damage."
@@ -5145,6 +5658,58 @@ const ITEMS = {
      }
     ],
     "idea": "Dialysis may be needed in advanced chronic kidney disease. It replicates some of the kidneys' functions."
+   },
+   {
+    "id": "ckd-sba-parathyroid",
+    "kind": "why",
+    "answer_first": true,
+    "story_step": "What else kidney disease affects",
+    "stem": "A 54-year-old woman with advanced CKD has aching bones. Blood tests show low calcium, high phosphate and raised parathyroid hormone. She takes no supplements. Her neck is normal on examination, and she has had no neck surgery. She eats a varied diet.",
+    "task": "What is the main reason for her low calcium?",
+    "options": [
+     {
+      "t": "Loss of calcium in the urine",
+      "role": "elsewhere",
+      "rows": [
+       36
+      ],
+      "why": "In CKD the main problem is poor calcium absorption from the gut."
+     },
+     {
+      "t": "Excess release of parathyroid hormone",
+      "role": "elsewhere",
+      "rows": [
+       36
+      ],
+      "why": "This is a response to low calcium. The hormone acts to raise calcium."
+     },
+     {
+      "t": "Too little active vitamin D",
+      "role": "key",
+      "rows": [
+       36,
+       37
+      ]
+     },
+     {
+      "t": "Failure of the parathyroid glands",
+      "role": "elsewhere",
+      "rows": [
+       37,
+       36
+      ],
+      "why": "This would cause low parathyroid hormone. Hers is raised."
+     },
+     {
+      "t": "Low intake of calcium in food",
+      "role": "elsewhere",
+      "rows": [
+       36
+      ],
+      "why": "She eats a varied diet, and CKD reduces how much calcium she absorbs."
+     }
+    ],
+    "idea": "Rising fibroblast growth factor 23 in CKD inhibits active vitamin D, so less calcium is absorbed and parathyroid hormone rises."
    }
   ],
   "cards": [
@@ -5797,6 +6362,40 @@ const ITEMS = {
     "idea": "Suspected DVT needs an urgent GP appointment or help from NHS 111."
    },
    {
+    "id": "deep-vein-thrombosis-08",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "How ultrasound looks for a clot",
+    "stem": "A sonographer performs complete duplex ultrasound for suspected acute DVT.",
+    "task": "Which length of vein is compressed in this protocol?",
+    "options": [
+     {
+      "t": "From the inguinal ligament to the ankle",
+      "role": "key",
+      "rows": [
+       14
+      ]
+     },
+     {
+      "t": "From the inguinal ligament to the knee",
+      "role": "do not",
+      "rows": [
+       14
+      ],
+      "why": "The compression extends to the ankle."
+     },
+     {
+      "t": "From the knee to the ankle only",
+      "role": "do not",
+      "rows": [
+       14
+      ],
+      "why": "The compression starts at the inguinal ligament."
+     }
+    ],
+    "idea": "Complete duplex ultrasound compresses the deep veins from the inguinal ligament to the ankle."
+   },
+   {
     "id": "deep-vein-thrombosis-09",
     "kind": "tell apart",
     "answer_first": true,
@@ -5997,6 +6596,36 @@ const ITEMS = {
     "story_step": "When to get help"
    },
    {
+    "id": "deep-vein-thrombosis-17",
+    "kind": "recall",
+    "front": "Which venous ultrasound protocol is preferred to diagnose acute DVT?",
+    "back": "Complete duplex ultrasound.",
+    "rows": [
+     14
+    ],
+    "story_step": "How ultrasound looks for a clot"
+   },
+   {
+    "id": "deep-vein-thrombosis-18",
+    "kind": "recall",
+    "front": "What stretch of deep veins is compressed in complete duplex ultrasound?",
+    "back": "From the inguinal ligament to the ankle.",
+    "rows": [
+     14
+    ],
+    "story_step": "How ultrasound looks for a clot"
+   },
+   {
+    "id": "deep-vein-thrombosis-19",
+    "kind": "recall",
+    "front": "At which two veins are Doppler waveforms assessed during complete duplex ultrasound?",
+    "back": "The common femoral and popliteal veins.",
+    "rows": [
+     14
+    ],
+    "story_step": "How ultrasound looks for a clot"
+   },
+   {
     "id": "deep-vein-thrombosis-21",
     "kind": "recall",
     "front": "Which form of DVT is far more likely to embolise than DVT confined to the calf veins?",
@@ -6042,90 +6671,113 @@ const ITEMS = {
   "order": "students",
   "questions": [
    {
-    "id": "dep-sba-grief",
-    "kind": "tell apart",
+    "id": "dep-sba-sodium",
+    "kind": "why",
     "answer_first": true,
-    "story_step": "Not depression: grief and bipolar",
-    "stem": "A 74-year-old woman sees her GP three weeks after her husband died. She feels sad, cries often and misses him, but she still sees friends, looks after her garden and says each week feels a little easier.",
-    "task": "What is the most likely explanation?",
+    "story_step": "Treatment steps up",
+    "stem": "An 82-year-old woman is confused and unsteady two weeks after starting sertraline for depression. She looks neither dehydrated nor fluid overloaded. Her sodium is 121 mmol/L; it was normal before treatment. Blood osmolality is low, and her urine is concentrated.",
+    "task": "What best explains her low sodium?",
     "options": [
      {
-      "t": "Grief",
+      "t": "Atrioventricular block from the drug",
+      "role": "elsewhere",
+      "rows": [
+       29,
+       20
+      ],
+      "why": "This is a concern with tricyclics, and it affects heart rhythm, not sodium."
+     },
+     {
+      "t": "Poor appetite caused by depression",
+      "role": "elsewhere",
+      "rows": [
+       5,
+       19
+      ],
+      "why": "Depression can reduce appetite, but the timing soon after an SSRI and the concentrated urine fit SIADH."
+     },
+     {
+      "t": "Serotonin excess in the nervous system",
+      "role": "elsewhere",
+      "rows": [
+       24,
+       20
+      ],
+      "why": "This describes serotonin syndrome, which does not explain concentrated urine with a low sodium."
+     },
+     {
+      "t": "Increased antidiuretic hormone",
       "role": "key",
       "rows": [
-       9
+       20,
+       19,
+       21
       ]
      },
      {
-      "t": "Depression",
+      "t": "Blocked potassium channels in the heart",
       "role": "elsewhere",
       "rows": [
-       2,
-       9
+       22,
+       20
       ],
-      "why": "Depression is low mood lasting weeks or months that affects daily life; her symptoms are improving with time after a loss."
-     },
-     {
-      "t": "Bipolar disorder",
-      "role": "elsewhere",
-      "rows": [
-       8
-      ],
-      "why": "Bipolar disorder includes episodes of excessively high mood (mania), which she does not describe."
-     },
-     {
-      "t": "Postnatal depression",
-      "role": "elsewhere",
-      "rows": [
-       10
-      ],
-      "why": "Postnatal depression occurs after having a baby."
+      "why": "This is how SSRIs can prolong the QT interval; it does not lower sodium."
      }
     ],
-    "idea": "Grief is a natural response to loss and may include symptoms of depression that usually improve with time."
+    "idea": "SSRIs can cause hyponatraemia, especially in the first weeks and in older people; serotonin may raise antidiuretic hormone and induce SIADH."
    },
    {
-    "id": "dep-sba-bipolar",
-    "kind": "tell apart",
+    "id": "dep-sba-mirtazapine",
+    "kind": "safety",
     "answer_first": true,
-    "story_step": "Not depression: grief and bipolar",
-    "stem": "A 29-year-old man has had two past episodes of low mood lasting several weeks. His partner now reports a week of excessively high mood, during which he spent his savings and gambled heavily.",
-    "task": "What is the most likely diagnosis?",
+    "story_step": "Treatment steps up",
+    "stem": "A 57-year-old man with depression could not tolerate two SSRIs. He is obese and has raised cholesterol and triglycerides that he is working hard to lower. He sleeps heavily and already feels drowsy in the day.",
+    "task": "Which antidepressant is most likely to make these problems worse?",
     "options": [
      {
-      "t": "Grief",
+      "t": "Citalopram",
       "role": "elsewhere",
       "rows": [
-       9
+       23,
+       28
       ],
-      "why": "Grief is a natural response to loss; he describes no loss and has high mood."
+      "why": "Citalopram stands out among SSRIs for QT prolongation, not for weight gain, drowsiness and raised lipids."
      },
      {
-      "t": "Depression",
+      "t": "Venlafaxine",
       "role": "elsewhere",
       "rows": [
-       2,
-       8
+       28
       ],
-      "why": "Depression explains his low episodes, but episodes of excessively high mood with harmful behaviour point to bipolar disorder."
+      "why": "This SNRI causes less drowsiness, weight gain and lipid change than mirtazapine."
      },
      {
-      "t": "Postnatal depression",
-      "role": "elsewhere",
-      "rows": [
-       10
-      ],
-      "why": "Postnatal depression occurs after having a baby, and is low mood rather than mania."
-     },
-     {
-      "t": "Bipolar disorder",
+      "t": "Mirtazapine",
       "role": "key",
       "rows": [
-       8
+       28
       ]
+     },
+     {
+      "t": "Paroxetine",
+      "role": "elsewhere",
+      "rows": [
+       16,
+       28
+      ],
+      "why": "SSRIs cause less drowsiness, weight gain and lipid change than mirtazapine."
+     },
+     {
+      "t": "Sertraline",
+      "role": "elsewhere",
+      "rows": [
+       16,
+       28
+      ],
+      "why": "SSRIs cause less drowsiness, weight gain and lipid change than mirtazapine."
      }
     ],
-    "idea": "Bipolar disorder involves episodes of depression and episodes of excessively high mood (mania) that can involve harmful behaviour such as gambling or spending sprees."
+    "idea": "Mirtazapine causes more drowsiness, weight gain and raised cholesterol and triglycerides than SSRIs and SNRIs."
    }
   ],
   "cards": [
@@ -6366,57 +7018,23 @@ const ITEMS = {
       "why": "Opioids such as codeine can cause constipation and raise the risk of bowel perforation."
      },
      {
-      "t": "Ibuprofen is fine, but avoid codeine",
-      "role": "do not",
-      "rows": [
-       10
-      ],
-      "why": "NSAIDs such as ibuprofen can cause stomach problems and raise the risk of bowel perforation."
-     },
-     {
       "t": "Avoid both; paracetamol can be used",
       "role": "key",
       "rows": [
        10,
        8
       ]
+     },
+     {
+      "t": "Ibuprofen is fine, but avoid codeine",
+      "role": "do not",
+      "rows": [
+       10
+      ],
+      "why": "NSAIDs such as ibuprofen can cause stomach problems and raise the risk of bowel perforation."
      }
     ],
     "idea": "People with diverticular disease should not take NSAIDs or opioids such as codeine; painkillers such as paracetamol can help."
-   },
-   {
-    "id": "div-stages",
-    "kind": "tell apart",
-    "answer_first": true,
-    "story_step": "Three names, three stages",
-    "stem": "A 70-year-old has diverticula seen on a scan done for another reason. He has never had any symptoms.",
-    "task": "Which term fits best?",
-    "options": [
-     {
-      "t": "Diverticulitis",
-      "role": "elsewhere",
-      "rows": [
-       5
-      ],
-      "why": "Diverticulitis is infection or inflammation of the bowel with diverticula, with symptoms such as severe pain and fever."
-     },
-     {
-      "t": "Diverticulosis",
-      "role": "key",
-      "rows": [
-       3
-      ]
-     },
-     {
-      "t": "Diverticular disease",
-      "role": "elsewhere",
-      "rows": [
-       4
-      ],
-      "why": "Diverticular disease is diverticula with symptoms, such as lower left tummy pain."
-     }
-    ],
-    "idea": "Diverticulosis is having diverticula that cause no symptoms; most people get some diverticula as they get older."
    },
    {
     "id": "div-sepsis",
@@ -6451,6 +7069,59 @@ const ITEMS = {
      }
     ],
     "idea": "Confusion, pale or blotchy skin, a very high or low temperature, or fast breathing could be sepsis, which needs 999 or A&E."
+   },
+   {
+    "id": "div-sba-bleed",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "Three names, three stages",
+    "stem": "A 76-year-old man suddenly passes a large amount of maroon blood from the rectum, three times in two hours. He has no abdominal pain, fever or change in bowel habit. He takes aspirin. His abdomen is soft and not tender. A colonoscopy eight months ago showed many colonic diverticula, no polyps and no inflammation.",
+    "task": "What is the most likely diagnosis?",
+    "options": [
+     {
+      "t": "Diverticular bleeding",
+      "role": "key",
+      "rows": [
+       19,
+       18
+      ]
+     },
+     {
+      "t": "Perforated diverticulum",
+      "role": "elsewhere",
+      "rows": [
+       11
+      ],
+      "why": "Perforation is a complication of diverticulitis that can cause peritonitis; his abdomen is soft and not tender."
+     },
+     {
+      "t": "Diverticulosis without symptoms",
+      "role": "elsewhere",
+      "rows": [
+       3
+      ],
+      "why": "Diverticulosis means diverticula that cause no symptoms, and he is bleeding heavily."
+     },
+     {
+      "t": "Acute diverticulitis",
+      "role": "elsewhere",
+      "rows": [
+       16,
+       18
+      ],
+      "why": "This typically causes left lower abdominal pain, often with low-grade fever; painless bleeding points away from it."
+     },
+     {
+      "t": "Diverticular abscess",
+      "role": "elsewhere",
+      "rows": [
+       11,
+       16
+      ],
+      "why": "An abscess is a complication of diverticulitis, and he has no pain or fever."
+     }
+    ],
+    "idea": "Painless, large-volume rectal bleeding in someone with diverticula suggests diverticular bleeding rather than diverticulitis."
    }
   ],
   "cards": [
@@ -12987,6 +13658,40 @@ const ITEMS = {
      }
     ],
     "idea": "Even in asymptomatic peripheral arterial disease, local ischaemic events, heart attack, stroke and increased mortality are reported risks."
+   },
+   {
+    "id": "pad-diabetes-amputation-risk",
+    "kind": "tell apart",
+    "answer_first": true,
+    "story_step": "Why risks extend beyond leg pain",
+    "stem": "A clinician considers UK findings in patients with peripheral arterial disease, comparing people with and without diabetes who have similar histories of smoking, ischaemic heart disease and high cholesterol.",
+    "task": "How did amputation risk compare in the group with diabetes?",
+    "options": [
+     {
+      "t": "It was lower",
+      "role": "do not",
+      "rows": [
+       18
+      ],
+      "why": "Amputation risk was found to be higher in the group with diabetes."
+     },
+     {
+      "t": "It was similar",
+      "role": "do not",
+      "rows": [
+       18
+      ],
+      "why": "The group with diabetes had five times the risk of amputation compared with the group without diabetes."
+     },
+     {
+      "t": "It was higher",
+      "role": "key",
+      "rows": [
+       18
+      ]
+     }
+    ],
+    "idea": "In the UK comparison, patients with diabetes had five times the amputation risk of those without diabetes who had similar histories of smoking, ischaemic heart disease and high cholesterol."
    }
   ],
   "cards": [
@@ -13127,6 +13832,16 @@ const ITEMS = {
     "back": "Vascular dementia.",
     "rows": [
      16
+    ],
+    "story_step": "Why risks extend beyond leg pain"
+   },
+   {
+    "id": "pad-diabetes-amputation-risk",
+    "kind": "recall",
+    "front": "In a UK comparison of peripheral arterial disease patients with similar histories of smoking, ischaemic heart disease and hypercholesterolaemia, how did amputation risk differ between those with and without diabetes?",
+    "back": "Patients with diabetes had five times the risk.",
+    "rows": [
+     18
     ],
     "story_step": "Why risks extend beyond leg pain"
    }
@@ -13399,6 +14114,16 @@ const ITEMS = {
      15
     ],
     "story_step": "How malignant effusion is investigated"
+   },
+   {
+    "id": "pleural-13",
+    "kind": "recall",
+    "front": "Which enzyme released by activated T lymphocytes can be measured in pleural fluid when tuberculosis is suspected?",
+    "back": "Adenosine deaminase.",
+    "rows": [
+     34
+    ],
+    "story_step": "How tuberculous effusion is investigated"
    },
    {
     "id": "pleural-14",

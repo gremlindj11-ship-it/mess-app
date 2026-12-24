@@ -4,77 +4,6 @@
  "written": "2026-12-07",
  "questions": [
   {
-   "id": "asthma-variable-flow",
-   "kind": "why",
-   "answer_first": true,
-   "story_step": "Why the airways narrow",
-   "stem": "A patient with asthma has variable airflow limitation.",
-   "task": "Which mechanism explains this variation?",
-   "options": [
-    {
-     "t": "Bronchoconstriction with swelling, mucus and other airway changes",
-     "role": "key",
-     "rows": [
-      3,
-      4
-     ]
-    },
-    {
-     "t": "Bronchoconstriction in isolation from other airway changes",
-     "role": "do not",
-     "rows": [
-      3
-     ],
-     "why": "Bronchoconstriction acts alongside airway oedema, mucus secretion, hyper-responsiveness and remodelling."
-    },
-    {
-     "t": "Fixed obstruction as the usual starting point for asthma",
-     "role": "do not",
-     "rows": [
-      3,
-      4
-     ],
-     "why": "Airflow limitation in asthma is variable. It can progress to persistent limitation or fixed obstruction in a subset of patients."
-    }
-   ],
-   "idea": "Bronchoconstriction, airway oedema, mucus secretion, airway hyper-responsiveness and airway remodelling combine to produce variable airflow limitation."
-  },
-  {
-   "id": "asthma-night-symptoms",
-   "kind": "tell apart",
-   "answer_first": true,
-   "story_step": "How symptoms vary",
-   "stem": "A child has episodes of wheezing and chest tightness. The clinician considers asthma.",
-   "task": "Which timing pattern would fit asthma?",
-   "options": [
-    {
-     "t": "Symptoms come and go and can be worse at night",
-     "role": "key",
-     "rows": [
-      7,
-      8
-     ]
-    },
-    {
-     "t": "Symptoms remain steady at the same intensity every day",
-     "role": "do not",
-     "rows": [
-      8
-     ],
-     "why": "Asthma symptoms usually come and go, and their severity can vary."
-    },
-    {
-     "t": "Symptoms reliably improve at night and in the early morning",
-     "role": "do not",
-     "rows": [
-      8
-     ],
-     "why": "Asthma symptoms may be worse at night and in the early morning."
-    }
-   ],
-   "idea": "Wheezing and chest tightness can occur in asthma. Symptoms usually come and go and may worsen at night or in the early morning."
-  },
-  {
    "id": "asthma-cold-trigger",
    "kind": "tell apart",
    "answer_first": true,
@@ -144,42 +73,6 @@
     }
    ],
    "idea": "To look for signs of asthma, a person may be given a handheld peak flow meter to use at home for a few weeks to check how well their lungs work."
-  },
-  {
-   "id": "asthma-diagnosis-takes-time",
-   "kind": "why",
-   "answer_first": true,
-   "story_step": "How asthma is assessed",
-   "stem": "A patient with breathing problems asks why the diagnosis of suspected asthma can take time.",
-   "task": "Which explanation should the clinician give?",
-   "options": [
-    {
-     "t": "Symptoms can vary over time and have more than one possible cause",
-     "role": "key",
-     "rows": [
-      8,
-      14
-     ]
-    },
-    {
-     "t": "Asthma symptoms are constant from one consultation to the next",
-     "role": "do not",
-     "rows": [
-      8,
-      14
-     ],
-     "why": "Asthma symptoms usually come and go. Variation over time is one reason diagnosis can take time."
-    },
-    {
-     "t": "Breathing problems have only one cause when asthma is suspected",
-     "role": "do not",
-     "rows": [
-      14
-     ],
-     "why": "Breathing problems can have different causes, which can add to the time needed to diagnose asthma."
-    }
-   ],
-   "idea": "Diagnosis can take time because asthma symptoms often vary and breathing problems can have different causes."
   },
   {
    "id": "asthma-annual-review",

@@ -12,7 +12,7 @@ globalThis.setTimeout = (f, ms, ...a) => later(f, ms >= 1000 && ms <= 100000 ? 2
 const known = E.FAKE_REAL ? new Set(JSON.parse(E.FAKE_REAL)) : null; let n = 0;
 const reply = (o, status = 200, headers = {}) => new Response(typeof o === 'string' ? o : JSON.stringify(o), { status, headers: { 'content-type': 'application/json', 'x-ratelimit-limit-tokens': '99999', ...headers } });
 globalThis.fetch = async (url, init = {}) => {
-  url = String(url); if (url.startsWith('http://127.0.0.1')) return real(url, init);
+  url = String(url); if (url.startsWith('http://127.0.0.1') && !url.startsWith('http://127.0.0.1:8080')) return real(url, init);
   if (/\/models(\?|$)/.test(url)) return E.FAKE_LIST ? reply(E.FAKE_LIST) : reply({ data: [{ id: 'qwen/qwen3.8-27b' }], models: [] });
   const body = JSON.parse(init.body), text = body.messages ? body.messages[0].content : body.contents[0].parts[0].text;
   if (!text.includes('\n\nItems:\n')) return reply({ model: 'solver', choices: [{ message: { content: '{"answer": "x", "pick": "A", "sure": "high", "also_defensible": "", "why": "w", "extra": "' + MARK + '"}' }, finish_reason: (steps[n++] || {}).cut ? 'length' : 'stop' }], usage: { prompt_tokens: 10, completion_tokens: 5 } }); // the blind solver

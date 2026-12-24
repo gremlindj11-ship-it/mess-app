@@ -16,6 +16,7 @@ import { createHash } from 'node:crypto';
 import { join, resolve, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
+import { repeats } from './repeats.mjs';
 
 const hash = (s) => createHash('sha256').update(s).digest('hex').slice(0, 12), json = (p) => existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : null;
 // The same reader and sentence as tools/build-story.mjs, which can't be imported because it runs when loaded.
@@ -47,7 +48,7 @@ export function linesOf(dir) {
   const out = [], add = (where, text) => { if (String(text || '').trim()) out.push({ where, text: String(text).replace(/\s+/g, ' ').trim() }); };
   if (st.predict) add('guess first', `${st.predict.q} Options: ${st.predict.opts.join('; ')}. Answer: ${st.predict.opts[st.predict.a]}. ${st.predict.why || ''}`);
   add('big idea', st.idea);
-  (st.steps || []).forEach((s, i) => { const at = `step ${i + 1}`; add(`step ${i + 1}, heading and linking line`, `${s.h}. ${s.bridge || ''}`);
+  (st.steps || []).forEach((s, i) => { const at = `step ${i + 1}`; add(`step ${i + 1}, heading and linking line`, `${s.h}. ${s.bridge && !(s.pts || []).some(p => repeats(s.bridge, p.short || full(p.row))) ? s.bridge : ''}`); // a repeating line is not on the page
     for (const [k, ps] of [['point', s.pts], ['go deeper', s.more]]) for (const p of ps || []) { add(`${at}, ${k}`, p.short || full(p.row)); if (p.short) add(`${at}, ${k}, full wording`, full(p.row)); if (p.why) add(`${at}, ${k}, why`, p.why);
       if (p.learn) add(`${at}, ${k}, memory help`, words(p.learn)); if ((claims[p.row - 2] || {}).misconception) add(`${at}, ${k}, often got wrong`, claims[p.row - 2].misconception); }
     if (s.aid) add(`${at}, memory aid`, words(s.aid));

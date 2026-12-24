@@ -2,13 +2,13 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 69. Checked by at least one checker: 64. **Agreed by two: 42.**
-- Checklist items: 43. **With an agreed statement: 14.** Partly: 14. Written but not agreed: 7. Nothing found in the sources: 8.
+- Statements written: 69. Checked by at least one checker: 64. **Agreed by two: 43.**
+- Checklist items: 43. **With an agreed statement: 15.** Partly: 13. Written but not agreed: 7. Nothing found in the sources: 8.
 
 | Source | Statements | Agreed |
 |---|---|---|
 | nhs-pulmonary-embolism | 12 | 10 |
-| pmc9104204 | 13 | 9 |
+| pmc9104204 | 13 | 10 |
 | pmc9504600 | 17 | 14 |
 | pmc9964264 | 12 | 6 |
 | pmc6375098 | 10 | 3 |
@@ -45,7 +45,7 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | 25 | Prevention | Preventing clots in hospital and after surgery | partly | 60, 62 |
 | 26 | Special groups | Pregnancy and after birth | written, not agreed | 17 |
 | 27 | Special groups | Cancer-associated clots | partly | 16, 21, 22, 23 |
-| 28 | Outlook and complications | Death and how common PE is | partly | 28, 31, 32, 33, 46, 58, 59 |
+| 28 | Outlook and complications | Death and how common PE is | agreed | 28, 31, 32, 33, 46, 58, 59 |
 | 29 | Outlook and complications | Recurrence | nothing found |  |
 | 30 | Outlook and complications | Chronic thromboembolic pulmonary hypertension and long-term breathlessness | agreed | 56, 57 |
 | 31 | Confused with | Heart attack and other causes of chest pain: what tells them apart | nothing found |  |

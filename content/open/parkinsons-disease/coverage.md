@@ -2,7 +2,7 @@
 
 Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed only when two checkers that are not the writer both confirmed it against its quote.
 
-- Statements written: 34. Checked by at least one checker: 12. **Agreed by two: 11.**
+- Statements written: 34. Checked by at least one checker: 33. **Agreed by two: 26.**
 - Checklist items: 22. **With an agreed statement: 18.** Partly: 0. Written but not agreed: 1. Nothing found in the sources: 3.
 
 | Source | Statements | Agreed |
@@ -12,9 +12,9 @@ Made by `node tools/check-open.mjs`. Do not edit by hand. A statement is agreed 
 | nhs-parkinsons-disease-symptoms | 2 | 2 |
 | nhs-parkinsons-disease-diagnosis | 1 | 1 |
 | nhs-parkinsons-disease-treatment | 3 | 3 |
-| pmc7851275 | 10 | 0 |
-| pmc13680828 | 5 | 0 |
-| pmc10199882 | 6 | 0 |
+| pmc7851275 | 10 | 8 |
+| pmc13680828 | 5 | 2 |
+| pmc10199882 | 6 | 5 |
 | pmc11561004 | 1 | 0 |
 
 | # | Area | Item | State | Statement rows |

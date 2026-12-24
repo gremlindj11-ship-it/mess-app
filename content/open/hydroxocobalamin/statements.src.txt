@@ -3,14 +3,14 @@
 # Sources: nhs-hydroxocobalamin-questions, pmc8471716, nhs-b12-folate-treatment, nhs-b12-folate-causes, pmc12961199, pmc12767669.
 # Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
 1 | mechanism | always | core | nhs-hydroxocobalamin-questions | b2.s1+b3.s1 | Hydroxocobalamin | is | a man-made version of vitamin B12, which the body needs to make red blood cells.
-1p | mechanism | always | core | pmc8471716 | b9.s5 | Lack of vitamin B12 or folic acid | causes | megaloblastic anaemia through impaired DNA synthesis, because both are needed to make red blood cells.
+1p | mechanism | always | core | pmc8471716 | b9.s3+b9.s5 | Megaloblastic anaemia | indicates | altered DNA synthesis, commonly due to a deficiency of vitamin B12 or folic acid, both needed to make red blood cells.
 2 | indications | usually | core | nhs-b12-folate-treatment | b2 | Vitamin B12 deficiency anaemia | is usually treated with | injections of hydroxocobalamin.
 3 | indications | usually | core | nhs-b12-folate-treatment | b17 | Vitamin B12 deficiency that is not caused by diet | usually needs | injections of hydroxocobalamin for the rest of the person's life.
 16 | mechanism | always | core | nhs-b12-folate-causes | b7+b8 | In pernicious anaemia, vitamin B12 | cannot be absorbed because | the immune system attacks the stomach cells that make intrinsic factor.
 3p | indications | often | core | nhs-b12-folate-causes | b4 | Vitamin B12 deficiency in the UK | is most often caused by | pernicious anaemia.
 5 | management | usually | core | nhs-hydroxocobalamin-questions | b5.s1+b6 | Hydroxocobalamin | is given as | an injection, a few times a week at first and then less often as symptoms get better.
 5p | management | may | core | nhs-b12-folate-treatment | b6+b7 | Vitamin B12 deficiency caused by diet | may be treated with | daily vitamin B12 tablets or occasional injections of hydroxocobalamin.
-4 | indications | may | core | pmc12961199 | b5.s1-s2 | Hydroxocobalamin | is given intravenously for | suspected cyanide poisoning, for example from smoke inhalation in a fire.
+4 | indications | may | core | pmc12961199 | b4+b5.s1-s2 | Hydroxocobalamin | is given intravenously for | suspected cyanide poisoning, for example from smoke inhalation.
 17 | mechanism | always | core | pmc12961199 | b5.s2 | Hydroxocobalamin | binds | cyanide to form cyanocobalamin, which is passed in the urine.
 17p | mechanism | always | core | pmc12961199 | b5.s2 | Hydroxocobalamin, unlike older cyanide antidotes, | does not cause | methaemoglobinaemia, so the blood keeps its capacity to carry oxygen.
 6 | side effects | may | core | nhs-hydroxocobalamin-questions | b11+b12+b13+b14+b15+b16+b17 | Side effects of hydroxocobalamin | include | pain, swelling or itching at the injection site, nausea, diarrhoea, headaches, dizziness and hot flushes.

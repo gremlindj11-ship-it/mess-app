@@ -29,4 +29,29 @@ try {
     const o2 = execFileSync(process.execPath, ['tools/consensus.mjs', e], { encoding: 'utf8' });
     if (!/azure-mistral wrote it/.test(o2) || !/1 agreed/.test(o2)) { console.log('Error: an Azure-hosted writer\'s verdict was not set aside: ' + o2); process.exitCode = 1; }
     rmSync(e, { recursive: true, force: true }); }
+  // the self-run Qwen: counts as Qwen only in a folder tools/local-seat.json names, and Qwen's own reading of a row replaces it
+  { const { readFileSync: rd } = require('node:fs'), name = JSON.parse(rd('tools/local-seat.json', 'utf8')).folders[0], base = mkdtempSync(join(tmpdir(), 'mess-cons-')), { mkdirSync } = require('node:fs');
+    for (const [dir, want] of [[name, 'agreed agreed unresolved unresolved'], ['no-such-topic', 'unresolved agreed unresolved unresolved']]) { const e = join(base, dir); mkdirSync(e);
+      writeFileSync(join(e, 'claims.csv'), 'topic,subject\nA,one\nA,two\nA,three\nA,four\n'); writeFileSync(join(e, 'factcheck.gemini.csv'), H + '2' + ok + '3' + ok + '4' + ok + '5' + ok);
+      writeFileSync(join(e, 'factcheck.qwen.csv'), H + '3' + ok + '4,disputed,yes,yes,no,yes,yes,yes,yes,yes,x\n');
+      writeFileSync(join(e, 'factcheck.local-qwen.csv'), H + '2' + ok + '3,disputed,yes,yes,no,yes,yes,yes,yes,yes,x\n' + '4' + ok + (dir === name ? '5,disputed,yes,yes,no,yes,yes,yes,yes,yes,x\n' : '5' + ok));
+      execFileSync(process.execPath, ['tools/consensus.mjs', e], { encoding: 'utf8' }); const got = readFileSync(join(e, 'consensus.csv'), 'utf8').trim().split('\n').slice(1).map(l => l.split(',')[1]).join(' ');
+      if (got !== want) { console.log(`Error: self-run Qwen in ${dir}: ${got}, not ${want}`); process.exitCode = 1; } }
+    // a figure in the quote that the fact leaves out: its yes counts for nothing, the approved Qwen's does (Sofia, 24 Dec 2026)
+    { const e = join(base, name + '-x', name); mkdirSync(e, { recursive: true });
+      writeFileSync(join(e, 'claims.csv'), 'topic,subject,object,source_quote\n' + ['A,x,give it for weeks,Give it for at least 3 weeks.', 'A,x,give it for 3 weeks,Give it for at least three weeks.', 'A,x,give it,Give it.', 'A,x,give it for weeks,Give it for four to six weeks.', 'A,x,"1000 people","1,000 people."'].join('\n') + '\n');
+      writeFileSync(join(e, 'factcheck.gemini.csv'), H + [2, 3, 4, 5, 6].map(n => n + ok).join('')); writeFileSync(join(e, 'factcheck.local-qwen.csv'), H + [2, 3, 4, 5, 6].map(n => n + ok).join('')); writeFileSync(join(e, 'factcheck.qwen.csv'), H + '5' + ok);
+      const o = execFileSync(process.execPath, ['tools/consensus.mjs', e], { encoding: 'utf8' }), got = readFileSync(join(e, 'consensus.csv'), 'utf8').trim().split('\n').slice(1).map(l => l.split(',')[1]).join(' ');
+      if (got !== 'unresolved agreed agreed agreed agreed' || !/rows 2$/m.test(o)) { console.log(`Error: self-run Qwen and missing figures: ${got}\n${o}`); process.exitCode = 1; } }
+    // a row Qwen wrote, or rewrote, gets no vote from the self-run Qwen either
+    { const e = join(base, name + '-w', name); mkdirSync(e, { recursive: true }); writeFileSync(join(e, 'claims.csv'), 'topic,subject\nA,one\nA,two\n'); for (const f of ['gemini', 'local-qwen']) writeFileSync(join(e, `factcheck.${f}.csv`), H + '2' + ok + '3' + ok);
+      for (const [rec, want] of [['Writer: Qwen\n', 'unresolved unresolved'], ['Writer: Claude\nRows rewritten by qwen: 2\n', 'unresolved agreed']]) { writeFileSync(join(e, 'extraction-record.md'), rec); execFileSync(process.execPath, ['tools/consensus.mjs', e], { encoding: 'utf8' });
+        const got = readFileSync(join(e, 'consensus.csv'), 'utf8').trim().split('\n').slice(1).map(l => l.split(',')[1]).join(' '); if (got !== want) { console.log(`Error: self-run Qwen on rows Qwen wrote (${rec.trim()}): ${got}, not ${want}`); process.exitCode = 1; } } }
+    { const m = (c) => JSON.parse(execFileSync(process.execPath, ['--input-type=module', '-e', "import { missingFigures } from './tools/checkers.mjs'; console.log(JSON.stringify(missingFigures(JSON.parse(process.argv[1]))))", JSON.stringify(c)], { encoding: 'utf8' }));
+      for (const [object, source_quote, want] of [['give antibiotics', 'We recommend antibiotics (strong recommendation, 1C) (Table 2).', ''], ['blocks D2', 'It blocks dopamine D2 and 5-HT2A receptors, introduced in 1990.', ''], ['repeat the scan', 'Repeat the scan after one week.', '1'],
+        ['a low eGFR', 'eGFR below 30 mL/min/1.73 m 2 .', '30'], ['give it for weeks', 'Give it for 6–8 weeks (1B)', '6,8'], ['clear', 'This is one of the causes.', ''], ['a raised rate', 'more than 25 breaths per minute', '25'], ['give it', 'Give 2 g once.', '2'],
+        ['take it', 'Take one 5 mg tablet once a day.', 'daily,5'], ['take it daily', 'Take it once a day.', ''], ['take it', 'Infuse it over at least an hour.', '1'], ['weeks after', 'In the second or third week.', '2,3'], ['give antibiotics', 'Give them within the first hour.', '1'],
+        ['transfuse', 'Transfusions about once a month.', 'monthly'], ['rest', 'Rest for half an hour.', 'half'], ['rest', 'Rest for a fortnight.', '14'], ['take it', 'Take vitamin D 800 units.', '800'], ['take it', 'Give 2000 micrograms.', '2000'], ['check SpO2', 'Check SpO 2 and vitamin D 3 .', ''], ['daily life', 'It affects daily life; its half-life varies.', ''], ['the vaccine', 'Hepatitis B 3 doses', '3']])
+        if (m({ object, source_quote }).join() !== want) { console.log(`Error: missing figures in "${source_quote}": ${m({ object, source_quote })}, not ${want}`); process.exitCode = 1; } }
+    rmSync(base, { recursive: true, force: true }); }
 } finally { rmSync(d, { recursive: true, force: true }); }

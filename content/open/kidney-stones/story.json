@@ -1,20 +1,46 @@
 {
   "topic": "Kidney stones",
-  "shape": "presentation",
+  "shape": "mechanism",
   "writer": "claude",
   "from": "public sector information under the Open Government Licence v3.0",
-  "covers": "It covers what kidney stones are, why they form, symptoms, when to get help, treatment and why they come back.",
-  "not_covered": "The gaps list stone types, imaging choice, and when stones are too big to pass.",
-  "idea": "Kidney stones are hard lumps formed from a build-up of chemicals in urine; small ones may pass in urine without being noticed, and larger ones may require a hospital procedure or surgery to break them up or remove them.",
-  "idea_rows": [2, 3, 10, 11],
+  "covers": "It covers how stones form, why renal colic hurts, an infected obstructed kidney, when a stone is removed, and why stones come back.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "Kidney stones are hard lumps that form in the kidneys, usually from a build-up of chemicals found in urine. Blocked urine flow is what makes renal colic hurt.",
+  "idea_rows": [
+    2,
+    11,
+    20
+  ],
+  "predict": {
+    "q": "A stone is blocking the kidney and the patient has sepsis. Do you take the stone out straight away?",
+    "opts": [
+      "No, drain the kidney urgently and treat the stone after the sepsis has resolved",
+      "Yes, the stone is the cause, so it goes first",
+      "No, give painkillers and wait for it to pass"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Urgent decompression with a nephrostomy or ureteric stent is strongly recommended, and definitive stone treatment is delayed until the sepsis has resolved.",
+    "rows": [
+      22
+    ]
+  },
+  "explain": {
+    "q": "What happens first when an obstructing stone causes sepsis, and what waits?",
+    "check": [
+      "Urgent decompression comes first",
+      "A nephrostomy or a ureteric stent does this",
+      "Definitive stone treatment waits until the sepsis has resolved"
+    ],
+    "rows": [
+      22
+    ]
+  },
   "steps": [
     {
-      "h": "Hard lumps from urine chemicals",
+      "h": "Where do stones come from?",
       "section": "Pathophysiology",
       "pts": [
-        {
-          "row": 2
-        },
         {
           "row": 11
         },
@@ -22,21 +48,61 @@
           "row": 12
         },
         {
+          "row": 28
+        }
+      ]
+    },
+    {
+      "h": "Why does it hurt so much?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 20,
+          "short": "The pain of renal colic comes from blocked urine flow, which stretches the ureter wall and releases prostaglandins, so NSAIDs relieve it by blocking prostaglandin production."
+        },
+        {
+          "row": 4,
+          "short": "Kidney stone pain usually starts in the side of the abdomen or lower back. It may spread to the groin, testicles or area around the vaginal opening, and may go from severe to milder or no pain."
+        },
+        {
+          "row": 5
+        },
+        {
           "row": 3
         }
       ]
     },
     {
-      "h": "The pain",
-      "bridge": "Kidney stone pain usually starts in the side of the abdomen or lower back.",
-      "section": "Presentation",
+      "h": "Fever with a stone: what comes first?",
+      "section": "Management",
       "pts": [
         {
-          "row": 4,
-          "short": "The pain usually starts in the side or lower back, may spread to the groin, testicles or around the vaginal opening, and may come and go."
+          "row": 21
         },
         {
-          "row": 5
+          "row": 22,
+          "short": "In sepsis from an infected system obstructed by urinary stones, urgent decompression with a nephrostomy or ureteric stent is strongly recommended. Definitive stone treatment is delayed until the sepsis has resolved."
+        }
+      ]
+    },
+    {
+      "h": "When does a stone need removing?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Active removal by shock wave lithotripsy or ureteroscopy is warranted when a stone is unlikely to pass, causes obstruction or reduced kidney function, or pain continues despite adequate pain relief."
+        },
+        {
+          "row": 26
+        },
+        {
+          "row": 29
+        }
+      ],
+      "more": [
+        {
+          "row": 10
         },
         {
           "row": 6
@@ -44,23 +110,15 @@
       ]
     },
     {
-      "h": "Treatment",
-      "bridge": "Larger kidney stones may require a hospital procedure or surgery to break them up or remove them.",
+      "h": "Why do they come back?",
       "section": "Management",
       "pts": [
         {
-          "row": 10
-        }
-      ]
-    },
-    {
-      "h": "Coming back",
-      "bridge": "Stones can recur.",
-      "section": "Complications",
-      "pts": [
-        {
           "row": 13,
-          "short": "Stones can recur, especially with a high-protein, low-fibre diet, being inactive, frequent urine infections, a close relative with stones, or previous stones."
+          "short": "Kidney stones are more likely to keep recurring with a high-protein, low-fibre diet, inactivity or being bed-bound, frequent kidney or urine infections, a close relative who gets them, or previous stones."
+        },
+        {
+          "row": 31
         }
       ],
       "read_more": [
@@ -72,26 +130,39 @@
     }
   ],
   "remember": [
-    "Kidney stones form from a build-up of chemicals in urine; not drinking enough makes them more likely.",
-    "The pain starts in the side or lower back and may spread to the groin.",
-    "Larger stones may need a hospital procedure to break them up or remove them."
+    "In sepsis from an infected system obstructed by urinary stones, urgent decompression comes first and definitive stone treatment waits until the sepsis has resolved.",
+    "NSAIDs relieve renal colic by blocking prostaglandin production.",
+    "Percutaneous nephrolithotomy is the first-line procedure for most large kidney stones."
   ],
-  "remember_rows": [[2, 3, 10, 11], [4], [10]],
+  "remember_rows": [
+    [
+      22
+    ],
+    [
+      20
+    ],
+    [
+      26
+    ]
+  ],
   "moves": [
     {
-      "move": "illness script",
-      "step": 2
+      "move": "cause first",
+      "step": 1
     }
   ],
   "gaps": [
     {
-      "t": "Stone types"
+      "t": "Which scan to use, including in pregnancy"
     },
     {
-      "t": "Which scan is used"
+      "t": "The order of pain relief, and medicines that help a stone pass"
     },
     {
-      "t": "Home treatment and tests (not yet agreed)"
+      "t": "Stone types and what each looks like on imaging"
+    },
+    {
+      "t": "Other causes of sudden loin pain, such as a ruptured aortic aneurysm"
     }
   ]
 }

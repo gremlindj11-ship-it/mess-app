@@ -2,19 +2,19 @@
 # One line each: covers | step | how sure | level | source | where | subject | relation | object.
 # Sources: pmc8395812, nhs-sertraline-about, mhra-antidepressants-2026, pmc9402708, pmc6944154, mhra-ssri-postpartum.
 # Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
-1 | mechanism | always | core | pmc8395812 | b1.s4-s5 | Sertraline and other SSRIs | block | the reuptake of serotonin into the nerve ending, so there is more serotonin in the synapse.
+1 | mechanism | always | core | pmc8395812 | b1.s4-s5 | Sertraline and other SSRIs | block | presynaptic reuptake of serotonin at the serotonin transporter, so serotonin increases in the synapse.
 2 | indications | always | core | nhs-sertraline-about | b2+b3+b4+b5+b6+b7 | Sertraline | can be used to treat | depression, obsessive compulsive disorder, panic disorder, post-traumatic stress disorder and social anxiety disorder.
 13 | prognosis | usually | extension | pmc8395812 | b6.s4 | The full benefit of an SSRI | takes | weeks to appear, even though serotonin levels change at once.
 3 | side effects | often | core | nhs-sertraline-about | b28+b29+b30+b31+b32+b33+b34 | Common side effects of sertraline | include | nausea, vomiting, diarrhoea, headache, dry mouth, dizziness or drowsiness, and problems sleeping.
 3p | side effects | may | core | nhs-sertraline-about | b28+b35 | Sexual problems, such as low sex drive, | are | a common side effect of sertraline and may continue after it is stopped.
 4 | side effects | should | core | mhra-antidepressants-2026 | b2 | People starting an antidepressant or changing its dose | should be told | about the risk of suicidal thoughts, and to seek urgent help for new or worsening ones.
-5,16 | mechanism | may | core | pmc9402708 | b41.s1-s2 | SSRIs | may | make bleeding more likely because platelets can no longer take up serotonin.
+5,16 | mechanism | may | core | pmc9402708 | b41.s1-s2 | SSRIs | may | increase bleeding risk, thought to be because platelets cannot reuptake serotonin.
 9 | interactions | may | core | pmc9402708 | b44.s1 | Adding an SSRI to an NSAID | increases | the risk of upper gastrointestinal bleeding.
-5p,9p | management | consider | core | pmc9402708 | b43.s1 | If an SSRI and an NSAID must be taken together, | clinicians should consider | adding a proton pump inhibitor.
+5p,9p | management | consider | core | pmc9402708 | b43.s1 | If an SSRI and an NSAID must be taken together, | clinicians should consider | adding a proton pump inhibitor, especially with other risk factors (older age, male sex, NSAID use, past peptic ulcer).
 9p | interactions | may | core | nhs-sertraline-about | b71+b72+b73+b75 | Anticoagulants, such as warfarin and apixaban, and MAOIs | may not | mix well with sertraline.
 9p | interactions | do not | core | nhs-sertraline-about | b76 | St John's wort | should not be | used with sertraline.
 6,15 | side effects | may | core | pmc8395812 | b37.s1+b37.s3 | Of all antidepressants, SSRIs | carry | the highest risk of a low sodium level, mostly in older people and early in treatment.
-6p | mechanism | may | extension | pmc8395812 | b37.s2 | SSRIs | may lower sodium because | serotonin may increase antidiuretic hormone, although the mechanism is not certain.
+6p | mechanism | may | extension | pmc8395812 | b37.s1-s2 | SSRIs | may lower sodium because | serotonin may increase antidiuretic hormone (causing SIADH), although the mechanism is unknown; among antidepressants they carry the highest risk, especially early in treatment.
 7 | risk factors | usually | core | pmc6944154 | b20.s1+b20.s3 | Most severe cases of serotonin syndrome | occur when | two or more medicines that enhance serotonin interact.
 7p | clinical features | usually | core | pmc6944154 | b20.s1 | Serotonin syndrome | causes | a triad of altered mental state, neuromuscular irritability and autonomic instability.
 8 | management | should | core | pmc6944154 | b28.s2 | Management of serotonin syndrome | includes | stopping all serotonergic medicines, supportive care (stabilising vital signs and oxygen saturation, intravenous fluids and continuous cardiac monitoring) and sedation with a benzodiazepine, with a serotonin antagonist possibly added if these fail.
