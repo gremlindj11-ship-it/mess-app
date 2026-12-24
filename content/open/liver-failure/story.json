@@ -1,0 +1,230 @@
+{
+  "topic": "Liver failure",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers acute liver failure: definition, causes, encephalopathy, blood tests, early transfer, acetylcysteine, organ support, brain swelling and transplantation.",
+  "not_covered": "The gaps list exact cut-offs, transplant criteria, doses and care of chronic liver failure.",
+  "idea": "A liver that was fine fails suddenly. Two signs make the diagnosis: a confused brain and blood that won't clot normally.",
+  "idea_rows": [
+    2,
+    9
+  ],
+  "steps": [
+    {
+      "h": "Confused, with a failing liver",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 2,
+          "short": "A brain problem and poor clotting, in someone with no known liver disease."
+        },
+        {
+          "row": 9,
+          "short": "Encephalopathy is essential. It runs from less alert to deep coma, sometimes with a flap or brisk reflexes."
+        },
+        {
+          "row": 8,
+          "short": "Early on it can be vague: tired, sick, itchy, yellow, sore under the right ribs. Confusion may not be obvious, so look for it."
+        },
+        {
+          "row": 17,
+          "short": "Severe hepatitis can raise the INR too. Encephalopathy is what mainly separates them."
+        },
+        {
+          "row": 18,
+          "short": "If the liver was already diseased, it is acute-on-chronic, which is a different thing."
+        }
+      ]
+    },
+    {
+      "h": "What did it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "In the West, usually drugs, toxins and metabolic disease. Worldwide, viral hepatitis is a major cause."
+        },
+        {
+          "row": 11,
+          "short": "Paracetamol: very high enzymes with near-normal bilirubin, often racing to coma."
+        },
+        {
+          "row": 6,
+          "short": "Third trimester: HELLP or acute fatty liver. It needs immediate delivery."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "Other medicines can do it: isoniazid, nitrofurantoin, ketoconazole, valproate, phenytoin and NSAIDs."
+        },
+        {
+          "row": 3,
+          "short": "Paracetamol causes 65% of cases in the UK, and 46% in North America."
+        }
+      ]
+    },
+    {
+      "h": "What do you check?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Rule out other causes of confusion: low glucose, high carbon dioxide, seizures, stroke, encephalitis, sedatives."
+        },
+        {
+          "row": 10,
+          "short": "Low glucose is common in liver failure itself. So are low phosphate and high ammonia, bilirubin and creatinine."
+        },
+        {
+          "row": 12,
+          "short": "Falling enzymes may mean recovery, or that few liver cells are left."
+        },
+        {
+          "row": 13,
+          "short": "Ask about every medicine, herbal remedy and supplement in recent months."
+        },
+        {
+          "row": 15,
+          "short": "Doppler ultrasound: is a clot blocking the liver veins (Budd-Chiari), or was there cirrhosis all along?"
+        },
+        {
+          "row": 27,
+          "short": "Send blood, urine and sputum cultures on everyone at admission."
+        }
+      ]
+    },
+    {
+      "h": "What do you do first?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Refer to a transplant centre early. Results and scans should not delay it."
+        },
+        {
+          "row": 21,
+          "short": "Paracetamol: N-acetylcysteine improves the outcome."
+        },
+        {
+          "row": 23,
+          "short": "Most are dry. Give crystalloid, then noradrenaline if the pressure stays low."
+        },
+        {
+          "row": 24,
+          "short": "Avoid benzodiazepines and opioids. In deep encephalopathy, consider intubation."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "Transfer them even if a transplant looks unlikely. Intensive care cuts deaths from 80% to 30%."
+        },
+        {
+          "row": 22,
+          "short": "A high INR doesn't always mean bleeding. Only 5 to 10% bleed badly, so routine plasma isn't supported."
+        }
+      ]
+    },
+    {
+      "h": "What kills?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Ammonia makes brain cells swell, which is linked with cerebral oedema."
+        },
+        {
+          "row": 26,
+          "short": "The faster the onset, the more the brain swells. Oddly, the slowest type has the highest risk of death."
+        }
+      ],
+      "more": [
+        {
+          "row": 28,
+          "short": "About 70% get acute kidney injury. Continuous dialysis is gentler on the brain than stop-start."
+        }
+      ]
+    },
+    {
+      "h": "If it won't recover",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29,
+          "short": "A transplant saves lives. Irreversible brain injury is the only absolute reason not to."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Liver disease",
+          "url": "https://www.nhs.uk/conditions/liver-disease/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Encephalopathy is essential for the diagnosis.",
+    "Refer to the transplant centre early. Don't wait for tests.",
+    "Check the glucose: confusion isn't always the liver."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Exact cut-offs for INR and timing"
+    },
+    {
+      "t": "The criteria used to list someone for transplant"
+    },
+    {
+      "t": "Doses of acetylcysteine and other treatments"
+    },
+    {
+      "t": "Liver failure in long-standing cirrhosis"
+    }
+  ],
+  "predict": {
+    "q": "In acute liver failure, the liver enzymes have halved overnight. Good news?",
+    "opts": [
+      "Yes, falling enzymes mean recovery",
+      "Maybe, or the liver may be running out of cells",
+      "No, enzymes never fall in recovery"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "Falling enzymes may mean recovery. They may also mean there are few liver cells left to leak them.",
+    "rows": [
+      12
+    ]
+  },
+  "explain": {
+    "q": "Why can't you trust falling enzymes in acute liver failure?",
+    "check": [
+      "They may mean recovery",
+      "They may mean the liver has lost its cells",
+      "So look at the brain and the clotting too"
+    ],
+    "rows": [
+      2,
+      12
+    ]
+  },
+  "remember_rows": [
+    [
+      9
+    ],
+    [
+      19
+    ],
+    [
+      14
+    ]
+  ],
+  "trim": true
+}

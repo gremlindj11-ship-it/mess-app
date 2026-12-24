@@ -1,0 +1,222 @@
+{
+  "topic": "Metformin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how metformin lowers glucose, its uses, gut effects, vitamin B12 deficiency, lactic acidosis, cautions, interactions and monitoring.",
+  "not_covered": "The gaps list doses, kidney function cut-offs, contrast scans and its place beside newer diabetes medicines.",
+  "idea": "Metformin lowers glucose mainly by making the liver release less, and it rarely causes a hypo. The common trouble is in the gut and with vitamin B12.",
+  "idea_rows": [
+    3,
+    5,
+    7,
+    9
+  ],
+  "predict": {
+    "q": "Metformin has made someone's vitamin B12 low. They get on well with the tablets. What do you do about the metformin?",
+    "opts": [
+      "Stop metformin for good",
+      "Leave the B12 alone and carry on",
+      "Replace the B12 and carry on"
+    ],
+    "a": 2,
+    "step": 4,
+    "why": "Give corrective treatment and keep going with metformin, as long as it is tolerated and not contraindicated.",
+    "rows": [
+      13
+    ]
+  },
+  "explain": {
+    "q": "What do you do when metformin causes B12 deficiency, and who is most at risk?",
+    "check": [
+      "Replace the B12 and continue metformin if tolerated and not contraindicated",
+      "Higher dose, longer treatment and other risk factors make it more likely"
+    ],
+    "rows": [
+      13,
+      10
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It mainly stops the liver making new glucose, so less is released."
+        },
+        {
+          "row": 4,
+          "short": "It also improves insulin signalling, so muscle takes up more glucose."
+        },
+        {
+          "row": 5,
+          "short": "Hypos are rare. One proposed reason is that the liver can still make glucose from other substances."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Metformin is a biguanide that lowers the amount of sugar in the blood."
+        }
+      ]
+    },
+    {
+      "h": "When do you use it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Type 2 diabetes, gestational diabetes and polycystic ovary syndrome (now called PMOS), and with insulin in type 1."
+        },
+        {
+          "row": 8,
+          "short": "Take it with or after a meal, to spare the gut."
+        },
+        {
+          "row": 18,
+          "short": "It can be used in pregnancy and usually while breastfeeding, with medical advice."
+        }
+      ]
+    },
+    {
+      "h": "Who might it not suit?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 17,
+          "short": "People with kidney or liver problems, a severe infection, heart failure or heavy alcohol use."
+        },
+        {
+          "row": 16,
+          "short": "The kidneys clear almost all of it, so even a short dip in kidney function can push levels up."
+        },
+        {
+          "row": 19,
+          "short": "Diuretics, NSAIDs and some blood pressure medicines may not mix well with it."
+        },
+        {
+          "row": 20,
+          "short": "Alcohol should be limited, because it raises the risk of serious side effects."
+        }
+      ],
+      "bridge": "Metformin leaves through the kidneys, so the kidneys decide a lot of this."
+    },
+    {
+      "h": "What goes wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Nausea, vomiting, diarrhoea, tummy pain, a poor appetite and a change in taste are common."
+        },
+        {
+          "row": 9,
+          "short": "It can commonly lower vitamin B12."
+        },
+        {
+          "row": 10,
+          "short": "That is likelier with a higher dose, longer treatment or other risk factors."
+        },
+        {
+          "row": 15,
+          "short": "Lactic acidosis happens almost only when metformin is carried on through an acute illness, such as sepsis, vomiting or dehydration."
+        },
+        {
+          "row": 14,
+          "short": "It can show as vomiting, stomach pain, muscle cramps, trouble breathing and severe tiredness."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "In severe metformin-associated lactic acidosis, continuous renal replacement therapy is the treatment of choice."
+        }
+      ]
+    },
+    {
+      "h": "What do you keep an eye on?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Kidney function, checked regularly, and more often in older people or if the kidneys are poor."
+        },
+        {
+          "row": 11,
+          "short": "B12, if they have anaemia or neuropathy."
+        },
+        {
+          "row": 12,
+          "short": "Consider checking B12 from time to time in anyone with other risk factors."
+        },
+        {
+          "row": 13,
+          "short": "If it is low because of metformin, replace it and carry on, if tolerated and not contraindicated."
+        },
+        {
+          "row": 26,
+          "short": "If they get vomiting, diarrhoea or a fever, they need advice about the tablets, because they may get dehydrated."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "Kidney function should be checked at least once a year in people taking metformin."
+        },
+        {
+          "row": 24,
+          "short": "For people taking metformin, it is important to keep taking the medicine; if they stop, their blood sugar level may start to rise again."
+        },
+        {
+          "row": 25,
+          "short": "People may be more at risk of side effects if they take more than one medicine for lowering blood sugar levels, such as metformin and insulin."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Metformin",
+          "url": "https://www.nhs.uk/medicines/metformin/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "If metformin lowers B12, replace the B12 and carry on, if tolerated and not contraindicated.",
+    "Lactic acidosis happens almost only when metformin is carried on through an acute illness.",
+    "Metformin may not suit someone with kidney problems or a severe infection."
+  ],
+  "remember_rows": [
+    [
+      13
+    ],
+    [
+      15
+    ],
+    [
+      17
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Metformin doses and the kidney function cut-offs for changing them"
+    },
+    {
+      "t": "What to do around scans with iodinated contrast"
+    },
+    {
+      "t": "Where it sits beside newer diabetes medicines"
+    },
+    {
+      "t": "How long to pause it in acute illness"
+    }
+  ],
+  "trim": true
+}

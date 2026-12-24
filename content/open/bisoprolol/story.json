@@ -1,0 +1,165 @@
+{
+  "topic": "Bisoprolol",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how a selective beta blocker works, what bisoprolol treats, common and serious side effects, who should not have it, fasting, interactions and stopping.",
+  "not_covered": "The gaps list the pulse and blood pressure limits for withholding a dose, the antidote for overdose, and masked low blood sugar.",
+  "idea": "Bisoprolol prefers the beta receptors in the heart to the ones in the lungs. Prefers is not the same as ignores.",
+  "idea_rows": [
+    23,
+    13
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It blocks beta-1 receptors, so adrenaline can't act. The heart beats slower and less hard, and renin falls."
+        },
+        {
+          "row": 23,
+          "short": "It prefers beta-1 to beta-2, so bronchospasm is less likely than with a non-selective one."
+        }
+      ]
+    },
+    {
+      "h": "When is it used?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 5,
+          "short": "High blood pressure, angina, and heart failure alongside other medicines."
+        },
+        {
+          "row": 7,
+          "short": "Start low and go up after a week or more. Side effects are then less likely."
+        }
+      ]
+    },
+    {
+      "h": "Who needs care?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Asthma, COPD, heart block, poorly controlled heart failure or low blood pressure."
+        },
+        {
+          "row": 13,
+          "short": "Also diabetes, kidney disease and poor circulation in the legs."
+        },
+        {
+          "row": 16,
+          "short": "Fasting is not recommended, because it can affect blood sugar."
+        },
+        {
+          "row": 17,
+          "short": "Pregnancy: it can be used, and the benefit usually outweighs the risk."
+        },
+        {
+          "row": 19,
+          "short": "Look out for flecainide, clonidine, ibuprofen, amitriptyline, glaucoma medicines and decongestants."
+        }
+      ]
+    },
+    {
+      "h": "What do they notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Tiredness, headache, dizziness, cold hands and feet, feeling sick, and diarrhoea or constipation."
+        },
+        {
+          "row": 11,
+          "short": "Beta blockers are more strongly linked with a drop on standing than most blood pressure medicines."
+        }
+      ]
+    },
+    {
+      "h": "Stopping, or taking too much",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Do not stop it without talking to a doctor. The condition may get worse, so it comes down gradually."
+        },
+        {
+          "row": 21,
+          "short": "Too much can be dangerous. Get medical advice."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Bisoprolol",
+          "url": "https://www.nhs.uk/medicines/bisoprolol/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Asthma, heart block, low blood pressure: think twice.",
+    "Start low and go up slowly.",
+    "Fasting is not recommended. It can upset the blood sugar."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Pulse and blood pressure limits for withholding a dose"
+    },
+    {
+      "t": "The antidote for beta blocker overdose"
+    },
+    {
+      "t": "Whether bisoprolol hides the warning signs of low blood sugar"
+    }
+  ],
+  "predict": {
+    "q": "Someone with asthma needs a beta blocker. Bisoprolol is selective for the heart. Does that make it safe?",
+    "opts": [
+      "Yes, it has no effect on the lungs",
+      "No, it is as risky as any other",
+      "Safer, but not risk free"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "Selective beta blockers have a lower risk of bronchospasm than non-selective ones. Bisoprolol may still not be suitable in asthma.",
+    "rows": [
+      13,
+      23
+    ]
+  },
+  "explain": {
+    "q": "Is a selective beta blocker safe in asthma?",
+    "check": [
+      "It prefers beta-1 receptors",
+      "The risk of bronchospasm is lower",
+      "Bisoprolol may still not be suitable in asthma"
+    ],
+    "rows": [
+      13,
+      23
+    ]
+  },
+  "remember_rows": [
+    [
+      13,
+      14
+    ],
+    [
+      7
+    ],
+    [
+      16
+    ]
+  ],
+  "trim": true
+}

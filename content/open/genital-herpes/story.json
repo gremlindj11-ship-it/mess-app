@@ -1,0 +1,218 @@
+{
+  "topic": "Genital herpes",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how herpes simplex becomes latent, first and recurrent outbreaks, how it differs from syphilis, swab testing, antivirals, spread without symptoms, pregnancy and HIV.",
+  "not_covered": "The gaps list how soon antivirals must start, how many outbreaks lead to long-term treatment, and the weeks of pregnancy when antivirals are given.",
+  "idea": "The virus hides in a nerve. Treatment calms an outbreak, but the virus stays, so it can come back in the same place.",
+  "idea_rows": [
+    5,
+    6
+  ],
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Small blisters that burst into sore, open ulcers, with stinging on passing urine or unusual discharge."
+        },
+        {
+          "row": 10,
+          "short": "Tingling or burning often comes first."
+        },
+        {
+          "row": 9,
+          "short": "The first time is usually worse: more sores, fever, aches and tender groin glands."
+        },
+        {
+          "row": 11,
+          "short": "Later ones are milder, and tend to come less often."
+        }
+      ]
+    },
+    {
+      "h": "Why does it come back?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "It multiplies in the skin, climbs the nerve and goes quiet in the ganglion."
+        },
+        {
+          "row": 6,
+          "short": "So later blisters appear in the same area."
+        },
+        {
+          "row": 7,
+          "short": "Illness, stress, periods, friction, smoking, alcohol or weak immunity can wake it."
+        },
+        {
+          "row": 3,
+          "short": "Mostly type 2. Type 1 is catching up, but comes back less often."
+        }
+      ]
+    },
+    {
+      "h": "Prove it",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "PCR on a swab from blister fluid or the base of an ulcer is the gold standard."
+        },
+        {
+          "row": 15,
+          "short": "No blisters or sores, no swab. It can't show who passed it on, or when."
+        },
+        {
+          "row": 12,
+          "short": "Herpes hurts. A syphilis sore is typically single, firm and painless."
+        },
+        {
+          "row": 13,
+          "short": "Aphthous ulcers, Crohn's disease and drug eruptions can look similar."
+        },
+        {
+          "row": 21,
+          "short": "Offer counselling, and tests for HIV and other infections where appropriate."
+        }
+      ]
+    },
+    {
+      "h": "Treat it",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Outbreaks usually settle alone. An antiviral started at the first symptom may shorten one."
+        },
+        {
+          "row": 20,
+          "short": "Frequent outbreaks: suppressive antivirals."
+        },
+        {
+          "row": 5,
+          "short": "Antivirals such as aciclovir ease it, but do not clear the virus."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "First episode: start antivirals within 5 days, with a cream for the pain."
+        }
+      ]
+    },
+    {
+      "h": "Stop it spreading",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Avoid sex from the first tingle until the sores have healed."
+        },
+        {
+          "row": 24,
+          "short": "Condoms cut the risk, but only where they cover."
+        },
+        {
+          "row": 22,
+          "short": "It can still be passed on with no symptoms."
+        }
+      ]
+    },
+    {
+      "h": "Pregnancy and HIV",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 25,
+          "short": "A first infection in pregnancy, or an outbreak at birth, puts the baby at risk. Neonatal herpes can kill."
+        },
+        {
+          "row": 28,
+          "short": "With HIV it can be more serious. Refer to a specialist."
+        }
+      ],
+      "more": [
+        {
+          "row": 26,
+          "short": "The risk is highest if she catches it in the last 6 weeks."
+        },
+        {
+          "row": 27,
+          "short": "From week 32, antivirals can lower the chance of an outbreak at birth. A caesarean may be offered."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Genital herpes",
+          "url": "https://www.nhs.uk/conditions/genital-herpes/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Swab an open sore or blister for PCR.",
+    "Antivirals do not remove the virus.",
+    "A first infection in pregnancy puts the baby at risk."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How soon antivirals must start"
+    },
+    {
+      "t": "How many outbreaks lead to long-term treatment"
+    },
+    {
+      "t": "When antivirals are given in pregnancy"
+    }
+  ],
+  "predict": {
+    "q": "Someone in a long relationship gets genital herpes for the first time. Does the swab show who gave it to them?",
+    "opts": [
+      "Yes, if it is type 2",
+      "No, it can't show who, or when",
+      "Yes, if it is done early"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "The swab can't show how long they have had it or who passed it on. It can also be passed on by someone with no symptoms.",
+    "rows": [
+      15,
+      22
+    ]
+  },
+  "explain": {
+    "q": "What can a herpes swab not tell you?",
+    "check": [
+      "How long they have had it",
+      "Who passed it on",
+      "It can be passed on with no symptoms"
+    ],
+    "rows": [
+      15,
+      22
+    ]
+  },
+  "remember_rows": [
+    [
+      14
+    ],
+    [
+      5
+    ],
+    [
+      25
+    ]
+  ],
+  "trim": true
+}

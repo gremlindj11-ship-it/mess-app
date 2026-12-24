@@ -1,0 +1,213 @@
+{
+  "topic": "Disseminated intravascular coagulation",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the mechanism, causes, bleeding, organ failure, blood tests, scoring, treating the cause, blood products, heparin, tranexamic acid and thrombotic thrombocytopenic purpura.",
+  "not_covered": "The gaps list scoring points, transfusion triggers, the place of heparin in sepsis and long-term DIC in cancer.",
+  "idea": "Clotting runs out of control in small vessels everywhere. It uses up platelets and clotting factors, which leads to bleeding.",
+  "idea_rows": [
+    2,
+    4
+  ],
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Oozing that is hard to stop, from gums, skin, wounds and drip sites."
+        },
+        {
+          "row": 9,
+          "short": "Blue or dead fingers and toes, and failing organs: brain, heart, lungs, liver."
+        },
+        {
+          "row": 10,
+          "short": "The clotting is often less obvious than the bleeding."
+        }
+      ]
+    },
+    {
+      "h": "What sets it off?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Sepsis is the most common cause."
+        },
+        {
+          "row": 6,
+          "short": "Also trauma, cancer and complications of pregnancy."
+        },
+        {
+          "row": 3,
+          "short": "Thrombin spreads beyond the first injury, and fibrin clots form in small vessels. Organs begin to fail."
+        },
+        {
+          "row": 4,
+          "short": "Platelets and clotting factors get used up, so bleeding follows."
+        },
+        {
+          "row": 5,
+          "short": "The body's brakes on clotting fail too, and clots are not broken down well."
+        }
+      ]
+    },
+    {
+      "h": "Which blood pattern?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Low platelets, high fibrin degradation products and a long prothrombin time."
+        },
+        {
+          "row": 12,
+          "short": "Low fibrinogen can be part of it too."
+        },
+        {
+          "row": 13,
+          "short": "Use a validated score that combines several tests."
+        },
+        {
+          "row": 14,
+          "short": "Repeat the bloods. It can change."
+        }
+      ]
+    },
+    {
+      "h": "What do you do?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Treat the cause. That is the most important thing."
+        },
+        {
+          "row": 16,
+          "short": "Sepsis: find and treat the infection, and support the circulation and organs."
+        },
+        {
+          "row": 17,
+          "short": "Trauma: surgery may be needed to stop the bleeding."
+        },
+        {
+          "row": 18,
+          "short": "Low platelets with major bleeding: transfuse platelets. Not in thrombotic microangiopathy."
+        },
+        {
+          "row": 20,
+          "short": "Critically ill but not bleeding: preventive heparin."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "Mainly clotting: heparin. Hold back if bleeding, at high risk of it, or platelets are under 20."
+        }
+      ]
+    },
+    {
+      "h": "What else could it be?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 24,
+          "short": "In sepsis, TTP often gets called DIC at first. It needs plasma exchange early."
+        },
+        {
+          "row": 25,
+          "short": "TTP is proved by a very low level of one blood enzyme. DIC has no specific marker."
+        },
+        {
+          "row": 26,
+          "short": "Plasma exchange is not recommended for DIC."
+        },
+        {
+          "row": 29,
+          "short": "Immune thrombocytopenia lowers the platelets alone."
+        },
+        {
+          "row": 22,
+          "short": "Bleeding into the brain is a serious complication."
+        },
+        {
+          "row": 23,
+          "short": "Many people die, especially with sepsis, cancer or major trauma. Speed matters."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "Open review: Disseminated intravascular coagulation",
+          "url": "https://europepmc.org/article/PMC/PMC12143096"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Treat the cause. That matters most.",
+    "Low platelets, high fibrin degradation products, long PT.",
+    "Look-alike: TTP. It needs plasma exchange early."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Points and cut-offs in DIC scoring systems"
+    },
+    {
+      "t": "Platelet, plasma and fibrinogen transfusion triggers"
+    },
+    {
+      "t": "Whether heparin helps DIC in sepsis"
+    },
+    {
+      "t": "Chronic DIC in cancer"
+    }
+  ],
+  "predict": {
+    "q": "Someone with sepsis is oozing from every drip site, and their fingers are turning blue. Bleeding or clotting?",
+    "opts": [
+      "Only bleeding",
+      "Both at once",
+      "Only clotting"
+    ],
+    "a": 1,
+    "step": 0,
+    "why": "In DIC, clots form in small vessels all over the body. That uses up platelets and clotting factors, so the person bleeds too.",
+    "rows": [
+      2,
+      9
+    ]
+  },
+  "explain": {
+    "q": "How can someone clot and bleed at the same time?",
+    "check": [
+      "Clots form throughout the small vessels",
+      "That uses up platelets and clotting factors",
+      "So they bleed as well"
+    ],
+    "rows": [
+      2,
+      4
+    ]
+  },
+  "remember_rows": [
+    [
+      15
+    ],
+    [
+      11
+    ],
+    [
+      24
+    ]
+  ],
+  "trim": true
+}

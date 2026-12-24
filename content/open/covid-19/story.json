@@ -1,0 +1,200 @@
+{
+  "topic": "COVID-19",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how SARS-CoV-2 infects the lungs, symptoms and emergency signs, testing, early antivirals, oxygen and dexamethasone, tocilizumab, blood clots and long COVID.",
+  "not_covered": "The gaps list hospital anticoagulation, isolation times, vaccine dates and the choice of monoclonal antibody.",
+  "idea": "COVID-19 has two phases, and each needs different treatment: antivirals for the virus first, anti-inflammatory drugs for the inflammation later.",
+  "idea_rows": [
+    25
+  ],
+  "steps": [
+    {
+      "h": "Could it be COVID-19?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "It looks a lot like a cold or flu."
+        },
+        {
+          "row": 12,
+          "short": "People at highest risk should do a lateral flow test as soon as symptoms start. They may be able to have treatment."
+        },
+        {
+          "row": 11,
+          "short": "Sudden chest pain, or too breathless to finish a sentence at rest: call an ambulance or go to A&E."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "Fever, a new continuous cough, loss of smell or taste, breathlessness, aches, tiredness and an upset tummy."
+        },
+        {
+          "row": 7,
+          "short": "Highest risk: some cancers, sickle cell disease, kidney disease stage 4 or 5, or an organ transplant."
+        }
+      ]
+    },
+    {
+      "h": "What does the virus do?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It spreads in droplets when someone breathes, speaks, coughs or sneezes."
+        },
+        {
+          "row": 5,
+          "short": "In the lungs it damages the air sacs on both sides. They fill with fluid and inflammatory cells."
+        },
+        {
+          "row": 13,
+          "short": "Lymphocytes move into the tissues, so the blood count falls. A low count goes with worse disease."
+        }
+      ]
+    },
+    {
+      "h": "Early: aim at the virus",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "The early phase gets antivirals, the later one anti-inflammatory drugs."
+        },
+        {
+          "row": 14,
+          "short": "Most people need rest, fluids and simple medicines."
+        },
+        {
+          "row": 30,
+          "short": "Highest risk: nirmatrelvir with ritonavir, or molnupiravir."
+        },
+        {
+          "row": 17,
+          "short": "Check for interactions, above all with anti-rejection drugs, and also statins, antiarrhythmics and antipsychotics."
+        },
+        {
+          "row": 19,
+          "short": "If interactions rule it out, IV remdesivir is an option."
+        },
+        {
+          "row": 21,
+          "short": "Steroids don't help here. Without a need for oxygen, they were linked with more deaths."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "Ritonavir works by blocking the liver enzymes that break nirmatrelvir down."
+        }
+      ]
+    },
+    {
+      "h": "Later: aim at the inflammation",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "In hospital, breathing support is the priority."
+        },
+        {
+          "row": 20,
+          "short": "Low oxygen and needing oxygen: dexamethasone is strongly recommended."
+        },
+        {
+          "row": 24,
+          "short": "If it is severe, tocilizumab blocks the receptor for one of the main inflammatory signals."
+        }
+      ]
+    },
+    {
+      "h": "What can follow?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 29,
+          "short": "The vaccine helps protect people at increased risk of serious illness."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "Long COVID: over 12 weeks of tiredness, breathlessness, aches, and trouble with memory and concentration."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: COVID-19",
+          "url": "https://www.nhs.uk/conditions/covid-19/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Highest risk: test as soon as symptoms start.",
+    "Check for interactions before nirmatrelvir with ritonavir.",
+    "In hospital, breathing support comes first."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Anticoagulant dose in hospital"
+    },
+    {
+      "t": "How long to stay away from others"
+    },
+    {
+      "t": "Vaccine dates and who is eligible this season"
+    },
+    {
+      "t": "Which monoclonal antibody works against current variants"
+    }
+  ],
+  "predict": {
+    "q": "Someone at high risk has mild COVID-19 and normal oxygen. Would dexamethasone help?",
+    "opts": [
+      "Yes, the earlier the better",
+      "Yes, with antibiotics",
+      "No, the early phase needs an antiviral"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Early on, the virus is the target, so people at highest risk get antivirals. Steroids belong to the later, inflammatory phase.",
+    "rows": [
+      16,
+      25
+    ]
+  },
+  "explain": {
+    "q": "Why are antivirals and steroids used at different times in COVID-19?",
+    "check": [
+      "Early on, the virus drives it: antivirals",
+      "Later, inflammation drives it: anti-inflammatory treatment",
+      "Oral antivirals are for people at the highest risk"
+    ],
+    "rows": [
+      16,
+      25
+    ]
+  },
+  "remember_rows": [
+    [
+      12
+    ],
+    [
+      17
+    ],
+    [
+      22
+    ]
+  ],
+  "trim": true
+}

@@ -1,0 +1,225 @@
+{
+  "topic": "Hyperemesis gravidarum",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the hormones behind the sickness, how it differs from ordinary pregnancy sickness, diagnosis, who needs hospital, medicines, thiamine and heparin, and complications.",
+  "not_covered": "The gaps list the exact blood and urine tests, fluid choice, the signs of Wernicke's encephalopathy and safety of each medicine in early pregnancy.",
+  "idea": "The placenta makes a hormone (GDF15) that sets off the brain's vomiting centre. Being very sensitive to it is thought to be the main cause.",
+  "idea_rows": [
+    6
+  ],
+  "steps": [
+    {
+      "h": "Is it more than morning sickness?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Severe sickness from early in pregnancy, unable to eat or drink normally, and daily life on hold."
+        },
+        {
+          "row": 8,
+          "short": "Weight loss, thirst, dizziness and little, dark urine."
+        },
+        {
+          "row": 9,
+          "short": "Some make a lot of saliva."
+        },
+        {
+          "row": 27,
+          "short": "Depression and anxiety are more common, and it can leave post-traumatic stress."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "Ordinary sickness usually settles by 16 to 20 weeks. This may last until the birth."
+        }
+      ]
+    },
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 6,
+          "short": "The placenta makes a hormone that acts on the vomiting centre. Being very sensitive to it is thought to be the main cause."
+        },
+        {
+          "row": 7,
+          "short": "The pregnancy hormone hCG may also push the thyroid, so thyroid hormone is often high for a while."
+        },
+        {
+          "row": 4,
+          "short": "More likely in a first, twin or molar pregnancy, or if it runs in the family."
+        }
+      ]
+    },
+    {
+      "h": "How sure are you?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 12,
+          "short": "It is a clinical diagnosis."
+        },
+        {
+          "row": 11,
+          "short": "Other causes of vomiting need to be ruled out first."
+        },
+        {
+          "row": 13,
+          "short": "The PUQE score grades how bad it is, and that guides treatment."
+        }
+      ]
+    },
+    {
+      "h": "Home or hospital?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Not dehydrated: at home, with tablets for the sickness, fluids and support."
+        },
+        {
+          "row": 16,
+          "short": "Dry? IV fluids work, and some can have them as a day patient."
+        },
+        {
+          "row": 15,
+          "short": "Can't get it under control: admit."
+        },
+        {
+          "row": 17,
+          "short": "Correct the electrolytes."
+        },
+        {
+          "row": 25,
+          "short": "Low potassium can prolong the QT and cause dangerous rhythms."
+        },
+        {
+          "row": 22,
+          "short": "Home only once they can keep down food, drink and medicines."
+        }
+      ]
+    },
+    {
+      "h": "What else do they need?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Thiamine for everyone admitted, to prevent Wernicke's encephalopathy."
+        },
+        {
+          "row": 21,
+          "short": "Offer low-molecular-weight heparin. The clot risk is raised."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "First line: doxylamine with pyridoxine. Then metoclopramide or ondansetron. Steroids if nothing works."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Wernicke's encephalopathy gets missed, because its signs are vague."
+        },
+        {
+          "row": 28,
+          "short": "Treated well, it is unlikely to harm the baby. Weight loss raises the risk of a low birthweight."
+        },
+        {
+          "row": 29,
+          "short": "If they were admitted, early birth is more likely too."
+        },
+        {
+          "row": 5,
+          "short": "It is likely to come back in another pregnancy, so plan ahead."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "Correct a low sodium slowly: no more than 8 mmol/L a day, or the brain's myelin can be damaged."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Severe vomiting in pregnancy",
+          "url": "https://www.nhs.uk/pregnancy/related-conditions/complications/severe-vomiting/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Rule out other causes of vomiting first.",
+    "Admitted: give thiamine, and offer heparin.",
+    "Watch potassium and the ECG."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which blood and urine tests to send"
+    },
+    {
+      "t": "Which intravenous fluid to choose"
+    },
+    {
+      "t": "The signs of Wernicke's encephalopathy"
+    },
+    {
+      "t": "Safety of each medicine in early pregnancy"
+    }
+  ],
+  "predict": {
+    "q": "Someone is admitted after weeks of vomiting in pregnancy. Besides fluids and antiemetics, which vitamin?",
+    "opts": [
+      "Thiamine",
+      "Vitamin D",
+      "Vitamin A"
+    ],
+    "a": 0,
+    "step": 4,
+    "why": "Everyone admitted with prolonged vomiting should have thiamine, to prevent Wernicke's encephalopathy.",
+    "rows": [
+      20
+    ]
+  },
+  "explain": {
+    "q": "What two protections does someone admitted with hyperemesis need?",
+    "check": [
+      "Thiamine, against Wernicke's encephalopathy",
+      "Low-molecular-weight heparin, against clots"
+    ],
+    "rows": [
+      20,
+      21
+    ]
+  },
+  "remember_rows": [
+    [
+      11
+    ],
+    [
+      20,
+      21
+    ],
+    [
+      25
+    ]
+  ],
+  "trim": true
+}

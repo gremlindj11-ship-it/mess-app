@@ -1,0 +1,131 @@
+{
+ "about": "Which open models read which folders (folder:rows) in the local-check trial (.github/workflows/local-check.yml).",
+ "jobs": [
+  {
+   "name": "qwen3.6-35b-a3b-w1",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "epiglottitis:33,34,35,36,37,39,40,41,42,43,44 perthes-disease:32,33,34,35,36,37 ovarian-cancer:47,48,49 intussusception:42,43 cataracts:38 levetiracetam:26 varicose-veins:31",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-w2",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "hiatus-hernia:31,34,35,36,37,40,41,43,44,45,46 optic-neuritis:42,43,44,45,47,48 overdose:57,58,59 digoxin:30,31 deep-vein-thrombosis:46 joint-dislocation:32",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-w3",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "placental-abruption:36,37,38,39,40,41,44,45,46 mastoiditis:30,31,32,33,34,35 lung-abscess:32,33,34,35 transfusion-reactions:31,34,35 epistaxis:33 hypothermia:29",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-w4",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "ovarian-torsion:30,31,32,33,34,35,36,38 retinal-vein-occlusion:2,3,4,5,6,7,9 otitis-media:48,49,50,51 sumatriptan:29,30,31 furosemide:27 hepatitis:48",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-w5",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "pyloric-stenosis:43,45,46,47,48,49,51,52 hydronephrosis:5,7,9,10,11,12,13 peripheral-nerve-injury:30,32,33,34 placenta-praevia:30,31,32 glandular-fever:36 haemochromatosis:30",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-w6",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "siadh:44,45,46,47,48,49,50,51,53,54 neuroleptic-malignant-syndrome:30,31,32,34,35,36 schizophrenia:51,52,53,54 pancytopenia:33,34 upper-respiratory-tract-infection:41,42 salbutamol:29",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-w7",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "gord:44,45,46,47,48,50,51,53,54,55,57,58 labyrinthitis:32,35,36,37,38 delirium:71,73,74 otitis-externa:33,34 volvulus:29,30 rosacea:30",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-w8",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "delirium:46,47,48,49,50,51,52,53,54,55,56,58 neonatal-jaundice:32,33,38,39,40 depression:46,47,48 mirtazapine:27,28 warts:30,31 retinoblastoma:30",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-w9",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "appendicitis:42,43,44,45,46,47,48,51,53,56,57,58 postural-hypotension:31,32,33,34,35 sertraline:26,27,28,29 pneumonia:54,55 gonorrhoea:42 postnatal-depression:37",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-w10",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "clostridioides-difficile-infection:31,32,33,34,35,36,37,38,39,40,41,42 paraphimosis:35,36,37,38,39 sickle-cell-disease:35,37,38,40 periorbital-cellulitis:33,34 gord:59 polymyalgia-rheumatica:51",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-w11",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "superior-vena-cava-obstruction:30,31,32,33,34,35,37,39,42,44,45,46 chickenpox:4,5,7,8,10 migraine:52,53,54 labetalol:23,24 bladder-cancer:47 levodopa:26 typhoid:30",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-w12",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "serotonin-syndrome:30,31,32,33,34,35,36,37,38,39,40,41 insulin:25,26,27,28,29 mesalazine:25,26,27 lithium:27,28 bisoprolol:24 levothyroxine:29 tuberculosis:57",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-w13",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "hyperosmolar-state:55,56,57,58,60,61,62,63,64,65,66,68 kidney-stones:46,47,48,49,51 lamotrigine:26,27,28 macular-degeneration:37,38 atorvastatin:28 macrogol:24 tramadol:26",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-w14",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "delirium:59,60,61,62,63,64,65,66,67,68,69,70 myositis:29,30,31,33,34 gentamicin:27,28,29 methotrexate:31,32 amlodipine:22 mastitis:33 tonsillitis:40",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-w15",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "hyperosmolar-state:72,73,74,77,79,83,84 influenza:32,35,37,38,39,41,42 keratitis:30,31,32,33 paracetamol:22,23,24 toxoplasmosis:30,31 myasthenia-gravis:39 spinal-cord-compression:44",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-w16",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "cholangitis:44,48,50,51,52,53,56 raynauds-phenomenon:29,30,31,32,34,35,36 gastric-cancer:14,15,16,17 pericarditis:60,61,62 ticagrelor:25,26 obsessive-compulsive-disorder:39 soft-tissue-injury:30",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-w17",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "anaphylaxis:44,45,46,47,48,51,52 slipped-upper-femoral-epiphysis:30,31,32,33,34,35,36 testicular-torsion:45,46,47,48,49 allopurinol:29,30 systemic-sclerosis:33,34 phenoxymethylpenicillin:25 sinusitis:34",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-w18",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "impetigo:30,31,33,34,37,38,39,40 cardiac-arrest:57,58,59,60,61,62 subdural-haematoma:43,44,45,47,48 clostridioides-difficile-infection:43,45 propranolol:28,29 pleural-effusion:62 septic-arthritis:43",
+   "batch": "4"
+  }
+ ]
+}

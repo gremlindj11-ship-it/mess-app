@@ -1,0 +1,217 @@
+{
+  "topic": "Gentamicin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how gentamicin works, when it is used, kidney damage, hearing and balance damage, who is at risk, interactions and monitoring.",
+  "not_covered": "The gaps list doses, target levels, when to take blood levels, and use in pregnancy.",
+  "idea": "There is little room between a dose that works and one that harms. The damage lands on the kidney and the inner ear.",
+  "idea_rows": [
+    8
+  ],
+  "steps": [
+    {
+      "h": "When is it used?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Usually only in hospital, for very serious infections such as sepsis. It can also be ear or eye drops."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "Often alongside a beta-lactam. They work better together."
+        }
+      ]
+    },
+    {
+      "h": "How does it kill bacteria?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It binds the bacterial ribosome. The bacteria misread their own code and make faulty proteins."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "The higher the concentration, the more it kills."
+        }
+      ]
+    },
+    {
+      "h": "What does it do to the kidney?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 10,
+          "short": "It leaves unchanged through the kidney, so poor kidneys mean it stays."
+        },
+        {
+          "row": 13,
+          "short": "Then a vicious circle: the level climbs, and that harms the kidney more."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "About 30 to 40% get some kidney damage, typically a few days in. They still pass urine."
+        },
+        {
+          "row": 11,
+          "short": "About 5% of a dose collects in the kidney's tubule cells and lingers there."
+        }
+      ]
+    },
+    {
+      "h": "What does it do to the ear?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Mostly balance. Amikacin and neomycin go for hearing."
+        },
+        {
+          "row": 15,
+          "short": "It prefers the hair cells of the balance organs, and spares hearing more."
+        },
+        {
+          "row": 8,
+          "short": "Hearing can go too, and the loss can be permanent."
+        },
+        {
+          "row": 17,
+          "short": "It is permanent. Hair cells don't grow back."
+        }
+      ]
+    },
+    {
+      "h": "Who is most at risk?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Older people, newborns, poor kidney or liver function, high doses and long courses."
+        },
+        {
+          "row": 23,
+          "short": "People also on a loop diuretic or vancomycin."
+        },
+        {
+          "row": 20,
+          "short": "Some mitochondrial mutations raise the risk, even when blood levels look fine."
+        },
+        {
+          "row": 22,
+          "short": "So ask about a known mutation, or relatives who lost hearing with it."
+        },
+        {
+          "row": 21,
+          "short": "Consider testing, but urgent treatment should not be delayed for it."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "It can worsen myasthenia gravis."
+        }
+      ]
+    },
+    {
+      "h": "What do you monitor?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Regular blood levels, to stay below what harms the ear."
+        },
+        {
+          "row": 25,
+          "short": "Kidney function, hearing and bloods: before, during and after."
+        }
+      ],
+      "more": [
+        {
+          "row": 26,
+          "short": "Once-daily dosing: slightly better results, and less kidney damage."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Antibiotics",
+          "url": "https://www.nhs.uk/medicines/antibiotics/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Kidney and ear: check both.",
+    "Poor kidneys clear it slowly.",
+    "Family history of hearing loss with this drug? Ask first."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and target blood levels"
+    },
+    {
+      "t": "When to take the blood sample"
+    },
+    {
+      "t": "Use in pregnancy"
+    },
+    {
+      "t": "How to adjust the dose after a high level"
+    },
+    {
+      "t": "How to check balance, and what to do if someone gets dizzy"
+    }
+  ],
+  "predict": {
+    "q": "Someone on gentamicin also needs furosemide. Why does that worry you?",
+    "opts": [
+      "Furosemide stops gentamicin working",
+      "It doesn't, they are safe together",
+      "Together they are harder on the inner ear"
+    ],
+    "a": 2,
+    "step": 4,
+    "why": "Loop diuretics increase the ear damage that aminoglycosides can do. So does vancomycin.",
+    "rows": [
+      23
+    ]
+  },
+  "explain": {
+    "q": "Which drugs make gentamicin more harmful to the ear, and what do you monitor?",
+    "check": [
+      "Loop diuretics and vancomycin",
+      "Blood levels of gentamicin",
+      "Kidney function and hearing"
+    ],
+    "rows": [
+      23,
+      24,
+      25
+    ]
+  },
+  "remember_rows": [
+    [
+      25
+    ],
+    [
+      10
+    ],
+    [
+      22
+    ]
+  ],
+  "trim": true
+}

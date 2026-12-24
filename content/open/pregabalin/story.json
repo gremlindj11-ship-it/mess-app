@@ -1,0 +1,213 @@
+{
+  "topic": "Pregabalin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how pregabalin acts on nerves, its three uses, side effects including slow breathing, kidney disease, pregnancy, misuse and how to stop.",
+  "not_covered": "The gaps list doses and the driving rules for epilepsy.",
+  "idea": "Pregabalin helps nerve pain, anxiety and focal seizures. It is a sedative the kidneys clear, and it is hard to stop, so think before you start.",
+  "idea_rows": [
+    2,
+    6,
+    11,
+    21
+  ],
+  "predict": {
+    "q": "Someone on morphine is about to start pregabalin for nerve pain. What is the danger of having both?",
+    "opts": [
+      "Blood pressure can soar",
+      "Breathing can fail",
+      "The morphine stops working"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "Pregabalin with opioids or other central nervous system depressants has been associated with respiratory failure, coma and death.",
+    "rows": [
+      12
+    ]
+  },
+  "explain": {
+    "q": "What do you check before you prescribe pregabalin?",
+    "check": [
+      "Opioids and other sedatives",
+      "Kidney function, because the dose must come down",
+      "A history of drug misuse",
+      "How it will be stopped, because stopping suddenly may cause severe withdrawal"
+    ],
+    "rows": [
+      12,
+      11,
+      18,
+      21
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It binds calcium channels on nerve endings, so less transmitter is released."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "Substance P, glutamate and noradrenaline release all fall."
+        },
+        {
+          "row": 5,
+          "short": "Pregabalin has a higher affinity for the alpha-2-delta site than gabapentin, which explains why it is more potent in animal models."
+        }
+      ]
+    },
+    {
+      "h": "When do you use it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Nerve pain, generalised anxiety disorder, and as an add-on for focal seizures."
+        },
+        {
+          "row": 11,
+          "short": "In kidney impairment, reduce the dose."
+        },
+        {
+          "row": 18,
+          "short": "Ask about past drug misuse first, then watch for misuse and dependence."
+        },
+        {
+          "row": 19,
+          "short": "It is a controlled drug in the UK."
+        },
+        {
+          "row": 15,
+          "short": "Avoid it in pregnancy unless clearly necessary, with effective contraception during treatment."
+        },
+        {
+          "row": 16,
+          "short": "On it for epilepsy and planning a pregnancy, or may be pregnant? Refer urgently. Stopping suddenly can cause seizures."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "People with a past drug allergy or addiction, breathing problems, heart, liver or kidney disease, or who are pregnant or breastfeeding, should tell their doctor before taking pregabalin."
+        },
+        {
+          "row": 14,
+          "short": "Use in the first trimester may slightly increase the risk of major congenital malformations."
+        }
+      ]
+    },
+    {
+      "h": "What goes wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 12,
+          "short": "With opioids or other sedatives: respiratory failure, coma and death."
+        },
+        {
+          "row": 9,
+          "short": "Breathing can slow even without an opioid."
+        },
+        {
+          "row": 23,
+          "short": "Lung or nerve disease, poor kidneys, older age or other sedatives raise that risk, so consider changing the dose."
+        },
+        {
+          "row": 6,
+          "short": "Sleepiness, dizziness and headaches are the commonest, and usually mild."
+        },
+        {
+          "row": 7,
+          "short": "Swollen limbs, weight gain, blurred vision and memory problems too."
+        },
+        {
+          "row": 8,
+          "short": "Severe dizziness, passing out, hallucinations or thoughts of self-harm: a doctor or NHS 111 now."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "A change in pregabalin dose or dosing regimen should be considered for patients at higher risk of respiratory depression: those with lung or neurological disease or renal impairment, those older than 65, and those who take other central nervous system depressants, including opioids."
+        },
+        {
+          "row": 17,
+          "short": "In diabetes it can affect blood sugar control, so blood sugar is checked more often at first."
+        }
+      ]
+    },
+    {
+      "h": "How do you stop it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Bring the dose down gradually."
+        },
+        {
+          "row": 21,
+          "short": "Stopping suddenly may cause severe withdrawal: anxiety, poor sleep, nausea, pain and sweating."
+        },
+        {
+          "row": 20,
+          "short": "In epilepsy, it can cause seizures that will not stop."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Pregabalin",
+          "url": "https://www.nhs.uk/medicines/pregabalin/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Pregabalin with an opioid has been associated with respiratory failure, coma and death.",
+    "Reduce the dose in kidney impairment.",
+    "In epilepsy, stopping it suddenly can cause seizures that will not stop."
+  ],
+  "remember_rows": [
+    [
+      12
+    ],
+    [
+      11
+    ],
+    [
+      20
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "How far to lower the dose in kidney disease"
+    },
+    {
+      "t": "Driving rules in epilepsy"
+    },
+    {
+      "t": "What to do when someone on pregabalin needs an opioid as well, or cannot be woken"
+    },
+    {
+      "t": "Driving while drowsy, and alcohol"
+    },
+    {
+      "t": "Pregabalin in heart failure"
+    }
+  ],
+  "trim": true
+}

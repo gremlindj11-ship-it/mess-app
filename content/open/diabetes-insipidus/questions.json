@@ -1,0 +1,277 @@
+{
+ "topic": "Diabetes insipidus",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "di-sba-ward",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Never leave out desmopressin",
+   "stem": "A 34-year-old woman with AVP deficiency after pituitary surgery is admitted with pneumonia. She is drowsy and drinking little. Her desmopressin was not given last night because the ward stock had run out. She has passed 5 L of pale urine since then. Sodium is 151 mmol/L. Blood pressure is 118/70 mmHg.",
+   "task": "What is the most appropriate immediate action?",
+   "options": [
+    {
+     "t": "Give the missed dose and start hypotonic fluids",
+     "role": "key",
+     "rows": [
+      29,
+      20,
+      26
+     ]
+    },
+    {
+     "t": "Give an insulin infusion and check ketones",
+     "role": "do not",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "This is for diabetes mellitus, a different disease that also causes polyuria."
+    },
+    {
+     "t": "Start bendroflumethiazide and ibuprofen",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      20
+     ],
+     "why": "This may be used in AVP resistance; she has AVP deficiency."
+    },
+    {
+     "t": "Restrict fluids and recheck the sodium",
+     "role": "do not",
+     "rows": [
+      26,
+      22
+     ],
+     "why": "She is dehydrated with a high sodium and cannot drink enough."
+    },
+    {
+     "t": "Arrange a water deprivation test",
+     "role": "do not",
+     "rows": [
+      16,
+      26
+     ],
+     "why": "This diagnoses the condition; hers is known, and she is already dehydrated."
+    }
+   ],
+   "idea": "Withholding desmopressin has caused serious harm; hypernatraemic dehydration without hypovolaemic shock needs hypotonic intravenous fluids."
+  },
+  {
+   "id": "di-sba-lith",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Prove it, then tell the types apart",
+   "stem": "A 52-year-old woman with bipolar disorder passes large volumes of urine day and night. Fasting glucose, calcium and potassium are normal. After water deprivation her urine osmolality is 210 mOsm/kg. After desmopressin it is 220 mOsm/kg.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Long-term lithium treatment",
+     "role": "key",
+     "rows": [
+      8,
+      18
+     ]
+    },
+    {
+     "t": "A pituitary tumour",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      18
+     ],
+     "why": "This causes AVP deficiency, in which desmopressin would raise urine osmolality clearly."
+    },
+    {
+     "t": "Primary polydipsia",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Urine osmolality should rise with water deprivation alone."
+    },
+    {
+     "t": "Uncontrolled diabetes mellitus",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "This causes a solute diuresis, but her fasting glucose is normal."
+    },
+    {
+     "t": "A severe low potassium",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This can cause AVP resistance, but her potassium is normal."
+    }
+   ],
+   "idea": "No or minimal rise in urine osmolality after desmopressin means AVP resistance, and lithium is its most common acquired cause."
+  },
+  {
+   "id": "di-sba-polyd",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Prove it, then tell the types apart",
+   "stem": "A 25-year-old man drinks and passes 6 L a day. Glucose is normal and serum sodium is 133 mmol/L. During a water deprivation test his urine osmolality rises to 830 mOsm/kg.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Primary polydipsia",
+     "role": "key",
+     "rows": [
+      17,
+      14
+     ]
+    },
+    {
+     "t": "AVP deficiency",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      18
+     ],
+     "why": "The kidneys would stay unable to concentrate urine until desmopressin was given."
+    },
+    {
+     "t": "AVP resistance",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      16
+     ],
+     "why": "The kidneys would stay unable to concentrate urine, even with desmopressin."
+    },
+    {
+     "t": "Diabetes mellitus",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "This causes polyuria with a high glucose, and his is normal."
+    },
+    {
+     "t": "Nephropathy from hypercalcaemia",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      17
+     ],
+     "why": "A high calcium can cause AVP resistance, but he concentrates urine normally."
+    }
+   ],
+   "idea": "In a water deprivation test, urine osmolality should rise in primary polydipsia but stays low in diabetes insipidus."
+  },
+  {
+   "id": "di-sba-start",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the type",
+   "stem": "A 41-year-old man has severe thirst and passes 9 L of urine a day after a head injury. Water deprivation leaves his urine dilute, and an injected vasopressin analogue concentrates it. He drinks freely, but nocturia is wrecking his sleep.",
+   "task": "What is the most appropriate long-term treatment?",
+   "options": [
+    {
+     "t": "Desmopressin",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Bendroflumethiazide",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      20
+     ],
+     "why": "Thiazides reduce urine in AVP resistance; he has AVP deficiency."
+    },
+    {
+     "t": "Ibuprofen",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is added to a thiazide in more severe AVP resistance."
+    },
+    {
+     "t": "Extra water alone",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "This may be enough in mild disease, but his symptoms are severe."
+    },
+    {
+     "t": "A strict fluid limit",
+     "role": "do not",
+     "rows": [
+      22,
+      26
+     ],
+     "why": "Limiting water would risk dehydration and a high sodium."
+    }
+   ],
+   "idea": "Desmopressin is the main treatment for AVP deficiency (central diabetes insipidus)."
+  },
+  {
+   "id": "di-sba-hypo",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Never leave out desmopressin",
+   "stem": "A 38-year-old woman started desmopressin for AVP deficiency ten days ago. She still drinks 5 L of water a day out of habit. She now has a severe headache, nausea and confusion. Serum sodium is 119 mmol/L.",
+   "task": "What best explains her low sodium?",
+   "options": [
+    {
+     "t": "Retention of excess water",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Loss of sodium in dilute urine",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      28
+     ],
+     "why": "Her urine was dilute because water, not mainly sodium, was being lost; desmopressin has stopped this."
+    },
+    {
+     "t": "Failure of the kidney to respond to AVP",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      24
+     ],
+     "why": "In AVP resistance she would keep losing water, so sodium would tend to rise."
+    },
+    {
+     "t": "Too low a dose of desmopressin",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      26
+     ],
+     "why": "Too little treatment leads to water loss and a high sodium."
+    },
+    {
+     "t": "Water loss from drinking too little",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Inadequate intake causes a high sodium, not a low one."
+    }
+   ],
+   "idea": "After desmopressin, water drunk beyond need is no longer lost through the kidneys, which causes hyponatraemia."
+  }
+ ]
+}

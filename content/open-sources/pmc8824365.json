@@ -1,0 +1,2099 @@
+{
+ "id": "pmc8824365",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC8824365",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8824365/fullTextXML",
+ "doi": "10.1371/journal.pmed.1003905",
+ "title": "Ruling out pulmonary embolism across different healthcare settings: A systematic review and individual patient data meta-analysis",
+ "authors": "Geersing G, Takada T, Klok FA et al",
+ "journal": "PLoS Medicine",
+ "year": "2022",
+ "updated": "2022-01-25",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+ "credit": "Geersing G, Takada T, Klok FA et al. Ruling out pulmonary embolism across different healthcare settings: A systematic review and individual patient data meta-analysis. PLoS Medicine. 2022. https://doi.org/10.1371/journal.pmed.1003905. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-22",
+ "sha256": "1d3d740286b141ac2474aa0084da3b0cbb5fb7cdf4bdbe0b534183648993d2d1",
+ "sentences": 446,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "Background",
+   "kind": "p",
+   "s": [
+    "The challenging clinical dilemma of detecting pulmonary embolism (PE) in suspected patients is encountered in a variety of healthcare settings.",
+    "We hypothesized that the optimal diagnostic approach to detect these patients in terms of safety and efficiency depends on underlying PE prevalence, case mix, and physician experience, overall reflected by the type of setting where patients are initially assessed.",
+    "The objective of this study was to assess the capability of ruling out PE by available diagnostic strategies across all possible settings."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "Methods and findings",
+   "kind": "p",
+   "s": [
+    "We performed a literature search (MEDLINE) followed by an individual patient data (IPD) meta-analysis (MA; 23 studies), including patients from self-referral emergency care (n = 12,612), primary healthcare clinics (n = 3,174), referred secondary care (n = 17,052), and hospitalized or nursing home patients (n = 2,410).",
+    "Multilevel logistic regression was performed to evaluate diagnostic performance of the Wells and revised Geneva rules, both using fixed and adapted D-dimer thresholds to age or pretest probability (PTP), for the YEARS algorithm and for the Pulmonary Embolism Rule-out Criteria (PERC).",
+    "All strategies were tested separately in each healthcare setting.",
+    "Following studies done in this field, the primary diagnostic metrices estimated from the models were the “failure rate” of each strategy—i.e., the proportion of missed PE among patients categorized as “PE excluded” and “efficiency”—defined as the proportion of patients categorized as “PE excluded” among all patients.",
+    "In self-referral emergency care, the PERC algorithm excludes PE in 21% of suspected patients at a failure rate of 1.12% (95% confidence interval [CI] 0.74 to 1.70), whereas this increases to 6.01% (4.09 to 8.75) in referred patients to secondary care at an efficiency of 10%.",
+    "In patients from primary healthcare and those referred to secondary care, strategies adjusting D-dimer to PTP are the most efficient (range: 43% to 62%) at a failure rate ranging between 0.25% and 3.06%, with higher failure rates observed in patients referred to secondary care.",
+    "For this latter setting, strategies adjusting D-dimer to age are associated with a lower failure rate ranging between 0.65% and 0.81%, yet are also less efficient (range: 33% and 35%).",
+    "For all strategies, failure rates are highest in hospitalized or nursing home patients, ranging between 1.68% and 5.13%, at an efficiency ranging between 15% and 30%.",
+    "The main limitation of the primary analyses was that the diagnostic performance of each strategy was compared in different sets of studies since the availability of items used in each diagnostic strategy differed across included studies; however, sensitivity analyses suggested that the findings were robust."
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "Conclusions",
+   "kind": "p",
+   "s": [
+    "The capability of safely and efficiently ruling out PE of available diagnostic strategies differs for different healthcare settings.",
+    "The findings of this IPD MA help in determining the optimum diagnostic strategies for ruling out PE per healthcare setting, balancing the trade-off between failure rate and efficiency of each strategy."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Pulmonary embolism (PE) is one of the most difficult diagnoses in clinical medicine, encountered daily in a variety of healthcare settings .",
+    "Due to potentially fatal consequences of missing PE , physicians tend to perform diagnostic imaging tests even when PE is considered not the most likely diagnosis.",
+    "Some argue against this low threshold for diagnostic workup since such overtesting can lead to unnecessary radiation exposure, cost, and potential adverse events related to the use of contrast media .",
+    "At the same time, it has been argued that PE should be suspected more often to prevent potentially life-threatening delay in diagnosis ."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "To help physicians with this clinical dilemma, various diagnostic strategies for ruling out PE have been developed over time, all consisting of a set of clinical variables that are often combined with a blood test to detect clot degradation, i.e., D-dimer .",
+    "Given the differences in case mix and underlying prevalence of PE, it is likely that each diagnostic strategy has different merits across different healthcare settings .",
+    "Nevertheless, evidence on the performance of the currently available diagnostic strategies across different healthcare settings is limited, notably for settings like primary healthcare or inpatient care."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Hence, we performed a comprehensive systematic review followed by an individual patient data (IPD) meta-analysis (MA) to explore the performance of diagnostic strategies for PE across a variety of healthcare settings.",
+    "The secondary aim of this study was to investigate the relationship between PE prevalence and the diagnostic performance measures of each strategy."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "Methods",
+   "kind": "p",
+   "s": [
+    "Throughout this paper, we adhere to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses of Individual Participant Data (PRISMA-IPD) and Preferred Reporting Items for Systematic Reviews and Meta-Analyses of Diagnostic Test Accuracy (PRISMA-DTA) guidance on systematic reviews including IPD, where applicable .",
+    "The checklists are available in Tables A, B, and C in S1 Checklists.",
+    "Ethical approval including written informed consent was obtained in each original study, and analyses described in this paper on optimizing diagnostic strategies for suspected PE were aligned with the informed consent as provided by individual patients in each study.",
+    "Therefore, no additional ethical approval was required for this MA."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "Methods > Protocol registration",
+   "kind": "p",
+   "s": [
+    "This study was preregistered in the PROSPERO registration (see https://www.crd.york.ac.uk/prospero ID 89366), and the protocol has been published ."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "Methods > Diagnostic strategies under evaluation",
+   "kind": "p",
+   "s": [
+    "Based on a previous systematic review and discussion among experts, we a priori selected 11 existing diagnostic strategies under evaluation.",
+    "The overview of these index strategies is shown in Table A in S1 Text.",
+    "The 2 most commonly used clinical decision rules for pretest probability (PTP) assessment, the Wells and revised Geneva rules , are to be combined with D-dimer testing, with D-dimer interpretations either using a fixed cutoff (using either qualitative or quantitative D-dimer testing), adjusted to PTP, or adjusted to age .",
+    "The YEARS algorithm is a simplified version of the Wells rule with PTP-adjusted D-dimer .",
+    "The Pulmonary Embolism Rule-out Criteria (PERC) algorithm, which comprises 8 clinical items, was also evaluated .",
+    "This strategy differs from the other diagnostic strategies as it was originally developed for excluding PE in patients with a low clinical impression of PE.",
+    "Hereto, following earlier studies, the PERC algorithm was validated in combination with (i) a Wells rule of 4 points or less; or (ii) physician’s gestalt considering PE unlikely (“low gestalt”).",
+    "The PERC algorithm could only be evaluated for the settings “self-referral” emergency care and referred secondary care due to missing information on oxygen saturation in most of the studies in the other settings."
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "Methods > Study eligibility, identification, and selection",
+   "kind": "p",
+   "s": [
+    "The process of study selection for the IPD-MA was described in detail in the protocol .",
+    "In short, to retrieve eligible studies, MEDLINE was first searched from January 1, 1995 to August 25, 2016 (this was recently updated until November 1, 2021).",
+    "Studies were eligible if they (1) had a prospective or cross-sectional design and included patients with clinically suspected PE (in diagnostic research of venous thromboembolism [VTE], prospective cohort studies are common because VTE is often defined by clinical follow-up in patients whom a PTP of VTE is deemed unlikely); (2) assessed the variables to validate at least one of the diagnostic strategies under evaluation; (3) included a clear description of the source of patient enrolment or clinical healthcare setting; (4) objectively confirmed VTE diagnosis (i.e., PE or deep vein thrombosis) with an established reference test method (either imaging [computed tomography pulmonary angiography (CTPA), ventilation–perfusion lung scan, or digital subtraction angiography] or clinical follow-up of at least 1 month); and (5) included at least 50 patients with confirmed VTE.",
+    "Full-text screening was performed independently by 2 couples of authors (GJG and NK and FAK and NvE), and 40 potentially eligible papers were identified.",
+    "With all principal investigators from these 40 retrieved studies invited, the results of this literature search were discussed during a meeting at the International Society on Thrombosis and Haemostasis (ISTH) conference in Berlin in 2017.",
+    "The search results were complimented by asking those experts in the field of diagnosing VTE about whether they knew any additional datasets eligible for this IPD."
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "Methods > Risk of bias assessment across studies",
+   "kind": "p",
+   "s": [
+    "Three pairs of authors (GJG and TT, NvE and NK, and FAK and MAMS), who were not involved in the original studies, independently assessed each eligible study for potential sources of bias and applicability concerns using the QUADAS-2 tool .",
+    "Any disagreements were solved by discussion within each pair and subsequently between the pairs."
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "Methods > Healthcare settings",
+   "kind": "p",
+   "s": [
+    "We defined the following 4 categories of healthcare settings in which patients suspected of PE are typically encountered:"
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "Methods > Healthcare settings",
+   "kind": "p",
+   "s": [
+    "Self-referral emergency care: Patients typically present themselves without a referral by a general physician or specialist.",
+    "This setting is characterized by a (very) low PE prevalence (i.e., around 5%) among patients with clinically suspected PE and has relatively good access to additional imaging or laboratory workup.",
+    "Given that the studies performed in this setting emphasized on preselection of patients who need to undergo D-dimer testing, thus not explicitly to evaluate a clinical decision rule for patients with a clear suspicion of PE, we only validated the PERC algorithm in this setting."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "Methods > Healthcare settings",
+   "kind": "p",
+   "s": [
+    "Primary healthcare: Outpatient or community healthcare clinics where patients are investigated by a general practitioner, family doctor, or general internist who needs to decide on the need for further referral or diagnostic testing, with relatively restricted access to laboratory or imaging workup.",
+    "The PE prevalence is usually low to intermediate (i.e., between 5% and 15%)."
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "Methods > Healthcare settings",
+   "kind": "p",
+   "s": [
+    "Referred secondary care: In this setting, patients are referred (mostly by general practitioners, family doctors, or general internists) based upon a clear clinical suspicion of PE.",
+    "In this setting, the PE prevalence in suspected patients is intermediate to relatively high (i.e., between 15% and 25%)."
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "Methods > Healthcare settings",
+   "kind": "p",
+   "s": [
+    "Hospitalized or nursing home care: In this setting, patients are either hospitalized or in nursing homes, reflecting more severe and progressive illness with a high risk of PE.",
+    "PE prevalence in the suspected population is typically high (i.e., above 25%)."
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "Methods > Healthcare settings",
+   "kind": "p",
+   "s": [
+    "To categorize each study into 1 of the 4 settings, expert panel members (GJG, FAK, MAMS, NK, and NvE) independently grouped each study and discussed disagreements until they reached a consensus.",
+    "For studies that were performed in more than 1 setting (e.g., including both outpatients and inpatients), each patient was categorized based on the information provided by the principal investigators."
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "Methods > Data collection and harmonization",
+   "kind": "p",
+   "s": [
+    "Principal investigators of eligible studies were asked to provide their original, anonymized datasets.",
+    "These datasets were then harmonized by adjusting coding and definition of each variable using a template developed for this IPD-MA; see Table B in S1 Text."
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "Methods > Outcomes",
+   "kind": "p",
+   "s": [
+    "The primary outcomes were diagnostic indices, i.e., failure rate and efficiency of each diagnostic strategy across different healthcare settings.",
+    "Failure rate, which is a frequently applied measure for diagnostic safety in the VTE domain, was defined as the proportion of missed PE patients among those categorized as “PE excluded” by each diagnostic strategy.",
+    "Efficiency of a strategy was defined as the proportion of patients categorized by the strategy as “PE excluded” among all patients.",
+    "Additionally, we also estimated the traditional diagnostic indices, sensitivity and specificity."
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "Methods > Missing data",
+   "kind": "p",
+   "s": [
+    "Summary of missing data in each study is shown in Table C in S1 Text.",
+    "Within each study, missing values were imputed using multiple imputation techniques with chained equations with all available variables, except for variables missing in more than 80% of patients in the study .",
+    "The detail of imputation procedure is described in S1 Text."
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "Methods > Statistical analyses",
+   "kind": "p",
+   "s": [
+    "The statistical analysis plan is described in detail in S1 Text.",
+    "To evaluate the diagnostic performance of each strategy across different healthcare settings, we used multilevel logistic regression models .",
+    "In models for failure rate and efficiency, a random effect for the intercept was applied to account for clustering of observations within studies.",
+    "In models for sensitivity and specificity, we used univariate random effects modeling due to nonconvergence issues encountered in bivariate random effects modeling .",
+    "By using these models, the diagnostic performance measures were estimated with 95% confidence intervals (CIs).",
+    "In addition, between-study heterogeneity was assessed by calculating 95% prediction intervals (PIs), which indicates the performance that can be expected when the diagnostic strategy is applied in a new study .",
+    "Forest plots were drawn to visualize the failure rate and efficiency for the different strategies across different healthcare settings.",
+    "In addition, the range of failure rate and efficiency of each diagnostic strategy in included studies was visualized with I 2 ."
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "Methods > Statistical analyses",
+   "kind": "p",
+   "s": [
+    "Although our primary aim was to evaluate the performance of diagnostic strategies across different healthcare settings, the categorization of healthcare settings by the expert panel might still be arbitrary.",
+    "Therefore, we assessed the relationship between failure rate and efficiency with underlying PE prevalence in each study as well, as this was deemed one of the most important distinctive characteristics of different healthcare settings.",
+    "In accordance with a previous systematic review , log-transformed prevalence was added as a continuous covariable to the aforementioned multilevel logistic regression models.",
+    "The relationship between PE prevalence and failure rate or efficiency of each strategy was plotted to graphically illustrate the impact of PE prevalence on these outcomes."
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "Methods > Statistical analyses",
+   "kind": "p",
+   "s": [
+    "Finally, given that the availability of items used in each diagnostic strategy differed across included studies, the diagnostic performance of each strategy was estimated in different sets of studies.",
+    "This inherently makes comparisons of each strategy indirect, and, therefore, we performed additional sensitivity analyses including only studies in which all diagnostic strategies can be calculated.",
+    "Such an analysis yields a direct comparison among diagnostic strategies."
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "Methods > Statistical analyses",
+   "kind": "p",
+   "s": [
+    "All analyses were performed using R, version 3.6.3 (R foundation for Statistical Computing, www.R-project.org), particularly using the lme 4 package."
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "The systematic literature search identified 3,892 unique studies .",
+    "After applying the eligibility criteria and scrutinizing original data files and publications, a total of 23 studies were selected to be included in this IPD-MA for a total of 35,248 unique patients suspected of PE; see Fig A in S1 Figs. Risk of bias of included studies was generally scored as low; see Fig B in S1 Figs."
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "Results > Study and patient characteristics",
+   "kind": "p",
+   "s": [
+    "A summary of the included studies is shown in Table D in S1 Text.",
+    "Studies were published between 2000 and 2019.",
+    "A total of 5 studies were conducted in self-referral emergency care (N = 12,612; mean prevalence 7%), 4 in primary healthcare (N = 3,174; mean prevalence 9%), 14 in referred secondary care (N = 17,052; mean prevalence 20%), and 9 studies included patients hospitalized or in nursing home (N = 2,410; mean prevalence 24%).",
+    "Detailed patient characteristics in each healthcare setting are shown in Table 1."
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "Results > Study and patient characteristics",
+   "kind": "caption",
+   "s": [
+    "Table 1 Patient characteristics across different healthcare settings."
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "Results > Study and patient characteristics",
+   "kind": "row",
+   "s": [
+    "Self-referral emergency care | Primary healthcare | Referred secondary care | Hospitalized or nursing home care"
+   ]
+  },
+  {
+   "at": "b29",
+   "path": "Results > Study and patient characteristics",
+   "kind": "row",
+   "s": [
+    "Patients without PE | Patients with PE | Total | Patients without PE | Patients with PE | Total | Patients without PE | Patients with PE | Total | Patients without PE | Patients with PE | Total"
+   ]
+  },
+  {
+   "at": "b30",
+   "path": "Results > Study and patient characteristics",
+   "kind": "row",
+   "s": [
+    "Missing proportion a | N = 11,682 | N = 930 | N = 12,612 | N = 2,890 | N = 284 | N = 3,174 | N = 13,610 | N = 3,442 | N = 17,052 | N = 1,831 | N = 579 | N = 2,410"
+   ]
+  },
+  {
+   "at": "b31",
+   "path": "Results > Study and patient characteristics",
+   "kind": "row",
+   "s": [
+    "Age (years) | 0.0 | 46.0 (35.0, 59.0) | 55.0 (41.0, 69.0) | 47.0 (36.0, 60.0) | 50.4 (36.0, 63.2) | 56.1 (44.0, 70.7) | 51.0 (36.8, 64.0) | 56.0 (41.2, 70.0) | 64.1 (50.0, 76.0) | 57.4 (43.0, 71.7) | 58.5 (44.6, 71.0) | 63.6 (50.9, 74.2) | 60.0 (46.0, 72.1)"
+   ]
+  },
+  {
+   "at": "b32",
+   "path": "Results > Study and patient characteristics",
+   "kind": "row",
+   "s": [
+    "Female sex | 0.0 | 8,163 (69.9) | 541 (58.1) | 8,704 (69.0) | 1,973 (68.3) | 170 (59.9) | 2,143 (67.5) | 8,143 (59.8) | 1,781 (51.7) | 9,924 (58.2) | 1,121 (61.2) | 335 (57.9) | 1,456 (60.4)"
+   ]
+  },
+  {
+   "at": "b33",
+   "path": "Results > Study and patient characteristics",
+   "kind": "row",
+   "s": [
+    "Previous VTE | 0.0 | 1,127 (9.6) | 246 (26.5) | 1,373 (10.9) | 249 (8.6) | 63 (22.2) | 312 (9.8) | 1,657 (12.2) | 933 (27.1) | 2,590 (15.2) | 180 (9.8) | 113 (19.5) | 293 (12.2)"
+   ]
+  },
+  {
+   "at": "b34",
+   "path": "Results > Study and patient characteristics",
+   "kind": "row",
+   "s": [
+    "Heart rate >100 | 0.0 | 3,465 (29.7) | 393 (42.3) | 3,858 (30.6) | 787 (27.2) | 112 (39.4) | 899 (28.3) | 6,203 (24.5) | 1,380 (31.6) | 7,583 (25.6) | 554 (30.2) | 204 (35.3) | 758 (31.5)"
+   ]
+  },
+  {
+   "at": "b35",
+   "path": "Results > Study and patient characteristics",
+   "kind": "row",
+   "s": [
+    "Surgery or immobilization <4 weeks | 0.0 | 1,932 (16.5) | 252 (27.1) | 2,184 (17.3) | 264 (9.1) | 62 (21.8) | 326 (10.3) | 1,625 (11.9) | 774 (22.5) | 2,399 (14.1) | 640 (34.9) | 301 (52.0) | 941 (39.0)"
+   ]
+  },
+  {
+   "at": "b36",
+   "path": "Results > Study and patient characteristics",
+   "kind": "row",
+   "s": [
+    "Hemoptysis | 0.0 | 323 (2.8) | 44 (4.7) | 367 (2.9) | 116 (4.0) | 22 (7.7) | 138 (4.3) | 599 (4.4) | 228 (6.6) | 827 (4.8) | 73 (4.0) | 28 (4.9) | 101 (4.2)"
+   ]
+  },
+  {
+   "at": "b37",
+   "path": "Results > Study and patient characteristics",
+   "kind": "row",
+   "s": [
+    "Active cancer | 0.0 | 860 (7.4) | 153 (16.4) | 1,013 (8.0) | 219 (7.6) | 45 (15.8) | 264 (8.3) | 1,261 (9.3) | 488 (14.2) | 1,749 (10.3) | 297 (16.2) | 139 (24.1) | 436 (18.1)"
+   ]
+  },
+  {
+   "at": "b38",
+   "path": "Results > Study and patient characteristics",
+   "kind": "row",
+   "s": [
+    "Clinical signs of DVT | 0.0 | 820 (7.0) | 215 (23.1) | 1,035 (8.2) | 200 (6.9) | 79 (27.8) | 279 (8.8) | 668 (4.9) | 668 (19.4) | 1,336 (7.8) | 94 (5.1) | 90 (15.6) | 184 (7.6)"
+   ]
+  },
+  {
+   "at": "b39",
+   "path": "Results > Study and patient characteristics",
+   "kind": "row",
+   "s": [
+    "Alternative diagnosis less likely than PE | 7.0 | 2,339 (21.4) | 356 (47.8) | 2,695 (23.1) | 826 (28.6) | 180 (63.4) | 1,006 (31.7) | 5,787 (46.4) | 1,902 (62.4) | 7,689 (49.5) | 822 (44.9) | 438 (75.7) | 1,260 (52.3)"
+   ]
+  },
+  {
+   "at": "b40",
+   "path": "Results > Study and patient characteristics",
+   "kind": "row",
+   "s": [
+    "Quantitative D-dimer (ng/ml) | 15.0 | 328.0 (214.0, 710.0) | 2,234.0 (757.0, 4,000.0) | 350.0 (220.0, 826.0) | 440.0 (270.0, 940.0) | 3,260.0 (1,647.5, 4,000.0) | 490.0 (270.0, 1,160.0) | 606.0 (300.0, 1,128.0) | 2,750.0 (1,300.0, 5,000.0) | 800.0 (363.0, 1,738.9) | 1,000.0 (499.0, 2,300.0) | 3,195.0 (1,573.0, 5,800.0) | 1,352.0 (600.0, 3,110.0)"
+   ]
+  },
+  {
+   "at": "b41",
+   "path": "Results > Study and patient characteristics",
+   "kind": "note",
+   "s": [
+    "Values are median (interquartile range) for continuous variables and numbers (percentages) for categorical variables.",
+    "Missing proportion after imputation within each study.",
+    "DVT, deep vein thrombosis; N, number of patients; PE, pulmonary embolism; VTE, venous thromboembolism."
+   ]
+  },
+  {
+   "at": "b42",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "p",
+   "s": [
+    "Fig 1 shows the failure rate and efficiency of the diagnostic strategies across healthcare settings.",
+    "The range of failure rate and efficiency in the included studies are shown with I 2 in Fig C in S1 Figs. Sensitivity and specificity of the 11 diagnostic strategies across healthcare settings are shown in Table 2.",
+    "All strategies had a sensitivity higher than 90% in all settings (range: 93.3% to 99.6%), while specificity decreased in healthcare settings with higher PE prevalence (range: 7.9% to 67.4%)."
+   ]
+  },
+  {
+   "at": "b43",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "caption",
+   "s": [
+    "Fig 1 Forest plot of failure rate and efficiency of the diagnostic strategies across healthcare settings.",
+    "CI, confidence interval; (C)PTP, (clinical) pretest probability; DD, D-dimer; N, number of patients; PERC, Pulmonary Embolism Rule-out Criteria; PI, prediction interval; PTP, pretest probability."
+   ]
+  },
+  {
+   "at": "b44",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "caption",
+   "s": [
+    "Table 2 Sensitivity and specificity of diagnostic strategies across healthcare settings."
+   ]
+  },
+  {
+   "at": "b45",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Diagnostic strategy | N | Sensitivity [95% CI], [95% PI] | Specificity [95% CI], [95% PI]"
+   ]
+  },
+  {
+   "at": "b46",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Self-referral emergency care"
+   ]
+  },
+  {
+   "at": "b47",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "PERC + Wells ≤4 | 11,664 | 95.69 [93.93, 96.95], [93.40, 97.20] | 22.23 [16.36, 29.41], [9.22, 44.27]"
+   ]
+  },
+  {
+   "at": "b48",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "PERC + low gestalt estimate | 11,664 | 96.94 [95.41, 97.97], [94.93, 98.17] | 14.30 [6.34, 28.19], [1.15, 64.07]"
+   ]
+  },
+  {
+   "at": "b49",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Primary healthcare"
+   ]
+  },
+  {
+   "at": "b50",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Wells + qualitative/fixed cutoff DD | 3,174 | 96.39 [85.97, 99.29], [56.48, 99.92] | 49.40 [42.32, 56.50], [29.60, 69.39]"
+   ]
+  },
+  {
+   "at": "b51",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Wells + fixed cutoff DD | 2,181 | 99.26 [93.93, 99.91], [91.11, 99.94] | 40.66 [27.61, 55.13], [18.96, 66.61]"
+   ]
+  },
+  {
+   "at": "b52",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Wells + age-adjusted DD | 2,181 | 96.84 [89.67, 99.10], [83.64, 99.48] | 47.40 [32.29, 62.99], [24.01, 71.96]"
+   ]
+  },
+  {
+   "at": "b53",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Wells + PTP-adjusted DD | 2,181 | 97.11 [92.16, 98.97], [90.81, 99.14] | 67.40 [55.01, 77.79], [46.12, 83.38]"
+   ]
+  },
+  {
+   "at": "b54",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "YEARS algorithm | 2,181 | 98.20 [92.11, 99.61], [89.47, 99.72] | 60.55 [48.43, 71.52], [39.90, 78.06]"
+   ]
+  },
+  {
+   "at": "b55",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Referred secondary care"
+   ]
+  },
+  {
+   "at": "b56",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "PERC + Wells ≤4 | 6,736 | 97.56 [96.61, 98.25], [96.33, 98.39] | 12.00 [8.52, 16.62], [4.59, 27.65]"
+   ]
+  },
+  {
+   "at": "b57",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "PERC + low gestalt estimate | 6,736 | 98.63 [97.86, 99.12], [97.62, 99.21] | 7.85 [3.15, 17.55], [0.54, 49.44]"
+   ]
+  },
+  {
+   "at": "b58",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Wells + qualitative/fixed cutoff DD | 15,531 | 98.38 [95.87, 99.41], [75.51, 99.95] | 36.89 [32.53, 41.47], [20.57, 56.78]"
+   ]
+  },
+  {
+   "at": "b59",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Wells + fixed cutoff DD | 15,114 | 99.59 [99.10, 99.82], [98.54, 99.89] | 35.21 [30.19, 40.57], [18.21, 56.84]"
+   ]
+  },
+  {
+   "at": "b60",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Wells + age-adjusted DD | 15,114 | 98.93 [98.15, 99.39], [96.21, 99.71] | 41.58 [36.42, 46.93], [24.05, 61.47]"
+   ]
+  },
+  {
+   "at": "b61",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Wells + PTP-adjusted DD | 15,114 | 93.25 [91.91, 94.38], [90.02, 95.48] | 60.80 [56.24, 65.19], [43.69, 75.66]"
+   ]
+  },
+  {
+   "at": "b62",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Geneva + qualitative/fixed cutoff DD | 13,245 | 97.75 [93.86, 99.27], [64.77, 99.96] | 39.25 [34.57, 44.14], [22.96, 58.28]"
+   ]
+  },
+  {
+   "at": "b63",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Geneva + fixed cutoff DD | 12,828 | 99.53 [98.88, 99.80], [97.39, 99.92] | 37.23 [34.00, 40.57], [26.44, 49.45]"
+   ]
+  },
+  {
+   "at": "b64",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Geneva + age-adjusted DD | 12,828 | 98.51 [97.37, 99.16], [93.48, 99.68] | 45.27 [42.63, 47.95], [36.72, 54.11]"
+   ]
+  },
+  {
+   "at": "b65",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Geneva + PTP-adjusted DD | 12,828 | 94.18 [92.70, 95.38], [89.64, 96.81] | 54.49 [50.82, 58.12], [41.42, 66.98]"
+   ]
+  },
+  {
+   "at": "b66",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "YEARS algorithm | 15,114 | 96.15 [94.87, 97.12], [91.82, 98.24] | 54.39 [49.87, 58.85], [37.97, 69.93]"
+   ]
+  },
+  {
+   "at": "b67",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Hospitalized or nursing home care"
+   ]
+  },
+  {
+   "at": "b68",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Wells + qualitative/fixed cutoff DD | 2,410 | 99.04 [96.61, 99.75], [80.90, 99.98] | 20.06 [16.79, 23.78], [9.87, 36.34]"
+   ]
+  },
+  {
+   "at": "b69",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Wells + fixed cutoff DD | 1,748 | 99.18 [95.95, 99.84], [94.04, 99.89] | 19.82 [15.94, 24.36], [9.02, 37.87]"
+   ]
+  },
+  {
+   "at": "b70",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Wells + age-adjusted DD | 1,748 | 99.07 [97.06, 99.71], [94.98, 99.83] | 26.06 [21.49, 31.19], [13.34, 44.47]"
+   ]
+  },
+  {
+   "at": "b71",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Wells + PTP-adjusted DD | 1,748 | 95.64 [92.85, 97.38], [91.68, 97.77] | 39.50 [34.27, 44.98], [24.33, 56.96]"
+   ]
+  },
+  {
+   "at": "b72",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Geneva + qualitative/fixed cutoff DD | 1,242 | 98.54 [95.00, 99.63], [70.64, 99.98] | 25.82 [21.26, 30.97], [13.55, 43.45]"
+   ]
+  },
+  {
+   "at": "b73",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Geneva + fixed cutoff DD | 1,142 | 98.58 [93.10, 99.73], [87.20, 99.86] | 24.47 [20.65, 28.74], [15.92, 35.64]"
+   ]
+  },
+  {
+   "at": "b74",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Geneva + age-adjusted DD | 1,142 | 97.18 [92.40, 99.00], [85.07, 99.54] | 32.48 [28.25, 37.02], [24.32, 41.86]"
+   ]
+  },
+  {
+   "at": "b75",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "Geneva + PTP-adjusted DD | 1,142 | 95.73 [92.06, 97.75], [89.78, 98.29] | 37.29 [32.48, 42.36], [25.44, 50.87]"
+   ]
+  },
+  {
+   "at": "b76",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "row",
+   "s": [
+    "YEARS algorithm | 1,748 | 96.94 [94.31, 98.37], [91.93, 98.88] | 35.83 [30.90, 41.08], [21.98, 52.48]"
+   ]
+  },
+  {
+   "at": "b77",
+   "path": "Results > Accuracy of different diagnostic strategies across healthcare settings",
+   "kind": "note",
+   "s": [
+    "CI, confidence interval; DD, D-dimer; N, number of patients; PERC, Pulmonary Embolism Rule-out Criteria; PI, prediction interval; PTP, pretest probability."
+   ]
+  },
+  {
+   "at": "b78",
+   "path": "Results > Self-referral emergency care",
+   "kind": "p",
+   "s": [
+    "The PERC algorithm was evaluated in combination with a Wells rule ≤4 points or “low gestalt.” Failure rate was 1.12% (95% CI 0.74 to 1.70) for the PERC algorithm combined with a Wells rule ≤4 points and 0.90% (95% CI 0.54 to 1.48) for that with “low gestalt.” Efficiency was higher for the PERC algorithm combined with a Wells rule ≤4 points (21%) than when that with “low gestalt” (13%)."
+   ]
+  },
+  {
+   "at": "b79",
+   "path": "Results > Primary healthcare",
+   "kind": "p",
+   "s": [
+    "The failure rate ranged from 0.13% (95% CI 0.03 to 0.62) for the Wells rule with a fixed D-dimer cutoff to 0.69% (95% CI 0.31 to 1.52) for the Wells rule with a qualitative or fixed D-dimer cutoff, while efficiency ranged from 38% (95% CI 25 to 52) for the Wells rule with a fixed D-dimer cutoff to 62% (95% CI 48 to 74) for the Wells rule with PTP-adjusted D-dimer."
+   ]
+  },
+  {
+   "at": "b80",
+   "path": "Results > Referred secondary care",
+   "kind": "p",
+   "s": [
+    "In general, strategies with PTP-adjusted D-dimer (i.e., YEARS and Wells or revised Geneva rule combined with PTP-adjusted D-dimer) showed a higher failure rate than the others without overlapping in their 95% CIs: Failure rate was 2.10% (95% CI 1.59 to 2.75) for YEARS, 3.06% (95% CI 2.47 to 3.78) for the Wells rule with PTP-adjusted D-dimer, and 2.95% (95% 2.34 to 3.71) for the revised Geneva rule with PTP-adjusted D-dimer, respectively.",
+    "Among the others, the failure rate ranged from 0.32% (95% CI 0.17 to 0.60) to 1.17% (95% CI 0.79 to 1.74).",
+    "Efficiency of the strategies using PTP-adjusted D-dimer was higher than the others without overlapping in their 95% CIs."
+   ]
+  },
+  {
+   "at": "b81",
+   "path": "Results > Referred secondary care",
+   "kind": "p",
+   "s": [
+    "Evaluation of the PERC algorithm in combination with a Wells rule of ≤4 points yielded a failure rate of 6.01% (95% CI 4.09 to 8.75) with a corresponding efficiency of 10% (95% CI 7 to 14)."
+   ]
+  },
+  {
+   "at": "b82",
+   "path": "Results > Hospitalized or nursing home care",
+   "kind": "p",
+   "s": [
+    "The failure rate ranged from 1.68% (95% CI 0.65 to 4.25) for the Wells rule with age-adjusted D-dimer to 5.13% (95% CI 2.57 to 9.93) for the revised Geneva rule with a qualitative or fixed D-dimer cutoff, while efficiency ranged from 15% (95% CI 12 to 19) for the Wells rule with a fixed D-dimer cutoff to 30% (95% CI 25 to 35) for the Wells rule with PTP-adjusted D-dimer.",
+    "The failure rate of all strategies showed wide overlapping 95% CIs."
+   ]
+  },
+  {
+   "at": "b83",
+   "path": "Results > Association between PE prevalence and failure rate/efficiency of diagnostic strategies under evaluation",
+   "kind": "p",
+   "s": [
+    "The relationship between PE prevalence and failure rate or efficiency is visualized in Figs 2 and 3, respectively.",
+    "In general, as PE prevalence increased, both failure rate and efficiency became poorer (i.e., higher failure rate and lower efficiency)."
+   ]
+  },
+  {
+   "at": "b84",
+   "path": "Results > Association between PE prevalence and failure rate/efficiency of diagnostic strategies under evaluation",
+   "kind": "caption",
+   "s": [
+    "Fig 2 The relationship between the prevalence of PE and failure rate of each diagnostic strategy.",
+    "Gray shaded area shows 95% CI, and light gray shaded area shows 95% PI.",
+    "CI, confidence interval; (C)PTP, (clinical) pretest probability; DD, D-dimer; PE, pulmonary embolism; PERC, Pulmonary Embolism Rule-out Criteria; PI, prediction interval; PTP, pretest probability."
+   ]
+  },
+  {
+   "at": "b85",
+   "path": "Results > Association between PE prevalence and failure rate/efficiency of diagnostic strategies under evaluation",
+   "kind": "caption",
+   "s": [
+    "Fig 3 The relationship between the prevalence of PE and efficiency of each diagnostic strategy.",
+    "Gray shaded area shows 95% CI, and light gray shaded area shows 95% PI.",
+    "CI, confidence interval; (C)PTP, (clinical) pretest probability; DD, D-dimer; PE, pulmonary embolism; PERC, Pulmonary Embolism Rule-out Criteria; PI, prediction interval; PTP, pretest probability."
+   ]
+  },
+  {
+   "at": "b86",
+   "path": "Results > Sensitivity analyses allowing direct comparisons",
+   "kind": "p",
+   "s": [
+    "Two sensitivity analyses were performed for direct comparisons.",
+    "First, we included only patients in whom all diagnostic strategies can be calculated.",
+    "Due to the lack of studies allowing for such a direct comparison of all strategies, we could include only referred secondary care patients in this sensitivity analysis (N = 6,736).",
+    "Second, as the PERC algorithm is different from the other strategies as it is used in only patients with a very low PTP, we have also included patients in whom all diagnostic strategies except the PERC algorithm can be calculated (including N = 11,307 in the referred secondary care and N = 1,142 in hospitalized or nursing home care).",
+    "In both types of sensitivity analyses, we found very similar inferences which supported the robustness of the primary analyses; see Figs D and E in S1 Figs."
+   ]
+  },
+  {
+   "at": "b87",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "In this large, comprehensive international study including over 35,000 patients suspected of PE in various healthcare settings, we validated the performance of diagnostic strategies for suspected PE.",
+    "We observed that the performance of these strategies varied considerably across different healthcare settings, likely due to the difference in case mix and (thus) PE prevalence.",
+    "Our findings provide strong evidence on the optimum diagnostic strategies for PE suspicion per care setting, balancing the trade-off between missing PE cases and decreasing unnecessary referrals or follow-up."
+   ]
+  },
+  {
+   "at": "b88",
+   "path": "Discussion > Clinical implications",
+   "kind": "p",
+   "s": [
+    "Our interpretation of the findings is as follows.",
+    "The PERC algorithm is safe in self-referral emergency care, allowing to preclude additional testing for PE (notably including D-dimer) in about 1 in every 5 patients when combined with a low clinical impression of PE being present, which confirms previous findings .",
+    "In the other settings, as this algorithm appears not to be safe, the use of a diagnostic strategy followed by D-dimer testing is preferred."
+   ]
+  },
+  {
+   "at": "b89",
+   "path": "Discussion > Clinical implications",
+   "kind": "p",
+   "s": [
+    "In primary healthcare, strategies with PTP-adjusted D-dimer showed equal safety and higher efficiency than those with a fixed or age-adjusted D-dimer cutoff, making them overall an attractive diagnostic strategy.",
+    "However, in referred secondary care, strategies with PTP-adjusted D-dimer also had a better efficiency but showed a considerably higher failure rate—ranging between 2.10% and 3.06%—compared to those with age-adjusted D-dimer, which ranged from 0.65% to 0.81%."
+   ]
+  },
+  {
+   "at": "b90",
+   "path": "Discussion > Clinical implications",
+   "kind": "p",
+   "s": [
+    "Finally, in hospitalized or nursing home care, the observed failure rate was higher than that for the other settings, ranging between 1.81% and 5.13%.",
+    "Moreover, as clearly observed in wide 95% CIs and PIs, the precision of our inferences was not sufficient to draw firm conclusions in this setting."
+   ]
+  },
+  {
+   "at": "b91",
+   "path": "Discussion > Clinical implications",
+   "kind": "p",
+   "s": [
+    "When deciding what diagnostic strategy to use, it should be acknowledged that no diagnostic strategy in patients suspected of PE will be completely safe, i.e., yielding a “failure rate” of 0%.",
+    "In fact, even CTPA, which is used as the “reference standard” for PE in modern clinical medicine, is not perfectly safe as the cumulative VTE incidence at 3 months after a normal CTPA—i.e., the “failure rate” of CTPA—was reported to be 1.20% (95% CI 0.48 to 2.60) .",
+    "Accordingly, it could be argued that any diagnostic strategy with a failure rate around 1% to 2% is as safe as referring all patients for CTPA, and this safety threshold is generally considered the adequate standard provided by the ISTH.",
+    "Nevertheless, this safety threshold is dependent on case mix, exemplified by a higher cumulative VTE incidence at 3 months following a normal CTPA in patients with a high PTP (6.3%; i.e., patients with risk factors such as cancer, previous VTE, and immobilization).",
+    "Thus, the acceptable threshold of a failure rate could be higher in healthcare settings that include more high-risk patients (i.e., high PE prevalence) than in those including more low-risk patients (i.e., low PE prevalence).",
+    "Such a prevalence-adjusted threshold of failure rate indeed has been proposed by the ISTH .",
+    "If this was applied to each healthcare setting in this IPD-MA for illustrative purposes, the acceptable threshold of failure rate should range between 0.71% and 1.86% in self-referral emergency care, between 0.72% and 1.87% in primary healthcare, between 0.78% and 1.93% in referred secondary care, and between 0.80% and 1.95% in hospitalized or nursing home care, respectively.",
+    "In that case, the optimum strategy (i.e., most efficient strategy with acceptable failure rate) may be the PERC algorithm in emergency care, a PTP-adjusted D-dimer strategy in primary healthcare, and an age-adjusted strategy in referred secondary care, while no strategy showed an acceptable failure rate in hospitalized or nursing home care."
+   ]
+  },
+  {
+   "at": "b92",
+   "path": "Discussion > Clinical implications",
+   "kind": "p",
+   "s": [
+    "Nevertheless, as these prevalence-adjusted thresholds are proposed only for planning diagnostic studies rather than for the use in clinical practice , physicians need to set the acceptable threshold of failure rate for their own setting and standards and subsequently choose the optimum diagnostic strategy, likely dictated by clinical context.",
+    "We believe that our findings can be used to aid that clinical decision-making, balancing the trade-off between safety and efficiency, and tailored to the specific setting and case mix where they work and encounter patients suspected of PE.",
+    "Furthermore, by combining with various factors (e.g., patient perceptions and demands, availability of imaging studies, and benefit/cost associated with different recommendations) in a clinical setting where it is applied, our findings could be a useful basis for developing a clinical guideline for the diagnosis of PE."
+   ]
+  },
+  {
+   "at": "b93",
+   "path": "Discussion > Clinical implications",
+   "kind": "p",
+   "s": [
+    "This large-scale international study included over 35,000 patients suspected of PE, coming from a variety of healthcare settings.",
+    "In addition, we used state-of-the-art statistical methods to quantify diagnostic performance of currently available diagnostic strategies.",
+    "For full appreciation, some aspects of this study though need specific attention."
+   ]
+  },
+  {
+   "at": "b94",
+   "path": "Discussion > Clinical implications",
+   "kind": "p",
+   "s": [
+    "First, the availability of items used in each diagnostic strategy differed across included studies.",
+    "As such, in the primary analyses, the diagnostic performance of each strategy was compared in different sets of studies.",
+    "Accordingly, we added the sensitivity analyses for a direct comparison of the diagnostic strategies, which yielded very similar results supporting the robustness of the primary analyses."
+   ]
+  },
+  {
+   "at": "b95",
+   "path": "Discussion > Clinical implications",
+   "kind": "p",
+   "s": [
+    "Second, although we defined the categorization of healthcare settings through profound discussion among expert panel members, it could still be arbitrary.",
+    "Thus, we analyzed the relationship between failure rate or efficiency and PE prevalence.",
+    "We found that both failure rate and efficiency became poorer as PE prevalence increased, which supported the robustness of our main finding that the performance of each diagnostic strategy became poorer in healthcare settings with higher PE prevalence."
+   ]
+  },
+  {
+   "at": "b96",
+   "path": "Discussion > Clinical implications",
+   "kind": "p",
+   "s": [
+    "Third, the YEARS algorithm and the Wells rule with PTP-adjusted D-dimer (PeGED) were less safe in this IPD-MA than in their original studies .",
+    "In most of the included studies, the reference standard for PE was a combination of imaging tests and clinical follow-up, with the decision to refer for imaging guided by the diagnostic strategy under evaluation.",
+    "However, diagnostic strategies adapting D-dimer to PTP, such as YEARS and PeGED, are more efficient than the other strategies.",
+    "Accordingly, when applying these diagnostic strategies retrospectively in other studies, more patients will have had imaging as the reference standard than clinical follow-up compared to their derivation studies.",
+    "This approach likely led to the inclusion of small, possibly insignificant clots in the proportion of missed PE cases among those in whom PE could be considered excluded based on a negative PTP-adjusted D-dimer strategy.",
+    "This hypothesis is supported by data showing that PE detected by the original Wells rule with a fixed D-dimer cutoff included more subsegmental PE than in those detected by the PTP-adjusted YEARS algorithm .",
+    "Unfortunately, detailed information about the localisation and extent of diagnosed PE was not available in this IPD dataset."
+   ]
+  },
+  {
+   "at": "b97",
+   "path": "Discussion > Clinical implications",
+   "kind": "p",
+   "s": [
+    "Fourth, as shown in Table D in S1 Text, different types of D-dimer assay were used in the included studies, which could be a source of between-study heterogeneity.",
+    "In addition, the performance of diagnostic strategies in each healthcare setting could be affected by the variation in D-dimer testing (e.g., the skill of laboratory technicians or the timing of the blood test in relation to patient presentation), which we could not explore in this IPD."
+   ]
+  },
+  {
+   "at": "b98",
+   "path": "Discussion > Clinical implications",
+   "kind": "p",
+   "s": [
+    "Finally, the studies included in our IPD-MA were conducted between 2000 and 2019.",
+    "Over those 20 years, the performance of D-dimer testing and imaging studies has evolved.",
+    "Hence, although we consider the trends of failure rate and efficiency of the diagnostic strategies in our findings to be valid and representative, the validity of our finding in today’s patients should be interpreted with some caution."
+   ]
+  },
+  {
+   "at": "b99",
+   "path": "Conclusions",
+   "kind": "p",
+   "s": [
+    "The performance of available diagnostic strategies for patients with suspected PE varied considerably across different healthcare settings.",
+    "The findings of this large-scale study indicate which is the optimum diagnostic strategy for ruling out PE per care setting, balancing the trade-off between missing PE cases and decreasing unnecessary referrals or follow-up."
+   ]
+  },
+  {
+   "at": "b100",
+   "path": "Supporting information",
+   "kind": "p",
+   "s": [
+    "Includes Table A PRISMA-IPD Checklist, Table B PRISMA-DTA Checklist, and Table C PRISMA-DTA for Abstracts Checklist.",
+    "PRISMA-DTA, Preferred Reporting Items for Systematic Reviews and Meta-Analyses of Diagnostic Test Accuracy; PRISMA-IPD, Preferred Reporting Items for Systematic Reviews and Meta-Analyses of Individual Participant Data."
+   ]
+  },
+  {
+   "at": "b101",
+   "path": "Supporting information",
+   "kind": "p",
+   "s": [
+    "(DOCX)"
+   ]
+  },
+  {
+   "at": "b102",
+   "path": "Supporting information",
+   "kind": "p",
+   "s": [
+    "Includes a detailed statistical analyses plan (including references), Table A Diagnostic strategies under evaluation, Table B Data template, Table C Summary of missing data in each study, and Table D Summary of included studies."
+   ]
+  },
+  {
+   "at": "b103",
+   "path": "Supporting information",
+   "kind": "p",
+   "s": [
+    "(DOCX)"
+   ]
+  },
+  {
+   "at": "b104",
+   "path": "Supporting information",
+   "kind": "p",
+   "s": [
+    "Includes Fig A Flow of studies, Fig B Risk of bias assessment, Fig C The range of failure rate and efficiency of the diagnostic strategies with I 2 statistics, Fig D Sensitivity analysis including only studies in which all diagnostic strategies can be calculated, and Fig E Sensitivity analysis including only studies in which all diagnostic strategies except PERC algorithm can be calculated.",
+    "PERC, Pulmonary Embolism Rule-out Criteria."
+   ]
+  },
+  {
+   "at": "b105",
+   "path": "Supporting information",
+   "kind": "p",
+   "s": [
+    "(DOCX)"
+   ]
+  },
+  {
+   "at": "b106",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "confidence interval"
+   ]
+  },
+  {
+   "at": "b107",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "computed tomography pulmonary angiography"
+   ]
+  },
+  {
+   "at": "b108",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "individual patient data"
+   ]
+  },
+  {
+   "at": "b109",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "International Society on Thrombosis and Haemostasis"
+   ]
+  },
+  {
+   "at": "b110",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "meta-analysis"
+   ]
+  },
+  {
+   "at": "b111",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "pulmonary embolism"
+   ]
+  },
+  {
+   "at": "b112",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Pulmonary Embolism Rule-out Criteria"
+   ]
+  },
+  {
+   "at": "b113",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "prediction intervals"
+   ]
+  },
+  {
+   "at": "b114",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Preferred Reporting Items for Systematic Reviews and Meta-Analyses of Diagnostic Test Accuracy"
+   ]
+  },
+  {
+   "at": "b115",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Preferred Reporting Items for Systematic Reviews and Meta-Analyses of Individual Participant Data"
+   ]
+  },
+  {
+   "at": "b116",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "pretest probability"
+   ]
+  },
+  {
+   "at": "b117",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "venous thromboembolism"
+   ]
+  },
+  {
+   "at": "b118",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "3 Sep 2021"
+   ]
+  },
+  {
+   "at": "b119",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Dear Dr Geersing,"
+   ]
+  },
+  {
+   "at": "b120",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Thank you for submitting your manuscript entitled \"Ruling-out Pulmonary Embolism across Different Healthcare Settings: A Systematic Review and Individual Patient Data Meta-Analysis\" for consideration by PLOS Medicine."
+   ]
+  },
+  {
+   "at": "b121",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Your manuscript has now been evaluated by the PLOS Medicine editorial staff and I am writing to let you know that we would like to send your submission out for external peer review."
+   ]
+  },
+  {
+   "at": "b122",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "However, before we can send your manuscript to reviewers, we need you to complete your submission by providing the metadata that is required for full assessment.",
+    "To this end, please login to Editorial Manager where you will find the paper in the 'Submissions Needing Revisions' folder on your homepage.",
+    "Please click 'Revise Submission' from the Action Links and complete all additional questions in the submission questionnaire."
+   ]
+  },
+  {
+   "at": "b123",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Please re-submit your manuscript within two working days, i.e. by Sep 07 2021 11:59PM."
+   ]
+  },
+  {
+   "at": "b124",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Login to Editorial Manager here: https://www.editorialmanager.com/pmedicine"
+   ]
+  },
+  {
+   "at": "b125",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Once your full submission is complete, your paper will undergo a series of checks in preparation for peer review.",
+    "Once your manuscript has passed all checks it will be sent out for review."
+   ]
+  },
+  {
+   "at": "b126",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Feel free to email us at plosmedicine@plos.org if you have any queries relating to your submission."
+   ]
+  },
+  {
+   "at": "b127",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Kind regards,"
+   ]
+  },
+  {
+   "at": "b128",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Callam Davidson"
+   ]
+  },
+  {
+   "at": "b129",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Associate Editor"
+   ]
+  },
+  {
+   "at": "b130",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "PLOS Medicine"
+   ]
+  },
+  {
+   "at": "b131",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "8 Nov 2021"
+   ]
+  },
+  {
+   "at": "b132",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Dear Dr. Geersing,"
+   ]
+  },
+  {
+   "at": "b133",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Thank you very much for submitting your manuscript \"Ruling-out Pulmonary Embolism across Different Healthcare Settings: A Systematic Review and Individual Patient Data Meta-Analysis\" (PMEDICINE-D-21-03745R1) for consideration at PLOS Medicine."
+   ]
+  },
+  {
+   "at": "b134",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Your paper was evaluated by an associate editor and discussed among all the editors here.",
+    "It was also discussed with an academic editor with relevant expertise, and sent to independent reviewers, including a statistical reviewer.",
+    "The reviews are appended at the bottom of this email and any accompanying reviewer attachments can be seen via the link below:"
+   ]
+  },
+  {
+   "at": "b135",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "[LINK]"
+   ]
+  },
+  {
+   "at": "b136",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "In light of these reviews, I am afraid that we will not be able to accept the manuscript for publication in the journal in its current form, but we would like to consider a revised version that addresses the reviewers' and editors' comments.",
+    "Obviously we cannot make any decision about publication until we have seen the revised manuscript and your response, and we plan to seek re-review by one or more of the reviewers."
+   ]
+  },
+  {
+   "at": "b137",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "In revising the manuscript for further consideration, your revisions should address the specific points made by each reviewer and the editors.",
+    "Please also check the guidelines for revised papers at http://journals.plos.org/plosmedicine/s/revising-your-manuscript for any that apply to your paper.",
+    "In your rebuttal letter you should indicate your response to the reviewers' and editors' comments, the changes you have made in the manuscript, and include either an excerpt of the revised text or the location (eg: page and line number) where each change can be found.",
+    "Please submit a clean version of the paper as the main article file; a version with changes marked should be uploaded as a marked up manuscript."
+   ]
+  },
+  {
+   "at": "b138",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "In addition, we request that you upload any figures associated with your paper as individual TIF or EPS files with 300dpi resolution at resubmission; please read our figure guidelines for more information on our requirements: http://journals.plos.org/plosmedicine/s/figures.",
+    "While revising your submission, please upload your figure files to the PACE digital diagnostic tool, https://pacev2.apexcovantage.com/.",
+    "PACE helps ensure that figures meet PLOS requirements.",
+    "To use PACE, you must first register as a user.",
+    "Then, login and navigate to the UPLOAD tab, where you will find detailed instructions on how to use the tool.",
+    "If you encounter any issues or have any questions when using PACE, please email us at PLOSMedicine@plos.org."
+   ]
+  },
+  {
+   "at": "b139",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "We hope to receive your revised manuscript by Nov 29 2021 11:59PM.",
+    "Please email us (plosmedicine@plos.org) if you have any questions or concerns."
+   ]
+  },
+  {
+   "at": "b140",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "***Please note while forming your response, if your article is accepted, you may have the opportunity to make the peer review history publicly available.",
+    "The record will include editor decision letters (with reviews) and your responses to reviewer comments.",
+    "If eligible, we will contact you to opt in or out.***"
+   ]
+  },
+  {
+   "at": "b141",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "We ask every co-author listed on the manuscript to fill in a contributing author statement, making sure to declare all competing interests.",
+    "If any of the co-authors have not filled in the statement, we will remind them to do so when the paper is revised.",
+    "If all statements are not completed in a timely fashion this could hold up the re-review process.",
+    "If new competing interests are declared later in the revision process, this may also hold up the submission.",
+    "Should there be a problem getting one of your co-authors to fill in a statement we will be in contact.",
+    "YOU MUST NOT ADD OR REMOVE AUTHORS UNLESS YOU HAVE ALERTED THE EDITOR HANDLING THE MANUSCRIPT TO THE CHANGE AND THEY SPECIFICALLY HAVE AGREED TO IT.",
+    "You can see our competing interests policy here: http://journals.plos.org/plosmedicine/s/competing-interests."
+   ]
+  },
+  {
+   "at": "b142",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Please use the following link to submit the revised manuscript:"
+   ]
+  },
+  {
+   "at": "b143",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "https://www.editorialmanager.com/pmedicine/"
+   ]
+  },
+  {
+   "at": "b144",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Your article can be found in the \"Submissions Needing Revision\" folder."
+   ]
+  },
+  {
+   "at": "b145",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "To enhance the reproducibility of your results, we recommend that you deposit your laboratory protocols in protocols.io, where a protocol can be assigned its own identifier (DOI) such that it can be cited independently in the future.",
+    "Additionally, PLOS ONE offers an option to publish peer-reviewed clinical study protocols.",
+    "Read more information on sharing protocols at https://plos.org/protocols?utm_medium=editorial-email&utm_source=authorletters&utm_campaign=protocols"
+   ]
+  },
+  {
+   "at": "b146",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Please ensure that the paper adheres to the PLOS Data Availability Policy (see http://journals.plos.org/plosmedicine/s/data-availability), which requires that all data underlying the study's findings be provided in a repository or as Supporting Information.",
+    "For data residing with a third party, authors are required to provide instructions with contact information for obtaining the data.",
+    "PLOS journals do not allow statements supported by \"data not shown\" or \"unpublished results.\" For such statements, authors must provide supporting data or cite public sources that include it."
+   ]
+  },
+  {
+   "at": "b147",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "We look forward to receiving your revised manuscript."
+   ]
+  },
+  {
+   "at": "b148",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Sincerely,"
+   ]
+  },
+  {
+   "at": "b149",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Callam Davidson,"
+   ]
+  },
+  {
+   "at": "b150",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "PLOS Medicine"
+   ]
+  },
+  {
+   "at": "b151",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "plosmedicine.org"
+   ]
+  },
+  {
+   "at": "b152",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "-----------------------------------------------------------"
+   ]
+  },
+  {
+   "at": "b153",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Requests from the editors:"
+   ]
+  },
+  {
+   "at": "b154",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "PLOS Medicine requires that the de-identified data underlying the specific results in a published article be made available, without restrictions on access, in a public repository or as Supporting Information at the time of article publication, provided it is legal and ethical to do so.",
+    "Please see the policy at"
+   ]
+  },
+  {
+   "at": "b155",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "http://journals.plos.org/plosmedicine/s/data-availability"
+   ]
+  },
+  {
+   "at": "b156",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "and FAQs at"
+   ]
+  },
+  {
+   "at": "b157",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "http://journals.plos.org/plosmedicine/s/data-availability#loc-faqs-for-data-policy"
+   ]
+  },
+  {
+   "at": "b158",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Please include continuous line numbering throughout the document to facilitate further review."
+   ]
+  },
+  {
+   "at": "b159",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "In the last sentence of the Abstract Methods and Findings section, please describe the main limitation(s) of the study's methodology."
+   ]
+  },
+  {
+   "at": "b160",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "At this stage, we ask that you include a short, non-technical Author Summary of your research to make findings accessible to a wide audience that includes both scientists and non-scientists.",
+    "The Author Summary should immediately follow the Abstract in your revised manuscript.",
+    "This text is subject to editorial change and should be distinct from the scientific abstract.",
+    "Please see our author guidelines for more information: https://journals.plos.org/plosmedicine/s/revising-your-manuscript#loc-author-summary"
+   ]
+  },
+  {
+   "at": "b161",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Citations should be in square brackets, and preceding punctuation."
+   ]
+  },
+  {
+   "at": "b162",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Please provide the appropriate completed PRISMA checklists (IPD and DTA)."
+   ]
+  },
+  {
+   "at": "b163",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "When completing the checklists, please use section and paragraph numbers, rather than page numbers."
+   ]
+  },
+  {
+   "at": "b164",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Please cite the completed checklists in the Methods (e.g. S1 Checklist, or similar)."
+   ]
+  },
+  {
+   "at": "b165",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Please include additional databases in your search (e.g. Embase, Cochrane Library, Web of Science, ClinicalTrials.gov) or provide justification for the decision to only search MEDLINE."
+   ]
+  },
+  {
+   "at": "b166",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Please update your search to the present time."
+   ]
+  },
+  {
+   "at": "b167",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Please provide the name(s) of the institutional review board(s) that provided ethical approval."
+   ]
+  },
+  {
+   "at": "b168",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Please remove all italics formatting from the References section and only use et al. after listing the first six authors (this applies also to the supplementary references).",
+    "For further information see https://journals.plos.org/plosmedicine/s/submission-guidelines#loc-references"
+   ]
+  },
+  {
+   "at": "b169",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Comments from the reviewers:"
+   ]
+  },
+  {
+   "at": "b170",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Reviewer #1: This systematic review study examined the performance of different diagnosis approach of PE under different healthcare settings.",
+    "Instead of pooling estimates, this study used individual level data from each study to estimate the association failure rate and efficiency with different settings for each strategy.",
+    "Overall, I think the study were well designed and conducted.",
+    "The methods used to estimate the quantity of interest were solid."
+   ]
+  },
+  {
+   "at": "b171",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Below are my specific comments."
+   ]
+  },
+  {
+   "at": "b172",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "1.",
+    "Provide line number for easier reference"
+   ]
+  },
+  {
+   "at": "b173",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "2.",
+    "Method, Study eligibility, identification, and selection: why did you not search for other databases such as PubMed for relevant studies?"
+   ]
+  },
+  {
+   "at": "b174",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "3.",
+    "Method, Study eligibility, identification, and selection: should explain \"prospective or cross-sectional design\" a bit more.",
+    "Do you include prospective cohort studies?",
+    "If the clinical info were only collected at baseline and people develop PE latter, can the clinical information be used to diagnose/predict future PE onset?"
+   ]
+  },
+  {
+   "at": "b175",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "4.",
+    "Method, Data collection and harmonization: I did not find description of how the data were harmonized.",
+    "Also, among eligible studies that you sought data from the PI, how many PIs failed to provide data?",
+    "And is that likely to bias the results (e.g., only PIs of studies with good quality are willing to share data)?"
+   ]
+  },
+  {
+   "at": "b176",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "5.",
+    "Method, Statistical analyses: I am not sure whether one can examine the between study heterogeneity by calculating the prediction interval.",
+    "I have not heard of that before.",
+    "Could you provide citation of such approach.",
+    "Did you use R \"predict\" function, predict(…, interval=\"predict\") to obtain the prediction interval?",
+    "To my understanding, the difference between confidence interval and prediction interval is that the latter further includes randomness of each observation (the random error).",
+    "I don't think these will help you examine the between study heterogeneity.",
+    "To examine between study heterogeneity, people usually use intra-cluster correlation (or ICC)."
+   ]
+  },
+  {
+   "at": "b177",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Reviewer #2: This review addresses and important question concerning a multifactorial diagnostic pathway including imaging and blood testing modalities.",
+    "The potential variation in the imaging modalities is recognised, but not in the case of the blood test, namely D-dimer.",
+    "There is known to be significant variation in the analytical and diagnostic performance of the D-dimer test, which is not unexpected when both qualitative and quantitative are available, as well as variation in operator competence - as in the case of point of care testing operators compared with trained laboratory operators.",
+    "I think points should be recognised in the discussion of limitations as this could have an important impact of the variation between settings.",
+    "There may be other factors that might impact on performance in different setting, for example in relation to the time at which testing is performed relative to patient presentation."
+   ]
+  },
+  {
+   "at": "b178",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Reviewer #3: This manuscript presents a 35 000 patient individual patient data meta-analysis seeking to evaluate a number of pulmonary embolism rule out strategies across a wide range of settings.",
+    "The outcomes are reported in very useful terms as miss rates and efficiencies both with confidence intervals.",
+    "The review is highly adherent to methodologic and reporting standards across a number of tools endorsed by the EQUATOR network.",
+    "As an emergency physician I find this paper particularly useful as it provides useful insight as to context-specific performance of the most commonly used clinical prediction rules and approaches to decision-making as it relates to the use of d-Dimer.",
+    "The limitations section seems transparent and quite complete noting inherent limitations in the data which are well explained and create only minimal threats to validity.",
+    "Overall, I think this is an ambitious and daunting review that provides useful evaluation of the risk of bias across the 23 included studies and a useful synthesis of the evidence.",
+    "The conclusions which emphasize the variability in how the performance varies and is to a large degree dependent on the clinical settings is useful and novel guidance that resonates well with me.",
+    "This work seems to be useful substrate for a clinical guideline effort but this is less well presented in the manuscript."
+   ]
+  },
+  {
+   "at": "b179",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Any attachments provided with reviews can be seen via the following link:"
+   ]
+  },
+  {
+   "at": "b180",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "[LINK]"
+   ]
+  },
+  {
+   "at": "b181",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "22 Dec 2021"
+   ]
+  },
+  {
+   "at": "b182",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Dear Dr. Geersing,"
+   ]
+  },
+  {
+   "at": "b183",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Thank you very much for re-submitting your manuscript \"Ruling-out pulmonary embolism across different healthcare settings: A systematic review and individual patient data meta-analysis.\" (PMEDICINE-D-21-03745R2) for review by PLOS Medicine."
+   ]
+  },
+  {
+   "at": "b184",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "I have discussed the paper with my colleagues and the academic editor and it was also seen again by one reviewer.",
+    "I am pleased to say that provided the remaining editorial and production issues are dealt with we are planning to accept the paper for publication in the journal."
+   ]
+  },
+  {
+   "at": "b185",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "The remaining issues that need to be addressed are listed at the end of this email.",
+    "Any accompanying reviewer attachments can be seen via the link below.",
+    "Please take these into account before resubmitting your manuscript:"
+   ]
+  },
+  {
+   "at": "b186",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "[LINK]"
+   ]
+  },
+  {
+   "at": "b187",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "***Please note while forming your response, if your article is accepted, you may have the opportunity to make the peer review history publicly available.",
+    "The record will include editor decision letters (with reviews) and your responses to reviewer comments.",
+    "If eligible, we will contact you to opt in or out.***"
+   ]
+  },
+  {
+   "at": "b188",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "In revising the manuscript for further consideration here, please ensure you address the specific points made by each reviewer and the editors.",
+    "In your rebuttal letter you should indicate your response to the reviewers' and editors' comments and the changes you have made in the manuscript.",
+    "Please submit a clean version of the paper as the main article file.",
+    "A version with changes marked must also be uploaded as a marked up manuscript file."
+   ]
+  },
+  {
+   "at": "b189",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Please also check the guidelines for revised papers at http://journals.plos.org/plosmedicine/s/revising-your-manuscript for any that apply to your paper.",
+    "If you haven't already, we ask that you provide a short, non-technical Author Summary of your research to make findings accessible to a wide audience that includes both scientists and non-scientists.",
+    "The Author Summary should immediately follow the Abstract in your revised manuscript.",
+    "This text is subject to editorial change and should be distinct from the scientific abstract."
+   ]
+  },
+  {
+   "at": "b190",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "We hope to receive your revised manuscript within 1 week.",
+    "Please email us (plosmedicine@plos.org) if you have any questions or concerns."
+   ]
+  },
+  {
+   "at": "b191",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "We ask every co-author listed on the manuscript to fill in a contributing author statement.",
+    "If any of the co-authors have not filled in the statement, we will remind them to do so when the paper is revised.",
+    "If all statements are not completed in a timely fashion this could hold up the re-review process.",
+    "Should there be a problem getting one of your co-authors to fill in a statement we will be in contact.",
+    "YOU MUST NOT ADD OR REMOVE AUTHORS UNLESS YOU HAVE ALERTED THE EDITOR HANDLING THE MANUSCRIPT TO THE CHANGE AND THEY SPECIFICALLY HAVE AGREED TO IT."
+   ]
+  },
+  {
+   "at": "b192",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Please ensure that the paper adheres to the PLOS Data Availability Policy (see http://journals.plos.org/plosmedicine/s/data-availability), which requires that all data underlying the study's findings be provided in a repository or as Supporting Information.",
+    "For data residing with a third party, authors are required to provide instructions with contact information for obtaining the data.",
+    "PLOS journals do not allow statements supported by \"data not shown\" or \"unpublished results.\" For such statements, authors must provide supporting data or cite public sources that include it."
+   ]
+  },
+  {
+   "at": "b193",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "To enhance the reproducibility of your results, we recommend that you deposit your laboratory protocols in protocols.io, where a protocol can be assigned its own identifier (DOI) such that it can be cited independently in the future.",
+    "Additionally, PLOS ONE offers an option to publish peer-reviewed clinical study protocols.",
+    "Read more information on sharing protocols at https://plos.org/protocols?utm_medium=editorial-email&utm_source=authorletters&utm_campaign=protocols"
+   ]
+  },
+  {
+   "at": "b194",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Please review your reference list to ensure that it is complete and correct.",
+    "If you have cited papers that have been retracted, please include the rationale for doing so in the manuscript text, or remove these references and replace them with relevant current references.",
+    "Any changes to the reference list should be mentioned in the rebuttal letter that accompanies your revised manuscript."
+   ]
+  },
+  {
+   "at": "b195",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Please note, when your manuscript is accepted, an uncorrected proof of your manuscript will be published online ahead of the final version, unless you've already opted out via the online submission form.",
+    "If, for any reason, you do not want an earlier version of your manuscript published online or are unsure if you have already indicated as such, please let the journal staff know immediately at plosmedicine@plos.org."
+   ]
+  },
+  {
+   "at": "b196",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "If you have any questions in the meantime, please contact me or the journal staff on plosmedicine@plos.org."
+   ]
+  },
+  {
+   "at": "b197",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "We look forward to receiving the revised manuscript by Jan 05 2022 11:59PM."
+   ]
+  },
+  {
+   "at": "b198",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Sincerely,"
+   ]
+  },
+  {
+   "at": "b199",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Callam Davidson,"
+   ]
+  },
+  {
+   "at": "b200",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Associate Editor"
+   ]
+  },
+  {
+   "at": "b201",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "PLOS Medicine"
+   ]
+  },
+  {
+   "at": "b202",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "plosmedicine.org"
+   ]
+  },
+  {
+   "at": "b203",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "------------------------------------------------------------"
+   ]
+  },
+  {
+   "at": "b204",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Requests from Editors:"
+   ]
+  },
+  {
+   "at": "b205",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Lines 76-80: Please update to ‘The main limitation of the primary analyses was that the diagnostic performance of each strategy was compared in different sets of studies since the availability of items used in each diagnostic strategy differed across included studies, however sensitivity analyses suggest the findings were robust’, or similar."
+   ]
+  },
+  {
+   "at": "b206",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Line 139: ‘The secondary aim’"
+   ]
+  },
+  {
+   "at": "b207",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "The titles of Figure S3/S4 appear to be missing some text."
+   ]
+  },
+  {
+   "at": "b208",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Line 379: ‘Considerably’"
+   ]
+  },
+  {
+   "at": "b209",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Please remove the Strengths and Limitations subheading in your Discussion."
+   ]
+  },
+  {
+   "at": "b210",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Please remove the Acknowledgements and Data availability sections (the former having no content and the latter being captured in your submission form response)."
+   ]
+  },
+  {
+   "at": "b211",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Comments from Reviewers:"
+   ]
+  },
+  {
+   "at": "b212",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Reviewer #1: I thank the authors for the detailed response to my comments and comments of the editor and other reviewers.",
+    "I think the revised version looks good.",
+    "I just have two minor additional comments."
+   ]
+  },
+  {
+   "at": "b213",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "1.",
+    "Line 232-233: please make sure to include this template in the appendix.",
+    "Maybe I did not look carefully enough but I did not find this template in the main text or in the appendix."
+   ]
+  },
+  {
+   "at": "b214",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "2.",
+    "Line 258-260: I see that you are trying to use a new approach to examine the between study heterogeneity.",
+    "Although I think you justify the method you used, I still believe it would be helpful to also provide the I squared statistics since most people are familiar with that statistics and it's a custom to provide that in a meta-analysis."
+   ]
+  },
+  {
+   "at": "b215",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "After these two issues are checked/fixed, I think this paper is ready for publication.",
+    "Congratulations!"
+   ]
+  },
+  {
+   "at": "b216",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Any attachments provided with reviews can be seen via the following link:"
+   ]
+  },
+  {
+   "at": "b217",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "[LINK]"
+   ]
+  },
+  {
+   "at": "b218",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "5 Jan 2022"
+   ]
+  },
+  {
+   "at": "b219",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Submitted filename: Rebuttal_R2.docx"
+   ]
+  },
+  {
+   "at": "b220",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "6 Jan 2022"
+   ]
+  },
+  {
+   "at": "b221",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Dear Dr Geersing,"
+   ]
+  },
+  {
+   "at": "b222",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "On behalf of my colleagues and the Academic Editor, Dr Sanjay Basu, I am pleased to inform you that we have agreed to publish your manuscript \"Ruling-out pulmonary embolism across different healthcare settings: A systematic review and individual patient data meta-analysis.\" (PMEDICINE-D-21-03745R3) in PLOS Medicine."
+   ]
+  },
+  {
+   "at": "b223",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Before your manuscript can be formally accepted you will need to complete some formatting changes, which you will receive in a follow up email.",
+    "Please be aware that it may take several days for you to receive this email; during this time no action is required by you.",
+    "Once you have received these formatting requests, please note that your manuscript will not be scheduled for publication until you have made the required changes."
+   ]
+  },
+  {
+   "at": "b224",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "In the meantime, please log into Editorial Manager at http://www.editorialmanager.com/pmedicine/, click the \"Update My Information\" link at the top of the page, and update your user information to ensure an efficient production process."
+   ]
+  },
+  {
+   "at": "b225",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "PRESS"
+   ]
+  },
+  {
+   "at": "b226",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "We frequently collaborate with press offices.",
+    "If your institution or institutions have a press office, please notify them about your upcoming paper at this point, to enable them to help maximise its impact.",
+    "If the press office is planning to promote your findings, we would be grateful if they could coordinate with medicinepress@plos.org.",
+    "If you have not yet opted out of the early version process, we ask that you notify us immediately of any press plans so that we may do so on your behalf."
+   ]
+  },
+  {
+   "at": "b227",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "We also ask that you take this opportunity to read our Embargo Policy regarding the discussion, promotion and media coverage of work that is yet to be published by PLOS.",
+    "As your manuscript is not yet published, it is bound by the conditions of our Embargo Policy.",
+    "Please be aware that this policy is in place both to ensure that any press coverage of your article is fully substantiated and to provide a direct link between such coverage and the published work.",
+    "For full details of our Embargo Policy, please visit http://www.plos.org/about/media-inquiries/embargo-policy/."
+   ]
+  },
+  {
+   "at": "b228",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "To enhance the reproducibility of your results, we recommend that you deposit your laboratory protocols in protocols.io, where a protocol can be assigned its own identifier (DOI) such that it can be cited independently in the future.",
+    "Additionally, PLOS ONE offers an option to publish peer-reviewed clinical study protocols.",
+    "Read more information on sharing protocols at https://plos.org/protocols?utm_medium=editorial-email&utm_source=authorletters&utm_campaign=protocols"
+   ]
+  },
+  {
+   "at": "b229",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Thank you again for submitting to PLOS Medicine.",
+    "We look forward to publishing your paper."
+   ]
+  },
+  {
+   "at": "b230",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Sincerely,"
+   ]
+  },
+  {
+   "at": "b231",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Callam Davidson"
+   ]
+  },
+  {
+   "at": "b232",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Associate Editor"
+   ]
+  },
+  {
+   "at": "b233",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "PLOS Medicine"
+   ]
+  }
+ ]
+}

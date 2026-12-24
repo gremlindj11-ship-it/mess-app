@@ -1,0 +1,203 @@
+{
+  "topic": "Enoxaparin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how enoxaparin, a low-molecular-weight heparin, prevents clots, its use in pregnancy, bleeding in kidney impairment, and heparin-induced thrombocytopenia.",
+  "not_covered": "The gaps list doses, spinal and epidural timing, and how completely protamine reverses enoxaparin.",
+  "idea": "Enoxaparin is a tidier heparin: better absorbed and more predictable. It can still, less often, make platelets fall.",
+  "idea_rows": [
+    5,
+    16
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It helps antithrombin block a clotting factor (factor Xa)."
+        },
+        {
+          "row": 5,
+          "short": "Compared with ordinary heparin, it is absorbed better and its effect is easier to predict."
+        },
+        {
+          "row": 4,
+          "short": "It goes under the skin. There is no tablet, and it is not run as a drip."
+        }
+      ]
+    },
+    {
+      "h": "Who gets it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Mainly to prevent and treat DVT and pulmonary embolism."
+        },
+        {
+          "row": 12,
+          "short": "In pregnancy it is the anticoagulant of choice, because it doesn't cross the placenta."
+        },
+        {
+          "row": 13,
+          "short": "Warfarin and DOACs are avoided in pregnancy. They cross the placenta and may harm the baby."
+        },
+        {
+          "row": 14,
+          "short": "Breastfeeding: considered safe."
+        }
+      ],
+      "more": [
+        {
+          "row": 15,
+          "short": "A DVT in pregnancy: usually injections until the baby is 6 weeks old."
+        }
+      ]
+    },
+    {
+      "h": "Check the kidneys",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 6,
+          "short": "The kidneys clear it, and enoxaparin depends on them more than tinzaparin does."
+        },
+        {
+          "row": 9,
+          "short": "So check kidney function carefully, and adjust the treatment."
+        },
+        {
+          "row": 8,
+          "short": "If the kidneys are very poor, you may need anti-Xa levels."
+        },
+        {
+          "row": 10,
+          "short": "In obesity, a fixed dose may not prevent clots well, so the dose is adjusted."
+        }
+      ]
+    },
+    {
+      "h": "If they bleed",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Look for blood in urine, black stool, bad bruises, long nosebleeds, or coughing or vomiting blood."
+        },
+        {
+          "row": 23,
+          "short": "Bleeding in the brain on heparin: protamine is the recommended reversal."
+        },
+        {
+          "row": 24,
+          "short": "Surgery or endoscopy coming up? The team must know. It may need to stop for a short time."
+        }
+      ]
+    },
+    {
+      "h": "When platelets fall",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Suspect heparin-induced thrombocytopenia if the count falls, or a clot forms, despite heparin."
+        },
+        {
+          "row": 17,
+          "short": "Antibodies switch platelets on. The count drops, but clots become much more likely."
+        },
+        {
+          "row": 16,
+          "short": "It is less common than with ordinary heparin."
+        },
+        {
+          "row": 19,
+          "short": "A low clinical score can rule it out. Otherwise, send blood to the lab."
+        },
+        {
+          "row": 20,
+          "short": "Stop all heparin at once. Start argatroban, danaparoid or fondaparinux instead."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "Long-term use may thin the bones, especially in older people."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Anticoagulant medicines",
+          "url": "https://www.nhs.uk/medicines/anticoagulants/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Platelets falling or a new clot on heparin: suspect heparin-induced thrombocytopenia.",
+    "Stop all heparin at once, and use something else.",
+    "Pregnant with a clot: warfarin and DOACs are avoided."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "Timing around spinal or epidural injections"
+    },
+    {
+      "t": "How completely protamine reverses enoxaparin"
+    },
+    {
+      "t": "High potassium with heparins"
+    }
+  ],
+  "predict": {
+    "q": "Someone on heparin has a falling platelet count and a new clot. Give more heparin?",
+    "opts": [
+      "No, stop all heparin and switch",
+      "Yes, the clot needs a higher dose",
+      "Yes, after a platelet transfusion"
+    ],
+    "a": 0,
+    "step": 4,
+    "why": "A falling count or a clot despite heparin suggests heparin-induced thrombocytopenia. Stop all heparin and start a different anticoagulant.",
+    "rows": [
+      18,
+      20
+    ]
+  },
+  "explain": {
+    "q": "Someone on heparin gets a new clot as their platelets fall. What is it, and what do you do?",
+    "check": [
+      "Suspect heparin-induced thrombocytopenia",
+      "Stop all heparin immediately",
+      "Start a non-heparin anticoagulant such as argatroban, danaparoid or fondaparinux"
+    ],
+    "rows": [
+      18,
+      20
+    ]
+  },
+  "remember_rows": [
+    [
+      18
+    ],
+    [
+      20
+    ],
+    [
+      13
+    ]
+  ],
+  "trim": true
+}

@@ -1,0 +1,209 @@
+{
+  "topic": "Influenza",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how influenza spreads and changes, who becomes severely ill, symptoms, when to test, antiviral treatment, pregnancy, bacterial pneumonia and yearly vaccination.",
+  "not_covered": "The gaps list the exact time limit for antivirals, doses, antivirals after contact, and which antibiotic to use for bacterial pneumonia after influenza.",
+  "idea": "Most people get over flu with no treatment. The skill is spotting who won't, and not waiting for the swab.",
+  "idea_rows": [
+    15,
+    16
+  ],
+  "steps": [
+    {
+      "h": "Is it flu?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Sudden fever, aching muscles, headache and feeling awful, with a sore throat, runny nose and dry cough."
+        },
+        {
+          "row": 10,
+          "short": "A cold feels similar, but flu tends to be worse."
+        },
+        {
+          "row": 9,
+          "short": "Children vomit and have diarrhoea more than adults. Ear infection is typical, and young ones may have a febrile seizure."
+        },
+        {
+          "row": 12,
+          "short": "Having had the vaccine does not rule it out."
+        },
+        {
+          "row": 11,
+          "short": "It can hide behind pneumonia, a COPD or asthma flare, sepsis, a heart attack or encephalitis."
+        }
+      ]
+    },
+    {
+      "h": "Why does it come back every year?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Haemagglutinin gets the virus into a cell. Neuraminidase lets the new viruses out."
+        },
+        {
+          "row": 5,
+          "short": "Drift: small mutations build up in both, so outbreaks return each season."
+        },
+        {
+          "row": 6,
+          "short": "Shift: animal and human strains swap genes. That can start a pandemic."
+        },
+        {
+          "row": 29,
+          "short": "So the vaccine is updated each year. It is the cornerstone of prevention."
+        }
+      ]
+    },
+    {
+      "h": "Do you need a test?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Usually not. Test if it is atypical, they are in hospital, or they have high-risk conditions."
+        },
+        {
+          "row": 14,
+          "short": "PCR is the hospital test. It is more sensitive, and it names the type."
+        }
+      ]
+    },
+    {
+      "h": "Who gets an antiviral?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Suspected severe flu: start promptly, without waiting for the test."
+        },
+        {
+          "row": 16,
+          "short": "Healthy, not pregnant and not severely ill: usually none."
+        },
+        {
+          "row": 18,
+          "short": "At risk of severe disease: oseltamivir first."
+        },
+        {
+          "row": 22,
+          "short": "Pregnant: oseltamivir, because flu can go badly in pregnancy."
+        },
+        {
+          "row": 4,
+          "short": "It blocks neuraminidase, so the virus can't get out and spread."
+        },
+        {
+          "row": 23,
+          "short": "Flu itself does not respond to antibiotics."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Children under 16 are not to be given aspirin."
+        },
+        {
+          "row": 7,
+          "short": "At risk: long-term organ disease, diabetes, weak immunity, BMI 40 or more, over 65, under 6 months, or pregnant."
+        }
+      ]
+    },
+    {
+      "h": "If pneumonia follows",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Bacterial pneumonia after flu: most often Streptococcus pneumoniae or Staphylococcus aureus."
+        },
+        {
+          "row": 27,
+          "short": "Pneumonia from the virus itself comes early: high fever, breathlessness, blue lips and coughing blood."
+        },
+        {
+          "row": 24,
+          "short": "Steroids are not routinely recommended. They may increase deaths or slow clearing the virus."
+        },
+        {
+          "row": 28,
+          "short": "Rarely, it reaches the heart, the brain or the nerves (Guillain-Barré syndrome)."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Flu",
+          "url": "https://www.nhs.uk/conditions/flu/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Suspected severe flu: treat before the result.",
+    "Previously healthy, mild and not pregnant: usually no antiviral.",
+    "Being vaccinated does not rule flu out."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The exact time limit for antivirals"
+    },
+    {
+      "t": "Antiviral doses"
+    },
+    {
+      "t": "Antivirals after contact with a case"
+    },
+    {
+      "t": "Which antibiotic to use for bacterial pneumonia after influenza"
+    }
+  ],
+  "predict": {
+    "q": "Someone in hospital looks like they have severe flu. The swab isn't back. Wait before oseltamivir?",
+    "opts": [
+      "Yes, treat only a positive swab",
+      "Yes, and give antibiotics first",
+      "No, start it now"
+    ],
+    "a": 2,
+    "step": 3,
+    "why": "When severe influenza is suspected, antivirals should start promptly, without waiting for test results.",
+    "rows": [
+      15
+    ]
+  },
+  "explain": {
+    "q": "Who needs an antiviral for flu, and when?",
+    "check": [
+      "Suspected severe flu: start promptly, without waiting for the test",
+      "Healthy people with mild flu usually need none, unless pregnant",
+      "Oseltamivir blocks neuraminidase"
+    ],
+    "rows": [
+      4,
+      15,
+      16
+    ]
+  },
+  "remember_rows": [
+    [
+      15
+    ],
+    [
+      16
+    ],
+    [
+      12
+    ]
+  ],
+  "trim": true
+}

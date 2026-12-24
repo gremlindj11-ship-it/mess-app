@@ -1,0 +1,210 @@
+{
+ "topic": "Omeprazole",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "omep-sba-mg",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 74-year-old woman has had muscle twitches and tiredness for three weeks, and one brief seizure. She has taken omeprazole for six years and indapamide for two. Glucose and sodium are normal. An ECG shows ventricular ectopic beats.",
+   "task": "Which blood result would best explain her symptoms?",
+   "options": [
+    {
+     "t": "Low magnesium",
+     "role": "key",
+     "rows": [
+      8,
+      10
+     ]
+    },
+    {
+     "t": "Low vitamin B12",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Long-term use may cause this, but it would not explain the ventricular ectopic beats."
+    },
+    {
+     "t": "Low ferritin",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Long-term use may cause iron deficiency, but it would not cause twitching and a seizure."
+    },
+    {
+     "t": "Raised creatinine",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "PPIs can cause interstitial nephritis, but that does not directly explain twitching with ectopic beats."
+    },
+    {
+     "t": "Positive anti-Ro antibodies",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "These point to drug-induced skin lupus, and she has no rash or joint pain."
+    }
+   ],
+   "idea": "PPIs can cause low magnesium, with tetany, seizures and ventricular arrhythmia, and a diuretic adds to the risk."
+  },
+  {
+   "id": "omep-sba-clopi",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 63-year-old man had a coronary stent placed last month and takes aspirin and clopidogrel. At his GP review he is found to be taking omeprazole, bought from a pharmacy, for heartburn. His blood count and kidney function are normal.",
+   "task": "What is the main concern about adding omeprazole to his treatment?",
+   "options": [
+    {
+     "t": "A weaker antiplatelet effect",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Greater risk of stomach ulcers",
+     "role": "do not",
+     "rows": [
+      2,
+      5
+     ],
+     "why": "PPIs prevent and treat stomach ulcers."
+    },
+    {
+     "t": "Rebound acid while he is taking it",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Rebound acid follows stopping a PPI after long-term use."
+    },
+    {
+     "t": "Immediate iron deficiency anaemia",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Iron deficiency is linked with long-term use, not a new course."
+    },
+    {
+     "t": "Stronger absorption of magnesium",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "PPIs reduce magnesium absorption."
+    }
+   ],
+   "idea": "PPIs, especially omeprazole, may weaken the antiplatelet effect of clopidogrel."
+  },
+  {
+   "id": "omep-sba-rebound",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 49-year-old man took omeprazole for two years for mild reflux. He stopped it suddenly last week, and his heartburn is now worse than before treatment. He has no weight loss, difficulty swallowing or bleeding, and an endoscopy last month was normal.",
+   "task": "What best explains his worse symptoms?",
+   "options": [
+    {
+     "t": "Rebound acid hypersecretion",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Stomach cancer hidden by treatment",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Omeprazole can hide its symptoms, but he has no warning features and a recent normal endoscopy."
+    },
+    {
+     "t": "Clostridioides difficile infection",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "PPIs are linked with this gut infection, but it does not cause worse heartburn."
+    },
+    {
+     "t": "Zollinger-Ellison syndrome",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "PPIs treat this, but the timing after sudden stopping points to rebound."
+    },
+    {
+     "t": "Eosinophilic oesophagitis",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This can respond to a PPI, but his endoscopy was normal."
+    }
+   ],
+   "idea": "Stopping a PPI after long-term use can cause rebound acid hypersecretion."
+  },
+  {
+   "id": "omep-sba-stop",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "Five patients at one practice have been taking long-term omeprazole. The practice pharmacist wants to find the one who can be offered a trial of stopping. None of them takes any other regular medicine.",
+   "task": "Which patient is the best candidate?",
+   "options": [
+    {
+     "t": "One with heartburn that settled years ago",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "One with Barrett's oesophagus",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "This is a key reason to continue a PPI."
+    },
+    {
+     "t": "One with severe oesophagitis",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "This is a key reason to continue a PPI."
+    },
+    {
+     "t": "One with recurrent bleeding ulcers",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "This is a key reason to continue a PPI."
+    },
+    {
+     "t": "One with Zollinger-Ellison syndrome",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "This is a key reason to continue a PPI."
+    }
+   ],
+   "idea": "Once the first course is complete, consider lowering or stopping a PPI, unless there is a key reason to continue."
+  }
+ ]
+}

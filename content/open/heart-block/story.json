@@ -1,0 +1,270 @@
+{
+  "trim": true,
+  "topic": "Heart block",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the degrees of block, causes including reversible ones, symptoms, ECG, vagal mimics, when to treat, atropine, pacing, digoxin with beta-blockers, and driving.",
+  "not_covered": "The gaps list PR interval limits, drug doses, bundle branch block and congenital block.",
+  "idea": "In heart block, beats from the atria are slowed, or some never reach the ventricles, or none do. The ECG pattern tells you how worried to be.",
+  "idea_rows": [
+    2,
+    4,
+    9,
+    18
+  ],
+  "steps": [
+    {
+      "h": "Read the pattern",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 2,
+          "short": "First degree: the PR interval is long, but every beat gets through."
+        },
+        {
+          "row": 4,
+          "short": "Mobitz type I (Wenckebach): the PR interval gets longer and longer until a QRS is dropped."
+        },
+        {
+          "row": 5,
+          "short": "Mobitz type II: the PR interval stays the same, then a P wave has no QRS."
+        },
+        {
+          "row": 9,
+          "short": "Complete (third degree): atria and ventricles beat independently of each other."
+        },
+        {
+          "row": 19,
+          "short": "A vagal surge slows the sinus rate and blocks the node together. It can look like Mobitz type II, but it is generally benign."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "In complete block the ventricles rely on an escape rhythm, from the His bundle or the muscle itself."
+        }
+      ]
+    },
+    {
+      "h": "Why is it blocked?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Most often a heart condition, such as coronary heart disease or a heart attack."
+        },
+        {
+          "row": 12,
+          "short": "A heart attack, especially an inferior one, may cause complete block by damaging the node."
+        },
+        {
+          "row": 7,
+          "short": "Mobitz type II: most commonly age-related scarring of the conduction system."
+        },
+        {
+          "row": 13,
+          "short": "Reversible causes: medicines, hypothyroidism, ischaemia, Lyme disease and electrolyte disturbance."
+        },
+        {
+          "row": 27,
+          "short": "Digoxin with a beta blocker is a particularly tricky mix. Think of drug toxicity if they are bradycardic or hypotensive."
+        },
+        {
+          "row": 15,
+          "short": "When Lyme disease reaches the heart, heart block is its most common form."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "A high potassium can add to it by slowing conduction."
+        }
+      ]
+    },
+    {
+      "h": "What does it feel like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 3,
+          "short": "First degree: typically nothing. Second degree: anything from nothing to dizziness or fainting."
+        },
+        {
+          "row": 16,
+          "short": "Dizziness, fainting, chest pain, tiredness and breathlessness. It may be found by chance."
+        },
+        {
+          "row": 17,
+          "short": "In complete block, falling output may bring low blood pressure, fainting, drowsiness, angina and heart failure. It can kill without prompt treatment."
+        },
+        {
+          "row": 30,
+          "short": "Mobitz type II is an emergency even with few symptoms, because asystole or torsades de pointes can cause sudden death."
+        }
+      ]
+    },
+    {
+      "h": "Treat the unstable patient",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 37,
+          "short": "Unstable means low blood pressure, chest pain, breathlessness, a faint or near-faint, or confusion."
+        },
+        {
+          "row": 31,
+          "short": "Unstable complete block can kill. Treat it promptly while waiting for a pacemaker."
+        },
+        {
+          "row": 24,
+          "short": "Transcutaneous pacing is a fast way to keep blood flowing. Confirm both electrical and mechanical capture."
+        },
+        {
+          "row": 23,
+          "short": "Atropine works better when the block is at the node or from vagal tone. Below that, it is riskier."
+        },
+        {
+          "row": 28,
+          "short": "If a drug caused it, pacing isn't enough: treat the toxicity too."
+        },
+        {
+          "row": 26,
+          "short": "After an inferior STEMI, it can improve once the artery is reopened. Some need temporary pacing meanwhile."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "Atropine IV comes first, then adrenaline or isoprenaline and pacing if it fails."
+        }
+      ]
+    },
+    {
+      "h": "Who needs a pacemaker?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "First degree usually needs no treatment."
+        },
+        {
+          "row": 6,
+          "short": "True Mobitz type II is always in the His-Purkinje system, and is an indication for a pacemaker."
+        },
+        {
+          "row": 8,
+          "short": "That is because it may progress to complete block."
+        },
+        {
+          "row": 25,
+          "short": "Complete block with no reversible cause: often a permanent pacemaker."
+        },
+        {
+          "row": 21,
+          "short": "Severe symptoms may need one too, for a short time or for good."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Heart block",
+          "url": "https://www.nhs.uk/conditions/heart-block/"
+        }
+      ]
+    },
+    {
+      "h": "Driving",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 34,
+          "short": "After an unexplained blackout, they must not drive and must tell DVLA."
+        }
+      ],
+      "more": [
+        {
+          "row": 29,
+          "short": "Someone with a pacemaker must tell DVLA and their insurer."
+        },
+        {
+          "row": 36,
+          "short": "No driving for at least the first week after a pacemaker is fitted."
+        },
+        {
+          "row": 35,
+          "short": "After one unexplained blackout, car drivers may start again after 6 months."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "PR gets longer, then a beat drops: Wenckebach. PR stays the same, then a beat drops: Mobitz type II.",
+    "Look for a reversible cause.",
+    "Complete heart block: atria and ventricles beat independently."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "PR interval limits"
+    },
+    {
+      "t": "Atropine and isoprenaline doses"
+    },
+    {
+      "t": "Bundle branch block"
+    },
+    {
+      "t": "Congenital heart block and maternal lupus"
+    },
+    {
+      "t": "Which drug to give first in an unstable patient, and its dose"
+    },
+    {
+      "t": "What to do for Mobitz type I (Wenckebach)"
+    }
+  ],
+  "predict": {
+    "q": "The sinus rate is steady and the PR interval stays the same, then one P wave has no QRS after it. The patient feels fine. Does it matter?",
+    "opts": [
+      "No, only if they faint",
+      "No, a single dropped beat is normal",
+      "Yes, true Mobitz type II is an indication for a pacemaker"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "That is Mobitz type II. Correctly identified, it always comes from below the node, in the His-Purkinje system, and is an indication for a pacemaker.",
+    "rows": [
+      6,
+      5
+    ]
+  },
+  "explain": {
+    "q": "Why does Mobitz type II matter more than Wenckebach?",
+    "check": [
+      "The PR interval stays the same, then a beat drops",
+      "The block is always in the His-Purkinje system",
+      "It is an indication for a pacemaker"
+    ],
+    "rows": [
+      5,
+      6
+    ]
+  },
+  "remember_rows": [
+    [
+      4,
+      5
+    ],
+    [
+      13
+    ],
+    [
+      9
+    ]
+  ]
+}

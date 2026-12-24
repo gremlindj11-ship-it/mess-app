@@ -1,0 +1,203 @@
+{
+  "topic": "Epistaxis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers anterior and posterior bleeding, causes, first aid, emergency signs, cautery, packing, surgery, antithrombotics and prevention.",
+  "not_covered": "The gaps list tranexamic acid, antibiotics with packing, reversal of anticoagulants and care of inherited vessel disease.",
+  "idea": "Most nosebleeds are minor and stop at home. The worrying ones come from further back, usually from an artery.",
+  "idea_rows": [
+    2,
+    6
+  ],
+  "steps": [
+    {
+      "h": "Where is it coming from?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Most start at the front of the septum, where many small, poorly supported vessels meet and break easily."
+        },
+        {
+          "row": 5,
+          "short": "No bleeding point at the front? Then it is probably posterior."
+        },
+        {
+          "row": 6,
+          "short": "Those usually come from an artery, the sphenopalatine. If packing fails, they need surgery."
+        },
+        {
+          "row": 13,
+          "short": "Other clues: both nostrils bleeding, blood in the throat, feeling sick, or coughing or vomiting blood."
+        }
+      ],
+      "more": [
+        {
+          "row": 3,
+          "short": "About 90% are at the front, from Kiesselbach's plexus."
+        }
+      ]
+    },
+    {
+      "h": "Why did it bleed?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Picking, blowing hard, or a dry nose."
+        },
+        {
+          "row": 9,
+          "short": "In adults, bleeds that need care can come from an injury, a vessel or clotting problem, or warfarin."
+        },
+        {
+          "row": 10,
+          "short": "More likely in children, in pregnancy and with high blood pressure."
+        },
+        {
+          "row": 11,
+          "short": "Also recent surgery, sinusitis, a septal hole, a foreign body or a tumour."
+        },
+        {
+          "row": 18,
+          "short": "Regular nosebleeds, or signs of anaemia: see a GP, with possible tests for haemophilia."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "Telangiectasias too? Hereditary haemorrhagic telangiectasia: over 95% get repeated nosebleeds."
+        }
+      ]
+    },
+    {
+      "h": "Stop it",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Look for the bleeding point, then cauterise it."
+        },
+        {
+          "row": 22,
+          "short": "Avoid cautery on both sides at once. It can leave a hole in the septum."
+        },
+        {
+          "row": 23,
+          "short": "Can't see it? Pack the nose."
+        },
+        {
+          "row": 24,
+          "short": "Still bleeding: a balloon pack at the back, and a hospital stay."
+        },
+        {
+          "row": 20,
+          "short": "In shock: pack the back straight away while you resuscitate. They may need blood urgently."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "First aid: sit, lean forward, pinch just above the nostrils for 10 to 15 minutes, breathe through the mouth."
+        },
+        {
+          "row": 16,
+          "short": "A&E if it lasts longer than that, is heavy, follows a head injury, or they feel weak or dizzy."
+        }
+      ]
+    },
+    {
+      "h": "They take a blood thinner",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 27,
+          "short": "If simple measures work, they usually carry on with it."
+        },
+        {
+          "row": 28,
+          "short": "Anticoagulants should not be stopped unless the bleed is massive or won't stop. Weigh up the clot risk."
+        }
+      ]
+    },
+    {
+      "h": "Stop the next one",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 30,
+          "short": "Keep blood pressure well controlled."
+        },
+        {
+          "row": 32,
+          "short": "An antiseptic cream may help. Check for peanut or soya allergy first."
+        }
+      ],
+      "more": [
+        {
+          "row": 31,
+          "short": "For 24 hours: no nose blowing or picking, hot drinks, alcohol, heavy lifting or lying flat."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Nosebleed",
+          "url": "https://www.nhs.uk/conditions/nosebleed/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "No bleeding point at the front: think posterior.",
+    "Regular nosebleeds: look for anaemia or a clotting problem.",
+    "Cauterise one side at a time."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long to pinch the nose, and when to go to A&E, until those facts are checked"
+    }
+  ],
+  "predict": {
+    "q": "A nosebleed won't stop. You can see a bleeding point on both sides of the septum. Cauterise both now?",
+    "opts": [
+      "No, never both sides together",
+      "Yes, it saves a second visit",
+      "Yes, if they are on warfarin"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Cautery on both sides at the same time should be avoided. It can leave a hole in the septum.",
+    "rows": [
+      22
+    ]
+  },
+  "explain": {
+    "q": "Why is nasal cautery done on one side at a time?",
+    "check": [
+      "Cautery on both sides at once is avoided",
+      "It may cause a septal perforation"
+    ],
+    "rows": [
+      22
+    ]
+  },
+  "remember_rows": [
+    [
+      5
+    ],
+    [
+      18
+    ],
+    [
+      22
+    ]
+  ],
+  "trim": true
+}

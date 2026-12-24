@@ -1,0 +1,227 @@
+{
+ "topic": "Doxycycline",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "doxy-sba-iih",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 22-year-old woman has had a worsening headache for 2 weeks, worse on lying down, with brief blurring of vision when she stands. She has taken doxycycline for acne for 3 months and recently started oral isotretinoin from an online pharmacy. Both optic discs are swollen. Brain imaging, including venography, is normal.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Drug-related intracranial hypertension",
+     "role": "key",
+     "rows": [
+      10,
+      11
+     ]
+    },
+    {
+     "t": "Ordinary doxycycline headache",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      10
+     ],
+     "why": "Headache is a common side effect, but swollen optic discs point to raised pressure."
+    },
+    {
+     "t": "Doxycycline phototoxicity",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "This looks like severe sunburn on exposed skin; it does not swell the optic discs."
+    },
+    {
+     "t": "Doxycycline blood cell changes",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      10
+     ],
+     "why": "These cause tiredness, bruising or infections."
+    },
+    {
+     "t": "Doxycycline anaphylaxis",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      10
+     ],
+     "why": "This is an acute reaction with swelling, rash and breathing difficulty."
+    }
+   ],
+   "idea": "Taking tetracyclines with retinoids is associated with idiopathic intracranial hypertension."
+  },
+  {
+   "id": "doxy-sba-iron",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 61-year-old woman has a chest infection that has not improved after 4 days of doxycycline. She swallows it each morning with her ferrous sulfate tablet and an antacid. Sputum culture grows bacteria that are sensitive to doxycycline.",
+   "task": "What best explains the poor response?",
+   "options": [
+    {
+     "t": "Metal ions bind the drug and reduce its activity",
+     "role": "key",
+     "rows": [
+      21,
+      20
+     ]
+    },
+    {
+     "t": "Iron tablets speed up breakdown of the drug in the liver",
+     "role": "do not",
+     "rows": [
+      21,
+      3
+     ],
+     "why": "The problem is chelation; doxycycline is mainly excreted through the gut."
+    },
+    {
+     "t": "Antacids stop the drug binding to the bacterial cell wall",
+     "role": "do not",
+     "rows": [
+      2,
+      21
+     ],
+     "why": "Doxycycline acts on the ribosome, not the cell wall."
+    },
+    {
+     "t": "Iron tablets raise the pressure around the brain",
+     "role": "do not",
+     "rows": [
+      11,
+      21
+     ],
+     "why": "That problem is linked to retinoids, and it would not explain a failed treatment."
+    },
+    {
+     "t": "Tetracyclines are used only for preventing infection",
+     "role": "do not",
+     "rows": [
+      5,
+      21
+     ],
+     "why": "Doxycycline is used to treat some chest infections."
+    }
+   ],
+   "idea": "Metal-based treatments and tetracyclines reduce each other's activity through chelation."
+  },
+  {
+   "id": "doxy-sba-preg",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Teeth, pregnancy and other cautions",
+   "stem": "A 29-year-old woman who is 26 weeks pregnant has a chest infection. She has a true penicillin allergy. A locum doctor considers doxycycline, which worked well for her two years ago. Her kidney and liver function are normal.",
+   "task": "What is the main reason to look for another drug?",
+   "options": [
+    {
+     "t": "It can affect how the baby's teeth develop",
+     "role": "key",
+     "rows": [
+      17,
+      14
+     ]
+    },
+    {
+     "t": "It is ineffective against chest infections",
+     "role": "do not",
+     "rows": [
+      5,
+      17
+     ],
+     "why": "Doxycycline is used to treat some chest infections."
+    },
+    {
+     "t": "It is a penicillin and may trigger her allergy",
+     "role": "do not",
+     "rows": [
+      3,
+      17
+     ],
+     "why": "Doxycycline is a tetracycline, not a penicillin."
+    },
+    {
+     "t": "It is cleared by the kidneys and will build up",
+     "role": "do not",
+     "rows": [
+      3,
+      17
+     ],
+     "why": "It is mainly excreted through the gut, and her kidney function is normal."
+    },
+    {
+     "t": "It lowers the baby's cerebrospinal fluid pressure",
+     "role": "do not",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "Tetracyclines are linked to raised, not lowered, intracranial pressure in the person taking them."
+    }
+   ],
+   "idea": "Doxycycline is not usually used in pregnancy, because it can affect how the baby's teeth develop."
+  },
+  {
+   "id": "doxy-sba-oesoph",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 20-year-old man taking doxycycline to prevent malaria has had severe pain behind his breastbone on swallowing for 2 days. He takes the capsule in bed with a sip of water, then goes to sleep. He has no rash, fever or diarrhoea. His ECG is normal.",
+   "task": "What is the most likely cause of his pain?",
+   "options": [
+    {
+     "t": "Oesophageal ulceration from the capsule",
+     "role": "key",
+     "rows": [
+      13,
+      23
+     ]
+    },
+    {
+     "t": "Bowel inflammation from the capsule",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      13
+     ],
+     "why": "This causes stomach ache and bloody diarrhoea, not pain on swallowing."
+    },
+    {
+     "t": "Anaphylaxis to the capsule",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      13
+     ],
+     "why": "This causes throat or tongue swelling, a raised rash and breathing difficulty."
+    },
+    {
+     "t": "Ordinary nausea from the capsule",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      13
+     ],
+     "why": "Nausea is common but does not cause severe pain on swallowing."
+    },
+    {
+     "t": "Phototoxicity from the capsule",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      13
+     ],
+     "why": "This affects sun-exposed skin."
+    }
+   ],
+   "idea": "Oral tetracyclines can cause oesophagitis and oesophageal ulceration, so doxycycline should be taken upright with a glass of water."
+  }
+ ]
+}

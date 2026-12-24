@@ -1,0 +1,186 @@
+{
+  "topic": "Aspirin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how aspirin stops platelets clumping, when low-dose aspirin is used, its side effects and cautions, and how salicylate poisoning presents and is treated.",
+  "not_covered": "The gaps list doses, activated charcoal and the blood levels that guide treatment of poisoning.",
+  "idea": "Aspirin has two faces. Taken regularly in a low dose, it is protection. In overdose, it first makes people breathe off acid, then fills them with it.",
+  "idea_rows": [
+    15,
+    18
+  ],
+  "steps": [
+    {
+      "h": "How does it stop a clot?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It blocks COX-1 in platelets for good, so they can't make the thromboxane that makes them clump."
+        },
+        {
+          "row": 4,
+          "short": "The effect only wears off as the bone marrow makes new platelets."
+        }
+      ]
+    },
+    {
+      "h": "Who should take it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Low dose: preventing clots, heart attack, stroke and pre-eclampsia."
+        },
+        {
+          "row": 7,
+          "short": "After a stomach bleed, European guidance keeps it going only if they have already had heart or vessel disease."
+        },
+        {
+          "row": 15,
+          "short": "Regular low-dose users should keep taking it unless they are advised to stop."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "In 19,114 healthy people over 65, it raised major bleeding (HR 1.38) without preventing heart disease."
+        },
+        {
+          "row": 8,
+          "short": "Pregnancy: low dose from 12 weeks can prevent pre-eclampsia. Higher doses for pain are not recommended."
+        }
+      ]
+    },
+    {
+      "h": "Who should avoid it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Think twice with an ulcer, asthma, heart failure, a clotting problem, or liver or kidney disease."
+        },
+        {
+          "row": 11,
+          "short": "It can set off bronchospasm or an asthma attack."
+        },
+        {
+          "row": 10,
+          "short": "Bleeding is more likely in older people and with other blood thinners. A PPI lowers the risk a lot."
+        },
+        {
+          "row": 14,
+          "short": "Look out for anticoagulants, other NSAIDs, methotrexate, steroids and some antidepressants."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "It should not be given to anyone aged 15 or under. Rarely, it causes Reye's syndrome."
+        }
+      ]
+    },
+    {
+      "h": "What does an overdose do?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 18,
+          "short": "First it drives breathing: respiratory alkalosis. Then metabolic acidosis and low potassium as it gets worse."
+        },
+        {
+          "row": 20,
+          "short": "One level is often not enough. Keep repeating it."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Aspirin",
+          "url": "https://www.nhs.uk/medicines/low-dose-aspirin/about-low-dose-aspirin/"
+        }
+      ]
+    },
+    {
+      "h": "Treating an overdose",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Sodium bicarbonate corrects the acid, pulls salicylate out of cells and helps the urine clear it."
+        },
+        {
+          "row": 22,
+          "short": "Keep potassium normal. While it is low, the urine can't be made alkaline."
+        },
+        {
+          "row": 23,
+          "short": "Coma or seizures: haemodialysis, whatever the level, unless something else explains them."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Overdose: repeat the level.",
+    "Low potassium stops you making the urine alkaline.",
+    "Coma or seizures: haemodialysis, whatever the level."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "Activated charcoal in poisoning"
+    },
+    {
+      "t": "Salicylate levels that guide treatment"
+    },
+    {
+      "t": "When to stop aspirin before surgery"
+    }
+  ],
+  "predict": {
+    "q": "Someone has taken a big aspirin overdose. One blood level comes back low. Safe to go home?",
+    "opts": [
+      "No, repeat the level",
+      "Yes, one low level is enough",
+      "Yes, if they feel well"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "One level is often not enough. Repeated levels are needed to show whether poisoning will develop.",
+    "rows": [
+      20
+    ]
+  },
+  "explain": {
+    "q": "Why isn't one salicylate level enough after an overdose?",
+    "check": [
+      "Repeated levels show whether toxicity will develop",
+      "It can first cause a respiratory alkalosis",
+      "Metabolic acidosis and low potassium follow as it worsens"
+    ],
+    "rows": [
+      18,
+      20
+    ]
+  },
+  "remember_rows": [
+    [
+      20
+    ],
+    [
+      22
+    ],
+    [
+      23
+    ]
+  ],
+  "trim": true
+}

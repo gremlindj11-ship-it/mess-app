@@ -1,0 +1,211 @@
+{
+  "trim": true,
+  "topic": "Haemochromatosis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the HFE gene, hepcidin, inheritance, early and late features, iron studies, genetic testing, venesection, chelation, diet, family testing and organ damage.",
+  "not_covered": "The gaps list test cut-offs, venesection intervals, rarer types and liver cancer surveillance.",
+  "idea": "The body has lost its brake on absorbing iron. It builds up quietly for years, so finding it early changes everything.",
+  "idea_rows": [
+    2,
+    5,
+    29
+  ],
+  "steps": [
+    {
+      "h": "Easy to miss",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Tiredness, weakness, weight loss, joint pain, low mood or brain fog, erectile dysfunction, irregular or absent periods."
+        },
+        {
+          "row": 15,
+          "short": "Often the first sign is slightly raised liver enzymes in someone who feels fine."
+        },
+        {
+          "row": 11,
+          "short": "Later: a permanent tan in white skin, loss of sex drive and shrinking testicles."
+        },
+        {
+          "row": 13,
+          "short": "Women tend to get symptoms after the menopause. Until then, periods and pregnancy take iron out."
+        },
+        {
+          "row": 10,
+          "short": "The joints are typically the knuckles and the middle finger joints. Tiredness and joint pain often come first."
+        }
+      ]
+    },
+    {
+      "h": "Why does iron build up?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Usually a fault in the HFE gene."
+        },
+        {
+          "row": 4,
+          "short": "That leaves too little hepcidin, the hormone that holds iron absorption back."
+        },
+        {
+          "row": 5,
+          "short": "So the gut keeps absorbing more iron from food."
+        },
+        {
+          "row": 8,
+          "short": "Mostly people of white northern European background, and common where there is Celtic ancestry."
+        },
+        {
+          "row": 6,
+          "short": "It is only a risk if you get the faulty HFE gene from both parents."
+        },
+        {
+          "row": 7,
+          "short": "Even with two faulty genes, only a few people ever get it."
+        },
+        {
+          "row": 12,
+          "short": "Low sex hormones? Iron settles in the pituitary gland."
+        }
+      ]
+    },
+    {
+      "h": "How do you find it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Transferrin saturation shows a high blood iron. Ferritin reflects the stores."
+        },
+        {
+          "row": 19,
+          "short": "Ferritin alone can mislead. Inflammation, alcohol, metabolic syndrome and cancer raise it too."
+        },
+        {
+          "row": 17,
+          "short": "If they suggest it: a DNA test."
+        },
+        {
+          "row": 18,
+          "short": "Then look for damage: liver scan, ECG or echo, joints, diabetes, Addison's disease and bone density."
+        }
+      ]
+    },
+    {
+      "h": "How do you get iron out?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Take blood, often at first until iron is normal, then less often, usually for life."
+        },
+        {
+          "row": 23,
+          "short": "If the veins won't allow it, chelation may be used."
+        },
+        {
+          "row": 24,
+          "short": "No big diet change. Usually skip iron-fortified cereal, iron and vitamin C supplements, and too much alcohol."
+        },
+        {
+          "row": 25,
+          "short": "Parents, siblings: a close relative should see a GP even if they feel well."
+        }
+      ]
+    },
+    {
+      "h": "If it is found late",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Iron can damage the liver, pancreas, joints and heart: cirrhosis, diabetes, arthritis, heart failure."
+        },
+        {
+          "row": 27,
+          "short": "Once there is cirrhosis, the risk of liver cancer goes up."
+        },
+        {
+          "row": 29,
+          "short": "Found and treated early, it doesn't shorten life."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Haemochromatosis",
+          "url": "https://www.nhs.uk/conditions/haemochromatosis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Ferritin and transferrin saturation, then the gene test.",
+    "Found and treated early, it does not shorten life.",
+    "Parent or sibling with it? See a GP, even if well."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Cut-offs for ferritin and transferrin saturation"
+    },
+    {
+      "t": "How often to venesect"
+    },
+    {
+      "t": "Liver cancer surveillance"
+    },
+    {
+      "t": "Rarer types of haemochromatosis"
+    }
+  ],
+  "predict": {
+    "q": "Someone is tired, with sore joints, and the ferritin is high. Does that mean haemochromatosis?",
+    "opts": [
+      "Yes, a high ferritin proves it",
+      "Not by itself, check transferrin saturation, then the gene",
+      "No, ferritin is low in it"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "Ferritin reflects stored iron, and transferrin saturation shows a high blood iron. If they suggest it, a DNA test comes next. Inflammation, alcohol, metabolic syndrome and cancer can raise it too.",
+    "rows": [
+      16,
+      17,
+      19
+    ]
+  },
+  "explain": {
+    "q": "How do you diagnose haemochromatosis?",
+    "check": [
+      "Transferrin saturation and ferritin",
+      "Then a DNA test for the gene",
+      "Then look for organ damage"
+    ],
+    "rows": [
+      16,
+      17,
+      18
+    ]
+  },
+  "remember_rows": [
+    [
+      16,
+      17
+    ],
+    [
+      29
+    ],
+    [
+      25
+    ]
+  ]
+}

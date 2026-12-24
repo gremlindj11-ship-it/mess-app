@@ -1,0 +1,228 @@
+{
+  "trim": true,
+  "topic": "Digoxin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how digoxin strengthens the heartbeat and slows the rate, its uses, who needs care, interactions, the features of toxicity and its treatment.",
+  "not_covered": "The gaps list ECG changes, when to take a digoxin level, and the level at which antibody fragments are given.",
+  "idea": "One action does both the good and the harm: more calcium inside heart cells means a stronger beat, and a more irritable one.",
+  "idea_rows": [
+    3,
+    5
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It blocks the sodium-potassium pump. Sodium rises in the cell, calcium stays in, and the heart squeezes harder."
+        },
+        {
+          "row": 4,
+          "short": "It also boosts the vagus nerve, which slows the AV node."
+        },
+        {
+          "row": 5,
+          "short": "That extra calcium makes heart cells more irritable, so arrhythmias are more likely."
+        }
+      ]
+    },
+    {
+      "h": "Who gets it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Heart failure, and fast rhythms such as atrial fibrillation and flutter."
+        },
+        {
+          "row": 24,
+          "short": "They should not stop it by themselves. The heart condition may get worse."
+        }
+      ]
+    },
+    {
+      "h": "Who needs care?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Low potassium, low magnesium, high calcium, or kidney, thyroid or severe lung disease."
+        },
+        {
+          "row": 10,
+          "short": "A recent heart attack, cardiomyopathy, myocarditis or Wolff-Parkinson-White."
+        }
+      ],
+      "more": [
+        {
+          "row": 26,
+          "short": "The kidney clears it slowly, so it builds up in older people and in poor kidney function."
+        },
+        {
+          "row": 27,
+          "short": "A Japanese study advised a lower dose if creatinine clearance is under 30 mL/min or with amiodarone."
+        }
+      ]
+    },
+    {
+      "h": "What pushes the level up?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 15,
+          "short": "The safe range is narrow, so watch closely for signs of toxicity."
+        },
+        {
+          "row": 12,
+          "short": "Amiodarone, verapamil and quinidine block P-glycoprotein, so digoxin can climb to an unsafe level."
+        },
+        {
+          "row": 13,
+          "short": "Also ask about diuretics, steroids, laxatives, clarithromycin and beta blockers."
+        },
+        {
+          "row": 25,
+          "short": "Furosemide can do it by lowering potassium, which makes digoxin more toxic."
+        }
+      ],
+      "more": [
+        {
+          "row": 28,
+          "short": "With amiodarone, verapamil or quinidine: halve the digoxin dose and watch the level."
+        }
+      ]
+    },
+    {
+      "h": "What does toxicity look like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Sick, off food, confused, dizzy, seeing things yellow, with a fast, slow or uneven pulse."
+        },
+        {
+          "row": 8,
+          "short": "Some come in after a faint or near-faint."
+        },
+        {
+          "row": 17,
+          "short": "If it built up slowly, expect more confusion and less sickness."
+        },
+        {
+          "row": 11,
+          "short": "Look for the reason: kidneys, potassium, magnesium, age, a new drug or a changed dose."
+        }
+      ],
+      "more": [
+        {
+          "row": 16,
+          "short": "Slow build-up takes days to weeks. An overdose shows within hours."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Stop whatever contributed, and correct the electrolytes carefully."
+        },
+        {
+          "row": 20,
+          "short": "Slow heart: digoxin-specific antibodies, and consider atropine, especially if unstable."
+        },
+        {
+          "row": 22,
+          "short": "Isoprenaline is generally avoided. It can set off dangerous ventricular beats."
+        },
+        {
+          "row": 23,
+          "short": "Dialysis has not proved effective. The drug is spread too widely in the tissues."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "Antibodies: life-threatening arrhythmia, arrest, potassium over 5 with toxicity, organ damage, or a level of 10 (acute) or 6 (chronic) ng/mL."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Digoxin",
+          "url": "https://www.nhs.uk/medicines/digoxin/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Sick, confused or seeing yellow: think digoxin.",
+    "Watch kidneys, potassium and new medicines.",
+    "Toxic with a slow heart: antibodies, and consider atropine."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "ECG changes with digoxin"
+    },
+    {
+      "t": "When to take a blood level"
+    },
+    {
+      "t": "How low potassium makes toxicity worse"
+    },
+    {
+      "t": "Why potassium goes up in a digoxin overdose"
+    }
+  ],
+  "predict": {
+    "q": "Someone on digoxin starts furosemide. A week later they're sick and see things yellow. What happened?",
+    "opts": [
+      "Furosemide stopped digoxin working",
+      "It's a normal effect of furosemide",
+      "Their potassium fell, and digoxin became toxic"
+    ],
+    "a": 2,
+    "step": 4,
+    "why": "Low potassium is a risk factor for digoxin toxicity, and diuretics may not mix well with it. Sickness and yellow vision are signs.",
+    "rows": [
+      7,
+      11,
+      13
+    ]
+  },
+  "explain": {
+    "q": "How can a diuretic lead to digoxin toxicity?",
+    "check": [
+      "Diuretics may not mix well with digoxin",
+      "Low potassium is a risk factor for toxicity",
+      "Nausea, confusion and yellow vision are signs"
+    ],
+    "rows": [
+      7,
+      11,
+      13
+    ]
+  },
+  "remember_rows": [
+    [
+      7
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      20
+    ]
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "topic": "Muscular dystrophy",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers Duchenne and Becker types, myotonic dystrophy, creatine kinase and genetic testing, steroids, heart and breathing care, and anaesthetic risk.",
+  "not_covered": "The gaps list limb-girdle and facioscapulohumeral types, newer gene-based drugs and steroid doses.",
+  "idea": "Without dystrophin, muscle tears itself apart as it works. The leg muscles show it first, but it is the heart and the breathing that you watch.",
+  "idea_rows": [
+    4,
+    6,
+    23,
+    20
+  ],
+  "predict": {
+    "q": "A young boy falls a lot. His ALT and AST are raised but his GGT is normal. What do you ask for next?",
+    "opts": [
+      "Creatine kinase",
+      "A liver biopsy",
+      "A hepatitis screen, and wait"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "Creatine kinase should always be measured when raised ALT and AST are found, especially if the GGT is normal. These enzymes have been mistaken for liver disease, leading to a liver biopsy and a late diagnosis.",
+    "rows": [
+      14,
+      15
+    ]
+  },
+  "explain": {
+    "q": "How do you spot Duchenne muscular dystrophy, and avoid a late diagnosis?",
+    "check": [
+      "Trouble running, climbing stairs and getting up from the floor, with large calves",
+      "Creatine kinase, above all when ALT and AST are raised",
+      "A gene test confirms it"
+    ],
+    "rows": [
+      8,
+      14,
+      18
+    ]
+  },
+  "steps": [
+    {
+      "h": "What do they notice?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Trouble running, climbing stairs or getting up from the floor, falls, toe walking and large calves."
+        },
+        {
+          "row": 3,
+          "short": "Duchenne starts in early childhood, usually in boys, and moves quickly."
+        },
+        {
+          "row": 10,
+          "short": "Becker is milder, but also raises creatine kinase and can weaken the heart."
+        },
+        {
+          "row": 17,
+          "short": "The diagnosis often starts late, only once the classic signs are obvious."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "Early milestones are often delayed, such as head control, sitting without support, crawling and walking."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Creatine kinase whenever ALT and AST are raised, above all if the GGT is normal."
+        },
+        {
+          "row": 16,
+          "short": "Creatine kinase in any child with global developmental delay."
+        },
+        {
+          "row": 15,
+          "short": "Don't mistake the enzymes for liver disease. It has led to needless biopsies."
+        },
+        {
+          "row": 19,
+          "short": "If the gene test can't tell Duchenne from Becker, test the dystrophin protein."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "Dystrophinopathy is diagnosed by identifying the DMD gene mutation, frequently via MLPA."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Steroids are the standard of care in Duchenne."
+        },
+        {
+          "row": 22,
+          "short": "They can cause weight gain, poor growth, behaviour change, fractures and cataracts."
+        },
+        {
+          "row": 20,
+          "short": "Physiotherapy, surgery for scoliosis or tight joints, and help with breathing."
+        },
+        {
+          "row": 23,
+          "short": "Heart problems may need an ACE inhibitor, a beta blocker or a pacemaker."
+        },
+        {
+          "row": 27,
+          "short": "Warn the anaesthetist: suxamethonium and halogenated gases can trigger rhabdomyolysis."
+        },
+        {
+          "row": 28,
+          "short": "Offer the family genetic counselling."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Muscular dystrophy is a rare genetic condition that causes muscle weakness that gets worse over time; there is no cure, but treatment can help with symptoms."
+        },
+        {
+          "row": 25,
+          "short": "People with Duchenne often die from respiratory or heart failure."
+        },
+        {
+          "row": 29,
+          "short": "A quicker definite diagnosis of Duchenne muscular dystrophy allows timely genetic counselling, carrier assessment, multidisciplinary care, treatment and precise genetic characterisation for mutation-targeted drugs, while reducing the burden on the family."
+        }
+      ]
+    },
+    {
+      "h": "What about myotonic dystrophy?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Muscles that are weak and slow to let go, with cataracts, diabetes, heart block and breathing problems."
+        },
+        {
+          "row": 24,
+          "short": "ECGs and heart monitoring are essential, so a pacemaker or defibrillator can go in before a sudden death."
+        },
+        {
+          "row": 26,
+          "short": "A mild heart block often gets worse."
+        },
+        {
+          "row": 13,
+          "short": "It tends to be worse and start younger with each generation."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "Myotonic dystrophy type 1 is the most common muscular dystrophy in adults."
+        }
+      ]
+    },
+    {
+      "h": "Why does the muscle fail?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "The dystrophin gene is on the X chromosome."
+        },
+        {
+          "row": 5,
+          "short": "Duchenne makes no dystrophin. Becker makes a short one."
+        },
+        {
+          "row": 6,
+          "short": "Without it the membrane tears, calcium floods in, and muscle turns to scar and fat."
+        },
+        {
+          "row": 7,
+          "short": "It can also appear when neither parent carries it."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Muscular dystrophy",
+          "url": "https://www.nhs.uk/conditions/muscular-dystrophy/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Raised ALT and AST in a child: measure creatine kinase.",
+    "In myotonic dystrophy, keep checking the heart's rhythm.",
+    "Suxamethonium can trigger rhabdomyolysis in muscular dystrophy."
+  ],
+  "remember_rows": [
+    [
+      14
+    ],
+    [
+      24
+    ],
+    [
+      27
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Limb-girdle and facioscapulohumeral types"
+    },
+    {
+      "t": "Newer gene-based drugs"
+    },
+    {
+      "t": "Steroid doses and when to start"
+    },
+    {
+      "t": "When to start breathing support"
+    },
+    {
+      "t": "Limb-girdle and facioscapulohumeral types"
+    },
+    {
+      "t": "When to start steroids, and when to start breathing support"
+    }
+  ],
+  "trim": true
+}

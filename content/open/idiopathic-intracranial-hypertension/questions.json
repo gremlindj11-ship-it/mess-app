@@ -1,0 +1,274 @@
+{
+ "topic": "Idiopathic intracranial hypertension",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "iih-sba-venogram",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Papilloedema: check now",
+   "stem": "A 27-year-old woman has had six weeks of worsening headache and brief greying of vision when she bends down. Her BMI is 36. Blood pressure is 124/78 mmHg. She has bilateral papilloedema and no other neurological signs. MRI of the brain done today is normal.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "MR venography",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Lumbar puncture",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      15
+     ],
+     "why": "This follows once imaging is complete, and venography is a mandatory part of that imaging."
+    },
+    {
+     "t": "CT of the brain",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      15
+     ],
+     "why": "CT is used first when MRI is not available in time; she has already had MRI."
+    },
+    {
+     "t": "Repeat MRI in three months",
+     "role": "do not",
+     "rows": [
+      15,
+      13
+     ],
+     "why": "Papilloedema needs urgent investigation, and cerebral sinus thrombosis has not been excluded."
+    },
+    {
+     "t": "Ambulatory blood pressure monitoring",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      15
+     ],
+     "why": "Blood pressure is measured in papilloedema to exclude malignant hypertension, and hers is normal."
+    }
+   ],
+   "idea": "In papilloedema, CT or MR venography is mandatory to exclude cerebral sinus thrombosis."
+  },
+  {
+   "id": "iih-sba-vision",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When vision is at risk",
+   "stem": "A 31-year-old woman was diagnosed with idiopathic intracranial hypertension last month. Over four days her vision has become much worse. Visual acuity and visual fields have fallen in both eyes since her last visit and the papilloedema is severe. She takes acetazolamide.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Urgent diversion of cerebrospinal fluid",
+     "role": "key",
+     "rows": [
+      25,
+      26
+     ]
+    },
+    {
+     "t": "Serial lumbar punctures",
+     "role": "do not",
+     "rows": [
+      27,
+      25
+     ],
+     "why": "These are not recommended for IIH, because the fluid is rapidly replaced."
+    },
+    {
+     "t": "Prolonged oral prednisolone",
+     "role": "do not",
+     "rows": [
+      28,
+      25
+     ],
+     "why": "Corticosteroids are not recommended for fulminant IIH, and a prolonged course causes weight gain."
+    },
+    {
+     "t": "Referral for weight management alone",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      25
+     ],
+     "why": "Weight loss modifies the disease, but declining vision needs surgery."
+    },
+    {
+     "t": "Review of visual fields in a month",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "When visual function is declining, acute treatment to preserve vision is surgical."
+    }
+   ],
+   "idea": "When visual function is declining in IIH, acute treatment to preserve vision is surgical."
+  },
+  {
+   "id": "iih-sba-disease",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Weight first",
+   "stem": "A 29-year-old woman has definite idiopathic intracranial hypertension after normal imaging and a raised opening pressure. She has mild papilloedema, and her visual acuity and fields are normal and stable. Her BMI is 38. She asks what will treat the condition itself.",
+   "task": "Which treatment modifies the disease?",
+   "options": [
+    {
+     "t": "Weight loss",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "Acetazolamide",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "It could be prescribed for symptoms, but evidence is limited; weight loss is the only disease-modifying therapy."
+    },
+    {
+     "t": "Ventriculoperitoneal shunt",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "This is for declining vision, and hers is normal and stable."
+    },
+    {
+     "t": "Regular codeine",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Opioids should not be prescribed for headaches in IIH."
+    },
+    {
+     "t": "Monthly lumbar puncture",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Serial lumbar punctures are not recommended; relief is typically short lived."
+    }
+   ],
+   "idea": "Weight loss is the only disease-modifying therapy in typical IIH."
+  },
+  {
+   "id": "iih-sba-cranial",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Who gets it, and how it shows",
+   "stem": "A 25-year-old woman with headache and bilateral papilloedema is thought to have idiopathic intracranial hypertension. MRI and venography are being arranged.",
+   "task": "Which additional finding should most prompt a different diagnosis?",
+   "options": [
+    {
+     "t": "Loss of sensation over the left cheek",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Horizontal double vision",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      9
+     ],
+     "why": "This is a recognised symptom of IIH, and the sixth nerve can be affected."
+    },
+    {
+     "t": "Pulsatile tinnitus",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "This is a recognised symptom of IIH."
+    },
+    {
+     "t": "Weakness of left eye abduction",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This suggests a sixth nerve palsy, the one cranial nerve typically involved in IIH."
+    },
+    {
+     "t": "Brief darkening of vision on bending",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      8
+     ],
+     "why": "Transient visual obscurations are a recognised symptom of raised intracranial pressure."
+    }
+   ],
+   "idea": "In suspected IIH the sixth is typically the only cranial nerve affected; others should prompt an alternative diagnosis."
+  },
+  {
+   "id": "iih-sba-lp",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "When vision is at risk",
+   "stem": "A 33-year-old woman with idiopathic intracranial hypertension felt much better for a day after her diagnostic lumbar puncture, but the headache has returned. She asks to have one every month instead of other treatment.",
+   "task": "What best explains the return of her symptoms?",
+   "options": [
+    {
+     "t": "Cerebrospinal fluid is rapidly replaced",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "The opening pressure was read too early",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      27
+     ],
+     "why": "How the pressure is measured affects the reading, not how long relief lasts."
+    },
+    {
+     "t": "A venous sinus thrombosis has formed",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      27
+     ],
+     "why": "Venography excludes this at diagnosis; short-lived relief is typical after lumbar puncture."
+    },
+    {
+     "t": "Painkillers were used too often",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "This can cause medication overuse headache, but relief after lumbar puncture is typically brief anyway."
+    },
+    {
+     "t": "The composition of the fluid was abnormal",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      27
+     ],
+     "why": "Cerebrospinal fluid composition is normal in IIH."
+    }
+   ],
+   "idea": "Relief from lumbar puncture in IIH is typically short lived because the fluid removed is rapidly replaced."
+  }
+ ]
+}
