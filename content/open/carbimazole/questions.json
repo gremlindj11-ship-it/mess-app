@@ -1,0 +1,218 @@
+{
+ "topic": "Carbimazole",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "carb-sba-throat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 34-year-old woman with Graves' disease started carbimazole seven weeks ago. She has had a sore throat, mouth ulcers and a fever since yesterday. Temperature is 38.6 °C, heart rate 104 beats per minute and blood pressure 118/74 mmHg. Her tonsils are red with no pus. She has no cough.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Stop carbimazole and get an urgent full blood count",
+     "role": "key",
+     "rows": [
+      10,
+      11
+     ]
+    },
+    {
+     "t": "Continue carbimazole and get a throat swab result",
+     "role": "do not",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "These signs may mean agranulocytosis, so the medicine is stopped and blood is tested at once."
+    },
+    {
+     "t": "Stop carbimazole and start propylthiouracil today",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Agranulocytosis must be looked for first; another antithyroid drug is not recommended if it is found."
+    },
+    {
+     "t": "Continue carbimazole and give oral antibiotics",
+     "role": "do not",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "Continuing the likely cause is unsafe, and the neutrophil count is not known."
+    },
+    {
+     "t": "Stop carbimazole and get urgent thyroid tests",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      11
+     ],
+     "why": "Thyroid tests guide the dose; the urgent question is the neutrophil count."
+    }
+   ],
+   "idea": "A person taking carbimazole who gets a fever or sore throat needs blood tests immediately, and carbimazole should be stopped if agranulocytosis is suspected."
+  },
+  {
+   "id": "carb-sba-after",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 47-year-old man with Graves' disease has recovered from agranulocytosis caused by carbimazole. His neutrophil count is now normal. He still has palpitations and weight loss, with a suppressed TSH and a high free T4. He has no eye disease and does not want an operation.",
+   "task": "Which long-term treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Radioactive iodine",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Propylthiouracil",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Cross-reactivity between antithyroid drugs is highly likely, so another one is not recommended."
+    },
+    {
+     "t": "Low-dose carbimazole",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Giving an antithyroid drug again risks another episode of agranulocytosis."
+    },
+    {
+     "t": "Block and replace therapy",
+     "role": "do not",
+     "rows": [
+      7,
+      13
+     ],
+     "why": "This uses a medicine such as carbimazole, which he must avoid."
+    },
+    {
+     "t": "A beta blocker on its own",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This helps symptoms such as a fast heartbeat, but does not reduce hormone production."
+    }
+   ],
+   "idea": "After agranulocytosis from an antithyroid drug, radioactive iodine or thyroidectomy is advised for long-term control."
+  },
+  {
+   "id": "carb-sba-pregnant",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Pregnancy and other cautions",
+   "stem": "A 29-year-old woman with Graves' disease takes carbimazole and her thyroid tests are normal. She phones the surgery because a home pregnancy test today is positive. She feels well, has no fever or sore throat, and has enough tablets for a week.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Keep taking it and arrange an urgent review",
+     "role": "key",
+     "rows": [
+      22,
+      21
+     ]
+    },
+    {
+     "t": "Stop it today and arrange a scan",
+     "role": "do not",
+     "rows": [
+      22,
+      26
+     ],
+     "why": "Stopping without review lets thyroid hormone levels rise again."
+    },
+    {
+     "t": "Keep taking it until the routine review",
+     "role": "do not",
+     "rows": [
+      22,
+      18
+     ],
+     "why": "The risk is highest in the first trimester, so she should speak to a doctor as soon as possible."
+    },
+    {
+     "t": "Add levothyroxine and keep taking it",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "In pregnancy, carbimazole must be used without added thyroid hormones."
+    },
+    {
+     "t": "Stop it and take a beta blocker instead",
+     "role": "do not",
+     "rows": [
+      6,
+      26
+     ],
+     "why": "A beta blocker helps symptoms but does not control thyroid hormone levels."
+    }
+   ],
+   "idea": "Someone who becomes pregnant while taking carbimazole should keep taking it and speak to their doctor as soon as possible."
+  },
+  {
+   "id": "carb-sba-pancreatitis",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 55-year-old woman started carbimazole a month ago. She has sudden severe upper abdominal pain going through to her back, with vomiting. Lipase is ten times the upper limit of normal. She drinks no alcohol, ultrasound shows no gallstones, and calcium and triglycerides are normal. Her neutrophil count is normal.",
+   "task": "What is the most appropriate plan for carbimazole?",
+   "options": [
+    {
+     "t": "Stop it now and avoid it in future",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Stop it now and restart once lipase is normal",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "It should not be used in people who have had acute pancreatitis with it."
+    },
+    {
+     "t": "Continue it as her neutrophils are normal",
+     "role": "do not",
+     "rows": [
+      17,
+      9
+     ],
+     "why": "A normal count argues against agranulocytosis, but pancreatitis is a separate reason to stop."
+    },
+    {
+     "t": "Continue it at a lower dose",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Acute pancreatitis means stopping it immediately, whatever the dose."
+    },
+    {
+     "t": "Continue it and add a beta blocker",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      17
+     ],
+     "why": "A beta blocker may help thyroid symptoms, but carbimazole has to stop."
+    }
+   ],
+   "idea": "Carbimazole must be stopped immediately if acute pancreatitis occurs, and not used in people who have had acute pancreatitis with it before."
+  }
+ ]
+}

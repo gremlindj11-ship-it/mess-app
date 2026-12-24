@@ -1,0 +1,276 @@
+{
+ "topic": "Mallory-Weiss tear",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mwt-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Tear or rupture?",
+   "stem": "A 24-year-old man vomited about eight times after a party. His last two vomits contained bright red blood. He has no chest or abdominal pain. Heart rate is 88 beats per minute and blood pressure is 126/78 mmHg. His abdomen is soft. Haemoglobin and urea are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Mallory-Weiss tear",
+     "role": "key",
+     "rows": [
+      3,
+      13,
+      12
+     ]
+    },
+    {
+     "t": "Boerhaave syndrome",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "This causes severe pain with little blood."
+    },
+    {
+     "t": "Bleeding duodenal ulcer",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      3
+     ],
+     "why": "This is the commonest cause overall, but his blood appeared only after repeated vomiting."
+    },
+    {
+     "t": "Oesophageal varices",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "These bleed in people with cirrhosis, and he has no sign of liver disease."
+    },
+    {
+     "t": "Oesophageal cancer",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This usually causes progressive dysphagia in older people."
+    }
+   ],
+   "idea": "Mallory-Weiss tear usually results from prolonged vomiting, and pain is uncommon."
+  },
+  {
+   "id": "mwt-sba-active",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Resuscitate, then usually wait",
+   "stem": "A 46-year-old woman has repeated haematemesis after a day of retching. After intravenous fluids and blood, heart rate is 104 beats per minute and blood pressure is 106/64 mmHg. Endoscopy shows a longitudinal tear at the gastro-oesophageal junction with spurting blood.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Endoscopic haemostasis",
+     "role": "key",
+     "rows": [
+      29,
+      28
+     ]
+    },
+    {
+     "t": "Acid suppression and observation",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      29
+     ],
+     "why": "This suits a tear that has stopped bleeding; hers is spurting."
+    },
+    {
+     "t": "Intravenous tranexamic acid",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "This raises the risk of thromboembolism without improving mortality."
+    },
+    {
+     "t": "Surgical oversewing of the tear",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "Endoscopic treatment is the first choice for severe bleeding."
+    },
+    {
+     "t": "Transfer for embolisation",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "This can be used if necessary, but endoscopic treatment comes first."
+    }
+   ],
+   "idea": "In Mallory-Weiss syndrome with severe bleeding, endoscopic haemostasis is the first choice."
+  },
+  {
+   "id": "mwt-sba-cons",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Resuscitate, then usually wait",
+   "stem": "A 29-year-old woman vomited a small amount of blood after two days of gastroenteritis. She is well. Endoscopy the same day shows a shallow tear at the gastro-oesophageal junction with no bleeding. Haemoglobin is 134 g/L.",
+   "task": "What is the most appropriate management of the tear?",
+   "options": [
+    {
+     "t": "Acid suppression and observation",
+     "role": "key",
+     "rows": [
+      27,
+      28,
+      30
+     ]
+    },
+    {
+     "t": "Endoscopic clipping of the tear",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "This is for severe bleeding; her tear has stopped."
+    },
+    {
+     "t": "Endoscopic band ligation",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      27
+     ],
+     "why": "This is a standard treatment for varices."
+    },
+    {
+     "t": "Urgent surgical repair of the oesophagus",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      27
+     ],
+     "why": "This may be needed for a full-thickness rupture, not a shallow tear."
+    },
+    {
+     "t": "Helicobacter pylori eradication therapy",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      27
+     ],
+     "why": "This treats infection linked to ulcers, not a tear from vomiting."
+    }
+   ],
+   "idea": "A conservative approach is appropriate for most people with Mallory-Weiss syndrome."
+  },
+  {
+   "id": "mwt-sba-boer",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Tear or rupture?",
+   "stem": "A 53-year-old man had several forceful vomits after a large meal. He then developed severe chest pain. He has vomited a teaspoon of blood. Temperature is 37.9°C, heart rate 122 beats per minute and oxygen saturation 92% on air. The referral letter says 'Mallory-Weiss tear, for endoscopy'.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Chest CT with oral contrast",
+     "role": "key",
+     "rows": [
+      13,
+      14,
+      22
+     ]
+    },
+    {
+     "t": "Upper gastrointestinal endoscopy",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      13
+     ],
+     "why": "This is recommended when Boerhaave syndrome is unlikely, but severe pain with little blood suggests it."
+    },
+    {
+     "t": "Barium swallow",
+     "role": "do not",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Barium leaking through a full-thickness tear is harmful."
+    },
+    {
+     "t": "Oesophageal manometry",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This tests motility disorders such as achalasia, not acute rupture."
+    },
+    {
+     "t": "Ultrasound of the liver",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This looks for liver disease, which would not explain sudden severe chest pain."
+    }
+   ],
+   "idea": "Minimal haematemesis with more pain points to Boerhaave syndrome."
+  },
+  {
+   "id": "mwt-sba-sbo",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Blood after retching",
+   "stem": "A 71-year-old woman has vomited repeatedly for 2 days and now has streaks of blood in green vomit. She has colicky abdominal pain and has not passed flatus since yesterday. Her abdomen is distended. She had a hysterectomy 20 years ago. She is stable, and endoscopy shows a small tear at the gastro-oesophageal junction that is not bleeding.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "CT with intravenous contrast",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Discharge with a proton pump inhibitor",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      17
+     ],
+     "why": "The tear may settle, but this ignores the cause of her vomiting."
+    },
+    {
+     "t": "Repeat endoscopy tomorrow",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      19
+     ],
+     "why": "The tear has been seen and is not bleeding."
+    },
+    {
+     "t": "Colonoscopy after bowel preparation",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This would not show an obstruction of the small bowel, and the preparation could be harmful."
+    },
+    {
+     "t": "Oral antiemetic and fluids at home",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Colicky pain, distension and no flatus suggest obstruction, which needs hospital care."
+    }
+   ],
+   "idea": "When forceful, repeated vomiting comes before haematemesis, clinicians should keep a high suspicion for small bowel obstruction."
+  }
+ ]
+}

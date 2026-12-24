@@ -1,0 +1,320 @@
+{
+ "topic": "Leukaemia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "leuk-sba-apl",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating each type",
+   "stem": "A 38-year-old man has bleeding gums and widespread bruising. His platelets are low, his clotting times are prolonged and his fibrinogen is low. The blood film shows many abnormal promyelocytes. Genetic results will take two days.",
+   "task": "What is the most appropriate immediate treatment?",
+   "options": [
+    {
+     "t": "All-trans retinoic acid",
+     "role": "key",
+     "rows": [
+      35,
+      9
+     ]
+    },
+    {
+     "t": "Azacitidine with venetoclax",
+     "role": "elsewhere",
+     "rows": [
+      34
+     ],
+     "why": "This is for older people with acute myeloid leukaemia who cannot tolerate intensive chemotherapy."
+    },
+    {
+     "t": "A tyrosine kinase inhibitor",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "This is the main treatment for chronic myeloid leukaemia."
+    },
+    {
+     "t": "High-dose prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "Steroids are used in acute lymphoblastic leukaemia, before chemotherapy."
+    },
+    {
+     "t": "Supportive care until results return",
+     "role": "do not",
+     "rows": [
+      35
+     ],
+     "why": "In this subtype, treatment must be given as soon as the diagnosis is suspected."
+    }
+   ],
+   "idea": "In acute promyelocytic leukaemia, all-trans retinoic acid must be given as soon as the diagnosis is suspected."
+  },
+  {
+   "id": "leuk-sba-child",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "How acute leukaemia presents",
+   "stem": "A 4-year-old girl has two weeks of tiredness and leg pains. Her parents have noticed new bruises on her back and arms with no injury. She looks pale. She has no fever, no swelling of the face or neck, and is playing in the surgery.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Arrange an urgent blood count now",
+     "role": "key",
+     "rows": [
+      22,
+      15
+     ]
+    },
+    {
+     "t": "Review her again in four weeks",
+     "role": "do not",
+     "rows": [
+      22,
+      15
+     ],
+     "why": "Unexplained bruising in a child needs urgent assessment, and acute leukaemia usually appears over a few weeks."
+    },
+    {
+     "t": "Start iron and repeat bloods later",
+     "role": "do not",
+     "rows": [
+      15,
+      22
+     ],
+     "why": "Pallor with bruising and bone pain fits acute lymphoblastic leukaemia, so a blood count cannot wait."
+    },
+    {
+     "t": "Prescribe steroids for her leg pain",
+     "role": "do not",
+     "rows": [
+      32,
+      25
+     ],
+     "why": "Steroids are part of leukaemia treatment; the diagnosis must be made first."
+    },
+    {
+     "t": "Request a lumbar puncture first",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This may follow once acute lymphoblastic leukaemia has been diagnosed."
+    }
+   ],
+   "idea": "A child who is bleeding or bruising easily or for no reason needs an urgent appointment, because leukaemia can cause this."
+  },
+  {
+   "id": "leuk-sba-cll",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating each type",
+   "stem": "A 71-year-old woman has a blood count before a hip replacement. Her lymphocyte count is raised; her haemoglobin and platelets are normal. Blood tests confirm early chronic lymphocytic leukaemia. She feels well and has no enlarged nodes.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Regular review without treatment",
+     "role": "key",
+     "rows": [
+      36,
+      19
+     ]
+    },
+    {
+     "t": "Prompt anthracycline and cytarabine",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "This is intensive chemotherapy for fit people with acute myeloid leukaemia."
+    },
+    {
+     "t": "Prompt tyrosine kinase inhibitor for BCR::ABL1",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      7
+     ],
+     "why": "This targets the fusion protein in chronic myeloid leukaemia."
+    },
+    {
+     "t": "Prompt steroids then chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "This is the usual treatment of acute lymphoblastic leukaemia."
+    },
+    {
+     "t": "Prompt chemotherapy alone to achieve cure",
+     "role": "do not",
+     "rows": [
+      36,
+      37
+     ],
+     "why": "This leukaemia cannot be cured, and the main treatments, when needed, are targeted medicines."
+    }
+   ],
+   "idea": "Chronic lymphocytic leukaemia cannot be cured but can be controlled, and may not need treatment straight away."
+  },
+  {
+   "id": "leuk-sba-cml",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How chronic leukaemia presents",
+   "stem": "A 66-year-old man has three months of tiredness, night sweats and fullness in his upper abdomen. His spleen is large. His white cell count is very high, with a left shift and basophilia. Genetic testing shows the BCR::ABL1 fusion gene.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Chronic myeloid leukaemia",
+     "role": "key",
+     "rows": [
+      5,
+      7,
+      20
+     ]
+    },
+    {
+     "t": "Chronic lymphocytic leukaemia",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      19
+     ],
+     "why": "This is an expansion of B cells, so the blood count shows a high lymphocyte count."
+    },
+    {
+     "t": "Acute promyelocytic leukaemia",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This usually has the PML::RARA fusion."
+    },
+    {
+     "t": "Reactive rise from infection",
+     "role": "elsewhere",
+     "rows": [
+      46
+     ],
+     "why": "Most raised counts are reactive, but a marked rise with basophilia and this fusion gene is not."
+    },
+    {
+     "t": "Lymphoblastic lymphoma",
+     "role": "elsewhere",
+     "rows": [
+      47
+     ],
+     "why": "This is only nodal, often as a mediastinal mass."
+    }
+   ],
+   "idea": "Chronic myeloid leukaemia is characterised by the Philadelphia chromosome, which carries the BCR::ABL1 fusion gene."
+  },
+  {
+   "id": "leuk-sba-stasis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Emergencies and complications",
+   "stem": "A 59-year-old man with newly diagnosed acute myeloid leukaemia becomes confused and breathless, with blurred vision. His oxygen saturation is low. He has no fever. His white cell count is extremely high, and his potassium, phosphate and uric acid are normal.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Leukostasis",
+     "role": "key",
+     "rows": [
+      39
+     ]
+    },
+    {
+     "t": "Tumour lysis syndrome",
+     "role": "elsewhere",
+     "rows": [
+      41
+     ],
+     "why": "This threatens the kidneys, and his potassium, phosphate and uric acid are normal."
+    },
+    {
+     "t": "Infection from low counts",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      16
+     ],
+     "why": "This is common in acute myeloid leukaemia, but he has no fever and his white cell count is extremely high."
+    },
+    {
+     "t": "Autoimmune haemolytic anaemia",
+     "role": "elsewhere",
+     "rows": [
+      44
+     ],
+     "why": "This is the most frequent autoimmune cytopenia in chronic lymphocytic leukaemia."
+    },
+    {
+     "t": "Central nervous system leukaemia",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This is less common in acute myeloid leukaemia, and it would not explain the low oxygen level."
+    }
+   ],
+   "idea": "Leukostasis usually presents with stroke-like symptoms, visual symptoms, chest pain, hypoxia or confusion."
+  },
+  {
+   "id": "leuk-sba-infect",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Emergencies and complications",
+   "stem": "A 74-year-old man has had untreated chronic lymphocytic leukaemia for five years. He has had four chest infections and two episodes of sinusitis this year. His neutrophil count is normal.",
+   "task": "What best explains his infections?",
+   "options": [
+    {
+     "t": "Impaired antibody production",
+     "role": "key",
+     "rows": [
+      43
+     ]
+    },
+    {
+     "t": "Leukocytes blocking small vessels",
+     "role": "elsewhere",
+     "rows": [
+      39
+     ],
+     "why": "This is leukostasis, which causes hypoxia, confusion and stroke-like symptoms."
+    },
+    {
+     "t": "Destruction of his red cells",
+     "role": "elsewhere",
+     "rows": [
+      44
+     ],
+     "why": "Autoimmune haemolytic anaemia can complicate this leukaemia, but it causes anaemia."
+    },
+    {
+     "t": "Arrest of promyelocyte maturation",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This happens in acute promyelocytic leukaemia."
+    },
+    {
+     "t": "Marrow damage from chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      37
+     ],
+     "why": "He has not had treatment; this leukaemia may not need it straight away."
+    }
+   ],
+   "idea": "In chronic lymphocytic leukaemia, dysfunctional B cells interfere with normal antibody production."
+  }
+ ]
+}

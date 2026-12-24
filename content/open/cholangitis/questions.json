@@ -1,0 +1,326 @@
+{
+ "topic": "Cholangitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cholang-sba-drain",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Drain the duct",
+   "stem": "A 68-year-old man with known gallstones was admitted yesterday with fever, jaundice and right upper quadrant pain. Ultrasound showed a dilated bile duct containing a stone. Despite intravenous fluids and piperacillin/tazobactam he is now confused, his blood pressure is 86/50 mmHg and his urine output is falling. He is being resuscitated.",
+   "task": "What is the most appropriate definitive step now?",
+   "options": [
+    {
+     "t": "Immediate biliary decompression by ERCP",
+     "role": "key",
+     "rows": [
+      31,
+      30
+     ]
+    },
+    {
+     "t": "MRCP to map the bile ducts",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      31
+     ],
+     "why": "MRCP helps to select patients for ERCP; he is deteriorating with a stone already seen, so it would delay drainage."
+    },
+    {
+     "t": "Laparoscopic cholecystectomy today",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "In severe cases surgery should wait until his general condition has improved."
+    },
+    {
+     "t": "Open surgical bile duct drainage",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      35
+     ],
+     "why": "Surgical drainage has higher morbidity and mortality, and is for when endoscopy is not feasible."
+    },
+    {
+     "t": "Change of antibiotics and review tomorrow",
+     "role": "do not",
+     "rows": [
+      29,
+      31
+     ],
+     "why": "Severe disease needs drainage together with antibiotics; waiting leaves the obstruction in place."
+    }
+   ],
+   "idea": "Patients with acute cholangitis who are deteriorating should have immediate decompression, with ERCP the method of choice."
+  },
+  {
+   "id": "cholang-sba-diagnosis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Bloods and the diagnosis",
+   "stem": "An 82-year-old woman is brought in lethargic and confused. She has no pain at rest but is tender in the right upper quadrant. Temperature is 38.9 °C. Bilirubin is 96 µmol/L, ALP is four times the upper limit of normal, neutrophils are raised and lipase is normal. Ultrasound shows a dilated common bile duct and a thin-walled gallbladder containing stones.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Acute cholangitis",
+     "role": "key",
+     "rows": [
+      13,
+      20
+     ]
+    },
+    {
+     "t": "Acute cholecystitis",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Jaundice in cholecystitis is usually mild; a higher bilirubin points to bile duct stones, cholangitis or Mirizzi syndrome."
+    },
+    {
+     "t": "Acute pancreatitis",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "A raised lipase would suggest pancreatitis; hers is normal."
+    },
+    {
+     "t": "Bile duct stone without infection",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      20
+     ],
+     "why": "Obstruction alone does not explain fever and raised neutrophils; systemic inflammation with cholestasis points to cholangitis."
+    },
+    {
+     "t": "Portal vein thrombosis",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      20
+     ],
+     "why": "This is a complication of cholangitis; it does not by itself account for inflammation, cholestasis and a dilated duct."
+    }
+   ],
+   "idea": "Older patients with acute cholangitis usually present with lethargy, confusion or delirium."
+  },
+  {
+   "id": "cholang-sba-imaging",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding the blockage",
+   "stem": "A 59-year-old woman has had rigors, dark urine and right upper quadrant pain for a day. She is jaundiced with a temperature of 39.1 °C, pulse 98 beats/min and blood pressure 128/76 mmHg. Bilirubin and ALP are raised. Blood cultures, fluids and antibiotics have been started.",
+   "task": "Which imaging test should be done first?",
+   "options": [
+    {
+     "t": "Abdominal ultrasound",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "CT of the abdomen",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "CT defines the cause and level of obstruction better, but ultrasound is the imaging study of choice."
+    },
+    {
+     "t": "MRCP",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "MRCP is the technique of choice after ultrasound, to select patients for ERCP."
+    },
+    {
+     "t": "Diagnostic ERCP",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "ERCP can drain the duct, but injecting contrast carries a risk of cholangitis and bacteraemia, so it is not the first look."
+    },
+    {
+     "t": "Percutaneous cholangiography",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      35
+     ],
+     "why": "This also carries the risks of contrast injection; the percutaneous route is for when endoscopy is not feasible."
+    }
+   ],
+   "idea": "Abdominal ultrasound is the imaging study of choice in acute cholangitis."
+  },
+  {
+   "id": "cholang-sba-why-sepsis",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A blocked duct that gets infected",
+   "stem": "A 71-year-old man with an untreated bile duct stone develops rigors and jaundice. Ultrasound shows a dilated common bile duct and a normal gallbladder wall. Lipase is normal. Blood cultures grow Escherichia coli.",
+   "task": "What best explains how the bacteria reached his blood?",
+   "options": [
+    {
+     "t": "Pus under pressure in the bile duct",
+     "role": "key",
+     "rows": [
+      8,
+      9
+     ]
+    },
+    {
+     "t": "Inflammation of the gallbladder wall",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      39
+     ],
+     "why": "Acute cholecystitis is a different diagnosis or a complication; his gallbladder wall is normal."
+    },
+    {
+     "t": "Infection of an inflamed pancreas",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "A raised lipase would suggest pancreatitis; his is normal."
+    },
+    {
+     "t": "Contrast forced into the duct",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Contrast injected under pressure can cause bacteraemia, but he has had no cholangiography."
+    },
+    {
+     "t": "Overgrowth in a blocked stent",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "A blocked biliary stent is a cause of cholangitis, but he has a stone and no stent."
+    }
+   ],
+   "idea": "In acute cholangitis, pus under pressure in the bile ducts leads to septicaemia."
+  },
+  {
+   "id": "cholang-sba-severity",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "Four patients on the ward and one in the emergency department have acute cholangitis from bile duct stones. The registrar is deciding who has severe (grade three) disease and needs decompression first.",
+   "task": "Which finding best identifies severe disease?",
+   "options": [
+    {
+     "t": "Rising creatinine with falling urine output",
+     "role": "key",
+     "rows": [
+      34,
+      31
+     ]
+    },
+    {
+     "t": "Raised bilirubin with a high ALP",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "These are the most common laboratory findings and support the diagnosis at any severity."
+    },
+    {
+     "t": "High fever with marked shivering",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "High-grade fever is the most common clinical feature, not a sign of organ failure."
+    },
+    {
+     "t": "Dilated duct containing a stone",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      4
+     ],
+     "why": "This supports the diagnosis and shows the usual cause; it does not grade severity."
+    },
+    {
+     "t": "Raised neutrophils with a high CRP",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "Inflammation supports the diagnosis; severe disease is marked by end-organ failure."
+    }
+   ],
+   "idea": "Severe acute cholangitis shows signs of end-organ failure and disseminated intravascular coagulation."
+  },
+  {
+   "id": "cholang-sba-stent",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Drain the duct",
+   "stem": "An 81-year-old woman with acute cholangitis is in intensive care on noradrenaline. She is about to have ERCP. MRCP earlier showed several large stones in the common bile duct. The endoscopist expects that clearing all of them would take a long time.",
+   "task": "What is the most appropriate plan for this procedure?",
+   "options": [
+    {
+     "t": "Place a biliary stent and clear stones later",
+     "role": "key",
+     "rows": [
+      36,
+      37
+     ]
+    },
+    {
+     "t": "Clear every stone during this procedure",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      36
+     ],
+     "why": "Stone removal is the definitive treatment, but in a critically ill patient a stent or drain may come first."
+    },
+    {
+     "t": "Cancel ERCP and operate on the duct",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "Surgical decompression has higher morbidity and mortality than endoscopic drainage."
+    },
+    {
+     "t": "Cancel ERCP and continue antibiotics alone",
+     "role": "do not",
+     "rows": [
+      29,
+      31
+     ],
+     "why": "Severe disease needs drainage together with antibiotics."
+    },
+    {
+     "t": "Remove the gallbladder straight after ERCP",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "In severe cases cholecystectomy should wait until the general condition improves or an interval has passed."
+    }
+   ],
+   "idea": "In critically ill patients with acute cholangitis, it may be advisable to place a nasobiliary drain or biliary stent first, until the patient is stabilised."
+  }
+ ]
+}

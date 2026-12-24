@@ -1,0 +1,276 @@
+{
+ "topic": "Thyroid cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "thyca-sba-us",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Ultrasound, then needle",
+   "stem": "A 44-year-old woman has noticed a painless lump low in the front of her neck. It is 2 cm across, firm and moves when she swallows. Her voice is normal and there are no enlarged lymph nodes. Her thyroid-stimulating hormone is 1.8 mU/L (normal 0.4 to 4.0).",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Ultrasound of the neck",
+     "role": "key",
+     "rows": [
+      14,
+      16
+     ]
+    },
+    {
+     "t": "Serum thyroglobulin",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "This should not be used when a nodule is first investigated; it is for follow-up."
+    },
+    {
+     "t": "Serum calcitonin",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      9
+     ],
+     "why": "This is for suspected medullary cancer; she has no flushing, diarrhoea or family history."
+    },
+    {
+     "t": "Diagnostic hemithyroidectomy",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This may follow indeterminate cytology; she has not had a scan or a sample yet."
+    },
+    {
+     "t": "Fine needle aspiration without a scan",
+     "role": "do not",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "Ultrasound comes first, because it shows whether a needle sample is needed."
+    }
+   ],
+   "idea": "Ultrasound of the nodule should be used to decide whether further tests are needed, including fine needle aspiration cytology."
+  },
+  {
+   "id": "thyca-sba-strid",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who to refer",
+   "stem": "A 76-year-old woman has had a goitre for 20 years. Over 3 weeks it has grown quickly and become hard. Since this morning she has had noisy breathing on inspiration, and she cannot lie flat. Oxygen saturation is 95% on air. She is seen at her GP surgery.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Immediate transfer to hospital",
+     "role": "key",
+     "rows": [
+      12,
+      11
+     ]
+    },
+    {
+     "t": "Urgent suspected cancer referral",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "This suits a voice change or a growing mass alone; stridor needs an immediate opinion."
+    },
+    {
+     "t": "Thyroid function tests and GP review",
+     "role": "do not",
+     "rows": [
+      12,
+      16
+     ],
+     "why": "Blood tests are part of the work-up, but they must not delay care of the airway."
+    },
+    {
+     "t": "Outpatient ultrasound this week",
+     "role": "do not",
+     "rows": [
+      14,
+      12
+     ],
+     "why": "Ultrasound is needed, but not before her airway has been assessed."
+    },
+    {
+     "t": "Trial of levothyroxine to shrink the goitre",
+     "role": "do not",
+     "rows": [
+      24,
+      12
+     ],
+     "why": "Hormone tablets are given after thyroid removal; they do not treat a threatened airway."
+    }
+   ],
+   "idea": "Someone with a thyroid nodule or goitre and airway compromise, including stridor, should be referred for an immediate opinion."
+  },
+  {
+   "id": "thyca-sba-mtc",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Medullary and anaplastic cancer",
+   "stem": "A 35-year-old man has a thyroid nodule and has had diarrhoea and flushing for months. His father had thyroid surgery and an adrenal tumour. Cytology shows medullary thyroid cancer, and his calcitonin is high. Total thyroidectomy is planned. Blood pressure is 168/98 mmHg.",
+   "task": "Which test is most important before surgery?",
+   "options": [
+    {
+     "t": "Plasma metanephrines",
+     "role": "key",
+     "rows": [
+      21,
+      5
+     ]
+    },
+    {
+     "t": "Serum thyroglobulin",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      4
+     ],
+     "why": "This is followed in differentiated cancer; medullary cancer comes from C cells and makes calcitonin."
+    },
+    {
+     "t": "Radioactive iodine scan",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      4
+     ],
+     "why": "This is used in cancers of follicular cells, not in C cell cancer."
+    },
+    {
+     "t": "Core biopsy of the nodule",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This separates lymphoma from anaplastic cancer; his diagnosis is already known."
+    },
+    {
+     "t": "Bone density scan",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This matters during long-term TSH suppression, not before surgery."
+    }
+   ],
+   "idea": "Before surgery for known or suspected medullary thyroid cancer, everyone should have serum calcitonin and biochemical screening for phaeochromocytoma."
+  },
+  {
+   "id": "thyca-sba-tg",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "After treatment",
+   "stem": "A 50-year-old woman had a total thyroidectomy and radioactive iodine for papillary thyroid cancer 3 years ago. She takes levothyroxine and feels well. Her thyroglobulin was undetectable for 2 years, but has risen on each of the last 3 tests. TSH is low, as planned. She has no thyroglobulin antibodies.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Recurrence of the cancer",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Too high a dose of levothyroxine",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      24
+     ],
+     "why": "A high dose lowers TSH, as planned here; it does not make thyroglobulin rise."
+    },
+    {
+     "t": "A new medullary thyroid cancer",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "This arises from C cells and makes calcitonin, not thyroglobulin."
+    },
+    {
+     "t": "Damage to the parathyroid glands",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This causes hypocalcaemia soon after surgery, not a late rise in thyroglobulin."
+    },
+    {
+     "t": "A normal result after radioactive iodine",
+     "role": "do not",
+     "rows": [
+      26,
+      22
+     ],
+     "why": "Thyroglobulin should stay low after total thyroidectomy and radioactive iodine."
+    }
+   ],
+   "idea": "After total thyroidectomy and radioactive iodine for thyroid cancer, a rising thyroglobulin is highly suspicious of recurrence."
+  },
+  {
+   "id": "thyca-sba-type",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Medullary and anaplastic cancer",
+   "stem": "A 72-year-old woman has had a goitre for many years. Over 4 weeks it has doubled in size and become hard and fixed. Her voice is hoarse and swallowing is difficult. She is breathing comfortably. Core biopsy shows a carcinoma, not a lymphoma.",
+   "task": "Which type of thyroid cancer is most likely?",
+   "options": [
+    {
+     "t": "Anaplastic",
+     "role": "key",
+     "rows": [
+      11,
+      30
+     ]
+    },
+    {
+     "t": "Papillary",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      7,
+      29
+     ],
+     "why": "This is the most common type, but thyroid cancer usually grows slowly and its outlook is excellent."
+    },
+    {
+     "t": "Follicular",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      29
+     ],
+     "why": "This is a differentiated cancer, usually found at surgery for a nodule."
+    },
+    {
+     "t": "Medullary",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      4
+     ],
+     "why": "This is suggested by flushing or diarrhoea and a raised calcitonin; she has neither symptom."
+    },
+    {
+     "t": "Papillary microcarcinoma",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      29
+     ],
+     "why": "This is a very small differentiated cancer and does not cause a fast-growing mass."
+    }
+   ],
+   "idea": "Anaplastic thyroid cancer often presents with a rapidly enlarging thyroid mass in a long-standing goitre."
+  }
+ ]
+}

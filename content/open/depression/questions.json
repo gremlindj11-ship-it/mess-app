@@ -1,0 +1,338 @@
+{
+ "topic": "Depression",
+ "writer": "claude",
+ "written": "2026-12-19",
+ "questions": [
+  {
+   "id": "dep-sba-sodium",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment steps up",
+   "stem": "An 82-year-old woman is confused and unsteady two weeks after starting sertraline for depression. She looks neither dehydrated nor fluid overloaded. Her sodium is 121 mmol/L; it was normal before treatment. Blood osmolality is low, and her urine is concentrated.",
+   "task": "What best explains her low sodium?",
+   "options": [
+    {
+     "t": "Increased antidiuretic hormone",
+     "role": "key",
+     "rows": [
+      20,
+      19,
+      21
+     ]
+    },
+    {
+     "t": "Serotonin excess in the nervous system",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      20
+     ],
+     "why": "This describes serotonin syndrome, which does not explain concentrated urine with a low sodium."
+    },
+    {
+     "t": "Blocked potassium channels in the heart",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      20
+     ],
+     "why": "This is how SSRIs can prolong the QT interval; it does not lower sodium."
+    },
+    {
+     "t": "Poor appetite caused by depression",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      19
+     ],
+     "why": "Depression can reduce appetite, but the timing soon after an SSRI and the concentrated urine fit SIADH."
+    },
+    {
+     "t": "Atrioventricular block from the drug",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      20
+     ],
+     "why": "This is a concern with tricyclics, and it affects heart rhythm, not sodium."
+    }
+   ],
+   "idea": "SSRIs can cause hyponatraemia, especially in the first weeks and in older people; serotonin may raise antidiuretic hormone and induce SIADH."
+  },
+  {
+   "id": "dep-sba-clonus",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Treatment steps up",
+   "stem": "A 34-year-old woman takes sertraline for depression. Two days after a second serotonergic medicine was added, she is agitated, sweating and shivering. Her temperature is 38.4°C, her reflexes are very brisk and she has ankle clonus. Her sodium and ECG are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Serotonin syndrome",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Hyponatraemia from sertraline",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      24
+     ],
+     "why": "SSRIs can lower sodium, but hers is normal, and clonus after a second serotonergic drug fits serotonin syndrome."
+    },
+    {
+     "t": "Tyramine hypertensive crisis",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      24
+     ],
+     "why": "This follows eating too much tyramine with a monoamine oxidase inhibitor, and nothing here suggests that."
+    },
+    {
+     "t": "Mania from bipolar disorder",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      24
+     ],
+     "why": "Mania is excessively high mood; it does not explain fever, brisk reflexes and clonus."
+    },
+    {
+     "t": "Common early SSRI side effects",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      24
+     ],
+     "why": "Agitation is a common SSRI side effect, but fever, brisk reflexes and clonus point to something more dangerous."
+    }
+   ],
+   "idea": "Serotonin syndrome is a potentially fatal excess of serotonin activity, and most cases involve a combination of serotonergic drugs."
+  },
+  {
+   "id": "dep-sba-oneweek",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment steps up",
+   "stem": "A 45-year-old man started sertraline eight days ago for moderate depression. He has mild nausea but is taking it every day. His mood has not changed and he asks if the medicine has failed. He has no thoughts of harming himself.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Continue sertraline and review progress",
+     "role": "key",
+     "rows": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "Switch to a different antidepressant",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      17
+     ],
+     "why": "Switching is considered after an adequate trial; the full effect takes several weeks to appear."
+    },
+    {
+     "t": "Add lithium to the sertraline",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      17
+     ],
+     "why": "Augmentation is for treatment-resistant depression, and this first trial has barely begun."
+    },
+    {
+     "t": "Add a second serotonergic antidepressant",
+     "role": "do not",
+     "rows": [
+      26,
+      24,
+      17
+     ],
+     "why": "It is too early to judge the first drug, and combining serotonergic drugs raises the risk of serotonin syndrome."
+    },
+    {
+     "t": "Refer for electroconvulsive therapy",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      17
+     ],
+     "why": "ECT is often reserved for advanced or urgent cases, such as severe or refractory depression."
+    }
+   ],
+   "idea": "The full therapeutic effects of an SSRI are not realised until several weeks after starting."
+  },
+  {
+   "id": "dep-sba-tricyclic",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment steps up",
+   "stem": "A 61-year-old man with major depressive disorder has not improved on two SSRIs. His psychiatrist plans to start nortriptyline. He has treated hypertension, and his brother has an inherited arrhythmia. He feels well apart from his depression.",
+   "task": "Which investigation is most important before the first dose?",
+   "options": [
+    {
+     "t": "Electrocardiogram",
+     "role": "key",
+     "rows": [
+      30,
+      29
+     ]
+    },
+    {
+     "t": "Serum sodium",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      30
+     ],
+     "why": "Low sodium is a particular concern with SSRIs; the key hazard of a tricyclic is to heart rhythm."
+    },
+    {
+     "t": "Serum cholesterol",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      30
+     ],
+     "why": "Raised cholesterol is a side effect of mirtazapine; the key hazard of a tricyclic is to heart rhythm."
+    },
+    {
+     "t": "Serum triglycerides",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      30
+     ],
+     "why": "Raised triglycerides are a side effect of mirtazapine; the key hazard of a tricyclic is to heart rhythm."
+    },
+    {
+     "t": "Serum potassium",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      30
+     ],
+     "why": "SSRIs block potassium channels, but a potassium level would not show existing conduction or QT problems."
+    }
+   ],
+   "idea": "A baseline ECG is essential with a tricyclic, especially in someone with cardiac risk factors."
+  },
+  {
+   "id": "dep-sba-ect",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Judging severity",
+   "stem": "A 68-year-old woman in hospital has severe depression with a fixed false belief that her organs have stopped working. Several treatments, including two antidepressants, have failed. She now barely eats or drinks and is becoming weak. She has capacity, and wants whatever is most likely to work quickly.",
+   "task": "Which treatment is most appropriate now?",
+   "options": [
+    {
+     "t": "Electroconvulsive therapy",
+     "role": "key",
+     "rows": [
+      33,
+      34
+     ]
+    },
+    {
+     "t": "Counselling",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      33
+     ],
+     "why": "A talking therapy may help mild depression that is not improving; this is severe and needs a rapid response."
+    },
+    {
+     "t": "Lithium augmentation",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      34
+     ],
+     "why": "Augmentation is often tried in treatment-resistant depression, but ECT is especially valuable when a rapid response is needed."
+    },
+    {
+     "t": "Switching to mirtazapine",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      17,
+      34
+     ],
+     "why": "Mirtazapine can increase appetite, but it is a second-line medicine and does not match ECT when a rapid response is needed."
+    },
+    {
+     "t": "Increasing the current dose",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      33
+     ],
+     "why": "This is usually considered after an initial trial falls short; several treatments have already failed here."
+    }
+   ],
+   "idea": "ECT is especially valuable in severe depression when a rapid response is needed, such as with psychotic features or severe functional decline."
+  },
+  {
+   "id": "dep-sba-mirtazapine",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment steps up",
+   "stem": "A 57-year-old man with depression could not tolerate two SSRIs. He is obese and has raised cholesterol and triglycerides that he is working hard to lower. He sleeps heavily and already feels drowsy in the day.",
+   "task": "Which antidepressant is most likely to make these problems worse?",
+   "options": [
+    {
+     "t": "Mirtazapine",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Citalopram",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      28
+     ],
+     "why": "Citalopram stands out among SSRIs for QT prolongation, not for weight gain, drowsiness and raised lipids."
+    },
+    {
+     "t": "Sertraline",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      28
+     ],
+     "why": "SSRIs cause less drowsiness, weight gain and lipid change than mirtazapine."
+    },
+    {
+     "t": "Paroxetine",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      28
+     ],
+     "why": "SSRIs cause less drowsiness, weight gain and lipid change than mirtazapine."
+    },
+    {
+     "t": "Venlafaxine",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This SNRI causes less drowsiness, weight gain and lipid change than mirtazapine."
+    }
+   ],
+   "idea": "Mirtazapine causes more drowsiness, weight gain and raised cholesterol and triglycerides than SSRIs and SNRIs."
+  }
+ ]
+}

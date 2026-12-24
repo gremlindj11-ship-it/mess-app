@@ -1,0 +1,209 @@
+{
+ "topic": "Pregabalin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "preg-sba-renal",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 72-year-old man with diabetic nerve pain has taken the same dose of pregabalin for a year. Over the past month his eGFR has fallen from 58 to 22. He is now drowsy, unsteady and breathing slowly. He takes no opioids or benzodiazepines.",
+   "task": "What best explains his symptoms?",
+   "options": [
+    {
+     "t": "Reduced renal clearance of pregabalin",
+     "role": "key",
+     "rows": [
+      11,
+      9
+     ]
+    },
+    {
+     "t": "Pregabalin withdrawal",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This follows sudden stopping, with anxiety, sweating and poor sleep."
+    },
+    {
+     "t": "Interaction with an opioid",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This can cause respiratory failure, but he takes no opioids."
+    },
+    {
+     "t": "Raised noradrenaline release",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "Pregabalin reduces noradrenaline release."
+    },
+    {
+     "t": "Anxiety disorder",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "Pregabalin treats this. It does not explain drowsiness and slow breathing."
+    }
+   ],
+   "idea": "Pregabalin clearance falls with creatinine clearance, so the dose should be reduced in renal impairment."
+  },
+  {
+   "id": "preg-sba-pregnancy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 27-year-old woman has taken pregabalin for epilepsy for three years and has been free of seizures for two. She tells her GP that she plans to try for a baby this year. She is using reliable contraception and takes no other medicines.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer urgently for specialist advice",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Stop pregabalin today",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Stopping suddenly in epilepsy can cause seizures that will not stop."
+    },
+    {
+     "t": "Stop contraception and continue",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "Pregabalin should be avoided in pregnancy unless clearly necessary, with effective contraception meanwhile."
+    },
+    {
+     "t": "Swap to an opioid",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "An opioid does not treat epilepsy, and together with pregabalin it is risky."
+    },
+    {
+     "t": "Check blood sugar weekly",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This applies to people with diabetes."
+    }
+   ],
+   "idea": "Anyone taking pregabalin for epilepsy who is planning a pregnancy needs urgent specialist advice."
+  },
+  {
+   "id": "preg-sba-stop",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 45-year-old man with generalised anxiety disorder ran out of pregabalin three days ago. He has sweating, nausea, pain and no sleep, and feels far more anxious than before he started treatment. His temperature and thyroid tests are normal.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Pregabalin withdrawal",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Pregabalin toxicity",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This would cause drowsiness and slow breathing, and he has stopped taking it."
+    },
+    {
+     "t": "A usual early side effect",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Sleepiness, dizziness and headaches are the most common, and usually mild."
+    },
+    {
+     "t": "Low blood sugar",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Pregabalin can affect blood sugar control in diabetes, which he does not have."
+    },
+    {
+     "t": "Opioid withdrawal",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "He was taking pregabalin, not an opioid."
+    }
+   ],
+   "idea": "Stopping pregabalin suddenly may cause severe withdrawal symptoms, whatever it is taken for."
+  },
+  {
+   "id": "preg-sba-misuse",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 36-year-old woman with sciatica asks for pregabalin because it helped a friend. She takes methadone after past heroin use and has been stable for four years. Her kidney function is normal, and she is not pregnant.",
+   "task": "What is the greatest danger of adding pregabalin?",
+   "options": [
+    {
+     "t": "Respiratory failure",
+     "role": "key",
+     "rows": [
+      12,
+      18
+     ]
+    },
+    {
+     "t": "Weight gain",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "This is a common side effect, but less dangerous than slow breathing with an opioid."
+    },
+    {
+     "t": "Memory problems",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "This is a common side effect, but less dangerous than slow breathing with an opioid."
+    },
+    {
+     "t": "Poor blood sugar control",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This matters in diabetes, which she does not have."
+    },
+    {
+     "t": "Congenital malformations",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "The risk follows use in the first trimester, and she is not pregnant."
+    }
+   ],
+   "idea": "Pregabalin with an opioid has been associated with respiratory failure, coma and death."
+  }
+ ]
+}

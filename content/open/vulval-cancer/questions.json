@@ -1,0 +1,268 @@
+{
+ "topic": "Vulval cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "vulval-sba-biopsy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Why it is missed",
+   "stem": "A 71-year-old woman has had vulval itching for a year. She was diagnosed with lichen sclerosus and has used a strong steroid ointment as advised for 4 months. The white patches have improved, but a firm, raised area on the left labium has not changed and now has a small ulcer. There is no discharge. The groin feels normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Biopsy of the ulcerated area",
+     "role": "key",
+     "rows": [
+      17,
+      18,
+      7
+     ]
+    },
+    {
+     "t": "A stronger steroid ointment",
+     "role": "do not",
+     "rows": [
+      19,
+      18
+     ],
+     "why": "Treating it as skin disease again could delay the diagnosis of cancer."
+    },
+    {
+     "t": "An antifungal cream",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "Cancer can resemble common skin conditions, so tissue is needed."
+    },
+    {
+     "t": "Radical vulvectomy",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      17
+     ],
+     "why": "Surgery follows a tissue diagnosis, and wide local excision is standard for early cancer."
+    },
+    {
+     "t": "Review in clinic in several months",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Delayed treatment worsens the prognosis."
+    }
+   ],
+   "idea": "Any suspicious lesion on the vulva should have a biopsy, because cancer often looks like an inflammatory skin condition."
+  },
+  {
+   "id": "vulval-sba-surgery",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Surgery first",
+   "stem": "A 68-year-old woman has a squamous cell carcinoma of the right labium majus, confirmed on biopsy. It is small and confined to the vulva. Examination and scans show no suspicious lymph nodes. She is fit, takes one tablet for high blood pressure and is worried about the effect of surgery on her sex life.",
+   "task": "Which treatment for the vulval lesion is most appropriate?",
+   "options": [
+    {
+     "t": "Wide local excision",
+     "role": "key",
+     "rows": [
+      22,
+      21
+     ]
+    },
+    {
+     "t": "Radical vulvectomy",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Local excision is equally effective and causes less psychosexual harm."
+    },
+    {
+     "t": "Radiotherapy alone",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      21
+     ],
+     "why": "Radiotherapy can replace surgery when surgery is not possible; she is fit for it."
+    },
+    {
+     "t": "Chemotherapy alone",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      21
+     ],
+     "why": "Chemotherapy is used around surgery, or when surgery is not possible."
+    },
+    {
+     "t": "Steroid ointment and review",
+     "role": "do not",
+     "rows": [
+      19,
+      21
+     ],
+     "why": "This treats skin disease; cancer has been confirmed and needs surgery."
+    }
+   ],
+   "idea": "Wide local excision is the standard treatment for early vulval cancer and is as effective as radical vulvectomy."
+  },
+  {
+   "id": "vulval-sba-node",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Surgery first",
+   "stem": "A 63-year-old woman with early squamous cell carcinoma of the vulva is discussing surgery to her groin. Scans show no suspicious nodes. Her surgeon suggests removing only the first draining node, found with a tracer, rather than all the nodes. She has read that removing everything must be safer.",
+   "task": "Which statement best supports the surgeon's plan?",
+   "options": [
+    {
+     "t": "Less lymphoedema, without worse survival",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Groin nodes are rarely the first site of spread",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "The inguinal and femoral nodes are the first site of spread."
+    },
+    {
+     "t": "Groin nodes do not affect the risk of death",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Their management is the most important factor in reducing deaths."
+    },
+    {
+     "t": "Better survival than with full node removal",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Survival is no worse, but it was not shown to be better."
+    },
+    {
+     "t": "Pelvic nodes are affected before those in the groin",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "The pelvic nodes are affected after the groin nodes."
+    }
+   ],
+   "idea": "Sentinel node biopsy lowers the risk of lymphoedema and wound problems, without worse survival or more groin recurrence."
+  },
+  {
+   "id": "vulval-sba-young",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How it shows itself",
+   "stem": "A 38-year-old woman who smokes has had a wart-like growth on the vulva for 5 months. It has not responded to wart treatment and now bleeds. She had treatment for high-grade cervical changes at 31 and takes medicines that suppress her immune system after a kidney transplant. The surrounding skin looks normal, with no white patches.",
+   "task": "Which diagnosis is most important to rule out?",
+   "options": [
+    {
+     "t": "HPV-related squamous cell carcinoma",
+     "role": "key",
+     "rows": [
+      5,
+      10,
+      9
+     ]
+    },
+    {
+     "t": "Cancer arising from lichen sclerosus",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This is mostly found after the menopause, and her skin has no white patches."
+    },
+    {
+     "t": "Basal cell carcinoma of the vulva",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This is one of the rarer types of vulval cancer."
+    },
+    {
+     "t": "Bartholin's gland adenocarcinoma",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This is one of the rarer types of vulval cancer."
+    },
+    {
+     "t": "Extramammary Paget's disease of the vulva",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This is one of the rarer types of vulval cancer."
+    }
+   ],
+   "idea": "HPV-related vulval cancer is usually found in younger women, and smoking and a weakened immune system may raise the risk."
+  },
+  {
+   "id": "vulval-sba-spread",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Prove it, then stage it",
+   "stem": "A 74-year-old woman has a cancer of the left labium, confirmed on biopsy. Before surgery she has an examination and scans to look for spread. She has lost no weight, her liver blood tests are normal, and she has no cough or bone pain.",
+   "task": "Which site is the cancer most likely to reach first?",
+   "options": [
+    {
+     "t": "Inguinal and femoral lymph nodes",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Pelvic lymph nodes",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "These are reached after the inguinal and femoral nodes."
+    },
+    {
+     "t": "Supraclavicular lymph nodes in the neck",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Spread is to the groin first, then the pelvis."
+    },
+    {
+     "t": "Lungs, through the bloodstream",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "The first spread is to lymph nodes in the groin."
+    },
+    {
+     "t": "Liver, through the portal vein",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "The first spread is to lymph nodes in the groin."
+    }
+   ],
+   "idea": "Vulval cancer spreads first to the inguinal and femoral lymph nodes, then to the pelvic nodes."
+  }
+ ]
+}

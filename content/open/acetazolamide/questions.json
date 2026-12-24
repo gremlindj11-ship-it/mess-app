@@ -1,0 +1,212 @@
+{
+ "topic": "Acetazolamide",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "aceta-sba-acidosis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 66-year-old woman takes several medicines for her eyes, heart and joints. She has been tired and off her food for a month, with tingling fingers. Blood tests show a low bicarbonate and a low pH, with normal glucose and lactate. Her urine is alkaline.",
+   "task": "Which of her medicines is the most likely cause?",
+   "options": [
+    {
+     "t": "Acetazolamide",
+     "role": "key",
+     "rows": [
+      5,
+      14
+     ]
+    },
+    {
+     "t": "Furosemide",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This is a loop diuretic; loss of bicarbonate with alkaline urine points to carbonic anhydrase inhibition."
+    },
+    {
+     "t": "Dorzolamide eye drops",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This is a related drug, but as eye drops it has fewer effects on the rest of the body."
+    },
+    {
+     "t": "Amlodipine",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This does not make the kidney lose bicarbonate."
+    },
+    {
+     "t": "Paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This does not make the kidney lose bicarbonate or turn the urine alkaline."
+    }
+   ],
+   "idea": "Acetazolamide makes the kidney lose bicarbonate, which causes alkaline urine and metabolic acidosis."
+  },
+  {
+   "id": "aceta-sba-eye",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 71-year-old man has sudden, severe pain in one eye, with haloes around lights and vomiting. The pressure in the eye is very high. He is given acetazolamide with eye drops, and the pressure falls over the next few hours.",
+   "task": "How does acetazolamide lower the pressure in his eye?",
+   "options": [
+    {
+     "t": "It reduces the formation of aqueous humour",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "It draws water out of the eye by osmosis",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is how an osmotic diuretic such as mannitol works."
+    },
+    {
+     "t": "It lowers his blood pressure by diuresis",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "It is only a weak diuretic, and its effect on the eye does not depend on this."
+    },
+    {
+     "t": "It narrows the pupil and opens the angle",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "It acts on fluid formation and not on the pupil."
+    },
+    {
+     "t": "It reduces swelling as a steroid does",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      4
+     ],
+     "why": "It is a carbonic anhydrase inhibitor, not a steroid."
+    }
+   ],
+   "idea": "Carbonic anhydrase inhibitors lower the pressure in the eye by reducing the formation of aqueous humour."
+  },
+  {
+   "id": "aceta-sba-anuria",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cautions",
+   "stem": "A 58-year-old woman is on a ward taking acetazolamide for glaucoma. The nurse reports that she has passed no urine since yesterday, although she is drinking. Her bladder is empty on a scan, and her creatinine has doubled. Her blood pressure is normal.",
+   "task": "What should be done with her acetazolamide?",
+   "options": [
+    {
+     "t": "Stop it at once",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Double it to restore urine flow",
+     "role": "do not",
+     "rows": [
+      6,
+      18
+     ],
+     "why": "It is only a weak diuretic and may itself be the cause."
+    },
+    {
+     "t": "Continue it and add mannitol",
+     "role": "do not",
+     "rows": [
+      18,
+      25
+     ],
+     "why": "The drug may have formed crystals in the kidneys, so it should be stopped."
+    },
+    {
+     "t": "Continue it with extra fluids",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Sudden loss of urine output on this drug should lead to stopping it."
+    },
+    {
+     "t": "Halve it and recheck in a week",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Waiting risks further kidney damage; it should be stopped at once."
+    }
+   ],
+   "idea": "Sudden loss of urine output on acetazolamide should lead to stopping it at once, because crystals can cause acute kidney failure."
+  },
+  {
+   "id": "aceta-sba-allergy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions",
+   "stem": "A 62-year-old man needs urgent treatment for acute angle-closure glaucoma. His notes list a rash after trimethoprim with sulfamethoxazole ten years ago, mild asthma as a child, and a penicillin allergy in his brother. The team is considering acetazolamide.",
+   "task": "Which part of his history is most relevant to this drug?",
+   "options": [
+    {
+     "t": "His rash after a sulfonamide",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "His childhood asthma",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is not among the cautions; a past reaction to a sulfonamide is."
+    },
+    {
+     "t": "His brother's allergy",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "An allergy in a relative, to an unrelated antibiotic, does not bear on this drug."
+    },
+    {
+     "t": "His age",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      8
+     ],
+     "why": "His age is not a caution, and this drug group is standard treatment in many cases."
+    },
+    {
+     "t": "None of it",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "A past sulfonamide reaction means a possible risk, although a reaction is unlikely."
+    }
+   ],
+   "idea": "People with a past sulfonamide reaction should be considered at possible risk of reacting to acetazolamide, although this is unlikely."
+  }
+ ]
+}

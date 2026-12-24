@@ -1,0 +1,268 @@
+{
+ "topic": "Candidiasis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "candid-sba-oesophagus",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating superficial disease",
+   "stem": "A 42-year-old man with untreated HIV has had pain on swallowing for a week, with discomfort behind his breastbone. He has creamy white patches on his palate that wipe off. Endoscopy shows white plaques along the oesophagus. He can still swallow tablets.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Oral fluconazole",
+     "role": "key",
+     "rows": [
+      24,
+      16
+     ]
+    },
+    {
+     "t": "Nystatin suspension",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      24
+     ],
+     "why": "Topical nystatin suits mild to moderate mouth infection."
+    },
+    {
+     "t": "Miconazole oral gel",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      24
+     ],
+     "why": "A topical gel suits mild to moderate mouth infection."
+    },
+    {
+     "t": "Clotrimazole cream",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      24
+     ],
+     "why": "Creams are used for genital thrush, not for the oesophagus."
+    },
+    {
+     "t": "Observation without an antifungal",
+     "role": "do not",
+     "rows": [
+      24,
+      15
+     ],
+     "why": "Symptomatic oesophageal infection should be treated with a systemic antifungal."
+    }
+   ],
+   "idea": "Oesophageal candidiasis should always be treated with systemic rather than topical antifungals."
+  },
+  {
+   "id": "candid-sba-line",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Invasive candidiasis",
+   "stem": "A 61-year-old woman is on intensive care ten days after major bowel surgery. She has a fever despite broad-spectrum antibiotics. Blood cultures grow Candida albicans. She is fed through a central venous catheter and is stable. An echinocandin has been started.",
+   "task": "What should be done about the catheter?",
+   "options": [
+    {
+     "t": "Remove it as early as possible",
+     "role": "key",
+     "rows": [
+      27,
+      8
+     ]
+    },
+    {
+     "t": "Remove it only if the eyes are affected",
+     "role": "do not",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "Retinal examination is needed as well, but it does not decide catheter removal."
+    },
+    {
+     "t": "Keep it until antifungal treatment ends",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "By general agreement, indwelling central lines should come out as early as possible."
+    },
+    {
+     "t": "Keep it and add topical nystatin",
+     "role": "do not",
+     "rows": [
+      27,
+      19
+     ],
+     "why": "Nystatin is for mild to moderate mouth infection."
+    },
+    {
+     "t": "Keep it unless repeat cultures are positive",
+     "role": "do not",
+     "rows": [
+      27,
+      18
+     ],
+     "why": "Blood cultures can miss infection, and early removal is advised in all patients."
+    }
+   ],
+   "idea": "In candidaemia, indwelling central venous catheters should be removed as early as possible."
+  },
+  {
+   "id": "candid-sba-eye",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Where it can spread",
+   "stem": "A 35-year-old man is improving on treatment for candidaemia after abdominal surgery. His fever has settled and repeat cultures are negative. He has no visual symptoms, a normal heart valve history and no murmur.",
+   "task": "Which further assessment does he need?",
+   "options": [
+    {
+     "t": "Retinal examination",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Oesophageal endoscopy",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This is for painful or difficult swallowing; he has none."
+    },
+    {
+     "t": "Scraping of the oral mucosa",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This helps with white patches in the mouth."
+    },
+    {
+     "t": "Swab of genital discharge",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is used when thrush is unclear or keeps coming back."
+    },
+    {
+     "t": "Testing of his sexual partner",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "Partners matter in thrush only if they have symptoms."
+    }
+   ],
+   "idea": "Everyone with candidaemia should have a retinal examination by an experienced ophthalmologist."
+  },
+  {
+   "id": "candid-sba-white",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Mouth and oesophagus",
+   "stem": "A 66-year-old man who smokes has a white patch inside his left cheek. It has been there for four months and is painless. It does not come off when scraped with a wooden spatula. A biopsy shows fungal hyphae deep in the tissue.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Chronic hyperplastic candidiasis",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Pseudomembranous candidiasis",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "These white patches come off easily with gentle scraping."
+    },
+    {
+     "t": "Denture stomatitis",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This gives red areas limited to the mucosa under a denture."
+    },
+    {
+     "t": "Oesophageal candidiasis",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This most commonly causes painful swallowing and pain behind the breastbone."
+    },
+    {
+     "t": "Candida infection of the skin folds",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This affects skin folds with a red, itchy or painful rash."
+    }
+   ],
+   "idea": "White deposits that cannot be scraped off suggest chronic hyperplastic candidiasis."
+  },
+  {
+   "id": "candid-sba-echino",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Invasive candidiasis",
+   "stem": "A 57-year-old man has been on intensive care for three weeks with pancreatitis and parenteral feeding. He is febrile and needs a vasopressor. Blood cultures have grown yeast, reported as Candida; the species is awaited. His central line is being changed.",
+   "task": "What is the most appropriate antifungal to start now?",
+   "options": [
+    {
+     "t": "Intravenous caspofungin",
+     "role": "key",
+     "rows": [
+      25,
+      26
+     ]
+    },
+    {
+     "t": "Oral nystatin",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "Topical nystatin is for mild to moderate mouth infection."
+    },
+    {
+     "t": "Miconazole oral gel",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "A topical gel is for mild to moderate mouth infection."
+    },
+    {
+     "t": "None until sensitivities return",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "Delay in appropriate antifungal treatment is associated with higher mortality."
+    },
+    {
+     "t": "Oral fluconazole",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      25
+     ],
+     "why": "Fluconazole is commonly used for severe mouth infection; echinocandins come first in most invasive disease."
+    }
+   ],
+   "idea": "Echinocandins are recommended first for most forms of invasive candidiasis."
+  }
+ ]
+}

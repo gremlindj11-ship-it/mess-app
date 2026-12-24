@@ -1,0 +1,163 @@
+{
+ "topic": "Gout",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "gout-sba-flare",
+   "kind": "next step",
+   "story_step": "Treatment and prevention",
+   "stem": "A 58-year-old man wakes with sudden severe pain in his right big toe. The joint is hot, swollen and red. He has no fever, feels otherwise well and can eat normally. He has had a similar episode before.",
+   "task": "What is the most appropriate first treatment for this flare?",
+   "options": [
+    {
+     "t": "An NSAID such as ibuprofen",
+     "role": "key",
+     "rows": [
+      8,
+      3
+     ]
+    },
+    {
+     "t": "Steroid tablets straight away",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Steroid tablets or an injection are offered if pain and swelling do not improve with an NSAID."
+    },
+    {
+     "t": "Start uric acid-lowering medication alone",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      8
+     ],
+     "why": "Uric acid-lowering medication is for frequent attacks or high uric acid, not to treat a flare."
+    },
+    {
+     "t": "Wait until the pain settles before treating",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Treatment should be sought immediately as a flare starts."
+    },
+    {
+     "t": "Avoid sugary snacks alone",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      8
+     ],
+     "why": "Healthy choices may reduce later attacks, but the flare itself is treated with an NSAID."
+    }
+   ],
+   "idea": "Gout flares are usually treated with an NSAID such as ibuprofen; steroid tablets or an injection may be offered if pain and swelling do not improve."
+  },
+  {
+   "id": "gout-sba-ult",
+   "kind": "safety",
+   "story_step": "Treatment and prevention",
+   "stem": "A 62-year-old man with gout started uric acid-lowering medication after several flares in a year. Three months later he has had no flares and feels well. He asks whether he can stop the tablets now.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Keep taking them regularly",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Stop them now that he is well",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Uric acid-lowering medication should be taken regularly even when symptoms resolve."
+    },
+    {
+     "t": "Take them only during a flare",
+     "role": "do not",
+     "rows": [
+      9,
+      8
+     ],
+     "why": "Flares are treated with an NSAID; uric acid-lowering medication is taken regularly."
+    },
+    {
+     "t": "Switch to ibuprofen every day",
+     "role": "do not",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "Ibuprofen treats flares; it does not replace regular uric acid-lowering medication."
+    },
+    {
+     "t": "Halve the dose now he is well",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Uric acid-lowering medication should be taken regularly even when symptoms resolve."
+    }
+   ],
+   "idea": "Frequent attacks or high uric acid may need uric acid-lowering medication, which should be taken regularly even when symptoms go."
+  },
+  {
+   "id": "gout-sba-infection",
+   "kind": "safety",
+   "story_step": "A gout flare",
+   "stem": "A 70-year-old woman has had a hot, swollen, painful knee for a day. The pain is getting worse, she feels hot and shivery, and she cannot eat because she feels sick.",
+   "task": "What is the most important concern?",
+   "options": [
+    {
+     "t": "A joint infection needing urgent care",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "A typical gout flare",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      5
+     ],
+     "why": "Gout causes a hot swollen joint, but worsening pain, shivers and not eating can mean a joint infection."
+    },
+    {
+     "t": "Tophi from long-term gout",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      5
+     ],
+     "why": "Tophi are hard lumps from repeated untreated attacks, not an acute illness with shivers."
+    },
+    {
+     "t": "Kidney stones from high uric acid",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      5
+     ],
+     "why": "Kidney stones are a long-term complication; her picture suggests a joint infection."
+    },
+    {
+     "t": "Osteoarthritis of the knee",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      5
+     ],
+     "why": "Osteoarthritis is a gout risk factor, but fever and feeling very unwell suggest infection."
+    }
+   ],
+   "idea": "With sudden joint pain and swelling, worsening pain, a very high temperature, shivers or not eating can mean a joint infection that needs urgent care."
+  }
+ ]
+}

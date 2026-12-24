@@ -1,0 +1,337 @@
+{
+ "topic": "Hyponatraemia",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hypon-sba-seizure",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 48-year-old woman drank large volumes of water with bowel preparation yesterday. She has vomited since this morning and has just had a generalised seizure. She remains drowsy. Glucose is 5.8 mmol/L, serum sodium 113 mmol/L and serum osmolality 238 mOsm/kg.",
+   "task": "What is the most appropriate immediate treatment of her low sodium?",
+   "options": [
+    {
+     "t": "Hypertonic saline bolus",
+     "role": "key",
+     "rows": [
+      33,
+      35
+     ]
+    },
+    {
+     "t": "Isotonic saline infusion",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      35
+     ],
+     "why": "This is for hypovolaemia without severe symptoms; she needs a small, rapid rise in sodium."
+    },
+    {
+     "t": "Fluid restriction",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      35
+     ],
+     "why": "This suits SIADH without severe symptoms; it will not reduce cerebral oedema quickly."
+    },
+    {
+     "t": "Intravenous desmopressin",
+     "role": "elsewhere",
+     "rows": [
+      45,
+      33
+     ],
+     "why": "This prevents further loss of free water when a correction limit is approached; correction has not begun."
+    },
+    {
+     "t": "Intravenous furosemide",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      33
+     ],
+     "why": "Diuretics are used in hypervolaemic states, not for a seizure caused by hyponatraemia."
+    }
+   ],
+   "idea": "Severe symptoms of hyponatraemia, such as seizures, are treated with a bolus of hypertonic saline that can be repeated."
+  },
+  {
+   "id": "hypon-sba-thiazide",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "An 81-year-old woman feels a little unsteady. She started bendroflumethiazide three weeks ago. She is alert and orientated, with moist mucous membranes, no oedema and no postural drop. Serum sodium is 125 mmol/L; it was 138 mmol/L last month.",
+   "task": "What is the most appropriate first action?",
+   "options": [
+    {
+     "t": "Stop the bendroflumethiazide",
+     "role": "key",
+     "rows": [
+      39,
+      11
+     ]
+    },
+    {
+     "t": "Give a hypertonic saline bolus",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      34
+     ],
+     "why": "This is for symptoms of encephalopathy; she is alert and orientated."
+    },
+    {
+     "t": "Start intravenous furosemide",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      39
+     ],
+     "why": "Diuretics help in hypervolaemic states; she has no oedema."
+    },
+    {
+     "t": "Give subcutaneous desmopressin",
+     "role": "elsewhere",
+     "rows": [
+      45,
+      39
+     ],
+     "why": "This is used when a correction limit is approached during treatment."
+    },
+    {
+     "t": "Restrict her fluid intake",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      28
+     ],
+     "why": "This is for SIADH, which cannot be diagnosed until recent diuretic use has been considered."
+    }
+   ],
+   "idea": "Thiazides are a classic cause of severe hyponatraemia in older patients, and offending drugs should be stopped."
+  },
+  {
+   "id": "hypon-sba-saline-falls",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 67-year-old man with small cell lung cancer has a serum sodium of 123 mmol/L. After a litre of isotonic saline it is 119 mmol/L. He looks well hydrated and drinks under a litre a day. Serum osmolality is 250 mOsm/kg, urine osmolality 560 mOsm/kg and urine sodium 70 mmol/L. Glucose and a CT head are normal.",
+   "task": "What best explains the change in his sodium after the infusion?",
+   "options": [
+    {
+     "t": "Persistent antidiuretic hormone secretion",
+     "role": "key",
+     "rows": [
+      38,
+      6,
+      8
+     ]
+    },
+    {
+     "t": "Loss of salt from intracranial disease",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      38
+     ],
+     "why": "Cerebral salt wasting causes hypovolaemia with disease inside the skull; he is well hydrated and his CT is normal."
+    },
+    {
+     "t": "Interference from raised blood lipids",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      38
+     ],
+     "why": "In pseudohyponatraemia the osmolality stays normal; his is low."
+    },
+    {
+     "t": "Movement of water out of cells",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      38
+     ],
+     "why": "Hyperglycaemia does this; his glucose is normal."
+    },
+    {
+     "t": "Excessive intake of water",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      38
+     ],
+     "why": "This would give a very low urine osmolality; his is high and he drinks little."
+    }
+   ],
+   "idea": "Isotonic saline can lower serum sodium further in a patient with SIADH, because vasopressin secretion persists despite a low plasma osmolality."
+  },
+  {
+   "id": "hypon-sba-overcorrection",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Correcting it safely",
+   "stem": "A 55-year-old man with alcohol use disorder and malnutrition had a serum sodium of 109 mmol/L after a week of diarrhoea. He was given isotonic saline. Ten hours later he is alert, but is passing large volumes of dilute urine. His sodium has reached the limit set for the first day.",
+   "task": "What is the most appropriate change to his treatment?",
+   "options": [
+    {
+     "t": "Stop saline and give desmopressin",
+     "role": "key",
+     "rows": [
+      45,
+      43,
+      42
+     ]
+    },
+    {
+     "t": "Continue saline at the same rate",
+     "role": "do not",
+     "rows": [
+      40,
+      46
+     ],
+     "why": "Further rise risks osmotic demyelination, and he is at high risk."
+    },
+    {
+     "t": "Change to a hypertonic saline bolus",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      40
+     ],
+     "why": "This is for symptoms of encephalopathy; he is alert and already correcting too fast."
+    },
+    {
+     "t": "Stop saline and restrict oral fluids",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      45
+     ],
+     "why": "Fluid restriction raises sodium in SIADH; he needs the loss of free water to be stopped."
+    },
+    {
+     "t": "Continue saline and add furosemide",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      40
+     ],
+     "why": "Diuretics are for hypervolaemic states, and the saline would keep raising his sodium."
+    }
+   ],
+   "idea": "When the correction limit is approached, active treatment is stopped, and further loss of free water can be prevented with desmopressin."
+  },
+  {
+   "id": "hypon-sba-cortisol",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 44-year-old woman has had four months of tiredness, weight loss and loss of appetite. She takes no medicines. Blood pressure is 98/60 mmHg and she is not dehydrated. Serum sodium is 124 mmol/L, serum osmolality 256 mOsm/kg, urine osmolality 470 mOsm/kg and urine sodium 52 mmol/L. Thyroid-stimulating hormone and glucose are normal.",
+   "task": "Which test is needed before SIADH can be diagnosed?",
+   "options": [
+    {
+     "t": "Serum cortisol",
+     "role": "key",
+     "rows": [
+      28,
+      29
+     ]
+    },
+    {
+     "t": "Serum triglycerides",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      28
+     ],
+     "why": "This would matter if osmolality were normal, as in pseudohyponatraemia; hers is low."
+    },
+    {
+     "t": "Chest CT scan",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      28
+     ],
+     "why": "This can look for a cause of SIADH once other diagnoses have been excluded."
+    },
+    {
+     "t": "MRI of the brain",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      28
+     ],
+     "why": "Central nervous system disease can cause SIADH, but adrenal insufficiency must be excluded first."
+    },
+    {
+     "t": "Repeat urine osmolality",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      28
+     ],
+     "why": "This has already shown that vasopressin is acting on the kidney."
+    }
+   ],
+   "idea": "SIADH is a diagnosis of exclusion: adrenal insufficiency must be excluded with a serum cortisol."
+  },
+  {
+   "id": "hypon-sba-salt-wasting",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Finding the cause",
+   "stem": "A 52-year-old man is on day six after a subarachnoid haemorrhage. He is thirsty and has a dry mouth. His pulse is 112/min and blood pressure has fallen to 94/58 mmHg. Serum sodium is 124 mmol/L, urine osmolality 480 mOsm/kg and urine sodium 95 mmol/L. Cortisol and thyroid-stimulating hormone are normal.",
+   "task": "What is the most likely cause of his hyponatraemia?",
+   "options": [
+    {
+     "t": "Cerebral salt wasting",
+     "role": "key",
+     "rows": [
+      31
+     ]
+    },
+    {
+     "t": "Syndrome of inappropriate antidiuresis",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "The laboratory picture is similar, but volume is normal in SIADH; he is hypovolaemic."
+    },
+    {
+     "t": "Primary polydipsia",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      31
+     ],
+     "why": "Excess water intake gives a very low urine osmolality."
+    },
+    {
+     "t": "Secondary adrenal insufficiency",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      31
+     ],
+     "why": "This is often overlooked, but his cortisol is normal."
+    },
+    {
+     "t": "Decompensated heart failure",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      31
+     ],
+     "why": "This is an oedematous state; he is dry."
+    }
+   ],
+   "idea": "In disease inside the skull, cerebral salt wasting has a similar laboratory picture to SIADH but causes hypovolaemia."
+  }
+ ]
+}

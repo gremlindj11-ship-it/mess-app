@@ -1,0 +1,391 @@
+{
+ "topic": "Tonsillitis",
+ "writer": "claude",
+ "written": "2026-12-14",
+ "questions": [
+  {
+   "id": "to-quinsy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Quinsy",
+   "stem": "A 24-year-old with tonsillitis has a sore throat that is quickly getting worse. She cannot swallow and can hardly open her mouth.",
+   "task": "What should she do?",
+   "options": [
+    {
+     "t": "Call 999 or go to A&E",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Ask a pharmacist for lozenges",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "A sore throat that quickly gets worse, being unable to swallow and difficulty opening the mouth are signs of quinsy, which need a 999 call or a trip to A&E."
+    },
+    {
+     "t": "Book a routine GP appointment",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Signs of quinsy need a 999 call or a trip to A&E."
+    }
+   ],
+   "idea": "A severe sore throat that quickly gets worse, with trouble swallowing, speaking, breathing or opening the mouth, may be quinsy and needs 999 or A&E."
+  },
+  {
+   "id": "to-antibiotics",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A GP sees a teenager with tonsillitis and takes a throat swab to check for bacteria.",
+   "task": "When is the GP likely to prescribe antibiotics?",
+   "options": [
+    {
+     "t": "Usually after the results show bacterial tonsillitis",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Straight away, for every case of tonsillitis",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Most tonsillitis is viral and clears up on its own; antibiotics are for bacterial tonsillitis, usually after test results."
+    },
+    {
+     "t": "Only once the tonsils have been removed",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "A GP may prescribe antibiotics for bacterial tonsillitis, and removal of the tonsils is very rarely needed."
+    }
+   ],
+   "idea": "Most tonsillitis is viral and clears up on its own; a GP may prescribe antibiotics for bacterial tonsillitis, usually after test results."
+  },
+  {
+   "id": "to-sba-drain",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Quinsy",
+   "stem": "A 26-year-old man has had a sore throat for six days and has got worse over the last day. He is drooling, his voice is muffled and he can only open his mouth two centimetres. The left soft palate bulges and the uvula is pushed to the right. He is breathing comfortably with normal oxygen saturation.",
+   "task": "Alongside antibiotics and pain relief, what is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Needle aspiration by the ENT team",
+     "role": "key",
+     "rows": [
+      28,
+      27
+     ]
+    },
+    {
+     "t": "Elective tonsillectomy referral",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      28
+     ],
+     "why": "Tonsil removal is usually only for severe tonsillitis that keeps coming back; this collection of pus is usually drained now."
+    },
+    {
+     "t": "Epstein-Barr virus blood test",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      27
+     ],
+     "why": "This looks for glandular fever; one-sided bulging with trismus points to quinsy."
+    },
+    {
+     "t": "Throat swab and review in two days",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      29
+     ],
+     "why": "A swab looks for bacteria in tonsillitis; delay in quinsy may lead to airway obstruction or deep neck infection."
+    },
+    {
+     "t": "Discharge with a throat spray",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      29
+     ],
+     "why": "Sprays only ease a simple sore throat; quinsy needs hospital treatment."
+    }
+   ],
+   "idea": "Needle aspiration, incision and drainage, or both are the most frequently used treatments for quinsy."
+  },
+  {
+   "id": "to-sba-delayed",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 23-year-old woman has had a sore throat for five days, with fever since yesterday and a cough. Her tonsils are very red, with no pus. She is drinking well and is otherwise healthy, with no previous episodes. Her FeverPAIN score puts her at intermediate risk of streptococcal infection.",
+   "task": "Which plan is most appropriate?",
+   "options": [
+    {
+     "t": "Delayed antibiotic prescription",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Immediate intravenous antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "She is well and drinking; with an intermediate score, a delayed prescription can be given."
+    },
+    {
+     "t": "Same-day needle aspiration",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "This treats quinsy; she has no trismus, bulge or uvular deviation."
+    },
+    {
+     "t": "Referral for tonsillectomy",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This is usually only done for severe tonsillitis that keeps coming back; this is her first episode."
+    },
+    {
+     "t": "Two-week course of penicillin V",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      21
+     ],
+     "why": "Penicillin is the right drug when one is needed, but with an intermediate score a delayed prescription can be given."
+    }
+   ],
+   "idea": "In tonsillitis with an intermediate score, a delayed prescription can be given, used only if symptoms worsen or do not improve."
+  },
+  {
+   "id": "to-sba-serology",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Diagnosis",
+   "stem": "A 17-year-old boy has had fever, sore throat and marked tiredness for 12 days. He has enlarged tonsils and swollen glands in his neck, armpits and groin. A heterophile antibody (Monospot) test on day 4 was negative. He is drinking well and has no trismus.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Epstein-Barr virus serology",
+     "role": "key",
+     "rows": [
+      31,
+      30
+     ]
+    },
+    {
+     "t": "Throat swab for streptococci",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      30
+     ],
+     "why": "A swab can show bacteria, but widespread glands and long tiredness point to glandular fever."
+    },
+    {
+     "t": "CT scan of the neck",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      31
+     ],
+     "why": "This would be for suspected spread of a neck abscess; he has no trismus, bulge or uvular deviation."
+    },
+    {
+     "t": "Diagnostic needle aspiration",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "Aspiration is for quinsy; he has no signs of a collection."
+    },
+    {
+     "t": "No test, as glandular fever is excluded",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "The first test was done early in the illness, when false negatives are common."
+    }
+   ],
+   "idea": "The heterophile antibody test often gives false negatives early in glandular fever; when doubt persists, Epstein-Barr virus serology is useful."
+  },
+  {
+   "id": "to-sba-spleen",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How it feels",
+   "stem": "A 20-year-old student was diagnosed with glandular fever two weeks ago. During a rugby match she develops sudden severe pain in the left upper abdomen and left shoulder tip. She is pale, with pulse 124 and blood pressure 86/50. Her temperature is 37.1°C and she is not jaundiced.",
+   "task": "Which complication of her illness is most likely?",
+   "options": [
+    {
+     "t": "Splenic rupture",
+     "role": "key",
+     "rows": [
+      33
+     ]
+    },
+    {
+     "t": "Acute hepatitis",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "This can follow glandular fever but would cause right-sided discomfort or jaundice, not sudden collapse."
+    },
+    {
+     "t": "Myocarditis",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "Inflammation of the heart can occur, but it would not explain left upper abdominal and shoulder tip pain."
+    },
+    {
+     "t": "Sepsis",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "Sepsis can occur, but she has no fever and the pain began suddenly during contact sport."
+    },
+    {
+     "t": "Guillain-Barré syndrome",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "This causes progressive weakness, not abdominal pain and shock."
+    }
+   ],
+   "idea": "Glandular fever may lead to a ruptured spleen."
+  },
+  {
+   "id": "to-sba-cough",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Diagnosis",
+   "stem": "A 21-year-old man has had a sore throat for two days. He has a temperature of 38.4°C, a headache, a cough, tender glands at the front of the neck and white exudate on both tonsils.",
+   "task": "Which of his features makes a streptococcal cause less likely?",
+   "options": [
+    {
+     "t": "Cough",
+     "role": "key",
+     "rows": [
+      18,
+      20
+     ]
+    },
+    {
+     "t": "Fever",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "Fever scores a point for streptococcal infection."
+    },
+    {
+     "t": "Tonsillar exudate",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Exudate on the tonsils scores a point for streptococcal infection."
+    },
+    {
+     "t": "Tender neck glands",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Cervical lymph nodes score a point for streptococcal infection."
+    },
+    {
+     "t": "Seeking help early",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Attending rapidly scores a point on FeverPAIN."
+    }
+   ],
+   "idea": "People with strep throat typically do not present with a cough, and its absence scores a point on the Centor score."
+  },
+  {
+   "id": "to-sba-lemierre",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Quinsy",
+   "stem": "A 19-year-old woman was treated for quinsy with tablets alone and did not return for review. Eight days later she has rigors, a temperature of 39.6°C and pain and swelling along the left sternocleidomastoid muscle. Chest X-ray shows several small round shadows in both lungs. She has no stridor or central chest pain, and the mediastinum looks normal.",
+   "task": "Which complication best explains these findings?",
+   "options": [
+    {
+     "t": "Internal jugular vein thrombosis",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Mediastinitis",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This can follow quinsy but would cause chest pain and a widened mediastinum."
+    },
+    {
+     "t": "Glandular fever",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      33
+     ],
+     "why": "This causes widespread glands and tiredness, not one-sided pain along the muscle with septic lung lesions."
+    },
+    {
+     "t": "Necrotising fasciitis of the neck",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This causes rapidly spreading skin and soft tissue damage; it does not explain the lung shadows."
+    },
+    {
+     "t": "Upper airway obstruction",
+     "role": "elsewhere",
+     "rows": [
+      29
+     ],
+     "why": "This would cause stridor and trouble breathing, which she does not have."
+    }
+   ],
+   "idea": "Delayed or inadequate treatment of quinsy may lead to internal jugular vein thrombosis (Lemierre's syndrome)."
+  }
+ ]
+}

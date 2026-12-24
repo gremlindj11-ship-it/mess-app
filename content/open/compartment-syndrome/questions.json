@@ -1,0 +1,285 @@
+{
+ "topic": "Compartment syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "comp-sba-cast",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Release, then fasciotomy",
+   "stem": "A 13-year-old boy had a tibial shaft fracture put in a full plaster cast six hours ago. His leg pain is now severe despite repeated intravenous morphine. Passively moving his toes makes the pain much worse. His foot is warm, with normal sensation and a palpable pulse. The orthopaedic team is on its way.",
+   "task": "What should be done first?",
+   "options": [
+    {
+     "t": "Release the cast down to the skin",
+     "role": "key",
+     "rows": [
+      43,
+      9
+     ]
+    },
+    {
+     "t": "Increase the morphine and review tomorrow",
+     "role": "do not",
+     "rows": [
+      15,
+      43,
+      30
+     ],
+     "why": "Pain that persists despite analgesia is a warning sign, and surgery may be needed as soon as possible."
+    },
+    {
+     "t": "Wait for the pulse to disappear before acting",
+     "role": "do not",
+     "rows": [
+      19,
+      18,
+      43
+     ],
+     "why": "Pulselessness is rare and late, so a palpable pulse does not exclude the diagnosis."
+    },
+    {
+     "t": "Send a creatine kinase to confirm the diagnosis",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      43
+     ],
+     "why": "No blood marker is sensitive and specific enough to diagnose it."
+    },
+    {
+     "t": "Refer to physiotherapy for passive stretching",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      35,
+      43
+     ],
+     "why": "Pain on passive stretch is a sign of the condition; physiotherapy may follow surgery."
+    }
+   ],
+   "idea": "In a child with suspected acute compartment syndrome, remove all circumferential dressings, split casts to the skin and keep the limb at heart level."
+  },
+  {
+   "id": "comp-sba-fasc",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Release, then fasciotomy",
+   "stem": "A 30-year-old woman has a closed tibial fracture. An hour ago her cast and padding were fully removed, the leg was kept at heart level and she was given strong analgesia. Her calf is still tense and her pain is still severe, worse when her toes are moved. Pulses are present.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Emergency fasciotomy",
+     "role": "key",
+     "rows": [
+      30,
+      32,
+      17
+     ]
+    },
+    {
+     "t": "Anti-inflammatory painkillers and avoiding exercise",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      30
+     ],
+     "why": "These may help chronic compartment syndrome; hers is acute."
+    },
+    {
+     "t": "A looser cast and discharge home",
+     "role": "do not",
+     "rows": [
+      9,
+      30
+     ],
+     "why": "She has continuing signs of an acute emergency, and a cast can make it worse."
+    },
+    {
+     "t": "Skin grafting to the lower leg",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      30
+     ],
+     "why": "A graft may be needed to cover the wound after fasciotomy, not before."
+    },
+    {
+     "t": "Waiting for paraesthesia and pallor to develop",
+     "role": "do not",
+     "rows": [
+      18,
+      32
+     ],
+     "why": "These are mostly late signs, after prolonged ischaemia and nerve injury."
+    }
+   ],
+   "idea": "Acute compartment syndrome needs surgery as soon as possible, and an unnecessary fasciotomy is better than a late one."
+  },
+  {
+   "id": "comp-sba-icu",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Measuring the pressure",
+   "stem": "A 41-year-old man is sedated and ventilated after a motorcycle collision. He has a tibial fracture in a splint. The nurse notices that his lower leg has become more swollen. The dressings have been released, but the leg feels only slightly firm and the team cannot decide whether he needs an urgent operation.",
+   "task": "Which investigation is most helpful?",
+   "options": [
+    {
+     "t": "Compartment pressure measurement",
+     "role": "key",
+     "rows": [
+      22,
+      24
+     ]
+    },
+    {
+     "t": "Serum creatine kinase",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      22
+     ],
+     "why": "No blood marker is sensitive and specific enough to diagnose it."
+    },
+    {
+     "t": "Checking the foot pulses each day",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      22
+     ],
+     "why": "Pulselessness is rare and late, so present pulses would not exclude it."
+    },
+    {
+     "t": "Asking about pain when sedation is stopped",
+     "role": "do not",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "Altered mental state is a reason for late or missed diagnosis, so waiting is unsafe."
+    },
+    {
+     "t": "Passive stretch of the toes",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      22
+     ],
+     "why": "This relies on reported pain, which he cannot give, and is not a sensitive sign."
+    }
+   ],
+   "idea": "A pressure-measuring device is often used in unconscious patients, in whom clinical diagnosis is hard."
+  },
+  {
+   "id": "comp-sba-dark",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "If it is missed",
+   "stem": "A 35-year-old man was found after lying on his arm for many hours. He had a delayed forearm fasciotomy last night. This morning his urine is dark and he is passing very little. Creatinine is 310 µmol/L and potassium is 6.9 mmol/L. He has no fever and his blood pressure is normal.",
+   "task": "What best explains these results?",
+   "options": [
+    {
+     "t": "Myoglobin released from damaged muscle",
+     "role": "key",
+     "rows": [
+      38
+     ]
+    },
+    {
+     "t": "Infection of the fasciotomy wound",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      38
+     ],
+     "why": "Limb-threatening infection can follow a missed diagnosis, but he has no fever and this would not explain the dark urine."
+    },
+    {
+     "t": "Volkmann's ischaemic contracture",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      38
+     ],
+     "why": "This is an irreversible contracture of the forearm flexors, not a cause of kidney injury."
+    },
+    {
+     "t": "Chronic venous insufficiency",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      38
+     ],
+     "why": "This is a complication of fasciotomy but does not cause kidney injury or high potassium."
+    },
+    {
+     "t": "Injury to a nerve during surgery",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      38
+     ],
+     "why": "Nerve injury can complicate fasciotomy but would not change his potassium or creatinine."
+    }
+   ],
+   "idea": "Muscle damage can raise myoglobin and cause acute kidney injury and high potassium."
+  },
+  {
+   "id": "comp-sba-chronic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Pain that does not fit",
+   "stem": "A 20-year-old runner has had tight, aching pain in both shins for three months. It builds up gradually during each run and has always gone within half an hour of stopping. Between runs she has no pain. There has been no injury. Her legs look normal, with normal pulses, sensation and power at rest.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Chronic compartment syndrome",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Acute compartment syndrome",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      9,
+      4
+     ],
+     "why": "This starts suddenly, often after injury, and the pain persists despite analgesia."
+    },
+    {
+     "t": "Limb ischaemia from arterial disease",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      4
+     ],
+     "why": "She is young with normal pulses; this is a cause of pallor and pulselessness."
+    },
+    {
+     "t": "Volkmann's ischaemic contracture",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      4
+     ],
+     "why": "This is irreversible and follows missed compartment syndrome."
+    },
+    {
+     "t": "Tibial shaft fracture",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      4
+     ],
+     "why": "This causes most acute limb cases, but she has no injury and no pain at rest."
+    }
+   ],
+   "idea": "Chronic compartment syndrome causes symptoms that come on gradually after exercise and go away with rest."
+  }
+ ]
+}

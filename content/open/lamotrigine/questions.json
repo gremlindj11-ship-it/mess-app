@@ -1,0 +1,227 @@
+{
+ "topic": "Lamotrigine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "lam-sba-pill",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 24-year-old woman with focal epilepsy has been seizure-free on lamotrigine for two years. Six weeks after starting a combined oral contraceptive pill she has three seizures. She has missed no doses, sleeps well and does not drink alcohol.",
+   "task": "What best explains the return of her seizures?",
+   "options": [
+    {
+     "t": "Induced glucuronidation of lamotrigine",
+     "role": "key",
+     "rows": [
+      14,
+      15
+     ]
+    },
+    {
+     "t": "Inhibited glucuronidation of lamotrigine",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      14
+     ],
+     "why": "Valproate inhibits lamotrigine breakdown; oestrogen speeds it up."
+    },
+    {
+     "t": "Rebound rise in lamotrigine level",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "This happens in the hormone-free interval and is linked with toxicity, not with loss of effect."
+    },
+    {
+     "t": "Pregnancy-related fall in lamotrigine level",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      14
+     ],
+     "why": "Levels may fall in pregnancy, but she has just started a contraceptive that lowers them."
+    },
+    {
+     "t": "Withdrawal seizures from a stopped medicine",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      14
+     ],
+     "why": "Sudden withdrawal can lead to seizures, but she has missed no doses."
+    }
+   ],
+   "idea": "Oestrogen-containing contraceptives induce the enzyme that breaks down lamotrigine, which substantially lowers its level."
+  },
+  {
+   "id": "lam-sba-valproate",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Side effects and rash",
+   "stem": "A 38-year-old man with epilepsy takes sodium valproate. Lamotrigine was added three weeks ago and its dose was increased quickly. He now has fever, sore eyes, mouth ulcers and painful blistering skin on his chest and arms.",
+   "task": "Which reaction is the most likely cause?",
+   "options": [
+    {
+     "t": "Stevens-Johnson syndrome",
+     "role": "key",
+     "rows": [
+      8,
+      9,
+      13
+     ]
+    },
+    {
+     "t": "Anaphylaxis to lamotrigine",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "This is a rare serious reaction, but blistering skin with eye and mouth involvement fits Stevens-Johnson syndrome."
+    },
+    {
+     "t": "Liver injury from lamotrigine",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      9
+     ],
+     "why": "This causes tiredness, itching and jaundice rather than blisters."
+    },
+    {
+     "t": "Low blood cells from lamotrigine",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      9
+     ],
+     "why": "This causes anaemia or easy bruising and bleeding rather than blisters."
+    },
+    {
+     "t": "Dose-related lamotrigine toxicity",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      9
+     ],
+     "why": "High levels cause dizziness, ataxia and double vision; blistering of skin and mucosa does not fit."
+    }
+   ],
+   "idea": "Lamotrigine taken with valproate may cause Stevens-Johnson syndrome, which affects skin and mucosa."
+  },
+  {
+   "id": "lam-sba-contraception",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 26-year-old woman has bipolar disorder that is well controlled on lamotrigine. She asks for reliable contraception that is least likely to change her lamotrigine level. She has no other illness.",
+   "task": "Which method is most suitable?",
+   "options": [
+    {
+     "t": "Levonorgestrel intrauterine device",
+     "role": "key",
+     "rows": [
+      17,
+      19
+     ]
+    },
+    {
+     "t": "Combined oral contraceptive pill",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Its oestrogen substantially lowers the lamotrigine level."
+    },
+    {
+     "t": "Combined contraceptive patch",
+     "role": "do not",
+     "rows": [
+      18,
+      14
+     ],
+     "why": "Patches contain oestrogen and may lower the level in the same way as the pill."
+    },
+    {
+     "t": "Combined contraceptive vaginal ring",
+     "role": "do not",
+     "rows": [
+      18,
+      14
+     ],
+     "why": "Rings contain oestrogen and may lower the level in the same way as the pill."
+    },
+    {
+     "t": "Combined pill with a hormone-free week",
+     "role": "do not",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "The level falls with the active pills and rises rapidly in the hormone-free week."
+    }
+   ],
+   "idea": "Long-acting progestogen-only and non-hormonal contraceptives give the most stable lamotrigine levels."
+  },
+  {
+   "id": "lam-sba-postpartum",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Pregnancy and stopping",
+   "stem": "A 33-year-old woman with epilepsy needed higher doses of lamotrigine during pregnancy. She gave birth ten days ago and still takes the higher dose. She now has dizziness, double vision and unsteadiness. She has had no seizures.",
+   "task": "Which test is most useful to explain her symptoms?",
+   "options": [
+    {
+     "t": "Serum lamotrigine concentration",
+     "role": "key",
+     "rows": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "Serum alanine aminotransferase",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      21
+     ],
+     "why": "Liver problems are rare and cause tiredness, itching and jaundice."
+    },
+    {
+     "t": "Full blood count",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      21
+     ],
+     "why": "Blood cell problems are rare and cause anaemia or easy bruising."
+    },
+    {
+     "t": "Electrocardiogram",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      21
+     ],
+     "why": "Heart problems such as Brugada syndrome need care before starting; they do not explain double vision and ataxia."
+    },
+    {
+     "t": "Skin biopsy",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      21
+     ],
+     "why": "This would be for a suspected severe skin reaction, and she has no rash."
+    }
+   ],
+   "idea": "Lamotrigine levels may increase rapidly after birth, with a risk of dose-related adverse effects."
+  }
+ ]
+}

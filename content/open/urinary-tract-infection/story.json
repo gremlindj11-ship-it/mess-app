@@ -1,0 +1,70 @@
+{
+  "topic": "Urinary tract infection",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how bacteria reach the bladder and kidneys, why women and some other groups get more UTIs, the causative bacteria, signs in children and frail older people, kidney infection and sepsis, testing, self-care and preventing recurrence.",
+  "not_covered": "The gaps list the main symptoms, when to get urgent help, antibiotics and waiting, recurrent UTI treatment and asymptomatic bacteriuria (held by the figures check).",
+  "idea": "Urinary tract infections usually begin when bacteria from faeces enter through the urethra, and can affect the bladder, urethra and kidneys.",
+  "idea_rows": [14, 2],
+  "steps": [
+    {
+      "h": "Bacteria travel up the urethra",
+      "section": "Pathophysiology",
+      "pts": [{ "row": 14 }, { "row": 2 }, { "row": 15 }]
+    },
+    {
+      "h": "Who is more at risk, and which bacteria",
+      "bridge": "Uropathogenic Escherichia coli is the leading cause of both uncomplicated and complicated urinary tract infections.",
+      "section": "Pathophysiology",
+      "pts": [
+        { "row": 16, "short": "Bacteria enter the bladder more easily with pregnancy, wiping back to front, stones, incomplete emptying, a catheter, weakened immunity, menopause, spermicides or low fluid intake." },
+        { "row": 18, "short": "Uropathogenic E. coli is the leading cause of UTIs, followed by Klebsiella pneumoniae, Proteus mirabilis, Enterococcus faecalis and Staphylococcus species." },
+        { "row": 20 }
+      ]
+    },
+    {
+      "h": "Signs that are easy to miss",
+      "bridge": "Children with urinary tract infection can also have fever, general illness with irritability and poor feeding, bedwetting or vomiting.",
+      "section": "Presentation",
+      "pts": [
+        { "row": 5, "short": "Children with UTI can also have fever, irritability and poor feeding, eating or drinking, bedwetting or other wetting, or vomiting." },
+        { "row": 6, "short": "Frail older people with dementia or similar difficulties, and people with a catheter, may show agitation or delirium, worse incontinence, or new shivering with UTI." },
+        { "row": 4 }
+      ]
+    },
+    {
+      "h": "When it becomes serious",
+      "bridge": "Some symptoms of urinary tract infection may indicate a kidney infection, which can be serious without treatment because it can lead to sepsis.",
+      "section": "Complications",
+      "pts": [
+        { "row": 8 },
+        { "row": 9, "short": "With suspected UTI and confusion, drowsiness or difficulty speaking in an adult or child, call 999 or go to A&E immediately, and do not drive yourself." }
+      ]
+    },
+    {
+      "h": "Testing and self-care",
+      "bridge": "A GP who suspects a urinary tract infection may request a urine test, although it is not needed in every case.",
+      "section": "Management",
+      "pts": [
+        { "row": 10 },
+        { "row": 13, "short": "For symptom relief in UTI, rest, drink enough to pass pale urine regularly, and avoid possible bladder irritants such as fruit juice, coffee and alcohol." },
+        { "row": 17, "short": "Some evidence suggests daily D-mannose or cranberry products may help recurrent cystitis; check with a doctor in pregnancy, and avoid cranberry with warfarin." }
+      ],
+      "read_more": [{ "t": "NHS: Urinary tract infections", "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/" }]
+    }
+  ],
+  "remember": [
+    "Urinary tract infections usually begin when bacteria from faeces enter through the urethra, the tube that carries urine out of the body.",
+    "Women generally have a shorter urethra than men, making it easier for bacteria to reach the bladder or kidneys and cause infection.",
+    "Some symptoms of urinary tract infection may indicate a kidney infection, which can be serious without treatment because it can lead to sepsis."
+  ],
+  "moves": [{ "move": "cause first", "step": 1 }],
+  "gaps": [
+    { "t": "The main symptoms" },
+    { "t": "When to get urgent help" },
+    { "t": "Antibiotics or waiting" },
+    { "t": "Treating UTIs that keep coming back" },
+    { "t": "Bacteria in urine without symptoms" }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+ "topic": "Urinary tract infection",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "uti-sba-emergency",
+   "kind": "safety",
+   "story_step": "When it becomes serious",
+   "stem": "A 70-year-old woman has had burning on passing urine and needing to go more often for two days. Her daughter phones because her mother has become drowsy and is struggling to get her words out this afternoon.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Call 999 or go to A&E now",
+     "role": "key",
+     "rows": [
+      9,
+      8
+     ]
+    },
+    {
+     "t": "Book a GP urine test for tomorrow",
+     "role": "do not",
+     "rows": [
+      10,
+      9
+     ],
+     "why": "A urine test can help a GP, but drowsiness or difficulty speaking with a suspected UTI needs a 999 call or A&E now."
+    },
+    {
+     "t": "Rest and drink enough to pass pale urine",
+     "role": "do not",
+     "rows": [
+      13,
+      9
+     ],
+     "why": "This is self-care for symptoms; drowsiness or difficulty speaking needs emergency help."
+    },
+    {
+     "t": "Start daily cranberry capsules",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      9
+     ],
+     "why": "Cranberry products may help prevent recurrent cystitis, not treat a possible serious infection."
+    },
+    {
+     "t": "Start daily D-mannose powder",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      9
+     ],
+     "why": "D-mannose may help prevent recurrent cystitis, not treat a possible serious infection."
+    }
+   ],
+   "idea": "With a suspected urinary tract infection and confusion, drowsiness or difficulty speaking, the NHS advises calling 999 or going to A&E immediately."
+  },
+  {
+   "id": "uti-sba-warfarin",
+   "kind": "safety",
+   "story_step": "Testing and self-care",
+   "stem": "A 58-year-old woman has recurrent cystitis. She takes warfarin for atrial fibrillation. She asks what she could take every day to make infections less likely.",
+   "task": "What is the most appropriate option for her?",
+   "options": [
+    {
+     "t": "Daily D-mannose powder or tablets",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Daily cranberry capsules",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "People taking warfarin should avoid cranberry products."
+    },
+    {
+     "t": "A glass of fruit juice each day",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Fruit juice is a possible bladder irritant to avoid."
+    },
+    {
+     "t": "Spermicide-coated condoms",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Spermicide makes it more likely that bacteria enter the bladder."
+    },
+    {
+     "t": "Wiping from back to front",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Wiping back to front after using the toilet makes infection more likely."
+    }
+   ],
+   "idea": "People with recurrent cystitis may benefit from daily D-mannose or cranberry products, but people taking warfarin should avoid cranberry products."
+  }
+ ]
+}

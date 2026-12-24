@@ -1,0 +1,88 @@
+{
+ "topic": "Trimethoprim",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "cards": [
+  {
+   "id": "trim-enz",
+   "kind": "recall",
+   "front": "Which bacterial enzyme does trimethoprim inhibit?",
+   "back": "Dihydrofolate reductase.",
+   "rows": [
+    3
+   ],
+   "story_step": "How it works"
+  },
+  {
+   "id": "trim-resist",
+   "kind": "recall",
+   "front": "How does trimethoprim resistance almost always arise in Enterobacteriaceae?",
+   "back": "Plasmid genes for a dihydrofolate reductase that the drug cannot block well.",
+   "rows": [
+    4
+   ],
+   "story_step": "How it works"
+  },
+  {
+   "id": "trim-diuretic",
+   "kind": "recall",
+   "front": "Which diuretic does trimethoprim resemble in its effect on the kidney?",
+   "back": "Amiloride.",
+   "rows": [
+    10
+   ],
+   "story_step": "Potassium and creatinine"
+  },
+  {
+   "id": "trim-k",
+   "kind": "why",
+   "front": "Why can trimethoprim cause hyperkalaemia?",
+   "back": "It blocks the epithelial sodium channel, so less potassium is lost in urine.",
+   "rows": [
+    11
+   ],
+   "story_step": "Potassium and creatinine"
+  },
+  {
+   "id": "trim-creat",
+   "kind": "trap",
+   "front": "Why can creatinine rise on trimethoprim when kidney function is unchanged?",
+   "back": "The drug blocks tubular secretion of creatinine.",
+   "rows": [
+    16
+   ],
+   "story_step": "Potassium and creatinine"
+  },
+  {
+   "id": "trim-mtx",
+   "kind": "why",
+   "front": "Why is trimethoprim dangerous with methotrexate?",
+   "back": "Both inhibit dihydrofolate reductase, and fatal pancytopenia has been reported with co-trimoxazole.",
+   "rows": [
+    24,
+    25
+   ],
+   "story_step": "Cautions and interactions"
+  },
+  {
+   "id": "trim-preg",
+   "kind": "recall",
+   "front": "Which vitamin does trimethoprim lower that matters in early pregnancy?",
+   "back": "Folic acid.",
+   "rows": [
+    21
+   ],
+   "story_step": "Cautions and interactions"
+  },
+  {
+   "id": "trim-hist",
+   "kind": "trap",
+   "front": "Which antibiotic should be asked about when an older person on ramipril develops hyperkalaemia?",
+   "back": "Trimethoprim, alone or in co-trimoxazole.",
+   "rows": [
+    14
+   ],
+   "story_step": "Monitoring and stopping"
+  }
+ ]
+}

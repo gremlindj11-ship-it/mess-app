@@ -1,0 +1,164 @@
+{
+ "topic": "Hypothyroidism",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "hypo-sba-tft",
+   "kind": "tell apart",
+   "story_step": "Reading the blood tests",
+   "stem": "A 46-year-old woman has tiredness and weight gain. Her blood tests show a TSH above the reference range and a low free T4.",
+   "task": "What do these results most likely show?",
+   "options": [
+    {
+     "t": "Overt hypothyroidism",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Subclinical hypothyroidism",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Subclinical disease has a high TSH with a normal free T4; hers is low."
+    },
+    {
+     "t": "Normal ageing",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "Very mild TSH rises in older people may be ageing, but she is 46 with a low free T4."
+    },
+    {
+     "t": "Myxoedema coma",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      15
+     ],
+     "why": "Myxoedema coma is a very rare life-threatening state needing emergency care, not a blood test pattern in a well outpatient."
+    },
+    {
+     "t": "Calcium carbonate effect",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      15
+     ],
+     "why": "Calcium carbonate can lower T4 and raise TSH, but she takes no supplements and has symptoms."
+    }
+   ],
+   "idea": "Overt hypothyroidism has a TSH above the reference range and a low free T4; subclinical disease has a high TSH and normal free T4."
+  },
+  {
+   "id": "hypo-sba-pregnant",
+   "kind": "next step",
+   "story_step": "Pregnancy and complications",
+   "stem": "A 30-year-old woman takes levothyroxine for hypothyroidism. Her TSH has been normal for two years. She has just found out she is pregnant.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Tell her GP for tests, as her dose will likely change",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Stop levothyroxine for the pregnancy",
+     "role": "do not",
+     "rows": [
+      14,
+      7
+     ],
+     "why": "Untreated hypothyroidism raises risks in pregnancy; her dose will likely change, not stop."
+    },
+    {
+     "t": "Keep the same dose and test after the birth",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Further tests are needed during pregnancy, and the dose will likely change."
+    },
+    {
+     "t": "Start a calcium carbonate supplement",
+     "role": "do not",
+     "rows": [
+      17,
+      14
+     ],
+     "why": "Calcium carbonate can lower levothyroxine absorption."
+    },
+    {
+     "t": "Refer for emergency hospital treatment",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Emergency treatment is for myxoedema coma; she needs GP tests and a dose review."
+    }
+   ],
+   "idea": "People with hypothyroidism who are pregnant should tell their GP; further tests are needed and the levothyroxine dose will likely change."
+  },
+  {
+   "id": "hypo-sba-calcium",
+   "kind": "why",
+   "story_step": "Replacing the hormone",
+   "stem": "A 67-year-old woman has taken a stable dose of levothyroxine for years. Her TSH has risen since she started a calcium carbonate tablet for her bones.",
+   "task": "What is the best explanation for her rising TSH?",
+   "options": [
+    {
+     "t": "Less levothyroxine is absorbed",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Her thyroid has recovered",
+     "role": "do not",
+     "rows": [
+      17,
+      7
+     ],
+     "why": "Treatment is generally lifelong; the change followed starting calcium carbonate."
+    },
+    {
+     "t": "Normal ageing",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "Mild TSH rises can reflect ageing, but her change followed starting calcium carbonate."
+    },
+    {
+     "t": "New Hashimoto disease",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      17
+     ],
+     "why": "Hashimoto disease is the main cause of hypothyroidism, but the timing points to the calcium."
+    },
+    {
+     "t": "Too much levothyroxine",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      17
+     ],
+     "why": "An incorrect dose causes side effects, but a rising TSH with calcium suggests reduced absorption."
+    }
+   ],
+   "idea": "Calcium carbonate is linked to lower T4 and higher TSH; levothyroxine can bind it, lowering its bioavailability."
+  }
+ ]
+}

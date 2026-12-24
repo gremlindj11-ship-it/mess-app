@@ -1,0 +1,158 @@
+{
+ "topic": "Rheumatoid arthritis",
+ "writer": "claude",
+ "written": "2026-12-19",
+ "questions": [
+  {
+   "id": "ra-sba-first-dmard",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "DMARDs slow the damage",
+   "stem": "A 46-year-old woman has had painful, swollen joints in both hands and wrists for three months, with stiffness that is worst in the morning. A rheumatologist confirms rheumatoid arthritis and plans to start treatment that slows progression.",
+   "task": "Which medicine is usually started first?",
+   "options": [
+    {
+     "t": "Methotrexate",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "A biologic",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Biologics may be added, but methotrexate is usually started first."
+    },
+    {
+     "t": "Hydroxychloroquine",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Hydroxychloroquine is a DMARD, but methotrexate is usually started first, often with another DMARD."
+    },
+    {
+     "t": "Naproxen",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "NSAIDs such as naproxen ease pain and inflammation but do not stop progression."
+    },
+    {
+     "t": "Co-codamol",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Co-codamol treats pain without treating inflammation and does not slow progression."
+    }
+   ],
+   "idea": "Initial treatment for rheumatoid arthritis usually includes a combination of DMARD tablets, with methotrexate usually started first."
+  },
+  {
+   "id": "ra-sba-mtx-monitor",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "DMARDs slow the damage",
+   "stem": "A 58-year-old man with rheumatoid arthritis is starting methotrexate. He had a chest X-ray before starting. He asks what checks he will need while he takes it.",
+   "task": "Which ongoing monitoring does methotrexate require?",
+   "options": [
+    {
+     "t": "Regular blood tests of cells and liver",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Regular repeat chest X-rays",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "A chest X-ray at the start gives a baseline in case breathlessness or a dry cough develops; it is not the regular check."
+    },
+    {
+     "t": "Regular breathing tests",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Breathing tests may be done at the start as a baseline; regular blood checks are what methotrexate needs."
+    },
+    {
+     "t": "Regular ESR and CRP tests alone",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      12
+     ],
+     "why": "ESR and CRP assess inflammation; methotrexate needs regular checks for effects on blood cells and liver."
+    },
+    {
+     "t": "No checks while he feels well",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "Methotrexate requires regular blood checks even though most people tolerate it well."
+    }
+   ],
+   "idea": "Methotrexate requires regular blood checks for effects on blood cells and liver."
+  },
+  {
+   "id": "ra-sba-bloods",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "No single test",
+   "stem": "A 39-year-old woman with three months of swollen, painful finger joints has blood tests ordered by her GP. Her ESR and CRP are raised and her full blood count shows anaemia. She asks whether this means she has rheumatoid arthritis.",
+   "task": "What is the best explanation of these blood results?",
+   "options": [
+    {
+     "t": "They support but cannot prove it",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "They confirm rheumatoid arthritis",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Blood tests may support the diagnosis but cannot prove it."
+    },
+    {
+     "t": "Anaemia establishes the diagnosis",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Anaemia is common in rheumatoid arthritis but does not establish it."
+    },
+    {
+     "t": "Normal results would exclude it",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Blood tests cannot exclude rheumatoid arthritis."
+    },
+    {
+     "t": "No specialist review is needed",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "The GP refers to a rheumatologist if rheumatoid arthritis is suspected."
+    }
+   ],
+   "idea": "Blood tests may support a diagnosis of rheumatoid arthritis but cannot prove or exclude it."
+  }
+ ]
+}

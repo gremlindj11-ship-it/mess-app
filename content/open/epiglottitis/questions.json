@@ -1,0 +1,278 @@
+{
+ "topic": "Epiglottitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "epig-sba-first",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Protecting the airway",
+   "stem": "A 4-year-old boy who has had no vaccines is brought to A&E with 5 hours of fever and severe sore throat. He sits forward on his mother's lap, drooling, with a soft stridor. He is alert. His oxygen saturation is 96% in air.",
+   "task": "What is the most appropriate first action?",
+   "options": [
+    {
+     "t": "Keep him on her lap and call the airway team",
+     "role": "key",
+     "rows": [
+      16,
+      17,
+      20
+     ]
+    },
+    {
+     "t": "Look at his throat with a light and tongue depressor",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "The throat should be manipulated as little as possible, because he can deteriorate rapidly."
+    },
+    {
+     "t": "Lie him flat for a cannula and blood cultures",
+     "role": "do not",
+     "rows": [
+      18,
+      24
+     ],
+     "why": "Lying down can make symptoms worse, and cultures come after the airway is secure."
+    },
+    {
+     "t": "Send him for a lateral neck X-ray",
+     "role": "do not",
+     "rows": [
+      14,
+      17
+     ],
+     "why": "Imaging is not necessary for the diagnosis, and the airway comes first."
+    },
+    {
+     "t": "Give oral dexamethasone and observe him",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      22
+     ],
+     "why": "Drooling and sore throat suggest epiglottitis, not croup, and he needs airway management first."
+    }
+   ],
+   "idea": "In possible epiglottitis, the first step is airway management with minimal manipulation of the throat."
+  },
+  {
+   "id": "epig-sba-croup",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Telling it from croup",
+   "stem": "A 3-year-old girl has had a high temperature and noisy breathing since this morning. She has inspiratory stridor and will not drink.",
+   "task": "Which additional finding would point to epiglottitis over croup?",
+   "options": [
+    {
+     "t": "Drooling",
+     "role": "key",
+     "rows": [
+      25,
+      10
+     ]
+    },
+    {
+     "t": "Barking cough",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "A barking cough is typical of croup."
+    },
+    {
+     "t": "Several days of runny nose",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      25
+     ],
+     "why": "Epiglottitis typically starts suddenly and worsens rapidly."
+    },
+    {
+     "t": "Hoarse cry",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      25
+     ],
+     "why": "A muffled voice fits epiglottitis better, and a hoarse voice also occurs in croup."
+    },
+    {
+     "t": "Sudden choking while eating",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This suggests an inhaled foreign body."
+    }
+   ],
+   "idea": "Sore throat and drooling suggest epiglottitis, whereas croup typically presents with a barking cough."
+  },
+  {
+   "id": "epig-sba-tube",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Protecting the airway",
+   "stem": "A 5-year-old girl with suspected epiglottitis is becoming drowsy. Her skin is mottled and her stridor is getting quieter. Oxygen is being held near her face by her father, and the airway team has arrived.",
+   "task": "What is the most important next step?",
+   "options": [
+    {
+     "t": "Intubation in theatre by the senior anaesthetist",
+     "role": "key",
+     "rows": [
+      19,
+      11,
+      20
+     ]
+    },
+    {
+     "t": "Nebulised salbutamol on the ward",
+     "role": "do not",
+     "rows": [
+      17,
+      11
+     ],
+     "why": "Her upper airway is obstructing; a bronchodilator would delay securing it."
+    },
+    {
+     "t": "CT of the neck to confirm the diagnosis",
+     "role": "do not",
+     "rows": [
+      14,
+      11
+     ],
+     "why": "Imaging is not necessary, and her airway is failing."
+    },
+    {
+     "t": "Insertion of a laryngeal mask in the bay",
+     "role": "do not",
+     "rows": [
+      21,
+      19
+     ],
+     "why": "Supraglottic airway devices should be avoided in epiglottitis."
+    },
+    {
+     "t": "Blood cultures before any airway procedure",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Cultures should be taken once the airway is secure."
+    }
+   ],
+   "idea": "In epiglottitis, intubation should be done by the most experienced team member, ideally in the operating theatre."
+  },
+  {
+   "id": "epig-sba-adult",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A 45-year-old man has had a severe sore throat and fever for 1 day. He cannot swallow and has a muffled voice. His tonsils and pharynx look almost normal. He is breathing comfortably while sitting up.",
+   "task": "Which investigation would best confirm the likely diagnosis, with airway help ready?",
+   "options": [
+    {
+     "t": "Fibreoptic laryngoscopy",
+     "role": "key",
+     "rows": [
+      13,
+      27
+     ]
+    },
+    {
+     "t": "Throat swab",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      13
+     ],
+     "why": "A swab may show an organism but does not show a swollen epiglottis."
+    },
+    {
+     "t": "Lateral neck X-ray",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      13
+     ],
+     "why": "This can show the thumb sign, but a direct view is the gold standard."
+    },
+    {
+     "t": "Glandular fever blood test",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      13
+     ],
+     "why": "Near-normal tonsils with a muffled voice and trouble swallowing suggest epiglottitis."
+    },
+    {
+     "t": "Barium swallow",
+     "role": "do not",
+     "rows": [
+      17,
+      13
+     ],
+     "why": "This gives no direct view of the epiglottis and is unsafe when he cannot swallow."
+    }
+   ],
+   "idea": "The gold standard for diagnosing epiglottitis is a direct view of the swollen epiglottis by fibreoptic laryngoscopy."
+  },
+  {
+   "id": "epig-sba-abx",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Protecting the airway",
+   "stem": "A 3-year-old boy with epiglottitis has been intubated in theatre. Blood and epiglottis cultures have been taken. He has no drug allergies.",
+   "task": "Which intravenous antibiotic class should form the basis of his empirical treatment?",
+   "options": [
+    {
+     "t": "Third-generation cephalosporin",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Macrolide such as clarithromycin",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      22
+     ],
+     "why": "A cephalosporin with an anti-staphylococcal drug is recommended for the likely bacteria."
+    },
+    {
+     "t": "Aminoglycoside such as gentamicin",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      22
+     ],
+     "why": "The recommended base is a cephalosporin with an anti-staphylococcal drug."
+    },
+    {
+     "t": "Tetracycline such as doxycycline",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "The recommended base is a cephalosporin with an anti-staphylococcal drug."
+    },
+    {
+     "t": "Nitroimidazole such as metronidazole",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      22
+     ],
+     "why": "The usual cause is Haemophilus influenzae type b, and a cephalosporin is recommended."
+    }
+   ],
+   "idea": "In epiglottitis, a third-generation cephalosporin with an anti-staphylococcal drug is recommended as empirical treatment."
+  }
+ ]
+}

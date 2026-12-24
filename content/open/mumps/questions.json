@@ -1,0 +1,277 @@
+{
+ "topic": "Mumps",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mumps-sba-orchitis",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When the testis is involved",
+   "stem": "A 21-year-old student has a painful, swollen right testis, which has come on gradually over two days. A week ago he had fever and swelling in front of both ears, and a saliva test confirmed mumps. The testis is tender and lies normally, and colour Doppler ultrasound shows increased blood flow. Urinalysis is normal.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Rest, scrotal support and ibuprofen",
+     "role": "key",
+     "rows": [
+      18,
+      24
+     ]
+    },
+    {
+     "t": "Intramuscular ceftriaxone and oral doxycycline",
+     "role": "do not",
+     "rows": [
+      28,
+      18
+     ],
+     "why": "This treats bacterial infection; his urine is normal and mumps is confirmed."
+    },
+    {
+     "t": "Oral prednisolone for one week",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Steroids do not change the course of mumps orchitis or prevent atrophy."
+    },
+    {
+     "t": "Emergency surgical exploration of the scrotum",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      18
+     ],
+     "why": "This is for suspected torsion; here the onset was gradual, blood flow is increased and mumps explains the pain."
+    },
+    {
+     "t": "Oral aciclovir with paracetamol",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "There is no specific antiviral treatment for mumps."
+    }
+   ],
+   "idea": "Treatment of mumps orchitis is supportive: rest, scrotal support, and pain-relieving and anti-inflammatory medicines."
+  },
+  {
+   "id": "mumps-sba-mening",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Looking after the patient",
+   "stem": "A 17-year-old girl was told four days ago that she had mumps. She now has a very bad headache, has vomited three times and wants the curtains closed. Her temperature is 38.7°C and she cannot touch her chin to her chest. Both cheeks are still swollen. She telephones her GP surgery for advice.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Go to A&E immediately",
+     "role": "key",
+     "rows": [
+      21,
+      26
+     ]
+    },
+    {
+     "t": "Attend an urgent GP appointment today",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "This suits mumps with abdominal, back or testicular pain; signs of meningitis need A&E."
+    },
+    {
+     "t": "Rest at home with fluids and paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      21
+     ],
+     "why": "This is enough for uncomplicated mumps only."
+    },
+    {
+     "t": "Send a saliva sample and wait for the result",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      21
+     ],
+     "why": "This confirms mumps but would delay emergency care."
+    },
+    {
+     "t": "Come in for an MMR vaccine this week",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      21
+     ],
+     "why": "The vaccine prevents mumps and has no part in treating this illness."
+    }
+   ],
+   "idea": "Mumps with a very bad headache, vomiting, stiff neck or dislike of bright light needs A&E or 999."
+  },
+  {
+   "id": "mumps-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "The swollen face",
+   "stem": "A 19-year-old woman has had headache, fever and tiredness for three days. Today she woke with painful swelling in front of and below her left ear, and it hurts to chew. She had no childhood vaccinations. Two people in her hall of residence have had swollen faces. Her throat, teeth and ear canal look normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Mumps",
+     "role": "key",
+     "rows": [
+      9,
+      10,
+      12
+     ]
+    },
+    {
+     "t": "Dental abscess",
+     "role": "do not",
+     "rows": [
+      9,
+      11
+     ],
+     "why": "This can make chewing painful, but her teeth look normal and others nearby have the same illness."
+    },
+    {
+     "t": "Glandular fever",
+     "role": "do not",
+     "rows": [
+      9,
+      3
+     ],
+     "why": "This enlarges the lymph nodes and usually inflames the throat, which is normal here."
+    },
+    {
+     "t": "Otitis externa",
+     "role": "do not",
+     "rows": [
+      11,
+      9
+     ],
+     "why": "Mumps can cause earache too; her ear canal looks normal."
+    },
+    {
+     "t": "Rubella",
+     "role": "do not",
+     "rows": [
+      9,
+      12
+     ],
+     "why": "This typically causes a rash that starts on the face; she has swelling and no rash."
+    }
+   ],
+   "idea": "The main symptom of mumps is painful swelling of the cheeks and neck, which usually begins on one side."
+  },
+  {
+   "id": "mumps-sba-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Confirming it",
+   "stem": "A 24-year-old man has had painful swelling over both parotid glands for two days, with fever. He came to the UK last year and does not know which vaccines he has had. He is drinking well, and has no headache, abdominal pain or testicular pain. The GP suspects mumps.",
+   "task": "Which test is most appropriate to confirm the diagnosis?",
+   "options": [
+    {
+     "t": "Laboratory testing of an oral fluid sample",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Culture of a midstream urine sample",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      15
+     ],
+     "why": "Urine testing helps to rule out bacterial infection when the testis is involved."
+    },
+    {
+     "t": "Lumbar puncture for cerebrospinal fluid",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      26
+     ],
+     "why": "This is for suspected meningitis; he has no headache or stiff neck."
+    },
+    {
+     "t": "Measurement of serum amylase in a blood sample",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      15
+     ],
+     "why": "Pancreatitis can complicate mumps, but he has no abdominal pain, and this test would not identify the virus."
+    },
+    {
+     "t": "Ultrasound scan of both parotid glands",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "Imaging may show swelling but does not identify mumps virus."
+    }
+   ],
+   "idea": "An oral fluid sample tested in the laboratory can confirm mumps."
+  },
+  {
+   "id": "mumps-sba-epid",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When the testis is involved",
+   "stem": "A 23-year-old man has a swollen, tender left testis and epididymis. He had painful cheek swelling eight days ago and has never been vaccinated. A sexual health screen is negative and urine microscopy shows no white cells or bacteria.",
+   "task": "Which finding on ultrasound would best fit mumps as the cause?",
+   "options": [
+    {
+     "t": "Swelling mainly of the epididymal head",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Swelling mainly of the epididymal tail",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "This pattern is commonly seen in bacterial epididymitis."
+    },
+    {
+     "t": "Absent blood flow within the left testis",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      27
+     ],
+     "why": "This suggests torsion; inflammation raises blood flow."
+    },
+    {
+     "t": "A solid mass within the left testis",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      27
+     ],
+     "why": "This would raise concern about testicular cancer."
+    },
+    {
+     "t": "Dilated veins above the left testis",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      27
+     ],
+     "why": "These are seen in a varicocele, which does not follow cheek swelling."
+    }
+   ],
+   "idea": "Mumps epididymo-orchitis mostly involves the head of the epididymis; bacterial epididymitis commonly affects the tail."
+  }
+ ]
+}

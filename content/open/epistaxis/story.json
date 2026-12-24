@@ -1,0 +1,174 @@
+{
+  "topic": "Epistaxis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers anterior and posterior bleeding, causes, first aid, emergency signs, cautery, packing, surgery, antithrombotics and prevention.",
+  "not_covered": "The gaps list tranexamic acid, antibiotics with packing, reversal of anticoagulants and care of inherited vessel disease.",
+  "idea": "Most nosebleeds stop with correct first aid; heavy, posterior or persistent bleeding needs a stepwise hospital approach.",
+  "idea_rows": [
+    2,
+    14,
+    20,
+    25
+  ],
+  "steps": [
+    {
+      "h": "Where the blood comes from",
+      "bridge": "Most nosebleeds are not serious, and the site of bleeding shapes the treatment.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Nearly 90% of patients have anterior bleeding from Kiesselbach's plexus on the nasal septum."
+        },
+        {
+          "row": 4,
+          "short": "Branches of the internal and external carotid systems join there, and the vessels have little supporting tissue."
+        },
+        {
+          "row": 6,
+          "short": "Posterior bleeding usually comes from the sphenopalatine artery or a branch."
+        }
+      ]
+    },
+    {
+      "h": "Why it bled",
+      "bridge": "Local damage is the usual start; general illness makes bleeding likelier or harder to stop.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Nose picking, hard nose blowing and a dry nose are common triggers."
+        },
+        {
+          "row": 9,
+          "short": "Deeper bleeds usually affect adults: injury, vessel disease, clotting problems or medicines such as warfarin."
+        },
+        {
+          "row": 12,
+          "short": "Hereditary haemorrhagic telangiectasia produces recurrent epistaxis, which affects over 95% of patients."
+        },
+        {
+          "row": 11,
+          "short": "Benign or malignant tumours in the nose are another local cause."
+        }
+      ]
+    },
+    {
+      "h": "Stopping it",
+      "bridge": "Correct first aid comes before anything else.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Sit down, lean forward, pinch the nose just above the nostrils for 10 to 15 minutes and breathe through the mouth."
+        },
+        {
+          "row": 16,
+          "short": "Go to A&E if it lasts longer than 10 to 15 minutes, seems excessive, follows a head blow, or comes with vomiting, weakness, dizziness or difficulty breathing."
+        }
+      ]
+    },
+    {
+      "h": "Assessing a heavy bleed",
+      "bridge": "Assessment starts with airway, breathing and circulation.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 20,
+          "short": "In haemorrhagic shock, the patient is stabilised while temporary posterior packing slows or stops the bleeding at once; urgent blood transfusion may be needed."
+        },
+        {
+          "row": 13,
+          "short": "Bilateral bleeding, significant blood in the oropharynx, nausea, and haemoptysis or haematemesis are indications for posterior bleeding."
+        },
+        {
+          "row": 29,
+          "short": "People on warfarin often have an INR above the target range."
+        }
+      ]
+    },
+    {
+      "h": "Stepping up treatment",
+      "bridge": "Each step is tried when the one before has failed or does not fit.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "First, try to identify the bleeding point using rigid nasal endoscopy, to cauterise it with silver nitrate or electrocoagulation."
+        },
+        {
+          "row": 22,
+          "short": "Cautery of both sides of the septum together is avoided, as it may cause a perforation."
+        },
+        {
+          "row": 23,
+          "short": "If a chemical stick cannot be used on the bleeding point, the doctor might pack the nose with ribbon gauze or sponge."
+        },
+        {
+          "row": 24,
+          "short": "Severe bleeding or failed anterior packing leads to posterior packing and a hospital stay."
+        },
+        {
+          "row": 25,
+          "short": "If packing fails, second-line treatments such as surgery (mainly endoscopic ligation of the sphenopalatine artery) or embolisation should be performed."
+        }
+      ]
+    },
+    {
+      "h": "Medicines and prevention",
+      "bridge": "Antithrombotic treatment protects against clots, so it is not stopped by reflex.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Minor bleeding controlled by first-line local measures usually does not require any change in antithrombotic therapy."
+        },
+        {
+          "row": 28,
+          "short": "Anticoagulant therapy should not be discontinued unless the epistaxis is massive or refractory to treatment."
+        },
+        {
+          "row": 31,
+          "short": "For 24 hours, try not to blow or pick the nose, pick scabs, have hot drinks or alcohol, do heavy lifting or strenuous exercise, or lie down flat."
+        },
+        {
+          "row": 30,
+          "short": "Proper and constant management of hypertension is essential to prevent repetitive anterior epistaxis."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Nosebleed",
+          "url": "https://www.nhs.uk/conditions/nosebleed/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Lean forward and pinch just above the nostrils.",
+    "A bleed with no visible source is probably posterior.",
+    "Local control first; antithrombotics are not stopped by reflex."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The role of tranexamic acid put on the nose"
+    },
+    {
+      "t": "Whether antibiotics are needed with packing"
+    },
+    {
+      "t": "Reversing anticoagulants in severe bleeding"
+    },
+    {
+      "t": "Long-term care of hereditary haemorrhagic telangiectasia"
+    }
+  ]
+}

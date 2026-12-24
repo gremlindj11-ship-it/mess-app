@@ -1,0 +1,282 @@
+{
+ "topic": "Ovarian torsion",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "tor-sba-doppler",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Scans help but cannot exclude it",
+   "stem": "A 24-year-old woman has six hours of sudden, severe right-sided pelvic pain and has vomited three times. Her temperature is 37.6°C. A pregnancy test is negative. The right adnexa is very tender. Ultrasound shows an enlarged, rounded right ovary with a cyst. Doppler shows blood flow in the ovary. The pain persists despite morphine.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent laparoscopy",
+     "role": "key",
+     "rows": [
+      19,
+      17,
+      20
+     ]
+    },
+    {
+     "t": "Repeat ultrasound in six weeks",
+     "role": "do not",
+     "rows": [
+      17,
+      20
+     ],
+     "why": "Flow on Doppler does not exclude torsion, and the ovary may infarct while waiting."
+    },
+    {
+     "t": "Discharge with oral analgesia",
+     "role": "do not",
+     "rows": [
+      17,
+      2
+     ],
+     "why": "Torsion is an emergency, and the picture still fits despite Doppler flow."
+    },
+    {
+     "t": "Oral antibiotics for pelvic infection",
+     "role": "do not",
+     "rows": [
+      11,
+      15
+     ],
+     "why": "Low-grade fever is often reported in torsion; sudden pain, vomiting and an enlarged ovary fit torsion better."
+    },
+    {
+     "t": "Outpatient pelvic MRI",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "MRI can help when ultrasound is equivocal, but waiting for an outpatient scan delays an emergency operation."
+    }
+   ],
+   "idea": "The presence of Doppler flow does not exclude ovarian torsion."
+  },
+  {
+   "id": "tor-sba-black",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Untwist and keep the ovary",
+   "stem": "A 27-year-old woman has a laparoscopy for suspected ovarian torsion. The left ovary is twisted around its ligaments, and is dark and swollen. It contains a simple cyst with no features of malignancy. After untwisting, the colour begins to improve. She hopes to have children.",
+   "task": "What is the most appropriate management of the ovary?",
+   "options": [
+    {
+     "t": "Conserve it and treat the cyst",
+     "role": "key",
+     "rows": [
+      23,
+      22
+     ]
+    },
+    {
+     "t": "Remove the ovary and the tube",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "This is recommended before the menopause only if malignancy is suspected or the ovary is not viable."
+    },
+    {
+     "t": "Remove both ovaries",
+     "role": "do not",
+     "rows": [
+      22,
+      24
+     ],
+     "why": "Conservative surgery is preferred whenever possible, and the other ovary is not affected."
+    },
+    {
+     "t": "Twist it back and remove it later",
+     "role": "do not",
+     "rows": [
+      23,
+      2
+     ],
+     "why": "Studies show no severe complications such as embolism after untwisting, and leaving it twisted obstructs its blood flow."
+    },
+    {
+     "t": "Remove the uterus and both ovaries",
+     "role": "do not",
+     "rows": [
+      22,
+      24
+     ],
+     "why": "Nothing suggests malignancy, and conservative surgery is preferred."
+    }
+   ],
+   "idea": "In ovarian torsion, untwisting that conserves the ovary is advocated even for ovaries that look necrotic."
+  },
+  {
+   "id": "tor-sba-postmeno",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Untwist and keep the ovary",
+   "stem": "A 66-year-old woman has a laparoscopy for sudden left-sided pelvic pain and vomiting. The left ovary contains a cyst and has twisted. After untwisting, it regains a normal colour. Her last period was 14 years ago.",
+   "task": "What is the preferred operation?",
+   "options": [
+    {
+     "t": "Salpingo-oophorectomy",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Untwisting alone",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      25
+     ],
+     "why": "Conserving the ovary is for people before the menopause."
+    },
+    {
+     "t": "Cystectomy, keeping the ovary",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      25
+     ],
+     "why": "This conserves ovarian function, which is the aim before the menopause."
+    },
+    {
+     "t": "Drainage of the cyst",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      25
+     ],
+     "why": "This is a conservative option; after the menopause the ovary and tube are removed even if viable."
+    },
+    {
+     "t": "Myomectomy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      25
+     ],
+     "why": "This removes fibroids; a twisted fibroid can mimic torsion, but here the ovary was twisted."
+    }
+   ],
+   "idea": "In postmenopausal patients with ovarian torsion, salpingo-oophorectomy is the preferred approach, whether or not the ovary is viable."
+  },
+  {
+   "id": "tor-sba-whirl",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Scans help but cannot exclude it",
+   "stem": "A 30-year-old woman has sudden left-sided pelvic pain with nausea. A pregnancy test is negative. Ultrasound shows an enlarged left ovary, with a spiral of vessels at its pedicle. The uterus is normal and there is no pelvic collection.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Ovarian torsion",
+     "role": "key",
+     "rows": [
+      16,
+      15
+     ]
+    },
+    {
+     "t": "Haemorrhagic corpus luteum cyst",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      16
+     ],
+     "why": "This can mimic torsion, but the spiral of vessels is the whirlpool sign."
+    },
+    {
+     "t": "Torsion of a pedunculated fibroid",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      16
+     ],
+     "why": "This mimics adnexal torsion on imaging, but her uterus is normal and the ovary is enlarged."
+    },
+    {
+     "t": "Ectopic pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      16
+     ],
+     "why": "This is part of the same differential, but her pregnancy test is negative."
+    },
+    {
+     "t": "Tubo-ovarian abscess",
+     "role": "do not",
+     "rows": [
+      11,
+      16
+     ],
+     "why": "There is no pelvic collection, and twisted vessels point to torsion."
+    }
+   ],
+   "idea": "The whirlpool sign on ultrasound, which shows twisted ovarian vessels, is highly suggestive of ovarian torsion."
+  },
+  {
+   "id": "tor-sba-flow",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "The ovary twists on its ligaments",
+   "stem": "A 21-year-old woman has ovarian torsion confirmed at laparoscopy. Her ultrasound two hours earlier had shown arterial flow within the twisted ovary, and a student asks how this is possible.",
+   "task": "What best explains the arterial flow?",
+   "options": [
+    {
+     "t": "Venous obstruction comes before arterial",
+     "role": "key",
+     "rows": [
+      9,
+      10
+     ]
+    },
+    {
+     "t": "Arterial flow is lost first, then recovers",
+     "role": "do not",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "The order is the other way round: venous flow is lost first."
+    },
+    {
+     "t": "Only the fallopian tube was twisted",
+     "role": "do not",
+     "rows": [
+      2,
+      10
+     ],
+     "why": "The ovary itself was seen to be twisted."
+    },
+    {
+     "t": "New vessels had grown into the ovary",
+     "role": "do not",
+     "rows": [
+      8,
+      10
+     ],
+     "why": "The sequence is oedema, haemorrhage and infarction; preserved flow comes from the existing dual supply."
+    },
+    {
+     "t": "Benign cysts protect the ovarian artery",
+     "role": "do not",
+     "rows": [
+      3,
+      10
+     ],
+     "why": "Cysts make torsion more likely, and do not protect its blood supply."
+    }
+   ],
+   "idea": "Arterial flow may be preserved in adnexal torsion, because venous and lymphatic obstruction can come before arterial compromise and the ovary has a dual blood supply."
+  }
+ ]
+}
