@@ -1,0 +1,270 @@
+{
+ "topic": "Raynaud's phenomenon",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ray-sba-drug",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Keep warm, then a calcium channel blocker",
+   "stem": "A 24-year-old woman has had cold-induced white then blue fingers since her teens. Antinuclear antibodies and nailfold capillaries are normal. She wears heated gloves and does not smoke, but attacks still stop her working outdoors. Blood pressure is 124/76 mmHg.",
+   "task": "What is the most appropriate treatment to offer?",
+   "options": [
+    {
+     "t": "Nifedipine",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Propranolol",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "A non-selective beta-blocker can cause Raynaud's phenomenon and could make her worse."
+    },
+    {
+     "t": "Intravenous iloprost",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is for ulcers, critical ischaemia or failure of a calcium channel blocker."
+    },
+    {
+     "t": "Prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This treats inflammatory disease, and hers is a functional problem of the vessels."
+    },
+    {
+     "t": "Sumatriptan",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Migraine drugs can cause Raynaud's phenomenon."
+    }
+   ],
+   "idea": "A calcium channel blocker is the first drug for primary Raynaud's phenomenon when avoiding triggers is not enough."
+  },
+  {
+   "id": "ray-sba-cap",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Look for a cause",
+   "stem": "A 49-year-old woman has had colour change in her fingers in the cold for five months. She also has heartburn and puffy fingers. Full blood count, CRP and thyroid function are normal. Antinuclear antibodies are positive.",
+   "task": "Which test would best help to separate primary from secondary disease?",
+   "options": [
+    {
+     "t": "Nailfold capillaroscopy",
+     "role": "key",
+     "rows": [
+      20,
+      21
+     ]
+    },
+    {
+     "t": "Cold water challenge",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      12
+     ],
+     "why": "This can bring on an attack, but colour change is already clear from the history."
+    },
+    {
+     "t": "Upper limb arterial Doppler",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This looks for arterial obstruction, which would not explain her other symptoms."
+    },
+    {
+     "t": "Nerve conduction studies",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "These look for nerve lesions such as carpal tunnel syndrome, not for small vessel disease."
+    },
+    {
+     "t": "Cryoglobulin level",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      19
+     ],
+     "why": "This looks for one rare cause, but her picture suggests a connective tissue disease."
+    }
+   ],
+   "idea": "Nailfold capillaries are normal in primary disease and altered in secondary disease."
+  },
+  {
+   "id": "ray-sba-drugcause",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Primary or secondary",
+   "stem": "A 31-year-old man has new episodes of white, painful fingers in cold weather. Two months ago he started a medicine for anxiety with tremor. He works in an office. Pulses, blood count and antinuclear antibodies are normal.",
+   "task": "Which medicine is most likely to be responsible?",
+   "options": [
+    {
+     "t": "Propranolol",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Sertraline",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This is used for anxiety, but it is not the class linked to drug-induced vasospasm here."
+    },
+    {
+     "t": "Amlodipine",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This relaxes vessels and is a treatment for the condition."
+    },
+    {
+     "t": "Hydroxyzine",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This is an antihistamine used for anxiety, and it is not a vasoconstrictor."
+    },
+    {
+     "t": "Diazepam",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This calms anxiety without constricting skin vessels."
+    }
+   ],
+   "idea": "Non-selective beta-blockers can cause secondary Raynaud's phenomenon."
+  },
+  {
+   "id": "ray-sba-ulcer",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When fingers are at risk",
+   "stem": "A 57-year-old woman with systemic sclerosis has taken nifedipine at the highest dose she tolerates. She now has a painful ulcer on her index fingertip, which is dusky and cold. Radial pulses are present, and there is no sign of infection.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Intravenous iloprost",
+     "role": "key",
+     "rows": [
+      26,
+      27
+     ]
+    },
+    {
+     "t": "Warmer gloves and review in three months",
+     "role": "do not",
+     "rows": [
+      22,
+      27
+     ],
+     "why": "Warmth is first-line in mild disease, but her fingertip may be lost without prompt treatment."
+    },
+    {
+     "t": "A second calcium channel blocker",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      23
+     ],
+     "why": "She is already at her limit, and more may drop her blood pressure."
+    },
+    {
+     "t": "Oral flucloxacillin alone",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Ulcers can become infected, but there is no infection now and the problem is ischaemia."
+    },
+    {
+     "t": "Topical steroid cream",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      5
+     ],
+     "why": "This treats inflamed skin and does not restore blood flow."
+    }
+   ],
+   "idea": "Iloprost infusion is the first choice for digital ulcers and critical ischaemia."
+  },
+  {
+   "id": "ray-sba-primary",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Look for a cause",
+   "stem": "A 19-year-old woman has had both hands turn white then red in the cold for three years. She has no rash, joint pain or swallowing problems. Skin and pulses are normal. Antinuclear antibodies and nailfold capillaries are normal.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Primary Raynaud's phenomenon",
+     "role": "key",
+     "rows": [
+      4,
+      21,
+      6
+     ]
+    },
+    {
+     "t": "Early systemic sclerosis",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      21
+     ],
+     "why": "This often starts the same way, but the nailfold capillaries would be altered."
+    },
+    {
+     "t": "Chilblains",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "These are itchy or burning swellings that worsen on warming."
+    },
+    {
+     "t": "Upper limb thromboembolism",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      17
+     ],
+     "why": "This would usually affect one hand, and her pulses are normal."
+    },
+    {
+     "t": "Systemic lupus erythematosus",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      17
+     ],
+     "why": "She has no rash, joint pain or antinuclear antibodies."
+    }
+   ],
+   "idea": "Young onset with normal capillaries and no underlying disease fits primary Raynaud's phenomenon."
+  }
+ ]
+}

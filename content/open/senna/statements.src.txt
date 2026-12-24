@@ -1,0 +1,23 @@
+# Senna: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-senna-about, pmc9656819, mhra-laxative-dsu, pmc12476432, mhra-stimulant-laxatives.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1,2 | mechanism | always | core | nhs-senna-about | b3 | Senna | is | a stimulant laxative: it makes the bowel muscles push stool out.
+3 | mechanism | always | extension | pmc9656819 | b3.s1+b3.s5 | The main active laxatives in senna, the sennosides, | are converted in | the bowel to rhein anthrone.
+4 | indications | always | core | nhs-senna-about | b2 | Senna | is used for | constipation, such as passing stool rarely or having dry, hard stool.
+5p | management | should | core | mhra-laxative-dsu | b1 | For adults with constipation, first-line advice | is | to treat underlying causes, and to increase dietary fibre, fluids and activity.
+5,16 | management | should | core | mhra-laxative-dsu | b2+b9.s2 | Stimulant laxatives such as senna | should be used only if | bulk-forming and osmotic laxatives do not work.
+6 | management | may | core | pmc12476432 | b16.s1+b16.s5 | In opioid-induced constipation, senna | is an alternative | for short-term use or when macrogol, the preferred first-line treatment, is not enough.
+7,8 | side effects | may | core | nhs-senna-about | b19+b20+b21+b22 | Possible side effects of senna | include | stomach cramps, diarrhoea, and a yellow-brown or red-brown colour to the urine, which is harmless and stops after treatment.
+9,18 | side effects | may | core | nhs-senna-about | b27+b29 | Frequent diarrhoea from long-term use of senna | can cause | low potassium, with muscle weakness, tiredness, passing a lot of urine and heart rhythm problems.
+7p | side effects | rarely | core | nhs-senna-about | b26+b27+b28+b30 | Other serious side effects of senna, mostly rare, | include | anaphylaxis, muscle spasms and swollen joints.
+9p | side effects | may | core | mhra-laxative-dsu | b9.s2+b17.s1 | Overuse of stimulant laxatives such as senna | may be | harmful, through fluid and electrolyte disturbances and possible disruption of bowel function.
+10 | cautions | may | core | nhs-senna-about | b37+b38+b39+b40 | Senna | may not be suitable for | people with a past serious reaction to a laxative, irritable bowel syndrome, diverticular disease, Crohn's disease, a bowel blockage not caused by constipation, or kidney or heart problems.
+11 | cautions | do not | core | mhra-laxative-dsu | b8+b9.s2 | Young children | should not be given | stimulant laxatives such as senna unless their prescriber advises it.
+12 | cautions | usually | core | nhs-senna-about | b44+b45 | Senna | can usually be taken | in pregnancy, but changes to diet or a different laxative may be suggested first.
+13 | risk factors | often | core | mhra-stimulant-laxatives | b2+b47.s3 | Reported misuse of stimulant laxatives, the group that includes senna, | often occurred | in people with eating disorders.
+13p | cautions | always | core | mhra-laxative-dsu | b9.s2+b10.s2 | Stimulant laxatives such as senna | do not help with | weight loss, and long-term use may be harmful.
+17 | complications | may | core | mhra-stimulant-laxatives | b2+b54.s1-s2 | Long-term overuse of stimulant laxatives such as senna, for example in elderly people, | could hide | a more serious underlying condition.
+14 | interactions | may | core | nhs-senna-about | b47+b48+b49+b50+b51+b52 | Senna | may not mix well with | diuretics, some heart medicines, steroids and anything made with liquorice root.
+15 | management | should | core | mhra-laxative-dsu | b7+b9.s2 | If constipation continues after lifestyle changes and short-term laxatives such as senna, or there is persistent abdominal pain or blood, | people should | see a doctor.
+15p | management | do not | core | nhs-senna-about | b12 | Senna | should not be taken | long term unless a doctor or pharmacist has advised this.

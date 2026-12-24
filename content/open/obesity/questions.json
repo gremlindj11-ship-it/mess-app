@@ -1,0 +1,276 @@
+{
+ "topic": "Obesity",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "obes-sba-panc",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Side effects and surgery",
+   "stem": "A 44-year-old woman has had 10 hours of severe upper abdominal pain and repeated vomiting. She started weekly semaglutide for obesity 4 months ago. She drinks no alcohol. She has marked epigastric tenderness and her serum lipase is very high.",
+   "task": "Which adverse effect of her medicine best explains this?",
+   "options": [
+    {
+     "t": "Acute pancreatitis",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Dose-related nausea",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Nausea and vomiting are the most common effects, but they do not explain severe tenderness with a very high lipase."
+    },
+    {
+     "t": "Dumping syndrome",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      25
+     ],
+     "why": "This is a risk of gastric bypass, which she has not had."
+    },
+    {
+     "t": "Fat malabsorption",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "Orlistat reduces fat absorption; semaglutide works on appetite."
+    },
+    {
+     "t": "Anastomotic leak",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      25
+     ],
+     "why": "This is a rare complication of bypass surgery, not of semaglutide."
+    }
+   ],
+   "idea": "Serious adverse events with semaglutide may include acute pancreatitis and gallbladder disease."
+  },
+  {
+   "id": "obes-sba-stea",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Side effects and surgery",
+   "stem": "A 39-year-old man with obesity started a weight loss medicine 2 weeks ago. He now has urgent, oily, foul-smelling stools, worse after takeaway meals. He is otherwise well and his weight is falling slowly.",
+   "task": "How does the medicine he is most likely taking work?",
+   "options": [
+    {
+     "t": "Inhibits pancreatic lipase",
+     "role": "key",
+     "rows": [
+      26,
+      23
+     ]
+    },
+    {
+     "t": "Activates GLP-1 receptors",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      23
+     ],
+     "why": "GLP-1 agonists can cause diarrhoea, but oily stools after fatty food fit reduced fat absorption."
+    },
+    {
+     "t": "Activates leptin receptors",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      23
+     ],
+     "why": "Leptin promotes satiety, but it is not how orlistat causes oily stools."
+    },
+    {
+     "t": "Activates GLP-1 and GIP receptors",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      26
+     ],
+     "why": "These medicines reduce appetite and increase fullness; they do not block fat absorption."
+    },
+    {
+     "t": "Blocks histamine and dopamine receptors",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      26
+     ],
+     "why": "Antipsychotics promote weight gain; his weight is falling."
+    }
+   ],
+   "idea": "Orlistat is a pancreatic lipase inhibitor whose use is limited by gastrointestinal side effects such as steatorrhoea."
+  },
+  {
+   "id": "obes-sba-surg",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Side effects and surgery",
+   "stem": "A 48-year-old white British woman has a BMI of 42. She has type 2 diabetes and hypertension. She has completed a specialist weight management programme and taken tirzepatide with dietary support, but has regained the weight she lost. She asks what else could help.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer for assessment for bariatric surgery",
+     "role": "key",
+     "rows": [
+      27,
+      21
+     ]
+    },
+    {
+     "t": "Advise that surgery needs a higher BMI",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Her BMI is very high and she also has conditions that weight loss could improve, so surgery may be offered."
+    },
+    {
+     "t": "Prescribe semaglutide without dietary support",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Weight loss medicines are usually prescribed alongside diet and lifestyle advice."
+    },
+    {
+     "t": "Request genetic tests for leptin deficiency",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      27
+     ],
+     "why": "Genetic defects in leptin signalling are rare and would not be the next step here."
+    },
+    {
+     "t": "Discharge her with calorie-counting advice",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      27
+     ],
+     "why": "Eating fewer calories matters, but she has already had specialist support and may be offered surgery."
+    }
+   ],
+   "idea": "Weight loss surgery may be offered at a very high BMI, or at a lower threshold with conditions that weight loss could improve."
+  },
+  {
+   "id": "obes-sba-cush",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Why weight builds up",
+   "stem": "A 36-year-old woman has gained 14 kg in 9 months without a change in diet or activity. She has a round face, easy bruising, wide purple stretch marks and difficulty climbing stairs. Her blood pressure is 158/96 mmHg. She takes no medicines.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Investigate for Cushing's syndrome",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Refer for bariatric surgery",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      11
+     ],
+     "why": "Surgery may be offered for severe obesity, but a hormonal cause of rapid weight gain should be looked for first."
+    },
+    {
+     "t": "Start orlistat with dietary advice",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      11
+     ],
+     "why": "This treats weight without looking for the condition that her signs suggest."
+    },
+    {
+     "t": "Refer to a weight management programme",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      11
+     ],
+     "why": "A programme may help later, but her signs point to an underlying condition."
+    },
+    {
+     "t": "Investigate for a leptin gene mutation",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "This is a rare cause and would not explain bruising and purple stretch marks."
+    }
+   ],
+   "idea": "Conditions that can make it harder to stay a healthy weight include Cushing's syndrome and an underactive thyroid."
+  },
+  {
+   "id": "obes-sba-bmi",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Measuring it",
+   "stem": "A 27-year-old professional rugby player has a BMI of 31 at a routine medical. His blood pressure and blood tests are normal, his waist is narrow and he has very little body fat on skinfold testing. He is worried because a website called him obese.",
+   "task": "What best explains this result?",
+   "options": [
+    {
+     "t": "BMI does not separate muscle from fat",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "BMI thresholds are set lower in athletes",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "Lower thresholds apply to people from certain ethnic backgrounds, not to athletes."
+    },
+    {
+     "t": "He has excess visceral fat",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      6
+     ],
+     "why": "BMI can miss visceral fat, but his narrow waist and low body fat make this unlikely."
+    },
+    {
+     "t": "He has excess subcutaneous fat",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      6
+     ],
+     "why": "Skinfold testing shows very little fat under the skin."
+    },
+    {
+     "t": "He has early insulin resistance",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      6
+     ],
+     "why": "This is linked with excess visceral fat and does not raise BMI in a lean athlete."
+    }
+   ],
+   "idea": "The BMI calculator cannot tell muscle from fat, so a very muscular person may be placed in the obese category."
+  }
+ ]
+}

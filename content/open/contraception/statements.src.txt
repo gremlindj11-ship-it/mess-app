@@ -1,0 +1,33 @@
+# Contraception: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: nhs-combined-pill-what, nhs-combined-pill-who, nhs-combined-pill-side, nhs-implant-what, nhs-injection-side, nhs-iud-what, nhs-ius-what, nhs-emergency-contraception, nhs-ec-pill-who, nhs-contraception-effectiveness, pmc13081030, pmc13108057.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p,2p | mechanism | always | core | nhs-combined-pill-what | b1+b2 | The combined contraceptive pill | contains | oestrogen and a progestogen, and prevents pregnancy by stopping the ovaries releasing an egg.
+2p | mechanism | always | core | pmc13108057 | b28.s1-s2 | In systemic hormonal contraception, progestogens | are | the main drivers of ovulation inhibition, because they suppress gonadotrophins and prevent the mid-cycle LH surge.
+2p | mechanism | always | core | pmc13108057 | b28.s4 | Other contraceptive mechanisms of hormones | include | thicker cervical mucus, a thinner endometrium and altered tubal motility.
+1p,2p | mechanism | always | core | nhs-implant-what | b1+b2 | The contraceptive implant | is | a small rod placed under the skin of the arm, which releases progestogen and stops the ovaries releasing an egg.
+3p,1p,14p | mechanism | always | core | pmc13081030 | b24.s2 | The copper intrauterine device | prevents pregnancy by causing | a local inflammatory response in the uterus that is toxic to sperm and ova.
+3p,14p | mechanism | most | core | pmc13108057 | b30 | The levonorgestrel intrauterine system | works mainly | locally, by thickening cervical mucus and suppressing the endometrium, so most users keep ovulating regularly.
+14p | clinical features | may | core | nhs-ius-what | b1+b6 | The hormonal coil (IUS) | can make periods | lighter, shorter and less painful, and can be an effective treatment for heavy periods.
+4 | prognosis | always | core | nhs-contraception-effectiveness | b4+b5 | Contraception | is less effective | with typical use, which includes missing a pill or a condom coming off, than with perfect use.
+5 | prognosis | always | core | pmc13108057 | b7.s1 | Long-acting reversible contraception | offers | highly effective options that need little maintenance.
+6p | cautions | usually | core | pmc13081030 | b28.s4 | Combined hormonal contraceptives | are generally contraindicated in | women with uncontrolled hypertension, ischaemic heart disease, heart failure or a history of thromboembolic events.
+6p,15 | cautions | usually | core | pmc13081030 | b39.s7 | Women who have migraine with aura | should avoid oestrogen-containing contraceptives because of | an increased risk of stroke; those without aura can generally use them.
+6p | cautions | may | core | nhs-combined-pill-who | b1+b2 | The combined contraceptive pill | may not be suitable for | people living with obesity, or older people who smoke.
+6p | cautions | may | core | nhs-combined-pill-who | b1+b2 | Smokers | may not be able to take the combined contraceptive pill from | the age of 35.
+7 | cautions | usually | core | pmc13081030 | b46.s2-s3 | In women who have or have had a hormone-sensitive cancer such as breast cancer, hormonal contraceptives | are generally contraindicated, so | non-hormonal methods are recommended.
+17,8p | mechanism | always | core | pmc13081030 | b16.s1-s2 | The oestrogen in contraceptives | raises the risk of venous thromboembolism by | altering the synthesis of clotting factors and promoting resistance to activated protein C.
+8p | side effects | always | core | pmc13108057 | b34.s2-s3 | Combined hormonal contraceptives | raise the risk of venous thromboembolism, but | the risk is higher in pregnancy and higher still after birth.
+8p | monitoring | should | core | pmc13108057 | b42.s1+b42.s4 | Blood pressure | should be measured | before combined hormonal contraception is started, and again at follow-up.
+9 | side effects | may | core | nhs-combined-pill-side | b1+b17+b18+b19+b21+b22+b23+b24 | The combined contraceptive pill | can slightly increase the risk of | breast and cervical cancer, and can lower the risk of womb, ovarian and bowel cancer.
+11 | management | always | core | pmc13108057 | b12.s3 | When oestrogen is contraindicated, preferred contraceptive options | include | progestogen-only pills, the injection, the implant and the levonorgestrel intrauterine system.
+10p | side effects | may | core | nhs-injection-side | b9+b10 | Long-term use of the contraceptive injection | can cause | weaker bones, which are likely to return to normal after the injections stop.
+10p | side effects | often | core | nhs-injection-side | b1+b2+b3+b4 | Common side effects of the contraceptive injection | include | changes to periods, weight gain, and pain, a small lump or a scar at the injection site.
+13 | interactions | may | core | pmc13081030 | b39.s5 | Enzyme-inducing antiepileptic drugs such as carbamazepine | can | reduce the effectiveness of oral contraceptives, causing more contraceptive failures.
+12p | management | always | core | nhs-emergency-contraception | b4+b5+b6+b7 | The two types of emergency contraception | are | the copper coil (IUD), which is the most effective, and the emergency contraceptive pill.
+12p | management | usually | core | nhs-emergency-contraception | b3 | Emergency contraception | is usually more effective | the sooner it is used.
+12p | management | must | core | nhs-emergency-contraception | b22+b23+b24 | Of the two emergency contraceptive pills, levonorgestrel | needs to be taken within | 72 hours of sex, and ulipristal acetate within 120 hours.
+12p | management | may | core | nhs-emergency-contraception | b1+b17 | After unprotected sex, an IUD | can be fitted as emergency contraception | within 120 hours.
+12p,13p | interactions | may | core | nhs-ec-pill-who | b5+b6+b7 | People who take medicines for tuberculosis, epilepsy or HIV, or who take griseofulvin or St John's wort, | should ask for advice before | taking the emergency contraceptive pill, and may be advised to have an IUD fitted instead.
+16 | cautions | never | core | nhs-iud-what | b2+b12 | An intrauterine device | does not stop | a person getting or passing on sexually transmitted infections, so a condom is needed every time they have sex to protect both partners.
+6p | cautions | should | core | pmc13108057 | b1.s3-s4+b50.s1+b56 | Older people who smoke | should generally avoid | combined hormonal contraceptives; obesity is also a risk factor for venous thromboembolism with them.

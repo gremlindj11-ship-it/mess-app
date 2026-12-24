@@ -1,0 +1,212 @@
+{
+ "topic": "Aspirin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "aspi-sba-breathing",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Salicylate poisoning",
+   "stem": "A 24-year-old woman says she took a large number of tablets three hours ago. She feels sick and has ringing in her ears. She is breathing deeply at 32 breaths per minute, and her chest is clear. A blood gas shows a respiratory alkalosis. Her salicylate level is high.",
+   "task": "What best explains her fast breathing?",
+   "options": [
+    {
+     "t": "Direct stimulation of the brainstem",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Bronchospasm from aspirin hypersensitivity",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Aspirin can trigger this, but her chest is clear."
+    },
+    {
+     "t": "Low potassium weakening the breathing muscles",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      22
+     ],
+     "why": "Low potassium can follow as poisoning worsens, but it does not explain early fast breathing."
+    },
+    {
+     "t": "Blood loss from a bleeding stomach ulcer",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Aspirin can cause gut bleeding, but the high salicylate level and tinnitus point to poisoning."
+    },
+    {
+     "t": "Less thromboxane made by her platelets",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This explains the effect on clotting, not on breathing."
+    }
+   ],
+   "idea": "Salicylate can first cause a respiratory alkalosis by acting directly on the brainstem and arterial chemoreceptors."
+  },
+  {
+   "id": "aspi-sba-level",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Salicylate poisoning",
+   "stem": "A 19-year-old man comes to the emergency department soon after taking a packet of aspirin. He has no symptoms. His first salicylate level is low, and his blood gas, potassium and glucose are normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Repeat the blood level at intervals",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Discharge him because the level is low",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "One level is often not enough to show whether toxicity will develop."
+    },
+    {
+     "t": "Wait for tinnitus before testing again",
+     "role": "do not",
+     "rows": [
+      17,
+      20
+     ],
+     "why": "Tinnitus is one possible symptom; repeated levels are needed whether or not it appears."
+    },
+    {
+     "t": "Start haemodialysis now",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This is for severe poisoning, such as with coma or seizures."
+    },
+    {
+     "t": "Start a sodium bicarbonate infusion now",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This treats poisoning with acidosis or a high level; he has neither at present."
+    }
+   ],
+   "idea": "In acute salicylate poisoning, repeated levels are needed to show whether toxicity will develop."
+  },
+  {
+   "id": "aspi-sba-primary",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 74-year-old woman feels well and has never had a heart attack, stroke or other cardiovascular disease. Her neighbour takes low-dose aspirin after a heart attack. She asks if she should start it too.",
+   "task": "What is the best advice?",
+   "options": [
+    {
+     "t": "It would raise her bleeding risk without clear benefit",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "She should start it, as age alone is a reason",
+     "role": "do not",
+     "rows": [
+      6,
+      10
+     ],
+     "why": "Serious bleeding is more likely in older people, and prevention was not improved."
+    },
+    {
+     "t": "She should start it for the same reason as her neighbour",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "Her neighbour takes it for secondary prevention; she has no cardiovascular disease."
+    },
+    {
+     "t": "She should start it only with a proton pump inhibitor",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      6
+     ],
+     "why": "This lowers the risk of gut complications, but does not give her a reason to take aspirin."
+    },
+    {
+     "t": "She should take it until she notices bleeding",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "The aim is to avoid major bleeding when prevention is not improved."
+    }
+   ],
+   "idea": "In healthy older people without cardiovascular disease, low-dose aspirin raised major bleeding without improving prevention."
+  },
+  {
+   "id": "aspi-sba-child",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A father asks a pharmacist for advice about his 9-year-old son, who has flu and a fever. He has aspirin tablets at home. The boy does not have asthma and takes no medicines.",
+   "task": "Which risk is the main reason to avoid aspirin in this child?",
+   "options": [
+    {
+     "t": "Reye's syndrome",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Bronchospasm",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Aspirin can trigger this at any age; he does not have asthma."
+    },
+    {
+     "t": "A bleeding stomach ulcer",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Aspirin can cause gut bleeding at any age; it is not the specific reason to avoid it in children."
+    },
+    {
+     "t": "Tinnitus",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is a feature of salicylate poisoning."
+    },
+    {
+     "t": "Pre-eclampsia",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Low-dose aspirin may be recommended in pregnancy to prevent this."
+    }
+   ],
+   "idea": "Aspirin should not be given to children, because in rare cases it can cause Reye's syndrome."
+  }
+ ]
+}

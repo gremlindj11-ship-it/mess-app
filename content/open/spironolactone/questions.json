@@ -1,0 +1,215 @@
+{
+ "topic": "Spironolactone",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "spironolactone-sba-antibiotic",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "An 82-year-old woman with heart failure takes spironolactone and ramipril. She has had burning on passing urine and frequency for two days, and her urine culture grows Escherichia coli sensitive to all antibiotics tested. Potassium last week was 5.1 mmol/L (normal 3.5 to 5.3). She has no allergies.",
+   "task": "Which antibiotic carries the greatest risk of a dangerous interaction for her?",
+   "options": [
+    {
+     "t": "Trimethoprim",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Nitrofurantoin",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "The antibiotic linked with hyperkalaemia in people on spironolactone is trimethoprim, as in co-trimoxazole."
+    },
+    {
+     "t": "Cefalexin",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "The antibiotic linked with hyperkalaemia in people on spironolactone is trimethoprim, as in co-trimoxazole."
+    },
+    {
+     "t": "Pivmecillinam",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "The antibiotic linked with hyperkalaemia in people on spironolactone is trimethoprim, as in co-trimoxazole."
+    },
+    {
+     "t": "Amoxicillin",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "The antibiotic linked with hyperkalaemia in people on spironolactone is trimethoprim, as in co-trimoxazole."
+    }
+   ],
+   "idea": "Trimethoprim reduces potassium excretion, and co-trimoxazole is linked with hyperkalaemia and cardiac arrest in older people on spironolactone."
+  },
+  {
+   "id": "spironolactone-sba-breast",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Side effects and why",
+   "stem": "A 66-year-old man with heart failure has had tender swelling behind both nipples for two months. He started spironolactone six months ago. He has no lump, discharge or weight loss, his testes are normal, and liver and thyroid blood tests are normal.",
+   "task": "Which action of spironolactone best explains this?",
+   "options": [
+    {
+     "t": "Action on androgen and progesterone receptors",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Blocking of aldosterone at the distal tubule",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      6
+     ],
+     "why": "This explains sodium loss and high potassium, not breast enlargement."
+    },
+    {
+     "t": "Retention of potassium by the kidney",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "High potassium causes weakness and arrhythmia, not breast enlargement."
+    },
+    {
+     "t": "Retention of sodium by the kidney",
+     "role": "do not",
+     "rows": [
+      2
+     ],
+     "why": "Spironolactone increases sodium excretion."
+    },
+    {
+     "t": "Allergy to spironolactone in breast tissue",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      8
+     ],
+     "why": "Allergy causes throat swelling, rash and breathing difficulty."
+    }
+   ],
+   "idea": "Spironolactone can cause gynaecomastia by acting on androgen and progesterone receptors."
+  },
+  {
+   "id": "spironolactone-sba-high",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 73-year-old man with heart failure takes ramipril and started spironolactone three weeks ago. He feels well. Routine blood tests, repeated on a fresh sample, show potassium 6.1 mmol/L (normal 3.5 to 5.3) and creatinine slightly above his usual level. His ECG is normal.",
+   "task": "What should be done about his spironolactone?",
+   "options": [
+    {
+     "t": "Interrupt it because of the hyperkalaemia",
+     "role": "key",
+     "rows": [
+      22,
+      6
+     ]
+    },
+    {
+     "t": "Continue it because he has no symptoms",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "Hyperkalaemia itself is the reason to interrupt or stop treatment."
+    },
+    {
+     "t": "Change it to eplerenone at the same dose",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      19
+     ],
+     "why": "Eplerenone causes less gynaecomastia, but it is another aldosterone antagonist."
+    },
+    {
+     "t": "Continue it and add a salt substitute",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Salt substitutes such as Lo-Salt can raise potassium further."
+    },
+    {
+     "t": "Continue it and add ibuprofen for aches",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "NSAIDs may not mix well with spironolactone."
+    }
+   ],
+   "idea": "If hyperkalaemia develops on spironolactone with an ACE inhibitor, treatment should be interrupted or stopped."
+  },
+  {
+   "id": "spironolactone-sba-monitor",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and stopping",
+   "stem": "A 70-year-old woman with heart failure is stable on ramipril and bisoprolol. Spironolactone is added today. Her blood pressure is 124/72 mmHg, potassium is 4.4 mmol/L (normal 3.5 to 5.3) and creatinine is normal. She asks which checks she will need.",
+   "task": "Which regular tests are most important after this change?",
+   "options": [
+    {
+     "t": "Potassium and renal function",
+     "role": "key",
+     "rows": [
+      21,
+      16
+     ]
+    },
+    {
+     "t": "Thyroid and liver function",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      21
+     ],
+     "why": "Liver problems are a rare side effect; the main risk of this combination is severe hyperkalaemia."
+    },
+    {
+     "t": "Prolactin and testosterone",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      21
+     ],
+     "why": "Hormonal effects show as symptoms; the main risk of this combination is severe hyperkalaemia."
+    },
+    {
+     "t": "Glucose and cholesterol",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "The main risk of this combination is severe hyperkalaemia."
+    },
+    {
+     "t": "Full blood count and clotting",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "The main risk of this combination is severe hyperkalaemia."
+    }
+   ],
+   "idea": "Serum potassium and renal function should be monitored regularly when spironolactone is taken with an ACE inhibitor."
+  }
+ ]
+}

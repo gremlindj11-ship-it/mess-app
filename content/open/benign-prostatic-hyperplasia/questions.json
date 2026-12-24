@@ -1,0 +1,110 @@
+{
+ "topic": "Benign prostatic hyperplasia",
+ "writer": "claude",
+ "written": "2026-12-19",
+ "questions": [
+  {
+   "id": "bph-sba-first-med",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment steps up",
+   "stem": "A 68-year-old man has a weak, stop-start urine stream and strains to start, and these symptoms have slowly worsened over two years. Lifestyle changes have not helped. Tests show an enlarged prostate with no other cause. He can empty his bladder and wants treatment to help him pee.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Tamsulosin",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "Oxybutynin",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Oxybutynin is for needing to pee more often or urgently, not a weak flow."
+    },
+    {
+     "t": "Finasteride",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Finasteride helps stop the prostate growing in those at high risk of their condition getting worse; tamsulosin helps a person pee."
+    },
+    {
+     "t": "TURP",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "TURP is used when medicines have not helped or symptoms are severe."
+    },
+    {
+     "t": "A urinary catheter",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "A catheter is used if the bladder cannot be emptied."
+    }
+   ],
+   "idea": "Medicines that help a person pee, such as tamsulosin, are used for moderate or severe symptoms of an enlarged prostate."
+  },
+  {
+   "id": "bph-sba-red-flag",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Get it checked",
+   "stem": "A 72-year-old man with known prostate enlargement and a weak stream calls because since this morning he has not been able to pass urine at all.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Urgent GP or NHS 111 help now",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "A routine GP review next month",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Being unable to pass urine at all needs an urgent GP appointment or NHS 111."
+    },
+    {
+     "t": "Try lifestyle changes first",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      10
+     ],
+     "why": "Lifestyle changes are for symptoms that cause few problems; not passing urine at all needs urgent help."
+    },
+    {
+     "t": "Start finasteride tablets",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      11
+     ],
+     "why": "Finasteride helps stop the prostate growing; not passing urine at all needs urgent help."
+    },
+    {
+     "t": "Begin bladder training",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      13
+     ],
+     "why": "Bladder training is support for living with an enlarged prostate; not passing urine at all needs urgent help."
+    }
+   ],
+   "idea": "A person with symptoms of an enlarged prostate who cannot pass urine at all should ask for an urgent GP appointment or get help from NHS 111."
+  }
+ ]
+}
