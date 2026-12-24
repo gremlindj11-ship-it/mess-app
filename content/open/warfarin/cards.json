@@ -1,0 +1,88 @@
+{
+ "topic": "Warfarin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "cards": [
+  {
+   "id": "warf-target",
+   "kind": "recall",
+   "front": "Which enzyme does warfarin inhibit?",
+   "back": "Vitamin K epoxide reductase (VKOR).",
+   "rows": [
+    2
+   ],
+   "story_step": "How it works"
+  },
+  {
+   "id": "warf-factors",
+   "kind": "recall",
+   "front": "Which four clotting factors need vitamin K-dependent carboxylation, and so are affected by warfarin?",
+   "back": "Factors II, VII, IX and X.",
+   "rows": [
+    3,
+    2
+   ],
+   "story_step": "How it works"
+  },
+  {
+   "id": "warf-index",
+   "kind": "why",
+   "front": "Why is caution needed when any drug is co-prescribed with warfarin?",
+   "back": "Warfarin has a low therapeutic index, so interactions matter.",
+   "rows": [
+    4
+   ],
+   "story_step": "How it works"
+  },
+  {
+   "id": "warf-tramadol",
+   "kind": "trap",
+   "front": "Which opioid painkiller may raise the INR when taken with warfarin?",
+   "back": "Tramadol.",
+   "rows": [
+    10
+   ],
+   "story_step": "Interactions"
+  },
+  {
+   "id": "warf-gel",
+   "kind": "trap",
+   "front": "Which over-the-counter mouth gel should patients taking warfarin not use?",
+   "back": "Miconazole oral gel.",
+   "rows": [
+    12
+   ],
+   "story_step": "Interactions"
+  },
+  {
+   "id": "warf-vitk",
+   "kind": "why",
+   "front": "Why does vitamin K not reverse warfarin rapidly?",
+   "back": "It only helps the body make vitamin K-dependent clotting factors.",
+   "rows": [
+    20
+   ],
+   "story_step": "INR and reversal"
+  },
+  {
+   "id": "warf-pcc",
+   "kind": "recall",
+   "front": "What must accompany vitamin K in life-threatening bleeding on warfarin?",
+   "back": "Four-factor prothrombin complex concentrate, or plasma if it is not available.",
+   "rows": [
+    21
+   ],
+   "story_step": "INR and reversal"
+  },
+  {
+   "id": "warf-switch",
+   "kind": "recall",
+   "front": "When switching from warfarin to a DOAC, which drug change comes first?",
+   "back": "Warfarin is stopped before the DOAC is started.",
+   "rows": [
+    22
+   ],
+   "story_step": "INR and reversal"
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "topic": "Cerebral palsy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "cp-sba-type",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Types and where they come from",
+   "stem": "A 2-year-old boy born at 29 weeks walks on his toes with his legs crossing. Tone in both legs is raised and increases when they are moved quickly. His knee jerks are brisk. His hands are only slightly clumsy.",
+   "task": "Which type of cerebral palsy does he have?",
+   "options": [
+    {
+     "t": "Spastic diplegia",
+     "role": "key",
+     "rows": [
+      10,
+      16
+     ]
+    },
+    {
+     "t": "Spastic hemiplegia",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "This affects one side of the body; both his legs are affected."
+    },
+    {
+     "t": "Spastic quadriplegia",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "All four limbs, and usually the whole body, are affected in this type."
+    },
+    {
+     "t": "Dyskinetic type",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Here tone switches between stiff and floppy, with uncontrolled movements."
+    },
+    {
+     "t": "Ataxic type",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Here the main problems are balance and co-ordination."
+    }
+   ],
+   "idea": "In spastic diplegia the lower limbs are more affected than the upper limbs."
+  },
+  {
+   "id": "cp-sba-regress",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A 4-year-old girl was told she might have cerebral palsy because of stiff legs. She walked at 14 months, but over the past year she has lost the ability to climb stairs and now cannot say words she used to know.",
+   "task": "Which feature is most against cerebral palsy?",
+   "options": [
+    {
+     "t": "Loss of skills she had gained",
+     "role": "key",
+     "rows": [
+      2,
+      29
+     ]
+    },
+    {
+     "t": "Stiffness in both legs",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      16
+     ],
+     "why": "Stiff, tight muscles fit spastic cerebral palsy."
+    },
+    {
+     "t": "Problems with speech",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Speech problems can occur with cerebral palsy."
+    },
+    {
+     "t": "Diagnosis still open at her age",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "A definite diagnosis may take months or years."
+    },
+    {
+     "t": "No signs noted just after birth",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Symptoms are not usually obvious just after birth."
+    }
+   ],
+   "idea": "Cerebral palsy is caused by non-progressive disturbances in the developing brain, and the original brain problem does not get worse over time."
+  },
+  {
+   "id": "cp-sba-botox",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment and support",
+   "stem": "A 5-year-old boy with spastic hemiplegia has physiotherapy twice a week and wears an ankle splint. His right calf remains so tight that he trips often. No other muscles trouble him.",
+   "task": "Which treatment is most suitable to add?",
+   "options": [
+    {
+     "t": "Botulinum toxin injection to the calf",
+     "role": "key",
+     "rows": [
+      25,
+      24
+     ]
+    },
+    {
+     "t": "Baclofen by a pump into the spinal fluid",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This acts widely, and his problem is in one muscle group."
+    },
+    {
+     "t": "Stopping physiotherapy to rest the calf",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Physiotherapy aims to stop muscles shortening."
+    },
+    {
+     "t": "Levetiracetam by mouth",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      25
+     ],
+     "why": "Anti-seizure medicines treat epilepsy, not stiff muscles."
+    },
+    {
+     "t": "Skin patches to reduce saliva",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "These help with drooling and do not relax a tight calf."
+    }
+   ],
+   "idea": "Medicines for muscle stiffness in cerebral palsy include botulinum toxin injections, which relax certain muscles for a few months at a time."
+  },
+  {
+   "id": "cp-sba-feed",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment and support",
+   "stem": "A 6-year-old girl with quadriplegic cerebral palsy has had three chest infections this winter. She coughs and splutters during meals, and has lost weight.",
+   "task": "What is the most important assessment to arrange?",
+   "options": [
+    {
+     "t": "Swallowing assessment by a speech and language therapist",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Spirometry in the asthma clinic",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      17
+     ],
+     "why": "Coughing at meals points to food going into the airway."
+    },
+    {
+     "t": "Hearing test in the audiology clinic",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Hearing loss is linked with cerebral palsy, but does not cause chest infections."
+    },
+    {
+     "t": "Hip X-ray in the orthopaedic clinic",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Hip surveillance matters, but it does not explain her chest infections."
+    },
+    {
+     "t": "EEG to look for absence seizures at mealtimes",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      26
+     ],
+     "why": "Coughing with weight loss points to a swallowing problem."
+    }
+   ],
+   "idea": "Swallowing problems in cerebral palsy can lead to choking or chest infection."
+  },
+  {
+   "id": "cp-sba-area",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Types and where they come from",
+   "stem": "A 3-year-old boy born at term after a difficult delivery has twisting, uncontrolled movements of his arms and face. His tone changes from floppy to stiff. He has no weakness on one side.",
+   "task": "Injury to which part of the motor system best explains his movements?",
+   "options": [
+    {
+     "t": "Extrapyramidal system",
+     "role": "key",
+     "rows": [
+      14,
+      11
+     ]
+    },
+    {
+     "t": "Pyramidal tract",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      10
+     ],
+     "why": "This gives spasticity, with constantly stiff, tight muscles."
+    },
+    {
+     "t": "Cerebellum",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      12
+     ],
+     "why": "This gives ataxia, with poor balance and co-ordination."
+    },
+    {
+     "t": "Peripheral nerves",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "Cerebral palsy comes from the developing brain, not the nerves."
+    },
+    {
+     "t": "Muscle fibres",
+     "role": "elsewhere",
+     "rows": [
+      2
+     ],
+     "why": "The muscles are affected because of a problem in the brain."
+    }
+   ],
+   "idea": "In cerebral palsy, extrapyramidal injuries cause dyskinetic syndromes."
+  }
+ ]
+}

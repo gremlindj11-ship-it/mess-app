@@ -1,0 +1,164 @@
+{
+ "topic": "Iron deficiency anaemia",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "ida-sba-pregnancy",
+   "kind": "tell apart",
+   "story_step": "Where has the iron gone?",
+   "stem": "A 28-year-old woman who is 24 weeks pregnant feels tired and breathless. Her blood tests show iron deficiency anaemia. She takes no regular medicines and has no bowel symptoms.",
+   "task": "What is the most likely cause of her anaemia?",
+   "options": [
+    {
+     "t": "Not enough iron in her diet",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Heavy periods",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Heavy periods are a common cause, but she is pregnant; anaemia in pregnancy most often results from insufficient dietary iron."
+    },
+    {
+     "t": "Bleeding from a gastric ulcer",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "Ulcers can cause iron deficiency through blood loss, but she has no symptoms, and in pregnancy diet is the commonest cause."
+    },
+    {
+     "t": "Bleeding caused by NSAIDs",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "She takes no medicines; in pregnancy the anaemia most often results from insufficient dietary iron."
+    },
+    {
+     "t": "Bleeding from bowel cancer",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "Bowel cancer is a less common cause, and in pregnancy diet is the most likely cause."
+    }
+   ],
+   "idea": "In pregnancy, iron deficiency anaemia most often results from insufficient dietary iron."
+  },
+  {
+   "id": "ida-sba-cause",
+   "kind": "next step",
+   "story_step": "What is causing it?",
+   "stem": "A 72-year-old man sees his GP with tiredness and breathlessness on exertion. He takes ibuprofen most days for knee pain. His full blood count and iron studies confirm iron deficiency anaemia. His diet is varied and includes meat and green vegetables.",
+   "task": "What is the most appropriate next test to look for the cause?",
+   "options": [
+    {
+     "t": "Faecal immunochemical test",
+     "role": "key",
+     "rows": [
+      6,
+      14
+     ]
+    },
+    {
+     "t": "Repeat full blood count",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      6
+     ],
+     "why": "Repeat blood tests check whether iron returns to normal; they do not look for the cause of blood loss."
+    },
+    {
+     "t": "Transferrin saturation",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      6
+     ],
+     "why": "Transferrin saturation measures iron status, not where the iron is being lost."
+    },
+    {
+     "t": "Soluble transferrin receptor",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      6
+     ],
+     "why": "This reflects red-cell production and iron deficiency, not its cause."
+    },
+    {
+     "t": "Serum ferritin",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      6
+     ],
+     "why": "Ferritin measures iron stores; the deficiency is already confirmed and the cause needs finding."
+    }
+   ],
+   "idea": "If the reason for iron deficiency anaemia is unclear, tests for the cause can include a faecal immunochemical test for blood in a stool sample, since gastrointestinal bleeding is a common cause."
+  },
+  {
+   "id": "ida-sba-tablets",
+   "kind": "next step",
+   "story_step": "How do you put it back?",
+   "stem": "A 31-year-old woman was started on iron tablets for iron deficiency anaemia caused by heavy periods. Two weeks later she calls the surgery because the tablets make her feel sick and her stools have become darker. She has no abdominal pain and feels otherwise well.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Take the tablets with or soon after food, and keep taking them",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Stop the tablets until the side effects settle",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "The NHS advises continuing iron tablets even if side effects occur; taking them with food can reduce them."
+    },
+    {
+     "t": "Go to A&E today because of the dark stools",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Darker stools are a known side effect of iron tablets."
+    },
+    {
+     "t": "Replace the tablets with iron-rich foods alone",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      2
+     ],
+     "why": "Iron-rich foods help when diet contributes, but iron deficiency anaemia is treated with tablets as well as foods."
+    },
+    {
+     "t": "Arrange a faecal immunochemical test for the dark stools",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "Her cause is known (heavy periods), and darker stools are a side effect of iron tablets."
+    }
+   ],
+   "idea": "Iron tablets can cause nausea or darker stools; taking them with or soon after food can reduce side effects, and the NHS advises continuing them."
+  }
+ ]
+}

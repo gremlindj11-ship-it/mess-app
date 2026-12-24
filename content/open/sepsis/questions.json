@@ -1,0 +1,165 @@
+{
+ "topic": "Sepsis",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "sepsis-sba-fluid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A 61-year-old man with sepsis from pneumonia has a blood pressure of 86/48 mmHg and cool hands. He has no history of heart or kidney disease. He is likely to need a large volume of intravenous fluid.",
+   "task": "Which fluid plan is most appropriate?",
+   "options": [
+    {
+     "t": "A balanced crystalloid",
+     "role": "key",
+     "rows": [
+      32,
+      33
+     ]
+    },
+    {
+     "t": "A chloride-rich solution",
+     "role": "do not",
+     "rows": [
+      33
+     ],
+     "why": "Chloride-rich solutions carry a high risk of hyperchloraemic acidosis, especially in large volumes."
+    },
+    {
+     "t": "A synthetic colloid",
+     "role": "do not",
+     "rows": [
+      34,
+      32
+     ],
+     "why": "In sepsis, colloids have been linked to tubular necrosis and acute kidney injury."
+    },
+    {
+     "t": "Human albumin alone",
+     "role": "do not",
+     "rows": [
+      35,
+      32
+     ],
+     "why": "Albumin has a theoretical advantage in maintaining oncotic pressure, but it did not improve mortality in trials; balanced crystalloids are the fluid of choice."
+    },
+    {
+     "t": "No intravenous fluid",
+     "role": "do not",
+     "rows": [
+      36,
+      12,
+      32
+     ],
+     "why": "Fluid overload is harmful in sepsis, but intravenous fluid is still part of treatment, and balanced crystalloids are the fluid of choice."
+    }
+   ],
+   "idea": "Balanced crystalloids are the fluid of choice in sepsis, because chloride-rich solutions risk hyperchloraemic acidosis."
+  },
+  {
+   "id": "sepsis-sba-vte",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A 70-year-old woman is admitted with sepsis from cellulitis and is confined to bed. She has no bleeding, a normal platelet count and normal kidney function. She takes no anticoagulant.",
+   "task": "What is the most appropriate way to prevent venous thromboembolism?",
+   "options": [
+    {
+     "t": "Low-molecular-weight heparin",
+     "role": "key",
+     "rows": [
+      48
+     ]
+    },
+    {
+     "t": "Unfractionated heparin",
+     "role": "elsewhere",
+     "rows": [
+      48
+     ],
+     "why": "Low-molecular-weight heparin is preferred over unfractionated heparin for prophylaxis in sepsis."
+    },
+    {
+     "t": "Mechanical prophylaxis alone",
+     "role": "elsewhere",
+     "rows": [
+      48
+     ],
+     "why": "This may be advised when heparin is absolutely contraindicated, which is not the case here."
+    },
+    {
+     "t": "Early walking alone",
+     "role": "do not",
+     "rows": [
+      48
+     ],
+     "why": "Patients with sepsis should be given prophylaxis, preferably low-molecular-weight heparin."
+    },
+    {
+     "t": "No prophylaxis until she is well",
+     "role": "do not",
+     "rows": [
+      48
+     ],
+     "why": "Patients with sepsis should be given prophylaxis, so it should not wait for recovery."
+    }
+   ],
+   "idea": "Patients with sepsis should be given VTE prophylaxis, preferably low-molecular-weight heparin."
+  },
+  {
+   "id": "sepsis-sba-treatment",
+   "kind": "next step",
+   "story_step": "Treatment in hospital",
+   "stem": "A 68-year-old man is brought to the emergency department with a cough, confusion and fast breathing. He is cold and clammy, his skin is mottled and he has passed very little urine today. The team suspect sepsis from a chest infection. Blood cultures have been taken, but the organism will not be known for some time.",
+   "task": "What is the most appropriate treatment now?",
+   "options": [
+    {
+     "t": "General antibiotics, oxygen and intravenous fluids, narrowing antibiotics later",
+     "role": "key",
+     "rows": [
+      12,
+      17
+     ]
+    },
+    {
+     "t": "Wait for the organism to be confirmed before giving any antibiotics",
+     "role": "do not",
+     "rows": [
+      12,
+      5
+     ],
+     "why": "Sepsis can progress to septic shock within hours; antibiotics may start general and be narrowed once the cause is confirmed."
+    },
+    {
+     "t": "Oral antibiotics and discharge home with advice to return if worse",
+     "role": "do not",
+     "rows": [
+      12,
+      5
+     ],
+     "why": "Sepsis is treated in hospital, and without treatment it can progress to potentially fatal septic shock."
+    },
+    {
+     "t": "Physiotherapy and counselling to support his recovery",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "These help post-sepsis syndrome after the illness, not the acute treatment of sepsis."
+    },
+    {
+     "t": "Surgical debridement of the infected tissue",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      17
+     ],
+     "why": "Source control such as debridement is essential for soft-tissue or intra-abdominal sources, but his source is a chest infection."
+    }
+   ],
+   "idea": "Sepsis is treated in hospital with antibiotics, which may start general and be narrowed once the cause is confirmed, plus oxygen and intravenous fluids."
+  }
+ ]
+}

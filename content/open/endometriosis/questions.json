@@ -1,0 +1,129 @@
+{
+ "topic": "Endometriosis",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "endo-sba-stage",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What it causes",
+   "stem": "A 29-year-old woman has severe pelvic pain that stops her working for several days each month. Laparoscopy shows a few small patches of endometriosis on the pelvic lining, reported as minimal disease. Her ovaries, bowel and bladder look normal. She is upset and says, 'It must all be in my head if there is so little there.'",
+   "task": "Which explanation is most appropriate?",
+   "options": [
+    {
+     "t": "Pain in endometriosis does not reliably match its extent",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Pain this severe means that deep disease has been missed",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Severe symptoms can occur with minimal disease, so severity alone does not show that deep disease was missed."
+    },
+    {
+     "t": "Pain this severe must come from a different condition",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Some women with minimal endometriosis have severe symptoms."
+    },
+    {
+     "t": "Pain in endometriosis becomes severe only if ovaries are affected",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      3
+     ],
+     "why": "Symptoms do not reliably follow the stage or extent of disease."
+    },
+    {
+     "t": "Pain with so little disease will settle without any treatment",
+     "role": "do not",
+     "rows": [
+      24,
+      15
+     ],
+     "why": "Minimal disease can still cause severe symptoms, and treatment can help to manage them."
+    }
+   ],
+   "idea": "Staging does not reliably match symptoms: minimal endometriosis can cause severe pain."
+  },
+  {
+   "id": "endo-delay",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why diagnosis takes time",
+   "stem": "A 24-year-old has had painful periods for years and was told it was irritable bowel syndrome. She is now found to have endometriosis.",
+   "task": "Why is endometriosis often diagnosed late?",
+   "options": [
+    {
+     "t": "Its symptoms resemble other conditions such as IBS",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "A single blood test misses it at first",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Laparoscopy can confirm the diagnosis; it takes time because symptoms resemble adenomyosis, fibroids, PID and IBS."
+    },
+    {
+     "t": "It only starts after the age of forty",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "It is commonly diagnosed from puberty to the menopause."
+    }
+   ],
+   "idea": "Diagnosing endometriosis can take a long time because its symptoms resemble adenomyosis, fibroids, pelvic inflammatory disease and irritable bowel syndrome."
+  },
+  {
+   "id": "endo-hormones",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Managing it",
+   "stem": "A woman with endometriosis wants a baby soon. She asks whether the combined pill could help her pain.",
+   "task": "Which advice fits best?",
+   "options": [
+    {
+     "t": "It is not given to someone trying to get pregnant",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "It will help her to get pregnant much sooner",
+     "role": "do not",
+     "rows": [
+      16,
+      15
+     ],
+     "why": "Hormone treatment for endometriosis is not given to someone trying to get pregnant."
+    },
+    {
+     "t": "It will cure her endometriosis for good",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "There is no cure; treatment helps manage symptoms such as pain."
+    }
+   ],
+   "idea": "Hormone treatment for endometriosis is not given to someone trying to get pregnant."
+  }
+ ]
+}

@@ -1,0 +1,827 @@
+{
+ "id": "pmc8926908",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC8926908",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8926908/fullTextXML",
+ "doi": "10.1192/j.eurpsy.2022.5",
+ "title": "Cost-effectiveness of psychosocial assessment for individuals who present to hospital following self-harm in England: A model-based retrospective analysis",
+ "authors": "McDaid D, Park A, Tsiachristas A et al",
+ "journal": "European Psychiatry",
+ "year": "2022",
+ "updated": "2022-01-31",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ This is an Open Access article, distributed under the terms of the Creative Commons Attribution licence (http://creativecommons.org/licenses/by/4.0), which permits unrestricted re-use, distribution and reproduction, provided the original article is properly cited",
+ "credit": "McDaid D, Park A, Tsiachristas A et al. Cost-effectiveness of psychosocial assessment for individuals who present to hospital following self-harm in England: A model-based retrospective analysis. European Psychiatry. 2022. https://doi.org/10.1192/j.eurpsy.2022.5. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-22",
+ "sha256": "c69667acb7dc77529adf2a09c97ca27943e3c1af277059e37963c93383c7c8cb",
+ "sentences": 220,
+ "set_aside": 4,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "Background",
+   "kind": "p",
+   "s": [
+    "Guidance in England recommends psychosocial assessment when presenting to hospital following self-harm but adherence is variable.",
+    "There is some evidence suggesting that psychosocial assessment is associated with lower risk of subsequent presentation to hospital for self-harm, but the potential cost-effectiveness of psychosocial assessment for hospital-presenting self-harm is unknown."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "Methods",
+   "kind": "p",
+   "s": [
+    "A three-state four-cycle Markov model was used to assess cost-effectiveness of psychosocial assessment after self-harm compared with no assessment over 2 years.",
+    "Data on risk of subsequent self-harm and hospital costs of treating self-harm were drawn from the Multicentre Study of Self-Harm in England, while estimates of effectiveness of psychosocial assessment on risk of self-harm, quality of life, and other costs were drawn from literature.",
+    "Incremental cost-effectiveness ratios (ICERs) for cost per Quality Adjusted Life Year (QALY) gained were estimated.",
+    "Parameter uncertainty was addressed in univariate and probabilistic sensitivity analyses."
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "Cost per QALY gained from psychosocial assessment was £10,962 (95% uncertainty interval [UI] £15,538–£9,219) from the National Health Service (NHS) perspective and £9,980 (95% UI £14,538–£6,938) from the societal perspective.",
+    "Results were generally robust to changes in model assumptions.",
+    "The probability of the ICER being below £20,000 per QALY gained was 78%, rising to 91% with a £30,000 threshold."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "Conclusions",
+   "kind": "p",
+   "s": [
+    "Psychosocial assessment as implemented in the English NHS is likely to be cost-effective.",
+    "[set aside: names guidance a model may not read]",
+    "However, further evidence is needed about the precise impacts of psychosocial assessment on self-harm repetition and costs to individuals and their families beyond immediate hospital stay."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Self-harm, defined as nonfatal intentional self-poisoning or self-injury, irrespective of degree of suicidal intent or other motives , is a major health care problem globally.",
+    "In England, it involves over 200,000 hospital presentations at a cost of £128 million annually .",
+    "In addition to these immediate hospital costs, there will be other substantial costs both to health systems and wider society .",
+    "Risk of completed suicide is more than 50 times greater in people who present to hospital for self-harm than the general population and especially high in the months following hospital discharge .",
+    "Past studies highlight very high lifetime costs of premature mortality ."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Policymakers have also examined the economic case as part of the development of English national guidelines on suicide prevention .",
+    "There is therefore an economic, as well as moral imperative, to understand not only what works in preventing self-harm and suicide, but also the cost-effectiveness of interventions."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "One potential intervention is psychosocial assessment, which is recommended for all hospital presenting self-harm in England .",
+    "On average, around 50–60% of people presenting to accident and emergency (A&E) departments for self-harm receive a psychosocial assessment, although this proportion varies across sites .",
+    "Typically carried out by psychiatric liaison staff, this includes assessing patients’ problems, mental state, risk factors and needs, and arranging appropriate aftercare.",
+    "Investment in greater adherence to guidance on use of psychosocial assessment may help reduce risk of repeat self-harm , as well as having other potential therapeutic benefits."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "It may therefore be a cost-effective mechanism from a public health perspective but there is relatively little evidence on the economic case for increasing adherence to guidance."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "This study aimed to model the potential cost-effectiveness of psychosocial assessment for hospital presenting self-harm in England compared to no assessment.",
+    "The work draws on data on hospital presenting self-harm from the Multicentre Study of Self-Harm in England (MSH).",
+    "This systematically collects data, captured via clinicians and clinical records for all hospital presentations for self-harm in Oxford, Derby, and Manchester.",
+    "These areas have diverse populations with varied sociodemographic characteristics, and may therefore, provide a reasonably representative picture of self-harm in England ."
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "Methods",
+   "kind": "p",
+   "s": [
+    "Health economic modelling studies are widely used to help determine the potential strength of the economic case for action .",
+    "Models bring together evidence on effectiveness, resource use, and costs from multiple sources.",
+    "One of the principal approaches is Markov modelling.",
+    "It can be used to model uncertain processes over multiple time periods known as cycles and reflect circumstances where individual health and outcomes can fluctuate .",
+    "Markov modelling has been used by public health agencies in England to support local decision makers, for instance, to develop their mental health promotion and disorder prevention strategies, including work to prevent bullying in schools and suicide in adults ."
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "Methods",
+   "kind": "p",
+   "s": [
+    "A three-state Markov model has been constructed.",
+    "The model runs over 2 years with four Markov cycle time periods in total, each lasting 6 months, comparing receipt of psychosocial assessment following each hospital presenting self-harm event to nonreceipt of psychosocial assessment after a self-harm event.",
+    "Figure 1 provides an overview of the model’s health states, with a more detailed excerpt shown in Supplementary Figure S1.",
+    "Individuals enter the model when initially presenting at a hospital A&E department following a self-harm event.",
+    "They may be treated in A&E only or admitted to hospital for treatment and observation.",
+    "Patterns of treatment and length of stay also vary depending on physical severity of self-harm.",
+    "The model assumes that in each subsequent cycle there are three possible states: no hospital-presenting self-harm event, a further A&E presentation following self-harm, and death from suicide.",
+    "Figure 1.",
+    "Overview of three-state Markov model."
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "Methods",
+   "kind": "p",
+   "s": [
+    "The primary outcome is quality of life.",
+    "Utility values are assigned to the three health states and Quality Adjusted Life Years (QALYs) are estimated based on time spent in each health state.",
+    "Mean costs associated with self-harm events in each cycle were computed.",
+    "All costs and outcomes are reported in 2020 British pounds (£), discounted at a recommended annual rate of 3.5% after 1 year (i.e., the last two 6-month cycles) .",
+    "Where necessary, costs have been converted to 2020 prices using GDP Deflators .",
+    "Our primary analysis is conducted from the publicly funded English National Health Service (NHS) perspective, but we also report results from a societal perspective taking account of productivity losses to patients when in hospital.",
+    "No other productivity losses, such as impacts on families or premature death through suicide, are included.",
+    "Cumulative QALYs and total costs over the model’s 2-year time horizon have been calculated and incremental costs per QALY gained estimated.",
+    "A CHEERS (Consolidated Health Economic Evaluation Reporting Standards) recommended reporting checklist for health economic studies is included in Supplementary Table S1."
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "Methods > Sensitivity analysis and uncertainty",
+   "kind": "p",
+   "s": [
+    "Sensitivity analyses were conducted to assess robustness of results to underlying input parameters and assumptions.",
+    "In univariate sensitivity analysis, we varied most individual parameters in the NHS perspective model, one at a time, by up to 20% from their mean values.",
+    "One exception was probability of repeat self-harm after psychosocial assessment.",
+    "In this case, the variation was greater to reflect conservative values reported in literature ."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "Methods > Sensitivity analysis and uncertainty",
+   "kind": "p",
+   "s": [
+    "Additionally, we looked at the possible direct impact of psychosocial assessment on suicide.",
+    "In our baseline model, we assumed no risk reduction, given a lack of evidence ; here we examined the impact of risk reduction between 0 and 100%.",
+    "We further looked at the impact of increasing the value of productivity losses up to £100 per hospital inpatient day."
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "Methods > Sensitivity analysis and uncertainty",
+   "kind": "p",
+   "s": [
+    "We also conducted Monte-Carlo simulation, where uncertainty associated with model variables can be estimated from the parameters’ distribution.",
+    "This is done by randomly sampling values for selected parameters from within their distributions simultaneously and then calculating incremental cost-effectiveness.",
+    "We repeated this exercise 10,000 times.",
+    "Following best practice, input parameters were assigned beta, gamma, or log-normal shaped distributions, as appropriate .",
+    "We visually show results on cost-effectiveness planes, where all 10,000 combinations of incremental costs and incremental QALYs were plotted.",
+    "Additionally, histograms showing distribution of net monetary benefits (NMB) were constructed.",
+    "[set aside: names guidance a model may not read]"
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "Methods > Sensitivity analysis and uncertainty",
+   "kind": "p",
+   "s": [
+    "Cost-effectiveness acceptability curves, indicating likelihood of the intervention being considered cost-effective at different thresholds of willingness to pay per QALY gained were generated from NHS and societal perspectives.",
+    "All analyses are modeled using TreeAge Pro software (TreeAge Software, LLC, Williamstown, MA)."
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "Methods > Model parameters",
+   "kind": "p",
+   "s": [
+    "Model parameters and assumptions on distributions in probabilistic sensitivity analysis (PSA) are shown in Table 1.",
+    "The probability of repeat self-harm in the next model cycle falls from 0.18 to 0.11 after psychosocial assessment, based on observed experience in two of the three hospital groups covered by the MSH where the relative risk of self-harm following psychosocial assessment was 0.59 of the risk without assessment .",
+    "Table 1.",
+    "Model parameters."
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Input parameter | Deterministic value | Distribution in PSA | Source"
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Self-harm and suicide risks"
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Risk of repeat self-harm in next cycle with psychosocial assessment | 0.106 | Beta"
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Risk of repeat self-harm in next cycle without psychosocial assessment | 0.180 | Beta"
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Risk of suicide in next cycle following self-harm | 0.007 | Beta"
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Risk of suicide in next cycle if no self-harm | 0.003 | Beta"
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Utility values"
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Self-harm event in cycle | 0.68 | Beta"
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "No self-harm event in cycle | 0.929 | Beta"
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Death through suicide in cycle | 0 | Fixed"
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Unit costs"
+   ]
+  },
+  {
+   "at": "b29",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Ambulance (per visit): National tariff see, treat and convey tariff | £261 | Gamma"
+   ]
+  },
+  {
+   "at": "b30",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Psychosocial assessment (adult) | £243 | Gamma"
+   ]
+  },
+  {
+   "at": "b31",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Psychosocial assessment (adolescent) | £417 | Gamma"
+   ]
+  },
+  {
+   "at": "b32",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Poisoning (no admission) | £255 | Gamma"
+   ]
+  },
+  {
+   "at": "b33",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Poisoning (admission) | £703 | Gamma"
+   ]
+  },
+  {
+   "at": "b34",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Self-injury (no admission) | £123 | Gamma"
+   ]
+  },
+  {
+   "at": "b35",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Self-injury (admission) | £1,188 | Gamma"
+   ]
+  },
+  {
+   "at": "b36",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Combined poisoning and self-injury (no admission) | £394 | Gamma"
+   ]
+  },
+  {
+   "at": "b37",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Combined poisoning and self-injury (admission) | £901 | Gamma"
+   ]
+  },
+  {
+   "at": "b38",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Productivity loss (living wage per day) | £65.40 | Gamma"
+   ]
+  },
+  {
+   "at": "b39",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Length of stay by type of self-harm (days)"
+   ]
+  },
+  {
+   "at": "b40",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Poisoning | 1.03 | Gamma"
+   ]
+  },
+  {
+   "at": "b41",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Self-injury | 1.54 | Gamma"
+   ]
+  },
+  {
+   "at": "b42",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Combined poisoning and self-injury | 1.00 | Gamma"
+   ]
+  },
+  {
+   "at": "b43",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Other probabilities"
+   ]
+  },
+  {
+   "at": "b44",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Arrival at A&E by ambulance | 0.21 | Beta"
+   ]
+  },
+  {
+   "at": "b45",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "A&E attendance: poisoning | 0.70 | Beta"
+   ]
+  },
+  {
+   "at": "b46",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "A&E attendance: self-injury | 0.22 | Beta"
+   ]
+  },
+  {
+   "at": "b47",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "A&E attendance: combined poisoning and self-injury | 0.08 | Beta"
+   ]
+  },
+  {
+   "at": "b48",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Hospital admission: poisoning | 0.88 | Beta"
+   ]
+  },
+  {
+   "at": "b49",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Hospital admission: self-injury | 0.49 | Beta"
+   ]
+  },
+  {
+   "at": "b50",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Hospital admission: combined poisoning and self-injury | 0.84 | Beta"
+   ]
+  },
+  {
+   "at": "b51",
+   "path": "Methods > Model parameters",
+   "kind": "row",
+   "s": [
+    "Discount rate (after 12 months) | 0.035 | Fixed"
+   ]
+  },
+  {
+   "at": "b52",
+   "path": "Methods > Model parameters",
+   "kind": "p",
+   "s": [
+    "The risk of suicide in the next model cycle also draws on analysis of 13 years of self-harm hospital presentations in the MSH.",
+    "Risk remained 55 times greater than that of the general population after 12 months .",
+    "Given the lack of evidence, we assumed psychosocial assessment had no direct impact on suicide, but changed this assumption in univariate sensitivity analysis."
+   ]
+  },
+  {
+   "at": "b53",
+   "path": "Methods > Model parameters",
+   "kind": "p",
+   "s": [
+    "On average 21% of A&E attendances arrive by ambulance .",
+    "We assumed this applied to self-harm patients, and applied a national tariff to costs .",
+    "Average costs per psychosocial assessment were taken from detailed analyses in hospitals in Oxford and Derby that are part of the MSH .",
+    "This average cost reflects higher costs of assessments for under-18s.",
+    "Mean treatment costs for self-harm are also taken from previous analyses of costs for admitted and non-admitted patients in MSH Oxford and Derby hospitals.",
+    "Patterns of self-harm: poisoning or self-injury only or a combination of the two methods, and likelihood of hospital admission following self-harm are also based on rates in the MSH.",
+    "In the societal perspective analysis, we also assumed a full day of productivity loss for each day of an inpatient stay, based on the average length of stay associated with different injuries.",
+    "We assumed each productivity loss day would be 7.5 hours, valued at the national living wage rate ."
+   ]
+  },
+  {
+   "at": "b54",
+   "path": "Methods > Model parameters",
+   "kind": "p",
+   "s": [
+    "Limited information is available on the quality of life impacts of self-harm, for both adults and adolescents.",
+    "Previous economic evaluations of self-harm prevention have tended to use quality of life weights associated with specific mental disorders such as depression.",
+    "Recently, quality of life data on self-harm in 754 adolescents in England were collected using the EQ-5D-3L, an instrument widely used to elicit health-related quality of life values, as part of a trial of family therapy .",
+    "In line with this trial, we have assumed that each cycle where an individual self-harms will have a quality of life weight (or utility) of 0.68.",
+    "So, in a single cycle, there are on average 0.34 QALYs associated with experiencing self-harm, with 1.36 QALYs if self-harming in each cycle of the model’s 2-year time horizon.",
+    "Following usual practice, death was set to a value of 0 while the quality of life weight in cycles without self-harm was assumed equivalent to population norms for adolescents and young adults in England of 0.929 .",
+    "In sensitivity analysis, we examine the impact of lowering this quality of life weight down to 0.80 given the potential for enduring chronic poor mental health in some people who self-harm ."
+   ]
+  },
+  {
+   "at": "b55",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "From an NHS perspective adherence to guidance on psychosocial assessment would potentially be cost-effective with a cost per QALY gained of £10,962 (95% uncertainty interval [UI], £15,538–£9,219) (Table 2).",
+    "When immediate productivity losses restricted only to inpatient time in hospital are also included, incremental cost per QALY gained falls to £9,980 (95% UI, £14,538, £6,938).",
+    "[set aside: names guidance a model may not read]",
+    "Table 2.",
+    "Incremental cost-effectiveness results."
+   ]
+  },
+  {
+   "at": "b56",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Psychosocial assessment | No psychosocial assessment | Incremental cost and effect"
+   ]
+  },
+  {
+   "at": "b57",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "NHS perspective"
+   ]
+  },
+  {
+   "at": "b58",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Cost (95% CI) | £1,223 (£1,086, £1,372) | £977 (£884, £1,077) | £246 (£202, £295)"
+   ]
+  },
+  {
+   "at": "b59",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "QALYs (95% CI) | 1.253 (1.085, 1.418) | 1.231 (1.072, 1.386) | 0.022 (0.013, 0.032)"
+   ]
+  },
+  {
+   "at": "b60",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "ICER (95% UI) | £10,962 (£15,538, £9,219)"
+   ]
+  },
+  {
+   "at": "b61",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Societal perspective"
+   ]
+  },
+  {
+   "at": "b62",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "Cost (95% CI) | £1,377 (£1,197, £1,637) | £1,153 (£1,009, £1,411) | £224 (£189, £222)"
+   ]
+  },
+  {
+   "at": "b63",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "QALYs (95% CI) | 1.253 (1.085, 1.418) | 1.231 (1.072, 1.386) | 0.022 (0.013, 0.032)"
+   ]
+  },
+  {
+   "at": "b64",
+   "path": "Results",
+   "kind": "row",
+   "s": [
+    "ICER (95% UI) | £9,980 (£14,538, £6,938)"
+   ]
+  },
+  {
+   "at": "b65",
+   "path": "Results",
+   "kind": "note",
+   "s": [
+    "Abbreviations: CI, confidence interval; ICER, incremental cost-effectiveness ratio; NHS, National Health Service; QALY, Quality Adjusted Life Year; UI, uncertainty interval."
+   ]
+  },
+  {
+   "at": "b66",
+   "path": "Results > Univariate sensitivity analysis",
+   "kind": "p",
+   "s": [
+    "The sensitivity of the incremental cost-effectiveness ratios (ICERs) to individual model parameters are shown as a “Tornado” diagram in Figure 2.",
+    "This figure shows sensitivity of results to each parameter in a hierarchical order (i.e., the parameter with greatest sensitivity at the top).",
+    "The figure indicates results are most sensitive to changes in assumptions on likelihood of repeat self-harm following psychosocial assessment.",
+    "If this risk increases from the baseline value of 0.106–0.130 then the cost per QALY value breaches the £20,000 QALY threshold.",
+    "If risk of self-harm increased further to 0.15, in line with the most conservative estimate of effect reported in an English study , then the cost per QALY would increase to £37,633.",
+    "The analysis also revealed if utility values for self-harm were above 0.787 or if values for no self-harm fall below 0.816 then cost per QALY is above the £20,000 threshold.",
+    "Conversely, if utility values for self-harm were 20% lower than in our baseline model, then the cost per QALY gained became more favourable at £7,122.",
+    "Figure 2.",
+    "Tornado diagram.",
+    "The vertical line shows the mean expected ICER of £10,887 per QALY gained in our base case NHS perspective scenario.",
+    "Red bar segments indicate that the value of each parameter has increased, while blue segments show parameter values have fallen.",
+    "Values to the right of the vertical base case scenario line indicate less favourable cost-effectiveness with the cost per QALY increasing compared to the base case scenario, while those to the left indicate an improvement in cost-effectiveness, with the cost per QALY gained reducing.",
+    "The more sensitive a model parameter is, the higher it is in the diagram, thus risk of self-harm after psychosocial assessment is the most sensitive parameter in the diagram."
+   ]
+  },
+  {
+   "at": "b67",
+   "path": "Results > Univariate sensitivity analysis",
+   "kind": "p",
+   "s": [
+    "If the average cost of psychosocial assessment were to rise by 20% then the incremental cost per QALY would rise to £14,291, or conversely, a similar fall would mean a cost per QALY of £7,484.",
+    "Assumptions on likelihood of repeat self-harm also have some impact, leading to values of £13,894 and £8,883 following a 20% decrease or increase in repeat self-harm risk in any cycle."
+   ]
+  },
+  {
+   "at": "b68",
+   "path": "Results > Univariate sensitivity analysis",
+   "kind": "p",
+   "s": [
+    "If any direct impact between psychosocial assessment and reduced risk of suicide could be established, this is likely to only have a modest favourable impact on findings; a 20% reduction in risk would reduce the cost per QALY to £10,195.",
+    "In the unlikely event of a 100% risk reduction, the cost per QALY would fall to £7,973."
+   ]
+  },
+  {
+   "at": "b69",
+   "path": "Results > Univariate sensitivity analysis",
+   "kind": "p",
+   "s": [
+    "The model does not appear sensitive to other parameters, including the costs of providing treatment or likelihood of inpatient admission following self-harm.",
+    "If the productivity losses of all inpatient stays were included at a maximum value of £100 per day, then the cost per QALY could fall to £9,460—compared with £9,980 when we valued each day at £65.40 using the national living (minimum) wage rate."
+   ]
+  },
+  {
+   "at": "b70",
+   "path": "Results > Probabilistic sensitivity analysis",
+   "kind": "p",
+   "s": [
+    "Cost-effectiveness planes showing results of probabilistic sensitivity analyses, with 10,000 simulated ICERs are shown in Figure 3.",
+    "The elliptical circles included 95% of simulations in the model.",
+    "From the NHS perspective, 78% of simulated pairs of costs and QALYs will have an incremental cost per QALY gained below £20,000.",
+    "From our societal perspective, this increases to an 81% probability of psychosocial assessment having a cost per QALY gained below £20,000.",
+    "Figure 3.",
+    "Cost-effectiveness planes (NHS and societal perspectives).",
+    "Green dots represent simulations below the £20,000 per QALY gained cost-effectiveness threshold while red dots represent simulations that are above this threshold and are not considered cost-effective."
+   ]
+  },
+  {
+   "at": "b71",
+   "path": "Results > Probabilistic sensitivity analysis",
+   "kind": "p",
+   "s": [
+    "Figure 4 shows the distribution of NMB in probabilistic sensitivity analyses from the NHS and societal perspectives.",
+    "In both cases, these are right-skewed with mean positive NMBs of £200 (95% CI: £189, £758) and £224 (CI: £180, £801) from the two perspectives, respectively.",
+    "The cost-effectiveness acceptability curves in Figure 5 illustrate that use of psychosocial assessment has a higher probability of being cost-effective than no action if willingness to pay reaches £11,900 or £10,830 from the NHS and societal perspectives respectively.",
+    "If a higher willingness to pay level of £30,000 per QALY gained was used, something considered appropriate where uncertainty is low , then the probability of intervention being considered cost-effective from an NHS perspective would rise to 91%.",
+    "From a societal perspective at this higher threshold, the chance of being cost-effective would rise to 92%.",
+    "Figure 4.",
+    "Net monetary benefit probability distribution (NHS and societal perspectives 10,000 bootstraps).",
+    "Strategy 1, psychosocial assessment; Strategy 2, no psychosocial assessment."
+   ]
+  },
+  {
+   "at": "b72",
+   "path": "Results > Probabilistic sensitivity analysis",
+   "kind": "caption",
+   "s": [
+    "Figure 5.",
+    "Cost-effectiveness acceptability curve (NHS and societal perspectives)."
+   ]
+  },
+  {
+   "at": "b73",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Although studies have not been designed to evaluate the effectiveness of psychosocial assessment, some suggest that assessment may be associated with reduced future risk of hospital-presenting self-harm.",
+    "This may be partly due to receipt of more appropriate subsequent primary and community care, as well as therapeutic benefits of the psychosocial assessment process.",
+    "This potentially is cost-effective and national clinical guidance on management of self-harm in England recommends psychosocial assessment should be offered to all individuals each time they present at hospital after self-harm .",
+    "Yet, there remains evidence of great variation in receipt of assessment in English hospitals ."
+   ]
+  },
+  {
+   "at": "b74",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "We believe this is the first economic evaluation specifically on the benefits of increasing use of psychosocial assessment for all hospitals presenting self-harm.",
+    "[set aside: names guidance a model may not read]",
+    "Likelihood of psychosocial assessment being cost-effective was even higher when taking a partial societal perspective, even without incorporating additional impacts of reduced self-harm repetition on family members or productivity losses associated with completed suicide."
+   ]
+  },
+  {
+   "at": "b75",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Our findings are consistent with the analysis of immediate impact of extending hours of a liaison psychiatry service at another English hospital, with a view to increasing the number of individuals who received psychosocial assessment .",
+    "After liaison psychiatry service hours were extended the proportion of individuals attending A&E following self-harm who received psychosocial assessment increased from 57 to 68%.",
+    "The additional costs of liaison psychiatry were partly offset by a 14% reduction in hospital costs for self-harm management.",
+    "That study also observed a plausible 20% reduction in future risk of hospital presenting self-harm, but was not sufficiently powered to detect any significant effect on self-harm rates.",
+    "Analysis in Scotland of a very brief hospital administered psychological therapeutic intervention immediately after self-harm was also shown likely to be cost-effective, particularly for individuals with a history of self-harm ."
+   ]
+  },
+  {
+   "at": "b76",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Strengths of our modelling analysis include reliance on a large dataset across multiple hospitals where robust methods are used to identify all self-harm presentations regardless of whether these result in hospital admission .",
+    "We have also made use of detailed costing analyses from this dataset to estimate costs of psychosocial assessment and immediate treatment .",
+    "Conversely, because our model draws on data on self-harm presentations from a limited number of locations in England, these may not be representative of patterns of self-harm nationally, but our model was sensitive neither to changes in patterns of self-harm nor in rates of inpatient admission."
+   ]
+  },
+  {
+   "at": "b77",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "We also recognise that there appears, understandably, to have been no specific randomised controlled study looking solely at the role of psychosocial assessment in directly reducing future risk of self-harm.",
+    "The magnitude of any therapeutic impact of psychosocial assessment on relative risk of repeat self-harm may vary considerably, depending, for example, on its quality.",
+    "Our baseline probability of repeat self-harm after psychosocial assessment of 0.11 draws on data from two of the three hospital groups covered by the MSH that had a relative risk reduction of 0.59 following psychosocial assessment .",
+    "However, this might represent a “best case” scenario; our parameters might not be applicable to hospitals that, contrary to national guidance, only offer assessment to a minority of people who present with self-harm.",
+    "In the third MSH hospital group, fewer than half of episodes resulted in assessment, with no discernible association with self-harm rates.",
+    "Other studies have reported more conservative impacts.",
+    "One study reported a relative risk of 0.7 for repeat self-harm, but this was based on experience in just one of the MSH, making its generalisability more limited .",
+    "Another English study using cohort data from three hospitals reported a relative risk of 0.82, but cautioned the estimate could be biased because of limitations in use of the instrumental variables methodology .",
+    "A previous modelling analysis, looking at “risk scales” as part of a hospital assessment process, assumed a relative risk of 0.8 for individuals receiving a psychosocial assessment .",
+    "In our sensitivity analysis, the results were most sensitive to changes in the probability of repeat self-harm following psychosocial assessment (Figure 2).",
+    "This needs to be 0.13 or lower (equivalent to a relative risk of 0.73 for repeat self-harm) for the intervention to be considered cost-effective from a health system perspective at a cost per QALY threshold of £20,000."
+   ]
+  },
+  {
+   "at": "b78",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "It is also important to acknowledge, based on the earlier MSH study , that psychosocial assessment might be less effective, and therefore less cost-effective in the context of material deprivation and health inequalities.",
+    "Further work to better understand these impacts and consider how a variety of clinical and social interventions in these settings to manage self-harm and to encourage engagement with services is needed.",
+    "That said, if there was an increase of up to 20% in relative risk of self-harm for those with the highest levels of deprivation, in line with observations in the earlier study, our model indicates the intervention would still be cost-effective at £18,344 per QALY gained."
+   ]
+  },
+  {
+   "at": "b79",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Considering how cost-effectiveness is linked to individual patient history merits future investigation.",
+    "In our model, we have held the likelihood of each psychosocial assessment reducing the risk of future self-harm constant; evidence remains limited but differences in past patient history, including receipt of multiple psychosocial assessments, may improve the level of risk reduction .",
+    "Economic analyses could also look at the relative cost-effectiveness of measures to improve quality and/or fidelity to psychosocial assessment processes, especially for initial hospital presentations.",
+    "To do this, however, more information is needed on the quality of the psychosocial assessment process, as well as content, skills, and formulation; this has not been a feature of previous analyses ."
+   ]
+  },
+  {
+   "at": "b80",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Our sensitivity analysis indicates the model is sensitive to assumptions about quality of life.",
+    "Few studies have elicited quality of life values for hospital-presenting self-harm; we were able to use quality of life estimates collected as part of an English trial of family therapy following self-harm, but this study only examined quality of life of adolescents .",
+    "However, we identified another English study where quality of life scores following self-harm were lower, but that study only included adult psychiatric inpatients .",
+    "Conservatively, we have also not included impacts on quality of life or productivity losses of the family and friends of individuals who self-harm."
+   ]
+  },
+  {
+   "at": "b81",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Our modelling analysis considered the impact on immediate assessment and treatment costs in hospital; future analyses need to examine impacts on longer-term contact with primary and specialist community mental health teams.",
+    "Success in reducing self-harm and suicide will partly depend on the longer-term care and support individuals receive.",
+    "Psychosocial assessment may increase the likelihood that individuals make use of appropriate services, and these costs have not been included.",
+    "However, some of these costs are likely to be for the treatment of physical and mental health problems unrelated to self-harm behaviour.",
+    "The extent to which these knock-on costs explicitly link with self-harm needs to be investigated."
+   ]
+  },
+  {
+   "at": "b82",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "This need for future work to look at long-term health service utilisation has also been highlighted in other comparable studies .",
+    "One previous English study looking at long-term health and social care service utilisation of a small number of individuals following an initial self-harm event suggests that continuity of care may be relatively modest; average cumulative costs per individual of over 7 years were £3,991 (2020 prices) .",
+    "This study also reported much higher costs for individuals with multiple repeat events.",
+    "This suggests that if future risk of self-harm is reduced through psychosocial assessment, then we may have omitted future avoided costs through better self-harm management and underestimated the economic case for psychosocial assessment.",
+    "Including long-term costs beyond the health sector would also strengthen the economic case, with one recent Canadian analysis pointing to substantial long-term impacts on lost lifetime earnings linked to self-harm ."
+   ]
+  },
+  {
+   "at": "b83",
+   "path": "Conclusions",
+   "kind": "p",
+   "s": [
+    "Psychosocial assessment as implemented in the English NHS is likely to be cost-effective.",
+    "However, further evidence about the precise impact of psychosocial assessment on self-harm repetition, as well as quality of life benefits of self-harm avoidance and costs to individuals affected by self-harm and their families beyond immediate hospital stays, is still needed.",
+    "Given variable adherence to guidelines in England, it is also imperative to explore the cost-effectiveness of mechanisms that could change health care professional practice to better improve adherence."
+   ]
+  }
+ ]
+}

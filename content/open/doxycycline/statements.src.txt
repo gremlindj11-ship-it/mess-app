@@ -1,0 +1,29 @@
+# Doxycycline: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc13544898, nhs-doxycycline-questions, pmc9224192.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p | mechanism | always | core | pmc13544898 | b5.s1+b1.s3 | Tetracyclines | are | bacteriostatic antimicrobials that bind to the 30S subunit of the bacterial ribosome and block polypeptide elongation.
+1p,16p | mechanism | always | core | pmc13544898 | b26.s8 | Doxycycline | is | a second-generation tetracycline, like minocycline; both are mainly excreted through the gut, which makes them safer options for people with kidney problems.
+2 | mechanism | always | core | pmc13544898 | b1.s5 | Side effects of tetracyclines | are mainly driven by | their ability to chelate (bind) essential metal ions and to bind to mitochondrial ribosomes.
+3 | indications | some | core | nhs-doxycycline-questions | b2+b3+b4+b5+b6 | Doxycycline | is mainly used to treat | bacterial infections, including some urinary tract, sexually transmitted, chest and gum infections.
+4 | indications | sometimes | core | nhs-doxycycline-questions | b2+b7+b8+b9 | Doxycycline | is also sometimes used to | treat skin conditions such as acne and rosacea, and prevent malaria during travel to parts of the world where it is common.
+5 | side effects | often | core | nhs-doxycycline-questions | b28+b29+b30+b31 | Common side effects of doxycycline | include | headaches, feeling sick, being sick and a rash.
+6,7p | side effects | rarely | core | nhs-doxycycline-questions | b35+b36+b37+b38+b39+b40 | Serious side effects of doxycycline, most of them rare, | include | anaphylaxis, skin that is more sensitive to the sun, inflammation in the bowel with bloody diarrhoea, and changes in blood cells.
+7p | side effects | may | core | pmc9224192 | b62.s1+b64 | Phototoxicity from tetracyclines | looks like | severe sunburn, with redness, swelling, sometimes blisters, and burning, followed by peeling.
+8p,17 | side effects | may | core | pmc9224192 | b74.s1 | Raised intracranial pressure | is one of | the most dangerous side effects of tetracyclines.
+8p,14p | interactions | may | core | pmc13544898 | b26.s1+b26.s9 | Taking tetracyclines together with retinoids | is associated with | idiopathic intracranial hypertension, by blocking reabsorption of cerebrospinal fluid into blood.
+8p | mechanism | may | extension | pmc9224192 | b76.s1-s2 | In intracranial hypertension linked to tetracyclines, the likely mechanism | is | reduced outflow of cerebrospinal fluid through the arachnoid villi, although it is not fully understood.
+9 | side effects | rarely | core | pmc13544898 | b25.s7 | Rare, more serious side effects of oral tetracyclines | include | oesophagitis and oesophageal ulceration.
+10p,18 | mechanism | always | core | pmc9224192 | b14.s1-s2 | Tetracyclines | form | a stable complex with calcium and tend to deposit in calcifying bone and teeth, which may cause permanent tooth pigmentation, especially in young people.
+10p | cautions | usually | core | nhs-doxycycline-questions | b45+b46 | Doxycycline | is not usually given to | younger children, because it can affect how their teeth develop.
+10p | cautions | usually | extension | nhs-doxycycline-questions | b45+b46 | Most adults and children aged 12 years or over | can take | doxycycline; it is not usually given to younger children.
+11 | cautions | usually | core | nhs-doxycycline-questions | b57.s2+b58.s1 | Doxycycline | is not usually used in | pregnancy, because it can affect how the baby's teeth develop, but a doctor may recommend it if the benefits outweigh the risks.
+11 | cautions | usually | core | nhs-doxycycline-questions | b54.s2+b55.s1 | Doxycycline | is not usually used while | breastfeeding, because it could cause side effects in the baby or affect how their teeth develop, but a doctor may recommend it if the benefits outweigh the risks.
+12 | cautions | may | core | nhs-doxycycline-questions | b47+b48+b49+b50+b51 | Doxycycline | may not be suitable for | people who have had an allergic reaction to it or another antibiotic, or have a liver or kidney condition, lupus, myasthenia gravis or alcohol dependence.
+13 | interactions | may | core | nhs-doxycycline-questions | b60+b61+b63+b65 | Medicines that may not mix well with doxycycline | include | some antacids and other indigestion treatments, and medicines or supplements that contain iron or zinc.
+13 | interactions | always | core | pmc13544898 | b26.s6 | Metal-based treatments taken with tetracyclines | reduce | the activity of both through chelation, so a gap between the two is required.
+14p | interactions | should | core | pmc13544898 | b26.s5 | People taking tetracyclines with warfarin | should be | closely monitored for increased bleeding.
+15 | management | should | core | nhs-doxycycline-questions | b13+b15+b16 | Doxycycline tablets or capsules | should be | swallowed whole with a glass of water while sitting or standing, without lying down soon afterwards, which helps stop the medicine irritating the throat; dispersible tablets are dissolved in water first.
+15 | management | should | core | nhs-doxycycline-questions | b67 | Alcohol | is best avoided while taking | doxycycline, because it can stop the medicine working properly.
+15 | management | should | core | nhs-doxycycline-questions | b13+b18 | People prescribed doxycycline | should keep taking it | until they have finished it all, even if they start to feel better.
+16p | mechanism | always | extension | pmc13544898 | b9.s1-s2 | Doxycycline | is | much more lipophilic than first-generation tetracyclines, which affects how well the drug crosses the bacterial cytoplasmic membrane and builds up inside.

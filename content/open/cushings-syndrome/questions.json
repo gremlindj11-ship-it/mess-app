@@ -1,0 +1,112 @@
+{
+ "topic": "Cushing's syndrome",
+ "writer": "claude",
+ "written": "2026-12-19",
+ "questions": [
+  {
+   "id": "cush-sba-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Checking cortisol",
+   "stem": "A 42-year-old woman sees her GP with weight gain on her tummy and upper back, stretch marks under her arms, weakness at the tops of her legs and irregular periods. She takes no steroid medicine. The GP suspects Cushing's syndrome.",
+   "task": "What is the most appropriate first investigation?",
+   "options": [
+    {
+     "t": "A cortisol level in blood or urine",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "A scan of the brain",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Brain scans are among the further tests an endocrinologist may arrange after high cortisol is found."
+    },
+    {
+     "t": "A scan of the kidneys",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Kidney scans are among the further tests an endocrinologist may arrange after high cortisol is found."
+    },
+    {
+     "t": "Same-day hospital admission",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "People with symptoms of Cushing's syndrome should see a GP, which is non-urgent; the GP first checks cortisol."
+    },
+    {
+     "t": "Referral for adrenal surgery",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      11
+     ],
+     "why": "Surgery treats a growth in the adrenal glands; first the GP checks the cortisol level."
+    }
+   ],
+   "idea": "A GP who suspects Cushing's syndrome can arrange a check of the cortisol level in a blood, urine or saliva sample."
+  },
+  {
+   "id": "cush-sba-steroid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the cause",
+   "stem": "A 58-year-old woman has taken high-dose prednisolone for an inflammatory condition for two years. Over the past months she has gained fat on her tummy and upper back, her arms and legs look thin, her face is red and round, and she bruises easily. Tests confirm Cushing's syndrome caused by her steroid medicine.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "A slow, gradual dose reduction",
+     "role": "key",
+     "rows": [
+      3,
+      13
+     ]
+    },
+    {
+     "t": "Surgery to remove the pituitary",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      14
+     ],
+     "why": "Pituitary surgery removes a growth in the pituitary gland; her Cushing's is caused by steroid medicine."
+    },
+    {
+     "t": "Radiotherapy to the pituitary",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      14
+     ],
+     "why": "Radiotherapy gets rid of a non-cancerous pituitary growth; her Cushing's is caused by steroid medicine."
+    },
+    {
+     "t": "Surgery to remove both adrenals",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "Removing the adrenal glands means lifelong hormone replacement; when steroids are the cause, they are gradually cut down."
+    },
+    {
+     "t": "Medicine to block adrenal cortisol",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Medicine to control adrenal cortisol is one treatment, but when steroid medicine is the cause it is gradually cut down."
+    }
+   ],
+   "idea": "Treatment for Cushing's syndrome depends on the cause, and includes gradually cutting down steroid medicine when steroids are the cause."
+  }
+ ]
+}

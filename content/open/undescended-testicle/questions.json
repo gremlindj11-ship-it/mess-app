@@ -1,0 +1,282 @@
+{
+ "topic": "Undescended testicle",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "udt-sba-bilateral",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The urgent ones",
+   "stem": "A baby born at term is examined on the postnatal ward the day after birth. No testis can be felt in the scrotum, groins or perineum on either side. The baby is feeding well and looks healthy.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent consultant paediatric review",
+     "role": "key",
+     "rows": [
+      18,
+      19,
+      16
+     ]
+    },
+    {
+     "t": "Review at the infant screening examination",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "This suits a testis that can be felt outside the scrotum without hypospadias; two impalpable testes are urgent."
+    },
+    {
+     "t": "GP review in later infancy",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      19
+     ],
+     "why": "This is the plan for a palpable testis that has not reached the scrotum, not for two impalpable testes."
+    },
+    {
+     "t": "Routine surgical referral for orchidopexy",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      16
+     ],
+     "why": "Surgery is for testes that stay undescended; first an underlying condition such as congenital adrenal hyperplasia must be ruled out."
+    },
+    {
+     "t": "A trial of hormone therapy",
+     "role": "do not",
+     "rows": [
+      27,
+      16
+     ],
+     "why": "Guidelines advise against hormone therapy, and the cause has not been looked for."
+    }
+   ],
+   "idea": "Newborns with bilateral impalpable testes should have consultant paediatric review to rule out conditions such as congenital adrenal hyperplasia."
+  },
+  {
+   "id": "udt-sba-groin",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Watch, then refer",
+   "stem": "A 2-day-old boy born at term has his newborn examination. The right testis is in the scrotum. The left testis is felt in the groin and is not in the scrotum. The penis looks normal, with the urethral opening at the tip.",
+   "task": "What is the most appropriate plan for the left testis?",
+   "options": [
+    {
+     "t": "Review it at the infant screening examination",
+     "role": "key",
+     "rows": [
+      20,
+      23
+     ]
+    },
+    {
+     "t": "Consultant paediatric review within a day",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "Urgent review is for impalpable testes, or a palpable one with hypospadias."
+    },
+    {
+     "t": "Ultrasound of the groin before discharge",
+     "role": "do not",
+     "rows": [
+      14,
+      20
+     ],
+     "why": "Examination has already located the testis; ultrasound is for selected non-palpable testes."
+    },
+    {
+     "t": "Refer now for early orchidopexy",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "Referral follows if the testis is still undescended at a later GP review."
+    },
+    {
+     "t": "Discharge with no further checks",
+     "role": "do not",
+     "rows": [
+      20,
+      23
+     ],
+     "why": "It may not descend, so it needs review and then referral if still undescended."
+    }
+   ],
+   "idea": "A newborn whose testis is palpable outside the scrotum, without hypospadias, should have a non-urgent review at the infant screening examination."
+  },
+  {
+   "id": "udt-sba-refer",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Watch, then refer",
+   "stem": "A 5-month-old boy attends his GP for review. His left testis was felt in the groin at his newborn and infant checks. It is still in the groin and is not in the scrotum. The right testis is normal and he is growing well.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Refer to a surgeon",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Arrange a further review at school age",
+     "role": "do not",
+     "rows": [
+      23,
+      29
+     ],
+     "why": "Descent after this age is unlikely, and early treatment protects fertility."
+    },
+    {
+     "t": "Arrange ultrasound and refer if abnormal",
+     "role": "do not",
+     "rows": [
+      14,
+      23
+     ],
+     "why": "The testis is palpable, and imaging must not delay referral."
+    },
+    {
+     "t": "Start human chorionic gonadotrophin",
+     "role": "do not",
+     "rows": [
+      27,
+      23
+     ],
+     "why": "Guidelines advise against hormone therapy; surgery is the best management."
+    },
+    {
+     "t": "Arrange urgent tests for adrenal disease",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      23
+     ],
+     "why": "This is a concern when neither testis can be felt in a newborn."
+    }
+   ],
+   "idea": "A testis still undescended at the GP review in later infancy should lead to referral to a surgeon, because spontaneous descent beyond this is unlikely."
+  },
+  {
+   "id": "udt-sba-torsion",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Why it matters",
+   "stem": "A 9-year-old boy with cerebral palsy has had pain in his right groin and vomiting for 4 hours. There is a tender, red swelling in the right groin. The left testis is in the scrotum. The right side of the scrotum is empty, and his mother says it always has been.",
+   "task": "Which diagnosis should be excluded by urgent surgery?",
+   "options": [
+    {
+     "t": "Torsion of an undescended testis",
+     "role": "key",
+     "rows": [
+      30,
+      31
+     ]
+    },
+    {
+     "t": "Acquired ascent of the right testis",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      30
+     ],
+     "why": "This describes a testis that was in the scrotum at birth and moved up later; it does not explain acute pain."
+    },
+    {
+     "t": "Congenital adrenal hyperplasia",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      30
+     ],
+     "why": "This is considered in a newborn when neither testis can be felt."
+    },
+    {
+     "t": "Seminoma in an undescended testis",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      30
+     ],
+     "why": "Cancer risk is raised, but hours of pain with vomiting fit torsion."
+    },
+    {
+     "t": "Hypospadias with a palpable testis",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      30
+     ],
+     "why": "Hypospadias is associated with undescended testes, but it does not explain an acutely painful groin."
+    }
+   ],
+   "idea": "Boys with cryptorchidism and suspected testicular torsion need urgent surgery whatever colour Doppler ultrasound shows."
+  },
+  {
+   "id": "udt-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Where the testis stops",
+   "stem": "A 3-month-old boy has a left testis that can be felt in the inguinal canal. A paediatric registrar explains to a student that the transabdominal phase of descent was completed but the inguinoscrotal phase was interrupted.",
+   "task": "Which hormones normally drive the interrupted phase?",
+   "options": [
+    {
+     "t": "Androgens",
+     "role": "key",
+     "rows": [
+      7,
+      6
+     ]
+    },
+    {
+     "t": "INSL3 from Leydig cells",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "This acts on the gubernaculum in the first, transabdominal phase."
+    },
+    {
+     "t": "Follicle-stimulating hormones",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      6
+     ],
+     "why": "The inguinoscrotal phase is driven by androgens; the first phase is driven by INSL3."
+    },
+    {
+     "t": "Oestrogens",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      6
+     ],
+     "why": "The inguinoscrotal phase is driven by androgens."
+    },
+    {
+     "t": "Glucocorticoids",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      6
+     ],
+     "why": "The inguinoscrotal phase is driven by androgens."
+    }
+   ],
+   "idea": "In the inguinoscrotal phase, androgens drive the testis through the inguinal canal to the bottom of the scrotum."
+  }
+ ]
+}

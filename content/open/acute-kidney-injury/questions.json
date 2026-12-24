@@ -1,0 +1,128 @@
+{
+ "topic": "Acute kidney injury",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "aki-sba-medicines",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treat the cause",
+   "stem": "A 74-year-old woman with high blood pressure has had vomiting and diarrhoea for three days. She takes ramipril, furosemide, atorvastatin and paracetamol. Her mouth is dry, pulse 104 beats per minute and blood pressure 94/58 mmHg. Her creatinine is 212 µmol/L, having been 88 µmol/L. Urine dipstick is normal and ultrasound shows no obstruction. Intravenous fluid is started.",
+   "task": "Which change to her medicines is most appropriate?",
+   "options": [
+    {
+     "t": "Pause ramipril and furosemide",
+     "role": "key",
+     "rows": [
+      21,
+      12
+     ]
+    },
+    {
+     "t": "Pause atorvastatin and paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "These are not the medicines reducing her circulating volume and kidney blood flow."
+    },
+    {
+     "t": "Double furosemide until urine output rises",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Diuretics should not be used for low urine output without overload, and she is dehydrated."
+    },
+    {
+     "t": "Replace ramipril with candesartan",
+     "role": "do not",
+     "rows": [
+      21
+     ],
+     "why": "Angiotensin receptor blockers can reduce filtration in the same way."
+    },
+    {
+     "t": "Add ibuprofen for abdominal cramps",
+     "role": "do not",
+     "rows": [
+      3,
+      28
+     ],
+     "why": "NSAIDs are a recognised cause of acute kidney injury."
+    }
+   ],
+   "idea": "Diuretics and ACE inhibitors can reduce circulating volume, kidney blood flow and filtration, so they add to prerenal injury."
+  },
+  {
+   "id": "aki-silent",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Often silent",
+   "stem": "A 70-year-old in hospital after surgery feels well, but routine bloods show his creatinine is well above his usual level.",
+   "task": "What is the most accurate interpretation?",
+   "options": [
+    {
+     "t": "Possible AKI, even without symptoms",
+     "role": "key",
+     "rows": [
+      5,
+      8
+     ]
+    },
+    {
+     "t": "Nothing, as he has no symptoms",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Many people with acute kidney injury have no symptoms, particularly when it is mild."
+    },
+    {
+     "t": "Kidney disease he was born with",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "A creatinine above the person's usual value indicates worse kidney function, as in acute kidney injury."
+    }
+   ],
+   "idea": "Many people with acute kidney injury have no symptoms; diagnosis uses a blood test for creatinine, and a level above the usual value means worse function."
+  },
+  {
+   "id": "aki-dialysis",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treat the cause",
+   "stem": "A woman with severe acute kidney injury needs dialysis. She asks if it will be for life.",
+   "task": "Which answer is most accurate?",
+   "options": [
+    {
+     "t": "Usually days or weeks, till recovery",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Yes, dialysis is lifelong once started",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Dialysis for severe AKI is usually for just days or weeks until the kidneys recover."
+    },
+    {
+     "t": "Only until her blood pressure settles",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Dialysis helps clean the blood, usually for days or weeks until the kidneys recover."
+    }
+   ],
+   "idea": "Severe acute kidney injury may require dialysis, usually for just days or weeks until the kidneys recover."
+  }
+ ]
+}

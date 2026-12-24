@@ -1,0 +1,139 @@
+{
+  "topic": "Piperacillin-tazobactam",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what each part of piperacillin-tazobactam does, its broad spectrum, when it is used, allergy, kidney injury with vancomycin, and narrowing treatment.",
+  "not_covered": "The gaps list doses, electrolyte effects, use in pregnancy and choices in penicillin allergy.",
+  "idea": "Piperacillin-tazobactam is a very broad-spectrum penicillin for severe infection, so check for penicillin allergy, watch the kidneys and narrow treatment when cultures return.",
+  "idea_rows": [
+    2,
+    10,
+    12,
+    14,
+    21
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Piperacillin-tazobactam is a broad-spectrum penicillin combined with a beta-lactamase inhibitor.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Penicillins block the last step in making peptidoglycan, a component of the bacterial cell wall that eukaryotes do not have."
+        },
+        {
+          "row": 4,
+          "short": "Tazobactam irreversibly binds and inactivates beta-lactamases, so the beta-lactam can reach its target."
+        },
+        {
+          "row": 2,
+          "short": "It is effective against a wide range of Gram-negative, Gram-positive and anaerobic organisms, including Pseudomonas aeruginosa."
+        },
+        {
+          "row": 7,
+          "short": "Killing is time-dependent: what matters is how long the unbound drug stays above the minimum inhibitory concentration."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Piperacillin-tazobactam is a cornerstone of empirical treatment for severe hospital-acquired infections.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "It is useful against a variety of respiratory, intra-abdominal, skin, soft tissue and bloodstream infections, and febrile neutropenia."
+        },
+        {
+          "row": 11,
+          "short": "First treatment of neutropenic fever typically involves a single antipseudomonal beta-lactam, such as piperacillin-tazobactam."
+        }
+      ]
+    },
+    {
+      "h": "Allergy and other harms",
+      "bridge": "The main problem during treatment with penicillins is hypersensitivity, from skin allergy to anaphylaxis.",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Case reports describe reactions to tazobactam too, and cross-allergy with beta-lactams is likely."
+        },
+        {
+          "row": 16,
+          "short": "Broad-spectrum antibiotics can lead to infection with multidrug-resistant bacteria or Clostridioides difficile."
+        },
+        {
+          "row": 19,
+          "short": "Beta-lactams can become neurotoxic in renal impairment or during high-dose continuous infusion."
+        }
+      ]
+    },
+    {
+      "h": "The kidneys",
+      "bridge": "Vancomycin with piperacillin-tazobactam increases the risk of acute kidney injury more than either drug alone.",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Part of this link may be pseudotoxicity, as cystatin C estimates of kidney function suggest."
+        },
+        {
+          "row": 17,
+          "short": "Older people and those with existing kidney impairment are particularly vulnerable, because the drugs build up."
+        },
+        {
+          "row": 20,
+          "short": "Other nephrotoxic drugs, such as NSAIDs and aminoglycosides, can worsen the kidney toxicity."
+        },
+        {
+          "row": 18,
+          "short": "Timely dose changes are important in kidney impairment."
+        }
+      ]
+    },
+    {
+      "h": "Reviewing treatment",
+      "bridge": "Culture and sensitivity reports are essential for narrowing antibiotic treatment.",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Narrowing treatment is safe and effective, and avoids unnecessary use that promotes resistance."
+        },
+        {
+          "row": 22,
+          "short": "Inappropriate use of broad-spectrum antibiotics adds to the threat of antimicrobial resistance."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Antibiotics",
+          "url": "https://www.nhs.uk/medicines/antibiotics/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Piperacillin-tazobactam contains a penicillin.",
+    "With vancomycin, it raises the risk of acute kidney injury more than either drug alone.",
+    "Culture and sensitivity reports are essential for narrowing treatment."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and infusion times"
+    },
+    {
+      "t": "Effects on potassium and sodium"
+    },
+    {
+      "t": "Use in pregnancy and breastfeeding"
+    },
+    {
+      "t": "What to use instead in penicillin allergy"
+    }
+  ]
+}

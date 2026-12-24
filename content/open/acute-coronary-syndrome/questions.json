@@ -1,0 +1,152 @@
+{
+ "topic": "Acute coronary syndrome",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "acs-sba-scad",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How is blood flow restored?",
+   "stem": "A 34-year-old woman has chest pain two weeks after giving birth. Troponin is raised. Coronary angiography shows a spontaneous dissection of a distal coronary artery with good flow beyond it. Her pain has settled and her pulse and blood pressure are normal.",
+   "task": "What is the most appropriate approach?",
+   "options": [
+    {
+     "t": "Conservative management",
+     "role": "key",
+     "rows": [
+      55,
+      54
+     ]
+    },
+    {
+     "t": "Stenting of the dissected segment",
+     "role": "do not",
+     "rows": [
+      55,
+      56
+     ],
+     "why": "Healing is common and passing a wire into a dissected segment is hazardous; invasive treatment is reserved for ongoing ischaemia or critical flow limitation."
+    },
+    {
+     "t": "Coronary artery bypass surgery",
+     "role": "elsewhere",
+     "rows": [
+      56,
+      55,
+      18
+     ],
+     "why": "Bypass surgery is a treatment for some heart attacks, but in this condition invasive treatment is reserved for ongoing ischaemia or critical flow limitation."
+    },
+    {
+     "t": "Calcium-channel blocker and nitrate for spasm",
+     "role": "elsewhere",
+     "rows": [
+      58,
+      55
+     ],
+     "why": "These treat coronary spasm, not a dissection."
+    },
+    {
+     "t": "Staged stenting of non-culprit lesions",
+     "role": "elsewhere",
+     "rows": [
+      63,
+      53
+     ],
+     "why": "This is for ST-elevation infarction with multivessel disease; a spontaneous dissection is non-atherosclerotic."
+    }
+   ],
+   "idea": "Stable spontaneous coronary artery dissection is usually managed conservatively, because most heal and wiring the segment is hazardous."
+  },
+  {
+   "id": "acs-sba-type2",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Is it always a clot?",
+   "stem": "A 79-year-old woman is admitted with melaena and a haemoglobin of 61 g/L. Two hours later she develops central chest tightness and breathlessness. Her ECG shows new ST depression and serial troponins rise. Coronary angiography after transfusion shows stable narrowing of the coronary arteries with no plaque rupture or thrombus.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Type 2 myocardial infarction",
+     "role": "key",
+     "rows": [
+      7,
+      9
+     ]
+    },
+    {
+     "t": "Type 1 myocardial infarction",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Type 1 infarction is caused by atherothrombotic plaque rupture or erosion, which angiography did not show."
+    },
+    {
+     "t": "Chronic myocardial injury",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      23
+     ],
+     "why": "Chronic injury shows stable troponin on serial tests; hers rose."
+    },
+    {
+     "t": "Acute non-ischaemic myocardial injury",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "With ischaemic symptoms and ischaemic ECG changes, acute myocardial injury counts as infarction."
+    }
+   ],
+   "idea": "Type 2 myocardial infarction comes from an oxygen supply-demand imbalance without atherothrombosis, for example severe anaemia on a background of fixed coronary narrowing."
+  },
+  {
+   "id": "acs-sba-chronic",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Is a raised troponin enough?",
+   "stem": "A 66-year-old man on haemodialysis for kidney failure has a raised high-sensitivity troponin on routine pre-operative bloods. He has no chest pain or breathlessness, and his ECG is unchanged from last year apart from left ventricular hypertrophy. Repeat troponins three and six hours later are almost the same as the first.",
+   "task": "What is the most likely explanation for the raised troponin?",
+   "options": [
+    {
+     "t": "Chronic myocardial injury",
+     "role": "key",
+     "rows": [
+      23,
+      8
+     ]
+    },
+    {
+     "t": "Type 1 myocardial infarction",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      9
+     ],
+     "why": "Infarction needs acute injury with a dynamic troponin change plus ischaemic symptoms, ECG signs or a new wall-motion abnormality."
+    },
+    {
+     "t": "Type 2 myocardial infarction",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      9
+     ],
+     "why": "Type 2 infarction is acute, with dynamic troponin and signs of ischaemia, which he does not have."
+    },
+    {
+     "t": "Acute non-ischaemic myocardial injury",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "Acute injury shows dynamic troponin changes on serial measurements; his are stable."
+    }
+   ],
+   "idea": "Chronic myocardial injury is persistently raised troponin without a dynamic rise or fall; left ventricular hypertrophy and chronic kidney disease may contribute."
+  }
+ ]
+}

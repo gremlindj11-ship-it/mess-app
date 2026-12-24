@@ -1,0 +1,132 @@
+{
+ "topic": "Pericarditis",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "peri-sba-tamponade",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What can recur or complicate the illness",
+   "stem": "A 61-year-old woman with lung cancer and five days of pericarditic chest pain collapses. Her pulse is 128 beats per minute and blood pressure 76/58 mmHg, falling further on inspiration. Her neck veins are distended and her lungs are clear. Bedside echocardiography shows a large pericardial effusion with right ventricular collapse.",
+   "task": "What is the most appropriate immediate treatment?",
+   "options": [
+    {
+     "t": "Pericardiocentesis",
+     "role": "key",
+     "rows": [
+      39,
+      38
+     ]
+    },
+    {
+     "t": "Pericardiectomy",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      39
+     ],
+     "why": "This treats constrictive pericarditis. Her shock is caused by fluid that can be drained now."
+    },
+    {
+     "t": "Intravenous corticosteroids",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      39
+     ],
+     "why": "These are second-line treatment for the inflammation. They do not relieve the pressure of the effusion."
+    },
+    {
+     "t": "High-dose ibuprofen",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      39
+     ],
+     "why": "This is part of first-line treatment for uncomplicated pericarditis. It does not relieve tamponade."
+    },
+    {
+     "t": "Cardiac MRI",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      39
+     ],
+     "why": "This is a second-line imaging test. The diagnosis is already clear and she is in shock."
+    }
+   ],
+   "idea": "Pericardiocentesis improves cardiac output and lowers right atrial pressure in acute tamponade."
+  },
+  {
+   "id": "peri-inflamed-sac",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What becomes inflamed",
+   "stem": "A patient with chest pain is told the protective fluid-filled sac around the heart is inflamed.",
+   "task": "Which diagnosis names this inflammation?",
+   "options": [
+    {
+     "t": "Pericarditis",
+     "role": "key",
+     "rows": [
+      2
+     ]
+    },
+    {
+     "t": "Acute myocarditis",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      21
+     ],
+     "why": "Acute myocarditis and pericarditis can occur together. Inflammation of the protective sac is called pericarditis."
+    },
+    {
+     "t": "Acute myocardial infarction",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      22
+     ],
+     "why": "An acute myocardial infarction can have ECG changes that resemble acute pericarditis. The inflamed sac described here is pericarditis."
+    }
+   ],
+   "idea": "The pericardium is the protective fluid-filled sac around the heart. Inflammation of this sac is called pericarditis."
+  },
+  {
+   "id": "peri-leaning-forward",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How chest pain and other symptoms show",
+   "stem": "A patient with pericarditis reports sharp chest pain that is worse when coughing.",
+   "task": "Which position tends to ease this pain?",
+   "options": [
+    {
+     "t": "Leaning forward",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "Lying on the left side",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Lying down, especially on the left side, can worsen the pain."
+    },
+    {
+     "t": "Lying flat on the back",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "Lying down can worsen the pain. Leaning forward can ease it."
+    }
+   ],
+   "idea": "Pericarditis pain usually worsens with lying down or coughing and improves on leaning forward."
+  }
+ ]
+}

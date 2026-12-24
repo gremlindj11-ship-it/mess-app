@@ -1,0 +1,136 @@
+{
+ "topic": "Peripheral arterial disease",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "pad-sba-claudication",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "What treatment can involve",
+   "stem": "A 63-year-old postman has had left calf pain on walking for 14 months. He stopped smoking a year ago and takes clopidogrel and atorvastatin. He completed a supervised exercise programme, but still has to stop every 80 metres and cannot do his round. He has no pain at rest and no skin changes.",
+   "task": "What now makes it reasonable to consider revascularisation?",
+   "options": [
+    {
+     "t": "Limiting symptoms despite full treatment",
+     "role": "key",
+     "rows": [
+      27,
+      25
+     ]
+    },
+    {
+     "t": "Presence of calf pain that settles with rest",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      27
+     ],
+     "why": "This is typical claudication. Exercise and medical treatment come before revascularisation is considered."
+    },
+    {
+     "t": "Raised risk of heart attack and stroke",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      24
+     ],
+     "why": "This risk is treated with medicines such as statins. It is not the reason to open the leg arteries."
+    },
+    {
+     "t": "Past smoking as a major risk factor",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      27
+     ],
+     "why": "Smoking is a risk factor for the disease. It does not decide when to intervene."
+    },
+    {
+     "t": "Likely progression to loss of the limb",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "Threat to the limb is shown by rest pain or tissue loss, and he has neither."
+    }
+   ],
+   "idea": "Revascularisation may be considered for claudication that limits life and has not improved with medical and exercise treatment."
+  },
+  {
+   "id": "pad-fatty-deposits",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why blood flow falls",
+   "stem": "A person with peripheral arterial disease is told they have fatty deposits in their arteries.",
+   "task": "How can the deposits affect blood flow to the legs?",
+   "options": [
+    {
+     "t": "They narrow or block arteries and restrict flow",
+     "role": "key",
+     "rows": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "They widen arteries and increase flow to the legs",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Atherosclerotic deposits narrow or block arteries and can restrict blood flow to the legs."
+    },
+    {
+     "t": "They narrow arteries but leave flow to the legs unchanged",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "Narrowing or blockage caused by fatty deposits restricts blood flow to the legs."
+    }
+   ],
+   "idea": "Atherosclerosis is the build-up of fatty deposits that narrow or block arteries and restrict blood flow to the legs."
+  },
+  {
+   "id": "pad-claudication-pattern",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How leg symptoms differ",
+   "stem": "A woman has leg pain when walking. It goes away a few minutes after she stops to rest.",
+   "task": "Which presentation fits this pattern?",
+   "options": [
+    {
+     "t": "Intermittent claudication",
+     "role": "key",
+     "rows": [
+      4,
+      5,
+      10
+     ]
+    },
+    {
+     "t": "Chronic limb-threatening ischaemia",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      10
+     ],
+     "why": "Chronic limb-threatening ischaemia refers to rest pain, ulceration or necrosis. This pain goes away with rest."
+    },
+    {
+     "t": "Asymptomatic peripheral arterial disease",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      5,
+      10
+     ],
+     "why": "Peripheral arterial disease can be asymptomatic, but this patient has leg pain on walking that improves with rest."
+    }
+   ],
+   "idea": "Exercise-related leg pain in intermittent claudication reflects insufficient oxygen supply to the muscles. The pain improves with rest."
+  }
+ ]
+}

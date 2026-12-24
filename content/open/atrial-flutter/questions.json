@@ -1,0 +1,133 @@
+{
+ "topic": "Atrial flutter",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "flutter-sba-adenosine",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it shows and how the ECG helps",
+   "stem": "A 67-year-old man has a regular narrow-complex tachycardia at 150 beats per minute. He is comfortable, with a blood pressure of 128/76 mmHg. Intravenous adenosine slows the ventricular rate for a few seconds and a sawtooth baseline appears in leads II, III and aVF. The rate then returns to 150 beats per minute.",
+   "task": "What best explains this response to adenosine?",
+   "options": [
+    {
+     "t": "Brief block in the atrioventricular node",
+     "role": "key",
+     "rows": [
+      27,
+      6
+     ]
+    },
+    {
+     "t": "Brief block in the cavotricuspid isthmus",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      27
+     ],
+     "why": "The isthmus is the slow-conduction zone of the circuit. Block there would stop the flutter, but the sawtooth waves continued."
+    },
+    {
+     "t": "Early depolarisation of the excitable gap",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      27
+     ],
+     "why": "Rapid atrial pacing can enter the excitable gap and terminate flutter. Here the circuit carried on."
+    },
+    {
+     "t": "Slower conduction through atrial tissue",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "This is how flecainide and propafenone act. Adenosine made the waves visible by increasing atrioventricular block."
+    },
+    {
+     "t": "Loss of the block between the venae cavae",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      27
+     ],
+     "why": "Without this line the rhythm is thought to be atrial fibrillation or sinus rhythm. His flutter waves persisted."
+    }
+   ],
+   "idea": "Adenosine increases atrioventricular block, which makes flutter waves easier to see on the ECG."
+  },
+  {
+   "id": "flutter-isthmus-circuit",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the circuits differ",
+   "stem": "A patient has atrial flutter. Electrophysiology mapping shows that the circuit depends on conduction through the cavotricuspid isthmus.",
+   "task": "Which diagnosis fits the circuit?",
+   "options": [
+    {
+     "t": "Typical atrial flutter",
+     "role": "key",
+     "rows": [
+      6,
+      8
+     ]
+    },
+    {
+     "t": "Atypical right atrial flutter",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "An atypical circuit can be in the right atrium. It does not depend on the cavotricuspid isthmus."
+    },
+    {
+     "t": "Atypical left atrial flutter",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "An atypical circuit can be in the left atrium. Dependence on the cavotricuspid isthmus characterises typical flutter."
+    }
+   ],
+   "idea": "Typical flutter depends on the cavotricuspid isthmus. Atypical flutter is independent of that structure and can occur in either atrium."
+  },
+  {
+   "id": "flutter-reverse-direction",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the circuits differ",
+   "stem": "Mapping shows clockwise typical atrial flutter in a patient.",
+   "task": "How does the wavefront move along the right atrial walls?",
+   "options": [
+    {
+     "t": "It descends the septal wall and ascends the anterolateral wall",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "It ascends the septal wall and descends the anterolateral wall",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Ascent along the septal wall and descent along the anterolateral wall describe counterclockwise typical flutter."
+    },
+    {
+     "t": "It ascends both the septal and the anterolateral walls",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "The wavefront travels in opposite directions on these two walls. Clockwise flutter reverses the counterclockwise pattern."
+    }
+   ],
+   "idea": "Clockwise typical flutter is the less common direction. Its wavefront travels in the reverse direction to counterclockwise flutter."
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "topic": "Inflammatory bowel disease",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "ibd-sba-rescue",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Medicines, then surgery",
+   "stem": "A 36-year-old man with ulcerative colitis has had three days of intravenous hydrocortisone for an acute severe attack. He still passes ten bloody stools a day and his C-reactive protein is 68 mg/L. The attack began despite a year of azathioprine at full dose. Abdominal X-ray shows no dilatation. Tuberculosis and viral screens are negative.",
+   "task": "What is the most appropriate next treatment?",
+   "options": [
+    {
+     "t": "Infliximab",
+     "role": "key",
+     "rows": [
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "t": "Ciclosporin",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      32
+     ],
+     "why": "It is as effective in general, but should not be used for rescue after an inadequate response to a thiopurine such as azathioprine."
+    },
+    {
+     "t": "Metronidazole",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Antibiotics are not routinely recommended in acute severe ulcerative colitis."
+    },
+    {
+     "t": "Mesalazine",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      29
+     ],
+     "why": "It is an option for easing flares, but he needs rescue therapy after intravenous steroids have failed."
+    },
+    {
+     "t": "Codeine",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Opioid drugs can precipitate colonic dilatation in acute severe ulcerative colitis."
+    }
+   ],
+   "idea": "After steroids fail in acute severe ulcerative colitis, ciclosporin should not be the rescue therapy if a thiopurine had already failed."
+  },
+  {
+   "id": "ibd-sba-scope",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 24-year-old man is admitted with ten days of bloody diarrhoea, a pulse of 104 beats a minute and a C-reactive protein of 90 mg/L. Acute severe ulcerative colitis is suspected. Stool samples have been sent and an abdominal X-ray shows no dilatation or free gas.",
+   "task": "Which investigation is most appropriate to confirm the diagnosis and assess severity?",
+   "options": [
+    {
+     "t": "Flexible sigmoidoscopy without bowel preparation",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Complete colonoscopy after bowel preparation",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      22
+     ],
+     "why": "It is used in suspected inflammatory bowel disease, but in an acute severe attack it raises the risk of perforation and adds no useful information."
+    },
+    {
+     "t": "Gastroscopy with duodenal biopsies",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      16
+     ],
+     "why": "This may help in suspected Crohn's disease; ulcerative colitis affects the colon, starting from the rectum."
+    },
+    {
+     "t": "Magnetic resonance enterography of the small bowel",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      16
+     ],
+     "why": "This may help in suspected Crohn's disease; ulcerative colitis affects the colon, where a scope allows biopsy."
+    },
+    {
+     "t": "Capsule endoscopy of the small bowel",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      16
+     ],
+     "why": "Camera tests can help in Crohn's disease of the small bowel; ulcerative colitis affects the colon, starting from the rectum."
+    }
+   ],
+   "idea": "In acute severe ulcerative colitis, unprepared flexible sigmoidoscopy confirms the diagnosis; complete colonoscopy is not advised."
+  },
+  {
+   "id": "ibd-urgent",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Flares and remissions",
+   "stem": "A 20-year-old with Crohn's disease has had bloody diarrhoea since yesterday.",
+   "task": "What is the most fitting next step?",
+   "options": [
+    {
+     "t": "Urgent GP appointment or NHS 111",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Wait for his next clinic review",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Black or dark red stool or bloody diarrhoea needs urgent GP or NHS 111 help."
+    },
+    {
+     "t": "Stop all his medicines today",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Bloody diarrhoea needs urgent GP or NHS 111 help."
+    }
+   ],
+   "idea": "In Crohn's disease, black or dark red stool or bloody diarrhoea needs urgent GP or NHS 111 help."
+  }
+ ]
+}

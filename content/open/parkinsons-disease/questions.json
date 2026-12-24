@@ -1,0 +1,150 @@
+{
+ "topic": "Parkinson's disease",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "pd-sba-wearingoff",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Replacing dopamine",
+   "stem": "A 68-year-old woman with Parkinson's disease takes immediate-release levodopa three times a day. Each dose works well for about four hours. She then becomes slow and stiff until an hour after her next dose. She has no involuntary movements, dizziness or hallucinations.",
+   "task": "Which change to her treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Give levodopa doses closer together",
+     "role": "key",
+     "rows": [
+      17,
+      15
+     ]
+    },
+    {
+     "t": "Reduce the size of each levodopa dose",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "This helps peak-dose dyskinesia, which she does not have, and could make her off periods worse."
+    },
+    {
+     "t": "Stop levodopa until symptoms settle",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Stopping suddenly can cause severe slowness, rigidity and prolonged off times."
+    },
+    {
+     "t": "Add amantadine to treat dyskinesia",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      15
+     ],
+     "why": "Amantadine is an option for peak-dose dyskinesia, but she has no involuntary movements."
+    },
+    {
+     "t": "Refer for deep brain stimulation now",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      17
+     ],
+     "why": "This suits some people, but simple changes to her levodopa timing come first."
+    }
+   ],
+   "idea": "End-of-dose wearing off can be managed by shortening the interval between levodopa doses."
+  },
+  {
+   "id": "pd-sba-dyskinesia",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Replacing dopamine",
+   "stem": "A 63-year-old man has taken levodopa for Parkinson's disease for eight years. About an hour after each dose, when he can walk freely, his arms and trunk make flowing, twisting movements that he cannot control. They fade before the next dose. He is alert and has no fever.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Peak-dose dyskinesia",
+     "role": "key",
+     "rows": [
+      16,
+      14
+     ]
+    },
+    {
+     "t": "End-of-dose wearing off",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "This is a return of slowness and stiffness before the next dose, not extra movement when he is at his best."
+    },
+    {
+     "t": "Parkinsonian resting tremor",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      16
+     ],
+     "why": "This is a rhythmic tremor, usually starting in a resting hand; it is not linked to the peak of a dose."
+    },
+    {
+     "t": "Parkinsonism-hyperpyrexia syndrome",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      16
+     ],
+     "why": "This follows sudden loss of treatment, with fever, rigidity and altered consciousness."
+    },
+    {
+     "t": "Painful dystonia from rigidity",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      16
+     ],
+     "why": "Rigidity may cause painful dystonia, but he moves freely, and flowing movements at the peak of a dose fit dyskinesia."
+    }
+   ],
+   "idea": "Peak-dose dyskinesia is the most common levodopa-induced dyskinesia and typically looks like chorea at the peak of the response."
+  },
+  {
+   "id": "pd-diagnosis",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Making the diagnosis",
+   "stem": "A man asks which test will prove he has Parkinson's disease.",
+   "task": "Which answer is most accurate?",
+   "options": [
+    {
+     "t": "History and examination; no test is conclusive",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "A blood test measuring his dopamine level",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "No test is conclusive; it is diagnosed using symptoms, history and detailed examination."
+    },
+    {
+     "t": "A brain scan showing the damaged cells",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "It is diagnosed using symptoms, history and examination, as no test is conclusive."
+    }
+   ],
+   "idea": "Parkinson's disease is diagnosed using symptoms, history and detailed examination, as no test is conclusive."
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "topic": "Hyperlipidaemia",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "hl-sba-second-line",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How other medicines work",
+   "stem": "A 58-year-old man with type 2 diabetes and no history of cardiovascular disease has taken atorvastatin for a year for primary prevention. He takes it every day without side effects and has made the diet and exercise changes advised. His LDL cholesterol is still above the level his GP is aiming for.",
+   "task": "Which medicine should be added next?",
+   "options": [
+    {
+     "t": "Ezetimibe",
+     "role": "key",
+     "rows": [
+      76,
+      67
+     ]
+    },
+    {
+     "t": "Evolocumab",
+     "role": "elsewhere",
+     "rows": [
+      76,
+      73
+     ],
+     "why": "PCSK9 inhibitors come next when a statin plus ezetimibe is not enough; cost limits their wider use."
+    },
+    {
+     "t": "Inclisiran",
+     "role": "elsewhere",
+     "rows": [
+      66,
+      74
+     ],
+     "why": "Inclisiran is an injection used if statins do not work or cannot be taken; ezetimibe with the statin comes first."
+    },
+    {
+     "t": "Bempedoic acid",
+     "role": "elsewhere",
+     "rows": [
+      66,
+      70
+     ],
+     "why": "Bempedoic acid is used, sometimes with ezetimibe, if statins do not work or cannot be taken."
+    },
+    {
+     "t": "An apoC-III inhibitor",
+     "role": "elsewhere",
+     "rows": [
+      77
+     ],
+     "why": "ApoC-III drugs are a new class aimed at lowering triglycerides in hypertriglyceridaemia."
+    }
+   ],
+   "idea": "Ezetimibe is the second-line treatment in combination with a statin; PCSK9 inhibitors come next if statin plus ezetimibe is not enough or risk is high."
+  },
+  {
+   "id": "lipids-total-cholesterol",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What the lipid result means",
+   "stem": "A patient reads the lipid results on her blood test.",
+   "task": "Which result gives the overall amount of cholesterol in the blood?",
+   "options": [
+    {
+     "t": "Total cholesterol",
+     "role": "key",
+     "rows": [
+      4
+     ]
+    },
+    {
+     "t": "Non-HDL",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "Non-HDL cholesterol is the difference between total cholesterol and HDL cholesterol."
+    },
+    {
+     "t": "HDL cholesterol",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "HDL cholesterol is one of the measurements on the test. Total cholesterol gives the overall amount."
+    }
+   ],
+   "idea": "Total cholesterol gives the overall amount in the blood. Non-HDL cholesterol is the difference between that total and HDL cholesterol."
+  },
+  {
+   "id": "lipids-foam-cell",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why LDL exposure matters",
+   "stem": "LDL enters the artery lining and monocytes enter the space beneath it.",
+   "task": "Which process produces foam cells?",
+   "options": [
+    {
+     "t": "Macrophages take up modified LDL particles",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "LDL passes through dysfunctional endothelium",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      9
+     ],
+     "why": "Passing through dysfunctional endothelium can cause inflammation. Foam cells form when macrophages take up modified LDL."
+    },
+    {
+     "t": "An atherosclerotic plaque ruptures",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "Plaque rupture can cause an ischaemic or thrombotic event. Foam cells form when macrophages take up modified LDL."
+    }
+   ],
+   "idea": "Macrophages that take up modified LDL become foam cells, named for their high cholesterol load."
+  }
+ ]
+}

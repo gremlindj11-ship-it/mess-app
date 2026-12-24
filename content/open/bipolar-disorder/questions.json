@@ -1,0 +1,132 @@
+{
+ "topic": "Bipolar disorder",
+ "writer": "claude",
+ "written": "2026-12-13",
+ "questions": [
+  {
+   "id": "bp-sba-lowmood",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Getting a diagnosis",
+   "stem": "A 26-year-old man has had low mood, poor sleep and no interest in his hobbies for six weeks. He has no thoughts of harming himself. Last year he had ten days of unusual energy, slept two hours a night, talked non-stop and spent his savings. He has never been treated.",
+   "task": "What is the most appropriate next step in general practice?",
+   "options": [
+    {
+     "t": "Refer him to a mental health specialist",
+     "role": "key",
+     "rows": [
+      11,
+      12,
+      6
+     ]
+    },
+    {
+     "t": "Start sertraline and review in a few weeks",
+     "role": "do not",
+     "rows": [
+      37,
+      11
+     ],
+     "why": "His past high mood suggests bipolar disorder, where an antidepressant may increase the risk of switching mood."
+    },
+    {
+     "t": "Start lithium and monitor his blood levels",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      11
+     ],
+     "why": "Lithium is the first choice for prevention, but a specialist should assess him and agree the plan first."
+    },
+    {
+     "t": "Advise regular sleep and less caffeine only",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      11
+     ],
+     "why": "These can help keep moods stable, but on their own they leave a possible bipolar disorder unassessed."
+    },
+    {
+     "t": "Arrange a hospital stay under a crisis team",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      11
+     ],
+     "why": "This is for people at risk of harming themselves or others; he has no such risk described."
+    }
+   ],
+   "idea": "Low mood with a past spell of high mood suggests bipolar disorder, which needs assessment by a mental health specialist."
+  },
+  {
+   "id": "bp-stop-meds",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment and staying well",
+   "stem": "A man with bipolar disorder has felt well for three months on a medicine he takes every day. He asks if he can stop it now.",
+   "task": "What is the right advice?",
+   "options": [
+    {
+     "t": "Keep taking it unless a doctor says to stop",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Stop now, as the mood episode is over",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "People with bipolar disorder should not stop their medicine unless a doctor says so, even if they feel better."
+    },
+    {
+     "t": "Halve the dose by himself each week until it is gone",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Medicine should not be stopped unless a doctor says so, even when feeling better."
+    }
+   ],
+   "idea": "In bipolar disorder, medicine is not stopped unless a doctor says so, even when the person feels better."
+  },
+  {
+   "id": "bp-hypomania",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "High mood",
+   "stem": "A woman with bipolar disorder describes a few days of a mild high: more energy, less need for sleep and racing thoughts, without hallucinations.",
+   "task": "What is this mild high mood called?",
+   "options": [
+    {
+     "t": "Hypomania",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Mania",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Mania is the name for a severe high mood; a mild high is hypomania."
+    },
+    {
+     "t": "A stable time",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      6
+     ],
+     "why": "Stable times are times without symptoms; more energy, less need for sleep and racing thoughts are high mood symptoms."
+    }
+   ],
+   "idea": "A high mood in bipolar disorder is called mania when severe and hypomania when mild."
+  }
+ ]
+}

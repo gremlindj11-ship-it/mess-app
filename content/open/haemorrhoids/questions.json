@@ -1,0 +1,152 @@
+{
+ "topic": "Haemorrhoids",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "piles-sba-banding",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Hospital treatment",
+   "stem": "A 46-year-old woman has bright red bleeding with most bowel movements. For three months she has eaten more fibre, taken a laxative and avoided straining, with little change. Colonoscopy last month showed only haemorrhoids. On proctoscopy, internal haemorrhoids come down when she strains and go back by themselves. There is no external component.",
+   "task": "What is the most appropriate next treatment?",
+   "options": [
+    {
+     "t": "Rubber band ligation",
+     "role": "key",
+     "rows": [
+      18,
+      19,
+      17
+     ]
+    },
+    {
+     "t": "Excisional haemorrhoidectomy",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "Surgery is generally for advanced, refractory or combined disease, and it brings more pain and slower recovery."
+    },
+    {
+     "t": "Stapled haemorrhoidopexy",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      20
+     ],
+     "why": "This is for large piles or those not helped by other hospital treatments."
+    },
+    {
+     "t": "Codeine and a steroid cream",
+     "role": "do not",
+     "rows": [
+      5,
+      18
+     ],
+     "why": "Codeine can cause constipation, and first-line conservative measures have already failed."
+    },
+    {
+     "t": "Incision and drainage",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This does not treat internal haemorrhoids, and she has no signs of an abscess."
+    }
+   ],
+   "idea": "Office-based procedures such as rubber band ligation are used for grade II internal haemorrhoids after conservative measures fail."
+  },
+  {
+   "id": "piles-sba-surgery",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Hospital treatment",
+   "stem": "A 57-year-old man has bleeding and a lump that he has to push back after every bowel movement. Two sessions of rubber band ligation have not helped. Examination shows large internal haemorrhoids with sizeable external components. Colonoscopy shows no other cause. He is fit and wants the treatment least likely to need repeating.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Excisional haemorrhoidectomy",
+     "role": "key",
+     "rows": [
+      20,
+      21,
+      17
+     ]
+    },
+    {
+     "t": "Infrared coagulation",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "Office-based procedures are mainly for grades I and II after conservative measures fail, and banding has already failed."
+    },
+    {
+     "t": "Injection sclerotherapy",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "This is an office-based option for milder internal disease, not refractory disease with external components."
+    },
+    {
+     "t": "Radiofrequency ablation",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This may be considered in selected internal haemorrhoids; he has combined internal and external disease."
+    },
+    {
+     "t": "Osmotic laxatives and fibre only",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      20
+     ],
+     "why": "Conservative treatment comes first at every grade, but his disease has not responded to procedures either."
+    }
+   ],
+   "idea": "Surgery is generally reserved for advanced, refractory or combined internal and external haemorrhoids."
+  },
+  {
+   "id": "piles-999",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When to get help",
+   "stem": "A man with known piles is passing a lot of blood with large clots, and the bleeding will not stop.",
+   "task": "What should he do?",
+   "options": [
+    {
+     "t": "Go to A&E or call 999",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Book a non-urgent GP appointment",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Bleeding that will not stop, a lot of blood or large clots need A&E or 999."
+    },
+    {
+     "t": "Ask a pharmacist for a cream",
+     "role": "do not",
+     "rows": [
+      9,
+      6
+     ],
+     "why": "Creams ease pain, itching and swelling; heavy bleeding that will not stop needs A&E or 999."
+    }
+   ],
+   "idea": "With piles, bleeding that will not stop, a lot of blood or large clots, or severe pain need A&E or 999."
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "topic": "Addison's disease",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "add-sba-insulin",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Symptoms",
+   "stem": "A 27-year-old woman with type 1 diabetes has had six hypoglycaemic episodes in a month, although she has cut her insulin dose by a third. She has lost 5 kg, feels tired and is dizzy on standing. Her thyroid function, coeliac serology and renal function are normal. She is not pregnant. Sodium is 130 mmol/L.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Paired morning cortisol and ACTH",
+     "role": "key",
+     "rows": [
+      29,
+      26
+     ]
+    },
+    {
+     "t": "Computed tomography of the adrenal glands",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      29
+     ],
+     "why": "CT looks for a cause once primary adrenal insufficiency is diagnosed and antibodies are negative."
+    },
+    {
+     "t": "Very long chain fatty acid level",
+     "role": "elsewhere",
+     "rows": [
+      35
+     ],
+     "why": "This is for male patients with proven disease and negative antibodies."
+    },
+    {
+     "t": "Plasma renin activity alone",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "Renin helps to monitor mineralocorticoid replacement; cortisol with ACTH is the next step in diagnosis."
+    },
+    {
+     "t": "21-hydroxylase antibody level alone",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      29
+     ],
+     "why": "Antibodies show the cause after the diagnosis has been made; they do not show how well the glands work."
+    }
+   ],
+   "idea": "An unexplained fall in insulin needs can be primary adrenal insufficiency; the next step is paired cortisol and ACTH."
+  },
+  {
+   "id": "add-sba-fludro",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Replace the hormones, for life",
+   "stem": "A 52-year-old woman with autoimmune Addison's disease takes hydrocortisone three times a day and never misses a dose. She is no longer tired and her weight is stable. She craves salt and is dizzy when she stands. Her blood pressure falls from 118/72 to 92/60 mmHg on standing. Potassium is 5.6 mmol/L and plasma renin is high.",
+   "task": "Which change to her treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Add fludrocortisone",
+     "role": "key",
+     "rows": [
+      36,
+      28,
+      27
+     ]
+    },
+    {
+     "t": "Double her hydrocortisone long term",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      36
+     ],
+     "why": "Extra steroid is for illness, surgery or stress; the problem here is lack of mineralocorticoid."
+    },
+    {
+     "t": "Change hydrocortisone to prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      36
+     ],
+     "why": "Another glucocorticoid does not replace the missing mineralocorticoid."
+    },
+    {
+     "t": "Stop hydrocortisone while tests are repeated",
+     "role": "do not",
+     "rows": [
+      14,
+      37
+     ],
+     "why": "Steroid medicine should not be stopped suddenly, as this may lead to an adrenal crisis."
+    },
+    {
+     "t": "Restrict salt in her diet",
+     "role": "do not",
+     "rows": [
+      27,
+      36
+     ],
+     "why": "Her raised potassium and salt craving come from low aldosterone, which needs replacing."
+    }
+   ],
+   "idea": "Patients with primary adrenal insufficiency need fludrocortisone for mineralocorticoid deficiency as well as a glucocorticoid."
+  },
+  {
+   "id": "add-crisis-999",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Adrenal crisis",
+   "stem": "A woman with Addison's disease has vomiting, severe tummy pain and feels very dizzy when she stands. She has just given herself her emergency steroid injection.",
+   "task": "What should happen now?",
+   "options": [
+    {
+     "t": "Call 999 as well",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Wait an hour to see if the injection works",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "She should still call 999 even after giving herself an emergency steroid injection."
+    },
+    {
+     "t": "Book a GP appointment for tomorrow",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Sudden worsening, very dizzy on standing or severe tummy pain need a 999 call."
+    }
+   ],
+   "idea": "With possible adrenal crisis, call 999, even after giving an emergency steroid injection."
+  }
+ ]
+}

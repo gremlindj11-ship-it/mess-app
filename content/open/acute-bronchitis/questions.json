@@ -1,0 +1,270 @@
+{
+ "topic": "Acute bronchitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "abron-sba-noab",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 34-year-old woman has had a cough with yellow sputum for six days, which began with a runny nose. She is otherwise well, does not smoke and is not pregnant. Temperature is 37.2 °C, respiratory rate 14, oxygen saturation 98%, and her chest is clear. She asks for antibiotics.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Advise self-care and explain the usual course",
+     "role": "key",
+     "rows": [
+      22,
+      7,
+      20
+     ]
+    },
+    {
+     "t": "Prescribe an antibiotic to start today",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "Antibiotics are not effective in uncomplicated acute bronchitis and add to resistance."
+    },
+    {
+     "t": "Prescribe a mucolytic to shorten the illness",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      7
+     ],
+     "why": "Mucolytics have not been shown to have consistent benefit."
+    },
+    {
+     "t": "Arrange a chest X-ray before deciding",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "This helps to rule out pneumonia, and nothing here suggests it."
+    },
+    {
+     "t": "Send her to hospital for assessment today",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This would suit severe breathing difficulty, blue lips or confusion."
+    }
+   ],
+   "idea": "Antibiotics are not effective for uncomplicated acute bronchitis, which usually clears up without treatment."
+  },
+  {
+   "id": "abron-sba-pneu",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What else it could be",
+   "stem": "A 58-year-old man has had a cough for five days. He now has green sputum, sharp pain on the right when he breathes in, and is breathless on the stairs. Temperature is 39.1 °C, respiratory rate 24 and pulse 112. There are crackles at the right lung base.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Pneumonia",
+     "role": "key",
+     "rows": [
+      14,
+      10
+     ]
+    },
+    {
+     "t": "Acute bronchitis",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      3
+     ],
+     "why": "This also causes cough and sputum, but severe symptoms with signs in one part of the lung point to pneumonia."
+    },
+    {
+     "t": "Whooping cough",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "In adults it may cause only a prolonged dry cough."
+    },
+    {
+     "t": "Influenza",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This typically has an abrupt fever with a non-productive cough or sore throat."
+    },
+    {
+     "t": "Chronic bronchitis",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This is long-term inflammation of the airways, and his illness is five days old."
+    }
+   ],
+   "idea": "A chest infection with severe symptoms, such as shortness of breath with green mucus, may be pneumonia."
+  },
+  {
+   "id": "abron-sba-delay",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 41-year-old man has had acute bronchitis for eight days. He is well, his observations are normal and his chest is clear. He accepts that antibiotics are unlikely to help, but he is worried about getting worse while working away from home next week.",
+   "task": "Which prescribing plan best fits his concern and limits antibiotic use?",
+   "options": [
+    {
+     "t": "A delayed antibiotic prescription",
+     "role": "key",
+     "rows": [
+      26,
+      22
+     ]
+    },
+    {
+     "t": "An immediate antibiotic prescription",
+     "role": "do not",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "This gives no clinical improvement in uncomplicated bronchitis and increases resistance."
+    },
+    {
+     "t": "A repeat antibiotic prescription",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Repeated courses add side effects and resistance without benefit."
+    },
+    {
+     "t": "An expectorant prescription",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Expectorants have not been shown to have consistent benefit, and this does not meet his concern."
+    },
+    {
+     "t": "An antihistamine-decongestant prescription",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "These combinations have not been shown to have consistent benefit."
+    }
+   ],
+   "idea": "A delayed prescription, taken only if there is no improvement, reduces antibiotic use while maintaining patient satisfaction."
+  },
+  {
+   "id": "abron-sba-pert",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What else it could be",
+   "stem": "A 38-year-old teacher has had a dry cough for five weeks. It comes in bouts. It started like a cold, and two courses of antibiotics for 'bronchitis' made no difference. She has never smoked. Her last vaccines were in childhood. Her chest is clear and a chest X-ray is normal.",
+   "task": "Which infection should be considered as the cause of her cough?",
+   "options": [
+    {
+     "t": "Whooping cough",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Influenza",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This starts abruptly with fever and would not explain five weeks of cough."
+    },
+    {
+     "t": "Pneumonia",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "Her chest is clear and her X-ray is normal."
+    },
+    {
+     "t": "Viral bronchitis",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      3
+     ],
+     "why": "This usually clears up over a few weeks and produces sputum in many patients; bouts of dry cough this long suggest another cause."
+    },
+    {
+     "t": "Common cold",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Its key symptoms are sore throat and nasal symptoms, and hers have gone."
+    }
+   ],
+   "idea": "In adults with waning immunity, whooping cough may cause only a prolonged dry cough that is confused with bronchitis."
+  },
+  {
+   "id": "abron-sba-post",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What patients notice",
+   "stem": "A 45-year-old man was treated with antibiotics for bronchitis in which bacteria were found in his sputum. Two weeks later his fever and sputum have gone, but he still has a mild dry cough. He feels well, his chest is clear and he asks why the antibiotics 'have not worked'.",
+   "task": "What is the most likely explanation for the remaining cough?",
+   "options": [
+    {
+     "t": "A post-infectious cough",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "A resistant bacterial infection",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      27
+     ],
+     "why": "Resistance is a risk of unnecessary antibiotics, but his fever and sputum have gone."
+    },
+    {
+     "t": "Chronic bronchitis",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This is long-term inflammation of the airways, not a cough of a few weeks."
+    },
+    {
+     "t": "A new upper respiratory infection",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This typically has a sore throat and nasal symptoms, which he does not have."
+    },
+    {
+     "t": "Early pneumonia",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "He feels well and his symptoms are settling, so severe infection is unlikely."
+    }
+   ],
+   "idea": "A post-infectious cough might persist even after a bacterial infection has been treated with antibiotics."
+  }
+ ]
+}

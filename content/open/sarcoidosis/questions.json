@@ -1,0 +1,147 @@
+{
+ "topic": "Sarcoidosis",
+ "writer": "gpt",
+ "written": "2026-12-19",
+ "questions": [
+  {
+   "id": "sarcoid-sba-watch",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When treatment is needed",
+   "stem": "A 34-year-old woman had a chest X-ray for a pre-employment check. It showed changes, and after further tests she was diagnosed with pulmonary sarcoidosis. She has no symptoms and works full time. At review six months later her X-ray changes are smaller than before.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Monitoring without treatment",
+     "role": "key",
+     "rows": [
+      24,
+      26
+     ]
+    },
+    {
+     "t": "A course of steroid tablets",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      28
+     ],
+     "why": "Steroids are only used when necessary because of their side effects, and her condition is going away on its own without treatment."
+    },
+    {
+     "t": "An immunosuppressant medicine",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "An immunosuppressant may be used if steroids are not enough or there are concerns about their side effects; she is not on treatment and needs none."
+    },
+    {
+     "t": "Calcium and vitamin D tablets",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "These help reduce osteoporosis risk from long-term steroid use, and only if advised by a doctor; she is not taking steroids."
+    },
+    {
+     "t": "Isolation from her colleagues",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Sarcoidosis is not infectious, so it cannot be passed from person to person."
+    }
+   ],
+   "idea": "Many people with sarcoidosis do not need treatment, as it often goes away on its own; doctors monitor those not having treatment to check whether it is getting better or worse."
+  },
+  {
+   "id": "sarcoid-sba-steroid-sparing",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When treatment is needed",
+   "stem": "A 51-year-old man has chronic pulmonary sarcoidosis with breathlessness that has slowly worsened over two years. He has taken steroid tablets for most of that time. His symptoms are still not controlled, and he has gained weight and had mood swings on higher doses.",
+   "task": "Which medicine might now be recommended?",
+   "options": [
+    {
+     "t": "An immunosuppressant drug",
+     "role": "key",
+     "rows": [
+      32
+     ]
+    },
+    {
+     "t": "A higher dose of steroid tablets",
+     "role": "do not",
+     "rows": [
+      28,
+      32
+     ],
+     "why": "High-dose steroids cause weight gain and mood swings, and he already has both; with side-effect concerns an immunosuppressant may be recommended instead."
+    },
+    {
+     "t": "Paracetamol or ibuprofen alone",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Over-the-counter painkillers control flare-up pain when sarcoidosis is going away on its own; his disease is getting worse."
+    },
+    {
+     "t": "Calcium and vitamin D tablets",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "These may reduce osteoporosis risk from long-term steroids; they do not improve his sarcoidosis symptoms."
+    },
+    {
+     "t": "Stopping treatment to monitor",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      26
+     ],
+     "why": "Monitoring without treatment is for people whose condition is going away on its own; his is slowly getting worse with risk of organ damage."
+    }
+   ],
+   "idea": "If steroids are not enough or there are concerns about their side effects, an immunosuppressant might be recommended to improve symptoms by reducing immune system activity."
+  },
+  {
+   "id": "sarcoid-lung-biopsy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How doctors investigate",
+   "stem": "A clinician investigates suspected pulmonary sarcoidosis and wants to examine a small sample of lung tissue under a microscope.",
+   "task": "Which investigation can provide the sample?",
+   "options": [
+    {
+     "t": "Endoscopic examination of the lungs",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Computed tomography of the lungs",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "CT can look for signs of pulmonary sarcoidosis. Tissue can be removed for biopsy during endoscopic examination."
+    },
+    {
+     "t": "Plain radiography of the chest",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "A chest X-ray can look for signs of pulmonary sarcoidosis. Tissue can be removed for biopsy during endoscopic examination."
+    }
+   ],
+   "idea": "An endoscope may be passed down the throat to examine the lungs. A small tissue sample can also be removed for biopsy."
+  }
+ ]
+}

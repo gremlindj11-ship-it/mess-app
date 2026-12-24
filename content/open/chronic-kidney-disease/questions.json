@@ -1,0 +1,131 @@
+{
+ "topic": "Chronic kidney disease",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "ckd-sba-parathyroid",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What else kidney disease affects",
+   "stem": "A 54-year-old woman with advanced CKD has aching bones. Blood tests show low calcium, high phosphate and raised parathyroid hormone. She takes no supplements. Her neck is normal on examination, and she has had no neck surgery. She eats a varied diet.",
+   "task": "What is the main reason for her low calcium?",
+   "options": [
+    {
+     "t": "Too little active vitamin D",
+     "role": "key",
+     "rows": [
+      36,
+      37
+     ]
+    },
+    {
+     "t": "Excess release of parathyroid hormone",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "This is a response to low calcium. The hormone acts to raise calcium."
+    },
+    {
+     "t": "Loss of calcium in the urine",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "In CKD the main problem is poor calcium absorption from the gut."
+    },
+    {
+     "t": "Low intake of calcium in food",
+     "role": "elsewhere",
+     "rows": [
+      36
+     ],
+     "why": "She eats a varied diet, and CKD reduces how much calcium she absorbs."
+    },
+    {
+     "t": "Failure of the parathyroid glands",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      36
+     ],
+     "why": "This would cause low parathyroid hormone. Hers is raised."
+    }
+   ],
+   "idea": "Rising fibroblast growth factor 23 in CKD inhibits active vitamin D, so less calcium is absorbed and parathyroid hormone rises."
+  },
+  {
+   "id": "ckd-blood-pressure-mechanism",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What can damage the kidneys",
+   "stem": "A man with long-standing high blood pressure develops chronic kidney disease.",
+   "task": "How can the high blood pressure damage his kidneys?",
+   "options": [
+    {
+     "t": "By putting strain over time on small kidney blood vessels",
+     "role": "key",
+     "rows": [
+      6
+     ]
+    },
+    {
+     "t": "By exposing the kidney filters to excess glucose",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "Excess blood glucose can damage the filters in diabetes. High blood pressure can strain the kidneys' small blood vessels over time."
+    },
+    {
+     "t": "By depositing fat in the vessels supplying the kidneys",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "Fatty deposits are a mechanism linked to high cholesterol. High blood pressure puts strain on small vessels within the kidneys."
+    }
+   ],
+   "idea": "High blood pressure can contribute to CKD by putting strain on the kidneys' small vessels over time and preventing the kidneys from working properly."
+  },
+  {
+   "id": "ckd-blocked-flow",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can damage the kidneys",
+   "stem": "A patient has chronic kidney disease due to repeated blockage of urine flow.",
+   "task": "Which finding in the history could account for that blockage?",
+   "options": [
+    {
+     "t": "Kidney stones that keep coming back",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "A history of kidney infection",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      12
+     ],
+     "why": "Kidney infection is a possible cause of CKD. Recurrent stones are specifically listed as a cause of a blockage of urine flow."
+    },
+    {
+     "t": "An inherited cystic kidney condition",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "An inherited polycystic kidney condition can cause CKD. Recurrent kidney stones are a possible explanation for the blockage in this case."
+    }
+   ],
+   "idea": "Blockages of urine flow can lead to CKD. Repeated kidney stones or an enlarged prostate can account for this type of damage."
+  }
+ ]
+}

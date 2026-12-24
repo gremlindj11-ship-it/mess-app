@@ -1,0 +1,206 @@
+{
+ "topic": "Septic arthritis",
+ "writer": "claude",
+ "written": "2026-12-14",
+ "questions": [
+  {
+   "id": "sa-sba-fewdrops",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "A hot, painful joint",
+   "stem": "A 66-year-old man with diabetes has had a hot, swollen, very painful knee for two days. His temperature is 38.3°C, and his pulse and blood pressure are normal. Aspiration gives only a few drops of cloudy fluid, not enough for every test.",
+   "task": "Which test should be done first on this sample?",
+   "options": [
+    {
+     "t": "Gram stain and culture",
+     "role": "key",
+     "rows": [
+      20,
+      18
+     ]
+    },
+    {
+     "t": "White cell count",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This supports the diagnosis, but it comes second when there is too little fluid."
+    },
+    {
+     "t": "Crystal microscopy",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "Finding crystals would not rule out infection, so this comes last when there is too little fluid."
+    },
+    {
+     "t": "Glucose concentration",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "This is a less reliable marker of septic arthritis."
+    },
+    {
+     "t": "Protein concentration",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      20
+     ],
+     "why": "This is a less reliable marker of septic arthritis."
+    }
+   ],
+   "idea": "If there is too little synovial fluid for every test, identifying bacteria comes first, then the white cell count, then crystals."
+  },
+  {
+   "id": "sa-sba-crystals",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "A hot, painful joint",
+   "stem": "A 69-year-old man with known gout has had a hot, swollen knee and shaking chills since yesterday. His temperature is 38.8°C. Joint fluid is cloudy, with a very high white cell count and urate crystals. No bacteria are seen on Gram stain, and culture results are awaited.",
+   "task": "What is the most appropriate management now?",
+   "options": [
+    {
+     "t": "Treat as septic arthritis",
+     "role": "key",
+     "rows": [
+      22,
+      21,
+      17
+     ]
+    },
+    {
+     "t": "Treat as acute gout only",
+     "role": "do not",
+     "rows": [
+      21,
+      22
+     ],
+     "why": "Crystals do not rule out septic arthritis, and untreated infection can destroy the joint."
+    },
+    {
+     "t": "Wait for the culture results",
+     "role": "do not",
+     "rows": [
+      22,
+      21
+     ],
+     "why": "Empirical treatment is needed to avoid joint destruction when both conditions may be present."
+    },
+    {
+     "t": "Repeat the blood CRP tomorrow",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      22
+     ],
+     "why": "No blood test can confirm or exclude septic arthritis, and waiting risks joint damage."
+    },
+    {
+     "t": "Start joint exercises today",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      22
+     ],
+     "why": "Movement should start early, but only once the infection is under control."
+    }
+   ],
+   "idea": "Crystals in the joint fluid do not rule out septic arthritis, so suspected coexisting infection needs empirical treatment."
+  },
+  {
+   "id": "sa-sba-negculture",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A hot, painful joint",
+   "stem": "A 52-year-old woman was given an oral antibiotic for a red, painful knee. Two days later she comes to hospital, and joint aspiration gives cloudy fluid full of neutrophils. There are no crystals. Gram stain and culture show no bacteria, but the team still strongly suspects septic arthritis.",
+   "task": "Which test on the joint fluid is most likely to identify the cause?",
+   "options": [
+    {
+     "t": "Polymerase chain reaction (PCR)",
+     "role": "key",
+     "rows": [
+      27,
+      18
+     ]
+    },
+    {
+     "t": "Repeat crystal microscopy",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      27
+     ],
+     "why": "This looks for gout or pseudogout; it cannot identify bacteria."
+    },
+    {
+     "t": "Glucose measurement",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      27
+     ],
+     "why": "This is a less reliable marker of septic arthritis and cannot name the organism."
+    },
+    {
+     "t": "Protein measurement",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      27
+     ],
+     "why": "This is a less reliable marker of septic arthritis and cannot name the organism."
+    },
+    {
+     "t": "Repeat neutrophil percentage",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      27
+     ],
+     "why": "This can support the diagnosis, but it cannot name the organism."
+    }
+   ],
+   "idea": "Antibiotics before aspiration can make culture falsely negative; PCR of the joint fluid is then recommended."
+  },
+  {
+   "id": "sa-stop-early",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Afterwards",
+   "stem": "A woman is home from hospital after septic arthritis of the knee, taking antibiotic tablets. After a week she feels well and wants to stop them.",
+   "task": "What is the right advice?",
+   "options": [
+    {
+     "t": "Take them for as long as instructed",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "Stop them now, as she feels better",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "Stopping antibiotic tablets too soon could let the infection come back."
+    },
+    {
+     "t": "Take them only on days the knee hurts",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "The tablets should be taken for as long as instructed, even if the person feels better."
+    }
+   ],
+   "idea": "Antibiotic tablets after septic arthritis are taken for as long as instructed, because stopping too soon could let the infection come back."
+  }
+ ]
+}

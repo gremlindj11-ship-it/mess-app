@@ -1,0 +1,198 @@
+{
+ "topic": "Chlamydia",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "chl-sba-liver",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "If it is not treated",
+   "stem": "A 21-year-old woman has had lower abdominal pain and vaginal discharge for two weeks. For two days she has also had sharp pain under her right ribs that is worse when she breathes in. She has a low fever and tenderness when her cervix is moved. Liver blood tests, chest X-ray and gallbladder ultrasound are normal. A pregnancy test is negative. Her chlamydia test is positive.",
+   "task": "What best explains the pain under her ribs?",
+   "options": [
+    {
+     "t": "Fitz-Hugh-Curtis syndrome",
+     "role": "key",
+     "rows": [
+      21,
+      20
+     ]
+    },
+    {
+     "t": "Acute cholecystitis",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "The normal gallbladder ultrasound and her pelvic infection make inflammation around the liver more likely."
+    },
+    {
+     "t": "Acute viral hepatitis",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Normal liver blood tests make this unlikely; perihepatitis inflames the surface of the liver."
+    },
+    {
+     "t": "Right-sided lobar pneumonia",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "This can cause sharp pain on breathing, but her chest X-ray is normal and she has pelvic infection."
+    },
+    {
+     "t": "Ruptured ectopic pregnancy",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      21
+     ],
+     "why": "Chlamydia can lead to ectopic pregnancy, but her pregnancy test is negative."
+    }
+   ],
+   "idea": "Pelvic inflammatory disease from chlamydia can inflame the surface of the liver, causing right upper abdominal or pleuritic pain."
+  },
+  {
+   "id": "chl-sba-pregnancy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Test, treat, test again",
+   "stem": "A 25-year-old woman is 14 weeks pregnant. A vaginal swab taken because of bleeding after sex is positive for chlamydia. She has no abdominal pain or fever, and an ultrasound scan of her pregnancy is normal. She has no allergies and takes only folic acid. Her partner is being tested and treated.",
+   "task": "What is the most appropriate treatment for her?",
+   "options": [
+    {
+     "t": "Azithromycin now",
+     "role": "key",
+     "rows": [
+      35
+     ]
+    },
+    {
+     "t": "Doxycycline now",
+     "role": "do not",
+     "rows": [
+      35,
+      34
+     ],
+     "why": "Doxycycline is first-line for uncomplicated infection in other adults but is contraindicated in pregnancy."
+    },
+    {
+     "t": "Doxycycline after the birth",
+     "role": "do not",
+     "rows": [
+      35,
+      4
+     ],
+     "why": "Chlamydia can pass to the baby during birth, so she needs a suitable antibiotic now."
+    },
+    {
+     "t": "Levofloxacin now",
+     "role": "do not",
+     "rows": [
+      35
+     ],
+     "why": "Levofloxacin is contraindicated in pregnancy; azithromycin is suggested instead."
+    },
+    {
+     "t": "No treatment unless pain starts",
+     "role": "do not",
+     "rows": [
+      11,
+      4
+     ],
+     "why": "Chlamydia is treated with antibiotics even without pain, and it can pass to the baby during birth."
+    }
+   ],
+   "idea": "Doxycycline is contraindicated in pregnancy; azithromycin is suggested for pregnant women with chlamydia."
+  },
+  {
+   "id": "chl-sba-joints",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "If it is not treated",
+   "stem": "A 27-year-old man has a swollen left knee and right ankle, a swollen second toe and pain in his right heel. These began a week ago. Three weeks ago he had burning on passing urine, which settled, and he had a new sexual partner before that. He has no fever, rash or bowel symptoms. Fluid from his knee contains white cells but no crystals, and culture shows no growth.",
+   "task": "Which test is most likely to identify the underlying cause?",
+   "options": [
+    {
+     "t": "Urine NAAT for chlamydia",
+     "role": "key",
+     "rows": [
+      24,
+      31
+     ]
+    },
+    {
+     "t": "Repeat culture of the knee fluid",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "The joints are inflamed after an infection elsewhere, and the first culture shows no growth."
+    },
+    {
+     "t": "Serum uric acid concentration",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This looks for gout; no crystals were seen, and recent urethritis with heel pain suggests reactive arthritis."
+    },
+    {
+     "t": "Anti-CCP antibody level",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This looks for rheumatoid arthritis, which would not explain recent urethritis with a few joints in the legs."
+    },
+    {
+     "t": "Stool culture for Salmonella",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Bowel infection can also cause reactive arthritis, but he had urethritis and no bowel symptoms."
+    }
+   ],
+   "idea": "Reactive arthritis can follow chlamydia, so a man with recent urethritis needs a urine NAAT."
+  },
+  {
+   "id": "chl-no-symptoms",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "A silent STI",
+   "stem": "A 22-year-old man had sex without a condom with a new partner last month. He feels completely well and asks if he needs a chlamydia test.",
+   "task": "Which answer is most accurate?",
+   "options": [
+    {
+     "t": "Yes: most people with chlamydia have no symptoms",
+     "role": "key",
+     "rows": [
+      5,
+      10
+     ]
+    },
+    {
+     "t": "No: chlamydia causes obvious discharge",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "Most people with chlamydia have no symptoms, so feeling well does not rule it out."
+    },
+    {
+     "t": "No: only people with symptoms can be tested",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "People without symptoms can still be tested, including with a home self-test kit."
+    }
+   ],
+   "idea": "Most people with chlamydia have no symptoms, and people without symptoms can still be tested."
+  }
+ ]
+}

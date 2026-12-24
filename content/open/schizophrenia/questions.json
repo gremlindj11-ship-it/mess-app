@@ -1,0 +1,131 @@
+{
+ "topic": "Schizophrenia",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "scz-sba-ileus",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment and recovery",
+   "stem": "A 47-year-old man has taken clozapine for schizophrenia for two years. His bowels have not opened for seven days. Since this morning he has had abdominal pain and has vomited three times. His abdomen is distended and tympanic, and bowel sounds are absent.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Send him to hospital as an emergency",
+     "role": "key",
+     "rows": [
+      23,
+      20
+     ]
+    },
+    {
+     "t": "Start a laxative and review in a week",
+     "role": "do not",
+     "rows": [
+      20,
+      23
+     ],
+     "why": "Constipation on clozapine can be life-threatening, and these signs suggest paralytic ileus already."
+    },
+    {
+     "t": "Treat the pain as a likely delusion",
+     "role": "do not",
+     "rows": [
+      4,
+      23
+     ],
+     "why": "Delusions occur in schizophrenia, but he has physical signs of paralytic ileus."
+    },
+    {
+     "t": "Check his white cell count at the clinic",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "This matters for fever or infection on clozapine; these signs point to paralytic ileus."
+    },
+    {
+     "t": "Switch him to olanzapine and review",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      23
+     ],
+     "why": "Switching can help when a medicine raises prolactin; it does not treat a bowel emergency."
+    }
+   ],
+   "idea": "Clozapine can cause severe constipation and paralytic ileus, which can be life-threatening."
+  },
+  {
+   "id": "scz-early",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Getting a diagnosis",
+   "stem": "A 19-year-old's family say he has been hearing voices nobody else hears and has stopped washing or seeing friends.",
+   "task": "What is the best advice?",
+   "options": [
+    {
+     "t": "See a GP as soon as possible",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Wait a few months to see if it passes",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Anyone with symptoms of schizophrenia should see a GP as soon as possible, because the earlier it is treated, the better."
+    },
+    {
+     "t": "Ask for a single blood test to confirm it",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "There is no single test; it is usually diagnosed after assessment by a mental health professional."
+    }
+   ],
+   "idea": "Anyone with symptoms of schizophrenia should see a GP as soon as possible, because the earlier it is treated, the better."
+  },
+  {
+   "id": "scz-myth",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Two kinds of symptom",
+   "stem": "A relative of a woman with newly diagnosed schizophrenia asks what the condition means.",
+   "task": "Which statement is accurate?",
+   "options": [
+    {
+     "t": "It is a type of psychosis, not a split personality",
+     "role": "key",
+     "rows": [
+      3,
+      6
+     ]
+    },
+    {
+     "t": "It means she has two separate personalities",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "People with schizophrenia do not have a split personality."
+    },
+    {
+     "t": "It usually makes people violent towards others",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Schizophrenia does not usually make someone violent."
+    }
+   ],
+   "idea": "Schizophrenia is often described as a type of psychosis; people with it do not have a split personality, and it does not usually make someone violent."
+  }
+ ]
+}

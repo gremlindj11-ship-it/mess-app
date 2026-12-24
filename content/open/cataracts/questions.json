@@ -1,0 +1,262 @@
+{
+ "topic": "Cataracts",
+ "writer": "claude",
+ "written": "2026-12-14",
+ "questions": [
+  {
+   "id": "cat-sba-steroid",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A cloudy lens",
+   "stem": "A 46-year-old man has taken prednisolone for eight years for a kidney transplant. Over four months, bright light has become very dazzling and both his reading and distance vision have worsened. He does not have diabetes. His eyes are white and painless, and his retinas look normal.",
+   "task": "Which type of lens opacity is most likely?",
+   "options": [
+    {
+     "t": "Posterior subcapsular cataract",
+     "role": "key",
+     "rows": [
+      21,
+      20
+     ]
+    },
+    {
+     "t": "Nuclear cataract",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      21
+     ],
+     "why": "This is typical of ageing and may improve near vision at first, but his reading vision has worsened."
+    },
+    {
+     "t": "Cortical cataract",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "This often progresses more slowly, is frequently linked to diabetes and may affect sight little at first."
+    },
+    {
+     "t": "Posterior capsule opacification",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      28
+     ],
+     "why": "This follows cataract surgery, which he has not had."
+    },
+    {
+     "t": "Congenital cataract",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      21
+     ],
+     "why": "A dense cataract from birth causes amblyopia; his sight has changed over four months in middle age."
+    }
+   ],
+   "idea": "Posterior subcapsular cataracts are linked to prolonged steroid use and affect both near and distance vision early."
+  },
+  {
+   "id": "cat-sba-secondsight",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "A cloudy lens",
+   "stem": "A 76-year-old woman is pleased that she can now read without the glasses she has needed for 20 years. Over the same year, road signs and faces across the room have become blurred, and colours look faded. She has no pain, floaters or flashes. She does not have diabetes and takes no regular medicines.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Nuclear cataract",
+     "role": "key",
+     "rows": [
+      18,
+      3
+     ]
+    },
+    {
+     "t": "Cortical cataract",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      18
+     ],
+     "why": "These wedge-shaped opacities may affect sight little at first, and do not explain better near vision."
+    },
+    {
+     "t": "Posterior subcapsular cataract",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      18
+     ],
+     "why": "This tends to affect both near and distance vision early, but her near vision has improved."
+    },
+    {
+     "t": "Retinal detachment",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      18
+     ],
+     "why": "This can cause dark shadows in the sight, often after eye surgery; it does not improve near vision."
+    },
+    {
+     "t": "Cystoid macular oedema",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      18
+     ],
+     "why": "This is a complication after cataract surgery, which she has not had."
+    }
+   ],
+   "idea": "Nuclear cataract is typically linked to ageing and may improve near vision at first, before vision becomes blurred."
+  },
+  {
+   "id": "cat-sba-endophthalmitis",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Complications",
+   "stem": "A 79-year-old woman had cataract surgery on her right eye four days ago. Her sight was improving, but since last night the eye has become very painful and red. She can now only see hand movements with it. There is a white level of cells at the bottom of the anterior chamber.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Emergency intravitreal antibiotics",
+     "role": "key",
+     "rows": [
+      32,
+      30,
+      31
+     ]
+    },
+    {
+     "t": "Usual eye drops and review at her next visit",
+     "role": "do not",
+     "rows": [
+      30,
+      14
+     ],
+     "why": "Mild pain is expected for a few days, but severe pain with falling vision suggests endophthalmitis."
+    },
+    {
+     "t": "Laser treatment to the posterior lens capsule",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "This treats clouding of the capsule, which does not cause sudden pain and redness."
+    },
+    {
+     "t": "A new glasses prescription in a few weeks",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      31
+     ],
+     "why": "A changed prescription is common after surgery, but it does not explain a painful red eye."
+    },
+    {
+     "t": "Painkillers and a dark room until it settles",
+     "role": "do not",
+     "rows": [
+      30,
+      31
+     ],
+     "why": "Endophthalmitis mostly causes loss of vision if it is not diagnosed and treated in time."
+    }
+   ],
+   "idea": "Pain, redness and falling vision soon after cataract surgery suggest endophthalmitis, which needs antibiotics injected into the vitreous."
+  },
+  {
+   "id": "cat-sba-capsule",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Complications",
+   "stem": "A 73-year-old man had successful cataract surgery on his left eye three years ago. Over six months, sight in that eye has slowly become misty, with glare from headlights. The eye is white and painless. His artificial lens is well placed, but the membrane behind it is hazy. His retina is normal.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Nd:YAG laser",
+     "role": "key",
+     "rows": [
+      29,
+      16
+     ]
+    },
+    {
+     "t": "Vitrectomy",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      29
+     ],
+     "why": "This is used with intravitreal antibiotics for endophthalmitis; his eye is white and painless."
+    },
+    {
+     "t": "Intravitreal antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      31
+     ],
+     "why": "These treat endophthalmitis, which causes pain and redness."
+    },
+    {
+     "t": "Replacement of the artificial lens",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      29
+     ],
+     "why": "The lens can become displaced after surgery, but his is well placed; the capsule behind it is cloudy."
+    },
+    {
+     "t": "Stronger reading glasses",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      29
+     ],
+     "why": "Stronger glasses may help an untreated cataract for a time; they do not clear a cloudy capsule."
+    }
+   ],
+   "idea": "Clouding of the lens capsule after cataract surgery is mainly treated with Nd:YAG laser."
+  },
+  {
+   "id": "cat-dvla",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Driving",
+   "stem": "A man with cataracts in both eyes drives to work. At his eye test his vision now fails the minimum driving standards.",
+   "task": "What must he do about driving?",
+   "options": [
+    {
+     "t": "Tell the DVLA about his vision",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Keep driving, as cataracts are very common",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "People with cataracts must tell the DVLA if their vision fails the minimum driving standards."
+    },
+    {
+     "t": "Keep driving until his cataract surgery",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "If vision fails the minimum driving standards, the person must tell the DVLA."
+    }
+   ],
+   "idea": "People with cataracts may still drive if their vision is good enough, but must tell the DVLA if it fails the minimum driving standards."
+  }
+ ]
+}

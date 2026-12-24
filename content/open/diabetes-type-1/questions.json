@@ -1,0 +1,332 @@
+{
+ "topic": "Diabetes type 1",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "t1d-sba-emergency",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When it is an emergency",
+   "stem": "The father of an 8-year-old boy phones for advice. For ten days the boy has been drinking constantly, wetting the bed and losing weight. Since this morning he has vomited twice, is sleepy and is breathing fast and deeply.",
+   "task": "What should the father be told to do?",
+   "options": [
+    {
+     "t": "Get emergency hospital care now",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Ask for an urgent GP appointment",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "This suits suspected type 1 diabetes without warning signs; vomiting, sleepiness and deep breathing need 999 or A&E."
+    },
+    {
+     "t": "Bring a urine sample next week",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      25
+     ],
+     "why": "A GP may test urine when diabetes is suspected, but these signs could be ketoacidosis."
+    },
+    {
+     "t": "Book a diabetes education course",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      25
+     ],
+     "why": "Courses are part of the care plan after diagnosis."
+    },
+    {
+     "t": "Ask for an insulin pump assessment",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      25
+     ],
+     "why": "A pump is one way to take insulin once diabetes is diagnosed; it is not the response to this emergency."
+    }
+   ],
+   "idea": "Thirst and peeing more with vomiting, sleepiness or fast, deep breathing could be ketoacidosis and needs 999 or A&E."
+  },
+  {
+   "id": "t1d-sba-antibodies",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Is it really type 1?",
+   "stem": "A 38-year-old woman was diagnosed with type 2 diabetes three months ago. Tablets have not controlled her glucose and she has already needed insulin. She has a normal BMI and an autoimmune thyroid disease.",
+   "task": "Which test is most useful now to help show the type of diabetes?",
+   "options": [
+    {
+     "t": "Islet autoantibodies",
+     "role": "key",
+     "rows": [
+      18,
+      16,
+      22
+     ]
+    },
+    {
+     "t": "HbA1c",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      18
+     ],
+     "why": "HbA1c is part of regular check-ups; it does not show the type of diabetes."
+    },
+    {
+     "t": "Finger-prick glucose",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      18
+     ],
+     "why": "This finds high blood glucose; it does not show the type of diabetes."
+    },
+    {
+     "t": "Serum cholesterol",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      18
+     ],
+     "why": "Cholesterol is checked at regular reviews; it does not show the type of diabetes."
+    },
+    {
+     "t": "C-peptide alone",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      18
+     ],
+     "why": "C-peptide is most useful in long-standing diabetes, because insulin can still be made at diagnosis."
+    }
+   ],
+   "idea": "A rapid need for insulin in an adult labelled type 2 suggests type 1, and islet autoantibodies are strongly linked with it."
+  },
+  {
+   "id": "t1d-sba-cpeptide",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Insulin for life",
+   "stem": "A 47-year-old man was diagnosed with type 1 diabetes 14 years ago. His insulin doses are small, his glucose readings are in range and he has never had ketoacidosis. He asks whether he could stop insulin.",
+   "task": "What should be done before stopping insulin is considered?",
+   "options": [
+    {
+     "t": "Measure C-peptide",
+     "role": "key",
+     "rows": [
+      23,
+      20
+     ]
+    },
+    {
+     "t": "Measure HbA1c",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      23
+     ],
+     "why": "HbA1c is part of regular check-ups; C-peptide should always be tested before considering stopping insulin."
+    },
+    {
+     "t": "Measure kidney function",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      23
+     ],
+     "why": "Kidneys are checked at regular reviews; this does not show whether insulin is still being made."
+    },
+    {
+     "t": "Test urine for glucose",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      23
+     ],
+     "why": "Urine may be tested when diabetes is first suspected; C-peptide is needed before stopping insulin."
+    },
+    {
+     "t": "Refer for carbohydrate counting",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      23
+     ],
+     "why": "This matches insulin to food; it does not show whether insulin is safe to stop."
+    }
+   ],
+   "idea": "In an adult thought to have type 1 diabetes, always test C-peptide before considering stopping insulin."
+  },
+  {
+   "id": "t1d-sba-antibody-meaning",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Is it really type 1?",
+   "stem": "A 30-year-old man whose sister has type 1 diabetes had a private blood test that found an islet autoantibody. He feels well, and his blood glucose is normal. He asks what the result means.",
+   "task": "What is the best explanation?",
+   "options": [
+    {
+     "t": "It can be found in people without diabetes",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "It proves he has type 1 diabetes now",
+     "role": "do not",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "Islet autoantibodies are strongly linked with type 1 diabetes but can also be found in people without diabetes."
+    },
+    {
+     "t": "It is directly destroying his beta cells",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Islet autoantibodies are not thought to be the direct cause of beta cell destruction."
+    },
+    {
+     "t": "It shows he needs insulin treatment now",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      16
+     ],
+     "why": "A low C-peptide points to a need for insulin; this antibody can be found without diabetes."
+    },
+    {
+     "t": "It rules out other forms of diabetes",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Islet autoantibodies can also be found in other forms of diabetes."
+    }
+   ],
+   "idea": "Islet autoantibodies are strongly linked with type 1 diabetes but can also be found in people without diabetes."
+  },
+  {
+   "id": "t1d-sba-dka-type",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Is it really type 1?",
+   "stem": "A 52-year-old slim woman is admitted with new diabetes, very high glucose and ketoacidosis. She has no personal or family history of autoimmune disease. A student says this must be type 1 diabetes.",
+   "task": "Which is the best conclusion about the type of diabetes?",
+   "options": [
+    {
+     "t": "The type is not settled by these features",
+     "role": "key",
+     "rows": [
+      15,
+      14
+     ]
+    },
+    {
+     "t": "Type 1 is proven by the ketoacidosis",
+     "role": "do not",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "Ketoacidosis can also occur in apparent type 2 diabetes."
+    },
+    {
+     "t": "Type 1 is proven by her low weight",
+     "role": "do not",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "Type 2 diabetes at a low body weight is not uncommon in adults."
+    },
+    {
+     "t": "Type 1 is ruled out by her age",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Type 1 can start at any age, and more than half of cases begin in adulthood."
+    },
+    {
+     "t": "Type 1 is ruled out by her history",
+     "role": "do not",
+     "rows": [
+      14,
+      12
+     ],
+     "why": "No single clinical feature settles the type, and type 1 without evidence of autoimmunity exists."
+    }
+   ],
+   "idea": "Ketoacidosis, weight and age do not settle the type of diabetes, because features of type 1 and type 2 overlap."
+  },
+  {
+   "id": "t1d-sba-pump",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Insulin for life",
+   "stem": "A 26-year-old woman with type 1 diabetes injects insulin several times a day and counts carbohydrates carefully. She still has frequent hypos, and her glucose swings widely between them.",
+   "task": "Which change is most likely to reduce her hypos?",
+   "options": [
+    {
+     "t": "Switch to an insulin pump",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "Raise every insulin dose",
+     "role": "do not",
+     "rows": [
+      8,
+      29
+     ],
+     "why": "Too much insulin causes hypoglycaemia."
+    },
+    {
+     "t": "Stop insulin on good days",
+     "role": "do not",
+     "rows": [
+      26,
+      23
+     ],
+     "why": "Insulin is the main treatment, and C-peptide should always be tested before considering stopping it."
+    },
+    {
+     "t": "Check glucose less often",
+     "role": "do not",
+     "rows": [
+      27,
+      29
+     ],
+     "why": "Regular checks guide insulin adjustment and help keep glucose in range."
+    },
+    {
+     "t": "Stop carbohydrate counting",
+     "role": "do not",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "Counting carbohydrates matches the insulin dose to food and drink."
+    }
+   ],
+   "idea": "An insulin pump can reduce hypos and improve blood glucose compared with injections."
+  }
+ ]
+}
