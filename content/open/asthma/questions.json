@@ -1,0 +1,167 @@
+{
+ "topic": "Asthma",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "asthma-sba-feno",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How asthma is assessed",
+   "stem": "A 24-year-old man has had episodes of wheeze and chest tightness for four months, often in the early morning. He has eczema and his sister has asthma. He feels well today and his chest is clear. Spirometry and fractional exhaled nitric oxide (FeNO) are both normal.",
+   "task": "How should the normal FeNO result be interpreted?",
+   "options": [
+    {
+     "t": "Asthma remains a likely diagnosis",
+     "role": "key",
+     "rows": [
+      26,
+      14,
+      8
+     ]
+    },
+    {
+     "t": "Asthma has been reliably excluded",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "FeNO has a greater role in confirming asthma than in excluding it, because its sensitivity is lower than its specificity."
+    },
+    {
+     "t": "Fixed airway obstruction is present",
+     "role": "do not",
+     "rows": [
+      4,
+      26
+     ],
+     "why": "Fixed obstruction develops in a subset of people with asthma; FeNO reflects airway inflammation, and his spirometry is normal."
+    },
+    {
+     "t": "Neutrophilic asthma is now confirmed",
+     "role": "do not",
+     "rows": [
+      6,
+      27
+     ],
+     "why": "Neutrophilic asthma is one pattern in adults, but FeNO is a surrogate for eosinophilic inflammation and a normal result does not name the pattern."
+    },
+    {
+     "t": "The optimal steroid dose is reached",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "FeNO can help set the dose in people already treated for asthma; he has no diagnosis or treatment yet."
+    }
+   ],
+   "idea": "FeNO is more useful for confirming asthma than for excluding it, because its specificity is higher than its sensitivity."
+  },
+  {
+   "id": "asthma-sba-cough",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How symptoms vary",
+   "stem": "A 33-year-old woman has had a dry cough for three months. She has no wheeze, breathlessness or sputum. She works in an office and has never smoked. Her chest is clear and spirometry is normal. A bronchial provocation test is positive, and the cough stops when she uses a bronchodilator.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Cough variant asthma",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Chronic obstructive pulmonary disease",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      28
+     ],
+     "why": "Persistent airflow limitation would be expected; her spirometry is normal and a bronchodilator prevents the cough."
+    },
+    {
+     "t": "Asthma from workplace chemicals",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      28
+     ],
+     "why": "Breathing in certain chemicals at work can cause asthma, but she works in an office and nothing links the cough to it."
+    },
+    {
+     "t": "Asthma with fixed obstruction",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      28
+     ],
+     "why": "This develops in a subset of people with asthma; her spirometry is normal."
+    },
+    {
+     "t": "Dynamic hyperinflation",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      28
+     ],
+     "why": "This is air trapping during an acute exacerbation; she has no breathlessness or attack."
+    }
+   ],
+   "idea": "Cough variant asthma causes a dry cough without wheeze or breathlessness; a positive provocation test and a cough prevented by bronchodilators are the key criteria."
+  },
+  {
+   "id": "asthma-sba-lactate",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "When an attack needs emergency help",
+   "stem": "A 28-year-old woman with acute severe asthma has had repeated high-dose nebulised salbutamol. Her wheeze and work of breathing are improving. She has warm hands, blood pressure 124/76 mmHg and a normal urine output. She has no fever. Blood gas: pH 7.36, PaCO2 normal, lactate 4.6 mmol/L (raised).",
+   "task": "What is the most likely cause of the raised lactate?",
+   "options": [
+    {
+     "t": "Metabolic effect of the beta-2 agonist",
+     "role": "key",
+     "rows": [
+      37
+     ]
+    },
+    {
+     "t": "Tissue hypoperfusion from shock",
+     "role": "elsewhere",
+     "rows": [
+      37
+     ],
+     "why": "This must be considered first, but her warm hands, normal blood pressure and urine output make it unlikely."
+    },
+    {
+     "t": "Low cardiac output from air trapping",
+     "role": "elsewhere",
+     "rows": [
+      31
+     ],
+     "why": "Severe hyperinflation can lower cardiac output, but she is improving and her circulation is normal."
+    },
+    {
+     "t": "Exhaustion of respiratory muscles",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "Exhaustion shows as progressive fatigue and worsening respiratory acidosis; her work of breathing is easing and PaCO2 is normal."
+    },
+    {
+     "t": "Muscarinic blockade by ipratropium",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      37
+     ],
+     "why": "Ipratropium is given with salbutamol in exacerbations; the lactic acidosis is an effect of high-dose beta-2 agonists."
+    }
+   ],
+   "idea": "High-dose beta-2 agonists can cause a lactic acidosis without tissue hypoperfusion, which should be ruled out first."
+  }
+ ]
+}

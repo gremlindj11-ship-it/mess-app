@@ -1,0 +1,110 @@
+{
+ "topic": "Pelvic inflammatory disease",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "pid-sba-emergency",
+   "kind": "safety",
+   "story_step": "Symptoms",
+   "stem": "A 23-year-old woman has had lower tummy pain and unusual vaginal discharge for three days. Today the pain has become sudden and intense, and she has pain under her right ribs and in her right shoulder. She feels faint.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Call 999 or go straight to A&E",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Book a routine sexual health clinic visit",
+     "role": "do not",
+     "rows": [
+      16,
+      7
+     ],
+     "why": "Sexual health referral suits stable PID; sudden intense pain, right shoulder pain and faintness need 999 or A&E."
+    },
+    {
+     "t": "Take ibuprofen and rest at home",
+     "role": "do not",
+     "rows": [
+      15,
+      7
+     ],
+     "why": "Painkillers ease PID pain, but her symptoms need emergency care."
+    },
+    {
+     "t": "See her GP in the next few days",
+     "role": "do not",
+     "rows": [
+      8,
+      7
+     ],
+     "why": "GP assessment suits mild symptoms; hers need 999 or A&E now."
+    },
+    {
+     "t": "Wait for her partner to be tested first",
+     "role": "do not",
+     "rows": [
+      16,
+      7
+     ],
+     "why": "Partner testing is part of STI care, not a reason to delay emergency care."
+    }
+   ],
+   "idea": "Someone with possible PID should call 999 or go to A&E for severe or worsening pelvic pain, sudden intense lower tummy pain, pain under the right ribs and shoulder, or faintness."
+  },
+  {
+   "id": "pid-sba-sex",
+   "kind": "safety",
+   "story_step": "Treatment",
+   "stem": "A 26-year-old woman has started antibiotics for PID thought to come from an STI. She asks when she can have sex with her regular partner again.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "When both are treated and tests are clear",
+     "role": "key",
+     "rows": [
+      17,
+      16
+     ]
+    },
+    {
+     "t": "As soon as her pain has gone away",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "She should wait until both have finished antibiotics, symptoms have gone and tests show the infection has gone."
+    },
+    {
+     "t": "Straight away if they use a condom",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "She is advised to stop having sex until treatment is complete; condoms are advised if she does have sex."
+    },
+    {
+     "t": "Once her own antibiotics are finished",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Her partner also needs to finish antibiotics, and tests must show the infection has gone."
+    },
+    {
+     "t": "After her next period has ended",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Timing depends on finishing antibiotics, symptoms going and clear tests, not her periods."
+    }
+   ],
+   "idea": "People treated for PID should stop having sex until they and their partners have finished antibiotics, symptoms have gone and tests show the infection has gone."
+  }
+ ]
+}

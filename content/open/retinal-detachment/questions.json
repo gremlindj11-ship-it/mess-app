@@ -1,0 +1,170 @@
+{
+ "topic": "Retinal detachment",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "rd-sba-macula",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Warning signs",
+   "stem": "A 59-year-old woman noticed flashes in her left eye yesterday and a shadow at the edge of its sight this morning. She can still read the smallest line on the chart with that eye. A specialist finds a retinal detachment that has not reached the macula. She is otherwise well.",
+   "task": "How should her repair be timed?",
+   "options": [
+    {
+     "t": "As an emergency",
+     "role": "key",
+     "rows": [
+      23,
+      24
+     ]
+    },
+    {
+     "t": "Once her central sight begins to blur",
+     "role": "do not",
+     "rows": [
+      24,
+      23
+     ],
+     "why": "By then the macula may be involved, and visual function is likely to be worse."
+    },
+    {
+     "t": "At the next routine surgical appointment",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Good central sight makes repair more urgent, because the macula can still be saved."
+    },
+    {
+     "t": "After six weeks, if the shadow is still there",
+     "role": "do not",
+     "rows": [
+      24,
+      2
+     ],
+     "why": "Delay risks further detachment, proliferative vitreoretinopathy and blindness of the eye."
+    },
+    {
+     "t": "Only if the other eye develops symptoms",
+     "role": "do not",
+     "rows": [
+      24,
+      5
+     ],
+     "why": "Surgery usually prevents further loss of sight in the affected eye, so it should not wait for the other."
+    }
+   ],
+   "idea": "A recent retinal detachment that has spared the macula is a surgical emergency."
+  },
+  {
+   "id": "rd-sba-latecloud",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Surgery",
+   "stem": "A 61-year-old man had a vitrectomy for a retinal detachment in his right eye 14 months ago and recovered good sight. Over the past five months, that eye has become steadily mistier, with glare from headlights. It is painless and white. The pressure is normal, the retina is flat and the red reflex is dull. He has never had any other eye surgery.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Cataract",
+     "role": "key",
+     "rows": [
+      33
+     ]
+    },
+    {
+     "t": "Recurrent retinal detachment",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      3
+     ],
+     "why": "Detachment can recur, but his retina is flat and he has no curtain or shadow."
+    },
+    {
+     "t": "Raised pressure in the eye",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "Vitrectomy can raise the pressure, but his is normal."
+    },
+    {
+     "t": "Normal recovery from surgery",
+     "role": "do not",
+     "rows": [
+      33
+     ],
+     "why": "He had already recovered good sight, and it is now getting steadily worse."
+    },
+    {
+     "t": "Posterior vitreous detachment",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      12
+     ],
+     "why": "This usually causes floaters and flashes, not slow misting with glare."
+    }
+   ],
+   "idea": "Cataract is a recognised complication of vitrectomy in an eye that still has its natural lens."
+  },
+  {
+   "id": "rd-sba-again",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Warning signs",
+   "stem": "A 64-year-old woman had a retinal detachment repaired in her left eye seven months ago and went back to work with good sight. She phones her GP surgery because new floaters appeared in that eye last night, and there is now a grey shadow at one side. The eye is not red or painful.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Have the eye examined today",
+     "role": "key",
+     "rows": [
+      13,
+      4,
+      24
+     ]
+    },
+    {
+     "t": "Wait, because eyes often stay blurred after repair",
+     "role": "do not",
+     "rows": [
+      13,
+      3
+     ],
+     "why": "She had recovered; a new shadow with floaters suggests that the retina has detached again."
+    },
+    {
+     "t": "Go to hospital only if the eye becomes painful",
+     "role": "do not",
+     "rows": [
+      11,
+      13
+     ],
+     "why": "Pain after surgery needs help too, but her returning symptoms need prompt care without it."
+    },
+    {
+     "t": "Rest lying flat for a week, then test her sight",
+     "role": "do not",
+     "rows": [
+      13,
+      24
+     ],
+     "why": "Rest does not replace assessment, and delay risks further detachment and blindness of the eye."
+    },
+    {
+     "t": "Book a routine sight test for new glasses",
+     "role": "do not",
+     "rows": [
+      4,
+      13
+     ],
+     "why": "New floaters with a shadow need urgent help, not a change of glasses."
+    }
+   ],
+   "idea": "Retinal detachment can recur, so returning symptoms need medical help as soon as possible."
+  }
+ ]
+}

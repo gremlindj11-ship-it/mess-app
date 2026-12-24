@@ -1,0 +1,58 @@
+{
+ "topic": "Cushing's syndrome",
+ "writer": "claude",
+ "written": "2026-12-19",
+ "questions": [
+  {
+   "id": "cush-sba-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Checking cortisol",
+   "stem": "A 42-year-old woman sees her GP with weight gain on her tummy and upper back, stretch marks under her arms, weakness at the tops of her legs and irregular periods. She takes no steroid medicine. The GP suspects Cushing's syndrome.",
+   "task": "What is the most appropriate first investigation?",
+   "options": [
+    {
+     "t": "A cortisol level in blood or urine",
+     "role": "key",
+     "rows": [
+      11
+     ]
+    },
+    {
+     "t": "A scan of the brain",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Brain scans are among the further tests an endocrinologist may arrange after high cortisol is found."
+    },
+    {
+     "t": "A scan of the kidneys",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Kidney scans are among the further tests an endocrinologist may arrange after high cortisol is found."
+    },
+    {
+     "t": "Same-day hospital admission",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "People with symptoms of Cushing's syndrome should see a GP, which is non-urgent; the GP first checks cortisol."
+    },
+    {
+     "t": "Referral for adrenal surgery",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      11
+     ],
+     "why": "Surgery treats a growth in the adrenal glands; first the GP checks the cortisol level."
+    }
+   ],
+   "idea": "A GP who suspects Cushing's syndrome can arrange a check of the cortisol level in a blood, urine or saliva sample."
+  }
+ ]
+}

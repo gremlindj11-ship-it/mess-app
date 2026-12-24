@@ -1,0 +1,116 @@
+{
+ "topic": "Angina",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "angina-sba-anaemia",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why blood supply falls short",
+   "stem": "A 71-year-old woman has six weeks of chest tightness on walking, with fatigue and breathlessness. She takes naproxen for osteoarthritis. She has pale conjunctivae, a regular pulse of 96 beats per minute and no murmurs. Haemoglobin is 74 g/L, oxygen saturation 98% and troponin normal. CT coronary angiography shows no obstructive disease.",
+   "task": "What best explains her chest tightness?",
+   "options": [
+    {
+     "t": "Reduced oxygen supply due to anaemia",
+     "role": "key",
+     "rows": [
+      38,
+      20
+     ]
+    },
+    {
+     "t": "Fixed narrowing of a coronary artery",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      38
+     ],
+     "why": "This is the usual cause of angina, but CT coronary angiography shows no obstructive disease."
+    },
+    {
+     "t": "Transient spasm of a coronary artery",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      24
+     ],
+     "why": "Vasospastic angina is typically non-exertional and tends to come on at night or early in the morning."
+    },
+    {
+     "t": "Reduced flow from aortic stenosis",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      38
+     ],
+     "why": "This can cause angina with unobstructed arteries, but she has no murmur."
+    },
+    {
+     "t": "Low blood oxygen from lung disease",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      20
+     ],
+     "why": "Hypoxaemia can also reduce oxygen supply to the heart, but her oxygen saturation is normal."
+    }
+   ],
+   "idea": "When there are symptoms of ischaemia but no obstructive coronary disease, reduced oxygen supply from anaemia or hypoxaemia should always be considered."
+  },
+  {
+   "id": "angina-sba-allergic",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why blood supply falls short",
+   "stem": "A 38-year-old man develops widespread itchy wheals and facial flushing ten minutes after a wasp sting. He then has severe central chest tightness. His ECG shows inferior ST elevation, which resolves as the reaction is treated. Coronary angiography later that day shows normal arteries. He has no previous chest symptoms.",
+   "task": "Which mechanism best explains his chest pain?",
+   "options": [
+    {
+     "t": "Coronary spasm during hypersensitivity",
+     "role": "key",
+     "rows": [
+      34
+     ]
+    },
+    {
+     "t": "Fatty narrowing of the coronary arteries",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      34
+     ],
+     "why": "This is the usual cause of angina, but his arteries are normal and the pain came with an allergic reaction."
+    },
+    {
+     "t": "Haemodynamic effects of aortic stenosis",
+     "role": "elsewhere",
+     "rows": [
+      39,
+      34
+     ],
+     "why": "This causes angina without coronary obstruction, but would not appear and resolve with an allergic reaction."
+    },
+    {
+     "t": "Low oxygen supply because of anaemia",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      34
+     ],
+     "why": "This should be considered when arteries are unobstructed, but nothing here suggests blood loss and the timing fits the sting."
+    },
+    {
+     "t": "Vasoconstriction caused by a beta-blocker",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      34
+     ],
+     "why": "Beta-blockers are relatively contraindicated in vasospastic angina, but he is not described as taking one."
+    }
+   ],
+   "idea": "Kounis syndrome, or allergic angina, is coronary spasm occurring at the same time as a hypersensitivity reaction."
+  }
+ ]
+}

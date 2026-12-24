@@ -1,0 +1,179 @@
+{
+  "topic": "Clostridioides difficile infection",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the organism, how antibiotics lead to infection, symptoms, fulminant disease, stool tests, antibiotics, recurrence, surgery and infection control.",
+  "not_covered": "The gaps list severity cut-offs, doses, and exactly when surgery is needed.",
+  "idea": "Antibiotics disturb the bowel bacteria, C. difficile grows and its toxins inflame the colon; stop the trigger, give oral treatment and wash hands with soap and water.",
+  "idea_rows": [
+    4,
+    5,
+    18,
+    27
+  ],
+  "steps": [
+    {
+      "h": "Antibiotics open the door",
+      "bridge": "C. difficile usually lives harmlessly in the bowel.",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Antibiotics can change the balance of bowel bacteria, and infection follows."
+        },
+        {
+          "row": 5,
+          "short": "Toxins A and B damage tight junctions in the colon lining, causing diarrhoea and inflammation."
+        },
+        {
+          "row": 8,
+          "short": "All antibiotics are thought to raise risk; clindamycin, fluoroquinolones and third-generation cephalosporins are major causes in hospital."
+        },
+        {
+          "row": 7,
+          "short": "Older age, long hospital or care home stays, weakened immunity, acid-reducing medicines and past infection also raise risk."
+        }
+      ]
+    },
+    {
+      "h": "From loose stool to shock",
+      "bridge": "The illness ranges from mild to life-threatening.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Common symptoms: diarrhoea, high temperature, poor appetite, nausea and abdominal pain."
+        },
+        {
+          "row": 11,
+          "short": "Fulminant colitis may cause shock and distension, with ileus rather than diarrhoea."
+        },
+        {
+          "row": 12,
+          "short": "Guarding, rebound and peritonitis raise suspicion of impending perforation."
+        }
+      ]
+    },
+    {
+      "h": "Test the stool in two steps",
+      "bridge": "Stool testing is crucial for diagnosis.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 13,
+          "short": "First a test for toxin genes or glutamate dehydrogenase, then an immunoassay for free toxins."
+        },
+        {
+          "row": 14,
+          "short": "A positive gene test shows the strain can make toxin, not that it is making it."
+        },
+        {
+          "row": 15,
+          "short": "With an acute abdomen, imaging is crucial to rule out toxic megacolon."
+        },
+        {
+          "row": 16,
+          "short": "Many cases of antibiotic-associated diarrhoea are osmotic; with colitis, it is almost always C. difficile."
+        }
+      ]
+    },
+    {
+      "h": "Stop the trigger, treat the gut",
+      "bridge": "Treatment starts with the antibiotics already being taken.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Stop other antibiotics if possible, and give advice on avoiding dehydration."
+        },
+        {
+          "row": 19,
+          "short": "Loperamide should not be taken: it can prevent the infection being cleared."
+        },
+        {
+          "row": 30,
+          "short": "First infection: oral vancomycin is preferred to metronidazole."
+        },
+        {
+          "row": 24,
+          "short": "Fulminant: higher-dose oral vancomycin, intravenous metronidazole and a vancomycin enema."
+        },
+        {
+          "row": 25,
+          "short": "Severe forms may need surgery."
+        }
+      ]
+    },
+    {
+      "h": "When it comes back",
+      "bridge": "Recurrence is not due to antibiotic resistance.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "First recurrence: stop the other antibiotics being taken."
+        },
+        {
+          "row": 21,
+          "short": "At this stage fidaxomicin was better than vancomycin at reducing further recurrence."
+        },
+        {
+          "row": 23,
+          "short": "If it keeps coming back, a faecal microbiota transplant may be offered."
+        }
+      ]
+    },
+    {
+      "h": "Stop it spreading",
+      "bridge": "C. difficile makes spores.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Spores can survive for a long time in the environment and are difficult to remove."
+        },
+        {
+          "row": 27,
+          "short": "Alcohol rub may reduce the vegetative form, but soap and water are needed to remove spores too."
+        },
+        {
+          "row": 28,
+          "short": "Isolate infected patients quickly, disinfect the room and use protective equipment."
+        },
+        {
+          "row": 29,
+          "short": "Proper antibiotic prescribing can help reduce the chance of infection."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Clostridioides difficile (C. diff) infection",
+          "url": "https://www.nhs.uk/conditions/c-difficile/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Antibiotics disturb bowel bacteria and let C. difficile cause infection.",
+    "Fulminant C. difficile colitis may present with ileus rather than diarrhoea.",
+    "Soap and water are needed to remove C. difficile spores from hands."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Exact cut-offs for severity in UK practice"
+    },
+    {
+      "t": "Doses and length of each antibiotic course"
+    },
+    {
+      "t": "When surgery is needed, and which operation"
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+ "topic": "Hip fracture",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hipfrac-sba-hemi",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Which operation",
+   "stem": "An 88-year-old woman slipped in the bathroom at her care home. Her right leg is short and painful to move. She has severe frailty and walks only a few steps with a frame and one helper. X-ray shows a complete, fully displaced intracapsular fracture of the right femoral neck.",
+   "task": "Which operation is most appropriate?",
+   "options": [
+    {
+     "t": "Hemiarthroplasty",
+     "role": "key",
+     "rows": [
+      33,
+      31
+     ]
+    },
+    {
+     "t": "Total hip arthroplasty",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      34
+     ],
+     "why": "This is recommended for active patients; she is frail and barely walks."
+    },
+    {
+     "t": "Internal fixation with screws",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      32
+     ],
+     "why": "Fixation may suit a biologically young patient with a non-displaced fracture; displaced ones are mostly unsuitable."
+    },
+    {
+     "t": "Long intramedullary nail",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      33
+     ],
+     "why": "This is the gold standard for subtrochanteric fractures; hers is in the femoral neck."
+    },
+    {
+     "t": "Bed rest with pain relief",
+     "role": "do not",
+     "rows": [
+      8,
+      28
+     ],
+     "why": "A broken hip needs surgery, and delay increases complications and mortality."
+    }
+   ],
+   "idea": "For a displaced fracture in a frail elderly patient, hemiarthroplasty is recommended."
+  },
+  {
+   "id": "hipfrac-sba-ct",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Confirm it",
+   "stem": "A 79-year-old man has severe left groin pain after tripping on a kerb two hours ago. He cannot bear weight, and gentle rotation of the hip is very painful. He takes no medicines and is otherwise well. The radiologist reports no visible fracture on his hip X-ray. The radiology department is fully staffed and all its scanners are free.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "MRI scan of the hip",
+     "role": "key",
+     "rows": [
+      45,
+      44
+     ]
+    },
+    {
+     "t": "Physiotherapy to regain walking",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      45
+     ],
+     "why": "This helps recovery after surgery; a hip fracture is still highly suspected and not yet excluded."
+    },
+    {
+     "t": "Discharge with regular paracetamol",
+     "role": "do not",
+     "rows": [
+      45,
+      23
+     ],
+     "why": "Paracetamol helps the pain, but a suspected fracture with a negative X-ray needs further imaging."
+    },
+    {
+     "t": "Referral for a falls review",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      45
+     ],
+     "why": "The reason for falling matters, but the likely fracture must be confirmed first."
+    },
+    {
+     "t": "Emergency hemiarthroplasty",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      45
+     ],
+     "why": "This suits a displaced fracture in a frail patient; no fracture has been shown yet."
+    }
+   ],
+   "idea": "If X-rays are negative in a suspected hip fracture, MRI should be preferred if readily available, with emergency CT if it cannot be done in time."
+  },
+  {
+   "id": "hipfrac-sba-blood",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Blood supply and fracture type",
+   "stem": "A 72-year-old woman who swims daily has a Garden type IV fracture of the left femoral neck after falling off her bicycle. The surgeon recommends a total hip arthroplasty and explains why pinning the bone together is likely to fail.",
+   "task": "What best explains why internal fixation is less suitable?",
+   "options": [
+    {
+     "t": "Interrupted blood supply to the head of the bone",
+     "role": "key",
+     "rows": [
+      31,
+      21
+     ]
+    },
+    {
+     "t": "Compressive stress on the superolateral cortex",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      31
+     ],
+     "why": "This is considered the main mechanism of the fracture, not the reason fixation fails."
+    },
+    {
+     "t": "Greater risk of dislocating the hip joint",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      31
+     ],
+     "why": "This is a possible drawback of total hip arthroplasty, not of fixation."
+    },
+    {
+     "t": "Greater volume of blood lost before surgery",
+     "role": "do not",
+     "rows": [
+      31
+     ],
+     "why": "The problem is the blood reaching the femoral head, not the amount lost."
+    },
+    {
+     "t": "Greater chance of delirium in the first week",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      31
+     ],
+     "why": "Delirium is a common complication in elderly patients, but it does not decide against fixation."
+    }
+   ],
+   "idea": "Displaced femoral neck fractures are mostly unsuitable for fixation because the blood supply of the femoral head is often interrupted."
+  },
+  {
+   "id": "hipfrac-sba-block",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Before theatre",
+   "stem": "An 84-year-old man is waiting for hip fracture surgery later today. He still has severe pain whenever staff move him, despite regular paracetamol and titrated oral morphine with a laxative. He is alert, his observations are stable and he takes no anticoagulant.",
+   "task": "What is the most appropriate addition for his pain?",
+   "options": [
+    {
+     "t": "Femoral nerve block",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Oral ibuprofen",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "NSAIDs are not recommended for pain around surgery in elderly patients with hip fracture."
+    },
+    {
+     "t": "Intravenous fluids",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "These treat dehydration, not pain that persists despite an opioid."
+    },
+    {
+     "t": "Early mobilisation",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      24
+     ],
+     "why": "This reduces complications after surgery; his fracture has not been treated yet."
+    },
+    {
+     "t": "Stopping his morphine",
+     "role": "do not",
+     "rows": [
+      24,
+      39
+     ],
+     "why": "Insufficient pain control has been associated with more delirium; the opioid can continue with a laxative."
+    }
+   ],
+   "idea": "A femoral nerve block may be considered when non-NSAID painkillers and opioids do not control hip fracture pain."
+  },
+  {
+   "id": "hipfrac-sba-clopidogrel",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Before theatre",
+   "stem": "An 81-year-old woman is admitted at 07:00 with a displaced hip fracture. She has taken clopidogrel since a stroke four years ago. Her blood count and clotting tests are normal, she is well hydrated, and her pain is controlled. The anaesthetist has reviewed her.",
+   "task": "What is the most appropriate plan for the timing of surgery?",
+   "options": [
+    {
+     "t": "Proceed on the next available list",
+     "role": "key",
+     "rows": [
+      27,
+      28
+     ]
+    },
+    {
+     "t": "Wait several days for platelets to recover",
+     "role": "do not",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "Surgery should not be delayed to restore platelet function, because delay increases complications and mortality."
+    },
+    {
+     "t": "Wait until the cause of the fall is known",
+     "role": "elsewhere",
+     "rows": [
+      43,
+      28
+     ],
+     "why": "The cause should be sought to prevent another fracture, but it should not hold up surgery."
+    },
+    {
+     "t": "Wait until delirium screening is complete",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      28
+     ],
+     "why": "The 4AT is useful in hospital, but delay increases complications and mortality."
+    },
+    {
+     "t": "Proceed only if she cannot walk by next week",
+     "role": "do not",
+     "rows": [
+      28,
+      8
+     ],
+     "why": "A broken hip needs surgery, and delay increases complications and mortality."
+    }
+   ],
+   "idea": "In elderly patients on antiplatelet therapy, hip fracture surgery should go ahead directly and not wait for platelet function to recover."
+  },
+  {
+   "id": "hipfrac-sba-delirium",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Afterwards",
+   "stem": "An 86-year-old woman had a hemiarthroplasty two days ago. Since last night she has been quiet and drowsy, eats little and cannot say what day it is, but at lunchtime she was briefly clear. Before admission she did crosswords daily. Her temperature, breathing rate and oxygen level are normal, her chest is clear and her legs are not swollen.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Hypoactive delirium",
+     "role": "key",
+     "rows": [
+      36
+     ]
+    },
+    {
+     "t": "Pneumonia",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      36
+     ],
+     "why": "This is a common complication, but her temperature, breathing, oxygen level and chest are normal."
+    },
+    {
+     "t": "Pulmonary embolism",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      36
+     ],
+     "why": "Thromboembolic events are common, but her breathing rate and oxygen level are normal."
+    },
+    {
+     "t": "Heart failure from excess fluid",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      36
+     ],
+     "why": "Volume overload can trigger this, but her chest is clear and her legs are not swollen."
+    },
+    {
+     "t": "Expected tiredness after surgery",
+     "role": "do not",
+     "rows": [
+      36
+     ],
+     "why": "Quiet delirium often goes unrecognised; new disorientation should not be put down to tiredness."
+    }
+   ],
+   "idea": "Hypoactive delirium is more common in elderly patients and often goes unrecognised."
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "topic": "Acute coronary syndrome",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "acs-sba-scad",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How is blood flow restored?",
+   "stem": "A 34-year-old woman has chest pain two weeks after giving birth. Troponin is raised. Coronary angiography shows a spontaneous dissection of a distal coronary artery with good flow beyond it. Her pain has settled and her pulse and blood pressure are normal.",
+   "task": "What is the most appropriate approach?",
+   "options": [
+    {
+     "t": "Conservative management",
+     "role": "key",
+     "rows": [
+      55,
+      54
+     ]
+    },
+    {
+     "t": "Stenting of the dissected segment",
+     "role": "do not",
+     "rows": [
+      55,
+      56
+     ],
+     "why": "Healing is common and passing a wire into a dissected segment is hazardous; invasive treatment is reserved for ongoing ischaemia or critical flow limitation."
+    },
+    {
+     "t": "Coronary artery bypass surgery",
+     "role": "elsewhere",
+     "rows": [
+      56,
+      55,
+      18
+     ],
+     "why": "Bypass surgery is a treatment for some heart attacks, but in this condition invasive treatment is reserved for ongoing ischaemia or critical flow limitation."
+    },
+    {
+     "t": "Calcium-channel blocker and nitrate for spasm",
+     "role": "elsewhere",
+     "rows": [
+      58,
+      55
+     ],
+     "why": "These treat coronary spasm, not a dissection."
+    },
+    {
+     "t": "Staged stenting of non-culprit lesions",
+     "role": "elsewhere",
+     "rows": [
+      63,
+      53
+     ],
+     "why": "This is for ST-elevation infarction with multivessel disease; a spontaneous dissection is non-atherosclerotic."
+    }
+   ],
+   "idea": "Stable spontaneous coronary artery dissection is usually managed conservatively, because most heal and wiring the segment is hazardous."
+  }
+ ]
+}

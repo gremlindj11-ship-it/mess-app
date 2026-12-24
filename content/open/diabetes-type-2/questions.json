@@ -1,0 +1,59 @@
+{
+ "topic": "Diabetes type 2",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "t2d-sba-sideeffects",
+   "kind": "next step",
+   "story_step": "Medicines",
+   "stem": "A 61-year-old woman started metformin with a second glucose-lowering tablet for type 2 diabetes. She has had to stop the metformin because of side effects. She has no other serious health conditions.",
+   "task": "What is the most appropriate treatment now?",
+   "options": [
+    {
+     "t": "An SGLT2 inhibitor alone",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Insulin straight away",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      19
+     ],
+     "why": "Insulin is for diabetes that does not improve with metformin or other medicines; she can take an SGLT2 inhibitor alone."
+    },
+    {
+     "t": "A GLP1 agonist alone",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      19
+     ],
+     "why": "GLP1 agonists are for people with obesity when other treatments cannot lower glucose."
+    },
+    {
+     "t": "Restart metformin at the same dose",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "People with side effects from metformin may be advised to take an SGLT2 inhibitor alone."
+    },
+    {
+     "t": "Stop all diabetes medicines",
+     "role": "do not",
+     "rows": [
+      19,
+      14
+     ],
+     "why": "She still needs treatment; an SGLT2 inhibitor alone is the usual option."
+    }
+   ],
+   "idea": "People who have side effects from metformin may be advised to take an SGLT2 inhibitor alone."
+  }
+ ]
+}

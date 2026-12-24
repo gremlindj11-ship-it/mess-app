@@ -1,0 +1,60 @@
+{
+ "topic": "Mitral regurgitation",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "mr-sba-imaging",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How imaging guides assessment",
+   "stem": "A 66-year-old woman has mitral regurgitation. Her transthoracic echocardiogram gives inconclusive quantification of its severity because of poor image windows.",
+   "task": "What is the most appropriate next imaging step?",
+   "options": [
+    {
+     "t": "Cardiac MRI or transoesophageal echocardiography",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Repeat the same transthoracic study only",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "When transthoracic echo is inconclusive, cardiac MRI and/or transoesophageal echo give complementary information."
+    },
+    {
+     "t": "Chest X-ray to grade the regurgitation",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      16
+     ],
+     "why": "Echocardiography is the main imaging test for severity; MRI or TOE are used when it is inconclusive."
+    },
+    {
+     "t": "An ECG to measure regurgitant volume",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      16
+     ],
+     "why": "An ECG is part of the initial assessment but does not quantify regurgitation."
+    },
+    {
+     "t": "Surgery without further imaging",
+     "role": "do not",
+     "rows": [
+      3,
+      14
+     ],
+     "why": "Assessment of the valve's mechanism and severity is essential before decisions such as repair."
+    }
+   ],
+   "idea": "When transthoracic echocardiography gives inconclusive quantification of mitral regurgitation, cardiac MRI and/or transoesophageal echocardiography add information."
+  }
+ ]
+}

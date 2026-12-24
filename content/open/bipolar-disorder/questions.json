@@ -1,0 +1,63 @@
+{
+ "topic": "Bipolar disorder",
+ "writer": "claude",
+ "written": "2026-12-13",
+ "questions": [
+  {
+   "id": "bp-sba-lowmood",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Getting a diagnosis",
+   "stem": "A 26-year-old man has had low mood, poor sleep and no interest in his hobbies for six weeks. He has no thoughts of harming himself. Last year he had ten days of unusual energy, slept two hours a night, talked non-stop and spent his savings. He has never been treated.",
+   "task": "What is the most appropriate next step in general practice?",
+   "options": [
+    {
+     "t": "Refer him to a mental health specialist",
+     "role": "key",
+     "rows": [
+      11,
+      12,
+      6
+     ]
+    },
+    {
+     "t": "Start sertraline and review in a few weeks",
+     "role": "do not",
+     "rows": [
+      37,
+      11
+     ],
+     "why": "His past high mood suggests bipolar disorder, where an antidepressant may increase the risk of switching mood."
+    },
+    {
+     "t": "Start lithium and monitor his blood levels",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      11
+     ],
+     "why": "Lithium is the first choice for prevention, but a specialist should assess him and agree the plan first."
+    },
+    {
+     "t": "Advise regular sleep and less caffeine only",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      11
+     ],
+     "why": "These can help keep moods stable, but on their own they leave a possible bipolar disorder unassessed."
+    },
+    {
+     "t": "Arrange a hospital stay under a crisis team",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      11
+     ],
+     "why": "This is for people at risk of harming themselves or others; he has no such risk described."
+    }
+   ],
+   "idea": "Low mood with a past spell of high mood suggests bipolar disorder, which needs assessment by a mental health specialist."
+  }
+ ]
+}

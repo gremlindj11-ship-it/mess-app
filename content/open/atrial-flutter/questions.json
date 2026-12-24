@@ -1,0 +1,62 @@
+{
+ "topic": "Atrial flutter",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "flutter-sba-adenosine",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it shows and how the ECG helps",
+   "stem": "A 67-year-old man has a regular narrow-complex tachycardia at 150 beats per minute. He is comfortable, with a blood pressure of 128/76 mmHg. Intravenous adenosine slows the ventricular rate for a few seconds and a sawtooth baseline appears in leads II, III and aVF. The rate then returns to 150 beats per minute.",
+   "task": "What best explains this response to adenosine?",
+   "options": [
+    {
+     "t": "Brief block in the atrioventricular node",
+     "role": "key",
+     "rows": [
+      27,
+      6
+     ]
+    },
+    {
+     "t": "Brief block in the cavotricuspid isthmus",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      27
+     ],
+     "why": "The isthmus is the slow-conduction zone of the circuit. Block there would stop the flutter, but the sawtooth waves continued."
+    },
+    {
+     "t": "Early depolarisation of the excitable gap",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      27
+     ],
+     "why": "Rapid atrial pacing can enter the excitable gap and terminate flutter. Here the circuit carried on."
+    },
+    {
+     "t": "Slower conduction through atrial tissue",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "This is how flecainide and propafenone act. Adenosine made the waves visible by increasing atrioventricular block."
+    },
+    {
+     "t": "Loss of the block between the venae cavae",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      27
+     ],
+     "why": "Without this line the rhythm is thought to be atrial fibrillation or sinus rhythm. His flutter waves persisted."
+    }
+   ],
+   "idea": "Adenosine increases atrioventricular block, which makes flutter waves easier to see on the ECG."
+  }
+ ]
+}

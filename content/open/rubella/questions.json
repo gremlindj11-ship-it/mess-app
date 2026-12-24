@@ -1,0 +1,276 @@
+{
+ "topic": "Rubella",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "rubella-sba-contact",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Mild illness, urgent in pregnancy",
+   "stem": "A 29-year-old woman is ten weeks pregnant. Yesterday she spent the afternoon with a nephew who has laboratory-confirmed rubella. She feels well and has no rash. She grew up abroad and does not know whether she was ever vaccinated.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Measure rubella IgM and IgG",
+     "role": "key",
+     "rows": [
+      15,
+      14
+     ]
+    },
+    {
+     "t": "Give MMR vaccine today",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "MMR is not suitable in pregnancy."
+    },
+    {
+     "t": "Reassure unless a rash appears",
+     "role": "do not",
+     "rows": [
+      7,
+      20
+     ],
+     "why": "Some people have no rash, and contact alone needs urgent advice in pregnancy."
+    },
+    {
+     "t": "Test nephew's saliva for rubella",
+     "role": "do not",
+     "rows": [
+      12,
+      15
+     ],
+     "why": "His infection is already confirmed; her immunity is what is unknown."
+    },
+    {
+     "t": "Start oral aciclovir treatment",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "There is no specific antiviral for rubella."
+    }
+   ],
+   "idea": "Pregnant women exposed to rubella whose immunity is unknown should have both IgM and IgG measured."
+  },
+  {
+   "id": "rubella-sba-vaccine",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Prevention",
+   "stem": "A 31-year-old woman is 14 weeks pregnant. Booking records from another country include a blood test showing that she is not immune to rubella. She has had no contact with anyone unwell and wants to be vaccinated as soon as possible.",
+   "task": "When should she have the MMR vaccine?",
+   "options": [
+    {
+     "t": "After the baby is born",
+     "role": "key",
+     "rows": [
+      29,
+      28
+     ]
+    },
+    {
+     "t": "At this appointment",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "MMR is not suitable at any stage of pregnancy."
+    },
+    {
+     "t": "Once she reaches 20 weeks",
+     "role": "do not",
+     "rows": [
+      29,
+      26
+     ],
+     "why": "The risk from rubella itself falls, but MMR is still not suitable in pregnancy."
+    },
+    {
+     "t": "Only if she develops a rash",
+     "role": "do not",
+     "rows": [
+      29,
+      18
+     ],
+     "why": "Vaccination prevents rubella and does not treat it."
+    },
+    {
+     "t": "Within days of any contact",
+     "role": "do not",
+     "rows": [
+      29,
+      15
+     ],
+     "why": "After contact she needs urgent advice and blood tests, not MMR."
+    }
+   ],
+   "idea": "MMR is recommended for unvaccinated adults but is not suitable in pregnancy."
+  },
+  {
+   "id": "rubella-sba-measles",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "The rash",
+   "stem": "A 26-year-old man has a pink, spotty rash that began on his face yesterday and now covers his trunk. He has mild fever and aching wrists and fingers. There are tender nodes behind his ears and at the back of his head. The inside of his mouth looks normal. He has never been vaccinated.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Rubella",
+     "role": "key",
+     "rows": [
+      6,
+      10,
+      9,
+      11
+     ]
+    },
+    {
+     "t": "Measles",
+     "role": "do not",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "Nodes behind the ears are not typical, and Koplik spots may be seen early in measles."
+    },
+    {
+     "t": "Chickenpox",
+     "role": "do not",
+     "rows": [
+      6
+     ],
+     "why": "This causes itchy blisters, not a flat pink rash that starts on the face."
+    },
+    {
+     "t": "Mumps",
+     "role": "do not",
+     "rows": [
+      6,
+      10
+     ],
+     "why": "This causes painful swelling of the cheeks and neck without this rash."
+    },
+    {
+     "t": "Scarlet fever",
+     "role": "do not",
+     "rows": [
+      6,
+      9
+     ],
+     "why": "This gives a rough rash with a sore throat, and does not explain his aching joints."
+    }
+   ],
+   "idea": "In rubella, a rash starts on the face or behind the ears, with nodes often behind the ears or at the base of the skull."
+  },
+  {
+   "id": "rubella-sba-baby",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When the fetus is infected",
+   "stem": "A newborn boy is small for dates. He has a cloudy lens in both eyes, a continuous murmur below the left clavicle, and does not pass his hearing screen. His mother had a mild flu-like illness without a rash at nine weeks of pregnancy. She received no childhood vaccinations.",
+   "task": "Which infection during pregnancy best explains these findings?",
+   "options": [
+    {
+     "t": "Rubella",
+     "role": "key",
+     "rows": [
+      24,
+      7,
+      26
+     ]
+    },
+    {
+     "t": "Cytomegalovirus",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "This can cause hearing loss and poor growth, but cataracts with a patent ductus arteriosus point to rubella."
+    },
+    {
+     "t": "Parvovirus B19",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "This causes fetal anaemia and hydrops, not cataracts with a patent ductus arteriosus."
+    },
+    {
+     "t": "Toxoplasmosis",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "This typically affects the brain and retina, not the ductus arteriosus."
+    },
+    {
+     "t": "Varicella zoster",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "This can scar the skin and shorten limbs, neither of which is present."
+    }
+   ],
+   "idea": "Congenital rubella syndrome can cause cataracts, sensorineural hearing loss and patent ductus arteriosus."
+  },
+  {
+   "id": "rubella-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it spreads",
+   "stem": "A 24-year-old woman has confirmed rubella at eight weeks of pregnancy. She asks why infection now is more dangerous for her baby than it was for her brother, who was mildly unwell for a week as a child.",
+   "task": "Which process best explains the harm to the fetus?",
+   "options": [
+    {
+     "t": "Cell destruction and arrested cell division",
+     "role": "key",
+     "rows": [
+      4,
+      3,
+      26
+     ]
+    },
+    {
+     "t": "Bacterial infection of the placenta and membranes",
+     "role": "do not",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "The virus itself crosses the placenta; no bacterial infection is needed."
+    },
+    {
+     "t": "Maternal antibodies attacking fetal red cells",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "This describes rhesus disease."
+    },
+    {
+     "t": "Prolonged maternal fever reducing placental growth",
+     "role": "do not",
+     "rows": [
+      4,
+      17
+     ],
+     "why": "The illness is usually mild; the virus damages fetal cells directly."
+    },
+    {
+     "t": "Transfer of a viral toxin through breast milk",
+     "role": "do not",
+     "rows": [
+      3
+     ],
+     "why": "The virus reaches the fetus through the placenta before birth."
+    }
+   ],
+   "idea": "Rubella virus damages the fetus by destroying cells and stopping them dividing."
+  }
+ ]
+}

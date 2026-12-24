@@ -1,0 +1,164 @@
+{
+ "topic": "Endometriosis",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "endo-sba-first-line",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Managing it",
+   "stem": "A 23-year-old woman has severe period pain and pelvic pain that is worst just before and during her periods. Regular paracetamol and naproxen have helped only a little. Endometriosis is suspected. Examination and transvaginal ultrasound are normal. She has no medical problems and does not want to become pregnant for several years. She would like treatment to start now.",
+   "task": "What is the most appropriate treatment to offer?",
+   "options": [
+    {
+     "t": "A continuous progestogen",
+     "role": "key",
+     "rows": [
+      32
+     ]
+    },
+    {
+     "t": "A GnRH agonist injection",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      32
+     ],
+     "why": "This is second-line therapy because of risks such as bone loss."
+    },
+    {
+     "t": "Laparoscopy before any hormones",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "Diagnostic laparoscopy is no longer considered necessary before treatment is started."
+    },
+    {
+     "t": "Surgical removal of both ovaries",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      17
+     ],
+     "why": "Surgery is for disease that has not responded, is extensive or affects fertility, and removing ovaries would not suit her plans."
+    },
+    {
+     "t": "Opioid tablets with each period",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      15
+     ],
+     "why": "Opioids do not suppress oestrogen; hormonal treatment is the first-line step after simple painkillers."
+    }
+   ],
+   "idea": "Continuous progestogens or combined pills are first-line hormonal treatment and can start without a laparoscopy."
+  },
+  {
+   "id": "endo-sba-bone",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Managing it",
+   "stem": "A 34-year-old woman with severe endometriosis has been treated with a GnRH agonist, given without any other hormones. Her pelvic pain is much better, but she now has hot flushes and vaginal dryness. A bone density scan shows a fall since treatment began. Her calcium, vitamin D and thyroid function are normal.",
+   "task": "What best explains the change in her bone density?",
+   "options": [
+    {
+     "t": "Low oestrogen throughout the body",
+     "role": "key",
+     "rows": [
+      33
+     ]
+    },
+    {
+     "t": "Low prostaglandin levels in the pelvis",
+     "role": "elsewhere",
+     "rows": [
+      33,
+      32
+     ],
+     "why": "Less inflammation may ease pain, but bone loss comes from low oestrogen throughout the body."
+    },
+    {
+     "t": "Direct stimulation of cells that break down bone",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "The medicine acts by lowering oestrogen, and bone loss follows from this."
+    },
+    {
+     "t": "High progesterone made by the ovaries",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "GnRH agonists suppress the ovaries, so this would not occur."
+    },
+    {
+     "t": "Spread of endometriosis into the bones",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      33
+     ],
+     "why": "Endometriosis is mostly in the pelvis; her pain is better and flushes point to low oestrogen."
+    }
+   ],
+   "idea": "GnRH agonists cause low oestrogen throughout the body, which can lead to bone loss."
+  },
+  {
+   "id": "endo-sba-stage",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What it causes",
+   "stem": "A 29-year-old woman has severe pelvic pain that stops her working for several days each month. Laparoscopy shows a few small patches of endometriosis on the pelvic lining, reported as minimal disease. Her ovaries, bowel and bladder look normal. She is upset and says, 'It must all be in my head if there is so little there.'",
+   "task": "Which explanation is most appropriate?",
+   "options": [
+    {
+     "t": "Pain in endometriosis does not reliably match its extent",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Pain this severe means that deep disease has been missed",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "Severe symptoms can occur with minimal disease, so severity alone does not show that deep disease was missed."
+    },
+    {
+     "t": "Pain this severe must come from a different condition",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Some women with minimal endometriosis have severe symptoms."
+    },
+    {
+     "t": "Pain in endometriosis becomes severe only if ovaries are affected",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      3
+     ],
+     "why": "Symptoms do not reliably follow the stage or extent of disease."
+    },
+    {
+     "t": "Pain with so little disease will settle without any treatment",
+     "role": "do not",
+     "rows": [
+      24,
+      15
+     ],
+     "why": "Minimal disease can still cause severe symptoms, and treatment can help to manage them."
+    }
+   ],
+   "idea": "Staging does not reliably match symptoms: minimal endometriosis can cause severe pain."
+  }
+ ]
+}

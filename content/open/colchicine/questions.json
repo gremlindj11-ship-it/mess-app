@@ -1,0 +1,218 @@
+{
+ "topic": "Colchicine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "colch-sba-clari",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 68-year-old man takes colchicine each day while his new gout medicine is started. He now has pneumonia, and a colleague plans to add an antibiotic. He has mild kidney disease and takes amlodipine. He has no drug allergies.",
+   "task": "Which antibiotic is most likely to cause dangerous colchicine toxicity?",
+   "options": [
+    {
+     "t": "Clarithromycin",
+     "role": "key",
+     "rows": [
+      19
+     ]
+    },
+    {
+     "t": "Amoxicillin",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "This is not among the drugs that raise colchicine levels."
+    },
+    {
+     "t": "Doxycycline",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "This is not among the drugs that raise colchicine levels."
+    },
+    {
+     "t": "Cefalexin",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "This is not among the drugs that raise colchicine levels."
+    },
+    {
+     "t": "Flucloxacillin",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "This is not among the drugs that raise colchicine levels."
+    }
+   ],
+   "idea": "Clarithromycin can greatly raise colchicine levels and cause severe or fatal toxicity, even at normal doses."
+  },
+  {
+   "id": "colch-sba-early",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Toxicity",
+   "stem": "A 59-year-old woman with chronic kidney disease has taken colchicine for a gout attack for several days, closer together than prescribed. She now has tummy pain, vomiting and watery diarrhoea. Her pulse is slightly fast, and her first blood tests are normal.",
+   "task": "Which is the best next step?",
+   "options": [
+    {
+     "t": "Stop colchicine and admit for monitoring",
+     "role": "key",
+     "rows": [
+      10,
+      13
+     ]
+    },
+    {
+     "t": "Stop colchicine and discharge home",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Toxicity can get worse over days even when the early picture is mild."
+    },
+    {
+     "t": "Continue colchicine with an anti-sickness tablet",
+     "role": "do not",
+     "rows": [
+      10,
+      22
+     ],
+     "why": "These symptoms may be toxicity from the drug building up."
+    },
+    {
+     "t": "Give the specific antidote and discharge",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "There is no established specific antidote."
+    },
+    {
+     "t": "Treat as food poisoning at home",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      11
+     ],
+     "why": "With this history the symptoms may be the early phase of toxicity."
+    }
+   ],
+   "idea": "Gut symptoms on colchicine may be early toxicity, which can get worse over days even when it seems mild."
+  },
+  {
+   "id": "colch-sba-cover",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 55-year-old man with frequent gout attacks starts allopurinol. He is warned that attacks may be more likely in the first weeks. He has normal kidney function, takes no other medicines, and had a bleeding stomach ulcer from ibuprofen many years ago, which has healed.",
+   "task": "Which medicine is used for a short time to prevent these early attacks?",
+   "options": [
+    {
+     "t": "Colchicine",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "A second uric acid-lowering drug",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      5
+     ],
+     "why": "Lowering uric acid is what allopurinol already does; early attacks need anti-inflammatory cover."
+    },
+    {
+     "t": "Ibuprofen",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "This is a usual treatment for gout attacks, but it has already given him a bleeding ulcer."
+    },
+    {
+     "t": "Hydroxychloroquine",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This is not a gout medicine."
+    },
+    {
+     "t": "Methotrexate",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This is not a gout medicine."
+    }
+   ],
+   "idea": "Colchicine is used for a short time to prevent gout attacks when a person first starts other gout medicines."
+  },
+  {
+   "id": "colch-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Toxicity",
+   "stem": "A 47-year-old man is in hospital with colchicine toxicity. He first had vomiting and diarrhoea. Days later his white cells and platelets fall, and then his hair begins to thin. His team explains that one action of the drug links these three problems.",
+   "task": "Which action best explains this pattern?",
+   "options": [
+    {
+     "t": "It blocks cell division",
+     "role": "key",
+     "rows": [
+      14,
+      3
+     ]
+    },
+    {
+     "t": "It lowers uric acid",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This is how allopurinol prevents gout attacks."
+    },
+    {
+     "t": "It blocks prostaglandin production",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      2
+     ],
+     "why": "This is the action of NSAIDs; colchicine binds to tubulin."
+    },
+    {
+     "t": "It triggers an allergic reaction",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      14
+     ],
+     "why": "Anaphylaxis is a separate side effect and does not explain a fall in blood cells."
+    },
+    {
+     "t": "It destroys red blood cells",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Marrow, gut lining and hair follicles share fast cell division, which the drug stops."
+    }
+   ],
+   "idea": "Colchicine toxicity hits hardest in tissues whose cells divide quickly, such as the gut lining, bone marrow and hair follicles."
+  }
+ ]
+}

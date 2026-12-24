@@ -1,0 +1,112 @@
+{
+ "topic": "Sepsis",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "sepsis-sba-fluid",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A 61-year-old man with sepsis from pneumonia has a blood pressure of 86/48 mmHg and cool hands. He has no history of heart or kidney disease. He is likely to need a large volume of intravenous fluid.",
+   "task": "Which fluid plan is most appropriate?",
+   "options": [
+    {
+     "t": "A balanced crystalloid",
+     "role": "key",
+     "rows": [
+      32,
+      33
+     ]
+    },
+    {
+     "t": "A chloride-rich solution",
+     "role": "do not",
+     "rows": [
+      33
+     ],
+     "why": "Chloride-rich solutions carry a high risk of hyperchloraemic acidosis, especially in large volumes."
+    },
+    {
+     "t": "A synthetic colloid",
+     "role": "do not",
+     "rows": [
+      34,
+      32
+     ],
+     "why": "In sepsis, colloids have been linked to tubular necrosis and acute kidney injury."
+    },
+    {
+     "t": "Human albumin alone",
+     "role": "do not",
+     "rows": [
+      35,
+      32
+     ],
+     "why": "Albumin has a theoretical advantage in maintaining oncotic pressure, but it did not improve mortality in trials; balanced crystalloids are the fluid of choice."
+    },
+    {
+     "t": "No intravenous fluid",
+     "role": "do not",
+     "rows": [
+      36,
+      12,
+      32
+     ],
+     "why": "Fluid overload is harmful in sepsis, but intravenous fluid is still part of treatment, and balanced crystalloids are the fluid of choice."
+    }
+   ],
+   "idea": "Balanced crystalloids are the fluid of choice in sepsis, because chloride-rich solutions risk hyperchloraemic acidosis."
+  },
+  {
+   "id": "sepsis-sba-vte",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment in hospital",
+   "stem": "A 70-year-old woman is admitted with sepsis from cellulitis and is confined to bed. She has no bleeding, a normal platelet count and normal kidney function. She takes no anticoagulant.",
+   "task": "What is the most appropriate way to prevent venous thromboembolism?",
+   "options": [
+    {
+     "t": "Low-molecular-weight heparin",
+     "role": "key",
+     "rows": [
+      48
+     ]
+    },
+    {
+     "t": "Unfractionated heparin",
+     "role": "elsewhere",
+     "rows": [
+      48
+     ],
+     "why": "Low-molecular-weight heparin is preferred over unfractionated heparin for prophylaxis in sepsis."
+    },
+    {
+     "t": "Mechanical prophylaxis alone",
+     "role": "elsewhere",
+     "rows": [
+      48
+     ],
+     "why": "This may be advised when heparin is absolutely contraindicated, which is not the case here."
+    },
+    {
+     "t": "Early walking alone",
+     "role": "do not",
+     "rows": [
+      48
+     ],
+     "why": "Patients with sepsis should be given prophylaxis, preferably low-molecular-weight heparin."
+    },
+    {
+     "t": "No prophylaxis until she is well",
+     "role": "do not",
+     "rows": [
+      48
+     ],
+     "why": "Patients with sepsis should be given prophylaxis, so it should not wait for recovery."
+    }
+   ],
+   "idea": "Patients with sepsis should be given VTE prophylaxis, preferably low-molecular-weight heparin."
+  }
+ ]
+}

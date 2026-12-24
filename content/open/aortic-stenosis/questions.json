@@ -1,0 +1,109 @@
+{
+ "topic": "Aortic stenosis",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "as-sba-bicuspid",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What narrows the valve",
+   "stem": "A 44-year-old man has an ejection systolic murmur. Echocardiography shows calcific aortic stenosis with fixed obstruction at the valve. There is no commissural fusion, and the left ventricular outflow tract is normal.",
+   "task": "What is the most likely underlying valve anatomy or cause?",
+   "options": [
+    {
+     "t": "A bicuspid aortic valve",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "A tricuspid valve with age-related calcification",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      14
+     ],
+     "why": "Age-related calcification of a tricuspid valve is typical of older patients; bicuspid valves are much more frequent in younger patients."
+    },
+    {
+     "t": "Rheumatic heart disease",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Rheumatic aortic stenosis is suggested by commissural fusion with a triangular systolic orifice."
+    },
+    {
+     "t": "Congenital stenosis first found in adulthood",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Congenital aortic stenosis is rarely diagnosed in adults; it is usually found in newborns or young children."
+    },
+    {
+     "t": "Dynamic obstruction from hypertrophic cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      50
+     ],
+     "why": "Dynamic subvalvular obstruction changes during the cardiac cycle; this obstruction is fixed and at the valve."
+    }
+   ],
+   "idea": "In calcific aortic stenosis, a bicuspid valve is much more frequent in younger patients, and a tricuspid valve in older ones."
+  },
+  {
+   "id": "as-sba-heyde",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Complications and access",
+   "stem": "An 81-year-old woman has had three admissions in a year with gastrointestinal bleeding needing transfusion. Upper and lower endoscopy show no ulcer or tumour. She has an ejection systolic murmur, and echocardiography shows severe calcific aortic stenosis. She is otherwise well and keen for treatment.",
+   "task": "Which treatment is most likely to stop the bleeding in the long term?",
+   "options": [
+    {
+     "t": "Aortic valve replacement",
+     "role": "key",
+     "rows": [
+      73,
+      55
+     ]
+    },
+    {
+     "t": "Balloon aortic valvuloplasty",
+     "role": "elsewhere",
+     "rows": [
+      66
+     ],
+     "why": "Valvuloplasty gives no long-term improvement because the valve can narrow again; it is a temporary bridge."
+    },
+    {
+     "t": "Native aortic valve repair",
+     "role": "elsewhere",
+     "rows": [
+      68
+     ],
+     "why": "Valve repair has limited durability, often needs reoperation and has largely fallen out of favour."
+    },
+    {
+     "t": "High-intensity statin therapy",
+     "role": "do not",
+     "rows": [
+      52
+     ],
+     "why": "Statins do not slow the progression of aortic valve calcification."
+    },
+    {
+     "t": "Lifelong oral anticoagulation",
+     "role": "do not",
+     "rows": [
+      63
+     ],
+     "why": "Anticoagulants increase the risk of bleeding."
+    }
+   ],
+   "idea": "Aortic stenosis can cause gastrointestinal bleeding through acquired von Willebrand syndrome (Heyde's syndrome) from turbulent flow, and this is often relieved once the valve is replaced."
+  }
+ ]
+}

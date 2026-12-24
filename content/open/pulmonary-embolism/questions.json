@@ -1,0 +1,61 @@
+{
+ "topic": "Pulmonary embolism",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "pe-sba-shock",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How risk changes treatment",
+   "stem": "A 68-year-old man on the orthopaedic ward, 3 days after a hip replacement, suddenly becomes breathless. He is cold and clammy, pulse 128/min, blood pressure 78/50 mmHg despite fluids. A bedside echocardiogram shows a dilated right ventricle, and CT pulmonary angiography confirms a large pulmonary embolism.",
+   "task": "What is the most appropriate next step in management?",
+   "options": [
+    {
+     "t": "Organ support and prompt reperfusion with thrombolysis",
+     "role": "key",
+     "rows": [
+      42,
+      34
+     ]
+    },
+    {
+     "t": "Subcutaneous low-molecular-weight heparin on the ward",
+     "role": "elsewhere",
+     "rows": [
+      42,
+      43
+     ],
+     "why": "Anticoagulation is the main treatment for intermediate-risk PE; a high-risk PE in shock needs organ support and prompt reperfusion."
+    },
+    {
+     "t": "Insertion of an inferior vena cava filter",
+     "role": "elsewhere",
+     "rows": [
+      52
+     ],
+     "why": "IVC filters are considered for recurrent PE despite anticoagulation, limited cardiopulmonary reserve, or contraindications to anticoagulation, not as reperfusion."
+    },
+    {
+     "t": "A direct oral anticoagulant with early discharge",
+     "role": "do not",
+     "rows": [
+      55,
+      34
+     ],
+     "why": "Outpatient treatment is only for low-risk PE without right ventricular dysfunction; patients at high risk of early mortality need immediate reperfusion."
+    },
+    {
+     "t": "Repeat CT pulmonary angiography later",
+     "role": "do not",
+     "rows": [
+      3,
+      42
+     ],
+     "why": "PE can be life-threatening if not treated quickly; high-risk PE needs prompt reperfusion, not delay."
+    }
+   ],
+   "idea": "High-risk (shocked) PE is managed with organ support and prompt reperfusion, such as thrombolysis or thrombectomy."
+  }
+ ]
+}

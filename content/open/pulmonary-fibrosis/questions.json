@@ -1,0 +1,333 @@
+{
+ "topic": "Pulmonary fibrosis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "pf-sba-hrct",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Lung function and CT",
+   "stem": "A 72-year-old man has had worsening breathlessness and a dry cough for 14 months. He is an ex-smoker. He has finger clubbing and fine crackles at both lung bases at the end of inspiration. Chest X-ray shows reticular shadowing at both bases.",
+   "task": "What is the most appropriate next imaging test?",
+   "options": [
+    {
+     "t": "High-resolution chest CT without contrast",
+     "role": "key",
+     "rows": [
+      24,
+      23
+     ]
+    },
+    {
+     "t": "Repeat chest X-ray in expiration",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "Chest X-ray has low sensitivity and specificity here and has already done its preliminary job."
+    },
+    {
+     "t": "Right heart catheterisation",
+     "role": "elsewhere",
+     "rows": [
+      46,
+      24
+     ],
+     "why": "This confirms pulmonary hypertension; it does not show the pattern of fibrosis."
+    },
+    {
+     "t": "Surgical lung biopsy",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      24
+     ],
+     "why": "Histology is needed when the CT pattern is indeterminate, so CT comes first."
+    },
+    {
+     "t": "Transbronchial cryobiopsy",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      24
+     ],
+     "why": "This is another way to get histology if the CT pattern is indeterminate."
+    }
+   ],
+   "idea": "Patients with chronic signs and a chest X-ray suggesting interstitial lung disease should have a high-resolution chest CT."
+  },
+  {
+   "id": "pf-sba-rash",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 71-year-old woman with idiopathic pulmonary fibrosis has had a red, burning rash on her face, forearms and the backs of her hands for a week. It began after a sunny day in the garden. She started a new medicine for her lungs two months ago and has also felt sick.",
+   "task": "Which medicine is the most likely cause?",
+   "options": [
+    {
+     "t": "Pirfenidone",
+     "role": "key",
+     "rows": [
+      35
+     ]
+    },
+    {
+     "t": "Nintedanib",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      35
+     ],
+     "why": "This antifibrotic also causes nausea, but diarrhoea, weight loss and liver toxicity are its other main effects, not photosensitivity."
+    },
+    {
+     "t": "Low-dose morphine",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      35
+     ],
+     "why": "Low-dose opioids are used for breathlessness in advanced disease; photosensitivity points to pirfenidone."
+    },
+    {
+     "t": "Azathioprine",
+     "role": "do not",
+     "rows": [
+      38,
+      35
+     ],
+     "why": "Its combination with corticosteroids and N-acetylcysteine is no longer recommended for this disease."
+    },
+    {
+     "t": "N-acetylcysteine",
+     "role": "do not",
+     "rows": [
+      38,
+      35
+     ],
+     "why": "Its combination with corticosteroids and azathioprine is no longer recommended for this disease."
+    }
+   ],
+   "idea": "Pirfenidone side effects include nausea, diarrhoea, rash, photosensitivity and liver toxicity."
+  },
+  {
+   "id": "pf-sba-choice",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 74-year-old man has newly diagnosed idiopathic pulmonary fibrosis and is about to start an antifibrotic. He has atrial fibrillation and takes apixaban, and had a gastrointestinal bleed last year. His liver function tests are normal and he has no skin problems.",
+   "task": "Which treatment is most suitable for his fibrosis?",
+   "options": [
+    {
+     "t": "Pirfenidone",
+     "role": "key",
+     "rows": [
+      37,
+      31
+     ]
+    },
+    {
+     "t": "Nintedanib",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      34
+     ],
+     "why": "This is an antifibrotic, but it is better avoided in patients with bleeding risk factors."
+    },
+    {
+     "t": "Azathioprine with prednisolone",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "Steroid, azathioprine and N-acetylcysteine combinations are no longer recommended."
+    },
+    {
+     "t": "N-acetylcysteine with prednisolone",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "Steroid, azathioprine and N-acetylcysteine combinations are no longer recommended."
+    },
+    {
+     "t": "Low-dose morphine",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      31
+     ],
+     "why": "Low-dose opioids relieve breathlessness in advanced disease; they do not slow scarring."
+    }
+   ],
+   "idea": "In idiopathic pulmonary fibrosis, it is better to avoid nintedanib in patients with bleeding risk factors."
+  },
+  {
+   "id": "pf-sba-early",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Lung function and CT",
+   "stem": "A 70-year-old woman has had a dry cough and mild breathlessness for five months. She has fine crackles at both lung bases. Her FVC is normal. High-resolution CT shows subpleural and basal reticulation with honeycombing. She asks how she can have lung scarring when her breathing test was normal.",
+   "task": "What best explains her FVC result?",
+   "options": [
+    {
+     "t": "Lung function can be normal in early disease",
+     "role": "key",
+     "rows": [
+      21,
+      20
+     ]
+    },
+    {
+     "t": "Honeycombing makes FVC falsely high",
+     "role": "do not",
+     "rows": [
+      25,
+      21
+     ],
+     "why": "Honeycombing is part of the CT pattern; no rise in FVC is described."
+    },
+    {
+     "t": "FVC typically stays normal as fibrosis progresses",
+     "role": "do not",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "A reduced FVC and DLCO is the typical finding."
+    },
+    {
+     "t": "The CT pattern suggests emphysema instead",
+     "role": "elsewhere",
+     "rows": [
+      53,
+      25
+     ],
+     "why": "Emphysema with fibrosis can preserve lung volumes, but her CT shows only a usual interstitial pneumonia pattern."
+    },
+    {
+     "t": "Clubbing has to appear before FVC falls",
+     "role": "do not",
+     "rows": [
+      15,
+      21
+     ],
+     "why": "Clubbing is a possible sign, not a step that lung function waits for."
+    }
+   ],
+   "idea": "In idiopathic pulmonary fibrosis, lung function may be normal at an early stage."
+  },
+  {
+   "id": "pf-sba-exac",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What can go wrong",
+   "stem": "A 76-year-old man with idiopathic pulmonary fibrosis has become much more breathless over the past week. He is afebrile. Oxygen saturation is 84% on air. There is no leg swelling and echocardiography shows no cardiac failure. The team suspects an acute exacerbation.",
+   "task": "Which other diagnosis must be excluded before this is called an acute exacerbation?",
+   "options": [
+    {
+     "t": "Pulmonary embolism",
+     "role": "key",
+     "rows": [
+      49
+     ]
+    },
+    {
+     "t": "Rheumatoid arthritis",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      49
+     ],
+     "why": "Connective tissue disease is looked for when fibrosis is first diagnosed, not to explain a sudden deterioration."
+    },
+    {
+     "t": "Gradual progression of fibrosis",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      48
+     ],
+     "why": "The disease worsens slowly; an exacerbation is an acute worsening, which his history already shows."
+    },
+    {
+     "t": "Asbestos exposure",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      49
+     ],
+     "why": "Long-term dust exposure has been linked to developing the disease, not to a week of worsening."
+    },
+    {
+     "t": "Combined emphysema",
+     "role": "elsewhere",
+     "rows": [
+      53,
+      49
+     ],
+     "why": "This affects lung function and CT in the long term; it is not one of the acute causes to exclude."
+    }
+   ],
+   "idea": "Before an acute exacerbation is diagnosed, cardiac failure, fluid overload and pulmonary embolism must be excluded."
+  },
+  {
+   "id": "pf-sba-cpfe",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Lung function and CT",
+   "stem": "A 68-year-old man with a 50 pack-year smoking history is very breathless on exertion and his oxygen saturation falls when he walks. Spirometry and lung volumes are close to normal, but his DLCO is 34% of predicted.",
+   "task": "Which CT finding would best explain this pattern?",
+   "options": [
+    {
+     "t": "Emphysema in the upper lobes with fibrosis in the lower lobes",
+     "role": "key",
+     "rows": [
+      53,
+      21
+     ]
+    },
+    {
+     "t": "Honeycombing and reticulation confined to the lung bases",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      20
+     ],
+     "why": "This is usual interstitial pneumonia alone, which typically reduces the FVC as well."
+    },
+    {
+     "t": "New bilateral ground-glass opacities over old fibrosis",
+     "role": "elsewhere",
+     "rows": [
+      48,
+      53
+     ],
+     "why": "This suggests an acute exacerbation, which presents with acute worsening."
+    },
+    {
+     "t": "Consolidation in both lungs on a background of fibrosis",
+     "role": "elsewhere",
+     "rows": [
+      48,
+      53
+     ],
+     "why": "This is also a feature of an acute exacerbation, not of preserved volumes with a low DLCO."
+    },
+    {
+     "t": "Reticulation and bronchiectasis with a small pleural effusion",
+     "role": "do not",
+     "rows": [
+      25,
+      53
+     ],
+     "why": "Reticulation and bronchiectasis fit fibrosis alone, which typically reduces the FVC."
+    }
+   ],
+   "idea": "Combined pulmonary fibrosis and emphysema shows a reduced DLCO with preserved lung volumes."
+  }
+ ]
+}

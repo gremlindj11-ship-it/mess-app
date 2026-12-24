@@ -1,0 +1,116 @@
+{
+ "topic": "Depression",
+ "writer": "claude",
+ "written": "2026-12-19",
+ "questions": [
+  {
+   "id": "dep-sba-sodium",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment steps up",
+   "stem": "An 82-year-old woman is confused and unsteady two weeks after starting sertraline for depression. She looks neither dehydrated nor fluid overloaded. Her sodium is 121 mmol/L; it was normal before treatment. Blood osmolality is low, and her urine is concentrated.",
+   "task": "What best explains her low sodium?",
+   "options": [
+    {
+     "t": "Increased antidiuretic hormone",
+     "role": "key",
+     "rows": [
+      20,
+      19,
+      21
+     ]
+    },
+    {
+     "t": "Serotonin excess in the nervous system",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      20
+     ],
+     "why": "This describes serotonin syndrome, which does not explain concentrated urine with a low sodium."
+    },
+    {
+     "t": "Blocked potassium channels in the heart",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      20
+     ],
+     "why": "This is how SSRIs can prolong the QT interval; it does not lower sodium."
+    },
+    {
+     "t": "Poor appetite caused by depression",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      19
+     ],
+     "why": "Depression can reduce appetite, but the timing soon after an SSRI and the concentrated urine fit SIADH."
+    },
+    {
+     "t": "Atrioventricular block from the drug",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      20
+     ],
+     "why": "This is a concern with tricyclics, and it affects heart rhythm, not sodium."
+    }
+   ],
+   "idea": "SSRIs can cause hyponatraemia, especially in the first weeks and in older people; serotonin may raise antidiuretic hormone and induce SIADH."
+  },
+  {
+   "id": "dep-sba-mirtazapine",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment steps up",
+   "stem": "A 57-year-old man with depression could not tolerate two SSRIs. He is obese and has raised cholesterol and triglycerides that he is working hard to lower. He sleeps heavily and already feels drowsy in the day.",
+   "task": "Which antidepressant is most likely to make these problems worse?",
+   "options": [
+    {
+     "t": "Mirtazapine",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "Citalopram",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      28
+     ],
+     "why": "Citalopram stands out among SSRIs for QT prolongation, not for weight gain, drowsiness and raised lipids."
+    },
+    {
+     "t": "Sertraline",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      28
+     ],
+     "why": "SSRIs cause less drowsiness, weight gain and lipid change than mirtazapine."
+    },
+    {
+     "t": "Paroxetine",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      28
+     ],
+     "why": "SSRIs cause less drowsiness, weight gain and lipid change than mirtazapine."
+    },
+    {
+     "t": "Venlafaxine",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "This SNRI causes less drowsiness, weight gain and lipid change than mirtazapine."
+    }
+   ],
+   "idea": "Mirtazapine causes more drowsiness, weight gain and raised cholesterol and triglycerides than SSRIs and SNRIs."
+  }
+ ]
+}

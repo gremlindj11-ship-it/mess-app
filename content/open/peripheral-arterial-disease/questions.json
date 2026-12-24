@@ -1,0 +1,62 @@
+{
+ "topic": "Peripheral arterial disease",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "pad-sba-claudication",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "What treatment can involve",
+   "stem": "A 63-year-old postman has had left calf pain on walking for 14 months. He stopped smoking a year ago and takes clopidogrel and atorvastatin. He completed a supervised exercise programme, but still has to stop every 80 metres and cannot do his round. He has no pain at rest and no skin changes.",
+   "task": "What now makes it reasonable to consider revascularisation?",
+   "options": [
+    {
+     "t": "Limiting symptoms despite full treatment",
+     "role": "key",
+     "rows": [
+      27,
+      25
+     ]
+    },
+    {
+     "t": "Presence of calf pain that settles with rest",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      27
+     ],
+     "why": "This is typical claudication. Exercise and medical treatment come before revascularisation is considered."
+    },
+    {
+     "t": "Raised risk of heart attack and stroke",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      24
+     ],
+     "why": "This risk is treated with medicines such as statins. It is not the reason to open the leg arteries."
+    },
+    {
+     "t": "Past smoking as a major risk factor",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      27
+     ],
+     "why": "Smoking is a risk factor for the disease. It does not decide when to intervene."
+    },
+    {
+     "t": "Likely progression to loss of the limb",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "Threat to the limb is shown by rest pain or tissue loss, and he has neither."
+    }
+   ],
+   "idea": "Revascularisation may be considered for claudication that limits life and has not improved with medical and exercise treatment."
+  }
+ ]
+}

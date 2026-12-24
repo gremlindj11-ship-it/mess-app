@@ -1,0 +1,62 @@
+{
+ "topic": "Pericarditis",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "peri-sba-tamponade",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What can recur or complicate the illness",
+   "stem": "A 61-year-old woman with lung cancer and five days of pericarditic chest pain collapses. Her pulse is 128 beats per minute and blood pressure 76/58 mmHg, falling further on inspiration. Her neck veins are distended and her lungs are clear. Bedside echocardiography shows a large pericardial effusion with right ventricular collapse.",
+   "task": "What is the most appropriate immediate treatment?",
+   "options": [
+    {
+     "t": "Pericardiocentesis",
+     "role": "key",
+     "rows": [
+      39,
+      38
+     ]
+    },
+    {
+     "t": "Pericardiectomy",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      39
+     ],
+     "why": "This treats constrictive pericarditis. Her shock is caused by fluid that can be drained now."
+    },
+    {
+     "t": "Intravenous corticosteroids",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      39
+     ],
+     "why": "These are second-line treatment for the inflammation. They do not relieve the pressure of the effusion."
+    },
+    {
+     "t": "High-dose ibuprofen",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      39
+     ],
+     "why": "This is part of first-line treatment for uncomplicated pericarditis. It does not relieve tamponade."
+    },
+    {
+     "t": "Cardiac MRI",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      39
+     ],
+     "why": "This is a second-line imaging test. The diagnosis is already clear and she is in shock."
+    }
+   ],
+   "idea": "Pericardiocentesis improves cardiac output and lowers right atrial pressure in acute tamponade."
+  }
+ ]
+}

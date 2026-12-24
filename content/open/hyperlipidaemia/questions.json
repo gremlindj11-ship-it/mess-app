@@ -1,0 +1,61 @@
+{
+ "topic": "Hyperlipidaemia",
+ "writer": "gpt",
+ "written": "2026-12-07",
+ "questions": [
+  {
+   "id": "hl-sba-second-line",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How other medicines work",
+   "stem": "A 58-year-old man with type 2 diabetes and no history of cardiovascular disease has taken atorvastatin for a year for primary prevention. He takes it every day without side effects and has made the diet and exercise changes advised. His LDL cholesterol is still above the level his GP is aiming for.",
+   "task": "Which medicine should be added next?",
+   "options": [
+    {
+     "t": "Ezetimibe",
+     "role": "key",
+     "rows": [
+      76,
+      67
+     ]
+    },
+    {
+     "t": "Evolocumab",
+     "role": "elsewhere",
+     "rows": [
+      76,
+      73
+     ],
+     "why": "PCSK9 inhibitors come next when a statin plus ezetimibe is not enough; cost limits their wider use."
+    },
+    {
+     "t": "Inclisiran",
+     "role": "elsewhere",
+     "rows": [
+      66,
+      74
+     ],
+     "why": "Inclisiran is an injection used if statins do not work or cannot be taken; ezetimibe with the statin comes first."
+    },
+    {
+     "t": "Bempedoic acid",
+     "role": "elsewhere",
+     "rows": [
+      66,
+      70
+     ],
+     "why": "Bempedoic acid is used, sometimes with ezetimibe, if statins do not work or cannot be taken."
+    },
+    {
+     "t": "An apoC-III inhibitor",
+     "role": "elsewhere",
+     "rows": [
+      77
+     ],
+     "why": "ApoC-III drugs are a new class aimed at lowering triglycerides in hypertriglyceridaemia."
+    }
+   ],
+   "idea": "Ezetimibe is the second-line treatment in combination with a statin; PCSK9 inhibitors come next if statin plus ezetimibe is not enough or risk is high."
+  }
+ ]
+}

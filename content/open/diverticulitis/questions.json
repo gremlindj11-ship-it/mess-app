@@ -1,0 +1,60 @@
+{
+ "topic": "Diverticulitis",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "div-sba-bleed",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Three names, three stages",
+   "stem": "A 76-year-old man suddenly passes a large amount of maroon blood from the rectum, three times in two hours. He has no abdominal pain, fever or change in bowel habit. He takes aspirin. His abdomen is soft and not tender. A colonoscopy eight months ago showed many colonic diverticula, no polyps and no inflammation.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Diverticular bleeding",
+     "role": "key",
+     "rows": [
+      19,
+      18
+     ]
+    },
+    {
+     "t": "Acute diverticulitis",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      18
+     ],
+     "why": "This typically causes left lower abdominal pain, often with low-grade fever; painless bleeding points away from it."
+    },
+    {
+     "t": "Perforated diverticulum",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Perforation is a complication of diverticulitis that can cause peritonitis; his abdomen is soft and not tender."
+    },
+    {
+     "t": "Diverticular abscess",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      16
+     ],
+     "why": "An abscess is a complication of diverticulitis, and he has no pain or fever."
+    },
+    {
+     "t": "Diverticulosis without symptoms",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Diverticulosis means diverticula that cause no symptoms, and he is bleeding heavily."
+    }
+   ],
+   "idea": "Painless, large-volume rectal bleeding in someone with diverticula suggests diverticular bleeding rather than diverticulitis."
+  }
+ ]
+}

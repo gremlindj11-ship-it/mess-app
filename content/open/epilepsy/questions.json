@@ -1,0 +1,60 @@
+{
+ "topic": "Epilepsy",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "ep-sba-valproate",
+   "kind": "safety",
+   "story_step": "Pregnancy and valproate",
+   "stem": "A 17-year-old girl has newly diagnosed epilepsy. Her specialist is considering valproate. She is not pregnant and is not planning a pregnancy.",
+   "task": "What must happen before valproate can be prescribed for her?",
+   "options": [
+    {
+     "t": "The Pregnancy Prevention Programme conditions are followed",
+     "role": "key",
+     "rows": [
+      24
+     ]
+    },
+    {
+     "t": "Genetic testing shows the cause of her epilepsy",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      24
+     ],
+     "why": "Genetic tests can be part of seizure investigation, but valproate needs the Pregnancy Prevention Programme conditions to be followed."
+    },
+    {
+     "t": "An MRI scan of her brain is reported as normal",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      24
+     ],
+     "why": "Brain imaging can be part of seizure investigation, but it is not the condition for prescribing valproate."
+    },
+    {
+     "t": "A trial of a specialist ketogenic diet has failed",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      24
+     ],
+     "why": "A ketogenic diet is rarely needed; the condition for valproate is the Pregnancy Prevention Programme."
+    },
+    {
+     "t": "Vagus nerve stimulation has been tried first",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      24
+     ],
+     "why": "Vagus nerve stimulation is rarely needed; the condition for valproate is the Pregnancy Prevention Programme."
+    }
+   ],
+   "idea": "Women or girls able to have children must not be prescribed valproate unless the Pregnancy Prevention Programme conditions are followed."
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+  "topic": "Propranolol",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers beta-1 and beta-2 block, the heart and non-heart uses, asthma, low blood sugar, heart block, pregnancy, overdose and stopping.",
+  "not_covered": "The gaps list how an overdose is treated, the heart rate at which a dose is withheld, and which medicine comes first for migraine.",
+  "idea": "Propranolol blocks beta receptors in the heart and elsewhere, so it helps the heart, anxiety and migraine but can narrow the airways in asthma.",
+  "idea_rows": [
+    2,
+    5,
+    11
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Propranolol is a non-selective beta blocker.",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It binds to both main types of beta receptor."
+        },
+        {
+          "row": 25,
+          "short": "Cardioselective beta blockers favour one type, but this depends on the dose."
+        },
+        {
+          "row": 3,
+          "short": "It slows the heart rate and makes it easier for the heart to pump blood."
+        },
+        {
+          "row": 12,
+          "short": "It does not affect only the heart; it can also affect the lungs."
+        }
+      ]
+    },
+    {
+      "h": "When it is used",
+      "bridge": "Propranolol has uses in and beyond the heart.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "It treats high blood pressure and arrhythmias, and helps prevent angina, heart attacks and strokes."
+        },
+        {
+          "row": 5,
+          "short": "It also helps some symptoms of anxiety and prevents migraine."
+        },
+        {
+          "row": 8,
+          "short": "It blocks the effects of adrenaline and noradrenaline, which cause a fast heartbeat, sweating and shaking."
+        },
+        {
+          "row": 6,
+          "short": "In thyrotoxicosis it can reduce symptoms, usually together with thyroid treatment."
+        },
+        {
+          "row": 7,
+          "short": "In cirrhosis, non-selective beta blockers reduce portal hypertension."
+        }
+      ]
+    },
+    {
+      "h": "Side effects",
+      "bridge": "Most common side effects are mild.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "They include tiredness, dizziness, cold fingers or toes, nausea and nightmares."
+        },
+        {
+          "row": 10,
+          "short": "Beta blockers slow conduction through the atrioventricular node and can cause serious bradyarrhythmia in people with a conduction defect."
+        }
+      ]
+    },
+    {
+      "h": "Cautions",
+      "bridge": "Asthma is a key reason to avoid propranolol.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Patients with asthma should avoid non-cardioselective beta blockers, because of the risk of fatal bronchospasm."
+        },
+        {
+          "row": 13,
+          "short": "A doctor should know about low blood pressure, a slow heart rate, worsening heart failure, diabetes or severe circulation problems."
+        },
+        {
+          "row": 14,
+          "short": "In phaeochromocytoma, a beta blocker should be given only after an alpha blocker."
+        },
+        {
+          "row": 15,
+          "short": "It can be taken in pregnancy, with extra growth scans."
+        }
+      ]
+    },
+    {
+      "h": "Interactions",
+      "bridge": "Diabetes medicines and heart medicines need care.",
+      "pts": [
+        {
+          "row": 17,
+          "short": "It may hide the warning signs of low blood sugar in people taking insulin."
+        },
+        {
+          "row": 18,
+          "short": "Caution is needed with other blood pressure medicines, amiodarone, digoxin and flecainide."
+        }
+      ]
+    },
+    {
+      "h": "Monitoring, stopping and overdose",
+      "bridge": "Stopping needs a plan.",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Regular blood pressure checks are needed during long-term use for migraine or anxiety."
+        },
+        {
+          "row": 21,
+          "short": "Sudden stopping may worsen the original problem and cause an irregular heart rate, sweating and shaking."
+        },
+        {
+          "row": 24,
+          "short": "An overdose can slow the heart, lower blood pressure and cause seizures."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Propranolol",
+          "url": "https://www.nhs.uk/medicines/propranolol/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Propranolol is non-selective, so patients with asthma should avoid it.",
+    "It may hide the warning signs of low blood sugar.",
+    "It is reduced gradually, not stopped suddenly."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How an overdose is treated"
+    },
+    {
+      "t": "The heart rate at which a dose is withheld"
+    },
+    {
+      "t": "Which medicine comes first for migraine"
+    }
+  ]
+}

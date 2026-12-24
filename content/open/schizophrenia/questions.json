@@ -1,0 +1,440 @@
+{
+ "topic": "Schizophrenia",
+ "writer": "claude",
+ "written": "2026-12-12",
+ "questions": [
+  {
+   "id": "scz-early",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Getting a diagnosis",
+   "stem": "A 19-year-old's family say he has been hearing voices nobody else hears and has stopped washing or seeing friends.",
+   "task": "What is the best advice?",
+   "options": [
+    {
+     "t": "See a GP as soon as possible",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Wait a few months to see if it passes",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "Anyone with symptoms of schizophrenia should see a GP as soon as possible, because the earlier it is treated, the better."
+    },
+    {
+     "t": "Ask for a single blood test to confirm it",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "There is no single test; it is usually diagnosed after assessment by a mental health professional."
+    }
+   ],
+   "idea": "Anyone with symptoms of schizophrenia should see a GP as soon as possible, because the earlier it is treated, the better."
+  },
+  {
+   "id": "scz-myth",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Two kinds of symptom",
+   "stem": "A relative of a woman with newly diagnosed schizophrenia asks what the condition means.",
+   "task": "Which statement is accurate?",
+   "options": [
+    {
+     "t": "It is a type of psychosis, not a split personality",
+     "role": "key",
+     "rows": [
+      3,
+      6
+     ]
+    },
+    {
+     "t": "It means she has two separate personalities",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "People with schizophrenia do not have a split personality."
+    },
+    {
+     "t": "It usually makes people violent towards others",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Schizophrenia does not usually make someone violent."
+    }
+   ],
+   "idea": "Schizophrenia is often described as a type of psychosis; people with it do not have a split personality, and it does not usually make someone violent."
+  },
+  {
+   "id": "scz-treatment",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment and recovery",
+   "stem": "A man with schizophrenia asks what treatment usually involves.",
+   "task": "Which answer is most accurate?",
+   "options": [
+    {
+     "t": "Antipsychotic medicines and CBT, tailored to him",
+     "role": "key",
+     "rows": [
+      10
+     ]
+    },
+    {
+     "t": "Surgery once medicines have been tried",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "Schizophrenia is usually treated with a combination of medicine and therapy, in most cases antipsychotics and CBT."
+    },
+    {
+     "t": "Rest alone, as it clears up without help",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "It is usually treated with medicine and therapy; support and treatment reduce its impact on daily life."
+    }
+   ],
+   "idea": "Schizophrenia is usually treated with medicine and therapy tailored to the person, in most cases antipsychotic medicines and CBT."
+  },
+  {
+   "id": "scz-sba-nms",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment and recovery",
+   "stem": "A 28-year-old man was started on haloperidol for schizophrenia five days ago. He is now drowsy and sweating, and all his limbs are stiff. His temperature is 38.6°C, pulse 124, and blood pressure swings between 170/105 and 110/60 mmHg. His creatine kinase is very high.",
+   "task": "What is the most appropriate immediate management?",
+   "options": [
+    {
+     "t": "Stop haloperidol and give supportive care",
+     "role": "key",
+     "rows": [
+      33,
+      34,
+      31
+     ]
+    },
+    {
+     "t": "Repeat his temperature before changing treatment",
+     "role": "do not",
+     "rows": [
+      33,
+      32
+     ],
+     "why": "Stopping the dopamine antagonist should not be delayed while waiting for fever to confirm the syndrome."
+    },
+    {
+     "t": "Switch haloperidol to olanzapine today",
+     "role": "do not",
+     "rows": [
+      36,
+      31
+     ],
+     "why": "Another dopamine antagonist should be avoided while neuroleptic malignant syndrome is suspected."
+    },
+    {
+     "t": "Add dantrolene and continue haloperidol",
+     "role": "do not",
+     "rows": [
+      35,
+      33
+     ],
+     "why": "Dantrolene may be used selectively, but withdrawing the dopamine antagonist is the key step."
+    },
+    {
+     "t": "Raise the haloperidol dose for agitation",
+     "role": "do not",
+     "rows": [
+      31,
+      33
+     ],
+     "why": "Dopamine antagonism is causing this potentially fatal reaction, so more haloperidol would be dangerous."
+    }
+   ],
+   "idea": "In suspected neuroleptic malignant syndrome, stop the dopamine antagonist straight away and give aggressive supportive care."
+  },
+  {
+   "id": "scz-sba-resistant",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment and recovery",
+   "stem": "A 33-year-old woman with schizophrenia still hears distressing voices and cannot work. She has taken risperidone and then olanzapine, each at a full dose for three months. Blood levels showed she was taking them. She has had CBT and does not use drugs or alcohol.",
+   "task": "Which medicine should be offered next?",
+   "options": [
+    {
+     "t": "Clozapine",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Aripiprazole",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      18
+     ],
+     "why": "This suits people at metabolic risk, but clozapine is the gold standard once two antipsychotics have failed."
+    },
+    {
+     "t": "Haloperidol",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      18
+     ],
+     "why": "This can reduce positive symptoms, but clozapine is the gold standard for treatment-resistant schizophrenia."
+    },
+    {
+     "t": "Paliperidone",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      18
+     ],
+     "why": "This strongly raises prolactin, and clozapine is the gold standard for treatment-resistant schizophrenia."
+    },
+    {
+     "t": "Quetiapine",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      18
+     ],
+     "why": "This is an option when raised prolactin is the problem; here the problem is treatment resistance."
+    }
+   ],
+   "idea": "Clozapine is the gold standard for treatment-resistant schizophrenia, when at least two different antipsychotics have failed."
+  },
+  {
+   "id": "scz-sba-sorethroat",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment and recovery",
+   "stem": "A 36-year-old man started clozapine for schizophrenia five weeks ago. He has had a sore throat, mouth ulcers and a temperature of 38.7°C since yesterday. He has no chest pain, breathlessness or stiffness. His pulse is 96 and his bowels are working normally.",
+   "task": "Which test is most urgent?",
+   "options": [
+    {
+     "t": "Full blood count",
+     "role": "key",
+     "rows": [
+      21,
+      20
+     ]
+    },
+    {
+     "t": "Clozapine plasma level",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "Agranulocytosis can appear even at very low clozapine levels, so a level would not rule it out."
+    },
+    {
+     "t": "Creatine kinase",
+     "role": "elsewhere",
+     "rows": [
+      31,
+      21
+     ],
+     "why": "This is raised in neuroleptic malignant syndrome, but he has no rigidity or confusion."
+    },
+    {
+     "t": "Fasting glucose",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      21
+     ],
+     "why": "Clozapine can raise glucose, but that does not explain fever with mouth ulcers."
+    },
+    {
+     "t": "Serum prolactin",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      21
+     ],
+     "why": "Antipsychotics can raise prolactin, but that does not explain fever with mouth ulcers."
+    }
+   ],
+   "idea": "Agranulocytosis can appear in the first few days or weeks of clozapine, so fever and a sore throat need an urgent blood count."
+  },
+  {
+   "id": "scz-sba-prolactin",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Treatment and recovery",
+   "stem": "A 29-year-old woman with schizophrenia has been well on risperidone for eight months. Her periods have stopped, she has a milky discharge from both nipples and her libido is low. Her pregnancy test is negative. Her thyroid function is normal, but her prolactin is high.",
+   "task": "Blockade of which receptor best explains these symptoms?",
+   "options": [
+    {
+     "t": "Dopamine",
+     "role": "key",
+     "rows": [
+      25,
+      27
+     ]
+    },
+    {
+     "t": "Serotonin",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "With antipsychotics such as clozapine, blocking this is linked to increased appetite and weight gain."
+    },
+    {
+     "t": "Histamine H1",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "With antipsychotics such as clozapine, blocking this is linked to increased appetite and weight gain."
+    },
+    {
+     "t": "Muscarinic M1",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      25
+     ],
+     "why": "With clozapine, binding to this receptor is mainly associated with constipation."
+    },
+    {
+     "t": "Alpha-1 adrenergic",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "With clozapine, blocking this is linked to low blood pressure on standing, sedation and dizziness."
+    }
+   ],
+   "idea": "Dopamine blockade can lead to hyperprolactinaemia, which disrupts the hormones that regulate libido and reproductive function."
+  },
+  {
+   "id": "scz-sba-choice",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Treatment and recovery",
+   "stem": "A 24-year-old woman has a first episode of schizophrenia and has never taken an antipsychotic. Her BMI is 34 and she has prediabetes. She hopes to have a baby in the next few years and is worried about her periods being affected. She does not want a medicine that causes stiffness.",
+   "task": "Which antipsychotic best fits her needs?",
+   "options": [
+    {
+     "t": "Aripiprazole",
+     "role": "key",
+     "rows": [
+      30,
+      28
+     ]
+    },
+    {
+     "t": "Olanzapine",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "This has one of the greatest metabolic burdens, which matters with obesity and prediabetes."
+    },
+    {
+     "t": "Clozapine",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      29
+     ],
+     "why": "This is for treatment-resistant illness and has one of the greatest metabolic burdens."
+    },
+    {
+     "t": "Risperidone",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      26
+     ],
+     "why": "This is strongly associated with raised prolactin, which can disturb periods and fertility."
+    },
+    {
+     "t": "Haloperidol",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "First-generation antipsychotics frequently cause extrapyramidal side effects, such as stiffness."
+    }
+   ],
+   "idea": "Partial dopamine agonists such as aripiprazole have a lower metabolic risk, and aripiprazole raises prolactin less than risperidone."
+  },
+  {
+   "id": "scz-sba-ileus",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment and recovery",
+   "stem": "A 47-year-old man has taken clozapine for schizophrenia for two years. His bowels have not opened for seven days. Since this morning he has had abdominal pain and has vomited three times. His abdomen is distended and tympanic, and bowel sounds are absent.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Send him to hospital as an emergency",
+     "role": "key",
+     "rows": [
+      23,
+      20
+     ]
+    },
+    {
+     "t": "Start a laxative and review in a week",
+     "role": "do not",
+     "rows": [
+      20,
+      23
+     ],
+     "why": "Constipation on clozapine can be life-threatening, and these signs suggest paralytic ileus already."
+    },
+    {
+     "t": "Treat the pain as a likely delusion",
+     "role": "do not",
+     "rows": [
+      4,
+      23
+     ],
+     "why": "Delusions occur in schizophrenia, but he has physical signs of paralytic ileus."
+    },
+    {
+     "t": "Check his white cell count at the clinic",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      23
+     ],
+     "why": "This matters for fever or infection on clozapine; these signs point to paralytic ileus."
+    },
+    {
+     "t": "Switch him to olanzapine and review",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      23
+     ],
+     "why": "Switching can help when a medicine raises prolactin; it does not treat a bowel emergency."
+    }
+   ],
+   "idea": "Clozapine can cause severe constipation and paralytic ileus, which can be life-threatening."
+  }
+ ]
+}

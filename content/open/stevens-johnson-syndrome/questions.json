@@ -1,0 +1,324 @@
+{
+ "topic": "Stevens-Johnson syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "sjs-sba-stop",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Hospital treatment",
+   "stem": "A 42-year-old woman has had two days of fever and sore throat, then a painful rash on her chest that has spread to her face and arms. She started carbamazepine for epilepsy two weeks ago. There are dusky target-like lesions, flaccid blisters and sores inside her mouth. She is being admitted to hospital.",
+   "task": "What is the most important first step in treating the cause?",
+   "options": [
+    {
+     "t": "Stop carbamazepine at once",
+     "role": "key",
+     "rows": [
+      32,
+      31
+     ]
+    },
+    {
+     "t": "Reduce carbamazepine gradually",
+     "role": "do not",
+     "rows": [
+      32
+     ],
+     "why": "When a severe skin reaction is suspected, carbamazepine should be withdrawn at once and an alternative considered."
+    },
+    {
+     "t": "Start ciclosporin straight away",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      40
+     ],
+     "why": "Stopping the culprit drug and supportive care come before systemic treatment, for which there is no established standard."
+    },
+    {
+     "t": "Start preventive antibiotics",
+     "role": "do not",
+     "rows": [
+      37
+     ],
+     "why": "Prophylactic antibiotics do not improve outcomes in this condition."
+    },
+    {
+     "t": "Remove the loose epidermis",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "This has been considered unnecessary in recent years, because detached epidermis acts as a natural dressing."
+    }
+   ],
+   "idea": "Identifying and stopping the causative drug is the most important part of care in Stevens-Johnson syndrome."
+  },
+  {
+   "id": "sjs-sba-culprit",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What sets it off",
+   "stem": "A 61-year-old man has a fever, mouth ulcers and a blistering, peeling rash on his trunk. Stevens-Johnson syndrome is suspected. Three weeks ago, after a stay in hospital, he started five new medicines for gout, high blood pressure, type 2 diabetes, high cholesterol and angina.",
+   "task": "Which medicine is the most likely cause?",
+   "options": [
+    {
+     "t": "Allopurinol",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Amlodipine",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "Not one of the medicines commonly linked to this reaction; allopurinol is."
+    },
+    {
+     "t": "Metformin",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "Not one of the medicines commonly linked to this reaction; allopurinol is."
+    },
+    {
+     "t": "Atorvastatin",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "Not one of the medicines commonly linked to this reaction; allopurinol is."
+    },
+    {
+     "t": "Bisoprolol",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "Not one of the medicines commonly linked to this reaction; allopurinol is."
+    }
+   ],
+   "idea": "Medicines commonly linked to Stevens-Johnson syndrome include allopurinol, carbamazepine, lamotrigine, phenytoin and sulfa antibiotics."
+  },
+  {
+   "id": "sjs-sba-area",
+   "kind": "threshold",
+   "answer_first": true,
+   "story_step": "Working it out",
+   "stem": "A 50-year-old man with suspected toxic epidermal necrolysis has large areas of bare skin on his back. Over his chest the epidermis slides off with gentle sideways pressure. His thighs are red, but the skin there is firm and shows no sign of lifting. The team is estimating the body surface area involved.",
+   "task": "Which areas should be counted?",
+   "options": [
+    {
+     "t": "His back and chest",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "His back only",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Skin that is detachable counts as well as skin that is already detached, so his chest should be included."
+    },
+    {
+     "t": "His chest only",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Skin that is already detached counts too, so his back should be included."
+    },
+    {
+     "t": "His back and thighs",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Red skin without evidence of detachment is not counted, and his chest is left out."
+    },
+    {
+     "t": "His back, chest and thighs",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Red skin without evidence of detachment or impending detachment is not counted."
+    }
+   ],
+   "idea": "Body surface area counts skin that is detachable or already detached, not red areas without evidence of detachment."
+  },
+  {
+   "id": "sjs-sba-eye",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "After-effects",
+   "stem": "A 29-year-old woman with Stevens-Johnson syndrome is being cared for in a burn unit. The causative medicine has been stopped and she is having fluids, wound care and pain relief. This morning both eyes are red, gritty and painful in bright light.",
+   "task": "Which additional step is the most appropriate now?",
+   "options": [
+    {
+     "t": "Early ophthalmology review",
+     "role": "key",
+     "rows": [
+      39,
+      42
+     ]
+    },
+    {
+     "t": "Preventive antibiotic infusion",
+     "role": "do not",
+     "rows": [
+      37
+     ],
+     "why": "Prophylactic antibiotics do not improve outcomes; wound care and sterile handling help prevent infection."
+    },
+    {
+     "t": "Nursing in a cooler room",
+     "role": "do not",
+     "rows": [
+      36
+     ],
+     "why": "The environment should be kept warm, because the skin loses its thermoregulatory function."
+    },
+    {
+     "t": "Removal of dead epidermis",
+     "role": "do not",
+     "rows": [
+      38
+     ],
+     "why": "This has been considered unnecessary in recent years, because detached epidermis acts as a natural dressing."
+    },
+    {
+     "t": "Restriction of her fluids",
+     "role": "do not",
+     "rows": [
+      35
+     ],
+     "why": "Fluid is lost through the wounds, so fluid management is important."
+    }
+   ],
+   "idea": "In Stevens-Johnson syndrome, early consultation with an ophthalmologist is essential to prevent long-term eye problems."
+  },
+  {
+   "id": "sjs-sba-mechanism",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why the skin peels",
+   "stem": "A 35-year-old man develops widespread blistering and peeling skin after starting lamotrigine. Skin histology shows widespread death of keratinocytes, with the epidermis separating from the dermis. A diagnosis of toxic epidermal necrolysis is made.",
+   "task": "What is the most likely cause of the cell death?",
+   "options": [
+    {
+     "t": "Cytotoxic T cells reacting to the drug",
+     "role": "key",
+     "rows": [
+      14,
+      13
+     ]
+    },
+    {
+     "t": "Bacterial sepsis spreading to the skin",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      14
+     ],
+     "why": "Sepsis is a frequently reported complication, not the cause of the peeling."
+    },
+    {
+     "t": "Insensible fluid loss through the skin",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      14
+     ],
+     "why": "Fluid loss follows from the wounds; it does not cause the cells to die."
+    },
+    {
+     "t": "Loss of the skin's temperature control",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      14
+     ],
+     "why": "This is a result of the skin damage, and is why the room is kept warm."
+    },
+    {
+     "t": "Splitting just below the stratum corneum",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      16
+     ],
+     "why": "A subcorneal split is found in staphylococcal scalded skin syndrome; here the epidermis separates from the dermis."
+    }
+   ],
+   "idea": "Death of keratinocytes is believed to be caused by cytotoxic T cells and natural killer cells, through an interaction with HLA and drug antigens."
+  },
+  {
+   "id": "sjs-sba-rechallenge",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "After-effects",
+   "stem": "A 38-year-old woman has recovered from Stevens-Johnson syndrome caused by phenytoin. Her skin has healed. Her seizures were well controlled on phenytoin, and she asks when she can take it again.",
+   "task": "What is the most appropriate advice about phenytoin?",
+   "options": [
+    {
+     "t": "Avoid it for the rest of her life",
+     "role": "key",
+     "rows": [
+      45,
+      10
+     ]
+    },
+    {
+     "t": "Restart it at a low dose in hospital",
+     "role": "do not",
+     "rows": [
+      45,
+      10
+     ],
+     "why": "Taking the same medicine again makes another episode more likely, so it needs to be avoided for life."
+    },
+    {
+     "t": "Restart it several months after recovery",
+     "role": "do not",
+     "rows": [
+      44,
+      45
+     ],
+     "why": "Full recovery may take several weeks or months, but the need to avoid the medicine is lifelong."
+    },
+    {
+     "t": "Restart it together with a steroid",
+     "role": "do not",
+     "rows": [
+      40,
+      45
+     ],
+     "why": "No drug treatment is an established standard for this condition, and the medicine needs to be avoided for life."
+    },
+    {
+     "t": "Switch to carbamazepine instead",
+     "role": "do not",
+     "rows": [
+      45,
+      7
+     ],
+     "why": "Possibly similar medicines should be avoided too, and carbamazepine is itself commonly linked to this reaction."
+    }
+   ],
+   "idea": "After Stevens-Johnson syndrome caused by a medicine, people need to avoid that medicine, and possibly similar ones, for the rest of their life."
+  }
+ ]
+}

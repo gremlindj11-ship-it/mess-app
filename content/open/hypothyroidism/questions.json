@@ -1,0 +1,59 @@
+{
+ "topic": "Hypothyroidism",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "hypo-sba-pregnant",
+   "kind": "next step",
+   "story_step": "Pregnancy and complications",
+   "stem": "A 30-year-old woman takes levothyroxine for hypothyroidism. Her TSH has been normal for two years. She has just found out she is pregnant.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Tell her GP for tests, as her dose will likely change",
+     "role": "key",
+     "rows": [
+      14
+     ]
+    },
+    {
+     "t": "Stop levothyroxine for the pregnancy",
+     "role": "do not",
+     "rows": [
+      14,
+      7
+     ],
+     "why": "Untreated hypothyroidism raises risks in pregnancy; her dose will likely change, not stop."
+    },
+    {
+     "t": "Keep the same dose and test after the birth",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Further tests are needed during pregnancy, and the dose will likely change."
+    },
+    {
+     "t": "Start a calcium carbonate supplement",
+     "role": "do not",
+     "rows": [
+      17,
+      14
+     ],
+     "why": "Calcium carbonate can lower levothyroxine absorption."
+    },
+    {
+     "t": "Refer for emergency hospital treatment",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Emergency treatment is for myxoedema coma; she needs GP tests and a dose review."
+    }
+   ],
+   "idea": "People with hypothyroidism who are pregnant should tell their GP; further tests are needed and the levothyroxine dose will likely change."
+  }
+ ]
+}

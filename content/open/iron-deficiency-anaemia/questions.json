@@ -1,0 +1,59 @@
+{
+ "topic": "Iron deficiency anaemia",
+ "writer": "claude",
+ "written": "2026-12-18",
+ "questions": [
+  {
+   "id": "ida-sba-pregnancy",
+   "kind": "tell apart",
+   "story_step": "Where has the iron gone?",
+   "stem": "A 28-year-old woman who is 24 weeks pregnant feels tired and breathless. Her blood tests show iron deficiency anaemia. She takes no regular medicines and has no bowel symptoms.",
+   "task": "What is the most likely cause of her anaemia?",
+   "options": [
+    {
+     "t": "Not enough iron in her diet",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Heavy periods",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Heavy periods are a common cause, but she is pregnant; anaemia in pregnancy most often results from insufficient dietary iron."
+    },
+    {
+     "t": "Bleeding from a gastric ulcer",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "Ulcers can cause iron deficiency through blood loss, but she has no symptoms, and in pregnancy diet is the commonest cause."
+    },
+    {
+     "t": "Bleeding caused by NSAIDs",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "She takes no medicines; in pregnancy the anaemia most often results from insufficient dietary iron."
+    },
+    {
+     "t": "Bleeding from bowel cancer",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "Bowel cancer is a less common cause, and in pregnancy diet is the most likely cause."
+    }
+   ],
+   "idea": "In pregnancy, iron deficiency anaemia most often results from insufficient dietary iron."
+  }
+ ]
+}
