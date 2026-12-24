@@ -1,0 +1,221 @@
+{
+ "topic": "Donepezil",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "dpz-sba-syncope",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "An 81-year-old woman with Alzheimer's disease started donepezil six weeks ago. She has fainted twice this week. She also takes atenolol for angina. Her pulse is 38 beats per minute and regular.",
+   "task": "What is the most likely contributor to her collapses?",
+   "options": [
+    {
+     "t": "Donepezil slowing the heart",
+     "role": "key",
+     "rows": [
+      11,
+      15,
+      12
+     ]
+    },
+    {
+     "t": "Progression of Alzheimer's disease",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      11
+     ],
+     "why": "A fall in acetylcholine in the brain does not explain a pulse this slow."
+    },
+    {
+     "t": "Neuroleptic malignant syndrome",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This causes fever and stiff muscles."
+    },
+    {
+     "t": "Blockade of glutamate by donepezil",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      2
+     ],
+     "why": "Memantine blocks the effects of glutamate; donepezil blocks acetylcholinesterase."
+    },
+    {
+     "t": "Seizures caused by atenolol",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      15
+     ],
+     "why": "Seizures are a possible effect of donepezil, and would not explain a persistent slow pulse."
+    }
+   ],
+   "idea": "Acetylcholinesterase inhibitors can cause bradycardia and fainting, and beta blockers may not mix well with them."
+  },
+  {
+   "id": "dpz-sba-alt",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When it is used",
+   "stem": "A 77-year-old man has moderate Alzheimer's disease. He tried donepezil and then rivastigmine, but stopped both because of persistent vomiting. His family ask whether another medicine might help his symptoms.",
+   "task": "Which medicine is most appropriate?",
+   "options": [
+    {
+     "t": "Memantine",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "Galantamine",
+     "role": "do not",
+     "rows": [
+      22,
+      10,
+      9
+     ],
+     "why": "This is another acetylcholinesterase inhibitor, and he has not tolerated the class."
+    },
+    {
+     "t": "Donepezil again, with ibuprofen",
+     "role": "do not",
+     "rows": [
+      16,
+      9
+     ],
+     "why": "He did not tolerate donepezil, and NSAIDs may not mix well with it."
+    },
+    {
+     "t": "Tolterodine",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "This is a bladder medicine that does not mix well with donepezil and does not treat dementia."
+    },
+    {
+     "t": "Amitriptyline",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "This does not treat Alzheimer's disease and may not mix well with donepezil."
+    }
+   ],
+   "idea": "Memantine is suitable for people who cannot take or tolerate acetylcholinesterase inhibitors."
+  },
+  {
+   "id": "dpz-sba-expect",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 72-year-old woman has just been diagnosed with mild Alzheimer's disease and is offered donepezil. Her daughter asks what the tablets are expected to do.",
+   "task": "Which statement is most accurate?",
+   "options": [
+    {
+     "t": "It may ease her symptoms but will not cure the disease",
+     "role": "key",
+     "rows": [
+      7,
+      8
+     ]
+    },
+    {
+     "t": "It will stop further loss of brain cells",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "It does not affect the cause of the disease."
+    },
+    {
+     "t": "It works by blocking glutamate in the brain",
+     "role": "do not",
+     "rows": [
+      22,
+      2
+     ],
+     "why": "This describes memantine."
+    },
+    {
+     "t": "It helps only in severe disease",
+     "role": "do not",
+     "rows": [
+      4
+     ],
+     "why": "It is used for mild to moderate disease, and also for more severe disease."
+    },
+    {
+     "t": "It lowers acetylcholine to calm the brain",
+     "role": "do not",
+     "rows": [
+      2
+     ],
+     "why": "It stops acetylcholine being broken down, so the level rises."
+    }
+   ],
+   "idea": "Donepezil does not cure Alzheimer's disease, but can help with the symptoms."
+  },
+  {
+   "id": "dpz-sba-ulcer",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who needs care",
+   "stem": "A 79-year-old man takes donepezil for Alzheimer's disease, with clear benefit. He had a stomach ulcer ten years ago. He now has knee pain and asks to try ibuprofen tablets.",
+   "task": "What is the main concern about adding ibuprofen?",
+   "options": [
+    {
+     "t": "Bleeding from the stomach",
+     "role": "key",
+     "rows": [
+      12,
+      16,
+      14
+     ]
+    },
+    {
+     "t": "Loss of the benefit on memory",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      16
+     ],
+     "why": "Donepezil works by blocking acetylcholinesterase, which is not the target of NSAIDs."
+    },
+    {
+     "t": "Neuroleptic malignant syndrome",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This is a possible serious effect of donepezil itself, not the concern with NSAIDs."
+    },
+    {
+     "t": "Severe bradycardia",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      11
+     ],
+     "why": "This is the concern with beta blockers and amiodarone."
+    },
+    {
+     "t": "Worsening of asthma by donepezil",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "Asthma needs care with donepezil, but he is not known to have it."
+    }
+   ],
+   "idea": "Donepezil can cause stomach ulcers or bleeding, and NSAIDs may not mix well with it."
+  }
+ ]
+}

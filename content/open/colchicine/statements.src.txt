@@ -1,0 +1,29 @@
+# Colchicine: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc13653237, nhs-colchicine-questions, pmc12263481, nhs-allopurinol-questions, nhs-gout-treatment.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1 | mechanism | always | core | pmc13653237 | b3.s1 | Colchicine | reduces inflammation by | binding to tubulin, which inhibits microtubules forming inside cells.
+1p | mechanism | always | core | pmc13653237 | b3.s2 | This action of colchicine | also impairs | cell division and the working of neutrophils, which adds to its toxicity.
+2 | indications | always | core | nhs-colchicine-questions | b2+b3+b4 | Colchicine | is used for a short time to | reduce the pain and joint inflammation of a gout attack.
+3 | indications | may | core | nhs-colchicine-questions | b3+b5 | Colchicine | is used for a short time to prevent | gout attacks when a person first starts other gout medicines.
+4 | indications | always | core | pmc12263481 | b55.s4 | An NSAID combined with colchicine | is | the first-line treatment for acute pericarditis.
+4p | indications | often | core | pmc12263481 | b58.s2 | Colchicine | lowers | the rate of incessant or recurrent pericarditis and improves remission rates.
+5 | indications | always | core | nhs-colchicine-questions | b6 | Colchicine | is also used to prevent | symptoms of familial Mediterranean fever, a rare genetic condition.
+6 | side effects | may | core | nhs-colchicine-questions | b20+b22+b23+b24+b25 | Serious side effects of colchicine | include | bone marrow problems, neuropathy, muscle and kidney problems, and anaphylaxis.
+17 | side effects | may | core | nhs-colchicine-questions | b20+b21 | Stomach pain, nausea, vomiting and diarrhoea in a person taking colchicine | may be | symptoms of toxicity, as the drug builds up in the body.
+7 | side effects | may | core | pmc13653237 | b2.s2 | Colchicine | has | a very narrow safety margin, so even a slight overdose can lead to severe toxicity.
+7p | complications | usually | core | pmc13653237 | b50.s4 | Colchicine toxicity | usually moves from | an early phase of gut symptoms to multiorgan dysfunction with bone marrow suppression, liver injury and acute kidney injury.
+7p | complications | may | core | pmc13653237 | b52.s5 | Colchicine toxicity | can get worse over days | even when early symptoms seem mild, so prolonged monitoring is needed.
+18 | mechanism | always | core | pmc13653237 | b50.s1-s3 | Colchicine toxicity | hits hardest in | tissues whose cells divide quickly, such as the gut lining, bone marrow and hair follicles, because it blocks cell division.
+8 | management | usually | core | pmc13653237 | b53.s1 | Colchicine toxicity | is managed | mainly with supportive care.
+8p | management | do not | core | pmc13653237 | b54.s3 | Colchicine poisoning | has no | established specific antidote.
+9 | cautions | may | core | nhs-colchicine-questions | b33+b35+b36+b37+b38 | Colchicine | may not be suitable for | people with kidney, liver or heart problems, a blood condition, or a digestive condition such as a stomach ulcer or Crohn's disease.
+10 | cautions | may | core | nhs-colchicine-questions | b40+b43.s1 | Colchicine | can be used in | pregnancy if needed, and may be possible while breastfeeding after checking with a doctor or pharmacist.
+11 | interactions | may | core | pmc13653237 | b51.s3 | Clarithromycin, verapamil, ciclosporin and some protease inhibitors | can greatly raise | colchicine levels and cause severe or fatal toxicity, even at normal doses.
+11p | mechanism | always | core | pmc13653237 | b51.s2 | Colchicine | is metabolised mainly by | the liver enzyme CYP3A4 and is carried by the transporter P-glycoprotein.
+12 | interactions | may | core | nhs-colchicine-questions | b45+b46+b47 | Statins | may not mix well with | colchicine.
+13 | interactions | do not | core | nhs-colchicine-questions | b55 | Grapefruit juice | should not be drunk with colchicine because | it can raise the amount of the drug in the blood, which can be dangerous.
+14 | management | do not | core | nhs-colchicine-questions | b10+b13 | Colchicine doses | should not be | taken closer together than prescribed, or doubled after a missed dose, because the drug can build up.
+15 | differential | always | core | nhs-allopurinol-questions | b2.s1+b3+b4 | Allopurinol | prevents | gout attacks by reducing the amount of uric acid in the body.
+16 | differential | usually | core | nhs-gout-treatment | b18 | Gout attacks | are usually treated with | an NSAID such as ibuprofen.
+16p | differential | usually | core | nhs-gout-treatment | b18+b19 | Attacks of gout | are usually treated with | an NSAID such as ibuprofen; steroids, as tablets or an injection, may be given if the pain and swelling do not improve.

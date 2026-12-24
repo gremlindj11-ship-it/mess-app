@@ -1,0 +1,276 @@
+{
+ "topic": "Macular degeneration",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "amd-sba-refer",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating what can be treated",
+   "stem": "A 76-year-old woman with known dry macular degeneration notices that door frames look bent through her left eye. This began three days ago. The eye is not painful or red. Her next routine review is in four months.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent specialist retinal assessment",
+     "role": "key",
+     "rows": [
+      27,
+      9,
+      15
+     ]
+    },
+    {
+     "t": "Routine review as already planned",
+     "role": "do not",
+     "rows": [
+      27,
+      21
+     ],
+     "why": "A sudden change needs prompt contact with the specialist; delay can worsen the result."
+    },
+    {
+     "t": "New reading glasses from an optician",
+     "role": "do not",
+     "rows": [
+      27,
+      9
+     ],
+     "why": "Glasses do not correct distortion caused by leaking vessels."
+    },
+    {
+     "t": "Dietary supplements for eye health",
+     "role": "do not",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "Supplements might slow the disease but do not treat new wet disease."
+    },
+    {
+     "t": "Low-vision clinic referral alone",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      27
+     ],
+     "why": "This helps with daily tasks; it does not treat a sudden change."
+    }
+   ],
+   "idea": "People whose vision gets worse should contact their specialist as soon as possible, because dry disease may progress to wet disease."
+  },
+  {
+   "id": "amd-sba-treat",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treating what can be treated",
+   "stem": "An 80-year-old man has had blurred, distorted central vision in his right eye for a week. Optical coherence tomography shows fluid under the macula from new choroidal vessels.",
+   "task": "Which treatment is most appropriate?",
+   "options": [
+    {
+     "t": "Intravitreal anti-VEGF injections",
+     "role": "key",
+     "rows": [
+      20,
+      9,
+      22
+     ]
+    },
+    {
+     "t": "Selective laser trabeculoplasty",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This lowers eye pressure in glaucoma."
+    },
+    {
+     "t": "Cataract extraction and lens implant",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      32
+     ],
+     "why": "This treats a cloudy lens; his problem is in the retina."
+    },
+    {
+     "t": "Prostaglandin eye drops",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "These lower eye pressure in glaucoma."
+    },
+    {
+     "t": "Dietary advice and magnifying lenses",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      24,
+      20
+     ],
+     "why": "Support alone is for dry disease; he has treatable wet disease."
+    }
+   ],
+   "idea": "Treatments for wet disease include anti-VEGF injections given into the eye."
+  },
+  {
+   "id": "amd-sba-oct",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Looking at the macula",
+   "stem": "A 74-year-old woman has sudden distortion in the centre of her right visual field. An optometrist sees a small macular haemorrhage and suspects new choroidal vessels.",
+   "task": "Which investigation is best to confirm this?",
+   "options": [
+    {
+     "t": "Optical coherence tomography",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Corneal topography",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This maps the shape of the cornea."
+    },
+    {
+     "t": "Automated perimetry",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      2
+     ],
+     "why": "This maps the visual field, as in glaucoma; it does not show retinal fluid."
+    },
+    {
+     "t": "Applanation tonometry",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This measures eye pressure."
+    },
+    {
+     "t": "Temporal artery ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is used in suspected giant cell arteritis."
+    }
+   ],
+   "idea": "Optical coherence tomography is the gold standard for detecting choroidal neovascularisation and exudation."
+  },
+  {
+   "id": "amd-sba-type",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Slow and fast forms",
+   "stem": "A 79-year-old man has found reading harder over four years. He bumps into nothing when he walks. Both maculae show drusen and pale areas of atrophy, with no blood or fluid.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Dry macular degeneration",
+     "role": "key",
+     "rows": [
+      13,
+      6,
+      2
+     ]
+    },
+    {
+     "t": "Wet macular degeneration",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      14,
+      13
+     ],
+     "why": "This causes fast loss of vision, with leaking vessels."
+    },
+    {
+     "t": "Open-angle glaucoma",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      13
+     ],
+     "why": "This cups the optic disc; it does not cause drusen."
+    },
+    {
+     "t": "Diabetic maculopathy",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      6
+     ],
+     "why": "This causes haemorrhages, exudates or oedema."
+    },
+    {
+     "t": "Retinal detachment",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      13
+     ],
+     "why": "This causes a sudden shadow or curtain across vision."
+    }
+   ],
+   "idea": "Dry disease involves atrophy of the retinal pigment epithelium and photoreceptors, with slow vision loss."
+  },
+  {
+   "id": "amd-sba-hall",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Wavy lines and missing faces",
+   "stem": "An 84-year-old woman with advanced macular degeneration in both eyes sees small children playing in her garden. She knows that they are not real. She is not distressed, her memory is good, and she takes no new medicines.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Loss of central vision",
+     "role": "key",
+     "rows": [
+      30
+     ]
+    },
+    {
+     "t": "Dementia with Lewy bodies",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This also causes visual hallucinations, but with cognitive problems, which she does not have."
+    },
+    {
+     "t": "Delirium from an infection",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This causes acute confusion; she is alert and has insight."
+    },
+    {
+     "t": "Late-onset schizophrenia",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This usually causes voices or delusions, without this insight."
+    },
+    {
+     "t": "Temporal lobe epilepsy",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "This causes brief, stereotyped attacks."
+    }
+   ],
+   "idea": "Age-related macular degeneration can cause hallucinations of things that are not there."
+  }
+ ]
+}

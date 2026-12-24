@@ -1,0 +1,138 @@
+{
+  "topic": "Alteplase",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how alteplase dissolves clots, its use in ischaemic stroke and pulmonary embolism, the checks before treatment, and the risk of bleeding.",
+  "not_covered": "The gaps list doses, the full list of contraindications, angioedema and how alteplase bleeding is treated.",
+  "idea": "Alteplase dissolves clots, so it can save brain or restore the circulation, but it can also cause serious bleeding.",
+  "idea_rows": [
+    2,
+    3,
+    17,
+    15
+  ],
+  "steps": [
+    {
+      "h": "How it works",
+      "bridge": "Alteplase turns plasminogen into plasmin, which breaks down the fibrin in a clot.",
+      "pts": [
+        {
+          "row": 21,
+          "short": "It is given as a bolus followed by an infusion, because it stays in the blood only briefly."
+        },
+        {
+          "row": 22,
+          "short": "Tenecteplase is a modified form with a longer half-life, so it is given as a single bolus."
+        }
+      ]
+    },
+    {
+      "h": "Ischaemic stroke",
+      "bridge": "In ischaemic stroke, thrombolysis aims to dissolve the clot and reopen the blocked vessel.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "The benefit falls steeply as the delay from stroke onset grows."
+        },
+        {
+          "row": 5,
+          "short": "In minor stroke, it is recommended only if symptoms are disabling."
+        },
+        {
+          "row": 8,
+          "short": "In stroke noticed on waking, it may be used if imaging suggests a recent onset or brain that can still be saved."
+        },
+        {
+          "row": 14,
+          "short": "Eligible patients should receive thrombolysis even if thrombectomy is being considered."
+        }
+      ]
+    },
+    {
+      "h": "Before it is given",
+      "bridge": "Scan the brain without delay, before any specific stroke treatment.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Blood glucose is the only test result that must be known before alteplase is started in every patient."
+        },
+        {
+          "row": 23,
+          "short": "Giving it to someone with a stroke mimic adds a risk of complications."
+        },
+        {
+          "row": 11,
+          "short": "High blood pressure should be lowered before thrombolysis starts."
+        }
+      ]
+    },
+    {
+      "h": "Pulmonary embolism",
+      "bridge": "In high-risk pulmonary embolism, alteplase can dissolve the clot and improve the circulation.",
+      "pts": [
+        {
+          "row": 18,
+          "short": "In massive pulmonary embolism with circulatory collapse, thrombolysis is indicated unless the risk of bleeding is high."
+        },
+        {
+          "row": 19,
+          "short": "Intermediate-risk pulmonary embolism is managed mainly with anticoagulation; thrombolysis is not routine."
+        },
+        {
+          "row": 20,
+          "short": "If a patient with intermediate high-risk pulmonary embolism deteriorates, rescue reperfusion is recommended."
+        }
+      ]
+    },
+    {
+      "h": "Bleeding and aftercare",
+      "bridge": "Thrombolysis can cause intracranial and fatal bleeding.",
+      "pts": [
+        {
+          "row": 16,
+          "short": "In pulmonary embolism, the risk of bleeding rises with age."
+        },
+        {
+          "row": 12,
+          "short": "After reperfusion treatment for stroke, blood pressure should be kept below a set limit."
+        },
+        {
+          "row": 13,
+          "short": "Aspirin is generally delayed after thrombolysis for stroke."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Stroke treatment",
+          "url": "https://www.nhs.uk/conditions/stroke/treatment/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "In stroke, the benefit of alteplase falls steeply with delay.",
+    "Scan the brain before giving alteplase for stroke.",
+    "Thrombolysis can cause intracranial and fatal bleeding."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses"
+    },
+    {
+      "t": "The full list of contraindications"
+    },
+    {
+      "t": "Angioedema during alteplase treatment"
+    },
+    {
+      "t": "How alteplase bleeding is treated"
+    }
+  ]
+}

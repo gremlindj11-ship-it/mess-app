@@ -1,0 +1,30 @@
+# Co-amoxiclav: statements written from open sources only. Writer: Claude (BUILD chat, 22 Dec 2026).
+# One line each: covers | step | how sure | level | source | where | subject | relation | object.
+# Sources: pmc11327957, pmc7504675, nhs-co-amoxiclav, pmc7819498, pmc6789713.
+# Suffix p marks partial coverage. Quotes are copied only by check-open.mjs.
+1p,13p | mechanism | always | core | pmc11327957 | b2.s1 | Co-amoxiclav | combines | the semisynthetic penicillin amoxicillin and the beta-lactamase inhibitor clavulanate potassium.
+1p | mechanism | always | core | pmc11327957 | b2.s1+b9.s1-s2 | Amoxicillin, the penicillin in co-amoxiclav, | binds to | penicillin-binding proteins and inhibits the cross-linking step in cell wall synthesis; this activates enzymes that lyse the bacterial cell wall and destroy the cell.
+1p,16 | mechanism | always | core | pmc7504675 | b7.s1-s2 | Clavulanic acid, combined with amoxicillin, | binds to | beta-lactamases made by Gram-positive and Gram-negative bacteria and so prevents them from inactivating the penicillin.
+2 | mechanism | always | extension | pmc11327957 | b3.s4-s5 | Adding clavulanate to amoxicillin | broadens cover to include | beta-lactamase-producing strains of Staphylococcus aureus, Haemophilus influenzae, Moraxella catarrhalis, Escherichia coli, Klebsiella species and Bacteroides fragilis.
+3 | indications | some | core | nhs-co-amoxiclav | b2+b3+b4+b5+b6 | Co-amoxiclav | is mainly used to treat | bacterial infections, including some ear, sinus, respiratory tract, skin and dental infections.
+4p | side effects | often | core | nhs-co-amoxiclav | b26+b27+b28+b29 | Common side effects of co-amoxiclav | include | diarrhoea, feeling sick, being sick and thrush.
+4p,13p | side effects | often | core | pmc11327957 | b2.s6 | Antibiotic-associated diarrhoea | is the most common adverse effect of | amoxicillin-clavulanic acid and occurs more often with it than with amoxicillin alone.
+5p | side effects | rarely | core | nhs-co-amoxiclav | b33+b34+b35+b36+b37+b38 | Serious side effects of co-amoxiclav, most of them rare, | include | anaphylaxis, skin reactions such as a rash with blisters or peeling skin, liver problems and acute pancreatitis.
+5p | side effects | may | core | nhs-co-amoxiclav | b34+b38 | Acute pancreatitis caused by co-amoxiclav | can cause | severe pain in the stomach or back that does not go away.
+6p | side effects | may | core | nhs-co-amoxiclav | b34+b37 | Liver problems caused by co-amoxiclav | can cause | pale poo with dark pee and yellowing of the whites of the eyes or the skin, which may be harder to see on brown or black skin.
+6p,13p | side effects | often | core | pmc7819498 | b70.s2 | Liver injury from amoxicillin/clavulanate | is more common than | liver injury from amoxicillin alone, and cholestasis is its most frequent form.
+6p | side effects | always | core | pmc7819498 | b71.s1+b71.s3 | Risk factors for amoxicillin/clavulanate liver injury | include | male sex, older age, alcohol consumption, repeated use of the drug and use with other hepatotoxic drugs.
+6p,14 | side effects | may | core | pmc7819498 | b6.s1+b6.s3 | Jaundice from amoxicillin/clavulanate | can appear | even after the antibiotic has been stopped, which can mislead the clinician into suspecting obstruction or a tumour.
+6p | side effects | most | core | pmc7504675 | b7.s3+b7.s5-s6 | Liver injury from amoxicillin-clavulanate | is usually | benign, with most people recovering completely after stopping treatment, but it can rarely progress to acute liver failure.
+7p | management | always | core | pmc7819498 | b70.s2+b72.s6 | Treatment of liver injury from amoxicillin/clavulanate | consists of | stopping the drug and supportive care, such as fluid replacement.
+7p | management | should | core | pmc7819498 | b73.s1+b73.s10 | After cholestatic jaundice from amoxicillin/clavulanate, further exposure to the drug | should be avoided | in the future.
+7p | management | may | extension | pmc7819498 | b71.s1+b72.s8 | Corticosteroids | have been suggested for | drug-induced liver injury such as that from amoxicillin/clavulanate, but no supporting data suggest that they reduce morbidity.
+8 | cautions | may | core | nhs-co-amoxiclav | b44+b45 | Co-amoxiclav | may not be suitable for | people who have ever had an allergic reaction to it or to another antibiotic.
+9 | cautions | may | core | nhs-co-amoxiclav | b44+b46+b47+b48 | Co-amoxiclav | may not be suitable for | people who have ever had liver problems or jaundice when taking antibiotics, have or may have glandular fever, or have kidney problems.
+15 | side effects | may | extension | pmc6789713 | b22.s1 | An allergic response to amoxicillin-clavulanate | may come from | the clavulanate part.
+10p | cautions | usually | core | nhs-co-amoxiclav | b57 | Co-amoxiclav | can usually be taken in | pregnancy if the doctor thinks it is needed.
+10p | cautions | usually | core | nhs-co-amoxiclav | b50 | Co-amoxiclav | can usually be taken while | breastfeeding, after checking with a pharmacist or doctor.
+11 | interactions | may | core | nhs-co-amoxiclav | b59+b60+b61+b62+b63 | Medicines that may not mix well with co-amoxiclav | include | gout medicines such as allopurinol or probenecid, warfarin and methotrexate.
+12p | management | should | core | nhs-co-amoxiclav | b10+b12 | Co-amoxiclav | should be taken with | a meal, which helps reduce side effects such as feeling or being sick.
+12p | management | should | core | nhs-co-amoxiclav | b15 | People prescribed co-amoxiclav | should keep taking it | until they have finished it all, even if they start to feel better.
+9p | cautions | may | core | nhs-antibiotics | b52+b56 | Co-amoxiclav | is | a penicillin; macrolides such as clarithromycin can be an alternative for people with a penicillin allergy.

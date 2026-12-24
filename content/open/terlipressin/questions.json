@@ -1,0 +1,209 @@
+{
+ "topic": "Terlipressin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "terl-sba-overload",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Giving and monitoring",
+   "stem": "A 57-year-old man with cirrhosis and ascites is having terlipressin and albumin for type 1 hepatorenal syndrome. On day two he is severely breathless at rest, with crackles to both mid-zones. His oxygen saturation is 84% on air, and he has no fever or bleeding.",
+   "task": "What is the most appropriate change to his treatment?",
+   "options": [
+    {
+     "t": "Stop terlipressin and review the albumin",
+     "role": "key",
+     "rows": [
+      16,
+      12
+     ]
+    },
+    {
+     "t": "Give extra albumin with terlipressin",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "He is overloaded with fluid, so a lower albumin dose should be considered."
+    },
+    {
+     "t": "Change terlipressin to bolus injections",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "A continuous infusion may cause fewer severe adverse events than bolus injection."
+    },
+    {
+     "t": "Continue both and check for infection",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "Daily checks for infection matter, but his severe breathing problem comes first."
+    },
+    {
+     "t": "Swap terlipressin for vasopressin",
+     "role": "do not",
+     "rows": [
+      2,
+      9
+     ],
+     "why": "Terlipressin acts like vasopressin, so the same risks remain."
+    }
+   ],
+   "idea": "Severe breathing failure or fluid overload is a reason to stop terlipressin and to consider less albumin."
+  },
+  {
+   "id": "terl-sba-sodium",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 49-year-old woman with alcohol-related cirrhosis has terlipressin for bleeding oesophageal varices. The bleeding stops. Two days later she is confused, and her sodium has fallen from 136 to 121. Her glucose and ammonia are unchanged.",
+   "task": "Which action of the drug best explains the fall?",
+   "options": [
+    {
+     "t": "Water retention from another receptor effect",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Narrowing of the blood vessels of the gut",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "This lowers portal blood flow. It does not dilute the sodium."
+    },
+    {
+     "t": "Increased blood flow to the kidneys",
+     "role": "elsewhere",
+     "rows": [
+      4
+     ],
+     "why": "This helps in hepatorenal syndrome, and does not explain water retention."
+    },
+    {
+     "t": "Spasm of the vessels supplying the gut",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "This is a rare ischaemic side effect, with pain rather than low sodium."
+    },
+    {
+     "t": "Conversion to lysine vasopressin",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This activates the drug, but it is not the reason that water is kept."
+    }
+   ],
+   "idea": "Terlipressin also acts on another type of vasopressin receptor, which leads to water retention and low sodium."
+  },
+  {
+   "id": "terl-sba-foot",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Side effects",
+   "stem": "A 62-year-old man with cirrhosis has had terlipressin for bleeding varices for two days. He now has severe pain in both feet. His toes are cold and dusky, and foot pulses are hard to feel. His blood pressure is 142/84 mmHg and he is not bleeding.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Ischaemia from terlipressin",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Low sodium from terlipressin",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This can cause confusion, not cold and dusky toes."
+    },
+    {
+     "t": "Pulmonary oedema from terlipressin",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This causes breathlessness."
+    },
+    {
+     "t": "Sepsis from terlipressin",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "Sepsis was more common in a trial in hepatorenal syndrome. He has no sign of infection."
+    },
+    {
+     "t": "Hepatorenal syndrome",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "This is rapidly progressive kidney failure in cirrhosis with ascites."
+    }
+   ],
+   "idea": "Terlipressin narrows blood vessels and can rarely cause serious ischaemia, including in the limbs."
+  },
+  {
+   "id": "terl-sba-breath",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Cautions",
+   "stem": "A 60-year-old woman with cirrhosis has type 1 hepatorenal syndrome. Terlipressin and albumin are planned. This morning she became breathless, with new fluid overload on her chest X-ray and an oxygen saturation of 87% on air. Her blood pressure is 104/62 mmHg.",
+   "task": "What should happen before the first dose?",
+   "options": [
+    {
+     "t": "Her breathing should be stabilised",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Her albumin dose should be increased",
+     "role": "do not",
+     "rows": [
+      16
+     ],
+     "why": "Extra albumin could worsen fluid overload."
+    },
+    {
+     "t": "Her sodium should be raised",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Sodium is monitored during treatment. Her breathing is the urgent problem."
+    },
+    {
+     "t": "Her portal pressure should be measured",
+     "role": "elsewhere",
+     "rows": [
+      3
+     ],
+     "why": "Terlipressin lowers portal blood flow, but this measurement does not come first."
+    },
+    {
+     "t": "Her varices should be treated",
+     "role": "elsewhere",
+     "rows": [
+      21
+     ],
+     "why": "The advice for hepatorenal syndrome differs from that for varices, and she is not bleeding."
+    }
+   ],
+   "idea": "In type 1 hepatorenal syndrome, breathing problems should be stabilised before terlipressin is given."
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "topic": "Pulmonary hypertension",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ph-sba-vq",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "From suspicion to proof",
+   "stem": "A 61-year-old woman has had worsening breathlessness on exertion for 8 months. She was treated for a pulmonary embolism 2 years ago. She has a loud second heart sound and mild ankle oedema. Echocardiography suggests pulmonary hypertension with normal left heart function.",
+   "task": "Which test is needed to rule out a chronic thromboembolic cause?",
+   "options": [
+    {
+     "t": "Ventilation/perfusion lung scan",
+     "role": "key",
+     "rows": [
+      16,
+      7
+     ]
+    },
+    {
+     "t": "Vasoreactivity testing",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      16
+     ],
+     "why": "This finds responders in idiopathic, heritable or drug-induced disease; it does not look for clots."
+    },
+    {
+     "t": "Lung function tests",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      16
+     ],
+     "why": "These help in the initial work-up, especially for lung disease, but do not rule out chronic clots."
+    },
+    {
+     "t": "Twelve-lead electrocardiogram",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      16
+     ],
+     "why": "Right ventricular strain may raise suspicion of pulmonary arterial hypertension, but does not show whether clots are the cause."
+    },
+    {
+     "t": "Repeat transthoracic echocardiography",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      16
+     ],
+     "why": "This screens for pulmonary hypertension and looks at the left heart; the lung scan is what rules out chronic clots."
+    }
+   ],
+   "idea": "A ventilation/perfusion lung scan is required in the work-up of pulmonary hypertension to rule out chronic thromboembolic disease."
+  },
+  {
+   "id": "ph-sba-leftheart",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the cause",
+   "stem": "A 76-year-old man with long-standing heart failure has increasing breathlessness and ankle swelling. Echocardiography and right heart catheterisation show pulmonary hypertension associated with left heart disease.",
+   "task": "What is the most appropriate main approach to his pulmonary hypertension?",
+   "options": [
+    {
+     "t": "Optimise his heart failure treatment",
+     "role": "key",
+     "rows": [
+      20,
+      19
+     ]
+    },
+    {
+     "t": "Start tadalafil with ambrisentan",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      20
+     ],
+     "why": "This suits some patients with pulmonary arterial hypertension; routine use is not recommended in left heart disease."
+    },
+    {
+     "t": "Start high-dose calcium channel blockers",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      20
+     ],
+     "why": "These are for pulmonary arterial hypertension with positive vasoreactivity testing."
+    },
+    {
+     "t": "Refer for pulmonary endarterectomy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      20
+     ],
+     "why": "This is the treatment of choice in operable chronic thromboembolic disease, not left heart disease."
+    },
+    {
+     "t": "Begin lifelong therapeutic anticoagulation",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      20
+     ],
+     "why": "This is recommended in chronic thromboembolic pulmonary hypertension; his is explained by left heart disease."
+    }
+   ],
+   "idea": "In pulmonary hypertension associated with left heart disease, the primary goal is to optimise treatment of the underlying condition."
+  },
+  {
+   "id": "ph-sba-pah",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat arterial disease",
+   "stem": "A 38-year-old woman has idiopathic pulmonary arterial hypertension confirmed by right heart catheterisation. Vasoreactivity testing is negative. She has no other heart or lung disease and is assessed as low risk.",
+   "task": "What is the most appropriate initial treatment?",
+   "options": [
+    {
+     "t": "Tadalafil with ambrisentan",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "High-dose calcium channel blocker",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "High-dose calcium channel blockers are recommended when vasoreactivity testing is positive; hers is negative."
+    },
+    {
+     "t": "Ambrisentan on its own",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "Monotherapy should be considered when there are cardiopulmonary comorbidities, which she does not have."
+    },
+    {
+     "t": "Ramipril with bisoprolol",
+     "role": "do not",
+     "rows": [
+      23,
+      25
+     ],
+     "why": "ACE inhibitors and beta-blockers are not recommended in pulmonary arterial hypertension."
+    },
+    {
+     "t": "Pulmonary endarterectomy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      25
+     ],
+     "why": "Surgery is the choice in operable chronic thromboembolic pulmonary hypertension."
+    }
+   ],
+   "idea": "In low or intermediate risk pulmonary arterial hypertension without cardiopulmonary comorbidities, initial combination therapy is recommended."
+  },
+  {
+   "id": "ph-sba-cteph",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treat the cause",
+   "stem": "A 55-year-old man with a previous pulmonary embolism has chronic thromboembolic pulmonary hypertension. He is taking warfarin. A specialist team finds the obstructions can be reached surgically, and he has no major comorbidities.",
+   "task": "What is the treatment of choice?",
+   "options": [
+    {
+     "t": "Pulmonary endarterectomy",
+     "role": "key",
+     "rows": [
+      28
+     ]
+    },
+    {
+     "t": "High-dose calcium channel blocker",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      28
+     ],
+     "why": "This is for pulmonary arterial hypertension with positive vasoreactivity testing."
+    },
+    {
+     "t": "Anticoagulation as sole treatment",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      28
+     ],
+     "why": "Lifelong anticoagulation is recommended for everyone with this condition, but operable disease should also have surgery."
+    },
+    {
+     "t": "Home oxygen therapy",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      28
+     ],
+     "why": "Oxygen may be prescribed for a low blood oxygen level; it does not treat the obstructions."
+    },
+    {
+     "t": "Long-term diuretic treatment",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      28
+     ],
+     "why": "Diuretics are for fluid retention with right heart failure and do not treat the obstructions."
+    }
+   ],
+   "idea": "Pulmonary endarterectomy is the treatment of choice in operable chronic thromboembolic pulmonary hypertension."
+  },
+  {
+   "id": "ph-sba-vaso",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "From suspicion to proof",
+   "stem": "A 33-year-old woman with breathlessness on exertion is diagnosed with idiopathic pulmonary arterial hypertension at right heart catheterisation. During the procedure, she breathes nitric oxide while her pressures are measured again.",
+   "task": "What is the main purpose of this extra step?",
+   "options": [
+    {
+     "t": "To find out if high-dose calcium channel blockers could help",
+     "role": "key",
+     "rows": [
+      18,
+      24
+     ]
+    },
+    {
+     "t": "To rule out chronic clots in the pulmonary arteries",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      18
+     ],
+     "why": "A ventilation/perfusion lung scan does this."
+    },
+    {
+     "t": "To show whether left heart disease is the cause of her symptoms",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      18
+     ],
+     "why": "Echocardiography helps distinguish pulmonary hypertension associated with left heart disease."
+    },
+    {
+     "t": "To decide whether home oxygen therapy is needed",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      18
+     ],
+     "why": "Home oxygen depends on a low blood oxygen level."
+    },
+    {
+     "t": "To see whether pulmonary endarterectomy is possible",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      18
+     ],
+     "why": "This surgery is for chronic thromboembolic pulmonary hypertension."
+    }
+   ],
+   "idea": "Vasoreactivity testing identifies acute responders, who can be treated with high-dose calcium channel blockers."
+  }
+ ]
+}

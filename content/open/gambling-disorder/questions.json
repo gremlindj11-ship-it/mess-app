@@ -1,0 +1,274 @@
+{
+ "topic": "Gambling disorder",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "gamb-sba-dopa",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Who is at risk?",
+   "stem": "A 64-year-old retired teacher has had Parkinson's disease for six years. His ropinirole dose was raised four months ago. His wife reports that he now spends each night on online roulette and has lost their savings. He had never gambled before. His mood is normal and his cognition is intact.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Supervised dopamine agonist reduction",
+     "role": "key",
+     "rows": [
+      8,
+      9
+     ]
+    },
+    {
+     "t": "Start sertraline for a compulsive disorder",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      8
+     ],
+     "why": "Gambling disorder is only weakly linked with obsessive-compulsive disorder, and a medicine is the likely cause here."
+    },
+    {
+     "t": "Start lithium for a first manic episode",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      8
+     ],
+     "why": "Mania can cause extravagant spending, but his mood is normal and the timing fits the dose increase."
+    },
+    {
+     "t": "Refer for memory testing and brain imaging",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "His cognition is intact, and the new gambling followed a higher dose of a dopamine agonist."
+    },
+    {
+     "t": "Advise a bank block and routine follow-up",
+     "role": "do not",
+     "rows": [
+      25,
+      8
+     ],
+     "why": "A bank block may help, but the likely cause would continue untreated."
+    }
+   ],
+   "idea": "Dopamine agonists can cause pathological gambling, especially at high doses; it generally reverses when the dose is reduced or the medicine is stopped."
+  },
+  {
+   "id": "gamb-sba-tx",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Treatment",
+   "stem": "A 29-year-old warehouse worker has bet on sports every day for two years. He chases his losses, has taken out three loans and has hidden this from his partner. He wants to stop. He is not depressed, has no thoughts of suicide, drinks little alcohol and takes no medicines.",
+   "task": "What is the most appropriate treatment to offer first?",
+   "options": [
+    {
+     "t": "Cognitive behavioural therapy",
+     "role": "key",
+     "rows": [
+      22,
+      27
+     ]
+    },
+    {
+     "t": "Naltrexone from the GP",
+     "role": "do not",
+     "rows": [
+      28,
+      27,
+      22
+     ],
+     "why": "Opioid antagonists have limited, partly conflicting evidence, and psychological treatment comes first."
+    },
+    {
+     "t": "Aripiprazole at low dose",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "Partial dopamine agonists are linked with a higher risk of gambling disorder and should be avoided if possible."
+    },
+    {
+     "t": "Exposure and response prevention",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      22
+     ],
+     "why": "This is a treatment for obsessive-compulsive disorder, which is only weakly linked with gambling disorder."
+    },
+    {
+     "t": "Fluoxetine for six months",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      22
+     ],
+     "why": "No medicine is approved for gambling disorder, and he is not depressed."
+    }
+   ],
+   "idea": "Psychological interventions are the main treatment for gambling disorder, with cognitive behavioural therapy and motivational interviewing as first choice."
+  },
+  {
+   "id": "gamb-sba-mania",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What else is going on?",
+   "stem": "A 34-year-old woman has lost a large sum in a casino over five days. She has slept two hours a night, talks rapidly and says that she has a special gift for numbers. Her sister says that she rarely gambles and had a severe depression two years ago. She takes no medicines.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Bipolar disorder with mania",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Gambling disorder with chasing",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      17
+     ],
+     "why": "Gambling disorder is persistent and recurrent; she rarely gambles, and this began with a high mood."
+    },
+    {
+     "t": "Obsessive-compulsive disorder",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      17
+     ],
+     "why": "She has no intrusive thoughts or rituals, and her mood is high."
+    },
+    {
+     "t": "Emotionally unstable personality",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is a long-term pattern, whereas she has had a sudden episode with high mood."
+    },
+    {
+     "t": "Generalised anxiety disorder",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Anxiety would not explain her high mood and her belief in a special gift."
+    }
+   ],
+   "idea": "Mania can cause impulsive or extravagant spending with a high mood; gambling disorder is a persistent, recurrent pattern."
+  },
+  {
+   "id": "gamb-sba-suicide",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What else is going on?",
+   "stem": "A 41-year-old man sees his GP about poor sleep. He says that he owes money after gambling online and that his wife left last week. He looks at the floor and says, 'They would be better off without me.' Physical examination is normal.",
+   "task": "What should the GP do first?",
+   "options": [
+    {
+     "t": "Ask directly about suicidal thoughts",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Give the National Debtline contact details",
+     "role": "do not",
+     "rows": [
+      26,
+      20
+     ],
+     "why": "Debt help matters, but his comment suggests a more urgent risk."
+    },
+    {
+     "t": "Prescribe a short course of zopiclone tablets",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "This treats the sleep complaint and misses the risk behind his comment."
+    },
+    {
+     "t": "Ask him to complete a gambling score sheet",
+     "role": "do not",
+     "rows": [
+      11,
+      20
+     ],
+     "why": "A score can show harm from gambling, but it does not assess his immediate safety."
+    },
+    {
+     "t": "Advise self-referral to a gambling clinic",
+     "role": "do not",
+     "rows": [
+      24,
+      20
+     ],
+     "why": "This is useful later, once his immediate risk has been assessed."
+    }
+   ],
+   "idea": "Deaths from suicide are significantly higher in people with gambling problems, so suicidal thoughts need to be asked about at once."
+  },
+  {
+   "id": "gamb-sba-access",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Practical help",
+   "stem": "A 37-year-old nurse starts cognitive behavioural therapy for gambling disorder at an NHS clinic in England. She gambles only on her phone, mostly at night, and pays with a debit card. She is up to date with rent, has no debts and feels safe. She asks what she can do while she waits for the next session.",
+   "task": "Which practical step is most suitable?",
+   "options": [
+    {
+     "t": "Block betting sites and card payments",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Set a weekly limit and use betting shops",
+     "role": "do not",
+     "rows": [
+      25,
+      13
+     ],
+     "why": "This keeps her gambling, and betting shop machines are also linked with harmful gambling."
+    },
+    {
+     "t": "Use a credit card to keep her savings safe",
+     "role": "do not",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "This would let her gamble with borrowed money and could create debt."
+    },
+    {
+     "t": "Apply for an individual voluntary arrangement",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "This is for people with debts, and she has none."
+    },
+    {
+     "t": "Swap to small weekly stakes on casino games",
+     "role": "do not",
+     "rows": [
+      13,
+      22
+     ],
+     "why": "High use of casino games is part of harmful gambling."
+    }
+   ],
+   "idea": "People with gambling-related harms can block gambling websites and apps, and ask their bank to block payments."
+  }
+ ]
+}
