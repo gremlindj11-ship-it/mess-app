@@ -1,0 +1,229 @@
+{
+ "topic": "Flucloxacillin",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "fluclox-sba-acidosis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Acidosis with paracetamol",
+   "stem": "A 74-year-old woman who eats very little has been in hospital for 3 weeks with a Staphylococcus aureus bone infection. She takes flucloxacillin and regular paracetamol. She is now drowsy with deep, rapid breathing. Blood results: pH 7.16, bicarbonate 8 mmol/L, raised anion gap, potassium 3.1 mmol/L, lactate 1.2 mmol/L, ketones 0.3 mmol/L, eGFR 62.",
+   "task": "What is the most likely explanation for her blood results?",
+   "options": [
+    {
+     "t": "Build-up of pyroglutamic acid",
+     "role": "key",
+     "rows": [
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Build-up of lactic acid",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      16
+     ],
+     "why": "This is a common cause of acidosis in infection, but her lactate is normal."
+    },
+    {
+     "t": "Build-up of ketones",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      16
+     ],
+     "why": "Poor eating can raise ketones, but hers are normal."
+    },
+    {
+     "t": "Advanced kidney disease",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      16
+     ],
+     "why": "This can cause acidosis, but her eGFR is only mildly reduced."
+    },
+    {
+     "t": "Cholestatic liver injury",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      16
+     ],
+     "why": "This is a rare effect of flucloxacillin, but it causes jaundice rather than a raised anion gap."
+    }
+   ],
+   "idea": "Pyroglutamic acidosis typically follows prolonged use of paracetamol, often with a beta-lactamase-resistant penicillin such as flucloxacillin."
+  },
+  {
+   "id": "fluclox-sba-mrsa",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How it works",
+   "stem": "A 52-year-old man has a wound infection after knee surgery. It has not improved on flucloxacillin, taken as prescribed. The wound swab grows methicillin-resistant Staphylococcus aureus.",
+   "task": "What best explains why flucloxacillin failed?",
+   "options": [
+    {
+     "t": "Altered bacterial penicillin-binding proteins",
+     "role": "key",
+     "rows": [
+      5
+     ]
+    },
+    {
+     "t": "Breakdown by staphylococcal beta-lactamase",
+     "role": "do not",
+     "rows": [
+      4,
+      5
+     ],
+     "why": "Flucloxacillin is not broken down by these enzymes; that is what sets it apart from older penicillins."
+    },
+    {
+     "t": "Loss of the drug through poor skin penetration",
+     "role": "do not",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "Flucloxacillin is used for skin and wound infections; the culture result explains the failure."
+    },
+    {
+     "t": "Lack of peptidoglycan in staphylococci",
+     "role": "do not",
+     "rows": [
+      3,
+      5
+     ],
+     "why": "Penicillins act on peptidoglycan in the bacterial cell wall; it is eukaryotic cells that lack it."
+    },
+    {
+     "t": "Inherited HLA type of the patient",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      5
+     ],
+     "why": "HLA-B*57:01 raises the risk of liver injury; it does not make bacteria resistant."
+    }
+   ],
+   "idea": "MRSA resists penicillinase-resistant penicillins by making penicillin-binding proteins with low affinity for them."
+  },
+  {
+   "id": "fluclox-sba-jaundice",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "The liver",
+   "stem": "A 68-year-old woman has had itching, dark urine and yellow eyes for 5 days. She finished flucloxacillin for a leg wound infection 3 weeks ago and takes no other medicines. She is well, with no fever, rash or pain. ALP and bilirubin are raised more than ALT. Ultrasound of the bile ducts and gallbladder is normal, and viral hepatitis tests are negative.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Cholestatic injury from flucloxacillin",
+     "role": "key",
+     "rows": [
+      11,
+      13,
+      14
+     ]
+    },
+    {
+     "t": "Pyroglutamic acidosis from paracetamol",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      11
+     ],
+     "why": "This causes a metabolic acidosis with drowsiness and deep breathing, not cholestatic jaundice."
+    },
+    {
+     "t": "Colitis from flucloxacillin",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      11
+     ],
+     "why": "This causes severe diarrhoea, pain and fever, which she does not have."
+    },
+    {
+     "t": "Stevens-Johnson syndrome",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      11
+     ],
+     "why": "This causes blisters, sores and peeling skin; she has no rash."
+    },
+    {
+     "t": "Delayed anaphylaxis",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      11
+     ],
+     "why": "Anaphylaxis causes swelling, rash and breathing difficulty; it does not raise ALP."
+    }
+   ],
+   "idea": "Cholestatic liver injury from flucloxacillin can happen even after the medicine has been stopped."
+  },
+  {
+   "id": "fluclox-sba-stop",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Acidosis with paracetamol",
+   "stem": "A 70-year-old man with alcohol-use disorder is on week 4 of flucloxacillin and regular paracetamol for a joint infection. He becomes confused and vomits. He has a raised anion gap with normal lactate, ketones and glucose, and his kidney function is worsening. Urine tests confirm a very high level of pyroglutamic acid.",
+   "task": "What is the main step in treating the cause?",
+   "options": [
+    {
+     "t": "Stop paracetamol and change the antibiotic",
+     "role": "key",
+     "rows": [
+      21,
+      16
+     ]
+    },
+    {
+     "t": "Stop the antibiotic and continue paracetamol",
+     "role": "do not",
+     "rows": [
+      21,
+      16
+     ],
+     "why": "Paracetamol is the drug most closely linked to this acidosis, so it needs to stop."
+    },
+    {
+     "t": "Continue both drugs and give them on an empty stomach",
+     "role": "do not",
+     "rows": [
+      26,
+      21
+     ],
+     "why": "This is right for taking flucloxacillin, but the causative medicines need to stop."
+    },
+    {
+     "t": "Continue both drugs and test for HLA-B*57:01",
+     "role": "do not",
+     "rows": [
+      15,
+      21
+     ],
+     "why": "This allele relates to liver injury, and testing does not treat the acidosis."
+    },
+    {
+     "t": "Continue both drugs and recheck bloods in a week",
+     "role": "do not",
+     "rows": [
+      16,
+      21
+     ],
+     "why": "The condition can be fatal, so leaving the causes in place is unsafe."
+    }
+   ],
+   "idea": "Treatment of drug-related pyroglutamic acidosis primarily involves stopping the causative medicine."
+  }
+ ]
+}

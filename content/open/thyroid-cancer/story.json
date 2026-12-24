@@ -1,0 +1,179 @@
+{
+  "topic": "Thyroid cancer",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the painless neck lump, features that raise suspicion, stridor, ultrasound and needle cytology, surgery, radioactive iodine, hormone tablets, medullary and anaplastic cancer, and follow-up.",
+  "not_covered": "The gaps list the size cut-offs for total thyroidectomy, how far to suppress TSH and targeted drugs.",
+  "idea": "Thyroid cancer is usually a painless hard lump: ultrasound guides needle sampling, surgery is the main treatment, and stridor needs an immediate opinion.",
+  "idea_rows": [
+    7,
+    14,
+    20,
+    12
+  ],
+  "steps": [
+    {
+      "h": "A lump in the neck",
+      "bridge": "Thyroid nodules are common, but thyroid cancer is rare.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "The lump usually feels hard, slowly gets bigger and is not painful."
+        },
+        {
+          "row": 8,
+          "short": "Other symptoms: a hoarse voice, difficulty swallowing or breathing, and pain or pressure in the neck."
+        },
+        {
+          "row": 6,
+          "short": "It is more common in women, and may be more likely with an affected close relative or past radiation, especially in childhood."
+        },
+        {
+          "row": 3,
+          "short": "Papillary thyroid cancer is the most common type."
+        }
+      ]
+    },
+    {
+      "h": "Who to refer",
+      "bridge": "Some features of a nodule are linked to a higher risk of malignancy.",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "They include a firm or fixed nodule, rapid growth, vocal cord paralysis, enlarged lymph nodes, neck irradiation and a family history."
+        },
+        {
+          "row": 13,
+          "short": "A voice change, a nodule in a child, neck lymph nodes or a painless mass growing over weeks needs an urgent opinion."
+        },
+        {
+          "row": 12,
+          "short": "Stridor or other airway compromise should have an immediate opinion."
+        }
+      ]
+    },
+    {
+      "h": "Ultrasound, then needle",
+      "bridge": "Ultrasound of the nodule should be used to decide whether further tests are needed.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Recommended first tests include thyroid-stimulating hormone and ultrasound."
+        },
+        {
+          "row": 15,
+          "short": "Fine needle aspiration cytology should be considered for nodules that look suspicious."
+        },
+        {
+          "row": 17,
+          "short": "Serum thyroglobulin should not be used at this stage."
+        },
+        {
+          "row": 18,
+          "short": "Most people with follicular cancer have no firm diagnosis at the first operation."
+        }
+      ]
+    },
+    {
+      "h": "Surgery and radioactive iodine",
+      "bridge": "Surgery is the most common treatment for thyroid cancer.",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Hemithyroidectomy may be a diagnostic operation after indeterminate cytology."
+        },
+        {
+          "row": 22,
+          "short": "Radioactive iodine may be used to kill remaining cells, or to treat cancer that has come back or spread."
+        },
+        {
+          "row": 23,
+          "short": "Exclude pregnancy before giving it."
+        },
+        {
+          "row": 24,
+          "short": "After the thyroid is removed, people usually need hormone tablets, which can also help stop the cancer coming back."
+        }
+      ]
+    },
+    {
+      "h": "Medullary and anaplastic cancer",
+      "bridge": "Medullary thyroid cancer arises from parafollicular C cells, which produce calcitonin.",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Flushing and loose stools or diarrhoea suggest it."
+        },
+        {
+          "row": 21,
+          "short": "Before surgery, everyone should have serum calcitonin and biochemical screening for phaeochromocytoma."
+        },
+        {
+          "row": 5,
+          "short": "Everyone with this cancer must have genetic testing for RET mutations, because some cases are familial."
+        },
+        {
+          "row": 11,
+          "short": "Anaplastic cancer often presents as a rapidly enlarging mass in a long-standing goitre, and its prognosis is poor."
+        }
+      ]
+    },
+    {
+      "h": "After treatment",
+      "bridge": "Long-term prognosis in differentiated thyroid cancer is excellent.",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 27,
+          "short": "After thyroidectomy, calcium should be checked soon, and hypocalcaemia treated."
+        },
+        {
+          "row": 28,
+          "short": "A voice problem that persists should be investigated."
+        },
+        {
+          "row": 26,
+          "short": "After total thyroidectomy and radioactive iodine, a rising thyroglobulin is highly suspicious of recurrence."
+        },
+        {
+          "row": 25,
+          "short": "Long-term TSH suppression can cause atrial fibrillation and osteoporosis."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Thyroid cancer",
+          "url": "https://www.nhs.uk/conditions/thyroid-cancer/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Stridor or other airway compromise should have an immediate opinion.",
+    "Ultrasound of the nodule should be used to decide whether further tests are needed.",
+    "Before surgery for medullary thyroid cancer, everyone should have biochemical screening for phaeochromocytoma."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "What tumour size needs total thyroidectomy"
+    },
+    {
+      "t": "How far to suppress thyroid-stimulating hormone, and for how long"
+    },
+    {
+      "t": "Which targeted drugs to use in advanced disease"
+    }
+  ]
+}

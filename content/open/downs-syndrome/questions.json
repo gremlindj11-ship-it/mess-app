@@ -1,0 +1,267 @@
+{
+ "topic": "Down's syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ds-sba-quad",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Screening in pregnancy",
+   "stem": "A 34-year-old woman is at her dating scan and wants screening for Down's syndrome. The baby's position means that the nuchal translucency cannot be measured, even after a second attempt.",
+   "task": "What should she be offered next?",
+   "options": [
+    {
+     "t": "Quadruple test",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Combined test blood sample alone",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "The combined test needs the neck measurement as well as the blood test."
+    },
+    {
+     "t": "Amniocentesis",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is a choice after a higher-chance screening result, which she does not have."
+    },
+    {
+     "t": "Chorionic villus sampling",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "This is a choice after a higher-chance screening result, which she does not have."
+    },
+    {
+     "t": "No screening for this pregnancy",
+     "role": "do not",
+     "rows": [
+      13,
+      11
+     ],
+     "why": "Another screening test is available, and screening is offered to everyone."
+    }
+   ],
+   "idea": "The quadruple test for Down's syndrome is offered if the nuchal translucency cannot be measured."
+  },
+  {
+   "id": "ds-sba-defn",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Screening in pregnancy",
+   "stem": "A 39-year-old woman has a higher-chance result for Down's syndrome from her combined test at 12 weeks. She says that she needs to know for certain before the birth, and accepts a small risk to the pregnancy.",
+   "task": "Which test best meets her wishes?",
+   "options": [
+    {
+     "t": "Chorionic villus sampling",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Non-invasive prenatal test",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This is more accurate, but it is still a screening test."
+    },
+    {
+     "t": "Quadruple test",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "This is a screening test and is less accurate than the one she has had."
+    },
+    {
+     "t": "Repeat of the combined test",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "Repeating a screening test cannot give a definite answer."
+    },
+    {
+     "t": "Detailed scan of the baby's heart",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "A normal heart does not rule out Down's syndrome."
+    }
+   ],
+   "idea": "Chorionic villus sampling or amniocentesis can tell whether the baby definitely has Down's syndrome."
+  },
+  {
+   "id": "ds-sba-heart",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "The first checks",
+   "stem": "A newborn girl has low muscle tone, epicanthal folds and a single palmar crease on each hand. Down's syndrome is confirmed. She is pink and feeding, and no murmur is heard.",
+   "task": "Which check is most important to arrange soon?",
+   "options": [
+    {
+     "t": "Echocardiogram to look for defects",
+     "role": "key",
+     "rows": [
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "t": "Coeliac blood tests this week",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Coeliac disease is commoner, but she has only just been born and has no symptoms."
+    },
+    {
+     "t": "Heart scan only if a murmur appears",
+     "role": "do not",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "The heart is checked in all babies with Down's syndrome."
+    },
+    {
+     "t": "EEG to look for seizures",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Seizures are linked with the syndrome, but she has had none."
+    },
+    {
+     "t": "Bone marrow sample for leukaemia",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "Leukaemia is more frequent, but nothing here suggests it."
+    }
+   ],
+   "idea": "Doctors check the heart soon after birth because about half of children with Down's syndrome are born with a heart condition."
+  },
+  {
+   "id": "ds-sba-thy",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Conditions to look for",
+   "stem": "A 9-year-old boy with Down's syndrome has become slower at school over 6 months. He has gained weight and his parents say that he is often cold and constipated. They were told that his weight and floppiness are part of his syndrome.",
+   "task": "Which test is most likely to explain the change?",
+   "options": [
+    {
+     "t": "Thyroid function tests",
+     "role": "key",
+     "rows": [
+      28,
+      29
+     ]
+    },
+    {
+     "t": "Repeat chromosome analysis",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      4
+     ],
+     "why": "His extra chromosome is already known and does not change."
+    },
+    {
+     "t": "Coeliac antibodies",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Coeliac disease is commoner, but feeling cold with weight gain fits another cause."
+    },
+    {
+     "t": "Fasting glucose",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Type 1 diabetes is commoner, but usually causes weight loss and thirst."
+    },
+    {
+     "t": "Memory assessment for dementia",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "Dementia is a concern in adults with Down's syndrome."
+    }
+   ],
+   "idea": "Hypothyroidism is more prevalent in Down's syndrome, and low muscle tone and weight gain can hide it."
+  },
+  {
+   "id": "ds-sba-app",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Adult life",
+   "stem": "A 46-year-old man with Down's syndrome has become forgetful over a year and now gets lost on a familiar walk. His thyroid function, vitamin levels and hearing are normal. Alzheimer's disease is diagnosed.",
+   "task": "What best explains why he developed this so early?",
+   "options": [
+    {
+     "t": "Extra production of amyloid precursor protein",
+     "role": "key",
+     "rows": [
+      33
+     ]
+    },
+    {
+     "t": "Loss of dopamine-producing brain cells",
+     "role": "elsewhere",
+     "rows": [
+      33
+     ],
+     "why": "This is the mechanism of Parkinson's disease."
+    },
+    {
+     "t": "Antibodies against the thyroid gland",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Thyroid disease is commoner, but his thyroid function is normal."
+    },
+    {
+     "t": "Lack of oxygen from a heart defect",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      33
+     ],
+     "why": "Heart defects are present from birth and do not explain Alzheimer's disease."
+    },
+    {
+     "t": "Repeated chest infections in childhood",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      33
+     ],
+     "why": "Infections can be serious, but they do not explain Alzheimer's disease."
+    }
+   ],
+   "idea": "The gene for amyloid precursor protein is on chromosome 21, so its production is increased in Down's syndrome."
+  }
+ ]
+}

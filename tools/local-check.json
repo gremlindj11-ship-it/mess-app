@@ -1,0 +1,19 @@
+{
+ "about": "Which open models read which folders (folder:rows) in the local-check trial (.github/workflows/local-check.yml).",
+ "jobs": [
+  {
+   "name": "qwen3.6-35b-a3b-bl1",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "fexofenadine:8,10,11,12,13 delirium:32 hyposplenism:19 losartan:14,15,16",
+   "batch": "4"
+  },
+  {
+   "name": "qwen3.6-35b-a3b-bl2",
+   "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+   "pick": "UD-IQ2_M\\.gguf$",
+   "folders": "newborn-baby-check:39,40 obstetric-cholestasis:14,15,16,17,18,19 polycythaemia-vera:15",
+   "batch": "4"
+  }
+ ]
+}
