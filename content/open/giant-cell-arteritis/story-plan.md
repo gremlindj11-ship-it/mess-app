@@ -9,7 +9,7 @@ Rewritten by Claude on 23 Dec 2026 as the pilot for "One question runs through t
 1. **What kind of thing is this?** An inflammatory condition of the arteries that is an emergency (2, 6).
 2. **The one idea.** Vessels narrow and thrombose, which threatens sight (2, 18, 6). The idea leaves out when steroids start, because it sits right under the opening question.
 3. **Shape.** Emergency. What is inflamed, how it shows, why it can't wait, treat, then test, then stay safe on steroids. Treatment comes before tests because that is the point of the topic. The first three steps are short, so the reason is in place when the action comes.
-4. **Mixed up with.** Polymyalgia rheumatica, which can come alone, with it or at a different time (35). Sofia spotted that the NHS line (5) reads as if it only comes after, so row 35 now shows first and row 5 sits in Go deeper.
+4. **Mixed up with.** Polymyalgia rheumatica, which can come alone, with it or at a different time (35). Sofia spotted that the NHS line (5) reads as if it only comes after, so row 35 shows instead and row 5 is no longer used (taken off by hand on 23 Dec).
 5. **Often got wrong.** No source says what students get wrong, so no "often thought" line is made.
 6. **Arbitrary lists.** Medicine lists (14, 15) stay as lists.
 7. **Pictures or tables.** A flow from suspicion to steroids, with the vision question (6, 7, 9, 10, 27). Bloods and referral are for everyone, not only people with no vision problems. No row says whether bloods come before the first dose, so the gaps say that.
